@@ -255,7 +255,27 @@
         </message>
         <message>
             <source>We recommend a different version</source>
-            <translation type="unfinished" />
+            <translation>我們推薦另一個版本</translation>
+        </message>
+        <message>
+            <source>Installing the sandboxed version, from %1</source>
+            <translation>正在從 %1 安裝使用沙箱的版本</translation>
+        </message>
+        <message>
+            <source>Installed from %1</source>
+            <translation>已從 %1 安裝</translation>
+        </message>
+        <message>
+            <source>From %1</source>
+            <translation>來自 %1</translation>
+        </message>
+        <message>
+            <source>%1 is in %2 sources. Each has its own version, and updates come from the one you install it from.</source>
+            <translation>%1 存在於 %2 個來源中。每個來源的版本各不相同，更新來自你安裝它的那個來源。</translation>
+        </message>
+        <message>
+            <source>Install from %1 instead</source>
+            <translation>改為從 %1 安裝</translation>
         </message>
     </context>
     <context>
@@ -955,6 +975,30 @@ Keep everything you do.</source>
             <source>Flathub is not available right now.</source>
             <translation>Flathub 目前無法使用。</translation>
         </message>
+        <message>
+            <source>%1 isn't signed with the key in its file, so it wasn't added.</source>
+            <translation>%1 未使用其檔案中的金鑰簽署，因此未新增。</translation>
+        </message>
+        <message>
+            <source>Couldn't reach %1, so it wasn't added. Check you're online and the address is right.</source>
+            <translation>無法連線到 %1，因此未新增。請檢查是否已連上網路，以及位址是否正確。</translation>
+        </message>
+        <message>
+            <source>%1 is already a source.</source>
+            <translation>%1 已是來源。</translation>
+        </message>
+        <message>
+            <source>%1 couldn't be added. Its file may be out of date.</source>
+            <translation>無法新增 %1。其檔案可能已過期。</translation>
+        </message>
+        <message>
+            <source>Flatpak isn't working right now, so nothing was added.</source>
+            <translation>Flatpak 目前無法正常運作，因此未新增任何項目。</translation>
+        </message>
+        <message>
+            <source>The source couldn't be removed. Try again in a moment.</source>
+            <translation>無法移除該來源。請稍後再試。</translation>
+        </message>
     </context>
     <context>
         <name>LibraryPage</name>
@@ -1083,23 +1127,23 @@ Keep everything you do.</source>
         </message>
         <message>
             <source>It would replace a part of Wild OS that other parts need, so it can't be installed. Look for the app in the Store instead.</source>
-            <translation type="unfinished" />
+            <translation>它會取代 Wild OS 中其他部分所需的一個部分，因此無法安裝。請改為在 Store 中尋找該應用程式。</translation>
         </message>
         <message>
             <source>It would replace %1, a part of Wild OS that other parts need, so it can't be installed. Look for the app in the Store instead.</source>
-            <translation type="unfinished" />
+            <translation>它會取代 Wild OS 中其他部分所需的 %1，因此無法安裝。請改為在 Store 中尋找該應用程式。</translation>
         </message>
         <message>
             <source>Flathub is already set up. Every app on it is in the Store.</source>
             <translation>Flathub 已設定完成。上面的每個應用程式都在 Store 中。</translation>
         </message>
         <message>
-            <source>This file adds %1 as a place to get apps from. The Store gets apps from Flathub only, so it doesn't add other places. To install an app from there, open that app's .flatpakref file instead.</source>
-            <translation>此檔案會將 %1 新增為取得應用程式的來源。Store 只從 Flathub 取得應用程式，因此不會新增其他來源。若要從那裡安裝應用程式，請改為開啟該應用程式的 .flatpakref 檔案。</translation>
-        </message>
-        <message>
             <source>The file couldn't be downloaded from %1. Check your connection and try again.</source>
             <translation>無法從 %1 下載檔案。請檢查連線後再試一次。</translation>
+        </message>
+        <message>
+            <source>This file adds %1 as a place to get apps from. Add it in the Store's Settings, under Sources.</source>
+            <translation>此檔案會將 %1 新增為取得應用程式的位置。請在 Store 的設定中的「來源」下新增。</translation>
         </message>
     </context>
     <context>
@@ -1222,15 +1266,19 @@ Keep everything you do.</source>
         </message>
         <message>
             <source>Close navigation</source>
-            <translation type="unfinished" />
+            <translation>關閉導覽</translation>
         </message>
         <message>
             <source>Open navigation</source>
-            <translation type="unfinished" />
+            <translation>開啟導覽</translation>
         </message>
         <message>
             <source>Open the download page</source>
-            <translation type="unfinished" />
+            <translation>開啟下載頁面</translation>
+        </message>
+        <message>
+            <source>Settings</source>
+            <translation>設定</translation>
         </message>
     </context>
     <context>
@@ -1284,7 +1332,7 @@ Keep everything you do.</source>
         </message>
         <message>
             <source>Installing this app would remove a part of Wild OS that other parts need, so it wasn't installed.</source>
-            <translation type="unfinished" />
+            <translation>安裝此應用程式會移除 Wild OS 中其他部分所需的一個部分，因此未安裝。</translation>
         </message>
     </context>
     <context>
@@ -1343,6 +1391,220 @@ Keep everything you do.</source>
         <message>
             <source>More results</source>
             <translation>更多結果</translation>
+        </message>
+    </context>
+    <context>
+        <name>SettingsPage</name>
+        <message>
+            <source>1 app</source>
+            <translation>1 個應用程式</translation>
+        </message>
+        <message>
+            <source>%1 apps</source>
+            <translation>%1 個應用程式</translation>
+        </message>
+        <message>
+            <source>Settings</source>
+            <translation>設定</translation>
+        </message>
+        <message>
+            <source>Sources</source>
+            <translation>來源</translation>
+        </message>
+        <message>
+            <source>Where the Store gets apps from. An app that's in more than one source installs from Flathub unless you pick another on its page.</source>
+            <translation>Store 取得應用程式的位置。同時存在於多個來源的應用程式會從 Flathub 安裝，除非你在其頁面上選擇了其他來源。</translation>
+        </message>
+        <message>
+            <source>Working on it</source>
+            <translation>處理中</translation>
+        </message>
+        <message>
+            <source>Off. Apps installed from here don't get updates.</source>
+            <translation>關。從這裡安裝的應用程式不會取得更新。</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <translation>關</translation>
+        </message>
+        <message>
+            <source>%1 only from here</source>
+            <translation>僅從這裡取得 %1</translation>
+        </message>
+        <message>
+            <source>%1 installed</source>
+            <translation>已安裝 %1</translation>
+        </message>
+        <message>
+            <source>Managed by Wild OS</source>
+            <translation>由 Wild OS 管理</translation>
+        </message>
+        <message>
+            <source>Remove</source>
+            <translation>移除</translation>
+        </message>
+        <message>
+            <source>Remove %1</source>
+            <translation>移除 %1</translation>
+        </message>
+        <message>
+            <source>The Store's own apps come from Flathub, so it stays on</source>
+            <translation>Store 本身的應用程式來自 Flathub，因此它會保持開啟</translation>
+        </message>
+        <message>
+            <source>Add a source</source>
+            <translation>新增來源</translation>
+        </message>
+        <message>
+            <source>Some apps, and test versions of others, come from places other than Flathub. Paste the address of the source's .flatpakrepo file, or open one you've downloaded.</source>
+            <translation>部分應用程式以及其他應用程式的測試版本來自 Flathub 以外的位置。請貼上來源的 .flatpakrepo 檔案的位址，或開啟已下載的檔案。</translation>
+        </message>
+        <message>
+            <source>Address of the source</source>
+            <translation>來源位址</translation>
+        </message>
+        <message>
+            <source>Add</source>
+            <translation>新增</translation>
+        </message>
+        <message>
+            <source>Open a file</source>
+            <translation>開啟檔案</translation>
+        </message>
+        <message>
+            <source>%1 was added. Its apps are in the Store now.</source>
+            <translation>已新增 %1。其應用程式現在會顯示在 Store 中。</translation>
+        </message>
+        <message>
+            <source>Suggested</source>
+            <translation>建議</translation>
+        </message>
+        <message>
+            <source>Test versions of apps before they reach Flathub. Newer, and more likely to have problems.</source>
+            <translation>應用程式在登上 Flathub 之前的測試版本。較新，但更可能發生問題。</translation>
+        </message>
+        <message>
+            <source>Add Flathub Beta</source>
+            <translation>新增 Flathub Beta</translation>
+        </message>
+        <message>
+            <source>Package repositories, such as PPAs, can't be added here. They can stop Wild OS from updating.</source>
+            <translation>無法在此處新增 PPA 等套件存放庫。它們可能導致 Wild OS 無法更新。</translation>
+        </message>
+        <message>
+            <source>Open a source</source>
+            <translation>開啟來源</translation>
+        </message>
+        <message>
+            <source>Flatpak sources (*.flatpakrepo)</source>
+            <translation>Flatpak 來源 (*.flatpakrepo)</translation>
+        </message>
+        <message>
+            <source>All files (*)</source>
+            <translation>所有檔案 (*)</translation>
+        </message>
+        <message>
+            <source>Add %1 as a source?</source>
+            <translation>要將 %1 新增為來源嗎？</translation>
+        </message>
+        <message>
+            <source>Address</source>
+            <translation>位址</translation>
+        </message>
+        <message>
+            <source>Website</source>
+            <translation>網站</translation>
+        </message>
+        <message>
+            <source>Its signing key will be trusted, so apps from it install without asking again.</source>
+            <translation>將信任其簽署金鑰，因此來自它的應用程式不需再次詢問即可安裝。</translation>
+        </message>
+        <message>
+            <source>Apps from here aren't checked by Wild OS. Only add sources you trust.</source>
+            <translation>來自這裡的應用程式不會經過 Wild OS 檢查。請僅新增你信任的來源。</translation>
+        </message>
+        <message>
+            <source>Add source</source>
+            <translation>新增來源</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>取消</translation>
+        </message>
+        <message>
+            <source>Remove %1?</source>
+            <translation>要移除 %1 嗎？</translation>
+        </message>
+        <message>
+            <source>The app you installed from %1 stays on this PC, but it stops getting updates. You can uninstall it as well.</source>
+            <translation>你從 %1 安裝的應用程式會保留在這台電腦上，但不再取得更新。你也可以將其解除安裝。</translation>
+        </message>
+        <message>
+            <source>The %1 apps you installed from %2 stay on this PC, but they stop getting updates. You can uninstall them as well.</source>
+            <translation>你從 %2 安裝的 %1 個應用程式會保留在這台電腦上，但不再取得更新。你也可以將它們解除安裝。</translation>
+        </message>
+        <message>
+            <source>Its apps leave the Store. You can add it again at any time.</source>
+            <translation>其應用程式將從 Store 中消失。你可以隨時重新新增。</translation>
+        </message>
+        <message>
+            <source>Remove and keep apps</source>
+            <translation>移除並保留應用程式</translation>
+        </message>
+        <message>
+            <source>Remove and uninstall the app</source>
+            <translation>移除並解除安裝應用程式</translation>
+        </message>
+        <message>
+            <source>Remove and uninstall apps</source>
+            <translation>移除並解除安裝應用程式</translation>
+        </message>
+    </context>
+    <context>
+        <name>Sources</name>
+        <message>
+            <source>Apps from their makers and the community, checked by Flathub and run in a sandbox</source>
+            <translation>來自開發者和社群的應用程式，由 Flathub 檢查並在沙箱中執行</translation>
+        </message>
+        <message>
+            <source>Wild OS itself, the apps we make and their updates</source>
+            <translation>Wild OS 本身、我們製作的應用程式及其更新</translation>
+        </message>
+        <message>
+            <source>The system Wild OS is built on, and thousands of apps tested with it</source>
+            <translation>Wild OS 所基於的系統，以及與之一同測試的數千個應用程式</translation>
+        </message>
+        <message>
+            <source>Only secure addresses can be added. They start with https://.</source>
+            <translation>只能新增安全位址。它們以 https:// 開頭。</translation>
+        </message>
+        <message>
+            <source>Couldn't download the source's details from %1. Check you're online and the address is right.</source>
+            <translation>無法從 %1 下載該來源的詳細資料。請檢查是否已連上網路，以及位址是否正確。</translation>
+        </message>
+        <message>
+            <source>This file can't be read. It may have been moved, or be only partly downloaded.</source>
+            <translation>無法讀取此檔案。它可能已被移動，或只下載了一部分。</translation>
+        </message>
+        <message>
+            <source>This isn't a source of apps the Store can read. A source's file ends in .flatpakrepo.</source>
+            <translation>這不是 Store 可以讀取的應用程式來源。來源的檔案以 .flatpakrepo 結尾。</translation>
+        </message>
+        <message>
+            <source>Flathub is already set up. Every app on it is in the Store.</source>
+            <translation>Flathub 已設定好。其上的每個應用程式都在 Store 中。</translation>
+        </message>
+        <message>
+            <source>%1 doesn't use a secure connection, so it can't be added.</source>
+            <translation>%1 未使用安全連線，因此無法新增。</translation>
+        </message>
+        <message>
+            <source>%1 doesn't sign its apps, so it can't be added. Wild OS only adds sources that do.</source>
+            <translation>%1 未對其應用程式簽署，因此無法新增。Wild OS 只會新增有簽署的來源。</translation>
+        </message>
+        <message>
+            <source>%1 is already a source.</source>
+            <translation>%1 已是來源。</translation>
         </message>
     </context>
     <context>

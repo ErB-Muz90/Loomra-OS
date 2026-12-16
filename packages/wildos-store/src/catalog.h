@@ -76,6 +76,10 @@ struct Record {
     QStringList packages;
     QString flatpakId;
     QString flatpakRef;
+    // Every Flatpak source that has the app, Flathub first, and its ref in
+    // each. flat, flatpakRef and the icon come from the first.
+    QStringList flatRemotes;
+    QStringList flatRefs;
     QStringList categories;
     int quality = 0;
     bool hasApt = false;
@@ -99,6 +103,10 @@ struct AppState {
     QString action;
     QString error;
     QString chosenSource;
+    // The Flatpak source picked on the app's page, when it is in several,
+    // and the one the permissions and sizes in hand came from.
+    QString chosenRemote;
+    QString detailsRemote;
     qint64 downloadSize = -1;
     QString candidateVersion;
     QString flatpakMetadata;
@@ -134,6 +142,19 @@ struct CatalogData {
     QHash<QString, QString> aliases;
     QStringList sorted;
     QHash<QString, QStringList> categories;
+    // Apps from each Flatpak source, and those no other source has.
+    QHash<QString, int> remoteCounts;
+    QHash<QString, int> remoteOnly;
+    int aptCount = 0;
+};
+
+// One Flatpak source's catalogue, read into its own pool so each app knows
+// which sources have it.
+struct FlatPool {
+    QString remote;
+    QString dir;
+    QString inputs;
+    std::shared_ptr<AppStream::Pool> pool;
 };
 
 class Catalog : public QObject
@@ -265,7 +286,14 @@ public:
     QString installedVersion(const QString &key) const;
     // In bytes, or -1 while it isn't known; the Library sorts by it.
     Q_INVOKABLE qint64 installedSize(const QString &key) const;
-    QString flatpakAppstreamDir() const;
+    // The Flatpak source an app installs from, or came from, and its ref
+    // there.
+    QString flatRemote(const QString &key) const;
+    QString flatRef(const QString &key) const;
+    QString sourceTitle(const QString &remote) const;
+    int remoteAppCount(const QString &remote) const { return m_remoteCounts.value(remote); }
+    int remoteOnlyCount(const QString &remote) const { return m_remoteOnly.value(remote); }
+    int aptAppCount() const { return m_aptCount; }
     void install(const QString &key);
     void remove(const QString &key);
     void update(const QString &key);
@@ -297,6 +325,8 @@ private:
         QString source;
         QStringList keys;
         QStringList targets;
+        // The Flatpak source an install comes from.
+        QString remote;
         bool running = false;
         bool all = false;
     };
@@ -310,13 +340,14 @@ private:
     void saveSnapshot();
     void bumpCatalog();
     void bumpState();
-    void enqueue(JobKind kind, const QString &source, const QStringList &keys, const QStringList &targets, bool all = false);
+    void enqueue(JobKind kind, const QString &source, const QStringList &keys, const QStringList &targets, bool all = false,
+                 const QString &remote = {});
     void scheduleRun();
     void runNext();
     void start(const QList<int> &ids);
     void onProgress(int job, int percent, const QString &phase, const QString &detail, qint64 done, qint64 total);
     void onFinished(int job, bool ok, const QString &error);
-    void onPlan(const QString &appId, const FlatpakPlan &plan);
+    void onPlan(const QString &appId, const QString &remote, const FlatpakPlan &plan);
     bool loadDetails(const QString &key);
     void saveDetails(const QString &key);
     void checkPartDone(bool ok);
@@ -328,7 +359,8 @@ private:
     static Catalog *s_instance;
 
     std::shared_ptr<AppStream::Pool> m_osPool;
-    std::shared_ptr<AppStream::Pool> m_flatPool;
+    QList<FlatPool> m_flatPools;
+    int m_flatGeneration = 0;
     // What each catalogue was read from last, so a reload that would read
     // the same files again is skipped.
     QString m_osInputs;
@@ -360,6 +392,9 @@ private:
     QHash<QString, QString> m_aliases;
     QStringList m_sorted;
     QHash<QString, QStringList> m_categories;
+    QHash<QString, int> m_remoteCounts;
+    QHash<QString, int> m_remoteOnly;
+    int m_aptCount = 0;
 
     QHash<QString, AppState> m_states;
     QHash<QString, QPointer<StoreApp>> m_apps;

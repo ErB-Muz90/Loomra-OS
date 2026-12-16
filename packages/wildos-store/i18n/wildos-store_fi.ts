@@ -255,7 +255,27 @@
         </message>
         <message>
             <source>We recommend a different version</source>
-            <translation type="unfinished" />
+            <translation>Suosittelemme toista versiota</translation>
+        </message>
+        <message>
+            <source>Installing the sandboxed version, from %1</source>
+            <translation>Asennetaan hiekkalaatikossa toimiva versio, lähde: %1</translation>
+        </message>
+        <message>
+            <source>Installed from %1</source>
+            <translation>Asennettu lähteestä %1</translation>
+        </message>
+        <message>
+            <source>From %1</source>
+            <translation>Lähde: %1</translation>
+        </message>
+        <message>
+            <source>%1 is in %2 sources. Each has its own version, and updates come from the one you install it from.</source>
+            <translation>%1 on %2 lähteessä. Jokaisella on oma versionsa, ja päivitykset tulevat siitä lähteestä, josta sovellus on asennettu.</translation>
+        </message>
+        <message>
+            <source>Install from %1 instead</source>
+            <translation>Asenna sen sijaan lähteestä %1</translation>
         </message>
     </context>
     <context>
@@ -955,6 +975,30 @@ Säilytä kaikki, mitä teet.</translation>
             <source>Flathub is not available right now.</source>
             <translation>Flathub ei ole käytettävissä juuri nyt.</translation>
         </message>
+        <message>
+            <source>%1 isn't signed with the key in its file, so it wasn't added.</source>
+            <translation>Lähde %1 ei ole allekirjoitettu tiedostossaan olevalla avaimella, joten sitä ei lisätty.</translation>
+        </message>
+        <message>
+            <source>Couldn't reach %1, so it wasn't added. Check you're online and the address is right.</source>
+            <translation>Lähdettä %1 ei voitu tavoittaa, joten sitä ei lisätty. Tarkista, että olet verkossa ja että osoite on oikein.</translation>
+        </message>
+        <message>
+            <source>%1 is already a source.</source>
+            <translation>Lähde %1 on jo lisätty.</translation>
+        </message>
+        <message>
+            <source>%1 couldn't be added. Its file may be out of date.</source>
+            <translation>Lähdettä %1 ei voitu lisätä. Sen tiedosto voi olla vanhentunut.</translation>
+        </message>
+        <message>
+            <source>Flatpak isn't working right now, so nothing was added.</source>
+            <translation>Flatpak ei toimi juuri nyt, joten mitään ei lisätty.</translation>
+        </message>
+        <message>
+            <source>The source couldn't be removed. Try again in a moment.</source>
+            <translation>Lähdettä ei voitu poistaa. Yritä hetken kuluttua uudelleen.</translation>
+        </message>
     </context>
     <context>
         <name>LibraryPage</name>
@@ -1083,23 +1127,23 @@ Säilytä kaikki, mitä teet.</translation>
         </message>
         <message>
             <source>It would replace a part of Wild OS that other parts need, so it can't be installed. Look for the app in the Store instead.</source>
-            <translation type="unfinished" />
+            <translation>Se korvaisi Wild OS:n osan, jota muut osat tarvitsevat, joten sitä ei voi asentaa. Etsi sovellus sen sijaan Storesta.</translation>
         </message>
         <message>
             <source>It would replace %1, a part of Wild OS that other parts need, so it can't be installed. Look for the app in the Store instead.</source>
-            <translation type="unfinished" />
+            <translation>Se korvaisi osan %1, jota muut Wild OS:n osat tarvitsevat, joten sitä ei voi asentaa. Etsi sovellus sen sijaan Storesta.</translation>
         </message>
         <message>
             <source>Flathub is already set up. Every app on it is in the Store.</source>
             <translation>Flathub on jo otettu käyttöön. Jokainen sen sovellus on Storessa.</translation>
         </message>
         <message>
-            <source>This file adds %1 as a place to get apps from. The Store gets apps from Flathub only, so it doesn't add other places. To install an app from there, open that app's .flatpakref file instead.</source>
-            <translation>Tämä tiedosto lisää kohteen %1 paikaksi, josta sovelluksia haetaan. Store hakee sovelluksia vain Flathubista, joten se ei lisää muita paikkoja. Jos haluat asentaa sovelluksen sieltä, avaa sen sijaan sovelluksen .flatpakref-tiedosto.</translation>
-        </message>
-        <message>
             <source>The file couldn't be downloaded from %1. Check your connection and try again.</source>
             <translation>Tiedostoa ei voitu ladata kohteesta %1. Tarkista yhteys ja yritä uudelleen.</translation>
+        </message>
+        <message>
+            <source>This file adds %1 as a place to get apps from. Add it in the Store's Settings, under Sources.</source>
+            <translation>Tämä tiedosto lisää lähteen %1, josta sovelluksia voi hakea. Lisää se Storen asetuksissa, kohdassa Lähteet.</translation>
         </message>
     </context>
     <context>
@@ -1222,15 +1266,19 @@ Säilytä kaikki, mitä teet.</translation>
         </message>
         <message>
             <source>Close navigation</source>
-            <translation type="unfinished" />
+            <translation>Sulje siirtymisvalikko</translation>
         </message>
         <message>
             <source>Open navigation</source>
-            <translation type="unfinished" />
+            <translation>Avaa siirtymisvalikko</translation>
         </message>
         <message>
             <source>Open the download page</source>
-            <translation type="unfinished" />
+            <translation>Avaa lataussivu</translation>
+        </message>
+        <message>
+            <source>Settings</source>
+            <translation>Asetukset</translation>
         </message>
     </context>
     <context>
@@ -1284,7 +1332,7 @@ Säilytä kaikki, mitä teet.</translation>
         </message>
         <message>
             <source>Installing this app would remove a part of Wild OS that other parts need, so it wasn't installed.</source>
-            <translation type="unfinished" />
+            <translation>Tämän sovelluksen asentaminen poistaisi Wild OS:n osan, jota muut osat tarvitsevat, joten sitä ei asennettu.</translation>
         </message>
     </context>
     <context>
@@ -1343,6 +1391,220 @@ Säilytä kaikki, mitä teet.</translation>
         <message>
             <source>More results</source>
             <translation>Lisää tuloksia</translation>
+        </message>
+    </context>
+    <context>
+        <name>SettingsPage</name>
+        <message>
+            <source>1 app</source>
+            <translation>1 sovellus</translation>
+        </message>
+        <message>
+            <source>%1 apps</source>
+            <translation>%1 sovellusta</translation>
+        </message>
+        <message>
+            <source>Settings</source>
+            <translation>Asetukset</translation>
+        </message>
+        <message>
+            <source>Sources</source>
+            <translation>Lähteet</translation>
+        </message>
+        <message>
+            <source>Where the Store gets apps from. An app that's in more than one source installs from Flathub unless you pick another on its page.</source>
+            <translation>Mistä Store hakee sovelluksia. Sovellus, joka on useassa lähteessä, asennetaan Flathubista, ellei sovelluksen sivulla valita toista.</translation>
+        </message>
+        <message>
+            <source>Working on it</source>
+            <translation>Työstetään</translation>
+        </message>
+        <message>
+            <source>Off. Apps installed from here don't get updates.</source>
+            <translation>Pois käytöstä. Täältä asennetut sovellukset eivät saa päivityksiä.</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <translation>Pois käytöstä</translation>
+        </message>
+        <message>
+            <source>%1 only from here</source>
+            <translation>%1 vain täältä</translation>
+        </message>
+        <message>
+            <source>%1 installed</source>
+            <translation>%1 asennettu</translation>
+        </message>
+        <message>
+            <source>Managed by Wild OS</source>
+            <translation>Wild OS hallitsee</translation>
+        </message>
+        <message>
+            <source>Remove</source>
+            <translation>Poista</translation>
+        </message>
+        <message>
+            <source>Remove %1</source>
+            <translation>Poista %1</translation>
+        </message>
+        <message>
+            <source>The Store's own apps come from Flathub, so it stays on</source>
+            <translation>Storen omat sovellukset tulevat Flathubista, joten se pysyy käytössä</translation>
+        </message>
+        <message>
+            <source>Add a source</source>
+            <translation>Lisää lähde</translation>
+        </message>
+        <message>
+            <source>Some apps, and test versions of others, come from places other than Flathub. Paste the address of the source's .flatpakrepo file, or open one you've downloaded.</source>
+            <translation>Jotkin sovellukset ja toisten testiversiot tulevat muualta kuin Flathubista. Liitä lähteen .flatpakrepo-tiedoston osoite tai avaa lataamasi tiedosto.</translation>
+        </message>
+        <message>
+            <source>Address of the source</source>
+            <translation>Lähteen osoite</translation>
+        </message>
+        <message>
+            <source>Add</source>
+            <translation>Lisää</translation>
+        </message>
+        <message>
+            <source>Open a file</source>
+            <translation>Avaa tiedosto</translation>
+        </message>
+        <message>
+            <source>%1 was added. Its apps are in the Store now.</source>
+            <translation>%1 lisättiin. Sen sovellukset ovat nyt Storessa.</translation>
+        </message>
+        <message>
+            <source>Suggested</source>
+            <translation>Ehdotetut</translation>
+        </message>
+        <message>
+            <source>Test versions of apps before they reach Flathub. Newer, and more likely to have problems.</source>
+            <translation>Sovellusten testiversiot ennen kuin ne tulevat Flathubiin. Uudempia ja todennäköisemmin ongelmallisia.</translation>
+        </message>
+        <message>
+            <source>Add Flathub Beta</source>
+            <translation>Lisää Flathub Beta</translation>
+        </message>
+        <message>
+            <source>Package repositories, such as PPAs, can't be added here. They can stop Wild OS from updating.</source>
+            <translation>Pakettivarastoja, kuten PPA:ita, ei voi lisätä tässä. Ne voivat estää Wild OS:n päivittymisen.</translation>
+        </message>
+        <message>
+            <source>Open a source</source>
+            <translation>Avaa lähde</translation>
+        </message>
+        <message>
+            <source>Flatpak sources (*.flatpakrepo)</source>
+            <translation>Flatpak-lähteet (*.flatpakrepo)</translation>
+        </message>
+        <message>
+            <source>All files (*)</source>
+            <translation>Kaikki tiedostot (*)</translation>
+        </message>
+        <message>
+            <source>Add %1 as a source?</source>
+            <translation>Lisätäänkö %1 lähteeksi?</translation>
+        </message>
+        <message>
+            <source>Address</source>
+            <translation>Osoite</translation>
+        </message>
+        <message>
+            <source>Website</source>
+            <translation>Verkkosivusto</translation>
+        </message>
+        <message>
+            <source>Its signing key will be trusted, so apps from it install without asking again.</source>
+            <translation>Sen allekirjoitusavaimeen luotetaan, joten sieltä tulevat sovellukset asennetaan kysymättä uudelleen.</translation>
+        </message>
+        <message>
+            <source>Apps from here aren't checked by Wild OS. Only add sources you trust.</source>
+            <translation>Wild OS ei tarkista täältä tulevia sovelluksia. Lisää vain lähteitä, joihin luotat.</translation>
+        </message>
+        <message>
+            <source>Add source</source>
+            <translation>Lisää lähde</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Peruuta</translation>
+        </message>
+        <message>
+            <source>Remove %1?</source>
+            <translation>Poistetaanko %1?</translation>
+        </message>
+        <message>
+            <source>The app you installed from %1 stays on this PC, but it stops getting updates. You can uninstall it as well.</source>
+            <translation>Lähteestä %1 asennettu sovellus pysyy tässä tietokoneessa, mutta se ei enää saa päivityksiä. Voit poistaa myös sen asennuksen.</translation>
+        </message>
+        <message>
+            <source>The %1 apps you installed from %2 stay on this PC, but they stop getting updates. You can uninstall them as well.</source>
+            <translation>Lähteestä %2 asennetut %1 sovellusta pysyvät tässä tietokoneessa, mutta ne eivät enää saa päivityksiä. Voit poistaa myös niiden asennuksen.</translation>
+        </message>
+        <message>
+            <source>Its apps leave the Store. You can add it again at any time.</source>
+            <translation>Sen sovellukset poistuvat Storesta. Voit lisätä sen uudelleen milloin tahansa.</translation>
+        </message>
+        <message>
+            <source>Remove and keep apps</source>
+            <translation>Poista ja säilytä sovellukset</translation>
+        </message>
+        <message>
+            <source>Remove and uninstall the app</source>
+            <translation>Poista ja poista sovelluksen asennus</translation>
+        </message>
+        <message>
+            <source>Remove and uninstall apps</source>
+            <translation>Poista ja poista sovellusten asennus</translation>
+        </message>
+    </context>
+    <context>
+        <name>Sources</name>
+        <message>
+            <source>Apps from their makers and the community, checked by Flathub and run in a sandbox</source>
+            <translation>Sovelluksia niiden tekijöiltä ja yhteisöltä, Flathubin tarkistamia ja hiekkalaatikossa toimivia</translation>
+        </message>
+        <message>
+            <source>Wild OS itself, the apps we make and their updates</source>
+            <translation>Itse Wild OS, tekemämme sovellukset ja niiden päivitykset</translation>
+        </message>
+        <message>
+            <source>The system Wild OS is built on, and thousands of apps tested with it</source>
+            <translation>Järjestelmä, jonka päälle Wild OS on rakennettu, ja tuhansia sen kanssa testattuja sovelluksia</translation>
+        </message>
+        <message>
+            <source>Only secure addresses can be added. They start with https://.</source>
+            <translation>Vain suojatut osoitteet voi lisätä. Ne alkavat tekstillä https://.</translation>
+        </message>
+        <message>
+            <source>Couldn't download the source's details from %1. Check you're online and the address is right.</source>
+            <translation>Lähteen tietoja ei voitu ladata osoitteesta %1. Tarkista, että olet verkossa ja että osoite on oikein.</translation>
+        </message>
+        <message>
+            <source>This file can't be read. It may have been moved, or be only partly downloaded.</source>
+            <translation>Tätä tiedostoa ei voi lukea. Se on voitu siirtää tai ladata vain osittain.</translation>
+        </message>
+        <message>
+            <source>This isn't a source of apps the Store can read. A source's file ends in .flatpakrepo.</source>
+            <translation>Tämä ei ole sovelluslähde, jota Store osaa lukea. Lähteen tiedoston pääte on .flatpakrepo.</translation>
+        </message>
+        <message>
+            <source>Flathub is already set up. Every app on it is in the Store.</source>
+            <translation>Flathub on jo otettu käyttöön. Kaikki sen sovellukset ovat Storessa.</translation>
+        </message>
+        <message>
+            <source>%1 doesn't use a secure connection, so it can't be added.</source>
+            <translation>Lähde %1 ei käytä suojattua yhteyttä, joten sitä ei voi lisätä.</translation>
+        </message>
+        <message>
+            <source>%1 doesn't sign its apps, so it can't be added. Wild OS only adds sources that do.</source>
+            <translation>Lähde %1 ei allekirjoita sovelluksiaan, joten sitä ei voi lisätä. Wild OS lisää vain lähteitä, jotka allekirjoittavat.</translation>
+        </message>
+        <message>
+            <source>%1 is already a source.</source>
+            <translation>Lähde %1 on jo lisätty.</translation>
         </message>
     </context>
     <context>

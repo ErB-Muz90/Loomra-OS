@@ -255,7 +255,27 @@
         </message>
         <message>
             <source>We recommend a different version</source>
-            <translation type="unfinished" />
+            <translation>Vi anbefaler en annen versjon</translation>
+        </message>
+        <message>
+            <source>Installing the sandboxed version, from %1</source>
+            <translation>Installerer versjonen i sandkasse, fra %1</translation>
+        </message>
+        <message>
+            <source>Installed from %1</source>
+            <translation>Installert fra %1</translation>
+        </message>
+        <message>
+            <source>From %1</source>
+            <translation>Fra %1</translation>
+        </message>
+        <message>
+            <source>%1 is in %2 sources. Each has its own version, and updates come from the one you install it from.</source>
+            <translation>%1 finnes i %2 kilder. Hver kilde har sin egen versjon, og oppdateringer kommer fra den du installerer fra.</translation>
+        </message>
+        <message>
+            <source>Install from %1 instead</source>
+            <translation>Installer fra %1 i stedet</translation>
         </message>
     </context>
     <context>
@@ -955,6 +975,30 @@ Behold alt du gjør.</translation>
             <source>Flathub is not available right now.</source>
             <translation>Flathub er ikke tilgjengelig akkurat nå.</translation>
         </message>
+        <message>
+            <source>%1 isn't signed with the key in its file, so it wasn't added.</source>
+            <translation>%1 er ikke signert med nøkkelen i filen sin, så den ble ikke lagt til.</translation>
+        </message>
+        <message>
+            <source>Couldn't reach %1, so it wasn't added. Check you're online and the address is right.</source>
+            <translation>Kunne ikke nå %1, så den ble ikke lagt til. Sjekk at du er på nett og at adressen stemmer.</translation>
+        </message>
+        <message>
+            <source>%1 is already a source.</source>
+            <translation>%1 er allerede en kilde.</translation>
+        </message>
+        <message>
+            <source>%1 couldn't be added. Its file may be out of date.</source>
+            <translation>%1 kunne ikke legges til. Filen kan være utdatert.</translation>
+        </message>
+        <message>
+            <source>Flatpak isn't working right now, so nothing was added.</source>
+            <translation>Flatpak fungerer ikke akkurat nå, så ingenting ble lagt til.</translation>
+        </message>
+        <message>
+            <source>The source couldn't be removed. Try again in a moment.</source>
+            <translation>Kilden kunne ikke fjernes. Prøv på nytt om et øyeblikk.</translation>
+        </message>
     </context>
     <context>
         <name>LibraryPage</name>
@@ -1083,23 +1127,23 @@ Behold alt du gjør.</translation>
         </message>
         <message>
             <source>It would replace a part of Wild OS that other parts need, so it can't be installed. Look for the app in the Store instead.</source>
-            <translation type="unfinished" />
+            <translation>Den ville erstattet en del av Wild OS som andre deler trenger, så den kan ikke installeres. Se etter appen i Store i stedet.</translation>
         </message>
         <message>
             <source>It would replace %1, a part of Wild OS that other parts need, so it can't be installed. Look for the app in the Store instead.</source>
-            <translation type="unfinished" />
+            <translation>Den ville erstattet %1, en del av Wild OS som andre deler trenger, så den kan ikke installeres. Se etter appen i Store i stedet.</translation>
         </message>
         <message>
             <source>Flathub is already set up. Every app on it is in the Store.</source>
             <translation>Flathub er allerede satt opp. Alle appene der finnes i Store.</translation>
         </message>
         <message>
-            <source>This file adds %1 as a place to get apps from. The Store gets apps from Flathub only, so it doesn't add other places. To install an app from there, open that app's .flatpakref file instead.</source>
-            <translation>Denne filen legger til %1 som et sted å hente apper fra. Store henter bare apper fra Flathub, så den legger ikke til andre steder. Åpne heller appens .flatpakref-fil for å installere en app derfra.</translation>
-        </message>
-        <message>
             <source>The file couldn't be downloaded from %1. Check your connection and try again.</source>
             <translation>Filen kunne ikke lastes ned fra %1. Sjekk tilkoblingen og prøv igjen.</translation>
+        </message>
+        <message>
+            <source>This file adds %1 as a place to get apps from. Add it in the Store's Settings, under Sources.</source>
+            <translation>Denne filen legger til %1 som et sted å hente apper fra. Legg den til i Innstillinger i Store, under Kilder.</translation>
         </message>
     </context>
     <context>
@@ -1222,15 +1266,19 @@ Behold alt du gjør.</translation>
         </message>
         <message>
             <source>Close navigation</source>
-            <translation type="unfinished" />
+            <translation>Lukk navigasjonen</translation>
         </message>
         <message>
             <source>Open navigation</source>
-            <translation type="unfinished" />
+            <translation>Åpne navigasjonen</translation>
         </message>
         <message>
             <source>Open the download page</source>
-            <translation type="unfinished" />
+            <translation>Åpne nedlastingssiden</translation>
+        </message>
+        <message>
+            <source>Settings</source>
+            <translation>Innstillinger</translation>
         </message>
     </context>
     <context>
@@ -1284,7 +1332,7 @@ Behold alt du gjør.</translation>
         </message>
         <message>
             <source>Installing this app would remove a part of Wild OS that other parts need, so it wasn't installed.</source>
-            <translation type="unfinished" />
+            <translation>Å installere denne appen ville fjernet en del av Wild OS som andre deler trenger, så den ble ikke installert.</translation>
         </message>
     </context>
     <context>
@@ -1343,6 +1391,220 @@ Behold alt du gjør.</translation>
         <message>
             <source>More results</source>
             <translation>Flere resultater</translation>
+        </message>
+    </context>
+    <context>
+        <name>SettingsPage</name>
+        <message>
+            <source>1 app</source>
+            <translation>1 app</translation>
+        </message>
+        <message>
+            <source>%1 apps</source>
+            <translation>%1 apper</translation>
+        </message>
+        <message>
+            <source>Settings</source>
+            <translation>Innstillinger</translation>
+        </message>
+        <message>
+            <source>Sources</source>
+            <translation>Kilder</translation>
+        </message>
+        <message>
+            <source>Where the Store gets apps from. An app that's in more than one source installs from Flathub unless you pick another on its page.</source>
+            <translation>Hvor Store henter apper fra. En app som finnes i mer enn én kilde, installeres fra Flathub med mindre du velger en annen på siden til appen.</translation>
+        </message>
+        <message>
+            <source>Working on it</source>
+            <translation>Jobber med det</translation>
+        </message>
+        <message>
+            <source>Off. Apps installed from here don't get updates.</source>
+            <translation>Av. Apper installert herfra får ikke oppdateringer.</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <translation>Av</translation>
+        </message>
+        <message>
+            <source>%1 only from here</source>
+            <translation>%1 bare herfra</translation>
+        </message>
+        <message>
+            <source>%1 installed</source>
+            <translation>%1 installert</translation>
+        </message>
+        <message>
+            <source>Managed by Wild OS</source>
+            <translation>Administreres av Wild OS</translation>
+        </message>
+        <message>
+            <source>Remove</source>
+            <translation>Fjern</translation>
+        </message>
+        <message>
+            <source>Remove %1</source>
+            <translation>Fjern %1</translation>
+        </message>
+        <message>
+            <source>The Store's own apps come from Flathub, so it stays on</source>
+            <translation>Stores egne apper kommer fra Flathub, så den er alltid på</translation>
+        </message>
+        <message>
+            <source>Add a source</source>
+            <translation>Legg til en kilde</translation>
+        </message>
+        <message>
+            <source>Some apps, and test versions of others, come from places other than Flathub. Paste the address of the source's .flatpakrepo file, or open one you've downloaded.</source>
+            <translation>Noen apper, og testversjoner av andre, kommer fra andre steder enn Flathub. Lim inn adressen til kildens .flatpakrepo-fil, eller åpne en du har lastet ned.</translation>
+        </message>
+        <message>
+            <source>Address of the source</source>
+            <translation>Adressen til kilden</translation>
+        </message>
+        <message>
+            <source>Add</source>
+            <translation>Legg til</translation>
+        </message>
+        <message>
+            <source>Open a file</source>
+            <translation>Åpne en fil</translation>
+        </message>
+        <message>
+            <source>%1 was added. Its apps are in the Store now.</source>
+            <translation>%1 ble lagt til. Appene derfra er nå i Store.</translation>
+        </message>
+        <message>
+            <source>Suggested</source>
+            <translation>Foreslått</translation>
+        </message>
+        <message>
+            <source>Test versions of apps before they reach Flathub. Newer, and more likely to have problems.</source>
+            <translation>Testversjoner av apper før de kommer til Flathub. Nyere, og mer sannsynlig å ha problemer.</translation>
+        </message>
+        <message>
+            <source>Add Flathub Beta</source>
+            <translation>Legg til Flathub Beta</translation>
+        </message>
+        <message>
+            <source>Package repositories, such as PPAs, can't be added here. They can stop Wild OS from updating.</source>
+            <translation>Pakkelagre, for eksempel PPA-er, kan ikke legges til her. De kan hindre Wild OS i å oppdatere seg.</translation>
+        </message>
+        <message>
+            <source>Open a source</source>
+            <translation>Åpne en kilde</translation>
+        </message>
+        <message>
+            <source>Flatpak sources (*.flatpakrepo)</source>
+            <translation>Flatpak-kilder (*.flatpakrepo)</translation>
+        </message>
+        <message>
+            <source>All files (*)</source>
+            <translation>Alle filer (*)</translation>
+        </message>
+        <message>
+            <source>Add %1 as a source?</source>
+            <translation>Legge til %1 som kilde?</translation>
+        </message>
+        <message>
+            <source>Address</source>
+            <translation>Adresse</translation>
+        </message>
+        <message>
+            <source>Website</source>
+            <translation>Nettsted</translation>
+        </message>
+        <message>
+            <source>Its signing key will be trusted, so apps from it install without asking again.</source>
+            <translation>Signeringsnøkkelen blir stolt på, så apper derfra installeres uten at du må godkjenne på nytt.</translation>
+        </message>
+        <message>
+            <source>Apps from here aren't checked by Wild OS. Only add sources you trust.</source>
+            <translation>Apper herfra blir ikke sjekket av Wild OS. Legg bare til kilder du stoler på.</translation>
+        </message>
+        <message>
+            <source>Add source</source>
+            <translation>Legg til kilde</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Avbryt</translation>
+        </message>
+        <message>
+            <source>Remove %1?</source>
+            <translation>Fjerne %1?</translation>
+        </message>
+        <message>
+            <source>The app you installed from %1 stays on this PC, but it stops getting updates. You can uninstall it as well.</source>
+            <translation>Appen du installerte fra %1, blir værende på denne PC-en, men får ikke flere oppdateringer. Du kan avinstallere den også.</translation>
+        </message>
+        <message>
+            <source>The %1 apps you installed from %2 stay on this PC, but they stop getting updates. You can uninstall them as well.</source>
+            <translation>De %1 appene du installerte fra %2, blir værende på denne PC-en, men får ikke flere oppdateringer. Du kan avinstallere dem også.</translation>
+        </message>
+        <message>
+            <source>Its apps leave the Store. You can add it again at any time.</source>
+            <translation>Appene derfra forsvinner fra Store. Du kan legge den til igjen når som helst.</translation>
+        </message>
+        <message>
+            <source>Remove and keep apps</source>
+            <translation>Fjern og behold apper</translation>
+        </message>
+        <message>
+            <source>Remove and uninstall the app</source>
+            <translation>Fjern og avinstaller appen</translation>
+        </message>
+        <message>
+            <source>Remove and uninstall apps</source>
+            <translation>Fjern og avinstaller apper</translation>
+        </message>
+    </context>
+    <context>
+        <name>Sources</name>
+        <message>
+            <source>Apps from their makers and the community, checked by Flathub and run in a sandbox</source>
+            <translation>Apper fra utviklerne selv og fellesskapet, sjekket av Flathub og kjørt i en sandkasse</translation>
+        </message>
+        <message>
+            <source>Wild OS itself, the apps we make and their updates</source>
+            <translation>Selve Wild OS, appene vi lager og oppdateringene deres</translation>
+        </message>
+        <message>
+            <source>The system Wild OS is built on, and thousands of apps tested with it</source>
+            <translation>Systemet Wild OS bygger på, og tusenvis av apper testet med det</translation>
+        </message>
+        <message>
+            <source>Only secure addresses can be added. They start with https://.</source>
+            <translation>Bare sikre adresser kan legges til. De starter med https://.</translation>
+        </message>
+        <message>
+            <source>Couldn't download the source's details from %1. Check you're online and the address is right.</source>
+            <translation>Kunne ikke laste ned detaljene om kilden fra %1. Sjekk at du er på nett og at adressen stemmer.</translation>
+        </message>
+        <message>
+            <source>This file can't be read. It may have been moved, or be only partly downloaded.</source>
+            <translation>Denne filen kan ikke leses. Den kan ha blitt flyttet eller bare delvis lastet ned.</translation>
+        </message>
+        <message>
+            <source>This isn't a source of apps the Store can read. A source's file ends in .flatpakrepo.</source>
+            <translation>Dette er ikke en appkilde Store kan lese. Filen til en kilde ender på .flatpakrepo.</translation>
+        </message>
+        <message>
+            <source>Flathub is already set up. Every app on it is in the Store.</source>
+            <translation>Flathub er allerede satt opp. Alle appene der er i Store.</translation>
+        </message>
+        <message>
+            <source>%1 doesn't use a secure connection, so it can't be added.</source>
+            <translation>%1 bruker ikke en sikker tilkobling, så den kan ikke legges til.</translation>
+        </message>
+        <message>
+            <source>%1 doesn't sign its apps, so it can't be added. Wild OS only adds sources that do.</source>
+            <translation>%1 signerer ikke appene sine, så den kan ikke legges til. Wild OS legger bare til kilder som gjør det.</translation>
+        </message>
+        <message>
+            <source>%1 is already a source.</source>
+            <translation>%1 er allerede en kilde.</translation>
         </message>
     </context>
     <context>

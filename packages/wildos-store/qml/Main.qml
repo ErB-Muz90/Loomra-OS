@@ -55,7 +55,7 @@ UI.AppWindow {
     title: "Store"
     deep: true
 
-    readonly property var sections: ["discover", "wildos", "swap", "create", "work", "play", "develop", "categories", "windowsapps", "updates", "library"]
+    readonly property var sections: ["discover", "wildos", "swap", "create", "work", "play", "develop", "categories", "windowsapps", "updates", "library", "settings"]
     // Names other parts of Wild OS, the command line and D-Bus may still
     // use for the pages these replaced.
     readonly property var aliases: ({ home: "discover", installed: "library", windows: "swap" })
@@ -75,6 +75,7 @@ UI.AppWindow {
         case "windowsapps": return qsTr("Windows apps");
         case "updates": return qsTr("Updates");
         case "library": return qsTr("Library");
+        case "settings": return qsTr("Settings");
         case "search": return qsTr("Search");
         case "app": {
             const a = Catalog.app(entry.arg);
@@ -106,6 +107,7 @@ UI.AppWindow {
             windowsapps: "pages/WindowsAppsPage.qml",
             updates: "pages/UpdatesPage.qml",
             library: "pages/LibraryPage.qml",
+            settings: "pages/SettingsPage.qml",
             search: "pages/SearchPage.qml",
             app: "pages/AppPage.qml",
             file: "pages/FilePage.qml"
@@ -136,6 +138,15 @@ UI.AppWindow {
 
     function openApp(key) {
         open("app", key);
+    }
+
+    // Settings, with the confirmation for adding the source a .flatpakrepo
+    // file or link describes.
+    function openSource(address) {
+        open("settings");
+        if (pageLoader.item && pageLoader.item.addFrom) {
+            pageLoader.item.addFrom(address);
+        }
     }
 
     // Get on a Flathub app whose choices are known asks first
@@ -267,6 +278,13 @@ UI.AppWindow {
     // comes as page "file" with its path in app, and needs no catalogue.
     function openTarget(app, text, page) {
         if (page === "file") {
+            // A .flatpakrepo for a source other than Flathub opens Settings,
+            // where it can be added.
+            if (Sources.isSourceFile(app)) {
+                openSource(app);
+                targetHandled = true;
+                return;
+            }
             // A .flatpakref for a Flathub app, such as the one Flathub's
             // Install button hands over, opens that app's page with Install
             // ready. One the catalogue doesn't know yet gets the file's own
@@ -648,6 +666,14 @@ UI.AppWindow {
                     working: Catalog.workingCount > 0
                     current: root.current.section === "library"
                     onClicked: root.open("library")
+                }
+
+                NavItem {
+                    compact: root.navCompact && !root.navOpen
+                    iconName: "menu-settings"
+                    text: qsTr("Settings")
+                    current: root.current.section === "settings"
+                    onClicked: root.open("settings")
                 }
             }
         }

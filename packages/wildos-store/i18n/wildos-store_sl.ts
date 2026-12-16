@@ -255,7 +255,27 @@
         </message>
         <message>
             <source>We recommend a different version</source>
-            <translation type="unfinished" />
+            <translation>Priporočamo drugo različico</translation>
+        </message>
+        <message>
+            <source>Installing the sandboxed version, from %1</source>
+            <translation>Nameščanje različice v peskovniku, iz %1</translation>
+        </message>
+        <message>
+            <source>Installed from %1</source>
+            <translation>Nameščeno iz %1</translation>
+        </message>
+        <message>
+            <source>From %1</source>
+            <translation>Iz %1</translation>
+        </message>
+        <message>
+            <source>%1 is in %2 sources. Each has its own version, and updates come from the one you install it from.</source>
+            <translation>%1 je v %2 virih. Vsak ima svojo različico, posodobitve pa prihajajo iz vira, iz katerega ste jo namestili.</translation>
+        </message>
+        <message>
+            <source>Install from %1 instead</source>
+            <translation>Namesto tega namesti iz %1</translation>
         </message>
     </context>
     <context>
@@ -955,6 +975,30 @@ Obdržite vse, kar počnete.</translation>
             <source>Flathub is not available right now.</source>
             <translation>Flathub trenutno ni na voljo.</translation>
         </message>
+        <message>
+            <source>%1 isn't signed with the key in its file, so it wasn't added.</source>
+            <translation>Vir %1 ni podpisan s ključem iz svoje datoteke, zato ni bil dodan.</translation>
+        </message>
+        <message>
+            <source>Couldn't reach %1, so it wasn't added. Check you're online and the address is right.</source>
+            <translation>Vira %1 ni bilo mogoče doseči, zato ni bil dodan. Preverite, ali ste povezani v splet in ali je naslov pravilen.</translation>
+        </message>
+        <message>
+            <source>%1 is already a source.</source>
+            <translation>Vir %1 je že dodan.</translation>
+        </message>
+        <message>
+            <source>%1 couldn't be added. Its file may be out of date.</source>
+            <translation>Vira %1 ni bilo mogoče dodati. Njegova datoteka je morda zastarela.</translation>
+        </message>
+        <message>
+            <source>Flatpak isn't working right now, so nothing was added.</source>
+            <translation>Flatpak trenutno ne deluje, zato ni bilo nič dodano.</translation>
+        </message>
+        <message>
+            <source>The source couldn't be removed. Try again in a moment.</source>
+            <translation>Vira ni bilo mogoče odstraniti. Poskusite znova čez trenutek.</translation>
+        </message>
     </context>
     <context>
         <name>LibraryPage</name>
@@ -1083,23 +1127,23 @@ Obdržite vse, kar počnete.</translation>
         </message>
         <message>
             <source>It would replace a part of Wild OS that other parts need, so it can't be installed. Look for the app in the Store instead.</source>
-            <translation type="unfinished" />
+            <translation>Nadomestilo bi del sistema Wild OS, ki ga potrebujejo drugi deli, zato ga ni mogoče namestiti. Aplikacijo raje poiščite v trgovini Store.</translation>
         </message>
         <message>
             <source>It would replace %1, a part of Wild OS that other parts need, so it can't be installed. Look for the app in the Store instead.</source>
-            <translation type="unfinished" />
+            <translation>Nadomestilo bi %1, del sistema Wild OS, ki ga potrebujejo drugi deli, zato ga ni mogoče namestiti. Aplikacijo raje poiščite v trgovini Store.</translation>
         </message>
         <message>
             <source>Flathub is already set up. Every app on it is in the Store.</source>
             <translation>Flathub je že nastavljen. Vsaka aplikacija z njega je v Storu.</translation>
         </message>
         <message>
-            <source>This file adds %1 as a place to get apps from. The Store gets apps from Flathub only, so it doesn't add other places. To install an app from there, open that app's .flatpakref file instead.</source>
-            <translation>Ta datoteka doda %1 kot mesto za pridobivanje aplikacij. Store pridobiva aplikacije samo s Flathuba, zato drugih mest ne dodaja. Če želite od tam namestiti aplikacijo, raje odprite datoteko .flatpakref te aplikacije.</translation>
-        </message>
-        <message>
             <source>The file couldn't be downloaded from %1. Check your connection and try again.</source>
             <translation>Datoteke ni bilo mogoče prenesti s %1. Preverite povezavo in poskusite znova.</translation>
+        </message>
+        <message>
+            <source>This file adds %1 as a place to get apps from. Add it in the Store's Settings, under Sources.</source>
+            <translation>Ta datoteka doda %1 kot mesto, od koder lahko dobite aplikacije. Dodajte ga v Nastavitvah trgovine Store, v razdelku Viri.</translation>
         </message>
     </context>
     <context>
@@ -1222,15 +1266,19 @@ Obdržite vse, kar počnete.</translation>
         </message>
         <message>
             <source>Close navigation</source>
-            <translation type="unfinished" />
+            <translation>Zapri krmarjenje</translation>
         </message>
         <message>
             <source>Open navigation</source>
-            <translation type="unfinished" />
+            <translation>Odpri krmarjenje</translation>
         </message>
         <message>
             <source>Open the download page</source>
-            <translation type="unfinished" />
+            <translation>Odpri stran za prenos</translation>
+        </message>
+        <message>
+            <source>Settings</source>
+            <translation>Nastavitve</translation>
         </message>
     </context>
     <context>
@@ -1284,7 +1332,7 @@ Obdržite vse, kar počnete.</translation>
         </message>
         <message>
             <source>Installing this app would remove a part of Wild OS that other parts need, so it wasn't installed.</source>
-            <translation type="unfinished" />
+            <translation>Z namestitvijo te aplikacije bi odstranili del sistema Wild OS, ki ga potrebujejo drugi deli, zato ni bila nameščena.</translation>
         </message>
     </context>
     <context>
@@ -1343,6 +1391,220 @@ Obdržite vse, kar počnete.</translation>
         <message>
             <source>More results</source>
             <translation>Več rezultatov</translation>
+        </message>
+    </context>
+    <context>
+        <name>SettingsPage</name>
+        <message>
+            <source>1 app</source>
+            <translation>1 aplikacija</translation>
+        </message>
+        <message>
+            <source>%1 apps</source>
+            <translation>Aplikacij: %1</translation>
+        </message>
+        <message>
+            <source>Settings</source>
+            <translation>Nastavitve</translation>
+        </message>
+        <message>
+            <source>Sources</source>
+            <translation>Viri</translation>
+        </message>
+        <message>
+            <source>Where the Store gets apps from. An app that's in more than one source installs from Flathub unless you pick another on its page.</source>
+            <translation>Od koder Store dobiva aplikacije. Aplikacija, ki je v več virih, se namesti s Flathuba, razen če na njeni strani izberete drugega.</translation>
+        </message>
+        <message>
+            <source>Working on it</source>
+            <translation>V teku</translation>
+        </message>
+        <message>
+            <source>Off. Apps installed from here don't get updates.</source>
+            <translation>Izklopljeno. Aplikacije, nameščene od tu, se ne posodabljajo.</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <translation>Izklopljeno</translation>
+        </message>
+        <message>
+            <source>%1 only from here</source>
+            <translation>Samo od tu: %1</translation>
+        </message>
+        <message>
+            <source>%1 installed</source>
+            <translation>Nameščeno: %1</translation>
+        </message>
+        <message>
+            <source>Managed by Wild OS</source>
+            <translation>Upravlja Wild OS</translation>
+        </message>
+        <message>
+            <source>Remove</source>
+            <translation>Odstrani vir</translation>
+        </message>
+        <message>
+            <source>Remove %1</source>
+            <translation>Odstrani %1</translation>
+        </message>
+        <message>
+            <source>The Store's own apps come from Flathub, so it stays on</source>
+            <translation>Lastne aplikacije trgovine Store prihajajo s Flathuba, zato ostane vklopljen</translation>
+        </message>
+        <message>
+            <source>Add a source</source>
+            <translation>Dodaj vir</translation>
+        </message>
+        <message>
+            <source>Some apps, and test versions of others, come from places other than Flathub. Paste the address of the source's .flatpakrepo file, or open one you've downloaded.</source>
+            <translation>Nekatere aplikacije in testne različice drugih prihajajo iz drugih krajev kot Flathub. Prilepite naslov datoteke .flatpakrepo vira ali odprite preneseno datoteko.</translation>
+        </message>
+        <message>
+            <source>Address of the source</source>
+            <translation>Naslov vira</translation>
+        </message>
+        <message>
+            <source>Add</source>
+            <translation>Dodaj</translation>
+        </message>
+        <message>
+            <source>Open a file</source>
+            <translation>Odpri datoteko</translation>
+        </message>
+        <message>
+            <source>%1 was added. Its apps are in the Store now.</source>
+            <translation>Vir %1 je bil dodan. Njegove aplikacije so zdaj v trgovini Store.</translation>
+        </message>
+        <message>
+            <source>Suggested</source>
+            <translation>Predlagano</translation>
+        </message>
+        <message>
+            <source>Test versions of apps before they reach Flathub. Newer, and more likely to have problems.</source>
+            <translation>Testne različice aplikacij, preden pridejo na Flathub. Novejše, a z več možnostmi za težave.</translation>
+        </message>
+        <message>
+            <source>Add Flathub Beta</source>
+            <translation>Dodaj Flathub Beta</translation>
+        </message>
+        <message>
+            <source>Package repositories, such as PPAs, can't be added here. They can stop Wild OS from updating.</source>
+            <translation>Skladišč paketov, kot so PPA, tu ni mogoče dodati. Lahko preprečijo posodabljanje sistema Wild OS.</translation>
+        </message>
+        <message>
+            <source>Open a source</source>
+            <translation>Odpri vir</translation>
+        </message>
+        <message>
+            <source>Flatpak sources (*.flatpakrepo)</source>
+            <translation>Viri Flatpak (*.flatpakrepo)</translation>
+        </message>
+        <message>
+            <source>All files (*)</source>
+            <translation>Vse datoteke (*)</translation>
+        </message>
+        <message>
+            <source>Add %1 as a source?</source>
+            <translation>Želite dodati %1 kot vir?</translation>
+        </message>
+        <message>
+            <source>Address</source>
+            <translation>Naslov</translation>
+        </message>
+        <message>
+            <source>Website</source>
+            <translation>Spletno mesto</translation>
+        </message>
+        <message>
+            <source>Its signing key will be trusted, so apps from it install without asking again.</source>
+            <translation>Njegovemu podpisnemu ključu bo zaupano, zato se bodo aplikacije iz njega namestile brez ponovnega spraševanja.</translation>
+        </message>
+        <message>
+            <source>Apps from here aren't checked by Wild OS. Only add sources you trust.</source>
+            <translation>Aplikacij od tu Wild OS ne preverja. Dodajajte samo vire, ki jim zaupate.</translation>
+        </message>
+        <message>
+            <source>Add source</source>
+            <translation>Dodaj vir</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Prekliči</translation>
+        </message>
+        <message>
+            <source>Remove %1?</source>
+            <translation>Želite odstraniti %1?</translation>
+        </message>
+        <message>
+            <source>The app you installed from %1 stays on this PC, but it stops getting updates. You can uninstall it as well.</source>
+            <translation>Aplikacija, ki ste jo namestili iz vira %1, ostane v tem računalniku, vendar se ne posodablja več. Lahko jo tudi odstranite.</translation>
+        </message>
+        <message>
+            <source>The %1 apps you installed from %2 stay on this PC, but they stop getting updates. You can uninstall them as well.</source>
+            <translation>Aplikacije (%1), ki ste jih namestili iz vira %2, ostanejo v tem računalniku, vendar se ne posodabljajo več. Lahko jih tudi odstranite.</translation>
+        </message>
+        <message>
+            <source>Its apps leave the Store. You can add it again at any time.</source>
+            <translation>Njegove aplikacije izginejo iz trgovine Store. Dodate ga lahko kadar koli znova.</translation>
+        </message>
+        <message>
+            <source>Remove and keep apps</source>
+            <translation>Odstrani vir in obdrži aplikacije</translation>
+        </message>
+        <message>
+            <source>Remove and uninstall the app</source>
+            <translation>Odstrani vir in aplikacijo</translation>
+        </message>
+        <message>
+            <source>Remove and uninstall apps</source>
+            <translation>Odstrani vir in aplikacije</translation>
+        </message>
+    </context>
+    <context>
+        <name>Sources</name>
+        <message>
+            <source>Apps from their makers and the community, checked by Flathub and run in a sandbox</source>
+            <translation>Aplikacije njihovih ustvarjalcev in skupnosti, ki jih preveri Flathub in se izvajajo v peskovniku</translation>
+        </message>
+        <message>
+            <source>Wild OS itself, the apps we make and their updates</source>
+            <translation>Sam sistem Wild OS, aplikacije, ki jih izdelujemo, in njihove posodobitve</translation>
+        </message>
+        <message>
+            <source>The system Wild OS is built on, and thousands of apps tested with it</source>
+            <translation>Sistem, na katerem temelji Wild OS, in tisoči aplikacij, preizkušenih z njim</translation>
+        </message>
+        <message>
+            <source>Only secure addresses can be added. They start with https://.</source>
+            <translation>Dodate lahko samo varne naslove. Začnejo se s https://.</translation>
+        </message>
+        <message>
+            <source>Couldn't download the source's details from %1. Check you're online and the address is right.</source>
+            <translation>Podrobnosti vira ni bilo mogoče prenesti iz %1. Preverite, ali ste povezani v splet in ali je naslov pravilen.</translation>
+        </message>
+        <message>
+            <source>This file can't be read. It may have been moved, or be only partly downloaded.</source>
+            <translation>Te datoteke ni mogoče prebrati. Morda je bila premaknjena ali pa je prenesena le delno.</translation>
+        </message>
+        <message>
+            <source>This isn't a source of apps the Store can read. A source's file ends in .flatpakrepo.</source>
+            <translation>To ni vir aplikacij, ki ga Store zna prebrati. Datoteka vira se konča s .flatpakrepo.</translation>
+        </message>
+        <message>
+            <source>Flathub is already set up. Every app on it is in the Store.</source>
+            <translation>Flathub je že nastavljen. Vsaka aplikacija z njega je v Storu.</translation>
+        </message>
+        <message>
+            <source>%1 doesn't use a secure connection, so it can't be added.</source>
+            <translation>%1 ne uporablja varne povezave, zato ga ni mogoče dodati.</translation>
+        </message>
+        <message>
+            <source>%1 doesn't sign its apps, so it can't be added. Wild OS only adds sources that do.</source>
+            <translation>%1 ne podpisuje svojih aplikacij, zato ga ni mogoče dodati. Wild OS dodaja samo vire, ki jih podpisujejo.</translation>
+        </message>
+        <message>
+            <source>%1 is already a source.</source>
+            <translation>Vir %1 je že dodan.</translation>
         </message>
     </context>
     <context>

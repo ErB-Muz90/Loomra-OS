@@ -1,6 +1,7 @@
 #pragma once
 
 #include <QObject>
+#include <QUrl>
 #include <QQmlEngine>
 #include <QStringList>
 #include <QTemporaryDir>
@@ -117,6 +118,11 @@ public:
     static QString flathubApp(const QString &path);
     // A local .flatpakrepo for Flathub itself.
     static bool isFlathubRepo(const QString &path);
+    // A local .flatpakrepo, whichever source it adds.
+    static bool isRepoFile(const QString &path);
+    // Flathub's own repository, which the Store sets up itself. Its beta
+    // repository is another source.
+    static bool isFlathubAddress(const QUrl &url);
 
 Q_SIGNALS:
     void pathChanged();

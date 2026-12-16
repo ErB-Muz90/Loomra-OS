@@ -42,6 +42,13 @@ class StoreApp : public QObject
     Q_PROPERTY(bool hasApt READ hasApt NOTIFY dataChanged)
 
     Q_PROPERTY(QString source READ source NOTIFY stateChanged)
+    // The Flatpak sources that have the app, each {name, title}, Flathub
+    // first; the one it installs from or came from; and whether this PC
+    // has any source but Flathub, which is when the page names it.
+    Q_PROPERTY(QVariantList flatpakSources READ flatpakSources NOTIFY stateChanged)
+    Q_PROPERTY(QString remote READ remote NOTIFY stateChanged)
+    Q_PROPERTY(QString remoteTitle READ remoteTitle NOTIFY stateChanged)
+    Q_PROPERTY(bool otherSources READ otherSources NOTIFY stateChanged)
     Q_PROPERTY(bool installed READ isInstalled NOTIFY stateChanged)
     Q_PROPERTY(bool updateAvailable READ updateAvailable NOTIFY stateChanged)
     Q_PROPERTY(bool busy READ isBusy NOTIFY stateChanged)
@@ -127,6 +134,10 @@ public:
     bool hasApt() const;
 
     QString source() const;
+    QVariantList flatpakSources() const;
+    QString remote() const;
+    QString remoteTitle() const;
+    bool otherSources() const;
     bool isInstalled() const;
     bool updateAvailable() const;
     bool isBusy() const;
@@ -178,6 +189,7 @@ public:
     Q_INVOKABLE void update();
     Q_INVOKABLE bool open();
     Q_INVOKABLE void useSource(const QString &source);
+    Q_INVOKABLE void useRemote(const QString &remote);
     Q_INVOKABLE void loadDetails();
     Q_INVOKABLE void setPermission(const QString &token, bool allowed);
     Q_INVOKABLE void clearError();

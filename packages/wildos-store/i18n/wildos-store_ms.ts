@@ -255,7 +255,27 @@
         </message>
         <message>
             <source>We recommend a different version</source>
-            <translation type="unfinished" />
+            <translation>Kami mengesyorkan versi lain</translation>
+        </message>
+        <message>
+            <source>Installing the sandboxed version, from %1</source>
+            <translation>Memasang versi dalam kotak pasir daripada %1</translation>
+        </message>
+        <message>
+            <source>Installed from %1</source>
+            <translation>Dipasang daripada %1</translation>
+        </message>
+        <message>
+            <source>From %1</source>
+            <translation>Daripada %1</translation>
+        </message>
+        <message>
+            <source>%1 is in %2 sources. Each has its own version, and updates come from the one you install it from.</source>
+            <translation>%1 terdapat dalam %2 sumber. Setiap sumber mempunyai versinya sendiri, dan kemas kini datang daripada sumber tempat anda memasangnya.</translation>
+        </message>
+        <message>
+            <source>Install from %1 instead</source>
+            <translation>Pasang daripada %1 sebaliknya</translation>
         </message>
     </context>
     <context>
@@ -955,6 +975,30 @@ Kekalkan semua yang anda lakukan.</translation>
             <source>Flathub is not available right now.</source>
             <translation>Flathub tidak tersedia sekarang.</translation>
         </message>
+        <message>
+            <source>%1 isn't signed with the key in its file, so it wasn't added.</source>
+            <translation>%1 tidak ditandatangani dengan kunci dalam failnya, jadi tidak ditambah.</translation>
+        </message>
+        <message>
+            <source>Couldn't reach %1, so it wasn't added. Check you're online and the address is right.</source>
+            <translation>Tidak dapat menyambung ke %1, jadi tidak ditambah. Semak sama ada anda dalam talian dan alamatnya betul.</translation>
+        </message>
+        <message>
+            <source>%1 is already a source.</source>
+            <translation>%1 sudah menjadi sumber.</translation>
+        </message>
+        <message>
+            <source>%1 couldn't be added. Its file may be out of date.</source>
+            <translation>%1 tidak dapat ditambah. Failnya mungkin sudah lapuk.</translation>
+        </message>
+        <message>
+            <source>Flatpak isn't working right now, so nothing was added.</source>
+            <translation>Flatpak tidak berfungsi sekarang, jadi tiada apa-apa yang ditambah.</translation>
+        </message>
+        <message>
+            <source>The source couldn't be removed. Try again in a moment.</source>
+            <translation>Sumber tidak dapat dialih keluar. Cuba lagi sebentar nanti.</translation>
+        </message>
     </context>
     <context>
         <name>LibraryPage</name>
@@ -1083,23 +1127,23 @@ Kekalkan semua yang anda lakukan.</translation>
         </message>
         <message>
             <source>It would replace a part of Wild OS that other parts need, so it can't be installed. Look for the app in the Store instead.</source>
-            <translation type="unfinished" />
+            <translation>Ia akan menggantikan satu bahagian Wild OS yang diperlukan oleh bahagian lain, jadi tidak boleh dipasang. Cari apl itu dalam Store.</translation>
         </message>
         <message>
             <source>It would replace %1, a part of Wild OS that other parts need, so it can't be installed. Look for the app in the Store instead.</source>
-            <translation type="unfinished" />
+            <translation>Ia akan menggantikan %1, satu bahagian Wild OS yang diperlukan oleh bahagian lain, jadi tidak boleh dipasang. Cari apl itu dalam Store.</translation>
         </message>
         <message>
             <source>Flathub is already set up. Every app on it is in the Store.</source>
             <translation>Flathub sudah disediakan. Setiap aplikasi di dalamnya ada dalam Store.</translation>
         </message>
         <message>
-            <source>This file adds %1 as a place to get apps from. The Store gets apps from Flathub only, so it doesn't add other places. To install an app from there, open that app's .flatpakref file instead.</source>
-            <translation>Fail ini menambah %1 sebagai tempat untuk mendapatkan aplikasi. Store hanya mendapatkan aplikasi daripada Flathub, jadi ia tidak menambah tempat lain. Untuk memasang aplikasi dari sana, buka fail .flatpakref aplikasi itu sebaliknya.</translation>
-        </message>
-        <message>
             <source>The file couldn't be downloaded from %1. Check your connection and try again.</source>
             <translation>Fail tidak dapat dimuat turun daripada %1. Semak sambungan anda dan cuba lagi.</translation>
+        </message>
+        <message>
+            <source>This file adds %1 as a place to get apps from. Add it in the Store's Settings, under Sources.</source>
+            <translation>Fail ini menambah %1 sebagai tempat untuk mendapatkan apl. Tambahkan dalam Tetapan Store, di bawah Sumber.</translation>
         </message>
     </context>
     <context>
@@ -1222,15 +1266,19 @@ Kekalkan semua yang anda lakukan.</translation>
         </message>
         <message>
             <source>Close navigation</source>
-            <translation type="unfinished" />
+            <translation>Tutup navigasi</translation>
         </message>
         <message>
             <source>Open navigation</source>
-            <translation type="unfinished" />
+            <translation>Buka navigasi</translation>
         </message>
         <message>
             <source>Open the download page</source>
-            <translation type="unfinished" />
+            <translation>Buka halaman muat turun</translation>
+        </message>
+        <message>
+            <source>Settings</source>
+            <translation>Tetapan</translation>
         </message>
     </context>
     <context>
@@ -1284,7 +1332,7 @@ Kekalkan semua yang anda lakukan.</translation>
         </message>
         <message>
             <source>Installing this app would remove a part of Wild OS that other parts need, so it wasn't installed.</source>
-            <translation type="unfinished" />
+            <translation>Memasang apl ini akan mengalih keluar satu bahagian Wild OS yang diperlukan oleh bahagian lain, jadi apl ini tidak dipasang.</translation>
         </message>
     </context>
     <context>
@@ -1343,6 +1391,220 @@ Kekalkan semua yang anda lakukan.</translation>
         <message>
             <source>More results</source>
             <translation>Lagi hasil</translation>
+        </message>
+    </context>
+    <context>
+        <name>SettingsPage</name>
+        <message>
+            <source>1 app</source>
+            <translation>1 apl</translation>
+        </message>
+        <message>
+            <source>%1 apps</source>
+            <translation>%1 apl</translation>
+        </message>
+        <message>
+            <source>Settings</source>
+            <translation>Tetapan</translation>
+        </message>
+        <message>
+            <source>Sources</source>
+            <translation>Sumber</translation>
+        </message>
+        <message>
+            <source>Where the Store gets apps from. An app that's in more than one source installs from Flathub unless you pick another on its page.</source>
+            <translation>Tempat Store mendapatkan apl. Apl yang terdapat dalam lebih daripada satu sumber dipasang daripada Flathub melainkan anda memilih sumber lain pada halamannya.</translation>
+        </message>
+        <message>
+            <source>Working on it</source>
+            <translation>Sedang diproses</translation>
+        </message>
+        <message>
+            <source>Off. Apps installed from here don't get updates.</source>
+            <translation>Mati. Apl yang dipasang dari sini tidak mendapat kemas kini.</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <translation>Mati</translation>
+        </message>
+        <message>
+            <source>%1 only from here</source>
+            <translation>%1 dari sini sahaja</translation>
+        </message>
+        <message>
+            <source>%1 installed</source>
+            <translation>%1 dipasang</translation>
+        </message>
+        <message>
+            <source>Managed by Wild OS</source>
+            <translation>Diuruskan oleh Wild OS</translation>
+        </message>
+        <message>
+            <source>Remove</source>
+            <translation>Alih keluar</translation>
+        </message>
+        <message>
+            <source>Remove %1</source>
+            <translation>Alih keluar %1</translation>
+        </message>
+        <message>
+            <source>The Store's own apps come from Flathub, so it stays on</source>
+            <translation>Apl Store sendiri datang daripada Flathub, jadi ia kekal hidup</translation>
+        </message>
+        <message>
+            <source>Add a source</source>
+            <translation>Tambah sumber</translation>
+        </message>
+        <message>
+            <source>Some apps, and test versions of others, come from places other than Flathub. Paste the address of the source's .flatpakrepo file, or open one you've downloaded.</source>
+            <translation>Sesetengah apl, dan versi ujian apl lain, datang dari tempat selain Flathub. Tampal alamat fail .flatpakrepo sumber itu, atau buka fail yang telah anda muat turun.</translation>
+        </message>
+        <message>
+            <source>Address of the source</source>
+            <translation>Alamat sumber</translation>
+        </message>
+        <message>
+            <source>Add</source>
+            <translation>Tambah</translation>
+        </message>
+        <message>
+            <source>Open a file</source>
+            <translation>Buka fail</translation>
+        </message>
+        <message>
+            <source>%1 was added. Its apps are in the Store now.</source>
+            <translation>%1 telah ditambah. Apl daripadanya kini ada dalam Store.</translation>
+        </message>
+        <message>
+            <source>Suggested</source>
+            <translation>Dicadangkan</translation>
+        </message>
+        <message>
+            <source>Test versions of apps before they reach Flathub. Newer, and more likely to have problems.</source>
+            <translation>Versi ujian apl sebelum sampai ke Flathub. Lebih baharu, tetapi lebih berkemungkinan bermasalah.</translation>
+        </message>
+        <message>
+            <source>Add Flathub Beta</source>
+            <translation>Tambah Flathub Beta</translation>
+        </message>
+        <message>
+            <source>Package repositories, such as PPAs, can't be added here. They can stop Wild OS from updating.</source>
+            <translation>Repositori pakej, seperti PPA, tidak boleh ditambah di sini. Ia boleh menghalang Wild OS daripada dikemas kini.</translation>
+        </message>
+        <message>
+            <source>Open a source</source>
+            <translation>Buka sumber</translation>
+        </message>
+        <message>
+            <source>Flatpak sources (*.flatpakrepo)</source>
+            <translation>Sumber Flatpak (*.flatpakrepo)</translation>
+        </message>
+        <message>
+            <source>All files (*)</source>
+            <translation>Semua fail (*)</translation>
+        </message>
+        <message>
+            <source>Add %1 as a source?</source>
+            <translation>Tambah %1 sebagai sumber?</translation>
+        </message>
+        <message>
+            <source>Address</source>
+            <translation>Alamat</translation>
+        </message>
+        <message>
+            <source>Website</source>
+            <translation>Tapak web</translation>
+        </message>
+        <message>
+            <source>Its signing key will be trusted, so apps from it install without asking again.</source>
+            <translation>Kunci tandatangannya akan dipercayai, jadi apl daripadanya dipasang tanpa bertanya lagi.</translation>
+        </message>
+        <message>
+            <source>Apps from here aren't checked by Wild OS. Only add sources you trust.</source>
+            <translation>Apl dari sini tidak disemak oleh Wild OS. Tambah sumber yang anda percayai sahaja.</translation>
+        </message>
+        <message>
+            <source>Add source</source>
+            <translation>Tambah sumber</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Batal</translation>
+        </message>
+        <message>
+            <source>Remove %1?</source>
+            <translation>Alih keluar %1?</translation>
+        </message>
+        <message>
+            <source>The app you installed from %1 stays on this PC, but it stops getting updates. You can uninstall it as well.</source>
+            <translation>Apl yang anda pasang daripada %1 kekal pada PC ini, tetapi tidak lagi mendapat kemas kini. Anda juga boleh menyahpasangnya.</translation>
+        </message>
+        <message>
+            <source>The %1 apps you installed from %2 stay on this PC, but they stop getting updates. You can uninstall them as well.</source>
+            <translation>%1 apl yang anda pasang daripada %2 kekal pada PC ini, tetapi tidak lagi mendapat kemas kini. Anda juga boleh menyahpasangnya.</translation>
+        </message>
+        <message>
+            <source>Its apps leave the Store. You can add it again at any time.</source>
+            <translation>Aplnya hilang daripada Store. Anda boleh menambahnya semula pada bila-bila masa.</translation>
+        </message>
+        <message>
+            <source>Remove and keep apps</source>
+            <translation>Alih keluar dan simpan apl</translation>
+        </message>
+        <message>
+            <source>Remove and uninstall the app</source>
+            <translation>Alih keluar dan nyahpasang apl</translation>
+        </message>
+        <message>
+            <source>Remove and uninstall apps</source>
+            <translation>Alih keluar dan nyahpasang apl</translation>
+        </message>
+    </context>
+    <context>
+        <name>Sources</name>
+        <message>
+            <source>Apps from their makers and the community, checked by Flathub and run in a sandbox</source>
+            <translation>Apl daripada pembuatnya dan komuniti, disemak oleh Flathub dan dijalankan dalam kotak pasir</translation>
+        </message>
+        <message>
+            <source>Wild OS itself, the apps we make and their updates</source>
+            <translation>Wild OS sendiri, apl yang kami buat dan kemas kini untuknya</translation>
+        </message>
+        <message>
+            <source>The system Wild OS is built on, and thousands of apps tested with it</source>
+            <translation>Sistem yang menjadi asas Wild OS, dan beribu-ribu apl yang diuji bersamanya</translation>
+        </message>
+        <message>
+            <source>Only secure addresses can be added. They start with https://.</source>
+            <translation>Hanya alamat selamat boleh ditambah. Ia bermula dengan https://.</translation>
+        </message>
+        <message>
+            <source>Couldn't download the source's details from %1. Check you're online and the address is right.</source>
+            <translation>Tidak dapat memuat turun butiran sumber daripada %1. Semak sama ada anda dalam talian dan alamatnya betul.</translation>
+        </message>
+        <message>
+            <source>This file can't be read. It may have been moved, or be only partly downloaded.</source>
+            <translation>Fail ini tidak dapat dibaca. Ia mungkin telah dialihkan, atau hanya separuh dimuat turun.</translation>
+        </message>
+        <message>
+            <source>This isn't a source of apps the Store can read. A source's file ends in .flatpakrepo.</source>
+            <translation>Ini bukan sumber apl yang boleh dibaca oleh Store. Fail sumber berakhir dengan .flatpakrepo.</translation>
+        </message>
+        <message>
+            <source>Flathub is already set up. Every app on it is in the Store.</source>
+            <translation>Flathub sudah disediakan. Setiap apl padanya ada dalam Store.</translation>
+        </message>
+        <message>
+            <source>%1 doesn't use a secure connection, so it can't be added.</source>
+            <translation>%1 tidak menggunakan sambungan selamat, jadi tidak boleh ditambah.</translation>
+        </message>
+        <message>
+            <source>%1 doesn't sign its apps, so it can't be added. Wild OS only adds sources that do.</source>
+            <translation>%1 tidak menandatangani aplnya, jadi tidak boleh ditambah. Wild OS hanya menambah sumber yang berbuat demikian.</translation>
+        </message>
+        <message>
+            <source>%1 is already a source.</source>
+            <translation>%1 sudah menjadi sumber.</translation>
         </message>
     </context>
     <context>

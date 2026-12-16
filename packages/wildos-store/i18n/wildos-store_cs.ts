@@ -255,7 +255,27 @@
         </message>
         <message>
             <source>We recommend a different version</source>
-            <translation type="unfinished" />
+            <translation>Doporučujeme jinou verzi</translation>
+        </message>
+        <message>
+            <source>Installing the sandboxed version, from %1</source>
+            <translation>Instalace izolované verze z %1</translation>
+        </message>
+        <message>
+            <source>Installed from %1</source>
+            <translation>Nainstalováno z %1</translation>
+        </message>
+        <message>
+            <source>From %1</source>
+            <translation>Z %1</translation>
+        </message>
+        <message>
+            <source>%1 is in %2 sources. Each has its own version, and updates come from the one you install it from.</source>
+            <translation>%1 je v %2 zdrojích. Každý má vlastní verzi a aktualizace přicházejí ze zdroje, ze kterého aplikaci nainstalujete.</translation>
+        </message>
+        <message>
+            <source>Install from %1 instead</source>
+            <translation>Místo toho nainstalovat z %1</translation>
         </message>
     </context>
     <context>
@@ -955,6 +975,30 @@ Zachovejte vše, co děláte.</translation>
             <source>Flathub is not available right now.</source>
             <translation>Flathub teď není dostupný.</translation>
         </message>
+        <message>
+            <source>%1 isn't signed with the key in its file, so it wasn't added.</source>
+            <translation>Zdroj %1 není podepsaný klíčem ze svého souboru, proto nebyl přidán.</translation>
+        </message>
+        <message>
+            <source>Couldn't reach %1, so it wasn't added. Check you're online and the address is right.</source>
+            <translation>Nepodařilo se připojit ke zdroji %1, proto nebyl přidán. Zkontrolujte, zda jste online a zda je adresa správná.</translation>
+        </message>
+        <message>
+            <source>%1 is already a source.</source>
+            <translation>Zdroj %1 už je přidán.</translation>
+        </message>
+        <message>
+            <source>%1 couldn't be added. Its file may be out of date.</source>
+            <translation>Zdroj %1 se nepodařilo přidat. Jeho soubor může být zastaralý.</translation>
+        </message>
+        <message>
+            <source>Flatpak isn't working right now, so nothing was added.</source>
+            <translation>Flatpak teď nefunguje, proto nebylo nic přidáno.</translation>
+        </message>
+        <message>
+            <source>The source couldn't be removed. Try again in a moment.</source>
+            <translation>Zdroj se nepodařilo odebrat. Zkuste to za chvíli znovu.</translation>
+        </message>
     </context>
     <context>
         <name>LibraryPage</name>
@@ -1083,23 +1127,23 @@ Zachovejte vše, co děláte.</translation>
         </message>
         <message>
             <source>It would replace a part of Wild OS that other parts need, so it can't be installed. Look for the app in the Store instead.</source>
-            <translation type="unfinished" />
+            <translation>Nahradilo by to součást Wild OS, kterou potřebují jiné součásti, proto ji nelze nainstalovat. Vyhledejte aplikaci místo toho ve Storu.</translation>
         </message>
         <message>
             <source>It would replace %1, a part of Wild OS that other parts need, so it can't be installed. Look for the app in the Store instead.</source>
-            <translation type="unfinished" />
+            <translation>Nahradilo by to %1, součást Wild OS, kterou potřebují jiné součásti, proto ji nelze nainstalovat. Vyhledejte aplikaci místo toho ve Storu.</translation>
         </message>
         <message>
             <source>Flathub is already set up. Every app on it is in the Store.</source>
             <translation>Flathub už je nastavený. Každá aplikace z něj je ve Store.</translation>
         </message>
         <message>
-            <source>This file adds %1 as a place to get apps from. The Store gets apps from Flathub only, so it doesn't add other places. To install an app from there, open that app's .flatpakref file instead.</source>
-            <translation>Tento soubor přidává %1 jako místo, odkud získávat aplikace. Store získává aplikace jen z Flathubu, takže jiná místa nepřidává. Chcete-li odtud nainstalovat aplikaci, otevřete místo toho její soubor .flatpakref.</translation>
-        </message>
-        <message>
             <source>The file couldn't be downloaded from %1. Check your connection and try again.</source>
             <translation>Soubor se nepodařilo stáhnout z %1. Zkontrolujte připojení a zkuste to znovu.</translation>
+        </message>
+        <message>
+            <source>This file adds %1 as a place to get apps from. Add it in the Store's Settings, under Sources.</source>
+            <translation>Tento soubor přidává %1 jako místo, odkud lze získávat aplikace. Přidejte ho v Nastavení Storu v části Zdroje.</translation>
         </message>
     </context>
     <context>
@@ -1222,15 +1266,19 @@ Zachovejte vše, co děláte.</translation>
         </message>
         <message>
             <source>Close navigation</source>
-            <translation type="unfinished" />
+            <translation>Zavřít navigaci</translation>
         </message>
         <message>
             <source>Open navigation</source>
-            <translation type="unfinished" />
+            <translation>Otevřít navigaci</translation>
         </message>
         <message>
             <source>Open the download page</source>
-            <translation type="unfinished" />
+            <translation>Otevřít stránku stahování</translation>
+        </message>
+        <message>
+            <source>Settings</source>
+            <translation>Nastavení</translation>
         </message>
     </context>
     <context>
@@ -1284,7 +1332,7 @@ Zachovejte vše, co děláte.</translation>
         </message>
         <message>
             <source>Installing this app would remove a part of Wild OS that other parts need, so it wasn't installed.</source>
-            <translation type="unfinished" />
+            <translation>Instalací této aplikace by se odebrala součást Wild OS, kterou potřebují jiné součásti, proto nebyla nainstalována.</translation>
         </message>
     </context>
     <context>
@@ -1343,6 +1391,220 @@ Zachovejte vše, co děláte.</translation>
         <message>
             <source>More results</source>
             <translation>Další výsledky</translation>
+        </message>
+    </context>
+    <context>
+        <name>SettingsPage</name>
+        <message>
+            <source>1 app</source>
+            <translation>1 aplikace</translation>
+        </message>
+        <message>
+            <source>%1 apps</source>
+            <translation>Aplikace: %1</translation>
+        </message>
+        <message>
+            <source>Settings</source>
+            <translation>Nastavení</translation>
+        </message>
+        <message>
+            <source>Sources</source>
+            <translation>Zdroje</translation>
+        </message>
+        <message>
+            <source>Where the Store gets apps from. An app that's in more than one source installs from Flathub unless you pick another on its page.</source>
+            <translation>Odkud Store získává aplikace. Aplikace, která je ve více zdrojích, se instaluje z Flathubu, pokud na její stránce nevyberete jiný.</translation>
+        </message>
+        <message>
+            <source>Working on it</source>
+            <translation>Pracuje se na tom</translation>
+        </message>
+        <message>
+            <source>Off. Apps installed from here don't get updates.</source>
+            <translation>Vypnuto. Aplikace nainstalované odsud se neaktualizují.</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <translation>Vypnuto</translation>
+        </message>
+        <message>
+            <source>%1 only from here</source>
+            <translation>Pouze odsud: %1</translation>
+        </message>
+        <message>
+            <source>%1 installed</source>
+            <translation>Nainstalováno: %1</translation>
+        </message>
+        <message>
+            <source>Managed by Wild OS</source>
+            <translation>Spravuje Wild OS</translation>
+        </message>
+        <message>
+            <source>Remove</source>
+            <translation>Odebrat</translation>
+        </message>
+        <message>
+            <source>Remove %1</source>
+            <translation>Odebrat %1</translation>
+        </message>
+        <message>
+            <source>The Store's own apps come from Flathub, so it stays on</source>
+            <translation>Vlastní aplikace Storu pocházejí z Flathubu, proto zůstává zapnutý</translation>
+        </message>
+        <message>
+            <source>Add a source</source>
+            <translation>Přidat zdroj</translation>
+        </message>
+        <message>
+            <source>Some apps, and test versions of others, come from places other than Flathub. Paste the address of the source's .flatpakrepo file, or open one you've downloaded.</source>
+            <translation>Některé aplikace a testovací verze jiných pocházejí z jiných míst než z Flathubu. Vložte adresu souboru .flatpakrepo daného zdroje nebo otevřete stažený soubor.</translation>
+        </message>
+        <message>
+            <source>Address of the source</source>
+            <translation>Adresa zdroje</translation>
+        </message>
+        <message>
+            <source>Add</source>
+            <translation>Přidat</translation>
+        </message>
+        <message>
+            <source>Open a file</source>
+            <translation>Otevřít soubor</translation>
+        </message>
+        <message>
+            <source>%1 was added. Its apps are in the Store now.</source>
+            <translation>Zdroj %1 byl přidán. Jeho aplikace jsou teď ve Storu.</translation>
+        </message>
+        <message>
+            <source>Suggested</source>
+            <translation>Navrhované</translation>
+        </message>
+        <message>
+            <source>Test versions of apps before they reach Flathub. Newer, and more likely to have problems.</source>
+            <translation>Testovací verze aplikací dříve, než se dostanou na Flathub. Novější, ale s větší pravděpodobností obsahují chyby.</translation>
+        </message>
+        <message>
+            <source>Add Flathub Beta</source>
+            <translation>Přidat Flathub Beta</translation>
+        </message>
+        <message>
+            <source>Package repositories, such as PPAs, can't be added here. They can stop Wild OS from updating.</source>
+            <translation>Repozitáře balíčků, například PPA, se zde přidat nedají. Mohou zabránit aktualizaci Wild OS.</translation>
+        </message>
+        <message>
+            <source>Open a source</source>
+            <translation>Otevřít zdroj</translation>
+        </message>
+        <message>
+            <source>Flatpak sources (*.flatpakrepo)</source>
+            <translation>Zdroje Flatpak (*.flatpakrepo)</translation>
+        </message>
+        <message>
+            <source>All files (*)</source>
+            <translation>Všechny soubory (*)</translation>
+        </message>
+        <message>
+            <source>Add %1 as a source?</source>
+            <translation>Přidat %1 jako zdroj?</translation>
+        </message>
+        <message>
+            <source>Address</source>
+            <translation>Adresa</translation>
+        </message>
+        <message>
+            <source>Website</source>
+            <translation>Web</translation>
+        </message>
+        <message>
+            <source>Its signing key will be trusted, so apps from it install without asking again.</source>
+            <translation>Jeho podpisovému klíči se bude důvěřovat, takže se aplikace z něj nainstalují bez dalšího dotazu.</translation>
+        </message>
+        <message>
+            <source>Apps from here aren't checked by Wild OS. Only add sources you trust.</source>
+            <translation>Aplikace odsud Wild OS nekontroluje. Přidávejte jen zdroje, kterým důvěřujete.</translation>
+        </message>
+        <message>
+            <source>Add source</source>
+            <translation>Přidat zdroj</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Zrušit</translation>
+        </message>
+        <message>
+            <source>Remove %1?</source>
+            <translation>Odebrat %1?</translation>
+        </message>
+        <message>
+            <source>The app you installed from %1 stays on this PC, but it stops getting updates. You can uninstall it as well.</source>
+            <translation>Aplikace nainstalovaná ze zdroje %1 na tomto počítači zůstane, ale přestane se aktualizovat. Můžete ji také odinstalovat.</translation>
+        </message>
+        <message>
+            <source>The %1 apps you installed from %2 stay on this PC, but they stop getting updates. You can uninstall them as well.</source>
+            <translation>Aplikace (%1) nainstalované ze zdroje %2 na tomto počítači zůstanou, ale přestanou se aktualizovat. Můžete je také odinstalovat.</translation>
+        </message>
+        <message>
+            <source>Its apps leave the Store. You can add it again at any time.</source>
+            <translation>Jeho aplikace ze Storu zmizí. Můžete ho kdykoli přidat znovu.</translation>
+        </message>
+        <message>
+            <source>Remove and keep apps</source>
+            <translation>Odebrat a aplikace ponechat</translation>
+        </message>
+        <message>
+            <source>Remove and uninstall the app</source>
+            <translation>Odebrat a odinstalovat aplikaci</translation>
+        </message>
+        <message>
+            <source>Remove and uninstall apps</source>
+            <translation>Odebrat a odinstalovat aplikace</translation>
+        </message>
+    </context>
+    <context>
+        <name>Sources</name>
+        <message>
+            <source>Apps from their makers and the community, checked by Flathub and run in a sandbox</source>
+            <translation>Aplikace od jejich tvůrců a komunity, zkontrolované Flathubem a spouštěné v izolaci</translation>
+        </message>
+        <message>
+            <source>Wild OS itself, the apps we make and their updates</source>
+            <translation>Samotný systém Wild OS, aplikace, které vyrábíme, a jejich aktualizace</translation>
+        </message>
+        <message>
+            <source>The system Wild OS is built on, and thousands of apps tested with it</source>
+            <translation>Systém, na kterém je Wild OS postavený, a tisíce aplikací s ním otestovaných</translation>
+        </message>
+        <message>
+            <source>Only secure addresses can be added. They start with https://.</source>
+            <translation>Přidat lze jen zabezpečené adresy. Začínají na https://.</translation>
+        </message>
+        <message>
+            <source>Couldn't download the source's details from %1. Check you're online and the address is right.</source>
+            <translation>Podrobnosti o zdroji se nepodařilo stáhnout z %1. Zkontrolujte, zda jste online a zda je adresa správná.</translation>
+        </message>
+        <message>
+            <source>This file can't be read. It may have been moved, or be only partly downloaded.</source>
+            <translation>Tento soubor nelze přečíst. Mohl být přesunut nebo stažen jen částečně.</translation>
+        </message>
+        <message>
+            <source>This isn't a source of apps the Store can read. A source's file ends in .flatpakrepo.</source>
+            <translation>Toto není zdroj aplikací, který Store umí přečíst. Soubor zdroje končí na .flatpakrepo.</translation>
+        </message>
+        <message>
+            <source>Flathub is already set up. Every app on it is in the Store.</source>
+            <translation>Flathub už je nastavený. Každá aplikace z něj je ve Store.</translation>
+        </message>
+        <message>
+            <source>%1 doesn't use a secure connection, so it can't be added.</source>
+            <translation>%1 nepoužívá zabezpečené připojení, proto ho nelze přidat.</translation>
+        </message>
+        <message>
+            <source>%1 doesn't sign its apps, so it can't be added. Wild OS only adds sources that do.</source>
+            <translation>%1 své aplikace nepodepisuje, proto ho nelze přidat. Wild OS přidává jen zdroje, které je podepisují.</translation>
+        </message>
+        <message>
+            <source>%1 is already a source.</source>
+            <translation>Zdroj %1 už je přidán.</translation>
         </message>
     </context>
     <context>

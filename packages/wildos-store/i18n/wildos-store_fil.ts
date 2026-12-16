@@ -255,7 +255,27 @@
         </message>
         <message>
             <source>We recommend a different version</source>
-            <translation type="unfinished" />
+            <translation>Inirerekomenda namin ang ibang bersyon</translation>
+        </message>
+        <message>
+            <source>Installing the sandboxed version, from %1</source>
+            <translation>Ini-install ang naka-sandbox na bersyon, mula sa %1</translation>
+        </message>
+        <message>
+            <source>Installed from %1</source>
+            <translation>Naka-install mula sa %1</translation>
+        </message>
+        <message>
+            <source>From %1</source>
+            <translation>Mula sa %1</translation>
+        </message>
+        <message>
+            <source>%1 is in %2 sources. Each has its own version, and updates come from the one you install it from.</source>
+            <translation>Nasa %2 pinagmulan ang %1. May sariling bersyon ang bawat isa, at galing sa pinagmulang ginamit mo sa pag-install ang mga update.</translation>
+        </message>
+        <message>
+            <source>Install from %1 instead</source>
+            <translation>I-install na lang mula sa %1</translation>
         </message>
     </context>
     <context>
@@ -955,6 +975,30 @@ Panatilihin ang lahat ng ginagawa mo.</translation>
             <source>Flathub is not available right now.</source>
             <translation>Hindi available ang Flathub ngayon.</translation>
         </message>
+        <message>
+            <source>%1 isn't signed with the key in its file, so it wasn't added.</source>
+            <translation>Hindi naka-sign ang %1 gamit ang key sa file nito, kaya hindi ito naidagdag.</translation>
+        </message>
+        <message>
+            <source>Couldn't reach %1, so it wasn't added. Check you're online and the address is right.</source>
+            <translation>Hindi maabot ang %1, kaya hindi ito naidagdag. Tiyaking online ka at tama ang address.</translation>
+        </message>
+        <message>
+            <source>%1 is already a source.</source>
+            <translation>Pinagmulan na ang %1.</translation>
+        </message>
+        <message>
+            <source>%1 couldn't be added. Its file may be out of date.</source>
+            <translation>Hindi naidagdag ang %1. Maaaring luma na ang file nito.</translation>
+        </message>
+        <message>
+            <source>Flatpak isn't working right now, so nothing was added.</source>
+            <translation>Hindi gumagana nang maayos ang Flatpak ngayon, kaya walang naidagdag.</translation>
+        </message>
+        <message>
+            <source>The source couldn't be removed. Try again in a moment.</source>
+            <translation>Hindi naalis ang pinagmulan. Subukan ulit sa ilang saglit.</translation>
+        </message>
     </context>
     <context>
         <name>LibraryPage</name>
@@ -1083,23 +1127,23 @@ Panatilihin ang lahat ng ginagawa mo.</translation>
         </message>
         <message>
             <source>It would replace a part of Wild OS that other parts need, so it can't be installed. Look for the app in the Store instead.</source>
-            <translation type="unfinished" />
+            <translation>Papalitan nito ang bahagi ng Wild OS na kailangan ng ibang bahagi, kaya hindi ito mai-install. Hanapin na lang ang app sa Store.</translation>
         </message>
         <message>
             <source>It would replace %1, a part of Wild OS that other parts need, so it can't be installed. Look for the app in the Store instead.</source>
-            <translation type="unfinished" />
+            <translation>Papalitan nito ang %1, isang bahagi ng Wild OS na kailangan ng ibang bahagi, kaya hindi ito mai-install. Hanapin na lang ang app sa Store.</translation>
         </message>
         <message>
             <source>Flathub is already set up. Every app on it is in the Store.</source>
             <translation>Naka-set up na ang Flathub. Nasa Store ang bawat app doon.</translation>
         </message>
         <message>
-            <source>This file adds %1 as a place to get apps from. The Store gets apps from Flathub only, so it doesn't add other places. To install an app from there, open that app's .flatpakref file instead.</source>
-            <translation>Idinadagdag ng file na ito ang %1 bilang lugar na mapagkukunan ng mga app. Sa Flathub lang kumukuha ng mga app ang Store, kaya hindi ito nagdadagdag ng ibang lugar. Para mag-install ng app mula roon, buksan na lang ang .flatpakref file ng app na iyon.</translation>
-        </message>
-        <message>
             <source>The file couldn't be downloaded from %1. Check your connection and try again.</source>
             <translation>Hindi ma-download ang file mula sa %1. Tingnan ang iyong koneksyon at subukang muli.</translation>
+        </message>
+        <message>
+            <source>This file adds %1 as a place to get apps from. Add it in the Store's Settings, under Sources.</source>
+            <translation>Idinadagdag ng file na ito ang %1 bilang lugar para kumuha ng mga app. Idagdag ito sa Mga Setting ng Store, sa ilalim ng Mga Pinagmulan.</translation>
         </message>
     </context>
     <context>
@@ -1222,15 +1266,19 @@ Panatilihin ang lahat ng ginagawa mo.</translation>
         </message>
         <message>
             <source>Close navigation</source>
-            <translation type="unfinished" />
+            <translation>Isara ang navigation</translation>
         </message>
         <message>
             <source>Open navigation</source>
-            <translation type="unfinished" />
+            <translation>Buksan ang navigation</translation>
         </message>
         <message>
             <source>Open the download page</source>
-            <translation type="unfinished" />
+            <translation>Buksan ang download page</translation>
+        </message>
+        <message>
+            <source>Settings</source>
+            <translation>Mga Setting</translation>
         </message>
     </context>
     <context>
@@ -1284,7 +1332,7 @@ Panatilihin ang lahat ng ginagawa mo.</translation>
         </message>
         <message>
             <source>Installing this app would remove a part of Wild OS that other parts need, so it wasn't installed.</source>
-            <translation type="unfinished" />
+            <translation>Aalisin ng pag-install ng app na ito ang bahagi ng Wild OS na kailangan ng ibang bahagi, kaya hindi ito na-install.</translation>
         </message>
     </context>
     <context>
@@ -1343,6 +1391,220 @@ Panatilihin ang lahat ng ginagawa mo.</translation>
         <message>
             <source>More results</source>
             <translation>Higit pang resulta</translation>
+        </message>
+    </context>
+    <context>
+        <name>SettingsPage</name>
+        <message>
+            <source>1 app</source>
+            <translation>1 app</translation>
+        </message>
+        <message>
+            <source>%1 apps</source>
+            <translation>%1 app</translation>
+        </message>
+        <message>
+            <source>Settings</source>
+            <translation>Mga Setting</translation>
+        </message>
+        <message>
+            <source>Sources</source>
+            <translation>Mga Pinagmulan</translation>
+        </message>
+        <message>
+            <source>Where the Store gets apps from. An app that's in more than one source installs from Flathub unless you pick another on its page.</source>
+            <translation>Kung saan kumukuha ng mga app ang Store. Ang app na nasa higit sa isang pinagmulan ay mai-install mula sa Flathub maliban kung pipili ka ng iba sa page nito.</translation>
+        </message>
+        <message>
+            <source>Working on it</source>
+            <translation>Ginagawa pa</translation>
+        </message>
+        <message>
+            <source>Off. Apps installed from here don't get updates.</source>
+            <translation>Naka-off. Hindi nakakakuha ng mga update ang mga app na na-install mula rito.</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <translation>Naka-off</translation>
+        </message>
+        <message>
+            <source>%1 only from here</source>
+            <translation>%1 mula lang dito</translation>
+        </message>
+        <message>
+            <source>%1 installed</source>
+            <translation>%1 ang naka-install</translation>
+        </message>
+        <message>
+            <source>Managed by Wild OS</source>
+            <translation>Pinamamahalaan ng Wild OS</translation>
+        </message>
+        <message>
+            <source>Remove</source>
+            <translation>Alisin</translation>
+        </message>
+        <message>
+            <source>Remove %1</source>
+            <translation>Alisin ang %1</translation>
+        </message>
+        <message>
+            <source>The Store's own apps come from Flathub, so it stays on</source>
+            <translation>Galing sa Flathub ang sariling mga app ng Store, kaya nananatili itong naka-on</translation>
+        </message>
+        <message>
+            <source>Add a source</source>
+            <translation>Magdagdag ng pinagmulan</translation>
+        </message>
+        <message>
+            <source>Some apps, and test versions of others, come from places other than Flathub. Paste the address of the source's .flatpakrepo file, or open one you've downloaded.</source>
+            <translation>Galing sa ibang lugar maliban sa Flathub ang ilang app, at ang mga test version ng iba. I-paste ang address ng .flatpakrepo file ng pinagmulan, o magbukas ng na-download mo na.</translation>
+        </message>
+        <message>
+            <source>Address of the source</source>
+            <translation>Address ng pinagmulan</translation>
+        </message>
+        <message>
+            <source>Add</source>
+            <translation>Idagdag</translation>
+        </message>
+        <message>
+            <source>Open a file</source>
+            <translation>Magbukas ng file</translation>
+        </message>
+        <message>
+            <source>%1 was added. Its apps are in the Store now.</source>
+            <translation>Naidagdag ang %1. Nasa Store na ang mga app nito.</translation>
+        </message>
+        <message>
+            <source>Suggested</source>
+            <translation>Iminumungkahi</translation>
+        </message>
+        <message>
+            <source>Test versions of apps before they reach Flathub. Newer, and more likely to have problems.</source>
+            <translation>Mga test version ng mga app bago dumating sa Flathub. Mas bago, at mas malamang na may problema.</translation>
+        </message>
+        <message>
+            <source>Add Flathub Beta</source>
+            <translation>Idagdag ang Flathub Beta</translation>
+        </message>
+        <message>
+            <source>Package repositories, such as PPAs, can't be added here. They can stop Wild OS from updating.</source>
+            <translation>Hindi maidaragdag dito ang mga package repository, gaya ng PPA. Maaari nitong pigilan ang pag-update ng Wild OS.</translation>
+        </message>
+        <message>
+            <source>Open a source</source>
+            <translation>Magbukas ng pinagmulan</translation>
+        </message>
+        <message>
+            <source>Flatpak sources (*.flatpakrepo)</source>
+            <translation>Mga pinagmulan ng Flatpak (*.flatpakrepo)</translation>
+        </message>
+        <message>
+            <source>All files (*)</source>
+            <translation>Lahat ng file (*)</translation>
+        </message>
+        <message>
+            <source>Add %1 as a source?</source>
+            <translation>Idagdag ang %1 bilang pinagmulan?</translation>
+        </message>
+        <message>
+            <source>Address</source>
+            <translation>Address</translation>
+        </message>
+        <message>
+            <source>Website</source>
+            <translation>Website</translation>
+        </message>
+        <message>
+            <source>Its signing key will be trusted, so apps from it install without asking again.</source>
+            <translation>Pagkakatiwalaan ang signing key nito, kaya mai-install ang mga app mula rito nang hindi na nagtatanong ulit.</translation>
+        </message>
+        <message>
+            <source>Apps from here aren't checked by Wild OS. Only add sources you trust.</source>
+            <translation>Hindi sinusuri ng Wild OS ang mga app mula rito. Magdagdag lang ng mga pinagmulang pinagkakatiwalaan mo.</translation>
+        </message>
+        <message>
+            <source>Add source</source>
+            <translation>Idagdag ang pinagmulan</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Kanselahin</translation>
+        </message>
+        <message>
+            <source>Remove %1?</source>
+            <translation>Alisin ang %1?</translation>
+        </message>
+        <message>
+            <source>The app you installed from %1 stays on this PC, but it stops getting updates. You can uninstall it as well.</source>
+            <translation>Mananatili sa PC na ito ang app na na-install mo mula sa %1, pero hihinto itong makakuha ng mga update. Puwede mo rin itong i-uninstall.</translation>
+        </message>
+        <message>
+            <source>The %1 apps you installed from %2 stay on this PC, but they stop getting updates. You can uninstall them as well.</source>
+            <translation>Mananatili sa PC na ito ang %1 app na na-install mo mula sa %2, pero hihinto ang mga ito sa pagkuha ng mga update. Puwede mo rin silang i-uninstall.</translation>
+        </message>
+        <message>
+            <source>Its apps leave the Store. You can add it again at any time.</source>
+            <translation>Aalis sa Store ang mga app nito. Puwede mo itong idagdag ulit anumang oras.</translation>
+        </message>
+        <message>
+            <source>Remove and keep apps</source>
+            <translation>Alisin at panatilihin ang mga app</translation>
+        </message>
+        <message>
+            <source>Remove and uninstall the app</source>
+            <translation>Alisin at i-uninstall ang app</translation>
+        </message>
+        <message>
+            <source>Remove and uninstall apps</source>
+            <translation>Alisin at i-uninstall ang mga app</translation>
+        </message>
+    </context>
+    <context>
+        <name>Sources</name>
+        <message>
+            <source>Apps from their makers and the community, checked by Flathub and run in a sandbox</source>
+            <translation>Mga app mula sa gumawa at sa komunidad, sinuri ng Flathub at tumatakbo sa sandbox</translation>
+        </message>
+        <message>
+            <source>Wild OS itself, the apps we make and their updates</source>
+            <translation>Ang Wild OS mismo, ang mga app na gawa namin at ang mga update nito</translation>
+        </message>
+        <message>
+            <source>The system Wild OS is built on, and thousands of apps tested with it</source>
+            <translation>Ang system na pinagbatayan ng Wild OS, at libu-libong app na nasubok dito</translation>
+        </message>
+        <message>
+            <source>Only secure addresses can be added. They start with https://.</source>
+            <translation>Mga secure na address lang ang maidaragdag. Nagsisimula ang mga ito sa https://.</translation>
+        </message>
+        <message>
+            <source>Couldn't download the source's details from %1. Check you're online and the address is right.</source>
+            <translation>Hindi ma-download ang mga detalye ng pinagmulan mula sa %1. Tiyaking online ka at tama ang address.</translation>
+        </message>
+        <message>
+            <source>This file can't be read. It may have been moved, or be only partly downloaded.</source>
+            <translation>Hindi mabasa ang file na ito. Maaaring inilipat ito, o bahagya lang ang na-download.</translation>
+        </message>
+        <message>
+            <source>This isn't a source of apps the Store can read. A source's file ends in .flatpakrepo.</source>
+            <translation>Hindi ito pinagmulan ng mga app na mababasa ng Store. Nagtatapos sa .flatpakrepo ang file ng pinagmulan.</translation>
+        </message>
+        <message>
+            <source>Flathub is already set up. Every app on it is in the Store.</source>
+            <translation>Naka-set up na ang Flathub. Nasa Store ang bawat app doon.</translation>
+        </message>
+        <message>
+            <source>%1 doesn't use a secure connection, so it can't be added.</source>
+            <translation>Hindi gumagamit ng secure na koneksyon ang %1, kaya hindi ito maidaragdag.</translation>
+        </message>
+        <message>
+            <source>%1 doesn't sign its apps, so it can't be added. Wild OS only adds sources that do.</source>
+            <translation>Hindi sino-sign ng %1 ang mga app nito, kaya hindi ito maidaragdag. Mga pinagmulang nagsa-sign lang ang idinadagdag ng Wild OS.</translation>
+        </message>
+        <message>
+            <source>%1 is already a source.</source>
+            <translation>Pinagmulan na ang %1.</translation>
         </message>
     </context>
     <context>

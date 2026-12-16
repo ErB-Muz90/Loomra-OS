@@ -255,7 +255,27 @@
         </message>
         <message>
             <source>We recommend a different version</source>
-            <translation type="unfinished" />
+            <translation>เราแนะนำเวอร์ชันอื่น</translation>
+        </message>
+        <message>
+            <source>Installing the sandboxed version, from %1</source>
+            <translation>กำลังติดตั้งเวอร์ชันที่อยู่ในแซนด์บ็อกซ์จาก %1</translation>
+        </message>
+        <message>
+            <source>Installed from %1</source>
+            <translation>ติดตั้งจาก %1 แล้ว</translation>
+        </message>
+        <message>
+            <source>From %1</source>
+            <translation>จาก %1</translation>
+        </message>
+        <message>
+            <source>%1 is in %2 sources. Each has its own version, and updates come from the one you install it from.</source>
+            <translation>%1 อยู่ใน %2 แหล่ง แต่ละแหล่งมีเวอร์ชันของตัวเอง และการอัปเดตจะมาจากแหล่งที่คุณติดตั้ง</translation>
+        </message>
+        <message>
+            <source>Install from %1 instead</source>
+            <translation>ติดตั้งจาก %1 แทน</translation>
         </message>
     </context>
     <context>
@@ -955,6 +975,30 @@ Keep everything you do.</source>
             <source>Flathub is not available right now.</source>
             <translation>ขณะนี้ Flathub ไม่พร้อมใช้งาน</translation>
         </message>
+        <message>
+            <source>%1 isn't signed with the key in its file, so it wasn't added.</source>
+            <translation>%1 ไม่ได้ลงนามด้วยคีย์ในไฟล์ จึงไม่ได้เพิ่ม</translation>
+        </message>
+        <message>
+            <source>Couldn't reach %1, so it wasn't added. Check you're online and the address is right.</source>
+            <translation>เชื่อมต่อกับ %1 ไม่ได้ จึงไม่ได้เพิ่ม ตรวจสอบว่าออนไลน์อยู่และที่อยู่ถูกต้อง</translation>
+        </message>
+        <message>
+            <source>%1 is already a source.</source>
+            <translation>%1 เป็นแหล่งอยู่แล้ว</translation>
+        </message>
+        <message>
+            <source>%1 couldn't be added. Its file may be out of date.</source>
+            <translation>เพิ่ม %1 ไม่ได้ ไฟล์ของแหล่งนี้อาจล้าสมัย</translation>
+        </message>
+        <message>
+            <source>Flatpak isn't working right now, so nothing was added.</source>
+            <translation>Flatpak ไม่ทำงานในขณะนี้ จึงไม่ได้เพิ่มอะไร</translation>
+        </message>
+        <message>
+            <source>The source couldn't be removed. Try again in a moment.</source>
+            <translation>ลบแหล่งไม่ได้ ลองอีกครั้งในอีกสักครู่</translation>
+        </message>
     </context>
     <context>
         <name>LibraryPage</name>
@@ -1083,23 +1127,23 @@ Keep everything you do.</source>
         </message>
         <message>
             <source>It would replace a part of Wild OS that other parts need, so it can't be installed. Look for the app in the Store instead.</source>
-            <translation type="unfinished" />
+            <translation>แอปนี้จะแทนที่ส่วนหนึ่งของ Wild OS ที่ส่วนอื่นต้องใช้ จึงติดตั้งไม่ได้ ให้ค้นหาแอปใน Store แทน</translation>
         </message>
         <message>
             <source>It would replace %1, a part of Wild OS that other parts need, so it can't be installed. Look for the app in the Store instead.</source>
-            <translation type="unfinished" />
+            <translation>แอปนี้จะแทนที่ %1 ซึ่งเป็นส่วนหนึ่งของ Wild OS ที่ส่วนอื่นต้องใช้ จึงติดตั้งไม่ได้ ให้ค้นหาแอปใน Store แทน</translation>
         </message>
         <message>
             <source>Flathub is already set up. Every app on it is in the Store.</source>
             <translation>ตั้งค่า Flathub ไว้แล้ว ทุกแอปบน Flathub อยู่ใน Store</translation>
         </message>
         <message>
-            <source>This file adds %1 as a place to get apps from. The Store gets apps from Flathub only, so it doesn't add other places. To install an app from there, open that app's .flatpakref file instead.</source>
-            <translation>ไฟล์นี้เพิ่ม %1 เป็นแหล่งรับแอป Store รับแอปจาก Flathub เท่านั้น จึงไม่เพิ่มแหล่งอื่น หากต้องการติดตั้งแอปจากที่นั่น ให้เปิดไฟล์ .flatpakref ของแอปนั้นแทน</translation>
-        </message>
-        <message>
             <source>The file couldn't be downloaded from %1. Check your connection and try again.</source>
             <translation>ดาวน์โหลดไฟล์จาก %1 ไม่ได้ ตรวจสอบการเชื่อมต่อแล้วลองอีกครั้ง</translation>
+        </message>
+        <message>
+            <source>This file adds %1 as a place to get apps from. Add it in the Store's Settings, under Sources.</source>
+            <translation>ไฟล์นี้เพิ่ม %1 เป็นที่รับแอป เพิ่มได้ในการตั้งค่าของ Store ใต้แหล่ง</translation>
         </message>
     </context>
     <context>
@@ -1222,15 +1266,19 @@ Keep everything you do.</source>
         </message>
         <message>
             <source>Close navigation</source>
-            <translation type="unfinished" />
+            <translation>ปิดการนำทาง</translation>
         </message>
         <message>
             <source>Open navigation</source>
-            <translation type="unfinished" />
+            <translation>เปิดการนำทาง</translation>
         </message>
         <message>
             <source>Open the download page</source>
-            <translation type="unfinished" />
+            <translation>เปิดหน้าดาวน์โหลด</translation>
+        </message>
+        <message>
+            <source>Settings</source>
+            <translation>การตั้งค่า</translation>
         </message>
     </context>
     <context>
@@ -1284,7 +1332,7 @@ Keep everything you do.</source>
         </message>
         <message>
             <source>Installing this app would remove a part of Wild OS that other parts need, so it wasn't installed.</source>
-            <translation type="unfinished" />
+            <translation>การติดตั้งแอปนี้จะลบส่วนหนึ่งของ Wild OS ที่ส่วนอื่นต้องใช้ จึงไม่ได้ติดตั้ง</translation>
         </message>
     </context>
     <context>
@@ -1343,6 +1391,220 @@ Keep everything you do.</source>
         <message>
             <source>More results</source>
             <translation>ผลลัพธ์เพิ่มเติม</translation>
+        </message>
+    </context>
+    <context>
+        <name>SettingsPage</name>
+        <message>
+            <source>1 app</source>
+            <translation>1 แอป</translation>
+        </message>
+        <message>
+            <source>%1 apps</source>
+            <translation>%1 แอป</translation>
+        </message>
+        <message>
+            <source>Settings</source>
+            <translation>การตั้งค่า</translation>
+        </message>
+        <message>
+            <source>Sources</source>
+            <translation>แหล่ง</translation>
+        </message>
+        <message>
+            <source>Where the Store gets apps from. An app that's in more than one source installs from Flathub unless you pick another on its page.</source>
+            <translation>ที่ที่ Store รับแอป แอปที่อยู่ในหลายแหล่งจะติดตั้งจาก Flathub เว้นแต่คุณเลือกแหล่งอื่นในหน้าของแอป</translation>
+        </message>
+        <message>
+            <source>Working on it</source>
+            <translation>กำลังดำเนินการ</translation>
+        </message>
+        <message>
+            <source>Off. Apps installed from here don't get updates.</source>
+            <translation>ปิด แอปที่ติดตั้งจากที่นี่จะไม่ได้รับการอัปเดต</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <translation>ปิด</translation>
+        </message>
+        <message>
+            <source>%1 only from here</source>
+            <translation>%1 จากที่นี่เท่านั้น</translation>
+        </message>
+        <message>
+            <source>%1 installed</source>
+            <translation>ติดตั้ง %1 แล้ว</translation>
+        </message>
+        <message>
+            <source>Managed by Wild OS</source>
+            <translation>จัดการโดย Wild OS</translation>
+        </message>
+        <message>
+            <source>Remove</source>
+            <translation>ลบ</translation>
+        </message>
+        <message>
+            <source>Remove %1</source>
+            <translation>ลบ %1</translation>
+        </message>
+        <message>
+            <source>The Store's own apps come from Flathub, so it stays on</source>
+            <translation>แอปของ Store เองมาจาก Flathub จึงเปิดไว้ตลอด</translation>
+        </message>
+        <message>
+            <source>Add a source</source>
+            <translation>เพิ่มแหล่ง</translation>
+        </message>
+        <message>
+            <source>Some apps, and test versions of others, come from places other than Flathub. Paste the address of the source's .flatpakrepo file, or open one you've downloaded.</source>
+            <translation>แอปบางตัว และเวอร์ชันทดสอบของแอปอื่น มาจากที่อื่นที่ไม่ใช่ Flathub วางที่อยู่ของไฟล์ .flatpakrepo ของแหล่ง หรือเปิดไฟล์ที่คุณดาวน์โหลดไว้</translation>
+        </message>
+        <message>
+            <source>Address of the source</source>
+            <translation>ที่อยู่ของแหล่ง</translation>
+        </message>
+        <message>
+            <source>Add</source>
+            <translation>เพิ่ม</translation>
+        </message>
+        <message>
+            <source>Open a file</source>
+            <translation>เปิดไฟล์</translation>
+        </message>
+        <message>
+            <source>%1 was added. Its apps are in the Store now.</source>
+            <translation>เพิ่ม %1 แล้ว แอปของแหล่งนี้อยู่ใน Store แล้ว</translation>
+        </message>
+        <message>
+            <source>Suggested</source>
+            <translation>แนะนำ</translation>
+        </message>
+        <message>
+            <source>Test versions of apps before they reach Flathub. Newer, and more likely to have problems.</source>
+            <translation>เวอร์ชันทดสอบของแอปก่อนขึ้น Flathub ใหม่กว่า แต่มีโอกาสเกิดปัญหามากกว่า</translation>
+        </message>
+        <message>
+            <source>Add Flathub Beta</source>
+            <translation>เพิ่ม Flathub Beta</translation>
+        </message>
+        <message>
+            <source>Package repositories, such as PPAs, can't be added here. They can stop Wild OS from updating.</source>
+            <translation>เพิ่มที่เก็บแพ็กเกจ เช่น PPA ที่นี่ไม่ได้ เพราะอาจทำให้ Wild OS อัปเดตไม่ได้</translation>
+        </message>
+        <message>
+            <source>Open a source</source>
+            <translation>เปิดแหล่ง</translation>
+        </message>
+        <message>
+            <source>Flatpak sources (*.flatpakrepo)</source>
+            <translation>แหล่ง Flatpak (*.flatpakrepo)</translation>
+        </message>
+        <message>
+            <source>All files (*)</source>
+            <translation>ไฟล์ทั้งหมด (*)</translation>
+        </message>
+        <message>
+            <source>Add %1 as a source?</source>
+            <translation>เพิ่ม %1 เป็นแหล่งหรือไม่</translation>
+        </message>
+        <message>
+            <source>Address</source>
+            <translation>ที่อยู่</translation>
+        </message>
+        <message>
+            <source>Website</source>
+            <translation>เว็บไซต์</translation>
+        </message>
+        <message>
+            <source>Its signing key will be trusted, so apps from it install without asking again.</source>
+            <translation>คีย์ลงนามของแหล่งนี้จะได้รับความเชื่อถือ แอปจากแหล่งนี้จึงติดตั้งโดยไม่ถามอีก</translation>
+        </message>
+        <message>
+            <source>Apps from here aren't checked by Wild OS. Only add sources you trust.</source>
+            <translation>Wild OS ไม่ได้ตรวจสอบแอปจากที่นี่ เพิ่มเฉพาะแหล่งที่คุณเชื่อถือ</translation>
+        </message>
+        <message>
+            <source>Add source</source>
+            <translation>เพิ่มแหล่ง</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>ยกเลิก</translation>
+        </message>
+        <message>
+            <source>Remove %1?</source>
+            <translation>ลบ %1 หรือไม่</translation>
+        </message>
+        <message>
+            <source>The app you installed from %1 stays on this PC, but it stops getting updates. You can uninstall it as well.</source>
+            <translation>แอปที่คุณติดตั้งจาก %1 จะยังอยู่ในพีซีเครื่องนี้ แต่จะไม่ได้รับการอัปเดต คุณถอนการติดตั้งแอปได้เช่นกัน</translation>
+        </message>
+        <message>
+            <source>The %1 apps you installed from %2 stay on this PC, but they stop getting updates. You can uninstall them as well.</source>
+            <translation>แอป %1 ตัวที่คุณติดตั้งจาก %2 จะยังอยู่ในพีซีเครื่องนี้ แต่จะไม่ได้รับการอัปเดต คุณถอนการติดตั้งแอปเหล่านั้นได้เช่นกัน</translation>
+        </message>
+        <message>
+            <source>Its apps leave the Store. You can add it again at any time.</source>
+            <translation>แอปของแหล่งนี้จะหายไปจาก Store คุณเพิ่มกลับมาได้ทุกเมื่อ</translation>
+        </message>
+        <message>
+            <source>Remove and keep apps</source>
+            <translation>ลบและเก็บแอปไว้</translation>
+        </message>
+        <message>
+            <source>Remove and uninstall the app</source>
+            <translation>ลบและถอนการติดตั้งแอป</translation>
+        </message>
+        <message>
+            <source>Remove and uninstall apps</source>
+            <translation>ลบและถอนการติดตั้งแอป</translation>
+        </message>
+    </context>
+    <context>
+        <name>Sources</name>
+        <message>
+            <source>Apps from their makers and the community, checked by Flathub and run in a sandbox</source>
+            <translation>แอปจากผู้สร้างและชุมชน ตรวจสอบโดย Flathub และทำงานในแซนด์บ็อกซ์</translation>
+        </message>
+        <message>
+            <source>Wild OS itself, the apps we make and their updates</source>
+            <translation>Wild OS เอง แอปที่เราสร้าง และการอัปเดตของแอปเหล่านั้น</translation>
+        </message>
+        <message>
+            <source>The system Wild OS is built on, and thousands of apps tested with it</source>
+            <translation>ระบบที่ Wild OS สร้างขึ้นบนนั้น และแอปนับพันที่ทดสอบกับระบบนี้</translation>
+        </message>
+        <message>
+            <source>Only secure addresses can be added. They start with https://.</source>
+            <translation>เพิ่มได้เฉพาะที่อยู่ที่ปลอดภัย ซึ่งขึ้นต้นด้วย https://</translation>
+        </message>
+        <message>
+            <source>Couldn't download the source's details from %1. Check you're online and the address is right.</source>
+            <translation>ดาวน์โหลดรายละเอียดของแหล่งจาก %1 ไม่ได้ ตรวจสอบว่าออนไลน์อยู่และที่อยู่ถูกต้อง</translation>
+        </message>
+        <message>
+            <source>This file can't be read. It may have been moved, or be only partly downloaded.</source>
+            <translation>อ่านไฟล์นี้ไม่ได้ ไฟล์อาจถูกย้าย หรือดาวน์โหลดมาไม่ครบ</translation>
+        </message>
+        <message>
+            <source>This isn't a source of apps the Store can read. A source's file ends in .flatpakrepo.</source>
+            <translation>นี่ไม่ใช่แหล่งแอปที่ Store อ่านได้ ไฟล์ของแหล่งลงท้ายด้วย .flatpakrepo</translation>
+        </message>
+        <message>
+            <source>Flathub is already set up. Every app on it is in the Store.</source>
+            <translation>ตั้งค่า Flathub ไว้แล้ว แอปทั้งหมดบน Flathub อยู่ใน Store</translation>
+        </message>
+        <message>
+            <source>%1 doesn't use a secure connection, so it can't be added.</source>
+            <translation>%1 ไม่ได้ใช้การเชื่อมต่อที่ปลอดภัย จึงเพิ่มไม่ได้</translation>
+        </message>
+        <message>
+            <source>%1 doesn't sign its apps, so it can't be added. Wild OS only adds sources that do.</source>
+            <translation>%1 ไม่ได้ลงนามแอปของตน จึงเพิ่มไม่ได้ Wild OS เพิ่มเฉพาะแหล่งที่ลงนาม</translation>
+        </message>
+        <message>
+            <source>%1 is already a source.</source>
+            <translation>%1 เป็นแหล่งอยู่แล้ว</translation>
         </message>
     </context>
     <context>

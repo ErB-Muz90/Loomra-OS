@@ -255,7 +255,27 @@
         </message>
         <message>
             <source>We recommend a different version</source>
-            <translation type="unfinished" />
+            <translation>Rekomenduojame kitą versiją</translation>
+        </message>
+        <message>
+            <source>Installing the sandboxed version, from %1</source>
+            <translation>Diegiama izoliuota versija iš %1</translation>
+        </message>
+        <message>
+            <source>Installed from %1</source>
+            <translation>Įdiegta iš %1</translation>
+        </message>
+        <message>
+            <source>From %1</source>
+            <translation>Iš %1</translation>
+        </message>
+        <message>
+            <source>%1 is in %2 sources. Each has its own version, and updates come from the one you install it from.</source>
+            <translation>%1 yra %2 šaltiniuose. Kiekvienas turi savo versiją, o naujinimai ateina iš to šaltinio, iš kurio įdiegėte.</translation>
+        </message>
+        <message>
+            <source>Install from %1 instead</source>
+            <translation>Vietoj to įdiegti iš %1</translation>
         </message>
     </context>
     <context>
@@ -955,6 +975,30 @@ Pasilaikykite viską, ką darote.</translation>
             <source>Flathub is not available right now.</source>
             <translation>Flathub šiuo metu nepasiekiamas.</translation>
         </message>
+        <message>
+            <source>%1 isn't signed with the key in its file, so it wasn't added.</source>
+            <translation>%1 nepasirašytas raktu, esančiu jo faile, todėl nebuvo pridėtas.</translation>
+        </message>
+        <message>
+            <source>Couldn't reach %1, so it wasn't added. Check you're online and the address is right.</source>
+            <translation>Nepavyko pasiekti %1, todėl šaltinis nebuvo pridėtas. Patikrinkite, ar esate prisijungę ir ar adresas teisingas.</translation>
+        </message>
+        <message>
+            <source>%1 is already a source.</source>
+            <translation>%1 jau yra šaltinis.</translation>
+        </message>
+        <message>
+            <source>%1 couldn't be added. Its file may be out of date.</source>
+            <translation>Nepavyko pridėti %1. Jo failas gali būti pasenęs.</translation>
+        </message>
+        <message>
+            <source>Flatpak isn't working right now, so nothing was added.</source>
+            <translation>Flatpak šiuo metu neveikia, todėl nieko nepridėta.</translation>
+        </message>
+        <message>
+            <source>The source couldn't be removed. Try again in a moment.</source>
+            <translation>Nepavyko pašalinti šaltinio. Bandykite dar kartą po akimirkos.</translation>
+        </message>
     </context>
     <context>
         <name>LibraryPage</name>
@@ -1083,23 +1127,23 @@ Pasilaikykite viską, ką darote.</translation>
         </message>
         <message>
             <source>It would replace a part of Wild OS that other parts need, so it can't be installed. Look for the app in the Store instead.</source>
-            <translation type="unfinished" />
+            <translation>Ji pakeistų Wild OS dalį, kurios reikia kitoms dalims, todėl jos įdiegti negalima. Programos ieškokite Store.</translation>
         </message>
         <message>
             <source>It would replace %1, a part of Wild OS that other parts need, so it can't be installed. Look for the app in the Store instead.</source>
-            <translation type="unfinished" />
+            <translation>Ji pakeistų %1, Wild OS dalį, kurios reikia kitoms dalims, todėl jos įdiegti negalima. Programos ieškokite Store.</translation>
         </message>
         <message>
             <source>Flathub is already set up. Every app on it is in the Store.</source>
             <translation>Flathub jau nustatytas. Kiekviena jo programa yra Store.</translation>
         </message>
         <message>
-            <source>This file adds %1 as a place to get apps from. The Store gets apps from Flathub only, so it doesn't add other places. To install an app from there, open that app's .flatpakref file instead.</source>
-            <translation>Šis failas prideda %1 kaip vietą, iš kurios gaunamos programos. Store programas gauna tik iš Flathub, todėl kitų vietų neprideda. Norėdami įdiegti programą iš ten, verčiau atidarykite tos programos .flatpakref failą.</translation>
-        </message>
-        <message>
             <source>The file couldn't be downloaded from %1. Check your connection and try again.</source>
             <translation>Nepavyko atsisiųsti failo iš %1. Patikrinkite ryšį ir bandykite dar kartą.</translation>
+        </message>
+        <message>
+            <source>This file adds %1 as a place to get apps from. Add it in the Store's Settings, under Sources.</source>
+            <translation>Šis failas prideda %1 kaip vietą programoms gauti. Pridėkite jį Store nustatymuose, skiltyje Šaltiniai.</translation>
         </message>
     </context>
     <context>
@@ -1222,15 +1266,19 @@ Pasilaikykite viską, ką darote.</translation>
         </message>
         <message>
             <source>Close navigation</source>
-            <translation type="unfinished" />
+            <translation>Uždaryti naršymą</translation>
         </message>
         <message>
             <source>Open navigation</source>
-            <translation type="unfinished" />
+            <translation>Atidaryti naršymą</translation>
         </message>
         <message>
             <source>Open the download page</source>
-            <translation type="unfinished" />
+            <translation>Atidaryti atsisiuntimo puslapį</translation>
+        </message>
+        <message>
+            <source>Settings</source>
+            <translation>Nustatymai</translation>
         </message>
     </context>
     <context>
@@ -1284,7 +1332,7 @@ Pasilaikykite viską, ką darote.</translation>
         </message>
         <message>
             <source>Installing this app would remove a part of Wild OS that other parts need, so it wasn't installed.</source>
-            <translation type="unfinished" />
+            <translation>Įdiegus šią programą būtų pašalinta Wild OS dalis, kurios reikia kitoms dalims, todėl ji nebuvo įdiegta.</translation>
         </message>
     </context>
     <context>
@@ -1343,6 +1391,220 @@ Pasilaikykite viską, ką darote.</translation>
         <message>
             <source>More results</source>
             <translation>Daugiau rezultatų</translation>
+        </message>
+    </context>
+    <context>
+        <name>SettingsPage</name>
+        <message>
+            <source>1 app</source>
+            <translation>1 programa</translation>
+        </message>
+        <message>
+            <source>%1 apps</source>
+            <translation>Programų: %1</translation>
+        </message>
+        <message>
+            <source>Settings</source>
+            <translation>Nustatymai</translation>
+        </message>
+        <message>
+            <source>Sources</source>
+            <translation>Šaltiniai</translation>
+        </message>
+        <message>
+            <source>Where the Store gets apps from. An app that's in more than one source installs from Flathub unless you pick another on its page.</source>
+            <translation>Iš kur Store gauna programas. Programa, esanti keliuose šaltiniuose, diegiama iš Flathub, nebent jos puslapyje pasirinksite kitą.</translation>
+        </message>
+        <message>
+            <source>Working on it</source>
+            <translation>Dirbama</translation>
+        </message>
+        <message>
+            <source>Off. Apps installed from here don't get updates.</source>
+            <translation>Išjungta. Iš čia įdiegtos programos negauna naujinimų.</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <translation>Išjungta</translation>
+        </message>
+        <message>
+            <source>%1 only from here</source>
+            <translation>%1 tik iš čia</translation>
+        </message>
+        <message>
+            <source>%1 installed</source>
+            <translation>Įdiegta: %1</translation>
+        </message>
+        <message>
+            <source>Managed by Wild OS</source>
+            <translation>Tvarko Wild OS</translation>
+        </message>
+        <message>
+            <source>Remove</source>
+            <translation>Išimti</translation>
+        </message>
+        <message>
+            <source>Remove %1</source>
+            <translation>Išimti %1</translation>
+        </message>
+        <message>
+            <source>The Store's own apps come from Flathub, so it stays on</source>
+            <translation>Store savo programas gauna iš Flathub, todėl jis lieka įjungtas</translation>
+        </message>
+        <message>
+            <source>Add a source</source>
+            <translation>Pridėti šaltinį</translation>
+        </message>
+        <message>
+            <source>Some apps, and test versions of others, come from places other than Flathub. Paste the address of the source's .flatpakrepo file, or open one you've downloaded.</source>
+            <translation>Kai kurios programos ir kitų bandomosios versijos gaunamos ne iš Flathub. Įklijuokite šaltinio .flatpakrepo failo adresą arba atidarykite atsisiųstą failą.</translation>
+        </message>
+        <message>
+            <source>Address of the source</source>
+            <translation>Šaltinio adresas</translation>
+        </message>
+        <message>
+            <source>Add</source>
+            <translation>Pridėti</translation>
+        </message>
+        <message>
+            <source>Open a file</source>
+            <translation>Atidaryti failą</translation>
+        </message>
+        <message>
+            <source>%1 was added. Its apps are in the Store now.</source>
+            <translation>%1 pridėtas. Jo programos dabar yra Store.</translation>
+        </message>
+        <message>
+            <source>Suggested</source>
+            <translation>Siūlomi</translation>
+        </message>
+        <message>
+            <source>Test versions of apps before they reach Flathub. Newer, and more likely to have problems.</source>
+            <translation>Bandomosios programų versijos, kol jos nepasiekė Flathub. Naujesnės ir dažniau turi problemų.</translation>
+        </message>
+        <message>
+            <source>Add Flathub Beta</source>
+            <translation>Pridėti Flathub Beta</translation>
+        </message>
+        <message>
+            <source>Package repositories, such as PPAs, can't be added here. They can stop Wild OS from updating.</source>
+            <translation>Paketų saugyklų, pavyzdžiui, PPA, čia pridėti negalima. Jos gali neleisti Wild OS atsinaujinti.</translation>
+        </message>
+        <message>
+            <source>Open a source</source>
+            <translation>Atidaryti šaltinį</translation>
+        </message>
+        <message>
+            <source>Flatpak sources (*.flatpakrepo)</source>
+            <translation>Flatpak šaltiniai (*.flatpakrepo)</translation>
+        </message>
+        <message>
+            <source>All files (*)</source>
+            <translation>Visi failai (*)</translation>
+        </message>
+        <message>
+            <source>Add %1 as a source?</source>
+            <translation>Pridėti %1 kaip šaltinį?</translation>
+        </message>
+        <message>
+            <source>Address</source>
+            <translation>Adresas</translation>
+        </message>
+        <message>
+            <source>Website</source>
+            <translation>Svetainė</translation>
+        </message>
+        <message>
+            <source>Its signing key will be trusted, so apps from it install without asking again.</source>
+            <translation>Jo pasirašymo raktu bus pasitikima, todėl iš jo gautos programos diegiamos nebeklausiant.</translation>
+        </message>
+        <message>
+            <source>Apps from here aren't checked by Wild OS. Only add sources you trust.</source>
+            <translation>Wild OS netikrina iš čia gautų programų. Pridėkite tik šaltinius, kuriais pasitikite.</translation>
+        </message>
+        <message>
+            <source>Add source</source>
+            <translation>Pridėti šaltinį</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Atšaukti</translation>
+        </message>
+        <message>
+            <source>Remove %1?</source>
+            <translation>Išimti %1?</translation>
+        </message>
+        <message>
+            <source>The app you installed from %1 stays on this PC, but it stops getting updates. You can uninstall it as well.</source>
+            <translation>Programa, kurią įdiegėte iš %1, lieka šiame kompiuteryje, bet nebegauna naujinimų. Galite ją ir pašalinti.</translation>
+        </message>
+        <message>
+            <source>The %1 apps you installed from %2 stay on this PC, but they stop getting updates. You can uninstall them as well.</source>
+            <translation>Programos (%1), kurias įdiegėte iš %2, lieka šiame kompiuteryje, bet nebegauna naujinimų. Galite jas ir pašalinti.</translation>
+        </message>
+        <message>
+            <source>Its apps leave the Store. You can add it again at any time.</source>
+            <translation>Jo programos dings iš Store. Galite jį vėl pridėti bet kada.</translation>
+        </message>
+        <message>
+            <source>Remove and keep apps</source>
+            <translation>Išimti ir palikti programas</translation>
+        </message>
+        <message>
+            <source>Remove and uninstall the app</source>
+            <translation>Išimti ir pašalinti programą</translation>
+        </message>
+        <message>
+            <source>Remove and uninstall apps</source>
+            <translation>Išimti ir pašalinti programas</translation>
+        </message>
+    </context>
+    <context>
+        <name>Sources</name>
+        <message>
+            <source>Apps from their makers and the community, checked by Flathub and run in a sandbox</source>
+            <translation>Programos iš jų kūrėjų ir bendruomenės, Flathub patikrintos ir veikiančios izoliuotai</translation>
+        </message>
+        <message>
+            <source>Wild OS itself, the apps we make and their updates</source>
+            <translation>Pati Wild OS, mūsų kuriamos programos ir jų naujinimai</translation>
+        </message>
+        <message>
+            <source>The system Wild OS is built on, and thousands of apps tested with it</source>
+            <translation>Sistema, ant kurios sukurta Wild OS, ir tūkstančiai su ja išbandytų programų</translation>
+        </message>
+        <message>
+            <source>Only secure addresses can be added. They start with https://.</source>
+            <translation>Galima pridėti tik saugius adresus. Jie prasideda https://.</translation>
+        </message>
+        <message>
+            <source>Couldn't download the source's details from %1. Check you're online and the address is right.</source>
+            <translation>Nepavyko atsisiųsti šaltinio informacijos iš %1. Patikrinkite, ar esate prisijungę ir ar adresas teisingas.</translation>
+        </message>
+        <message>
+            <source>This file can't be read. It may have been moved, or be only partly downloaded.</source>
+            <translation>Šio failo nepavyksta perskaityti. Jis galėjo būti perkeltas arba atsisiųstas tik iš dalies.</translation>
+        </message>
+        <message>
+            <source>This isn't a source of apps the Store can read. A source's file ends in .flatpakrepo.</source>
+            <translation>Tai ne programų šaltinis, kurį Store gali perskaityti. Šaltinio failo plėtinys yra .flatpakrepo.</translation>
+        </message>
+        <message>
+            <source>Flathub is already set up. Every app on it is in the Store.</source>
+            <translation>Flathub jau nustatytas. Visos jo programos yra Store.</translation>
+        </message>
+        <message>
+            <source>%1 doesn't use a secure connection, so it can't be added.</source>
+            <translation>%1 nenaudoja saugaus ryšio, todėl jo pridėti negalima.</translation>
+        </message>
+        <message>
+            <source>%1 doesn't sign its apps, so it can't be added. Wild OS only adds sources that do.</source>
+            <translation>%1 nepasirašo savo programų, todėl jo pridėti negalima. Wild OS prideda tik tokius šaltinius, kurie pasirašo.</translation>
+        </message>
+        <message>
+            <source>%1 is already a source.</source>
+            <translation>%1 jau yra šaltinis.</translation>
         </message>
     </context>
     <context>

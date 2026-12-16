@@ -207,7 +207,7 @@ int main(int argc, char *argv[])
     QCommandLineOption appOption(QStringLiteral("app"), QStringLiteral("Open the page of this app (an AppStream ID, package or Flathub ID)."),
                                  QStringLiteral("id"));
     QCommandLineOption searchOption(QStringLiteral("search"), QStringLiteral("Search for this text."), QStringLiteral("text"));
-    QCommandLineOption pageOption(QStringLiteral("page"), QStringLiteral("Open discover, swap, create, work, play, develop, categories, windowsapps, updates or library."), QStringLiteral("page"));
+    QCommandLineOption pageOption(QStringLiteral("page"), QStringLiteral("Open discover, swap, create, work, play, develop, categories, windowsapps, updates, library or settings."), QStringLiteral("page"));
     QCommandLineOption prefetchOption(QStringLiteral("prefetch"), QStringLiteral("Fetch the pictures of the apps the Store shows first, then exit."));
     parser.addOption(appOption);
     parser.addOption(searchOption);

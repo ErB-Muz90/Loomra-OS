@@ -255,7 +255,27 @@
         </message>
         <message>
             <source>We recommend a different version</source>
-            <translation type="unfinished" />
+            <translation>別のバージョンをおすすめします</translation>
+        </message>
+        <message>
+            <source>Installing the sandboxed version, from %1</source>
+            <translation>サンドボックス化されたバージョンを %1 からインストールしています</translation>
+        </message>
+        <message>
+            <source>Installed from %1</source>
+            <translation>%1 からインストール済み</translation>
+        </message>
+        <message>
+            <source>From %1</source>
+            <translation>%1 から</translation>
+        </message>
+        <message>
+            <source>%1 is in %2 sources. Each has its own version, and updates come from the one you install it from.</source>
+            <translation>%1 は %2 個のソースにあります。ソースごとにバージョンが異なり、更新は、インストールしたソースから提供されます。</translation>
+        </message>
+        <message>
+            <source>Install from %1 instead</source>
+            <translation>代わりに %1 からインストール</translation>
         </message>
     </context>
     <context>
@@ -955,6 +975,30 @@ Keep everything you do.</source>
             <source>Flathub is not available right now.</source>
             <translation>現在 Flathub は利用できません。</translation>
         </message>
+        <message>
+            <source>%1 isn't signed with the key in its file, so it wasn't added.</source>
+            <translation>%1 はファイル内のキーで署名されていないため、追加されませんでした。</translation>
+        </message>
+        <message>
+            <source>Couldn't reach %1, so it wasn't added. Check you're online and the address is right.</source>
+            <translation>%1 に接続できなかったため、追加されませんでした。オンラインであることと、アドレスが正しいことを確認してください。</translation>
+        </message>
+        <message>
+            <source>%1 is already a source.</source>
+            <translation>%1 は既にソースとして追加されています。</translation>
+        </message>
+        <message>
+            <source>%1 couldn't be added. Its file may be out of date.</source>
+            <translation>%1 を追加できませんでした。ファイルが古い可能性があります。</translation>
+        </message>
+        <message>
+            <source>Flatpak isn't working right now, so nothing was added.</source>
+            <translation>Flatpak が現在動作していないため、何も追加されませんでした。</translation>
+        </message>
+        <message>
+            <source>The source couldn't be removed. Try again in a moment.</source>
+            <translation>ソースを削除できませんでした。しばらくしてからもう一度お試しください。</translation>
+        </message>
     </context>
     <context>
         <name>LibraryPage</name>
@@ -1083,23 +1127,23 @@ Keep everything you do.</source>
         </message>
         <message>
             <source>It would replace a part of Wild OS that other parts need, so it can't be installed. Look for the app in the Store instead.</source>
-            <translation type="unfinished" />
+            <translation>Wild OS の他の部分が必要とする部分を置き換えてしまうため、インストールできません。代わりに Store でアプリを探してください。</translation>
         </message>
         <message>
             <source>It would replace %1, a part of Wild OS that other parts need, so it can't be installed. Look for the app in the Store instead.</source>
-            <translation type="unfinished" />
+            <translation>Wild OS の他の部分が必要とする %1 を置き換えてしまうため、インストールできません。代わりに Store でアプリを探してください。</translation>
         </message>
         <message>
             <source>Flathub is already set up. Every app on it is in the Store.</source>
             <translation>Flathub はすでに設定済みです。Flathub のアプリはすべて Store にあります。</translation>
         </message>
         <message>
-            <source>This file adds %1 as a place to get apps from. The Store gets apps from Flathub only, so it doesn't add other places. To install an app from there, open that app's .flatpakref file instead.</source>
-            <translation>このファイルは %1 をアプリの入手先として追加します。Store は Flathub からのみアプリを入手するため、ほかの入手先は追加しません。そこからアプリをインストールするには、代わりにそのアプリの .flatpakref ファイルを開いてください。</translation>
-        </message>
-        <message>
             <source>The file couldn't be downloaded from %1. Check your connection and try again.</source>
             <translation>%1 からファイルをダウンロードできませんでした。接続を確認して、もう一度お試しください。</translation>
+        </message>
+        <message>
+            <source>This file adds %1 as a place to get apps from. Add it in the Store's Settings, under Sources.</source>
+            <translation>このファイルは、アプリの入手元として %1 を追加します。Store の設定の [ソース] で追加してください。</translation>
         </message>
     </context>
     <context>
@@ -1222,15 +1266,19 @@ Keep everything you do.</source>
         </message>
         <message>
             <source>Close navigation</source>
-            <translation type="unfinished" />
+            <translation>ナビゲーションを閉じる</translation>
         </message>
         <message>
             <source>Open navigation</source>
-            <translation type="unfinished" />
+            <translation>ナビゲーションを開く</translation>
         </message>
         <message>
             <source>Open the download page</source>
-            <translation type="unfinished" />
+            <translation>ダウンロード ページを開く</translation>
+        </message>
+        <message>
+            <source>Settings</source>
+            <translation>設定</translation>
         </message>
     </context>
     <context>
@@ -1284,7 +1332,7 @@ Keep everything you do.</source>
         </message>
         <message>
             <source>Installing this app would remove a part of Wild OS that other parts need, so it wasn't installed.</source>
-            <translation type="unfinished" />
+            <translation>このアプリをインストールすると、Wild OS の他の部分が必要とする部分が削除されてしまうため、インストールされませんでした。</translation>
         </message>
     </context>
     <context>
@@ -1343,6 +1391,220 @@ Keep everything you do.</source>
         <message>
             <source>More results</source>
             <translation>その他の結果</translation>
+        </message>
+    </context>
+    <context>
+        <name>SettingsPage</name>
+        <message>
+            <source>1 app</source>
+            <translation>1 個のアプリ</translation>
+        </message>
+        <message>
+            <source>%1 apps</source>
+            <translation>%1 個のアプリ</translation>
+        </message>
+        <message>
+            <source>Settings</source>
+            <translation>設定</translation>
+        </message>
+        <message>
+            <source>Sources</source>
+            <translation>ソース</translation>
+        </message>
+        <message>
+            <source>Where the Store gets apps from. An app that's in more than one source installs from Flathub unless you pick another on its page.</source>
+            <translation>Store がアプリを入手する場所です。複数のソースにあるアプリは、アプリのページで別のソースを選ばない限り Flathub からインストールされます。</translation>
+        </message>
+        <message>
+            <source>Working on it</source>
+            <translation>処理しています</translation>
+        </message>
+        <message>
+            <source>Off. Apps installed from here don't get updates.</source>
+            <translation>オフ。ここからインストールしたアプリは更新されません。</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <translation>オフ</translation>
+        </message>
+        <message>
+            <source>%1 only from here</source>
+            <translation>ここからのみ %1</translation>
+        </message>
+        <message>
+            <source>%1 installed</source>
+            <translation>%1 インストール済み</translation>
+        </message>
+        <message>
+            <source>Managed by Wild OS</source>
+            <translation>Wild OS が管理</translation>
+        </message>
+        <message>
+            <source>Remove</source>
+            <translation>削除</translation>
+        </message>
+        <message>
+            <source>Remove %1</source>
+            <translation>%1 を削除</translation>
+        </message>
+        <message>
+            <source>The Store's own apps come from Flathub, so it stays on</source>
+            <translation>Store 自体のアプリは Flathub から提供されるため、オンのままになります</translation>
+        </message>
+        <message>
+            <source>Add a source</source>
+            <translation>ソースを追加</translation>
+        </message>
+        <message>
+            <source>Some apps, and test versions of others, come from places other than Flathub. Paste the address of the source's .flatpakrepo file, or open one you've downloaded.</source>
+            <translation>一部のアプリや他のアプリのテスト バージョンは、Flathub 以外の場所から提供されます。ソースの .flatpakrepo ファイルのアドレスを貼り付けるか、ダウンロードしたファイルを開いてください。</translation>
+        </message>
+        <message>
+            <source>Address of the source</source>
+            <translation>ソースのアドレス</translation>
+        </message>
+        <message>
+            <source>Add</source>
+            <translation>追加</translation>
+        </message>
+        <message>
+            <source>Open a file</source>
+            <translation>ファイルを開く</translation>
+        </message>
+        <message>
+            <source>%1 was added. Its apps are in the Store now.</source>
+            <translation>%1 を追加しました。そのアプリが Store に表示されます。</translation>
+        </message>
+        <message>
+            <source>Suggested</source>
+            <translation>おすすめ</translation>
+        </message>
+        <message>
+            <source>Test versions of apps before they reach Flathub. Newer, and more likely to have problems.</source>
+            <translation>Flathub に登場する前のアプリのテスト バージョンです。より新しい反面、問題が起きやすくなります。</translation>
+        </message>
+        <message>
+            <source>Add Flathub Beta</source>
+            <translation>Flathub Beta を追加</translation>
+        </message>
+        <message>
+            <source>Package repositories, such as PPAs, can't be added here. They can stop Wild OS from updating.</source>
+            <translation>PPA などのパッケージ リポジトリは、ここでは追加できません。Wild OS を更新できなくなる場合があります。</translation>
+        </message>
+        <message>
+            <source>Open a source</source>
+            <translation>ソースを開く</translation>
+        </message>
+        <message>
+            <source>Flatpak sources (*.flatpakrepo)</source>
+            <translation>Flatpak ソース (*.flatpakrepo)</translation>
+        </message>
+        <message>
+            <source>All files (*)</source>
+            <translation>すべてのファイル (*)</translation>
+        </message>
+        <message>
+            <source>Add %1 as a source?</source>
+            <translation>%1 をソースとして追加しますか?</translation>
+        </message>
+        <message>
+            <source>Address</source>
+            <translation>アドレス</translation>
+        </message>
+        <message>
+            <source>Website</source>
+            <translation>Web サイト</translation>
+        </message>
+        <message>
+            <source>Its signing key will be trusted, so apps from it install without asking again.</source>
+            <translation>署名キーが信頼されるため、ここからのアプリは再確認なしでインストールされます。</translation>
+        </message>
+        <message>
+            <source>Apps from here aren't checked by Wild OS. Only add sources you trust.</source>
+            <translation>ここからのアプリは Wild OS では確認されません。信頼できるソースだけを追加してください。</translation>
+        </message>
+        <message>
+            <source>Add source</source>
+            <translation>ソースを追加</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>キャンセル</translation>
+        </message>
+        <message>
+            <source>Remove %1?</source>
+            <translation>%1 を削除しますか?</translation>
+        </message>
+        <message>
+            <source>The app you installed from %1 stays on this PC, but it stops getting updates. You can uninstall it as well.</source>
+            <translation>%1 からインストールしたアプリはこの PC に残りますが、更新されなくなります。アプリはアンインストールすることもできます。</translation>
+        </message>
+        <message>
+            <source>The %1 apps you installed from %2 stay on this PC, but they stop getting updates. You can uninstall them as well.</source>
+            <translation>%2 からインストールした %1 個のアプリはこの PC に残りますが、更新されなくなります。アプリはアンインストールすることもできます。</translation>
+        </message>
+        <message>
+            <source>Its apps leave the Store. You can add it again at any time.</source>
+            <translation>そのアプリは Store に表示されなくなります。いつでも再び追加できます。</translation>
+        </message>
+        <message>
+            <source>Remove and keep apps</source>
+            <translation>削除してアプリを残す</translation>
+        </message>
+        <message>
+            <source>Remove and uninstall the app</source>
+            <translation>削除してアプリをアンインストール</translation>
+        </message>
+        <message>
+            <source>Remove and uninstall apps</source>
+            <translation>削除してアプリをアンインストール</translation>
+        </message>
+    </context>
+    <context>
+        <name>Sources</name>
+        <message>
+            <source>Apps from their makers and the community, checked by Flathub and run in a sandbox</source>
+            <translation>開発元やコミュニティのアプリ。Flathub が確認し、サンドボックスで実行されます</translation>
+        </message>
+        <message>
+            <source>Wild OS itself, the apps we make and their updates</source>
+            <translation>Wild OS 本体、私たちが作ったアプリと、その更新</translation>
+        </message>
+        <message>
+            <source>The system Wild OS is built on, and thousands of apps tested with it</source>
+            <translation>Wild OS のベースとなるシステムと、それに合わせて検証された数千のアプリ</translation>
+        </message>
+        <message>
+            <source>Only secure addresses can be added. They start with https://.</source>
+            <translation>追加できるのは安全なアドレスのみです。アドレスは https:// で始まります。</translation>
+        </message>
+        <message>
+            <source>Couldn't download the source's details from %1. Check you're online and the address is right.</source>
+            <translation>%1 からソースの詳細をダウンロードできませんでした。オンラインであることと、アドレスが正しいことを確認してください。</translation>
+        </message>
+        <message>
+            <source>This file can't be read. It may have been moved, or be only partly downloaded.</source>
+            <translation>このファイルを読み取れません。移動されたか、一部しかダウンロードされていない可能性があります。</translation>
+        </message>
+        <message>
+            <source>This isn't a source of apps the Store can read. A source's file ends in .flatpakrepo.</source>
+            <translation>Store が読み取れるアプリのソースではありません。ソースのファイルは .flatpakrepo で終わります。</translation>
+        </message>
+        <message>
+            <source>Flathub is already set up. Every app on it is in the Store.</source>
+            <translation>Flathub は既に設定されています。Flathub のすべてのアプリが Store に表示されます。</translation>
+        </message>
+        <message>
+            <source>%1 doesn't use a secure connection, so it can't be added.</source>
+            <translation>%1 は安全な接続を使用していないため、追加できません。</translation>
+        </message>
+        <message>
+            <source>%1 doesn't sign its apps, so it can't be added. Wild OS only adds sources that do.</source>
+            <translation>%1 はアプリに署名していないため、追加できません。Wild OS は署名しているソースだけを追加します。</translation>
+        </message>
+        <message>
+            <source>%1 is already a source.</source>
+            <translation>%1 は既にソースとして追加されています。</translation>
         </message>
     </context>
     <context>

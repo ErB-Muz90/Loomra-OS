@@ -255,7 +255,27 @@
         </message>
         <message>
             <source>We recommend a different version</source>
-            <translation type="unfinished" />
+            <translation>आम्ही वेगळी आवृत्ती सुचवतो</translation>
+        </message>
+        <message>
+            <source>Installing the sandboxed version, from %1</source>
+            <translation>%1 वरून सँडबॉक्स केलेली आवृत्ती इंस्टॉल होत आहे</translation>
+        </message>
+        <message>
+            <source>Installed from %1</source>
+            <translation>%1 वरून इंस्टॉल केले</translation>
+        </message>
+        <message>
+            <source>From %1</source>
+            <translation>%1 वरून</translation>
+        </message>
+        <message>
+            <source>%1 is in %2 sources. Each has its own version, and updates come from the one you install it from.</source>
+            <translation>%1 हे %2 स्रोतांमध्ये आहे. प्रत्येकाची स्वतःची आवृत्ती आहे, आणि तुम्ही ज्या स्रोतावरून इंस्टॉल केले त्याच स्रोतावरून अपडेट्स येतात.</translation>
+        </message>
+        <message>
+            <source>Install from %1 instead</source>
+            <translation>त्याऐवजी %1 वरून इंस्टॉल करा</translation>
         </message>
     </context>
     <context>
@@ -955,6 +975,30 @@ Keep everything you do.</source>
             <source>Flathub is not available right now.</source>
             <translation>Flathub आत्ता उपलब्ध नाही.</translation>
         </message>
+        <message>
+            <source>%1 isn't signed with the key in its file, so it wasn't added.</source>
+            <translation>%1 वर त्याच्या फाइलमधील कीने सही केलेली नाही, म्हणून ते जोडले गेले नाही.</translation>
+        </message>
+        <message>
+            <source>Couldn't reach %1, so it wasn't added. Check you're online and the address is right.</source>
+            <translation>%1 शी संपर्क होऊ शकला नाही, म्हणून ते जोडले गेले नाही. तुम्ही ऑनलाइन आहात का आणि पत्ता बरोबर आहे का ते तपासा.</translation>
+        </message>
+        <message>
+            <source>%1 is already a source.</source>
+            <translation>%1 आधीपासूनच एक स्रोत आहे.</translation>
+        </message>
+        <message>
+            <source>%1 couldn't be added. Its file may be out of date.</source>
+            <translation>%1 जोडता आले नाही. त्याची फाइल जुनी असू शकते.</translation>
+        </message>
+        <message>
+            <source>Flatpak isn't working right now, so nothing was added.</source>
+            <translation>Flatpak सध्या नीट चालत नाही, म्हणून काहीही जोडले गेले नाही.</translation>
+        </message>
+        <message>
+            <source>The source couldn't be removed. Try again in a moment.</source>
+            <translation>स्रोत काढता आला नाही. थोड्या वेळाने पुन्हा प्रयत्न करा.</translation>
+        </message>
     </context>
     <context>
         <name>LibraryPage</name>
@@ -1083,23 +1127,23 @@ Keep everything you do.</source>
         </message>
         <message>
             <source>It would replace a part of Wild OS that other parts need, so it can't be installed. Look for the app in the Store instead.</source>
-            <translation type="unfinished" />
+            <translation>हे Wild OS चा असा एक भाग बदलेल ज्याची इतर भागांना गरज आहे, म्हणून ते इंस्टॉल करता येत नाही. त्याऐवजी Store मध्ये ॲप शोधा.</translation>
         </message>
         <message>
             <source>It would replace %1, a part of Wild OS that other parts need, so it can't be installed. Look for the app in the Store instead.</source>
-            <translation type="unfinished" />
+            <translation>हे %1 बदलेल, जो Wild OS चा असा भाग आहे ज्याची इतर भागांना गरज आहे, म्हणून ते इंस्टॉल करता येत नाही. त्याऐवजी Store मध्ये ॲप शोधा.</translation>
         </message>
         <message>
             <source>Flathub is already set up. Every app on it is in the Store.</source>
             <translation>Flathub आधीच सेट अप केलेले आहे. त्यावरील प्रत्येक ॲप Store मध्ये आहे.</translation>
         </message>
         <message>
-            <source>This file adds %1 as a place to get apps from. The Store gets apps from Flathub only, so it doesn't add other places. To install an app from there, open that app's .flatpakref file instead.</source>
-            <translation>ही फाइल %1 ला ॲप्स मिळवण्याचे ठिकाण म्हणून जोडते. Store फक्त Flathub वरून ॲप्स घेते, त्यामुळे ते इतर ठिकाणे जोडत नाही. तिथून ॲप इंस्टॉल करण्यासाठी, त्याऐवजी त्या ॲपची .flatpakref फाइल उघडा.</translation>
-        </message>
-        <message>
             <source>The file couldn't be downloaded from %1. Check your connection and try again.</source>
             <translation>%1 वरून फाइल डाउनलोड करता आली नाही. तुमचे कनेक्शन तपासा आणि पुन्हा प्रयत्न करा.</translation>
+        </message>
+        <message>
+            <source>This file adds %1 as a place to get apps from. Add it in the Store's Settings, under Sources.</source>
+            <translation>ही फाइल %1 ला ॲप्स मिळवण्याचे ठिकाण म्हणून जोडते. ती Store च्या सेटिंग्जमध्ये, स्रोत मध्ये जोडा.</translation>
         </message>
     </context>
     <context>
@@ -1222,15 +1266,19 @@ Keep everything you do.</source>
         </message>
         <message>
             <source>Close navigation</source>
-            <translation type="unfinished" />
+            <translation>नेव्हिगेशन बंद करा</translation>
         </message>
         <message>
             <source>Open navigation</source>
-            <translation type="unfinished" />
+            <translation>नेव्हिगेशन उघडा</translation>
         </message>
         <message>
             <source>Open the download page</source>
-            <translation type="unfinished" />
+            <translation>डाउनलोड पृष्ठ उघडा</translation>
+        </message>
+        <message>
+            <source>Settings</source>
+            <translation>सेटिंग्ज</translation>
         </message>
     </context>
     <context>
@@ -1284,7 +1332,7 @@ Keep everything you do.</source>
         </message>
         <message>
             <source>Installing this app would remove a part of Wild OS that other parts need, so it wasn't installed.</source>
-            <translation type="unfinished" />
+            <translation>हे ॲप इंस्टॉल केल्याने Wild OS चा असा एक भाग निघून जाईल ज्याची इतर भागांना गरज आहे, म्हणून ते इंस्टॉल केले गेले नाही.</translation>
         </message>
     </context>
     <context>
@@ -1343,6 +1391,220 @@ Keep everything you do.</source>
         <message>
             <source>More results</source>
             <translation>आणखी निकाल</translation>
+        </message>
+    </context>
+    <context>
+        <name>SettingsPage</name>
+        <message>
+            <source>1 app</source>
+            <translation>1 ॲप</translation>
+        </message>
+        <message>
+            <source>%1 apps</source>
+            <translation>%1 ॲप्स</translation>
+        </message>
+        <message>
+            <source>Settings</source>
+            <translation>सेटिंग्ज</translation>
+        </message>
+        <message>
+            <source>Sources</source>
+            <translation>स्रोत</translation>
+        </message>
+        <message>
+            <source>Where the Store gets apps from. An app that's in more than one source installs from Flathub unless you pick another on its page.</source>
+            <translation>Store ला ॲप्स कुठून मिळतात. एकापेक्षा जास्त स्रोतांमध्ये असलेले ॲप, त्याच्या पृष्ठावर दुसरा निवडला नाही तर Flathub वरून इंस्टॉल होते.</translation>
+        </message>
+        <message>
+            <source>Working on it</source>
+            <translation>काम सुरू आहे</translation>
+        </message>
+        <message>
+            <source>Off. Apps installed from here don't get updates.</source>
+            <translation>बंद. येथून इंस्टॉल केलेल्या ॲप्सना अपडेट्स मिळत नाहीत.</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <translation>बंद</translation>
+        </message>
+        <message>
+            <source>%1 only from here</source>
+            <translation>%1 फक्त येथून</translation>
+        </message>
+        <message>
+            <source>%1 installed</source>
+            <translation>%1 इंस्टॉल केलेले</translation>
+        </message>
+        <message>
+            <source>Managed by Wild OS</source>
+            <translation>Wild OS द्वारे व्यवस्थापित</translation>
+        </message>
+        <message>
+            <source>Remove</source>
+            <translation>काढा</translation>
+        </message>
+        <message>
+            <source>Remove %1</source>
+            <translation>%1 काढा</translation>
+        </message>
+        <message>
+            <source>The Store's own apps come from Flathub, so it stays on</source>
+            <translation>Store चे स्वतःचे ॲप्स Flathub वरून येतात, म्हणून ते चालू राहते</translation>
+        </message>
+        <message>
+            <source>Add a source</source>
+            <translation>स्रोत जोडा</translation>
+        </message>
+        <message>
+            <source>Some apps, and test versions of others, come from places other than Flathub. Paste the address of the source's .flatpakrepo file, or open one you've downloaded.</source>
+            <translation>काही ॲप्स, आणि इतरांच्या चाचणी आवृत्त्या, Flathub व्यतिरिक्त इतर ठिकाणांहून येतात. स्रोताच्या .flatpakrepo फाइलचा पत्ता पेस्ट करा, किंवा डाउनलोड केलेली फाइल उघडा.</translation>
+        </message>
+        <message>
+            <source>Address of the source</source>
+            <translation>स्रोताचा पत्ता</translation>
+        </message>
+        <message>
+            <source>Add</source>
+            <translation>जोडा</translation>
+        </message>
+        <message>
+            <source>Open a file</source>
+            <translation>फाइल उघडा</translation>
+        </message>
+        <message>
+            <source>%1 was added. Its apps are in the Store now.</source>
+            <translation>%1 जोडले गेले. त्याचे ॲप्स आता Store मध्ये आहेत.</translation>
+        </message>
+        <message>
+            <source>Suggested</source>
+            <translation>सुचवलेले</translation>
+        </message>
+        <message>
+            <source>Test versions of apps before they reach Flathub. Newer, and more likely to have problems.</source>
+            <translation>Flathub वर पोहोचण्यापूर्वी ॲप्सच्या चाचणी आवृत्त्या. नवीन, आणि समस्या असण्याची शक्यता जास्त.</translation>
+        </message>
+        <message>
+            <source>Add Flathub Beta</source>
+            <translation>Flathub Beta जोडा</translation>
+        </message>
+        <message>
+            <source>Package repositories, such as PPAs, can't be added here. They can stop Wild OS from updating.</source>
+            <translation>PPA सारख्या पॅकेज रिपॉझिटरी येथे जोडता येत नाहीत. त्यामुळे Wild OS चे अपडेट थांबू शकते.</translation>
+        </message>
+        <message>
+            <source>Open a source</source>
+            <translation>स्रोत उघडा</translation>
+        </message>
+        <message>
+            <source>Flatpak sources (*.flatpakrepo)</source>
+            <translation>Flatpak स्रोत (*.flatpakrepo)</translation>
+        </message>
+        <message>
+            <source>All files (*)</source>
+            <translation>सर्व फाइल्स (*)</translation>
+        </message>
+        <message>
+            <source>Add %1 as a source?</source>
+            <translation>%1 स्रोत म्हणून जोडायचे?</translation>
+        </message>
+        <message>
+            <source>Address</source>
+            <translation>पत्ता</translation>
+        </message>
+        <message>
+            <source>Website</source>
+            <translation>वेबसाइट</translation>
+        </message>
+        <message>
+            <source>Its signing key will be trusted, so apps from it install without asking again.</source>
+            <translation>त्याच्या साइनिंग कीवर विश्वास ठेवला जाईल, म्हणून त्यावरील ॲप्स पुन्हा न विचारता इंस्टॉल होतील.</translation>
+        </message>
+        <message>
+            <source>Apps from here aren't checked by Wild OS. Only add sources you trust.</source>
+            <translation>येथील ॲप्स Wild OS तपासत नाही. फक्त तुमचा विश्वास असलेले स्रोत जोडा.</translation>
+        </message>
+        <message>
+            <source>Add source</source>
+            <translation>स्रोत जोडा</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>रद्द करा</translation>
+        </message>
+        <message>
+            <source>Remove %1?</source>
+            <translation>%1 काढायचे?</translation>
+        </message>
+        <message>
+            <source>The app you installed from %1 stays on this PC, but it stops getting updates. You can uninstall it as well.</source>
+            <translation>%1 वरून इंस्टॉल केलेले ॲप या PC वर राहील, पण त्याला अपडेट्स मिळणार नाहीत. तुम्ही ते अनइंस्टॉलही करू शकता.</translation>
+        </message>
+        <message>
+            <source>The %1 apps you installed from %2 stay on this PC, but they stop getting updates. You can uninstall them as well.</source>
+            <translation>%2 वरून इंस्टॉल केलेले %1 ॲप्स या PC वर राहतील, पण त्यांना अपडेट्स मिळणार नाहीत. तुम्ही ते अनइंस्टॉलही करू शकता.</translation>
+        </message>
+        <message>
+            <source>Its apps leave the Store. You can add it again at any time.</source>
+            <translation>त्याचे ॲप्स Store मधून जातील. तुम्ही ते कधीही पुन्हा जोडू शकता.</translation>
+        </message>
+        <message>
+            <source>Remove and keep apps</source>
+            <translation>काढा आणि ॲप्स ठेवा</translation>
+        </message>
+        <message>
+            <source>Remove and uninstall the app</source>
+            <translation>काढा आणि ॲप अनइंस्टॉल करा</translation>
+        </message>
+        <message>
+            <source>Remove and uninstall apps</source>
+            <translation>काढा आणि ॲप्स अनइंस्टॉल करा</translation>
+        </message>
+    </context>
+    <context>
+        <name>Sources</name>
+        <message>
+            <source>Apps from their makers and the community, checked by Flathub and run in a sandbox</source>
+            <translation>निर्मात्यांचे आणि समुदायाचे ॲप्स, Flathub ने तपासलेले आणि सँडबॉक्समध्ये चालणारे</translation>
+        </message>
+        <message>
+            <source>Wild OS itself, the apps we make and their updates</source>
+            <translation>Wild OS स्वतः, आम्ही बनवलेले ॲप्स आणि त्यांचे अपडेट्स</translation>
+        </message>
+        <message>
+            <source>The system Wild OS is built on, and thousands of apps tested with it</source>
+            <translation>ज्यावर Wild OS बनले आहे ती सिस्टम, आणि त्यासोबत तपासलेले हजारो ॲप्स</translation>
+        </message>
+        <message>
+            <source>Only secure addresses can be added. They start with https://.</source>
+            <translation>फक्त सुरक्षित पत्ते जोडता येतात. ते https:// ने सुरू होतात.</translation>
+        </message>
+        <message>
+            <source>Couldn't download the source's details from %1. Check you're online and the address is right.</source>
+            <translation>%1 वरून स्रोताचा तपशील डाउनलोड करता आला नाही. तुम्ही ऑनलाइन आहात का आणि पत्ता बरोबर आहे का ते तपासा.</translation>
+        </message>
+        <message>
+            <source>This file can't be read. It may have been moved, or be only partly downloaded.</source>
+            <translation>ही फाइल वाचता येत नाही. ती हलवली गेली असू शकते, किंवा फक्त अर्धवट डाउनलोड झाली असू शकते.</translation>
+        </message>
+        <message>
+            <source>This isn't a source of apps the Store can read. A source's file ends in .flatpakrepo.</source>
+            <translation>हा Store वाचू शकेल असा ॲप्सचा स्रोत नाही. स्रोताची फाइल .flatpakrepo ने संपते.</translation>
+        </message>
+        <message>
+            <source>Flathub is already set up. Every app on it is in the Store.</source>
+            <translation>Flathub आधीच सेट अप केलेले आहे. त्यावरील प्रत्येक ॲप Store मध्ये आहे.</translation>
+        </message>
+        <message>
+            <source>%1 doesn't use a secure connection, so it can't be added.</source>
+            <translation>%1 सुरक्षित कनेक्शन वापरत नाही, म्हणून ते जोडता येत नाही.</translation>
+        </message>
+        <message>
+            <source>%1 doesn't sign its apps, so it can't be added. Wild OS only adds sources that do.</source>
+            <translation>%1 त्याच्या ॲप्सवर सही करत नाही, म्हणून ते जोडता येत नाही. Wild OS फक्त सही करणारे स्रोत जोडते.</translation>
+        </message>
+        <message>
+            <source>%1 is already a source.</source>
+            <translation>%1 आधीपासूनच एक स्रोत आहे.</translation>
         </message>
     </context>
     <context>

@@ -1,3 +1,19 @@
+wildos-store (0.1.37) trixie; urgency=medium
+
+  * The Store has a Settings page that lists where apps come from:
+    Flathub, any other Flatpak source, and Wild OS's and Debian's own
+    repositories, which Wild OS manages. Flatpak sources other than
+    Flathub can be switched off or removed, keeping or uninstalling the
+    apps that came from them.
+  * Add a source from its .flatpakrepo address or file, with Flathub Beta
+    one click away. The Store shows what it is and asks first, adds only
+    signed sources, and opening a .flatpakrepo now leads there.
+  * Apps from every source are in the Store's lists and search. An app
+    in several sources has one page that says where it comes from and
+    lets you pick, with Flathub as the default.
+
+ -- Wild OS Developers <dev@wildos.io>  Wed, 16 Dec 2026 14:00:35 +0000
+
 wildos-store (0.1.36) trixie; urgency=medium
 
   * Install on flathub.org opens the app's page in the Store with Install

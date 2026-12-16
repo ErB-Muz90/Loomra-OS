@@ -255,7 +255,27 @@
         </message>
         <message>
             <source>We recommend a different version</source>
-            <translation type="unfinished" />
+            <translation>نوصي بإصدار آخر</translation>
+        </message>
+        <message>
+            <source>Installing the sandboxed version, from %1</source>
+            <translation>جارٍ تثبيت الإصدار المعزول في وضع الحماية، من %1</translation>
+        </message>
+        <message>
+            <source>Installed from %1</source>
+            <translation>تم التثبيت من %1</translation>
+        </message>
+        <message>
+            <source>From %1</source>
+            <translation>من %1</translation>
+        </message>
+        <message>
+            <source>%1 is in %2 sources. Each has its own version, and updates come from the one you install it from.</source>
+            <translation>يوجد %1 في %2 من المصادر. لكل مصدر إصدار خاص به، وتأتي التحديثات من المصدر الذي ثبّتّه منه.</translation>
+        </message>
+        <message>
+            <source>Install from %1 instead</source>
+            <translation>التثبيت من %1 بدلًا من ذلك</translation>
         </message>
     </context>
     <context>
@@ -955,6 +975,30 @@ Keep everything you do.</source>
             <source>Flathub is not available right now.</source>
             <translation>Flathub غير متاح الآن.</translation>
         </message>
+        <message>
+            <source>%1 isn't signed with the key in its file, so it wasn't added.</source>
+            <translation>لم يتم توقيع %1 بالمفتاح الموجود في ملفه، لذا لم تتم إضافته.</translation>
+        </message>
+        <message>
+            <source>Couldn't reach %1, so it wasn't added. Check you're online and the address is right.</source>
+            <translation>تعذر الوصول إلى %1، لذا لم تتم إضافته. تأكد من اتصالك بالإنترنت وأن العنوان صحيح.</translation>
+        </message>
+        <message>
+            <source>%1 is already a source.</source>
+            <translation>%1 مصدر مضاف بالفعل.</translation>
+        </message>
+        <message>
+            <source>%1 couldn't be added. Its file may be out of date.</source>
+            <translation>تعذرت إضافة %1. ربما يكون ملفه قديمًا.</translation>
+        </message>
+        <message>
+            <source>Flatpak isn't working right now, so nothing was added.</source>
+            <translation>لا يعمل Flatpak الآن، لذا لم تتم إضافة أي شيء.</translation>
+        </message>
+        <message>
+            <source>The source couldn't be removed. Try again in a moment.</source>
+            <translation>تعذرت إزالة المصدر. حاول مرة أخرى بعد قليل.</translation>
+        </message>
     </context>
     <context>
         <name>LibraryPage</name>
@@ -1083,23 +1127,23 @@ Keep everything you do.</source>
         </message>
         <message>
             <source>It would replace a part of Wild OS that other parts need, so it can't be installed. Look for the app in the Store instead.</source>
-            <translation type="unfinished" />
+            <translation>سيحل محل جزء من Wild OS تحتاج إليه أجزاء أخرى، لذا لا يمكن تثبيته. ابحث عن التطبيق في Store بدلًا من ذلك.</translation>
         </message>
         <message>
             <source>It would replace %1, a part of Wild OS that other parts need, so it can't be installed. Look for the app in the Store instead.</source>
-            <translation type="unfinished" />
+            <translation>سيحل محل %1، وهو جزء من Wild OS تحتاج إليه أجزاء أخرى، لذا لا يمكن تثبيته. ابحث عن التطبيق في Store بدلًا من ذلك.</translation>
         </message>
         <message>
             <source>Flathub is already set up. Every app on it is in the Store.</source>
             <translation>Flathub مُعدّ بالفعل. كل تطبيق عليه موجود في Store.</translation>
         </message>
         <message>
-            <source>This file adds %1 as a place to get apps from. The Store gets apps from Flathub only, so it doesn't add other places. To install an app from there, open that app's .flatpakref file instead.</source>
-            <translation>يضيف هذا الملف %1 كمكان للحصول على التطبيقات. يحصل Store على التطبيقات من Flathub فقط، لذا لا يضيف أماكن أخرى. لتثبيت تطبيق من هناك، افتح ملف .flatpakref الخاص بذلك التطبيق بدلًا من ذلك.</translation>
-        </message>
-        <message>
             <source>The file couldn't be downloaded from %1. Check your connection and try again.</source>
             <translation>تعذّر تنزيل الملف من %1. تحقق من اتصالك وحاول مرة أخرى.</translation>
+        </message>
+        <message>
+            <source>This file adds %1 as a place to get apps from. Add it in the Store's Settings, under Sources.</source>
+            <translation>يضيف هذا الملف %1 كمكان للحصول على التطبيقات. أضفه من الإعدادات في Store، ضمن المصادر.</translation>
         </message>
     </context>
     <context>
@@ -1222,15 +1266,19 @@ Keep everything you do.</source>
         </message>
         <message>
             <source>Close navigation</source>
-            <translation type="unfinished" />
+            <translation>إغلاق التنقل</translation>
         </message>
         <message>
             <source>Open navigation</source>
-            <translation type="unfinished" />
+            <translation>فتح التنقل</translation>
         </message>
         <message>
             <source>Open the download page</source>
-            <translation type="unfinished" />
+            <translation>فتح صفحة التنزيل</translation>
+        </message>
+        <message>
+            <source>Settings</source>
+            <translation>الإعدادات</translation>
         </message>
     </context>
     <context>
@@ -1284,7 +1332,7 @@ Keep everything you do.</source>
         </message>
         <message>
             <source>Installing this app would remove a part of Wild OS that other parts need, so it wasn't installed.</source>
-            <translation type="unfinished" />
+            <translation>سيؤدي تثبيت هذا التطبيق إلى إزالة جزء من Wild OS تحتاج إليه أجزاء أخرى، لذا لم يتم تثبيته.</translation>
         </message>
     </context>
     <context>
@@ -1343,6 +1391,220 @@ Keep everything you do.</source>
         <message>
             <source>More results</source>
             <translation>المزيد من النتائج</translation>
+        </message>
+    </context>
+    <context>
+        <name>SettingsPage</name>
+        <message>
+            <source>1 app</source>
+            <translation>تطبيق واحد</translation>
+        </message>
+        <message>
+            <source>%1 apps</source>
+            <translation>%1 من التطبيقات</translation>
+        </message>
+        <message>
+            <source>Settings</source>
+            <translation>الإعدادات</translation>
+        </message>
+        <message>
+            <source>Sources</source>
+            <translation>المصادر</translation>
+        </message>
+        <message>
+            <source>Where the Store gets apps from. An app that's in more than one source installs from Flathub unless you pick another on its page.</source>
+            <translation>المكان الذي يحصل منه Store على التطبيقات. يتم تثبيت التطبيق الموجود في أكثر من مصدر من Flathub ما لم تختر مصدرًا آخر في صفحته.</translation>
+        </message>
+        <message>
+            <source>Working on it</source>
+            <translation>جارٍ العمل على ذلك</translation>
+        </message>
+        <message>
+            <source>Off. Apps installed from here don't get updates.</source>
+            <translation>إيقاف. لا تتلقى التطبيقات المثبتة من هنا تحديثات.</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <translation>إيقاف</translation>
+        </message>
+        <message>
+            <source>%1 only from here</source>
+            <translation>%1 من هنا فقط</translation>
+        </message>
+        <message>
+            <source>%1 installed</source>
+            <translation>%1 مثبّت</translation>
+        </message>
+        <message>
+            <source>Managed by Wild OS</source>
+            <translation>تتم إدارته بواسطة Wild OS</translation>
+        </message>
+        <message>
+            <source>Remove</source>
+            <translation>إزالة</translation>
+        </message>
+        <message>
+            <source>Remove %1</source>
+            <translation>إزالة %1</translation>
+        </message>
+        <message>
+            <source>The Store's own apps come from Flathub, so it stays on</source>
+            <translation>تأتي تطبيقات Store نفسها من Flathub، لذا يبقى قيد التشغيل</translation>
+        </message>
+        <message>
+            <source>Add a source</source>
+            <translation>إضافة مصدر</translation>
+        </message>
+        <message>
+            <source>Some apps, and test versions of others, come from places other than Flathub. Paste the address of the source's .flatpakrepo file, or open one you've downloaded.</source>
+            <translation>تأتي بعض التطبيقات، والإصدارات التجريبية من تطبيقات أخرى، من أماكن غير Flathub. الصق عنوان ملف .flatpakrepo الخاص بالمصدر، أو افتح ملفًا نزّلته.</translation>
+        </message>
+        <message>
+            <source>Address of the source</source>
+            <translation>عنوان المصدر</translation>
+        </message>
+        <message>
+            <source>Add</source>
+            <translation>إضافة</translation>
+        </message>
+        <message>
+            <source>Open a file</source>
+            <translation>فتح ملف</translation>
+        </message>
+        <message>
+            <source>%1 was added. Its apps are in the Store now.</source>
+            <translation>تمت إضافة %1. أصبحت تطبيقاته في Store الآن.</translation>
+        </message>
+        <message>
+            <source>Suggested</source>
+            <translation>مقترح</translation>
+        </message>
+        <message>
+            <source>Test versions of apps before they reach Flathub. Newer, and more likely to have problems.</source>
+            <translation>إصدارات تجريبية من التطبيقات قبل وصولها إلى Flathub. أحدث، وأكثر عرضة للمشكلات.</translation>
+        </message>
+        <message>
+            <source>Add Flathub Beta</source>
+            <translation>إضافة Flathub Beta</translation>
+        </message>
+        <message>
+            <source>Package repositories, such as PPAs, can't be added here. They can stop Wild OS from updating.</source>
+            <translation>لا يمكن إضافة مستودعات الحزم، مثل PPA، هنا. فقد تمنع Wild OS من التحديث.</translation>
+        </message>
+        <message>
+            <source>Open a source</source>
+            <translation>فتح مصدر</translation>
+        </message>
+        <message>
+            <source>Flatpak sources (*.flatpakrepo)</source>
+            <translation>مصادر Flatpak (*.flatpakrepo)</translation>
+        </message>
+        <message>
+            <source>All files (*)</source>
+            <translation>كل الملفات (*)</translation>
+        </message>
+        <message>
+            <source>Add %1 as a source?</source>
+            <translation>إضافة %1 كمصدر؟</translation>
+        </message>
+        <message>
+            <source>Address</source>
+            <translation>العنوان</translation>
+        </message>
+        <message>
+            <source>Website</source>
+            <translation>موقع الويب</translation>
+        </message>
+        <message>
+            <source>Its signing key will be trusted, so apps from it install without asking again.</source>
+            <translation>سيتم الوثوق بمفتاح التوقيع الخاص به، لذا تُثبَّت التطبيقات منه دون سؤال مرة أخرى.</translation>
+        </message>
+        <message>
+            <source>Apps from here aren't checked by Wild OS. Only add sources you trust.</source>
+            <translation>لا يفحص Wild OS التطبيقات من هنا. أضف المصادر التي تثق بها فقط.</translation>
+        </message>
+        <message>
+            <source>Add source</source>
+            <translation>إضافة المصدر</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>إلغاء الأمر</translation>
+        </message>
+        <message>
+            <source>Remove %1?</source>
+            <translation>إزالة %1؟</translation>
+        </message>
+        <message>
+            <source>The app you installed from %1 stays on this PC, but it stops getting updates. You can uninstall it as well.</source>
+            <translation>يبقى التطبيق الذي ثبّتّه من %1 على هذا الكمبيوتر، لكنه يتوقف عن تلقي التحديثات. يمكنك إلغاء تثبيته أيضًا.</translation>
+        </message>
+        <message>
+            <source>The %1 apps you installed from %2 stay on this PC, but they stop getting updates. You can uninstall them as well.</source>
+            <translation>تبقى التطبيقات %1 التي ثبّتّها من %2 على هذا الكمبيوتر، لكنها تتوقف عن تلقي التحديثات. يمكنك إلغاء تثبيتها أيضًا.</translation>
+        </message>
+        <message>
+            <source>Its apps leave the Store. You can add it again at any time.</source>
+            <translation>تغادر تطبيقاته Store. يمكنك إضافته مرة أخرى في أي وقت.</translation>
+        </message>
+        <message>
+            <source>Remove and keep apps</source>
+            <translation>إزالة مع الإبقاء على التطبيقات</translation>
+        </message>
+        <message>
+            <source>Remove and uninstall the app</source>
+            <translation>إزالة وإلغاء تثبيت التطبيق</translation>
+        </message>
+        <message>
+            <source>Remove and uninstall apps</source>
+            <translation>إزالة وإلغاء تثبيت التطبيقات</translation>
+        </message>
+    </context>
+    <context>
+        <name>Sources</name>
+        <message>
+            <source>Apps from their makers and the community, checked by Flathub and run in a sandbox</source>
+            <translation>تطبيقات من صانعيها والمجتمع، يفحصها Flathub وتعمل في وضع الحماية</translation>
+        </message>
+        <message>
+            <source>Wild OS itself, the apps we make and their updates</source>
+            <translation>Wild OS نفسه، والتطبيقات التي نصنعها وتحديثاتها</translation>
+        </message>
+        <message>
+            <source>The system Wild OS is built on, and thousands of apps tested with it</source>
+            <translation>النظام الذي بُني عليه Wild OS، وآلاف التطبيقات المختبرة معه</translation>
+        </message>
+        <message>
+            <source>Only secure addresses can be added. They start with https://.</source>
+            <translation>لا يمكن إضافة سوى العناوين الآمنة. تبدأ بـ https://.</translation>
+        </message>
+        <message>
+            <source>Couldn't download the source's details from %1. Check you're online and the address is right.</source>
+            <translation>تعذر تنزيل تفاصيل المصدر من %1. تأكد من اتصالك بالإنترنت وأن العنوان صحيح.</translation>
+        </message>
+        <message>
+            <source>This file can't be read. It may have been moved, or be only partly downloaded.</source>
+            <translation>تعذرت قراءة هذا الملف. ربما تم نقله، أو لم يكتمل تنزيله.</translation>
+        </message>
+        <message>
+            <source>This isn't a source of apps the Store can read. A source's file ends in .flatpakrepo.</source>
+            <translation>هذا ليس مصدر تطبيقات يمكن لـ Store قراءته. ينتهي ملف المصدر بـ .flatpakrepo.</translation>
+        </message>
+        <message>
+            <source>Flathub is already set up. Every app on it is in the Store.</source>
+            <translation>Flathub معدّ بالفعل. كل تطبيق عليه موجود في Store.</translation>
+        </message>
+        <message>
+            <source>%1 doesn't use a secure connection, so it can't be added.</source>
+            <translation>لا يستخدم %1 اتصالًا آمنًا، لذا لا يمكن إضافته.</translation>
+        </message>
+        <message>
+            <source>%1 doesn't sign its apps, so it can't be added. Wild OS only adds sources that do.</source>
+            <translation>لا يوقّع %1 تطبيقاته، لذا لا يمكن إضافته. يضيف Wild OS المصادر التي توقّع تطبيقاتها فقط.</translation>
+        </message>
+        <message>
+            <source>%1 is already a source.</source>
+            <translation>%1 مصدر مضاف بالفعل.</translation>
         </message>
     </context>
     <context>

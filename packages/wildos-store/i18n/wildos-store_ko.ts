@@ -255,7 +255,27 @@
         </message>
         <message>
             <source>We recommend a different version</source>
-            <translation type="unfinished" />
+            <translation>다른 버전을 권장합니다</translation>
+        </message>
+        <message>
+            <source>Installing the sandboxed version, from %1</source>
+            <translation>샌드박스 적용 버전을 %1에서 설치하는 중입니다</translation>
+        </message>
+        <message>
+            <source>Installed from %1</source>
+            <translation>%1에서 설치됨</translation>
+        </message>
+        <message>
+            <source>From %1</source>
+            <translation>%1 제공</translation>
+        </message>
+        <message>
+            <source>%1 is in %2 sources. Each has its own version, and updates come from the one you install it from.</source>
+            <translation>%1은(는) 소스 %2곳에 있습니다. 소스마다 버전이 다르며, 업데이트는 설치한 소스에서 제공됩니다.</translation>
+        </message>
+        <message>
+            <source>Install from %1 instead</source>
+            <translation>대신 %1에서 설치</translation>
         </message>
     </context>
     <context>
@@ -955,6 +975,30 @@ Keep everything you do.</source>
             <source>Flathub is not available right now.</source>
             <translation>지금은 Flathub를 사용할 수 없습니다.</translation>
         </message>
+        <message>
+            <source>%1 isn't signed with the key in its file, so it wasn't added.</source>
+            <translation>%1은(는) 파일에 있는 키로 서명되지 않아 추가되지 않았습니다.</translation>
+        </message>
+        <message>
+            <source>Couldn't reach %1, so it wasn't added. Check you're online and the address is right.</source>
+            <translation>%1에 연결할 수 없어 추가되지 않았습니다. 온라인 상태이고 주소가 올바른지 확인하세요.</translation>
+        </message>
+        <message>
+            <source>%1 is already a source.</source>
+            <translation>%1은(는) 이미 소스로 추가되어 있습니다.</translation>
+        </message>
+        <message>
+            <source>%1 couldn't be added. Its file may be out of date.</source>
+            <translation>%1을(를) 추가할 수 없습니다. 파일이 오래되었을 수 있습니다.</translation>
+        </message>
+        <message>
+            <source>Flatpak isn't working right now, so nothing was added.</source>
+            <translation>Flatpak이 지금 작동하지 않아 아무것도 추가되지 않았습니다.</translation>
+        </message>
+        <message>
+            <source>The source couldn't be removed. Try again in a moment.</source>
+            <translation>소스를 제거할 수 없습니다. 잠시 후 다시 시도하세요.</translation>
+        </message>
     </context>
     <context>
         <name>LibraryPage</name>
@@ -1083,23 +1127,23 @@ Keep everything you do.</source>
         </message>
         <message>
             <source>It would replace a part of Wild OS that other parts need, so it can't be installed. Look for the app in the Store instead.</source>
-            <translation type="unfinished" />
+            <translation>Wild OS의 다른 부분에 필요한 부분을 대체하므로 설치할 수 없습니다. 대신 Store에서 앱을 찾아보세요.</translation>
         </message>
         <message>
             <source>It would replace %1, a part of Wild OS that other parts need, so it can't be installed. Look for the app in the Store instead.</source>
-            <translation type="unfinished" />
+            <translation>Wild OS의 다른 부분에 필요한 %1을(를) 대체하므로 설치할 수 없습니다. 대신 Store에서 앱을 찾아보세요.</translation>
         </message>
         <message>
             <source>Flathub is already set up. Every app on it is in the Store.</source>
             <translation>Flathub는 이미 설정되어 있습니다. Flathub의 모든 앱이 Store에 있습니다.</translation>
         </message>
         <message>
-            <source>This file adds %1 as a place to get apps from. The Store gets apps from Flathub only, so it doesn't add other places. To install an app from there, open that app's .flatpakref file instead.</source>
-            <translation>이 파일은 %1을(를) 앱을 받을 곳으로 추가합니다. Store는 Flathub에서만 앱을 받으므로 다른 곳을 추가하지 않습니다. 그곳의 앱을 설치하려면 대신 해당 앱의 .flatpakref 파일을 여세요.</translation>
-        </message>
-        <message>
             <source>The file couldn't be downloaded from %1. Check your connection and try again.</source>
             <translation>%1에서 파일을 다운로드할 수 없습니다. 연결을 확인하고 다시 시도하세요.</translation>
+        </message>
+        <message>
+            <source>This file adds %1 as a place to get apps from. Add it in the Store's Settings, under Sources.</source>
+            <translation>이 파일은 앱을 받을 수 있는 위치로 %1을(를) 추가합니다. Store 설정의 소스에서 추가하세요.</translation>
         </message>
     </context>
     <context>
@@ -1222,15 +1266,19 @@ Keep everything you do.</source>
         </message>
         <message>
             <source>Close navigation</source>
-            <translation type="unfinished" />
+            <translation>탐색 닫기</translation>
         </message>
         <message>
             <source>Open navigation</source>
-            <translation type="unfinished" />
+            <translation>탐색 열기</translation>
         </message>
         <message>
             <source>Open the download page</source>
-            <translation type="unfinished" />
+            <translation>다운로드 페이지 열기</translation>
+        </message>
+        <message>
+            <source>Settings</source>
+            <translation>설정</translation>
         </message>
     </context>
     <context>
@@ -1284,7 +1332,7 @@ Keep everything you do.</source>
         </message>
         <message>
             <source>Installing this app would remove a part of Wild OS that other parts need, so it wasn't installed.</source>
-            <translation type="unfinished" />
+            <translation>이 앱을 설치하면 Wild OS의 다른 부분에 필요한 부분이 제거되므로 설치되지 않았습니다.</translation>
         </message>
     </context>
     <context>
@@ -1343,6 +1391,220 @@ Keep everything you do.</source>
         <message>
             <source>More results</source>
             <translation>결과 더 보기</translation>
+        </message>
+    </context>
+    <context>
+        <name>SettingsPage</name>
+        <message>
+            <source>1 app</source>
+            <translation>앱 1개</translation>
+        </message>
+        <message>
+            <source>%1 apps</source>
+            <translation>앱 %1개</translation>
+        </message>
+        <message>
+            <source>Settings</source>
+            <translation>설정</translation>
+        </message>
+        <message>
+            <source>Sources</source>
+            <translation>소스</translation>
+        </message>
+        <message>
+            <source>Where the Store gets apps from. An app that's in more than one source installs from Flathub unless you pick another on its page.</source>
+            <translation>Store가 앱을 받는 위치입니다. 앱이 여러 소스에 있으면 앱 페이지에서 다른 소스를 선택하지 않는 한 Flathub에서 설치됩니다.</translation>
+        </message>
+        <message>
+            <source>Working on it</source>
+            <translation>작업 중</translation>
+        </message>
+        <message>
+            <source>Off. Apps installed from here don't get updates.</source>
+            <translation>끔. 여기서 설치한 앱은 업데이트되지 않습니다.</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <translation>끔</translation>
+        </message>
+        <message>
+            <source>%1 only from here</source>
+            <translation>여기에서만 %1</translation>
+        </message>
+        <message>
+            <source>%1 installed</source>
+            <translation>%1 설치됨</translation>
+        </message>
+        <message>
+            <source>Managed by Wild OS</source>
+            <translation>Wild OS에서 관리</translation>
+        </message>
+        <message>
+            <source>Remove</source>
+            <translation>제거</translation>
+        </message>
+        <message>
+            <source>Remove %1</source>
+            <translation>%1 제거</translation>
+        </message>
+        <message>
+            <source>The Store's own apps come from Flathub, so it stays on</source>
+            <translation>Store 자체 앱은 Flathub에서 제공되므로 켜진 상태로 유지됩니다</translation>
+        </message>
+        <message>
+            <source>Add a source</source>
+            <translation>소스 추가</translation>
+        </message>
+        <message>
+            <source>Some apps, and test versions of others, come from places other than Flathub. Paste the address of the source's .flatpakrepo file, or open one you've downloaded.</source>
+            <translation>일부 앱과 다른 앱의 테스트 버전은 Flathub 이외의 위치에서 제공됩니다. 소스의 .flatpakrepo 파일 주소를 붙여넣거나 다운로드한 파일을 여세요.</translation>
+        </message>
+        <message>
+            <source>Address of the source</source>
+            <translation>소스 주소</translation>
+        </message>
+        <message>
+            <source>Add</source>
+            <translation>추가</translation>
+        </message>
+        <message>
+            <source>Open a file</source>
+            <translation>파일 열기</translation>
+        </message>
+        <message>
+            <source>%1 was added. Its apps are in the Store now.</source>
+            <translation>%1을(를) 추가했습니다. 이제 해당 앱이 Store에 표시됩니다.</translation>
+        </message>
+        <message>
+            <source>Suggested</source>
+            <translation>추천</translation>
+        </message>
+        <message>
+            <source>Test versions of apps before they reach Flathub. Newer, and more likely to have problems.</source>
+            <translation>Flathub에 올라오기 전의 앱 테스트 버전입니다. 더 최신이지만 문제가 생길 가능성이 더 높습니다.</translation>
+        </message>
+        <message>
+            <source>Add Flathub Beta</source>
+            <translation>Flathub Beta 추가</translation>
+        </message>
+        <message>
+            <source>Package repositories, such as PPAs, can't be added here. They can stop Wild OS from updating.</source>
+            <translation>PPA 같은 패키지 리포지토리는 여기에서 추가할 수 없습니다. Wild OS 업데이트가 중단될 수 있습니다.</translation>
+        </message>
+        <message>
+            <source>Open a source</source>
+            <translation>소스 열기</translation>
+        </message>
+        <message>
+            <source>Flatpak sources (*.flatpakrepo)</source>
+            <translation>Flatpak 소스 (*.flatpakrepo)</translation>
+        </message>
+        <message>
+            <source>All files (*)</source>
+            <translation>모든 파일 (*)</translation>
+        </message>
+        <message>
+            <source>Add %1 as a source?</source>
+            <translation>%1을(를) 소스로 추가하시겠습니까?</translation>
+        </message>
+        <message>
+            <source>Address</source>
+            <translation>주소</translation>
+        </message>
+        <message>
+            <source>Website</source>
+            <translation>웹 사이트</translation>
+        </message>
+        <message>
+            <source>Its signing key will be trusted, so apps from it install without asking again.</source>
+            <translation>서명 키를 신뢰하므로 여기서 제공하는 앱은 다시 묻지 않고 설치됩니다.</translation>
+        </message>
+        <message>
+            <source>Apps from here aren't checked by Wild OS. Only add sources you trust.</source>
+            <translation>여기서 제공하는 앱은 Wild OS에서 확인하지 않습니다. 신뢰하는 소스만 추가하세요.</translation>
+        </message>
+        <message>
+            <source>Add source</source>
+            <translation>소스 추가</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>취소</translation>
+        </message>
+        <message>
+            <source>Remove %1?</source>
+            <translation>%1을(를) 제거하시겠습니까?</translation>
+        </message>
+        <message>
+            <source>The app you installed from %1 stays on this PC, but it stops getting updates. You can uninstall it as well.</source>
+            <translation>%1에서 설치한 앱은 이 PC에 남지만 업데이트되지 않습니다. 앱도 제거할 수 있습니다.</translation>
+        </message>
+        <message>
+            <source>The %1 apps you installed from %2 stay on this PC, but they stop getting updates. You can uninstall them as well.</source>
+            <translation>%2에서 설치한 앱 %1개는 이 PC에 남지만 업데이트되지 않습니다. 앱도 제거할 수 있습니다.</translation>
+        </message>
+        <message>
+            <source>Its apps leave the Store. You can add it again at any time.</source>
+            <translation>해당 앱이 Store에서 사라집니다. 언제든지 다시 추가할 수 있습니다.</translation>
+        </message>
+        <message>
+            <source>Remove and keep apps</source>
+            <translation>제거하고 앱 유지</translation>
+        </message>
+        <message>
+            <source>Remove and uninstall the app</source>
+            <translation>제거하고 앱 제거</translation>
+        </message>
+        <message>
+            <source>Remove and uninstall apps</source>
+            <translation>제거하고 앱 제거</translation>
+        </message>
+    </context>
+    <context>
+        <name>Sources</name>
+        <message>
+            <source>Apps from their makers and the community, checked by Flathub and run in a sandbox</source>
+            <translation>제작자와 커뮤니티의 앱으로, Flathub에서 확인하고 샌드박스에서 실행합니다</translation>
+        </message>
+        <message>
+            <source>Wild OS itself, the apps we make and their updates</source>
+            <translation>Wild OS 자체, 우리가 만든 앱과 해당 업데이트</translation>
+        </message>
+        <message>
+            <source>The system Wild OS is built on, and thousands of apps tested with it</source>
+            <translation>Wild OS의 기반이 되는 시스템과 이에 맞춰 테스트된 수천 개의 앱</translation>
+        </message>
+        <message>
+            <source>Only secure addresses can be added. They start with https://.</source>
+            <translation>보안 주소만 추가할 수 있습니다. 주소는 https://로 시작합니다.</translation>
+        </message>
+        <message>
+            <source>Couldn't download the source's details from %1. Check you're online and the address is right.</source>
+            <translation>%1에서 소스 정보를 다운로드할 수 없습니다. 온라인 상태이고 주소가 올바른지 확인하세요.</translation>
+        </message>
+        <message>
+            <source>This file can't be read. It may have been moved, or be only partly downloaded.</source>
+            <translation>이 파일을 읽을 수 없습니다. 파일이 이동되었거나 일부만 다운로드되었을 수 있습니다.</translation>
+        </message>
+        <message>
+            <source>This isn't a source of apps the Store can read. A source's file ends in .flatpakrepo.</source>
+            <translation>Store에서 읽을 수 있는 앱 소스가 아닙니다. 소스 파일은 .flatpakrepo로 끝납니다.</translation>
+        </message>
+        <message>
+            <source>Flathub is already set up. Every app on it is in the Store.</source>
+            <translation>Flathub는 이미 설정되어 있습니다. Flathub의 모든 앱이 Store에 있습니다.</translation>
+        </message>
+        <message>
+            <source>%1 doesn't use a secure connection, so it can't be added.</source>
+            <translation>%1은(는) 보안 연결을 사용하지 않으므로 추가할 수 없습니다.</translation>
+        </message>
+        <message>
+            <source>%1 doesn't sign its apps, so it can't be added. Wild OS only adds sources that do.</source>
+            <translation>%1은(는) 앱에 서명하지 않으므로 추가할 수 없습니다. Wild OS는 서명하는 소스만 추가합니다.</translation>
+        </message>
+        <message>
+            <source>%1 is already a source.</source>
+            <translation>%1은(는) 이미 소스로 추가되어 있습니다.</translation>
         </message>
     </context>
     <context>

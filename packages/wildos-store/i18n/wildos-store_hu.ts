@@ -255,7 +255,27 @@
         </message>
         <message>
             <source>We recommend a different version</source>
-            <translation type="unfinished" />
+            <translation>Másik verziót ajánlunk</translation>
+        </message>
+        <message>
+            <source>Installing the sandboxed version, from %1</source>
+            <translation>A védett környezetben futó verzió telepítése innen: %1</translation>
+        </message>
+        <message>
+            <source>Installed from %1</source>
+            <translation>Telepítve innen: %1</translation>
+        </message>
+        <message>
+            <source>From %1</source>
+            <translation>Forrás: %1</translation>
+        </message>
+        <message>
+            <source>%1 is in %2 sources. Each has its own version, and updates come from the one you install it from.</source>
+            <translation>A(z) %1 alkalmazás %2 forrásban érhető el. Mindegyiknek saját verziója van, a frissítések pedig abból a forrásból érkeznek, ahonnan telepítette.</translation>
+        </message>
+        <message>
+            <source>Install from %1 instead</source>
+            <translation>Inkább telepítés innen: %1</translation>
         </message>
     </context>
     <context>
@@ -955,6 +975,30 @@ Tartsa meg mindent, amit csinál.</translation>
             <source>Flathub is not available right now.</source>
             <translation>A Flathub most nem érhető el.</translation>
         </message>
+        <message>
+            <source>%1 isn't signed with the key in its file, so it wasn't added.</source>
+            <translation>A(z) %1 nincs a fájljában lévő kulccsal aláírva, ezért nem lett hozzáadva.</translation>
+        </message>
+        <message>
+            <source>Couldn't reach %1, so it wasn't added. Check you're online and the address is right.</source>
+            <translation>A(z) %1 nem érhető el, ezért nem lett hozzáadva. Ellenőrizze, hogy online van-e, és helyes-e a cím.</translation>
+        </message>
+        <message>
+            <source>%1 is already a source.</source>
+            <translation>A(z) %1 már forrás.</translation>
+        </message>
+        <message>
+            <source>%1 couldn't be added. Its file may be out of date.</source>
+            <translation>A(z) %1 nem adható hozzá. A fájlja elavult lehet.</translation>
+        </message>
+        <message>
+            <source>Flatpak isn't working right now, so nothing was added.</source>
+            <translation>A Flatpak most nem működik, ezért nem lett hozzáadva semmi.</translation>
+        </message>
+        <message>
+            <source>The source couldn't be removed. Try again in a moment.</source>
+            <translation>A forrás nem távolítható el. Próbálja újra egy perc múlva.</translation>
+        </message>
     </context>
     <context>
         <name>LibraryPage</name>
@@ -1083,23 +1127,23 @@ Tartsa meg mindent, amit csinál.</translation>
         </message>
         <message>
             <source>It would replace a part of Wild OS that other parts need, so it can't be installed. Look for the app in the Store instead.</source>
-            <translation type="unfinished" />
+            <translation>A Wild OS egy olyan részét cserélné le, amelyre más részeknek szüksége van, ezért nem telepíthető. Keresse inkább az alkalmazást a Store-ban.</translation>
         </message>
         <message>
             <source>It would replace %1, a part of Wild OS that other parts need, so it can't be installed. Look for the app in the Store instead.</source>
-            <translation type="unfinished" />
+            <translation>A Wild OS egy olyan részét, a(z) %1 összetevőt cserélné le, amelyre más részeknek szüksége van, ezért nem telepíthető. Keresse inkább az alkalmazást a Store-ban.</translation>
         </message>
         <message>
             <source>Flathub is already set up. Every app on it is in the Store.</source>
             <translation>A Flathub már be van állítva. Minden alkalmazása megtalálható a Store-ban.</translation>
         </message>
         <message>
-            <source>This file adds %1 as a place to get apps from. The Store gets apps from Flathub only, so it doesn't add other places. To install an app from there, open that app's .flatpakref file instead.</source>
-            <translation>Ez a fájl hozzáadja a(z) %1 helyet alkalmazások forrásaként. A Store csak a Flathubról szerez be alkalmazásokat, ezért más helyeket nem ad hozzá. Ha onnan szeretne alkalmazást telepíteni, nyissa meg inkább az alkalmazás .flatpakref fájlját.</translation>
-        </message>
-        <message>
             <source>The file couldn't be downloaded from %1. Check your connection and try again.</source>
             <translation>A fájlt nem sikerült letölteni innen: %1. Ellenőrizze a kapcsolatot, és próbálja újra.</translation>
+        </message>
+        <message>
+            <source>This file adds %1 as a place to get apps from. Add it in the Store's Settings, under Sources.</source>
+            <translation>Ez a fájl a(z) %1 forrást adja hozzá alkalmazások beszerzési helyeként. Adja hozzá a Store Beállítások oldalán, a Források alatt.</translation>
         </message>
     </context>
     <context>
@@ -1222,15 +1266,19 @@ Tartsa meg mindent, amit csinál.</translation>
         </message>
         <message>
             <source>Close navigation</source>
-            <translation type="unfinished" />
+            <translation>Navigáció bezárása</translation>
         </message>
         <message>
             <source>Open navigation</source>
-            <translation type="unfinished" />
+            <translation>Navigáció megnyitása</translation>
         </message>
         <message>
             <source>Open the download page</source>
-            <translation type="unfinished" />
+            <translation>A letöltési oldal megnyitása</translation>
+        </message>
+        <message>
+            <source>Settings</source>
+            <translation>Beállítások</translation>
         </message>
     </context>
     <context>
@@ -1284,7 +1332,7 @@ Tartsa meg mindent, amit csinál.</translation>
         </message>
         <message>
             <source>Installing this app would remove a part of Wild OS that other parts need, so it wasn't installed.</source>
-            <translation type="unfinished" />
+            <translation>Az alkalmazás telepítése eltávolítaná a Wild OS egy olyan részét, amelyre más részeknek szüksége van, ezért nem lett telepítve.</translation>
         </message>
     </context>
     <context>
@@ -1343,6 +1391,220 @@ Tartsa meg mindent, amit csinál.</translation>
         <message>
             <source>More results</source>
             <translation>További találatok</translation>
+        </message>
+    </context>
+    <context>
+        <name>SettingsPage</name>
+        <message>
+            <source>1 app</source>
+            <translation>1 alkalmazás</translation>
+        </message>
+        <message>
+            <source>%1 apps</source>
+            <translation>%1 alkalmazás</translation>
+        </message>
+        <message>
+            <source>Settings</source>
+            <translation>Beállítások</translation>
+        </message>
+        <message>
+            <source>Sources</source>
+            <translation>Források</translation>
+        </message>
+        <message>
+            <source>Where the Store gets apps from. An app that's in more than one source installs from Flathub unless you pick another on its page.</source>
+            <translation>Innen szerzi be az alkalmazásokat a Store. A több forrásban is elérhető alkalmazás a Flathubról települ, hacsak az oldalán nem választ másikat.</translation>
+        </message>
+        <message>
+            <source>Working on it</source>
+            <translation>Folyamatban</translation>
+        </message>
+        <message>
+            <source>Off. Apps installed from here don't get updates.</source>
+            <translation>Ki. Az innen telepített alkalmazások nem kapnak frissítést.</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <translation>Ki</translation>
+        </message>
+        <message>
+            <source>%1 only from here</source>
+            <translation>Csak innen: %1</translation>
+        </message>
+        <message>
+            <source>%1 installed</source>
+            <translation>%1 telepítve</translation>
+        </message>
+        <message>
+            <source>Managed by Wild OS</source>
+            <translation>A Wild OS kezeli</translation>
+        </message>
+        <message>
+            <source>Remove</source>
+            <translation>Törlés</translation>
+        </message>
+        <message>
+            <source>Remove %1</source>
+            <translation>Törlés: %1</translation>
+        </message>
+        <message>
+            <source>The Store's own apps come from Flathub, so it stays on</source>
+            <translation>A Store saját alkalmazásai a Flathubról származnak, ezért bekapcsolva marad</translation>
+        </message>
+        <message>
+            <source>Add a source</source>
+            <translation>Forrás hozzáadása</translation>
+        </message>
+        <message>
+            <source>Some apps, and test versions of others, come from places other than Flathub. Paste the address of the source's .flatpakrepo file, or open one you've downloaded.</source>
+            <translation>Egyes alkalmazások, illetve másoknak a tesztverziói a Flathubon kívüli helyekről származnak. Illessze be a forrás .flatpakrepo fájljának címét, vagy nyisson meg egy letöltött fájlt.</translation>
+        </message>
+        <message>
+            <source>Address of the source</source>
+            <translation>A forrás címe</translation>
+        </message>
+        <message>
+            <source>Add</source>
+            <translation>Hozzáadás</translation>
+        </message>
+        <message>
+            <source>Open a file</source>
+            <translation>Fájl megnyitása</translation>
+        </message>
+        <message>
+            <source>%1 was added. Its apps are in the Store now.</source>
+            <translation>A(z) %1 hozzá lett adva. Alkalmazásai most már a Store-ban vannak.</translation>
+        </message>
+        <message>
+            <source>Suggested</source>
+            <translation>Ajánlott</translation>
+        </message>
+        <message>
+            <source>Test versions of apps before they reach Flathub. Newer, and more likely to have problems.</source>
+            <translation>Alkalmazások tesztverziói, mielőtt a Flathubra kerülnének. Újabbak, de nagyobb eséllyel hibásak.</translation>
+        </message>
+        <message>
+            <source>Add Flathub Beta</source>
+            <translation>Flathub Beta hozzáadása</translation>
+        </message>
+        <message>
+            <source>Package repositories, such as PPAs, can't be added here. They can stop Wild OS from updating.</source>
+            <translation>A csomagtárak, például a PPA-k, itt nem adhatók hozzá. Megakadályozhatják a Wild OS frissítését.</translation>
+        </message>
+        <message>
+            <source>Open a source</source>
+            <translation>Forrás megnyitása</translation>
+        </message>
+        <message>
+            <source>Flatpak sources (*.flatpakrepo)</source>
+            <translation>Flatpak-források (*.flatpakrepo)</translation>
+        </message>
+        <message>
+            <source>All files (*)</source>
+            <translation>Minden fájl (*)</translation>
+        </message>
+        <message>
+            <source>Add %1 as a source?</source>
+            <translation>Hozzáadja forrásként: %1?</translation>
+        </message>
+        <message>
+            <source>Address</source>
+            <translation>Cím</translation>
+        </message>
+        <message>
+            <source>Website</source>
+            <translation>Webhely</translation>
+        </message>
+        <message>
+            <source>Its signing key will be trusted, so apps from it install without asking again.</source>
+            <translation>Az aláírókulcsa megbízható lesz, így az innen származó alkalmazások újabb kérdés nélkül települnek.</translation>
+        </message>
+        <message>
+            <source>Apps from here aren't checked by Wild OS. Only add sources you trust.</source>
+            <translation>Az innen származó alkalmazásokat a Wild OS nem ellenőrzi. Csak olyan forrásokat adjon hozzá, amelyekben megbízik.</translation>
+        </message>
+        <message>
+            <source>Add source</source>
+            <translation>Forrás hozzáadása</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Mégse</translation>
+        </message>
+        <message>
+            <source>Remove %1?</source>
+            <translation>Törli a következőt: %1?</translation>
+        </message>
+        <message>
+            <source>The app you installed from %1 stays on this PC, but it stops getting updates. You can uninstall it as well.</source>
+            <translation>A(z) %1 forrásból telepített alkalmazás a számítógépen marad, de nem kap több frissítést. Eltávolíthatja is.</translation>
+        </message>
+        <message>
+            <source>The %1 apps you installed from %2 stay on this PC, but they stop getting updates. You can uninstall them as well.</source>
+            <translation>A(z) %2 forrásból telepített %1 alkalmazás a számítógépen marad, de nem kapnak több frissítést. Eltávolíthatja őket is.</translation>
+        </message>
+        <message>
+            <source>Its apps leave the Store. You can add it again at any time.</source>
+            <translation>Az alkalmazásai eltűnnek a Store-ból. Bármikor újra hozzáadhatja.</translation>
+        </message>
+        <message>
+            <source>Remove and keep apps</source>
+            <translation>Törlés, az alkalmazások megtartásával</translation>
+        </message>
+        <message>
+            <source>Remove and uninstall the app</source>
+            <translation>Törlés és az alkalmazás eltávolítása</translation>
+        </message>
+        <message>
+            <source>Remove and uninstall apps</source>
+            <translation>Törlés és az alkalmazások eltávolítása</translation>
+        </message>
+    </context>
+    <context>
+        <name>Sources</name>
+        <message>
+            <source>Apps from their makers and the community, checked by Flathub and run in a sandbox</source>
+            <translation>Alkalmazások a készítőiktől és a közösségtől, a Flathub által ellenőrizve, védett környezetben futtatva</translation>
+        </message>
+        <message>
+            <source>Wild OS itself, the apps we make and their updates</source>
+            <translation>Maga a Wild OS, az általunk készített alkalmazások és azok frissítései</translation>
+        </message>
+        <message>
+            <source>The system Wild OS is built on, and thousands of apps tested with it</source>
+            <translation>A rendszer, amelyre a Wild OS épül, és több ezer alkalmazás, amelyeket ezzel teszteltek</translation>
+        </message>
+        <message>
+            <source>Only secure addresses can be added. They start with https://.</source>
+            <translation>Csak biztonságos címek adhatók hozzá. Ezek https://-sel kezdődnek.</translation>
+        </message>
+        <message>
+            <source>Couldn't download the source's details from %1. Check you're online and the address is right.</source>
+            <translation>A forrás adatai nem tölthetők le innen: %1. Ellenőrizze, hogy online van-e, és helyes-e a cím.</translation>
+        </message>
+        <message>
+            <source>This file can't be read. It may have been moved, or be only partly downloaded.</source>
+            <translation>A fájl nem olvasható. Lehet, hogy áthelyezték, vagy csak részben töltődött le.</translation>
+        </message>
+        <message>
+            <source>This isn't a source of apps the Store can read. A source's file ends in .flatpakrepo.</source>
+            <translation>Ez nem olyan alkalmazásforrás, amelyet a Store olvasni tud. A források fájlja .flatpakrepo kiterjesztésű.</translation>
+        </message>
+        <message>
+            <source>Flathub is already set up. Every app on it is in the Store.</source>
+            <translation>A Flathub már be van állítva. Minden alkalmazása elérhető a Store-ban.</translation>
+        </message>
+        <message>
+            <source>%1 doesn't use a secure connection, so it can't be added.</source>
+            <translation>A(z) %1 nem használ biztonságos kapcsolatot, ezért nem adható hozzá.</translation>
+        </message>
+        <message>
+            <source>%1 doesn't sign its apps, so it can't be added. Wild OS only adds sources that do.</source>
+            <translation>A(z) %1 nem írja alá az alkalmazásait, ezért nem adható hozzá. A Wild OS csak aláíró forrásokat ad hozzá.</translation>
+        </message>
+        <message>
+            <source>%1 is already a source.</source>
+            <translation>A(z) %1 már forrás.</translation>
         </message>
     </context>
     <context>

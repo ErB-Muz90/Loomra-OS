@@ -604,7 +604,9 @@ PageFlick {
 
         UI.Label {
             width: parent.width
-            text: page.sandboxed ? qsTr("Installing the sandboxed version, from Flathub") : qsTr("Installing the Wild OS version, from Debian")
+            text: !page.sandboxed ? qsTr("Installing the Wild OS version, from Debian")
+                : page.app.remote !== "flathub" ? qsTr("Installing the sandboxed version, from %1").arg(page.app.remoteTitle)
+                : qsTr("Installing the sandboxed version, from Flathub")
             size: 13.5
             font.weight: UI.Style.weightSemiBold
         }
@@ -624,6 +626,45 @@ PageFlick {
         StoreLink {
             text: page.sandboxed ? qsTr("Install the Wild OS version instead") : qsTr("Install the sandboxed version instead")
             onClicked: page.app.useSource(page.sandboxed ? "apt" : "flatpak")
+        }
+    }
+
+    // Where a Flatpak app comes from, once a source other than Flathub is
+    // set up, with the other sources that have it to pick instead. Each has
+    // its own build, and updates come from the one it was installed from.
+    Column {
+        Layout.fillWidth: true
+        visible: page.app !== null && page.sandboxed && page.app.otherSources && page.app.remoteTitle.length > 0 && !page.working
+        spacing: 4
+
+        UI.Label {
+            width: parent.width
+            text: !page.app ? ""
+                : page.app.installed ? qsTr("Installed from %1").arg(page.app.remoteTitle)
+                : qsTr("From %1").arg(page.app.remoteTitle)
+            size: 13.5
+            font.weight: UI.Style.weightSemiBold
+        }
+
+        UI.Label {
+            width: parent.width
+            visible: page.app !== null && !page.app.installed && page.app.flatpakSources.length > 1
+            text: page.app ? qsTr("%1 is in %2 sources. Each has its own version, and updates come from the one you install it from.").arg(page.app.name).arg(page.app.flatpakSources.length) : ""
+            size: 13
+            lineHeight: 1.45
+            color: Metrics.inkSecondary
+            wrapMode: Text.Wrap
+            elide: Text.ElideNone
+        }
+
+        Repeater {
+            model: page.app && !page.app.installed ? page.app.flatpakSources.filter(s => s.name !== page.app.remote) : []
+
+            StoreLink {
+                required property var modelData
+                text: qsTr("Install from %1 instead").arg(modelData.title)
+                onClicked: page.app.useRemote(modelData.name)
+            }
         }
     }
 

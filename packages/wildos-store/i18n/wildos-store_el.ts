@@ -255,7 +255,27 @@
         </message>
         <message>
             <source>We recommend a different version</source>
-            <translation type="unfinished" />
+            <translation>Προτείνουμε μια άλλη έκδοση</translation>
+        </message>
+        <message>
+            <source>Installing the sandboxed version, from %1</source>
+            <translation>Εγκατάσταση της απομονωμένης έκδοσης, από το %1</translation>
+        </message>
+        <message>
+            <source>Installed from %1</source>
+            <translation>Εγκαταστάθηκε από το %1</translation>
+        </message>
+        <message>
+            <source>From %1</source>
+            <translation>Από το %1</translation>
+        </message>
+        <message>
+            <source>%1 is in %2 sources. Each has its own version, and updates come from the one you install it from.</source>
+            <translation>Το %1 υπάρχει σε %2 πηγές. Κάθε μία έχει τη δική της έκδοση και οι ενημερώσεις έρχονται από την πηγή όπου το εγκαταστήσατε.</translation>
+        </message>
+        <message>
+            <source>Install from %1 instead</source>
+            <translation>Εγκατάσταση από το %1 αντί αυτού</translation>
         </message>
     </context>
     <context>
@@ -955,6 +975,30 @@ Keep everything you do.</source>
             <source>Flathub is not available right now.</source>
             <translation>Το Flathub δεν είναι διαθέσιμο αυτή τη στιγμή.</translation>
         </message>
+        <message>
+            <source>%1 isn't signed with the key in its file, so it wasn't added.</source>
+            <translation>Το %1 δεν είναι υπογεγραμμένο με το κλειδί του αρχείου του, επομένως δεν προστέθηκε.</translation>
+        </message>
+        <message>
+            <source>Couldn't reach %1, so it wasn't added. Check you're online and the address is right.</source>
+            <translation>Δεν ήταν δυνατή η σύνδεση με το %1, επομένως δεν προστέθηκε. Ελέγξτε ότι είστε συνδεδεμένοι και ότι η διεύθυνση είναι σωστή.</translation>
+        </message>
+        <message>
+            <source>%1 is already a source.</source>
+            <translation>Το %1 είναι ήδη πηγή.</translation>
+        </message>
+        <message>
+            <source>%1 couldn't be added. Its file may be out of date.</source>
+            <translation>Δεν ήταν δυνατή η προσθήκη του %1. Το αρχείο του μπορεί να είναι παλιό.</translation>
+        </message>
+        <message>
+            <source>Flatpak isn't working right now, so nothing was added.</source>
+            <translation>Το Flatpak δεν λειτουργεί αυτή τη στιγμή, επομένως δεν προστέθηκε τίποτα.</translation>
+        </message>
+        <message>
+            <source>The source couldn't be removed. Try again in a moment.</source>
+            <translation>Δεν ήταν δυνατή η κατάργηση της πηγής. Δοκιμάστε ξανά σε λίγο.</translation>
+        </message>
     </context>
     <context>
         <name>LibraryPage</name>
@@ -1083,23 +1127,23 @@ Keep everything you do.</source>
         </message>
         <message>
             <source>It would replace a part of Wild OS that other parts need, so it can't be installed. Look for the app in the Store instead.</source>
-            <translation type="unfinished" />
+            <translation>Θα αντικαταστήσει ένα τμήμα του Wild OS που το χρειάζονται άλλα τμήματα, επομένως δεν μπορεί να εγκατασταθεί. Αναζητήστε την εφαρμογή στο Store.</translation>
         </message>
         <message>
             <source>It would replace %1, a part of Wild OS that other parts need, so it can't be installed. Look for the app in the Store instead.</source>
-            <translation type="unfinished" />
+            <translation>Θα αντικαταστήσει το %1, ένα τμήμα του Wild OS που το χρειάζονται άλλα τμήματα, επομένως δεν μπορεί να εγκατασταθεί. Αναζητήστε την εφαρμογή στο Store.</translation>
         </message>
         <message>
             <source>Flathub is already set up. Every app on it is in the Store.</source>
             <translation>Το Flathub είναι ήδη ρυθμισμένο. Κάθε εφαρμογή του βρίσκεται στο Store.</translation>
         </message>
         <message>
-            <source>This file adds %1 as a place to get apps from. The Store gets apps from Flathub only, so it doesn't add other places. To install an app from there, open that app's .flatpakref file instead.</source>
-            <translation>Αυτό το αρχείο προσθέτει το %1 ως μέρος για λήψη εφαρμογών. Το Store παίρνει εφαρμογές μόνο από το Flathub, οπότε δεν προσθέτει άλλα μέρη. Για να εγκαταστήσετε μια εφαρμογή από εκεί, ανοίξτε αντί γι' αυτό το αρχείο .flatpakref της εφαρμογής.</translation>
-        </message>
-        <message>
             <source>The file couldn't be downloaded from %1. Check your connection and try again.</source>
             <translation>Δεν ήταν δυνατή η λήψη του αρχείου από το %1. Ελέγξτε τη σύνδεσή σας και δοκιμάστε ξανά.</translation>
+        </message>
+        <message>
+            <source>This file adds %1 as a place to get apps from. Add it in the Store's Settings, under Sources.</source>
+            <translation>Αυτό το αρχείο προσθέτει το %1 ως μέρος απ' όπου λαμβάνονται εφαρμογές. Προσθέστε το στις Ρυθμίσεις του Store, στην ενότητα Πηγές.</translation>
         </message>
     </context>
     <context>
@@ -1222,15 +1266,19 @@ Keep everything you do.</source>
         </message>
         <message>
             <source>Close navigation</source>
-            <translation type="unfinished" />
+            <translation>Κλείσιμο πλοήγησης</translation>
         </message>
         <message>
             <source>Open navigation</source>
-            <translation type="unfinished" />
+            <translation>Άνοιγμα πλοήγησης</translation>
         </message>
         <message>
             <source>Open the download page</source>
-            <translation type="unfinished" />
+            <translation>Άνοιγμα της σελίδας λήψης</translation>
+        </message>
+        <message>
+            <source>Settings</source>
+            <translation>Ρυθμίσεις</translation>
         </message>
     </context>
     <context>
@@ -1284,7 +1332,7 @@ Keep everything you do.</source>
         </message>
         <message>
             <source>Installing this app would remove a part of Wild OS that other parts need, so it wasn't installed.</source>
-            <translation type="unfinished" />
+            <translation>Η εγκατάσταση αυτής της εφαρμογής θα αφαιρούσε ένα τμήμα του Wild OS που το χρειάζονται άλλα τμήματα, επομένως δεν εγκαταστάθηκε.</translation>
         </message>
     </context>
     <context>
@@ -1343,6 +1391,220 @@ Keep everything you do.</source>
         <message>
             <source>More results</source>
             <translation>Περισσότερα αποτελέσματα</translation>
+        </message>
+    </context>
+    <context>
+        <name>SettingsPage</name>
+        <message>
+            <source>1 app</source>
+            <translation>1 εφαρμογή</translation>
+        </message>
+        <message>
+            <source>%1 apps</source>
+            <translation>%1 εφαρμογές</translation>
+        </message>
+        <message>
+            <source>Settings</source>
+            <translation>Ρυθμίσεις</translation>
+        </message>
+        <message>
+            <source>Sources</source>
+            <translation>Πηγές</translation>
+        </message>
+        <message>
+            <source>Where the Store gets apps from. An app that's in more than one source installs from Flathub unless you pick another on its page.</source>
+            <translation>Από πού παίρνει εφαρμογές το Store. Μια εφαρμογή που υπάρχει σε περισσότερες από μία πηγές εγκαθίσταται από το Flathub, εκτός αν επιλέξετε άλλη στη σελίδα της.</translation>
+        </message>
+        <message>
+            <source>Working on it</source>
+            <translation>Σε εξέλιξη</translation>
+        </message>
+        <message>
+            <source>Off. Apps installed from here don't get updates.</source>
+            <translation>Ανενεργή. Οι εφαρμογές που έχουν εγκατασταθεί από εδώ δεν ενημερώνονται.</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <translation>Ανενεργή</translation>
+        </message>
+        <message>
+            <source>%1 only from here</source>
+            <translation>%1 μόνο από εδώ</translation>
+        </message>
+        <message>
+            <source>%1 installed</source>
+            <translation>%1 εγκατεστημένες</translation>
+        </message>
+        <message>
+            <source>Managed by Wild OS</source>
+            <translation>Διαχειρίζεται από το Wild OS</translation>
+        </message>
+        <message>
+            <source>Remove</source>
+            <translation>Κατάργηση</translation>
+        </message>
+        <message>
+            <source>Remove %1</source>
+            <translation>Κατάργηση του %1</translation>
+        </message>
+        <message>
+            <source>The Store's own apps come from Flathub, so it stays on</source>
+            <translation>Οι δικές του εφαρμογές του Store προέρχονται από το Flathub, επομένως παραμένει ενεργό</translation>
+        </message>
+        <message>
+            <source>Add a source</source>
+            <translation>Προσθήκη πηγής</translation>
+        </message>
+        <message>
+            <source>Some apps, and test versions of others, come from places other than Flathub. Paste the address of the source's .flatpakrepo file, or open one you've downloaded.</source>
+            <translation>Ορισμένες εφαρμογές, και δοκιμαστικές εκδόσεις άλλων, προέρχονται από μέρη εκτός του Flathub. Επικολλήστε τη διεύθυνση του αρχείου .flatpakrepo της πηγής ή ανοίξτε ένα που έχετε κατεβάσει.</translation>
+        </message>
+        <message>
+            <source>Address of the source</source>
+            <translation>Διεύθυνση της πηγής</translation>
+        </message>
+        <message>
+            <source>Add</source>
+            <translation>Προσθήκη</translation>
+        </message>
+        <message>
+            <source>Open a file</source>
+            <translation>Άνοιγμα αρχείου</translation>
+        </message>
+        <message>
+            <source>%1 was added. Its apps are in the Store now.</source>
+            <translation>Το %1 προστέθηκε. Οι εφαρμογές του υπάρχουν πλέον στο Store.</translation>
+        </message>
+        <message>
+            <source>Suggested</source>
+            <translation>Προτεινόμενα</translation>
+        </message>
+        <message>
+            <source>Test versions of apps before they reach Flathub. Newer, and more likely to have problems.</source>
+            <translation>Δοκιμαστικές εκδόσεις εφαρμογών πριν φτάσουν στο Flathub. Νεότερες, αλλά με μεγαλύτερη πιθανότητα προβλημάτων.</translation>
+        </message>
+        <message>
+            <source>Add Flathub Beta</source>
+            <translation>Προσθήκη του Flathub Beta</translation>
+        </message>
+        <message>
+            <source>Package repositories, such as PPAs, can't be added here. They can stop Wild OS from updating.</source>
+            <translation>Τα αποθετήρια πακέτων, όπως τα PPA, δεν μπορούν να προστεθούν εδώ. Μπορεί να εμποδίσουν το Wild OS να ενημερώνεται.</translation>
+        </message>
+        <message>
+            <source>Open a source</source>
+            <translation>Άνοιγμα πηγής</translation>
+        </message>
+        <message>
+            <source>Flatpak sources (*.flatpakrepo)</source>
+            <translation>Πηγές Flatpak (*.flatpakrepo)</translation>
+        </message>
+        <message>
+            <source>All files (*)</source>
+            <translation>Όλα τα αρχεία (*)</translation>
+        </message>
+        <message>
+            <source>Add %1 as a source?</source>
+            <translation>Να προστεθεί το %1 ως πηγή;</translation>
+        </message>
+        <message>
+            <source>Address</source>
+            <translation>Διεύθυνση</translation>
+        </message>
+        <message>
+            <source>Website</source>
+            <translation>Ιστότοπος</translation>
+        </message>
+        <message>
+            <source>Its signing key will be trusted, so apps from it install without asking again.</source>
+            <translation>Το κλειδί υπογραφής της θα θεωρείται αξιόπιστο, επομένως οι εφαρμογές από αυτήν θα εγκαθίστανται χωρίς νέα ερώτηση.</translation>
+        </message>
+        <message>
+            <source>Apps from here aren't checked by Wild OS. Only add sources you trust.</source>
+            <translation>Οι εφαρμογές από εδώ δεν ελέγχονται από το Wild OS. Προσθέτετε μόνο πηγές που εμπιστεύεστε.</translation>
+        </message>
+        <message>
+            <source>Add source</source>
+            <translation>Προσθήκη πηγής</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Άκυρο</translation>
+        </message>
+        <message>
+            <source>Remove %1?</source>
+            <translation>Να καταργηθεί το %1;</translation>
+        </message>
+        <message>
+            <source>The app you installed from %1 stays on this PC, but it stops getting updates. You can uninstall it as well.</source>
+            <translation>Η εφαρμογή που εγκαταστήσατε από το %1 παραμένει σε αυτόν τον υπολογιστή, αλλά δεν θα ενημερώνεται πια. Μπορείτε να την απεγκαταστήσετε κι αυτή.</translation>
+        </message>
+        <message>
+            <source>The %1 apps you installed from %2 stay on this PC, but they stop getting updates. You can uninstall them as well.</source>
+            <translation>Οι %1 εφαρμογές που εγκαταστήσατε από το %2 παραμένουν σε αυτόν τον υπολογιστή, αλλά δεν θα ενημερώνονται πια. Μπορείτε να τις απεγκαταστήσετε κι αυτές.</translation>
+        </message>
+        <message>
+            <source>Its apps leave the Store. You can add it again at any time.</source>
+            <translation>Οι εφαρμογές της φεύγουν από το Store. Μπορείτε να την προσθέσετε ξανά οποιαδήποτε στιγμή.</translation>
+        </message>
+        <message>
+            <source>Remove and keep apps</source>
+            <translation>Κατάργηση και διατήρηση των εφαρμογών</translation>
+        </message>
+        <message>
+            <source>Remove and uninstall the app</source>
+            <translation>Κατάργηση και απεγκατάσταση της εφαρμογής</translation>
+        </message>
+        <message>
+            <source>Remove and uninstall apps</source>
+            <translation>Κατάργηση και απεγκατάσταση των εφαρμογών</translation>
+        </message>
+    </context>
+    <context>
+        <name>Sources</name>
+        <message>
+            <source>Apps from their makers and the community, checked by Flathub and run in a sandbox</source>
+            <translation>Εφαρμογές από τους δημιουργούς τους και την κοινότητα, ελεγμένες από το Flathub και εκτελούμενες σε απομόνωση</translation>
+        </message>
+        <message>
+            <source>Wild OS itself, the apps we make and their updates</source>
+            <translation>Το ίδιο το Wild OS, οι εφαρμογές που φτιάχνουμε και οι ενημερώσεις τους</translation>
+        </message>
+        <message>
+            <source>The system Wild OS is built on, and thousands of apps tested with it</source>
+            <translation>Το σύστημα πάνω στο οποίο βασίζεται το Wild OS και χιλιάδες εφαρμογές δοκιμασμένες με αυτό</translation>
+        </message>
+        <message>
+            <source>Only secure addresses can be added. They start with https://.</source>
+            <translation>Μπορούν να προστεθούν μόνο ασφαλείς διευθύνσεις. Ξεκινούν με https://.</translation>
+        </message>
+        <message>
+            <source>Couldn't download the source's details from %1. Check you're online and the address is right.</source>
+            <translation>Δεν ήταν δυνατή η λήψη των στοιχείων της πηγής από το %1. Ελέγξτε ότι είστε συνδεδεμένοι και ότι η διεύθυνση είναι σωστή.</translation>
+        </message>
+        <message>
+            <source>This file can't be read. It may have been moved, or be only partly downloaded.</source>
+            <translation>Αυτό το αρχείο δεν μπορεί να διαβαστεί. Μπορεί να έχει μετακινηθεί ή να έχει ληφθεί μόνο εν μέρει.</translation>
+        </message>
+        <message>
+            <source>This isn't a source of apps the Store can read. A source's file ends in .flatpakrepo.</source>
+            <translation>Αυτή δεν είναι πηγή εφαρμογών που μπορεί να διαβάσει το Store. Το αρχείο μιας πηγής τελειώνει σε .flatpakrepo.</translation>
+        </message>
+        <message>
+            <source>Flathub is already set up. Every app on it is in the Store.</source>
+            <translation>Το Flathub έχει ήδη ρυθμιστεί. Κάθε εφαρμογή του υπάρχει στο Store.</translation>
+        </message>
+        <message>
+            <source>%1 doesn't use a secure connection, so it can't be added.</source>
+            <translation>Το %1 δεν χρησιμοποιεί ασφαλή σύνδεση, επομένως δεν μπορεί να προστεθεί.</translation>
+        </message>
+        <message>
+            <source>%1 doesn't sign its apps, so it can't be added. Wild OS only adds sources that do.</source>
+            <translation>Το %1 δεν υπογράφει τις εφαρμογές του, επομένως δεν μπορεί να προστεθεί. Το Wild OS προσθέτει μόνο πηγές που το κάνουν.</translation>
+        </message>
+        <message>
+            <source>%1 is already a source.</source>
+            <translation>Το %1 είναι ήδη πηγή.</translation>
         </message>
     </context>
     <context>

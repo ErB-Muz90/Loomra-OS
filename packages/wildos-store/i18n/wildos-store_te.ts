@@ -255,7 +255,27 @@
         </message>
         <message>
             <source>We recommend a different version</source>
-            <translation type="unfinished" />
+            <translation>మేము వేరే వెర్షన్‌ను సిఫార్సు చేస్తున్నాము</translation>
+        </message>
+        <message>
+            <source>Installing the sandboxed version, from %1</source>
+            <translation>%1 నుండి శాండ్‌బాక్స్ వెర్షన్‌ను ఇన్‌స్టాల్ చేస్తోంది</translation>
+        </message>
+        <message>
+            <source>Installed from %1</source>
+            <translation>%1 నుండి ఇన్‌స్టాల్ చేయబడింది</translation>
+        </message>
+        <message>
+            <source>From %1</source>
+            <translation>%1 నుండి</translation>
+        </message>
+        <message>
+            <source>%1 is in %2 sources. Each has its own version, and updates come from the one you install it from.</source>
+            <translation>%1 %2 మూలాలలో ఉంది. ప్రతిదానికి దాని సొంత వెర్షన్ ఉంటుంది, మీరు ఇన్‌స్టాల్ చేసిన మూలం నుండే నవీకరణలు వస్తాయి.</translation>
+        </message>
+        <message>
+            <source>Install from %1 instead</source>
+            <translation>బదులుగా %1 నుండి ఇన్‌స్టాల్ చేయండి</translation>
         </message>
     </context>
     <context>
@@ -955,6 +975,30 @@ Keep everything you do.</source>
             <source>Flathub is not available right now.</source>
             <translation>Flathub ఇప్పుడు అందుబాటులో లేదు.</translation>
         </message>
+        <message>
+            <source>%1 isn't signed with the key in its file, so it wasn't added.</source>
+            <translation>%1 దాని ఫైల్‌లోని కీతో సంతకం చేయబడలేదు, కాబట్టి దీన్ని జోడించలేదు.</translation>
+        </message>
+        <message>
+            <source>Couldn't reach %1, so it wasn't added. Check you're online and the address is right.</source>
+            <translation>%1ను చేరుకోలేకపోయింది, కాబట్టి దీన్ని జోడించలేదు. మీరు ఆన్‌లైన్‌లో ఉన్నారో లేదో, చిరునామా సరైనదో కాదో తనిఖీ చేయండి.</translation>
+        </message>
+        <message>
+            <source>%1 is already a source.</source>
+            <translation>%1 ఇప్పటికే ఒక మూలం.</translation>
+        </message>
+        <message>
+            <source>%1 couldn't be added. Its file may be out of date.</source>
+            <translation>%1ను జోడించడం సాధ్యం కాలేదు. దాని ఫైల్ పాతది కావచ్చు.</translation>
+        </message>
+        <message>
+            <source>Flatpak isn't working right now, so nothing was added.</source>
+            <translation>Flatpak ప్రస్తుతం సరిగ్గా పని చేయడం లేదు, కాబట్టి ఏదీ జోడించబడలేదు.</translation>
+        </message>
+        <message>
+            <source>The source couldn't be removed. Try again in a moment.</source>
+            <translation>మూలాన్ని తీసివేయడం సాధ్యం కాలేదు. కొంచెం సేపటి తర్వాత మళ్లీ ప్రయత్నించండి.</translation>
+        </message>
     </context>
     <context>
         <name>LibraryPage</name>
@@ -1083,23 +1127,23 @@ Keep everything you do.</source>
         </message>
         <message>
             <source>It would replace a part of Wild OS that other parts need, so it can't be installed. Look for the app in the Store instead.</source>
-            <translation type="unfinished" />
+            <translation>ఇది Wild OS లోని ఇతర భాగాలకు అవసరమైన ఒక భాగాన్ని భర్తీ చేస్తుంది, కాబట్టి దీన్ని ఇన్‌స్టాల్ చేయలేరు. బదులుగా Storeలో యాప్ కోసం వెతకండి.</translation>
         </message>
         <message>
             <source>It would replace %1, a part of Wild OS that other parts need, so it can't be installed. Look for the app in the Store instead.</source>
-            <translation type="unfinished" />
+            <translation>ఇది %1ను భర్తీ చేస్తుంది, ఇది Wild OS లోని ఇతర భాగాలకు అవసరమైన భాగం, కాబట్టి దీన్ని ఇన్‌స్టాల్ చేయలేరు. బదులుగా Storeలో యాప్ కోసం వెతకండి.</translation>
         </message>
         <message>
             <source>Flathub is already set up. Every app on it is in the Store.</source>
             <translation>Flathub ఇప్పటికే సెటప్ చేయబడింది. దానిలోని ప్రతి యాప్ Store‌లో ఉంది.</translation>
         </message>
         <message>
-            <source>This file adds %1 as a place to get apps from. The Store gets apps from Flathub only, so it doesn't add other places. To install an app from there, open that app's .flatpakref file instead.</source>
-            <translation>ఈ ఫైల్ %1‌ను యాప్‌లు పొందే చోటుగా జోడిస్తుంది. Store కేవలం Flathub నుండి మాత్రమే యాప్‌లను పొందుతుంది, కాబట్టి ఇతర చోట్లను జోడించదు. అక్కడి నుండి యాప్‌ను ఇన్‌స్టాల్ చేయడానికి, బదులుగా ఆ యాప్ యొక్క .flatpakref ఫైల్‌ను తెరవండి.</translation>
-        </message>
-        <message>
             <source>The file couldn't be downloaded from %1. Check your connection and try again.</source>
             <translation>%1 నుండి ఫైల్‌ను డౌన్‌లోడ్ చేయడం సాధ్యపడలేదు. మీ కనెక్షన్‌ను తనిఖీ చేసి మళ్లీ ప్రయత్నించండి.</translation>
+        </message>
+        <message>
+            <source>This file adds %1 as a place to get apps from. Add it in the Store's Settings, under Sources.</source>
+            <translation>ఈ ఫైల్ %1ను యాప్‌లు పొందే చోటుగా జోడిస్తుంది. Store సెట్టింగ్‌లలో, మూలాలు కింద జోడించండి.</translation>
         </message>
     </context>
     <context>
@@ -1222,15 +1266,19 @@ Keep everything you do.</source>
         </message>
         <message>
             <source>Close navigation</source>
-            <translation type="unfinished" />
+            <translation>నావిగేషన్‌ను మూసివేయి</translation>
         </message>
         <message>
             <source>Open navigation</source>
-            <translation type="unfinished" />
+            <translation>నావిగేషన్‌ను తెరువు</translation>
         </message>
         <message>
             <source>Open the download page</source>
-            <translation type="unfinished" />
+            <translation>డౌన్‌లోడ్ పేజీని తెరువు</translation>
+        </message>
+        <message>
+            <source>Settings</source>
+            <translation>సెట్టింగ్‌లు</translation>
         </message>
     </context>
     <context>
@@ -1284,7 +1332,7 @@ Keep everything you do.</source>
         </message>
         <message>
             <source>Installing this app would remove a part of Wild OS that other parts need, so it wasn't installed.</source>
-            <translation type="unfinished" />
+            <translation>ఈ యాప్‌ను ఇన్‌స్టాల్ చేస్తే Wild OS లోని ఇతర భాగాలకు అవసరమైన ఒక భాగం తీసివేయబడుతుంది, కాబట్టి ఇన్‌స్టాల్ చేయలేదు.</translation>
         </message>
     </context>
     <context>
@@ -1343,6 +1391,220 @@ Keep everything you do.</source>
         <message>
             <source>More results</source>
             <translation>మరిన్ని ఫలితాలు</translation>
+        </message>
+    </context>
+    <context>
+        <name>SettingsPage</name>
+        <message>
+            <source>1 app</source>
+            <translation>1 యాప్</translation>
+        </message>
+        <message>
+            <source>%1 apps</source>
+            <translation>%1 యాప్‌లు</translation>
+        </message>
+        <message>
+            <source>Settings</source>
+            <translation>సెట్టింగ్‌లు</translation>
+        </message>
+        <message>
+            <source>Sources</source>
+            <translation>మూలాలు</translation>
+        </message>
+        <message>
+            <source>Where the Store gets apps from. An app that's in more than one source installs from Flathub unless you pick another on its page.</source>
+            <translation>Store యాప్‌లను ఎక్కడ నుండి పొందుతుంది. ఒకటి కంటే ఎక్కువ మూలాలలో ఉన్న యాప్, దాని పేజీలో మరొకటి ఎంచుకోకపోతే Flathub నుండి ఇన్‌స్టాల్ అవుతుంది.</translation>
+        </message>
+        <message>
+            <source>Working on it</source>
+            <translation>పని జరుగుతోంది</translation>
+        </message>
+        <message>
+            <source>Off. Apps installed from here don't get updates.</source>
+            <translation>ఆఫ్. ఇక్కడి నుండి ఇన్‌స్టాల్ చేసిన యాప్‌లకు నవీకరణలు రావు.</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <translation>ఆఫ్</translation>
+        </message>
+        <message>
+            <source>%1 only from here</source>
+            <translation>%1 ఇక్కడి నుండి మాత్రమే</translation>
+        </message>
+        <message>
+            <source>%1 installed</source>
+            <translation>%1 ఇన్‌స్టాల్ చేయబడింది</translation>
+        </message>
+        <message>
+            <source>Managed by Wild OS</source>
+            <translation>Wild OS ద్వారా నిర్వహించబడుతుంది</translation>
+        </message>
+        <message>
+            <source>Remove</source>
+            <translation>తీసివేయి</translation>
+        </message>
+        <message>
+            <source>Remove %1</source>
+            <translation>%1ను తీసివేయి</translation>
+        </message>
+        <message>
+            <source>The Store's own apps come from Flathub, so it stays on</source>
+            <translation>Store యొక్క సొంత యాప్‌లు Flathub నుండి వస్తాయి, కాబట్టి ఇది ఆన్‌లోనే ఉంటుంది</translation>
+        </message>
+        <message>
+            <source>Add a source</source>
+            <translation>మూలాన్ని జోడించు</translation>
+        </message>
+        <message>
+            <source>Some apps, and test versions of others, come from places other than Flathub. Paste the address of the source's .flatpakrepo file, or open one you've downloaded.</source>
+            <translation>కొన్ని యాప్‌లు, మరికొన్నింటి టెస్ట్ వెర్షన్‌లు, Flathub కాకుండా ఇతర చోట్ల నుండి వస్తాయి. మూలం యొక్క .flatpakrepo ఫైల్ చిరునామాను అతికించండి, లేదా డౌన్‌లోడ్ చేసిన ఫైల్‌ను తెరవండి.</translation>
+        </message>
+        <message>
+            <source>Address of the source</source>
+            <translation>మూలం చిరునామా</translation>
+        </message>
+        <message>
+            <source>Add</source>
+            <translation>జోడించు</translation>
+        </message>
+        <message>
+            <source>Open a file</source>
+            <translation>ఫైల్‌ను తెరువు</translation>
+        </message>
+        <message>
+            <source>%1 was added. Its apps are in the Store now.</source>
+            <translation>%1 జోడించబడింది. దాని యాప్‌లు ఇప్పుడు Storeలో ఉన్నాయి.</translation>
+        </message>
+        <message>
+            <source>Suggested</source>
+            <translation>సూచించినవి</translation>
+        </message>
+        <message>
+            <source>Test versions of apps before they reach Flathub. Newer, and more likely to have problems.</source>
+            <translation>Flathubకు చేరే ముందు యాప్‌ల టెస్ట్ వెర్షన్‌లు. కొత్తవి, కానీ సమస్యలు ఉండే అవకాశం ఎక్కువ.</translation>
+        </message>
+        <message>
+            <source>Add Flathub Beta</source>
+            <translation>Flathub Beta జోడించు</translation>
+        </message>
+        <message>
+            <source>Package repositories, such as PPAs, can't be added here. They can stop Wild OS from updating.</source>
+            <translation>PPAల వంటి ప్యాకేజీ రిపోజిటరీలను ఇక్కడ జోడించలేరు. అవి Wild OS నవీకరణను ఆపేయవచ్చు.</translation>
+        </message>
+        <message>
+            <source>Open a source</source>
+            <translation>మూలాన్ని తెరువు</translation>
+        </message>
+        <message>
+            <source>Flatpak sources (*.flatpakrepo)</source>
+            <translation>Flatpak మూలాలు (*.flatpakrepo)</translation>
+        </message>
+        <message>
+            <source>All files (*)</source>
+            <translation>అన్ని ఫైల్‌లు (*)</translation>
+        </message>
+        <message>
+            <source>Add %1 as a source?</source>
+            <translation>%1ను మూలంగా జోడించాలా?</translation>
+        </message>
+        <message>
+            <source>Address</source>
+            <translation>చిరునామా</translation>
+        </message>
+        <message>
+            <source>Website</source>
+            <translation>వెబ్‌సైట్</translation>
+        </message>
+        <message>
+            <source>Its signing key will be trusted, so apps from it install without asking again.</source>
+            <translation>దీని సంతకం కీని విశ్వసిస్తాము, కాబట్టి దీని నుండి యాప్‌లు మళ్లీ అడగకుండా ఇన్‌స్టాల్ అవుతాయి.</translation>
+        </message>
+        <message>
+            <source>Apps from here aren't checked by Wild OS. Only add sources you trust.</source>
+            <translation>ఇక్కడి యాప్‌లను Wild OS తనిఖీ చేయదు. మీరు విశ్వసించే మూలాలను మాత్రమే జోడించండి.</translation>
+        </message>
+        <message>
+            <source>Add source</source>
+            <translation>మూలాన్ని జోడించు</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>రద్దు చేయి</translation>
+        </message>
+        <message>
+            <source>Remove %1?</source>
+            <translation>%1ను తీసివేయాలా?</translation>
+        </message>
+        <message>
+            <source>The app you installed from %1 stays on this PC, but it stops getting updates. You can uninstall it as well.</source>
+            <translation>%1 నుండి మీరు ఇన్‌స్టాల్ చేసిన యాప్ ఈ PCలో ఉంటుంది, కానీ నవీకరణలు రావు. మీరు దాన్ని అన్‌ఇన్‌స్టాల్ కూడా చేయవచ్చు.</translation>
+        </message>
+        <message>
+            <source>The %1 apps you installed from %2 stay on this PC, but they stop getting updates. You can uninstall them as well.</source>
+            <translation>%2 నుండి మీరు ఇన్‌స్టాల్ చేసిన %1 యాప్‌లు ఈ PCలో ఉంటాయి, కానీ నవీకరణలు రావు. మీరు వాటిని అన్‌ఇన్‌స్టాల్ కూడా చేయవచ్చు.</translation>
+        </message>
+        <message>
+            <source>Its apps leave the Store. You can add it again at any time.</source>
+            <translation>దీని యాప్‌లు Store నుండి వెళ్లిపోతాయి. మీరు ఎప్పుడైనా దీన్ని మళ్లీ జోడించవచ్చు.</translation>
+        </message>
+        <message>
+            <source>Remove and keep apps</source>
+            <translation>తీసివేసి, యాప్‌లను ఉంచు</translation>
+        </message>
+        <message>
+            <source>Remove and uninstall the app</source>
+            <translation>తీసివేసి, యాప్‌ను అన్‌ఇన్‌స్టాల్ చేయి</translation>
+        </message>
+        <message>
+            <source>Remove and uninstall apps</source>
+            <translation>తీసివేసి, యాప్‌లను అన్‌ఇన్‌స్టాల్ చేయి</translation>
+        </message>
+    </context>
+    <context>
+        <name>Sources</name>
+        <message>
+            <source>Apps from their makers and the community, checked by Flathub and run in a sandbox</source>
+            <translation>తయారీదారులు మరియు కమ్యూనిటీ యాప్‌లు, Flathub తనిఖీ చేసి శాండ్‌బాక్స్‌లో నడుస్తాయి</translation>
+        </message>
+        <message>
+            <source>Wild OS itself, the apps we make and their updates</source>
+            <translation>Wild OS స్వయంగా, మేము తయారు చేసే యాప్‌లు మరియు వాటి నవీకరణలు</translation>
+        </message>
+        <message>
+            <source>The system Wild OS is built on, and thousands of apps tested with it</source>
+            <translation>Wild OS నిర్మించబడిన సిస్టమ్, మరియు దానితో పరీక్షించిన వేలాది యాప్‌లు</translation>
+        </message>
+        <message>
+            <source>Only secure addresses can be added. They start with https://.</source>
+            <translation>సురక్షిత చిరునామాలను మాత్రమే జోడించవచ్చు. అవి https:// తో మొదలవుతాయి.</translation>
+        </message>
+        <message>
+            <source>Couldn't download the source's details from %1. Check you're online and the address is right.</source>
+            <translation>%1 నుండి మూలం వివరాలను డౌన్‌లోడ్ చేయలేకపోయింది. మీరు ఆన్‌లైన్‌లో ఉన్నారో లేదో, చిరునామా సరైనదో కాదో తనిఖీ చేయండి.</translation>
+        </message>
+        <message>
+            <source>This file can't be read. It may have been moved, or be only partly downloaded.</source>
+            <translation>ఈ ఫైల్‌ను చదవలేము. అది తరలించబడి ఉండవచ్చు, లేదా పాక్షికంగా మాత్రమే డౌన్‌లోడ్ అయి ఉండవచ్చు.</translation>
+        </message>
+        <message>
+            <source>This isn't a source of apps the Store can read. A source's file ends in .flatpakrepo.</source>
+            <translation>ఇది Store చదవగలిగే యాప్‌ల మూలం కాదు. మూలం ఫైల్ .flatpakrepo తో ముగుస్తుంది.</translation>
+        </message>
+        <message>
+            <source>Flathub is already set up. Every app on it is in the Store.</source>
+            <translation>Flathub ఇప్పటికే సెటప్ చేయబడింది. దానిలోని ప్రతి యాప్ Store‌లో ఉంది.</translation>
+        </message>
+        <message>
+            <source>%1 doesn't use a secure connection, so it can't be added.</source>
+            <translation>%1 సురక్షిత కనెక్షన్‌ను ఉపయోగించదు, కాబట్టి దీన్ని జోడించలేరు.</translation>
+        </message>
+        <message>
+            <source>%1 doesn't sign its apps, so it can't be added. Wild OS only adds sources that do.</source>
+            <translation>%1 తన యాప్‌లపై సంతకం చేయదు, కాబట్టి దీన్ని జోడించలేరు. Wild OS సంతకం చేసే మూలాలను మాత్రమే జోడిస్తుంది.</translation>
+        </message>
+        <message>
+            <source>%1 is already a source.</source>
+            <translation>%1 ఇప్పటికే ఒక మూలం.</translation>
         </message>
     </context>
     <context>

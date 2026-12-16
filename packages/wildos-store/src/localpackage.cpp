@@ -526,9 +526,9 @@ LocalInfo readFlatpakRef(const QString &path, bool checkInstalled = true)
     return info;
 }
 
-// A .flatpakrepo adds a whole source of apps. The Store installs apps from
-// Flathub alone, which is already set up, so it never adds another; an app
-// from elsewhere installs from its own .flatpakref.
+// A .flatpakrepo adds a whole source of apps. The window takes one to
+// Settings, where sources are added; this page only explains, should one
+// arrive here.
 LocalInfo readFlatpakRepo(const QString &path)
 {
     LocalInfo info;
@@ -554,7 +554,7 @@ LocalInfo readFlatpakRepo(const QString &path)
     g_key_file_free(file);
     info.problem = isFlathub(url)
         ? QCoreApplication::translate("LocalPackage", "Flathub is already set up. Every app on it is in the Store.")
-        : QCoreApplication::translate("LocalPackage", "This file adds %1 as a place to get apps from. The Store gets apps from Flathub only, so it doesn't add other places. To install an app from there, open that app's .flatpakref file instead.").arg(info.origin);
+        : QCoreApplication::translate("LocalPackage", "This file adds %1 as a place to get apps from. Add it in the Store's Settings, under Sources.").arg(info.origin);
     return info;
 }
 
@@ -811,6 +811,16 @@ bool LocalPackage::isFlathubRepo(const QString &path)
     }
     g_key_file_free(file);
     return flathub;
+}
+
+bool LocalPackage::isRepoFile(const QString &path)
+{
+    return !path.contains(QLatin1String("://")) && kindOf(path) == QLatin1String("flatpakrepo");
+}
+
+bool LocalPackage::isFlathubAddress(const QUrl &url)
+{
+    return isFlathub(url);
 }
 
 QString LocalPackage::fileArgument(const QString &argument)

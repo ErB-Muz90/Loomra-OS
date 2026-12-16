@@ -255,7 +255,27 @@
         </message>
         <message>
             <source>We recommend a different version</source>
-            <translation type="unfinished" />
+            <translation>Recomandăm o altă versiune</translation>
+        </message>
+        <message>
+            <source>Installing the sandboxed version, from %1</source>
+            <translation>Se instalează versiunea în sandbox, din %1</translation>
+        </message>
+        <message>
+            <source>Installed from %1</source>
+            <translation>Instalat din %1</translation>
+        </message>
+        <message>
+            <source>From %1</source>
+            <translation>Din %1</translation>
+        </message>
+        <message>
+            <source>%1 is in %2 sources. Each has its own version, and updates come from the one you install it from.</source>
+            <translation>%1 se află în %2 surse. Fiecare are propria versiune, iar actualizările vin din sursa din care o instalați.</translation>
+        </message>
+        <message>
+            <source>Install from %1 instead</source>
+            <translation>Instalați din %1 în schimb</translation>
         </message>
     </context>
     <context>
@@ -955,6 +975,30 @@ Păstrați tot ce faceți.</translation>
             <source>Flathub is not available right now.</source>
             <translation>Flathub nu este disponibil acum.</translation>
         </message>
+        <message>
+            <source>%1 isn't signed with the key in its file, so it wasn't added.</source>
+            <translation>%1 nu este semnat cu cheia din fișierul său, așa că nu a fost adăugat.</translation>
+        </message>
+        <message>
+            <source>Couldn't reach %1, so it wasn't added. Check you're online and the address is right.</source>
+            <translation>%1 nu a putut fi contactat, așa că nu a fost adăugat. Verificați dacă sunteți online și dacă adresa este corectă.</translation>
+        </message>
+        <message>
+            <source>%1 is already a source.</source>
+            <translation>%1 este deja o sursă.</translation>
+        </message>
+        <message>
+            <source>%1 couldn't be added. Its file may be out of date.</source>
+            <translation>%1 nu a putut fi adăugat. Fișierul său poate fi învechit.</translation>
+        </message>
+        <message>
+            <source>Flatpak isn't working right now, so nothing was added.</source>
+            <translation>Flatpak nu funcționează acum, așa că nu s-a adăugat nimic.</translation>
+        </message>
+        <message>
+            <source>The source couldn't be removed. Try again in a moment.</source>
+            <translation>Sursa nu a putut fi eliminată. Încercați din nou peste puțin timp.</translation>
+        </message>
     </context>
     <context>
         <name>LibraryPage</name>
@@ -1083,23 +1127,23 @@ Păstrați tot ce faceți.</translation>
         </message>
         <message>
             <source>It would replace a part of Wild OS that other parts need, so it can't be installed. Look for the app in the Store instead.</source>
-            <translation type="unfinished" />
+            <translation>Ar înlocui o parte din Wild OS de care au nevoie alte părți, așa că nu poate fi instalat. Căutați în schimb aplicația în Store.</translation>
         </message>
         <message>
             <source>It would replace %1, a part of Wild OS that other parts need, so it can't be installed. Look for the app in the Store instead.</source>
-            <translation type="unfinished" />
+            <translation>Ar înlocui %1, o parte din Wild OS de care au nevoie alte părți, așa că nu poate fi instalat. Căutați în schimb aplicația în Store.</translation>
         </message>
         <message>
             <source>Flathub is already set up. Every app on it is in the Store.</source>
             <translation>Flathub este deja configurat. Toate aplicațiile de pe el sunt în Store.</translation>
         </message>
         <message>
-            <source>This file adds %1 as a place to get apps from. The Store gets apps from Flathub only, so it doesn't add other places. To install an app from there, open that app's .flatpakref file instead.</source>
-            <translation>Acest fișier adaugă %1 ca loc de unde se iau aplicații. Store ia aplicații doar de pe Flathub, așa că nu adaugă alte locuri. Pentru a instala o aplicație de acolo, deschide în schimb fișierul .flatpakref al acelei aplicații.</translation>
-        </message>
-        <message>
             <source>The file couldn't be downloaded from %1. Check your connection and try again.</source>
             <translation>Fișierul nu a putut fi descărcat de la %1. Verifică conexiunea și încearcă din nou.</translation>
+        </message>
+        <message>
+            <source>This file adds %1 as a place to get apps from. Add it in the Store's Settings, under Sources.</source>
+            <translation>Acest fișier adaugă %1 ca loc de unde se obțin aplicații. Adăugați-l în Setările din Store, la Surse.</translation>
         </message>
     </context>
     <context>
@@ -1222,15 +1266,19 @@ Păstrați tot ce faceți.</translation>
         </message>
         <message>
             <source>Close navigation</source>
-            <translation type="unfinished" />
+            <translation>Închidere navigare</translation>
         </message>
         <message>
             <source>Open navigation</source>
-            <translation type="unfinished" />
+            <translation>Deschidere navigare</translation>
         </message>
         <message>
             <source>Open the download page</source>
-            <translation type="unfinished" />
+            <translation>Deschidere pagină de descărcare</translation>
+        </message>
+        <message>
+            <source>Settings</source>
+            <translation>Setări</translation>
         </message>
     </context>
     <context>
@@ -1284,7 +1332,7 @@ Păstrați tot ce faceți.</translation>
         </message>
         <message>
             <source>Installing this app would remove a part of Wild OS that other parts need, so it wasn't installed.</source>
-            <translation type="unfinished" />
+            <translation>Instalarea acestei aplicații ar elimina o parte din Wild OS de care au nevoie alte părți, așa că nu a fost instalată.</translation>
         </message>
     </context>
     <context>
@@ -1343,6 +1391,220 @@ Păstrați tot ce faceți.</translation>
         <message>
             <source>More results</source>
             <translation>Mai multe rezultate</translation>
+        </message>
+    </context>
+    <context>
+        <name>SettingsPage</name>
+        <message>
+            <source>1 app</source>
+            <translation>1 aplicație</translation>
+        </message>
+        <message>
+            <source>%1 apps</source>
+            <translation>%1 aplicații</translation>
+        </message>
+        <message>
+            <source>Settings</source>
+            <translation>Setări</translation>
+        </message>
+        <message>
+            <source>Sources</source>
+            <translation>Surse</translation>
+        </message>
+        <message>
+            <source>Where the Store gets apps from. An app that's in more than one source installs from Flathub unless you pick another on its page.</source>
+            <translation>De unde obține Store aplicațiile. O aplicație aflată în mai multe surse se instalează din Flathub, dacă nu alegeți alta pe pagina ei.</translation>
+        </message>
+        <message>
+            <source>Working on it</source>
+            <translation>Se lucrează</translation>
+        </message>
+        <message>
+            <source>Off. Apps installed from here don't get updates.</source>
+            <translation>Dezactivat. Aplicațiile instalate de aici nu primesc actualizări.</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <translation>Dezactivat</translation>
+        </message>
+        <message>
+            <source>%1 only from here</source>
+            <translation>%1 doar de aici</translation>
+        </message>
+        <message>
+            <source>%1 installed</source>
+            <translation>%1 instalate</translation>
+        </message>
+        <message>
+            <source>Managed by Wild OS</source>
+            <translation>Gestionat de Wild OS</translation>
+        </message>
+        <message>
+            <source>Remove</source>
+            <translation>Eliminare</translation>
+        </message>
+        <message>
+            <source>Remove %1</source>
+            <translation>Eliminare %1</translation>
+        </message>
+        <message>
+            <source>The Store's own apps come from Flathub, so it stays on</source>
+            <translation>Aplicațiile proprii ale Store provin din Flathub, așa că rămâne activ</translation>
+        </message>
+        <message>
+            <source>Add a source</source>
+            <translation>Adăugare sursă</translation>
+        </message>
+        <message>
+            <source>Some apps, and test versions of others, come from places other than Flathub. Paste the address of the source's .flatpakrepo file, or open one you've downloaded.</source>
+            <translation>Unele aplicații, și versiuni de test ale altora, provin din alte locuri decât Flathub. Lipiți adresa fișierului .flatpakrepo al sursei sau deschideți unul descărcat.</translation>
+        </message>
+        <message>
+            <source>Address of the source</source>
+            <translation>Adresa sursei</translation>
+        </message>
+        <message>
+            <source>Add</source>
+            <translation>Adăugare</translation>
+        </message>
+        <message>
+            <source>Open a file</source>
+            <translation>Deschidere fișier</translation>
+        </message>
+        <message>
+            <source>%1 was added. Its apps are in the Store now.</source>
+            <translation>%1 a fost adăugat. Aplicațiile sale sunt acum în Store.</translation>
+        </message>
+        <message>
+            <source>Suggested</source>
+            <translation>Sugerate</translation>
+        </message>
+        <message>
+            <source>Test versions of apps before they reach Flathub. Newer, and more likely to have problems.</source>
+            <translation>Versiuni de test ale aplicațiilor, înainte să ajungă în Flathub. Mai noi, dar cu mai multe șanse de probleme.</translation>
+        </message>
+        <message>
+            <source>Add Flathub Beta</source>
+            <translation>Adăugare Flathub Beta</translation>
+        </message>
+        <message>
+            <source>Package repositories, such as PPAs, can't be added here. They can stop Wild OS from updating.</source>
+            <translation>Depozitele de pachete, precum PPA, nu pot fi adăugate aici. Pot opri actualizarea Wild OS.</translation>
+        </message>
+        <message>
+            <source>Open a source</source>
+            <translation>Deschidere sursă</translation>
+        </message>
+        <message>
+            <source>Flatpak sources (*.flatpakrepo)</source>
+            <translation>Surse Flatpak (*.flatpakrepo)</translation>
+        </message>
+        <message>
+            <source>All files (*)</source>
+            <translation>Toate fișierele (*)</translation>
+        </message>
+        <message>
+            <source>Add %1 as a source?</source>
+            <translation>Adăugați %1 ca sursă?</translation>
+        </message>
+        <message>
+            <source>Address</source>
+            <translation>Adresă</translation>
+        </message>
+        <message>
+            <source>Website</source>
+            <translation>Site web</translation>
+        </message>
+        <message>
+            <source>Its signing key will be trusted, so apps from it install without asking again.</source>
+            <translation>Cheia sa de semnare va fi de încredere, așa că aplicațiile din ea se instalează fără să se mai ceară confirmarea.</translation>
+        </message>
+        <message>
+            <source>Apps from here aren't checked by Wild OS. Only add sources you trust.</source>
+            <translation>Aplicațiile de aici nu sunt verificate de Wild OS. Adăugați doar surse în care aveți încredere.</translation>
+        </message>
+        <message>
+            <source>Add source</source>
+            <translation>Adăugare sursă</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Anulare</translation>
+        </message>
+        <message>
+            <source>Remove %1?</source>
+            <translation>Eliminați %1?</translation>
+        </message>
+        <message>
+            <source>The app you installed from %1 stays on this PC, but it stops getting updates. You can uninstall it as well.</source>
+            <translation>Aplicația instalată din %1 rămâne pe acest PC, dar nu mai primește actualizări. O puteți dezinstala și pe ea.</translation>
+        </message>
+        <message>
+            <source>The %1 apps you installed from %2 stay on this PC, but they stop getting updates. You can uninstall them as well.</source>
+            <translation>Cele %1 aplicații instalate din %2 rămân pe acest PC, dar nu mai primesc actualizări. Le puteți dezinstala și pe ele.</translation>
+        </message>
+        <message>
+            <source>Its apps leave the Store. You can add it again at any time.</source>
+            <translation>Aplicațiile sale dispar din Store. O puteți adăuga din nou oricând.</translation>
+        </message>
+        <message>
+            <source>Remove and keep apps</source>
+            <translation>Eliminare și păstrare aplicații</translation>
+        </message>
+        <message>
+            <source>Remove and uninstall the app</source>
+            <translation>Eliminare și dezinstalare aplicație</translation>
+        </message>
+        <message>
+            <source>Remove and uninstall apps</source>
+            <translation>Eliminare și dezinstalare aplicații</translation>
+        </message>
+    </context>
+    <context>
+        <name>Sources</name>
+        <message>
+            <source>Apps from their makers and the community, checked by Flathub and run in a sandbox</source>
+            <translation>Aplicații de la creatorii lor și din comunitate, verificate de Flathub și rulate în sandbox</translation>
+        </message>
+        <message>
+            <source>Wild OS itself, the apps we make and their updates</source>
+            <translation>Wild OS în sine, aplicațiile create de noi și actualizările lor</translation>
+        </message>
+        <message>
+            <source>The system Wild OS is built on, and thousands of apps tested with it</source>
+            <translation>Sistemul pe care este construit Wild OS și mii de aplicații testate cu el</translation>
+        </message>
+        <message>
+            <source>Only secure addresses can be added. They start with https://.</source>
+            <translation>Pot fi adăugate doar adrese securizate. Acestea încep cu https://.</translation>
+        </message>
+        <message>
+            <source>Couldn't download the source's details from %1. Check you're online and the address is right.</source>
+            <translation>Detaliile sursei nu au putut fi descărcate de la %1. Verificați dacă sunteți online și dacă adresa este corectă.</translation>
+        </message>
+        <message>
+            <source>This file can't be read. It may have been moved, or be only partly downloaded.</source>
+            <translation>Acest fișier nu poate fi citit. Poate a fost mutat sau este descărcat doar parțial.</translation>
+        </message>
+        <message>
+            <source>This isn't a source of apps the Store can read. A source's file ends in .flatpakrepo.</source>
+            <translation>Aceasta nu este o sursă de aplicații pe care Store o poate citi. Fișierul unei surse se termină în .flatpakrepo.</translation>
+        </message>
+        <message>
+            <source>Flathub is already set up. Every app on it is in the Store.</source>
+            <translation>Flathub este deja configurat. Fiecare aplicație din el este în Store.</translation>
+        </message>
+        <message>
+            <source>%1 doesn't use a secure connection, so it can't be added.</source>
+            <translation>%1 nu folosește o conexiune securizată, așa că nu poate fi adăugat.</translation>
+        </message>
+        <message>
+            <source>%1 doesn't sign its apps, so it can't be added. Wild OS only adds sources that do.</source>
+            <translation>%1 nu își semnează aplicațiile, așa că nu poate fi adăugat. Wild OS adaugă doar surse care o fac.</translation>
+        </message>
+        <message>
+            <source>%1 is already a source.</source>
+            <translation>%1 este deja o sursă.</translation>
         </message>
     </context>
     <context>

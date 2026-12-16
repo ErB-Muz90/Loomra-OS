@@ -101,7 +101,7 @@ const QString allGames = QStringLiteral("@games");
 
 // Bump when the snapshot's layout changes; an older file is then ignored.
 constexpr quint32 snapshotMagic = 0x57534331;
-constexpr qint32 snapshotVersion = 2;
+constexpr qint32 snapshotVersion = 3;
 
 QString normalise(const QString &id)
 {
@@ -265,10 +265,11 @@ QHash<QString, QStringList> categoriesFor(const QHash<QString, Record> &records,
 
 struct BuildInput {
     std::shared_ptr<AppStream::Pool> os;
-    std::shared_ptr<AppStream::Pool> flat;
+    // Flathub first: an app in several sources takes its details from the
+    // first that has it.
+    QList<FlatPool> flat;
     const QList<Curated> *curated;
     QSet<QString> hidden;
-    QString flatDir;
 };
 
 // Joins both catalogues and the curated file. Runs on a pool thread; it only
@@ -277,8 +278,10 @@ CatalogData buildCatalog(const BuildInput &in)
 {
     CatalogData out;
     QSet<QString> flatIcons;
-    if (!in.flatDir.isEmpty()) {
-        QDirIterator it(in.flatDir + QStringLiteral("/icons"), QDir::Files, QDirIterator::Subdirectories);
+    QHash<QString, QString> dirOf;
+    for (const FlatPool &f : in.flat) {
+        dirOf.insert(f.remote, f.dir);
+        QDirIterator it(f.dir + QStringLiteral("/icons"), QDir::Files, QDirIterator::Subdirectories);
         while (it.hasNext()) {
             flatIcons.insert(it.next());
         }
@@ -286,7 +289,8 @@ CatalogData buildCatalog(const BuildInput &in)
     QHash<QString, Record> &records = out.records;
     QHash<QString, QString> &aliases = out.aliases;
 
-    auto addComponent = [&](const AppStream::Component &c, bool flat) {
+    auto addComponent = [&](const AppStream::Component &c, const QString &remote) {
+        const bool flat = !remote.isEmpty();
         if (c.kind() != AppStream::Component::KindDesktopApp) {
             return;
         }
@@ -298,12 +302,16 @@ CatalogData buildCatalog(const BuildInput &in)
         r.key = key;
         if (flat) {
             const AppStream::Bundle bundle = c.bundle(AppStream::Bundle::KindFlatpak);
-            if (bundle.isEmpty()) {
+            if (bundle.isEmpty() || r.flatRemotes.contains(remote)) {
                 return;
             }
-            r.flat = c;
-            r.flatpakRef = bundle.id();
-            r.flatpakId = bundle.id().section(QLatin1Char('/'), 1, 1);
+            r.flatRemotes << remote;
+            r.flatRefs << bundle.id();
+            if (!r.flat) {
+                r.flat = c;
+                r.flatpakRef = bundle.id();
+                r.flatpakId = bundle.id().section(QLatin1Char('/'), 1, 1);
+            }
         } else {
             // The catalogue and an installed app's own metainfo can both
             // describe it; the catalogue has the package name, so keep it.
@@ -323,12 +331,15 @@ CatalogData buildCatalog(const BuildInput &in)
 
     if (in.os) {
         for (const AppStream::Component &c : in.os->componentsByKind(AppStream::Component::KindDesktopApp).toList()) {
-            addComponent(c, false);
+            addComponent(c, QString());
         }
     }
-    if (in.flat) {
-        for (const AppStream::Component &c : in.flat->componentsByKind(AppStream::Component::KindDesktopApp).toList()) {
-            addComponent(c, true);
+    for (const FlatPool &f : in.flat) {
+        if (!f.pool) {
+            continue;
+        }
+        for (const AppStream::Component &c : f.pool->componentsByKind(AppStream::Component::KindDesktopApp).toList()) {
+            addComponent(c, f.remote);
         }
     }
 
@@ -363,6 +374,8 @@ CatalogData buildCatalog(const BuildInput &in)
                 r.flat = moved.flat;
                 r.flatpakRef = moved.flatpakRef;
                 r.flatpakId = moved.flatpakId;
+                r.flatRemotes = moved.flatRemotes;
+                r.flatRefs = moved.flatRefs;
             }
             r.quality = std::max(r.quality, moved.quality);
             for (const QString &cat : moved.categories) {
@@ -418,17 +431,26 @@ CatalogData buildCatalog(const BuildInput &in)
         if (r.apt) {
             r.aptName = r.apt->name();
             r.aptSummary = r.apt->summary();
-            r.aptIcon = iconFor(*r.apt, false, in.flatDir, flatIcons, r.curated);
+            r.aptIcon = iconFor(*r.apt, false, QString(), flatIcons, r.curated);
         }
         if (r.flat) {
             r.flatName = r.flat->name();
             r.flatSummary = r.flat->summary();
-            r.flatIcon = iconFor(*r.flat, true, in.flatDir, flatIcons, r.curated);
+            r.flatIcon = iconFor(*r.flat, true, dirOf.value(r.flatRemotes.value(0)), flatIcons, r.curated);
         }
         if (r.aptIcon.isEmpty() && r.flatIcon.isEmpty() && r.curated && !r.curated->icon.isEmpty()) {
             r.aptIcon = themeIcon(r.curated->icon);
         }
         indexForSearch(r);
+        for (const QString &remote : std::as_const(r.flatRemotes)) {
+            ++out.remoteCounts[remote];
+            if (r.flatRemotes.size() == 1 && !r.hasApt) {
+                ++out.remoteOnly[remote];
+            }
+        }
+        if (r.hasApt) {
+            ++out.aptCount;
+        }
     }
 
     QStringList sorted = records.keys();
@@ -477,7 +499,7 @@ QString osInputs()
     return QString::fromLatin1(hash.result().toHex());
 }
 
-QString flatInputs(const QString &dir)
+QString flatInputs(const QString &remote, const QString &dir)
 {
     if (dir.isEmpty()) {
         return {};
@@ -486,7 +508,11 @@ QString flatInputs(const QString &dir)
     if (!info.exists()) {
         info.setFile(dir + QStringLiteral("/appstream.xml"));
     }
-    return QStringLiteral("%1 %2 %3 %4").arg(info.canonicalFilePath()).arg(info.size()).arg(info.lastModified().toMSecsSinceEpoch()).arg(QLocale::system().name());
+    return QStringLiteral("%1 %2 %3 %4 %5")
+        .arg(remote, info.canonicalFilePath())
+        .arg(info.size())
+        .arg(info.lastModified().toMSecsSinceEpoch())
+        .arg(QLocale::system().name());
 }
 
 QString snapshotPath()
@@ -557,6 +583,8 @@ Catalog::Catalog(QObject *parent)
 
     connect(m_flatpak, &FlatpakBackend::appstreamChanged, this, &Catalog::loadFlatpakPool);
     connect(m_flatpak, &FlatpakBackend::installedChanged, this, installsChanged);
+    // Titles of the sources an app's page names.
+    connect(m_flatpak, &FlatpakBackend::sourcesChanged, this, &Catalog::bumpState);
     connect(m_flatpak, &FlatpakBackend::updatesChanged, this, &Catalog::bumpState);
     connect(m_flatpak, &FlatpakBackend::unavailable, this, [this] {
         // No Flathub catalogue is coming, so stop waiting for one.
@@ -569,12 +597,18 @@ Catalog::Catalog(QObject *parent)
     connect(m_flatpak, &FlatpakBackend::progress, this, &Catalog::onProgress);
     connect(m_flatpak, &FlatpakBackend::finished, this, &Catalog::onFinished);
     connect(m_flatpak, &FlatpakBackend::planReady, this, &Catalog::onPlan);
-    connect(m_flatpak, &FlatpakBackend::metadataReady, this, [this](const QString &appId, const QString &metadata) {
-        if (m_detailsAsked.contains(appId)) {
-            qCInfo(lcStore) << "timing: app page details for" << appId << "arrived" << storeClock() - m_detailsAsked.take(appId) << "ms after the page asked";
+    connect(m_flatpak, &FlatpakBackend::metadataReady, this, [this](const QString &appId, const QString &remote, const QString &metadata) {
+        for (auto it = m_detailsAsked.begin(); it != m_detailsAsked.end(); ++it) {
+            if (it.key().endsWith(QLatin1Char('/') + appId)) {
+                qCInfo(lcStore) << "timing: app page details for" << appId << "arrived" << storeClock() - it.value() << "ms after the page asked";
+                m_detailsAsked.erase(it);
+                break;
+            }
         }
         for (auto it = m_records.cbegin(); it != m_records.cend(); ++it) {
-            if (it->flatpakId == appId) {
+            // Details from a source the page has since moved away from are
+            // no longer this app's.
+            if (it->flatpakId == appId && (remote.isEmpty() || remote == flatRemote(it.key()))) {
                 AppState &s = m_states[it.key()];
                 if (metadata.isEmpty()) {
                     s.metadataFailed = s.flatpakMetadata.isEmpty();
@@ -634,7 +668,7 @@ void Catalog::startBackgroundWork()
 
 bool Catalog::isComplete() const
 {
-    return m_osLoaded && (m_flatLoaded || m_flatpak->appstreamDir().isEmpty());
+    return m_osLoaded && (m_flatLoaded || m_flatpak->appstreamDirs().isEmpty());
 }
 
 QStringList Catalog::showcaseApps() const
@@ -824,35 +858,74 @@ void Catalog::loadOsPool()
 
 void Catalog::loadFlatpakPool()
 {
-    const QString dir = m_flatpak->appstreamDir();
-    if (dir.isEmpty()) {
-        return;
-    }
+    const RemoteDirs dirs = m_flatpak->appstreamDirs();
+    const int generation = ++m_flatGeneration;
     const qint64 began = storeClock();
-    runAsync(this, [dir] { return flatInputs(dir); }, [this, dir, began](QString inputs) {
-        if (m_flatPool && inputs == m_flatInputs) {
-            qCInfo(lcStore) << "timing: Flathub catalogue unchanged, not read again";
+    runAsync(this, [dirs] {
+        QStringList inputs;
+        for (const auto &[remote, dir] : dirs) {
+            inputs << flatInputs(remote, dir);
+        }
+        return inputs;
+    }, [this, dirs, generation, began](QStringList inputs) {
+        if (generation != m_flatGeneration) {
             return;
         }
-        auto pool = new AppStream::Pool;
-        pool->setLocale(QLocale::system().name());
-        pool->setFlags(AppStream::Pool::FlagNone);
-        pool->setLoadStdDataLocations(false);
-        pool->addExtraDataLocation(dir, AppStream::Metadata::FormatStyleCatalog);
-        connect(pool, &AppStream::Pool::loadFinished, this, [this, pool, began, inputs](bool ok) {
-            qCInfo(lcStore) << "timing: Flathub catalogue loaded at" << storeClock() << "ms, took" << storeClock() - began << "ms" << ok << pool->lastError();
-            m_flatPool = sharedPool(pool);
-            m_flatInputs = inputs;
+        // A source whose catalogue is as it was keeps its pool; only new or
+        // changed ones are read.
+        auto next = std::make_shared<QList<FlatPool>>();
+        QList<int> toRead;
+        for (qsizetype i = 0; i < dirs.size(); ++i) {
+            FlatPool f{dirs.at(i).first, dirs.at(i).second, inputs.value(i), {}};
+            for (const FlatPool &old : std::as_const(m_flatPools)) {
+                if (old.remote == f.remote && old.inputs == f.inputs) {
+                    f.pool = old.pool;
+                }
+            }
+            if (!f.pool) {
+                toRead << int(i);
+            }
+            next->append(f);
+        }
+        const QString joined = inputs.join(QLatin1Char('\n'));
+        const auto finish = [this, next, joined, began] {
+            qCInfo(lcStore) << "timing: Flatpak catalogues loaded at" << storeClock() << "ms, took" << storeClock() - began << "ms," << next->size()
+                            << "sources";
+            m_flatPools = *next;
+            m_flatInputs = joined;
             m_flatLoaded = true;
             rebuild();
-        });
-        pool->loadAsync();
+        };
+        if (toRead.isEmpty()) {
+            if (m_flatLoaded && joined == m_flatInputs) {
+                qCInfo(lcStore) << "timing: Flatpak catalogues unchanged, not read again";
+                return;
+            }
+            finish();
+            return;
+        }
+        auto left = std::make_shared<int>(int(toRead.size()));
+        for (int i : std::as_const(toRead)) {
+            auto pool = new AppStream::Pool;
+            pool->setLocale(QLocale::system().name());
+            pool->setFlags(AppStream::Pool::FlagNone);
+            pool->setLoadStdDataLocations(false);
+            pool->addExtraDataLocation(next->at(i).dir, AppStream::Metadata::FormatStyleCatalog);
+            // Kept apart from next until it has loaded: the connection holds
+            // next, and next holding the pool would keep both for ever.
+            connect(pool, &AppStream::Pool::loadFinished, this, [this, pool, i, next, left, generation, finish](bool ok) {
+                pool->disconnect(this);
+                (*next)[i].pool = sharedPool(pool);
+                if (!ok) {
+                    qCWarning(lcStore) << "a Flatpak catalogue didn't load:" << pool->lastError();
+                }
+                if (--*left == 0 && generation == m_flatGeneration) {
+                    finish();
+                }
+            });
+            pool->loadAsync();
+        }
     });
-}
-
-QString Catalog::flatpakAppstreamDir() const
-{
-    return m_flatpak->appstreamDir();
 }
 
 void Catalog::rebuild()
@@ -874,7 +947,7 @@ void Catalog::rebuild()
     m_curated.append(m_curatedArrived);
     m_curatedArrived.clear();
     m_building = true;
-    BuildInput input{m_osPool, m_flatPool, &m_curated, m_hidden, m_flatpak->appstreamDir()};
+    BuildInput input{m_osPool, m_flatPools, &m_curated, m_hidden};
     const qint64 began = storeClock();
     runAsync(this, [input] { return buildCatalog(input); }, [this, began](CatalogData data) {
         m_building = false;
@@ -905,6 +978,9 @@ void Catalog::adopt(CatalogData data, qint64 built)
     m_aliases = std::move(data.aliases);
     m_sorted = std::move(data.sorted);
     m_categories = std::move(data.categories);
+    m_remoteCounts = std::move(data.remoteCounts);
+    m_remoteOnly = std::move(data.remoteOnly);
+    m_aptCount = data.aptCount;
     m_fromSnapshot = false;
 
     for (auto it = m_apps.begin(); it != m_apps.end();) {
@@ -925,7 +1001,7 @@ void Catalog::adopt(CatalogData data, qint64 built)
     }
     qCInfo(lcStore) << "timing: rebuild took" << built << "ms on a worker and" << took.elapsed() << "ms on the UI thread, at" << storeClock()
                     << "ms," << m_records.size() << "apps," << (listsChanged ? "lists changed" : "lists unchanged");
-    if (m_osLoaded && (m_flatLoaded || m_flatpak->appstreamDir().isEmpty())) {
+    if (m_osLoaded && (m_flatLoaded || m_flatpak->appstreamDirs().isEmpty())) {
         saveSnapshot();
     }
 }
@@ -961,7 +1037,7 @@ bool Catalog::loadSnapshot()
     for (qint32 i = 0; i < count && in.status() == QDataStream::Ok; ++i) {
         Record r;
         QString curatedKey;
-        in >> r.key >> curatedKey >> r.packages >> r.flatpakId >> r.flatpakRef >> r.categories >> r.quality >> r.hasApt >> r.hasFlat >> r.aptName
+        in >> r.key >> curatedKey >> r.packages >> r.flatpakId >> r.flatpakRef >> r.flatRemotes >> r.flatRefs >> r.categories >> r.quality >> r.hasApt >> r.hasFlat >> r.aptName
             >> r.flatName >> r.aptSummary >> r.flatSummary >> r.aptIcon >> r.flatIcon >> r.searchName >> r.searchText;
         r.curated = curated.value(curatedKey);
         records.insert(r.key, r);
@@ -1004,7 +1080,8 @@ void Catalog::saveSnapshot()
         out << saved.osInputs << saved.flatInputs << saved.sorted << saved.aliases << saved.flatInstalled << saved.aptInstalled
             << qint32(saved.records.size());
         for (const Record &r : saved.records) {
-            out << r.key << (r.curated ? r.curated->key : QString()) << r.packages << r.flatpakId << r.flatpakRef << r.categories << r.quality << r.hasApt
+            out << r.key << (r.curated ? r.curated->key : QString()) << r.packages << r.flatpakId << r.flatpakRef << r.flatRemotes << r.flatRefs
+                << r.categories << r.quality << r.hasApt
                 << r.hasFlat << r.aptName << r.flatName << r.aptSummary << r.flatSummary << r.aptIcon << r.flatIcon << r.searchName << r.searchText;
         }
         const QString path = snapshotPath();
@@ -1126,6 +1203,51 @@ QString Catalog::source(const QString &key) const
         return QStringLiteral("apt");
     }
     return hasFlat ? QStringLiteral("flatpak") : QString();
+}
+
+QString Catalog::flatRemote(const QString &key) const
+{
+    const Record *r = record(key);
+    if (!r) {
+        return {};
+    }
+    if (!r->flatpakId.isEmpty() && m_flatpak->installed().contains(r->flatpakId)) {
+        const QString origin = m_flatpak->origins().value(r->flatpakId);
+        if (!origin.isEmpty()) {
+            return origin;
+        }
+    }
+    const QString chosen = m_states.value(key).chosenRemote;
+    if (!chosen.isEmpty() && r->flatRemotes.contains(chosen)) {
+        return chosen;
+    }
+    return r->flatRemotes.value(0, QString::fromLatin1(flathubRemote));
+}
+
+QString Catalog::flatRef(const QString &key) const
+{
+    const Record *r = record(key);
+    if (!r) {
+        return {};
+    }
+    if (!r->flatpakId.isEmpty() && m_flatpak->installed().contains(r->flatpakId)) {
+        const QString installed = m_flatpak->installedRefs().value(r->flatpakId);
+        if (!installed.isEmpty()) {
+            return installed;
+        }
+    }
+    const qsizetype at = r->flatRemotes.indexOf(flatRemote(key));
+    return at >= 0 ? r->flatRefs.value(at, r->flatpakRef) : r->flatpakRef;
+}
+
+QString Catalog::sourceTitle(const QString &remote) const
+{
+    for (const FlatpakSource &s : m_flatpak->sources()) {
+        if (s.name == remote) {
+            return s.title;
+        }
+    }
+    return remote == QLatin1String(flathubRemote) ? QStringLiteral("Flathub") : remote;
 }
 
 QString Catalog::installedSource(const QString &key) const
@@ -1272,7 +1394,7 @@ int Catalog::updateAllProgress() const
 
 bool Catalog::flathubAvailable() const
 {
-    return !m_flatpak->appstreamDir().isEmpty() || !m_flatInputs.isEmpty();
+    return !m_flatpak->appstreamDirs().isEmpty() || !m_flatInputs.isEmpty();
 }
 
 QVariantList Catalog::appCategories() const
@@ -1711,13 +1833,26 @@ void Catalog::fetchDetails(const QString &key)
     if (from == QLatin1String("apt")) {
         m_packagekit->fetchDetails(key, r->packages);
     } else if (from == QLatin1String("flatpak") && !r->flatpakId.isEmpty()) {
-        const AppState &s = m_states[key];
+        const QString remote = flatRemote(key);
+        AppState &s = m_states[key];
+        // Another source has its own build, with its own permissions and
+        // sizes.
+        if (s.detailsRemote != remote) {
+            s.detailsRemote = remote;
+            s.flatpakMetadata.clear();
+            s.metadataFailed = false;
+            s.planTotal = -1;
+            s.planShared = -1;
+            s.planInstalled = -1;
+            s.planRuntime.clear();
+        }
+        const QString asked = remote + QLatin1Char('/') + r->flatpakId;
         // Asked once per run: neither the permissions nor the sizes change
         // while the Store is open.
         if (!s.flatpakMetadata.isEmpty() && (s.planTotal >= 0 || isInstalled(key))) {
             return;
         }
-        if (m_detailsAsked.contains(r->flatpakId)) {
+        if (m_detailsAsked.contains(asked)) {
             return;
         }
         if (!isInstalled(key) && loadDetails(key)) {
@@ -1725,16 +1860,17 @@ void Catalog::fetchDetails(const QString &key)
             stateChangedFor(key);
             return;
         }
-        m_detailsAsked.insert(r->flatpakId, storeClock());
-        m_flatpak->fetchDetails(r->flatpakId, r->flatpakRef);
+        m_detailsAsked.insert(asked, storeClock());
+        m_flatpak->fetchDetails(r->flatpakId, remote, flatRef(key));
     }
 }
 
 namespace
 {
-QString detailsPath(const QString &flatpakId)
+QString detailsPath(const QString &remote, const QString &flatpakId)
 {
-    return QStandardPaths::writableLocation(QStandardPaths::GenericCacheLocation) + QStringLiteral("/wildos-store/details/") + flatpakId + QStringLiteral(".json");
+    const QString name = remote == QLatin1String(flathubRemote) ? flatpakId : remote + QLatin1Char('-') + flatpakId;
+    return QStandardPaths::writableLocation(QStandardPaths::GenericCacheLocation) + QStringLiteral("/wildos-store/details/") + name + QStringLiteral(".json");
 }
 
 // flatpak touches this file whenever the installation changes; sizes worked
@@ -1751,7 +1887,7 @@ bool Catalog::loadDetails(const QString &key)
     // permissions and sizes from disk while Flathub's catalogue and the
     // installation are as they were when they were fetched.
     const Record *r = record(key);
-    QFile file(detailsPath(r->flatpakId));
+    QFile file(detailsPath(flatRemote(key), r->flatpakId));
     if (m_flatInputs.isEmpty() || !file.open(QIODevice::ReadOnly)) {
         return false;
     }
@@ -1786,7 +1922,7 @@ void Catalog::saveDetails(const QString &key)
         {QStringLiteral("installed"), s.planInstalled},
         {QStringLiteral("runtime"), s.planRuntime},
     };
-    const QString path = detailsPath(r->flatpakId);
+    const QString path = detailsPath(flatRemote(key), r->flatpakId);
     QDir().mkpath(QFileInfo(path).absolutePath());
     QSaveFile file(path);
     if (file.open(QIODevice::WriteOnly)) {
@@ -1795,10 +1931,10 @@ void Catalog::saveDetails(const QString &key)
     }
 }
 
-void Catalog::onPlan(const QString &appId, const FlatpakPlan &plan)
+void Catalog::onPlan(const QString &appId, const QString &remote, const FlatpakPlan &plan)
 {
     for (auto it = m_records.cbegin(); it != m_records.cend(); ++it) {
-        if (it->flatpakId == appId) {
+        if (it->flatpakId == appId && remote == flatRemote(it.key())) {
             AppState &s = m_states[it.key()];
             s.planTotal = plan.total;
             s.planShared = plan.shared;
@@ -1822,7 +1958,7 @@ void Catalog::install(const QString &key)
     }
     const QString from = source(key);
     if (from == QLatin1String("flatpak")) {
-        enqueue(JobKind::Install, from, {key}, {r->flatpakRef});
+        enqueue(JobKind::Install, from, {key}, {flatRef(key)}, false, flatRemote(key));
     } else if (from == QLatin1String("apt")) {
         enqueue(JobKind::Install, from, {key}, r->packages);
     }
@@ -1836,7 +1972,7 @@ void Catalog::remove(const QString &key)
     }
     const QString from = installedSource(key);
     if (from == QLatin1String("flatpak")) {
-        enqueue(JobKind::Remove, from, {key}, {r->flatpakRef});
+        enqueue(JobKind::Remove, from, {key}, {flatRef(key)});
     } else if (from == QLatin1String("apt")) {
         enqueue(JobKind::Remove, from, {key}, r->packages);
     }
@@ -1850,7 +1986,7 @@ void Catalog::update(const QString &key)
     }
     const QString from = installedSource(key);
     if (from == QLatin1String("flatpak")) {
-        enqueue(JobKind::Update, from, {key}, {r->flatpakRef});
+        enqueue(JobKind::Update, from, {key}, {flatRef(key)});
     } else {
         enqueue(JobKind::Update, from, {key}, r->packages);
     }
@@ -2011,10 +2147,11 @@ Catalog::Job *Catalog::job(int id)
     return nullptr;
 }
 
-void Catalog::enqueue(JobKind kind, const QString &source, const QStringList &keys, const QStringList &targets, bool all)
+void Catalog::enqueue(JobKind kind, const QString &source, const QStringList &keys, const QStringList &targets, bool all, const QString &remote)
 {
     Job job{m_nextJob++, kind, source, keys, targets};
     job.all = all;
+    job.remote = remote;
     const QString action = kind == JobKind::Install ? QStringLiteral("install") : kind == JobKind::Remove ? QStringLiteral("remove") : QStringLiteral("update");
     for (const QString &key : keys) {
         AppState &s = m_states[key];
@@ -2105,7 +2242,7 @@ void Catalog::start(const QList<int> &ids)
         if (j->source == QLatin1String("flatpak")) {
             switch (j->kind) {
             case JobKind::Install:
-                batch.append({j->id, j->targets.value(0)});
+                batch.append({j->id, j->remote, j->targets.value(0)});
                 break;
             case JobKind::Remove:
                 m_flatpak->uninstall(j->id, j->targets.value(0));
@@ -2218,6 +2355,7 @@ void Catalog::onFinished(int id, bool ok, const QString &error)
         s.error = ok || cancelled || s.paused ? QString() : error;
         if (ok && j.kind == JobKind::Remove) {
             s.chosenSource.clear();
+            s.chosenRemote.clear();
             s.planTotal = -1;
             s.planRuntime.clear();
         }

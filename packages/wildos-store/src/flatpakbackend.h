@@ -9,9 +9,11 @@
 #include <QStringList>
 #include <QThread>
 
-// Flathub support through libflatpak. Apps go into the user's own
+// Flatpak sources through libflatpak. Apps go into the user's own
 // installation: no password is needed, and the Flathub remote is added there
-// the first time the Store runs.
+// the first time the Store runs. Other sources someone adds in the Store's
+// Settings go into the same installation, so they reach that person's
+// account alone and never what Wild OS itself installs.
 //
 // The work runs on three threads, each with its own FlatpakInstallation, so
 // none waits on another: one keeps the catalogue and the update list fresh,
@@ -31,7 +33,35 @@ struct FlatpakPlan {
 };
 Q_DECLARE_METATYPE(FlatpakPlan)
 
-using FlatpakBatch = QList<QPair<int, QString>>;
+// The remote the Store sets up itself, and the one an app comes from when
+// it is in several.
+inline constexpr char flathubRemote[] = "flathub";
+
+// One app to install in a shared transaction: the job, where it comes from
+// and its ref there (a beta source's refs end in /beta, not /stable).
+struct FlatpakInstallJob {
+    int job = 0;
+    QString remote;
+    QString ref;
+};
+using FlatpakBatch = QList<FlatpakInstallJob>;
+
+// A source of apps as its .flatpakrepo and its configuration describe it.
+struct FlatpakSource {
+    QString name;
+    QString title;
+    QString url;
+    QString homepage;
+    QString comment;
+    bool enabled = true;
+    bool flathub = false;
+};
+Q_DECLARE_METATYPE(FlatpakSource)
+using FlatpakSources = QList<FlatpakSource>;
+
+// Each enabled source with a catalogue on disk and that catalogue's folder,
+// Flathub first, which is the order an app's sources are offered in.
+using RemoteDirs = QList<QPair<QString, QString>>;
 
 // The error both backends finish a job with when it was cancelled, so the
 // Store can tell a cancel from a failure.
@@ -53,14 +83,28 @@ public:
     void update(int job, const QStringList &refs);
     // Stops the transaction the job is in, at once, from this thread.
     void cancel(int job);
-    void fetchDetails(const QString &appId, const QString &ref);
+    void fetchDetails(const QString &appId, const QString &remote, const QString &ref);
     void refreshAppstream();
+    // Sources. data is a .flatpakrepo already checked by Sources; adding
+    // fetches the new source's catalogue at once, which is also when its
+    // signing key is first tried, and takes the source away again if that
+    // fails. Removing can uninstall the apps that came from it first.
+    void addSource(const QString &name, const QByteArray &data);
+    void setSourceEnabled(const QString &name, bool enabled);
+    void removeSource(const QString &name, bool uninstallApps);
+    // Reads the sources again, for a change made outside the Store.
+    void refreshSources();
     // A .flatpakref or .flatpak file someone opened. Local jobs have
     // negative numbers, so the Catalog's queue never mistakes them for its
     // own; they report through progress() and finished() like the rest.
     void installFile(int job, const QString &path, bool bundle);
 
-    QString appstreamDir() const { return m_appstreamDir; }
+    RemoteDirs appstreamDirs() const { return m_appstreamDirs; }
+    FlatpakSources sources() const { return m_sources; }
+    // The source each installed app came from, by app ID.
+    QHash<QString, QString> origins() const { return m_origins; }
+    // Each installed app's full ref, whose branch depends on the source.
+    QHash<QString, QString> installedRefs() const { return m_installedRefs; }
     QSet<QString> installed() const { return m_installed; }
     QSet<QString> updates() const { return m_updates; }
     QHash<QString, qint64> installedSizes() const { return m_sizes; }
@@ -80,18 +124,26 @@ Q_SIGNALS:
     // detail names a shared runtime while it downloads, with its size.
     void progress(int job, int percent, const QString &status, const QString &detail, qint64 done, qint64 total);
     void finished(int job, bool ok, const QString &error);
-    void metadataReady(const QString &appId, const QString &metadata);
-    void planReady(const QString &appId, const FlatpakPlan &plan);
+    // remote is empty when the metadata came from the installed app.
+    void metadataReady(const QString &appId, const QString &remote, const QString &metadata);
+    void planReady(const QString &appId, const QString &remote, const FlatpakPlan &plan);
     void unavailable(const QString &reason);
     // A check asked for with refreshAppstream() is over.
     void refreshFinished(bool ok);
+    void sourcesChanged();
+    // op is add, enable, disable or remove; error is ready to show.
+    void sourceFinished(const QString &op, const QString &name, bool ok, const QString &error);
 
     // Internal, queued to the workers.
     void requestStart();
     void requestInstall(const FlatpakBatch &jobs);
     void requestUninstall(int job, const QString &ref);
     void requestUpdate(int job, const QStringList &refs);
-    void requestDetails(const QString &appId, const QString &ref);
+    void requestDetails(const QString &appId, const QString &remote, const QString &ref);
+    void requestAddSource(const QString &name, const QByteArray &data);
+    void requestSourceEnabled(const QString &name, bool enabled);
+    void requestRemoveSource(const QString &name, bool uninstallApps);
+    void requestSources();
     void requestCheck();
     void requestUpdateCheck();
     void requestInstallFile(int job, const QString &path, bool bundle);
@@ -105,7 +157,10 @@ private:
     FlatpakWorker *m_catalogue = nullptr;
     FlatpakWorker *m_details = nullptr;
     FlatpakWorker *m_installer = nullptr;
-    QString m_appstreamDir;
+    RemoteDirs m_appstreamDirs;
+    FlatpakSources m_sources;
+    QHash<QString, QString> m_origins;
+    QHash<QString, QString> m_installedRefs;
     QSet<QString> m_installed;
     QSet<QString> m_updates;
     QHash<QString, qint64> m_sizes;
@@ -132,19 +187,26 @@ public Q_SLOTS:
     void uninstall(int job, const QString &ref);
     void update(int job, const QStringList &refs);
     void installFile(int job, const QString &path, bool bundle);
-    void details(const QString &appId, const QString &ref);
+    void details(const QString &appId, const QString &remote, const QString &ref);
     bool appstream(bool force);
     void check();
     void checkUpdates();
+    void addSource(const QString &name, const QByteArray &data);
+    void setSourceEnabled(const QString &name, bool enabled);
+    void removeSource(const QString &name, bool uninstallApps);
+    void rereadSources();
 
 Q_SIGNALS:
-    void appstreamReady(const QString &dir);
-    void installedListed(const QStringList &apps, const QHash<QString, qint64> &sizes, const QHash<QString, qint64> &updated);
+    void appstreamReady(const RemoteDirs &dirs);
+    void sourcesListed(const FlatpakSources &sources);
+    void sourceFinished(const QString &op, const QString &name, bool ok, const QString &error);
+    void installedListed(const QStringList &apps, const QHash<QString, qint64> &sizes, const QHash<QString, qint64> &updated,
+                         const QHash<QString, QString> &origins, const QHash<QString, QString> &refs);
     void updatesListed(const QStringList &updates, const QHash<QString, qint64> &sizes);
     void progress(int job, int percent, const QString &status, const QString &detail, qint64 done, qint64 total);
     void finished(int job, bool ok, const QString &error);
-    void metadataReady(const QString &appId, const QString &metadata);
-    void planReady(const QString &appId, const FlatpakPlan &plan);
+    void metadataReady(const QString &appId, const QString &remote, const QString &metadata);
+    void planReady(const QString &appId, const QString &remote, const FlatpakPlan &plan);
     void unavailable(const QString &reason);
     void checked(bool ok);
 
@@ -152,12 +214,21 @@ private:
     enum class Op { Install, Uninstall, Update, InstallRefFile, InstallBundle };
     bool ensureInstallation();
     void listInstalled();
-    void runTransaction(const QList<int> &jobs, Op op, const QStringList &refs);
-    bool plan(const QString &appId, const QString &ref);
+    void listSources();
+    // Enabled sources that list their apps, Flathub first.
+    QStringList enabledRemotes();
+    void runTransaction(const QList<int> &jobs, Op op, const QStringList &refs, const QStringList &remotes = {});
+    bool plan(const QString &appId, const QString &remote, const QString &ref);
     QHash<QString, qint64> updateSizes(const QStringList &refs);
 
     const char *m_role;
     struct _FlatpakInstallation *m_installation = nullptr;
+    // Which change to the sources this worker's installation has seen.
+    int m_remotesSeen = 0;
+    // The catalogues last announced, so a check that changes nothing says
+    // nothing.
+    RemoteDirs m_announced;
+    bool m_announcedOnce = false;
     QMutex m_runningMutex;
     QList<int> m_runningJobs;
     struct _GCancellable *m_cancellable = nullptr;

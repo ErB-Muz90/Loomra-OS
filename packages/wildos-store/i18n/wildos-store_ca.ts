@@ -255,7 +255,27 @@
         </message>
         <message>
             <source>We recommend a different version</source>
-            <translation type="unfinished" />
+            <translation>Et recomanem una altra versió</translation>
+        </message>
+        <message>
+            <source>Installing the sandboxed version, from %1</source>
+            <translation>S'està instal·lant la versió aïllada, de %1</translation>
+        </message>
+        <message>
+            <source>Installed from %1</source>
+            <translation>Instal·lada des de %1</translation>
+        </message>
+        <message>
+            <source>From %1</source>
+            <translation>De %1</translation>
+        </message>
+        <message>
+            <source>%1 is in %2 sources. Each has its own version, and updates come from the one you install it from.</source>
+            <translation>%1 és a %2 fonts. Cadascuna té la seva versió, i les actualitzacions vénen de la font des de la qual l'instal·les.</translation>
+        </message>
+        <message>
+            <source>Install from %1 instead</source>
+            <translation>Instal·la-la des de %1</translation>
         </message>
     </context>
     <context>
@@ -955,6 +975,30 @@ Conserva tot el que fas.</translation>
             <source>Flathub is not available right now.</source>
             <translation>Flathub no està disponible ara mateix.</translation>
         </message>
+        <message>
+            <source>%1 isn't signed with the key in its file, so it wasn't added.</source>
+            <translation>%1 no està signat amb la clau del seu fitxer, així que no s'ha afegit.</translation>
+        </message>
+        <message>
+            <source>Couldn't reach %1, so it wasn't added. Check you're online and the address is right.</source>
+            <translation>No s'ha pogut accedir a %1, així que no s'ha afegit. Comprova que estàs en línia i que l'adreça és correcta.</translation>
+        </message>
+        <message>
+            <source>%1 is already a source.</source>
+            <translation>%1 ja és una font.</translation>
+        </message>
+        <message>
+            <source>%1 couldn't be added. Its file may be out of date.</source>
+            <translation>No s'ha pogut afegir %1. El seu fitxer pot estar obsolet.</translation>
+        </message>
+        <message>
+            <source>Flatpak isn't working right now, so nothing was added.</source>
+            <translation>Flatpak no funciona ara mateix, així que no s'ha afegit res.</translation>
+        </message>
+        <message>
+            <source>The source couldn't be removed. Try again in a moment.</source>
+            <translation>No s'ha pogut eliminar la font. Torna-ho a provar d'aquí a una estona.</translation>
+        </message>
     </context>
     <context>
         <name>LibraryPage</name>
@@ -1083,23 +1127,23 @@ Conserva tot el que fas.</translation>
         </message>
         <message>
             <source>It would replace a part of Wild OS that other parts need, so it can't be installed. Look for the app in the Store instead.</source>
-            <translation type="unfinished" />
+            <translation>Substituiria una part de Wild OS que necessiten altres parts, així que no es pot instal·lar. Cerca l'aplicació a Store.</translation>
         </message>
         <message>
             <source>It would replace %1, a part of Wild OS that other parts need, so it can't be installed. Look for the app in the Store instead.</source>
-            <translation type="unfinished" />
+            <translation>Substituiria %1, una part de Wild OS que necessiten altres parts, així que no es pot instal·lar. Cerca l'aplicació a Store.</translation>
         </message>
         <message>
             <source>Flathub is already set up. Every app on it is in the Store.</source>
             <translation>Flathub ja està configurat. Totes les seves aplicacions són a la Store.</translation>
         </message>
         <message>
-            <source>This file adds %1 as a place to get apps from. The Store gets apps from Flathub only, so it doesn't add other places. To install an app from there, open that app's .flatpakref file instead.</source>
-            <translation>Aquest fitxer afegeix %1 com a lloc d'on obtenir aplicacions. La Store només obté aplicacions de Flathub, així que no n'afegeix d'altres. Per instal·lar una aplicació d'allà, obriu el fitxer .flatpakref d'aquella aplicació.</translation>
-        </message>
-        <message>
             <source>The file couldn't be downloaded from %1. Check your connection and try again.</source>
             <translation>No s'ha pogut baixar el fitxer de %1. Comproveu la connexió i torneu-ho a provar.</translation>
+        </message>
+        <message>
+            <source>This file adds %1 as a place to get apps from. Add it in the Store's Settings, under Sources.</source>
+            <translation>Aquest fitxer afegeix %1 com a lloc d'on obtenir aplicacions. Afegeix-lo a la Configuració de Store, a Fonts.</translation>
         </message>
     </context>
     <context>
@@ -1222,15 +1266,19 @@ Conserva tot el que fas.</translation>
         </message>
         <message>
             <source>Close navigation</source>
-            <translation type="unfinished" />
+            <translation>Tanca la navegació</translation>
         </message>
         <message>
             <source>Open navigation</source>
-            <translation type="unfinished" />
+            <translation>Obre la navegació</translation>
         </message>
         <message>
             <source>Open the download page</source>
-            <translation type="unfinished" />
+            <translation>Obre la pàgina de baixada</translation>
+        </message>
+        <message>
+            <source>Settings</source>
+            <translation>Configuració</translation>
         </message>
     </context>
     <context>
@@ -1284,7 +1332,7 @@ Conserva tot el que fas.</translation>
         </message>
         <message>
             <source>Installing this app would remove a part of Wild OS that other parts need, so it wasn't installed.</source>
-            <translation type="unfinished" />
+            <translation>Instal·lar aquesta aplicació eliminaria una part de Wild OS que necessiten altres parts, així que no s'ha instal·lat.</translation>
         </message>
     </context>
     <context>
@@ -1343,6 +1391,220 @@ Conserva tot el que fas.</translation>
         <message>
             <source>More results</source>
             <translation>Més resultats</translation>
+        </message>
+    </context>
+    <context>
+        <name>SettingsPage</name>
+        <message>
+            <source>1 app</source>
+            <translation>1 aplicació</translation>
+        </message>
+        <message>
+            <source>%1 apps</source>
+            <translation>%1 aplicacions</translation>
+        </message>
+        <message>
+            <source>Settings</source>
+            <translation>Configuració</translation>
+        </message>
+        <message>
+            <source>Sources</source>
+            <translation>Fonts</translation>
+        </message>
+        <message>
+            <source>Where the Store gets apps from. An app that's in more than one source installs from Flathub unless you pick another on its page.</source>
+            <translation>D'on obté Store les aplicacions. Una aplicació que és a més d'una font s'instal·la des de Flathub, tret que triïs una altra a la seva pàgina.</translation>
+        </message>
+        <message>
+            <source>Working on it</source>
+            <translation>Treballant-hi</translation>
+        </message>
+        <message>
+            <source>Off. Apps installed from here don't get updates.</source>
+            <translation>Desactivada. Les aplicacions instal·lades des d'aquí no reben actualitzacions.</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <translation>Desactivada</translation>
+        </message>
+        <message>
+            <source>%1 only from here</source>
+            <translation>%1 només des d'aquí</translation>
+        </message>
+        <message>
+            <source>%1 installed</source>
+            <translation>%1 instal·lades</translation>
+        </message>
+        <message>
+            <source>Managed by Wild OS</source>
+            <translation>Gestionada per Wild OS</translation>
+        </message>
+        <message>
+            <source>Remove</source>
+            <translation>Elimina</translation>
+        </message>
+        <message>
+            <source>Remove %1</source>
+            <translation>Elimina %1</translation>
+        </message>
+        <message>
+            <source>The Store's own apps come from Flathub, so it stays on</source>
+            <translation>Les aplicacions de Store vénen de Flathub, així que es queda activada</translation>
+        </message>
+        <message>
+            <source>Add a source</source>
+            <translation>Afegeix una font</translation>
+        </message>
+        <message>
+            <source>Some apps, and test versions of others, come from places other than Flathub. Paste the address of the source's .flatpakrepo file, or open one you've downloaded.</source>
+            <translation>Algunes aplicacions, i versions de prova d'altres, vénen d'altres llocs a part de Flathub. Enganxa l'adreça del fitxer .flatpakrepo de la font o obre'n un que hagis baixat.</translation>
+        </message>
+        <message>
+            <source>Address of the source</source>
+            <translation>Adreça de la font</translation>
+        </message>
+        <message>
+            <source>Add</source>
+            <translation>Afegeix</translation>
+        </message>
+        <message>
+            <source>Open a file</source>
+            <translation>Obre un fitxer</translation>
+        </message>
+        <message>
+            <source>%1 was added. Its apps are in the Store now.</source>
+            <translation>S'ha afegit %1. Les seves aplicacions ja són a Store.</translation>
+        </message>
+        <message>
+            <source>Suggested</source>
+            <translation>Suggerides</translation>
+        </message>
+        <message>
+            <source>Test versions of apps before they reach Flathub. Newer, and more likely to have problems.</source>
+            <translation>Versions de prova d'aplicacions abans que arribin a Flathub. Més noves, però amb més probabilitat de tenir problemes.</translation>
+        </message>
+        <message>
+            <source>Add Flathub Beta</source>
+            <translation>Afegeix Flathub Beta</translation>
+        </message>
+        <message>
+            <source>Package repositories, such as PPAs, can't be added here. They can stop Wild OS from updating.</source>
+            <translation>Els dipòsits de paquets, com els PPA, no es poden afegir aquí. Poden impedir que Wild OS s'actualitzi.</translation>
+        </message>
+        <message>
+            <source>Open a source</source>
+            <translation>Obre una font</translation>
+        </message>
+        <message>
+            <source>Flatpak sources (*.flatpakrepo)</source>
+            <translation>Fonts de Flatpak (*.flatpakrepo)</translation>
+        </message>
+        <message>
+            <source>All files (*)</source>
+            <translation>Tots els fitxers (*)</translation>
+        </message>
+        <message>
+            <source>Add %1 as a source?</source>
+            <translation>Vols afegir %1 com a font?</translation>
+        </message>
+        <message>
+            <source>Address</source>
+            <translation>Adreça</translation>
+        </message>
+        <message>
+            <source>Website</source>
+            <translation>Lloc web</translation>
+        </message>
+        <message>
+            <source>Its signing key will be trusted, so apps from it install without asking again.</source>
+            <translation>Es confiarà en la seva clau de signatura, així que les aplicacions que en vinguin s'instal·laran sense tornar a preguntar.</translation>
+        </message>
+        <message>
+            <source>Apps from here aren't checked by Wild OS. Only add sources you trust.</source>
+            <translation>Wild OS no comprova les aplicacions d'aquí. Afegeix només fonts de confiança.</translation>
+        </message>
+        <message>
+            <source>Add source</source>
+            <translation>Afegeix la font</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Cancel·la</translation>
+        </message>
+        <message>
+            <source>Remove %1?</source>
+            <translation>Vols eliminar %1?</translation>
+        </message>
+        <message>
+            <source>The app you installed from %1 stays on this PC, but it stops getting updates. You can uninstall it as well.</source>
+            <translation>L'aplicació que vas instal·lar des de %1 es queda en aquest PC, però deixa de rebre actualitzacions. També la pots desinstal·lar.</translation>
+        </message>
+        <message>
+            <source>The %1 apps you installed from %2 stay on this PC, but they stop getting updates. You can uninstall them as well.</source>
+            <translation>Les %1 aplicacions que vas instal·lar des de %2 es queden en aquest PC, però deixen de rebre actualitzacions. També les pots desinstal·lar.</translation>
+        </message>
+        <message>
+            <source>Its apps leave the Store. You can add it again at any time.</source>
+            <translation>Les seves aplicacions surten de Store. Pots tornar-la a afegir en qualsevol moment.</translation>
+        </message>
+        <message>
+            <source>Remove and keep apps</source>
+            <translation>Elimina i conserva les aplicacions</translation>
+        </message>
+        <message>
+            <source>Remove and uninstall the app</source>
+            <translation>Elimina i desinstal·la l'aplicació</translation>
+        </message>
+        <message>
+            <source>Remove and uninstall apps</source>
+            <translation>Elimina i desinstal·la les aplicacions</translation>
+        </message>
+    </context>
+    <context>
+        <name>Sources</name>
+        <message>
+            <source>Apps from their makers and the community, checked by Flathub and run in a sandbox</source>
+            <translation>Aplicacions dels seus creadors i de la comunitat, comprovades per Flathub i executades en un entorn aïllat</translation>
+        </message>
+        <message>
+            <source>Wild OS itself, the apps we make and their updates</source>
+            <translation>Wild OS mateix, les aplicacions que fem i les seves actualitzacions</translation>
+        </message>
+        <message>
+            <source>The system Wild OS is built on, and thousands of apps tested with it</source>
+            <translation>El sistema sobre el qual es basa Wild OS i milers d'aplicacions provades amb ell</translation>
+        </message>
+        <message>
+            <source>Only secure addresses can be added. They start with https://.</source>
+            <translation>Només es poden afegir adreces segures. Comencen per https://.</translation>
+        </message>
+        <message>
+            <source>Couldn't download the source's details from %1. Check you're online and the address is right.</source>
+            <translation>No s'han pogut baixar els detalls de la font des de %1. Comprova que estàs en línia i que l'adreça és correcta.</translation>
+        </message>
+        <message>
+            <source>This file can't be read. It may have been moved, or be only partly downloaded.</source>
+            <translation>Aquest fitxer no es pot llegir. Potser l'han mogut o només s'ha baixat en part.</translation>
+        </message>
+        <message>
+            <source>This isn't a source of apps the Store can read. A source's file ends in .flatpakrepo.</source>
+            <translation>Aquesta no és una font d'aplicacions que Store pugui llegir. El fitxer d'una font acaba en .flatpakrepo.</translation>
+        </message>
+        <message>
+            <source>Flathub is already set up. Every app on it is in the Store.</source>
+            <translation>Flathub ja està configurat. Totes les seves aplicacions són a Store.</translation>
+        </message>
+        <message>
+            <source>%1 doesn't use a secure connection, so it can't be added.</source>
+            <translation>%1 no utilitza una connexió segura, així que no es pot afegir.</translation>
+        </message>
+        <message>
+            <source>%1 doesn't sign its apps, so it can't be added. Wild OS only adds sources that do.</source>
+            <translation>%1 no signa les seves aplicacions, així que no es pot afegir. Wild OS només afegeix fonts que ho fan.</translation>
+        </message>
+        <message>
+            <source>%1 is already a source.</source>
+            <translation>%1 ja és una font.</translation>
         </message>
     </context>
     <context>

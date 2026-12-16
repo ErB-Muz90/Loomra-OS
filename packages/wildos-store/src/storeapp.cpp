@@ -464,6 +464,39 @@ QString StoreApp::source() const
     return m_catalog->source(m_key);
 }
 
+QVariantList StoreApp::flatpakSources() const
+{
+    QVariantList out;
+    const Record *r = m_catalog->record(m_key);
+    if (!r) {
+        return out;
+    }
+    for (const QString &remote : r->flatRemotes) {
+        out << QVariantMap{{QStringLiteral("name"), remote}, {QStringLiteral("title"), m_catalog->sourceTitle(remote)}};
+    }
+    return out;
+}
+
+QString StoreApp::remote() const
+{
+    const QString from = m_catalog->installedSource(m_key);
+    if (from == QLatin1String("flatpak") || (from.isEmpty() && source() == QLatin1String("flatpak"))) {
+        return m_catalog->flatRemote(m_key);
+    }
+    return {};
+}
+
+QString StoreApp::remoteTitle() const
+{
+    const QString name = remote();
+    return name.isEmpty() ? QString() : m_catalog->sourceTitle(name);
+}
+
+bool StoreApp::otherSources() const
+{
+    return m_catalog->flatpakBackend()->sources().size() > 1;
+}
+
 bool StoreApp::isInstalled() const
 {
     return m_catalog->isInstalled(m_key);
@@ -1189,6 +1222,19 @@ void StoreApp::useSource(const QString &source)
         return;
     }
     m_catalog->state(m_key).chosenSource = source;
+    Q_EMIT dataChanged();
+    Q_EMIT stateChanged();
+    loadDetails();
+}
+
+void StoreApp::useRemote(const QString &remote)
+{
+    if (isInstalled()) {
+        return;
+    }
+    AppState &s = m_catalog->state(m_key);
+    s.chosenRemote = remote;
+    s.chosenSource = QStringLiteral("flatpak");
     Q_EMIT dataChanged();
     Q_EMIT stateChanged();
     loadDetails();

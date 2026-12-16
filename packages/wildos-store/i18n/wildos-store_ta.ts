@@ -255,7 +255,27 @@
         </message>
         <message>
             <source>We recommend a different version</source>
-            <translation type="unfinished" />
+            <translation>வேறொரு பதிப்பைப் பரிந்துரைக்கிறோம்</translation>
+        </message>
+        <message>
+            <source>Installing the sandboxed version, from %1</source>
+            <translation>சாண்ட்பாக்ஸ் செய்யப்பட்ட பதிப்பை %1 இலிருந்து நிறுவுகிறது</translation>
+        </message>
+        <message>
+            <source>Installed from %1</source>
+            <translation>%1 இலிருந்து நிறுவப்பட்டது</translation>
+        </message>
+        <message>
+            <source>From %1</source>
+            <translation>%1 இலிருந்து</translation>
+        </message>
+        <message>
+            <source>%1 is in %2 sources. Each has its own version, and updates come from the one you install it from.</source>
+            <translation>%1 என்பது %2 மூலங்களில் உள்ளது. ஒவ்வொன்றிலும் அதன் சொந்தப் பதிப்பு உள்ளது, நீங்கள் நிறுவிய மூலத்திலிருந்தே புதுப்பிப்புகள் வரும்.</translation>
+        </message>
+        <message>
+            <source>Install from %1 instead</source>
+            <translation>அதற்குப் பதிலாக %1 இலிருந்து நிறு</translation>
         </message>
     </context>
     <context>
@@ -955,6 +975,30 @@ Keep everything you do.</source>
             <source>Flathub is not available right now.</source>
             <translation>Flathub இப்போது கிடைக்கவில்லை.</translation>
         </message>
+        <message>
+            <source>%1 isn't signed with the key in its file, so it wasn't added.</source>
+            <translation>%1 அதன் கோப்பிலுள்ள விசையால் கையொப்பமிடப்படவில்லை, எனவே சேர்க்கப்படவில்லை.</translation>
+        </message>
+        <message>
+            <source>Couldn't reach %1, so it wasn't added. Check you're online and the address is right.</source>
+            <translation>%1 ஐ அணுக முடியவில்லை, எனவே சேர்க்கப்படவில்லை. இணைய இணைப்பு உள்ளதா, முகவரி சரியா எனப் பார்க்கவும்.</translation>
+        </message>
+        <message>
+            <source>%1 is already a source.</source>
+            <translation>%1 ஏற்கெனவே ஒரு மூலமாக உள்ளது.</translation>
+        </message>
+        <message>
+            <source>%1 couldn't be added. Its file may be out of date.</source>
+            <translation>%1 ஐச் சேர்க்க முடியவில்லை. அதன் கோப்பு காலாவதியானதாக இருக்கலாம்.</translation>
+        </message>
+        <message>
+            <source>Flatpak isn't working right now, so nothing was added.</source>
+            <translation>Flatpak இப்போது சரியாக இயங்கவில்லை, எனவே எதுவும் சேர்க்கப்படவில்லை.</translation>
+        </message>
+        <message>
+            <source>The source couldn't be removed. Try again in a moment.</source>
+            <translation>மூலத்தை அகற்ற முடியவில்லை. சிறிது நேரம் கழித்து மீண்டும் முயலவும்.</translation>
+        </message>
     </context>
     <context>
         <name>LibraryPage</name>
@@ -1083,23 +1127,23 @@ Keep everything you do.</source>
         </message>
         <message>
             <source>It would replace a part of Wild OS that other parts need, so it can't be installed. Look for the app in the Store instead.</source>
-            <translation type="unfinished" />
+            <translation>இது Wild OS இன் மற்ற பகுதிகளுக்குத் தேவையான ஒரு பகுதியை மாற்றிவிடும், எனவே நிறுவ முடியாது. அதற்குப் பதிலாக Store இல் பயன்பாட்டைத் தேடுங்கள்.</translation>
         </message>
         <message>
             <source>It would replace %1, a part of Wild OS that other parts need, so it can't be installed. Look for the app in the Store instead.</source>
-            <translation type="unfinished" />
+            <translation>இது %1 ஐ மாற்றிவிடும், அது Wild OS இன் மற்ற பகுதிகளுக்குத் தேவையான ஒரு பகுதி, எனவே நிறுவ முடியாது. அதற்குப் பதிலாக Store இல் பயன்பாட்டைத் தேடுங்கள்.</translation>
         </message>
         <message>
             <source>Flathub is already set up. Every app on it is in the Store.</source>
             <translation>Flathub ஏற்கெனவே அமைக்கப்பட்டுள்ளது. அதிலுள்ள ஒவ்வொரு ஆப்பும் Store-இல் உள்ளது.</translation>
         </message>
         <message>
-            <source>This file adds %1 as a place to get apps from. The Store gets apps from Flathub only, so it doesn't add other places. To install an app from there, open that app's .flatpakref file instead.</source>
-            <translation>இந்தக் கோப்பு %1-ஐ ஆப்ஸ் பெறும் இடமாகச் சேர்க்கிறது. Store, Flathub-இலிருந்து மட்டுமே ஆப்ஸைப் பெறுகிறது, எனவே வேறு இடங்களைச் சேர்ப்பதில்லை. அங்கிருந்து ஒரு ஆப்பை நிறுவ, அதற்குப் பதிலாக அந்த ஆப்பின் .flatpakref கோப்பைத் திறக்கவும்.</translation>
-        </message>
-        <message>
             <source>The file couldn't be downloaded from %1. Check your connection and try again.</source>
             <translation>%1-இலிருந்து கோப்பைப் பதிவிறக்க முடியவில்லை. உங்கள் இணைப்பைச் சரிபார்த்து மீண்டும் முயலவும்.</translation>
+        </message>
+        <message>
+            <source>This file adds %1 as a place to get apps from. Add it in the Store's Settings, under Sources.</source>
+            <translation>இந்தக் கோப்பு %1 ஐப் பயன்பாடுகளைப் பெறும் இடமாகச் சேர்க்கிறது. Store இன் அமைப்புகளில், மூலங்கள் பகுதியில் சேர்க்கவும்.</translation>
         </message>
     </context>
     <context>
@@ -1222,15 +1266,19 @@ Keep everything you do.</source>
         </message>
         <message>
             <source>Close navigation</source>
-            <translation type="unfinished" />
+            <translation>வழிசெலுத்தலை மூடு</translation>
         </message>
         <message>
             <source>Open navigation</source>
-            <translation type="unfinished" />
+            <translation>வழிசெலுத்தலைத் திற</translation>
         </message>
         <message>
             <source>Open the download page</source>
-            <translation type="unfinished" />
+            <translation>பதிவிறக்கப் பக்கத்தைத் திற</translation>
+        </message>
+        <message>
+            <source>Settings</source>
+            <translation>அமைப்புகள்</translation>
         </message>
     </context>
     <context>
@@ -1284,7 +1332,7 @@ Keep everything you do.</source>
         </message>
         <message>
             <source>Installing this app would remove a part of Wild OS that other parts need, so it wasn't installed.</source>
-            <translation type="unfinished" />
+            <translation>இந்தப் பயன்பாட்டை நிறுவினால் Wild OS இன் மற்ற பகுதிகளுக்குத் தேவையான ஒரு பகுதி அகற்றப்படும், எனவே நிறுவப்படவில்லை.</translation>
         </message>
     </context>
     <context>
@@ -1343,6 +1391,220 @@ Keep everything you do.</source>
         <message>
             <source>More results</source>
             <translation>மேலும் முடிவுகள்</translation>
+        </message>
+    </context>
+    <context>
+        <name>SettingsPage</name>
+        <message>
+            <source>1 app</source>
+            <translation>1 பயன்பாடு</translation>
+        </message>
+        <message>
+            <source>%1 apps</source>
+            <translation>%1 பயன்பாடுகள்</translation>
+        </message>
+        <message>
+            <source>Settings</source>
+            <translation>அமைப்புகள்</translation>
+        </message>
+        <message>
+            <source>Sources</source>
+            <translation>மூலங்கள்</translation>
+        </message>
+        <message>
+            <source>Where the Store gets apps from. An app that's in more than one source installs from Flathub unless you pick another on its page.</source>
+            <translation>Store பயன்பாடுகளை எங்கிருந்து பெறுகிறது. ஒன்றுக்கு மேற்பட்ட மூலங்களில் உள்ள பயன்பாடு, அதன் பக்கத்தில் வேறொன்றைத் தேர்ந்தெடுக்காவிட்டால் Flathub இலிருந்து நிறுவப்படும்.</translation>
+        </message>
+        <message>
+            <source>Working on it</source>
+            <translation>செயல்பாட்டில் உள்ளது</translation>
+        </message>
+        <message>
+            <source>Off. Apps installed from here don't get updates.</source>
+            <translation>முடக்கத்தில். இங்கிருந்து நிறுவிய பயன்பாடுகளுக்குப் புதுப்பிப்புகள் கிடைக்காது.</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <translation>முடக்கத்தில்</translation>
+        </message>
+        <message>
+            <source>%1 only from here</source>
+            <translation>%1 இங்கிருந்து மட்டும்</translation>
+        </message>
+        <message>
+            <source>%1 installed</source>
+            <translation>%1 நிறுவப்பட்டது</translation>
+        </message>
+        <message>
+            <source>Managed by Wild OS</source>
+            <translation>Wild OS நிர்வகிக்கிறது</translation>
+        </message>
+        <message>
+            <source>Remove</source>
+            <translation>அகற்று</translation>
+        </message>
+        <message>
+            <source>Remove %1</source>
+            <translation>%1 ஐ அகற்று</translation>
+        </message>
+        <message>
+            <source>The Store's own apps come from Flathub, so it stays on</source>
+            <translation>Store இன் சொந்தப் பயன்பாடுகள் Flathub இலிருந்து வருகின்றன, எனவே இது இயக்கத்திலேயே இருக்கும்</translation>
+        </message>
+        <message>
+            <source>Add a source</source>
+            <translation>மூலத்தைச் சேர்</translation>
+        </message>
+        <message>
+            <source>Some apps, and test versions of others, come from places other than Flathub. Paste the address of the source's .flatpakrepo file, or open one you've downloaded.</source>
+            <translation>சில பயன்பாடுகளும், மற்றவற்றின் சோதனைப் பதிப்புகளும், Flathub அல்லாத இடங்களிலிருந்து வருகின்றன. மூலத்தின் .flatpakrepo கோப்பின் முகவரியை ஒட்டவும், அல்லது பதிவிறக்கிய கோப்பைத் திறக்கவும்.</translation>
+        </message>
+        <message>
+            <source>Address of the source</source>
+            <translation>மூலத்தின் முகவரி</translation>
+        </message>
+        <message>
+            <source>Add</source>
+            <translation>சேர்</translation>
+        </message>
+        <message>
+            <source>Open a file</source>
+            <translation>கோப்பைத் திற</translation>
+        </message>
+        <message>
+            <source>%1 was added. Its apps are in the Store now.</source>
+            <translation>%1 சேர்க்கப்பட்டது. அதன் பயன்பாடுகள் இப்போது Store இல் உள்ளன.</translation>
+        </message>
+        <message>
+            <source>Suggested</source>
+            <translation>பரிந்துரைக்கப்பட்டவை</translation>
+        </message>
+        <message>
+            <source>Test versions of apps before they reach Flathub. Newer, and more likely to have problems.</source>
+            <translation>Flathub ஐ அடையும் முன் பயன்பாடுகளின் சோதனைப் பதிப்புகள். புதியவை, ஆனால் சிக்கல்கள் இருக்க வாய்ப்பு அதிகம்.</translation>
+        </message>
+        <message>
+            <source>Add Flathub Beta</source>
+            <translation>Flathub Beta ஐச் சேர்</translation>
+        </message>
+        <message>
+            <source>Package repositories, such as PPAs, can't be added here. They can stop Wild OS from updating.</source>
+            <translation>PPA போன்ற தொகுப்புக் களஞ்சியங்களை இங்கே சேர்க்க முடியாது. அவை Wild OS புதுப்பிக்கப்படுவதைத் தடுக்கலாம்.</translation>
+        </message>
+        <message>
+            <source>Open a source</source>
+            <translation>மூலத்தைத் திற</translation>
+        </message>
+        <message>
+            <source>Flatpak sources (*.flatpakrepo)</source>
+            <translation>Flatpak மூலங்கள் (*.flatpakrepo)</translation>
+        </message>
+        <message>
+            <source>All files (*)</source>
+            <translation>எல்லா கோப்புகளும் (*)</translation>
+        </message>
+        <message>
+            <source>Add %1 as a source?</source>
+            <translation>%1 ஐ மூலமாகச் சேர்க்கவா?</translation>
+        </message>
+        <message>
+            <source>Address</source>
+            <translation>முகவரி</translation>
+        </message>
+        <message>
+            <source>Website</source>
+            <translation>இணையதளம்</translation>
+        </message>
+        <message>
+            <source>Its signing key will be trusted, so apps from it install without asking again.</source>
+            <translation>இதன் கையொப்ப விசை நம்பப்படும், எனவே இதிலிருந்து பயன்பாடுகள் மீண்டும் கேட்காமல் நிறுவப்படும்.</translation>
+        </message>
+        <message>
+            <source>Apps from here aren't checked by Wild OS. Only add sources you trust.</source>
+            <translation>இங்குள்ள பயன்பாடுகளை Wild OS சரிபார்ப்பதில்லை. நீங்கள் நம்பும் மூலங்களை மட்டும் சேர்க்கவும்.</translation>
+        </message>
+        <message>
+            <source>Add source</source>
+            <translation>மூலத்தைச் சேர்</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>ரத்துசெய்</translation>
+        </message>
+        <message>
+            <source>Remove %1?</source>
+            <translation>%1 ஐ அகற்றவா?</translation>
+        </message>
+        <message>
+            <source>The app you installed from %1 stays on this PC, but it stops getting updates. You can uninstall it as well.</source>
+            <translation>%1 இலிருந்து நிறுவிய பயன்பாடு இந்தக் கணினியில் இருக்கும், ஆனால் புதுப்பிப்புகள் கிடைக்காது. அதையும் நிறுவல் நீக்கலாம்.</translation>
+        </message>
+        <message>
+            <source>The %1 apps you installed from %2 stay on this PC, but they stop getting updates. You can uninstall them as well.</source>
+            <translation>%2 இலிருந்து நிறுவிய %1 பயன்பாடுகள் இந்தக் கணினியில் இருக்கும், ஆனால் புதுப்பிப்புகள் கிடைக்காது. அவற்றையும் நிறுவல் நீக்கலாம்.</translation>
+        </message>
+        <message>
+            <source>Its apps leave the Store. You can add it again at any time.</source>
+            <translation>இதன் பயன்பாடுகள் Store இலிருந்து நீங்கும். எப்போது வேண்டுமானாலும் மீண்டும் சேர்க்கலாம்.</translation>
+        </message>
+        <message>
+            <source>Remove and keep apps</source>
+            <translation>அகற்றி, பயன்பாடுகளை வைத்திரு</translation>
+        </message>
+        <message>
+            <source>Remove and uninstall the app</source>
+            <translation>அகற்றி, பயன்பாட்டை நிறுவல் நீக்கு</translation>
+        </message>
+        <message>
+            <source>Remove and uninstall apps</source>
+            <translation>அகற்றி, பயன்பாடுகளை நிறுவல் நீக்கு</translation>
+        </message>
+    </context>
+    <context>
+        <name>Sources</name>
+        <message>
+            <source>Apps from their makers and the community, checked by Flathub and run in a sandbox</source>
+            <translation>உருவாக்கியவர்கள் மற்றும் சமூகத்தின் பயன்பாடுகள், Flathub சரிபார்த்து சாண்ட்பாக்ஸில் இயங்குபவை</translation>
+        </message>
+        <message>
+            <source>Wild OS itself, the apps we make and their updates</source>
+            <translation>Wild OS, நாங்கள் உருவாக்கும் பயன்பாடுகள் மற்றும் அவற்றின் புதுப்பிப்புகள்</translation>
+        </message>
+        <message>
+            <source>The system Wild OS is built on, and thousands of apps tested with it</source>
+            <translation>Wild OS உருவாக்கப்பட்ட கணினி, மற்றும் அதனுடன் சோதிக்கப்பட்ட ஆயிரக்கணக்கான பயன்பாடுகள்</translation>
+        </message>
+        <message>
+            <source>Only secure addresses can be added. They start with https://.</source>
+            <translation>பாதுகாப்பான முகவரிகளை மட்டுமே சேர்க்க முடியும். அவை https:// இல் தொடங்கும்.</translation>
+        </message>
+        <message>
+            <source>Couldn't download the source's details from %1. Check you're online and the address is right.</source>
+            <translation>%1 இலிருந்து மூலத்தின் விவரங்களைப் பதிவிறக்க முடியவில்லை. இணைய இணைப்பு உள்ளதா, முகவரி சரியா எனப் பார்க்கவும்.</translation>
+        </message>
+        <message>
+            <source>This file can't be read. It may have been moved, or be only partly downloaded.</source>
+            <translation>இந்தக் கோப்பைப் படிக்க முடியவில்லை. அது நகர்த்தப்பட்டிருக்கலாம், அல்லது பாதி மட்டும் பதிவிறக்கப்பட்டிருக்கலாம்.</translation>
+        </message>
+        <message>
+            <source>This isn't a source of apps the Store can read. A source's file ends in .flatpakrepo.</source>
+            <translation>இது Store படிக்கக்கூடிய பயன்பாட்டு மூலம் அல்ல. மூலத்தின் கோப்பு .flatpakrepo இல் முடியும்.</translation>
+        </message>
+        <message>
+            <source>Flathub is already set up. Every app on it is in the Store.</source>
+            <translation>Flathub ஏற்கெனவே அமைக்கப்பட்டுள்ளது. அதிலுள்ள ஒவ்வொரு பயன்பாடும் Store இல் உள்ளது.</translation>
+        </message>
+        <message>
+            <source>%1 doesn't use a secure connection, so it can't be added.</source>
+            <translation>%1 பாதுகாப்பான இணைப்பைப் பயன்படுத்தவில்லை, எனவே சேர்க்க முடியாது.</translation>
+        </message>
+        <message>
+            <source>%1 doesn't sign its apps, so it can't be added. Wild OS only adds sources that do.</source>
+            <translation>%1 தன் பயன்பாடுகளுக்குக் கையொப்பமிடுவதில்லை, எனவே சேர்க்க முடியாது. Wild OS கையொப்பமிடும் மூலங்களை மட்டுமே சேர்க்கும்.</translation>
+        </message>
+        <message>
+            <source>%1 is already a source.</source>
+            <translation>%1 ஏற்கெனவே ஒரு மூலமாக உள்ளது.</translation>
         </message>
     </context>
     <context>
