@@ -5,15 +5,15 @@ import QtQuick.Templates as T
 // Welcome footer's large size, measured against the artboards:
 //   primary    accent fill, on-accent text, weight 600 (BringFiles,
 //              WelcomePrivacy, WinApp, Store "Install")
-//   secondary  surface-control 0.06 with a 0.16 border, weight 500
-//              (BringFiles, Flyouts, Store, Welcome, WinApp; the "Check
-//              now" button in Settings.dc at 0.08 and 0.18 is the outlier)
+//   secondary  surface-control with WinUI's control edge (ControlEdge),
+//              weight 500 (BringFiles, Flyouts, Store, Welcome, WinApp)
 //   text       no fill until hovered, ink label, weight 400: the Files
 //              command bar's New, Sort and View (FilesDetails.dc)
 // Sizes: "small" 32px with 12px text (Flyouts, Store cards), "medium" 36px
-// with 13px (Settings, BringFiles), "large" 40px with 14px and radius 10
-// (Welcome and WinApp footers). Pressing darkens the button's own fill
-// instead of swapping it for grey.
+// and "large" 40px with radius 10 (Welcome and WinApp footers), both with
+// Fluent's 14px body text. As in WinUI, pressing takes the fill a step
+// quieter than its hover and dims the label, so the button reads as pushed
+// in; a primary button darkens its own accent instead.
 //
 // `danger: true` marks a secondary or text button that removes something:
 // its label and icon take the danger red and the fill stays neutral. A
@@ -55,7 +55,7 @@ T.Button {
     readonly property bool primary: kind === "primary"
     readonly property bool textKind: kind === "text"
     readonly property bool lit: (hovered || previewHover) && enabled && !busy
-    readonly property int fontSize: size === "small" ? 12 : size === "large" ? 14 : 13
+    readonly property int fontSize: size === "small" ? 12 : 14
 
     // Heights are the design's; larger system text grows them to fit.
     implicitHeight: Math.max(size === "small" ? Style.controlHeightSmall : size === "large" ? Style.controlHeightLarge : Style.controlHeight,
@@ -89,13 +89,18 @@ T.Button {
         color: control.primary
             ? (control.down ? Style.accentPressed : control.lit ? Style.accentHover : Style.accent)
             : control.onWallpaper ? (control.down ? Style.controlOnWallpaperPressed : control.lit ? Style.controlOnWallpaperHover : Style.controlOnWallpaper)
-            : control.down ? Style.surfacePressed
+            : control.down ? Style.surfaceControlPressed
             : control.lit || (control.textKind && control.checked) ? Style.surfaceHover
             : control.textKind ? Style.surfaceHoverClear : Style.surfaceControl
-        border.width: control.primary || control.textKind ? 0 : 1
-        border.color: control.onWallpaper ? Style.borderControlOnWallpaper : Style.borderControl
+        border.width: control.onWallpaper && !control.primary && !control.textKind ? 1 : 0
+        border.color: Style.borderControlOnWallpaper
         Behavior on color {
-            ColorAnimation { duration: Style.hoverDuration; easing: Style.easeOut }
+            ColorAnimation { duration: Style.hoverDuration }
+        }
+
+        ControlEdge {
+            visible: !control.primary && !control.textKind && !control.onWallpaper
+            radius: parent.radius
         }
 
         FocusRing {
@@ -120,7 +125,7 @@ T.Button {
                 name: control.iconName
                 size: control.iconSize
                 strokeWidth: control.iconStroke
-                color: control.iconColor
+                color: control.down ? Style.inkWhilePressed(control.iconColor) : control.iconColor
             }
 
             AccessLabel {
@@ -131,7 +136,7 @@ T.Button {
                 keys: control.accessKeys
                 size: control.fontSize
                 font.weight: control.primary ? Style.weightSemiBold : control.textKind ? Style.weightRegular : Style.weightMedium
-                color: control.textColor
+                color: control.down ? Style.inkWhilePressed(control.textColor) : control.textColor
             }
 
             Icon {

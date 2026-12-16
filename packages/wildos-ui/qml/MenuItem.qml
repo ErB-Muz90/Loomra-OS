@@ -52,14 +52,12 @@ T.MenuItem {
 
     background: Rectangle {
         radius: Style.radiusMenuRow
-        // Fades in on hover and clears at once, so moving along a list
-        // never lights two items. It comes before the colour so it sees
-        // the change in hover first.
+        // Fades both ways in Fluent's 83ms, short enough that moving along
+        // a list never shows two lit items.
         Behavior on color {
-            enabled: control.lit
-            ColorAnimation { duration: Style.rowHoverDuration; easing: Style.easeOut }
+            ColorAnimation { duration: Style.rowHoverDuration }
         }
-        color: control.down ? Style.surfacePressed : control.lit ? Style.surfaceSelected : "transparent"
+        color: control.down ? Style.surfacePressed : control.lit ? Style.surfaceSelected : Qt.alpha(Style.surfaceSelected, 0)
     }
 
     contentItem: Item {

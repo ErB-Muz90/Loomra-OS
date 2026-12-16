@@ -23,14 +23,12 @@ T.TabButton {
 
     background: Rectangle {
         radius: Style.radiusSm
-        // Fades in on hover and clears at once, so moving along a list
-        // never lights two items. It comes before the colour so it sees
-        // the change in hover first.
+        // Fades both ways in Fluent's 83ms, short enough that moving along
+        // the row never shows two lit ones.
         Behavior on color {
-            enabled: control.lit
-            ColorAnimation { duration: Style.hoverDuration; easing: Style.easeOut }
+            ColorAnimation { duration: Style.hoverDuration }
         }
-        color: control.checked ? Style.surfaceSelected : control.down ? Style.surfacePressed : control.lit ? Style.surfaceHover : Style.surfaceHoverClear
+        color: control.checked ? Style.surfaceSelected : control.down ? Style.surfaceControlPressed : control.lit ? Style.surfaceHover : Style.surfaceHoverClear
 
         FocusRing {
             visible: control.visualFocus
@@ -44,6 +42,6 @@ T.TabButton {
         size: 13
         horizontalAlignment: Text.AlignHCenter
         font.weight: control.checked ? Style.weightSemiBold : Style.weightRegular
-        color: control.checked || control.lit ? Style.ink : Style.inkAlpha(0.75, 0.70)
+        color: control.down && !control.checked ? Style.inkPressed : control.checked || control.lit ? Style.ink : Style.inkAlpha(0.75, 0.70)
     }
 }

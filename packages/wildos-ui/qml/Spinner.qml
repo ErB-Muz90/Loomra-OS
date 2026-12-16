@@ -4,11 +4,14 @@ import QtQuick.Shapes
 // A small indeterminate ring for buttons and rows that are working, drawn
 // as WinUI's ProgressRing: an arc that grows and shrinks as it turns. With
 // reduced motion it keeps turning at a fixed length, since a ring that
-// stops would read as stuck.
+// stops would read as stuck. `large: true` is WinUI's page loading ring,
+// 32px with a 3.5px stroke.
 Item {
     id: spinner
 
-    property real size: 16
+    property bool large: false
+    property real size: large ? 32 : 16
+    property real strokeWidth: large ? 3.5 : Math.max(1.5, size / 9)
     property color color: Style.accent
     // A hidden or minimised window still counts its items as visible, so a
     // spinner in a prompt that is not on screen would keep the animation
@@ -49,14 +52,14 @@ Item {
 
         ShapePath {
             strokeColor: spinner.color
-            strokeWidth: Math.max(1.5, spinner.size / 9)
+            strokeWidth: spinner.strokeWidth
             fillColor: "transparent"
             capStyle: ShapePath.RoundCap
             PathAngleArc {
                 centerX: spinner.size / 2
                 centerY: spinner.size / 2
-                radiusX: spinner.size / 2 - 1.5
-                radiusY: spinner.size / 2 - 1.5
+                radiusX: spinner.size / 2 - Math.max(1.5, spinner.strokeWidth / 2)
+                radiusY: spinner.size / 2 - Math.max(1.5, spinner.strokeWidth / 2)
                 startAngle: spinner.start - 90
                 sweepAngle: spinner.sweep
             }

@@ -6,7 +6,7 @@ import QtQuick.Window
 // A Wild OS dialog over a window: a title, a sentence or two, optional body
 // content and buttons that say what they do. The glass is the design's one
 // drawn dialog (WinApp.dc: radius 18, rgba(25,27,31,0.90), a 0.13 edge,
-// 0 40px 110px shadow, dimmed backdrop rgba(12,14,18,0.35)). Buttons sit at
+// dimmed backdrop rgba(12,14,18,0.35)) with Fluent's dialog shadow. Buttons sit at
 // the bottom right in Windows 11's order, the main action first and Cancel
 // last: [Save] [Don't save] [Cancel]. The dialog moves primary buttons to
 // the front itself; the others keep the order they are declared in, so
@@ -167,10 +167,11 @@ T.Dialog {
         surfaceColor: Style.glassDialog
         borderWidth: 1
         borderColor: Style.borderDialog
-        color: Style.shadowMenu
-        verticalOffset: 24
+        color: Style.shadowDialog
+        verticalOffset: Style.shadowDialogOffset
         blur: 1.0
-        blurMax: 48
+        blurMax: Style.shadowDialogBlur
+        ambientColor: Style.shadowAmbient
     }
 
     contentItem: ColumnLayout {
@@ -322,12 +323,13 @@ T.Dialog {
         }
     }
 
-    // Fade and growth finish together.
+    // As WinUI's ContentDialog: it fades in while settling from a touch
+    // larger, 250ms on the decelerate curve.
     enter: Transition {
-        NumberAnimation { property: "opacity"; from: 0; to: 1; duration: Style.motionNormal; easing: Style.easeOut }
-        NumberAnimation { property: "scale"; from: Style.scaleEnter; to: 1; duration: Style.motionNormal; easing: Style.easeOut }
+        NumberAnimation { property: "opacity"; from: 0; to: 1; duration: Style.motionNormal; easing: Style.easeDecelerate }
+        NumberAnimation { property: "scale"; from: Style.scaleEnter; to: 1; duration: Style.motionNormal; easing: Style.easeDecelerate }
     }
     exit: Transition {
-        NumberAnimation { property: "opacity"; from: 1; to: 0; duration: Style.motionFast; easing.type: Style.easeExit }
+        NumberAnimation { property: "opacity"; from: 1; to: 0; duration: Style.motionFast; easing: Style.easeAccelerate }
     }
 }

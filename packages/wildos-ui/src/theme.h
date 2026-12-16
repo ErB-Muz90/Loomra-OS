@@ -36,9 +36,9 @@ class Theme : public QObject
     // Settings > Accessibility > Reduce motion, which sets KDE's animation
     // speed to instant (kdeglobals [KDE] AnimationDurationFactor=0).
     Q_PROPERTY(bool reducedMotion READ reducedMotion NOTIFY reducedMotionChanged)
-    // KDE's animation speed (AnimationDurationFactor) as a multiplier for
-    // every Style duration, so Wild OS apps keep pace with the window
-    // manager. 0 with reduced motion.
+    // KDE's animation speed (AnimationDurationFactor), which paces KWin's
+    // window effects; the apps' own Style durations keep Fluent's timings
+    // and only follow it to 0, reduced motion.
     Q_PROPERTY(qreal animationFactor READ animationFactor NOTIFY reducedMotionChanged)
     // Settings > Accessibility > Stronger text on glass (wildosrc
     // [Accessibility] StrongerText): Style makes glass nearly solid and

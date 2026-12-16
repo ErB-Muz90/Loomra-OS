@@ -63,14 +63,12 @@ T.Switch {
         width: 42
         height: 24
         radius: 12
-        // Fades in on hover and clears at once, so moving along a list
-        // never lights two items. It comes before the colour so it sees
-        // the change in hover first.
+        // Fades both ways in Fluent's 83ms.
         Behavior on color {
-            enabled: control.lit
-            ColorAnimation { duration: Style.hoverDuration; easing: Style.easeOut }
+            ColorAnimation { duration: Style.hoverDuration }
         }
-        color: control.checked ? (control.lit ? Style.accentHover : Style.accent) : control.lit ? Style.surfaceHover : Style.surfaceHoverClear
+        color: control.checked ? (control.down ? Style.accentPressed : control.lit ? Style.accentHover : Style.accent)
+            : control.down ? Style.surfaceControlPressed : control.lit ? Style.surfaceHover : Style.surfaceHoverClear
         border.width: control.checked ? 0 : 1.5
         border.color: Style.toggleOffBorder
 
@@ -83,18 +81,19 @@ T.Switch {
             radius: height / 2
             y: inset
             // visualPosition follows a drag, and settles on 0 or 1 when the
-            // switch is let go.
+            // switch is let go: the knob travels in WinUI's 167ms on the
+            // standard curve, and grows and stretches in 83ms.
             x: inset + control.visualPosition * (track.width - width - 2 * inset)
             color: control.checked ? Style.accentDot : Style.toggleOffKnob
             Behavior on x {
                 enabled: !control.pressed
-                NumberAnimation { duration: Style.motionFast; easing: Style.easeOut }
+                NumberAnimation { duration: Style.motionFast; easing: Style.easeStandard }
             }
             Behavior on width {
-                NumberAnimation { duration: Style.motionFast; easing: Style.easeOut }
+                NumberAnimation { duration: Style.motionFaster; easing: Style.easeStandard }
             }
             Behavior on height {
-                NumberAnimation { duration: Style.motionFast; easing: Style.easeOut }
+                NumberAnimation { duration: Style.motionFaster; easing: Style.easeStandard }
             }
         }
 

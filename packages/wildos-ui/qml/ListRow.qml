@@ -93,14 +93,12 @@ T.AbstractButton {
 
     background: Rectangle {
         radius: row.radius
-        // Fades in on hover and clears at once, so moving along a list
-        // never lights two items. It comes before the colour so it sees
-        // the change in hover first.
+        // Fades both ways in Fluent's 83ms, short enough that moving along
+        // a list never shows two lit rows.
         Behavior on color {
-            enabled: row.lit
-            ColorAnimation { duration: Style.hoverDuration; easing: Style.easeOut }
+            ColorAnimation { duration: Style.hoverDuration }
         }
-        color: row.interactive && row.down ? Style.surfacePressed : row.lit ? Style.surfaceHover : Style.surfaceHoverClear
+        color: row.interactive && row.down ? Style.surfaceControlPressed : row.lit ? Style.surfaceHover : Style.surfaceHoverClear
 
         Rectangle {
             visible: row.divider && row.radius === 0
@@ -182,6 +180,7 @@ T.AbstractButton {
                 Layout.fillWidth: true
                 text: row.title
                 size: 14
+                color: row.interactive && row.down ? Style.inkPressed : Style.ink
             }
 
             Label {

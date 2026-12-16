@@ -2,10 +2,10 @@ import QtQuick
 import QtQuick.Templates as T
 
 // The design's range input, as in the quick settings flyout (Flyouts.dc):
-// an 8px track with a hairline edge, filled with the accent up to a 16px
-// accent thumb that grows a little under the pointer. From wildos-settings
-// WSlider, which the flyout's LevelSlider copies; Page Up and Down move by
-// ten as on Windows.
+// a 4px track, as WinUI draws it, filled with the accent up to a 16px
+// accent thumb that grows a little under the pointer and gives a little
+// while held, as WinUI's does. From wildos-settings WSlider, which the
+// flyout's LevelSlider copies; Page Up and Down move by ten as on Windows.
 //
 // The mouse wheel leaves the value alone, so scrolling a page never drags a
 // slider that passes under the pointer. A slider in a flyout that does not
@@ -49,22 +49,18 @@ T.Slider {
         x: control.leftPadding
         y: control.topPadding + control.availableHeight / 2 - height / 2
         width: control.availableWidth
-        height: control.flat ? 4 : 8
+        height: 4
 
         Rectangle {
             anchors.fill: parent
-            radius: control.flat ? 2 : 4
-            color: control.flat ? Style.borderControl : "transparent"
-            border.width: control.flat ? 0 : 1
-            border.color: Style.surfaceTrack
+            radius: 2
+            color: control.flat ? Style.borderControl : Style.surfaceTrack
         }
 
         Rectangle {
-            x: control.flat ? 0 : 1
-            y: control.flat ? 0 : 1
-            width: Math.max(0, control.visualPosition * parent.width - (control.flat ? 0 : 1))
-            height: parent.height - (control.flat ? 0 : 2)
-            radius: control.flat ? 2 : 3
+            width: Math.max(0, control.visualPosition * parent.width)
+            height: parent.height
+            radius: 2
             color: control.dimmed ? Style.inkSubtle : Style.accent
         }
     }
@@ -78,9 +74,9 @@ T.Slider {
         color: control.flat ? Style.sliderKnob : control.dimmed ? Style.inkSubtle : Style.accent
         border.width: control.flat && !Style.dark ? 1 : 0
         border.color: Style.borderControl
-        scale: control.pressed ? 1.12 : control.lit ? 1.06 : 1
+        scale: control.pressed ? 0.9 : control.lit ? 1.1 : 1
         Behavior on scale {
-            NumberAnimation { duration: Style.motionFast; easing: Style.easeOut }
+            NumberAnimation { duration: Style.motionFast; easing: Style.easeStandard }
         }
 
         FocusRing {

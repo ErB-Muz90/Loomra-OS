@@ -36,6 +36,10 @@ T.Button {
     property string dashedGlyph
 
     readonly property bool lit: (hovered || previewHover) && enabled
+    readonly property color shownIconColor: {
+        const c = !enabled ? Style.inkDisabled : selected ? Style.textOnAccent : iconColor;
+        return down ? Style.inkWhilePressed(c) : c;
+    }
 
     implicitWidth: compact ? 34 : 36
     implicitHeight: 34
@@ -52,9 +56,9 @@ T.Button {
     background: Rectangle {
         radius: control.radius
         color: control.selected ? (control.down ? Style.accentPressed : control.lit ? Style.accentHover : Style.accent)
-            : control.down ? Style.surfacePressed : control.lit || control.checked ? Style.surfaceHover : Style.surfaceHoverClear
+            : control.down ? Style.surfaceControlPressed : control.lit || control.checked ? Style.surfaceHover : Style.surfaceHoverClear
         Behavior on color {
-            ColorAnimation { duration: Style.hoverDuration; easing: Style.easeOut }
+            ColorAnimation { duration: Style.hoverDuration }
         }
 
         FocusRing {
@@ -70,7 +74,7 @@ T.Button {
             name: control.iconName
             size: control.iconSize
             strokeWidth: control.stroke
-            color: !control.enabled ? Style.inkDisabled : control.selected ? Style.textOnAccent : control.iconColor
+            color: control.shownIconColor
         }
 
         Glyph {
@@ -81,7 +85,7 @@ T.Button {
             path: control.glyph
             dashedPath: control.dashedGlyph
             strokeWidth: control.stroke
-            color: !control.enabled ? Style.inkDisabled : control.selected ? Style.textOnAccent : control.iconColor
+            color: control.shownIconColor
         }
     }
 

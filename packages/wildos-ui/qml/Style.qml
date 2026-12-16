@@ -147,6 +147,14 @@ QtObject {
     readonly property color inkField: contrast ? "#ffffff" : dark ? "#f3f5fb" : "#1d1f23"
     readonly property color inkMuted: inkAlpha(0.786, 0.606)
     readonly property color inkStatus: inkAlpha(0.786, 0.606)
+    // A label or icon while its control is held down (TextFillColorSecondary).
+    readonly property color inkPressed: inkAlpha(0.786, 0.606)
+    // The same step for a label or icon of any colour: primary ink comes out
+    // as inkPressed. High contrast never dims.
+    readonly property real pressedInkShare: contrast ? 1 : dark ? 0.786 : 0.676
+    function inkWhilePressed(c) {
+        return Qt.alpha(c, c.a * pressedInkShare);
+    }
     readonly property color inkPlaceholder: inkAlpha(0.545, 0.446)
     readonly property color inkSubtle: inkAlpha(0.545, 0.446)
     readonly property color inkDisabled: contrast ? "#a6a6a6" : dark ? Qt.rgba(232 / 255, 236 / 255, 248 / 255, 0.40) : Qt.rgba(29 / 255, 31 / 255, 35 / 255, 0.38)
@@ -276,7 +284,7 @@ QtObject {
     // and 7px row corners.
     readonly property color glassContextMenu: panel(35, 37, 41, 0.96, 240, 240, 240, 0.96)
     readonly property color borderContextMenu: contrast ? contrastEdge : tone(0.12)
-    readonly property color shadowContextMenu: dark ? tinted(10, 12, 16, 0.45) : Qt.rgba(36 / 255, 38 / 255, 42 / 255, 0.18)
+    readonly property color shadowContextMenu: contrast ? "transparent" : dark ? tinted(10, 12, 16, 0.45) : Qt.rgba(36 / 255, 38 / 255, 42 / 255, 0.18)
     // Behind a window when transparency effects are off or blur is missing.
     readonly property color windowOpaque: contrast ? "#000000" : dark ? tinted(24, 26, 34, 1) : "#f3f3f3"
     readonly property color ground: contrast ? "#000000" : dark ? tinted(22, 24, 28, 1) : "#eef1f7"
@@ -287,13 +295,19 @@ QtObject {
     // the grey Mica, as in Windows 11's light Settings.
     readonly property color surfaceRaised: contrast ? tone(0.05) : layer(0.051, true, 0.72)
     readonly property color surfaceRest: tone(0.04)
-    readonly property color surfaceControl: tone(0.06)
+    // A control at rest: WinUI's ControlFillColorDefault, white at 6% in
+    // dark mode and a white key at 70% in light.
+    readonly property color surfaceControl: contrast ? tone(0.06) : layer(0.0605, true, 0.70)
     readonly property color surfaceHover: contrast ? tone(0.09) : layer(0.084, true, 0.5)
     // What a hover fades back to. Plain "transparent" is clear black, so a
     // white light-mode hover would pass through grey on its way out.
     readonly property color surfaceHoverClear: Qt.alpha(surfaceHover, 0)
     readonly property color surfaceSelected: contrast ? tone(0.10) : layer(0.061, false, 0.037)
     readonly property color surfacePressed: tone(0.12)
+    // A control or row being pressed goes quieter than its hover, as in
+    // WinUI (ControlFillColorTertiary), so a click reads as pushing it in
+    // rather than lighting it up. High contrast keeps a brighter step.
+    readonly property color surfaceControlPressed: contrast ? tone(0.12) : layer(0.0326, true, 0.30)
     readonly property color surfaceTrack: tone(0.12)
     readonly property color surfaceTile: tone(0.08)
     // The band along the foot of Start and the flyouts (account and power,
@@ -310,6 +324,15 @@ QtObject {
     readonly property color borderGlass: contrast ? contrastEdge : layer(0.093, false, 0.073)
     readonly property color borderMenu: contrast ? contrastEdge : tone(0.14)
     readonly property color borderControl: contrast ? contrastEdge : tone(0.16)
+    // WinUI's control edge (ControlElevationBorder): the stronger stroke
+    // along the last few pixels of the bottom gives a button its slightly
+    // raised look. ControlEdge draws the pair.
+    readonly property color borderControlTop: contrast ? contrastEdge : layer(0.07, false, 0.0578)
+    readonly property color borderControlBottom: contrast ? contrastEdge : layer(0.093, false, 0.1622)
+    // Keyboard focus (FocusRing): WinUI's two rings, strong outside and the
+    // opposite colour inside, so it shows on any fill.
+    readonly property color focusOuter: contrast ? "#ffffff" : dark ? "#ffffff" : Qt.rgba(0, 0, 0, 0.896)
+    readonly property color focusInner: contrast ? "#000000" : dark ? Qt.rgba(0, 0, 0, 0.70) : Qt.rgba(1, 1, 1, 0.70)
     readonly property color borderDialog: contrast ? contrastEdge : tone(0.13)
 
     readonly property color toggleOffBorder: contrast ? contrastEdge : dark ? Qt.rgba(238 / 255, 241 / 255, 248 / 255, 0.55) : Qt.rgba(46 / 255, 48 / 255, 52 / 255, 0.413)
@@ -322,9 +345,31 @@ QtObject {
     readonly property color scrim: contrast ? Qt.rgba(0, 0, 0, 0.75) : dark ? Qt.rgba(12 / 255, 14 / 255, 18 / 255, 0.45) : Qt.rgba(36 / 255, 38 / 255, 42 / 255, 0.22)
 
     // Shadows keep their shape and drop to about 40% strength in light mode.
-    readonly property color shadowWindow: dark ? tinted(10, 12, 16, 0.45) : Qt.rgba(36 / 255, 38 / 255, 42 / 255, 0.18)
-    readonly property color shadowFlyout: dark ? tinted(10, 12, 16, 0.55) : Qt.rgba(36 / 255, 38 / 255, 42 / 255, 0.22)
-    readonly property color shadowMenu: dark ? tinted(10, 12, 16, 0.60) : Qt.rgba(36 / 255, 38 / 255, 42 / 255, 0.24)
+    // High contrast has none, as on Windows.
+    readonly property color shadowWindow: contrast ? "transparent" : dark ? tinted(10, 12, 16, 0.45) : Qt.rgba(36 / 255, 38 / 255, 42 / 255, 0.18)
+    readonly property color shadowFlyout: contrast ? "transparent" : dark ? tinted(10, 12, 16, 0.55) : Qt.rgba(36 / 255, 38 / 255, 42 / 255, 0.22)
+    readonly property color shadowMenu: contrast ? "transparent" : dark ? tinted(10, 12, 16, 0.60) : Qt.rgba(36 / 255, 38 / 255, 42 / 255, 0.24)
+
+    // Fluent's depth: a soft key shadow below the surface and a tight 2px
+    // ambient one all round, which makes it sit on the page instead of
+    // floating in a cloud. Give a BoxShadow the key colour, offset and blur
+    // of its level and ambientColor: shadowAmbient.
+    readonly property color shadowAmbient: contrast ? "transparent" : dark ? Qt.rgba(0, 0, 0, 0.24) : Qt.rgba(0, 0, 0, 0.12)
+    readonly property int shadowAmbientBlur: 2
+    // Menus, drop-down lists and other pop-ups.
+    readonly property color shadowPopup: contrast ? "transparent" : dark ? tinted(10, 12, 16, 0.28) : Qt.rgba(0, 0, 0, 0.14)
+    readonly property int shadowPopupOffset: 8
+    readonly property int shadowPopupBlur: 16
+    readonly property color shadowDialog: contrast ? "transparent" : dark ? tinted(10, 12, 16, 0.37) : Qt.rgba(0, 0, 0, 0.19)
+    readonly property int shadowDialogOffset: 32
+    readonly property int shadowDialogBlur: 64
+    readonly property color shadowTooltip: contrast ? "transparent" : dark ? tinted(10, 12, 16, 0.26) : Qt.rgba(0, 0, 0, 0.14)
+    readonly property int shadowTooltipOffset: 4
+    readonly property int shadowTooltipBlur: 8
+    // An app window (AppWindow): smaller and lighter while another window
+    // has the focus, so the active one stands out.
+    readonly property color shadowAppWindow: contrast ? "transparent" : dark ? tinted(10, 12, 16, 0.37) : Qt.rgba(0, 0, 0, 0.16)
+    readonly property color shadowAppWindowInactive: contrast ? "transparent" : dark ? tinted(10, 12, 16, 0.20) : Qt.rgba(0, 0, 0, 0.08)
 
     readonly property color closeHover: "#c4463f"
     readonly property color closePressed: "#a63a34"
@@ -380,32 +425,46 @@ QtObject {
     readonly property int windowButtonWidth: 46
     readonly property int windowRadius: 14
 
-    // Every duration follows KDE's animation speed, so Wild OS apps keep pace
-    // with window and menu animations.
+    // KDE's animation speed (0.75 on Wild OS) paces KWin's window effects.
+    // Apps keep Fluent's own timings whatever it is set to; only 0, which is
+    // Settings > Accessibility > Reduce motion, changes them.
     readonly property real animationFactor: Theme.animationFactor
-    // Colour fades stay at full length with reduced motion, as before.
-    readonly property int hoverDuration: reducedMotion ? 150 : Math.round(150 * animationFactor)
-    readonly property int quickDuration: reducedMotion ? 120 : Math.round(120 * animationFactor)
-    // Menu and list rows light up faster than other hovers, as Windows'
-    // menus do.
-    readonly property int rowHoverDuration: reducedMotion ? 80 : Math.round(80 * animationFactor)
+    // Colour changes (hover, pressed, focus): Fluent's 83ms, linear, both
+    // ways. They stay with reduced motion, which only stops movement.
+    readonly property int hoverDuration: 83
+    readonly property int quickDuration: 83
+    readonly property int rowHoverDuration: 83
     // Movement (slides, scaling, travelling highlights) stops when this is
     // on; colour and opacity changes may stay.
     readonly property bool reducedMotion: Theme.reducedMotion
 
-    // Motion, after Windows 11: things arrive on a decelerating curve and
-    // leave faster on an accelerating one, and nothing travels far. With
-    // reduced motion every duration is 0, every travel is 0 and nothing
-    // scales, so surfaces simply appear in their final place.
-    readonly property int motionFast: reducedMotion ? 0 : Math.round(120 * animationFactor)
-    readonly property int motionNormal: reducedMotion ? 0 : Math.round(200 * animationFactor)
-    readonly property int motionSlow: reducedMotion ? 0 : Math.round(300 * animationFactor)
-    // One ease out for everything that arrives, moves or settles, CSS
-    // cubic-bezier(.22, 1, .3, 1): quick to start, gentle to land, never
-    // past its target. Set it whole with `easing: Style.easeOut`; places
-    // that cannot reach this module write out easeOutCurve.
+    // Motion, after Windows 11 (Fluent's duration ramp): 83ms for the
+    // smallest changes, 167 for small moves, 250 for flyouts, menus and
+    // dialogs, 333 for page entrances. Things arrive on the decelerate
+    // curve, leave on the accelerate one and move from place to place on
+    // the standard one, and nothing travels far. With reduced motion every
+    // duration is 0, every travel is 0 and nothing scales, so surfaces
+    // simply appear in their final place.
+    readonly property int motionFaster: reducedMotion ? 0 : 83
+    readonly property int motionFast: reducedMotion ? 0 : 167
+    readonly property int motionNormal: reducedMotion ? 0 : 250
+    readonly property int motionSlow: reducedMotion ? 0 : 333
+    // The ease out most of Wild OS was built on, CSS cubic-bezier(.22, 1,
+    // .3, 1): quick to start, gentle to land, never past its target. Set it
+    // whole with `easing: Style.easeOut`; places that cannot reach this
+    // module write out easeOutCurve.
     readonly property var easeOutCurve: [0.22, 1, 0.3, 1, 1, 1]
     readonly property var easeOut: ({ type: Easing.BezierSpline, bezierCurve: easeOutCurve })
+    // Fluent's three curves. Decelerate (0, 0, 0, 1) for anything arriving,
+    // accelerate (1, 0, 1, 1) for anything leaving, standard (0.8, 0, 0.2,
+    // 1) for something that moves from one place to another on screen (a
+    // switch's knob, a selection pill).
+    readonly property var easeDecelerateCurve: [0, 0, 0, 1, 1, 1]
+    readonly property var easeDecelerate: ({ type: Easing.BezierSpline, bezierCurve: easeDecelerateCurve })
+    readonly property var easeAccelerateCurve: [1, 0, 1, 1, 1, 1]
+    readonly property var easeAccelerate: ({ type: Easing.BezierSpline, bezierCurve: easeAccelerateCurve })
+    readonly property var easeStandardCurve: [0.8, 0, 0.2, 1, 1, 1]
+    readonly property var easeStandard: ({ type: Easing.BezierSpline, bezierCurve: easeStandardCurve })
     // easing.type for leaving: accelerates away, like Fluent's accelerate.
     readonly property int easeExit: Easing.InCubic
     // How far a surface slides as it arrives: a page or a list, a flyout
@@ -413,9 +472,22 @@ QtObject {
     readonly property int travelSmall: reducedMotion ? 0 : 8
     readonly property int travelMedium: reducedMotion ? 0 : 16
     readonly property int travelLarge: reducedMotion ? 0 : 32
-    // A dialog grows to full size from this as it fades in, as WinUI's
-    // content dialogs do.
-    readonly property real scaleEnter: reducedMotion ? 1 : 0.9
+    // A dialog settles from a touch larger than full size as it fades in,
+    // as WinUI's content dialogs do.
+    readonly property real scaleEnter: reducedMotion ? 1 : 1.05
+    // Tooltips: once one has been up, the next one the pointer reaches
+    // within half a second shows at once, with no wait and no fade, as
+    // Windows does along a toolbar.
+    readonly property int tooltipDelay: 400
+    property bool tooltipWarm: false
+    property Timer tooltipCooling: Timer {
+        interval: 500
+        onTriggered: style.tooltipWarm = false
+    }
+    function tooltipClosed() {
+        tooltipWarm = true;
+        tooltipCooling.restart();
+    }
     // A scroll bar widens once the pointer has rested on it this long, so
     // passing over it on the way somewhere else leaves it thin.
     readonly property int expandDelay: 300

@@ -58,14 +58,12 @@ T.TabButton {
             anchors.bottomMargin: 4
             visible: !control.checked
             radius: Style.radiusSm
-            // Fades in on hover and clears at once, so moving along a list
-            // never lights two items. It comes before the colour so it sees
-            // the change in hover first.
+            // Fades both ways in Fluent's 83ms, short enough that moving
+            // along the tabs never shows two lit ones.
             Behavior on color {
-                enabled: control.lit
-                ColorAnimation { duration: Style.hoverDuration; easing: Style.easeOut }
+                ColorAnimation { duration: Style.hoverDuration }
             }
-            color: control.lit ? Style.tone(0.05) : "transparent"
+            color: control.down ? Style.surfaceControlPressed : control.lit ? Style.tone(0.05) : Qt.alpha(Style.tone(0.05), 0)
         }
 
         FocusRing {
@@ -103,7 +101,7 @@ T.TabButton {
             // The tab shows its own tooltip, which knows about the close button.
             tipWhenTruncated: false
             font.weight: control.checked ? Style.weightMedium : Style.weightRegular
-            color: control.checked ? Style.ink : Style.inkMuted
+            color: control.down && !control.checked ? Style.inkWhilePressed(Style.inkMuted) : control.checked ? Style.ink : Style.inkMuted
         }
 
         IconButton {

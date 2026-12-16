@@ -2,15 +2,16 @@ import QtQuick
 import QtQuick.Templates as T
 
 // The design's drop-down (Personalisation.dc "Centred", Settings.dc "Ask
-// me first"): a 34px button, 0.06 fill with a 0.14 edge, radius 8, the
-// choice in 13px and a 12px chevron. From wildos-settings DropDown, rebuilt
+// me first"): a 34px button with Button's fill and edge, radius 8, the
+// choice in 14px and a 12px chevron. From wildos-settings DropDown, rebuilt
 // on T.ComboBox so it gains what that one lacked: arrow keys and type to
 // choose on the closed control, keyboard focus inside the list, and a list
 // that opens upwards when the window has no room below (it used to be cut
 // off at the window edge). The list uses the Menu glass and rows; the
 // current choice has the Settings accent bar. As on Windows, the list
-// opens out from the current choice: the glass starts as that one row and
-// grows up and down to its full size as it fades in.
+// opens with the current choice lying over the box where there is room,
+// and opens out from it: the glass starts as that one row and grows up and
+// down to its full size as it fades in.
 //
 // Give it `model: [{ value, text }]` (textRole "text", valueRole "value"
 // are the defaults), read `currentValue`, and set the choice from the
@@ -62,19 +63,24 @@ T.ComboBox {
     FontMetrics {
         id: metrics
         font.family: Style.fontFamily
-        font.letterSpacing: Style.tracking(Style.fontBodySm)
-        font.pixelSize: Style.fontBodySm
+        font.letterSpacing: Style.tracking(Style.fontBody)
+        font.pixelSize: Style.fontBody
         font.weight: Style.weightSemiBold
     }
 
     background: Rectangle {
         radius: Style.radiusSm
         color: control.field ? Style.surfaceSunken
-             : control.down || control.popup.visible ? Style.surfacePressed : control.lit ? Style.surfaceHover : Style.surfaceControl
-        border.width: 1
-        border.color: control.field ? (control.popup.visible ? Style.accentBorderStrong : Style.borderControl) : Style.borderMenu
+             : control.down || control.popup.visible ? Style.surfaceControlPressed : control.lit ? Style.surfaceHover : Style.surfaceControl
+        border.width: control.field ? 1 : 0
+        border.color: control.popup.visible ? Style.accentBorderStrong : Style.borderControl
         Behavior on color {
-            ColorAnimation { duration: Style.hoverDuration; easing: Style.easeOut }
+            ColorAnimation { duration: Style.hoverDuration }
+        }
+
+        ControlEdge {
+            visible: !control.field
+            radius: parent.radius
         }
 
         FocusRing {
@@ -85,8 +91,8 @@ T.ComboBox {
 
     contentItem: Label {
         text: control.displayText
-        size: control.field ? 14 : 13
-        color: control.field ? Style.inkField : Style.ink
+        size: 14
+        color: control.field ? Style.inkField : control.down ? Style.inkPressed : Style.ink
     }
 
     indicator: Icon {
@@ -133,7 +139,7 @@ T.ComboBox {
 
         background: Rectangle {
             radius: Style.radiusSm
-            color: option.down ? Style.surfacePressed : option.highlighted || option.hovered ? Style.surfaceHover : option.current ? Style.surfaceSelected : "transparent"
+            color: option.down ? Style.surfaceControlPressed : option.highlighted || option.hovered ? Style.surfaceHover : option.current ? Style.surfaceSelected : "transparent"
 
             Rectangle {
                 visible: option.current
@@ -157,6 +163,10 @@ T.ComboBox {
         id: list
 
         property bool upwards: false
+        // The current choice lies over the box, and where the list goes
+        // for that, when the window has room for it there.
+        property bool overBox: false
+        property real overBoxY: 0
         // The part of the list shown while it opens, from the current
         // choice's row out to the whole list.
         property real shownTop: 0
@@ -176,9 +186,11 @@ T.ComboBox {
             const at = Math.max(0, control.currentIndex) * row - view.contentY + view.originY;
             rowTop = Math.max(0, Math.min(implicitHeight - Style.menuItemHeight, topPadding + at));
             rowBottom = rowTop + Style.menuItemHeight;
+            overBoxY = Math.round(control.height / 2 - (rowTop + rowBottom) / 2);
+            overBox = top + overBoxY >= margins && top + overBoxY + implicitHeight <= control.Window.height - margins;
         }
 
-        y: upwards ? -implicitHeight - 4 : control.height + 4
+        y: overBox ? overBoxY : upwards ? -implicitHeight - 4 : control.height + 4
         x: control.width - width
         width: Math.max(control.width, Math.ceil(control.widest) + 14 + 24 + 12)
         implicitHeight: Math.min(contentItem.implicitHeight + topPadding + bottomPadding, 332)
@@ -228,21 +240,22 @@ T.ComboBox {
                 surfaceColor: Style.glassMenu
                 borderWidth: 1
                 borderColor: Style.borderMenu
-                color: Style.shadowMenu
-                verticalOffset: 12
+                color: Style.shadowPopup
+                verticalOffset: Style.shadowPopupOffset
                 blur: 1.0
-                blurMax: 32
+                blurMax: Style.shadowPopupBlur
+                ambientColor: Style.shadowAmbient
             }
         }
 
         // With reduced motion the durations are 0, so it simply appears.
         enter: Transition {
-            NumberAnimation { property: "opacity"; from: 0; to: 1; duration: Style.motionFast; easing: Style.easeOut }
-            NumberAnimation { target: list; property: "shownTop"; from: list.rowTop; to: 0; duration: Style.motionNormal; easing: Style.easeOut }
-            NumberAnimation { target: list; property: "shownBottom"; from: list.rowBottom; to: list.height; duration: Style.motionNormal; easing: Style.easeOut }
+            NumberAnimation { property: "opacity"; from: 0; to: 1; duration: Style.motionFast; easing: Style.easeDecelerate }
+            NumberAnimation { target: list; property: "shownTop"; from: list.rowTop; to: 0; duration: Style.motionNormal; easing: Style.easeDecelerate }
+            NumberAnimation { target: list; property: "shownBottom"; from: list.rowBottom; to: list.height; duration: Style.motionNormal; easing: Style.easeDecelerate }
         }
         exit: Transition {
-            NumberAnimation { property: "opacity"; from: 1; to: 0; duration: Style.motionFast; easing.type: Style.easeExit }
+            NumberAnimation { property: "opacity"; from: 1; to: 0; duration: Style.motionFaster; easing: Style.easeAccelerate }
         }
     }
 }

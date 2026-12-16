@@ -1,7 +1,7 @@
 import QtQuick
 
-// Text in Albert Sans at the design's UI size, scaled with the system text size.
-// Set `size` to a design pixel size; it is scaled for you.
+// Text in Albert Sans at Fluent's body size, 14px, scaled with the system
+// text size. Set `size` to a design pixel size; it is scaled for you.
 //
 // A label that has to be cut short shows its whole text in a tooltip while
 // the pointer rests on it, as Windows does. The tooltip is only made once
@@ -11,7 +11,7 @@ import QtQuick
 Text {
     id: label
 
-    property real size: 13
+    property real size: 14
     property bool tipWhenTruncated: true
     // What the tooltip shows, when the text drawn is marked up (a button's
     // access key underlined).

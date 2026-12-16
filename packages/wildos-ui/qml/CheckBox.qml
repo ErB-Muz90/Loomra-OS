@@ -80,20 +80,15 @@ T.CheckBox {
         width: 20
         height: 20
         radius: 6
-        // Fades in on hover and clears at once, so moving along a list
-        // never lights two items. It comes before the colour so it sees
-        // the change in hover first.
+        // Fades both ways in Fluent's 83ms. Held down, the box takes the
+        // pressed fill rather than shrinking, as WinUI's does.
         Behavior on color {
-            enabled: control.lit
-            ColorAnimation { duration: Style.hoverDuration; easing: Style.easeOut }
+            ColorAnimation { duration: Style.hoverDuration }
         }
-        color: control.marked ? (control.lit ? Style.accentHover : Style.accent) : control.lit ? Style.surfaceHover : Style.surfaceHoverClear
+        color: control.marked ? (control.down ? Style.accentPressed : control.lit ? Style.accentHover : Style.accent)
+            : control.down ? Style.surfaceControlPressed : control.lit ? Style.surfaceHover : Style.surfaceHoverClear
         border.width: control.marked ? 0 : 1.5
         border.color: Style.toggleOffBorder
-        scale: control.down && !Style.reducedMotion ? 0.92 : 1
-        Behavior on scale {
-            NumberAnimation { duration: Style.motionFast; easing: Style.easeOut }
-        }
 
         // The tick, uncovered from the left the way it is drawn.
         Item {
