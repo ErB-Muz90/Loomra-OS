@@ -94,6 +94,12 @@
             <prop oor:name="Light"><value>14935788</value></prop>
             <prop oor:name="Dark"><value>14935788</value></prop>
           </node>
+          <!-- Tables' cell cursor and the highlight on the selected row and
+               column headings in the Tables green (#0d7a49), as Excel draws
+               them in its own green, rather than the system accent. -->
+          <node oor:name="CalcCellFocus">
+            <prop oor:name="Color"><value>883273</value></prop>
+          </node>
         </node>
       </node>
     </node>
@@ -132,12 +138,12 @@
     </node>
   </oor:component-data>
 
-  <!-- The status bar shows the selection's Sum and Count (of numbers), as on
-       the boards: bits 9 (sum) and 2 (count). -->
+  <!-- The status bar shows the selection's Sum, Average and Count (of
+       numbers), as Excel does: bits 9 (sum), 1 (average) and 2 (count). -->
   <oor:component-data oor:package="org.openoffice.Office" oor:name="Calc">
     <node oor:name="Layout">
       <node oor:name="Other">
-        <prop oor:name="StatusbarMultiFunction"><value>516</value></prop>
+        <prop oor:name="StatusbarMultiFunction"><value>518</value></prop>
       </node>
     </node>
   </oor:component-data>
