@@ -17,7 +17,11 @@ Item {
         ? vietnam.results.concat(providerResults) : providerResults.concat(vietnam.results)
     property var providerResults: []
     property bool providersSearching: false
-    readonly property bool searching: providersSearching || vietnam.searching
+    // Past the time limit nothing still out (a provider that never answers,
+    // or the Vietnamese place list unreachable from here) keeps the search
+    // showing as under way.
+    property bool timedOut: false
+    readonly property bool searching: (providersSearching || vietnam.searching) && !timedOut
     property string searchedFor: ""
 
     // Vietnamese places lead for someone whose regional format or language
@@ -90,6 +94,7 @@ Item {
         }
         providersSearching = true;
         places.searchLocations(query, providers);
+        timedOut = false;
         searchLimit.restart();
     }
 
@@ -115,6 +120,7 @@ Item {
         id: searchLimit
         interval: 10000
         onTriggered: {
+            locator.timedOut = true;
             if (locator.providersSearching) {
                 locator.takeResults(locator.searchedFor);
             }

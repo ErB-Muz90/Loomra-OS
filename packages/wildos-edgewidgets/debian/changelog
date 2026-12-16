@@ -1,3 +1,10 @@
+wildos-edgewidgets (0.1.20) trixie; urgency=medium
+
+  * Searching for a weather place stops showing Searching after ten
+    seconds even when a place list never answers, and shows what was found.
+
+ -- Wild OS Developers <dev@wildos.io>  Wed, 16 Dec 2026 19:35:51 +0000
+
 wildos-edgewidgets (0.1.19) trixie; urgency=medium
 
   * Searching for a weather place finishes after ten seconds with what
