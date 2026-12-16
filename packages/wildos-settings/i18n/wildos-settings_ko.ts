@@ -19929,10 +19929,6 @@
             <translation>위쪽 가장자리를 끌어 크기 조정</translation>
         </message>
         <message>
-            <source>Drag the taskbar's edge up or down and it settles on the nearest size</source>
-            <translation>작업 표시줄 가장자리를 위나 아래로 끌면 가장 가까운 크기에 맞춰집니다</translation>
-        </message>
-        <message>
             <source>Go smaller when it fills up</source>
             <translation>가득 차면 작게 줄이기</translation>
         </message>
@@ -19993,10 +19989,6 @@
             <translation>안쪽 가장자리를 끌어 크기 조정</translation>
         </message>
         <message>
-            <source>Drag the taskbar's edge left or right and it settles on the nearest size</source>
-            <translation>작업 표시줄 가장자리를 왼쪽이나 오른쪽으로 끌면 가장 가까운 크기에 맞춰집니다</translation>
-        </message>
-        <message>
             <source>Show my taskbar on all displays</source>
             <translation>모든 디스플레이에 작업 표시줄 표시</translation>
         </message>
@@ -20027,6 +20019,18 @@
         <message>
             <source>The divider between Start and the app icons</source>
             <translation>시작과 앱 아이콘 사이의 구분선</translation>
+        </message>
+        <message>
+            <source>Dragged to %1 px</source>
+            <translation>끌어서 %1px로 조정됨</translation>
+        </message>
+        <message>
+            <source>Drag the taskbar's edge left or right to any width and it stays there</source>
+            <translation>작업 표시줄 가장자리를 왼쪽이나 오른쪽으로 끌어 원하는 너비로 맞추면 그대로 유지됩니다</translation>
+        </message>
+        <message>
+            <source>Drag the taskbar's edge up or down to any height and it stays there</source>
+            <translation>작업 표시줄 가장자리를 위나 아래로 끌어 원하는 높이로 맞추면 그대로 유지됩니다</translation>
         </message>
     </context>
     <context>

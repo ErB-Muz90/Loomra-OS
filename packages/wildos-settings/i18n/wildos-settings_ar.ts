@@ -19994,10 +19994,6 @@
             <translation>تغيير الحجم بسحب الحافة العلوية</translation>
         </message>
         <message>
-            <source>Drag the taskbar's edge up or down and it settles on the nearest size</source>
-            <translation>اسحب حافة شريط المهام لأعلى أو لأسفل وسيستقر على أقرب حجم</translation>
-        </message>
-        <message>
             <source>Go smaller when it fills up</source>
             <translation>التصغير عند امتلائه</translation>
         </message>
@@ -20058,10 +20054,6 @@
             <translation>تغيير الحجم بسحب الحافة الداخلية</translation>
         </message>
         <message>
-            <source>Drag the taskbar's edge left or right and it settles on the nearest size</source>
-            <translation>اسحب حافة شريط المهام لليسار أو لليمين وسيستقر على أقرب حجم</translation>
-        </message>
-        <message>
             <source>Show my taskbar on all displays</source>
             <translation>إظهار شريط المهام على كل الشاشات</translation>
         </message>
@@ -20092,6 +20084,18 @@
         <message>
             <source>The divider between Start and the app icons</source>
             <translation>الفاصل بين ابدأ وأيقونات التطبيقات</translation>
+        </message>
+        <message>
+            <source>Dragged to %1 px</source>
+            <translation>تم السحب إلى %1 بكسل</translation>
+        </message>
+        <message>
+            <source>Drag the taskbar's edge left or right to any width and it stays there</source>
+            <translation>اسحب حافة شريط المهام لليسار أو لليمين إلى أي عرض وسيبقى عليه</translation>
+        </message>
+        <message>
+            <source>Drag the taskbar's edge up or down to any height and it stays there</source>
+            <translation>اسحب حافة شريط المهام لأعلى أو لأسفل إلى أي ارتفاع وسيبقى عليه</translation>
         </message>
     </context>
     <context>

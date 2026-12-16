@@ -19942,10 +19942,6 @@
             <translation>மேல் விளிம்பை இழுத்து அளவை மாற்று</translation>
         </message>
         <message>
-            <source>Drag the taskbar's edge up or down and it settles on the nearest size</source>
-            <translation>பணிப்பட்டியின் விளிம்பை மேலே அல்லது கீழே இழுக்கவும், அது அருகிலுள்ள அளவில் அமையும்</translation>
-        </message>
-        <message>
             <source>Go smaller when it fills up</source>
             <translation>நிரம்பும்போது சிறிதாக்கு</translation>
         </message>
@@ -20006,10 +20002,6 @@
             <translation>உள் விளிம்பை இழுத்து அளவை மாற்று</translation>
         </message>
         <message>
-            <source>Drag the taskbar's edge left or right and it settles on the nearest size</source>
-            <translation>பணிப்பட்டியின் விளிம்பை இடது அல்லது வலதுபுறம் இழுக்கவும், அது அருகிலுள்ள அளவில் அமையும்</translation>
-        </message>
-        <message>
             <source>Show my taskbar on all displays</source>
             <translation>எனது பணிப்பட்டியை எல்லா திரைகளிலும் காட்டு</translation>
         </message>
@@ -20040,6 +20032,18 @@
         <message>
             <source>The divider between Start and the app icons</source>
             <translation>தொடக்கத்துக்கும் ஆப்ஸ் ஐகான்களுக்கும் இடையிலான பிரிப்பான்</translation>
+        </message>
+        <message>
+            <source>Dragged to %1 px</source>
+            <translation>%1 px வரை இழுக்கப்பட்டது</translation>
+        </message>
+        <message>
+            <source>Drag the taskbar's edge left or right to any width and it stays there</source>
+            <translation>பணிப்பட்டியின் விளிம்பை இடது அல்லது வலதுபுறம் எந்த அகலத்திற்கும் இழுக்கவும், அது அப்படியே இருக்கும்</translation>
+        </message>
+        <message>
+            <source>Drag the taskbar's edge up or down to any height and it stays there</source>
+            <translation>பணிப்பட்டியின் விளிம்பை மேலே அல்லது கீழே எந்த உயரத்திற்கும் இழுக்கவும், அது அப்படியே இருக்கும்</translation>
         </message>
     </context>
     <context>

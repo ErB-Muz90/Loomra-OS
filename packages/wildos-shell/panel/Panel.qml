@@ -46,8 +46,8 @@ Item {
     readonly property bool usePills: !topBar
     readonly property bool docked: !WildOS.TaskbarStyle.floating
     // The height the bar is drawn at (Settings > Personalisation > Taskbar >
-    // Size: 40, 52 or 64 px docked), live while it moves to a new size or its
-    // edge is dragged. Floating pills keep their 62 to 52 proportion and
+    // Size: 40, 52 or 64 px docked, or 40 to 104 by dragging its edge), live
+    // while it moves to a new size or its edge is dragged. Floating pills keep their 62 to 52 proportion and
     // their 14 px gap.
     readonly property real barHeight: WildOS.TaskbarStyle.height
     readonly property int pillHeight: docked ? Math.round(barHeight) : Math.round(barHeight * 62 / 52)
@@ -637,13 +637,18 @@ Item {
     // below the clock, as the design does; the theme's padding does not
     // follow the bar's size.
     readonly property int railPadding: Math.round(pillHeight * 0.1)
-    readonly property int topPadding: topBar ? 0 : usePills && verticalPanel ? railPadding : Math.round(Math.min(thickPanelSvg.fixedMargins.top + Kirigami.Units.smallSpacing, spacingAtMinSize));
-    readonly property int bottomPadding: topBar || (usePills && verticalPanel && WildOS.TaskbarStyle.showDesktop) ? 0 : usePills && verticalPanel ? railPadding : Math.round(Math.min(thickPanelSvg.fixedMargins.bottom + Kirigami.Units.smallSpacing, spacingAtMinSize));
-    readonly property int leftPadding: topBar ? 0 : Math.round(Math.min(thickPanelSvg.fixedMargins.left + Kirigami.Units.smallSpacing, spacingAtMinSize));
+    readonly property int topPadding: topBar || innerEdge === "top" ? 0 : usePills && verticalPanel ? railPadding : Math.round(Math.min(thickPanelSvg.fixedMargins.top + Kirigami.Units.smallSpacing, spacingAtMinSize));
+    readonly property int bottomPadding: topBar || innerEdge === "bottom" || (usePills && verticalPanel && WildOS.TaskbarStyle.showDesktop) ? 0 : usePills && verticalPanel ? railPadding : Math.round(Math.min(thickPanelSvg.fixedMargins.bottom + Kirigami.Units.smallSpacing, spacingAtMinSize));
+    readonly property int leftPadding: topBar || innerEdge === "left" ? 0 : Math.round(Math.min(thickPanelSvg.fixedMargins.left + Kirigami.Units.smallSpacing, spacingAtMinSize));
     // Plasma's panel moves every pointer event inside these paddings onto
     // the nearest widget, so the show desktop sliver in the last 8 px would
     // never see the pointer. With the sliver on, nothing is padded there.
-    readonly property int rightPadding: topBar || (usePills && !verticalPanel && WildOS.TaskbarStyle.showDesktop) ? 0 : Math.round(Math.min(thickPanelSvg.fixedMargins.right + Kirigami.Units.smallSpacing, spacingAtMinSize));
+    readonly property int rightPadding: topBar || innerEdge === "right" || (usePills && !verticalPanel && WildOS.TaskbarStyle.showDesktop) ? 0 : Math.round(Math.min(thickPanelSvg.fixedMargins.right + Kirigami.Units.smallSpacing, spacingAtMinSize));
+    // The same goes for the resize strip along the bar's inner edge: padded,
+    // a press on it lands on the app button below it instead (#213), so the
+    // side facing the desktop is not padded while the strip is there.
+    readonly property string innerEdge: !usePills || !WildOS.TaskbarStyle.edgeResize ? ""
+        : verticalPanel ? (leftEdge ? "right" : "left") : (topEdge ? "bottom" : "top")
 
     readonly property int minPanelHeight: translucentItem.minimumDrawingHeight
     readonly property int minPanelWidth: translucentItem.minimumDrawingWidth
@@ -1016,23 +1021,28 @@ Item {
 
     // Resizing by dragging the bar's inner edge (its top edge along the
     // bottom of the screen, the side facing the desktop on the left or
-    // right): within 5 px of it the pointer becomes a resize arrow and a
-    // short grip shows. The bar follows the
-    // pointer between 34 and 74 px, a label above it names the size it will
-    // land on, and on release it settles on the nearest of the three.
+    // right), as on Windows with the taskbar unlocked: within 8 px of it
+    // the pointer becomes a resize arrow and a short grip shows. The bar
+    // follows the pointer in whole px from Small to twice Standard (see
+    // TaskbarStyle) and keeps the size it is let go at.
     // Settings > Personalisation > Taskbar turns it off.
+    // Nothing may open a window of its own on the press: a popup window
+    // takes the pointer from this one and the drag is cancelled at once.
     MouseArea {
         id: edgeDrag
         z: 10
         visible: root.usePills && root.settled && WildOS.TaskbarStyle.edgeResize
         x: !root.verticalPanel ? 0 : root.leftEdge ? root.pillLeft + root.pillHeight - width : root.pillLeft
         y: root.verticalPanel ? 0 : root.topEdge ? root.pillTop + root.pillHeight - height : root.pillTop
-        width: root.verticalPanel ? 5 : root.width
-        height: root.verticalPanel ? root.height : 5
+        width: root.verticalPanel ? 8 : root.width
+        height: root.verticalPanel ? root.height : 8
         hoverEnabled: true
         acceptedButtons: Qt.LeftButton
         cursorShape: root.verticalPanel ? Qt.SizeHorCursor : Qt.SizeVerCursor
         preventStealing: true
+        // Where in the strip it was pressed, so the edge keeps that distance
+        // to the pointer rather than jumping to it.
+        property real grabOffset: 0
         // From the pointer to the screen edge the bar sits on, in the
         // docked bar's px: the panel is anchored to that edge, so this
         // holds while the panel itself grows and shrinks under the drag.
@@ -1043,25 +1053,19 @@ Item {
             return root.docked ? reach : (reach - 14) * 52 / 62;
         }
         onPressed: mouse => {
+            grabOffset = WildOS.TaskbarStyle.height - heightAt(mouse.x, mouse.y);
             WildOS.TaskbarStyle.startDrag();
-            sizeLabel.open();
         }
         onPositionChanged: mouse => {
             if (pressed) {
-                WildOS.TaskbarStyle.dragTo(heightAt(mouse.x, mouse.y));
+                WildOS.TaskbarStyle.dragTo(heightAt(mouse.x, mouse.y) + grabOffset);
             }
         }
-        onReleased: {
-            sizeLabel.close();
-            WildOS.TaskbarStyle.endDrag();
-        }
-        onCanceled: {
-            sizeLabel.close();
-            WildOS.TaskbarStyle.endDrag();
-        }
+        onReleased: WildOS.TaskbarStyle.endDrag()
+        onCanceled: WildOS.TaskbarStyle.endDrag()
 
         Rectangle {
-            readonly property bool shown: edgeDrag.containsMouse || edgeDrag.pressed
+            readonly property bool shown: edgeDrag.pressed || (edgeDrag.containsMouse && !WildOS.TaskbarStyle.dragging)
             x: !root.verticalPanel ? Math.round((parent.width - width) / 2) : root.leftEdge ? parent.width - 4 : 1
             y: root.verticalPanel ? Math.round((parent.height - height) / 2) : root.topEdge ? parent.height - 4 : 1
             width: root.verticalPanel ? 3 : 44
@@ -1072,30 +1076,6 @@ Item {
             Behavior on opacity {
                 NumberAnimation { duration: UI.Style.motionFast; easing: UI.Style.easeOut }
             }
-        }
-    }
-
-    T.Popup {
-        id: sizeLabel
-        popupType: T.Popup.Window
-        closePolicy: T.Popup.NoAutoClose
-        x: !root.verticalPanel ? Math.round((root.width - width) / 2)
-            : root.leftEdge ? root.pillLeft + root.pillHeight + 12 : root.pillLeft - 12 - width
-        y: root.verticalPanel ? Math.round((root.height - height) / 2)
-            : root.topEdge ? root.pillTop + root.pillHeight + 12 : root.pillTop - 12 - height
-        padding: 0
-        background: Rectangle {
-            radius: 8
-            color: UI.Style.dark ? "#262a35" : "#ffffff"
-            border.width: 1
-            border.color: UI.Style.dark ? Qt.rgba(1, 1, 1, 0.10) : Qt.rgba(46 / 255, 48 / 255, 52 / 255, 0.12)
-        }
-        contentItem: UI.Label {
-            leftPadding: 12
-            rightPadding: 12
-            topPadding: 6
-            bottomPadding: 6
-            text: WildOS.TaskbarStyle.sizeName(WildOS.TaskbarStyle.nearest(WildOS.TaskbarStyle.height))
         }
     }
 

@@ -63,8 +63,8 @@ public:
     static constexpr int Small = 40;
     static constexpr int Standard = 52;
     static constexpr int Large = 64;
-    static constexpr int DragMin = 34;
-    static constexpr int DragMax = 74;
+    // Dragging the edge picks any whole px from Small up to Largest.
+    static constexpr int Largest = 2 * Standard;
 
     bool saveMemory() const;
     bool floating() const { return m_floating; }
@@ -98,15 +98,14 @@ public:
     // to their parent item.
     Q_INVOKABLE QPointF popupPosition(QQuickItem *item, qreal width, qreal height, qreal localX, qreal localY) const;
 
-    // Saves the size (one of the three) and moves the bar to it.
+    // Saves the size (one of the three, or what the edge was dragged to)
+    // and moves the bar to it.
     Q_INVOKABLE void setSize(int size);
-    // The edge drag: the bar follows height until the drag ends, then
-    // settles on the nearest size, which is saved.
+    // The edge drag: the bar follows height, in whole px from Small to
+    // Largest, and the height it ends at is saved as the size.
     Q_INVOKABLE void startDrag();
     Q_INVOKABLE void dragTo(qreal height);
     Q_INVOKABLE void endDrag();
-    // The size nearest a height, for the label shown while dragging.
-    Q_INVOKABLE int nearest(qreal height) const;
     Q_INVOKABLE QString sizeName(int size) const;
     // Each taskbar's apps say how much room they need, as a share of the
     // room they have, drawn at Standard. With ShrinkWhenFull on, the bar

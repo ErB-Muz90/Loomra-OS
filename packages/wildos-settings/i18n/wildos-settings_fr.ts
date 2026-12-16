@@ -19942,10 +19942,6 @@
             <translation>Redimensionner en faisant glisser le bord supérieur</translation>
         </message>
         <message>
-            <source>Drag the taskbar's edge up or down and it settles on the nearest size</source>
-            <translation>Faites glisser le bord de la barre des tâches vers le haut ou le bas, elle se cale sur la taille la plus proche</translation>
-        </message>
-        <message>
             <source>Go smaller when it fills up</source>
             <translation>Réduire quand elle est pleine</translation>
         </message>
@@ -20006,10 +20002,6 @@
             <translation>Redimensionner en faisant glisser le bord intérieur</translation>
         </message>
         <message>
-            <source>Drag the taskbar's edge left or right and it settles on the nearest size</source>
-            <translation>Faites glisser le bord de la barre des tâches vers la gauche ou la droite, elle se cale sur la taille la plus proche</translation>
-        </message>
-        <message>
             <source>Show my taskbar on all displays</source>
             <translation>Afficher ma barre des tâches sur tous les écrans</translation>
         </message>
@@ -20040,6 +20032,18 @@
         <message>
             <source>The divider between Start and the app icons</source>
             <translation>Le séparateur entre Démarrer et les icônes des applications</translation>
+        </message>
+        <message>
+            <source>Dragged to %1 px</source>
+            <translation>Réglée à %1 px en faisant glisser</translation>
+        </message>
+        <message>
+            <source>Drag the taskbar's edge left or right to any width and it stays there</source>
+            <translation>Faites glisser le bord de la barre des tâches vers la gauche ou la droite jusqu'à la largeur voulue, elle la garde</translation>
+        </message>
+        <message>
+            <source>Drag the taskbar's edge up or down to any height and it stays there</source>
+            <translation>Faites glisser le bord de la barre des tâches vers le haut ou le bas jusqu'à la hauteur voulue, elle la garde</translation>
         </message>
     </context>
     <context>

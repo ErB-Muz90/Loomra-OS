@@ -19929,10 +19929,6 @@
             <translation>Üst kenarını sürükleyerek yeniden boyutlandır</translation>
         </message>
         <message>
-            <source>Drag the taskbar's edge up or down and it settles on the nearest size</source>
-            <translation>Görev çubuğunun kenarını yukarı veya aşağı sürükleyin, en yakın boyuta oturur</translation>
-        </message>
-        <message>
             <source>Go smaller when it fills up</source>
             <translation>Dolduğunda küçült</translation>
         </message>
@@ -19993,10 +19989,6 @@
             <translation>İç kenarını sürükleyerek yeniden boyutlandır</translation>
         </message>
         <message>
-            <source>Drag the taskbar's edge left or right and it settles on the nearest size</source>
-            <translation>Görev çubuğunun kenarını sola veya sağa sürükleyin, en yakın boyuta oturur</translation>
-        </message>
-        <message>
             <source>Show my taskbar on all displays</source>
             <translation>Görev çubuğumu tüm ekranlarda göster</translation>
         </message>
@@ -20027,6 +20019,18 @@
         <message>
             <source>The divider between Start and the app icons</source>
             <translation>Başlat ile uygulama simgeleri arasındaki ayırıcı</translation>
+        </message>
+        <message>
+            <source>Dragged to %1 px</source>
+            <translation>%1 px olarak sürüklendi</translation>
+        </message>
+        <message>
+            <source>Drag the taskbar's edge left or right to any width and it stays there</source>
+            <translation>Görev çubuğunun kenarını sola veya sağa istediğiniz genişliğe sürükleyin, öyle kalır</translation>
+        </message>
+        <message>
+            <source>Drag the taskbar's edge up or down to any height and it stays there</source>
+            <translation>Görev çubuğunun kenarını yukarı veya aşağı istediğiniz yüksekliğe sürükleyin, öyle kalır</translation>
         </message>
     </context>
     <context>

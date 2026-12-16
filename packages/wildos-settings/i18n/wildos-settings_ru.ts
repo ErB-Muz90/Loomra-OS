@@ -19955,10 +19955,6 @@
             <translation>Менять размер перетаскиванием верхнего края</translation>
         </message>
         <message>
-            <source>Drag the taskbar's edge up or down and it settles on the nearest size</source>
-            <translation>Перетащите край панели задач вверх или вниз, и она встанет на ближайший размер</translation>
-        </message>
-        <message>
             <source>Go smaller when it fills up</source>
             <translation>Уменьшать, когда она заполнена</translation>
         </message>
@@ -20019,10 +20015,6 @@
             <translation>Менять размер перетаскиванием внутреннего края</translation>
         </message>
         <message>
-            <source>Drag the taskbar's edge left or right and it settles on the nearest size</source>
-            <translation>Перетащите край панели задач влево или вправо, и она встанет на ближайший размер</translation>
-        </message>
-        <message>
             <source>Show my taskbar on all displays</source>
             <translation>Показывать панель задач на всех дисплеях</translation>
         </message>
@@ -20053,6 +20045,18 @@
         <message>
             <source>The divider between Start and the app icons</source>
             <translation>Разделитель между «Пуском» и значками приложений</translation>
+        </message>
+        <message>
+            <source>Dragged to %1 px</source>
+            <translation>Перетащено до %1 px</translation>
+        </message>
+        <message>
+            <source>Drag the taskbar's edge left or right to any width and it stays there</source>
+            <translation>Перетащите край панели задач влево или вправо до любой ширины, и она такой останется</translation>
+        </message>
+        <message>
+            <source>Drag the taskbar's edge up or down to any height and it stays there</source>
+            <translation>Перетащите край панели задач вверх или вниз до любой высоты, и она такой останется</translation>
         </message>
     </context>
     <context>

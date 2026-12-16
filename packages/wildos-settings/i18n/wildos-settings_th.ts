@@ -19929,10 +19929,6 @@
             <translation>ปรับขนาดโดยลากขอบด้านบน</translation>
         </message>
         <message>
-            <source>Drag the taskbar's edge up or down and it settles on the nearest size</source>
-            <translation>ลากขอบแถบงานขึ้นหรือลง แล้วแถบงานจะปรับเป็นขนาดที่ใกล้ที่สุด</translation>
-        </message>
-        <message>
             <source>Go smaller when it fills up</source>
             <translation>ย่อลงเมื่อเต็ม</translation>
         </message>
@@ -19993,10 +19989,6 @@
             <translation>ปรับขนาดโดยลากขอบด้านใน</translation>
         </message>
         <message>
-            <source>Drag the taskbar's edge left or right and it settles on the nearest size</source>
-            <translation>ลากขอบแถบงานไปทางซ้ายหรือขวา แล้วแถบงานจะปรับเป็นขนาดที่ใกล้ที่สุด</translation>
-        </message>
-        <message>
             <source>Show my taskbar on all displays</source>
             <translation>แสดงแถบงานบนจอแสดงผลทั้งหมด</translation>
         </message>
@@ -20027,6 +20019,18 @@
         <message>
             <source>The divider between Start and the app icons</source>
             <translation>เส้นคั่นระหว่างเริ่มกับไอคอนแอป</translation>
+        </message>
+        <message>
+            <source>Dragged to %1 px</source>
+            <translation>ลากเป็น %1 px แล้ว</translation>
+        </message>
+        <message>
+            <source>Drag the taskbar's edge left or right to any width and it stays there</source>
+            <translation>ลากขอบแถบงานไปทางซ้ายหรือขวาให้กว้างเท่าใดก็ได้ แล้วแถบงานจะคงขนาดนั้นไว้</translation>
+        </message>
+        <message>
+            <source>Drag the taskbar's edge up or down to any height and it stays there</source>
+            <translation>ลากขอบแถบงานขึ้นหรือลงให้สูงเท่าใดก็ได้ แล้วแถบงานจะคงขนาดนั้นไว้</translation>
         </message>
     </context>
     <context>

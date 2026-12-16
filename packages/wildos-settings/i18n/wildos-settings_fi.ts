@@ -19942,10 +19942,6 @@
             <translation>Muuta kokoa vetämällä yläreunasta</translation>
         </message>
         <message>
-            <source>Drag the taskbar's edge up or down and it settles on the nearest size</source>
-            <translation>Vedä tehtäväpalkin reunaa ylös tai alas, niin se asettuu lähimpään kokoon</translation>
-        </message>
-        <message>
             <source>Go smaller when it fills up</source>
             <translation>Pienennä, kun se täyttyy</translation>
         </message>
@@ -20006,10 +20002,6 @@
             <translation>Muuta kokoa vetämällä sisäreunasta</translation>
         </message>
         <message>
-            <source>Drag the taskbar's edge left or right and it settles on the nearest size</source>
-            <translation>Vedä tehtäväpalkin reunaa vasemmalle tai oikealle, niin se asettuu lähimpään kokoon</translation>
-        </message>
-        <message>
             <source>Show my taskbar on all displays</source>
             <translation>Näytä tehtäväpalkki kaikissa näytöissä</translation>
         </message>
@@ -20040,6 +20032,18 @@
         <message>
             <source>The divider between Start and the app icons</source>
             <translation>Erotin Käynnistä-painikkeen ja sovelluskuvakkeiden välissä</translation>
+        </message>
+        <message>
+            <source>Dragged to %1 px</source>
+            <translation>Vedetty kokoon %1 px</translation>
+        </message>
+        <message>
+            <source>Drag the taskbar's edge left or right to any width and it stays there</source>
+            <translation>Vedä tehtäväpalkin reunaa vasemmalle tai oikealle mihin tahansa leveyteen, niin se jää siihen</translation>
+        </message>
+        <message>
+            <source>Drag the taskbar's edge up or down to any height and it stays there</source>
+            <translation>Vedä tehtäväpalkin reunaa ylös tai alas mihin tahansa korkeuteen, niin se jää siihen</translation>
         </message>
     </context>
     <context>

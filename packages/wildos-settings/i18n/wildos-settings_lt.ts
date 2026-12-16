@@ -19955,10 +19955,6 @@
             <translation>Keisti dydį vilkiant viršutinį kraštą</translation>
         </message>
         <message>
-            <source>Drag the taskbar's edge up or down and it settles on the nearest size</source>
-            <translation>Vilkite užduočių juostos kraštą aukštyn arba žemyn ir ji nusistovės ties artimiausiu dydžiu</translation>
-        </message>
-        <message>
             <source>Go smaller when it fills up</source>
             <translation>Sumažinti, kai prisipildo</translation>
         </message>
@@ -20019,10 +20015,6 @@
             <translation>Keisti dydį vilkiant vidinį kraštą</translation>
         </message>
         <message>
-            <source>Drag the taskbar's edge left or right and it settles on the nearest size</source>
-            <translation>Vilkite užduočių juostos kraštą į kairę arba į dešinę ir ji nusistovės ties artimiausiu dydžiu</translation>
-        </message>
-        <message>
             <source>Show my taskbar on all displays</source>
             <translation>Rodyti užduočių juostą visuose ekranuose</translation>
         </message>
@@ -20053,6 +20045,18 @@
         <message>
             <source>The divider between Start and the app icons</source>
             <translation>Skirtukas tarp Pradžios ir programėlių piktogramų</translation>
+        </message>
+        <message>
+            <source>Dragged to %1 px</source>
+            <translation>Nuvilkta iki %1 px</translation>
+        </message>
+        <message>
+            <source>Drag the taskbar's edge left or right to any width and it stays there</source>
+            <translation>Vilkite užduočių juostos kraštą kairėn arba dešinėn iki bet kokio pločio ir ji tokia liks</translation>
+        </message>
+        <message>
+            <source>Drag the taskbar's edge up or down to any height and it stays there</source>
+            <translation>Vilkite užduočių juostos kraštą aukštyn arba žemyn iki bet kokio aukščio ir ji tokia liks</translation>
         </message>
     </context>
     <context>

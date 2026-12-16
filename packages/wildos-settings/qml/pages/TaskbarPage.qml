@@ -284,13 +284,21 @@ PageScroll {
                                 title: qsTr("Large")
                             }
                         }
+
+                        UI.Label {
+                            Layout.fillWidth: true
+                            visible: [40, 52, 64].indexOf(System.taskbarSize) < 0
+                            text: qsTr("Dragged to %1 px").arg(System.taskbarSize)
+                            size: 12.5
+                            color: UI.Style.inkAlpha(0.68, 0.52)
+                        }
                     }
                 }
 
                 UI.SettingRow {
                     title: page.upright ? qsTr("Resize by dragging its inner edge") : qsTr("Resize by dragging its top edge")
-                    description: page.upright ? qsTr("Drag the taskbar's edge left or right and it settles on the nearest size")
-                        : qsTr("Drag the taskbar's edge up or down and it settles on the nearest size")
+                    description: page.upright ? qsTr("Drag the taskbar's edge left or right to any width and it stays there")
+                        : qsTr("Drag the taskbar's edge up or down to any height and it stays there")
                     status: System.taskbarEdgeResize ? qsTr("On") : qsTr("Off")
 
                     UI.Toggle {

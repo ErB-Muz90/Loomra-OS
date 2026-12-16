@@ -19929,10 +19929,6 @@
             <translation>Átméretezés a felső széle húzásával</translation>
         </message>
         <message>
-            <source>Drag the taskbar's edge up or down and it settles on the nearest size</source>
-            <translation>Húzza fel vagy le a tálca szélét, és az a legközelebbi méretre áll be</translation>
-        </message>
-        <message>
             <source>Go smaller when it fills up</source>
             <translation>Kisebb méret, ha megtelik</translation>
         </message>
@@ -19993,10 +19989,6 @@
             <translation>Átméretezés a belső széle húzásával</translation>
         </message>
         <message>
-            <source>Drag the taskbar's edge left or right and it settles on the nearest size</source>
-            <translation>Húzza balra vagy jobbra a tálca szélét, és az a legközelebbi méretre áll be</translation>
-        </message>
-        <message>
             <source>Show my taskbar on all displays</source>
             <translation>Tálca megjelenítése minden kijelzőn</translation>
         </message>
@@ -20027,6 +20019,18 @@
         <message>
             <source>The divider between Start and the app icons</source>
             <translation>Az elválasztó a Start és az alkalmazásikonok között</translation>
+        </message>
+        <message>
+            <source>Dragged to %1 px</source>
+            <translation>Húzással %1 px</translation>
+        </message>
+        <message>
+            <source>Drag the taskbar's edge left or right to any width and it stays there</source>
+            <translation>Húzza balra vagy jobbra a tálca szélét bármilyen szélességre, és az úgy marad</translation>
+        </message>
+        <message>
+            <source>Drag the taskbar's edge up or down to any height and it stays there</source>
+            <translation>Húzza fel vagy le a tálca szélét bármilyen magasságra, és az úgy marad</translation>
         </message>
     </context>
     <context>

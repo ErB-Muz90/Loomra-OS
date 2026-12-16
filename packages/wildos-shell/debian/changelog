@@ -1,3 +1,12 @@
+wildos-shell (0.1.100) trixie; urgency=medium
+
+  * Dragging the taskbar's top edge resizes it with a mouse: the edge is
+    easy to grab, the bar follows the pointer to any size from Small to
+    twice Standard, and it keeps the size it is let go at. Before, the
+    grip only showed on the very edge pixel and a press lost it.
+
+ -- Wild OS Developers <dev@wildos.io>  Wed, 16 Dec 2026 14:11:29 +0000
+
 wildos-shell (0.1.99) trixie; urgency=medium
 
   * With "When the PC is idle" set to the screen saver in Screen lock,

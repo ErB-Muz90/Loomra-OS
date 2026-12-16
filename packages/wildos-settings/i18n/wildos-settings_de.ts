@@ -19942,10 +19942,6 @@
             <translation>Größe durch Ziehen am oberen Rand ändern</translation>
         </message>
         <message>
-            <source>Drag the taskbar's edge up or down and it settles on the nearest size</source>
-            <translation>Ziehen Sie den Rand der Taskleiste nach oben oder unten, dann rastet sie bei der nächstgelegenen Größe ein</translation>
-        </message>
-        <message>
             <source>Go smaller when it fills up</source>
             <translation>Verkleinern, wenn sie voll ist</translation>
         </message>
@@ -20006,10 +20002,6 @@
             <translation>Größe durch Ziehen am inneren Rand ändern</translation>
         </message>
         <message>
-            <source>Drag the taskbar's edge left or right and it settles on the nearest size</source>
-            <translation>Ziehen Sie den Rand der Taskleiste nach links oder rechts, dann rastet sie bei der nächstgelegenen Größe ein</translation>
-        </message>
-        <message>
             <source>Show my taskbar on all displays</source>
             <translation>Taskleiste auf allen Bildschirmen anzeigen</translation>
         </message>
@@ -20040,6 +20032,18 @@
         <message>
             <source>The divider between Start and the app icons</source>
             <translation>Die Trennlinie zwischen Start und den App-Symbolen</translation>
+        </message>
+        <message>
+            <source>Dragged to %1 px</source>
+            <translation>Auf %1 px gezogen</translation>
+        </message>
+        <message>
+            <source>Drag the taskbar's edge left or right to any width and it stays there</source>
+            <translation>Ziehen Sie den Rand der Taskleiste nach links oder rechts auf eine beliebige Breite, dann bleibt sie so</translation>
+        </message>
+        <message>
+            <source>Drag the taskbar's edge up or down to any height and it stays there</source>
+            <translation>Ziehen Sie den Rand der Taskleiste nach oben oder unten auf eine beliebige Höhe, dann bleibt sie so</translation>
         </message>
     </context>
     <context>

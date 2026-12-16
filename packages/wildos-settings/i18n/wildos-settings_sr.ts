@@ -19955,10 +19955,6 @@
             <translation>Промени величину превлачењем горње ивице</translation>
         </message>
         <message>
-            <source>Drag the taskbar's edge up or down and it settles on the nearest size</source>
-            <translation>Превуците ивицу траке задатака горе или доле и она ће се зауставити на најближој величини</translation>
-        </message>
-        <message>
             <source>Go smaller when it fills up</source>
             <translation>Смањи када се попуни</translation>
         </message>
@@ -20019,10 +20015,6 @@
             <translation>Промени величину превлачењем унутрашње ивице</translation>
         </message>
         <message>
-            <source>Drag the taskbar's edge left or right and it settles on the nearest size</source>
-            <translation>Превуците ивицу траке задатака лево или десно и она ће се зауставити на најближој величини</translation>
-        </message>
-        <message>
             <source>Show my taskbar on all displays</source>
             <translation>Прикажи траку задатака на свим екранима</translation>
         </message>
@@ -20053,6 +20045,18 @@
         <message>
             <source>The divider between Start and the app icons</source>
             <translation>Разделник између Старта и икона апликација</translation>
+        </message>
+        <message>
+            <source>Dragged to %1 px</source>
+            <translation>Превучено на %1 px</translation>
+        </message>
+        <message>
+            <source>Drag the taskbar's edge left or right to any width and it stays there</source>
+            <translation>Превуците ивицу траке задатака лево или десно на било коју ширину и она ће тако остати</translation>
+        </message>
+        <message>
+            <source>Drag the taskbar's edge up or down to any height and it stays there</source>
+            <translation>Превуците ивицу траке задатака горе или доле на било коју висину и она ће тако остати</translation>
         </message>
     </context>
     <context>

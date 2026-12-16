@@ -19955,10 +19955,6 @@
             <translation>Redimensionare prin glisarea marginii de sus</translation>
         </message>
         <message>
-            <source>Drag the taskbar's edge up or down and it settles on the nearest size</source>
-            <translation>Glisați marginea barei de activități în sus sau în jos și se va fixa la cea mai apropiată dimensiune</translation>
-        </message>
-        <message>
             <source>Go smaller when it fills up</source>
             <translation>Micșorare când se umple</translation>
         </message>
@@ -20019,10 +20015,6 @@
             <translation>Redimensionare prin glisarea marginii interioare</translation>
         </message>
         <message>
-            <source>Drag the taskbar's edge left or right and it settles on the nearest size</source>
-            <translation>Glisați marginea barei de activități la stânga sau la dreapta și se va fixa la cea mai apropiată dimensiune</translation>
-        </message>
-        <message>
             <source>Show my taskbar on all displays</source>
             <translation>Afișează bara de activități pe toate ecranele</translation>
         </message>
@@ -20053,6 +20045,18 @@
         <message>
             <source>The divider between Start and the app icons</source>
             <translation>Separatorul dintre Start și pictogramele aplicațiilor</translation>
+        </message>
+        <message>
+            <source>Dragged to %1 px</source>
+            <translation>Glisată la %1 px</translation>
+        </message>
+        <message>
+            <source>Drag the taskbar's edge left or right to any width and it stays there</source>
+            <translation>Glisați marginea barei de activități la stânga sau la dreapta la orice lățime și rămâne așa</translation>
+        </message>
+        <message>
+            <source>Drag the taskbar's edge up or down to any height and it stays there</source>
+            <translation>Glisați marginea barei de activități în sus sau în jos la orice înălțime și rămâne așa</translation>
         </message>
     </context>
     <context>

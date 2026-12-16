@@ -19929,10 +19929,6 @@
             <translation>Đổi kích thước bằng cách kéo cạnh trên</translation>
         </message>
         <message>
-            <source>Drag the taskbar's edge up or down and it settles on the nearest size</source>
-            <translation>Kéo cạnh thanh tác vụ lên hoặc xuống và nó sẽ dừng ở kích thước gần nhất</translation>
-        </message>
-        <message>
             <source>Go smaller when it fills up</source>
             <translation>Thu nhỏ khi đầy</translation>
         </message>
@@ -19993,10 +19989,6 @@
             <translation>Đổi kích thước bằng cách kéo cạnh trong</translation>
         </message>
         <message>
-            <source>Drag the taskbar's edge left or right and it settles on the nearest size</source>
-            <translation>Kéo cạnh thanh tác vụ sang trái hoặc sang phải và nó sẽ dừng ở kích thước gần nhất</translation>
-        </message>
-        <message>
             <source>Show my taskbar on all displays</source>
             <translation>Hiển thị thanh tác vụ trên tất cả màn hình</translation>
         </message>
@@ -20027,6 +20019,18 @@
         <message>
             <source>The divider between Start and the app icons</source>
             <translation>Đường phân cách giữa Bắt đầu và biểu tượng ứng dụng</translation>
+        </message>
+        <message>
+            <source>Dragged to %1 px</source>
+            <translation>Đã kéo thành %1 px</translation>
+        </message>
+        <message>
+            <source>Drag the taskbar's edge left or right to any width and it stays there</source>
+            <translation>Kéo cạnh thanh tác vụ sang trái hoặc phải đến độ rộng bất kỳ và nó sẽ giữ nguyên</translation>
+        </message>
+        <message>
+            <source>Drag the taskbar's edge up or down to any height and it stays there</source>
+            <translation>Kéo cạnh thanh tác vụ lên hoặc xuống đến độ cao bất kỳ và nó sẽ giữ nguyên</translation>
         </message>
     </context>
     <context>

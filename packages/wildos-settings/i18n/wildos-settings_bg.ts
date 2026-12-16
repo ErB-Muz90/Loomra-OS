@@ -19942,10 +19942,6 @@
             <translation>Преоразмеряване чрез плъзгане на горния ръб</translation>
         </message>
         <message>
-            <source>Drag the taskbar's edge up or down and it settles on the nearest size</source>
-            <translation>Плъзнете ръба на лентата на задачите нагоре или надолу и тя ще застане на най-близкия размер</translation>
-        </message>
-        <message>
             <source>Go smaller when it fills up</source>
             <translation>Намаляване, когато се запълни</translation>
         </message>
@@ -20006,10 +20002,6 @@
             <translation>Преоразмеряване чрез плъзгане на вътрешния ръб</translation>
         </message>
         <message>
-            <source>Drag the taskbar's edge left or right and it settles on the nearest size</source>
-            <translation>Плъзнете ръба на лентата на задачите наляво или надясно и тя ще застане на най-близкия размер</translation>
-        </message>
-        <message>
             <source>Show my taskbar on all displays</source>
             <translation>Показване на лентата на задачите на всички дисплеи</translation>
         </message>
@@ -20040,6 +20032,18 @@
         <message>
             <source>The divider between Start and the app icons</source>
             <translation>Разделителят между Старт и иконите на приложенията</translation>
+        </message>
+        <message>
+            <source>Dragged to %1 px</source>
+            <translation>Плъзнато до %1 px</translation>
+        </message>
+        <message>
+            <source>Drag the taskbar's edge left or right to any width and it stays there</source>
+            <translation>Плъзнете ръба на лентата на задачите наляво или надясно до всяка ширина и тя остава такава</translation>
+        </message>
+        <message>
+            <source>Drag the taskbar's edge up or down to any height and it stays there</source>
+            <translation>Плъзнете ръба на лентата на задачите нагоре или надолу до всяка височина и тя остава такава</translation>
         </message>
     </context>
     <context>

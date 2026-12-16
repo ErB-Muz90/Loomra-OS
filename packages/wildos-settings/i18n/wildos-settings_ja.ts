@@ -19929,10 +19929,6 @@
             <translation>上端をドラッグしてサイズを変更</translation>
         </message>
         <message>
-            <source>Drag the taskbar's edge up or down and it settles on the nearest size</source>
-            <translation>タスクバーの端を上下にドラッグすると、最も近いサイズに収まります</translation>
-        </message>
-        <message>
             <source>Go smaller when it fills up</source>
             <translation>いっぱいになったら小さくする</translation>
         </message>
@@ -19993,10 +19989,6 @@
             <translation>内側の端をドラッグしてサイズを変更</translation>
         </message>
         <message>
-            <source>Drag the taskbar's edge left or right and it settles on the nearest size</source>
-            <translation>タスクバーの端を左右にドラッグすると、最も近いサイズに収まります</translation>
-        </message>
-        <message>
             <source>Show my taskbar on all displays</source>
             <translation>すべてのディスプレイにタスク バーを表示する</translation>
         </message>
@@ -20027,6 +20019,18 @@
         <message>
             <source>The divider between Start and the app icons</source>
             <translation>スタートとアプリのアイコンの間の区切り線</translation>
+        </message>
+        <message>
+            <source>Dragged to %1 px</source>
+            <translation>ドラッグで %1 px に変更</translation>
+        </message>
+        <message>
+            <source>Drag the taskbar's edge left or right to any width and it stays there</source>
+            <translation>タスクバーの端を左右にドラッグすると、好きな幅にしてそのまま保てます</translation>
+        </message>
+        <message>
+            <source>Drag the taskbar's edge up or down to any height and it stays there</source>
+            <translation>タスクバーの端を上下にドラッグすると、好きな高さにしてそのまま保てます</translation>
         </message>
     </context>
     <context>

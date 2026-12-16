@@ -19942,10 +19942,6 @@
             <translation>Endre størrelse ved å dra i den øverste kanten</translation>
         </message>
         <message>
-            <source>Drag the taskbar's edge up or down and it settles on the nearest size</source>
-            <translation>Dra kanten av oppgavelinjen opp eller ned, så legger den seg på nærmeste størrelse</translation>
-        </message>
-        <message>
             <source>Go smaller when it fills up</source>
             <translation>Gjør den mindre når den blir full</translation>
         </message>
@@ -20006,10 +20002,6 @@
             <translation>Endre størrelse ved å dra i den indre kanten</translation>
         </message>
         <message>
-            <source>Drag the taskbar's edge left or right and it settles on the nearest size</source>
-            <translation>Dra kanten av oppgavelinjen til venstre eller høyre, så legger den seg på nærmeste størrelse</translation>
-        </message>
-        <message>
             <source>Show my taskbar on all displays</source>
             <translation>Vis oppgavelinjen på alle skjermer</translation>
         </message>
@@ -20040,6 +20032,18 @@
         <message>
             <source>The divider between Start and the app icons</source>
             <translation>Skillelinjen mellom Start og appikonene</translation>
+        </message>
+        <message>
+            <source>Dragged to %1 px</source>
+            <translation>Dratt til %1 px</translation>
+        </message>
+        <message>
+            <source>Drag the taskbar's edge left or right to any width and it stays there</source>
+            <translation>Dra kanten av oppgavelinjen til venstre eller høyre til hvilken som helst bredde, så blir den der</translation>
+        </message>
+        <message>
+            <source>Drag the taskbar's edge up or down to any height and it stays there</source>
+            <translation>Dra kanten av oppgavelinjen opp eller ned til hvilken som helst høyde, så blir den der</translation>
         </message>
     </context>
     <context>

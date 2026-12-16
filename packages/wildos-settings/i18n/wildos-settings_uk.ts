@@ -19955,10 +19955,6 @@
             <translation>Змінювати розмір перетягуванням верхнього краю</translation>
         </message>
         <message>
-            <source>Drag the taskbar's edge up or down and it settles on the nearest size</source>
-            <translation>Перетягніть край панелі завдань угору або вниз, і вона стане на найближчий розмір</translation>
-        </message>
-        <message>
             <source>Go smaller when it fills up</source>
             <translation>Зменшувати, коли вона заповнена</translation>
         </message>
@@ -20019,10 +20015,6 @@
             <translation>Змінювати розмір перетягуванням внутрішнього краю</translation>
         </message>
         <message>
-            <source>Drag the taskbar's edge left or right and it settles on the nearest size</source>
-            <translation>Перетягніть край панелі завдань ліворуч або праворуч, і вона стане на найближчий розмір</translation>
-        </message>
-        <message>
             <source>Show my taskbar on all displays</source>
             <translation>Показувати панель завдань на всіх дисплеях</translation>
         </message>
@@ -20053,6 +20045,18 @@
         <message>
             <source>The divider between Start and the app icons</source>
             <translation>Роздільник між «Пуском» і значками застосунків</translation>
+        </message>
+        <message>
+            <source>Dragged to %1 px</source>
+            <translation>Перетягнуто до %1 px</translation>
+        </message>
+        <message>
+            <source>Drag the taskbar's edge left or right to any width and it stays there</source>
+            <translation>Перетягніть край панелі завдань ліворуч або праворуч до будь-якої ширини, і вона такою залишиться</translation>
+        </message>
+        <message>
+            <source>Drag the taskbar's edge up or down to any height and it stays there</source>
+            <translation>Перетягніть край панелі завдань угору або вниз до будь-якої висоти, і вона такою залишиться</translation>
         </message>
     </context>
     <context>

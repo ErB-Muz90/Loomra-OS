@@ -19942,10 +19942,6 @@
             <translation>वरची कड ओढून आकार बदला</translation>
         </message>
         <message>
-            <source>Drag the taskbar's edge up or down and it settles on the nearest size</source>
-            <translation>टास्कबारची कड वर किंवा खाली ओढा, तो सर्वात जवळच्या आकारावर स्थिरावेल</translation>
-        </message>
-        <message>
             <source>Go smaller when it fills up</source>
             <translation>भरल्यावर लहान करा</translation>
         </message>
@@ -20006,10 +20002,6 @@
             <translation>आतली कड ओढून आकार बदला</translation>
         </message>
         <message>
-            <source>Drag the taskbar's edge left or right and it settles on the nearest size</source>
-            <translation>टास्कबारची कड डावीकडे किंवा उजवीकडे ओढा, तो सर्वात जवळच्या आकारावर स्थिरावेल</translation>
-        </message>
-        <message>
             <source>Show my taskbar on all displays</source>
             <translation>माझा टास्कबार सर्व डिस्प्लेवर दाखवा</translation>
         </message>
@@ -20040,6 +20032,18 @@
         <message>
             <source>The divider between Start and the app icons</source>
             <translation>स्टार्ट आणि ॲप आयकनमधील विभाजक</translation>
+        </message>
+        <message>
+            <source>Dragged to %1 px</source>
+            <translation>%1 px पर्यंत ओढला</translation>
+        </message>
+        <message>
+            <source>Drag the taskbar's edge left or right to any width and it stays there</source>
+            <translation>टास्कबारची कड डावीकडे किंवा उजवीकडे कोणत्याही रुंदीपर्यंत ओढा, तो तसाच राहील</translation>
+        </message>
+        <message>
+            <source>Drag the taskbar's edge up or down to any height and it stays there</source>
+            <translation>टास्कबारची कड वर किंवा खाली कोणत्याही उंचीपर्यंत ओढा, तो तसाच राहील</translation>
         </message>
     </context>
     <context>

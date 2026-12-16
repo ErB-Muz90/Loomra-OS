@@ -19942,10 +19942,6 @@
             <translation>Redimensionar arrastando a borda superior</translation>
         </message>
         <message>
-            <source>Drag the taskbar's edge up or down and it settles on the nearest size</source>
-            <translation>Arraste a borda da barra de tarefas para cima ou para baixo e ela se ajusta ao tamanho mais próximo</translation>
-        </message>
-        <message>
             <source>Go smaller when it fills up</source>
             <translation>Diminuir quando ficar cheia</translation>
         </message>
@@ -20006,10 +20002,6 @@
             <translation>Redimensionar arrastando a borda interna</translation>
         </message>
         <message>
-            <source>Drag the taskbar's edge left or right and it settles on the nearest size</source>
-            <translation>Arraste a borda da barra de tarefas para a esquerda ou para a direita e ela se ajusta ao tamanho mais próximo</translation>
-        </message>
-        <message>
             <source>Show my taskbar on all displays</source>
             <translation>Mostrar minha barra de tarefas em todos os monitores</translation>
         </message>
@@ -20040,6 +20032,18 @@
         <message>
             <source>The divider between Start and the app icons</source>
             <translation>O divisor entre Iniciar e os ícones dos apps</translation>
+        </message>
+        <message>
+            <source>Dragged to %1 px</source>
+            <translation>Arrastada para %1 px</translation>
+        </message>
+        <message>
+            <source>Drag the taskbar's edge left or right to any width and it stays there</source>
+            <translation>Arraste a borda da barra de tarefas para a esquerda ou para a direita até a largura que quiser e ela fica assim</translation>
+        </message>
+        <message>
+            <source>Drag the taskbar's edge up or down to any height and it stays there</source>
+            <translation>Arraste a borda da barra de tarefas para cima ou para baixo até a altura que quiser e ela fica assim</translation>
         </message>
     </context>
     <context>

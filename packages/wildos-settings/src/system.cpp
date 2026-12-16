@@ -31,6 +31,8 @@
 #include <QTimer>
 #include <QUrl>
 
+#include <algorithm>
+
 namespace
 {
 const QString statusTool = QStringLiteral("/usr/libexec/wildos/security-status");
@@ -1403,15 +1405,21 @@ void writeTaskbar(const char *key, const QVariant &value)
 }
 }
 
+// Small 40, Standard 52 or Large 64, or any height from 40 to 104 that the
+// taskbar's edge was dragged to (wildos-shell's TaskbarStyle).
+static int validTaskbarSize(int size)
+{
+    return size > 0 ? std::clamp(size, 40, 104) : 52;
+}
+
 int System::taskbarSize() const
 {
-    const int size = taskbarGroup().readEntry("Size", 52);
-    return size == 40 || size == 64 ? size : 52;
+    return validTaskbarSize(taskbarGroup().readEntry("Size", 52));
 }
 
 void System::setTaskbarSize(int size)
 {
-    writeTaskbar("Size", size == 40 || size == 64 ? size : 52);
+    writeTaskbar("Size", validTaskbarSize(size));
     Q_EMIT taskbarSizeChanged();
 }
 

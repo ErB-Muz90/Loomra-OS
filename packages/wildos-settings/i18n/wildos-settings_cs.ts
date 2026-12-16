@@ -19955,10 +19955,6 @@
             <translation>Změnit velikost přetažením horního okraje</translation>
         </message>
         <message>
-            <source>Drag the taskbar's edge up or down and it settles on the nearest size</source>
-            <translation>Přetáhněte okraj hlavního panelu nahoru nebo dolů a ustálí se na nejbližší velikosti</translation>
-        </message>
-        <message>
             <source>Go smaller when it fills up</source>
             <translation>Zmenšit, když se zaplní</translation>
         </message>
@@ -20019,10 +20015,6 @@
             <translation>Změnit velikost přetažením vnitřního okraje</translation>
         </message>
         <message>
-            <source>Drag the taskbar's edge left or right and it settles on the nearest size</source>
-            <translation>Přetáhněte okraj hlavního panelu doleva nebo doprava a ustálí se na nejbližší velikosti</translation>
-        </message>
-        <message>
             <source>Show my taskbar on all displays</source>
             <translation>Zobrazit hlavní panel na všech displejích</translation>
         </message>
@@ -20053,6 +20045,18 @@
         <message>
             <source>The divider between Start and the app icons</source>
             <translation>Oddělovač mezi Start a ikonami aplikací</translation>
+        </message>
+        <message>
+            <source>Dragged to %1 px</source>
+            <translation>Přetaženo na %1 px</translation>
+        </message>
+        <message>
+            <source>Drag the taskbar's edge left or right to any width and it stays there</source>
+            <translation>Přetáhněte okraj hlavního panelu doleva nebo doprava na libovolnou šířku a panel ji zachová</translation>
+        </message>
+        <message>
+            <source>Drag the taskbar's edge up or down to any height and it stays there</source>
+            <translation>Přetáhněte okraj hlavního panelu nahoru nebo dolů na libovolnou výšku a panel ji zachová</translation>
         </message>
     </context>
     <context>

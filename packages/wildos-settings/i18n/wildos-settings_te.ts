@@ -19942,10 +19942,6 @@
             <translation>పై అంచును లాగి పరిమాణం మార్చు</translation>
         </message>
         <message>
-            <source>Drag the taskbar's edge up or down and it settles on the nearest size</source>
-            <translation>టాస్క్‌బార్ అంచును పైకి లేదా కిందికి లాగండి, అది దగ్గరి పరిమాణంలో స్థిరపడుతుంది</translation>
-        </message>
-        <message>
             <source>Go smaller when it fills up</source>
             <translation>నిండినప్పుడు చిన్నదిగా చేయి</translation>
         </message>
@@ -20006,10 +20002,6 @@
             <translation>లోపలి అంచును లాగి పరిమాణం మార్చు</translation>
         </message>
         <message>
-            <source>Drag the taskbar's edge left or right and it settles on the nearest size</source>
-            <translation>టాస్క్‌బార్ అంచును ఎడమకు లేదా కుడికి లాగండి, అది దగ్గరి పరిమాణంలో స్థిరపడుతుంది</translation>
-        </message>
-        <message>
             <source>Show my taskbar on all displays</source>
             <translation>నా టాస్క్‌బార్‌ను అన్ని డిస్‌ప్లేలలో చూపించు</translation>
         </message>
@@ -20040,6 +20032,18 @@
         <message>
             <source>The divider between Start and the app icons</source>
             <translation>స్టార్ట్, యాప్ చిహ్నాల మధ్య ఉన్న విభాజకం</translation>
+        </message>
+        <message>
+            <source>Dragged to %1 px</source>
+            <translation>%1 px వరకు లాగబడింది</translation>
+        </message>
+        <message>
+            <source>Drag the taskbar's edge left or right to any width and it stays there</source>
+            <translation>టాస్క్‌బార్ అంచును ఎడమకు లేదా కుడికి ఏ వెడల్పుకైనా లాగండి, అది అలాగే ఉంటుంది</translation>
+        </message>
+        <message>
+            <source>Drag the taskbar's edge up or down to any height and it stays there</source>
+            <translation>టాస్క్‌బార్ అంచును పైకి లేదా కిందికి ఏ ఎత్తుకైనా లాగండి, అది అలాగే ఉంటుంది</translation>
         </message>
     </context>
     <context>

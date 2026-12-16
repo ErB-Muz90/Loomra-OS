@@ -19942,10 +19942,6 @@
             <translation>Ändra storlek genom att dra i överkanten</translation>
         </message>
         <message>
-            <source>Drag the taskbar's edge up or down and it settles on the nearest size</source>
-            <translation>Dra aktivitetsfältets kant uppåt eller nedåt så lägger det sig på närmaste storlek</translation>
-        </message>
-        <message>
             <source>Go smaller when it fills up</source>
             <translation>Krymp när det blir fullt</translation>
         </message>
@@ -20006,10 +20002,6 @@
             <translation>Ändra storlek genom att dra i innerkanten</translation>
         </message>
         <message>
-            <source>Drag the taskbar's edge left or right and it settles on the nearest size</source>
-            <translation>Dra aktivitetsfältets kant åt vänster eller höger så lägger det sig på närmaste storlek</translation>
-        </message>
-        <message>
             <source>Show my taskbar on all displays</source>
             <translation>Visa aktivitetsfältet på alla skärmar</translation>
         </message>
@@ -20040,6 +20032,18 @@
         <message>
             <source>The divider between Start and the app icons</source>
             <translation>Avdelaren mellan Start och appikonerna</translation>
+        </message>
+        <message>
+            <source>Dragged to %1 px</source>
+            <translation>Draget till %1 px</translation>
+        </message>
+        <message>
+            <source>Drag the taskbar's edge left or right to any width and it stays there</source>
+            <translation>Dra aktivitetsfältets kant åt vänster eller höger till valfri bredd så stannar det där</translation>
+        </message>
+        <message>
+            <source>Drag the taskbar's edge up or down to any height and it stays there</source>
+            <translation>Dra aktivitetsfältets kant uppåt eller nedåt till valfri höjd så stannar det där</translation>
         </message>
     </context>
     <context>

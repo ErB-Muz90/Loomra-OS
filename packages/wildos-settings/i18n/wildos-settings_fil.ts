@@ -19942,10 +19942,6 @@
             <translation>Baguhin ang laki sa pag-drag ng itaas na gilid</translation>
         </message>
         <message>
-            <source>Drag the taskbar's edge up or down and it settles on the nearest size</source>
-            <translation>I-drag pataas o pababa ang gilid ng taskbar at lalapat ito sa pinakamalapit na laki</translation>
-        </message>
-        <message>
             <source>Go smaller when it fills up</source>
             <translation>Paliitin kapag napuno</translation>
         </message>
@@ -20006,10 +20002,6 @@
             <translation>Baguhin ang laki sa pag-drag ng panloob na gilid</translation>
         </message>
         <message>
-            <source>Drag the taskbar's edge left or right and it settles on the nearest size</source>
-            <translation>I-drag pakaliwa o pakanan ang gilid ng taskbar at lalapat ito sa pinakamalapit na laki</translation>
-        </message>
-        <message>
             <source>Show my taskbar on all displays</source>
             <translation>Ipakita ang aking taskbar sa lahat ng display</translation>
         </message>
@@ -20040,6 +20032,18 @@
         <message>
             <source>The divider between Start and the app icons</source>
             <translation>Ang divider sa pagitan ng Start at ng mga icon ng app</translation>
+        </message>
+        <message>
+            <source>Dragged to %1 px</source>
+            <translation>Na-drag sa %1 px</translation>
+        </message>
+        <message>
+            <source>Drag the taskbar's edge left or right to any width and it stays there</source>
+            <translation>I-drag pakaliwa o pakanan ang gilid ng taskbar sa anumang lapad at doon ito mananatili</translation>
+        </message>
+        <message>
+            <source>Drag the taskbar's edge up or down to any height and it stays there</source>
+            <translation>I-drag pataas o pababa ang gilid ng taskbar sa anumang taas at doon ito mananatili</translation>
         </message>
     </context>
     <context>

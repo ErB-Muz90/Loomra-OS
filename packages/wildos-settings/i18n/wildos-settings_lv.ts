@@ -19955,10 +19955,6 @@
             <translation>Mainīt izmēru, velkot augšējo malu</translation>
         </message>
         <message>
-            <source>Drag the taskbar's edge up or down and it settles on the nearest size</source>
-            <translation>Velciet uzdevumjoslas malu augšup vai lejup, un tā nostāsies tuvākajā izmērā</translation>
-        </message>
-        <message>
             <source>Go smaller when it fills up</source>
             <translation>Samazināt, kad tā piepildās</translation>
         </message>
@@ -20019,10 +20015,6 @@
             <translation>Mainīt izmēru, velkot iekšējo malu</translation>
         </message>
         <message>
-            <source>Drag the taskbar's edge left or right and it settles on the nearest size</source>
-            <translation>Velciet uzdevumjoslas malu pa kreisi vai pa labi, un tā nostāsies tuvākajā izmērā</translation>
-        </message>
-        <message>
             <source>Show my taskbar on all displays</source>
             <translation>Rādīt uzdevumjoslu visos displejos</translation>
         </message>
@@ -20053,6 +20045,18 @@
         <message>
             <source>The divider between Start and the app icons</source>
             <translation>Atdalītājs starp Sākt un programmu ikonām</translation>
+        </message>
+        <message>
+            <source>Dragged to %1 px</source>
+            <translation>Pievilkta līdz %1 px</translation>
+        </message>
+        <message>
+            <source>Drag the taskbar's edge left or right to any width and it stays there</source>
+            <translation>Velciet uzdevumjoslas malu pa kreisi vai pa labi līdz jebkuram platumam, un tā tāda paliks</translation>
+        </message>
+        <message>
+            <source>Drag the taskbar's edge up or down to any height and it stays there</source>
+            <translation>Velciet uzdevumjoslas malu augšup vai lejup līdz jebkuram augstumam, un tā tāda paliks</translation>
         </message>
     </context>
     <context>

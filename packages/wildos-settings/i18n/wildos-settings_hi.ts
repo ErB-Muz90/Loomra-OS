@@ -19942,10 +19942,6 @@
             <translation>ऊपरी किनारा खींचकर आकार बदलें</translation>
         </message>
         <message>
-            <source>Drag the taskbar's edge up or down and it settles on the nearest size</source>
-            <translation>टास्कबार का किनारा ऊपर या नीचे खींचें, वह सबसे नज़दीकी आकार पर टिक जाएगा</translation>
-        </message>
-        <message>
             <source>Go smaller when it fills up</source>
             <translation>भर जाने पर छोटा करें</translation>
         </message>
@@ -20006,10 +20002,6 @@
             <translation>अंदरूनी किनारा खींचकर आकार बदलें</translation>
         </message>
         <message>
-            <source>Drag the taskbar's edge left or right and it settles on the nearest size</source>
-            <translation>टास्कबार का किनारा बाएँ या दाएँ खींचें, वह सबसे नज़दीकी आकार पर टिक जाएगा</translation>
-        </message>
-        <message>
             <source>Show my taskbar on all displays</source>
             <translation>मेरा टास्कबार सभी डिस्प्ले पर दिखाएँ</translation>
         </message>
@@ -20040,6 +20032,18 @@
         <message>
             <source>The divider between Start and the app icons</source>
             <translation>स्टार्ट और ऐप आइकनों के बीच का विभाजक</translation>
+        </message>
+        <message>
+            <source>Dragged to %1 px</source>
+            <translation>%1 px तक खींचा गया</translation>
+        </message>
+        <message>
+            <source>Drag the taskbar's edge left or right to any width and it stays there</source>
+            <translation>टास्कबार का किनारा बाएँ या दाएँ किसी भी चौड़ाई तक खींचें, वह वहीं रहेगा</translation>
+        </message>
+        <message>
+            <source>Drag the taskbar's edge up or down to any height and it stays there</source>
+            <translation>टास्कबार का किनारा ऊपर या नीचे किसी भी ऊँचाई तक खींचें, वह वहीं रहेगा</translation>
         </message>
     </context>
     <context>

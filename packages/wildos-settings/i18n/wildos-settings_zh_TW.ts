@@ -19929,10 +19929,6 @@
             <translation>拖曳頂端邊緣來調整大小</translation>
         </message>
         <message>
-            <source>Drag the taskbar's edge up or down and it settles on the nearest size</source>
-            <translation>向上或向下拖曳工作列邊緣，它會停在最接近的大小</translation>
-        </message>
-        <message>
             <source>Go smaller when it fills up</source>
             <translation>滿了時縮小</translation>
         </message>
@@ -19993,10 +19989,6 @@
             <translation>拖曳內側邊緣來調整大小</translation>
         </message>
         <message>
-            <source>Drag the taskbar's edge left or right and it settles on the nearest size</source>
-            <translation>向左或向右拖曳工作列邊緣，它會停在最接近的大小</translation>
-        </message>
-        <message>
             <source>Show my taskbar on all displays</source>
             <translation>在所有顯示器上顯示工作列</translation>
         </message>
@@ -20027,6 +20019,18 @@
         <message>
             <source>The divider between Start and the app icons</source>
             <translation>「開始」和應用程式圖示之間的分隔線</translation>
+        </message>
+        <message>
+            <source>Dragged to %1 px</source>
+            <translation>已拖曳到 %1 像素</translation>
+        </message>
+        <message>
+            <source>Drag the taskbar's edge left or right to any width and it stays there</source>
+            <translation>向左或向右拖曳工作列邊緣到任意寬度，它會保持在那裡</translation>
+        </message>
+        <message>
+            <source>Drag the taskbar's edge up or down to any height and it stays there</source>
+            <translation>向上或向下拖曳工作列邊緣到任意高度，它會保持在那裡</translation>
         </message>
     </context>
     <context>

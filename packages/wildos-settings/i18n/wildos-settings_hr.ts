@@ -19955,10 +19955,6 @@
             <translation>Promijeni veličinu povlačenjem gornjeg ruba</translation>
         </message>
         <message>
-            <source>Drag the taskbar's edge up or down and it settles on the nearest size</source>
-            <translation>Povucite rub programske trake gore ili dolje i ona će se smjestiti na najbližu veličinu</translation>
-        </message>
-        <message>
             <source>Go smaller when it fills up</source>
             <translation>Smanji kad se popuni</translation>
         </message>
@@ -20019,10 +20015,6 @@
             <translation>Promijeni veličinu povlačenjem unutarnjeg ruba</translation>
         </message>
         <message>
-            <source>Drag the taskbar's edge left or right and it settles on the nearest size</source>
-            <translation>Povucite rub programske trake lijevo ili desno i ona će se smjestiti na najbližu veličinu</translation>
-        </message>
-        <message>
             <source>Show my taskbar on all displays</source>
             <translation>Prikaži programsku traku na svim zaslonima</translation>
         </message>
@@ -20053,6 +20045,18 @@
         <message>
             <source>The divider between Start and the app icons</source>
             <translation>Razdjelnik između Starta i ikona aplikacija</translation>
+        </message>
+        <message>
+            <source>Dragged to %1 px</source>
+            <translation>Povučeno na %1 px</translation>
+        </message>
+        <message>
+            <source>Drag the taskbar's edge left or right to any width and it stays there</source>
+            <translation>Povucite rub programske trake lijevo ili desno na bilo koju širinu i ona će tako ostati</translation>
+        </message>
+        <message>
+            <source>Drag the taskbar's edge up or down to any height and it stays there</source>
+            <translation>Povucite rub programske trake gore ili dolje na bilo koju visinu i ona će tako ostati</translation>
         </message>
     </context>
     <context>

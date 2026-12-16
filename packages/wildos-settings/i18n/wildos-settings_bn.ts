@@ -19942,10 +19942,6 @@
             <translation>উপরের কিনারা টেনে আকার বদলান</translation>
         </message>
         <message>
-            <source>Drag the taskbar's edge up or down and it settles on the nearest size</source>
-            <translation>টাস্কবারের কিনারা উপরে বা নিচে টানুন, এটি সবচেয়ে কাছের আকারে বসে যাবে</translation>
-        </message>
-        <message>
             <source>Go smaller when it fills up</source>
             <translation>ভরে গেলে ছোট হয়ে যাবে</translation>
         </message>
@@ -20006,10 +20002,6 @@
             <translation>ভেতরের কিনারা টেনে আকার বদলান</translation>
         </message>
         <message>
-            <source>Drag the taskbar's edge left or right and it settles on the nearest size</source>
-            <translation>টাস্কবারের কিনারা বামে বা ডানে টানুন, এটি সবচেয়ে কাছের আকারে বসে যাবে</translation>
-        </message>
-        <message>
             <source>Show my taskbar on all displays</source>
             <translation>সব ডিসপ্লেতে আমার টাস্কবার দেখান</translation>
         </message>
@@ -20040,6 +20032,18 @@
         <message>
             <source>The divider between Start and the app icons</source>
             <translation>স্টার্ট আর অ্যাপ আইকনের মাঝের বিভাজক</translation>
+        </message>
+        <message>
+            <source>Dragged to %1 px</source>
+            <translation>%1 px পর্যন্ত টানা হয়েছে</translation>
+        </message>
+        <message>
+            <source>Drag the taskbar's edge left or right to any width and it stays there</source>
+            <translation>টাস্কবারের কিনারা বাঁয়ে বা ডানে যেকোনো প্রস্থে টানুন, এটি সেখানেই থাকবে</translation>
+        </message>
+        <message>
+            <source>Drag the taskbar's edge up or down to any height and it stays there</source>
+            <translation>টাস্কবারের কিনারা উপরে বা নিচে যেকোনো উচ্চতায় টানুন, এটি সেখানেই থাকবে</translation>
         </message>
     </context>
     <context>

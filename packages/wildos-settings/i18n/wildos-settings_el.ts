@@ -19942,10 +19942,6 @@
             <translation>Αλλαγή μεγέθους με σύρσιμο του επάνω άκρου</translation>
         </message>
         <message>
-            <source>Drag the taskbar's edge up or down and it settles on the nearest size</source>
-            <translation>Σύρετε το άκρο της γραμμής εργασιών πάνω ή κάτω και θα σταθεί στο πλησιέστερο μέγεθος</translation>
-        </message>
-        <message>
             <source>Go smaller when it fills up</source>
             <translation>Σμίκρυνση όταν γεμίζει</translation>
         </message>
@@ -20006,10 +20002,6 @@
             <translation>Αλλαγή μεγέθους με σύρσιμο του εσωτερικού άκρου</translation>
         </message>
         <message>
-            <source>Drag the taskbar's edge left or right and it settles on the nearest size</source>
-            <translation>Σύρετε το άκρο της γραμμής εργασιών αριστερά ή δεξιά και θα σταθεί στο πλησιέστερο μέγεθος</translation>
-        </message>
-        <message>
             <source>Show my taskbar on all displays</source>
             <translation>Εμφάνιση της γραμμής εργασιών σε όλες τις οθόνες</translation>
         </message>
@@ -20040,6 +20032,18 @@
         <message>
             <source>The divider between Start and the app icons</source>
             <translation>Το διαχωριστικό ανάμεσα στην Έναρξη και τα εικονίδια των εφαρμογών</translation>
+        </message>
+        <message>
+            <source>Dragged to %1 px</source>
+            <translation>Σύρθηκε στα %1 px</translation>
+        </message>
+        <message>
+            <source>Drag the taskbar's edge left or right to any width and it stays there</source>
+            <translation>Σύρετε το άκρο της γραμμής εργασιών αριστερά ή δεξιά σε όποιο πλάτος θέλετε και θα μείνει εκεί</translation>
+        </message>
+        <message>
+            <source>Drag the taskbar's edge up or down to any height and it stays there</source>
+            <translation>Σύρετε το άκρο της γραμμής εργασιών πάνω ή κάτω σε όποιο ύψος θέλετε και θα μείνει εκεί</translation>
         </message>
     </context>
     <context>

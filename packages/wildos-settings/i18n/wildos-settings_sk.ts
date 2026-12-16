@@ -19955,10 +19955,6 @@
             <translation>Zmeniť veľkosť potiahnutím horného okraja</translation>
         </message>
         <message>
-            <source>Drag the taskbar's edge up or down and it settles on the nearest size</source>
-            <translation>Potiahnite okraj panela úloh nahor alebo nadol a ustáli sa na najbližšej veľkosti</translation>
-        </message>
-        <message>
             <source>Go smaller when it fills up</source>
             <translation>Zmenšiť, keď sa zaplní</translation>
         </message>
@@ -20019,10 +20015,6 @@
             <translation>Zmeniť veľkosť potiahnutím vnútorného okraja</translation>
         </message>
         <message>
-            <source>Drag the taskbar's edge left or right and it settles on the nearest size</source>
-            <translation>Potiahnite okraj panela úloh doľava alebo doprava a ustáli sa na najbližšej veľkosti</translation>
-        </message>
-        <message>
             <source>Show my taskbar on all displays</source>
             <translation>Zobraziť panel úloh na všetkých obrazovkách</translation>
         </message>
@@ -20053,6 +20045,18 @@
         <message>
             <source>The divider between Start and the app icons</source>
             <translation>Oddeľovač medzi Štartom a ikonami aplikácií</translation>
+        </message>
+        <message>
+            <source>Dragged to %1 px</source>
+            <translation>Potiahnuté na %1 px</translation>
+        </message>
+        <message>
+            <source>Drag the taskbar's edge left or right to any width and it stays there</source>
+            <translation>Potiahnite okraj panela úloh doľava alebo doprava na ľubovoľnú šírku a zostane taký</translation>
+        </message>
+        <message>
+            <source>Drag the taskbar's edge up or down to any height and it stays there</source>
+            <translation>Potiahnite okraj panela úloh nahor alebo nadol na ľubovoľnú výšku a zostane taký</translation>
         </message>
     </context>
     <context>

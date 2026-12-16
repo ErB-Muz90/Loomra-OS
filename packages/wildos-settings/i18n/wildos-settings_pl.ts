@@ -19955,10 +19955,6 @@
             <translation>Zmieniaj rozmiar, przeciągając górną krawędź</translation>
         </message>
         <message>
-            <source>Drag the taskbar's edge up or down and it settles on the nearest size</source>
-            <translation>Przeciągnij krawędź paska zadań w górę lub w dół, a dopasuje się do najbliższego rozmiaru</translation>
-        </message>
-        <message>
             <source>Go smaller when it fills up</source>
             <translation>Zmniejszaj, gdy się zapełni</translation>
         </message>
@@ -20019,10 +20015,6 @@
             <translation>Zmieniaj rozmiar, przeciągając wewnętrzną krawędź</translation>
         </message>
         <message>
-            <source>Drag the taskbar's edge left or right and it settles on the nearest size</source>
-            <translation>Przeciągnij krawędź paska zadań w lewo lub w prawo, a dopasuje się do najbliższego rozmiaru</translation>
-        </message>
-        <message>
             <source>Show my taskbar on all displays</source>
             <translation>Pokaż pasek zadań na wszystkich ekranach</translation>
         </message>
@@ -20053,6 +20045,18 @@
         <message>
             <source>The divider between Start and the app icons</source>
             <translation>Separator między Start a ikonami aplikacji</translation>
+        </message>
+        <message>
+            <source>Dragged to %1 px</source>
+            <translation>Przeciągnięto do %1 px</translation>
+        </message>
+        <message>
+            <source>Drag the taskbar's edge left or right to any width and it stays there</source>
+            <translation>Przeciągnij krawędź paska zadań w lewo lub w prawo na dowolną szerokość, a taka zostanie</translation>
+        </message>
+        <message>
+            <source>Drag the taskbar's edge up or down to any height and it stays there</source>
+            <translation>Przeciągnij krawędź paska zadań w górę lub w dół na dowolną wysokość, a taka zostanie</translation>
         </message>
     </context>
     <context>

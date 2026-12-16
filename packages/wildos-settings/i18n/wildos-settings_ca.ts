@@ -19942,10 +19942,6 @@
             <translation>Canvia la mida arrossegant la vora superior</translation>
         </message>
         <message>
-            <source>Drag the taskbar's edge up or down and it settles on the nearest size</source>
-            <translation>Arrossega la vora de la barra de tasques amunt o avall i s'ajustarà a la mida més propera</translation>
-        </message>
-        <message>
             <source>Go smaller when it fills up</source>
             <translation>Redueix la mida quan s'omple</translation>
         </message>
@@ -20006,10 +20002,6 @@
             <translation>Canvia la mida arrossegant la vora interior</translation>
         </message>
         <message>
-            <source>Drag the taskbar's edge left or right and it settles on the nearest size</source>
-            <translation>Arrossega la vora de la barra de tasques a l'esquerra o a la dreta i s'ajustarà a la mida més propera</translation>
-        </message>
-        <message>
             <source>Show my taskbar on all displays</source>
             <translation>Mostra la barra de tasques a totes les pantalles</translation>
         </message>
@@ -20040,6 +20032,18 @@
         <message>
             <source>The divider between Start and the app icons</source>
             <translation>El separador entre Inici i les icones de les aplicacions</translation>
+        </message>
+        <message>
+            <source>Dragged to %1 px</source>
+            <translation>Arrossegada a %1 px</translation>
+        </message>
+        <message>
+            <source>Drag the taskbar's edge left or right to any width and it stays there</source>
+            <translation>Arrossega la vora de la barra de tasques a l'esquerra o a la dreta fins a l'amplada que vulguis i s'hi quedarà</translation>
+        </message>
+        <message>
+            <source>Drag the taskbar's edge up or down to any height and it stays there</source>
+            <translation>Arrossega la vora de la barra de tasques amunt o avall fins a l'alçada que vulguis i s'hi quedarà</translation>
         </message>
     </context>
     <context>

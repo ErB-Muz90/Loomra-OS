@@ -19942,10 +19942,6 @@
             <translation>Formaat wijzigen door de bovenrand te slepen</translation>
         </message>
         <message>
-            <source>Drag the taskbar's edge up or down and it settles on the nearest size</source>
-            <translation>Sleep de rand van de taakbalk omhoog of omlaag en hij springt naar de dichtstbijzijnde grootte</translation>
-        </message>
-        <message>
             <source>Go smaller when it fills up</source>
             <translation>Verkleinen als hij vol raakt</translation>
         </message>
@@ -20006,10 +20002,6 @@
             <translation>Formaat wijzigen door de binnenrand te slepen</translation>
         </message>
         <message>
-            <source>Drag the taskbar's edge left or right and it settles on the nearest size</source>
-            <translation>Sleep de rand van de taakbalk naar links of rechts en hij springt naar de dichtstbijzijnde grootte</translation>
-        </message>
-        <message>
             <source>Show my taskbar on all displays</source>
             <translation>Mijn taakbalk op alle beeldschermen weergeven</translation>
         </message>
@@ -20040,6 +20032,18 @@
         <message>
             <source>The divider between Start and the app icons</source>
             <translation>De scheidingslijn tussen Start en de app-pictogrammen</translation>
+        </message>
+        <message>
+            <source>Dragged to %1 px</source>
+            <translation>Versleept naar %1 px</translation>
+        </message>
+        <message>
+            <source>Drag the taskbar's edge left or right to any width and it stays there</source>
+            <translation>Sleep de rand van de taakbalk naar links of rechts tot elke gewenste breedte en hij blijft zo</translation>
+        </message>
+        <message>
+            <source>Drag the taskbar's edge up or down to any height and it stays there</source>
+            <translation>Sleep de rand van de taakbalk omhoog of omlaag tot elke gewenste hoogte en hij blijft zo</translation>
         </message>
     </context>
     <context>

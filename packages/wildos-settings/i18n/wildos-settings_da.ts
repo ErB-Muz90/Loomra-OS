@@ -19942,10 +19942,6 @@
             <translation>Tilpas størrelsen ved at trække i den øverste kant</translation>
         </message>
         <message>
-            <source>Drag the taskbar's edge up or down and it settles on the nearest size</source>
-            <translation>Træk proceslinjens kant op eller ned, så lægger den sig på den nærmeste størrelse</translation>
-        </message>
-        <message>
             <source>Go smaller when it fills up</source>
             <translation>Gør den mindre, når den bliver fyldt</translation>
         </message>
@@ -20006,10 +20002,6 @@
             <translation>Tilpas størrelsen ved at trække i den indre kant</translation>
         </message>
         <message>
-            <source>Drag the taskbar's edge left or right and it settles on the nearest size</source>
-            <translation>Træk proceslinjens kant til venstre eller højre, så lægger den sig på den nærmeste størrelse</translation>
-        </message>
-        <message>
             <source>Show my taskbar on all displays</source>
             <translation>Vis min proceslinje på alle skærme</translation>
         </message>
@@ -20040,6 +20032,18 @@
         <message>
             <source>The divider between Start and the app icons</source>
             <translation>Skillelinjen mellem Start og appikonerne</translation>
+        </message>
+        <message>
+            <source>Dragged to %1 px</source>
+            <translation>Trukket til %1 px</translation>
+        </message>
+        <message>
+            <source>Drag the taskbar's edge left or right to any width and it stays there</source>
+            <translation>Træk proceslinjens kant til venstre eller højre til en hvilken som helst bredde, så bliver den der</translation>
+        </message>
+        <message>
+            <source>Drag the taskbar's edge up or down to any height and it stays there</source>
+            <translation>Træk proceslinjens kant op eller ned til en hvilken som helst højde, så bliver den der</translation>
         </message>
     </context>
     <context>

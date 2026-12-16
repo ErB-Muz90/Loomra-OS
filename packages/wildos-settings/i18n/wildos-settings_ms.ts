@@ -19929,10 +19929,6 @@
             <translation>Ubah saiz dengan menyeret tepi atasnya</translation>
         </message>
         <message>
-            <source>Drag the taskbar's edge up or down and it settles on the nearest size</source>
-            <translation>Seret tepi bar tugas ke atas atau ke bawah dan ia akan menetap pada saiz terdekat</translation>
-        </message>
-        <message>
             <source>Go smaller when it fills up</source>
             <translation>Kecilkan apabila penuh</translation>
         </message>
@@ -19993,10 +19989,6 @@
             <translation>Ubah saiz dengan menyeret tepi dalamnya</translation>
         </message>
         <message>
-            <source>Drag the taskbar's edge left or right and it settles on the nearest size</source>
-            <translation>Seret tepi bar tugas ke kiri atau ke kanan dan ia akan menetap pada saiz terdekat</translation>
-        </message>
-        <message>
             <source>Show my taskbar on all displays</source>
             <translation>Tunjukkan bar tugas saya pada semua paparan</translation>
         </message>
@@ -20027,6 +20019,18 @@
         <message>
             <source>The divider between Start and the app icons</source>
             <translation>Pembahagi antara Mula dan ikon apl</translation>
+        </message>
+        <message>
+            <source>Dragged to %1 px</source>
+            <translation>Diseret ke %1 px</translation>
+        </message>
+        <message>
+            <source>Drag the taskbar's edge left or right to any width and it stays there</source>
+            <translation>Seret tepi bar tugas ke kiri atau ke kanan ke mana-mana lebar dan ia kekal di situ</translation>
+        </message>
+        <message>
+            <source>Drag the taskbar's edge up or down to any height and it stays there</source>
+            <translation>Seret tepi bar tugas ke atas atau ke bawah ke mana-mana ketinggian dan ia kekal di situ</translation>
         </message>
     </context>
     <context>

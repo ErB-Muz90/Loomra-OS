@@ -19929,10 +19929,6 @@
             <translation>拖动顶部边缘调整大小</translation>
         </message>
         <message>
-            <source>Drag the taskbar's edge up or down and it settles on the nearest size</source>
-            <translation>向上或向下拖动任务栏边缘，它会停在最接近的大小</translation>
-        </message>
-        <message>
             <source>Go smaller when it fills up</source>
             <translation>占满时缩小</translation>
         </message>
@@ -19993,10 +19989,6 @@
             <translation>拖动内侧边缘调整大小</translation>
         </message>
         <message>
-            <source>Drag the taskbar's edge left or right and it settles on the nearest size</source>
-            <translation>向左或向右拖动任务栏边缘，它会停在最接近的大小</translation>
-        </message>
-        <message>
             <source>Show my taskbar on all displays</source>
             <translation>在所有显示器上显示任务栏</translation>
         </message>
@@ -20027,6 +20019,18 @@
         <message>
             <source>The divider between Start and the app icons</source>
             <translation>“开始”和应用图标之间的分隔线</translation>
+        </message>
+        <message>
+            <source>Dragged to %1 px</source>
+            <translation>已拖动到 %1 像素</translation>
+        </message>
+        <message>
+            <source>Drag the taskbar's edge left or right to any width and it stays there</source>
+            <translation>向左或向右拖动任务栏边缘到任意宽度，它会保持在那里</translation>
+        </message>
+        <message>
+            <source>Drag the taskbar's edge up or down to any height and it stays there</source>
+            <translation>向上或向下拖动任务栏边缘到任意高度，它会保持在那里</translation>
         </message>
     </context>
     <context>

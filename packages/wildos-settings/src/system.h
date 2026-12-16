@@ -80,8 +80,9 @@ class System : public QObject
     // away (wildosrc [Taskbar], which the panel in wildos-shell follows).
     Q_PROPERTY(bool taskbarShowDesktop READ taskbarShowDesktop WRITE setTaskbarShowDesktop NOTIFY taskbarShowDesktopChanged)
     Q_PROPERTY(bool taskbarPeek READ taskbarPeek WRITE setTaskbarPeek NOTIFY taskbarShowDesktopChanged)
-    // The taskbar's size (40, 52 or 64 px docked), whether dragging its top
-    // edge resizes it, and whether it drops a size while its apps don't fit
+    // The taskbar's size (40, 52 or 64 px docked, or 40 to 104 by dragging
+    // its edge), whether dragging its top edge resizes it, and whether it
+    // drops a size while its apps don't fit
     // (wildosrc [Taskbar] Size, EdgeResize, ShrinkWhenFull). The panel's
     // right-click menu and edge drag change the size too, so it follows the
     // file.

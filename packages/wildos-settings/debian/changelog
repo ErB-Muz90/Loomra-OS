@@ -1,3 +1,10 @@
+wildos-settings (0.1.222) trixie; urgency=medium
+
+  * Taskbar settings describe dragging the taskbar's edge to any size, and
+    show the size it was dragged to.
+
+ -- Wild OS Developers <dev@wildos.io>  Wed, 16 Dec 2026 14:11:29 +0000
+
 wildos-settings (0.1.221) trixie; urgency=medium
 
   * Personalisation has a Desktop icons page, like Windows' Desktop icon

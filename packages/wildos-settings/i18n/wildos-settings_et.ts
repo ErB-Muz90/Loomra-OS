@@ -19942,10 +19942,6 @@
             <translation>Muuda suurust ülemist serva lohistades</translation>
         </message>
         <message>
-            <source>Drag the taskbar's edge up or down and it settles on the nearest size</source>
-            <translation>Lohista tegumiriba serva üles või alla ja see jääb lähima suuruse peale</translation>
-        </message>
-        <message>
             <source>Go smaller when it fills up</source>
             <translation>Vähenda, kui see täitub</translation>
         </message>
@@ -20006,10 +20002,6 @@
             <translation>Muuda suurust sisemist serva lohistades</translation>
         </message>
         <message>
-            <source>Drag the taskbar's edge left or right and it settles on the nearest size</source>
-            <translation>Lohista tegumiriba serva vasakule või paremale ja see jääb lähima suuruse peale</translation>
-        </message>
-        <message>
             <source>Show my taskbar on all displays</source>
             <translation>Näita tegumiriba kõigil kuvaritel</translation>
         </message>
@@ -20040,6 +20032,18 @@
         <message>
             <source>The divider between Start and the app icons</source>
             <translation>Eraldusjoon Start-nupu ja rakenduste ikoonide vahel</translation>
+        </message>
+        <message>
+            <source>Dragged to %1 px</source>
+            <translation>Lohistatud %1 px peale</translation>
+        </message>
+        <message>
+            <source>Drag the taskbar's edge left or right to any width and it stays there</source>
+            <translation>Lohista tegumiriba serva vasakule või paremale mis tahes laiuseni ja see jääb selliseks</translation>
+        </message>
+        <message>
+            <source>Drag the taskbar's edge up or down to any height and it stays there</source>
+            <translation>Lohista tegumiriba serva üles või alla mis tahes kõrguseni ja see jääb selliseks</translation>
         </message>
     </context>
     <context>

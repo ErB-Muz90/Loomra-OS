@@ -15,9 +15,10 @@ namespace
 {
 constexpr int sizes[] = {TaskbarStyle::Small, TaskbarStyle::Standard, TaskbarStyle::Large};
 
+// One of the three sizes, or a height the edge was dragged to.
 int validSize(int size)
 {
-    return std::find(std::begin(sizes), std::end(sizes), size) != std::end(sizes) ? size : TaskbarStyle::Standard;
+    return size > 0 ? std::clamp(size, int(TaskbarStyle::Small), int(TaskbarStyle::Largest)) : int(TaskbarStyle::Standard);
 }
 }
 
@@ -162,11 +163,14 @@ void TaskbarStyle::updateShown()
         for (const qreal n : std::as_const(m_crowding)) {
             need = std::max(need, n);
         }
+        // The chosen size first, then each of the three below it.
+        QList<int> candidates = {m_size};
         for (int i = int(std::size(sizes)) - 1; i >= 0; --i) {
-            const int candidate = sizes[i];
-            if (candidate > m_size) {
-                continue;
+            if (sizes[i] < m_size) {
+                candidates.append(sizes[i]);
             }
+        }
+        for (const int candidate : std::as_const(candidates)) {
             shown = candidate;
             const qreal slack = candidate > m_shown ? 0.92 : 1.0;
             if (need * candidate / Standard <= slack) {
@@ -207,7 +211,7 @@ void TaskbarStyle::startDrag()
 void TaskbarStyle::dragTo(qreal height)
 {
     if (m_dragging) {
-        setHeight(std::clamp(height, qreal(DragMin), qreal(DragMax)));
+        setHeight(std::clamp(std::round(height), qreal(Small), qreal(Largest)));
     }
 }
 
@@ -218,7 +222,7 @@ void TaskbarStyle::endDrag()
     }
     m_dragging = false;
     Q_EMIT draggingChanged();
-    const int size = nearest(m_height);
+    const int size = int(std::lround(m_height));
     // A drag picks a size outright, so the bar shows it even if its apps
     // would have it smaller.
     m_crowding.clear();
@@ -263,17 +267,6 @@ QPointF TaskbarStyle::popupPosition(QQuickItem *item, qreal width, qreal height,
         return QPointF(along(localX, width, -scene.x(), windowWidth), windowHeight - scene.y() + gap);
     }
     return QPointF(along(localX, width, -scene.x(), windowWidth), -scene.y() - gap - height);
-}
-
-int TaskbarStyle::nearest(qreal height) const
-{
-    int best = Standard;
-    for (const int size : sizes) {
-        if (std::abs(size - height) < std::abs(best - height)) {
-            best = size;
-        }
-    }
-    return best;
 }
 
 QString TaskbarStyle::sizeName(int size) const

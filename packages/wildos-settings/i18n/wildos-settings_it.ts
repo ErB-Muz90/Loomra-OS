@@ -19942,10 +19942,6 @@
             <translation>Ridimensiona trascinando il bordo superiore</translation>
         </message>
         <message>
-            <source>Drag the taskbar's edge up or down and it settles on the nearest size</source>
-            <translation>Trascina il bordo della barra delle applicazioni verso l'alto o il basso e si fermerà sulla dimensione più vicina</translation>
-        </message>
-        <message>
             <source>Go smaller when it fills up</source>
             <translation>Rimpicciolisci quando è piena</translation>
         </message>
@@ -20006,10 +20002,6 @@
             <translation>Ridimensiona trascinando il bordo interno</translation>
         </message>
         <message>
-            <source>Drag the taskbar's edge left or right and it settles on the nearest size</source>
-            <translation>Trascina il bordo della barra delle applicazioni verso sinistra o destra e si fermerà sulla dimensione più vicina</translation>
-        </message>
-        <message>
             <source>Show my taskbar on all displays</source>
             <translation>Mostra la barra delle applicazioni su tutti gli schermi</translation>
         </message>
@@ -20040,6 +20032,18 @@
         <message>
             <source>The divider between Start and the app icons</source>
             <translation>Il divisore tra Start e le icone delle app</translation>
+        </message>
+        <message>
+            <source>Dragged to %1 px</source>
+            <translation>Trascinata a %1 px</translation>
+        </message>
+        <message>
+            <source>Drag the taskbar's edge left or right to any width and it stays there</source>
+            <translation>Trascina il bordo della barra delle applicazioni a sinistra o a destra fino alla larghezza che vuoi e resterà così</translation>
+        </message>
+        <message>
+            <source>Drag the taskbar's edge up or down to any height and it stays there</source>
+            <translation>Trascina il bordo della barra delle applicazioni verso l'alto o il basso fino all'altezza che vuoi e resterà così</translation>
         </message>
     </context>
     <context>

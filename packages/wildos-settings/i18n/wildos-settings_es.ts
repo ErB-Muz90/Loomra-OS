@@ -19942,10 +19942,6 @@
             <translation>Cambiar el tamaño arrastrando el borde superior</translation>
         </message>
         <message>
-            <source>Drag the taskbar's edge up or down and it settles on the nearest size</source>
-            <translation>Arrastra el borde de la barra de tareas hacia arriba o hacia abajo y se ajustará al tamaño más cercano</translation>
-        </message>
-        <message>
             <source>Go smaller when it fills up</source>
             <translation>Reducir cuando se llene</translation>
         </message>
@@ -20006,10 +20002,6 @@
             <translation>Cambiar el tamaño arrastrando el borde interior</translation>
         </message>
         <message>
-            <source>Drag the taskbar's edge left or right and it settles on the nearest size</source>
-            <translation>Arrastra el borde de la barra de tareas hacia la izquierda o hacia la derecha y se ajustará al tamaño más cercano</translation>
-        </message>
-        <message>
             <source>Show my taskbar on all displays</source>
             <translation>Mostrar la barra de tareas en todas las pantallas</translation>
         </message>
@@ -20040,6 +20032,18 @@
         <message>
             <source>The divider between Start and the app icons</source>
             <translation>El separador entre Inicio y los iconos de las aplicaciones</translation>
+        </message>
+        <message>
+            <source>Dragged to %1 px</source>
+            <translation>Arrastrada a %1 px</translation>
+        </message>
+        <message>
+            <source>Drag the taskbar's edge left or right to any width and it stays there</source>
+            <translation>Arrastra el borde de la barra de tareas a la izquierda o a la derecha hasta el ancho que quieras y se queda así</translation>
+        </message>
+        <message>
+            <source>Drag the taskbar's edge up or down to any height and it stays there</source>
+            <translation>Arrastra el borde de la barra de tareas hacia arriba o hacia abajo hasta la altura que quieras y se queda así</translation>
         </message>
     </context>
     <context>
