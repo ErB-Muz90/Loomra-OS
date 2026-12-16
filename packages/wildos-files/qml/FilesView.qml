@@ -804,7 +804,7 @@ Item {
         } else {
             entries.push({ text: qsTr("Connect"), icon: "cloud", run: () => PlacesModel.mount(udi) });
         }
-        entries.push({ text: qsTr("Remove"), icon: "delete", run: () => CloudDrives.removeDrive(udi) });
+        entries.push({ text: qsTr("Remove"), icon: "delete", run: () => { removeCloudDialog.udi = udi; removeCloudDialog.open(); } });
     }
 
     function privacyEntries() {
@@ -2134,6 +2134,30 @@ Item {
                     clearHistoryDialog.close();
                     Home.clearHistory();
                     Search.clearHistory();
+                }
+            }
+        ]
+    }
+
+    // As OneDrive's "Unlink this PC" asks first: the files stay in the cloud,
+    // but the sign-in and the copies kept on this PC go.
+    UI.Dialog {
+        id: removeCloudDialog
+        property string udi
+        title: qsTr("Remove this cloud drive?")
+        text: qsTr("Files will sign out of it and forget the copies kept on this PC. Everything stays in the cloud, and you can add the drive again at any time.")
+        onClosed: root.focusContent()
+        buttons: [
+            UI.Button {
+                text: qsTr("Cancel")
+                onClicked: removeCloudDialog.close()
+            },
+            UI.Button {
+                kind: "primary"
+                text: qsTr("Remove")
+                onClicked: {
+                    removeCloudDialog.close();
+                    CloudDrives.removeDrive(removeCloudDialog.udi);
                 }
             }
         ]

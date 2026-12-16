@@ -1,3 +1,43 @@
+wildos-files (0.1.54) trixie; urgency=medium
+
+  * Search uses the search index when indexing is on, so results come at
+    once and include words inside files. Elsewhere Search options > File
+    contents looks inside text, PDF, Word, Excel, PowerPoint and
+    OpenDocument files.
+  * Search understands kind:, date:, datemodified:, size:, ext:, type:,
+    name:, folderpath: and tags:, with AND, OR, NOT and "quoted phrases",
+    as File Explorer does. Search options fills them in, keeps recent
+    searches and opens the indexed locations in Settings.
+  * Places in the sidebar open out into a folder tree, with Expand to open
+    folder and Show all folders under View > Show.
+  * Gallery, under Home, shows every photo and video newest first by the
+    date taken, by month, with a timeline to jump through the years and a
+    Collection menu for the folders it shows.
+  * Give files tags, a star rating, a title and comments in the details
+    pane or Properties, several at once. Tags and Rating are columns that
+    sort and group, and search finds tags.
+  * Properties has a Security tab for who can open and change an item, a
+    Customise tab for a folder's template, picture and icon, and a Digital
+    Signatures tab for Windows programs and installers.
+  * A Preview pane (Alt+P) shows the selected picture, video, song, PDF,
+    text or Office document beside the files. Quick Look on Space shows
+    Office documents too.
+  * Compress to makes a ZIP, 7z or TAR file, with Additional options for
+    the rest.
+  * The right-click menu shows what other apps add, such as Set as
+    wallpaper.
+  * View > Show has Compact view, Navigation pane and Status bar.
+  * Drag a tab to reorder it, out of the window to give it a window of its
+    own, or onto another Files window. Tabs have Move tab to new window.
+  * Add a cloud drive, in This computer, puts OneDrive, Google Drive or
+    Dropbox in the sidebar as a folder every app can open. Files show
+    whether they are online only or on this PC, with Always keep on this
+    device and Free up space.
+  * Phones, cameras and other devices plugged in by USB show in This
+    computer.
+
+ -- Wild OS Developers <dev@wildos.io>  Wed, 16 Dec 2026 17:06:21 +0000
+
 wildos-files (0.1.53) trixie; urgency=medium
 
   * Column titles and values in the details view keep a gap from the lines

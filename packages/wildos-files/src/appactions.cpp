@@ -11,7 +11,9 @@ namespace
 {
 // Plugins whose entries Files already has in its own words: Archive's
 // compress and extract, Share, Send to device, and opening as an
-// administrator, which Files offers where a folder needs it. Those hidden
+// administrator, which Files offers where a folder needs it. Dolphin's
+// Move to new folder is left out because File Explorer has no such entry
+// and it shows even where nothing can be moved. Those hidden
 // for every KDE app (activities, tags, Forget and the like) are switched
 // off in /etc/xdg/kservicemenurc, which KIO reads itself.
 const QStringList &duplicates()
@@ -26,6 +28,7 @@ const QStringList &duplicates()
         QStringLiteral("tagsfileitemaction"),
         QStringLiteral("forgetfileitemaction"),
         QStringLiteral("kactivitymanagerd_fileitem_linking_plugin"),
+        QStringLiteral("movetonewfolderitemaction"),
     };
     return ids;
 }

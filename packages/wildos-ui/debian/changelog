@@ -1,3 +1,10 @@
+wildos-ui (0.1.57) trixie; urgency=medium
+
+  * Submenus can show an app's own icon, for the entries other apps add to
+    Files' right-click menu.
+
+ -- Wild OS Developers <dev@wildos.io>  Wed, 16 Dec 2026 17:06:21 +0000
+
 wildos-ui (0.1.56) trixie; urgency=medium
 
   * NoPopupResize: a panel widget's pop-up of one fixed size no longer
