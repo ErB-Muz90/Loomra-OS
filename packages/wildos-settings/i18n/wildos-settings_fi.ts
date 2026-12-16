@@ -17467,6 +17467,26 @@
             <source>The picture behind the clock</source>
             <translation>Kuva kellon takana</translation>
         </message>
+        <message>
+            <source>When the PC is idle</source>
+            <translation>Kun tietokonetta ei käytetä</translation>
+        </message>
+        <message>
+            <source>What comes on when the screen locks. Your password is still needed after the screen saver</source>
+            <translation>Mitä näytetään, kun näyttö lukittuu. Salasana tarvitaan yhä näytönsäästäjän jälkeen</translation>
+        </message>
+        <message>
+            <source>To choose the screen saver, turn one on in Personalisation &gt; Screen saver</source>
+            <translation>Jos haluat valita näytönsäästäjän, ota se ensin käyttöön kohdassa Mukauttaminen &gt; Näytönsäästäjä</translation>
+        </message>
+        <message>
+            <source>Show the lock screen</source>
+            <translation>Näytä lukitusnäyttö</translation>
+        </message>
+        <message>
+            <source>Show the screen saver</source>
+            <translation>Näytä näytönsäästäjä</translation>
+        </message>
     </context>
     <context>
         <name>ScreenSaverPage</name>

@@ -17480,6 +17480,26 @@
             <source>The picture behind the clock</source>
             <translation>Imaginea din spatele ceasului</translation>
         </message>
+        <message>
+            <source>When the PC is idle</source>
+            <translation>Când PC-ul nu este folosit</translation>
+        </message>
+        <message>
+            <source>What comes on when the screen locks. Your password is still needed after the screen saver</source>
+            <translation>Ce apare când ecranul se blochează. După economizorul de ecran, parola este în continuare necesară</translation>
+        </message>
+        <message>
+            <source>To choose the screen saver, turn one on in Personalisation &gt; Screen saver</source>
+            <translation>Pentru a alege economizorul de ecran, porniți unul din Personalizare &gt; Economizor de ecran</translation>
+        </message>
+        <message>
+            <source>Show the lock screen</source>
+            <translation>Afișează ecranul de blocare</translation>
+        </message>
+        <message>
+            <source>Show the screen saver</source>
+            <translation>Afișează economizorul de ecran</translation>
+        </message>
     </context>
     <context>
         <name>ScreenSaverPage</name>

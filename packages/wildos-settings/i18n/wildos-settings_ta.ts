@@ -17467,6 +17467,26 @@
             <source>The picture behind the clock</source>
             <translation>கடிகாரத்தின் பின்னணிப் படம்</translation>
         </message>
+        <message>
+            <source>When the PC is idle</source>
+            <translation>கணினி பயன்பாட்டில் இல்லாதபோது</translation>
+        </message>
+        <message>
+            <source>What comes on when the screen locks. Your password is still needed after the screen saver</source>
+            <translation>திரை பூட்டப்படும்போது எது காட்டப்படும். திரைக் காப்பானுக்குப் பிறகும் கடவுச்சொல் தேவை</translation>
+        </message>
+        <message>
+            <source>To choose the screen saver, turn one on in Personalisation &gt; Screen saver</source>
+            <translation>திரைக் காப்பானைத் தேர்வுசெய்ய, தனிப்பயனாக்கம் &gt; திரைக் காப்பான் என்பதில் ஒன்றை இயக்கவும்</translation>
+        </message>
+        <message>
+            <source>Show the lock screen</source>
+            <translation>பூட்டுத் திரையைக் காட்டு</translation>
+        </message>
+        <message>
+            <source>Show the screen saver</source>
+            <translation>திரைக் காப்பானைக் காட்டு</translation>
+        </message>
     </context>
     <context>
         <name>ScreenSaverPage</name>

@@ -17467,6 +17467,26 @@
             <source>The picture behind the clock</source>
             <translation>Bilden bakom klockan</translation>
         </message>
+        <message>
+            <source>When the PC is idle</source>
+            <translation>När datorn inte används</translation>
+        </message>
+        <message>
+            <source>What comes on when the screen locks. Your password is still needed after the screen saver</source>
+            <translation>Det som visas när skärmen låses. Lösenordet behövs fortfarande efter skärmsläckaren</translation>
+        </message>
+        <message>
+            <source>To choose the screen saver, turn one on in Personalisation &gt; Screen saver</source>
+            <translation>Slå på en skärmsläckare under Anpassning &gt; Skärmsläckare för att kunna välja den</translation>
+        </message>
+        <message>
+            <source>Show the lock screen</source>
+            <translation>Visa låsskärmen</translation>
+        </message>
+        <message>
+            <source>Show the screen saver</source>
+            <translation>Visa skärmsläckaren</translation>
+        </message>
     </context>
     <context>
         <name>ScreenSaverPage</name>

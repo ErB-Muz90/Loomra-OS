@@ -17454,6 +17454,26 @@
             <source>The picture behind the clock</source>
             <translation>시계 뒤에 표시되는 사진</translation>
         </message>
+        <message>
+            <source>When the PC is idle</source>
+            <translation>PC를 사용하지 않을 때</translation>
+        </message>
+        <message>
+            <source>What comes on when the screen locks. Your password is still needed after the screen saver</source>
+            <translation>화면이 잠길 때 표시할 항목입니다. 화면 보호기 후에도 암호가 필요합니다</translation>
+        </message>
+        <message>
+            <source>To choose the screen saver, turn one on in Personalisation &gt; Screen saver</source>
+            <translation>화면 보호기를 선택하려면 개인 설정 &gt; 화면 보호기에서 먼저 켜세요</translation>
+        </message>
+        <message>
+            <source>Show the lock screen</source>
+            <translation>잠금 화면 표시</translation>
+        </message>
+        <message>
+            <source>Show the screen saver</source>
+            <translation>화면 보호기 표시</translation>
+        </message>
     </context>
     <context>
         <name>ScreenSaverPage</name>

@@ -17454,6 +17454,26 @@
             <source>The picture behind the clock</source>
             <translation>ภาพที่อยู่หลังนาฬิกา</translation>
         </message>
+        <message>
+            <source>When the PC is idle</source>
+            <translation>เมื่อไม่ได้ใช้พีซี</translation>
+        </message>
+        <message>
+            <source>What comes on when the screen locks. Your password is still needed after the screen saver</source>
+            <translation>สิ่งที่จะแสดงเมื่อหน้าจอล็อก หลังโปรแกรมรักษาหน้าจอยังต้องใช้รหัสผ่านอยู่</translation>
+        </message>
+        <message>
+            <source>To choose the screen saver, turn one on in Personalisation &gt; Screen saver</source>
+            <translation>หากต้องการเลือกโปรแกรมรักษาหน้าจอ ให้เปิดใช้ที่ การปรับแต่งในแบบของคุณ &gt; โปรแกรมรักษาหน้าจอ</translation>
+        </message>
+        <message>
+            <source>Show the lock screen</source>
+            <translation>แสดงหน้าจอล็อก</translation>
+        </message>
+        <message>
+            <source>Show the screen saver</source>
+            <translation>แสดงโปรแกรมรักษาหน้าจอ</translation>
+        </message>
     </context>
     <context>
         <name>ScreenSaverPage</name>

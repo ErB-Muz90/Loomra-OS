@@ -17467,6 +17467,26 @@
             <source>The picture behind the clock</source>
             <translation>La imatge darrere del rellotge</translation>
         </message>
+        <message>
+            <source>When the PC is idle</source>
+            <translation>Quan l'ordinador està inactiu</translation>
+        </message>
+        <message>
+            <source>What comes on when the screen locks. Your password is still needed after the screen saver</source>
+            <translation>Què apareix quan es bloqueja la pantalla. Després de l'estalvi de pantalla, encara cal la contrasenya</translation>
+        </message>
+        <message>
+            <source>To choose the screen saver, turn one on in Personalisation &gt; Screen saver</source>
+            <translation>Per triar l'estalvi de pantalla, activa'n un a Personalització &gt; Estalvi de pantalla</translation>
+        </message>
+        <message>
+            <source>Show the lock screen</source>
+            <translation>Mostra la pantalla de bloqueig</translation>
+        </message>
+        <message>
+            <source>Show the screen saver</source>
+            <translation>Mostra l'estalvi de pantalla</translation>
+        </message>
     </context>
     <context>
         <name>ScreenSaverPage</name>

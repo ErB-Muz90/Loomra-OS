@@ -17467,6 +17467,26 @@
             <source>The picture behind the clock</source>
             <translation>A imagem por trás do relógio</translation>
         </message>
+        <message>
+            <source>When the PC is idle</source>
+            <translation>Quando o PC está inativo</translation>
+        </message>
+        <message>
+            <source>What comes on when the screen locks. Your password is still needed after the screen saver</source>
+            <translation>O que aparece quando o ecrã é bloqueado. Depois da proteção de ecrã, a palavra-passe continua a ser pedida</translation>
+        </message>
+        <message>
+            <source>To choose the screen saver, turn one on in Personalisation &gt; Screen saver</source>
+            <translation>Para escolher a proteção de ecrã, ative uma em Personalização &gt; Proteção de ecrã</translation>
+        </message>
+        <message>
+            <source>Show the lock screen</source>
+            <translation>Mostrar o ecrã de bloqueio</translation>
+        </message>
+        <message>
+            <source>Show the screen saver</source>
+            <translation>Mostrar a proteção de ecrã</translation>
+        </message>
     </context>
     <context>
         <name>ScreenSaverPage</name>

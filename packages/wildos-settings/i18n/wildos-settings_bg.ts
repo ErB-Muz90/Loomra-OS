@@ -17467,6 +17467,26 @@
             <source>The picture behind the clock</source>
             <translation>Картината зад часовника</translation>
         </message>
+        <message>
+            <source>When the PC is idle</source>
+            <translation>Когато компютърът не се използва</translation>
+        </message>
+        <message>
+            <source>What comes on when the screen locks. Your password is still needed after the screen saver</source>
+            <translation>Какво се показва, когато екранът се заключи. След скрийнсейвъра паролата пак се иска</translation>
+        </message>
+        <message>
+            <source>To choose the screen saver, turn one on in Personalisation &gt; Screen saver</source>
+            <translation>За да изберете скрийнсейвър, първо включете такъв в Персонализиране &gt; Скрийнсейвър</translation>
+        </message>
+        <message>
+            <source>Show the lock screen</source>
+            <translation>Показване на заключения екран</translation>
+        </message>
+        <message>
+            <source>Show the screen saver</source>
+            <translation>Показване на скрийнсейвъра</translation>
+        </message>
     </context>
     <context>
         <name>ScreenSaverPage</name>

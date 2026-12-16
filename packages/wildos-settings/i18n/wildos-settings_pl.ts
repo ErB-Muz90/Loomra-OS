@@ -17480,6 +17480,26 @@
             <source>The picture behind the clock</source>
             <translation>Obraz za zegarem</translation>
         </message>
+        <message>
+            <source>When the PC is idle</source>
+            <translation>Gdy komputer jest bezczynny</translation>
+        </message>
+        <message>
+            <source>What comes on when the screen locks. Your password is still needed after the screen saver</source>
+            <translation>Co pojawia się po zablokowaniu ekranu. Po wygaszaczu ekranu hasło nadal jest potrzebne</translation>
+        </message>
+        <message>
+            <source>To choose the screen saver, turn one on in Personalisation &gt; Screen saver</source>
+            <translation>Aby wybrać wygaszacz ekranu, włącz go w Personalizacja &gt; Wygaszacz ekranu</translation>
+        </message>
+        <message>
+            <source>Show the lock screen</source>
+            <translation>Pokaż ekran blokady</translation>
+        </message>
+        <message>
+            <source>Show the screen saver</source>
+            <translation>Pokaż wygaszacz ekranu</translation>
+        </message>
     </context>
     <context>
         <name>ScreenSaverPage</name>

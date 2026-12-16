@@ -17454,6 +17454,26 @@
             <source>The picture behind the clock</source>
             <translation>Saatin arkasındaki resim</translation>
         </message>
+        <message>
+            <source>When the PC is idle</source>
+            <translation>Bilgisayar boştayken</translation>
+        </message>
+        <message>
+            <source>What comes on when the screen locks. Your password is still needed after the screen saver</source>
+            <translation>Ekran kilitlendiğinde ne görüneceği. Ekran koruyucudan sonra parola yine gerekir</translation>
+        </message>
+        <message>
+            <source>To choose the screen saver, turn one on in Personalisation &gt; Screen saver</source>
+            <translation>Ekran koruyucuyu seçmek için Kişiselleştirme &gt; Ekran koruyucu bölümünden birini açın</translation>
+        </message>
+        <message>
+            <source>Show the lock screen</source>
+            <translation>Kilit ekranını göster</translation>
+        </message>
+        <message>
+            <source>Show the screen saver</source>
+            <translation>Ekran koruyucuyu göster</translation>
+        </message>
     </context>
     <context>
         <name>ScreenSaverPage</name>

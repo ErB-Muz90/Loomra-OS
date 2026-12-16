@@ -17467,6 +17467,26 @@
             <source>The picture behind the clock</source>
             <translation>L'image derrière l'horloge</translation>
         </message>
+        <message>
+            <source>When the PC is idle</source>
+            <translation>Quand le PC est inactif</translation>
+        </message>
+        <message>
+            <source>What comes on when the screen locks. Your password is still needed after the screen saver</source>
+            <translation>Ce qui s'affiche quand l'écran se verrouille. Le mot de passe reste demandé après l'économiseur d'écran</translation>
+        </message>
+        <message>
+            <source>To choose the screen saver, turn one on in Personalisation &gt; Screen saver</source>
+            <translation>Pour choisir l'économiseur d'écran, activez-en un dans Personnalisation &gt; Économiseur d'écran</translation>
+        </message>
+        <message>
+            <source>Show the lock screen</source>
+            <translation>Afficher l'écran de verrouillage</translation>
+        </message>
+        <message>
+            <source>Show the screen saver</source>
+            <translation>Afficher l'économiseur d'écran</translation>
+        </message>
     </context>
     <context>
         <name>ScreenSaverPage</name>

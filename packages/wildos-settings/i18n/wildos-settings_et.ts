@@ -17467,6 +17467,26 @@
             <source>The picture behind the clock</source>
             <translation>Kella taga olev pilt</translation>
         </message>
+        <message>
+            <source>When the PC is idle</source>
+            <translation>Kui arvutit ei kasutata</translation>
+        </message>
+        <message>
+            <source>What comes on when the screen locks. Your password is still needed after the screen saver</source>
+            <translation>Mis ilmub, kui ekraan lukustub. Pärast ekraanisäästjat on parool ikka vaja</translation>
+        </message>
+        <message>
+            <source>To choose the screen saver, turn one on in Personalisation &gt; Screen saver</source>
+            <translation>Ekraanisäästja valimiseks lülitage see sisse jaotises Isikupärastamine &gt; Ekraanisäästja</translation>
+        </message>
+        <message>
+            <source>Show the lock screen</source>
+            <translation>Kuva lukustuskuva</translation>
+        </message>
+        <message>
+            <source>Show the screen saver</source>
+            <translation>Kuva ekraanisäästja</translation>
+        </message>
     </context>
     <context>
         <name>ScreenSaverPage</name>

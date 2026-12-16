@@ -1,3 +1,10 @@
+wildos-settings (0.1.213) trixie; urgency=medium
+
+  * Screen lock has "When the PC is idle": show the lock screen, or the
+    screen saver as soon as the screen locks.
+
+ -- Wild OS Developers <dev@wildos.io>  Wed, 16 Dec 2026 09:30:00 +0000
+
 wildos-settings (0.1.212) trixie; urgency=medium
 
   * Settings > Privacy and security > App permissions > Location lists

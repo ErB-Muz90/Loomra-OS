@@ -92,6 +92,18 @@ void ScreenSaverSettings::setAskPassword(bool on)
     }
 }
 
+bool ScreenSaverSettings::onLock() const
+{
+    return group().readEntry("OnLock", false);
+}
+
+void ScreenSaverSettings::setOnLock(bool on)
+{
+    if (on != onLock()) {
+        write("OnLock", on);
+    }
+}
+
 QVariantMap ScreenSaverSettings::options(const QString &saver) const
 {
     QVariantMap out;

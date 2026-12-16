@@ -17454,6 +17454,26 @@
             <source>The picture behind the clock</source>
             <translation>時計の背景の画像</translation>
         </message>
+        <message>
+            <source>When the PC is idle</source>
+            <translation>PC を使っていないとき</translation>
+        </message>
+        <message>
+            <source>What comes on when the screen locks. Your password is still needed after the screen saver</source>
+            <translation>画面がロックされたときに表示するもの。スクリーン セーバーの後もパスワードは必要です</translation>
+        </message>
+        <message>
+            <source>To choose the screen saver, turn one on in Personalisation &gt; Screen saver</source>
+            <translation>スクリーン セーバーを選ぶには、個人用設定 &gt; スクリーン セーバーでオンにしてください</translation>
+        </message>
+        <message>
+            <source>Show the lock screen</source>
+            <translation>ロック画面を表示</translation>
+        </message>
+        <message>
+            <source>Show the screen saver</source>
+            <translation>スクリーン セーバーを表示</translation>
+        </message>
     </context>
     <context>
         <name>ScreenSaverPage</name>

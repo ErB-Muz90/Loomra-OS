@@ -17454,6 +17454,26 @@
             <source>The picture behind the clock</source>
             <translation>Az óra mögötti kép</translation>
         </message>
+        <message>
+            <source>When the PC is idle</source>
+            <translation>Amikor a gép tétlen</translation>
+        </message>
+        <message>
+            <source>What comes on when the screen locks. Your password is still needed after the screen saver</source>
+            <translation>Mi jelenjen meg, amikor a képernyő zárolódik. A képernyővédő után továbbra is kell a jelszó</translation>
+        </message>
+        <message>
+            <source>To choose the screen saver, turn one on in Personalisation &gt; Screen saver</source>
+            <translation>A képernyővédő választásához előbb kapcsoljon be egyet a Testreszabás &gt; Képernyővédő részen</translation>
+        </message>
+        <message>
+            <source>Show the lock screen</source>
+            <translation>Zárolási képernyő megjelenítése</translation>
+        </message>
+        <message>
+            <source>Show the screen saver</source>
+            <translation>Képernyővédő megjelenítése</translation>
+        </message>
     </context>
     <context>
         <name>ScreenSaverPage</name>

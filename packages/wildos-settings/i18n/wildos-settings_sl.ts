@@ -17493,6 +17493,26 @@
             <source>The picture behind the clock</source>
             <translation>Slika za uro</translation>
         </message>
+        <message>
+            <source>When the PC is idle</source>
+            <translation>Ko računalnik ni v uporabi</translation>
+        </message>
+        <message>
+            <source>What comes on when the screen locks. Your password is still needed after the screen saver</source>
+            <translation>Kaj se prikaže, ko se zaslon zaklene. Po ohranjevalniku zaslona je geslo še vedno potrebno</translation>
+        </message>
+        <message>
+            <source>To choose the screen saver, turn one on in Personalisation &gt; Screen saver</source>
+            <translation>Če želite izbrati ohranjevalnik zaslona, ga vklopite v Prilagajanje &gt; Ohranjevalnik zaslona</translation>
+        </message>
+        <message>
+            <source>Show the lock screen</source>
+            <translation>Pokaži zaklenjeni zaslon</translation>
+        </message>
+        <message>
+            <source>Show the screen saver</source>
+            <translation>Pokaži ohranjevalnik zaslona</translation>
+        </message>
     </context>
     <context>
         <name>ScreenSaverPage</name>

@@ -17454,6 +17454,26 @@
             <source>The picture behind the clock</source>
             <translation>時鐘後方的圖片</translation>
         </message>
+        <message>
+            <source>When the PC is idle</source>
+            <translation>電腦閒置時</translation>
+        </message>
+        <message>
+            <source>What comes on when the screen locks. Your password is still needed after the screen saver</source>
+            <translation>螢幕鎖定時顯示的內容。螢幕保護程式結束後仍需輸入密碼</translation>
+        </message>
+        <message>
+            <source>To choose the screen saver, turn one on in Personalisation &gt; Screen saver</source>
+            <translation>若要選擇螢幕保護程式，請先在「個人化 &gt; 螢幕保護程式」中開啟一個</translation>
+        </message>
+        <message>
+            <source>Show the lock screen</source>
+            <translation>顯示鎖定畫面</translation>
+        </message>
+        <message>
+            <source>Show the screen saver</source>
+            <translation>顯示螢幕保護程式</translation>
+        </message>
     </context>
     <context>
         <name>ScreenSaverPage</name>

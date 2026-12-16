@@ -17480,6 +17480,26 @@
             <source>The picture behind the clock</source>
             <translation>Attēls aiz pulksteņa</translation>
         </message>
+        <message>
+            <source>When the PC is idle</source>
+            <translation>Kad dators netiek lietots</translation>
+        </message>
+        <message>
+            <source>What comes on when the screen locks. Your password is still needed after the screen saver</source>
+            <translation>Kas parādās, kad ekrāns tiek bloķēts. Pēc ekrānsaudzētāja parole joprojām ir vajadzīga</translation>
+        </message>
+        <message>
+            <source>To choose the screen saver, turn one on in Personalisation &gt; Screen saver</source>
+            <translation>Lai izvēlētos ekrānsaudzētāju, ieslēdziet to sadaļā Personalizēšana &gt; Ekrānsaudzētājs</translation>
+        </message>
+        <message>
+            <source>Show the lock screen</source>
+            <translation>Rādīt bloķēšanas ekrānu</translation>
+        </message>
+        <message>
+            <source>Show the screen saver</source>
+            <translation>Rādīt ekrānsaudzētāju</translation>
+        </message>
     </context>
     <context>
         <name>ScreenSaverPage</name>

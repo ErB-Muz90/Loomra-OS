@@ -17467,6 +17467,26 @@
             <source>The picture behind the clock</source>
             <translation>Ang larawan sa likod ng orasan</translation>
         </message>
+        <message>
+            <source>When the PC is idle</source>
+            <translation>Kapag hindi ginagamit ang PC</translation>
+        </message>
+        <message>
+            <source>What comes on when the screen locks. Your password is still needed after the screen saver</source>
+            <translation>Ang lalabas kapag nag-lock ang screen. Kailangan pa rin ang password pagkatapos ng screen saver</translation>
+        </message>
+        <message>
+            <source>To choose the screen saver, turn one on in Personalisation &gt; Screen saver</source>
+            <translation>Para mapili ang screen saver, i-on muna ang isa sa Pag-personalize &gt; Screen saver</translation>
+        </message>
+        <message>
+            <source>Show the lock screen</source>
+            <translation>Ipakita ang lock screen</translation>
+        </message>
+        <message>
+            <source>Show the screen saver</source>
+            <translation>Ipakita ang screen saver</translation>
+        </message>
     </context>
     <context>
         <name>ScreenSaverPage</name>

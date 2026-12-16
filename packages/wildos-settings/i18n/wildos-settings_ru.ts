@@ -17480,6 +17480,26 @@
             <source>The picture behind the clock</source>
             <translation>Изображение за часами</translation>
         </message>
+        <message>
+            <source>When the PC is idle</source>
+            <translation>Когда компьютер не используется</translation>
+        </message>
+        <message>
+            <source>What comes on when the screen locks. Your password is still needed after the screen saver</source>
+            <translation>Что появляется, когда экран блокируется. После заставки пароль всё равно нужен</translation>
+        </message>
+        <message>
+            <source>To choose the screen saver, turn one on in Personalisation &gt; Screen saver</source>
+            <translation>Чтобы выбрать заставку, включите её в разделе Персонализация &gt; Заставка</translation>
+        </message>
+        <message>
+            <source>Show the lock screen</source>
+            <translation>Показывать экран блокировки</translation>
+        </message>
+        <message>
+            <source>Show the screen saver</source>
+            <translation>Показывать заставку</translation>
+        </message>
     </context>
     <context>
         <name>ScreenSaverPage</name>

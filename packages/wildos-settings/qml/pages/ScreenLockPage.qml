@@ -1,11 +1,13 @@
 import QtQuick
 import QtQuick.Layouts
 import WildOS.Settings
+import WildOS.ScreenSavers as Savers
 import WildOS.UI as UI
 
 // Screen lock: when the screen locks by itself and when the password is
 // asked for. These are the screen locker's own settings (kscreenlockerrc),
-// which it rereads when told to.
+// which it rereads when told to. Whether the screen saver comes on over the
+// lock screen straight away is the saver's own (wildosrc [ScreenSaver]).
 PageScroll {
     id: page
 
@@ -14,6 +16,7 @@ PageScroll {
     readonly property int timeout: { revision; return System.config("kscreenlockerrc", "Daemon", "Timeout", 5); }
     readonly property bool lockOnResume: { revision; return System.config("kscreenlockerrc", "Daemon", "LockOnResume", true); }
     readonly property int grace: { revision; return System.config("kscreenlockerrc", "Daemon", "LockGrace", 5); }
+    readonly property var saver: Savers.ScreenSaverSettings
 
     function set(key, value) {
         System.setConfig("kscreenlockerrc", "Daemon", key, value);
@@ -49,6 +52,29 @@ PageScroll {
                             page.set("Timeout", value);
                         }
                     }
+                }
+            }
+
+            // The screen saver over the lock screen as soon as it locks, or
+            // the lock screen on its own. Only with a screen saver turned on
+            // in Personalisation; the lock still happens underneath.
+            UI.SettingRow {
+                title: qsTr("When the PC is idle")
+                description: page.saver.enabled
+                    ? qsTr("What comes on when the screen locks. Your password is still needed after the screen saver")
+                    : qsTr("To choose the screen saver, turn one on in Personalisation > Screen saver")
+                enabled: page.saver.enabled
+
+                UI.ComboBox {
+                    anchors.verticalCenter: parent.verticalCenter
+                    Accessible.name: qsTr("When the PC is idle")
+                    model: [
+                        { value: false, text: qsTr("Show the lock screen") },
+                        { value: true, text: qsTr("Show the screen saver") }
+                    ]
+                    readonly property bool choice: page.saver.enabled && page.saver.onLock
+                    currentIndex: choice ? 1 : 0
+                    onActivated: index => page.saver.onLock = model[index].value
                 }
             }
 

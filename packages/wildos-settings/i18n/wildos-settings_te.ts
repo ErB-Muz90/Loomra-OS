@@ -17467,6 +17467,26 @@
             <source>The picture behind the clock</source>
             <translation>గడియారం వెనుక ఉన్న చిత్రం</translation>
         </message>
+        <message>
+            <source>When the PC is idle</source>
+            <translation>పీసీ ఉపయోగంలో లేనప్పుడు</translation>
+        </message>
+        <message>
+            <source>What comes on when the screen locks. Your password is still needed after the screen saver</source>
+            <translation>స్క్రీన్ లాక్ అయినప్పుడు ఏమి కనిపించాలి. స్క్రీన్ సేవర్ తర్వాత కూడా పాస్‌వర్డ్ అవసరం</translation>
+        </message>
+        <message>
+            <source>To choose the screen saver, turn one on in Personalisation &gt; Screen saver</source>
+            <translation>స్క్రీన్ సేవర్‌ను ఎంచుకోవడానికి, వ్యక్తిగతీకరణ &gt; స్క్రీన్ సేవర్‌లో ఒకదాన్ని ఆన్ చేయండి</translation>
+        </message>
+        <message>
+            <source>Show the lock screen</source>
+            <translation>లాక్ స్క్రీన్ చూపించు</translation>
+        </message>
+        <message>
+            <source>Show the screen saver</source>
+            <translation>స్క్రీన్ సేవర్ చూపించు</translation>
+        </message>
     </context>
     <context>
         <name>ScreenSaverPage</name>

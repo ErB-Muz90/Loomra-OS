@@ -17480,6 +17480,26 @@
             <source>The picture behind the clock</source>
             <translation>Slika iza sata</translation>
         </message>
+        <message>
+            <source>When the PC is idle</source>
+            <translation>Kad se računalo ne koristi</translation>
+        </message>
+        <message>
+            <source>What comes on when the screen locks. Your password is still needed after the screen saver</source>
+            <translation>Što se prikazuje kad se zaslon zaključa. Nakon čuvara zaslona lozinka je i dalje potrebna</translation>
+        </message>
+        <message>
+            <source>To choose the screen saver, turn one on in Personalisation &gt; Screen saver</source>
+            <translation>Da biste odabrali čuvar zaslona, uključite ga u Personalizacija &gt; Čuvar zaslona</translation>
+        </message>
+        <message>
+            <source>Show the lock screen</source>
+            <translation>Prikaži zaključani zaslon</translation>
+        </message>
+        <message>
+            <source>Show the screen saver</source>
+            <translation>Prikaži čuvar zaslona</translation>
+        </message>
     </context>
     <context>
         <name>ScreenSaverPage</name>

@@ -17467,6 +17467,26 @@
             <source>The picture behind the clock</source>
             <translation>Η εικόνα πίσω από το ρολόι</translation>
         </message>
+        <message>
+            <source>When the PC is idle</source>
+            <translation>Όταν ο υπολογιστής είναι αδρανής</translation>
+        </message>
+        <message>
+            <source>What comes on when the screen locks. Your password is still needed after the screen saver</source>
+            <translation>Τι εμφανίζεται όταν κλειδώνει η οθόνη. Μετά την προφύλαξη οθόνης ο κωδικός πρόσβασης εξακολουθεί να χρειάζεται</translation>
+        </message>
+        <message>
+            <source>To choose the screen saver, turn one on in Personalisation &gt; Screen saver</source>
+            <translation>Για να επιλέξετε την προφύλαξη οθόνης, ενεργοποιήστε μία στην Εξατομίκευση &gt; Προφύλαξη οθόνης</translation>
+        </message>
+        <message>
+            <source>Show the lock screen</source>
+            <translation>Εμφάνιση της οθόνης κλειδώματος</translation>
+        </message>
+        <message>
+            <source>Show the screen saver</source>
+            <translation>Εμφάνιση της προφύλαξης οθόνης</translation>
+        </message>
     </context>
     <context>
         <name>ScreenSaverPage</name>

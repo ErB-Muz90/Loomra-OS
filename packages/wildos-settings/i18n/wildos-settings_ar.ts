@@ -17519,6 +17519,26 @@
             <source>The picture behind the clock</source>
             <translation>الصورة خلف الساعة</translation>
         </message>
+        <message>
+            <source>When the PC is idle</source>
+            <translation>عندما يكون الكمبيوتر خاملًا</translation>
+        </message>
+        <message>
+            <source>What comes on when the screen locks. Your password is still needed after the screen saver</source>
+            <translation>ما يظهر عند قفل الشاشة. تظل كلمة المرور مطلوبة بعد شاشة التوقف</translation>
+        </message>
+        <message>
+            <source>To choose the screen saver, turn one on in Personalisation &gt; Screen saver</source>
+            <translation>لاختيار شاشة التوقف، شغّل واحدة في التخصيص &gt; شاشة التوقف</translation>
+        </message>
+        <message>
+            <source>Show the lock screen</source>
+            <translation>إظهار شاشة القفل</translation>
+        </message>
+        <message>
+            <source>Show the screen saver</source>
+            <translation>إظهار شاشة التوقف</translation>
+        </message>
     </context>
     <context>
         <name>ScreenSaverPage</name>

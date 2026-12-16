@@ -38,7 +38,8 @@ class WakeSpy;
 // scroll, touch or real pointer movement stops it, and that input goes no
 // further. With "ask for my password" on, the screen locks first, so the
 // lock screen is what comes back. It runs over the lock screen too, after
-// the same wait, as Windows' screen saver does.
+// the same wait, as Windows' screen saver does, or as soon as the screen
+// locks when Screen lock's "When the PC is idle" says so.
 //
 // While the screens are off it draws nothing; on battery it draws fewer
 // frames. Settings' Preview button runs it on D-Bus.
@@ -86,7 +87,9 @@ private:
     void loadConfig();
     void becameIdle();
     void tryStart();
-    void start();
+    // grace: input in the first moment doesn't stop it (the click on
+    // Preview, the hand leaving the keyboard after Win+L).
+    void start(bool grace = false);
     void wake();
     void finish();
     bool blocked() const;
@@ -100,6 +103,8 @@ private:
     bool m_enabled = false;
     int m_minutes = 5;
     bool m_askPassword = false;
+    // Starts as soon as the screen locks.
+    bool m_onLock = false;
     bool m_idleNow = false;
     // While idle but kept from starting (a full screen game), it looks
     // again now and then.
@@ -107,8 +112,11 @@ private:
     std::unique_ptr<WakeSpy> m_spy;
     QElapsedTimer m_since;
     QPointF m_moved;
+    bool m_grace = false;
     bool m_locking = false;
     QTimer m_lockFallback;
+    // When the saver's own wake last asked for the lock screen.
+    QElapsedTimer m_lockAsked;
     QString m_previewSaver;
     bool m_onBattery = false;
     bool m_screensOn = true;

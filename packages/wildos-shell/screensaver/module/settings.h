@@ -22,6 +22,8 @@ class ScreenSaverSettings : public QObject
     // Minutes without use before it starts.
     Q_PROPERTY(int startAfter READ startAfter WRITE setStartAfter NOTIFY changed)
     Q_PROPERTY(bool askPassword READ askPassword WRITE setAskPassword NOTIFY changed)
+    // Starts as soon as the screen locks (Settings > Screen lock).
+    Q_PROPERTY(bool onLock READ onLock WRITE setOnLock NOTIFY changed)
     // Goes up with every change, for bindings on options().
     Q_PROPERTY(int revision READ revision NOTIFY changed)
 
@@ -38,6 +40,8 @@ public:
     void setStartAfter(int minutes);
     bool askPassword() const;
     void setAskPassword(bool on);
+    bool onLock() const;
+    void setOnLock(bool on);
     int revision() const { return m_revision; }
 
     // One saver's own choices, as written; a saver fills in what is missing.

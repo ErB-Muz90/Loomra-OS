@@ -40,6 +40,9 @@ constexpr qreal moveToWake = 12;
 constexpr qint64 previewGraceMs = 1200;
 // Locking first, the saver stays until the lock screen is up, or this long.
 constexpr int lockWaitMs = 3000;
+// A lock the saver's own wake asked for that is slower than lockWaitMs is
+// still known as such for this long, so it doesn't bring the saver back.
+constexpr qint64 lockAskedMs = 15000;
 }
 
 // Watches all input while the saver runs. KWin hands it every event before
@@ -109,10 +112,24 @@ ScreenSaverEffect::ScreenSaverEffect()
 
     // The saver goes once the lock screen its own wake asked for is up. A
     // lock that comes up on its own (its own wait) leaves it running, as on
-    // Windows, where the screen saver's wait counts locked or not.
+    // Windows, where the screen saver's wait counts locked or not. With
+    // "When the PC is idle: show the screen saver", any other lock (its own
+    // wait, Win+L) starts the saver over the lock screen at once; waking it
+    // shows the lock screen, which still wants the password.
     connect(KWin::effects, &KWin::EffectsHandler::screenLockingChanged, this, [this](bool locked) {
-        if (locked && isRunning() && m_locking) {
-            finish();
+        if (!locked) {
+            return;
+        }
+        const bool askedFor = m_lockAsked.isValid() && m_lockAsked.elapsed() < lockAskedMs;
+        m_lockAsked.invalidate();
+        if (isRunning()) {
+            if (m_locking) {
+                finish();
+            }
+            return;
+        }
+        if (!askedFor && m_enabled && m_onLock && !blocked()) {
+            start(true);
         }
     });
 
@@ -148,6 +165,7 @@ void ScreenSaverEffect::loadConfig()
     const bool enabled = fresh.readEntry("Enabled", false);
     const int minutes = qBound(1, fresh.readEntry("StartAfter", 5), 120);
     m_askPassword = fresh.readEntry("AskPassword", false);
+    m_onLock = fresh.readEntry("OnLock", false);
 
     if (enabled == m_enabled && minutes == m_minutes && (m_idle != nullptr) == enabled) {
         return;
@@ -220,9 +238,10 @@ void ScreenSaverEffect::tryStart()
     start();
 }
 
-void ScreenSaverEffect::start()
+void ScreenSaverEffect::start(bool grace)
 {
     m_since.start();
+    m_grace = grace;
     m_locking = false;
     if (!m_spy) {
         m_spy = std::make_unique<WakeSpy>(this);
@@ -238,7 +257,7 @@ void ScreenSaverEffect::Preview(const QString &saver)
     }
     m_previewSaver = saver.isEmpty() ? QStringLiteral("blank") : saver;
     Q_EMIT previewSaverChanged();
-    start();
+    start(true);
 }
 
 void ScreenSaverEffect::Stop()
@@ -253,7 +272,7 @@ void ScreenSaverEffect::input(const QPointF &moved)
     if (!isRunning() || m_locking) {
         return;
     }
-    if (!m_previewSaver.isEmpty() && m_since.elapsed() < previewGraceMs) {
+    if (m_grace && m_since.elapsed() < previewGraceMs) {
         return;
     }
     if (!moved.isNull() && std::hypot(moved.x(), moved.y()) < moveToWake) {
@@ -274,6 +293,7 @@ void ScreenSaverEffect::wake()
         // The lock screen comes up over the saver; it goes when the lock
         // screen is there (screenLockingChanged), so the desktop never shows.
         m_locking = true;
+        m_lockAsked.start();
         m_lockFallback.start();
         QDBusMessage lock = QDBusMessage::createMethodCall(QStringLiteral("org.freedesktop.ScreenSaver"), QStringLiteral("/ScreenSaver"),
                                                            QStringLiteral("org.freedesktop.ScreenSaver"), QStringLiteral("Lock"));

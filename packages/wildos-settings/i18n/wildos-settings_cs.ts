@@ -17480,6 +17480,26 @@
             <source>The picture behind the clock</source>
             <translation>Obrázek za hodinami</translation>
         </message>
+        <message>
+            <source>When the PC is idle</source>
+            <translation>Když se počítač nepoužívá</translation>
+        </message>
+        <message>
+            <source>What comes on when the screen locks. Your password is still needed after the screen saver</source>
+            <translation>Co se zobrazí, když se obrazovka zamkne. Po spořiči obrazovky je heslo stále potřeba</translation>
+        </message>
+        <message>
+            <source>To choose the screen saver, turn one on in Personalisation &gt; Screen saver</source>
+            <translation>Chcete-li zvolit spořič obrazovky, zapněte nějaký v Přizpůsobení &gt; Spořič obrazovky</translation>
+        </message>
+        <message>
+            <source>Show the lock screen</source>
+            <translation>Zobrazit zamykací obrazovku</translation>
+        </message>
+        <message>
+            <source>Show the screen saver</source>
+            <translation>Zobrazit spořič obrazovky</translation>
+        </message>
     </context>
     <context>
         <name>ScreenSaverPage</name>

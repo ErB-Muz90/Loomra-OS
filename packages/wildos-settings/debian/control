@@ -96,7 +96,7 @@ Depends:
  wildos-ui (>= 0.1.50),
 # Shift pressed five times is counted by its KWin plugin, which follows
 # the Accessibility switch for it.
- wildos-shell (>= 0.1.74),
+ wildos-shell (>= 0.1.99),
  kio6,
  packagekit,
  pkexec,

@@ -17454,6 +17454,26 @@
             <source>The picture behind the clock</source>
             <translation>Gambar di belakang jam</translation>
         </message>
+        <message>
+            <source>When the PC is idle</source>
+            <translation>Saat PC tidak digunakan</translation>
+        </message>
+        <message>
+            <source>What comes on when the screen locks. Your password is still needed after the screen saver</source>
+            <translation>Yang muncul saat layar terkunci. Kata sandi tetap diperlukan setelah screen saver</translation>
+        </message>
+        <message>
+            <source>To choose the screen saver, turn one on in Personalisation &gt; Screen saver</source>
+            <translation>Untuk memilih screen saver, aktifkan salah satu di Personalisasi &gt; Screen saver</translation>
+        </message>
+        <message>
+            <source>Show the lock screen</source>
+            <translation>Tampilkan layar kunci</translation>
+        </message>
+        <message>
+            <source>Show the screen saver</source>
+            <translation>Tampilkan screen saver</translation>
+        </message>
     </context>
     <context>
         <name>ScreenSaverPage</name>

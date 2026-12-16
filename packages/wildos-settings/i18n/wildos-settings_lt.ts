@@ -17480,6 +17480,26 @@
             <source>The picture behind the clock</source>
             <translation>Paveikslėlis už laikrodžio</translation>
         </message>
+        <message>
+            <source>When the PC is idle</source>
+            <translation>Kai kompiuteris nenaudojamas</translation>
+        </message>
+        <message>
+            <source>What comes on when the screen locks. Your password is still needed after the screen saver</source>
+            <translation>Kas rodoma, kai ekranas užrakinamas. Po ekrano užsklandos slaptažodžio vis tiek reikia</translation>
+        </message>
+        <message>
+            <source>To choose the screen saver, turn one on in Personalisation &gt; Screen saver</source>
+            <translation>Norėdami pasirinkti ekrano užsklandą, įjunkite ją skiltyje Suasmeninimas &gt; Ekrano užsklanda</translation>
+        </message>
+        <message>
+            <source>Show the lock screen</source>
+            <translation>Rodyti užrakinimo ekraną</translation>
+        </message>
+        <message>
+            <source>Show the screen saver</source>
+            <translation>Rodyti ekrano užsklandą</translation>
+        </message>
     </context>
     <context>
         <name>ScreenSaverPage</name>

@@ -17467,6 +17467,26 @@
             <source>The picture behind the clock</source>
             <translation>De afbeelding achter de klok</translation>
         </message>
+        <message>
+            <source>When the PC is idle</source>
+            <translation>Als de pc niet wordt gebruikt</translation>
+        </message>
+        <message>
+            <source>What comes on when the screen locks. Your password is still needed after the screen saver</source>
+            <translation>Wat er verschijnt als het scherm wordt vergrendeld. Na de schermbeveiliging is het wachtwoord nog steeds nodig</translation>
+        </message>
+        <message>
+            <source>To choose the screen saver, turn one on in Personalisation &gt; Screen saver</source>
+            <translation>Zet eerst een schermbeveiliging aan in Persoonlijke instellingen &gt; Schermbeveiliging om die te kiezen</translation>
+        </message>
+        <message>
+            <source>Show the lock screen</source>
+            <translation>Het vergrendelscherm tonen</translation>
+        </message>
+        <message>
+            <source>Show the screen saver</source>
+            <translation>De schermbeveiliging tonen</translation>
+        </message>
     </context>
     <context>
         <name>ScreenSaverPage</name>

@@ -17467,6 +17467,26 @@
             <source>The picture behind the clock</source>
             <translation>घड़ी के पीछे की तस्वीर</translation>
         </message>
+        <message>
+            <source>When the PC is idle</source>
+            <translation>जब पीसी इस्तेमाल में न हो</translation>
+        </message>
+        <message>
+            <source>What comes on when the screen locks. Your password is still needed after the screen saver</source>
+            <translation>स्क्रीन लॉक होने पर क्या दिखे। स्क्रीन सेवर के बाद भी पासवर्ड चाहिए होगा</translation>
+        </message>
+        <message>
+            <source>To choose the screen saver, turn one on in Personalisation &gt; Screen saver</source>
+            <translation>स्क्रीन सेवर चुनने के लिए, वैयक्तिकरण &gt; स्क्रीन सेवर में कोई एक चालू करें</translation>
+        </message>
+        <message>
+            <source>Show the lock screen</source>
+            <translation>लॉक स्क्रीन दिखाएँ</translation>
+        </message>
+        <message>
+            <source>Show the screen saver</source>
+            <translation>स्क्रीन सेवर दिखाएँ</translation>
+        </message>
     </context>
     <context>
         <name>ScreenSaverPage</name>
