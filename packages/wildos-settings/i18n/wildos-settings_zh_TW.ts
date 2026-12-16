@@ -9418,6 +9418,10 @@
             <source>Bottom right corner</source>
             <translation>右下角</translation>
         </message>
+        <message>
+            <source>Start screen saver</source>
+            <translation>啟動螢幕保護程式</translation>
+        </message>
     </context>
     <context>
         <name>InstalledAppsPage</name>
@@ -18274,6 +18278,10 @@
         <message>
             <source>Make the main part of the layout wider</source>
             <translation>加寬版面配置的主要區域</translation>
+        </message>
+        <message>
+            <source>Start the screen saver</source>
+            <translation>啟動螢幕保護程式</translation>
         </message>
     </context>
     <context>

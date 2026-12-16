@@ -9434,6 +9434,10 @@
             <source>Bottom right corner</source>
             <translation>Prawy dolny róg</translation>
         </message>
+        <message>
+            <source>Start screen saver</source>
+            <translation>Uruchom wygaszacz ekranu</translation>
+        </message>
     </context>
     <context>
         <name>InstalledAppsPage</name>
@@ -18300,6 +18304,10 @@
         <message>
             <source>Make the main part of the layout wider</source>
             <translation>Poszerz główną część układu</translation>
+        </message>
+        <message>
+            <source>Start the screen saver</source>
+            <translation>Uruchom wygaszacz ekranu</translation>
         </message>
     </context>
     <context>

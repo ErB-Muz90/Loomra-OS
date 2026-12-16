@@ -9418,6 +9418,10 @@
             <source>Bottom right corner</source>
             <translation>오른쪽 아래 모서리</translation>
         </message>
+        <message>
+            <source>Start screen saver</source>
+            <translation>화면 보호기 시작</translation>
+        </message>
     </context>
     <context>
         <name>InstalledAppsPage</name>
@@ -18274,6 +18278,10 @@
         <message>
             <source>Make the main part of the layout wider</source>
             <translation>레이아웃의 기본 영역 넓히기</translation>
+        </message>
+        <message>
+            <source>Start the screen saver</source>
+            <translation>화면 보호기 시작</translation>
         </message>
     </context>
     <context>

@@ -9434,6 +9434,10 @@
             <source>Bottom right corner</source>
             <translation>Правий нижній кут</translation>
         </message>
+        <message>
+            <source>Start screen saver</source>
+            <translation>Запустити заставку</translation>
+        </message>
     </context>
     <context>
         <name>InstalledAppsPage</name>
@@ -18300,6 +18304,10 @@
         <message>
             <source>Make the main part of the layout wider</source>
             <translation>Розширити головну частину макета</translation>
+        </message>
+        <message>
+            <source>Start the screen saver</source>
+            <translation>Запустити заставку</translation>
         </message>
     </context>
     <context>

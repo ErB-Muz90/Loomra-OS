@@ -9426,6 +9426,10 @@
             <source>Bottom right corner</source>
             <translation>নিচের ডান কোণ</translation>
         </message>
+        <message>
+            <source>Start screen saver</source>
+            <translation>স্ক্রিন সেভার চালু করুন</translation>
+        </message>
     </context>
     <context>
         <name>InstalledAppsPage</name>
@@ -18287,6 +18291,10 @@
         <message>
             <source>Make the main part of the layout wider</source>
             <translation>লেআউটের প্রধান অংশ চওড়া করুন</translation>
+        </message>
+        <message>
+            <source>Start the screen saver</source>
+            <translation>স্ক্রিন সেভার চালু করুন</translation>
         </message>
     </context>
     <context>

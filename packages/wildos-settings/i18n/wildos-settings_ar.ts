@@ -9458,6 +9458,10 @@
             <source>Bottom right corner</source>
             <translation>الزاوية السفلية اليمنى</translation>
         </message>
+        <message>
+            <source>Start screen saver</source>
+            <translation>تشغيل شاشة التوقف</translation>
+        </message>
     </context>
     <context>
         <name>InstalledAppsPage</name>
@@ -18339,6 +18343,10 @@
         <message>
             <source>Make the main part of the layout wider</source>
             <translation>توسيع الجزء الرئيسي من التخطيط</translation>
+        </message>
+        <message>
+            <source>Start the screen saver</source>
+            <translation>تشغيل شاشة التوقف</translation>
         </message>
     </context>
     <context>

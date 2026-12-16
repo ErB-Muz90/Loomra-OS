@@ -450,6 +450,8 @@ void HotCorners::run(const QString &action, const Spot &spot)
         invokeShortcut(QStringLiteral("org_wildos_notes_desktop"), QStringLiteral("QuickNote"));
     } else if (action == QLatin1String("lock")) {
         lock();
+    } else if (action == QLatin1String("screensaver")) {
+        startScreenSaver();
     } else if (action == QLatin1String("screenoff")) {
         m_screenOff.start();
     } else if (action == QLatin1String("keepawake")) {
@@ -481,6 +483,15 @@ void HotCorners::askShell(const QString &method, const QPointF &point)
 void HotCorners::lock()
 {
     QDBusConnection::sessionBus().asyncCall(call(screenSaverService, screenSaverPath, screenSaverService, QStringLiteral("Lock")));
+}
+
+// The screen saver effect, also in KWin, starts the saver chosen in
+// Settings; waking it locks the screen when Screen saver asks for the
+// password, just as when it starts by itself.
+void HotCorners::startScreenSaver()
+{
+    QDBusConnection::sessionBus().asyncCall(
+        call(QStringLiteral("org.kde.KWin"), QStringLiteral("/WildOS/ScreenSaver"), QStringLiteral("org.wildos.ScreenSaver"), QStringLiteral("Start")));
 }
 
 // Only the displays go off: nothing locks, and the next key press, click or

@@ -9426,6 +9426,10 @@
             <source>Bottom right corner</source>
             <translation>Oikea alakulma</translation>
         </message>
+        <message>
+            <source>Start screen saver</source>
+            <translation>Käynnistä näytönsäästäjä</translation>
+        </message>
     </context>
     <context>
         <name>InstalledAppsPage</name>
@@ -18287,6 +18291,10 @@
         <message>
             <source>Make the main part of the layout wider</source>
             <translation>Levennä asettelun pääosaa</translation>
+        </message>
+        <message>
+            <source>Start the screen saver</source>
+            <translation>Käynnistä näytönsäästäjä</translation>
         </message>
     </context>
     <context>

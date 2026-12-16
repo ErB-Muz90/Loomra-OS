@@ -9418,6 +9418,10 @@
             <source>Bottom right corner</source>
             <translation>Sudut kanan bawah</translation>
         </message>
+        <message>
+            <source>Start screen saver</source>
+            <translation>Mulai screen saver</translation>
+        </message>
     </context>
     <context>
         <name>InstalledAppsPage</name>
@@ -18274,6 +18278,10 @@
         <message>
             <source>Make the main part of the layout wider</source>
             <translation>Lebarkan bagian utama tata letak</translation>
+        </message>
+        <message>
+            <source>Start the screen saver</source>
+            <translation>Mulai screen saver</translation>
         </message>
     </context>
     <context>

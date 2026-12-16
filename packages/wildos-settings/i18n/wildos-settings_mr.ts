@@ -9426,6 +9426,10 @@
             <source>Bottom right corner</source>
             <translation>खालचा उजवा कोपरा</translation>
         </message>
+        <message>
+            <source>Start screen saver</source>
+            <translation>स्क्रीन सेव्हर सुरू करा</translation>
+        </message>
     </context>
     <context>
         <name>InstalledAppsPage</name>
@@ -18287,6 +18291,10 @@
         <message>
             <source>Make the main part of the layout wider</source>
             <translation>लेआउटचा मुख्य भाग रुंद करा</translation>
+        </message>
+        <message>
+            <source>Start the screen saver</source>
+            <translation>स्क्रीन सेव्हर सुरू करा</translation>
         </message>
     </context>
     <context>

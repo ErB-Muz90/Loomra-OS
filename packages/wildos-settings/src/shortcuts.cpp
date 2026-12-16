@@ -43,6 +43,7 @@ const Known known[] = {
      nullptr},
     {"kwin", "Wild OS notifications", QT_TRANSLATE_NOOP("Shortcuts", "Desktop"), QT_TRANSLATE_NOOP("Shortcuts", "Open notifications"), nullptr},
     {"ksmserver", "Lock Session", QT_TRANSLATE_NOOP("Shortcuts", "Desktop"), QT_TRANSLATE_NOOP("Shortcuts", "Lock the screen"), nullptr},
+    {"kwin", "Wild OS screen saver", QT_TRANSLATE_NOOP("Shortcuts", "Desktop"), QT_TRANSLATE_NOOP("Shortcuts", "Start the screen saver"), nullptr},
     {"org.wildos.security.desktop", "_launch", QT_TRANSLATE_NOOP("Shortcuts", "Desktop"),
      QT_TRANSLATE_NOOP("Shortcuts", "Lock, switch user, sign out or Task Manager"), "Ctrl+Alt+Del"},
 

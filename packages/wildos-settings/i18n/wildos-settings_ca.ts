@@ -9426,6 +9426,10 @@
             <source>Bottom right corner</source>
             <translation>Cantonada inferior dreta</translation>
         </message>
+        <message>
+            <source>Start screen saver</source>
+            <translation>Inicia l'estalvi de pantalla</translation>
+        </message>
     </context>
     <context>
         <name>InstalledAppsPage</name>
@@ -18287,6 +18291,10 @@
         <message>
             <source>Make the main part of the layout wider</source>
             <translation>Fes més ampla la part principal de la disposició</translation>
+        </message>
+        <message>
+            <source>Start the screen saver</source>
+            <translation>Inicia l'estalvi de pantalla</translation>
         </message>
     </context>
     <context>

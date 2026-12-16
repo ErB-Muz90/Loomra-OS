@@ -9426,6 +9426,10 @@
             <source>Bottom right corner</source>
             <translation>Angolo in basso a destra</translation>
         </message>
+        <message>
+            <source>Start screen saver</source>
+            <translation>Avvia salvaschermo</translation>
+        </message>
     </context>
     <context>
         <name>InstalledAppsPage</name>
@@ -18287,6 +18291,10 @@
         <message>
             <source>Make the main part of the layout wider</source>
             <translation>Allarga la parte principale del layout</translation>
+        </message>
+        <message>
+            <source>Start the screen saver</source>
+            <translation>Avvia il salvaschermo</translation>
         </message>
     </context>
     <context>

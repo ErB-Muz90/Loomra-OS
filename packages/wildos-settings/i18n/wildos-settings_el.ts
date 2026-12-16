@@ -9426,6 +9426,10 @@
             <source>Bottom right corner</source>
             <translation>Κάτω δεξιά γωνία</translation>
         </message>
+        <message>
+            <source>Start screen saver</source>
+            <translation>Έναρξη προφύλαξης οθόνης</translation>
+        </message>
     </context>
     <context>
         <name>InstalledAppsPage</name>
@@ -18287,6 +18291,10 @@
         <message>
             <source>Make the main part of the layout wider</source>
             <translation>Διεύρυνση του κύριου τμήματος της διάταξης</translation>
+        </message>
+        <message>
+            <source>Start the screen saver</source>
+            <translation>Έναρξη της προφύλαξης οθόνης</translation>
         </message>
     </context>
     <context>

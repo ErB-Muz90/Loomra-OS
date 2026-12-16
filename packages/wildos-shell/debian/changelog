@@ -1,5 +1,12 @@
 wildos-shell (0.1.103) trixie; urgency=medium
 
+  * A hot corner, or a shortcut chosen in Settings > Keyboard > Keyboard
+    shortcuts, can start the screen saver straight away. With "Ask for my
+    password when I come back" on, waking it shows the lock screen, as
+    when it comes on by itself.
+  * The screen saver no longer wakes at the slightest nudge just after it
+    starts: movement while it settles in no longer counts towards waking
+    it.
   * The screen saver shows over the lock screen. With Screen lock's "When
     the PC is idle: Show the screen saver", locking with Windows + L, or
     the PC locking by itself, showed only the lock screen: the saver ran

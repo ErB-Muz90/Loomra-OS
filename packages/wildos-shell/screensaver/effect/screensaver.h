@@ -16,6 +16,8 @@
 
 #include <memory>
 
+class QAction;
+
 namespace KWin
 {
 class IdleDetector;
@@ -42,7 +44,9 @@ class WakeSpy;
 // locks when Screen lock's "When the PC is idle" says so.
 //
 // While the screens are off it draws nothing; on battery it draws fewer
-// frames. Settings' Preview button runs it on D-Bus.
+// frames. Settings' Preview button runs it on D-Bus. A hot corner or the
+// "Start the screen saver" shortcut starts the chosen saver at once, which
+// then behaves as if it had come on by itself.
 class ScreenSaverEffect : public KWin::QuickSceneEffect
 {
     Q_OBJECT
@@ -76,6 +80,9 @@ public:
 public Q_SLOTS:
     // D-Bus: org.wildos.ScreenSaver at /WildOS/ScreenSaver on KWin's name.
     Q_SCRIPTABLE void Preview(const QString &saver);
+    // The chosen saver, now, idle or not and whether or not it comes on by
+    // itself.
+    Q_SCRIPTABLE void Start();
     Q_SCRIPTABLE void Stop();
 
 Q_SIGNALS:
@@ -117,7 +124,9 @@ private:
     QTimer m_retry;
     std::unique_ptr<WakeSpy> m_spy;
     QElapsedTimer m_since;
-    QPointF m_moved;
+    // How far the pointer had moved when the grace ran out: movement in the
+    // grace doesn't count towards waking it either.
+    QPointF m_graceMoved;
     bool m_grace = false;
     bool m_locking = false;
     QTimer m_lockFallback;
@@ -126,6 +135,7 @@ private:
     QString m_previewSaver;
     bool m_onBattery = false;
     bool m_screensOn = true;
+    std::unique_ptr<QAction> m_startAction;
 };
 
 }

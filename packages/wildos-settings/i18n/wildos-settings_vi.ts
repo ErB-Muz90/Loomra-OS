@@ -9418,6 +9418,10 @@
             <source>Bottom right corner</source>
             <translation>Góc dưới bên phải</translation>
         </message>
+        <message>
+            <source>Start screen saver</source>
+            <translation>Bật trình bảo vệ màn hình</translation>
+        </message>
     </context>
     <context>
         <name>InstalledAppsPage</name>
@@ -18274,6 +18278,10 @@
         <message>
             <source>Make the main part of the layout wider</source>
             <translation>Mở rộng phần chính của bố cục</translation>
+        </message>
+        <message>
+            <source>Start the screen saver</source>
+            <translation>Bật trình bảo vệ màn hình</translation>
         </message>
     </context>
     <context>

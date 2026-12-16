@@ -21,6 +21,7 @@ Item {
         { value: "notifications", text: qsTr("Notifications"), divider: true },
         { value: "quicknote", text: qsTr("Quick note") },
         { value: "lock", text: qsTr("Lock"), divider: true },
+        { value: "screensaver", text: qsTr("Start screen saver") },
         { value: "screenoff", text: qsTr("Turn screen off") },
         { value: "keepawake", text: qsTr("Keep awake"), divider: true },
         { value: "dnd", text: qsTr("Do not disturb") }

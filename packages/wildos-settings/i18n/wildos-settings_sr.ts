@@ -9434,6 +9434,10 @@
             <source>Bottom right corner</source>
             <translation>Доњи десни угао</translation>
         </message>
+        <message>
+            <source>Start screen saver</source>
+            <translation>Покрени чувар екрана</translation>
+        </message>
     </context>
     <context>
         <name>InstalledAppsPage</name>
@@ -18300,6 +18304,10 @@
         <message>
             <source>Make the main part of the layout wider</source>
             <translation>Прошири главни део распореда</translation>
+        </message>
+        <message>
+            <source>Start the screen saver</source>
+            <translation>Покрени чувар екрана</translation>
         </message>
     </context>
     <context>

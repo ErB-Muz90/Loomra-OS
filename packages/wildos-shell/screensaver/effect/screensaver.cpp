@@ -15,8 +15,10 @@
 #include <input_event_spy.h>
 
 #include <KConfigGroup>
+#include <KGlobalAccel>
 #include <KSharedConfig>
 
+#include <QAction>
 #include <QDBusConnection>
 #include <QDBusMessage>
 #include <QDBusPendingCallWatcher>
@@ -136,6 +138,15 @@ ScreenSaverEffect::ScreenSaverEffect()
     watchScreens();
     watchBattery();
 
+    // No key of its own until one is chosen in Settings > Keyboard >
+    // Keyboard shortcuts.
+    m_startAction = std::make_unique<QAction>();
+    m_startAction->setObjectName(QStringLiteral("Wild OS screen saver"));
+    m_startAction->setText(QStringLiteral("Start the screen saver"));
+    KGlobalAccel::self()->setDefaultShortcut(m_startAction.get(), {});
+    KGlobalAccel::self()->setShortcut(m_startAction.get(), {});
+    connect(m_startAction.get(), &QAction::triggered, this, &ScreenSaverEffect::Start);
+
     QDBusConnection::sessionBus().registerObject(QStringLiteral("/WildOS/ScreenSaver"), QStringLiteral("org.wildos.ScreenSaver"), this,
                                                  QDBusConnection::ExportScriptableSlots);
 }
@@ -242,6 +253,7 @@ void ScreenSaverEffect::start(bool grace)
 {
     m_since.start();
     m_grace = grace;
+    m_graceMoved = {};
     m_locking = false;
     if (!m_spy) {
         m_spy = std::make_unique<WakeSpy>(this);
@@ -260,6 +272,23 @@ void ScreenSaverEffect::Preview(const QString &saver)
     start(true);
 }
 
+// The shortcut and the hot corner both come here from inside KWin's input
+// handling, so it starts once that is done. Over a full screen window it
+// starts all the same, as it was asked for. With "ask for my password" on,
+// waking it locks the screen, the same as when it comes on by itself.
+void ScreenSaverEffect::Start()
+{
+    QMetaObject::invokeMethod(
+        this,
+        [this]() {
+            if (isRunning() || KWin::effects->hasActiveFullScreenEffect()) {
+                return;
+            }
+            start(true);
+        },
+        Qt::QueuedConnection);
+}
+
 void ScreenSaverEffect::Stop()
 {
     if (isRunning()) {
@@ -273,9 +302,15 @@ void ScreenSaverEffect::input(const QPointF &moved)
         return;
     }
     if (m_grace && m_since.elapsed() < previewGraceMs) {
+        if (!moved.isNull()) {
+            m_graceMoved = moved;
+        }
         return;
     }
-    if (!moved.isNull() && std::hypot(moved.x(), moved.y()) < moveToWake) {
+    // Counted from the end of the grace: a hand still settling on the mouse
+    // in it would otherwise leave the next small nudge enough to wake it.
+    const QPointF since = moved - m_graceMoved;
+    if (!moved.isNull() && std::hypot(since.x(), since.y()) < moveToWake) {
         return;
     }
     wake();

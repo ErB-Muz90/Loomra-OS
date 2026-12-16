@@ -1,3 +1,12 @@
+wildos-settings (0.1.225) trixie; urgency=medium
+
+  * Hot corners can start the screen saver, next to Lock and Turn screen
+    off.
+  * Keyboard shortcuts lists "Start the screen saver", with no key until
+    one is chosen.
+
+ -- Wild OS Developers <dev@wildos.io>  Wed, 16 Dec 2026 19:30:00 +0000
+
 wildos-settings (0.1.224) trixie; urgency=medium
 
   * Windows mode shows the last app opened and how long it took, with

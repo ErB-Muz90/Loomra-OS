@@ -9442,6 +9442,10 @@
             <source>Bottom right corner</source>
             <translation>Spodnji desni kot</translation>
         </message>
+        <message>
+            <source>Start screen saver</source>
+            <translation>Zaženi ohranjevalnik zaslona</translation>
+        </message>
     </context>
     <context>
         <name>InstalledAppsPage</name>
@@ -18313,6 +18317,10 @@
         <message>
             <source>Make the main part of the layout wider</source>
             <translation>Razširi glavni del postavitve</translation>
+        </message>
+        <message>
+            <source>Start the screen saver</source>
+            <translation>Zaženi ohranjevalnik zaslona</translation>
         </message>
     </context>
     <context>

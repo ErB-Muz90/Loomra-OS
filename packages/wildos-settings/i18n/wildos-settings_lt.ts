@@ -9434,6 +9434,10 @@
             <source>Bottom right corner</source>
             <translation>Apatinis dešinysis kampas</translation>
         </message>
+        <message>
+            <source>Start screen saver</source>
+            <translation>Paleisti ekrano užsklandą</translation>
+        </message>
     </context>
     <context>
         <name>InstalledAppsPage</name>
@@ -18300,6 +18304,10 @@
         <message>
             <source>Make the main part of the layout wider</source>
             <translation>Paplatinti pagrindinę maketo dalį</translation>
+        </message>
+        <message>
+            <source>Start the screen saver</source>
+            <translation>Paleisti ekrano užsklandą</translation>
         </message>
     </context>
     <context>

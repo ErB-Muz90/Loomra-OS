@@ -9426,6 +9426,10 @@
             <source>Bottom right corner</source>
             <translation>கீழ் வலது மூலை</translation>
         </message>
+        <message>
+            <source>Start screen saver</source>
+            <translation>திரைக் காப்பானைத் தொடங்கு</translation>
+        </message>
     </context>
     <context>
         <name>InstalledAppsPage</name>
@@ -18287,6 +18291,10 @@
         <message>
             <source>Make the main part of the layout wider</source>
             <translation>தளவமைப்பின் முதன்மைப் பகுதியை அகலமாக்கு</translation>
+        </message>
+        <message>
+            <source>Start the screen saver</source>
+            <translation>திரைக் காப்பானைத் தொடங்கு</translation>
         </message>
     </context>
     <context>

@@ -9426,6 +9426,10 @@
             <source>Bottom right corner</source>
             <translation>దిగువ కుడి మూల</translation>
         </message>
+        <message>
+            <source>Start screen saver</source>
+            <translation>స్క్రీన్ సేవర్‌ను ప్రారంభించు</translation>
+        </message>
     </context>
     <context>
         <name>InstalledAppsPage</name>
@@ -18287,6 +18291,10 @@
         <message>
             <source>Make the main part of the layout wider</source>
             <translation>లేఅవుట్ ప్రధాన భాగాన్ని వెడల్పు చేయి</translation>
+        </message>
+        <message>
+            <source>Start the screen saver</source>
+            <translation>స్క్రీన్ సేవర్‌ను ప్రారంభించు</translation>
         </message>
     </context>
     <context>

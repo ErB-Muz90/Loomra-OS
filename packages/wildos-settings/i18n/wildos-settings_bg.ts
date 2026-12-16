@@ -9426,6 +9426,10 @@
             <source>Bottom right corner</source>
             <translation>Долен десен ъгъл</translation>
         </message>
+        <message>
+            <source>Start screen saver</source>
+            <translation>Пускане на скрийнсейвъра</translation>
+        </message>
     </context>
     <context>
         <name>InstalledAppsPage</name>
@@ -18287,6 +18291,10 @@
         <message>
             <source>Make the main part of the layout wider</source>
             <translation>Разширяване на основната част от оформлението</translation>
+        </message>
+        <message>
+            <source>Start the screen saver</source>
+            <translation>Пускане на скрийнсейвъра</translation>
         </message>
     </context>
     <context>

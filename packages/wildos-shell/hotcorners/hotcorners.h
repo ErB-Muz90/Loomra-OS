@@ -85,6 +85,7 @@ private:
     void invokeShortcut(const QString &component, const QString &name);
     void askShell(const QString &method, const QPointF &point);
     void lock();
+    void startScreenSaver();
     void turnScreenOff();
     void toggleKeepAwake(const Spot &spot);
     void applyKeepAwake(bool on);
