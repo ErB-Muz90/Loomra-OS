@@ -41,6 +41,7 @@
 #include <algorithm>
 
 #include "camelsession.h"
+#include "focused.h"
 #include "searchindex.h"
 
 #include <gio/gio.h>
@@ -239,6 +240,7 @@ MessageRow rowFrom(const QString &accountId, const QString &folder, CamelMessage
     r.attachment = flags & CAMEL_MESSAGE_ATTACHMENTS;
     r.draft = flags & CAMEL_MESSAGE_DRAFT;
     r.list = camel_message_info_get_mlist(mi) && *camel_message_info_get_mlist(mi);
+    r.bulk = FocusedInbox::bulk(mi);
     r.pinned = camel_message_info_get_user_flag(mi, "wildos-pinned");
     r.size = camel_message_info_get_size(mi);
     r.messageId = camel_message_info_get_message_id(mi);
@@ -393,6 +395,7 @@ MailEngine::MailEngine(QObject *parent)
     // Once the accounts have listed their folders, the search index
     // catches up with mail kept before it last ran.
     SearchIndex::instance().backfill(this, 30000);
+    FocusedInbox::instance()->attach(this);
 
     m_outboxTimer.setSingleShot(true);
     connect(&m_outboxTimer, &QTimer::timeout, this, &MailEngine::sendOutbox);
@@ -2088,7 +2091,8 @@ void MailEngine::processArrived(const QString &accountId, const QList<MessageRow
     sendAutoReplies(accountId, arrived, handled);
     QList<MessageRow> notify;
     for (const MessageRow &r : arrived) {
-        if (r.unread && !handled.contains(r.key()) && r.date > QDateTime::currentDateTime().addDays(-1)) {
+        if (r.unread && !handled.contains(r.key()) && r.date > QDateTime::currentDateTime().addDays(-1)
+            && !FocusedInbox::instance()->holdsBack(r)) {
             notify.append(r);
         }
     }

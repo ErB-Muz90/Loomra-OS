@@ -83,6 +83,8 @@ struct MessageRow {
     bool draft = false;
     // From a mailing list, which never gets an automatic reply.
     bool list = false;
+    // Sent to many at once (List-Unsubscribe, Precedence: bulk), for Other.
+    bool bulk = false;
     // Sent mail and drafts are listed by who they're to, as in Outlook.
     bool outgoing = false;
     QString toAddress;
@@ -283,6 +285,10 @@ public:
 
     // How a folder is named in search results.
     std::function<QString(const QString &accountId, const QString &folder)> folderName;
+    // Rows the list shows besides the filter's choice: Focused or Other.
+    std::function<bool(const MessageRow &)> pivot;
+    // Applies the filter and pivot again after the pivot changed.
+    void refilter();
 
     static QString initials(const QString &name);
     // The same sender gets the same colour every time Mail opens.

@@ -1852,6 +1852,8 @@ UI.AppWindow {
                 { text: qsTr("Sweep…"), icon: "brush", run: () => sweepDialog.ask(k) },
                 { text: qsTr("Block sender"), icon: "shield-alert", run: () => MailEngine.blockSender(k) },
                 { text: qsTr("Never block sender"), run: () => MailEngine.neverBlockSender(k) },
+                ...(!Focused.active ? [] : Focused.isOther(k) ? [{ text: qsTr("Always move to Focused"), run: () => Focused.alwaysMove(k, false) }]
+                    : [{ text: qsTr("Always move to Other"), run: () => Focused.alwaysMove(k, true) }]),
                 { separator: true },
                 { text: qsTr("View message source"), icon: "code", run: () => sourceDialog.ask(k) },
                 { text: qsTr("Print"), icon: "printer", shortcut: "Ctrl+P", enabled: readingPane.hasMessage, run: () => readingPane.print() },

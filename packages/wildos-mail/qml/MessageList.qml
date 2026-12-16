@@ -6,8 +6,8 @@ import WildOS.UI as UI
 import "Formats.js" as Formats
 
 // The message list (MailMicrosoft.dc, 392px): the folder's name and the
-// filter button over one list, newest first, grouped by day. No Focused
-// and Other, and no conversations unless they are turned on in Settings.
+// filter button over one list, newest first, grouped by day. Focused and
+// Other, and conversations, only when they are turned on in Settings.
 Rectangle {
     id: pane
 
@@ -241,7 +241,11 @@ Rectangle {
             Layout.rightMargin: 10
             spacing: 8
 
+            FocusedPivot {
+                visible: Focused.active
+            }
             UI.Label {
+                visible: !Focused.active
                 text: MailEngine.folderTitle
                 size: 16
                 font.weight: UI.Style.weightSemiBold

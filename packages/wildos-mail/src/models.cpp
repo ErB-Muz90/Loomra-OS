@@ -657,6 +657,14 @@ void MessageModel::setFilter(const QString &filter)
     Q_EMIT countChanged();
 }
 
+void MessageModel::refilter()
+{
+    beginResetModel();
+    applyFilter();
+    endResetModel();
+    Q_EMIT countChanged();
+}
+
 void MessageModel::setAll(const QList<MessageRow> &rows)
 {
     m_all = rows;
@@ -1041,7 +1049,11 @@ QList<int> MessageModel::filterRows(const QList<MessageRow> &rows, Threads *thre
     const auto snoozed = [&now](const MessageRow &r) {
         return r.snoozedUntil.isValid() && r.snoozedUntil > now;
     };
+    // Focused or Other picks a conversation by the message its row shows.
     const auto passes = [&](const MessageRow &r) {
+        if (pivot && !pivot(r)) {
+            return false;
+        }
         if ((m_filter == QLatin1String("unread") && !r.unread) || (m_filter == QLatin1String("flagged") && !r.flagged)
             || (m_filter == QLatin1String("attachments") && !r.attachment)) {
             return false;
