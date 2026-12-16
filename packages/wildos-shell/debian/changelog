@@ -1,3 +1,13 @@
+wildos-shell (0.1.103) trixie; urgency=medium
+
+  * The screen saver shows over the lock screen. With Screen lock's "When
+    the PC is idle: Show the screen saver", locking with Windows + L, or
+    the PC locking by itself, showed only the lock screen: the saver ran
+    there unseen, and the first key just stopped it. The same kept the
+    screen saver's wait from bringing it on while the PC was locked.
+
+ -- Wild OS Developers <dev@wildos.io>  Wed, 16 Dec 2026 19:30:00 +0000
+
 wildos-shell (0.1.102) trixie; urgency=medium
 
   * On arranged desktops, a Windows app's loading window stays in the

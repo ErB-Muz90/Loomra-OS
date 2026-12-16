@@ -62,6 +62,12 @@ public:
     bool screensOn() const { return m_screensOn; }
 
     int requestedEffectChainPosition() const override { return 99; }
+    // KWin's own answer is "never while the screen is locked", made for
+    // Overview and the like. The saver is meant to draw over the lock screen
+    // (its wait running on while locked, or "When the PC is idle: show the
+    // screen saver"), and with that answer it ran there unseen: the lock
+    // screen showed and the first key only woke the hidden saver.
+    bool isActive() const override { return isRunning(); }
 
     // From the input spy while running: a key, click, scroll or touch, or
     // the pointer moved by this much since the saver started.
