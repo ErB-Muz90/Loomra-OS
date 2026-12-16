@@ -5,7 +5,7 @@ import QtQuick.Templates as T
 // Wild OS menus: right-click menus everywhere, drop-down menus off command
 // bar buttons, the power and account menus. Drawn as the right-click menu
 // artboards draw every one of them (MenusShell.dc, MenusApps.dc): radius
-// 12, rgba(23,25,29,0.86), a 0.12 edge and a 0 20px 50px shadow, 6px of
+// 12, rgba(23,25,29,0.86), a 0.12 edge and Fluent's pop-up shadow, 6px of
 // padding, 34px rows with 7px corners (icon column at 10, label at 38,
 // shortcuts and submenus on the right). Opens as Windows 11's do: a short
 // fade while it slides 8px down from just under what opened it, or up when
@@ -361,27 +361,28 @@ T.Menu {
             surfaceColor: control.panelColor
             borderWidth: 1
             borderColor: control.panelBorder
-            color: Style.shadowContextMenu
-            verticalOffset: 20
+            color: Style.shadowPopup
+            verticalOffset: Style.shadowPopupOffset
             blur: 1.0
-            blurMax: 50
+            blurMax: Style.shadowPopupBlur
+            ambientColor: Style.shadowAmbient
         }
     }
 
-    // As Dialog: the Style durations follow the system's animation speed and
-    // are 0 with reduced motion, as is the slide.
+    // As Dialog: Fluent's 250ms in and 83ms out, all 0 with reduced motion,
+    // as is the slide.
     enter: Transition {
         SequentialAnimation {
             ScriptAction {
                 script: drop.y = control.openedUpwards() ? Style.travelSmall : -Style.travelSmall
             }
             ParallelAnimation {
-                NumberAnimation { property: "opacity"; from: 0; to: 1; duration: Style.motionNormal; easing: Style.easeOut }
-                NumberAnimation { target: drop; property: "y"; to: 0; duration: Style.motionNormal; easing: Style.easeOut }
+                NumberAnimation { property: "opacity"; from: 0; to: 1; duration: Style.motionNormal; easing: Style.easeDecelerate }
+                NumberAnimation { target: drop; property: "y"; to: 0; duration: Style.motionNormal; easing: Style.easeDecelerate }
             }
         }
     }
     exit: Transition {
-        NumberAnimation { property: "opacity"; from: 1; to: 0; duration: Style.motionFast; easing.type: Style.easeExit }
+        NumberAnimation { property: "opacity"; from: 1; to: 0; duration: Style.motionFaster; easing: Style.easeAccelerate }
     }
 }

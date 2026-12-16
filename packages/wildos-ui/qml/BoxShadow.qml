@@ -38,57 +38,93 @@ Item {
     // surfaceColor's alpha still sets how strong the shadow is.
     property bool cutOut: false
 
+    // Fluent's second, ambient layer: a tight shadow all round under the
+    // key one (Style.shadowAmbient), so a surface sits on the page. Clear
+    // by default, and then nothing more is drawn.
+    property color ambientColor: "transparent"
+    property int ambientBlur: Style.shadowAmbientBlur
+
     readonly property int padding: Math.max(0, blurMax)
 
     // MultiEffect's weights for the source and each blur, from
     // QQuickMultiEffectPrivate::getBlurWeights.
-    readonly property var weights: {
-        const lod = Math.sqrt(blur * blurMax / 64.0) * 1.2 - 0.2;
+    function weightsFor(blurAmount: real, reach: int): var {
+        const lod = Math.sqrt(blurAmount * reach / 64.0) * 1.2 - 0.2;
         const centres = [0.1, 0.3, 0.5, 0.7, 0.9, 1.1];
         const bw = centres.map(c => Math.max(0, Math.min(1, 1 - Math.abs(lod - c) * 2)));
         const sum = bw.reduce((a, b) => a + b, 0);
         const w = bw.map(b => sum > 0 ? b / sum : 0);
         // blurMax sets how many blurs MultiEffect makes; the weights of
         // the ones it does not make are dropped, not shared out.
-        const blurs = blurMax > 32 ? 5 : blurMax > 16 ? 4 : blurMax > 0 ? 3 : 0;
+        const blurs = reach > 32 ? 5 : reach > 16 ? 4 : reach > 0 ? 3 : 0;
         for (let i = blurs + 1; i < 6; ++i)
             w[i] = 0;
-        if (blurMax <= 0)
+        if (reach <= 0)
             w[0] = 1;
         return w;
     }
+    readonly property var weights: weightsFor(blur, blurMax)
 
     readonly property real castFill: surfaceColor.a > 0 ? surfaceColor.a : 1
     readonly property real castBorder: borderWidth > 0 && surfaceColor.a > 0 ? borderColor.a : castFill
 
-    ShaderEffect {
-        x: -root.padding
-        y: -root.padding
-        width: root.width + 2 * root.padding
-        height: root.height + 2 * root.padding
-        visible: root.width > 0 && root.height > 0
+    // One shadow pass: the key shadow with the rectangle over it, or the
+    // ambient one, which leaves the rectangle to the pass drawn over it.
+    component Pass: ShaderEffect {
+        id: pass
+
+        // Inline components do not see the file's ids.
+        required property Item box
+        property int reach: 0
+        property var passWeights: [1, 0, 0, 0, 0, 0]
+        property color shade: "transparent"
+        property point offset: Qt.point(0, 0)
+        property real cutOut: 0
+
+        x: -reach
+        y: -reach
+        width: box.width + 2 * reach
+        height: box.height + 2 * reach
+        visible: box.width > 0 && box.height > 0 && shade.a > 0
 
         readonly property size itemSize: Qt.size(width, height)
         readonly property point centre: Qt.point(width / 2, height / 2)
-        readonly property size halfSize: Qt.size(root.width / 2, root.height / 2)
-        readonly property real radius: Math.max(0, Math.min(root.radius, root.width / 2, root.height / 2))
-        readonly property real borderWidth: root.borderWidth
-        readonly property color surfaceColor: root.surfaceColor
-        readonly property color borderColor: root.borderWidth > 0 ? root.borderColor : root.surfaceColor
-        readonly property color shadowRgb: Qt.rgba(root.color.r, root.color.g, root.color.b, 1)
-        readonly property real shadowAlpha: root.color.a
-        readonly property point offset: Qt.point(root.horizontalOffset, root.verticalOffset)
-        readonly property real spread: root.spread
-        readonly property real castFill: root.castFill
-        readonly property real castBorder: root.castBorder
-        readonly property real castInset: root.borderWidth * (root.castFill - root.castBorder) / root.castFill
+        readonly property size halfSize: Qt.size(box.width / 2, box.height / 2)
+        readonly property real radius: Math.max(0, Math.min(box.radius, box.width / 2, box.height / 2))
+        readonly property real borderWidth: box.borderWidth
+        readonly property color surfaceColor: box.surfaceColor
+        readonly property color borderColor: box.borderWidth > 0 ? box.borderColor : box.surfaceColor
+        readonly property color shadowRgb: Qt.rgba(shade.r, shade.g, shade.b, 1)
+        readonly property real shadowAlpha: shade.a
+        readonly property real spread: box.spread
+        readonly property real castFill: box.castFill
+        readonly property real castBorder: box.castBorder
+        readonly property real castInset: box.borderWidth * (box.castFill - box.castBorder) / box.castFill
         // MultiEffect's first blur is half its padded size rounded up to a
         // multiple of 8, which makes every blur a touch smaller.
         readonly property size blurScale: Qt.size(width / (2 * Math.ceil(width / 16) * 8), height / (2 * Math.ceil(height / 16) * 8))
-        readonly property vector4d weightsA: Qt.vector4d(root.weights[0], root.weights[1], root.weights[2], root.weights[3])
-        readonly property vector2d weightsB: Qt.vector2d(root.weights[4], root.weights[5])
-        readonly property real cutOut: root.cutOut ? 1 : 0
+        readonly property vector4d weightsA: Qt.vector4d(passWeights[0], passWeights[1], passWeights[2], passWeights[3])
+        readonly property vector2d weightsB: Qt.vector2d(passWeights[4], passWeights[5])
 
         fragmentShader: "shaders/boxshadow.frag.qsb"
+    }
+
+    Pass {
+        box: root
+        reach: Math.max(0, root.ambientBlur)
+        passWeights: root.weightsFor(1.0, root.ambientBlur)
+        shade: root.ambientColor
+        cutOut: 1
+    }
+
+    Pass {
+        box: root
+        reach: root.padding
+        passWeights: root.weights
+        // A clear shadow still draws the rectangle itself.
+        shade: root.color.a > 0 ? root.color : Qt.rgba(0, 0, 0, 0)
+        visible: root.width > 0 && root.height > 0
+        offset: Qt.point(root.horizontalOffset, root.verticalOffset)
+        cutOut: root.cutOut ? 1 : 0
     }
 }

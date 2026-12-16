@@ -13,17 +13,15 @@
 
 namespace
 {
-// A CSS blur of 80px is a Gaussian with a sigma of 40, which has faded to
-// nothing two sigmas out; the offset is the token's 30px drop.
-constexpr int shadowOffset = 30;
-constexpr double shadowSigma = 40.0;
-constexpr int shadowReach = 80;
-
-double coverage(double t, double from, double to)
+// How much of a Gaussian blur (sigma) of the span from..to reaches t.
+double coverage(double t, double from, double to, double sigma)
 {
-    const double k = shadowSigma * std::sqrt(2.0);
+    const double k = std::max(sigma, 0.1) * std::sqrt(2.0);
     return 0.5 * (std::erf((t - from) / k) - std::erf((t - to) / k));
 }
+
+// The ambient shadow is a 2px CSS blur, a sigma of 1.
+constexpr double ambientSigma = 1.0;
 
 bool insideRounded(double x, double y, const QRectF &rect, double radius)
 {
@@ -113,7 +111,39 @@ void WindowFrame::setShadowColor(const QColor &colour)
 {
     if (m_shadowColour != colour) {
         m_shadowColour = colour;
-        dropShadow();
+        m_shadowStale = true;
+        Q_EMIT changed();
+        schedule();
+    }
+}
+
+void WindowFrame::setShadowOffset(int offset)
+{
+    offset = std::max(0, offset);
+    if (m_shadowOffset != offset) {
+        m_shadowOffset = offset;
+        m_shadowStale = true;
+        Q_EMIT changed();
+        schedule();
+    }
+}
+
+void WindowFrame::setShadowSoftness(qreal sigma)
+{
+    sigma = std::max<qreal>(0.5, sigma);
+    if (!qFuzzyCompare(m_shadowSigma, sigma)) {
+        m_shadowSigma = sigma;
+        m_shadowStale = true;
+        Q_EMIT changed();
+        schedule();
+    }
+}
+
+void WindowFrame::setAmbientColor(const QColor &colour)
+{
+    if (m_ambientColour != colour) {
+        m_ambientColour = colour;
+        m_shadowStale = true;
         Q_EMIT changed();
         schedule();
     }
@@ -210,10 +240,15 @@ void WindowFrame::applyShadow(bool full)
         dropShadow();
         return;
     }
-    if (m_shadow && m_shadow->window() == m_window && m_shadow->isCreated()) {
+    if (m_shadow && m_shadow->window() == m_window && m_shadow->isCreated() && !m_shadowStale) {
         return;
     }
+    m_shadowStale = false;
 
+    // The drop shadow has faded to nothing two sigmas out.
+    const int shadowOffset = m_shadowOffset;
+    const double shadowSigma = m_shadowSigma;
+    const int shadowReach = std::max(int(std::ceil(2.0 * shadowSigma)), shadowOffset + 3);
     const int r = m_radius;
     const int padLeft = shadowReach;
     const int padRight = shadowReach;
@@ -226,12 +261,14 @@ void WindowFrame::applyShadow(bool full)
     const int height = padTop + side + padBottom;
     const QRectF windowRect(padLeft, padTop, side, side);
     const double peak = m_shadowColour.alphaF();
+    const double ambientPeak = m_ambientColour.alphaF();
 
     QImage image(width, height, QImage::Format_ARGB32_Premultiplied);
     for (int y = 0; y < height; ++y) {
         auto *line = reinterpret_cast<QRgb *>(image.scanLine(y));
         const double cy = y + 0.5;
-        const double fy = coverage(cy, windowRect.top() + shadowOffset, windowRect.bottom() + shadowOffset);
+        const double fy = coverage(cy, windowRect.top() + shadowOffset, windowRect.bottom() + shadowOffset, shadowSigma);
+        const double ay = ambientPeak > 0 ? coverage(cy, windowRect.top(), windowRect.bottom(), ambientSigma) : 0;
         for (int x = 0; x < width; ++x) {
             const double cx = x + 0.5;
             // Nothing under the window itself: the glass is translucent and
@@ -240,9 +277,16 @@ void WindowFrame::applyShadow(bool full)
                 line[x] = 0;
                 continue;
             }
-            const double a = peak * fy * coverage(cx, windowRect.left(), windowRect.right());
-            const int alpha = std::clamp(int(std::lround(a * 255.0)), 0, 255);
-            line[x] = qPremultiply(qRgba(m_shadowColour.red(), m_shadowColour.green(), m_shadowColour.blue(), alpha));
+            const double a = peak * fy * coverage(cx, windowRect.left(), windowRect.right(), shadowSigma);
+            const double b = ay > 0 ? ambientPeak * ay * coverage(cx, windowRect.left(), windowRect.right(), ambientSigma) : 0;
+            // The drop shadow over the ambient one, premultiplied.
+            const double under = b * (1.0 - a);
+            const double alpha = a + under;
+            const auto channel = [&](int key, int ambient) {
+                return std::clamp(int(std::lround(key * a + ambient * under)), 0, 255);
+            };
+            line[x] = qRgba(channel(m_shadowColour.red(), m_ambientColour.red()), channel(m_shadowColour.green(), m_ambientColour.green()),
+                            channel(m_shadowColour.blue(), m_ambientColour.blue()), std::clamp(int(std::lround(alpha * 255.0)), 0, 255));
         }
     }
 

@@ -28,6 +28,14 @@ class WindowFrame : public QObject
     Q_PROPERTY(int radius READ radius WRITE setRadius NOTIFY changed)
     Q_PROPERTY(bool shadow READ shadow WRITE setShadow NOTIFY changed)
     Q_PROPERTY(QColor shadowColor READ shadowColor WRITE setShadowColor NOTIFY changed)
+    // How far the shadow drops below the window and how soft it is (the
+    // Gaussian's sigma; a CSS blur is twice this). AppWindow makes it
+    // smaller while the window is inactive, as Windows does.
+    Q_PROPERTY(int shadowOffset READ shadowOffset WRITE setShadowOffset NOTIFY changed)
+    Q_PROPERTY(qreal shadowSoftness READ shadowSoftness WRITE setShadowSoftness NOTIFY changed)
+    // Fluent's tight ambient shadow all round the window, under the drop
+    // shadow; clear by default.
+    Q_PROPERTY(QColor ambientColor READ ambientColor WRITE setAmbientColor NOTIFY changed)
     Q_PROPERTY(bool blur READ blur WRITE setBlur NOTIFY changed)
     Q_PROPERTY(bool blurAvailable READ blurAvailable NOTIFY blurAvailableChanged)
     Q_PROPERTY(bool maximised READ maximised NOTIFY maximisedChanged)
@@ -44,6 +52,12 @@ public:
     void setShadow(bool on);
     QColor shadowColor() const { return m_shadowColour; }
     void setShadowColor(const QColor &colour);
+    int shadowOffset() const { return m_shadowOffset; }
+    void setShadowOffset(int offset);
+    qreal shadowSoftness() const { return m_shadowSigma; }
+    void setShadowSoftness(qreal sigma);
+    QColor ambientColor() const { return m_ambientColour; }
+    void setAmbientColor(const QColor &colour);
     bool blur() const { return m_blurOn; }
     void setBlur(bool on);
     bool blurAvailable() const { return m_blurAvailable; }
@@ -75,6 +89,12 @@ private:
     bool m_shadowOn = true;
     // shadow-window: 0 30px 80px rgba(10,12,16,0.45).
     QColor m_shadowColour = QColor(10, 12, 16, 115);
+    int m_shadowOffset = 30;
+    qreal m_shadowSigma = 40.0;
+    QColor m_ambientColour = Qt::transparent;
+    // The shadow's look changed: rebuilt at the next update, in one go with
+    // taking the old one off, so the window is never seen without one.
+    bool m_shadowStale = false;
     bool m_blurOn = true;
     bool m_blurAvailable = false;
     bool m_pending = false;

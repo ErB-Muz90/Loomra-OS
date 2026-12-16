@@ -41,7 +41,14 @@ Window {
         id: frame
         window: window
         radius: window.maximised ? 0 : Style.windowRadius
-        shadowColor: Style.shadowWindow
+        // Fluent's window depth: a tighter shadow than the design's 0 30px
+        // 80px, smaller and lighter while another window has the focus,
+        // and none in high contrast.
+        shadow: !Style.contrast
+        shadowColor: window.active ? Style.shadowAppWindow : Style.shadowAppWindowInactive
+        shadowOffset: window.active ? 16 : 8
+        shadowSoftness: window.active ? 16 : 10
+        ambientColor: Style.shadowAmbient
         blur: window.transparency
     }
 

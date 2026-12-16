@@ -4,10 +4,10 @@ import QtQuick.Layouts
 // A short note near the bottom of a window that fades on its own ("Link
 // copied", "Firefox is installed"), with an optional icon and one action.
 // From wildos-store Toast (icon and action) and wildos-files Toast (plain
-// note): 52px with an icon or action, 40 without, radius 12, menu glass,
-// 4 s, or 8 s when there is an action to reach. Toasts are for the app's
-// own news; anything that matters after the window closes goes to a
-// system notification instead.
+// note): 52px with an icon or action, 40 without, radius 12, menu glass
+// with a small shadow, 4 s, or 8 s when there is an action to reach.
+// Toasts are for the app's own news; anything that matters after the
+// window closes goes to a system notification instead.
 Rectangle {
     id: toast
 
@@ -56,6 +56,20 @@ Rectangle {
     }
     Accessible.role: Accessible.AlertMessage
     Accessible.name: text
+
+    // A small shadow, as a tooltip has, around the glass but not under it.
+    BoxShadow {
+        z: -1
+        anchors.fill: parent
+        radius: toast.radius
+        surfaceColor: toast.color
+        cutOut: true
+        color: Style.shadowTooltip
+        verticalOffset: Style.shadowTooltipOffset
+        blur: 1.0
+        blurMax: Style.shadowTooltipBlur
+        ambientColor: Style.shadowAmbient
+    }
 
     // Hovering keeps it up, as Windows notifications do.
     HoverHandler {
