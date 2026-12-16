@@ -10,6 +10,7 @@
 #include <QStringDecoder>
 #include <QPointer>
 #include <QGuiApplication>
+#include <QDBusConnection>
 #include <fcntl.h>
 #include <QNetworkAccessManager>
 #include <QNetworkReply>
@@ -218,6 +219,7 @@ MessageRow rowFrom(const QString &accountId, const QString &folder, CamelMessage
     r.list = camel_message_info_get_mlist(mi) && *camel_message_info_get_mlist(mi);
     r.pinned = camel_message_info_get_user_flag(mi, "wildos-pinned");
     r.size = camel_message_info_get_size(mi);
+    r.messageId = camel_message_info_get_message_id(mi);
     if (const CamelNamedFlags *keywords = camel_message_info_get_user_flags(mi)) {
         for (guint i = 0; i < camel_named_flags_get_length(keywords); ++i) {
             r.keywords.append(str(camel_named_flags_get(keywords, i)));
@@ -349,11 +351,13 @@ MailEngine::MailEngine(QObject *parent)
 
     m_reloadTimer.setSingleShot(true);
     m_reloadTimer.setInterval(250);
-    connect(&m_reloadTimer, &QTimer::timeout, this, [this]() {
-        reloadMessages();
-        for (const QString &id : m_live.keys()) {
-            listFolders(id);
-        }
+    connect(&m_reloadTimer, &QTimer::timeout, this, &MailEngine::applyFolderChanges);
+    m_countsTimer.setSingleShot(true);
+    m_countsTimer.setInterval(100);
+    connect(&m_countsTimer, &QTimer::timeout, this, &MailEngine::rebuildFolderModel);
+
+    connect(this, &MailEngine::selectedChanged, this, [this]() {
+        m_messageModel->setSelection(m_selection);
     });
 
     // IDLE brings new mail to the Inbox as it arrives; the other folders
@@ -363,12 +367,29 @@ MailEngine::MailEngine(QObject *parent)
     connect(&m_pollTimer, &QTimer::timeout, this, &MailEngine::pollDue);
     m_pollTimer.start();
 
-    // Snoozed mail comes back on time, unread, at the top.
-    m_snoozeTimer.setInterval(60 * 1000);
+    // Snoozed mail comes back on time, unread, at the top. The timer is set
+    // for the next one due, so nothing is redone while none is.
+    m_snoozeTimer.setSingleShot(true);
     connect(&m_snoozeTimer, &QTimer::timeout, this, [this]() {
-        reloadMessages();
+        if (searching() || m_folderRole == QLatin1String("outbox")) {
+            armSnooze();
+        } else {
+            showFolderRows();
+        }
     });
-    m_snoozeTimer.start();
+
+    // The connection to the server rarely survives sleep, and nothing else
+    // would notice until the next poll.
+    QDBusConnection::systemBus().connect(QStringLiteral("org.freedesktop.login1"), QStringLiteral("/org/freedesktop/login1"),
+                                         QStringLiteral("org.freedesktop.login1.Manager"), QStringLiteral("PrepareForSleep"), this,
+                                         SLOT(onPrepareForSleep(bool)));
+    if (auto *app = qobject_cast<QGuiApplication *>(QCoreApplication::instance())) {
+        connect(app, &QGuiApplication::applicationStateChanged, this, [this](Qt::ApplicationState state) {
+            if (state == Qt::ApplicationActive) {
+                refreshIfStale(60);
+            }
+        });
+    }
 
     if (QNetworkInformation::loadBackendByFeatures(QNetworkInformation::Feature::Reachability)) {
         auto *info = QNetworkInformation::instance();
@@ -762,12 +783,16 @@ void MailEngine::connectAccount(const QString &id)
         if (account && account->keepAll) {
             CamelStore *s = m_live[id].store;
             g_object_ref(s);
+            ++m_downloading;
             setSyncStatus(tr("Downloading mail"));
             run([s]() {
                 camel_offline_store_prepare_for_offline_sync(CAMEL_OFFLINE_STORE(s), nullptr, nullptr);
                 g_object_unref(s);
             }, [this]() {
-                setSyncStatus({});
+                if (--m_downloading <= 0) {
+                    m_downloading = 0;
+                    setSyncStatus({});
+                }
             });
         }
     });
@@ -983,6 +1008,7 @@ void MailEngine::listFolders(const QString &id)
             return;
         }
         bool fetch = false;
+        const QString viewedBefore = roleFullName(id, m_folderRole);
         {
             QMutexLocker lock(&m_folderLock);
             Live &live = m_live[id];
@@ -1009,8 +1035,9 @@ void MailEngine::listFolders(const QString &id)
             }
         }
         // The first folder list after start-up: open the Inbox, or whichever
-        // of Favourites was open last time.
-        if (m_folderAccount.isEmpty() && m_folderFullName.isEmpty()) {
+        // of Favourites was open last time. Later lists only read it again
+        // if this account's folder for it changed.
+        if (m_folderAccount.isEmpty() && m_folderFullName.isEmpty() && roleFullName(id, m_folderRole) != viewedBefore) {
             reloadMessages();
         }
         if (m_restoringFolder && m_folderAccount == id && !entries->isEmpty()) {
@@ -1027,6 +1054,7 @@ void MailEngine::listFolders(const QString &id)
             }
         }
         rebuildFolderModel();
+        Q_EMIT rowsPendingChanged();
     });
 }
 
@@ -1318,22 +1346,309 @@ void MailEngine::watchStore(CamelStore *store)
     }
 }
 
-void MailEngine::onFolderChanged(CamelFolder *, CamelFolderChangeInfo *, gpointer self)
+namespace
 {
-    auto *engine = static_cast<MailEngine *>(self);
-    QMetaObject::invokeMethod(engine, &MailEngine::scheduleReload, Qt::QueuedConnection);
+QStringList uidList(GPtrArray *uids)
+{
+    QStringList out;
+    if (uids) {
+        out.reserve(uids->len);
+        for (guint i = 0; i < uids->len; ++i) {
+            out.append(str(static_cast<const char *>(uids->pdata[i])));
+        }
+    }
+    return out;
+}
 }
 
-void MailEngine::onStoreChanged(CamelStore *, gpointer, gpointer self)
+// Camel says which messages came, went or changed; only those are read
+// again, a moment later, together with whatever else changed meanwhile.
+void MailEngine::onFolderChanged(CamelFolder *folder, CamelFolderChangeInfo *info, gpointer self)
 {
     auto *engine = static_cast<MailEngine *>(self);
-    QMetaObject::invokeMethod(engine, &MailEngine::scheduleReload, Qt::QueuedConnection);
+    CamelStore *store = camel_folder_get_parent_store(folder);
+    const QString accountId = store ? str(camel_service_get_uid(CAMEL_SERVICE(store))) : QString();
+    const QString full = str(camel_folder_get_full_name(folder));
+    QStringList added, removed, changed;
+    if (info) {
+        added = uidList(info->uid_added);
+        removed = uidList(info->uid_removed);
+        changed = uidList(info->uid_changed);
+    }
+    QMetaObject::invokeMethod(engine, [engine, accountId, full, added, removed, changed]() {
+        engine->noteFolderChange(accountId, full, added, removed, changed);
+    }, Qt::QueuedConnection);
 }
 
+// A folder made, deleted or renamed: that account's folder list is read
+// again.
+void MailEngine::onStoreChanged(CamelStore *store, gpointer, gpointer self)
+{
+    auto *engine = static_cast<MailEngine *>(self);
+    const QString accountId = str(camel_service_get_uid(CAMEL_SERVICE(store)));
+    QMetaObject::invokeMethod(engine, [engine, accountId]() {
+        engine->m_relist.insert(accountId);
+        engine->scheduleReload();
+    }, Qt::QueuedConnection);
+}
+
+void MailEngine::noteFolderChange(const QString &accountId, const QString &full, const QStringList &added, const QStringList &removed,
+                                  const QStringList &changed)
+{
+    if (accountId.isEmpty() || !m_live.contains(accountId)) {
+        return;
+    }
+    FolderChanges &c = m_folderChanges[accountId + keySep + full];
+    c.accountId = accountId;
+    c.full = full;
+    for (const QString &uid : added + changed) {
+        c.changed.insert(uid);
+        c.removed.remove(uid);
+    }
+    for (const QString &uid : removed) {
+        c.removed.insert(uid);
+        c.changed.remove(uid);
+    }
+    // Camel said something changed without saying what, or so much changed
+    // that reading the folder again is quicker.
+    if ((added.isEmpty() && removed.isEmpty() && changed.isEmpty()) || c.changed.size() + c.removed.size() > 2000) {
+        c.all = true;
+    }
+    scheduleReload();
+}
+
+void MailEngine::applyFolderChanges()
+{
+    const QSet<QString> relist = std::exchange(m_relist, {});
+    for (const QString &id : relist) {
+        listFolders(id);
+    }
+    QSet<QString> viewed;
+    for (const auto &[accountId, full] : currentFolders()) {
+        viewed.insert(accountId + keySep + full);
+    }
+    const QStringList keys = m_folderChanges.keys();
+    for (const QString &fk : keys) {
+        // Applied once the read under way is done, so an older read never
+        // lands on top of a newer change.
+        if (m_folderBusy.value(fk) > 0) {
+            continue;
+        }
+        const FolderChanges c = m_folderChanges.take(fk);
+        if (!m_live.contains(c.accountId)) {
+            continue;
+        }
+        const bool kept = m_folderRows.contains(fk);
+        if (kept && !c.all) {
+            readFolderChanges(c);
+        } else if (kept || viewed.contains(fk)) {
+            readFolder(c.accountId, c.full, viewed.contains(fk) && !searching() ? m_generation : -1);
+        } else {
+            recountFolder(c.accountId, c.full);
+        }
+    }
+}
+
+bool MailEngine::isOutgoingFolder(const QString &accountId, const QString &full) const
+{
+    const QString role = roleOfFolder(accountId, full);
+    return role == QLatin1String("sent") || role == QLatin1String("drafts");
+}
+
+QString MailEngine::roleOfFolder(const QString &accountId, const QString &full) const
+{
+    for (const FolderEntry &f : m_live.value(accountId).folders) {
+        if (f.fullName == full) {
+            return f.role;
+        }
+    }
+    return {};
+}
+
+void MailEngine::readFolderChanges(const FolderChanges &changes)
+{
+    const QString accountId = changes.accountId;
+    const QString full = changes.full;
+    const QString fk = accountId + keySep + full;
+    const QStringList uids(changes.changed.cbegin(), changes.changed.cend());
+    const bool outgoing = isOutgoingFolder(accountId, full);
+    auto fresh = std::make_shared<QList<MessageRow>>();
+    auto gone = std::make_shared<QSet<QString>>(changes.removed);
+    auto failed = std::make_shared<bool>(false);
+    ++m_folderBusy[fk];
+    runLocal([this, accountId, full, uids, outgoing, fresh, gone, failed]() {
+        CamelFolder *folder = folderSync(accountId, full, nullptr);
+        if (!folder) {
+            *failed = true;
+            return;
+        }
+        const bool junk = full.contains(QLatin1String("Junk"), Qt::CaseInsensitive);
+        for (const QString &uid : uids) {
+            CamelMessageInfo *mi = camel_folder_get_message_info(folder, uid.toUtf8().constData());
+            if (!mi) {
+                gone->insert(uid);
+                continue;
+            }
+            const guint32 flags = camel_message_info_get_flags(mi);
+            if ((flags & (CAMEL_MESSAGE_DELETED | CAMEL_MESSAGE_JUNK)) && !junk) {
+                gone->insert(uid);
+            } else {
+                MessageRow r = rowFrom(accountId, full, mi);
+                r.outgoing = outgoing;
+                fresh->append(r);
+            }
+            g_object_unref(mi);
+        }
+    }, [this, accountId, full, fk, fresh, gone, failed]() {
+        if (--m_folderBusy[fk] <= 0) {
+            m_folderBusy.remove(fk);
+        }
+        if (m_folderChanges.contains(fk)) {
+            scheduleReload();
+        }
+        if (*failed || !m_folderRows.contains(fk) || !m_live.contains(accountId)) {
+            return;
+        }
+        QList<MessageRow> &rows = m_folderRows[fk];
+        QHash<QString, int> at;
+        at.reserve(rows.size());
+        for (int i = 0; i < rows.size(); ++i) {
+            at.insert(rows.at(i).uid, i);
+        }
+        QSet<QString> freshKeys;
+        QSet<QString> goneKeys;
+        for (const MessageRow &r : std::as_const(*fresh)) {
+            freshKeys.insert(r.key());
+            if (const int i = at.value(r.uid, -1); i >= 0) {
+                rows[i] = r;
+            } else {
+                at.insert(r.uid, rows.size());
+                rows.append(r);
+            }
+        }
+        if (!gone->isEmpty()) {
+            for (const QString &uid : std::as_const(*gone)) {
+                goneKeys.insert(accountId + keySep + full + keySep + uid);
+            }
+            rows.erase(std::remove_if(rows.begin(), rows.end(), [&gone](const MessageRow &r) {
+                return gone->contains(r.uid);
+            }), rows.end());
+        }
+        const QList<MessageRow> now = rows;
+        m_correspondentsDirty = true;
+        if (full.compare(QLatin1String("INBOX"), Qt::CaseInsensitive) == 0) {
+            checkNewMail(accountId, now);
+        } else if (roleOfFolder(accountId, full) == QLatin1String("junk")) {
+            applyJunkLists(QStringLiteral("junk"), now);
+        }
+        countFolder(accountId, full);
+        if (searching()) {
+            patchSearch(*fresh, goneKeys);
+            return;
+        }
+        if (currentFolders().contains(QPair<QString, QString>{accountId, full})) {
+            showFolderRows({}, freshKeys);
+        }
+    });
+}
+
+void MailEngine::countFolder(const QString &accountId, const QString &full)
+{
+    const auto rows = m_folderRows.constFind(accountId + keySep + full);
+    if (rows == m_folderRows.cend()) {
+        return;
+    }
+    const int unread = int(std::count_if(rows->cbegin(), rows->cend(), [](const MessageRow &r) {
+        return r.unread;
+    }));
+    setFolderCounts(accountId, full, unread, int(rows->size()));
+}
+
+// A folder not on view and never read this session: Camel's own counts.
+void MailEngine::recountFolder(const QString &accountId, const QString &full)
+{
+    auto unread = std::make_shared<int>(-1);
+    auto total = std::make_shared<int>(-1);
+    runLocal([this, accountId, full, unread, total]() {
+        CamelFolder *folder = folderSync(accountId, full, nullptr);
+        if (!folder) {
+            return;
+        }
+        CamelFolderSummary *summary = camel_folder_get_folder_summary(folder);
+        *unread = int(camel_folder_summary_get_unread_count(summary));
+        *total = qMax(0, int(camel_folder_summary_get_saved_count(summary)) - int(camel_folder_summary_get_deleted_count(summary)));
+    }, [this, accountId, full, unread, total]() {
+        if (*unread >= 0) {
+            setFolderCounts(accountId, full, *unread, *total);
+        }
+    });
+}
+
+void MailEngine::setFolderCounts(const QString &accountId, const QString &full, int unread, int total)
+{
+    {
+        QMutexLocker lock(&m_folderLock);
+        if (!m_live.contains(accountId)) {
+            return;
+        }
+        bool changed = false;
+        for (FolderEntry &f : m_live[accountId].folders) {
+            if (f.fullName == full && (f.unread != unread || f.total != total)) {
+                f.unread = unread;
+                f.total = total;
+                changed = true;
+            }
+        }
+        if (!changed) {
+            return;
+        }
+    }
+    m_countsTimer.start();
+}
+
+void MailEngine::patchSearch(const QList<MessageRow> &fresh, const QSet<QString> &gone)
+{
+    bool removed = false;
+    if (!gone.isEmpty()) {
+        const qsizetype before = m_searchRows.size();
+        m_searchRows.erase(std::remove_if(m_searchRows.begin(), m_searchRows.end(), [&gone](const MessageRow &r) {
+            return gone.contains(r.key());
+        }), m_searchRows.end());
+        removed = m_searchRows.size() != before;
+        for (const QString &k : gone) {
+            m_searchKeys.remove(k);
+        }
+    }
+    for (const MessageRow &r : fresh) {
+        const QString key = r.key();
+        if (!m_searchKeys.contains(key)) {
+            continue;
+        }
+        for (MessageRow &shown : m_searchRows) {
+            if (shown.key() == key) {
+                // A message text hit keeps the snippet it was found by.
+                const QString preview = shown.preview;
+                shown = r;
+                shown.preview = preview;
+                const MessageRow copy = shown;
+                m_messageModel->updateRow(key, [&copy](MessageRow &row) {
+                    row = copy;
+                });
+                break;
+            }
+        }
+    }
+    if (removed) {
+        m_messageModel->removeKeys(QStringList(gone.cbegin(), gone.cend()));
+    }
+}
+
+// Results on show stay as they are while searching: what changes in
+// their folders is put right in place (patchSearch), and only a new search
+// starts the passes again.
 void MailEngine::reloadMessages()
 {
     if (searching()) {
-        search(m_searchText);
         return;
     }
     const int generation = ++m_generation;
@@ -1341,17 +1656,16 @@ void MailEngine::reloadMessages()
     const bool outbox = m_folderRole == QLatin1String("outbox");
     const QString outboxAccount = m_folderAccount;
     auto rows = std::make_shared<QList<MessageRow>>();
-    QSet<QString> outgoingFolders;
-    for (auto it = m_live.cbegin(); it != m_live.cend(); ++it) {
-        for (const FolderEntry &f : it->folders) {
-            if (f.role == QLatin1String("sent") || f.role == QLatin1String("drafts")) {
-                outgoingFolders.insert(it.key() + keySep + f.fullName);
-            }
-        }
-    }
+    m_pendingFolders.clear();
     // The Outbox is files on this PC, read in one go.
     if (outbox) {
-        runLocal([outboxAccount, rows]() {
+        QSet<QString> stuck;
+        for (auto it = m_outboxFailures.cbegin(); it != m_outboxFailures.cend(); ++it) {
+            if (it.value() >= 3) {
+                stuck.insert(it.key());
+            }
+        }
+        runLocal([outboxAccount, rows, stuck]() {
             const QDir dir(outboxDir(outboxAccount));
             for (const QFileInfo &file : dir.entryInfoList({QStringLiteral("*.eml")}, QDir::Files)) {
                 CamelMimeMessage *message = camel_mime_message_new();
@@ -1367,7 +1681,9 @@ void MailEngine::reloadMessages()
                     r.subject = str(camel_mime_message_get_subject(message));
                     const QDateTime sendAt = MailEngine::outboxSendAt(file.fileName());
                     r.date = sendAt.isValid() ? sendAt : file.lastModified();
-                    if (sendAt.isValid()) {
+                    if (stuck.contains(file.filePath())) {
+                        r.preview = MailEngine::tr("Couldn't send. Open it to check the addresses, or delete it.");
+                    } else if (sendAt.isValid()) {
                         r.preview = MailEngine::tr("Sends %1").arg(QLocale().toString(sendAt, QLocale::ShortFormat));
                     }
                     rows->append(r);
@@ -1387,55 +1703,99 @@ void MailEngine::reloadMessages()
     // read on its own and replaces its rows as soon as it is done.
     showFolderRows();
     for (const auto &[accountId, full] : folders) {
-        const QString folderKey = accountId + keySep + full;
-        auto folderRows = std::make_shared<QList<MessageRow>>();
-        auto isInbox = std::make_shared<bool>(false);
-        const bool outgoing = outgoingFolders.contains(folderKey);
-        runLocal([this, accountId, full, folderRows, isInbox, outgoing]() {
-            GError *error = nullptr;
-            CamelFolder *folder = folderSync(accountId, full, &error);
-            g_clear_error(&error);
-            if (!folder) {
-                return;
-            }
-            camel_folder_summary_prepare_fetch_all(camel_folder_get_folder_summary(folder), nullptr);
-            GPtrArray *uids = camel_folder_get_uids(folder);
-            for (guint i = 0; i < uids->len; ++i) {
-                CamelMessageInfo *mi = camel_folder_get_message_info(folder, static_cast<const char *>(uids->pdata[i]));
-                if (!mi) {
-                    continue;
-                }
-                const guint32 flags = camel_message_info_get_flags(mi);
-                if (!(flags & (CAMEL_MESSAGE_DELETED | CAMEL_MESSAGE_JUNK)) || full.contains(QLatin1String("Junk"), Qt::CaseInsensitive)) {
-                    MessageRow r = rowFrom(accountId, full, mi);
-                    r.outgoing = outgoing;
-                    folderRows->append(r);
-                }
-                g_object_unref(mi);
-            }
-            camel_folder_free_uids(folder, uids);
-            *isInbox = (camel_folder_get_flags(folder) & CAMEL_FOLDER_IS_JUNK) == 0 && full.compare(QLatin1String("INBOX"), Qt::CaseInsensitive) == 0;
-        }, [this, generation, accountId, folderKey, folderRows, isInbox]() {
-            if (*isInbox) {
-                checkNewMail(accountId, *folderRows);
-            }
-            m_folderRows.insert(folderKey, *folderRows);
-            for (const FolderEntry &f : m_live.value(accountId).folders) {
-                if (folderKey == accountId + keySep + f.fullName && f.role == QLatin1String("junk")) {
-                    applyJunkLists(f.role, *folderRows);
-                }
-            }
-            m_correspondentsDirty = true;
-            if (generation == m_generation) {
-                showFolderRows(folderKey);
-            }
-        });
+        if (!m_folderRows.contains(accountId + keySep + full)) {
+            m_pendingFolders.insert(accountId + keySep + full);
+        }
+        readFolder(accountId, full, generation);
     }
+    Q_EMIT rowsPendingChanged();
+}
+
+void MailEngine::readFolder(const QString &accountId, const QString &full, int generation)
+{
+    const QString folderKey = accountId + keySep + full;
+    auto folderRows = std::make_shared<QList<MessageRow>>();
+    auto isInbox = std::make_shared<bool>(false);
+    const bool outgoing = isOutgoingFolder(accountId, full);
+    // This read takes in every change noted so far.
+    m_folderChanges.remove(folderKey);
+    ++m_folderBusy[folderKey];
+    runLocal([this, accountId, full, folderRows, isInbox, outgoing]() {
+        GError *error = nullptr;
+        CamelFolder *folder = folderSync(accountId, full, &error);
+        g_clear_error(&error);
+        if (!folder) {
+            return;
+        }
+        camel_folder_summary_prepare_fetch_all(camel_folder_get_folder_summary(folder), nullptr);
+        GPtrArray *uids = camel_folder_get_uids(folder);
+        for (guint i = 0; i < uids->len; ++i) {
+            CamelMessageInfo *mi = camel_folder_get_message_info(folder, static_cast<const char *>(uids->pdata[i]));
+            if (!mi) {
+                continue;
+            }
+            const guint32 flags = camel_message_info_get_flags(mi);
+            if (!(flags & (CAMEL_MESSAGE_DELETED | CAMEL_MESSAGE_JUNK)) || full.contains(QLatin1String("Junk"), Qt::CaseInsensitive)) {
+                MessageRow r = rowFrom(accountId, full, mi);
+                r.outgoing = outgoing;
+                folderRows->append(r);
+            }
+            g_object_unref(mi);
+        }
+        camel_folder_free_uids(folder, uids);
+        *isInbox = (camel_folder_get_flags(folder) & CAMEL_FOLDER_IS_JUNK) == 0 && full.compare(QLatin1String("INBOX"), Qt::CaseInsensitive) == 0;
+    }, [this, generation, accountId, full, folderKey, folderRows, isInbox]() {
+        if (--m_folderBusy[folderKey] <= 0) {
+            m_folderBusy.remove(folderKey);
+        }
+        if (m_folderChanges.contains(folderKey)) {
+            scheduleReload();
+        }
+        if (!m_live.contains(accountId)) {
+            return;
+        }
+        if (*isInbox) {
+            checkNewMail(accountId, *folderRows);
+        }
+        m_folderRows.insert(folderKey, *folderRows);
+        if (roleOfFolder(accountId, full) == QLatin1String("junk")) {
+            applyJunkLists(QStringLiteral("junk"), *folderRows);
+        }
+        m_correspondentsDirty = true;
+        countFolder(accountId, full);
+        if (generation == m_generation && !searching()) {
+            showFolderRows(folderKey);
+        }
+        if (m_pendingFolders.remove(folderKey)) {
+            Q_EMIT rowsPendingChanged();
+        }
+    });
+}
+
+bool MailEngine::rowsPending() const
+{
+    if (searching()) {
+        return false;
+    }
+    if (!m_pendingFolders.isEmpty()) {
+        return true;
+    }
+    // Before an account's folders are known there is nothing to read yet,
+    // and the list isn't empty, only not there.
+    if (m_folderRole == QLatin1String("outbox") || !currentFolders().isEmpty()) {
+        return false;
+    }
+    for (const Account &a : m_store.accounts()) {
+        if (m_live.value(a.id).folders.isEmpty() && m_live.value(a.id).problem.isEmpty()) {
+            return true;
+        }
+    }
+    return false;
 }
 
 // The rows of the folders on view, from each folder's last read, with
 // moves still on their way to the server left out and Undo's put back.
-void MailEngine::showFolderRows(const QString &fresh)
+void MailEngine::showFolderRows(const QString &freshFolder, const QSet<QString> &freshKeys)
 {
     const QList<QPair<QString, QString>> viewed = currentFolders();
     QList<MessageRow> rows;
@@ -1446,10 +1806,11 @@ void MailEngine::showFolderRows(const QString &fresh)
     // last read (marked read, flagged): that copy wins until the folder has
     // been read again. The folder just read is shown as the server has it.
     for (MessageRow &r : rows) {
-        if (r.accountId + keySep + r.folder == fresh) {
+        const QString key = r.key();
+        if ((!freshFolder.isEmpty() && r.accountId + keySep + r.folder == freshFolder) || freshKeys.contains(key)) {
             continue;
         }
-        if (const MessageRow *shown = m_messageModel->row(r.key())) {
+        if (const MessageRow *shown = m_messageModel->row(key)) {
             r.unread = shown->unread;
             r.flagged = shown->flagged;
             r.pinned = shown->pinned;
@@ -1467,6 +1828,20 @@ void MailEngine::showFolderRows(const QString &fresh)
         }
     }
     m_messageModel->reset(rows);
+    armSnooze();
+}
+
+void MailEngine::armSnooze()
+{
+    const QDateTime next = m_messageModel->nextSnoozeEnd();
+    if (!next.isValid()) {
+        m_snoozeTimer.stop();
+        return;
+    }
+    // A long wait is checked again within the hour, so a clock change or
+    // sleep can't leave it late for long.
+    const qint64 wait = qBound(qint64(500), QDateTime::currentDateTime().msecsTo(next) + 500, qint64(60 * 60 * 1000));
+    m_snoozeTimer.start(int(wait));
 }
 
 // A message in the Inbox that wasn't there the last time Mail looked, and
@@ -1560,11 +1935,31 @@ void MailEngine::processArrived(const QString &accountId, const QList<MessageRow
         }
     }
     sendAutoReplies(accountId, arrived, handled);
+    QList<MessageRow> notify;
     for (const MessageRow &r : arrived) {
         if (r.unread && !handled.contains(r.key()) && r.date > QDateTime::currentDateTime().addDays(-1)) {
-            Q_EMIT newMail(r.key(), r.fromName, r.subject, r.preview);
+            notify.append(r);
         }
     }
+    if (notify.size() <= 3) {
+        for (const MessageRow &r : std::as_const(notify)) {
+            Q_EMIT newMail(r.key(), r.fromName, r.subject, r.preview);
+        }
+        return;
+    }
+    // A pile at once (after the PC wakes, say) is one notification, as
+    // Outlook gives, rather than one each.
+    std::sort(notify.begin(), notify.end(), [](const MessageRow &a, const MessageRow &b) {
+        return a.date > b.date;
+    });
+    QStringList senders;
+    for (const MessageRow &r : std::as_const(notify)) {
+        const QString name = r.fromName.isEmpty() ? r.fromAddress : r.fromName;
+        if (!name.isEmpty() && !senders.contains(name)) {
+            senders.append(name);
+        }
+    }
+    Q_EMIT newMailGroup(notify.first().key(), int(notify.size()), senders.join(QStringLiteral(", ")));
 }
 
 QString MailEngine::defaultAccount() const
@@ -1632,21 +2027,42 @@ void MailEngine::refreshAccount(const QString &id)
             m_syncHold.start();
             Q_EMIT syncingChanged();
         }
+        auto problem = std::make_shared<QString>();
+        auto kind = std::make_shared<QString>();
         run(
-            [store]() {
+            [store, problem, kind]() {
                 // Asks for each folder's counts; Camel fetches new mail for the
                 // folders it has open.
+                GError *error = nullptr;
                 CamelFolderInfo *fi = camel_store_get_folder_info_sync(store, nullptr,
                                                                        CamelStoreGetFolderInfoFlags(CAMEL_STORE_FOLDER_INFO_RECURSIVE | CAMEL_STORE_FOLDER_INFO_REFRESH),
-                                                                       nullptr, nullptr);
+                                                                       nullptr, &error);
                 if (fi) {
                     camel_folder_info_free(fi);
                 }
+                if (error && !g_error_matches(error, G_IO_ERROR, G_IO_ERROR_CANCELLED)) {
+                    *problem = plainError(error, tr("Couldn't reach your email provider."));
+                    const bool auth = error->domain == CAMEL_SERVICE_ERROR && error->code == CAMEL_SERVICE_ERROR_CANT_AUTHENTICATE;
+                    *kind = auth ? QStringLiteral("password") : QStringLiteral("unreachable");
+                    qCWarning(mailLog) << "refresh failed:" << error->message;
+                }
+                g_clear_error(&error);
                 g_object_unref(store);
             },
-            [this]() {
+            [this, id, problem, kind]() {
                 if (--m_syncing == 0) {
                     Q_EMIT syncingChanged();
+                }
+                if (!m_live.contains(id)) {
+                    return;
+                }
+                if (problem->isEmpty()) {
+                    refreshWorked(id);
+                    // The counts of folders not open, which the refresh
+                    // just brought up to date.
+                    listFolders(id);
+                } else {
+                    refreshFailed(id, *kind, *problem);
                 }
             });
     }
@@ -1660,6 +2076,77 @@ void MailEngine::refreshAccount(const QString &id)
         });
     }
     sendOutbox();
+}
+
+void MailEngine::refreshWorked(const QString &id)
+{
+    m_refreshFailures.remove(id);
+    if (m_live.value(id).problemKind == QLatin1String("unreachable")) {
+        setProblem(id, {}, {});
+    }
+    m_lastUpdated = QDateTime::currentDateTime();
+    Q_EMIT lastUpdatedChanged();
+}
+
+void MailEngine::refreshFailed(const QString &id, const QString &kind, const QString &text)
+{
+    const int failures = ++m_refreshFailures[id];
+    if (failures == 1) {
+        QTimer::singleShot(30 * 1000, this, [this, id]() {
+            if (m_refreshFailures.value(id) > 0) {
+                refreshAccount(id);
+            }
+        });
+        return;
+    }
+    setProblem(id, kind, kind == QLatin1String("password") ? tr("The password wasn't accepted. Sign in again to keep getting mail.") : text);
+}
+
+void MailEngine::onPrepareForSleep(bool sleeping)
+{
+    if (!sleeping) {
+        // A moment for the network to come back first.
+        QTimer::singleShot(3000, this, &MailEngine::wake);
+    }
+}
+
+void MailEngine::wake()
+{
+    if (!m_online) {
+        // setOnline reconnects every account when the network returns.
+        return;
+    }
+    for (auto it = m_live.begin(); it != m_live.end(); ++it) {
+        const QString id = it.key();
+        if (!it->connected || Session::instance().password(id).isEmpty()) {
+            continue;
+        }
+        {
+            QMutexLocker lock(&m_folderLock);
+            it->connected = false;
+        }
+        CamelService *service = CAMEL_SERVICE(it->store);
+        g_object_ref(service);
+        // The old connection may be half dead after sleep; a clean one is
+        // quicker than waiting for it to time out.
+        run([service]() {
+            camel_service_disconnect_sync(service, FALSE, nullptr, nullptr);
+            g_object_unref(service);
+        }, [this, id]() {
+            connectAccount(id);
+        });
+    }
+}
+
+void MailEngine::refreshIfStale(int seconds)
+{
+    const QDateTime now = QDateTime::currentDateTime();
+    for (const Account &a : m_store.accounts()) {
+        const QDateTime last = m_lastCheck.value(a.id);
+        if (a.checkEvery >= 0 && last.isValid() && last.secsTo(now) > seconds) {
+            refreshAccount(a.id);
+        }
+    }
 }
 
 bool MailEngine::splitKey(const QString &key, QString *accountId, QString *folder, QString *uid)
@@ -1792,7 +2279,7 @@ void MailEngine::snooze(const QString &key, const QDateTime &until)
 
 // Moves happen in the list at once; the server is told in the background.
 // What was moved is remembered so Undo can put it back.
-void MailEngine::transfer(const QStringList &keys, const QString &targetRole, const QString &targetFullName, bool junkFlag)
+void MailEngine::transfer(const QStringList &keys, const QString &targetRole, const QString &targetFullName, bool junkFlag, bool forGood)
 {
     struct Item {
         QString accountId, full, uid, target;
@@ -1805,7 +2292,7 @@ void MailEngine::transfer(const QStringList &keys, const QString &targetRole, co
             continue;
         }
         item.target = targetFullName.isEmpty() ? roleFullName(item.accountId, targetRole) : targetFullName;
-        item.permanent = targetRole == QLatin1String("trash") && (item.target.isEmpty() || item.target == item.full);
+        item.permanent = forGood || (targetRole == QLatin1String("trash") && (item.target.isEmpty() || item.target == item.full));
         if (item.target.isEmpty() && targetRole == QLatin1String("archive")) {
             // No Archive folder on this server yet: make one, as Outlook does.
             item.target = QStringLiteral("Archive");
@@ -1827,12 +2314,16 @@ void MailEngine::transfer(const QStringList &keys, const QString &targetRole, co
     for (const Item &item : items) {
         moved << item.accountId + keySep + item.full + keySep + item.uid;
     }
+    const QSet<QString> movedSet(moved.cbegin(), moved.cend());
     // The selection moves on to the next message left in the list.
     QString next;
-    for (const QString &key : moved) {
-        const QString candidate = afterRemoving(key);
-        if (!moved.contains(candidate)) {
-            next = candidate;
+    const QString after = QSettings().value(QStringLiteral("mail/afterRemove"), QStringLiteral("next")).toString();
+    if (after != QLatin1String("list")) {
+        for (const QString &key : std::as_const(moved)) {
+            const QString candidate = m_messageModel->neighbour(key, after == QLatin1String("previous"));
+            if (!movedSet.contains(candidate)) {
+                next = candidate;
+            }
         }
     }
     QList<MessageRow> movedRows;
@@ -1845,10 +2336,22 @@ void MailEngine::transfer(const QStringList &keys, const QString &targetRole, co
     for (const QString &key : std::as_const(moved)) {
         m_pendingGone.insert(key);
     }
-    for (QList<MessageRow> &cached : m_folderRows) {
-        cached.erase(std::remove_if(cached.begin(), cached.end(), [&moved](const MessageRow &r) {
-            return moved.contains(r.key());
-        }), cached.end());
+    QSet<QString> touchedFolders;
+    for (const Item &item : std::as_const(items)) {
+        touchedFolders.insert(item.accountId + keySep + item.full);
+    }
+    for (const QString &fk : std::as_const(touchedFolders)) {
+        if (auto cached = m_folderRows.find(fk); cached != m_folderRows.end()) {
+            cached->erase(std::remove_if(cached->begin(), cached->end(), [&movedSet](const MessageRow &r) {
+                return movedSet.contains(r.key());
+            }), cached->end());
+        }
+    }
+    if (searching()) {
+        m_searchRows.erase(std::remove_if(m_searchRows.begin(), m_searchRows.end(), [&movedSet](const MessageRow &r) {
+            return movedSet.contains(r.key());
+        }), m_searchRows.end());
+        m_searchKeys.subtract(movedSet);
     }
     const bool quiet = m_quiet;
     int undoId = 0;
@@ -1995,7 +2498,17 @@ void MailEngine::undo()
         m_pendingBack.insert(r.key(), r);
         m_pendingGone.remove(r.key());
     }
-    reloadMessages();
+    if (searching()) {
+        for (const MessageRow &r : std::as_const(batch.rows)) {
+            if (!m_searchKeys.contains(r.key())) {
+                m_searchKeys.insert(r.key());
+                m_searchRows.append(r);
+            }
+        }
+        m_messageModel->reset(m_searchRows);
+    } else {
+        reloadMessages();
+    }
     if (batch.done) {
         moveBack(batch);
     } else {
@@ -2072,6 +2585,11 @@ void MailEngine::moveTo(const QString &key, const QString &fullName)
 void MailEngine::removeKeys(const QStringList &keys)
 {
     transfer(keys, QStringLiteral("trash"), {}, false);
+}
+
+void MailEngine::deleteKeysForGood(const QStringList &keys)
+{
+    transfer(keys, QStringLiteral("trash"), {}, false, true);
 }
 
 void MailEngine::archiveKeys(const QStringList &keys)
@@ -2684,14 +3202,41 @@ void MailEngine::addSearchRows(int generation, const QList<MessageRow> &rows)
         m_searchFresh = false;
         m_searchRows.clear();
         m_searchKeys.clear();
+        m_searchIds.clear();
     }
+    QSet<QString> replaced;
     for (const MessageRow &r : rows) {
         const QString key = r.key();
-        if (!m_searchKeys.contains(key)) {
-            m_searchKeys.insert(key);
-            m_searchRows.append(r);
-            added = true;
+        if (m_searchKeys.contains(key)) {
+            continue;
         }
+        // Gmail files one message under every label it has, and All Mail
+        // (shown as Archive) holds them all: it is listed once, from the
+        // label or Inbox rather than from All Mail.
+        if (r.messageId != 0) {
+            const QString id = r.accountId + keySep + QString::number(r.messageId);
+            const QString seen = m_searchIds.value(id);
+            if (!seen.isEmpty() && m_searchKeys.contains(seen)) {
+                QString seenAccount, seenFolder, seenUid;
+                splitKey(seen, &seenAccount, &seenFolder, &seenUid);
+                const bool betterHere = roleOfFolder(seenAccount, seenFolder) == QLatin1String("archive")
+                    && roleOfFolder(r.accountId, r.folder) != QLatin1String("archive");
+                if (!betterHere) {
+                    continue;
+                }
+                m_searchKeys.remove(seen);
+                replaced.insert(seen);
+            }
+            m_searchIds.insert(id, key);
+        }
+        m_searchKeys.insert(key);
+        m_searchRows.append(r);
+        added = true;
+    }
+    if (!replaced.isEmpty()) {
+        m_searchRows.erase(std::remove_if(m_searchRows.begin(), m_searchRows.end(), [&replaced](const MessageRow &r) {
+            return replaced.contains(r.key());
+        }), m_searchRows.end());
     }
     if (added) {
         m_messageModel->reset(m_searchRows);
@@ -5079,10 +5624,28 @@ void MailEngine::sendOutbox()
         CamelService *smtp = m_live[a.id].smtp;
         g_object_ref(smtp);
         const QString id = a.id;
-        const bool gmail = a.provider == QLatin1String("gmail");
+        // Gmail and Microsoft's servers file what is sent through them in
+        // Sent items themselves; a copy from Mail would be a second one.
+        const QString smtpHost = a.smtpHost.toLower();
+        const bool filesItself = a.provider == QLatin1String("gmail") || a.provider == QLatin1String("outlook") || a.auth == QLatin1String("microsoft")
+            || smtpHost.endsWith(QLatin1String(".office365.com")) || smtpHost.endsWith(QLatin1String(".outlook.com"))
+            || smtpHost.endsWith(QLatin1String("gmail.com"));
+        // A message that keeps failing (a bad address, too big) is passed
+        // over after a few tries so the ones behind it still go.
+        QFileInfoList due;
+        for (const QFileInfo &file : std::as_const(files)) {
+            if (m_outboxFailures.value(file.filePath()) < 3) {
+                due << file;
+            }
+        }
+        if (due.isEmpty()) {
+            continue;
+        }
         auto failed = std::make_shared<bool>(false);
         auto failure = std::make_shared<QString>();
-        run([this, smtp, files, id, gmail, failed, failure]() {
+        auto failedFiles = std::make_shared<QStringList>();
+        auto sentFiles = std::make_shared<QStringList>();
+        run([this, smtp, files = due, id, filesItself, failed, failure, failedFiles, sentFiles]() {
             for (const QFileInfo &file : files) {
                 // Claimed by renaming: Undo send and a second send of the
                 // Outbox both leave a claimed message alone.
@@ -5093,6 +5656,7 @@ void MailEngine::sendOutbox()
                 CamelMimeMessage *message = camel_mime_message_new();
                 CamelStream *stream = camel_stream_fs_new_with_name(claimed.toUtf8().constData(), O_RDONLY, 0, nullptr);
                 bool sent = false;
+                bool reached = true;
                 if (stream && camel_data_wrapper_construct_from_stream_sync(CAMEL_DATA_WRAPPER(message), stream, nullptr, nullptr)) {
                     CamelAddress *from = CAMEL_ADDRESS(camel_mime_message_get_from(message));
                     CamelAddress *recipients = CAMEL_ADDRESS(camel_internet_address_new());
@@ -5105,6 +5669,8 @@ void MailEngine::sendOutbox()
                     GError *error = nullptr;
                     if (camel_service_connect_sync(smtp, nullptr, &error)) {
                         sent = camel_transport_send_to_sync(CAMEL_TRANSPORT(smtp), message, from, recipients, &saved, nullptr, &error);
+                    } else {
+                        reached = false;
                     }
                     if (!sent) {
                         *failed = true;
@@ -5112,7 +5678,7 @@ void MailEngine::sendOutbox()
                     }
                     g_clear_error(&error);
                     g_object_unref(recipients);
-                    if (sent && !gmail && !saved) {
+                    if (sent && !filesItself && !saved) {
                         if (CamelFolder *folder = roleFolderSync(id, QStringLiteral("sent"), nullptr)) {
                             CamelMessageInfo *info = camel_message_info_new(nullptr);
                             camel_message_info_set_flags(info, CAMEL_MESSAGE_SEEN, CAMEL_MESSAGE_SEEN);
@@ -5125,13 +5691,32 @@ void MailEngine::sendOutbox()
                 g_object_unref(message);
                 if (!sent) {
                     QFile::rename(claimed, file.filePath());
-                    break;
+                    // The server couldn't be reached: the rest would fail
+                    // the same way, so they all wait for the next try. One
+                    // the server turned down doesn't hold up the others.
+                    if (!reached) {
+                        break;
+                    }
+                    failedFiles->append(file.filePath());
+                    continue;
                 }
+                sentFiles->append(file.filePath());
                 QFile::remove(claimed);
             }
             g_object_unref(smtp);
-        }, [this, failed, failure]() {
-            if (*failed) {
+        }, [this, failed, failure, failedFiles, sentFiles]() {
+            for (const QString &f : std::as_const(*sentFiles)) {
+                m_outboxFailures.remove(f);
+            }
+            bool newlyStuck = false;
+            for (const QString &f : std::as_const(*failedFiles)) {
+                if (++m_outboxFailures[f] == 3) {
+                    newlyStuck = true;
+                }
+            }
+            if (newlyStuck) {
+                Q_EMIT notice(tr("A message in the Outbox couldn't be sent after several tries. Open the Outbox to check it. %1").arg(*failure).trimmed());
+            } else if (*failed) {
                 Q_EMIT notice(tr("Couldn't send yet, so it's waiting in the Outbox. %1").arg(*failure).trimmed());
             }
             Q_EMIT outboxChanged();

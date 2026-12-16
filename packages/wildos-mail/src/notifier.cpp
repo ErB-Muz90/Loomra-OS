@@ -90,6 +90,7 @@ Notifier::Notifier(QObject *parent)
         QSettings().setValue(QStringLiteral("notifications/background"), m_background);
     });
     connect(MailEngine::instance(), &MailEngine::newMail, this, &Notifier::onNewMail);
+    connect(MailEngine::instance(), &MailEngine::newMailGroup, this, &Notifier::onNewMailGroup);
     QDBusConnection bus = QDBusConnection::sessionBus();
     bus.connect(service, path, service, QStringLiteral("ActionInvoked"), this, SLOT(onAction(uint, QString)));
     bus.connect(service, path, service, QStringLiteral("NotificationReplied"), this, SLOT(onReplied(uint, QString)));
@@ -120,6 +121,29 @@ void Notifier::onNewMail(const QString &key, const QString &from, const QString 
         body += QStringLiteral("\n") + preview.left(160).toHtmlEscaped();
     }
     call << QStringLiteral("Mail") << uint(0) << QStringLiteral("org.wildos.mail") << from << body << actions << hints << int(-1);
+    remember(call, key);
+}
+
+// Opening it opens the newest; Reply, Mark as read and Archive would only
+// reach that one, so they aren't offered.
+void Notifier::onNewMailGroup(const QString &key, int count, const QString &senders)
+{
+    if (!m_enabled) {
+        return;
+    }
+    QDBusMessage call = QDBusMessage::createMethodCall(service, path, service, QStringLiteral("Notify"));
+    const QStringList actions = {QStringLiteral("default"), tr("Open")};
+    const QVariantMap hints = {
+        {QStringLiteral("desktop-entry"), QStringLiteral("org.wildos.mail")},
+        {QStringLiteral("category"), QStringLiteral("email.arrived")},
+    };
+    call << QStringLiteral("Mail") << uint(0) << QStringLiteral("org.wildos.mail") << tr("%n new messages", nullptr, count)
+         << senders.left(160).toHtmlEscaped() << actions << hints << int(-1);
+    remember(call, key);
+}
+
+void Notifier::remember(const QDBusMessage &call, const QString &key)
+{
     auto *watcher = new QDBusPendingCallWatcher(QDBusConnection::sessionBus().asyncCall(call), this);
     connect(watcher, &QDBusPendingCallWatcher::finished, this, [this, watcher, key]() {
         QDBusPendingReply<uint> reply = *watcher;

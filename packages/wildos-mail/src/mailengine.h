@@ -86,6 +86,11 @@ class MailEngine : public QObject
     Q_PROPERTY(int outboxCount READ outboxCount NOTIFY outboxChanged)
     Q_PROPERTY(QString syncStatus READ syncStatus NOTIFY syncStatusChanged)
     Q_PROPERTY(bool passwordInWallet READ passwordInWallet CONSTANT)
+    // The folder on view hasn't been read from this PC yet, so an empty
+    // list means "wait", not "this folder is empty".
+    Q_PROPERTY(bool rowsPending READ rowsPending NOTIFY rowsPendingChanged)
+    // When an account last heard from its server without an error.
+    Q_PROPERTY(QDateTime lastUpdated READ lastUpdated NOTIFY lastUpdatedChanged)
 
 public:
     // True while a refresh asked of the accounts is still running, held for
@@ -195,6 +200,11 @@ public:
     {
         return AccountStore::walletExists();
     }
+    bool rowsPending() const;
+    QDateTime lastUpdated() const
+    {
+        return m_lastUpdated;
+    }
 
     // Favourites have no account: openFolder("", "inbox") shows every
     // account's inbox together.
@@ -215,6 +225,9 @@ public:
 
     // The same actions on several messages at once.
     Q_INVOKABLE void removeKeys(const QStringList &keys);
+    // Shift+Delete: gone from the server at once, with no Deleted items
+    // copy and no Undo.
+    Q_INVOKABLE void deleteKeysForGood(const QStringList &keys);
     Q_INVOKABLE void archiveKeys(const QStringList &keys);
     Q_INVOKABLE void junkKeys(const QStringList &keys);
     Q_INVOKABLE void moveKeys(const QStringList &keys, const QString &fullName);
@@ -473,6 +486,8 @@ Q_SIGNALS:
     void outboxChanged();
     void syncStatusChanged();
     void syncingChanged();
+    void rowsPendingChanged();
+    void lastUpdatedChanged();
     void accountTested(bool ok, const QString &message);
     void accountSaved(const QString &id);
     void notice(const QString &text);
@@ -480,10 +495,16 @@ Q_SIGNALS:
     void undoable(const QString &text);
     void undoChanged();
     void newMail(const QString &key, const QString &from, const QString &subject, const QString &preview);
+    // Several messages at once (after the PC wakes, say): one notification
+    // that opens the newest, as Outlook groups them.
+    void newMailGroup(const QString &key, int count, const QString &senders);
     void foundWith(const QString &address, const QVariantList &messages);
     void flaggedFound(const QVariantList &messages);
     void junkListsChanged();
     void sourceReady(const QString &key, const QString &text);
+
+private Q_SLOTS:
+    void onPrepareForSleep(bool sleeping);
 
 private:
     struct Live {
@@ -514,7 +535,7 @@ private:
     void watchFolder(CamelFolder *folder);
     void watchStore(CamelStore *store);
     QList<QPair<QString, QString>> currentFolders() const;
-    void transfer(const QStringList &keys, const QString &targetRole, const QString &targetFullName, bool junkFlag);
+    void transfer(const QStringList &keys, const QString &targetRole, const QString &targetFullName, bool junkFlag, bool forGood = false);
     struct Moved {
         QString accountId;
         QString from;
@@ -543,6 +564,19 @@ private:
     void setOnline(bool online);
     void setProblem(const QString &id, const QString &kind, const QString &text);
     void setSyncStatus(const QString &status);
+    // Accounts still downloading mail to keep; the status stays until the
+    // last one is done.
+    int m_downloading = 0;
+    // A refresh that failed: shown as a problem only if the next try, half
+    // a minute later, fails too, so a moment's blip never flashes a banner.
+    void refreshFailed(const QString &id, const QString &kind, const QString &text);
+    void refreshWorked(const QString &id);
+    QHash<QString, int> m_refreshFailures;
+    QDateTime m_lastUpdated;
+    // After sleep, or back at the window after a while: reconnect and look
+    // for new mail at once rather than at the next poll.
+    void wake();
+    void refreshIfStale(int seconds);
     void checkNewMail(const QString &accountId, const QList<MessageRow> &inboxRows);
     // What new mail goes through once it is known: rules, auto replies and
     // the notification.
@@ -586,7 +620,42 @@ private:
     // once when the folder is viewed again while it is read afresh, so one
     // slow account never holds up the others in a combined view.
     QHash<QString, QList<MessageRow>> m_folderRows;
-    void showFolderRows(const QString &fresh = {});
+    // freshFolder and freshKeys were just read from Camel, so they win over
+    // what the list shows; any other row keeps its on-screen changes.
+    void showFolderRows(const QString &freshFolder = {}, const QSet<QString> &freshKeys = {});
+    // Reads every message of one folder, replacing what was kept of it.
+    void readFolder(const QString &accountId, const QString &full, int generation);
+    // What Camel said changed in a folder since it was last read, gathered
+    // for a moment and then applied a message at a time instead of reading
+    // the whole folder again.
+    struct FolderChanges {
+        QString accountId;
+        QString full;
+        QSet<QString> changed;
+        QSet<QString> removed;
+        bool all = false;
+    };
+    QHash<QString, FolderChanges> m_folderChanges;
+    // Folders with a read under way; their changes wait for it.
+    QHash<QString, int> m_folderBusy;
+    QSet<QString> m_relist;
+    // Viewed folders being read for the first time.
+    QSet<QString> m_pendingFolders;
+    void noteFolderChange(const QString &accountId, const QString &full, const QStringList &added, const QStringList &removed,
+                          const QStringList &changed);
+    void applyFolderChanges();
+    void readFolderChanges(const FolderChanges &changes);
+    // Unread and total from the rows kept of a folder, for the folder pane.
+    void countFolder(const QString &accountId, const QString &full);
+    void recountFolder(const QString &accountId, const QString &full);
+    void setFolderCounts(const QString &accountId, const QString &full, int unread, int total);
+    QTimer m_countsTimer;
+    bool isOutgoingFolder(const QString &accountId, const QString &full) const;
+    QString roleOfFolder(const QString &accountId, const QString &full) const;
+    void armSnooze();
+    // Search results that changed or went in their folder, put right in
+    // place without searching again.
+    void patchSearch(const QList<MessageRow> &fresh, const QSet<QString> &gone);
     QString roleFullName(const QString &accountId, const QString &role) const;
 
     static void onFolderChanged(CamelFolder *folder, CamelFolderChangeInfo *info, gpointer self);
@@ -613,6 +682,9 @@ private:
     QVariantMap m_searchOptions;
     QList<MessageRow> m_searchRows;
     QSet<QString> m_searchKeys;
+    // Account and Message-ID to the result's key: Gmail shows a message once
+    // per label it carries, and search lists it once.
+    QHash<QString, QString> m_searchIds;
     std::shared_ptr<std::atomic_bool> m_searchCancel;
     int m_searchPasses = 0;
     bool m_searchFresh = false;
@@ -635,6 +707,9 @@ private:
     QTimer m_outboxTimer;
     void scheduleOutbox();
     bool m_sendingOutbox = false;
+    // How often each Outbox file has failed to send this session; after a
+    // few it is passed over so the messages behind it still go.
+    QHash<QString, int> m_outboxFailures;
     bool m_outboxAgain = false;
     // Names and addresses seen in the folders read so far, built when a
     // suggestion is first asked for after they change.

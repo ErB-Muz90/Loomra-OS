@@ -1,5 +1,6 @@
 #pragma once
 
+#include <QDBusMessage>
 #include <QHash>
 #include <QObject>
 #include <QtQml/qqmlregistration.h>
@@ -28,12 +29,15 @@ Q_SIGNALS:
 
 private Q_SLOTS:
     void onNewMail(const QString &key, const QString &from, const QString &subject, const QString &preview);
+    void onNewMailGroup(const QString &key, int count, const QString &senders);
     void onAction(uint id, const QString &action);
     void onReplied(uint id, const QString &text);
     void onClosed(uint id, uint reason);
     void onToken(uint id, const QString &token);
 
 private:
+    // Sends the notification and keeps which message it is for.
+    void remember(const QDBusMessage &call, const QString &key);
     void quickReply(const QString &key, const QString &text);
     QString keyFor(uint id) const;
     static QHash<uint, QString> readKeys();
