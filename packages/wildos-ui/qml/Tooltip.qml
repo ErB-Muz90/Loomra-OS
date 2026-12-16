@@ -2,8 +2,10 @@ import QtQuick
 import QtQuick.Templates as T
 
 // A hover label for icon-only buttons and anything else that needs a name:
-// one line of 12px text in the menu glass, 600ms after the pointer stops,
-// below the control. From wildos-files Tip. Plasmoids use it in place of
+// one line of 12px text in the menu glass with a small shadow, 400ms after
+// the pointer stops (Windows' hover time), below the control. Once one has
+// been up, the next one the pointer reaches within half a second shows at
+// once with no fade, so a toolbar can be read along. From wildos-files Tip. Plasmoids use it in place of
 // PlasmaCore.ToolTipArea, whose bold two-line Plasma tooltip is not the
 // Windows look.
 //
@@ -17,6 +19,8 @@ T.ToolTip {
     // "auto", or "above" or "below" to keep it on one side whatever the room.
     property string side: "auto"
     property bool above: false
+    // Shown straight after another tooltip, so it appears without a fade.
+    property bool arrivedWarm: false
 
     function fitsBelow(): bool {
         if (!parent) {
@@ -31,10 +35,14 @@ T.ToolTip {
     }
 
     // Positions are not bindable, so the room is measured each time it opens.
-    onAboutToShow: above = side === "above" || (side === "auto" && !fitsBelow())
+    onAboutToShow: {
+        above = side === "above" || (side === "auto" && !fitsBelow());
+        arrivedWarm = Style.tooltipWarm;
+    }
+    onAboutToHide: Style.tooltipClosed()
 
     popupType: ownWindow ? T.Popup.Window : T.Popup.Item
-    delay: 600
+    delay: Style.tooltipWarm ? 0 : Style.tooltipDelay
     timeout: 6000
     x: parent ? Math.round((parent.width - width) / 2) : 0
     y: !parent ? 0 : above ? -implicitHeight - 6 : parent.height + 6
@@ -55,15 +63,20 @@ T.ToolTip {
         tipWhenTruncated: false
     }
 
-    background: Rectangle {
+    background: BoxShadow {
         radius: Style.radiusXs
-        color: Style.glassMenu
-        border.width: 1
-        border.color: Style.borderMenu
+        surfaceColor: Style.glassMenu
+        borderWidth: 1
+        borderColor: Style.borderMenu
+        color: Style.shadowTooltip
+        verticalOffset: Style.shadowTooltipOffset
+        blur: 1.0
+        blurMax: Style.shadowTooltipBlur
+        ambientColor: Style.shadowAmbient
     }
 
     enter: Transition {
-        NumberAnimation { property: "opacity"; from: 0; to: 1; duration: Style.motionFast; easing: Style.easeOut }
+        NumberAnimation { property: "opacity"; from: 0; to: 1; duration: control.arrivedWarm ? 0 : Style.motionFast; easing: Style.easeDecelerate }
     }
     exit: Transition {
         NumberAnimation { property: "opacity"; from: 1; to: 0; duration: Math.round(Style.motionFast / 2); easing.type: Style.easeExit }
