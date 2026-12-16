@@ -311,14 +311,9 @@ Item {
 
     readonly property bool dropTarget: tasksRoot.dropHovered === task
 
-    // Sized by the artwork's visible shape, so every app sits at the same
-    // height whatever padding its icon file has.
-    UI.ThemeIcon {
+    TaskIcon {
         id: icon
-        trim: true
-        anchors.centerIn: parent
-        width: Style.icon
-        height: Style.icon
+        button: task
         source: task.model.decoration
         onSourceChanged: if (source) task.lastIcon = source
     }

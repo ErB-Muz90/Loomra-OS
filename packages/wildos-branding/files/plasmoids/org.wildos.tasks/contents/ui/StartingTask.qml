@@ -69,11 +69,8 @@ Item {
         }
     }
 
-    UI.ThemeIcon {
-        trim: true
-        anchors.centerIn: parent
-        width: Style.icon
-        height: Style.icon
+    TaskIcon {
+        button: starting
         source: starting.modelData.icon || "application-x-executable"
     }
 

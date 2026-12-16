@@ -779,11 +779,8 @@ PlasmoidItem {
             id: leaving
             property var source
 
-            UI.ThemeIcon {
-                trim: true
-                anchors.centerIn: parent
-                width: Style.icon
-                height: Style.icon
+            TaskIcon {
+                button: leaving
                 source: leaving.source
             }
 

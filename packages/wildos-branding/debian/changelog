@@ -1,3 +1,13 @@
+wildos-branding (0.1.206) trixie; urgency=medium
+
+  * Taskbar icons are no longer cut off at the sides: Terminal, Mail,
+    Slides, Music, Capture and Files showed only the middle 21 px of a
+    wider icon. They keep their height and spacing.
+  * Taskbar icons sit on whole screen pixels at 125% and 150% scaling,
+    so they are not resampled on the way to the screen.
+
+ -- Wild OS Developers <dev@wildos.io>  Wed, 16 Dec 2026 13:20:44 +0000
+
 wildos-branding (0.1.205) trixie; urgency=medium
 
   * Quick settings has a brightness slider for every screen that can be
