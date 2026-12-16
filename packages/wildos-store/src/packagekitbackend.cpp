@@ -1,5 +1,6 @@
 #include "packagekitbackend.h"
 #include "flatpakbackend.h"
+#include "timing.h"
 
 #include <PackageKit/Daemon>
 #include <PackageKit/Details>
@@ -12,6 +13,9 @@
 #include <QDir>
 #include <QDirIterator>
 #include <QFileInfo>
+#include <QProcess>
+#include <QProcessEnvironment>
+#include <QRegularExpression>
 #include <QTimer>
 
 #include <limits>
@@ -144,7 +148,7 @@ void PackageKitBackend::listUpdates(std::function<void(bool ok)> done)
 }
 
 void PackageKitBackend::resolveThen(const QStringList &packages, Transaction::Filters filters, int job,
-                                    std::function<Transaction *(const QStringList &ids)> next)
+                                    std::function<void(const QStringList &ids)> next)
 {
     auto ids = std::make_shared<QStringList>();
     Transaction *t = Daemon::resolve(packages, filters);
@@ -156,16 +160,14 @@ void PackageKitBackend::resolveThen(const QStringList &packages, Transaction::Fi
             Q_EMIT finished(job, false, tr("This app is not in the catalogue any more. Try again after the Store has refreshed."));
             return;
         }
-        Transaction *action = next(*ids);
-        if (!action) {
-            Q_EMIT finished(job, true, {});
-        }
+        next(*ids);
     });
 }
 
-void PackageKitBackend::watch(int job, Transaction *transaction, bool removing)
+void PackageKitBackend::watch(int job, Transaction *transaction, bool removing, std::function<void()> retry)
 {
     auto error = std::make_shared<QString>();
+    auto code = std::make_shared<Transaction::Error>(Transaction::ErrorUnknown);
     auto total = std::make_shared<qint64>(0);
     m_running.insert(job, transaction);
     if (m_cancelSoon.remove(job)) {
@@ -207,11 +209,21 @@ void PackageKitBackend::watch(int job, Transaction *transaction, bool removing)
         Q_EMIT progress(job, pct > 100 ? -1 : int(pct), status, {}, done, *total > 0 ? *total : -1);
     });
     connect(transaction, &Transaction::statusChanged, transaction, &Transaction::percentageChanged);
-    connect(transaction, &Transaction::errorCode, this, [error, removing](Transaction::Error code, const QString &) {
-        *error = errorText(code, removing);
+    connect(transaction, &Transaction::errorCode, this, [error, code, removing](Transaction::Error e, const QString &) {
+        *error = errorText(e, removing);
+        *code = e;
     });
-    connect(transaction, &Transaction::finished, this, [this, job, error](Transaction::Exit status, uint) {
+    connect(transaction, &Transaction::finished, this, [this, job, error, code, retry](Transaction::Exit status, uint) {
         m_running.remove(job);
+        // Only a plan apt could not work out is worth a second try: by then
+        // nothing has been downloaded or changed.
+        if (retry && status == Transaction::ExitFailed
+            && (*code == Transaction::ErrorDepResolutionFailed || *code == Transaction::ErrorPackageNotFound
+                || *code == Transaction::ErrorPackageIdInvalid || *code == Transaction::ErrorPackageConflicts
+                || *code == Transaction::ErrorCannotRemoveSystemPackage)) {
+            retry();
+            return;
+        }
         listInstalled();
         listUpdates();
         if (status == Transaction::ExitSuccess) {
@@ -244,11 +256,91 @@ void PackageKitBackend::seedInstalled(const QSet<QString> &packages)
 void PackageKitBackend::install(int job, const QStringList &packages)
 {
     Q_EMIT progress(job, -1, QStringLiteral("prepare"), {}, -1, -1);
-    resolveThen(packages, Transaction::FilterNotInstalled | Transaction::FilterArch | Transaction::FilterNewest, job, [this, job](const QStringList &ids) {
-        Transaction *t = Daemon::installPackages(ids);
-        watch(job, t, false);
-        return t;
+    resolveThen(packages, Transaction::FilterNotInstalled | Transaction::FilterArch | Transaction::FilterNewest, job, [this, job, packages](const QStringList &ids) {
+        newRecommends(packages, [this, job, ids](const QStringList &extras) {
+            if (extras.isEmpty()) {
+                watch(job, Daemon::installPackages(ids), false);
+                return;
+            }
+            qCInfo(lcStore) << "installing" << ids << "with" << extras.size() << "recommended packages";
+            watch(job, Daemon::installPackages(ids + extras), false, [this, job, ids] {
+                qCWarning(lcStore) << "installing" << ids << "with what it recommends failed, installing it alone";
+                watch(job, Daemon::installPackages(ids), false);
+            });
+        });
     });
+}
+
+// Wild OS turns APT::Install-Recommends off for the whole system to keep the
+// base lean, but apps from Debian are packaged expecting their Recommends,
+// and some only half work without them (GNOME Boxes cannot show a virtual
+// machine without qemu-system-modules-spice, a Recommends of a package it
+// depends on). So an app chosen in the Store gets what a plain Debian install
+// would give it: apt's own plan with Recommends on, followed through the
+// packages it brings. apt works that out without root and skips Recommends
+// that can't be installed. Only packages new to the system are taken, as
+// "+auto:" package ids, which PackageKit's apt backend installs marked as
+// automatically installed, so removing the app lets them go with it.
+void PackageKitBackend::newRecommends(const QStringList &packages, std::function<void(const QStringList &extras)> done)
+{
+    auto proc = new QProcess(this);
+    QProcessEnvironment env = QProcessEnvironment::systemEnvironment();
+    env.insert(QStringLiteral("LC_ALL"), QStringLiteral("C.UTF-8"));
+    proc->setProcessEnvironment(env);
+    proc->setProcessChannelMode(QProcess::SeparateChannels);
+    // A plan that removes anything is left to PackageKit, which asks first.
+    QStringList args{QStringLiteral("-s"), QStringLiteral("-q"), QStringLiteral("--no-remove"),
+                     QStringLiteral("-o"), QStringLiteral("APT::Install-Recommends=true"),
+                     QStringLiteral("-o"), QStringLiteral("APT::Install-Suggests=false"),
+                     QStringLiteral("install"), QStringLiteral("--")};
+    args << packages;
+    // A slow disk can hold apt up, but never the install itself.
+    auto timer = new QTimer(proc);
+    timer->setSingleShot(true);
+    connect(timer, &QTimer::timeout, proc, &QProcess::kill);
+    connect(proc, &QProcess::finished, this, [proc, packages, done](int exitCode, QProcess::ExitStatus exitStatus) {
+        proc->deleteLater();
+        if (exitStatus != QProcess::NormalExit || exitCode != 0) {
+            qCWarning(lcStore) << "could not work out what" << packages << "recommends:" << proc->readAllStandardError().trimmed();
+            done({});
+            return;
+        }
+        done(newPackageIds(proc->readAllStandardOutput(), packages));
+    });
+    connect(proc, &QProcess::errorOccurred, this, [proc, done](QProcess::ProcessError error) {
+        if (error == QProcess::FailedToStart) {
+            proc->deleteLater();
+            done({});
+        }
+    });
+    timer->start(60 * 1000);
+    proc->start(QStringLiteral("apt-get"), args);
+}
+
+QStringList PackageKitBackend::newPackageIds(const QByteArray &simulation, const QStringList &skip)
+{
+    // "Inst name (version origins [arch])" for a package new to the system;
+    // an upgrade has the installed version in brackets after the name and
+    // is left as it is.
+    static const QRegularExpression inst(QStringLiteral("^Inst (\\S+) \\((\\S+) .*\\[([^\\]]+)\\]\\)"));
+    QSet<QString> own;
+    for (const QString &name : skip) {
+        own.insert(name.section(QLatin1Char(':'), 0, 0));
+    }
+    QStringList ids;
+    const QStringList lines = QString::fromUtf8(simulation).split(QLatin1Char('\n'), Qt::SkipEmptyParts);
+    for (const QString &line : lines) {
+        const QRegularExpressionMatch m = inst.match(line);
+        if (!m.hasMatch()) {
+            continue;
+        }
+        const QString name = m.captured(1).section(QLatin1Char(':'), 0, 0);
+        if (own.contains(name)) {
+            continue;
+        }
+        ids << QStringLiteral("%1;%2;%3;+auto:wildos-store").arg(name, m.captured(2), m.captured(3));
+    }
+    return ids;
 }
 
 void PackageKitBackend::remove(int job, const QStringList &packages)
@@ -256,10 +348,9 @@ void PackageKitBackend::remove(int job, const QStringList &packages)
     Q_EMIT progress(job, -1, QStringLiteral("remove"), {}, -1, -1);
     resolveThen(packages, Transaction::FilterInstalled, job, [this, job](const QStringList &ids) {
         // Never take anything else with it: if another part of Wild OS
-        // depends on this app, PackageKit refuses and we say so.
-        Transaction *t = Daemon::removePackages(ids, false, true);
-        watch(job, t, true);
-        return t;
+        // depends on this app, PackageKit refuses and we say so. What it
+        // brought with it and nothing else needs goes too.
+        watch(job, Daemon::removePackages(ids, false, true), true);
     });
 }
 

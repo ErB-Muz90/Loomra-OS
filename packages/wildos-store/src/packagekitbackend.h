@@ -43,6 +43,8 @@ public:
 
     // What a failed transaction tells people, in plain words.
     static QString errorText(PackageKit::Transaction::Error error, bool removing);
+    // The packages new to the system in apt-get -s output, skip left out.
+    static QStringList newPackageIds(const QByteArray &simulation, const QStringList &skip);
 
 Q_SIGNALS:
     void installedChanged();
@@ -58,8 +60,13 @@ Q_SIGNALS:
 private:
     static qint64 secondsSinceSourcesChanged();
     void resolveThen(const QStringList &packages, PackageKit::Transaction::Filters filters, int job,
-                     std::function<PackageKit::Transaction *(const QStringList &ids)> next);
-    void watch(int job, PackageKit::Transaction *transaction, bool removing);
+                     std::function<void(const QStringList &ids)> next);
+    // retry runs instead of reporting a failure apt had in working out the
+    // plan, to try a smaller install.
+    void watch(int job, PackageKit::Transaction *transaction, bool removing, std::function<void()> retry = {});
+    // Package ids for what installing packages brings with Recommends on,
+    // marked to install as automatic. Empty when apt can't say.
+    void newRecommends(const QStringList &packages, std::function<void(const QStringList &extras)> done);
 
     QSet<QString> m_installed;
     QHash<QString, QString> m_versions;
