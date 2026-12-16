@@ -209,10 +209,16 @@ void ThemeIcon::paint(QPainter *painter)
     const qreal boxW = width() * m_contentScale;
     const qreal boxH = height() * m_contentScale;
     const qreal full = qMin(boxW * 1.25 / bounds.width(), boxH / bounds.height());
-    const int side = qMax(1, qRound(full));
-    const QImage image = renderSquare(m_icon, side, dpr);
-    const qreal scale = full / side;
-    const QPointF centre = bounds.center() * full;
-    const QRectF target(width() / 2 - centre.x(), height() / 2 - centre.y(), side * scale, side * scale);
-    painter->drawImage(target, image, QRectF(image.rect()));
+    // Worked out in screen pixels: the icon is rasterised once at the size
+    // it is shown and drawn on whole pixels, unscaled. Drawing it a fraction
+    // larger or a fraction of a pixel along resampled the finished picture
+    // and softened every edge in it.
+    const int side = qMax(1, qRound(full * dpr));
+    const QImage image = renderSquare(m_icon, side, 1.0);
+    const QPointF centre = bounds.center() * side;
+    const QPoint topLeft(qRound(width() * dpr / 2 - centre.x()), qRound(height() * dpr / 2 - centre.y()));
+    painter->save();
+    painter->scale(1 / dpr, 1 / dpr);
+    painter->drawImage(topLeft, image);
+    painter->restore();
 }
