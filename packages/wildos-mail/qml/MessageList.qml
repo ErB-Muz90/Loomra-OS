@@ -102,6 +102,15 @@ Rectangle {
         pane.keyboardMoved = true;
         list.positionViewAtIndex(i, ListView.Contain);
     }
+    // Opens or closes a conversation. Closing one whose message was picked
+    // picks the conversation's row instead, which is still there.
+    function toggleThread(key) {
+        MailEngine.messages.toggleThread(key);
+        const picked = MailEngine.selected;
+        if (picked.length > 0 && MailEngine.messages.indexOf(picked) < 0) {
+            MailEngine.selected = MailEngine.messages.threadHead(picked);
+        }
+    }
     function moveTo(index, extend) {
         const i = MailEngine.messages.indexOf(MailEngine.selected);
         pane.moveSelection(index - Math.max(0, i), extend);
@@ -471,6 +480,17 @@ Rectangle {
                     pane.moveTo(list.count - 1, extend);
                 } else if (event.key === Qt.Key_Space) {
                     pane.pageReading(!extend);
+                } else if ((event.key === Qt.Key_Right || event.key === Qt.Key_Left) && MailEngine.selected.length > 0
+                           && MailEngine.messages.conversations) {
+                    // Right opens the conversation, Left closes it from
+                    // its row or any message in it, as in Outlook.
+                    const key = MailEngine.selected;
+                    const head = MailEngine.messages.threadHead(key);
+                    const open = MailEngine.messages.threadOpen(key);
+                    const many = MailEngine.messages.conversationOf(head).length > 1;
+                    if (event.key === Qt.Key_Right ? (!open && many) : open) {
+                        pane.toggleThread(head);
+                    }
                 } else {
                     return;
                 }
@@ -511,6 +531,9 @@ Rectangle {
                 listActive: list.activeFocus
                 keyboardFocus: pane.keyboardMoved
                 dragged: pane.dragKey.length > 0 && (pane.dragSelection ? isSelected : key === pane.dragKey)
+                onThreadToggled: function (key) {
+                    pane.toggleThread(key);
+                }
                 onSelected: function (key) {
                     pane.keyboardMoved = false;
                     MailEngine.selected = key;

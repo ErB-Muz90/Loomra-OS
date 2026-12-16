@@ -535,6 +535,19 @@ private:
     void watchFolder(CamelFolder *folder);
     void watchStore(CamelStore *store);
     QList<QPair<QString, QString>> currentFolders() const;
+    // Sent for each account on view while conversations are on, so replies
+    // show in them; Sent itself isn't listed.
+    QList<QPair<QString, QString>> companionFolders() const;
+    bool onView(const QString &accountId, const QString &full) const;
+    // Gives each row its conversation, from the last time they were worked
+    // out, and works them out again on another thread when the messages on
+    // view have changed. False while the list should wait for that.
+    bool threadRows(QList<MessageRow> &rows);
+    QHash<QString, quint64> m_threadOf;
+    quint64 m_threadSignature = 0;
+    bool m_threadBusy = false;
+    // Its own worker, so conversations never queue behind the servers.
+    QThreadPool m_threadPool;
     void transfer(const QStringList &keys, const QString &targetRole, const QString &targetFullName, bool junkFlag, bool forGood = false);
     struct Moved {
         QString accountId;

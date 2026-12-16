@@ -327,8 +327,8 @@ bool MessageModel::before(const MessageRow &a, const MessageRow &b) const
             return x.localeAwareCompare(y) < 0;
         }
     } else if (m_sortBy == QLatin1String("subject")) {
-        const QString x = topic(a.subject);
-        const QString y = topic(b.subject);
+        const QString x = a.topic.isNull() ? topic(a.subject) : a.topic;
+        const QString y = b.topic.isNull() ? topic(b.subject) : b.topic;
         if (x != y) {
             return x.localeAwareCompare(y) < 0;
         }
@@ -378,12 +378,161 @@ void MessageModel::setConversations(bool on)
         return;
     }
     m_conversations = on;
+    m_open.clear();
     QSettings().setValue(QStringLiteral("mail/conversations"), on);
     beginResetModel();
     applyFilter();
     endResetModel();
+    // The reading pane goes back to one message when they are turned off.
+    ++m_threadRevision;
+    Q_EMIT threadsChanged();
     Q_EMIT conversationsChanged();
     Q_EMIT countChanged();
+}
+
+const MessageModel::ThreadInfo *MessageModel::threadOf(int at) const
+{
+    if (!m_conversations || at < 0 || at >= m_all.size()) {
+        return nullptr;
+    }
+    const quint64 id = m_all.at(at).thread;
+    if (id == 0) {
+        return nullptr;
+    }
+    const auto it = m_threads.constFind(id);
+    return it == m_threads.cend() ? nullptr : &*it;
+}
+
+MessageModel::Look MessageModel::lookOf(const QList<MessageRow> &rows, const Threads &threads, int at) const
+{
+    const MessageRow &r = rows.at(at);
+    Look look;
+    look.unread = r.unread;
+    look.flagged = r.flagged;
+    look.attachment = r.attachment;
+    if (!m_conversations || r.thread == 0) {
+        return look;
+    }
+    const auto it = threads.constFind(r.thread);
+    if (it == threads.cend()) {
+        return look;
+    }
+    if (it->head != at) {
+        look.level = 1;
+        look.count = 0;
+        if (it->head >= 0) {
+            look.headDate = rows.at(it->head).date;
+        }
+        return look;
+    }
+    look.count = int(it->members.size());
+    for (int m : it->members) {
+        const MessageRow &o = rows.at(m);
+        look.unread = look.unread || o.unread;
+        look.flagged = look.flagged || o.flagged;
+        look.attachment = look.attachment || o.attachment;
+    }
+    return look;
+}
+
+QStringList MessageModel::conversationKeys(const QStringList &keys) const
+{
+    if (!m_conversations) {
+        return keys;
+    }
+    QStringList out;
+    QSet<QString> seen;
+    const auto add = [&](const QString &k) {
+        if (!seen.contains(k)) {
+            seen.insert(k);
+            out.append(k);
+        }
+    };
+    for (const QString &key : keys) {
+        const int at = m_index.value(key, -1);
+        const ThreadInfo *t = threadOf(at);
+        if (!t || t->head != at) {
+            add(key);
+            continue;
+        }
+        for (int m : t->members) {
+            if (!m_all.at(m).companion) {
+                add(m_keys.at(m));
+            }
+        }
+    }
+    return out;
+}
+
+QStringList MessageModel::conversationOf(const QString &key) const
+{
+    if (key.isEmpty()) {
+        return {};
+    }
+    const int at = m_index.value(key, -1);
+    const ThreadInfo *t = threadOf(at);
+    if (!t || t->head != at || t->members.size() < 2) {
+        return {key};
+    }
+    QStringList out;
+    out.reserve(t->members.size());
+    for (int m : t->members) {
+        out.append(m_keys.at(m));
+    }
+    return out;
+}
+
+bool MessageModel::threadOpen(const QString &key) const
+{
+    const MessageRow *r = row(key);
+    return r && r->thread != 0 && m_open.contains(r->thread);
+}
+
+QString MessageModel::threadHead(const QString &key) const
+{
+    const ThreadInfo *t = threadOf(m_index.value(key, -1));
+    return t && t->head >= 0 ? m_keys.at(t->head) : key;
+}
+
+void MessageModel::toggleThread(const QString &key)
+{
+    const ThreadInfo *t = threadOf(m_index.value(key, -1));
+    if (!t || t->members.size() < 2) {
+        return;
+    }
+    const quint64 id = row(key)->thread;
+    if (!m_open.remove(id)) {
+        m_open.insert(id);
+    }
+    const QList<MessageRow> rows = m_all;
+    show(rows);
+    if (const int h = m_shownAt.value(m_threads.value(id).head, -1); h >= 0) {
+        Q_EMIT dataChanged(index(h), index(h), {ThreadOpenRole});
+    }
+}
+
+QVariantMap MessageModel::brief(const QString &key) const
+{
+    const MessageRow *r = row(key);
+    if (!r) {
+        return {};
+    }
+    return {{QStringLiteral("from"), r->fromName.isEmpty() ? r->fromAddress : r->fromName},
+            {QStringLiteral("fromAddress"), r->fromAddress},
+            {QStringLiteral("initials"), initials(r->fromName.isEmpty() ? r->fromAddress : r->fromName)},
+            {QStringLiteral("avatar"), colourOf(r->fromAddress)},
+            {QStringLiteral("preview"), r->preview},
+            {QStringLiteral("time"), timeLabel(r->date)},
+            {QStringLiteral("unread"), r->unread},
+            {QStringLiteral("draft"), r->draft}};
+}
+
+void MessageModel::threadsMoved()
+{
+    if (m_conversations) {
+        ++m_threadRevision;
+        Q_EMIT threadsChanged();
+    }
 }
 
 // The subject without its Re:, Fw: and their translations, which is how
@@ -408,6 +557,12 @@ QVariant MessageModel::data(const QModelIndex &index, int role) const
     if (!r) {
         return {};
     }
+    const int at = m_visible.at(index.row());
+    // Only a conversation's row looks through its messages; every other row
+    // answers from its own.
+    const ThreadInfo *thread = threadOf(at);
+    const bool child = thread && thread->head != at;
+    const bool head = thread && thread->head == at && thread->members.size() > 1;
     switch (role) {
     case KeyRole:
         return m_keys.at(m_visible.at(index.row()));
@@ -426,15 +581,16 @@ QVariant MessageModel::data(const QModelIndex &index, int role) const
     case TimeRole:
         return timeLabel(r->date);
     case SectionRole:
-        return sectionFor(*r);
+        // A message opened under its conversation stays in the row's group.
+        return child && thread->head >= 0 ? sectionFor(m_all.at(thread->head)) : sectionFor(*r);
     case UnreadRole:
-        return r->unread;
+        return head ? lookOf(m_all, m_threads, at).unread : r->unread;
     case FlaggedRole:
-        return r->flagged;
+        return head ? lookOf(m_all, m_threads, at).flagged : r->flagged;
     case PinnedRole:
         return r->pinned;
     case AttachmentRole:
-        return r->attachment;
+        return head ? lookOf(m_all, m_threads, at).attachment : r->attachment;
     case DraftRole:
         return r->draft;
     case FolderNameRole:
@@ -442,7 +598,13 @@ QVariant MessageModel::data(const QModelIndex &index, int role) const
     case AccountRole:
         return r->accountId;
     case ThreadCountRole:
-        return m_conversations ? m_threadCounts.value(topic(r->subject), 1) : 1;
+        return child ? 0 : thread ? int(thread->members.size()) : 1;
+    case ThreadLevelRole:
+        return child ? 1 : 0;
+    case ThreadOpenRole:
+        return head && m_open.contains(r->thread);
+    case OtherFolderRole:
+        return r->companion;
     case CategoriesRole:
         return categoriesFor(*r);
     case SizeRole:
@@ -476,6 +638,9 @@ QHash<int, QByteArray> MessageModel::roleNames() const
         {CategoriesRole, "categories"},
         {SizeRole, "size"},
         {SelectedRole, "isSelected"},
+        {ThreadLevelRole, "threadLevel"},
+        {ThreadOpenRole, "threadOpen"},
+        {OtherFolderRole, "otherFolder"},
     };
 }
 
@@ -499,9 +664,11 @@ void MessageModel::setAll(const QList<MessageRow> &rows)
     m_keys.reserve(m_all.size());
     m_index.clear();
     m_index.reserve(m_all.size());
+    m_companions = 0;
     for (int i = 0; i < m_all.size(); ++i) {
         m_keys.append(m_all.at(i).key());
         m_index.insert(m_keys.constLast(), i);
+        m_companions += m_all.at(i).companion ? 1 : 0;
     }
 }
 
@@ -539,8 +706,13 @@ void MessageModel::reset(const QList<MessageRow> &rows)
     std::stable_sort(sorted.begin(), sorted.end(), [this](const MessageRow &a, const MessageRow &b) {
         return before(a, b);
     });
-    QHash<QString, int> newThreadCounts;
-    const QList<int> newVisible = filterRows(sorted, &newThreadCounts);
+    show(sorted);
+}
+
+void MessageModel::show(const QList<MessageRow> &sorted)
+{
+    Threads newThreads;
+    const QList<int> newVisible = filterRows(sorted, &newThreads);
     QStringList newKeys;
     newKeys.reserve(newVisible.size());
     for (int v : newVisible) {
@@ -556,34 +728,34 @@ void MessageModel::reset(const QList<MessageRow> &rows)
     // every row changed on every reload re-ran every delegate's bindings
     // many times a second while a big mailbox synced, which kept QML's
     // garbage collector busy enough to crash Qt 6.8.
-    const auto differs = [&](const QString &key, const MessageRow &now) {
+    const auto differs = [&](const QString &key, int now) {
         const int was = m_index.value(key, -1);
         if (was < 0) {
             return false;
         }
-        if (!(m_all.at(was) == now)) {
+        if (!(m_all.at(was) == sorted.at(now))) {
             return true;
         }
         if (!m_conversations) {
             return false;
         }
-        const QString t = topic(now.subject);
-        return m_threadCounts.value(t, 1) != newThreadCounts.value(t, 1);
+        return !(lookOf(m_all, m_threads, was) == lookOf(sorted, newThreads, now));
     };
 
     if (oldKeys == newKeys) {
         QList<int> changed;
         for (int j = 0; j < newKeys.size(); ++j) {
-            if (differs(newKeys.at(j), sorted.at(newVisible.at(j)))) {
+            if (differs(newKeys.at(j), newVisible.at(j))) {
                 changed.append(j);
             }
         }
         setAll(sorted);
         m_visible = newVisible;
-        m_threadCounts = newThreadCounts;
+        m_threads = newThreads;
         reindexVisible();
         announceRows(changed);
         Q_EMIT countChanged();
+        threadsMoved();
         return;
     }
 
@@ -616,16 +788,17 @@ void MessageModel::reset(const QList<MessageRow> &rows)
         beginResetModel();
         setAll(sorted);
         m_visible = newVisible;
-        m_threadCounts = newThreadCounts;
+        m_threads = newThreads;
         reindexVisible();
         endResetModel();
         Q_EMIT countChanged();
+        threadsMoved();
         return;
     }
 
     QList<int> changed;
     for (int j = 0; j < newKeys.size(); ++j) {
-        if (oldSet.contains(newKeys.at(j)) && differs(newKeys.at(j), sorted.at(newVisible.at(j)))) {
+        if (oldSet.contains(newKeys.at(j)) && differs(newKeys.at(j), newVisible.at(j))) {
             changed.append(j);
         }
     }
@@ -649,7 +822,7 @@ void MessageModel::reset(const QList<MessageRow> &rows)
     // new data, then insert the new rows where they belong.
     setAll(sorted);
     m_visible = commonVisible;
-    m_threadCounts = newThreadCounts;
+    m_threads = newThreads;
     for (int j = 0; j < newKeys.size();) {
         if (oldSet.contains(newKeys.at(j))) {
             ++j;
@@ -669,18 +842,28 @@ void MessageModel::reset(const QList<MessageRow> &rows)
     reindexVisible();
     announceRows(changed);
     Q_EMIT countChanged();
+    threadsMoved();
 }
 
 void MessageModel::removeKeys(const QStringList &keys)
 {
     const QSet<QString> gone(keys.cbegin(), keys.cend());
+    // An open conversation whose row goes takes the rest of its rows along,
+    // Sent's included, though those stay in Sent.
+    QSet<QString> hidden = gone;
+    for (int v : std::as_const(m_visible)) {
+        const ThreadInfo *t = threadOf(v);
+        if (t && t->head >= 0 && t->head != v && gone.contains(m_keys.at(t->head))) {
+            hidden.insert(m_keys.at(v));
+        }
+    }
     for (int i = m_visible.size() - 1; i >= 0;) {
-        if (!gone.contains(m_keys.at(m_visible.at(i)))) {
+        if (!hidden.contains(m_keys.at(m_visible.at(i)))) {
             --i;
             continue;
         }
         int first = i;
-        while (first > 0 && gone.contains(m_keys.at(m_visible.at(first - 1)))) {
+        while (first > 0 && hidden.contains(m_keys.at(m_visible.at(first - 1)))) {
             --first;
         }
         beginRemoveRows({}, first, i);
@@ -701,8 +884,24 @@ void MessageModel::removeKeys(const QStringList &keys)
         v = newIndex.at(v);
     }
     setAll(kept);
+    for (auto it = m_threads.begin(); it != m_threads.end();) {
+        QList<int> members;
+        for (int m : std::as_const(it->members)) {
+            if (newIndex.at(m) >= 0) {
+                members.append(newIndex.at(m));
+            }
+        }
+        if (members.isEmpty()) {
+            it = m_threads.erase(it);
+            continue;
+        }
+        it->members = members;
+        it->head = it->head >= 0 ? newIndex.at(it->head) : -1;
+        ++it;
+    }
     reindexVisible();
     Q_EMIT countChanged();
+    threadsMoved();
 }
 
 void MessageModel::updateRow(const QString &key, const std::function<void(MessageRow &)> &change)
@@ -715,6 +914,12 @@ void MessageModel::updateRow(const QString &key, const std::function<void(Messag
     const int shown = indexOf(key);
     if (shown >= 0) {
         Q_EMIT dataChanged(index(shown), index(shown));
+    }
+    // The conversation's row shows it too, read or flagged.
+    if (const ThreadInfo *t = threadOf(i); t && t->head >= 0 && t->head != i) {
+        if (const int h = m_shownAt.value(t->head, -1); h >= 0) {
+            Q_EMIT dataChanged(index(h), index(h));
+        }
     }
 }
 
@@ -820,42 +1025,78 @@ QString MessageModel::neighbour(const QString &key, bool previousFirst) const
 
 void MessageModel::applyFilter()
 {
-    m_visible = filterRows(m_all, &m_threadCounts);
+    m_visible = filterRows(m_all, &m_threads);
     reindexVisible();
+    threadsMoved();
 }
 
-QList<int> MessageModel::filterRows(const QList<MessageRow> &rows, QHash<QString, int> *threadCounts) const
+QList<int> MessageModel::filterRows(const QList<MessageRow> &rows, Threads *threads) const
 {
     QList<int> visible;
     visible.reserve(rows.size());
-    threadCounts->clear();
-    QSet<QString> shown;
+    threads->clear();
     const QDateTime now = QDateTime::currentDateTime();
     const bool category = m_filter.startsWith(QLatin1String("category:"));
     const QString keyword = category ? keywordFor(m_filter.mid(9)) : QString();
-    for (int i = 0; i < rows.size(); ++i) {
-        const MessageRow &r = rows.at(i);
-        if (r.snoozedUntil.isValid() && r.snoozedUntil > now) {
-            continue;
-        }
+    const auto snoozed = [&now](const MessageRow &r) {
+        return r.snoozedUntil.isValid() && r.snoozedUntil > now;
+    };
+    const auto passes = [&](const MessageRow &r) {
         if ((m_filter == QLatin1String("unread") && !r.unread) || (m_filter == QLatin1String("flagged") && !r.flagged)
             || (m_filter == QLatin1String("attachments") && !r.attachment)) {
-            continue;
+            return false;
         }
-        if (category && !r.keywords.contains(keyword)) {
-            continue;
-        }
-        // rows are in the list's order, so the first of each topic is the
-        // one the conversation shows.
-        if (m_conversations && !r.subject.trimmed().isEmpty()) {
-            const QString t = topic(r.subject);
-            (*threadCounts)[t] += 1;
-            if (shown.contains(t)) {
-                continue;
+        return !category || r.keywords.contains(keyword);
+    };
+    if (!m_conversations) {
+        for (int i = 0; i < rows.size(); ++i) {
+            const MessageRow &r = rows.at(i);
+            if (!r.companion && !snoozed(r) && passes(r)) {
+                visible.append(i);
             }
-            shown.insert(t);
         }
+        return visible;
+    }
+    // Every message of each conversation, whatever the filter, so acting on
+    // its row acts on all of it.
+    for (int i = 0; i < rows.size(); ++i) {
+        const MessageRow &r = rows.at(i);
+        if (r.thread != 0 && !snoozed(r)) {
+            (*threads)[r.thread].members.append(i);
+        }
+    }
+    for (ThreadInfo &t : *threads) {
+        if (t.members.size() > 1) {
+            std::stable_sort(t.members.begin(), t.members.end(), [&rows](int a, int b) {
+                return rows.at(a).date > rows.at(b).date;
+            });
+        }
+    }
+    // rows are in the list's order, so the first of a conversation that
+    // passes the filter is the one its row shows. An opened conversation
+    // lists the rest of it under the row, newest first, as Outlook does.
+    for (int i = 0; i < rows.size(); ++i) {
+        const MessageRow &r = rows.at(i);
+        if (r.companion || snoozed(r) || !passes(r)) {
+            continue;
+        }
+        if (r.thread == 0) {
+            visible.append(i);
+            continue;
+        }
+        ThreadInfo &t = (*threads)[r.thread];
+        if (t.head >= 0) {
+            continue;
+        }
+        t.head = i;
         visible.append(i);
+        if (t.members.size() > 1 && m_open.contains(r.thread)) {
+            for (int m : std::as_const(t.members)) {
+                if (m != i) {
+                    visible.append(m);
+                }
+            }
+        }
     }
     return visible;
 }

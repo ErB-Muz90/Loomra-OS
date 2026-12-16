@@ -21,6 +21,7 @@
 #include <QTimeZone>
 #include "composer.h"
 #include "microsoftsignin.h"
+#include "threads.h"
 #include <QSaveFile>
 #include <QSslSocket>
 #include <QJsonDocument>
@@ -189,6 +190,26 @@ QString firstNames(const gchar *raw)
     return names.join(QStringLiteral(", "));
 }
 
+// Everyone a message is from or to, as hashes of their addresses, for
+// telling one conversation from another with the same subject.
+void addPeople(const gchar *raw, QList<uint> *out)
+{
+    if (!raw || !*raw) {
+        return;
+    }
+    CamelInternetAddress *addr = camel_internet_address_new();
+    if (camel_address_decode(CAMEL_ADDRESS(addr), raw) > 0) {
+        for (int i = 0; i < camel_address_length(CAMEL_ADDRESS(addr)); ++i) {
+            const gchar *n = nullptr;
+            const gchar *a = nullptr;
+            if (camel_internet_address_get(addr, i, &n, &a) && a && *a) {
+                out->append(uint(qHash(QString::fromUtf8(a).toLower())));
+            }
+        }
+    }
+    g_object_unref(addr);
+}
+
 QString outboxDir(const QString &accountId)
 {
     return QStandardPaths::writableLocation(QStandardPaths::AppDataLocation) + QStringLiteral("/outbox/") + accountId;
@@ -220,6 +241,18 @@ MessageRow rowFrom(const QString &accountId, const QString &folder, CamelMessage
     r.pinned = camel_message_info_get_user_flag(mi, "wildos-pinned");
     r.size = camel_message_info_get_size(mi);
     r.messageId = camel_message_info_get_message_id(mi);
+    // Camel keeps In-Reply-To with the References.
+    if (const GArray *refs = camel_message_info_get_references(mi)) {
+        r.references.reserve(refs->len);
+        for (guint i = 0; i < refs->len; ++i) {
+            r.references.append(g_array_index(refs, guint64, i));
+        }
+    }
+    r.topic = MessageModel::topic(r.subject);
+    r.reply = r.topic != r.subject.simplified().toLower();
+    addPeople(camel_message_info_get_from(mi), &r.people);
+    addPeople(camel_message_info_get_to(mi), &r.people);
+    addPeople(camel_message_info_get_cc(mi), &r.people);
     if (const CamelNamedFlags *keywords = camel_message_info_get_user_flags(mi)) {
         for (guint i = 0; i < camel_named_flags_get_length(keywords); ++i) {
             r.keywords.append(str(camel_named_flags_get(keywords, i)));
@@ -335,6 +368,18 @@ MailEngine::MailEngine(QObject *parent)
     m_messageModel->folderName = [this](const QString &accountId, const QString &folder) {
         return folderLabel(accountId, folder);
     };
+    // Turning conversations on brings in Sent, whose replies belong in them.
+    connect(m_messageModel, &MessageModel::conversationsChanged, this, [this]() {
+        if (searching()) {
+            return;
+        }
+        for (const auto &[accountId, full] : companionFolders()) {
+            if (!m_folderRows.contains(accountId + keySep + full)) {
+                readFolder(accountId, full, m_generation);
+            }
+        }
+        showFolderRows();
+    });
 
     // A transfer's counts come from its worker; the page reads them a few
     // times a second rather than being told of every message.
@@ -456,9 +501,13 @@ void MailEngine::select(const QString &key)
     // before it counts as read (2 by default, so arrowing past a message
     // doesn't), -1 when the selection moves on, -2 never.
     const int markRead = QSettings().value(QStringLiteral("mail/markRead"), 2).toInt();
+    // A conversation opens with its unread messages unfolded, so they are
+    // all read with it.
     const auto markIfUnread = [this](const QString &k) {
-        if (const MessageRow *r = m_messageModel->row(k); r && r->unread) {
-            setRead(k, true);
+        for (const QString &m : m_messageModel->conversationKeys({k})) {
+            if (const MessageRow *r = m_messageModel->row(m); r && r->unread) {
+                setRead(m, true);
+            }
         }
     };
     if (markRead == -1) {
@@ -1203,6 +1252,29 @@ QList<QPair<QString, QString>> MailEngine::currentFolders() const
     return list;
 }
 
+QList<QPair<QString, QString>> MailEngine::companionFolders() const
+{
+    QList<QPair<QString, QString>> list;
+    if (!m_messageModel->conversations()) {
+        return list;
+    }
+    const QList<QPair<QString, QString>> viewed = currentFolders();
+    for (const auto &[accountId, full] : viewed) {
+        const QString sent = roleFullName(accountId, QStringLiteral("sent"));
+        const QPair<QString, QString> folder{accountId, sent};
+        if (!sent.isEmpty() && !viewed.contains(folder) && !list.contains(folder)) {
+            list.append(folder);
+        }
+    }
+    return list;
+}
+
+bool MailEngine::onView(const QString &accountId, const QString &full) const
+{
+    const QPair<QString, QString> folder{accountId, full};
+    return currentFolders().contains(folder) || companionFolders().contains(folder);
+}
+
 void MailEngine::openLastFolder()
 {
     QSettings settings;
@@ -1424,7 +1496,7 @@ void MailEngine::applyFolderChanges()
         listFolders(id);
     }
     QSet<QString> viewed;
-    for (const auto &[accountId, full] : currentFolders()) {
+    for (const auto &[accountId, full] : currentFolders() + companionFolders()) {
         viewed.insert(accountId + keySep + full);
     }
     const QStringList keys = m_folderChanges.keys();
@@ -1546,7 +1618,7 @@ void MailEngine::readFolderChanges(const FolderChanges &changes)
             patchSearch(*fresh, goneKeys);
             return;
         }
-        if (currentFolders().contains(QPair<QString, QString>{accountId, full})) {
+        if (onView(accountId, full)) {
             showFolderRows({}, freshKeys);
         }
     });
@@ -1708,6 +1780,13 @@ void MailEngine::reloadMessages()
         }
         readFolder(accountId, full, generation);
     }
+    // Sent, for the replies in conversations: read once, then kept up to
+    // date by its changes like any folder on view.
+    for (const auto &[accountId, full] : companionFolders()) {
+        if (!m_folderRows.contains(accountId + keySep + full)) {
+            readFolder(accountId, full, generation);
+        }
+    }
     Q_EMIT rowsPendingChanged();
 }
 
@@ -1827,8 +1906,74 @@ void MailEngine::showFolderRows(const QString &freshFolder, const QSet<QString> 
             rows.append(r);
         }
     }
+    if (m_messageModel->conversations()) {
+        for (const auto &[accountId, full] : companionFolders()) {
+            const QString fk = accountId + keySep + full;
+            for (MessageRow r : m_folderRows.value(fk)) {
+                if (!m_pendingGone.contains(r.key())) {
+                    r.companion = true;
+                    rows.append(r);
+                }
+            }
+        }
+        if (!threadRows(rows)) {
+            return;
+        }
+    }
     m_messageModel->reset(rows);
     armSnooze();
+}
+
+bool MailEngine::threadRows(QList<MessageRow> &rows)
+{
+    // Which messages are on view, and what each answers. A change of flags
+    // only (the usual case) keeps the conversations worked out last time.
+    quint64 signature = quint64(rows.size());
+    bool known = false;
+    for (MessageRow &r : rows) {
+        const QString key = r.key();
+        signature = signature * 1099511628211ULL + (quint64(qHash(key)) ^ r.messageId) + quint64(r.references.size());
+        const auto it = m_threadOf.constFind(key);
+        r.thread = it == m_threadOf.cend() ? 0 : *it;
+        known = known || r.thread != 0;
+    }
+    if (signature == m_threadSignature) {
+        return true;
+    }
+    // One at a time; the one under way shows the rows again when done,
+    // which starts the next if they have changed since.
+    if (!m_threadBusy) {
+        m_threadBusy = true;
+        QList<ThreadInput> input;
+        input.reserve(rows.size());
+        for (const MessageRow &r : std::as_const(rows)) {
+            input.append({r.key(), r.messageId, r.references, r.topic, r.reply, r.date.toSecsSinceEpoch(), r.people});
+        }
+        QSet<uint> own;
+        for (const Account &a : m_store.accounts()) {
+            for (const QString &from : fromAddresses(a.id)) {
+                const qsizetype open = from.indexOf(QLatin1Char('<'));
+                const QString address = open >= 0 ? from.mid(open + 1).section(QLatin1Char('>'), 0, 0) : from;
+                own.insert(uint(qHash(address.trimmed().toLower())));
+            }
+        }
+        m_threadPool.start([this, input, own, signature]() {
+            const QHash<QString, quint64> threads = buildThreads(input, own);
+            QMetaObject::invokeMethod(this, [this, threads, signature]() {
+                m_threadOf = threads;
+                m_threadSignature = signature;
+                m_threadBusy = false;
+                if (m_messageModel->conversations() && !searching()) {
+                    showFolderRows();
+                }
+            }, Qt::QueuedConnection);
+        });
+    }
+    // The first time a folder is grouped the list waits the few
+    // milliseconds that takes rather than showing every message apart and
+    // then folding them together; after that new mail shows at once, on
+    // its own until its conversation is known.
+    return known || rows.isEmpty();
 }
 
 void MailEngine::armSnooze()
@@ -2194,14 +2339,16 @@ void MailEngine::setRead(const QString &key, bool read)
 void MailEngine::toggleRead(const QString &key)
 {
     if (const MessageRow *r = m_messageModel->row(key)) {
-        setRead(key, r->unread);
+        const int shown = m_messageModel->indexOf(key);
+        setReadKeys({key}, shown >= 0 ? m_messageModel->unreadAt(shown) : r->unread);
     }
 }
 
 void MailEngine::toggleFlag(const QString &key)
 {
     if (const MessageRow *r = m_messageModel->row(key)) {
-        setFlaggedKeys({key}, !r->flagged);
+        const int shown = m_messageModel->indexOf(key);
+        setFlaggedKeys({key}, !(shown >= 0 ? m_messageModel->flaggedAt(shown) : r->flagged));
     }
 }
 
@@ -2321,7 +2468,9 @@ void MailEngine::transfer(const QStringList &keys, const QString &targetRole, co
     if (after != QLatin1String("list")) {
         for (const QString &key : std::as_const(moved)) {
             const QString candidate = m_messageModel->neighbour(key, after == QLatin1String("previous"));
-            if (!movedSet.contains(candidate)) {
+            // A conversation's messages that aren't shown as rows have no
+            // neighbour.
+            if (!candidate.isEmpty() && !movedSet.contains(candidate)) {
                 next = candidate;
             }
         }
@@ -2574,7 +2723,7 @@ void MailEngine::reportJunk(const QString &key)
 
 void MailEngine::notJunk(const QString &key)
 {
-    transfer({key}, QStringLiteral("inbox"), {}, false);
+    transfer(m_messageModel->conversationKeys({key}), QStringLiteral("inbox"), {}, false);
 }
 
 void MailEngine::moveTo(const QString &key, const QString &fullName)
@@ -2582,41 +2731,54 @@ void MailEngine::moveTo(const QString &key, const QString &fullName)
     moveKeys({key}, fullName);
 }
 
+// A conversation's row takes every message of it in the folders on view
+// along (conversationKeys).
 void MailEngine::removeKeys(const QStringList &keys)
 {
-    transfer(keys, QStringLiteral("trash"), {}, false);
+    transfer(m_messageModel->conversationKeys(keys), QStringLiteral("trash"), {}, false);
 }
 
 void MailEngine::deleteKeysForGood(const QStringList &keys)
 {
-    transfer(keys, QStringLiteral("trash"), {}, false, true);
+    transfer(m_messageModel->conversationKeys(keys), QStringLiteral("trash"), {}, false, true);
 }
 
 void MailEngine::archiveKeys(const QStringList &keys)
 {
-    transfer(keys, QStringLiteral("archive"), {}, false);
+    transfer(m_messageModel->conversationKeys(keys), QStringLiteral("archive"), {}, false);
 }
 
 void MailEngine::junkKeys(const QStringList &keys)
 {
-    transfer(keys, QStringLiteral("junk"), {}, true);
+    transfer(m_messageModel->conversationKeys(keys), QStringLiteral("junk"), {}, true);
 }
 
 void MailEngine::moveKeys(const QStringList &keys, const QString &fullName)
 {
-    transfer(keys, QStringLiteral("folder"), fullName, false);
+    transfer(m_messageModel->conversationKeys(keys), QStringLiteral("folder"), fullName, false);
 }
 
 void MailEngine::setReadKeys(const QStringList &keys, bool read)
 {
-    for (const QString &key : keys) {
+    for (const QString &key : m_messageModel->conversationKeys(keys)) {
         setRead(key, read);
     }
 }
 
 void MailEngine::setFlaggedKeys(const QStringList &keys, bool flagged)
 {
+    // Flagging a conversation flags its newest message and clearing it
+    // clears them all, as in Outlook.
+    QStringList targets;
     for (const QString &key : keys) {
+        const QStringList all = m_messageModel->conversationKeys({key});
+        if (flagged && !all.isEmpty()) {
+            targets.append(all.first());
+        } else {
+            targets += all;
+        }
+    }
+    for (const QString &key : std::as_const(targets)) {
         m_messageModel->updateRow(key, [flagged](MessageRow &r) {
             r.flagged = flagged;
         });

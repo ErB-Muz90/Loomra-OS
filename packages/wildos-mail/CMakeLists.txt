@@ -38,6 +38,7 @@ qt_add_qml_module(wildos-mail
         src/camelsession.cpp src/camelsession.h
         src/accounts.cpp src/accounts.h
         src/models.cpp src/models.h
+        src/threads.cpp src/threads.h
         src/mailengine.cpp src/mailengine.h
         src/messageview.cpp src/messageview.h
         src/htmlview.cpp src/htmlview.h

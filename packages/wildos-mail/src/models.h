@@ -97,6 +97,19 @@ struct MessageRow {
     // Camel's hash of the Message-ID header, 0 when there is none: the same
     // message filed under several Gmail labels has the same one.
     quint64 messageId = 0;
+    // For conversations, read with the rest off the GUI thread: the hashes
+    // of the Message-IDs it answers (References and In-Reply-To), the
+    // subject without its Re: and Fw:, whether it had one, and everyone on
+    // it (hashed addresses).
+    QList<quint64> references;
+    QString topic;
+    bool reply = false;
+    QList<uint> people;
+    // The conversation it is in, 0 when conversations are off or it hasn't
+    // been worked out yet.
+    quint64 thread = 0;
+    // From Sent, shown only inside a conversation of the folder on view.
+    bool companion = false;
 
     bool operator==(const MessageRow &) const = default;
 
@@ -117,8 +130,12 @@ class MessageModel : public QAbstractListModel
     Q_PROPERTY(int count READ rowCount NOTIFY countChanged)
     Q_PROPERTY(int total READ total NOTIFY countChanged)
     // Settings > Mail > Group messages into conversations, off by default:
-    // one row per conversation topic, showing its newest message.
+    // one row per conversation, showing its newest message, with a chevron
+    // that opens the rest of it under the row.
     Q_PROPERTY(bool conversations READ conversations WRITE setConversations NOTIFY conversationsChanged)
+    // Goes up whenever which messages make up a conversation may have
+    // changed, for the reading pane's stack.
+    Q_PROPERTY(int threadRevision READ threadRevision NOTIFY threadsChanged)
     // The list header's Sort menu, as Outlook's: date, from, subject, size,
     // flagged first or unread first, newest or oldest on top. Kept for each
     // folder; sortScope names the folder on view.
@@ -150,6 +167,11 @@ public:
         CategoriesRole,
         SizeRole,
         SelectedRole,
+        // 1 for a message shown under its conversation's row, else 0.
+        ThreadLevelRole,
+        ThreadOpenRole,
+        // A message from Sent shown in a conversation of another folder.
+        OtherFolderRole,
     };
 
     explicit MessageModel(QObject *parent = nullptr);
@@ -165,7 +187,7 @@ public:
     void setFilter(const QString &filter);
     int total() const
     {
-        return m_all.size();
+        return m_all.size() - m_companions;
     }
     bool conversations() const
     {
@@ -173,6 +195,26 @@ public:
     }
     void setConversations(bool on);
     static QString topic(const QString &subject);
+    int threadRevision() const
+    {
+        return m_threadRevision;
+    }
+    // Keys with each conversation's row standing for every message in it
+    // from the folders on view (not Sent's), so Delete, Move, Archive and
+    // Mark read take the whole conversation. A message opened under its
+    // conversation's row stands for itself.
+    QStringList conversationKeys(const QStringList &keys) const;
+    // The messages of the conversation a row shows, newest first, Sent's
+    // included; any other message on its own.
+    Q_INVOKABLE QStringList conversationOf(const QString &key) const;
+    // Opens or closes the conversation a row belongs to.
+    Q_INVOKABLE void toggleThread(const QString &key);
+    Q_INVOKABLE bool threadOpen(const QString &key) const;
+    // The row a conversation shows as, for a message opened under it.
+    Q_INVOKABLE QString threadHead(const QString &key) const;
+    // Sender, snippet and time, for a message folded up in the reading
+    // pane.
+    Q_INVOKABLE QVariantMap brief(const QString &key) const;
 
     QString sortBy() const
     {
@@ -222,15 +264,15 @@ public:
     const MessageRow *rowAt(int index) const;
     Q_INVOKABLE int indexOf(const QString &key) const;
     Q_INVOKABLE QString keyAt(int index) const;
+    // As the row shows it: a conversation is unread or flagged when any
+    // message in it is.
     Q_INVOKABLE bool unreadAt(int index) const
     {
-        const MessageRow *r = rowAt(index);
-        return r && r->unread;
+        return data(this->index(index), UnreadRole).toBool();
     }
     Q_INVOKABLE bool flaggedAt(int index) const
     {
-        const MessageRow *r = rowAt(index);
-        return r && r->flagged;
+        return data(this->index(index), FlaggedRole).toBool();
     }
     // The row after (or before, at the end) the one going away, for moving
     // the selection along when a message is deleted or archived.
@@ -251,15 +293,38 @@ public:
 Q_SIGNALS:
     void filterChanged();
     void conversationsChanged();
+    void threadsChanged();
     void countChanged();
     void sortChanged();
     void categoriesChanged();
 
 private:
+    // A conversation's messages (places in m_all), newest first, and the
+    // one its row shows, or -1 when none of them passes the filter.
+    struct ThreadInfo {
+        QList<int> members;
+        int head = -1;
+    };
+    using Threads = QHash<quint64, ThreadInfo>;
+    // What a row shows of its conversation, to tell when it must redraw.
+    struct Look {
+        int count = 1;
+        bool unread = false;
+        bool flagged = false;
+        bool attachment = false;
+        int level = 0;
+        QDateTime headDate;
+        bool operator==(const Look &) const = default;
+    };
+    Look lookOf(const QList<MessageRow> &rows, const Threads &threads, int at) const;
+    const ThreadInfo *threadOf(int at) const;
     void applyFilter();
-    // The rows of `rows` the list shows, in order, with the conversation
-    // sizes when conversations are on.
-    QList<int> filterRows(const QList<MessageRow> &rows, QHash<QString, int> *threadCounts) const;
+    // The rows of `rows` the list shows, in order, with each conversation's
+    // messages when conversations are on.
+    QList<int> filterRows(const QList<MessageRow> &rows, Threads *threads) const;
+    // Shows rows already in order, changing only what changed.
+    void show(const QList<MessageRow> &sorted);
+    void threadsMoved();
     // m_all, with each row's key worked out once and an index from key to
     // place, so finding a row never walks the list.
     void setAll(const QList<MessageRow> &rows);
@@ -279,8 +344,12 @@ private:
 
     QString m_filter = QStringLiteral("all");
     bool m_conversations = false;
-    QHash<QString, int> m_threadCounts;
+    Threads m_threads;
+    // Conversations opened in the list.
+    QSet<quint64> m_open;
+    int m_threadRevision = 0;
     QList<MessageRow> m_all;
+    int m_companions = 0;
     QList<QString> m_keys;
     QHash<QString, int> m_index;
     QList<int> m_visible;

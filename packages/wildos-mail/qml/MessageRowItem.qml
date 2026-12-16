@@ -29,6 +29,11 @@ Item {
     readonly property bool replyWaiting: ParkedReplies.keys.indexOf(key) >= 0
     required property string folderName
     required property int threadCount
+    // Conversations: 1 for a message listed under its conversation's row,
+    // whether that row is open, and whether the message is from Sent.
+    required property int threadLevel
+    required property bool threadOpen
+    required property bool otherFolder
     required property var categories
     required property bool isSelected
 
@@ -44,6 +49,7 @@ Item {
     property bool dragged: false
 
     signal selected(string key)
+    signal threadToggled(string key)
     signal menuRequested(string key, real x, real y)
     signal openRequested(string key)
     // A drag from this row started, moved (in the row's own coordinates)
@@ -58,6 +64,10 @@ Item {
     readonly property real gap: MailPrefs.density === "roomy" ? 12 : compact ? 4 : 8
     readonly property real textScale: MailPrefs.textScale
     readonly property real lineBox: UI.Style.px(20 * textScale)
+    // Conversations leave a column for the chevron; their messages sit
+    // under the row's text, without a picture of their own.
+    readonly property bool threaded: MailEngine.messages.conversations
+    readonly property bool nested: threadLevel > 0
 
     // Each quick action Settings can choose, as Outlook names them.
     readonly property var actionKinds: ({
@@ -257,6 +267,41 @@ Item {
         }
     }
 
+    // Opens and closes the conversation, as Outlook's chevron does.
+    MouseArea {
+        id: chevron
+        visible: row.threadCount > 1
+        z: 2
+        x: 10
+        y: content.y + senderLine.y + Math.round((senderLine.height - height) / 2)
+        width: 22
+        height: 22
+        hoverEnabled: true
+        cursorShape: Qt.PointingHandCursor
+        Accessible.role: Accessible.Button
+        Accessible.name: row.threadOpen ? qsTr("Collapse conversation") : qsTr("Expand conversation")
+        onClicked: row.threadToggled(row.key)
+
+        Rectangle {
+            anchors.fill: parent
+            radius: UI.Style.radiusXs
+            color: chevron.pressed ? UI.Style.surfacePressed : chevron.containsMouse ? UI.Style.surfaceHover : "transparent"
+        }
+        MailIcon {
+            anchors.centerIn: parent
+            name: "chevron-right"
+            size: 14
+            color: UI.Style.inkMuted
+            rotation: row.threadOpen ? 90 : 0
+            Behavior on rotation {
+                NumberAnimation {
+                    duration: UI.Style.motionFast
+                    easing: UI.Style.easeOut
+                }
+            }
+        }
+    }
+
     RowLayout {
         id: content
         // Dimmed while it is being dragged. Not the row itself, whose
@@ -265,16 +310,17 @@ Item {
         anchors.left: parent.left
         anchors.right: parent.right
         anchors.top: parent.top
-        anchors.leftMargin: 20
+        anchors.leftMargin: row.nested ? 34 + 32 + 11 : row.threaded ? 34 : 20
         anchors.rightMargin: 18
         anchors.topMargin: row.gap
         spacing: 11
 
         SenderBadge {
+            visible: !row.nested
             Layout.alignment: Qt.AlignTop
             initials: row.initials
             colourIndex: row.avatar
-            image: SenderImages.revision >= 0 ? SenderImages.imageFor(row.fromAddress) : ""
+            image: !row.nested && SenderImages.revision >= 0 ? SenderImages.imageFor(row.fromAddress) : ""
         }
 
         ColumnLayout {
@@ -298,13 +344,13 @@ Item {
                     elide: Text.ElideRight
                 }
                 UI.Label {
-                    visible: row.showFolder
+                    visible: row.showFolder || row.otherFolder
                     text: row.folderName
                     size: 12
                     color: UI.Style.inkMuted
                 }
                 UI.Label {
-                    visible: row.threadCount > 1
+                    visible: row.threadCount > 1 && !row.threadOpen
                     text: row.threadCount
                     size: 11.5
                     color: UI.Style.inkMuted
@@ -342,7 +388,9 @@ Item {
 
                 UI.Label {
                     Layout.fillWidth: true
-                    text: row.marked(row.subject)
+                    // A conversation's messages share its subject, so each
+                    // shows its first words instead.
+                    text: row.nested ? row.marked(row.preview) : row.marked(row.subject)
                     textFormat: Text.StyledText
                     size: 14 * row.textScale
                     lineHeightMode: Text.FixedHeight
@@ -368,7 +416,7 @@ Item {
             UI.Label {
                 id: previewLabel
                 Layout.fillWidth: true
-                visible: text.length > 0 && !row.compact
+                visible: text.length > 0 && !row.compact && !row.nested
                 readonly property bool marking: row.highlight.length > 0 && row.preview.toLowerCase().indexOf(row.highlight.toLowerCase()) >= 0
                 // Rich text can't elide, so the snippet is cut to the line's
                 // width as plain text first and then marked, which keeps the
