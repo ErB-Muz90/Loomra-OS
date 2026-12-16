@@ -500,10 +500,17 @@ void LoadingView::paint(QPainter &p, const QSizeF &size, bool background, bool f
     const double title = m_still ? 1 : keyframes(x, {{6, 0}, {10, 1}});
     const double rise = m_still ? 0 : keyframes(x, {{6, 6}, {10, 0}});
     p.setOpacity(intro * title);
-    p.setFont(titleFont);
     p.setPen(Qt::white);
     const QString heading = m_ended ? m_endedHeading : (isSlow ? tr("Still opening %1") : tr("Opening %1")).arg(m_app);
-    p.drawText(QRectF(0, y + rise, size.width(), titleHeight), Qt::AlignCenter, heading);
+    // A long name or a long language gets a smaller heading rather than one
+    // cut off at the window's edges.
+    QFont headingFont = titleFont;
+    const double room = size.width() - 48;
+    while (headingFont.pixelSize() > 15 && QFontMetricsF(headingFont).horizontalAdvance(heading) > room) {
+        headingFont.setPixelSize(headingFont.pixelSize() - 1);
+    }
+    p.setFont(headingFont);
+    p.drawText(QRectF(0, y + rise, size.width(), titleHeight), Qt::AlignCenter, QFontMetricsF(headingFont).elidedText(heading, Qt::ElideRight, room));
     y += titleHeight + 10;
 
     p.setFont(bodyFont);

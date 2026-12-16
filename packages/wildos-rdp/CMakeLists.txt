@@ -67,6 +67,23 @@ install(TARGETS wildos-rdp RUNTIME DESTINATION ${CMAKE_INSTALL_LIBEXECDIR}/wildo
 # Puts each Windows app where it was last time; enabled by default.
 install(DIRECTORY kwin/org.wildos.rdp.place DESTINATION ${CMAKE_INSTALL_DATADIR}/kwin/scripts)
 
+# Translations: i18n/wildos-rdp_<lang>.ts, compiled to .qm and loaded in
+# main() for the language chosen in Settings.
+find_package(Qt6 REQUIRED COMPONENTS LinguistTools)
+file(GLOB TS_FILES ${CMAKE_CURRENT_SOURCE_DIR}/i18n/*.ts)
+set(QM_FILES)
+foreach(ts ${TS_FILES})
+    get_filename_component(name ${ts} NAME_WE)
+    set(qm ${CMAKE_CURRENT_BINARY_DIR}/i18n/${name}.qm)
+    add_custom_command(OUTPUT ${qm}
+        COMMAND ${CMAKE_COMMAND} -E make_directory ${CMAKE_CURRENT_BINARY_DIR}/i18n
+        COMMAND Qt6::lrelease -silent ${ts} -qm ${qm}
+        DEPENDS ${ts} VERBATIM)
+    list(APPEND QM_FILES ${qm})
+endforeach()
+add_custom_target(translations ALL DEPENDS ${QM_FILES})
+install(FILES ${QM_FILES} DESTINATION ${CMAKE_INSTALL_DATADIR}/wildos/translations)
+
 # How Windows' monitors are laid out for this desktop's screens, how a launch
 # is told along, and how the log reads; they run in the package build,
 # needing no display.

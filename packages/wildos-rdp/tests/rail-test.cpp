@@ -82,6 +82,8 @@ private Q_SLOTS:
     {
         Client client;
         Rail rail(&client, 1.0);
+        // The connection has sent the windows it had; Firefox's come after.
+        Q_EMIT client.desktopSynced();
         QSignalSpy results(&rail, &Rail::launchResult);
         const quint32 token = rail.prepare(QStringLiteral("wildos-winmode-firefox"), QStringLiteral("Firefox"), QString(),
                                            QStringLiteral("C:\\Program Files\\Mozilla Firefox\\firefox.exe"), 0, QStringLiteral("ff1"),

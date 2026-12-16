@@ -1,3 +1,26 @@
+wildos-rdp (0.1.36) trixie; urgency=medium
+
+  * While a Windows app opens, its window says what Windows is really
+    doing (starting, getting ready, signing in, starting the app) and
+    about how long is left, from how long it takes on this PC. It only
+    says something is taking longer when it truly is.
+  * An app that hides its first window and keeps the real one hidden
+    (Firefox did) no longer leaves its loading window waiting for ever:
+    the hidden window is asked for, and past a deadline the window says
+    what is going on and offers Try again and Close.
+  * Apps take clicks and keys the moment they appear; the change from
+    the loading window takes a quarter of a second instead of nearly
+    two.
+  * Opening an app again after cancelling it works the first time.
+  * Loading windows open in the middle of the screen you're using, and
+    a maximised or tiled place is no longer remembered as the app's.
+  * The app's taskbar button shows how far along it is.
+  * When Windows stops answering while it runs, the app's windows say
+    so and the connection is made again.
+  * The loading window and its messages are translated.
+
+ -- Wild OS Developers <dev@wildos.io>  Wed, 16 Dec 2026 18:11:28 +0000
+
 wildos-rdp (0.1.35) trixie; urgency=medium
 
   * Windows apps open as they did before 0.1.34: the loading window no
