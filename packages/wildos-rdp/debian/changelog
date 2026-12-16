@@ -1,3 +1,10 @@
+wildos-rdp (0.1.34) trixie; urgency=medium
+
+  * A Windows app's loading window opens in the middle of the screen again
+    on arranged desktops; the app joins the layout once it has opened.
+
+ -- Wild OS Developers <dev@wildos.io>  Wed, 16 Dec 2026 16:10:39 +0000
+
 wildos-rdp (0.1.33) trixie; urgency=medium
 
   * Windows apps on a screen scaled below 100% are drawn over their whole

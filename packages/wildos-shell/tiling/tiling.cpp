@@ -343,6 +343,9 @@ void Tiling::watch(KWin::Window *window)
     c << connect(window, &KWin::Window::modalChanged, this, changed);
     c << connect(window, &KWin::Window::desktopFileNameChanged, this, changed);
     c << connect(window, &KWin::Window::windowClassChanged, this, changed);
+    // Sent when a window's smallest or largest size changes, which is how a
+    // fixed-size window (a Windows app's loading window) becomes resizable.
+    c << connect(window, &KWin::Window::maximizeableChanged, this, changed);
     c << connect(window, &KWin::Window::quickTileModeChanged, this, [this, window] {
         quickTiled(window);
     });

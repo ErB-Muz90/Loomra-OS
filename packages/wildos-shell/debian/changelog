@@ -1,3 +1,10 @@
+wildos-shell (0.1.101) trixie; urgency=medium
+
+  * Arranged desktops take in a window as soon as it can be resized, such
+    as a Windows app that has finished loading.
+
+ -- Wild OS Developers <dev@wildos.io>  Wed, 16 Dec 2026 16:10:39 +0000
+
 wildos-shell (0.1.100) trixie; urgency=medium
 
   * Dragging the taskbar's top edge resizes it with a mouse: the edge is
