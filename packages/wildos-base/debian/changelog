@@ -1,3 +1,11 @@
+wildos-base (0.1.34) trixie; urgency=medium
+
+  * SSH signs in with RSA keys again. The hardening only allowed ed25519
+    keys, so an RSA key was never sent and the server refused the login.
+    RSA keys now work with SHA-2 signatures; the old SHA-1 kind stays off.
+
+ -- Wild OS Developers <dev@wildos.io>  Wed, 16 Dec 2026 20:23:48 +0000
+
 wildos-base (0.1.33) trixie; urgency=medium
 
   * The PC no longer stops at a bare grub> prompt after an update. Two
