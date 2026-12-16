@@ -46,6 +46,9 @@ public:
     static bool running();
     // Gives new documents the spelling language chosen in Settings > Typing.
     static void followSpellingLanguage();
+    // Notes that LibreOffice has just started once and exited (the launch
+    // splash's warm-up), so its files are in memory for a while.
+    static void warmedUp();
 
     explicit Office(QObject *parent = nullptr);
     ~Office() override;
@@ -68,6 +71,13 @@ public:
     // Each starts LibreOffice and returns whether it did; the window then
     // waits for the document's window to take over before it goes.
     Q_INVOKABLE bool isLibreOfficeRunning() const;
+    // Whether the warm-up ran in the last minute, so a document opens in a
+    // second or two and needs no splash of its own.
+    Q_INVOKABLE bool warmedRecently() const;
+    // How this app's last document window was: maximised, or its width and
+    // height in device pixels (0 when not known). LibreOffice keeps it per
+    // kind of document and opens the next one the same way.
+    Q_INVOKABLE QVariantMap documentWindow() const;
     Q_INVOKABLE bool open(const QString &pathOrUrl);
     Q_INVOKABLE bool openTemplate(const QString &path);
     Q_INVOKABLE bool newBlank();
@@ -113,4 +123,5 @@ private:
     QString m_query;
 
     static App s_app;
+    static qint64 s_warmedAt;
 };

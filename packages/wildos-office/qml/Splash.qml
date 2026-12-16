@@ -10,6 +10,9 @@ UI.LoadingSplash {
     // Launching the app rather than opening a document: shown at once, and
     // the start screen follows instead of the program ending.
     property bool launching: false
+    // Whether the program ends with the splash. The start screen keeps it
+    // running, to fade itself out once the document is up.
+    property bool endsApp: !launching
 
     appName: Office.appName
     iconSource: Qt.resolvedUrl(Office.tables ? "data/org.wildos.tables.svg" : Office.slides ? "data/org.wildos.slides.svg" : "data/org.wildos.write.svg")
@@ -24,7 +27,7 @@ UI.LoadingSplash {
     showDelay: launching ? 0 : 333
     minimumTime: launching ? 1200 : 0
     onFinished: {
-        if (!launching) {
+        if (endsApp) {
             Qt.quit();
         }
     }

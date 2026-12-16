@@ -209,6 +209,7 @@ int main(int argc, char *argv[])
             QObject::connect(splash, SIGNAL(finished()), launcher, SLOT(showStart()));
             auto *warm = new QProcess(launcher);
             QObject::connect(warm, &QProcess::finished, splash, [splash]() {
+                Office::warmedUp();
                 QMetaObject::invokeMethod(splash, "finish");
             });
             QObject::connect(warm, &QProcess::errorOccurred, splash, [splash](QProcess::ProcessError) {

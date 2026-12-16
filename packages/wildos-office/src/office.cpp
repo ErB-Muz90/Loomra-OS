@@ -30,6 +30,7 @@
 #include <unistd.h>
 
 Office::App Office::s_app = Office::Write;
+qint64 Office::s_warmedAt = 0;
 
 namespace
 {
@@ -505,6 +506,60 @@ bool Office::launch(const QStringList &arguments)
 bool Office::isLibreOfficeRunning() const
 {
     return running();
+}
+
+void Office::warmedUp()
+{
+    s_warmedAt = QDateTime::currentMSecsSinceEpoch();
+}
+
+bool Office::warmedRecently() const
+{
+    return s_warmedAt > 0 && QDateTime::currentMSecsSinceEpoch() - s_warmedAt < 60000;
+}
+
+// LibreOffice saves each kind of document's last window as
+// ooSetupFactoryWindowAttributes, "x,y,width,height;state;..." with state 4
+// for maximised. Until it has saved one, wildos-write.xcd and its siblings
+// give ",,,;4;": maximised.
+QVariantMap Office::documentWindow() const
+{
+    const QString factory = pick(QStringLiteral("com.sun.star.text.TextDocument"),
+                                 QStringLiteral("com.sun.star.sheet.SpreadsheetDocument"),
+                                 QStringLiteral("com.sun.star.presentation.PresentationDocument"));
+    const QString path = QStringLiteral("/org.openoffice.Setup/Office/Factories/org.openoffice.Setup:Factory['%1']").arg(factory);
+    QString attributes = QStringLiteral(",,,;4;");
+    QFile file(registryFile());
+    if (file.open(QIODevice::ReadOnly)) {
+        QXmlStreamReader xml(&file);
+        bool inFactory = false;
+        bool inProp = false;
+        while (!xml.atEnd()) {
+            xml.readNext();
+            if (xml.isStartElement()) {
+                const auto name = xml.name();
+                if (name == QLatin1String("item")) {
+                    inFactory = xml.attributes().value(QLatin1String("oor:path")) == path;
+                } else if (inFactory && name == QLatin1String("prop")) {
+                    inProp = xml.attributes().value(QLatin1String("oor:name")) == QLatin1String("ooSetupFactoryWindowAttributes");
+                } else if (inFactory && inProp && name == QLatin1String("value")) {
+                    attributes = xml.readElementText();
+                    break;
+                }
+            } else if (xml.isEndElement() && xml.name() == QLatin1String("item")) {
+                inFactory = false;
+                inProp = false;
+            }
+        }
+    }
+    const QStringList parts = attributes.split(QLatin1Char(';'));
+    const QStringList rect = parts.value(0).split(QLatin1Char(','));
+    const int state = parts.value(1).toInt();
+    return {
+        {QStringLiteral("maximised"), (state & 4) != 0},
+        {QStringLiteral("width"), rect.value(2).toInt()},
+        {QStringLiteral("height"), rect.value(3).toInt()},
+    };
 }
 
 bool Office::open(const QString &pathOrUrl)
