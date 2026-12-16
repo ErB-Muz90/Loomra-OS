@@ -133,14 +133,20 @@ void PlacesModel::reload()
         places.append({name.isEmpty() ? path : name, QStringLiteral("folder"), QUrl::fromLocalFile(path), QStringLiteral("pinned"), QString(), false});
     }
     places.append({QString(), QString(), QUrl(), QStringLiteral("separator"), QString(), false});
+    const auto drives = Drives::instance()->list();
+    // Cloud drives sit above This computer, where File Explorer puts OneDrive.
+    for (const Drive &drive : drives) {
+        if (drive.kind == QLatin1String("cloud")) {
+            places.append({drive.name, drive.lineIcon, drive.target(), QStringLiteral("drive"), drive.udi, false});
+        }
+    }
     places.append({QCoreApplication::translate("PlacesModel", "This computer"), QStringLiteral("computer"), FolderModel::computerUrl(), QStringLiteral("computer"), QString(), false});
     // The linked phone's shared folders, read-only, through phone:/.
     if (const QString phone = linkedPhone(); !phone.isEmpty()) {
         places.append({phone, QStringLiteral("phone"), QUrl(QStringLiteral("phone:/")), QStringLiteral("phone"), QString(), false});
     }
-    const auto drives = Drives::instance()->list();
     for (const Drive &drive : drives) {
-        if (drive.system) {
+        if (drive.system || drive.kind == QLatin1String("cloud")) {
             continue;
         }
         const QUrl url = drive.target();

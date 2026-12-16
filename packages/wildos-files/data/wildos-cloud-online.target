@@ -1,0 +1,5 @@
+[Unit]
+Description=Cloud drives that should be connected
+Documentation=file:/usr/libexec/wildos/cloud-drive
+# Restarted by NetworkManager's dispatcher when a network comes up, which
+# starts every connected cloud drive still waiting to try again.

@@ -701,6 +701,7 @@ Item {
         entries.push({ text: qsTr("Open new window"), icon: "new-window", shortcut: "Ctrl+N", run: () => App.openWindow([root.folder.url]) });
         if (folder.kind === "computer") {
             entries.push({ text: qsTr("Map network drive…"), icon: "server", run: () => mapDriveDialog.show() });
+            entries.push({ text: qsTr("Add a cloud drive…"), icon: "cloud", run: () => cloudDriveDialog.show() });
         }
         entries.push({ separator: true });
         entries.push({ text: qsTr("Properties"), icon: "info", shortcut: qsTr("Alt+Enter"), enabled: folder.kind !== "computer" || folder.selectedCount > 0, run: () => root.properties() });
@@ -776,6 +777,17 @@ Item {
         root.focusContent();
     }
 
+    // A cloud drive's own commands: Disconnect stops it and keeps the
+    // account, so opening it connects it again; Remove forgets the account.
+    function cloudDriveEntries(entries, udi) {
+        if (CloudDrives.isConnected(udi)) {
+            entries.push({ text: qsTr("Disconnect"), icon: "eject", run: () => CloudDrives.disconnectDrive(udi) });
+        } else {
+            entries.push({ text: qsTr("Connect"), icon: "cloud", run: () => PlacesModel.mount(udi) });
+        }
+        entries.push({ text: qsTr("Remove"), icon: "delete", run: () => CloudDrives.removeDrive(udi) });
+    }
+
     function privacyEntries() {
         return [
             { text: qsTr("Show recently used files"), checked: Home.showRecent, run: () => Home.showRecent = !Home.showRecent },
@@ -842,6 +854,9 @@ Item {
             entries.push({ text: qsTr("Open in new tab"), icon: "new-tab", enabled: opened, run: () => root.newTab(driveUrl, false) });
             if (FileOps.isNetworkDrive(udi)) {
                 entries.push({ text: qsTr("Disconnect"), icon: "eject", run: () => FileOps.disconnectNetworkDrive(udi) });
+            }
+            if (CloudDrives.isCloudDrive(udi)) {
+                root.cloudDriveEntries(entries, udi);
             }
             if (udi.length > 0 && f.isRemovableAt(at)) {
                 entries.push({ text: qsTr("Eject"), icon: "eject", enabled: opened, run: () => FileOps.ejectDrive(udi) });
@@ -1140,6 +1155,7 @@ Item {
         ];
         if (f.kind === "computer") {
             entries.push({ text: qsTr("Map network drive…"), icon: "server", run: () => mapDriveDialog.show() });
+            entries.push({ text: qsTr("Add a cloud drive…"), icon: "cloud", run: () => cloudDriveDialog.show() });
         }
         if (f.kind === "home") {
             entries.push({ text: qsTr("Privacy"), icon: "shield", submenu: privacyEntries() });
@@ -1182,6 +1198,10 @@ Item {
             const udi = place.udi;
             entries.push({ separator: true });
             entries.push({ text: qsTr("Disconnect"), icon: "eject", run: () => FileOps.disconnectNetworkDrive(udi) });
+        }
+        if (place.kind === "drive" && CloudDrives.isCloudDrive(place.udi)) {
+            entries.push({ separator: true });
+            root.cloudDriveEntries(entries, place.udi);
         }
         if (formattable) {
             entries.push({ text: qsTr("Format…"), icon: "drive", run: () => root.formatDrive(place.udi, place.name) });
@@ -2059,6 +2079,12 @@ Item {
         id: mapDriveDialog
         onClosed: root.focusContent()
         onMapped: address => root.folder.openUrl(address)
+    }
+
+    CloudDriveDialog {
+        id: cloudDriveDialog
+        onClosed: root.focusContent()
+        onAdded: folder => root.folder.openUrl(folder)
     }
 
     OpenWithDialog {

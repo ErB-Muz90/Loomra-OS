@@ -1,4 +1,5 @@
 #include "drives.h"
+#include "clouddrives.h"
 #include "driveformat.h"
 
 #include <algorithm>
@@ -283,6 +284,16 @@ Drives::Drives(QObject *parent)
     for (const Solid::Device &device : devices) {
         watch(device.udi());
     }
+    // Cloud drives are drives too; CloudDrives only ever does anything for
+    // someone who added one.
+    auto cloud = CloudDrives::instance();
+    connect(cloud, &CloudDrives::changed, this, &Drives::changed);
+    connect(cloud, &CloudDrives::mounted, this, [this](const QString &udi, const QString &folder) {
+        m_dirty = true;
+        Q_EMIT changed();
+        Q_EMIT mounted(udi, folder);
+    });
+    connect(cloud, &CloudDrives::failed, this, &Drives::failed);
     // Drives mapped before they became folders, or whose NAS was off when
     // the PC came online, connect once Files is running.
     QTimer::singleShot(2000, this, &Drives::adoptShares);
@@ -449,6 +460,30 @@ QList<Drive> Drives::scan() const
         static const bool networkIcon = QIcon::hasThemeIcon(QStringLiteral("network-server"));
         drive.themeIcon = networkIcon ? QStringLiteral("network-server") : QStringLiteral("drive-harddisk");
         drive.lineIcon = QStringLiteral("server");
+        drives.append(drive);
+    }
+
+    // Cloud drives, by the name File Explorer gives them ("OneDrive -
+    // Personal"). Their free space is never asked for: that is a question
+    // to the cloud, and would hold up Files while offline.
+    auto cloud = CloudDrives::instance();
+    for (const CloudDrive &account : cloud->list()) {
+        Drive drive;
+        drive.udi = CloudDrives::udi(account.remote);
+        drive.kind = QStringLiteral("cloud");
+        drive.name = account.name;
+        drive.folder = account.folder;
+        drive.mounted = cloud->isMounted(account);
+        drive.mountPath = drive.mounted ? drive.folder : QString();
+        drive.chip = QCoreApplication::translate("Drives", "Cloud");
+        // The theme's own folder for the service when it has one, else a
+        // plain cloud folder.
+        const QString own = account.kind == QLatin1String("onedrive") ? QStringLiteral("folder-onedrive")
+            : account.kind == QLatin1String("dropbox") ? QStringLiteral("folder-dropbox")
+            : account.kind == QLatin1String("drive") ? QStringLiteral("folder-gdrive")
+            : QString();
+        drive.themeIcon = !own.isEmpty() && QIcon::hasThemeIcon(own) ? own : QStringLiteral("folder-cloud");
+        drive.lineIcon = QStringLiteral("cloud");
         drives.append(drive);
     }
 
@@ -895,6 +930,10 @@ void Drives::adoptShares()
 
 void Drives::mount(const QString &udi)
 {
+    if (udi.startsWith(QLatin1String("cloud:"))) {
+        CloudDrives::instance()->connectDrive(udi.mid(6));
+        return;
+    }
     if (udi.startsWith(QLatin1String("network:"))) {
         const QUrl url(udi.mid(8));
         if (!isFolderShare(url)) {

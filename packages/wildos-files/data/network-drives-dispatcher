@@ -1,9 +1,19 @@
 #!/bin/sh
 # Mapped network drives come back when a network does, as on Windows: at
 # start-up once the PC is online, and after Wi-Fi or a cable reconnects.
+# Cloud drives too, for each person signed in who has one connected: their
+# own systemd starts any still waiting to try again.
 case "$2" in
     up|connectivity-change)
         [ -d /var/lib/wildos/network-drives ] && systemctl start --no-block wildos-network-drives.service
+        for dir in /run/user/*; do
+            uid=${dir##*/}
+            entry=$(getent passwd "$uid") || continue
+            user=${entry%%:*}
+            home=$(echo "$entry" | cut -d: -f6)
+            [ -n "$user" ] && [ -d "$home/.config/systemd/user/wildos-cloud-online.target.wants" ] || continue
+            systemctl --user --machine="$user@.host" restart --no-block wildos-cloud-online.target >/dev/null 2>&1 || true
+        done
         ;;
 esac
 exit 0

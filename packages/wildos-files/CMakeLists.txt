@@ -48,6 +48,7 @@ qt_add_qml_module(wildos-files
         src/fileextras.cpp
         src/rewind.cpp src/rewind.h
         src/linkeddevices.cpp src/linkeddevices.h
+        src/clouddrives.cpp src/clouddrives.h
         src/zipjob.cpp src/zipjob.h
         src/filemeta.cpp src/filemeta.h
         src/imageproviders.cpp src/imageproviders.h
@@ -104,6 +105,10 @@ install(PROGRAMS data/network-drive DESTINATION ${CMAKE_INSTALL_PREFIX}/libexec/
 install(FILES data/org.wildos.files.network-drive.policy DESTINATION ${CMAKE_INSTALL_DATADIR}/polkit-1/actions)
 install(FILES data/wildos-network-drives.service DESTINATION lib/systemd/system)
 install(PROGRAMS data/network-drives-dispatcher DESTINATION lib/NetworkManager/dispatcher.d RENAME 90-wildos-network-drives)
+# Cloud drives (OneDrive, Google Drive, Dropbox) as folders in Home: the
+# helper Files runs as the person, and their per-person rclone mounts.
+install(PROGRAMS data/cloud-drive DESTINATION ${CMAKE_INSTALL_PREFIX}/libexec/wildos)
+install(FILES data/wildos-cloud@.service data/wildos-cloud-online.target DESTINATION lib/systemd/user)
 # Advanced protection's rows for these two appear when their hooks exist;
 # Files itself reads the switches (src/protection.cpp).
 install(PROGRAMS data/advanced-protection/scrub_files data/advanced-protection/safebox DESTINATION lib/wildos/advanced-protection.d)

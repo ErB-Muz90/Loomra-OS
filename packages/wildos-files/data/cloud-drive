@@ -1,0 +1,452 @@
+#!/usr/bin/python3
+# Cloud drives for Files' "Add a cloud drive": OneDrive, Google Drive and
+# Dropbox as real folders in the Home folder, so every app can open them, as
+# File Explorer shows OneDrive. rclone mounts each one with its VFS cache in
+# full mode: a file stays online until something opens it, then a copy is
+# kept on this PC, as Files On-Demand does on Windows.
+#
+#   add <kind>         sign in with rclone's own browser sign-in, then
+#                      connect; kind is onedrive, drive or dropbox. Progress
+#                      as JSON lines on stdout: {"step": "browser", "url": ..}
+#                      then {"step": "done", "remote": .., "folder": ..}.
+#   connect <remote>   mount it now and at every sign-in
+#   disconnect <remote>  unmount it and leave it off; the account is kept
+#   remove <remote>    disconnect it and forget the account and its copies
+#   mount <remote>     ExecStart of wildos-cloud@.service
+#   unmounted <remote> ExecStopPost of wildos-cloud@.service
+#
+# Runs as the person, never as root. rclone keeps the account and its
+# tokens in its own config (~/.config/rclone/rclone.conf, mode 0600, which
+# rclone sets); nothing here copies them anywhere else. Files' list of cloud
+# drives (folder and name) is ~/.config/wildos-files/cloud-drives.json.
+#
+# Exit codes: 0 done, 2 not a valid request, 3 rclone is missing, 10 signing
+# in failed or was cancelled, 11 the drive could not be connected, 12 files
+# are still uploading, 13 a folder is in the way, 16 anything else.
+
+import calendar
+import fcntl
+import json
+import os
+import re
+import shutil
+import signal
+import subprocess
+import sys
+import threading
+import time
+
+OK, BAD, NO_RCLONE, SIGN_IN, NO_CONNECT, UPLOADING, IN_THE_WAY, OTHER = 0, 2, 3, 10, 11, 12, 13, 16
+
+HOME = os.path.realpath(os.path.expanduser("~"))
+CONFIG = os.environ.get("XDG_CONFIG_HOME") or os.path.join(HOME, ".config")
+# rclone's own default --cache-dir, which the mount uses.
+CACHE = os.path.join(os.environ.get("XDG_CACHE_HOME") or os.path.join(HOME, ".cache"), "rclone")
+LIST = os.path.join(CONFIG, "wildos-files", "cloud-drives.json")
+
+# Remote names are also systemd instance names and cache folder names.
+REMOTE = re.compile(r"[a-z][a-z0-9]{0,30}")
+
+KINDS = {
+    "onedrive": {"type": "onedrive", "remote": "onedrive", "params": [], "folder": "OneDrive"},
+    # Full access, as the Google Drive app for Windows has: a narrower scope
+    # would hide every file not made through rclone.
+    "drive": {"type": "drive", "remote": "gdrive", "params": ["scope=drive"], "folder": "Google Drive"},
+    "dropbox": {"type": "dropbox", "remote": "dropbox", "params": [], "folder": "Dropbox"},
+}
+
+# Opened files stay on this PC for 30 days after they were last used, as
+# Windows keeps them until Storage Sense frees space.
+CACHE_AGE = "720h"
+# The copies kept on this PC never take more than this share of the disk.
+CACHE_SHARE = 0.25
+
+
+class Failure(Exception):
+    def __init__(self, code, why=""):
+        super().__init__(why)
+        self.code = code
+
+
+def say(**fields):
+    sys.stdout.write(json.dumps(fields) + "\n")
+    sys.stdout.flush()
+
+
+def rclone():
+    found = shutil.which("rclone")
+    if not found:
+        raise Failure(NO_RCLONE, "rclone is not installed")
+    return found
+
+
+def systemctl(*args):
+    return subprocess.run(["systemctl", "--user", *args], stdin=subprocess.DEVNULL,
+                          stdout=subprocess.DEVNULL, stderr=subprocess.PIPE, text=True)
+
+
+def unit(remote):
+    return "wildos-cloud@%s.service" % remote
+
+
+class Locked:
+    """Files reads the list while this changes it: writes are whole-file
+    replacements, and two helpers never change it at once."""
+
+    def __enter__(self):
+        os.makedirs(os.path.dirname(LIST), mode=0o700, exist_ok=True)
+        self.fd = os.open(LIST + ".lock", os.O_RDWR | os.O_CREAT | os.O_CLOEXEC, 0o600)
+        fcntl.flock(self.fd, fcntl.LOCK_EX)
+        return self
+
+    def __exit__(self, *exc):
+        os.close(self.fd)
+
+
+def read_list():
+    try:
+        with open(LIST) as f:
+            data = json.load(f)
+    except (OSError, ValueError):
+        return []
+    drives = data.get("drives") if isinstance(data, dict) else None
+    return [d for d in drives if isinstance(d, dict) and REMOTE.fullmatch(str(d.get("remote", "")))] if isinstance(drives, list) else []
+
+
+def write_list(drives):
+    tmp = LIST + ".new"
+    fd = os.open(tmp, os.O_WRONLY | os.O_CREAT | os.O_TRUNC | os.O_CLOEXEC, 0o600)
+    with os.fdopen(fd, "w") as f:
+        json.dump({"drives": drives}, f, indent=1)
+        f.write("\n")
+    os.replace(tmp, LIST)
+
+
+def find(remote):
+    if not isinstance(remote, str) or not REMOTE.fullmatch(remote):
+        raise Failure(BAD, "remote")
+    for d in read_list():
+        if d["remote"] == remote:
+            return d
+    raise Failure(BAD, "no such cloud drive")
+
+
+def update(remote, change):
+    with Locked():
+        drives = read_list()
+        for d in drives:
+            if d["remote"] == remote:
+                change(d)
+        write_list(drives)
+
+
+def mount_points():
+    """Where rclone has mounts now, from mountinfo, so a drive whose
+    connection has gone is never touched."""
+    points = set()
+    try:
+        with open("/proc/self/mountinfo", "rb") as f:
+            lines = f.read().split(b"\n")
+    except OSError:
+        return points
+    for line in lines:
+        head, sep, tail = line.partition(b" - ")
+        if not sep or not tail.startswith(b"fuse.rclone "):
+            continue
+        fields = head.split(b" ")
+        if len(fields) >= 5:
+            point = re.sub(rb"\\([0-7]{3})", lambda m: bytes([int(m.group(1), 8)]), fields[4])
+            points.add(os.fsdecode(point))
+    return points
+
+
+# What is kept on this PC: rclone's VFS cache writes, next to each copy, a
+# note of the ranges it holds and whether it still has to upload changes.
+
+def meta_path(remote, rel):
+    return os.path.join(CACHE, "vfsMeta", remote, rel)
+
+
+def data_path(remote, rel):
+    return os.path.join(CACHE, "vfs", remote, rel)
+
+
+def cached(remote, rel):
+    """None when nothing is on this PC, else {"full", "dirty", "atime"}."""
+    try:
+        with open(meta_path(remote, rel)) as f:
+            meta = json.load(f)
+    except (OSError, ValueError):
+        return None
+    size = meta.get("Size") or 0
+    have = 0
+    for r in sorted(meta.get("Rs") or [], key=lambda r: r.get("Pos", 0)):
+        pos, length = r.get("Pos", 0), r.get("Size", 0)
+        if pos > have:
+            break
+        have = max(have, pos + length)
+    atime = 0
+    stamp = meta.get("ATime") or ""
+    match = re.match(r"(\d{4})-(\d\d)-(\d\d)T(\d\d):(\d\d):(\d\d)", stamp)
+    if match:
+        atime = calendar.timegm(time.strptime(match.group(0), "%Y-%m-%dT%H:%M:%S"))
+    return {"full": have >= size and os.path.exists(data_path(remote, rel)), "dirty": bool(meta.get("Dirty")), "atime": atime}
+
+
+def dirty_count(remote, rel=""):
+    root = meta_path(remote, rel)
+    if os.path.isfile(root):
+        state = cached(remote, rel)
+        return 1 if state and state["dirty"] else 0
+    count = 0
+    for folder, _, files in os.walk(root):
+        for name in files:
+            sub = os.path.relpath(os.path.join(folder, name), os.path.join(CACHE, "vfsMeta", remote))
+            state = cached(remote, sub)
+            if state and state["dirty"]:
+                count += 1
+    return count
+
+
+def free_remote_name(base, taken):
+    for n in range(1, 100):
+        name = base if n == 1 else "%s%d" % (base, n)
+        if name not in taken:
+            return name
+    raise Failure(OTHER, "too many drives")
+
+
+def choose_folder(base):
+    taken = mount_points()
+    for n in range(1, 100):
+        folder = os.path.join(HOME, base if n == 1 else "%s (%d)" % (base, n))
+        if folder in taken or any(d.get("folder") == folder for d in read_list()):
+            continue
+        if os.path.lexists(folder):
+            if os.path.islink(folder) or not os.path.isdir(folder) or os.listdir(folder):
+                continue
+        return folder
+    raise Failure(IN_THE_WAY, "no free folder")
+
+
+# Signing in: rclone's config questions, answered as its own defaults would
+# be. OneDrive asks which kind of drive and which drive; the default is the
+# account's own drive, personal or work or school as Microsoft says it is,
+# which is what rclone picks when asked from a terminal.
+
+class SignIn:
+    def __init__(self):
+        self.proc = None
+        self.remote = None
+
+    def run(self, cmd):
+        self.proc = subprocess.Popen(cmd, stdin=subprocess.DEVNULL, stdout=subprocess.PIPE,
+                                     stderr=subprocess.PIPE, text=True)
+        errors = []
+
+        def watch():
+            for line in self.proc.stderr:
+                found = re.search(r"go to the following link: (http://127\.0\.0\.1:\d+/auth\?state=[A-Za-z0-9_-]+)", line)
+                if found:
+                    say(step="browser", url=found.group(1))
+                elif "ERROR" in line or "Fatal" in line or "Failed" in line:
+                    errors.append(line.strip())
+
+        reader = threading.Thread(target=watch, daemon=True)
+        reader.start()
+        out = self.proc.stdout.read()
+        self.proc.wait()
+        reader.join(2)
+        self.proc = None
+        try:
+            answer = json.loads(out) if out.strip() else {}
+        except ValueError:
+            answer = {}
+        if not isinstance(answer, dict):
+            answer = {}
+        if errors and not answer.get("Error"):
+            answer["Error"] = errors[-1]
+        return answer
+
+    def cancel(self, *_):
+        if self.proc:
+            self.proc.terminate()
+        if self.remote:
+            subprocess.run([rclone(), "config", "delete", self.remote], stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+        os._exit(SIGN_IN)
+
+
+def answer_for(option):
+    default = option.get("Default")
+    if isinstance(default, bool):
+        return "true" if default else "false"
+    if default is None:
+        return option.get("DefaultStr") or ""
+    if isinstance(default, list):
+        return ",".join(str(v) for v in default)
+    return str(default)
+
+
+def remote_config(remote):
+    done = subprocess.run([rclone(), "config", "dump"], stdin=subprocess.DEVNULL, stdout=subprocess.PIPE,
+                          stderr=subprocess.DEVNULL, text=True)
+    try:
+        return json.loads(done.stdout).get(remote) or {}
+    except (ValueError, AttributeError):
+        return {}
+
+
+def display_name(kind, config):
+    if kind == "onedrive":
+        # As File Explorer names them: "OneDrive - Personal", and a work or
+        # school account by its kind, as rclone cannot see the
+        # organisation's name.
+        if config.get("drive_type") == "personal":
+            return "OneDrive - Personal", "OneDrive"
+        return "OneDrive - Work or school", "OneDrive - Work or school"
+    spec = KINDS[kind]
+    return spec["folder"], spec["folder"]
+
+
+def add(kind):
+    if kind not in KINDS:
+        raise Failure(BAD, "kind")
+    spec = KINDS[kind]
+    exe = rclone()
+    listed = subprocess.run([exe, "listremotes"], stdin=subprocess.DEVNULL, stdout=subprocess.PIPE,
+                            stderr=subprocess.DEVNULL, text=True).stdout.split()
+    taken = {r.rstrip(":") for r in listed} | {d["remote"] for d in read_list()}
+    remote = free_remote_name(spec["remote"], taken)
+
+    signin = SignIn()
+    signin.remote = remote
+    signal.signal(signal.SIGTERM, signin.cancel)
+    signal.signal(signal.SIGINT, signin.cancel)
+    say(step="signin", remote=remote)
+    answer = signin.run([exe, "config", "create", remote, spec["type"], *spec["params"],
+                         "config_is_local=true", "--non-interactive"])
+    for _ in range(12):
+        if answer.get("Error") or not answer.get("State"):
+            break
+        option = answer.get("Option")
+        result = answer_for(option) if isinstance(option, dict) else ""
+        answer = signin.run([exe, "config", "update", remote, "--continue", "--non-interactive",
+                             "--state", str(answer["State"]), "--result", result])
+    config = remote_config(remote)
+    if answer.get("Error") or answer.get("State") or not config.get("token"):
+        subprocess.run([exe, "config", "delete", remote], stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+        raise Failure(SIGN_IN, answer.get("Error") or "not signed in")
+    signin.remote = None
+    signal.signal(signal.SIGTERM, signal.SIG_DFL)
+    signal.signal(signal.SIGINT, signal.SIG_DFL)
+
+    name, folder_name = display_name(kind, config)
+    with Locked():
+        folder = choose_folder(folder_name)
+        os.makedirs(folder, mode=0o700, exist_ok=True)
+        drives = read_list()
+        drives.append({"remote": remote, "kind": kind, "name": name, "folder": folder, "connected": True})
+        write_list(drives)
+    say(step="connecting", remote=remote, folder=folder, name=name)
+    connect(remote)
+    say(step="done", remote=remote, folder=folder, name=name)
+
+
+def connect(remote):
+    find(remote)
+    update(remote, lambda d: d.update(connected=True))
+    systemctl("enable", unit(remote))
+    started = systemctl("start", unit(remote))
+    if started.returncode != 0:
+        raise Failure(NO_CONNECT, started.stderr.strip())
+
+
+def disconnect(remote):
+    find(remote)
+    update(remote, lambda d: d.update(connected=False))
+    stopped = systemctl("disable", "--now", unit(remote))
+    if stopped.returncode != 0:
+        raise Failure(OTHER, stopped.stderr.strip())
+
+
+def remove(remote):
+    drive = find(remote)
+    # Changes not uploaded yet live only in the cache: removing it now would
+    # lose them, so it waits until they are up.
+    if dirty_count(remote):
+        raise Failure(UPLOADING, "files are still uploading")
+    disconnect(remote)
+    subprocess.run([rclone(), "config", "delete", remote], stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+    for part in ("vfs", "vfsMeta"):
+        shutil.rmtree(os.path.join(CACHE, part, remote), ignore_errors=True)
+    folder = drive.get("folder", "")
+    if folder and folder not in mount_points():
+        try:
+            os.rmdir(folder)
+        except OSError:
+            pass
+    with Locked():
+        write_list([d for d in read_list() if d["remote"] != remote])
+
+
+def cache_limit():
+    try:
+        st = os.statvfs(HOME)
+        return max(1 << 30, int(st.f_blocks * st.f_frsize * CACHE_SHARE))
+    except OSError:
+        return 10 << 30
+
+
+def mount(remote):
+    drive = find(remote)
+    folder = drive.get("folder", "")
+    if not folder.startswith(HOME + "/"):
+        raise Failure(BAD, "folder")
+    if folder in mount_points():
+        # Left behind by a mount that did not stop cleanly.
+        subprocess.run(["fusermount3", "-uz", folder], stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+    try:
+        os.makedirs(folder, mode=0o700, exist_ok=True)
+    except OSError as e:
+        raise Failure(IN_THE_WAY, str(e))
+    if os.path.islink(folder) or os.listdir(folder):
+        print("%s is not empty, so %s cannot be connected there" % (folder, drive.get("name", remote)), file=sys.stderr)
+        raise Failure(IN_THE_WAY, "folder in the way")
+    os.execv(rclone(), [
+        "rclone", "mount", remote + ":", folder,
+        "--vfs-cache-mode", "full",
+        "--vfs-cache-max-age", CACHE_AGE,
+        "--vfs-cache-max-size", str(cache_limit()),
+        "--dir-cache-time", "1h",
+        "--umask", "077",
+        "--log-level", "NOTICE",
+    ])
+
+
+def unmounted(remote):
+    drive = find(remote)
+    folder = drive.get("folder", "")
+    if folder in mount_points():
+        subprocess.run(["fusermount3", "-uz", folder], stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+
+
+def main(argv):
+    if len(argv) < 2:
+        raise Failure(BAD, "usage")
+    if os.geteuid() == 0:
+        raise Failure(BAD, "runs as the person, not as root")
+    command, args = argv[1], argv[2:]
+    one = {"add": add, "connect": connect, "disconnect": disconnect, "remove": remove,
+           "mount": mount, "unmounted": unmounted}
+    if command in one and len(args) == 1:
+        one[command](args[0])
+    else:
+        raise Failure(BAD, "usage")
+
+
+if __name__ == "__main__":
+    try:
+        main(sys.argv)
+    except Failure as e:
+        say(step="failed", code=e.code, message=str(e))
+        sys.exit(e.code)

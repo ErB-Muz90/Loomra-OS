@@ -28,9 +28,12 @@ struct Drive {
     // "network:" and the address.
     QUrl url;
     // A mapped SMB share's own folder, ~/Network/<share> (<server>), where
-    // it is mounted so every app can open it. Empty for other kinds of
-    // address, which open through KIO.
+    // it is mounted so every app can open it, or a cloud drive's folder in
+    // Home. Empty for other kinds of address, which open through KIO.
     QString folder;
+    // "cloud" for a cloud drive (udi "cloud:<remote>"). Empty for everything
+    // else.
+    QString kind;
 
     // Where opening the drive goes; empty while it is not mounted.
     QUrl target() const

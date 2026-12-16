@@ -1416,9 +1416,11 @@ QList<FolderModel::Entry> FolderModel::driveEntries() const
         e.name = drive.name;
         e.fileName = drive.name;
         e.icon = drive.themeIcon + QStringLiteral(",drive-harddisk");
+        const bool cloud = drive.kind == QLatin1String("cloud");
         const bool network = drive.url.isValid() && !drive.url.isEmpty();
         e.url = drive.target();
-        e.col2 = network ? QCoreApplication::translate("FolderModel", "Network drive")
+        e.col2 = cloud ? QCoreApplication::translate("FolderModel", "Cloud drive")
+            : network ? QCoreApplication::translate("FolderModel", "Network drive")
             : drive.system ? QCoreApplication::translate("FolderModel", "Local disk")
             : drive.removable ? QCoreApplication::translate("FolderModel", "Removable drive")
             : QCoreApplication::translate("FolderModel", "Drive");
@@ -1428,7 +1430,10 @@ QList<FolderModel::Entry> FolderModel::driveEntries() const
         e.col2Key = 0;
         e.sizeKey = drive.total;
         e.sizeText = drive.total > 0 ? Format::size(drive.total) : QString();
-        if (network) {
+        if (cloud) {
+            e.subtitle = drive.mounted ? QCoreApplication::translate("FolderModel", "Files stay online until you open them")
+                                       : QCoreApplication::translate("FolderModel", "Disconnected, open it to connect");
+        } else if (network) {
             // Where it is, written the way Windows writes a share.
             e.subtitle = drive.url.scheme() == QLatin1String("smb")
                 ? QStringLiteral("\\\\") + drive.url.host() + drive.url.path().replace(QLatin1Char('/'), QLatin1Char('\\'))

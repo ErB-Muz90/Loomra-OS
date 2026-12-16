@@ -14,3 +14,6 @@ override_dh_auto_test:
 override_dh_installsystemd:
 	dh_installsystemd -Xwildos-network-drives.service
 	dh_installsystemd --no-start --no-restart-after-upgrade --no-stop-on-upgrade wildos-network-drives.service
+
+# Cloud drives' user units start only for someone who adds one, from Files.
+override_dh_installsystemduser:

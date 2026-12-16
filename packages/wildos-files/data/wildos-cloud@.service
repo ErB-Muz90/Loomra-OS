@@ -1,0 +1,24 @@
+[Unit]
+Description=Cloud drive %i
+Documentation=file:/usr/libexec/wildos/cloud-drive
+# A drive that cannot connect (offline at sign-in) tries again by itself,
+# less and less often, and at once when NetworkManager says a network is
+# up (see network-drives-dispatcher).
+StartLimitIntervalSec=0
+
+[Service]
+Type=notify
+NotifyAccess=main
+ExecStart=/usr/libexec/wildos/cloud-drive mount %i
+ExecStopPost=/usr/libexec/wildos/cloud-drive unmounted %i
+Restart=on-failure
+RestartSec=15s
+RestartSteps=6
+RestartMaxDelaySec=10min
+TimeoutStartSec=90s
+# rclone unmounts on SIGTERM; changes not uploaded yet stay in its cache
+# and go up the next time the drive connects.
+TimeoutStopSec=30s
+
+[Install]
+WantedBy=default.target wildos-cloud-online.target

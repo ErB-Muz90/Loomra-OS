@@ -37,6 +37,7 @@ Depends:
  dosfstools,
  e2fsprogs,
  exfatprogs,
+ fuse3,
  fonts-jetbrains-mono,
  kio6,
  kio-admin,
@@ -57,6 +58,7 @@ Depends:
  qt6-image-formats-plugins,
  qt6-svg-plugins,
  qpdf,
+ rclone,
  udisks2,
  wildos-ui (>= 0.1.46),
 Recommends:
