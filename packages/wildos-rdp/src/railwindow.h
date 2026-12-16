@@ -122,8 +122,6 @@ protected:
     void focusOutEvent(QFocusEvent *event) override;
 
 private:
-    void lockLoadingSize(const QSize &size);
-    void unlockLoadingSize();
     void applyMinMax();
     void render();
     void renderLoading();

@@ -255,10 +255,6 @@ void RailWindow::startLoading(const QString &title, const QIcon &icon, const QSi
     m_loading = true;
     setTitle(title);
     resize(size);
-    // A fixed size keeps the loading window out of arranged desktops, so it
-    // opens in the middle of the screen; the app joins the layout once it
-    // takes the window over (stopLoading).
-    lockLoadingSize(size);
     m_view.start(title, icon, Style::read().reducedMotion);
     KWindowEffects::enableBlurBehind(this, true, QRegion(roundedPath(size).toFillPolygon().toPolygon()));
 }
@@ -270,7 +266,6 @@ void RailWindow::stopLoading()
     }
     m_loading = false;
     m_handoffTimer.stop();
-    unlockLoadingSize();
     KWindowEffects::enableBlurBehind(this, false);
     const QString title = property("remoteTitle").toString();
     if (!title.isEmpty()) {
@@ -299,9 +294,6 @@ void RailWindow::resizeAroundCentre(const QSize &to)
         return;
     }
     m_targetSize = to;
-    if (m_loading) {
-        lockLoadingSize(to);
-    }
     if (!KWinPlace::resizeAroundCentre(this, m_appId, to)) {
         resize(to);
         return;
@@ -633,25 +625,8 @@ void RailWindow::setMinMax(const QSize &minTrack, const QSize &maxTrack)
     applyMinMax();
 }
 
-void RailWindow::lockLoadingSize(const QSize &size)
-{
-    setMinimumSize(size);
-    setMaximumSize(size);
-}
-
-void RailWindow::unlockLoadingSize()
-{
-    setMinimumSize(QSize(0, 0));
-    setMaximumSize(QSize(sizeLimit, sizeLimit));
-    applyMinMax();
-}
-
 void RailWindow::applyMinMax()
 {
-    // The app's limits wait while the loading window keeps its own size.
-    if (m_loading) {
-        return;
-    }
     m_trackScale = scale();
     m_trackMonitor = m_frame.isValid() ? monitors::at(m_rail->layout(), m_frame) : -1;
     if (m_minTrack.isValid()) {
@@ -1089,18 +1064,7 @@ void RailWindow::loadingPress(QMouseEvent *event)
     switch (m_view.hitTest(event->position(), QSizeF(size()))) {
     case LoadingView::Hit::Drag: startSystemMove(); break;
     case LoadingView::Hit::Minimise: showMinimized(); break;
-    case LoadingView::Hit::Maximise:
-        if (windowStates() & Qt::WindowMaximized) {
-            showNormal();
-        } else {
-            // A window held at one size cannot be maximised.
-            if (m_loading) {
-                setMinimumSize(QSize(0, 0));
-                setMaximumSize(QSize(sizeLimit, sizeLimit));
-            }
-            showMaximized();
-        }
-        break;
+    case LoadingView::Hit::Maximise: windowStates() & Qt::WindowMaximized ? showNormal() : showMaximized(); break;
     case LoadingView::Hit::Close:
     case LoadingView::Hit::Cancel: m_rail->cancel(token, QStringLiteral("cancelled")); break;
     case LoadingView::Hit::Details: m_rail->detailsRequested(token); break;
