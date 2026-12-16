@@ -15,6 +15,8 @@ Rectangle {
     signal openMessage(string key)
     // A message clicked in the list, which a narrow window opens in place.
     signal picked(string key)
+    // Space in the list pages the open message, as in Outlook.
+    signal pageReading(bool forward)
     readonly property bool listFocused: list.activeFocus
     // Delete, Shift+Delete, Insert, Backspace, Ctrl+. and Ctrl+, work from
     // anywhere in the window, as in Outlook, unless something is being
@@ -467,6 +469,8 @@ Rectangle {
                     pane.moveTo(0, extend);
                 } else if (event.key === Qt.Key_End) {
                     pane.moveTo(list.count - 1, extend);
+                } else if (event.key === Qt.Key_Space) {
+                    pane.pageReading(!extend);
                 } else {
                     return;
                 }

@@ -24,6 +24,9 @@ Item {
     required property bool pinned
     required property bool attachment
     required property bool draft
+    // A reply set aside under this message shows it as a draft, as Outlook
+    // marks a conversation with an unsent reply.
+    readonly property bool replyWaiting: ParkedReplies.keys.indexOf(key) >= 0
     required property string folderName
     required property int threadCount
     required property var categories
@@ -285,13 +288,13 @@ Item {
 
                 UI.Label {
                     Layout.fillWidth: true
-                    text: row.draft ? qsTr("[Draft] ") + row.from : row.from
+                    text: row.draft || row.replyWaiting ? qsTr("[Draft] ") + row.from : row.from
                     size: 14 * row.textScale
                     lineHeightMode: Text.FixedHeight
                     lineHeight: row.lineBox
                     verticalAlignment: Text.AlignVCenter
                     font.weight: row.unread ? UI.Style.weightBold : UI.Style.weightRegular
-                    color: row.draft ? UI.Style.danger : UI.Style.ink
+                    color: row.draft || row.replyWaiting ? UI.Style.danger : UI.Style.ink
                     elide: Text.ElideRight
                 }
                 UI.Label {
