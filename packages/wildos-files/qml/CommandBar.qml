@@ -197,6 +197,29 @@ Item {
             tip: qsTr("More options")
             onClicked: bar.view.openMoreMenu(moreButton)
         }
+
+        Separator {
+            visible: searchButton.visible
+        }
+        // They take no focus, so clicking one leaves the search box as it was.
+        CommandButton {
+            id: searchButton
+            visible: !!bar.view && bar.view.searchActive
+            iconName: "search"
+            label: qsTr("Search options")
+            dropAt: 1
+            dropDown: true
+            focusPolicy: Qt.NoFocus
+            onClicked: bar.view.openSearchMenu(searchButton)
+        }
+        CommandButton {
+            visible: searchButton.visible
+            iconName: "close"
+            label: qsTr("Close search")
+            dropAt: 1
+            focusPolicy: Qt.NoFocus
+            onClicked: bar.view.closeSearch()
+        }
     }
 
     Row {

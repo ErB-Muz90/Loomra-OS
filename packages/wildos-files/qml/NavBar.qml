@@ -92,6 +92,9 @@ Item {
         onDownPressed: nav.view.focusContent()
         Keys.onReturnPressed: nav.view.focusContent()
         Keys.onEnterPressed: nav.view.focusContent()
+        // A search counts for Recent searches once the person is done
+        // typing it and moves on, as on Windows.
+        onActiveFocusChanged: if (!activeFocus && text.trim().length > 0) Search.remember(text)
 
         Connections {
             target: nav.folder

@@ -25,6 +25,10 @@ Item {
     // Whether the keyboard is in the files, not the address bar or a menu.
     readonly property bool contentFocused: content.item !== null && content.item.activeFocus
     property alias menu: menu
+    // While someone is searching, the command bar offers Search options
+    // and Close search, as File Explorer's does.
+    property bool searchMenuShown: false
+    readonly property bool searchActive: !!folder && folder.kind !== "computer" && (folder.searchText.length > 0 || nav.search.activeFocus || searchMenuShown)
     // Rewind's timeline is open: the folder as it was, read-only.
     property bool rewinding: false
     // The Rewind submenu of the open file menu, filled in again when the
@@ -702,6 +706,68 @@ Item {
         entries.push({ separator: true });
         entries.push({ text: qsTr("Report a problem"), icon: "warning", run: () => Qt.openUrlExternally("wildos-report:files") });
         openMenu(entries, anchorItem, true, 0, 0, 252);
+    }
+
+    // Search options, as File Explorer has them while searching. Each
+    // choice writes its filter into the search box, replacing one already
+    // there for the same property.
+    function addSearchFilter(field, value) {
+        nav.search.text = Search.withFilter(nav.search.text, field, value);
+        // After the menu has handed focus back.
+        if (value.length === 0) {
+            Qt.callLater(() => {
+                nav.search.forceActiveFocus();
+                nav.search.cursorPosition = nav.search.text.length;
+            });
+        }
+    }
+
+    function searchEntries() {
+        const kinds = [
+            [qsTr("Calendar"), "calendar"], [qsTr("Contact"), "contact"], [qsTr("Document"), "document"], [qsTr("Email"), "email"],
+            [qsTr("Folder"), "folder"], [qsTr("Link"), "link"], [qsTr("Music"), "music"], [qsTr("Picture"), "picture"],
+            [qsTr("Playlist"), "playlist"], [qsTr("Program"), "program"], [qsTr("Video"), "video"]
+        ];
+        const dates = [
+            [qsTr("Today"), "today"], [qsTr("Yesterday"), "yesterday"], [qsTr("This week"), "this week"], [qsTr("Last week"), "last week"],
+            [qsTr("This month"), "this month"], [qsTr("Last month"), "last month"], [qsTr("This year"), "this year"], [qsTr("Last year"), "last year"]
+        ];
+        const sizes = [
+            [qsTr("Empty (0 KB)"), "empty"], [qsTr("Tiny (0 to 16 KB)"), "tiny"], [qsTr("Small (16 KB to 1 MB)"), "small"],
+            [qsTr("Medium (1 to 128 MB)"), "medium"], [qsTr("Large (128 MB to 1 GB)"), "large"], [qsTr("Huge (1 to 4 GB)"), "huge"],
+            [qsTr("Gigantic (over 4 GB)"), "gigantic"]
+        ];
+        const others = [[qsTr("Type"), "type"], [qsTr("Name"), "name"], [qsTr("Folder path"), "folderpath"], [qsTr("Tags"), "tags"]];
+        const recent = Home.showRecent ? Search.history.slice(0, 10) : [];
+        const recentEntries = recent.map(text => ({ text: text, run: () => { nav.search.text = text; Search.remember(text); } }));
+        if (recentEntries.length > 0) {
+            recentEntries.push({ separator: true });
+        }
+        recentEntries.push({ text: qsTr("Clear search history"), icon: "delete", enabled: recent.length > 0, run: () => Search.clearHistory() });
+        return [
+            { text: qsTr("Date modified"), icon: "calendar", submenu: dates.map(d => ({ text: d[0], run: () => root.addSearchFilter("datemodified", d[1]) })) },
+            { text: qsTr("Kind"), icon: "document", submenu: kinds.map(k => ({ text: k[0], run: () => root.addSearchFilter("kind", "=" + k[1]) })) },
+            { text: qsTr("Size"), icon: "storage", submenu: sizes.map(z => ({ text: z[0], run: () => root.addSearchFilter("size", z[1]) })), submenuWidth: 240 },
+            { text: qsTr("Other properties"), icon: "properties", submenu: others.map(o => ({ text: o[0], run: () => root.addSearchFilter(o[1], "") })) },
+            { separator: true },
+            { text: qsTr("Recent searches"), icon: "clock", enabled: Home.showRecent, submenu: recentEntries, submenuWidth: 260 },
+            { separator: true },
+            { text: qsTr("Advanced options"), icon: "options", submenu: [
+                { text: qsTr("File contents"), checked: Search.fileContents, run: () => Search.fileContents = !Search.fileContents },
+                { separator: true },
+                { text: qsTr("Change indexed locations"), icon: "cog", run: () => Search.openIndexSettings() }
+            ], submenuWidth: 260 }
+        ];
+    }
+
+    function openSearchMenu(anchorItem) {
+        root.searchMenuShown = true;
+        openMenu(searchEntries(), anchorItem, true, 0, 0, 220);
+    }
+
+    function closeSearch() {
+        nav.search.text = "";
+        root.focusContent();
     }
 
     function privacyEntries() {
@@ -1655,6 +1721,7 @@ Item {
     UI.Menu {
         id: menu
         markColumn: true
+        onClosed: root.searchMenuShown = false
     }
 
     FocusScope {
@@ -1804,7 +1871,7 @@ Item {
     UI.Dialog {
         id: clearHistoryDialog
         title: qsTr("Clear Files history?")
-        text: qsTr("Home will forget the files you opened recently and the folders you open most. Start's recommended files are cleared too. Your files and favourites stay as they are.")
+        text: qsTr("Home will forget the files you opened recently and the folders you open most. Start's recommended files and recent searches are cleared too. Your files and favourites stay as they are.")
         onClosed: root.focusContent()
         buttons: [
             UI.Button {
@@ -1817,6 +1884,7 @@ Item {
                 onClicked: {
                     clearHistoryDialog.close();
                     Home.clearHistory();
+                    Search.clearHistory();
                 }
             }
         ]
