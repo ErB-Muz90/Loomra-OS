@@ -1499,7 +1499,9 @@ class Writer:
         self.props(4, [("visible", "True"), ("can_focus", "False"), ("hexpand", "True")])
 
         def tab_control(d):
-            self.w(d, '<object class="sfxlo-NotebookbarTabControl" id="Tabs">')
+            # NotebookBar passes selection changes only to a control with
+            # this id; under any other the contextual tabs never hide.
+            self.w(d, '<object class="sfxlo-NotebookbarTabControl" id="ContextContainer">')
             # File before the tabs and the search field after them are drawn
             # by the Wild OS LibreOffice (build/patches/libreoffice), which
             # reads these properties.
