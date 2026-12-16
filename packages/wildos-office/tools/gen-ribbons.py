@@ -31,6 +31,12 @@ FIND = "vnd.sun.star.findbar:FocusToFindbar"
 # Slides' Reset: LibreOffice has no command that puts a slide's placeholders
 # back where its layout has them, so the bundled extension carries one.
 RESET_SLIDE = "vnd.sun.star.script:WildOSOffice.Slides.Reset?language=Basic&location=application"
+# Sidebar decks that stand in for LibreOffice's modal dialogs, as Office's
+# panes do: Manage changes is Word's Reviewing pane, Functions Excel's
+# function list, and Shapes the full shape gallery beside the slide.
+MANAGE_CHANGES = ".uno:SidebarDeck.SwManageChangesDeck"
+FUNCTIONS = ".uno:SidebarDeck.ScFunctionsDeck"
+SHAPES_PANE = ".uno:SidebarDeck.ShapesDeck"
 # Read aloud, as on Word's Review tab: the bundled extension's ReadAloud
 # macros, named and given their icon in its registry/ReadAloud.xcu.
 READ_ALOUD = "vnd.sun.star.script:WildOSOffice.ReadAloud.Toggle?language=Basic&location=application"
@@ -126,6 +132,12 @@ FILE_MENU = {
 
 SPEECH = ("Speech", "Speech", 2, [big(READ_ALOUD)])
 
+# Undo with its history drop-down, then Redo, at the far left of Home as in
+# Word and Excel. LibreOffice's own Undo control draws the history list.
+UNDO = ("Undo", "Undo", 1, [
+    rows([".uno:Undo|menu"], [".uno:Redo"]),
+])
+
 CLIPBOARD = ("Clipboard", "Clipboard", 1, [
     big(".uno:Paste|menu"),
     rows([".uno:Cut|text"], [".uno:Copy|text"], [".uno:FormatPaintbrush|text"]),
@@ -133,6 +145,7 @@ CLIPBOARD = ("Clipboard", "Clipboard", 1, [
 
 WRITER = [
     ("Home", "Home", [
+        UNDO,
         CLIPBOARD,
         ("Font", "Font", 1, [
             rows([".uno:CharFontName|w=150", ".uno:FontHeight|w=54|gap", ".uno:Grow", ".uno:Shrink"],
@@ -240,7 +253,7 @@ WRITER = [
         ]),
         ("Tracking", "Track changes", 1, [
             big(".uno:TrackChanges"),
-            rows([".uno:ShowTrackedChanges|text|noarrow"], [".uno:AcceptTrackedChanges|text"]),
+            rows([".uno:ShowTrackedChanges|text|noarrow"], [MANAGE_CHANGES + "|text"]),
         ]),
         ("Changes", "Changes", 2, [
             rows([".uno:AcceptTrackedChange|text"], [".uno:RejectTrackedChange|text"]),
@@ -270,6 +283,7 @@ WRITER = [
 
 CALC = [
     ("Home", "Home", [
+        UNDO,
         CLIPBOARD,
         ("Font", "Font", 1, [
             rows([".uno:CharFontName|w=128", ".uno:FontHeight|w=54|gap", ".uno:Grow", ".uno:Shrink"],
@@ -321,8 +335,8 @@ CALC = [
                  [".uno:InsertObjectStarMath|text"]),
         ]),
         ("Functions", "Functions", 2, [
-            big(".uno:FunctionDialog"),
-            rows([".uno:InsertName|text"], [".uno:DefineName|text"]),
+            big(FUNCTIONS),
+            rows([".uno:FunctionDialog|text"], [".uno:InsertName|text"], [".uno:DefineName|text"]),
         ]),
     ]),
     ("Layout", "Layout", [
@@ -428,6 +442,7 @@ CALC = [
 # hold what Impress offers, grouped as Write's and Tables' are.
 IMPRESS = [
     ("Home", "Home", [
+        UNDO,
         CLIPBOARD,
         ("Slides", "Slides", 1, [
             big(".uno:InsertPage|menu"),
@@ -447,7 +462,7 @@ IMPRESS = [
         ]),
         ("Insert", "Insert", 2, [
             big(".uno:InsertGraphic", ".uno:BasicShapes|menu", ".uno:Text", ".uno:InsertObjectChart",
-                ".uno:InsertTable"),
+                ".uno:InsertTable|menu"),
         ]),
         ("SlideShow", "Slide show", 1, [
             big(".uno:Presentation", ".uno:PresentationCurrentSlide"),
@@ -459,7 +474,7 @@ IMPRESS = [
             rows([".uno:DuplicateSlide|text"], [".uno:ImportSlideFromFile|text"]),
         ]),
         ("Tables", "Tables", 1, [
-            big(".uno:InsertTable"),
+            big(".uno:InsertTable|menu"),
         ]),
         ("Pictures", "Pictures", 1, [
             big(".uno:InsertGraphic"),
@@ -468,7 +483,7 @@ IMPRESS = [
         ("Illustrations", "Illustrations", 1, [
             big(".uno:BasicShapes|menu", ".uno:InsertObjectChart"),
             rows([".uno:LineToolbox|menu|text"], [".uno:ConnectorToolbox|menu|text"],
-                 [".uno:ArrowShapes|menu|text"]),
+                 [".uno:ArrowShapes|menu|text"], [SHAPES_PANE + "|text"]),
         ]),
         ("Links", "Links", 2, [
             big(".uno:HyperlinkDialog"),
@@ -576,6 +591,211 @@ IMPRESS = [
             big(".uno:FullScreen", ".uno:NewWindow"),
         ]),
     ]),
+]
+
+# Contextual tabs, as Office's Table Design, Picture Format and Shape Format:
+# a tab whose last element lists LibreOffice selection contexts shows only
+# while the selection is one of them, as in LibreOffice's own tabbed
+# notebookbars. LibreOffice also brings such a tab to the front when it
+# appears, and goes back to Home (the "default" context) when it goes.
+HOME_CONTEXTS = ["default", "any"]
+SHAPE_CONTEXTS = ["Draw", "DrawLine", "3DObject", "MultiObject"]
+
+ROTATE = ("Rotate", "Rotate", 2, [
+    rows([".uno:ToggleObjectRotateMode|text"], [".uno:FlipVertical|text"], [".uno:FlipHorizontal|text"]),
+])
+GROUP = ("Group", "Group", 2, [
+    rows([".uno:FormatGroup|text"], [".uno:FormatUngroup|text"]),
+])
+SHAPE_STYLES = ("ShapeStyles", "Shape styles", 1, [
+    rows([".uno:FillColor|menu|text"], [".uno:XLineColor|menu|text"]),
+    rows([".uno:FormatArea|text"], [".uno:FormatLine|text"]),
+])
+INSERT_SHAPES = ("InsertShapes", "Insert shapes", 2, [
+    big(".uno:BasicShapes|menu"),
+])
+PICTURE_ADJUST = ("Adjust", "Adjust", 1, [
+    big(".uno:GraphicFilterToolbox|menu"),
+    rows([".uno:CompressGraphic|text"], [".uno:ChangePicture|text"], [".uno:SaveGraphic|text"]),
+])
+# Arrange without Wrap text, for Tables and Slides, where nothing wraps.
+ARRANGE = ("Arrange", "Arrange", 1, [
+    rows([".uno:BringToFront|text"], [".uno:SendToBack|text"], [".uno:ObjectAlign|menu|text"]),
+    rows([".uno:ObjectForwardOne|text"], [".uno:ObjectBackOne|text"]),
+])
+WRITER_ARRANGE = ("Arrange", "Arrange", 1, [
+    big(".uno:WrapMenu|menu"),
+    rows([".uno:BringToFront|text"], [".uno:SendToBack|text"], [".uno:ObjectAlign|menu|text"]),
+    rows([".uno:ObjectForwardOne|text"], [".uno:ObjectBackOne|text"], [".uno:AnchorMenu|menu|text"]),
+])
+TABLE_ROWS_COLUMNS = ("RowsColumns", "Rows and columns", 1, [
+    big(".uno:DeleteTable"),
+    rows([".uno:InsertRowsBefore|text"], [".uno:InsertRowsAfter|text"], [".uno:DeleteRows|text"]),
+    rows([".uno:InsertColumnsBefore|text"], [".uno:InsertColumnsAfter|text"], [".uno:DeleteColumns|text"]),
+])
+TABLE_ALIGNMENT = ("Alignment", "Alignment", 1, [
+    rows([".uno:CellVertTop", ".uno:CellVertCenter", ".uno:CellVertBottom"],
+         [".uno:LeftPara", ".uno:CenterPara", ".uno:RightPara"]),
+])
+
+WRITER += [
+    ("TableDesign", "Table design", [
+        ("TableStyles", "Table styles", 1, [
+            big(".uno:AutoFormat|label=Table styles"),
+        ]),
+        ("Borders", "Borders", 1, [
+            big(".uno:SetBorderStyle|menu"),
+            rows([".uno:LineStyle|menu|text"], [".uno:FrameLineColor|menu|text"],
+                 [".uno:TableCellBackgroundColor|menu|text"]),
+        ]),
+    ], ["Table"]),
+    ("TableLayout", "Table layout", [
+        ("Table", "Table", 1, [
+            rows([".uno:EntireCell|text"], [".uno:EntireColumn|text"], [".uno:EntireRow|text"]),
+            rows([".uno:SelectTable|text"], [".uno:TableDialog|text"]),
+        ]),
+        TABLE_ROWS_COLUMNS,
+        ("Merge", "Merge", 1, [
+            big(".uno:MergeCells", ".uno:SplitCell", ".uno:SplitTable"),
+        ]),
+        ("CellSize", "Cell size", 2, [
+            big(".uno:OptimizeTable|menu"),
+            rows([".uno:DistributeRows|text"], [".uno:DistributeColumns|text"]),
+        ]),
+        TABLE_ALIGNMENT,
+        ("Data", "Data", 2, [
+            rows([".uno:TableSort|text"], [".uno:HeadingRowsRepeat|text"], [".uno:InsertFormula|text"]),
+            rows([".uno:ConvertTableText|text"], [".uno:InsertCaptionDialog|text"]),
+        ]),
+    ], ["Table"]),
+    ("PictureFormat", "Picture format", [
+        PICTURE_ADJUST,
+        ("Border", "Border", 2, [
+            rows([".uno:FrameLineColor|menu|text"], [".uno:LineStyle|menu|text"]),
+        ]),
+        WRITER_ARRANGE,
+        ("Rotate", "Rotate", 2, [
+            rows([".uno:RotateLeft|text"], [".uno:RotateRight|text"]),
+            rows([".uno:FlipVertical|text"], [".uno:FlipHorizontal|text"]),
+        ]),
+        ("Size", "Size", 1, [
+            big(".uno:Crop", ".uno:GraphicDialog"),
+            rows([".uno:InsertCaptionDialog|text"]),
+        ]),
+    ], ["Graphic"]),
+    ("ShapeFormat", "Shape format", [
+        INSERT_SHAPES,
+        SHAPE_STYLES,
+        WRITER_ARRANGE,
+        GROUP,
+        ROTATE,
+        ("Size", "Size", 1, [
+            big(".uno:TransformDialog"),
+            rows([".uno:InsertCaptionDialog|text"]),
+        ]),
+    ], SHAPE_CONTEXTS),
+    # Charts, equations and text frames: LibreOffice keeps a chart's own
+    # commands for when it is opened for editing (double-click).
+    ("ObjectFormat", "Object format", [
+        WRITER_ARRANGE,
+        ("Size", "Size", 1, [
+            big(".uno:FrameDialog"),
+            rows([".uno:InsertCaptionDialog|text"]),
+        ]),
+    ], ["Frame", "OLE"]),
+]
+
+CALC += [
+    ("PictureFormat", "Picture format", [
+        PICTURE_ADJUST,
+        ARRANGE,
+        ROTATE,
+        ("Size", "Size", 1, [
+            big(".uno:Crop", ".uno:TransformDialog"),
+            rows([".uno:OriginalSize|text"]),
+        ]),
+    ], ["Graphic"]),
+    ("ShapeFormat", "Shape format", [
+        INSERT_SHAPES,
+        SHAPE_STYLES,
+        ARRANGE,
+        GROUP,
+        ROTATE,
+        ("Size", "Size", 1, [
+            big(".uno:TransformDialog"),
+        ]),
+    ], SHAPE_CONTEXTS),
+    # Tables gives a selected chart a context of its own; its chart commands
+    # work once it is opened for editing (double-click).
+    ("ChartFormat", "Chart format", [
+        ARRANGE,
+        ("Size", "Size", 1, [
+            big(".uno:TransformDialog"),
+            rows([".uno:OriginalSize|text"]),
+        ]),
+    ], ["Chart"]),
+]
+
+IMPRESS += [
+    ("TableDesign", "Table design", [
+        ("TableStyles", "Table styles", 1, [
+            big(".uno:TableDesign|label=Table styles"),
+        ]),
+        ("Borders", "Borders", 1, [
+            big(".uno:SetBorderStyle|menu"),
+            rows([".uno:LineStyle|menu|text"], [".uno:FrameLineColor|menu|text"]),
+        ]),
+    ], ["Table"]),
+    ("TableLayout", "Table layout", [
+        ("Table", "Table", 1, [
+            rows([".uno:EntireColumn|text"], [".uno:EntireRow|text"], [".uno:SelectTable|text"]),
+            rows([".uno:TableDialog|text"]),
+        ]),
+        TABLE_ROWS_COLUMNS,
+        ("Merge", "Merge", 1, [
+            big(".uno:MergeCells", ".uno:SplitCell"),
+        ]),
+        ("CellSize", "Cell size", 2, [
+            big(".uno:OptimizeTable|menu"),
+            rows([".uno:DistributeRows|text"], [".uno:DistributeColumns|text"]),
+        ]),
+        TABLE_ALIGNMENT,
+        ("Size", "Size", 2, [
+            big(".uno:TransformDialog"),
+        ]),
+    ], ["Table"]),
+    ("PictureFormat", "Picture format", [
+        PICTURE_ADJUST,
+        ARRANGE,
+        ROTATE,
+        ("Size", "Size", 1, [
+            big(".uno:Crop", ".uno:TransformDialog"),
+            rows([".uno:OriginalSize|text"]),
+        ]),
+    ], ["Graphic"]),
+    ("ShapeFormat", "Shape format", [
+        INSERT_SHAPES,
+        SHAPE_STYLES,
+        ("MergeShapes", "Merge shapes", 2, [
+            rows([".uno:Merge|text"], [".uno:Substract|text"], [".uno:Intersect|text"]),
+            rows([".uno:Combine|text"]),
+        ]),
+        ARRANGE,
+        GROUP,
+        ROTATE,
+        ("Size", "Size", 1, [
+            big(".uno:TransformDialog"),
+        ]),
+    ], SHAPE_CONTEXTS),
+    # Charts and other embedded objects; a chart's own commands work once
+    # it is opened for editing (double-click).
+    ("ObjectFormat", "Object format", [
+        ARRANGE,
+        ("Size", "Size", 1, [
+            big(".uno:TransformDialog"),
+            rows([".uno:OriginalSize|text"]),
+        ]),
+    ], ["OLE"]),
 ]
 
 LABELS = {
@@ -833,6 +1053,217 @@ LABELS = {
     ".uno:NumberFormatThousands": "Thousands separator",
     ".uno:FillCellsMenu": "Fill",
     ".uno:DeleteAllBreaks": "Remove breaks",
+    MANAGE_CHANGES: "Manage changes",
+    FUNCTIONS: "Functions",
+    SHAPES_PANE: "More shapes",
+    ".uno:FunctionDialog": "Insert function",
+    ".uno:LineStyle": "Border style",
+    ".uno:FrameLineColor": "Border colour",
+    ".uno:TableCellBackgroundColor": "Shading",
+    ".uno:TableDesign": "Table styles",
+    ".uno:EntireCell": "Select cell",
+    ".uno:EntireColumn": "Select column",
+    ".uno:EntireRow": "Select row",
+    ".uno:SelectTable": "Select table",
+    ".uno:TableDialog": "Properties",
+    ".uno:DeleteTable": "Delete table",
+    ".uno:MergeCells": "Merge cells",
+    ".uno:SplitCell": "Split cells",
+    ".uno:SplitTable": "Split table",
+    ".uno:OptimizeTable": "AutoFit",
+    ".uno:DistributeRows": "Distribute rows",
+    ".uno:DistributeColumns": "Distribute columns",
+    ".uno:CellVertTop": "Align top",
+    ".uno:CellVertBottom": "Align bottom",
+    ".uno:TableSort": "Sort",
+    ".uno:HeadingRowsRepeat": "Repeat header rows",
+    ".uno:InsertFormula": "Formula",
+    ".uno:ConvertTableText": "Convert to text",
+    ".uno:GraphicFilterToolbox": "Effects",
+    ".uno:CompressGraphic": "Compress",
+    ".uno:ChangePicture": "Change picture",
+    ".uno:SaveGraphic": "Save as picture",
+    ".uno:RotateLeft": "Rotate left",
+    ".uno:RotateRight": "Rotate right",
+    ".uno:ToggleObjectRotateMode": "Rotate",
+    ".uno:FlipVertical": "Flip vertical",
+    ".uno:FlipHorizontal": "Flip horizontal",
+    ".uno:GraphicDialog": "Format picture",
+    ".uno:FrameDialog": "Properties",
+    ".uno:ObjectForwardOne": "Bring forward",
+    ".uno:ObjectBackOne": "Send backward",
+    ".uno:AnchorMenu": "Anchor",
+    ".uno:FillColor": "Shape fill",
+    ".uno:XLineColor": "Shape outline",
+    ".uno:FormatArea": "Fill settings",
+    ".uno:FormatLine": "Outline settings",
+    ".uno:FormatGroup": "Group",
+    ".uno:FormatUngroup": "Ungroup",
+    ".uno:TransformDialog": "Position and size",
+    ".uno:OriginalSize": "Reset size",
+    ".uno:Merge": "Union",
+    ".uno:Substract": "Subtract",
+    ".uno:Intersect": "Intersect",
+    ".uno:Combine": "Combine",
+}
+
+# Right-click menus, trimmed to about a dozen entries in Word's and Excel's
+# order: the clipboard, what belongs to the thing clicked, Font and
+# Paragraph, then Link and New comment. LibreOffice hides entries that do
+# not apply (the link entries away from a link, Merge cells with one cell),
+# so fewer show at once. Spelling suggestions are a menu of their own that
+# LibreOffice opens on a misspelt word instead of these, and the bundled
+# extension adds Read aloud at the end of every one. An entry is a command,
+# "-" for a line, or (command, [entries]) for a submenu; (command, None) is
+# a submenu LibreOffice fills itself. LibreOffice's own copies of these
+# files are diverted (debian/preinst).
+PASTE = [".uno:Cut", ".uno:Copy", ".uno:Paste",
+         (".uno:PasteSpecialMenu", [".uno:PasteUnformatted", ".uno:PasteSpecial"])]
+LINK = [".uno:OpenHyperlinkOnCursor", ".uno:EditHyperlink", ".uno:CopyHyperlinkLocation",
+        ".uno:RemoveHyperlink"]
+WRAP = (".uno:WrapMenu", [".uno:WrapOff", ".uno:WrapOn", ".uno:WrapIdeal", ".uno:WrapLeft",
+                          ".uno:WrapRight", "-", ".uno:WrapThrough",
+                          ".uno:WrapThroughTransparencyToggle", "-", ".uno:WrapContour",
+                          ".uno:ContourDialog"])
+INSERT_ROWS = (".uno:TableInsertMenu", [".uno:InsertRowsBefore", ".uno:InsertRowsAfter", "-",
+                                        ".uno:InsertColumnsBefore", ".uno:InsertColumnsAfter"])
+DELETE_ROWS = (".uno:TableDeleteMenu", [".uno:DeleteRows", ".uno:DeleteColumns", ".uno:DeleteTable"])
+ORDER = [".uno:BringToFront", ".uno:ObjectForwardOne", ".uno:ObjectBackOne", ".uno:SendToBack"]
+
+POPUPS = {
+    "swriter": {
+        "text": PASTE + ["-"] + LINK + [
+            ".uno:UpdateSelectedField", ".uno:UpdateCurIndex", ".uno:EditCurIndex",
+            ".uno:AcceptTrackedChange", ".uno:RejectTrackedChange", "-",
+            ".uno:FontDialog", ".uno:ParagraphDialog", "-",
+            (".uno:ThesaurusFromContext", None), ".uno:InsertHyperlink", ".uno:InsertAnnotation"],
+        "table": PASTE + ["-"] + LINK + [
+            ".uno:AcceptTrackedChange", ".uno:RejectTrackedChange", "-",
+            INSERT_ROWS, DELETE_ROWS, ".uno:MergeCells", ".uno:SplitCell", ".uno:TableDialog", "-",
+            ".uno:FontDialog", ".uno:ParagraphDialog", "-",
+            ".uno:InsertHyperlink", ".uno:InsertAnnotation"],
+        "graphic": [".uno:Cut", ".uno:Copy", ".uno:Paste", "-",
+                    ".uno:ChangePicture", ".uno:SaveGraphic", ".uno:Crop", "-",
+                    WRAP, ".uno:AnchorMenu", (".uno:ArrangeFrameMenu", ORDER), "-",
+                    ".uno:InsertCaptionDialog", ".uno:GraphicDialog"],
+        "draw": [".uno:Cut", ".uno:Copy", ".uno:Paste", "-",
+                 ".uno:AddTextBox", "-",
+                 WRAP, ".uno:AnchorMenu", (".uno:ArrangeMenu", ORDER), ".uno:FormatGroup",
+                 ".uno:FormatUngroup", "-"] + LINK + [
+                 ".uno:InsertHyperlink", ".uno:InsertCaptionDialog", "-",
+                 ".uno:TransformDialog", ".uno:FormatArea", ".uno:FormatLine"],
+    },
+    "scalc": {
+        "cell": [".uno:Cut", ".uno:Copy", ".uno:Paste",
+                 (".uno:PasteSpecialMenu", [".uno:PasteUnformatted", "-", ".uno:PasteOnlyText",
+                                            ".uno:PasteOnlyValue", ".uno:PasteOnlyFormula", "-",
+                                            ".uno:PasteTransposed", "-", ".uno:PasteSpecial"]), "-",
+                 ".uno:InsertCell", ".uno:DeleteCell", ".uno:ClearContents", "-",
+                 ".uno:InsertAnnotation", ".uno:EditAnnotation", ".uno:DeleteNote", ".uno:ShowNote",
+                 ".uno:HideNote", "-",
+                 ".uno:FormatCellDialog", ".uno:DataSelect", ".uno:InsertHyperlink"],
+        "graphic": [".uno:Cut", ".uno:Copy", ".uno:Paste", "-",
+                    ".uno:ChangePicture", ".uno:SaveGraphic", ".uno:Crop", "-",
+                    (".uno:ArrangeMenu", ORDER), ".uno:FormatGroup", ".uno:FormatUngroup",
+                    ".uno:AnchorMenu", "-"] + LINK + [".uno:InsertHyperlink", "-",
+                    ".uno:OriginalSize", ".uno:TransformDialog"],
+        "draw": [".uno:Cut", ".uno:Copy", ".uno:Paste", "-",
+                 (".uno:ArrangeMenu", ORDER), ".uno:FormatGroup", ".uno:FormatUngroup",
+                 ".uno:AnchorMenu", "-"] + LINK + [".uno:InsertHyperlink", "-",
+                 ".uno:TransformDialog", ".uno:FormatArea", ".uno:FormatLine"],
+    },
+    "simpress": {
+        "drawtext": PASTE + ["-"] + LINK + ["-",
+                    ".uno:FontDialog", ".uno:ParagraphDialog", ".uno:OutlineBullet", "-",
+                    (".uno:ThesaurusFromContext", None), ".uno:InsertHyperlink", ".uno:InsertAnnotation"],
+        "table": [".uno:Cut", ".uno:Copy", ".uno:Paste", "-",
+                  INSERT_ROWS, DELETE_ROWS, ".uno:MergeCells", ".uno:SplitCell", "-",
+                  ".uno:FontDialog", ".uno:ParagraphDialog", "-"] + LINK + [
+                  ".uno:InsertHyperlink", "-", ".uno:TableDialog"],
+        "graphic": [".uno:Cut", ".uno:Copy", ".uno:Paste", "-",
+                    ".uno:ChangePicture", ".uno:SaveGraphic", ".uno:Crop", "-",
+                    (".uno:ArrangeMenu", [".uno:BringToFront", ".uno:Forward", ".uno:Backward",
+                                          ".uno:SendToBack"]),
+                    (".uno:ObjectAlign", None), ".uno:FormatGroup", ".uno:FormatUngroup", "-",
+                    ".uno:CustomAnimation", "-", ".uno:OriginalSize", ".uno:TransformDialog"],
+        "draw": [".uno:Cut", ".uno:Copy", ".uno:Paste", "-",
+                 (".uno:ArrangeMenu", [".uno:BringToFront", ".uno:Forward", ".uno:Backward",
+                                       ".uno:SendToBack"]),
+                 (".uno:ObjectAlign", None), ".uno:FormatGroup", ".uno:FormatUngroup", "-",
+                 ".uno:CustomAnimation", "-",
+                 ".uno:TransformDialog", ".uno:FormatArea", ".uno:FormatLine"],
+    },
+}
+
+# What the right-click menus call their entries: the words Word and Excel
+# use, in sentence case like the File menu. A menu reads these before a
+# command's ribbon label.
+POPUP_LABELS = {
+    ".uno:PasteSpecialMenu": "Paste special",
+    ".uno:PasteUnformatted": "Unformatted text",
+    ".uno:PasteSpecial": "More options…",
+    ".uno:PasteOnlyText": "Text only",
+    ".uno:PasteOnlyValue": "Values only",
+    ".uno:PasteOnlyFormula": "Formulas only",
+    ".uno:PasteTransposed": "Transpose",
+    ".uno:OpenHyperlinkOnCursor": "Open link",
+    ".uno:EditHyperlink": "Edit link…",
+    ".uno:CopyHyperlinkLocation": "Copy link",
+    ".uno:RemoveHyperlink": "Remove link",
+    ".uno:InsertHyperlink": "Link…",
+    ".uno:UpdateSelectedField": "Update field",
+    ".uno:UpdateCurIndex": "Update index",
+    ".uno:EditCurIndex": "Edit index…",
+    ".uno:AcceptTrackedChange": "Accept change",
+    ".uno:RejectTrackedChange": "Reject change",
+    ".uno:FontDialog": "Font…",
+    ".uno:ParagraphDialog": "Paragraph…",
+    ".uno:OutlineBullet": "Bullets and numbering…",
+    ".uno:ThesaurusFromContext": "Synonyms",
+    ".uno:InsertAnnotation": "New comment",
+    ".uno:EditAnnotation": "Edit comment",
+    ".uno:DeleteNote": "Delete comment",
+    ".uno:ShowNote": "Show comment",
+    ".uno:HideNote": "Hide comment",
+    ".uno:MergeCells": "Merge cells",
+    ".uno:SplitCell": "Split cells…",
+    ".uno:TableDialog": "Table properties…",
+    ".uno:ChangePicture": "Change picture…",
+    ".uno:SaveGraphic": "Save as picture…",
+    ".uno:Crop": "Crop",
+    ".uno:WrapMenu": "Wrap text",
+    ".uno:WrapOff": "Top and bottom",
+    ".uno:WrapOn": "Square",
+    ".uno:WrapIdeal": "Square, where it fits",
+    ".uno:WrapLeft": "Square, text on the left",
+    ".uno:WrapRight": "Square, text on the right",
+    ".uno:WrapThrough": "In front of text",
+    ".uno:WrapThroughTransparencyToggle": "Behind text",
+    ".uno:WrapContour": "Tight",
+    ".uno:ContourDialog": "Edit wrap points…",
+    ".uno:AnchorMenu": "Anchor",
+    ".uno:BringToFront": "Bring to front",
+    ".uno:ObjectForwardOne": "Bring forward",
+    ".uno:Forward": "Bring forward",
+    ".uno:ObjectBackOne": "Send backward",
+    ".uno:Backward": "Send backward",
+    ".uno:SendToBack": "Send to back",
+    ".uno:ObjectAlign": "Align",
+    ".uno:FormatGroup": "Group",
+    ".uno:FormatUngroup": "Ungroup",
+    ".uno:AddTextBox": "Add text",
+    ".uno:InsertCaptionDialog": "Insert caption…",
+    ".uno:GraphicDialog": "Format picture…",
+    ".uno:TransformDialog": "Size and position…",
+    ".uno:FormatArea": "Fill…",
+    ".uno:FormatLine": "Outline…",
+    ".uno:OriginalSize": "Reset size",
+    ".uno:CustomAnimation": "Animation",
+    ".uno:InsertCell": "Insert…",
+    ".uno:DeleteCell": "Delete…",
+    ".uno:ClearContents": "Clear contents",
+    ".uno:FormatCellDialog": "Format cells…",
+    ".uno:DataSelect": "Pick from drop-down list",
 }
 
 
@@ -1013,7 +1444,10 @@ class Writer:
         self.w(d, "</object>")
 
     def tab(self, d, pos, tab):
-        tid, label, groups = tab
+        tid, label, groups = tab[:3]
+        # Home is where LibreOffice goes back to when a contextual tab
+        # closes; every other tab without contexts shows all the time.
+        contexts = tab[3] if len(tab) > 3 else (HOME_CONTEXTS if pos == 0 else [])
 
         def page(dd):
             self.w(dd, '<object class="GtkBox" id="%s Tab">' % tid)
@@ -1040,6 +1474,11 @@ class Writer:
         self.w(d + 1, '<object class="GtkLabel" id="%sLabel">' % tid)
         self.props(d + 2, [("visible", "True"), ("can_focus", "False")])
         self.w(d + 2, '<property name="label" translatable="yes">%s</property>' % escape(label))
+        if contexts:
+            self.w(d + 2, "<style>")
+            for c in contexts:
+                self.w(d + 3, '<class name="context-%s"/>' % c)
+            self.w(d + 2, "</style>")
         self.w(d + 1, "</object>")
         self.packing(d + 1, [("position", str(pos)), ("tab_fill", "False")])
         self.w(d, "</child>")
@@ -1086,8 +1525,8 @@ class Writer:
 
 def commands(tabs):
     seen = []
-    for _, _, groups in tabs:
-        for _, _, _, cols in groups:
+    for tab in tabs:
+        for _, _, _, cols in tab[2]:
             for kind, body in cols:
                 for it in (body if kind != "rows" else [i for r in body for i in r]):
                     c = it.split("|")[0]
@@ -1126,7 +1565,8 @@ def labels():
                         if st.get(O + "name") == "Commands" or p.get(O + "name") not in d:
                             d[p.get(O + "name")] = v.text if v is not None else None
     used = (set(commands(WRITER)) | set(commands(CALC)) | set(commands(IMPRESS)) | {".uno:CommandPopup"}
-            | {c for m in FILE_MENU.values() for c in m if c != "-"})
+            | {c for m in FILE_MENU.values() for c in m if c != "-"}
+            | {c for menus in POPUPS.values() for m in menus.values() for c in popup_commands(m)})
     # LibreOffice gives a button an icon only if its command is marked as
     # having one (bit 1 of Properties). Some commands the ribbons use are
     # not, having no icon in LibreOffice's own themes; the ones the Wild OS
@@ -1136,18 +1576,33 @@ def labels():
         for line in f:
             if line.strip() and not line.startswith("#"):
                 drawn.add(".uno:" + line.split()[0])
+    # A module's own command table names only that app's commands, and the
+    # same command can mean something else there (Tables' Split cells is
+    # Unmerge), so a name goes in only where that app shows the command.
+    shown = {}
+    for module, tabs in (("swriter", WRITER), ("scalc", CALC), ("simpress", IMPRESS)):
+        ribbon = set(commands(tabs)) | {".uno:CommandPopup"} | {c for c in FILE_MENU[module] if c != "-"}
+        menus = {c for m in POPUPS[module].values() for c in popup_commands(m)}
+        shown[module] = (ribbon, menus | {c for c in FILE_MENU[module] if c != "-"})
+    apps = {"GenericCommands": ("swriter", "scalc", "simpress"), "WriterCommands": ("swriter",),
+            "CalcCommands": ("scalc",), "DrawImpressCommands": ("simpress",)}
     out = []
     for comp, table in comps.items():
+        on_ribbon = set().union(*(shown[m][0] for m in apps[comp]))
+        in_menus = set().union(*(shown[m][1] for m in apps[comp]))
         # A command with a TargetURL may show its target's label, so the
         # target gets the same name.
         wanted = {}
         for cmd in sorted(used):
-            label = LABELS.get(cmd, FILE_LABELS.get(cmd))
-            if label and cmd in table:
-                wanted[cmd] = label
+            if cmd not in table:
+                continue
+            label = LABELS.get(cmd, FILE_LABELS.get(cmd)) if cmd in on_ribbon else None
+            menu = FILE_LABELS.get(cmd, POPUP_LABELS.get(cmd)) if cmd in in_menus else None
+            if label or menu:
+                wanted[cmd] = (label, menu)
                 target = table[cmd].get("TargetURL")
                 if target in table:
-                    wanted[target] = label
+                    wanted[target] = (label, menu)
         sets = {}
         for cmd in sorted((used & drawn & set(table)) - set(wanted)):
             if not int(table[cmd].get("Properties") or 0) & 1:
@@ -1157,26 +1612,32 @@ def labels():
                         '          <prop oor:name="Properties"><value>%d</value></prop>'
                         % (int(table[cmd].get("Properties") or 0) | 1),
                         "        </node>"])
-        for cmd, label in sorted(wanted.items()):
+        for cmd, (label, menu) in sorted(wanted.items()):
             orig = table[cmd]
-            # The File menu is ours, so its items show the Wild OS name too:
-            # a menu reads PopupLabel, then ContextLabel, before Label.
-            in_menu = cmd in FILE_LABELS
+            # The File and right-click menus are ours, so their items show
+            # the Wild OS name too: a menu reads PopupLabel, then
+            # ContextLabel, before Label.
+            in_menu = menu is not None
             menu_props = [k for k in ("PopupLabel", "ContextLabel")
-                          if in_menu and (orig.get(k) or "").replace("~", "") != label]
-            if (orig.get("Label") or "").replace("~", "") == label and not menu_props:
+                          if in_menu and (orig.get(k) or "").replace("~", "") != menu]
+            new_label = label is not None and (orig.get("Label") or "").replace("~", "") != label
+            needs_icon = cmd in drawn and not int(orig.get("Properties") or 0) & 1
+            if not new_label and not menu_props and not needs_icon:
                 continue
-            value = '<value xml:lang="en-US">%s</value><value xml:lang="en-GB">%s</value>' % ((escape(label),) * 2)
+
+            def value(text):
+                return '<value xml:lang="en-US">%s</value><value xml:lang="en-GB">%s</value>' % ((escape(text),) * 2)
             for st in orig["sets"]:
                 nodes = sets.setdefault(st, [])
                 nodes.append('        <node oor:name="%s">' % escape(cmd, {'"': "&quot;"}))
-                nodes.append('          <prop oor:name="Label">%s</prop>' % value)
+                if new_label:
+                    nodes.append('          <prop oor:name="Label">%s</prop>' % value(label))
                 for k in menu_props:
-                    nodes.append('          <prop oor:name="%s">%s</prop>' % (k, value))
-                if not in_menu and not orig.get("ContextLabel") and orig.get("Label"):
+                    nodes.append('          <prop oor:name="%s">%s</prop>' % (k, value(menu)))
+                if new_label and not in_menu and not orig.get("ContextLabel") and orig.get("Label"):
                     nodes.append('          <prop oor:name="ContextLabel"><value xml:lang="en-US">%s</value></prop>'
                                  % escape(orig["Label"]))
-                if cmd in drawn and not int(orig.get("Properties") or 0) & 1:
+                if needs_icon:
                     nodes.append('          <prop oor:name="Properties"><value>%d</value></prop>'
                                  % (int(orig.get("Properties") or 0) | 1))
                 nodes.append("        </node>")
@@ -1189,6 +1650,40 @@ def labels():
                 out.append("      </node>")
             out.append("    </node>")
             out.append("  </oor:component-data>")
+    return "\n".join(out) + "\n"
+
+
+def popup_commands(entries):
+    for e in entries:
+        if isinstance(e, tuple):
+            yield e[0]
+            yield from popup_commands(e[1] or [])
+        elif e != "-":
+            yield e
+
+
+def popup_menu(entries):
+    out = ['<?xml version="1.0" encoding="UTF-8"?>',
+           "<!-- Generated by packages/wildos-office/tools/gen-ribbons.py; edit that, not this. -->",
+           '<menu:menupopup xmlns:menu="http://openoffice.org/2001/menu">']
+
+    def items(entries, depth):
+        pad = "  " * depth
+        for e in entries:
+            if e == "-":
+                out.append(pad + "<menu:menuseparator/>")
+            elif isinstance(e, tuple) and e[1] is None:
+                out.append(pad + '<menu:menu menu:id="%s"/>' % escape(e[0], {'"': "&quot;"}))
+            elif isinstance(e, tuple):
+                out.append(pad + '<menu:menu menu:id="%s">' % escape(e[0], {'"': "&quot;"}))
+                out.append(pad + "  <menu:menupopup>")
+                items(e[1], depth + 2)
+                out.append(pad + "  </menu:menupopup>")
+                out.append(pad + "</menu:menu>")
+            else:
+                out.append(pad + '<menu:menuitem menu:id="%s"/>' % escape(e, {'"': "&quot;"}))
+    items(entries, 1)
+    out.append("</menu:menupopup>")
     return "\n".join(out) + "\n"
 
 
@@ -1224,8 +1719,11 @@ def main():
             print(path)
         return
     for module, tabs in (("swriter", WRITER), ("scalc", CALC), ("simpress", IMPRESS)):
-        for path, text in ((os.path.join(UI, module, "notebookbar_wildos.ui"), Writer(module).build(tabs)),
-                           (os.path.join(POPUPMENU, module, FILE_MENU_NAME + ".xml"), file_menu(module))):
+        files = [(os.path.join(UI, module, "notebookbar_wildos.ui"), Writer(module).build(tabs)),
+                 (os.path.join(POPUPMENU, module, FILE_MENU_NAME + ".xml"), file_menu(module))]
+        files += [(os.path.join(POPUPMENU, module, name + ".xml"), popup_menu(entries))
+                  for name, entries in sorted(POPUPS[module].items())]
+        for path, text in files:
             os.makedirs(os.path.dirname(path), exist_ok=True)
             with open(path, "w", encoding="utf-8", newline="\n") as f:
                 f.write(text)

@@ -1,10 +1,25 @@
 #!/bin/sh
 set -e
 #DEBHELPER#
-# LibreOffice's own Print dialog layout comes back when Wild OS's goes.
-UI=/usr/lib/libreoffice/share/config/soffice.cfg/vcl/ui/printdialog.ui
+# LibreOffice's own Print dialog layout and right-click menus come back
+# when Wild OS's go. The same list as debian/preinst.
+CFG=/usr/lib/libreoffice/share/config/soffice.cfg
+DIVERTED="vcl/ui/printdialog.ui
+modules/swriter/popupmenu/text.xml
+modules/swriter/popupmenu/table.xml
+modules/swriter/popupmenu/graphic.xml
+modules/swriter/popupmenu/draw.xml
+modules/scalc/popupmenu/cell.xml
+modules/scalc/popupmenu/graphic.xml
+modules/scalc/popupmenu/draw.xml
+modules/simpress/popupmenu/drawtext.xml
+modules/simpress/popupmenu/table.xml
+modules/simpress/popupmenu/graphic.xml
+modules/simpress/popupmenu/draw.xml"
 if [ "$1" = remove ] || [ "$1" = abort-install ] || [ "$1" = disappear ]; then
-    dpkg-divert --package wildos-office --rename --divert "$UI.libreoffice" --remove "$UI"
+    for f in $DIVERTED; do
+        dpkg-divert --package wildos-office --rename --divert "$CFG/$f.libreoffice" --remove "$CFG/$f"
+    done
 fi
 if [ "$1" = purge ]; then
     rm -f /var/lib/wildos/office-split /var/lib/wildos/office-slides

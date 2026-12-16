@@ -60,10 +60,21 @@ install(FILES lo/ui/swriter/notebookbar_wildos.ui DESTINATION ${LO}/share/config
 install(FILES lo/ui/scalc/notebookbar_wildos.ui DESTINATION ${LO}/share/config/soffice.cfg/modules/scalc/ui)
 install(FILES lo/ui/simpress/notebookbar_wildos.ui DESTINATION ${LO}/share/config/soffice.cfg/modules/simpress/ui)
 # The File button's menu, which the ribbon names in its wildos-file-menu
-# property.
-install(FILES lo/popupmenu/swriter/wildosfile.xml DESTINATION ${LO}/share/config/soffice.cfg/modules/swriter/popupmenu)
-install(FILES lo/popupmenu/scalc/wildosfile.xml DESTINATION ${LO}/share/config/soffice.cfg/modules/scalc/popupmenu)
-install(FILES lo/popupmenu/simpress/wildosfile.xml DESTINATION ${LO}/share/config/soffice.cfg/modules/simpress/popupmenu)
+# property, and the trimmed right-click menus. Those keep LibreOffice's
+# names, as LibreOffice asks for each by name, so the package diverts
+# LibreOffice's copies (debian/preinst, debian/postrm).
+set(WRITER_MENUS wildosfile text table graphic draw)
+set(TABLES_MENUS wildosfile cell graphic draw)
+set(SLIDES_MENUS wildosfile drawtext table graphic draw)
+foreach(app swriter:WRITER_MENUS scalc:TABLES_MENUS simpress:SLIDES_MENUS)
+    string(REPLACE ":" ";" pair ${app})
+    list(GET pair 0 module)
+    list(GET pair 1 menus)
+    foreach(menu ${${menus}})
+        install(FILES lo/popupmenu/${module}/${menu}.xml
+            DESTINATION ${LO}/share/config/soffice.cfg/modules/${module}/popupmenu)
+    endforeach()
+endforeach()
 # The Print dialog laid out as on the WritePrint board. LibreOffice reads it
 # only from this path, which libreoffice-uiconfig-common owns, so the
 # package diverts LibreOffice's copy (debian/preinst, debian/postrm).

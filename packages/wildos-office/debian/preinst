@@ -1,10 +1,25 @@
 #!/bin/sh
 set -e
-# LibreOffice's Print dialog layout moves aside for the Wild OS one, which
-# this package installs in its place (see CMakeLists.txt).
-UI=/usr/lib/libreoffice/share/config/soffice.cfg/vcl/ui/printdialog.ui
+# LibreOffice's Print dialog layout and the right-click menus Wild OS trims
+# move aside for the Wild OS ones, which this package installs in their
+# place (see CMakeLists.txt). Keep the list in step with debian/postrm.
+CFG=/usr/lib/libreoffice/share/config/soffice.cfg
+DIVERTED="vcl/ui/printdialog.ui
+modules/swriter/popupmenu/text.xml
+modules/swriter/popupmenu/table.xml
+modules/swriter/popupmenu/graphic.xml
+modules/swriter/popupmenu/draw.xml
+modules/scalc/popupmenu/cell.xml
+modules/scalc/popupmenu/graphic.xml
+modules/scalc/popupmenu/draw.xml
+modules/simpress/popupmenu/drawtext.xml
+modules/simpress/popupmenu/table.xml
+modules/simpress/popupmenu/graphic.xml
+modules/simpress/popupmenu/draw.xml"
 if [ "$1" = install ] || [ "$1" = upgrade ]; then
-    dpkg-divert --package wildos-office --rename --divert "$UI.libreoffice" --add "$UI"
+    for f in $DIVERTED; do
+        dpkg-divert --package wildos-office --rename --divert "$CFG/$f.libreoffice" --add "$CFG/$f"
+    done
 fi
 #DEBHELPER#
 exit 0

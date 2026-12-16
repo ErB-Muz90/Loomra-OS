@@ -89,20 +89,19 @@
   </oor:component-data>
 
   <!-- The sidebar's tab strip holds Properties, Styles, Gallery and
-       Navigator, as on the boards. The other decks only show in
-       LibreOffice's experimental mode. -->
+       Navigator, as on the boards, and the panes that stand in for Office's
+       own: Comments and Manage changes (Word's Reviewing pane), Find (its
+       Navigation pane's results), Shapes and Functions. The ribbon opens
+       some of them. The other decks only show in LibreOffice's experimental
+       mode. -->
   <oor:component-data oor:package="org.openoffice.Office.UI" oor:name="Sidebar">
     <node oor:name="Content">
       <node oor:name="DeckList">
         <node oor:name="InspectorDeck"><prop oor:name="IsExperimental"><value>true</value></prop></node>
         <node oor:name="WriterPageDeck"><prop oor:name="IsExperimental"><value>true</value></prop></node>
-        <node oor:name="CommentsDeck"><prop oor:name="IsExperimental"><value>true</value></prop></node>
+        <node oor:name="CommentsDeck"><prop oor:name="IsExperimental"><value>false</value></prop></node>
         <node oor:name="A11yCheckDeck"><prop oor:name="IsExperimental"><value>true</value></prop></node>
-        <node oor:name="ShapesDeck"><prop oor:name="IsExperimental"><value>true</value></prop></node>
-        <node oor:name="SwManageChangesDeck"><prop oor:name="IsExperimental"><value>true</value></prop></node>
         <node oor:name="SwDesignDeck"><prop oor:name="IsExperimental"><value>true</value></prop></node>
-        <node oor:name="FindDeck"><prop oor:name="IsExperimental"><value>true</value></prop></node>
-        <node oor:name="ScFunctionsDeck"><prop oor:name="IsExperimental"><value>true</value></prop></node>
       </node>
     </node>
   </oor:component-data>

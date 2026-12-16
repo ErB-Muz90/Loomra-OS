@@ -31,6 +31,10 @@
         <prop oor:name="Label"><value xml:lang="en-US">Middle</value><value xml:lang="en-GB">Middle</value></prop>
         <prop oor:name="ContextLabel"><value xml:lang="en-US">Center Vertically</value></prop>
       </node>
+      <node oor:name=".uno:ClearContents">
+        <prop oor:name="PopupLabel"><value xml:lang="en-US">Clear contents</value><value xml:lang="en-GB">Clear contents</value></prop>
+        <prop oor:name="ContextLabel"><value xml:lang="en-US">Clear contents</value><value xml:lang="en-GB">Clear contents</value></prop>
+      </node>
       <node oor:name=".uno:ColumnWidth">
         <prop oor:name="Label"><value xml:lang="en-US">Column width</value><value xml:lang="en-GB">Column width</value></prop>
       </node>
@@ -56,6 +60,10 @@
       <node oor:name=".uno:DataFilterStandardFilter">
         <prop oor:name="Label"><value xml:lang="en-US">Advanced filter</value><value xml:lang="en-GB">Advanced filter</value></prop>
         <prop oor:name="ContextLabel"><value xml:lang="en-US">~Standard Filter...</value></prop>
+      </node>
+      <node oor:name=".uno:DataSelect">
+        <prop oor:name="PopupLabel"><value xml:lang="en-US">Pick from drop-down list</value><value xml:lang="en-GB">Pick from drop-down list</value></prop>
+        <prop oor:name="ContextLabel"><value xml:lang="en-US">Pick from drop-down list</value><value xml:lang="en-GB">Pick from drop-down list</value></prop>
       </node>
       <node oor:name=".uno:DataSort">
         <prop oor:name="Label"><value xml:lang="en-US">Sort</value><value xml:lang="en-GB">Sort</value></prop>
@@ -89,7 +97,12 @@
       </node>
       <node oor:name=".uno:DeleteCell">
         <prop oor:name="Label"><value xml:lang="en-US">Delete</value><value xml:lang="en-GB">Delete</value></prop>
-        <prop oor:name="ContextLabel"><value xml:lang="en-US">Delete C~ells...</value></prop>
+        <prop oor:name="PopupLabel"><value xml:lang="en-US">Delete…</value><value xml:lang="en-GB">Delete…</value></prop>
+        <prop oor:name="ContextLabel"><value xml:lang="en-US">Delete…</value><value xml:lang="en-GB">Delete…</value></prop>
+      </node>
+      <node oor:name=".uno:DeleteNote">
+        <prop oor:name="PopupLabel"><value xml:lang="en-US">Delete comment</value><value xml:lang="en-GB">Delete comment</value></prop>
+        <prop oor:name="ContextLabel"><value xml:lang="en-US">Delete comment</value><value xml:lang="en-GB">Delete comment</value></prop>
       </node>
       <node oor:name=".uno:DeletePrintArea">
         <prop oor:name="Label"><value xml:lang="en-US">Clear print area</value><value xml:lang="en-GB">Clear print area</value></prop>
@@ -110,12 +123,14 @@
       </node>
       <node oor:name=".uno:FormatCellDialog">
         <prop oor:name="Label"><value xml:lang="en-US">Format</value><value xml:lang="en-GB">Format</value></prop>
+        <prop oor:name="PopupLabel"><value xml:lang="en-US">Format cells…</value><value xml:lang="en-GB">Format cells…</value></prop>
+        <prop oor:name="ContextLabel"><value xml:lang="en-US">Format cells…</value><value xml:lang="en-GB">Format cells…</value></prop>
       </node>
       <node oor:name=".uno:FreezePanes">
         <prop oor:name="Label"><value xml:lang="en-US">Freeze panes</value><value xml:lang="en-GB">Freeze panes</value></prop>
       </node>
       <node oor:name=".uno:FunctionDialog">
-        <prop oor:name="Label"><value xml:lang="en-US">Function</value><value xml:lang="en-GB">Function</value></prop>
+        <prop oor:name="Label"><value xml:lang="en-US">Insert function</value><value xml:lang="en-GB">Insert function</value></prop>
         <prop oor:name="ContextLabel"><value xml:lang="en-US">~Function...</value></prop>
       </node>
       <node oor:name=".uno:GoalSeekDialog">
@@ -134,9 +149,9 @@
         <prop oor:name="Label"><value xml:lang="en-US">Hide all comments</value><value xml:lang="en-GB">Hide all comments</value></prop>
         <prop oor:name="ContextLabel"><value xml:lang="en-US">Hide All Comments</value></prop>
       </node>
-      <node oor:name=".uno:Hyphenate">
-        <prop oor:name="Label"><value xml:lang="en-US">Hyphenation</value><value xml:lang="en-GB">Hyphenation</value></prop>
-        <prop oor:name="ContextLabel"><value xml:lang="en-US">~Hyphenation...</value></prop>
+      <node oor:name=".uno:HideNote">
+        <prop oor:name="PopupLabel"><value xml:lang="en-US">Hide comment</value><value xml:lang="en-GB">Hide comment</value></prop>
+        <prop oor:name="ContextLabel"><value xml:lang="en-US">Hide comment</value><value xml:lang="en-GB">Hide comment</value></prop>
       </node>
       <node oor:name=".uno:InputLineVisible">
         <prop oor:name="Label"><value xml:lang="en-US">Formula bar</value><value xml:lang="en-GB">Formula bar</value></prop>
@@ -148,7 +163,8 @@
       </node>
       <node oor:name=".uno:InsertCell">
         <prop oor:name="Label"><value xml:lang="en-US">Insert</value><value xml:lang="en-GB">Insert</value></prop>
-        <prop oor:name="ContextLabel"><value xml:lang="en-US">Insert ~Cells...</value></prop>
+        <prop oor:name="PopupLabel"><value xml:lang="en-US">Insert…</value><value xml:lang="en-GB">Insert…</value></prop>
+        <prop oor:name="ContextLabel"><value xml:lang="en-US">Insert…</value><value xml:lang="en-GB">Insert…</value></prop>
       </node>
       <node oor:name=".uno:InsertColumnBreak">
         <prop oor:name="Label"><value xml:lang="en-US">Column break</value><value xml:lang="en-GB">Column break</value></prop>
@@ -210,6 +226,10 @@
         <prop oor:name="Label"><value xml:lang="en-US">Page break preview</value><value xml:lang="en-GB">Page break preview</value></prop>
         <prop oor:name="ContextLabel"><value xml:lang="en-US">~Page Break</value></prop>
       </node>
+      <node oor:name=".uno:PasteSpecial">
+        <prop oor:name="PopupLabel"><value xml:lang="en-US">More options…</value><value xml:lang="en-GB">More options…</value></prop>
+        <prop oor:name="ContextLabel"><value xml:lang="en-US">More options…</value><value xml:lang="en-GB">More options…</value></prop>
+      </node>
       <node oor:name=".uno:Protect">
         <prop oor:name="Label"><value xml:lang="en-US">Protect sheet</value><value xml:lang="en-GB">Protect sheet</value></prop>
         <prop oor:name="ContextLabel"><value xml:lang="en-US">Protect ~Sheet...</value></prop>
@@ -221,9 +241,6 @@
       <node oor:name=".uno:RenameTable">
         <prop oor:name="Label"><value xml:lang="en-US">Rename</value><value xml:lang="en-GB">Rename</value></prop>
         <prop oor:name="ContextLabel"><value xml:lang="en-US">Rename S~heet...</value></prop>
-      </node>
-      <node oor:name=".uno:ResetAttributes">
-        <prop oor:name="Label"><value xml:lang="en-US">Clear formatting</value><value xml:lang="en-GB">Clear formatting</value></prop>
       </node>
       <node oor:name=".uno:RowHeight">
         <prop oor:name="Label"><value xml:lang="en-US">Row height</value><value xml:lang="en-GB">Row height</value></prop>
@@ -245,6 +262,10 @@
       <node oor:name=".uno:ShowAllNotes">
         <prop oor:name="Label"><value xml:lang="en-US">Show all comments</value><value xml:lang="en-GB">Show all comments</value></prop>
         <prop oor:name="ContextLabel"><value xml:lang="en-US">Show All Comments</value></prop>
+      </node>
+      <node oor:name=".uno:ShowNote">
+        <prop oor:name="PopupLabel"><value xml:lang="en-US">Show comment</value><value xml:lang="en-GB">Show comment</value></prop>
+        <prop oor:name="ContextLabel"><value xml:lang="en-US">Show comment</value><value xml:lang="en-GB">Show comment</value></prop>
       </node>
       <node oor:name=".uno:SolverDialog">
         <prop oor:name="Label"><value xml:lang="en-US">Solver</value><value xml:lang="en-GB">Solver</value></prop>
@@ -300,9 +321,32 @@
       </node>
     </node>
     <node oor:name="Popups">
+      <node oor:name=".uno:EditAnnotation">
+        <prop oor:name="PopupLabel"><value xml:lang="en-US">Edit comment</value><value xml:lang="en-GB">Edit comment</value></prop>
+        <prop oor:name="ContextLabel"><value xml:lang="en-US">Edit comment</value><value xml:lang="en-GB">Edit comment</value></prop>
+      </node>
       <node oor:name=".uno:FillCellsMenu">
         <prop oor:name="Label"><value xml:lang="en-US">Fill</value><value xml:lang="en-GB">Fill</value></prop>
         <prop oor:name="ContextLabel"><value xml:lang="en-US">F~ill Cells</value></prop>
+      </node>
+      <node oor:name=".uno:PasteOnlyFormula">
+        <prop oor:name="PopupLabel"><value xml:lang="en-US">Formulas only</value><value xml:lang="en-GB">Formulas only</value></prop>
+        <prop oor:name="ContextLabel"><value xml:lang="en-US">Formulas only</value><value xml:lang="en-GB">Formulas only</value></prop>
+      </node>
+      <node oor:name=".uno:PasteOnlyText">
+        <prop oor:name="PopupLabel"><value xml:lang="en-US">Text only</value><value xml:lang="en-GB">Text only</value></prop>
+        <prop oor:name="ContextLabel"><value xml:lang="en-US">Text only</value><value xml:lang="en-GB">Text only</value></prop>
+      </node>
+      <node oor:name=".uno:PasteOnlyValue">
+        <prop oor:name="PopupLabel"><value xml:lang="en-US">Values only</value><value xml:lang="en-GB">Values only</value></prop>
+        <prop oor:name="ContextLabel"><value xml:lang="en-US">Values only</value><value xml:lang="en-GB">Values only</value></prop>
+      </node>
+      <node oor:name=".uno:PasteTransposed">
+        <prop oor:name="ContextLabel"><value xml:lang="en-US">Transpose</value><value xml:lang="en-GB">Transpose</value></prop>
+      </node>
+      <node oor:name=".uno:SidebarDeck.ScFunctionsDeck">
+        <prop oor:name="Label"><value xml:lang="en-US">Functions</value><value xml:lang="en-GB">Functions</value></prop>
+        <prop oor:name="ContextLabel"><value xml:lang="en-US">Open the Functions Deck</value></prop>
       </node>
       <node oor:name=".uno:ToggleFormula">
         <prop oor:name="Label"><value xml:lang="en-US">Show formulas</value><value xml:lang="en-GB">Show formulas</value></prop>
