@@ -203,6 +203,61 @@ class AgentLaunches(unittest.TestCase):
         self.assertEqual(relaunched, [(r"C:\firefox.exe", ["-x"], "Firefox", "firefox")])
 
 
+class Preconnect(unittest.TestCase):
+    def agent(self):
+        a = agent.Agent.__new__(agent.Agent)
+        a.options, a.preconnect_for, a.last_wake_seen, a.preconnected = {}, None, None, False
+        a.host = {"vm": "running", "guest_address": "192.168.207.10", "rdp_port": 3389}
+        a.conn, a.desktop, a.activation_desktop = SimpleNamespace(running=False), SimpleNamespace(running=False), \
+            SimpleNamespace(running=False)
+        a.waking, a.queue, a.removing, a.activation, a.pending = False, [], False, None, {}
+        a.end_preparing = lambda: None
+        a.drive_folder = lambda: None
+        a.credentials = lambda done: done({"account": "XPS", "password": "", "blank": True, "domain": ""})
+        a.started = []
+
+        def start(args, password):
+            a.started.append(args)
+            a.conn.running = True
+        a.conn.start = start
+        return a
+
+    def test_after_a_new_wake_the_connection_opens_with_no_app(self):
+        a = self.agent()
+        timers = []
+        with mock.patch.object(agent.GLib, "timeout_add_seconds", lambda s, fn: timers.append(fn) or 1):
+            a.preconnect_soon({"action": "wake", "at": 100})
+            self.assertEqual(timers, [])
+            a.preconnect_soon({"action": "wake", "at": 100})
+            self.assertEqual(timers, [])
+            a.preconnect_soon({"action": "wake", "at": 200})
+            self.assertEqual(len(timers), 1)
+            timers[0]()
+        self.assertEqual(len(a.started), 1)
+        app = [x for x in a.started[0] if x.startswith("/app:")][0]
+        self.assertIn("--start", app)
+        self.assertTrue(a.preconnected)
+
+    def test_never_while_something_else_has_the_session(self):
+        for busy in ("desktop", "launch", "off"):
+            a = self.agent()
+            if busy == "desktop":
+                a.desktop.running = True
+            elif busy == "launch":
+                a.pending = {"x": {"result": None}}
+            else:
+                a.host["vm"] = "shut off"
+            a.preconnect()
+            self.assertEqual(a.started, [], busy)
+
+    def test_the_accounts_own_setting_turns_it_off(self):
+        a = self.agent()
+        a.options["preconnect"] = False
+        a.last_wake_seen = 1
+        with mock.patch.object(agent.GLib, "timeout_add_seconds", lambda s, fn: self.fail("scheduled")):
+            a.preconnect_soon({"action": "wake", "at": 2})
+
+
 def GLib_tuple(text):
     return SimpleNamespace(unpack=lambda: (text,))
 

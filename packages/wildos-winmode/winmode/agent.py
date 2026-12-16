@@ -138,6 +138,9 @@ LAUNCH_FORGET_S = 15 * 60
 # A finished launch is kept this long, so a later result for it (the app
 # showed after its loading window said it failed) still counts.
 RESULT_KEEP_S = 10 * 60
+# After Windows becomes ready with no connection, the connection opens in
+# the background this long later, unless something else opened one.
+PRECONNECT_DELAY_S = 3
 SECRET_ATTRS = ["service", "org.wildos.WindowsMode1", "account"]
 # The Office apps a setup with Office brings, as boards 9.13 and 9.14 name
 # them, by their Start entries' ids.
@@ -326,6 +329,11 @@ class Agent:
         self.last_launch = launches[-1] if launches else None
         self.last_app = None
         self.refreshed = False
+        # A connection opened ahead of the first app, with none in it, and
+        # the last wake it was opened after.
+        self.preconnected = False
+        self.preconnect_for = None
+        self.last_wake_seen = None
         # Installers handed over by RunInstaller, by program name: once their
         # windows have all closed, Windows' Start menu is read again so the
         # new app gets its Start entry.
@@ -444,8 +452,67 @@ class Agent:
             except ValueError:
                 return
             if result.get("ok"):
-                self.prepare_session()
+                if self.preconnect_wanted():
+                    self.preconnect()
+                else:
+                    self.prepare_session()
         self.call("Prestart", done=done, timeout=600)
+
+    def preconnect_wanted(self):
+        return self.options.get("preconnect", True) is not False
+
+    def preconnect_soon(self, last):
+        """Windows has just been woken (the service's last action is a new
+        wake, so Remote Desktop answers and your own Windows' console is
+        signed out) and nothing is connected: the connection opens in the
+        background, signed in with no app, so the first app opens through
+        it in about a second instead of paying for a new connection (1.5 to
+        5 s measured). It then stays like any connection after its last app
+        closes, kept by wild-guest's keeper, through pauses. Costs one idle
+        wildos-rdp: about 30 MB of its own, plus a picture of the whole
+        desktop at 4 bytes a pixel (16 MB at 3840 x 1080). Never on a
+        Windows that is only "running" because it is still booting."""
+        if not isinstance(last, dict) or last.get("action") != "wake":
+            return
+        at, first = last.get("at"), self.last_wake_seen is None
+        if at == self.last_wake_seen:
+            return
+        self.last_wake_seen = at
+        # Just started: that wake was before this agent.
+        if first:
+            return
+        if self.host.get("vm") != "running" or self.preconnect_for or not self.preconnect_wanted():
+            return
+
+        def go():
+            self.preconnect_for = None
+            self.preconnect()
+            return False
+        self.preconnect_for = GLib.timeout_add_seconds(PRECONNECT_DELAY_S, go)
+
+    def preconnect(self):
+        busy = (self.conn.running or self.waking or self.queue or self.removing or self.activation or self.desktop.running
+                or self.activation_desktop.running or any(not launch["result"] for launch in self.pending.values())
+                or (self.host.get("setup") or {}).get("running") or self.host.get("action")
+                or self.host.get("vm") != "running" or not self.host.get("guest_address"))
+        if busy:
+            return
+        self.end_preparing()
+
+        def go(creds):
+            # Asked again: a launch may have started meanwhile.
+            if not signs_in(creds) or self.conn.running or self.waking or self.queue or self.desktop.running:
+                return
+            args = rdp.resume_arguments(self.host.get("guest_address"), self.host.get("rdp_port", 3389), creds["account"],
+                                        creds.get("domain", ""), drive=self.drive_folder())
+            try:
+                self.conn.start(args, creds["password"])
+            except OSError as e:
+                log("couldn't connect ahead of the first app:", e)
+                return
+            self.preconnected = True
+            log("connected to Windows ahead of the first app")
+        self.credentials(go)
 
     def prepare_session(self):
         """Windows was started ahead of time: it is signed in to as well, and
@@ -552,6 +619,7 @@ class Agent:
                     self.set_windows(st["windows"])
                 self.end_connection_if_gone(st)
                 self.send_windows_state()
+                self.preconnect_soon(st.get("last"))
                 if st.get("activation") and not self.activation and not self.activation_tidied:
                     self.activation_tidied = True
                     # Started before this agent did (it restarted part way):
@@ -857,6 +925,7 @@ class Agent:
     def connection_changed(self, is_open):
         log("connection", "open" if is_open else "closed")
         if not is_open:
+            self.preconnected = False
             self.windows_state_sent = None
         self.call("ConnectionChanged", (is_open,), "(b)")
         self.changed()
