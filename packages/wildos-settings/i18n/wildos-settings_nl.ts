@@ -2325,6 +2325,14 @@
             <source>That can't be added.</source>
             <translation>Dat kan niet worden toegevoegd.</translation>
         </message>
+        <message>
+            <source>Today at %1</source>
+            <translation>Vandaag om %1</translation>
+        </message>
+        <message>
+            <source>Yesterday at %1</source>
+            <translation>Gisteren om %1</translation>
+        </message>
     </context>
     <context>
         <name>AppAccessPage</name>
@@ -2407,6 +2415,26 @@
         <message>
             <source>Location services are off</source>
             <translation>Locatievoorzieningen zijn uit</translation>
+        </message>
+        <message>
+            <source>Recent activity</source>
+            <translation>Recente activiteit</translation>
+        </message>
+        <message>
+            <source>Apps that used your location in the last 24 hours</source>
+            <translation>Apps die de afgelopen 24 uur uw locatie hebben gebruikt</translation>
+        </message>
+        <message>
+            <source>No apps have used your location in the last 24 hours</source>
+            <translation>Geen apps hebben de afgelopen 24 uur uw locatie gebruikt</translation>
+        </message>
+        <message>
+            <source>Clear</source>
+            <translation>Wissen</translation>
+        </message>
+        <message>
+            <source>Clear recent activity</source>
+            <translation>Recente activiteit wissen</translation>
         </message>
     </context>
     <context>

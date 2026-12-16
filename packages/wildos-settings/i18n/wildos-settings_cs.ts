@@ -2327,6 +2327,14 @@
             <source>That can't be added.</source>
             <translation>Toto nelze přidat.</translation>
         </message>
+        <message>
+            <source>Today at %1</source>
+            <translation>Dnes v %1</translation>
+        </message>
+        <message>
+            <source>Yesterday at %1</source>
+            <translation>Včera v %1</translation>
+        </message>
     </context>
     <context>
         <name>AppAccessPage</name>
@@ -2409,6 +2417,26 @@
         <message>
             <source>Location services are off</source>
             <translation>Služby určování polohy jsou vypnuté</translation>
+        </message>
+        <message>
+            <source>Recent activity</source>
+            <translation>Nedávná aktivita</translation>
+        </message>
+        <message>
+            <source>Apps that used your location in the last 24 hours</source>
+            <translation>Aplikace, které za posledních 24 hodin použily vaši polohu</translation>
+        </message>
+        <message>
+            <source>No apps have used your location in the last 24 hours</source>
+            <translation>Žádná aplikace za posledních 24 hodin nepoužila vaši polohu</translation>
+        </message>
+        <message>
+            <source>Clear</source>
+            <translation>Vymazat</translation>
+        </message>
+        <message>
+            <source>Clear recent activity</source>
+            <translation>Vymazat nedávnou aktivitu</translation>
         </message>
     </context>
     <context>

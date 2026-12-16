@@ -2325,6 +2325,14 @@
             <source>That can't be added.</source>
             <translation>Seda ei saa lisada.</translation>
         </message>
+        <message>
+            <source>Today at %1</source>
+            <translation>Täna kell %1</translation>
+        </message>
+        <message>
+            <source>Yesterday at %1</source>
+            <translation>Eile kell %1</translation>
+        </message>
     </context>
     <context>
         <name>AppAccessPage</name>
@@ -2407,6 +2415,26 @@
         <message>
             <source>Location services are off</source>
             <translation>Asukohateenused on väljas</translation>
+        </message>
+        <message>
+            <source>Recent activity</source>
+            <translation>Hiljutine tegevus</translation>
+        </message>
+        <message>
+            <source>Apps that used your location in the last 24 hours</source>
+            <translation>Rakendused, mis kasutasid viimase 24 tunni jooksul teie asukohta</translation>
+        </message>
+        <message>
+            <source>No apps have used your location in the last 24 hours</source>
+            <translation>Ükski rakendus pole viimase 24 tunni jooksul teie asukohta kasutanud</translation>
+        </message>
+        <message>
+            <source>Clear</source>
+            <translation>Tühjenda</translation>
+        </message>
+        <message>
+            <source>Clear recent activity</source>
+            <translation>Tühjenda hiljutine tegevus</translation>
         </message>
     </context>
     <context>

@@ -2327,6 +2327,14 @@
             <source>That can't be added.</source>
             <translation>To se ne može dodati.</translation>
         </message>
+        <message>
+            <source>Today at %1</source>
+            <translation>Danas u %1</translation>
+        </message>
+        <message>
+            <source>Yesterday at %1</source>
+            <translation>Jučer u %1</translation>
+        </message>
     </context>
     <context>
         <name>AppAccessPage</name>
@@ -2409,6 +2417,26 @@
         <message>
             <source>Location services are off</source>
             <translation>Usluge lokacije su isključene</translation>
+        </message>
+        <message>
+            <source>Recent activity</source>
+            <translation>Nedavna aktivnost</translation>
+        </message>
+        <message>
+            <source>Apps that used your location in the last 24 hours</source>
+            <translation>Aplikacije koje su koristile vašu lokaciju u posljednja 24 sata</translation>
+        </message>
+        <message>
+            <source>No apps have used your location in the last 24 hours</source>
+            <translation>Nijedna aplikacija nije koristila vašu lokaciju u posljednja 24 sata</translation>
+        </message>
+        <message>
+            <source>Clear</source>
+            <translation>Očisti</translation>
+        </message>
+        <message>
+            <source>Clear recent activity</source>
+            <translation>Očisti nedavnu aktivnost</translation>
         </message>
     </context>
     <context>

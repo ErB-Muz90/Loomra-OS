@@ -2323,6 +2323,14 @@
             <source>That can't be added.</source>
             <translation>Ez nem adható hozzá.</translation>
         </message>
+        <message>
+            <source>Today at %1</source>
+            <translation>Ma %1-kor</translation>
+        </message>
+        <message>
+            <source>Yesterday at %1</source>
+            <translation>Tegnap %1-kor</translation>
+        </message>
     </context>
     <context>
         <name>AppAccessPage</name>
@@ -2405,6 +2413,26 @@
         <message>
             <source>Location services are off</source>
             <translation>A helymeghatározás ki van kapcsolva</translation>
+        </message>
+        <message>
+            <source>Recent activity</source>
+            <translation>Legutóbbi tevékenység</translation>
+        </message>
+        <message>
+            <source>Apps that used your location in the last 24 hours</source>
+            <translation>Az elmúlt 24 órában a tartózkodási helyét használó alkalmazások</translation>
+        </message>
+        <message>
+            <source>No apps have used your location in the last 24 hours</source>
+            <translation>Az elmúlt 24 órában egyetlen alkalmazás sem használta a tartózkodási helyét</translation>
+        </message>
+        <message>
+            <source>Clear</source>
+            <translation>Törlés</translation>
+        </message>
+        <message>
+            <source>Clear recent activity</source>
+            <translation>Legutóbbi tevékenység törlése</translation>
         </message>
     </context>
     <context>

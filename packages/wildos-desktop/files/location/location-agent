@@ -15,9 +15,17 @@
 # per-app switch writes. GeoClue only asks the agent about Store apps that
 # reach it directly; apps that come with Wild OS and the portal itself are
 # allowed whenever the switch is on.
+#
+# It also keeps the recent activity Settings shows on the same page: each
+# app that was given the location, and when, for the last day. The portal
+# notes each use in the permission store, but as time since this PC
+# started, so the agent writes down the clock time when it sees that note
+# change. Apps that reach GeoClue directly are noted when they are let in.
 
+import json
 import os
 import sys
+import time
 
 import dbus
 import dbus.service
@@ -33,6 +41,8 @@ STORE = "org.freedesktop.impl.portal.PermissionStore"
 STORE_PATH = "/org/freedesktop/impl/portal/PermissionStore"
 
 EXACT = 8
+# What Settings lists; anything older is dropped.
+KEEP_SECONDS = 24 * 60 * 60
 LEVELS = {"NONE": 0, "COUNTRY": 1, "CITY": 4, "NEIGHBORHOOD": 5, "STREET": 6, "EXACT": 8}
 
 
@@ -57,11 +67,45 @@ def enabled():
     return False
 
 
+def activity_path():
+    base = os.environ.get("XDG_STATE_HOME") or os.path.expanduser("~/.local/state")
+    return os.path.join(base, "wildos", "location-activity.json")
+
+
+def note_use(app):
+    """Writes down that app was given the location just now.
+
+    Read again before every write: Settings empties the file when the
+    person clears the list."""
+    if not app:
+        return
+    path = activity_path()
+    try:
+        with open(path, encoding="utf-8") as f:
+            apps = json.load(f).get("apps", {})
+    except (OSError, ValueError, AttributeError):
+        apps = {}
+    now = int(time.time())
+    apps = {k: v for k, v in apps.items() if isinstance(v, (int, float)) and now - v < KEEP_SECONDS}
+    apps[app] = now
+    try:
+        os.makedirs(os.path.dirname(path), exist_ok=True)
+        tmp = path + ".tmp"
+        with open(tmp, "w", encoding="utf-8") as f:
+            json.dump({"apps": apps}, f)
+        os.replace(tmp, path)
+    except OSError as e:
+        print(f"Could not note {app}: {e}", file=sys.stderr, flush=True)
+
+
 class Agent(dbus.service.Object):
     def __init__(self, system, session):
         super().__init__(system, AGENT_PATH)
         self.session = session
         self.level = EXACT if enabled() else 0
+        # Each app's last-use mark in the permission store, so a use is
+        # noted once.
+        self.marks = {}
 
     def refresh(self):
         level = EXACT if enabled() else 0
@@ -80,6 +124,35 @@ class Agent(dbus.service.Object):
         value = entries.get(app)
         return str(value[0]) if value else None
 
+    def store_changed(self, table, row, deleted, _data, permissions):
+        if str(table) != "location" or str(row) != "location":
+            return
+        marks = {} if deleted else {str(app): [str(v) for v in value] for app, value in permissions.items()}
+        for app, value in marks.items():
+            if len(value) < 2 or value[0] == "NONE" or self.marks.get(app) == value[1]:
+                continue
+            # The mark is the portal's monotonic clock in microseconds, the
+            # clock time.monotonic() reads. Only a fresh one is a use: a mark
+            # carried over by Settings' switch, or from before this PC last
+            # started, is not.
+            try:
+                age = time.monotonic() - int(value[1]) / 1e6
+            except ValueError:
+                continue
+            # The portal marks the use before GeoClue answers, so with
+            # Location services off the app never got it.
+            if 0 <= age < 120 and self.level:
+                note_use(app)
+        self.marks = {app: value[1] if len(value) > 1 else "" for app, value in marks.items()}
+
+    def load_marks(self):
+        try:
+            store = dbus.Interface(self.session.get_object(STORE, STORE_PATH), STORE)
+            entries, _ = store.Lookup("location", "location", timeout=5)
+        except dbus.DBusException:
+            return
+        self.marks = {str(app): str(value[1]) if len(value) > 1 else "" for app, value in entries.items()}
+
     @dbus.service.method(AGENT, in_signature="su", out_signature="bu")
     def AuthorizeApp(self, desktop_id, accuracy):
         if self.level == 0:
@@ -89,6 +162,7 @@ class Agent(dbus.service.Object):
         if allowed == 0:
             print(f"{desktop_id}: turned off in Settings", flush=True)
             return False, dbus.UInt32(0)
+        note_use(str(desktop_id))
         return True, dbus.UInt32(min(int(accuracy), allowed, self.level))
 
     @dbus.service.method(dbus.PROPERTIES_IFACE, in_signature="ss", out_signature="v")
@@ -111,6 +185,8 @@ def main():
     system = dbus.SystemBus()
     session = dbus.SessionBus()
     agent = Agent(system, session)
+    agent.load_marks()
+    session.add_signal_receiver(agent.store_changed, signal_name="Changed", dbus_interface=STORE, path=STORE_PATH)
 
     # GeoClue starts when an app first asks and quits a minute after the
     # last one stops, forgetting its agents each time; apps that asked wait

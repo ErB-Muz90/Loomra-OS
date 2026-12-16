@@ -2323,6 +2323,14 @@
             <source>That can't be added.</source>
             <translation>無法加入。</translation>
         </message>
+        <message>
+            <source>Today at %1</source>
+            <translation>今天 %1</translation>
+        </message>
+        <message>
+            <source>Yesterday at %1</source>
+            <translation>昨天 %1</translation>
+        </message>
     </context>
     <context>
         <name>AppAccessPage</name>
@@ -2405,6 +2413,26 @@
         <message>
             <source>Location services are off</source>
             <translation>位置服務已關閉</translation>
+        </message>
+        <message>
+            <source>Recent activity</source>
+            <translation>最近的活動</translation>
+        </message>
+        <message>
+            <source>Apps that used your location in the last 24 hours</source>
+            <translation>過去 24 小時內使用過您位置的應用程式</translation>
+        </message>
+        <message>
+            <source>No apps have used your location in the last 24 hours</source>
+            <translation>過去 24 小時內沒有應用程式使用過您的位置</translation>
+        </message>
+        <message>
+            <source>Clear</source>
+            <translation>清除</translation>
+        </message>
+        <message>
+            <source>Clear recent activity</source>
+            <translation>清除最近的活動</translation>
         </message>
     </context>
     <context>

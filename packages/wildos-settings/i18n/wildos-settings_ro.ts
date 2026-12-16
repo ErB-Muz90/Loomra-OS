@@ -2327,6 +2327,14 @@
             <source>That can't be added.</source>
             <translation>Aceasta nu poate fi adăugată.</translation>
         </message>
+        <message>
+            <source>Today at %1</source>
+            <translation>Astăzi la %1</translation>
+        </message>
+        <message>
+            <source>Yesterday at %1</source>
+            <translation>Ieri la %1</translation>
+        </message>
     </context>
     <context>
         <name>AppAccessPage</name>
@@ -2409,6 +2417,26 @@
         <message>
             <source>Location services are off</source>
             <translation>Serviciile de localizare sunt dezactivate</translation>
+        </message>
+        <message>
+            <source>Recent activity</source>
+            <translation>Activitate recentă</translation>
+        </message>
+        <message>
+            <source>Apps that used your location in the last 24 hours</source>
+            <translation>Aplicații care v-au folosit locația în ultimele 24 de ore</translation>
+        </message>
+        <message>
+            <source>No apps have used your location in the last 24 hours</source>
+            <translation>Nicio aplicație nu v-a folosit locația în ultimele 24 de ore</translation>
+        </message>
+        <message>
+            <source>Clear</source>
+            <translation>Golire</translation>
+        </message>
+        <message>
+            <source>Clear recent activity</source>
+            <translation>Golire activitate recentă</translation>
         </message>
     </context>
     <context>

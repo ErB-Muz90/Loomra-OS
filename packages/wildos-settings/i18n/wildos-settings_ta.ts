@@ -2325,6 +2325,14 @@
             <source>That can't be added.</source>
             <translation>அதைச் சேர்க்க முடியாது.</translation>
         </message>
+        <message>
+            <source>Today at %1</source>
+            <translation>இன்று %1 மணிக்கு</translation>
+        </message>
+        <message>
+            <source>Yesterday at %1</source>
+            <translation>நேற்று %1 மணிக்கு</translation>
+        </message>
     </context>
     <context>
         <name>AppAccessPage</name>
@@ -2407,6 +2415,26 @@
         <message>
             <source>Location services are off</source>
             <translation>இருப்பிடச் சேவைகள் முடக்கத்தில் உள்ளன</translation>
+        </message>
+        <message>
+            <source>Recent activity</source>
+            <translation>சமீபத்திய செயல்பாடு</translation>
+        </message>
+        <message>
+            <source>Apps that used your location in the last 24 hours</source>
+            <translation>கடந்த 24 மணிநேரத்தில் உங்கள் இருப்பிடத்தைப் பயன்படுத்திய ஆப்ஸ்</translation>
+        </message>
+        <message>
+            <source>No apps have used your location in the last 24 hours</source>
+            <translation>கடந்த 24 மணிநேரத்தில் எந்த ஆப்ஸும் உங்கள் இருப்பிடத்தைப் பயன்படுத்தவில்லை</translation>
+        </message>
+        <message>
+            <source>Clear</source>
+            <translation>அழி</translation>
+        </message>
+        <message>
+            <source>Clear recent activity</source>
+            <translation>சமீபத்திய செயல்பாட்டை அழி</translation>
         </message>
     </context>
     <context>

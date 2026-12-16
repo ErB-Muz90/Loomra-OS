@@ -2323,6 +2323,14 @@
             <source>That can't be added.</source>
             <translation>เพิ่มสิ่งนั้นไม่ได้</translation>
         </message>
+        <message>
+            <source>Today at %1</source>
+            <translation>วันนี้ เวลา %1</translation>
+        </message>
+        <message>
+            <source>Yesterday at %1</source>
+            <translation>เมื่อวาน เวลา %1</translation>
+        </message>
     </context>
     <context>
         <name>AppAccessPage</name>
@@ -2405,6 +2413,26 @@
         <message>
             <source>Location services are off</source>
             <translation>บริการตำแหน่งที่ตั้งปิดอยู่</translation>
+        </message>
+        <message>
+            <source>Recent activity</source>
+            <translation>กิจกรรมล่าสุด</translation>
+        </message>
+        <message>
+            <source>Apps that used your location in the last 24 hours</source>
+            <translation>แอปที่ใช้ตำแหน่งของคุณในช่วง 24 ชั่วโมงที่ผ่านมา</translation>
+        </message>
+        <message>
+            <source>No apps have used your location in the last 24 hours</source>
+            <translation>ไม่มีแอปใดใช้ตำแหน่งของคุณในช่วง 24 ชั่วโมงที่ผ่านมา</translation>
+        </message>
+        <message>
+            <source>Clear</source>
+            <translation>ล้าง</translation>
+        </message>
+        <message>
+            <source>Clear recent activity</source>
+            <translation>ล้างกิจกรรมล่าสุด</translation>
         </message>
     </context>
     <context>

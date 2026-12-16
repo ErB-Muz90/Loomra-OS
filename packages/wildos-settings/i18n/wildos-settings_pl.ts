@@ -2327,6 +2327,14 @@
             <source>That can't be added.</source>
             <translation>Nie można tego dodać.</translation>
         </message>
+        <message>
+            <source>Today at %1</source>
+            <translation>Dzisiaj o %1</translation>
+        </message>
+        <message>
+            <source>Yesterday at %1</source>
+            <translation>Wczoraj o %1</translation>
+        </message>
     </context>
     <context>
         <name>AppAccessPage</name>
@@ -2409,6 +2417,26 @@
         <message>
             <source>Location services are off</source>
             <translation>Usługi lokalizacji są wyłączone</translation>
+        </message>
+        <message>
+            <source>Recent activity</source>
+            <translation>Ostatnia aktywność</translation>
+        </message>
+        <message>
+            <source>Apps that used your location in the last 24 hours</source>
+            <translation>Aplikacje, które w ciągu ostatnich 24 godzin użyły Twojej lokalizacji</translation>
+        </message>
+        <message>
+            <source>No apps have used your location in the last 24 hours</source>
+            <translation>Żadna aplikacja nie użyła Twojej lokalizacji w ciągu ostatnich 24 godzin</translation>
+        </message>
+        <message>
+            <source>Clear</source>
+            <translation>Wyczyść</translation>
+        </message>
+        <message>
+            <source>Clear recent activity</source>
+            <translation>Wyczyść ostatnią aktywność</translation>
         </message>
     </context>
     <context>

@@ -2323,6 +2323,14 @@
             <source>That can't be added.</source>
             <translation>추가할 수 없습니다.</translation>
         </message>
+        <message>
+            <source>Today at %1</source>
+            <translation>오늘 %1</translation>
+        </message>
+        <message>
+            <source>Yesterday at %1</source>
+            <translation>어제 %1</translation>
+        </message>
     </context>
     <context>
         <name>AppAccessPage</name>
@@ -2405,6 +2413,26 @@
         <message>
             <source>Location services are off</source>
             <translation>위치 서비스가 꺼져 있습니다</translation>
+        </message>
+        <message>
+            <source>Recent activity</source>
+            <translation>최근 활동</translation>
+        </message>
+        <message>
+            <source>Apps that used your location in the last 24 hours</source>
+            <translation>지난 24시간 동안 위치를 사용한 앱</translation>
+        </message>
+        <message>
+            <source>No apps have used your location in the last 24 hours</source>
+            <translation>지난 24시간 동안 위치를 사용한 앱이 없습니다</translation>
+        </message>
+        <message>
+            <source>Clear</source>
+            <translation>지우기</translation>
+        </message>
+        <message>
+            <source>Clear recent activity</source>
+            <translation>최근 활동 지우기</translation>
         </message>
     </context>
     <context>

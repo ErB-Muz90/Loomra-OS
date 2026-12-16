@@ -2323,6 +2323,14 @@
             <source>That can't be added.</source>
             <translation>Bu eklenemez.</translation>
         </message>
+        <message>
+            <source>Today at %1</source>
+            <translation>Bugün %1</translation>
+        </message>
+        <message>
+            <source>Yesterday at %1</source>
+            <translation>Dün %1</translation>
+        </message>
     </context>
     <context>
         <name>AppAccessPage</name>
@@ -2405,6 +2413,26 @@
         <message>
             <source>Location services are off</source>
             <translation>Konum hizmetleri kapalı</translation>
+        </message>
+        <message>
+            <source>Recent activity</source>
+            <translation>Son etkinlik</translation>
+        </message>
+        <message>
+            <source>Apps that used your location in the last 24 hours</source>
+            <translation>Son 24 saatte konumunuzu kullanan uygulamalar</translation>
+        </message>
+        <message>
+            <source>No apps have used your location in the last 24 hours</source>
+            <translation>Son 24 saatte hiçbir uygulama konumunuzu kullanmadı</translation>
+        </message>
+        <message>
+            <source>Clear</source>
+            <translation>Temizle</translation>
+        </message>
+        <message>
+            <source>Clear recent activity</source>
+            <translation>Son etkinliği temizle</translation>
         </message>
     </context>
     <context>

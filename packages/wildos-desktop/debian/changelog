@@ -3,6 +3,8 @@ wildos-desktop (0.1.68) trixie; urgency=medium
   * Location services off now stops every app: GeoClue's demo agent, which
     started with every session and could take over from Wild OS's own,
     let apps have the location anyway. It no longer starts or registers.
+  * The location agent writes down which apps were given the location and
+    when, for the recent activity in Settings.
 
  -- Wild OS Developers <dev@wildos.io>  Wed, 16 Dec 2026 21:34:12 +0000
 

@@ -2325,6 +2325,14 @@
             <source>That can't be added.</source>
             <translation>Det kan ikke legges til.</translation>
         </message>
+        <message>
+            <source>Today at %1</source>
+            <translation>I dag kl. %1</translation>
+        </message>
+        <message>
+            <source>Yesterday at %1</source>
+            <translation>I går kl. %1</translation>
+        </message>
     </context>
     <context>
         <name>AppAccessPage</name>
@@ -2407,6 +2415,26 @@
         <message>
             <source>Location services are off</source>
             <translation>Posisjonstjenester er av</translation>
+        </message>
+        <message>
+            <source>Recent activity</source>
+            <translation>Nylig aktivitet</translation>
+        </message>
+        <message>
+            <source>Apps that used your location in the last 24 hours</source>
+            <translation>Apper som har brukt posisjonen din de siste 24 timene</translation>
+        </message>
+        <message>
+            <source>No apps have used your location in the last 24 hours</source>
+            <translation>Ingen apper har brukt posisjonen din de siste 24 timene</translation>
+        </message>
+        <message>
+            <source>Clear</source>
+            <translation>Fjern</translation>
+        </message>
+        <message>
+            <source>Clear recent activity</source>
+            <translation>Fjern nylig aktivitet</translation>
         </message>
     </context>
     <context>

@@ -2333,6 +2333,14 @@
             <source>That can't be added.</source>
             <translation>لا يمكن إضافة ذلك.</translation>
         </message>
+        <message>
+            <source>Today at %1</source>
+            <translation>اليوم في %1</translation>
+        </message>
+        <message>
+            <source>Yesterday at %1</source>
+            <translation>أمس في %1</translation>
+        </message>
     </context>
     <context>
         <name>AppAccessPage</name>
@@ -2415,6 +2423,26 @@
         <message>
             <source>Location services are off</source>
             <translation>خدمات الموقع متوقفة</translation>
+        </message>
+        <message>
+            <source>Recent activity</source>
+            <translation>النشاط الأخير</translation>
+        </message>
+        <message>
+            <source>Apps that used your location in the last 24 hours</source>
+            <translation>التطبيقات التي استخدمت موقعك خلال آخر 24 ساعة</translation>
+        </message>
+        <message>
+            <source>No apps have used your location in the last 24 hours</source>
+            <translation>لم يستخدم أي تطبيق موقعك خلال آخر 24 ساعة</translation>
+        </message>
+        <message>
+            <source>Clear</source>
+            <translation>مسح</translation>
+        </message>
+        <message>
+            <source>Clear recent activity</source>
+            <translation>مسح النشاط الأخير</translation>
         </message>
     </context>
     <context>

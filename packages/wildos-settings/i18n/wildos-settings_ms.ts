@@ -2323,6 +2323,14 @@
             <source>That can't be added.</source>
             <translation>Itu tidak dapat ditambah.</translation>
         </message>
+        <message>
+            <source>Today at %1</source>
+            <translation>Hari ini pada %1</translation>
+        </message>
+        <message>
+            <source>Yesterday at %1</source>
+            <translation>Semalam pada %1</translation>
+        </message>
     </context>
     <context>
         <name>AppAccessPage</name>
@@ -2405,6 +2413,26 @@
         <message>
             <source>Location services are off</source>
             <translation>Perkhidmatan lokasi dimatikan</translation>
+        </message>
+        <message>
+            <source>Recent activity</source>
+            <translation>Aktiviti terkini</translation>
+        </message>
+        <message>
+            <source>Apps that used your location in the last 24 hours</source>
+            <translation>Apl yang menggunakan lokasi anda dalam 24 jam yang lalu</translation>
+        </message>
+        <message>
+            <source>No apps have used your location in the last 24 hours</source>
+            <translation>Tiada apl yang menggunakan lokasi anda dalam 24 jam yang lalu</translation>
+        </message>
+        <message>
+            <source>Clear</source>
+            <translation>Kosongkan</translation>
+        </message>
+        <message>
+            <source>Clear recent activity</source>
+            <translation>Kosongkan aktiviti terkini</translation>
         </message>
     </context>
     <context>

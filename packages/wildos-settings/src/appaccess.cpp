@@ -9,9 +9,13 @@
 #include <QDBusConnection>
 #include <QDBusMessage>
 #include <QDBusVariant>
+#include <QDateTime>
 #include <QDir>
 #include <QFile>
 #include <QFileInfo>
+#include <QJsonDocument>
+#include <QJsonObject>
+#include <QLocale>
 #include <QRegularExpression>
 #include <QStandardPaths>
 
@@ -26,6 +30,12 @@ const char *geoclue = "org.freedesktop.GeoClue2";
 QString userData()
 {
     return QStandardPaths::writableLocation(QStandardPaths::GenericDataLocation);
+}
+
+// Written by wildos-desktop's location agent: { "apps": { id: unix time } }.
+QString activityPath()
+{
+    return QStandardPaths::writableLocation(QStandardPaths::GenericStateLocation) + QStringLiteral("/wildos/location-activity.json");
 }
 
 QStringList installs()
@@ -310,6 +320,50 @@ AppAccess::AppAccess(QObject *parent)
 {
     reload();
     moveMicrophoneOffSocket();
+    // The agent replaces the file, so its folder is watched.
+    const QString folder = QFileInfo(activityPath()).absolutePath();
+    QDir().mkpath(folder);
+    m_activity.addPath(folder);
+    connect(&m_activity, &QFileSystemWatcher::directoryChanged, this, &AppAccess::recentChanged);
+}
+
+QVariantList AppAccess::recentLocation() const
+{
+    QFile file(activityPath());
+    if (!file.open(QIODevice::ReadOnly)) {
+        return {};
+    }
+    const QJsonObject apps = QJsonDocument::fromJson(file.readAll()).object().value(QStringLiteral("apps")).toObject();
+    const QDateTime now = QDateTime::currentDateTime();
+    QList<QPair<qint64, QString>> recent;
+    for (auto it = apps.constBegin(); it != apps.constEnd(); ++it) {
+        const qint64 at = it.value().toInteger();
+        const qint64 age = now.toSecsSinceEpoch() - at;
+        if (at > 0 && age >= 0 && age < 24 * 60 * 60) {
+            recent.append({at, it.key()});
+        }
+    }
+    std::sort(recent.begin(), recent.end(), [](const auto &a, const auto &b) {
+        return a.first > b.first;
+    });
+    QVariantList rows;
+    const QLocale locale;
+    for (const auto &[at, id] : std::as_const(recent)) {
+        const QDateTime when = QDateTime::fromSecsSinceEpoch(at);
+        const QString time = locale.toString(when.time(), QLocale::ShortFormat);
+        const App *app = find(id);
+        rows << QVariantMap{{QStringLiteral("id"), id},
+                            {QStringLiteral("name"), app ? app->name : id},
+                            {QStringLiteral("icon"), app ? app->icon : QString()},
+                            {QStringLiteral("when"), when.date() == now.date() ? tr("Today at %1").arg(time) : tr("Yesterday at %1").arg(time)}};
+    }
+    return rows;
+}
+
+void AppAccess::clearRecentLocation()
+{
+    QFile::remove(activityPath());
+    Q_EMIT recentChanged();
 }
 
 // Before the microphone had its own answer, its switch wrote "!pulseaudio",

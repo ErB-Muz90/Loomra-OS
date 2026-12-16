@@ -2325,6 +2325,14 @@
             <source>That can't be added.</source>
             <translation>అది జోడించబడదు.</translation>
         </message>
+        <message>
+            <source>Today at %1</source>
+            <translation>ఈ రోజు %1కి</translation>
+        </message>
+        <message>
+            <source>Yesterday at %1</source>
+            <translation>నిన్న %1కి</translation>
+        </message>
     </context>
     <context>
         <name>AppAccessPage</name>
@@ -2407,6 +2415,26 @@
         <message>
             <source>Location services are off</source>
             <translation>స్థాన సేవలు ఆఫ్‌లో ఉన్నాయి</translation>
+        </message>
+        <message>
+            <source>Recent activity</source>
+            <translation>ఇటీవలి కార్యాచరణ</translation>
+        </message>
+        <message>
+            <source>Apps that used your location in the last 24 hours</source>
+            <translation>గత 24 గంటల్లో మీ స్థానాన్ని ఉపయోగించిన యాప్‌లు</translation>
+        </message>
+        <message>
+            <source>No apps have used your location in the last 24 hours</source>
+            <translation>గత 24 గంటల్లో ఏ యాప్ కూడా మీ స్థానాన్ని ఉపయోగించలేదు</translation>
+        </message>
+        <message>
+            <source>Clear</source>
+            <translation>క్లియర్ చేయి</translation>
+        </message>
+        <message>
+            <source>Clear recent activity</source>
+            <translation>ఇటీవలి కార్యాచరణను క్లియర్ చేయి</translation>
         </message>
     </context>
     <context>

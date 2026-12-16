@@ -2325,6 +2325,14 @@
             <source>That can't be added.</source>
             <translation>Hindi maidaragdag iyon.</translation>
         </message>
+        <message>
+            <source>Today at %1</source>
+            <translation>Ngayon nang %1</translation>
+        </message>
+        <message>
+            <source>Yesterday at %1</source>
+            <translation>Kahapon nang %1</translation>
+        </message>
     </context>
     <context>
         <name>AppAccessPage</name>
@@ -2407,6 +2415,26 @@
         <message>
             <source>Location services are off</source>
             <translation>Naka-off ang mga location service</translation>
+        </message>
+        <message>
+            <source>Recent activity</source>
+            <translation>Kamakailang aktibidad</translation>
+        </message>
+        <message>
+            <source>Apps that used your location in the last 24 hours</source>
+            <translation>Mga app na gumamit ng iyong lokasyon sa nakalipas na 24 na oras</translation>
+        </message>
+        <message>
+            <source>No apps have used your location in the last 24 hours</source>
+            <translation>Walang app na gumamit ng iyong lokasyon sa nakalipas na 24 na oras</translation>
+        </message>
+        <message>
+            <source>Clear</source>
+            <translation>I-clear</translation>
+        </message>
+        <message>
+            <source>Clear recent activity</source>
+            <translation>I-clear ang kamakailang aktibidad</translation>
         </message>
     </context>
     <context>

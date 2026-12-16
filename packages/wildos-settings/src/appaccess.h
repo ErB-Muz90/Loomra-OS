@@ -1,6 +1,7 @@
 #pragma once
 
 #include <QObject>
+#include <QFileSystemWatcher>
 #include <QQmlEngine>
 #include <QVariantList>
 #include <QVariantMap>
@@ -60,6 +61,12 @@ public:
     Q_INVOKABLE void set(const QString &app, const QString &token, bool allowed, const QString &grant = QString());
     Q_INVOKABLE void reload();
 
+    // Apps given the location in the last 24 hours, newest first, as
+    // Windows 11's recent activity: { id, name, icon, when }. wildos-desktop's
+    // location agent writes them down (location-activity.json).
+    Q_INVOKABLE QVariantList recentLocation() const;
+    Q_INVOKABLE void clearRecentLocation();
+
     // Every app from the Store: { id, name, icon, changed }.
     Q_INVOKABLE QVariantList everyApp() const;
     // One app's whole sandbox as sections { key, title, items: [{ token,
@@ -73,6 +80,7 @@ public:
 
 Q_SIGNALS:
     void changed();
+    void recentChanged();
 
 private:
     struct App {
@@ -93,6 +101,7 @@ private:
     bool microphoneAllowed(const App &app) const;
     void moveMicrophoneOffSocket();
 
+    QFileSystemWatcher m_activity;
     QList<App> m_apps;
     QVariantMap m_camera;
     QVariantMap m_microphone;

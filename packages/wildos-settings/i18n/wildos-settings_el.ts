@@ -2325,6 +2325,14 @@
             <source>That can't be added.</source>
             <translation>Δεν μπορεί να προστεθεί.</translation>
         </message>
+        <message>
+            <source>Today at %1</source>
+            <translation>Σήμερα στις %1</translation>
+        </message>
+        <message>
+            <source>Yesterday at %1</source>
+            <translation>Χθες στις %1</translation>
+        </message>
     </context>
     <context>
         <name>AppAccessPage</name>
@@ -2407,6 +2415,26 @@
         <message>
             <source>Location services are off</source>
             <translation>Οι υπηρεσίες τοποθεσίας είναι απενεργοποιημένες</translation>
+        </message>
+        <message>
+            <source>Recent activity</source>
+            <translation>Πρόσφατη δραστηριότητα</translation>
+        </message>
+        <message>
+            <source>Apps that used your location in the last 24 hours</source>
+            <translation>Εφαρμογές που χρησιμοποίησαν την τοποθεσία σας τις τελευταίες 24 ώρες</translation>
+        </message>
+        <message>
+            <source>No apps have used your location in the last 24 hours</source>
+            <translation>Καμία εφαρμογή δεν χρησιμοποίησε την τοποθεσία σας τις τελευταίες 24 ώρες</translation>
+        </message>
+        <message>
+            <source>Clear</source>
+            <translation>Απαλοιφή</translation>
+        </message>
+        <message>
+            <source>Clear recent activity</source>
+            <translation>Απαλοιφή πρόσφατης δραστηριότητας</translation>
         </message>
     </context>
     <context>

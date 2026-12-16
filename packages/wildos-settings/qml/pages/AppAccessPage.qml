@@ -22,11 +22,20 @@ PageScroll {
     })[kind]
 
     property var rows: []
+    property var recent: []
 
     Connections {
         target: AppAccess
         function onChanged() {
             page.rows = AppAccess.apps(page.kind);
+            if (page.kind === "location") {
+                page.recent = AppAccess.recentLocation();
+            }
+        }
+        function onRecentChanged() {
+            if (page.kind === "location") {
+                page.recent = AppAccess.recentLocation();
+            }
         }
     }
 
@@ -71,6 +80,52 @@ PageScroll {
                     checked: AppAccess.locationOn
                     Accessible.name: qsTr("Location services")
                     onToggled: AppAccess.locationOn = checked
+                }
+            }
+        }
+    }
+
+    // Windows 11's "Recent activity": which apps were given the location in
+    // the last day, and when.
+    ColumnLayout {
+        Layout.fillWidth: true
+        visible: page.kind === "location" && System.locationServices
+        spacing: 10
+
+        SectionTitle {
+            text: qsTr("Recent activity")
+        }
+
+        UI.Card {
+            Layout.fillWidth: true
+
+            Column {
+                width: parent.width
+
+                UI.SettingRow {
+                    iconName: page.recent.length ? "history" : "location"
+                    title: page.recent.length ? qsTr("Apps that used your location in the last 24 hours")
+                        : qsTr("No apps have used your location in the last 24 hours")
+
+                    UI.Button {
+                        anchors.verticalCenter: parent.verticalCenter
+                        visible: page.recent.length > 0
+                        text: qsTr("Clear")
+                        Accessible.name: qsTr("Clear recent activity")
+                        onClicked: AppAccess.clearRecentLocation()
+                    }
+                }
+
+                Repeater {
+                    model: page.recent
+
+                    UI.SettingRow {
+                        required property var modelData
+                        themeIcon: modelData.icon
+                        iconName: "location"
+                        title: modelData.name
+                        description: modelData.when
+                    }
                 }
             }
         }

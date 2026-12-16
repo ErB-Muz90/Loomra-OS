@@ -2327,6 +2327,14 @@
             <source>That can't be added.</source>
             <translation>To pridėti negalima.</translation>
         </message>
+        <message>
+            <source>Today at %1</source>
+            <translation>Šiandien %1</translation>
+        </message>
+        <message>
+            <source>Yesterday at %1</source>
+            <translation>Vakar %1</translation>
+        </message>
     </context>
     <context>
         <name>AppAccessPage</name>
@@ -2409,6 +2417,26 @@
         <message>
             <source>Location services are off</source>
             <translation>Vietos nustatymo paslaugos išjungtos</translation>
+        </message>
+        <message>
+            <source>Recent activity</source>
+            <translation>Naujausia veikla</translation>
+        </message>
+        <message>
+            <source>Apps that used your location in the last 24 hours</source>
+            <translation>Programos, kurios per pastarąsias 24 valandas naudojo jūsų vietą</translation>
+        </message>
+        <message>
+            <source>No apps have used your location in the last 24 hours</source>
+            <translation>Per pastarąsias 24 valandas jokia programa nenaudojo jūsų vietos</translation>
+        </message>
+        <message>
+            <source>Clear</source>
+            <translation>Išvalyti</translation>
+        </message>
+        <message>
+            <source>Clear recent activity</source>
+            <translation>Išvalyti naujausią veiklą</translation>
         </message>
     </context>
     <context>

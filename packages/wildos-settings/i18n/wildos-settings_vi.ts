@@ -2323,6 +2323,14 @@
             <source>That can't be added.</source>
             <translation>Không thể thêm mục đó.</translation>
         </message>
+        <message>
+            <source>Today at %1</source>
+            <translation>Hôm nay lúc %1</translation>
+        </message>
+        <message>
+            <source>Yesterday at %1</source>
+            <translation>Hôm qua lúc %1</translation>
+        </message>
     </context>
     <context>
         <name>AppAccessPage</name>
@@ -2405,6 +2413,26 @@
         <message>
             <source>Location services are off</source>
             <translation>Dịch vụ vị trí đang tắt</translation>
+        </message>
+        <message>
+            <source>Recent activity</source>
+            <translation>Hoạt động gần đây</translation>
+        </message>
+        <message>
+            <source>Apps that used your location in the last 24 hours</source>
+            <translation>Ứng dụng đã dùng vị trí của bạn trong 24 giờ qua</translation>
+        </message>
+        <message>
+            <source>No apps have used your location in the last 24 hours</source>
+            <translation>Không có ứng dụng nào dùng vị trí của bạn trong 24 giờ qua</translation>
+        </message>
+        <message>
+            <source>Clear</source>
+            <translation>Xóa</translation>
+        </message>
+        <message>
+            <source>Clear recent activity</source>
+            <translation>Xóa hoạt động gần đây</translation>
         </message>
     </context>
     <context>

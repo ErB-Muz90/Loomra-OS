@@ -2323,6 +2323,14 @@
             <source>That can't be added.</source>
             <translation>それは追加できません。</translation>
         </message>
+        <message>
+            <source>Today at %1</source>
+            <translation>今日 %1</translation>
+        </message>
+        <message>
+            <source>Yesterday at %1</source>
+            <translation>昨日 %1</translation>
+        </message>
     </context>
     <context>
         <name>AppAccessPage</name>
@@ -2405,6 +2413,26 @@
         <message>
             <source>Location services are off</source>
             <translation>位置情報サービスはオフです</translation>
+        </message>
+        <message>
+            <source>Recent activity</source>
+            <translation>最近のアクティビティ</translation>
+        </message>
+        <message>
+            <source>Apps that used your location in the last 24 hours</source>
+            <translation>過去 24 時間に位置情報を使用したアプリ</translation>
+        </message>
+        <message>
+            <source>No apps have used your location in the last 24 hours</source>
+            <translation>過去 24 時間に位置情報を使用したアプリはありません</translation>
+        </message>
+        <message>
+            <source>Clear</source>
+            <translation>クリア</translation>
+        </message>
+        <message>
+            <source>Clear recent activity</source>
+            <translation>最近のアクティビティをクリア</translation>
         </message>
     </context>
     <context>

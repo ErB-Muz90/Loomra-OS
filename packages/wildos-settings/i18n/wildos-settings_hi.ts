@@ -2325,6 +2325,14 @@
             <source>That can't be added.</source>
             <translation>इसे जोड़ा नहीं जा सकता।</translation>
         </message>
+        <message>
+            <source>Today at %1</source>
+            <translation>आज %1 बजे</translation>
+        </message>
+        <message>
+            <source>Yesterday at %1</source>
+            <translation>कल %1 बजे</translation>
+        </message>
     </context>
     <context>
         <name>AppAccessPage</name>
@@ -2407,6 +2415,26 @@
         <message>
             <source>Location services are off</source>
             <translation>स्थान सेवाएँ बंद हैं</translation>
+        </message>
+        <message>
+            <source>Recent activity</source>
+            <translation>हाल की गतिविधि</translation>
+        </message>
+        <message>
+            <source>Apps that used your location in the last 24 hours</source>
+            <translation>पिछले 24 घंटों में आपके स्थान का उपयोग करने वाले ऐप्स</translation>
+        </message>
+        <message>
+            <source>No apps have used your location in the last 24 hours</source>
+            <translation>पिछले 24 घंटों में किसी ऐप ने आपके स्थान का उपयोग नहीं किया</translation>
+        </message>
+        <message>
+            <source>Clear</source>
+            <translation>साफ़ करें</translation>
+        </message>
+        <message>
+            <source>Clear recent activity</source>
+            <translation>हाल की गतिविधि साफ़ करें</translation>
         </message>
     </context>
     <context>

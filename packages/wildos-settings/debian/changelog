@@ -1,3 +1,11 @@
+wildos-settings (0.1.229) trixie; urgency=medium
+
+  * App permissions > Location shows recent activity: the apps given your
+    location in the last 24 hours and when each last had it, with a Clear
+    button.
+
+ -- Wild OS Developers <dev@wildos.io>  Wed, 16 Dec 2026 21:34:22 +0000
+
 wildos-settings (0.1.228) trixie; urgency=medium
 
   * Escape closes the font picker without changing the font, once the

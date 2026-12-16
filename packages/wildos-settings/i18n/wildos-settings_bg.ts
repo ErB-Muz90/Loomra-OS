@@ -2325,6 +2325,14 @@
             <source>That can't be added.</source>
             <translation>Това не може да се добави.</translation>
         </message>
+        <message>
+            <source>Today at %1</source>
+            <translation>Днес в %1</translation>
+        </message>
+        <message>
+            <source>Yesterday at %1</source>
+            <translation>Вчера в %1</translation>
+        </message>
     </context>
     <context>
         <name>AppAccessPage</name>
@@ -2407,6 +2415,26 @@
         <message>
             <source>Location services are off</source>
             <translation>Услугите за местоположение са изключени</translation>
+        </message>
+        <message>
+            <source>Recent activity</source>
+            <translation>Скорошна активност</translation>
+        </message>
+        <message>
+            <source>Apps that used your location in the last 24 hours</source>
+            <translation>Приложения, използвали местоположението ви през последните 24 часа</translation>
+        </message>
+        <message>
+            <source>No apps have used your location in the last 24 hours</source>
+            <translation>Никое приложение не е използвало местоположението ви през последните 24 часа</translation>
+        </message>
+        <message>
+            <source>Clear</source>
+            <translation>Изчистване</translation>
+        </message>
+        <message>
+            <source>Clear recent activity</source>
+            <translation>Изчистване на скорошната активност</translation>
         </message>
     </context>
     <context>
