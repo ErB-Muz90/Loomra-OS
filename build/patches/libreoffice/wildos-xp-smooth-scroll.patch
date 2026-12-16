@@ -1,0 +1,391 @@
+Description: Smooth wheel and touchpad scrolling in Write and Slides
+ Word and PowerPoint scroll by pixels: a wheel notch eases the page to its
+ new place and a touchpad follows the fingers, then carries on and slows
+ down after they lift. LibreOffice moved whole lines per wheel step and
+ turned touchpad movement into the same steps.
+ The Qt plugin now passes what its wheel events carry beyond
+ SalWheelMouseEvent (a touchpad's pixel distance and the gesture phase) to
+ vcl, and tells it when a gesture ends. vcl gains wildos_vcl_smooth_scroll(),
+ which a view calls for a wheel event with its window and vertical
+ Scrollable: a notch goes as far as VCL's three lines would, eased out over
+ about 130 ms; a touchpad moves 1:1; a fling continues with friction. The
+ distance in the scrollbar's units comes from how much of the document the
+ window shows, so it works for Writer's twips and Impress's scaled ranges.
+ Writer (outside web view) and Impress (when zoomed in, not at a size that
+ turns pages) opt in; Calc and everything else keep line steps. With
+ animations off a notch jumps and there is no fling.
+ The functions are extern "C" and declared where they are used, so no public
+ header changes.
+Author: Wild OS Developers <dev@wildos.io>
+Forwarded: not-needed
+
+--- a/vcl/qt5/QtWidget.cxx
++++ b/vcl/qt5/QtWidget.cxx
+@@ -30,6 +30,7 @@
+ 
+ #include <comphelper/OAccessible.hxx>
+ #include <comphelper/diagnose_ex.hxx>
++#include <comphelper/scopeguard.hxx>
+ #include <vcl/commandevent.hxx>
+ #include <vcl/event.hxx>
+ #include <vcl/toolkit/floatwin.hxx>
+@@ -168,11 +169,34 @@
+     handleMouseEnterLeaveEvent(pEvent);
+ }
+ 
++// Wild OS: defined in vcl (window2.cxx). Write and Slides scroll by pixels,
++// so they need what the Qt event knows and SalWheelMouseEvent does not: a
++// touchpad's pixel distance and where in a gesture the event falls.
++extern "C" void wildos_vcl_set_wheel(bool bValid, double fPixelX, double fPixelY, double fAngleX,
++                                     double fAngleY, int nPhase);
++extern "C" void wildos_vcl_wheel_end();
++
+ void QtWidget::wheelEvent(QWheelEvent* pEvent)
+ {
+     SalWheelMouseEvent aEvent;
+     fillSalAbstractMouseEvent(pEvent, pEvent->position().toPoint(), pEvent->buttons(), aEvent);
+ 
++    const qreal fWheelRatio = m_rFrame.devicePixelRatioF();
++    const double fDir = QGuiApplication::isLeftToRight() ? 1.0 : -1.0;
++    // A touchpad gesture ends with an event that moves nothing; that is when
++    // a fling carries on.
++    if (pEvent->phase() == Qt::ScrollEnd && pEvent->pixelDelta().isNull()
++        && pEvent->angleDelta().isNull())
++    {
++        wildos_vcl_wheel_end();
++        pEvent->accept();
++        return;
++    }
++    wildos_vcl_set_wheel(true, fDir * pEvent->pixelDelta().x() * fWheelRatio,
++                         pEvent->pixelDelta().y() * fWheelRatio, fDir * pEvent->angleDelta().x(),
++                         pEvent->angleDelta().y(), static_cast<int>(pEvent->phase()));
++    comphelper::ScopeGuard aWheelGuard([] { wildos_vcl_set_wheel(false, 0, 0, 0, 0, 0); });
++
+     // mouse wheel ticks are 120, which we map to 3 lines.
+     // we have to accumulate for touch scroll to keep track of the absolute delta.
+ 
+@@ -182,7 +206,11 @@
+     {
+         nDelta = (QGuiApplication::isLeftToRight() ? 1 : -1) * pEvent->angleDelta().x();
+         if (!nDelta)
++        {
++            if (pEvent->phase() == Qt::ScrollEnd)
++                wildos_vcl_wheel_end();
+             return;
++        }
+ 
+         m_nDeltaX += nDelta;
+         lines = m_nDeltaX / 40;
+--- a/vcl/source/window/window2.cxx
++++ b/vcl/source/window/window2.cxx
+@@ -45,6 +45,14 @@
+ #include <scrwnd.hxx>
+ #include <toolbox.h>
+ #include <vcl/toolbox.hxx>
++#include <vcl/commandevent.hxx>
++#include <tools/lazydelete.hxx>
++#include <tools/time.hxx>
++
++#include <algorithm>
++#include <cmath>
++#include <deque>
++#include <utility>
+ 
+ #include <com/sun/star/accessibility/AccessibleRelation.hpp>
+ #include <com/sun/star/accessibility/AccessibleRole.hpp>
+@@ -2111,3 +2119,243 @@
+ }
+ 
+ /* vim:set shiftwidth=4 softtabstop=4 expandtab: */
++
++// Wild OS: smooth scrolling for Write and Slides. A wheel notch eases the view
++// to its new place, the way Word and PowerPoint do, instead of jumping three
++// lines; a touchpad moves the view pixel for pixel and a fling carries on and
++// slows down after the fingers lift. Distances are worked out in screen
++// pixels and turned into the scrollbar's own units from how much of the
++// document the window shows, so it works for any view that scrolls through a
++// Scrollable. Views opt in by calling wildos_vcl_smooth_scroll for their wheel
++// events; everything else keeps VCL's line steps.
++namespace
++{
++struct WildOSWheel
++{
++    bool bValid = false;
++    double fPixelX = 0.0;
++    double fPixelY = 0.0;
++    double fAngleX = 0.0;
++    double fAngleY = 0.0;
++    int nPhase = 0;
++};
++
++WildOSWheel g_aWildOSWheel;
++
++// Qt::ScrollPhase
++constexpr int WILDOS_SCROLL_BEGIN = 1;
++
++class WildOSSmoothScroll
++{
++public:
++    WildOSSmoothScroll()
++        : maTimer("WildOSSmoothScroll")
++    {
++        maTimer.SetTimeout(8);
++        maTimer.SetInvokeHandler(LINK(this, WildOSSmoothScroll, Tick));
++    }
++
++    bool Wheel(vcl::Window* pWin, Scrollable* pScrl, const WildOSWheel& rWheel)
++    {
++        vcl::Window* pScrlWin = dynamic_cast<vcl::Window*>(pScrl);
++        if (!pWin || !pScrl || !pScrlWin || pScrl->Inactive())
++            return false;
++        const double fUnits = UnitsPerPixel(pWin, pScrl);
++        if (fUnits <= 0.0)
++            return false;
++
++        const sal_uInt64 nNow = tools::Time::GetSystemTicks();
++        if (pScrl != mpScrl || pWin != mxWin.get() || pScrl->GetThumbPos() != mnSet)
++        {
++            mxWin = pWin;
++            mxScrlWin = pScrlWin;
++            mpScrl = pScrl;
++            mfPos = mfTarget = pScrl->GetThumbPos();
++            mnSet = pScrl->GetThumbPos();
++            meMode = Mode::Idle;
++        }
++        mfUnits = fUnits;
++
++        if (rWheel.fPixelY != 0.0)
++        {
++            // A touchpad: follow the fingers exactly.
++            if (rWheel.nPhase == WILDOS_SCROLL_BEGIN || nNow - mnLastTouch > 100)
++                maSamples.clear();
++            if (meMode != Mode::Idle)
++                mfPos = mfTarget;
++            meMode = Mode::Idle;
++            maTimer.Stop();
++            const double fDelta = -rWheel.fPixelY * fUnits;
++            maSamples.emplace_back(nNow, fDelta);
++            while (maSamples.size() > 1 && nNow - maSamples.front().first > 80)
++                maSamples.pop_front();
++            mnLastTouch = nNow;
++            mfPos = mfTarget = Clamp(mfPos + fDelta);
++            Apply();
++            return true;
++        }
++
++        if (rWheel.fAngleY == 0.0)
++            return false;
++
++        // A wheel: as far as VCL's three lines a notch would go, eased.
++        const double fStep = -rWheel.fAngleY / 120.0 * 3.0 * pScrl->GetLineSize();
++        mnLastTouch = 0;
++        maSamples.clear();
++        const double fFrom = meMode == Mode::Ease ? mfTarget : mfPos;
++        mfTarget = Clamp(fFrom + fStep);
++        if (!MiscSettings::IsAnimatedOthersAllowed())
++        {
++            mfPos = mfTarget;
++            meMode = Mode::Idle;
++            maTimer.Stop();
++            Apply();
++            return true;
++        }
++        if (meMode != Mode::Ease)
++            mnLastTick = nNow;
++        meMode = Mode::Ease;
++        maTimer.Start();
++        return true;
++    }
++
++    // The fingers have lifted: carry on at the speed they had, then slow down.
++    void Fling()
++    {
++        const sal_uInt64 nNow = tools::Time::GetSystemTicks();
++        if (!mxWin || mxWin->isDisposed() || !mxScrlWin || mxScrlWin->isDisposed()
++            || nNow - mnLastTouch > 60 || maSamples.size() < 2
++            || !MiscSettings::IsAnimatedOthersAllowed())
++            return;
++        double fDistance = 0.0;
++        for (const auto& rSample : maSamples)
++            fDistance += rSample.second;
++        const double fTime = std::max<double>(nNow - maSamples.front().first, 16.0);
++        mfVelocity = fDistance / fTime;
++        maSamples.clear();
++        if (std::abs(mfVelocity) < 0.3 * mfUnits)
++            return;
++        meMode = Mode::Fling;
++        mnLastTick = nNow;
++        maTimer.Start();
++    }
++
++private:
++    enum class Mode
++    {
++        Idle,
++        Ease,
++        Fling
++    };
++
++    static double UnitsPerPixel(vcl::Window* pWin, Scrollable* pScrl)
++    {
++        const tools::Long nHeight = pWin->GetOutputSizePixel().Height();
++        if (nHeight <= 0 || pScrl->GetVisibleSize() <= 0)
++            return 0.0;
++        return double(pScrl->GetVisibleSize()) / nHeight;
++    }
++
++    double Clamp(double fPos) const
++    {
++        const double fMax = std::max<double>(mpScrl->GetRangeMin(),
++                                             mpScrl->GetRangeMax() - mpScrl->GetVisibleSize());
++        return std::clamp<double>(fPos, mpScrl->GetRangeMin(), fMax);
++    }
++
++    void Apply()
++    {
++        const tools::Long nPos = std::lround(mfPos);
++        if (nPos != mpScrl->GetThumbPos())
++            mpScrl->DoScroll(nPos);
++        mnSet = mpScrl->GetThumbPos();
++    }
++
++    DECL_LINK(Tick, Timer*, void);
++
++    AutoTimer maTimer;
++    VclPtr<vcl::Window> mxWin;
++    VclPtr<vcl::Window> mxScrlWin;
++    Scrollable* mpScrl = nullptr;
++    Mode meMode = Mode::Idle;
++    double mfPos = 0.0;
++    double mfTarget = 0.0;
++    double mfVelocity = 0.0;
++    double mfUnits = 0.0;
++    tools::Long mnSet = -1;
++    sal_uInt64 mnLastTick = 0;
++    sal_uInt64 mnLastTouch = 0;
++    std::deque<std::pair<sal_uInt64, double>> maSamples;
++};
++
++IMPL_LINK_NOARG(WildOSSmoothScroll, Tick, Timer*, void)
++{
++    if (!mxWin || mxWin->isDisposed() || !mxScrlWin || mxScrlWin->isDisposed()
++        || mpScrl->GetThumbPos() != mnSet)
++    {
++        // Gone, or scrolled some other way meanwhile.
++        meMode = Mode::Idle;
++        maTimer.Stop();
++        return;
++    }
++    const sal_uInt64 nNow = tools::Time::GetSystemTicks();
++    const double fDt = std::clamp<double>(nNow - mnLastTick, 1.0, 50.0);
++    mnLastTick = nNow;
++
++    if (meMode == Mode::Ease)
++    {
++        // About 95% of the way in 130 ms.
++        mfPos += (mfTarget - mfPos) * (1.0 - std::exp(-fDt / 45.0));
++        if (std::abs(mfTarget - mfPos) < 0.5 * mfUnits)
++        {
++            mfPos = mfTarget;
++            meMode = Mode::Idle;
++        }
++    }
++    else if (meMode == Mode::Fling)
++    {
++        const double fNew = Clamp(mfPos + mfVelocity * fDt);
++        mfVelocity *= std::exp(-fDt / 325.0);
++        if (fNew == mfPos || std::abs(mfVelocity) < 0.02 * mfUnits)
++            meMode = Mode::Idle;
++        mfPos = mfTarget = fNew;
++    }
++    Apply();
++    if (meMode == Mode::Idle)
++        maTimer.Stop();
++}
++
++// Gone at shutdown, before VCL's timers are.
++WildOSSmoothScroll* lcl_wildosSmoothScroll()
++{
++    static tools::DeleteOnDeinit<WildOSSmoothScroll> aScroll;
++    return aScroll.get();
++}
++}
++
++extern "C" SAL_DLLPUBLIC_EXPORT void wildos_vcl_set_wheel(bool bValid, double fPixelX,
++                                                          double fPixelY, double fAngleX,
++                                                          double fAngleY, int nPhase)
++{
++    g_aWildOSWheel = WildOSWheel{ bValid, fPixelX, fPixelY, fAngleX, fAngleY, nPhase };
++}
++
++extern "C" SAL_DLLPUBLIC_EXPORT void wildos_vcl_wheel_end()
++{
++    if (WildOSSmoothScroll* pScroll = lcl_wildosSmoothScroll())
++        pScroll->Fling();
++}
++
++extern "C" SAL_DLLPUBLIC_EXPORT bool wildos_vcl_smooth_scroll(vcl::Window* pWin,
++                                                              const CommandEvent* pCmd,
++                                                              Scrollable* pVScrl)
++{
++    if (!g_aWildOSWheel.bValid || !pCmd || pCmd->GetCommand() != CommandEventId::Wheel)
++        return false;
++    const CommandWheelData* pData = pCmd->GetWheelData();
++    if (!pData || pData->GetMode() != CommandWheelMode::SCROLL || pData->GetModifier()
++        || pData->GetScrollLines() == COMMAND_WHEEL_PAGESCROLL)
++        return false;
++    WildOSSmoothScroll* pScroll = lcl_wildosSmoothScroll();
++    return pScroll && pScroll->Wheel(pWin, pVScrl, g_aWildOSWheel);
++}
+--- a/sw/source/uibase/uiview/viewport.cxx
++++ b/sw/source/uibase/uiview/viewport.cxx
+@@ -1215,6 +1215,10 @@
+     SfxViewShell::Move();
+ }
+ 
++// Wild OS: smooth wheel and touchpad scrolling, in vcl (window2.cxx).
++extern "C" bool wildos_vcl_smooth_scroll(vcl::Window* pWin, const CommandEvent* pCmd,
++                                         Scrollable* pVScrl);
++
+ bool SwView::HandleWheelCommands( const CommandEvent& rCEvt )
+ {
+     bool bOk = false;
+@@ -1247,6 +1251,9 @@
+                 PhyPageUp();
+             bOk = true;
+         }
++        else if (!m_pWrtShell->GetViewOptions()->getBrowseMode()
++                 && wildos_vcl_smooth_scroll(m_pEditWin, &rCEvt, m_pVScrollbar))
++            bOk = true;
+         else
+             bOk = m_pEditWin->HandleScrollCommand(rCEvt, m_pHScrollbar, m_pVScrollbar);
+ 
+--- a/sd/source/ui/view/viewshel.cxx
++++ b/sd/source/ui/view/viewshel.cxx
+@@ -783,6 +783,10 @@
+     return bRet;
+ }
+ 
++// Wild OS: smooth wheel and touchpad scrolling, in vcl (window2.cxx).
++extern "C" bool wildos_vcl_smooth_scroll(vcl::Window* pWin, const CommandEvent* pCmd,
++                                         Scrollable* pVScrl);
++
+ bool ViewShell::HandleScrollCommand(const CommandEvent& rCEvt, ::sd::Window* pWin)
+ {
+     bool bDone = false;
+@@ -875,6 +879,15 @@
+                 {
+                     if( mpContentWindow.get() == pWin )
+                     {
++                        // Zoomed in on a slide, the view glides; at a size
++                        // that shows the whole slide the wheel still turns
++                        // the page.
++                        if (!IsPageFlipMode() && !bZoomWithWheel && !pData->IsHorz()
++                            && wildos_vcl_smooth_scroll(pWin, &rCEvt, mpVerticalScrollBar.get()))
++                        {
++                            bDone = true;
++                            break;
++                        }
+                         double nScrollLines = pData->GetScrollLines();
+                         if(IsPageFlipMode())
+                             nScrollLines = COMMAND_WHEEL_PAGESCROLL;
