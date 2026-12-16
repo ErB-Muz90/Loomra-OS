@@ -1,5 +1,14 @@
 wildos-winmode (0.3.52) trixie; urgency=medium
 
+  * A Windows app's loading window says what Windows is doing as it
+    happens: starting, getting ready, signing in, opening the app. How long
+    is left comes from how long each step usually takes on this PC, and
+    "taking longer than usual" only appears when a step really is.
+  * An app counts as opened only once its window is on screen and takes
+    input. One that Windows kept hidden, or that closed first, is no longer
+    recorded as a fast success.
+  * wildos-winmode timeline shows one launch from start to finish, from
+    Windows mode, the window client and the background service together.
   * Opening an app while Windows is running no longer waits for Windows
     mode's memory or graphics checks to finish first.
   * Windows keeps its session when the last app closes again: a script

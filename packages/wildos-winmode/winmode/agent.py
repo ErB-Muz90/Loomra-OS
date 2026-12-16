@@ -22,7 +22,7 @@ import time
 
 from gi.repository import Gio, GLib
 
-from . import config, dbusutil, documents, launchers, msdl, paths, rdp, theme, xsmp
+from . import config, dbusutil, documents, launchers, launchlog, msdl, paths, rdp, theme, xsmp
 
 XML = """
 <node>
@@ -130,6 +130,14 @@ LAUNCH_GONE_POLLS = 3
 INSTALLER_POLL_S = 20
 INSTALLER_KEEP_S = 60
 INSTALLER_WATCH_S = 3600
+# A waiting launch's stage goes to its loading window again this often.
+STAGE_RESEND_MS = 5000
+# A launch wildos-rdp never answered for is let go after this long (its
+# own loading window gives up after ten minutes).
+LAUNCH_FORGET_S = 15 * 60
+# A finished launch is kept this long, so a later result for it (the app
+# showed after its loading window said it failed) still counts.
+RESULT_KEEP_S = 10 * 60
 SECRET_ATTRS = ["service", "org.wildos.WindowsMode1", "account"]
 # The Office apps a setup with Office brings, as boards 9.13 and 9.14 name
 # them, by their Start entries' ids.
@@ -308,8 +316,14 @@ class Agent:
         self.preparing = None
         self.waking = False
         self.removing = False
-        self.launches = {}
-        self.last_launch = None
+        # Launches by id, until a while after their result (new_launch).
+        self.pending = {}
+        self.stage_timer = None
+        self.windows_state_sent = None
+        launches = launchlog.read(os.path.join(config.user_data_dir(), "launches.jsonl"))
+        # This PC's usual time for each stage of a launch, by starting point.
+        self.learned = launchlog.learn(launches)
+        self.last_launch = launches[-1] if launches else None
         self.last_app = None
         self.refreshed = False
         # Installers handed over by RunInstaller, by program name: once their
@@ -334,7 +348,7 @@ class Agent:
         self.starting = None
         self.starting_timer = None
         self.conn = rdp.Connection(self.connection_changed, self.auth_failed,
-                                   os.path.join(config.user_data_dir(), "connection.log"))
+                                   os.path.join(config.user_data_dir(), "connection.log"), on_exit=self.connection_exited)
         # Anything installed from the whole Windows desktop gets its Start
         # entry once the desktop closes.
         self.desktop = rdp.Connection(self.desktop_changed, self.auth_failed,
@@ -354,7 +368,8 @@ class Agent:
         self.loading = {}
         self.remote = rdp.RemoteApp(session, on_window=self.remote_window, on_loading=self.remote_loading,
                                     on_details=self.remote_details, on_close_stalled=self.remote_close_stalled,
-                                    on_retry=self.remote_retry)
+                                    on_retry=self.remote_retry, on_result=self.remote_result, on_action=self.remote_action,
+                                    on_appeared=self.remote_appeared)
         # Launches still waiting for their first window, watched for a
         # program that ends before it shows one.
         self.watched = []
@@ -499,6 +514,9 @@ class Agent:
         self.call(method, args, signature, parsed if done else None, timeout)
 
     def host_signal(self, conn, sender, path, iface, signal, params):
+        if signal == "WakeStage":
+            self.wake_stage(params.unpack()[0])
+            return
         if signal == "WindowsChanged":
             try:
                 self.set_windows(json.loads(params.unpack()[0]))
@@ -533,6 +551,7 @@ class Agent:
                 if isinstance(st.get("windows"), list):
                     self.set_windows(st["windows"])
                 self.end_connection_if_gone(st)
+                self.send_windows_state()
                 if st.get("activation") and not self.activation and not self.activation_tidied:
                     self.activation_tidied = True
                     # Started before this agent did (it restarted part way):
@@ -543,6 +562,37 @@ class Agent:
             if then:
                 then()
         self.call_json("Status", done=got, timeout=10)
+
+    def wake_stage(self, text):
+        """The system service reached a stage of waking Windows: every launch
+        waiting for that wake is at it now."""
+        try:
+            info = json.loads(text)
+        except ValueError:
+            return
+        if not isinstance(info, dict) or not self.waking:
+            return
+        now = time.monotonic()
+        for item in self.queue:
+            launch = self.pending.get(item[6])
+            if not launch:
+                continue
+            if info.get("from") in ("running", "paused", "saved", "stopped"):
+                launch["from"] = info["from"]
+            self.set_stage(launch, info.get("stage"), now)
+
+    def windows_state(self):
+        """running, paused or stopping, for wildos-rdp, which only takes a
+        silent connection for a frozen one while Windows runs."""
+        if self.host.get("action") in ("save", "keep", "shutdown", "restart"):
+            return "stopping"
+        return "running" if self.host.get("vm") == "running" else "paused"
+
+    def send_windows_state(self):
+        state = self.windows_state()
+        if self.conn.running and state != self.windows_state_sent:
+            self.windows_state_sent = state
+            self.remote.set_windows_state(state)
 
     def end_connection_if_gone(self, st):
         """A connection to a Windows that is being saved to disk, or is off,
@@ -586,33 +636,167 @@ class Agent:
             self.window_appeared(self.app_for(w), w.get("hwnd"), seen or now, "window on screen" if seen else "window listed")
         self.reopen_if_needed()
 
-    # Per-launch timing (brief 5.5a). Each launch records, in seconds from
-    # the click: connection_ready (Windows awake and the session able to
-    # take it), process_started (wild-guest started or showed the app) and
-    # first_window (its first new window on screen), with the state Windows
-    # was in and whether the app was warm. One JSON object per line in
-    # launches.jsonl; "wildos-winmode launch-stats" reads the percentiles.
-    def start_timing(self, app_id, started, info):
-        known = {w.get("hwnd") for w in self.windows if self.app_for(w) == app_id}
-        self.launches[app_id] = {"t0": started, "known": known, "info": dict(info)}
+    # Launches (brief 5.5a, reworked 16 Dec 2026). Each has an id that both
+    # sides write in their logs; its stages go to its loading window as they
+    # happen; and its result is recorded in launches.jsonl only from
+    # wildos-rdp's LaunchResult: the app's window on screen, drawn and
+    # taking input, or why not. A window that only appeared in Windows' own
+    # list, or was taken over and then hidden, is not an opened app.
+    # Each record has, in seconds from the click: the stages' starts,
+    # connection_started, process_started (wild-guest started the app),
+    # window_listed and window_taken when known, and first_window (visible)
+    # or ended (failed). "wildos-winmode timeline" prints one.
+    def new_launch(self, path, args, name, app_id, started):
+        lid = os.urandom(4).hex()
+        came_from = {"Running": "running", "Paused": "paused", "Saved": "saved"}.get(self.host.get("state"), "stopped")
+        launch = {"id": lid, "path": path, "args": list(args), "name": name, "app_id": app_id, "t0": started,
+                  "from": came_from, "via": "session" if self.conn.open else "new connection", "stage": None,
+                  "stage_at": started, "stages": {}, "info": {}, "window": None, "result": None, "done_at": None,
+                  "known": {w.get("hwnd") for w in self.windows if self.app_for(w) == app_id}}
+        self.pending[lid] = launch
+        return launch
 
-    def mark(self, app_id, name, value=None, now=None):
-        rec = self.launches.get(app_id)
-        if rec and name not in rec["info"]:
-            rec["info"][name] = value if value is not None else round((now or time.monotonic()) - rec["t0"], 3)
+    def launch_log(self, launch, *parts):
+        log(f"launch={launch['id']}", f"+{time.monotonic() - launch['t0']:.3f}s", *parts)
+
+    def mark(self, launch, name, value=None, now=None):
+        if launch and name not in launch["info"]:
+            launch["info"][name] = value if value is not None else round((now or time.monotonic()) - launch["t0"], 3)
+            if value is None:
+                self.launch_log(launch, name)
+
+    def first_stage(self, launch):
+        if launch["from"] != "running":
+            return "starting"
+        return "opening" if launch["via"] == "session" else "signing_in"
+
+    def set_stage(self, launch, stage, now=None):
+        """A launch moved on: recorded, and its loading window told. Stages
+        never go back."""
+        if not launch or launch["result"] or stage not in launchlog.STAGES:
+            return
+        current = launch["stage"]
+        if current and launchlog.STAGES.index(stage) <= launchlog.STAGES.index(current):
+            return
+        now = now or time.monotonic()
+        launch["stage"], launch["stage_at"] = stage, now
+        launch["stages"][stage] = round(now - launch["t0"], 3)
+        self.launch_log(launch, "stage", stage)
+        self.send_stage(launch)
+
+    def send_stage(self, launch):
+        if not launch["stage"] or launch["result"]:
+            return
+        now = time.monotonic()
+        k = launchlog.key(launch["from"], launch["via"])
+        left = launchlog.remaining(self.learned, k, launch["stage"], now - launch["stage_at"])
+        self.remote.launch_stage(launch["id"], launch["stage"], now - launch["t0"], left, launchlog.expected(self.learned, k))
+        self.resend_stages()
+
+    def resend_stages(self):
+        """Every 5 s while a launch waits, its stage again: the first ones go
+        to a wildos-rdp that may not be on the bus yet, and the time left is
+        counted afresh."""
+        if self.stage_timer:
+            return
+
+        def tick():
+            now = time.monotonic()
+            waiting = [launch for launch in self.pending.values() if not launch["result"] and launch["stage"]]
+            for launch in waiting:
+                if now - launch["t0"] > LAUNCH_FORGET_S:
+                    self.launch_log(launch, "no result from wildos-rdp; forgotten")
+                    self.pending.pop(launch["id"], None)
+                else:
+                    self.send_stage(launch)
+            if not any(not launch["result"] for launch in self.pending.values()):
+                self.stage_timer = None
+                return False
+            return True
+        self.stage_timer = GLib.timeout_add(STAGE_RESEND_MS, tick)
+
+    def remote_appeared(self):
+        """A wildos-rdp took the bus name: whatever it was sent before then
+        is sent again."""
+        self.windows_state_sent = None
+        self.send_windows_state()
+        for launch in list(self.pending.values()):
+            self.send_stage(launch)
+
+    def launch_for_app(self, app_id):
+        """The oldest launch of an app still waiting for its result."""
+        waiting = [launch for launch in self.pending.values() if launch["app_id"] == app_id and not launch["result"]]
+        return min(waiting, key=lambda launch: launch["t0"]) if waiting else None
 
     def window_appeared(self, app_id, handle, now, how):
-        rec = self.launches.get(app_id)
-        if rec and handle not in rec["known"]:
-            del self.launches[app_id]
-            self.record_launch(app_id, rec, now, how)
+        """A new window of a launched app, in Windows' list or taken by
+        wildos-rdp: for the timeline only."""
+        launch = self.launch_for_app(app_id)
+        if launch and handle not in launch["known"]:
+            self.mark(launch, "window_taken" if how == "window on screen" else "window_listed", now=now)
 
-    def connection_seen(self, now):
-        """The first window of a new connection (RemoteApp's own) means the
-        session is up."""
-        for app_id, rec in self.launches.items():
-            if rec["info"].get("via") == "new connection":
-                self.mark(app_id, "connection_ready", now=now)
+    def remote_result(self, lid, result, reason, window_id, seconds):
+        launch = self.pending.get(lid)
+        if not launch:
+            log(f"launch={lid} {result} {reason} from wildos-rdp, for a launch this agent doesn't know")
+            return
+        self.finish_launch(launch, result, reason, window_id, seconds)
+
+    def finish_launch(self, launch, result, reason="", window_id=0, seconds=None, message=""):
+        """The launch's result, recorded. A later one (failed, then the app
+        showed after all) is recorded again and counts instead."""
+        now = time.monotonic()
+        again = launch["result"] is not None
+        # Only the app showing after all changes a result: a second failure
+        # (the cancel that follows a failed start, say) says nothing new.
+        if again and (launch["result"] == result or result != "visible"):
+            return
+        launch["result"], launch["done_at"] = result, now
+        out = dict(launch["info"], launch=launch["id"], app=launch["app_id"], name=launch["name"], **{"from": launch["from"]},
+                   via=launch["via"], result=result, stages=dict(launch["stages"]), at=time.strftime("%Y-%m-%dT%H:%M:%S"))
+        if result == "visible":
+            out["first_window"] = round(now - launch["t0"], 3)
+            out["seen_by"] = "visible"
+            if window_id:
+                out["window"] = int(window_id)
+        else:
+            out["reason"] = reason or "unknown"
+            out["ended"] = round(now - launch["t0"], 3)
+            if message:
+                out["message"] = message
+        if isinstance(seconds, (int, float)) and seconds >= 0:
+            out["rdp_seconds"] = round(seconds, 3)
+        if again:
+            out["supersedes"] = True
+        out["state"] = launch_state(out)
+        self.launch_log(launch, "result", result, reason or "", f"window {int(window_id):08x}" if window_id else "")
+        self.last_launch = out
+        self.hide_starting()
+        self.watched = [w for w in self.watched if w.get("launch") != launch["id"]]
+        path = os.path.join(config.user_data_dir(), "launches.jsonl")
+        try:
+            launchlog.append(path, out)
+        except OSError as e:
+            log("launches.jsonl:", e)
+        if result == "visible":
+            self.wake_times[wake_key(launch["from"], launch["via"])] = out["first_window"]
+            try:
+                config.write_json(os.path.join(config.user_data_dir(), "wake-times.json"), self.wake_times)
+            except OSError:
+                pass
+            self.learned = launchlog.learn(launchlog.read(path))
+        for lid, other in list(self.pending.items()):
+            if other["done_at"] and now - other["done_at"] > RESULT_KEEP_S:
+                del self.pending[lid]
+        self.changed()
+
+    def connection_exited(self):
+        """wildos-rdp ended: any launch it was showing that has no result
+        ended with it (wildos-rdp says so itself first when it can)."""
+        for launch in list(self.pending.values()):
+            window = launch["window"] or {}
+            if not launch["result"] and (window.get("spawned") or window.get("token") or launch["info"].get("connection_started")):
+                self.finish_launch(launch, "failed", "connection_lost")
 
     def count_launch(self, app_id):
         if app_id and app_id in self.registry:
@@ -635,28 +819,6 @@ class Agent:
         apps = [{"id": i, "path": self.registry[i]["target"]} for i in ids[:limit]]
         self.call("SetWarm", (json.dumps({"apps": apps, "limit": limit}),), "(s)")
         return False
-
-    def record_launch(self, app_id, rec, now, how):
-        info = rec["info"]
-        info.setdefault("connection_ready", info.get("wake_seconds"))
-        out = dict(info, app=app_id, first_window=round(now - rec["t0"], 3), seen_by=how,
-                   at=time.strftime("%Y-%m-%dT%H:%M:%S"))
-        out["state"] = launch_state(out)
-        self.last_launch = out
-        self.hide_starting()
-        self.wake_times[wake_key(info.get("from") or "running", info.get("via"))] = out["first_window"]
-        try:
-            config.write_json(os.path.join(config.user_data_dir(), "wake-times.json"), self.wake_times)
-        except OSError:
-            pass
-        log("launch:", json.dumps(out))
-        try:
-            os.makedirs(config.user_data_dir(), exist_ok=True)
-            with open(os.path.join(config.user_data_dir(), "launches.jsonl"), "a", encoding="utf-8") as f:
-                f.write(json.dumps(out) + "\n")
-        except OSError:
-            pass
-        self.changed()
 
     def app_for(self, window):
         if not isinstance(window, dict):
@@ -681,7 +843,9 @@ class Agent:
         self.call_json("Window", (handle,), "(t)", got, timeout=10)
 
     def rail_seen(self, seen_at):
-        self.connection_seen(seen_at)
+        """The connection's first window on an X11 desktop: not a sign the
+        session is ready for an app (it was taken as one, and so equalled
+        first_window in every record)."""
 
     def window_tagged(self, xid, handle, app_id, seen_at):
         self.window_appeared(app_id, handle, seen_at or time.monotonic(), "window on screen")
@@ -692,6 +856,8 @@ class Agent:
 
     def connection_changed(self, is_open):
         log("connection", "open" if is_open else "closed")
+        if not is_open:
+            self.windows_state_sent = None
         self.call("ConnectionChanged", (is_open,), "(b)")
         self.changed()
 
@@ -741,25 +907,30 @@ class Agent:
             return
         started = time.monotonic()
         self.end_preparing()
+        launch = self.new_launch(path, args, name, app_id, started)
+        self.launch_log(launch, "open", repr(name), f"app {app_id or '-'}", f"from {launch['from']}", f"via {launch['via']}")
+        first = self.first_stage(launch)
         # An installer's window often belongs to another program than the
         # one started (a first stage that relaunches itself from Temp as
         # administrator, msiexec's own), so its loading window takes the
         # first window that comes, not only one of that program's.
-        window = self.open_app_window(app_id, name, "" if app_id == "installer" else path)
+        window = self.open_app_window(app_id, name, "" if app_id == "installer" else path, launch, first)
+        launch["window"] = window
         if not window:
             self.show_starting(name, app_id)
+        self.set_stage(launch, first, started)
         finish = done
 
         def done(message):
             if message:
                 self.hide_starting()
                 self.close_app_window(window)
+                self.finish_launch(launch, "failed", "not_started", message=message)
             finish(message)
 
-        self.queue.append((path, args, name, app_id, started, done))
+        self.queue.append((path, args, name, app_id, started, done, launch["id"]))
         self.wake_then_launch()
-        if window:
-            self.watch_launch(window, path, args, name, app_id)
+        self.watch_launch(window, path, args, name, app_id, launch)
         if app_id == "installer":
             self.watch_installer(path)
 
@@ -787,24 +958,25 @@ class Agent:
             return False
         GLib.timeout_add_seconds(INSTALLER_POLL_S, poll)
 
-    def watch_launch(self, window, path, args, name, app_id):
+    def watch_launch(self, window, path, args, name, app_id, launch=None):
         """A program that ends before it shows a window (it crashed, or gave
         up) would leave its loading window saying it is still opening. Once
         the program has been seen running in Windows (or wild-guest says it
-        started it), its being gone for a few seconds with no new window
-        anywhere ends the wait: the loading window says it closed before it
-        opened, and offers Try again."""
+        started it), its being gone for a few seconds while its launch has
+        no result ends the wait: the loading window says it closed before it
+        opened, and offers Try again. Only the launch's own result ends the
+        watch (another program's window used to, and a launch whose first
+        window was hidden again went unwatched)."""
         w = {"window": window, "path": path, "args": args, "name": name, "app_id": app_id,
-             "since_ms": int(time.time() * 1000), "seen": False, "gone": 0, "polls": 0,
-             "windows": {x.get("hwnd") for x in self.windows}}
+             "launch": launch["id"] if launch else "", "since_ms": int(time.time() * 1000), "seen": False, "gone": 0,
+             "polls": 0}
         self.watched.append(w)
 
         def poll():
             if w not in self.watched:
                 return False
             w["polls"] += 1
-            new_window = any(x.get("hwnd") not in w["windows"] for x in self.windows)
-            if window["closed"] or new_window or w["polls"] > LAUNCH_WATCH_POLLS:
+            if window["closed"] or (launch and launch["result"]) or w["polls"] > LAUNCH_WATCH_POLLS:
                 self.watched.remove(w)
                 return False
 
@@ -823,22 +995,45 @@ class Agent:
                 if w["gone"] >= LAUNCH_GONE_POLLS:
                     self.watched.remove(w)
                     self.ended_launches = self.ended_launches[-4:] + [w]
-                    log(name, "ended before it showed a window")
+                    if launch:
+                        self.launch_log(launch, name, "ended in Windows before it showed a window")
+                    else:
+                        log(name, "ended before it showed a window")
                     self.remote.update(window["token"], "ended")
             self.call_json("GuestRequest", (json.dumps({"type": "running", "path": path, "since": w["since_ms"]}),), "(s)",
                            answered, timeout=10)
             return True
         GLib.timeout_add(LAUNCH_WATCH_MS, poll)
 
+    def remote_action(self, lid, action):
+        """Try again on a loading window: the same app, as a new launch.
+        wildos-rdp closes the old window itself."""
+        launch = self.pending.get(lid)
+        if action != "retry" or not launch or launch.get("retried"):
+            return
+        launch["retried"] = True
+        self.launch_log(launch, "try again")
+        self.ended_launches = [w for w in self.ended_launches if w.get("launch") != lid]
+        self.launch(launch["path"], launch["args"], launch["name"], launch["app_id"], lambda message: None)
+
     def remote_retry(self, token):
-        """Try again on a loading window whose program ended: the same launch,
-        in a new loading window."""
-        for w in list(self.ended_launches):
-            if w["window"]["token"] == token or (token and not w["window"]["token"]):
-                self.ended_launches.remove(w)
-                self.remote.cancel(token)
-                self.launch(w["path"], w["args"], w["name"], w["app_id"], lambda message: None)
-                return
+        """Try again from a wildos-rdp that doesn't send LaunchAction: the same
+        launch, in a new loading window. A newer one sends both, so this
+        waits a moment and leaves it to LaunchAction when that came."""
+        def later():
+            for w in list(self.ended_launches):
+                if w["window"]["token"] == token or (token and not w["window"]["token"]):
+                    launch = self.pending.get(w.get("launch"))
+                    if launch and launch.get("retried"):
+                        return False
+                    self.ended_launches.remove(w)
+                    if launch:
+                        launch["retried"] = True
+                    self.remote.cancel(token)
+                    self.launch(w["path"], w["args"], w["name"], w["app_id"], lambda message: None)
+                    return False
+            return False
+        GLib.timeout_add(300, later)
 
     def wake_then_launch(self):
         """Wakes Windows, then starts every queued launch: inside the
@@ -846,41 +1041,65 @@ class Agent:
         if self.waking:
             return
         self.waking = True
+        lid = self.queue[0][6] if self.queue else ""
 
         def woke(reply):
+            if reply.get("unanswered") and "UnknownMethod" in str(reply.get("error")):
+                # A system service from before WakeLaunch.
+                self.call_json("Wake", done=woke)
+                return
             self.waking = False
             pending, self.queue = self.queue, []
+            now = time.monotonic()
+            for item in pending:
+                launch = self.pending.get(item[6])
+                if not launch:
+                    continue
+                if reply.get("from"):
+                    launch["from"] = reply["from"]
+                for k in ("seconds", "queued"):
+                    if isinstance(reply.get(k), (int, float)):
+                        launch["info"]["wake_" + k] = reply[k]
+                if isinstance(reply.get("stages"), dict):
+                    launch["info"]["wake_stages"] = reply["stages"]
+                self.mark(launch, "woke", now=now)
             if not reply.get("ok"):
                 for item in pending:
                     item[5](reply.get("message") or "Windows mode couldn't start. Try again, or restart the PC.")
-                log("wake failed:", reply.get("error"))
+                log(f"launch={lid}" if lid else "", "wake failed:", reply.get("error"))
                 return
             if self.conn.open:
                 for item in pending:
-                    self.launch_in_session(*item, wake=reply)
+                    self.launch_in_session(*item[:6], wake=reply, lid=item[6])
                 return
             self.queue = pending
             # Where Windows is comes from the service; an agent that started
             # before it could answer asks again first, rather than connect
             # to nowhere.
             def connect():
+                for item in self.queue:
+                    self.mark(self.pending.get(item[6]), "credentials_asked")
                 self.credentials(lambda creds: self.open_connection(creds, reply))
             if self.host.get("guest_address"):
                 connect()
             else:
                 self.refresh_host(connect)
 
-        self.call_json("Wake", done=woke)
+        self.call_json("WakeLaunch", (lid,), "(s)", done=woke)
 
-    def open_app_window(self, app_id, name, program=""):
+    def open_app_window(self, app_id, name, program="", launch=None, stage="", window=None):
         """wildos-rdp's window for an app being opened: through the running
         client when the connection is open, or by starting the client now
         when it is not, so the window is there while Windows wakes. Returns
-        what close_app_window() needs."""
+        what close_app_window() needs. A launch queued behind another that
+        is starting the client gets its window once the client connects
+        (with window, the dict it already has)."""
         known = app_id in self.registry
         desktop_id = launchers.PREFIX + app_id if known else ""
         icon = launchers.PREFIX + app_id if known else ""
-        window = {"token": 0, "spawned": False, "closed": False, "app": app_id}
+        lid = launch["id"] if launch else ""
+        if window is None:
+            window = {"token": 0, "spawned": False, "closed": False, "app": app_id, "launch": lid}
         if self.conn.open:
             # Board 9.12: an app that opens within half a second of the click
             # (Windows awake, the app warm) opens without the loader.
@@ -892,10 +1111,14 @@ class Agent:
                     self.remote.cancel(window["token"])
                 elif window["token"]:
                     self.loading[window["token"]] = window
-            self.remote.prepare(desktop_id, name, icon, program, 500 if warm else 0, got)
+                if launch:
+                    self.send_stage(launch)
+            self.remote.prepare(desktop_id, name, icon, program, 500 if warm else 0, got, launch_id=lid)
         elif not self.conn.running:
+            # Said only when it is true: Windows is off or on disk. The
+            # stage says the rest.
             reason = slow_reason(self.host.get("state"), name)
-            window["spawned"] = self.conn.spawn(desktop_id, name, icon, reason, program)
+            window["spawned"] = self.conn.spawn(desktop_id, name, icon, reason, program, launch_id=lid, stage=stage)
         return window
 
     def close_app_window(self, window):
@@ -905,18 +1128,12 @@ class Agent:
         if window["spawned"]:
             self.conn.abandon()
         self.remote.cancel(window["token"])
-
-    def app_window_stage(self, app_id, stage):
-        """News for the app's window: "almost" once its process is up."""
-        for token, window in list(self.loading.items()):
-            if window["app"] == app_id and not window["closed"]:
-                self.remote.update(token, stage)
+        self.remote.cancel_launch(window.get("launch"))
 
     def remote_window(self, window_id, title):
         """A window from wildos-rdp: which app it is decides its taskbar
-        group, and its arrival is the launch's time to window."""
+        group. Its arrival is not the launch's end (LaunchResult is)."""
         now = time.monotonic()
-        self.connection_seen(now)
 
         def found(app_id):
             if app_id:
@@ -930,7 +1147,7 @@ class Agent:
             # Cancel on board 9.13: the person stopped waiting. Windows keeps
             # going; the app simply opens without its loader if it still comes.
             window["closed"] = True
-            log("launch cancelled from its window:", window["app"])
+            log(f"launch={window.get('launch') or '-'}", "cancelled from its window:", window["app"])
 
     def remote_close_stalled(self, window_id, pid, program):
         """A window closed on the desktop that Windows did not close, with
@@ -977,8 +1194,16 @@ class Agent:
         self.session.call("org.wildos.SystemDialogs", "/Dialogs", "org.wildos.SystemDialogs", method, args, None,
                           Gio.DBusCallFlags.NO_AUTO_START, 2000, None, None, None)
 
-    def launch_in_session(self, path, args, name, app_id, started, done, wake):
-        self.start_timing(app_id, started, {"from": wake.get("from"), "wake_seconds": wake.get("seconds"), "via": "session"})
+    def launch_in_session(self, path, args, name, app_id, started, done, wake, lid=None):
+        launch = self.pending.get(lid)
+        if launch:
+            launch["via"] = "session"
+            if not launch["window"] or not (launch["window"]["token"] or launch["window"]["spawned"]):
+                launch["window"] = self.open_app_window(app_id, name, "" if app_id == "installer" else path, launch,
+                                                        window=launch["window"])
+            # A connection that only just opened is still signing in.
+            self.set_stage(launch, "signing_in" if self.conn.started and
+                           GLib.get_monotonic_time() - self.conn.started < 3_000_000 else "opening")
 
         # A connection that has only just opened is still signing in, and the
         # session helper starts after that: a cold sign-in can take a good
@@ -991,21 +1216,21 @@ class Agent:
                 # (the last app was closed just as this one was opened, and
                 # Windows signed the session out): it opens again, with this
                 # app, rather than wait for a session nothing will bring.
-                log("the connection ended before", name, "could open; opening it again")
-                self.queue.append((path, args, name, app_id, started, done))
+                log(f"launch={lid or '-'}", "the connection ended before", name, "could open; opening it again")
+                self.queue.append((path, args, name, app_id, started, done, lid))
                 self.wake_then_launch()
                 return
 
             def got(reply):
                 if reply.get("type") == "launched":
-                    self.mark(app_id, "process_started")
-                    self.app_window_stage(app_id, "almost")
-                    self.mark(app_id, "warm", bool(reply.get("warm")))
+                    self.mark(launch, "process_started")
+                    self.mark(launch, "warm", bool(reply.get("warm")))
+                    self.set_stage(launch, "opening")
                     done("")
                 elif reply.get("error") in ("no-session", "not-connected", "timeout") and time.monotonic() < deadline:
                     GLib.timeout_add(250, lambda: (attempt(), False)[1])
                 else:
-                    log("launch failed:", reply)
+                    log(f"launch={lid or '-'}", "launch failed:", reply)
                     done("That Windows app didn't open. Try again.")
             self.call_json("Launch", (path, args, ""), "(sass)", got, timeout=110)
         attempt()
@@ -1297,7 +1522,8 @@ class Agent:
             log("Start entries:", e)
         self.registry = {}
         self.windows = []
-        self.launches = {}
+        self.pending = {}
+        self.learned = {}
         self.last_launch = None
         self.last_app = None
         self.history = {}
@@ -1324,12 +1550,11 @@ class Agent:
             for item in pending:
                 item[5]("Windows mode couldn't sign in to Windows. Restart the PC, then try again.")
             return
-        path, args, name, app_id, started, done = pending[0]
-        info = {"from": wake.get("from"), "wake_seconds": wake.get("seconds"), "via": "new connection"}
-        if isinstance(wake.get("stages"), dict):
-            info["wake_stages"] = wake["stages"]
-        self.start_timing(app_id, started, info)
-        self.mark(app_id, "connection_started")
+        path, args, name, app_id, started, done, lid = pending[0]
+        launch = self.pending.get(lid)
+        if launch:
+            launch["via"] = "new connection"
+        self.mark(launch, "connection_started")
         rdp_args = rdp.arguments(self.host.get("guest_address"), self.host.get("rdp_port", 3389), creds["account"], creds.get("domain", ""),
                                  name, path, args, drive=self.drive_folder())
         try:
@@ -1337,9 +1562,11 @@ class Agent:
         except OSError as e:
             done(f"Windows mode couldn't open {name}. ({e.strerror})")
             return
+        self.set_stage(launch, "signing_in")
+        self.send_windows_state()
         done("")
         for item in pending[1:]:
-            self.launch_in_session(*item, wake=wake)
+            self.launch_in_session(*item[:6], wake=wake, lid=item[6])
         if not self.refreshed:
             self.refreshed = True
             GLib.timeout_add_seconds(30, lambda: (self.m_refresh(None), False)[1])
@@ -1387,6 +1614,9 @@ class Agent:
             "openFiles": bool(self.options.get("open_files")),
             "idleIn": h.get("idle_in"),
             "lastLaunch": self.last_launch,
+            # Settings' "Last app opened in X s", with its stages:
+            # {launch, app, result, reason, seconds, from, at, stages: [{stage, seconds}]}.
+            "lastLaunchSummary": launchlog.summary(self.last_launch),
             "lastHostAction": h.get("last"),
             # For the taskbar's Windows mode panel.
             "starting": self.waking or self.starting is not None,

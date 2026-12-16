@@ -26,6 +26,10 @@ agent itself.
                                            Intel graphics by its address
   wildos-winmode launch-stats [--check]    launch times by state, 50th and 95th percentile;
                                            --check fails when a 95th percentile misses its target
+  wildos-winmode timeline [last|<id>|<n>]  one launch from both sides, in time order: the agent's
+                                           record, its own log, wildos-rdp's and the system
+                                           service's lines with that launch's id; a number goes
+                                           that many launches back (1 is the last)
   wildos-winmode check-iso <file>          whether a Windows 11 ISO can be used instead of the download
   wildos-winmode install-guest             put this package's wild-guest into Windows
   wildos-winmode guest '<json>'            send wild-guest one request (troubleshooting)
@@ -40,7 +44,7 @@ from urllib.parse import unquote, urlparse
 
 from gi.repository import Gio, GLib
 
-from . import config, launchers
+from . import config, launchers, launchlog
 
 
 def call(bus_type, interface, method, args=None, signature=None, timeout=600):
@@ -149,6 +153,115 @@ def launch_stats(check, path=None):
     return 1 if check and failed else 0
 
 
+def find_launch(which, records):
+    """The record `which` names: last, an id or the start of one, or a
+    number of launches back."""
+    with_id = [r for r in records if r.get("launch")]
+    if not with_id:
+        return None
+    if which in ("", "last"):
+        return with_id[-1]
+    if which.isdigit() and len(which) < 4:
+        n = int(which)
+        return with_id[-n] if 0 < n <= len(with_id) else None
+    found = [r for r in with_id if r["launch"].startswith(which.lower())]
+    return found[-1] if found else None
+
+
+def journal_lines(args):
+    """(epoch seconds, text) for journalctl's matches; nothing when the
+    journal can't be read (the system journal needs the adm group)."""
+    try:
+        out = subprocess.run(["journalctl", "--no-pager", "-o", "json", *args], capture_output=True, text=True,
+                             timeout=30).stdout
+    except (OSError, subprocess.SubprocessError):
+        return []
+    lines = []
+    for line in out.splitlines():
+        try:
+            e = json.loads(line)
+            msg = e.get("MESSAGE")
+            if isinstance(msg, list):
+                msg = bytes(msg).decode("utf-8", "replace")
+            lines.append((int(e["__REALTIME_TIMESTAMP"]) / 1e6, msg or ""))
+        except (ValueError, KeyError, TypeError):
+            continue
+    return lines
+
+
+def log_file_lines(path, tag):
+    """Lines of wildos-rdp's connection logs with the launch's tag; their
+    own ISO time when they start with one."""
+    from datetime import datetime
+    out = []
+    try:
+        with open(path, encoding="utf-8", errors="replace") as f:
+            for line in f:
+                if tag not in line:
+                    continue
+                stamp = None
+                try:
+                    stamp = datetime.fromisoformat(line.split(" ", 1)[0].rstrip("Z")).timestamp()
+                except ValueError:
+                    pass
+                out.append((stamp, line.rstrip("\n")))
+    except OSError:
+        pass
+    return out
+
+
+def timeline(which="last", path=None):
+    from datetime import datetime
+    path = path or os.path.join(config.user_data_dir(), "launches.jsonl")
+    rec = find_launch(which, launchlog.read(path))
+    if not rec:
+        print("No launch like that is recorded. Launches have ids from Wild OS 16 Dec 2026 on.")
+        return 1
+    lid = rec["launch"]
+    tag = f"launch={lid}"
+    print(f"Launch {lid}: {rec.get('name') or rec.get('app')}, from {rec.get('from')} via {rec.get('via')}, "
+          f"{rec.get('result')}{' (' + rec['reason'] + ')' if rec.get('reason') else ''}"
+          f"{', in ' + str(rec['first_window']) + ' s' if rec.get('result') == 'visible' else ''}, at {rec.get('at')}")
+    marks = dict(rec.get("stages") or {})
+    marks = {f"stage {k}": v for k, v in marks.items()}
+    for k in ("woke", "credentials_asked", "connection_started", "process_started", "window_listed", "window_taken",
+              "first_window", "ended"):
+        if isinstance(rec.get(k), (int, float)):
+            marks[k] = rec[k]
+    print("  seconds from the click:")
+    for k, v in sorted(marks.items(), key=lambda kv: kv[1]):
+        print(f"    {v:8.3f}  {k}")
+    for k in ("wake_seconds", "wake_queued", "rdp_seconds", "warm"):
+        if k in rec:
+            print(f"    {k}: {rec[k]}")
+    if rec.get("wake_stages"):
+        print(f"    wake stages (seconds from the wake's start): {json.dumps(rec['wake_stages'])}")
+    window = []
+    try:
+        at = datetime.fromisoformat(rec["at"]).timestamp()
+        window = [f"--since=@{int(at - 1200)}", f"--until=@{int(at + 600)}"]
+    except (KeyError, ValueError, TypeError):
+        pass
+    lines = []
+    lines += [(t, "agent  ", m) for t, m in journal_lines(["--user", "-u", "wildos-winmode-agent", "-g", tag, *window])]
+    lines += [(t, "rdp    ", m) for t, m in journal_lines(["--user", f"LAUNCH_ID={lid}", *window])]
+    lines += [(t, "system ", m) for t, m in journal_lines(["-u", "wildos-winmoded", "-g", tag, *window])]
+    seen = {m for _, _, m in lines}
+    logs = sorted(f for f in os.listdir(config.user_data_dir()) if f.startswith("connection.log"))
+    for name in logs:
+        for t, m in log_file_lines(os.path.join(config.user_data_dir(), name), tag):
+            if not any(m.endswith(x) or x.endswith(m) for x in seen):
+                lines.append((t, "rdp log", m))
+    if not lines:
+        print("  No log lines with this launch's id (the system journal needs an administrator: sudo).")
+        return 0
+    print("  log:")
+    for t, source, m in sorted(lines, key=lambda x: (x[0] is None, x[0] or 0)):
+        when = datetime.fromtimestamp(t).strftime("%H:%M:%S.%f")[:-3] if t else "            "
+        print(f"    {when}  {source}  {m}")
+    return 0
+
+
 def agent_running():
     bus = Gio.bus_get_sync(Gio.BusType.SESSION, None)
     reply = bus.call_sync("org.freedesktop.DBus", "/org/freedesktop/DBus", "org.freedesktop.DBus", "NameHasOwner",
@@ -238,6 +351,8 @@ def main(argv):
             return 0
         if cmd == "launch-stats":
             return launch_stats("--check" in rest)
+        if cmd == "timeline" and len(rest) <= 1:
+            return timeline(rest[0] if rest else "last")
         if cmd == "graphics" and len(rest) <= 1:
             if rest:
                 sentence = host("SetOption", ("graphics", rest[0]), "(ss)")

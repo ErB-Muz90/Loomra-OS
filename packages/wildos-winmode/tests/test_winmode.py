@@ -475,6 +475,8 @@ class Reliability(unittest.TestCase):
         self.assertEqual(a.ended_launches[0]["name"], "MagicaVoxel")
 
     def test_try_again_opens_the_same_program_again(self):
+        from unittest import mock
+        from winmode import agent
         a = self.bare_agent()
         cancelled, launched = [], []
         a.remote = type("Remote", (), {"cancel": lambda self, token: cancelled.append(token)})()
@@ -482,34 +484,40 @@ class Reliability(unittest.TestCase):
         # The client's own loading window (token 0 here, 1 to the client).
         a.ended_launches = [{"window": {"token": 0}, "path": "C:/Games/Voxel.exe", "args": ["-x"], "name": "MagicaVoxel",
                              "app_id": "voxel"}]
-        a.remote_retry(1)
+        with mock.patch.object(agent.GLib, "timeout_add", lambda ms, fn: fn()):
+            a.remote_retry(1)
         self.assertEqual(cancelled, [1])
         self.assertEqual(launched, [("C:/Games/Voxel.exe", ["-x"], "MagicaVoxel", "voxel")])
         self.assertEqual(a.ended_launches, [])
 
-    def test_a_new_window_anywhere_stops_the_watch(self):
+    def test_only_the_launch_result_stops_the_watch(self):
+        # 16 Dec: Firefox's first window was taken over and then hidden, any
+        # new window had ended the watch, and nothing noticed after that.
         from unittest import mock
         from winmode import agent
         a = self.bare_agent()
         a.watched, a.ended_launches, a.windows = [], [], [{"hwnd": 1}]
         a.remote = type("Remote", (), {"update": lambda self, token, stage="": self.fail("no update")})()
+        launch = {"id": "ab12cd34", "result": None, "t0": 0}
         polls = []
         with mock.patch.object(agent.GLib, "timeout_add", lambda ms, fn: polls.append(fn)):
-            a.watch_launch({"token": 7, "closed": False}, r"C:\Windows\notepad.exe", [], "Notepad", "notepad")
-        # A launcher handed over to a program of another name, whose window
-        # came: no longer watched.
+            a.watch_launch({"token": 7, "closed": False}, r"C:\Windows\notepad.exe", [], "Notepad", "notepad", launch)
         a.windows.append({"hwnd": 2})
+        a.call_json = lambda method, args=None, signature=None, done=None, timeout=600: done({"type": "running", "running": True})
+        self.assertTrue(polls[0]())
+        launch["result"] = "visible"
         self.assertFalse(polls[0]())
         self.assertEqual(a.watched, [])
 
     def bare_agent(self):
         from winmode import agent
         a = agent.Agent.__new__(agent.Agent)
-        a.queue, a.waking, a.launches, a.windows, a.loading = [], False, {}, [], {}
+        a.queue, a.waking, a.pending, a.windows, a.loading = [], False, {}, [], {}
         a.removing, a.preparing = False, None
         a.calls = []
         a.call_json = lambda method, args=None, signature=None, done=None, timeout=600: a.calls.append((method, done))
-        a.app_window_stage = lambda app_id, stage: None
+        a.learned, a.stage_timer = {}, None
+        a.remote = Remote()
         return a
 
     def test_graphics_reaches_settings_and_back(self):
@@ -530,7 +538,7 @@ class Reliability(unittest.TestCase):
         a.conn = type("Conn", (), {"running": False, "open": False})()
         done = []
         a.launch_in_session(r"C:\Windows\notepad.exe", [], "Notepad", "notepad", 0.0, done.append, {"from": "running"})
-        self.assertEqual([c[0] for c in a.calls], ["Wake"])
+        self.assertEqual([c[0] for c in a.calls], ["WakeLaunch"])
         self.assertEqual(len(a.queue), 1)
         self.assertEqual(a.queue[0][2], "Notepad")
         self.assertEqual(done, [])
@@ -548,6 +556,16 @@ class Defer:
 
     def done(self, value):
         self.out.append(value)
+
+
+class Remote:
+    """wildos-rdp's bus interface, as the agent sees it, recording calls."""
+
+    def __init__(self):
+        self.sent = []
+
+    def __getattr__(self, name):
+        return lambda *args, **kw: self.sent.append((name, args))
 
 
 class Client:
@@ -1366,13 +1384,16 @@ class LaunchLoadingWindow(unittest.TestCase):
         from winmode import agent
         a = agent.Agent.__new__(agent.Agent)
         a.removing, a.activation, a.queue, a.watched = False, None, [], []
+        a.host, a.windows, a.pending, a.learned, a.stage_timer = {"state": "Running"}, [], {}, {}, None
+        a.conn, a.remote = type("Conn", (), {"open": True, "running": True})(), Remote()
         a.end_preparing = lambda: None
         a.show_starting = lambda name, app: None
         a.wake_then_launch = lambda: None
         a.watch_launch = lambda *args: None
         a.watch_installer = lambda path: None
         seen = []
-        a.open_app_window = lambda app, name, program="": seen.append(program) or {"token": 0, "closed": False}
+        a.open_app_window = lambda app, name, program="", *rest: seen.append(program) or {"token": 0, "closed": False,
+                                                                                        "spawned": False}
         a.launch(path, [], "Setup", app_id, lambda message: None)
         return seen[0]
 
@@ -1684,6 +1705,8 @@ class AccountActivationAgent(unittest.TestCase):
         a.changed = lambda: None
         a.refresh_host = lambda then=None: None
         a.reopen_windows = lambda within=90: a.reopened.append(within)
+        a.windows_state_sent, a.preconnect_for, a.options, a.pending = None, None, {}, {}
+        a.remote = Remote()
         return a
 
     def run_in(self, fn):

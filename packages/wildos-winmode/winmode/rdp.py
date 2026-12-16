@@ -27,6 +27,9 @@ from . import config
 NATIVE_CLIENT = "/usr/libexec/wildos/wildos-rdp"
 REMOTE_APP_BUS = ("org.wildos.RemoteApp", "/org/wildos/RemoteApp", "org.wildos.RemoteApp")
 GUEST_EXE = r"C:\Program Files\Wild OS\wild-guest.exe"
+# connection.log and this many before it (.1 is the newest): a failed launch
+# is often explained by the client before the one that ended.
+OLD_LOGS = 5
 AUTH_FAILED = ("LOGON_FAILURE", "AUTHENTICATION_FAILED", "ERRCONNECT_LOGON_FAILURE", "STATUS_LOGON_FAILURE",
                "ERRCONNECT_PASSWORD")
 
@@ -134,8 +137,9 @@ def resume_arguments(host, port, account, domain, drive=None):
     """A connection that brings back the windows already open in Windows'
     session, after a save to disk or a lost connection: Remote Desktop
     shows every window of the session it reconnects to. It asks for no
-    app (wild-guest's --start with nothing to start ends at once), so a
-    reconnect later on starts nothing again either."""
+    app (wild-guest's --start with nothing to start only stays as the
+    connection's keeper), so a reconnect later on starts nothing again
+    either. The agent also opens it ahead of the first app after a wake."""
     return arguments(host, port, account, domain, "Windows mode", "", [], drive=drive)
 
 
@@ -197,17 +201,18 @@ def forget_certificate(host, port, config_home=None):
         return False
 
 
-def loading_arguments(app_id, title, icon, reason="", program=""):
+def loading_arguments(app_id, title, icon, reason="", program="", launch_id="", stage=""):
     """wildos-rdp's window for the app being opened, before the connection's
     own arguments arrive on standard input. Nothing here is secret: an app
-    id, the app's name, its icon's name, why it may take a while and the
-    program in Windows whose first window becomes the app's window. Each
-    is one argument (no shell), kept to one line."""
+    id, the app's name, its icon's name, why it may take a while (only when
+    that is true), the program in Windows whose first window becomes the
+    app's window, the launch's id for both sides' logs, and the stage to
+    show first. Each is one argument (no shell), kept to one line."""
     def line(text):
         return "".join(" " if ch < " " or ord(ch) == 127 else ch for ch in str(text))
     out = []
-    for option, value in (("--app-id", app_id), ("--title", title), ("--icon", icon), ("--reason", reason),
-                          ("--program", program)):
+    for option, value in (("--launch-id", launch_id), ("--stage", stage), ("--app-id", app_id), ("--title", title),
+                          ("--icon", icon), ("--reason", reason), ("--program", program)):
         if value:
             out += [option, line(value)]
     return out
@@ -226,8 +231,11 @@ class Connection:
     # Where wildos-rdp is; tests point it elsewhere.
     native_client = NATIVE_CLIENT
 
-    def __init__(self, on_change, on_auth_failed, log_path, desktop=False):
+    def __init__(self, on_change, on_auth_failed, log_path, desktop=False, on_exit=None):
         self.proc = None
+        # Every end of the process, open or still waiting for its arguments:
+        # launches it was showing end with it.
+        self.on_exit = on_exit
         self.on_change = on_change
         self.on_auth_failed = on_auth_failed
         self.log_path = log_path
@@ -250,6 +258,9 @@ class Connection:
         # The connection before this one is kept beside it: when a launch
         # fails, the client that ended is usually the one that says why.
         if os.path.exists(self.log_path):
+            for n in range(OLD_LOGS - 1, 0, -1):
+                if os.path.exists(f"{self.log_path}.{n}"):
+                    os.replace(f"{self.log_path}.{n}", f"{self.log_path}.{n + 1}")
             os.replace(self.log_path, self.log_path + ".1")
         log = open(self.log_path, "wb")
         self.proc = subprocess.Popen(cmd, stdin=subprocess.PIPE, stdout=log, stderr=subprocess.STDOUT, env=env,
@@ -257,14 +268,15 @@ class Connection:
         log.close()
         GLib.child_watch_add(GLib.PRIORITY_DEFAULT, self.proc.pid, self._ended, self.proc)
 
-    def spawn(self, app_id="", title="", icon="", reason="", program="", env=None):
+    def spawn(self, app_id="", title="", icon="", reason="", program="", env=None, launch_id="", stage=""):
         """Starts wildos-rdp now, the app's window up at once, the
         connection's arguments to follow. False for the desktop, or when a
         client is already running."""
         if self.running or self.desktop:
             return False
         self.waiting = True
-        self._popen([self.native_client, *loading_arguments(app_id, title, icon, reason, program), "/args-from:stdin"], env)
+        self._popen([self.native_client, *loading_arguments(app_id, title, icon, reason, program, launch_id, stage),
+                     "/args-from:stdin"], env)
         return True
 
     def abandon(self):
@@ -294,6 +306,8 @@ class Connection:
         was_open = not self.waiting
         self.proc = None
         self.waiting = False
+        if self.on_exit:
+            self.on_exit()
         if not was_open:
             return
         failed = False
@@ -350,11 +364,12 @@ class RemoteApp:
     bus."""
 
     def __init__(self, bus, on_window=None, on_window_gone=None, on_loading=None, on_details=None, on_close_stalled=None,
-                 on_retry=None):
+                 on_retry=None, on_result=None, on_action=None, on_appeared=None):
         self.bus = bus
         name, path, iface = REMOTE_APP_BUS
         handlers = {"WindowAdded": on_window, "WindowRemoved": on_window_gone, "LoadingFinished": on_loading,
-                    "DetailsRequested": on_details, "CloseStalled": on_close_stalled, "RetryRequested": on_retry}
+                    "DetailsRequested": on_details, "CloseStalled": on_close_stalled, "RetryRequested": on_retry,
+                    "LaunchResult": on_result, "LaunchAction": on_action}
 
         def signal(conn, sender, obj, interface, member, params):
             handler = handlers.get(member)
@@ -362,14 +377,23 @@ class RemoteApp:
                 handler(*params.unpack())
 
         self.subscription = bus.signal_subscribe(name, iface, None, path, None, Gio.DBusSignalFlags.NONE, signal)
+        # A spawned wildos-rdp takes the name a moment after it starts, and
+        # whatever was sent before then never arrived.
+        self.watch = None
+        if on_appeared:
+            self.watch = Gio.bus_watch_name_on_connection(bus, name, Gio.BusNameWatcherFlags.NONE,
+                                                          lambda conn, n, owner: on_appeared(), None)
 
-    def call(self, method, signature, args, done=None):
+    def call(self, method, signature, args, done=None, failed=None):
         name, path, iface = REMOTE_APP_BUS
 
         def finished(conn, res):
             try:
                 value = conn.call_finish(res).unpack()
-            except GLib.Error:
+            except GLib.Error as e:
+                if failed:
+                    failed(e)
+                    return
                 value = None
             if done:
                 done(value[0] if value else None)
@@ -377,8 +401,37 @@ class RemoteApp:
         self.bus.call(name, path, iface, method, GLib.Variant(signature, args) if signature else None, None,
                       Gio.DBusCallFlags.NO_AUTO_START, 2000, None, finished)
 
-    def prepare(self, app_id, title, icon, program="", delay_ms=0, done=None):
-        self.call("Prepare", "(ssssu)", (app_id or "", title or "", icon or "", program or "", delay_ms), done)
+    def prepare(self, app_id, title, icon, program="", delay_ms=0, done=None, launch_id=""):
+        """The loading window, by launch id when wildos-rdp knows them; an
+        older wildos-rdp gets the plain Prepare."""
+        plain = (app_id or "", title or "", icon or "", program or "", delay_ms)
+        if not launch_id:
+            self.call("Prepare", "(ssssu)", plain, done)
+            return
+
+        def older(error):
+            if "UnknownMethod" in str(error) or "No such method" in str(error):
+                self.call("Prepare", "(ssssu)", plain, done)
+            elif done:
+                done(None)
+        self.call("PrepareLaunch", "(ssssus)", plain + (launch_id,), done, older)
+
+    def launch_stage(self, launch_id, stage, elapsed, remaining, expected, done=None):
+        """What stage a launch is at, for its loading window: seconds since
+        the click, seconds likely left (-1 unknown) and this PC's usual
+        seconds per stage. done(True) once wildos-rdp has it."""
+        self.call("LaunchStage", "(ssdda{sd})", (launch_id, stage, float(elapsed), float(remaining),
+                                                  {k: float(v) for k, v in (expected or {}).items()}), done,
+                  lambda e: done(None) if done else None)
+
+    def cancel_launch(self, launch_id):
+        if launch_id:
+            self.call("CancelLaunch", "(s)", (launch_id,), failed=lambda e: None)
+
+    def set_windows_state(self, state):
+        """running, paused or stopping: wildos-rdp only takes a silent
+        connection for a frozen one while Windows is running."""
+        self.call("SetWindowsState", "(s)", (state,), failed=lambda e: None)
 
     def update(self, token, stage="", reason="", percent=-1, progress=""):
         """Token 0 is the loading window the client was started with (spawn),

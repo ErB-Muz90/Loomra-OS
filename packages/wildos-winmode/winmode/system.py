@@ -30,6 +30,10 @@ XML = """
   <interface name="org.wildos.WindowsMode1.Host">
     <method name="Status"><arg type="s" direction="out"/></method>
     <method name="Wake"><arg type="s" direction="out"/></method>
+    <method name="WakeLaunch">
+      <arg name="launch" type="s" direction="in"/>
+      <arg type="s" direction="out"/>
+    </method>
     <method name="Prestart"><arg type="s" direction="out"/></method>
     <method name="Idle">
       <arg name="mode" type="s" direction="in"/>
@@ -120,6 +124,7 @@ XML = """
     <signal name="Changed"/>
     <signal name="WindowsChanged"><arg name="windows" type="s"/></signal>
     <signal name="UsbChanged"/>
+    <signal name="WakeStage"><arg name="info" type="s"/></signal>
   </interface>
 </node>
 """
@@ -164,6 +169,16 @@ UPDATE_CHECK_EVERY = 3600
 UPDATE_RESTART_DAYS = 7
 # A restart that installs updates can take a while to shut down.
 UPDATE_RESTART_WAIT = 900
+# log_boot_times: a minute after a cold start, once it has settled.
+BOOT_TIMES_AFTER = 60
+BOOT_TIMES_SCRIPT = r"""$boot = (Get-CimInstance Win32_OperatingSystem).LastBootUpTime
+function Since($pid_) { if ($pid_) { try { [math]::Round(((Get-Process -Id $pid_).StartTime - $boot).TotalSeconds, 1) } catch { '?' } } else { 'off' } }
+$ts = (Get-CimInstance Win32_Service -Filter "Name='TermService'")
+$qga = (Get-CimInstance Win32_Service -Filter "Name='QEMU-GA'")
+$console = @(Get-Process explorer -ErrorAction SilentlyContinue | Where-Object SessionId -ne 0 | Sort-Object StartTime | Select-Object -First 1)
+$c = if ($console) { [math]::Round(($console[0].StartTime - $boot).TotalSeconds, 1) } else { 'none' }
+"TermService $(Since $ts.ProcessId) ($($ts.StartMode)), guest agent $(Since $qga.ProcessId), first desktop $c"
+"""
 NEEDS_RESTART_SCRIPT = (
     r"$p = (Test-Path 'HKLM:\SOFTWARE\Microsoft\Windows\CurrentVersion\WindowsUpdate\Auto Update\RebootRequired') -or "
     r"(Test-Path 'HKLM:\SOFTWARE\Microsoft\Windows\CurrentVersion\Component Based Servicing\RebootPending'); "
@@ -382,6 +397,7 @@ class Service:
         self.export = dbusutil.Exported(bus, config.OBJECT_PATH, XML, config.HOST_INTERFACE, {
             "Status": (self.m_status, "s", False),
             "Wake": (self.m_wake, "s", True),
+            "WakeLaunch": (self.m_wake_launch, "s", True),
             "Prestart": (self.m_prestart, "s", True),
             "Idle": (self.m_idle, "s", True),
             "Power": (self.m_power, "s", True),
@@ -1670,6 +1686,20 @@ class Service:
                 time.sleep(0.2)
         return False
 
+    def log_boot_times(self):
+        """Once, a minute after Windows started from off: when it booted,
+        when Remote Desktop's service and the guest agent started, and when
+        the console signed in, in seconds from the boot. Remote Desktop
+        answers about 14 s after the guest agent on every cold start; this
+        says where that goes before anything is changed for it."""
+        if virsh.state(self.domain) != "running":
+            return
+        try:
+            code, out, err = qga.powershell(self.domain, BOOT_TIMES_SCRIPT, 60)
+            log("Windows' cold start, seconds from boot:", (out or err).strip()[-300:] or code)
+        except (virsh.VirshError, TimeoutError, ValueError, KeyError) as e:
+            log("Windows' cold start times:", e)
+
     def set_cpu_weight(self, weight):
         """Windows' share of the processor when it competes with the desktop
         (cgroup weight; 100 is everyone's default). Starting ahead of time
@@ -1677,21 +1707,35 @@ class Service:
         only matters when the desktop is busy too, so an idle laptop let a
         background boot run every core flat out and the fans with it."""
         quota = -1 if weight >= 100 else BACKGROUND_CORES * 100000
+        self.cpu_weight_full = weight >= 100
         virsh.run("schedinfo", self.domain, "--live", f"cpu_shares={weight}", "global_period=100000",
                   f"global_quota={quota}", check=False, timeout=10)
 
-    def wake(self, background=False):
+    def wake(self, background=False, progress=None):
         """Gets the guest running and ready for a RemoteApp connection:
         resume, restore or boot, then the clock, the guest agent and
         Remote Desktop (brief 5.6, Resume). In the background (started ahead
         of time) it boots with a small share of the processor, so the
-        desktop that has just started is not slowed by it."""
+        desktop that has just started is not slowed by it.
+
+        progress(stage, seconds, came_from), from this thread, as each
+        stage begins: the loading window says what is really happening
+        while a cold start takes its minute, not only once it is over."""
         t0 = time.monotonic()
         self.last_wake = t0
         st = virsh.state(self.domain)
         came_from = {"running": "running", "paused": "paused", "saved": "saved", "shut off": "stopped"}.get(st, st)
         if st == "":
             raise RuntimeError("Windows mode isn't set up on this PC")
+
+        def stage(name):
+            if progress:
+                try:
+                    progress(name, round(time.monotonic() - t0, 2), came_from)
+                except Exception as e:
+                    log("wake stage:", e)
+        if st != "running":
+            stage("starting")
         if st == "saved" and self.state.get("existing"):
             # Never made by Windows mode for the person's own Windows: its
             # partition may have changed since, so it starts afresh.
@@ -1745,18 +1789,25 @@ class Service:
             if not qga.wait(self.domain, 30 if st != "shut off" else 240):
                 raise RuntimeError("Windows didn't respond after starting")
             stages["guest_agent"] = round(time.monotonic() - t0, 2)
+            stage("preparing")
             try:
                 qga.set_time(self.domain)
             except (virsh.VirshError, ValueError, KeyError) as e:
                 log("guest-set-time:", e)
             if st == "saved":
                 self.reopen_guest_channel()
+            stages["clock"] = round(time.monotonic() - t0, 2)
+        stage("signing_in")
         if not self.wait_rdp(30 if st != "shut off" else 240):
             raise RuntimeError("Windows isn't accepting the connection")
         stages["remote_desktop"] = round(time.monotonic() - t0, 2)
         if st == "shut off" and self.state.get("existing"):
             self.sign_out_console()
             stages["console_signed_out"] = round(time.monotonic() - t0, 2)
+        if st == "shut off":
+            # Off the launch's path: what the cold start spent its time on
+            # inside Windows, for the Remote Desktop readiness question.
+            GLib.timeout_add_seconds(BOOT_TIMES_AFTER, lambda: (dbusutil.in_thread(self.log_boot_times), False)[1])
         return {"ok": True, "from": came_from, "seconds": round(time.monotonic() - t0, 2), "resume_seconds": round(resumed, 2),
                 "stages": stages}
 
@@ -1867,6 +1918,14 @@ class Service:
         return json.dumps(self.status())
 
     def m_wake(self, sender, defer):
+        return self.m_wake_launch(sender, "", defer=defer)
+
+    def m_wake_launch(self, sender, launch, defer):
+        """Wake for a launch the agent names: WakeStage carries its id, so
+        the agent can tell the loading window of that launch which stage
+        Windows is at as it gets there."""
+        arrived = time.monotonic()
+        launch = launch if isinstance(launch, str) and re.fullmatch(r"[0-9a-f]{1,32}", launch or "") else ""
         if self.state.get("setting_up"):
             # Setup owns the virtual PC until it finishes; a Windows app
             # opened meanwhile would otherwise get "couldn't start".
@@ -1883,24 +1942,41 @@ class Service:
             # The agent opens its connection next; the hold stays a little
             # longer so the guest is not paused in between.
             GLib.timeout_add_seconds(20, lambda: (self.release_launch(), False)[1])
-            self.refresh()
             if isinstance(result, Exception):
+                self.refresh()
+                log(f"wake failed{' launch=' + launch if launch else ''}:", result)
                 defer.done(json.dumps({"ok": False, "error": str(result)}))
-            else:
-                self.state["last"] = {"action": "wake", "seconds": result["seconds"], "from": result["from"], "at": int(time.time())}
-                self.note_timing(result)
-                self.save_state()
-                defer.done(json.dumps(result))
+                return
+            # Answered before refresh(), which asks virsh again: the launch
+            # waits for nothing it doesn't need.
+            result["queued"] = round(result.pop("_queued", 0.0), 2)
+            defer.done(json.dumps(result))
+            self.state["last"] = {"action": "wake", "seconds": result["seconds"], "from": result["from"], "at": int(time.time())}
+            self.note_timing(result)
+            self.save_state()
+            if launch or result["seconds"] > 1 or result["queued"] > 0.5:
+                log(f"woke{' launch=' + launch if launch else ''} from {result['from']} in {result['seconds']} s "
+                    f"(waited {result['queued']} s first)", json.dumps(result.get("stages") or {}))
+            self.refresh()
+
+        def progress(stage, seconds, came_from):
+            info = json.dumps({"launch": launch, "stage": stage, "seconds": seconds, "from": came_from})
+            GLib.idle_add(lambda: (self.export.emit("WakeStage", "(s)", info), False)[1])
 
         def work():
             # A pause or save already under way finishes first.
             while self.busy_action:
                 time.sleep(0.1)
             # Someone is waiting now: a boot started ahead of time gets the
-            # whole processor again.
-            if virsh.state(self.domain) == "running":
+            # whole processor again (one virsh call, so only when it may not
+            # have it).
+            if not self.cpu_weight_full and virsh.state(self.domain) == "running":
                 self.set_cpu_weight(100)
-            return self.wake()
+            result = self.wake(progress=progress)
+            # From the call's arrival to the wake's own start: a busy main
+            # loop, a pause finishing, the processor share.
+            result["_queued"] = time.monotonic() - arrived - result["seconds"]
+            return result
 
         dbusutil.in_thread(work, done=finished)
         return defer
