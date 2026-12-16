@@ -22639,14 +22639,6 @@
             <translation>กราฟิกสำหรับ Windows</translation>
         </message>
         <message>
-            <source>Off. Windows draws on the processor.</source>
-            <translation>ปิด Windows ใช้โปรเซสเซอร์ในการแสดงผล</translation>
-        </message>
-        <message>
-            <source>Windows gets it after this PC restarts.</source>
-            <translation>Windows จะได้ใช้หลังจากพีซีเครื่องนี้รีสตาร์ต</translation>
-        </message>
-        <message>
             <source>Windows has a share of the built-in graphics.</source>
             <translation>Windows ได้ใช้กราฟิกในตัวร่วมกัน</translation>
         </message>
@@ -22663,16 +22655,100 @@
             <translation>Windows จะได้ใช้ %1 เมื่อเริ่มครั้งถัดไป เมื่อไม่มีแอป Windows เปิดอยู่</translation>
         </message>
         <message>
-            <source>Nothing is shared automatically on this PC. Choose a graphics device Wild OS isn't using to give it to Windows.</source>
-            <translation>พีซีเครื่องนี้ไม่ได้แชร์อะไรโดยอัตโนมัติ เลือกอุปกรณ์กราฟิกที่ Wild OS ไม่ได้ใช้เพื่อมอบให้ Windows</translation>
-        </message>
-        <message>
             <source>This PC has no graphics Windows can share, so Windows draws on the processor.</source>
             <translation>พีซีเครื่องนี้ไม่มีกราฟิกที่แชร์ให้ Windows ได้ Windows จึงใช้โปรเซสเซอร์ในการแสดงผล</translation>
         </message>
         <message>
             <source>Give Windows the %1</source>
             <translation>มอบ %1 ให้ Windows</translation>
+        </message>
+        <message>
+            <source>None</source>
+            <translation>ไม่มี</translation>
+        </message>
+        <message>
+            <source>Give Windows a share of the %1</source>
+            <translation>แบ่ง %1 ส่วนหนึ่งให้ Windows</translation>
+        </message>
+        <message>
+            <source>%1 (needs a restart)</source>
+            <translation>%1 (ต้องเริ่มระบบใหม่)</translation>
+        </message>
+        <message>
+            <source>%1 (not available)</source>
+            <translation>%1 (ไม่พร้อมใช้งาน)</translation>
+        </message>
+        <message>
+            <source>It shows your screens.</source>
+            <translation>อุปกรณ์นี้แสดงผลหน้าจอของคุณ</translation>
+        </message>
+        <message>
+            <source>This PC starts up on it.</source>
+            <translation>พีซีเครื่องนี้เริ่มระบบด้วยอุปกรณ์นี้</translation>
+        </message>
+        <message>
+            <source>Wild OS needs it, as this PC has no other graphics.</source>
+            <translation>Wild OS ต้องใช้อุปกรณ์นี้ เพราะพีซีเครื่องนี้ไม่มีกราฟิกอื่น</translation>
+        </message>
+        <message>
+            <source>It shares its IOMMU group with other devices.</source>
+            <translation>อุปกรณ์นี้อยู่ในกลุ่ม IOMMU เดียวกับอุปกรณ์อื่น</translation>
+        </message>
+        <message>
+            <source>This PC needs 15 GB of memory or more.</source>
+            <translation>พีซีเครื่องนี้ต้องมีหน่วยความจำ 15 GB ขึ้นไป</translation>
+        </message>
+        <message>
+            <source>The IOMMU is off in this PC's firmware settings.</source>
+            <translation>IOMMU ปิดอยู่ในการตั้งค่าเฟิร์มแวร์ของพีซีเครื่องนี้</translation>
+        </message>
+        <message>
+            <source>This generation of Intel graphics can't keep a share apart from Wild OS.</source>
+            <translation>กราฟิก Intel รุ่นนี้แยกส่วนที่แบ่งออกไปให้อยู่ห่างจาก Wild OS ไม่ได้</translation>
+        </message>
+        <message>
+            <source>This graphics can't be split into shares.</source>
+            <translation>กราฟิกนี้แบ่งเป็นส่วนๆ ไม่ได้</translation>
+        </message>
+        <message>
+            <source>It stopped working properly with Windows before.</source>
+            <translation>ก่อนหน้านี้อุปกรณ์นี้ทำงานกับ Windows ได้ไม่ถูกต้อง</translation>
+        </message>
+        <message>
+            <source>It isn't on this PC now.</source>
+            <translation>ตอนนี้ไม่มีอยู่ในพีซีเครื่องนี้</translation>
+        </message>
+        <message>
+            <source>Intel graphics switches to its newer driver.</source>
+            <translation>กราฟิก Intel จะเปลี่ยนไปใช้ไดรเวอร์ที่ใหม่กว่า</translation>
+        </message>
+        <message>
+            <source>Wild OS includes the built-in graphics in the IOMMU.</source>
+            <translation>Wild OS รวมกราฟิกในตัวไว้ใน IOMMU</translation>
+        </message>
+        <message>
+            <source>Needs a restart. %1</source>
+            <translation>ต้องเริ่มระบบใหม่ %1</translation>
+        </message>
+        <message>
+            <source>Automatic gives Windows a share of the %1 after this PC restarts.</source>
+            <translation>อัตโนมัติจะแบ่ง %1 ส่วนหนึ่งให้ Windows หลังจากพีซีเครื่องนี้เริ่มระบบใหม่</translation>
+        </message>
+        <message>
+            <source>Automatic gives Windows a share of the %1.</source>
+            <translation>อัตโนมัติจะแบ่ง %1 ส่วนหนึ่งให้ Windows</translation>
+        </message>
+        <message>
+            <source>%1 isn't possible. %2</source>
+            <translation>%1 ทำไม่ได้ %2</translation>
+        </message>
+        <message>
+            <source>None. Windows draws on the processor.</source>
+            <translation>ไม่มี Windows ใช้โปรเซสเซอร์ในการแสดงผล</translation>
+        </message>
+        <message>
+            <source>Automatic gives Windows nothing on this PC. Choose "%1" instead.</source>
+            <translation>อัตโนมัติจะไม่ให้อะไรกับ Windows บนพีซีเครื่องนี้ ให้เลือก "%1" แทน</translation>
         </message>
     </context>
     <context>

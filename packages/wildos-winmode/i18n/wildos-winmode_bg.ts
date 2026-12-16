@@ -434,87 +434,171 @@
         </message>
         <message>
             <source>Windows</source>
-            <translation type="unfinished" />
+            <translation>Windows</translation>
         </message>
         <message>
             <source>The Windows on this PC is hibernated. Start it, choose Restart, then come back to use it here.</source>
-            <translation type="unfinished" />
+            <translation>Windows на този компютър е в хибернация. Стартирайте го, изберете „Рестартиране“ и после се върнете, за да го използвате тук.</translation>
         </message>
         <message>
             <source>The Windows on this PC is Windows Home, which can't show its apps here. A new copy can.</source>
-            <translation type="unfinished" />
+            <translation>Windows на този компютър е Windows Home, който не може да показва приложенията си тук. Новото копие може.</translation>
         </message>
         <message>
             <source>Your apps, files and settings, as they are. Its drive is Windows' own while Windows runs, and comes back to Wild OS when it shuts down.</source>
-            <translation type="unfinished" />
+            <translation>Вашите приложения, файлове и настройки, както са. Дискът му е само на Windows, докато Windows работи, и се връща към Wild OS, когато Windows се изключи.</translation>
         </message>
         <message>
             <source>A new copy just for Windows mode. Or use the Windows on this PC, with your apps and settings.</source>
-            <translation type="unfinished" />
+            <translation>Ново копие само за режим Windows. Или използвайте Windows на този компютър с вашите приложения и настройки.</translation>
         </message>
         <message>
             <source>A new copy</source>
-            <translation type="unfinished" />
+            <translation>Ново копие</translation>
         </message>
         <message>
             <source>The Windows on this PC</source>
-            <translation type="unfinished" />
+            <translation>Windows на този компютър</translation>
         </message>
         <message>
             <source>Your Windows account</source>
-            <translation type="unfinished" />
+            <translation>Вашият акаунт в Windows</translation>
         </message>
         <message>
             <source>Windows apps open as this account</source>
-            <translation type="unfinished" />
+            <translation>Приложенията за Windows се отварят с този акаунт</translation>
         </message>
         <message>
             <source>Password for %1</source>
-            <translation type="unfinished" />
+            <translation>Парола за %1</translation>
         </message>
         <message>
             <source>Windows password</source>
-            <translation type="unfinished" />
+            <translation>Парола за Windows</translation>
         </message>
         <message>
             <source>Intel built-in graphics</source>
-            <translation type="unfinished" />
+            <translation>Вградена графика Intel</translation>
         </message>
         <message>
             <source>graphics card</source>
-            <translation type="unfinished" />
+            <translation>графичната карта</translation>
         </message>
         <message>
             <source>Graphics for Windows</source>
-            <translation type="unfinished" />
+            <translation>Графика за Windows</translation>
         </message>
         <message>
             <source>Windows draws on the processor, as without a graphics device.</source>
-            <translation type="unfinished" />
+            <translation>Windows рисува с процесора, както без графично устройство.</translation>
         </message>
         <message>
             <source>Faster for 3D and design apps. Wild OS can't use that graphics device while Windows has it, and Windows shuts down instead of saving to disk.</source>
-            <translation type="unfinished" />
+            <translation>По-бързо за 3D и приложения за дизайн. Wild OS не може да използва това графично устройство, докато е при Windows, а Windows се изключва, вместо да записва на диска.</translation>
         </message>
         <message>
             <source>Windows gets a share of the built-in graphics, for smoother apps at almost no cost to Wild OS.</source>
-            <translation type="unfinished" />
-        </message>
-        <message>
-            <source>Nothing is shared automatically on this PC. Choose a graphics device Wild OS isn't using to give it to Windows.</source>
-            <translation type="unfinished" />
+            <translation>Windows получава дял от вградената графика, за по-плавни приложения почти без цена за Wild OS.</translation>
         </message>
         <message>
             <source>Give Windows the %1</source>
-            <translation type="unfinished" />
+            <translation>Даване на %1 на Windows</translation>
         </message>
         <message>
             <source>Your Microsoft account's password, not your PIN. Leave it empty if Windows signs you in without one. Windows mode never changes it.</source>
-            <translation type="unfinished" />
+            <translation>Паролата за акаунта ви в Microsoft, не PIN кодът. Оставете я празна, ако Windows ви вписва без парола. Режим Windows никога не я променя.</translation>
         </message>
         <message>
             <source>The one you sign in to Windows with. Leave it empty if Windows signs you in without one. Windows mode never changes it.</source>
-            <translation type="unfinished" />
+            <translation>Паролата, с която влизате в Windows. Оставете я празна, ако Windows ви вписва без парола. Режим Windows никога не я променя.</translation>
+        </message>
+        <message>
+            <source>None</source>
+            <translation>Няма</translation>
+        </message>
+        <message>
+            <source>Give Windows a share of the %1</source>
+            <translation>Даване на дял от %1 на Windows</translation>
+        </message>
+        <message>
+            <source>%1 (needs a restart)</source>
+            <translation>%1 (изисква рестартиране)</translation>
+        </message>
+        <message>
+            <source>%1 (not available)</source>
+            <translation>%1 (не е налично)</translation>
+        </message>
+        <message>
+            <source>It shows your screens.</source>
+            <translation>Показва екраните ви.</translation>
+        </message>
+        <message>
+            <source>This PC starts up on it.</source>
+            <translation>Този компютър стартира с него.</translation>
+        </message>
+        <message>
+            <source>Wild OS needs it, as this PC has no other graphics.</source>
+            <translation>Wild OS се нуждае от него, тъй като този компютър няма друга графика.</translation>
+        </message>
+        <message>
+            <source>It shares its IOMMU group with other devices.</source>
+            <translation>Споделя своята IOMMU група с други устройства.</translation>
+        </message>
+        <message>
+            <source>This PC needs 15 GB of memory or more.</source>
+            <translation>Този компютър трябва да има 15 GB памет или повече.</translation>
+        </message>
+        <message>
+            <source>The IOMMU is off in this PC's firmware settings.</source>
+            <translation>IOMMU е изключен в настройките на фърмуера на този компютър.</translation>
+        </message>
+        <message>
+            <source>This generation of Intel graphics can't keep a share apart from Wild OS.</source>
+            <translation>Това поколение графика Intel не може да държи дял отделно от Wild OS.</translation>
+        </message>
+        <message>
+            <source>This graphics can't be split into shares.</source>
+            <translation>Тази графика не може да се раздели на дялове.</translation>
+        </message>
+        <message>
+            <source>It stopped working properly with Windows before.</source>
+            <translation>Преди е спряло да работи правилно с Windows.</translation>
+        </message>
+        <message>
+            <source>It isn't on this PC now.</source>
+            <translation>В момента не е на този компютър.</translation>
+        </message>
+        <message>
+            <source>Intel graphics switches to its newer driver.</source>
+            <translation>Графиката Intel преминава към по-новия си драйвер.</translation>
+        </message>
+        <message>
+            <source>Wild OS includes the built-in graphics in the IOMMU.</source>
+            <translation>Wild OS включва вградената графика в IOMMU.</translation>
+        </message>
+        <message>
+            <source>Needs a restart. %1</source>
+            <translation>Изисква рестартиране. %1</translation>
+        </message>
+        <message>
+            <source>%1 isn't possible. %2</source>
+            <translation>„%1“ не е възможно. %2</translation>
+        </message>
+        <message>
+            <source>Automatic gives Windows a share of the %1 after this PC restarts.</source>
+            <translation>Автоматичният избор дава на Windows дял от %1, след като компютърът се рестартира.</translation>
+        </message>
+        <message>
+            <source>Automatic gives Windows a share of the %1.</source>
+            <translation>Автоматичният избор дава на Windows дял от %1.</translation>
+        </message>
+        <message>
+            <source>This PC has no graphics Windows can share, so Windows draws on the processor.</source>
+            <translation>Този компютър няма графика, която Windows може да сподели, затова Windows рисува с процесора.</translation>
+        </message>
+        <message>
+            <source>Automatic gives Windows nothing on this PC. Choose "%1" instead.</source>
+            <translation>Автоматично не дава нищо на Windows на този компютър. Изберете „%1“.</translation>
         </message>
     </context>
     <context>
@@ -1466,6 +1550,14 @@
         <message>
             <source>Installing now. Word and the others appear in Start when it's done.</source>
             <translation>Инсталира се. Word и останалите ще се появят в „Старт“, когато приключи.</translation>
+        </message>
+        <message>
+            <source>Some of the parts Windows mode runs on can't be installed on this PC. Send it with Report a problem so we can put it right.</source>
+            <translation>Някои от частите, върху които работи режим Windows, не могат да се инсталират на този компютър. Изпратете това чрез „Съобщаване за проблем“, за да го оправим.</translation>
+        </message>
+        <message>
+            <source>Checking it against Microsoft's signature, %1%</source>
+            <translation>Проверка спрямо подписа на Microsoft, %1%</translation>
         </message>
     </context>
 </TS>

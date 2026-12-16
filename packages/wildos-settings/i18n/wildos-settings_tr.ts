@@ -22639,14 +22639,6 @@
             <translation>Windows için grafik</translation>
         </message>
         <message>
-            <source>Off. Windows draws on the processor.</source>
-            <translation>Kapalı. Windows işlemciyle çizer.</translation>
-        </message>
-        <message>
-            <source>Windows gets it after this PC restarts.</source>
-            <translation>Windows bunu bu bilgisayar yeniden başladıktan sonra alır.</translation>
-        </message>
-        <message>
             <source>Windows has a share of the built-in graphics.</source>
             <translation>Windows'un yerleşik grafikten bir payı var.</translation>
         </message>
@@ -22663,16 +22655,100 @@
             <translation>Hiçbir Windows uygulaması açık değilken Windows bir sonraki başlayışında şunu alır: %1.</translation>
         </message>
         <message>
-            <source>Nothing is shared automatically on this PC. Choose a graphics device Wild OS isn't using to give it to Windows.</source>
-            <translation>Bu bilgisayarda hiçbir şey otomatik olarak paylaşılmaz. Windows'a vermek için Wild OS'un kullanmadığı bir grafik aygıtı seçin.</translation>
-        </message>
-        <message>
             <source>This PC has no graphics Windows can share, so Windows draws on the processor.</source>
             <translation>Bu bilgisayarda Windows'un paylaşabileceği grafik yok, bu yüzden Windows işlemciyle çizer.</translation>
         </message>
         <message>
             <source>Give Windows the %1</source>
             <translation>Windows'a ver: %1</translation>
+        </message>
+        <message>
+            <source>None</source>
+            <translation>Yok</translation>
+        </message>
+        <message>
+            <source>Give Windows a share of the %1</source>
+            <translation>Windows'a pay ver: %1</translation>
+        </message>
+        <message>
+            <source>%1 (needs a restart)</source>
+            <translation>%1 (yeniden başlatma gerekir)</translation>
+        </message>
+        <message>
+            <source>%1 (not available)</source>
+            <translation>%1 (kullanılamıyor)</translation>
+        </message>
+        <message>
+            <source>It shows your screens.</source>
+            <translation>Ekranlarınızı o gösteriyor.</translation>
+        </message>
+        <message>
+            <source>This PC starts up on it.</source>
+            <translation>Bu bilgisayar onunla açılıyor.</translation>
+        </message>
+        <message>
+            <source>Wild OS needs it, as this PC has no other graphics.</source>
+            <translation>Bu bilgisayarda başka grafik olmadığı için Wild OS'un ona ihtiyacı var.</translation>
+        </message>
+        <message>
+            <source>It shares its IOMMU group with other devices.</source>
+            <translation>IOMMU grubunu başka aygıtlarla paylaşıyor.</translation>
+        </message>
+        <message>
+            <source>This PC needs 15 GB of memory or more.</source>
+            <translation>Bu bilgisayarda 15 GB veya daha fazla bellek olmalı.</translation>
+        </message>
+        <message>
+            <source>The IOMMU is off in this PC's firmware settings.</source>
+            <translation>IOMMU, bu bilgisayarın üretici yazılımı ayarlarında kapalı.</translation>
+        </message>
+        <message>
+            <source>This generation of Intel graphics can't keep a share apart from Wild OS.</source>
+            <translation>Bu nesil Intel grafik, bir payı Wild OS'tan ayrı tutamaz.</translation>
+        </message>
+        <message>
+            <source>This graphics can't be split into shares.</source>
+            <translation>Bu grafik paylara bölünemez.</translation>
+        </message>
+        <message>
+            <source>It stopped working properly with Windows before.</source>
+            <translation>Daha önce Windows ile düzgün çalışmayı bıraktı.</translation>
+        </message>
+        <message>
+            <source>It isn't on this PC now.</source>
+            <translation>Şu anda bu bilgisayarda değil.</translation>
+        </message>
+        <message>
+            <source>Intel graphics switches to its newer driver.</source>
+            <translation>Intel grafik daha yeni sürücüsüne geçer.</translation>
+        </message>
+        <message>
+            <source>Wild OS includes the built-in graphics in the IOMMU.</source>
+            <translation>Wild OS, yerleşik grafiği IOMMU'ya dahil eder.</translation>
+        </message>
+        <message>
+            <source>Needs a restart. %1</source>
+            <translation>Yeniden başlatma gerekir. %1</translation>
+        </message>
+        <message>
+            <source>Automatic gives Windows a share of the %1 after this PC restarts.</source>
+            <translation>Otomatik seçeneği, bu bilgisayar yeniden başladıktan sonra Windows'a %1 kaynağından bir pay verir.</translation>
+        </message>
+        <message>
+            <source>Automatic gives Windows a share of the %1.</source>
+            <translation>Otomatik seçeneği Windows'a %1 kaynağından bir pay verir.</translation>
+        </message>
+        <message>
+            <source>%1 isn't possible. %2</source>
+            <translation>%1 mümkün değil. %2</translation>
+        </message>
+        <message>
+            <source>None. Windows draws on the processor.</source>
+            <translation>Yok. Windows işlemciyle çizer.</translation>
+        </message>
+        <message>
+            <source>Automatic gives Windows nothing on this PC. Choose "%1" instead.</source>
+            <translation>Otomatik, bu bilgisayarda Windows'a hiçbir şey vermez. Bunun yerine "%1" seçeneğini seçin.</translation>
         </message>
     </context>
     <context>

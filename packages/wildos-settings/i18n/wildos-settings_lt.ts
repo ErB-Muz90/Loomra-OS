@@ -22662,19 +22662,11 @@
         </message>
         <message>
             <source>graphics card</source>
-            <translation>vaizdo plokštę</translation>
+            <translation>Vaizdo plokštė</translation>
         </message>
         <message>
             <source>Graphics for Windows</source>
             <translation>Grafika „Windows“</translation>
-        </message>
-        <message>
-            <source>Off. Windows draws on the processor.</source>
-            <translation>Išjungta. „Windows“ piešia procesoriumi.</translation>
-        </message>
-        <message>
-            <source>Windows gets it after this PC restarts.</source>
-            <translation>„Windows“ ją gaus, kai šis kompiuteris bus paleistas iš naujo.</translation>
         </message>
         <message>
             <source>Windows has a share of the built-in graphics.</source>
@@ -22693,16 +22685,100 @@
             <translation>„Windows“ gaus %1 kitą kartą pasileidusi, kai nebus atidaryta jokia „Windows“ programa.</translation>
         </message>
         <message>
-            <source>Nothing is shared automatically on this PC. Choose a graphics device Wild OS isn't using to give it to Windows.</source>
-            <translation>Šiame kompiuteryje niekas nebendrinama automatiškai. Pasirinkite grafikos įrenginį, kurio Wild OS nenaudoja, kad jį atiduotumėte „Windows“.</translation>
-        </message>
-        <message>
             <source>This PC has no graphics Windows can share, so Windows draws on the processor.</source>
             <translation>Šiame kompiuteryje nėra grafikos, kurią „Windows“ galėtų bendrinti, todėl „Windows“ piešia procesoriumi.</translation>
         </message>
         <message>
             <source>Give Windows the %1</source>
-            <translation>Atiduoti „Windows“ %1</translation>
+            <translation>Atiduoti „Windows“: %1</translation>
+        </message>
+        <message>
+            <source>None</source>
+            <translation>Nėra</translation>
+        </message>
+        <message>
+            <source>Give Windows a share of the %1</source>
+            <translation>Atiduoti „Windows“ dalį: %1</translation>
+        </message>
+        <message>
+            <source>%1 (needs a restart)</source>
+            <translation>%1 (reikia paleisti iš naujo)</translation>
+        </message>
+        <message>
+            <source>%1 (not available)</source>
+            <translation>%1 (nepasiekiama)</translation>
+        </message>
+        <message>
+            <source>It shows your screens.</source>
+            <translation>Jis rodo jūsų ekranus.</translation>
+        </message>
+        <message>
+            <source>This PC starts up on it.</source>
+            <translation>Šis kompiuteris paleidžiamas naudojant jį.</translation>
+        </message>
+        <message>
+            <source>Wild OS needs it, as this PC has no other graphics.</source>
+            <translation>Jo reikia Wild OS, nes šiame kompiuteryje nėra kitos grafikos.</translation>
+        </message>
+        <message>
+            <source>It shares its IOMMU group with other devices.</source>
+            <translation>Jis dalijasi savo IOMMU grupe su kitais įrenginiais.</translation>
+        </message>
+        <message>
+            <source>This PC needs 15 GB of memory or more.</source>
+            <translation>Šiam kompiuteriui reikia 15 GB ar daugiau atminties.</translation>
+        </message>
+        <message>
+            <source>The IOMMU is off in this PC's firmware settings.</source>
+            <translation>IOMMU išjungtas šio kompiuterio programinės aparatinės įrangos nustatymuose.</translation>
+        </message>
+        <message>
+            <source>This generation of Intel graphics can't keep a share apart from Wild OS.</source>
+            <translation>Šios kartos Intel grafika negali laikyti dalies atskirai nuo Wild OS.</translation>
+        </message>
+        <message>
+            <source>This graphics can't be split into shares.</source>
+            <translation>Šios grafikos negalima padalyti į dalis.</translation>
+        </message>
+        <message>
+            <source>It stopped working properly with Windows before.</source>
+            <translation>Anksčiau jis nustojo tinkamai veikti su „Windows“.</translation>
+        </message>
+        <message>
+            <source>It isn't on this PC now.</source>
+            <translation>Šiuo metu jo nėra šiame kompiuteryje.</translation>
+        </message>
+        <message>
+            <source>Intel graphics switches to its newer driver.</source>
+            <translation>Intel grafika pereina prie naujesnės tvarkyklės.</translation>
+        </message>
+        <message>
+            <source>Wild OS includes the built-in graphics in the IOMMU.</source>
+            <translation>Wild OS įtraukia integruotą grafiką į IOMMU.</translation>
+        </message>
+        <message>
+            <source>Needs a restart. %1</source>
+            <translation>Reikia paleisti iš naujo. %1</translation>
+        </message>
+        <message>
+            <source>Automatic gives Windows a share of the %1 after this PC restarts.</source>
+            <translation>Parinktis „Automatinis“, paleidus šį kompiuterį iš naujo, atiduoda „Windows“ dalį įrenginio %1.</translation>
+        </message>
+        <message>
+            <source>Automatic gives Windows a share of the %1.</source>
+            <translation>Parinktis „Automatinis“ atiduoda „Windows“ dalį įrenginio %1.</translation>
+        </message>
+        <message>
+            <source>%1 isn't possible. %2</source>
+            <translation>Negalima: %1. %2</translation>
+        </message>
+        <message>
+            <source>None. Windows draws on the processor.</source>
+            <translation>Nėra. „Windows“ piešia procesoriumi.</translation>
+        </message>
+        <message>
+            <source>Automatic gives Windows nothing on this PC. Choose "%1" instead.</source>
+            <translation>Automatinis šiame kompiuteryje Windows nieko neskiria. Vietoj to pasirinkite „%1“.</translation>
         </message>
     </context>
     <context>

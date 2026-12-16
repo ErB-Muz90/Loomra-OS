@@ -434,87 +434,171 @@
         </message>
         <message>
             <source>Windows</source>
-            <translation type="unfinished" />
+            <translation>Windows</translation>
         </message>
         <message>
             <source>The Windows on this PC is hibernated. Start it, choose Restart, then come back to use it here.</source>
-            <translation type="unfinished" />
+            <translation>A számítógépen lévő Windows hibernált állapotban van. Indítsa el, válassza az Újraindítás lehetőséget, majd térjen vissza, hogy itt használhassa.</translation>
         </message>
         <message>
             <source>The Windows on this PC is Windows Home, which can't show its apps here. A new copy can.</source>
-            <translation type="unfinished" />
+            <translation>A számítógépen lévő Windows egy Windows Home, amely itt nem tudja megjeleníteni az alkalmazásait. Egy új példány igen.</translation>
         </message>
         <message>
             <source>Your apps, files and settings, as they are. Its drive is Windows' own while Windows runs, and comes back to Wild OS when it shuts down.</source>
-            <translation type="unfinished" />
+            <translation>Az alkalmazásai, fájljai és beállításai, úgy, ahogy vannak. A meghajtója a Windowsé, amíg a Windows fut, és leállításkor visszakerül a Wild OS-hez.</translation>
         </message>
         <message>
             <source>A new copy just for Windows mode. Or use the Windows on this PC, with your apps and settings.</source>
-            <translation type="unfinished" />
+            <translation>Új példány csak a Windows-módhoz. Vagy használja a számítógépen lévő Windowst az alkalmazásaival és beállításaival.</translation>
         </message>
         <message>
             <source>A new copy</source>
-            <translation type="unfinished" />
+            <translation>Új példány</translation>
         </message>
         <message>
             <source>The Windows on this PC</source>
-            <translation type="unfinished" />
+            <translation>A számítógépen lévő Windows</translation>
         </message>
         <message>
             <source>Your Windows account</source>
-            <translation type="unfinished" />
+            <translation>Windows-fiókja</translation>
         </message>
         <message>
             <source>Windows apps open as this account</source>
-            <translation type="unfinished" />
+            <translation>A Windows-alkalmazások ezzel a fiókkal nyílnak meg</translation>
         </message>
         <message>
             <source>Password for %1</source>
-            <translation type="unfinished" />
+            <translation>%1 jelszava</translation>
         </message>
         <message>
             <source>Windows password</source>
-            <translation type="unfinished" />
+            <translation>Windows-jelszó</translation>
         </message>
         <message>
             <source>Intel built-in graphics</source>
-            <translation type="unfinished" />
+            <translation>Intel beépített grafikus vezérlő</translation>
         </message>
         <message>
             <source>graphics card</source>
-            <translation type="unfinished" />
+            <translation>videokártya</translation>
         </message>
         <message>
             <source>Graphics for Windows</source>
-            <translation type="unfinished" />
+            <translation>Grafika a Windowsnak</translation>
         </message>
         <message>
             <source>Windows draws on the processor, as without a graphics device.</source>
-            <translation type="unfinished" />
+            <translation>A Windows a processzorral rajzol, mintha nem lenne grafikus eszköz.</translation>
         </message>
         <message>
             <source>Faster for 3D and design apps. Wild OS can't use that graphics device while Windows has it, and Windows shuts down instead of saving to disk.</source>
-            <translation type="unfinished" />
+            <translation>Gyorsabb 3D- és tervezőalkalmazásokhoz. A Wild OS nem használhatja ezt a grafikus eszközt, amíg a Windowsnál van, és a Windows lemezre mentés helyett leáll.</translation>
         </message>
         <message>
             <source>Windows gets a share of the built-in graphics, for smoother apps at almost no cost to Wild OS.</source>
-            <translation type="unfinished" />
-        </message>
-        <message>
-            <source>Nothing is shared automatically on this PC. Choose a graphics device Wild OS isn't using to give it to Windows.</source>
-            <translation type="unfinished" />
+            <translation>A Windows a beépített grafikus vezérlő egy részét kapja, így az alkalmazások gördülékenyebbek, a Wild OS-t pedig szinte nem terheli.</translation>
         </message>
         <message>
             <source>Give Windows the %1</source>
-            <translation type="unfinished" />
+            <translation>A(z) %1 átadása a Windowsnak</translation>
         </message>
         <message>
             <source>Your Microsoft account's password, not your PIN. Leave it empty if Windows signs you in without one. Windows mode never changes it.</source>
-            <translation type="unfinished" />
+            <translation>A Microsoft-fiókja jelszava, nem a PIN-kódja. Hagyja üresen, ha a Windows jelszó nélkül jelentkezteti be. A Windows-mód soha nem módosítja.</translation>
         </message>
         <message>
             <source>The one you sign in to Windows with. Leave it empty if Windows signs you in without one. Windows mode never changes it.</source>
-            <translation type="unfinished" />
+            <translation>Amellyel bejelentkezik a Windowsba. Hagyja üresen, ha a Windows jelszó nélkül jelentkezteti be. A Windows-mód soha nem módosítja.</translation>
+        </message>
+        <message>
+            <source>None</source>
+            <translation>Nincs</translation>
+        </message>
+        <message>
+            <source>Give Windows a share of the %1</source>
+            <translation>A(z) %1 egy részének átadása a Windowsnak</translation>
+        </message>
+        <message>
+            <source>%1 (needs a restart)</source>
+            <translation>%1 (újraindítás szükséges)</translation>
+        </message>
+        <message>
+            <source>%1 (not available)</source>
+            <translation>%1 (nem érhető el)</translation>
+        </message>
+        <message>
+            <source>It shows your screens.</source>
+            <translation>Ez jeleníti meg a képernyőit.</translation>
+        </message>
+        <message>
+            <source>This PC starts up on it.</source>
+            <translation>Erről indul a számítógép.</translation>
+        </message>
+        <message>
+            <source>Wild OS needs it, as this PC has no other graphics.</source>
+            <translation>A Wild OS-nek szüksége van rá, mert a számítógépnek nincs más grafikus vezérlője.</translation>
+        </message>
+        <message>
+            <source>It shares its IOMMU group with other devices.</source>
+            <translation>Az IOMMU-csoportját más eszközökkel osztja meg.</translation>
+        </message>
+        <message>
+            <source>This PC needs 15 GB of memory or more.</source>
+            <translation>Ennek a számítógépnek legalább 15 GB memória kell.</translation>
+        </message>
+        <message>
+            <source>The IOMMU is off in this PC's firmware settings.</source>
+            <translation>Az IOMMU ki van kapcsolva a számítógép firmware-beállításaiban.</translation>
+        </message>
+        <message>
+            <source>This generation of Intel graphics can't keep a share apart from Wild OS.</source>
+            <translation>Az Intel grafikus vezérlők e generációja nem tud egy részt elkülöníteni a Wild OS-től.</translation>
+        </message>
+        <message>
+            <source>This graphics can't be split into shares.</source>
+            <translation>Ez a grafikus vezérlő nem osztható részekre.</translation>
+        </message>
+        <message>
+            <source>It stopped working properly with Windows before.</source>
+            <translation>Korábban nem működött megfelelően a Windowsszal.</translation>
+        </message>
+        <message>
+            <source>It isn't on this PC now.</source>
+            <translation>Most nincs ebben a számítógépben.</translation>
+        </message>
+        <message>
+            <source>Intel graphics switches to its newer driver.</source>
+            <translation>Az Intel grafikus vezérlő az újabb illesztőprogramjára vált.</translation>
+        </message>
+        <message>
+            <source>Wild OS includes the built-in graphics in the IOMMU.</source>
+            <translation>A Wild OS felveszi a beépített grafikus vezérlőt az IOMMU-ba.</translation>
+        </message>
+        <message>
+            <source>Needs a restart. %1</source>
+            <translation>Újraindítás szükséges. %1</translation>
+        </message>
+        <message>
+            <source>%1 isn't possible. %2</source>
+            <translation>%1 nem lehetséges. %2</translation>
+        </message>
+        <message>
+            <source>Automatic gives Windows a share of the %1 after this PC restarts.</source>
+            <translation>Az Automatikus a(z) %1 egy részét adja a Windowsnak a számítógép újraindítása után.</translation>
+        </message>
+        <message>
+            <source>Automatic gives Windows a share of the %1.</source>
+            <translation>Az Automatikus a(z) %1 egy részét adja a Windowsnak.</translation>
+        </message>
+        <message>
+            <source>This PC has no graphics Windows can share, so Windows draws on the processor.</source>
+            <translation>A számítógépnek nincs a Windowsszal megosztható grafikus vezérlője, ezért a Windows a processzorral rajzol.</translation>
+        </message>
+        <message>
+            <source>Automatic gives Windows nothing on this PC. Choose "%1" instead.</source>
+            <translation>Az Automatikus ezen a gépen semmit sem ad a Windowsnak. Válassza helyette ezt: „%1”.</translation>
         </message>
     </context>
     <context>
@@ -1466,6 +1550,14 @@
         <message>
             <source>Installing now. Word and the others appear in Start when it's done.</source>
             <translation>Telepítés folyamatban. A Word és a többi a Start menüben jelenik meg, amint elkészül.</translation>
+        </message>
+        <message>
+            <source>Some of the parts Windows mode runs on can't be installed on this PC. Send it with Report a problem so we can put it right.</source>
+            <translation>A Windows-mód működéséhez szükséges részek közül néhány nem telepíthető erre a számítógépre. Küldje el a Probléma jelentése funkcióval, hogy kijavíthassuk.</translation>
+        </message>
+        <message>
+            <source>Checking it against Microsoft's signature, %1%</source>
+            <translation>Ellenőrzés a Microsoft aláírásával, %1%</translation>
         </message>
     </context>
 </TS>

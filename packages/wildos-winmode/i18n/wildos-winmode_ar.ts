@@ -434,87 +434,171 @@
         </message>
         <message>
             <source>Windows</source>
-            <translation type="unfinished" />
+            <translation>Windows</translation>
         </message>
         <message>
             <source>The Windows on this PC is hibernated. Start it, choose Restart, then come back to use it here.</source>
-            <translation type="unfinished" />
+            <translation>Windows الموجود على هذا الكمبيوتر في حالة إسبات. شغّله، واختر إعادة التشغيل، ثم ارجع لاستخدامه هنا.</translation>
         </message>
         <message>
             <source>The Windows on this PC is Windows Home, which can't show its apps here. A new copy can.</source>
-            <translation type="unfinished" />
+            <translation>Windows الموجود على هذا الكمبيوتر هو Windows Home، ولا يمكنه عرض تطبيقاته هنا. أما النسخة الجديدة فيمكنها ذلك.</translation>
         </message>
         <message>
             <source>Your apps, files and settings, as they are. Its drive is Windows' own while Windows runs, and comes back to Wild OS when it shuts down.</source>
-            <translation type="unfinished" />
+            <translation>تطبيقاتك وملفاتك وإعداداتك كما هي. يكون محرك الأقراص الخاص به لـ Windows وحده أثناء تشغيله، ويعود إلى Wild OS عند إيقاف تشغيله.</translation>
         </message>
         <message>
             <source>A new copy just for Windows mode. Or use the Windows on this PC, with your apps and settings.</source>
-            <translation type="unfinished" />
+            <translation>نسخة جديدة لوضع Windows فقط. أو استخدم Windows الموجود على هذا الكمبيوتر، مع تطبيقاتك وإعداداتك.</translation>
         </message>
         <message>
             <source>A new copy</source>
-            <translation type="unfinished" />
+            <translation>نسخة جديدة</translation>
         </message>
         <message>
             <source>The Windows on this PC</source>
-            <translation type="unfinished" />
+            <translation>Windows الموجود على هذا الكمبيوتر</translation>
         </message>
         <message>
             <source>Your Windows account</source>
-            <translation type="unfinished" />
+            <translation>حساب Windows الخاص بك</translation>
         </message>
         <message>
             <source>Windows apps open as this account</source>
-            <translation type="unfinished" />
+            <translation>تُفتح تطبيقات Windows بهذا الحساب</translation>
         </message>
         <message>
             <source>Password for %1</source>
-            <translation type="unfinished" />
+            <translation>كلمة المرور لـ %1</translation>
         </message>
         <message>
             <source>Windows password</source>
-            <translation type="unfinished" />
+            <translation>كلمة مرور Windows</translation>
         </message>
         <message>
             <source>Intel built-in graphics</source>
-            <translation type="unfinished" />
+            <translation>رسومات Intel المدمجة</translation>
         </message>
         <message>
             <source>graphics card</source>
-            <translation type="unfinished" />
+            <translation>بطاقة الرسومات</translation>
         </message>
         <message>
             <source>Graphics for Windows</source>
-            <translation type="unfinished" />
+            <translation>الرسومات لـ Windows</translation>
         </message>
         <message>
             <source>Windows draws on the processor, as without a graphics device.</source>
-            <translation type="unfinished" />
+            <translation>يرسم Windows باستخدام المعالج، كما لو لم يكن هناك جهاز رسومات.</translation>
         </message>
         <message>
             <source>Faster for 3D and design apps. Wild OS can't use that graphics device while Windows has it, and Windows shuts down instead of saving to disk.</source>
-            <translation type="unfinished" />
+            <translation>أسرع لتطبيقات 3D والتصميم. لا يمكن لـ Wild OS استخدام جهاز الرسومات هذا ما دام لدى Windows، ويتوقف Windows عن التشغيل بدلًا من الحفظ على القرص.</translation>
         </message>
         <message>
             <source>Windows gets a share of the built-in graphics, for smoother apps at almost no cost to Wild OS.</source>
-            <translation type="unfinished" />
-        </message>
-        <message>
-            <source>Nothing is shared automatically on this PC. Choose a graphics device Wild OS isn't using to give it to Windows.</source>
-            <translation type="unfinished" />
+            <translation>يحصل Windows على حصة من الرسومات المدمجة، لتعمل التطبيقات بسلاسة أكبر دون أن يكلّف ذلك Wild OS شيئًا تقريبًا.</translation>
         </message>
         <message>
             <source>Give Windows the %1</source>
-            <translation type="unfinished" />
+            <translation>منح Windows %1</translation>
         </message>
         <message>
             <source>Your Microsoft account's password, not your PIN. Leave it empty if Windows signs you in without one. Windows mode never changes it.</source>
-            <translation type="unfinished" />
+            <translation>كلمة مرور حساب Microsoft، وليس رمز PIN. اتركها فارغة إذا كان Windows يسجّل دخولك من دونها. لا يغيّرها وضع Windows أبدًا.</translation>
         </message>
         <message>
             <source>The one you sign in to Windows with. Leave it empty if Windows signs you in without one. Windows mode never changes it.</source>
-            <translation type="unfinished" />
+            <translation>كلمة المرور التي تسجّل بها الدخول إلى Windows. اتركها فارغة إذا كان Windows يسجّل دخولك من دونها. لا يغيّرها وضع Windows أبدًا.</translation>
+        </message>
+        <message>
+            <source>None</source>
+            <translation>بلا</translation>
+        </message>
+        <message>
+            <source>Give Windows a share of the %1</source>
+            <translation>منح Windows حصة من %1</translation>
+        </message>
+        <message>
+            <source>%1 (needs a restart)</source>
+            <translation>%1 (يتطلب إعادة التشغيل)</translation>
+        </message>
+        <message>
+            <source>%1 (not available)</source>
+            <translation>%1 (غير متاح)</translation>
+        </message>
+        <message>
+            <source>It shows your screens.</source>
+            <translation>يعرض شاشاتك.</translation>
+        </message>
+        <message>
+            <source>This PC starts up on it.</source>
+            <translation>يبدأ هذا الكمبيوتر التشغيل منه.</translation>
+        </message>
+        <message>
+            <source>Wild OS needs it, as this PC has no other graphics.</source>
+            <translation>يحتاج إليه Wild OS، لأن هذا الكمبيوتر لا يحتوي على رسومات أخرى.</translation>
+        </message>
+        <message>
+            <source>It shares its IOMMU group with other devices.</source>
+            <translation>يشترك في مجموعة IOMMU الخاصة به مع أجهزة أخرى.</translation>
+        </message>
+        <message>
+            <source>This PC needs 15 GB of memory or more.</source>
+            <translation>يحتاج هذا الكمبيوتر إلى 15 GB من الذاكرة أو أكثر.</translation>
+        </message>
+        <message>
+            <source>The IOMMU is off in this PC's firmware settings.</source>
+            <translation>IOMMU متوقف في إعدادات البرامج الثابتة لهذا الكمبيوتر.</translation>
+        </message>
+        <message>
+            <source>This generation of Intel graphics can't keep a share apart from Wild OS.</source>
+            <translation>لا يستطيع هذا الجيل من رسومات Intel إبقاء الحصة منفصلة عن Wild OS.</translation>
+        </message>
+        <message>
+            <source>This graphics can't be split into shares.</source>
+            <translation>لا يمكن تقسيم هذه الرسومات إلى حصص.</translation>
+        </message>
+        <message>
+            <source>It stopped working properly with Windows before.</source>
+            <translation>توقف عن العمل بشكل صحيح مع Windows من قبل.</translation>
+        </message>
+        <message>
+            <source>It isn't on this PC now.</source>
+            <translation>ليس موجودًا على هذا الكمبيوتر الآن.</translation>
+        </message>
+        <message>
+            <source>Intel graphics switches to its newer driver.</source>
+            <translation>تنتقل رسومات Intel إلى برنامج التشغيل الأحدث الخاص بها.</translation>
+        </message>
+        <message>
+            <source>Wild OS includes the built-in graphics in the IOMMU.</source>
+            <translation>يضيف Wild OS الرسومات المدمجة إلى IOMMU.</translation>
+        </message>
+        <message>
+            <source>Needs a restart. %1</source>
+            <translation>يتطلب إعادة التشغيل. %1</translation>
+        </message>
+        <message>
+            <source>%1 isn't possible. %2</source>
+            <translation>لا يمكن %1. %2</translation>
+        </message>
+        <message>
+            <source>Automatic gives Windows a share of the %1 after this PC restarts.</source>
+            <translation>يمنح الوضع التلقائي Windows حصة من %1 بعد إعادة تشغيل هذا الكمبيوتر.</translation>
+        </message>
+        <message>
+            <source>Automatic gives Windows a share of the %1.</source>
+            <translation>يمنح الوضع التلقائي Windows حصة من %1.</translation>
+        </message>
+        <message>
+            <source>This PC has no graphics Windows can share, so Windows draws on the processor.</source>
+            <translation>لا توجد في هذا الكمبيوتر رسومات يمكن لـ Windows مشاركتها، لذا يرسم Windows باستخدام المعالج.</translation>
+        </message>
+        <message>
+            <source>Automatic gives Windows nothing on this PC. Choose "%1" instead.</source>
+            <translation>لا يمنح الوضع التلقائي Windows أي شيء على هذا الكمبيوتر. اختر "%1" بدلاً من ذلك.</translation>
         </message>
     </context>
     <context>
@@ -1466,6 +1550,14 @@
         <message>
             <source>Installing now. Word and the others appear in Start when it's done.</source>
             <translation>جارٍ التثبيت الآن. سيظهر Word والتطبيقات الأخرى في قائمة ابدأ عند الانتهاء.</translation>
+        </message>
+        <message>
+            <source>Some of the parts Windows mode runs on can't be installed on this PC. Send it with Report a problem so we can put it right.</source>
+            <translation>يتعذر تثبيت بعض الأجزاء التي يعمل عليها وضع Windows على هذا الكمبيوتر. أرسل ذلك عبر «الإبلاغ عن مشكلة» لنتمكن من إصلاحه.</translation>
+        </message>
+        <message>
+            <source>Checking it against Microsoft's signature, %1%</source>
+            <translation>جارٍ فحصه مقابل توقيع Microsoft، %1%</translation>
         </message>
     </context>
 </TS>

@@ -434,87 +434,171 @@
         </message>
         <message>
             <source>Windows</source>
-            <translation type="unfinished" />
+            <translation>Windows</translation>
         </message>
         <message>
             <source>The Windows on this PC is hibernated. Start it, choose Restart, then come back to use it here.</source>
-            <translation type="unfinished" />
+            <translation>এই পিসির Windows হাইবারনেট করা আছে। এটি চালু করুন, রিস্টার্ট বেছে নিন, তারপর এখানে ব্যবহার করতে ফিরে আসুন।</translation>
         </message>
         <message>
             <source>The Windows on this PC is Windows Home, which can't show its apps here. A new copy can.</source>
-            <translation type="unfinished" />
+            <translation>এই পিসির Windows হলো Windows Home, যা এখানে তার অ্যাপ দেখাতে পারে না। একটি নতুন কপি পারে।</translation>
         </message>
         <message>
             <source>Your apps, files and settings, as they are. Its drive is Windows' own while Windows runs, and comes back to Wild OS when it shuts down.</source>
-            <translation type="unfinished" />
+            <translation>আপনার অ্যাপ, ফাইল ও সেটিংস, যেমন আছে তেমন। Windows চলার সময় এর ড্রাইভ শুধু Windows-এর, আর Windows বন্ধ হলে তা Wild OS-এ ফিরে আসে।</translation>
         </message>
         <message>
             <source>A new copy just for Windows mode. Or use the Windows on this PC, with your apps and settings.</source>
-            <translation type="unfinished" />
+            <translation>শুধু Windows মোডের জন্য একটি নতুন কপি। অথবা এই পিসির Windows ব্যবহার করুন, আপনার অ্যাপ ও সেটিংস সহ।</translation>
         </message>
         <message>
             <source>A new copy</source>
-            <translation type="unfinished" />
+            <translation>একটি নতুন কপি</translation>
         </message>
         <message>
             <source>The Windows on this PC</source>
-            <translation type="unfinished" />
+            <translation>এই পিসির Windows</translation>
         </message>
         <message>
             <source>Your Windows account</source>
-            <translation type="unfinished" />
+            <translation>আপনার Windows অ্যাকাউন্ট</translation>
         </message>
         <message>
             <source>Windows apps open as this account</source>
-            <translation type="unfinished" />
+            <translation>Windows অ্যাপ এই অ্যাকাউন্ট হিসেবে খোলে</translation>
         </message>
         <message>
             <source>Password for %1</source>
-            <translation type="unfinished" />
+            <translation>%1-এর পাসওয়ার্ড</translation>
         </message>
         <message>
             <source>Windows password</source>
-            <translation type="unfinished" />
+            <translation>Windows পাসওয়ার্ড</translation>
         </message>
         <message>
             <source>Intel built-in graphics</source>
-            <translation type="unfinished" />
+            <translation>Intel বিল্ট-ইন গ্রাফিক্স</translation>
         </message>
         <message>
             <source>graphics card</source>
-            <translation type="unfinished" />
+            <translation>গ্রাফিক্স কার্ড</translation>
         </message>
         <message>
             <source>Graphics for Windows</source>
-            <translation type="unfinished" />
+            <translation>Windows-এর জন্য গ্রাফিক্স</translation>
         </message>
         <message>
             <source>Windows draws on the processor, as without a graphics device.</source>
-            <translation type="unfinished" />
+            <translation>Windows প্রসেসর দিয়ে আঁকে, যেন কোনো গ্রাফিক্স ডিভাইস নেই।</translation>
         </message>
         <message>
             <source>Faster for 3D and design apps. Wild OS can't use that graphics device while Windows has it, and Windows shuts down instead of saving to disk.</source>
-            <translation type="unfinished" />
+            <translation>3D ও ডিজাইন অ্যাপের জন্য দ্রুত। Windows যতক্ষণ ওই গ্রাফিক্স ডিভাইস রাখে, ততক্ষণ Wild OS সেটি ব্যবহার করতে পারে না, আর Windows ডিস্কে সেভ না করে বন্ধ হয়ে যায়।</translation>
         </message>
         <message>
             <source>Windows gets a share of the built-in graphics, for smoother apps at almost no cost to Wild OS.</source>
-            <translation type="unfinished" />
-        </message>
-        <message>
-            <source>Nothing is shared automatically on this PC. Choose a graphics device Wild OS isn't using to give it to Windows.</source>
-            <translation type="unfinished" />
+            <translation>Windows বিল্ট-ইন গ্রাফিক্সের একটি অংশ পায়, ফলে অ্যাপ আরও মসৃণ চলে আর Wild OS-এর প্রায় কোনো খরচ হয় না।</translation>
         </message>
         <message>
             <source>Give Windows the %1</source>
-            <translation type="unfinished" />
+            <translation>Windows-কে %1 দিন</translation>
         </message>
         <message>
             <source>Your Microsoft account's password, not your PIN. Leave it empty if Windows signs you in without one. Windows mode never changes it.</source>
-            <translation type="unfinished" />
+            <translation>আপনার Microsoft অ্যাকাউন্টের পাসওয়ার্ড, আপনার PIN নয়। Windows যদি পাসওয়ার্ড ছাড়াই আপনাকে সাইন ইন করায়, তবে এটি খালি রাখুন। Windows মোড কখনো এটি বদলায় না।</translation>
         </message>
         <message>
             <source>The one you sign in to Windows with. Leave it empty if Windows signs you in without one. Windows mode never changes it.</source>
-            <translation type="unfinished" />
+            <translation>যে পাসওয়ার্ড দিয়ে আপনি Windows-এ সাইন ইন করেন। Windows যদি পাসওয়ার্ড ছাড়াই আপনাকে সাইন ইন করায়, তবে এটি খালি রাখুন। Windows মোড কখনো এটি বদলায় না।</translation>
+        </message>
+        <message>
+            <source>None</source>
+            <translation>কিছু নয়</translation>
+        </message>
+        <message>
+            <source>Give Windows a share of the %1</source>
+            <translation>Windows-কে %1-এর একটি অংশ দিন</translation>
+        </message>
+        <message>
+            <source>%1 (needs a restart)</source>
+            <translation>%1 (রিস্টার্ট দরকার)</translation>
+        </message>
+        <message>
+            <source>%1 (not available)</source>
+            <translation>%1 (উপলভ্য নয়)</translation>
+        </message>
+        <message>
+            <source>It shows your screens.</source>
+            <translation>এটি আপনার স্ক্রিনগুলো দেখায়।</translation>
+        </message>
+        <message>
+            <source>This PC starts up on it.</source>
+            <translation>এই পিসি এটি দিয়েই চালু হয়।</translation>
+        </message>
+        <message>
+            <source>Wild OS needs it, as this PC has no other graphics.</source>
+            <translation>Wild OS-এর এটি দরকার, কারণ এই পিসিতে আর কোনো গ্রাফিক্স নেই।</translation>
+        </message>
+        <message>
+            <source>It shares its IOMMU group with other devices.</source>
+            <translation>এটি অন্য ডিভাইসের সঙ্গে নিজের IOMMU গ্রুপ শেয়ার করে।</translation>
+        </message>
+        <message>
+            <source>This PC needs 15 GB of memory or more.</source>
+            <translation>এই পিসিতে 15 GB বা তার বেশি মেমরি দরকার।</translation>
+        </message>
+        <message>
+            <source>The IOMMU is off in this PC's firmware settings.</source>
+            <translation>এই পিসির ফার্মওয়্যার সেটিংসে IOMMU বন্ধ আছে।</translation>
+        </message>
+        <message>
+            <source>This generation of Intel graphics can't keep a share apart from Wild OS.</source>
+            <translation>এই প্রজন্মের Intel গ্রাফিক্স একটি অংশকে Wild OS থেকে আলাদা রাখতে পারে না।</translation>
+        </message>
+        <message>
+            <source>This graphics can't be split into shares.</source>
+            <translation>এই গ্রাফিক্সকে অংশে ভাগ করা যায় না।</translation>
+        </message>
+        <message>
+            <source>It stopped working properly with Windows before.</source>
+            <translation>এটি আগে Windows-এর সঙ্গে ঠিকমতো কাজ করা বন্ধ করে দিয়েছিল।</translation>
+        </message>
+        <message>
+            <source>It isn't on this PC now.</source>
+            <translation>এটি এখন এই পিসিতে নেই।</translation>
+        </message>
+        <message>
+            <source>Intel graphics switches to its newer driver.</source>
+            <translation>Intel গ্রাফিক্স তার নতুন ড্রাইভারে চলে যায়।</translation>
+        </message>
+        <message>
+            <source>Wild OS includes the built-in graphics in the IOMMU.</source>
+            <translation>Wild OS বিল্ট-ইন গ্রাফিক্সকে IOMMU-তে যুক্ত করে।</translation>
+        </message>
+        <message>
+            <source>Needs a restart. %1</source>
+            <translation>রিস্টার্ট দরকার। %1</translation>
+        </message>
+        <message>
+            <source>%1 isn't possible. %2</source>
+            <translation>%1 সম্ভব নয়। %2</translation>
+        </message>
+        <message>
+            <source>Automatic gives Windows a share of the %1 after this PC restarts.</source>
+            <translation>স্বয়ংক্রিয় বিকল্পটি এই পিসি রিস্টার্ট হওয়ার পর Windows-কে %1-এর একটি অংশ দেয়।</translation>
+        </message>
+        <message>
+            <source>Automatic gives Windows a share of the %1.</source>
+            <translation>স্বয়ংক্রিয় বিকল্পটি Windows-কে %1-এর একটি অংশ দেয়।</translation>
+        </message>
+        <message>
+            <source>This PC has no graphics Windows can share, so Windows draws on the processor.</source>
+            <translation>এই পিসিতে এমন কোনো গ্রাফিক্স নেই যা Windows শেয়ার করতে পারে, তাই Windows প্রসেসর দিয়ে আঁকে।</translation>
+        </message>
+        <message>
+            <source>Automatic gives Windows nothing on this PC. Choose "%1" instead.</source>
+            <translation>স্বয়ংক্রিয় এই পিসিতে Windows-কে কিছুই দেয় না। এর বদলে "%1" বেছে নিন।</translation>
         </message>
     </context>
     <context>
@@ -1466,6 +1550,14 @@
         <message>
             <source>Installing now. Word and the others appear in Start when it's done.</source>
             <translation>এখন ইনস্টল হচ্ছে। শেষ হলে Word ও অন্যগুলো স্টার্টে দেখা যাবে।</translation>
+        </message>
+        <message>
+            <source>Some of the parts Windows mode runs on can't be installed on this PC. Send it with Report a problem so we can put it right.</source>
+            <translation>Windows মোড যে অংশগুলোর উপর চলে তার কিছু এই পিসিতে ইনস্টল করা যাচ্ছে না। ‘একটি সমস্যা জানান’ দিয়ে এটি পাঠান, যাতে আমরা ঠিক করতে পারি।</translation>
+        </message>
+        <message>
+            <source>Checking it against Microsoft's signature, %1%</source>
+            <translation>Microsoft-এর স্বাক্ষরের সঙ্গে মেলানো হচ্ছে, %1%</translation>
         </message>
     </context>
 </TS>

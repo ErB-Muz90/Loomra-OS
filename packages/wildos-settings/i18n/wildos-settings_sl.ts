@@ -22684,14 +22684,6 @@
             <translation>Grafika za Windows</translation>
         </message>
         <message>
-            <source>Off. Windows draws on the processor.</source>
-            <translation>Izklopljeno. Windows riše s procesorjem.</translation>
-        </message>
-        <message>
-            <source>Windows gets it after this PC restarts.</source>
-            <translation>Windows jo dobi po vnovičnem zagonu tega računalnika.</translation>
-        </message>
-        <message>
             <source>Windows has a share of the built-in graphics.</source>
             <translation>Windows ima del vgrajene grafike.</translation>
         </message>
@@ -22708,16 +22700,100 @@
             <translation>Windows ob naslednjem zagonu dobi %1, ko ni odprta nobena aplikacija za Windows.</translation>
         </message>
         <message>
-            <source>Nothing is shared automatically on this PC. Choose a graphics device Wild OS isn't using to give it to Windows.</source>
-            <translation>V tem računalniku se nič ne deli samodejno. Izberite grafično napravo, ki je Wild OS ne uporablja, da jo daste sistemu Windows.</translation>
-        </message>
-        <message>
             <source>This PC has no graphics Windows can share, so Windows draws on the processor.</source>
             <translation>Ta računalnik nima grafike, ki bi jo Windows lahko delil, zato Windows riše s procesorjem.</translation>
         </message>
         <message>
             <source>Give Windows the %1</source>
             <translation>Daj sistemu Windows %1</translation>
+        </message>
+        <message>
+            <source>None</source>
+            <translation>Brez</translation>
+        </message>
+        <message>
+            <source>Give Windows a share of the %1</source>
+            <translation>Daj sistemu Windows del naprave %1</translation>
+        </message>
+        <message>
+            <source>%1 (needs a restart)</source>
+            <translation>%1 (zahteva vnovični zagon)</translation>
+        </message>
+        <message>
+            <source>%1 (not available)</source>
+            <translation>%1 (ni na voljo)</translation>
+        </message>
+        <message>
+            <source>It shows your screens.</source>
+            <translation>Prikazuje vaše zaslone.</translation>
+        </message>
+        <message>
+            <source>This PC starts up on it.</source>
+            <translation>Ta računalnik se zažene z njo.</translation>
+        </message>
+        <message>
+            <source>Wild OS needs it, as this PC has no other graphics.</source>
+            <translation>Wild OS jo potrebuje, ker ta računalnik nima druge grafike.</translation>
+        </message>
+        <message>
+            <source>It shares its IOMMU group with other devices.</source>
+            <translation>Svojo skupino IOMMU deli z drugimi napravami.</translation>
+        </message>
+        <message>
+            <source>This PC needs 15 GB of memory or more.</source>
+            <translation>Ta računalnik potrebuje vsaj 15 GB pomnilnika.</translation>
+        </message>
+        <message>
+            <source>The IOMMU is off in this PC's firmware settings.</source>
+            <translation>IOMMU je izklopljen v nastavitvah vdelane programske opreme tega računalnika.</translation>
+        </message>
+        <message>
+            <source>This generation of Intel graphics can't keep a share apart from Wild OS.</source>
+            <translation>Ta generacija grafike Intel ne more ohraniti dela ločenega od Wild OS.</translation>
+        </message>
+        <message>
+            <source>This graphics can't be split into shares.</source>
+            <translation>Te grafike ni mogoče razdeliti na dele.</translation>
+        </message>
+        <message>
+            <source>It stopped working properly with Windows before.</source>
+            <translation>Že prej ni več delovala pravilno z Windows.</translation>
+        </message>
+        <message>
+            <source>It isn't on this PC now.</source>
+            <translation>Trenutno ni v tem računalniku.</translation>
+        </message>
+        <message>
+            <source>Intel graphics switches to its newer driver.</source>
+            <translation>Grafika Intel preklopi na novejši gonilnik.</translation>
+        </message>
+        <message>
+            <source>Wild OS includes the built-in graphics in the IOMMU.</source>
+            <translation>Wild OS vključi vgrajeno grafiko v IOMMU.</translation>
+        </message>
+        <message>
+            <source>Needs a restart. %1</source>
+            <translation>Zahteva vnovični zagon. %1</translation>
+        </message>
+        <message>
+            <source>Automatic gives Windows a share of the %1 after this PC restarts.</source>
+            <translation>Možnost Samodejno sistemu Windows po vnovičnem zagonu računalnika dodeli del naprave %1.</translation>
+        </message>
+        <message>
+            <source>Automatic gives Windows a share of the %1.</source>
+            <translation>Možnost Samodejno sistemu Windows dodeli del naprave %1.</translation>
+        </message>
+        <message>
+            <source>%1 isn't possible. %2</source>
+            <translation>Ni mogoče: %1. %2</translation>
+        </message>
+        <message>
+            <source>None. Windows draws on the processor.</source>
+            <translation>Brez. Windows riše s procesorjem.</translation>
+        </message>
+        <message>
+            <source>Automatic gives Windows nothing on this PC. Choose "%1" instead.</source>
+            <translation>Samodejno na tem računalniku sistemu Windows ne da ničesar. Namesto tega izberite »%1«.</translation>
         </message>
     </context>
     <context>

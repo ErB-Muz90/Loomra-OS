@@ -22639,14 +22639,6 @@
             <translation>Windows용 그래픽</translation>
         </message>
         <message>
-            <source>Off. Windows draws on the processor.</source>
-            <translation>꺼짐. Windows가 프로세서로 화면을 그립니다.</translation>
-        </message>
-        <message>
-            <source>Windows gets it after this PC restarts.</source>
-            <translation>이 PC를 다시 시작하면 Windows에 할당됩니다.</translation>
-        </message>
-        <message>
             <source>Windows has a share of the built-in graphics.</source>
             <translation>Windows가 내장 그래픽의 일부를 사용합니다.</translation>
         </message>
@@ -22663,16 +22655,100 @@
             <translation>다음에 Windows가 시작될 때, 열려 있는 Windows 앱이 없으면 %1이(가) Windows에 할당됩니다.</translation>
         </message>
         <message>
-            <source>Nothing is shared automatically on this PC. Choose a graphics device Wild OS isn't using to give it to Windows.</source>
-            <translation>이 PC에서는 자동으로 공유되는 것이 없습니다. Windows에 넘겨줄, Wild OS가 사용하지 않는 그래픽 장치를 선택하세요.</translation>
-        </message>
-        <message>
             <source>This PC has no graphics Windows can share, so Windows draws on the processor.</source>
             <translation>이 PC에는 Windows가 공유할 수 있는 그래픽이 없어서 Windows가 프로세서로 화면을 그립니다.</translation>
         </message>
         <message>
             <source>Give Windows the %1</source>
             <translation>Windows에 %1 할당</translation>
+        </message>
+        <message>
+            <source>None</source>
+            <translation>없음</translation>
+        </message>
+        <message>
+            <source>Give Windows a share of the %1</source>
+            <translation>Windows에 %1 일부 할당</translation>
+        </message>
+        <message>
+            <source>%1 (needs a restart)</source>
+            <translation>%1 (다시 시작 필요)</translation>
+        </message>
+        <message>
+            <source>%1 (not available)</source>
+            <translation>%1 (사용할 수 없음)</translation>
+        </message>
+        <message>
+            <source>It shows your screens.</source>
+            <translation>화면 표시에 사용 중입니다.</translation>
+        </message>
+        <message>
+            <source>This PC starts up on it.</source>
+            <translation>이 PC가 이 장치로 부팅됩니다.</translation>
+        </message>
+        <message>
+            <source>Wild OS needs it, as this PC has no other graphics.</source>
+            <translation>이 PC에 다른 그래픽이 없어서 Wild OS에 필요합니다.</translation>
+        </message>
+        <message>
+            <source>It shares its IOMMU group with other devices.</source>
+            <translation>다른 장치와 IOMMU 그룹을 공유합니다.</translation>
+        </message>
+        <message>
+            <source>This PC needs 15 GB of memory or more.</source>
+            <translation>이 PC에는 15GB 이상의 메모리가 필요합니다.</translation>
+        </message>
+        <message>
+            <source>The IOMMU is off in this PC's firmware settings.</source>
+            <translation>이 PC의 펌웨어 설정에서 IOMMU가 꺼져 있습니다.</translation>
+        </message>
+        <message>
+            <source>This generation of Intel graphics can't keep a share apart from Wild OS.</source>
+            <translation>이 세대의 Intel 그래픽은 일부를 Wild OS와 분리해 둘 수 없습니다.</translation>
+        </message>
+        <message>
+            <source>This graphics can't be split into shares.</source>
+            <translation>이 그래픽은 나눌 수 없습니다.</translation>
+        </message>
+        <message>
+            <source>It stopped working properly with Windows before.</source>
+            <translation>이전에 Windows에서 제대로 작동하지 않았습니다.</translation>
+        </message>
+        <message>
+            <source>It isn't on this PC now.</source>
+            <translation>지금 이 PC에 없습니다.</translation>
+        </message>
+        <message>
+            <source>Intel graphics switches to its newer driver.</source>
+            <translation>Intel 그래픽이 최신 드라이버로 전환됩니다.</translation>
+        </message>
+        <message>
+            <source>Wild OS includes the built-in graphics in the IOMMU.</source>
+            <translation>Wild OS가 내장 그래픽을 IOMMU에 포함합니다.</translation>
+        </message>
+        <message>
+            <source>Needs a restart. %1</source>
+            <translation>다시 시작해야 합니다. %1</translation>
+        </message>
+        <message>
+            <source>Automatic gives Windows a share of the %1 after this PC restarts.</source>
+            <translation>자동은 이 PC를 다시 시작한 후 %1의 일부를 Windows에 할당합니다.</translation>
+        </message>
+        <message>
+            <source>Automatic gives Windows a share of the %1.</source>
+            <translation>자동은 %1의 일부를 Windows에 할당합니다.</translation>
+        </message>
+        <message>
+            <source>%1 isn't possible. %2</source>
+            <translation>%1 항목은 선택할 수 없습니다. %2</translation>
+        </message>
+        <message>
+            <source>None. Windows draws on the processor.</source>
+            <translation>없음. Windows가 프로세서로 화면을 그립니다.</translation>
+        </message>
+        <message>
+            <source>Automatic gives Windows nothing on this PC. Choose "%1" instead.</source>
+            <translation>자동은 이 PC에서 Windows에 아무것도 주지 않습니다. 대신 "%1"을(를) 선택하세요.</translation>
         </message>
     </context>
     <context>

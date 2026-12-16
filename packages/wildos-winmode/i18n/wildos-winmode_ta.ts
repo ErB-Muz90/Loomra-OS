@@ -434,87 +434,171 @@
         </message>
         <message>
             <source>Windows</source>
-            <translation type="unfinished" />
+            <translation>Windows</translation>
         </message>
         <message>
             <source>The Windows on this PC is hibernated. Start it, choose Restart, then come back to use it here.</source>
-            <translation type="unfinished" />
+            <translation>இந்தக் கணினியில் உள்ள Windows உறக்கநிலையில் உள்ளது. அதைத் தொடங்கி, மறுதொடக்கம் என்பதைத் தேர்ந்தெடுத்து, பிறகு இங்கே பயன்படுத்தத் திரும்பி வரவும்.</translation>
         </message>
         <message>
             <source>The Windows on this PC is Windows Home, which can't show its apps here. A new copy can.</source>
-            <translation type="unfinished" />
+            <translation>இந்தக் கணினியில் உள்ள Windows, Windows Home ஆகும், அதனால் அதன் பயன்பாடுகளை இங்கே காட்ட முடியாது. புதிய நகலால் முடியும்.</translation>
         </message>
         <message>
             <source>Your apps, files and settings, as they are. Its drive is Windows' own while Windows runs, and comes back to Wild OS when it shuts down.</source>
-            <translation type="unfinished" />
+            <translation>உங்கள் பயன்பாடுகள், கோப்புகள் மற்றும் அமைப்புகள், உள்ளபடியே. Windows இயங்கும்போது அதன் இயக்ககம் Windows க்குச் சொந்தம், அது மூடப்படும்போது Wild OS க்குத் திரும்பும்.</translation>
         </message>
         <message>
             <source>A new copy just for Windows mode. Or use the Windows on this PC, with your apps and settings.</source>
-            <translation type="unfinished" />
+            <translation>Windows பயன்முறைக்கு மட்டுமான புதிய நகல். அல்லது உங்கள் பயன்பாடுகள் மற்றும் அமைப்புகளுடன் இந்தக் கணினியில் உள்ள Windows ஐப் பயன்படுத்தவும்.</translation>
         </message>
         <message>
             <source>A new copy</source>
-            <translation type="unfinished" />
+            <translation>புதிய நகல்</translation>
         </message>
         <message>
             <source>The Windows on this PC</source>
-            <translation type="unfinished" />
+            <translation>இந்தக் கணினியில் உள்ள Windows</translation>
         </message>
         <message>
             <source>Your Windows account</source>
-            <translation type="unfinished" />
+            <translation>உங்கள் Windows கணக்கு</translation>
         </message>
         <message>
             <source>Windows apps open as this account</source>
-            <translation type="unfinished" />
+            <translation>Windows பயன்பாடுகள் இந்தக் கணக்காகத் திறக்கும்</translation>
         </message>
         <message>
             <source>Password for %1</source>
-            <translation type="unfinished" />
+            <translation>%1 க்கான கடவுச்சொல்</translation>
         </message>
         <message>
             <source>Windows password</source>
-            <translation type="unfinished" />
+            <translation>Windows கடவுச்சொல்</translation>
         </message>
         <message>
             <source>Intel built-in graphics</source>
-            <translation type="unfinished" />
+            <translation>Intel உள்ளமைந்த வரைகலை</translation>
         </message>
         <message>
             <source>graphics card</source>
-            <translation type="unfinished" />
+            <translation>வரைகலை அட்டை</translation>
         </message>
         <message>
             <source>Graphics for Windows</source>
-            <translation type="unfinished" />
+            <translation>Windows க்கான வரைகலை</translation>
         </message>
         <message>
             <source>Windows draws on the processor, as without a graphics device.</source>
-            <translation type="unfinished" />
+            <translation>வரைகலை சாதனம் இல்லாதது போல், Windows செயலியைக் கொண்டு வரைகிறது.</translation>
         </message>
         <message>
             <source>Faster for 3D and design apps. Wild OS can't use that graphics device while Windows has it, and Windows shuts down instead of saving to disk.</source>
-            <translation type="unfinished" />
+            <translation>3D மற்றும் வடிவமைப்புப் பயன்பாடுகளுக்கு வேகமானது. Windows இடம் அந்த வரைகலை சாதனம் இருக்கும்போது Wild OS அதைப் பயன்படுத்த முடியாது, மேலும் Windows வட்டில் சேமிப்பதற்குப் பதிலாக மூடப்படும்.</translation>
         </message>
         <message>
             <source>Windows gets a share of the built-in graphics, for smoother apps at almost no cost to Wild OS.</source>
-            <translation type="unfinished" />
-        </message>
-        <message>
-            <source>Nothing is shared automatically on this PC. Choose a graphics device Wild OS isn't using to give it to Windows.</source>
-            <translation type="unfinished" />
+            <translation>Windows உள்ளமைந்த வரைகலையில் ஒரு பங்கைப் பெறுகிறது, இதனால் Wild OS க்கு ஏறக்குறைய எந்தச் செலவும் இல்லாமல் பயன்பாடுகள் மென்மையாக இயங்கும்.</translation>
         </message>
         <message>
             <source>Give Windows the %1</source>
-            <translation type="unfinished" />
+            <translation>Windows க்கு %1 ஐக் கொடு</translation>
         </message>
         <message>
             <source>Your Microsoft account's password, not your PIN. Leave it empty if Windows signs you in without one. Windows mode never changes it.</source>
-            <translation type="unfinished" />
+            <translation>உங்கள் Microsoft கணக்கின் கடவுச்சொல், உங்கள் PIN அல்ல. கடவுச்சொல் இல்லாமல் Windows உங்களை உள்நுழைய வைத்தால் காலியாக விடவும். Windows பயன்முறை அதை ஒருபோதும் மாற்றாது.</translation>
         </message>
         <message>
             <source>The one you sign in to Windows with. Leave it empty if Windows signs you in without one. Windows mode never changes it.</source>
-            <translation type="unfinished" />
+            <translation>நீங்கள் Windows இல் உள்நுழையப் பயன்படுத்துவது. கடவுச்சொல் இல்லாமல் Windows உங்களை உள்நுழைய வைத்தால் காலியாக விடவும். Windows பயன்முறை அதை ஒருபோதும் மாற்றாது.</translation>
+        </message>
+        <message>
+            <source>None</source>
+            <translation>எதுவுமில்லை</translation>
+        </message>
+        <message>
+            <source>Give Windows a share of the %1</source>
+            <translation>Windows க்கு %1 இல் ஒரு பங்கைக் கொடு</translation>
+        </message>
+        <message>
+            <source>%1 (needs a restart)</source>
+            <translation>%1 (மறுதொடக்கம் தேவை)</translation>
+        </message>
+        <message>
+            <source>%1 (not available)</source>
+            <translation>%1 (கிடைக்கவில்லை)</translation>
+        </message>
+        <message>
+            <source>It shows your screens.</source>
+            <translation>அது உங்கள் திரைகளைக் காட்டுகிறது.</translation>
+        </message>
+        <message>
+            <source>This PC starts up on it.</source>
+            <translation>இந்தக் கணினி இதைக் கொண்டு தொடங்குகிறது.</translation>
+        </message>
+        <message>
+            <source>Wild OS needs it, as this PC has no other graphics.</source>
+            <translation>இந்தக் கணினியில் வேறு வரைகலை இல்லாததால், Wild OS க்கு இது தேவை.</translation>
+        </message>
+        <message>
+            <source>It shares its IOMMU group with other devices.</source>
+            <translation>அது தன் IOMMU குழுவை மற்ற சாதனங்களுடன் பகிர்கிறது.</translation>
+        </message>
+        <message>
+            <source>This PC needs 15 GB of memory or more.</source>
+            <translation>இந்தக் கணினிக்கு 15 GB அல்லது அதற்கு மேல் நினைவகம் தேவை.</translation>
+        </message>
+        <message>
+            <source>The IOMMU is off in this PC's firmware settings.</source>
+            <translation>இந்தக் கணினியின் நிலைபொருள் அமைப்புகளில் IOMMU முடக்கப்பட்டுள்ளது.</translation>
+        </message>
+        <message>
+            <source>This generation of Intel graphics can't keep a share apart from Wild OS.</source>
+            <translation>இந்தத் தலைமுறை Intel வரைகலையால் ஒரு பங்கை Wild OS இலிருந்து தனியாக வைத்திருக்க முடியாது.</translation>
+        </message>
+        <message>
+            <source>This graphics can't be split into shares.</source>
+            <translation>இந்த வரைகலையைப் பங்குகளாகப் பிரிக்க முடியாது.</translation>
+        </message>
+        <message>
+            <source>It stopped working properly with Windows before.</source>
+            <translation>அது முன்பு Windows உடன் சரியாக வேலை செய்வதை நிறுத்தியது.</translation>
+        </message>
+        <message>
+            <source>It isn't on this PC now.</source>
+            <translation>அது இப்போது இந்தக் கணினியில் இல்லை.</translation>
+        </message>
+        <message>
+            <source>Intel graphics switches to its newer driver.</source>
+            <translation>Intel வரைகலை அதன் புதிய இயக்கிக்கு மாறுகிறது.</translation>
+        </message>
+        <message>
+            <source>Wild OS includes the built-in graphics in the IOMMU.</source>
+            <translation>Wild OS உள்ளமைந்த வரைகலையை IOMMU இல் சேர்க்கிறது.</translation>
+        </message>
+        <message>
+            <source>Needs a restart. %1</source>
+            <translation>மறுதொடக்கம் தேவை. %1</translation>
+        </message>
+        <message>
+            <source>%1 isn't possible. %2</source>
+            <translation>%1 சாத்தியமில்லை. %2</translation>
+        </message>
+        <message>
+            <source>Automatic gives Windows a share of the %1 after this PC restarts.</source>
+            <translation>இந்தக் கணினி மறுதொடக்கம் ஆன பிறகு, தானியங்கி Windows க்கு %1 இல் ஒரு பங்கைத் தருகிறது.</translation>
+        </message>
+        <message>
+            <source>Automatic gives Windows a share of the %1.</source>
+            <translation>தானியங்கி Windows க்கு %1 இல் ஒரு பங்கைத் தருகிறது.</translation>
+        </message>
+        <message>
+            <source>This PC has no graphics Windows can share, so Windows draws on the processor.</source>
+            <translation>இந்தக் கணினியில் Windows பகிரக்கூடிய வரைகலை இல்லை, எனவே Windows செயலியைக் கொண்டு வரைகிறது.</translation>
+        </message>
+        <message>
+            <source>Automatic gives Windows nothing on this PC. Choose "%1" instead.</source>
+            <translation>தானியங்கி இந்த கணினியில் Windows-க்கு எதையும் தராது. அதற்குப் பதிலாக "%1" என்பதைத் தேர்வுசெய்யவும்.</translation>
         </message>
     </context>
     <context>
@@ -1466,6 +1550,14 @@
         <message>
             <source>Installing now. Word and the others appear in Start when it's done.</source>
             <translation>இப்போது நிறுவப்படுகிறது. முடிந்ததும் Word மற்றும் மற்றவை தொடக்கத்தில் தோன்றும்.</translation>
+        </message>
+        <message>
+            <source>Some of the parts Windows mode runs on can't be installed on this PC. Send it with Report a problem so we can put it right.</source>
+            <translation>Windows பயன்முறை இயங்கும் சில பகுதிகளை இந்தக் கணினியில் நிறுவ முடியாது. நாங்கள் சரிசெய்ய, சிக்கலைப் புகாரளி மூலம் இதை அனுப்பவும்.</translation>
+        </message>
+        <message>
+            <source>Checking it against Microsoft's signature, %1%</source>
+            <translation>Microsoft இன் கையொப்பத்துடன் சரிபார்க்கிறது, %1%</translation>
         </message>
     </context>
 </TS>

@@ -434,87 +434,171 @@
         </message>
         <message>
             <source>Windows</source>
-            <translation type="unfinished" />
+            <translation>Windows</translation>
         </message>
         <message>
             <source>The Windows on this PC is hibernated. Start it, choose Restart, then come back to use it here.</source>
-            <translation type="unfinished" />
+            <translation>Windows på denne PC-en er i dvalemodus. Start det, velg Start på nytt, og kom så tilbake for å bruke det her.</translation>
         </message>
         <message>
             <source>The Windows on this PC is Windows Home, which can't show its apps here. A new copy can.</source>
-            <translation type="unfinished" />
+            <translation>Windows på denne PC-en er Windows Home, som ikke kan vise appene sine her. En ny kopi kan det.</translation>
         </message>
         <message>
             <source>Your apps, files and settings, as they are. Its drive is Windows' own while Windows runs, and comes back to Wild OS when it shuts down.</source>
-            <translation type="unfinished" />
+            <translation>Appene, filene og innstillingene dine, slik de er. Disken tilhører Windows mens Windows kjører, og går tilbake til Wild OS når det slås av.</translation>
         </message>
         <message>
             <source>A new copy just for Windows mode. Or use the Windows on this PC, with your apps and settings.</source>
-            <translation type="unfinished" />
+            <translation>En ny kopi bare for Windows-modus. Eller bruk Windows på denne PC-en, med appene og innstillingene dine.</translation>
         </message>
         <message>
             <source>A new copy</source>
-            <translation type="unfinished" />
+            <translation>En ny kopi</translation>
         </message>
         <message>
             <source>The Windows on this PC</source>
-            <translation type="unfinished" />
+            <translation>Windows på denne PC-en</translation>
         </message>
         <message>
             <source>Your Windows account</source>
-            <translation type="unfinished" />
+            <translation>Windows-kontoen din</translation>
         </message>
         <message>
             <source>Windows apps open as this account</source>
-            <translation type="unfinished" />
+            <translation>Windows-apper åpnes som denne kontoen</translation>
         </message>
         <message>
             <source>Password for %1</source>
-            <translation type="unfinished" />
+            <translation>Passord for %1</translation>
         </message>
         <message>
             <source>Windows password</source>
-            <translation type="unfinished" />
+            <translation>Windows-passord</translation>
         </message>
         <message>
             <source>Intel built-in graphics</source>
-            <translation type="unfinished" />
+            <translation>Intel innebygd grafikk</translation>
         </message>
         <message>
             <source>graphics card</source>
-            <translation type="unfinished" />
+            <translation>grafikkort</translation>
         </message>
         <message>
             <source>Graphics for Windows</source>
-            <translation type="unfinished" />
+            <translation>Grafikk for Windows</translation>
         </message>
         <message>
             <source>Windows draws on the processor, as without a graphics device.</source>
-            <translation type="unfinished" />
+            <translation>Windows tegner med prosessoren, som uten grafikkenhet.</translation>
         </message>
         <message>
             <source>Faster for 3D and design apps. Wild OS can't use that graphics device while Windows has it, and Windows shuts down instead of saving to disk.</source>
-            <translation type="unfinished" />
+            <translation>Raskere for 3D- og designapper. Wild OS kan ikke bruke den grafikkenheten mens Windows har den, og Windows slås av i stedet for å lagre til disk.</translation>
         </message>
         <message>
             <source>Windows gets a share of the built-in graphics, for smoother apps at almost no cost to Wild OS.</source>
-            <translation type="unfinished" />
-        </message>
-        <message>
-            <source>Nothing is shared automatically on this PC. Choose a graphics device Wild OS isn't using to give it to Windows.</source>
-            <translation type="unfinished" />
+            <translation>Windows får en andel av den innebygde grafikken, for jevnere apper nesten uten kostnad for Wild OS.</translation>
         </message>
         <message>
             <source>Give Windows the %1</source>
-            <translation type="unfinished" />
+            <translation>Gi Windows %1</translation>
         </message>
         <message>
             <source>Your Microsoft account's password, not your PIN. Leave it empty if Windows signs you in without one. Windows mode never changes it.</source>
-            <translation type="unfinished" />
+            <translation>Passordet til Microsoft-kontoen din, ikke PIN-koden. La det stå tomt hvis Windows logger deg på uten passord. Windows-modus endrer det aldri.</translation>
         </message>
         <message>
             <source>The one you sign in to Windows with. Leave it empty if Windows signs you in without one. Windows mode never changes it.</source>
-            <translation type="unfinished" />
+            <translation>Passordet du logger på Windows med. La det stå tomt hvis Windows logger deg på uten passord. Windows-modus endrer det aldri.</translation>
+        </message>
+        <message>
+            <source>None</source>
+            <translation>Ingen</translation>
+        </message>
+        <message>
+            <source>Give Windows a share of the %1</source>
+            <translation>Gi Windows en andel av %1</translation>
+        </message>
+        <message>
+            <source>%1 (needs a restart)</source>
+            <translation>%1 (krever omstart)</translation>
+        </message>
+        <message>
+            <source>%1 (not available)</source>
+            <translation>%1 (ikke tilgjengelig)</translation>
+        </message>
+        <message>
+            <source>It shows your screens.</source>
+            <translation>Den viser skjermene dine.</translation>
+        </message>
+        <message>
+            <source>This PC starts up on it.</source>
+            <translation>PC-en starter opp med den.</translation>
+        </message>
+        <message>
+            <source>Wild OS needs it, as this PC has no other graphics.</source>
+            <translation>Wild OS trenger den, siden denne PC-en ikke har annen grafikk.</translation>
+        </message>
+        <message>
+            <source>It shares its IOMMU group with other devices.</source>
+            <translation>Den deler IOMMU-gruppen sin med andre enheter.</translation>
+        </message>
+        <message>
+            <source>This PC needs 15 GB of memory or more.</source>
+            <translation>Denne PC-en trenger 15 GB minne eller mer.</translation>
+        </message>
+        <message>
+            <source>The IOMMU is off in this PC's firmware settings.</source>
+            <translation>IOMMU er slått av i fastvareinnstillingene på denne PC-en.</translation>
+        </message>
+        <message>
+            <source>This generation of Intel graphics can't keep a share apart from Wild OS.</source>
+            <translation>Denne generasjonen Intel-grafikk kan ikke holde en andel atskilt fra Wild OS.</translation>
+        </message>
+        <message>
+            <source>This graphics can't be split into shares.</source>
+            <translation>Denne grafikken kan ikke deles opp i andeler.</translation>
+        </message>
+        <message>
+            <source>It stopped working properly with Windows before.</source>
+            <translation>Den sluttet å fungere ordentlig med Windows tidligere.</translation>
+        </message>
+        <message>
+            <source>It isn't on this PC now.</source>
+            <translation>Den er ikke i denne PC-en nå.</translation>
+        </message>
+        <message>
+            <source>Intel graphics switches to its newer driver.</source>
+            <translation>Intel-grafikken bytter til den nyere driveren sin.</translation>
+        </message>
+        <message>
+            <source>Wild OS includes the built-in graphics in the IOMMU.</source>
+            <translation>Wild OS tar med den innebygde grafikken i IOMMU.</translation>
+        </message>
+        <message>
+            <source>Needs a restart. %1</source>
+            <translation>Krever omstart. %1</translation>
+        </message>
+        <message>
+            <source>%1 isn't possible. %2</source>
+            <translation>Ikke mulig: %1. %2</translation>
+        </message>
+        <message>
+            <source>Automatic gives Windows a share of the %1 after this PC restarts.</source>
+            <translation>Automatisk gir Windows en andel av %1 etter at PC-en har startet på nytt.</translation>
+        </message>
+        <message>
+            <source>Automatic gives Windows a share of the %1.</source>
+            <translation>Automatisk gir Windows en andel av %1.</translation>
+        </message>
+        <message>
+            <source>This PC has no graphics Windows can share, so Windows draws on the processor.</source>
+            <translation>Denne PC-en har ingen grafikk Windows kan dele, så Windows tegner med prosessoren.</translation>
+        </message>
+        <message>
+            <source>Automatic gives Windows nothing on this PC. Choose "%1" instead.</source>
+            <translation>Automatisk gir ikke Windows noe på denne PC-en. Velg «%1» i stedet.</translation>
         </message>
     </context>
     <context>
@@ -1466,6 +1550,14 @@
         <message>
             <source>Installing now. Word and the others appear in Start when it's done.</source>
             <translation>Installerer nå. Word og de andre vises i Start når det er ferdig.</translation>
+        </message>
+        <message>
+            <source>Some of the parts Windows mode runs on can't be installed on this PC. Send it with Report a problem so we can put it right.</source>
+            <translation>Noen av delene Windows-modus kjører på, kan ikke installeres på denne PC-en. Send det med Rapporter et problem, så vi kan rette det opp.</translation>
+        </message>
+        <message>
+            <source>Checking it against Microsoft's signature, %1%</source>
+            <translation>Kontrollerer den mot Microsofts signatur, %1%</translation>
         </message>
     </context>
 </TS>

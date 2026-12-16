@@ -434,87 +434,171 @@
         </message>
         <message>
             <source>Windows</source>
-            <translation type="unfinished" />
+            <translation>Windows</translation>
         </message>
         <message>
             <source>The Windows on this PC is hibernated. Start it, choose Restart, then come back to use it here.</source>
-            <translation type="unfinished" />
+            <translation>이 PC의 Windows가 최대 절전 상태입니다. Windows를 시작하고 다시 시작을 선택한 다음, 돌아와서 여기서 사용하세요.</translation>
         </message>
         <message>
             <source>The Windows on this PC is Windows Home, which can't show its apps here. A new copy can.</source>
-            <translation type="unfinished" />
+            <translation>이 PC의 Windows는 Windows Home이라 여기에 앱을 표시할 수 없습니다. 새 복사본은 가능합니다.</translation>
         </message>
         <message>
             <source>Your apps, files and settings, as they are. Its drive is Windows' own while Windows runs, and comes back to Wild OS when it shuts down.</source>
-            <translation type="unfinished" />
+            <translation>앱, 파일, 설정을 그대로 사용합니다. Windows가 실행되는 동안에는 드라이브를 Windows가 사용하고, 종료되면 Wild OS로 돌아옵니다.</translation>
         </message>
         <message>
             <source>A new copy just for Windows mode. Or use the Windows on this PC, with your apps and settings.</source>
-            <translation type="unfinished" />
+            <translation>Windows 모드 전용 새 복사본입니다. 또는 앱과 설정이 그대로 있는 이 PC의 Windows를 사용하세요.</translation>
         </message>
         <message>
             <source>A new copy</source>
-            <translation type="unfinished" />
+            <translation>새 복사본</translation>
         </message>
         <message>
             <source>The Windows on this PC</source>
-            <translation type="unfinished" />
+            <translation>이 PC의 Windows</translation>
         </message>
         <message>
             <source>Your Windows account</source>
-            <translation type="unfinished" />
+            <translation>Windows 계정</translation>
         </message>
         <message>
             <source>Windows apps open as this account</source>
-            <translation type="unfinished" />
+            <translation>Windows 앱이 이 계정으로 열립니다</translation>
         </message>
         <message>
             <source>Password for %1</source>
-            <translation type="unfinished" />
+            <translation>%1 암호</translation>
         </message>
         <message>
             <source>Windows password</source>
-            <translation type="unfinished" />
+            <translation>Windows 암호</translation>
         </message>
         <message>
             <source>Intel built-in graphics</source>
-            <translation type="unfinished" />
+            <translation>Intel 내장 그래픽</translation>
         </message>
         <message>
             <source>graphics card</source>
-            <translation type="unfinished" />
+            <translation>그래픽 카드</translation>
         </message>
         <message>
             <source>Graphics for Windows</source>
-            <translation type="unfinished" />
+            <translation>Windows용 그래픽</translation>
         </message>
         <message>
             <source>Windows draws on the processor, as without a graphics device.</source>
-            <translation type="unfinished" />
+            <translation>그래픽 장치가 없을 때처럼 Windows가 프로세서로 화면을 그립니다.</translation>
         </message>
         <message>
             <source>Faster for 3D and design apps. Wild OS can't use that graphics device while Windows has it, and Windows shuts down instead of saving to disk.</source>
-            <translation type="unfinished" />
+            <translation>3D 및 디자인 앱이 더 빨라집니다. Windows가 그 그래픽 장치를 쓰는 동안에는 Wild OS가 사용할 수 없으며, Windows는 디스크에 저장하지 않고 종료됩니다.</translation>
         </message>
         <message>
             <source>Windows gets a share of the built-in graphics, for smoother apps at almost no cost to Wild OS.</source>
-            <translation type="unfinished" />
-        </message>
-        <message>
-            <source>Nothing is shared automatically on this PC. Choose a graphics device Wild OS isn't using to give it to Windows.</source>
-            <translation type="unfinished" />
+            <translation>Windows가 내장 그래픽의 일부를 사용하므로, Wild OS에 거의 부담 없이 앱이 더 부드럽게 실행됩니다.</translation>
         </message>
         <message>
             <source>Give Windows the %1</source>
-            <translation type="unfinished" />
+            <translation>Windows에 %1 할당</translation>
         </message>
         <message>
             <source>Your Microsoft account's password, not your PIN. Leave it empty if Windows signs you in without one. Windows mode never changes it.</source>
-            <translation type="unfinished" />
+            <translation>PIN이 아닌 Microsoft 계정 암호입니다. 암호 없이 Windows에 로그인한다면 비워 두세요. Windows 모드는 이 암호를 변경하지 않습니다.</translation>
         </message>
         <message>
             <source>The one you sign in to Windows with. Leave it empty if Windows signs you in without one. Windows mode never changes it.</source>
-            <translation type="unfinished" />
+            <translation>Windows에 로그인할 때 쓰는 암호입니다. 암호 없이 Windows에 로그인한다면 비워 두세요. Windows 모드는 이 암호를 변경하지 않습니다.</translation>
+        </message>
+        <message>
+            <source>None</source>
+            <translation>없음</translation>
+        </message>
+        <message>
+            <source>Give Windows a share of the %1</source>
+            <translation>Windows에 %1 일부 할당</translation>
+        </message>
+        <message>
+            <source>%1 (needs a restart)</source>
+            <translation>%1 (다시 시작 필요)</translation>
+        </message>
+        <message>
+            <source>%1 (not available)</source>
+            <translation>%1 (사용할 수 없음)</translation>
+        </message>
+        <message>
+            <source>It shows your screens.</source>
+            <translation>화면 표시에 사용 중입니다.</translation>
+        </message>
+        <message>
+            <source>This PC starts up on it.</source>
+            <translation>이 PC가 이 장치로 부팅됩니다.</translation>
+        </message>
+        <message>
+            <source>Wild OS needs it, as this PC has no other graphics.</source>
+            <translation>이 PC에 다른 그래픽이 없어서 Wild OS에 필요합니다.</translation>
+        </message>
+        <message>
+            <source>It shares its IOMMU group with other devices.</source>
+            <translation>다른 장치와 IOMMU 그룹을 공유합니다.</translation>
+        </message>
+        <message>
+            <source>This PC needs 15 GB of memory or more.</source>
+            <translation>이 PC에는 15GB 이상의 메모리가 필요합니다.</translation>
+        </message>
+        <message>
+            <source>The IOMMU is off in this PC's firmware settings.</source>
+            <translation>이 PC의 펌웨어 설정에서 IOMMU가 꺼져 있습니다.</translation>
+        </message>
+        <message>
+            <source>This generation of Intel graphics can't keep a share apart from Wild OS.</source>
+            <translation>이 세대의 Intel 그래픽은 일부를 Wild OS와 분리해 둘 수 없습니다.</translation>
+        </message>
+        <message>
+            <source>This graphics can't be split into shares.</source>
+            <translation>이 그래픽은 나눌 수 없습니다.</translation>
+        </message>
+        <message>
+            <source>It stopped working properly with Windows before.</source>
+            <translation>이전에 Windows에서 제대로 작동하지 않았습니다.</translation>
+        </message>
+        <message>
+            <source>It isn't on this PC now.</source>
+            <translation>지금 이 PC에 없습니다.</translation>
+        </message>
+        <message>
+            <source>Intel graphics switches to its newer driver.</source>
+            <translation>Intel 그래픽이 최신 드라이버로 전환됩니다.</translation>
+        </message>
+        <message>
+            <source>Wild OS includes the built-in graphics in the IOMMU.</source>
+            <translation>Wild OS가 내장 그래픽을 IOMMU에 포함합니다.</translation>
+        </message>
+        <message>
+            <source>Needs a restart. %1</source>
+            <translation>다시 시작해야 합니다. %1</translation>
+        </message>
+        <message>
+            <source>%1 isn't possible. %2</source>
+            <translation>%1 항목은 선택할 수 없습니다. %2</translation>
+        </message>
+        <message>
+            <source>Automatic gives Windows a share of the %1 after this PC restarts.</source>
+            <translation>자동은 이 PC를 다시 시작한 후 %1의 일부를 Windows에 할당합니다.</translation>
+        </message>
+        <message>
+            <source>Automatic gives Windows a share of the %1.</source>
+            <translation>자동은 %1의 일부를 Windows에 할당합니다.</translation>
+        </message>
+        <message>
+            <source>This PC has no graphics Windows can share, so Windows draws on the processor.</source>
+            <translation>이 PC에는 Windows가 공유할 수 있는 그래픽이 없어서 Windows가 프로세서로 화면을 그립니다.</translation>
+        </message>
+        <message>
+            <source>Automatic gives Windows nothing on this PC. Choose "%1" instead.</source>
+            <translation>자동은 이 PC에서 Windows에 아무것도 주지 않습니다. 대신 "%1"을(를) 선택하세요.</translation>
         </message>
     </context>
     <context>
@@ -1466,6 +1550,14 @@
         <message>
             <source>Installing now. Word and the others appear in Start when it's done.</source>
             <translation>지금 설치 중입니다. 완료되면 Word 등이 시작 메뉴에 나타납니다.</translation>
+        </message>
+        <message>
+            <source>Some of the parts Windows mode runs on can't be installed on this PC. Send it with Report a problem so we can put it right.</source>
+            <translation>Windows 모드 실행에 필요한 일부 구성 요소를 이 PC에 설치할 수 없습니다. 문제 보고로 보내 주시면 해결하겠습니다.</translation>
+        </message>
+        <message>
+            <source>Checking it against Microsoft's signature, %1%</source>
+            <translation>Microsoft 서명으로 확인하는 중, %1%</translation>
         </message>
     </context>
 </TS>

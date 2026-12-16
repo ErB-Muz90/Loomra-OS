@@ -22628,7 +22628,7 @@
         </message>
         <message>
             <source>Intel built-in graphics</source>
-            <translation>Grafis bawaan Intel</translation>
+            <translation>grafis bawaan Intel</translation>
         </message>
         <message>
             <source>graphics card</source>
@@ -22637,14 +22637,6 @@
         <message>
             <source>Graphics for Windows</source>
             <translation>Grafis untuk Windows</translation>
-        </message>
-        <message>
-            <source>Off. Windows draws on the processor.</source>
-            <translation>Nonaktif. Windows menggambar dengan prosesor.</translation>
-        </message>
-        <message>
-            <source>Windows gets it after this PC restarts.</source>
-            <translation>Windows mendapatkannya setelah PC ini dimulai ulang.</translation>
         </message>
         <message>
             <source>Windows has a share of the built-in graphics.</source>
@@ -22663,16 +22655,100 @@
             <translation>Windows mendapat %1 saat dimulai berikutnya, setelah tidak ada aplikasi Windows yang terbuka.</translation>
         </message>
         <message>
-            <source>Nothing is shared automatically on this PC. Choose a graphics device Wild OS isn't using to give it to Windows.</source>
-            <translation>Tidak ada yang dibagikan secara otomatis di PC ini. Pilih perangkat grafis yang tidak digunakan Wild OS untuk diberikan ke Windows.</translation>
-        </message>
-        <message>
             <source>This PC has no graphics Windows can share, so Windows draws on the processor.</source>
             <translation>PC ini tidak memiliki grafis yang dapat dibagikan dengan Windows, jadi Windows menggambar dengan prosesor.</translation>
         </message>
         <message>
             <source>Give Windows the %1</source>
             <translation>Berikan %1 ke Windows</translation>
+        </message>
+        <message>
+            <source>None</source>
+            <translation>Tidak ada</translation>
+        </message>
+        <message>
+            <source>Give Windows a share of the %1</source>
+            <translation>Berikan bagian dari %1 ke Windows</translation>
+        </message>
+        <message>
+            <source>%1 (needs a restart)</source>
+            <translation>%1 (perlu mulai ulang)</translation>
+        </message>
+        <message>
+            <source>%1 (not available)</source>
+            <translation>%1 (tidak tersedia)</translation>
+        </message>
+        <message>
+            <source>It shows your screens.</source>
+            <translation>Perangkat ini menampilkan layar Anda.</translation>
+        </message>
+        <message>
+            <source>This PC starts up on it.</source>
+            <translation>PC ini dimulai dengan perangkat ini.</translation>
+        </message>
+        <message>
+            <source>Wild OS needs it, as this PC has no other graphics.</source>
+            <translation>Wild OS membutuhkannya, karena PC ini tidak memiliki grafis lain.</translation>
+        </message>
+        <message>
+            <source>It shares its IOMMU group with other devices.</source>
+            <translation>Perangkat ini berbagi grup IOMMU dengan perangkat lain.</translation>
+        </message>
+        <message>
+            <source>This PC needs 15 GB of memory or more.</source>
+            <translation>PC ini memerlukan memori 15 GB atau lebih.</translation>
+        </message>
+        <message>
+            <source>The IOMMU is off in this PC's firmware settings.</source>
+            <translation>IOMMU nonaktif di pengaturan firmware PC ini.</translation>
+        </message>
+        <message>
+            <source>This generation of Intel graphics can't keep a share apart from Wild OS.</source>
+            <translation>Generasi grafis Intel ini tidak dapat memisahkan bagiannya dari Wild OS.</translation>
+        </message>
+        <message>
+            <source>This graphics can't be split into shares.</source>
+            <translation>Grafis ini tidak dapat dibagi menjadi beberapa bagian.</translation>
+        </message>
+        <message>
+            <source>It stopped working properly with Windows before.</source>
+            <translation>Perangkat ini sebelumnya pernah tidak berfungsi dengan baik di Windows.</translation>
+        </message>
+        <message>
+            <source>It isn't on this PC now.</source>
+            <translation>Perangkat ini sedang tidak ada di PC ini.</translation>
+        </message>
+        <message>
+            <source>Intel graphics switches to its newer driver.</source>
+            <translation>Grafis Intel beralih ke driver yang lebih baru.</translation>
+        </message>
+        <message>
+            <source>Wild OS includes the built-in graphics in the IOMMU.</source>
+            <translation>Wild OS memasukkan grafis bawaan ke dalam IOMMU.</translation>
+        </message>
+        <message>
+            <source>Needs a restart. %1</source>
+            <translation>Perlu mulai ulang. %1</translation>
+        </message>
+        <message>
+            <source>Automatic gives Windows a share of the %1 after this PC restarts.</source>
+            <translation>Otomatis memberi Windows bagian dari %1 setelah PC ini dimulai ulang.</translation>
+        </message>
+        <message>
+            <source>Automatic gives Windows a share of the %1.</source>
+            <translation>Otomatis memberi Windows bagian dari %1.</translation>
+        </message>
+        <message>
+            <source>%1 isn't possible. %2</source>
+            <translation>%1 tidak dapat dilakukan. %2</translation>
+        </message>
+        <message>
+            <source>None. Windows draws on the processor.</source>
+            <translation>Tidak ada. Windows menggambar dengan prosesor.</translation>
+        </message>
+        <message>
+            <source>Automatic gives Windows nothing on this PC. Choose "%1" instead.</source>
+            <translation>Otomatis tidak memberi Windows apa pun di PC ini. Pilih "%1" sebagai gantinya.</translation>
         </message>
     </context>
     <context>

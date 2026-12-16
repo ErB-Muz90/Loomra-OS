@@ -434,87 +434,171 @@
         </message>
         <message>
             <source>Windows</source>
-            <translation type="unfinished" />
+            <translation>„Windows“</translation>
         </message>
         <message>
             <source>The Windows on this PC is hibernated. Start it, choose Restart, then come back to use it here.</source>
-            <translation type="unfinished" />
+            <translation>Šio kompiuterio „Windows“ yra užmigdyta. Paleiskite ją, pasirinkite „Paleisti iš naujo“ ir grįžkite, kad galėtumėte ją naudoti čia.</translation>
         </message>
         <message>
             <source>The Windows on this PC is Windows Home, which can't show its apps here. A new copy can.</source>
-            <translation type="unfinished" />
+            <translation>Šio kompiuterio „Windows“ yra „Windows Home“, kuri čia negali rodyti savo programų. Nauja kopija gali.</translation>
         </message>
         <message>
             <source>Your apps, files and settings, as they are. Its drive is Windows' own while Windows runs, and comes back to Wild OS when it shuts down.</source>
-            <translation type="unfinished" />
+            <translation>Jūsų programos, failai ir nustatymai, tokie, kokie yra. Kol „Windows“ veikia, jos diskas priklauso „Windows“, o jai išsijungus grįžta Wild OS.</translation>
         </message>
         <message>
             <source>A new copy just for Windows mode. Or use the Windows on this PC, with your apps and settings.</source>
-            <translation type="unfinished" />
+            <translation>Nauja kopija, skirta tik „Windows“ režimui. Arba naudokite šio kompiuterio „Windows“ su savo programomis ir nustatymais.</translation>
         </message>
         <message>
             <source>A new copy</source>
-            <translation type="unfinished" />
+            <translation>Nauja kopija</translation>
         </message>
         <message>
             <source>The Windows on this PC</source>
-            <translation type="unfinished" />
+            <translation>Šio kompiuterio „Windows“</translation>
         </message>
         <message>
             <source>Your Windows account</source>
-            <translation type="unfinished" />
+            <translation>Jūsų „Windows“ paskyra</translation>
         </message>
         <message>
             <source>Windows apps open as this account</source>
-            <translation type="unfinished" />
+            <translation>„Windows“ programos atidaromos šia paskyra</translation>
         </message>
         <message>
             <source>Password for %1</source>
-            <translation type="unfinished" />
+            <translation>%1 slaptažodis</translation>
         </message>
         <message>
             <source>Windows password</source>
-            <translation type="unfinished" />
+            <translation>„Windows“ slaptažodis</translation>
         </message>
         <message>
             <source>Intel built-in graphics</source>
-            <translation type="unfinished" />
+            <translation>Integruota Intel grafika</translation>
         </message>
         <message>
             <source>graphics card</source>
-            <translation type="unfinished" />
+            <translation>Vaizdo plokštė</translation>
         </message>
         <message>
             <source>Graphics for Windows</source>
-            <translation type="unfinished" />
+            <translation>Grafika „Windows“</translation>
         </message>
         <message>
             <source>Windows draws on the processor, as without a graphics device.</source>
-            <translation type="unfinished" />
+            <translation>„Windows“ piešia procesoriumi, kaip be grafikos įrenginio.</translation>
         </message>
         <message>
             <source>Faster for 3D and design apps. Wild OS can't use that graphics device while Windows has it, and Windows shuts down instead of saving to disk.</source>
-            <translation type="unfinished" />
+            <translation>Greitesnės 3D ir dizaino programos. Kol tas grafikos įrenginys priklauso „Windows“, Wild OS negali jo naudoti, o „Windows“ išsijungia, užuot įrašiusi būseną į diską.</translation>
         </message>
         <message>
             <source>Windows gets a share of the built-in graphics, for smoother apps at almost no cost to Wild OS.</source>
-            <translation type="unfinished" />
-        </message>
-        <message>
-            <source>Nothing is shared automatically on this PC. Choose a graphics device Wild OS isn't using to give it to Windows.</source>
-            <translation type="unfinished" />
+            <translation>„Windows“ gauna dalį integruotos grafikos, todėl programos veikia sklandžiau, beveik neapkraunant Wild OS.</translation>
         </message>
         <message>
             <source>Give Windows the %1</source>
-            <translation type="unfinished" />
+            <translation>Atiduoti „Windows“: %1</translation>
         </message>
         <message>
             <source>Your Microsoft account's password, not your PIN. Leave it empty if Windows signs you in without one. Windows mode never changes it.</source>
-            <translation type="unfinished" />
+            <translation>Jūsų Microsoft paskyros slaptažodis, ne PIN kodas. Palikite tuščią, jei „Windows“ jus prijungia be jo. „Windows“ režimas jo niekada nekeičia.</translation>
         </message>
         <message>
             <source>The one you sign in to Windows with. Leave it empty if Windows signs you in without one. Windows mode never changes it.</source>
-            <translation type="unfinished" />
+            <translation>Slaptažodis, kuriuo prisijungiate prie „Windows“. Palikite tuščią, jei „Windows“ jus prijungia be jo. „Windows“ režimas jo niekada nekeičia.</translation>
+        </message>
+        <message>
+            <source>None</source>
+            <translation>Nėra</translation>
+        </message>
+        <message>
+            <source>Give Windows a share of the %1</source>
+            <translation>Atiduoti „Windows“ dalį: %1</translation>
+        </message>
+        <message>
+            <source>%1 (needs a restart)</source>
+            <translation>%1 (reikia paleisti iš naujo)</translation>
+        </message>
+        <message>
+            <source>%1 (not available)</source>
+            <translation>%1 (nepasiekiama)</translation>
+        </message>
+        <message>
+            <source>It shows your screens.</source>
+            <translation>Jis rodo jūsų ekranus.</translation>
+        </message>
+        <message>
+            <source>This PC starts up on it.</source>
+            <translation>Šis kompiuteris paleidžiamas naudojant jį.</translation>
+        </message>
+        <message>
+            <source>Wild OS needs it, as this PC has no other graphics.</source>
+            <translation>Jo reikia Wild OS, nes šiame kompiuteryje nėra kitos grafikos.</translation>
+        </message>
+        <message>
+            <source>It shares its IOMMU group with other devices.</source>
+            <translation>Jis dalijasi savo IOMMU grupe su kitais įrenginiais.</translation>
+        </message>
+        <message>
+            <source>This PC needs 15 GB of memory or more.</source>
+            <translation>Šiam kompiuteriui reikia 15 GB ar daugiau atminties.</translation>
+        </message>
+        <message>
+            <source>The IOMMU is off in this PC's firmware settings.</source>
+            <translation>IOMMU išjungtas šio kompiuterio programinės aparatinės įrangos nustatymuose.</translation>
+        </message>
+        <message>
+            <source>This generation of Intel graphics can't keep a share apart from Wild OS.</source>
+            <translation>Šios kartos Intel grafika negali laikyti dalies atskirai nuo Wild OS.</translation>
+        </message>
+        <message>
+            <source>This graphics can't be split into shares.</source>
+            <translation>Šios grafikos negalima padalyti į dalis.</translation>
+        </message>
+        <message>
+            <source>It stopped working properly with Windows before.</source>
+            <translation>Anksčiau jis nustojo tinkamai veikti su „Windows“.</translation>
+        </message>
+        <message>
+            <source>It isn't on this PC now.</source>
+            <translation>Šiuo metu jo nėra šiame kompiuteryje.</translation>
+        </message>
+        <message>
+            <source>Intel graphics switches to its newer driver.</source>
+            <translation>Intel grafika pereina prie naujesnės tvarkyklės.</translation>
+        </message>
+        <message>
+            <source>Wild OS includes the built-in graphics in the IOMMU.</source>
+            <translation>Wild OS įtraukia integruotą grafiką į IOMMU.</translation>
+        </message>
+        <message>
+            <source>Needs a restart. %1</source>
+            <translation>Reikia paleisti iš naujo. %1</translation>
+        </message>
+        <message>
+            <source>%1 isn't possible. %2</source>
+            <translation>Negalima: %1. %2</translation>
+        </message>
+        <message>
+            <source>Automatic gives Windows a share of the %1 after this PC restarts.</source>
+            <translation>Parinktis „Automatinis“, paleidus šį kompiuterį iš naujo, atiduoda „Windows“ dalį įrenginio %1.</translation>
+        </message>
+        <message>
+            <source>Automatic gives Windows a share of the %1.</source>
+            <translation>Parinktis „Automatinis“ atiduoda „Windows“ dalį įrenginio %1.</translation>
+        </message>
+        <message>
+            <source>This PC has no graphics Windows can share, so Windows draws on the processor.</source>
+            <translation>Šiame kompiuteryje nėra grafikos, kurią „Windows“ galėtų bendrinti, todėl „Windows“ piešia procesoriumi.</translation>
+        </message>
+        <message>
+            <source>Automatic gives Windows nothing on this PC. Choose "%1" instead.</source>
+            <translation>Automatinis šiame kompiuteryje Windows nieko neskiria. Vietoj to pasirinkite „%1“.</translation>
         </message>
     </context>
     <context>
@@ -1466,6 +1550,14 @@
         <message>
             <source>Installing now. Word and the others appear in Start when it's done.</source>
             <translation>Diegiama. Baigus Word ir kitos programos atsiras meniu Pradžia.</translation>
+        </message>
+        <message>
+            <source>Some of the parts Windows mode runs on can't be installed on this PC. Send it with Report a problem so we can put it right.</source>
+            <translation>Kai kurių dalių, kuriomis veikia „Windows“ režimas, negalima įdiegti šiame kompiuteryje. Nusiųskite tai per „Pranešti apie problemą“, kad galėtume tai ištaisyti.</translation>
+        </message>
+        <message>
+            <source>Checking it against Microsoft's signature, %1%</source>
+            <translation>Tikrinama pagal Microsoft parašą, %1%</translation>
         </message>
     </context>
 </TS>

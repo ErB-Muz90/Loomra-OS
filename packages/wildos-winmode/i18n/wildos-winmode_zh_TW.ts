@@ -432,6 +432,174 @@
             <source>Back</source>
             <translation>返回</translation>
         </message>
+        <message>
+            <source>Windows</source>
+            <translation>Windows</translation>
+        </message>
+        <message>
+            <source>The Windows on this PC is hibernated. Start it, choose Restart, then come back to use it here.</source>
+            <translation>這部電腦上的 Windows 處於休眠狀態。請啟動它，選擇「重新啟動」，然後回來在這裡使用它。</translation>
+        </message>
+        <message>
+            <source>The Windows on this PC is Windows Home, which can't show its apps here. A new copy can.</source>
+            <translation>這部電腦上的 Windows 是 Windows Home，無法在這裡顯示其應用程式。新副本可以。</translation>
+        </message>
+        <message>
+            <source>Your apps, files and settings, as they are. Its drive is Windows' own while Windows runs, and comes back to Wild OS when it shuts down.</source>
+            <translation>您的應用程式、檔案和設定，維持原樣。Windows 執行時，它的磁碟機歸 Windows 使用；Windows 關機後會交還給 Wild OS。</translation>
+        </message>
+        <message>
+            <source>A new copy just for Windows mode. Or use the Windows on this PC, with your apps and settings.</source>
+            <translation>僅供 Windows 模式使用的新副本。也可以使用這部電腦上的 Windows，保留您的應用程式和設定。</translation>
+        </message>
+        <message>
+            <source>A new copy</source>
+            <translation>新副本</translation>
+        </message>
+        <message>
+            <source>The Windows on this PC</source>
+            <translation>這部電腦上的 Windows</translation>
+        </message>
+        <message>
+            <source>Your Windows account</source>
+            <translation>您的 Windows 帳戶</translation>
+        </message>
+        <message>
+            <source>Windows apps open as this account</source>
+            <translation>Windows 應用程式以此帳戶開啟</translation>
+        </message>
+        <message>
+            <source>Password for %1</source>
+            <translation>%1 的密碼</translation>
+        </message>
+        <message>
+            <source>Your Microsoft account's password, not your PIN. Leave it empty if Windows signs you in without one. Windows mode never changes it.</source>
+            <translation>您的 Microsoft 帳戶密碼，不是 PIN。如果 Windows 不需密碼就能讓您登入，請留空。Windows 模式絕不會變更它。</translation>
+        </message>
+        <message>
+            <source>The one you sign in to Windows with. Leave it empty if Windows signs you in without one. Windows mode never changes it.</source>
+            <translation>您登入 Windows 時使用的密碼。如果 Windows 不需密碼就能讓您登入，請留空。Windows 模式絕不會變更它。</translation>
+        </message>
+        <message>
+            <source>Windows password</source>
+            <translation>Windows 密碼</translation>
+        </message>
+        <message>
+            <source>None</source>
+            <translation>無</translation>
+        </message>
+        <message>
+            <source>Intel built-in graphics</source>
+            <translation>Intel 內建顯示晶片</translation>
+        </message>
+        <message>
+            <source>graphics card</source>
+            <translation>顯示卡</translation>
+        </message>
+        <message>
+            <source>Give Windows a share of the %1</source>
+            <translation>將部分 %1 交給 Windows</translation>
+        </message>
+        <message>
+            <source>Give Windows the %1</source>
+            <translation>將 %1 交給 Windows</translation>
+        </message>
+        <message>
+            <source>%1 (needs a restart)</source>
+            <translation>%1（需要重新啟動）</translation>
+        </message>
+        <message>
+            <source>%1 (not available)</source>
+            <translation>%1（無法使用）</translation>
+        </message>
+        <message>
+            <source>It shows your screens.</source>
+            <translation>它負責顯示您的螢幕。</translation>
+        </message>
+        <message>
+            <source>This PC starts up on it.</source>
+            <translation>這部電腦透過它開機。</translation>
+        </message>
+        <message>
+            <source>Wild OS needs it, as this PC has no other graphics.</source>
+            <translation>Wild OS 需要它，因為這部電腦沒有其他圖形裝置。</translation>
+        </message>
+        <message>
+            <source>It shares its IOMMU group with other devices.</source>
+            <translation>它與其他裝置共用 IOMMU 群組。</translation>
+        </message>
+        <message>
+            <source>This PC needs 15 GB of memory or more.</source>
+            <translation>這部電腦需要 15 GB 以上的記憶體。</translation>
+        </message>
+        <message>
+            <source>The IOMMU is off in this PC's firmware settings.</source>
+            <translation>這部電腦的韌體設定中已關閉 IOMMU。</translation>
+        </message>
+        <message>
+            <source>This generation of Intel graphics can't keep a share apart from Wild OS.</source>
+            <translation>這一代 Intel 顯示晶片無法讓分出的部分與 Wild OS 保持隔離。</translation>
+        </message>
+        <message>
+            <source>This graphics can't be split into shares.</source>
+            <translation>這個圖形裝置無法分割成多個部分。</translation>
+        </message>
+        <message>
+            <source>It stopped working properly with Windows before.</source>
+            <translation>它之前在 Windows 中無法正常運作。</translation>
+        </message>
+        <message>
+            <source>It isn't on this PC now.</source>
+            <translation>它目前不在這部電腦上。</translation>
+        </message>
+        <message>
+            <source>Intel graphics switches to its newer driver.</source>
+            <translation>Intel 顯示晶片會切換為較新的驅動程式。</translation>
+        </message>
+        <message>
+            <source>Wild OS includes the built-in graphics in the IOMMU.</source>
+            <translation>Wild OS 會將內建顯示晶片納入 IOMMU。</translation>
+        </message>
+        <message>
+            <source>Needs a restart. %1</source>
+            <translation>需要重新啟動。%1</translation>
+        </message>
+        <message>
+            <source>Graphics for Windows</source>
+            <translation>Windows 的圖形</translation>
+        </message>
+        <message>
+            <source>%1 isn't possible. %2</source>
+            <translation>無法使用「%1」。%2</translation>
+        </message>
+        <message>
+            <source>Windows draws on the processor, as without a graphics device.</source>
+            <translation>Windows 會使用處理器繪圖，就像沒有圖形裝置一樣。</translation>
+        </message>
+        <message>
+            <source>Faster for 3D and design apps. Wild OS can't use that graphics device while Windows has it, and Windows shuts down instead of saving to disk.</source>
+            <translation>3D 和設計類應用程式更快。Windows 使用該圖形裝置時，Wild OS 無法使用它，且 Windows 會直接關機，而不是儲存到磁碟。</translation>
+        </message>
+        <message>
+            <source>Windows gets a share of the built-in graphics, for smoother apps at almost no cost to Wild OS.</source>
+            <translation>Windows 會取得部分內建顯示晶片，讓應用程式更流暢，幾乎不影響 Wild OS。</translation>
+        </message>
+        <message>
+            <source>Automatic gives Windows a share of the %1 after this PC restarts.</source>
+            <translation>「自動」會在這部電腦重新啟動後，將部分 %1 分給 Windows。</translation>
+        </message>
+        <message>
+            <source>Automatic gives Windows a share of the %1.</source>
+            <translation>「自動」會將部分 %1 分給 Windows。</translation>
+        </message>
+        <message>
+            <source>This PC has no graphics Windows can share, so Windows draws on the processor.</source>
+            <translation>這部電腦沒有可與 Windows 共用的圖形裝置，因此 Windows 會使用處理器繪圖。</translation>
+        </message>
+        <message>
+            <source>Automatic gives Windows nothing on this PC. Choose "%1" instead.</source>
+            <translation>「自動」不會在這台電腦上為 Windows 分配任何裝置。請改選「%1」。</translation>
+        </message>
     </context>
     <context>
         <name>PcCheck</name>
@@ -1382,6 +1550,14 @@
         <message>
             <source>Installing now. Word and the others appear in Start when it's done.</source>
             <translation>正在安裝。完成後，Word 等應用程式會出現在「開始」中。</translation>
+        </message>
+        <message>
+            <source>Some of the parts Windows mode runs on can't be installed on this PC. Send it with Report a problem so we can put it right.</source>
+            <translation>Windows 模式所需的部分元件無法安裝到這部電腦上。請透過「回報問題」傳送給我們，讓我們修正。</translation>
+        </message>
+        <message>
+            <source>Checking it against Microsoft's signature, %1%</source>
+            <translation>正在依據 Microsoft 的簽章檢查，%1%</translation>
         </message>
     </context>
 </TS>

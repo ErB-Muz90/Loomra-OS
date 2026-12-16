@@ -434,87 +434,171 @@
         </message>
         <message>
             <source>Windows</source>
-            <translation type="unfinished" />
+            <translation>Windows</translation>
         </message>
         <message>
             <source>The Windows on this PC is hibernated. Start it, choose Restart, then come back to use it here.</source>
-            <translation type="unfinished" />
+            <translation>Bu bilgisayardaki Windows hazırda bekletmede. Windows'u başlatın, Yeniden başlat'ı seçin, sonra burada kullanmak için geri dönün.</translation>
         </message>
         <message>
             <source>The Windows on this PC is Windows Home, which can't show its apps here. A new copy can.</source>
-            <translation type="unfinished" />
+            <translation>Bu bilgisayardaki Windows, uygulamalarını burada gösteremeyen Windows Home. Yeni bir kopya gösterebilir.</translation>
         </message>
         <message>
             <source>Your apps, files and settings, as they are. Its drive is Windows' own while Windows runs, and comes back to Wild OS when it shuts down.</source>
-            <translation type="unfinished" />
+            <translation>Uygulamalarınız, dosyalarınız ve ayarlarınız, oldukları gibi. Sürücüsü Windows çalışırken Windows'a aittir ve Windows kapanınca Wild OS'a geri döner.</translation>
         </message>
         <message>
             <source>A new copy just for Windows mode. Or use the Windows on this PC, with your apps and settings.</source>
-            <translation type="unfinished" />
+            <translation>Yalnızca Windows modu için yeni bir kopya. Ya da bu bilgisayardaki Windows'u uygulamalarınız ve ayarlarınızla kullanın.</translation>
         </message>
         <message>
             <source>A new copy</source>
-            <translation type="unfinished" />
+            <translation>Yeni bir kopya</translation>
         </message>
         <message>
             <source>The Windows on this PC</source>
-            <translation type="unfinished" />
+            <translation>Bu bilgisayardaki Windows</translation>
         </message>
         <message>
             <source>Your Windows account</source>
-            <translation type="unfinished" />
+            <translation>Windows hesabınız</translation>
         </message>
         <message>
             <source>Windows apps open as this account</source>
-            <translation type="unfinished" />
+            <translation>Windows uygulamaları bu hesapla açılır</translation>
         </message>
         <message>
             <source>Password for %1</source>
-            <translation type="unfinished" />
+            <translation>%1 parolası</translation>
         </message>
         <message>
             <source>Windows password</source>
-            <translation type="unfinished" />
+            <translation>Windows parolası</translation>
         </message>
         <message>
             <source>Intel built-in graphics</source>
-            <translation type="unfinished" />
+            <translation>Intel yerleşik grafik</translation>
         </message>
         <message>
             <source>graphics card</source>
-            <translation type="unfinished" />
+            <translation>ekran kartı</translation>
         </message>
         <message>
             <source>Graphics for Windows</source>
-            <translation type="unfinished" />
+            <translation>Windows için grafik</translation>
         </message>
         <message>
             <source>Windows draws on the processor, as without a graphics device.</source>
-            <translation type="unfinished" />
+            <translation>Windows, grafik aygıtı yokmuş gibi işlemciyle çizer.</translation>
         </message>
         <message>
             <source>Faster for 3D and design apps. Wild OS can't use that graphics device while Windows has it, and Windows shuts down instead of saving to disk.</source>
-            <translation type="unfinished" />
+            <translation>3D ve tasarım uygulamaları için daha hızlı. Windows o grafik aygıtını kullanırken Wild OS onu kullanamaz ve Windows diske kaydetmek yerine kapanır.</translation>
         </message>
         <message>
             <source>Windows gets a share of the built-in graphics, for smoother apps at almost no cost to Wild OS.</source>
-            <translation type="unfinished" />
-        </message>
-        <message>
-            <source>Nothing is shared automatically on this PC. Choose a graphics device Wild OS isn't using to give it to Windows.</source>
-            <translation type="unfinished" />
+            <translation>Windows yerleşik grafikten bir pay alır, böylece uygulamalar Wild OS'a neredeyse hiç yük getirmeden daha akıcı çalışır.</translation>
         </message>
         <message>
             <source>Give Windows the %1</source>
-            <translation type="unfinished" />
+            <translation>Windows'a ver: %1</translation>
         </message>
         <message>
             <source>Your Microsoft account's password, not your PIN. Leave it empty if Windows signs you in without one. Windows mode never changes it.</source>
-            <translation type="unfinished" />
+            <translation>Microsoft hesabınızın parolası, PIN'iniz değil. Windows sizi parolasız oturum açtırıyorsa boş bırakın. Windows modu onu asla değiştirmez.</translation>
         </message>
         <message>
             <source>The one you sign in to Windows with. Leave it empty if Windows signs you in without one. Windows mode never changes it.</source>
-            <translation type="unfinished" />
+            <translation>Windows'ta oturum açarken kullandığınız parola. Windows sizi parolasız oturum açtırıyorsa boş bırakın. Windows modu onu asla değiştirmez.</translation>
+        </message>
+        <message>
+            <source>None</source>
+            <translation>Yok</translation>
+        </message>
+        <message>
+            <source>Give Windows a share of the %1</source>
+            <translation>Windows'a pay ver: %1</translation>
+        </message>
+        <message>
+            <source>%1 (needs a restart)</source>
+            <translation>%1 (yeniden başlatma gerekir)</translation>
+        </message>
+        <message>
+            <source>%1 (not available)</source>
+            <translation>%1 (kullanılamıyor)</translation>
+        </message>
+        <message>
+            <source>It shows your screens.</source>
+            <translation>Ekranlarınızı o gösteriyor.</translation>
+        </message>
+        <message>
+            <source>This PC starts up on it.</source>
+            <translation>Bu bilgisayar onunla açılıyor.</translation>
+        </message>
+        <message>
+            <source>Wild OS needs it, as this PC has no other graphics.</source>
+            <translation>Bu bilgisayarda başka grafik olmadığı için Wild OS'un ona ihtiyacı var.</translation>
+        </message>
+        <message>
+            <source>It shares its IOMMU group with other devices.</source>
+            <translation>IOMMU grubunu başka aygıtlarla paylaşıyor.</translation>
+        </message>
+        <message>
+            <source>This PC needs 15 GB of memory or more.</source>
+            <translation>Bu bilgisayarda 15 GB veya daha fazla bellek olmalı.</translation>
+        </message>
+        <message>
+            <source>The IOMMU is off in this PC's firmware settings.</source>
+            <translation>IOMMU, bu bilgisayarın üretici yazılımı ayarlarında kapalı.</translation>
+        </message>
+        <message>
+            <source>This generation of Intel graphics can't keep a share apart from Wild OS.</source>
+            <translation>Bu nesil Intel grafik, bir payı Wild OS'tan ayrı tutamaz.</translation>
+        </message>
+        <message>
+            <source>This graphics can't be split into shares.</source>
+            <translation>Bu grafik paylara bölünemez.</translation>
+        </message>
+        <message>
+            <source>It stopped working properly with Windows before.</source>
+            <translation>Daha önce Windows ile düzgün çalışmayı bıraktı.</translation>
+        </message>
+        <message>
+            <source>It isn't on this PC now.</source>
+            <translation>Şu anda bu bilgisayarda değil.</translation>
+        </message>
+        <message>
+            <source>Intel graphics switches to its newer driver.</source>
+            <translation>Intel grafik daha yeni sürücüsüne geçer.</translation>
+        </message>
+        <message>
+            <source>Wild OS includes the built-in graphics in the IOMMU.</source>
+            <translation>Wild OS, yerleşik grafiği IOMMU'ya dahil eder.</translation>
+        </message>
+        <message>
+            <source>Needs a restart. %1</source>
+            <translation>Yeniden başlatma gerekir. %1</translation>
+        </message>
+        <message>
+            <source>%1 isn't possible. %2</source>
+            <translation>%1 mümkün değil. %2</translation>
+        </message>
+        <message>
+            <source>Automatic gives Windows a share of the %1 after this PC restarts.</source>
+            <translation>Otomatik seçeneği, bu bilgisayar yeniden başladıktan sonra Windows'a %1 kaynağından bir pay verir.</translation>
+        </message>
+        <message>
+            <source>Automatic gives Windows a share of the %1.</source>
+            <translation>Otomatik seçeneği Windows'a %1 kaynağından bir pay verir.</translation>
+        </message>
+        <message>
+            <source>This PC has no graphics Windows can share, so Windows draws on the processor.</source>
+            <translation>Bu bilgisayarda Windows'un paylaşabileceği grafik yok, bu yüzden Windows işlemciyle çizer.</translation>
+        </message>
+        <message>
+            <source>Automatic gives Windows nothing on this PC. Choose "%1" instead.</source>
+            <translation>Otomatik, bu bilgisayarda Windows'a hiçbir şey vermez. Bunun yerine "%1" seçeneğini seçin.</translation>
         </message>
     </context>
     <context>
@@ -1466,6 +1550,14 @@
         <message>
             <source>Installing now. Word and the others appear in Start when it's done.</source>
             <translation>Şimdi yükleniyor. Bittiğinde Word ve diğerleri Başlat'ta görünecek.</translation>
+        </message>
+        <message>
+            <source>Some of the parts Windows mode runs on can't be installed on this PC. Send it with Report a problem so we can put it right.</source>
+            <translation>Windows modunun üzerinde çalıştığı parçalardan bazıları bu bilgisayara kurulamıyor. Düzeltebilmemiz için bunu Sorun bildir ile gönderin.</translation>
+        </message>
+        <message>
+            <source>Checking it against Microsoft's signature, %1%</source>
+            <translation>Microsoft'un imzasına göre denetleniyor, %1%</translation>
         </message>
     </context>
 </TS>

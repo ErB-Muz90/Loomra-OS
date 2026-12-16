@@ -434,87 +434,171 @@
         </message>
         <message>
             <source>Windows</source>
-            <translation type="unfinished" />
+            <translation>Windows</translation>
         </message>
         <message>
             <source>The Windows on this PC is hibernated. Start it, choose Restart, then come back to use it here.</source>
-            <translation type="unfinished" />
+            <translation>この PC の Windows は休止状態です。Windows を起動して [再起動] を選び、もう一度ここに戻ってください。</translation>
         </message>
         <message>
             <source>The Windows on this PC is Windows Home, which can't show its apps here. A new copy can.</source>
-            <translation type="unfinished" />
+            <translation>この PC の Windows は Windows Home のため、ここにアプリを表示できません。新しいコピーなら表示できます。</translation>
         </message>
         <message>
             <source>Your apps, files and settings, as they are. Its drive is Windows' own while Windows runs, and comes back to Wild OS when it shuts down.</source>
-            <translation type="unfinished" />
+            <translation>アプリ、ファイル、設定をそのまま使えます。Windows の実行中はそのドライブを Windows が使い、シャットダウンすると Wild OS に戻ります。</translation>
         </message>
         <message>
             <source>A new copy just for Windows mode. Or use the Windows on this PC, with your apps and settings.</source>
-            <translation type="unfinished" />
+            <translation>Windows モード専用の新しいコピーです。または、アプリと設定がそのまま入ったこの PC の Windows を使います。</translation>
         </message>
         <message>
             <source>A new copy</source>
-            <translation type="unfinished" />
+            <translation>新しいコピー</translation>
         </message>
         <message>
             <source>The Windows on this PC</source>
-            <translation type="unfinished" />
+            <translation>この PC の Windows</translation>
         </message>
         <message>
             <source>Your Windows account</source>
-            <translation type="unfinished" />
+            <translation>Windows アカウント</translation>
         </message>
         <message>
             <source>Windows apps open as this account</source>
-            <translation type="unfinished" />
+            <translation>Windows アプリはこのアカウントで開きます</translation>
         </message>
         <message>
             <source>Password for %1</source>
-            <translation type="unfinished" />
+            <translation>%1 のパスワード</translation>
         </message>
         <message>
             <source>Windows password</source>
-            <translation type="unfinished" />
+            <translation>Windows のパスワード</translation>
         </message>
         <message>
             <source>Intel built-in graphics</source>
-            <translation type="unfinished" />
+            <translation>Intel 内蔵グラフィックス</translation>
         </message>
         <message>
             <source>graphics card</source>
-            <translation type="unfinished" />
+            <translation>グラフィックス カード</translation>
         </message>
         <message>
             <source>Graphics for Windows</source>
-            <translation type="unfinished" />
+            <translation>Windows 用のグラフィックス</translation>
         </message>
         <message>
             <source>Windows draws on the processor, as without a graphics device.</source>
-            <translation type="unfinished" />
+            <translation>グラフィックス デバイスがない場合と同じように、Windows はプロセッサで描画します。</translation>
         </message>
         <message>
             <source>Faster for 3D and design apps. Wild OS can't use that graphics device while Windows has it, and Windows shuts down instead of saving to disk.</source>
-            <translation type="unfinished" />
+            <translation>3D やデザインのアプリが速くなります。Windows がそのグラフィックス デバイスを使っている間は Wild OS で使えず、Windows はディスクに保存せずにシャットダウンします。</translation>
         </message>
         <message>
             <source>Windows gets a share of the built-in graphics, for smoother apps at almost no cost to Wild OS.</source>
-            <translation type="unfinished" />
-        </message>
-        <message>
-            <source>Nothing is shared automatically on this PC. Choose a graphics device Wild OS isn't using to give it to Windows.</source>
-            <translation type="unfinished" />
+            <translation>内蔵グラフィックスの一部が Windows に割り当てられます。Wild OS への負担はほとんどなく、アプリがなめらかに動きます。</translation>
         </message>
         <message>
             <source>Give Windows the %1</source>
-            <translation type="unfinished" />
+            <translation>%1 を Windows に割り当てる</translation>
         </message>
         <message>
             <source>Your Microsoft account's password, not your PIN. Leave it empty if Windows signs you in without one. Windows mode never changes it.</source>
-            <translation type="unfinished" />
+            <translation>Microsoft アカウントのパスワードです (PIN ではありません)。パスワードなしで Windows にサインインしている場合は空欄のままにしてください。Windows モードがこれを変更することはありません。</translation>
         </message>
         <message>
             <source>The one you sign in to Windows with. Leave it empty if Windows signs you in without one. Windows mode never changes it.</source>
-            <translation type="unfinished" />
+            <translation>Windows へのサインインに使うパスワードです。パスワードなしで Windows にサインインしている場合は空欄のままにしてください。Windows モードがこれを変更することはありません。</translation>
+        </message>
+        <message>
+            <source>None</source>
+            <translation>なし</translation>
+        </message>
+        <message>
+            <source>Give Windows a share of the %1</source>
+            <translation>%1 の一部を Windows に割り当てる</translation>
+        </message>
+        <message>
+            <source>%1 (needs a restart)</source>
+            <translation>%1 (再起動が必要)</translation>
+        </message>
+        <message>
+            <source>%1 (not available)</source>
+            <translation>%1 (使用不可)</translation>
+        </message>
+        <message>
+            <source>It shows your screens.</source>
+            <translation>画面の表示に使われています。</translation>
+        </message>
+        <message>
+            <source>This PC starts up on it.</source>
+            <translation>この PC はこれを使って起動します。</translation>
+        </message>
+        <message>
+            <source>Wild OS needs it, as this PC has no other graphics.</source>
+            <translation>この PC にはほかのグラフィックスがないため、Wild OS に必要です。</translation>
+        </message>
+        <message>
+            <source>It shares its IOMMU group with other devices.</source>
+            <translation>ほかのデバイスと IOMMU グループを共有しています。</translation>
+        </message>
+        <message>
+            <source>This PC needs 15 GB of memory or more.</source>
+            <translation>この PC には 15 GB 以上のメモリが必要です。</translation>
+        </message>
+        <message>
+            <source>The IOMMU is off in this PC's firmware settings.</source>
+            <translation>この PC のファームウェア設定で IOMMU がオフになっています。</translation>
+        </message>
+        <message>
+            <source>This generation of Intel graphics can't keep a share apart from Wild OS.</source>
+            <translation>この世代の Intel グラフィックスでは、一部を Wild OS から切り離しておけません。</translation>
+        </message>
+        <message>
+            <source>This graphics can't be split into shares.</source>
+            <translation>このグラフィックスは分割できません。</translation>
+        </message>
+        <message>
+            <source>It stopped working properly with Windows before.</source>
+            <translation>以前、Windows で正しく動作しなくなりました。</translation>
+        </message>
+        <message>
+            <source>It isn't on this PC now.</source>
+            <translation>現在この PC にありません。</translation>
+        </message>
+        <message>
+            <source>Intel graphics switches to its newer driver.</source>
+            <translation>Intel グラフィックスが新しいドライバーに切り替わります。</translation>
+        </message>
+        <message>
+            <source>Wild OS includes the built-in graphics in the IOMMU.</source>
+            <translation>Wild OS が内蔵グラフィックスを IOMMU に含めます。</translation>
+        </message>
+        <message>
+            <source>Needs a restart. %1</source>
+            <translation>再起動が必要です。%1</translation>
+        </message>
+        <message>
+            <source>%1 isn't possible. %2</source>
+            <translation>「%1」はできません。%2</translation>
+        </message>
+        <message>
+            <source>Automatic gives Windows a share of the %1 after this PC restarts.</source>
+            <translation>自動では、この PC の再起動後に %1 の一部が Windows に割り当てられます。</translation>
+        </message>
+        <message>
+            <source>Automatic gives Windows a share of the %1.</source>
+            <translation>自動では、%1 の一部が Windows に割り当てられます。</translation>
+        </message>
+        <message>
+            <source>This PC has no graphics Windows can share, so Windows draws on the processor.</source>
+            <translation>この PC には Windows と共有できるグラフィックスがないため、Windows はプロセッサで描画します。</translation>
+        </message>
+        <message>
+            <source>Automatic gives Windows nothing on this PC. Choose "%1" instead.</source>
+            <translation>自動ではこの PC で Windows に何も割り当てません。代わりに「%1」を選んでください。</translation>
         </message>
     </context>
     <context>
@@ -1466,6 +1550,14 @@
         <message>
             <source>Installing now. Word and the others appear in Start when it's done.</source>
             <translation>インストール中です。完了すると Word などがスタートに表示されます。</translation>
+        </message>
+        <message>
+            <source>Some of the parts Windows mode runs on can't be installed on this PC. Send it with Report a problem so we can put it right.</source>
+            <translation>Windows モードの動作に必要な一部のコンポーネントを、この PC にインストールできません。[問題の報告] から送信してください。修正します。</translation>
+        </message>
+        <message>
+            <source>Checking it against Microsoft's signature, %1%</source>
+            <translation>Microsoft の署名で確認しています (%1%)</translation>
         </message>
     </context>
 </TS>

@@ -434,87 +434,171 @@
         </message>
         <message>
             <source>Windows</source>
-            <translation type="unfinished" />
+            <translation>Windows</translation>
         </message>
         <message>
             <source>The Windows on this PC is hibernated. Start it, choose Restart, then come back to use it here.</source>
-            <translation type="unfinished" />
+            <translation>Windows de pe acest PC este în hibernare. Porniți-l, alegeți Repornire, apoi reveniți ca să îl folosiți aici.</translation>
         </message>
         <message>
             <source>The Windows on this PC is Windows Home, which can't show its apps here. A new copy can.</source>
-            <translation type="unfinished" />
+            <translation>Windows de pe acest PC este Windows Home, care nu își poate afișa aplicațiile aici. O copie nouă poate.</translation>
         </message>
         <message>
             <source>Your apps, files and settings, as they are. Its drive is Windows' own while Windows runs, and comes back to Wild OS when it shuts down.</source>
-            <translation type="unfinished" />
+            <translation>Aplicațiile, fișierele și setările dvs., așa cum sunt. Unitatea sa aparține lui Windows cât timp rulează Windows și revine la Wild OS când acesta se închide.</translation>
         </message>
         <message>
             <source>A new copy just for Windows mode. Or use the Windows on this PC, with your apps and settings.</source>
-            <translation type="unfinished" />
+            <translation>O copie nouă doar pentru Modul Windows. Sau folosiți Windows de pe acest PC, cu aplicațiile și setările dvs.</translation>
         </message>
         <message>
             <source>A new copy</source>
-            <translation type="unfinished" />
+            <translation>O copie nouă</translation>
         </message>
         <message>
             <source>The Windows on this PC</source>
-            <translation type="unfinished" />
+            <translation>Windows de pe acest PC</translation>
         </message>
         <message>
             <source>Your Windows account</source>
-            <translation type="unfinished" />
+            <translation>Contul dvs. Windows</translation>
         </message>
         <message>
             <source>Windows apps open as this account</source>
-            <translation type="unfinished" />
+            <translation>Aplicațiile Windows se deschid cu acest cont</translation>
         </message>
         <message>
             <source>Password for %1</source>
-            <translation type="unfinished" />
+            <translation>Parola pentru %1</translation>
         </message>
         <message>
             <source>Windows password</source>
-            <translation type="unfinished" />
+            <translation>Parolă Windows</translation>
         </message>
         <message>
             <source>Intel built-in graphics</source>
-            <translation type="unfinished" />
+            <translation>placa grafică integrată Intel</translation>
         </message>
         <message>
             <source>graphics card</source>
-            <translation type="unfinished" />
+            <translation>placa video</translation>
         </message>
         <message>
             <source>Graphics for Windows</source>
-            <translation type="unfinished" />
+            <translation>Grafică pentru Windows</translation>
         </message>
         <message>
             <source>Windows draws on the processor, as without a graphics device.</source>
-            <translation type="unfinished" />
+            <translation>Windows desenează pe procesor, ca fără un dispozitiv grafic.</translation>
         </message>
         <message>
             <source>Faster for 3D and design apps. Wild OS can't use that graphics device while Windows has it, and Windows shuts down instead of saving to disk.</source>
-            <translation type="unfinished" />
+            <translation>Mai rapid pentru aplicații 3D și de design. Wild OS nu poate folosi acel dispozitiv grafic cât timp îl are Windows, iar Windows se închide în loc să se salveze pe disc.</translation>
         </message>
         <message>
             <source>Windows gets a share of the built-in graphics, for smoother apps at almost no cost to Wild OS.</source>
-            <translation type="unfinished" />
-        </message>
-        <message>
-            <source>Nothing is shared automatically on this PC. Choose a graphics device Wild OS isn't using to give it to Windows.</source>
-            <translation type="unfinished" />
+            <translation>Windows primește o parte din placa grafică integrată, pentru aplicații mai fluide aproape fără cost pentru Wild OS.</translation>
         </message>
         <message>
             <source>Give Windows the %1</source>
-            <translation type="unfinished" />
+            <translation>Dați lui Windows %1</translation>
         </message>
         <message>
             <source>Your Microsoft account's password, not your PIN. Leave it empty if Windows signs you in without one. Windows mode never changes it.</source>
-            <translation type="unfinished" />
+            <translation>Parola contului Microsoft, nu codul PIN. Lăsați câmpul gol dacă Windows vă conectează fără parolă. Modul Windows nu o modifică niciodată.</translation>
         </message>
         <message>
             <source>The one you sign in to Windows with. Leave it empty if Windows signs you in without one. Windows mode never changes it.</source>
-            <translation type="unfinished" />
+            <translation>Parola cu care vă conectați la Windows. Lăsați câmpul gol dacă Windows vă conectează fără parolă. Modul Windows nu o modifică niciodată.</translation>
+        </message>
+        <message>
+            <source>None</source>
+            <translation>Niciunul</translation>
+        </message>
+        <message>
+            <source>Give Windows a share of the %1</source>
+            <translation>Dați lui Windows o parte din %1</translation>
+        </message>
+        <message>
+            <source>%1 (needs a restart)</source>
+            <translation>%1 (necesită repornire)</translation>
+        </message>
+        <message>
+            <source>%1 (not available)</source>
+            <translation>%1 (indisponibil)</translation>
+        </message>
+        <message>
+            <source>It shows your screens.</source>
+            <translation>Afișează imaginea pe ecranele dvs.</translation>
+        </message>
+        <message>
+            <source>This PC starts up on it.</source>
+            <translation>Acest PC pornește folosindu-l.</translation>
+        </message>
+        <message>
+            <source>Wild OS needs it, as this PC has no other graphics.</source>
+            <translation>Wild OS are nevoie de el, deoarece acest PC nu are altă grafică.</translation>
+        </message>
+        <message>
+            <source>It shares its IOMMU group with other devices.</source>
+            <translation>Își împarte grupul IOMMU cu alte dispozitive.</translation>
+        </message>
+        <message>
+            <source>This PC needs 15 GB of memory or more.</source>
+            <translation>Acest PC are nevoie de cel puțin 15 GB de memorie.</translation>
+        </message>
+        <message>
+            <source>The IOMMU is off in this PC's firmware settings.</source>
+            <translation>IOMMU este dezactivat în setările de firmware ale acestui PC.</translation>
+        </message>
+        <message>
+            <source>This generation of Intel graphics can't keep a share apart from Wild OS.</source>
+            <translation>Această generație de grafică Intel nu poate ține o parte separată de Wild OS.</translation>
+        </message>
+        <message>
+            <source>This graphics can't be split into shares.</source>
+            <translation>Această grafică nu poate fi împărțită în părți.</translation>
+        </message>
+        <message>
+            <source>It stopped working properly with Windows before.</source>
+            <translation>A mai încetat să funcționeze corect cu Windows.</translation>
+        </message>
+        <message>
+            <source>It isn't on this PC now.</source>
+            <translation>Nu se află acum în acest PC.</translation>
+        </message>
+        <message>
+            <source>Intel graphics switches to its newer driver.</source>
+            <translation>Placa grafică Intel trece la driverul mai nou.</translation>
+        </message>
+        <message>
+            <source>Wild OS includes the built-in graphics in the IOMMU.</source>
+            <translation>Wild OS include placa grafică integrată în IOMMU.</translation>
+        </message>
+        <message>
+            <source>Needs a restart. %1</source>
+            <translation>Necesită repornire. %1</translation>
+        </message>
+        <message>
+            <source>%1 isn't possible. %2</source>
+            <translation>Nu este posibil: %1. %2</translation>
+        </message>
+        <message>
+            <source>Automatic gives Windows a share of the %1 after this PC restarts.</source>
+            <translation>Automat îi dă lui Windows o parte din %1 după ce acest PC repornește.</translation>
+        </message>
+        <message>
+            <source>Automatic gives Windows a share of the %1.</source>
+            <translation>Automat îi dă lui Windows o parte din %1.</translation>
+        </message>
+        <message>
+            <source>This PC has no graphics Windows can share, so Windows draws on the processor.</source>
+            <translation>Acest PC nu are grafică pe care Windows o poate partaja, deci Windows desenează pe procesor.</translation>
+        </message>
+        <message>
+            <source>Automatic gives Windows nothing on this PC. Choose "%1" instead.</source>
+            <translation>Automat nu oferă nimic pentru Windows pe acest PC. Alegeți „%1”.</translation>
         </message>
     </context>
     <context>
@@ -1466,6 +1550,14 @@
         <message>
             <source>Installing now. Word and the others appear in Start when it's done.</source>
             <translation>Se instalează acum. Word și celelalte apar în Start când se termină.</translation>
+        </message>
+        <message>
+            <source>Some of the parts Windows mode runs on can't be installed on this PC. Send it with Report a problem so we can put it right.</source>
+            <translation>Unele componente pe care rulează Modul Windows nu pot fi instalate pe acest PC. Trimiteți asta prin Raportați o problemă, ca să putem remedia.</translation>
+        </message>
+        <message>
+            <source>Checking it against Microsoft's signature, %1%</source>
+            <translation>Se verifică cu semnătura Microsoft, %1%</translation>
         </message>
     </context>
 </TS>

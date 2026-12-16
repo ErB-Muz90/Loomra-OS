@@ -22714,14 +22714,6 @@
             <translation>الرسومات لـ Windows</translation>
         </message>
         <message>
-            <source>Off. Windows draws on the processor.</source>
-            <translation>متوقفة. يرسم Windows باستخدام المعالج.</translation>
-        </message>
-        <message>
-            <source>Windows gets it after this PC restarts.</source>
-            <translation>يحصل عليها Windows بعد إعادة تشغيل هذا الكمبيوتر.</translation>
-        </message>
-        <message>
             <source>Windows has a share of the built-in graphics.</source>
             <translation>لدى Windows حصة من الرسومات المدمجة.</translation>
         </message>
@@ -22738,16 +22730,100 @@
             <translation>يحصل Windows على %1 عند بدء تشغيله التالي، بعد ألا يبقى أي تطبيق Windows مفتوحًا.</translation>
         </message>
         <message>
-            <source>Nothing is shared automatically on this PC. Choose a graphics device Wild OS isn't using to give it to Windows.</source>
-            <translation>لا يُشارك أي شيء تلقائيًا على هذا الكمبيوتر. اختر جهاز رسومات لا يستخدمه Wild OS لمنحه لـ Windows.</translation>
-        </message>
-        <message>
             <source>This PC has no graphics Windows can share, so Windows draws on the processor.</source>
             <translation>لا توجد في هذا الكمبيوتر رسومات يمكن لـ Windows مشاركتها، لذا يرسم Windows باستخدام المعالج.</translation>
         </message>
         <message>
             <source>Give Windows the %1</source>
             <translation>منح Windows %1</translation>
+        </message>
+        <message>
+            <source>None</source>
+            <translation>بلا</translation>
+        </message>
+        <message>
+            <source>Give Windows a share of the %1</source>
+            <translation>منح Windows حصة من %1</translation>
+        </message>
+        <message>
+            <source>%1 (needs a restart)</source>
+            <translation>%1 (يتطلب إعادة التشغيل)</translation>
+        </message>
+        <message>
+            <source>%1 (not available)</source>
+            <translation>%1 (غير متاح)</translation>
+        </message>
+        <message>
+            <source>It shows your screens.</source>
+            <translation>يعرض شاشاتك.</translation>
+        </message>
+        <message>
+            <source>This PC starts up on it.</source>
+            <translation>يبدأ هذا الكمبيوتر التشغيل منه.</translation>
+        </message>
+        <message>
+            <source>Wild OS needs it, as this PC has no other graphics.</source>
+            <translation>يحتاج إليه Wild OS، لأن هذا الكمبيوتر لا يحتوي على رسومات أخرى.</translation>
+        </message>
+        <message>
+            <source>It shares its IOMMU group with other devices.</source>
+            <translation>يشترك في مجموعة IOMMU الخاصة به مع أجهزة أخرى.</translation>
+        </message>
+        <message>
+            <source>This PC needs 15 GB of memory or more.</source>
+            <translation>يحتاج هذا الكمبيوتر إلى 15 GB من الذاكرة أو أكثر.</translation>
+        </message>
+        <message>
+            <source>The IOMMU is off in this PC's firmware settings.</source>
+            <translation>IOMMU متوقف في إعدادات البرامج الثابتة لهذا الكمبيوتر.</translation>
+        </message>
+        <message>
+            <source>This generation of Intel graphics can't keep a share apart from Wild OS.</source>
+            <translation>لا يستطيع هذا الجيل من رسومات Intel إبقاء الحصة منفصلة عن Wild OS.</translation>
+        </message>
+        <message>
+            <source>This graphics can't be split into shares.</source>
+            <translation>لا يمكن تقسيم هذه الرسومات إلى حصص.</translation>
+        </message>
+        <message>
+            <source>It stopped working properly with Windows before.</source>
+            <translation>توقف عن العمل بشكل صحيح مع Windows من قبل.</translation>
+        </message>
+        <message>
+            <source>It isn't on this PC now.</source>
+            <translation>ليس موجودًا على هذا الكمبيوتر الآن.</translation>
+        </message>
+        <message>
+            <source>Intel graphics switches to its newer driver.</source>
+            <translation>تنتقل رسومات Intel إلى برنامج التشغيل الأحدث الخاص بها.</translation>
+        </message>
+        <message>
+            <source>Wild OS includes the built-in graphics in the IOMMU.</source>
+            <translation>يضيف Wild OS الرسومات المدمجة إلى IOMMU.</translation>
+        </message>
+        <message>
+            <source>Needs a restart. %1</source>
+            <translation>يتطلب إعادة التشغيل. %1</translation>
+        </message>
+        <message>
+            <source>Automatic gives Windows a share of the %1 after this PC restarts.</source>
+            <translation>يمنح الوضع التلقائي Windows حصة من %1 بعد إعادة تشغيل هذا الكمبيوتر.</translation>
+        </message>
+        <message>
+            <source>Automatic gives Windows a share of the %1.</source>
+            <translation>يمنح الوضع التلقائي Windows حصة من %1.</translation>
+        </message>
+        <message>
+            <source>%1 isn't possible. %2</source>
+            <translation>لا يمكن %1. %2</translation>
+        </message>
+        <message>
+            <source>None. Windows draws on the processor.</source>
+            <translation>بلا. يرسم Windows باستخدام المعالج.</translation>
+        </message>
+        <message>
+            <source>Automatic gives Windows nothing on this PC. Choose "%1" instead.</source>
+            <translation>لا يمنح الوضع التلقائي Windows أي شيء على هذا الكمبيوتر. اختر "%1" بدلاً من ذلك.</translation>
         </message>
     </context>
     <context>

@@ -22669,14 +22669,6 @@
             <translation>Grafică pentru Windows</translation>
         </message>
         <message>
-            <source>Off. Windows draws on the processor.</source>
-            <translation>Dezactivat. Windows desenează pe procesor.</translation>
-        </message>
-        <message>
-            <source>Windows gets it after this PC restarts.</source>
-            <translation>Windows o primește după repornirea acestui PC.</translation>
-        </message>
-        <message>
             <source>Windows has a share of the built-in graphics.</source>
             <translation>Windows are o parte din placa grafică integrată.</translation>
         </message>
@@ -22693,16 +22685,100 @@
             <translation>Windows primește %1 la următoarea pornire, după ce nu mai este deschisă nicio aplicație Windows.</translation>
         </message>
         <message>
-            <source>Nothing is shared automatically on this PC. Choose a graphics device Wild OS isn't using to give it to Windows.</source>
-            <translation>Pe acest PC nu se partajează nimic automat. Alegeți un dispozitiv grafic pe care Wild OS nu îl folosește pentru a-l da lui Windows.</translation>
-        </message>
-        <message>
             <source>This PC has no graphics Windows can share, so Windows draws on the processor.</source>
             <translation>Acest PC nu are grafică pe care Windows o poate partaja, deci Windows desenează pe procesor.</translation>
         </message>
         <message>
             <source>Give Windows the %1</source>
             <translation>Dați lui Windows %1</translation>
+        </message>
+        <message>
+            <source>None</source>
+            <translation>Niciunul</translation>
+        </message>
+        <message>
+            <source>Give Windows a share of the %1</source>
+            <translation>Dați lui Windows o parte din %1</translation>
+        </message>
+        <message>
+            <source>%1 (needs a restart)</source>
+            <translation>%1 (necesită repornire)</translation>
+        </message>
+        <message>
+            <source>%1 (not available)</source>
+            <translation>%1 (indisponibil)</translation>
+        </message>
+        <message>
+            <source>It shows your screens.</source>
+            <translation>Afișează imaginea pe ecranele dvs.</translation>
+        </message>
+        <message>
+            <source>This PC starts up on it.</source>
+            <translation>Acest PC pornește folosindu-l.</translation>
+        </message>
+        <message>
+            <source>Wild OS needs it, as this PC has no other graphics.</source>
+            <translation>Wild OS are nevoie de el, deoarece acest PC nu are altă grafică.</translation>
+        </message>
+        <message>
+            <source>It shares its IOMMU group with other devices.</source>
+            <translation>Își împarte grupul IOMMU cu alte dispozitive.</translation>
+        </message>
+        <message>
+            <source>This PC needs 15 GB of memory or more.</source>
+            <translation>Acest PC are nevoie de cel puțin 15 GB de memorie.</translation>
+        </message>
+        <message>
+            <source>The IOMMU is off in this PC's firmware settings.</source>
+            <translation>IOMMU este dezactivat în setările de firmware ale acestui PC.</translation>
+        </message>
+        <message>
+            <source>This generation of Intel graphics can't keep a share apart from Wild OS.</source>
+            <translation>Această generație de grafică Intel nu poate ține o parte separată de Wild OS.</translation>
+        </message>
+        <message>
+            <source>This graphics can't be split into shares.</source>
+            <translation>Această grafică nu poate fi împărțită în părți.</translation>
+        </message>
+        <message>
+            <source>It stopped working properly with Windows before.</source>
+            <translation>A mai încetat să funcționeze corect cu Windows.</translation>
+        </message>
+        <message>
+            <source>It isn't on this PC now.</source>
+            <translation>Nu se află acum în acest PC.</translation>
+        </message>
+        <message>
+            <source>Intel graphics switches to its newer driver.</source>
+            <translation>Placa grafică Intel trece la driverul mai nou.</translation>
+        </message>
+        <message>
+            <source>Wild OS includes the built-in graphics in the IOMMU.</source>
+            <translation>Wild OS include placa grafică integrată în IOMMU.</translation>
+        </message>
+        <message>
+            <source>Needs a restart. %1</source>
+            <translation>Necesită repornire. %1</translation>
+        </message>
+        <message>
+            <source>Automatic gives Windows a share of the %1 after this PC restarts.</source>
+            <translation>Automat îi dă lui Windows o parte din %1 după ce acest PC repornește.</translation>
+        </message>
+        <message>
+            <source>Automatic gives Windows a share of the %1.</source>
+            <translation>Automat îi dă lui Windows o parte din %1.</translation>
+        </message>
+        <message>
+            <source>%1 isn't possible. %2</source>
+            <translation>Nu este posibil: %1. %2</translation>
+        </message>
+        <message>
+            <source>None. Windows draws on the processor.</source>
+            <translation>Niciunul. Windows desenează pe procesor.</translation>
+        </message>
+        <message>
+            <source>Automatic gives Windows nothing on this PC. Choose "%1" instead.</source>
+            <translation>Automat nu oferă nimic pentru Windows pe acest PC. Alegeți „%1”.</translation>
         </message>
     </context>
     <context>

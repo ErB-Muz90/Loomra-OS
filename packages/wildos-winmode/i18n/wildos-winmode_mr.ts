@@ -434,87 +434,171 @@
         </message>
         <message>
             <source>Windows</source>
-            <translation type="unfinished" />
+            <translation>Windows</translation>
         </message>
         <message>
             <source>The Windows on this PC is hibernated. Start it, choose Restart, then come back to use it here.</source>
-            <translation type="unfinished" />
+            <translation>या PC वरील Windows हायबरनेट केलेले आहे. ते सुरू करा, रीस्टार्ट निवडा, मग ते इथे वापरण्यासाठी परत या.</translation>
         </message>
         <message>
             <source>The Windows on this PC is Windows Home, which can't show its apps here. A new copy can.</source>
-            <translation type="unfinished" />
+            <translation>या PC वरील Windows हे Windows Home आहे, जे त्याचे ॲप्स इथे दाखवू शकत नाही. नवीन प्रत दाखवू शकते.</translation>
         </message>
         <message>
             <source>Your apps, files and settings, as they are. Its drive is Windows' own while Windows runs, and comes back to Wild OS when it shuts down.</source>
-            <translation type="unfinished" />
+            <translation>तुमचे ॲप्स, फाइल्स आणि सेटिंग्ज, जसे आहेत तसे. Windows चालू असताना त्याची ड्राइव्ह Windows ची असते, आणि ते बंद झाल्यावर Wild OS कडे परत येते.</translation>
         </message>
         <message>
             <source>A new copy just for Windows mode. Or use the Windows on this PC, with your apps and settings.</source>
-            <translation type="unfinished" />
+            <translation>फक्त Windows मोडसाठी नवीन प्रत. किंवा या PC वरील Windows तुमच्या ॲप्स आणि सेटिंग्जसह वापरा.</translation>
         </message>
         <message>
             <source>A new copy</source>
-            <translation type="unfinished" />
+            <translation>नवीन प्रत</translation>
         </message>
         <message>
             <source>The Windows on this PC</source>
-            <translation type="unfinished" />
+            <translation>या PC वरील Windows</translation>
         </message>
         <message>
             <source>Your Windows account</source>
-            <translation type="unfinished" />
+            <translation>तुमचे Windows खाते</translation>
         </message>
         <message>
             <source>Windows apps open as this account</source>
-            <translation type="unfinished" />
+            <translation>Windows ॲप्स या खात्याने उघडतात</translation>
         </message>
         <message>
             <source>Password for %1</source>
-            <translation type="unfinished" />
+            <translation>%1 साठी पासवर्ड</translation>
         </message>
         <message>
             <source>Windows password</source>
-            <translation type="unfinished" />
+            <translation>Windows पासवर्ड</translation>
         </message>
         <message>
             <source>Intel built-in graphics</source>
-            <translation type="unfinished" />
+            <translation>Intel अंगभूत ग्राफिक्स</translation>
         </message>
         <message>
             <source>graphics card</source>
-            <translation type="unfinished" />
+            <translation>ग्राफिक्स कार्ड</translation>
         </message>
         <message>
             <source>Graphics for Windows</source>
-            <translation type="unfinished" />
+            <translation>Windows साठी ग्राफिक्स</translation>
         </message>
         <message>
             <source>Windows draws on the processor, as without a graphics device.</source>
-            <translation type="unfinished" />
+            <translation>ग्राफिक्स डिव्हाइस नसल्याप्रमाणे Windows प्रोसेसरवर ड्रॉ करते.</translation>
         </message>
         <message>
             <source>Faster for 3D and design apps. Wild OS can't use that graphics device while Windows has it, and Windows shuts down instead of saving to disk.</source>
-            <translation type="unfinished" />
+            <translation>3D आणि डिझाइन ॲप्ससाठी अधिक वेगवान. Windows कडे ते ग्राफिक्स डिव्हाइस असताना Wild OS ते वापरू शकत नाही, आणि Windows डिस्कवर सेव्ह होण्याऐवजी बंद होते.</translation>
         </message>
         <message>
             <source>Windows gets a share of the built-in graphics, for smoother apps at almost no cost to Wild OS.</source>
-            <translation type="unfinished" />
-        </message>
-        <message>
-            <source>Nothing is shared automatically on this PC. Choose a graphics device Wild OS isn't using to give it to Windows.</source>
-            <translation type="unfinished" />
+            <translation>Windows ला अंगभूत ग्राफिक्सचा एक वाटा मिळतो, ज्यामुळे Wild OS वर जवळजवळ कोणताही भार न पडता ॲप्स अधिक सुरळीत चालतात.</translation>
         </message>
         <message>
             <source>Give Windows the %1</source>
-            <translation type="unfinished" />
+            <translation>Windows ला %1 द्या</translation>
         </message>
         <message>
             <source>Your Microsoft account's password, not your PIN. Leave it empty if Windows signs you in without one. Windows mode never changes it.</source>
-            <translation type="unfinished" />
+            <translation>तुमच्या Microsoft खात्याचा पासवर्ड, तुमचा PIN नाही. Windows तुम्हाला पासवर्डशिवाय साइन इन करत असेल तर रिकामा ठेवा. Windows मोड तो कधीही बदलत नाही.</translation>
         </message>
         <message>
             <source>The one you sign in to Windows with. Leave it empty if Windows signs you in without one. Windows mode never changes it.</source>
-            <translation type="unfinished" />
+            <translation>Windows मध्ये साइन इन करताना तुम्ही वापरता तो पासवर्ड. Windows तुम्हाला पासवर्डशिवाय साइन इन करत असेल तर रिकामा ठेवा. Windows मोड तो कधीही बदलत नाही.</translation>
+        </message>
+        <message>
+            <source>None</source>
+            <translation>काहीही नाही</translation>
+        </message>
+        <message>
+            <source>Give Windows a share of the %1</source>
+            <translation>Windows ला %1 चा एक वाटा द्या</translation>
+        </message>
+        <message>
+            <source>%1 (needs a restart)</source>
+            <translation>%1 (रीस्टार्ट आवश्यक)</translation>
+        </message>
+        <message>
+            <source>%1 (not available)</source>
+            <translation>%1 (उपलब्ध नाही)</translation>
+        </message>
+        <message>
+            <source>It shows your screens.</source>
+            <translation>ते तुमच्या स्क्रीन दाखवते.</translation>
+        </message>
+        <message>
+            <source>This PC starts up on it.</source>
+            <translation>हा PC सुरू होताना तेच वापरतो.</translation>
+        </message>
+        <message>
+            <source>Wild OS needs it, as this PC has no other graphics.</source>
+            <translation>या PC वर दुसरे ग्राफिक्स नसल्यामुळे Wild OS ला त्याची गरज आहे.</translation>
+        </message>
+        <message>
+            <source>It shares its IOMMU group with other devices.</source>
+            <translation>ते त्याचा IOMMU गट इतर डिव्हाइसेससोबत शेअर करते.</translation>
+        </message>
+        <message>
+            <source>This PC needs 15 GB of memory or more.</source>
+            <translation>या PC ला 15 GB किंवा अधिक मेमरी लागते.</translation>
+        </message>
+        <message>
+            <source>The IOMMU is off in this PC's firmware settings.</source>
+            <translation>या PC च्या फर्मवेअर सेटिंग्जमध्ये IOMMU बंद आहे.</translation>
+        </message>
+        <message>
+            <source>This generation of Intel graphics can't keep a share apart from Wild OS.</source>
+            <translation>Intel ग्राफिक्सची ही पिढी एक वाटा Wild OS पासून वेगळा ठेवू शकत नाही.</translation>
+        </message>
+        <message>
+            <source>This graphics can't be split into shares.</source>
+            <translation>हे ग्राफिक्स वाट्यांमध्ये विभागता येत नाही.</translation>
+        </message>
+        <message>
+            <source>It stopped working properly with Windows before.</source>
+            <translation>याआधी ते Windows सोबत नीट काम करणे थांबले होते.</translation>
+        </message>
+        <message>
+            <source>It isn't on this PC now.</source>
+            <translation>ते आता या PC वर नाही.</translation>
+        </message>
+        <message>
+            <source>Intel graphics switches to its newer driver.</source>
+            <translation>Intel ग्राफिक्स त्याच्या नवीन ड्रायव्हरवर जाते.</translation>
+        </message>
+        <message>
+            <source>Wild OS includes the built-in graphics in the IOMMU.</source>
+            <translation>Wild OS अंगभूत ग्राफिक्सला IOMMU मध्ये समाविष्ट करते.</translation>
+        </message>
+        <message>
+            <source>Needs a restart. %1</source>
+            <translation>रीस्टार्ट आवश्यक. %1</translation>
+        </message>
+        <message>
+            <source>%1 isn't possible. %2</source>
+            <translation>शक्य नाही: %1. %2</translation>
+        </message>
+        <message>
+            <source>Automatic gives Windows a share of the %1 after this PC restarts.</source>
+            <translation>स्वयंचलित निवडल्यास, हा PC रीस्टार्ट झाल्यावर Windows ला %1 चा एक वाटा मिळतो.</translation>
+        </message>
+        <message>
+            <source>Automatic gives Windows a share of the %1.</source>
+            <translation>स्वयंचलित निवडल्यास Windows ला %1 चा एक वाटा मिळतो.</translation>
+        </message>
+        <message>
+            <source>This PC has no graphics Windows can share, so Windows draws on the processor.</source>
+            <translation>या PC कडे Windows शेअर करू शकेल असे ग्राफिक्स नाही, म्हणून Windows प्रोसेसरवर ड्रॉ करते.</translation>
+        </message>
+        <message>
+            <source>Automatic gives Windows nothing on this PC. Choose "%1" instead.</source>
+            <translation>स्वयंचलित या पीसीवर Windows ला काहीही देत नाही. त्याऐवजी "%1" निवडा.</translation>
         </message>
     </context>
     <context>
@@ -1466,6 +1550,14 @@
         <message>
             <source>Installing now. Word and the others appear in Start when it's done.</source>
             <translation>आता इंस्टॉल होत आहे. पूर्ण झाल्यावर Word आणि इतर स्टार्टमध्ये दिसतील.</translation>
+        </message>
+        <message>
+            <source>Some of the parts Windows mode runs on can't be installed on this PC. Send it with Report a problem so we can put it right.</source>
+            <translation>Windows मोड ज्या भागांवर चालतो त्यापैकी काही या PC वर इंस्टॉल होऊ शकत नाहीत. आम्ही ते दुरुस्त करू शकू म्हणून 'समस्येची तक्रार करा' मधून पाठवा.</translation>
+        </message>
+        <message>
+            <source>Checking it against Microsoft's signature, %1%</source>
+            <translation>Microsoft च्या स्वाक्षरीशी पडताळणी करत आहे, %1%</translation>
         </message>
     </context>
 </TS>

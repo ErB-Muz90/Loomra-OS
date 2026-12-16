@@ -216,21 +216,31 @@ PageScroll {
             }
 
             // Graphics for Windows (wildos-winmode's gpu.py): Automatic takes a
-            // slice of Intel's built-in graphics where that is safe; a spare
+            // slice of Intel's built-in graphics where that is safe; a whole
             // graphics device is only ever given to Windows by choice here.
+            // Every choice the PC has is listed with its state: ready, after a
+            // restart (Wild OS makes the change), or not possible and why. The
+            // drop-down can't grey a choice out, so picking one that isn't
+            // possible only says why under the row.
             UI.ListRow {
                 id: graphicsRow
 
                 readonly property var gpu: page.status.gpu || ({})
                 readonly property var next: graphicsRow.gpu.next || ({})
+                readonly property var auto: graphicsRow.gpu.auto || ({})
                 readonly property var setting: graphicsRow.gpu.setting || ({ mode: "auto" })
-                readonly property string choice: graphicsRow.setting.mode === "spare" ? "spare:" + graphicsRow.setting.device : (graphicsRow.setting.mode || "auto")
-                readonly property var spare: {
-                    const list = (graphicsRow.gpu.spare || []).slice();
-                    if (graphicsRow.setting.mode === "spare" && list.indexOf(graphicsRow.setting.device) < 0)
-                        list.push(graphicsRow.setting.device);
-                    return list;
+                readonly property string choice: graphicsRow.setting.mode === "spare" || graphicsRow.setting.mode === "slice"
+                    ? graphicsRow.setting.mode + ":" + graphicsRow.setting.device : (graphicsRow.setting.mode || "auto")
+                readonly property var choices: {
+                    const list = (graphicsRow.gpu.options || []).map(o => ({ value: o.route + ":" + o.address, option: o,
+                        text: graphicsRow.optionText(o) }));
+                    if (graphicsRow.choice.indexOf(":") > 0 && !list.some(o => o.value === graphicsRow.choice))
+                        list.push({ value: graphicsRow.choice, text: graphicsRow.optionName(graphicsRow.setting.mode, graphicsRow.setting.device),
+                                    option: { status: "unavailable", reason: "" } });
+                    return [{ value: "auto", text: qsTr("Automatic") }, { value: "off", text: qsTr("None") }].concat(list);
                 }
+                // A choice picked that this PC can't have, until the next pick.
+                property var refused: null
 
                 function deviceName(address) {
                     const n = (graphicsRow.gpu.names || {})[address] || "";
@@ -240,15 +250,55 @@ PageScroll {
                     const names = graphicsRow.gpu.names || {};
                     return graphicsRow.deviceName((graphicsRow.gpu.devices || []).find(d => names[d]) || "");
                 }
+                function optionName(route, address) {
+                    return route === "slice" ? qsTr("Give Windows a share of the %1").arg(graphicsRow.deviceName(address))
+                        : qsTr("Give Windows the %1").arg(graphicsRow.deviceName(address));
+                }
+                function optionText(o) {
+                    const name = graphicsRow.optionName(o.route, o.address);
+                    return o.status === "restart" ? qsTr("%1 (needs a restart)").arg(name)
+                        : o.status === "unavailable" ? qsTr("%1 (not available)").arg(name) : name;
+                }
+                function reasonText(reason) {
+                    switch (reason) {
+                    case "screens": return qsTr("It shows your screens.");
+                    case "boot": return qsTr("This PC starts up on it.");
+                    case "only-one": return qsTr("Wild OS needs it, as this PC has no other graphics.");
+                    case "group": return qsTr("It shares its IOMMU group with other devices.");
+                    case "memory": return qsTr("This PC needs 15 GB of memory or more.");
+                    case "firmware": return qsTr("The IOMMU is off in this PC's firmware settings.");
+                    case "generation": return qsTr("This generation of Intel graphics can't keep a share apart from Wild OS.");
+                    case "no-slices": return qsTr("This graphics can't be split into shares.");
+                    case "faulted": return qsTr("It stopped working properly with Windows before.");
+                    default: return qsTr("It isn't on this PC now.");
+                    }
+                }
+                function restartText(needs) {
+                    const what = (needs || []).map(n => n === "driver" ? qsTr("Intel graphics switches to its newer driver.")
+                        : qsTr("Wild OS includes the built-in graphics in the IOMMU."));
+                    return qsTr("Needs a restart. %1").arg(what.join(" "));
+                }
+                function autoText() {
+                    if (graphicsRow.auto.route === "slice")
+                        return graphicsRow.auto.restart
+                            ? qsTr("Automatic gives Windows a share of the %1 after this PC restarts.").arg(graphicsRow.deviceName(graphicsRow.auto.device))
+                            : qsTr("Automatic gives Windows a share of the %1.").arg(graphicsRow.deviceName(graphicsRow.auto.device));
+                    return graphicsRow.auto.suggest
+                        ? qsTr("Automatic gives Windows nothing on this PC. Choose \"%1\" instead.").arg((graphicsRow.choices.find(o => o.value === graphicsRow.auto.suggest) || { text: "" }).text)
+                        : qsTr("This PC has no graphics Windows can share, so Windows draws on the processor.");
+                }
 
                 minHeight: 54
                 visible: !!page.status.gpu
                 title: qsTr("Graphics for Windows")
                 description: {
+                    if (graphicsRow.refused)
+                        return qsTr("%1 isn't possible. %2").arg(graphicsRow.optionName(graphicsRow.refused.route, graphicsRow.refused.address))
+                            .arg(graphicsRow.reasonText(graphicsRow.refused.reason));
                     if (graphicsRow.choice === "off")
-                        return qsTr("Off. Windows draws on the processor.");
+                        return qsTr("None. Windows draws on the processor.");
                     if (graphicsRow.next.restart)
-                        return qsTr("Windows gets it after this PC restarts.");
+                        return graphicsRow.restartText(graphicsRow.next.needs);
                     if (graphicsRow.gpu.route === "slice")
                         return qsTr("Windows has a share of the built-in graphics.");
                     if (graphicsRow.gpu.route === "spare")
@@ -257,19 +307,29 @@ PageScroll {
                         return qsTr("Windows gets a share of the built-in graphics when it next starts, once no Windows app is open.");
                     if (graphicsRow.next.route === "spare")
                         return qsTr("Windows gets the %1 when it next starts, once no Windows app is open.").arg(graphicsRow.deviceName(graphicsRow.next.device));
-                    return graphicsRow.spare.length > 0
-                        ? qsTr("Nothing is shared automatically on this PC. Choose a graphics device Wild OS isn't using to give it to Windows.")
-                        : qsTr("This PC has no graphics Windows can share, so Windows draws on the processor.");
+                    const picked = graphicsRow.choices.find(o => o.value === graphicsRow.choice);
+                    if (picked && picked.option && picked.option.status === "unavailable")
+                        return qsTr("%1 isn't possible. %2").arg(graphicsRow.optionName(picked.option.route || graphicsRow.setting.mode, graphicsRow.setting.device))
+                            .arg(graphicsRow.reasonText(picked.option.reason));
+                    return graphicsRow.autoText();
                 }
 
                 UI.ComboBox {
+                    id: graphicsBox
                     anchors.verticalCenter: parent.verticalCenter
                     Accessible.name: qsTr("Graphics for Windows")
-                    model: [{ value: "auto", text: qsTr("Automatic") }]
-                        .concat(graphicsRow.spare.map(a => ({ value: "spare:" + a, text: qsTr("Give Windows the %1").arg(graphicsRow.deviceName(a)) })))
-                        .concat([{ value: "off", text: qsTr("Off") }])
+                    model: graphicsRow.choices
                     currentIndex: Math.max(0, model.findIndex(o => o.value === graphicsRow.choice))
-                    onActivated: index => page.show(WindowsMode.setOption("graphics", model[index].value))
+                    onActivated: index => {
+                        const picked = model[index];
+                        if (picked.option && picked.option.status === "unavailable") {
+                            graphicsRow.refused = picked.option;
+                            currentIndex = Qt.binding(() => Math.max(0, model.findIndex(o => o.value === graphicsRow.choice)));
+                            return;
+                        }
+                        graphicsRow.refused = null;
+                        page.show(WindowsMode.setOption("graphics", picked.value));
+                    }
                 }
             }
 

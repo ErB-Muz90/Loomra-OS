@@ -22654,14 +22654,6 @@
             <translation>Gràfics per a Windows</translation>
         </message>
         <message>
-            <source>Off. Windows draws on the processor.</source>
-            <translation>Desactivat. Windows dibuixa amb el processador.</translation>
-        </message>
-        <message>
-            <source>Windows gets it after this PC restarts.</source>
-            <translation>Windows els rebrà després que es reiniciï aquest PC.</translation>
-        </message>
-        <message>
             <source>Windows has a share of the built-in graphics.</source>
             <translation>Windows té una part dels gràfics integrats.</translation>
         </message>
@@ -22678,16 +22670,100 @@
             <translation>Windows rebrà la %1 la propera vegada que s'iniciï, quan no hi hagi cap aplicació de Windows oberta.</translation>
         </message>
         <message>
-            <source>Nothing is shared automatically on this PC. Choose a graphics device Wild OS isn't using to give it to Windows.</source>
-            <translation>En aquest PC no es comparteix res automàticament. Tria un dispositiu gràfic que Wild OS no utilitzi per donar-lo a Windows.</translation>
-        </message>
-        <message>
             <source>This PC has no graphics Windows can share, so Windows draws on the processor.</source>
             <translation>Aquest PC no té gràfics que Windows pugui compartir, així que Windows dibuixa amb el processador.</translation>
         </message>
         <message>
             <source>Give Windows the %1</source>
             <translation>Dona a Windows la %1</translation>
+        </message>
+        <message>
+            <source>None</source>
+            <translation>Cap</translation>
+        </message>
+        <message>
+            <source>Give Windows a share of the %1</source>
+            <translation>Dona a Windows una part de %1</translation>
+        </message>
+        <message>
+            <source>%1 (needs a restart)</source>
+            <translation>%1 (cal reiniciar)</translation>
+        </message>
+        <message>
+            <source>%1 (not available)</source>
+            <translation>%1 (no disponible)</translation>
+        </message>
+        <message>
+            <source>It shows your screens.</source>
+            <translation>Mostra les teves pantalles.</translation>
+        </message>
+        <message>
+            <source>This PC starts up on it.</source>
+            <translation>Aquest PC s'inicia amb aquest dispositiu.</translation>
+        </message>
+        <message>
+            <source>Wild OS needs it, as this PC has no other graphics.</source>
+            <translation>Wild OS el necessita, perquè aquest PC no té altres gràfics.</translation>
+        </message>
+        <message>
+            <source>It shares its IOMMU group with other devices.</source>
+            <translation>Comparteix el seu grup IOMMU amb altres dispositius.</translation>
+        </message>
+        <message>
+            <source>This PC needs 15 GB of memory or more.</source>
+            <translation>Aquest PC necessita 15 GB de memòria o més.</translation>
+        </message>
+        <message>
+            <source>The IOMMU is off in this PC's firmware settings.</source>
+            <translation>La IOMMU està desactivada a la configuració del microprogramari d'aquest PC.</translation>
+        </message>
+        <message>
+            <source>This generation of Intel graphics can't keep a share apart from Wild OS.</source>
+            <translation>Aquesta generació de gràfics Intel no pot mantenir una part separada de Wild OS.</translation>
+        </message>
+        <message>
+            <source>This graphics can't be split into shares.</source>
+            <translation>Aquests gràfics no es poden dividir en parts.</translation>
+        </message>
+        <message>
+            <source>It stopped working properly with Windows before.</source>
+            <translation>Abans va deixar de funcionar bé amb Windows.</translation>
+        </message>
+        <message>
+            <source>It isn't on this PC now.</source>
+            <translation>Ara no és en aquest PC.</translation>
+        </message>
+        <message>
+            <source>Intel graphics switches to its newer driver.</source>
+            <translation>Els gràfics Intel passen al seu controlador més nou.</translation>
+        </message>
+        <message>
+            <source>Wild OS includes the built-in graphics in the IOMMU.</source>
+            <translation>Wild OS inclou els gràfics integrats a la IOMMU.</translation>
+        </message>
+        <message>
+            <source>Needs a restart. %1</source>
+            <translation>Cal reiniciar. %1</translation>
+        </message>
+        <message>
+            <source>Automatic gives Windows a share of the %1 after this PC restarts.</source>
+            <translation>L'opció automàtica dona a Windows una part de %1 quan aquest PC es reiniciï.</translation>
+        </message>
+        <message>
+            <source>Automatic gives Windows a share of the %1.</source>
+            <translation>L'opció automàtica dona a Windows una part de %1.</translation>
+        </message>
+        <message>
+            <source>%1 isn't possible. %2</source>
+            <translation>«%1» no és possible. %2</translation>
+        </message>
+        <message>
+            <source>None. Windows draws on the processor.</source>
+            <translation>Cap. Windows dibuixa amb el processador.</translation>
+        </message>
+        <message>
+            <source>Automatic gives Windows nothing on this PC. Choose "%1" instead.</source>
+            <translation>Automàtic no dona res a Windows en aquest PC. Trieu «%1» en el seu lloc.</translation>
         </message>
     </context>
     <context>

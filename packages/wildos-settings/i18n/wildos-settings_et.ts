@@ -22654,14 +22654,6 @@
             <translation>Graafika Windowsi jaoks</translation>
         </message>
         <message>
-            <source>Off. Windows draws on the processor.</source>
-            <translation>Väljas. Windows joonistab protsessoril.</translation>
-        </message>
-        <message>
-            <source>Windows gets it after this PC restarts.</source>
-            <translation>Windows saab selle pärast selle arvuti taaskäivitust.</translation>
-        </message>
-        <message>
             <source>Windows has a share of the built-in graphics.</source>
             <translation>Windowsil on osa sisseehitatud graafikast.</translation>
         </message>
@@ -22678,16 +22670,100 @@
             <translation>Windows saab %1 järgmisel käivitumisel, kui ükski Windowsi rakendus pole avatud.</translation>
         </message>
         <message>
-            <source>Nothing is shared automatically on this PC. Choose a graphics device Wild OS isn't using to give it to Windows.</source>
-            <translation>Selles arvutis ei jagata midagi automaatselt. Vali graafikaseade, mida Wild OS ei kasuta, et see Windowsile anda.</translation>
-        </message>
-        <message>
             <source>This PC has no graphics Windows can share, so Windows draws on the processor.</source>
             <translation>Selles arvutis pole graafikat, mida Windows saaks jagada, nii et Windows joonistab protsessoril.</translation>
         </message>
         <message>
             <source>Give Windows the %1</source>
             <translation>Anna Windowsile %1</translation>
+        </message>
+        <message>
+            <source>None</source>
+            <translation>Puudub</translation>
+        </message>
+        <message>
+            <source>Give Windows a share of the %1</source>
+            <translation>Jaga %1 Windowsiga</translation>
+        </message>
+        <message>
+            <source>%1 (needs a restart)</source>
+            <translation>%1 (vajab taaskäivitust)</translation>
+        </message>
+        <message>
+            <source>%1 (not available)</source>
+            <translation>%1 (pole saadaval)</translation>
+        </message>
+        <message>
+            <source>It shows your screens.</source>
+            <translation>Sinu ekraanid töötavad selle peal.</translation>
+        </message>
+        <message>
+            <source>This PC starts up on it.</source>
+            <translation>See arvuti käivitub selle pealt.</translation>
+        </message>
+        <message>
+            <source>Wild OS needs it, as this PC has no other graphics.</source>
+            <translation>Wild OS vajab seda, sest selles arvutis pole muud graafikat.</translation>
+        </message>
+        <message>
+            <source>It shares its IOMMU group with other devices.</source>
+            <translation>See jagab oma IOMMU-rühma teiste seadmetega.</translation>
+        </message>
+        <message>
+            <source>This PC needs 15 GB of memory or more.</source>
+            <translation>See arvuti vajab vähemalt 15 GB mälu.</translation>
+        </message>
+        <message>
+            <source>The IOMMU is off in this PC's firmware settings.</source>
+            <translation>IOMMU on selle arvuti püsivara sätetes välja lülitatud.</translation>
+        </message>
+        <message>
+            <source>This generation of Intel graphics can't keep a share apart from Wild OS.</source>
+            <translation>Inteli graafika see põlvkond ei suuda osa Wild OS-ist eraldi hoida.</translation>
+        </message>
+        <message>
+            <source>This graphics can't be split into shares.</source>
+            <translation>Seda graafikat ei saa osadeks jagada.</translation>
+        </message>
+        <message>
+            <source>It stopped working properly with Windows before.</source>
+            <translation>See lakkas varem Windowsiga korralikult töötamast.</translation>
+        </message>
+        <message>
+            <source>It isn't on this PC now.</source>
+            <translation>Seda pole praegu selles arvutis.</translation>
+        </message>
+        <message>
+            <source>Intel graphics switches to its newer driver.</source>
+            <translation>Inteli graafika läheb üle uuemale draiverile.</translation>
+        </message>
+        <message>
+            <source>Wild OS includes the built-in graphics in the IOMMU.</source>
+            <translation>Wild OS lisab sisseehitatud graafika IOMMU-sse.</translation>
+        </message>
+        <message>
+            <source>Needs a restart. %1</source>
+            <translation>Vajab taaskäivitust. %1</translation>
+        </message>
+        <message>
+            <source>Automatic gives Windows a share of the %1 after this PC restarts.</source>
+            <translation>Automaatne valik jagab pärast selle arvuti taaskäivitust %1 Windowsiga.</translation>
+        </message>
+        <message>
+            <source>Automatic gives Windows a share of the %1.</source>
+            <translation>Automaatne valik jagab %1 Windowsiga.</translation>
+        </message>
+        <message>
+            <source>%1 isn't possible. %2</source>
+            <translation>„%1” pole võimalik. %2</translation>
+        </message>
+        <message>
+            <source>None. Windows draws on the processor.</source>
+            <translation>Puudub. Windows joonistab protsessoril.</translation>
+        </message>
+        <message>
+            <source>Automatic gives Windows nothing on this PC. Choose "%1" instead.</source>
+            <translation>Automaatne ei anna selles arvutis Windowsile midagi. Valige selle asemel „%1“.</translation>
         </message>
     </context>
     <context>

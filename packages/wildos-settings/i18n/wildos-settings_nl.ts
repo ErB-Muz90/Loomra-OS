@@ -22654,14 +22654,6 @@
             <translation>Graphics voor Windows</translation>
         </message>
         <message>
-            <source>Off. Windows draws on the processor.</source>
-            <translation>Uit. Windows tekent op de processor.</translation>
-        </message>
-        <message>
-            <source>Windows gets it after this PC restarts.</source>
-            <translation>Windows krijgt hem nadat deze pc opnieuw is opgestart.</translation>
-        </message>
-        <message>
             <source>Windows has a share of the built-in graphics.</source>
             <translation>Windows heeft een deel van de ingebouwde graphics.</translation>
         </message>
@@ -22678,16 +22670,100 @@
             <translation>Windows krijgt de %1 bij de volgende start, zodra er geen Windows-app open is.</translation>
         </message>
         <message>
-            <source>Nothing is shared automatically on this PC. Choose a graphics device Wild OS isn't using to give it to Windows.</source>
-            <translation>Op deze pc wordt niets automatisch gedeeld. Kies een grafisch apparaat dat Wild OS niet gebruikt om het aan Windows te geven.</translation>
-        </message>
-        <message>
             <source>This PC has no graphics Windows can share, so Windows draws on the processor.</source>
             <translation>Deze pc heeft geen graphics die Windows kan delen, dus Windows tekent op de processor.</translation>
         </message>
         <message>
             <source>Give Windows the %1</source>
             <translation>Geef Windows de %1</translation>
+        </message>
+        <message>
+            <source>None</source>
+            <translation>Geen</translation>
+        </message>
+        <message>
+            <source>Give Windows a share of the %1</source>
+            <translation>Geef Windows een deel van de %1</translation>
+        </message>
+        <message>
+            <source>%1 (needs a restart)</source>
+            <translation>%1 (herstart nodig)</translation>
+        </message>
+        <message>
+            <source>%1 (not available)</source>
+            <translation>%1 (niet beschikbaar)</translation>
+        </message>
+        <message>
+            <source>It shows your screens.</source>
+            <translation>Het toont je schermen.</translation>
+        </message>
+        <message>
+            <source>This PC starts up on it.</source>
+            <translation>Deze pc start ermee op.</translation>
+        </message>
+        <message>
+            <source>Wild OS needs it, as this PC has no other graphics.</source>
+            <translation>Wild OS heeft het nodig, omdat deze pc geen andere graphics heeft.</translation>
+        </message>
+        <message>
+            <source>It shares its IOMMU group with other devices.</source>
+            <translation>Het deelt zijn IOMMU-groep met andere apparaten.</translation>
+        </message>
+        <message>
+            <source>This PC needs 15 GB of memory or more.</source>
+            <translation>Deze pc heeft 15 GB geheugen of meer nodig.</translation>
+        </message>
+        <message>
+            <source>The IOMMU is off in this PC's firmware settings.</source>
+            <translation>IOMMU staat uit in de firmware-instellingen van deze pc.</translation>
+        </message>
+        <message>
+            <source>This generation of Intel graphics can't keep a share apart from Wild OS.</source>
+            <translation>Deze generatie Intel-graphics kan een deel niet gescheiden houden van Wild OS.</translation>
+        </message>
+        <message>
+            <source>This graphics can't be split into shares.</source>
+            <translation>Deze graphics kunnen niet in delen worden gesplitst.</translation>
+        </message>
+        <message>
+            <source>It stopped working properly with Windows before.</source>
+            <translation>Het werkte eerder niet goed meer met Windows.</translation>
+        </message>
+        <message>
+            <source>It isn't on this PC now.</source>
+            <translation>Het zit nu niet in deze pc.</translation>
+        </message>
+        <message>
+            <source>Intel graphics switches to its newer driver.</source>
+            <translation>Intel-graphics schakelt over op het nieuwere stuurprogramma.</translation>
+        </message>
+        <message>
+            <source>Wild OS includes the built-in graphics in the IOMMU.</source>
+            <translation>Wild OS neemt de ingebouwde graphics op in de IOMMU.</translation>
+        </message>
+        <message>
+            <source>Needs a restart. %1</source>
+            <translation>Herstart nodig. %1</translation>
+        </message>
+        <message>
+            <source>Automatic gives Windows a share of the %1 after this PC restarts.</source>
+            <translation>Automatisch geeft Windows een deel van de %1 nadat deze pc opnieuw is opgestart.</translation>
+        </message>
+        <message>
+            <source>Automatic gives Windows a share of the %1.</source>
+            <translation>Automatisch geeft Windows een deel van de %1.</translation>
+        </message>
+        <message>
+            <source>%1 isn't possible. %2</source>
+            <translation>Niet mogelijk: %1. %2</translation>
+        </message>
+        <message>
+            <source>None. Windows draws on the processor.</source>
+            <translation>Geen. Windows tekent op de processor.</translation>
+        </message>
+        <message>
+            <source>Automatic gives Windows nothing on this PC. Choose "%1" instead.</source>
+            <translation>Automatisch geeft Windows niets op deze pc. Kies in plaats daarvan "%1".</translation>
         </message>
     </context>
     <context>

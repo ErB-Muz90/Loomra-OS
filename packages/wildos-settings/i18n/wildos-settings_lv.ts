@@ -22669,14 +22669,6 @@
             <translation>Grafika operētājsistēmai Windows</translation>
         </message>
         <message>
-            <source>Off. Windows draws on the processor.</source>
-            <translation>Izslēgts. Windows zīmē, izmantojot procesoru.</translation>
-        </message>
-        <message>
-            <source>Windows gets it after this PC restarts.</source>
-            <translation>Windows to saņems pēc šī datora restartēšanas.</translation>
-        </message>
-        <message>
             <source>Windows has a share of the built-in graphics.</source>
             <translation>Windows ir daļa no iebūvētās grafikas.</translation>
         </message>
@@ -22693,16 +22685,100 @@
             <translation>Nākamajā startēšanas reizē, kad nebūs atvērta neviena Windows lietotne, Windows rīcībā būs %1.</translation>
         </message>
         <message>
-            <source>Nothing is shared automatically on this PC. Choose a graphics device Wild OS isn't using to give it to Windows.</source>
-            <translation>Šajā datorā nekas netiek koplietots automātiski. Izvēlieties grafikas ierīci, ko Wild OS neizmanto, lai to piešķirtu Windows.</translation>
-        </message>
-        <message>
             <source>This PC has no graphics Windows can share, so Windows draws on the processor.</source>
             <translation>Šajā datorā nav grafikas, ko Windows varētu koplietot, tāpēc Windows zīmē, izmantojot procesoru.</translation>
         </message>
         <message>
             <source>Give Windows the %1</source>
             <translation>Piešķirt sistēmai Windows: %1</translation>
+        </message>
+        <message>
+            <source>None</source>
+            <translation>Nav</translation>
+        </message>
+        <message>
+            <source>Give Windows a share of the %1</source>
+            <translation>Piešķirt sistēmai Windows daļu: %1</translation>
+        </message>
+        <message>
+            <source>%1 (needs a restart)</source>
+            <translation>%1 (nepieciešama restartēšana)</translation>
+        </message>
+        <message>
+            <source>%1 (not available)</source>
+            <translation>%1 (nav pieejams)</translation>
+        </message>
+        <message>
+            <source>It shows your screens.</source>
+            <translation>Tā rāda jūsu ekrānus.</translation>
+        </message>
+        <message>
+            <source>This PC starts up on it.</source>
+            <translation>Šis dators startē ar to.</translation>
+        </message>
+        <message>
+            <source>Wild OS needs it, as this PC has no other graphics.</source>
+            <translation>Tā ir vajadzīga Wild OS, jo šajā datorā nav citas grafikas.</translation>
+        </message>
+        <message>
+            <source>It shares its IOMMU group with other devices.</source>
+            <translation>Tā koplieto savu IOMMU grupu ar citām ierīcēm.</translation>
+        </message>
+        <message>
+            <source>This PC needs 15 GB of memory or more.</source>
+            <translation>Šim datoram nepieciešami 15 GB atmiņas vai vairāk.</translation>
+        </message>
+        <message>
+            <source>The IOMMU is off in this PC's firmware settings.</source>
+            <translation>IOMMU ir izslēgts šī datora programmaparatūras iestatījumos.</translation>
+        </message>
+        <message>
+            <source>This generation of Intel graphics can't keep a share apart from Wild OS.</source>
+            <translation>Šīs paaudzes Intel grafika nevar turēt daļu atsevišķi no Wild OS.</translation>
+        </message>
+        <message>
+            <source>This graphics can't be split into shares.</source>
+            <translation>Šo grafiku nevar sadalīt daļās.</translation>
+        </message>
+        <message>
+            <source>It stopped working properly with Windows before.</source>
+            <translation>Iepriekš tā pārstāja pareizi darboties ar Windows.</translation>
+        </message>
+        <message>
+            <source>It isn't on this PC now.</source>
+            <translation>Pašlaik tās nav šajā datorā.</translation>
+        </message>
+        <message>
+            <source>Intel graphics switches to its newer driver.</source>
+            <translation>Intel grafika pārslēdzas uz jaunāko draiveri.</translation>
+        </message>
+        <message>
+            <source>Wild OS includes the built-in graphics in the IOMMU.</source>
+            <translation>Wild OS iekļauj iebūvēto grafiku IOMMU.</translation>
+        </message>
+        <message>
+            <source>Needs a restart. %1</source>
+            <translation>Nepieciešama restartēšana. %1</translation>
+        </message>
+        <message>
+            <source>Automatic gives Windows a share of the %1 after this PC restarts.</source>
+            <translation>Iestatījums Automātiski pēc šī datora restartēšanas piešķir sistēmai Windows daļu no ierīces %1.</translation>
+        </message>
+        <message>
+            <source>Automatic gives Windows a share of the %1.</source>
+            <translation>Iestatījums Automātiski piešķir sistēmai Windows daļu no ierīces %1.</translation>
+        </message>
+        <message>
+            <source>%1 isn't possible. %2</source>
+            <translation>Nav iespējams: %1. %2</translation>
+        </message>
+        <message>
+            <source>None. Windows draws on the processor.</source>
+            <translation>Nav. Windows zīmē, izmantojot procesoru.</translation>
+        </message>
+        <message>
+            <source>Automatic gives Windows nothing on this PC. Choose "%1" instead.</source>
+            <translation>Automātiski šajā datorā Windows neko nepiešķir. Tā vietā izvēlieties “%1”.</translation>
         </message>
     </context>
     <context>

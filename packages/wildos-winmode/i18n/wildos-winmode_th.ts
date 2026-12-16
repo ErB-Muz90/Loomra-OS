@@ -434,87 +434,171 @@
         </message>
         <message>
             <source>Windows</source>
-            <translation type="unfinished" />
+            <translation>Windows</translation>
         </message>
         <message>
             <source>The Windows on this PC is hibernated. Start it, choose Restart, then come back to use it here.</source>
-            <translation type="unfinished" />
+            <translation>Windows ในพีซีเครื่องนี้อยู่ในโหมดไฮเบอร์เนต เปิด Windows แล้วเลือกรีสตาร์ท จากนั้นกลับมาเพื่อใช้งานที่นี่</translation>
         </message>
         <message>
             <source>The Windows on this PC is Windows Home, which can't show its apps here. A new copy can.</source>
-            <translation type="unfinished" />
+            <translation>Windows ในพีซีเครื่องนี้เป็น Windows Home ซึ่งแสดงแอปของตัวเองที่นี่ไม่ได้ สำเนาใหม่ทำได้</translation>
         </message>
         <message>
             <source>Your apps, files and settings, as they are. Its drive is Windows' own while Windows runs, and comes back to Wild OS when it shuts down.</source>
-            <translation type="unfinished" />
+            <translation>แอป ไฟล์ และการตั้งค่าของคุณ ตามที่เป็นอยู่ ไดรฟ์ของ Windows จะเป็นของ Windows ขณะที่ Windows ทำงาน และจะกลับมาเป็นของ Wild OS เมื่อ Windows ปิด</translation>
         </message>
         <message>
             <source>A new copy just for Windows mode. Or use the Windows on this PC, with your apps and settings.</source>
-            <translation type="unfinished" />
+            <translation>สำเนาใหม่สำหรับโหมด Windows โดยเฉพาะ หรือใช้ Windows ในพีซีเครื่องนี้ พร้อมแอปและการตั้งค่าของคุณ</translation>
         </message>
         <message>
             <source>A new copy</source>
-            <translation type="unfinished" />
+            <translation>สำเนาใหม่</translation>
         </message>
         <message>
             <source>The Windows on this PC</source>
-            <translation type="unfinished" />
+            <translation>Windows ในพีซีเครื่องนี้</translation>
         </message>
         <message>
             <source>Your Windows account</source>
-            <translation type="unfinished" />
+            <translation>บัญชี Windows ของคุณ</translation>
         </message>
         <message>
             <source>Windows apps open as this account</source>
-            <translation type="unfinished" />
+            <translation>แอป Windows จะเปิดในชื่อบัญชีนี้</translation>
         </message>
         <message>
             <source>Password for %1</source>
-            <translation type="unfinished" />
+            <translation>รหัสผ่านสำหรับ %1</translation>
         </message>
         <message>
             <source>Windows password</source>
-            <translation type="unfinished" />
+            <translation>รหัสผ่าน Windows</translation>
         </message>
         <message>
             <source>Intel built-in graphics</source>
-            <translation type="unfinished" />
+            <translation>กราฟิกในตัวของ Intel</translation>
         </message>
         <message>
             <source>graphics card</source>
-            <translation type="unfinished" />
+            <translation>การ์ดจอ</translation>
         </message>
         <message>
             <source>Graphics for Windows</source>
-            <translation type="unfinished" />
+            <translation>กราฟิกสำหรับ Windows</translation>
         </message>
         <message>
             <source>Windows draws on the processor, as without a graphics device.</source>
-            <translation type="unfinished" />
+            <translation>Windows ใช้โปรเซสเซอร์ในการแสดงผล เหมือนไม่มีอุปกรณ์กราฟิก</translation>
         </message>
         <message>
             <source>Faster for 3D and design apps. Wild OS can't use that graphics device while Windows has it, and Windows shuts down instead of saving to disk.</source>
-            <translation type="unfinished" />
+            <translation>เร็วขึ้นสำหรับแอป 3D และแอปออกแบบ Wild OS ใช้อุปกรณ์กราฟิกนั้นไม่ได้ขณะที่ Windows ใช้อยู่ และ Windows จะปิดเครื่องแทนการบันทึกลงดิสก์</translation>
         </message>
         <message>
             <source>Windows gets a share of the built-in graphics, for smoother apps at almost no cost to Wild OS.</source>
-            <translation type="unfinished" />
-        </message>
-        <message>
-            <source>Nothing is shared automatically on this PC. Choose a graphics device Wild OS isn't using to give it to Windows.</source>
-            <translation type="unfinished" />
+            <translation>Windows ได้ใช้กราฟิกในตัวร่วมกัน ทำให้แอปลื่นขึ้นโดยแทบไม่กระทบ Wild OS</translation>
         </message>
         <message>
             <source>Give Windows the %1</source>
-            <translation type="unfinished" />
+            <translation>มอบ %1 ให้ Windows</translation>
         </message>
         <message>
             <source>Your Microsoft account's password, not your PIN. Leave it empty if Windows signs you in without one. Windows mode never changes it.</source>
-            <translation type="unfinished" />
+            <translation>รหัสผ่านบัญชี Microsoft ของคุณ ไม่ใช่ PIN เว้นว่างไว้หาก Windows ให้คุณลงชื่อเข้าใช้โดยไม่ต้องใช้รหัสผ่าน โหมด Windows จะไม่เปลี่ยนรหัสผ่านนี้เด็ดขาด</translation>
         </message>
         <message>
             <source>The one you sign in to Windows with. Leave it empty if Windows signs you in without one. Windows mode never changes it.</source>
-            <translation type="unfinished" />
+            <translation>รหัสผ่านที่คุณใช้ลงชื่อเข้าใช้ Windows เว้นว่างไว้หาก Windows ให้คุณลงชื่อเข้าใช้โดยไม่ต้องใช้รหัสผ่าน โหมด Windows จะไม่เปลี่ยนรหัสผ่านนี้เด็ดขาด</translation>
+        </message>
+        <message>
+            <source>None</source>
+            <translation>ไม่มี</translation>
+        </message>
+        <message>
+            <source>Give Windows a share of the %1</source>
+            <translation>แบ่ง %1 ส่วนหนึ่งให้ Windows</translation>
+        </message>
+        <message>
+            <source>%1 (needs a restart)</source>
+            <translation>%1 (ต้องเริ่มระบบใหม่)</translation>
+        </message>
+        <message>
+            <source>%1 (not available)</source>
+            <translation>%1 (ไม่พร้อมใช้งาน)</translation>
+        </message>
+        <message>
+            <source>It shows your screens.</source>
+            <translation>อุปกรณ์นี้แสดงผลหน้าจอของคุณ</translation>
+        </message>
+        <message>
+            <source>This PC starts up on it.</source>
+            <translation>พีซีเครื่องนี้เริ่มระบบด้วยอุปกรณ์นี้</translation>
+        </message>
+        <message>
+            <source>Wild OS needs it, as this PC has no other graphics.</source>
+            <translation>Wild OS ต้องใช้อุปกรณ์นี้ เพราะพีซีเครื่องนี้ไม่มีกราฟิกอื่น</translation>
+        </message>
+        <message>
+            <source>It shares its IOMMU group with other devices.</source>
+            <translation>อุปกรณ์นี้อยู่ในกลุ่ม IOMMU เดียวกับอุปกรณ์อื่น</translation>
+        </message>
+        <message>
+            <source>This PC needs 15 GB of memory or more.</source>
+            <translation>พีซีเครื่องนี้ต้องมีหน่วยความจำ 15 GB ขึ้นไป</translation>
+        </message>
+        <message>
+            <source>The IOMMU is off in this PC's firmware settings.</source>
+            <translation>IOMMU ปิดอยู่ในการตั้งค่าเฟิร์มแวร์ของพีซีเครื่องนี้</translation>
+        </message>
+        <message>
+            <source>This generation of Intel graphics can't keep a share apart from Wild OS.</source>
+            <translation>กราฟิก Intel รุ่นนี้แยกส่วนที่แบ่งออกไปให้อยู่ห่างจาก Wild OS ไม่ได้</translation>
+        </message>
+        <message>
+            <source>This graphics can't be split into shares.</source>
+            <translation>กราฟิกนี้แบ่งเป็นส่วนๆ ไม่ได้</translation>
+        </message>
+        <message>
+            <source>It stopped working properly with Windows before.</source>
+            <translation>ก่อนหน้านี้อุปกรณ์นี้ทำงานกับ Windows ได้ไม่ถูกต้อง</translation>
+        </message>
+        <message>
+            <source>It isn't on this PC now.</source>
+            <translation>ตอนนี้ไม่มีอยู่ในพีซีเครื่องนี้</translation>
+        </message>
+        <message>
+            <source>Intel graphics switches to its newer driver.</source>
+            <translation>กราฟิก Intel จะเปลี่ยนไปใช้ไดรเวอร์ที่ใหม่กว่า</translation>
+        </message>
+        <message>
+            <source>Wild OS includes the built-in graphics in the IOMMU.</source>
+            <translation>Wild OS รวมกราฟิกในตัวไว้ใน IOMMU</translation>
+        </message>
+        <message>
+            <source>Needs a restart. %1</source>
+            <translation>ต้องเริ่มระบบใหม่ %1</translation>
+        </message>
+        <message>
+            <source>%1 isn't possible. %2</source>
+            <translation>%1 ทำไม่ได้ %2</translation>
+        </message>
+        <message>
+            <source>Automatic gives Windows a share of the %1 after this PC restarts.</source>
+            <translation>อัตโนมัติจะแบ่ง %1 ส่วนหนึ่งให้ Windows หลังจากพีซีเครื่องนี้เริ่มระบบใหม่</translation>
+        </message>
+        <message>
+            <source>Automatic gives Windows a share of the %1.</source>
+            <translation>อัตโนมัติจะแบ่ง %1 ส่วนหนึ่งให้ Windows</translation>
+        </message>
+        <message>
+            <source>This PC has no graphics Windows can share, so Windows draws on the processor.</source>
+            <translation>พีซีเครื่องนี้ไม่มีกราฟิกที่แชร์ให้ Windows ได้ Windows จึงใช้โปรเซสเซอร์ในการแสดงผล</translation>
+        </message>
+        <message>
+            <source>Automatic gives Windows nothing on this PC. Choose "%1" instead.</source>
+            <translation>อัตโนมัติจะไม่ให้อะไรกับ Windows บนพีซีเครื่องนี้ ให้เลือก "%1" แทน</translation>
         </message>
     </context>
     <context>
@@ -1466,6 +1550,14 @@
         <message>
             <source>Installing now. Word and the others appear in Start when it's done.</source>
             <translation>กำลังติดตั้ง Word และแอปอื่นๆ จะปรากฏใน Start เมื่อเสร็จ</translation>
+        </message>
+        <message>
+            <source>Some of the parts Windows mode runs on can't be installed on this PC. Send it with Report a problem so we can put it right.</source>
+            <translation>ส่วนประกอบบางอย่างที่โหมด Windows ต้องใช้ติดตั้งในพีซีเครื่องนี้ไม่ได้ ส่งเรื่องนี้ผ่านรายงานปัญหาเพื่อให้เราแก้ไขได้</translation>
+        </message>
+        <message>
+            <source>Checking it against Microsoft's signature, %1%</source>
+            <translation>กำลังตรวจสอบกับลายเซ็นของ Microsoft %1%</translation>
         </message>
     </context>
 </TS>

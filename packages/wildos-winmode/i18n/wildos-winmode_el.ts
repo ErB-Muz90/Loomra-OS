@@ -434,87 +434,171 @@
         </message>
         <message>
             <source>Windows</source>
-            <translation type="unfinished" />
+            <translation>Windows</translation>
         </message>
         <message>
             <source>The Windows on this PC is hibernated. Start it, choose Restart, then come back to use it here.</source>
-            <translation type="unfinished" />
+            <translation>Τα Windows αυτού του υπολογιστή είναι σε αδρανοποίηση. Ξεκινήστε τα, επιλέξτε Επανεκκίνηση και μετά επιστρέψτε για να τα χρησιμοποιήσετε εδώ.</translation>
         </message>
         <message>
             <source>The Windows on this PC is Windows Home, which can't show its apps here. A new copy can.</source>
-            <translation type="unfinished" />
+            <translation>Τα Windows αυτού του υπολογιστή είναι Windows Home, που δεν μπορούν να εμφανίσουν τις εφαρμογές τους εδώ. Ένα νέο αντίγραφο μπορεί.</translation>
         </message>
         <message>
             <source>Your apps, files and settings, as they are. Its drive is Windows' own while Windows runs, and comes back to Wild OS when it shuts down.</source>
-            <translation type="unfinished" />
+            <translation>Οι εφαρμογές, τα αρχεία και οι ρυθμίσεις σας, όπως είναι. Ο δίσκος του ανήκει στα Windows όσο εκτελούνται και επιστρέφει στο Wild OS όταν τερματιστούν.</translation>
         </message>
         <message>
             <source>A new copy just for Windows mode. Or use the Windows on this PC, with your apps and settings.</source>
-            <translation type="unfinished" />
+            <translation>Νέο αντίγραφο μόνο για τη λειτουργία Windows. Ή χρησιμοποιήστε τα Windows αυτού του υπολογιστή, με τις εφαρμογές και τις ρυθμίσεις σας.</translation>
         </message>
         <message>
             <source>A new copy</source>
-            <translation type="unfinished" />
+            <translation>Νέο αντίγραφο</translation>
         </message>
         <message>
             <source>The Windows on this PC</source>
-            <translation type="unfinished" />
+            <translation>Τα Windows αυτού του υπολογιστή</translation>
         </message>
         <message>
             <source>Your Windows account</source>
-            <translation type="unfinished" />
+            <translation>Ο λογαριασμός σας Windows</translation>
         </message>
         <message>
             <source>Windows apps open as this account</source>
-            <translation type="unfinished" />
+            <translation>Οι εφαρμογές Windows ανοίγουν με αυτόν τον λογαριασμό</translation>
         </message>
         <message>
             <source>Password for %1</source>
-            <translation type="unfinished" />
+            <translation>Κωδικός πρόσβασης για %1</translation>
         </message>
         <message>
             <source>Windows password</source>
-            <translation type="unfinished" />
+            <translation>Κωδικός πρόσβασης Windows</translation>
         </message>
         <message>
             <source>Intel built-in graphics</source>
-            <translation type="unfinished" />
+            <translation>Ενσωματωμένα γραφικά Intel</translation>
         </message>
         <message>
             <source>graphics card</source>
-            <translation type="unfinished" />
+            <translation>κάρτα γραφικών</translation>
         </message>
         <message>
             <source>Graphics for Windows</source>
-            <translation type="unfinished" />
+            <translation>Γραφικά για τα Windows</translation>
         </message>
         <message>
             <source>Windows draws on the processor, as without a graphics device.</source>
-            <translation type="unfinished" />
+            <translation>Τα Windows σχεδιάζουν με τον επεξεργαστή, όπως χωρίς συσκευή γραφικών.</translation>
         </message>
         <message>
             <source>Faster for 3D and design apps. Wild OS can't use that graphics device while Windows has it, and Windows shuts down instead of saving to disk.</source>
-            <translation type="unfinished" />
+            <translation>Ταχύτερο για εφαρμογές 3D και σχεδίασης. Το Wild OS δεν μπορεί να χρησιμοποιήσει αυτή τη συσκευή γραφικών όσο την έχουν τα Windows, και τα Windows τερματίζονται αντί να αποθηκεύονται στον δίσκο.</translation>
         </message>
         <message>
             <source>Windows gets a share of the built-in graphics, for smoother apps at almost no cost to Wild OS.</source>
-            <translation type="unfinished" />
-        </message>
-        <message>
-            <source>Nothing is shared automatically on this PC. Choose a graphics device Wild OS isn't using to give it to Windows.</source>
-            <translation type="unfinished" />
+            <translation>Τα Windows παίρνουν ένα μερίδιο των ενσωματωμένων γραφικών, για πιο ομαλές εφαρμογές σχεδόν χωρίς κόστος για το Wild OS.</translation>
         </message>
         <message>
             <source>Give Windows the %1</source>
-            <translation type="unfinished" />
+            <translation>Δώστε στα Windows την %1</translation>
         </message>
         <message>
             <source>Your Microsoft account's password, not your PIN. Leave it empty if Windows signs you in without one. Windows mode never changes it.</source>
-            <translation type="unfinished" />
+            <translation>Ο κωδικός πρόσβασης του λογαριασμού σας Microsoft, όχι το PIN σας. Αφήστε τον κενό αν τα Windows σας συνδέουν χωρίς κωδικό. Η λειτουργία Windows δεν τον αλλάζει ποτέ.</translation>
         </message>
         <message>
             <source>The one you sign in to Windows with. Leave it empty if Windows signs you in without one. Windows mode never changes it.</source>
-            <translation type="unfinished" />
+            <translation>Αυτός με τον οποίο συνδέεστε στα Windows. Αφήστε τον κενό αν τα Windows σας συνδέουν χωρίς κωδικό. Η λειτουργία Windows δεν τον αλλάζει ποτέ.</translation>
+        </message>
+        <message>
+            <source>None</source>
+            <translation>Κανένα</translation>
+        </message>
+        <message>
+            <source>Give Windows a share of the %1</source>
+            <translation>Δώστε στα Windows ένα μερίδιο από %1</translation>
+        </message>
+        <message>
+            <source>%1 (needs a restart)</source>
+            <translation>%1 (απαιτείται επανεκκίνηση)</translation>
+        </message>
+        <message>
+            <source>%1 (not available)</source>
+            <translation>%1 (δεν είναι διαθέσιμο)</translation>
+        </message>
+        <message>
+            <source>It shows your screens.</source>
+            <translation>Εμφανίζει τις οθόνες σας.</translation>
+        </message>
+        <message>
+            <source>This PC starts up on it.</source>
+            <translation>Αυτός ο υπολογιστής ξεκινά από αυτή.</translation>
+        </message>
+        <message>
+            <source>Wild OS needs it, as this PC has no other graphics.</source>
+            <translation>Το Wild OS τη χρειάζεται, αφού αυτός ο υπολογιστής δεν έχει άλλα γραφικά.</translation>
+        </message>
+        <message>
+            <source>It shares its IOMMU group with other devices.</source>
+            <translation>Μοιράζεται την ομάδα IOMMU της με άλλες συσκευές.</translation>
+        </message>
+        <message>
+            <source>This PC needs 15 GB of memory or more.</source>
+            <translation>Αυτός ο υπολογιστής χρειάζεται 15 GB μνήμης ή περισσότερο.</translation>
+        </message>
+        <message>
+            <source>The IOMMU is off in this PC's firmware settings.</source>
+            <translation>Το IOMMU είναι απενεργοποιημένο στις ρυθμίσεις υλικολογισμικού αυτού του υπολογιστή.</translation>
+        </message>
+        <message>
+            <source>This generation of Intel graphics can't keep a share apart from Wild OS.</source>
+            <translation>Αυτή η γενιά γραφικών Intel δεν μπορεί να κρατήσει ένα μερίδιο χωριστά από το Wild OS.</translation>
+        </message>
+        <message>
+            <source>This graphics can't be split into shares.</source>
+            <translation>Αυτά τα γραφικά δεν χωρίζονται σε μερίδια.</translation>
+        </message>
+        <message>
+            <source>It stopped working properly with Windows before.</source>
+            <translation>Σταμάτησε στο παρελθόν να λειτουργεί σωστά με τα Windows.</translation>
+        </message>
+        <message>
+            <source>It isn't on this PC now.</source>
+            <translation>Δεν βρίσκεται τώρα σε αυτόν τον υπολογιστή.</translation>
+        </message>
+        <message>
+            <source>Intel graphics switches to its newer driver.</source>
+            <translation>Τα γραφικά Intel περνούν στο νεότερο πρόγραμμα οδήγησής τους.</translation>
+        </message>
+        <message>
+            <source>Wild OS includes the built-in graphics in the IOMMU.</source>
+            <translation>Το Wild OS εντάσσει τα ενσωματωμένα γραφικά στο IOMMU.</translation>
+        </message>
+        <message>
+            <source>Needs a restart. %1</source>
+            <translation>Απαιτείται επανεκκίνηση. %1</translation>
+        </message>
+        <message>
+            <source>%1 isn't possible. %2</source>
+            <translation>Η επιλογή «%1» δεν είναι δυνατή. %2</translation>
+        </message>
+        <message>
+            <source>Automatic gives Windows a share of the %1 after this PC restarts.</source>
+            <translation>Η αυτόματη επιλογή δίνει στα Windows ένα μερίδιο από %1 μετά την επανεκκίνηση αυτού του υπολογιστή.</translation>
+        </message>
+        <message>
+            <source>Automatic gives Windows a share of the %1.</source>
+            <translation>Η αυτόματη επιλογή δίνει στα Windows ένα μερίδιο από %1.</translation>
+        </message>
+        <message>
+            <source>This PC has no graphics Windows can share, so Windows draws on the processor.</source>
+            <translation>Αυτός ο υπολογιστής δεν έχει γραφικά που μπορούν να μοιραστούν με τα Windows, οπότε τα Windows σχεδιάζουν με τον επεξεργαστή.</translation>
+        </message>
+        <message>
+            <source>Automatic gives Windows nothing on this PC. Choose "%1" instead.</source>
+            <translation>Η Αυτόματη επιλογή δεν δίνει τίποτα στα Windows σε αυτόν τον υπολογιστή. Επιλέξτε «%1».</translation>
         </message>
     </context>
     <context>
@@ -1466,6 +1550,14 @@
         <message>
             <source>Installing now. Word and the others appear in Start when it's done.</source>
             <translation>Εγκαθίσταται τώρα. Το Word και τα υπόλοιπα θα εμφανιστούν στην Έναρξη μόλις ολοκληρωθεί.</translation>
+        </message>
+        <message>
+            <source>Some of the parts Windows mode runs on can't be installed on this PC. Send it with Report a problem so we can put it right.</source>
+            <translation>Ορισμένα από τα τμήματα στα οποία εκτελείται η λειτουργία Windows δεν μπορούν να εγκατασταθούν σε αυτόν τον υπολογιστή. Στείλτε το με την «Αναφορά προβλήματος» για να το διορθώσουμε.</translation>
+        </message>
+        <message>
+            <source>Checking it against Microsoft's signature, %1%</source>
+            <translation>Έλεγχος με την υπογραφή της Microsoft, %1%</translation>
         </message>
     </context>
 </TS>

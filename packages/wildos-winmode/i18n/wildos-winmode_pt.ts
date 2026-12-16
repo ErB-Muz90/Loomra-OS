@@ -434,87 +434,171 @@
         </message>
         <message>
             <source>Windows</source>
-            <translation type="unfinished" />
+            <translation>Windows</translation>
         </message>
         <message>
             <source>The Windows on this PC is hibernated. Start it, choose Restart, then come back to use it here.</source>
-            <translation type="unfinished" />
+            <translation>O Windows deste PC está em hibernação. Inicie-o, escolha Reiniciar e depois volte para o usar aqui.</translation>
         </message>
         <message>
             <source>The Windows on this PC is Windows Home, which can't show its apps here. A new copy can.</source>
-            <translation type="unfinished" />
+            <translation>O Windows deste PC é o Windows Home, que não consegue mostrar as aplicações aqui. Uma nova cópia consegue.</translation>
         </message>
         <message>
             <source>Your apps, files and settings, as they are. Its drive is Windows' own while Windows runs, and comes back to Wild OS when it shuts down.</source>
-            <translation type="unfinished" />
+            <translation>As suas aplicações, ficheiros e definições, tal como estão. A unidade é do Windows enquanto este está em execução e volta para o Wild OS quando ele encerra.</translation>
         </message>
         <message>
             <source>A new copy just for Windows mode. Or use the Windows on this PC, with your apps and settings.</source>
-            <translation type="unfinished" />
+            <translation>Uma nova cópia só para o Modo Windows. Ou utilize o Windows deste PC, com as suas aplicações e definições.</translation>
         </message>
         <message>
             <source>A new copy</source>
-            <translation type="unfinished" />
+            <translation>Uma nova cópia</translation>
         </message>
         <message>
             <source>The Windows on this PC</source>
-            <translation type="unfinished" />
+            <translation>O Windows deste PC</translation>
         </message>
         <message>
             <source>Your Windows account</source>
-            <translation type="unfinished" />
+            <translation>A sua conta do Windows</translation>
         </message>
         <message>
             <source>Windows apps open as this account</source>
-            <translation type="unfinished" />
+            <translation>As aplicações do Windows abrem com esta conta</translation>
         </message>
         <message>
             <source>Password for %1</source>
-            <translation type="unfinished" />
+            <translation>Palavra-passe de %1</translation>
         </message>
         <message>
             <source>Windows password</source>
-            <translation type="unfinished" />
+            <translation>Palavra-passe do Windows</translation>
         </message>
         <message>
             <source>Intel built-in graphics</source>
-            <translation type="unfinished" />
+            <translation>Gráfica integrada Intel</translation>
         </message>
         <message>
             <source>graphics card</source>
-            <translation type="unfinished" />
+            <translation>placa gráfica</translation>
         </message>
         <message>
             <source>Graphics for Windows</source>
-            <translation type="unfinished" />
+            <translation>Gráfica para o Windows</translation>
         </message>
         <message>
             <source>Windows draws on the processor, as without a graphics device.</source>
-            <translation type="unfinished" />
+            <translation>O Windows desenha com o processador, como sem dispositivo gráfico.</translation>
         </message>
         <message>
             <source>Faster for 3D and design apps. Wild OS can't use that graphics device while Windows has it, and Windows shuts down instead of saving to disk.</source>
-            <translation type="unfinished" />
+            <translation>Mais rápido para aplicações de 3D e design. O Wild OS não pode usar esse dispositivo gráfico enquanto o Windows o tiver, e o Windows encerra em vez de guardar no disco.</translation>
         </message>
         <message>
             <source>Windows gets a share of the built-in graphics, for smoother apps at almost no cost to Wild OS.</source>
-            <translation type="unfinished" />
-        </message>
-        <message>
-            <source>Nothing is shared automatically on this PC. Choose a graphics device Wild OS isn't using to give it to Windows.</source>
-            <translation type="unfinished" />
+            <translation>O Windows recebe uma parte da gráfica integrada, para aplicações mais fluidas quase sem custo para o Wild OS.</translation>
         </message>
         <message>
             <source>Give Windows the %1</source>
-            <translation type="unfinished" />
+            <translation>Dar a %1 ao Windows</translation>
         </message>
         <message>
             <source>Your Microsoft account's password, not your PIN. Leave it empty if Windows signs you in without one. Windows mode never changes it.</source>
-            <translation type="unfinished" />
+            <translation>A palavra-passe da sua conta Microsoft, não o seu PIN. Deixe em branco se o Windows inicia sessão sem palavra-passe. O Modo Windows nunca a altera.</translation>
         </message>
         <message>
             <source>The one you sign in to Windows with. Leave it empty if Windows signs you in without one. Windows mode never changes it.</source>
-            <translation type="unfinished" />
+            <translation>A palavra-passe com que inicia sessão no Windows. Deixe em branco se o Windows inicia sessão sem palavra-passe. O Modo Windows nunca a altera.</translation>
+        </message>
+        <message>
+            <source>None</source>
+            <translation>Nenhum</translation>
+        </message>
+        <message>
+            <source>Give Windows a share of the %1</source>
+            <translation>Dar ao Windows uma parte de %1</translation>
+        </message>
+        <message>
+            <source>%1 (needs a restart)</source>
+            <translation>%1 (requer reinício)</translation>
+        </message>
+        <message>
+            <source>%1 (not available)</source>
+            <translation>%1 (indisponível)</translation>
+        </message>
+        <message>
+            <source>It shows your screens.</source>
+            <translation>Mostra os seus ecrãs.</translation>
+        </message>
+        <message>
+            <source>This PC starts up on it.</source>
+            <translation>Este PC arranca com ele.</translation>
+        </message>
+        <message>
+            <source>Wild OS needs it, as this PC has no other graphics.</source>
+            <translation>O Wild OS precisa dele, porque este PC não tem outra gráfica.</translation>
+        </message>
+        <message>
+            <source>It shares its IOMMU group with other devices.</source>
+            <translation>Partilha o grupo IOMMU com outros dispositivos.</translation>
+        </message>
+        <message>
+            <source>This PC needs 15 GB of memory or more.</source>
+            <translation>Este PC precisa de 15 GB de memória ou mais.</translation>
+        </message>
+        <message>
+            <source>The IOMMU is off in this PC's firmware settings.</source>
+            <translation>O IOMMU está desativado nas definições de firmware deste PC.</translation>
+        </message>
+        <message>
+            <source>This generation of Intel graphics can't keep a share apart from Wild OS.</source>
+            <translation>Esta geração de gráfica Intel não consegue manter uma parte separada do Wild OS.</translation>
+        </message>
+        <message>
+            <source>This graphics can't be split into shares.</source>
+            <translation>Esta gráfica não pode ser dividida em partes.</translation>
+        </message>
+        <message>
+            <source>It stopped working properly with Windows before.</source>
+            <translation>Já deixou de funcionar corretamente com o Windows.</translation>
+        </message>
+        <message>
+            <source>It isn't on this PC now.</source>
+            <translation>Não está neste PC agora.</translation>
+        </message>
+        <message>
+            <source>Intel graphics switches to its newer driver.</source>
+            <translation>A gráfica Intel passa para o controlador mais recente.</translation>
+        </message>
+        <message>
+            <source>Wild OS includes the built-in graphics in the IOMMU.</source>
+            <translation>O Wild OS inclui a gráfica integrada no IOMMU.</translation>
+        </message>
+        <message>
+            <source>Needs a restart. %1</source>
+            <translation>Requer reinício. %1</translation>
+        </message>
+        <message>
+            <source>%1 isn't possible. %2</source>
+            <translation>%1 não é possível. %2</translation>
+        </message>
+        <message>
+            <source>Automatic gives Windows a share of the %1 after this PC restarts.</source>
+            <translation>Automático dá ao Windows uma parte de %1 depois de este PC reiniciar.</translation>
+        </message>
+        <message>
+            <source>Automatic gives Windows a share of the %1.</source>
+            <translation>Automático dá ao Windows uma parte de %1.</translation>
+        </message>
+        <message>
+            <source>This PC has no graphics Windows can share, so Windows draws on the processor.</source>
+            <translation>Este PC não tem gráfica que o Windows possa partilhar, por isso o Windows desenha com o processador.</translation>
+        </message>
+        <message>
+            <source>Automatic gives Windows nothing on this PC. Choose "%1" instead.</source>
+            <translation>Automático não dá nada ao Windows neste PC. Escolha "%1".</translation>
         </message>
     </context>
     <context>
@@ -1466,6 +1550,14 @@
         <message>
             <source>Installing now. Word and the others appear in Start when it's done.</source>
             <translation>A instalar. O Word e os restantes aparecem em Iniciar quando terminar.</translation>
+        </message>
+        <message>
+            <source>Some of the parts Windows mode runs on can't be installed on this PC. Send it with Report a problem so we can put it right.</source>
+            <translation>Algumas das partes em que o Modo Windows assenta não podem ser instaladas neste PC. Envie isto com Comunicar um problema para o podermos corrigir.</translation>
+        </message>
+        <message>
+            <source>Checking it against Microsoft's signature, %1%</source>
+            <translation>A verificar com a assinatura da Microsoft, %1%</translation>
         </message>
     </context>
 </TS>

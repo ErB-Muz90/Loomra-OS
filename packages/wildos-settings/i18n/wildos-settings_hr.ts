@@ -22658,23 +22658,15 @@
         </message>
         <message>
             <source>Intel built-in graphics</source>
-            <translation>Intel ugrađenu grafiku</translation>
+            <translation>Intel ugrađena grafika</translation>
         </message>
         <message>
             <source>graphics card</source>
-            <translation>grafičku karticu</translation>
+            <translation>grafička kartica</translation>
         </message>
         <message>
             <source>Graphics for Windows</source>
             <translation>Grafika za Windows</translation>
-        </message>
-        <message>
-            <source>Off. Windows draws on the processor.</source>
-            <translation>Isključeno. Windows crta pomoću procesora.</translation>
-        </message>
-        <message>
-            <source>Windows gets it after this PC restarts.</source>
-            <translation>Windows je dobiva nakon ponovnog pokretanja ovog računala.</translation>
         </message>
         <message>
             <source>Windows has a share of the built-in graphics.</source>
@@ -22693,16 +22685,100 @@
             <translation>Windows dobiva %1 pri sljedećem pokretanju, kad nijedna Windows aplikacija nije otvorena.</translation>
         </message>
         <message>
-            <source>Nothing is shared automatically on this PC. Choose a graphics device Wild OS isn't using to give it to Windows.</source>
-            <translation>Na ovom računalu ništa se ne dijeli automatski. Odaberite grafički uređaj koji Wild OS ne koristi da ga date Windowsu.</translation>
-        </message>
-        <message>
             <source>This PC has no graphics Windows can share, so Windows draws on the processor.</source>
             <translation>Ovo računalo nema grafiku koju Windows može dijeliti, pa Windows crta pomoću procesora.</translation>
         </message>
         <message>
             <source>Give Windows the %1</source>
-            <translation>Daj Windowsu %1</translation>
+            <translation>Daj Windowsu: %1</translation>
+        </message>
+        <message>
+            <source>None</source>
+            <translation>Nema</translation>
+        </message>
+        <message>
+            <source>Give Windows a share of the %1</source>
+            <translation>Daj Windowsu dio: %1</translation>
+        </message>
+        <message>
+            <source>%1 (needs a restart)</source>
+            <translation>%1 (potrebno ponovno pokretanje)</translation>
+        </message>
+        <message>
+            <source>%1 (not available)</source>
+            <translation>%1 (nije dostupno)</translation>
+        </message>
+        <message>
+            <source>It shows your screens.</source>
+            <translation>Prikazuje vaše zaslone.</translation>
+        </message>
+        <message>
+            <source>This PC starts up on it.</source>
+            <translation>Ovo se računalo pokreće pomoću njega.</translation>
+        </message>
+        <message>
+            <source>Wild OS needs it, as this PC has no other graphics.</source>
+            <translation>Wild OS ga treba jer ovo računalo nema drugu grafiku.</translation>
+        </message>
+        <message>
+            <source>It shares its IOMMU group with other devices.</source>
+            <translation>Dijeli svoju IOMMU grupu s drugim uređajima.</translation>
+        </message>
+        <message>
+            <source>This PC needs 15 GB of memory or more.</source>
+            <translation>Ovom računalu treba 15 GB memorije ili više.</translation>
+        </message>
+        <message>
+            <source>The IOMMU is off in this PC's firmware settings.</source>
+            <translation>IOMMU je isključen u postavkama firmvera ovog računala.</translation>
+        </message>
+        <message>
+            <source>This generation of Intel graphics can't keep a share apart from Wild OS.</source>
+            <translation>Ova generacija Intel grafike ne može držati dio odvojeno od Wild OS-a.</translation>
+        </message>
+        <message>
+            <source>This graphics can't be split into shares.</source>
+            <translation>Ova se grafika ne može podijeliti na dijelove.</translation>
+        </message>
+        <message>
+            <source>It stopped working properly with Windows before.</source>
+            <translation>Prije nije ispravno radio s Windowsom.</translation>
+        </message>
+        <message>
+            <source>It isn't on this PC now.</source>
+            <translation>Trenutačno nije na ovom računalu.</translation>
+        </message>
+        <message>
+            <source>Intel graphics switches to its newer driver.</source>
+            <translation>Intel grafika prelazi na noviji upravljački program.</translation>
+        </message>
+        <message>
+            <source>Wild OS includes the built-in graphics in the IOMMU.</source>
+            <translation>Wild OS uključuje ugrađenu grafiku u IOMMU.</translation>
+        </message>
+        <message>
+            <source>Needs a restart. %1</source>
+            <translation>Potrebno je ponovno pokretanje. %1</translation>
+        </message>
+        <message>
+            <source>Automatic gives Windows a share of the %1 after this PC restarts.</source>
+            <translation>Opcija Automatski daje Windowsu dio uređaja %1 nakon ponovnog pokretanja ovog računala.</translation>
+        </message>
+        <message>
+            <source>Automatic gives Windows a share of the %1.</source>
+            <translation>Opcija Automatski daje Windowsu dio uređaja %1.</translation>
+        </message>
+        <message>
+            <source>%1 isn't possible. %2</source>
+            <translation>Nije moguće: %1. %2</translation>
+        </message>
+        <message>
+            <source>None. Windows draws on the processor.</source>
+            <translation>Nema. Windows crta pomoću procesora.</translation>
+        </message>
+        <message>
+            <source>Automatic gives Windows nothing on this PC. Choose "%1" instead.</source>
+            <translation>Automatski ne daje ništa sustavu Windows na ovom računalu. Umjesto toga odaberite „%1”.</translation>
         </message>
     </context>
     <context>

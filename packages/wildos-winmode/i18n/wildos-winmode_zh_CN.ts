@@ -432,6 +432,174 @@
             <source>Back</source>
             <translation>返回</translation>
         </message>
+        <message>
+            <source>Windows</source>
+            <translation>Windows</translation>
+        </message>
+        <message>
+            <source>The Windows on this PC is hibernated. Start it, choose Restart, then come back to use it here.</source>
+            <translation>这台电脑上的 Windows 处于休眠状态。请启动它，选择“重启”，然后回来在这里使用它。</translation>
+        </message>
+        <message>
+            <source>The Windows on this PC is Windows Home, which can't show its apps here. A new copy can.</source>
+            <translation>这台电脑上的 Windows 是 Windows Home，无法在这里显示其应用。新副本可以。</translation>
+        </message>
+        <message>
+            <source>Your apps, files and settings, as they are. Its drive is Windows' own while Windows runs, and comes back to Wild OS when it shuts down.</source>
+            <translation>你的应用、文件和设置，保持原样。Windows 运行时，它的驱动器归 Windows 使用；Windows 关机后会交还给 Wild OS。</translation>
+        </message>
+        <message>
+            <source>A new copy just for Windows mode. Or use the Windows on this PC, with your apps and settings.</source>
+            <translation>仅供 Windows 模式使用的新副本。也可以使用这台电脑上的 Windows，保留你的应用和设置。</translation>
+        </message>
+        <message>
+            <source>A new copy</source>
+            <translation>新副本</translation>
+        </message>
+        <message>
+            <source>The Windows on this PC</source>
+            <translation>这台电脑上的 Windows</translation>
+        </message>
+        <message>
+            <source>Your Windows account</source>
+            <translation>你的 Windows 账户</translation>
+        </message>
+        <message>
+            <source>Windows apps open as this account</source>
+            <translation>Windows 应用以此账户打开</translation>
+        </message>
+        <message>
+            <source>Password for %1</source>
+            <translation>%1 的密码</translation>
+        </message>
+        <message>
+            <source>Your Microsoft account's password, not your PIN. Leave it empty if Windows signs you in without one. Windows mode never changes it.</source>
+            <translation>你的 Microsoft 账户密码，不是 PIN。如果 Windows 无需密码就能让你登录，请留空。Windows 模式绝不会更改它。</translation>
+        </message>
+        <message>
+            <source>The one you sign in to Windows with. Leave it empty if Windows signs you in without one. Windows mode never changes it.</source>
+            <translation>你登录 Windows 时使用的密码。如果 Windows 无需密码就能让你登录，请留空。Windows 模式绝不会更改它。</translation>
+        </message>
+        <message>
+            <source>Windows password</source>
+            <translation>Windows 密码</translation>
+        </message>
+        <message>
+            <source>None</source>
+            <translation>无</translation>
+        </message>
+        <message>
+            <source>Intel built-in graphics</source>
+            <translation>Intel 集成显卡</translation>
+        </message>
+        <message>
+            <source>graphics card</source>
+            <translation>显卡</translation>
+        </message>
+        <message>
+            <source>Give Windows a share of the %1</source>
+            <translation>将 %1 的一部分提供给 Windows</translation>
+        </message>
+        <message>
+            <source>Give Windows the %1</source>
+            <translation>将 %1 提供给 Windows</translation>
+        </message>
+        <message>
+            <source>%1 (needs a restart)</source>
+            <translation>%1（需要重启）</translation>
+        </message>
+        <message>
+            <source>%1 (not available)</source>
+            <translation>%1（不可用）</translation>
+        </message>
+        <message>
+            <source>It shows your screens.</source>
+            <translation>它负责显示你的屏幕。</translation>
+        </message>
+        <message>
+            <source>This PC starts up on it.</source>
+            <translation>这台电脑通过它启动。</translation>
+        </message>
+        <message>
+            <source>Wild OS needs it, as this PC has no other graphics.</source>
+            <translation>Wild OS 需要它，因为这台电脑没有其他显卡。</translation>
+        </message>
+        <message>
+            <source>It shares its IOMMU group with other devices.</source>
+            <translation>它与其他设备共用 IOMMU 组。</translation>
+        </message>
+        <message>
+            <source>This PC needs 15 GB of memory or more.</source>
+            <translation>这台电脑需要 15 GB 或更多内存。</translation>
+        </message>
+        <message>
+            <source>The IOMMU is off in this PC's firmware settings.</source>
+            <translation>这台电脑的固件设置中关闭了 IOMMU。</translation>
+        </message>
+        <message>
+            <source>This generation of Intel graphics can't keep a share apart from Wild OS.</source>
+            <translation>这一代 Intel 显卡无法让分出的部分与 Wild OS 保持隔离。</translation>
+        </message>
+        <message>
+            <source>This graphics can't be split into shares.</source>
+            <translation>这块显卡无法拆分成多个部分。</translation>
+        </message>
+        <message>
+            <source>It stopped working properly with Windows before.</source>
+            <translation>它之前在 Windows 中无法正常工作。</translation>
+        </message>
+        <message>
+            <source>It isn't on this PC now.</source>
+            <translation>它现在不在这台电脑上。</translation>
+        </message>
+        <message>
+            <source>Intel graphics switches to its newer driver.</source>
+            <translation>Intel 显卡将切换到较新的驱动程序。</translation>
+        </message>
+        <message>
+            <source>Wild OS includes the built-in graphics in the IOMMU.</source>
+            <translation>Wild OS 会将集成显卡纳入 IOMMU。</translation>
+        </message>
+        <message>
+            <source>Needs a restart. %1</source>
+            <translation>需要重启。%1</translation>
+        </message>
+        <message>
+            <source>Graphics for Windows</source>
+            <translation>Windows 的显卡</translation>
+        </message>
+        <message>
+            <source>%1 isn't possible. %2</source>
+            <translation>无法使用“%1”。%2</translation>
+        </message>
+        <message>
+            <source>Windows draws on the processor, as without a graphics device.</source>
+            <translation>Windows 使用处理器绘制画面，就像没有图形设备一样。</translation>
+        </message>
+        <message>
+            <source>Faster for 3D and design apps. Wild OS can't use that graphics device while Windows has it, and Windows shuts down instead of saving to disk.</source>
+            <translation>3D 和设计类应用更快。Windows 占用该图形设备时，Wild OS 无法使用它，并且 Windows 会直接关机，而不是保存到磁盘。</translation>
+        </message>
+        <message>
+            <source>Windows gets a share of the built-in graphics, for smoother apps at almost no cost to Wild OS.</source>
+            <translation>Windows 获得一部分集成显卡，让应用更流畅，几乎不影响 Wild OS。</translation>
+        </message>
+        <message>
+            <source>Automatic gives Windows a share of the %1 after this PC restarts.</source>
+            <translation>“自动”会在这台电脑重启后，将 %1 的一部分分给 Windows。</translation>
+        </message>
+        <message>
+            <source>Automatic gives Windows a share of the %1.</source>
+            <translation>“自动”会将 %1 的一部分分给 Windows。</translation>
+        </message>
+        <message>
+            <source>This PC has no graphics Windows can share, so Windows draws on the processor.</source>
+            <translation>这台电脑没有可供 Windows 共享的显卡，因此 Windows 使用处理器绘制画面。</translation>
+        </message>
+        <message>
+            <source>Automatic gives Windows nothing on this PC. Choose "%1" instead.</source>
+            <translation>“自动”不会在这台电脑上为 Windows 分配任何设备。请改选“%1”。</translation>
+        </message>
     </context>
     <context>
         <name>PcCheck</name>
@@ -1382,6 +1550,14 @@
         <message>
             <source>Installing now. Word and the others appear in Start when it's done.</source>
             <translation>正在安装。完成后，Word 等应用会出现在“开始”中。</translation>
+        </message>
+        <message>
+            <source>Some of the parts Windows mode runs on can't be installed on this PC. Send it with Report a problem so we can put it right.</source>
+            <translation>Windows 模式所依赖的部分组件无法安装到这台电脑上。请通过“报告问题”发送给我们，以便我们修复。</translation>
+        </message>
+        <message>
+            <source>Checking it against Microsoft's signature, %1%</source>
+            <translation>正在与 Microsoft 的签名核对，%1%</translation>
         </message>
     </context>
 </TS>

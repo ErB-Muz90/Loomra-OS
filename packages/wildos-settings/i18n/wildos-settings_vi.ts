@@ -22639,14 +22639,6 @@
             <translation>Đồ họa cho Windows</translation>
         </message>
         <message>
-            <source>Off. Windows draws on the processor.</source>
-            <translation>Tắt. Windows vẽ bằng bộ xử lý.</translation>
-        </message>
-        <message>
-            <source>Windows gets it after this PC restarts.</source>
-            <translation>Windows sẽ nhận nó sau khi PC này khởi động lại.</translation>
-        </message>
-        <message>
             <source>Windows has a share of the built-in graphics.</source>
             <translation>Windows được chia một phần đồ họa tích hợp.</translation>
         </message>
@@ -22663,16 +22655,100 @@
             <translation>Windows sẽ nhận %1 vào lần khởi động tới, khi không còn ứng dụng Windows nào mở.</translation>
         </message>
         <message>
-            <source>Nothing is shared automatically on this PC. Choose a graphics device Wild OS isn't using to give it to Windows.</source>
-            <translation>PC này không tự động chia sẻ gì. Hãy chọn một thiết bị đồ họa Wild OS không dùng để giao cho Windows.</translation>
-        </message>
-        <message>
             <source>This PC has no graphics Windows can share, so Windows draws on the processor.</source>
             <translation>PC này không có đồ họa nào Windows có thể dùng chung, nên Windows vẽ bằng bộ xử lý.</translation>
         </message>
         <message>
             <source>Give Windows the %1</source>
             <translation>Giao %1 cho Windows</translation>
+        </message>
+        <message>
+            <source>None</source>
+            <translation>Không có</translation>
+        </message>
+        <message>
+            <source>Give Windows a share of the %1</source>
+            <translation>Chia cho Windows một phần %1</translation>
+        </message>
+        <message>
+            <source>%1 (needs a restart)</source>
+            <translation>%1 (cần khởi động lại)</translation>
+        </message>
+        <message>
+            <source>%1 (not available)</source>
+            <translation>%1 (không khả dụng)</translation>
+        </message>
+        <message>
+            <source>It shows your screens.</source>
+            <translation>Thiết bị này hiển thị màn hình của bạn.</translation>
+        </message>
+        <message>
+            <source>This PC starts up on it.</source>
+            <translation>PC này khởi động bằng thiết bị này.</translation>
+        </message>
+        <message>
+            <source>Wild OS needs it, as this PC has no other graphics.</source>
+            <translation>Wild OS cần thiết bị này, vì PC này không có đồ họa nào khác.</translation>
+        </message>
+        <message>
+            <source>It shares its IOMMU group with other devices.</source>
+            <translation>Thiết bị này dùng chung nhóm IOMMU với các thiết bị khác.</translation>
+        </message>
+        <message>
+            <source>This PC needs 15 GB of memory or more.</source>
+            <translation>PC này cần 15 GB bộ nhớ trở lên.</translation>
+        </message>
+        <message>
+            <source>The IOMMU is off in this PC's firmware settings.</source>
+            <translation>IOMMU đang tắt trong cài đặt firmware của PC này.</translation>
+        </message>
+        <message>
+            <source>This generation of Intel graphics can't keep a share apart from Wild OS.</source>
+            <translation>Đồ họa Intel thế hệ này không thể giữ một phần tách biệt khỏi Wild OS.</translation>
+        </message>
+        <message>
+            <source>This graphics can't be split into shares.</source>
+            <translation>Đồ họa này không thể chia thành nhiều phần.</translation>
+        </message>
+        <message>
+            <source>It stopped working properly with Windows before.</source>
+            <translation>Trước đây thiết bị này đã ngừng hoạt động đúng với Windows.</translation>
+        </message>
+        <message>
+            <source>It isn't on this PC now.</source>
+            <translation>Hiện không có trên PC này.</translation>
+        </message>
+        <message>
+            <source>Intel graphics switches to its newer driver.</source>
+            <translation>Đồ họa Intel chuyển sang trình điều khiển mới hơn.</translation>
+        </message>
+        <message>
+            <source>Wild OS includes the built-in graphics in the IOMMU.</source>
+            <translation>Wild OS đưa đồ họa tích hợp vào IOMMU.</translation>
+        </message>
+        <message>
+            <source>Needs a restart. %1</source>
+            <translation>Cần khởi động lại. %1</translation>
+        </message>
+        <message>
+            <source>Automatic gives Windows a share of the %1 after this PC restarts.</source>
+            <translation>Tự động sẽ chia cho Windows một phần %1 sau khi PC này khởi động lại.</translation>
+        </message>
+        <message>
+            <source>Automatic gives Windows a share of the %1.</source>
+            <translation>Tự động sẽ chia cho Windows một phần %1.</translation>
+        </message>
+        <message>
+            <source>%1 isn't possible. %2</source>
+            <translation>%1: không thực hiện được. %2</translation>
+        </message>
+        <message>
+            <source>None. Windows draws on the processor.</source>
+            <translation>Không có. Windows vẽ bằng bộ xử lý.</translation>
+        </message>
+        <message>
+            <source>Automatic gives Windows nothing on this PC. Choose "%1" instead.</source>
+            <translation>Tự động không cấp gì cho Windows trên PC này. Hãy chọn "%1".</translation>
         </message>
     </context>
     <context>

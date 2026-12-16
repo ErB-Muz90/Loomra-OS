@@ -434,87 +434,171 @@
         </message>
         <message>
             <source>Windows</source>
-            <translation type="unfinished" />
+            <translation>Windows</translation>
         </message>
         <message>
             <source>The Windows on this PC is hibernated. Start it, choose Restart, then come back to use it here.</source>
-            <translation type="unfinished" />
+            <translation>Tämän tietokoneen Windows on horrostilassa. Käynnistä se, valitse Käynnistä uudelleen ja palaa sitten käyttämään sitä täällä.</translation>
         </message>
         <message>
             <source>The Windows on this PC is Windows Home, which can't show its apps here. A new copy can.</source>
-            <translation type="unfinished" />
+            <translation>Tämän tietokoneen Windows on Windows Home, joka ei voi näyttää sovelluksiaan täällä. Uusi kopio voi.</translation>
         </message>
         <message>
             <source>Your apps, files and settings, as they are. Its drive is Windows' own while Windows runs, and comes back to Wild OS when it shuts down.</source>
-            <translation type="unfinished" />
+            <translation>Sovelluksesi, tiedostosi ja asetuksesi sellaisinaan. Sen asema on Windowsin käytössä, kun Windows on käynnissä, ja palaa Wild OS:lle, kun Windows sammuu.</translation>
         </message>
         <message>
             <source>A new copy just for Windows mode. Or use the Windows on this PC, with your apps and settings.</source>
-            <translation type="unfinished" />
+            <translation>Uusi kopio vain Windows-tilaa varten. Tai käytä tämän tietokoneen Windowsia sovelluksineen ja asetuksineen.</translation>
         </message>
         <message>
             <source>A new copy</source>
-            <translation type="unfinished" />
+            <translation>Uusi kopio</translation>
         </message>
         <message>
             <source>The Windows on this PC</source>
-            <translation type="unfinished" />
+            <translation>Tämän tietokoneen Windows</translation>
         </message>
         <message>
             <source>Your Windows account</source>
-            <translation type="unfinished" />
+            <translation>Windows-tilisi</translation>
         </message>
         <message>
             <source>Windows apps open as this account</source>
-            <translation type="unfinished" />
+            <translation>Windows-sovellukset avautuvat tällä tilillä</translation>
         </message>
         <message>
             <source>Password for %1</source>
-            <translation type="unfinished" />
+            <translation>Käyttäjän %1 salasana</translation>
         </message>
         <message>
             <source>Windows password</source>
-            <translation type="unfinished" />
+            <translation>Windows-salasana</translation>
         </message>
         <message>
             <source>Intel built-in graphics</source>
-            <translation type="unfinished" />
+            <translation>Intelin sisäänrakennettu grafiikka</translation>
         </message>
         <message>
             <source>graphics card</source>
-            <translation type="unfinished" />
+            <translation>näytönohjain</translation>
         </message>
         <message>
             <source>Graphics for Windows</source>
-            <translation type="unfinished" />
+            <translation>Grafiikka Windowsille</translation>
         </message>
         <message>
             <source>Windows draws on the processor, as without a graphics device.</source>
-            <translation type="unfinished" />
+            <translation>Windows piirtää suorittimella, kuten ilman grafiikkalaitetta.</translation>
         </message>
         <message>
             <source>Faster for 3D and design apps. Wild OS can't use that graphics device while Windows has it, and Windows shuts down instead of saving to disk.</source>
-            <translation type="unfinished" />
+            <translation>Nopeampi 3D- ja suunnittelusovelluksille. Wild OS ei voi käyttää grafiikkalaitetta, kun se on Windowsin käytössä, ja Windows sammuu sen sijaan, että tallentaisi tilansa levylle.</translation>
         </message>
         <message>
             <source>Windows gets a share of the built-in graphics, for smoother apps at almost no cost to Wild OS.</source>
-            <translation type="unfinished" />
-        </message>
-        <message>
-            <source>Nothing is shared automatically on this PC. Choose a graphics device Wild OS isn't using to give it to Windows.</source>
-            <translation type="unfinished" />
+            <translation>Windows saa osuuden sisäänrakennetusta grafiikasta, joten sovellukset toimivat sujuvammin juuri hidastamatta Wild OS:ää.</translation>
         </message>
         <message>
             <source>Give Windows the %1</source>
-            <translation type="unfinished" />
+            <translation>Anna Windowsille %1</translation>
         </message>
         <message>
             <source>Your Microsoft account's password, not your PIN. Leave it empty if Windows signs you in without one. Windows mode never changes it.</source>
-            <translation type="unfinished" />
+            <translation>Microsoft-tilisi salasana, ei PIN-koodisi. Jätä tyhjäksi, jos Windows kirjaa sinut sisään ilman salasanaa. Windows-tila ei koskaan muuta sitä.</translation>
         </message>
         <message>
             <source>The one you sign in to Windows with. Leave it empty if Windows signs you in without one. Windows mode never changes it.</source>
-            <translation type="unfinished" />
+            <translation>Salasana, jolla kirjaudut Windowsiin. Jätä tyhjäksi, jos Windows kirjaa sinut sisään ilman salasanaa. Windows-tila ei koskaan muuta sitä.</translation>
+        </message>
+        <message>
+            <source>None</source>
+            <translation>Ei mitään</translation>
+        </message>
+        <message>
+            <source>Give Windows a share of the %1</source>
+            <translation>Anna Windowsille osuus laitteesta %1</translation>
+        </message>
+        <message>
+            <source>%1 (needs a restart)</source>
+            <translation>%1 (vaatii uudelleenkäynnistyksen)</translation>
+        </message>
+        <message>
+            <source>%1 (not available)</source>
+            <translation>%1 (ei käytettävissä)</translation>
+        </message>
+        <message>
+            <source>It shows your screens.</source>
+            <translation>Se ohjaa näyttöjäsi.</translation>
+        </message>
+        <message>
+            <source>This PC starts up on it.</source>
+            <translation>Tämä tietokone käynnistyy sen avulla.</translation>
+        </message>
+        <message>
+            <source>Wild OS needs it, as this PC has no other graphics.</source>
+            <translation>Wild OS tarvitsee sitä, koska tässä tietokoneessa ei ole muuta grafiikkaa.</translation>
+        </message>
+        <message>
+            <source>It shares its IOMMU group with other devices.</source>
+            <translation>Se jakaa IOMMU-ryhmänsä muiden laitteiden kanssa.</translation>
+        </message>
+        <message>
+            <source>This PC needs 15 GB of memory or more.</source>
+            <translation>Tämä tietokone tarvitsee vähintään 15 Gt muistia.</translation>
+        </message>
+        <message>
+            <source>The IOMMU is off in this PC's firmware settings.</source>
+            <translation>IOMMU on poistettu käytöstä tämän tietokoneen laiteohjelmiston asetuksissa.</translation>
+        </message>
+        <message>
+            <source>This generation of Intel graphics can't keep a share apart from Wild OS.</source>
+            <translation>Tämän sukupolven Intel-grafiikka ei pysty pitämään osuutta erillään Wild OS:stä.</translation>
+        </message>
+        <message>
+            <source>This graphics can't be split into shares.</source>
+            <translation>Tätä grafiikkaa ei voi jakaa osuuksiin.</translation>
+        </message>
+        <message>
+            <source>It stopped working properly with Windows before.</source>
+            <translation>Se ei aiemmin toiminut kunnolla Windowsin kanssa.</translation>
+        </message>
+        <message>
+            <source>It isn't on this PC now.</source>
+            <translation>Se ei ole nyt tässä tietokoneessa.</translation>
+        </message>
+        <message>
+            <source>Intel graphics switches to its newer driver.</source>
+            <translation>Intel-grafiikka siirtyy uudempaan ajuriinsa.</translation>
+        </message>
+        <message>
+            <source>Wild OS includes the built-in graphics in the IOMMU.</source>
+            <translation>Wild OS ottaa sisäänrakennetun grafiikan mukaan IOMMU:hun.</translation>
+        </message>
+        <message>
+            <source>Needs a restart. %1</source>
+            <translation>Vaatii uudelleenkäynnistyksen. %1</translation>
+        </message>
+        <message>
+            <source>%1 isn't possible. %2</source>
+            <translation>Ei mahdollista: %1. %2</translation>
+        </message>
+        <message>
+            <source>Automatic gives Windows a share of the %1 after this PC restarts.</source>
+            <translation>Automaattinen antaa Windowsille osuuden laitteesta %1, kun tietokone on käynnistynyt uudelleen.</translation>
+        </message>
+        <message>
+            <source>Automatic gives Windows a share of the %1.</source>
+            <translation>Automaattinen antaa Windowsille osuuden laitteesta %1.</translation>
+        </message>
+        <message>
+            <source>This PC has no graphics Windows can share, so Windows draws on the processor.</source>
+            <translation>Tässä tietokoneessa ei ole grafiikkaa, jota Windows voisi jakaa, joten Windows piirtää suorittimella.</translation>
+        </message>
+        <message>
+            <source>Automatic gives Windows nothing on this PC. Choose "%1" instead.</source>
+            <translation>Automaattinen ei anna Windowsille mitään tässä tietokoneessa. Valitse sen sijaan ”%1”.</translation>
         </message>
     </context>
     <context>
@@ -1466,6 +1550,14 @@
         <message>
             <source>Installing now. Word and the others appear in Start when it's done.</source>
             <translation>Asennetaan nyt. Word ja muut näkyvät Käynnistä-valikossa, kun asennus on valmis.</translation>
+        </message>
+        <message>
+            <source>Some of the parts Windows mode runs on can't be installed on this PC. Send it with Report a problem so we can put it right.</source>
+            <translation>Kaikkia osia, joilla Windows-tila toimii, ei voi asentaa tähän tietokoneeseen. Lähetä tämä Ilmoita ongelmasta -toiminnolla, niin korjaamme asian.</translation>
+        </message>
+        <message>
+            <source>Checking it against Microsoft's signature, %1%</source>
+            <translation>Tarkistetaan Microsoftin allekirjoitusta vasten, %1 %</translation>
         </message>
     </context>
 </TS>

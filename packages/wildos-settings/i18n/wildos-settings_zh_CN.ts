@@ -22639,14 +22639,6 @@
             <translation>Windows 的显卡</translation>
         </message>
         <message>
-            <source>Off. Windows draws on the processor.</source>
-            <translation>已关闭。Windows 使用处理器绘制画面。</translation>
-        </message>
-        <message>
-            <source>Windows gets it after this PC restarts.</source>
-            <translation>这台电脑重启后，Windows 将获得它。</translation>
-        </message>
-        <message>
             <source>Windows has a share of the built-in graphics.</source>
             <translation>Windows 共享一部分集成显卡。</translation>
         </message>
@@ -22663,16 +22655,100 @@
             <translation>Windows 下次启动时（在没有打开任何 Windows 应用之后），将获得 %1。</translation>
         </message>
         <message>
-            <source>Nothing is shared automatically on this PC. Choose a graphics device Wild OS isn't using to give it to Windows.</source>
-            <translation>这台电脑上没有自动共享的内容。请选择一个 Wild OS 未在使用的图形设备，将其提供给 Windows。</translation>
-        </message>
-        <message>
             <source>This PC has no graphics Windows can share, so Windows draws on the processor.</source>
             <translation>这台电脑没有可供 Windows 共享的显卡，因此 Windows 使用处理器绘制画面。</translation>
         </message>
         <message>
             <source>Give Windows the %1</source>
             <translation>将 %1 提供给 Windows</translation>
+        </message>
+        <message>
+            <source>None</source>
+            <translation>无</translation>
+        </message>
+        <message>
+            <source>Give Windows a share of the %1</source>
+            <translation>将 %1 的一部分提供给 Windows</translation>
+        </message>
+        <message>
+            <source>%1 (needs a restart)</source>
+            <translation>%1（需要重启）</translation>
+        </message>
+        <message>
+            <source>%1 (not available)</source>
+            <translation>%1（不可用）</translation>
+        </message>
+        <message>
+            <source>It shows your screens.</source>
+            <translation>它负责显示你的屏幕。</translation>
+        </message>
+        <message>
+            <source>This PC starts up on it.</source>
+            <translation>这台电脑通过它启动。</translation>
+        </message>
+        <message>
+            <source>Wild OS needs it, as this PC has no other graphics.</source>
+            <translation>Wild OS 需要它，因为这台电脑没有其他显卡。</translation>
+        </message>
+        <message>
+            <source>It shares its IOMMU group with other devices.</source>
+            <translation>它与其他设备共用 IOMMU 组。</translation>
+        </message>
+        <message>
+            <source>This PC needs 15 GB of memory or more.</source>
+            <translation>这台电脑需要 15 GB 或更多内存。</translation>
+        </message>
+        <message>
+            <source>The IOMMU is off in this PC's firmware settings.</source>
+            <translation>这台电脑的固件设置中关闭了 IOMMU。</translation>
+        </message>
+        <message>
+            <source>This generation of Intel graphics can't keep a share apart from Wild OS.</source>
+            <translation>这一代 Intel 显卡无法让分出的部分与 Wild OS 保持隔离。</translation>
+        </message>
+        <message>
+            <source>This graphics can't be split into shares.</source>
+            <translation>这块显卡无法拆分成多个部分。</translation>
+        </message>
+        <message>
+            <source>It stopped working properly with Windows before.</source>
+            <translation>它之前在 Windows 中无法正常工作。</translation>
+        </message>
+        <message>
+            <source>It isn't on this PC now.</source>
+            <translation>它现在不在这台电脑上。</translation>
+        </message>
+        <message>
+            <source>Intel graphics switches to its newer driver.</source>
+            <translation>Intel 显卡将切换到较新的驱动程序。</translation>
+        </message>
+        <message>
+            <source>Wild OS includes the built-in graphics in the IOMMU.</source>
+            <translation>Wild OS 会将集成显卡纳入 IOMMU。</translation>
+        </message>
+        <message>
+            <source>Needs a restart. %1</source>
+            <translation>需要重启。%1</translation>
+        </message>
+        <message>
+            <source>Automatic gives Windows a share of the %1 after this PC restarts.</source>
+            <translation>“自动”会在这台电脑重启后，将 %1 的一部分分给 Windows。</translation>
+        </message>
+        <message>
+            <source>Automatic gives Windows a share of the %1.</source>
+            <translation>“自动”会将 %1 的一部分分给 Windows。</translation>
+        </message>
+        <message>
+            <source>%1 isn't possible. %2</source>
+            <translation>无法使用“%1”。%2</translation>
+        </message>
+        <message>
+            <source>None. Windows draws on the processor.</source>
+            <translation>无。Windows 使用处理器绘制画面。</translation>
+        </message>
+        <message>
+            <source>Automatic gives Windows nothing on this PC. Choose "%1" instead.</source>
+            <translation>“自动”不会在这台电脑上为 Windows 分配任何设备。请改选“%1”。</translation>
         </message>
     </context>
     <context>

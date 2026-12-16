@@ -1,3 +1,11 @@
+wildos-settings (0.1.219) trixie; urgency=medium
+
+  * Windows mode's Graphics for Windows lists every choice the PC has,
+    with what Automatic picks, what needs a restart and why a choice
+    isn't possible.
+
+ -- Wild OS Developers <dev@wildos.io>  Wed, 16 Dec 2026 12:47:28 +0000
+
 wildos-settings (0.1.218) trixie; urgency=medium
 
   * Display has a contrast slider for each external monitor that offers

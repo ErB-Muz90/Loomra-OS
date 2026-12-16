@@ -22643,7 +22643,7 @@
         </message>
         <message>
             <source>Intel built-in graphics</source>
-            <translation>Carte graphique intégrée Intel</translation>
+            <translation>la carte graphique intégrée Intel</translation>
         </message>
         <message>
             <source>graphics card</source>
@@ -22652,14 +22652,6 @@
         <message>
             <source>Graphics for Windows</source>
             <translation>Graphismes pour Windows</translation>
-        </message>
-        <message>
-            <source>Off. Windows draws on the processor.</source>
-            <translation>Désactivé. Windows dessine avec le processeur.</translation>
-        </message>
-        <message>
-            <source>Windows gets it after this PC restarts.</source>
-            <translation>Windows l'obtiendra après le redémarrage de ce PC.</translation>
         </message>
         <message>
             <source>Windows has a share of the built-in graphics.</source>
@@ -22678,16 +22670,100 @@
             <translation>Windows obtiendra %1 à son prochain démarrage, une fois qu'aucune application Windows n'est ouverte.</translation>
         </message>
         <message>
-            <source>Nothing is shared automatically on this PC. Choose a graphics device Wild OS isn't using to give it to Windows.</source>
-            <translation>Rien n'est partagé automatiquement sur ce PC. Choisissez un périphérique graphique que Wild OS n'utilise pas pour le donner à Windows.</translation>
-        </message>
-        <message>
             <source>This PC has no graphics Windows can share, so Windows draws on the processor.</source>
             <translation>Ce PC n'a aucune carte graphique que Windows puisse partager, donc Windows dessine avec le processeur.</translation>
         </message>
         <message>
             <source>Give Windows the %1</source>
             <translation>Donner %1 à Windows</translation>
+        </message>
+        <message>
+            <source>None</source>
+            <translation>Aucun</translation>
+        </message>
+        <message>
+            <source>Give Windows a share of the %1</source>
+            <translation>Donner à Windows une part de %1</translation>
+        </message>
+        <message>
+            <source>%1 (needs a restart)</source>
+            <translation>%1 (redémarrage nécessaire)</translation>
+        </message>
+        <message>
+            <source>%1 (not available)</source>
+            <translation>%1 (non disponible)</translation>
+        </message>
+        <message>
+            <source>It shows your screens.</source>
+            <translation>Ce périphérique affiche vos écrans.</translation>
+        </message>
+        <message>
+            <source>This PC starts up on it.</source>
+            <translation>Ce PC démarre avec ce périphérique.</translation>
+        </message>
+        <message>
+            <source>Wild OS needs it, as this PC has no other graphics.</source>
+            <translation>Wild OS en a besoin, car ce PC n'a pas d'autre carte graphique.</translation>
+        </message>
+        <message>
+            <source>It shares its IOMMU group with other devices.</source>
+            <translation>Ce périphérique partage son groupe IOMMU avec d'autres périphériques.</translation>
+        </message>
+        <message>
+            <source>This PC needs 15 GB of memory or more.</source>
+            <translation>Ce PC doit avoir 15 Go de mémoire ou plus.</translation>
+        </message>
+        <message>
+            <source>The IOMMU is off in this PC's firmware settings.</source>
+            <translation>L'IOMMU est désactivé dans les paramètres du micrologiciel de ce PC.</translation>
+        </message>
+        <message>
+            <source>This generation of Intel graphics can't keep a share apart from Wild OS.</source>
+            <translation>Cette génération de carte graphique Intel ne peut pas garder une part séparée de Wild OS.</translation>
+        </message>
+        <message>
+            <source>This graphics can't be split into shares.</source>
+            <translation>Cette carte graphique ne peut pas être divisée en parts.</translation>
+        </message>
+        <message>
+            <source>It stopped working properly with Windows before.</source>
+            <translation>Ce périphérique a déjà mal fonctionné avec Windows.</translation>
+        </message>
+        <message>
+            <source>It isn't on this PC now.</source>
+            <translation>Ce périphérique n'est pas présent sur ce PC actuellement.</translation>
+        </message>
+        <message>
+            <source>Intel graphics switches to its newer driver.</source>
+            <translation>La carte graphique Intel passe à son pilote plus récent.</translation>
+        </message>
+        <message>
+            <source>Wild OS includes the built-in graphics in the IOMMU.</source>
+            <translation>Wild OS inclut la carte graphique intégrée dans l'IOMMU.</translation>
+        </message>
+        <message>
+            <source>Needs a restart. %1</source>
+            <translation>Redémarrage nécessaire. %1</translation>
+        </message>
+        <message>
+            <source>Automatic gives Windows a share of the %1 after this PC restarts.</source>
+            <translation>Automatique donne à Windows une part de %1 après le redémarrage de ce PC.</translation>
+        </message>
+        <message>
+            <source>Automatic gives Windows a share of the %1.</source>
+            <translation>Automatique donne à Windows une part de %1.</translation>
+        </message>
+        <message>
+            <source>%1 isn't possible. %2</source>
+            <translation>%1 n'est pas possible. %2</translation>
+        </message>
+        <message>
+            <source>None. Windows draws on the processor.</source>
+            <translation>Aucun. Windows dessine avec le processeur.</translation>
+        </message>
+        <message>
+            <source>Automatic gives Windows nothing on this PC. Choose "%1" instead.</source>
+            <translation>Automatique ne donne rien à Windows sur ce PC. Choisissez plutôt « %1 ».</translation>
         </message>
     </context>
     <context>

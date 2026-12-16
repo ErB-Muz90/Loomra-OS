@@ -434,87 +434,171 @@
         </message>
         <message>
             <source>Windows</source>
-            <translation type="unfinished" />
+            <translation>Windows</translation>
         </message>
         <message>
             <source>The Windows on this PC is hibernated. Start it, choose Restart, then come back to use it here.</source>
-            <translation type="unfinished" />
+            <translation>Windows v tomto počítači je v režime dlhodobého spánku. Spustite ho, vyberte Reštartovať a potom sa vráťte, aby ste ho mohli používať tu.</translation>
         </message>
         <message>
             <source>The Windows on this PC is Windows Home, which can't show its apps here. A new copy can.</source>
-            <translation type="unfinished" />
+            <translation>Windows v tomto počítači je Windows Home, ktorý tu nedokáže zobraziť svoje aplikácie. Nová kópia to dokáže.</translation>
         </message>
         <message>
             <source>Your apps, files and settings, as they are. Its drive is Windows' own while Windows runs, and comes back to Wild OS when it shuts down.</source>
-            <translation type="unfinished" />
+            <translation>Vaše aplikácie, súbory a nastavenia tak, ako sú. Kým Windows beží, jeho disk patrí Windows, a keď sa vypne, vráti sa do Wild OS.</translation>
         </message>
         <message>
             <source>A new copy just for Windows mode. Or use the Windows on this PC, with your apps and settings.</source>
-            <translation type="unfinished" />
+            <translation>Nová kópia len pre režim Windows. Alebo použite Windows v tomto počítači s vašimi aplikáciami a nastaveniami.</translation>
         </message>
         <message>
             <source>A new copy</source>
-            <translation type="unfinished" />
+            <translation>Nová kópia</translation>
         </message>
         <message>
             <source>The Windows on this PC</source>
-            <translation type="unfinished" />
+            <translation>Windows v tomto počítači</translation>
         </message>
         <message>
             <source>Your Windows account</source>
-            <translation type="unfinished" />
+            <translation>Váš účet Windows</translation>
         </message>
         <message>
             <source>Windows apps open as this account</source>
-            <translation type="unfinished" />
+            <translation>Aplikácie pre Windows sa otvárajú pod týmto účtom</translation>
         </message>
         <message>
             <source>Password for %1</source>
-            <translation type="unfinished" />
+            <translation>Heslo pre %1</translation>
         </message>
         <message>
             <source>Windows password</source>
-            <translation type="unfinished" />
+            <translation>Heslo pre Windows</translation>
         </message>
         <message>
             <source>Intel built-in graphics</source>
-            <translation type="unfinished" />
+            <translation>Integrovaná grafika Intel</translation>
         </message>
         <message>
             <source>graphics card</source>
-            <translation type="unfinished" />
+            <translation>grafická karta</translation>
         </message>
         <message>
             <source>Graphics for Windows</source>
-            <translation type="unfinished" />
+            <translation>Grafika pre Windows</translation>
         </message>
         <message>
             <source>Windows draws on the processor, as without a graphics device.</source>
-            <translation type="unfinished" />
+            <translation>Windows kreslí pomocou procesora, ako bez grafického zariadenia.</translation>
         </message>
         <message>
             <source>Faster for 3D and design apps. Wild OS can't use that graphics device while Windows has it, and Windows shuts down instead of saving to disk.</source>
-            <translation type="unfinished" />
+            <translation>Rýchlejšie pre 3D a dizajnérske aplikácie. Wild OS nemôže používať toto grafické zariadenie, kým ho má Windows, a Windows sa namiesto uloženia na disk vypne.</translation>
         </message>
         <message>
             <source>Windows gets a share of the built-in graphics, for smoother apps at almost no cost to Wild OS.</source>
-            <translation type="unfinished" />
-        </message>
-        <message>
-            <source>Nothing is shared automatically on this PC. Choose a graphics device Wild OS isn't using to give it to Windows.</source>
-            <translation type="unfinished" />
+            <translation>Windows dostane podiel integrovanej grafiky, aby aplikácie bežali plynulejšie takmer bez nákladov pre Wild OS.</translation>
         </message>
         <message>
             <source>Give Windows the %1</source>
-            <translation type="unfinished" />
+            <translation>Dať Windows zariadenie %1</translation>
         </message>
         <message>
             <source>Your Microsoft account's password, not your PIN. Leave it empty if Windows signs you in without one. Windows mode never changes it.</source>
-            <translation type="unfinished" />
+            <translation>Heslo k vášmu kontu Microsoft, nie PIN. Ak vás Windows prihlasuje bez hesla, nechajte ho prázdne. Režim Windows ho nikdy nemení.</translation>
         </message>
         <message>
             <source>The one you sign in to Windows with. Leave it empty if Windows signs you in without one. Windows mode never changes it.</source>
-            <translation type="unfinished" />
+            <translation>Heslo, ktorým sa prihlasujete do Windows. Ak vás Windows prihlasuje bez hesla, nechajte ho prázdne. Režim Windows ho nikdy nemení.</translation>
+        </message>
+        <message>
+            <source>None</source>
+            <translation>Žiadny</translation>
+        </message>
+        <message>
+            <source>Give Windows a share of the %1</source>
+            <translation>Dať Windows podiel zariadenia %1</translation>
+        </message>
+        <message>
+            <source>%1 (needs a restart)</source>
+            <translation>%1 (vyžaduje reštart)</translation>
+        </message>
+        <message>
+            <source>%1 (not available)</source>
+            <translation>%1 (nedostupné)</translation>
+        </message>
+        <message>
+            <source>It shows your screens.</source>
+            <translation>Zobrazuje vaše obrazovky.</translation>
+        </message>
+        <message>
+            <source>This PC starts up on it.</source>
+            <translation>Tento počítač z neho štartuje.</translation>
+        </message>
+        <message>
+            <source>Wild OS needs it, as this PC has no other graphics.</source>
+            <translation>Wild OS ho potrebuje, pretože tento počítač nemá inú grafiku.</translation>
+        </message>
+        <message>
+            <source>It shares its IOMMU group with other devices.</source>
+            <translation>Zdieľa svoju skupinu IOMMU s inými zariadeniami.</translation>
+        </message>
+        <message>
+            <source>This PC needs 15 GB of memory or more.</source>
+            <translation>Tento počítač potrebuje aspoň 15 GB pamäte.</translation>
+        </message>
+        <message>
+            <source>The IOMMU is off in this PC's firmware settings.</source>
+            <translation>IOMMU je vypnuté v nastaveniach firmvéru tohto počítača.</translation>
+        </message>
+        <message>
+            <source>This generation of Intel graphics can't keep a share apart from Wild OS.</source>
+            <translation>Táto generácia grafiky Intel nedokáže udržať podiel oddelený od Wild OS.</translation>
+        </message>
+        <message>
+            <source>This graphics can't be split into shares.</source>
+            <translation>Túto grafiku nemožno rozdeliť na podiely.</translation>
+        </message>
+        <message>
+            <source>It stopped working properly with Windows before.</source>
+            <translation>Už predtým prestalo s Windows správne fungovať.</translation>
+        </message>
+        <message>
+            <source>It isn't on this PC now.</source>
+            <translation>Teraz nie je v tomto počítači.</translation>
+        </message>
+        <message>
+            <source>Intel graphics switches to its newer driver.</source>
+            <translation>Grafika Intel prejde na novší ovládač.</translation>
+        </message>
+        <message>
+            <source>Wild OS includes the built-in graphics in the IOMMU.</source>
+            <translation>Wild OS zahrnie integrovanú grafiku do IOMMU.</translation>
+        </message>
+        <message>
+            <source>Needs a restart. %1</source>
+            <translation>Vyžaduje reštart. %1</translation>
+        </message>
+        <message>
+            <source>%1 isn't possible. %2</source>
+            <translation>%1 nie je možné. %2</translation>
+        </message>
+        <message>
+            <source>Automatic gives Windows a share of the %1 after this PC restarts.</source>
+            <translation>Možnosť Automaticky dá Windows podiel zariadenia %1 po reštarte počítača.</translation>
+        </message>
+        <message>
+            <source>Automatic gives Windows a share of the %1.</source>
+            <translation>Možnosť Automaticky dá Windows podiel zariadenia %1.</translation>
+        </message>
+        <message>
+            <source>This PC has no graphics Windows can share, so Windows draws on the processor.</source>
+            <translation>Tento počítač nemá grafiku, ktorú by mohol Windows zdieľať, takže Windows kreslí pomocou procesora.</translation>
+        </message>
+        <message>
+            <source>Automatic gives Windows nothing on this PC. Choose "%1" instead.</source>
+            <translation>Automaticky nedá Windowsu na tomto počítači nič. Vyberte namiesto toho „%1“.</translation>
         </message>
     </context>
     <context>
@@ -1466,6 +1550,14 @@
         <message>
             <source>Installing now. Word and the others appear in Start when it's done.</source>
             <translation>Prebieha inštalácia. Word a ostatné sa po dokončení zobrazia v ponuke Štart.</translation>
+        </message>
+        <message>
+            <source>Some of the parts Windows mode runs on can't be installed on this PC. Send it with Report a problem so we can put it right.</source>
+            <translation>Niektoré súčasti, na ktorých beží režim Windows, sa v tomto počítači nedajú nainštalovať. Pošlite to cez Nahlásiť problém, aby sme to mohli opraviť.</translation>
+        </message>
+        <message>
+            <source>Checking it against Microsoft's signature, %1%</source>
+            <translation>Overuje sa podľa podpisu Microsoft, %1%</translation>
         </message>
     </context>
 </TS>

@@ -434,87 +434,171 @@
         </message>
         <message>
             <source>Windows</source>
-            <translation type="unfinished" />
+            <translation>Windows</translation>
         </message>
         <message>
             <source>The Windows on this PC is hibernated. Start it, choose Restart, then come back to use it here.</source>
-            <translation type="unfinished" />
+            <translation>Naka-hibernate ang Windows sa PC na ito. I-start ito, piliin ang Restart, at bumalik dito para gamitin ito rito.</translation>
         </message>
         <message>
             <source>The Windows on this PC is Windows Home, which can't show its apps here. A new copy can.</source>
-            <translation type="unfinished" />
+            <translation>Windows Home ang Windows sa PC na ito, at hindi nito maipapakita rito ang mga app nito. Kaya ito ng bagong kopya.</translation>
         </message>
         <message>
             <source>Your apps, files and settings, as they are. Its drive is Windows' own while Windows runs, and comes back to Wild OS when it shuts down.</source>
-            <translation type="unfinished" />
+            <translation>Ang mga app, file at setting mo, gaya ng dati. Sa Windows lang ang drive nito habang tumatakbo ang Windows, at bumabalik ito sa Wild OS kapag nag-shut down ito.</translation>
         </message>
         <message>
             <source>A new copy just for Windows mode. Or use the Windows on this PC, with your apps and settings.</source>
-            <translation type="unfinished" />
+            <translation>Bagong kopya para lang sa Windows mode. O gamitin ang Windows sa PC na ito, kasama ang mga app at setting mo.</translation>
         </message>
         <message>
             <source>A new copy</source>
-            <translation type="unfinished" />
+            <translation>Bagong kopya</translation>
         </message>
         <message>
             <source>The Windows on this PC</source>
-            <translation type="unfinished" />
+            <translation>Ang Windows sa PC na ito</translation>
         </message>
         <message>
             <source>Your Windows account</source>
-            <translation type="unfinished" />
+            <translation>Ang Windows account mo</translation>
         </message>
         <message>
             <source>Windows apps open as this account</source>
-            <translation type="unfinished" />
+            <translation>Bumubukas ang mga Windows app bilang account na ito</translation>
         </message>
         <message>
             <source>Password for %1</source>
-            <translation type="unfinished" />
+            <translation>Password para sa %1</translation>
         </message>
         <message>
             <source>Windows password</source>
-            <translation type="unfinished" />
+            <translation>Password ng Windows</translation>
         </message>
         <message>
             <source>Intel built-in graphics</source>
-            <translation type="unfinished" />
+            <translation>Intel built-in graphics</translation>
         </message>
         <message>
             <source>graphics card</source>
-            <translation type="unfinished" />
+            <translation>graphics card</translation>
         </message>
         <message>
             <source>Graphics for Windows</source>
-            <translation type="unfinished" />
+            <translation>Graphics para sa Windows</translation>
         </message>
         <message>
             <source>Windows draws on the processor, as without a graphics device.</source>
-            <translation type="unfinished" />
+            <translation>Ginagamit ng Windows ang processor para mag-drawing, gaya ng walang graphics device.</translation>
         </message>
         <message>
             <source>Faster for 3D and design apps. Wild OS can't use that graphics device while Windows has it, and Windows shuts down instead of saving to disk.</source>
-            <translation type="unfinished" />
+            <translation>Mas mabilis para sa 3D at mga design app. Hindi magagamit ng Wild OS ang graphics device na iyon habang nasa Windows ito, at nagsa-shut down ang Windows sa halip na mag-save sa disk.</translation>
         </message>
         <message>
             <source>Windows gets a share of the built-in graphics, for smoother apps at almost no cost to Wild OS.</source>
-            <translation type="unfinished" />
-        </message>
-        <message>
-            <source>Nothing is shared automatically on this PC. Choose a graphics device Wild OS isn't using to give it to Windows.</source>
-            <translation type="unfinished" />
+            <translation>Makakakuha ang Windows ng bahagi ng built-in graphics, para mas maayos ang mga app nang halos walang bawas sa Wild OS.</translation>
         </message>
         <message>
             <source>Give Windows the %1</source>
-            <translation type="unfinished" />
+            <translation>Ibigay sa Windows ang %1</translation>
         </message>
         <message>
             <source>Your Microsoft account's password, not your PIN. Leave it empty if Windows signs you in without one. Windows mode never changes it.</source>
-            <translation type="unfinished" />
+            <translation>Ang password ng Microsoft account mo, hindi ang PIN mo. Iwanang blangko kung nagsa-sign in ka sa Windows nang walang password. Hindi ito kailanman binabago ng Windows mode.</translation>
         </message>
         <message>
             <source>The one you sign in to Windows with. Leave it empty if Windows signs you in without one. Windows mode never changes it.</source>
-            <translation type="unfinished" />
+            <translation>Ang ginagamit mo sa pag-sign in sa Windows. Iwanang blangko kung nagsa-sign in ka sa Windows nang walang password. Hindi ito kailanman binabago ng Windows mode.</translation>
+        </message>
+        <message>
+            <source>None</source>
+            <translation>Wala</translation>
+        </message>
+        <message>
+            <source>Give Windows a share of the %1</source>
+            <translation>Bigyan ang Windows ng bahagi ng %1</translation>
+        </message>
+        <message>
+            <source>%1 (needs a restart)</source>
+            <translation>%1 (kailangan ng restart)</translation>
+        </message>
+        <message>
+            <source>%1 (not available)</source>
+            <translation>%1 (hindi available)</translation>
+        </message>
+        <message>
+            <source>It shows your screens.</source>
+            <translation>Ito ang nagpapakita ng mga screen mo.</translation>
+        </message>
+        <message>
+            <source>This PC starts up on it.</source>
+            <translation>Dito nagsisimula ang PC na ito.</translation>
+        </message>
+        <message>
+            <source>Wild OS needs it, as this PC has no other graphics.</source>
+            <translation>Kailangan ito ng Wild OS, dahil walang ibang graphics ang PC na ito.</translation>
+        </message>
+        <message>
+            <source>It shares its IOMMU group with other devices.</source>
+            <translation>Kahati nito sa IOMMU group ang ibang device.</translation>
+        </message>
+        <message>
+            <source>This PC needs 15 GB of memory or more.</source>
+            <translation>Kailangan ng PC na ito ng 15 GB na memory o higit pa.</translation>
+        </message>
+        <message>
+            <source>The IOMMU is off in this PC's firmware settings.</source>
+            <translation>Naka-off ang IOMMU sa mga setting ng firmware ng PC na ito.</translation>
+        </message>
+        <message>
+            <source>This generation of Intel graphics can't keep a share apart from Wild OS.</source>
+            <translation>Hindi kayang ihiwalay ng henerasyong ito ng Intel graphics ang isang bahagi mula sa Wild OS.</translation>
+        </message>
+        <message>
+            <source>This graphics can't be split into shares.</source>
+            <translation>Hindi mahahati sa mga bahagi ang graphics na ito.</translation>
+        </message>
+        <message>
+            <source>It stopped working properly with Windows before.</source>
+            <translation>Hindi na ito gumana nang maayos sa Windows dati.</translation>
+        </message>
+        <message>
+            <source>It isn't on this PC now.</source>
+            <translation>Wala ito sa PC na ito ngayon.</translation>
+        </message>
+        <message>
+            <source>Intel graphics switches to its newer driver.</source>
+            <translation>Lilipat ang Intel graphics sa mas bagong driver nito.</translation>
+        </message>
+        <message>
+            <source>Wild OS includes the built-in graphics in the IOMMU.</source>
+            <translation>Isinasama ng Wild OS ang built-in graphics sa IOMMU.</translation>
+        </message>
+        <message>
+            <source>Needs a restart. %1</source>
+            <translation>Kailangan ng restart. %1</translation>
+        </message>
+        <message>
+            <source>%1 isn't possible. %2</source>
+            <translation>Hindi puwede: %1. %2</translation>
+        </message>
+        <message>
+            <source>Automatic gives Windows a share of the %1 after this PC restarts.</source>
+            <translation>Pagkatapos mag-restart ng PC na ito, bibigyan ng Awtomatiko ang Windows ng bahagi ng %1.</translation>
+        </message>
+        <message>
+            <source>Automatic gives Windows a share of the %1.</source>
+            <translation>Binibigyan ng Awtomatiko ang Windows ng bahagi ng %1.</translation>
+        </message>
+        <message>
+            <source>This PC has no graphics Windows can share, so Windows draws on the processor.</source>
+            <translation>Walang graphics ang PC na ito na maibabahagi ng Windows, kaya ginagamit ng Windows ang processor para mag-drawing.</translation>
+        </message>
+        <message>
+            <source>Automatic gives Windows nothing on this PC. Choose "%1" instead.</source>
+            <translation>Walang ibinibigay ang Awtomatiko sa Windows sa PC na ito. Piliin ang "%1" sa halip.</translation>
         </message>
     </context>
     <context>
@@ -1466,6 +1550,14 @@
         <message>
             <source>Installing now. Word and the others appear in Start when it's done.</source>
             <translation>Ini-install na ngayon. Lalabas ang Word at ang iba pa sa Start kapag tapos na.</translation>
+        </message>
+        <message>
+            <source>Some of the parts Windows mode runs on can't be installed on this PC. Send it with Report a problem so we can put it right.</source>
+            <translation>May ilang bahaging pinagtatakbuhan ng Windows mode na hindi ma-install sa PC na ito. Ipadala ito gamit ang Mag-ulat ng problema para maayos namin.</translation>
+        </message>
+        <message>
+            <source>Checking it against Microsoft's signature, %1%</source>
+            <translation>Sinusuri laban sa lagda ng Microsoft, %1%</translation>
         </message>
     </context>
 </TS>

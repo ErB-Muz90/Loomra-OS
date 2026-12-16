@@ -434,87 +434,171 @@
         </message>
         <message>
             <source>Windows</source>
-            <translation type="unfinished" />
+            <translation>Windows</translation>
         </message>
         <message>
             <source>The Windows on this PC is hibernated. Start it, choose Restart, then come back to use it here.</source>
-            <translation type="unfinished" />
+            <translation>ఈ PCలోని Windows హైబర్నేట్ అయి ఉంది. దాన్ని ప్రారంభించి, పునఃప్రారంభించండి ఎంచుకుని, ఆపై ఇక్కడ ఉపయోగించడానికి తిరిగి రండి.</translation>
         </message>
         <message>
             <source>The Windows on this PC is Windows Home, which can't show its apps here. A new copy can.</source>
-            <translation type="unfinished" />
+            <translation>ఈ PCలోని Windows, Windows Home, ఇది తన యాప్‌లను ఇక్కడ చూపించలేదు. కొత్త కాపీ చూపించగలదు.</translation>
         </message>
         <message>
             <source>Your apps, files and settings, as they are. Its drive is Windows' own while Windows runs, and comes back to Wild OS when it shuts down.</source>
-            <translation type="unfinished" />
+            <translation>మీ యాప్‌లు, ఫైల్‌లు, సెట్టింగ్‌లు, ఉన్నవి ఉన్నట్లే. Windows నడుస్తున్నప్పుడు దాని డ్రైవ్ Windowsదే, అది షట్ డౌన్ అయినప్పుడు Wild OSకు తిరిగి వస్తుంది.</translation>
         </message>
         <message>
             <source>A new copy just for Windows mode. Or use the Windows on this PC, with your apps and settings.</source>
-            <translation type="unfinished" />
+            <translation>Windows మోడ్ కోసం మాత్రమే కొత్త కాపీ. లేదా మీ యాప్‌లు, సెట్టింగ్‌లతో ఈ PCలోని Windowsను ఉపయోగించండి.</translation>
         </message>
         <message>
             <source>A new copy</source>
-            <translation type="unfinished" />
+            <translation>కొత్త కాపీ</translation>
         </message>
         <message>
             <source>The Windows on this PC</source>
-            <translation type="unfinished" />
+            <translation>ఈ PCలోని Windows</translation>
         </message>
         <message>
             <source>Your Windows account</source>
-            <translation type="unfinished" />
+            <translation>మీ Windows ఖాతా</translation>
         </message>
         <message>
             <source>Windows apps open as this account</source>
-            <translation type="unfinished" />
+            <translation>Windows యాప్‌లు ఈ ఖాతాగా తెరుచుకుంటాయి</translation>
         </message>
         <message>
             <source>Password for %1</source>
-            <translation type="unfinished" />
+            <translation>%1 కోసం పాస్‌వర్డ్</translation>
         </message>
         <message>
             <source>Windows password</source>
-            <translation type="unfinished" />
+            <translation>Windows పాస్‌వర్డ్</translation>
         </message>
         <message>
             <source>Intel built-in graphics</source>
-            <translation type="unfinished" />
+            <translation>Intel అంతర్నిర్మిత గ్రాఫిక్స్</translation>
         </message>
         <message>
             <source>graphics card</source>
-            <translation type="unfinished" />
+            <translation>గ్రాఫిక్స్ కార్డ్</translation>
         </message>
         <message>
             <source>Graphics for Windows</source>
-            <translation type="unfinished" />
+            <translation>Windows కోసం గ్రాఫిక్స్</translation>
         </message>
         <message>
             <source>Windows draws on the processor, as without a graphics device.</source>
-            <translation type="unfinished" />
+            <translation>గ్రాఫిక్స్ పరికరం లేనట్లే, Windows ప్రాసెసర్‌పై గీస్తుంది.</translation>
         </message>
         <message>
             <source>Faster for 3D and design apps. Wild OS can't use that graphics device while Windows has it, and Windows shuts down instead of saving to disk.</source>
-            <translation type="unfinished" />
+            <translation>3D, డిజైన్ యాప్‌లకు వేగంగా ఉంటుంది. Windows వద్ద ఆ గ్రాఫిక్స్ పరికరం ఉన్నప్పుడు Wild OS దాన్ని ఉపయోగించలేదు, మరియు Windows డిస్క్‌కు సేవ్ చేయడానికి బదులు షట్ డౌన్ అవుతుంది.</translation>
         </message>
         <message>
             <source>Windows gets a share of the built-in graphics, for smoother apps at almost no cost to Wild OS.</source>
-            <translation type="unfinished" />
-        </message>
-        <message>
-            <source>Nothing is shared automatically on this PC. Choose a graphics device Wild OS isn't using to give it to Windows.</source>
-            <translation type="unfinished" />
+            <translation>Windowsకు అంతర్నిర్మిత గ్రాఫిక్స్‌లో ఒక వాటా లభిస్తుంది, దీంతో Wild OSకు దాదాపు ఏ భారం లేకుండా యాప్‌లు మరింత సాఫీగా నడుస్తాయి.</translation>
         </message>
         <message>
             <source>Give Windows the %1</source>
-            <translation type="unfinished" />
+            <translation>Windowsకు %1ను ఇవ్వు</translation>
         </message>
         <message>
             <source>Your Microsoft account's password, not your PIN. Leave it empty if Windows signs you in without one. Windows mode never changes it.</source>
-            <translation type="unfinished" />
+            <translation>మీ Microsoft ఖాతా పాస్‌వర్డ్, మీ PIN కాదు. Windows మిమ్మల్ని అది లేకుండా సైన్ ఇన్ చేస్తే ఖాళీగా వదిలేయండి. Windows మోడ్ దాన్ని ఎప్పుడూ మార్చదు.</translation>
         </message>
         <message>
             <source>The one you sign in to Windows with. Leave it empty if Windows signs you in without one. Windows mode never changes it.</source>
-            <translation type="unfinished" />
+            <translation>మీరు Windowsకు సైన్ ఇన్ చేయడానికి ఉపయోగించేది. Windows మిమ్మల్ని అది లేకుండా సైన్ ఇన్ చేస్తే ఖాళీగా వదిలేయండి. Windows మోడ్ దాన్ని ఎప్పుడూ మార్చదు.</translation>
+        </message>
+        <message>
+            <source>None</source>
+            <translation>ఏదీ లేదు</translation>
+        </message>
+        <message>
+            <source>Give Windows a share of the %1</source>
+            <translation>Windowsకు %1లో ఒక వాటాను ఇవ్వు</translation>
+        </message>
+        <message>
+            <source>%1 (needs a restart)</source>
+            <translation>%1 (పునఃప్రారంభం అవసరం)</translation>
+        </message>
+        <message>
+            <source>%1 (not available)</source>
+            <translation>%1 (అందుబాటులో లేదు)</translation>
+        </message>
+        <message>
+            <source>It shows your screens.</source>
+            <translation>ఇది మీ స్క్రీన్‌లను చూపిస్తుంది.</translation>
+        </message>
+        <message>
+            <source>This PC starts up on it.</source>
+            <translation>ఈ PC దీనితో ప్రారంభమవుతుంది.</translation>
+        </message>
+        <message>
+            <source>Wild OS needs it, as this PC has no other graphics.</source>
+            <translation>ఈ PCలో వేరే గ్రాఫిక్స్ లేనందున Wild OSకు ఇది అవసరం.</translation>
+        </message>
+        <message>
+            <source>It shares its IOMMU group with other devices.</source>
+            <translation>ఇది తన IOMMU గ్రూప్‌ను ఇతర పరికరాలతో పంచుకుంటుంది.</translation>
+        </message>
+        <message>
+            <source>This PC needs 15 GB of memory or more.</source>
+            <translation>ఈ PCకి 15 GB లేదా అంతకంటే ఎక్కువ మెమరీ అవసరం.</translation>
+        </message>
+        <message>
+            <source>The IOMMU is off in this PC's firmware settings.</source>
+            <translation>ఈ PC ఫర్మ్‌వేర్ సెట్టింగ్‌లలో IOMMU ఆఫ్‌లో ఉంది.</translation>
+        </message>
+        <message>
+            <source>This generation of Intel graphics can't keep a share apart from Wild OS.</source>
+            <translation>ఈ తరం Intel గ్రాఫిక్స్ ఒక వాటాను Wild OS నుండి వేరుగా ఉంచలేదు.</translation>
+        </message>
+        <message>
+            <source>This graphics can't be split into shares.</source>
+            <translation>ఈ గ్రాఫిక్స్‌ను వాటాలుగా విభజించలేము.</translation>
+        </message>
+        <message>
+            <source>It stopped working properly with Windows before.</source>
+            <translation>ఇది ఇంతకు ముందు Windowsతో సరిగ్గా పని చేయడం ఆగిపోయింది.</translation>
+        </message>
+        <message>
+            <source>It isn't on this PC now.</source>
+            <translation>ఇది ఇప్పుడు ఈ PCలో లేదు.</translation>
+        </message>
+        <message>
+            <source>Intel graphics switches to its newer driver.</source>
+            <translation>Intel గ్రాఫిక్స్ దాని కొత్త డ్రైవర్‌కు మారుతుంది.</translation>
+        </message>
+        <message>
+            <source>Wild OS includes the built-in graphics in the IOMMU.</source>
+            <translation>Wild OS అంతర్నిర్మిత గ్రాఫిక్స్‌ను IOMMUలో చేరుస్తుంది.</translation>
+        </message>
+        <message>
+            <source>Needs a restart. %1</source>
+            <translation>పునఃప్రారంభం అవసరం. %1</translation>
+        </message>
+        <message>
+            <source>%1 isn't possible. %2</source>
+            <translation>%1 సాధ్యం కాదు. %2</translation>
+        </message>
+        <message>
+            <source>Automatic gives Windows a share of the %1 after this PC restarts.</source>
+            <translation>ఈ PC పునఃప్రారంభమైన తర్వాత, ఆటోమేటిక్ Windowsకు %1లో ఒక వాటాను ఇస్తుంది.</translation>
+        </message>
+        <message>
+            <source>Automatic gives Windows a share of the %1.</source>
+            <translation>ఆటోమేటిక్ Windowsకు %1లో ఒక వాటాను ఇస్తుంది.</translation>
+        </message>
+        <message>
+            <source>This PC has no graphics Windows can share, so Windows draws on the processor.</source>
+            <translation>ఈ PCలో Windows షేర్ చేసుకోగల గ్రాఫిక్స్ లేదు, కాబట్టి Windows ప్రాసెసర్‌పై గీస్తుంది.</translation>
+        </message>
+        <message>
+            <source>Automatic gives Windows nothing on this PC. Choose "%1" instead.</source>
+            <translation>ఆటోమేటిక్ ఈ PCలో Windowsకు ఏమీ ఇవ్వదు. బదులుగా "%1" ఎంచుకోండి.</translation>
         </message>
     </context>
     <context>
@@ -1466,6 +1550,14 @@
         <message>
             <source>Installing now. Word and the others appear in Start when it's done.</source>
             <translation>ఇప్పుడు ఇన్‌స్టాల్ అవుతోంది. పూర్తయ్యాక Word మరియు ఇతరవి స్టార్ట్‌లో కనిపిస్తాయి.</translation>
+        </message>
+        <message>
+            <source>Some of the parts Windows mode runs on can't be installed on this PC. Send it with Report a problem so we can put it right.</source>
+            <translation>Windows మోడ్ నడిచే కొన్ని భాగాలను ఈ PCలో ఇన్‌స్టాల్ చేయలేము. మేము సరిచేయడానికి, దీన్ని సమస్యను నివేదించండి ద్వారా పంపండి.</translation>
+        </message>
+        <message>
+            <source>Checking it against Microsoft's signature, %1%</source>
+            <translation>Microsoft సంతకంతో సరిపోల్చి తనిఖీ చేస్తోంది, %1%</translation>
         </message>
     </context>
 </TS>

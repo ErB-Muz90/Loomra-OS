@@ -22669,14 +22669,6 @@
             <translation>Grafika pro Windows</translation>
         </message>
         <message>
-            <source>Off. Windows draws on the processor.</source>
-            <translation>Vypnuto. Windows vykreslují pomocí procesoru.</translation>
-        </message>
-        <message>
-            <source>Windows gets it after this PC restarts.</source>
-            <translation>Windows ji dostanou po restartu tohoto počítače.</translation>
-        </message>
-        <message>
             <source>Windows has a share of the built-in graphics.</source>
             <translation>Windows mají podíl na integrované grafice.</translation>
         </message>
@@ -22693,16 +22685,100 @@
             <translation>Windows dostanou %1 při příštím spuštění, jakmile nebude otevřená žádná aplikace pro Windows.</translation>
         </message>
         <message>
-            <source>Nothing is shared automatically on this PC. Choose a graphics device Wild OS isn't using to give it to Windows.</source>
-            <translation>V tomto počítači se nic nesdílí automaticky. Chcete-li zařízení dát Windows, vyberte grafické zařízení, které Wild OS nepoužívá.</translation>
-        </message>
-        <message>
             <source>This PC has no graphics Windows can share, so Windows draws on the processor.</source>
             <translation>Tento počítač nemá žádnou grafiku, kterou by Windows mohly sdílet, takže Windows vykreslují pomocí procesoru.</translation>
         </message>
         <message>
             <source>Give Windows the %1</source>
             <translation>Dát Windows %1</translation>
+        </message>
+        <message>
+            <source>None</source>
+            <translation>Žádná</translation>
+        </message>
+        <message>
+            <source>Give Windows a share of the %1</source>
+            <translation>Sdílet %1 s Windows</translation>
+        </message>
+        <message>
+            <source>%1 (needs a restart)</source>
+            <translation>%1 (vyžaduje restart)</translation>
+        </message>
+        <message>
+            <source>%1 (not available)</source>
+            <translation>%1 (není k dispozici)</translation>
+        </message>
+        <message>
+            <source>It shows your screens.</source>
+            <translation>Zobrazuje vaše obrazovky.</translation>
+        </message>
+        <message>
+            <source>This PC starts up on it.</source>
+            <translation>Tento počítač z něj startuje.</translation>
+        </message>
+        <message>
+            <source>Wild OS needs it, as this PC has no other graphics.</source>
+            <translation>Wild OS ho potřebuje, protože tento počítač nemá jinou grafiku.</translation>
+        </message>
+        <message>
+            <source>It shares its IOMMU group with other devices.</source>
+            <translation>Sdílí svou skupinu IOMMU s jinými zařízeními.</translation>
+        </message>
+        <message>
+            <source>This PC needs 15 GB of memory or more.</source>
+            <translation>Tento počítač potřebuje 15 GB paměti nebo víc.</translation>
+        </message>
+        <message>
+            <source>The IOMMU is off in this PC's firmware settings.</source>
+            <translation>IOMMU je vypnuté v nastavení firmwaru tohoto počítače.</translation>
+        </message>
+        <message>
+            <source>This generation of Intel graphics can't keep a share apart from Wild OS.</source>
+            <translation>Tato generace grafiky Intel neumí udržet podíl oddělený od Wild OS.</translation>
+        </message>
+        <message>
+            <source>This graphics can't be split into shares.</source>
+            <translation>Tuto grafiku nejde rozdělit na podíly.</translation>
+        </message>
+        <message>
+            <source>It stopped working properly with Windows before.</source>
+            <translation>Dříve přestalo s Windows správně fungovat.</translation>
+        </message>
+        <message>
+            <source>It isn't on this PC now.</source>
+            <translation>Teď v tomto počítači není.</translation>
+        </message>
+        <message>
+            <source>Intel graphics switches to its newer driver.</source>
+            <translation>Grafika Intel přejde na svůj novější ovladač.</translation>
+        </message>
+        <message>
+            <source>Wild OS includes the built-in graphics in the IOMMU.</source>
+            <translation>Wild OS zahrne integrovanou grafiku do IOMMU.</translation>
+        </message>
+        <message>
+            <source>Needs a restart. %1</source>
+            <translation>Vyžaduje restart. %1</translation>
+        </message>
+        <message>
+            <source>Automatic gives Windows a share of the %1 after this PC restarts.</source>
+            <translation>Automatická volba bude po restartu tohoto počítače sdílet %1 s Windows.</translation>
+        </message>
+        <message>
+            <source>Automatic gives Windows a share of the %1.</source>
+            <translation>Automatická volba sdílí %1 s Windows.</translation>
+        </message>
+        <message>
+            <source>%1 isn't possible. %2</source>
+            <translation>„%1“ není možné. %2</translation>
+        </message>
+        <message>
+            <source>None. Windows draws on the processor.</source>
+            <translation>Žádná. Windows vykreslují pomocí procesoru.</translation>
+        </message>
+        <message>
+            <source>Automatic gives Windows nothing on this PC. Choose "%1" instead.</source>
+            <translation>Automaticky nedá Windows na tomto počítači nic. Zvolte místo toho „%1“.</translation>
         </message>
     </context>
     <context>

@@ -22654,14 +22654,6 @@
             <translation>Графика за Windows</translation>
         </message>
         <message>
-            <source>Off. Windows draws on the processor.</source>
-            <translation>Изключено. Windows рисува с процесора.</translation>
-        </message>
-        <message>
-            <source>Windows gets it after this PC restarts.</source>
-            <translation>Windows ще я получи, след като този компютър се рестартира.</translation>
-        </message>
-        <message>
             <source>Windows has a share of the built-in graphics.</source>
             <translation>Windows има дял от вградената графика.</translation>
         </message>
@@ -22678,16 +22670,100 @@
             <translation>Windows ще получи %1 при следващото си стартиране, когато няма отворено приложение за Windows.</translation>
         </message>
         <message>
-            <source>Nothing is shared automatically on this PC. Choose a graphics device Wild OS isn't using to give it to Windows.</source>
-            <translation>На този компютър нищо не се споделя автоматично. Изберете графично устройство, което Wild OS не използва, за да го дадете на Windows.</translation>
-        </message>
-        <message>
             <source>This PC has no graphics Windows can share, so Windows draws on the processor.</source>
             <translation>Този компютър няма графика, която Windows може да сподели, затова Windows рисува с процесора.</translation>
         </message>
         <message>
             <source>Give Windows the %1</source>
             <translation>Даване на %1 на Windows</translation>
+        </message>
+        <message>
+            <source>None</source>
+            <translation>Няма</translation>
+        </message>
+        <message>
+            <source>Give Windows a share of the %1</source>
+            <translation>Даване на дял от %1 на Windows</translation>
+        </message>
+        <message>
+            <source>%1 (needs a restart)</source>
+            <translation>%1 (изисква рестартиране)</translation>
+        </message>
+        <message>
+            <source>%1 (not available)</source>
+            <translation>%1 (не е налично)</translation>
+        </message>
+        <message>
+            <source>It shows your screens.</source>
+            <translation>Показва екраните ви.</translation>
+        </message>
+        <message>
+            <source>This PC starts up on it.</source>
+            <translation>Този компютър стартира с него.</translation>
+        </message>
+        <message>
+            <source>Wild OS needs it, as this PC has no other graphics.</source>
+            <translation>Wild OS се нуждае от него, тъй като този компютър няма друга графика.</translation>
+        </message>
+        <message>
+            <source>It shares its IOMMU group with other devices.</source>
+            <translation>Споделя своята IOMMU група с други устройства.</translation>
+        </message>
+        <message>
+            <source>This PC needs 15 GB of memory or more.</source>
+            <translation>Този компютър трябва да има 15 GB памет или повече.</translation>
+        </message>
+        <message>
+            <source>The IOMMU is off in this PC's firmware settings.</source>
+            <translation>IOMMU е изключен в настройките на фърмуера на този компютър.</translation>
+        </message>
+        <message>
+            <source>This generation of Intel graphics can't keep a share apart from Wild OS.</source>
+            <translation>Това поколение графика Intel не може да държи дял отделно от Wild OS.</translation>
+        </message>
+        <message>
+            <source>This graphics can't be split into shares.</source>
+            <translation>Тази графика не може да се раздели на дялове.</translation>
+        </message>
+        <message>
+            <source>It stopped working properly with Windows before.</source>
+            <translation>Преди е спряло да работи правилно с Windows.</translation>
+        </message>
+        <message>
+            <source>It isn't on this PC now.</source>
+            <translation>В момента не е на този компютър.</translation>
+        </message>
+        <message>
+            <source>Intel graphics switches to its newer driver.</source>
+            <translation>Графиката Intel преминава към по-новия си драйвер.</translation>
+        </message>
+        <message>
+            <source>Wild OS includes the built-in graphics in the IOMMU.</source>
+            <translation>Wild OS включва вградената графика в IOMMU.</translation>
+        </message>
+        <message>
+            <source>Needs a restart. %1</source>
+            <translation>Изисква рестартиране. %1</translation>
+        </message>
+        <message>
+            <source>Automatic gives Windows a share of the %1 after this PC restarts.</source>
+            <translation>Автоматичният избор дава на Windows дял от %1, след като компютърът се рестартира.</translation>
+        </message>
+        <message>
+            <source>Automatic gives Windows a share of the %1.</source>
+            <translation>Автоматичният избор дава на Windows дял от %1.</translation>
+        </message>
+        <message>
+            <source>%1 isn't possible. %2</source>
+            <translation>„%1“ не е възможно. %2</translation>
+        </message>
+        <message>
+            <source>None. Windows draws on the processor.</source>
+            <translation>Няма. Windows рисува с процесора.</translation>
+        </message>
+        <message>
+            <source>Automatic gives Windows nothing on this PC. Choose "%1" instead.</source>
+            <translation>Автоматично не дава нищо на Windows на този компютър. Изберете „%1“.</translation>
         </message>
     </context>
     <context>

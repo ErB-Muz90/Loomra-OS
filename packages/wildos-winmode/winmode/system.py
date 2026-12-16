@@ -302,6 +302,13 @@ GPU_BOOT_TEXT = """# Written by Wild OS Windows mode: the IOMMU covers the built
 # off ("wildos-winmode graphics off") takes this away again.
 GRUB_CMDLINE_LINUX="$(printf '%s\\n' "$GRUB_CMDLINE_LINUX" | sed 's/intel_iommu=on,igfx_off/intel_iommu=on/g')"
 """
+# And its driver choice: Intel graphics that can only make slices on xe,
+# where i915 runs it by default (driver_for).
+GPU_DRIVER_FILE = "/etc/modprobe.d/91-wildos-winmode-xe.conf"
+GPU_DRIVER_HEAD = """# Written by Wild OS Windows mode: this Intel graphics runs on the xe
+# driver, which can share a slice of it with Windows. Setting Windows mode's
+# graphics to anything else takes this away again.
+"""
 # Microsoft 365 installing after setup keeps Windows running (watch_office),
 # for at most this long.
 OFFICE_HOLD = "office"
@@ -898,6 +905,7 @@ class Service:
         route = gpu.choose(found, self.state.get("graphics"), hostinfo.meminfo()[1], gpu.iommu_on(),
                            gpu.igfx_translated(), blocked)
         self.boot_line_for(route)
+        self.driver_for(route, found)
         hand, watch = [], []
         if route["route"] != "none" and not route["restart"]:
             try:
@@ -961,6 +969,37 @@ class Service:
                 "from the PC's next restart")
         except (OSError, subprocess.SubprocessError) as e:
             log("graphics for Windows: couldn't change the start-up line:", e)
+
+    def driver_for(self, route, found):
+        """A slice of Intel graphics that i915 runs needs xe instead, from
+        the PC's next restart; kept while that slice is the route, taken
+        away with any other."""
+        try:
+            with open(GPU_DRIVER_FILE) as f:
+                have = f.read()
+        except OSError:
+            have = ""
+        card = next((a for a in found if a["address"] == route.get("device")), None) if route["route"] == "slice" else None
+        text = GPU_DRIVER_HEAD + gpu.xe_force(card["id"]) if card else ""
+        want = text if card and ("driver" in (route.get("needs") or []) or have == text) else ""
+        if want == have:
+            return
+        try:
+            if want:
+                with open(GPU_DRIVER_FILE, "w") as f:
+                    f.write(want)
+            else:
+                os.remove(GPU_DRIVER_FILE)
+            log("graphics for Windows:", f"{card['id']} runs on xe" if want else "Intel graphics back on its usual driver",
+                "from the PC's next restart")
+        except OSError as e:
+            log("graphics for Windows: couldn't change the graphics driver:", e)
+            return
+        # A driver that shows the screens starts from the initramfs, which
+        # carries modprobe.d with it.
+        if any(a["id"].startswith("8086:") and (a["screens"] or a["boot"]) for a in found) and shutil.which("dracut"):
+            threading.Thread(target=subprocess.run, args=(["dracut", "--force", "--regenerate-all"],),
+                             kwargs={"capture_output": True, "timeout": 1800}, daemon=True).start()
 
     def watch_graphics(self):
         """Every 30 s while Windows holds a graphics device: the kernel's log
@@ -1485,12 +1524,25 @@ class Service:
             found = gpu.adapters()
             nxt = gpu.choose(found, self.state.get("graphics"), hostinfo.meminfo()[1], gpu.iommu_on(),
                              gpu.igfx_translated(), set(self.state.get("gpu_blocked") or {}))
-            out["next"] = {k: nxt[k] for k in ("route", "device", "why", "restart")}
+            out["next"] = {k: nxt[k] for k in ("route", "device", "why", "restart", "needs")}
             out["spare"] = nxt["spare"]
+            # Every choice with its state, and what Automatic would give.
+            memory, iommu, igfx = hostinfo.meminfo()[1], gpu.iommu_on(), gpu.igfx_translated()
+            blocked = set(self.state.get("gpu_blocked") or {})
+            out["options"] = gpu.options(found, memory, iommu, igfx, blocked)
+            auto = gpu.choose(found, {"mode": "auto"}, memory, iommu, igfx, blocked)
+            out["auto"] = {k: auto[k] for k in ("route", "device", "restart")}
+            # Automatic never hands over a whole device or switches drivers,
+            # so where it gives nothing it names the choice that would work.
+            # Bringing a built-in graphics that shows no screen under the
+            # IOMMU costs Wild OS nothing.
+            if auto["route"] == "none":
+                ok = [o for o in out["options"] if o["status"] != "unavailable"]
+                out["auto"]["suggest"] = (ok[0]["route"] + ":" + ok[0]["address"]) if ok else None
             # Settings and setup show devices by name, not PCI address.
             out["names"] = {a["address"]: gpu.name(a) for a in found}
         except Exception as e:
-            out["next"] = {"route": "none", "device": None, "why": f"couldn't check ({e})", "restart": False}
+            out["next"] = {"route": "none", "device": None, "why": f"couldn't check ({e})", "restart": False, "needs": []}
         out["setting"] = self.state.get("graphics") or {"mode": "auto"}
         out["blocked"] = sorted(self.state.get("gpu_blocked") or {})
         return out
@@ -2078,22 +2130,26 @@ class Service:
         return ""
 
     def set_graphics(self, value):
-        """auto, off or spare:<device address>. Windows gets it by starting
-        from off, like a new memory limit; a route needing the IOMMU over
-        the built-in graphics also waits for the PC's next restart."""
+        """auto, off, spare:<device address> or slice:<device address>.
+        Windows gets it by starting from off, like a new memory limit; a
+        route needing the IOMMU over the built-in graphics, or Intel
+        graphics on xe, also waits for the PC's next restart."""
+        mode, _, device = value.partition(":")
         if value in ("auto", "off"):
             setting = {"mode": value}
-        elif value.startswith("spare:") and re.fullmatch(r"[0-9a-f]{4}:[0-9a-f]{2}:[0-9a-f]{2}\.[0-7]", value[6:]):
-            setting = {"mode": "spare", "device": value[6:]}
+        elif mode in ("spare", "slice") and re.fullmatch(r"[0-9a-f]{4}:[0-9a-f]{2}:[0-9a-f]{2}\.[0-7]", device):
+            setting = {"mode": mode, "device": device}
         else:
             return "That setting isn't available."
         self.state["graphics"] = setting
         if virsh.state(self.domain) != "":
             self.state["restart_pending"] = True
         self.save_state()
-        route = gpu.choose(gpu.adapters(), setting, hostinfo.meminfo()[1], gpu.iommu_on(), gpu.igfx_translated(),
+        found = gpu.adapters()
+        route = gpu.choose(found, setting, hostinfo.meminfo()[1], gpu.iommu_on(), gpu.igfx_translated(),
                            set(self.state.get("gpu_blocked") or {}))
         self.boot_line_for(route)
+        self.driver_for(route, found)
         self.changed()
         return ""
 

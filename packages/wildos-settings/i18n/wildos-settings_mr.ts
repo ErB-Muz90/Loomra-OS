@@ -22654,14 +22654,6 @@
             <translation>Windows साठी ग्राफिक्स</translation>
         </message>
         <message>
-            <source>Off. Windows draws on the processor.</source>
-            <translation>बंद. Windows प्रोसेसरवर ड्रॉ करते.</translation>
-        </message>
-        <message>
-            <source>Windows gets it after this PC restarts.</source>
-            <translation>हा PC रीस्टार्ट झाल्यावर Windows ला ते मिळते.</translation>
-        </message>
-        <message>
             <source>Windows has a share of the built-in graphics.</source>
             <translation>Windows कडे अंगभूत ग्राफिक्सचा एक वाटा आहे.</translation>
         </message>
@@ -22678,16 +22670,100 @@
             <translation>कोणतेही Windows ॲप उघडे नसताना, पुढच्या वेळी सुरू झाल्यावर Windows ला %1 मिळते.</translation>
         </message>
         <message>
-            <source>Nothing is shared automatically on this PC. Choose a graphics device Wild OS isn't using to give it to Windows.</source>
-            <translation>या PC वर आपोआप काहीही शेअर होत नाही. Windows ला देण्यासाठी Wild OS वापरत नसलेले ग्राफिक्स डिव्हाइस निवडा.</translation>
-        </message>
-        <message>
             <source>This PC has no graphics Windows can share, so Windows draws on the processor.</source>
             <translation>या PC कडे Windows शेअर करू शकेल असे ग्राफिक्स नाही, म्हणून Windows प्रोसेसरवर ड्रॉ करते.</translation>
         </message>
         <message>
             <source>Give Windows the %1</source>
             <translation>Windows ला %1 द्या</translation>
+        </message>
+        <message>
+            <source>None</source>
+            <translation>काहीही नाही</translation>
+        </message>
+        <message>
+            <source>Give Windows a share of the %1</source>
+            <translation>Windows ला %1 चा एक वाटा द्या</translation>
+        </message>
+        <message>
+            <source>%1 (needs a restart)</source>
+            <translation>%1 (रीस्टार्ट आवश्यक)</translation>
+        </message>
+        <message>
+            <source>%1 (not available)</source>
+            <translation>%1 (उपलब्ध नाही)</translation>
+        </message>
+        <message>
+            <source>It shows your screens.</source>
+            <translation>ते तुमच्या स्क्रीन दाखवते.</translation>
+        </message>
+        <message>
+            <source>This PC starts up on it.</source>
+            <translation>हा PC सुरू होताना तेच वापरतो.</translation>
+        </message>
+        <message>
+            <source>Wild OS needs it, as this PC has no other graphics.</source>
+            <translation>या PC वर दुसरे ग्राफिक्स नसल्यामुळे Wild OS ला त्याची गरज आहे.</translation>
+        </message>
+        <message>
+            <source>It shares its IOMMU group with other devices.</source>
+            <translation>ते त्याचा IOMMU गट इतर डिव्हाइसेससोबत शेअर करते.</translation>
+        </message>
+        <message>
+            <source>This PC needs 15 GB of memory or more.</source>
+            <translation>या PC ला 15 GB किंवा अधिक मेमरी लागते.</translation>
+        </message>
+        <message>
+            <source>The IOMMU is off in this PC's firmware settings.</source>
+            <translation>या PC च्या फर्मवेअर सेटिंग्जमध्ये IOMMU बंद आहे.</translation>
+        </message>
+        <message>
+            <source>This generation of Intel graphics can't keep a share apart from Wild OS.</source>
+            <translation>Intel ग्राफिक्सची ही पिढी एक वाटा Wild OS पासून वेगळा ठेवू शकत नाही.</translation>
+        </message>
+        <message>
+            <source>This graphics can't be split into shares.</source>
+            <translation>हे ग्राफिक्स वाट्यांमध्ये विभागता येत नाही.</translation>
+        </message>
+        <message>
+            <source>It stopped working properly with Windows before.</source>
+            <translation>याआधी ते Windows सोबत नीट काम करणे थांबले होते.</translation>
+        </message>
+        <message>
+            <source>It isn't on this PC now.</source>
+            <translation>ते आता या PC वर नाही.</translation>
+        </message>
+        <message>
+            <source>Intel graphics switches to its newer driver.</source>
+            <translation>Intel ग्राफिक्स त्याच्या नवीन ड्रायव्हरवर जाते.</translation>
+        </message>
+        <message>
+            <source>Wild OS includes the built-in graphics in the IOMMU.</source>
+            <translation>Wild OS अंगभूत ग्राफिक्सला IOMMU मध्ये समाविष्ट करते.</translation>
+        </message>
+        <message>
+            <source>Needs a restart. %1</source>
+            <translation>रीस्टार्ट आवश्यक. %1</translation>
+        </message>
+        <message>
+            <source>Automatic gives Windows a share of the %1 after this PC restarts.</source>
+            <translation>स्वयंचलित निवडल्यास, हा PC रीस्टार्ट झाल्यावर Windows ला %1 चा एक वाटा मिळतो.</translation>
+        </message>
+        <message>
+            <source>Automatic gives Windows a share of the %1.</source>
+            <translation>स्वयंचलित निवडल्यास Windows ला %1 चा एक वाटा मिळतो.</translation>
+        </message>
+        <message>
+            <source>%1 isn't possible. %2</source>
+            <translation>शक्य नाही: %1. %2</translation>
+        </message>
+        <message>
+            <source>None. Windows draws on the processor.</source>
+            <translation>काहीही नाही. Windows प्रोसेसरवर ड्रॉ करते.</translation>
+        </message>
+        <message>
+            <source>Automatic gives Windows nothing on this PC. Choose "%1" instead.</source>
+            <translation>स्वयंचलित या पीसीवर Windows ला काहीही देत नाही. त्याऐवजी "%1" निवडा.</translation>
         </message>
     </context>
     <context>

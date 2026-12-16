@@ -22654,14 +22654,6 @@
             <translation>Windows కోసం గ్రాఫిక్స్</translation>
         </message>
         <message>
-            <source>Off. Windows draws on the processor.</source>
-            <translation>ఆఫ్. Windows ప్రాసెసర్‌పై గీస్తుంది.</translation>
-        </message>
-        <message>
-            <source>Windows gets it after this PC restarts.</source>
-            <translation>ఈ PC పునఃప్రారంభమైన తర్వాత Windowsకు అది లభిస్తుంది.</translation>
-        </message>
-        <message>
             <source>Windows has a share of the built-in graphics.</source>
             <translation>Windowsకు అంతర్నిర్మిత గ్రాఫిక్స్‌లో ఒక వాటా ఉంది.</translation>
         </message>
@@ -22678,16 +22670,100 @@
             <translation>Windows యాప్ ఏదీ తెరిచి లేనప్పుడు, Windows తదుపరిసారి ప్రారంభమైనప్పుడు దానికి %1 లభిస్తుంది.</translation>
         </message>
         <message>
-            <source>Nothing is shared automatically on this PC. Choose a graphics device Wild OS isn't using to give it to Windows.</source>
-            <translation>ఈ PCలో ఏదీ ఆటోమేటిక్‌గా షేర్ చేయబడదు. Windowsకు ఇవ్వడానికి Wild OS ఉపయోగించని గ్రాఫిక్స్ పరికరాన్ని ఎంచుకోండి.</translation>
-        </message>
-        <message>
             <source>This PC has no graphics Windows can share, so Windows draws on the processor.</source>
             <translation>ఈ PCలో Windows షేర్ చేసుకోగల గ్రాఫిక్స్ లేదు, కాబట్టి Windows ప్రాసెసర్‌పై గీస్తుంది.</translation>
         </message>
         <message>
             <source>Give Windows the %1</source>
             <translation>Windowsకు %1ను ఇవ్వు</translation>
+        </message>
+        <message>
+            <source>None</source>
+            <translation>ఏదీ లేదు</translation>
+        </message>
+        <message>
+            <source>Give Windows a share of the %1</source>
+            <translation>Windowsకు %1లో ఒక వాటాను ఇవ్వు</translation>
+        </message>
+        <message>
+            <source>%1 (needs a restart)</source>
+            <translation>%1 (పునఃప్రారంభం అవసరం)</translation>
+        </message>
+        <message>
+            <source>%1 (not available)</source>
+            <translation>%1 (అందుబాటులో లేదు)</translation>
+        </message>
+        <message>
+            <source>It shows your screens.</source>
+            <translation>ఇది మీ స్క్రీన్‌లను చూపిస్తుంది.</translation>
+        </message>
+        <message>
+            <source>This PC starts up on it.</source>
+            <translation>ఈ PC దీనితో ప్రారంభమవుతుంది.</translation>
+        </message>
+        <message>
+            <source>Wild OS needs it, as this PC has no other graphics.</source>
+            <translation>ఈ PCలో వేరే గ్రాఫిక్స్ లేనందున Wild OSకు ఇది అవసరం.</translation>
+        </message>
+        <message>
+            <source>It shares its IOMMU group with other devices.</source>
+            <translation>ఇది తన IOMMU గ్రూప్‌ను ఇతర పరికరాలతో పంచుకుంటుంది.</translation>
+        </message>
+        <message>
+            <source>This PC needs 15 GB of memory or more.</source>
+            <translation>ఈ PCకి 15 GB లేదా అంతకంటే ఎక్కువ మెమరీ అవసరం.</translation>
+        </message>
+        <message>
+            <source>The IOMMU is off in this PC's firmware settings.</source>
+            <translation>ఈ PC ఫర్మ్‌వేర్ సెట్టింగ్‌లలో IOMMU ఆఫ్‌లో ఉంది.</translation>
+        </message>
+        <message>
+            <source>This generation of Intel graphics can't keep a share apart from Wild OS.</source>
+            <translation>ఈ తరం Intel గ్రాఫిక్స్ ఒక వాటాను Wild OS నుండి వేరుగా ఉంచలేదు.</translation>
+        </message>
+        <message>
+            <source>This graphics can't be split into shares.</source>
+            <translation>ఈ గ్రాఫిక్స్‌ను వాటాలుగా విభజించలేము.</translation>
+        </message>
+        <message>
+            <source>It stopped working properly with Windows before.</source>
+            <translation>ఇది ఇంతకు ముందు Windowsతో సరిగ్గా పని చేయడం ఆగిపోయింది.</translation>
+        </message>
+        <message>
+            <source>It isn't on this PC now.</source>
+            <translation>ఇది ఇప్పుడు ఈ PCలో లేదు.</translation>
+        </message>
+        <message>
+            <source>Intel graphics switches to its newer driver.</source>
+            <translation>Intel గ్రాఫిక్స్ దాని కొత్త డ్రైవర్‌కు మారుతుంది.</translation>
+        </message>
+        <message>
+            <source>Wild OS includes the built-in graphics in the IOMMU.</source>
+            <translation>Wild OS అంతర్నిర్మిత గ్రాఫిక్స్‌ను IOMMUలో చేరుస్తుంది.</translation>
+        </message>
+        <message>
+            <source>Needs a restart. %1</source>
+            <translation>పునఃప్రారంభం అవసరం. %1</translation>
+        </message>
+        <message>
+            <source>Automatic gives Windows a share of the %1 after this PC restarts.</source>
+            <translation>ఈ PC పునఃప్రారంభమైన తర్వాత, ఆటోమేటిక్ Windowsకు %1లో ఒక వాటాను ఇస్తుంది.</translation>
+        </message>
+        <message>
+            <source>Automatic gives Windows a share of the %1.</source>
+            <translation>ఆటోమేటిక్ Windowsకు %1లో ఒక వాటాను ఇస్తుంది.</translation>
+        </message>
+        <message>
+            <source>%1 isn't possible. %2</source>
+            <translation>%1 సాధ్యం కాదు. %2</translation>
+        </message>
+        <message>
+            <source>None. Windows draws on the processor.</source>
+            <translation>ఏదీ లేదు. Windows ప్రాసెసర్‌పై గీస్తుంది.</translation>
+        </message>
+        <message>
+            <source>Automatic gives Windows nothing on this PC. Choose "%1" instead.</source>
+            <translation>ఆటోమేటిక్ ఈ PCలో Windowsకు ఏమీ ఇవ్వదు. బదులుగా "%1" ఎంచుకోండి.</translation>
         </message>
     </context>
     <context>

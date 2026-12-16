@@ -22639,14 +22639,6 @@
             <translation>Grafika a Windowsnak</translation>
         </message>
         <message>
-            <source>Off. Windows draws on the processor.</source>
-            <translation>Ki. A Windows a processzorral rajzol.</translation>
-        </message>
-        <message>
-            <source>Windows gets it after this PC restarts.</source>
-            <translation>A Windows a számítógép újraindítása után kapja meg.</translation>
-        </message>
-        <message>
             <source>Windows has a share of the built-in graphics.</source>
             <translation>A Windows a beépített grafikus vezérlő egy részét kapja.</translation>
         </message>
@@ -22663,16 +22655,100 @@
             <translation>A Windows a következő indításkor megkapja ezt: %1, ha egyetlen Windows-alkalmazás sincs nyitva.</translation>
         </message>
         <message>
-            <source>Nothing is shared automatically on this PC. Choose a graphics device Wild OS isn't using to give it to Windows.</source>
-            <translation>Ezen a számítógépen semmi nincs automatikusan megosztva. Válasszon egy olyan grafikus eszközt, amelyet a Wild OS nem használ, hogy a Windowsnak adja.</translation>
-        </message>
-        <message>
             <source>This PC has no graphics Windows can share, so Windows draws on the processor.</source>
             <translation>A számítógépnek nincs a Windowsszal megosztható grafikus vezérlője, ezért a Windows a processzorral rajzol.</translation>
         </message>
         <message>
             <source>Give Windows the %1</source>
             <translation>A(z) %1 átadása a Windowsnak</translation>
+        </message>
+        <message>
+            <source>None</source>
+            <translation>Nincs</translation>
+        </message>
+        <message>
+            <source>Give Windows a share of the %1</source>
+            <translation>A(z) %1 egy részének átadása a Windowsnak</translation>
+        </message>
+        <message>
+            <source>%1 (needs a restart)</source>
+            <translation>%1 (újraindítás szükséges)</translation>
+        </message>
+        <message>
+            <source>%1 (not available)</source>
+            <translation>%1 (nem érhető el)</translation>
+        </message>
+        <message>
+            <source>It shows your screens.</source>
+            <translation>Ez jeleníti meg a képernyőit.</translation>
+        </message>
+        <message>
+            <source>This PC starts up on it.</source>
+            <translation>Erről indul a számítógép.</translation>
+        </message>
+        <message>
+            <source>Wild OS needs it, as this PC has no other graphics.</source>
+            <translation>A Wild OS-nek szüksége van rá, mert a számítógépnek nincs más grafikus vezérlője.</translation>
+        </message>
+        <message>
+            <source>It shares its IOMMU group with other devices.</source>
+            <translation>Az IOMMU-csoportját más eszközökkel osztja meg.</translation>
+        </message>
+        <message>
+            <source>This PC needs 15 GB of memory or more.</source>
+            <translation>Ennek a számítógépnek legalább 15 GB memória kell.</translation>
+        </message>
+        <message>
+            <source>The IOMMU is off in this PC's firmware settings.</source>
+            <translation>Az IOMMU ki van kapcsolva a számítógép firmware-beállításaiban.</translation>
+        </message>
+        <message>
+            <source>This generation of Intel graphics can't keep a share apart from Wild OS.</source>
+            <translation>Az Intel grafikus vezérlők e generációja nem tud egy részt elkülöníteni a Wild OS-től.</translation>
+        </message>
+        <message>
+            <source>This graphics can't be split into shares.</source>
+            <translation>Ez a grafikus vezérlő nem osztható részekre.</translation>
+        </message>
+        <message>
+            <source>It stopped working properly with Windows before.</source>
+            <translation>Korábban nem működött megfelelően a Windowsszal.</translation>
+        </message>
+        <message>
+            <source>It isn't on this PC now.</source>
+            <translation>Most nincs ebben a számítógépben.</translation>
+        </message>
+        <message>
+            <source>Intel graphics switches to its newer driver.</source>
+            <translation>Az Intel grafikus vezérlő az újabb illesztőprogramjára vált.</translation>
+        </message>
+        <message>
+            <source>Wild OS includes the built-in graphics in the IOMMU.</source>
+            <translation>A Wild OS felveszi a beépített grafikus vezérlőt az IOMMU-ba.</translation>
+        </message>
+        <message>
+            <source>Needs a restart. %1</source>
+            <translation>Újraindítás szükséges. %1</translation>
+        </message>
+        <message>
+            <source>Automatic gives Windows a share of the %1 after this PC restarts.</source>
+            <translation>Az Automatikus a(z) %1 egy részét adja a Windowsnak a számítógép újraindítása után.</translation>
+        </message>
+        <message>
+            <source>Automatic gives Windows a share of the %1.</source>
+            <translation>Az Automatikus a(z) %1 egy részét adja a Windowsnak.</translation>
+        </message>
+        <message>
+            <source>%1 isn't possible. %2</source>
+            <translation>%1 nem lehetséges. %2</translation>
+        </message>
+        <message>
+            <source>None. Windows draws on the processor.</source>
+            <translation>Nincs. A Windows a processzorral rajzol.</translation>
+        </message>
+        <message>
+            <source>Automatic gives Windows nothing on this PC. Choose "%1" instead.</source>
+            <translation>Az Automatikus ezen a gépen semmit sem ad a Windowsnak. Válassza helyette ezt: „%1”.</translation>
         </message>
     </context>
     <context>

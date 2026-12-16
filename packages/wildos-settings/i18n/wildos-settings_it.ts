@@ -22643,7 +22643,7 @@
         </message>
         <message>
             <source>Intel built-in graphics</source>
-            <translation>Grafica integrata Intel</translation>
+            <translation>grafica integrata Intel</translation>
         </message>
         <message>
             <source>graphics card</source>
@@ -22652,14 +22652,6 @@
         <message>
             <source>Graphics for Windows</source>
             <translation>Grafica per Windows</translation>
-        </message>
-        <message>
-            <source>Off. Windows draws on the processor.</source>
-            <translation>Disattivata. Windows usa il processore per la grafica.</translation>
-        </message>
-        <message>
-            <source>Windows gets it after this PC restarts.</source>
-            <translation>Windows la riceve dopo il riavvio di questo PC.</translation>
         </message>
         <message>
             <source>Windows has a share of the built-in graphics.</source>
@@ -22678,16 +22670,100 @@
             <translation>Windows riceve la %1 al prossimo avvio, quando non ci sono app di Windows aperte.</translation>
         </message>
         <message>
-            <source>Nothing is shared automatically on this PC. Choose a graphics device Wild OS isn't using to give it to Windows.</source>
-            <translation>Su questo PC non viene condiviso nulla automaticamente. Scegli un dispositivo grafico che Wild OS non usa per assegnarlo a Windows.</translation>
-        </message>
-        <message>
             <source>This PC has no graphics Windows can share, so Windows draws on the processor.</source>
             <translation>Questo PC non ha grafica che Windows possa condividere, quindi Windows usa il processore per la grafica.</translation>
         </message>
         <message>
             <source>Give Windows the %1</source>
             <translation>Assegna a Windows la %1</translation>
+        </message>
+        <message>
+            <source>None</source>
+            <translation>Nessuno</translation>
+        </message>
+        <message>
+            <source>Give Windows a share of the %1</source>
+            <translation>Assegna a Windows una quota della %1</translation>
+        </message>
+        <message>
+            <source>%1 (needs a restart)</source>
+            <translation>%1 (richiede un riavvio)</translation>
+        </message>
+        <message>
+            <source>%1 (not available)</source>
+            <translation>%1 (non disponibile)</translation>
+        </message>
+        <message>
+            <source>It shows your screens.</source>
+            <translation>Gestisce i tuoi schermi.</translation>
+        </message>
+        <message>
+            <source>This PC starts up on it.</source>
+            <translation>Questo PC lo usa all'avvio.</translation>
+        </message>
+        <message>
+            <source>Wild OS needs it, as this PC has no other graphics.</source>
+            <translation>Serve a Wild OS, perché questo PC non ha altra grafica.</translation>
+        </message>
+        <message>
+            <source>It shares its IOMMU group with other devices.</source>
+            <translation>Condivide il suo gruppo IOMMU con altri dispositivi.</translation>
+        </message>
+        <message>
+            <source>This PC needs 15 GB of memory or more.</source>
+            <translation>Questo PC ha bisogno di almeno 15 GB di memoria.</translation>
+        </message>
+        <message>
+            <source>The IOMMU is off in this PC's firmware settings.</source>
+            <translation>L'IOMMU è disattivato nelle impostazioni del firmware di questo PC.</translation>
+        </message>
+        <message>
+            <source>This generation of Intel graphics can't keep a share apart from Wild OS.</source>
+            <translation>Questa generazione di grafica Intel non può tenere una quota separata da Wild OS.</translation>
+        </message>
+        <message>
+            <source>This graphics can't be split into shares.</source>
+            <translation>Questa grafica non può essere divisa in quote.</translation>
+        </message>
+        <message>
+            <source>It stopped working properly with Windows before.</source>
+            <translation>In passato ha smesso di funzionare correttamente con Windows.</translation>
+        </message>
+        <message>
+            <source>It isn't on this PC now.</source>
+            <translation>Al momento non è presente in questo PC.</translation>
+        </message>
+        <message>
+            <source>Intel graphics switches to its newer driver.</source>
+            <translation>La grafica Intel passa al suo driver più recente.</translation>
+        </message>
+        <message>
+            <source>Wild OS includes the built-in graphics in the IOMMU.</source>
+            <translation>Wild OS include la grafica integrata nell'IOMMU.</translation>
+        </message>
+        <message>
+            <source>Needs a restart. %1</source>
+            <translation>Richiede un riavvio. %1</translation>
+        </message>
+        <message>
+            <source>Automatic gives Windows a share of the %1 after this PC restarts.</source>
+            <translation>Automatico assegna a Windows una quota della %1 dopo il riavvio del PC.</translation>
+        </message>
+        <message>
+            <source>Automatic gives Windows a share of the %1.</source>
+            <translation>Automatico assegna a Windows una quota della %1.</translation>
+        </message>
+        <message>
+            <source>%1 isn't possible. %2</source>
+            <translation>Non è possibile: %1. %2</translation>
+        </message>
+        <message>
+            <source>None. Windows draws on the processor.</source>
+            <translation>Nessuno. Windows usa il processore per la grafica.</translation>
+        </message>
+        <message>
+            <source>Automatic gives Windows nothing on this PC. Choose "%1" instead.</source>
+            <translation>Automatico non dà nulla a Windows su questo PC. Scegli invece "%1".</translation>
         </message>
     </context>
     <context>

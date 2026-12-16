@@ -434,87 +434,171 @@
         </message>
         <message>
             <source>Windows</source>
-            <translation type="unfinished" />
+            <translation>Windows</translation>
         </message>
         <message>
             <source>The Windows on this PC is hibernated. Start it, choose Restart, then come back to use it here.</source>
-            <translation type="unfinished" />
+            <translation>De Windows op deze pc staat in de sluimerstand. Start het, kies Opnieuw opstarten en kom dan terug om het hier te gebruiken.</translation>
         </message>
         <message>
             <source>The Windows on this PC is Windows Home, which can't show its apps here. A new copy can.</source>
-            <translation type="unfinished" />
+            <translation>De Windows op deze pc is Windows Home, dat zijn apps hier niet kan tonen. Een nieuwe kopie kan dat wel.</translation>
         </message>
         <message>
             <source>Your apps, files and settings, as they are. Its drive is Windows' own while Windows runs, and comes back to Wild OS when it shuts down.</source>
-            <translation type="unfinished" />
+            <translation>Je apps, bestanden en instellingen, zoals ze zijn. De schijf is van Windows zolang Windows draait, en gaat terug naar Wild OS als het wordt afgesloten.</translation>
         </message>
         <message>
             <source>A new copy just for Windows mode. Or use the Windows on this PC, with your apps and settings.</source>
-            <translation type="unfinished" />
+            <translation>Een nieuwe kopie alleen voor Windows-modus. Of gebruik de Windows op deze pc, met je apps en instellingen.</translation>
         </message>
         <message>
             <source>A new copy</source>
-            <translation type="unfinished" />
+            <translation>Een nieuwe kopie</translation>
         </message>
         <message>
             <source>The Windows on this PC</source>
-            <translation type="unfinished" />
+            <translation>De Windows op deze pc</translation>
         </message>
         <message>
             <source>Your Windows account</source>
-            <translation type="unfinished" />
+            <translation>Je Windows-account</translation>
         </message>
         <message>
             <source>Windows apps open as this account</source>
-            <translation type="unfinished" />
+            <translation>Windows-apps openen als dit account</translation>
         </message>
         <message>
             <source>Password for %1</source>
-            <translation type="unfinished" />
+            <translation>Wachtwoord voor %1</translation>
         </message>
         <message>
             <source>Windows password</source>
-            <translation type="unfinished" />
+            <translation>Windows-wachtwoord</translation>
         </message>
         <message>
             <source>Intel built-in graphics</source>
-            <translation type="unfinished" />
+            <translation>ingebouwde Intel-graphics</translation>
         </message>
         <message>
             <source>graphics card</source>
-            <translation type="unfinished" />
+            <translation>videokaart</translation>
         </message>
         <message>
             <source>Graphics for Windows</source>
-            <translation type="unfinished" />
+            <translation>Graphics voor Windows</translation>
         </message>
         <message>
             <source>Windows draws on the processor, as without a graphics device.</source>
-            <translation type="unfinished" />
+            <translation>Windows tekent op de processor, zoals zonder grafisch apparaat.</translation>
         </message>
         <message>
             <source>Faster for 3D and design apps. Wild OS can't use that graphics device while Windows has it, and Windows shuts down instead of saving to disk.</source>
-            <translation type="unfinished" />
+            <translation>Sneller voor 3D- en ontwerpapps. Wild OS kan dat grafische apparaat niet gebruiken zolang Windows het heeft, en Windows wordt afgesloten in plaats van op schijf op te slaan.</translation>
         </message>
         <message>
             <source>Windows gets a share of the built-in graphics, for smoother apps at almost no cost to Wild OS.</source>
-            <translation type="unfinished" />
-        </message>
-        <message>
-            <source>Nothing is shared automatically on this PC. Choose a graphics device Wild OS isn't using to give it to Windows.</source>
-            <translation type="unfinished" />
+            <translation>Windows krijgt een deel van de ingebouwde graphics, voor soepelere apps vrijwel zonder kosten voor Wild OS.</translation>
         </message>
         <message>
             <source>Give Windows the %1</source>
-            <translation type="unfinished" />
+            <translation>Geef Windows de %1</translation>
         </message>
         <message>
             <source>Your Microsoft account's password, not your PIN. Leave it empty if Windows signs you in without one. Windows mode never changes it.</source>
-            <translation type="unfinished" />
+            <translation>Het wachtwoord van je Microsoft-account, niet je PIN. Laat het leeg als Windows je zonder wachtwoord aanmeldt. Windows-modus wijzigt het nooit.</translation>
         </message>
         <message>
             <source>The one you sign in to Windows with. Leave it empty if Windows signs you in without one. Windows mode never changes it.</source>
-            <translation type="unfinished" />
+            <translation>Het wachtwoord waarmee je je bij Windows aanmeldt. Laat het leeg als Windows je zonder wachtwoord aanmeldt. Windows-modus wijzigt het nooit.</translation>
+        </message>
+        <message>
+            <source>None</source>
+            <translation>Geen</translation>
+        </message>
+        <message>
+            <source>Give Windows a share of the %1</source>
+            <translation>Geef Windows een deel van de %1</translation>
+        </message>
+        <message>
+            <source>%1 (needs a restart)</source>
+            <translation>%1 (herstart nodig)</translation>
+        </message>
+        <message>
+            <source>%1 (not available)</source>
+            <translation>%1 (niet beschikbaar)</translation>
+        </message>
+        <message>
+            <source>It shows your screens.</source>
+            <translation>Het toont je schermen.</translation>
+        </message>
+        <message>
+            <source>This PC starts up on it.</source>
+            <translation>Deze pc start ermee op.</translation>
+        </message>
+        <message>
+            <source>Wild OS needs it, as this PC has no other graphics.</source>
+            <translation>Wild OS heeft het nodig, omdat deze pc geen andere graphics heeft.</translation>
+        </message>
+        <message>
+            <source>It shares its IOMMU group with other devices.</source>
+            <translation>Het deelt zijn IOMMU-groep met andere apparaten.</translation>
+        </message>
+        <message>
+            <source>This PC needs 15 GB of memory or more.</source>
+            <translation>Deze pc heeft 15 GB geheugen of meer nodig.</translation>
+        </message>
+        <message>
+            <source>The IOMMU is off in this PC's firmware settings.</source>
+            <translation>IOMMU staat uit in de firmware-instellingen van deze pc.</translation>
+        </message>
+        <message>
+            <source>This generation of Intel graphics can't keep a share apart from Wild OS.</source>
+            <translation>Deze generatie Intel-graphics kan een deel niet gescheiden houden van Wild OS.</translation>
+        </message>
+        <message>
+            <source>This graphics can't be split into shares.</source>
+            <translation>Deze graphics kunnen niet in delen worden gesplitst.</translation>
+        </message>
+        <message>
+            <source>It stopped working properly with Windows before.</source>
+            <translation>Het werkte eerder niet goed meer met Windows.</translation>
+        </message>
+        <message>
+            <source>It isn't on this PC now.</source>
+            <translation>Het zit nu niet in deze pc.</translation>
+        </message>
+        <message>
+            <source>Intel graphics switches to its newer driver.</source>
+            <translation>Intel-graphics schakelt over op het nieuwere stuurprogramma.</translation>
+        </message>
+        <message>
+            <source>Wild OS includes the built-in graphics in the IOMMU.</source>
+            <translation>Wild OS neemt de ingebouwde graphics op in de IOMMU.</translation>
+        </message>
+        <message>
+            <source>Needs a restart. %1</source>
+            <translation>Herstart nodig. %1</translation>
+        </message>
+        <message>
+            <source>%1 isn't possible. %2</source>
+            <translation>Niet mogelijk: %1. %2</translation>
+        </message>
+        <message>
+            <source>Automatic gives Windows a share of the %1 after this PC restarts.</source>
+            <translation>Automatisch geeft Windows een deel van de %1 nadat deze pc opnieuw is opgestart.</translation>
+        </message>
+        <message>
+            <source>Automatic gives Windows a share of the %1.</source>
+            <translation>Automatisch geeft Windows een deel van de %1.</translation>
+        </message>
+        <message>
+            <source>This PC has no graphics Windows can share, so Windows draws on the processor.</source>
+            <translation>Deze pc heeft geen graphics die Windows kan delen, dus Windows tekent op de processor.</translation>
+        </message>
+        <message>
+            <source>Automatic gives Windows nothing on this PC. Choose "%1" instead.</source>
+            <translation>Automatisch geeft Windows niets op deze pc. Kies in plaats daarvan "%1".</translation>
         </message>
     </context>
     <context>
@@ -1466,6 +1550,14 @@
         <message>
             <source>Installing now. Word and the others appear in Start when it's done.</source>
             <translation>Wordt nu geïnstalleerd. Word en de andere verschijnen in Start zodra het klaar is.</translation>
+        </message>
+        <message>
+            <source>Some of the parts Windows mode runs on can't be installed on this PC. Send it with Report a problem so we can put it right.</source>
+            <translation>Sommige onderdelen waar Windows-modus op draait, kunnen niet op deze pc worden geïnstalleerd. Stuur het in met Een probleem melden, zodat we het kunnen oplossen.</translation>
+        </message>
+        <message>
+            <source>Checking it against Microsoft's signature, %1%</source>
+            <translation>Controleren aan de hand van de handtekening van Microsoft, %1%</translation>
         </message>
     </context>
 </TS>

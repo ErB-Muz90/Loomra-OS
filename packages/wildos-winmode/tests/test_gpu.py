@@ -21,6 +21,15 @@ TOWER = [
     card("0000:01:00.0", "10de:2204", driver="nvidia", boot=True, screens=True, group=["0000:01:00.0", "0000:01:00.1"]),
 ]
 LUNAR = [card("0000:00:02.0", "8086:64a0", driver="xe", boot=True, screens=True, slices=2)]
+# An Alder Lake-S desktop with an RTX 3090 on the screens, in Standard mode
+# (intel_iommu=on,igfx_off): the built-in graphics has no IOMMU group and
+# runs on i915.
+DESK = [
+    card("0000:00:02.0", "8086:4680", group=[], slices=7),
+    card("0000:01:00.0", "10de:2204", driver="nvidia", boot=True, screens=True, group=["0000:01:00.0", "0000:01:00.1"]),
+]
+# A chip that slices safely but that i915 runs (Panther Lake stands in).
+NEWER_ON_I915 = [card("0000:00:02.0", "8086:b080", driver="i915", boot=True, screens=True, slices=7)]
 
 
 class Choose(unittest.TestCase):
@@ -68,6 +77,68 @@ class Choose(unittest.TestCase):
     def test_off_and_no_iommu(self):
         self.assertEqual(gpu.choose(LUNAR, {"mode": "off"}, 16 * GB)["route"], "none")
         self.assertEqual(gpu.choose(LUNAR, None, 16 * GB, iommu=False)["route"], "none")
+
+
+class Options(unittest.TestCase):
+    """Every choice Settings lists, with its state."""
+
+    def states(self, found, memory=62 * GB, iommu=True, igfx=True, blocked=()):
+        return {(o["route"], o["address"]): (o["status"], o["reason"] or o["needs"])
+                for o in gpu.options(found, memory, iommu, igfx, blocked)}
+
+    def test_desk_in_standard_mode(self):
+        self.assertEqual(self.states(DESK, igfx=False), {
+            ("slice", "0000:00:02.0"): ("unavailable", "generation"),
+            ("spare", "0000:00:02.0"): ("restart", ["iommu"]),
+            ("spare", "0000:01:00.0"): ("unavailable", "screens"),
+        })
+
+    def test_desk_after_the_restart(self):
+        after = [dict(DESK[0], group=["0000:00:02.0"]), DESK[1]]
+        self.assertEqual(self.states(after)[("spare", "0000:00:02.0")], ("ready", []))
+
+    def test_desk_automatic_gives_nothing(self):
+        r = gpu.choose(DESK, {"mode": "auto"}, 62 * GB, igfx=False)
+        self.assertEqual((r["route"], r["spare"]), ("none", ["0000:00:02.0"]))
+
+    def test_desk_spare_chosen_waits_for_the_restart(self):
+        r = gpu.choose(DESK, {"mode": "spare", "device": "0000:00:02.0"}, 62 * GB, igfx=False)
+        self.assertEqual((r["route"], r["restart"], r["needs"]), ("spare", True, ["iommu"]))
+
+    def test_desk_slice_and_screen_card_refused(self):
+        for setting in ({"mode": "slice", "device": "0000:00:02.0"}, {"mode": "spare", "device": "0000:01:00.0"}):
+            self.assertEqual(gpu.choose(DESK, setting, 62 * GB, igfx=False)["route"], "none")
+
+    def test_driver_switch_needs_a_restart(self):
+        self.assertEqual(self.states(NEWER_ON_I915, igfx=False)[("slice", "0000:00:02.0")], ("restart", ["iommu", "driver"]))
+        r = gpu.choose(NEWER_ON_I915, {"mode": "slice", "device": "0000:00:02.0"}, 16 * GB)
+        self.assertEqual((r["route"], r["restart"], r["needs"]), ("slice", True, ["driver"]))
+
+    def test_automatic_never_switches_drivers(self):
+        self.assertEqual(gpu.choose(NEWER_ON_I915, None, 16 * GB)["route"], "none")
+
+    def test_slice_ready_on_xe(self):
+        self.assertEqual(self.states(LUNAR)[("slice", "0000:00:02.0")], ("ready", []))
+        r = gpu.choose(LUNAR, {"mode": "slice", "device": "0000:00:02.0"}, 16 * GB)
+        self.assertEqual((r["route"], r["restart"]), ("slice", False))
+
+    def test_unavailable_reasons(self):
+        self.assertEqual(self.states(LUNAR)[("spare", "0000:00:02.0")], ("unavailable", "only-one"))
+        self.assertEqual(self.states(LUNAR, blocked={"8086:64a0"})[("slice", "0000:00:02.0")], ("unavailable", "faulted"))
+        self.assertEqual(self.states(LUNAR, iommu=False)[("slice", "0000:00:02.0")], ("unavailable", "firmware"))
+        self.assertEqual(self.states(TOWER, memory=8 * GB)[("spare", "0000:00:02.0")], ("unavailable", "memory"))
+        shared = [TOWER[1], card("0000:00:02.0", "8086:4680", group=["0000:00:02.0", "0000:00:14.0"])]
+        self.assertEqual(self.states(shared)[("spare", "0000:00:02.0")], ("unavailable", "group"))
+        headless = [card("0000:00:02.0", "8086:3e92", screens=False, boot=True), TOWER[1]]
+        self.assertEqual(self.states(headless)[("spare", "0000:00:02.0")], ("unavailable", "boot"))
+        self.assertEqual(self.states(headless)[("slice", "0000:00:02.0")], ("unavailable", "no-slices"))
+
+    def test_alder_and_raptor_lake_are_blocked(self):
+        for ident in ("8086:4680", "8086:a780", "8086:46a6", "8086:a7a0", "8086:46d1"):
+            self.assertIn(ident, gpu.SLICE_BLOCKED)
+
+    def test_xe_force_lines(self):
+        self.assertEqual(gpu.xe_force("8086:b080"), "options xe force_probe=b080\noptions i915 force_probe=!b080\n")
 
 
 class Names(unittest.TestCase):
@@ -125,6 +196,12 @@ class Definition(unittest.TestCase):
         self.assertEqual(gpu.with_devices(with_one, ["0000:00:02.1"]), with_one)
         self.assertEqual(gpu.held_devices(gpu.with_devices(with_one, [])), [])
 
+    def test_built_in_graphics_without_a_rom(self):
+        igd, card3090 = gpu.hostdev_xml(["0000:00:02.0", "0000:01:00.0"])
+        self.assertIn("<rom bar='off'/>", igd)
+        self.assertNotIn("rom", card3090)
+        self.assertEqual(gpu.held_devices(gpu.with_devices("<devices>\n</devices>", ["0000:00:02.0"])), ["0000:00:02.0"])
+
     def test_libvirt_form_is_read(self):
         xml = ("<hostdev mode='subsystem' type='pci' managed='no'>\n  <driver name='vfio'/>\n  <source>\n"
                "    <address domain='0x0000' bus='0x00' slot='0x02' function='0x1'/>\n  </source>\n  "
@@ -153,7 +230,8 @@ class Service(unittest.TestCase):
         from types import SimpleNamespace
         logs = []
         return SimpleNamespace(state=state or {}, domain="w", save_state=lambda: None, changed=lambda: logs.append("changed"),
-                               boot_line_for=lambda route: logs.append(("boot", route["route"]))), logs
+                               boot_line_for=lambda route: logs.append(("boot", route["route"])),
+                               driver_for=lambda route, found: logs.append(("driver", route["route"]))), logs
 
     def test_slice_prepared_and_defined(self):
         from unittest import mock
@@ -196,6 +274,38 @@ class Service(unittest.TestCase):
             system.Service.watch_graphics(s)
         self.assertIn("8086:9a49", s.state["gpu_blocked"])
         self.assertTrue(s.state["restart_pending"])
+
+    def test_driver_switch_written_kept_and_taken_away(self):
+        from types import SimpleNamespace
+        from unittest import mock
+        from winmode import system
+        path = os.path.join(tempfile.mkdtemp(), "xe.conf")
+        s = SimpleNamespace()
+        slice_route = {"route": "slice", "device": "0000:00:02.0", "needs": ["driver"]}
+        on_xe = [dict(NEWER_ON_I915[0], driver="xe")]
+        with mock.patch.object(system, "GPU_DRIVER_FILE", path), mock.patch.object(system.shutil, "which", lambda c: None):
+            system.Service.driver_for(s, slice_route, NEWER_ON_I915)
+            with open(path) as f:
+                self.assertIn("options xe force_probe=b080", f.read())
+            system.Service.driver_for(s, dict(slice_route, needs=[]), on_xe)
+            self.assertTrue(os.path.exists(path))
+            system.Service.driver_for(s, {"route": "none", "device": None, "needs": []}, on_xe)
+            self.assertFalse(os.path.exists(path))
+
+    def test_status_lists_every_choice(self):
+        from types import SimpleNamespace
+        from unittest import mock
+        from winmode import system
+        s = SimpleNamespace(state={"graphics": {"mode": "auto"}})
+        with mock.patch.object(system.gpu, "adapters", lambda: DESK), \
+                mock.patch.object(system.gpu, "iommu_on", lambda: True), \
+                mock.patch.object(system.gpu, "igfx_translated", lambda: False), \
+                mock.patch.object(system.gpu, "name", lambda a: a["address"]), \
+                mock.patch.object(system.hostinfo, "meminfo", lambda: (8 * GB, 62 * GB)):
+            out = system.Service.gpu_status(s)
+        self.assertEqual([(o["route"], o["status"]) for o in out["options"]],
+                         [("slice", "unavailable"), ("spare", "restart"), ("spare", "unavailable")])
+        self.assertEqual((out["auto"]["route"], out["auto"]["suggest"]), ("none", "spare:0000:00:02.0"))
 
     def test_no_save_to_disk_while_holding_a_device(self):
         from types import SimpleNamespace

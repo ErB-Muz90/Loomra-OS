@@ -22654,14 +22654,6 @@
             <translation>Windows க்கான வரைகலை</translation>
         </message>
         <message>
-            <source>Off. Windows draws on the processor.</source>
-            <translation>முடக்கத்தில். Windows செயலியைக் கொண்டு வரைகிறது.</translation>
-        </message>
-        <message>
-            <source>Windows gets it after this PC restarts.</source>
-            <translation>இந்தக் கணினி மறுதொடக்கம் செய்த பிறகு Windows இதைப் பெறும்.</translation>
-        </message>
-        <message>
             <source>Windows has a share of the built-in graphics.</source>
             <translation>உள்ளமைந்த வரைகலையில் ஒரு பங்கு Windows இடம் உள்ளது.</translation>
         </message>
@@ -22678,16 +22670,100 @@
             <translation>எந்த Windows பயன்பாடும் திறந்திருக்காதபோது, அடுத்த முறை தொடங்கும்போது Windows %1 ஐப் பெறும்.</translation>
         </message>
         <message>
-            <source>Nothing is shared automatically on this PC. Choose a graphics device Wild OS isn't using to give it to Windows.</source>
-            <translation>இந்தக் கணினியில் எதுவும் தானாகப் பகிரப்படுவதில்லை. Windows க்குக் கொடுக்க, Wild OS பயன்படுத்தாத வரைகலைச் சாதனத்தைத் தேர்ந்தெடுக்கவும்.</translation>
-        </message>
-        <message>
             <source>This PC has no graphics Windows can share, so Windows draws on the processor.</source>
             <translation>இந்தக் கணினியில் Windows பகிரக்கூடிய வரைகலை இல்லை, எனவே Windows செயலியைக் கொண்டு வரைகிறது.</translation>
         </message>
         <message>
             <source>Give Windows the %1</source>
             <translation>Windows க்கு %1 ஐக் கொடு</translation>
+        </message>
+        <message>
+            <source>None</source>
+            <translation>எதுவுமில்லை</translation>
+        </message>
+        <message>
+            <source>Give Windows a share of the %1</source>
+            <translation>Windows க்கு %1 இல் ஒரு பங்கைக் கொடு</translation>
+        </message>
+        <message>
+            <source>%1 (needs a restart)</source>
+            <translation>%1 (மறுதொடக்கம் தேவை)</translation>
+        </message>
+        <message>
+            <source>%1 (not available)</source>
+            <translation>%1 (கிடைக்கவில்லை)</translation>
+        </message>
+        <message>
+            <source>It shows your screens.</source>
+            <translation>அது உங்கள் திரைகளைக் காட்டுகிறது.</translation>
+        </message>
+        <message>
+            <source>This PC starts up on it.</source>
+            <translation>இந்தக் கணினி இதைக் கொண்டு தொடங்குகிறது.</translation>
+        </message>
+        <message>
+            <source>Wild OS needs it, as this PC has no other graphics.</source>
+            <translation>இந்தக் கணினியில் வேறு வரைகலை இல்லாததால், Wild OS க்கு இது தேவை.</translation>
+        </message>
+        <message>
+            <source>It shares its IOMMU group with other devices.</source>
+            <translation>அது தன் IOMMU குழுவை மற்ற சாதனங்களுடன் பகிர்கிறது.</translation>
+        </message>
+        <message>
+            <source>This PC needs 15 GB of memory or more.</source>
+            <translation>இந்தக் கணினிக்கு 15 GB அல்லது அதற்கு மேல் நினைவகம் தேவை.</translation>
+        </message>
+        <message>
+            <source>The IOMMU is off in this PC's firmware settings.</source>
+            <translation>இந்தக் கணினியின் நிலைபொருள் அமைப்புகளில் IOMMU முடக்கப்பட்டுள்ளது.</translation>
+        </message>
+        <message>
+            <source>This generation of Intel graphics can't keep a share apart from Wild OS.</source>
+            <translation>இந்தத் தலைமுறை Intel வரைகலையால் ஒரு பங்கை Wild OS இலிருந்து தனியாக வைத்திருக்க முடியாது.</translation>
+        </message>
+        <message>
+            <source>This graphics can't be split into shares.</source>
+            <translation>இந்த வரைகலையைப் பங்குகளாகப் பிரிக்க முடியாது.</translation>
+        </message>
+        <message>
+            <source>It stopped working properly with Windows before.</source>
+            <translation>அது முன்பு Windows உடன் சரியாக வேலை செய்வதை நிறுத்தியது.</translation>
+        </message>
+        <message>
+            <source>It isn't on this PC now.</source>
+            <translation>அது இப்போது இந்தக் கணினியில் இல்லை.</translation>
+        </message>
+        <message>
+            <source>Intel graphics switches to its newer driver.</source>
+            <translation>Intel வரைகலை அதன் புதிய இயக்கிக்கு மாறுகிறது.</translation>
+        </message>
+        <message>
+            <source>Wild OS includes the built-in graphics in the IOMMU.</source>
+            <translation>Wild OS உள்ளமைந்த வரைகலையை IOMMU இல் சேர்க்கிறது.</translation>
+        </message>
+        <message>
+            <source>Needs a restart. %1</source>
+            <translation>மறுதொடக்கம் தேவை. %1</translation>
+        </message>
+        <message>
+            <source>Automatic gives Windows a share of the %1 after this PC restarts.</source>
+            <translation>இந்தக் கணினி மறுதொடக்கம் ஆன பிறகு, தானியங்கி Windows க்கு %1 இல் ஒரு பங்கைத் தருகிறது.</translation>
+        </message>
+        <message>
+            <source>Automatic gives Windows a share of the %1.</source>
+            <translation>தானியங்கி Windows க்கு %1 இல் ஒரு பங்கைத் தருகிறது.</translation>
+        </message>
+        <message>
+            <source>%1 isn't possible. %2</source>
+            <translation>%1 சாத்தியமில்லை. %2</translation>
+        </message>
+        <message>
+            <source>None. Windows draws on the processor.</source>
+            <translation>எதுவுமில்லை. Windows செயலியைக் கொண்டு வரைகிறது.</translation>
+        </message>
+        <message>
+            <source>Automatic gives Windows nothing on this PC. Choose "%1" instead.</source>
+            <translation>தானியங்கி இந்த கணினியில் Windows-க்கு எதையும் தராது. அதற்குப் பதிலாக "%1" என்பதைத் தேர்வுசெய்யவும்.</translation>
         </message>
     </context>
     <context>

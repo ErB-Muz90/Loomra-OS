@@ -28,12 +28,21 @@ import subprocess
 PCI = "/sys/bus/pci/devices"
 
 # Intel graphics whose slices aren't kept apart from Wild OS's own work:
-# Tiger Lake, Rocket Lake and DG1.
+# every chip with the Xe-LP graphics of Tiger Lake. Rocket Lake, Alder Lake
+# (S, P and N), Raptor Lake and DG1 have the same graphics and, in the
+# kernel's xe driver (xe_pci.c, 7.3), the same code path as the Tiger Lake
+# that leaked, which xe still only runs when forced (require_force_probe).
 SLICE_BLOCKED = {
-    "8086:9a40", "8086:9a49", "8086:9a59", "8086:9a60", "8086:9a68", "8086:9a70", "8086:9a78",
-    "8086:9ac0", "8086:9ac9", "8086:9ad9", "8086:9af8",
-    "8086:4c8a", "8086:4c8b", "8086:4c8c", "8086:4c90", "8086:4c9a",
-    "8086:4905", "8086:4906", "8086:4907", "8086:4908",
+    "8086:" + d for d in (
+        "9a40 9a49 9a59 9a60 9a68 9a70 9a78 9ac0 9ac9 9ad9 9af8 "  # Tiger Lake
+        "4c80 4c8a 4c8b 4c8c 4c90 4c9a "  # Rocket Lake
+        "4680 4682 4688 468a 468b 4690 4692 4693 "  # Alder Lake-S
+        "a780 a781 a782 a783 a788 a789 a78a a78b "  # Raptor Lake-S
+        "4626 4628 462a 46a0 46a1 46a2 46a3 46a6 46a8 46aa 46b0 46b1 46b2 46b3 46c0 46c1 46c2 46c3 "  # Alder Lake-P
+        "a720 a7a0 a7a8 a7aa a7ab a721 a7a1 a7a9 a7ac a7ad "  # Raptor Lake-P and U
+        "46d0 46d1 46d2 46d3 46d4 "  # Alder Lake-N
+        "4905 4906 4907 4908 4909"  # DG1
+    ).split()
 }
 # The slice handed to Windows, of the built-in graphics at 00:02.0.
 SLICES = 1
@@ -147,50 +156,126 @@ def _same_card(addr, other):
     return addr.rsplit(".", 1)[0] == other.rsplit(".", 1)[0]
 
 
-def spare_candidates(found, memory_bytes):
-    """Devices Wild OS could give away: no screen on them, not the one the
-    PC started on, alone in their IOMMU group apart from their own other
+def _builtin(adapter):
+    return adapter["id"].startswith("8086:") and adapter["address"].startswith("0000:00:02.")
+
+
+def _option(adapter, route, reason=None, needs=()):
+    """One choice for Settings: ready, possible after a restart (needs says
+    which change: "iommu" to bring the built-in graphics under the IOMMU,
+    "driver" to run it on xe), or unavailable for a reason Settings words:
+    faulted, generation, no-slices, firmware, only-one, screens, boot,
+    memory or group."""
+    status = "unavailable" if reason else "restart" if needs else "ready"
+    return {"address": adapter["address"], "id": adapter["id"], "route": route, "status": status,
+            "reason": reason, "needs": list(needs)}
+
+
+def slice_option(adapter, iommu=True, igfx=True, blocked=()):
+    if adapter["id"] in blocked:
+        return _option(adapter, "slice", "faulted")
+    if adapter["id"] in SLICE_BLOCKED:
+        return _option(adapter, "slice", "generation")
+    if adapter["slices"] <= 0:
+        return _option(adapter, "slice", "no-slices")
+    if not iommu:
+        return _option(adapter, "slice", "firmware")
+    needs = (["iommu"] if not igfx and _builtin(adapter) else []) + (["driver"] if adapter["driver"] != "xe" else [])
+    return _option(adapter, "slice", needs=needs)
+
+
+def spare_option(adapter, found, memory_bytes, iommu=True, igfx=True, blocked=()):
+    """A whole device for Windows: no screen on it, not the one the PC
+    started on, alone in its IOMMU group apart from its own other
     functions, with another display device left for Wild OS."""
-    if len(found) < 2 or memory_bytes < SPARE_MIN_BYTES:
-        return []
-    return [a for a in found
-            if not a["screens"] and not a["boot"] and a["group"]
-            and all(_same_card(a["address"], m) for m in a["group"])]
+    if len(found) < 2:
+        return _option(adapter, "spare", "only-one")
+    if adapter["screens"]:
+        return _option(adapter, "spare", "screens")
+    if adapter["boot"]:
+        return _option(adapter, "spare", "boot")
+    if adapter["id"] in blocked:
+        return _option(adapter, "spare", "faulted")
+    if memory_bytes < SPARE_MIN_BYTES:
+        return _option(adapter, "spare", "memory")
+    if not iommu:
+        return _option(adapter, "spare", "firmware")
+    if _builtin(adapter) and not igfx:
+        # Standard's igfx_off leaves the built-in graphics out of the IOMMU,
+        # so it has no group of its own until the PC restarts without it.
+        return _option(adapter, "spare", needs=["iommu"])
+    if not adapter["group"]:
+        return _option(adapter, "spare", "group")
+    if not all(_same_card(adapter["address"], m) for m in adapter["group"]):
+        return _option(adapter, "spare", "group")
+    return _option(adapter, "spare")
+
+
+def options(found, memory_bytes, iommu=True, igfx=True, blocked=()):
+    """Every way this PC could give Windows graphics, each with its state:
+    a slice of Intel's built-in graphics, then each whole device."""
+    out = []
+    for a in found:
+        if _sliceable(a):
+            out.append(slice_option(a, iommu, igfx, blocked))
+        out.append(spare_option(a, found, memory_bytes, iommu, igfx, blocked))
+    return out
+
+
+def spare_candidates(found, memory_bytes, igfx=True):
+    """Devices Wild OS could give away, now or after a restart."""
+    return [a for a in found if spare_option(a, found, memory_bytes, True, igfx)["status"] != "unavailable"]
+
+
+def _sliceable(adapter):
+    """Intel graphics that may make slices: the built-in graphics always
+    get the choice shown, a card only when it can make them."""
+    return _builtin(adapter) or (adapter["id"].startswith("8086:") and adapter["slices"] > 0)
 
 
 def slice_candidate(found, blocked=()):
+    """The slice Automatic takes: one that needs no driver switch."""
     for a in found:
-        if (a["id"].startswith("8086:") and a["slices"] > 0 and a["driver"] == "xe"
-                and a["id"] not in SLICE_BLOCKED and a["id"] not in blocked):
+        if _sliceable(a) and slice_option(a, True, True, blocked)["status"] == "ready":
             return a
     return None
 
 
 def choose(found, setting, memory_bytes, iommu=True, igfx=True, blocked=()):
     """What Windows gets: {"route": "spare"|"slice"|"none", "device",
-    "why", "restart" (the PC must restart first), "spare": [addresses]}.
-    setting is the person's: {"mode": "auto"|"off"|"spare", "device"}."""
+    "why", "restart" (the PC must restart first), "needs" (what changes
+    for that restart), "spare": [addresses]}. setting is the person's:
+    {"mode": "auto"|"off"|"spare"|"slice", "device"}."""
     mode = (setting or {}).get("mode", "auto")
-    spares = [a["address"] for a in spare_candidates(found, memory_bytes) if a["id"] not in blocked]
-    base = {"route": "none", "device": None, "restart": False, "spare": spares}
+    opts = options(found, memory_bytes, True, igfx, blocked)
+    spares = [o["address"] for o in opts if o["route"] == "spare" and o["status"] != "unavailable"]
+    base = {"route": "none", "device": None, "restart": False, "needs": [], "spare": spares}
     if mode == "off":
         return dict(base, why="turned off")
     if not iommu:
         return dict(base, why="this PC's firmware has the IOMMU switched off")
-    if mode == "spare":
+    if mode in ("spare", "slice"):
         want = (setting or {}).get("device")
-        match = next((a for a in found if a["address"] == want), None)
-        if not match or want not in spares:
+        match = next((o for o in opts if o["route"] == mode and o["address"] == want), None)
+        if not match or match["status"] == "unavailable":
             return dict(base, why="that graphics device can't be given to Windows on this PC")
-        builtin = match["id"].startswith("8086:") and match["address"].startswith("0000:00:02.")
-        return dict(base, route="spare", device=want, restart=builtin and not igfx,
-                    why="the spare graphics device")
+        return dict(base, route=mode, device=want, restart=match["status"] == "restart", needs=match["needs"],
+                    why="the spare graphics device" if mode == "spare" else "a slice of the built-in graphics")
     cand = slice_candidate(found, blocked)
     if cand:
-        return dict(base, route="slice", device=cand["address"], restart=not igfx, why="a slice of the built-in graphics")
+        later = not igfx and _builtin(cand)
+        return dict(base, route="slice", device=cand["address"], restart=later, needs=["iommu"] if later else [],
+                    why="a slice of the built-in graphics")
     if any(a["id"] in SLICE_BLOCKED for a in found):
         return dict(base, why="this generation of Intel graphics can't keep a slice apart from Wild OS")
     return dict(base, why="no graphics device on this PC can be shared with Windows")
+
+
+def xe_force(ident):
+    """modprobe.d lines that run a device on xe instead of i915, which this
+    kernel's xe only does when asked (require_force_probe)."""
+    dev = ident.split(":")[-1]
+    return f"options xe force_probe={dev}\noptions i915 force_probe=!{dev}\n"
 
 
 def slice_address(parent, root=PCI):
@@ -254,15 +339,22 @@ def _write(path, value):
 
 
 def hostdev_xml(addresses):
+    """Each device as libvirt hands it through. Intel's built-in graphics
+    (or a slice of it) goes in Universal Pass-Through mode, the only one a
+    q35 virtual PC with Windows mode's own screen allows: beside the
+    virtual display, behind a PCIe port, without a ROM. On a UEFI PC the
+    built-in graphics has no ROM to read, and QEMU only wants one for the
+    legacy mode of an i440fx PC."""
     out = []
     for addr in addresses:
         m = re.match(r"([0-9a-f]{4}):([0-9a-f]{2}):([0-9a-f]{2})\.([0-7])$", addr)
         if not m:
             continue
         dom, bus, slot, fn = m.groups()
+        rom = "      <rom bar='off'/>\n" if addr.startswith("0000:00:02.") else ""
         out.append(f"<hostdev mode='subsystem' type='pci' managed='no'>\n"
                    f"      <source>\n        <address domain='0x{dom}' bus='0x{bus}' slot='0x{slot}' function='0x{fn}'/>\n"
-                   f"      </source>\n    </hostdev>")
+                   f"      </source>\n{rom}    </hostdev>")
     return out
 
 

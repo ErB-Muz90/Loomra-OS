@@ -22654,14 +22654,6 @@
             <translation>Graphics para sa Windows</translation>
         </message>
         <message>
-            <source>Off. Windows draws on the processor.</source>
-            <translation>Naka-off. Ginagamit ng Windows ang processor para mag-drawing.</translation>
-        </message>
-        <message>
-            <source>Windows gets it after this PC restarts.</source>
-            <translation>Makukuha ito ng Windows pagkatapos mag-restart ng PC na ito.</translation>
-        </message>
-        <message>
             <source>Windows has a share of the built-in graphics.</source>
             <translation>May bahagi ang Windows sa built-in graphics.</translation>
         </message>
@@ -22678,16 +22670,100 @@
             <translation>Makukuha ng Windows ang %1 sa susunod na pagsisimula nito, kapag wala nang nakabukas na Windows app.</translation>
         </message>
         <message>
-            <source>Nothing is shared automatically on this PC. Choose a graphics device Wild OS isn't using to give it to Windows.</source>
-            <translation>Walang kusang ibinabahagi sa PC na ito. Pumili ng graphics device na hindi ginagamit ng Wild OS para ibigay ito sa Windows.</translation>
-        </message>
-        <message>
             <source>This PC has no graphics Windows can share, so Windows draws on the processor.</source>
             <translation>Walang graphics ang PC na ito na maibabahagi ng Windows, kaya ginagamit ng Windows ang processor para mag-drawing.</translation>
         </message>
         <message>
             <source>Give Windows the %1</source>
             <translation>Ibigay sa Windows ang %1</translation>
+        </message>
+        <message>
+            <source>None</source>
+            <translation>Wala</translation>
+        </message>
+        <message>
+            <source>Give Windows a share of the %1</source>
+            <translation>Bigyan ang Windows ng bahagi ng %1</translation>
+        </message>
+        <message>
+            <source>%1 (needs a restart)</source>
+            <translation>%1 (kailangan ng restart)</translation>
+        </message>
+        <message>
+            <source>%1 (not available)</source>
+            <translation>%1 (hindi available)</translation>
+        </message>
+        <message>
+            <source>It shows your screens.</source>
+            <translation>Ito ang nagpapakita ng mga screen mo.</translation>
+        </message>
+        <message>
+            <source>This PC starts up on it.</source>
+            <translation>Dito nagsisimula ang PC na ito.</translation>
+        </message>
+        <message>
+            <source>Wild OS needs it, as this PC has no other graphics.</source>
+            <translation>Kailangan ito ng Wild OS, dahil walang ibang graphics ang PC na ito.</translation>
+        </message>
+        <message>
+            <source>It shares its IOMMU group with other devices.</source>
+            <translation>Kahati nito sa IOMMU group ang ibang device.</translation>
+        </message>
+        <message>
+            <source>This PC needs 15 GB of memory or more.</source>
+            <translation>Kailangan ng PC na ito ng 15 GB na memory o higit pa.</translation>
+        </message>
+        <message>
+            <source>The IOMMU is off in this PC's firmware settings.</source>
+            <translation>Naka-off ang IOMMU sa mga setting ng firmware ng PC na ito.</translation>
+        </message>
+        <message>
+            <source>This generation of Intel graphics can't keep a share apart from Wild OS.</source>
+            <translation>Hindi kayang ihiwalay ng henerasyong ito ng Intel graphics ang isang bahagi mula sa Wild OS.</translation>
+        </message>
+        <message>
+            <source>This graphics can't be split into shares.</source>
+            <translation>Hindi mahahati sa mga bahagi ang graphics na ito.</translation>
+        </message>
+        <message>
+            <source>It stopped working properly with Windows before.</source>
+            <translation>Hindi na ito gumana nang maayos sa Windows dati.</translation>
+        </message>
+        <message>
+            <source>It isn't on this PC now.</source>
+            <translation>Wala ito sa PC na ito ngayon.</translation>
+        </message>
+        <message>
+            <source>Intel graphics switches to its newer driver.</source>
+            <translation>Lilipat ang Intel graphics sa mas bagong driver nito.</translation>
+        </message>
+        <message>
+            <source>Wild OS includes the built-in graphics in the IOMMU.</source>
+            <translation>Isinasama ng Wild OS ang built-in graphics sa IOMMU.</translation>
+        </message>
+        <message>
+            <source>Needs a restart. %1</source>
+            <translation>Kailangan ng restart. %1</translation>
+        </message>
+        <message>
+            <source>Automatic gives Windows a share of the %1 after this PC restarts.</source>
+            <translation>Pagkatapos mag-restart ng PC na ito, bibigyan ng Awtomatiko ang Windows ng bahagi ng %1.</translation>
+        </message>
+        <message>
+            <source>Automatic gives Windows a share of the %1.</source>
+            <translation>Binibigyan ng Awtomatiko ang Windows ng bahagi ng %1.</translation>
+        </message>
+        <message>
+            <source>%1 isn't possible. %2</source>
+            <translation>Hindi puwede: %1. %2</translation>
+        </message>
+        <message>
+            <source>None. Windows draws on the processor.</source>
+            <translation>Wala. Ginagamit ng Windows ang processor para mag-drawing.</translation>
+        </message>
+        <message>
+            <source>Automatic gives Windows nothing on this PC. Choose "%1" instead.</source>
+            <translation>Walang ibinibigay ang Awtomatiko sa Windows sa PC na ito. Piliin ang "%1" sa halip.</translation>
         </message>
     </context>
     <context>

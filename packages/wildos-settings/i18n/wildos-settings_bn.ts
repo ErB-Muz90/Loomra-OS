@@ -22654,14 +22654,6 @@
             <translation>Windows-এর জন্য গ্রাফিক্স</translation>
         </message>
         <message>
-            <source>Off. Windows draws on the processor.</source>
-            <translation>বন্ধ। Windows প্রসেসর দিয়ে আঁকে।</translation>
-        </message>
-        <message>
-            <source>Windows gets it after this PC restarts.</source>
-            <translation>এই পিসি রিস্টার্ট হলে Windows এটি পাবে।</translation>
-        </message>
-        <message>
             <source>Windows has a share of the built-in graphics.</source>
             <translation>Windows বিল্ট-ইন গ্রাফিক্সের একটি অংশ পায়।</translation>
         </message>
@@ -22678,16 +22670,100 @@
             <translation>কোনো Windows অ্যাপ খোলা না থাকলে, পরেরবার চালু হওয়ার সময় Windows %1 পাবে।</translation>
         </message>
         <message>
-            <source>Nothing is shared automatically on this PC. Choose a graphics device Wild OS isn't using to give it to Windows.</source>
-            <translation>এই পিসিতে কিছুই স্বয়ংক্রিয়ভাবে শেয়ার হয় না। Windows-কে দিতে এমন একটি গ্রাফিক্স ডিভাইস বেছে নিন যা Wild OS ব্যবহার করছে না।</translation>
-        </message>
-        <message>
             <source>This PC has no graphics Windows can share, so Windows draws on the processor.</source>
             <translation>এই পিসিতে এমন কোনো গ্রাফিক্স নেই যা Windows শেয়ার করতে পারে, তাই Windows প্রসেসর দিয়ে আঁকে।</translation>
         </message>
         <message>
             <source>Give Windows the %1</source>
             <translation>Windows-কে %1 দিন</translation>
+        </message>
+        <message>
+            <source>None</source>
+            <translation>কিছু নয়</translation>
+        </message>
+        <message>
+            <source>Give Windows a share of the %1</source>
+            <translation>Windows-কে %1-এর একটি অংশ দিন</translation>
+        </message>
+        <message>
+            <source>%1 (needs a restart)</source>
+            <translation>%1 (রিস্টার্ট দরকার)</translation>
+        </message>
+        <message>
+            <source>%1 (not available)</source>
+            <translation>%1 (উপলভ্য নয়)</translation>
+        </message>
+        <message>
+            <source>It shows your screens.</source>
+            <translation>এটি আপনার স্ক্রিনগুলো দেখায়।</translation>
+        </message>
+        <message>
+            <source>This PC starts up on it.</source>
+            <translation>এই পিসি এটি দিয়েই চালু হয়।</translation>
+        </message>
+        <message>
+            <source>Wild OS needs it, as this PC has no other graphics.</source>
+            <translation>Wild OS-এর এটি দরকার, কারণ এই পিসিতে আর কোনো গ্রাফিক্স নেই।</translation>
+        </message>
+        <message>
+            <source>It shares its IOMMU group with other devices.</source>
+            <translation>এটি অন্য ডিভাইসের সঙ্গে নিজের IOMMU গ্রুপ শেয়ার করে।</translation>
+        </message>
+        <message>
+            <source>This PC needs 15 GB of memory or more.</source>
+            <translation>এই পিসিতে 15 GB বা তার বেশি মেমরি দরকার।</translation>
+        </message>
+        <message>
+            <source>The IOMMU is off in this PC's firmware settings.</source>
+            <translation>এই পিসির ফার্মওয়্যার সেটিংসে IOMMU বন্ধ আছে।</translation>
+        </message>
+        <message>
+            <source>This generation of Intel graphics can't keep a share apart from Wild OS.</source>
+            <translation>এই প্রজন্মের Intel গ্রাফিক্স একটি অংশকে Wild OS থেকে আলাদা রাখতে পারে না।</translation>
+        </message>
+        <message>
+            <source>This graphics can't be split into shares.</source>
+            <translation>এই গ্রাফিক্সকে অংশে ভাগ করা যায় না।</translation>
+        </message>
+        <message>
+            <source>It stopped working properly with Windows before.</source>
+            <translation>এটি আগে Windows-এর সঙ্গে ঠিকমতো কাজ করা বন্ধ করে দিয়েছিল।</translation>
+        </message>
+        <message>
+            <source>It isn't on this PC now.</source>
+            <translation>এটি এখন এই পিসিতে নেই।</translation>
+        </message>
+        <message>
+            <source>Intel graphics switches to its newer driver.</source>
+            <translation>Intel গ্রাফিক্স তার নতুন ড্রাইভারে চলে যায়।</translation>
+        </message>
+        <message>
+            <source>Wild OS includes the built-in graphics in the IOMMU.</source>
+            <translation>Wild OS বিল্ট-ইন গ্রাফিক্সকে IOMMU-তে যুক্ত করে।</translation>
+        </message>
+        <message>
+            <source>Needs a restart. %1</source>
+            <translation>রিস্টার্ট দরকার। %1</translation>
+        </message>
+        <message>
+            <source>Automatic gives Windows a share of the %1 after this PC restarts.</source>
+            <translation>স্বয়ংক্রিয় বিকল্পটি এই পিসি রিস্টার্ট হওয়ার পর Windows-কে %1-এর একটি অংশ দেয়।</translation>
+        </message>
+        <message>
+            <source>Automatic gives Windows a share of the %1.</source>
+            <translation>স্বয়ংক্রিয় বিকল্পটি Windows-কে %1-এর একটি অংশ দেয়।</translation>
+        </message>
+        <message>
+            <source>%1 isn't possible. %2</source>
+            <translation>%1 সম্ভব নয়। %2</translation>
+        </message>
+        <message>
+            <source>None. Windows draws on the processor.</source>
+            <translation>কিছু নয়। Windows প্রসেসর দিয়ে আঁকে।</translation>
+        </message>
+        <message>
+            <source>Automatic gives Windows nothing on this PC. Choose "%1" instead.</source>
+            <translation>স্বয়ংক্রিয় এই পিসিতে Windows-কে কিছুই দেয় না। এর বদলে "%1" বেছে নিন।</translation>
         </message>
     </context>
     <context>

@@ -22639,14 +22639,6 @@
             <translation>Grafik untuk Windows</translation>
         </message>
         <message>
-            <source>Off. Windows draws on the processor.</source>
-            <translation>Mati. Windows melukis menggunakan pemproses.</translation>
-        </message>
-        <message>
-            <source>Windows gets it after this PC restarts.</source>
-            <translation>Windows mendapatnya selepas PC ini dimulakan semula.</translation>
-        </message>
-        <message>
             <source>Windows has a share of the built-in graphics.</source>
             <translation>Windows mempunyai sebahagian grafik terbina dalam.</translation>
         </message>
@@ -22663,16 +22655,100 @@
             <translation>Windows mendapat %1 apabila ia bermula seterusnya, sebaik sahaja tiada apl Windows dibuka.</translation>
         </message>
         <message>
-            <source>Nothing is shared automatically on this PC. Choose a graphics device Wild OS isn't using to give it to Windows.</source>
-            <translation>Tiada apa-apa dikongsi secara automatik pada PC ini. Pilih peranti grafik yang tidak digunakan oleh Wild OS untuk diberikan kepada Windows.</translation>
-        </message>
-        <message>
             <source>This PC has no graphics Windows can share, so Windows draws on the processor.</source>
             <translation>PC ini tiada grafik yang boleh dikongsi dengan Windows, jadi Windows melukis menggunakan pemproses.</translation>
         </message>
         <message>
             <source>Give Windows the %1</source>
             <translation>Berikan %1 kepada Windows</translation>
+        </message>
+        <message>
+            <source>None</source>
+            <translation>Tiada</translation>
+        </message>
+        <message>
+            <source>Give Windows a share of the %1</source>
+            <translation>Berikan sebahagian %1 kepada Windows</translation>
+        </message>
+        <message>
+            <source>%1 (needs a restart)</source>
+            <translation>%1 (perlu dimulakan semula)</translation>
+        </message>
+        <message>
+            <source>%1 (not available)</source>
+            <translation>%1 (tidak tersedia)</translation>
+        </message>
+        <message>
+            <source>It shows your screens.</source>
+            <translation>Ia memaparkan skrin anda.</translation>
+        </message>
+        <message>
+            <source>This PC starts up on it.</source>
+            <translation>PC ini dimulakan menggunakannya.</translation>
+        </message>
+        <message>
+            <source>Wild OS needs it, as this PC has no other graphics.</source>
+            <translation>Wild OS memerlukannya, kerana PC ini tiada grafik lain.</translation>
+        </message>
+        <message>
+            <source>It shares its IOMMU group with other devices.</source>
+            <translation>Ia berkongsi kumpulan IOMMU dengan peranti lain.</translation>
+        </message>
+        <message>
+            <source>This PC needs 15 GB of memory or more.</source>
+            <translation>PC ini memerlukan memori 15 GB atau lebih.</translation>
+        </message>
+        <message>
+            <source>The IOMMU is off in this PC's firmware settings.</source>
+            <translation>IOMMU dimatikan dalam tetapan perisian tegar PC ini.</translation>
+        </message>
+        <message>
+            <source>This generation of Intel graphics can't keep a share apart from Wild OS.</source>
+            <translation>Generasi grafik Intel ini tidak dapat memastikan sebahagian grafik terasing daripada Wild OS.</translation>
+        </message>
+        <message>
+            <source>This graphics can't be split into shares.</source>
+            <translation>Grafik ini tidak boleh dibahagikan kepada beberapa bahagian.</translation>
+        </message>
+        <message>
+            <source>It stopped working properly with Windows before.</source>
+            <translation>Ia pernah berhenti berfungsi dengan betul bersama Windows sebelum ini.</translation>
+        </message>
+        <message>
+            <source>It isn't on this PC now.</source>
+            <translation>Ia tiada pada PC ini sekarang.</translation>
+        </message>
+        <message>
+            <source>Intel graphics switches to its newer driver.</source>
+            <translation>Grafik Intel bertukar kepada pemacunya yang lebih baharu.</translation>
+        </message>
+        <message>
+            <source>Wild OS includes the built-in graphics in the IOMMU.</source>
+            <translation>Wild OS memasukkan grafik terbina dalam ke dalam IOMMU.</translation>
+        </message>
+        <message>
+            <source>Needs a restart. %1</source>
+            <translation>Perlu dimulakan semula. %1</translation>
+        </message>
+        <message>
+            <source>Automatic gives Windows a share of the %1 after this PC restarts.</source>
+            <translation>Automatik memberikan sebahagian %1 kepada Windows selepas PC ini dimulakan semula.</translation>
+        </message>
+        <message>
+            <source>Automatic gives Windows a share of the %1.</source>
+            <translation>Automatik memberikan sebahagian %1 kepada Windows.</translation>
+        </message>
+        <message>
+            <source>%1 isn't possible. %2</source>
+            <translation>Tidak boleh: %1. %2</translation>
+        </message>
+        <message>
+            <source>None. Windows draws on the processor.</source>
+            <translation>Tiada. Windows melukis menggunakan pemproses.</translation>
+        </message>
+        <message>
+            <source>Automatic gives Windows nothing on this PC. Choose "%1" instead.</source>
+            <translation>Automatik tidak memberi Windows apa-apa pada PC ini. Pilih "%1" sebaliknya.</translation>
         </message>
     </context>
     <context>

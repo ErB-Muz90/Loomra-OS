@@ -434,87 +434,171 @@
         </message>
         <message>
             <source>Windows</source>
-            <translation type="unfinished" />
+            <translation>Windows</translation>
         </message>
         <message>
             <source>The Windows on this PC is hibernated. Start it, choose Restart, then come back to use it here.</source>
-            <translation type="unfinished" />
+            <translation>Windows на овом рачунару је у хибернацији. Покрените га, изаберите Поново покрени, па се вратите да бисте га користили овде.</translation>
         </message>
         <message>
             <source>The Windows on this PC is Windows Home, which can't show its apps here. A new copy can.</source>
-            <translation type="unfinished" />
+            <translation>Windows на овом рачунару је Windows Home, који овде не може да приказује своје апликације. Нова копија може.</translation>
         </message>
         <message>
             <source>Your apps, files and settings, as they are. Its drive is Windows' own while Windows runs, and comes back to Wild OS when it shuts down.</source>
-            <translation type="unfinished" />
+            <translation>Ваше апликације, датотеке и подешавања, онакви какви јесу. Његов диск припада Windows-у док Windows ради, а враћа се у Wild OS када се Windows угаси.</translation>
         </message>
         <message>
             <source>A new copy just for Windows mode. Or use the Windows on this PC, with your apps and settings.</source>
-            <translation type="unfinished" />
+            <translation>Нова копија само за Windows режим. Или користите Windows на овом рачунару, са вашим апликацијама и подешавањима.</translation>
         </message>
         <message>
             <source>A new copy</source>
-            <translation type="unfinished" />
+            <translation>Нова копија</translation>
         </message>
         <message>
             <source>The Windows on this PC</source>
-            <translation type="unfinished" />
+            <translation>Windows на овом рачунару</translation>
         </message>
         <message>
             <source>Your Windows account</source>
-            <translation type="unfinished" />
+            <translation>Ваш Windows налог</translation>
         </message>
         <message>
             <source>Windows apps open as this account</source>
-            <translation type="unfinished" />
+            <translation>Windows апликације се отварају као овај налог</translation>
         </message>
         <message>
             <source>Password for %1</source>
-            <translation type="unfinished" />
+            <translation>Лозинка за %1</translation>
         </message>
         <message>
             <source>Windows password</source>
-            <translation type="unfinished" />
+            <translation>Windows лозинка</translation>
         </message>
         <message>
             <source>Intel built-in graphics</source>
-            <translation type="unfinished" />
+            <translation>Intel уграђена графика</translation>
         </message>
         <message>
             <source>graphics card</source>
-            <translation type="unfinished" />
+            <translation>графичка картица</translation>
         </message>
         <message>
             <source>Graphics for Windows</source>
-            <translation type="unfinished" />
+            <translation>Графика за Windows</translation>
         </message>
         <message>
             <source>Windows draws on the processor, as without a graphics device.</source>
-            <translation type="unfinished" />
+            <translation>Windows црта на процесору, као без графичког уређаја.</translation>
         </message>
         <message>
             <source>Faster for 3D and design apps. Wild OS can't use that graphics device while Windows has it, and Windows shuts down instead of saving to disk.</source>
-            <translation type="unfinished" />
+            <translation>Брже за 3D и апликације за дизајн. Wild OS не може да користи тај графички уређај док га Windows има, а Windows се гаси уместо да сачува стање на диск.</translation>
         </message>
         <message>
             <source>Windows gets a share of the built-in graphics, for smoother apps at almost no cost to Wild OS.</source>
-            <translation type="unfinished" />
-        </message>
-        <message>
-            <source>Nothing is shared automatically on this PC. Choose a graphics device Wild OS isn't using to give it to Windows.</source>
-            <translation type="unfinished" />
+            <translation>Windows добија део уграђене графике, за глаткије апликације уз скоро никакав трошак за Wild OS.</translation>
         </message>
         <message>
             <source>Give Windows the %1</source>
-            <translation type="unfinished" />
+            <translation>Дај Windows-у %1</translation>
         </message>
         <message>
             <source>Your Microsoft account's password, not your PIN. Leave it empty if Windows signs you in without one. Windows mode never changes it.</source>
-            <translation type="unfinished" />
+            <translation>Лозинка вашег Microsoft налога, не ваш PIN. Оставите празно ако вас Windows пријављује без ње. Windows режим је никада не мења.</translation>
         </message>
         <message>
             <source>The one you sign in to Windows with. Leave it empty if Windows signs you in without one. Windows mode never changes it.</source>
-            <translation type="unfinished" />
+            <translation>Она којом се пријављујете у Windows. Оставите празно ако вас Windows пријављује без ње. Windows режим је никада не мења.</translation>
+        </message>
+        <message>
+            <source>None</source>
+            <translation>Ништа</translation>
+        </message>
+        <message>
+            <source>Give Windows a share of the %1</source>
+            <translation>Дај Windows-у део уређаја %1</translation>
+        </message>
+        <message>
+            <source>%1 (needs a restart)</source>
+            <translation>%1 (потребно је поновно покретање)</translation>
+        </message>
+        <message>
+            <source>%1 (not available)</source>
+            <translation>%1 (није доступно)</translation>
+        </message>
+        <message>
+            <source>It shows your screens.</source>
+            <translation>Приказује ваше екране.</translation>
+        </message>
+        <message>
+            <source>This PC starts up on it.</source>
+            <translation>Рачунар се покреће помоћу њега.</translation>
+        </message>
+        <message>
+            <source>Wild OS needs it, as this PC has no other graphics.</source>
+            <translation>Потребан је Wild OS-у, јер овај рачунар нема другу графику.</translation>
+        </message>
+        <message>
+            <source>It shares its IOMMU group with other devices.</source>
+            <translation>Дели своју IOMMU групу са другим уређајима.</translation>
+        </message>
+        <message>
+            <source>This PC needs 15 GB of memory or more.</source>
+            <translation>Овом рачунару је потребно 15 GB меморије или више.</translation>
+        </message>
+        <message>
+            <source>The IOMMU is off in this PC's firmware settings.</source>
+            <translation>IOMMU је искључен у подешавањима фирмвера овог рачунара.</translation>
+        </message>
+        <message>
+            <source>This generation of Intel graphics can't keep a share apart from Wild OS.</source>
+            <translation>Ова генерација Intel графике не може да држи део одвојен од Wild OS-а.</translation>
+        </message>
+        <message>
+            <source>This graphics can't be split into shares.</source>
+            <translation>Ова графика не може да се подели на делове.</translation>
+        </message>
+        <message>
+            <source>It stopped working properly with Windows before.</source>
+            <translation>Раније је престао да ради исправно са Windows-ом.</translation>
+        </message>
+        <message>
+            <source>It isn't on this PC now.</source>
+            <translation>Тренутно није на овом рачунару.</translation>
+        </message>
+        <message>
+            <source>Intel graphics switches to its newer driver.</source>
+            <translation>Intel графика прелази на свој новији драјвер.</translation>
+        </message>
+        <message>
+            <source>Wild OS includes the built-in graphics in the IOMMU.</source>
+            <translation>Wild OS укључује уграђену графику у IOMMU.</translation>
+        </message>
+        <message>
+            <source>Needs a restart. %1</source>
+            <translation>Потребно је поновно покретање. %1</translation>
+        </message>
+        <message>
+            <source>%1 isn't possible. %2</source>
+            <translation>%1 није могуће. %2</translation>
+        </message>
+        <message>
+            <source>Automatic gives Windows a share of the %1 after this PC restarts.</source>
+            <translation>Аутоматски даје Windows-у део уређаја %1 након што се рачунар поново покрене.</translation>
+        </message>
+        <message>
+            <source>Automatic gives Windows a share of the %1.</source>
+            <translation>Аутоматски даје Windows-у део уређаја %1.</translation>
+        </message>
+        <message>
+            <source>This PC has no graphics Windows can share, so Windows draws on the processor.</source>
+            <translation>Овај рачунар нема графику коју Windows може да дели, па Windows црта на процесору.</translation>
+        </message>
+        <message>
+            <source>Automatic gives Windows nothing on this PC. Choose "%1" instead.</source>
+            <translation>Аутоматски не даје ништа Windows-у на овом рачунару. Уместо тога изаберите „%1”.</translation>
         </message>
     </context>
     <context>
@@ -1466,6 +1550,14 @@
         <message>
             <source>Installing now. Word and the others appear in Start when it's done.</source>
             <translation>Instalira se. Word i ostali pojaviće se u meniju Start kada se završi.</translation>
+        </message>
+        <message>
+            <source>Some of the parts Windows mode runs on can't be installed on this PC. Send it with Report a problem so we can put it right.</source>
+            <translation>Неки делови на којима Windows режим ради не могу да се инсталирају на овом рачунару. Пошаљите то преко опције Пријавите проблем да бисмо то исправили.</translation>
+        </message>
+        <message>
+            <source>Checking it against Microsoft's signature, %1%</source>
+            <translation>Провера према Microsoft-овом потпису, %1%</translation>
         </message>
     </context>
 </TS>

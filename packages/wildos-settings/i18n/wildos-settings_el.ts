@@ -22654,14 +22654,6 @@
             <translation>Γραφικά για τα Windows</translation>
         </message>
         <message>
-            <source>Off. Windows draws on the processor.</source>
-            <translation>Ανενεργό. Τα Windows σχεδιάζουν με τον επεξεργαστή.</translation>
-        </message>
-        <message>
-            <source>Windows gets it after this PC restarts.</source>
-            <translation>Τα Windows θα τα λάβουν μετά την επανεκκίνηση αυτού του υπολογιστή.</translation>
-        </message>
-        <message>
             <source>Windows has a share of the built-in graphics.</source>
             <translation>Τα Windows έχουν ένα μερίδιο των ενσωματωμένων γραφικών.</translation>
         </message>
@@ -22678,16 +22670,100 @@
             <translation>Τα Windows θα λάβουν την %1 στην επόμενη εκκίνησή τους, μόλις δεν υπάρχει ανοιχτή καμία εφαρμογή Windows.</translation>
         </message>
         <message>
-            <source>Nothing is shared automatically on this PC. Choose a graphics device Wild OS isn't using to give it to Windows.</source>
-            <translation>Τίποτα δεν μοιράζεται αυτόματα σε αυτόν τον υπολογιστή. Επιλέξτε μια συσκευή γραφικών που δεν χρησιμοποιεί το Wild OS για να τη δώσετε στα Windows.</translation>
-        </message>
-        <message>
             <source>This PC has no graphics Windows can share, so Windows draws on the processor.</source>
             <translation>Αυτός ο υπολογιστής δεν έχει γραφικά που μπορούν να μοιραστούν με τα Windows, οπότε τα Windows σχεδιάζουν με τον επεξεργαστή.</translation>
         </message>
         <message>
             <source>Give Windows the %1</source>
             <translation>Δώστε στα Windows την %1</translation>
+        </message>
+        <message>
+            <source>None</source>
+            <translation>Κανένα</translation>
+        </message>
+        <message>
+            <source>Give Windows a share of the %1</source>
+            <translation>Δώστε στα Windows ένα μερίδιο από %1</translation>
+        </message>
+        <message>
+            <source>%1 (needs a restart)</source>
+            <translation>%1 (απαιτείται επανεκκίνηση)</translation>
+        </message>
+        <message>
+            <source>%1 (not available)</source>
+            <translation>%1 (δεν είναι διαθέσιμο)</translation>
+        </message>
+        <message>
+            <source>It shows your screens.</source>
+            <translation>Εμφανίζει τις οθόνες σας.</translation>
+        </message>
+        <message>
+            <source>This PC starts up on it.</source>
+            <translation>Αυτός ο υπολογιστής ξεκινά από αυτή.</translation>
+        </message>
+        <message>
+            <source>Wild OS needs it, as this PC has no other graphics.</source>
+            <translation>Το Wild OS τη χρειάζεται, αφού αυτός ο υπολογιστής δεν έχει άλλα γραφικά.</translation>
+        </message>
+        <message>
+            <source>It shares its IOMMU group with other devices.</source>
+            <translation>Μοιράζεται την ομάδα IOMMU της με άλλες συσκευές.</translation>
+        </message>
+        <message>
+            <source>This PC needs 15 GB of memory or more.</source>
+            <translation>Αυτός ο υπολογιστής χρειάζεται 15 GB μνήμης ή περισσότερο.</translation>
+        </message>
+        <message>
+            <source>The IOMMU is off in this PC's firmware settings.</source>
+            <translation>Το IOMMU είναι απενεργοποιημένο στις ρυθμίσεις υλικολογισμικού αυτού του υπολογιστή.</translation>
+        </message>
+        <message>
+            <source>This generation of Intel graphics can't keep a share apart from Wild OS.</source>
+            <translation>Αυτή η γενιά γραφικών Intel δεν μπορεί να κρατήσει ένα μερίδιο χωριστά από το Wild OS.</translation>
+        </message>
+        <message>
+            <source>This graphics can't be split into shares.</source>
+            <translation>Αυτά τα γραφικά δεν χωρίζονται σε μερίδια.</translation>
+        </message>
+        <message>
+            <source>It stopped working properly with Windows before.</source>
+            <translation>Σταμάτησε στο παρελθόν να λειτουργεί σωστά με τα Windows.</translation>
+        </message>
+        <message>
+            <source>It isn't on this PC now.</source>
+            <translation>Δεν βρίσκεται τώρα σε αυτόν τον υπολογιστή.</translation>
+        </message>
+        <message>
+            <source>Intel graphics switches to its newer driver.</source>
+            <translation>Τα γραφικά Intel περνούν στο νεότερο πρόγραμμα οδήγησής τους.</translation>
+        </message>
+        <message>
+            <source>Wild OS includes the built-in graphics in the IOMMU.</source>
+            <translation>Το Wild OS εντάσσει τα ενσωματωμένα γραφικά στο IOMMU.</translation>
+        </message>
+        <message>
+            <source>Needs a restart. %1</source>
+            <translation>Απαιτείται επανεκκίνηση. %1</translation>
+        </message>
+        <message>
+            <source>Automatic gives Windows a share of the %1 after this PC restarts.</source>
+            <translation>Η αυτόματη επιλογή δίνει στα Windows ένα μερίδιο από %1 μετά την επανεκκίνηση αυτού του υπολογιστή.</translation>
+        </message>
+        <message>
+            <source>Automatic gives Windows a share of the %1.</source>
+            <translation>Η αυτόματη επιλογή δίνει στα Windows ένα μερίδιο από %1.</translation>
+        </message>
+        <message>
+            <source>%1 isn't possible. %2</source>
+            <translation>Η επιλογή «%1» δεν είναι δυνατή. %2</translation>
+        </message>
+        <message>
+            <source>None. Windows draws on the processor.</source>
+            <translation>Κανένα. Τα Windows σχεδιάζουν με τον επεξεργαστή.</translation>
+        </message>
+        <message>
+            <source>Automatic gives Windows nothing on this PC. Choose "%1" instead.</source>
+            <translation>Η Αυτόματη επιλογή δεν δίνει τίποτα στα Windows σε αυτόν τον υπολογιστή. Επιλέξτε «%1».</translation>
         </message>
     </context>
     <context>
