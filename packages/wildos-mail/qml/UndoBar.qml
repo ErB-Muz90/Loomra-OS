@@ -23,9 +23,9 @@ Rectangle {
     implicitWidth: Math.min(row.implicitWidth + 32, 560)
     implicitHeight: 48
     radius: UI.Style.radiusMd
-    color: UI.Style.glassMenu
-    border.width: 1
-    border.color: UI.Style.borderMenu
+    // Drawn with its shadow below, so it floats over the list as Windows
+    // toasts do rather than looking pasted on.
+    color: "transparent"
     opacity: shown ? 1 : 0
     visible: opacity > 0
     Behavior on opacity {
@@ -36,6 +36,17 @@ Rectangle {
     }
     transform: Translate {
         y: UI.Style.reducedMotion ? 0 : (1 - bar.opacity) * 12
+    }
+    UI.BoxShadow {
+        anchors.fill: parent
+        z: -1
+        radius: bar.radius
+        surfaceColor: UI.Style.glassMenu
+        borderWidth: 1
+        borderColor: UI.Style.borderMenu
+        color: UI.Style.shadowFlyout
+        verticalOffset: 8
+        blurMax: 24
     }
     Accessible.role: Accessible.AlertMessage
     Accessible.name: text

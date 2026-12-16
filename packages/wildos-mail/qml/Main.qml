@@ -2119,66 +2119,96 @@ UI.AppWindow {
         ]
     }
 
-    SendingBar {
-        id: sendingBar
+    // The bars and notes at the foot of the window, one above another with
+    // a gap, sliding up and down as one comes or goes rather than sitting
+    // on top of each other.
+    Column {
         anchors.horizontalCenter: parent.horizontalCenter
         anchors.bottom: parent.bottom
         anchors.bottomMargin: 24
-        z: 62
-        onUndo: {
-            // Sent from a window of its own: that window comes back with it.
-            if (window.sendingFrom) {
-                const w = window.sendingFrom;
-                window.sendingFrom = null;
-                if (w.pane.composer.undoSend()) {
-                    w.backFromUndo();
-                } else {
+        spacing: 8
+        z: 60
+        move: Transition {
+            NumberAnimation {
+                properties: "y"
+                duration: UI.Style.motionNormal
+                easing: UI.Style.easeOut
+            }
+        }
+
+        Item {
+            anchors.horizontalCenter: parent.horizontalCenter
+            width: toast.width
+            height: toast.height
+            visible: toast.visible
+
+            // The shared toast draws no shadow of its own.
+            UI.BoxShadow {
+                anchors.fill: parent
+                radius: toast.radius
+                cutOut: true
+                surfaceColor: UI.Style.glassMenu
+                color: UI.Style.shadowFlyout
+                verticalOffset: 8
+                blurMax: 24
+                opacity: toast.opacity
+                transform: Translate {
+                    y: (1 - toast.opacity) * UI.Style.travelSmall
+                }
+            }
+            UI.Toast {
+                id: toast
+                onActionClicked: MailEngine.undo()
+            }
+        }
+
+        UndoBar {
+            id: undoBar
+            anchors.horizontalCenter: parent.horizontalCenter
+        }
+
+        SendingBar {
+            id: sendingBar
+            anchors.horizontalCenter: parent.horizontalCenter
+            onUndo: {
+                // Sent from a window of its own: that window comes back with it.
+                if (window.sendingFrom) {
+                    const w = window.sendingFrom;
+                    window.sendingFrom = null;
+                    if (w.pane.composer.undoSend()) {
+                        w.backFromUndo();
+                    } else {
+                        toast.show(qsTr("It had already gone."));
+                    }
+                    return;
+                }
+                // Another new message already open keeps its place; the stopped
+                // one waits in Drafts.
+                if (window.composing) {
+                    toast.show(composePane.composer.undoSendToDrafts() ? qsTr("Sending stopped. The message is in Drafts.") : qsTr("It had already gone."));
+                    return;
+                }
+                window.section = "mail";
+                window.showSettings = false;
+                window.composing = true;
+                if (!composePane.composer.undoSend()) {
+                    window.composing = false;
                     toast.show(qsTr("It had already gone."));
                 }
-                return;
-            }
-            // Another new message already open keeps its place; the stopped
-            // one waits in Drafts.
-            if (window.composing) {
-                toast.show(composePane.composer.undoSendToDrafts() ? qsTr("Sending stopped. The message is in Drafts.") : qsTr("It had already gone."));
-                return;
-            }
-            window.section = "mail";
-            window.showSettings = false;
-            window.composing = true;
-            if (!composePane.composer.undoSend()) {
-                window.composing = false;
-                toast.show(qsTr("It had already gone."));
             }
         }
     }
 
-    UndoBar {
-        id: undoBar
-        anchors.horizontalCenter: parent.horizontalCenter
-        anchors.bottom: parent.bottom
-        anchors.bottomMargin: 24
-        z: 61
-    }
     // Ctrl Z puts back the last of the ten most recent moves and deletes;
     // in a text box it undoes typing as usual.
     Shortcut {
-        sequence: StandardKey.Undo
+        sequences: [StandardKey.Undo]
         enabled: window.section === "mail" && !window.composing && !window.showSettings && MailEngine.canUndo
             && !(window.activeFocusItem && window.activeFocusItem.hasOwnProperty("selectByMouse"))
         onActivated: {
             undoBar.shown = false;
             MailEngine.undo();
         }
-    }
-
-    UI.Toast {
-        id: toast
-        onActionClicked: MailEngine.undo()
-        anchors.horizontalCenter: parent.horizontalCenter
-        anchors.bottom: parent.bottom
-        anchors.bottomMargin: 24
-        z: 60
     }
 
     Component.onCompleted: {
