@@ -1,0 +1,19 @@
+[Unit]
+Description=Keep older Chromium and Electron apps the right size below 100% scale
+Documentation=file:///usr/libexec/wildos/chromium-scale
+PartOf=graphical-session.target
+After=graphical-session.target
+ConditionUser=!@system
+
+[Path]
+# KWin rewrites this when a screen's scale changes.
+PathChanged=%h/.config/kwinoutputconfig.json
+# The folders apps are listed from: Flatpaks for this account and for
+# everyone, and Debian packages.
+PathChanged=%h/.local/share/flatpak/exports/share/applications
+PathChanged=/var/lib/flatpak/exports/share/applications
+PathChanged=/usr/share/applications
+Unit=wildos-chromium-scale.service
+
+[Install]
+WantedBy=graphical-session.target

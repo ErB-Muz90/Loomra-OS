@@ -1,0 +1,301 @@
+#!/usr/bin/python3
+"""Keeps older Chromium and Electron apps the right size below 100% scale.
+
+Chromium before version 152 draws a Wayland window wrongly when the display
+scale is below 1: it renders the right number of pixels but then tells the
+compositor the window is that many points across, so at 75% the picture
+fills only the top-left three quarters of the window and clicks land in the
+wrong place (wildorigins/wildos#188). VS Code, VSCodium and most other
+Electron apps still ship such a Chromium.
+
+Started with --disable-features=WaylandFractionalScaleV1 those apps draw at
+100% and KWin shrinks the picture to the display's scale, which is the right
+size with the clicks in the right place. Above 100% the flag would cost them
+their sharp fractional scaling, so it is only added while a screen is set
+below 100%.
+
+The flag goes into a copy of the app's launcher in
+~/.local/share/applications, which is read before every other copy. Each
+copy is marked with X-WildOS-ChromiumScale so this only ever changes or
+removes its own copies, never one the person made. The copies are made
+again whenever the app's own launcher changes and removed when no screen is
+below 100% any more, when the app updates to a fixed Chromium, or when it is
+uninstalled.
+
+wildos-chromium-scale.path runs this when a screen's scale changes or apps
+are installed, and the service once at sign-in.
+
+  --print   list what would change instead of changing it
+
+WILDOS_CHROMIUM_SCALE_BELOW (yes or no) stands in for asking KWin, for
+checking the detection.
+"""
+
+import json
+import os
+import re
+import shlex
+import subprocess
+import sys
+
+FLAG = "--disable-features=WaylandFractionalScaleV1"
+MARK = "X-WildOS-ChromiumScale"
+FIXED_IN = 152
+HOME = os.path.expanduser("~")
+DATA_HOME = os.environ.get("XDG_DATA_HOME") or os.path.join(HOME, ".local/share")
+CACHE_HOME = os.environ.get("XDG_CACHE_HOME") or os.path.join(HOME, ".cache")
+OWN_DIR = os.path.join(DATA_HOME, "applications")
+CACHE = os.path.join(CACHE_HOME, "wildos", "chromium-scale.json")
+VERSION = re.compile(rb"Chrome/(\d+)\.\d+\.\d+\.\d+")
+
+
+def scale_below_one():
+    """True or False, or None when KWin could not be asked."""
+    forced = os.environ.get("WILDOS_CHROMIUM_SCALE_BELOW")
+    if forced:
+        return forced == "yes"
+    try:
+        out = subprocess.run(["kscreen-doctor", "-j"], capture_output=True, timeout=20, check=True).stdout
+        outputs = json.loads(out).get("outputs", [])
+    except (OSError, subprocess.SubprocessError, ValueError):
+        return None
+    return any(o.get("enabled") and o.get("connected") and float(o.get("scale", 1)) < 1 for o in outputs)
+
+
+def launcher_dirs():
+    """Where launchers are read from, most important first, without our own."""
+    dirs = os.environ.get("XDG_DATA_DIRS") or "/usr/local/share:/usr/share"
+    seen = []
+    for d in [os.path.join(DATA_HOME, "flatpak/exports/share")] + dirs.split(":"):
+        apps = os.path.realpath(os.path.join(d, "applications"))
+        if d and apps not in seen and apps != os.path.realpath(OWN_DIR) and os.path.isdir(apps):
+            seen.append(apps)
+    return seen
+
+
+def read_entry(path):
+    try:
+        with open(path, encoding="utf-8") as f:
+            return f.read()
+    except (OSError, UnicodeDecodeError):
+        return None
+
+
+def exec_line(text):
+    """The Exec= of the [Desktop Entry] group."""
+    group = None
+    for line in text.splitlines():
+        if line.startswith("["):
+            group = line.strip()
+        elif group == "[Desktop Entry]" and line.startswith("Exec="):
+            return line[5:]
+    return None
+
+
+def program_at(argv):
+    """Where the program is, past an 'env NAME=value' in front of it."""
+    i = 0
+    if argv and os.path.basename(argv[0]) == "env":
+        i = 1
+        while i < len(argv) and ("=" in argv[i] or argv[i].startswith("-")):
+            i += 1
+    return i
+
+
+def flatpak_app(argv):
+    """The app id in a 'flatpak run' command, and its position."""
+    if not argv or os.path.basename(argv[0]) != "flatpak" or "run" not in argv:
+        return None, -1
+    for i in range(argv.index("run") + 1, len(argv)):
+        if not argv[i].startswith("-"):
+            return argv[i], i
+    return None, -1
+
+
+def chromium_dirs(argv):
+    """Folders that may hold the app's Chromium."""
+    app, _ = flatpak_app(argv)
+    if app:
+        for root in (os.path.join(DATA_HOME, "flatpak/app"), "/var/lib/flatpak/app"):
+            files = os.path.join(root, app, "current/active/files")
+            if os.path.isdir(files):
+                return [files]
+        return []
+    at = program_at(argv)
+    prog = argv[at] if at < len(argv) else ""
+    if not os.path.isabs(prog):
+        prog = next((os.path.join(p, prog) for p in os.environ.get("PATH", "/usr/bin").split(":")
+                     if os.path.isfile(os.path.join(p, prog))), "")
+    if not prog:
+        return []
+    real = os.path.dirname(os.path.realpath(prog))
+    # VS Code's /usr/bin/code leads to a script in bin/ beside the app.
+    return [real, os.path.dirname(real)]
+
+
+def find_snapshot(top, depth):
+    """The folder holding v8_context_snapshot.bin, which every Chromium has."""
+    if os.path.isfile(os.path.join(top, "v8_context_snapshot.bin")):
+        return top
+    if depth == 0:
+        return None
+    try:
+        subdirs = [e.path for e in os.scandir(top) if e.is_dir(follow_symlinks=False)]
+    except OSError:
+        return None
+    for d in subdirs:
+        found = find_snapshot(d, depth - 1)
+        if found:
+            return found
+    return None
+
+
+def chromium_version(folder, cache):
+    """The Chromium major version of the biggest program in the folder."""
+    best = None
+    for e in os.scandir(folder):
+        try:
+            if e.is_file() and os.access(e.path, os.X_OK) and (best is None or e.stat().st_size > best.stat().st_size):
+                best = e
+        except OSError:
+            pass
+    if best is None:
+        return None
+    st = best.stat()
+    key = f"{best.path}:{st.st_size}:{int(st.st_mtime)}"
+    if key in cache:
+        return cache[key]
+    version = None
+    with open(best.path, "rb") as f:
+        # Read in pieces with an overlap so a version string split across
+        # two pieces is still found.
+        tail = b""
+        while version is None:
+            piece = f.read(16 << 20)
+            if not piece:
+                break
+            m = VERSION.search(tail + piece)
+            if m:
+                version = int(m.group(1))
+            tail = piece[-64:]
+    cache[key] = version
+    return version
+
+
+def needs_flag(argv, cache):
+    for d in chromium_dirs(argv):
+        found = find_snapshot(d, 0 if not flatpak_app(argv)[0] else 4)
+        if found:
+            version = chromium_version(found, cache)
+            return version is not None and version < FIXED_IN
+    return False
+
+
+def with_flag(command):
+    """The command with the flag after the program, or after a Flatpak's app id."""
+    try:
+        argv = shlex.split(command)
+    except ValueError:
+        return None
+    if FLAG in argv:
+        return command
+    _, at = flatpak_app(argv)
+    if at < 0:
+        at = program_at(argv)
+    words = command.split(" ")
+    # Insert by word so field codes and quoting stay exactly as written;
+    # only possible when the words up to the insertion point are plain.
+    if words[:at + 1] != argv[:at + 1]:
+        return None
+    return " ".join(words[:at + 1] + [FLAG] + words[at + 1:])
+
+
+def flagged_copy(text, source):
+    out = []
+    for line in text.splitlines():
+        if line.startswith("Exec="):
+            command = with_flag(line[5:])
+            if command is None:
+                return None
+            line = "Exec=" + command
+        out.append(line)
+        if line.strip() == "[Desktop Entry]":
+            out.append(f"{MARK}={source}")
+    return "\n".join(out) + "\n"
+
+
+def ours(path):
+    text = read_entry(path)
+    return text is not None and f"\n{MARK}=" in text
+
+
+def main():
+    printing = "--print" in sys.argv[1:]
+    below = scale_below_one()
+    if below is None:
+        return 0
+
+    try:
+        with open(CACHE, encoding="utf-8") as f:
+            cache = json.load(f)
+    except (OSError, ValueError):
+        cache = {}
+
+    wanted = {}
+    if below:
+        for d in reversed(launcher_dirs()):
+            for name in sorted(os.listdir(d)):
+                if not name.endswith(".desktop"):
+                    continue
+                path = os.path.join(d, name)
+                wanted.pop(name, None)
+                text = read_entry(path)
+                if text is None or not os.path.exists(path):
+                    continue
+                command = exec_line(text)
+                if not command:
+                    continue
+                try:
+                    argv = shlex.split(command)
+                except ValueError:
+                    continue
+                if needs_flag(argv, cache):
+                    copy = flagged_copy(text, path)
+                    if copy:
+                        wanted[name] = copy
+
+    changed = False
+    for name, copy in sorted(wanted.items()):
+        target = os.path.join(OWN_DIR, name)
+        if os.path.exists(target) and not ours(target):
+            continue
+        if read_entry(target) == copy:
+            continue
+        print(f"flag {name}")
+        if not printing:
+            os.makedirs(OWN_DIR, exist_ok=True)
+            with open(target + ".new", "w", encoding="utf-8") as f:
+                f.write(copy)
+            os.replace(target + ".new", target)
+            changed = True
+    if os.path.isdir(OWN_DIR):
+        for name in sorted(os.listdir(OWN_DIR)):
+            target = os.path.join(OWN_DIR, name)
+            if name.endswith(".desktop") and name not in wanted and ours(target):
+                print(f"unflag {name}")
+                if not printing:
+                    os.remove(target)
+                    changed = True
+
+    if not printing:
+        os.makedirs(os.path.dirname(CACHE), exist_ok=True)
+        with open(CACHE + ".new", "w", encoding="utf-8") as f:
+            json.dump(cache, f)
+        os.replace(CACHE + ".new", CACHE)
+        if changed:
+            subprocess.run(["kbuildsycoca6"], capture_output=True)
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

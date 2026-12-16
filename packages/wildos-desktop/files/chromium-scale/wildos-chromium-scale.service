@@ -1,0 +1,10 @@
+[Unit]
+Description=Keep older Chromium and Electron apps the right size below 100% scale
+Documentation=file:///usr/libexec/wildos/chromium-scale
+PartOf=graphical-session.target
+After=graphical-session.target
+ConditionUser=!@system
+
+[Service]
+Type=oneshot
+ExecStart=/usr/libexec/wildos/chromium-scale

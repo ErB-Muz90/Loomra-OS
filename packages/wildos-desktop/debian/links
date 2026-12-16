@@ -1,1 +1,3 @@
 usr/lib/systemd/user/wildos-location.service usr/lib/systemd/user/graphical-session.target.wants/wildos-location.service
+usr/lib/systemd/user/wildos-chromium-scale.path usr/lib/systemd/user/graphical-session.target.wants/wildos-chromium-scale.path
+usr/lib/systemd/user/wildos-chromium-scale.service usr/lib/systemd/user/graphical-session.target.wants/wildos-chromium-scale.service

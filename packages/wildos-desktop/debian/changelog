@@ -1,3 +1,11 @@
+wildos-desktop (0.1.67) trixie; urgency=medium
+
+  * VS Code, VSCodium and other apps built on an older Chromium fill their
+    window and take clicks in the right place when the display is set
+    below 100%: while it is, they start at 100% and KWin scales them down.
+
+ -- Wild OS Developers <dev@wildos.io>  Wed, 16 Dec 2026 21:07:50 +0000
+
 wildos-desktop (0.1.66) trixie; urgency=medium
 
   * Virtual machines in GNOME Boxes and other per-user libvirt apps start:

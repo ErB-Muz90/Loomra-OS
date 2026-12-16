@@ -52,3 +52,6 @@ files/location/location-agent usr/libexec/wildos/
 files/location/wildos-location.service usr/lib/systemd/user/
 files/location/90-wildos.conf etc/geoclue/conf.d/
 files/user-tmpfiles.d/wildos-libvirt.conf usr/share/user-tmpfiles.d/
+files/chromium-scale/chromium-scale usr/libexec/wildos/
+files/chromium-scale/wildos-chromium-scale.path usr/lib/systemd/user/
+files/chromium-scale/wildos-chromium-scale.service usr/lib/systemd/user/
