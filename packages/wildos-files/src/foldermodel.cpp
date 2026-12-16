@@ -3,6 +3,7 @@
 #include "clouddrives.h"
 #include "drives.h"
 #include "fileops.h"
+#include "folderlook.h"
 #include "format.h"
 #include "gallery.h"
 #include "home.h"
@@ -312,6 +313,17 @@ FolderModel::FolderModel(QObject *parent)
     connect(m_lister, &KCoreDirLister::itemsDeleted, this, &FolderModel::onItemsDeleted);
     connect(m_lister, &KCoreDirLister::refreshItems, this, &FolderModel::onRefreshItems);
     connect(UserMetaWatch::instance(), &UserMetaWatch::written, this, &FolderModel::onUserMetaWritten);
+    connect(FolderLookWatch::instance(), &FolderLookWatch::changed, this, [this](const QUrl &folder) {
+        const QUrl url = folder.adjusted(QUrl::StripTrailingSlash);
+        for (const Entry &e : std::as_const(m_base)) {
+            if (e.url.adjusted(QUrl::StripTrailingSlash) == url) {
+                KFileItem fresh(e.url);
+                fresh.refresh();
+                onRefreshItems({{e.item, fresh}});
+                return;
+            }
+        }
+    });
     connect(m_lister, &KCoreDirLister::jobError, this, &FolderModel::onJobError);
     connect(m_lister, &KCoreDirLister::redirection, this, [this](const QUrl &, const QUrl &to) {
         m_url = to;
@@ -1539,6 +1551,11 @@ FolderModel::Entry FolderModel::makeEntry(const KFileItem &item, const QString &
     // it; its icon stands in until it is on this PC.
     if (e.preview && CloudDrives::instance()->onlineOnly(item.localPath())) {
         e.preview = false;
+    }
+    // A folder given a picture (Properties > Customise) shows it on its
+    // large icon, drawn by the thumbnail provider.
+    if (e.isDir && item.isLocalFile()) {
+        e.preview = !FolderLook::pictureFor(item.localPath()).isEmpty();
     }
 
     if (isBin(m_url)) {

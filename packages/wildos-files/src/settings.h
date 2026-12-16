@@ -84,6 +84,14 @@ public:
     // goes back to the built-in views.
     Q_INVOKABLE void applyViewToAll(const QUrl &url, const QString &mode);
     Q_INVOKABLE void resetViews();
+    // Properties > Customise > Optimise this folder for: "general",
+    // "documents", "pictures", "music" or "videos". Pictures and videos
+    // folders take the photos and videos default view, the rest the
+    // everyday one. Folders never set go by where they are (Pictures,
+    // Music...) or by a folder above them set for its subfolders too.
+    Q_INVOKABLE QString folderTemplate(const QUrl &url) const;
+    Q_INVOKABLE bool folderTemplateForSubfolders(const QUrl &url) const;
+    Q_INVOKABLE void setFolderTemplate(const QUrl &url, const QString &kind, bool subfolders);
     // The column a folder is sorted by and which way, remembered for each
     // folder like its layout; by name, A to Z, for folders never changed.
     void sortFor(const QUrl &url, int *column, bool *descending) const;
@@ -138,6 +146,7 @@ Q_SIGNALS:
 private:
     explicit Settings(QObject *parent = nullptr);
     void write(const char *key, const QVariant &value);
+    bool mediaFolder(const QUrl &url) const;
 
 
     KSharedConfigPtr m_config;

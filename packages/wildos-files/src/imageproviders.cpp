@@ -1,10 +1,13 @@
 #include "imageproviders.h"
 
+#include "folderlook.h"
+
 #include <KFileItem>
 #include <KIO/PreviewJob>
 #include <QCoreApplication>
 #include <QDir>
 #include <QFile>
+#include <QFileInfo>
 #include <QFont>
 #include <QFontMetrics>
 #include <QGuiApplication>
@@ -90,7 +93,30 @@ QPixmap IconProvider::requestPixmap(const QString &id, QSize *size, const QSize 
     if (slash >= 0) {
         wanted = wanted.mid(slash + 1);
     }
-    const QStringList names = candidates(QUrl::fromPercentEncoding(wanted.toUtf8()));
+    const QString decoded = QUrl::fromPercentEncoding(wanted.toUtf8());
+    // A folder's .directory can name a picture instead of a theme icon,
+    // as KDE allows. Only an ordinary picture file is read.
+    const QString first = decoded.section(QLatin1Char(','), 0, 0);
+    if (first.startsWith(QLatin1Char('/'))) {
+        const QFileInfo info(first);
+        if (info.isFile() && info.size() < 20LL * 1024 * 1024) {
+            QImageReader reader(first);
+            const QSize full = reader.size();
+            if (full.isValid()) {
+                reader.setScaledSize(full.scaled(side, side, Qt::KeepAspectRatio));
+            }
+            const QImage image = reader.read();
+            if (!image.isNull()) {
+                QPixmap pixmap(side, side);
+                pixmap.fill(Qt::transparent);
+                QPainter painter(&pixmap);
+                painter.setRenderHint(QPainter::SmoothPixmapTransform);
+                painter.drawImage(QPointF((side - image.width()) / 2.0, (side - image.height()) / 2.0), image);
+                return pixmap;
+            }
+        }
+    }
+    const QStringList names = candidates(decoded);
     if (side <= 24) {
         for (const QString &name : names) {
             const QString path = smallIconPath(name);
@@ -163,6 +189,43 @@ QPixmap DragIconProvider::requestPixmap(const QString &id, QSize *size, const QS
 
 namespace
 {
+// A folder with a picture of its own: the folder icon with the picture
+// laid over its front, as Windows draws a folder picture.
+QImage folderPicture(const KFileItem &item, const QSize &size)
+{
+    const QString path = FolderLook::pictureFor(item.localPath());
+    if (path.isEmpty()) {
+        return {};
+    }
+    const int side = std::max(size.width(), size.height());
+    QImageReader reader(path);
+    reader.setAutoTransform(true);
+    const QSize full = reader.size();
+    if (full.isValid()) {
+        reader.setScaledSize(full.scaled(side, side, Qt::KeepAspectRatio));
+    }
+    const QImage picture = reader.read();
+    if (picture.isNull()) {
+        return {};
+    }
+    QImage image(side, side, QImage::Format_ARGB32_Premultiplied);
+    image.fill(Qt::transparent);
+    QPainter painter(&image);
+    painter.setRenderHint(QPainter::Antialiasing);
+    painter.setRenderHint(QPainter::SmoothPixmapTransform);
+    const QString icon = item.iconName().isEmpty() ? QStringLiteral("folder") : item.iconName();
+    painter.drawPixmap(0, 0, IconProvider().requestPixmap(QStringLiteral("0/") + QString::fromUtf8(QUrl::toPercentEncoding(icon + QStringLiteral(",folder"))), nullptr, QSize(side, side)));
+    const QSize room(side * 64 / 100, side * 46 / 100);
+    const QSize fitted = picture.size().scaled(room, Qt::KeepAspectRatio);
+    const QRectF where((side - fitted.width()) / 2.0, side * 0.80 - fitted.height(), fitted.width(), fitted.height());
+    const qreal edge = std::max(1.0, side / 64.0);
+    painter.setPen(Qt::NoPen);
+    painter.setBrush(Qt::white);
+    painter.drawRoundedRect(where.adjusted(-edge, -edge, edge, edge), edge * 2, edge * 2);
+    painter.drawImage(where, picture);
+    return image;
+}
+
 class ThumbnailResponse : public QQuickImageResponse
 {
 public:
@@ -174,6 +237,11 @@ public:
                 return;
             }
             const KFileItem item(url);
+            if (item.isDir()) {
+                guard->m_image = folderPicture(item, size.isValid() ? size : QSize(256, 256));
+                Q_EMIT guard->finished();
+                return;
+            }
             // Without a list KIO only runs its image and folder thumbnailers,
             // so videos, songs and documents kept their plain icons.
             static const QStringList plugins = KIO::PreviewJob::defaultPlugins();

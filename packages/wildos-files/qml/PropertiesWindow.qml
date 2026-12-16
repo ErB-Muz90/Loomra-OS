@@ -9,9 +9,9 @@ import WildOS.Files
 import WildOS.UI as UI
 
 // Properties (Alt+Enter), DialogFileMenu.dc.html: a window of its own, as on
-// Windows, with General, Sharing, Security and Details (earlier versions
-// are on the file menu, under Rewind). Changes on every tab wait for OK;
-// Cancel or closing leaves the item as it was.
+// Windows, with General, Sharing, Security, Details and, for a folder,
+// Customise (earlier versions are on the file menu, under Rewind). Changes
+// on every tab wait for OK; Cancel or closing leaves the item as it was.
 UI.AppWindow {
     id: props
 
@@ -28,9 +28,17 @@ UI.AppWindow {
     property bool wantReadOnly: false
     property bool wantHidden: false
     property bool wantShared: false
-    // Security stays loaded once opened, so its edits wait for OK.
+    // Security and Customise stay loaded once opened, so their edits wait
+    // for OK.
     property bool securitySeen: false
-    onPageChanged: if (page === 3) securitySeen = true
+    property bool customizeSeen: false
+    onPageChanged: {
+        if (page === 3) {
+            securitySeen = true;
+        } else if (page === 4) {
+            customizeSeen = true;
+        }
+    }
 
     deep: true
     stateKey: "properties"
@@ -52,6 +60,9 @@ UI.AppWindow {
         userDetails.commit();
         if (security.active) {
             security.item.commit();
+        }
+        if (customize.active) {
+            customize.item.commit();
         }
         if (single && local) {
             if (info.canChangeReadOnly && wantReadOnly !== info.readOnly) {
@@ -212,6 +223,7 @@ UI.AppWindow {
             PageTab { index: 1; text: qsTr("Sharing"); visible: props.single && props.local }
             PageTab { index: 3; text: qsTr("Security"); visible: props.single && props.local }
             PageTab { index: 2; text: qsTr("Details"); visible: props.single || props.local }
+            PageTab { index: 4; text: qsTr("Customise"); visible: props.single && props.local && info.isDir && !info.readOnly }
         }
 
         Flickable {
@@ -460,6 +472,16 @@ UI.AppWindow {
                     active: props.page === 3 || props.securitySeen
                     Layout.fillWidth: true
                     sourceComponent: SecurityPage {
+                        url: props.urls[0]
+                    }
+                }
+
+                // Customise, for folders.
+                Loader {
+                    id: customize
+                    active: props.page === 4 || props.customizeSeen
+                    Layout.fillWidth: true
+                    sourceComponent: CustomizePage {
                         url: props.urls[0]
                     }
                 }

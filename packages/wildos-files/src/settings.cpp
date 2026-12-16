@@ -246,21 +246,88 @@ void Settings::setColumnWidths(const QVariantMap &widths)
     Q_EMIT columnWidthsChanged();
 }
 
-// The two kinds of folder Files gives a default view, as Windows' folder
-// templates do: photos and videos, and everything else.
-static bool mediaFolder(const QUrl &url)
+namespace
+{
+const QStringList templateKinds{QStringLiteral("general"), QStringLiteral("documents"), QStringLiteral("pictures"), QStringLiteral("music"), QStringLiteral("videos")};
+
+bool inside(const QString &path, QStandardPaths::StandardLocation location)
+{
+    const QString place = QStandardPaths::writableLocation(location);
+    return !place.isEmpty() && place != QDir::homePath() && (path == place || path.startsWith(place + QLatin1Char('/')));
+}
+}
+
+QString Settings::folderTemplate(const QUrl &url) const
 {
     if (!url.isLocalFile()) {
-        return false;
+        return QStringLiteral("general");
     }
     const QString path = QDir::cleanPath(url.toLocalFile());
-    for (auto location : {QStandardPaths::PicturesLocation, QStandardPaths::MoviesLocation}) {
-        const QString media = QStandardPaths::writableLocation(location);
-        if (!media.isEmpty() && media != QDir::homePath() && (path == media || path.startsWith(media + QLatin1Char('/')))) {
-            return true;
+    const KConfigGroup group(m_config, QStringLiteral("FolderTemplates"));
+    // The folder's own choice, or the nearest folder above it chosen for
+    // its subfolders too.
+    QString at = path;
+    bool own = true;
+    while (!at.isEmpty()) {
+        const QStringList saved = group.readEntry(QUrl::fromLocalFile(at).toString(QUrl::StripTrailingSlash), QString()).split(QLatin1Char(','));
+        if (templateKinds.contains(saved.value(0)) && (own || saved.value(1) == QLatin1String("sub"))) {
+            return saved.value(0);
+        }
+        if (at == QStringLiteral("/")) {
+            break;
+        }
+        at = QFileInfo(at).path();
+        own = false;
+    }
+    if (inside(path, QStandardPaths::PicturesLocation)) {
+        return QStringLiteral("pictures");
+    }
+    if (inside(path, QStandardPaths::MoviesLocation)) {
+        return QStringLiteral("videos");
+    }
+    if (inside(path, QStandardPaths::MusicLocation)) {
+        return QStringLiteral("music");
+    }
+    if (inside(path, QStandardPaths::DocumentsLocation)) {
+        return QStringLiteral("documents");
+    }
+    return QStringLiteral("general");
+}
+
+bool Settings::folderTemplateForSubfolders(const QUrl &url) const
+{
+    const KConfigGroup group(m_config, QStringLiteral("FolderTemplates"));
+    return group.readEntry(url.toString(QUrl::StripTrailingSlash), QString()).section(QLatin1Char(','), 1, 1) == QLatin1String("sub");
+}
+
+void Settings::setFolderTemplate(const QUrl &url, const QString &kind, bool subfolders)
+{
+    if (!url.isLocalFile() || !templateKinds.contains(kind)) {
+        return;
+    }
+    const QString key = url.toString(QUrl::StripTrailingSlash);
+    KConfigGroup group(m_config, QStringLiteral("FolderTemplates"));
+    group.writeEntry(key, subfolders ? kind + QStringLiteral(",sub") : kind);
+    // The folder opens with its new template's view, as on Windows, so a
+    // view it remembered from before goes, and so do its subfolders' when
+    // they take it too.
+    KConfigGroup views(m_config, QStringLiteral("FolderViews"));
+    const QStringList keys = views.keyList();
+    for (const QString &k : keys) {
+        if (k == key || (subfolders && k.startsWith(key + QLatin1Char('/')))) {
+            views.deleteEntry(k);
         }
     }
-    return false;
+    m_config->sync();
+    Q_EMIT viewsChanged();
+}
+
+// The two kinds of folder Files gives a default view: photos and videos,
+// and everything else.
+bool Settings::mediaFolder(const QUrl &url) const
+{
+    const QString kind = folderTemplate(url);
+    return kind == QLatin1String("pictures") || kind == QLatin1String("videos");
 }
 
 QString Settings::viewFor(const QUrl &url) const
