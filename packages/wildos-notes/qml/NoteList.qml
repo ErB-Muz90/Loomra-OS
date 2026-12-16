@@ -12,6 +12,11 @@ Item {
 
     property string selectedPath
     property bool searching: false
+    // Whether the sidebar shows; the toggle sits here so it stays in reach
+    // with the sidebar folded away.
+    property bool navigationShown: true
+
+    signal navigationToggled()
 
     signal selected(string path)
     signal newNote()
@@ -38,7 +43,16 @@ Item {
     }
     function stopSearch() {
         searching = false;
+        searchDelay.stop();
         NoteStore.search = "";
+    }
+
+    // Every note is searched again for each change, so a burst of typing
+    // waits until it pauses.
+    Timer {
+        id: searchDelay
+        interval: 150
+        onTriggered: NoteStore.search = searchField.text
     }
     function step(by) {
         const row = NoteStore.indexOfPath(selectedPath) + by;
@@ -72,6 +86,11 @@ Item {
                 anchors.bottomMargin: 10
                 spacing: 8
 
+                ToolButton {
+                    iconName: "pane"
+                    tip: list.navigationShown ? qsTr("Hide navigation") : qsTr("Show navigation")
+                    onClicked: list.navigationToggled()
+                }
                 UI.Label {
                     visible: !list.searching
                     Layout.fillWidth: true
@@ -86,7 +105,15 @@ Item {
                     Layout.fillWidth: true
                     Layout.preferredHeight: 34
                     placeholderText: qsTr("Search notes")
-                    onTextChanged: NoteStore.search = text
+                    onTextChanged: {
+                        // Clearing the box shows every note at once.
+                        if (text.length === 0) {
+                            searchDelay.stop();
+                            NoteStore.search = "";
+                        } else {
+                            searchDelay.restart();
+                        }
+                    }
                     onEscapePressed: list.stopSearch()
                     onDownPressed: notes.forceActiveFocus()
                     // An empty box closes when you leave it, but not for the text
@@ -153,9 +180,19 @@ Item {
             Accessible.role: Accessible.List
             Accessible.name: list.heading
 
+            // A saved note slides to the top and the rest make way, instead
+            // of the list being rebuilt under the pointer.
+            move: Transition {
+                NumberAnimation { properties: "x,y"; duration: UI.Style.motionNormal; easing: UI.Style.easeOut }
+            }
+            displaced: Transition {
+                NumberAnimation { properties: "x,y"; duration: UI.Style.motionNormal; easing: UI.Style.easeOut }
+            }
+
             delegate: NoteRow {
                 id: noteRow
                 width: notes.width
+                query: NoteStore.search
                 current: path === list.selectedPath
                 onSelected: p => list.selected(p)
                 onMenuRequested: (p, x, y) => list.noteMenu(p, noteRow, x, y)

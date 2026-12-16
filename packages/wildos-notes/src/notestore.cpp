@@ -109,15 +109,15 @@ NoteStore *NoteStore::create(QQmlEngine *, QJSEngine *)
 
 int NoteStore::rowCount(const QModelIndex &parent) const
 {
-    return parent.isValid() ? 0 : int(m_rows.size());
+    return parent.isValid() ? 0 : int(m_shown.size());
 }
 
 QVariant NoteStore::data(const QModelIndex &index, int role) const
 {
-    if (!index.isValid() || index.row() >= m_rows.size()) {
+    if (!index.isValid() || index.row() >= m_shown.size()) {
         return {};
     }
-    const Note &note = m_all[m_rows[index.row()]];
+    const Note &note = m_shown[index.row()];
     switch (role) {
     case PathRole:
         return note.path;
@@ -267,14 +267,15 @@ void NoteStore::setSort(const QString &sort)
     m_sort = sort;
     Q_EMIT viewChanged();
     beginResetModel();
-    m_rows.clear();
+    m_shown.clear();
+    m_rowPaths.clear();
     endResetModel();
     refilter();
 }
 
 int NoteStore::count() const
 {
-    return int(m_rows.size());
+    return int(m_shown.size());
 }
 
 QString NoteStore::lastError() const
@@ -490,30 +491,99 @@ void NoteStore::refilter()
         return x.modified > y.modified;
     });
 
-    bool same = rows.size() == m_rows.size();
-    if (same) {
-        // m_all was rebuilt, so rows are compared by the notes they point at.
-        for (int i = 0; i < rows.size() && same; ++i) {
-            same = m_rowPaths.value(i) == m_all[rows[i]].path;
-        }
-    }
+    QList<Note> notes;
     QStringList paths;
+    notes.reserve(rows.size());
     for (int row : std::as_const(rows)) {
+        notes.append(m_all[row]);
         paths.append(m_all[row].path);
     }
-    if (same) {
-        m_rows = rows;
+    const qsizetype before = m_shown.size();
+    if (!moveRowsTo(notes, paths)) {
+        beginResetModel();
+        m_shown = notes;
         m_rowPaths = paths;
-        if (!m_rows.isEmpty()) {
-            Q_EMIT dataChanged(index(0), index(int(m_rows.size()) - 1));
-        }
-        return;
+        endResetModel();
     }
-    beginResetModel();
-    m_rows = rows;
-    m_rowPaths = paths;
-    endResetModel();
-    Q_EMIT countChanged();
+    if (m_shown.size() != before) {
+        Q_EMIT countChanged();
+    }
+    if (m_shownDay != QDate::currentDate()) {
+        m_shownDay = QDate::currentDate();
+        if (!m_shown.isEmpty()) {
+            Q_EMIT dataChanged(index(0), index(int(m_shown.size()) - 1), {DateTextRole});
+        }
+    }
+}
+
+namespace
+{
+bool sameRow(const NoteStore::Note &a, const NoteStore::Note &b)
+{
+    return a.title == b.title && a.preview == b.preview && a.pinned == b.pinned && a.colour == b.colour && a.modified == b.modified && a.created == b.created
+        && a.notebook == b.notebook && a.tags == b.tags;
+}
+}
+
+bool NoteStore::moveRowsTo(const QList<Note> &notes, const QStringList &paths)
+{
+    // Saving a note moves it to the top: one move, and the row keeps its
+    // hover and its place on screen until it slides. A new search or view
+    // changes nearly every row, which a reset does in one go.
+    constexpr int kMaxSteps = 24;
+    const QSet<QString> wanted(paths.cbegin(), paths.cend());
+    const QSet<QString> had(m_rowPaths.cbegin(), m_rowPaths.cend());
+    int steps = 0;
+    for (const QString &path : std::as_const(m_rowPaths)) {
+        steps += wanted.contains(path) ? 0 : 1;
+    }
+    for (const QString &path : paths) {
+        steps += had.contains(path) ? 0 : 1;
+    }
+    if (steps > kMaxSteps || (m_shown.isEmpty() && !notes.isEmpty())) {
+        return false;
+    }
+    for (int i = int(m_rowPaths.size()) - 1; i >= 0; --i) {
+        if (!wanted.contains(m_rowPaths[i])) {
+            beginRemoveRows({}, i, i);
+            m_shown.removeAt(i);
+            m_rowPaths.removeAt(i);
+            endRemoveRows();
+        }
+    }
+    for (int i = 0; i < paths.size(); ++i) {
+        if (i < m_rowPaths.size() && m_rowPaths[i] == paths[i]) {
+            if (!sameRow(m_shown[i], notes[i])) {
+                m_shown[i] = notes[i];
+                Q_EMIT dataChanged(index(i), index(i));
+            }
+            continue;
+        }
+        const int from = int(m_rowPaths.indexOf(paths[i], i + 1));
+        if (from < 0) {
+            beginInsertRows({}, i, i);
+            m_shown.insert(i, notes[i]);
+            m_rowPaths.insert(i, paths[i]);
+            endInsertRows();
+            continue;
+        }
+        if (++steps > kMaxSteps) {
+            // Too much reordering to be worth animating; the caller resets
+            // from here, which is still a consistent list.
+            return false;
+        }
+        beginMoveRows({}, from, from, {}, i);
+        m_shown.move(from, i);
+        m_rowPaths.move(from, i);
+        endMoveRows();
+        if (!sameRow(m_shown[i], notes[i])) {
+            m_shown[i] = notes[i];
+            Q_EMIT dataChanged(index(i), index(i));
+        } else {
+            m_shown[i] = notes[i];
+        }
+    }
+    return true;
 }
 
 int NoteStore::indexOfPath(const QString &path) const

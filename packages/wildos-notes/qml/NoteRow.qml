@@ -18,6 +18,26 @@ Item {
     required property string dateText
 
     property bool current: false
+    // The words searched for, set in bold where the preview has them.
+    property string query
+
+    // The preview as styled text: escaped, with each searched word bold.
+    function marked(text) {
+        const escape = t => t.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+        const words = query.toLowerCase().split(" ").filter(w => w.length > 0);
+        if (words.length === 0) {
+            return escape(text);
+        }
+        const pattern = new RegExp(words.map(w => w.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")).join("|"), "gi");
+        let out = "";
+        let last = 0;
+        let match;
+        while ((match = pattern.exec(text)) !== null && match[0].length > 0) {
+            out += escape(text.slice(last, match.index)) + "<b>" + escape(match[0]) + "</b>";
+            last = match.index + match[0].length;
+        }
+        return out + escape(text.slice(last));
+    }
 
     signal selected(string path)
     signal menuRequested(string path, real x, real y)
@@ -90,7 +110,9 @@ Item {
         }
         UI.Label {
             Layout.fillWidth: true
-            text: row.preview.length > 0 ? row.preview : qsTr("No text yet")
+            textFormat: row.query.length > 0 && row.preview.length > 0 ? Text.StyledText : Text.PlainText
+            tipText: row.preview
+            text: row.preview.length > 0 ? (row.query.length > 0 ? row.marked(row.preview) : row.preview) : qsTr("No text yet")
             size: 12.5
             color: row.preview.length > 0 ? UI.Style.inkMuted : UI.Style.inkSubtle
         }

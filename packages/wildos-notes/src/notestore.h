@@ -133,6 +133,10 @@ private:
     void saveCreatedSoon();
     void saveCreatedNow();
     bool matches(const Note &note) const;
+    // Moves, adds and takes away rows to reach the new list, one change at
+    // a time so the list can animate them; false when that would take so
+    // many steps that a reset is better.
+    bool moveRowsTo(const QList<Note> &notes, const QStringList &paths);
     void rememberTrashed(const QString &from, const QString &inBin);
 
     struct Trashed {
@@ -146,8 +150,12 @@ private:
 
     QString m_root;
     QList<Note> m_all;
-    QList<int> m_rows;
+    // The notes listed, as they were when listed: rows answer from these,
+    // so a rescan can rebuild m_all while the list is moved into place.
+    QList<Note> m_shown;
     QStringList m_rowPaths;
+    // Dates read "Today" or a weekday, so they are read again past midnight.
+    QDate m_shownDay;
     QStringList m_notebooks;
     QString m_viewKind = QStringLiteral("all");
     QString m_viewKey;
