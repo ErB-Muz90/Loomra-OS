@@ -73,6 +73,34 @@ PageScroll {
         spacing: 10
 
         SectionTitle {
+            text: qsTr("When a Windows app won't run")
+        }
+
+        UI.Card {
+            Layout.fillWidth: true
+
+            Column {
+                width: parent.width
+
+                // Windows mode, the background Windows VM, has a page of
+                // its own (WinModeSettings.dc).
+                UI.SettingRow {
+                    title: qsTr("Windows mode")
+                    description: WindowsMode.state === "ready" ? qsTr("Set up. Office and other Windows programs open in their own windows.")
+                        : WindowsMode.state === "setup" ? qsTr("Setting up in the background")
+                        : qsTr("Runs the hardest apps in a real copy of Windows, using the licence built into this PC")
+                    chevron: true
+                    onClicked: Navigator.open("windowsmode")
+                }
+            }
+        }
+    }
+
+    ColumnLayout {
+        Layout.fillWidth: true
+        spacing: 10
+
+        SectionTitle {
             text: qsTr("Installed Windows apps")
         }
 
@@ -137,34 +165,6 @@ PageScroll {
                     description: WindowsApps.installed
                         ? qsTr("Open a Windows installer, an .exe or .msi file, and Wild OS offers to set it up here.")
                         : qsTr("Once Windows app support is installed, apps you set up appear here.")
-                }
-            }
-        }
-    }
-
-    ColumnLayout {
-        Layout.fillWidth: true
-        spacing: 10
-
-        SectionTitle {
-            text: qsTr("When a Windows app won't run")
-        }
-
-        UI.Card {
-            Layout.fillWidth: true
-
-            Column {
-                width: parent.width
-
-                // Windows mode, the background Windows VM, has a page of
-                // its own (WinModeSettings.dc).
-                UI.SettingRow {
-                    title: qsTr("Windows mode")
-                    description: WindowsMode.state === "ready" ? qsTr("Set up. Office and other Windows programs open in their own windows.")
-                        : WindowsMode.state === "setup" ? qsTr("Setting up in the background")
-                        : qsTr("Runs the hardest apps in a real copy of Windows, using the licence built into this PC")
-                    chevron: true
-                    onClicked: Navigator.open("windowsmode")
                 }
             }
         }
