@@ -1,5 +1,6 @@
 #include "loading.h"
 
+#include <QCoreApplication>
 #include <QFont>
 #include <QFontMetricsF>
 #include <QLinearGradient>
@@ -18,13 +19,14 @@ namespace
 // The board's loop and where the window starts in it (wlwin begins at 2%).
 constexpr double loop = 9.0;
 constexpr double introOffset = 0.18;
-// Where the board's app is ready: the light has run its laps and the full
-// trace starts (wlcomplete, 59.5%).
+// Where the board's loop holds while the light runs its laps (wlcomplete
+// would start here once the app is ready).
 constexpr double readyPercent = 59.5;
 constexpr double lap = 1.75;
 constexpr double boardLength = 441;
-constexpr double slowAfter = 20;
 constexpr double titleBar = 40;
+// How long a new status line takes to fade in over the old.
+constexpr double wordsFade = 0.27;
 
 // branding/logo/wild-os-mark.svg, as the board has it.
 const QPointF wPoints[] = {{37, 17},        {50.34, 40},      {64.75, 64.84}, {79.16, 40},     {92.5, 17},  {105.84, 40},
@@ -79,11 +81,6 @@ double keyframes(double x, std::initializer_list<std::pair<double, double>> stop
     return last->second;
 }
 
-double completeCurve(double u)
-{
-    return bezier(u, 0.45, 0, 0.2, 1);
-}
-
 QLinearGradient wla()
 {
     QLinearGradient g(0, 17, 0, 113);
@@ -108,6 +105,11 @@ QFont font(double px, int weight = QFont::Normal)
     f.setPixelSize(int(std::lround(px)));
     f.setWeight(QFont::Weight(weight));
     return f;
+}
+
+QString tr(const char *text)
+{
+    return QCoreApplication::translate("LoadingView", text);
 }
 
 QColor rgba(int r, int g, int b, double a)
@@ -231,8 +233,10 @@ void LoadingView::start(const QString &appName, const QIcon &icon, bool reducedM
     m_app = appName;
     m_icon = icon;
     m_still = reducedMotion;
-    m_stage = Stage::Starting;
-    m_finishAt = -1;
+    m_words.clear();
+    m_extra.clear();
+    m_previousWords.clear();
+    m_wordsAt = -1;
     m_clock.start();
 }
 
@@ -241,12 +245,20 @@ double LoadingView::seconds() const
     return m_clock.isValid() ? m_clock.elapsed() / 1000.0 : 0;
 }
 
-void LoadingView::setStage(Stage stage)
+void LoadingView::setStatus(const QString &words, const QString &extra)
 {
-    if (stage != m_stage) {
-        m_stage = stage;
-        m_stageAt = seconds();
+    if (words != m_words) {
+        // Before the line has shown at all there is nothing to fade from.
+        m_previousWords = m_wordsAt < 0 ? QString() : m_words;
+        m_words = words;
+        m_wordsAt = seconds();
     }
+    m_extra = extra;
+}
+
+void LoadingView::setSlow(bool slow)
+{
+    m_slow = slow;
 }
 
 void LoadingView::setReason(const QString &reason, int percent, const QString &progress)
@@ -256,23 +268,23 @@ void LoadingView::setReason(const QString &reason, int percent, const QString &p
     m_progress = progress;
 }
 
-void LoadingView::finish()
-{
-    if (m_finishAt < 0) {
-        m_finishAt = seconds();
-    }
-}
-
 bool LoadingView::slow() const
 {
-    return m_ended || (m_finishAt < 0 && !m_arrived && seconds() >= slowAfter);
+    return m_ended || (m_slow && !m_arrived);
 }
 
-void LoadingView::setEnded()
+void LoadingView::setEnded(const QString &heading, const QString &reason)
 {
     m_ended = true;
-    m_reason = QStringLiteral("It may have run into a problem. You can try opening it again.");
+    m_endedHeading = heading;
+    m_reason = reason;
     m_percent = -1;
+}
+
+void LoadingView::clearEnded()
+{
+    m_ended = false;
+    m_endedHeading.clear();
 }
 
 double LoadingView::introPercent() const
@@ -283,36 +295,12 @@ double LoadingView::introPercent() const
     return std::min((seconds() + introOffset) / loop * 100, readyPercent);
 }
 
-double LoadingView::finishPercent() const
-{
-    if (m_finishAt < 0) {
-        return introPercent();
-    }
-    if (m_still) {
-        return 100;
-    }
-    return std::min(readyPercent + (seconds() - m_finishAt) / loop * 100, 100.0);
-}
-
-bool LoadingView::done() const
-{
-    return m_finishAt >= 0 && finishPercent() >= 79;
-}
-
 bool LoadingView::animating() const
 {
     // The light keeps running its laps however long opening takes: a still
     // picture on screen reads as something that has stopped. Once the app
     // has ended nothing is under way, and nothing moves.
     return !m_still && !m_ended;
-}
-
-double LoadingView::appOpacity() const
-{
-    if (m_finishAt < 0) {
-        return 0;
-    }
-    return keyframes(finishPercent(), {{70, 0}, {79, 1}});
 }
 
 QRectF LoadingView::buttonRect(Hit which, const QSizeF &size) const
@@ -325,7 +313,7 @@ QRectF LoadingView::buttonRect(Hit which, const QSizeF &size) const
     }
 }
 
-void LoadingView::paintTitleBar(QPainter &p, const QSizeF &size, double chipOpacity) const
+void LoadingView::paintTitleBar(QPainter &p, const QSizeF &size) const
 {
     p.fillRect(QRectF(0, 0, size.width(), titleBar), rgba(9, 11, 15, 0.55));
     double x = 14;
@@ -339,20 +327,17 @@ void LoadingView::paintTitleBar(QPainter &p, const QSizeF &size, double chipOpac
     const double nameWidth = QFontMetricsF(name).horizontalAdvance(m_app);
     p.drawText(QRectF(x, 0, nameWidth + 2, titleBar), Qt::AlignVCenter | Qt::AlignLeft, m_app);
     x += nameWidth + 10;
-    if (chipOpacity > 0) {
+    {
         const QFont chipFont = font(11);
         const QString chip = QStringLiteral("Windows");
         const double w = QFontMetricsF(chipFont).horizontalAdvance(chip) + 16;
         const QRectF r(x, 10, w, 20);
-        const double before = p.opacity();
-        p.setOpacity(before * chipOpacity);
         p.setPen(Qt::NoPen);
         p.setBrush(rgba(143, 180, 255, 0.14));
         p.drawRoundedRect(r, 10, 10);
         p.setFont(chipFont);
         p.setPen(QColor(0xb9, 0xcf, 0xff));
         p.drawText(r, Qt::AlignCenter, chip);
-        p.setOpacity(before);
     }
     const QColor ink(0xee, 0xf1, 0xf8);
     for (Hit b : {Hit::Minimise, Hit::Maximise, Hit::Close}) {
@@ -388,7 +373,7 @@ void LoadingView::paintMark(QPainter &p, const QPointF &origin, double x, double
     const double o = p.opacity();
 
     // wlbase: the dim W the light runs over.
-    const double base = m_still ? 1 : keyframes(x, {{9, 0}, {13, 1}, {62, 1}, {70, 0}});
+    const double base = m_still ? 1 : keyframes(x, {{9, 0}, {13, 1}});
     if (base > 0) {
         p.setOpacity(o * (base * 0.12));
         p.fillPath(m_w, wla());
@@ -401,19 +386,11 @@ void LoadingView::paintMark(QPainter &p, const QPointF &origin, double x, double
     // 9.13 stops it when opening takes longer; it keeps running here, so
     // the slow state never looks like a crash.
     if (!m_still) {
-        const double on = m_ended ? 0 : keyframes(x, {{12, 0}, {14, 1}, {59.5, 1}, {61.5, 0}});
+        const double on = m_ended ? 0 : keyframes(x, {{12, 0}, {14, 1}});
         if (on > 0) {
             const double offset = boardLength * (1 - std::fmod(t + introOffset, lap) / lap);
             glowStroke(p, along(boardLength - offset, 64, m_length), on, true);
         }
-    }
-
-    // wlfill: the W in full colour as the app arrives.
-    const double fill = keyframes(x, {{62, 0}, {66.5, 1}, {71, 1}, {76, 0}});
-    if (fill > 0) {
-        p.setOpacity(o * (fill));
-        p.fillPath(m_w, wla());
-        p.setOpacity(o);
     }
 
     // wldraw: the outline drawing itself in.
@@ -427,38 +404,13 @@ void LoadingView::paintMark(QPainter &p, const QPointF &origin, double x, double
         }
     }
 
-    // wlcomplete: one full trace once the app is ready.
-    if (m_finishAt >= 0 && !m_still) {
-        const double drawn = boardLength - keyframes(x, {{59.5, 441}, {66, 0}}, completeCurve);
-        const double opacity = keyframes(x, {{66, 1}, {70, 0}});
-        if (drawn > 0 && opacity > 0) {
-            glowStroke(p, along(0, drawn, m_length), opacity, false);
-        }
-    }
-
-    // wlflash: the spark's flash.
-    const double flash = keyframes(x, {{64.9, 0}, {67, 0.95}, {73, 0}});
-    if (flash > 0) {
-        const double s = keyframes(x, {{64.9, 0.3}, {67, 1}, {73, 1.9}});
-        QRadialGradient g(sparkCentre, 34 * s);
-        g.setColorAt(0, rgba(255, 255, 255, 0.95));
-        g.setColorAt(0.45, rgba(185, 207, 255, 0.4));
-        g.setColorAt(1, rgba(185, 207, 255, 0));
-        p.setOpacity(o * (std::min(1.0, flash / 0.95)));
-        p.setPen(Qt::NoPen);
-        p.setBrush(g);
-        p.drawEllipse(sparkCentre, 34 * s, 34 * s);
-        p.setOpacity(o);
-    }
-
-    // wldia: the spark grows in, pulses when the app is ready, and goes.
-    const double dia = m_still ? 1 : keyframes(x, {{3, 0}, {6.5, 1}, {69, 1}, {74, 0}});
+    // wldia: the spark grows in.
+    const double dia = m_still ? 1 : keyframes(x, {{3, 0}, {6.5, 1}});
     if (dia > 0) {
-        const double s = m_still ? 1 : keyframes(x, {{3, 0}, {6.5, 1}, {63, 1}, {66.5, 1.35}, {69, 1}, {74, 0.6}});
+        const double s = m_still ? 1 : keyframes(x, {{3, 0}, {6.5, 1}});
         const double turn = m_still ? 0 : keyframes(x, {{3, -45}, {6.5, 0}});
-        const double shift = m_still ? 0 : keyframes(x, {{69, 0}, {74, 1}});
         p.save();
-        p.translate(sparkCentre + QPointF(10 * shift, -10 * shift));
+        p.translate(sparkCentre);
         p.rotate(turn);
         p.scale(s, s);
         p.translate(-sparkCentre);
@@ -472,7 +424,7 @@ void LoadingView::paintMark(QPainter &p, const QPointF &origin, double x, double
 void LoadingView::paint(QPainter &p, const QSizeF &size, bool background, bool foreground) const
 {
     const double t = seconds();
-    const double x = finishPercent();
+    const double x = introPercent();
     p.save();
     p.setRenderHint(QPainter::Antialiasing);
     p.setRenderHint(QPainter::TextAntialiasing);
@@ -480,15 +432,10 @@ void LoadingView::paint(QPainter &p, const QSizeF &size, bool background, bool f
     // wlwin: the window fades and grows in from 97%, about 50% 40%.
     const double intro = m_still ? 1 : keyframes(std::min((t + introOffset) / loop * 100, 4.5), {{2, 0}, {4.5, 1}});
     const double introScale = m_still ? 1 : keyframes(std::min((t + introOffset) / loop * 100, 4.5), {{2, 0.97}, {4.5, 1}});
-    // wlloader: the loader fades out (and grows to 104%) as the app fades in.
-    const double loader = keyframes(x, {{70, 1}, {78, 0}});
-    const double loaderScale = keyframes(x, {{70, 1}, {78, 1.04}});
-    const double chip = keyframes(x, {{70, 1}, {78, 0}});
-
     p.translate(size.width() / 2, size.height() * 0.4);
     p.scale(introScale, introScale);
     p.translate(-size.width() / 2, -size.height() * 0.4);
-    p.setOpacity(intro * loader);
+    p.setOpacity(intro);
 
     QPainterPath frame;
     frame.addRoundedRect(QRectF(QPointF(0, 0), size).adjusted(0.5, 0.5, -0.5, -0.5), 12, 12);
@@ -516,11 +463,11 @@ void LoadingView::paint(QPainter &p, const QSizeF &size, bool background, bool f
     }
 
     if (background) {
-        paintTitleBar(p, size, chip);
+        paintTitleBar(p, size);
     }
     if (!foreground) {
         p.restore();
-        p.setOpacity(intro * loader);
+        p.setOpacity(intro);
         p.setPen(QPen(rgba(255, 255, 255, 0.11), 1));
         p.setBrush(Qt::NoBrush);
         p.drawPath(frame);
@@ -528,11 +475,7 @@ void LoadingView::paint(QPainter &p, const QSizeF &size, bool background, bool f
         return;
     }
 
-    // The body, scaled with wlloader about its centre.
     p.save();
-    p.translate(body.center());
-    p.scale(loaderScale, loaderScale);
-    p.translate(-body.center());
 
     const bool isSlow = slow();
     const QFont titleFont = font(22, 480);
@@ -554,35 +497,34 @@ void LoadingView::paint(QPainter &p, const QSizeF &size, bool background, bool f
     paintMark(p, QPointF(body.center().x() - 75, markTop), x, t);
 
     double y = markTop + 150 + 26;
-    const double title = m_still ? 1 : keyframes(x, {{6, 0}, {10, 1}, {70, 1}, {74, 0}});
+    const double title = m_still ? 1 : keyframes(x, {{6, 0}, {10, 1}});
     const double rise = m_still ? 0 : keyframes(x, {{6, 6}, {10, 0}});
-    p.setOpacity(intro * loader * title);
+    p.setOpacity(intro * title);
     p.setFont(titleFont);
     p.setPen(Qt::white);
-    const QString heading = (m_ended  ? QStringLiteral("%1 closed before it opened")
-                             : isSlow ? QStringLiteral("Still opening %1")
-                                      : QStringLiteral("Opening %1"))
-                                .arg(m_app);
+    const QString heading = m_ended ? m_endedHeading : (isSlow ? tr("Still opening %1") : tr("Opening %1")).arg(m_app);
     p.drawText(QRectF(0, y + rise, size.width(), titleHeight), Qt::AlignCenter, heading);
     y += titleHeight + 10;
 
     p.setFont(bodyFont);
     if (!isSlow) {
-        // wls1 and wls2: "Starting Windows mode", then "Almost ready" once
-        // the app's own process is up and drawing.
+        // wls1 and wls2: the stage Windows is at, each new one fading in
+        // over the one before.
         const double in = m_still ? 1 : keyframes(x, {{10, 0}, {13, 1}});
-        const double out = keyframes(x, {{68, 1}, {71, 0}});
-        const double fade = 0.27;
-        const double since = t - m_stageAt;
-        const double almost = m_stage == Stage::AlmostReady ? (m_still ? 1 : std::clamp(since / fade, 0.0, 1.0)) : 0;
+        const double now = m_still || m_wordsAt < 0 ? 1 : std::clamp((t - m_wordsAt) / wordsFade, 0.0, 1.0);
         const QRectF line(0, y, size.width(), 20);
+        auto withExtra = [this](const QString &words) {
+            return m_extra.isEmpty() ? words : tr("%1 \u00b7 %2").arg(words, m_extra);
+        };
         p.setPen(rgba(232, 236, 248, 0.85));
-        p.setOpacity(intro * loader * 0.75 * in * out * (1 - almost));
-        p.drawText(line, Qt::AlignCenter, QStringLiteral("Starting Windows mode"));
-        p.setOpacity(intro * loader * 0.75 * out * almost);
-        p.drawText(line, Qt::AlignCenter, QStringLiteral("Almost ready"));
+        if (!m_previousWords.isEmpty() && now < 1) {
+            p.setOpacity(intro * 0.75 * in * (1 - now));
+            p.drawText(line, Qt::AlignCenter, m_previousWords);
+        }
+        p.setOpacity(intro * 0.75 * in * now);
+        p.drawText(line, Qt::AlignCenter, withExtra(m_words));
     } else {
-        p.setOpacity(intro * loader);
+        p.setOpacity(intro);
         p.setPen(rgba(232, 236, 248, 0.85));
         drawParagraph(p, m_reason, bodyFont, 440, 14 * 1.55, QPointF(size.width() / 2, y), true);
         y += reasonHeight + 26;
@@ -595,7 +537,7 @@ void LoadingView::paint(QPainter &p, const QSizeF &size, bool background, bool f
             p.drawRoundedRect(QRectF(track.topLeft(), QSizeF(320 * std::clamp(m_percent, 0, 100) / 100.0, 4)), 2, 2);
             p.setFont(font(12));
             p.setPen(rgba(232, 236, 248, 0.6));
-            p.drawText(QRectF(0, y + 4 + 8, size.width(), 15), Qt::AlignCenter, m_progress.isEmpty() ? QStringLiteral("%1% done").arg(m_percent) : m_progress);
+            p.drawText(QRectF(0, y + 4 + 8, size.width(), 15), Qt::AlignCenter, m_progress.isEmpty() ? tr("%1% done").arg(m_percent) : m_progress);
             y += 4 + 8 + 15 + 26;
         }
         const QFont buttonFont = font(13);
@@ -619,7 +561,7 @@ void LoadingView::paint(QPainter &p, const QSizeF &size, bool background, bool f
     p.restore();
     p.restore();
     if (background) {
-        p.setOpacity(intro * loader);
+        p.setOpacity(intro);
         p.setPen(QPen(rgba(255, 255, 255, 0.11), 1));
         p.setBrush(Qt::NoBrush);
         p.drawPath(frame);
@@ -668,9 +610,9 @@ LoadingView::Hit LoadingView::hitTest(const QPointF &at, const QSizeF &size) con
 std::pair<std::pair<QString, LoadingView::Hit>, std::pair<QString, LoadingView::Hit>> LoadingView::buttons() const
 {
     if (m_ended) {
-        return {{QStringLiteral("Try again"), Hit::Retry}, {QStringLiteral("Close"), Hit::Cancel}};
+        return {{tr("Try again"), Hit::Retry}, {tr("Close"), Hit::Cancel}};
     }
-    return {{QStringLiteral("Cancel"), Hit::Cancel}, {QStringLiteral("Show details"), Hit::Details}};
+    return {{tr("Cancel"), Hit::Cancel}, {tr("Show details"), Hit::Details}};
 }
 
 QRectF LoadingView::steadyArea(const QSizeF &size) const
@@ -695,6 +637,6 @@ QRectF LoadingView::steadyArea(const QSizeF &size) const
         // Only the light moves; the words and buttons stay as painted.
         return mark;
     }
-    const QRectF status(size.width() / 2 - 200, markTop + 150 + 26 + 27 + 10, 400, 20);
+    const QRectF status(0, markTop + 150 + 26 + 27 + 10, size.width(), 20);
     return mark.united(status);
 }

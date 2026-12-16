@@ -24,6 +24,10 @@ Service::Service(Rail *rail, Client *client, QObject *parent)
     connect(rail, &Rail::loadingDetails, this, [this](quint32 token) { Q_EMIT DetailsRequested(token); });
     connect(rail, &Rail::loadingRetry, this, [this](quint32 token) { Q_EMIT RetryRequested(token); });
     connect(rail, &Rail::loadingFinished, this, [this](quint32 token, const QString &reason, quint32 id) { Q_EMIT LoadingFinished(token, reason, id); });
+    connect(rail, &Rail::launchResult, this, [this](const QString &launch, const QString &result, const QString &reason, quint32 id, double seconds) {
+        Q_EMIT LaunchResult(launch, result, reason, id, seconds);
+    });
+    connect(rail, &Rail::launchAction, this, [this](const QString &launch, const QString &action) { Q_EMIT LaunchAction(launch, action); });
     connect(client, &Client::connected, this, [this] {
         m_connected = true;
         Q_EMIT Connected();
@@ -36,6 +40,7 @@ Service::Service(Rail *rail, Client *client, QObject *parent)
 
 bool Service::registerOnBus()
 {
+    qDBusRegisterMetaType<StageTimes>();
     QDBusConnection bus = QDBusConnection::sessionBus();
     if (!bus.isConnected()) {
         return false;
@@ -50,7 +55,34 @@ bool Service::registerOnBus()
 
 uint Service::Prepare(const QString &appId, const QString &title, const QString &icon, const QString &program, uint delayMs)
 {
-    return m_rail->prepare(appId, title, icon, program, int(std::min(delayMs, 5000u)));
+    return m_rail->prepare(appId, title, icon, program, int(std::min(delayMs, 5000u)), QString(), LaunchProgress::Opening);
+}
+
+uint Service::PrepareLaunch(const QString &appId, const QString &title, const QString &icon, const QString &program, uint delayMs, const QString &launchId)
+{
+    // Asked for through a connection that is open: Windows is running and
+    // signed in, and the app is being started.
+    return m_rail->prepare(appId, title, icon, program, int(std::min(delayMs, 5000u)), launchId, LaunchProgress::Opening);
+}
+
+bool Service::LaunchStage(const QString &launchId, const QString &stage, double elapsed, double remaining, const StageTimes &expected)
+{
+    QHash<QString, double> times;
+    for (auto it = expected.cbegin(); it != expected.cend(); ++it) {
+        times.insert(it.key(), it.value());
+    }
+    return m_rail->launchStage(launchId, LaunchProgress::stageOf(stage), elapsed, remaining, times);
+}
+
+bool Service::CancelLaunch(const QString &launchId)
+{
+    const quint32 token = m_rail->tokenOf(launchId);
+    return token && m_rail->cancel(token, QStringLiteral("cancelled"));
+}
+
+void Service::SetWindowsState(const QString &state)
+{
+    m_rail->setWindowsState(state);
 }
 
 bool Service::Update(uint token, const QString &stage, const QString &reason, int percent, const QString &progress)
@@ -86,8 +118,12 @@ QString Service::Status()
         windows.append(QJsonObject{{QStringLiteral("id"), qint64(id)}, {QStringLiteral("app"), w ? w->appId() : QString()},
                                    {QStringLiteral("visible"), w && w->isVisible()}});
     }
-    return QString::fromUtf8(
-        QJsonDocument(QJsonObject{{QStringLiteral("connected"), m_connected}, {QStringLiteral("windows"), windows}}).toJson(QJsonDocument::Compact));
+    return QString::fromUtf8(QJsonDocument(QJsonObject{{QStringLiteral("connected"), m_connected},
+                                                       {QStringLiteral("windows"), windows},
+                                                       {QStringLiteral("launches"), m_rail->launchesJson()},
+                                                       {QStringLiteral("idleMs"), m_rail->idleMs()},
+                                                       {QStringLiteral("silentMs"), m_client->msSinceHeard()}})
+                                 .toJson(QJsonDocument::Compact));
 }
 
 QString Service::Placements()
@@ -97,7 +133,7 @@ QString Service::Placements()
 
 void Service::SavePlacement(const QString &appId, double x, double y)
 {
-    Rail::savePlacement(appId, QPoint(qRound(x), qRound(y)));
+    m_rail->placementFrom(appId, QPoint(qRound(x), qRound(y)));
 }
 
 QString Service::TakePlacement(const QString &appId, double width, double height)

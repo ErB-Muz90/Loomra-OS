@@ -1,7 +1,13 @@
 #pragma once
 
+#include <QDBusMetaType>
+#include <QMap>
 #include <QObject>
 #include <QString>
+
+// a{sd} on the bus: each stage's usual seconds.
+using StageTimes = QMap<QString, double>;
+Q_DECLARE_METATYPE(StageTimes)
 
 class Rail;
 class Client;
@@ -27,6 +33,16 @@ public Q_SLOTS:
     // `program` is the app's program as Windows names it (a path or file
     // name), which tells its windows from every other.
     uint Prepare(const QString &appId, const QString &title, const QString &icon, const QString &program, uint delayMs);
+    // The same, for the launch the agent knows by `launchId`.
+    uint PrepareLaunch(const QString &appId, const QString &title, const QString &icon, const QString &program, uint delayMs, const QString &launchId);
+    // Where a launch is: its stage (starting, preparing, signing_in,
+    // opening, almost), seconds since the click, seconds left (-1 unknown)
+    // and each stage's usual seconds on this PC. False when no launch of
+    // that id is under way.
+    bool LaunchStage(const QString &launchId, const QString &stage, double elapsed, double remaining, const StageTimes &expected);
+    bool CancelLaunch(const QString &launchId);
+    // "running", "paused" or "stopping".
+    void SetWindowsState(const QString &state);
     // Stage "almost" once the app's process is up; a reason in plain words
     // for board 9.13, with percent -1 when there is nothing to measure.
     bool Update(uint token, const QString &stage, const QString &reason, int percent, const QString &progress);
@@ -39,7 +55,9 @@ public Q_SLOTS:
     void CloseWindow(qulonglong windowId);
     // Ends the session.
     void Disconnect();
-    // {"connected": bool, "windows": [{"id": n, "app": s, "visible": b}]}
+    // {"connected": bool, "windows": [{"id": n, "app": s, "visible": b}],
+    //  "launches": [{"id": s, "stage": s, "seconds": n, ...}],
+    //  "idleMs": n (-1 while anything is on screen), "silentMs": n}
     QString Status();
     // Where each app's window was last, for the org.wildos.rdp.place KWin
     // script: {"wildos-winmode-word": {"x": n, "y": n}}.
@@ -67,6 +85,10 @@ Q_SIGNALS:
     // A window closed here that Windows did not close, with nothing unsaved
     // in it: the agent ends its program (`pid`, image `program`).
     void CloseStalled(qulonglong windowId, uint pid, const QString &program);
+    // How a launch ended; see Rail::launchResult.
+    void LaunchResult(const QString &launchId, const QString &result, const QString &reason, qulonglong windowId, double seconds);
+    // "retry" or "details" on a launch's loading window.
+    void LaunchAction(const QString &launchId, const QString &action);
     void Connected();
     void Disconnected(const QString &error, bool authFailed);
 

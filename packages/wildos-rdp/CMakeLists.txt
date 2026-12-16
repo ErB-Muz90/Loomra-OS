@@ -34,8 +34,8 @@ endforeach()
 
 qt_standard_project_setup(REQUIRES 6.8)
 
-qt_add_executable(wildos-rdp
-    src/main.cpp
+# Everything but main(), so the tests can drive the windows as the client does.
+qt_add_library(wildos-rdp-core STATIC
     src/railwindow.cpp src/railwindow.h
     src/desktopwindow.cpp src/desktopwindow.h
     src/rail.cpp src/rail.h
@@ -47,25 +47,29 @@ qt_add_executable(wildos-rdp
     src/wayland.cpp src/wayland.h
     src/kwin.cpp src/kwin.h
     src/log.cpp src/log.h
+    src/launchprogress.cpp src/launchprogress.h
     src/screens.cpp src/screens.h
     src/workareas.cpp src/workareas.h
     ${PROTOCOL_SOURCES}
 )
-target_include_directories(wildos-rdp PRIVATE ${CMAKE_CURRENT_BINARY_DIR})
-target_compile_definitions(wildos-rdp PRIVATE WILDOS_RDP_VERSION="${PROJECT_VERSION}")
-
-target_link_libraries(wildos-rdp PRIVATE
+target_include_directories(wildos-rdp-core PUBLIC ${CMAKE_CURRENT_BINARY_DIR} src)
+target_link_libraries(wildos-rdp-core PUBLIC
     Qt6::Gui Qt6::GuiPrivate Qt6::DBus
     KF6::ConfigCore KF6::WindowSystem
     wildos-rdp-engine PkgConfig::WAYLAND
 )
 
+qt_add_executable(wildos-rdp src/main.cpp)
+target_compile_definitions(wildos-rdp PRIVATE WILDOS_RDP_VERSION="${PROJECT_VERSION}")
+target_link_libraries(wildos-rdp PRIVATE wildos-rdp-core)
+
 install(TARGETS wildos-rdp RUNTIME DESTINATION ${CMAKE_INSTALL_LIBEXECDIR}/wildos)
 # Puts each Windows app where it was last time; enabled by default.
 install(DIRECTORY kwin/org.wildos.rdp.place DESTINATION ${CMAKE_INSTALL_DATADIR}/kwin/scripts)
 
-# How Windows' monitors are laid out for this desktop's screens; runs in the
-# package build, needing no display.
+# How Windows' monitors are laid out for this desktop's screens, how a launch
+# is told along, and how the log reads; they run in the package build,
+# needing no display.
 option(BUILD_TESTING "Build the tests" ON)
 if(BUILD_TESTING)
     enable_testing()
@@ -73,4 +77,11 @@ if(BUILD_TESTING)
     qt_add_executable(monitors-test tests/monitors-test.cpp)
     target_link_libraries(monitors-test PRIVATE Qt6::Test wildos-rdp-engine)
     add_test(NAME monitors COMMAND monitors-test)
+    qt_add_executable(launch-test tests/launch-test.cpp)
+    target_link_libraries(launch-test PRIVATE Qt6::Test wildos-rdp-core)
+    add_test(NAME launch COMMAND launch-test)
+    qt_add_executable(rail-test tests/rail-test.cpp)
+    target_link_libraries(rail-test PRIVATE Qt6::Test wildos-rdp-core)
+    add_test(NAME rail COMMAND rail-test)
+    set_tests_properties(rail PROPERTIES ENVIRONMENT "QT_QPA_PLATFORM=offscreen")
 endif()

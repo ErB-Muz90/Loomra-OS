@@ -1,14 +1,16 @@
 // wildos-rdp: Windows mode's RemoteApp client. Each Windows app window is a
 // window of its own on the desktop, drawn at the screen's own scale.
 //
-//   wildos-rdp [--app-id ID --title TITLE --icon ICON --reason TEXT --program EXE] /args-from:stdin
+//   wildos-rdp [--app-id ID --title TITLE --icon ICON --reason TEXT --program EXE
+//               --launch-id ID --stage STAGE] /args-from:stdin
 //   wildos-rdp --desktop /args-from:stdin
 //
 // The FreeRDP arguments are the ones xfreerdp3 takes, one per line on
 // standard input with the password last, so nothing secret is ever on a
 // command line. With --app-id the loading window for that app is on screen
 // before they arrive: the agent starts this the moment an app is opened
-// and writes them once Windows is awake.
+// and writes them once Windows is awake. --launch-id is the agent's id for
+// that launch, and --stage where Windows is with it (LaunchProgress).
 //
 // --desktop opens the whole Windows desktop in one window instead, for
 // Settings' "Open Windows desktop"; the arguments arrive the same way.
@@ -23,9 +25,14 @@
 #include "service.h"
 #include "workareas.h"
 
+#include <QDBusConnection>
+#include <QDBusMessage>
+#include <QDBusServiceWatcher>
 #include <QElapsedTimer>
 #include <QFile>
 #include <QGuiApplication>
+#include <QLocale>
+#include <QTranslator>
 #include <QScreen>
 #include <QSocketNotifier>
 #include <QTimer>
@@ -53,6 +60,8 @@ struct Options {
     QString icon;
     QString reason;
     QString program;
+    QString launchId;
+    QString stage;
     bool fromStdin = false;
     // Signs in and leaves the session ready, disconnected, for the next app.
     bool prepareSession = false;
@@ -66,9 +75,16 @@ Options parse(int argc, char **argv)
     Options o;
     for (int i = 1; i < argc; ++i) {
         const QByteArray a(argv[i]);
-        if ((a == "--app-id" || a == "--title" || a == "--icon" || a == "--reason" || a == "--program") && i + 1 < argc) {
+        if ((a == "--app-id" || a == "--title" || a == "--icon" || a == "--reason" || a == "--program" || a == "--launch-id" || a == "--stage")
+            && i + 1 < argc) {
             const QString value = QString::fromUtf8(argv[++i]);
-            (a == "--app-id" ? o.appId : a == "--title" ? o.title : a == "--icon" ? o.icon : a == "--reason" ? o.reason : o.program) = value;
+            (a == "--app-id"      ? o.appId
+             : a == "--title"     ? o.title
+             : a == "--icon"      ? o.icon
+             : a == "--reason"    ? o.reason
+             : a == "--launch-id" ? o.launchId
+             : a == "--stage"     ? o.stage
+                                  : o.program) = value;
         } else if (a == "/args-from:stdin") {
             o.fromStdin = true;
         } else if (a == "--prepare-session") {
@@ -96,6 +112,35 @@ double askedScale(const QList<QByteArray> &args)
         }
     }
     return 0;
+}
+
+// Wild OS's language for this account, from /usr/share/wildos/translations
+// as every Wild OS package installs them.
+void loadTranslations(QCoreApplication &app)
+{
+    const QLocale locale;
+    const QStringList languages = locale.uiLanguages();
+    if (languages.isEmpty() || languages.first().startsWith(QLatin1String("en")) || languages.first() == QLatin1String("C")) {
+        return;
+    }
+    auto *translator = new QTranslator(&app);
+    if (translator->load(locale, QStringLiteral("wildos-rdp"), QStringLiteral("_"), QStringLiteral("/usr/share/wildos/translations"))) {
+        QCoreApplication::installTranslator(translator);
+    } else {
+        delete translator;
+    }
+}
+
+// The signals sent so far reach the bus before the process ends: a call
+// answered by the bus comes back only after everything queued before it.
+void flushBus()
+{
+    QDBusConnection bus = QDBusConnection::sessionBus();
+    if (bus.isConnected()) {
+        bus.call(QDBusMessage::createMethodCall(QStringLiteral("org.freedesktop.DBus"), QStringLiteral("/org/freedesktop/DBus"),
+                                                QStringLiteral("org.freedesktop.DBus"), QStringLiteral("GetId")),
+                 QDBus::Block, 1000);
+    }
 }
 
 // Reads the arguments (password last) from standard input, keeps the
@@ -160,6 +205,7 @@ int main(int argc, char **argv)
     QGuiApplication::setDesktopFileName(QStringLiteral("wildos-winmode"));
     QGuiApplication app(argc, argv);
     QGuiApplication::setQuitOnLastWindowClosed(false);
+    loadTranslations(app);
 
     Options options = parse(argc, argv);
 
@@ -184,7 +230,7 @@ int main(int argc, char **argv)
     // A program Windows mode has no entry for still has a name to show; its
     // window gets the program's own app id when Windows names it.
     if (!options.appId.isEmpty() || !options.title.isEmpty()) {
-        coldToken = rail.prepare(options.appId, options.title, options.icon, options.program);
+        coldToken = rail.prepare(options.appId, options.title, options.icon, options.program, 0, options.launchId, LaunchProgress::stageOf(options.stage));
         rail.setCold(coldToken);
         if (!options.reason.isEmpty()) {
             rail.update(coldToken, QString(), options.reason, -1, QString());
@@ -204,6 +250,7 @@ int main(int argc, char **argv)
     });
 
     startSelfTest(&rail, &client);
+    QObject::connect(&client, &Client::appStarted, &rail, [&rail] { rail.advanceLaunches(LaunchProgress::Opening, true); });
 
     // Not for a session only being made ready: it ends in a moment and
     // shows nothing.
@@ -244,7 +291,9 @@ int main(int argc, char **argv)
         QCoreApplication::exit(error.isEmpty() ? 0 : authFailed ? 2 : 1);
     });
 
+    bool begun = false;
     auto begin = [&](const QList<QByteArray> &args) {
+        begun = true;
         QString error;
         if (!client.configure(args, &error)) {
             qWarning("wildos-rdp: %s", qPrintable(error));
@@ -292,6 +341,7 @@ int main(int argc, char **argv)
         client.setDisplay(layout.size() > 1 ? monitors::bounds(layout).size() : primary.rect.size(), primary.scale);
         qInfo("wildos-rdp: connecting at scale %.2f, monitors %s", primary.scale, qPrintable(monitors::describe(layout)));
         connecting.start();
+        rail.advanceLaunches(LaunchProgress::SigningIn, true);
         client.start();
     };
 
@@ -356,8 +406,44 @@ int main(int argc, char **argv)
         });
     }
 
+    // Never left behind with nothing on screen: once the agent that started
+    // it has gone (it restarted, or the session is ending), or the
+    // connection it was started for never came. A connection with nothing
+    // on screen is otherwise the agent's to keep or end: it keeps Windows'
+    // session ready for the next app.
+    bool agentGone = false;
+    QDBusServiceWatcher agentWatch(QStringLiteral("org.wildos.WindowsMode1"), QDBusConnection::sessionBus(), QDBusServiceWatcher::WatchForUnregistration);
+    QObject::connect(&agentWatch, &QDBusServiceWatcher::serviceUnregistered, &app, [&] {
+        qInfo("wildos-rdp: Windows mode's agent has gone");
+        agentGone = true;
+    });
+    QTimer orphan;
+    orphan.setInterval(5000);
+    QObject::connect(&orphan, &QTimer::timeout, &app, [&] {
+        const qint64 idle = rail.idleMs();
+        if (quitting || options.prepareSession || idle < 0) {
+            return;
+        }
+        const bool abandoned = agentGone && idle >= 30000;
+        const bool neverStarted = !begun && !client.running() && idle >= 10 * 60 * 1000;
+        if (!abandoned && !neverStarted) {
+            return;
+        }
+        qInfo("wildos-rdp: nothing on screen for %lld s and %s; ending", idle / 1000,
+              abandoned ? "the agent that started this has gone" : "no connection was ever asked for");
+        quitting = true;
+        if (client.running()) {
+            client.stop();
+            QTimer::singleShot(2000, &app, [] { QCoreApplication::exit(0); });
+        } else {
+            QCoreApplication::exit(0);
+        }
+    });
+    orphan.start();
+
     const int code = app.exec();
     rail.closeAll();
+    flushBus();
     workAreas.stop();
     if (client.running()) {
         // FreeRDP is stuck in a call that does not return (a connection to a

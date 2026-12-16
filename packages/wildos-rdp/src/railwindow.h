@@ -62,9 +62,16 @@ public:
     // A loading window (boards 9.11 to 9.13).
     void startLoading(const QString &title, const QIcon &icon, const QSize &size);
     void stopLoading();
-    void setLoadingStage(LoadingView::Stage stage);
-    void setLoadingEnded();
+    void setLoadingStatus(const QString &words, const QString &extra);
+    void setLoadingSlow(bool slow);
+    bool loadingSlow() const { return m_view.slow(); }
+    void setLoadingEnded(const QString &heading, const QString &reason);
     void setLoadingReason(const QString &reason, int percent, const QString &progress);
+    // Windows has sent a picture of the window.
+    bool hasPicture() const { return m_hasSurface || m_primary; }
+    // Windows stopped answering: the window says so over the app until the
+    // connection is back.
+    void setUnresponsive(bool unresponsive);
     // Hands the window over to Windows window `id`. It keeps showing the
     // loading mark until the first picture of the app arrives.
     void adopt(quint32 id);
@@ -128,6 +135,10 @@ private:
     void paintLoading(QPainter &p) const;
     void loadingPress(QMouseEvent *event);
     void appReady();
+    // The loading window's last picture over the app, fading out.
+    void paintFade(QPainter &p);
+    void paintUnresponsive(QPainter &p) const;
+    bool m_unresponsive = false;
     // The app's window has drawn (at this size, in Windows' pixels).
     void handoffContent(const QSize &drawn);
     // The loading window's size changes about its centre, through KWin.
@@ -210,6 +221,10 @@ private:
     bool m_handoffResizing = false;
     QSize m_targetSize;
     QImage m_loadingBackground;
+    // The crossfade into the app: what the loading window last showed, and
+    // when the app took over.
+    QImage m_fade;
+    QElapsedTimer m_fadeClock;
     QImage m_remoteIcon;
     bool m_iconSent = false;
 

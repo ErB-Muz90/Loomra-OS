@@ -1,0 +1,222 @@
+// Rail's launch handling against RAIL orders as Windows sends them, with no
+// Windows: the client never connects, and the orders, program names and
+// pictures are fed to Rail through the client's own signals. Runs on the
+// offscreen platform.
+
+#include "client.h"
+#include "rail.h"
+#include "railwindow.h"
+
+#include <QSignalSpy>
+#include <QTest>
+
+#include <freerdp/window.h>
+
+namespace
+{
+QStringList lines;
+
+void capture(QtMsgType, const QMessageLogContext &, const QString &text)
+{
+    lines.append(text);
+}
+
+bool logged(const QString &part)
+{
+    for (const QString &l : std::as_const(lines)) {
+        if (l.contains(part)) {
+            return true;
+        }
+    }
+    return false;
+}
+
+constexpr quint32 appStyle = WS_CAPTION | WS_SYSMENU | WS_THICKFRAME | WS_MINIMIZEBOX | WS_MAXIMIZEBOX;
+
+RailOrder created(quint32 id, quint32 show, QSize size, const QString &title = QStringLiteral("Mozilla Firefox"))
+{
+    RailOrder o;
+    o.id = id;
+    o.created = true;
+    o.fields = WINDOW_ORDER_FIELD_STYLE | WINDOW_ORDER_FIELD_SHOW | WINDOW_ORDER_FIELD_TITLE | WINDOW_ORDER_FIELD_WND_OFFSET
+               | WINDOW_ORDER_FIELD_WND_SIZE | WINDOW_ORDER_FIELD_OWNER;
+    o.style = appStyle;
+    o.showState = show;
+    o.title = title;
+    o.offset = QPoint(100, 100);
+    o.size = size;
+    return o;
+}
+
+RailOrder shown(quint32 id, quint32 show)
+{
+    RailOrder o;
+    o.id = id;
+    o.fields = WINDOW_ORDER_FIELD_SHOW;
+    o.showState = show;
+    return o;
+}
+}
+
+class RailTest : public QObject
+{
+    Q_OBJECT
+
+private Q_SLOTS:
+    void init()
+    {
+        lines.clear();
+        qInstallMessageHandler(capture);
+    }
+
+    void cleanup()
+    {
+        qInstallMessageHandler(nullptr);
+    }
+
+    // 16 Dec, 16:59: Firefox's first window takes the loading window, then
+    // Firefox hides it before it draws and keeps its real window hidden.
+    // The loading window waits again, finds the hidden window, asks Windows
+    // to show it, and the launch is visible once that window has drawn.
+    void firefoxHidesItsFirstWindow()
+    {
+        Client client;
+        Rail rail(&client, 1.0);
+        QSignalSpy results(&rail, &Rail::launchResult);
+        const quint32 token = rail.prepare(QStringLiteral("wildos-winmode-firefox"), QStringLiteral("Firefox"), QString(),
+                                           QStringLiteral("C:\\Program Files\\Mozilla Firefox\\firefox.exe"), 0, QStringLiteral("ff1"),
+                                           LaunchProgress::Opening);
+        Q_EMIT client.windowChanged(created(0x2005a, 5, QSize(800, 600)));
+        Q_EMIT client.windowProcess(0x2005a, QStringLiteral("C:\\Program Files\\Mozilla Firefox\\firefox.exe"), QString(), 8624);
+        QVERIFY(logged(QStringLiteral("takes over loading window %1").arg(token)));
+        QVERIFY(results.isEmpty());
+
+        Q_EMIT client.windowChanged(shown(0x2005a, 0));
+        QVERIFY(logged(QStringLiteral("waits again")));
+        Q_EMIT client.windowDeleted(0x2005a);
+        Q_EMIT client.windowChanged(created(0x8004e, 0, QSize(1618, 936)));
+        Q_EMIT client.surfaceDamaged(0x8004e, 7, QRect(0, 0, 1618, 936), QSize(1618, 936));
+        // The hidden window's program is asked for after the wait.
+        QTest::qWait(3300);
+        Q_EMIT client.windowProcess(0x8004e, QStringLiteral("C:\\Program Files\\Mozilla Firefox\\firefox.exe"), QString(), 8700);
+        QTRY_VERIFY_WITH_TIMEOUT(logged(QStringLiteral("Windows keeps it hidden; asked Windows to show it; launch=ff1")), 3000);
+        QVERIFY(results.isEmpty());
+
+        // Windows shows it.
+        Q_EMIT client.windowChanged(shown(0x8004e, 5));
+        QVERIFY(logged(QStringLiteral("takes over loading window %1").arg(token)));
+        QTRY_COMPARE_WITH_TIMEOUT(results.size(), 1, 6000);
+        QCOMPARE(results[0][0].toString(), QStringLiteral("ff1"));
+        QCOMPARE(results[0][1].toString(), QStringLiteral("visible"));
+        QCOMPARE(results[0][3].toUInt(), 0x8004eu);
+        RailWindow *w = rail.window(0x8004e);
+        QVERIFY(w);
+        QVERIFY(!w->loading());
+    }
+
+    // 17:00:29: a launch cancelled on its loading window, then the same app
+    // opened again: the new launch's window is never closed on sight.
+    void relaunchAfterCancel()
+    {
+        Client client;
+        Rail rail(&client, 1.0);
+        const QString notepad = QStringLiteral("C:\\Windows\\notepad.exe");
+        const quint32 first = rail.prepare(QStringLiteral("wildos-winmode-notepad"), QStringLiteral("Notepad"), QString(), notepad, 0, QStringLiteral("n1"));
+        QSignalSpy results(&rail, &Rail::launchResult);
+        rail.cancelledHere(first);
+        QCOMPARE(results.size(), 1);
+        QCOMPARE(results[0][2].toString(), QStringLiteral("cancelled"));
+
+        rail.prepare(QStringLiteral("wildos-winmode-notepad"), QStringLiteral("Notepad"), QString(), notepad, 500, QStringLiteral("n2"), LaunchProgress::Opening);
+        Q_EMIT client.windowChanged(created(0x200fc, 5, QSize(900, 700), QStringLiteral("Untitled - Notepad")));
+        Q_EMIT client.windowProcess(0x200fc, notepad, QString(), 8380);
+        QVERIFY(logged(QStringLiteral("opened before loading window")));
+        QVERIFY(!logged(QStringLiteral("closed without being shown")));
+        QVERIFY(rail.window(0x200fc));
+    }
+
+    // A cancelled launch's window that comes with no new launch is still
+    // closed unseen.
+    void cancelledWindowStillClosed()
+    {
+        Client client;
+        Rail rail(&client, 1.0);
+        const QString notepad = QStringLiteral("C:\\Windows\\notepad.exe");
+        const quint32 token = rail.prepare(QStringLiteral("wildos-winmode-notepad"), QStringLiteral("Notepad"), QString(), notepad);
+        rail.cancelledHere(token);
+        Q_EMIT client.windowChanged(created(0x300aa, 5, QSize(900, 700), QStringLiteral("Untitled - Notepad")));
+        Q_EMIT client.windowProcess(0x300aa, notepad, QString(), 9000);
+        QVERIFY(logged(QStringLiteral("closed without being shown")));
+    }
+
+    // The agent's cancel is not the person's: the app's window is not
+    // closed for it.
+    void agentCancelKeepsWindows()
+    {
+        Client client;
+        Rail rail(&client, 1.0);
+        const QString notepad = QStringLiteral("C:\\Windows\\notepad.exe");
+        const quint32 token = rail.prepare(QStringLiteral("wildos-winmode-notepad"), QStringLiteral("Notepad"), QString(), notepad);
+        QVERIFY(rail.cancel(token, QStringLiteral("cancelled")));
+        Q_EMIT client.windowChanged(created(0x300ab, 5, QSize(900, 700), QStringLiteral("Untitled - Notepad")));
+        Q_EMIT client.windowProcess(0x300ab, notepad, QString(), 9001);
+        QVERIFY(!logged(QStringLiteral("closed without being shown")));
+    }
+
+    // The agent says the app ended: one result, "closed", and Try again
+    // closes the window and asks the agent for a new launch.
+    void endedThenRetry()
+    {
+        Client client;
+        Rail rail(&client, 1.0);
+        QSignalSpy results(&rail, &Rail::launchResult);
+        QSignalSpy actions(&rail, &Rail::launchAction);
+        const quint32 token = rail.prepare(QStringLiteral("wildos-winmode-paint"), QStringLiteral("Paint"), QString(), QStringLiteral("mspaint.exe"), 0,
+                                           QStringLiteral("p1"), LaunchProgress::Opening);
+        QVERIFY(rail.update(token, QStringLiteral("ended"), QString(), -1, QString()));
+        QCOMPARE(results.size(), 1);
+        QCOMPARE(results[0][2].toString(), QStringLiteral("closed"));
+        QVERIFY(rail.loadingWindow(token)->loadingSlow());
+        rail.retryRequested(token);
+        QCOMPARE(actions.size(), 1);
+        QCOMPARE(actions[0][1].toString(), QStringLiteral("retry"));
+        QVERIFY(!rail.loadingWindow(token));
+        QCOMPARE(results.size(), 1);
+        QVERIFY(!rail.launchStage(QStringLiteral("p1"), LaunchProgress::Almost, 3, -1, {}));
+    }
+
+    // Stages from the agent and from what wildos-rdp sees itself.
+    void stagesMoveOn()
+    {
+        Client client;
+        Rail rail(&client, 1.0);
+        const quint32 token = rail.prepare(QStringLiteral("wildos-winmode-word"), QStringLiteral("Word"), QString(), QStringLiteral("winword.exe"), 0,
+                                           QStringLiteral("w1"), LaunchProgress::Starting);
+        rail.setCold(token);
+        QVERIFY(rail.launchStage(QStringLiteral("w1"), LaunchProgress::Preparing, 20, 10, {{QStringLiteral("preparing"), 14}}));
+        rail.advanceLaunches(LaunchProgress::SigningIn, true);
+        QVERIFY(logged(QStringLiteral("launch=w1 stage signing_in (seen here)")));
+        // Old news is ignored.
+        QVERIFY(rail.launchStage(QStringLiteral("w1"), LaunchProgress::Preparing, 21, 9, {}));
+        const QJsonArray launches = rail.launchesJson();
+        QCOMPARE(launches.size(), 1);
+        QCOMPARE(launches[0].toObject().value(QStringLiteral("stage")).toString(), QStringLiteral("signing_in"));
+        QVERIFY(!rail.launchStage(QStringLiteral("unknown"), LaunchProgress::Almost, 1, -1, {}));
+    }
+
+    // Exiting with a launch under way says so.
+    void closeAllReportsLost()
+    {
+        Client client;
+        Rail rail(&client, 1.0);
+        QSignalSpy results(&rail, &Rail::launchResult);
+        rail.prepare(QStringLiteral("wildos-winmode-word"), QStringLiteral("Word"), QString(), QStringLiteral("winword.exe"), 0, QStringLiteral("w2"));
+        rail.closeAll();
+        QCOMPARE(results.size(), 1);
+        QCOMPARE(results[0][2].toString(), QStringLiteral("connection_lost"));
+        QVERIFY(rail.idle());
+    }
+};
+
+QTEST_MAIN(RailTest)
+#include "rail-test.moc"

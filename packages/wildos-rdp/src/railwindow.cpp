@@ -8,6 +8,7 @@
 
 #include <KWindowEffects>
 
+#include <QCoreApplication>
 #include <QGuiApplication>
 #include <QPainter>
 #include <QPainterPath>
@@ -42,9 +43,10 @@ constexpr int sizeSettleMs = 200;
 // How long Windows has to leave a window's size alone before the window
 // here is made to match it.
 constexpr int frameSettleMs = 800;
-// How long the loading window takes to fade into the app (board 9.11's
-// closing sequence, wlcomplete to wlapp).
-constexpr int finishMs = 1760;
+// How long the loading window takes to fade into the app. The app is on
+// screen and takes input from the first of these frames; the fade only
+// softens the change.
+constexpr int fadeMs = 250;
 
 QRect deviceRect(const QRect &logical, qreal dpr, const QSize &bounds)
 {
@@ -281,6 +283,7 @@ void RailWindow::stopLoading()
     // app saves that place as its own.
     m_rail->syncPosition(this);
     m_frameSettle.start();
+    m_rail->handedOver(this);
 }
 
 QSize RailWindow::intendedSize() const
@@ -306,14 +309,25 @@ void RailWindow::resizeAroundCentre(const QSize &to)
     });
 }
 
-void RailWindow::setLoadingStage(LoadingView::Stage stage)
+void RailWindow::setLoadingStatus(const QString &words, const QString &extra)
 {
-    m_view.setStage(stage);
+    m_view.setStatus(words, extra);
 }
 
-void RailWindow::setLoadingEnded()
+void RailWindow::setLoadingSlow(bool slow)
 {
-    m_view.setEnded();
+    if (slow != m_view.slow()) {
+        m_view.setSlow(slow);
+        m_fullRepaint = true;
+        requestUpdate();
+    } else {
+        m_view.setSlow(slow);
+    }
+}
+
+void RailWindow::setLoadingEnded(const QString &heading, const QString &reason)
+{
+    m_view.setEnded(heading, reason);
     m_fullRepaint = true;
     requestUpdate();
 }
@@ -326,7 +340,11 @@ void RailWindow::setLoadingReason(const QString &reason, int percent, const QStr
 
 void RailWindow::beginHandoff()
 {
-    m_view.setStage(LoadingView::Stage::AlmostReady);
+    if (m_view.ended()) {
+        // The app came after the loading window had given up on it.
+        m_view.clearEnded();
+        m_fullRepaint = true;
+    }
     m_view.arrive();
     // Nothing moves or resizes once the app shows. A resizable app is asked
     // to take this window's size; one Windows will not resize (a fixed
@@ -372,7 +390,7 @@ void RailWindow::beginHandoff()
 
 void RailWindow::handoffContent(const QSize &drawn)
 {
-    if (!m_loading || !m_id || m_view.finishing() || !m_handoffSize.isValid()) {
+    if (!m_loading || !m_id || !m_handoffSize.isValid()) {
         return;
     }
     // A pixel or two either way is rounding in Windows' rescaling.
@@ -388,28 +406,19 @@ void RailWindow::handoffContent(const QSize &drawn)
 
 void RailWindow::appReady()
 {
-    if (!m_loading || m_view.finishing()) {
+    if (!m_loading) {
         return;
     }
     m_handoffTimer.stop();
-    if (m_frame.isValid() && logicalSize(m_frame.size()) != intendedSize()) {
-        // Windows kept its own size (the app did not take this window's):
-        // the window takes Windows', once, as the app comes in.
-        resizeAroundCentre(logicalSize(m_frame.size()));
+    // The app is shown and takes input now, whether or not this window is
+    // on screen: a loading window that is minimised or on another desktop
+    // must not leave the app half handed over until it is next looked at.
+    // What the loading window showed fades out over it.
+    if (isExposed()) {
+        m_fade = loadingSnapshot(devicePixelRatio());
+        m_fadeClock.start();
     }
-    m_view.finish();
-    m_fullRepaint = true;
-    requestUpdate();
-    // The fade is paced by the compositor's frames; if one never comes (a
-    // frame lost around a resize), the window would be left half faded
-    // into the loading window. It is finished by the clock as well.
-    for (int at : {finishMs + 100, finishMs + 1000}) {
-        QTimer::singleShot(at, this, [this] {
-            if (m_loading && m_view.done()) {
-                render();
-            }
-        });
-    }
+    stopLoading();
 }
 
 void RailWindow::adopt(quint32 id)
@@ -725,7 +734,7 @@ bool RailWindow::event(QEvent *event)
             }
             m_rail->closeRequested(this);
         } else if (m_loading) {
-            m_rail->cancel(property("token").toUInt(), QStringLiteral("cancelled"));
+            m_rail->cancelledHere(property("token").toUInt());
         }
         return true;
     case QEvent::Enter:
@@ -825,12 +834,8 @@ void RailWindow::render()
         return;
     }
     if (m_loading) {
-        if (m_view.done()) {
-            stopLoading();
-        } else {
-            renderLoading();
-            return;
-        }
+        renderLoading();
+        return;
     }
     renderRemote();
 }
@@ -843,7 +848,7 @@ void RailWindow::renderLoading()
     const bool slow = m_view.slow();
     QRegion region = all;
     bool steady = false;
-    if (!m_fullRepaint && slow == m_wasSlow && !m_view.finishing() && m_loadingPainted && m_view.settled()) {
+    if (!m_fullRepaint && slow == m_wasSlow && m_loadingPainted && m_view.settled()) {
         region = m_view.steadyArea(QSizeF(size())).toAlignedRect();
         steady = true;
     }
@@ -863,19 +868,13 @@ void RailWindow::renderLoading()
             m_view.paint(p, QSizeF(size()), false, true);
         } else {
             paintLoading(p);
-            if (!m_view.finishing() && m_view.settled()) {
+            if (m_view.settled()) {
                 m_loadingBackground = QImage((QSizeF(size()) * dpr).toSize(), QImage::Format_ARGB32_Premultiplied);
                 m_loadingBackground.setDevicePixelRatio(dpr);
                 m_loadingBackground.fill(Qt::transparent);
                 QPainter bg(&m_loadingBackground);
                 m_view.paint(bg, QSizeF(size()), true, false);
             }
-        }
-        if (m_view.finishing() && (m_hasSurface || m_primary)) {
-            // wlapp: the app fades in where it will stay.
-            const QImage app = snapshot();
-            p.setOpacity(m_view.appOpacity());
-            p.drawImage(QRectF(QPointF(0, 0), QSizeF(app.size()) / scale()), app);
         }
     }
     m_store->endPaint();
@@ -889,6 +888,11 @@ void RailWindow::renderLoading()
 
 void RailWindow::renderRemote()
 {
+    const bool fading = m_fadeClock.isValid();
+    if (fading || m_unresponsive) {
+        // The loading window's picture covers all of it while it fades.
+        m_damage = QRect(QPoint(0, 0), m_hasSurface ? m_surfaceSize : m_frame.size());
+    }
     if (m_damage.isEmpty()) {
         return;
     }
@@ -972,14 +976,70 @@ void RailWindow::renderRemote()
             copy(origin, stride, area.size());
         });
     }
+    if (ok && (fading || m_unresponsive)) {
+        QPainter p(m_store->paintDevice());
+        if (fading) {
+            paintFade(p);
+        }
+        if (m_unresponsive) {
+            paintUnresponsive(p);
+        }
+    }
     m_store->endPaint();
     if (ok) {
         m_store->flush(logicalDamage);
+        if (m_fadeClock.isValid()) {
+            scheduleRender();
+        }
         if (!m_hasContent) {
             m_hasContent = true;
             m_rail->windowDrawn(this);
         }
     }
+}
+
+void RailWindow::setUnresponsive(bool unresponsive)
+{
+    if (unresponsive == m_unresponsive) {
+        return;
+    }
+    m_unresponsive = unresponsive;
+    m_damage = QRect(QPoint(0, 0), m_hasSurface ? m_surfaceSize : m_frame.size());
+    scheduleRender();
+}
+
+void RailWindow::paintUnresponsive(QPainter &p) const
+{
+    // The app's last picture, dimmed, with what is going on over it: a
+    // window that simply stops reads as the app having hung.
+    const QRectF all(QPointF(0, 0), QSizeF(size()));
+    p.fillRect(all, QColor(9, 11, 15, 150));
+    QFont f(QStringLiteral("Albert Sans"));
+    f.setPixelSize(15);
+    p.setFont(f);
+    p.setPen(QColor(0xee, 0xf1, 0xf8));
+    p.drawText(all.adjusted(24, 24, -24, -24), Qt::AlignCenter | Qt::TextWordWrap,
+               QCoreApplication::translate("RailWindow", "Windows isn't responding. Reconnecting..."));
+}
+
+void RailWindow::paintFade(QPainter &p)
+{
+    const double t = m_fadeClock.elapsed() / double(fadeMs);
+    if (t >= 1 || m_fade.isNull()) {
+        // The last frame of the fade is the app alone.
+        m_fadeClock.invalidate();
+        m_fade = QImage();
+        return;
+    }
+    // Eased out, and growing a little as it goes, as the board's loader did.
+    const double eased = 1 - (1 - t) * (1 - t);
+    const QSizeF logical = QSizeF(m_fade.size()) / m_fade.devicePixelRatio();
+    const double grow = 1 + 0.03 * eased;
+    const QSizeF drawn = logical * grow;
+    const QPointF centre(width() / 2.0, height() / 2.0);
+    p.setRenderHint(QPainter::SmoothPixmapTransform);
+    p.setOpacity(1 - eased);
+    p.drawImage(QRectF(centre - QPointF(drawn.width() / 2, drawn.height() / 2), drawn), m_fade);
 }
 
 QPoint RailWindow::toRemote(const QPointF &local) const
@@ -1066,7 +1126,7 @@ void RailWindow::loadingPress(QMouseEvent *event)
     case LoadingView::Hit::Minimise: showMinimized(); break;
     case LoadingView::Hit::Maximise: windowStates() & Qt::WindowMaximized ? showNormal() : showMaximized(); break;
     case LoadingView::Hit::Close:
-    case LoadingView::Hit::Cancel: m_rail->cancel(token, QStringLiteral("cancelled")); break;
+    case LoadingView::Hit::Cancel: m_rail->cancelledHere(token); break;
     case LoadingView::Hit::Details: m_rail->detailsRequested(token); break;
     case LoadingView::Hit::Retry: m_rail->retryRequested(token); break;
     case LoadingView::Hit::None: break;
