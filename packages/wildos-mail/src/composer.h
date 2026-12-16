@@ -1,6 +1,7 @@
 #pragma once
 
 #include <QDateTime>
+#include <QElapsedTimer>
 #include <QObject>
 #include <QPointer>
 #include <QStringList>
@@ -14,8 +15,10 @@
 
 // A message being written. QML fills in the fields; send() builds the
 // message, puts it in the Outbox and lets the engine send it, so a message
-// written offline simply waits there. Drafts save themselves a moment after
-// each change.
+// written offline simply waits there. Drafts save themselves to this PC a
+// moment after each change and reach the server's Drafts at most every 30
+// seconds, and at once on close and on quit. Reading files and building the
+// message happen on a worker thread, in order, so typing never waits.
 class Composer : public QObject
 {
     Q_OBJECT
@@ -51,6 +54,7 @@ class Composer : public QObject
 
 public:
     explicit Composer(QObject *parent = nullptr);
+    ~Composer() override;
 
     QVariantList attachments() const;
     QString savedAt() const
@@ -84,9 +88,12 @@ public:
     Q_INVOKABLE void removeTemplate(const QString &id);
     Q_INVOKABLE void discard();
     Q_INVOKABLE void touch();
-    // Files the draft now if anything changed since it was last filed, so
-    // closing the message and starting another straight away loses nothing.
+    // Files the draft on the server now if anything changed since it was
+    // last filed there: closing the message, Ctrl+S and quitting.
     Q_INVOKABLE void flushDraft();
+    // Drafts a crash or power cut left on this PC before they reached the
+    // server: filed in Drafts now.
+    static void recoverDrafts();
     // Carries on the message another composer was writing (Pop out): the
     // fields, attachments and its draft, which isn't saved twice.
     Q_INVOKABLE void takeOver(Composer *from);
@@ -106,6 +113,11 @@ Q_SIGNALS:
     void problem(const QString &text);
 
 private:
+    // A message on its way to the Outbox, which Undo send can stop.
+    struct SendTicket;
+    // Filled on the worker thread, which also builds the message after it,
+    // so a message sent straight after adding a file still carries it. The
+    // GUI thread reads one only once it is ready.
     struct Attachment {
         QString name;
         QString mimeType;
@@ -113,14 +125,62 @@ private:
         bool photoCleaned = false;
         // A photo whose details couldn't be taken out, said so on its tile.
         bool photoUncleaned = false;
+        bool ready = false;
+        bool failed = false;
+    };
+    using Attachments = QList<std::shared_ptr<Attachment>>;
+
+    // Everything building the message needs, copied on the GUI thread.
+    struct Parts {
+        QString accountId, accountName, accountEmail, fromAddress, replyTo, importance, to, cc, bcc, subject, bodyHtml, bodyText,
+            quoteHeader, quote, inReplyTo, references, calendarReply;
+        bool fromAllowed = false;
+        bool readReceipt = false;
+        bool deliveryReceipt = false;
+        bool autoReply = false;
+        bool plainOnly = false;
+        Attachments attachments;
+    };
+
+    // One message's draft as it goes from this PC to the server. It
+    // outlives the composer, so a draft still being filed when the window
+    // closes or another message starts lands where it should.
+    struct Draft {
+        QPointer<Composer> owner;
+        QString localName;
+        // Built but not yet on the server, and which account it is for.
+        QByteArray pending;
+        QString pendingAccount;
+        // The copy on the server, replaced by the next one filed.
+        QString uid;
+        QString uidAccount;
+        int building = 0;
+        bool uploading = false;
+        bool uploadAgain = false;
+        bool uploadScheduled = false;
+        bool forceUpload = false;
+        bool flushWanted = false;
+        bool failed = false;
+        // Sent or thrown away: a copy still being filed is deleted when it
+        // lands.
+        bool finished = false;
+        QElapsedTimer lastUpload;
     };
 
     // The message as bytes, ready to send or file as a draft.
-    QByteArray build(bool draft, int *cleanedPhotos) const;
+    static QByteArray build(const Parts &parts, bool draft, int *cleanedPhotos);
+    Parts parts() const;
     bool check();
-    bool queue(const QDateTime &when, QString *fileName);
+    bool queue(const QDateTime &when, std::shared_ptr<SendTicket> *ticket);
     void saveDraft();
-    void deleteDraft(const QString &uid);
+    void newDraft();
+    static void read(Attachment &a, const QString &path);
+    static void track(const std::shared_ptr<Draft> &draft);
+    static void upload(const std::shared_ptr<Draft> &draft, bool force);
+    static void writeMeta(const std::shared_ptr<Draft> &draft);
+    static void removeLocal(const std::shared_ptr<Draft> &draft);
+    static QString localDir();
+    static void flushAll();
 
     QString m_accountId;
     QString m_fromAddress, m_replyTo, m_importance;
@@ -129,29 +189,25 @@ private:
     // What was sent with Undo, to put back if asked.
     struct Snapshot {
         QString accountId, fromAddress, replyTo, importance, to, cc, bcc, subject, bodyHtml, bodyText, quoteHeader, quote, inReplyTo,
-            references, fileName;
+            references;
         bool readReceipt = false;
         bool deliveryReceipt = false;
-        QList<Attachment> attachments;
+        Attachments attachments;
+        std::shared_ptr<SendTicket> ticket;
     };
+    bool takeBack();
     std::optional<Snapshot> m_undo;
     void applySnapshot(const Snapshot &snap);
     QString m_to, m_cc, m_bcc, m_subject, m_bodyHtml, m_bodyText, m_quoteHeader, m_quote, m_inReplyTo, m_references;
     QString m_calendarReply;
-    QList<Attachment> m_attachments;
-    QString m_draftUid;
+    Attachments m_attachments;
     QString m_savedAt;
     bool m_sending = false;
     bool m_started = false;
     bool m_autoReply = false;
-    // Changed since the draft was last filed.
+    // Changed since the draft was last built.
     bool m_dirty = false;
     QTimer m_draftTimer;
-    // Where this message went on Pop out, so a draft still being filed
-    // reaches the composer that has it now.
-    QPointer<Composer> m_handedTo;
-    // Set once the message is sent or thrown away. A draft still being filed
-    // then is deleted when it lands, even if its window has closed since.
-    std::shared_ptr<bool> m_finished = std::make_shared<bool>(false);
+    std::shared_ptr<Draft> m_draft;
     static void deleteDraftIn(const QString &account, const QString &uid);
 };

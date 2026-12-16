@@ -3,16 +3,26 @@
 
 #include <QTextDocumentFragment>
 #include <QBuffer>
+#include <QCoreApplication>
+#include <QDir>
+#include <QEventLoop>
 #include <QFile>
 #include <QFileInfo>
 #include <QImageReader>
 #include <QImageWriter>
 #include <QMimeDatabase>
 #include <QRegularExpression>
+#include <QSaveFile>
+#include <QSet>
 #include <QSettings>
+#include <QStandardPaths>
+#include <QThreadPool>
 #include <QTime>
 #include <QUrl>
 #include <QUuid>
+
+#include <functional>
+#include <utility>
 
 #include <camel/camel.h>
 
@@ -108,7 +118,56 @@ QString quotePlain(const QString &header, const QString &quote)
     }
     return out;
 }
+
+// The worker every composer reads files and builds messages on. One thread,
+// so jobs finish in the order they were asked for: a draft never overwrites
+// a newer one, and a message sent straight after adding a file carries it.
+QThreadPool *composePool()
+{
+    static QThreadPool *pool = []() {
+        auto *p = new QThreadPool(QCoreApplication::instance());
+        p->setMaxThreadCount(1);
+        return p;
+    }();
+    return pool;
 }
+
+void onGuiThread(std::function<void()> work)
+{
+    QMetaObject::invokeMethod(QCoreApplication::instance(), std::move(work), Qt::QueuedConnection);
+}
+
+// Every composer and every draft not yet on the server, so quitting files
+// them all first.
+QSet<Composer *> &liveComposers()
+{
+    static QSet<Composer *> set;
+    return set;
+}
+
+QList<std::weak_ptr<void>> &openDrafts()
+{
+    static QList<std::weak_ptr<void>> list;
+    return list;
+}
+
+int &sendsInFlight()
+{
+    static int n = 0;
+    return n;
+}
+
+// How often a draft being written goes to the server. Each copy is a whole
+// message uploaded and the old one expunged, so not every pause in typing.
+constexpr int uploadEveryMs = 30000;
+}
+
+struct Composer::SendTicket {
+    QString accountId;
+    QString fileName;
+    bool queued = false;
+    bool cancelled = false;
+};
 
 Composer::Composer(QObject *parent)
     : QObject(parent)
@@ -116,13 +175,45 @@ Composer::Composer(QObject *parent)
     m_draftTimer.setSingleShot(true);
     m_draftTimer.setInterval(2000);
     connect(&m_draftTimer, &QTimer::timeout, this, &Composer::saveDraft);
+    newDraft();
+    static bool hooked = false;
+    if (!hooked) {
+        hooked = true;
+        connect(QCoreApplication::instance(), &QCoreApplication::aboutToQuit, QCoreApplication::instance(), &Composer::flushAll);
+    }
+    liveComposers().insert(this);
+}
+
+Composer::~Composer()
+{
+    liveComposers().remove(this);
+}
+
+void Composer::newDraft()
+{
+    m_draft = std::make_shared<Draft>();
+    m_draft->owner = this;
+    m_draft->localName = QUuid::createUuid().toString(QUuid::Id128);
+    track(m_draft);
+}
+
+void Composer::track(const std::shared_ptr<Draft> &draft)
+{
+    auto &list = openDrafts();
+    list.removeIf([](const std::weak_ptr<void> &w) {
+        return w.expired();
+    });
+    list.append(std::static_pointer_cast<void>(draft));
 }
 
 QVariantList Composer::attachments() const
 {
     QVariantList list;
     for (int i = 0; i < m_attachments.size(); ++i) {
-        const Attachment &a = m_attachments[i];
+        const Attachment &a = *m_attachments[i];
+        if (!a.ready || a.failed) {
+            continue;
+        }
         list.append(QVariantMap{{QStringLiteral("name"), a.name},
                                 {QStringLiteral("size"), QLocale().formattedDataSize(a.data.size(), 0, QLocale::DataSizeTraditionalFormat)},
                                 {QStringLiteral("type"), a.mimeType},
@@ -135,6 +226,7 @@ QVariantList Composer::attachments() const
 
 void Composer::start(const QVariantMap &data)
 {
+    m_draftTimer.stop();
     m_accountId = data.value(QStringLiteral("accountId")).toString();
     if (m_accountId.isEmpty()) {
         m_accountId = MailEngine::instance()->defaultAccount();
@@ -156,11 +248,13 @@ void Composer::start(const QVariantMap &data)
     m_bodyHtml.clear();
     m_bodyText.clear();
     m_attachments.clear();
-    m_draftUid.clear();
     m_savedAt.clear();
-    m_handedTo.clear();
-    m_finished = std::make_shared<bool>(false);
     m_dirty = false;
+    // The message before this one keeps its own draft, still being filed.
+    if (m_draft->owner == this) {
+        m_draft->owner.clear();
+    }
+    newDraft();
     m_started = true;
     if (data.value(QStringLiteral("draft")).toBool()) {
         // A draft carried on: its own words, signature and quote already in
@@ -171,13 +265,15 @@ void Composer::start(const QVariantMap &data)
         m_importance = importance == QLatin1String("high") || importance == QLatin1String("low") ? importance : QString();
         m_bodyHtml = data.value(QStringLiteral("body")).toString();
         m_bodyText = data.value(QStringLiteral("plain")).toString();
-        m_draftUid = data.value(QStringLiteral("draftUid")).toString();
+        m_draft->uid = data.value(QStringLiteral("draftUid")).toString();
+        m_draft->uidAccount = m_accountId;
         for (const QVariant &v : data.value(QStringLiteral("files")).toList()) {
             const QVariantMap f = v.toMap();
-            Attachment a;
-            a.name = f.value(QStringLiteral("name")).toString();
-            a.mimeType = f.value(QStringLiteral("mimeType")).toString();
-            a.data = f.value(QStringLiteral("data")).toByteArray();
+            auto a = std::make_shared<Attachment>();
+            a->name = f.value(QStringLiteral("name")).toString();
+            a->mimeType = f.value(QStringLiteral("mimeType")).toString();
+            a->data = f.value(QStringLiteral("data")).toByteArray();
+            a->ready = true;
             m_attachments.append(a);
         }
         Q_EMIT changed();
@@ -199,16 +295,47 @@ void Composer::start(const QVariantMap &data)
 
 void Composer::addAttachment(const QUrl &url)
 {
-    QFile file(url.toLocalFile());
-    if (!file.open(QIODevice::ReadOnly)) {
+    const QString path = url.toLocalFile();
+    const QFileInfo info(path);
+    if (!info.isFile() || !info.isReadable()) {
         Q_EMIT problem(tr("That file couldn't be opened."));
         return;
     }
-    if (file.size() > 25 * 1024 * 1024) {
+    if (info.size() > 25 * 1024 * 1024) {
         Q_EMIT problem(tr("That file is over 25 MB, more than most email providers accept."));
         return;
     }
-    Attachment a;
+    // A 25 MB file and a photo re-encoded take a moment: read on the worker,
+    // and the tile appears when it is in.
+    auto slot = std::make_shared<Attachment>();
+    m_attachments.append(slot);
+    std::shared_ptr<Draft> draft = m_draft;
+    composePool()->start([slot, path, draft]() {
+        read(*slot, path);
+        onGuiThread([slot, draft]() {
+            slot->ready = true;
+            Composer *owner = draft->owner;
+            if (!owner || !owner->m_attachments.contains(slot)) {
+                return;
+            }
+            if (slot->failed) {
+                owner->m_attachments.removeOne(slot);
+                Q_EMIT owner->problem(tr("That file couldn't be opened."));
+                return;
+            }
+            Q_EMIT owner->attachmentsChanged();
+            owner->touch();
+        });
+    });
+}
+
+void Composer::read(Attachment &a, const QString &path)
+{
+    QFile file(path);
+    if (!file.open(QIODevice::ReadOnly)) {
+        a.failed = true;
+        return;
+    }
     a.name = QFileInfo(file).fileName();
     a.mimeType = QMimeDatabase().mimeTypeForFile(file.fileName()).name();
     a.data = file.readAll();
@@ -226,9 +353,10 @@ void Composer::addAttachment(const QUrl &url)
             a.data = clean;
             a.photoCleaned = true;
         }
-    } else if (a.mimeType.startsWith(QLatin1String("image/")) && a.mimeType != QLatin1String("image/gif") && a.mimeType != QLatin1String("image/svg+xml")) {
-        // Other photo formats (HEIC from iPhones, TIFF, RAW) go as JPEG, the
-        // one way to be sure their location goes too.
+    } else if (a.mimeType.startsWith(QLatin1String("image/")) && a.mimeType != QLatin1String("image/gif")
+               && a.mimeType != QLatin1String("image/svg+xml")) {
+        // Other photo formats (HEIC from iPhones, TIFF, RAW) go as JPEG,
+        // the one way to be sure their location goes too.
         const QByteArray clean = cleanPhoto(a.data, "jpeg", QByteArray());
         if (!clean.isEmpty()) {
             a.data = clean;
@@ -239,9 +367,6 @@ void Composer::addAttachment(const QUrl &url)
     }
     a.photoUncleaned = a.mimeType.startsWith(QLatin1String("image/")) && !a.photoCleaned && a.mimeType != QLatin1String("image/gif")
         && a.mimeType != QLatin1String("image/svg+xml");
-    m_attachments.append(a);
-    Q_EMIT attachmentsChanged();
-    touch();
 }
 
 void Composer::removeAttachment(int index)
@@ -256,9 +381,19 @@ void Composer::removeAttachment(int index)
 void Composer::flushDraft()
 {
     m_draftTimer.stop();
-    if (m_dirty) {
-        saveDraft();
+    if (!m_started) {
+        return;
     }
+    if (m_dirty) {
+        m_draft->flushWanted = true;
+        saveDraft();
+        return;
+    }
+    if (m_draft->building > 0) {
+        m_draft->flushWanted = true;
+        return;
+    }
+    upload(m_draft, true);
 }
 
 void Composer::takeOver(Composer *from)
@@ -286,17 +421,22 @@ void Composer::takeOver(Composer *from)
     m_calendarReply = from->m_calendarReply;
     m_autoReply = from->m_autoReply;
     m_attachments = from->m_attachments;
-    m_draftUid = from->m_draftUid;
     m_savedAt = from->m_savedAt;
-    m_handedTo.clear();
     m_started = from->m_started;
     m_dirty = from->m_dirty;
-    from->m_dirty = false;
+    // The draft itself moves too, with any copy still being filed, so it
+    // isn't saved twice.
+    if (m_draft->owner == this) {
+        m_draft->owner.clear();
+    }
+    m_draft = from->m_draft;
+    m_draft->owner = this;
     const bool pending = from->m_draftTimer.isActive();
     from->m_draftTimer.stop();
     from->m_started = false;
-    from->m_draftUid.clear();
-    from->m_handedTo = this;
+    from->m_dirty = false;
+    from->m_attachments.clear();
+    from->newDraft();
     if (pending) {
         m_draftTimer.start();
     }
@@ -313,61 +453,92 @@ void Composer::touch()
     }
 }
 
-QByteArray Composer::build(bool draft, int *cleanedPhotos) const
+Composer::Parts Composer::parts() const
 {
-    const Account *account = MailEngine::instance()->accountData(m_accountId);
+    Parts p;
+    p.accountId = m_accountId;
+    if (const Account *account = MailEngine::instance()->accountData(m_accountId)) {
+        p.accountName = account->fullName;
+        p.accountEmail = account->email;
+        p.fromAllowed = !m_fromAddress.trimmed().isEmpty() && MailEngine::instance()->fromAddresses(m_accountId).contains(m_fromAddress);
+    }
+    p.fromAddress = m_fromAddress;
+    p.replyTo = m_replyTo;
+    p.importance = m_importance;
+    p.to = m_to;
+    p.cc = m_cc;
+    p.bcc = m_bcc;
+    p.subject = m_subject;
+    p.bodyHtml = m_bodyHtml;
+    p.bodyText = m_bodyText;
+    p.quoteHeader = m_quoteHeader;
+    p.quote = m_quote;
+    p.inReplyTo = m_inReplyTo;
+    p.references = m_references;
+    p.calendarReply = m_calendarReply;
+    p.readReceipt = m_readReceipt;
+    p.deliveryReceipt = m_deliveryReceipt;
+    p.autoReply = m_autoReply;
+    p.plainOnly = QSettings().value(QStringLiteral("writing/plain"), false).toBool();
+    p.attachments = m_attachments;
+    return p;
+}
+
+QByteArray Composer::build(const Parts &p, bool draft, int *cleanedPhotos)
+{
+    const bool account = !p.accountEmail.isEmpty();
     CamelMimeMessage *message = camel_mime_message_new();
     CamelInternetAddress *from = camel_internet_address_new();
-    if (!m_fromAddress.trimmed().isEmpty() && account && MailEngine::instance()->fromAddresses(m_accountId).contains(m_fromAddress)) {
-        camel_address_unformat(CAMEL_ADDRESS(from), m_fromAddress.toUtf8().constData());
+    if (!p.fromAddress.trimmed().isEmpty() && account && p.fromAllowed) {
+        camel_address_unformat(CAMEL_ADDRESS(from), p.fromAddress.toUtf8().constData());
     } else if (account) {
-        camel_internet_address_add(from, account->fullName.toUtf8().constData(), account->email.toUtf8().constData());
+        camel_internet_address_add(from, p.accountName.toUtf8().constData(), p.accountEmail.toUtf8().constData());
     }
     camel_mime_message_set_from(message, from);
-    if (!m_replyTo.trimmed().isEmpty()) {
-        CamelInternetAddress *replyTo = addresses(m_replyTo);
+    if (!p.replyTo.trimmed().isEmpty()) {
+        CamelInternetAddress *replyTo = addresses(p.replyTo);
         camel_mime_message_set_reply_to(message, replyTo);
         g_object_unref(replyTo);
     }
     // Read and delivery receipts go back to the address sending.
     gchar *self = camel_address_encode(CAMEL_ADDRESS(from));
-    if (m_readReceipt && self) {
+    if (p.readReceipt && self) {
         camel_medium_set_header(CAMEL_MEDIUM(message), "Disposition-Notification-To", self);
     }
-    if (m_deliveryReceipt && self) {
+    if (p.deliveryReceipt && self) {
         camel_medium_set_header(CAMEL_MEDIUM(message), "Return-Receipt-To", self);
     }
     g_free(self);
     g_object_unref(from);
     // Importance as Outlook writes it, and the older X-Priority others read.
-    if (m_importance == QLatin1String("high")) {
+    if (p.importance == QLatin1String("high")) {
         camel_medium_set_header(CAMEL_MEDIUM(message), "Importance", "high");
         camel_medium_set_header(CAMEL_MEDIUM(message), "X-Priority", "1");
-    } else if (m_importance == QLatin1String("low")) {
+    } else if (p.importance == QLatin1String("low")) {
         camel_medium_set_header(CAMEL_MEDIUM(message), "Importance", "low");
         camel_medium_set_header(CAMEL_MEDIUM(message), "X-Priority", "5");
     }
-    for (const auto &[type, text] : {std::pair{CAMEL_RECIPIENT_TYPE_TO, m_to}, std::pair{CAMEL_RECIPIENT_TYPE_CC, m_cc}, std::pair{CAMEL_RECIPIENT_TYPE_BCC, m_bcc}}) {
+    for (const auto &[type, text] : {std::pair{CAMEL_RECIPIENT_TYPE_TO, p.to}, std::pair{CAMEL_RECIPIENT_TYPE_CC, p.cc}, std::pair{CAMEL_RECIPIENT_TYPE_BCC, p.bcc}}) {
         CamelInternetAddress *list = addresses(text);
         camel_mime_message_set_recipients(message, type, list);
         g_object_unref(list);
     }
-    camel_mime_message_set_subject(message, m_subject.toUtf8().constData());
+    camel_mime_message_set_subject(message, p.subject.toUtf8().constData());
     camel_mime_message_set_date(message, CAMEL_MESSAGE_DATE_CURRENT, 0);
     // A random id at the sender's own domain: nothing about this PC or the
     // program in it.
-    const QString domain = account ? account->email.section(QLatin1Char('@'), 1) : QStringLiteral("localhost");
+    const QString domain = account ? p.accountEmail.section(QLatin1Char('@'), 1) : QStringLiteral("localhost");
     camel_mime_message_set_message_id(message, (QUuid::createUuid().toString(QUuid::Id128) + QLatin1Char('@') + domain).toUtf8().constData());
-    if (!m_inReplyTo.isEmpty()) {
-        camel_medium_set_header(CAMEL_MEDIUM(message), "In-Reply-To", ('<' + m_inReplyTo.toUtf8() + '>').constData());
-        camel_medium_set_header(CAMEL_MEDIUM(message), "References", m_references.toUtf8().constData());
+    if (!p.inReplyTo.isEmpty()) {
+        camel_medium_set_header(CAMEL_MEDIUM(message), "In-Reply-To", ('<' + p.inReplyTo.toUtf8() + '>').constData());
+        camel_medium_set_header(CAMEL_MEDIUM(message), "References", p.references.toUtf8().constData());
     }
-    if (m_autoReply) {
+    if (p.autoReply) {
         camel_medium_set_header(CAMEL_MEDIUM(message), "Auto-Submitted", "auto-replied");
     }
     // No X-Mailer: what program wrote the mail is nobody's business.
     if (draft) {
-        camel_medium_set_header(CAMEL_MEDIUM(message), "X-Wildos-Draft-Account", m_accountId.toUtf8().constData());
+        camel_medium_set_header(CAMEL_MEDIUM(message), "X-Wildos-Draft-Account", p.accountId.toUtf8().constData());
     }
 
     // Plain and HTML versions of the same words, so every mail program
@@ -375,9 +546,9 @@ QByteArray Composer::build(bool draft, int *cleanedPhotos) const
     CamelMultipart *alternative = camel_multipart_new();
     camel_data_wrapper_set_mime_type(CAMEL_DATA_WRAPPER(alternative), "multipart/alternative");
     camel_multipart_set_boundary(alternative, nullptr);
-    CamelMimePart *plain = textPart(m_bodyText + quotePlain(m_quoteHeader, m_quote), "plain");
-    QString html = m_bodyHtml;
-    const QString quote = quoteHtml(m_quoteHeader, m_quote);
+    CamelMimePart *plain = textPart(p.bodyText + quotePlain(p.quoteHeader, p.quote), "plain");
+    QString html = p.bodyHtml;
+    const QString quote = quoteHtml(p.quoteHeader, p.quote);
     if (html.contains(QLatin1String("</body>"))) {
         html.replace(QLatin1String("</body>"), quote + QStringLiteral("</body>"));
     } else {
@@ -396,7 +567,7 @@ QByteArray Composer::build(bool draft, int *cleanedPhotos) const
     }
     CamelMimePart *rich = textPart(html, "html");
     camel_multipart_add_part(alternative, plain);
-    if (QSettings().value(QStringLiteral("writing/plain"), false).toBool() && m_calendarReply.isEmpty()) {
+    if (p.plainOnly && p.calendarReply.isEmpty()) {
         // Plain text only, as chosen in Settings, Writing.
     } else if (pictures.isEmpty()) {
         camel_multipart_add_part(alternative, rich);
@@ -423,9 +594,9 @@ QByteArray Composer::build(bool draft, int *cleanedPhotos) const
     }
     g_object_unref(plain);
     g_object_unref(rich);
-    if (!m_calendarReply.isEmpty()) {
+    if (!p.calendarReply.isEmpty()) {
         CamelMimePart *calendar = camel_mime_part_new();
-        const QByteArray ics = m_calendarReply.toUtf8();
+        const QByteArray ics = p.calendarReply.toUtf8();
         // A reply, or Propose new time's counter.
         const QByteArray type = ics.contains("METHOD:COUNTER") ? "text/calendar; method=COUNTER; charset=utf-8" : "text/calendar; method=REPLY; charset=utf-8";
         camel_mime_part_set_content(calendar, ics.constData(), ics.size(), type.constData());
@@ -435,7 +606,7 @@ QByteArray Composer::build(bool draft, int *cleanedPhotos) const
     }
 
     int cleaned = 0;
-    if (m_attachments.isEmpty()) {
+    if (p.attachments.isEmpty()) {
         camel_medium_set_content(CAMEL_MEDIUM(message), CAMEL_DATA_WRAPPER(alternative));
     } else {
         CamelMultipart *mixed = camel_multipart_new();
@@ -445,7 +616,11 @@ QByteArray Composer::build(bool draft, int *cleanedPhotos) const
         camel_medium_set_content(CAMEL_MEDIUM(body), CAMEL_DATA_WRAPPER(alternative));
         camel_multipart_add_part(mixed, body);
         g_object_unref(body);
-        for (const Attachment &a : m_attachments) {
+        for (const auto &slot : p.attachments) {
+            const Attachment &a = *slot;
+            if (a.failed) {
+                continue;
+            }
             CamelMimePart *part = camel_mime_part_new();
             camel_mime_part_set_content(part, a.data.constData(), a.data.size(), a.mimeType.toUtf8().constData());
             camel_mime_part_set_filename(part, a.name.toUtf8().constData());
@@ -492,7 +667,7 @@ bool Composer::check()
     return true;
 }
 
-bool Composer::queue(const QDateTime &when, QString *fileName)
+bool Composer::queue(const QDateTime &when, std::shared_ptr<SendTicket> *ticketOut)
 {
     if (!check()) {
         return false;
@@ -500,26 +675,48 @@ bool Composer::queue(const QDateTime &when, QString *fileName)
     m_draftTimer.stop();
     m_sending = true;
     Q_EMIT sendingChanged();
-    int cleaned = 0;
-    const QByteArray message = build(false, &cleaned);
     MailEngine *engine = MailEngine::instance();
-    engine->countCleanedPhotos(cleaned);
     QStringList everyone;
     for (const QString &field : {m_to, m_cc, m_bcc}) {
         everyone << field.split(QLatin1Char(','), Qt::SkipEmptyParts);
     }
     engine->rememberRecipients(everyone);
-    const QString name = engine->queueOutbox(m_accountId, message, when);
-    if (fileName) {
-        *fileName = name;
+    auto ticket = std::make_shared<SendTicket>();
+    ticket->accountId = m_accountId;
+    if (ticketOut) {
+        *ticketOut = ticket;
     }
-    if (!when.isValid()) {
-        engine->sendOutbox();
-    }
-    deleteDraft(m_draftUid);
-    m_draftUid.clear();
+    // The draft goes once the message is safely in the Outbox, and a copy
+    // still being filed is deleted when it lands.
+    std::shared_ptr<Draft> draft = m_draft;
+    draft->finished = true;
+    draft->owner.clear();
+    const Parts p = parts();
+    ++sendsInFlight();
+    composePool()->start([p, when, ticket, draft]() {
+        int cleaned = 0;
+        const QByteArray message = build(p, false, &cleaned);
+        onGuiThread([message, cleaned, when, ticket, draft]() {
+            --sendsInFlight();
+            // Sent or stopped by Undo, which files it afresh: the old draft
+            // goes either way.
+            deleteDraftIn(draft->uidAccount, draft->uid);
+            removeLocal(draft);
+            if (ticket->cancelled) {
+                return;
+            }
+            MailEngine *engine = MailEngine::instance();
+            engine->countCleanedPhotos(cleaned);
+            ticket->fileName = engine->queueOutbox(ticket->accountId, message, when);
+            ticket->queued = true;
+            if (!when.isValid()) {
+                engine->sendOutbox();
+            }
+        });
+    });
+    newDraft();
     m_started = false;
-    *m_finished = true;
+    m_dirty = false;
     m_sending = false;
     Q_EMIT sendingChanged();
     Q_EMIT sent();
@@ -544,12 +741,10 @@ bool Composer::sendWithUndo(int delaySeconds)
         return send();
     }
     Snapshot snap{m_accountId, m_fromAddress, m_replyTo, m_importance, m_to, m_cc, m_bcc, m_subject, m_bodyHtml, m_bodyText, m_quoteHeader,
-                  m_quote, m_inReplyTo, m_references, {}, m_readReceipt, m_deliveryReceipt, m_attachments};
-    QString name;
-    if (!queue(QDateTime::currentDateTime().addSecs(delaySeconds), &name)) {
+                  m_quote, m_inReplyTo, m_references, m_readReceipt, m_deliveryReceipt, m_attachments, {}};
+    if (!queue(QDateTime::currentDateTime().addSecs(delaySeconds), &snap.ticket)) {
         return false;
     }
-    snap.fileName = name;
     m_undo = snap;
     return true;
 }
@@ -573,17 +768,37 @@ void Composer::applySnapshot(const Snapshot &snap)
     m_inReplyTo = snap.inReplyTo;
     m_references = snap.references;
     m_attachments = snap.attachments;
-    m_draftUid.clear();
     m_savedAt.clear();
-    m_handedTo.clear();
-    m_finished = std::make_shared<bool>(false);
+    if (m_draft->owner == this) {
+        m_draft->owner.clear();
+    }
+    newDraft();
     m_started = true;
+}
+
+// Stops the message sent with Undo: still being built, or waiting in the
+// Outbox.
+bool Composer::takeBack()
+{
+    if (!m_undo || !m_undo->ticket) {
+        m_undo.reset();
+        return false;
+    }
+    const std::shared_ptr<SendTicket> ticket = m_undo->ticket;
+    if (!ticket->queued) {
+        ticket->cancelled = true;
+        return true;
+    }
+    if (!MailEngine::instance()->cancelOutbox(ticket->accountId, ticket->fileName)) {
+        m_undo.reset();
+        return false;
+    }
+    return true;
 }
 
 bool Composer::undoSend()
 {
-    if (!m_undo || !MailEngine::instance()->cancelOutbox(m_undo->accountId, m_undo->fileName)) {
-        m_undo.reset();
+    if (!takeBack()) {
         return false;
     }
     const Snapshot snap = *m_undo;
@@ -594,14 +809,14 @@ bool Composer::undoSend()
     Q_EMIT savedAtChanged();
     Q_EMIT restored();
     // Filed as a draft straight away, so it is safe even if Mail closes.
-    saveDraft();
+    m_dirty = true;
+    flushDraft();
     return true;
 }
 
 bool Composer::undoSendToDrafts()
 {
-    if (!m_undo || !MailEngine::instance()->cancelOutbox(m_undo->accountId, m_undo->fileName)) {
-        m_undo.reset();
+    if (!takeBack()) {
         return false;
     }
     // A new message is open in this composer, so the stopped one is filed
@@ -610,7 +825,8 @@ bool Composer::undoSendToDrafts()
     other->applySnapshot(*m_undo);
     m_undo.reset();
     connect(other, &Composer::savedAtChanged, other, &QObject::deleteLater);
-    other->saveDraft();
+    other->m_dirty = true;
+    other->flushDraft();
     return true;
 }
 
@@ -643,12 +859,22 @@ void Composer::removeTemplate(const QString &id)
 void Composer::discard()
 {
     m_draftTimer.stop();
-    deleteDraft(m_draftUid);
-    m_draftUid.clear();
+    m_draft->finished = true;
+    m_draft->owner.clear();
+    deleteDraftIn(m_draft->uidAccount, m_draft->uid);
+    removeLocal(m_draft);
+    newDraft();
     m_started = false;
-    *m_finished = true;
+    m_dirty = false;
 }
 
+QString Composer::localDir()
+{
+    return QStandardPaths::writableLocation(QStandardPaths::AppLocalDataLocation) + QStringLiteral("/unsent-drafts");
+}
+
+// Saves the draft on this PC, built on the worker from what the window has
+// now; upload() takes it to the server.
 void Composer::saveDraft()
 {
     m_draftTimer.stop();
@@ -657,13 +883,73 @@ void Composer::saveDraft()
     }
     Q_EMIT aboutToSave();
     m_dirty = false;
-    const QByteArray bytes = build(true, nullptr);
-    const QString account = m_accountId;
-    const QString previous = m_draftUid;
+    std::shared_ptr<Draft> draft = m_draft;
+    const Parts p = parts();
+    const QString file = localDir() + QLatin1Char('/') + draft->localName + QStringLiteral(".eml");
+    ++draft->building;
+    composePool()->start([p, draft, file]() {
+        const QByteArray bytes = build(p, true, nullptr);
+        QDir().mkpath(QFileInfo(file).path());
+        QSaveFile out(file);
+        if (out.open(QIODevice::WriteOnly)) {
+            out.write(bytes);
+            out.commit();
+        }
+        onGuiThread([p, draft, bytes]() {
+            --draft->building;
+            if (draft->finished) {
+                removeLocal(draft);
+                return;
+            }
+            draft->pending = bytes;
+            draft->pendingAccount = p.accountId;
+            draft->failed = false;
+            writeMeta(draft);
+            if (Composer *owner = draft->owner) {
+                owner->m_savedAt = Formats::time(QDateTime::currentDateTime());
+                Q_EMIT owner->savedAtChanged();
+            }
+            const bool now = draft->flushWanted && draft->building == 0;
+            if (now) {
+                draft->flushWanted = false;
+            }
+            upload(draft, now);
+        });
+    });
+}
+
+// Files the newest draft on the server in place of the copy there: at once
+// when forced, otherwise no sooner than uploadEveryMs after the last one.
+void Composer::upload(const std::shared_ptr<Draft> &draft, bool force)
+{
+    if (draft->uploading) {
+        draft->uploadAgain = true;
+        draft->forceUpload = draft->forceUpload || force;
+        return;
+    }
+    if (draft->pending.isEmpty() || draft->finished) {
+        return;
+    }
+    if (!force && draft->lastUpload.isValid() && draft->lastUpload.elapsed() < uploadEveryMs) {
+        if (!draft->uploadScheduled) {
+            draft->uploadScheduled = true;
+            QTimer::singleShot(uploadEveryMs - draft->lastUpload.elapsed(), QCoreApplication::instance(), [draft]() {
+                draft->uploadScheduled = false;
+                upload(draft, false);
+            });
+        }
+        return;
+    }
+    const QByteArray bytes = std::exchange(draft->pending, {});
+    const QString account = draft->pendingAccount;
+    const QString previous = draft->uid;
+    const QString previousAccount = draft->uidAccount;
+    draft->uploading = true;
+    draft->lastUpload.start();
     auto uid = std::make_shared<QString>();
     auto ok = std::make_shared<bool>(false);
     MailEngine *engine = MailEngine::instance();
-    engine->run([engine, account, bytes, previous, uid, ok]() {
+    engine->run([engine, account, bytes, previous, previousAccount, uid, ok]() {
         CamelFolder *drafts = engine->roleFolderSync(account, QStringLiteral("drafts"), nullptr);
         if (!drafts) {
             return;
@@ -680,49 +966,146 @@ void Composer::saveDraft()
         g_free(appended);
         g_object_unref(info);
         g_object_unref(message);
-        if (*ok && !previous.isEmpty()) {
+        // From another account since: the old copy is in that one's Drafts.
+        if (*ok && !previous.isEmpty() && (previousAccount.isEmpty() || previousAccount == account)) {
             camel_folder_set_message_flags(drafts, previous.toUtf8().constData(), CAMEL_MESSAGE_DELETED, CAMEL_MESSAGE_DELETED);
         }
         camel_folder_synchronize_sync(drafts, TRUE, nullptr, nullptr);
-    }, [this, self = QPointer<Composer>(this), uid, ok, previous, account, finished = m_finished]() {
+    }, [draft, bytes, account, previous, previousAccount, uid, ok]() {
+        draft->uploading = false;
         if (!*ok) {
-            return;
-        }
-        // Its window has closed. Sent or thrown away first: the draft goes.
-        // Closed while still being written: it stays in Drafts.
-        if (!self) {
-            if (*finished) {
-                deleteDraftIn(account, *uid);
+            // Offline or refused: kept on this PC, tried again with the next
+            // change, on close, or at the next start.
+            if (draft->pending.isEmpty()) {
+                draft->pending = bytes;
+                draft->pendingAccount = account;
             }
+            draft->failed = true;
+            draft->uploadAgain = false;
+            draft->forceUpload = false;
             return;
         }
-        // Popped out while this draft was being filed: the new window's
-        // composer replaces it from here on.
-        if (!m_started && m_handedTo && m_handedTo->m_started && m_handedTo->m_draftUid == previous) {
-            m_handedTo->m_draftUid = *uid;
-            m_handedTo->m_savedAt = Formats::time(QDateTime::currentDateTime());
-            Q_EMIT m_handedTo->savedAtChanged();
+        if (!previous.isEmpty() && !previousAccount.isEmpty() && previousAccount != account) {
+            deleteDraftIn(previousAccount, previous);
+        }
+        if (draft->finished) {
+            deleteDraftIn(account, *uid);
+            removeLocal(draft);
             return;
         }
-        // Sent or thrown away while this draft was being filed.
-        if (!m_started) {
-            deleteDraft(*uid);
-            return;
+        draft->uid = *uid;
+        draft->uidAccount = account;
+        if (draft->pending.isEmpty() && draft->building == 0) {
+            removeLocal(draft);
+        } else {
+            writeMeta(draft);
         }
-        m_draftUid = *uid;
-        m_savedAt = Formats::time(QDateTime::currentDateTime());
-        Q_EMIT savedAtChanged();
+        if (draft->uploadAgain) {
+            const bool force = draft->forceUpload;
+            draft->uploadAgain = false;
+            draft->forceUpload = false;
+            upload(draft, force);
+        } else if (!draft->pending.isEmpty()) {
+            upload(draft, false);
+        }
     });
 }
 
-void Composer::deleteDraft(const QString &uid)
+// Beside the saved draft: which copy on the server it replaces.
+void Composer::writeMeta(const std::shared_ptr<Draft> &draft)
 {
-    deleteDraftIn(m_accountId, uid);
+    QSaveFile meta(localDir() + QLatin1Char('/') + draft->localName + QStringLiteral(".replaces"));
+    if (meta.open(QIODevice::WriteOnly)) {
+        meta.write((draft->uidAccount + QLatin1Char('\n') + draft->uid + QLatin1Char('\n')).toUtf8());
+        meta.commit();
+    }
+}
+
+void Composer::removeLocal(const std::shared_ptr<Draft> &draft)
+{
+    const QString base = localDir() + QLatin1Char('/') + draft->localName;
+    QFile::remove(base + QStringLiteral(".eml"));
+    QFile::remove(base + QStringLiteral(".replaces"));
+}
+
+void Composer::recoverDrafts()
+{
+    QSet<QString> open;
+    for (const std::weak_ptr<void> &w : std::as_const(openDrafts())) {
+        if (auto d = std::static_pointer_cast<Draft>(w.lock())) {
+            open.insert(d->localName);
+        }
+    }
+    const QDir dir(localDir());
+    for (const QFileInfo &file : dir.entryInfoList({QStringLiteral("*.eml")}, QDir::Files)) {
+        const QString name = file.completeBaseName();
+        if (open.contains(name)) {
+            continue;
+        }
+        QFile eml(file.filePath());
+        if (!eml.open(QIODevice::ReadOnly)) {
+            continue;
+        }
+        const QByteArray bytes = eml.readAll();
+        static const QRegularExpression header(QStringLiteral("^X-Wildos-Draft-Account:\\s*(\\S+)"),
+                                               QRegularExpression::MultilineOption | QRegularExpression::CaseInsensitiveOption);
+        const QString account = header.match(QString::fromUtf8(bytes.left(65536))).captured(1);
+        if (account.isEmpty() || !MailEngine::instance()->accountData(account)) {
+            continue;
+        }
+        QFile meta(dir.filePath(name + QStringLiteral(".replaces")));
+        QStringList replaces;
+        if (meta.open(QIODevice::ReadOnly)) {
+            replaces = QString::fromUtf8(meta.readAll()).split(QLatin1Char('\n'));
+        }
+        auto draft = std::make_shared<Draft>();
+        draft->localName = name;
+        draft->pending = bytes;
+        draft->pendingAccount = account;
+        draft->uidAccount = replaces.value(0);
+        draft->uid = replaces.value(1);
+        track(draft);
+        upload(draft, true);
+    }
+}
+
+// Quitting (or the session ending) files every draft on the server first.
+// The event loop has stopped, so the work is waited on here.
+void Composer::flushAll()
+{
+    for (Composer *c : std::as_const(liveComposers())) {
+        c->flushDraft();
+    }
+    QSet<Draft *> tried;
+    QElapsedTimer waited;
+    waited.start();
+    while (waited.elapsed() < 15000) {
+        bool busy = sendsInFlight() > 0;
+        for (const std::weak_ptr<void> &w : std::as_const(openDrafts())) {
+            auto d = std::static_pointer_cast<Draft>(w.lock());
+            if (!d || d->finished) {
+                continue;
+            }
+            if (d->building > 0 || d->uploading) {
+                busy = true;
+            } else if (!d->pending.isEmpty() && !tried.contains(d.get())) {
+                tried.insert(d.get());
+                upload(d, true);
+                busy = true;
+            }
+        }
+        if (!busy) {
+            break;
+        }
+        QEventLoop loop;
+        QTimer::singleShot(30, &loop, &QEventLoop::quit);
+        loop.exec();
+    }
 }
 
 void Composer::deleteDraftIn(const QString &account, const QString &uid)
 {
-    if (uid.isEmpty()) {
+    if (uid.isEmpty() || account.isEmpty()) {
         return;
     }
     MailEngine *engine = MailEngine::instance();

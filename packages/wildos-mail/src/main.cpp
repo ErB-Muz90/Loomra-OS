@@ -18,6 +18,7 @@
 #include <memory>
 
 #include "accounts.h"
+#include "composer.h"
 #include "dataservice.h"
 #include "googlesignin.h"
 #include "mailengine.h"
@@ -619,6 +620,11 @@ int main(int argc, char *argv[])
     if (!registered(remindersService)) {
         QProcess::startDetached(QCoreApplication::applicationFilePath(), {QStringLiteral("--reminders")});
     }
+    // Drafts Mail had saved on this PC but not yet on the server when it
+    // last ended, once the accounts have had a moment to connect.
+    QTimer::singleShot(std::chrono::seconds(5), &app, []() {
+        Composer::recoverDrafts();
+    });
     const int result = app.exec();
     // The window is closed: new mail notifications carry on without it.
     bus.unregisterService(serviceName);
