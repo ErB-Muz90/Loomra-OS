@@ -1,3 +1,11 @@
+wildos-desktop (0.1.63) trixie; urgency=medium
+
+  * Apps can find where the computer is, once you allow them: the
+    location service comes with Wild OS, and the switches in Settings
+    decide which apps get it.
+
+ -- Wild OS Developers <dev@wildos.io>  Wed, 16 Dec 2026 09:12:38 +0000
+
 wildos-desktop (0.1.62) trixie; urgency=medium
 
   * Security keys (a YubiKey or any FIDO2 key) sign in at the sign-in

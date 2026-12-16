@@ -2337,10 +2337,6 @@
             <translation>Καμία εφαρμογή δεν ζήτησε να χρησιμοποιήσει το μικρόφωνό σας.</translation>
         </message>
         <message>
-            <source>Apps that asked where this computer is.</source>
-            <translation>Εφαρμογές που ζήτησαν να μάθουν πού βρίσκεται αυτός ο υπολογιστής.</translation>
-        </message>
-        <message>
             <source>No apps have asked for your location.</source>
             <translation>Καμία εφαρμογή δεν ζήτησε την τοποθεσία σας.</translation>
         </message>
@@ -2391,6 +2387,22 @@
         <message>
             <source>Apps that can play sound. Turning one off here stops it hearing your microphone, and it still plays sound.</source>
             <translation>Εφαρμογές που μπορούν να αναπαράγουν ήχο. Αν απενεργοποιήσετε μία εδώ, σταματά να ακούει το μικρόφωνό σας, αλλά συνεχίζει να αναπαράγει ήχο.</translation>
+        </message>
+        <message>
+            <source>Apps that can use where this computer is. Each one asks you first, unless you choose here.</source>
+            <translation>Εφαρμογές που μπορούν να χρησιμοποιούν την τοποθεσία αυτού του υπολογιστή. Η καθεμία σας ρωτά πρώτα, εκτός αν επιλέξετε εδώ.</translation>
+        </message>
+        <message>
+            <source>Location services</source>
+            <translation>Υπηρεσίες τοποθεσίας</translation>
+        </message>
+        <message>
+            <source>Works out where this computer is from the Wi-Fi networks nearby, through beaconDB, only for the apps you allow.</source>
+            <translation>Βρίσκει πού είναι αυτός ο υπολογιστής από τα κοντινά δίκτυα Wi-Fi, μέσω του beaconDB, μόνο για τις εφαρμογές που επιτρέπετε.</translation>
+        </message>
+        <message>
+            <source>Location services are off</source>
+            <translation>Οι υπηρεσίες τοποθεσίας είναι απενεργοποιημένες</translation>
         </message>
     </context>
     <context>
@@ -2700,6 +2712,10 @@
         <message>
             <source>Every sandbox permission, app by app, for experts</source>
             <translation>Κάθε άδεια απομονωμένου περιβάλλοντος, εφαρμογή προς εφαρμογή, για ειδικούς</translation>
+        </message>
+        <message>
+            <source>Location services are off</source>
+            <translation>Οι υπηρεσίες τοποθεσίας είναι απενεργοποιημένες</translation>
         </message>
     </context>
     <context>
@@ -14665,6 +14681,10 @@
         <message>
             <source>Restart now</source>
             <translation>Επανεκκίνηση τώρα</translation>
+        </message>
+        <message>
+            <source>Location services are off</source>
+            <translation>Οι υπηρεσίες τοποθεσίας είναι απενεργοποιημένες</translation>
         </message>
     </context>
     <context>

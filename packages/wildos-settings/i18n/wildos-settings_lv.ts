@@ -2339,10 +2339,6 @@
             <translation>Nevienas lietotnes nav pieprasījušas izmantot jūsu mikrofonu.</translation>
         </message>
         <message>
-            <source>Apps that asked where this computer is.</source>
-            <translation>Lietotnes, kas pieprasījušas šī datora atrašanās vietu.</translation>
-        </message>
-        <message>
             <source>No apps have asked for your location.</source>
             <translation>Nevienas lietotnes nav pieprasījušas jūsu atrašanās vietu.</translation>
         </message>
@@ -2393,6 +2389,22 @@
         <message>
             <source>Apps that can play sound. Turning one off here stops it hearing your microphone, and it still plays sound.</source>
             <translation>Lietotnes, kas var atskaņot skaņu. Ja šeit kādu izslēdzat, tā vairs nedzird jūsu mikrofonu, bet joprojām atskaņo skaņu.</translation>
+        </message>
+        <message>
+            <source>Apps that can use where this computer is. Each one asks you first, unless you choose here.</source>
+            <translation>Lietotnes, kas var izmantot šī datora atrašanās vietu. Katra vispirms jums jautā, ja vien neizvēlaties šeit.</translation>
+        </message>
+        <message>
+            <source>Location services</source>
+            <translation>Atrašanās vietas pakalpojumi</translation>
+        </message>
+        <message>
+            <source>Works out where this computer is from the Wi-Fi networks nearby, through beaconDB, only for the apps you allow.</source>
+            <translation>Nosaka, kur atrodas šis dators, pēc tuvumā esošajiem Wi-Fi tīkliem, izmantojot beaconDB, tikai jūsu atļautajām lietotnēm.</translation>
+        </message>
+        <message>
+            <source>Location services are off</source>
+            <translation>Atrašanās vietas pakalpojumi ir izslēgti</translation>
         </message>
     </context>
     <context>
@@ -2702,6 +2714,10 @@
         <message>
             <source>Every sandbox permission, app by app, for experts</source>
             <translation>Katra smilškastes atļauja pa lietotnēm, ekspertiem</translation>
+        </message>
+        <message>
+            <source>Location services are off</source>
+            <translation>Atrašanās vietas pakalpojumi ir izslēgti</translation>
         </message>
     </context>
     <context>
@@ -14677,6 +14693,10 @@
         <message>
             <source>Restart now</source>
             <translation>Restartēt tagad</translation>
+        </message>
+        <message>
+            <source>Location services are off</source>
+            <translation>Atrašanās vietas pakalpojumi ir izslēgti</translation>
         </message>
     </context>
     <context>

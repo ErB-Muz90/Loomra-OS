@@ -1,3 +1,11 @@
+wildos-settings (0.1.212) trixie; urgency=medium
+
+  * Settings > Privacy and security > App permissions > Location lists
+    the apps that use your location, Maps among them, with a switch for
+    each and a Location services switch for every app.
+
+ -- Wild OS Developers <dev@wildos.io>  Wed, 16 Dec 2026 09:12:38 +0000
+
 wildos-settings (0.1.211) trixie; urgency=medium
 
   * Arrange windows no longer says Windows mode apps always float.

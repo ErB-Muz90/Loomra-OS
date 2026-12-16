@@ -36,12 +36,17 @@ class AppAccess : public QObject
 
     Q_PROPERTY(QVariantMap summary READ summary NOTIFY changed)
     Q_PROPERTY(int appCount READ appCount NOTIFY changed)
+    // The location switch for every app (wildosrc [Location] Enabled), which
+    // wildos-desktop's location agent hands to GeoClue.
+    Q_PROPERTY(bool locationOn READ locationOn WRITE setLocationOn NOTIFY changed)
 
 public:
     explicit AppAccess(QObject *parent = nullptr);
 
     QVariantMap summary() const { return m_summary; }
     int appCount() const { return m_apps.size(); }
+    bool locationOn() const;
+    void setLocationOn(bool on);
 
     // kind is camera, microphone, location, files or network. Rows are
     // { id, name, icon, allowed, token } and, for files, { ..., items:
@@ -75,6 +80,9 @@ private:
         QString name;
         QString icon;
         QByteArray metadata;
+        // The launcher says why it wants the location (X-Geoclue-Reason),
+        // as Maps, Weather and Clocks do: listed before it first asks.
+        bool usesLocation = false;
     };
 
     QString overridePath(const QString &id) const;

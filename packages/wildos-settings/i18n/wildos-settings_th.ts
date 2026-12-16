@@ -2335,10 +2335,6 @@
             <translation>ไม่มีแอปที่ขอใช้ไมโครโฟนของคุณ</translation>
         </message>
         <message>
-            <source>Apps that asked where this computer is.</source>
-            <translation>แอปที่ขอทราบตำแหน่งของคอมพิวเตอร์เครื่องนี้</translation>
-        </message>
-        <message>
             <source>No apps have asked for your location.</source>
             <translation>ไม่มีแอปที่ขอใช้ตำแหน่งที่ตั้งของคุณ</translation>
         </message>
@@ -2389,6 +2385,22 @@
         <message>
             <source>Apps that can play sound. Turning one off here stops it hearing your microphone, and it still plays sound.</source>
             <translation>แอปที่เล่นเสียงได้ การปิดแอปที่นี่จะทำให้แอปไม่ได้ยินไมโครโฟนของคุณ แต่ยังเล่นเสียงได้ตามปกติ</translation>
+        </message>
+        <message>
+            <source>Apps that can use where this computer is. Each one asks you first, unless you choose here.</source>
+            <translation>แอปที่ใช้ตำแหน่งที่ตั้งของคอมพิวเตอร์เครื่องนี้ได้ แต่ละแอปจะถามคุณก่อน เว้นแต่คุณเลือกไว้ที่นี่</translation>
+        </message>
+        <message>
+            <source>Location services</source>
+            <translation>บริการตำแหน่งที่ตั้ง</translation>
+        </message>
+        <message>
+            <source>Works out where this computer is from the Wi-Fi networks nearby, through beaconDB, only for the apps you allow.</source>
+            <translation>หาตำแหน่งของคอมพิวเตอร์เครื่องนี้จากเครือข่าย Wi-Fi ใกล้เคียงผ่าน beaconDB เฉพาะสำหรับแอปที่คุณอนุญาต</translation>
+        </message>
+        <message>
+            <source>Location services are off</source>
+            <translation>บริการตำแหน่งที่ตั้งปิดอยู่</translation>
         </message>
     </context>
     <context>
@@ -2698,6 +2710,10 @@
         <message>
             <source>Every sandbox permission, app by app, for experts</source>
             <translation>สิทธิ์แซนด์บ็อกซ์ทุกอย่าง ทีละแอป สำหรับผู้เชี่ยวชาญ</translation>
+        </message>
+        <message>
+            <source>Location services are off</source>
+            <translation>บริการตำแหน่งที่ตั้งปิดอยู่</translation>
         </message>
     </context>
     <context>
@@ -14653,6 +14669,10 @@
         <message>
             <source>Restart now</source>
             <translation>รีสตาร์ตเดี๋ยวนี้</translation>
+        </message>
+        <message>
+            <source>Location services are off</source>
+            <translation>บริการตำแหน่งที่ตั้งปิดอยู่</translation>
         </message>
     </context>
     <context>

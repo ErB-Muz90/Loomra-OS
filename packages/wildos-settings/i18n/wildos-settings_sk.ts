@@ -2339,10 +2339,6 @@
             <translation>Žiadne aplikácie nepožiadali o používanie vášho mikrofónu.</translation>
         </message>
         <message>
-            <source>Apps that asked where this computer is.</source>
-            <translation>Aplikácie, ktoré požiadali o polohu tohto počítača.</translation>
-        </message>
-        <message>
             <source>No apps have asked for your location.</source>
             <translation>Žiadne aplikácie nepožiadali o vašu polohu.</translation>
         </message>
@@ -2393,6 +2389,22 @@
         <message>
             <source>Apps that can play sound. Turning one off here stops it hearing your microphone, and it still plays sound.</source>
             <translation>Aplikácie, ktoré môžu prehrávať zvuk. Keď niektorú tu vypnete, prestane počuť váš mikrofón, ale zvuk prehráva ďalej.</translation>
+        </message>
+        <message>
+            <source>Apps that can use where this computer is. Each one asks you first, unless you choose here.</source>
+            <translation>Aplikácie, ktoré môžu používať polohu tohto počítača. Každá sa vás najprv opýta, ak to nezvolíte tu.</translation>
+        </message>
+        <message>
+            <source>Location services</source>
+            <translation>Služby určovania polohy</translation>
+        </message>
+        <message>
+            <source>Works out where this computer is from the Wi-Fi networks nearby, through beaconDB, only for the apps you allow.</source>
+            <translation>Zisťujú polohu tohto počítača podľa okolitých sietí Wi-Fi cez beaconDB, len pre aplikácie, ktorým to povolíte.</translation>
+        </message>
+        <message>
+            <source>Location services are off</source>
+            <translation>Služby určovania polohy sú vypnuté</translation>
         </message>
     </context>
     <context>
@@ -2702,6 +2714,10 @@
         <message>
             <source>Every sandbox permission, app by app, for experts</source>
             <translation>Každé oprávnenie izolovaného prostredia, aplikáciu po aplikácii, pre expertov</translation>
+        </message>
+        <message>
+            <source>Location services are off</source>
+            <translation>Služby určovania polohy sú vypnuté</translation>
         </message>
     </context>
     <context>
@@ -14677,6 +14693,10 @@
         <message>
             <source>Restart now</source>
             <translation>Reštartovať teraz</translation>
+        </message>
+        <message>
+            <source>Location services are off</source>
+            <translation>Služby určovania polohy sú vypnuté</translation>
         </message>
     </context>
     <context>

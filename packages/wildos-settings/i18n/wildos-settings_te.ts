@@ -2337,10 +2337,6 @@
             <translation>మీ మైక్రోఫోన్‌ను ఉపయోగించమని ఏ యాప్‌లూ అడగలేదు.</translation>
         </message>
         <message>
-            <source>Apps that asked where this computer is.</source>
-            <translation>ఈ కంప్యూటర్ ఎక్కడ ఉందో అడిగిన యాప్‌లు.</translation>
-        </message>
-        <message>
             <source>No apps have asked for your location.</source>
             <translation>మీ స్థానాన్ని ఏ యాప్‌లూ అడగలేదు.</translation>
         </message>
@@ -2391,6 +2387,22 @@
         <message>
             <source>Apps that can play sound. Turning one off here stops it hearing your microphone, and it still plays sound.</source>
             <translation>శబ్దం ప్లే చేయగల యాప్‌లు. ఇక్కడ ఒకదాన్ని ఆఫ్ చేస్తే అది మీ మైక్రోఫోన్‌ను వినలేదు, కానీ శబ్దం ప్లే చేస్తూనే ఉంటుంది.</translation>
+        </message>
+        <message>
+            <source>Apps that can use where this computer is. Each one asks you first, unless you choose here.</source>
+            <translation>ఈ కంప్యూటర్ స్థానాన్ని ఉపయోగించగల యాప్‌లు. మీరు ఇక్కడ ఎంచుకోకపోతే, ప్రతి యాప్ ముందుగా మిమ్మల్ని అడుగుతుంది.</translation>
+        </message>
+        <message>
+            <source>Location services</source>
+            <translation>స్థాన సేవలు</translation>
+        </message>
+        <message>
+            <source>Works out where this computer is from the Wi-Fi networks nearby, through beaconDB, only for the apps you allow.</source>
+            <translation>సమీపంలోని Wi-Fi నెట్‌వర్క్‌ల నుండి, beaconDB ద్వారా, ఈ కంప్యూటర్ ఎక్కడ ఉందో కనుగొంటుంది, మీరు అనుమతించే యాప్‌లకు మాత్రమే.</translation>
+        </message>
+        <message>
+            <source>Location services are off</source>
+            <translation>స్థాన సేవలు ఆఫ్‌లో ఉన్నాయి</translation>
         </message>
     </context>
     <context>
@@ -2700,6 +2712,10 @@
         <message>
             <source>Every sandbox permission, app by app, for experts</source>
             <translation>ప్రతి శాండ్‌బాక్స్ అనుమతి, యాప్ వారీగా, నిపుణుల కోసం</translation>
+        </message>
+        <message>
+            <source>Location services are off</source>
+            <translation>స్థాన సేవలు ఆఫ్‌లో ఉన్నాయి</translation>
         </message>
     </context>
     <context>
@@ -14665,6 +14681,10 @@
         <message>
             <source>Restart now</source>
             <translation>ఇప్పుడే పునఃప్రారంభించండి</translation>
+        </message>
+        <message>
+            <source>Location services are off</source>
+            <translation>స్థాన సేవలు ఆఫ్‌లో ఉన్నాయి</translation>
         </message>
     </context>
     <context>

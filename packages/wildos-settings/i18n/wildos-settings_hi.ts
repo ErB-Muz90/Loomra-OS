@@ -2337,10 +2337,6 @@
             <translation>किसी ऐप ने आपका माइक्रोफ़ोन उपयोग करने को नहीं कहा है।</translation>
         </message>
         <message>
-            <source>Apps that asked where this computer is.</source>
-            <translation>वे ऐप्स जिन्होंने पूछा कि यह कंप्यूटर कहाँ है।</translation>
-        </message>
-        <message>
             <source>No apps have asked for your location.</source>
             <translation>किसी ऐप ने आपका स्थान नहीं माँगा है।</translation>
         </message>
@@ -2391,6 +2387,22 @@
         <message>
             <source>Apps that can play sound. Turning one off here stops it hearing your microphone, and it still plays sound.</source>
             <translation>वे ऐप्स जो आवाज़ चला सकते हैं। यहाँ किसी को बंद करने पर वह आपका माइक्रोफ़ोन नहीं सुन पाएगा, लेकिन आवाज़ चलाता रहेगा।</translation>
+        </message>
+        <message>
+            <source>Apps that can use where this computer is. Each one asks you first, unless you choose here.</source>
+            <translation>वे ऐप्स जो इस कंप्यूटर के स्थान का उपयोग कर सकते हैं। जब तक आप यहाँ न चुनें, हर ऐप पहले आपसे पूछता है।</translation>
+        </message>
+        <message>
+            <source>Location services</source>
+            <translation>स्थान सेवाएँ</translation>
+        </message>
+        <message>
+            <source>Works out where this computer is from the Wi-Fi networks nearby, through beaconDB, only for the apps you allow.</source>
+            <translation>आस-पास के Wi-Fi नेटवर्क से, beaconDB के ज़रिए, पता लगाती हैं कि यह कंप्यूटर कहाँ है, सिर्फ़ उन ऐप्स के लिए जिन्हें आप अनुमति दें।</translation>
+        </message>
+        <message>
+            <source>Location services are off</source>
+            <translation>स्थान सेवाएँ बंद हैं</translation>
         </message>
     </context>
     <context>
@@ -2700,6 +2712,10 @@
         <message>
             <source>Every sandbox permission, app by app, for experts</source>
             <translation>हर सैंडबॉक्स अनुमति, ऐप के अनुसार, विशेषज्ञों के लिए</translation>
+        </message>
+        <message>
+            <source>Location services are off</source>
+            <translation>स्थान सेवाएँ बंद हैं</translation>
         </message>
     </context>
     <context>
@@ -14665,6 +14681,10 @@
         <message>
             <source>Restart now</source>
             <translation>अभी पुनः आरंभ करें</translation>
+        </message>
+        <message>
+            <source>Location services are off</source>
+            <translation>स्थान सेवाएँ बंद हैं</translation>
         </message>
     </context>
     <context>

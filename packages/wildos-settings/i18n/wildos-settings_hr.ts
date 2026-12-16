@@ -2339,10 +2339,6 @@
             <translation>Nijedna aplikacija nije zatražila korištenje vašeg mikrofona.</translation>
         </message>
         <message>
-            <source>Apps that asked where this computer is.</source>
-            <translation>Aplikacije koje su zatražile gdje se ovo računalo nalazi.</translation>
-        </message>
-        <message>
             <source>No apps have asked for your location.</source>
             <translation>Nijedna aplikacija nije zatražila vašu lokaciju.</translation>
         </message>
@@ -2393,6 +2389,22 @@
         <message>
             <source>Apps that can play sound. Turning one off here stops it hearing your microphone, and it still plays sound.</source>
             <translation>Aplikacije koje mogu reproducirati zvuk. Ako neku ovdje isključite, prestaje čuti vaš mikrofon, ali i dalje reproducira zvuk.</translation>
+        </message>
+        <message>
+            <source>Apps that can use where this computer is. Each one asks you first, unless you choose here.</source>
+            <translation>Aplikacije koje mogu koristiti lokaciju ovog računala. Svaka vas prvo pita, osim ako ne odaberete ovdje.</translation>
+        </message>
+        <message>
+            <source>Location services</source>
+            <translation>Usluge lokacije</translation>
+        </message>
+        <message>
+            <source>Works out where this computer is from the Wi-Fi networks nearby, through beaconDB, only for the apps you allow.</source>
+            <translation>Određuje gdje je ovo računalo prema obližnjim Wi-Fi mrežama, putem beaconDB-a, samo za aplikacije koje dopustite.</translation>
+        </message>
+        <message>
+            <source>Location services are off</source>
+            <translation>Usluge lokacije su isključene</translation>
         </message>
     </context>
     <context>
@@ -2702,6 +2714,10 @@
         <message>
             <source>Every sandbox permission, app by app, for experts</source>
             <translation>Svako dopuštenje sandboxa, aplikaciju po aplikaciju, za stručnjake</translation>
+        </message>
+        <message>
+            <source>Location services are off</source>
+            <translation>Usluge lokacije su isključene</translation>
         </message>
     </context>
     <context>
@@ -14677,6 +14693,10 @@
         <message>
             <source>Restart now</source>
             <translation>Ponovno pokreni sada</translation>
+        </message>
+        <message>
+            <source>Location services are off</source>
+            <translation>Usluge lokacije su isključene</translation>
         </message>
     </context>
     <context>

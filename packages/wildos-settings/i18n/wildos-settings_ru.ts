@@ -2339,10 +2339,6 @@
             <translation>Ни одно приложение не запрашивало доступ к вашему микрофону.</translation>
         </message>
         <message>
-            <source>Apps that asked where this computer is.</source>
-            <translation>Приложения, запросившие сведения о том, где находится этот компьютер.</translation>
-        </message>
-        <message>
             <source>No apps have asked for your location.</source>
             <translation>Ни одно приложение не запрашивало сведения о вашем местоположении.</translation>
         </message>
@@ -2393,6 +2389,22 @@
         <message>
             <source>Apps that can play sound. Turning one off here stops it hearing your microphone, and it still plays sound.</source>
             <translation>Приложения, которые могут воспроизводить звук. Если отключить приложение здесь, оно перестанет слышать ваш микрофон, но звук будет воспроизводиться.</translation>
+        </message>
+        <message>
+            <source>Apps that can use where this computer is. Each one asks you first, unless you choose here.</source>
+            <translation>Приложения, которые могут использовать местоположение этого компьютера. Каждое сначала спрашивает вас, если вы не выберете здесь.</translation>
+        </message>
+        <message>
+            <source>Location services</source>
+            <translation>Службы определения местоположения</translation>
+        </message>
+        <message>
+            <source>Works out where this computer is from the Wi-Fi networks nearby, through beaconDB, only for the apps you allow.</source>
+            <translation>Определяют, где находится этот компьютер, по ближайшим сетям Wi-Fi через beaconDB, только для разрешённых вами приложений.</translation>
+        </message>
+        <message>
+            <source>Location services are off</source>
+            <translation>Службы определения местоположения выключены</translation>
         </message>
     </context>
     <context>
@@ -2702,6 +2714,10 @@
         <message>
             <source>Every sandbox permission, app by app, for experts</source>
             <translation>Все разрешения песочницы по приложениям, для опытных пользователей</translation>
+        </message>
+        <message>
+            <source>Location services are off</source>
+            <translation>Службы определения местоположения выключены</translation>
         </message>
     </context>
     <context>
@@ -14677,6 +14693,10 @@
         <message>
             <source>Restart now</source>
             <translation>Перезагрузить сейчас</translation>
+        </message>
+        <message>
+            <source>Location services are off</source>
+            <translation>Службы определения местоположения выключены</translation>
         </message>
     </context>
     <context>

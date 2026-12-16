@@ -2337,10 +2337,6 @@
             <translation>Walang app na humiling na gamitin ang iyong mikropono.</translation>
         </message>
         <message>
-            <source>Apps that asked where this computer is.</source>
-            <translation>Mga app na humiling na malaman kung nasaan ang computer na ito.</translation>
-        </message>
-        <message>
             <source>No apps have asked for your location.</source>
             <translation>Walang app na humiling ng iyong lokasyon.</translation>
         </message>
@@ -2391,6 +2387,22 @@
         <message>
             <source>Apps that can play sound. Turning one off here stops it hearing your microphone, and it still plays sound.</source>
             <translation>Mga app na puwedeng magpatugtog ng tunog. Kapag pinatay mo ang isa rito, hindi na nito maririnig ang mikropono mo, pero patuloy itong magpapatugtog ng tunog.</translation>
+        </message>
+        <message>
+            <source>Apps that can use where this computer is. Each one asks you first, unless you choose here.</source>
+            <translation>Mga app na puwedeng gumamit ng kinaroroonan ng computer na ito. Nagtatanong muna sa iyo ang bawat isa, maliban kung pipili ka rito.</translation>
+        </message>
+        <message>
+            <source>Location services</source>
+            <translation>Mga location service</translation>
+        </message>
+        <message>
+            <source>Works out where this computer is from the Wi-Fi networks nearby, through beaconDB, only for the apps you allow.</source>
+            <translation>Inaalam kung nasaan ang computer na ito mula sa mga Wi-Fi network sa malapit, sa pamamagitan ng beaconDB, para lang sa mga app na papayagan mo.</translation>
+        </message>
+        <message>
+            <source>Location services are off</source>
+            <translation>Naka-off ang mga location service</translation>
         </message>
     </context>
     <context>
@@ -2700,6 +2712,10 @@
         <message>
             <source>Every sandbox permission, app by app, for experts</source>
             <translation>Bawat pahintulot sa sandbox, app por app, para sa mga eksperto</translation>
+        </message>
+        <message>
+            <source>Location services are off</source>
+            <translation>Naka-off ang mga location service</translation>
         </message>
     </context>
     <context>
@@ -14665,6 +14681,10 @@
         <message>
             <source>Restart now</source>
             <translation>I-restart ngayon</translation>
+        </message>
+        <message>
+            <source>Location services are off</source>
+            <translation>Naka-off ang mga location service</translation>
         </message>
     </context>
     <context>

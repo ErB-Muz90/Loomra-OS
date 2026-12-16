@@ -46,3 +46,6 @@ files/bluetooth/trackpad-haptics usr/libexec/wildos/
 files/bluetooth/wildos-bt-battery.service usr/lib/systemd/system/
 files/bluetooth/wildos-trackpad-haptics@.service usr/lib/systemd/system/
 files/bluetooth/70-wildos-bluetooth-devices.rules usr/lib/udev/rules.d/
+files/location/location-agent usr/libexec/wildos/
+files/location/wildos-location.service usr/lib/systemd/user/
+files/location/90-wildos.conf etc/geoclue/conf.d/

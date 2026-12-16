@@ -2339,10 +2339,6 @@
             <translation>Nicio aplicație nu a cerut să folosească microfonul.</translation>
         </message>
         <message>
-            <source>Apps that asked where this computer is.</source>
-            <translation>Aplicații care au cerut să afle unde se află acest calculator.</translation>
-        </message>
-        <message>
             <source>No apps have asked for your location.</source>
             <translation>Nicio aplicație nu a cerut locația dvs.</translation>
         </message>
@@ -2393,6 +2389,22 @@
         <message>
             <source>Apps that can play sound. Turning one off here stops it hearing your microphone, and it still plays sound.</source>
             <translation>Aplicații care pot reda sunet. Dacă dezactivați una aici, nu vă mai aude microfonul, dar continuă să redea sunet.</translation>
+        </message>
+        <message>
+            <source>Apps that can use where this computer is. Each one asks you first, unless you choose here.</source>
+            <translation>Aplicațiile care pot folosi locația acestui calculator. Fiecare vă întreabă mai întâi, dacă nu alegeți aici.</translation>
+        </message>
+        <message>
+            <source>Location services</source>
+            <translation>Servicii de localizare</translation>
+        </message>
+        <message>
+            <source>Works out where this computer is from the Wi-Fi networks nearby, through beaconDB, only for the apps you allow.</source>
+            <translation>Află unde este acest calculator după rețelele Wi-Fi din apropiere, prin beaconDB, doar pentru aplicațiile pe care le permiteți.</translation>
+        </message>
+        <message>
+            <source>Location services are off</source>
+            <translation>Serviciile de localizare sunt dezactivate</translation>
         </message>
     </context>
     <context>
@@ -2702,6 +2714,10 @@
         <message>
             <source>Every sandbox permission, app by app, for experts</source>
             <translation>Fiecare permisiune de sandbox, aplicație cu aplicație, pentru experți</translation>
+        </message>
+        <message>
+            <source>Location services are off</source>
+            <translation>Serviciile de localizare sunt dezactivate</translation>
         </message>
     </context>
     <context>
@@ -14677,6 +14693,10 @@
         <message>
             <source>Restart now</source>
             <translation>Repornire acum</translation>
+        </message>
+        <message>
+            <source>Location services are off</source>
+            <translation>Serviciile de localizare sunt dezactivate</translation>
         </message>
     </context>
     <context>

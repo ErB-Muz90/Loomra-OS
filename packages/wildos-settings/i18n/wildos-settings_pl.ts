@@ -2339,10 +2339,6 @@
             <translation>Żadna aplikacja nie poprosiła o użycie mikrofonu.</translation>
         </message>
         <message>
-            <source>Apps that asked where this computer is.</source>
-            <translation>Aplikacje, które poprosiły o informację, gdzie jest ten komputer.</translation>
-        </message>
-        <message>
             <source>No apps have asked for your location.</source>
             <translation>Żadna aplikacja nie poprosiła o Twoją lokalizację.</translation>
         </message>
@@ -2393,6 +2389,22 @@
         <message>
             <source>Apps that can play sound. Turning one off here stops it hearing your microphone, and it still plays sound.</source>
             <translation>Aplikacje, które mogą odtwarzać dźwięk. Wyłączenie aplikacji tutaj sprawia, że przestaje słyszeć mikrofon, ale nadal odtwarza dźwięk.</translation>
+        </message>
+        <message>
+            <source>Apps that can use where this computer is. Each one asks you first, unless you choose here.</source>
+            <translation>Aplikacje, które mogą używać lokalizacji tego komputera. Każda najpierw pyta o zgodę, chyba że wybór zostanie dokonany tutaj.</translation>
+        </message>
+        <message>
+            <source>Location services</source>
+            <translation>Usługi lokalizacji</translation>
+        </message>
+        <message>
+            <source>Works out where this computer is from the Wi-Fi networks nearby, through beaconDB, only for the apps you allow.</source>
+            <translation>Ustala, gdzie jest ten komputer, na podstawie pobliskich sieci Wi-Fi, przez beaconDB, tylko dla dozwolonych aplikacji.</translation>
+        </message>
+        <message>
+            <source>Location services are off</source>
+            <translation>Usługi lokalizacji są wyłączone</translation>
         </message>
     </context>
     <context>
@@ -2702,6 +2714,10 @@
         <message>
             <source>Every sandbox permission, app by app, for experts</source>
             <translation>Każde uprawnienie piaskownicy, aplikacja po aplikacji, dla ekspertów</translation>
+        </message>
+        <message>
+            <source>Location services are off</source>
+            <translation>Usługi lokalizacji są wyłączone</translation>
         </message>
     </context>
     <context>
@@ -14677,6 +14693,10 @@
         <message>
             <source>Restart now</source>
             <translation>Uruchom ponownie teraz</translation>
+        </message>
+        <message>
+            <source>Location services are off</source>
+            <translation>Usługi lokalizacji są wyłączone</translation>
         </message>
     </context>
     <context>

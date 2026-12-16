@@ -2335,10 +2335,6 @@
             <translation>Egy alkalmazás sem kérte a mikrofon használatát.</translation>
         </message>
         <message>
-            <source>Apps that asked where this computer is.</source>
-            <translation>Azok az alkalmazások, amelyek kérték a számítógép helyének lekérdezését.</translation>
-        </message>
-        <message>
             <source>No apps have asked for your location.</source>
             <translation>Egy alkalmazás sem kérte a helyadatok használatát.</translation>
         </message>
@@ -2389,6 +2385,22 @@
         <message>
             <source>Apps that can play sound. Turning one off here stops it hearing your microphone, and it still plays sound.</source>
             <translation>Hangot lejátszani képes alkalmazások. Ha itt kikapcsol egyet, nem hallja többé a mikrofonját, de továbbra is lejátssza a hangot.</translation>
+        </message>
+        <message>
+            <source>Apps that can use where this computer is. Each one asks you first, unless you choose here.</source>
+            <translation>Alkalmazások, amelyek használhatják a számítógép helyét. Mindegyik előbb megkérdezi, hacsak itt nem dönt.</translation>
+        </message>
+        <message>
+            <source>Location services</source>
+            <translation>Helymeghatározás</translation>
+        </message>
+        <message>
+            <source>Works out where this computer is from the Wi-Fi networks nearby, through beaconDB, only for the apps you allow.</source>
+            <translation>A közeli Wi-Fi-hálózatok alapján, a beaconDB segítségével állapítja meg, hol van ez a számítógép, csak az Ön által engedélyezett alkalmazásoknak.</translation>
+        </message>
+        <message>
+            <source>Location services are off</source>
+            <translation>A helymeghatározás ki van kapcsolva</translation>
         </message>
     </context>
     <context>
@@ -2698,6 +2710,10 @@
         <message>
             <source>Every sandbox permission, app by app, for experts</source>
             <translation>Minden védett környezeti engedély alkalmazásonként, szakértőknek</translation>
+        </message>
+        <message>
+            <source>Location services are off</source>
+            <translation>A helymeghatározás ki van kapcsolva</translation>
         </message>
     </context>
     <context>
@@ -14653,6 +14669,10 @@
         <message>
             <source>Restart now</source>
             <translation>Újraindítás most</translation>
+        </message>
+        <message>
+            <source>Location services are off</source>
+            <translation>A helymeghatározás ki van kapcsolva</translation>
         </message>
     </context>
     <context>

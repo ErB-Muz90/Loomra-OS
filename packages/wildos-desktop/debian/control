@@ -84,6 +84,10 @@ Depends:
 # Bluetooth battery levels handed to BlueZ (files/bluetooth/bt-battery).
  python3-dbus,
  python3-gi,
+# Where the computer is, for apps you allow (files/location): GeoClue
+# works it out from nearby Wi-Fi networks through beaconDB, and the
+# desktop portal hands it to Store apps.
+ geoclue-2.0,
  xdg-user-dirs,
 # Shows the PC's details in a terminal, handy when diagnosing a problem.
  fastfetch,

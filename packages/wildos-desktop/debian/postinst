@@ -50,6 +50,17 @@ if [ "$1" = "configure" ]; then
         udevadm control --reload || true
         udevadm trigger --action=add --subsystem-match=power_supply --subsystem-match=hidraw || true
     fi
+    # The location agent for people signed in now: without it the location
+    # service answers no app until the next sign-in.
+    if [ -d /run/systemd/system ]; then
+        for dir in /run/user/*; do
+            uid=${dir##*/}
+            [ "$uid" -ge 1000 ] 2>/dev/null || continue
+            user=$(id -nu "$uid" 2>/dev/null) || continue
+            systemctl --user -M "$user@" daemon-reload >/dev/null 2>&1 || true
+            systemctl --user -M "$user@" restart wildos-location.service >/dev/null 2>&1 || true
+        done
+    fi
 fi
 
 #DEBHELPER#

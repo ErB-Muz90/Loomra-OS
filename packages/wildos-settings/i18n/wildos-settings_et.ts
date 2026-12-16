@@ -2337,10 +2337,6 @@
             <translation>Ükski rakendus pole taotlenud sinu mikrofoni kasutamist.</translation>
         </message>
         <message>
-            <source>Apps that asked where this computer is.</source>
-            <translation>Rakendused, mis taotlesid selle arvuti asukohta.</translation>
-        </message>
-        <message>
             <source>No apps have asked for your location.</source>
             <translation>Ükski rakendus pole taotlenud sinu asukohta.</translation>
         </message>
@@ -2391,6 +2387,22 @@
         <message>
             <source>Apps that can play sound. Turning one off here stops it hearing your microphone, and it still plays sound.</source>
             <translation>Rakendused, mis saavad heli esitada. Kui lülitad mõne siin välja, ei kuule see enam su mikrofoni, kuid esitab heli edasi.</translation>
+        </message>
+        <message>
+            <source>Apps that can use where this computer is. Each one asks you first, unless you choose here.</source>
+            <translation>Rakendused, mis saavad kasutada selle arvuti asukohta. Igaüks küsib sinult enne, kui sa siin ei vali.</translation>
+        </message>
+        <message>
+            <source>Location services</source>
+            <translation>Asukohateenused</translation>
+        </message>
+        <message>
+            <source>Works out where this computer is from the Wi-Fi networks nearby, through beaconDB, only for the apps you allow.</source>
+            <translation>Leiab selle arvuti asukoha lähedalasuvate Wi-Fi-võrkude järgi beaconDB kaudu, ainult rakendustele, mida lubad.</translation>
+        </message>
+        <message>
+            <source>Location services are off</source>
+            <translation>Asukohateenused on väljas</translation>
         </message>
     </context>
     <context>
@@ -2700,6 +2712,10 @@
         <message>
             <source>Every sandbox permission, app by app, for experts</source>
             <translation>Iga liivakasti luba rakenduste kaupa, ekspertidele</translation>
+        </message>
+        <message>
+            <source>Location services are off</source>
+            <translation>Asukohateenused on väljas</translation>
         </message>
     </context>
     <context>
@@ -14665,6 +14681,10 @@
         <message>
             <source>Restart now</source>
             <translation>Taaskäivita kohe</translation>
+        </message>
+        <message>
+            <source>Location services are off</source>
+            <translation>Asukohateenused on väljas</translation>
         </message>
     </context>
     <context>

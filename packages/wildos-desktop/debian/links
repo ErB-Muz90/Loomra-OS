@@ -1,0 +1,1 @@
+usr/lib/systemd/user/wildos-location.service usr/lib/systemd/user/graphical-session.target.wants/wildos-location.service

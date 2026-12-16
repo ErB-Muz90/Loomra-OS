@@ -2335,10 +2335,6 @@
             <translation>Tidak ada aplikasi yang meminta menggunakan mikrofon Anda.</translation>
         </message>
         <message>
-            <source>Apps that asked where this computer is.</source>
-            <translation>Aplikasi yang meminta lokasi komputer ini.</translation>
-        </message>
-        <message>
             <source>No apps have asked for your location.</source>
             <translation>Tidak ada aplikasi yang meminta lokasi Anda.</translation>
         </message>
@@ -2389,6 +2385,22 @@
         <message>
             <source>Apps that can play sound. Turning one off here stops it hearing your microphone, and it still plays sound.</source>
             <translation>Aplikasi yang dapat memutar suara. Mematikan salah satunya di sini membuatnya tidak bisa mendengar mikrofon Anda, tetapi tetap memutar suara.</translation>
+        </message>
+        <message>
+            <source>Apps that can use where this computer is. Each one asks you first, unless you choose here.</source>
+            <translation>Aplikasi yang dapat menggunakan lokasi komputer ini. Masing-masing bertanya dulu kepada Anda, kecuali Anda memilih di sini.</translation>
+        </message>
+        <message>
+            <source>Location services</source>
+            <translation>Layanan lokasi</translation>
+        </message>
+        <message>
+            <source>Works out where this computer is from the Wi-Fi networks nearby, through beaconDB, only for the apps you allow.</source>
+            <translation>Mencari tahu lokasi komputer ini dari jaringan Wi-Fi di sekitar, melalui beaconDB, hanya untuk aplikasi yang Anda izinkan.</translation>
+        </message>
+        <message>
+            <source>Location services are off</source>
+            <translation>Layanan lokasi nonaktif</translation>
         </message>
     </context>
     <context>
@@ -2698,6 +2710,10 @@
         <message>
             <source>Every sandbox permission, app by app, for experts</source>
             <translation>Setiap izin sandbox, aplikasi demi aplikasi, untuk para ahli</translation>
+        </message>
+        <message>
+            <source>Location services are off</source>
+            <translation>Layanan lokasi nonaktif</translation>
         </message>
     </context>
     <context>
@@ -14653,6 +14669,10 @@
         <message>
             <source>Restart now</source>
             <translation>Mulai ulang sekarang</translation>
+        </message>
+        <message>
+            <source>Location services are off</source>
+            <translation>Layanan lokasi nonaktif</translation>
         </message>
     </context>
     <context>

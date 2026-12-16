@@ -2337,10 +2337,6 @@
             <translation>Cap aplicació ha demanat utilitzar el micròfon.</translation>
         </message>
         <message>
-            <source>Apps that asked where this computer is.</source>
-            <translation>Aplicacions que han demanat saber on és aquest ordinador.</translation>
-        </message>
-        <message>
             <source>No apps have asked for your location.</source>
             <translation>Cap aplicació ha demanat la ubicació.</translation>
         </message>
@@ -2391,6 +2387,22 @@
         <message>
             <source>Apps that can play sound. Turning one off here stops it hearing your microphone, and it still plays sound.</source>
             <translation>Aplicacions que poden reproduir so. Si en desactiveu una aquí, deixa de sentir el micròfon i continua reproduint so.</translation>
+        </message>
+        <message>
+            <source>Apps that can use where this computer is. Each one asks you first, unless you choose here.</source>
+            <translation>Aplicacions que poden fer servir la ubicació d'aquest ordinador. Cadascuna us ho pregunta abans, tret que ho trieu aquí.</translation>
+        </message>
+        <message>
+            <source>Location services</source>
+            <translation>Serveis d'ubicació</translation>
+        </message>
+        <message>
+            <source>Works out where this computer is from the Wi-Fi networks nearby, through beaconDB, only for the apps you allow.</source>
+            <translation>Esbrina on és aquest ordinador a partir de les xarxes Wi-Fi properes, a través de beaconDB, només per a les aplicacions que permeteu.</translation>
+        </message>
+        <message>
+            <source>Location services are off</source>
+            <translation>Els serveis d'ubicació estan desactivats</translation>
         </message>
     </context>
     <context>
@@ -2700,6 +2712,10 @@
         <message>
             <source>Every sandbox permission, app by app, for experts</source>
             <translation>Tots els permisos d'entorn aïllat, aplicació per aplicació, per a experts</translation>
+        </message>
+        <message>
+            <source>Location services are off</source>
+            <translation>Els serveis d'ubicació estan desactivats</translation>
         </message>
     </context>
     <context>
@@ -14665,6 +14681,10 @@
         <message>
             <source>Restart now</source>
             <translation>Reinicia ara</translation>
+        </message>
+        <message>
+            <source>Location services are off</source>
+            <translation>Els serveis d'ubicació estan desactivats</translation>
         </message>
     </context>
     <context>

@@ -59,6 +59,7 @@ PageScroll {
                 iconName: "location"
                 title: qsTr("Location")
                 description: !System.locationServices ? qsTr("Off for all apps, as this computer has no location service")
+                    : !AppAccess.locationOn ? qsTr("Location services are off")
                     : page.line("location", qsTr("location"))
                 chevron: true
                 onClicked: Navigator.open("location")

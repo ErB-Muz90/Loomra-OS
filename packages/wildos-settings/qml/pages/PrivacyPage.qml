@@ -189,6 +189,7 @@ PageScroll {
                     iconName: "location"
                     title: qsTr("Location")
                     description: !System.locationServices ? qsTr("Off for all apps")
+                        : !AppAccess.locationOn ? qsTr("Location services are off")
                         : page.perms.location === 1 ? qsTr("1 app can use your location")
                         : (page.perms.location || 0) > 1 ? qsTr("%1 apps can use your location").arg(page.perms.location)
                         : qsTr("Apps ask before using your location")

@@ -2337,10 +2337,6 @@
             <translation>எந்தப் பயன்பாடும் உங்கள் மைக்ரோஃபோனைப் பயன்படுத்தக் கேட்கவில்லை.</translation>
         </message>
         <message>
-            <source>Apps that asked where this computer is.</source>
-            <translation>இந்தக் கணினி எங்கே உள்ளது என்று கேட்ட பயன்பாடுகள்.</translation>
-        </message>
-        <message>
             <source>No apps have asked for your location.</source>
             <translation>எந்தப் பயன்பாடும் உங்கள் இருப்பிடத்தைக் கேட்கவில்லை.</translation>
         </message>
@@ -2391,6 +2387,22 @@
         <message>
             <source>Apps that can play sound. Turning one off here stops it hearing your microphone, and it still plays sound.</source>
             <translation>ஒலியை இயக்கக்கூடிய ஆப்ஸ். இங்கே ஒன்றை முடக்கினால் அது உங்கள் மைக்ரோஃபோனைக் கேட்காது, ஆனால் ஒலியை இயக்கும்.</translation>
+        </message>
+        <message>
+            <source>Apps that can use where this computer is. Each one asks you first, unless you choose here.</source>
+            <translation>இந்தக் கணினியின் இருப்பிடத்தைப் பயன்படுத்தக்கூடிய ஆப்ஸ். நீங்கள் இங்கே தேர்வு செய்யாவிட்டால், ஒவ்வொன்றும் முதலில் உங்களிடம் கேட்கும்.</translation>
+        </message>
+        <message>
+            <source>Location services</source>
+            <translation>இருப்பிடச் சேவைகள்</translation>
+        </message>
+        <message>
+            <source>Works out where this computer is from the Wi-Fi networks nearby, through beaconDB, only for the apps you allow.</source>
+            <translation>அருகிலுள்ள Wi-Fi நெட்வொர்க்குகளைக் கொண்டு, beaconDB வழியாக, இந்தக் கணினி எங்கே உள்ளது என்பதைக் கண்டறியும், நீங்கள் அனுமதிக்கும் ஆப்ஸுக்கு மட்டும்.</translation>
+        </message>
+        <message>
+            <source>Location services are off</source>
+            <translation>இருப்பிடச் சேவைகள் முடக்கத்தில் உள்ளன</translation>
         </message>
     </context>
     <context>
@@ -2700,6 +2712,10 @@
         <message>
             <source>Every sandbox permission, app by app, for experts</source>
             <translation>ஒவ்வொரு சாண்ட்பாக்ஸ் அனுமதியும், பயன்பாடு வாரியாக, நிபுணர்களுக்கு</translation>
+        </message>
+        <message>
+            <source>Location services are off</source>
+            <translation>இருப்பிடச் சேவைகள் முடக்கத்தில் உள்ளன</translation>
         </message>
     </context>
     <context>
@@ -14665,6 +14681,10 @@
         <message>
             <source>Restart now</source>
             <translation>இப்போது மறுதொடக்கம் செய்</translation>
+        </message>
+        <message>
+            <source>Location services are off</source>
+            <translation>இருப்பிடச் சேவைகள் முடக்கத்தில் உள்ளன</translation>
         </message>
     </context>
     <context>

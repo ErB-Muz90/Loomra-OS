@@ -98,7 +98,7 @@ PageScroll {
                     enabled: page.active
                     // Sunset needs to know where the computer is, which Wild OS
                     // only works out when location services are on.
-                    model: (System.locationServices ? [{ value: 0, text: qsTr("Sunset to sunrise") }] : [])
+                    model: (System.locationServices && AppAccess.locationOn ? [{ value: 0, text: qsTr("Sunset to sunrise") }] : [])
                         .concat([{ value: 2, text: qsTr("Set hours") }, { value: 3, text: qsTr("All the time") }])
                     readonly property var choice: page.mode === 1 ? 0 : page.mode
                     currentIndex: model ? model.findIndex(o => o.value === choice) : -1

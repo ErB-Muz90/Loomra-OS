@@ -2335,10 +2335,6 @@
             <translation>没有应用请求使用你的麦克风。</translation>
         </message>
         <message>
-            <source>Apps that asked where this computer is.</source>
-            <translation>请求获取这台计算机位置的应用。</translation>
-        </message>
-        <message>
             <source>No apps have asked for your location.</source>
             <translation>没有应用请求获取你的位置。</translation>
         </message>
@@ -2389,6 +2385,22 @@
         <message>
             <source>Apps that can play sound. Turning one off here stops it hearing your microphone, and it still plays sound.</source>
             <translation>可以播放声音的应用。在此关闭某个应用后，它将无法听到你的麦克风，但仍可播放声音。</translation>
+        </message>
+        <message>
+            <source>Apps that can use where this computer is. Each one asks you first, unless you choose here.</source>
+            <translation>可以使用这台计算机位置的应用。除非你在这里选择，每个应用都会先询问你。</translation>
+        </message>
+        <message>
+            <source>Location services</source>
+            <translation>位置服务</translation>
+        </message>
+        <message>
+            <source>Works out where this computer is from the Wi-Fi networks nearby, through beaconDB, only for the apps you allow.</source>
+            <translation>通过 beaconDB，根据附近的 Wi-Fi 网络确定这台计算机的位置，仅供你允许的应用使用。</translation>
+        </message>
+        <message>
+            <source>Location services are off</source>
+            <translation>位置服务已关闭</translation>
         </message>
     </context>
     <context>
@@ -2698,6 +2710,10 @@
         <message>
             <source>Every sandbox permission, app by app, for experts</source>
             <translation>每个应用的所有沙盒权限，供专业用户使用</translation>
+        </message>
+        <message>
+            <source>Location services are off</source>
+            <translation>位置服务已关闭</translation>
         </message>
     </context>
     <context>
@@ -14653,6 +14669,10 @@
         <message>
             <source>Restart now</source>
             <translation>立即重启</translation>
+        </message>
+        <message>
+            <source>Location services are off</source>
+            <translation>位置服务已关闭</translation>
         </message>
     </context>
     <context>

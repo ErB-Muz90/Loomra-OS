@@ -2337,10 +2337,6 @@
             <translation>Mikään sovellus ei ole pyytänyt lupaa käyttää mikrofoniasi.</translation>
         </message>
         <message>
-            <source>Apps that asked where this computer is.</source>
-            <translation>Sovellukset, jotka ovat kysyneet, missä tämä tietokone on.</translation>
-        </message>
-        <message>
             <source>No apps have asked for your location.</source>
             <translation>Mikään sovellus ei ole pyytänyt sijaintiasi.</translation>
         </message>
@@ -2391,6 +2387,22 @@
         <message>
             <source>Apps that can play sound. Turning one off here stops it hearing your microphone, and it still plays sound.</source>
             <translation>Sovellukset, jotka voivat toistaa ääntä. Kun poistat sovelluksen käytöstä tässä, se ei enää kuule mikrofoniasi, mutta toistaa yhä ääntä.</translation>
+        </message>
+        <message>
+            <source>Apps that can use where this computer is. Each one asks you first, unless you choose here.</source>
+            <translation>Sovellukset, jotka voivat käyttää tämän tietokoneen sijaintia. Jokainen kysyy sinulta ensin, ellet valitse tässä.</translation>
+        </message>
+        <message>
+            <source>Location services</source>
+            <translation>Sijaintipalvelut</translation>
+        </message>
+        <message>
+            <source>Works out where this computer is from the Wi-Fi networks nearby, through beaconDB, only for the apps you allow.</source>
+            <translation>Selvittää tämän tietokoneen sijainnin lähellä olevista Wi-Fi-verkoista beaconDB:n avulla, vain sallimillesi sovelluksille.</translation>
+        </message>
+        <message>
+            <source>Location services are off</source>
+            <translation>Sijaintipalvelut ovat poissa käytöstä</translation>
         </message>
     </context>
     <context>
@@ -2700,6 +2712,10 @@
         <message>
             <source>Every sandbox permission, app by app, for experts</source>
             <translation>Kaikki hiekkalaatikon käyttöoikeudet sovelluksittain, asiantuntijoille</translation>
+        </message>
+        <message>
+            <source>Location services are off</source>
+            <translation>Sijaintipalvelut ovat poissa käytöstä</translation>
         </message>
     </context>
     <context>
@@ -14665,6 +14681,10 @@
         <message>
             <source>Restart now</source>
             <translation>Käynnistä uudelleen nyt</translation>
+        </message>
+        <message>
+            <source>Location services are off</source>
+            <translation>Sijaintipalvelut ovat poissa käytöstä</translation>
         </message>
     </context>
     <context>

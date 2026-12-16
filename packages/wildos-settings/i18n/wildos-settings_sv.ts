@@ -2337,10 +2337,6 @@
             <translation>Inga appar har bett om att få använda din mikrofon.</translation>
         </message>
         <message>
-            <source>Apps that asked where this computer is.</source>
-            <translation>Appar som har frågat var den här datorn finns.</translation>
-        </message>
-        <message>
             <source>No apps have asked for your location.</source>
             <translation>Inga appar har frågat efter din plats.</translation>
         </message>
@@ -2391,6 +2387,22 @@
         <message>
             <source>Apps that can play sound. Turning one off here stops it hearing your microphone, and it still plays sound.</source>
             <translation>Appar som kan spela upp ljud. Stänger du av en här kan den inte längre höra din mikrofon, men den spelar fortfarande upp ljud.</translation>
+        </message>
+        <message>
+            <source>Apps that can use where this computer is. Each one asks you first, unless you choose here.</source>
+            <translation>Appar som kan använda var den här datorn är. Varje app frågar dig först, om du inte väljer här.</translation>
+        </message>
+        <message>
+            <source>Location services</source>
+            <translation>Platstjänster</translation>
+        </message>
+        <message>
+            <source>Works out where this computer is from the Wi-Fi networks nearby, through beaconDB, only for the apps you allow.</source>
+            <translation>Tar reda på var den här datorn är utifrån Wi-Fi-nätverk i närheten, via beaconDB, bara för de appar du tillåter.</translation>
+        </message>
+        <message>
+            <source>Location services are off</source>
+            <translation>Platstjänster är avstängda</translation>
         </message>
     </context>
     <context>
@@ -2700,6 +2712,10 @@
         <message>
             <source>Every sandbox permission, app by app, for experts</source>
             <translation>Alla sandlådebehörigheter, app för app, för experter</translation>
+        </message>
+        <message>
+            <source>Location services are off</source>
+            <translation>Platstjänster är avstängda</translation>
         </message>
     </context>
     <context>
@@ -14665,6 +14681,10 @@
         <message>
             <source>Restart now</source>
             <translation>Starta om nu</translation>
+        </message>
+        <message>
+            <source>Location services are off</source>
+            <translation>Platstjänster är avstängda</translation>
         </message>
     </context>
     <context>

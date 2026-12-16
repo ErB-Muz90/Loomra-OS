@@ -2341,10 +2341,6 @@
             <translation>Nobena aplikacija ni zaprosila za uporabo vašega mikrofona.</translation>
         </message>
         <message>
-            <source>Apps that asked where this computer is.</source>
-            <translation>Aplikacije, ki so zaprosile za podatek o tem, kje je ta računalnik.</translation>
-        </message>
-        <message>
             <source>No apps have asked for your location.</source>
             <translation>Nobena aplikacija ni zaprosila za vašo lokacijo.</translation>
         </message>
@@ -2395,6 +2391,22 @@
         <message>
             <source>Apps that can play sound. Turning one off here stops it hearing your microphone, and it still plays sound.</source>
             <translation>Aplikacije, ki lahko predvajajo zvok. Če katero tukaj izklopite, ne sliši več vašega mikrofona, zvok pa še vedno predvaja.</translation>
+        </message>
+        <message>
+            <source>Apps that can use where this computer is. Each one asks you first, unless you choose here.</source>
+            <translation>Aplikacije, ki lahko uporabljajo lokacijo tega računalnika. Vsaka vas najprej vpraša, razen če izberete tukaj.</translation>
+        </message>
+        <message>
+            <source>Location services</source>
+            <translation>Lokacijske storitve</translation>
+        </message>
+        <message>
+            <source>Works out where this computer is from the Wi-Fi networks nearby, through beaconDB, only for the apps you allow.</source>
+            <translation>Ugotovijo, kje je ta računalnik, po bližnjih omrežjih Wi-Fi prek beaconDB, samo za aplikacije, ki jim to dovolite.</translation>
+        </message>
+        <message>
+            <source>Location services are off</source>
+            <translation>Lokacijske storitve so izklopljene</translation>
         </message>
     </context>
     <context>
@@ -2704,6 +2716,10 @@
         <message>
             <source>Every sandbox permission, app by app, for experts</source>
             <translation>Vsa dovoljenja peskovnika, aplikacija za aplikacijo, za strokovnjake</translation>
+        </message>
+        <message>
+            <source>Location services are off</source>
+            <translation>Lokacijske storitve so izklopljene</translation>
         </message>
     </context>
     <context>
@@ -14689,6 +14705,10 @@
         <message>
             <source>Restart now</source>
             <translation>Znova zaženi zdaj</translation>
+        </message>
+        <message>
+            <source>Location services are off</source>
+            <translation>Lokacijske storitve so izklopljene</translation>
         </message>
     </context>
     <context>

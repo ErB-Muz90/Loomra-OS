@@ -2335,10 +2335,6 @@
             <translation>마이크 사용을 요청한 앱이 없습니다.</translation>
         </message>
         <message>
-            <source>Apps that asked where this computer is.</source>
-            <translation>이 PC의 위치를 요청한 앱입니다.</translation>
-        </message>
-        <message>
             <source>No apps have asked for your location.</source>
             <translation>위치를 요청한 앱이 없습니다.</translation>
         </message>
@@ -2389,6 +2385,22 @@
         <message>
             <source>Apps that can play sound. Turning one off here stops it hearing your microphone, and it still plays sound.</source>
             <translation>소리를 재생할 수 있는 앱입니다. 여기서 끄면 해당 앱은 마이크를 들을 수 없지만 소리는 계속 재생됩니다.</translation>
+        </message>
+        <message>
+            <source>Apps that can use where this computer is. Each one asks you first, unless you choose here.</source>
+            <translation>이 PC의 위치를 사용할 수 있는 앱입니다. 여기에서 선택하지 않으면 각 앱이 먼저 물어봅니다.</translation>
+        </message>
+        <message>
+            <source>Location services</source>
+            <translation>위치 서비스</translation>
+        </message>
+        <message>
+            <source>Works out where this computer is from the Wi-Fi networks nearby, through beaconDB, only for the apps you allow.</source>
+            <translation>주변 Wi-Fi 네트워크로 beaconDB를 통해 이 PC의 위치를 알아내며, 허용한 앱에만 제공합니다.</translation>
+        </message>
+        <message>
+            <source>Location services are off</source>
+            <translation>위치 서비스가 꺼져 있습니다</translation>
         </message>
     </context>
     <context>
@@ -2698,6 +2710,10 @@
         <message>
             <source>Every sandbox permission, app by app, for experts</source>
             <translation>앱별 모든 샌드박스 권한(전문가용)</translation>
+        </message>
+        <message>
+            <source>Location services are off</source>
+            <translation>위치 서비스가 꺼져 있습니다</translation>
         </message>
     </context>
     <context>
@@ -14653,6 +14669,10 @@
         <message>
             <source>Restart now</source>
             <translation>지금 다시 시작</translation>
+        </message>
+        <message>
+            <source>Location services are off</source>
+            <translation>위치 서비스가 꺼져 있습니다</translation>
         </message>
     </context>
     <context>

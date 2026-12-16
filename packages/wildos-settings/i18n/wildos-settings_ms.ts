@@ -2335,10 +2335,6 @@
             <translation>Tiada apl meminta untuk menggunakan mikrofon anda.</translation>
         </message>
         <message>
-            <source>Apps that asked where this computer is.</source>
-            <translation>Apl yang meminta lokasi komputer ini.</translation>
-        </message>
-        <message>
             <source>No apps have asked for your location.</source>
             <translation>Tiada apl meminta lokasi anda.</translation>
         </message>
@@ -2389,6 +2385,22 @@
         <message>
             <source>Apps that can play sound. Turning one off here stops it hearing your microphone, and it still plays sound.</source>
             <translation>Apl yang boleh memainkan bunyi. Mematikan satu apl di sini menghalangnya daripada mendengar mikrofon anda, tetapi ia masih memainkan bunyi.</translation>
+        </message>
+        <message>
+            <source>Apps that can use where this computer is. Each one asks you first, unless you choose here.</source>
+            <translation>Apl yang boleh menggunakan lokasi komputer ini. Setiap apl bertanya kepada anda dahulu, melainkan anda memilih di sini.</translation>
+        </message>
+        <message>
+            <source>Location services</source>
+            <translation>Perkhidmatan lokasi</translation>
+        </message>
+        <message>
+            <source>Works out where this computer is from the Wi-Fi networks nearby, through beaconDB, only for the apps you allow.</source>
+            <translation>Mengenal pasti lokasi komputer ini daripada rangkaian Wi-Fi berhampiran, melalui beaconDB, hanya untuk apl yang anda benarkan.</translation>
+        </message>
+        <message>
+            <source>Location services are off</source>
+            <translation>Perkhidmatan lokasi dimatikan</translation>
         </message>
     </context>
     <context>
@@ -2698,6 +2710,10 @@
         <message>
             <source>Every sandbox permission, app by app, for experts</source>
             <translation>Setiap kebenaran kotak pasir, apl demi apl, untuk pakar</translation>
+        </message>
+        <message>
+            <source>Location services are off</source>
+            <translation>Perkhidmatan lokasi dimatikan</translation>
         </message>
     </context>
     <context>
@@ -14653,6 +14669,10 @@
         <message>
             <source>Restart now</source>
             <translation>Mulakan semula sekarang</translation>
+        </message>
+        <message>
+            <source>Location services are off</source>
+            <translation>Perkhidmatan lokasi dimatikan</translation>
         </message>
     </context>
     <context>

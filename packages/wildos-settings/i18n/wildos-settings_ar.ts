@@ -2345,10 +2345,6 @@
             <translation>لم يطلب أي تطبيق استخدام الميكروفون.</translation>
         </message>
         <message>
-            <source>Apps that asked where this computer is.</source>
-            <translation>التطبيقات التي طلبت معرفة مكان هذا الكمبيوتر.</translation>
-        </message>
-        <message>
             <source>No apps have asked for your location.</source>
             <translation>لم يطلب أي تطبيق معرفة موقعك.</translation>
         </message>
@@ -2399,6 +2395,22 @@
         <message>
             <source>Apps that can play sound. Turning one off here stops it hearing your microphone, and it still plays sound.</source>
             <translation>التطبيقات التي يمكنها تشغيل الصوت. إيقاف أحدها هنا يمنعه من سماع الميكروفون، ويظل يشغّل الصوت.</translation>
+        </message>
+        <message>
+            <source>Apps that can use where this computer is. Each one asks you first, unless you choose here.</source>
+            <translation>التطبيقات التي يمكنها استخدام موقع هذا الكمبيوتر. يسألك كل تطبيق أولاً، ما لم تختر هنا.</translation>
+        </message>
+        <message>
+            <source>Location services</source>
+            <translation>خدمات الموقع</translation>
+        </message>
+        <message>
+            <source>Works out where this computer is from the Wi-Fi networks nearby, through beaconDB, only for the apps you allow.</source>
+            <translation>تحدد موقع هذا الكمبيوتر من شبكات Wi-Fi القريبة، عبر beaconDB، للتطبيقات التي تسمح بها فقط.</translation>
+        </message>
+        <message>
+            <source>Location services are off</source>
+            <translation>خدمات الموقع متوقفة</translation>
         </message>
     </context>
     <context>
@@ -2708,6 +2720,10 @@
         <message>
             <source>Every sandbox permission, app by app, for experts</source>
             <translation>كل أذونات صندوق الحماية، تطبيقًا تلو آخر، للخبراء</translation>
+        </message>
+        <message>
+            <source>Location services are off</source>
+            <translation>خدمات الموقع متوقفة</translation>
         </message>
     </context>
     <context>
@@ -14713,6 +14729,10 @@
         <message>
             <source>Restart now</source>
             <translation>إعادة التشغيل الآن</translation>
+        </message>
+        <message>
+            <source>Location services are off</source>
+            <translation>خدمات الموقع متوقفة</translation>
         </message>
     </context>
     <context>

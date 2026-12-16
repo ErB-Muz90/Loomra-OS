@@ -2337,10 +2337,6 @@
             <translation>Geen apps hebben gevraagd je microfoon te gebruiken.</translation>
         </message>
         <message>
-            <source>Apps that asked where this computer is.</source>
-            <translation>Apps die hebben gevraagd waar deze computer is.</translation>
-        </message>
-        <message>
             <source>No apps have asked for your location.</source>
             <translation>Geen apps hebben gevraagd om je locatie.</translation>
         </message>
@@ -2391,6 +2387,22 @@
         <message>
             <source>Apps that can play sound. Turning one off here stops it hearing your microphone, and it still plays sound.</source>
             <translation>Apps die geluid kunnen afspelen. Als je er hier een uitzet, hoort die je microfoon niet meer, maar speelt hij nog steeds geluid af.</translation>
+        </message>
+        <message>
+            <source>Apps that can use where this computer is. Each one asks you first, unless you choose here.</source>
+            <translation>Apps die de locatie van deze computer kunnen gebruiken. Elke app vraagt het je eerst, tenzij je hier kiest.</translation>
+        </message>
+        <message>
+            <source>Location services</source>
+            <translation>Locatievoorzieningen</translation>
+        </message>
+        <message>
+            <source>Works out where this computer is from the Wi-Fi networks nearby, through beaconDB, only for the apps you allow.</source>
+            <translation>Bepaalt waar deze computer is aan de hand van wifi-netwerken in de buurt, via beaconDB, alleen voor de apps die je toestaat.</translation>
+        </message>
+        <message>
+            <source>Location services are off</source>
+            <translation>Locatievoorzieningen zijn uit</translation>
         </message>
     </context>
     <context>
@@ -2700,6 +2712,10 @@
         <message>
             <source>Every sandbox permission, app by app, for experts</source>
             <translation>Elke sandboxmachtiging, app voor app, voor experts</translation>
+        </message>
+        <message>
+            <source>Location services are off</source>
+            <translation>Locatievoorzieningen zijn uit</translation>
         </message>
     </context>
     <context>
@@ -14665,6 +14681,10 @@
         <message>
             <source>Restart now</source>
             <translation>Nu opnieuw opstarten</translation>
+        </message>
+        <message>
+            <source>Location services are off</source>
+            <translation>Locatievoorzieningen zijn uit</translation>
         </message>
     </context>
     <context>

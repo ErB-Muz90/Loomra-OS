@@ -1,6 +1,8 @@
 #include "appaccess.h"
 
+#include <KConfigGroup>
 #include <KDesktopFile>
+#include <KSharedConfig>
 
 #include <QCoreApplication>
 #include <QDBusArgument>
@@ -339,6 +341,23 @@ void AppAccess::moveMicrophoneOffSocket()
     }
 }
 
+bool AppAccess::locationOn() const
+{
+    return KSharedConfig::openConfig(QStringLiteral("wildosrc"))->group(QStringLiteral("Location")).readEntry("Enabled", false);
+}
+
+void AppAccess::setLocationOn(bool on)
+{
+    if (on == locationOn()) {
+        return;
+    }
+    KSharedConfigPtr config = KSharedConfig::openConfig(QStringLiteral("wildosrc"));
+    KConfigGroup group = config->group(QStringLiteral("Location"));
+    group.writeEntry("Enabled", on);
+    config->sync();
+    reload();
+}
+
 bool AppAccess::microphoneAllowed(const App &app) const
 {
     return state(app, QStringLiteral("sockets"), QStringLiteral("pulseaudio")) == 1
@@ -372,6 +391,7 @@ void AppAccess::reload()
                 if (!file.readIcon().isEmpty()) {
                     app.icon = file.readIcon();
                 }
+                app.usesLocation = file.desktopGroup().hasKey("X-Geoclue-Reason");
             } else {
                 // Runtimes and extensions have no launcher; only apps count.
                 continue;
@@ -498,7 +518,7 @@ QVariantList AppAccess::apps(const QString &kind) const
         } else if (kind == QLatin1String("location")) {
             const bool asked = m_location.contains(app.id);
             const bool bus = busPolicy(meta) == QLatin1String("talk");
-            if (asked || bus) {
+            if (asked || bus || app.usesLocation) {
                 bool allowed = !asked || m_location.value(app.id).toStringList().value(0) != QLatin1String("NONE");
                 if (bus) {
                     GKeyFile *over = loadFile(overridePath(app.id));
@@ -628,14 +648,16 @@ void AppAccess::set(const QString &id, const QString &token, bool allowed, const
             writeContext(QStringLiteral("sockets"), QStringLiteral("pulseaudio"));
         }
     } else if (token == QLatin1String("location")) {
-        if (m_location.contains(id)) {
-            QStringList value = m_location.value(id).toStringList();
-            if (value.isEmpty()) {
-                value = {QString(), QStringLiteral("0")};
-            }
-            value[0] = allowed ? QStringLiteral("EXACT") : QStringLiteral("NONE");
-            setPortal(QStringLiteral("location"), QStringLiteral("location"), id, value);
+        // Written for apps that never asked too: the portal asks only when
+        // there is no answer, and the location agent goes by the same one
+        // for apps that reach GeoClue directly. The second field is the
+        // portal's last-used time.
+        QStringList value = m_location.value(id).toStringList();
+        if (value.size() < 2) {
+            value = {QString(), QStringLiteral("0")};
         }
+        value[0] = allowed ? QStringLiteral("EXACT") : QStringLiteral("NONE");
+        setPortal(QStringLiteral("location"), QStringLiteral("location"), id, value);
         if (busPolicy(meta) == QLatin1String("talk")) {
             if (allowed) {
                 g_key_file_remove_key(over, "System Bus Policy", geoclue, nullptr);

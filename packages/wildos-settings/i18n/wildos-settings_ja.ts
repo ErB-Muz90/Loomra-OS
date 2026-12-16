@@ -2335,10 +2335,6 @@
             <translation>マイクの使用を要求したアプリはありません。</translation>
         </message>
         <message>
-            <source>Apps that asked where this computer is.</source>
-            <translation>この PC の場所を要求したアプリです。</translation>
-        </message>
-        <message>
             <source>No apps have asked for your location.</source>
             <translation>位置情報の使用を要求したアプリはありません。</translation>
         </message>
@@ -2389,6 +2385,22 @@
         <message>
             <source>Apps that can play sound. Turning one off here stops it hearing your microphone, and it still plays sound.</source>
             <translation>音を再生できるアプリです。ここでオフにすると、そのアプリはマイクの音を聞けなくなりますが、音は引き続き再生されます。</translation>
+        </message>
+        <message>
+            <source>Apps that can use where this computer is. Each one asks you first, unless you choose here.</source>
+            <translation>この PC の位置情報を使えるアプリです。ここで選ばない限り、各アプリは最初に確認します。</translation>
+        </message>
+        <message>
+            <source>Location services</source>
+            <translation>位置情報サービス</translation>
+        </message>
+        <message>
+            <source>Works out where this computer is from the Wi-Fi networks nearby, through beaconDB, only for the apps you allow.</source>
+            <translation>近くの Wi-Fi ネットワークから beaconDB を使ってこの PC の位置を調べます。許可したアプリだけが使えます。</translation>
+        </message>
+        <message>
+            <source>Location services are off</source>
+            <translation>位置情報サービスはオフです</translation>
         </message>
     </context>
     <context>
@@ -2698,6 +2710,10 @@
         <message>
             <source>Every sandbox permission, app by app, for experts</source>
             <translation>アプリごとのすべてのサンドボックス アクセス許可 (上級者向け)</translation>
+        </message>
+        <message>
+            <source>Location services are off</source>
+            <translation>位置情報サービスはオフです</translation>
         </message>
     </context>
     <context>
@@ -14653,6 +14669,10 @@
         <message>
             <source>Restart now</source>
             <translation>今すぐ再起動</translation>
+        </message>
+        <message>
+            <source>Location services are off</source>
+            <translation>位置情報サービスはオフです</translation>
         </message>
     </context>
     <context>

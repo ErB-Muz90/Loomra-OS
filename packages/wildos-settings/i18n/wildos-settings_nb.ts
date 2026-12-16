@@ -2337,10 +2337,6 @@
             <translation>Ingen apper har bedt om å få bruke mikrofonen din.</translation>
         </message>
         <message>
-            <source>Apps that asked where this computer is.</source>
-            <translation>Apper som har spurt hvor denne datamaskinen er.</translation>
-        </message>
-        <message>
             <source>No apps have asked for your location.</source>
             <translation>Ingen apper har bedt om posisjonen din.</translation>
         </message>
@@ -2391,6 +2387,22 @@
         <message>
             <source>Apps that can play sound. Turning one off here stops it hearing your microphone, and it still plays sound.</source>
             <translation>Apper som kan spille av lyd. Slår du av en her, kan den ikke lenger høre mikrofonen din, men den spiller fortsatt av lyd.</translation>
+        </message>
+        <message>
+            <source>Apps that can use where this computer is. Each one asks you first, unless you choose here.</source>
+            <translation>Apper som kan bruke hvor denne datamaskinen er. Hver app spør deg først, med mindre du velger her.</translation>
+        </message>
+        <message>
+            <source>Location services</source>
+            <translation>Posisjonstjenester</translation>
+        </message>
+        <message>
+            <source>Works out where this computer is from the Wi-Fi networks nearby, through beaconDB, only for the apps you allow.</source>
+            <translation>Finner ut hvor denne datamaskinen er ut fra Wi-Fi-nettverk i nærheten, via beaconDB, bare for appene du tillater.</translation>
+        </message>
+        <message>
+            <source>Location services are off</source>
+            <translation>Posisjonstjenester er av</translation>
         </message>
     </context>
     <context>
@@ -2700,6 +2712,10 @@
         <message>
             <source>Every sandbox permission, app by app, for experts</source>
             <translation>Alle sandkassetillatelser, app for app, for eksperter</translation>
+        </message>
+        <message>
+            <source>Location services are off</source>
+            <translation>Posisjonstjenester er av</translation>
         </message>
     </context>
     <context>
@@ -14665,6 +14681,10 @@
         <message>
             <source>Restart now</source>
             <translation>Start på nytt nå</translation>
+        </message>
+        <message>
+            <source>Location services are off</source>
+            <translation>Posisjonstjenester er av</translation>
         </message>
     </context>
     <context>

@@ -2339,10 +2339,6 @@
             <translation>Жодна програма не запитувала доступ до вашого мікрофона.</translation>
         </message>
         <message>
-            <source>Apps that asked where this computer is.</source>
-            <translation>Програми, які запитували, де розташований цей комп'ютер.</translation>
-        </message>
-        <message>
             <source>No apps have asked for your location.</source>
             <translation>Жодна програма не запитувала доступ до вашого місцезнаходження.</translation>
         </message>
@@ -2393,6 +2389,22 @@
         <message>
             <source>Apps that can play sound. Turning one off here stops it hearing your microphone, and it still plays sound.</source>
             <translation>Застосунки, які можуть відтворювати звук. Якщо вимкнути застосунок тут, він перестане чути ваш мікрофон, але й далі відтворюватиме звук.</translation>
+        </message>
+        <message>
+            <source>Apps that can use where this computer is. Each one asks you first, unless you choose here.</source>
+            <translation>Застосунки, які можуть використовувати місцезнаходження цього комп'ютера. Кожен спершу питає вас, якщо ви не виберете тут.</translation>
+        </message>
+        <message>
+            <source>Location services</source>
+            <translation>Служби визначення місцезнаходження</translation>
+        </message>
+        <message>
+            <source>Works out where this computer is from the Wi-Fi networks nearby, through beaconDB, only for the apps you allow.</source>
+            <translation>Визначають, де цей комп'ютер, за найближчими мережами Wi-Fi через beaconDB, лише для застосунків, яким ви дозволите.</translation>
+        </message>
+        <message>
+            <source>Location services are off</source>
+            <translation>Служби визначення місцезнаходження вимкнено</translation>
         </message>
     </context>
     <context>
@@ -2702,6 +2714,10 @@
         <message>
             <source>Every sandbox permission, app by app, for experts</source>
             <translation>Усі дозволи пісочниці, програма за програмою, для експертів</translation>
+        </message>
+        <message>
+            <source>Location services are off</source>
+            <translation>Служби визначення місцезнаходження вимкнено</translation>
         </message>
     </context>
     <context>
@@ -14677,6 +14693,10 @@
         <message>
             <source>Restart now</source>
             <translation>Перезавантажити зараз</translation>
+        </message>
+        <message>
+            <source>Location services are off</source>
+            <translation>Служби визначення місцезнаходження вимкнено</translation>
         </message>
     </context>
     <context>

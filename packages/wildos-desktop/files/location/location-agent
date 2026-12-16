@@ -1,0 +1,150 @@
+#!/usr/bin/python3
+# The location service's agent for this user, the part GNOME Shell plays on
+# GNOME. GeoClue answers no app at all until an agent for the user is
+# there, and asks the agent two things: how exact any location may be
+# (MaxAccuracyLevel, 0 turns it off for every app) and whether one app may
+# have it (AuthorizeApp).
+#
+# The switch is Settings > Privacy and security > App permissions >
+# Location: wildosrc [Location] Enabled. Turning it off stops apps that are
+# already following the location, not only the next ones.
+#
+# Each app's own answer is the one the desktop portal keeps (the
+# permission store, table "location", id "location"), the same answer the
+# portal goes by for Store apps that ask through it and the one Settings'
+# per-app switch writes. GeoClue only asks the agent about Store apps that
+# reach it directly; apps that come with Wild OS and the portal itself are
+# allowed whenever the switch is on.
+
+import os
+import sys
+
+import dbus
+import dbus.service
+from dbus.mainloop.glib import DBusGMainLoop
+from gi.repository import Gio, GLib
+
+GEOCLUE = "org.freedesktop.GeoClue2"
+AGENT = "org.freedesktop.GeoClue2.Agent"
+AGENT_PATH = "/org/freedesktop/GeoClue2/Agent"
+# Listed in /etc/geoclue/conf.d/90-wildos.conf.
+AGENT_ID = "wildos-location"
+STORE = "org.freedesktop.impl.portal.PermissionStore"
+STORE_PATH = "/org/freedesktop/impl/portal/PermissionStore"
+
+EXACT = 8
+LEVELS = {"NONE": 0, "COUNTRY": 1, "CITY": 4, "NEIGHBORHOOD": 5, "STREET": 6, "EXACT": 8}
+
+
+def config_path():
+    base = os.environ.get("XDG_CONFIG_HOME") or os.path.expanduser("~/.config")
+    return os.path.join(base, "wildosrc")
+
+
+def enabled():
+    """wildosrc [Location] Enabled, off until the person turns it on."""
+    group = None
+    try:
+        with open(config_path(), encoding="utf-8", errors="replace") as f:
+            for line in f:
+                line = line.strip()
+                if line.startswith("["):
+                    group = line
+                elif group == "[Location]" and line.partition("=")[0].strip() == "Enabled":
+                    return line.partition("=")[2].strip().lower() in ("true", "1", "on", "yes")
+    except OSError:
+        pass
+    return False
+
+
+class Agent(dbus.service.Object):
+    def __init__(self, system, session):
+        super().__init__(system, AGENT_PATH)
+        self.session = session
+        self.level = EXACT if enabled() else 0
+
+    def refresh(self):
+        level = EXACT if enabled() else 0
+        if level != self.level:
+            self.level = level
+            print("Location services " + ("on" if level else "off"), flush=True)
+            self.PropertiesChanged(AGENT, {"MaxAccuracyLevel": dbus.UInt32(level)}, [])
+
+    def answer(self, app):
+        """The app's answer in the permission store, or None if it has none."""
+        try:
+            store = dbus.Interface(self.session.get_object(STORE, STORE_PATH), STORE)
+            entries, _ = store.Lookup("location", "location", timeout=5)
+        except dbus.DBusException:
+            return None
+        value = entries.get(app)
+        return str(value[0]) if value else None
+
+    @dbus.service.method(AGENT, in_signature="su", out_signature="bu")
+    def AuthorizeApp(self, desktop_id, accuracy):
+        if self.level == 0:
+            return False, dbus.UInt32(0)
+        answer = self.answer(str(desktop_id))
+        allowed = LEVELS.get(answer, EXACT) if answer is not None else EXACT
+        if allowed == 0:
+            print(f"{desktop_id}: turned off in Settings", flush=True)
+            return False, dbus.UInt32(0)
+        return True, dbus.UInt32(min(int(accuracy), allowed, self.level))
+
+    @dbus.service.method(dbus.PROPERTIES_IFACE, in_signature="ss", out_signature="v")
+    def Get(self, interface, name):
+        if interface == AGENT and name == "MaxAccuracyLevel":
+            return dbus.UInt32(self.level)
+        raise dbus.exceptions.DBusException("No such property", name="org.freedesktop.DBus.Error.UnknownProperty")
+
+    @dbus.service.method(dbus.PROPERTIES_IFACE, in_signature="s", out_signature="a{sv}")
+    def GetAll(self, interface):
+        return {"MaxAccuracyLevel": dbus.UInt32(self.level)} if interface == AGENT else {}
+
+    @dbus.service.signal(dbus.PROPERTIES_IFACE, signature="sa{sv}as")
+    def PropertiesChanged(self, interface, changed, invalidated):
+        pass
+
+
+def main():
+    DBusGMainLoop(set_as_default=True)
+    system = dbus.SystemBus()
+    session = dbus.SessionBus()
+    agent = Agent(system, session)
+
+    # GeoClue starts when an app first asks and quits a minute after the
+    # last one stops, forgetting its agents each time; apps that asked wait
+    # for the agent to come back.
+    def add(name, old, new):
+        if name != GEOCLUE or not new:
+            return
+
+        def refused(e):
+            print(f"GeoClue refused the agent: {e.get_dbus_message()}", file=sys.stderr, flush=True)
+
+        # Not waited for: GeoClue reads MaxAccuracyLevel from the agent
+        # before it answers, so a blocking call would hold both up.
+        manager = dbus.Interface(system.get_object(GEOCLUE, "/org/freedesktop/GeoClue2/Manager", introspect=False),
+                                 "org.freedesktop.GeoClue2.Manager")
+        manager.AddAgent(AGENT_ID, reply_handler=lambda: print("Agent added", flush=True), error_handler=refused)
+
+    system.add_signal_receiver(add, signal_name="NameOwnerChanged", dbus_interface="org.freedesktop.DBus",
+                               path="/org/freedesktop/DBus", arg0=GEOCLUE)
+    if system.name_has_owner(GEOCLUE):
+        add(GEOCLUE, "", system.get_name_owner(GEOCLUE))
+
+    # Settings writes wildosrc by replacing it, so the folder is watched.
+    folder = Gio.File.new_for_path(os.path.dirname(config_path()))
+    monitor = folder.monitor_directory(Gio.FileMonitorFlags.WATCH_MOVES, None)
+
+    def changed(_monitor, file, other, _event):
+        names = {f.get_basename() for f in (file, other) if f is not None}
+        if "wildosrc" in names:
+            agent.refresh()
+
+    monitor.connect("changed", changed)
+    GLib.MainLoop().run()
+
+
+if __name__ == "__main__":
+    main()

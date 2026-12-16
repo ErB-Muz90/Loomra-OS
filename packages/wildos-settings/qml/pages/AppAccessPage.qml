@@ -16,7 +16,7 @@ PageScroll {
     readonly property var copy: ({
         "camera": { icon: "camera", intro: qsTr("Apps that asked to use your camera. Turn one off and it can't see through the camera, even while open."), empty: qsTr("No apps have asked to use your camera.") },
         "microphone": { icon: "mic", intro: qsTr("Apps that can play sound. Turning one off here stops it hearing your microphone, and it still plays sound."), empty: qsTr("No apps have asked to use your microphone.") },
-        "location": { icon: "location", intro: qsTr("Apps that asked where this computer is."), empty: qsTr("No apps have asked for your location.") },
+        "location": { icon: "location", intro: qsTr("Apps that can use where this computer is. Each one asks you first, unless you choose here."), empty: qsTr("No apps have asked for your location.") },
         "files": { icon: "folder", intro: qsTr("Apps that can open your folders without asking. Turned off, an app can still open a file you choose for it."), empty: qsTr("No apps can open your folders without asking.") },
         "network": { icon: "globe", intro: qsTr("Apps that can go online. An app without the internet still works with your own files."), empty: qsTr("No apps from the Store yet.") }
     })[kind]
@@ -51,6 +51,31 @@ PageScroll {
         description: qsTr("This computer has no location service, so no app can find where it is.")
     }
 
+    // Off stops every app at once, also any already following the
+    // location, as Windows' "Location services" switch does.
+    UI.Card {
+        Layout.fillWidth: true
+        visible: page.kind === "location" && System.locationServices
+
+        Column {
+            width: parent.width
+
+            UI.SettingRow {
+                iconName: "location"
+                title: qsTr("Location services")
+                description: qsTr("Works out where this computer is from the Wi-Fi networks nearby, through beaconDB, only for the apps you allow.")
+                status: AppAccess.locationOn ? qsTr("On") : qsTr("Off")
+
+                UI.Toggle {
+                    anchors.verticalCenter: parent.verticalCenter
+                    checked: AppAccess.locationOn
+                    Accessible.name: qsTr("Location services")
+                    onToggled: AppAccess.locationOn = checked
+                }
+            }
+        }
+    }
+
     UI.Card {
         Layout.fillWidth: true
         visible: page.kind !== "files"
@@ -71,11 +96,11 @@ PageScroll {
                     UI.Toggle {
                         anchors.verticalCenter: parent.verticalCenter
                         checked: appRow.modelData.allowed
-                        // Kept as it is for when a location service arrives,
-                        // but nothing to change until then, as on Windows
-                        // with location services off.
-                        locked: page.kind === "location" && !System.locationServices
-                        lockedReason: qsTr("This computer has no location service")
+                        // Kept as it is for when location services are back,
+                        // but nothing to change until then, as on Windows.
+                        locked: page.kind === "location" && (!System.locationServices || !AppAccess.locationOn)
+                        lockedReason: !System.locationServices ? qsTr("This computer has no location service")
+                            : qsTr("Location services are off")
                         Accessible.name: appRow.modelData.name
                         onToggled: AppAccess.set(appRow.modelData.id, appRow.modelData.token, checked)
                     }

@@ -2335,10 +2335,6 @@
             <translation>Hiçbir uygulama mikrofonunuzu kullanmak istemedi.</translation>
         </message>
         <message>
-            <source>Apps that asked where this computer is.</source>
-            <translation>Bu bilgisayarın nerede olduğunu soran uygulamalar.</translation>
-        </message>
-        <message>
             <source>No apps have asked for your location.</source>
             <translation>Hiçbir uygulama konumunuzu istemedi.</translation>
         </message>
@@ -2389,6 +2385,22 @@
         <message>
             <source>Apps that can play sound. Turning one off here stops it hearing your microphone, and it still plays sound.</source>
             <translation>Ses çalabilen uygulamalar. Birini burada kapatmak mikrofonunuzu duymasını engeller, ancak ses çalmaya devam eder.</translation>
+        </message>
+        <message>
+            <source>Apps that can use where this computer is. Each one asks you first, unless you choose here.</source>
+            <translation>Bu bilgisayarın konumunu kullanabilen uygulamalar. Burada seçmediğiniz sürece her biri önce size sorar.</translation>
+        </message>
+        <message>
+            <source>Location services</source>
+            <translation>Konum hizmetleri</translation>
+        </message>
+        <message>
+            <source>Works out where this computer is from the Wi-Fi networks nearby, through beaconDB, only for the apps you allow.</source>
+            <translation>Bu bilgisayarın nerede olduğunu yakındaki Wi-Fi ağlarından, beaconDB aracılığıyla bulur, yalnızca izin verdiğiniz uygulamalar için.</translation>
+        </message>
+        <message>
+            <source>Location services are off</source>
+            <translation>Konum hizmetleri kapalı</translation>
         </message>
     </context>
     <context>
@@ -2698,6 +2710,10 @@
         <message>
             <source>Every sandbox permission, app by app, for experts</source>
             <translation>Uzmanlar için, uygulama başına her korumalı alan izni</translation>
+        </message>
+        <message>
+            <source>Location services are off</source>
+            <translation>Konum hizmetleri kapalı</translation>
         </message>
     </context>
     <context>
@@ -14653,6 +14669,10 @@
         <message>
             <source>Restart now</source>
             <translation>Şimdi yeniden başlat</translation>
+        </message>
+        <message>
+            <source>Location services are off</source>
+            <translation>Konum hizmetleri kapalı</translation>
         </message>
     </context>
     <context>

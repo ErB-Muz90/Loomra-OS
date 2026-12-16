@@ -2337,10 +2337,6 @@
             <translation>Aucune application n'a demandé à utiliser votre microphone.</translation>
         </message>
         <message>
-            <source>Apps that asked where this computer is.</source>
-            <translation>Les applications qui ont demandé où se trouve cet ordinateur.</translation>
-        </message>
-        <message>
             <source>No apps have asked for your location.</source>
             <translation>Aucune application n'a demandé votre position.</translation>
         </message>
@@ -2391,6 +2387,22 @@
         <message>
             <source>Apps that can play sound. Turning one off here stops it hearing your microphone, and it still plays sound.</source>
             <translation>Les applications qui peuvent émettre du son. En désactiver une ici l'empêche d'entendre votre micro, mais elle émet toujours du son.</translation>
+        </message>
+        <message>
+            <source>Apps that can use where this computer is. Each one asks you first, unless you choose here.</source>
+            <translation>Les applications qui peuvent utiliser la position de cet ordinateur. Chacune vous le demande d'abord, sauf si vous choisissez ici.</translation>
+        </message>
+        <message>
+            <source>Location services</source>
+            <translation>Services de localisation</translation>
+        </message>
+        <message>
+            <source>Works out where this computer is from the Wi-Fi networks nearby, through beaconDB, only for the apps you allow.</source>
+            <translation>Détermine où se trouve cet ordinateur grâce aux réseaux Wi-Fi à proximité, via beaconDB, uniquement pour les applications que vous autorisez.</translation>
+        </message>
+        <message>
+            <source>Location services are off</source>
+            <translation>Les services de localisation sont désactivés</translation>
         </message>
     </context>
     <context>
@@ -2700,6 +2712,10 @@
         <message>
             <source>Every sandbox permission, app by app, for experts</source>
             <translation>Toutes les autorisations du bac à sable, application par application, pour les experts</translation>
+        </message>
+        <message>
+            <source>Location services are off</source>
+            <translation>Les services de localisation sont désactivés</translation>
         </message>
     </context>
     <context>
@@ -14665,6 +14681,10 @@
         <message>
             <source>Restart now</source>
             <translation>Redémarrer maintenant</translation>
+        </message>
+        <message>
+            <source>Location services are off</source>
+            <translation>Les services de localisation sont désactivés</translation>
         </message>
     </context>
     <context>

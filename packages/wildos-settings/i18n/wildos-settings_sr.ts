@@ -2339,10 +2339,6 @@
             <translation>Ниједна апликација није тражила да користи ваш микрофон.</translation>
         </message>
         <message>
-            <source>Apps that asked where this computer is.</source>
-            <translation>Апликације које су тражиле да знају где се овај рачунар налази.</translation>
-        </message>
-        <message>
             <source>No apps have asked for your location.</source>
             <translation>Ниједна апликација није тражила вашу локацију.</translation>
         </message>
@@ -2393,6 +2389,22 @@
         <message>
             <source>Apps that can play sound. Turning one off here stops it hearing your microphone, and it still plays sound.</source>
             <translation>Апликације које могу да пуштају звук. Ако неку овде искључите, више не чује ваш микрофон, али и даље пушта звук.</translation>
+        </message>
+        <message>
+            <source>Apps that can use where this computer is. Each one asks you first, unless you choose here.</source>
+            <translation>Апликације које могу да користе локацију овог рачунара. Свака вас прво пита, осим ако не изаберете овде.</translation>
+        </message>
+        <message>
+            <source>Location services</source>
+            <translation>Услуге локације</translation>
+        </message>
+        <message>
+            <source>Works out where this computer is from the Wi-Fi networks nearby, through beaconDB, only for the apps you allow.</source>
+            <translation>Утврђују где је овај рачунар према оближњим Wi-Fi мрежама, преко beaconDB-а, само за апликације којима дозволите.</translation>
+        </message>
+        <message>
+            <source>Location services are off</source>
+            <translation>Услуге локације су искључене</translation>
         </message>
     </context>
     <context>
@@ -2702,6 +2714,10 @@
         <message>
             <source>Every sandbox permission, app by app, for experts</source>
             <translation>Свака дозвола заштићене околине, апликацију по апликацију, за стручњаке</translation>
+        </message>
+        <message>
+            <source>Location services are off</source>
+            <translation>Услуге локације су искључене</translation>
         </message>
     </context>
     <context>
@@ -14677,6 +14693,10 @@
         <message>
             <source>Restart now</source>
             <translation>Поново покрени сада</translation>
+        </message>
+        <message>
+            <source>Location services are off</source>
+            <translation>Услуге локације су искључене</translation>
         </message>
     </context>
     <context>

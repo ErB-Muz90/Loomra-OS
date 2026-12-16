@@ -2335,10 +2335,6 @@
             <translation>Chưa có ứng dụng nào yêu cầu dùng micrô của bạn.</translation>
         </message>
         <message>
-            <source>Apps that asked where this computer is.</source>
-            <translation>Các ứng dụng đã yêu cầu biết vị trí của máy tính này.</translation>
-        </message>
-        <message>
             <source>No apps have asked for your location.</source>
             <translation>Chưa có ứng dụng nào yêu cầu biết vị trí của bạn.</translation>
         </message>
@@ -2389,6 +2385,22 @@
         <message>
             <source>Apps that can play sound. Turning one off here stops it hearing your microphone, and it still plays sound.</source>
             <translation>Các ứng dụng có thể phát âm thanh. Tắt một ứng dụng ở đây sẽ khiến nó không nghe được micrô của bạn, nhưng vẫn phát âm thanh.</translation>
+        </message>
+        <message>
+            <source>Apps that can use where this computer is. Each one asks you first, unless you choose here.</source>
+            <translation>Các ứng dụng có thể dùng vị trí của máy tính này. Mỗi ứng dụng sẽ hỏi bạn trước, trừ khi bạn chọn ở đây.</translation>
+        </message>
+        <message>
+            <source>Location services</source>
+            <translation>Dịch vụ vị trí</translation>
+        </message>
+        <message>
+            <source>Works out where this computer is from the Wi-Fi networks nearby, through beaconDB, only for the apps you allow.</source>
+            <translation>Xác định máy tính này ở đâu dựa vào các mạng Wi-Fi gần đó, qua beaconDB, chỉ cho những ứng dụng bạn cho phép.</translation>
+        </message>
+        <message>
+            <source>Location services are off</source>
+            <translation>Dịch vụ vị trí đang tắt</translation>
         </message>
     </context>
     <context>
@@ -2698,6 +2710,10 @@
         <message>
             <source>Every sandbox permission, app by app, for experts</source>
             <translation>Mọi quyền sandbox, từng ứng dụng, dành cho chuyên gia</translation>
+        </message>
+        <message>
+            <source>Location services are off</source>
+            <translation>Dịch vụ vị trí đang tắt</translation>
         </message>
     </context>
     <context>
@@ -14653,6 +14669,10 @@
         <message>
             <source>Restart now</source>
             <translation>Khởi động lại ngay</translation>
+        </message>
+        <message>
+            <source>Location services are off</source>
+            <translation>Dịch vụ vị trí đang tắt</translation>
         </message>
     </context>
     <context>

@@ -2337,10 +2337,6 @@
             <translation>Nenhum aplicativo pediu para usar seu microfone.</translation>
         </message>
         <message>
-            <source>Apps that asked where this computer is.</source>
-            <translation>Aplicativos que perguntaram onde este computador está.</translation>
-        </message>
-        <message>
             <source>No apps have asked for your location.</source>
             <translation>Nenhum aplicativo pediu sua localização.</translation>
         </message>
@@ -2391,6 +2387,22 @@
         <message>
             <source>Apps that can play sound. Turning one off here stops it hearing your microphone, and it still plays sound.</source>
             <translation>Apps que podem tocar som. Desativar um aqui impede que ele ouça seu microfone, mas ele continua tocando som.</translation>
+        </message>
+        <message>
+            <source>Apps that can use where this computer is. Each one asks you first, unless you choose here.</source>
+            <translation>Apps que podem usar a localização deste computador. Cada um pergunta a você primeiro, a menos que você escolha aqui.</translation>
+        </message>
+        <message>
+            <source>Location services</source>
+            <translation>Serviços de localização</translation>
+        </message>
+        <message>
+            <source>Works out where this computer is from the Wi-Fi networks nearby, through beaconDB, only for the apps you allow.</source>
+            <translation>Descobre onde este computador está pelas redes Wi-Fi próximas, por meio do beaconDB, só para os apps que você permitir.</translation>
+        </message>
+        <message>
+            <source>Location services are off</source>
+            <translation>Os serviços de localização estão desativados</translation>
         </message>
     </context>
     <context>
@@ -2700,6 +2712,10 @@
         <message>
             <source>Every sandbox permission, app by app, for experts</source>
             <translation>Todas as permissões de sandbox, aplicativo por aplicativo, para especialistas</translation>
+        </message>
+        <message>
+            <source>Location services are off</source>
+            <translation>Os serviços de localização estão desativados</translation>
         </message>
     </context>
     <context>
@@ -14665,6 +14681,10 @@
         <message>
             <source>Restart now</source>
             <translation>Reiniciar agora</translation>
+        </message>
+        <message>
+            <source>Location services are off</source>
+            <translation>Os serviços de localização estão desativados</translation>
         </message>
     </context>
     <context>

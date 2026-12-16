@@ -2337,10 +2337,6 @@
             <translation>কোনো অ্যাপ আপনার মাইক্রোফোন ব্যবহারের অনুমতি চায়নি।</translation>
         </message>
         <message>
-            <source>Apps that asked where this computer is.</source>
-            <translation>যেসব অ্যাপ জানতে চেয়েছে এই কম্পিউটার কোথায় আছে।</translation>
-        </message>
-        <message>
             <source>No apps have asked for your location.</source>
             <translation>কোনো অ্যাপ আপনার অবস্থান চায়নি।</translation>
         </message>
@@ -2391,6 +2387,22 @@
         <message>
             <source>Apps that can play sound. Turning one off here stops it hearing your microphone, and it still plays sound.</source>
             <translation>যে অ্যাপগুলো শব্দ চালাতে পারে। এখানে কোনোটি বন্ধ করলে সেটি আপনার মাইক্রোফোন শুনতে পারবে না, তবে শব্দ চালাতে থাকবে।</translation>
+        </message>
+        <message>
+            <source>Apps that can use where this computer is. Each one asks you first, unless you choose here.</source>
+            <translation>যে অ্যাপগুলো এই কম্পিউটারের অবস্থান ব্যবহার করতে পারে। আপনি এখানে বেছে না নিলে প্রতিটি অ্যাপ আগে আপনাকে জিজ্ঞাসা করে।</translation>
+        </message>
+        <message>
+            <source>Location services</source>
+            <translation>অবস্থান পরিষেবা</translation>
+        </message>
+        <message>
+            <source>Works out where this computer is from the Wi-Fi networks nearby, through beaconDB, only for the apps you allow.</source>
+            <translation>কাছের Wi-Fi নেটওয়ার্ক থেকে beaconDB-এর মাধ্যমে এই কম্পিউটারের অবস্থান বের করে, শুধু আপনি যে অ্যাপগুলোকে অনুমতি দেন তাদের জন্য।</translation>
+        </message>
+        <message>
+            <source>Location services are off</source>
+            <translation>অবস্থান পরিষেবা বন্ধ</translation>
         </message>
     </context>
     <context>
@@ -2700,6 +2712,10 @@
         <message>
             <source>Every sandbox permission, app by app, for experts</source>
             <translation>অ্যাপ ধরে ধরে প্রতিটি স্যান্ডবক্স অনুমতি, বিশেষজ্ঞদের জন্য</translation>
+        </message>
+        <message>
+            <source>Location services are off</source>
+            <translation>অবস্থান পরিষেবা বন্ধ</translation>
         </message>
     </context>
     <context>
@@ -14665,6 +14681,10 @@
         <message>
             <source>Restart now</source>
             <translation>এখনই রিস্টার্ট করুন</translation>
+        </message>
+        <message>
+            <source>Location services are off</source>
+            <translation>অবস্থান পরিষেবা বন্ধ</translation>
         </message>
     </context>
     <context>

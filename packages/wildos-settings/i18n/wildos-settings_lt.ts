@@ -2339,10 +2339,6 @@
             <translation>Nė viena programa neprašė naudoti jūsų mikrofono.</translation>
         </message>
         <message>
-            <source>Apps that asked where this computer is.</source>
-            <translation>Programos, paprašiusios sužinoti, kur yra šis kompiuteris.</translation>
-        </message>
-        <message>
             <source>No apps have asked for your location.</source>
             <translation>Nė viena programa neprašė jūsų vietos.</translation>
         </message>
@@ -2393,6 +2389,22 @@
         <message>
             <source>Apps that can play sound. Turning one off here stops it hearing your microphone, and it still plays sound.</source>
             <translation>Programos, galinčios leisti garsą. Išjungus programą čia, ji nebegirdi jūsų mikrofono, bet ir toliau leidžia garsą.</translation>
+        </message>
+        <message>
+            <source>Apps that can use where this computer is. Each one asks you first, unless you choose here.</source>
+            <translation>Programos, galinčios naudoti šio kompiuterio vietą. Kiekviena pirmiausia jūsų paklausia, nebent pasirinksite čia.</translation>
+        </message>
+        <message>
+            <source>Location services</source>
+            <translation>Vietos nustatymo paslaugos</translation>
+        </message>
+        <message>
+            <source>Works out where this computer is from the Wi-Fi networks nearby, through beaconDB, only for the apps you allow.</source>
+            <translation>Nustato, kur yra šis kompiuteris, pagal netoliese esančius „Wi-Fi“ tinklus per beaconDB, tik jūsų leistoms programoms.</translation>
+        </message>
+        <message>
+            <source>Location services are off</source>
+            <translation>Vietos nustatymo paslaugos išjungtos</translation>
         </message>
     </context>
     <context>
@@ -2702,6 +2714,10 @@
         <message>
             <source>Every sandbox permission, app by app, for experts</source>
             <translation>Kiekvienas smėlio dėžės leidimas, programa po programos, ekspertams</translation>
+        </message>
+        <message>
+            <source>Location services are off</source>
+            <translation>Vietos nustatymo paslaugos išjungtos</translation>
         </message>
     </context>
     <context>
@@ -14677,6 +14693,10 @@
         <message>
             <source>Restart now</source>
             <translation>Paleisti iš naujo dabar</translation>
+        </message>
+        <message>
+            <source>Location services are off</source>
+            <translation>Vietos nustatymo paslaugos išjungtos</translation>
         </message>
     </context>
     <context>

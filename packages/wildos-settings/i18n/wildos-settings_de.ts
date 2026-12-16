@@ -2337,10 +2337,6 @@
             <translation>Keine App hat um Zugriff auf Ihr Mikrofon gebeten.</translation>
         </message>
         <message>
-            <source>Apps that asked where this computer is.</source>
-            <translation>Apps, die gefragt haben, wo sich dieser Computer befindet.</translation>
-        </message>
-        <message>
             <source>No apps have asked for your location.</source>
             <translation>Keine App hat nach Ihrem Standort gefragt.</translation>
         </message>
@@ -2391,6 +2387,22 @@
         <message>
             <source>Apps that can play sound. Turning one off here stops it hearing your microphone, and it still plays sound.</source>
             <translation>Apps, die Ton wiedergeben können. Wenn Sie eine hier ausschalten, hört sie Ihr Mikrofon nicht mehr, gibt aber weiterhin Ton wieder.</translation>
+        </message>
+        <message>
+            <source>Apps that can use where this computer is. Each one asks you first, unless you choose here.</source>
+            <translation>Apps, die den Standort dieses Computers nutzen können. Jede fragt Sie zuerst, außer Sie legen es hier fest.</translation>
+        </message>
+        <message>
+            <source>Location services</source>
+            <translation>Standortdienste</translation>
+        </message>
+        <message>
+            <source>Works out where this computer is from the Wi-Fi networks nearby, through beaconDB, only for the apps you allow.</source>
+            <translation>Ermittelt anhand der WLAN-Netze in der Nähe über beaconDB, wo dieser Computer ist, nur für die Apps, die Sie zulassen.</translation>
+        </message>
+        <message>
+            <source>Location services are off</source>
+            <translation>Standortdienste sind aus</translation>
         </message>
     </context>
     <context>
@@ -2700,6 +2712,10 @@
         <message>
             <source>Every sandbox permission, app by app, for experts</source>
             <translation>Jede Sandbox-Berechtigung, App für App, für Experten</translation>
+        </message>
+        <message>
+            <source>Location services are off</source>
+            <translation>Standortdienste sind aus</translation>
         </message>
     </context>
     <context>
@@ -14665,6 +14681,10 @@
         <message>
             <source>Restart now</source>
             <translation>Jetzt neu starten</translation>
+        </message>
+        <message>
+            <source>Location services are off</source>
+            <translation>Standortdienste sind aus</translation>
         </message>
     </context>
     <context>
