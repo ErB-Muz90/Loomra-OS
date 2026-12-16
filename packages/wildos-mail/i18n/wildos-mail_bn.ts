@@ -2070,6 +2070,17 @@
         </message>
     </context>
     <context>
+        <name>FocusedPivot</name>
+        <message>
+            <source>Focused</source>
+            <translation>ফোকাসড</translation>
+        </message>
+        <message>
+            <source>Other</source>
+            <translation>অন্যান্য</translation>
+        </message>
+    </context>
+    <context>
         <name>FolderPane</name>
         <message>
             <source>Folders</source>
@@ -3330,6 +3341,14 @@ Move an account up or down: Alt+Up, Alt+Down</source>
             <source>More</source>
             <translation>আরও</translation>
         </message>
+        <message>
+            <source>Always move to Focused</source>
+            <translation>সবসময় ফোকাসডে সরান</translation>
+        </message>
+        <message>
+            <source>Always move to Other</source>
+            <translation>সবসময় অন্যান্যে সরান</translation>
+        </message>
     </context>
     <context>
         <name>MessageList</name>
@@ -3653,6 +3672,14 @@ Move an account up or down: Alt+Up, Alt+Down</source>
         <message>
             <source>Archive</source>
             <translation>Archive</translation>
+        </message>
+        <message>
+            <source>Collapse conversation</source>
+            <translation>কথোপকথন সংকুচিত করুন</translation>
+        </message>
+        <message>
+            <source>Expand conversation</source>
+            <translation>কথোপকথন প্রসারিত করুন</translation>
         </message>
     </context>
     <context>
@@ -5469,10 +5496,6 @@ was read on %4.</source>
             <translation>লেআউট</translation>
         </message>
         <message>
-            <source>reading pane layout conversations density preview text size quick actions bottom undo send theme dark light appearance</source>
-            <translation>পড়ার প্যান লেআউট কথোপকথন ঘনত্ব প্রিভিউ লেখা আকার দ্রুত কাজ নিচে পাঠানো পূর্বাবস্থায় থিম গাঢ় হালকা চেহারা</translation>
-        </message>
-        <message>
             <source>Senders whose mail always or never goes to Junk email</source>
             <translation>যে প্রেরকদের মেইল সবসময় জাঙ্ক ইমেইলে যায় বা কখনও যায় না</translation>
         </message>
@@ -5627,6 +5650,14 @@ was read on %4.</source>
         <message>
             <source>Back to the list</source>
             <translation>তালিকায় ফিরে যান</translation>
+        </message>
+        <message>
+            <source>reading pane layout focused other conversations density preview text size quick actions bottom undo send theme dark light appearance</source>
+            <translation>পড়ার ফলক লেআউট ফোকাসড অন্যান্য কথোপকথন ঘনত্ব প্রিভিউ টেক্সটের আকার দ্রুত ক্রিয়া নিচে প্রেরণ পূর্বাবস্থায় থিম গাঢ় হালকা চেহারা reading pane layout focused other conversations density preview text size quick actions bottom undo send theme dark light appearance</translation>
+        </message>
+        <message>
+            <source>Show Focused and Other in the Inbox</source>
+            <translation>ইনবক্সে ফোকাসড এবং অন্যান্য দেখান</translation>
         </message>
     </context>
     <context>

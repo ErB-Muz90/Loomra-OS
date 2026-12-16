@@ -2070,6 +2070,17 @@
         </message>
     </context>
     <context>
+        <name>FocusedPivot</name>
+        <message>
+            <source>Focused</source>
+            <translation>Εστίαση</translation>
+        </message>
+        <message>
+            <source>Other</source>
+            <translation>Άλλα</translation>
+        </message>
+    </context>
+    <context>
         <name>FolderPane</name>
         <message>
             <source>Folders</source>
@@ -3330,6 +3341,14 @@ Move an account up or down: Alt+Up, Alt+Down</source>
             <source>More</source>
             <translation>Περισσότερα</translation>
         </message>
+        <message>
+            <source>Always move to Focused</source>
+            <translation>Μετακίνηση πάντα στην Εστίαση</translation>
+        </message>
+        <message>
+            <source>Always move to Other</source>
+            <translation>Μετακίνηση πάντα στα Άλλα</translation>
+        </message>
     </context>
     <context>
         <name>MessageList</name>
@@ -3653,6 +3672,14 @@ Move an account up or down: Alt+Up, Alt+Down</source>
         <message>
             <source>Archive</source>
             <translation>Archive</translation>
+        </message>
+        <message>
+            <source>Collapse conversation</source>
+            <translation>Σύμπτυξη συνομιλίας</translation>
+        </message>
+        <message>
+            <source>Expand conversation</source>
+            <translation>Ανάπτυξη συνομιλίας</translation>
         </message>
     </context>
     <context>
@@ -5469,10 +5496,6 @@ was read on %4.</source>
             <translation>Διάταξη</translation>
         </message>
         <message>
-            <source>reading pane layout conversations density preview text size quick actions bottom undo send theme dark light appearance</source>
-            <translation>παράθυρο ανάγνωσης διάταξη συνομιλίες πυκνότητα προεπισκόπηση μέγεθος κειμένου γρήγορες ενέργειες κάτω αναίρεση αποστολής θέμα σκούρο φωτεινό εμφάνιση</translation>
-        </message>
-        <message>
             <source>Senders whose mail always or never goes to Junk email</source>
             <translation>Αποστολείς των οποίων η αλληλογραφία πηγαίνει πάντα ή ποτέ στα Ανεπιθύμητα</translation>
         </message>
@@ -5627,6 +5650,14 @@ was read on %4.</source>
         <message>
             <source>Back to the list</source>
             <translation>Επιστροφή στη λίστα</translation>
+        </message>
+        <message>
+            <source>reading pane layout focused other conversations density preview text size quick actions bottom undo send theme dark light appearance</source>
+            <translation>τμήμα ανάγνωσης διάταξη εστίαση άλλα συνομιλίες πυκνότητα προεπισκόπηση μέγεθος κειμένου γρήγορες ενέργειες κάτω αναίρεση αποστολής θέμα σκούρο ανοιχτό εμφάνιση reading pane layout focused other conversations density preview text size quick actions bottom undo send theme dark light appearance</translation>
+        </message>
+        <message>
+            <source>Show Focused and Other in the Inbox</source>
+            <translation>Εμφάνιση των Εστίαση και Άλλα στα Εισερχόμενα</translation>
         </message>
     </context>
     <context>

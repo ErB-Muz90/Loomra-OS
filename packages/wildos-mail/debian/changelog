@@ -1,3 +1,13 @@
+wildos-mail (0.2.37) trixie; urgency=medium
+
+  * Conversations group replies properly, open in the list and stack in
+    the reading pane; Reply opens right in the reading pane.
+  * The Inbox can be split into Focused and Other (off by default), and
+    message text search is instant from a local index.
+  * Designed mail in dark mode opens dark and readable, as in Outlook.
+
+ -- Wild OS Developers <dev@wildos.io>  Wed, 16 Dec 2026 12:08:11 +0000
+
 wildos-mail (0.2.36) trixie; urgency=medium
 
   * Opening a message no longer flashes the reading pane; newsletters

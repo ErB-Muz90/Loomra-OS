@@ -2070,6 +2070,17 @@
         </message>
     </context>
     <context>
+        <name>FocusedPivot</name>
+        <message>
+            <source>Focused</source>
+            <translation>Nakatuon</translation>
+        </message>
+        <message>
+            <source>Other</source>
+            <translation>Iba pa</translation>
+        </message>
+    </context>
+    <context>
         <name>FolderPane</name>
         <message>
             <source>Folders</source>
@@ -3330,6 +3341,14 @@ Maglipat ng account pataas o pababa: Alt+Up, Alt+Down</translation>
             <source>More</source>
             <translation>Higit pa</translation>
         </message>
+        <message>
+            <source>Always move to Focused</source>
+            <translation>Laging ilipat sa Nakatuon</translation>
+        </message>
+        <message>
+            <source>Always move to Other</source>
+            <translation>Laging ilipat sa Iba pa</translation>
+        </message>
     </context>
     <context>
         <name>MessageList</name>
@@ -3653,6 +3672,14 @@ Maglipat ng account pataas o pababa: Alt+Up, Alt+Down</translation>
         <message>
             <source>Archive</source>
             <translation>Archive</translation>
+        </message>
+        <message>
+            <source>Collapse conversation</source>
+            <translation>I-collapse ang pag-uusap</translation>
+        </message>
+        <message>
+            <source>Expand conversation</source>
+            <translation>I-expand ang pag-uusap</translation>
         </message>
     </context>
     <context>
@@ -5469,10 +5496,6 @@ ay nabasa noong %4.</translation>
             <translation>Layout</translation>
         </message>
         <message>
-            <source>reading pane layout conversations density preview text size quick actions bottom undo send theme dark light appearance</source>
-            <translation>reading pane layout mga pag-uusap density preview laki ng teksto mabilisang aksyon ibaba i-undo ang pagpapadala theme madilim maliwanag hitsura</translation>
-        </message>
-        <message>
             <source>Senders whose mail always or never goes to Junk email</source>
             <translation>Mga nagpadala na ang mail ay palaging o hindi kailanman mapupunta sa Junk email</translation>
         </message>
@@ -5627,6 +5650,14 @@ ay nabasa noong %4.</translation>
         <message>
             <source>Back to the list</source>
             <translation>Bumalik sa listahan</translation>
+        </message>
+        <message>
+            <source>reading pane layout focused other conversations density preview text size quick actions bottom undo send theme dark light appearance</source>
+            <translation>reading pane layout nakatuon iba pa mga pag-uusap density preview laki ng text mabilisang pagkilos ibaba i-undo ang pagpapadala tema madilim maliwanag hitsura reading pane layout focused other conversations density preview text size quick actions bottom undo send theme dark light appearance</translation>
+        </message>
+        <message>
+            <source>Show Focused and Other in the Inbox</source>
+            <translation>Ipakita ang Nakatuon at Iba pa sa Inbox</translation>
         </message>
     </context>
     <context>

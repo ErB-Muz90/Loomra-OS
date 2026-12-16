@@ -2070,6 +2070,17 @@
         </message>
     </context>
     <context>
+        <name>FocusedPivot</name>
+        <message>
+            <source>Focused</source>
+            <translation>Prioriterade</translation>
+        </message>
+        <message>
+            <source>Other</source>
+            <translation>Övriga</translation>
+        </message>
+    </context>
+    <context>
         <name>FolderPane</name>
         <message>
             <source>Folders</source>
@@ -3330,6 +3341,14 @@ Flytta ett konto upp eller ned: Alt+Upp, Alt+Ned</translation>
             <source>More</source>
             <translation>Mer</translation>
         </message>
+        <message>
+            <source>Always move to Focused</source>
+            <translation>Flytta alltid till Prioriterade</translation>
+        </message>
+        <message>
+            <source>Always move to Other</source>
+            <translation>Flytta alltid till Övriga</translation>
+        </message>
     </context>
     <context>
         <name>MessageList</name>
@@ -3653,6 +3672,14 @@ Flytta ett konto upp eller ned: Alt+Upp, Alt+Ned</translation>
         <message>
             <source>Archive</source>
             <translation>Archive</translation>
+        </message>
+        <message>
+            <source>Collapse conversation</source>
+            <translation>Dölj konversation</translation>
+        </message>
+        <message>
+            <source>Expand conversation</source>
+            <translation>Visa konversation</translation>
         </message>
     </context>
     <context>
@@ -5469,10 +5496,6 @@ lästes %4.</translation>
             <translation>Layout</translation>
         </message>
         <message>
-            <source>reading pane layout conversations density preview text size quick actions bottom undo send theme dark light appearance</source>
-            <translation>läsfönster layout konversationer täthet förhandsgranskning textstorlek snabbåtgärder längst ned ångra sändning tema mörkt ljust utseende</translation>
-        </message>
-        <message>
             <source>Senders whose mail always or never goes to Junk email</source>
             <translation>Avsändare vars post alltid eller aldrig går till Skräppost</translation>
         </message>
@@ -5627,6 +5650,14 @@ lästes %4.</translation>
         <message>
             <source>Back to the list</source>
             <translation>Tillbaka till listan</translation>
+        </message>
+        <message>
+            <source>reading pane layout focused other conversations density preview text size quick actions bottom undo send theme dark light appearance</source>
+            <translation>läsfönster layout prioriterade övriga konversationer täthet förhandsgranskning textstorlek snabbåtgärder längst ned ångra skickat tema mörkt ljust utseende reading pane layout focused other conversations density preview text size quick actions bottom undo send theme dark light appearance</translation>
+        </message>
+        <message>
+            <source>Show Focused and Other in the Inbox</source>
+            <translation>Visa Prioriterade och Övriga i Inkorgen</translation>
         </message>
     </context>
     <context>

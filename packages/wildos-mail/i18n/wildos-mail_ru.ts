@@ -2071,6 +2071,17 @@
         </message>
     </context>
     <context>
+        <name>FocusedPivot</name>
+        <message>
+            <source>Focused</source>
+            <translation>Отсортированные</translation>
+        </message>
+        <message>
+            <source>Other</source>
+            <translation>Другие</translation>
+        </message>
+    </context>
+    <context>
         <name>FolderPane</name>
         <message>
             <source>Folders</source>
@@ -3334,6 +3345,14 @@ Move an account up or down: Alt+Up, Alt+Down</source>
             <source>More</source>
             <translation>Ещё</translation>
         </message>
+        <message>
+            <source>Always move to Focused</source>
+            <translation>Всегда перемещать в Отсортированные</translation>
+        </message>
+        <message>
+            <source>Always move to Other</source>
+            <translation>Всегда перемещать в Другие</translation>
+        </message>
     </context>
     <context>
         <name>MessageList</name>
@@ -3658,6 +3677,14 @@ Move an account up or down: Alt+Up, Alt+Down</source>
         <message>
             <source>Archive</source>
             <translation>Archive</translation>
+        </message>
+        <message>
+            <source>Collapse conversation</source>
+            <translation>Свернуть беседу</translation>
+        </message>
+        <message>
+            <source>Expand conversation</source>
+            <translation>Развернуть беседу</translation>
         </message>
     </context>
     <context>
@@ -5475,10 +5502,6 @@ was read on %4.</source>
             <translation>Макет</translation>
         </message>
         <message>
-            <source>reading pane layout conversations density preview text size quick actions bottom undo send theme dark light appearance</source>
-            <translation>область чтения макет беседы плотность предпросмотр размер текста быстрые действия снизу отмена отправки тема тёмная светлая оформление</translation>
-        </message>
-        <message>
             <source>Senders whose mail always or never goes to Junk email</source>
             <translation>Отправители, почта которых всегда или никогда не попадает в «Нежелательную почту»</translation>
         </message>
@@ -5633,6 +5656,14 @@ was read on %4.</source>
         <message>
             <source>Back to the list</source>
             <translation>Назад к списку</translation>
+        </message>
+        <message>
+            <source>reading pane layout focused other conversations density preview text size quick actions bottom undo send theme dark light appearance</source>
+            <translation>область чтения макет отсортированные другие беседы плотность предпросмотр размер текста быстрые действия внизу отмена отправки тема темная светлая оформление reading pane layout focused other conversations density preview text size quick actions bottom undo send theme dark light appearance</translation>
+        </message>
+        <message>
+            <source>Show Focused and Other in the Inbox</source>
+            <translation>Показывать Отсортированные и Другие во Входящих</translation>
         </message>
     </context>
     <context>

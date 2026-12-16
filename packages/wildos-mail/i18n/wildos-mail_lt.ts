@@ -2071,6 +2071,17 @@
         </message>
     </context>
     <context>
+        <name>FocusedPivot</name>
+        <message>
+            <source>Focused</source>
+            <translation>Svarbiausi</translation>
+        </message>
+        <message>
+            <source>Other</source>
+            <translation>Kiti</translation>
+        </message>
+    </context>
+    <context>
         <name>FolderPane</name>
         <message>
             <source>Folders</source>
@@ -3334,6 +3345,14 @@ Perkelti paskyrą aukštyn ar žemyn: Alt+Aukštyn, Alt+Žemyn</translation>
             <source>More</source>
             <translation>Daugiau</translation>
         </message>
+        <message>
+            <source>Always move to Focused</source>
+            <translation>Visada perkelti į Svarbiausi</translation>
+        </message>
+        <message>
+            <source>Always move to Other</source>
+            <translation>Visada perkelti į Kiti</translation>
+        </message>
     </context>
     <context>
         <name>MessageList</name>
@@ -3658,6 +3677,14 @@ Perkelti paskyrą aukštyn ar žemyn: Alt+Aukštyn, Alt+Žemyn</translation>
         <message>
             <source>Archive</source>
             <translation>Archive</translation>
+        </message>
+        <message>
+            <source>Collapse conversation</source>
+            <translation>Sutraukti pokalbį</translation>
+        </message>
+        <message>
+            <source>Expand conversation</source>
+            <translation>Išskleisti pokalbį</translation>
         </message>
     </context>
     <context>
@@ -5475,10 +5502,6 @@ perskaitytas %4.</translation>
             <translation>Maketas</translation>
         </message>
         <message>
-            <source>reading pane layout conversations density preview text size quick actions bottom undo send theme dark light appearance</source>
-            <translation>skaitymo sritis maketas pokalbiai tankis peržiūra teksto dydis spartieji veiksmai apačioje atšaukti siuntimą tema tamsi šviesi išvaizda</translation>
-        </message>
-        <message>
             <source>Senders whose mail always or never goes to Junk email</source>
             <translation>Siuntėjai, kurių laiškai visada arba niekada nepatenka į Nepageidaujamą paštą</translation>
         </message>
@@ -5633,6 +5656,14 @@ perskaitytas %4.</translation>
         <message>
             <source>Back to the list</source>
             <translation>Atgal į sąrašą</translation>
+        </message>
+        <message>
+            <source>reading pane layout focused other conversations density preview text size quick actions bottom undo send theme dark light appearance</source>
+            <translation>skaitymo sritis maketas svarbiausi kiti pokalbiai tankis peržiūra teksto dydis spartieji veiksmai apačia anuliuoti siuntimą tema tamsi šviesi išvaizda reading pane layout focused other conversations density preview text size quick actions bottom undo send theme dark light appearance</translation>
+        </message>
+        <message>
+            <source>Show Focused and Other in the Inbox</source>
+            <translation>Rodyti Svarbiausi ir Kiti gautųjų aplanke</translation>
         </message>
     </context>
     <context>

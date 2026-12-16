@@ -2071,6 +2071,17 @@
         </message>
     </context>
     <context>
+        <name>FocusedPivot</name>
+        <message>
+            <source>Focused</source>
+            <translation>Пріоритетні</translation>
+        </message>
+        <message>
+            <source>Other</source>
+            <translation>Інші</translation>
+        </message>
+    </context>
+    <context>
         <name>FolderPane</name>
         <message>
             <source>Folders</source>
@@ -3334,6 +3345,14 @@ Move an account up or down: Alt+Up, Alt+Down</source>
             <source>More</source>
             <translation>Більше</translation>
         </message>
+        <message>
+            <source>Always move to Focused</source>
+            <translation>Завжди переміщувати до Пріоритетних</translation>
+        </message>
+        <message>
+            <source>Always move to Other</source>
+            <translation>Завжди переміщувати до Інших</translation>
+        </message>
     </context>
     <context>
         <name>MessageList</name>
@@ -3658,6 +3677,14 @@ Move an account up or down: Alt+Up, Alt+Down</source>
         <message>
             <source>Archive</source>
             <translation>Архів</translation>
+        </message>
+        <message>
+            <source>Collapse conversation</source>
+            <translation>Згорнути розмову</translation>
+        </message>
+        <message>
+            <source>Expand conversation</source>
+            <translation>Розгорнути розмову</translation>
         </message>
     </context>
     <context>
@@ -5475,10 +5502,6 @@ was read on %4.</source>
             <translation>Макет</translation>
         </message>
         <message>
-            <source>reading pane layout conversations density preview text size quick actions bottom undo send theme dark light appearance</source>
-            <translation>область читання макет розмови щільність попередній перегляд розмір тексту швидкі дії знизу скасування надсилання тема темна світла вигляд</translation>
-        </message>
-        <message>
             <source>Senders whose mail always or never goes to Junk email</source>
             <translation>Відправники, пошта від яких завжди або ніколи не потрапляє до небажаної пошти</translation>
         </message>
@@ -5633,6 +5656,14 @@ was read on %4.</source>
         <message>
             <source>Back to the list</source>
             <translation>Назад до списку</translation>
+        </message>
+        <message>
+            <source>reading pane layout focused other conversations density preview text size quick actions bottom undo send theme dark light appearance</source>
+            <translation>область читання макет пріоритетні інші розмови щільність попередній перегляд розмір тексту швидкі дії внизу скасувати надсилання тема темна світла оформлення reading pane layout focused other conversations density preview text size quick actions bottom undo send theme dark light appearance</translation>
+        </message>
+        <message>
+            <source>Show Focused and Other in the Inbox</source>
+            <translation>Показувати Пріоритетні та Інші у Вхідних</translation>
         </message>
     </context>
     <context>

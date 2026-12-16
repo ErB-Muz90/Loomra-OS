@@ -2070,6 +2070,17 @@
         </message>
     </context>
     <context>
+        <name>FocusedPivot</name>
+        <message>
+            <source>Focused</source>
+            <translation>Prioritari</translation>
+        </message>
+        <message>
+            <source>Other</source>
+            <translation>Altres</translation>
+        </message>
+    </context>
+    <context>
         <name>FolderPane</name>
         <message>
             <source>Folders</source>
@@ -3330,6 +3341,14 @@ Mou un compte amunt o avall: Alt+Amunt, Alt+Avall</translation>
             <source>More</source>
             <translation>Més</translation>
         </message>
+        <message>
+            <source>Always move to Focused</source>
+            <translation>Mou sempre a Prioritari</translation>
+        </message>
+        <message>
+            <source>Always move to Other</source>
+            <translation>Mou sempre a Altres</translation>
+        </message>
     </context>
     <context>
         <name>MessageList</name>
@@ -3653,6 +3672,14 @@ Mou un compte amunt o avall: Alt+Amunt, Alt+Avall</translation>
         <message>
             <source>Archive</source>
             <translation>Archive</translation>
+        </message>
+        <message>
+            <source>Collapse conversation</source>
+            <translation>Replega la conversa</translation>
+        </message>
+        <message>
+            <source>Expand conversation</source>
+            <translation>Desplega la conversa</translation>
         </message>
     </context>
     <context>
@@ -5469,10 +5496,6 @@ s'ha llegit el %4.</translation>
             <translation>Disseny</translation>
         </message>
         <message>
-            <source>reading pane layout conversations density preview text size quick actions bottom undo send theme dark light appearance</source>
-            <translation>subfinestra de lectura disseny converses densitat previsualització text mida accions ràpides part inferior desfés l'enviament tema fosc clar aparença</translation>
-        </message>
-        <message>
             <source>Senders whose mail always or never goes to Junk email</source>
             <translation>Remitents el correu dels quals va sempre o mai a Correu brossa</translation>
         </message>
@@ -5627,6 +5650,14 @@ s'ha llegit el %4.</translation>
         <message>
             <source>Back to the list</source>
             <translation>Torna a la llista</translation>
+        </message>
+        <message>
+            <source>reading pane layout focused other conversations density preview text size quick actions bottom undo send theme dark light appearance</source>
+            <translation>panell de lectura disseny prioritari altres converses densitat previsualització mida del text accions ràpides part inferior desfés l'enviament tema fosc clar aparença reading pane layout focused other conversations density preview text size quick actions bottom undo send theme dark light appearance</translation>
+        </message>
+        <message>
+            <source>Show Focused and Other in the Inbox</source>
+            <translation>Mostra Prioritari i Altres a la safata d'entrada</translation>
         </message>
     </context>
     <context>

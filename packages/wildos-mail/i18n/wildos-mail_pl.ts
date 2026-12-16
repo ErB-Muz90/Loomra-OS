@@ -2071,6 +2071,17 @@
         </message>
     </context>
     <context>
+        <name>FocusedPivot</name>
+        <message>
+            <source>Focused</source>
+            <translation>Skoncentrowane</translation>
+        </message>
+        <message>
+            <source>Other</source>
+            <translation>Inne</translation>
+        </message>
+    </context>
+    <context>
         <name>FolderPane</name>
         <message>
             <source>Folders</source>
@@ -3334,6 +3345,14 @@ Przenieś konto w górę lub w dół: Alt+Strzałka w górę, Alt+Strzałka w d�
             <source>More</source>
             <translation>Więcej</translation>
         </message>
+        <message>
+            <source>Always move to Focused</source>
+            <translation>Zawsze przenoś do Skoncentrowane</translation>
+        </message>
+        <message>
+            <source>Always move to Other</source>
+            <translation>Zawsze przenoś do Inne</translation>
+        </message>
     </context>
     <context>
         <name>MessageList</name>
@@ -3658,6 +3677,14 @@ Przenieś konto w górę lub w dół: Alt+Strzałka w górę, Alt+Strzałka w d�
         <message>
             <source>Archive</source>
             <translation>Archiwum</translation>
+        </message>
+        <message>
+            <source>Collapse conversation</source>
+            <translation>Zwiń konwersację</translation>
+        </message>
+        <message>
+            <source>Expand conversation</source>
+            <translation>Rozwiń konwersację</translation>
         </message>
     </context>
     <context>
@@ -5475,10 +5502,6 @@ została przeczytana %4.</translation>
             <translation>Układ</translation>
         </message>
         <message>
-            <source>reading pane layout conversations density preview text size quick actions bottom undo send theme dark light appearance</source>
-            <translation>okienko odczytu układ konwersacje gęstość podgląd tekstu rozmiar szybkie akcje na dole cofnij wysyłanie motyw ciemny jasny wygląd</translation>
-        </message>
-        <message>
             <source>Senders whose mail always or never goes to Junk email</source>
             <translation>Nadawcy, których poczta zawsze lub nigdy nie trafia do folderu Wiadomości-śmieci</translation>
         </message>
@@ -5633,6 +5656,14 @@ została przeczytana %4.</translation>
         <message>
             <source>Back to the list</source>
             <translation>Wróć do listy</translation>
+        </message>
+        <message>
+            <source>reading pane layout focused other conversations density preview text size quick actions bottom undo send theme dark light appearance</source>
+            <translation>okienko odczytu układ skoncentrowane inne konwersacje gęstość podgląd rozmiar tekstu szybkie akcje na dole cofnij wysyłanie motyw ciemny jasny wygląd reading pane layout focused other conversations density preview text size quick actions bottom undo send theme dark light appearance</translation>
+        </message>
+        <message>
+            <source>Show Focused and Other in the Inbox</source>
+            <translation>Pokaż Skoncentrowane i Inne w Skrzynce odbiorczej</translation>
         </message>
     </context>
     <context>

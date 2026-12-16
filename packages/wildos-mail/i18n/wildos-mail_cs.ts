@@ -2071,6 +2071,17 @@
         </message>
     </context>
     <context>
+        <name>FocusedPivot</name>
+        <message>
+            <source>Focused</source>
+            <translation>Důležité</translation>
+        </message>
+        <message>
+            <source>Other</source>
+            <translation>Ostatní</translation>
+        </message>
+    </context>
+    <context>
         <name>FolderPane</name>
         <message>
             <source>Folders</source>
@@ -3334,6 +3345,14 @@ Posunout účet nahoru nebo dolů: Alt+šipka nahoru, Alt+šipka dolů</translat
             <source>More</source>
             <translation>Více</translation>
         </message>
+        <message>
+            <source>Always move to Focused</source>
+            <translation>Vždy přesouvat do Důležité</translation>
+        </message>
+        <message>
+            <source>Always move to Other</source>
+            <translation>Vždy přesouvat do Ostatní</translation>
+        </message>
     </context>
     <context>
         <name>MessageList</name>
@@ -3658,6 +3677,14 @@ Posunout účet nahoru nebo dolů: Alt+šipka nahoru, Alt+šipka dolů</translat
         <message>
             <source>Archive</source>
             <translation>Archive</translation>
+        </message>
+        <message>
+            <source>Collapse conversation</source>
+            <translation>Sbalit konverzaci</translation>
+        </message>
+        <message>
+            <source>Expand conversation</source>
+            <translation>Rozbalit konverzaci</translation>
         </message>
     </context>
     <context>
@@ -5475,10 +5502,6 @@ byla přečtena %4.</translation>
             <translation>Rozložení</translation>
         </message>
         <message>
-            <source>reading pane layout conversations density preview text size quick actions bottom undo send theme dark light appearance</source>
-            <translation>podokno čtení rozložení konverzace hustota náhled text velikost rychlé akce dole zrušit odeslání motiv tmavý světlý vzhled</translation>
-        </message>
-        <message>
             <source>Senders whose mail always or never goes to Junk email</source>
             <translation>Odesílatelé, jejichž pošta vždy nebo nikdy nejde do nevyžádané pošty</translation>
         </message>
@@ -5633,6 +5656,14 @@ byla přečtena %4.</translation>
         <message>
             <source>Back to the list</source>
             <translation>Zpět na seznam</translation>
+        </message>
+        <message>
+            <source>reading pane layout focused other conversations density preview text size quick actions bottom undo send theme dark light appearance</source>
+            <translation>podokno čtení rozložení důležité ostatní konverzace hustota náhled velikost textu rychlé akce dole vrátit odeslání motiv tmavý světlý vzhled reading pane layout focused other conversations density preview text size quick actions bottom undo send theme dark light appearance</translation>
+        </message>
+        <message>
+            <source>Show Focused and Other in the Inbox</source>
+            <translation>Zobrazit Důležité a Ostatní v Doručené poště</translation>
         </message>
     </context>
     <context>

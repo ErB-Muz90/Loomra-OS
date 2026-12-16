@@ -2069,6 +2069,17 @@
         </message>
     </context>
     <context>
+        <name>FocusedPivot</name>
+        <message>
+            <source>Focused</source>
+            <translation>Fontos</translation>
+        </message>
+        <message>
+            <source>Other</source>
+            <translation>Egyéb</translation>
+        </message>
+    </context>
+    <context>
         <name>FolderPane</name>
         <message>
             <source>Folders</source>
@@ -3326,6 +3337,14 @@ Fiók mozgatása fel vagy le: Alt+Fel, Alt+Le</translation>
             <source>More</source>
             <translation>Továbbiak</translation>
         </message>
+        <message>
+            <source>Always move to Focused</source>
+            <translation>Mindig áthelyezés a Fontos közé</translation>
+        </message>
+        <message>
+            <source>Always move to Other</source>
+            <translation>Mindig áthelyezés az Egyéb közé</translation>
+        </message>
     </context>
     <context>
         <name>MessageList</name>
@@ -3648,6 +3667,14 @@ Fiók mozgatása fel vagy le: Alt+Fel, Alt+Le</translation>
         <message>
             <source>Archive</source>
             <translation>Archive</translation>
+        </message>
+        <message>
+            <source>Collapse conversation</source>
+            <translation>Beszélgetés összecsukása</translation>
+        </message>
+        <message>
+            <source>Expand conversation</source>
+            <translation>Beszélgetés kibontása</translation>
         </message>
     </context>
     <context>
@@ -5463,10 +5490,6 @@ elolvasva: %4.</translation>
             <translation>Elrendezés</translation>
         </message>
         <message>
-            <source>reading pane layout conversations density preview text size quick actions bottom undo send theme dark light appearance</source>
-            <translation>olvasóablak elrendezés beszélgetések sűrűség előnézet szövegméret gyorsműveletek alul küldés visszavonása téma sötét világos megjelenés</translation>
-        </message>
-        <message>
             <source>Senders whose mail always or never goes to Junk email</source>
             <translation>Feladók, akiknek a levelei mindig vagy soha nem kerülnek a Levélszemétbe</translation>
         </message>
@@ -5621,6 +5644,14 @@ elolvasva: %4.</translation>
         <message>
             <source>Back to the list</source>
             <translation>Vissza a listához</translation>
+        </message>
+        <message>
+            <source>reading pane layout focused other conversations density preview text size quick actions bottom undo send theme dark light appearance</source>
+            <translation>olvasópanel elrendezés fontos egyéb beszélgetések sűrűség előnézet szövegméret gyorsműveletek alul küldés visszavonása téma sötét világos megjelenés reading pane layout focused other conversations density preview text size quick actions bottom undo send theme dark light appearance</translation>
+        </message>
+        <message>
+            <source>Show Focused and Other in the Inbox</source>
+            <translation>Fontos és Egyéb megjelenítése a Beérkezett üzenetek között</translation>
         </message>
     </context>
     <context>

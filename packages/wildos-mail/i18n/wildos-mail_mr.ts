@@ -2070,6 +2070,17 @@
         </message>
     </context>
     <context>
+        <name>FocusedPivot</name>
+        <message>
+            <source>Focused</source>
+            <translation>फोकस्ड</translation>
+        </message>
+        <message>
+            <source>Other</source>
+            <translation>इतर</translation>
+        </message>
+    </context>
+    <context>
         <name>FolderPane</name>
         <message>
             <source>Folders</source>
@@ -3330,6 +3341,14 @@ Move an account up or down: Alt+Up, Alt+Down</source>
             <source>More</source>
             <translation>आणखी</translation>
         </message>
+        <message>
+            <source>Always move to Focused</source>
+            <translation>नेहमी फोकस्डमध्ये हलवा</translation>
+        </message>
+        <message>
+            <source>Always move to Other</source>
+            <translation>नेहमी इतरमध्ये हलवा</translation>
+        </message>
     </context>
     <context>
         <name>MessageList</name>
@@ -3653,6 +3672,14 @@ Move an account up or down: Alt+Up, Alt+Down</source>
         <message>
             <source>Archive</source>
             <translation>Archive</translation>
+        </message>
+        <message>
+            <source>Collapse conversation</source>
+            <translation>संभाषण संकुचित करा</translation>
+        </message>
+        <message>
+            <source>Expand conversation</source>
+            <translation>संभाषण विस्तृत करा</translation>
         </message>
     </context>
     <context>
@@ -5469,10 +5496,6 @@ was read on %4.</source>
             <translation>लेआउट</translation>
         </message>
         <message>
-            <source>reading pane layout conversations density preview text size quick actions bottom undo send theme dark light appearance</source>
-            <translation>वाचन पटल लेआउट संभाषणे घनता पूर्वावलोकन मजकूर आकार जलद क्रिया तळाशी पाठवणे पूर्ववत करा थीम गडद फिकट स्वरूप</translation>
-        </message>
-        <message>
             <source>Senders whose mail always or never goes to Junk email</source>
             <translation>ज्यांचा मेल नेहमी किंवा कधीही जंक ईमेलमध्ये जात नाही असे प्रेषक</translation>
         </message>
@@ -5627,6 +5650,14 @@ was read on %4.</source>
         <message>
             <source>Back to the list</source>
             <translation>यादीकडे परत</translation>
+        </message>
+        <message>
+            <source>reading pane layout focused other conversations density preview text size quick actions bottom undo send theme dark light appearance</source>
+            <translation>वाचन उपखंड लेआउट फोकस्ड इतर संभाषणे घनता पूर्वावलोकन मजकूर आकार जलद क्रिया तळाशी पाठवणे पूर्ववत करा थीम गडद फिकट स्वरूप reading pane layout focused other conversations density preview text size quick actions bottom undo send theme dark light appearance</translation>
+        </message>
+        <message>
+            <source>Show Focused and Other in the Inbox</source>
+            <translation>इनबॉक्समध्ये फोकस्ड आणि इतर दाखवा</translation>
         </message>
     </context>
     <context>

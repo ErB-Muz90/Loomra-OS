@@ -2069,6 +2069,17 @@
         </message>
     </context>
     <context>
+        <name>FocusedPivot</name>
+        <message>
+            <source>Focused</source>
+            <translation>焦點</translation>
+        </message>
+        <message>
+            <source>Other</source>
+            <translation>其他</translation>
+        </message>
+    </context>
+    <context>
         <name>FolderPane</name>
         <message>
             <source>Folders</source>
@@ -3326,6 +3337,14 @@ Move an account up or down: Alt+Up, Alt+Down</source>
             <source>More</source>
             <translation>更多</translation>
         </message>
+        <message>
+            <source>Always move to Focused</source>
+            <translation>一律移至焦點</translation>
+        </message>
+        <message>
+            <source>Always move to Other</source>
+            <translation>一律移至其他</translation>
+        </message>
     </context>
     <context>
         <name>MessageList</name>
@@ -3648,6 +3667,14 @@ Move an account up or down: Alt+Up, Alt+Down</source>
         <message>
             <source>Archive</source>
             <translation>Archive</translation>
+        </message>
+        <message>
+            <source>Collapse conversation</source>
+            <translation>摺疊交談</translation>
+        </message>
+        <message>
+            <source>Expand conversation</source>
+            <translation>展開交談</translation>
         </message>
     </context>
     <context>
@@ -5463,10 +5490,6 @@ was read on %4.</source>
             <translation>版面配置</translation>
         </message>
         <message>
-            <source>reading pane layout conversations density preview text size quick actions bottom undo send theme dark light appearance</source>
-            <translation>讀取窗格 版面配置 交談 密度 預覽 文字 大小 快速動作 底部 復原傳送 佈景主題 深色 淺色 外觀 reading pane layout conversations density preview text size quick actions bottom undo send theme dark light appearance</translation>
-        </message>
-        <message>
             <source>Senders whose mail always or never goes to Junk email</source>
             <translation>一律或永不移到垃圾郵件的寄件者</translation>
         </message>
@@ -5621,6 +5644,14 @@ was read on %4.</source>
         <message>
             <source>Back to the list</source>
             <translation>返回清單</translation>
+        </message>
+        <message>
+            <source>reading pane layout focused other conversations density preview text size quick actions bottom undo send theme dark light appearance</source>
+            <translation>閱讀窗格 版面配置 焦點 其他 交談 密度 預覽 文字大小 快速動作 底部 復原傳送 佈景主題 深色 淺色 外觀 reading pane layout focused other conversations density preview text size quick actions bottom undo send theme dark light appearance</translation>
+        </message>
+        <message>
+            <source>Show Focused and Other in the Inbox</source>
+            <translation>在收件匣中顯示焦點和其他</translation>
         </message>
     </context>
     <context>

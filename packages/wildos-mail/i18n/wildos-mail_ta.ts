@@ -2070,6 +2070,17 @@
         </message>
     </context>
     <context>
+        <name>FocusedPivot</name>
+        <message>
+            <source>Focused</source>
+            <translation>கவனம் செலுத்தப்பட்டது</translation>
+        </message>
+        <message>
+            <source>Other</source>
+            <translation>பிற</translation>
+        </message>
+    </context>
+    <context>
         <name>FolderPane</name>
         <message>
             <source>Folders</source>
@@ -3330,6 +3341,14 @@ Move an account up or down: Alt+Up, Alt+Down</source>
             <source>More</source>
             <translation>மேலும்</translation>
         </message>
+        <message>
+            <source>Always move to Focused</source>
+            <translation>எப்போதும் கவனம் செலுத்தப்பட்டதற்கு நகர்த்து</translation>
+        </message>
+        <message>
+            <source>Always move to Other</source>
+            <translation>எப்போதும் பிறவற்றிற்கு நகர்த்து</translation>
+        </message>
     </context>
     <context>
         <name>MessageList</name>
@@ -3653,6 +3672,14 @@ Move an account up or down: Alt+Up, Alt+Down</source>
         <message>
             <source>Archive</source>
             <translation>Archive</translation>
+        </message>
+        <message>
+            <source>Collapse conversation</source>
+            <translation>உரையாடலைச் சுருக்கு</translation>
+        </message>
+        <message>
+            <source>Expand conversation</source>
+            <translation>உரையாடலை விரி</translation>
         </message>
     </context>
     <context>
@@ -5469,10 +5496,6 @@ was read on %4.</source>
             <translation>தளவமைப்பு</translation>
         </message>
         <message>
-            <source>reading pane layout conversations density preview text size quick actions bottom undo send theme dark light appearance</source>
-            <translation>படிக்கும் பலகம் தளவமைப்பு உரையாடல்கள் அடர்த்தி முன்னோட்டம் உரை அளவு விரைவுச் செயல்கள் கீழே அனுப்புவதை செயல்தவிர் தீம் இருண்ட வெளிர் தோற்றம்</translation>
-        </message>
-        <message>
             <source>Senders whose mail always or never goes to Junk email</source>
             <translation>அஞ்சல் எப்போதும் அல்லது ஒருபோதும் குப்பை மின்னஞ்சலுக்குச் செல்லாத அனுப்புநர்கள்</translation>
         </message>
@@ -5627,6 +5650,14 @@ was read on %4.</source>
         <message>
             <source>Back to the list</source>
             <translation>பட்டியலுக்குத் திரும்பு</translation>
+        </message>
+        <message>
+            <source>reading pane layout focused other conversations density preview text size quick actions bottom undo send theme dark light appearance</source>
+            <translation>படிக்கும் பலகம் தளவமைப்பு கவனம் செலுத்தப்பட்டது பிற உரையாடல்கள் அடர்த்தி முன்னோட்டம் உரை அளவு விரைவு செயல்கள் கீழே அனுப்புவதை செயல்தவிர் தீம் அடர் வெளிர் தோற்றம் reading pane layout focused other conversations density preview text size quick actions bottom undo send theme dark light appearance</translation>
+        </message>
+        <message>
+            <source>Show Focused and Other in the Inbox</source>
+            <translation>இன்பாக்ஸில் கவனம் செலுத்தப்பட்டது மற்றும் பிறவற்றைக் காட்டு</translation>
         </message>
     </context>
     <context>

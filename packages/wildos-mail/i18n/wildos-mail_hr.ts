@@ -2071,6 +2071,17 @@
         </message>
     </context>
     <context>
+        <name>FocusedPivot</name>
+        <message>
+            <source>Focused</source>
+            <translation>Fokusirano</translation>
+        </message>
+        <message>
+            <source>Other</source>
+            <translation>Ostalo</translation>
+        </message>
+    </context>
+    <context>
         <name>FolderPane</name>
         <message>
             <source>Folders</source>
@@ -3334,6 +3345,14 @@ Premjesti račun gore ili dolje: Alt+Up, Alt+Down</translation>
             <source>More</source>
             <translation>Više</translation>
         </message>
+        <message>
+            <source>Always move to Focused</source>
+            <translation>Uvijek premjesti u Fokusirano</translation>
+        </message>
+        <message>
+            <source>Always move to Other</source>
+            <translation>Uvijek premjesti u Ostalo</translation>
+        </message>
     </context>
     <context>
         <name>MessageList</name>
@@ -3658,6 +3677,14 @@ Premjesti račun gore ili dolje: Alt+Up, Alt+Down</translation>
         <message>
             <source>Archive</source>
             <translation>Archive</translation>
+        </message>
+        <message>
+            <source>Collapse conversation</source>
+            <translation>Sažmi razgovor</translation>
+        </message>
+        <message>
+            <source>Expand conversation</source>
+            <translation>Proširi razgovor</translation>
         </message>
     </context>
     <context>
@@ -5475,10 +5502,6 @@ je pročitana %4.</translation>
             <translation>Izgled</translation>
         </message>
         <message>
-            <source>reading pane layout conversations density preview text size quick actions bottom undo send theme dark light appearance</source>
-            <translation>okno za čitanje izgled razgovori gustoća pretpregled veličina teksta brze radnje dolje opozovi slanje tema tamna svijetla izgled</translation>
-        </message>
-        <message>
             <source>Senders whose mail always or never goes to Junk email</source>
             <translation>Pošiljatelji čija pošta uvijek ili nikada ne ide u Neželjenu poštu</translation>
         </message>
@@ -5633,6 +5656,14 @@ je pročitana %4.</translation>
         <message>
             <source>Back to the list</source>
             <translation>Natrag na popis</translation>
+        </message>
+        <message>
+            <source>reading pane layout focused other conversations density preview text size quick actions bottom undo send theme dark light appearance</source>
+            <translation>okno za čitanje izgled fokusirano ostalo razgovori gustoća pretpregled veličina teksta brze radnje dno poništi slanje tema tamna svijetla izgled reading pane layout focused other conversations density preview text size quick actions bottom undo send theme dark light appearance</translation>
+        </message>
+        <message>
+            <source>Show Focused and Other in the Inbox</source>
+            <translation>Prikaži Fokusirano i Ostalo u Pristigloj pošti</translation>
         </message>
     </context>
     <context>

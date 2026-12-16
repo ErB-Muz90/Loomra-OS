@@ -2069,6 +2069,17 @@
         </message>
     </context>
     <context>
+        <name>FocusedPivot</name>
+        <message>
+            <source>Focused</source>
+            <translation>โฟกัส</translation>
+        </message>
+        <message>
+            <source>Other</source>
+            <translation>อื่นๆ</translation>
+        </message>
+    </context>
+    <context>
         <name>FolderPane</name>
         <message>
             <source>Folders</source>
@@ -3326,6 +3337,14 @@ Move an account up or down: Alt+Up, Alt+Down</source>
             <source>More</source>
             <translation>เพิ่มเติม</translation>
         </message>
+        <message>
+            <source>Always move to Focused</source>
+            <translation>ย้ายไปที่โฟกัสเสมอ</translation>
+        </message>
+        <message>
+            <source>Always move to Other</source>
+            <translation>ย้ายไปที่อื่นๆ เสมอ</translation>
+        </message>
     </context>
     <context>
         <name>MessageList</name>
@@ -3648,6 +3667,14 @@ Move an account up or down: Alt+Up, Alt+Down</source>
         <message>
             <source>Archive</source>
             <translation>Archive</translation>
+        </message>
+        <message>
+            <source>Collapse conversation</source>
+            <translation>ย่อการสนทนา</translation>
+        </message>
+        <message>
+            <source>Expand conversation</source>
+            <translation>ขยายการสนทนา</translation>
         </message>
     </context>
     <context>
@@ -5463,10 +5490,6 @@ was read on %4.</source>
             <translation>เลย์เอาต์</translation>
         </message>
         <message>
-            <source>reading pane layout conversations density preview text size quick actions bottom undo send theme dark light appearance</source>
-            <translation>บานหน้าต่างการอ่าน เลย์เอาต์ การสนทนา ความหนาแน่น ข้อความตัวอย่าง ขนาดข้อความ การดำเนินการด่วน ด้านล่าง เลิกส่ง ธีม มืด สว่าง รูปลักษณ์</translation>
-        </message>
-        <message>
             <source>Senders whose mail always or never goes to Junk email</source>
             <translation>ผู้ส่งที่จดหมายจะไปยังอีเมลขยะเสมอหรือไม่ไปเลย</translation>
         </message>
@@ -5621,6 +5644,14 @@ was read on %4.</source>
         <message>
             <source>Back to the list</source>
             <translation>กลับไปยังรายการ</translation>
+        </message>
+        <message>
+            <source>reading pane layout focused other conversations density preview text size quick actions bottom undo send theme dark light appearance</source>
+            <translation>บานหน้าต่างการอ่าน เลย์เอาต์ โฟกัส อื่นๆ การสนทนา ความหนาแน่น ตัวอย่าง ขนาดข้อความ การดำเนินการด่วน ด้านล่าง เลิกทำการส่ง ชุดรูปแบบ มืด สว่าง ลักษณะที่ปรากฏ reading pane layout focused other conversations density preview text size quick actions bottom undo send theme dark light appearance</translation>
+        </message>
+        <message>
+            <source>Show Focused and Other in the Inbox</source>
+            <translation>แสดงโฟกัสและอื่นๆ ในกล่องขาเข้า</translation>
         </message>
     </context>
     <context>

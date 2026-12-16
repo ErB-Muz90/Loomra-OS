@@ -2070,6 +2070,17 @@
         </message>
     </context>
     <context>
+        <name>FocusedPivot</name>
+        <message>
+            <source>Focused</source>
+            <translation>Esiletõstetud</translation>
+        </message>
+        <message>
+            <source>Other</source>
+            <translation>Muud</translation>
+        </message>
+    </context>
+    <context>
         <name>FolderPane</name>
         <message>
             <source>Folders</source>
@@ -3330,6 +3341,14 @@ Liiguta kontot üles või alla: Alt+Üles, Alt+Alla</translation>
             <source>More</source>
             <translation>Veel</translation>
         </message>
+        <message>
+            <source>Always move to Focused</source>
+            <translation>Teisalda alati kausta Esiletõstetud</translation>
+        </message>
+        <message>
+            <source>Always move to Other</source>
+            <translation>Teisalda alati kausta Muud</translation>
+        </message>
     </context>
     <context>
         <name>MessageList</name>
@@ -3653,6 +3672,14 @@ Liiguta kontot üles või alla: Alt+Üles, Alt+Alla</translation>
         <message>
             <source>Archive</source>
             <translation>Arhiiv</translation>
+        </message>
+        <message>
+            <source>Collapse conversation</source>
+            <translation>Ahenda vestlus</translation>
+        </message>
+        <message>
+            <source>Expand conversation</source>
+            <translation>Laienda vestlus</translation>
         </message>
     </context>
     <context>
@@ -5469,10 +5496,6 @@ on loetud %4.</translation>
             <translation>Paigutus</translation>
         </message>
         <message>
-            <source>reading pane layout conversations density preview text size quick actions bottom undo send theme dark light appearance</source>
-            <translation>lugemisruut paigutus vestlused tihedus eelvaade tekstisuurus kiirtoimingud all saatmise tühistamine teema tume hele välimus</translation>
-        </message>
-        <message>
             <source>Senders whose mail always or never goes to Junk email</source>
             <translation>Saatjad, kelle meilid lähevad alati või mitte kunagi rämpsposti</translation>
         </message>
@@ -5627,6 +5650,14 @@ on loetud %4.</translation>
         <message>
             <source>Back to the list</source>
             <translation>Tagasi loendisse</translation>
+        </message>
+        <message>
+            <source>reading pane layout focused other conversations density preview text size quick actions bottom undo send theme dark light appearance</source>
+            <translation>lugemispaan paigutus esiletõstetud muud vestlused tihedus eelvaade teksti suurus kiirtoimingud allosas võta saatmine tagasi teema tume hele välimus reading pane layout focused other conversations density preview text size quick actions bottom undo send theme dark light appearance</translation>
+        </message>
+        <message>
+            <source>Show Focused and Other in the Inbox</source>
+            <translation>Kuva Sisendkaustas Esiletõstetud ja Muud</translation>
         </message>
     </context>
     <context>

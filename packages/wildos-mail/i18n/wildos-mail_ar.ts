@@ -2074,6 +2074,17 @@
         </message>
     </context>
     <context>
+        <name>FocusedPivot</name>
+        <message>
+            <source>Focused</source>
+            <translation>الأولوية</translation>
+        </message>
+        <message>
+            <source>Other</source>
+            <translation>أخرى</translation>
+        </message>
+    </context>
+    <context>
         <name>FolderPane</name>
         <message>
             <source>Folders</source>
@@ -3346,6 +3357,14 @@ Move an account up or down: Alt+Up, Alt+Down</source>
             <source>More</source>
             <translation>المزيد</translation>
         </message>
+        <message>
+            <source>Always move to Focused</source>
+            <translation>النقل دائمًا إلى الأولوية</translation>
+        </message>
+        <message>
+            <source>Always move to Other</source>
+            <translation>النقل دائمًا إلى أخرى</translation>
+        </message>
     </context>
     <context>
         <name>MessageList</name>
@@ -3673,6 +3692,14 @@ Move an account up or down: Alt+Up, Alt+Down</source>
         <message>
             <source>Archive</source>
             <translation>Archive</translation>
+        </message>
+        <message>
+            <source>Collapse conversation</source>
+            <translation>طي المحادثة</translation>
+        </message>
+        <message>
+            <source>Expand conversation</source>
+            <translation>توسيع المحادثة</translation>
         </message>
     </context>
     <context>
@@ -5493,10 +5520,6 @@ was read on %4.</source>
             <translation>التخطيط</translation>
         </message>
         <message>
-            <source>reading pane layout conversations density preview text size quick actions bottom undo send theme dark light appearance</source>
-            <translation>جزء القراءة تخطيط محادثات كثافة معاينة نص حجم إجراءات سريعة أسفل تراجع عن الإرسال مظهر داكن فاتح</translation>
-        </message>
-        <message>
             <source>Senders whose mail always or never goes to Junk email</source>
             <translation>المرسلون الذين يذهب بريدهم دائمًا أو لا يذهب أبدًا إلى البريد العشوائي</translation>
         </message>
@@ -5651,6 +5674,14 @@ was read on %4.</source>
         <message>
             <source>Back to the list</source>
             <translation>العودة إلى القائمة</translation>
+        </message>
+        <message>
+            <source>reading pane layout focused other conversations density preview text size quick actions bottom undo send theme dark light appearance</source>
+            <translation>جزء القراءة التخطيط الأولوية أخرى المحادثات الكثافة معاينة حجم النص إجراءات سريعة أسفل التراجع عن الإرسال السمة داكن فاتح المظهر reading pane layout focused other conversations density preview text size quick actions bottom undo send theme dark light appearance</translation>
+        </message>
+        <message>
+            <source>Show Focused and Other in the Inbox</source>
+            <translation>إظهار الأولوية وأخرى في علبة الوارد</translation>
         </message>
     </context>
     <context>

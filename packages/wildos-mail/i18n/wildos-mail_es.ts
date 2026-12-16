@@ -2070,6 +2070,17 @@
         </message>
     </context>
     <context>
+        <name>FocusedPivot</name>
+        <message>
+            <source>Focused</source>
+            <translation>Prioritarios</translation>
+        </message>
+        <message>
+            <source>Other</source>
+            <translation>Otros</translation>
+        </message>
+    </context>
+    <context>
         <name>FolderPane</name>
         <message>
             <source>Folders</source>
@@ -3330,6 +3341,14 @@ Mover una cuenta arriba o abajo: Alt+Arriba, Alt+Abajo</translation>
             <source>More</source>
             <translation>Más</translation>
         </message>
+        <message>
+            <source>Always move to Focused</source>
+            <translation>Mover siempre a Prioritarios</translation>
+        </message>
+        <message>
+            <source>Always move to Other</source>
+            <translation>Mover siempre a Otros</translation>
+        </message>
     </context>
     <context>
         <name>MessageList</name>
@@ -3653,6 +3672,14 @@ Mover una cuenta arriba o abajo: Alt+Arriba, Alt+Abajo</translation>
         <message>
             <source>Archive</source>
             <translation>Archive</translation>
+        </message>
+        <message>
+            <source>Collapse conversation</source>
+            <translation>Contraer conversación</translation>
+        </message>
+        <message>
+            <source>Expand conversation</source>
+            <translation>Expandir conversación</translation>
         </message>
     </context>
     <context>
@@ -5469,10 +5496,6 @@ se leyó el %4.</translation>
             <translation>Diseño</translation>
         </message>
         <message>
-            <source>reading pane layout conversations density preview text size quick actions bottom undo send theme dark light appearance</source>
-            <translation>panel de lectura diseño conversaciones densidad vista previa tamaño del texto acciones rápidas inferior deshacer envío tema oscuro claro apariencia</translation>
-        </message>
-        <message>
             <source>Senders whose mail always or never goes to Junk email</source>
             <translation>Remitentes cuyo correo siempre o nunca va a Correo no deseado</translation>
         </message>
@@ -5627,6 +5650,14 @@ se leyó el %4.</translation>
         <message>
             <source>Back to the list</source>
             <translation>Volver a la lista</translation>
+        </message>
+        <message>
+            <source>reading pane layout focused other conversations density preview text size quick actions bottom undo send theme dark light appearance</source>
+            <translation>panel de lectura diseño prioritarios otros conversaciones densidad vista previa tamaño del texto acciones rápidas parte inferior deshacer envío tema oscuro claro apariencia reading pane layout focused other conversations density preview text size quick actions bottom undo send theme dark light appearance</translation>
+        </message>
+        <message>
+            <source>Show Focused and Other in the Inbox</source>
+            <translation>Mostrar Prioritarios y Otros en la Bandeja de entrada</translation>
         </message>
     </context>
     <context>

@@ -2070,6 +2070,17 @@
         </message>
     </context>
     <context>
+        <name>FocusedPivot</name>
+        <message>
+            <source>Focused</source>
+            <translation>Gericht</translation>
+        </message>
+        <message>
+            <source>Other</source>
+            <translation>Overig</translation>
+        </message>
+    </context>
+    <context>
         <name>FolderPane</name>
         <message>
             <source>Folders</source>
@@ -3330,6 +3341,14 @@ Een account omhoog of omlaag verplaatsen: Alt+Omhoog, Alt+Omlaag</translation>
             <source>More</source>
             <translation>Meer</translation>
         </message>
+        <message>
+            <source>Always move to Focused</source>
+            <translation>Altijd verplaatsen naar Gericht</translation>
+        </message>
+        <message>
+            <source>Always move to Other</source>
+            <translation>Altijd verplaatsen naar Overig</translation>
+        </message>
     </context>
     <context>
         <name>MessageList</name>
@@ -3653,6 +3672,14 @@ Een account omhoog of omlaag verplaatsen: Alt+Omhoog, Alt+Omlaag</translation>
         <message>
             <source>Archive</source>
             <translation>Archief</translation>
+        </message>
+        <message>
+            <source>Collapse conversation</source>
+            <translation>Gesprek samenvouwen</translation>
+        </message>
+        <message>
+            <source>Expand conversation</source>
+            <translation>Gesprek uitvouwen</translation>
         </message>
     </context>
     <context>
@@ -5469,10 +5496,6 @@ is gelezen op %4.</translation>
             <translation>Indeling</translation>
         </message>
         <message>
-            <source>reading pane layout conversations density preview text size quick actions bottom undo send theme dark light appearance</source>
-            <translation>leesvenster indeling gesprekken dichtheid voorbeeldtekst tekstgrootte snelle acties onderaan verzenden ongedaan maken thema donker licht uiterlijk</translation>
-        </message>
-        <message>
             <source>Senders whose mail always or never goes to Junk email</source>
             <translation>Afzenders van wie e-mail altijd of nooit naar Ongewenste e-mail gaat</translation>
         </message>
@@ -5627,6 +5650,14 @@ is gelezen op %4.</translation>
         <message>
             <source>Back to the list</source>
             <translation>Terug naar de lijst</translation>
+        </message>
+        <message>
+            <source>reading pane layout focused other conversations density preview text size quick actions bottom undo send theme dark light appearance</source>
+            <translation>leesvenster indeling gericht overig gesprekken dichtheid voorbeeld tekstgrootte snelle acties onderaan verzenden ongedaan maken thema donker licht uiterlijk reading pane layout focused other conversations density preview text size quick actions bottom undo send theme dark light appearance</translation>
+        </message>
+        <message>
+            <source>Show Focused and Other in the Inbox</source>
+            <translation>Gericht en Overig weergeven in Postvak IN</translation>
         </message>
     </context>
     <context>

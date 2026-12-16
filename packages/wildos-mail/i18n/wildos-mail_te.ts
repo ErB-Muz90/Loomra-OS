@@ -2070,6 +2070,17 @@
         </message>
     </context>
     <context>
+        <name>FocusedPivot</name>
+        <message>
+            <source>Focused</source>
+            <translation>ఫోకస్డ్</translation>
+        </message>
+        <message>
+            <source>Other</source>
+            <translation>ఇతర</translation>
+        </message>
+    </context>
+    <context>
         <name>FolderPane</name>
         <message>
             <source>Folders</source>
@@ -3330,6 +3341,14 @@ Move an account up or down: Alt+Up, Alt+Down</source>
             <source>More</source>
             <translation>మరిన్ని</translation>
         </message>
+        <message>
+            <source>Always move to Focused</source>
+            <translation>ఎల్లప్పుడూ ఫోకస్డ్‌కు తరలించు</translation>
+        </message>
+        <message>
+            <source>Always move to Other</source>
+            <translation>ఎల్లప్పుడూ ఇతరకు తరలించు</translation>
+        </message>
     </context>
     <context>
         <name>MessageList</name>
@@ -3653,6 +3672,14 @@ Move an account up or down: Alt+Up, Alt+Down</source>
         <message>
             <source>Archive</source>
             <translation>Archive</translation>
+        </message>
+        <message>
+            <source>Collapse conversation</source>
+            <translation>సంభాషణను కుదించు</translation>
+        </message>
+        <message>
+            <source>Expand conversation</source>
+            <translation>సంభాషణను విస్తరించు</translation>
         </message>
     </context>
     <context>
@@ -5469,10 +5496,6 @@ was read on %4.</source>
             <translation>లేఅవుట్</translation>
         </message>
         <message>
-            <source>reading pane layout conversations density preview text size quick actions bottom undo send theme dark light appearance</source>
-            <translation>రీడింగ్ పేన్ లేఅవుట్ సంభాషణలు సాంద్రత ప్రివ్యూ పాఠం పరిమాణం త్వరిత చర్యలు దిగువన పంపడాన్ని రద్దు చేయి థీమ్ డార్క్ లైట్ రూపం</translation>
-        </message>
-        <message>
             <source>Senders whose mail always or never goes to Junk email</source>
             <translation>మెయిల్ ఎల్లప్పుడూ లేదా ఎప్పటికీ జంక్ ఇమెయిల్‌కు వెళ్లే పంపినవారు</translation>
         </message>
@@ -5627,6 +5650,14 @@ was read on %4.</source>
         <message>
             <source>Back to the list</source>
             <translation>జాబితాకు తిరిగి</translation>
+        </message>
+        <message>
+            <source>reading pane layout focused other conversations density preview text size quick actions bottom undo send theme dark light appearance</source>
+            <translation>రీడింగ్ పేన్ లేఅవుట్ ఫోకస్డ్ ఇతర సంభాషణలు సాంద్రత ప్రివ్యూ టెక్స్ట్ పరిమాణం త్వరిత చర్యలు దిగువన పంపడాన్ని రద్దు చేయి థీమ్ ముదురు లేత రూపం reading pane layout focused other conversations density preview text size quick actions bottom undo send theme dark light appearance</translation>
+        </message>
+        <message>
+            <source>Show Focused and Other in the Inbox</source>
+            <translation>ఇన్‌బాక్స్‌లో ఫోకస్డ్ మరియు ఇతర చూపించు</translation>
         </message>
     </context>
     <context>

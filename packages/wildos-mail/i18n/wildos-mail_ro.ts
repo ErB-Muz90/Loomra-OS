@@ -2071,6 +2071,17 @@
         </message>
     </context>
     <context>
+        <name>FocusedPivot</name>
+        <message>
+            <source>Focused</source>
+            <translation>Prioritare</translation>
+        </message>
+        <message>
+            <source>Other</source>
+            <translation>Altele</translation>
+        </message>
+    </context>
+    <context>
         <name>FolderPane</name>
         <message>
             <source>Folders</source>
@@ -3334,6 +3345,14 @@ Mutarea unui cont în sus sau în jos: Alt+Up, Alt+Down</translation>
             <source>More</source>
             <translation>Mai multe</translation>
         </message>
+        <message>
+            <source>Always move to Focused</source>
+            <translation>Mută întotdeauna în Prioritare</translation>
+        </message>
+        <message>
+            <source>Always move to Other</source>
+            <translation>Mută întotdeauna în Altele</translation>
+        </message>
     </context>
     <context>
         <name>MessageList</name>
@@ -3658,6 +3677,14 @@ Mutarea unui cont în sus sau în jos: Alt+Up, Alt+Down</translation>
         <message>
             <source>Archive</source>
             <translation>Archive</translation>
+        </message>
+        <message>
+            <source>Collapse conversation</source>
+            <translation>Restrânge conversația</translation>
+        </message>
+        <message>
+            <source>Expand conversation</source>
+            <translation>Extinde conversația</translation>
         </message>
     </context>
     <context>
@@ -5475,10 +5502,6 @@ a fost citit la %4.</translation>
             <translation>Aspect</translation>
         </message>
         <message>
-            <source>reading pane layout conversations density preview text size quick actions bottom undo send theme dark light appearance</source>
-            <translation>panou de citire aspect conversații densitate previzualizare dimensiune text acțiuni rapide jos anulare trimitere temă întunecat luminos aspect</translation>
-        </message>
-        <message>
             <source>Senders whose mail always or never goes to Junk email</source>
             <translation>Expeditori ale căror mesaje merg întotdeauna sau niciodată în Mesaje nesolicitate</translation>
         </message>
@@ -5633,6 +5656,14 @@ a fost citit la %4.</translation>
         <message>
             <source>Back to the list</source>
             <translation>Înapoi la listă</translation>
+        </message>
+        <message>
+            <source>reading pane layout focused other conversations density preview text size quick actions bottom undo send theme dark light appearance</source>
+            <translation>panou de citire aspect prioritare altele conversații densitate previzualizare dimensiunea textului acțiuni rapide jos anulare trimitere temă întunecat luminos aspect reading pane layout focused other conversations density preview text size quick actions bottom undo send theme dark light appearance</translation>
+        </message>
+        <message>
+            <source>Show Focused and Other in the Inbox</source>
+            <translation>Afișează Prioritare și Altele în Inbox</translation>
         </message>
     </context>
     <context>

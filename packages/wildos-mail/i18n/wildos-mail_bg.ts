@@ -2070,6 +2070,17 @@
         </message>
     </context>
     <context>
+        <name>FocusedPivot</name>
+        <message>
+            <source>Focused</source>
+            <translation>Фокусирани</translation>
+        </message>
+        <message>
+            <source>Other</source>
+            <translation>Други</translation>
+        </message>
+    </context>
+    <context>
         <name>FolderPane</name>
         <message>
             <source>Folders</source>
@@ -3330,6 +3341,14 @@ Move an account up or down: Alt+Up, Alt+Down</source>
             <source>More</source>
             <translation>Още</translation>
         </message>
+        <message>
+            <source>Always move to Focused</source>
+            <translation>Винаги премествай във Фокусирани</translation>
+        </message>
+        <message>
+            <source>Always move to Other</source>
+            <translation>Винаги премествай в Други</translation>
+        </message>
     </context>
     <context>
         <name>MessageList</name>
@@ -3653,6 +3672,14 @@ Move an account up or down: Alt+Up, Alt+Down</source>
         <message>
             <source>Archive</source>
             <translation>Archive</translation>
+        </message>
+        <message>
+            <source>Collapse conversation</source>
+            <translation>Свиване на разговора</translation>
+        </message>
+        <message>
+            <source>Expand conversation</source>
+            <translation>Разгъване на разговора</translation>
         </message>
     </context>
     <context>
@@ -5469,10 +5496,6 @@ was read on %4.</source>
             <translation>Оформление</translation>
         </message>
         <message>
-            <source>reading pane layout conversations density preview text size quick actions bottom undo send theme dark light appearance</source>
-            <translation>екран за четене оформление разговори плътност преглед текст размер бързи действия отдолу отмяна на изпращането тема тъмна светла външен вид</translation>
-        </message>
-        <message>
             <source>Senders whose mail always or never goes to Junk email</source>
             <translation>Податели, чиято поща винаги или никога не отива в Спам</translation>
         </message>
@@ -5627,6 +5650,14 @@ was read on %4.</source>
         <message>
             <source>Back to the list</source>
             <translation>Назад към списъка</translation>
+        </message>
+        <message>
+            <source>reading pane layout focused other conversations density preview text size quick actions bottom undo send theme dark light appearance</source>
+            <translation>екран за четене оформление фокусирани други разговори плътност визуализация размер на текста бързи действия отдолу отмяна на изпращане тема тъмна светла външен вид reading pane layout focused other conversations density preview text size quick actions bottom undo send theme dark light appearance</translation>
+        </message>
+        <message>
+            <source>Show Focused and Other in the Inbox</source>
+            <translation>Показвай Фокусирани и Други във Входящи</translation>
         </message>
     </context>
     <context>

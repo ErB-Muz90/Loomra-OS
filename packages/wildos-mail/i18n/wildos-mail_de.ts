@@ -2070,6 +2070,17 @@
         </message>
     </context>
     <context>
+        <name>FocusedPivot</name>
+        <message>
+            <source>Focused</source>
+            <translation>Fokussiert</translation>
+        </message>
+        <message>
+            <source>Other</source>
+            <translation>Andere</translation>
+        </message>
+    </context>
+    <context>
         <name>FolderPane</name>
         <message>
             <source>Folders</source>
@@ -3330,6 +3341,14 @@ Konto nach oben oder unten verschieben: Alt+Nach oben, Alt+Nach unten</translati
             <source>More</source>
             <translation>Mehr</translation>
         </message>
+        <message>
+            <source>Always move to Focused</source>
+            <translation>Immer in Fokussiert verschieben</translation>
+        </message>
+        <message>
+            <source>Always move to Other</source>
+            <translation>Immer in Andere verschieben</translation>
+        </message>
     </context>
     <context>
         <name>MessageList</name>
@@ -3653,6 +3672,14 @@ Konto nach oben oder unten verschieben: Alt+Nach oben, Alt+Nach unten</translati
         <message>
             <source>Archive</source>
             <translation>Archive</translation>
+        </message>
+        <message>
+            <source>Collapse conversation</source>
+            <translation>Unterhaltung zuklappen</translation>
+        </message>
+        <message>
+            <source>Expand conversation</source>
+            <translation>Unterhaltung aufklappen</translation>
         </message>
     </context>
     <context>
@@ -5469,10 +5496,6 @@ wurde am %4 gelesen.</translation>
             <translation>Layout</translation>
         </message>
         <message>
-            <source>reading pane layout conversations density preview text size quick actions bottom undo send theme dark light appearance</source>
-            <translation>Lesebereich Layout Unterhaltungen Dichte Vorschau Text Größe Schnellaktionen unten Senden rückgängig Design dunkel hell Darstellung</translation>
-        </message>
-        <message>
             <source>Senders whose mail always or never goes to Junk email</source>
             <translation>Absender, deren E-Mails immer oder nie in Junk-E-Mail landen</translation>
         </message>
@@ -5627,6 +5650,14 @@ wurde am %4 gelesen.</translation>
         <message>
             <source>Back to the list</source>
             <translation>Zurück zur Liste</translation>
+        </message>
+        <message>
+            <source>reading pane layout focused other conversations density preview text size quick actions bottom undo send theme dark light appearance</source>
+            <translation>Lesebereich Layout fokussiert andere Unterhaltungen Dichte Vorschau Textgröße Schnellaktionen unten Senden rückgängig machen Design dunkel hell Darstellung reading pane layout focused other conversations density preview text size quick actions bottom undo send theme dark light appearance</translation>
+        </message>
+        <message>
+            <source>Show Focused and Other in the Inbox</source>
+            <translation>Fokussiert und Andere im Posteingang anzeigen</translation>
         </message>
     </context>
     <context>

@@ -2069,6 +2069,17 @@
         </message>
     </context>
     <context>
+        <name>FocusedPivot</name>
+        <message>
+            <source>Focused</source>
+            <translation>優先</translation>
+        </message>
+        <message>
+            <source>Other</source>
+            <translation>その他</translation>
+        </message>
+    </context>
+    <context>
         <name>FolderPane</name>
         <message>
             <source>Folders</source>
@@ -3326,6 +3337,14 @@ Move an account up or down: Alt+Up, Alt+Down</source>
             <source>More</source>
             <translation>その他</translation>
         </message>
+        <message>
+            <source>Always move to Focused</source>
+            <translation>常に優先に移動する</translation>
+        </message>
+        <message>
+            <source>Always move to Other</source>
+            <translation>常にその他に移動する</translation>
+        </message>
     </context>
     <context>
         <name>MessageList</name>
@@ -3648,6 +3667,14 @@ Move an account up or down: Alt+Up, Alt+Down</source>
         <message>
             <source>Archive</source>
             <translation>Archive</translation>
+        </message>
+        <message>
+            <source>Collapse conversation</source>
+            <translation>会話を折りたたむ</translation>
+        </message>
+        <message>
+            <source>Expand conversation</source>
+            <translation>会話を展開する</translation>
         </message>
     </context>
     <context>
@@ -5463,10 +5490,6 @@ was read on %4.</source>
             <translation>レイアウト</translation>
         </message>
         <message>
-            <source>reading pane layout conversations density preview text size quick actions bottom undo send theme dark light appearance</source>
-            <translation>閲覧ウィンドウ レイアウト 会話 密度 プレビュー 文字サイズ クイック アクション 下 送信取り消し テーマ ダーク ライト 外観</translation>
-        </message>
-        <message>
             <source>Senders whose mail always or never goes to Junk email</source>
             <translation>メールを常に、または一切迷惑メールに移動する送信者</translation>
         </message>
@@ -5621,6 +5644,14 @@ was read on %4.</source>
         <message>
             <source>Back to the list</source>
             <translation>一覧に戻る</translation>
+        </message>
+        <message>
+            <source>reading pane layout focused other conversations density preview text size quick actions bottom undo send theme dark light appearance</source>
+            <translation>閲覧ウィンドウ レイアウト 優先 その他 会話 密度 プレビュー 文字サイズ クイック操作 下部 送信取り消し テーマ ダーク ライト 外観 reading pane layout focused other conversations density preview text size quick actions bottom undo send theme dark light appearance</translation>
+        </message>
+        <message>
+            <source>Show Focused and Other in the Inbox</source>
+            <translation>受信トレイに優先とその他を表示する</translation>
         </message>
     </context>
     <context>

@@ -2070,6 +2070,17 @@
         </message>
     </context>
     <context>
+        <name>FocusedPivot</name>
+        <message>
+            <source>Focused</source>
+            <translation>Kohdennettu</translation>
+        </message>
+        <message>
+            <source>Other</source>
+            <translation>Muut</translation>
+        </message>
+    </context>
+    <context>
         <name>FolderPane</name>
         <message>
             <source>Folders</source>
@@ -3330,6 +3341,14 @@ Siirrä tiliä ylös tai alas: Alt+Ylös, Alt+Alas</translation>
             <source>More</source>
             <translation>Lisää</translation>
         </message>
+        <message>
+            <source>Always move to Focused</source>
+            <translation>Siirrä aina Kohdennettuihin</translation>
+        </message>
+        <message>
+            <source>Always move to Other</source>
+            <translation>Siirrä aina Muihin</translation>
+        </message>
     </context>
     <context>
         <name>MessageList</name>
@@ -3653,6 +3672,14 @@ Siirrä tiliä ylös tai alas: Alt+Ylös, Alt+Alas</translation>
         <message>
             <source>Archive</source>
             <translation>Archive</translation>
+        </message>
+        <message>
+            <source>Collapse conversation</source>
+            <translation>Tiivistä keskustelu</translation>
+        </message>
+        <message>
+            <source>Expand conversation</source>
+            <translation>Laajenna keskustelu</translation>
         </message>
     </context>
     <context>
@@ -5469,10 +5496,6 @@ on luettu %4.</translation>
             <translation>Asettelu</translation>
         </message>
         <message>
-            <source>reading pane layout conversations density preview text size quick actions bottom undo send theme dark light appearance</source>
-            <translation>lukuruutu asettelu keskustelut tiheys esikatselu tekstin koko pikatoiminnot alhaalla lähetyksen kumoaminen teema tumma vaalea ulkoasu</translation>
-        </message>
-        <message>
             <source>Senders whose mail always or never goes to Junk email</source>
             <translation>Lähettäjät, joiden viestit menevät aina tai eivät koskaan roskapostiin</translation>
         </message>
@@ -5627,6 +5650,14 @@ on luettu %4.</translation>
         <message>
             <source>Back to the list</source>
             <translation>Takaisin luetteloon</translation>
+        </message>
+        <message>
+            <source>reading pane layout focused other conversations density preview text size quick actions bottom undo send theme dark light appearance</source>
+            <translation>lukuruutu asettelu kohdennettu muut keskustelut tiheys esikatselu tekstin koko pikatoiminnot alareuna peruuta lähetys teema tumma vaalea ulkoasu reading pane layout focused other conversations density preview text size quick actions bottom undo send theme dark light appearance</translation>
+        </message>
+        <message>
+            <source>Show Focused and Other in the Inbox</source>
+            <translation>Näytä Kohdennettu ja Muut Saapuneet-kansiossa</translation>
         </message>
     </context>
     <context>

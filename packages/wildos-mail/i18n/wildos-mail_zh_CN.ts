@@ -2069,6 +2069,17 @@
         </message>
     </context>
     <context>
+        <name>FocusedPivot</name>
+        <message>
+            <source>Focused</source>
+            <translation>重点</translation>
+        </message>
+        <message>
+            <source>Other</source>
+            <translation>其他</translation>
+        </message>
+    </context>
+    <context>
         <name>FolderPane</name>
         <message>
             <source>Folders</source>
@@ -3326,6 +3337,14 @@ Move an account up or down: Alt+Up, Alt+Down</source>
             <source>More</source>
             <translation>更多</translation>
         </message>
+        <message>
+            <source>Always move to Focused</source>
+            <translation>始终移至“重点”</translation>
+        </message>
+        <message>
+            <source>Always move to Other</source>
+            <translation>始终移至“其他”</translation>
+        </message>
     </context>
     <context>
         <name>MessageList</name>
@@ -3648,6 +3667,14 @@ Move an account up or down: Alt+Up, Alt+Down</source>
         <message>
             <source>Archive</source>
             <translation>Archive</translation>
+        </message>
+        <message>
+            <source>Collapse conversation</source>
+            <translation>折叠对话</translation>
+        </message>
+        <message>
+            <source>Expand conversation</source>
+            <translation>展开对话</translation>
         </message>
     </context>
     <context>
@@ -5463,10 +5490,6 @@ was read on %4.</source>
             <translation>布局</translation>
         </message>
         <message>
-            <source>reading pane layout conversations density preview text size quick actions bottom undo send theme dark light appearance</source>
-            <translation>reading pane layout conversations density preview text size quick actions bottom undo send theme dark light appearance 阅读窗格 布局 对话 密度 预览 文字大小 快速操作 底部 撤消发送 主题 深色 浅色 外观</translation>
-        </message>
-        <message>
             <source>Senders whose mail always or never goes to Junk email</source>
             <translation>邮件始终或从不进入垃圾邮件的发件人</translation>
         </message>
@@ -5621,6 +5644,14 @@ was read on %4.</source>
         <message>
             <source>Back to the list</source>
             <translation>返回列表</translation>
+        </message>
+        <message>
+            <source>reading pane layout focused other conversations density preview text size quick actions bottom undo send theme dark light appearance</source>
+            <translation>阅读窗格 布局 重点 其他 对话 密度 预览 文本大小 快速操作 底部 撤消发送 主题 深色 浅色 外观 reading pane layout focused other conversations density preview text size quick actions bottom undo send theme dark light appearance</translation>
+        </message>
+        <message>
+            <source>Show Focused and Other in the Inbox</source>
+            <translation>在收件箱中显示“重点”和“其他”</translation>
         </message>
     </context>
     <context>

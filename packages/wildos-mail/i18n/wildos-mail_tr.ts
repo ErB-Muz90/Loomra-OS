@@ -2069,6 +2069,17 @@
         </message>
     </context>
     <context>
+        <name>FocusedPivot</name>
+        <message>
+            <source>Focused</source>
+            <translation>Odaklanmış</translation>
+        </message>
+        <message>
+            <source>Other</source>
+            <translation>Diğer</translation>
+        </message>
+    </context>
+    <context>
         <name>FolderPane</name>
         <message>
             <source>Folders</source>
@@ -3326,6 +3337,14 @@ Hesabı yukarı ya da aşağı taşı: Alt+Yukarı, Alt+Aşağı</translation>
             <source>More</source>
             <translation>Diğer</translation>
         </message>
+        <message>
+            <source>Always move to Focused</source>
+            <translation>Her zaman Odaklanmış'a taşı</translation>
+        </message>
+        <message>
+            <source>Always move to Other</source>
+            <translation>Her zaman Diğer'e taşı</translation>
+        </message>
     </context>
     <context>
         <name>MessageList</name>
@@ -3648,6 +3667,14 @@ Hesabı yukarı ya da aşağı taşı: Alt+Yukarı, Alt+Aşağı</translation>
         <message>
             <source>Archive</source>
             <translation>Archive</translation>
+        </message>
+        <message>
+            <source>Collapse conversation</source>
+            <translation>Konuşmayı daralt</translation>
+        </message>
+        <message>
+            <source>Expand conversation</source>
+            <translation>Konuşmayı genişlet</translation>
         </message>
     </context>
     <context>
@@ -5463,10 +5490,6 @@ Gönderilme: %3
             <translation>Düzen</translation>
         </message>
         <message>
-            <source>reading pane layout conversations density preview text size quick actions bottom undo send theme dark light appearance</source>
-            <translation>okuma bölmesi düzen konuşmalar yoğunluk önizleme metin boyutu hızlı eylemler alt gönderimi geri al tema koyu açık görünüm</translation>
-        </message>
-        <message>
             <source>Senders whose mail always or never goes to Junk email</source>
             <translation>Postaları her zaman veya hiçbir zaman Gereksiz e-postaya giden göndericiler</translation>
         </message>
@@ -5621,6 +5644,14 @@ Gönderilme: %3
         <message>
             <source>Back to the list</source>
             <translation>Listeye dön</translation>
+        </message>
+        <message>
+            <source>reading pane layout focused other conversations density preview text size quick actions bottom undo send theme dark light appearance</source>
+            <translation>okuma bölmesi düzen odaklanmış diğer konuşmalar yoğunluk önizleme metin boyutu hızlı eylemler alt göndermeyi geri al tema koyu açık görünüm reading pane layout focused other conversations density preview text size quick actions bottom undo send theme dark light appearance</translation>
+        </message>
+        <message>
+            <source>Show Focused and Other in the Inbox</source>
+            <translation>Gelen Kutusu'nda Odaklanmış ve Diğer'i göster</translation>
         </message>
     </context>
     <context>

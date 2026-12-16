@@ -2069,6 +2069,17 @@
         </message>
     </context>
     <context>
+        <name>FocusedPivot</name>
+        <message>
+            <source>Focused</source>
+            <translation>Fokus</translation>
+        </message>
+        <message>
+            <source>Other</source>
+            <translation>Lain-lain</translation>
+        </message>
+    </context>
+    <context>
         <name>FolderPane</name>
         <message>
             <source>Folders</source>
@@ -3326,6 +3337,14 @@ Alih akaun ke atas atau bawah: Alt+Up, Alt+Down</translation>
             <source>More</source>
             <translation>Lagi</translation>
         </message>
+        <message>
+            <source>Always move to Focused</source>
+            <translation>Sentiasa alih ke Fokus</translation>
+        </message>
+        <message>
+            <source>Always move to Other</source>
+            <translation>Sentiasa alih ke Lain-lain</translation>
+        </message>
     </context>
     <context>
         <name>MessageList</name>
@@ -3648,6 +3667,14 @@ Alih akaun ke atas atau bawah: Alt+Up, Alt+Down</translation>
         <message>
             <source>Archive</source>
             <translation>Arkib</translation>
+        </message>
+        <message>
+            <source>Collapse conversation</source>
+            <translation>Runtuhkan perbualan</translation>
+        </message>
+        <message>
+            <source>Expand conversation</source>
+            <translation>Kembangkan perbualan</translation>
         </message>
     </context>
     <context>
@@ -5463,10 +5490,6 @@ telah dibaca pada %4.</translation>
             <translation>Reka letak</translation>
         </message>
         <message>
-            <source>reading pane layout conversations density preview text size quick actions bottom undo send theme dark light appearance</source>
-            <translation>anak tetingkap bacaan reka letak perbualan ketumpatan teks pratonton saiz tindakan pantas di bawah buat asal hantar tema gelap cerah rupa</translation>
-        </message>
-        <message>
             <source>Senders whose mail always or never goes to Junk email</source>
             <translation>Penghantar yang melaluinya mel sentiasa atau tidak pernah masuk ke E-mel sampah</translation>
         </message>
@@ -5621,6 +5644,14 @@ telah dibaca pada %4.</translation>
         <message>
             <source>Back to the list</source>
             <translation>Kembali ke senarai</translation>
+        </message>
+        <message>
+            <source>reading pane layout focused other conversations density preview text size quick actions bottom undo send theme dark light appearance</source>
+            <translation>anak tetingkap bacaan reka letak fokus lain-lain perbualan kepadatan pratonton saiz teks tindakan pantas bawah buat asal penghantaran tema gelap cerah rupa reading pane layout focused other conversations density preview text size quick actions bottom undo send theme dark light appearance</translation>
+        </message>
+        <message>
+            <source>Show Focused and Other in the Inbox</source>
+            <translation>Tunjukkan Fokus dan Lain-lain dalam Peti Masuk</translation>
         </message>
     </context>
     <context>

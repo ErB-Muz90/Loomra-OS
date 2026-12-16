@@ -2069,6 +2069,17 @@
         </message>
     </context>
     <context>
+        <name>FocusedPivot</name>
+        <message>
+            <source>Focused</source>
+            <translation>중요</translation>
+        </message>
+        <message>
+            <source>Other</source>
+            <translation>기타</translation>
+        </message>
+    </context>
+    <context>
         <name>FolderPane</name>
         <message>
             <source>Folders</source>
@@ -3326,6 +3337,14 @@ Move an account up or down: Alt+Up, Alt+Down</source>
             <source>More</source>
             <translation>더 보기</translation>
         </message>
+        <message>
+            <source>Always move to Focused</source>
+            <translation>항상 중요로 이동</translation>
+        </message>
+        <message>
+            <source>Always move to Other</source>
+            <translation>항상 기타로 이동</translation>
+        </message>
     </context>
     <context>
         <name>MessageList</name>
@@ -3648,6 +3667,14 @@ Move an account up or down: Alt+Up, Alt+Down</source>
         <message>
             <source>Archive</source>
             <translation>Archive</translation>
+        </message>
+        <message>
+            <source>Collapse conversation</source>
+            <translation>대화 접기</translation>
+        </message>
+        <message>
+            <source>Expand conversation</source>
+            <translation>대화 펼치기</translation>
         </message>
     </context>
     <context>
@@ -5463,10 +5490,6 @@ was read on %4.</source>
             <translation>레이아웃</translation>
         </message>
         <message>
-            <source>reading pane layout conversations density preview text size quick actions bottom undo send theme dark light appearance</source>
-            <translation>읽기 창 레이아웃 대화 밀도 미리 보기 텍스트 크기 빠른 작업 아래쪽 보내기 취소 테마 어둡게 밝게 모양</translation>
-        </message>
-        <message>
             <source>Senders whose mail always or never goes to Junk email</source>
             <translation>메일을 항상 또는 절대 정크 메일로 보내는 보낸 사람</translation>
         </message>
@@ -5621,6 +5644,14 @@ was read on %4.</source>
         <message>
             <source>Back to the list</source>
             <translation>목록으로 돌아가기</translation>
+        </message>
+        <message>
+            <source>reading pane layout focused other conversations density preview text size quick actions bottom undo send theme dark light appearance</source>
+            <translation>읽기 창 레이아웃 중요 기타 대화 밀도 미리 보기 텍스트 크기 빠른 작업 아래쪽 보내기 취소 테마 어둡게 밝게 모양 reading pane layout focused other conversations density preview text size quick actions bottom undo send theme dark light appearance</translation>
+        </message>
+        <message>
+            <source>Show Focused and Other in the Inbox</source>
+            <translation>받은 편지함에 중요 및 기타 표시</translation>
         </message>
     </context>
     <context>

@@ -2069,6 +2069,17 @@
         </message>
     </context>
     <context>
+        <name>FocusedPivot</name>
+        <message>
+            <source>Focused</source>
+            <translation>Quan trọng</translation>
+        </message>
+        <message>
+            <source>Other</source>
+            <translation>Khác</translation>
+        </message>
+    </context>
+    <context>
         <name>FolderPane</name>
         <message>
             <source>Folders</source>
@@ -3326,6 +3337,14 @@ Di chuyển tài khoản lên hoặc xuống: Alt+Up, Alt+Down</translation>
             <source>More</source>
             <translation>Thêm</translation>
         </message>
+        <message>
+            <source>Always move to Focused</source>
+            <translation>Luôn chuyển đến Quan trọng</translation>
+        </message>
+        <message>
+            <source>Always move to Other</source>
+            <translation>Luôn chuyển đến Khác</translation>
+        </message>
     </context>
     <context>
         <name>MessageList</name>
@@ -3648,6 +3667,14 @@ Di chuyển tài khoản lên hoặc xuống: Alt+Up, Alt+Down</translation>
         <message>
             <source>Archive</source>
             <translation>Archive</translation>
+        </message>
+        <message>
+            <source>Collapse conversation</source>
+            <translation>Thu gọn cuộc hội thoại</translation>
+        </message>
+        <message>
+            <source>Expand conversation</source>
+            <translation>Mở rộng cuộc hội thoại</translation>
         </message>
     </context>
     <context>
@@ -5463,10 +5490,6 @@ Chủ đề: %2
             <translation>Bố cục</translation>
         </message>
         <message>
-            <source>reading pane layout conversations density preview text size quick actions bottom undo send theme dark light appearance</source>
-            <translation>ngăn đọc bố cục cuộc trò chuyện mật độ xem trước cỡ chữ hành động nhanh dưới cùng hoàn tác gửi giao diện tối sáng giao diện</translation>
-        </message>
-        <message>
             <source>Senders whose mail always or never goes to Junk email</source>
             <translation>Những người gửi có thư luôn hoặc không bao giờ vào Thư rác</translation>
         </message>
@@ -5621,6 +5644,14 @@ Chủ đề: %2
         <message>
             <source>Back to the list</source>
             <translation>Quay lại danh sách</translation>
+        </message>
+        <message>
+            <source>reading pane layout focused other conversations density preview text size quick actions bottom undo send theme dark light appearance</source>
+            <translation>ngăn đọc bố cục quan trọng khác cuộc hội thoại mật độ xem trước kích cỡ văn bản tác vụ nhanh dưới cùng hoàn tác gửi giao diện tối sáng diện mạo reading pane layout focused other conversations density preview text size quick actions bottom undo send theme dark light appearance</translation>
+        </message>
+        <message>
+            <source>Show Focused and Other in the Inbox</source>
+            <translation>Hiển thị Quan trọng và Khác trong Hộp thư đến</translation>
         </message>
     </context>
     <context>

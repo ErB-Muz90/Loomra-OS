@@ -2070,6 +2070,17 @@
         </message>
     </context>
     <context>
+        <name>FocusedPivot</name>
+        <message>
+            <source>Focused</source>
+            <translation>In evidenza</translation>
+        </message>
+        <message>
+            <source>Other</source>
+            <translation>Altro</translation>
+        </message>
+    </context>
+    <context>
         <name>FolderPane</name>
         <message>
             <source>Folders</source>
@@ -3330,6 +3341,14 @@ Sposta un account su o giù: Alt+Freccia su, Alt+Freccia giù</translation>
             <source>More</source>
             <translation>Altro</translation>
         </message>
+        <message>
+            <source>Always move to Focused</source>
+            <translation>Sposta sempre in In evidenza</translation>
+        </message>
+        <message>
+            <source>Always move to Other</source>
+            <translation>Sposta sempre in Altro</translation>
+        </message>
     </context>
     <context>
         <name>MessageList</name>
@@ -3653,6 +3672,14 @@ Sposta un account su o giù: Alt+Freccia su, Alt+Freccia giù</translation>
         <message>
             <source>Archive</source>
             <translation>Archive</translation>
+        </message>
+        <message>
+            <source>Collapse conversation</source>
+            <translation>Comprimi conversazione</translation>
+        </message>
+        <message>
+            <source>Expand conversation</source>
+            <translation>Espandi conversazione</translation>
         </message>
     </context>
     <context>
@@ -5469,10 +5496,6 @@ Inviato: %3
             <translation>Layout</translation>
         </message>
         <message>
-            <source>reading pane layout conversations density preview text size quick actions bottom undo send theme dark light appearance</source>
-            <translation>riquadro di lettura layout conversazioni densità anteprima dimensione testo azioni rapide in basso annulla invio tema scuro chiaro aspetto</translation>
-        </message>
-        <message>
             <source>Senders whose mail always or never goes to Junk email</source>
             <translation>Mittenti la cui posta va sempre o mai in Posta indesiderata</translation>
         </message>
@@ -5627,6 +5650,14 @@ Inviato: %3
         <message>
             <source>Back to the list</source>
             <translation>Torna all'elenco</translation>
+        </message>
+        <message>
+            <source>reading pane layout focused other conversations density preview text size quick actions bottom undo send theme dark light appearance</source>
+            <translation>riquadro di lettura layout in evidenza altro conversazioni densità anteprima dimensioni del testo azioni rapide in basso annulla invio tema scuro chiaro aspetto reading pane layout focused other conversations density preview text size quick actions bottom undo send theme dark light appearance</translation>
+        </message>
+        <message>
+            <source>Show Focused and Other in the Inbox</source>
+            <translation>Mostra In evidenza e Altro nella Posta in arrivo</translation>
         </message>
     </context>
     <context>

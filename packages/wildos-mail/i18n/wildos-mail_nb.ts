@@ -2070,6 +2070,17 @@
         </message>
     </context>
     <context>
+        <name>FocusedPivot</name>
+        <message>
+            <source>Focused</source>
+            <translation>Prioritert</translation>
+        </message>
+        <message>
+            <source>Other</source>
+            <translation>Andre</translation>
+        </message>
+    </context>
+    <context>
         <name>FolderPane</name>
         <message>
             <source>Folders</source>
@@ -3330,6 +3341,14 @@ Flytt en konto opp eller ned: Alt+oppil, Alt+nedpil</translation>
             <source>More</source>
             <translation>Mer</translation>
         </message>
+        <message>
+            <source>Always move to Focused</source>
+            <translation>Flytt alltid til Prioritert</translation>
+        </message>
+        <message>
+            <source>Always move to Other</source>
+            <translation>Flytt alltid til Andre</translation>
+        </message>
     </context>
     <context>
         <name>MessageList</name>
@@ -3653,6 +3672,14 @@ Flytt en konto opp eller ned: Alt+oppil, Alt+nedpil</translation>
         <message>
             <source>Archive</source>
             <translation>Archive</translation>
+        </message>
+        <message>
+            <source>Collapse conversation</source>
+            <translation>Skjul samtale</translation>
+        </message>
+        <message>
+            <source>Expand conversation</source>
+            <translation>Vis samtale</translation>
         </message>
     </context>
     <context>
@@ -5469,10 +5496,6 @@ ble lest %4.</translation>
             <translation>Oppsett</translation>
         </message>
         <message>
-            <source>reading pane layout conversations density preview text size quick actions bottom undo send theme dark light appearance</source>
-            <translation>leserute oppsett samtaler tetthet forhåndsvisning tekststørrelse hurtighandlinger nederst angre sending tema mørk lys utseende</translation>
-        </message>
-        <message>
             <source>Senders whose mail always or never goes to Junk email</source>
             <translation>Avsendere hvis e-post alltid eller aldri går til Søppelpost</translation>
         </message>
@@ -5627,6 +5650,14 @@ ble lest %4.</translation>
         <message>
             <source>Back to the list</source>
             <translation>Tilbake til listen</translation>
+        </message>
+        <message>
+            <source>reading pane layout focused other conversations density preview text size quick actions bottom undo send theme dark light appearance</source>
+            <translation>leserute oppsett prioritert andre samtaler tetthet forhåndsvisning tekststørrelse hurtighandlinger nederst angre sending tema mørk lys utseende reading pane layout focused other conversations density preview text size quick actions bottom undo send theme dark light appearance</translation>
+        </message>
+        <message>
+            <source>Show Focused and Other in the Inbox</source>
+            <translation>Vis Prioritert og Andre i Innboks</translation>
         </message>
     </context>
     <context>

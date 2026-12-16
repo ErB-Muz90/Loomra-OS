@@ -2071,6 +2071,17 @@
         </message>
     </context>
     <context>
+        <name>FocusedPivot</name>
+        <message>
+            <source>Focused</source>
+            <translation>Prioritārie</translation>
+        </message>
+        <message>
+            <source>Other</source>
+            <translation>Citi</translation>
+        </message>
+    </context>
+    <context>
         <name>FolderPane</name>
         <message>
             <source>Folders</source>
@@ -3334,6 +3345,14 @@ Pārvietot kontu uz augšu vai uz leju: Alt+Up, Alt+Down</translation>
             <source>More</source>
             <translation>Vairāk</translation>
         </message>
+        <message>
+            <source>Always move to Focused</source>
+            <translation>Vienmēr pārvietot uz Prioritārie</translation>
+        </message>
+        <message>
+            <source>Always move to Other</source>
+            <translation>Vienmēr pārvietot uz Citi</translation>
+        </message>
     </context>
     <context>
         <name>MessageList</name>
@@ -3658,6 +3677,14 @@ Pārvietot kontu uz augšu vai uz leju: Alt+Up, Alt+Down</translation>
         <message>
             <source>Archive</source>
             <translation>Archive</translation>
+        </message>
+        <message>
+            <source>Collapse conversation</source>
+            <translation>Sakļaut sarunu</translation>
+        </message>
+        <message>
+            <source>Expand conversation</source>
+            <translation>Izvērst sarunu</translation>
         </message>
     </context>
     <context>
@@ -5475,10 +5502,6 @@ tika izlasīts %4.</translation>
             <translation>Izkārtojums</translation>
         </message>
         <message>
-            <source>reading pane layout conversations density preview text size quick actions bottom undo send theme dark light appearance</source>
-            <translation>lasīšanas rūts izkārtojums sarunas blīvums priekšskatījuma teksta izmērs ātrās darbības apakšā atsaukt sūtīšanu motīvs tumšs gaišs izskats</translation>
-        </message>
-        <message>
             <source>Senders whose mail always or never goes to Junk email</source>
             <translation>Sūtītāji, kuru pasts vienmēr vai nekad nenonāk mapē Mēstules</translation>
         </message>
@@ -5633,6 +5656,14 @@ tika izlasīts %4.</translation>
         <message>
             <source>Back to the list</source>
             <translation>Atpakaļ uz sarakstu</translation>
+        </message>
+        <message>
+            <source>reading pane layout focused other conversations density preview text size quick actions bottom undo send theme dark light appearance</source>
+            <translation>lasīšanas rūts izkārtojums prioritārie citi sarunas blīvums priekšskatījums teksta lielums ātrās darbības apakšā atsaukt sūtīšanu motīvs tumšs gaišs izskats reading pane layout focused other conversations density preview text size quick actions bottom undo send theme dark light appearance</translation>
+        </message>
+        <message>
+            <source>Show Focused and Other in the Inbox</source>
+            <translation>Rādīt Prioritārie un Citi iesūtnē</translation>
         </message>
     </context>
     <context>
