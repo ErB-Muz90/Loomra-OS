@@ -1,5 +1,6 @@
 #include "foldermodel.h"
 
+#include "clouddrives.h"
 #include "drives.h"
 #include "fileops.h"
 #include "format.h"
@@ -862,7 +863,8 @@ void FolderModel::loadDetails()
     }
     QList<QPair<QUrl, QString>> files;
     for (const Entry &e : std::as_const(m_base)) {
-        if (e.isDir || !e.url.isLocalFile()) {
+        // A cloud file that is online only would be downloaded to read it.
+        if (e.isDir || !e.url.isLocalFile() || CloudDrives::instance()->onlineOnly(e.url.toLocalFile())) {
             continue;
         }
         const bool picture = e.mime.startsWith(QLatin1String("image/"));
@@ -1367,6 +1369,11 @@ FolderModel::Entry FolderModel::makeEntry(const KFileItem &item, const QString &
     const bool program = mime.inherits(QStringLiteral("application/x-msdownload")) || mime.inherits(QStringLiteral("application/vnd.appimage"))
         || mime.inherits(QStringLiteral("application/x-iso9660-appimage"));
     e.preview = !e.isDir && item.isLocalFile() && previewable(mime) && (program || e.sizeKey < 100LL * 1024 * 1024);
+    // Making a preview of an online-only cloud file would download all of
+    // it; its icon stands in until it is on this PC.
+    if (e.preview && CloudDrives::instance()->onlineOnly(item.localPath())) {
+        e.preview = false;
+    }
 
     if (isBin(m_url)) {
         const KIO::UDSEntry uds = item.entry();

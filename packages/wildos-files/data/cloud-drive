@@ -12,13 +12,17 @@
 #   connect <remote>   mount it now and at every sign-in
 #   disconnect <remote>  unmount it and leave it off; the account is kept
 #   remove <remote>    disconnect it and forget the account and its copies
+#   pin <path>...      Always keep on this device
+#   unpin <path>...    not always: the copies stay until rclone clears them
+#   free <path>...     Free up space: back to online only, unpinned
 #   mount <remote>     ExecStart of wildos-cloud@.service
 #   unmounted <remote> ExecStopPost of wildos-cloud@.service
+#   keep <remote>      wildos-cloud-keep@.service: downloads what is pinned
 #
 # Runs as the person, never as root. rclone keeps the account and its
 # tokens in its own config (~/.config/rclone/rclone.conf, mode 0600, which
 # rclone sets); nothing here copies them anywhere else. Files' list of cloud
-# drives (folder and name) is ~/.config/wildos-files/cloud-drives.json.
+# drives (folder, name and pins) is ~/.config/wildos-files/cloud-drives.json.
 #
 # Exit codes: 0 done, 2 not a valid request, 3 rclone is missing, 10 signing
 # in failed or was cancelled, 11 the drive could not be connected, 12 files
@@ -56,10 +60,12 @@ KINDS = {
 }
 
 # Opened files stay on this PC for 30 days after they were last used, as
-# Windows keeps them until Storage Sense frees space.
+# Windows keeps them until Storage Sense frees space; pinned files are kept
+# fresh by keep() so they never reach that age.
 CACHE_AGE = "720h"
 # The copies kept on this PC never take more than this share of the disk.
 CACHE_SHARE = 0.25
+KEEP_TOUCH_AFTER = 7 * 24 * 3600
 
 
 class Failure(Exception):
@@ -208,6 +214,17 @@ def dirty_count(remote, rel=""):
     return count
 
 
+def locate(path):
+    """The cloud drive a path is in, and the path inside it."""
+    path = os.path.normpath(os.path.abspath(path))
+    for d in read_list():
+        folder = d.get("folder", "")
+        if folder and (path == folder or path.startswith(folder.rstrip("/") + "/")):
+            rel = os.path.relpath(path, folder)
+            return d, "" if rel == "." else rel
+    raise Failure(BAD, "not in a cloud drive")
+
+
 def free_remote_name(base, taken):
     for n in range(1, 100):
         name = base if n == 1 else "%s%d" % (base, n)
@@ -345,7 +362,7 @@ def add(kind):
         folder = choose_folder(folder_name)
         os.makedirs(folder, mode=0o700, exist_ok=True)
         drives = read_list()
-        drives.append({"remote": remote, "kind": kind, "name": name, "folder": folder, "connected": True})
+        drives.append({"remote": remote, "kind": kind, "name": name, "folder": folder, "connected": True, "pins": []})
         write_list(drives)
     say(step="connecting", remote=remote, folder=folder, name=name)
     connect(remote)
@@ -389,6 +406,75 @@ def remove(remote):
         write_list([d for d in read_list() if d["remote"] != remote])
 
 
+def under(path, root):
+    return root == "" or path == root or path.startswith(root + "/")
+
+
+def pin(paths):
+    touched = set()
+    for path in paths:
+        drive, rel = locate(path)
+        remote = drive["remote"]
+
+        def add_pin(d, rel=rel):
+            pins = [p for p in d.get("pins", []) if isinstance(p, str) and not under(p, rel)]
+            if not any(under(rel, p) for p in pins):
+                pins.append(rel)
+            d["pins"] = sorted(pins)
+
+        update(remote, add_pin)
+        touched.add(remote)
+    for remote in touched:
+        systemctl("start", "--no-block", "wildos-cloud-keep@%s.service" % remote)
+
+
+def unpin(paths):
+    for path in paths:
+        drive, rel = locate(path)
+
+        def drop_pins(d, rel=rel):
+            d["pins"] = [p for p in d.get("pins", []) if isinstance(p, str) and not under(p, rel) and not under(rel, p)]
+
+        update(drive["remote"], drop_pins)
+
+
+def free(paths):
+    busy = 0
+    for path in paths:
+        drive, rel = locate(path)
+        remote = drive["remote"]
+
+        # Freeing a file in a pinned folder unpins the folder, as on
+        # Windows: the folder is no longer all on this PC.
+        def drop_pins(d, rel=rel):
+            d["pins"] = [p for p in d.get("pins", []) if isinstance(p, str) and not under(p, rel) and not under(rel, p)]
+
+        update(remote, drop_pins)
+        root = meta_path(remote, rel)
+        if os.path.isfile(root):
+            names = [rel]
+        else:
+            names = []
+            for folder, _, files in os.walk(root):
+                for name in files:
+                    names.append(os.path.relpath(os.path.join(folder, name), os.path.join(CACHE, "vfsMeta", remote)))
+        for name in names:
+            state = cached(remote, name)
+            if state and state["dirty"]:
+                busy += 1
+                continue
+            # rclone notices a copy removed from its cache and fetches the
+            # file again the next time it is opened.
+            for target in (data_path(remote, name), meta_path(remote, name)):
+                try:
+                    os.unlink(target)
+                except OSError:
+                    pass
+    say(busy=busy)
+    if busy:
+        raise Failure(UPLOADING, "files are still uploading")
+
+
 def cache_limit():
     try:
         st = os.statvfs(HOME)
@@ -430,6 +516,39 @@ def unmounted(remote):
         subprocess.run(["fusermount3", "-uz", folder], stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
 
 
+def keep_file(remote, folder, rel):
+    state = cached(remote, rel)
+    try:
+        with open(os.path.join(folder, rel), "rb") as f:
+            if state and state["full"]:
+                # Opening it is enough to count as used, so the copy is
+                # never old enough for rclone to clear.
+                if time.time() - state["atime"] > KEEP_TOUCH_AFTER:
+                    f.read(1)
+                return
+            while f.read(1 << 20):
+                pass
+    except OSError:
+        pass
+
+
+def keep(remote):
+    drive = find(remote)
+    folder = drive.get("folder", "")
+    pins = [p for p in drive.get("pins", []) if isinstance(p, str)]
+    if not pins or folder not in mount_points():
+        return
+    for rel in pins:
+        path = os.path.join(folder, rel)
+        if os.path.isfile(path):
+            keep_file(remote, folder, rel)
+            continue
+        for here, dirs, files in os.walk(path):
+            dirs.sort()
+            for name in sorted(files):
+                keep_file(remote, folder, os.path.relpath(os.path.join(here, name), folder))
+
+
 def main(argv):
     if len(argv) < 2:
         raise Failure(BAD, "usage")
@@ -437,9 +556,12 @@ def main(argv):
         raise Failure(BAD, "runs as the person, not as root")
     command, args = argv[1], argv[2:]
     one = {"add": add, "connect": connect, "disconnect": disconnect, "remove": remove,
-           "mount": mount, "unmounted": unmounted}
+           "mount": mount, "unmounted": unmounted, "keep": keep}
+    many = {"pin": pin, "unpin": unpin, "free": free}
     if command in one and len(args) == 1:
         one[command](args[0])
+    elif command in many and args:
+        many[command](args)
     else:
         raise Failure(BAD, "usage")
 

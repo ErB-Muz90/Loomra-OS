@@ -1,6 +1,8 @@
 [Unit]
 Description=Cloud drive %i
 Documentation=file:/usr/libexec/wildos/cloud-drive
+# Downloads what is pinned once the drive is up, and twice a day after.
+Wants=wildos-cloud-keep@%i.timer
 # A drive that cannot connect (offline at sign-in) tries again by itself,
 # less and less often, and at once when NetworkManager says a network is
 # up (see network-drives-dispatcher).

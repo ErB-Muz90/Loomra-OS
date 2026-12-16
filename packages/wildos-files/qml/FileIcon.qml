@@ -38,4 +38,11 @@ Item {
         smooth: true
         mipmap: true
     }
+
+    CloudBadge {
+        x: -Math.round(size / 6)
+        y: icon.size - size + Math.round(size / 6)
+        size: Math.min(20, Math.max(10, Math.round(icon.size * 0.45)))
+        url: icon.url
+    }
 }

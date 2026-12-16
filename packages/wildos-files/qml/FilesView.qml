@@ -916,6 +916,12 @@ Item {
                 entries.push({ text: qsTr("Open in safe box"), icon: "sandbox", run: () => FileOps.openInSafeBox(urls[0]) });
             }
         }
+        // Files On-Demand, as File Explorer offers it in OneDrive.
+        if (local && CloudDrives.inCloud(urls)) {
+            const pinned = CloudDrives.allPinned(urls);
+            entries.push({ text: qsTr("Always keep on this device"), icon: "cloud", checked: pinned, run: () => CloudDrives.keepOnDevice(urls, !pinned) });
+            entries.push({ text: qsTr("Free up space"), icon: "cloud", run: () => CloudDrives.freeUpSpace(urls) });
+        }
         if (local && FileOps.areArchives(urls)) {
             entries.push({ text: qsTr("Extract here"), icon: "zip", enabled: FileOps.canWriteIn(f.url), run: () => FileOps.extractHere(urls) });
         }

@@ -108,7 +108,8 @@ install(PROGRAMS data/network-drives-dispatcher DESTINATION lib/NetworkManager/d
 # Cloud drives (OneDrive, Google Drive, Dropbox) as folders in Home: the
 # helper Files runs as the person, and their per-person rclone mounts.
 install(PROGRAMS data/cloud-drive DESTINATION ${CMAKE_INSTALL_PREFIX}/libexec/wildos)
-install(FILES data/wildos-cloud@.service data/wildos-cloud-online.target DESTINATION lib/systemd/user)
+install(FILES data/wildos-cloud@.service data/wildos-cloud-keep@.service data/wildos-cloud-keep@.timer data/wildos-cloud-online.target
+        DESTINATION lib/systemd/user)
 # Advanced protection's rows for these two appear when their hooks exist;
 # Files itself reads the switches (src/protection.cpp).
 install(PROGRAMS data/advanced-protection/scrub_files data/advanced-protection/safebox DESTINATION lib/wildos/advanced-protection.d)
