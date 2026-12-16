@@ -23162,6 +23162,78 @@
             <source>Automatic gives Windows nothing on this PC. Choose "%1" instead.</source>
             <translation>自動ではこの PC で Windows に何も割り当てません。代わりに「%1」を選んでください。</translation>
         </message>
+        <message>
+            <source>Last app opened</source>
+            <translation>最後に開いたアプリ</translation>
+        </message>
+        <message>
+            <source>%1 opened in %2 s</source>
+            <translation>%1 は %2 秒で開きました</translation>
+        </message>
+        <message>
+            <source>%1 started, but Windows kept its window hidden</source>
+            <translation>%1 は起動しましたが、Windows がウィンドウを非表示のままにしました</translation>
+        </message>
+        <message>
+            <source>%1 didn't show a window</source>
+            <translation>%1 はウィンドウを表示しませんでした</translation>
+        </message>
+        <message>
+            <source>%1 closed before it opened</source>
+            <translation>%1 は開く前に閉じました</translation>
+        </message>
+        <message>
+            <source>The connection to Windows ended while %1 was opening</source>
+            <translation>%1 を開いている間に Windows との接続が切れました</translation>
+        </message>
+        <message>
+            <source>Opening %1 was cancelled</source>
+            <translation>%1 を開くのを取り消しました</translation>
+        </message>
+        <message>
+            <source>%1 didn't open</source>
+            <translation>%1 は開きませんでした</translation>
+        </message>
+        <message>
+            <source>Windows was off.</source>
+            <translation>Windows はオフでした。</translation>
+        </message>
+        <message>
+            <source>Windows was saved to disk.</source>
+            <translation>Windows はディスクに保存されていました。</translation>
+        </message>
+        <message>
+            <source>Windows was paused.</source>
+            <translation>Windows は一時停止中でした。</translation>
+        </message>
+        <message>
+            <source>Windows was already running.</source>
+            <translation>Windows はすでに実行中でした。</translation>
+        </message>
+        <message>
+            <source>Starting Windows</source>
+            <translation>Windows を起動しています</translation>
+        </message>
+        <message>
+            <source>Getting Windows ready</source>
+            <translation>Windows を準備しています</translation>
+        </message>
+        <message>
+            <source>Signing in</source>
+            <translation>サインインしています</translation>
+        </message>
+        <message>
+            <source>Opening %1</source>
+            <translation>%1 を開いています</translation>
+        </message>
+        <message>
+            <source>Almost ready</source>
+            <translation>まもなく完了</translation>
+        </message>
+        <message>
+            <source>%1 s</source>
+            <translation>%1 秒</translation>
+        </message>
     </context>
     <context>
         <name>WindowsPage</name>

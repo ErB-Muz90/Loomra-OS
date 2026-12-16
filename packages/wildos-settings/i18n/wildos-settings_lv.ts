@@ -23192,6 +23192,78 @@
             <source>Automatic gives Windows nothing on this PC. Choose "%1" instead.</source>
             <translation>Automātiski šajā datorā Windows neko nepiešķir. Tā vietā izvēlieties “%1”.</translation>
         </message>
+        <message>
+            <source>Last app opened</source>
+            <translation>Pēdējā atvērtā lietotne</translation>
+        </message>
+        <message>
+            <source>%1 opened in %2 s</source>
+            <translation>%1 atvērās %2 s laikā</translation>
+        </message>
+        <message>
+            <source>%1 started, but Windows kept its window hidden</source>
+            <translation>%1 tika palaista, bet Windows turēja tās logu paslēptu</translation>
+        </message>
+        <message>
+            <source>%1 didn't show a window</source>
+            <translation>%1 neparādīja nevienu logu</translation>
+        </message>
+        <message>
+            <source>%1 closed before it opened</source>
+            <translation>%1 aizvērās, pirms atvērās</translation>
+        </message>
+        <message>
+            <source>The connection to Windows ended while %1 was opening</source>
+            <translation>Savienojums ar Windows beidzās, kamēr %1 atvērās</translation>
+        </message>
+        <message>
+            <source>Opening %1 was cancelled</source>
+            <translation>%1 atvēršana tika atcelta</translation>
+        </message>
+        <message>
+            <source>%1 didn't open</source>
+            <translation>%1 neatvērās</translation>
+        </message>
+        <message>
+            <source>Windows was off.</source>
+            <translation>Windows bija izslēgta.</translation>
+        </message>
+        <message>
+            <source>Windows was saved to disk.</source>
+            <translation>Windows bija saglabāta diskā.</translation>
+        </message>
+        <message>
+            <source>Windows was paused.</source>
+            <translation>Windows bija pauzēta.</translation>
+        </message>
+        <message>
+            <source>Windows was already running.</source>
+            <translation>Windows jau darbojās.</translation>
+        </message>
+        <message>
+            <source>Starting Windows</source>
+            <translation>Notiek Windows startēšana</translation>
+        </message>
+        <message>
+            <source>Getting Windows ready</source>
+            <translation>Notiek Windows sagatavošana</translation>
+        </message>
+        <message>
+            <source>Signing in</source>
+            <translation>Notiek pierakstīšanās</translation>
+        </message>
+        <message>
+            <source>Opening %1</source>
+            <translation>Notiek %1 atvēršana</translation>
+        </message>
+        <message>
+            <source>Almost ready</source>
+            <translation>Gandrīz gatavs</translation>
+        </message>
+        <message>
+            <source>%1 s</source>
+            <translation>%1 s</translation>
+        </message>
     </context>
     <context>
         <name>WindowsPage</name>

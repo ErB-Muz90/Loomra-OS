@@ -23162,6 +23162,78 @@
             <source>Automatic gives Windows nothing on this PC. Choose "%1" instead.</source>
             <translation>Tự động không cấp gì cho Windows trên PC này. Hãy chọn "%1".</translation>
         </message>
+        <message>
+            <source>Last app opened</source>
+            <translation>Ứng dụng mở gần nhất</translation>
+        </message>
+        <message>
+            <source>%1 opened in %2 s</source>
+            <translation>%1 đã mở trong %2 giây</translation>
+        </message>
+        <message>
+            <source>%1 started, but Windows kept its window hidden</source>
+            <translation>%1 đã khởi động, nhưng Windows vẫn ẩn cửa sổ của nó</translation>
+        </message>
+        <message>
+            <source>%1 didn't show a window</source>
+            <translation>%1 không hiển thị cửa sổ nào</translation>
+        </message>
+        <message>
+            <source>%1 closed before it opened</source>
+            <translation>%1 đã đóng trước khi mở</translation>
+        </message>
+        <message>
+            <source>The connection to Windows ended while %1 was opening</source>
+            <translation>Kết nối với Windows đã kết thúc trong khi %1 đang mở</translation>
+        </message>
+        <message>
+            <source>Opening %1 was cancelled</source>
+            <translation>Đã hủy mở %1</translation>
+        </message>
+        <message>
+            <source>%1 didn't open</source>
+            <translation>%1 không mở</translation>
+        </message>
+        <message>
+            <source>Windows was off.</source>
+            <translation>Windows đã tắt.</translation>
+        </message>
+        <message>
+            <source>Windows was saved to disk.</source>
+            <translation>Windows đã được lưu vào ổ đĩa.</translation>
+        </message>
+        <message>
+            <source>Windows was paused.</source>
+            <translation>Windows đã tạm dừng.</translation>
+        </message>
+        <message>
+            <source>Windows was already running.</source>
+            <translation>Windows đã chạy sẵn.</translation>
+        </message>
+        <message>
+            <source>Starting Windows</source>
+            <translation>Đang khởi động Windows</translation>
+        </message>
+        <message>
+            <source>Getting Windows ready</source>
+            <translation>Đang chuẩn bị Windows</translation>
+        </message>
+        <message>
+            <source>Signing in</source>
+            <translation>Đang đăng nhập</translation>
+        </message>
+        <message>
+            <source>Opening %1</source>
+            <translation>Đang mở %1</translation>
+        </message>
+        <message>
+            <source>Almost ready</source>
+            <translation>Sắp xong</translation>
+        </message>
+        <message>
+            <source>%1 s</source>
+            <translation>%1 giây</translation>
+        </message>
     </context>
     <context>
         <name>WindowsPage</name>

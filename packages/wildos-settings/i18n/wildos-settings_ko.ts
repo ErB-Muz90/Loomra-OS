@@ -23162,6 +23162,78 @@
             <source>Automatic gives Windows nothing on this PC. Choose "%1" instead.</source>
             <translation>자동은 이 PC에서 Windows에 아무것도 주지 않습니다. 대신 "%1"을(를) 선택하세요.</translation>
         </message>
+        <message>
+            <source>Last app opened</source>
+            <translation>마지막으로 연 앱</translation>
+        </message>
+        <message>
+            <source>%1 opened in %2 s</source>
+            <translation>%1이(가) %2초 만에 열렸습니다</translation>
+        </message>
+        <message>
+            <source>%1 started, but Windows kept its window hidden</source>
+            <translation>%1이(가) 시작되었지만 Windows가 창을 숨긴 채로 두었습니다</translation>
+        </message>
+        <message>
+            <source>%1 didn't show a window</source>
+            <translation>%1이(가) 창을 표시하지 않았습니다</translation>
+        </message>
+        <message>
+            <source>%1 closed before it opened</source>
+            <translation>%1이(가) 열리기 전에 닫혔습니다</translation>
+        </message>
+        <message>
+            <source>The connection to Windows ended while %1 was opening</source>
+            <translation>%1을(를) 여는 동안 Windows와의 연결이 끊겼습니다</translation>
+        </message>
+        <message>
+            <source>Opening %1 was cancelled</source>
+            <translation>%1 열기가 취소되었습니다</translation>
+        </message>
+        <message>
+            <source>%1 didn't open</source>
+            <translation>%1이(가) 열리지 않았습니다</translation>
+        </message>
+        <message>
+            <source>Windows was off.</source>
+            <translation>Windows가 꺼져 있었습니다.</translation>
+        </message>
+        <message>
+            <source>Windows was saved to disk.</source>
+            <translation>Windows가 디스크에 저장되어 있었습니다.</translation>
+        </message>
+        <message>
+            <source>Windows was paused.</source>
+            <translation>Windows가 일시 중지되어 있었습니다.</translation>
+        </message>
+        <message>
+            <source>Windows was already running.</source>
+            <translation>Windows가 이미 실행 중이었습니다.</translation>
+        </message>
+        <message>
+            <source>Starting Windows</source>
+            <translation>Windows 시작 중</translation>
+        </message>
+        <message>
+            <source>Getting Windows ready</source>
+            <translation>Windows 준비 중</translation>
+        </message>
+        <message>
+            <source>Signing in</source>
+            <translation>로그인 중</translation>
+        </message>
+        <message>
+            <source>Opening %1</source>
+            <translation>%1 여는 중</translation>
+        </message>
+        <message>
+            <source>Almost ready</source>
+            <translation>거의 완료</translation>
+        </message>
+        <message>
+            <source>%1 s</source>
+            <translation>%1초</translation>
+        </message>
     </context>
     <context>
         <name>WindowsPage</name>

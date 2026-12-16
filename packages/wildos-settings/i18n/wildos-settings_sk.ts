@@ -23192,6 +23192,78 @@
             <source>Automatic gives Windows nothing on this PC. Choose "%1" instead.</source>
             <translation>Automaticky nedá Windowsu na tomto počítači nič. Vyberte namiesto toho „%1“.</translation>
         </message>
+        <message>
+            <source>Last app opened</source>
+            <translation>Naposledy otvorená aplikácia</translation>
+        </message>
+        <message>
+            <source>%1 opened in %2 s</source>
+            <translation>%1 sa otvorila za %2 s</translation>
+        </message>
+        <message>
+            <source>%1 started, but Windows kept its window hidden</source>
+            <translation>%1 sa spustila, ale Windows nechal jej okno skryté</translation>
+        </message>
+        <message>
+            <source>%1 didn't show a window</source>
+            <translation>%1 nezobrazila žiadne okno</translation>
+        </message>
+        <message>
+            <source>%1 closed before it opened</source>
+            <translation>%1 sa zatvorila skôr, ako sa otvorila</translation>
+        </message>
+        <message>
+            <source>The connection to Windows ended while %1 was opening</source>
+            <translation>Spojenie s Windows sa skončilo, kým sa %1 otvárala</translation>
+        </message>
+        <message>
+            <source>Opening %1 was cancelled</source>
+            <translation>Otváranie aplikácie %1 bolo zrušené</translation>
+        </message>
+        <message>
+            <source>%1 didn't open</source>
+            <translation>%1 sa neotvorila</translation>
+        </message>
+        <message>
+            <source>Windows was off.</source>
+            <translation>Windows bol vypnutý.</translation>
+        </message>
+        <message>
+            <source>Windows was saved to disk.</source>
+            <translation>Windows bol uložený na disk.</translation>
+        </message>
+        <message>
+            <source>Windows was paused.</source>
+            <translation>Windows bol pozastavený.</translation>
+        </message>
+        <message>
+            <source>Windows was already running.</source>
+            <translation>Windows už bežal.</translation>
+        </message>
+        <message>
+            <source>Starting Windows</source>
+            <translation>Spúšťanie Windows</translation>
+        </message>
+        <message>
+            <source>Getting Windows ready</source>
+            <translation>Príprava Windows</translation>
+        </message>
+        <message>
+            <source>Signing in</source>
+            <translation>Prihlasovanie</translation>
+        </message>
+        <message>
+            <source>Opening %1</source>
+            <translation>Otváranie aplikácie %1</translation>
+        </message>
+        <message>
+            <source>Almost ready</source>
+            <translation>Takmer hotovo</translation>
+        </message>
+        <message>
+            <source>%1 s</source>
+            <translation>%1 s</translation>
+        </message>
     </context>
     <context>
         <name>WindowsPage</name>

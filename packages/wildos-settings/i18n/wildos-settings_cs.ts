@@ -23192,6 +23192,78 @@
             <source>Automatic gives Windows nothing on this PC. Choose "%1" instead.</source>
             <translation>Automaticky nedá Windows na tomto počítači nic. Zvolte místo toho „%1“.</translation>
         </message>
+        <message>
+            <source>Last app opened</source>
+            <translation>Naposledy otevřená aplikace</translation>
+        </message>
+        <message>
+            <source>%1 opened in %2 s</source>
+            <translation>%1 se otevřela za %2 s</translation>
+        </message>
+        <message>
+            <source>%1 started, but Windows kept its window hidden</source>
+            <translation>%1 se spustila, ale Windows nechal její okno skryté</translation>
+        </message>
+        <message>
+            <source>%1 didn't show a window</source>
+            <translation>%1 nezobrazila žádné okno</translation>
+        </message>
+        <message>
+            <source>%1 closed before it opened</source>
+            <translation>%1 se zavřela dřív, než se otevřela</translation>
+        </message>
+        <message>
+            <source>The connection to Windows ended while %1 was opening</source>
+            <translation>Spojení s Windows skončilo, zatímco se %1 otevírala</translation>
+        </message>
+        <message>
+            <source>Opening %1 was cancelled</source>
+            <translation>Otevírání aplikace %1 bylo zrušeno</translation>
+        </message>
+        <message>
+            <source>%1 didn't open</source>
+            <translation>%1 se neotevřela</translation>
+        </message>
+        <message>
+            <source>Windows was off.</source>
+            <translation>Windows byl vypnutý.</translation>
+        </message>
+        <message>
+            <source>Windows was saved to disk.</source>
+            <translation>Windows byl uložený na disk.</translation>
+        </message>
+        <message>
+            <source>Windows was paused.</source>
+            <translation>Windows byl pozastavený.</translation>
+        </message>
+        <message>
+            <source>Windows was already running.</source>
+            <translation>Windows už běžel.</translation>
+        </message>
+        <message>
+            <source>Starting Windows</source>
+            <translation>Spouštění Windows</translation>
+        </message>
+        <message>
+            <source>Getting Windows ready</source>
+            <translation>Příprava Windows</translation>
+        </message>
+        <message>
+            <source>Signing in</source>
+            <translation>Přihlašování</translation>
+        </message>
+        <message>
+            <source>Opening %1</source>
+            <translation>Otevírání aplikace %1</translation>
+        </message>
+        <message>
+            <source>Almost ready</source>
+            <translation>Téměř hotovo</translation>
+        </message>
+        <message>
+            <source>%1 s</source>
+            <translation>%1 s</translation>
+        </message>
     </context>
     <context>
         <name>WindowsPage</name>

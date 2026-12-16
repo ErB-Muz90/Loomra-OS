@@ -23177,6 +23177,78 @@
             <source>Automatic gives Windows nothing on this PC. Choose "%1" instead.</source>
             <translation>Automatisch geeft Windows niets op deze pc. Kies in plaats daarvan "%1".</translation>
         </message>
+        <message>
+            <source>Last app opened</source>
+            <translation>Laatst geopende app</translation>
+        </message>
+        <message>
+            <source>%1 opened in %2 s</source>
+            <translation>%1 opende in %2 s</translation>
+        </message>
+        <message>
+            <source>%1 started, but Windows kept its window hidden</source>
+            <translation>%1 is gestart, maar Windows hield het venster verborgen</translation>
+        </message>
+        <message>
+            <source>%1 didn't show a window</source>
+            <translation>%1 heeft geen venster getoond</translation>
+        </message>
+        <message>
+            <source>%1 closed before it opened</source>
+            <translation>%1 sloot voordat het opende</translation>
+        </message>
+        <message>
+            <source>The connection to Windows ended while %1 was opening</source>
+            <translation>De verbinding met Windows werd verbroken terwijl %1 werd geopend</translation>
+        </message>
+        <message>
+            <source>Opening %1 was cancelled</source>
+            <translation>Het openen van %1 is geannuleerd</translation>
+        </message>
+        <message>
+            <source>%1 didn't open</source>
+            <translation>%1 is niet geopend</translation>
+        </message>
+        <message>
+            <source>Windows was off.</source>
+            <translation>Windows was uitgeschakeld.</translation>
+        </message>
+        <message>
+            <source>Windows was saved to disk.</source>
+            <translation>Windows was op schijf opgeslagen.</translation>
+        </message>
+        <message>
+            <source>Windows was paused.</source>
+            <translation>Windows was gepauzeerd.</translation>
+        </message>
+        <message>
+            <source>Windows was already running.</source>
+            <translation>Windows was al actief.</translation>
+        </message>
+        <message>
+            <source>Starting Windows</source>
+            <translation>Windows starten</translation>
+        </message>
+        <message>
+            <source>Getting Windows ready</source>
+            <translation>Windows voorbereiden</translation>
+        </message>
+        <message>
+            <source>Signing in</source>
+            <translation>Aanmelden</translation>
+        </message>
+        <message>
+            <source>Opening %1</source>
+            <translation>%1 openen</translation>
+        </message>
+        <message>
+            <source>Almost ready</source>
+            <translation>Bijna klaar</translation>
+        </message>
+        <message>
+            <source>%1 s</source>
+            <translation>%1 s</translation>
+        </message>
     </context>
     <context>
         <name>WindowsPage</name>

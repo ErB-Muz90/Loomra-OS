@@ -23177,6 +23177,78 @@
             <source>Automatic gives Windows nothing on this PC. Choose "%1" instead.</source>
             <translation>Automatiskt ger inte Windows något på den här datorn. Välj ”%1” i stället.</translation>
         </message>
+        <message>
+            <source>Last app opened</source>
+            <translation>Senast öppnade app</translation>
+        </message>
+        <message>
+            <source>%1 opened in %2 s</source>
+            <translation>%1 öppnades på %2 s</translation>
+        </message>
+        <message>
+            <source>%1 started, but Windows kept its window hidden</source>
+            <translation>%1 startade, men Windows höll fönstret dolt</translation>
+        </message>
+        <message>
+            <source>%1 didn't show a window</source>
+            <translation>%1 visade inget fönster</translation>
+        </message>
+        <message>
+            <source>%1 closed before it opened</source>
+            <translation>%1 stängdes innan den öppnades</translation>
+        </message>
+        <message>
+            <source>The connection to Windows ended while %1 was opening</source>
+            <translation>Anslutningen till Windows avslutades medan %1 öppnades</translation>
+        </message>
+        <message>
+            <source>Opening %1 was cancelled</source>
+            <translation>Öppnandet av %1 avbröts</translation>
+        </message>
+        <message>
+            <source>%1 didn't open</source>
+            <translation>%1 öppnades inte</translation>
+        </message>
+        <message>
+            <source>Windows was off.</source>
+            <translation>Windows var avstängt.</translation>
+        </message>
+        <message>
+            <source>Windows was saved to disk.</source>
+            <translation>Windows var sparat på disken.</translation>
+        </message>
+        <message>
+            <source>Windows was paused.</source>
+            <translation>Windows var pausat.</translation>
+        </message>
+        <message>
+            <source>Windows was already running.</source>
+            <translation>Windows körde redan.</translation>
+        </message>
+        <message>
+            <source>Starting Windows</source>
+            <translation>Startar Windows</translation>
+        </message>
+        <message>
+            <source>Getting Windows ready</source>
+            <translation>Förbereder Windows</translation>
+        </message>
+        <message>
+            <source>Signing in</source>
+            <translation>Loggar in</translation>
+        </message>
+        <message>
+            <source>Opening %1</source>
+            <translation>Öppnar %1</translation>
+        </message>
+        <message>
+            <source>Almost ready</source>
+            <translation>Nästan klart</translation>
+        </message>
+        <message>
+            <source>%1 s</source>
+            <translation>%1 s</translation>
+        </message>
     </context>
     <context>
         <name>WindowsPage</name>

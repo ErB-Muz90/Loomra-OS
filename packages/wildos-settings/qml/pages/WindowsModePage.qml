@@ -552,6 +552,82 @@ PageScroll {
         }
     }
 
+    // The last Windows app opened, how long it took to be on screen and
+    // where the time went (the agent's launch record, launchlog.summary).
+    UI.Expander {
+        id: lastLaunch
+        readonly property var launch: page.status.lastLaunchSummary || null
+        readonly property bool opened: launch !== null && launch.result === "visible"
+        Layout.fillWidth: true
+        visible: page.ready && launch !== null
+        iconName: "app-window"
+        title: qsTr("Last app opened")
+        description: {
+            if (!launch) {
+                return "";
+            }
+            const seconds = Number(launch.seconds || 0).toLocaleString(Qt.locale(), "f", 1);
+            if (opened) {
+                return qsTr("%1 opened in %2 s").arg(launch.app).arg(seconds);
+            }
+            switch (launch.reason) {
+            case "hidden": return qsTr("%1 started, but Windows kept its window hidden").arg(launch.app);
+            case "no_window": return qsTr("%1 didn't show a window").arg(launch.app);
+            case "closed": return qsTr("%1 closed before it opened").arg(launch.app);
+            case "connection_lost": return qsTr("The connection to Windows ended while %1 was opening").arg(launch.app);
+            case "cancelled": return qsTr("Opening %1 was cancelled").arg(launch.app);
+            default: return qsTr("%1 didn't open").arg(launch.app);
+            }
+        }
+
+        Column {
+            width: parent.width
+            spacing: 6
+
+            UI.Label {
+                width: parent.width
+                wrapMode: Text.Wrap
+                color: UI.Style.inkMuted
+                text: {
+                    switch (lastLaunch.launch ? lastLaunch.launch.from : "") {
+                    case "stopped": return qsTr("Windows was off.");
+                    case "saved": return qsTr("Windows was saved to disk.");
+                    case "paused": return qsTr("Windows was paused.");
+                    default: return qsTr("Windows was already running.");
+                    }
+                }
+            }
+
+            Repeater {
+                model: lastLaunch.launch ? lastLaunch.launch.stages || [] : []
+
+                RowLayout {
+                    required property var modelData
+                    width: parent.width
+
+                    UI.Label {
+                        Layout.fillWidth: true
+                        elide: Text.ElideRight
+                        text: {
+                            switch (modelData.stage) {
+                            case "starting": return qsTr("Starting Windows");
+                            case "preparing": return qsTr("Getting Windows ready");
+                            case "signing_in": return qsTr("Signing in");
+                            case "opening": return qsTr("Opening %1").arg(lastLaunch.launch.app);
+                            default: return qsTr("Almost ready");
+                            }
+                        }
+                    }
+
+                    UI.Label {
+                        color: UI.Style.inkMuted
+                        text: qsTr("%1 s").arg(Number(modelData.seconds).toLocaleString(Qt.locale(), "f", 1))
+                    }
+                }
+            }
+        }
+    }
+
     UI.Card {
         Layout.fillWidth: true
         visible: page.ready

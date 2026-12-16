@@ -23192,6 +23192,78 @@
             <source>Automatic gives Windows nothing on this PC. Choose "%1" instead.</source>
             <translation>Automatski ne daje ništa sustavu Windows na ovom računalu. Umjesto toga odaberite „%1”.</translation>
         </message>
+        <message>
+            <source>Last app opened</source>
+            <translation>Zadnja otvorena aplikacija</translation>
+        </message>
+        <message>
+            <source>%1 opened in %2 s</source>
+            <translation>%1 se otvorila za %2 s</translation>
+        </message>
+        <message>
+            <source>%1 started, but Windows kept its window hidden</source>
+            <translation>%1 se pokrenula, ali Windows je držao njezin prozor skrivenim</translation>
+        </message>
+        <message>
+            <source>%1 didn't show a window</source>
+            <translation>%1 nije prikazala prozor</translation>
+        </message>
+        <message>
+            <source>%1 closed before it opened</source>
+            <translation>%1 se zatvorila prije nego što se otvorila</translation>
+        </message>
+        <message>
+            <source>The connection to Windows ended while %1 was opening</source>
+            <translation>Veza sa sustavom Windows prekinula se dok se %1 otvarala</translation>
+        </message>
+        <message>
+            <source>Opening %1 was cancelled</source>
+            <translation>Otvaranje aplikacije %1 je otkazano</translation>
+        </message>
+        <message>
+            <source>%1 didn't open</source>
+            <translation>%1 se nije otvorila</translation>
+        </message>
+        <message>
+            <source>Windows was off.</source>
+            <translation>Windows je bio isključen.</translation>
+        </message>
+        <message>
+            <source>Windows was saved to disk.</source>
+            <translation>Windows je bio spremljen na disk.</translation>
+        </message>
+        <message>
+            <source>Windows was paused.</source>
+            <translation>Windows je bio pauziran.</translation>
+        </message>
+        <message>
+            <source>Windows was already running.</source>
+            <translation>Windows je već radio.</translation>
+        </message>
+        <message>
+            <source>Starting Windows</source>
+            <translation>Pokretanje sustava Windows</translation>
+        </message>
+        <message>
+            <source>Getting Windows ready</source>
+            <translation>Priprema sustava Windows</translation>
+        </message>
+        <message>
+            <source>Signing in</source>
+            <translation>Prijava</translation>
+        </message>
+        <message>
+            <source>Opening %1</source>
+            <translation>Otvaranje aplikacije %1</translation>
+        </message>
+        <message>
+            <source>Almost ready</source>
+            <translation>Gotovo spremno</translation>
+        </message>
+        <message>
+            <source>%1 s</source>
+            <translation>%1 s</translation>
+        </message>
     </context>
     <context>
         <name>WindowsPage</name>

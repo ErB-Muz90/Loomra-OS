@@ -23177,6 +23177,78 @@
             <source>Automatic gives Windows nothing on this PC. Choose "%1" instead.</source>
             <translation>Walang ibinibigay ang Awtomatiko sa Windows sa PC na ito. Piliin ang "%1" sa halip.</translation>
         </message>
+        <message>
+            <source>Last app opened</source>
+            <translation>Huling binuksang app</translation>
+        </message>
+        <message>
+            <source>%1 opened in %2 s</source>
+            <translation>Nabuksan ang %1 sa loob ng %2 s</translation>
+        </message>
+        <message>
+            <source>%1 started, but Windows kept its window hidden</source>
+            <translation>Nagsimula ang %1, pero itinago ng Windows ang window nito</translation>
+        </message>
+        <message>
+            <source>%1 didn't show a window</source>
+            <translation>Hindi nagpakita ng window ang %1</translation>
+        </message>
+        <message>
+            <source>%1 closed before it opened</source>
+            <translation>Nagsara ang %1 bago ito bumukas</translation>
+        </message>
+        <message>
+            <source>The connection to Windows ended while %1 was opening</source>
+            <translation>Natapos ang koneksyon sa Windows habang binubuksan ang %1</translation>
+        </message>
+        <message>
+            <source>Opening %1 was cancelled</source>
+            <translation>Kinansela ang pagbukas ng %1</translation>
+        </message>
+        <message>
+            <source>%1 didn't open</source>
+            <translation>Hindi bumukas ang %1</translation>
+        </message>
+        <message>
+            <source>Windows was off.</source>
+            <translation>Naka-off ang Windows.</translation>
+        </message>
+        <message>
+            <source>Windows was saved to disk.</source>
+            <translation>Naka-save sa disk ang Windows.</translation>
+        </message>
+        <message>
+            <source>Windows was paused.</source>
+            <translation>Naka-pause ang Windows.</translation>
+        </message>
+        <message>
+            <source>Windows was already running.</source>
+            <translation>Tumatakbo na ang Windows.</translation>
+        </message>
+        <message>
+            <source>Starting Windows</source>
+            <translation>Sinisimulan ang Windows</translation>
+        </message>
+        <message>
+            <source>Getting Windows ready</source>
+            <translation>Inihahanda ang Windows</translation>
+        </message>
+        <message>
+            <source>Signing in</source>
+            <translation>Nagsa-sign in</translation>
+        </message>
+        <message>
+            <source>Opening %1</source>
+            <translation>Binubuksan ang %1</translation>
+        </message>
+        <message>
+            <source>Almost ready</source>
+            <translation>Halos handa na</translation>
+        </message>
+        <message>
+            <source>%1 s</source>
+            <translation>%1 s</translation>
+        </message>
     </context>
     <context>
         <name>WindowsPage</name>

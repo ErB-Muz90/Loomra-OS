@@ -23177,6 +23177,78 @@
             <source>Automatic gives Windows nothing on this PC. Choose "%1" instead.</source>
             <translation>Автоматично не дава нищо на Windows на този компютър. Изберете „%1“.</translation>
         </message>
+        <message>
+            <source>Last app opened</source>
+            <translation>Последно отворено приложение</translation>
+        </message>
+        <message>
+            <source>%1 opened in %2 s</source>
+            <translation>%1 се отвори за %2 с</translation>
+        </message>
+        <message>
+            <source>%1 started, but Windows kept its window hidden</source>
+            <translation>%1 стартира, но Windows държеше прозореца му скрит</translation>
+        </message>
+        <message>
+            <source>%1 didn't show a window</source>
+            <translation>%1 не показа прозорец</translation>
+        </message>
+        <message>
+            <source>%1 closed before it opened</source>
+            <translation>%1 се затвори, преди да се отвори</translation>
+        </message>
+        <message>
+            <source>The connection to Windows ended while %1 was opening</source>
+            <translation>Връзката с Windows прекъсна, докато %1 се отваряше</translation>
+        </message>
+        <message>
+            <source>Opening %1 was cancelled</source>
+            <translation>Отварянето на %1 беше отменено</translation>
+        </message>
+        <message>
+            <source>%1 didn't open</source>
+            <translation>%1 не се отвори</translation>
+        </message>
+        <message>
+            <source>Windows was off.</source>
+            <translation>Windows беше изключен.</translation>
+        </message>
+        <message>
+            <source>Windows was saved to disk.</source>
+            <translation>Windows беше запазен на диска.</translation>
+        </message>
+        <message>
+            <source>Windows was paused.</source>
+            <translation>Windows беше на пауза.</translation>
+        </message>
+        <message>
+            <source>Windows was already running.</source>
+            <translation>Windows вече работеше.</translation>
+        </message>
+        <message>
+            <source>Starting Windows</source>
+            <translation>Стартиране на Windows</translation>
+        </message>
+        <message>
+            <source>Getting Windows ready</source>
+            <translation>Подготовка на Windows</translation>
+        </message>
+        <message>
+            <source>Signing in</source>
+            <translation>Влизане</translation>
+        </message>
+        <message>
+            <source>Opening %1</source>
+            <translation>Отваряне на %1</translation>
+        </message>
+        <message>
+            <source>Almost ready</source>
+            <translation>Почти готово</translation>
+        </message>
+        <message>
+            <source>%1 s</source>
+            <translation>%1 с</translation>
+        </message>
     </context>
     <context>
         <name>WindowsPage</name>

@@ -23177,6 +23177,78 @@
             <source>Automatic gives Windows nothing on this PC. Choose "%1" instead.</source>
             <translation>স্বয়ংক্রিয় এই পিসিতে Windows-কে কিছুই দেয় না। এর বদলে "%1" বেছে নিন।</translation>
         </message>
+        <message>
+            <source>Last app opened</source>
+            <translation>শেষ খোলা অ্যাপ</translation>
+        </message>
+        <message>
+            <source>%1 opened in %2 s</source>
+            <translation>%1 খুলেছে %2 সেকেন্ডে</translation>
+        </message>
+        <message>
+            <source>%1 started, but Windows kept its window hidden</source>
+            <translation>%1 চালু হয়েছে, কিন্তু Windows এর উইন্ডো লুকিয়ে রেখেছে</translation>
+        </message>
+        <message>
+            <source>%1 didn't show a window</source>
+            <translation>%1 কোনো উইন্ডো দেখায়নি</translation>
+        </message>
+        <message>
+            <source>%1 closed before it opened</source>
+            <translation>%1 খোলার আগেই বন্ধ হয়ে গেছে</translation>
+        </message>
+        <message>
+            <source>The connection to Windows ended while %1 was opening</source>
+            <translation>%1 খোলার সময় Windows-এর সাথে সংযোগ শেষ হয়ে গেছে</translation>
+        </message>
+        <message>
+            <source>Opening %1 was cancelled</source>
+            <translation>%1 খোলা বাতিল করা হয়েছে</translation>
+        </message>
+        <message>
+            <source>%1 didn't open</source>
+            <translation>%1 খোলেনি</translation>
+        </message>
+        <message>
+            <source>Windows was off.</source>
+            <translation>Windows বন্ধ ছিল।</translation>
+        </message>
+        <message>
+            <source>Windows was saved to disk.</source>
+            <translation>Windows ডিস্কে সংরক্ষিত ছিল।</translation>
+        </message>
+        <message>
+            <source>Windows was paused.</source>
+            <translation>Windows বিরতিতে ছিল।</translation>
+        </message>
+        <message>
+            <source>Windows was already running.</source>
+            <translation>Windows আগে থেকেই চলছিল।</translation>
+        </message>
+        <message>
+            <source>Starting Windows</source>
+            <translation>Windows চালু হচ্ছে</translation>
+        </message>
+        <message>
+            <source>Getting Windows ready</source>
+            <translation>Windows প্রস্তুত হচ্ছে</translation>
+        </message>
+        <message>
+            <source>Signing in</source>
+            <translation>সাইন ইন হচ্ছে</translation>
+        </message>
+        <message>
+            <source>Opening %1</source>
+            <translation>%1 খোলা হচ্ছে</translation>
+        </message>
+        <message>
+            <source>Almost ready</source>
+            <translation>প্রায় প্রস্তুত</translation>
+        </message>
+        <message>
+            <source>%1 s</source>
+            <translation>%1 সে</translation>
+        </message>
     </context>
     <context>
         <name>WindowsPage</name>

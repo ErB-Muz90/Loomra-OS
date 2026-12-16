@@ -23162,6 +23162,78 @@
             <source>Automatic gives Windows nothing on this PC. Choose "%1" instead.</source>
             <translation>“自动”不会在这台电脑上为 Windows 分配任何设备。请改选“%1”。</translation>
         </message>
+        <message>
+            <source>Last app opened</source>
+            <translation>上次打开的应用</translation>
+        </message>
+        <message>
+            <source>%1 opened in %2 s</source>
+            <translation>%1 在 %2 秒内打开</translation>
+        </message>
+        <message>
+            <source>%1 started, but Windows kept its window hidden</source>
+            <translation>%1 已启动，但 Windows 一直隐藏着它的窗口</translation>
+        </message>
+        <message>
+            <source>%1 didn't show a window</source>
+            <translation>%1 没有显示窗口</translation>
+        </message>
+        <message>
+            <source>%1 closed before it opened</source>
+            <translation>%1 在打开前就关闭了</translation>
+        </message>
+        <message>
+            <source>The connection to Windows ended while %1 was opening</source>
+            <translation>%1 打开时与 Windows 的连接断开了</translation>
+        </message>
+        <message>
+            <source>Opening %1 was cancelled</source>
+            <translation>已取消打开 %1</translation>
+        </message>
+        <message>
+            <source>%1 didn't open</source>
+            <translation>%1 没有打开</translation>
+        </message>
+        <message>
+            <source>Windows was off.</source>
+            <translation>Windows 当时处于关闭状态。</translation>
+        </message>
+        <message>
+            <source>Windows was saved to disk.</source>
+            <translation>Windows 当时已保存到磁盘。</translation>
+        </message>
+        <message>
+            <source>Windows was paused.</source>
+            <translation>Windows 当时已暂停。</translation>
+        </message>
+        <message>
+            <source>Windows was already running.</source>
+            <translation>Windows 当时已在运行。</translation>
+        </message>
+        <message>
+            <source>Starting Windows</source>
+            <translation>正在启动 Windows</translation>
+        </message>
+        <message>
+            <source>Getting Windows ready</source>
+            <translation>正在准备 Windows</translation>
+        </message>
+        <message>
+            <source>Signing in</source>
+            <translation>正在登录</translation>
+        </message>
+        <message>
+            <source>Opening %1</source>
+            <translation>正在打开 %1</translation>
+        </message>
+        <message>
+            <source>Almost ready</source>
+            <translation>即将就绪</translation>
+        </message>
+        <message>
+            <source>%1 s</source>
+            <translation>%1 秒</translation>
+        </message>
     </context>
     <context>
         <name>WindowsPage</name>

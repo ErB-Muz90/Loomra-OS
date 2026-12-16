@@ -23192,6 +23192,78 @@
             <source>Automatic gives Windows nothing on this PC. Choose "%1" instead.</source>
             <translation>Automatinis šiame kompiuteryje Windows nieko neskiria. Vietoj to pasirinkite „%1“.</translation>
         </message>
+        <message>
+            <source>Last app opened</source>
+            <translation>Paskutinė atidaryta programa</translation>
+        </message>
+        <message>
+            <source>%1 opened in %2 s</source>
+            <translation>%1 atsidarė per %2 s</translation>
+        </message>
+        <message>
+            <source>%1 started, but Windows kept its window hidden</source>
+            <translation>%1 pasileido, bet Windows laikė jos langą paslėptą</translation>
+        </message>
+        <message>
+            <source>%1 didn't show a window</source>
+            <translation>%1 nerodė jokio lango</translation>
+        </message>
+        <message>
+            <source>%1 closed before it opened</source>
+            <translation>%1 užsidarė dar neatsidariusi</translation>
+        </message>
+        <message>
+            <source>The connection to Windows ended while %1 was opening</source>
+            <translation>Ryšys su Windows nutrūko, kol %1 buvo atidaroma</translation>
+        </message>
+        <message>
+            <source>Opening %1 was cancelled</source>
+            <translation>%1 atidarymas atšauktas</translation>
+        </message>
+        <message>
+            <source>%1 didn't open</source>
+            <translation>%1 neatsidarė</translation>
+        </message>
+        <message>
+            <source>Windows was off.</source>
+            <translation>Windows buvo išjungta.</translation>
+        </message>
+        <message>
+            <source>Windows was saved to disk.</source>
+            <translation>Windows buvo įrašyta į diską.</translation>
+        </message>
+        <message>
+            <source>Windows was paused.</source>
+            <translation>Windows buvo pristabdyta.</translation>
+        </message>
+        <message>
+            <source>Windows was already running.</source>
+            <translation>Windows jau veikė.</translation>
+        </message>
+        <message>
+            <source>Starting Windows</source>
+            <translation>Paleidžiama Windows</translation>
+        </message>
+        <message>
+            <source>Getting Windows ready</source>
+            <translation>Ruošiama Windows</translation>
+        </message>
+        <message>
+            <source>Signing in</source>
+            <translation>Prisijungiama</translation>
+        </message>
+        <message>
+            <source>Opening %1</source>
+            <translation>Atidaroma %1</translation>
+        </message>
+        <message>
+            <source>Almost ready</source>
+            <translation>Beveik paruošta</translation>
+        </message>
+        <message>
+            <source>%1 s</source>
+            <translation>%1 s</translation>
+        </message>
     </context>
     <context>
         <name>WindowsPage</name>

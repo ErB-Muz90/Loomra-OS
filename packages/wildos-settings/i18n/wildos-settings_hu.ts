@@ -23162,6 +23162,78 @@
             <source>Automatic gives Windows nothing on this PC. Choose "%1" instead.</source>
             <translation>Az Automatikus ezen a gépen semmit sem ad a Windowsnak. Válassza helyette ezt: „%1”.</translation>
         </message>
+        <message>
+            <source>Last app opened</source>
+            <translation>Utoljára megnyitott alkalmazás</translation>
+        </message>
+        <message>
+            <source>%1 opened in %2 s</source>
+            <translation>%1 %2 mp alatt nyílt meg</translation>
+        </message>
+        <message>
+            <source>%1 started, but Windows kept its window hidden</source>
+            <translation>%1 elindult, de a Windows rejtve tartotta az ablakát</translation>
+        </message>
+        <message>
+            <source>%1 didn't show a window</source>
+            <translation>%1 nem jelenített meg ablakot</translation>
+        </message>
+        <message>
+            <source>%1 closed before it opened</source>
+            <translation>%1 bezárult, mielőtt megnyílt volna</translation>
+        </message>
+        <message>
+            <source>The connection to Windows ended while %1 was opening</source>
+            <translation>A kapcsolat a Windowszal megszakadt, miközben %1 megnyílt</translation>
+        </message>
+        <message>
+            <source>Opening %1 was cancelled</source>
+            <translation>%1 megnyitása megszakítva</translation>
+        </message>
+        <message>
+            <source>%1 didn't open</source>
+            <translation>%1 nem nyílt meg</translation>
+        </message>
+        <message>
+            <source>Windows was off.</source>
+            <translation>A Windows ki volt kapcsolva.</translation>
+        </message>
+        <message>
+            <source>Windows was saved to disk.</source>
+            <translation>A Windows lemezre volt mentve.</translation>
+        </message>
+        <message>
+            <source>Windows was paused.</source>
+            <translation>A Windows szüneteltetve volt.</translation>
+        </message>
+        <message>
+            <source>Windows was already running.</source>
+            <translation>A Windows már futott.</translation>
+        </message>
+        <message>
+            <source>Starting Windows</source>
+            <translation>A Windows indítása</translation>
+        </message>
+        <message>
+            <source>Getting Windows ready</source>
+            <translation>A Windows előkészítése</translation>
+        </message>
+        <message>
+            <source>Signing in</source>
+            <translation>Bejelentkezés</translation>
+        </message>
+        <message>
+            <source>Opening %1</source>
+            <translation>%1 megnyitása</translation>
+        </message>
+        <message>
+            <source>Almost ready</source>
+            <translation>Majdnem kész</translation>
+        </message>
+        <message>
+            <source>%1 s</source>
+            <translation>%1 mp</translation>
+        </message>
     </context>
     <context>
         <name>WindowsPage</name>

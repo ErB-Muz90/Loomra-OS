@@ -23177,6 +23177,78 @@
             <source>Automatic gives Windows nothing on this PC. Choose "%1" instead.</source>
             <translation>தானியங்கி இந்த கணினியில் Windows-க்கு எதையும் தராது. அதற்குப் பதிலாக "%1" என்பதைத் தேர்வுசெய்யவும்.</translation>
         </message>
+        <message>
+            <source>Last app opened</source>
+            <translation>கடைசியாகத் திறந்த ஆப்ஸ்</translation>
+        </message>
+        <message>
+            <source>%1 opened in %2 s</source>
+            <translation>%1 %2 வி-இல் திறந்தது</translation>
+        </message>
+        <message>
+            <source>%1 started, but Windows kept its window hidden</source>
+            <translation>%1 தொடங்கியது, ஆனால் Windows அதன் சாளரத்தை மறைத்தே வைத்திருந்தது</translation>
+        </message>
+        <message>
+            <source>%1 didn't show a window</source>
+            <translation>%1 எந்தச் சாளரத்தையும் காட்டவில்லை</translation>
+        </message>
+        <message>
+            <source>%1 closed before it opened</source>
+            <translation>%1 திறப்பதற்கு முன்பே மூடப்பட்டது</translation>
+        </message>
+        <message>
+            <source>The connection to Windows ended while %1 was opening</source>
+            <translation>%1 திறக்கும்போது Windows உடனான இணைப்பு முடிந்தது</translation>
+        </message>
+        <message>
+            <source>Opening %1 was cancelled</source>
+            <translation>%1 ஐத் திறப்பது ரத்துசெய்யப்பட்டது</translation>
+        </message>
+        <message>
+            <source>%1 didn't open</source>
+            <translation>%1 திறக்கவில்லை</translation>
+        </message>
+        <message>
+            <source>Windows was off.</source>
+            <translation>Windows அணைக்கப்பட்டிருந்தது.</translation>
+        </message>
+        <message>
+            <source>Windows was saved to disk.</source>
+            <translation>Windows வட்டில் சேமிக்கப்பட்டிருந்தது.</translation>
+        </message>
+        <message>
+            <source>Windows was paused.</source>
+            <translation>Windows இடைநிறுத்தப்பட்டிருந்தது.</translation>
+        </message>
+        <message>
+            <source>Windows was already running.</source>
+            <translation>Windows ஏற்கெனவே இயங்கிக்கொண்டிருந்தது.</translation>
+        </message>
+        <message>
+            <source>Starting Windows</source>
+            <translation>Windows தொடங்குகிறது</translation>
+        </message>
+        <message>
+            <source>Getting Windows ready</source>
+            <translation>Windows தயாராகிறது</translation>
+        </message>
+        <message>
+            <source>Signing in</source>
+            <translation>உள்நுழைகிறது</translation>
+        </message>
+        <message>
+            <source>Opening %1</source>
+            <translation>%1 திறக்கிறது</translation>
+        </message>
+        <message>
+            <source>Almost ready</source>
+            <translation>கிட்டத்தட்டத் தயார்</translation>
+        </message>
+        <message>
+            <source>%1 s</source>
+            <translation>%1 வி</translation>
+        </message>
     </context>
     <context>
         <name>WindowsPage</name>

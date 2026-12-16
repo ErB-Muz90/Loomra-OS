@@ -23177,6 +23177,78 @@
             <source>Automatic gives Windows nothing on this PC. Choose "%1" instead.</source>
             <translation>स्वयंचलित या पीसीवर Windows ला काहीही देत नाही. त्याऐवजी "%1" निवडा.</translation>
         </message>
+        <message>
+            <source>Last app opened</source>
+            <translation>शेवटचे उघडलेले ॲप</translation>
+        </message>
+        <message>
+            <source>%1 opened in %2 s</source>
+            <translation>%1 %2 सेकंदांत उघडले</translation>
+        </message>
+        <message>
+            <source>%1 started, but Windows kept its window hidden</source>
+            <translation>%1 सुरू झाले, पण Windows ने त्याची विंडो लपवून ठेवली</translation>
+        </message>
+        <message>
+            <source>%1 didn't show a window</source>
+            <translation>%1 ने कोणतीही विंडो दाखवली नाही</translation>
+        </message>
+        <message>
+            <source>%1 closed before it opened</source>
+            <translation>%1 उघडण्यापूर्वीच बंद झाले</translation>
+        </message>
+        <message>
+            <source>The connection to Windows ended while %1 was opening</source>
+            <translation>%1 उघडत असताना Windows शी कनेक्शन संपले</translation>
+        </message>
+        <message>
+            <source>Opening %1 was cancelled</source>
+            <translation>%1 उघडणे रद्द केले</translation>
+        </message>
+        <message>
+            <source>%1 didn't open</source>
+            <translation>%1 उघडले नाही</translation>
+        </message>
+        <message>
+            <source>Windows was off.</source>
+            <translation>Windows बंद होते.</translation>
+        </message>
+        <message>
+            <source>Windows was saved to disk.</source>
+            <translation>Windows डिस्कवर सेव्ह केलेले होते.</translation>
+        </message>
+        <message>
+            <source>Windows was paused.</source>
+            <translation>Windows थांबवलेले होते.</translation>
+        </message>
+        <message>
+            <source>Windows was already running.</source>
+            <translation>Windows आधीच चालू होते.</translation>
+        </message>
+        <message>
+            <source>Starting Windows</source>
+            <translation>Windows सुरू होत आहे</translation>
+        </message>
+        <message>
+            <source>Getting Windows ready</source>
+            <translation>Windows तयार होत आहे</translation>
+        </message>
+        <message>
+            <source>Signing in</source>
+            <translation>साइन इन होत आहे</translation>
+        </message>
+        <message>
+            <source>Opening %1</source>
+            <translation>%1 उघडत आहे</translation>
+        </message>
+        <message>
+            <source>Almost ready</source>
+            <translation>जवळजवळ तयार</translation>
+        </message>
+        <message>
+            <source>%1 s</source>
+            <translation>%1 से</translation>
+        </message>
     </context>
     <context>
         <name>WindowsPage</name>

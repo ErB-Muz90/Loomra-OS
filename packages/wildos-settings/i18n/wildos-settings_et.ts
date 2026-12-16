@@ -23177,6 +23177,78 @@
             <source>Automatic gives Windows nothing on this PC. Choose "%1" instead.</source>
             <translation>Automaatne ei anna selles arvutis Windowsile midagi. Valige selle asemel „%1“.</translation>
         </message>
+        <message>
+            <source>Last app opened</source>
+            <translation>Viimati avatud rakendus</translation>
+        </message>
+        <message>
+            <source>%1 opened in %2 s</source>
+            <translation>%1 avanes %2 s-ga</translation>
+        </message>
+        <message>
+            <source>%1 started, but Windows kept its window hidden</source>
+            <translation>%1 käivitus, kuid Windows hoidis selle akna peidus</translation>
+        </message>
+        <message>
+            <source>%1 didn't show a window</source>
+            <translation>%1 ei näidanud ühtegi akent</translation>
+        </message>
+        <message>
+            <source>%1 closed before it opened</source>
+            <translation>%1 sulgus enne avanemist</translation>
+        </message>
+        <message>
+            <source>The connection to Windows ended while %1 was opening</source>
+            <translation>Ühendus Windowsiga katkes, kui %1 avanes</translation>
+        </message>
+        <message>
+            <source>Opening %1 was cancelled</source>
+            <translation>Rakenduse %1 avamine tühistati</translation>
+        </message>
+        <message>
+            <source>%1 didn't open</source>
+            <translation>%1 ei avanenud</translation>
+        </message>
+        <message>
+            <source>Windows was off.</source>
+            <translation>Windows oli välja lülitatud.</translation>
+        </message>
+        <message>
+            <source>Windows was saved to disk.</source>
+            <translation>Windows oli kettale salvestatud.</translation>
+        </message>
+        <message>
+            <source>Windows was paused.</source>
+            <translation>Windows oli peatatud.</translation>
+        </message>
+        <message>
+            <source>Windows was already running.</source>
+            <translation>Windows juba töötas.</translation>
+        </message>
+        <message>
+            <source>Starting Windows</source>
+            <translation>Windowsi käivitamine</translation>
+        </message>
+        <message>
+            <source>Getting Windows ready</source>
+            <translation>Windowsi ettevalmistamine</translation>
+        </message>
+        <message>
+            <source>Signing in</source>
+            <translation>Sisselogimine</translation>
+        </message>
+        <message>
+            <source>Opening %1</source>
+            <translation>Rakenduse %1 avamine</translation>
+        </message>
+        <message>
+            <source>Almost ready</source>
+            <translation>Peaaegu valmis</translation>
+        </message>
+        <message>
+            <source>%1 s</source>
+            <translation>%1 s</translation>
+        </message>
     </context>
     <context>
         <name>WindowsPage</name>

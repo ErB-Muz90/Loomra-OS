@@ -23177,6 +23177,78 @@
             <source>Automatic gives Windows nothing on this PC. Choose "%1" instead.</source>
             <translation>Automaattinen ei anna Windowsille mitään tässä tietokoneessa. Valitse sen sijaan ”%1”.</translation>
         </message>
+        <message>
+            <source>Last app opened</source>
+            <translation>Viimeksi avattu sovellus</translation>
+        </message>
+        <message>
+            <source>%1 opened in %2 s</source>
+            <translation>%1 avautui %2 sekunnissa</translation>
+        </message>
+        <message>
+            <source>%1 started, but Windows kept its window hidden</source>
+            <translation>%1 käynnistyi, mutta Windows piti sen ikkunan piilossa</translation>
+        </message>
+        <message>
+            <source>%1 didn't show a window</source>
+            <translation>%1 ei näyttänyt ikkunaa</translation>
+        </message>
+        <message>
+            <source>%1 closed before it opened</source>
+            <translation>%1 sulkeutui ennen kuin se avautui</translation>
+        </message>
+        <message>
+            <source>The connection to Windows ended while %1 was opening</source>
+            <translation>Yhteys Windowsiin päättyi, kun %1 oli avautumassa</translation>
+        </message>
+        <message>
+            <source>Opening %1 was cancelled</source>
+            <translation>Sovelluksen %1 avaaminen peruttiin</translation>
+        </message>
+        <message>
+            <source>%1 didn't open</source>
+            <translation>%1 ei avautunut</translation>
+        </message>
+        <message>
+            <source>Windows was off.</source>
+            <translation>Windows oli sammutettuna.</translation>
+        </message>
+        <message>
+            <source>Windows was saved to disk.</source>
+            <translation>Windows oli tallennettu levylle.</translation>
+        </message>
+        <message>
+            <source>Windows was paused.</source>
+            <translation>Windows oli keskeytettynä.</translation>
+        </message>
+        <message>
+            <source>Windows was already running.</source>
+            <translation>Windows oli jo käynnissä.</translation>
+        </message>
+        <message>
+            <source>Starting Windows</source>
+            <translation>Käynnistetään Windowsia</translation>
+        </message>
+        <message>
+            <source>Getting Windows ready</source>
+            <translation>Valmistellaan Windowsia</translation>
+        </message>
+        <message>
+            <source>Signing in</source>
+            <translation>Kirjaudutaan sisään</translation>
+        </message>
+        <message>
+            <source>Opening %1</source>
+            <translation>Avataan sovellusta %1</translation>
+        </message>
+        <message>
+            <source>Almost ready</source>
+            <translation>Melkein valmis</translation>
+        </message>
+        <message>
+            <source>%1 s</source>
+            <translation>%1 s</translation>
+        </message>
     </context>
     <context>
         <name>WindowsPage</name>

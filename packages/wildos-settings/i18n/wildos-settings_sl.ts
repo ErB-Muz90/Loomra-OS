@@ -23207,6 +23207,78 @@
             <source>Automatic gives Windows nothing on this PC. Choose "%1" instead.</source>
             <translation>Samodejno na tem računalniku sistemu Windows ne da ničesar. Namesto tega izberite »%1«.</translation>
         </message>
+        <message>
+            <source>Last app opened</source>
+            <translation>Nazadnje odprta aplikacija</translation>
+        </message>
+        <message>
+            <source>%1 opened in %2 s</source>
+            <translation>%1 se je odprla v %2 s</translation>
+        </message>
+        <message>
+            <source>%1 started, but Windows kept its window hidden</source>
+            <translation>%1 se je zagnala, vendar je Windows njeno okno ohranil skrito</translation>
+        </message>
+        <message>
+            <source>%1 didn't show a window</source>
+            <translation>%1 ni prikazala nobenega okna</translation>
+        </message>
+        <message>
+            <source>%1 closed before it opened</source>
+            <translation>%1 se je zaprla, preden se je odprla</translation>
+        </message>
+        <message>
+            <source>The connection to Windows ended while %1 was opening</source>
+            <translation>Povezava z Windows se je prekinila, medtem ko se je %1 odpirala</translation>
+        </message>
+        <message>
+            <source>Opening %1 was cancelled</source>
+            <translation>Odpiranje aplikacije %1 je bilo preklicano</translation>
+        </message>
+        <message>
+            <source>%1 didn't open</source>
+            <translation>%1 se ni odprla</translation>
+        </message>
+        <message>
+            <source>Windows was off.</source>
+            <translation>Windows je bil izklopljen.</translation>
+        </message>
+        <message>
+            <source>Windows was saved to disk.</source>
+            <translation>Windows je bil shranjen na disk.</translation>
+        </message>
+        <message>
+            <source>Windows was paused.</source>
+            <translation>Windows je bil začasno ustavljen.</translation>
+        </message>
+        <message>
+            <source>Windows was already running.</source>
+            <translation>Windows je že deloval.</translation>
+        </message>
+        <message>
+            <source>Starting Windows</source>
+            <translation>Zaganjanje sistema Windows</translation>
+        </message>
+        <message>
+            <source>Getting Windows ready</source>
+            <translation>Pripravljanje sistema Windows</translation>
+        </message>
+        <message>
+            <source>Signing in</source>
+            <translation>Prijavljanje</translation>
+        </message>
+        <message>
+            <source>Opening %1</source>
+            <translation>Odpiranje aplikacije %1</translation>
+        </message>
+        <message>
+            <source>Almost ready</source>
+            <translation>Skoraj pripravljeno</translation>
+        </message>
+        <message>
+            <source>%1 s</source>
+            <translation>%1 s</translation>
+        </message>
     </context>
     <context>
         <name>WindowsPage</name>

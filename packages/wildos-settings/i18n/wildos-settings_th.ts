@@ -23162,6 +23162,78 @@
             <source>Automatic gives Windows nothing on this PC. Choose "%1" instead.</source>
             <translation>อัตโนมัติจะไม่ให้อะไรกับ Windows บนพีซีเครื่องนี้ ให้เลือก "%1" แทน</translation>
         </message>
+        <message>
+            <source>Last app opened</source>
+            <translation>แอปที่เปิดล่าสุด</translation>
+        </message>
+        <message>
+            <source>%1 opened in %2 s</source>
+            <translation>%1 เปิดใน %2 วิ</translation>
+        </message>
+        <message>
+            <source>%1 started, but Windows kept its window hidden</source>
+            <translation>%1 เริ่มทำงานแล้ว แต่ Windows ซ่อนหน้าต่างไว้</translation>
+        </message>
+        <message>
+            <source>%1 didn't show a window</source>
+            <translation>%1 ไม่ได้แสดงหน้าต่าง</translation>
+        </message>
+        <message>
+            <source>%1 closed before it opened</source>
+            <translation>%1 ปิดไปก่อนที่จะเปิดขึ้น</translation>
+        </message>
+        <message>
+            <source>The connection to Windows ended while %1 was opening</source>
+            <translation>การเชื่อมต่อกับ Windows สิ้นสุดลงขณะกำลังเปิด %1</translation>
+        </message>
+        <message>
+            <source>Opening %1 was cancelled</source>
+            <translation>ยกเลิกการเปิด %1 แล้ว</translation>
+        </message>
+        <message>
+            <source>%1 didn't open</source>
+            <translation>%1 ไม่ได้เปิดขึ้น</translation>
+        </message>
+        <message>
+            <source>Windows was off.</source>
+            <translation>Windows ปิดอยู่</translation>
+        </message>
+        <message>
+            <source>Windows was saved to disk.</source>
+            <translation>Windows ถูกบันทึกไว้ในดิสก์</translation>
+        </message>
+        <message>
+            <source>Windows was paused.</source>
+            <translation>Windows หยุดชั่วคราวอยู่</translation>
+        </message>
+        <message>
+            <source>Windows was already running.</source>
+            <translation>Windows ทำงานอยู่แล้ว</translation>
+        </message>
+        <message>
+            <source>Starting Windows</source>
+            <translation>กำลังเริ่ม Windows</translation>
+        </message>
+        <message>
+            <source>Getting Windows ready</source>
+            <translation>กำลังเตรียม Windows</translation>
+        </message>
+        <message>
+            <source>Signing in</source>
+            <translation>กำลังลงชื่อเข้าใช้</translation>
+        </message>
+        <message>
+            <source>Opening %1</source>
+            <translation>กำลังเปิด %1</translation>
+        </message>
+        <message>
+            <source>Almost ready</source>
+            <translation>เกือบพร้อมแล้ว</translation>
+        </message>
+        <message>
+            <source>%1 s</source>
+            <translation>%1 วิ</translation>
+        </message>
     </context>
     <context>
         <name>WindowsPage</name>

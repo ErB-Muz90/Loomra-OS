@@ -23177,6 +23177,78 @@
             <source>Automatic gives Windows nothing on this PC. Choose "%1" instead.</source>
             <translation>ఆటోమేటిక్ ఈ PCలో Windowsకు ఏమీ ఇవ్వదు. బదులుగా "%1" ఎంచుకోండి.</translation>
         </message>
+        <message>
+            <source>Last app opened</source>
+            <translation>చివరిగా తెరిచిన యాప్</translation>
+        </message>
+        <message>
+            <source>%1 opened in %2 s</source>
+            <translation>%1 %2 సెకన్లలో తెరుచుకుంది</translation>
+        </message>
+        <message>
+            <source>%1 started, but Windows kept its window hidden</source>
+            <translation>%1 ప్రారంభమైంది, కానీ Windows దాని విండోను దాచి ఉంచింది</translation>
+        </message>
+        <message>
+            <source>%1 didn't show a window</source>
+            <translation>%1 ఏ విండోనూ చూపలేదు</translation>
+        </message>
+        <message>
+            <source>%1 closed before it opened</source>
+            <translation>%1 తెరుచుకోక ముందే మూసుకుపోయింది</translation>
+        </message>
+        <message>
+            <source>The connection to Windows ended while %1 was opening</source>
+            <translation>%1 తెరుచుకుంటున్నప్పుడు Windows తో కనెక్షన్ ముగిసింది</translation>
+        </message>
+        <message>
+            <source>Opening %1 was cancelled</source>
+            <translation>%1 ను తెరవడం రద్దు చేయబడింది</translation>
+        </message>
+        <message>
+            <source>%1 didn't open</source>
+            <translation>%1 తెరుచుకోలేదు</translation>
+        </message>
+        <message>
+            <source>Windows was off.</source>
+            <translation>Windows ఆఫ్‌లో ఉంది.</translation>
+        </message>
+        <message>
+            <source>Windows was saved to disk.</source>
+            <translation>Windows డిస్క్‌లో సేవ్ చేయబడి ఉంది.</translation>
+        </message>
+        <message>
+            <source>Windows was paused.</source>
+            <translation>Windows పాజ్‌లో ఉంది.</translation>
+        </message>
+        <message>
+            <source>Windows was already running.</source>
+            <translation>Windows ఇప్పటికే రన్ అవుతోంది.</translation>
+        </message>
+        <message>
+            <source>Starting Windows</source>
+            <translation>Windows ప్రారంభమవుతోంది</translation>
+        </message>
+        <message>
+            <source>Getting Windows ready</source>
+            <translation>Windows సిద్ధమవుతోంది</translation>
+        </message>
+        <message>
+            <source>Signing in</source>
+            <translation>సైన్ ఇన్ అవుతోంది</translation>
+        </message>
+        <message>
+            <source>Opening %1</source>
+            <translation>%1 తెరుచుకుంటోంది</translation>
+        </message>
+        <message>
+            <source>Almost ready</source>
+            <translation>దాదాపు సిద్ధం</translation>
+        </message>
+        <message>
+            <source>%1 s</source>
+            <translation>%1 సె</translation>
+        </message>
     </context>
     <context>
         <name>WindowsPage</name>

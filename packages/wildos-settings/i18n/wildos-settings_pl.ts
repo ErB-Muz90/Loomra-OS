@@ -23192,6 +23192,78 @@
             <source>Automatic gives Windows nothing on this PC. Choose "%1" instead.</source>
             <translation>Automatycznie nie daje systemowi Windows niczego na tym komputerze. Wybierz zamiast tego „%1”.</translation>
         </message>
+        <message>
+            <source>Last app opened</source>
+            <translation>Ostatnio otwarta aplikacja</translation>
+        </message>
+        <message>
+            <source>%1 opened in %2 s</source>
+            <translation>%1 otworzyła się w %2 s</translation>
+        </message>
+        <message>
+            <source>%1 started, but Windows kept its window hidden</source>
+            <translation>%1 uruchomiła się, ale Windows ukrywał jej okno</translation>
+        </message>
+        <message>
+            <source>%1 didn't show a window</source>
+            <translation>%1 nie pokazała żadnego okna</translation>
+        </message>
+        <message>
+            <source>%1 closed before it opened</source>
+            <translation>%1 zamknęła się, zanim się otworzyła</translation>
+        </message>
+        <message>
+            <source>The connection to Windows ended while %1 was opening</source>
+            <translation>Połączenie z Windows zostało przerwane podczas otwierania %1</translation>
+        </message>
+        <message>
+            <source>Opening %1 was cancelled</source>
+            <translation>Otwieranie %1 zostało anulowane</translation>
+        </message>
+        <message>
+            <source>%1 didn't open</source>
+            <translation>%1 się nie otworzyła</translation>
+        </message>
+        <message>
+            <source>Windows was off.</source>
+            <translation>Windows był wyłączony.</translation>
+        </message>
+        <message>
+            <source>Windows was saved to disk.</source>
+            <translation>Windows był zapisany na dysku.</translation>
+        </message>
+        <message>
+            <source>Windows was paused.</source>
+            <translation>Windows był wstrzymany.</translation>
+        </message>
+        <message>
+            <source>Windows was already running.</source>
+            <translation>Windows już działał.</translation>
+        </message>
+        <message>
+            <source>Starting Windows</source>
+            <translation>Uruchamianie Windows</translation>
+        </message>
+        <message>
+            <source>Getting Windows ready</source>
+            <translation>Przygotowywanie Windows</translation>
+        </message>
+        <message>
+            <source>Signing in</source>
+            <translation>Logowanie</translation>
+        </message>
+        <message>
+            <source>Opening %1</source>
+            <translation>Otwieranie %1</translation>
+        </message>
+        <message>
+            <source>Almost ready</source>
+            <translation>Prawie gotowe</translation>
+        </message>
+        <message>
+            <source>%1 s</source>
+            <translation>%1 s</translation>
+        </message>
     </context>
     <context>
         <name>WindowsPage</name>

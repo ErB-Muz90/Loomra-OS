@@ -23177,6 +23177,78 @@
             <source>Automatic gives Windows nothing on this PC. Choose "%1" instead.</source>
             <translation>Automàtic no dona res a Windows en aquest PC. Trieu «%1» en el seu lloc.</translation>
         </message>
+        <message>
+            <source>Last app opened</source>
+            <translation>Última aplicació oberta</translation>
+        </message>
+        <message>
+            <source>%1 opened in %2 s</source>
+            <translation>%1 s'ha obert en %2 s</translation>
+        </message>
+        <message>
+            <source>%1 started, but Windows kept its window hidden</source>
+            <translation>%1 s'ha iniciat, però Windows ha mantingut la seva finestra amagada</translation>
+        </message>
+        <message>
+            <source>%1 didn't show a window</source>
+            <translation>%1 no ha mostrat cap finestra</translation>
+        </message>
+        <message>
+            <source>%1 closed before it opened</source>
+            <translation>%1 s'ha tancat abans d'obrir-se</translation>
+        </message>
+        <message>
+            <source>The connection to Windows ended while %1 was opening</source>
+            <translation>La connexió amb Windows s'ha acabat mentre %1 s'obria</translation>
+        </message>
+        <message>
+            <source>Opening %1 was cancelled</source>
+            <translation>S'ha cancel·lat l'obertura de %1</translation>
+        </message>
+        <message>
+            <source>%1 didn't open</source>
+            <translation>%1 no s'ha obert</translation>
+        </message>
+        <message>
+            <source>Windows was off.</source>
+            <translation>Windows estava apagat.</translation>
+        </message>
+        <message>
+            <source>Windows was saved to disk.</source>
+            <translation>Windows estava desat al disc.</translation>
+        </message>
+        <message>
+            <source>Windows was paused.</source>
+            <translation>Windows estava en pausa.</translation>
+        </message>
+        <message>
+            <source>Windows was already running.</source>
+            <translation>Windows ja s'estava executant.</translation>
+        </message>
+        <message>
+            <source>Starting Windows</source>
+            <translation>S'està iniciant Windows</translation>
+        </message>
+        <message>
+            <source>Getting Windows ready</source>
+            <translation>S'està preparant Windows</translation>
+        </message>
+        <message>
+            <source>Signing in</source>
+            <translation>S'està iniciant la sessió</translation>
+        </message>
+        <message>
+            <source>Opening %1</source>
+            <translation>S'està obrint %1</translation>
+        </message>
+        <message>
+            <source>Almost ready</source>
+            <translation>Gairebé a punt</translation>
+        </message>
+        <message>
+            <source>%1 s</source>
+            <translation>%1 s</translation>
+        </message>
     </context>
     <context>
         <name>WindowsPage</name>

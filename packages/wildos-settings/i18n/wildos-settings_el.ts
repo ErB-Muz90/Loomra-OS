@@ -23177,6 +23177,78 @@
             <source>Automatic gives Windows nothing on this PC. Choose "%1" instead.</source>
             <translation>Η Αυτόματη επιλογή δεν δίνει τίποτα στα Windows σε αυτόν τον υπολογιστή. Επιλέξτε «%1».</translation>
         </message>
+        <message>
+            <source>Last app opened</source>
+            <translation>Τελευταία εφαρμογή που άνοιξε</translation>
+        </message>
+        <message>
+            <source>%1 opened in %2 s</source>
+            <translation>Η εφαρμογή %1 άνοιξε σε %2 δ</translation>
+        </message>
+        <message>
+            <source>%1 started, but Windows kept its window hidden</source>
+            <translation>Η εφαρμογή %1 ξεκίνησε, αλλά τα Windows κράτησαν το παράθυρό της κρυφό</translation>
+        </message>
+        <message>
+            <source>%1 didn't show a window</source>
+            <translation>Η εφαρμογή %1 δεν εμφάνισε παράθυρο</translation>
+        </message>
+        <message>
+            <source>%1 closed before it opened</source>
+            <translation>Η εφαρμογή %1 έκλεισε πριν ανοίξει</translation>
+        </message>
+        <message>
+            <source>The connection to Windows ended while %1 was opening</source>
+            <translation>Η σύνδεση με τα Windows τερματίστηκε ενώ άνοιγε η εφαρμογή %1</translation>
+        </message>
+        <message>
+            <source>Opening %1 was cancelled</source>
+            <translation>Το άνοιγμα της εφαρμογής %1 ακυρώθηκε</translation>
+        </message>
+        <message>
+            <source>%1 didn't open</source>
+            <translation>Η εφαρμογή %1 δεν άνοιξε</translation>
+        </message>
+        <message>
+            <source>Windows was off.</source>
+            <translation>Τα Windows ήταν απενεργοποιημένα.</translation>
+        </message>
+        <message>
+            <source>Windows was saved to disk.</source>
+            <translation>Τα Windows ήταν αποθηκευμένα στον δίσκο.</translation>
+        </message>
+        <message>
+            <source>Windows was paused.</source>
+            <translation>Τα Windows ήταν σε παύση.</translation>
+        </message>
+        <message>
+            <source>Windows was already running.</source>
+            <translation>Τα Windows εκτελούνταν ήδη.</translation>
+        </message>
+        <message>
+            <source>Starting Windows</source>
+            <translation>Εκκίνηση των Windows</translation>
+        </message>
+        <message>
+            <source>Getting Windows ready</source>
+            <translation>Προετοιμασία των Windows</translation>
+        </message>
+        <message>
+            <source>Signing in</source>
+            <translation>Σύνδεση</translation>
+        </message>
+        <message>
+            <source>Opening %1</source>
+            <translation>Άνοιγμα της εφαρμογής %1</translation>
+        </message>
+        <message>
+            <source>Almost ready</source>
+            <translation>Σχεδόν έτοιμο</translation>
+        </message>
+        <message>
+            <source>%1 s</source>
+            <translation>%1 δ</translation>
+        </message>
     </context>
     <context>
         <name>WindowsPage</name>

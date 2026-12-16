@@ -23192,6 +23192,78 @@
             <source>Automatic gives Windows nothing on this PC. Choose "%1" instead.</source>
             <translation>Automat nu oferă nimic pentru Windows pe acest PC. Alegeți „%1”.</translation>
         </message>
+        <message>
+            <source>Last app opened</source>
+            <translation>Ultima aplicație deschisă</translation>
+        </message>
+        <message>
+            <source>%1 opened in %2 s</source>
+            <translation>%1 s-a deschis în %2 s</translation>
+        </message>
+        <message>
+            <source>%1 started, but Windows kept its window hidden</source>
+            <translation>%1 a pornit, dar Windows i-a ținut fereastra ascunsă</translation>
+        </message>
+        <message>
+            <source>%1 didn't show a window</source>
+            <translation>%1 nu a afișat nicio fereastră</translation>
+        </message>
+        <message>
+            <source>%1 closed before it opened</source>
+            <translation>%1 s-a închis înainte să se deschidă</translation>
+        </message>
+        <message>
+            <source>The connection to Windows ended while %1 was opening</source>
+            <translation>Conexiunea cu Windows s-a încheiat în timp ce %1 se deschidea</translation>
+        </message>
+        <message>
+            <source>Opening %1 was cancelled</source>
+            <translation>Deschiderea %1 a fost anulată</translation>
+        </message>
+        <message>
+            <source>%1 didn't open</source>
+            <translation>%1 nu s-a deschis</translation>
+        </message>
+        <message>
+            <source>Windows was off.</source>
+            <translation>Windows era oprit.</translation>
+        </message>
+        <message>
+            <source>Windows was saved to disk.</source>
+            <translation>Windows era salvat pe disc.</translation>
+        </message>
+        <message>
+            <source>Windows was paused.</source>
+            <translation>Windows era în pauză.</translation>
+        </message>
+        <message>
+            <source>Windows was already running.</source>
+            <translation>Windows rula deja.</translation>
+        </message>
+        <message>
+            <source>Starting Windows</source>
+            <translation>Se pornește Windows</translation>
+        </message>
+        <message>
+            <source>Getting Windows ready</source>
+            <translation>Se pregătește Windows</translation>
+        </message>
+        <message>
+            <source>Signing in</source>
+            <translation>Se conectează</translation>
+        </message>
+        <message>
+            <source>Opening %1</source>
+            <translation>Se deschide %1</translation>
+        </message>
+        <message>
+            <source>Almost ready</source>
+            <translation>Aproape gata</translation>
+        </message>
+        <message>
+            <source>%1 s</source>
+            <translation>%1 s</translation>
+        </message>
     </context>
     <context>
         <name>WindowsPage</name>

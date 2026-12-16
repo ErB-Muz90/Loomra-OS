@@ -23162,6 +23162,78 @@
             <source>Automatic gives Windows nothing on this PC. Choose "%1" instead.</source>
             <translation>Otomatik, bu bilgisayarda Windows'a hiçbir şey vermez. Bunun yerine "%1" seçeneğini seçin.</translation>
         </message>
+        <message>
+            <source>Last app opened</source>
+            <translation>Son açılan uygulama</translation>
+        </message>
+        <message>
+            <source>%1 opened in %2 s</source>
+            <translation>%1 %2 sn'de açıldı</translation>
+        </message>
+        <message>
+            <source>%1 started, but Windows kept its window hidden</source>
+            <translation>%1 başladı, ancak Windows penceresini gizli tuttu</translation>
+        </message>
+        <message>
+            <source>%1 didn't show a window</source>
+            <translation>%1 bir pencere göstermedi</translation>
+        </message>
+        <message>
+            <source>%1 closed before it opened</source>
+            <translation>%1 açılmadan kapandı</translation>
+        </message>
+        <message>
+            <source>The connection to Windows ended while %1 was opening</source>
+            <translation>%1 açılırken Windows bağlantısı sona erdi</translation>
+        </message>
+        <message>
+            <source>Opening %1 was cancelled</source>
+            <translation>%1 açılması iptal edildi</translation>
+        </message>
+        <message>
+            <source>%1 didn't open</source>
+            <translation>%1 açılmadı</translation>
+        </message>
+        <message>
+            <source>Windows was off.</source>
+            <translation>Windows kapalıydı.</translation>
+        </message>
+        <message>
+            <source>Windows was saved to disk.</source>
+            <translation>Windows diske kaydedilmişti.</translation>
+        </message>
+        <message>
+            <source>Windows was paused.</source>
+            <translation>Windows duraklatılmıştı.</translation>
+        </message>
+        <message>
+            <source>Windows was already running.</source>
+            <translation>Windows zaten çalışıyordu.</translation>
+        </message>
+        <message>
+            <source>Starting Windows</source>
+            <translation>Windows başlatılıyor</translation>
+        </message>
+        <message>
+            <source>Getting Windows ready</source>
+            <translation>Windows hazırlanıyor</translation>
+        </message>
+        <message>
+            <source>Signing in</source>
+            <translation>Oturum açılıyor</translation>
+        </message>
+        <message>
+            <source>Opening %1</source>
+            <translation>%1 açılıyor</translation>
+        </message>
+        <message>
+            <source>Almost ready</source>
+            <translation>Neredeyse hazır</translation>
+        </message>
+        <message>
+            <source>%1 s</source>
+            <translation>%1 sn</translation>
+        </message>
     </context>
     <context>
         <name>WindowsPage</name>

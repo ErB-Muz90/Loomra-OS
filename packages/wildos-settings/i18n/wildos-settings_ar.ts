@@ -23237,6 +23237,78 @@
             <source>Automatic gives Windows nothing on this PC. Choose "%1" instead.</source>
             <translation>لا يمنح الوضع التلقائي Windows أي شيء على هذا الكمبيوتر. اختر "%1" بدلاً من ذلك.</translation>
         </message>
+        <message>
+            <source>Last app opened</source>
+            <translation>آخر تطبيق فُتح</translation>
+        </message>
+        <message>
+            <source>%1 opened in %2 s</source>
+            <translation>فُتح %1 خلال %2 ث</translation>
+        </message>
+        <message>
+            <source>%1 started, but Windows kept its window hidden</source>
+            <translation>بدأ %1، لكن Windows أبقى نافذته مخفية</translation>
+        </message>
+        <message>
+            <source>%1 didn't show a window</source>
+            <translation>لم يُظهر %1 أي نافذة</translation>
+        </message>
+        <message>
+            <source>%1 closed before it opened</source>
+            <translation>أُغلق %1 قبل أن يُفتح</translation>
+        </message>
+        <message>
+            <source>The connection to Windows ended while %1 was opening</source>
+            <translation>انتهى الاتصال بـ Windows أثناء فتح %1</translation>
+        </message>
+        <message>
+            <source>Opening %1 was cancelled</source>
+            <translation>أُلغي فتح %1</translation>
+        </message>
+        <message>
+            <source>%1 didn't open</source>
+            <translation>لم يُفتح %1</translation>
+        </message>
+        <message>
+            <source>Windows was off.</source>
+            <translation>كان Windows متوقفًا عن التشغيل.</translation>
+        </message>
+        <message>
+            <source>Windows was saved to disk.</source>
+            <translation>كان Windows محفوظًا على القرص.</translation>
+        </message>
+        <message>
+            <source>Windows was paused.</source>
+            <translation>كان Windows متوقفًا مؤقتًا.</translation>
+        </message>
+        <message>
+            <source>Windows was already running.</source>
+            <translation>كان Windows قيد التشغيل بالفعل.</translation>
+        </message>
+        <message>
+            <source>Starting Windows</source>
+            <translation>جارٍ تشغيل Windows</translation>
+        </message>
+        <message>
+            <source>Getting Windows ready</source>
+            <translation>جارٍ تجهيز Windows</translation>
+        </message>
+        <message>
+            <source>Signing in</source>
+            <translation>جارٍ تسجيل الدخول</translation>
+        </message>
+        <message>
+            <source>Opening %1</source>
+            <translation>جارٍ فتح %1</translation>
+        </message>
+        <message>
+            <source>Almost ready</source>
+            <translation>اقترب الانتهاء</translation>
+        </message>
+        <message>
+            <source>%1 s</source>
+            <translation>%1 ث</translation>
+        </message>
     </context>
     <context>
         <name>WindowsPage</name>

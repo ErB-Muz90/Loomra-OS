@@ -23162,6 +23162,78 @@
             <source>Automatic gives Windows nothing on this PC. Choose "%1" instead.</source>
             <translation>Otomatis tidak memberi Windows apa pun di PC ini. Pilih "%1" sebagai gantinya.</translation>
         </message>
+        <message>
+            <source>Last app opened</source>
+            <translation>Aplikasi terakhir dibuka</translation>
+        </message>
+        <message>
+            <source>%1 opened in %2 s</source>
+            <translation>%1 terbuka dalam %2 dtk</translation>
+        </message>
+        <message>
+            <source>%1 started, but Windows kept its window hidden</source>
+            <translation>%1 dimulai, tetapi Windows menyembunyikan jendelanya</translation>
+        </message>
+        <message>
+            <source>%1 didn't show a window</source>
+            <translation>%1 tidak menampilkan jendela</translation>
+        </message>
+        <message>
+            <source>%1 closed before it opened</source>
+            <translation>%1 tertutup sebelum terbuka</translation>
+        </message>
+        <message>
+            <source>The connection to Windows ended while %1 was opening</source>
+            <translation>Koneksi ke Windows berakhir saat %1 sedang dibuka</translation>
+        </message>
+        <message>
+            <source>Opening %1 was cancelled</source>
+            <translation>Pembukaan %1 dibatalkan</translation>
+        </message>
+        <message>
+            <source>%1 didn't open</source>
+            <translation>%1 tidak terbuka</translation>
+        </message>
+        <message>
+            <source>Windows was off.</source>
+            <translation>Windows dalam keadaan mati.</translation>
+        </message>
+        <message>
+            <source>Windows was saved to disk.</source>
+            <translation>Windows tersimpan di disk.</translation>
+        </message>
+        <message>
+            <source>Windows was paused.</source>
+            <translation>Windows sedang dijeda.</translation>
+        </message>
+        <message>
+            <source>Windows was already running.</source>
+            <translation>Windows sudah berjalan.</translation>
+        </message>
+        <message>
+            <source>Starting Windows</source>
+            <translation>Memulai Windows</translation>
+        </message>
+        <message>
+            <source>Getting Windows ready</source>
+            <translation>Menyiapkan Windows</translation>
+        </message>
+        <message>
+            <source>Signing in</source>
+            <translation>Masuk</translation>
+        </message>
+        <message>
+            <source>Opening %1</source>
+            <translation>Membuka %1</translation>
+        </message>
+        <message>
+            <source>Almost ready</source>
+            <translation>Hampir siap</translation>
+        </message>
+        <message>
+            <source>%1 s</source>
+            <translation>%1 dtk</translation>
+        </message>
     </context>
     <context>
         <name>WindowsPage</name>
