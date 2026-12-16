@@ -1,3 +1,10 @@
+wildos-desktop (0.1.66) trixie; urgency=medium
+
+  * Virtual machines in GNOME Boxes and other per-user libvirt apps start:
+    libvirt no longer asks for core dumps Wild OS does not allow.
+
+ -- Wild OS Developers <dev@wildos.io>  Wed, 16 Dec 2026 17:37:24 +0000
+
 wildos-desktop (0.1.65) trixie; urgency=medium
 
   * Brave opens a .flatpakref or .flatpakrepo in the Store as soon as it

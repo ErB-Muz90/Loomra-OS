@@ -51,3 +51,4 @@ files/bluetooth/70-wildos-bluetooth-devices.rules usr/lib/udev/rules.d/
 files/location/location-agent usr/libexec/wildos/
 files/location/wildos-location.service usr/lib/systemd/user/
 files/location/90-wildos.conf etc/geoclue/conf.d/
+files/user-tmpfiles.d/wildos-libvirt.conf usr/share/user-tmpfiles.d/
