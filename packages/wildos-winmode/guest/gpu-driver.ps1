@@ -18,7 +18,8 @@ $ProgressPreference = 'SilentlyContinue'
 
 $version = '1'
 $tsp = 'HKLM:\SOFTWARE\Policies\Microsoft\Windows NT\Terminal Services'
-New-Item -Path $tsp -Force | Out-Null
+# Created only when missing: New-Item -Force empties a key that exists.
+if (-not (Test-Path $tsp)) { New-Item -Path $tsp -Force | Out-Null }
 foreach ($n in 'bEnumerateHWBeforeSW', 'AVC444ModePreferred', 'AVCHardwareEncodePreferred') {
     New-ItemProperty -Path $tsp -Name $n -Value 1 -PropertyType DWord -Force | Out-Null
 }
