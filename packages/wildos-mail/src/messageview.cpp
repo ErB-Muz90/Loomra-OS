@@ -309,6 +309,14 @@ QStringList trustedPictures(const char *which)
     return QSettings().value(QLatin1String("pictures/") + QLatin1String(which)).toStringList();
 }
 
+// Senders whose designed mail stays light in dark mode, newest last and
+// capped, so the list never grows past a few kilobytes.
+QStringList &lightSenders()
+{
+    static QStringList list = QSettings().value(QStringLiteral("darkMail/lightSenders")).toStringList();
+    return list;
+}
+
 QImage decodeInline(const QByteArray &bytes)
 {
     QImage image = QImage::fromData(bytes);
@@ -436,6 +444,30 @@ void MessageView::distrustPictures()
     Q_EMIT showPicturesChanged();
 }
 
+bool MessageView::lightSheet() const
+{
+    return lightSenders().contains(m_fromAddress.toLower());
+}
+
+void MessageView::setLightSheet(bool light)
+{
+    const QString address = m_fromAddress.toLower();
+    if (address.isEmpty() || light == lightSheet()) {
+        return;
+    }
+    QStringList &list = lightSenders();
+    if (light) {
+        list.append(address);
+        while (list.size() > 300) {
+            list.removeFirst();
+        }
+    } else {
+        list.removeAll(address);
+    }
+    QSettings().setValue(QStringLiteral("darkMail/lightSenders"), list);
+    Q_EMIT lightSheetChanged();
+}
+
 bool MessageView::unsubscribed() const
 {
     return listsLeft().contains(m_shownKey);
@@ -491,6 +523,7 @@ void MessageView::showListHeader()
         m_date = info.value(QStringLiteral("date")).toDateTime();
     }
     Q_EMIT showPicturesChanged();
+    Q_EMIT lightSheetChanged();
     Q_EMIT receiptChanged();
     Q_EMIT unsubscribedChanged();
 }
@@ -720,6 +753,7 @@ void MessageView::load()
         }
         Q_EMIT view->receiptChanged();
         Q_EMIT view->showPicturesChanged();
+        Q_EMIT view->lightSheetChanged();
         Q_EMIT view->unsubscribedChanged();
         Q_EMIT view->loaded();
     };

@@ -48,6 +48,9 @@ class MessageView : public QObject
     // Mail with its own colours and layout is shown on white paper, as it
     // was designed; plain and simple mail takes the window's colours.
     Q_PROPERTY(bool paper READ paper NOTIFY loaded)
+    // In dark mode designed mail is turned dark unless the person switched
+    // this sender back to their light design, which is remembered.
+    Q_PROPERTY(bool lightSheet READ lightSheet WRITE setLightSheet NOTIFY lightSheetChanged)
     Q_PROPERTY(int remoteImages READ remoteImages NOTIFY loaded)
     Q_PROPERTY(int trackers READ trackers NOTIFY loaded)
     Q_PROPERTY(bool showPictures READ showPictures WRITE setShowPictures NOTIFY showPicturesChanged)
@@ -93,6 +96,8 @@ public:
         return m_quick;
     }
     bool picturesTrusted() const;
+    bool lightSheet() const;
+    void setLightSheet(bool light);
     QString senderDomain() const
     {
         return m_fromAddress.section(QLatin1Char('@'), 1).toLower();
@@ -215,6 +220,7 @@ Q_SIGNALS:
     void loaded();
     void loadingChanged();
     void showPicturesChanged();
+    void lightSheetChanged();
     void unsubscribedChanged();
     void unsubscribeFinished(bool done, const QString &openUrl);
     void attachmentSaved(const QString &path);

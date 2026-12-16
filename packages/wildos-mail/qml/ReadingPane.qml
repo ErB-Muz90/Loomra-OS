@@ -22,9 +22,9 @@ Rectangle {
         duration: UI.Style.motionFast
         easing: UI.Style.easeOut
     }
-    // A designed message turned dark for this reading only (Outlook's
-    // "switch background").
-    property bool darkSheet: false
+    // Designed mail is turned dark in dark mode, as in Outlook; "Switch
+    // background" puts a sender back on their light design.
+    readonly property bool darkSheet: UI.Style.dark && message.paper && !message.lightSheet
     property string lastShown: ""
     property bool lastReady: false
     Connections {
@@ -34,7 +34,6 @@ Rectangle {
             if (fresh) {
                 keyScroll.stop();
                 flick.contentY = 0;
-                pane.darkSheet = false;
             }
             if (message.ready && (fresh || !pane.lastReady)) {
                 if (message.quick) {
@@ -371,7 +370,7 @@ Rectangle {
                                 iconOnly: true
                                 iconName: pane.darkSheet ? "sun" : "moon"
                                 tip: qsTr("Switch background")
-                                onClicked: pane.darkSheet = !pane.darkSheet
+                                onClicked: message.lightSheet = !message.lightSheet
                             }
                             CommandButton {
                                 enabled: pane.hasMessage
@@ -747,6 +746,7 @@ Rectangle {
             html: message.html
             paper: message.paper && !pane.darkSheet
             darken: message.paper && pane.darkSheet
+            surfaceColor: Qt.tint(UI.Style.windowOpaque, UI.Style.surfaceRest)
             allowRemote: message.showPictures
             textColor: UI.Style.ink
             linkColor: UI.Style.accent
