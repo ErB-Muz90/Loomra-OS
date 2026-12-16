@@ -15,6 +15,7 @@
 
 #include "client.h"
 #include "desktopwindow.h"
+#include "log.h"
 #include "rail.h"
 #include "railwindow.h"
 #include "screens.h"
@@ -154,6 +155,7 @@ int main(int argc, char **argv)
 {
     QElapsedTimer clock;
     clock.start();
+    rdplog::install();
     // Each window carries its own app's id; this is only the fallback.
     QGuiApplication::setDesktopFileName(QStringLiteral("wildos-winmode"));
     QGuiApplication app(argc, argv);

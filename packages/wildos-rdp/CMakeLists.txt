@@ -46,6 +46,7 @@ qt_add_executable(wildos-rdp
     src/selftest.cpp src/selftest.h
     src/wayland.cpp src/wayland.h
     src/kwin.cpp src/kwin.h
+    src/log.cpp src/log.h
     src/screens.cpp src/screens.h
     src/workareas.cpp src/workareas.h
     ${PROTOCOL_SOURCES}
