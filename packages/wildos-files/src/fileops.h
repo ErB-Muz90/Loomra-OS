@@ -145,6 +145,9 @@ public:
 
     // The file menu (DialogFileMenu.dc.html), see fileextras.cpp.
     Q_INVOKABLE void compress(const QList<QUrl> &urls);
+    // Compress to > ZIP File, 7z File or TAR File: format is "zip", "7z"
+    // or "tar".
+    Q_INVOKABLE void compressAs(const QList<QUrl> &urls, const QString &format);
     // Archive (wildos-archive): Compress... opens its New archive with the
     // selection, Extract here unpacks archives beside themselves.
     Q_INVOKABLE bool canUseArchive() const;

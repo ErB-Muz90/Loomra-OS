@@ -853,8 +853,8 @@ Item {
 
         // DialogFileMenu.dc.html: the everyday actions as icons along the
         // top, as in Windows 11, then Open, Open with, Extract here (for
-        // archives), Compress to ZIP file and Compress...,
-        // Send to, Copy as path, Pin to Start and Properties.
+        // archives), Compress to, Send to, Copy as path, Pin to Start and
+        // Properties.
         const local = urls.length > 0 && urls.every(u => u.toString().startsWith("file:"));
         const quick = [
             { icon: "cut", tip: qsTr("Cut (Ctrl+X)"), enabled: f.writable, run: () => root.cut() },
@@ -900,10 +900,20 @@ Item {
             entries.push({ text: qsTr("Extract here"), icon: "zip", enabled: FileOps.canWriteIn(f.url), run: () => FileOps.extractHere(urls) });
         }
         if (local) {
-            entries.push({ text: qsTr("Compress to ZIP file"), icon: "zip", enabled: FileOps.canWriteIn(f.url), run: () => FileOps.compress(urls) });
+            // Compress to, as Windows 11 has it since 24H2. Additional
+            // options is Archive's New archive, for passwords, other formats
+            // and split archives.
+            const writable = FileOps.canWriteIn(f.url);
+            const formats = [
+                { text: qsTr("ZIP File"), enabled: writable, run: () => FileOps.compressAs(urls, "zip") },
+                { text: qsTr("7z File"), enabled: writable, run: () => FileOps.compressAs(urls, "7z") },
+                { text: qsTr("TAR File"), enabled: writable, run: () => FileOps.compressAs(urls, "tar") }
+            ];
             if (FileOps.canUseArchive()) {
-                entries.push({ text: qsTr("Compress…"), icon: "zip", run: () => FileOps.compressWith(urls) });
+                formats.push({ separator: true });
+                formats.push({ text: qsTr("Additional options"), run: () => FileOps.compressWith(urls) });
             }
+            entries.push({ text: qsTr("Compress to"), icon: "zip", submenu: formats });
             // Advanced protection's Remove personal details, while it is
             // switched on, for the kinds of file it can clean.
             if (FileOps.canRemoveDetails(urls)) {

@@ -1,7 +1,10 @@
 #include "zipjob.h"
 
+#include <K7Zip>
+#include <KTar>
 #include <KZip>
 #include <QCoreApplication>
+#include <QDateTime>
 #include <QDir>
 #include <QDirIterator>
 #include <QFile>
@@ -20,10 +23,11 @@ struct Item {
 };
 }
 
-ZipJob::ZipJob(const QList<QUrl> &sources, const QUrl &target, QObject *parent)
+ZipJob::ZipJob(const QList<QUrl> &sources, const QUrl &target, const QString &format, QObject *parent)
     : KJob(parent)
     , m_sources(sources)
     , m_target(target)
+    , m_format(format)
 {
     setCapabilities(KJob::Killable);
 }
@@ -60,8 +64,17 @@ void ZipJob::start()
     const QString target = m_target.toLocalFile();
     auto cancel = m_cancel;
     QPointer<ZipJob> self(this);
-    (void)QtConcurrent::run([items, target, cancel, self] {
-        KZip zip(target);
+    const QString format = m_format;
+    (void)QtConcurrent::run([items, target, format, cancel, self] {
+        std::unique_ptr<KArchive> archive;
+        if (format == QLatin1String("7z")) {
+            archive = std::make_unique<K7Zip>(target);
+        } else if (format == QLatin1String("tar")) {
+            archive = std::make_unique<KTar>(target, QStringLiteral("application/x-tar"));
+        } else {
+            archive = std::make_unique<KZip>(target);
+        }
+        KArchive &zip = *archive;
         QString error;
         if (!zip.open(QIODevice::WriteOnly)) {
             error = QCoreApplication::translate("ZipJob", "Wild OS could not create %1 here. Check there is space and you can save in this folder.").arg(QFileInfo(target).fileName());
@@ -72,7 +85,16 @@ void ZipJob::start()
                 if (*cancel) {
                     break;
                 }
-                const bool ok = item.dir ? zip.writeDir(item.name) : zip.addLocalFile(item.path, item.name);
+                bool ok;
+                if (item.dir) {
+                    // A folder keeps its owner and date, which TAR and 7z
+                    // store, rather than nobody's and 1970.
+                    const QFileInfo dir(item.path);
+                    const QDateTime when = dir.lastModified();
+                    ok = zip.writeDir(item.name, dir.owner(), dir.group(), 040755, when, when, when);
+                } else {
+                    ok = zip.addLocalFile(item.path, item.name);
+                }
                 if (!ok) {
                     error = QCoreApplication::translate("ZipJob", "%1 could not be added. It may be open in another app or you may not be allowed to read it.").arg(QFileInfo(item.path).fileName());
                     break;

@@ -89,7 +89,16 @@ bool FileOps::canWriteIn(const QUrl &folder) const
 
 void FileOps::compress(const QList<QUrl> &urls)
 {
+    compressAs(urls, QStringLiteral("zip"));
+}
+
+void FileOps::compressAs(const QList<QUrl> &urls, const QString &format)
+{
     if (urls.isEmpty() || !urls.constFirst().isLocalFile()) {
+        return;
+    }
+    static const QStringList formats = {QStringLiteral("zip"), QStringLiteral("7z"), QStringLiteral("tar")};
+    if (!formats.contains(format)) {
         return;
     }
     // Named after the item, as File Explorer does: "Budget 2026.zip".
@@ -97,13 +106,15 @@ void FileOps::compress(const QList<QUrl> &urls)
     const QString base = first.isDir() ? first.fileName() : first.completeBaseName().isEmpty() ? first.fileName() : first.completeBaseName();
     const QUrl folder = QUrl::fromLocalFile(first.absolutePath());
     if (!QFileInfo(first.absolutePath()).isWritable()) {
-        Q_EMIT failed(QCoreApplication::translate("FileOps", "You cannot save in this folder, so the ZIP file has nowhere to go. Copy the items somewhere of yours first."));
+        Q_EMIT failed(format == QLatin1String("zip")
+                ? QCoreApplication::translate("FileOps", "You cannot save in this folder, so the ZIP file has nowhere to go. Copy the items somewhere of yours first.")
+                : QCoreApplication::translate("FileOps", "You cannot save in this folder, so the compressed file has nowhere to go. Copy the items somewhere of yours first."));
         return;
     }
     QUrl target = folder;
-    target.setPath(folderPath(folder, uniqueName(folder, base, QStringLiteral(".zip"))));
+    target.setPath(folderPath(folder, uniqueName(folder, base, QLatin1Char('.') + format)));
 
-    auto job = new ZipJob(urls, target, this);
+    auto job = new ZipJob(urls, target, format, this);
     if (auto tracker = KIO::getJobTracker()) {
         tracker->registerJob(job);
     }
