@@ -147,6 +147,9 @@ T.Menu {
                 if (opener && entry.icon) {
                     opener.iconName = entry.icon;
                 }
+                if (opener && entry.themeIcon) {
+                    opener.themeIcon = entry.themeIcon;
+                }
                 if (opener && entry.accessKey) {
                     opener.accessKey = entry.accessKey;
                 }

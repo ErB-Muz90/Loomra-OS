@@ -966,7 +966,33 @@ Item {
         }
         entries.push({ separator: true });
         entries.push({ text: qsTr("Properties"), icon: "properties", shortcut: qsTr("Alt+Enter"), run: () => root.properties(urls) });
+        addAppEntries(entries, urls);
         openMenu(entries, item, false, x, y, 270, quick);
+    }
+
+    // What other apps add to the menu (Open with Code, Install for a font,
+    // Set as Wallpaper), below Files' own entries as Windows 11 lists them.
+    function addAppEntries(entries, urls) {
+        const extra = appEntries(AppActions.entriesFor(urls));
+        if (extra.length > 0) {
+            entries.push({ separator: true });
+            for (const entry of extra) {
+                entries.push(entry);
+            }
+        }
+    }
+
+    function appEntries(list) {
+        return list.map(e => {
+            if (e.separator) {
+                return { separator: true };
+            }
+            if (e.submenu) {
+                return { text: e.text, themeIcon: e.themeIcon, enabled: e.enabled, submenu: appEntries(e.submenu) };
+            }
+            const action = e.action;
+            return { text: e.text, themeIcon: e.themeIcon, enabled: e.enabled, checked: e.checked, run: () => AppActions.trigger(action) };
+        });
     }
 
     // A file on Home: open it, go to where it is, star it, or take it off
@@ -1095,6 +1121,9 @@ Item {
                 rows.push({ text: qsTr("Pin to sidebar"), icon: "pin", run: () => PlacesModel.pin(root.folder.url) });
             }
             rows.push({ text: qsTr("Properties"), icon: "properties", shortcut: qsTr("Alt+Enter"), run: () => root.properties([root.folder.url]) });
+            if (local) {
+                addAppEntries(rows, [root.folder.url]);
+            }
             openMenu(rows, item, false, x, y, 236);
             return;
         }
