@@ -61,6 +61,17 @@
     </node>
   </oor:component-data>
 
+  <!-- A recovery copy every three minutes, as Word's AutoRecover does for
+       files on the PC. The document itself is only saved when its owner
+       saves it: writing a Word or Excel file back on a timer could drop
+       features LibreOffice can't keep. -->
+  <oor:component-data oor:package="org.openoffice.Office" oor:name="Recovery">
+    <node oor:name="AutoSave">
+      <prop oor:name="UserAutoSaveEnabled"><value>false</value></prop>
+      <prop oor:name="TimeIntervall"><value>3</value></prop>
+    </node>
+  </oor:component-data>
+
   <!-- Pages stay white in dark mode, as printed paper is, with dark ink for
        text in the automatic colour; around them the window is the boards'
        near-black #0e0f15 in dark mode and #efefef in light mode. -->
