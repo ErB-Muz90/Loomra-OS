@@ -1,0 +1,198 @@
+Description: Smart guides while moving objects, as in PowerPoint
+ LibreOffice snaps a dragged object to others' frames when told to, but
+ shows nothing. PowerPoint snaps an object's edges and middle to those of
+ the others and to the slide's middle and edges, and draws a line showing
+ what it lines up with.
+ While objects are moved, the left, middle and right of the selection snap
+ to any other object's left, middle or right, or the page's, within 6 px;
+ top, middle and bottom likewise. Accent hairlines run along each position
+ that lines up, across the selection and everything it lines up with. The
+ lines are drawn with the drag's own overlay and go when it ends.
+ Not in Writer, which positions its objects in its own way.
+Author: Wild OS Developers <dev@wildos.io>
+Forwarded: not-needed
+
+--- a/svx/source/svdraw/svddrgmt.cxx
++++ b/svx/source/svdraw/svddrgmt.cxx
+@@ -70,8 +70,14 @@
+ #include <svtools/optionsdrawinglayer.hxx>
+ #include <officecfg/Office/Common.hxx>
+ #include <comphelper/lok.hxx>
++#include <array>
++#include <svx/svdpage.hxx>
+ #include <map>
+ #include <vector>
++#include <vcl/settings.hxx>
++#include <vcl/svapp.hxx>
++#include <drawinglayer/primitive2d/PolygonHairlinePrimitive2D.hxx>
++#include <svx/sdr/overlay/overlayprimitive2dsequenceobject.hxx>
+ 
+ 
+ SdrDragEntry::SdrDragEntry()
+@@ -647,8 +653,47 @@
+     }
+ }
+ 
++namespace
++{
++// Wild OS: smart guides, as in PowerPoint. While objects are dragged, an edge
++// or the middle of the selection that comes within a few pixels of another
++// object's edge or middle, or of the middle or an edge of the slide, snaps to
++// it and an accent line shows what it lines up with. The lines are kept per
++// drag and drawn with the drag's own overlay.
++std::map<const SdrDragMethod*, std::vector<basegfx::B2DPolygon>>& lcl_wildosGuides()
++{
++    static std::map<const SdrDragMethod*, std::vector<basegfx::B2DPolygon>> aGuides;
++    return aGuides;
++}
++
++struct WildOSTarget
++{
++    tools::Long nPos;
++    tools::Long nFrom;
++    tools::Long nTo;
++};
++
++// Best offset (smallest, within nRange) that puts one of rMoved's three
++// positions on a target; nRange + 1 when none is close enough.
++tools::Long lcl_wildosBest(const std::array<tools::Long, 3>& rMoved,
++                           const std::vector<WildOSTarget>& rTargets, tools::Long nRange)
++{
++    tools::Long nBest = nRange + 1;
++    for (tools::Long nMoved : rMoved)
++        for (const WildOSTarget& rTarget : rTargets)
++        {
++            const tools::Long nDelta = rTarget.nPos - nMoved;
++            if (std::abs(nDelta) <= nRange && std::abs(nDelta) < std::abs(nBest))
++                nBest = nDelta;
++        }
++    return nBest;
++}
++}
++
++
+ SdrDragMethod::~SdrDragMethod()
+ {
++    lcl_wildosGuides().erase(this);
+     clearSdrDragEntries();
+ }
+ 
+@@ -815,6 +860,18 @@
+         }
+     }
+ 
++    if (auto it = lcl_wildosGuides().find(this); it != lcl_wildosGuides().end() && !it->second.empty())
++    {
++        const basegfx::BColor aAccent(
++            Application::GetSettings().GetStyleSettings().GetAccentColor().getBColor());
++        drawinglayer::primitive2d::Primitive2DContainer aLines;
++        for (const basegfx::B2DPolygon& rLine : it->second)
++            aLines.push_back(new drawinglayer::primitive2d::PolygonHairlinePrimitive2D(rLine, aAccent));
++        insertNewlyCreatedOverlayObjectForSdrDragMethod(
++            std::make_unique<sdr::overlay::OverlayPrimitive2DSequenceObject>(std::move(aLines)),
++            rObjectContact, rOverlayManager);
++    }
++
+     // add DragStripes if necessary (help lines cross the page when dragging)
+     if(!getSdrDragView().IsDragStripes())
+         return;
+@@ -1558,6 +1615,90 @@
+     }
+ }
+ 
++namespace
++{
++void lcl_wildosSmartGuides(const SdrDragMethod* pDrag, const SdrDragView& rView, SdrPageView* pPV,
++                           const tools::Rectangle& rMarked, const Point& rStart,
++                           const SdrMarkList& rMarkList, bool bPoints, Point& rPnt)
++{
++    std::vector<basegfx::B2DPolygon>& rGuides = lcl_wildosGuides()[pDrag];
++    rGuides.clear();
++    OutputDevice* pOut = rView.GetFirstOutputDevice();
++    if (!pPV || !pOut || !pPV->GetPage() || !pPV->GetObjList() || bPoints
++        || rView.GetModel().IsWriter() || comphelper::LibreOfficeKit::isActive())
++        return;
++
++    const tools::Long nRange = pOut->PixelToLogic(Size(6, 0)).Width();
++    tools::Rectangle aMoved(rMarked);
++    aMoved.Move(rPnt.X() - rStart.X(), rPnt.Y() - rStart.Y());
++
++    std::vector<WildOSTarget> aX, aY;
++    const SdrPage& rPage = *pPV->GetPage();
++    const tools::Long nPageW = rPage.GetWidth(), nPageH = rPage.GetHeight();
++    for (tools::Long n : { tools::Long(0), nPageW / 2, nPageW })
++        aX.push_back({ n, 0, nPageH });
++    for (tools::Long n : { tools::Long(0), nPageH / 2, nPageH })
++        aY.push_back({ n, 0, nPageW });
++
++    const SdrObjList& rList = *pPV->GetObjList();
++    for (size_t i = 0; i < rList.GetObjCount(); ++i)
++    {
++        const SdrObject* pObj = rList.GetObj(i);
++        if (!pObj || !pObj->IsVisible() || rMarkList.FindObject(pObj) != SAL_MAX_SIZE)
++            continue;
++        const tools::Rectangle aR(pObj->GetSnapRect());
++        if (aR.IsEmpty())
++            continue;
++        for (tools::Long n : { aR.Left(), aR.Center().X(), aR.Right() })
++            aX.push_back({ n, aR.Top(), aR.Bottom() });
++        for (tools::Long n : { aR.Top(), aR.Center().Y(), aR.Bottom() })
++            aY.push_back({ n, aR.Left(), aR.Right() });
++    }
++
++    const tools::Long nDX = lcl_wildosBest({ aMoved.Left(), aMoved.Center().X(), aMoved.Right() }, aX, nRange);
++    const tools::Long nDY = lcl_wildosBest({ aMoved.Top(), aMoved.Center().Y(), aMoved.Bottom() }, aY, nRange);
++    if (std::abs(nDX) <= nRange)
++    {
++        rPnt.AdjustX(nDX);
++        aMoved.Move(nDX, 0);
++    }
++    if (std::abs(nDY) <= nRange)
++    {
++        rPnt.AdjustY(nDY);
++        aMoved.Move(0, nDY);
++    }
++
++    // One line for each position that now lines up, from the selection to
++    // the furthest thing it lines up with.
++    auto lines = [&rGuides](const std::array<tools::Long, 3>& rMoved, tools::Long nFrom,
++                            tools::Long nTo, const std::vector<WildOSTarget>& rTargets, bool bVert) {
++        for (tools::Long nMoved : rMoved)
++        {
++            tools::Long nMin = nFrom, nMax = nTo;
++            bool bHit = false;
++            for (const WildOSTarget& rTarget : rTargets)
++            {
++                if (rTarget.nPos != nMoved)
++                    continue;
++                bHit = true;
++                nMin = std::min(nMin, rTarget.nFrom);
++                nMax = std::max(nMax, rTarget.nTo);
++            }
++            if (!bHit)
++                continue;
++            basegfx::B2DPolygon aLine;
++            aLine.append(bVert ? basegfx::B2DPoint(nMoved, nMin) : basegfx::B2DPoint(nMin, nMoved));
++            aLine.append(bVert ? basegfx::B2DPoint(nMoved, nMax) : basegfx::B2DPoint(nMax, nMoved));
++            rGuides.push_back(aLine);
++        }
++    };
++    if (std::abs(nDX) <= nRange)
++        lines({ aMoved.Left(), aMoved.Center().X(), aMoved.Right() }, aMoved.Top(), aMoved.Bottom(), aX, true);
++    if (std::abs(nDY) <= nRange)
++        lines({ aMoved.Top(), aMoved.Center().Y(), aMoved.Bottom() }, aMoved.Left(), aMoved.Right(), aY, false);
++}
++}
++
+ void SdrDragMove::MoveSdrDrag(const Point& rNoSnapPnt_)
+ {
+     m_nBestXSnap=0;
+@@ -1582,6 +1723,8 @@
+     }
+ 
+     Point aPnt(aNoSnapPnt.X()+m_nBestXSnap,aNoSnapPnt.Y()+m_nBestYSnap);
++    lcl_wildosSmartGuides(this, getSdrDragView(), GetDragPV(), GetMarkedRect(), DragStat().GetStart(),
++                          GetMarkedObjectList(), IsDraggingPoints() || IsDraggingGluePoints(), aPnt);
+     bool bOrtho=getSdrDragView().IsOrtho();
+ 
+     if (bOrtho)
