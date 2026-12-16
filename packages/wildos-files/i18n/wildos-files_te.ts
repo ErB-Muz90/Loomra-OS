@@ -183,6 +183,14 @@
             <source>Select all</source>
             <translation>అన్నీ ఎంచుకో</translation>
         </message>
+        <message>
+            <source>Size column to fit</source>
+            <translation>నిలువు వరుస వెడల్పును సరిపెట్టు</translation>
+        </message>
+        <message>
+            <source>Size all columns to fit</source>
+            <translation>అన్ని నిలువు వరుసల వెడల్పును సరిపెట్టు</translation>
+        </message>
     </context>
     <context>
         <name>DriveFormat</name>

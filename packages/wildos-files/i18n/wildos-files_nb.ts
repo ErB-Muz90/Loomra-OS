@@ -183,6 +183,14 @@
             <source>Select all</source>
             <translation>Merk alt</translation>
         </message>
+        <message>
+            <source>Size column to fit</source>
+            <translation>Tilpass kolonnebredde</translation>
+        </message>
+        <message>
+            <source>Size all columns to fit</source>
+            <translation>Tilpass bredden på alle kolonner</translation>
+        </message>
     </context>
     <context>
         <name>DriveFormat</name>

@@ -183,6 +183,14 @@
             <source>Select all</source>
             <translation>সব নির্বাচন করুন</translation>
         </message>
+        <message>
+            <source>Size column to fit</source>
+            <translation>কলামের মাপ মানানসই করুন</translation>
+        </message>
+        <message>
+            <source>Size all columns to fit</source>
+            <translation>সব কলামের মাপ মানানসই করুন</translation>
+        </message>
     </context>
     <context>
         <name>DriveFormat</name>

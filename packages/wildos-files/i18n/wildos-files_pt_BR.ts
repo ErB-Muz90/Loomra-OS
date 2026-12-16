@@ -183,6 +183,14 @@
             <source>Select all</source>
             <translation>Selecionar tudo</translation>
         </message>
+        <message>
+            <source>Size column to fit</source>
+            <translation>Ajustar tamanho da coluna</translation>
+        </message>
+        <message>
+            <source>Size all columns to fit</source>
+            <translation>Ajustar tamanho de todas as colunas</translation>
+        </message>
     </context>
     <context>
         <name>DriveFormat</name>

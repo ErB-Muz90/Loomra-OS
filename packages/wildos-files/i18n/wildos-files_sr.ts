@@ -183,6 +183,14 @@
             <source>Select all</source>
             <translation>Изабери све</translation>
         </message>
+        <message>
+            <source>Size column to fit</source>
+            <translation>Прилагоди ширину колоне</translation>
+        </message>
+        <message>
+            <source>Size all columns to fit</source>
+            <translation>Прилагоди ширину свих колона</translation>
+        </message>
     </context>
     <context>
         <name>DriveFormat</name>

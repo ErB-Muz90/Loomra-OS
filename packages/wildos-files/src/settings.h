@@ -6,6 +6,7 @@
 #include <QQmlEngine>
 #include <QHash>
 #include <QUrl>
+#include <QVariantMap>
 
 // View options the user changes from the View menu, kept between sessions
 // in wildosfilesrc.
@@ -18,7 +19,7 @@ class Settings : public QObject
     Q_PROPERTY(bool showExtensions READ showExtensions WRITE setShowExtensions NOTIFY showExtensionsChanged)
     Q_PROPERTY(bool showHidden READ showHidden WRITE setShowHidden NOTIFY showHiddenChanged)
     Q_PROPERTY(bool detailsPane READ detailsPane WRITE setDetailsPane NOTIFY detailsPaneChanged)
-    Q_PROPERTY(QList<qreal> columnWeights READ columnWeights WRITE setColumnWeights NOTIFY columnWeightsChanged)
+    Q_PROPERTY(QVariantMap columnWidths READ columnWidths WRITE setColumnWidths NOTIFY columnWidthsChanged)
     Q_PROPERTY(int sidebarWidth READ sidebarWidth WRITE setSidebarWidth NOTIFY sidebarWidthChanged)
     Q_PROPERTY(bool restoreTabs READ restoreTabs WRITE setRestoreTabs NOTIFY restoreTabsChanged)
     Q_PROPERTY(bool itemCheckBoxes READ itemCheckBoxes WRITE setItemCheckBoxes NOTIFY itemCheckBoxesChanged)
@@ -33,8 +34,11 @@ public:
     void setShowHidden(bool on);
     bool detailsPane() const { return m_detailsPane; }
     void setDetailsPane(bool on);
-    QList<qreal> columnWeights() const { return m_columnWeights; }
-    void setColumnWeights(const QList<qreal> &weights);
+    // Details' column widths in pixels, by column ("name", "col2", "col3",
+    // "size" or an added column's id), the same in every folder as File
+    // Explorer keeps them. A column missing here has its starting width.
+    QVariantMap columnWidths() const { return m_columnWidths; }
+    void setColumnWidths(const QVariantMap &widths);
     // Off unless chosen: Files then opens with the tabs its last window
     // had when it closed.
     bool restoreTabs() const { return m_restoreTabs; }
@@ -99,7 +103,7 @@ Q_SIGNALS:
     void showExtensionsChanged();
     void showHiddenChanged();
     void detailsPaneChanged();
-    void columnWeightsChanged();
+    void columnWidthsChanged();
     void sidebarWidthChanged();
     void restoreTabsChanged();
     void itemCheckBoxesChanged();
@@ -114,7 +118,7 @@ private:
     bool m_showExtensions = false;
     bool m_showHidden = false;
     bool m_detailsPane = false;
-    QList<qreal> m_columnWeights;
+    QVariantMap m_columnWidths;
     int m_sidebarWidth = 196;
     bool m_restoreTabs = false;
     bool m_itemCheckBoxes = false;

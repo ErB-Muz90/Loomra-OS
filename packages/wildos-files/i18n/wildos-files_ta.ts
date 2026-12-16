@@ -183,6 +183,14 @@
             <source>Select all</source>
             <translation>அனைத்தையும் தேர்ந்தெடு</translation>
         </message>
+        <message>
+            <source>Size column to fit</source>
+            <translation>நெடுவரிசை அகலத்தைப் பொருத்து</translation>
+        </message>
+        <message>
+            <source>Size all columns to fit</source>
+            <translation>எல்லா நெடுவரிசைகளின் அகலத்தையும் பொருத்து</translation>
+        </message>
     </context>
     <context>
         <name>DriveFormat</name>

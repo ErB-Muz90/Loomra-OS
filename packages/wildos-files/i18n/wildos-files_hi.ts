@@ -183,6 +183,14 @@
             <source>Select all</source>
             <translation>सभी चुनें</translation>
         </message>
+        <message>
+            <source>Size column to fit</source>
+            <translation>कॉलम का आकार फ़िट करें</translation>
+        </message>
+        <message>
+            <source>Size all columns to fit</source>
+            <translation>सभी कॉलम का आकार फ़िट करें</translation>
+        </message>
     </context>
     <context>
         <name>DriveFormat</name>

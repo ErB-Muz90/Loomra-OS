@@ -183,6 +183,14 @@
             <source>Select all</source>
             <translation>Tümünü seç</translation>
         </message>
+        <message>
+            <source>Size column to fit</source>
+            <translation>Sütunu sığacak şekilde boyutlandır</translation>
+        </message>
+        <message>
+            <source>Size all columns to fit</source>
+            <translation>Tüm sütunları sığacak şekilde boyutlandır</translation>
+        </message>
     </context>
     <context>
         <name>DriveFormat</name>

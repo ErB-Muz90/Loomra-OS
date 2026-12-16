@@ -183,6 +183,14 @@
             <source>Select all</source>
             <translation>모두 선택</translation>
         </message>
+        <message>
+            <source>Size column to fit</source>
+            <translation>열 너비 자동 맞춤</translation>
+        </message>
+        <message>
+            <source>Size all columns to fit</source>
+            <translation>모든 열 너비 자동 맞춤</translation>
+        </message>
     </context>
     <context>
         <name>DriveFormat</name>

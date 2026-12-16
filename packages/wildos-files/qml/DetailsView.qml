@@ -4,11 +4,13 @@ import QtQuick
 import QtQuick.Controls
 import WildOS.Files
 import WildOS.UI as UI
+import "columns.js" as Columns
 
 // The details view of FilesDetails.dc.html: Name, Date modified, Type and
-// Size in 2.4 : 1.4 : 1.1 : 0.7 columns, 38px rows. Headers sort; the lines
-// between them resize the columns, and a right click on them adds more.
-// Rows can be grouped under headers that fold away, as in File Explorer.
+// Size columns, 38px rows. Headers sort and a right click on them adds
+// more columns. As in File Explorer, dragging the line after a header sizes
+// that column, double-clicking it fits the column to its contents, and
+// rows can be grouped under headers that fold away.
 // Home is this view with Quick access above the rows.
 FocusScope {
     id: details
@@ -20,30 +22,22 @@ FocusScope {
     // Groups and Home's sections put headers between the rows.
     readonly property bool sectioned: !!folder && (folder.grouped || home)
     readonly property int columnCount: folder ? folder.columnTitles.length : 4
-    // The four columns Details always has keep their widths in Settings;
-    // added ones start at one share each.
-    property var extraWeights: []
-    property var dragWeights: null
-    readonly property var weights: {
-        if (dragWeights) {
-            return dragWeights;
-        }
-        const w = Settings.columnWeights.slice(0, 4);
-        for (let i = 4; i < columnCount; ++i) {
-            w.push(extraWeights[i - 4] ?? 1.0);
-        }
-        return w;
-    }
+    readonly property var columnKeys: Columns.keys(columnCount, folder ? folder.extraColumns : [])
+    // The widths while a line between headers is being dragged; they are
+    // kept in Settings when it is let go.
+    property var dragWidths: null
     readonly property real checkGap: Settings.itemCheckBoxes ? 26 : 0
     readonly property real innerWidth: width - 28 - 24
-    readonly property real weightSum: weights.reduce((a, b) => a + b, 0)
+    readonly property var widths: dragWidths ?? Columns.widths(Settings.columnWidths, columnKeys, innerWidth)
+    // The rows are as wide as their columns, or the window if that is wider.
+    readonly property real rowWidth: Math.max(width - 28, 24 + widths.reduce((a, b) => a + b, 0))
     readonly property int rowStride: Metrics.rowHeight + 2
     // Home's Quick access fills in after the page opens; until the rows
     // are scrolled, the page stays at its top while it does.
     property bool keepTop: true
 
     function colWidth(i) {
-        return innerWidth * weights[i] / weightSum;
+        return widths[i] ?? 0;
     }
 
     function colX(i) {
@@ -52,6 +46,32 @@ FocusScope {
             x += colWidth(k);
         }
         return x;
+    }
+
+    // The width that shows all of column i's title and every row's text in
+    // it, set out as the rows and headers set them out.
+    function fitWidth(i) {
+        const text = folder ? folder.widestText(i, cellFont.font) : 0;
+        const inCells = i === 0 ? text + 42 + checkGap : text + 12;
+        titleMetrics.text = folder ? folder.columnTitles[i] ?? "" : "";
+        const inTitle = titleMetrics.advanceWidth + 6 + 11 + (i === 0 ? 24 + checkGap : 24);
+        return Math.max(Columns.minimum(i), Math.ceil(Math.max(inCells, inTitle)) + 2);
+    }
+
+    function fitColumn(i) {
+        const w = widths.slice();
+        w[i] = fitWidth(i);
+        Settings.columnWidths = Columns.keep(Settings.columnWidths, columnKeys, w, i);
+    }
+
+    function fitAllColumns() {
+        const w = widths.slice();
+        let saved = Settings.columnWidths;
+        for (let i = 0; i < columnCount; ++i) {
+            w[i] = fitWidth(i);
+            saved = Columns.keep(saved, columnKeys, w, i);
+        }
+        Settings.columnWidths = saved;
     }
 
     function startRename(row) {
@@ -84,7 +104,6 @@ FocusScope {
         }
         function onUrlChanged() {
             details.renameRow = -1;
-            details.extraWeights = [];
             details.keepTop = true;
             list.positionViewAtBeginning();
         }
@@ -99,6 +118,11 @@ FocusScope {
         id: header
 
         height: Metrics.fit(34, 12) + 1
+
+        // The lines between the headers show while the pointer is on them.
+        HoverHandler {
+            id: headerHover
+        }
 
         Rectangle {
             anchors.bottom: parent.bottom
@@ -189,12 +213,22 @@ FocusScope {
                     anchors.fill: parent
                     hoverEnabled: true
                     acceptedButtons: Qt.LeftButton | Qt.RightButton
+                    property real pressX
+                    onPressed: mouse => pressX = mouse.x
                     onClicked: mouse => {
                         if (details.home) {
                             return;
                         }
                         if (mouse.button === Qt.RightButton) {
-                            details.view.openColumnMenu(column, mouse.x, mouse.y);
+                            details.view.openColumnMenu(column, mouse.x, mouse.y, [
+                                { text: qsTr("Size column to fit"), run: () => details.fitColumn(column.index) },
+                                { text: qsTr("Size all columns to fit"), run: () => details.fitAllColumns() },
+                                { separator: true }
+                            ]);
+                        } else if (Math.abs(mouse.x - pressX) >= Qt.styleHints.startDragDistance) {
+                            // A press that slid along the header was a
+                            // missed grab of the line, not a click.
+                            return;
                         } else if (column.sorted) {
                             details.folder.sortDescending = !details.folder.sortDescending;
                         } else {
@@ -202,72 +236,82 @@ FocusScope {
                         }
                     }
                 }
+            }
+        }
 
-                // The grip between this column and the next.
-                MouseArea {
-                    visible: column.index < details.columnCount - 1
-                    x: parent.width - 4
-                    width: 8
-                    height: parent.height
-                    cursorShape: Qt.SplitHCursor
-                    hoverEnabled: true
-                    property real startX
-                    property var startWeights
-                    onPressed: mouse => {
-                        startX = mapToItem(header, mouse.x, 0).x;
-                        startWeights = details.weights.slice();
+        // The lines after each column, above every header so a line can be
+        // caught from either side of it.
+        Repeater {
+            model: details.columnCount
+
+            delegate: MouseArea {
+                id: grip
+
+                required property int index
+                property real startX
+                property var startWidths: []
+
+                x: details.colX(index) + details.colWidth(index) - width / 2
+                width: 8
+                height: parent.height
+                cursorShape: Qt.SplitHCursor
+                hoverEnabled: true
+                preventStealing: true
+                Accessible.ignored: true
+
+                onPressed: mouse => {
+                    startX = mapToItem(null, mouse.x, 0).x;
+                    startWidths = details.widths.slice();
+                }
+                onPositionChanged: mouse => {
+                    if (!pressed) {
+                        return;
                     }
-                    onPositionChanged: mouse => {
-                        if (!pressed) {
-                            return;
-                        }
-                        const dx = mapToItem(header, mouse.x, 0).x - startX;
-                        const perPx = details.weightSum / details.innerWidth;
-                        const minW = 70 * perPx;
-                        const i = column.index;
-                        let a = startWeights[i] + dx * perPx;
-                        let b = startWeights[i + 1] - dx * perPx;
-                        if (a < minW) {
-                            b -= minW - a;
-                            a = minW;
-                        }
-                        if (b < minW) {
-                            a -= minW - b;
-                            b = minW;
-                        }
-                        const w = startWeights.slice();
-                        w[i] = a;
-                        w[i + 1] = b;
-                        details.dragWeights = w;
+                    const dx = mapToItem(null, mouse.x, 0).x - startX;
+                    if (details.dragWidths || Math.abs(dx) >= 1) {
+                        details.dragWidths = Columns.dragged(startWidths, index, dx);
                     }
-                    onReleased: {
-                        if (!details.dragWeights) {
-                            return;
-                        }
-                        const w = details.dragWeights;
-                        details.extraWeights = w.slice(4);
-                        Settings.columnWeights = w.slice(0, 4);
-                        details.dragWeights = null;
+                }
+                onReleased: finish()
+                onCanceled: details.dragWidths = null
+                onDoubleClicked: details.fitColumn(index)
+
+                function finish() {
+                    if (!details.dragWidths) {
+                        return;
                     }
-                    Rectangle {
-                        anchors.horizontalCenter: parent.horizontalCenter
-                        width: 1
-                        height: 16
-                        anchors.verticalCenter: parent.verticalCenter
-                        color: Metrics.rule
-                        visible: parent.containsMouse || parent.pressed
-                    }
+                    const w = details.dragWidths;
+                    details.dragWidths = null;
+                    Settings.columnWidths = Columns.keep(Settings.columnWidths, details.columnKeys, w, index);
+                }
+
+                Rectangle {
+                    anchors.horizontalCenter: parent.horizontalCenter
+                    anchors.verticalCenter: parent.verticalCenter
+                    width: 1
+                    height: grip.containsMouse || grip.pressed ? 20 : 16
+                    color: grip.containsMouse || grip.pressed ? UI.Style.inkMuted : Metrics.rule
+                    visible: headerHover.hovered || grip.pressed
                 }
             }
         }
     }
 
-    ColumnHeader {
+    // Kept above the rows, and moved sideways with them when they scroll.
+    Item {
         id: fixedHeader
         visible: !details.home
         x: 14
         y: 8
         width: parent.width - 28
+        height: fixedColumns.height
+        clip: true
+
+        ColumnHeader {
+            id: fixedColumns
+            x: -list.contentX
+            width: details.rowWidth
+        }
     }
 
     ListView {
@@ -288,7 +332,10 @@ FocusScope {
         model: details.folder
         boundsBehavior: Flickable.StopAtBounds
         reuseItems: true
+        contentWidth: details.rowWidth
+        flickableDirection: Flickable.AutoFlickIfNeeded
         ScrollBar.vertical: UI.ScrollBar {}
+        ScrollBar.horizontal: UI.ScrollBar {}
         Accessible.role: Accessible.Table
         Accessible.name: details.folder ? details.folder.title : ""
 
@@ -297,7 +344,7 @@ FocusScope {
         section.property: details.sectioned ? "group" : ""
         section.criteria: ViewSection.FullString
         section.delegate: GroupHeader {
-            width: ListView.view.width
+            width: details.rowWidth
             folder: details.folder
         }
 
@@ -306,12 +353,23 @@ FocusScope {
             onWheel: event => details.view.wheelLayout(event.angleDelta.y)
         }
 
+        // Shift and the wheel scroll columns wider than the window, as in
+        // File Explorer.
+        WheelHandler {
+            acceptedModifiers: Qt.ShiftModifier
+            enabled: list.contentWidth > list.width
+            onWheel: event => {
+                const delta = event.angleDelta.y || event.angleDelta.x;
+                list.contentX = Math.max(0, Math.min(list.contentWidth - list.width, list.contentX - delta / 120 * 48));
+            }
+        }
+
         Background {
             id: background
             view: details.view
             target: details
             parent: list.contentItem
-            width: list.width
+            width: details.rowWidth
             height: Math.max(list.height, list.contentHeight)
             z: -1
             rowsIn: function(rect) {
@@ -347,7 +405,7 @@ FocusScope {
             // also "nothing being renamed".
             renaming: details.renameRow >= 0 && details.renameRow === index
             nameLabel: rowName
-            width: ListView.view.width
+            width: details.rowWidth
             height: collapsed ? 0 : details.rowStride
             visible: !collapsed
             gap: 2
@@ -472,7 +530,9 @@ FocusScope {
             }
 
             QuickAccess {
-                width: parent.width
+                // Stays put while wide columns scroll sideways under it.
+                x: list.contentX
+                width: list.width
                 view: details.view
             }
 
@@ -482,7 +542,7 @@ FocusScope {
             }
 
             ColumnHeader {
-                width: parent.width
+                width: details.rowWidth
             }
 
             Item {
@@ -495,5 +555,24 @@ FocusScope {
     EmptyState {
         anchors.fill: list
         folder: details.folder
+    }
+
+    // Set like the rows' text and the headers' titles, for sizing columns
+    // to fit them.
+    UI.Label {
+        id: cellFont
+        visible: false
+    }
+
+    UI.Label {
+        id: titleFont
+        visible: false
+        font.pixelSize: UI.Style.px(12)
+        font.weight: UI.Style.weightMedium
+    }
+
+    TextMetrics {
+        id: titleMetrics
+        font: titleFont.font
     }
 }

@@ -10,11 +10,6 @@
 
 #include <algorithm>
 
-namespace
-{
-const QList<qreal> designWeights = {2.4, 1.4, 1.1, 0.7};
-}
-
 Settings *Settings::instance()
 {
     static Settings *settings = new Settings;
@@ -36,9 +31,13 @@ Settings::Settings(QObject *parent)
     m_showExtensions = group.readEntry("ShowExtensions", false);
     m_showHidden = group.readEntry("ShowHidden", false);
     m_detailsPane = group.readEntry("DetailsPane", false);
-    m_columnWeights = group.readEntry("ColumnWeights", designWeights);
-    if (m_columnWeights.size() != designWeights.size()) {
-        m_columnWeights = designWeights;
+    const KConfigGroup widths(m_config, QStringLiteral("ColumnWidths"));
+    const QStringList keys = widths.keyList();
+    for (const QString &key : keys) {
+        const int width = widths.readEntry(key, 0);
+        if (width > 0) {
+            m_columnWidths.insert(key, std::clamp(width, 20, 4000));
+        }
     }
     m_sidebarWidth = std::clamp(group.readEntry("SidebarWidth", 196), 140, 420);
     m_restoreTabs = group.readEntry("RestoreTabs", false);
@@ -166,15 +165,28 @@ void Settings::setDetailsPane(bool on)
     }
 }
 
-void Settings::setColumnWeights(const QList<qreal> &weights)
+void Settings::setColumnWidths(const QVariantMap &widths)
 {
-    if (weights.size() == designWeights.size() && weights != m_columnWeights) {
-        m_columnWeights = weights;
-        KConfigGroup group(m_config, QStringLiteral("View"));
-        group.writeEntry("ColumnWeights", weights);
-        m_config->sync();
-        Q_EMIT columnWeightsChanged();
+    QVariantMap clean;
+    for (auto it = widths.cbegin(); it != widths.cend(); ++it) {
+        const int width = qRound(it.value().toDouble());
+        if (!it.key().isEmpty() && width > 0) {
+            clean.insert(it.key(), std::clamp(width, 20, 4000));
+        }
     }
+    if (clean == m_columnWidths) {
+        return;
+    }
+    m_columnWidths = clean;
+    m_config->deleteGroup(QStringLiteral("ColumnWidths"));
+    KConfigGroup group(m_config, QStringLiteral("ColumnWidths"));
+    for (auto it = clean.cbegin(); it != clean.cend(); ++it) {
+        group.writeEntry(it.key(), it.value().toInt());
+    }
+    // Shares of the width, from before the columns had widths of their own.
+    KConfigGroup(m_config, QStringLiteral("View")).deleteEntry("ColumnWeights");
+    m_config->sync();
+    Q_EMIT columnWidthsChanged();
 }
 
 // The two kinds of folder Files gives a default view, as Windows' folder

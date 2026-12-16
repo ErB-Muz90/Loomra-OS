@@ -183,6 +183,14 @@
             <source>Select all</source>
             <translation>Pasirinkti viską</translation>
         </message>
+        <message>
+            <source>Size column to fit</source>
+            <translation>Pritaikyti stulpelio plotį</translation>
+        </message>
+        <message>
+            <source>Size all columns to fit</source>
+            <translation>Pritaikyti visų stulpelių plotį</translation>
+        </message>
     </context>
     <context>
         <name>DriveFormat</name>

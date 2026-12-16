@@ -183,6 +183,14 @@
             <source>Select all</source>
             <translation>すべて選択</translation>
         </message>
+        <message>
+            <source>Size column to fit</source>
+            <translation>列の幅の自動調整</translation>
+        </message>
+        <message>
+            <source>Size all columns to fit</source>
+            <translation>すべての列の幅の自動調整</translation>
+        </message>
     </context>
     <context>
         <name>DriveFormat</name>

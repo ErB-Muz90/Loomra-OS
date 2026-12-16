@@ -1,3 +1,13 @@
+wildos-files (0.1.52) trixie; urgency=medium
+
+  * Drag the line between two column headers in Details to change a
+    column's width, or double-click it to fit the column to its contents,
+    as in File Explorer. Right-click a header to size one column or all of
+    them to fit. Columns wider than the window scroll sideways, and Files
+    remembers the widths.
+
+ -- Wild OS Developers <dev@wildos.io>  Wed, 16 Dec 2026 16:33:55 +0000
+
 wildos-files (0.1.51) trixie; urgency=medium
 
   * Folders pinned to the sidebar can be put in any order, as in Quick

@@ -183,6 +183,14 @@
             <source>Select all</source>
             <translation>Chọn tất cả</translation>
         </message>
+        <message>
+            <source>Size column to fit</source>
+            <translation>Điều chỉnh độ rộng cột cho vừa</translation>
+        </message>
+        <message>
+            <source>Size all columns to fit</source>
+            <translation>Điều chỉnh độ rộng mọi cột cho vừa</translation>
+        </message>
     </context>
     <context>
         <name>DriveFormat</name>

@@ -183,6 +183,14 @@
             <source>Select all</source>
             <translation>Vali kõik</translation>
         </message>
+        <message>
+            <source>Size column to fit</source>
+            <translation>Sobita veeru laius</translation>
+        </message>
+        <message>
+            <source>Size all columns to fit</source>
+            <translation>Sobita kõigi veergude laius</translation>
+        </message>
     </context>
     <context>
         <name>DriveFormat</name>

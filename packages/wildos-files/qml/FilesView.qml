@@ -536,16 +536,18 @@ Item {
     }
 
     // A right click on the column titles: the columns Details can show.
-    function openColumnMenu(anchorItem, x, y) {
+    // sizing: the entries for sizing columns to fit, which go first, as in
+    // File Explorer.
+    function openColumnMenu(anchorItem, x, y, sizing) {
         if (!folder || folder.kind === "home") {
             return;
         }
-        const entries = folder.columnChoices().map(c => ({
+        const entries = (sizing || []).concat(folder.columnChoices().map(c => ({
             text: c.title,
             checked: c.checked,
             enabled: !c.fixed,
             run: () => root.folder.toggleColumn(c.id)
-        }));
+        })));
         openMenu(entries, anchorItem, false, x, y, 220);
     }
 

@@ -183,6 +183,14 @@
             <source>Select all</source>
             <translation>Markera alla</translation>
         </message>
+        <message>
+            <source>Size column to fit</source>
+            <translation>Anpassa kolumnbredd</translation>
+        </message>
+        <message>
+            <source>Size all columns to fit</source>
+            <translation>Anpassa bredden på alla kolumner</translation>
+        </message>
     </context>
     <context>
         <name>DriveFormat</name>

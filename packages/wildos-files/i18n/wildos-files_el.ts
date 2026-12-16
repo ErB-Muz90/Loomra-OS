@@ -183,6 +183,14 @@
             <source>Select all</source>
             <translation>Επιλογή όλων</translation>
         </message>
+        <message>
+            <source>Size column to fit</source>
+            <translation>Προσαρμογή πλάτους στήλης</translation>
+        </message>
+        <message>
+            <source>Size all columns to fit</source>
+            <translation>Προσαρμογή πλάτους όλων των στηλών</translation>
+        </message>
     </context>
     <context>
         <name>DriveFormat</name>

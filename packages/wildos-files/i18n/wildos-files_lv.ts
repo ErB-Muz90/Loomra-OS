@@ -183,6 +183,14 @@
             <source>Select all</source>
             <translation>Atlasīt visu</translation>
         </message>
+        <message>
+            <source>Size column to fit</source>
+            <translation>Pielāgot kolonnas platumu</translation>
+        </message>
+        <message>
+            <source>Size all columns to fit</source>
+            <translation>Pielāgot visu kolonnu platumu</translation>
+        </message>
     </context>
     <context>
         <name>DriveFormat</name>

@@ -183,6 +183,14 @@
             <source>Select all</source>
             <translation>Selectare totală</translation>
         </message>
+        <message>
+            <source>Size column to fit</source>
+            <translation>Potrivește lățimea coloanei</translation>
+        </message>
+        <message>
+            <source>Size all columns to fit</source>
+            <translation>Potrivește lățimea tuturor coloanelor</translation>
+        </message>
     </context>
     <context>
         <name>DriveFormat</name>

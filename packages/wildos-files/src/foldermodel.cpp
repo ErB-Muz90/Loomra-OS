@@ -18,6 +18,7 @@
 #include <QDir>
 #include <QFile>
 #include <QFileInfo>
+#include <QFontMetricsF>
 #include <QImageReader>
 #include <QLocale>
 #include <QMimeDatabase>
@@ -25,6 +26,9 @@
 #include <QStandardPaths>
 #include <QStorageInfo>
 #include <QtConcurrentRun>
+
+#include <algorithm>
+#include <cmath>
 
 namespace
 {
@@ -740,6 +744,21 @@ QVariantList FolderModel::columnChoices() const
         list.append(QVariantMap{{QStringLiteral("id"), id}, {QStringLiteral("title"), extraTitle(id)}, {QStringLiteral("checked"), m_extra.contains(id)}, {QStringLiteral("fixed"), false}});
     }
     return list;
+}
+
+qreal FolderModel::widestText(int column, const QFont &font) const
+{
+    const QFontMetricsF metrics(font);
+    const QString extraId = column >= 4 ? extraColumns().value(column - 4) : QString();
+    if (column >= 4 && extraId.isEmpty()) {
+        return 0;
+    }
+    qreal widest = 0;
+    for (const Entry &e : m_rows) {
+        const QString text = column == 0 ? e.name : column == 1 ? e.col2 : column == 2 ? e.col3 : column == 3 ? e.sizeText : extraText(e, extraId);
+        widest = std::max(widest, metrics.horizontalAdvance(text));
+    }
+    return std::ceil(widest);
 }
 
 void FolderModel::toggleColumn(const QString &id)

@@ -183,6 +183,14 @@
             <source>Select all</source>
             <translation>Piliin lahat</translation>
         </message>
+        <message>
+            <source>Size column to fit</source>
+            <translation>I-size ang column para magkasya</translation>
+        </message>
+        <message>
+            <source>Size all columns to fit</source>
+            <translation>I-size ang lahat ng column para magkasya</translation>
+        </message>
     </context>
     <context>
         <name>DriveFormat</name>

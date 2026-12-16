@@ -183,6 +183,14 @@
             <source>Select all</source>
             <translation>Alles selecteren</translation>
         </message>
+        <message>
+            <source>Size column to fit</source>
+            <translation>Kolombreedte aanpassen</translation>
+        </message>
+        <message>
+            <source>Size all columns to fit</source>
+            <translation>Breedte van alle kolommen aanpassen</translation>
+        </message>
     </context>
     <context>
         <name>DriveFormat</name>

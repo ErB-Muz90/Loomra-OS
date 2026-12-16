@@ -183,6 +183,14 @@
             <source>Select all</source>
             <translation>全選</translation>
         </message>
+        <message>
+            <source>Size column to fit</source>
+            <translation>將欄寬調整為適當大小</translation>
+        </message>
+        <message>
+            <source>Size all columns to fit</source>
+            <translation>將所有欄寬調整為適當大小</translation>
+        </message>
     </context>
     <context>
         <name>DriveFormat</name>

@@ -183,6 +183,14 @@
             <source>Select all</source>
             <translation>Vybrat vše</translation>
         </message>
+        <message>
+            <source>Size column to fit</source>
+            <translation>Přizpůsobit velikost sloupce</translation>
+        </message>
+        <message>
+            <source>Size all columns to fit</source>
+            <translation>Přizpůsobit velikost všech sloupců</translation>
+        </message>
     </context>
     <context>
         <name>DriveFormat</name>

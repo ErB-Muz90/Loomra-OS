@@ -3,6 +3,7 @@
 #include <KFileItem>
 #include <QAbstractListModel>
 #include <QCollator>
+#include <QFont>
 #include <KIO/ListJob>
 #include <QPointer>
 #include <QQmlEngine>
@@ -192,6 +193,10 @@ public:
     // column Details can show.
     Q_INVOKABLE QVariantList columnChoices() const;
     Q_INVOKABLE void toggleColumn(const QString &id);
+    // How wide the longest text in a column is in this font, for sizing
+    // the column to fit as File Explorer does. Rows folded away count too,
+    // so opening a group never shows cut-off text.
+    Q_INVOKABLE qreal widestText(int column, const QFont &font) const;
     // Folds a group away under its header, or opens it again.
     Q_INVOKABLE void toggleGroup(const QString &group);
     Q_INVOKABLE int groupSize(const QString &group) const;
