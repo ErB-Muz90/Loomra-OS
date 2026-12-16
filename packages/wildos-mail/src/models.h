@@ -2,7 +2,9 @@
 
 #include <QAbstractListModel>
 #include <QDateTime>
+#include <QHash>
 #include <QList>
+#include <QSet>
 #include <QString>
 #include <QStringList>
 
@@ -92,6 +94,9 @@ struct MessageRow {
     QStringList keywords;
     // A dated follow-up flag (Camel's "due-by" tag, as Evolution writes it).
     QDateTime due;
+    // Camel's hash of the Message-ID header, 0 when there is none: the same
+    // message filed under several Gmail labels has the same one.
+    quint64 messageId = 0;
 
     bool operator==(const MessageRow &) const = default;
 
@@ -144,6 +149,7 @@ public:
         ThreadCountRole,
         CategoriesRole,
         SizeRole,
+        SelectedRole,
     };
 
     explicit MessageModel(QObject *parent = nullptr);
@@ -207,6 +213,12 @@ public:
     // reload from Camel confirms or corrects them.
     void removeKeys(const QStringList &keys);
     void updateRow(const QString &key, const std::function<void(MessageRow &)> &change);
+    // The selected messages, which rows read as isSelected. Only the rows
+    // whose state changed are told.
+    void setSelection(const QStringList &keys);
+    // When the first snoozed message still held back is due, so a timer
+    // can bring it back then and not before.
+    QDateTime nextSnoozeEnd() const;
     const MessageRow *rowAt(int index) const;
     Q_INVOKABLE int indexOf(const QString &key) const;
     Q_INVOKABLE QString keyAt(int index) const;
@@ -245,6 +257,14 @@ Q_SIGNALS:
 
 private:
     void applyFilter();
+    // The rows of `rows` the list shows, in order, with the conversation
+    // sizes when conversations are on.
+    QList<int> filterRows(const QList<MessageRow> &rows, QHash<QString, int> *threadCounts) const;
+    // m_all, with each row's key worked out once and an index from key to
+    // place, so finding a row never walks the list.
+    void setAll(const QList<MessageRow> &rows);
+    void reindexVisible();
+    void announceRows(const QList<int> &rows, const QList<int> &roles = {});
     bool before(const MessageRow &a, const MessageRow &b) const;
     QString sectionFor(const MessageRow &r) const;
     QVariantList categoriesFor(const MessageRow &r) const;
@@ -261,5 +281,10 @@ private:
     bool m_conversations = false;
     QHash<QString, int> m_threadCounts;
     QList<MessageRow> m_all;
+    QList<QString> m_keys;
+    QHash<QString, int> m_index;
     QList<int> m_visible;
+    // For each row of m_all, where it is in m_visible, or -1.
+    QList<int> m_shownAt;
+    QSet<QString> m_selected;
 };

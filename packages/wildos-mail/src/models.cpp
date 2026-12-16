@@ -65,25 +65,92 @@ int FolderModel::headerRow(const QString &accountId) const
     return -1;
 }
 
+namespace
+{
+QString entryKey(const FolderEntry &e)
+{
+    return QString::number(int(e.kind)) + QLatin1Char('\x1f') + e.accountId + QLatin1Char('\x1f') + e.fullName;
+}
+}
+
 void FolderModel::reset(const QList<FolderEntry> &entries)
 {
-    // Only the counts changed: update in place so the pane doesn't flicker.
-    if (entries.size() == m_entries.size()) {
-        bool same = true;
-        for (int i = 0; i < entries.size() && same; ++i) {
-            same = entries[i].kind == m_entries[i].kind && entries[i].accountId == m_entries[i].accountId
-                && entries[i].fullName == m_entries[i].fullName && entries[i].expanded == m_entries[i].expanded
-                && entries[i].displayName == m_entries[i].displayName;
-        }
-        if (same) {
-            m_entries = entries;
-            Q_EMIT dataChanged(index(0), index(m_entries.size() - 1), {UnreadRole});
-            return;
+    QStringList oldKeys, newKeys;
+    for (const FolderEntry &e : std::as_const(m_entries)) {
+        oldKeys.append(entryKey(e));
+    }
+    for (const FolderEntry &e : entries) {
+        newKeys.append(entryKey(e));
+    }
+    const QSet<QString> oldSet(oldKeys.cbegin(), oldKeys.cend());
+    const QSet<QString> newSet(newKeys.cbegin(), newKeys.cend());
+    QStringList oldCommon, newCommon;
+    for (const QString &k : std::as_const(oldKeys)) {
+        if (newSet.contains(k)) {
+            oldCommon.append(k);
         }
     }
-    beginResetModel();
+    for (const QString &k : std::as_const(newKeys)) {
+        if (oldSet.contains(k)) {
+            newCommon.append(k);
+        }
+    }
+    // Folders shown or hidden under an account (opening or closing it, a
+    // folder made or deleted) come and go in place, so the pane can slide
+    // them in; anything else, such as accounts changing order, starts over.
+    if (m_entries.isEmpty() || oldCommon != newCommon || oldSet.size() != oldKeys.size() || newSet.size() != newKeys.size()) {
+        beginResetModel();
+        m_entries = entries;
+        endResetModel();
+        return;
+    }
+    for (int i = m_entries.size() - 1; i >= 0;) {
+        if (newSet.contains(oldKeys.at(i))) {
+            --i;
+            continue;
+        }
+        int first = i;
+        while (first > 0 && !newSet.contains(oldKeys.at(first - 1))) {
+            --first;
+        }
+        beginRemoveRows({}, first, i);
+        m_entries.remove(first, i - first + 1);
+        endRemoveRows();
+        i = first - 1;
+    }
+    for (int j = 0; j < entries.size();) {
+        if (oldSet.contains(newKeys.at(j))) {
+            ++j;
+            continue;
+        }
+        int last = j;
+        while (last + 1 < entries.size() && !oldSet.contains(newKeys.at(last + 1))) {
+            ++last;
+        }
+        beginInsertRows({}, j, last);
+        for (int k = j; k <= last; ++k) {
+            m_entries.insert(k, entries.at(k));
+        }
+        endInsertRows();
+        j = last + 1;
+    }
+    // The rows left are the same ones in the same places: counts, names and
+    // whether an account is open may have changed.
+    int first = -1;
+    int last = -1;
+    for (int j = 0; j < entries.size(); ++j) {
+        const FolderEntry &was = m_entries.at(j);
+        const FolderEntry &now = entries.at(j);
+        if (was.unread != now.unread || was.total != now.total || was.displayName != now.displayName || was.expanded != now.expanded
+            || was.role != now.role || was.depth != now.depth) {
+            first = first < 0 ? j : first;
+            last = j;
+        }
+    }
     m_entries = entries;
-    endResetModel();
+    if (first >= 0) {
+        Q_EMIT dataChanged(index(first), index(last));
+    }
 }
 
 MessageModel::MessageModel(QObject *parent)
@@ -295,10 +362,12 @@ QString MessageModel::sectionFor(const MessageRow &r) const
 
 void MessageModel::resort()
 {
-    beginResetModel();
-    std::stable_sort(m_all.begin(), m_all.end(), [this](const MessageRow &a, const MessageRow &b) {
+    QList<MessageRow> sorted = m_all;
+    std::stable_sort(sorted.begin(), sorted.end(), [this](const MessageRow &a, const MessageRow &b) {
         return before(a, b);
     });
+    beginResetModel();
+    setAll(sorted);
     applyFilter();
     endResetModel();
 }
@@ -341,7 +410,7 @@ QVariant MessageModel::data(const QModelIndex &index, int role) const
     }
     switch (role) {
     case KeyRole:
-        return r->key();
+        return m_keys.at(m_visible.at(index.row()));
     case FromRole:
         return r->draft || r->outgoing ? (r->to.isEmpty() ? tr("(No recipient)") : r->to) : r->fromName;
     case FromAddressRole:
@@ -378,6 +447,8 @@ QVariant MessageModel::data(const QModelIndex &index, int role) const
         return categoriesFor(*r);
     case SizeRole:
         return r->size;
+    case SelectedRole:
+        return m_selected.contains(m_keys.at(m_visible.at(index.row())));
     }
     return {};
 }
@@ -404,6 +475,7 @@ QHash<int, QByteArray> MessageModel::roleNames() const
         {ThreadCountRole, "threadCount"},
         {CategoriesRole, "categories"},
         {SizeRole, "size"},
+        {SelectedRole, "isSelected"},
     };
 }
 
@@ -420,57 +492,105 @@ void MessageModel::setFilter(const QString &filter)
     Q_EMIT countChanged();
 }
 
+void MessageModel::setAll(const QList<MessageRow> &rows)
+{
+    m_all = rows;
+    m_keys.clear();
+    m_keys.reserve(m_all.size());
+    m_index.clear();
+    m_index.reserve(m_all.size());
+    for (int i = 0; i < m_all.size(); ++i) {
+        m_keys.append(m_all.at(i).key());
+        m_index.insert(m_keys.constLast(), i);
+    }
+}
+
+void MessageModel::reindexVisible()
+{
+    m_shownAt.fill(-1, m_all.size());
+    for (int j = 0; j < m_visible.size(); ++j) {
+        m_shownAt[m_visible.at(j)] = j;
+    }
+}
+
+// One dataChanged for a run of neighbouring rows rather than one each.
+void MessageModel::announceRows(const QList<int> &rows, const QList<int> &roles)
+{
+    int first = -1;
+    int last = -1;
+    for (int j : rows) {
+        if (first >= 0 && j == last + 1) {
+            last = j;
+            continue;
+        }
+        if (first >= 0) {
+            Q_EMIT dataChanged(index(first), index(last), roles);
+        }
+        first = last = j;
+    }
+    if (first >= 0) {
+        Q_EMIT dataChanged(index(first), index(last), roles);
+    }
+}
+
 void MessageModel::reset(const QList<MessageRow> &rows)
 {
     QList<MessageRow> sorted = rows;
     std::stable_sort(sorted.begin(), sorted.end(), [this](const MessageRow &a, const MessageRow &b) {
         return before(a, b);
     });
-
-    QStringList oldKeys;
-    QHash<QString, MessageRow> oldRows;
-    for (int v : std::as_const(m_visible)) {
-        oldKeys.append(m_all.at(v).key());
-        oldRows.insert(oldKeys.constLast(), m_all.at(v));
+    QHash<QString, int> newThreadCounts;
+    const QList<int> newVisible = filterRows(sorted, &newThreadCounts);
+    QStringList newKeys;
+    newKeys.reserve(newVisible.size());
+    for (int v : newVisible) {
+        newKeys.append(sorted.at(v).key());
     }
-    const QList<MessageRow> oldAll = m_all;
-    const QList<int> oldVisible = m_visible;
-    const QHash<QString, int> oldThreadCounts = m_threadCounts;
+    QStringList oldKeys;
+    oldKeys.reserve(m_visible.size());
+    for (int v : std::as_const(m_visible)) {
+        oldKeys.append(m_keys.at(v));
+    }
+
     // Only rows whose shown details changed are redrawn. Telling the list
     // every row changed on every reload re-ran every delegate's bindings
     // many times a second while a big mailbox synced, which kept QML's
     // garbage collector busy enough to crash Qt 6.8.
-    const auto announceChanged = [this, &oldRows, &oldThreadCounts]() {
-        for (int j = 0; j < m_visible.size(); ++j) {
-            const MessageRow &now = m_all.at(m_visible.at(j));
-            const auto was = oldRows.constFind(now.key());
-            if (was == oldRows.constEnd()) {
-                continue;
-            }
-            const QString t = topic(now.subject);
-            if (!(*was == now) || oldThreadCounts.value(t, 1) != m_threadCounts.value(t, 1)) {
-                Q_EMIT dataChanged(index(j), index(j));
+    const auto differs = [&](const QString &key, const MessageRow &now) {
+        const int was = m_index.value(key, -1);
+        if (was < 0) {
+            return false;
+        }
+        if (!(m_all.at(was) == now)) {
+            return true;
+        }
+        if (!m_conversations) {
+            return false;
+        }
+        const QString t = topic(now.subject);
+        return m_threadCounts.value(t, 1) != newThreadCounts.value(t, 1);
+    };
+
+    if (oldKeys == newKeys) {
+        QList<int> changed;
+        for (int j = 0; j < newKeys.size(); ++j) {
+            if (differs(newKeys.at(j), sorted.at(newVisible.at(j)))) {
+                changed.append(j);
             }
         }
-    };
-    m_all = sorted;
-    m_visible.clear();
-    applyFilter();
-    const QList<int> newVisible = m_visible;
-    QStringList newKeys;
-    for (int v : newVisible) {
-        newKeys.append(m_all.at(v).key());
-    }
-    if (oldKeys == newKeys) {
-        announceChanged();
+        setAll(sorted);
+        m_visible = newVisible;
+        m_threadCounts = newThreadCounts;
+        reindexVisible();
+        announceRows(changed);
         Q_EMIT countChanged();
         return;
     }
 
     // Only the rows that came or went change in the list, so what is on
     // screen stays put, keeps its place and selection, and nothing is built
-    // again. A reload that reorders rows (a pin, a changed date) is the one
-    // case the list starts over.
+    // again. Search results and new mail arriving in any number are added
+    // where they belong.
     const QSet<QString> newSet(newKeys.cbegin(), newKeys.cend());
     const QSet<QString> oldSet(oldKeys.cbegin(), oldKeys.cend());
     QStringList oldCommon, newCommon;
@@ -486,94 +606,165 @@ void MessageModel::reset(const QList<MessageRow> &rows)
             commonVisible.append(newVisible.at(j));
         }
     }
-    // Another folder or account, or a big change: the list is replaced
-    // outright. Animating hundreds of rows out while others come in would
-    // show both at once.
-    const qsizetype changes = (oldKeys.size() - oldCommon.size()) + (newKeys.size() - newCommon.size());
-    if (oldCommon != newCommon || oldCommon.isEmpty() || changes > 20) {
-        // The views still hold the old rows until the reset begins.
-        m_all = oldAll;
-        m_visible = oldVisible;
+    // Another folder or account, a reorder (a pin, a changed date), or many
+    // rows going while others come: the list is replaced outright.
+    // Animating hundreds of rows out while others come in would show both
+    // at once.
+    const qsizetype removed = oldKeys.size() - oldCommon.size();
+    const qsizetype added = newKeys.size() - newCommon.size();
+    if (oldCommon != newCommon || oldCommon.isEmpty() || (removed > 20 && added > 0)) {
         beginResetModel();
-        m_all = sorted;
+        setAll(sorted);
         m_visible = newVisible;
+        m_threadCounts = newThreadCounts;
+        reindexVisible();
         endResetModel();
         Q_EMIT countChanged();
         return;
     }
 
-    // Removals first, against the old rows.
-    m_all = oldAll;
-    m_visible = oldVisible;
-    for (int i = m_visible.size() - 1; i >= 0; --i) {
-        if (!newSet.contains(oldKeys.at(i))) {
-            beginRemoveRows({}, i, i);
-            m_visible.removeAt(i);
-            endRemoveRows();
+    QList<int> changed;
+    for (int j = 0; j < newKeys.size(); ++j) {
+        if (oldSet.contains(newKeys.at(j)) && differs(newKeys.at(j), sorted.at(newVisible.at(j)))) {
+            changed.append(j);
         }
+    }
+
+    // Removals first, against the old rows, a run at a time.
+    for (int i = m_visible.size() - 1; i >= 0;) {
+        if (newSet.contains(oldKeys.at(i))) {
+            --i;
+            continue;
+        }
+        int first = i;
+        while (first > 0 && !newSet.contains(oldKeys.at(first - 1))) {
+            --first;
+        }
+        beginRemoveRows({}, first, i);
+        m_visible.remove(first, i - first + 1);
+        endRemoveRows();
+        i = first - 1;
     }
     // The rows left are the same ones in the same order: point them at the
     // new data, then insert the new rows where they belong.
-    m_all = sorted;
+    setAll(sorted);
     m_visible = commonVisible;
-    for (int j = 0; j < newKeys.size(); ++j) {
-        if (!oldSet.contains(newKeys.at(j))) {
-            beginInsertRows({}, j, j);
-            m_visible.insert(j, newVisible.at(j));
-            endInsertRows();
+    m_threadCounts = newThreadCounts;
+    for (int j = 0; j < newKeys.size();) {
+        if (oldSet.contains(newKeys.at(j))) {
+            ++j;
+            continue;
         }
+        int last = j;
+        while (last + 1 < newKeys.size() && !oldSet.contains(newKeys.at(last + 1))) {
+            ++last;
+        }
+        beginInsertRows({}, j, last);
+        for (int k = j; k <= last; ++k) {
+            m_visible.insert(k, newVisible.at(k));
+        }
+        endInsertRows();
+        j = last + 1;
     }
-    announceChanged();
+    reindexVisible();
+    announceRows(changed);
     Q_EMIT countChanged();
 }
 
 void MessageModel::removeKeys(const QStringList &keys)
 {
     const QSet<QString> gone(keys.cbegin(), keys.cend());
-    for (int i = m_visible.size() - 1; i >= 0; --i) {
-        if (gone.contains(m_all.at(m_visible.at(i)).key())) {
-            beginRemoveRows({}, i, i);
-            m_visible.removeAt(i);
-            endRemoveRows();
+    for (int i = m_visible.size() - 1; i >= 0;) {
+        if (!gone.contains(m_keys.at(m_visible.at(i)))) {
+            --i;
+            continue;
         }
+        int first = i;
+        while (first > 0 && gone.contains(m_keys.at(m_visible.at(first - 1)))) {
+            --first;
+        }
+        beginRemoveRows({}, first, i);
+        m_visible.remove(first, i - first + 1);
+        endRemoveRows();
+        i = first - 1;
     }
     QList<MessageRow> kept;
-    QHash<int, int> newIndex;
+    kept.reserve(m_all.size());
+    QList<int> newIndex(m_all.size(), -1);
     for (int i = 0; i < m_all.size(); ++i) {
-        if (!gone.contains(m_all.at(i).key())) {
-            newIndex.insert(i, kept.size());
+        if (!gone.contains(m_keys.at(i))) {
+            newIndex[i] = kept.size();
             kept.append(m_all.at(i));
         }
     }
     for (int &v : m_visible) {
-        v = newIndex.value(v);
+        v = newIndex.at(v);
     }
-    m_all = kept;
+    setAll(kept);
+    reindexVisible();
     Q_EMIT countChanged();
 }
 
 void MessageModel::updateRow(const QString &key, const std::function<void(MessageRow &)> &change)
 {
-    for (int i = 0; i < m_all.size(); ++i) {
-        if (m_all[i].key() == key) {
-            change(m_all[i]);
-            const int shown = m_visible.indexOf(i);
-            if (shown >= 0) {
-                Q_EMIT dataChanged(index(shown), index(shown));
+    const int i = m_index.value(key, -1);
+    if (i < 0) {
+        return;
+    }
+    change(m_all[i]);
+    const int shown = indexOf(key);
+    if (shown >= 0) {
+        Q_EMIT dataChanged(index(shown), index(shown));
+    }
+}
+
+void MessageModel::setSelection(const QStringList &keys)
+{
+    const QSet<QString> now(keys.cbegin(), keys.cend());
+    if (now == m_selected) {
+        return;
+    }
+    QList<int> changed;
+    for (const QString &k : std::as_const(m_selected)) {
+        if (!now.contains(k)) {
+            if (const int j = indexOf(k); j >= 0) {
+                changed.append(j);
             }
-            return;
         }
     }
+    for (const QString &k : now) {
+        if (!m_selected.contains(k)) {
+            if (const int j = indexOf(k); j >= 0) {
+                changed.append(j);
+            }
+        }
+    }
+    m_selected = now;
+    if (changed.isEmpty()) {
+        return;
+    }
+    // One signal for the whole span: after Select all in a big folder, a
+    // signal for each row cost more than redrawing the few on screen.
+    const auto [low, high] = std::minmax_element(changed.cbegin(), changed.cend());
+    Q_EMIT dataChanged(index(*low), index(*high), {SelectedRole});
+}
+
+QDateTime MessageModel::nextSnoozeEnd() const
+{
+    const QDateTime now = QDateTime::currentDateTime();
+    QDateTime next;
+    for (const MessageRow &r : m_all) {
+        if (r.snoozedUntil.isValid() && r.snoozedUntil > now && (!next.isValid() || r.snoozedUntil < next)) {
+            next = r.snoozedUntil;
+        }
+    }
+    return next;
 }
 
 const MessageRow *MessageModel::row(const QString &key) const
 {
-    for (const MessageRow &r : m_all) {
-        if (r.key() == key) {
-            return &r;
-        }
-    }
-    return nullptr;
+    const int i = m_index.value(key, -1);
+    return i < 0 ? nullptr : &m_all.at(i);
 }
 
 const MessageRow *MessageModel::rowAt(int i) const
@@ -586,8 +777,18 @@ const MessageRow *MessageModel::rowAt(int i) const
 
 int MessageModel::indexOf(const QString &key) const
 {
+    const int at = m_index.value(key, -1);
+    if (at < 0) {
+        return -1;
+    }
+    const int shown = m_shownAt.value(at, -1);
+    if (shown >= 0 && shown < m_visible.size() && m_visible.at(shown) == at) {
+        return shown;
+    }
+    // Asked for while rows are being added or taken away, before the index
+    // of shown rows is rebuilt.
     for (int i = 0; i < m_visible.size(); ++i) {
-        if (m_all.at(m_visible.at(i)).key() == key) {
+        if (m_visible.at(i) == at) {
             return i;
         }
     }
@@ -596,8 +797,10 @@ int MessageModel::indexOf(const QString &key) const
 
 QString MessageModel::keyAt(int i) const
 {
-    const MessageRow *r = rowAt(i);
-    return r ? r->key() : QString();
+    if (i < 0 || i >= m_visible.size()) {
+        return {};
+    }
+    return m_keys.at(m_visible.at(i));
 }
 
 QString MessageModel::neighbour(const QString &key, bool previousFirst) const
@@ -617,12 +820,21 @@ QString MessageModel::neighbour(const QString &key, bool previousFirst) const
 
 void MessageModel::applyFilter()
 {
-    m_visible.clear();
-    m_threadCounts.clear();
+    m_visible = filterRows(m_all, &m_threadCounts);
+    reindexVisible();
+}
+
+QList<int> MessageModel::filterRows(const QList<MessageRow> &rows, QHash<QString, int> *threadCounts) const
+{
+    QList<int> visible;
+    visible.reserve(rows.size());
+    threadCounts->clear();
     QSet<QString> shown;
     const QDateTime now = QDateTime::currentDateTime();
-    for (int i = 0; i < m_all.size(); ++i) {
-        const MessageRow &r = m_all.at(i);
+    const bool category = m_filter.startsWith(QLatin1String("category:"));
+    const QString keyword = category ? keywordFor(m_filter.mid(9)) : QString();
+    for (int i = 0; i < rows.size(); ++i) {
+        const MessageRow &r = rows.at(i);
         if (r.snoozedUntil.isValid() && r.snoozedUntil > now) {
             continue;
         }
@@ -630,21 +842,22 @@ void MessageModel::applyFilter()
             || (m_filter == QLatin1String("attachments") && !r.attachment)) {
             continue;
         }
-        if (m_filter.startsWith(QLatin1String("category:")) && !r.keywords.contains(keywordFor(m_filter.mid(9)))) {
+        if (category && !r.keywords.contains(keyword)) {
             continue;
         }
-        // m_all is in the list's order, so the first of each topic is the
+        // rows are in the list's order, so the first of each topic is the
         // one the conversation shows.
         if (m_conversations && !r.subject.trimmed().isEmpty()) {
             const QString t = topic(r.subject);
-            m_threadCounts[t] += 1;
+            (*threadCounts)[t] += 1;
             if (shown.contains(t)) {
                 continue;
             }
             shown.insert(t);
         }
-        m_visible.append(i);
+        visible.append(i);
     }
+    return visible;
 }
 
 int MessageModel::colourOf(const QString &address)
