@@ -1,0 +1,142 @@
+Description: The Document Recovery dialogs name Write, Tables or Slides
+ After a crash the recovery dialogs read "LibreOffice 26.8 Document
+ Recovery" and "LibreOffice will attempt to recover...", the one place
+ people would meet that name.
+ The titles drop the product name and version ("Document Recovery"), and
+ elsewhere the app whose documents are listed takes LibreOffice's place
+ (Write, Tables or Slides; Wild OS when they come from more than one). The
+ replacement works on the translated text, so every language keeps its
+ translation.
+Author: Wild OS Developers <dev@wildos.io>
+Forwarded: not-needed
+
+--- a/svx/source/dialog/docrecovery.cxx
++++ b/svx/source/dialog/docrecovery.cxx
+@@ -47,6 +47,9 @@
+ #include <osl/diagnose.h>
+ #include <osl/file.hxx>
+ #include <unotools/pathoptions.hxx>
++#include <unotools/configmgr.hxx>
++
++#include <initializer_list>
+ 
+ namespace svx::DocRecovery
+ {
+@@ -83,6 +86,65 @@
+         static_cast<SystemWindow*>(pWindow.get())
+             ->SetIcon(static_cast<sal_uInt16>(SvtModuleOptions().GetFactoryIcon(eFactory)));
+ }
++
++// Wild OS: a crash should not be the one time people meet LibreOffice's
++// name. The dialogs name the app whose documents they recover, or Wild OS
++// when those come from more than one.
++OUString lcl_wildosAppName(const TURLList& rURLs)
++{
++    OUString aName;
++    for (const TURLInfo& rInfo : rURLs)
++    {
++        OUString aDoc;
++        switch (SvtModuleOptions::ClassifyFactoryByServiceName(rInfo.Module))
++        {
++            case SvtModuleOptions::EFactory::WRITER:
++            case SvtModuleOptions::EFactory::WRITERWEB:
++            case SvtModuleOptions::EFactory::WRITERGLOBAL:
++                aDoc = u"Write"_ustr;
++                break;
++            case SvtModuleOptions::EFactory::CALC:
++                aDoc = u"Tables"_ustr;
++                break;
++            case SvtModuleOptions::EFactory::IMPRESS:
++                aDoc = u"Slides"_ustr;
++                break;
++            default:
++                return u"Wild OS"_ustr;
++        }
++        if (!aName.isEmpty() && aName != aDoc)
++            return u"Wild OS"_ustr;
++        aName = aDoc;
++    }
++    return aName.isEmpty() ? u"Wild OS"_ustr : aName;
++}
++
++// Titles read "LibreOffice 26.8 Document Recovery" in English; they lose the
++// name and version. Elsewhere the app name stands in for both.
++OUString lcl_wildosText(const OUString& rText, const OUString& rApp, bool bTitle = false)
++{
++    const OUString aProduct = utl::ConfigManager::getProductName();
++    if (aProduct.isEmpty())
++        return rText;
++    const OUString aVersioned = aProduct + " " + utl::ConfigManager::getProductVersion();
++    const OUString aVersionedSpace = aVersioned + " ";
++    const OUString aProductSpace = aProduct + " ";
++    OUString aText = rText;
++    if (bTitle && aText.startsWith(aVersionedSpace))
++        aText = aText.copy(aVersionedSpace.getLength());
++    else if (bTitle && aText.startsWith(aProductSpace))
++        aText = aText.copy(aProductSpace.getLength());
++    return aText.replaceAll(aVersioned, rApp).replaceAll(aProduct, rApp);
++}
++
++void lcl_wildosNames(weld::Builder& rBuilder, weld::Dialog& rDialog, const OUString& rApp,
++                     std::initializer_list<OUString> aLabels)
++{
++    rDialog.set_title(lcl_wildosText(rDialog.get_title(), rApp, true));
++    for (const OUString& rId : aLabels)
++        if (std::unique_ptr<weld::Label> xLabel = rBuilder.weld_label(rId))
++            xLabel->set_label(lcl_wildosText(xLabel->get_label(), rApp));
++}
+ }
+ 
+ RecoveryCore::RecoveryCore(css::uno::Reference< css::uno::XComponentContext > xContext,
+@@ -628,6 +690,7 @@
+     }
+ 
+     lcl_wildosAppIcon(*m_xDialog, rURLs);
++    lcl_wildosNames(*m_xBuilder, *m_xDialog, lcl_wildosAppName(rURLs), { u"label1"_ustr });
+ }
+ 
+ SaveDialog::~SaveDialog()
+@@ -695,10 +758,12 @@
+     m_xDialog->response(DLG_RET_OK);
+ }
+ 
+-static short impl_askUserForWizardCancel(weld::Widget* pParent, TranslateId pRes)
++static short impl_askUserForWizardCancel(weld::Widget* pParent, TranslateId pRes,
++                                         const OUString& rApp)
+ {
+     std::unique_ptr<weld::MessageDialog> xQuery(Application::CreateMessageDialog(pParent,
+-                                                VclMessageType::Question, VclButtonsType::YesNo, SvxResId(pRes)));
++                                                VclMessageType::Question, VclButtonsType::YesNo,
++                                                lcl_wildosText(SvxResId(pRes), rApp)));
+     if (xQuery->run() == RET_YES)
+         return DLG_RET_OK;
+     else
+@@ -765,6 +830,9 @@
+     m_xFileListLB->connect_toggled(LINK(this, RecoveryDialog, ToggleRowHdl));
+ 
+     lcl_wildosAppIcon(*m_xDialog, rURLList);
++    const OUString aApp = lcl_wildosAppName(rURLList);
++    lcl_wildosNames(*m_xBuilder, *m_xDialog, aApp, { u"desc"_ustr });
++    m_aTitleRecoveryInProgress = lcl_wildosText(m_aTitleRecoveryInProgress, aApp);
+ }
+ 
+ RecoveryDialog::~RecoveryDialog()
+@@ -1022,7 +1090,8 @@
+     switch (m_eRecoveryState)
+     {
+         case RecoveryDialog::E_RECOVERY_PREPARED:
+-            if (impl_askUserForWizardCancel(m_xDialog.get(), RID_SVXSTR_QUERY_EXIT_RECOVERY) != DLG_RET_CANCEL)
++            if (impl_askUserForWizardCancel(m_xDialog.get(), RID_SVXSTR_QUERY_EXIT_RECOVERY,
++                                            lcl_wildosAppName(m_pCore->getURLListAccess())) != DLG_RET_CANCEL)
+             {
+                 m_eRecoveryState = RecoveryDialog::E_RECOVERY_CANCELED;
+                 execute();
+@@ -1185,6 +1254,8 @@
+     osl::FileBase::getSystemPathFromFileURL(aObj.GetMainURL( INetURLObject::DecodeMechanism::NONE ), sPath);
+     m_xSaveDirED->set_text(sPath);
+ 
++    lcl_wildosNames(*m_xBuilder, *m_xDialog, lcl_wildosAppName(m_pCore->getURLListAccess()), {});
++
+     impl_refresh();
+ }
+ 
