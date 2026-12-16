@@ -84,8 +84,8 @@ public:
     Q_INVOKABLE void removeTemplate(const QString &id);
     Q_INVOKABLE void discard();
     Q_INVOKABLE void touch();
-    // Files the draft now if a save is waiting, so closing the message
-    // and starting another straight away loses nothing.
+    // Files the draft now if anything changed since it was last filed, so
+    // closing the message and starting another straight away loses nothing.
     Q_INVOKABLE void flushDraft();
     // Carries on the message another composer was writing (Pop out): the
     // fields, attachments and its draft, which isn't saved twice.
@@ -93,6 +93,9 @@ public:
 
 Q_SIGNALS:
     void changed();
+    // Just before a draft is built: the window copies what is in the editor
+    // into the fields, so the draft is what was typed.
+    void aboutToSave();
     void attachmentsChanged();
     void savedAtChanged();
     void sendingChanged();
@@ -141,6 +144,8 @@ private:
     bool m_sending = false;
     bool m_started = false;
     bool m_autoReply = false;
+    // Changed since the draft was last filed.
+    bool m_dirty = false;
     QTimer m_draftTimer;
     // Where this message went on Pop out, so a draft still being filed
     // reaches the composer that has it now.

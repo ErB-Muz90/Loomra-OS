@@ -160,6 +160,7 @@ void Composer::start(const QVariantMap &data)
     m_savedAt.clear();
     m_handedTo.clear();
     m_finished = std::make_shared<bool>(false);
+    m_dirty = false;
     m_started = true;
     if (data.value(QStringLiteral("draft")).toBool()) {
         // A draft carried on: its own words, signature and quote already in
@@ -254,8 +255,8 @@ void Composer::removeAttachment(int index)
 
 void Composer::flushDraft()
 {
-    if (m_draftTimer.isActive()) {
-        m_draftTimer.stop();
+    m_draftTimer.stop();
+    if (m_dirty) {
         saveDraft();
     }
 }
@@ -289,6 +290,8 @@ void Composer::takeOver(Composer *from)
     m_savedAt = from->m_savedAt;
     m_handedTo.clear();
     m_started = from->m_started;
+    m_dirty = from->m_dirty;
+    from->m_dirty = false;
     const bool pending = from->m_draftTimer.isActive();
     from->m_draftTimer.stop();
     from->m_started = false;
@@ -305,6 +308,7 @@ void Composer::takeOver(Composer *from)
 void Composer::touch()
 {
     if (m_started && !m_sending) {
+        m_dirty = true;
         m_draftTimer.start();
     }
 }
@@ -647,9 +651,12 @@ void Composer::discard()
 
 void Composer::saveDraft()
 {
+    m_draftTimer.stop();
     if (!m_started || m_accountId.isEmpty()) {
         return;
     }
+    Q_EMIT aboutToSave();
+    m_dirty = false;
     const QByteArray bytes = build(true, nullptr);
     const QString account = m_accountId;
     const QString previous = m_draftUid;

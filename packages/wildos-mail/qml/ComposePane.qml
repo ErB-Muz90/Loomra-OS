@@ -235,6 +235,20 @@ Rectangle {
             pane.problem(text);
         }
         onRestored: pane.restore()
+        // The fields only hold what the editor had when last copied, so the
+        // draft is built from what is typed now.
+        onAboutToSave: pane.sync()
+    }
+
+    // Save, as in Outlook: files the draft now, written in or not.
+    Shortcut {
+        sequences: [StandardKey.Save]
+        enabled: pane.visible
+        onActivated: {
+            pane.written = true;
+            composer.touch();
+            composer.flushDraft();
+        }
     }
 
     // The account's signature with its formatting where the cursor is.
