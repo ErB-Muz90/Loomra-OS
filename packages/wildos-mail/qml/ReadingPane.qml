@@ -46,11 +46,6 @@ Rectangle {
             pane.lastShown = message.shownKey;
             pane.lastReady = message.ready;
         }
-        function onUnsubscribeFinished(done, openUrl) {
-            if (!done && openUrl.length > 0) {
-                Qt.openUrlExternally(openUrl);
-            }
-        }
     }
 
     // The keys Windows readers page and scroll with, eased the way the
@@ -115,8 +110,48 @@ Rectangle {
     // The message shown: the list's selection, or one fixed message in its
     // own window.
     property string messageKey: MailEngine.selected
+    // With conversations on, a conversation's row shows every message in
+    // it, newest first and open at the top, the older ones folded under it
+    // (Outlook's default). The newest is the message the pane is built
+    // around; the others are cards of their own.
+    readonly property var conversation: MailEngine.messages.threadRevision >= 0 ? MailEngine.messages.conversationOf(pane.messageKey) : []
+    readonly property string primaryKey: conversation.length > 0 ? conversation[0] : messageKey
+    readonly property bool stacked: conversation.length > 1
+    onConversationChanged: syncOlder()
+    ListModel {
+        id: older
+    }
+    // The folded cards follow the conversation one card at a time, so a
+    // reply arriving doesn't fold up the ones open.
+    function syncOlder() {
+        const keys = pane.conversation.slice(1);
+        for (let i = older.count - 1; i >= 0; --i) {
+            if (keys.indexOf(older.get(i).key) < 0) {
+                older.remove(i);
+            }
+        }
+        for (let i = 0; i < keys.length; ++i) {
+            if (i < older.count && older.get(i).key === keys[i]) {
+                continue;
+            }
+            let from = -1;
+            for (let j = i + 1; j < older.count; ++j) {
+                if (older.get(j).key === keys[i]) {
+                    from = j;
+                    break;
+                }
+            }
+            if (from >= 0) {
+                older.move(from, i, 1);
+            } else {
+                older.insert(i, { key: keys[i] });
+            }
+        }
+    }
 
-    signal reply(string mode)
+    // source is the message answered: the open one, or one unfolded in a
+    // conversation.
+    signal reply(string mode, var source)
     // A draft opened from Drafts: carry on writing it.
     signal editDraft()
     signal moreMenu(real x, real y, Item from)
@@ -139,7 +174,7 @@ Rectangle {
 
     MessageView {
         id: message
-        key: pane.messageKey
+        key: pane.primaryKey
         onAttachmentSaved: function (path) {
             pane.saved(path);
         }
@@ -219,7 +254,7 @@ Rectangle {
         anchors.fill: parent
         visible: pane.showing
         contentWidth: width
-        contentHeight: header.height + html.contentHeight + footer.height + 24
+        contentHeight: pane.stacked ? olderCards.y + olderCards.height + 24 : header.height + html.contentHeight + footer.height + 24
         boundsBehavior: Flickable.StopAtBounds
         clip: true
         QQC.ScrollBar.vertical: UI.ScrollBar {}
@@ -284,377 +319,19 @@ Rectangle {
                 }
             }
 
-            Rectangle {
+            Details {
+                id: primaryDetails
                 Layout.fillWidth: true
-                Layout.leftMargin: 14
-                Layout.rightMargin: 14
-                implicitHeight: senderRow.implicitHeight + 24
-                radius: UI.Style.radiusSm
-                color: UI.Style.surfaceRaised
-
-                RowLayout {
-                    id: senderRow
-                    anchors.fill: parent
-                    anchors.margins: 12
-                    spacing: 12
-
-                    SenderBadge {
-                        id: senderBadge
-                        size: 40
-                        // Opening a message never asks for a logo; the list
-                        // already did when the sender showed there.
-                        image: SenderImages.revision >= 0 ? SenderImages.imageFor(message.fromAddress, false) : ""
-                        Component.onCompleted: refresh()
-                        function refresh() {
-                            initials = MailEngine.initialsOf(message.fromName.length > 0 ? message.fromName : message.fromAddress);
-                            colourIndex = MailEngine.colourOf(message.fromAddress);
-                        }
-                        Connections {
-                            target: message
-                            function onLoaded() {
-                                senderBadge.refresh();
-                            }
-                        }
-                    }
-
-                    ColumnLayout {
-                        Layout.fillWidth: true
-                        spacing: 2
-
-                        UI.Label {
-                            Layout.fillWidth: true
-                            text: message.fromName
-                            size: 14
-                            font.weight: UI.Style.weightSemiBold
-                            elide: Text.ElideRight
-
-                            UI.Tooltip {
-                                visible: fromHover.hovered
-                                text: message.fromAddress
-                            }
-                            HoverHandler {
-                                id: fromHover
-                            }
-                        }
-                        RowLayout {
-                            Layout.fillWidth: true
-                            spacing: 8
-
-                            UI.Label {
-                                Layout.fillWidth: true
-                                visible: message.ready
-                                text: qsTr("To: %1").arg(message.to) + (message.cc.length > 0 ? qsTr("   Cc: %1").arg(message.cc) : "")
-                                size: 12
-                                color: UI.Style.inkMuted
-                                elide: Text.ElideRight
-                            }
-                            // From the list's own header (List-Unsubscribe),
-                            // as Outlook and Gmail offer it.
-                            UI.LinkButton {
-                                visible: message.ready && message.canUnsubscribe
-                                enabled: !message.unsubscribed
-                                text: message.unsubscribed ? qsTr("Unsubscribed") : qsTr("Unsubscribe")
-                                size: 12
-                                onClicked: unsubscribeConfirm.open()
-                            }
-                        }
-                    }
-
-                    ColumnLayout {
-                        spacing: 2
-
-                        Row {
-                            Layout.alignment: Qt.AlignRight
-                            CommandButton {
-                                visible: message.ready && message.paper && UI.Style.dark
-                                iconOnly: true
-                                iconName: pane.darkSheet ? "sun" : "moon"
-                                tip: qsTr("Switch background")
-                                onClicked: message.lightSheet = !message.lightSheet
-                            }
-                            CommandButton {
-                                enabled: pane.hasMessage
-                                iconOnly: true
-                                iconName: "reply"
-                                tip: qsTr("Reply")
-                                onClicked: pane.reply("reply")
-                            }
-                            CommandButton {
-                                enabled: pane.hasMessage
-                                iconOnly: true
-                                iconName: "reply-all"
-                                tip: qsTr("Reply all")
-                                onClicked: pane.reply("replyAll")
-                            }
-                            CommandButton {
-                                enabled: pane.hasMessage
-                                iconOnly: true
-                                iconName: "forward"
-                                tip: qsTr("Forward")
-                                onClicked: pane.reply("forward")
-                            }
-                            CommandButton {
-                                id: moreButton
-                                iconOnly: true
-                                iconName: "more"
-                                tip: qsTr("More actions")
-                                onClicked: pane.moreMenu(0, height + 4, moreButton)
-                            }
-                        }
-                        UI.Label {
-                            Layout.alignment: Qt.AlignRight
-                            text: message.date
-                            size: 12
-                            color: UI.Style.inkMuted
-                        }
-                    }
+                mail: message
+                onReply: function (mode) {
+                    pane.reply(mode, message);
                 }
-            }
-
-            InvitationCard {
-                onForwardRequested: function (file, title) {
+                onMoreMenu: function (x, y, from) {
+                    pane.moreMenu(x, y, from);
+                }
+                onEditDraft: pane.editDraft()
+                onForwardInvitation: function (file, title) {
                     pane.forwardInvitation(file, title);
-                }
-                Layout.fillWidth: true
-                Layout.leftMargin: 14
-                Layout.rightMargin: 14
-                Layout.topMargin: visible ? 10 : 0
-                ics: pane.hasMessage ? message.calendarData : ""
-                messageKey: message.shownKey
-                accountId: message.shownKey.split("\u001f")[0]
-                myEmail: {
-                    const a = MailEngine.account(accountId);
-                    return a && a.email ? a.email : "";
-                }
-            }
-
-            // A draft reads as Outlook shows one, with the way back into it.
-            Rectangle {
-                visible: pane.hasMessage && MailEngine.isDraft(message.shownKey)
-                Layout.fillWidth: true
-                Layout.leftMargin: 14
-                Layout.rightMargin: 14
-                Layout.topMargin: 10
-                implicitHeight: draftNotice.implicitHeight + 16
-                radius: UI.Style.radiusXs
-                color: UI.Style.accentSoft
-                border.width: 1
-                border.color: Qt.alpha(UI.Style.accent, 0.3)
-
-                RowLayout {
-                    id: draftNotice
-                    anchors.fill: parent
-                    anchors.leftMargin: 12
-                    anchors.rightMargin: 12
-                    spacing: 10
-
-                    MailIcon {
-                        name: "edit"
-                        size: 15
-                        color: UI.Style.accentText
-                    }
-                    UI.Label {
-                        Layout.fillWidth: true
-                        wrapMode: Text.WordWrap
-                        size: 12.5
-                        text: qsTr("This message hasn't been sent.")
-                    }
-                    UI.LinkButton {
-                        text: qsTr("Edit draft")
-                        size: 13
-                        onClicked: pane.editDraft()
-                    }
-                }
-            }
-
-            // A read receipt the sender asked for, answered as Outlook asks:
-            // send one or don't. Never sent without the person saying so.
-            Rectangle {
-                visible: message.receiptRequested
-                Layout.fillWidth: true
-                Layout.leftMargin: 14
-                Layout.rightMargin: 14
-                Layout.topMargin: 10
-                implicitHeight: receiptNotice.implicitHeight + 16
-                radius: UI.Style.radiusXs
-                color: UI.Style.accentSoft
-                border.width: 1
-                border.color: Qt.alpha(UI.Style.accent, 0.3)
-
-                RowLayout {
-                    id: receiptNotice
-                    anchors.fill: parent
-                    anchors.leftMargin: 12
-                    anchors.rightMargin: 12
-                    spacing: 10
-
-                    MailIcon {
-                        name: "read-unread"
-                        size: 15
-                        color: UI.Style.accentText
-                    }
-                    UI.Label {
-                        Layout.fillWidth: true
-                        wrapMode: Text.WordWrap
-                        size: 12.5
-                        text: qsTr("%1 asked for a read receipt. Do you want to send one?").arg(message.fromName || message.fromAddress)
-                    }
-                    UI.LinkButton {
-                        text: qsTr("Send receipt")
-                        size: 13
-                        onClicked: message.answerReceipt(true)
-                    }
-                    UI.LinkButton {
-                        text: qsTr("Don't send")
-                        size: 13
-                        onClicked: message.answerReceipt(false)
-                    }
-                }
-            }
-
-            // Pictures from the web wait for the person (MailMicrosoft.dc).
-            Rectangle {
-                visible: message.remoteImages > 0
-                Layout.fillWidth: true
-                Layout.leftMargin: 14
-                Layout.rightMargin: 14
-                Layout.topMargin: 10
-                implicitHeight: notice.implicitHeight + 16
-                radius: UI.Style.radiusXs
-                color: message.showPictures ? UI.Style.successSoft : UI.Style.warningSoft
-                border.width: 1
-                border.color: message.showPictures ? Qt.alpha(UI.Style.success, 0.3) : Qt.alpha(UI.Style.warning, 0.3)
-
-                RowLayout {
-                    id: notice
-                    anchors.fill: parent
-                    anchors.leftMargin: 12
-                    anchors.rightMargin: 12
-                    spacing: 10
-
-                    MailIcon {
-                        name: "shield"
-                        size: 15
-                        color: message.showPictures ? UI.Style.success : UI.Style.warning
-                    }
-                    UI.Label {
-                        Layout.fillWidth: true
-                        wrapMode: Text.WordWrap
-                        size: 12.5
-                        text: !message.showPictures ? qsTr("Pictures from the web are blocked so the sender can't track when you read this.")
-                            : message.trackers === 1 ? qsTr("Pictures are showing. 1 tracker is still blocked.")
-                            : message.trackers > 1 ? qsTr("Pictures are showing. %1 trackers are still blocked.").arg(message.trackers)
-                            : qsTr("Pictures are showing. The sender can tell you opened this.")
-                    }
-                    UI.LinkButton {
-                        visible: !message.showPictures
-                        text: qsTr("Show pictures")
-                        size: 13
-                        onClicked: message.showPictures = true
-                    }
-                    // Outlook's safe senders: this sender, or everyone at
-                    // their domain, without asking again.
-                    CommandButton {
-                        visible: message.fromAddress.indexOf("@") > 0
-                        implicitHeight: 26
-                        implicitWidth: 26
-                        iconOnly: true
-                        iconName: "chevron-down"
-                        tip: qsTr("More actions")
-                        menu: picturesMenu
-                    }
-                }
-
-                UI.Menu {
-                    id: picturesMenu
-                    entries: message.picturesTrusted
-                        ? [{ text: qsTr("Stop always showing pictures from %1").arg(message.fromAddress), run: () => message.distrustPictures() }]
-                        : [{ text: qsTr("Always show pictures from %1").arg(message.fromAddress), run: () => message.trustPictures(false) },
-                           { text: qsTr("Always show pictures from %1").arg(message.senderDomain), run: () => message.trustPictures(true) }]
-                }
-            }
-
-            Flow {
-                visible: message.attachments.length > 0
-                Layout.fillWidth: true
-                Layout.leftMargin: 14
-                Layout.rightMargin: 14
-                Layout.topMargin: 12
-                spacing: 8
-
-                Repeater {
-                    model: message.attachments
-
-                    delegate: Rectangle {
-                        id: tile
-                        required property var modelData
-                        width: 250
-                        height: 52
-                        radius: UI.Style.radiusXs
-                        color: tileMouse.containsMouse ? UI.Style.surfaceHover : "transparent"
-                        border.width: 1
-                        border.color: UI.Style.borderSubtle
-
-                        MouseArea {
-                            id: tileMouse
-                            anchors.fill: parent
-                            hoverEnabled: true
-                            cursorShape: Qt.PointingHandCursor
-                            onDoubleClicked: message.openAttachment(tile.modelData.index)
-                            onClicked: attachmentMenu.popup()
-                        }
-
-                        RowLayout {
-                            anchors.fill: parent
-                            anchors.leftMargin: 12
-                            anchors.rightMargin: 10
-                            spacing: 10
-
-                            Rectangle {
-                                implicitWidth: 34
-                                implicitHeight: 34
-                                radius: UI.Style.radiusXs
-                                color: UI.Style.successSoft
-
-                                MailIcon {
-                                    anchors.centerIn: parent
-                                    name: tile.modelData.type.startsWith("image/") ? "picture" : "file"
-                                    size: 18
-                                    color: UI.Style.success
-                                }
-                            }
-                            ColumnLayout {
-                                Layout.fillWidth: true
-                                spacing: 0
-                                UI.Label {
-                                    Layout.fillWidth: true
-                                    text: tile.modelData.name
-                                    size: 13
-                                    elide: Text.ElideMiddle
-                                }
-                                UI.Label {
-                                    text: tile.modelData.size
-                                    size: 11.5
-                                    color: UI.Style.inkMuted
-                                }
-                            }
-                            MailIcon {
-                                name: "chevron-down"
-                                size: 14
-                                color: UI.Style.inkMuted
-                            }
-                        }
-
-                        UI.Menu {
-                            id: attachmentMenu
-                            entries: [
-                                { text: qsTr("Open"), run: () => message.openAttachment(tile.modelData.index) },
-                                { text: qsTr("Save to Downloads"), run: () => message.saveAttachment(tile.modelData.index) },
-                                { separator: true },
-                                { text: qsTr("Save all to Downloads"), enabled: message.attachments.length > 1, run: () => message.saveAllAttachments() }
-                            ]
-                        }
-                    }
                 }
             }
 
@@ -663,6 +340,7 @@ Rectangle {
                 implicitHeight: 20
             }
         }
+
 
         // Something to look at once the wait is long enough to notice: the
         // shape of a message, pulsing, until the real one is in.
@@ -738,8 +416,11 @@ Rectangle {
             readonly property real bodyTop: header.height + (paper ? 10 : 0)
             x: paper ? 30 : 26
             width: Math.min(flick.width - x * 2, message.paper ? 100000 : 680)
-            y: Math.max(bodyTop, flick.contentY)
-            height: Math.max(0, flick.height - Math.max(0, bodyTop - flick.contentY))
+            // Never past the message's end, where a conversation's older
+            // messages follow.
+            readonly property real shownTop: Math.min(Math.max(bodyTop, flick.contentY), bodyTop + contentHeight)
+            y: shownTop
+            height: Math.max(0, Math.min(bodyTop + contentHeight, flick.contentY + flick.height) - shownTop)
             contentY: Math.max(0, flick.contentY - bodyTop)
             opacity: pane.bodyOpacity
             message: message
@@ -782,40 +463,49 @@ Rectangle {
                 text: qsTr("Reply")
                 iconName: "back"
                 size: "small"
-                onClicked: pane.reply("reply")
+                onClicked: pane.reply("reply", message)
             }
             UI.Button {
                 text: qsTr("Reply all")
                 size: "small"
-                onClicked: pane.reply("replyAll")
+                onClicked: pane.reply("replyAll", message)
             }
             UI.Button {
                 text: qsTr("Forward")
                 iconName: "forward"
                 size: "small"
-                onClicked: pane.reply("forward")
+                onClicked: pane.reply("forward", message)
             }
         }
-    }
 
-    UI.Dialog {
-        id: unsubscribeConfirm
-        title: qsTr("Unsubscribe from %1?").arg(message.fromName || message.fromAddress)
-        text: qsTr("Mail will ask the sender to take you off this mailing list.")
-        buttons: [
-            UI.Button {
-                kind: "primary"
-                text: qsTr("Unsubscribe")
-                onClicked: {
-                    message.unsubscribe();
-                    unsubscribeConfirm.close();
+        // The rest of a conversation, newest first.
+        Column {
+            id: olderCards
+            visible: pane.stacked
+            y: footer.y + footer.height + 18
+            width: flick.width
+
+            Repeater {
+                model: older
+                delegate: Card {
+                    width: olderCards.width
+                    contentTop: olderCards.y + y
+                    view: flick
+                    onReply: function (mode, source) {
+                        pane.reply(mode, source);
+                    }
+                    onOpenLink: function (url) {
+                        pane.openLink(url);
+                    }
+                    onForwardInvitation: function (file, title) {
+                        pane.forwardInvitation(file, title);
+                    }
+                    onSaved: function (path) {
+                        pane.saved(path);
+                    }
                 }
-            },
-            UI.Button {
-                text: qsTr("Cancel")
-                onClicked: unsubscribeConfirm.close()
             }
-        ]
+        }
     }
 
     UI.Menu {
@@ -874,6 +564,642 @@ Rectangle {
             text: html.hoveredLink
             size: 12
             elide: Text.ElideMiddle
+        }
+    }
+
+    // An older message of a conversation: one line with its sender, first
+    // words and time, which unfolds into the whole message. Its MessageView
+    // is only made when it is first unfolded.
+    component Card: Item {
+        id: card
+        required property string key
+        property Flickable view
+        // Where the card starts in the pane's scrolling content.
+        property real contentTop: 0
+        readonly property var info: MailEngine.messages.threadRevision >= 0 ? MailEngine.messages.brief(card.key) : ({})
+        // Unread messages come unfolded, as in Outlook.
+        property bool unfolded: false
+        Component.onCompleted: unfolded = info.unread === true
+        signal reply(string mode, var source)
+        signal openLink(string url)
+        signal forwardInvitation(url file, string title)
+        signal saved(string path)
+
+        implicitHeight: (unfolded && full.item ? full.item.height : folded.height) + 1
+
+        Rectangle {
+            x: 14
+            width: parent.width - 28
+            height: 1
+            color: UI.Style.borderSubtle
+        }
+
+        Rectangle {
+            id: folded
+            visible: !card.unfolded
+            x: 14
+            y: 1
+            width: parent.width - 28
+            height: 58
+            radius: UI.Style.radiusSm
+            color: foldedMouse.containsMouse ? UI.Style.surfaceHover : "transparent"
+
+            MouseArea {
+                id: foldedMouse
+                anchors.fill: parent
+                hoverEnabled: true
+                cursorShape: Qt.PointingHandCursor
+                Accessible.role: Accessible.Button
+                Accessible.name: (card.info.from || "") + ", " + (card.info.time || "")
+                onClicked: card.unfolded = true
+            }
+            RowLayout {
+                anchors.fill: parent
+                anchors.leftMargin: 12
+                anchors.rightMargin: 12
+                spacing: 12
+
+                SenderBadge {
+                    size: 32
+                    initials: card.info.initials || ""
+                    colourIndex: card.info.avatar || 0
+                    image: SenderImages.revision >= 0 ? SenderImages.imageFor(card.info.fromAddress || "", false) : ""
+                }
+                ColumnLayout {
+                    Layout.fillWidth: true
+                    spacing: 1
+                    UI.Label {
+                        Layout.fillWidth: true
+                        text: card.info.from || ""
+                        size: 13.5
+                        font.weight: card.info.unread ? UI.Style.weightBold : UI.Style.weightSemiBold
+                        elide: Text.ElideRight
+                    }
+                    UI.Label {
+                        Layout.fillWidth: true
+                        text: card.info.preview || ""
+                        size: 12.5
+                        color: UI.Style.inkMuted
+                        elide: Text.ElideRight
+                        maximumLineCount: 1
+                    }
+                }
+                UI.Label {
+                    Layout.alignment: Qt.AlignTop
+                    Layout.topMargin: 2
+                    text: card.info.time || ""
+                    size: 12
+                    color: UI.Style.inkMuted
+                }
+            }
+        }
+
+        Loader {
+            id: full
+            y: 1
+            width: card.width
+            active: card.unfolded
+            visible: card.unfolded
+            sourceComponent: Item {
+                id: opened
+                height: foot.y + foot.height + 16
+
+                MessageView {
+                    id: cardMail
+                    key: card.key
+                    onAttachmentSaved: function (path) {
+                        card.saved(path);
+                    }
+                }
+
+                Details {
+                    id: cardDetails
+                    y: 8
+                    width: parent.width
+                    mail: cardMail
+                    canMore: false
+                    foldable: true
+                    onFold: card.unfolded = false
+                    onReply: function (mode) {
+                        card.reply(mode, cardMail);
+                    }
+                    onForwardInvitation: function (file, title) {
+                        card.forwardInvitation(file, title);
+                    }
+                }
+
+                readonly property real bodyTop: cardDetails.y + cardDetails.height + 16 + (body.paper ? 10 : 0)
+                Rectangle {
+                    visible: cardMail.paper && !cardDetails.darkSheet && body.contentHeight > 0
+                    x: 14
+                    y: opened.bodyTop - 6 - (body.paper ? 10 : 0)
+                    width: parent.width - 28
+                    height: body.contentHeight + 32
+                    radius: UI.Style.radiusSm
+                    color: "#ffffff"
+                }
+                // Drawn like the open message: only the part on screen.
+                HtmlView {
+                    id: body
+                    readonly property real start: card.contentTop + 1 + opened.bodyTop
+                    readonly property real shownTop: card.view ? Math.min(Math.max(start, card.view.contentY), start + contentHeight) : start
+                    x: paper ? 30 : 26
+                    width: Math.min(opened.width - x * 2, cardMail.paper ? 100000 : 680)
+                    y: shownTop - card.contentTop - 1
+                    height: card.view ? Math.max(0, Math.min(start + contentHeight, card.view.contentY + card.view.height) - shownTop) : 0
+                    contentY: Math.max(0, shownTop - start)
+                    message: cardMail
+                    html: cardMail.html
+                    paper: cardMail.paper && !cardDetails.darkSheet
+                    darken: cardMail.paper && cardDetails.darkSheet
+                    surfaceColor: Qt.tint(UI.Style.windowOpaque, UI.Style.surfaceRest)
+                    allowRemote: cardMail.showPictures
+                    textColor: UI.Style.ink
+                    linkColor: UI.Style.accent
+                    quoteColor: UI.Style.inkMuted
+                    selectionColor: Qt.rgba(UI.Style.accent.r, UI.Style.accent.g, UI.Style.accent.b, body.paper ? 0.28 : 0.36)
+                    fontSize: 14.5 * UI.Style.textScale * MailPrefs.textScale
+                    onLinkActivated: function (url) {
+                        card.openLink(url);
+                    }
+                    onContextRequested: function (link, x, y) {
+                        cardMenu.link = link;
+                        cardMenu.popup(body, x, y);
+                    }
+                }
+
+                RowLayout {
+                    id: foot
+                    y: opened.bodyTop + body.contentHeight + (body.paper ? 34 : 6)
+                    x: 26
+                    spacing: 8
+                    visible: cardDetails.hasMessage
+
+                    UI.Button {
+                        text: qsTr("Reply")
+                        iconName: "back"
+                        size: "small"
+                        onClicked: card.reply("reply", cardMail)
+                    }
+                    UI.Button {
+                        text: qsTr("Reply all")
+                        size: "small"
+                        onClicked: card.reply("replyAll", cardMail)
+                    }
+                    UI.Button {
+                        text: qsTr("Forward")
+                        iconName: "forward"
+                        size: "small"
+                        onClicked: card.reply("forward", cardMail)
+                    }
+                }
+
+                UI.Menu {
+                    id: cardMenu
+                    property string link
+                    entries: [
+                        { text: qsTr("Copy"), icon: "copy", enabled: body.hasSelection, run: () => body.copy() },
+                        { text: qsTr("Select all"), run: () => body.selectAll() },
+                        { separator: true },
+                        { text: qsTr("Open link"), icon: "external", enabled: cardMenu.link.length > 0, run: () => card.openLink(cardMenu.link) },
+                        { text: qsTr("Copy link address"), icon: "link", enabled: cardMenu.link.length > 0, run: () => cardMail.copyToClipboard(cardMenu.link.replace(/^mailto:/, "")) },
+                        { separator: true },
+                        { text: qsTr("Copy the message's text"), icon: "copy", run: () => cardMail.copyText() }
+                    ]
+                }
+            }
+        }
+    }
+
+    // A message's sender and the buttons to answer it, then the notices and
+    // attachments above its words: for the open message, and for each one
+    // unfolded in a conversation.
+    component Details: ColumnLayout {
+        id: details
+        required property MessageView mail
+        // Designed mail is turned dark in dark mode, as in Outlook; "Switch
+        // background" puts a sender back on their light design.
+        readonly property bool darkSheet: UI.Style.dark && mail.paper && !mail.lightSheet
+        property bool canMore: true
+        // In a conversation, a click on the sender folds the message up.
+        property bool foldable: false
+        readonly property bool hasMessage: mail.ready && mail.error.length === 0
+        signal reply(string mode)
+        signal moreMenu(real x, real y, Item from)
+        signal editDraft()
+        signal forwardInvitation(url file, string title)
+        signal fold()
+        spacing: 0
+
+        Connections {
+            target: details.mail
+            function onUnsubscribeFinished(done, openUrl) {
+                if (!done && openUrl.length > 0) {
+                    Qt.openUrlExternally(openUrl);
+                }
+            }
+        }
+
+        Rectangle {
+            Layout.fillWidth: true
+            Layout.leftMargin: 14
+            Layout.rightMargin: 14
+            implicitHeight: senderRow.implicitHeight + 24
+            radius: UI.Style.radiusSm
+            color: UI.Style.surfaceRaised
+
+            MouseArea {
+                anchors.fill: parent
+                enabled: details.foldable
+                cursorShape: details.foldable ? Qt.PointingHandCursor : Qt.ArrowCursor
+                onClicked: details.fold()
+            }
+
+            RowLayout {
+                id: senderRow
+                anchors.fill: parent
+                anchors.margins: 12
+                spacing: 12
+
+                SenderBadge {
+                    id: senderBadge
+                    size: 40
+                    // Opening a details.mail never asks for a logo; the list
+                    // already did when the sender showed there.
+                    image: SenderImages.revision >= 0 ? SenderImages.imageFor(details.mail.fromAddress, false) : ""
+                    Component.onCompleted: refresh()
+                    function refresh() {
+                        initials = MailEngine.initialsOf(details.mail.fromName.length > 0 ? details.mail.fromName : details.mail.fromAddress);
+                        colourIndex = MailEngine.colourOf(details.mail.fromAddress);
+                    }
+                    Connections {
+                        target: details.mail
+                        function onLoaded() {
+                            senderBadge.refresh();
+                        }
+                    }
+                }
+
+                ColumnLayout {
+                    Layout.fillWidth: true
+                    spacing: 2
+
+                    UI.Label {
+                        Layout.fillWidth: true
+                        text: details.mail.fromName
+                        size: 14
+                        font.weight: UI.Style.weightSemiBold
+                        elide: Text.ElideRight
+
+                        UI.Tooltip {
+                            visible: fromHover.hovered
+                            text: details.mail.fromAddress
+                        }
+                        HoverHandler {
+                            id: fromHover
+                        }
+                    }
+                    RowLayout {
+                        Layout.fillWidth: true
+                        spacing: 8
+
+                        UI.Label {
+                            Layout.fillWidth: true
+                            visible: details.mail.ready
+                            text: qsTr("To: %1").arg(details.mail.to) + (details.mail.cc.length > 0 ? qsTr("   Cc: %1").arg(details.mail.cc) : "")
+                            size: 12
+                            color: UI.Style.inkMuted
+                            elide: Text.ElideRight
+                        }
+                        // From the list's own header (List-Unsubscribe),
+                        // as Outlook and Gmail offer it.
+                        UI.LinkButton {
+                            visible: details.mail.ready && details.mail.canUnsubscribe
+                            enabled: !details.mail.unsubscribed
+                            text: details.mail.unsubscribed ? qsTr("Unsubscribed") : qsTr("Unsubscribe")
+                            size: 12
+                            onClicked: unsubscribeConfirm.open()
+                        }
+                    }
+                }
+
+                ColumnLayout {
+                    spacing: 2
+
+                    Row {
+                        Layout.alignment: Qt.AlignRight
+                        CommandButton {
+                            visible: details.mail.ready && details.mail.paper && UI.Style.dark
+                            iconOnly: true
+                            iconName: details.darkSheet ? "sun" : "moon"
+                            tip: qsTr("Switch background")
+                            onClicked: details.mail.lightSheet = !details.mail.lightSheet
+                        }
+                        CommandButton {
+                            enabled: details.hasMessage
+                            iconOnly: true
+                            iconName: "reply"
+                            tip: qsTr("Reply")
+                            onClicked: details.reply("reply")
+                        }
+                        CommandButton {
+                            enabled: details.hasMessage
+                            iconOnly: true
+                            iconName: "reply-all"
+                            tip: qsTr("Reply all")
+                            onClicked: details.reply("replyAll")
+                        }
+                        CommandButton {
+                            enabled: details.hasMessage
+                            iconOnly: true
+                            iconName: "forward"
+                            tip: qsTr("Forward")
+                            onClicked: details.reply("forward")
+                        }
+                        CommandButton {
+                            id: moreButton
+                            visible: details.canMore
+                            iconOnly: true
+                            iconName: "more"
+                            tip: qsTr("More actions")
+                            onClicked: details.moreMenu(0, height + 4, moreButton)
+                        }
+                    }
+                    UI.Label {
+                        Layout.alignment: Qt.AlignRight
+                        text: details.mail.date
+                        size: 12
+                        color: UI.Style.inkMuted
+                    }
+                }
+            }
+        }
+
+        InvitationCard {
+            onForwardRequested: function (file, title) {
+                details.forwardInvitation(file, title);
+            }
+            Layout.fillWidth: true
+            Layout.leftMargin: 14
+            Layout.rightMargin: 14
+            Layout.topMargin: visible ? 10 : 0
+            ics: details.hasMessage ? details.mail.calendarData : ""
+            messageKey: details.mail.shownKey
+            accountId: details.mail.shownKey.split("\u001f")[0]
+            myEmail: {
+                const a = MailEngine.account(accountId);
+                return a && a.email ? a.email : "";
+            }
+        }
+
+        // A draft reads as Outlook shows one, with the way back into it.
+        Rectangle {
+            visible: details.hasMessage && MailEngine.isDraft(details.mail.shownKey)
+            Layout.fillWidth: true
+            Layout.leftMargin: 14
+            Layout.rightMargin: 14
+            Layout.topMargin: 10
+            implicitHeight: draftNotice.implicitHeight + 16
+            radius: UI.Style.radiusXs
+            color: UI.Style.accentSoft
+            border.width: 1
+            border.color: Qt.alpha(UI.Style.accent, 0.3)
+
+            RowLayout {
+                id: draftNotice
+                anchors.fill: parent
+                anchors.leftMargin: 12
+                anchors.rightMargin: 12
+                spacing: 10
+
+                MailIcon {
+                    name: "edit"
+                    size: 15
+                    color: UI.Style.accentText
+                }
+                UI.Label {
+                    Layout.fillWidth: true
+                    wrapMode: Text.WordWrap
+                    size: 12.5
+                    text: qsTr("This message hasn't been sent.")
+                }
+                UI.LinkButton {
+                    text: qsTr("Edit draft")
+                    size: 13
+                    onClicked: details.editDraft()
+                }
+            }
+        }
+
+        // A read receipt the sender asked for, answered as Outlook asks:
+        // send one or don't. Never sent without the person saying so.
+        Rectangle {
+            visible: details.mail.receiptRequested
+            Layout.fillWidth: true
+            Layout.leftMargin: 14
+            Layout.rightMargin: 14
+            Layout.topMargin: 10
+            implicitHeight: receiptNotice.implicitHeight + 16
+            radius: UI.Style.radiusXs
+            color: UI.Style.accentSoft
+            border.width: 1
+            border.color: Qt.alpha(UI.Style.accent, 0.3)
+
+            RowLayout {
+                id: receiptNotice
+                anchors.fill: parent
+                anchors.leftMargin: 12
+                anchors.rightMargin: 12
+                spacing: 10
+
+                MailIcon {
+                    name: "read-unread"
+                    size: 15
+                    color: UI.Style.accentText
+                }
+                UI.Label {
+                    Layout.fillWidth: true
+                    wrapMode: Text.WordWrap
+                    size: 12.5
+                    text: qsTr("%1 asked for a read receipt. Do you want to send one?").arg(details.mail.fromName || details.mail.fromAddress)
+                }
+                UI.LinkButton {
+                    text: qsTr("Send receipt")
+                    size: 13
+                    onClicked: details.mail.answerReceipt(true)
+                }
+                UI.LinkButton {
+                    text: qsTr("Don't send")
+                    size: 13
+                    onClicked: details.mail.answerReceipt(false)
+                }
+            }
+        }
+
+        // Pictures from the web wait for the person (MailMicrosoft.dc).
+        Rectangle {
+            visible: details.mail.remoteImages > 0
+            Layout.fillWidth: true
+            Layout.leftMargin: 14
+            Layout.rightMargin: 14
+            Layout.topMargin: 10
+            implicitHeight: notice.implicitHeight + 16
+            radius: UI.Style.radiusXs
+            color: details.mail.showPictures ? UI.Style.successSoft : UI.Style.warningSoft
+            border.width: 1
+            border.color: details.mail.showPictures ? Qt.alpha(UI.Style.success, 0.3) : Qt.alpha(UI.Style.warning, 0.3)
+
+            RowLayout {
+                id: notice
+                anchors.fill: parent
+                anchors.leftMargin: 12
+                anchors.rightMargin: 12
+                spacing: 10
+
+                MailIcon {
+                    name: "shield"
+                    size: 15
+                    color: details.mail.showPictures ? UI.Style.success : UI.Style.warning
+                }
+                UI.Label {
+                    Layout.fillWidth: true
+                    wrapMode: Text.WordWrap
+                    size: 12.5
+                    text: !details.mail.showPictures ? qsTr("Pictures from the web are blocked so the sender can't track when you read this.")
+                        : details.mail.trackers === 1 ? qsTr("Pictures are showing. 1 tracker is still blocked.")
+                        : details.mail.trackers > 1 ? qsTr("Pictures are showing. %1 trackers are still blocked.").arg(details.mail.trackers)
+                        : qsTr("Pictures are showing. The sender can tell you opened this.")
+                }
+                UI.LinkButton {
+                    visible: !details.mail.showPictures
+                    text: qsTr("Show pictures")
+                    size: 13
+                    onClicked: details.mail.showPictures = true
+                }
+                // Outlook's safe senders: this sender, or everyone at
+                // their domain, without asking again.
+                CommandButton {
+                    visible: details.mail.fromAddress.indexOf("@") > 0
+                    implicitHeight: 26
+                    implicitWidth: 26
+                    iconOnly: true
+                    iconName: "chevron-down"
+                    tip: qsTr("More actions")
+                    menu: picturesMenu
+                }
+            }
+
+            UI.Menu {
+                id: picturesMenu
+                entries: details.mail.picturesTrusted
+                    ? [{ text: qsTr("Stop always showing pictures from %1").arg(details.mail.fromAddress), run: () => details.mail.distrustPictures() }]
+                    : [{ text: qsTr("Always show pictures from %1").arg(details.mail.fromAddress), run: () => details.mail.trustPictures(false) },
+                       { text: qsTr("Always show pictures from %1").arg(details.mail.senderDomain), run: () => details.mail.trustPictures(true) }]
+            }
+        }
+
+        Flow {
+            visible: details.mail.attachments.length > 0
+            Layout.fillWidth: true
+            Layout.leftMargin: 14
+            Layout.rightMargin: 14
+            Layout.topMargin: 12
+            spacing: 8
+
+            Repeater {
+                model: details.mail.attachments
+
+                delegate: Rectangle {
+                    id: tile
+                    required property var modelData
+                    width: 250
+                    height: 52
+                    radius: UI.Style.radiusXs
+                    color: tileMouse.containsMouse ? UI.Style.surfaceHover : "transparent"
+                    border.width: 1
+                    border.color: UI.Style.borderSubtle
+
+                    MouseArea {
+                        id: tileMouse
+                        anchors.fill: parent
+                        hoverEnabled: true
+                        cursorShape: Qt.PointingHandCursor
+                        onDoubleClicked: details.mail.openAttachment(tile.modelData.index)
+                        onClicked: attachmentMenu.popup()
+                    }
+
+                    RowLayout {
+                        anchors.fill: parent
+                        anchors.leftMargin: 12
+                        anchors.rightMargin: 10
+                        spacing: 10
+
+                        Rectangle {
+                            implicitWidth: 34
+                            implicitHeight: 34
+                            radius: UI.Style.radiusXs
+                            color: UI.Style.successSoft
+
+                            MailIcon {
+                                anchors.centerIn: parent
+                                name: tile.modelData.type.startsWith("image/") ? "picture" : "file"
+                                size: 18
+                                color: UI.Style.success
+                            }
+                        }
+                        ColumnLayout {
+                            Layout.fillWidth: true
+                            spacing: 0
+                            UI.Label {
+                                Layout.fillWidth: true
+                                text: tile.modelData.name
+                                size: 13
+                                elide: Text.ElideMiddle
+                            }
+                            UI.Label {
+                                text: tile.modelData.size
+                                size: 11.5
+                                color: UI.Style.inkMuted
+                            }
+                        }
+                        MailIcon {
+                            name: "chevron-down"
+                            size: 14
+                            color: UI.Style.inkMuted
+                        }
+                    }
+
+                    UI.Menu {
+                        id: attachmentMenu
+                        entries: [
+                            { text: qsTr("Open"), run: () => details.mail.openAttachment(tile.modelData.index) },
+                            { text: qsTr("Save to Downloads"), run: () => details.mail.saveAttachment(tile.modelData.index) },
+                            { separator: true },
+                            { text: qsTr("Save all to Downloads"), enabled: details.mail.attachments.length > 1, run: () => details.mail.saveAllAttachments() }
+                        ]
+                    }
+                }
+            }
+        }
+
+        UI.Dialog {
+            id: unsubscribeConfirm
+            title: qsTr("Unsubscribe from %1?").arg(details.mail.fromName || details.mail.fromAddress)
+            text: qsTr("Mail will ask the sender to take you off this mailing list.")
+            buttons: [
+                UI.Button {
+                    kind: "primary"
+                    text: qsTr("Unsubscribe")
+                    onClicked: {
+                        details.mail.unsubscribe();
+                        unsubscribeConfirm.close();
+                    }
+                },
+                UI.Button {
+                    text: qsTr("Cancel")
+                    onClicked: unsubscribeConfirm.close()
+                }
+            ]
         }
     }
 }

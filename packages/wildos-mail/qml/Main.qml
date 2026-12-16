@@ -208,12 +208,16 @@ UI.AppWindow {
         sendingFrom = w;
         sendingBar.show(name, seconds);
     }
-    function reply(mode) {
-        if (!readingPane.view.key) {
+    // source is the message answered: the reading pane's, or one unfolded
+    // further down its conversation. The reply waits under the row picked
+    // in the list.
+    function reply(mode, source) {
+        const view = source || readingPane.view;
+        if (!view.key) {
             return;
         }
-        const key = readingPane.view.key;
-        compose(readingPane.view.replyData(mode));
+        const key = MailEngine.selected.length > 0 ? MailEngine.selected : view.key;
+        compose(view.replyData(mode));
         replyingTo = key;
     }
     function selectedKey() {
@@ -1416,8 +1420,8 @@ UI.AppWindow {
                             }
                             showBack: mailArea.single
                             onBack: window.readingOpen = false
-                            onReply: function (mode) {
-                                window.reply(mode);
+                            onReply: function (mode, source) {
+                                window.reply(mode, source);
                             }
                             onEditDraft: window.editDraft()
                             onMoreMenu: function (x, y, from) {

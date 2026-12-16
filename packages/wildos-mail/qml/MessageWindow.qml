@@ -20,9 +20,9 @@ UI.AppWindow {
     visible: true
     title: pane.view.subject.length > 0 ? pane.view.subject : qsTr("Message")
 
-    function reply(mode) {
+    function reply(mode, source) {
         if (main) {
-            main.composeInWindow(pane.view.replyData(mode));
+            main.composeInWindow((source || pane.view).replyData(mode));
         }
     }
 
@@ -116,8 +116,8 @@ UI.AppWindow {
             Layout.fillHeight: true
             Layout.margins: 12
             messageKey: window.messageKey
-            onReply: function (mode) {
-                window.reply(mode);
+            onReply: function (mode, source) {
+                window.reply(mode, source);
             }
             onEditDraft: {
                 if (window.main) {
