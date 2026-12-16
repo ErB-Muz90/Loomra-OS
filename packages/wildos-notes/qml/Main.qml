@@ -10,6 +10,8 @@ UI.AppWindow {
     id: window
 
     property string selectedPath
+    property bool navigationShown: settings.navigationShown
+    property real listWidth: settings.listWidth
 
     // Named, since a quick note can be the first window Notes makes.
     stateKey: "main"
@@ -111,6 +113,8 @@ UI.AppWindow {
         settings.viewKey = NoteStore.viewKey;
         settings.sort = NoteStore.sort;
         settings.lastNote = selectedPath;
+        settings.navigationShown = navigationShown;
+        settings.listWidth = listWidth;
     }
     Component.onCompleted: {
         NoteStore.sort = settings.sort;
@@ -132,6 +136,8 @@ UI.AppWindow {
         property string viewKey: ""
         property string sort: "edited"
         property string lastNote: ""
+        property bool navigationShown: true
+        property real listWidth: 320
     }
 
     NoteDocument {
@@ -221,20 +227,37 @@ UI.AppWindow {
             Layout.fillHeight: true
             spacing: 0
 
-            Sidebar {
-                Layout.preferredWidth: 220
+            // Folds away to the left, as OneNote's navigation does; the
+            // sidebar keeps its width and slides out under the clip.
+            Item {
+                id: sideFrame
+                Layout.preferredWidth: window.navigationShown ? 220 : 0
                 Layout.fillHeight: true
-                onNewNotebook: nameDialog.ask("")
-                onNotebookMenu: (name, row, x, y) => {
-                    notebookMenu.notebook = name;
-                    notebookMenu.popup(row, x, y);
+                clip: true
+                visible: width > 0
+
+                Behavior on Layout.preferredWidth {
+                    NumberAnimation { duration: UI.Style.motionSlow; easing: UI.Style.easeOut }
+                }
+
+                Sidebar {
+                    x: sideFrame.width - width
+                    width: 220
+                    height: parent.height
+                    onNewNotebook: nameDialog.ask("")
+                    onNotebookMenu: (name, row, x, y) => {
+                        notebookMenu.notebook = name;
+                        notebookMenu.popup(row, x, y);
+                    }
                 }
             }
 
             NoteList {
                 id: list
-                Layout.preferredWidth: 320
+                Layout.preferredWidth: Math.round(Math.max(260, Math.min(window.listWidth, window.width - (window.navigationShown ? 220 : 0) - 380)))
                 Layout.fillHeight: true
+                navigationShown: window.navigationShown
+                onNavigationToggled: window.navigationShown = !window.navigationShown
                 selectedPath: window.selectedPath
                 onSelected: path => window.select(path)
                 onNewNote: window.newNote()
@@ -242,6 +265,28 @@ UI.AppWindow {
                 onNoteMenu: (path, row, x, y) => {
                     noteMenu.path = path;
                     noteMenu.popup(row, x, y);
+                }
+
+                // The list's right edge drags to make it wider or narrower.
+                MouseArea {
+                    anchors.right: parent.right
+                    width: 6
+                    height: parent.height
+                    z: 10
+                    cursorShape: Qt.SplitHCursor
+                    preventStealing: true
+                    property real startX
+                    property real startWidth
+                    onPressed: mouse => {
+                        startX = mapToItem(null, mouse.x, 0).x;
+                        startWidth = list.width;
+                    }
+                    onPositionChanged: mouse => {
+                        if (pressed) {
+                            window.listWidth = Math.max(260, Math.min(560, startWidth + mapToItem(null, mouse.x, 0).x - startX));
+                        }
+                    }
+                    onDoubleClicked: window.listWidth = 320
                 }
             }
 
