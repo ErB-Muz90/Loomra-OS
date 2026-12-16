@@ -153,6 +153,21 @@ PageScroll {
                 onClicked: Navigator.open("advancedprotection")
             }
         }
+
+        // Screen lock's page sits under Privacy and security, so this page
+        // links to it too, not only Lock screen and Sign-in options.
+        UI.Card {
+            Layout.fillWidth: true
+
+            UI.SettingRow {
+                width: parent.width
+                iconName: "lock"
+                title: qsTr("Screen lock")
+                description: qsTr("When the screen locks and asks for your password")
+                chevron: true
+                onClicked: Navigator.open("screenlock")
+            }
+        }
     }
 
     ColumnLayout {
