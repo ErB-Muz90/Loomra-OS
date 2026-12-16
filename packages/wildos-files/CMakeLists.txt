@@ -40,6 +40,7 @@ qt_add_qml_module(wildos-files
         src/placesmodel.cpp src/placesmodel.h
         src/home.cpp src/home.h
         src/fileops.cpp src/fileops.h src/desktopexec.h
+        src/safetransfer.cpp src/safetransfer.h
         src/newitems.cpp
         src/iteminfo.cpp src/iteminfo.h
         src/sharemodel.cpp src/sharemodel.h
@@ -78,6 +79,10 @@ if(WILDOS_FILES_TESTS)
     target_include_directories(formatsafety-test PRIVATE ${CMAKE_CURRENT_SOURCE_DIR}/src)
     target_link_libraries(formatsafety-test PRIVATE Qt6::Core Qt6::Test)
     add_test(NAME formatsafety COMMAND formatsafety-test)
+    qt_add_executable(safetransfer-test tests/safetransfer_test.cpp src/safetransfer.cpp)
+    target_include_directories(safetransfer-test PRIVATE ${CMAKE_CURRENT_SOURCE_DIR}/src)
+    target_link_libraries(safetransfer-test PRIVATE Qt6::Core Qt6::Test KF6::KIOCore)
+    add_test(NAME safetransfer COMMAND safetransfer-test)
 endif()
 
 install(TARGETS wildos-files wildos-safebox RUNTIME DESTINATION ${CMAKE_INSTALL_BINDIR})

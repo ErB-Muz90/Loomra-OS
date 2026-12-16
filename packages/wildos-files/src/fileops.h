@@ -15,6 +15,10 @@ class KCoreDirLister;
 class KJob;
 class KJobUiDelegate;
 class Sharer;
+namespace KIO
+{
+class CopyJob;
+}
 
 // Answers KIO's questions (a name clash while copying, a file it cannot
 // read) through Files' own dialogs instead of KDE's widget dialogs.
@@ -203,6 +207,11 @@ private:
     bool runLenientShortcut(const QUrl &url);
     void watchJob(KJob *job, const QString &verb);
     void transfer(const QList<QUrl> &urls, const QUrl &folder, bool move);
+    void startTransfer(const QList<QUrl> &urls, const QUrl &folder, bool move);
+    // Moves into the folder dest, or with as, the one item to the address
+    // dest; one job for what is renamed and one for what is copied.
+    QList<KIO::CopyJob *> moveJobs(const QList<QUrl> &urls, const QUrl &dest, bool as);
+    KIO::CopyJob *safeTransfer(const QList<QUrl> &urls, const QUrl &dest, bool as, bool move);
     QString uniqueName(const QUrl &folder, const QString &base, const QString &suffix) const;
     QUrl childUrl(const QUrl &folder, const QString &name) const;
     void putNew(const QUrl &folder, const QUrl &url, const QByteArray &data, bool rename);

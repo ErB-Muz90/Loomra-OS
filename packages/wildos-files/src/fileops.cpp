@@ -6,6 +6,7 @@
 #include <memory>
 #include "format.h"
 #include "programs.h"
+#include "safetransfer.h"
 #include "settings.h"
 #include "sharemodel.h"
 
@@ -114,7 +115,7 @@ void Asker::askUserRename(KJob *job, const QString &title, const QUrl &src, cons
     info[QStringLiteral("multiple")] = bool(options & KIO::RenameDialog_MultipleItems);
     qlonglong items = qlonglong(job->totalAmount(KJob::Files) + job->totalAmount(KJob::Directories));
     if (auto copy = qobject_cast<KIO::CopyJob *>(job)) {
-        info[QStringLiteral("move")] = copy->operationMode() == KIO::CopyJob::Move;
+        info[QStringLiteral("move")] = copy->operationMode() == KIO::CopyJob::Move || job->property("wildosMove").toBool();
         const QList<QUrl> sources = copy->srcUrls();
         items = std::max<qlonglong>(items, sources.size());
         const QUrl target = copy->destUrl();
@@ -803,40 +804,112 @@ void FileOps::transfer(const QList<QUrl> &urls, const QUrl &folder, bool move)
     if (urls.isEmpty()) {
         return;
     }
-    KIO::CopyJob *job = move ? KIO::move(urls, folder) : KIO::copy(urls, folder);
-    job->setUiDelegate(delegate());
-    // Pasting a copy into the folder it came from makes "Name (1)", the
-    // nearest thing to Windows' "Name - Copy" without asking.
-    bool sameFolder = !move;
-    for (const QUrl &url : urls) {
-        if (KIO::upUrl(url).adjusted(QUrl::StripTrailingSlash) != folder.adjusted(QUrl::StripTrailingSlash)) {
-            sameFolder = false;
-        }
+    // A share reached under two addresses (by name and by IP address, or
+    // with and without the user name signing in adds) is two places to
+    // KIO, and "replacing" a file there with itself empties it. When the
+    // folder is where the items already are, it is taken under their
+    // address: a move has nothing to do and a copy makes "Name (1)".
+    const QUrl other = SafeTransfer::otherAddress(urls, folder);
+    if (other.isEmpty()) {
+        startTransfer(urls, folder, move);
+        return;
     }
-    job->setAutoRename(sameFolder);
-    auto made = std::make_shared<QList<QPair<QUrl, QUrl>>>();
-    connect(job, &KIO::CopyJob::copyingDone, this, [made](KIO::Job *, const QUrl &from, const QUrl &to, const QDateTime &, bool, bool) {
-        made->append(qMakePair(from, to));
-    });
-    connect(job, &KIO::CopyJob::copyingLinkDone, this, [made](KIO::Job *, const QUrl &from, const QString &, const QUrl &to) {
-        made->append(qMakePair(from, to));
-    });
-    connect(job, &KJob::result, this, [this, made, folder, move] {
-        QList<QUrl> top;
-        QList<QPair<QUrl, QUrl>> done;
-        for (const auto &item : std::as_const(*made)) {
-            if (KIO::upUrl(item.second).adjusted(QUrl::StripTrailingSlash) == folder.adjusted(QUrl::StripTrailingSlash)) {
-                top.append(item.second);
-                done.append(item);
+    SafeTransfer::samePlace(folder, other, this, [this, urls, folder, other, move](bool same) {
+        if (!same) {
+            startTransfer(urls, folder, move);
+            return;
+        }
+        if (!move) {
+            startTransfer(urls, other, false);
+            return;
+        }
+        QList<QUrl> elsewhere;
+        for (const QUrl &url : urls) {
+            if (url.adjusted(QUrl::RemoveFilename | QUrl::StripTrailingSlash) != other) {
+                elsewhere.append(url);
             }
         }
-        if (!top.isEmpty()) {
-            Q_EMIT created(folder, top, false);
-        }
-        // What got across before an error or Cancel can still be taken back.
-        remember(move ? UndoStep::Move : UndoStep::Copy, done);
+        startTransfer(elsewhere, folder, true);
     });
-    watchJob(job, move ? QCoreApplication::translate("FileOps", "move files") : QCoreApplication::translate("FileOps", "copy files"));
+}
+
+void FileOps::startTransfer(const QList<QUrl> &urls, const QUrl &folder, bool move)
+{
+    if (urls.isEmpty()) {
+        return;
+    }
+    const auto jobs = move ? moveJobs(urls, folder, false) : QList<KIO::CopyJob *>{safeTransfer(urls, folder, false, false)};
+    for (KIO::CopyJob *job : jobs) {
+        // Pasting a copy into the folder it came from makes "Name (1)", the
+        // nearest thing to Windows' "Name - Copy" without asking.
+        bool sameFolder = !move;
+        for (const QUrl &url : urls) {
+            if (KIO::upUrl(url).adjusted(QUrl::StripTrailingSlash) != folder.adjusted(QUrl::StripTrailingSlash)) {
+                sameFolder = false;
+            }
+        }
+        job->setAutoRename(sameFolder);
+        auto made = std::make_shared<QList<QPair<QUrl, QUrl>>>();
+        connect(job, &KIO::CopyJob::copyingDone, this, [made](KIO::Job *, const QUrl &from, const QUrl &to, const QDateTime &, bool, bool) {
+            made->append(qMakePair(from, to));
+        });
+        connect(job, &KIO::CopyJob::copyingLinkDone, this, [made](KIO::Job *, const QUrl &from, const QString &, const QUrl &to) {
+            made->append(qMakePair(from, to));
+        });
+        connect(job, &KJob::result, this, [this, made, folder, move] {
+            QList<QUrl> top;
+            QList<QPair<QUrl, QUrl>> done;
+            for (const auto &item : std::as_const(*made)) {
+                if (KIO::upUrl(item.second).adjusted(QUrl::StripTrailingSlash) == folder.adjusted(QUrl::StripTrailingSlash)) {
+                    top.append(item.second);
+                    done.append(item);
+                }
+            }
+            if (!top.isEmpty()) {
+                Q_EMIT created(folder, top, false);
+            }
+            // What got across before an error or Cancel can still be taken back.
+            remember(move ? UndoStep::Move : UndoStep::Copy, done);
+        });
+        watchJob(job, move ? QCoreApplication::translate("FileOps", "move files") : QCoreApplication::translate("FileOps", "copy files"));
+    }
+}
+
+KIO::CopyJob *FileOps::safeTransfer(const QList<QUrl> &urls, const QUrl &dest, bool as, bool move)
+{
+    auto transfer = new SafeTransfer(urls, dest, as, move, delegate(), this);
+    if (move) {
+        connect(transfer, &SafeTransfer::settled, this, [this](const QList<QUrl> &kept, bool cancelled) {
+            if (kept.isEmpty() || cancelled) {
+                return;
+            }
+            Q_EMIT failed(QCoreApplication::translate("FileOps", "%n file(s) could not be moved, so they are still where they were.", "", int(kept.size())));
+        });
+    }
+    return transfer->job();
+}
+
+QList<KIO::CopyJob *> FileOps::moveJobs(const QList<QUrl> &urls, const QUrl &dest, bool as)
+{
+    // A rename on one drive or share copies nothing and is KIO's to do.
+    // Anything else is copied and each source removed once its copy is
+    // checked (safetransfer.h).
+    const QUrl folder = as ? KIO::upUrl(dest).adjusted(QUrl::StripTrailingSlash) : dest;
+    QList<QUrl> renamed;
+    QList<QUrl> copied;
+    for (const QUrl &url : urls) {
+        (SafeTransfer::movesByRenaming(url, folder) ? renamed : copied).append(url);
+    }
+    QList<KIO::CopyJob *> jobs;
+    if (!renamed.isEmpty()) {
+        KIO::CopyJob *job = as ? KIO::moveAs(renamed.constFirst(), dest) : KIO::move(renamed, dest);
+        job->setUiDelegate(delegate());
+        jobs.append(job);
+    }
+    if (!copied.isEmpty()) {
+        jobs.append(safeTransfer(copied, dest, as, true));
+    }
+    return jobs;
 }
 
 void FileOps::trash(const QList<QUrl> &urls)
@@ -1077,14 +1150,14 @@ void FileOps::undo()
                 together[home].append(to);
                 continue;
             }
-            auto job = KIO::moveAs(to, from, KIO::HideProgressInfo);
-            job->setUiDelegate(delegate());
-            connect(job, &KJob::result, this, [this, job, home, from] {
-                if (!job->error()) {
-                    Q_EMIT created(home, {from}, false);
-                }
-            });
-            watchJob(job, QCoreApplication::translate("FileOps", "move files"));
+            for (KIO::CopyJob *job : moveJobs({to}, from, true)) {
+                connect(job, &KJob::result, this, [this, job, home, from] {
+                    if (!job->error()) {
+                        Q_EMIT created(home, {from}, false);
+                    }
+                });
+                watchJob(job, QCoreApplication::translate("FileOps", "move files"));
+            }
         }
         for (auto it = together.cbegin(); it != together.cend(); ++it) {
             const QUrl home = it.key();
@@ -1092,14 +1165,14 @@ void FileOps::undo()
             for (const QUrl &to : it.value()) {
                 back.append(childUrl(home, to.fileName()));
             }
-            auto job = KIO::move(it.value(), home);
-            job->setUiDelegate(delegate());
-            connect(job, &KJob::result, this, [this, job, home, back] {
-                if (!job->error()) {
-                    Q_EMIT created(home, back, false);
-                }
-            });
-            watchJob(job, QCoreApplication::translate("FileOps", "move files"));
+            for (KIO::CopyJob *job : moveJobs(it.value(), home, false)) {
+                connect(job, &KJob::result, this, [this, job, home, back] {
+                    if (!job->error()) {
+                        Q_EMIT created(home, back, false);
+                    }
+                });
+                watchJob(job, QCoreApplication::translate("FileOps", "move files"));
+            }
         }
         break;
     }
@@ -1188,14 +1261,14 @@ void FileOps::redo()
                 together[folder].append(from);
                 continue;
             }
-            auto job = KIO::moveAs(from, to, KIO::HideProgressInfo);
-            job->setUiDelegate(delegate());
-            connect(job, &KJob::result, this, [this, job, folder, to] {
-                if (!job->error()) {
-                    Q_EMIT created(folder, {to}, false);
-                }
-            });
-            watchJob(job, QCoreApplication::translate("FileOps", "move files"));
+            for (KIO::CopyJob *job : moveJobs({from}, to, true)) {
+                connect(job, &KJob::result, this, [this, job, folder, to] {
+                    if (!job->error()) {
+                        Q_EMIT created(folder, {to}, false);
+                    }
+                });
+                watchJob(job, QCoreApplication::translate("FileOps", "move files"));
+            }
         }
         for (auto it = together.cbegin(); it != together.cend(); ++it) {
             const QUrl folder = it.key();
@@ -1203,14 +1276,14 @@ void FileOps::redo()
             for (const QUrl &from : it.value()) {
                 there.append(childUrl(folder, from.fileName()));
             }
-            auto job = KIO::move(it.value(), folder);
-            job->setUiDelegate(delegate());
-            connect(job, &KJob::result, this, [this, job, folder, there] {
-                if (!job->error()) {
-                    Q_EMIT created(folder, there, false);
-                }
-            });
-            watchJob(job, QCoreApplication::translate("FileOps", "move files"));
+            for (KIO::CopyJob *job : moveJobs(it.value(), folder, false)) {
+                connect(job, &KJob::result, this, [this, job, folder, there] {
+                    if (!job->error()) {
+                        Q_EMIT created(folder, there, false);
+                    }
+                });
+                watchJob(job, QCoreApplication::translate("FileOps", "move files"));
+            }
         }
         remember(step.kind, step.items, false);
         break;
