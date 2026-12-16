@@ -77,8 +77,8 @@ QObject *makeSplash(QQmlEngine *engine)
         {QStringLiteral("accentDeep"), QColor(QStringLiteral("#e5604f"))},
         {QStringLiteral("status"), QCoreApplication::translate("main", "Getting ready")},
         {QStringLiteral("noteStart"), QCoreApplication::translate("main", "Tell us what went wrong")},
-        {QStringLiteral("showDelay"), 0},
-        {QStringLiteral("minimumTime"), 700},
+        {QStringLiteral("showDelay"), 400},
+        {QStringLiteral("minimumTime"), 0},
     };
     QObject *splash = component.createWithInitialProperties(properties);
     if (!qobject_cast<QQuickWindow *>(splash)) {
@@ -228,8 +228,11 @@ int main(int argc, char *argv[])
         auto *window = qobject_cast<QQuickWindow *>(object);
         if (splash) {
             if (window) {
-                QObject::connect(splash, SIGNAL(finished()), window, SLOT(show()));
-                QObject::connect(splash, SIGNAL(finished()), window, SLOT(requestActivate()));
+                // Shown as the splash starts to fade, so the two overlap. An older
+                // WildOS.UI has no leaving() and says finished() after the fade.
+                const char *cue = splash->metaObject()->indexOfSignal("leaving()") >= 0 ? SIGNAL(leaving()) : SIGNAL(finished());
+                QObject::connect(splash, cue, window, SLOT(show()));
+                QObject::connect(splash, cue, window, SLOT(requestActivate()));
             }
             QMetaObject::invokeMethod(splash, "finish");
         }

@@ -7,9 +7,11 @@ import QtQuick.Window
 // is opening, two short notes and a bar gliding in the app's colour.
 // finish() fades it out into the window that takes over.
 //
-// Opening a document it waits a third of a second first, so a quick open
-// never flashes. Launching an app it shows at once and stays long enough to
-// read, as Office apps do: set showDelay to 0 and minimumTime.
+// It waits 400ms before it shows, so an app or document that is ready
+// sooner opens straight into its window with no splash at all, as Windows
+// apps do; only a slow start shows it. Show the main window on leaving(),
+// which comes as the fade starts, so the two overlap instead of one
+// waiting for the other; finished() comes once the splash has gone.
 Window {
     id: splash
 
@@ -24,16 +26,18 @@ Window {
     // LibreOffice gives no sign that it is ready, so Write and Tables take
     // the document's window gaining focus as the sign instead.
     property bool finishOnFocusLoss: false
-    property int showDelay: 333
+    property int showDelay: 400
     property int minimumTime: 0
     property double shownAt: 0
     readonly property bool shown: visible
 
+    signal leaving()
     signal finished()
 
     function finish() {
         if (!visible) {
             showTimer.stop();
+            leaving();
             finished();
             return;
         }
@@ -43,12 +47,20 @@ Window {
             holdTimer.restart();
             return;
         }
-        fade.start();
+        fadeOut();
     }
 
     Timer {
         id: holdTimer
-        onTriggered: fade.start()
+        onTriggered: splash.fadeOut()
+    }
+
+    function fadeOut() {
+        if (fade.running) {
+            return;
+        }
+        fade.start();
+        leaving();
     }
 
     width: 600
