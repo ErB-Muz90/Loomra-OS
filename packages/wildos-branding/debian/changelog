@@ -1,5 +1,7 @@
 wildos-branding (0.1.211) trixie; urgency=medium
 
+  * The account photo in Start updates as soon as it is changed in
+    Settings, instead of showing the old one until you sign in again.
   * Start can be made bigger again by dragging its top or side edge. It
     grows a whole column or row of pinned apps at a time and keeps its
     size. The other taskbar pop-ups stay a fixed size, without a resize

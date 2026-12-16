@@ -59,8 +59,34 @@ Item {
             spacing: 10
 
             UI.Avatar {
+                id: avatar
+
+                // A new photo keeps the old one's path, so the image cache
+                // would go on showing the old one. The address changes
+                // whenever the photo may have: when KDE says so, and each time
+                // Start opens, in case the change came while it was closed.
+                property int revision: 0
                 size: 32
-                source: footer.launcher.user.faceIconUrl
+                source: {
+                    const url = footer.launcher.user.faceIconUrl.toString();
+                    return url.length > 0 ? url + "?v=" + revision : "";
+                }
+
+                Connections {
+                    target: footer.launcher.user
+                    function onFaceIconUrlChanged() {
+                        ++avatar.revision;
+                    }
+                }
+
+                Connections {
+                    target: footer.launcher
+                    function onExpandedChanged() {
+                        if (footer.launcher.expanded) {
+                            ++avatar.revision;
+                        }
+                    }
+                }
             }
 
             UI.Label {
