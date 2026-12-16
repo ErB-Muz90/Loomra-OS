@@ -253,6 +253,10 @@
             <source>Done</source>
             <translation>Готово</translation>
         </message>
+        <message>
+            <source>We recommend a different version</source>
+            <translation type="unfinished" />
+        </message>
     </context>
     <context>
         <name>BrowsePage</name>
@@ -880,6 +884,10 @@ Keep everything you do.</source>
             <source>Waiting for another install to finish</source>
             <translation>Изчакване да завърши друга инсталация</translation>
         </message>
+        <message>
+            <source>Downloading the file</source>
+            <translation>Файлът се изтегля</translation>
+        </message>
     </context>
     <context>
         <name>FlatpakBackend</name>
@@ -1073,6 +1081,26 @@ Keep everything you do.</source>
             <source>Something went wrong. Try again in a few minutes.</source>
             <translation>Нещо се обърка. Опитайте отново след няколко минути.</translation>
         </message>
+        <message>
+            <source>It would replace a part of Wild OS that other parts need, so it can't be installed. Look for the app in the Store instead.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>It would replace %1, a part of Wild OS that other parts need, so it can't be installed. Look for the app in the Store instead.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Flathub is already set up. Every app on it is in the Store.</source>
+            <translation>Flathub вече е настроен. Всяко приложение в него е в Store.</translation>
+        </message>
+        <message>
+            <source>This file adds %1 as a place to get apps from. The Store gets apps from Flathub only, so it doesn't add other places. To install an app from there, open that app's .flatpakref file instead.</source>
+            <translation>Този файл добавя %1 като място, откъдето да се получават приложения. Store получава приложения само от Flathub, затова не добавя други места. За да инсталирате приложение оттам, отворете вместо това неговия файл .flatpakref.</translation>
+        </message>
+        <message>
+            <source>The file couldn't be downloaded from %1. Check your connection and try again.</source>
+            <translation>Файлът не можа да бъде изтеглен от %1. Проверете връзката си и опитайте отново.</translation>
+        </message>
     </context>
     <context>
         <name>Main</name>
@@ -1192,6 +1220,18 @@ Keep everything you do.</source>
             <source>Cancel</source>
             <translation>Отказ</translation>
         </message>
+        <message>
+            <source>Close navigation</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Open navigation</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Open the download page</source>
+            <translation type="unfinished" />
+        </message>
     </context>
     <context>
         <name>NavItem</name>
@@ -1241,6 +1281,10 @@ Keep everything you do.</source>
         <message>
             <source>This app needs parts Wild OS can't provide right now. Try again after your next update.</source>
             <translation>Това приложение се нуждае от части, които Wild OS не може да предостави в момента. Опитайте отново след следващата актуализация.</translation>
+        </message>
+        <message>
+            <source>Installing this app would remove a part of Wild OS that other parts need, so it wasn't installed.</source>
+            <translation type="unfinished" />
         </message>
     </context>
     <context>

@@ -253,6 +253,10 @@
             <source>Done</source>
             <translation>完成</translation>
         </message>
+        <message>
+            <source>We recommend a different version</source>
+            <translation type="unfinished" />
+        </message>
     </context>
     <context>
         <name>BrowsePage</name>
@@ -880,6 +884,10 @@ Keep everything you do.</source>
             <source>Waiting for another install to finish</source>
             <translation>正在等待另一個安裝完成</translation>
         </message>
+        <message>
+            <source>Downloading the file</source>
+            <translation>正在下載檔案</translation>
+        </message>
     </context>
     <context>
         <name>FlatpakBackend</name>
@@ -1073,6 +1081,26 @@ Keep everything you do.</source>
             <source>Something went wrong. Try again in a few minutes.</source>
             <translation>發生問題。請在幾分鐘後再試一次。</translation>
         </message>
+        <message>
+            <source>It would replace a part of Wild OS that other parts need, so it can't be installed. Look for the app in the Store instead.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>It would replace %1, a part of Wild OS that other parts need, so it can't be installed. Look for the app in the Store instead.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Flathub is already set up. Every app on it is in the Store.</source>
+            <translation>Flathub 已設定完成。上面的每個應用程式都在 Store 中。</translation>
+        </message>
+        <message>
+            <source>This file adds %1 as a place to get apps from. The Store gets apps from Flathub only, so it doesn't add other places. To install an app from there, open that app's .flatpakref file instead.</source>
+            <translation>此檔案會將 %1 新增為取得應用程式的來源。Store 只從 Flathub 取得應用程式，因此不會新增其他來源。若要從那裡安裝應用程式，請改為開啟該應用程式的 .flatpakref 檔案。</translation>
+        </message>
+        <message>
+            <source>The file couldn't be downloaded from %1. Check your connection and try again.</source>
+            <translation>無法從 %1 下載檔案。請檢查連線後再試一次。</translation>
+        </message>
     </context>
     <context>
         <name>Main</name>
@@ -1192,6 +1220,18 @@ Keep everything you do.</source>
             <source>Cancel</source>
             <translation>取消</translation>
         </message>
+        <message>
+            <source>Close navigation</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Open navigation</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Open the download page</source>
+            <translation type="unfinished" />
+        </message>
     </context>
     <context>
         <name>NavItem</name>
@@ -1241,6 +1281,10 @@ Keep everything you do.</source>
         <message>
             <source>This app needs parts Wild OS can't provide right now. Try again after your next update.</source>
             <translation>這個應用程式需要 Wild OS 目前無法提供的元件。請在下次更新後再試一次。</translation>
+        </message>
+        <message>
+            <source>Installing this app would remove a part of Wild OS that other parts need, so it wasn't installed.</source>
+            <translation type="unfinished" />
         </message>
     </context>
     <context>

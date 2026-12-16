@@ -253,6 +253,10 @@
             <source>Done</source>
             <translation>Fine</translation>
         </message>
+        <message>
+            <source>We recommend a different version</source>
+            <translation type="unfinished" />
+        </message>
     </context>
     <context>
         <name>BrowsePage</name>
@@ -880,6 +884,10 @@ Mantieni tutto ciò che fai.</translation>
             <source>Waiting for another install to finish</source>
             <translation>In attesa che finisca un'altra installazione</translation>
         </message>
+        <message>
+            <source>Downloading the file</source>
+            <translation>Download del file in corso</translation>
+        </message>
     </context>
     <context>
         <name>FlatpakBackend</name>
@@ -1073,6 +1081,26 @@ Mantieni tutto ciò che fai.</translation>
             <source>Something went wrong. Try again in a few minutes.</source>
             <translation>Qualcosa è andato storto. Riprova tra qualche minuto.</translation>
         </message>
+        <message>
+            <source>It would replace a part of Wild OS that other parts need, so it can't be installed. Look for the app in the Store instead.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>It would replace %1, a part of Wild OS that other parts need, so it can't be installed. Look for the app in the Store instead.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Flathub is already set up. Every app on it is in the Store.</source>
+            <translation>Flathub è già configurato. Tutte le sue app sono nello Store.</translation>
+        </message>
+        <message>
+            <source>This file adds %1 as a place to get apps from. The Store gets apps from Flathub only, so it doesn't add other places. To install an app from there, open that app's .flatpakref file instead.</source>
+            <translation>Questo file aggiunge %1 come fonte di app. Lo Store prende le app solo da Flathub, quindi non aggiunge altre fonti. Per installare un'app da lì, apri invece il file .flatpakref di quell'app.</translation>
+        </message>
+        <message>
+            <source>The file couldn't be downloaded from %1. Check your connection and try again.</source>
+            <translation>Impossibile scaricare il file da %1. Controlla la connessione e riprova.</translation>
+        </message>
     </context>
     <context>
         <name>Main</name>
@@ -1192,6 +1220,18 @@ Mantieni tutto ciò che fai.</translation>
             <source>Cancel</source>
             <translation>Annulla</translation>
         </message>
+        <message>
+            <source>Close navigation</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Open navigation</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Open the download page</source>
+            <translation type="unfinished" />
+        </message>
     </context>
     <context>
         <name>NavItem</name>
@@ -1241,6 +1281,10 @@ Mantieni tutto ciò che fai.</translation>
         <message>
             <source>This app needs parts Wild OS can't provide right now. Try again after your next update.</source>
             <translation>Questa app richiede componenti che Wild OS non può fornire al momento. Riprova dopo il prossimo aggiornamento.</translation>
+        </message>
+        <message>
+            <source>Installing this app would remove a part of Wild OS that other parts need, so it wasn't installed.</source>
+            <translation type="unfinished" />
         </message>
     </context>
     <context>

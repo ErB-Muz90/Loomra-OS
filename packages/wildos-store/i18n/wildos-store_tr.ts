@@ -253,6 +253,10 @@
             <source>Done</source>
             <translation>Bitti</translation>
         </message>
+        <message>
+            <source>We recommend a different version</source>
+            <translation type="unfinished" />
+        </message>
     </context>
     <context>
         <name>BrowsePage</name>
@@ -880,6 +884,10 @@ Yaptığınız her şeyi koruyun.</translation>
             <source>Waiting for another install to finish</source>
             <translation>Başka bir yüklemenin bitmesi bekleniyor</translation>
         </message>
+        <message>
+            <source>Downloading the file</source>
+            <translation>Dosya indiriliyor</translation>
+        </message>
     </context>
     <context>
         <name>FlatpakBackend</name>
@@ -1073,6 +1081,26 @@ Yaptığınız her şeyi koruyun.</translation>
             <source>Something went wrong. Try again in a few minutes.</source>
             <translation>Bir şeyler ters gitti. Birkaç dakika sonra yeniden deneyin.</translation>
         </message>
+        <message>
+            <source>It would replace a part of Wild OS that other parts need, so it can't be installed. Look for the app in the Store instead.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>It would replace %1, a part of Wild OS that other parts need, so it can't be installed. Look for the app in the Store instead.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Flathub is already set up. Every app on it is in the Store.</source>
+            <translation>Flathub zaten kurulu. Oradaki her uygulama Store'da.</translation>
+        </message>
+        <message>
+            <source>This file adds %1 as a place to get apps from. The Store gets apps from Flathub only, so it doesn't add other places. To install an app from there, open that app's .flatpakref file instead.</source>
+            <translation>Bu dosya %1 adresini uygulama alınacak bir yer olarak ekler. Store uygulamaları yalnızca Flathub'dan alır, bu yüzden başka yer eklemez. Oradan bir uygulama yüklemek için bunun yerine o uygulamanın .flatpakref dosyasını açın.</translation>
+        </message>
+        <message>
+            <source>The file couldn't be downloaded from %1. Check your connection and try again.</source>
+            <translation>Dosya %1 adresinden indirilemedi. Bağlantınızı kontrol edip yeniden deneyin.</translation>
+        </message>
     </context>
     <context>
         <name>Main</name>
@@ -1192,6 +1220,18 @@ Yaptığınız her şeyi koruyun.</translation>
             <source>Cancel</source>
             <translation>İptal</translation>
         </message>
+        <message>
+            <source>Close navigation</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Open navigation</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Open the download page</source>
+            <translation type="unfinished" />
+        </message>
     </context>
     <context>
         <name>NavItem</name>
@@ -1241,6 +1281,10 @@ Yaptığınız her şeyi koruyun.</translation>
         <message>
             <source>This app needs parts Wild OS can't provide right now. Try again after your next update.</source>
             <translation>Bu uygulama, Wild OS'un şu an sağlayamadığı parçalara ihtiyaç duyuyor. Bir sonraki güncelleştirmenizden sonra yeniden deneyin.</translation>
+        </message>
+        <message>
+            <source>Installing this app would remove a part of Wild OS that other parts need, so it wasn't installed.</source>
+            <translation type="unfinished" />
         </message>
     </context>
     <context>

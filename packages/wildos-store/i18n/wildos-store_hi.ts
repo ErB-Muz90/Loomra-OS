@@ -253,6 +253,10 @@
             <source>Done</source>
             <translation>हो गया</translation>
         </message>
+        <message>
+            <source>We recommend a different version</source>
+            <translation type="unfinished" />
+        </message>
     </context>
     <context>
         <name>BrowsePage</name>
@@ -880,6 +884,10 @@ Keep everything you do.</source>
             <source>Waiting for another install to finish</source>
             <translation>दूसरे इंस्टॉल के पूरा होने का इंतज़ार</translation>
         </message>
+        <message>
+            <source>Downloading the file</source>
+            <translation>फ़ाइल डाउनलोड हो रही है</translation>
+        </message>
     </context>
     <context>
         <name>FlatpakBackend</name>
@@ -1073,6 +1081,26 @@ Keep everything you do.</source>
             <source>Something went wrong. Try again in a few minutes.</source>
             <translation>कुछ गड़बड़ हो गई। कुछ मिनट बाद फिर कोशिश करें।</translation>
         </message>
+        <message>
+            <source>It would replace a part of Wild OS that other parts need, so it can't be installed. Look for the app in the Store instead.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>It would replace %1, a part of Wild OS that other parts need, so it can't be installed. Look for the app in the Store instead.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Flathub is already set up. Every app on it is in the Store.</source>
+            <translation>Flathub पहले से सेट अप है। उस पर हर ऐप Store में है।</translation>
+        </message>
+        <message>
+            <source>This file adds %1 as a place to get apps from. The Store gets apps from Flathub only, so it doesn't add other places. To install an app from there, open that app's .flatpakref file instead.</source>
+            <translation>यह फ़ाइल %1 को ऐप पाने की जगह के रूप में जोड़ती है। Store सिर्फ़ Flathub से ऐप लेता है, इसलिए वह दूसरी जगहें नहीं जोड़ता। वहाँ से कोई ऐप इंस्टॉल करने के लिए, इसके बजाय उस ऐप की .flatpakref फ़ाइल खोलें।</translation>
+        </message>
+        <message>
+            <source>The file couldn't be downloaded from %1. Check your connection and try again.</source>
+            <translation>%1 से फ़ाइल डाउनलोड नहीं हो सकी। अपना कनेक्शन जाँचें और फिर से कोशिश करें।</translation>
+        </message>
     </context>
     <context>
         <name>Main</name>
@@ -1192,6 +1220,18 @@ Keep everything you do.</source>
             <source>Cancel</source>
             <translation>रद्द करें</translation>
         </message>
+        <message>
+            <source>Close navigation</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Open navigation</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Open the download page</source>
+            <translation type="unfinished" />
+        </message>
     </context>
     <context>
         <name>NavItem</name>
@@ -1241,6 +1281,10 @@ Keep everything you do.</source>
         <message>
             <source>This app needs parts Wild OS can't provide right now. Try again after your next update.</source>
             <translation>इस ऐप को ऐसे भाग चाहिए जो Wild OS अभी नहीं दे सकता। अपने अगले अपडेट के बाद फिर कोशिश करें।</translation>
+        </message>
+        <message>
+            <source>Installing this app would remove a part of Wild OS that other parts need, so it wasn't installed.</source>
+            <translation type="unfinished" />
         </message>
     </context>
     <context>

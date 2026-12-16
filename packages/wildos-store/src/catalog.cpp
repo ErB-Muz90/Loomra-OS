@@ -3,6 +3,7 @@
 #include "clockformat.h"
 
 #include "flatpakbackend.h"
+#include "localpackage.h"
 #include "packagekitbackend.h"
 #include "packagesizes.h"
 #include "storeapp.h"
@@ -1957,6 +1958,15 @@ void Catalog::checkPartDone(bool ok)
 void Catalog::openSettings(const QString &page)
 {
     QProcess::startDetached(QStringLiteral("wildos-settings"), {QStringLiteral("--page"), page});
+}
+
+QString Catalog::flathubAppFor(const QString &file) const
+{
+    const QString link = LocalPackage::flathubLink(file);
+    if (!link.isEmpty()) {
+        return link == QLatin1String("flathub") ? QString() : link;
+    }
+    return LocalPackage::flathubApp(file);
 }
 
 QVariantMap Catalog::installedOutside(const QString &text) const

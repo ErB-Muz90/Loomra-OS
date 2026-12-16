@@ -17,6 +17,8 @@
 #include <QFileInfo>
 #include <QLocale>
 #include <QMimeDatabase>
+#include <QNetworkAccessManager>
+#include <QNetworkReply>
 #include <QPointer>
 #include <QProcess>
 #include <QRegularExpression>
@@ -100,6 +102,14 @@ QString kindOf(const QString &path)
     if (suffix == QLatin1String("flatpak")) {
         return QStringLiteral("flatpak");
     }
+    if (suffix == QLatin1String("flatpakrepo")) {
+        return QStringLiteral("flatpakrepo");
+    }
+    // A download still on its way, or one the Store fetches itself, has no
+    // file yet to look into.
+    if (path.contains(QLatin1String("://"))) {
+        return {};
+    }
     const QMimeType mime = QMimeDatabase().mimeTypeForFile(path);
     if (mime.inherits(QStringLiteral("application/vnd.debian.binary-package"))) {
         return QStringLiteral("deb");
@@ -109,6 +119,9 @@ QString kindOf(const QString &path)
     }
     if (mime.inherits(QStringLiteral("application/vnd.flatpak"))) {
         return QStringLiteral("flatpak");
+    }
+    if (mime.inherits(QStringLiteral("application/vnd.flatpak.repo"))) {
+        return QStringLiteral("flatpakrepo");
     }
     return {};
 }
@@ -459,15 +472,25 @@ void flatpakInstalled(LocalInfo &info, const QString &branch)
     }
 }
 
-QString keyString(GKeyFile *file, const char *key)
+QString keyString(GKeyFile *file, const char *key, const char *group = "Flatpak Ref")
 {
-    char *value = g_key_file_get_string(file, "Flatpak Ref", key, nullptr);
+    char *value = g_key_file_get_string(file, group, key, nullptr);
     const QString text = QString::fromUtf8(value).trimmed();
     g_free(value);
     return text;
 }
 
-LocalInfo readFlatpakRef(const QString &path)
+// Flathub's own repository, the one the Store installs from. Its beta
+// repository is another source, so it doesn't count.
+bool isFlathub(const QUrl &url)
+{
+    const QString host = url.host().toLower();
+    const QString path = url.path();
+    return (host == QLatin1String("dl.flathub.org") || host == QLatin1String("flathub.org"))
+        && (path == QLatin1String("/repo") || path.startsWith(QLatin1String("/repo/")));
+}
+
+LocalInfo readFlatpakRef(const QString &path, bool checkInstalled = true)
 {
     LocalInfo info;
     info.kind = QStringLiteral("flatpakref");
@@ -489,7 +512,7 @@ LocalInfo readFlatpakRef(const QString &path)
     const QString branch = keyString(file, "Branch");
     const QUrl url(keyString(file, "Url"));
     info.origin = url.host();
-    if (info.origin == QLatin1String("dl.flathub.org") || info.origin == QLatin1String("flathub.org")) {
+    if (isFlathub(url)) {
         info.flathubId = info.id;
     }
     if (g_key_file_get_boolean(file, "Flatpak Ref", "IsRuntime", nullptr)) {
@@ -497,7 +520,41 @@ LocalInfo readFlatpakRef(const QString &path)
         info.problem = QCoreApplication::translate("LocalPackage", "This file is for a part apps run on, not an app. Wild OS fetches those by itself when an app needs one.");
     }
     g_key_file_free(file);
-    flatpakInstalled(info, branch);
+    if (checkInstalled) {
+        flatpakInstalled(info, branch);
+    }
+    return info;
+}
+
+// A .flatpakrepo adds a whole source of apps. The Store installs apps from
+// Flathub alone, which is already set up, so it never adds another; an app
+// from elsewhere installs from its own .flatpakref.
+LocalInfo readFlatpakRepo(const QString &path)
+{
+    LocalInfo info;
+    info.kind = QStringLiteral("flatpakrepo");
+    GKeyFile *file = g_key_file_new();
+    const char *group = "Flatpak Repo";
+    if (!g_key_file_load_from_file(file, path.toUtf8().constData(), G_KEY_FILE_NONE, nullptr) || keyString(file, "Url", group).isEmpty()) {
+        g_key_file_free(file);
+        info.problem = unreadableText();
+        return info;
+    }
+    info.readable = true;
+    info.blocked = true;
+    const QUrl url(keyString(file, "Url", group));
+    info.origin = url.host();
+    info.name = keyString(file, "Title", group);
+    if (info.name.isEmpty()) {
+        info.name = info.origin;
+    }
+    info.summary = keyString(file, "Comment", group);
+    info.description = keyString(file, "Description", group);
+    info.homepage = keyString(file, "Homepage", group);
+    g_key_file_free(file);
+    info.problem = isFlathub(url)
+        ? QCoreApplication::translate("LocalPackage", "Flathub is already set up. Every app on it is in the Store.")
+        : QCoreApplication::translate("LocalPackage", "This file adds %1 as a place to get apps from. The Store gets apps from Flathub only, so it doesn't add other places. To install an app from there, open that app's .flatpakref file instead.").arg(info.origin);
     return info;
 }
 
@@ -695,6 +752,67 @@ LocalPackage::LocalPackage(QObject *parent)
 
 LocalPackage::~LocalPackage() = default;
 
+namespace
+{
+// flatpak+https://host/app.flatpakref is how a web page hands a .flatpakref
+// to the app store instead of to the browser's downloads. The https address
+// under it is the file itself.
+QUrl webAddress(const QString &argument)
+{
+    QString text = argument.trimmed();
+    if (text.startsWith(QLatin1String("flatpak+"), Qt::CaseInsensitive)) {
+        text = text.mid(8);
+    }
+    const QUrl url(text);
+    if (!url.isValid() || url.scheme().compare(QLatin1String("https"), Qt::CaseInsensitive) != 0 || url.host().isEmpty()) {
+        return {};
+    }
+    return url;
+}
+}
+
+QString LocalPackage::flathubLink(const QString &argument)
+{
+    const QUrl url = webAddress(argument);
+    if (!url.isValid() || !isFlathub(url)) {
+        return {};
+    }
+    // What Flathub's Install button opens:
+    // flatpak+https://dl.flathub.org/repo/appstream/org.gnome.Maps.flatpakref
+    static const QRegularExpression app(QStringLiteral("^/repo/appstream/([A-Za-z0-9_.-]+)\\.flatpakref$"));
+    const QRegularExpressionMatch m = app.match(url.path());
+    if (m.hasMatch()) {
+        return m.captured(1);
+    }
+    if (url.path().endsWith(QLatin1String(".flatpakrepo"))) {
+        return QStringLiteral("flathub");
+    }
+    return {};
+}
+
+QString LocalPackage::flathubApp(const QString &path)
+{
+    if (path.contains(QLatin1String("://")) || kindOf(path) != QLatin1String("flatpakref")) {
+        return {};
+    }
+    const LocalInfo info = readFlatpakRef(path, false);
+    return info.readable && !info.blocked ? info.flathubId : QString();
+}
+
+bool LocalPackage::isFlathubRepo(const QString &path)
+{
+    if (path.contains(QLatin1String("://")) || kindOf(path) != QLatin1String("flatpakrepo")) {
+        return false;
+    }
+    GKeyFile *file = g_key_file_new();
+    bool flathub = false;
+    if (g_key_file_load_from_file(file, path.toUtf8().constData(), G_KEY_FILE_NONE, nullptr)) {
+        flathub = isFlathub(QUrl(keyString(file, "Url", "Flatpak Repo")));
+    }
+    g_key_file_free(file);
+    return flathub;
+}
+
 QString LocalPackage::fileArgument(const QString &argument)
 {
     if (argument.isEmpty()) {
@@ -703,6 +821,15 @@ QString LocalPackage::fileArgument(const QString &argument)
     QString local;
     if (argument.startsWith(QLatin1String("file:"), Qt::CaseInsensitive)) {
         local = QUrl(argument).toLocalFile();
+    } else if (argument.startsWith(QLatin1String("flatpak+"), Qt::CaseInsensitive) || argument.startsWith(QLatin1String("https:"), Qt::CaseInsensitive)) {
+        // Fetched by the file's page, which shows it like one opened from
+        // Downloads.
+        const QUrl url = webAddress(argument);
+        const QString suffix = QFileInfo(url.path()).suffix().toLower();
+        if (url.isValid() && (suffix == QLatin1String("flatpakref") || suffix == QLatin1String("flatpakrepo"))) {
+            return url.toString();
+        }
+        return {};
     } else if (argument.contains(QLatin1String("://")) || argument.startsWith(QLatin1String("appstream:"), Qt::CaseInsensitive)) {
         return {};
     } else {
@@ -723,7 +850,58 @@ void LocalPackage::setPath(const QString &path)
     }
     m_path = local;
     Q_EMIT pathChanged();
+    if (m_path.startsWith(QLatin1String("https://"))) {
+        fetch();
+        return;
+    }
     read();
+}
+
+// A .flatpakref or .flatpakrepo a web page handed over by its address. It
+// is small; anything much bigger is not one.
+void LocalPackage::fetch()
+{
+    ++m_generation;
+    m_info.reset();
+    m_problem.clear();
+    m_state = QStringLiteral("reading");
+    Q_EMIT changed();
+
+    if (!m_network) {
+        m_network = new QNetworkAccessManager(this);
+    }
+    const QUrl url(m_path);
+    QNetworkRequest request(url);
+    request.setAttribute(QNetworkRequest::RedirectPolicyAttribute, QNetworkRequest::NoLessSafeRedirectPolicy);
+    request.setTransferTimeout(30000);
+    QNetworkReply *reply = m_network->get(request);
+    const int generation = m_generation;
+    connect(reply, &QNetworkReply::downloadProgress, reply, [reply](qint64 received, qint64) {
+        if (received > 1024 * 1024) {
+            reply->abort();
+        }
+    });
+    connect(reply, &QNetworkReply::finished, this, [this, reply, url, generation] {
+        reply->deleteLater();
+        if (generation != m_generation) {
+            return;
+        }
+        const QByteArray data = reply->error() == QNetworkReply::NoError ? reply->readAll() : QByteArray();
+        const QString dir = QStandardPaths::writableLocation(QStandardPaths::CacheLocation) + QStringLiteral("/files");
+        const QString name = QFileInfo(url.path()).fileName();
+        QFile file(QDir(dir).filePath(name));
+        if (data.isEmpty() || name.isEmpty() || !QDir().mkpath(dir) || !file.open(QIODevice::WriteOnly) || file.write(data) != data.size()) {
+            LocalInfo info;
+            info.kind = kindOf(m_path);
+            info.problem = tr("The file couldn't be downloaded from %1. Check your connection and try again.").arg(url.host());
+            adopt(info);
+            return;
+        }
+        file.close();
+        m_path = file.fileName();
+        Q_EMIT pathChanged();
+        read();
+    });
 }
 
 void LocalPackage::read()
@@ -758,6 +936,7 @@ void LocalPackage::read()
     QThreadPool::globalInstance()->start([self, generation, path, scratch, kind, keep] {
         LocalInfo info = kind == QLatin1String("deb") ? readDeb(path, scratch)
             : kind == QLatin1String("flatpakref")     ? readFlatpakRef(path)
+            : kind == QLatin1String("flatpakrepo")    ? readFlatpakRepo(path)
                                                       : readBundle(path, scratch);
         info.fileSize = QFileInfo(path).size();
         QMetaObject::invokeMethod(qApp, [self, generation, info, keep] {
@@ -1004,7 +1183,7 @@ QStringList LocalPackage::depends() const
 
 QString LocalPackage::fileSizeText() const
 {
-    if (!m_info || m_info->fileSize < 0 || kind() == QLatin1String("flatpakref")) {
+    if (!m_info || m_info->fileSize < 0 || kind() == QLatin1String("flatpakref") || kind() == QLatin1String("flatpakrepo")) {
         return {};
     }
     return QLocale().formattedDataSize(m_info->fileSize, m_info->fileSize >= 1000 * 1000 * 1000 ? 1 : 0, QLocale::DataSizeSIFormat);
@@ -1032,6 +1211,7 @@ QString LocalPackage::iconSource() const
     const QString k = kind();
     const QString icon = k == QLatin1String("deb") ? QStringLiteral("application-vnd.debian.binary-package")
         : k == QLatin1String("flatpakref")         ? QStringLiteral("application-vnd.flatpak.ref")
+        : k == QLatin1String("flatpakrepo")        ? QStringLiteral("application-vnd.flatpak.repo")
                                                    : QStringLiteral("application-vnd.flatpak");
     return QStringLiteral("image://theme/") + icon;
 }

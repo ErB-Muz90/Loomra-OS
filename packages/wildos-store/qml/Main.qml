@@ -267,7 +267,25 @@ UI.AppWindow {
     // comes as page "file" with its path in app, and needs no catalogue.
     function openTarget(app, text, page) {
         if (page === "file") {
+            // A .flatpakref for a Flathub app, such as the one Flathub's
+            // Install button hands over, opens that app's page with Install
+            // ready. One the catalogue doesn't know yet gets the file's own
+            // page, which installs it all the same.
+            const flathubId = Catalog.flathubAppFor(app);
+            if (flathubId.length > 0) {
+                if (!Catalog.ready) {
+                    pending = { app: app, text: text, page: page };
+                    return;
+                }
+                const key = Catalog.resolve(flathubId);
+                if (key.length > 0) {
+                    openApp(key);
+                    targetHandled = true;
+                    return;
+                }
+            }
             open("file", app);
+            targetHandled = true;
             return;
         }
         if (!Catalog.ready) {
@@ -309,7 +327,7 @@ UI.AppWindow {
     Component.onCompleted: {
         if (startPage === "file") {
             open("discover");
-            open("file", startApp);
+            openTarget(startApp, "", "file");
             return;
         }
         open(startPage);

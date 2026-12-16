@@ -253,6 +253,10 @@
             <source>Done</source>
             <translation>పూర్తయింది</translation>
         </message>
+        <message>
+            <source>We recommend a different version</source>
+            <translation type="unfinished" />
+        </message>
     </context>
     <context>
         <name>BrowsePage</name>
@@ -880,6 +884,10 @@ Keep everything you do.</source>
             <source>Waiting for another install to finish</source>
             <translation>మరొక ఇన్‌స్టాల్ పూర్తి కావడానికి వేచి ఉంది</translation>
         </message>
+        <message>
+            <source>Downloading the file</source>
+            <translation>ఫైల్ డౌన్‌లోడ్ అవుతోంది</translation>
+        </message>
     </context>
     <context>
         <name>FlatpakBackend</name>
@@ -1073,6 +1081,26 @@ Keep everything you do.</source>
             <source>Something went wrong. Try again in a few minutes.</source>
             <translation>ఏదో తప్పు జరిగింది. కొన్ని నిమిషాల్లో మళ్లీ ప్రయత్నించండి.</translation>
         </message>
+        <message>
+            <source>It would replace a part of Wild OS that other parts need, so it can't be installed. Look for the app in the Store instead.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>It would replace %1, a part of Wild OS that other parts need, so it can't be installed. Look for the app in the Store instead.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Flathub is already set up. Every app on it is in the Store.</source>
+            <translation>Flathub ఇప్పటికే సెటప్ చేయబడింది. దానిలోని ప్రతి యాప్ Store‌లో ఉంది.</translation>
+        </message>
+        <message>
+            <source>This file adds %1 as a place to get apps from. The Store gets apps from Flathub only, so it doesn't add other places. To install an app from there, open that app's .flatpakref file instead.</source>
+            <translation>ఈ ఫైల్ %1‌ను యాప్‌లు పొందే చోటుగా జోడిస్తుంది. Store కేవలం Flathub నుండి మాత్రమే యాప్‌లను పొందుతుంది, కాబట్టి ఇతర చోట్లను జోడించదు. అక్కడి నుండి యాప్‌ను ఇన్‌స్టాల్ చేయడానికి, బదులుగా ఆ యాప్ యొక్క .flatpakref ఫైల్‌ను తెరవండి.</translation>
+        </message>
+        <message>
+            <source>The file couldn't be downloaded from %1. Check your connection and try again.</source>
+            <translation>%1 నుండి ఫైల్‌ను డౌన్‌లోడ్ చేయడం సాధ్యపడలేదు. మీ కనెక్షన్‌ను తనిఖీ చేసి మళ్లీ ప్రయత్నించండి.</translation>
+        </message>
     </context>
     <context>
         <name>Main</name>
@@ -1192,6 +1220,18 @@ Keep everything you do.</source>
             <source>Cancel</source>
             <translation>రద్దు చేయి</translation>
         </message>
+        <message>
+            <source>Close navigation</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Open navigation</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Open the download page</source>
+            <translation type="unfinished" />
+        </message>
     </context>
     <context>
         <name>NavItem</name>
@@ -1241,6 +1281,10 @@ Keep everything you do.</source>
         <message>
             <source>This app needs parts Wild OS can't provide right now. Try again after your next update.</source>
             <translation>ఈ యాప్‌కు Wild OS ఇప్పుడు అందించలేని భాగాలు అవసరం. మీ తదుపరి నవీకరణ తర్వాత మళ్లీ ప్రయత్నించండి.</translation>
+        </message>
+        <message>
+            <source>Installing this app would remove a part of Wild OS that other parts need, so it wasn't installed.</source>
+            <translation type="unfinished" />
         </message>
     </context>
     <context>

@@ -253,6 +253,10 @@
             <source>Done</source>
             <translation>Tapos na</translation>
         </message>
+        <message>
+            <source>We recommend a different version</source>
+            <translation type="unfinished" />
+        </message>
     </context>
     <context>
         <name>BrowsePage</name>
@@ -880,6 +884,10 @@ Panatilihin ang lahat ng ginagawa mo.</translation>
             <source>Waiting for another install to finish</source>
             <translation>Hinihintay matapos ang isa pang pag-install</translation>
         </message>
+        <message>
+            <source>Downloading the file</source>
+            <translation>Dina-download ang file</translation>
+        </message>
     </context>
     <context>
         <name>FlatpakBackend</name>
@@ -1073,6 +1081,26 @@ Panatilihin ang lahat ng ginagawa mo.</translation>
             <source>Something went wrong. Try again in a few minutes.</source>
             <translation>May nagkamali. Subukan ulit pagkalipas ng ilang minuto.</translation>
         </message>
+        <message>
+            <source>It would replace a part of Wild OS that other parts need, so it can't be installed. Look for the app in the Store instead.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>It would replace %1, a part of Wild OS that other parts need, so it can't be installed. Look for the app in the Store instead.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Flathub is already set up. Every app on it is in the Store.</source>
+            <translation>Naka-set up na ang Flathub. Nasa Store ang bawat app doon.</translation>
+        </message>
+        <message>
+            <source>This file adds %1 as a place to get apps from. The Store gets apps from Flathub only, so it doesn't add other places. To install an app from there, open that app's .flatpakref file instead.</source>
+            <translation>Idinadagdag ng file na ito ang %1 bilang lugar na mapagkukunan ng mga app. Sa Flathub lang kumukuha ng mga app ang Store, kaya hindi ito nagdadagdag ng ibang lugar. Para mag-install ng app mula roon, buksan na lang ang .flatpakref file ng app na iyon.</translation>
+        </message>
+        <message>
+            <source>The file couldn't be downloaded from %1. Check your connection and try again.</source>
+            <translation>Hindi ma-download ang file mula sa %1. Tingnan ang iyong koneksyon at subukang muli.</translation>
+        </message>
     </context>
     <context>
         <name>Main</name>
@@ -1192,6 +1220,18 @@ Panatilihin ang lahat ng ginagawa mo.</translation>
             <source>Cancel</source>
             <translation>Kanselahin</translation>
         </message>
+        <message>
+            <source>Close navigation</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Open navigation</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Open the download page</source>
+            <translation type="unfinished" />
+        </message>
     </context>
     <context>
         <name>NavItem</name>
@@ -1241,6 +1281,10 @@ Panatilihin ang lahat ng ginagawa mo.</translation>
         <message>
             <source>This app needs parts Wild OS can't provide right now. Try again after your next update.</source>
             <translation>Kailangan ng app na ito ng mga bahaging hindi maibigay ng Wild OS sa ngayon. Subukan ulit pagkatapos ng susunod mong update.</translation>
+        </message>
+        <message>
+            <source>Installing this app would remove a part of Wild OS that other parts need, so it wasn't installed.</source>
+            <translation type="unfinished" />
         </message>
     </context>
     <context>

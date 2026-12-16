@@ -253,6 +253,10 @@
             <source>Done</source>
             <translation>Valmis</translation>
         </message>
+        <message>
+            <source>We recommend a different version</source>
+            <translation type="unfinished" />
+        </message>
     </context>
     <context>
         <name>BrowsePage</name>
@@ -880,6 +884,10 @@ Säilita kõik, mida teed.</translation>
             <source>Waiting for another install to finish</source>
             <translation>Ootab, kuni teine paigaldus lõpeb</translation>
         </message>
+        <message>
+            <source>Downloading the file</source>
+            <translation>Faili allalaadimine</translation>
+        </message>
     </context>
     <context>
         <name>FlatpakBackend</name>
@@ -1073,6 +1081,26 @@ Säilita kõik, mida teed.</translation>
             <source>Something went wrong. Try again in a few minutes.</source>
             <translation>Midagi läks valesti. Proovi mõne minuti pärast uuesti.</translation>
         </message>
+        <message>
+            <source>It would replace a part of Wild OS that other parts need, so it can't be installed. Look for the app in the Store instead.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>It would replace %1, a part of Wild OS that other parts need, so it can't be installed. Look for the app in the Store instead.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Flathub is already set up. Every app on it is in the Store.</source>
+            <translation>Flathub on juba seadistatud. Kõik selle rakendused on Store'is.</translation>
+        </message>
+        <message>
+            <source>This file adds %1 as a place to get apps from. The Store gets apps from Flathub only, so it doesn't add other places. To install an app from there, open that app's .flatpakref file instead.</source>
+            <translation>See fail lisab %1 kohaks, kust rakendusi hankida. Store hangib rakendusi ainult Flathubist, seega ta teisi kohti ei lisa. Sealt rakenduse paigaldamiseks ava selle asemel selle rakenduse .flatpakref-fail.</translation>
+        </message>
+        <message>
+            <source>The file couldn't be downloaded from %1. Check your connection and try again.</source>
+            <translation>Faili ei saanud %1 kaudu alla laadida. Kontrolli ühendust ja proovi uuesti.</translation>
+        </message>
     </context>
     <context>
         <name>Main</name>
@@ -1192,6 +1220,18 @@ Säilita kõik, mida teed.</translation>
             <source>Cancel</source>
             <translation>Loobu</translation>
         </message>
+        <message>
+            <source>Close navigation</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Open navigation</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Open the download page</source>
+            <translation type="unfinished" />
+        </message>
     </context>
     <context>
         <name>NavItem</name>
@@ -1241,6 +1281,10 @@ Säilita kõik, mida teed.</translation>
         <message>
             <source>This app needs parts Wild OS can't provide right now. Try again after your next update.</source>
             <translation>See rakendus vajab osi, mida Wild OS praegu pakkuda ei saa. Proovi uuesti pärast järgmist värskendust.</translation>
+        </message>
+        <message>
+            <source>Installing this app would remove a part of Wild OS that other parts need, so it wasn't installed.</source>
+            <translation type="unfinished" />
         </message>
     </context>
     <context>

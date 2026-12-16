@@ -253,6 +253,10 @@
             <source>Done</source>
             <translation>Udført</translation>
         </message>
+        <message>
+            <source>We recommend a different version</source>
+            <translation type="unfinished" />
+        </message>
     </context>
     <context>
         <name>BrowsePage</name>
@@ -880,6 +884,10 @@ Behold alt, hvad du gør.</translation>
             <source>Waiting for another install to finish</source>
             <translation>Venter på, at en anden installation bliver færdig</translation>
         </message>
+        <message>
+            <source>Downloading the file</source>
+            <translation>Henter filen</translation>
+        </message>
     </context>
     <context>
         <name>FlatpakBackend</name>
@@ -1073,6 +1081,26 @@ Behold alt, hvad du gør.</translation>
             <source>Something went wrong. Try again in a few minutes.</source>
             <translation>Noget gik galt. Prøv igen om et par minutter.</translation>
         </message>
+        <message>
+            <source>It would replace a part of Wild OS that other parts need, so it can't be installed. Look for the app in the Store instead.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>It would replace %1, a part of Wild OS that other parts need, so it can't be installed. Look for the app in the Store instead.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Flathub is already set up. Every app on it is in the Store.</source>
+            <translation>Flathub er allerede sat op. Alle apps derfra er i Store.</translation>
+        </message>
+        <message>
+            <source>This file adds %1 as a place to get apps from. The Store gets apps from Flathub only, so it doesn't add other places. To install an app from there, open that app's .flatpakref file instead.</source>
+            <translation>Denne fil tilføjer %1 som et sted at hente apps fra. Store henter kun apps fra Flathub, så den tilføjer ikke andre steder. Åbn i stedet appens .flatpakref-fil for at installere en app derfra.</translation>
+        </message>
+        <message>
+            <source>The file couldn't be downloaded from %1. Check your connection and try again.</source>
+            <translation>Filen kunne ikke hentes fra %1. Tjek din forbindelse, og prøv igen.</translation>
+        </message>
     </context>
     <context>
         <name>Main</name>
@@ -1192,6 +1220,18 @@ Behold alt, hvad du gør.</translation>
             <source>Cancel</source>
             <translation>Annuller</translation>
         </message>
+        <message>
+            <source>Close navigation</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Open navigation</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Open the download page</source>
+            <translation type="unfinished" />
+        </message>
     </context>
     <context>
         <name>NavItem</name>
@@ -1241,6 +1281,10 @@ Behold alt, hvad du gør.</translation>
         <message>
             <source>This app needs parts Wild OS can't provide right now. Try again after your next update.</source>
             <translation>Denne app har brug for dele, Wild OS ikke kan levere lige nu. Prøv igen efter din næste opdatering.</translation>
+        </message>
+        <message>
+            <source>Installing this app would remove a part of Wild OS that other parts need, so it wasn't installed.</source>
+            <translation type="unfinished" />
         </message>
     </context>
     <context>

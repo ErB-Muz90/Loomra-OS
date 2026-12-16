@@ -253,6 +253,10 @@
             <source>Done</source>
             <translation>Fet</translation>
         </message>
+        <message>
+            <source>We recommend a different version</source>
+            <translation type="unfinished" />
+        </message>
     </context>
     <context>
         <name>BrowsePage</name>
@@ -880,6 +884,10 @@ Conserva tot el que fas.</translation>
             <source>Waiting for another install to finish</source>
             <translation>S'està esperant que acabi una altra instal·lació</translation>
         </message>
+        <message>
+            <source>Downloading the file</source>
+            <translation>S'està baixant el fitxer</translation>
+        </message>
     </context>
     <context>
         <name>FlatpakBackend</name>
@@ -1073,6 +1081,26 @@ Conserva tot el que fas.</translation>
             <source>Something went wrong. Try again in a few minutes.</source>
             <translation>Alguna cosa ha anat malament. Torna-ho a provar d'aquí a uns minuts.</translation>
         </message>
+        <message>
+            <source>It would replace a part of Wild OS that other parts need, so it can't be installed. Look for the app in the Store instead.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>It would replace %1, a part of Wild OS that other parts need, so it can't be installed. Look for the app in the Store instead.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Flathub is already set up. Every app on it is in the Store.</source>
+            <translation>Flathub ja està configurat. Totes les seves aplicacions són a la Store.</translation>
+        </message>
+        <message>
+            <source>This file adds %1 as a place to get apps from. The Store gets apps from Flathub only, so it doesn't add other places. To install an app from there, open that app's .flatpakref file instead.</source>
+            <translation>Aquest fitxer afegeix %1 com a lloc d'on obtenir aplicacions. La Store només obté aplicacions de Flathub, així que no n'afegeix d'altres. Per instal·lar una aplicació d'allà, obriu el fitxer .flatpakref d'aquella aplicació.</translation>
+        </message>
+        <message>
+            <source>The file couldn't be downloaded from %1. Check your connection and try again.</source>
+            <translation>No s'ha pogut baixar el fitxer de %1. Comproveu la connexió i torneu-ho a provar.</translation>
+        </message>
     </context>
     <context>
         <name>Main</name>
@@ -1192,6 +1220,18 @@ Conserva tot el que fas.</translation>
             <source>Cancel</source>
             <translation>Cancel·la</translation>
         </message>
+        <message>
+            <source>Close navigation</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Open navigation</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Open the download page</source>
+            <translation type="unfinished" />
+        </message>
     </context>
     <context>
         <name>NavItem</name>
@@ -1241,6 +1281,10 @@ Conserva tot el que fas.</translation>
         <message>
             <source>This app needs parts Wild OS can't provide right now. Try again after your next update.</source>
             <translation>Aquesta aplicació necessita parts que Wild OS no pot proporcionar ara mateix. Torna-ho a provar després de la propera actualització.</translation>
+        </message>
+        <message>
+            <source>Installing this app would remove a part of Wild OS that other parts need, so it wasn't installed.</source>
+            <translation type="unfinished" />
         </message>
     </context>
     <context>

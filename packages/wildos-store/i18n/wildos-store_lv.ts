@@ -253,6 +253,10 @@
             <source>Done</source>
             <translation>Gatavs</translation>
         </message>
+        <message>
+            <source>We recommend a different version</source>
+            <translation type="unfinished" />
+        </message>
     </context>
     <context>
         <name>BrowsePage</name>
@@ -880,6 +884,10 @@ Paturiet visu, ko darāt.</translation>
             <source>Waiting for another install to finish</source>
             <translation>Gaida, kamēr beigsies cita instalēšana</translation>
         </message>
+        <message>
+            <source>Downloading the file</source>
+            <translation>Lejupielādē failu</translation>
+        </message>
     </context>
     <context>
         <name>FlatpakBackend</name>
@@ -1073,6 +1081,26 @@ Paturiet visu, ko darāt.</translation>
             <source>Something went wrong. Try again in a few minutes.</source>
             <translation>Kaut kas nogāja greizi. Mēģiniet vēlreiz pēc dažām minūtēm.</translation>
         </message>
+        <message>
+            <source>It would replace a part of Wild OS that other parts need, so it can't be installed. Look for the app in the Store instead.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>It would replace %1, a part of Wild OS that other parts need, so it can't be installed. Look for the app in the Store instead.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Flathub is already set up. Every app on it is in the Store.</source>
+            <translation>Flathub jau ir iestatīts. Visas tā lietotnes ir Store.</translation>
+        </message>
+        <message>
+            <source>This file adds %1 as a place to get apps from. The Store gets apps from Flathub only, so it doesn't add other places. To install an app from there, open that app's .flatpakref file instead.</source>
+            <translation>Šis fails pievieno %1 kā vietu, no kurienes iegūt lietotnes. Store lietotnes iegūst tikai no Flathub, tāpēc citas vietas nepievieno. Lai instalētu lietotni no turienes, tā vietā atveriet šīs lietotnes .flatpakref failu.</translation>
+        </message>
+        <message>
+            <source>The file couldn't be downloaded from %1. Check your connection and try again.</source>
+            <translation>Failu neizdevās lejupielādēt no %1. Pārbaudiet savienojumu un mēģiniet vēlreiz.</translation>
+        </message>
     </context>
     <context>
         <name>Main</name>
@@ -1192,6 +1220,18 @@ Paturiet visu, ko darāt.</translation>
             <source>Cancel</source>
             <translation>Atcelt</translation>
         </message>
+        <message>
+            <source>Close navigation</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Open navigation</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Open the download page</source>
+            <translation type="unfinished" />
+        </message>
     </context>
     <context>
         <name>NavItem</name>
@@ -1241,6 +1281,10 @@ Paturiet visu, ko darāt.</translation>
         <message>
             <source>This app needs parts Wild OS can't provide right now. Try again after your next update.</source>
             <translation>Šai lietotnei nepieciešamas daļas, ko Wild OS pašlaik nevar nodrošināt. Mēģiniet vēlreiz pēc nākamā atjauninājuma.</translation>
+        </message>
+        <message>
+            <source>Installing this app would remove a part of Wild OS that other parts need, so it wasn't installed.</source>
+            <translation type="unfinished" />
         </message>
     </context>
     <context>

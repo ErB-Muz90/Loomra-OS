@@ -1,3 +1,16 @@
+wildos-store (0.1.36) trixie; urgency=medium
+
+  * Install on flathub.org opens the app's page in the Store with Install
+    ready, from any browser. The Store now opens Flathub's
+    flatpak+https: links, and a .flatpakref for a Flathub app goes
+    straight to that app's page. A .flatpakref link from another site is
+    downloaded and shown on its own install page.
+  * Opening Flathub's .flatpakrepo opens the Store, where Flathub is
+    already set up. Another site's .flatpakrepo says the Store gets apps
+    from Flathub only and how to install that site's app instead.
+
+ -- Wild OS Developers <dev@wildos.io>  Wed, 16 Dec 2026 11:26:55 +0000
+
 wildos-store (0.1.35) trixie; urgency=medium
 
   * The selection mark in the sidebar slides to the page you pick.

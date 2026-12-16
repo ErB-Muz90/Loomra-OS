@@ -253,6 +253,10 @@
             <source>Done</source>
             <translation>Xong</translation>
         </message>
+        <message>
+            <source>We recommend a different version</source>
+            <translation type="unfinished" />
+        </message>
     </context>
     <context>
         <name>BrowsePage</name>
@@ -880,6 +884,10 @@ Giữ nguyên mọi thứ bạn làm.</translation>
             <source>Waiting for another install to finish</source>
             <translation>Đang chờ một lượt cài đặt khác xong</translation>
         </message>
+        <message>
+            <source>Downloading the file</source>
+            <translation>Đang tải tệp xuống</translation>
+        </message>
     </context>
     <context>
         <name>FlatpakBackend</name>
@@ -1073,6 +1081,26 @@ Giữ nguyên mọi thứ bạn làm.</translation>
             <source>Something went wrong. Try again in a few minutes.</source>
             <translation>Đã xảy ra sự cố. Hãy thử lại sau vài phút.</translation>
         </message>
+        <message>
+            <source>It would replace a part of Wild OS that other parts need, so it can't be installed. Look for the app in the Store instead.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>It would replace %1, a part of Wild OS that other parts need, so it can't be installed. Look for the app in the Store instead.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Flathub is already set up. Every app on it is in the Store.</source>
+            <translation>Flathub đã được thiết lập. Mọi ứng dụng trên đó đều có trong Store.</translation>
+        </message>
+        <message>
+            <source>This file adds %1 as a place to get apps from. The Store gets apps from Flathub only, so it doesn't add other places. To install an app from there, open that app's .flatpakref file instead.</source>
+            <translation>Tệp này thêm %1 làm nơi lấy ứng dụng. Store chỉ lấy ứng dụng từ Flathub nên không thêm nơi khác. Để cài một ứng dụng từ đó, hãy mở tệp .flatpakref của ứng dụng đó.</translation>
+        </message>
+        <message>
+            <source>The file couldn't be downloaded from %1. Check your connection and try again.</source>
+            <translation>Không thể tải tệp xuống từ %1. Hãy kiểm tra kết nối rồi thử lại.</translation>
+        </message>
     </context>
     <context>
         <name>Main</name>
@@ -1192,6 +1220,18 @@ Giữ nguyên mọi thứ bạn làm.</translation>
             <source>Cancel</source>
             <translation>Hủy</translation>
         </message>
+        <message>
+            <source>Close navigation</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Open navigation</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Open the download page</source>
+            <translation type="unfinished" />
+        </message>
     </context>
     <context>
         <name>NavItem</name>
@@ -1241,6 +1281,10 @@ Giữ nguyên mọi thứ bạn làm.</translation>
         <message>
             <source>This app needs parts Wild OS can't provide right now. Try again after your next update.</source>
             <translation>Ứng dụng này cần các thành phần mà Wild OS hiện chưa cung cấp được. Hãy thử lại sau bản cập nhật tiếp theo.</translation>
+        </message>
+        <message>
+            <source>Installing this app would remove a part of Wild OS that other parts need, so it wasn't installed.</source>
+            <translation type="unfinished" />
         </message>
     </context>
     <context>

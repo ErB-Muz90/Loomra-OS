@@ -1,3 +1,11 @@
+wildos-desktop (0.1.65) trixie; urgency=medium
+
+  * Brave opens a .flatpakref or .flatpakrepo in the Store as soon as it
+    is downloaded, and Install on flathub.org opens the Store without
+    asking first.
+
+ -- Wild OS Developers <dev@wildos.io>  Wed, 16 Dec 2026 11:26:55 +0000
+
 wildos-desktop (0.1.64) trixie; urgency=medium
 
   * Brave's Wallet, Web3 domains, Rewards, VPN, Leo and News are off by

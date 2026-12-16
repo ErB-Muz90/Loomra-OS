@@ -18,11 +18,14 @@ PageFlick {
     property string kind
 
     readonly property bool isDeb: pkg.kind === "deb"
+    // A .flatpakrepo adds a source of apps rather than an app, and the
+    // Store never adds one, so its page only explains.
+    readonly property bool isRepo: pkg.kind === "flatpakrepo"
     readonly property bool working: pkg.state === "working"
     readonly property bool installable: pkg.state === "get" || pkg.state === "update" || pkg.state === "failed"
     // A .flatpakref that only points at Flathub has a proper Store page,
     // with its permissions and whether Flathub checked it.
-    readonly property string flathubKey: pkg.flathubId.length > 0 && Catalog.ready ? Catalog.resolve(pkg.flathubId) : ""
+    readonly property string flathubKey: pkg.flathubId.length > 0 && Catalog.ready && Catalog.catalogRevision >= 0 ? Catalog.resolve(pkg.flathubId) : ""
 
     LocalPackage {
         id: pkg
@@ -126,6 +129,7 @@ PageFlick {
 
                 StoreButton {
                     id: button
+                    visible: !page.isRepo
                     Layout.alignment: Qt.AlignVCenter
                     big: true
                     app: buttonApp
@@ -210,7 +214,7 @@ PageFlick {
                     readonly property bool bad: ["unreadable", "blocked", "failed"].indexOf(pkg.state) >= 0
                     text: {
                         switch (pkg.state) {
-                        case "reading": return qsTr("Reading the file");
+                        case "reading": return page.arg.startsWith("https:") ? qsTr("Downloading the file") : qsTr("Reading the file");
                         case "unreadable":
                         case "blocked":
                         case "failed":
@@ -241,7 +245,7 @@ PageFlick {
         Layout.fillWidth: true
         visible: cells.length > 0
         cells: {
-            if (pkg.state === "reading" || pkg.state === "unreadable") {
+            if (pkg.state === "reading" || pkg.state === "unreadable" || page.isRepo) {
                 return [];
             }
             const out = [];
@@ -267,7 +271,7 @@ PageFlick {
     ColumnLayout {
         Layout.fillWidth: true
         spacing: 14
-        visible: pkg.state !== "reading" && pkg.state !== "unreadable"
+        visible: pkg.state !== "reading" && pkg.state !== "unreadable" && !page.isRepo
 
         SectionHeader {
             title: qsTr("Where it comes from")

@@ -104,6 +104,9 @@ x-scheme-handler/mailto=org.wildos.mail.desktop
 # Folders open in Wild OS Files, links to apps in the Wild OS Store.
 inode/directory=org.wildos.files.desktop
 x-scheme-handler/appstream=org.wildos.store.desktop
+# Flathub's Install button hands its .flatpakref over as a flatpak+https:
+# link, which the Store opens on the app's page.
+x-scheme-handler/flatpak+https=org.wildos.store.desktop
 
 # Package files open on their own install page in the Store, which says
 # plainly that nothing has checked them.
@@ -111,6 +114,8 @@ application/vnd.debian.binary-package=org.wildos.store.desktop
 application/x-deb=org.wildos.store.desktop
 application/vnd.flatpak.ref=org.wildos.store.desktop
 application/x-flatpak-ref=org.wildos.store.desktop
+application/vnd.flatpak.repo=org.wildos.store.desktop
+application/x-flatpak-repo=org.wildos.store.desktop
 application/vnd.flatpak=org.wildos.store.desktop
 application/x-flatpak=org.wildos.store.desktop
 

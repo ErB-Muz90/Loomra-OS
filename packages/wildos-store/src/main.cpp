@@ -225,10 +225,16 @@ int main(int argc, char *argv[])
     if (target.isEmpty() && !positional.isEmpty()) {
         target = positional.constFirst();
         // A package file opened from Files or a download gets its own
-        // install page. The path is made absolute here, since a Store
-        // already open elsewhere has another working folder.
+        // install page, and so does a .flatpakref link from a web page, such
+        // as Flathub's Install button (Main.qml takes one for a Flathub app
+        // to that app's page instead). The path is made absolute here, since
+        // a Store already open elsewhere has another working folder.
         const QString file = LocalPackage::fileArgument(target);
-        if (!file.isEmpty()) {
+        if (LocalPackage::flathubLink(target) == QLatin1String("flathub") || LocalPackage::isFlathubRepo(file)) {
+            // Flathub itself, which is already set up.
+            target.clear();
+            page = QStringLiteral("discover");
+        } else if (!file.isEmpty()) {
             target = file;
             page = QStringLiteral("file");
         }

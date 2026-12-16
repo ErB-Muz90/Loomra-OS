@@ -253,6 +253,10 @@
             <source>Done</source>
             <translation>Gata</translation>
         </message>
+        <message>
+            <source>We recommend a different version</source>
+            <translation type="unfinished" />
+        </message>
     </context>
     <context>
         <name>BrowsePage</name>
@@ -880,6 +884,10 @@ Păstrați tot ce faceți.</translation>
             <source>Waiting for another install to finish</source>
             <translation>Se așteaptă terminarea altei instalări</translation>
         </message>
+        <message>
+            <source>Downloading the file</source>
+            <translation>Se descarcă fișierul</translation>
+        </message>
     </context>
     <context>
         <name>FlatpakBackend</name>
@@ -1073,6 +1081,26 @@ Păstrați tot ce faceți.</translation>
             <source>Something went wrong. Try again in a few minutes.</source>
             <translation>Ceva nu a mers bine. Încercați din nou peste câteva minute.</translation>
         </message>
+        <message>
+            <source>It would replace a part of Wild OS that other parts need, so it can't be installed. Look for the app in the Store instead.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>It would replace %1, a part of Wild OS that other parts need, so it can't be installed. Look for the app in the Store instead.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Flathub is already set up. Every app on it is in the Store.</source>
+            <translation>Flathub este deja configurat. Toate aplicațiile de pe el sunt în Store.</translation>
+        </message>
+        <message>
+            <source>This file adds %1 as a place to get apps from. The Store gets apps from Flathub only, so it doesn't add other places. To install an app from there, open that app's .flatpakref file instead.</source>
+            <translation>Acest fișier adaugă %1 ca loc de unde se iau aplicații. Store ia aplicații doar de pe Flathub, așa că nu adaugă alte locuri. Pentru a instala o aplicație de acolo, deschide în schimb fișierul .flatpakref al acelei aplicații.</translation>
+        </message>
+        <message>
+            <source>The file couldn't be downloaded from %1. Check your connection and try again.</source>
+            <translation>Fișierul nu a putut fi descărcat de la %1. Verifică conexiunea și încearcă din nou.</translation>
+        </message>
     </context>
     <context>
         <name>Main</name>
@@ -1192,6 +1220,18 @@ Păstrați tot ce faceți.</translation>
             <source>Cancel</source>
             <translation>Anulare</translation>
         </message>
+        <message>
+            <source>Close navigation</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Open navigation</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Open the download page</source>
+            <translation type="unfinished" />
+        </message>
     </context>
     <context>
         <name>NavItem</name>
@@ -1241,6 +1281,10 @@ Păstrați tot ce faceți.</translation>
         <message>
             <source>This app needs parts Wild OS can't provide right now. Try again after your next update.</source>
             <translation>Această aplicație are nevoie de componente pe care Wild OS nu le poate oferi acum. Încercați din nou după următoarea actualizare.</translation>
+        </message>
+        <message>
+            <source>Installing this app would remove a part of Wild OS that other parts need, so it wasn't installed.</source>
+            <translation type="unfinished" />
         </message>
     </context>
     <context>

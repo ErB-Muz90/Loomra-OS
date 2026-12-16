@@ -253,6 +253,10 @@
             <source>Done</source>
             <translation>Τέλος</translation>
         </message>
+        <message>
+            <source>We recommend a different version</source>
+            <translation type="unfinished" />
+        </message>
     </context>
     <context>
         <name>BrowsePage</name>
@@ -880,6 +884,10 @@ Keep everything you do.</source>
             <source>Waiting for another install to finish</source>
             <translation>Αναμονή για να ολοκληρωθεί άλλη εγκατάσταση</translation>
         </message>
+        <message>
+            <source>Downloading the file</source>
+            <translation>Λήψη του αρχείου</translation>
+        </message>
     </context>
     <context>
         <name>FlatpakBackend</name>
@@ -1073,6 +1081,26 @@ Keep everything you do.</source>
             <source>Something went wrong. Try again in a few minutes.</source>
             <translation>Κάτι πήγε στραβά. Δοκιμάστε ξανά σε μερικά λεπτά.</translation>
         </message>
+        <message>
+            <source>It would replace a part of Wild OS that other parts need, so it can't be installed. Look for the app in the Store instead.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>It would replace %1, a part of Wild OS that other parts need, so it can't be installed. Look for the app in the Store instead.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Flathub is already set up. Every app on it is in the Store.</source>
+            <translation>Το Flathub είναι ήδη ρυθμισμένο. Κάθε εφαρμογή του βρίσκεται στο Store.</translation>
+        </message>
+        <message>
+            <source>This file adds %1 as a place to get apps from. The Store gets apps from Flathub only, so it doesn't add other places. To install an app from there, open that app's .flatpakref file instead.</source>
+            <translation>Αυτό το αρχείο προσθέτει το %1 ως μέρος για λήψη εφαρμογών. Το Store παίρνει εφαρμογές μόνο από το Flathub, οπότε δεν προσθέτει άλλα μέρη. Για να εγκαταστήσετε μια εφαρμογή από εκεί, ανοίξτε αντί γι' αυτό το αρχείο .flatpakref της εφαρμογής.</translation>
+        </message>
+        <message>
+            <source>The file couldn't be downloaded from %1. Check your connection and try again.</source>
+            <translation>Δεν ήταν δυνατή η λήψη του αρχείου από το %1. Ελέγξτε τη σύνδεσή σας και δοκιμάστε ξανά.</translation>
+        </message>
     </context>
     <context>
         <name>Main</name>
@@ -1192,6 +1220,18 @@ Keep everything you do.</source>
             <source>Cancel</source>
             <translation>Άκυρο</translation>
         </message>
+        <message>
+            <source>Close navigation</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Open navigation</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Open the download page</source>
+            <translation type="unfinished" />
+        </message>
     </context>
     <context>
         <name>NavItem</name>
@@ -1241,6 +1281,10 @@ Keep everything you do.</source>
         <message>
             <source>This app needs parts Wild OS can't provide right now. Try again after your next update.</source>
             <translation>Αυτή η εφαρμογή χρειάζεται τμήματα που το Wild OS δεν μπορεί να παράσχει αυτή τη στιγμή. Δοκιμάστε ξανά μετά την επόμενη ενημέρωσή σας.</translation>
+        </message>
+        <message>
+            <source>Installing this app would remove a part of Wild OS that other parts need, so it wasn't installed.</source>
+            <translation type="unfinished" />
         </message>
     </context>
     <context>

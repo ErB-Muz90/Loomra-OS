@@ -8,10 +8,12 @@
 #include <memory>
 
 struct LocalInfo;
+class QNetworkAccessManager;
 
 // A package file someone opened from Files or a download: a .deb, a
-// .flatpakref or a .flatpak bundle. It reads what the file says about
-// itself, compares that with what is installed, and installs it. A .deb goes
+// .flatpakref or a .flatpak bundle, or a .flatpakrepo, which it explains but
+// never adds. It reads what the file says about itself, compares that with
+// what is installed, and installs it. A .deb goes
 // through PackageKit, which fetches what it depends on from the Wild OS
 // repositories and asks for the password; a Flatpak goes through the Store's
 // own libflatpak backend, for the signed-in user.
@@ -25,7 +27,8 @@ class LocalPackage : public QObject
     QML_ELEMENT
 
     Q_PROPERTY(QString path READ path WRITE setPath NOTIFY pathChanged)
-    // deb, flatpakref or flatpak; empty for a file the Store can't install.
+    // deb, flatpakref, flatpak or flatpakrepo; empty for a file the Store
+    // can't read.
     Q_PROPERTY(QString kind READ kind NOTIFY changed)
     // reading, unreadable, blocked, get, update, installed, newer, working,
     // done or failed.
@@ -102,8 +105,18 @@ public:
     Q_INVOKABLE bool open();
 
     // The local path for a command line or D-Bus argument that names a
-    // package file (a path or a file: URL), or empty when it names none.
+    // package file (a path or a file: URL), the https address of a
+    // .flatpakref or .flatpakrepo link (flatpak+https: or https:), or empty
+    // when it names none.
     static QString fileArgument(const QString &argument);
+    // The Flathub app ID a Flathub .flatpakref link names, "flathub" for
+    // Flathub's .flatpakrepo link, or empty.
+    static QString flathubLink(const QString &argument);
+    // The Flathub app ID of a local .flatpakref that installs an app from
+    // Flathub, or empty.
+    static QString flathubApp(const QString &path);
+    // A local .flatpakrepo for Flathub itself.
+    static bool isFlathubRepo(const QString &path);
 
 Q_SIGNALS:
     void pathChanged();
@@ -111,6 +124,7 @@ Q_SIGNALS:
 
 private:
     void read();
+    void fetch();
     void adopt(const LocalInfo &info);
     void checkDepends();
     void installDeb();
@@ -130,4 +144,5 @@ private:
     int m_generation = 0;
     // Where the icon read from the file is kept while the page is open.
     std::shared_ptr<QTemporaryDir> m_scratch;
+    QNetworkAccessManager *m_network = nullptr;
 };

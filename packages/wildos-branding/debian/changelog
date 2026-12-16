@@ -1,3 +1,9 @@
+wildos-branding (0.1.204) trixie; urgency=medium
+
+  * flatpak+https: links and .flatpakrepo files open in the Store.
+
+ -- Wild OS Developers <dev@wildos.io>  Wed, 16 Dec 2026 11:26:55 +0000
+
 wildos-branding (0.1.203) trixie; urgency=medium
 
   * AppImages open in the App installer by default.

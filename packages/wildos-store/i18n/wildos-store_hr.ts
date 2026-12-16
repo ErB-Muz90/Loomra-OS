@@ -253,6 +253,10 @@
             <source>Done</source>
             <translation>Gotovo</translation>
         </message>
+        <message>
+            <source>We recommend a different version</source>
+            <translation type="unfinished" />
+        </message>
     </context>
     <context>
         <name>BrowsePage</name>
@@ -880,6 +884,10 @@ Zadržite sve što radite.</translation>
             <source>Waiting for another install to finish</source>
             <translation>Čeka se završetak druge instalacije</translation>
         </message>
+        <message>
+            <source>Downloading the file</source>
+            <translation>Preuzimanje datoteke</translation>
+        </message>
     </context>
     <context>
         <name>FlatpakBackend</name>
@@ -1073,6 +1081,26 @@ Zadržite sve što radite.</translation>
             <source>Something went wrong. Try again in a few minutes.</source>
             <translation>Nešto je pošlo po zlu. Pokušajte ponovno za nekoliko minuta.</translation>
         </message>
+        <message>
+            <source>It would replace a part of Wild OS that other parts need, so it can't be installed. Look for the app in the Store instead.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>It would replace %1, a part of Wild OS that other parts need, so it can't be installed. Look for the app in the Store instead.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Flathub is already set up. Every app on it is in the Store.</source>
+            <translation>Flathub je već postavljen. Svaka aplikacija s njega nalazi se u Storeu.</translation>
+        </message>
+        <message>
+            <source>This file adds %1 as a place to get apps from. The Store gets apps from Flathub only, so it doesn't add other places. To install an app from there, open that app's .flatpakref file instead.</source>
+            <translation>Ova datoteka dodaje %1 kao mjesto s kojeg se dobivaju aplikacije. Store dobiva aplikacije samo s Flathuba pa ne dodaje druga mjesta. Da biste instalirali aplikaciju odande, umjesto toga otvorite .flatpakref datoteku te aplikacije.</translation>
+        </message>
+        <message>
+            <source>The file couldn't be downloaded from %1. Check your connection and try again.</source>
+            <translation>Datoteku nije bilo moguće preuzeti s %1. Provjerite vezu i pokušajte ponovno.</translation>
+        </message>
     </context>
     <context>
         <name>Main</name>
@@ -1192,6 +1220,18 @@ Zadržite sve što radite.</translation>
             <source>Cancel</source>
             <translation>Odustani</translation>
         </message>
+        <message>
+            <source>Close navigation</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Open navigation</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Open the download page</source>
+            <translation type="unfinished" />
+        </message>
     </context>
     <context>
         <name>NavItem</name>
@@ -1241,6 +1281,10 @@ Zadržite sve što radite.</translation>
         <message>
             <source>This app needs parts Wild OS can't provide right now. Try again after your next update.</source>
             <translation>Ovoj aplikaciji trebaju dijelovi koje Wild OS trenutno ne može pružiti. Pokušajte ponovno nakon sljedećeg ažuriranja.</translation>
+        </message>
+        <message>
+            <source>Installing this app would remove a part of Wild OS that other parts need, so it wasn't installed.</source>
+            <translation type="unfinished" />
         </message>
     </context>
     <context>

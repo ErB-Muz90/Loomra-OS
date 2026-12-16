@@ -247,6 +247,9 @@ public:
     // package file, say), by launcher id or by name: its id and name, or
     // nothing. Settings > Installed apps removes these.
     Q_INVOKABLE QVariantMap installedOutside(const QString &text) const;
+    // The Flathub app a package file or .flatpakref link installs, when it
+    // installs one from Flathub: its own page is the better place for it.
+    Q_INVOKABLE QString flathubAppFor(const QString &file) const;
 
     // Used by LocalPackage, for files someone opened.
     FlatpakBackend *flatpakBackend() const { return m_flatpak; }

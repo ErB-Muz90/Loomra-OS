@@ -253,6 +253,10 @@
             <source>Done</source>
             <translation>เสร็จสิ้น</translation>
         </message>
+        <message>
+            <source>We recommend a different version</source>
+            <translation type="unfinished" />
+        </message>
     </context>
     <context>
         <name>BrowsePage</name>
@@ -880,6 +884,10 @@ Keep everything you do.</source>
             <source>Waiting for another install to finish</source>
             <translation>กำลังรอให้การติดตั้งอื่นเสร็จ</translation>
         </message>
+        <message>
+            <source>Downloading the file</source>
+            <translation>กำลังดาวน์โหลดไฟล์</translation>
+        </message>
     </context>
     <context>
         <name>FlatpakBackend</name>
@@ -1073,6 +1081,26 @@ Keep everything you do.</source>
             <source>Something went wrong. Try again in a few minutes.</source>
             <translation>เกิดข้อผิดพลาด ลองอีกครั้งในอีกสองสามนาที</translation>
         </message>
+        <message>
+            <source>It would replace a part of Wild OS that other parts need, so it can't be installed. Look for the app in the Store instead.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>It would replace %1, a part of Wild OS that other parts need, so it can't be installed. Look for the app in the Store instead.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Flathub is already set up. Every app on it is in the Store.</source>
+            <translation>ตั้งค่า Flathub ไว้แล้ว ทุกแอปบน Flathub อยู่ใน Store</translation>
+        </message>
+        <message>
+            <source>This file adds %1 as a place to get apps from. The Store gets apps from Flathub only, so it doesn't add other places. To install an app from there, open that app's .flatpakref file instead.</source>
+            <translation>ไฟล์นี้เพิ่ม %1 เป็นแหล่งรับแอป Store รับแอปจาก Flathub เท่านั้น จึงไม่เพิ่มแหล่งอื่น หากต้องการติดตั้งแอปจากที่นั่น ให้เปิดไฟล์ .flatpakref ของแอปนั้นแทน</translation>
+        </message>
+        <message>
+            <source>The file couldn't be downloaded from %1. Check your connection and try again.</source>
+            <translation>ดาวน์โหลดไฟล์จาก %1 ไม่ได้ ตรวจสอบการเชื่อมต่อแล้วลองอีกครั้ง</translation>
+        </message>
     </context>
     <context>
         <name>Main</name>
@@ -1192,6 +1220,18 @@ Keep everything you do.</source>
             <source>Cancel</source>
             <translation>ยกเลิก</translation>
         </message>
+        <message>
+            <source>Close navigation</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Open navigation</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Open the download page</source>
+            <translation type="unfinished" />
+        </message>
     </context>
     <context>
         <name>NavItem</name>
@@ -1241,6 +1281,10 @@ Keep everything you do.</source>
         <message>
             <source>This app needs parts Wild OS can't provide right now. Try again after your next update.</source>
             <translation>แอปนี้ต้องใช้ส่วนที่ Wild OS ยังให้ไม่ได้ในขณะนี้ ลองอีกครั้งหลังการอัปเดตครั้งถัดไป</translation>
+        </message>
+        <message>
+            <source>Installing this app would remove a part of Wild OS that other parts need, so it wasn't installed.</source>
+            <translation type="unfinished" />
         </message>
     </context>
     <context>

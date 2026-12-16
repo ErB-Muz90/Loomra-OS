@@ -3,5 +3,17 @@
   "BraveStatsPingEnabled": false,
   "BraveWebDiscoveryEnabled": false,
   "MetricsReportingEnabled": false,
-  "CommandLineFlagSecurityWarningsEnabled": false
+  "CommandLineFlagSecurityWarningsEnabled": false,
+  "AutoOpenFileTypes": [
+    "flatpakref",
+    "flatpakrepo"
+  ],
+  "AutoLaunchProtocolsFromOrigins": [
+    {
+      "protocol": "flatpak+https",
+      "allowed_origins": [
+        "https://flathub.org"
+      ]
+    }
+  ]
 }
