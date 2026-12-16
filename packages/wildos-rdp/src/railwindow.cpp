@@ -55,15 +55,6 @@ QRect deviceRect(const QRect &logical, qreal dpr, const QSize &bounds)
     return QRect(x0, y0, x1 - x0, y1 - y0).intersected(QRect(QPoint(0, 0), bounds));
 }
 
-QRect logicalRect(const QRect &device, qreal dpr)
-{
-    const int x0 = int(std::floor(device.left() / dpr));
-    const int y0 = int(std::floor(device.top() / dpr));
-    const int x1 = int(std::ceil((device.left() + device.width()) / dpr));
-    const int y1 = int(std::ceil((device.top() + device.height()) / dpr));
-    return QRect(x0, y0, x1 - x0, y1 - y0);
-}
-
 QPainterPath roundedPath(const QSizeF &size)
 {
     QPainterPath path;
@@ -903,9 +894,14 @@ void RailWindow::renderRemote()
     }
     const qreal dpr = devicePixelRatio();
     const QSize logical = size();
+    // Windows' pixels become logical units at the monitor's scale. The
+    // window's own pixel ratio differs from it on another screen, and below
+    // 100%, where Qt keeps it at 1: only part of the window was painted
+    // then, and its changes landed in the wrong places (#188).
+    const double drawn = scale();
     QRegion logicalDamage;
     for (const QRect &r : m_damage) {
-        logicalDamage += logicalRect(r, dpr).intersected(QRect(QPoint(0, 0), logical));
+        logicalDamage += monitors::toLogical(r, drawn).intersected(QRect(QPoint(0, 0), logical));
     }
     m_damage = QRegion();
     if (logicalDamage.isEmpty()) {
@@ -913,7 +909,7 @@ void RailWindow::renderRemote()
     }
     m_store->beginPaint(logicalDamage);
     auto *image = dynamic_cast<QImage *>(m_store->paintDevice());
-    const bool exact = image && std::abs(dpr - scale()) < 0.01;
+    const bool exact = image && std::abs(dpr - drawn) < 0.01;
     bool opaque = !m_layered && !m_alpha;
     auto copy = [&](const uchar *data, int stride, QSize size) {
         if (exact) {
@@ -940,7 +936,7 @@ void RailWindow::renderRemote()
             p.setRenderHint(QPainter::SmoothPixmapTransform);
             p.setClipRegion(logicalDamage);
             p.setCompositionMode(QPainter::CompositionMode_Source);
-            p.drawImage(QRectF(0, 0, size.width() / scale(), size.height() / scale()), source);
+            p.drawImage(QRectF(0, 0, size.width() / drawn, size.height() / drawn), source);
         }
     };
     bool ok = false;

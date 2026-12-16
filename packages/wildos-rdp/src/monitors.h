@@ -46,6 +46,10 @@ int covered(const QList<Monitor> &layout, const QRect &frame);
 // less the taskbar). Empty when the two do not overlap.
 QRect workArea(const Monitor &monitor, const QRectF &area);
 
+// The logical units a part of a window Windows drew covers, for a window
+// on a monitor at `scale`; rounded outwards so nothing is left out.
+QRect toLogical(const QRect &pixels, double scale);
+
 // The smallest rectangle round them all.
 QRect bounds(const QList<Monitor> &layout);
 // Whether Windows would see any difference between the two.

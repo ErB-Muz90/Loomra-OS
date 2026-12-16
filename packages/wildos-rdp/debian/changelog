@@ -1,3 +1,11 @@
+wildos-rdp (0.1.33) trixie; urgency=medium
+
+  * Windows apps on a screen scaled below 100% are drawn over their whole
+    window again: maximised, they had filled only part of the screen, and
+    what changed in them showed up in the wrong place.
+
+ -- Wild OS Developers <dev@wildos.io>  Wed, 16 Dec 2026 09:08:15 +0000
+
 wildos-rdp (0.1.32) trixie; urgency=medium
 
   * A Windows app maximised on a screen scaled differently from the one

@@ -217,6 +217,18 @@ QRect workArea(const Monitor &monitor, const QRectF &area)
     return QRect(left, top, x(part.right()) - left, y(part.bottom()) - top);
 }
 
+QRect toLogical(const QRect &pixels, double scale)
+{
+    if (scale <= 0) {
+        scale = 1.0;
+    }
+    const int x0 = int(std::floor(pixels.left() / scale));
+    const int y0 = int(std::floor(pixels.top() / scale));
+    const int x1 = int(std::ceil((pixels.left() + pixels.width()) / scale));
+    const int y1 = int(std::ceil((pixels.top() + pixels.height()) / scale));
+    return QRect(x0, y0, x1 - x0, y1 - y0);
+}
+
 QRect bounds(const QList<Monitor> &layout)
 {
     QRect all;

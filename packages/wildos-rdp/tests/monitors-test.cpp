@@ -167,6 +167,26 @@ private Q_SLOTS:
         QCOMPARE(monitors::workArea(l[1], QRectF(0, 0, 1707, 908)), QRect(-3840, 0, 3840, 2043));
     }
 
+    // A 1920x1080 panel at 75%: Qt draws the window at a pixel ratio of 1,
+    // so Windows' picture is turned into logical units by the monitor's
+    // scale. All of a maximised app's picture is the whole screen here, and
+    // a change Windows draws lands where it is on screen.
+    void damageBelowHundred()
+    {
+        const auto l = monitors::arrange({screen("eDP-1", QRect(0, 0, 2560, 1440), 0.75, QSize(1920, 1080))});
+        QCOMPARE(l[0].rect, QRect(0, 0, 1920, 1080));
+        QCOMPARE(monitors::toLogical(l[0].rect, l[0].scale), QRect(0, 0, 2560, 1440));
+        QCOMPARE(monitors::toLogical(QRect(600, 300, 60, 21), 0.75), QRect(800, 400, 80, 28));
+    }
+
+    void damageRoundsOutwards()
+    {
+        QCOMPARE(monitors::toLogical(QRect(0, 0, 3840, 2160), 2.25), QRect(0, 0, 1707, 960));
+        QCOMPARE(monitors::toLogical(QRect(3, 3, 1, 1), 1.5), QRect(2, 2, 1, 1));
+        QCOMPARE(monitors::toLogical(QRect(4, 4, 2, 2), 1.5), QRect(2, 2, 2, 2));
+        QCOMPARE(monitors::toLogical(QRect(10, 20, 30, 40), 1.0), QRect(10, 20, 30, 40));
+    }
+
     void rdpScales()
     {
         QCOMPARE(monitors::desktopScale(2.25), 225u);
