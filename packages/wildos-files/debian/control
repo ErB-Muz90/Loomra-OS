@@ -69,6 +69,9 @@ Recommends:
  kio-extras,
  xdg-utils,
  wildos-branding,
+# Properties > Digital Signatures for Windows programs; App Bridge already
+# brings it in.
+ osslsigncode,
 Description: Wild OS Files, the file manager
  Files is the Wild OS file manager, laid out like File Explorer on
  Windows 11: tabs in the title bar, a breadcrumb address bar, a command

@@ -10,7 +10,8 @@ import WildOS.UI as UI
 
 // Properties (Alt+Enter), DialogFileMenu.dc.html: a window of its own, as on
 // Windows, with General, Sharing, Security, Details and, for a folder,
-// Customise (earlier versions are on the file menu, under Rewind). Changes
+// Customise, or for a signed Windows program, Digital Signatures (earlier
+// versions are on the file menu, under Rewind). Changes
 // on every tab wait for OK; Cancel or closing leaves the item as it was.
 UI.AppWindow {
     id: props
@@ -89,6 +90,11 @@ UI.AppWindow {
     FileMeta {
         id: meta
         url: props.single && props.page === 2 ? props.urls[0] : ""
+    }
+
+    Signatures {
+        id: signatures
+        url: props.single && props.local ? props.urls[0] : ""
     }
 
     UserMeta {
@@ -221,6 +227,7 @@ UI.AppWindow {
 
             PageTab { index: 0; text: qsTr("General") }
             PageTab { index: 1; text: qsTr("Sharing"); visible: props.single && props.local }
+            PageTab { index: 5; text: qsTr("Digital Signatures"); visible: signatures.list.length > 0 }
             PageTab { index: 3; text: qsTr("Security"); visible: props.single && props.local }
             PageTab { index: 2; text: qsTr("Details"); visible: props.single || props.local }
             PageTab { index: 4; text: qsTr("Customise"); visible: props.single && props.local && info.isDir && !info.readOnly }
@@ -484,6 +491,12 @@ UI.AppWindow {
                     sourceComponent: CustomizePage {
                         url: props.urls[0]
                     }
+                }
+
+                // Digital Signatures, for signed Windows programs.
+                SignaturesPage {
+                    Layout.fillWidth: true
+                    signatures: signatures
                 }
             }
         }

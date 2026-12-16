@@ -56,6 +56,7 @@ qt_add_qml_module(wildos-files
         src/usermeta.cpp src/usermeta.h
         src/permissions.cpp src/permissions.h
         src/folderlook.cpp src/folderlook.h
+        src/signatures.cpp src/signatures.h
         src/imageproviders.cpp src/imageproviders.h
         src/previewsource.cpp src/previewsource.h
         src/officepreview.cpp src/officepreview.h
