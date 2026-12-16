@@ -5,6 +5,7 @@ import QtQuick.Layouts
 import org.kde.ksvg as KSvg
 import org.kde.plasma.core as PlasmaCore
 import org.kde.plasma.plasmoid
+import WildOS.UI as UI
 
 // The clock's flyout: the design's two glass cards, notifications above the
 // calendar. Plasma's popup frame is the calendar card. The notifications card
@@ -39,6 +40,7 @@ FocusScope {
     Layout.minimumHeight: contentHeight
     Layout.preferredHeight: contentHeight
     Layout.maximumHeight: contentHeight
+    UI.NoPopupResize {}
 
     focus: true
 

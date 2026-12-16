@@ -3,6 +3,7 @@ pragma ComponentBehavior: Bound
 import QtQuick
 import QtQuick.Layouts
 import org.kde.plasma.plasmoid
+import WildOS.UI as UI
 import org.kde.plasma.core as PlasmaCore
 import org.kde.plasma.plasma5support as P5Support
 import org.kde.plasma.workspace.dbus as DBus
@@ -565,6 +566,7 @@ PlasmoidItem {
         Layout.minimumHeight: item ? item.Layout.minimumHeight : 0
         Layout.preferredHeight: item ? item.Layout.preferredHeight : 0
         Layout.maximumHeight: item ? item.Layout.maximumHeight : 0
+        UI.NoPopupResize {}
         focus: true
         sourceComponent: winmode.settingUp ? setupPanel : statusPanel
 

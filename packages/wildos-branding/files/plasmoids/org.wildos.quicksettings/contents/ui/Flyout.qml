@@ -53,6 +53,7 @@ FocusScope {
     Layout.minimumHeight: contentHeight
     Layout.preferredHeight: contentHeight
     Layout.maximumHeight: contentHeight
+    UI.NoPopupResize {}
 
     focus: true
 

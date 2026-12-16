@@ -1,3 +1,14 @@
+wildos-branding (0.1.210) trixie; urgency=medium
+
+  * Start is one fixed size again, as Windows 11's is: dragging its top
+    or side edge no longer makes it bigger.
+  * Start's edges no longer show a resize pointer, and nor do the edges
+    of quick settings, the calendar, Updates, the hidden icons, the camera
+    and microphone light, Phone, the input indicator, Arrange windows,
+    Security and Windows mode.
+
+ -- Wild OS Developers <dev@wildos.io>  Wed, 16 Dec 2026 16:25:54 +0000
+
 wildos-branding (0.1.209) trixie; urgency=medium
 
   * A brightness slider in quick settings sends the first change at once

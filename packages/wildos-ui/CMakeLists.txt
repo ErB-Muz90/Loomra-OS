@@ -43,6 +43,7 @@ qt_add_qml_module(wildosui
         src/messagelog.cpp src/messagelog.h
         src/historyswipe.cpp src/historyswipe.h
         src/nopaste.cpp src/nopaste.h
+        src/nopopupresize.cpp src/nopopupresize.h
         src/secretcopy.cpp src/secretcopy.h
         src/timeformat.cpp src/timeformat.h src/clockformat.h
         src/translations.cpp

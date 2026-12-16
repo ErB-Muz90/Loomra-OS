@@ -1,3 +1,11 @@
+wildos-ui (0.1.56) trixie; urgency=medium
+
+  * NoPopupResize: a panel widget's pop-up of one fixed size no longer
+    shows a resize pointer on its edges, and pressing an edge no longer
+    starts a resize.
+
+ -- Wild OS Developers <dev@wildos.io>  Wed, 16 Dec 2026 16:25:54 +0000
+
 wildos-ui (0.1.55) trixie; urgency=medium
 
   * App icons in Start and on the taskbar are drawn at the exact size they

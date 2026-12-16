@@ -36,12 +36,8 @@ FocusScope {
     signal exitUp()
     signal exitDown()
 
-    // Six columns and three rows at Start's own size; dragging Start bigger
-    // adds whole columns and rows (StartMenu's extraColumns and extraRows).
-    property int extraColumns: 0
-    property int extraRows: 0
-    readonly property int columns: 6 + extraColumns
-    readonly property int maxRows: 3 + extraRows
+    readonly property int columns: 6
+    readonly property int maxRows: 3
     readonly property real gap: 2
     readonly property real rowHeight: 92 + UI.Style.px(12) - 12
     readonly property real cellWidth: (width + gap) / columns
@@ -51,10 +47,6 @@ FocusScope {
     readonly property real iconTop: (rowHeight - (42 + 8 + labelHeight)) / 2
     readonly property int rows: Math.max(1, Math.ceil(entries.length / columns))
     implicitHeight: Math.min(rows, maxRows) * cellHeight - gap
-    // The height at Start's own size, which sets Start's smallest size. It
-    // counts six columns whatever the width, so dragging Start wider never
-    // makes it shorter.
-    readonly property real baseHeight: Math.max(1, Math.min(3, Math.ceil(entries.length / 6))) * cellHeight - gap
 
     // A long list scrolls a row at a time, by the wheel or the keyboard.
     property int firstRow: 0
