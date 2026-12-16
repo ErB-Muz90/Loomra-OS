@@ -45,10 +45,12 @@ Rectangle {
                 // never lights two items. It comes before the colour so it sees
                 // the change in hover first.
                 Behavior on color {
-                    enabled: mouse.containsMouse
-                    ColorAnimation { duration: UI.Style.hoverDuration }
+                    enabled: mouse.containsMouse && !item.active
+                    ColorAnimation { duration: UI.Style.rowHoverDuration }
                 }
-                color: active || drop.containsDrag ? UI.Style.surfaceSelected : mouse.containsMouse ? UI.Style.surfaceHover : UI.Style.surfaceHoverClear
+                // Hover is neutral and fainter than the app open.
+                readonly property color hoverFill: UI.Style.contrast ? UI.Style.surfaceHover : UI.Style.layer(0.04, false, 0.03)
+                color: active || drop.containsDrag ? UI.Style.surfaceSelected : mouse.containsMouse ? hoverFill : Qt.alpha(hoverFill, 0)
                 border.width: drop.containsDrag ? 1 : 0
                 border.color: UI.Style.accent
                 Accessible.role: Accessible.PageTab

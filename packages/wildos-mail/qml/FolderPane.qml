@@ -118,6 +118,15 @@ Item {
             Accessible.name: qsTr("Folders")
             QQC.ScrollBar.vertical: UI.ScrollBar {}
 
+            // An account opening shows its folders fading in under it while
+            // the rows below make room; closing, the rows below close up.
+            add: Transition {
+                NumberAnimation { property: "opacity"; from: 0; to: 1; duration: UI.Style.motionFast; easing: UI.Style.easeOut }
+            }
+            displaced: Transition {
+                NumberAnimation { property: "y"; duration: UI.Style.motionFast; easing: UI.Style.easeOut }
+            }
+
             Keys.onPressed: function (event) {
                 const item = list.currentItem;
                 if (!item) {
@@ -201,16 +210,42 @@ Item {
                     anchors.topMargin: row.kind === "header" ? 4 : 0
                     radius: UI.Style.radiusXs
                     visible: row.kind === "folder"
-                    // Fades in on hover and clears at once, so moving along a list
-                    // never lights two items. It comes before the colour so it sees
-                    // the change in hover first.
+                    // The folder open carries the accent with a pill, as
+                    // Fluent's navigation does; hover stays neutral and
+                    // fainter. It fades in and clears at once, so moving
+                    // along the list never lights two rows. It comes before
+                    // the colour so it sees the change in hover first.
                     Behavior on color {
-                        enabled: mouse.containsMouse
-                        ColorAnimation { duration: UI.Style.hoverDuration }
+                        enabled: mouse.containsMouse && !row.current
+                        ColorAnimation { duration: UI.Style.rowHoverDuration }
                     }
-                    color: drop.containsDrag || row.current ? UI.Style.surfaceSelected : mouse.containsMouse ? UI.Style.surfaceHover : UI.Style.surfaceHoverClear
+                    readonly property color hoverFill: UI.Style.contrast ? UI.Style.surfaceHover : UI.Style.layer(0.05, false, 0.04)
+                    color: drop.containsDrag || row.current ? UI.Style.accentAlpha(0.20, 0.12) : mouse.containsMouse ? hoverFill : Qt.alpha(hoverFill, 0)
                     border.width: drop.containsDrag ? 1 : 0
                     border.color: UI.Style.accent
+
+                    Rectangle {
+                        visible: row.current
+                        x: 0
+                        anchors.verticalCenter: parent.verticalCenter
+                        width: 3
+                        height: 16
+                        radius: 1.5
+                        color: UI.Style.accent
+                    }
+                }
+
+                // A closed account opens when a message is held over it, so
+                // it can be dropped in one of its folders.
+                DropArea {
+                    anchors.fill: parent
+                    enabled: row.kind === "header" && !row.expanded
+                    keys: ["wildos-mail-messages"]
+                    Timer {
+                        interval: 700
+                        running: parent.containsDrag
+                        onTriggered: MailEngine.toggleExpanded(row.accountId)
+                    }
                 }
 
                 // Messages dragged from the list move here (MessageRowItem).
@@ -334,9 +369,13 @@ Item {
                     opacity: pane.dragAccount.length > 0 && pane.dragAccount === row.accountId ? 0.4 : 1
 
                     MailIcon {
-                        name: row.expanded ? "chevron-down" : "chevron-right"
+                        name: "chevron-right"
                         size: 13
                         color: UI.Style.inkMuted
+                        rotation: row.expanded ? 90 : 0
+                        Behavior on rotation {
+                            NumberAnimation { duration: UI.Style.motionFast; easing: UI.Style.easeOut }
+                        }
                     }
                     UI.Label {
                         Layout.fillWidth: true
@@ -366,12 +405,14 @@ Item {
                         font.weight: row.current ? UI.Style.weightSemiBold : UI.Style.weightRegular
                         elide: Text.ElideRight
                     }
+                    // Unread counts in the accent, as Outlook shows them;
+                    // Drafts and the Outbox count what is in them, in grey.
                     UI.Label {
                         visible: row.count > 0
                         text: row.count
                         size: 12
                         font.weight: UI.Style.weightSemiBold
-                        color: UI.Style.inkMuted
+                        color: row.folderRole === "drafts" || row.folderRole === "outbox" ? UI.Style.inkMuted : UI.Style.accentText
                     }
                 }
 
@@ -417,6 +458,47 @@ Item {
                     Item {
                         Layout.fillWidth: true
                     }
+                }
+            }
+        }
+
+        // Whether the mail is up to date, as Outlook's status bar says it:
+        // an account that can't be reached, or when the servers were last
+        // heard from.
+        UI.Label {
+            id: freshness
+            Layout.fillWidth: true
+            Layout.leftMargin: 16
+            Layout.rightMargin: 16
+            Layout.bottomMargin: 8
+            visible: text.length > 0
+            property date now: new Date()
+            readonly property var unreachable: MailEngine.problems.filter(p => p.kind === "unreachable")
+            text: {
+                if (unreachable.length > 0) {
+                    return qsTr("Can't reach %1").arg(unreachable[0].name);
+                }
+                const last = MailEngine.lastUpdated;
+                if (!last || isNaN(last.getTime())) {
+                    return "";
+                }
+                const minutes = Math.floor((now - last) / 60000);
+                return minutes < 1 ? qsTr("Updated just now") : qsTr("Updated %n min ago", "", minutes);
+            }
+            size: 12
+            color: unreachable.length > 0 ? UI.Style.danger : UI.Style.inkMuted
+            elide: Text.ElideRight
+
+            Timer {
+                interval: 30 * 1000
+                repeat: true
+                running: freshness.visible
+                onTriggered: freshness.now = new Date()
+            }
+            Connections {
+                target: MailEngine
+                function onLastUpdatedChanged() {
+                    freshness.now = new Date();
                 }
             }
         }

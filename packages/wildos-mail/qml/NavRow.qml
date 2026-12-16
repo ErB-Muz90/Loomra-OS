@@ -4,7 +4,7 @@ import WildOS.UI as UI
 
 // A row in the left column of People and Tasks (MailPeople.dc,
 // MailTasks.dc): 32px, an icon, the name and a count. The one open has the
-// neutral selected fill and semibold name, as Mail's folders do.
+// accent fill, pill and semibold name, as Mail's folders do.
 Item {
     id: row
 
@@ -42,14 +42,26 @@ Item {
         anchors.leftMargin: 6
         anchors.rightMargin: 6
         radius: UI.Style.radiusXs
-        // Fades in on hover and clears at once, so moving along a list
-        // never lights two items. It comes before the colour so it sees
-        // the change in hover first.
+        // The one open carries the accent with a pill, as Mail's folders
+        // do; hover stays neutral and fainter. It fades in and clears at
+        // once, so moving along a list never lights two items. It comes
+        // before the colour so it sees the change in hover first.
         Behavior on color {
-            enabled: mouse.containsMouse
-            ColorAnimation { duration: UI.Style.hoverDuration }
+            enabled: mouse.containsMouse && !row.current
+            ColorAnimation { duration: UI.Style.rowHoverDuration }
         }
-        color: row.current || row.highlighted ? UI.Style.surfaceSelected : mouse.containsMouse ? UI.Style.surfaceHover : UI.Style.surfaceHoverClear
+        readonly property color hoverFill: UI.Style.contrast ? UI.Style.surfaceHover : UI.Style.layer(0.05, false, 0.04)
+        color: row.current || row.highlighted ? UI.Style.accentAlpha(0.20, 0.12) : mouse.containsMouse ? hoverFill : Qt.alpha(hoverFill, 0)
+
+        Rectangle {
+            visible: row.current
+            x: 0
+            anchors.verticalCenter: parent.verticalCenter
+            width: 3
+            height: 16
+            radius: 1.5
+            color: UI.Style.accent
+        }
 
         // Drawn inside the row: the rows touch.
         UI.FocusRing {
