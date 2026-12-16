@@ -1,4 +1,5 @@
 #include "previewsource.h"
+#include "officepreview.h"
 
 #include <QCoreApplication>
 #include <QFile>
@@ -59,6 +60,13 @@ Result inspect(const QString &path)
     }
     if (stillPicture(name)) {
         r.kind = QStringLiteral("image");
+        return r;
+    }
+
+    // Before text: an RTF file is text to the MIME database, but people
+    // expect to see it laid out.
+    if (OfficePreview::handles(name)) {
+        r.kind = QStringLiteral("office");
         return r;
     }
 

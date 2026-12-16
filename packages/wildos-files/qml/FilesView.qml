@@ -571,7 +571,8 @@ Item {
 
     function showEntries() {
         return [
-            { text: qsTr("Details pane"), icon: "pane", checked: Settings.detailsPane, run: () => Settings.detailsPane = !Settings.detailsPane },
+            { text: qsTr("Details pane"), icon: "pane", shortcut: "Alt+Shift+P", checked: Settings.detailsPane, run: () => Settings.detailsPane = !Settings.detailsPane },
+            { text: qsTr("Preview pane"), icon: "eye", shortcut: "Alt+P", checked: Settings.previewPane, run: () => Settings.previewPane = !Settings.previewPane },
             { text: qsTr("Item check boxes"), icon: "checkmark", checked: Settings.itemCheckBoxes, run: () => Settings.itemCheckBoxes = !Settings.itemCheckBoxes },
             { text: qsTr("File name extensions"), icon: "extension", checked: Settings.showExtensions, run: () => Settings.showExtensions = !Settings.showExtensions },
             { text: qsTr("Hidden items"), icon: "hidden", shortcut: "Ctrl+H", checked: Settings.showHidden, run: () => Settings.showHidden = !Settings.showHidden }
@@ -1461,12 +1462,66 @@ Item {
                 }
             }
 
-            DetailsPane {
+            // The Details pane or the Preview pane, whichever is on, in one
+            // place on the right whose edge drags like the sidebar's.
+            Item {
                 id: pane
-                visible: Settings.detailsPane && parent.width > 640
+                readonly property bool open: (Settings.detailsPane || Settings.previewPane) && parent.width > 640
+                // The width while its edge is being dragged; 0 otherwise.
+                property int dragWidth: 0
+                readonly property int widest: Math.max(200, Math.min(900, parent.width - sidebar.width - 280))
+                visible: open
                 anchors.right: parent.right
+                width: dragWidth > 0 ? dragWidth : Math.min(Settings.paneWidth, widest)
                 height: parent.height
-                folder: root.folder
+
+                Loader {
+                    anchors.fill: parent
+                    active: pane.open
+                    sourceComponent: Settings.previewPane ? previewPaneComponent : detailsPaneComponent
+                }
+
+                MouseArea {
+                    id: paneGrip
+                    anchors.left: parent.left
+                    anchors.leftMargin: -3
+                    width: 7
+                    height: parent.height
+                    hoverEnabled: true
+                    cursorShape: Qt.SplitHCursor
+                    Accessible.role: Accessible.Separator
+                    Accessible.name: qsTr("Pane width")
+                    property real startX
+                    property int startWidth
+
+                    onPressed: mouse => {
+                        startX = mapToItem(null, mouse.x, 0).x;
+                        startWidth = pane.width;
+                    }
+                    onPositionChanged: mouse => {
+                        if (pressed) {
+                            pane.dragWidth = Math.max(200, Math.min(pane.widest, Math.round(startWidth - (mapToItem(null, mouse.x, 0).x - startX))));
+                        }
+                    }
+                    onReleased: {
+                        if (pane.dragWidth > 0) {
+                            Settings.paneWidth = pane.dragWidth;
+                            pane.dragWidth = 0;
+                        }
+                    }
+                    onDoubleClicked: Settings.paneWidth = 264
+
+                    Rectangle {
+                        anchors.horizontalCenter: parent.horizontalCenter
+                        width: paneGrip.pressed ? 2 : 1
+                        height: parent.height
+                        color: UI.Style.accent
+                        opacity: paneGrip.pressed ? 1 : paneGrip.containsMouse ? 0.6 : 0
+                        Behavior on opacity {
+                            NumberAnimation { duration: UI.Style.hoverDuration }
+                        }
+                    }
+                }
             }
         }
 
@@ -1522,6 +1577,20 @@ Item {
         sequences: ["Escape"]
         enabled: root.rewinding && root.contentFocused
         onActivated: root.stopRewind()
+    }
+
+    Component {
+        id: detailsPaneComponent
+        DetailsPane {
+            folder: root.folder
+        }
+    }
+
+    Component {
+        id: previewPaneComponent
+        PreviewPane {
+            folder: root.folder
+        }
     }
 
     Component {
@@ -1701,6 +1770,14 @@ Item {
     Shortcut {
         sequences: ["Ctrl+H"]
         onActivated: Settings.showHidden = !Settings.showHidden
+    }
+    Shortcut {
+        sequences: ["Alt+P"]
+        onActivated: Settings.previewPane = !Settings.previewPane
+    }
+    Shortcut {
+        sequences: ["Alt+Shift+P"]
+        onActivated: Settings.detailsPane = !Settings.detailsPane
     }
     // F6 moves the keyboard between the places and the files, as in
     // File Explorer.

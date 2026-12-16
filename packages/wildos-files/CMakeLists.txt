@@ -52,6 +52,7 @@ qt_add_qml_module(wildos-files
         src/filemeta.cpp src/filemeta.h
         src/imageproviders.cpp src/imageproviders.h
         src/previewsource.cpp src/previewsource.h
+        src/officepreview.cpp src/officepreview.h
         src/programs.cpp src/programs.h
         src/protection.cpp src/protection.h
         src/protectionops.cpp

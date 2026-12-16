@@ -31,6 +31,8 @@ Settings::Settings(QObject *parent)
     m_showExtensions = group.readEntry("ShowExtensions", false);
     m_showHidden = group.readEntry("ShowHidden", false);
     m_detailsPane = group.readEntry("DetailsPane", false);
+    m_previewPane = !m_detailsPane && group.readEntry("PreviewPane", false);
+    m_paneWidth = std::clamp(group.readEntry("PaneWidth", 264), 200, 900);
     const KConfigGroup widths(m_config, QStringLiteral("ColumnWidths"));
     const QStringList keys = widths.keyList();
     for (const QString &key : keys) {
@@ -162,6 +164,31 @@ void Settings::setDetailsPane(bool on)
         m_detailsPane = on;
         write("DetailsPane", on);
         Q_EMIT detailsPaneChanged();
+        if (on) {
+            setPreviewPane(false);
+        }
+    }
+}
+
+void Settings::setPreviewPane(bool on)
+{
+    if (on != m_previewPane) {
+        m_previewPane = on;
+        write("PreviewPane", on);
+        Q_EMIT previewPaneChanged();
+        if (on) {
+            setDetailsPane(false);
+        }
+    }
+}
+
+void Settings::setPaneWidth(int width)
+{
+    width = std::clamp(width, 200, 900);
+    if (width != m_paneWidth) {
+        m_paneWidth = width;
+        write("PaneWidth", width);
+        Q_EMIT paneWidthChanged();
     }
 }
 

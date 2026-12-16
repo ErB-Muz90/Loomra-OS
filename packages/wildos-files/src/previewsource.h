@@ -14,7 +14,7 @@ class PreviewSource : public QObject
 
     Q_PROPERTY(QUrl url READ url WRITE setUrl NOTIFY urlChanged)
     // "", while it is being worked out, then "folder", "image", "animated",
-    // "pdf", "video", "audio", "text" or "other".
+    // "pdf", "office", "video", "audio", "text" or "other".
     Q_PROPERTY(QString kind READ kind NOTIFY changed)
     Q_PROPERTY(QString mimeType READ mimeType NOTIFY changed)
     Q_PROPERTY(QString text READ text NOTIFY changed)

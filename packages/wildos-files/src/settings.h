@@ -19,6 +19,8 @@ class Settings : public QObject
     Q_PROPERTY(bool showExtensions READ showExtensions WRITE setShowExtensions NOTIFY showExtensionsChanged)
     Q_PROPERTY(bool showHidden READ showHidden WRITE setShowHidden NOTIFY showHiddenChanged)
     Q_PROPERTY(bool detailsPane READ detailsPane WRITE setDetailsPane NOTIFY detailsPaneChanged)
+    Q_PROPERTY(bool previewPane READ previewPane WRITE setPreviewPane NOTIFY previewPaneChanged)
+    Q_PROPERTY(int paneWidth READ paneWidth WRITE setPaneWidth NOTIFY paneWidthChanged)
     Q_PROPERTY(QVariantMap columnWidths READ columnWidths WRITE setColumnWidths NOTIFY columnWidthsChanged)
     Q_PROPERTY(int sidebarWidth READ sidebarWidth WRITE setSidebarWidth NOTIFY sidebarWidthChanged)
     Q_PROPERTY(bool restoreTabs READ restoreTabs WRITE setRestoreTabs NOTIFY restoreTabsChanged)
@@ -34,6 +36,13 @@ public:
     void setShowHidden(bool on);
     bool detailsPane() const { return m_detailsPane; }
     void setDetailsPane(bool on);
+    // The Preview pane, Alt+P. It and the Details pane take the same place
+    // on the right, so turning one on turns the other off, as on Windows.
+    bool previewPane() const { return m_previewPane; }
+    void setPreviewPane(bool on);
+    // The width of whichever of the two is open.
+    int paneWidth() const { return m_paneWidth; }
+    void setPaneWidth(int width);
     // Details' column widths in pixels, by column ("name", "col2", "col3",
     // "size" or an added column's id), the same in every folder as File
     // Explorer keeps them. A column missing here has its starting width.
@@ -103,6 +112,8 @@ Q_SIGNALS:
     void showExtensionsChanged();
     void showHiddenChanged();
     void detailsPaneChanged();
+    void previewPaneChanged();
+    void paneWidthChanged();
     void columnWidthsChanged();
     void sidebarWidthChanged();
     void restoreTabsChanged();
@@ -118,6 +129,8 @@ private:
     bool m_showExtensions = false;
     bool m_showHidden = false;
     bool m_detailsPane = false;
+    bool m_previewPane = false;
+    int m_paneWidth = 264;
     QVariantMap m_columnWidths;
     int m_sidebarWidth = 196;
     bool m_restoreTabs = false;
