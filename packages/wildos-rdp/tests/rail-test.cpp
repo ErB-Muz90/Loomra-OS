@@ -218,6 +218,43 @@ private Q_SLOTS:
         QCOMPARE(results[0][2].toString(), QStringLiteral("connection_lost"));
         QVERIFY(rail.idle());
     }
+    // Arranged desktops ask whether a window KWin maps is a loading window
+    // and leave it out of the layout until it is the app's: each loading
+    // window is named once, by app and size, and is done once handed over.
+    void loadingWindowsNamedForLayouts()
+    {
+        Client client;
+        Rail rail(&client, 1.0);
+        Q_EMIT client.desktopSynced();
+        QSignalSpy done(&rail, &Rail::loadingDone);
+        const QString notepad = QStringLiteral("C:\\Windows\\notepad.exe");
+        const QString app = QStringLiteral("wildos-winmode-notepad");
+        const quint32 first = rail.prepare(app, QStringLiteral("Notepad"), QString(), notepad, 0, QStringLiteral("n1"), LaunchProgress::Opening);
+        const quint32 second = rail.prepare(app, QStringLiteral("Notepad"), QString(), notepad, 0, QStringLiteral("n2"), LaunchProgress::Opening);
+        RailWindow *a = rail.loadingWindow(first);
+        RailWindow *b = rail.loadingWindow(second);
+        QVERIFY(a && b && a->isVisible() && b->isVisible());
+
+        QCOMPARE(rail.loadingKey(QStringLiteral("wildos-winmode-paint"), a->width(), a->height()), quint64(0));
+        const quint64 one = rail.loadingKey(app, a->width(), a->height());
+        const quint64 two = rail.loadingKey(app, b->width(), b->height());
+        QVERIFY(one && two && one != two);
+        QVERIFY((one == a->placeKey() && two == b->placeKey()) || (one == b->placeKey() && two == a->placeKey()));
+
+        // The second launch ends without its app: its window goes, and the
+        // one left is named whatever size KWin gave it.
+        QVERIFY(rail.cancel(second, QStringLiteral("cancelled")));
+        QCOMPARE(rail.loadingKey(app, a->width() + 40, a->height() + 40), a->placeKey());
+
+        // Notepad's window takes the first loading window over.
+        Q_EMIT client.windowChanged(created(0x200fd, 5, a->size(), QStringLiteral("Untitled - Notepad")));
+        Q_EMIT client.windowProcess(0x200fd, notepad, QString(), 8381);
+        Q_EMIT client.surfaceDamaged(0x200fd, 3, QRect(QPoint(0, 0), a->size()), a->size());
+        QTRY_COMPARE_WITH_TIMEOUT(done.size(), 1, 3000);
+        QCOMPARE(done[0][0].toULongLong(), a->placeKey());
+        QVERIFY(!a->loading());
+        QCOMPARE(rail.loadingKey(app, a->width(), a->height()), quint64(0));
+    }
 };
 
 QTEST_MAIN(RailTest)

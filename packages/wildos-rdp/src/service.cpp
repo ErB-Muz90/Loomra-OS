@@ -27,6 +27,7 @@ Service::Service(Rail *rail, Client *client, QObject *parent)
     connect(rail, &Rail::launchResult, this, [this](const QString &launch, const QString &result, const QString &reason, quint32 id, double seconds) {
         Q_EMIT LaunchResult(launch, result, reason, id, seconds);
     });
+    connect(rail, &Rail::loadingDone, this, [this](quint64 key) { Q_EMIT LoadingWindowDone(key); });
     connect(rail, &Rail::launchAction, this, [this](const QString &launch, const QString &action) { Q_EMIT LaunchAction(launch, action); });
     connect(client, &Client::connected, this, [this] {
         m_connected = true;
@@ -139,6 +140,11 @@ void Service::SavePlacement(const QString &appId, double x, double y)
 QString Service::TakePlacement(const QString &appId, double width, double height)
 {
     return m_rail->takePlace(appId, qRound(width), qRound(height));
+}
+
+qulonglong Service::LoadingWindow(const QString &appId, int width, int height)
+{
+    return m_rail->loadingKey(appId, width, height);
 }
 
 void Service::Placed(const QString &key, double x, double y)

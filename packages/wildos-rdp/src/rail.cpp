@@ -19,6 +19,7 @@
 #include <freerdp/rail.h>
 #include <freerdp/window.h>
 
+#include <algorithm>
 #include <cmath>
 
 namespace
@@ -1256,6 +1257,48 @@ QString Rail::takePlace(const QString &appId, int width, int height)
     return QString::fromUtf8(QJsonDocument(out).toJson(QJsonDocument::Compact));
 }
 
+quint64 Rail::loadingKey(const QString &appId, int width, int height)
+{
+    QList<RailWindow *> candidates;
+    for (const Placeholder &p : std::as_const(m_placeholders)) {
+        if (p.window && p.window->loading()) {
+            candidates.append(p.window);
+        }
+    }
+    for (const QPointer<RailWindow> &w : std::as_const(m_loadingByToken)) {
+        if (w && w->loading() && !candidates.contains(w)) {
+            candidates.append(w);
+        }
+    }
+    m_loadingNamed.removeIf([&candidates](quint64 key) {
+        return std::none_of(candidates.cbegin(), candidates.cend(), [key](RailWindow *w) { return w->placeKey() == key; });
+    });
+    RailWindow *best = nullptr;
+    int bestOff = 0;
+    int count = 0;
+    for (RailWindow *w : std::as_const(candidates)) {
+        if (!w->isVisible() || w->appId() != appId) {
+            continue;
+        }
+        ++count;
+        int off = std::abs(w->width() - width) + std::abs(w->height() - height);
+        if (m_loadingNamed.contains(w->placeKey())) {
+            off += 100000;
+        }
+        if (!best || off < bestOff) {
+            best = w;
+            bestOff = off;
+        }
+    }
+    // With two of the app's loading windows up, the size tells them apart;
+    // with one, it is that one even if KWin gave it another size.
+    if (!best || (count > 1 && bestOff % 100000 > 8)) {
+        return 0;
+    }
+    m_loadingNamed.insert(best->placeKey());
+    return best->placeKey();
+}
+
 void Rail::placed(quint64 key, const QPoint &at)
 {
     RailWindow *w = m_placeKeys.value(key);
@@ -1526,6 +1569,8 @@ void Rail::handedOver(RailWindow *w)
     log(w->remoteId(), QStringLiteral("handed over from loading window %1; %2").arg(token).arg(launchTag(token)));
     m_adopted.remove(token);
     m_loadingByToken.remove(token);
+    m_loadingNamed.remove(w->placeKey());
+    Q_EMIT loadingDone(w->placeKey());
     // On screen with a picture, it is open now; one not drawn yet is open
     // when it has drawn (windowDrawn).
     if (w->hasPicture() && m_launches.contains(token)) {

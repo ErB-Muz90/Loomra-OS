@@ -72,6 +72,10 @@ public Q_SLOTS:
     // The key is a string: a whole number from the script's JSON goes out
     // as an int, which a double argument would not take.
     void Placed(const QString &key, double x, double y);
+    // For the arranged desktops plugin in KWin: whether the window KWin has
+    // just mapped for this app at this size is a loading window. Its key,
+    // or 0 when it is not; LoadingWindowDone says when it is the app's.
+    qulonglong LoadingWindow(const QString &appId, int width, int height);
 
 Q_SIGNALS:
     void WindowAdded(qulonglong windowId, const QString &title);
@@ -89,6 +93,7 @@ Q_SIGNALS:
     void LaunchResult(const QString &launchId, const QString &result, const QString &reason, qulonglong windowId, double seconds);
     // "retry" or "details" on a launch's loading window.
     void LaunchAction(const QString &launchId, const QString &action);
+    void LoadingWindowDone(qulonglong key);
     void Connected();
     void Disconnected(const QString &error, bool authFailed);
 

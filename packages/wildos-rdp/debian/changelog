@@ -1,3 +1,12 @@
+wildos-rdp (0.1.37) trixie; urgency=medium
+
+  * Arranged desktops can tell a Windows app's loading window from the
+    app, so the loading window stays in the middle of the screen and
+    the app joins the layout when it takes over. The app also keeps the
+    size the layout gives it as it takes over.
+
+ -- Wild OS Developers <dev@wildos.io>  Wed, 16 Dec 2026 18:27:00 +0000
+
 wildos-rdp (0.1.36) trixie; urgency=medium
 
   * While a Windows app opens, its window says what Windows is really

@@ -301,10 +301,18 @@ void RailWindow::resizeAroundCentre(const QSize &to)
         resize(to);
         return;
     }
-    QTimer::singleShot(400, this, [this, to] {
-        if (m_targetSize == to && size() != to) {
+    const QSize from = size();
+    QTimer::singleShot(400, this, [this, to, from] {
+        if (m_targetSize != to || size() == to) {
+            return;
+        }
+        if (size() == from) {
             // KWin did not do it: the size matters more than the place.
             resize(to);
+        } else {
+            // KWin gave it another size meanwhile (an arranged desktop took
+            // it into its layout as it stopped loading): that one stands.
+            m_targetSize = QSize();
         }
     });
 }

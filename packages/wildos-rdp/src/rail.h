@@ -132,6 +132,11 @@ public:
     // it; empty when nothing waits for that app and size.
     QString takePlace(const QString &appId, int width, int height);
     void placed(quint64 key, const QPoint &at);
+    // The key (RailWindow::placeKey) of the loading window KWin has just
+    // mapped for this app at about this size, or 0 when it is not one.
+    // Arranged desktops leave a loading window out of their layout until
+    // loadingDone.
+    quint64 loadingKey(const QString &appId, int width, int height);
     // Tells Windows where the window is here, if it thinks otherwise.
     void syncPosition(RailWindow *window);
 
@@ -170,6 +175,8 @@ Q_SIGNALS:
     void launchResult(const QString &launchId, const QString &result, const QString &reason, quint32 window, double seconds);
     // Try again ("retry") or Show details ("details") on a launch's window.
     void launchAction(const QString &launchId, const QString &action);
+    // The loading window with this key is its app's window now.
+    void loadingDone(quint64 key);
 
 public Q_SLOTS:
     void notificationAction(uint notification, const QString &action);
@@ -322,6 +329,9 @@ private:
     };
     QList<PlaceOffer> m_offers;
     QHash<quint64, QPointer<RailWindow>> m_placeKeys;
+    // Loading windows loadingKey has named, so two of one app at one size
+    // are each named once.
+    QSet<quint64> m_loadingNamed;
     QPoint toLocal(const QRect &frame, bool *ok) const;
     QPoint toRemote(const QPoint &local, const QScreen *screen, bool *ok) const;
     QHash<quint32, Placeholder> m_adopted;
