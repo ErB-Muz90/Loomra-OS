@@ -5,12 +5,15 @@
 #include <QImage>
 #include <QSet>
 #include <QObject>
+#include <QTimer>
 #include <QVariantList>
 #include <QtQml/qqmlregistration.h>
 
 // The message in the reading pane: who sent it, its body ready for
 // HtmlView, its attachments and what was kept out of it. Set key to load a
 // message; everything else follows.
+class QNetworkAccessManager;
+
 class MessageView : public QObject
 {
     Q_OBJECT
@@ -19,7 +22,20 @@ class MessageView : public QObject
     QML_ELEMENT
 
     Q_PROPERTY(QString key READ key WRITE setKey NOTIFY keyChanged)
-    Q_PROPERTY(bool loading READ loading NOTIFY loaded)
+    // A message is on its way; what is shown (shownKey) stays until it is
+    // ready, so the pane never blanks between messages.
+    Q_PROPERTY(bool loading READ loading NOTIFY loadingChanged)
+    // The message the fields below describe. It trails key while the next
+    // one loads.
+    Q_PROPERTY(QString shownKey READ shownKey NOTIFY loaded)
+    // Every field is that of shownKey, body included. False while only the
+    // header (from the list) is known.
+    Q_PROPERTY(bool ready READ ready NOTIFY loaded)
+    // Loading has taken long enough (250 ms) to be worth showing.
+    Q_PROPERTY(bool slow READ slow NOTIFY loaded)
+    // Shown within moments of the one before, as when stepping through the
+    // list: nothing should animate.
+    Q_PROPERTY(bool quick READ quick NOTIFY loaded)
     Q_PROPERTY(QString error READ error NOTIFY loaded)
     Q_PROPERTY(QString subject READ subject NOTIFY loaded)
     Q_PROPERTY(QString fromName READ fromName NOTIFY loaded)
@@ -35,6 +51,12 @@ class MessageView : public QObject
     Q_PROPERTY(int remoteImages READ remoteImages NOTIFY loaded)
     Q_PROPERTY(int trackers READ trackers NOTIFY loaded)
     Q_PROPERTY(bool showPictures READ showPictures WRITE setShowPictures NOTIFY showPicturesChanged)
+    // The sender or their domain is on the "always show pictures" list.
+    Q_PROPERTY(bool picturesTrusted READ picturesTrusted NOTIFY showPicturesChanged)
+    Q_PROPERTY(QString senderDomain READ senderDomain NOTIFY loaded)
+    // List-Unsubscribe (RFC 2369), one click when the list offers RFC 8058.
+    Q_PROPERTY(bool canUnsubscribe READ canUnsubscribe NOTIFY loaded)
+    Q_PROPERTY(bool unsubscribed READ unsubscribed NOTIFY unsubscribedChanged)
     Q_PROPERTY(QVariantList attachments READ attachments NOTIFY loaded)
     Q_PROPERTY(QString plainText READ plainText NOTIFY loaded)
     // The event in an invitation, as iCalendar text; empty for other mail.
@@ -54,6 +76,32 @@ public:
     {
         return m_loading;
     }
+    QString shownKey() const
+    {
+        return m_shownKey;
+    }
+    bool ready() const
+    {
+        return m_ready;
+    }
+    bool slow() const
+    {
+        return m_slow;
+    }
+    bool quick() const
+    {
+        return m_quick;
+    }
+    bool picturesTrusted() const;
+    QString senderDomain() const
+    {
+        return m_fromAddress.section(QLatin1Char('@'), 1).toLower();
+    }
+    bool canUnsubscribe() const
+    {
+        return !m_unsubscribeMail.isEmpty() || !m_unsubscribeWeb.isEmpty();
+    }
+    bool unsubscribed() const;
     QString error() const
     {
         return m_error;
@@ -126,6 +174,17 @@ public:
         return m_trackerUrls.contains(src);
     }
 
+    // Loads the message again, after it failed.
+    Q_INVOKABLE void reload();
+    // Pictures from this sender (or anyone at their domain) show without
+    // asking from now on, or ask again.
+    Q_INVOKABLE void trustPictures(bool wholeDomain);
+    Q_INVOKABLE void distrustPictures();
+    // Takes the person off the list: a one-click request (RFC 8058) when
+    // the list offers it, else an email to its unsubscribe address. When
+    // neither can be done here, unsubscribeFinished hands back the web page.
+    Q_INVOKABLE void unsubscribe();
+
     Q_INVOKABLE void openAttachment(int index);
     Q_INVOKABLE void saveAttachment(int index);
     Q_INVOKABLE void saveAllAttachments();
@@ -154,7 +213,10 @@ public:
 Q_SIGNALS:
     void keyChanged();
     void loaded();
+    void loadingChanged();
     void showPicturesChanged();
+    void unsubscribedChanged();
+    void unsubscribeFinished(bool done, const QString &openUrl);
     void attachmentSaved(const QString &path);
     void receiptChanged();
 
@@ -166,10 +228,26 @@ private:
     };
 
     void load();
+    void showListHeader();
+    void clearContent();
+    void setLoading(bool loading);
+    bool unsubscribeByMail();
+    QString ownAddress(const QString &accountId) const;
     QString writeAttachment(int index, const QString &dir) const;
 
     QString m_key;
+    QString m_shownKey;
     bool m_loading = false;
+    bool m_ready = false;
+    bool m_slow = false;
+    bool m_quick = false;
+    qint64 m_shownAt = 0;
+    QTimer m_debounce;
+    QTimer m_slowTimer;
+    QString m_unsubscribeMail;
+    QString m_unsubscribeWeb;
+    bool m_oneClick = false;
+    QNetworkAccessManager *m_network = nullptr;
     QString m_error;
     QString m_subject;
     QString m_fromName;
@@ -198,6 +276,8 @@ private:
     QVariantList m_attachments;
     QList<Attachment> m_attachmentData;
     QHash<QString, QByteArray> m_inline;
+    // The same pictures decoded, by the address the HTML gives them.
+    QHash<QString, QImage> m_inlineImages;
     QSet<QString> m_trackerUrls;
     int m_generation = 0;
 };

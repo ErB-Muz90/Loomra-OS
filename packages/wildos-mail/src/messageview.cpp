@@ -2,17 +2,25 @@
 #include "formats.h"
 
 #include <QClipboard>
+#include <QDateTime>
 #include <QDesktopServices>
 #include <QGuiApplication>
 #include <QDir>
 #include <QFile>
+#include <QKeyEvent>
 #include <QLocale>
 #include <QMimeDatabase>
+#include <QNetworkAccessManager>
+#include <QNetworkReply>
+#include <QPointer>
 #include <QRegularExpression>
+#include <QSettings>
 #include <QStandardPaths>
 #include <QStringDecoder>
 #include <QTextDocumentFragment>
+#include <QThreadPool>
 #include <QUrl>
+#include <QUrlQuery>
 #include <QUuid>
 
 #include <camel/camel.h>
@@ -203,18 +211,132 @@ QString stripActive(QString html)
     return html;
 }
 
-// Mail that sets its own colours or lays itself out in tables was designed
-// on white, so it is shown on white.
+// Mail that paints its own page, the body or its layout tables, was designed
+// on white, so it is shown on white. Coloured words alone are not a design:
+// Outlook and Gmail colour text in everyday mail, which then reads on the
+// window's own colours.
 bool designedOnWhite(const QString &html)
 {
-    static const QRegularExpression styled(QStringLiteral(R"(bgcolor|background|<table|[^-]color\s*[:=])"), QRegularExpression::CaseInsensitiveOption);
-    return styled.match(html).hasMatch();
+    static const QRegularExpression bgcolor(QStringLiteral(R"(\bbgcolor\s*=)"), QRegularExpression::CaseInsensitiveOption);
+    static const QRegularExpression painted(QStringLiteral(R"(<(?:body|table|td|th)\b[^>]*?(?:\bbackground\s*=|\bstyle\s*=\s*["'][^"']*?\bbackground(?:-color|-image)?\s*:\s*+(?!transparent|none|inherit|initial)))"),
+                                            QRegularExpression::CaseInsensitiveOption);
+    static const QRegularExpression sheet(QStringLiteral(R"((?:^|[\s,}>])(?:body|table|td|th)\b[^{}<]*\{[^}]*?\bbackground(?:-color|-image)?\s*:\s*+(?!transparent|none|inherit|initial))"),
+                                          QRegularExpression::CaseInsensitiveOption);
+    if (bgcolor.match(html).hasMatch() || painted.match(html).hasMatch()) {
+        return true;
+    }
+    static const QRegularExpression style(QStringLiteral(R"(<style\b[^>]*>(.*?)</style\s*>)"),
+                                          QRegularExpression::CaseInsensitiveOption | QRegularExpression::DotMatchesEverythingOption);
+    for (auto it = style.globalMatch(html); it.hasNext();) {
+        if (sheet.match(it.next().captured(1)).hasMatch()) {
+            return true;
+        }
+    }
+    return false;
+}
+
+// Message loads have threads of their own, so opening a message never waits
+// behind a mailbox download or a calendar refresh on the shared pool.
+QThreadPool *loadPool()
+{
+    static QThreadPool *pool = [] {
+        auto *p = new QThreadPool(QCoreApplication::instance());
+        p->setMaxThreadCount(2);
+        p->setObjectName(QStringLiteral("message loads"));
+        return p;
+    }();
+    return pool;
+}
+
+// Whether the selection just moved by keyboard, so a run of arrow presses
+// settles before anything is fetched, while a click opens at once.
+class InputWatch : public QObject
+{
+public:
+    using QObject::QObject;
+    qint64 lastKey = 0;
+    bool autoRepeat = false;
+
+    bool eventFilter(QObject *, QEvent *event) override
+    {
+        switch (event->type()) {
+        case QEvent::KeyPress:
+            lastKey = QDateTime::currentMSecsSinceEpoch();
+            autoRepeat = static_cast<QKeyEvent *>(event)->isAutoRepeat();
+            break;
+        case QEvent::MouseButtonPress:
+        case QEvent::TouchBegin:
+            lastKey = 0;
+            autoRepeat = false;
+            break;
+        default:
+            break;
+        }
+        return false;
+    }
+
+    static InputWatch *instance()
+    {
+        static InputWatch *watch = [] {
+            auto *w = new InputWatch(QCoreApplication::instance());
+            QCoreApplication::instance()->installEventFilter(w);
+            return w;
+        }();
+        return watch;
+    }
+
+    bool keyDriven() const
+    {
+        return lastKey > 0 && QDateTime::currentMSecsSinceEpoch() - lastKey < 150;
+    }
+};
+
+// Messages whose pictures were shown this session, and lists left.
+QSet<QString> &picturesShown()
+{
+    static QSet<QString> keys;
+    return keys;
+}
+
+QSet<QString> &listsLeft()
+{
+    static QSet<QString> keys;
+    return keys;
+}
+
+QStringList trustedPictures(const char *which)
+{
+    return QSettings().value(QLatin1String("pictures/") + QLatin1String(which)).toStringList();
+}
+
+QImage decodeInline(const QByteArray &bytes)
+{
+    QImage image = QImage::fromData(bytes);
+    if (!image.isNull() && image.format() != QImage::Format_ARGB32_Premultiplied && image.hasAlphaChannel()) {
+        image.convertTo(QImage::Format_ARGB32_Premultiplied);
+    }
+    return image;
 }
 }
 
 MessageView::MessageView(QObject *parent)
     : QObject(parent)
 {
+    if (QCoreApplication::instance()) {
+        InputWatch::instance();
+    }
+    m_debounce.setSingleShot(true);
+    m_debounce.setInterval(100);
+    connect(&m_debounce, &QTimer::timeout, this, &MessageView::load);
+    m_slowTimer.setSingleShot(true);
+    m_slowTimer.setInterval(250);
+    connect(&m_slowTimer, &QTimer::timeout, this, [this]() {
+        if (m_loading) {
+            showListHeader();
+            m_slow = true;
+            Q_EMIT loaded();
+        }
+    });
 }
 
 void MessageView::setKey(const QString &key)
@@ -223,18 +345,154 @@ void MessageView::setKey(const QString &key)
         return;
     }
     m_key = key;
-    m_showPictures = false;
+    ++m_generation;
+    m_slowTimer.stop();
+    m_debounce.stop();
     Q_EMIT keyChanged();
-    Q_EMIT showPicturesChanged();
-    load();
+    if (m_key.isEmpty()) {
+        clearContent();
+        m_shownKey.clear();
+        m_ready = false;
+        m_slow = false;
+        m_error.clear();
+        setLoading(false);
+        Q_EMIT loaded();
+        Q_EMIT showPicturesChanged();
+        return;
+    }
+    setLoading(true);
+    // Arrowing through the list: wait for the keys to settle.
+    if (InputWatch::instance()->keyDriven() && !m_shownKey.isEmpty()) {
+        m_debounce.start();
+    } else {
+        load();
+    }
+}
+
+void MessageView::reload()
+{
+    if (!m_key.isEmpty()) {
+        setLoading(true);
+        load();
+    }
+}
+
+void MessageView::setLoading(bool loading)
+{
+    if (loading != m_loading) {
+        m_loading = loading;
+        Q_EMIT loadingChanged();
+    }
 }
 
 void MessageView::setShowPictures(bool show)
 {
     if (show != m_showPictures) {
         m_showPictures = show;
+        if (show && !m_shownKey.isEmpty()) {
+            picturesShown().insert(m_shownKey);
+        } else {
+            picturesShown().remove(m_shownKey);
+        }
         Q_EMIT showPicturesChanged();
     }
+}
+
+bool MessageView::picturesTrusted() const
+{
+    const QString address = m_fromAddress.toLower();
+    if (address.isEmpty()) {
+        return false;
+    }
+    return trustedPictures("senders").contains(address) || trustedPictures("domains").contains(senderDomain());
+}
+
+void MessageView::trustPictures(bool wholeDomain)
+{
+    const QString value = wholeDomain ? senderDomain() : m_fromAddress.toLower();
+    if (value.isEmpty()) {
+        return;
+    }
+    const QString key = wholeDomain ? QStringLiteral("pictures/domains") : QStringLiteral("pictures/senders");
+    QStringList list = QSettings().value(key).toStringList();
+    if (!list.contains(value)) {
+        list.append(value);
+        QSettings().setValue(key, list);
+    }
+    m_showPictures = false;
+    setShowPictures(true);
+}
+
+void MessageView::distrustPictures()
+{
+    QSettings settings;
+    for (const char *which : {"senders", "domains"}) {
+        const QString key = QLatin1String("pictures/") + QLatin1String(which);
+        QStringList list = settings.value(key).toStringList();
+        list.removeAll(m_fromAddress.toLower());
+        list.removeAll(senderDomain());
+        settings.setValue(key, list);
+    }
+    Q_EMIT showPicturesChanged();
+}
+
+bool MessageView::unsubscribed() const
+{
+    return listsLeft().contains(m_shownKey);
+}
+
+void MessageView::clearContent()
+{
+    m_attachments.clear();
+    m_calendar.clear();
+    m_attachmentData.clear();
+    m_inline.clear();
+    m_inlineImages.clear();
+    m_trackerUrls.clear();
+    m_html.clear();
+    m_plain.clear();
+    m_remoteImages = 0;
+    m_trackers = 0;
+    m_paper = false;
+    m_showPictures = false;
+    m_unsubscribeMail.clear();
+    m_unsubscribeWeb.clear();
+    m_oneClick = false;
+    m_receiptTo.clear();
+    m_subject.clear();
+    m_fromName.clear();
+    m_fromAddress.clear();
+    m_replyTo.clear();
+    m_to.clear();
+    m_cc.clear();
+    m_toAddresses.clear();
+    m_ccAddresses.clear();
+    m_bccAddresses.clear();
+    m_messageId.clear();
+    m_references.clear();
+    m_inReplyTo.clear();
+    m_importance.clear();
+    m_date = QDateTime();
+}
+
+// What the list already knows (sender, subject, date), for a message whose
+// body is still coming: the header shows at once, as in Outlook.
+void MessageView::showListHeader()
+{
+    clearContent();
+    m_error.clear();
+    m_ready = false;
+    m_shownKey = m_key;
+    if (MailEngine *engine = MailEngine::instance()) {
+        const QVariantMap info = engine->messageInfo(m_key);
+        m_subject = info.value(QStringLiteral("subject")).toString();
+        m_fromAddress = info.value(QStringLiteral("address")).toString();
+        m_fromName = info.value(QStringLiteral("from")).toString();
+        m_date = info.value(QStringLiteral("date")).toDateTime();
+    }
+    Q_EMIT showPicturesChanged();
+    Q_EMIT receiptChanged();
+    Q_EMIT unsubscribedChanged();
 }
 
 QString MessageView::date() const
@@ -249,32 +507,24 @@ QString MessageView::date() const
 void MessageView::load()
 {
     const int generation = ++m_generation;
-    m_attachments.clear();
-    m_calendar.clear();
-    m_attachmentData.clear();
-    m_inline.clear();
-    m_trackerUrls.clear();
-    m_html.clear();
-    m_plain.clear();
-    m_error.clear();
-    m_remoteImages = 0;
-    m_trackers = 0;
+    m_debounce.stop();
     if (m_key.isEmpty()) {
-        m_loading = false;
-        Q_EMIT loaded();
+        setLoading(false);
         return;
     }
-    m_loading = true;
-    Q_EMIT loaded();
-
     QString accountId, folderName, uid;
     MailEngine *engine = MailEngine::instance();
     if (!MailEngine::splitKey(m_key, &accountId, &folderName, &uid)) {
+        setLoading(false);
         return;
     }
-    if (const Account *a = engine->accountData(accountId)) {
-        m_accountName = engine->accountList().size() > 1 ? a->name : QString();
+    setLoading(true);
+    // Nothing on screen to keep: the header from the list shows now.
+    if (m_shownKey.isEmpty() || !m_error.isEmpty()) {
+        showListHeader();
+        Q_EMIT loaded();
     }
+    m_slowTimer.start();
 
     struct Result {
         QString error;
@@ -283,10 +533,20 @@ void MessageView::load()
         bool receiptAnswered = false;
         QDateTime date;
         Parsed parsed;
+        // Made ready here, off the window's thread.
+        QString html;
+        QString plain;
+        bool paper = false;
+        int remoteImages = 0;
+        QSet<QString> trackerUrls;
+        QHash<QString, QImage> images;
+        QString unsubscribeMail;
+        QString unsubscribeWeb;
+        bool oneClick = false;
     };
     auto result = std::make_shared<Result>();
     const bool outbox = folderName == QLatin1String(".outbox");
-    engine->run([engine, accountId, folderName, uid, result, outbox]() {
+    auto work = [engine, accountId, folderName, uid, result, outbox]() {
         GError *error = nullptr;
         CamelMimeMessage *message = nullptr;
         if (outbox) {
@@ -331,74 +591,141 @@ void MessageView::load()
         result->importance = str(camel_medium_get_header(CAMEL_MEDIUM(message), "Importance")).trimmed().toLower();
         if (!outbox) {
             result->receiptTo = str(camel_medium_get_header(CAMEL_MEDIUM(message), "Disposition-Notification-To")).trimmed();
+            // List-Unsubscribe: <mailto:...>, <https://...> in the order the
+            // list prefers them.
+            static const QRegularExpression item(QStringLiteral(R"(<\s*([^>\s]+)\s*>)"));
+            const QString list = str(camel_medium_get_header(CAMEL_MEDIUM(message), "List-Unsubscribe"));
+            for (auto it = item.globalMatch(list); it.hasNext();) {
+                const QString target = it.next().captured(1);
+                if (target.startsWith(QLatin1String("mailto:"), Qt::CaseInsensitive) && result->unsubscribeMail.isEmpty()) {
+                    result->unsubscribeMail = target;
+                } else if ((target.startsWith(QLatin1String("https://"), Qt::CaseInsensitive) || target.startsWith(QLatin1String("http://"), Qt::CaseInsensitive))
+                           && result->unsubscribeWeb.isEmpty()) {
+                    result->unsubscribeWeb = target;
+                }
+            }
+            const QString post = str(camel_medium_get_header(CAMEL_MEDIUM(message), "List-Unsubscribe-Post"));
+            // RFC 8058 one-click is only for https.
+            result->oneClick = post.contains(QLatin1String("List-Unsubscribe=One-Click"), Qt::CaseInsensitive)
+                && result->unsubscribeWeb.startsWith(QLatin1String("https://"), Qt::CaseInsensitive);
         }
         gint offset = 0;
         const gint64 when = camel_mime_message_get_date(message, &offset);
         result->date = when > 0 ? QDateTime::fromSecsSinceEpoch(when) : QDateTime();
         walk(CAMEL_MIME_PART(message), result->parsed);
         g_object_unref(message);
-    }, [this, generation, result, accountId]() {
-        if (generation != m_generation) {
-            return;
-        }
-        m_loading = false;
-        m_error = result->error;
-        m_subject = result->subject;
-        m_fromName = result->fromName;
-        m_fromAddress = result->fromAddress;
-        m_replyTo = result->replyTo;
-        m_to = result->to;
-        m_cc = result->cc;
-        m_toAddresses = result->toAddresses;
-        m_ccAddresses = result->ccAddresses;
-        m_messageId = result->messageId;
-        m_references = result->references;
-        m_bccAddresses = result->bccAddresses;
-        m_inReplyTo = result->inReplyTo;
-        m_importance = result->importance;
-        m_receiptTo = result->receiptTo;
-        m_receiptAnswered = result->receiptAnswered;
-        if (const Account *account = MailEngine::instance()->accountData(accountId)) {
-            // Own mail in Sent or a reply to oneself.
-            if (m_fromAddress.compare(account->email, Qt::CaseInsensitive) == 0) {
-                m_receiptAnswered = true;
-            }
-        }
-        Q_EMIT receiptChanged();
-        m_date = result->date;
-        m_inline = result->parsed.inlineParts;
 
         const Parsed &p = result->parsed;
-        m_calendar = p.calendar;
         if (!p.html.isEmpty()) {
-            m_html = stripActive(p.html);
-            m_paper = designedOnWhite(m_html);
-            m_plain = p.plain.isEmpty() ? QTextDocumentFragment::fromHtml(m_html).toPlainText() : p.plain;
+            result->html = stripActive(p.html);
+            result->paper = designedOnWhite(result->html);
+            result->plain = p.plain.isEmpty() ? QTextDocumentFragment::fromHtml(result->html).toPlainText() : p.plain;
         } else {
-            m_plain = p.plain;
-            m_html = plainToHtml(p.plain);
-            m_paper = false;
+            result->plain = p.plain;
+            result->html = MessageView::plainToHtml(p.plain);
         }
-        auto it = remoteImageRe().globalMatch(m_html);
-        while (it.hasNext()) {
+        for (auto it = remoteImageRe().globalMatch(result->html); it.hasNext();) {
             const auto m = it.next();
-            ++m_remoteImages;
+            ++result->remoteImages;
             if (trackerTag(m.captured(0), m.captured(1))) {
-                m_trackerUrls.insert(m.captured(1));
+                result->trackerUrls.insert(m.captured(1));
             }
         }
-        m_trackers = m_trackerUrls.size();
-        MailEngine::instance()->countTrackers(m_trackers, m_messageId.isEmpty() ? m_key : m_messageId);
+        // Pictures the message carries, decoded now rather than while the
+        // window lays the message out.
+        for (auto it = p.inlineParts.cbegin(); it != p.inlineParts.cend(); ++it) {
+            const QImage image = decodeInline(it.value());
+            if (!image.isNull()) {
+                result->images.insert(it.key(), image);
+            }
+        }
+        static const QRegularExpression dataSrc(QStringLiteral(R"(\bsrc\s*=\s*["'](data:image/[^"']+)["'])"), QRegularExpression::CaseInsensitiveOption);
+        for (auto it = dataSrc.globalMatch(result->html); it.hasNext();) {
+            const QString src = it.next().captured(1);
+            const int comma = src.indexOf(QLatin1Char(','));
+            if (comma > 0 && src.left(comma).endsWith(QLatin1String(";base64"), Qt::CaseInsensitive) && !result->images.contains(src)) {
+                const QImage image = decodeInline(QByteArray::fromBase64(src.mid(comma + 1).toLatin1()));
+                if (!image.isNull()) {
+                    result->images.insert(src, image);
+                }
+            }
+        }
+    };
+    QPointer<MessageView> self(this);
+    auto done = [self, generation, result, accountId]() {
+        if (!self || generation != self->m_generation) {
+            return;
+        }
+        MessageView *view = self.data();
+        view->m_slowTimer.stop();
+        view->setLoading(false);
+        const qint64 now = QDateTime::currentMSecsSinceEpoch();
+        // Stepping through the list: one message after another, no motion.
+        view->m_quick = (view->m_shownAt > 0 && now - view->m_shownAt < 300) || InputWatch::instance()->autoRepeat;
+        view->m_shownAt = now;
+        view->m_slow = false;
+        view->clearContent();
+        view->m_shownKey = view->m_key;
+        view->m_error = result->error;
+        view->m_ready = result->error.isEmpty();
+        view->m_subject = result->subject;
+        view->m_fromName = result->fromName;
+        view->m_fromAddress = result->fromAddress;
+        view->m_replyTo = result->replyTo;
+        view->m_to = result->to;
+        view->m_cc = result->cc;
+        view->m_toAddresses = result->toAddresses;
+        view->m_ccAddresses = result->ccAddresses;
+        view->m_messageId = result->messageId;
+        view->m_references = result->references;
+        view->m_bccAddresses = result->bccAddresses;
+        view->m_inReplyTo = result->inReplyTo;
+        view->m_importance = result->importance;
+        view->m_receiptTo = result->receiptTo;
+        view->m_receiptAnswered = result->receiptAnswered;
+        view->m_accountName.clear();
+        if (const Account *account = MailEngine::instance()->accountData(accountId)) {
+            // Own mail in Sent or a reply to oneself.
+            if (view->m_fromAddress.compare(account->email, Qt::CaseInsensitive) == 0) {
+                view->m_receiptAnswered = true;
+            }
+            view->m_accountName = MailEngine::instance()->accountList().size() > 1 ? account->name : QString();
+        }
+        view->m_date = result->date;
+        const Parsed &p = result->parsed;
+        view->m_inline = p.inlineParts;
+        view->m_inlineImages = result->images;
+        view->m_calendar = p.calendar;
+        view->m_html = result->html;
+        view->m_plain = result->plain;
+        view->m_paper = result->paper;
+        view->m_remoteImages = result->remoteImages;
+        view->m_trackerUrls = result->trackerUrls;
+        view->m_trackers = view->m_trackerUrls.size();
+        view->m_unsubscribeMail = result->unsubscribeMail;
+        view->m_unsubscribeWeb = result->unsubscribeWeb;
+        view->m_oneClick = result->oneClick;
+        if (view->m_ready) {
+            MailEngine::instance()->countTrackers(view->m_trackers, view->m_messageId.isEmpty() ? view->m_key : view->m_messageId);
+        }
+        view->m_showPictures = picturesShown().contains(view->m_shownKey) || view->picturesTrusted();
 
         for (int i = 0; i < p.attachments.size(); ++i) {
             const auto &a = p.attachments[i];
-            m_attachmentData.append({a.name, a.mime, a.data});
-            m_attachments.append(QVariantMap{{QStringLiteral("name"), a.name},
-                                             {QStringLiteral("size"), QLocale().formattedDataSize(a.data.size(), 0, QLocale::DataSizeTraditionalFormat)},
-                                             {QStringLiteral("type"), a.mime},
-                                             {QStringLiteral("index"), i}});
+            view->m_attachmentData.append({a.name, a.mime, a.data});
+            view->m_attachments.append(QVariantMap{{QStringLiteral("name"), a.name},
+                                                   {QStringLiteral("size"), QLocale().formattedDataSize(a.data.size(), 0, QLocale::DataSizeTraditionalFormat)},
+                                                   {QStringLiteral("type"), a.mime},
+                                                   {QStringLiteral("index"), i}});
         }
-        Q_EMIT loaded();
+        Q_EMIT view->receiptChanged();
+        Q_EMIT view->showPicturesChanged();
+        Q_EMIT view->unsubscribedChanged();
+        Q_EMIT view->loaded();
+    };
+    loadPool()->start([work, done]() {
+        work();
+        QMetaObject::invokeMethod(QCoreApplication::instance(), done, Qt::QueuedConnection);
     });
 }
 
@@ -406,19 +733,141 @@ QImage MessageView::inlineImage(const QString &src) const
 {
     if (src.startsWith(QLatin1String("cid:"), Qt::CaseInsensitive)) {
         const QString id = src.mid(4);
-        auto it = m_inline.constFind(id);
-        if (it == m_inline.cend()) {
-            it = m_inline.constFind(QUrl::fromPercentEncoding(id.toUtf8()));
+        auto it = m_inlineImages.constFind(id);
+        if (it == m_inlineImages.cend()) {
+            it = m_inlineImages.constFind(QUrl::fromPercentEncoding(id.toUtf8()));
         }
-        return it == m_inline.cend() ? QImage() : QImage::fromData(it.value());
+        return it == m_inlineImages.cend() ? QImage() : it.value();
     }
     if (src.startsWith(QLatin1String("data:image/"), Qt::CaseInsensitive)) {
+        if (const auto it = m_inlineImages.constFind(src); it != m_inlineImages.cend()) {
+            return it.value();
+        }
         const int comma = src.indexOf(QLatin1Char(','));
         if (comma > 0 && src.left(comma).endsWith(QLatin1String(";base64"), Qt::CaseInsensitive)) {
             return QImage::fromData(QByteArray::fromBase64(src.mid(comma + 1).toLatin1()));
         }
     }
     return {};
+}
+
+QString MessageView::ownAddress(const QString &accountId) const
+{
+    MailEngine *engine = MailEngine::instance();
+    const Account *account = engine->accountData(accountId);
+    if (!account) {
+        return {};
+    }
+    // The address the message came to, when it is one of the account's own:
+    // an answer goes from whoever the sender wrote to.
+    QString self = account->email;
+    for (const QString &address : engine->fromAddresses(accountId)) {
+        const QString bare = address.section(QLatin1Char('<'), 1).section(QLatin1Char('>'), 0, 0);
+        const QString plain = bare.isEmpty() ? address : bare;
+        if ((m_toAddresses + QLatin1Char(' ') + m_ccAddresses).contains(plain, Qt::CaseInsensitive)) {
+            self = plain;
+        }
+    }
+    return self;
+}
+
+void MessageView::unsubscribe()
+{
+    if (!canUnsubscribe() || unsubscribed()) {
+        return;
+    }
+    const QString key = m_shownKey;
+    const auto finished = [this, key](bool done, const QString &openUrl) {
+        if (done) {
+            listsLeft().insert(key);
+            Q_EMIT unsubscribedChanged();
+        }
+        Q_EMIT unsubscribeFinished(done, openUrl);
+    };
+    if (m_oneClick) {
+        if (!m_network) {
+            m_network = new QNetworkAccessManager(this);
+            m_network->setCookieJar(nullptr);
+            m_network->setRedirectPolicy(QNetworkRequest::NoLessSafeRedirectPolicy);
+        }
+        // RFC 8058: a POST with this one field, no cookies, no credentials.
+        QNetworkRequest request{QUrl(m_unsubscribeWeb)};
+        request.setHeader(QNetworkRequest::ContentTypeHeader, QStringLiteral("application/x-www-form-urlencoded"));
+        request.setHeader(QNetworkRequest::UserAgentHeader, QStringLiteral("Mozilla/5.0"));
+        request.setAttribute(QNetworkRequest::CookieLoadControlAttribute, QNetworkRequest::Manual);
+        request.setAttribute(QNetworkRequest::CookieSaveControlAttribute, QNetworkRequest::Manual);
+        request.setTransferTimeout(20000);
+        QNetworkReply *reply = m_network->post(request, QByteArrayLiteral("List-Unsubscribe=One-Click"));
+        const QString web = m_unsubscribeWeb;
+        connect(reply, &QNetworkReply::finished, this, [this, reply, finished, web, key]() {
+            reply->deleteLater();
+            const int status = reply->attribute(QNetworkRequest::HttpStatusCodeAttribute).toInt();
+            if (reply->error() == QNetworkReply::NoError && status >= 200 && status < 300) {
+                finished(true, {});
+            } else if (key == m_shownKey && unsubscribeByMail()) {
+                finished(true, {});
+            } else {
+                // The list's own page, where it can be done by hand.
+                finished(false, web);
+            }
+        });
+        return;
+    }
+    if (unsubscribeByMail()) {
+        finished(true, {});
+    } else {
+        finished(false, m_unsubscribeWeb);
+    }
+}
+
+// The email RFC 2369 lists accept: to the address given, with the subject
+// and words the link asks for, sent through the Outbox like any other.
+bool MessageView::unsubscribeByMail()
+{
+    QString accountId, folder, uid;
+    if (m_unsubscribeMail.isEmpty() || !MailEngine::splitKey(m_shownKey, &accountId, &folder, &uid)) {
+        return false;
+    }
+    const QString self = ownAddress(accountId);
+    const QUrl url(m_unsubscribeMail);
+    const QString to = QUrl::fromPercentEncoding(url.path().toUtf8());
+    if (self.isEmpty() || !to.contains(QLatin1Char('@'))) {
+        return false;
+    }
+    const QUrlQuery query(url);
+    QString subject = query.queryItemValue(QStringLiteral("subject"), QUrl::FullyDecoded);
+    if (subject.isEmpty()) {
+        subject = QStringLiteral("unsubscribe");
+    }
+    QString body = query.queryItemValue(QStringLiteral("body"), QUrl::FullyDecoded);
+    if (body.isEmpty()) {
+        body = QStringLiteral("unsubscribe");
+    }
+    MailEngine *engine = MailEngine::instance();
+    const Account *account = engine->accountData(accountId);
+    CamelMimeMessage *message = camel_mime_message_new();
+    CamelInternetAddress *from = camel_internet_address_new();
+    camel_internet_address_add(from, account ? account->fullName.toUtf8().constData() : nullptr, self.toUtf8().constData());
+    camel_mime_message_set_from(message, from);
+    g_object_unref(from);
+    CamelInternetAddress *recipient = camel_internet_address_new();
+    camel_internet_address_add(recipient, nullptr, to.toUtf8().constData());
+    camel_mime_message_set_recipients(message, CAMEL_RECIPIENT_TYPE_TO, recipient);
+    g_object_unref(recipient);
+    camel_mime_message_set_subject(message, subject.toUtf8().constData());
+    camel_mime_message_set_date(message, CAMEL_MESSAGE_DATE_CURRENT, 0);
+    camel_mime_message_set_message_id(message, (QUuid::createUuid().toString(QUuid::Id128) + QLatin1Char('@') + self.section(QLatin1Char('@'), 1)).toUtf8().constData());
+    const QByteArray words = body.toUtf8();
+    camel_mime_part_set_content(CAMEL_MIME_PART(message), words.constData(), words.size(), "text/plain; charset=utf-8");
+    GByteArray *bytes = g_byte_array_new();
+    CamelStream *stream = camel_stream_mem_new_with_byte_array(bytes);
+    camel_data_wrapper_write_to_stream_sync(CAMEL_DATA_WRAPPER(message), stream, nullptr, nullptr);
+    const QByteArray out(reinterpret_cast<const char *>(bytes->data), int(bytes->len));
+    g_object_unref(stream);
+    g_object_unref(message);
+    engine->queueOutbox(accountId, out);
+    engine->sendOutbox();
+    return true;
 }
 
 QString MessageView::writeAttachment(int index, const QString &dir) const
@@ -481,7 +930,7 @@ void MessageView::saveAllAttachments()
 QVariantMap MessageView::replyData(const QString &mode) const
 {
     QString accountId, folder, uid;
-    MailEngine::splitKey(m_key, &accountId, &folder, &uid);
+    MailEngine::splitKey(m_shownKey, &accountId, &folder, &uid);
     const Account *account = MailEngine::instance()->accountData(accountId);
     const QString self = account ? account->email.toLower() : QString();
 
@@ -542,7 +991,7 @@ QVariantMap MessageView::replyData(const QString &mode) const
     data.insert(QStringLiteral("quoteHeader"), header);
     data.insert(QStringLiteral("quote"), m_plain.trimmed());
     if (mode == QLatin1String("forward")) {
-        data.insert(QStringLiteral("forwardKey"), m_key);
+        data.insert(QStringLiteral("forwardKey"), m_shownKey);
     }
     return data;
 }
@@ -550,11 +999,11 @@ QVariantMap MessageView::replyData(const QString &mode) const
 QVariantMap MessageView::draftData() const
 {
     QString accountId, folder, uid;
-    MailEngine::splitKey(m_key, &accountId, &folder, &uid);
+    MailEngine::splitKey(m_shownKey, &accountId, &folder, &uid);
     QVariantMap data;
     data.insert(QStringLiteral("accountId"), accountId);
     data.insert(QStringLiteral("draft"), true);
-    if (MailEngine::instance()->isDraft(m_key)) {
+    if (MailEngine::instance()->isDraft(m_shownKey)) {
         data.insert(QStringLiteral("draftUid"), uid);
     }
     const QString from = m_fromName.isEmpty() || m_fromName == m_fromAddress ? m_fromAddress : QStringLiteral("%1 <%2>").arg(m_fromName, m_fromAddress);
@@ -593,7 +1042,7 @@ QVariantMap MessageView::draftData() const
 void MessageView::answerReceipt(bool send)
 {
     QString accountId, folderName, uid;
-    if (m_receiptTo.isEmpty() || !MailEngine::splitKey(m_key, &accountId, &folderName, &uid)) {
+    if (m_receiptTo.isEmpty() || !MailEngine::splitKey(m_shownKey, &accountId, &folderName, &uid)) {
         return;
     }
     m_receiptAnswered = true;
@@ -601,16 +1050,7 @@ void MessageView::answerReceipt(bool send)
     MailEngine *engine = MailEngine::instance();
     const Account *account = engine->accountData(accountId);
     if (send && account) {
-        // The address the message came to, when it is one of the account's
-        // own: the receipt is from whoever the sender wrote to.
-        QString self = account->email;
-        for (const QString &address : engine->fromAddresses(accountId)) {
-            const QString bare = address.section(QLatin1Char('<'), 1).section(QLatin1Char('>'), 0, 0);
-            const QString plain = bare.isEmpty() ? address : bare;
-            if ((m_toAddresses + QLatin1Char(' ') + m_ccAddresses).contains(plain, Qt::CaseInsensitive)) {
-                self = plain;
-            }
-        }
+        const QString self = ownAddress(accountId);
         CamelMimeMessage *message = camel_mime_message_new();
         CamelInternetAddress *from = camel_internet_address_new();
         camel_internet_address_add(from, account->fullName.toUtf8().constData(), self.toUtf8().constData());

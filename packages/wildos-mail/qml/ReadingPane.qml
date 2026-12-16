@@ -9,24 +9,107 @@ import WildOS.UI as UI
 Rectangle {
     id: pane
 
-    // Moving to another message cross-fades the pane, 120 ms
-    // (MailMsMotion.dc); its text shows first and pictures as they arrive.
-    Connections {
-        target: MailEngine
-        function onSelectedChanged() {
-            if (pane.visible && MailEngine.selected.length > 0) {
-                crossFade.restart();
-            }
-        }
-    }
+    // Moving to another message keeps the one on screen until the next is
+    // ready, then swaps them in one frame and fades only the body in, as
+    // Outlook does. Stepping through the list swaps with no fade at all.
+    property real bodyOpacity: 1
     NumberAnimation {
-        id: crossFade
+        id: bodyFade
         target: pane
-        property: "opacity"
-        from: 0.4
+        property: "bodyOpacity"
+        from: 0
         to: 1
         duration: UI.Style.motionFast
         easing: UI.Style.easeOut
+    }
+    // A designed message turned dark for this reading only (Outlook's
+    // "switch background").
+    property bool darkSheet: false
+    property string lastShown: ""
+    property bool lastReady: false
+    Connections {
+        target: message
+        function onLoaded() {
+            const fresh = message.shownKey !== pane.lastShown;
+            if (fresh) {
+                keyScroll.stop();
+                flick.contentY = 0;
+                pane.darkSheet = false;
+            }
+            if (message.ready && (fresh || !pane.lastReady)) {
+                if (message.quick) {
+                    bodyFade.stop();
+                    pane.bodyOpacity = 1;
+                } else {
+                    bodyFade.restart();
+                }
+            }
+            pane.lastShown = message.shownKey;
+            pane.lastReady = message.ready;
+        }
+        function onUnsubscribeFinished(done, openUrl) {
+            if (!done && openUrl.length > 0) {
+                Qt.openUrlExternally(openUrl);
+            }
+        }
+    }
+
+    // The keys Windows readers page and scroll with, eased the way the
+    // mouse wheel is (220 ms, Style.easeOut).
+    NumberAnimation {
+        id: keyScroll
+        target: flick
+        property: "contentY"
+        duration: UI.Style.reducedMotion ? 0 : 220
+        easing: UI.Style.easeOut
+    }
+    function scrollBy(delta) {
+        const end = Math.max(0, flick.contentHeight - flick.height);
+        const from = keyScroll.running ? keyScroll.to : flick.contentY;
+        const to = Math.max(0, Math.min(end, from + delta));
+        keyScroll.stop();
+        keyScroll.from = flick.contentY;
+        keyScroll.to = to;
+        keyScroll.start();
+    }
+    // A screen at a time, keeping a line of the last one in view.
+    function scrollPage(forward) {
+        scrollBy((forward ? 1 : -1) * Math.max(40, flick.height * 0.9));
+    }
+    Keys.onPressed: function (event) {
+        if (!pane.showing || (event.modifiers & (Qt.AltModifier | Qt.MetaModifier))) {
+            return;
+        }
+        const ctrl = event.modifiers & Qt.ControlModifier;
+        switch (event.key) {
+        case Qt.Key_Space:
+            if (ctrl) {
+                return;
+            }
+            pane.scrollPage(!(event.modifiers & Qt.ShiftModifier));
+            break;
+        case Qt.Key_PageDown:
+            pane.scrollPage(true);
+            break;
+        case Qt.Key_PageUp:
+            pane.scrollPage(false);
+            break;
+        case Qt.Key_Down:
+            pane.scrollBy(40);
+            break;
+        case Qt.Key_Up:
+            pane.scrollBy(-40);
+            break;
+        case Qt.Key_Home:
+            pane.scrollBy(-flick.contentHeight);
+            break;
+        case Qt.Key_End:
+            pane.scrollBy(flick.contentHeight);
+            break;
+        default:
+            return;
+        }
+        event.accepted = true;
     }
 
     property alias view: message
@@ -61,7 +144,11 @@ Rectangle {
         }
     }
 
-    readonly property bool hasMessage: message.key.length > 0 && !message.loading && message.error.length === 0
+    // The whole message is in: what printing and the menus need.
+    readonly property bool hasMessage: message.ready && message.error.length === 0
+    // Something to show, if only the header from the list while the body
+    // is on its way.
+    readonly property bool showing: message.shownKey.length > 0 && message.error.length === 0
 
     signal printFailed()
 
@@ -98,12 +185,6 @@ Rectangle {
         }
     }
 
-    UI.Spinner {
-        anchors.centerIn: parent
-        visible: message.loading
-        size: 24
-    }
-
     ColumnLayout {
         anchors.centerIn: parent
         width: parent.width - 80
@@ -124,25 +205,23 @@ Rectangle {
             size: 13
             color: UI.Style.inkMuted
         }
+        UI.LinkButton {
+            Layout.alignment: Qt.AlignHCenter
+            text: qsTr("Try again")
+            size: 13
+            onClicked: message.reload()
+        }
     }
 
     Flickable {
         id: flick
         anchors.fill: parent
-        visible: pane.hasMessage
+        visible: pane.showing
         contentWidth: width
         contentHeight: header.height + html.contentHeight + footer.height + 24
         boundsBehavior: Flickable.StopAtBounds
         clip: true
         QQC.ScrollBar.vertical: UI.ScrollBar {}
-
-        onVisibleChanged: contentY = 0
-        Connections {
-            target: message
-            function onKeyChanged() {
-                flick.contentY = 0;
-            }
-        }
 
         ColumnLayout {
             id: header
@@ -192,7 +271,7 @@ Rectangle {
                 Layout.leftMargin: 22
                 Layout.rightMargin: 22
                 Layout.bottomMargin: 10
-                model: openTags.revision >= 0 && message.key.length > 0 ? MailEngine.messages.categoriesOf(message.key) : []
+                model: openTags.revision >= 0 && message.shownKey.length > 0 ? MailEngine.messages.categoriesOf(message.shownKey) : []
                 Connections {
                     target: MailEngine.messages
                     function onDataChanged() {
@@ -256,12 +335,27 @@ Rectangle {
                                 id: fromHover
                             }
                         }
-                        UI.Label {
+                        RowLayout {
                             Layout.fillWidth: true
-                            text: qsTr("To: %1").arg(message.to) + (message.cc.length > 0 ? qsTr("   Cc: %1").arg(message.cc) : "")
-                            size: 12
-                            color: UI.Style.inkMuted
-                            elide: Text.ElideRight
+                            spacing: 8
+
+                            UI.Label {
+                                Layout.fillWidth: true
+                                visible: message.ready
+                                text: qsTr("To: %1").arg(message.to) + (message.cc.length > 0 ? qsTr("   Cc: %1").arg(message.cc) : "")
+                                size: 12
+                                color: UI.Style.inkMuted
+                                elide: Text.ElideRight
+                            }
+                            // From the list's own header (List-Unsubscribe),
+                            // as Outlook and Gmail offer it.
+                            UI.LinkButton {
+                                visible: message.ready && message.canUnsubscribe
+                                enabled: !message.unsubscribed
+                                text: message.unsubscribed ? qsTr("Unsubscribed") : qsTr("Unsubscribe")
+                                size: 12
+                                onClicked: unsubscribeConfirm.open()
+                            }
                         }
                     }
 
@@ -271,18 +365,28 @@ Rectangle {
                         Row {
                             Layout.alignment: Qt.AlignRight
                             CommandButton {
+                                visible: message.ready && message.paper && UI.Style.dark
+                                iconOnly: true
+                                iconName: pane.darkSheet ? "sun" : "moon"
+                                tip: qsTr("Switch background")
+                                onClicked: pane.darkSheet = !pane.darkSheet
+                            }
+                            CommandButton {
+                                enabled: pane.hasMessage
                                 iconOnly: true
                                 iconName: "reply"
                                 tip: qsTr("Reply")
                                 onClicked: pane.reply("reply")
                             }
                             CommandButton {
+                                enabled: pane.hasMessage
                                 iconOnly: true
                                 iconName: "reply-all"
                                 tip: qsTr("Reply all")
                                 onClicked: pane.reply("replyAll")
                             }
                             CommandButton {
+                                enabled: pane.hasMessage
                                 iconOnly: true
                                 iconName: "forward"
                                 tip: qsTr("Forward")
@@ -315,8 +419,8 @@ Rectangle {
                 Layout.rightMargin: 14
                 Layout.topMargin: visible ? 10 : 0
                 ics: pane.hasMessage ? message.calendarData : ""
-                messageKey: message.key
-                accountId: message.key.split("\u001f")[0]
+                messageKey: message.shownKey
+                accountId: message.shownKey.split("\u001f")[0]
                 myEmail: {
                     const a = MailEngine.account(accountId);
                     return a && a.email ? a.email : "";
@@ -325,7 +429,7 @@ Rectangle {
 
             // A draft reads as Outlook shows one, with the way back into it.
             Rectangle {
-                visible: !message.loading && message.error.length === 0 && MailEngine.isDraft(message.key)
+                visible: pane.hasMessage && MailEngine.isDraft(message.shownKey)
                 Layout.fillWidth: true
                 Layout.leftMargin: 14
                 Layout.rightMargin: 14
@@ -447,6 +551,25 @@ Rectangle {
                         size: 13
                         onClicked: message.showPictures = true
                     }
+                    // Outlook's safe senders: this sender, or everyone at
+                    // their domain, without asking again.
+                    CommandButton {
+                        visible: message.fromAddress.indexOf("@") > 0
+                        implicitHeight: 26
+                        implicitWidth: 26
+                        iconOnly: true
+                        iconName: "chevron-down"
+                        tip: qsTr("More actions")
+                        menu: picturesMenu
+                    }
+                }
+
+                UI.Menu {
+                    id: picturesMenu
+                    entries: message.picturesTrusted
+                        ? [{ text: qsTr("Stop always showing pictures from %1").arg(message.fromAddress), run: () => message.distrustPictures() }]
+                        : [{ text: qsTr("Always show pictures from %1").arg(message.fromAddress), run: () => message.trustPictures(false) },
+                           { text: qsTr("Always show pictures from %1").arg(message.senderDomain), run: () => message.trustPictures(true) }]
                 }
             }
 
@@ -540,9 +663,65 @@ Rectangle {
             }
         }
 
+        // Something to look at once the wait is long enough to notice: the
+        // shape of a message, pulsing, until the real one is in.
+        Column {
+            id: skeleton
+            x: 26
+            y: header.height
+            width: Math.min(flick.width - 52, 560)
+            spacing: 12
+            visible: opacity > 0
+            opacity: message.slow && !message.ready ? 1 : 0
+            Behavior on opacity {
+                NumberAnimation {
+                    duration: UI.Style.motionFast
+                    easing: UI.Style.easeOut
+                }
+            }
+
+            Repeater {
+                model: [1, 0.92, 0.97, 0.6, 0.85]
+                delegate: Rectangle {
+                    required property real modelData
+                    width: skeleton.width * modelData
+                    height: 12
+                    radius: 6
+                    color: UI.Style.surfaceRaised
+                    opacity: pulse.value
+                }
+            }
+
+            QtObject {
+                id: pulse
+                property real value: 1
+            }
+            SequentialAnimation {
+                running: skeleton.visible && !UI.Style.reducedMotion
+                loops: Animation.Infinite
+                NumberAnimation {
+                    target: pulse
+                    property: "value"
+                    from: 1
+                    to: 0.45
+                    duration: 600
+                    easing.type: Easing.InOutSine
+                }
+                NumberAnimation {
+                    target: pulse
+                    property: "value"
+                    from: 0.45
+                    to: 1
+                    duration: 600
+                    easing.type: Easing.InOutSine
+                }
+            }
+        }
+
         // Designed mail sits on white paper, as its sender saw it.
         Rectangle {
-            visible: message.paper && html.contentHeight > 0
+            visible: message.paper && !pane.darkSheet && html.contentHeight > 0
+            opacity: pane.bodyOpacity
             x: 14
             y: header.height - 6
             width: flick.width - 28
@@ -555,20 +734,22 @@ Rectangle {
         // draws the part of the message that is on screen.
         HtmlView {
             id: html
-            readonly property real bodyTop: header.height + (message.paper ? 10 : 0)
-            x: message.paper ? 30 : 26
+            readonly property real bodyTop: header.height + (paper ? 10 : 0)
+            x: paper ? 30 : 26
             width: Math.min(flick.width - x * 2, message.paper ? 100000 : 680)
             y: Math.max(bodyTop, flick.contentY)
             height: Math.max(0, flick.height - Math.max(0, bodyTop - flick.contentY))
             contentY: Math.max(0, flick.contentY - bodyTop)
+            opacity: pane.bodyOpacity
             message: message
-            html: pane.hasMessage ? message.html : ""
-            paper: message.paper
+            html: message.html
+            paper: message.paper && !pane.darkSheet
+            darken: message.paper && pane.darkSheet
             allowRemote: message.showPictures
             textColor: UI.Style.ink
             linkColor: UI.Style.accent
             quoteColor: UI.Style.inkMuted
-            selectionColor: Qt.rgba(UI.Style.accent.r, UI.Style.accent.g, UI.Style.accent.b, message.paper ? 0.28 : 0.36)
+            selectionColor: Qt.rgba(UI.Style.accent.r, UI.Style.accent.g, UI.Style.accent.b, html.paper ? 0.28 : 0.36)
             fontSize: 14.5 * UI.Style.textScale * MailPrefs.textScale
             onLinkActivated: function (url) {
                 pane.openLink(url);
@@ -589,9 +770,11 @@ Rectangle {
 
         RowLayout {
             id: footer
-            y: html.bodyTop + html.contentHeight + (message.paper ? 34 : 6)
+            y: html.bodyTop + html.contentHeight + (html.paper ? 34 : 6)
             x: 26
             spacing: 8
+            visible: pane.hasMessage
+            opacity: pane.bodyOpacity
 
             UI.Button {
                 text: qsTr("Reply")
@@ -611,6 +794,26 @@ Rectangle {
                 onClicked: pane.reply("forward")
             }
         }
+    }
+
+    UI.Dialog {
+        id: unsubscribeConfirm
+        title: qsTr("Unsubscribe from %1?").arg(message.fromName || message.fromAddress)
+        text: qsTr("Mail will ask the sender to take you off this mailing list.")
+        buttons: [
+            UI.Button {
+                kind: "primary"
+                text: qsTr("Unsubscribe")
+                onClicked: {
+                    message.unsubscribe();
+                    unsubscribeConfirm.close();
+                }
+            },
+            UI.Button {
+                text: qsTr("Cancel")
+                onClicked: unsubscribeConfirm.close()
+            }
+        ]
     }
 
     UI.Menu {
