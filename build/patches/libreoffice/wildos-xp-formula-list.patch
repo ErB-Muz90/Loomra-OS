@@ -1,0 +1,430 @@
+Description: Tables' formula autocomplete is a drop-down list, as in Excel
+ Typing the start of a function name showed one line above the cell with
+ the first match, a few more names and a count, and Ctrl+Tab cycled
+ through them. Excel drops a list down under the cell with the highlighted
+ function's description.
+ The matches now show in a list under the cell (or under the formula bar's
+ caret), eight rows at a time, the highlighted one in the selection colour
+ with its description under the list. Up and Down move through it, Tab or
+ Enter put the function in, Escape closes it. Ctrl+Tab still cycles.
+ LibreOffice Online keeps its own list. The window and its state live in
+ inputhdl.cxx beside ScInputHandler, so inputhdl.hxx is unchanged; the view
+ shell asks a local function whether the list is open.
+Author: Wild OS Developers <dev@wildos.io>
+Forwarded: not-needed
+
+--- a/sc/source/ui/app/inputhdl.cxx
++++ b/sc/source/ui/app/inputhdl.cxx
+@@ -55,6 +55,14 @@
+ #include <unotools/charclass.hxx>
+ #include <utility>
+ #include <vcl/help.hxx>
++// For the function list's floating window, a tooltip-like window VCL only
++// offers through its toolkit header.
++#define VCL_INTERNALS
++#include <vcl/toolkit/floatwin.hxx>
++#undef VCL_INTERNALS
++
++#include <algorithm>
++#include <unordered_map>
+ #include <vcl/commandevent.hxx>
+ #include <vcl/cursor.hxx>
+ #include <vcl/settings.hxx>
+@@ -873,6 +881,16 @@
+     pDelayTimer->SetInvokeHandler( LINK( this, ScInputHandler, DelayTimer ) );
+ }
+ 
++namespace
++{
++class ScWildOSFuncList;
++ScWildOSFuncList* lcl_wildosFuncList(const ScInputHandler* pHdl);
++void lcl_wildosHideFuncList(const ScInputHandler* pHdl);
++}
++
++// For ScTabViewShell, which hands it Up, Down and Return while the list shows.
++bool ScWildOSFuncListShown(const ScInputHandler* pHdl) { return lcl_wildosFuncList(pHdl) != nullptr; }
++
+ ScInputHandler::~ScInputHandler()
+ {
+     //  If this is the application InputHandler, the dtor is called after SfxApplication::Main,
+@@ -885,6 +903,8 @@
+ 
+     if ( pInputWin && pInputWin->GetInputHandler() == this )
+         pInputWin->SetInputHandler( nullptr );
++
++    lcl_wildosHideFuncList(this);
+ }
+ 
+ void ScInputHandler::SetRefScale( double fX, double fY )
+@@ -1110,6 +1130,7 @@
+ 
+ void ScInputHandler::HideTip()
+ {
++    lcl_wildosHideFuncList(this);
+     if ( nTipVisible )
+     {
+         pTipVisibleParent->RemoveEventListener( LINK( this, ScInputHandler, ShowHideTipVisibleParentListener ) );
+@@ -1433,6 +1454,158 @@
+ }
+ 
+ namespace {
++
++// Wild OS: matching functions drop down below the cell as a list, as in
++// Excel, with the picked one's description under it, instead of one line of
++// names above the cell. Up and Down move through it, Tab or Enter take the
++// highlighted function. Kept beside ScInputHandler rather than in it so the
++// patch leaves inputhdl.hxx, which much of sc includes, alone.
++class ScWildOSFuncList final : public FloatingWindow
++{
++public:
++    explicit ScWildOSFuncList(vcl::Window* pParent)
++        : FloatingWindow(pParent, WB_SYSTEMWINDOW | WB_TOOLTIPWIN)
++    {
++        SetMouseTransparent(true);
++        // Measured and drawn in the same font.
++        SetFont(GetSettings().GetStyleSettings().GetAppFont());
++    }
++
++    void Set(std::vector<OUString>&& rNames, size_t nSel, const OUString& rDesc)
++    {
++        maNames = std::move(rNames);
++        mnSel = std::min(nSel, maNames.size() - 1);
++        maDesc = rDesc;
++        if (mnSel < mnTop)
++            mnTop = mnSel;
++        else if (mnSel >= mnTop + ROWS)
++            mnTop = mnSel - ROWS + 1;
++        mnTop = std::min(mnTop, maNames.size() > ROWS ? maNames.size() - ROWS : 0);
++        SetOutputSizePixel(CalcSize());
++        Invalidate();
++    }
++
++    const std::vector<OUString>& Names() const { return maNames; }
++
++    virtual void Paint(vcl::RenderContext& rRenderContext, const tools::Rectangle&) override
++    {
++        const StyleSettings& rStyle = rRenderContext.GetSettings().GetStyleSettings();
++        const Size aSize(GetOutputSizePixel());
++        const tools::Long nRow = RowHeight();
++        const tools::Long nPad = Pad();
++        rRenderContext.Push(vcl::PushFlags::LINECOLOR | vcl::PushFlags::FILLCOLOR
++                            | vcl::PushFlags::FONT | vcl::PushFlags::TEXTCOLOR);
++        rRenderContext.SetLineColor(rStyle.GetShadowColor());
++        rRenderContext.SetFillColor(rStyle.GetFieldColor());
++        rRenderContext.DrawRect(tools::Rectangle(Point(0, 0), aSize));
++        rRenderContext.SetLineColor();
++
++        vcl::Font aFont(GetFont());
++        aFont.SetTransparent(true);
++        for (size_t i = mnTop; i < maNames.size() && i < mnTop + ROWS; ++i)
++        {
++            const tools::Rectangle aRow(Point(1, 1 + (i - mnTop) * nRow),
++                                        Size(aSize.Width() - 2, nRow));
++            const bool bSel = i == mnSel;
++            if (bSel)
++            {
++                rRenderContext.SetFillColor(rStyle.GetHighlightColor());
++                rRenderContext.DrawRect(aRow);
++            }
++            aFont.SetWeight(bSel ? WEIGHT_SEMIBOLD : WEIGHT_NORMAL);
++            rRenderContext.SetFont(aFont);
++            rRenderContext.SetTextColor(bSel ? rStyle.GetHighlightTextColor()
++                                             : rStyle.GetFieldTextColor());
++            tools::Rectangle aText(aRow);
++            aText.AdjustLeft(nPad);
++            rRenderContext.DrawText(aText, maNames[i], DrawTextFlags::Left | DrawTextFlags::VCenter
++                                                           | DrawTextFlags::EndEllipsis);
++        }
++        if (!maDesc.isEmpty())
++        {
++            const tools::Long nTop = 1 + std::min(maNames.size(), ROWS) * nRow;
++            rRenderContext.SetFillColor(rStyle.GetShadowColor());
++            rRenderContext.DrawRect(tools::Rectangle(Point(1, nTop), Size(aSize.Width() - 2, 1)));
++            aFont.SetWeight(WEIGHT_NORMAL);
++            rRenderContext.SetFont(aFont);
++            Color aQuiet(rStyle.GetFieldTextColor());
++            aQuiet.Merge(rStyle.GetFieldColor(), 150);
++            rRenderContext.SetTextColor(aQuiet);
++            rRenderContext.DrawText(DescRect(aSize.Width()), maDesc,
++                                    DrawTextFlags::Left | DrawTextFlags::Top
++                                        | DrawTextFlags::MultiLine | DrawTextFlags::WordBreak
++                                        | DrawTextFlags::EndEllipsis);
++        }
++        rRenderContext.Pop();
++    }
++
++private:
++    static constexpr size_t ROWS = 8;
++
++    tools::Long Pad() const { return GetTextHeight() / 2; }
++    tools::Long RowHeight() const { return GetTextHeight() * 3 / 2; }
++
++    tools::Rectangle DescRect(tools::Long nWidth) const
++    {
++        const tools::Long nTop = 2 + std::min(maNames.size(), ROWS) * RowHeight() + Pad() / 2;
++        // Two lines at most, as Excel's one-line tip wraps once at its width.
++        return tools::Rectangle(Point(Pad(), nTop),
++                                Size(nWidth - 2 * Pad(), 2 * GetTextHeight()));
++    }
++
++    Size CalcSize()
++    {
++        tools::Long nWidth = GetTextWidth(u"MMMMMMMMMMMMMMMMMMMMMMMMMMMM"_ustr);
++        for (const OUString& rName : maNames)
++            nWidth = std::max(nWidth, GetTextWidth(rName) + 3 * Pad());
++        tools::Long nHeight = 2 + std::min(maNames.size(), ROWS) * RowHeight();
++        if (!maDesc.isEmpty())
++        {
++            const tools::Rectangle aDesc = GetOutDev()->GetTextRect(
++                DescRect(nWidth), maDesc,
++                DrawTextFlags::Left | DrawTextFlags::Top | DrawTextFlags::MultiLine
++                    | DrawTextFlags::WordBreak | DrawTextFlags::EndEllipsis);
++            nHeight = DescRect(nWidth).Top() + std::min(aDesc.GetHeight(), 2 * GetTextHeight()) + Pad();
++        }
++        return Size(nWidth, nHeight);
++    }
++
++    std::vector<OUString> maNames;
++    size_t mnSel = 0;
++    size_t mnTop = 0;
++    OUString maDesc;
++};
++
++std::unordered_map<const ScInputHandler*, VclPtr<ScWildOSFuncList>>& lcl_wildosFuncLists()
++{
++    static std::unordered_map<const ScInputHandler*, VclPtr<ScWildOSFuncList>> aLists;
++    return aLists;
++}
++
++ScWildOSFuncList* lcl_wildosFuncList(const ScInputHandler* pHdl)
++{
++    auto it = lcl_wildosFuncLists().find(pHdl);
++    return it != lcl_wildosFuncLists().end() && it->second && !it->second->isDisposed()
++           && it->second->IsVisible() ? it->second.get() : nullptr;
++}
++
++void lcl_wildosHideFuncList(const ScInputHandler* pHdl)
++{
++    auto it = lcl_wildosFuncLists().find(pHdl);
++    if (it == lcl_wildosFuncLists().end())
++        return;
++    VclPtr<ScWildOSFuncList> xList = it->second;
++    lcl_wildosFuncLists().erase(it);
++    xList.disposeAndClear();
++}
++
++OUString lcl_wildosFuncName(const OUString& rEntry)
++{
++    if (!rEntry.isEmpty() && rEntry[rEntry.getLength() - 1] == cParenthesesReplacement)
++        return rEntry.copy(0, rEntry.getLength() - 1);
++    return rEntry;
++}
++
+     /// Rid ourselves of unwanted " quoted json characters.
+     OString escapeJSON(const OUString &aStr)
+     {
+@@ -1524,59 +1697,83 @@
+         return;
+     }
+ 
+-    OUStringBuffer aTipStr;
+-    OUString aFuncNameStr;
+-    OUString aDescFuncNameStr;
+-    ::std::vector<OUString>::const_iterator itStr = rFuncStrVec.begin();
+-    sal_Int32 nMaxFindNumber = 3;
+-    sal_Int32 nRemainFindNumber = nMaxFindNumber;
+-    for ( ; itStr != rFuncStrVec.end(); ++itStr )
++    if (rFuncStrVec.empty())
++        return;
++
++    // Up and Down turn the ring of matches so the picked one comes first;
++    // the list itself keeps the order it was shown in. Typing more starts
++    // a new list (ScInputHandler::UseFormulaData hides this one first).
++    std::vector<OUString> aNames;
++    size_t nSel = 0;
++    ScWildOSFuncList* pShown = lcl_wildosFuncList(this);
++    const OUString aFirst = lcl_wildosFuncName(rFuncStrVec.front());
++    if (pShown
++        && std::find(pShown->Names().begin(), pShown->Names().end(), aFirst) != pShown->Names().end())
+     {
+-        const OUString& rFunc = *itStr;
+-        if ( rFunc[rFunc.getLength()-1] == cParenthesesReplacement )
+-        {
+-            aFuncNameStr = rFunc.copy(0, rFunc.getLength()-1);
+-        }
+-        else
+-        {
+-            aFuncNameStr = rFunc;
+-        }
+-        if ( itStr == rFuncStrVec.begin() )
+-        {
+-            aTipStr = "[";
+-            aDescFuncNameStr = aFuncNameStr + "()";
+-        }
+-        else
+-        {
+-            aTipStr.append(", ");
+-        }
+-        aTipStr.append(aFuncNameStr);
+-        if ( itStr == rFuncStrVec.begin() )
+-            aTipStr.append("]");
+-        if ( --nRemainFindNumber <= 0 )
+-            break;
++        aNames = pShown->Names();
++        nSel = std::find(aNames.begin(), aNames.end(), aFirst) - aNames.begin();
+     }
+-    sal_Int32 nRemainNumber = rFuncStrVec.size() - nMaxFindNumber;
+-    if ( nRemainFindNumber == 0 && nRemainNumber > 0 )
++    else
+     {
+-        OUString aMessage( ScResId( STR_FUNCTIONS_FOUND ) );
+-        aMessage = aMessage.replaceFirst("%2", OUString::number(nRemainNumber));
+-        aMessage = aMessage.replaceFirst("%1", aTipStr);
+-        aTipStr = aMessage;
++        for (const OUString& rFunc : rFuncStrVec)
++            aNames.push_back(lcl_wildosFuncName(rFunc));
+     }
++
++    OUString aDesc;
+     FormulaHelper aHelper(ScGlobal::GetStarCalcFunctionMgr());
+     sal_Int32 nNextFStart = 0;
+     const IFunctionDescription* ppFDesc;
+     ::std::vector< OUString > aArgs;
+-    OUString eqPlusFuncName = "=" + aDescFuncNameStr;
++    OUString eqPlusFuncName = "=" + lcl_wildosFuncName(rFuncStrVec.front()) + "()";
+     if ( aHelper.GetNextFunc( eqPlusFuncName, false, nNextFStart, nullptr, &ppFDesc, &aArgs ) )
+     {
+         if ( !ppFDesc->getFunctionName().isEmpty() )
++            aDesc = ppFDesc->getDescription();
++    }
++
++    if (!pShown)
++    {
++        HideTip();
++        HideTipBelow();
++    }
++    EditView* pActiveView = pTopView ? pTopView : pTableView;
++    if (!pActiveView)
++        return;
++    vcl::Window* pParent;
++    Point aPos;
++    if (pInputWin && pInputWin->GetEditView() == pActiveView)
++    {
++        pParent = pInputWin->GetEditWindow();
++        aPos = pInputWin->GetCursorScreenPixelPos(true);
++    }
++    else
++    {
++        pParent = pActiveView->GetWindow();
++        if (vcl::Cursor* pCur = pActiveView->GetCursor())
+         {
+-            aTipStr.append(" : " + ppFDesc->getDescription());
++            Point aLogicPos = pCur->GetPos();
++            aLogicPos.AdjustY(pCur->GetHeight());
++            aPos = pParent->LogicToPixel(aLogicPos);
+         }
++        aPos = pParent->OutputToScreenPixel(aPos);
++    }
++    if (!pParent)
++        return;
++
++    VclPtr<ScWildOSFuncList>& rList = lcl_wildosFuncLists()[this];
++    if (rList && rList->GetParent() != pParent)
++        rList.disposeAndClear();
++    const bool bNew = !rList;
++    if (bNew)
++        rList = VclPtr<ScWildOSFuncList>::Create(pParent);
++    rList->Set(std::move(aNames), nSel, aDesc);
++    if (bNew || !pShown)
++    {
++        // A floating window is placed in its frame's coordinates.
++        vcl::Window* pFrame = pParent->GetWindow(GetWindowType::Frame);
++        rList->SetPosPixel((pFrame ? pFrame : pParent)->ScreenToOutputPixel(aPos + Point(0, 2)));
++        rList->Show(true, ShowFlags::NoActivate);
+     }
+-    ShowTip( aTipStr.makeStringAndClear() );
+ }
+ 
+ void ScInputHandler::UseFormulaData()
+@@ -1616,6 +1813,8 @@
+         // function name is incomplete:
+         // show matching functions name as tip above cell
+         ::std::vector<OUString> aNewVec;
++        if (aText != aAutoSearch)
++            lcl_wildosHideFuncList(this);
+         miAutoPosFormula = pFormulaData->end();
+         miAutoPosFormula = findTextAll(*pFormulaData, miAutoPosFormula, aText, aNewVec, false);
+         if (miAutoPosFormula != pFormulaData->end())
+@@ -3960,6 +4159,26 @@
+         return true;
+     }
+ 
++    if (nModi == 0 && lcl_wildosFuncList(this) && pFormulaData
++        && miAutoPosFormula != pFormulaData->end())
++    {
++        if (nCode == KEY_TAB)
++        {
++            PasteFunctionData();
++            return true;
++        }
++        if (nCode == KEY_UP || nCode == KEY_DOWN)
++        {
++            NextFormulaEntry(nCode == KEY_UP);
++            return true;
++        }
++        if (nCode == KEY_ESCAPE)
++        {
++            HideTip();
++            return true;
++        }
++    }
++
+     if (!bControl && nCode == KEY_TAB)
+     {
+         // Normal TAB moves the cursor right.
+@@ -3994,7 +4213,8 @@
+             {
+                 bDoEnter = true;
+             }
+-            else if (nModi == 0 && nTipVisible && pFormulaData && miAutoPosFormula != pFormulaData->end())
++            else if (nModi == 0 && (nTipVisible || lcl_wildosFuncList(this)) && pFormulaData
++                     && miAutoPosFormula != pFormulaData->end())
+             {
+                 PasteFunctionData();
+                 bUsed = true;
+--- a/sc/source/ui/view/tabvwsh4.cxx
++++ b/sc/source/ui/view/tabvwsh4.cxx
+@@ -1273,6 +1273,9 @@
+     }
+ }
+ 
++// Wild OS: whether the formula autocomplete list shows (inputhdl.cxx).
++bool ScWildOSFuncListShown(const ScInputHandler* pHdl);
++
+ bool ScTabViewShell::TabKeyInput(const KeyEvent& rKEvt)
+ {
+     ScModule* pScMod = ScModule::get();
+@@ -1329,7 +1332,7 @@
+                         // Does the Input Handler also want a simple Return?
+ 
+                         ScInputHandler* pHdl = pScMod->GetInputHdl(this);
+-                        bIsType = pHdl && pHdl->TakesReturn();
++                        bIsType = pHdl && (pHdl->TakesReturn() || ScWildOSFuncListShown(pHdl));
+                     }
+                     break;
+                 case KEY_SPACE:
+@@ -1347,6 +1350,14 @@
+             bIsType = pHdl && pHdl->HasPartialComplete();
+         }
+ 
++        // Wild OS: Up and Down move through the function list while it
++        // shows, rather than pointing at cells.
++        if (!bIsType && nModi == 0 && (nCode == KEY_UP || nCode == KEY_DOWN))
++        {
++            ScInputHandler* pHdl = pScMod->GetInputHdl(this);
++            bIsType = pHdl && ScWildOSFuncListShown(pHdl);
++        }
++
+         if( bIsType )
+             bUsed = pScMod->InputKeyEvent( rKEvt );     // input
+ 
