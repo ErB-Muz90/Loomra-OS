@@ -1,3 +1,11 @@
+wildos-office (0.1.18) trixie; urgency=medium
+
+  * Write, Tables and Slides open in the display language chosen in
+    Settings > Time and language when its LibreOffice language pack is
+    installed, even with a regional format in another language.
+
+ -- Wild OS Developers <dev@wildos.io>  Wed, 16 Dec 2026 09:12:39 +0000
+
 wildos-office (0.1.17) trixie; urgency=medium
 
   * A search in Write, Tables or Slides stops as soon as a newer one

@@ -17,6 +17,7 @@
 #include <vector>
 
 #include "office.h"
+#include "uilanguage.h"
 
 // Opening Write, Tables or Slides again while its start screen is up brings that
 // window forward instead of a second one.
@@ -117,6 +118,7 @@ int main(int argc, char *argv[])
     // Wild OS draws LibreOffice with its KDE look; a session can still
     // choose another.
     setenv("SAL_USE_VCLPLUGIN", "kf6", 0);
+    UiLanguage::follow();
 
     // A file from Files or "Open with", or the launcher's New document.
     // LibreOffice starts without its own splash; on a cold start Wild OS
