@@ -2,6 +2,7 @@ import QtCore
 import QtQuick
 import QtQuick.Controls as QQC
 import QtQuick.Layouts
+import QtQuick.Templates as T
 import WildOS.Mail
 import WildOS.UI as UI
 import "Formats.js" as Formats
@@ -76,7 +77,7 @@ UI.AppWindow {
         section = "calendar";
         sectionFromOutside = false;
         if (key && key.length > 0) {
-            Qt.callLater(() => calendarLoader.item.showEvent(key, day));
+            whenLoaded(calendarLoader, page => page.showEvent(key, day));
         }
     }
     // From main.cpp: People or Tasks from the command line, or a task's
@@ -88,10 +89,29 @@ UI.AppWindow {
             sectionFromOutside = false;
         }
     }
+    property bool preloadPages: false
+    Timer {
+        interval: 2000
+        running: true
+        onTriggered: window.preloadPages = true
+    }
+    // Calendar, People and Tasks are built in the background, so one may
+    // still be on its way when it is first asked for something.
+    function whenLoaded(loader, run) {
+        if (loader.item) {
+            run(loader.item);
+            return;
+        }
+        const ready = () => {
+            loader.loaded.disconnect(ready);
+            run(loader.item);
+        };
+        loader.loaded.connect(ready);
+    }
     // People's and Tasks' accounts are Calendar's.
     function manageAccounts() {
         section = "calendar";
-        Qt.callLater(() => calendarLoader.item.showAccounts());
+        whenLoaded(calendarLoader, page => page.showAccounts());
     }
     // A message from People's recent email or a flagged-email task.
     function showMessage(key) {
@@ -284,6 +304,34 @@ UI.AppWindow {
         // The tab the person left Mail on, opened again next time unless Mail
         // is started for something else (Calendar's launcher, a mailto: link).
         property string section: "mail"
+        // The folder pane and the message list as last dragged.
+        property int folderWidth: 236
+        property int listWidth: 392
+        // The last searches made, newest first, offered under the search box.
+        property var recentSearches: []
+    }
+    readonly property int folderWidth: Math.max(180, Math.min(360, prefs.folderWidth))
+    readonly property int listWidth: Math.max(300, Math.min(640, prefs.listWidth))
+
+    // The gap between two panes, dragged to resize the one before it, as
+    // Outlook's pane edges are. Nothing shows but the cursor.
+    component PaneSplitter: MouseArea {
+        required property int current
+        property int pressedAt: 0
+        property real pressX: 0
+        signal moved(int value)
+        width: 8
+        cursorShape: Qt.SplitHCursor
+        preventStealing: true
+        onPressed: function (mouse) {
+            pressedAt = current;
+            pressX = mapToItem(null, mouse.x, 0).x;
+        }
+        onPositionChanged: function (mouse) {
+            if (pressed) {
+                moved(pressedAt + Math.round(mapToItem(null, mouse.x, 0).x - pressX));
+            }
+        }
     }
     // True while a launcher or a reminder picks the tab. That isn't the
     // person leaving Mail there: opening Calendar from its own icon mustn't
@@ -463,32 +511,187 @@ UI.AppWindow {
 
                 UI.SearchField {
                     id: search
+                    // Which suggestion the arrow keys are on, -1 for none.
+                    property int suggested: -1
+                    // Closed by Escape or a pick until the next keystroke.
+                    property bool suggestionsDismissed: false
+                    readonly property var suggestions: {
+                        if (!activeFocus || window.section !== "mail" || suggestionsDismissed) {
+                            return [];
+                        }
+                        const typed = text.trim().toLowerCase();
+                        const out = [];
+                        for (const recent of prefs.recentSearches) {
+                            const r = String(recent);
+                            if (r.toLowerCase().startsWith(typed) && r.toLowerCase() !== typed) {
+                                out.push({ kind: "recent", text: r, name: r, detail: "" });
+                            }
+                        }
+                        if (typed.length >= 2) {
+                            for (const person of MailEngine.suggestRecipients(typed, 4)) {
+                                if (person.kind !== "group" && person.address) {
+                                    out.push({ kind: "person", text: person.address, name: person.name || person.address, detail: person.address });
+                                }
+                            }
+                        }
+                        return out.slice(0, 8);
+                    }
+                    function remember(words) {
+                        const w = words.trim();
+                        if (w.length === 0) {
+                            return;
+                        }
+                        prefs.recentSearches = [w].concat(prefs.recentSearches.filter(r => String(r).toLowerCase() !== w.toLowerCase())).slice(0, 6);
+                    }
+                    function pick(entry) {
+                        searchTimer.stop();
+                        suggestionsDismissed = true;
+                        text = entry.text;
+                        remember(entry.text);
+                        MailEngine.search(entry.text);
+                    }
+                    onSuggestionsChanged: suggested = -1
+                    onTextEdited: suggestionsDismissed = false
+                    onActiveFocusChanged: suggestionsDismissed = false
+                    escapeClearsFirst: !searchSuggestions.visible
+                    onDownPressed: if (suggestions.length > 0) suggested = Math.min(suggested + 1, suggestions.length - 1)
+                    Keys.onUpPressed: if (suggested >= 0) suggested -= 1
+
                     anchors.centerIn: parent
-                    width: Math.min(520, parent.width - 160)
+                    // Wider while in use, as Outlook's box grows when clicked.
+                    width: activeFocus ? Math.min(640, parent.width - 160) : Math.min(520, parent.width - 160)
+                    Behavior on width {
+                        NumberAnimation { duration: UI.Style.motionNormal; easing: UI.Style.easeOut }
+                    }
                     height: 32
+                    // Fluent's focus: a 2 px accent line along the foot
+                    // rather than the whole edge lighting up.
+                    background: Rectangle {
+                        radius: UI.Style.radiusSm
+                        color: UI.Style.surfaceSunken
+                        border.width: 1
+                        border.color: UI.Style.borderField
+                        clip: true
+                        Rectangle {
+                            anchors.left: parent.left
+                            anchors.right: parent.right
+                            anchors.bottom: parent.bottom
+                            height: 2
+                            color: UI.Style.accent
+                            opacity: search.editingNow ? 1 : 0
+                            Behavior on opacity {
+                                NumberAnimation { duration: UI.Style.motionFast; easing: UI.Style.easeOut }
+                            }
+                        }
+                    }
+
+                    ComposePopup {
+                        id: searchSuggestions
+                        y: search.height + 4
+                        width: search.width
+                        visible: search.suggestions.length > 0
+                        closePolicy: T.Popup.NoAutoClose
+
+                        contentItem: ListView {
+                            implicitHeight: count * 40
+                            interactive: false
+                            clip: true
+                            model: search.suggestions
+                            currentIndex: search.suggested
+
+                            delegate: Item {
+                                id: suggestion
+                                required property var modelData
+                                required property int index
+                                readonly property bool lit: search.suggested === index
+                                width: ListView.view.width
+                                height: 40
+
+                                Rectangle {
+                                    anchors.fill: parent
+                                    radius: UI.Style.radiusMenuRow
+                                    color: suggestionMouse.pressed ? UI.Style.surfacePressed : suggestion.lit || suggestionMouse.containsMouse ? UI.Style.surfaceSelected : "transparent"
+                                }
+                                MailIcon {
+                                    visible: suggestion.modelData.kind === "recent"
+                                    x: 14
+                                    anchors.verticalCenter: parent.verticalCenter
+                                    name: "clock"
+                                    size: 16
+                                    color: UI.Style.iconMuted
+                                }
+                                SenderBadge {
+                                    visible: suggestion.modelData.kind === "person"
+                                    x: 8
+                                    anchors.verticalCenter: parent.verticalCenter
+                                    size: 28
+                                    initials: Apps.initialsOf(suggestion.modelData.name)
+                                    colourIndex: Apps.colourOf(suggestion.modelData.detail)
+                                }
+                                Column {
+                                    x: 8 + 28 + 10
+                                    width: parent.width - x - 10
+                                    anchors.verticalCenter: parent.verticalCenter
+                                    UI.Label {
+                                        width: parent.width
+                                        text: suggestion.modelData.name
+                                        size: 13
+                                        elide: Text.ElideRight
+                                    }
+                                    UI.Label {
+                                        visible: suggestion.modelData.detail.length > 0 && suggestion.modelData.detail !== suggestion.modelData.name
+                                        width: parent.width
+                                        text: suggestion.modelData.detail
+                                        size: 12
+                                        color: UI.Style.inkMuted
+                                        elide: Text.ElideRight
+                                    }
+                                }
+                                MouseArea {
+                                    id: suggestionMouse
+                                    anchors.fill: parent
+                                    hoverEnabled: true
+                                    onClicked: search.pick(suggestion.modelData)
+                                }
+                            }
+                        }
+                    }
+
                     placeholderText: window.section === "calendar" ? qsTr("Search events") : window.section === "people" ? qsTr("Search people")
                         : window.section === "tasks" ? qsTr("Search tasks") : qsTr("Search mail and people")
                     onTextChanged: searchTimer.restart()
                     onEscapePressed: {
+                        if (searchSuggestions.visible) {
+                            suggestionsDismissed = true;
+                            return;
+                        }
                         text = "";
                         if (window.section === "calendar") {
-                            calendarLoader.item.clearSearch();
+                            whenLoaded(calendarLoader, page => page.clearSearch());
                         } else if (window.section === "people") {
-                            peopleLoader.item.clearSearch();
+                            whenLoaded(peopleLoader, page => page.clearSearch());
                         } else if (window.section === "tasks") {
-                            tasksLoader.item.clearSearch();
+                            whenLoaded(tasksLoader, page => page.clearSearch());
                         } else {
                             MailEngine.clearSearch();
                         }
                     }
                     onAccepted: {
+                        if (suggested >= 0 && suggested < suggestions.length) {
+                            pick(suggestions[suggested]);
+                            return;
+                        }
                         searchTimer.stop();
+                        if (window.section === "mail") {
+                            suggestionsDismissed = true;
+                            remember(text);
+                        }
                         if (window.section === "calendar") {
-                            calendarLoader.item.search(text);
+                            whenLoaded(calendarLoader, page => page.search(text));
                         } else if (window.section === "people") {
-                            peopleLoader.item.search(text);
+                            whenLoaded(peopleLoader, page => page.search(text));
                         } else if (window.section === "tasks") {
-                            tasksLoader.item.search(text);
+                            whenLoaded(tasksLoader, page => page.search(text));
                         } else {
                             MailEngine.search(text);
                         }
@@ -499,11 +702,11 @@ UI.AppWindow {
                     interval: 300
                     onTriggered: {
                         if (window.section === "calendar") {
-                            calendarLoader.item.search(search.text);
+                            whenLoaded(calendarLoader, page => page.search(search.text));
                         } else if (window.section === "people") {
-                            peopleLoader.item.search(search.text);
+                            whenLoaded(peopleLoader, page => page.search(search.text));
                         } else if (window.section === "tasks") {
-                            tasksLoader.item.search(search.text);
+                            whenLoaded(tasksLoader, page => page.search(search.text));
                         } else if (search.text.trim().length > 0) {
                             MailEngine.search(search.text);
                         } else {
@@ -519,7 +722,7 @@ UI.AppWindow {
                     tip: qsTr("Settings")
                     onClicked: {
                         if (window.section === "calendar") {
-                            calendarLoader.item.toggleSettings();
+                            whenLoaded(calendarLoader, page => page.toggleSettings());
                             return;
                         }
                         if (window.section === "people" || window.section === "tasks") {
@@ -617,11 +820,23 @@ UI.AppWindow {
                 }
             }
 
-            // Calendar, made the first time its tab is chosen.
+            // Calendar, People and Tasks are built in the background soon
+            // after Mail opens, so the first click on their tabs doesn't wait.
             Loader {
                 id: calendarLoader
-                active: window.section === "calendar" || item !== null
+                active: window.section === "calendar" || item !== null || window.preloadPages
+                asynchronous: true
                 visible: window.section === "calendar"
+                onVisibleChanged: if (visible) calendarIn.restart()
+                NumberAnimation {
+                    id: calendarIn
+                    target: calendarLoader
+                    property: "opacity"
+                    from: 0
+                    to: 1
+                    duration: UI.Style.motionFast
+                    easing: UI.Style.easeOut
+                }
                 Layout.fillWidth: true
                 Layout.fillHeight: true
                 sourceComponent: CalendarPage {
@@ -632,11 +847,21 @@ UI.AppWindow {
                 }
             }
 
-            // People and Tasks, made the first time their tabs are chosen.
             Loader {
                 id: peopleLoader
-                active: window.section === "people" || item !== null
+                active: window.section === "people" || item !== null || window.preloadPages
+                asynchronous: true
                 visible: window.section === "people"
+                onVisibleChanged: if (visible) peopleIn.restart()
+                NumberAnimation {
+                    id: peopleIn
+                    target: peopleLoader
+                    property: "opacity"
+                    from: 0
+                    to: 1
+                    duration: UI.Style.motionFast
+                    easing: UI.Style.easeOut
+                }
                 Layout.fillWidth: true
                 Layout.fillHeight: true
                 sourceComponent: PeoplePage {
@@ -654,7 +879,7 @@ UI.AppWindow {
                     }
                     onNewEventWith: function (address) {
                         window.section = "calendar";
-                        Qt.callLater(() => calendarLoader.item.newEvent(address ? { attendees: [address] } : {}));
+                        whenLoaded(calendarLoader, page => page.newEvent(address ? { attendees: [address] } : {}));
                     }
                     onOpenMessage: function (key) {
                         window.showMessage(key);
@@ -669,8 +894,19 @@ UI.AppWindow {
             }
             Loader {
                 id: tasksLoader
-                active: window.section === "tasks" || item !== null
+                active: window.section === "tasks" || item !== null || window.preloadPages
+                asynchronous: true
                 visible: window.section === "tasks"
+                onVisibleChanged: if (visible) tasksIn.restart()
+                NumberAnimation {
+                    id: tasksIn
+                    target: tasksLoader
+                    property: "opacity"
+                    from: 0
+                    to: 1
+                    duration: UI.Style.motionFast
+                    easing: UI.Style.easeOut
+                }
                 Layout.fillWidth: true
                 Layout.fillHeight: true
                 sourceComponent: TasksPage {
@@ -698,54 +934,70 @@ UI.AppWindow {
                     // Nothing on the ribbon works without an account.
                     visible: !window.showSettings && MailEngine.hasAccounts
 
-                    Row {
-                        id: tabs
-                        property string current: "home"
-                        leftPadding: 4
-                        spacing: 22
+                    Item {
+                        implicitWidth: tabs.implicitWidth
+                        implicitHeight: tabs.implicitHeight
 
-                        CommandButton {
-                            visible: window.narrow
-                            anchors.verticalCenter: parent.verticalCenter
-                            iconOnly: true
-                            iconName: "list"
-                            tip: window.foldersOpen ? qsTr("Hide the folder pane") : qsTr("Show the folder pane")
-                            onClicked: window.foldersOpen = !window.foldersOpen
+                        Row {
+                            id: tabs
+                            property string current: "home"
+                            property Item activeTab: null
+                            leftPadding: 4
+                            spacing: 22
+
+                            CommandButton {
+                                visible: window.narrow
+                                anchors.verticalCenter: parent.verticalCenter
+                                iconOnly: true
+                                iconName: "list"
+                                tip: window.foldersOpen ? qsTr("Hide the folder pane") : qsTr("Show the folder pane")
+                                onClicked: window.foldersOpen = !window.foldersOpen
+                            }
+
+                            Repeater {
+                                model: window.composing ? [{ id: "message", name: qsTr("Message") }]
+                                    : [{ id: "home", name: qsTr("Home") }, { id: "view", name: qsTr("View") }, { id: "help", name: qsTr("Help") }]
+                                delegate: Item {
+                                    id: tab
+                                    required property var modelData
+                                    readonly property bool active: window.composing || tabs.current === modelData.id
+                                    width: tabLabel.implicitWidth + 4
+                                    height: 36
+                                    onActiveChanged: if (active) tabs.activeTab = tab
+                                    Component.onCompleted: if (active) tabs.activeTab = tab
+
+                                    UI.Label {
+                                        id: tabLabel
+                                        anchors.centerIn: parent
+                                        text: tab.modelData.name
+                                        size: 13
+                                        font.weight: tab.active ? UI.Style.weightSemiBold : UI.Style.weightRegular
+                                        color: tab.active ? UI.Style.ink : UI.Style.inkMuted
+                                    }
+                                    MouseArea {
+                                        anchors.fill: parent
+                                        cursorShape: Qt.PointingHandCursor
+                                        onClicked: tabs.current = tab.modelData.id
+                                    }
+                                }
+                            }
                         }
 
-                        Repeater {
-                            model: window.composing ? [{ id: "message", name: qsTr("Message") }]
-                                : [{ id: "home", name: qsTr("Home") }, { id: "view", name: qsTr("View") }, { id: "help", name: qsTr("Help") }]
-                            delegate: Item {
-                                id: tab
-                                required property var modelData
-                                readonly property bool active: window.composing || tabs.current === modelData.id
-                                width: tabLabel.implicitWidth + 4
-                                height: 36
-
-                                UI.Label {
-                                    id: tabLabel
-                                    anchors.centerIn: parent
-                                    text: tab.modelData.name
-                                    size: 13
-                                    font.weight: tab.active ? UI.Style.weightSemiBold : UI.Style.weightRegular
-                                    color: tab.active ? UI.Style.ink : UI.Style.inkMuted
-                                }
-                                Rectangle {
-                                    visible: tab.active
-                                    anchors.left: parent.left
-                                    anchors.right: parent.right
-                                    anchors.bottom: parent.bottom
-                                    anchors.bottomMargin: 4
-                                    height: 2
-                                    radius: 1
-                                    color: UI.Style.accent
-                                }
-                                MouseArea {
-                                    anchors.fill: parent
-                                    cursorShape: Qt.PointingHandCursor
-                                    onClicked: tabs.current = tab.modelData.id
-                                }
+                        // One underline that slides to the tab picked, as
+                        // Fluent's tab list does.
+                        Rectangle {
+                            visible: tabs.activeTab !== null
+                            x: tabs.activeTab ? tabs.x + tabs.activeTab.x : 0
+                            width: tabs.activeTab ? tabs.activeTab.width : 0
+                            y: tabs.y + 36 - 4 - height
+                            height: 2
+                            radius: 1
+                            color: UI.Style.accent
+                            Behavior on x {
+                                NumberAnimation { duration: UI.Style.motionNormal; easing: UI.Style.easeOut }
+                            }
+                            Behavior on width {
+                                NumberAnimation { duration: UI.Style.motionNormal; easing: UI.Style.easeOut }
                             }
                         }
                     }
@@ -1021,7 +1273,7 @@ UI.AppWindow {
                     spacing: window.narrow ? 0 : 10
 
                     Item {
-                        Layout.preferredWidth: window.narrow ? 0 : 236
+                        Layout.preferredWidth: window.narrow ? 0 : window.folderWidth
                         Layout.fillHeight: true
                         visible: MailEngine.hasAccounts && !window.showSettings && (!window.narrow || window.foldersOpen)
                         z: 2
@@ -1045,8 +1297,18 @@ UI.AppWindow {
                             onClicked: window.foldersOpen = false
                         }
 
+                        PaneSplitter {
+                            visible: !window.narrow
+                            x: parent.width + 1
+                            height: parent.height
+                            current: parent.width
+                            onMoved: function (value) {
+                                prefs.folderWidth = Math.max(180, Math.min(360, value));
+                            }
+                        }
+
                         FolderPane {
-                            width: 236
+                            width: window.narrow ? 236 : window.folderWidth
                             height: parent.height
                             onAddAccount: addAccount.open()
                             onCreateFolder: function (accountId) {
@@ -1081,9 +1343,10 @@ UI.AppWindow {
                         rowSpacing: 10
                         columnSpacing: 10
 
-                        MessageList {
-                            id: messageList
-                            Layout.preferredWidth: mailArea.single || mailArea.stacked || (prefs.readingPane === "off" && !window.composing) ? -1 : 392
+                        Item {
+                            readonly property bool sideBySide: !mailArea.single && !mailArea.stacked && !(prefs.readingPane === "off" && !window.composing)
+                            // The message keeps room beside it however wide the list was left.
+                            Layout.preferredWidth: sideBySide ? Math.min(window.listWidth, Math.max(300, mailArea.width - 340)) : -1
                             Layout.fillWidth: mailArea.single || mailArea.stacked || (prefs.readingPane === "off" && !window.composing && !MailEngine.selected)
                             // At the bottom the list keeps two fifths of the height.
                             Layout.preferredHeight: mailArea.stacked ? mailArea.height * 0.4 : -1
@@ -1091,17 +1354,34 @@ UI.AppWindow {
                             visible: MailEngine.hasAccounts && !window.showSettings
                                 && (mailArea.single ? !window.readingOpen && !window.composeShown
                                     : !(prefs.readingPane === "off" && MailEngine.selected && !window.composing))
-                            onPicked: function (key) {
-                                window.picked(key);
-                                if (mailArea.single) {
-                                    window.readingOpen = true;
+
+                            MessageList {
+                                id: messageList
+                                anchors.fill: parent
+                                onPicked: function (key) {
+                                    window.picked(key);
+                                    if (mailArea.single) {
+                                        window.readingOpen = true;
+                                    }
+                                }
+                                onContextMenu: function (key, x, y) {
+                                    messageMenu.popup();
+                                }
+                                onOpenMessage: function (key) {
+                                    window.openMessage(key);
                                 }
                             }
-                            onContextMenu: function (key, x, y) {
-                                messageMenu.popup();
-                            }
-                            onOpenMessage: function (key) {
-                                window.openMessage(key);
+
+                            // Long subjects need not be cut at one width: the
+                            // list's edge drags, as Outlook's does.
+                            PaneSplitter {
+                                visible: parent.sideBySide
+                                x: parent.width + 1
+                                height: parent.height
+                                current: parent.width
+                                onMoved: function (value) {
+                                    prefs.listWidth = Math.max(300, Math.min(640, value));
+                                }
                             }
                         }
 
@@ -1273,7 +1553,7 @@ UI.AppWindow {
         const notes = qsTr("From: %1").arg(info.from) + "\n" + qsTr("Subject: %1").arg(subject) + "\n\n" + body;
         if (app === "calendar") {
             window.section = "calendar";
-            Qt.callLater(() => calendarLoader.item.newEvent({ title: subject, notes: notes }));
+            whenLoaded(calendarLoader, page => page.newEvent({ title: subject, notes: notes }));
         } else {
             pendingTaskNotes = notes;
             TasksEngine.addTask(subject, "all", {});
