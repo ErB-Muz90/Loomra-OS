@@ -798,3 +798,39 @@ sd/res/presenterscreen-WildOSEnd.png@18       lucide/x              presenter-en
 WildOSOffice.ReadAloud.Toggle  lucide/speech
 WildOSOffice.ReadAloud.Start   lucide/speech
 WildOSOffice.ReadAloud.Halt    lucide/square
+
+# Slides' and Draw's own names for commands drawn above, as their menus and
+# the ribbon's tabs use them
+Forward                     lucide/layers-arrow-up
+Backward                    lucide/layers-arrow-down
+BeforeObject                lucide/layers-arrow-up
+BehindObject                lucide/layers-arrow-down
+MirrorVert                  lucide/flip-vertical-2
+MirrorHorz                  lucide/flip-horizontal-2
+StartPara                   align-left
+EndPara                     align-right
+DistributeSelection         lucide/align-horizontal-distribute-center
+InsertMath                  lucide/square-radical fg
+TableDesign                 lucide/wand-sparkles fg
+InsertHyperlink             lucide/link
+IndexesMenu                 lucide/table-of-contents fg
+Dismantle                   lucide/ungroup
+Break                       lucide/ungroup
+ModifyPage                  lucide/layout-panel-left
+InsertMasterPage            lucide/square-plus
+DeleteMasterPage            lucide/trash-2
+RenameMasterPage            lucide/pencil-line
+DeleteSlide                 lucide/trash-2
+FirstSlide                  lucide/arrow-up-to-line
+PreviousSlide               lucide/chevron-up
+NextSlide                   lucide/chevron-down
+LastSlide                   lucide/arrow-down-to-line
+MoveSlideFirst              lucide/arrow-up-to-line
+MoveSlideUp                 lucide/chevron-up
+MoveSlideDown               lucide/chevron-down
+MoveSlideLast               lucide/arrow-down-to-line
+
+# Side panes the ribbon opens in place of LibreOffice's dialogs
+SidebarDeck.SwManageChangesDeck lucide/list-checks fg
+SidebarDeck.ScFunctionsDeck     function            fg
+SidebarDeck.ShapesDeck          lucide/shapes       fg

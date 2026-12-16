@@ -347,6 +347,7 @@
       <node oor:name=".uno:SidebarDeck.ScFunctionsDeck">
         <prop oor:name="Label"><value xml:lang="en-US">Functions</value><value xml:lang="en-GB">Functions</value></prop>
         <prop oor:name="ContextLabel"><value xml:lang="en-US">Open the Functions Deck</value></prop>
+        <prop oor:name="Properties"><value>1</value></prop>
       </node>
       <node oor:name=".uno:ToggleFormula">
         <prop oor:name="Label"><value xml:lang="en-US">Show formulas</value><value xml:lang="en-GB">Show formulas</value></prop>

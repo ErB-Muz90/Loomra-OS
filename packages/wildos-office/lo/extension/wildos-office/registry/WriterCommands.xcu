@@ -271,6 +271,7 @@
       <node oor:name=".uno:SidebarDeck.SwManageChangesDeck">
         <prop oor:name="Label"><value xml:lang="en-US">Manage changes</value><value xml:lang="en-GB">Manage changes</value></prop>
         <prop oor:name="ContextLabel"><value xml:lang="en-US">Open the Manage Changes Deck</value></prop>
+        <prop oor:name="Properties"><value>1</value></prop>
       </node>
       <node oor:name=".uno:TableCellBackgroundColor">
         <prop oor:name="Label"><value xml:lang="en-US">Shading</value><value xml:lang="en-GB">Shading</value></prop>

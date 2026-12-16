@@ -277,6 +277,7 @@
       <node oor:name=".uno:SidebarDeck.ShapesDeck">
         <prop oor:name="Label"><value xml:lang="en-US">More shapes</value><value xml:lang="en-GB">More shapes</value></prop>
         <prop oor:name="ContextLabel"><value xml:lang="en-US">Open the Shapes Deck</value></prop>
+        <prop oor:name="Properties"><value>1</value></prop>
       </node>
       <node oor:name=".uno:TableDialog">
         <prop oor:name="Label"><value xml:lang="en-US">Properties</value><value xml:lang="en-GB">Properties</value></prop>
