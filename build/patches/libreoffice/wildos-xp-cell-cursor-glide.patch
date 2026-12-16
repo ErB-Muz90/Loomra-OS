@@ -1,0 +1,191 @@
+Description: Tables' cell cursor glides from cell to cell
+ Excel's cell cursor slides to the next cell in about 90 ms instead of
+ jumping there. The grid window now keeps where it last drew its cursor and,
+ when the cursor moves to another cell on the same sheet at the same zoom,
+ eases the overlay from there to the new cell (ease out, 90 ms) on an 8 ms
+ timer. Scrolling, a new sheet, a new zoom or the first time the cursor shows
+ place it straight away. The fill handle hides while the cursor is on its
+ way. Nothing glides when animations are off (Plasma's animation speed at
+ instant, or Accessibility's "Allow other animations").
+ The state lives beside ScGridWindow in gridwin.cxx so gridwin.hxx, which most
+ of sc includes, is untouched.
+Author: Wild OS Developers <dev@wildos.io>
+Forwarded: not-needed
+
+--- a/sc/source/ui/view/gridwin.cxx
++++ b/sc/source/ui/view/gridwin.cxx
+@@ -141,6 +141,10 @@
+ #include <svx/sdrpagewindow.hxx>
+ #include <svx/sdr/overlay/overlaymanager.hxx>
+ #include <vcl/svapp.hxx>
++#include <vcl/timer.hxx>
++#include <tools/time.hxx>
++#include <cmath>
++#include <map>
+ #include <vcl/uitest/logger.hxx>
+ #include <vcl/uitest/eventdescription.hxx>
+ #include <svx/sdr/overlay/overlayselection.hxx>
+@@ -453,6 +457,8 @@
+     disposeOnce();
+ }
+ 
++static void ScForgetCursorGlide(const ScGridWindow* pWin);
++
+ void ScGridWindow::dispose()
+ {
+     maShowPageBreaksTimer.Stop();
+@@ -469,6 +475,8 @@
+         mpSpellCheckCxt->reset();
+     mpSpellCheckCxt.reset();
+ 
++    ScForgetCursorGlide(this);
++
+     vcl::Window::dispose();
+ }
+ 
+@@ -6684,8 +6692,126 @@
+         pViewShell->libreOfficeKitViewCallback(LOK_CALLBACK_CELL_AUTO_FILL_AREA, sRectangleString);
+ }
+ 
++// The cell cursor glides to a new cell the way Excel's does, instead of
++// jumping. Each grid window keeps where its cursor was last drawn; a move to
++// another cell eases from there to the new cell over a short time, redrawing
++// the overlay on a timer. Kept here rather than in ScGridWindow so the patch
++// does not touch gridwin.hxx, which most of sc includes.
++class ScCursorGlide
++{
++public:
++    explicit ScCursorGlide(ScGridWindow& rWin)
++        : mrWin(rWin)
++        , maTimer("ScCursorGlide")
++    {
++        maTimer.SetTimeout(8);
++        maTimer.SetInvokeHandler(LINK(this, ScCursorGlide, Tick));
++    }
++    ~ScCursorGlide() { maTimer.Stop(); }
++
++    tools::Rectangle Place(const tools::Rectangle& rTarget, SCCOL nCol, SCROW nRow, SCTAB nTab,
++                           double fZoom)
++    {
++        const bool bSameView = !maShown.IsEmpty() && nTab == mnTab && fZoom == mfZoom;
++        const bool bNewCell = nCol != mnCol || nRow != mnRow;
++        mnCol = nCol;
++        mnRow = nRow;
++        mnTab = nTab;
++        mfZoom = fZoom;
++        if (rTarget != maTo)
++        {
++            if (bSameView && bNewCell && rTarget != maShown && MiscSettings::IsAnimatedOthersAllowed())
++            {
++                maFrom = maShown;
++                mnStart = tools::Time::GetSystemTicks();
++                maTimer.Start();
++            }
++            else
++            {
++                maFrom = rTarget;
++                maTimer.Stop();
++            }
++            maTo = rTarget;
++        }
++        maShown = Current();
++        if (maShown == maTo && maTimer.IsActive())
++        {
++            maTimer.Stop();
++            mbLanded = true;
++        }
++        return maShown;
++    }
++
++    bool IsGliding() const { return maTimer.IsActive(); }
++
++private:
++    static constexpr sal_uInt64 GLIDE_MS = 90;
++
++    tools::Rectangle Current() const
++    {
++        if (maFrom == maTo)
++            return maTo;
++        const sal_uInt64 nElapsed = tools::Time::GetSystemTicks() - mnStart;
++        if (nElapsed >= GLIDE_MS)
++            return maTo;
++        // Ease out (cubic): quick to leave, soft to land.
++        const double t = 1.0 - double(nElapsed) / GLIDE_MS;
++        const double f = 1.0 - t * t * t;
++        auto mix = [f](tools::Long a, tools::Long b) { return a + tools::Long(std::lround((b - a) * f)); };
++        return tools::Rectangle(Point(mix(maFrom.Left(), maTo.Left()), mix(maFrom.Top(), maTo.Top())),
++                                Size(mix(maFrom.GetWidth(), maTo.GetWidth()),
++                                     mix(maFrom.GetHeight(), maTo.GetHeight())));
++    }
++
++    DECL_LINK(Tick, Timer*, void);
++
++    ScGridWindow& mrWin;
++    AutoTimer maTimer;
++    tools::Rectangle maShown, maFrom, maTo;
++    sal_uInt64 mnStart = 0;
++    SCCOL mnCol = -1;
++    SCROW mnRow = -1;
++    SCTAB mnTab = -1;
++    double mfZoom = 0.0;
++    bool mbLanded = false;
++};
++
++IMPL_LINK_NOARG(ScCursorGlide, Tick, Timer*, void)
++{
++    mbLanded = false;
++    mrWin.UpdateCursorOverlay();
++    // The fill handle stays hidden while the cursor is on its way.
++    if (mbLanded)
++        mrWin.UpdateAutoFillOverlay();
++}
++
++std::map<const ScGridWindow*, std::unique_ptr<ScCursorGlide>>& lcl_CursorGlides()
++{
++    static std::map<const ScGridWindow*, std::unique_ptr<ScCursorGlide>> aGlides;
++    return aGlides;
++}
++
++ScCursorGlide& lcl_CursorGlide(ScGridWindow& rWin)
++{
++    auto& rGlide = lcl_CursorGlides()[&rWin];
++    if (!rGlide)
++        rGlide.reset(new ScCursorGlide(rWin));
++    return *rGlide;
++}
++
+ } //end anonymous namespace
+ 
++static void ScForgetCursorGlide(const ScGridWindow* pWin)
++{
++    lcl_CursorGlides().erase(pWin);
++}
++
++static bool ScCursorGliding(const ScGridWindow* pWin)
++{
++    auto it = lcl_CursorGlides().find(pWin);
++    return it != lcl_CursorGlides().end() && it->second->IsGliding();
++}
++
+ void ScGridWindow::UpdateCursorOverlay()
+ {
+     ScDocument& rDoc = mrViewData.GetDocument();
+@@ -6785,6 +6911,8 @@
+ 
+             // show the cursor as 4 (thin) rectangles
+             tools::Rectangle aRect(aScrPos, Size(nSizeXPix, nSizeYPix));
++            if (!comphelper::LibreOfficeKit::isActive())
++                aRect = lcl_CursorGlide(*this).Place(aRect, nX, nY, nTab, double(mrViewData.GetZoomX()));
+ 
+             float fScaleFactor = GetDPIScaleFactor();
+ 
+@@ -7249,6 +7377,9 @@
+         return;
+     }
+ 
++    if (nX == mrViewData.GetCurX() && nY == mrViewData.GetCurY() && ScCursorGliding(this))
++        return;
++
+     mpOOAutoFill = DrawFillMarker(nX, nY, mpAutoFillRect, false);
+ }
+ 
