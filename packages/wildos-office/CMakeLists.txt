@@ -109,6 +109,9 @@ install(FILES launchers/libreoffice-writer.desktop launchers/libreoffice-calc.de
 install(FILES data/org.wildos.write.metainfo.xml data/org.wildos.tables.metainfo.xml data/org.wildos.slides.metainfo.xml
     DESTINATION ${CMAKE_INSTALL_DATADIR}/metainfo)
 install(FILES environment.d/70-wildos-office.conf DESTINATION ${CMAKE_INSTALL_PREFIX}/lib/environment.d)
+# Stand-ins for Aptos, Segoe UI, Consolas and Calibri Light, linked into
+# /etc/fonts/conf.d by debian/wildos-office.links.
+install(FILES fontconfig/30-wildos-office-aliases.conf DESTINATION ${CMAKE_INSTALL_DATADIR}/fontconfig/conf.avail)
 
 # Translations: i18n/<package>_<lang>.ts, compiled to .qm and loaded by
 # WildOS.UI for the language chosen in Settings.

@@ -23,6 +23,9 @@ Depends:
  libreoffice-l10n-en-gb,
  fonts-crosextra-carlito,
  fonts-crosextra-caladea,
+# Stand-ins for Segoe UI and Consolas (fontconfig/30-wildos-office-aliases.conf).
+ fonts-noto-core,
+ fonts-cascadia-code,
  hunspell-en-gb,
  hunspell-en-us,
  wildos-ui (>= 0.1.28),
