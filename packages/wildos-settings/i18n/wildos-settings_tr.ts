@@ -12090,10 +12090,6 @@
             <translation>Depolama</translation>
         </message>
         <message>
-            <source>Disk space and the Recycle Bin</source>
-            <translation>Disk alanı ve Geri Dönüşüm Kutusu</translation>
-        </message>
-        <message>
             <source>Free up space</source>
             <translation>Yer aç</translation>
         </message>
@@ -12720,6 +12716,10 @@
         <message>
             <source>This computer, your files and the Recycle Bin on the desktop</source>
             <translation>Masaüstündeki Bu bilgisayar, dosyalarınız ve Geri Dönüşüm Kutusu</translation>
+        </message>
+        <message>
+            <source>What is using space on each drive</source>
+            <translation>Her sürücüde alanı ne kullanıyor</translation>
         </message>
     </context>
     <context>
@@ -19590,15 +19590,216 @@
         </message>
     </context>
     <context>
-        <name>StoragePage</name>
+        <name>StorageCategories</name>
+        <message>
+            <source>Looking at what is using space</source>
+            <translation>Alanı neyin kullandığına bakılıyor</translation>
+        </message>
+        <message>
+            <source>Not counted</source>
+            <translation>Sayılmadı</translation>
+        </message>
+        <message>
+            <source>Show fewer categories</source>
+            <translation>Daha az kategori göster</translation>
+        </message>
+        <message>
+            <source>Show more categories</source>
+            <translation>Daha fazla kategori göster</translation>
+        </message>
+    </context>
+    <context>
+        <name>StorageCategoryView</name>
+        <message>
+            <source>Not counted</source>
+            <translation>Sayılmadı</translation>
+        </message>
+        <message>
+            <source>%1 of the %2 used on this drive</source>
+            <translation>Bu sürücüde kullanılan %2 alanın %1 kadarı</translation>
+        </message>
+        <message>
+            <source>Open in Files</source>
+            <translation>Dosyalar'da aç</translation>
+        </message>
+        <message>
+            <source>Biggest folders and files that fit no other category</source>
+            <translation>Başka hiçbir kategoriye uymayan en büyük klasörler ve dosyalar</translation>
+        </message>
+        <message>
+            <source>Biggest folders and files</source>
+            <translation>En büyük klasörler ve dosyalar</translation>
+        </message>
+        <message>
+            <source>This folder is empty</source>
+            <translation>Bu klasör boş</translation>
+        </message>
+        <message>
+            <source>Nothing here could be looked at</source>
+            <translation>Burada hiçbir şeye bakılamadı</translation>
+        </message>
+        <message>
+            <source>Files Wild OS can't look into</source>
+            <translation>Wild OS'in içine bakamadığı dosyalar</translation>
+        </message>
+        <message>
+            <source>System files only an administrator can read, restore points and other people's files</source>
+            <translation>Yalnızca bir yöneticinin okuyabildiği sistem dosyaları, geri yükleme noktaları ve diğer kişilerin dosyaları</translation>
+        </message>
+        <message>
+            <source>Folders only an administrator can read</source>
+            <translation>Yalnızca bir yöneticinin okuyabildiği klasörler</translation>
+        </message>
+        <message>
+            <source>Only its owner can open this folder, so it is not counted. Its space is part of Other.</source>
+            <translation>Bu klasörü yalnızca sahibi açabilir, bu yüzden sayılmadı. Kapladığı alan Diğer'in parçası.</translation>
+        </message>
+        <message>
+            <source>%1 packages, Wild OS itself included</source>
+            <translation>%1 paket, Wild OS'in kendisi dahil</translation>
+        </message>
+        <message>
+            <source>Installed apps</source>
+            <translation>Yüklü uygulamalar</translation>
+        </message>
+        <message>
+            <source>Uninstall apps you no longer use</source>
+            <translation>Artık kullanmadığınız uygulamaları kaldırın</translation>
+        </message>
+        <message>
+            <source>Biggest Flatpak apps</source>
+            <translation>En büyük Flatpak uygulamaları</translation>
+        </message>
+        <message>
+            <source>Steam games</source>
+            <translation>Steam oyunları</translation>
+        </message>
+        <message>
+            <source>Biggest packages</source>
+            <translation>En büyük paketler</translation>
+        </message>
+        <message>
+            <source>App caches</source>
+            <translation>Uygulama önbellekleri</translation>
+        </message>
+        <message>
+            <source>Files apps keep to start faster. They are made again when needed.</source>
+            <translation>Uygulamaların daha hızlı başlamak için tuttuğu dosyalar. Gerektiğinde yeniden oluşturulurlar.</translation>
+        </message>
+        <message>
+            <source>Recycle Bin</source>
+            <translation>Geri Dönüşüm Kutusu</translation>
+        </message>
+        <message>
+            <source>Files you have deleted. Removing them here is for good.</source>
+            <translation>Sildiğiniz dosyalar. Burada kaldırmak onları kalıcı olarak siler.</translation>
+        </message>
+        <message>
+            <source>Update files already installed</source>
+            <translation>Zaten yüklenmiş güncelleştirme dosyaları</translation>
+        </message>
+        <message>
+            <source>Downloaded updates, old kernels and unused Flatpak runtimes. Needs an administrator's password.</source>
+            <translation>İndirilen güncelleştirmeler, eski çekirdekler ve kullanılmayan Flatpak çalışma zamanları. Bir yönetici parolası gerekir.</translation>
+        </message>
+        <message>
+            <source>%1 was removed</source>
+            <translation>%1 kaldırıldı</translation>
+        </message>
+        <message>
+            <source>Nothing was removed</source>
+            <translation>Hiçbir şey kaldırılmadı</translation>
+        </message>
+        <message>
+            <source>Files that open apps are using were left.</source>
+            <translation>Açık uygulamaların kullandığı dosyalar bırakıldı.</translation>
+        </message>
+        <message>
+            <source>Measuring what can be removed</source>
+            <translation>Nelerin kaldırılabileceği ölçülüyor</translation>
+        </message>
+        <message>
+            <source>%1 can be removed</source>
+            <translation>%1 kaldırılabilir</translation>
+        </message>
+        <message>
+            <source>Removing files</source>
+            <translation>Dosyalar kaldırılıyor</translation>
+        </message>
+        <message>
+            <source>Remove files</source>
+            <translation>Dosyaları kaldır</translation>
+        </message>
+        <message>
+            <source>Looked after automatically</source>
+            <translation>Otomatik olarak yönetilir</translation>
+        </message>
+        <message>
+            <source>Temporary folders</source>
+            <translation>Geçici klasörler</translation>
+        </message>
+        <message>
+            <source>Emptied when you restart, or after 30 days</source>
+            <translation>Yeniden başlattığınızda veya 30 gün sonra boşaltılır</translation>
+        </message>
+        <message>
+            <source>System logs</source>
+            <translation>Sistem günlükleri</translation>
+        </message>
+        <message>
+            <source>Kept under a size limit, the oldest removed first</source>
+            <translation>Bir boyut sınırının altında tutulur, en eskiler önce kaldırılır</translation>
+        </message>
+        <message>
+            <source>More ways to free up space</source>
+            <translation>Yer açmanın diğer yolları</translation>
+        </message>
+        <message>
+            <source>Old restore points, leftovers from removed apps and large downloads</source>
+            <translation>Eski geri yükleme noktaları, kaldırılan uygulamalardan kalanlar ve büyük indirmeler</translation>
+        </message>
+        <message>
+            <source>Remove %1?</source>
+            <translation>%1 kaldırılsın mı?</translation>
+        </message>
+        <message>
+            <source>These files are removed for good. Your documents, pictures and settings are not touched.</source>
+            <translation>Bu dosyalar kalıcı olarak kaldırılır. Belgelerinize, resimlerinize ve ayarlarınıza dokunulmaz.</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>İptal</translation>
+        </message>
+        <message>
+            <source>Other users</source>
+            <translation>Diğer kullanıcılar</translation>
+        </message>
+        <message>
+            <source>Add or remove people who use this PC</source>
+            <translation>Bu bilgisayarı kullanan kişileri ekleyin veya kaldırın</translation>
+        </message>
+        <message>
+            <source>Free up space</source>
+            <translation>Yer aç</translation>
+        </message>
+        <message>
+            <source>Old restore points and update files can be cleared</source>
+            <translation>Eski geri yükleme noktaları ve güncelleştirme dosyaları temizlenebilir</translation>
+        </message>
+    </context>
+    <context>
+        <name>StorageDriveCard</name>
         <message>
             <source>%1 used of %2</source>
-            <translation>%1 / %2 kullanıldı</translation>
+            <translation>%1 / %2 kullanılıyor</translation>
         </message>
         <message>
             <source>%1 free</source>
             <translation>%1 boş</translation>
         </message>
+    </context>
+    <context>
+        <name>StoragePage</name>
         <message>
             <source>Free up space</source>
             <translation>Yer aç</translation>
@@ -19620,12 +19821,164 @@
             <translation>Sürücüleri biçimlendirin ve bölümleri değiştirin</translation>
         </message>
         <message>
-            <source>See what is taking up space</source>
-            <translation>Yer kaplayanları görün</translation>
+            <source>Apps and features</source>
+            <translation>Uygulamalar ve özellikler</translation>
         </message>
         <message>
-            <source>Open your Home folder in Files</source>
-            <translation>Kişisel klasörünüzü Dosyalar'da açın</translation>
+            <source>Wild OS and the apps installed with it, Flatpak apps, games and Windows mode</source>
+            <translation>Wild OS ve onunla yüklenen uygulamalar, Flatpak uygulamaları, oyunlar ve Windows modu</translation>
+        </message>
+        <message>
+            <source>Temporary files</source>
+            <translation>Geçici dosyalar</translation>
+        </message>
+        <message>
+            <source>Files apps and updates leave behind, and the Recycle Bin</source>
+            <translation>Uygulamaların ve güncelleştirmelerin geride bıraktığı dosyalar ve Geri Dönüşüm Kutusu</translation>
+        </message>
+        <message>
+            <source>Documents</source>
+            <translation>Belgeler</translation>
+        </message>
+        <message>
+            <source>Your Documents folder</source>
+            <translation>Belgeler klasörünüz</translation>
+        </message>
+        <message>
+            <source>Pictures</source>
+            <translation>Resimler</translation>
+        </message>
+        <message>
+            <source>Your Pictures folder</source>
+            <translation>Resimler klasörünüz</translation>
+        </message>
+        <message>
+            <source>Videos</source>
+            <translation>Videolar</translation>
+        </message>
+        <message>
+            <source>Your Videos folder</source>
+            <translation>Videolar klasörünüz</translation>
+        </message>
+        <message>
+            <source>Music</source>
+            <translation>Müzik</translation>
+        </message>
+        <message>
+            <source>Your Music folder</source>
+            <translation>Müzik klasörünüz</translation>
+        </message>
+        <message>
+            <source>Downloads</source>
+            <translation>İndirilenler</translation>
+        </message>
+        <message>
+            <source>Your Downloads folder</source>
+            <translation>İndirilenler klasörünüz</translation>
+        </message>
+        <message>
+            <source>Desktop</source>
+            <translation>Masaüstü</translation>
+        </message>
+        <message>
+            <source>Files on your desktop</source>
+            <translation>Masaüstünüzdeki dosyalar</translation>
+        </message>
+        <message>
+            <source>Other people</source>
+            <translation>Diğer kişiler</translation>
+        </message>
+        <message>
+            <source>The home folders of other people who use this PC</source>
+            <translation>Bu bilgisayarı kullanan diğer kişilerin giriş klasörleri</translation>
+        </message>
+        <message>
+            <source>System and reserved</source>
+            <translation>Sistem ve ayrılmış</translation>
+        </message>
+        <message>
+            <source>What Wild OS needs to run: its settings and data, restore points, the swap file and reserved space</source>
+            <translation>Wild OS'in çalışmak için ihtiyaç duyduğu şeyler: ayarları ve verileri, geri yükleme noktaları, takas dosyası ve ayrılmış alan</translation>
+        </message>
+        <message>
+            <source>Other</source>
+            <translation>Diğer</translation>
+        </message>
+        <message>
+            <source>Files and folders that don't fit the other categories</source>
+            <translation>Diğer kategorilere uymayan dosyalar ve klasörler</translation>
+        </message>
+        <message>
+            <source>Wild OS and apps from packages</source>
+            <translation>Wild OS ve paketlerden gelen uygulamalar</translation>
+        </message>
+        <message>
+            <source>Flatpak apps</source>
+            <translation>Flatpak uygulamaları</translation>
+        </message>
+        <message>
+            <source>Apps from the Store and the runtimes they share</source>
+            <translation>Store'dan gelen uygulamalar ve paylaştıkları çalışma zamanları</translation>
+        </message>
+        <message>
+            <source>Steam games</source>
+            <translation>Steam oyunları</translation>
+        </message>
+        <message>
+            <source>Games in your Steam libraries on this drive</source>
+            <translation>Bu sürücüdeki Steam kitaplıklarınızda bulunan oyunlar</translation>
+        </message>
+        <message>
+            <source>Windows mode</source>
+            <translation>Windows modu</translation>
+        </message>
+        <message>
+            <source>The disk Windows runs from</source>
+            <translation>Windows'un çalıştığı disk</translation>
+        </message>
+        <message>
+            <source>System files</source>
+            <translation>Sistem dosyaları</translation>
+        </message>
+        <message>
+            <source>Wild OS's settings and data outside your home folder</source>
+            <translation>Giriş klasörünüzün dışındaki Wild OS ayarları ve verileri</translation>
+        </message>
+        <message>
+            <source>Restore points</source>
+            <translation>Geri yükleme noktaları</translation>
+        </message>
+        <message>
+            <source>Copies of the system to go back to</source>
+            <translation>Sistemin geri dönülebilecek kopyaları</translation>
+        </message>
+        <message>
+            <source>Measuring them needs an administrator, so their space is part of Other.</source>
+            <translation>Bunları ölçmek için bir yönetici gerekir, bu yüzden kapladıkları alan Diğer'in parçası.</translation>
+        </message>
+        <message>
+            <source>Swap file</source>
+            <translation>Takas dosyası</translation>
+        </message>
+        <message>
+            <source>Room for memory to move to when the RAM is full</source>
+            <translation>RAM dolduğunda belleğin taşınabileceği alan</translation>
+        </message>
+        <message>
+            <source>Reserved space</source>
+            <translation>Ayrılmış alan</translation>
+        </message>
+        <message>
+            <source>Kept free by the drive so the system can still start when it is full</source>
+            <translation>Sürücü dolduğunda da sistemin başlayabilmesi için sürücünün boş tuttuğu alan</translation>
+        </message>
+        <message>
+            <source>Storage used on other drives</source>
+            <translation>Diğer sürücülerde kullanılan depolama</translation>
+        </message>
+        <message>
+            <source>%1 free of %2</source>
+            <translation>%1 boş, toplam %2</translation>
         </message>
     </context>
     <context>

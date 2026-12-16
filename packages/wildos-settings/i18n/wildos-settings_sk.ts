@@ -12106,10 +12106,6 @@
             <translation>Úložisko</translation>
         </message>
         <message>
-            <source>Disk space and the Recycle Bin</source>
-            <translation>Miesto na disku a Kôš</translation>
-        </message>
-        <message>
             <source>Free up space</source>
             <translation>Uvoľniť miesto</translation>
         </message>
@@ -12736,6 +12732,10 @@
         <message>
             <source>This computer, your files and the Recycle Bin on the desktop</source>
             <translation>Tento počítač, vaše súbory a Kôš na pracovnej ploche</translation>
+        </message>
+        <message>
+            <source>What is using space on each drive</source>
+            <translation>Čo zaberá miesto na jednotlivých jednotkách</translation>
         </message>
     </context>
     <context>
@@ -19616,7 +19616,205 @@
         </message>
     </context>
     <context>
-        <name>StoragePage</name>
+        <name>StorageCategories</name>
+        <message>
+            <source>Looking at what is using space</source>
+            <translation>Zisťuje sa, čo zaberá miesto</translation>
+        </message>
+        <message>
+            <source>Not counted</source>
+            <translation>Nezapočítané</translation>
+        </message>
+        <message>
+            <source>Show fewer categories</source>
+            <translation>Zobraziť menej kategórií</translation>
+        </message>
+        <message>
+            <source>Show more categories</source>
+            <translation>Zobraziť viac kategórií</translation>
+        </message>
+    </context>
+    <context>
+        <name>StorageCategoryView</name>
+        <message>
+            <source>Not counted</source>
+            <translation>Nezapočítané</translation>
+        </message>
+        <message>
+            <source>%1 of the %2 used on this drive</source>
+            <translation>%1 z %2 využitých na tejto jednotke</translation>
+        </message>
+        <message>
+            <source>Open in Files</source>
+            <translation>Otvoriť v aplikácii Súbory</translation>
+        </message>
+        <message>
+            <source>Biggest folders and files that fit no other category</source>
+            <translation>Najväčšie priečinky a súbory, ktoré nepatria do žiadnej inej kategórie</translation>
+        </message>
+        <message>
+            <source>Biggest folders and files</source>
+            <translation>Najväčšie priečinky a súbory</translation>
+        </message>
+        <message>
+            <source>This folder is empty</source>
+            <translation>Tento priečinok je prázdny</translation>
+        </message>
+        <message>
+            <source>Nothing here could be looked at</source>
+            <translation>Nič tu nebolo možné skontrolovať</translation>
+        </message>
+        <message>
+            <source>Files Wild OS can't look into</source>
+            <translation>Súbory, do ktorých Wild OS nevidí</translation>
+        </message>
+        <message>
+            <source>System files only an administrator can read, restore points and other people's files</source>
+            <translation>Systémové súbory, ktoré môže čítať iba správca, body obnovenia a súbory iných ľudí</translation>
+        </message>
+        <message>
+            <source>Folders only an administrator can read</source>
+            <translation>Priečinky, ktoré môže čítať iba správca</translation>
+        </message>
+        <message>
+            <source>Only its owner can open this folder, so it is not counted. Its space is part of Other.</source>
+            <translation>Tento priečinok môže otvoriť iba jeho vlastník, preto sa nezapočítava. Jeho miesto patrí do kategórie Iné.</translation>
+        </message>
+        <message>
+            <source>%1 packages, Wild OS itself included</source>
+            <translation>Balíky: %1, vrátane samotného Wild OS</translation>
+        </message>
+        <message>
+            <source>Installed apps</source>
+            <translation>Nainštalované aplikácie</translation>
+        </message>
+        <message>
+            <source>Uninstall apps you no longer use</source>
+            <translation>Odinštalujte aplikácie, ktoré už nepoužívate</translation>
+        </message>
+        <message>
+            <source>Biggest Flatpak apps</source>
+            <translation>Najväčšie aplikácie Flatpak</translation>
+        </message>
+        <message>
+            <source>Steam games</source>
+            <translation>Hry Steam</translation>
+        </message>
+        <message>
+            <source>Biggest packages</source>
+            <translation>Najväčšie balíky</translation>
+        </message>
+        <message>
+            <source>App caches</source>
+            <translation>Vyrovnávacie pamäte aplikácií</translation>
+        </message>
+        <message>
+            <source>Files apps keep to start faster. They are made again when needed.</source>
+            <translation>Súbory, ktoré si aplikácie uchovávajú, aby sa spúšťali rýchlejšie. V prípade potreby sa vytvoria znova.</translation>
+        </message>
+        <message>
+            <source>Recycle Bin</source>
+            <translation>Kôš</translation>
+        </message>
+        <message>
+            <source>Files you have deleted. Removing them here is for good.</source>
+            <translation>Súbory, ktoré ste odstránili. Ak ich odstránite tu, budú preč natrvalo.</translation>
+        </message>
+        <message>
+            <source>Update files already installed</source>
+            <translation>Súbory aktualizácií, ktoré sú už nainštalované</translation>
+        </message>
+        <message>
+            <source>Downloaded updates, old kernels and unused Flatpak runtimes. Needs an administrator's password.</source>
+            <translation>Stiahnuté aktualizácie, staré jadrá a nepoužívané prostredia runtime Flatpak. Vyžaduje sa heslo správcu.</translation>
+        </message>
+        <message>
+            <source>%1 was removed</source>
+            <translation>Odstránené: %1</translation>
+        </message>
+        <message>
+            <source>Nothing was removed</source>
+            <translation>Nič sa neodstránilo</translation>
+        </message>
+        <message>
+            <source>Files that open apps are using were left.</source>
+            <translation>Súbory, ktoré používajú otvorené aplikácie, sa ponechali.</translation>
+        </message>
+        <message>
+            <source>Measuring what can be removed</source>
+            <translation>Zisťuje sa, čo sa dá odstrániť</translation>
+        </message>
+        <message>
+            <source>%1 can be removed</source>
+            <translation>Dá sa odstrániť: %1</translation>
+        </message>
+        <message>
+            <source>Removing files</source>
+            <translation>Odstraňujú sa súbory</translation>
+        </message>
+        <message>
+            <source>Remove files</source>
+            <translation>Odstrániť súbory</translation>
+        </message>
+        <message>
+            <source>Looked after automatically</source>
+            <translation>Spravované automaticky</translation>
+        </message>
+        <message>
+            <source>Temporary folders</source>
+            <translation>Dočasné priečinky</translation>
+        </message>
+        <message>
+            <source>Emptied when you restart, or after 30 days</source>
+            <translation>Vyprázdnia sa pri reštarte alebo po 30 dňoch</translation>
+        </message>
+        <message>
+            <source>System logs</source>
+            <translation>Systémové denníky</translation>
+        </message>
+        <message>
+            <source>Kept under a size limit, the oldest removed first</source>
+            <translation>Udržiavané pod limitom veľkosti, najstaršie sa odstraňujú ako prvé</translation>
+        </message>
+        <message>
+            <source>More ways to free up space</source>
+            <translation>Ďalšie spôsoby, ako uvoľniť miesto</translation>
+        </message>
+        <message>
+            <source>Old restore points, leftovers from removed apps and large downloads</source>
+            <translation>Staré body obnovenia, zvyšky odstránených aplikácií a veľké stiahnuté súbory</translation>
+        </message>
+        <message>
+            <source>Remove %1?</source>
+            <translation>Odstrániť %1?</translation>
+        </message>
+        <message>
+            <source>These files are removed for good. Your documents, pictures and settings are not touched.</source>
+            <translation>Tieto súbory sa odstránia natrvalo. Vaše dokumenty, obrázky a nastavenia zostanú nedotknuté.</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Zrušiť</translation>
+        </message>
+        <message>
+            <source>Other users</source>
+            <translation>Iní používatelia</translation>
+        </message>
+        <message>
+            <source>Add or remove people who use this PC</source>
+            <translation>Pridajte alebo odstráňte ľudí, ktorí používajú tento počítač</translation>
+        </message>
+        <message>
+            <source>Free up space</source>
+            <translation>Uvoľniť miesto</translation>
+        </message>
+        <message>
+            <source>Old restore points and update files can be cleared</source>
+            <translation>Staré body obnovenia a súbory aktualizácií sa dajú vymazať</translation>
+        </message>
+    </context>
+    <context>
+        <name>StorageDriveCard</name>
         <message>
             <source>%1 used of %2</source>
             <translation>Využité: %1 z %2</translation>
@@ -19625,6 +19823,9 @@
             <source>%1 free</source>
             <translation>Voľné: %1</translation>
         </message>
+    </context>
+    <context>
+        <name>StoragePage</name>
         <message>
             <source>Free up space</source>
             <translation>Uvoľniť miesto</translation>
@@ -19646,12 +19847,164 @@
             <translation>Formátovať jednotky a meniť oddiely</translation>
         </message>
         <message>
-            <source>See what is taking up space</source>
-            <translation>Zistiť, čo zaberá miesto</translation>
+            <source>Apps and features</source>
+            <translation>Aplikácie a funkcie</translation>
         </message>
         <message>
-            <source>Open your Home folder in Files</source>
-            <translation>Otvoriť váš domovský priečinok v aplikácii Súbory</translation>
+            <source>Wild OS and the apps installed with it, Flatpak apps, games and Windows mode</source>
+            <translation>Wild OS a aplikácie nainštalované spolu s ním, aplikácie Flatpak, hry a Režim Windows</translation>
+        </message>
+        <message>
+            <source>Temporary files</source>
+            <translation>Dočasné súbory</translation>
+        </message>
+        <message>
+            <source>Files apps and updates leave behind, and the Recycle Bin</source>
+            <translation>Súbory, ktoré zanechali aplikácie a aktualizácie, a Kôš</translation>
+        </message>
+        <message>
+            <source>Documents</source>
+            <translation>Dokumenty</translation>
+        </message>
+        <message>
+            <source>Your Documents folder</source>
+            <translation>Váš priečinok Dokumenty</translation>
+        </message>
+        <message>
+            <source>Pictures</source>
+            <translation>Obrázky</translation>
+        </message>
+        <message>
+            <source>Your Pictures folder</source>
+            <translation>Váš priečinok Obrázky</translation>
+        </message>
+        <message>
+            <source>Videos</source>
+            <translation>Videá</translation>
+        </message>
+        <message>
+            <source>Your Videos folder</source>
+            <translation>Váš priečinok Videá</translation>
+        </message>
+        <message>
+            <source>Music</source>
+            <translation>Hudba</translation>
+        </message>
+        <message>
+            <source>Your Music folder</source>
+            <translation>Váš priečinok Hudba</translation>
+        </message>
+        <message>
+            <source>Downloads</source>
+            <translation>Stiahnuté súbory</translation>
+        </message>
+        <message>
+            <source>Your Downloads folder</source>
+            <translation>Váš priečinok Stiahnuté súbory</translation>
+        </message>
+        <message>
+            <source>Desktop</source>
+            <translation>Pracovná plocha</translation>
+        </message>
+        <message>
+            <source>Files on your desktop</source>
+            <translation>Súbory na pracovnej ploche</translation>
+        </message>
+        <message>
+            <source>Other people</source>
+            <translation>Iní ľudia</translation>
+        </message>
+        <message>
+            <source>The home folders of other people who use this PC</source>
+            <translation>Domovské priečinky iných ľudí, ktorí používajú tento počítač</translation>
+        </message>
+        <message>
+            <source>System and reserved</source>
+            <translation>Systém a rezervované</translation>
+        </message>
+        <message>
+            <source>What Wild OS needs to run: its settings and data, restore points, the swap file and reserved space</source>
+            <translation>Čo Wild OS potrebuje na fungovanie: jeho nastavenia a údaje, body obnovenia, odkladací súbor a rezervované miesto</translation>
+        </message>
+        <message>
+            <source>Other</source>
+            <translation>Iné</translation>
+        </message>
+        <message>
+            <source>Files and folders that don't fit the other categories</source>
+            <translation>Súbory a priečinky, ktoré nepatria do iných kategórií</translation>
+        </message>
+        <message>
+            <source>Wild OS and apps from packages</source>
+            <translation>Wild OS a aplikácie z balíkov</translation>
+        </message>
+        <message>
+            <source>Flatpak apps</source>
+            <translation>Aplikácie Flatpak</translation>
+        </message>
+        <message>
+            <source>Apps from the Store and the runtimes they share</source>
+            <translation>Aplikácie zo Storu a prostredia runtime, ktoré zdieľajú</translation>
+        </message>
+        <message>
+            <source>Steam games</source>
+            <translation>Hry Steam</translation>
+        </message>
+        <message>
+            <source>Games in your Steam libraries on this drive</source>
+            <translation>Hry vo vašich knižniciach Steam na tejto jednotke</translation>
+        </message>
+        <message>
+            <source>Windows mode</source>
+            <translation>Režim Windows</translation>
+        </message>
+        <message>
+            <source>The disk Windows runs from</source>
+            <translation>Disk, z ktorého beží Windows</translation>
+        </message>
+        <message>
+            <source>System files</source>
+            <translation>Systémové súbory</translation>
+        </message>
+        <message>
+            <source>Wild OS's settings and data outside your home folder</source>
+            <translation>Nastavenia a údaje Wild OS mimo vášho domovského priečinka</translation>
+        </message>
+        <message>
+            <source>Restore points</source>
+            <translation>Body obnovenia</translation>
+        </message>
+        <message>
+            <source>Copies of the system to go back to</source>
+            <translation>Kópie systému, ku ktorým sa dá vrátiť</translation>
+        </message>
+        <message>
+            <source>Measuring them needs an administrator, so their space is part of Other.</source>
+            <translation>Ich meranie vyžaduje správcu, preto ich miesto patrí do kategórie Iné.</translation>
+        </message>
+        <message>
+            <source>Swap file</source>
+            <translation>Odkladací súbor</translation>
+        </message>
+        <message>
+            <source>Room for memory to move to when the RAM is full</source>
+            <translation>Miesto, kam sa presúva obsah pamäte, keď je RAM plná</translation>
+        </message>
+        <message>
+            <source>Reserved space</source>
+            <translation>Rezervované miesto</translation>
+        </message>
+        <message>
+            <source>Kept free by the drive so the system can still start when it is full</source>
+            <translation>Jednotka ho udržiava voľné, aby sa systém mohol spustiť, aj keď je plná</translation>
+        </message>
+        <message>
+            <source>Storage used on other drives</source>
+            <translation>Úložisko využité na iných jednotkách</translation>
+        </message>
+        <message>
+            <source>%1 free of %2</source>
+            <translation>Voľné: %1 z %2</translation>
         </message>
     </context>
     <context>

@@ -12106,10 +12106,6 @@
             <translation>Saugykla</translation>
         </message>
         <message>
-            <source>Disk space and the Recycle Bin</source>
-            <translation>Disko vieta ir šiukšlinė</translation>
-        </message>
-        <message>
             <source>Free up space</source>
             <translation>Atlaisvinti vietos</translation>
         </message>
@@ -12736,6 +12732,10 @@
         <message>
             <source>This computer, your files and the Recycle Bin on the desktop</source>
             <translation>Šis kompiuteris, jūsų failai ir Šiukšlinė darbalaukyje</translation>
+        </message>
+        <message>
+            <source>What is using space on each drive</source>
+            <translation>Kas užima vietą kiekviename diske</translation>
         </message>
     </context>
     <context>
@@ -19616,15 +19616,216 @@
         </message>
     </context>
     <context>
-        <name>StoragePage</name>
+        <name>StorageCategories</name>
+        <message>
+            <source>Looking at what is using space</source>
+            <translation>Tikrinama, kas užima vietą</translation>
+        </message>
+        <message>
+            <source>Not counted</source>
+            <translation>Neapskaičiuota</translation>
+        </message>
+        <message>
+            <source>Show fewer categories</source>
+            <translation>Rodyti mažiau kategorijų</translation>
+        </message>
+        <message>
+            <source>Show more categories</source>
+            <translation>Rodyti daugiau kategorijų</translation>
+        </message>
+    </context>
+    <context>
+        <name>StorageCategoryView</name>
+        <message>
+            <source>Not counted</source>
+            <translation>Neapskaičiuota</translation>
+        </message>
+        <message>
+            <source>%1 of the %2 used on this drive</source>
+            <translation>%1 iš %2, naudojamų šiame diske</translation>
+        </message>
+        <message>
+            <source>Open in Files</source>
+            <translation>Atidaryti Failuose</translation>
+        </message>
+        <message>
+            <source>Biggest folders and files that fit no other category</source>
+            <translation>Didžiausi aplankai ir failai, nepriskirti jokiai kitai kategorijai</translation>
+        </message>
+        <message>
+            <source>Biggest folders and files</source>
+            <translation>Didžiausi aplankai ir failai</translation>
+        </message>
+        <message>
+            <source>This folder is empty</source>
+            <translation>Šis aplankas tuščias</translation>
+        </message>
+        <message>
+            <source>Nothing here could be looked at</source>
+            <translation>Čia nieko nepavyko patikrinti</translation>
+        </message>
+        <message>
+            <source>Files Wild OS can't look into</source>
+            <translation>Failai, kurių Wild OS negali patikrinti</translation>
+        </message>
+        <message>
+            <source>System files only an administrator can read, restore points and other people's files</source>
+            <translation>Sistemos failai, kuriuos gali skaityti tik administratorius, atkūrimo taškai ir kitų žmonių failai</translation>
+        </message>
+        <message>
+            <source>Folders only an administrator can read</source>
+            <translation>Aplankai, kuriuos gali skaityti tik administratorius</translation>
+        </message>
+        <message>
+            <source>Only its owner can open this folder, so it is not counted. Its space is part of Other.</source>
+            <translation>Šį aplanką gali atidaryti tik jo savininkas, todėl jis neapskaičiuojamas. Jo užimama vieta priskiriama kategorijai Kita.</translation>
+        </message>
+        <message>
+            <source>%1 packages, Wild OS itself included</source>
+            <translation>Paketų: %1, įskaitant pačią Wild OS</translation>
+        </message>
+        <message>
+            <source>Installed apps</source>
+            <translation>Įdiegtos programos</translation>
+        </message>
+        <message>
+            <source>Uninstall apps you no longer use</source>
+            <translation>Pašalinkite programas, kurių nebenaudojate</translation>
+        </message>
+        <message>
+            <source>Biggest Flatpak apps</source>
+            <translation>Didžiausios Flatpak programos</translation>
+        </message>
+        <message>
+            <source>Steam games</source>
+            <translation>Steam žaidimai</translation>
+        </message>
+        <message>
+            <source>Biggest packages</source>
+            <translation>Didžiausi paketai</translation>
+        </message>
+        <message>
+            <source>App caches</source>
+            <translation>Programų talpykla</translation>
+        </message>
+        <message>
+            <source>Files apps keep to start faster. They are made again when needed.</source>
+            <translation>Failai, kuriuos programos laiko, kad greičiau pasileistų. Prireikus jie sukuriami iš naujo.</translation>
+        </message>
+        <message>
+            <source>Recycle Bin</source>
+            <translation>Šiukšlinė</translation>
+        </message>
+        <message>
+            <source>Files you have deleted. Removing them here is for good.</source>
+            <translation>Jūsų panaikinti failai. Pašalinus juos čia, jie dingsta visam laikui.</translation>
+        </message>
+        <message>
+            <source>Update files already installed</source>
+            <translation>Jau įdiegti naujinimų failai</translation>
+        </message>
+        <message>
+            <source>Downloaded updates, old kernels and unused Flatpak runtimes. Needs an administrator's password.</source>
+            <translation>Atsisiųsti naujinimai, seni branduoliai ir nenaudojamos Flatpak vykdymo aplinkos. Reikia administratoriaus slaptažodžio.</translation>
+        </message>
+        <message>
+            <source>%1 was removed</source>
+            <translation>Pašalinta: %1</translation>
+        </message>
+        <message>
+            <source>Nothing was removed</source>
+            <translation>Niekas nepašalinta</translation>
+        </message>
+        <message>
+            <source>Files that open apps are using were left.</source>
+            <translation>Failai, kuriuos naudoja atidarytos programos, palikti.</translation>
+        </message>
+        <message>
+            <source>Measuring what can be removed</source>
+            <translation>Matuojama, ką galima pašalinti</translation>
+        </message>
+        <message>
+            <source>%1 can be removed</source>
+            <translation>Galima pašalinti: %1</translation>
+        </message>
+        <message>
+            <source>Removing files</source>
+            <translation>Šalinami failai</translation>
+        </message>
+        <message>
+            <source>Remove files</source>
+            <translation>Šalinti failus</translation>
+        </message>
+        <message>
+            <source>Looked after automatically</source>
+            <translation>Tvarkoma automatiškai</translation>
+        </message>
+        <message>
+            <source>Temporary folders</source>
+            <translation>Laikinieji aplankai</translation>
+        </message>
+        <message>
+            <source>Emptied when you restart, or after 30 days</source>
+            <translation>Išvaloma paleidus iš naujo arba po 30 dienų</translation>
+        </message>
+        <message>
+            <source>System logs</source>
+            <translation>Sistemos žurnalai</translation>
+        </message>
+        <message>
+            <source>Kept under a size limit, the oldest removed first</source>
+            <translation>Laikomi neviršijant dydžio ribos, seniausi šalinami pirmiausia</translation>
+        </message>
+        <message>
+            <source>More ways to free up space</source>
+            <translation>Daugiau būdų atlaisvinti vietos</translation>
+        </message>
+        <message>
+            <source>Old restore points, leftovers from removed apps and large downloads</source>
+            <translation>Seni atkūrimo taškai, pašalintų programų likučiai ir dideli atsisiuntimai</translation>
+        </message>
+        <message>
+            <source>Remove %1?</source>
+            <translation>Pašalinti %1?</translation>
+        </message>
+        <message>
+            <source>These files are removed for good. Your documents, pictures and settings are not touched.</source>
+            <translation>Šie failai pašalinami visam laikui. Jūsų dokumentai, paveikslėliai ir parametrai neliečiami.</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Atšaukti</translation>
+        </message>
+        <message>
+            <source>Other users</source>
+            <translation>Kiti naudotojai</translation>
+        </message>
+        <message>
+            <source>Add or remove people who use this PC</source>
+            <translation>Įtraukite arba pašalinkite žmones, kurie naudoja šį kompiuterį</translation>
+        </message>
+        <message>
+            <source>Free up space</source>
+            <translation>Atlaisvinti vietos</translation>
+        </message>
+        <message>
+            <source>Old restore points and update files can be cleared</source>
+            <translation>Senus atkūrimo taškus ir naujinimų failus galima išvalyti</translation>
+        </message>
+    </context>
+    <context>
+        <name>StorageDriveCard</name>
         <message>
             <source>%1 used of %2</source>
             <translation>Naudojama %1 iš %2</translation>
         </message>
         <message>
             <source>%1 free</source>
-            <translation>Laisva: %1</translation>
+            <translation>Laisva %1</translation>
         </message>
+    </context>
+    <context>
+        <name>StoragePage</name>
         <message>
             <source>Free up space</source>
             <translation>Atlaisvinti vietos</translation>
@@ -19646,12 +19847,164 @@
             <translation>Formatuoti diskus ir keisti skaidinius</translation>
         </message>
         <message>
-            <source>See what is taking up space</source>
-            <translation>Žiūrėti, kas užima vietą</translation>
+            <source>Apps and features</source>
+            <translation>Programos ir funkcijos</translation>
         </message>
         <message>
-            <source>Open your Home folder in Files</source>
-            <translation>Atidaryti asmeninį aplanką programoje Failai</translation>
+            <source>Wild OS and the apps installed with it, Flatpak apps, games and Windows mode</source>
+            <translation>Wild OS ir kartu su ja įdiegtos programos, Flatpak programos, žaidimai ir „Windows“ režimas</translation>
+        </message>
+        <message>
+            <source>Temporary files</source>
+            <translation>Laikinieji failai</translation>
+        </message>
+        <message>
+            <source>Files apps and updates leave behind, and the Recycle Bin</source>
+            <translation>Programų ir naujinimų palikti failai bei Šiukšlinė</translation>
+        </message>
+        <message>
+            <source>Documents</source>
+            <translation>Dokumentai</translation>
+        </message>
+        <message>
+            <source>Your Documents folder</source>
+            <translation>Jūsų aplankas Dokumentai</translation>
+        </message>
+        <message>
+            <source>Pictures</source>
+            <translation>Paveikslėliai</translation>
+        </message>
+        <message>
+            <source>Your Pictures folder</source>
+            <translation>Jūsų aplankas Paveikslėliai</translation>
+        </message>
+        <message>
+            <source>Videos</source>
+            <translation>Vaizdo įrašai</translation>
+        </message>
+        <message>
+            <source>Your Videos folder</source>
+            <translation>Jūsų aplankas Vaizdo įrašai</translation>
+        </message>
+        <message>
+            <source>Music</source>
+            <translation>Muzika</translation>
+        </message>
+        <message>
+            <source>Your Music folder</source>
+            <translation>Jūsų aplankas Muzika</translation>
+        </message>
+        <message>
+            <source>Downloads</source>
+            <translation>Atsisiuntimai</translation>
+        </message>
+        <message>
+            <source>Your Downloads folder</source>
+            <translation>Jūsų aplankas Atsisiuntimai</translation>
+        </message>
+        <message>
+            <source>Desktop</source>
+            <translation>Darbalaukis</translation>
+        </message>
+        <message>
+            <source>Files on your desktop</source>
+            <translation>Failai jūsų darbalaukyje</translation>
+        </message>
+        <message>
+            <source>Other people</source>
+            <translation>Kiti žmonės</translation>
+        </message>
+        <message>
+            <source>The home folders of other people who use this PC</source>
+            <translation>Kitų šio kompiuterio naudotojų pagrindiniai aplankai</translation>
+        </message>
+        <message>
+            <source>System and reserved</source>
+            <translation>Sistema ir rezervuota</translation>
+        </message>
+        <message>
+            <source>What Wild OS needs to run: its settings and data, restore points, the swap file and reserved space</source>
+            <translation>Ko reikia Wild OS veikti: jos parametrai ir duomenys, atkūrimo taškai, sukeitimų failas ir rezervuota vieta</translation>
+        </message>
+        <message>
+            <source>Other</source>
+            <translation>Kita</translation>
+        </message>
+        <message>
+            <source>Files and folders that don't fit the other categories</source>
+            <translation>Failai ir aplankai, nepriskirti kitoms kategorijoms</translation>
+        </message>
+        <message>
+            <source>Wild OS and apps from packages</source>
+            <translation>Wild OS ir programos iš paketų</translation>
+        </message>
+        <message>
+            <source>Flatpak apps</source>
+            <translation>Flatpak programos</translation>
+        </message>
+        <message>
+            <source>Apps from the Store and the runtimes they share</source>
+            <translation>Programos iš Store ir jų bendrai naudojamos vykdymo aplinkos</translation>
+        </message>
+        <message>
+            <source>Steam games</source>
+            <translation>Steam žaidimai</translation>
+        </message>
+        <message>
+            <source>Games in your Steam libraries on this drive</source>
+            <translation>Žaidimai jūsų Steam bibliotekose šiame diske</translation>
+        </message>
+        <message>
+            <source>Windows mode</source>
+            <translation>„Windows“ režimas</translation>
+        </message>
+        <message>
+            <source>The disk Windows runs from</source>
+            <translation>Diskas, iš kurio veikia „Windows“</translation>
+        </message>
+        <message>
+            <source>System files</source>
+            <translation>Sistemos failai</translation>
+        </message>
+        <message>
+            <source>Wild OS's settings and data outside your home folder</source>
+            <translation>Wild OS parametrai ir duomenys už jūsų pagrindinio aplanko ribų</translation>
+        </message>
+        <message>
+            <source>Restore points</source>
+            <translation>Atkūrimo taškai</translation>
+        </message>
+        <message>
+            <source>Copies of the system to go back to</source>
+            <translation>Sistemos kopijos, į kurias galima grįžti</translation>
+        </message>
+        <message>
+            <source>Measuring them needs an administrator, so their space is part of Other.</source>
+            <translation>Jiems išmatuoti reikia administratoriaus, todėl jų užimama vieta priskiriama kategorijai Kita.</translation>
+        </message>
+        <message>
+            <source>Swap file</source>
+            <translation>Sukeitimų failas</translation>
+        </message>
+        <message>
+            <source>Room for memory to move to when the RAM is full</source>
+            <translation>Vieta, į kurią perkeliama atmintis, kai RAM pilna</translation>
+        </message>
+        <message>
+            <source>Reserved space</source>
+            <translation>Rezervuota vieta</translation>
+        </message>
+        <message>
+            <source>Kept free by the drive so the system can still start when it is full</source>
+            <translation>Diskas ją laiko laisvą, kad sistema galėtų pasileisti, net kai jis pilnas</translation>
+        </message>
+        <message>
+            <source>Storage used on other drives</source>
+            <translation>Saugykla, naudojama kituose diskuose</translation>
+        </message>
+        <message>
+            <source>%1 free of %2</source>
+            <translation>Laisva %1 iš %2</translation>
         </message>
     </context>
     <context>

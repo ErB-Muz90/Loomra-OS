@@ -12098,10 +12098,6 @@
             <translation>स्टोरेज</translation>
         </message>
         <message>
-            <source>Disk space and the Recycle Bin</source>
-            <translation>डिस्क जागा आणि रीसायकल बिन</translation>
-        </message>
-        <message>
             <source>Free up space</source>
             <translation>जागा मोकळी करा</translation>
         </message>
@@ -12728,6 +12724,10 @@
         <message>
             <source>This computer, your files and the Recycle Bin on the desktop</source>
             <translation>डेस्कटॉपवरील हा संगणक, तुमच्या फाइल्स आणि रीसायकल बिन</translation>
+        </message>
+        <message>
+            <source>What is using space on each drive</source>
+            <translation>प्रत्येक ड्राइव्हवर जागा कशाने व्यापली आहे</translation>
         </message>
     </context>
     <context>
@@ -19603,7 +19603,205 @@
         </message>
     </context>
     <context>
-        <name>StoragePage</name>
+        <name>StorageCategories</name>
+        <message>
+            <source>Looking at what is using space</source>
+            <translation>जागा कशाने व्यापली आहे ते पाहत आहे</translation>
+        </message>
+        <message>
+            <source>Not counted</source>
+            <translation>मोजले नाही</translation>
+        </message>
+        <message>
+            <source>Show fewer categories</source>
+            <translation>कमी श्रेणी दाखवा</translation>
+        </message>
+        <message>
+            <source>Show more categories</source>
+            <translation>अधिक श्रेणी दाखवा</translation>
+        </message>
+    </context>
+    <context>
+        <name>StorageCategoryView</name>
+        <message>
+            <source>Not counted</source>
+            <translation>मोजले नाही</translation>
+        </message>
+        <message>
+            <source>%1 of the %2 used on this drive</source>
+            <translation>या ड्राइव्हवर वापरलेल्या %2 पैकी %1</translation>
+        </message>
+        <message>
+            <source>Open in Files</source>
+            <translation>फाइल्समध्ये उघडा</translation>
+        </message>
+        <message>
+            <source>Biggest folders and files that fit no other category</source>
+            <translation>इतर कोणत्याही श्रेणीत न बसणारे सर्वात मोठे फोल्डर आणि फाइल्स</translation>
+        </message>
+        <message>
+            <source>Biggest folders and files</source>
+            <translation>सर्वात मोठे फोल्डर आणि फाइल्स</translation>
+        </message>
+        <message>
+            <source>This folder is empty</source>
+            <translation>हे फोल्डर रिकामे आहे</translation>
+        </message>
+        <message>
+            <source>Nothing here could be looked at</source>
+            <translation>येथील काहीही तपासता आले नाही</translation>
+        </message>
+        <message>
+            <source>Files Wild OS can't look into</source>
+            <translation>Wild OS ज्यांच्या आत पाहू शकत नाही अशा फाइल्स</translation>
+        </message>
+        <message>
+            <source>System files only an administrator can read, restore points and other people's files</source>
+            <translation>फक्त प्रशासक वाचू शकतो अशा सिस्टम फाइल्स, रिस्टोअर पॉइंट्स आणि इतर लोकांच्या फाइल्स</translation>
+        </message>
+        <message>
+            <source>Folders only an administrator can read</source>
+            <translation>फक्त प्रशासक वाचू शकतो असे फोल्डर</translation>
+        </message>
+        <message>
+            <source>Only its owner can open this folder, so it is not counted. Its space is part of Other.</source>
+            <translation>हे फोल्डर फक्त त्याचा मालक उघडू शकतो, म्हणून ते मोजले जात नाही. त्याची जागा इतर मध्ये गणली जाते.</translation>
+        </message>
+        <message>
+            <source>%1 packages, Wild OS itself included</source>
+            <translation>%1 पॅकेजेस, स्वतः Wild OS सह</translation>
+        </message>
+        <message>
+            <source>Installed apps</source>
+            <translation>इंस्टॉल केलेले ॲप्स</translation>
+        </message>
+        <message>
+            <source>Uninstall apps you no longer use</source>
+            <translation>तुम्ही आता वापरत नसलेले ॲप्स अनइंस्टॉल करा</translation>
+        </message>
+        <message>
+            <source>Biggest Flatpak apps</source>
+            <translation>सर्वात मोठे Flatpak ॲप्स</translation>
+        </message>
+        <message>
+            <source>Steam games</source>
+            <translation>Steam गेम्स</translation>
+        </message>
+        <message>
+            <source>Biggest packages</source>
+            <translation>सर्वात मोठी पॅकेजेस</translation>
+        </message>
+        <message>
+            <source>App caches</source>
+            <translation>ॲप कॅश</translation>
+        </message>
+        <message>
+            <source>Files apps keep to start faster. They are made again when needed.</source>
+            <translation>ॲप्स लवकर सुरू होण्यासाठी ठेवतात त्या फाइल्स. गरज पडल्यावर त्या पुन्हा बनवल्या जातात.</translation>
+        </message>
+        <message>
+            <source>Recycle Bin</source>
+            <translation>रीसायकल बिन</translation>
+        </message>
+        <message>
+            <source>Files you have deleted. Removing them here is for good.</source>
+            <translation>तुम्ही हटवलेल्या फाइल्स. त्या येथून काढल्यास कायमच्या जातात.</translation>
+        </message>
+        <message>
+            <source>Update files already installed</source>
+            <translation>आधीच इंस्टॉल केलेल्या अपडेट फाइल्स</translation>
+        </message>
+        <message>
+            <source>Downloaded updates, old kernels and unused Flatpak runtimes. Needs an administrator's password.</source>
+            <translation>डाउनलोड केलेले अपडेट्स, जुने कर्नल आणि न वापरलेले Flatpak रनटाइम्स. यासाठी प्रशासकाचा पासवर्ड आवश्यक आहे.</translation>
+        </message>
+        <message>
+            <source>%1 was removed</source>
+            <translation>%1 काढले</translation>
+        </message>
+        <message>
+            <source>Nothing was removed</source>
+            <translation>काहीही काढले नाही</translation>
+        </message>
+        <message>
+            <source>Files that open apps are using were left.</source>
+            <translation>उघड्या ॲप्सद्वारे वापरल्या जात असलेल्या फाइल्स तशाच ठेवल्या.</translation>
+        </message>
+        <message>
+            <source>Measuring what can be removed</source>
+            <translation>काय काढता येईल ते मोजत आहे</translation>
+        </message>
+        <message>
+            <source>%1 can be removed</source>
+            <translation>%1 काढता येईल</translation>
+        </message>
+        <message>
+            <source>Removing files</source>
+            <translation>फाइल्स काढत आहे</translation>
+        </message>
+        <message>
+            <source>Remove files</source>
+            <translation>फाइल्स काढा</translation>
+        </message>
+        <message>
+            <source>Looked after automatically</source>
+            <translation>आपोआप सांभाळले जाते</translation>
+        </message>
+        <message>
+            <source>Temporary folders</source>
+            <translation>तात्पुरते फोल्डर</translation>
+        </message>
+        <message>
+            <source>Emptied when you restart, or after 30 days</source>
+            <translation>रीस्टार्ट केल्यावर किंवा 30 दिवसांनंतर रिकामे केले जातात</translation>
+        </message>
+        <message>
+            <source>System logs</source>
+            <translation>सिस्टम लॉग्स</translation>
+        </message>
+        <message>
+            <source>Kept under a size limit, the oldest removed first</source>
+            <translation>आकार मर्यादेखाली ठेवले जातात, सर्वात जुने आधी काढले जातात</translation>
+        </message>
+        <message>
+            <source>More ways to free up space</source>
+            <translation>जागा मोकळी करण्याचे आणखी मार्ग</translation>
+        </message>
+        <message>
+            <source>Old restore points, leftovers from removed apps and large downloads</source>
+            <translation>जुने रिस्टोअर पॉइंट्स, काढलेल्या ॲप्सचे उरलेले भाग आणि मोठे डाउनलोड्स</translation>
+        </message>
+        <message>
+            <source>Remove %1?</source>
+            <translation>%1 काढायचे?</translation>
+        </message>
+        <message>
+            <source>These files are removed for good. Your documents, pictures and settings are not touched.</source>
+            <translation>या फाइल्स कायमच्या काढल्या जातात. तुमचे दस्तऐवज, चित्रे आणि सेटिंग्जना हात लावला जात नाही.</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>रद्द करा</translation>
+        </message>
+        <message>
+            <source>Other users</source>
+            <translation>इतर वापरकर्ते</translation>
+        </message>
+        <message>
+            <source>Add or remove people who use this PC</source>
+            <translation>हा PC वापरणाऱ्या लोकांना जोडा किंवा काढा</translation>
+        </message>
+        <message>
+            <source>Free up space</source>
+            <translation>जागा मोकळी करा</translation>
+        </message>
+        <message>
+            <source>Old restore points and update files can be cleared</source>
+            <translation>जुने रिस्टोअर पॉइंट्स आणि अपडेट फाइल्स साफ करता येतात</translation>
+        </message>
+    </context>
+    <context>
+        <name>StorageDriveCard</name>
         <message>
             <source>%1 used of %2</source>
             <translation>%2 पैकी %1 वापरले</translation>
@@ -19612,6 +19810,9 @@
             <source>%1 free</source>
             <translation>%1 मोकळे</translation>
         </message>
+    </context>
+    <context>
+        <name>StoragePage</name>
         <message>
             <source>Free up space</source>
             <translation>जागा मोकळी करा</translation>
@@ -19633,12 +19834,164 @@
             <translation>ड्राइव्ह फॉरमॅट करा आणि पार्टिशन बदला</translation>
         </message>
         <message>
-            <source>See what is taking up space</source>
-            <translation>जागा कशाने व्यापली आहे ते पाहा</translation>
+            <source>Apps and features</source>
+            <translation>ॲप्स आणि वैशिष्ट्ये</translation>
         </message>
         <message>
-            <source>Open your Home folder in Files</source>
-            <translation>फायलींमध्ये तुमचा होम फोल्डर उघडा</translation>
+            <source>Wild OS and the apps installed with it, Flatpak apps, games and Windows mode</source>
+            <translation>Wild OS आणि त्यासोबत इंस्टॉल केलेले ॲप्स, Flatpak ॲप्स, गेम्स आणि Windows मोड</translation>
+        </message>
+        <message>
+            <source>Temporary files</source>
+            <translation>तात्पुरत्या फाइल्स</translation>
+        </message>
+        <message>
+            <source>Files apps and updates leave behind, and the Recycle Bin</source>
+            <translation>ॲप्स आणि अपडेट्स मागे सोडतात त्या फाइल्स, आणि रीसायकल बिन</translation>
+        </message>
+        <message>
+            <source>Documents</source>
+            <translation>दस्तऐवज</translation>
+        </message>
+        <message>
+            <source>Your Documents folder</source>
+            <translation>तुमचा दस्तऐवज फोल्डर</translation>
+        </message>
+        <message>
+            <source>Pictures</source>
+            <translation>चित्रे</translation>
+        </message>
+        <message>
+            <source>Your Pictures folder</source>
+            <translation>तुमचा चित्रे फोल्डर</translation>
+        </message>
+        <message>
+            <source>Videos</source>
+            <translation>व्हिडिओ</translation>
+        </message>
+        <message>
+            <source>Your Videos folder</source>
+            <translation>तुमचा व्हिडिओ फोल्डर</translation>
+        </message>
+        <message>
+            <source>Music</source>
+            <translation>संगीत</translation>
+        </message>
+        <message>
+            <source>Your Music folder</source>
+            <translation>तुमचा संगीत फोल्डर</translation>
+        </message>
+        <message>
+            <source>Downloads</source>
+            <translation>डाउनलोड्स</translation>
+        </message>
+        <message>
+            <source>Your Downloads folder</source>
+            <translation>तुमचा डाउनलोड्स फोल्डर</translation>
+        </message>
+        <message>
+            <source>Desktop</source>
+            <translation>डेस्कटॉप</translation>
+        </message>
+        <message>
+            <source>Files on your desktop</source>
+            <translation>तुमच्या डेस्कटॉपवरील फाइल्स</translation>
+        </message>
+        <message>
+            <source>Other people</source>
+            <translation>इतर लोक</translation>
+        </message>
+        <message>
+            <source>The home folders of other people who use this PC</source>
+            <translation>हा PC वापरणाऱ्या इतर लोकांचे होम फोल्डर</translation>
+        </message>
+        <message>
+            <source>System and reserved</source>
+            <translation>सिस्टम आणि राखीव</translation>
+        </message>
+        <message>
+            <source>What Wild OS needs to run: its settings and data, restore points, the swap file and reserved space</source>
+            <translation>Wild OS चालण्यासाठी आवश्यक गोष्टी: त्याच्या सेटिंग्ज आणि डेटा, रिस्टोअर पॉइंट्स, स्वॅप फाइल आणि राखीव जागा</translation>
+        </message>
+        <message>
+            <source>Other</source>
+            <translation>इतर</translation>
+        </message>
+        <message>
+            <source>Files and folders that don't fit the other categories</source>
+            <translation>इतर श्रेणींमध्ये न बसणाऱ्या फाइल्स आणि फोल्डर</translation>
+        </message>
+        <message>
+            <source>Wild OS and apps from packages</source>
+            <translation>Wild OS आणि पॅकेजेसमधील ॲप्स</translation>
+        </message>
+        <message>
+            <source>Flatpak apps</source>
+            <translation>Flatpak ॲप्स</translation>
+        </message>
+        <message>
+            <source>Apps from the Store and the runtimes they share</source>
+            <translation>Store मधील ॲप्स आणि ते सामायिक करतात ते रनटाइम्स</translation>
+        </message>
+        <message>
+            <source>Steam games</source>
+            <translation>Steam गेम्स</translation>
+        </message>
+        <message>
+            <source>Games in your Steam libraries on this drive</source>
+            <translation>या ड्राइव्हवरील तुमच्या Steam लायब्ररीमधील गेम्स</translation>
+        </message>
+        <message>
+            <source>Windows mode</source>
+            <translation>Windows मोड</translation>
+        </message>
+        <message>
+            <source>The disk Windows runs from</source>
+            <translation>Windows ज्या डिस्कवरून चालते ती डिस्क</translation>
+        </message>
+        <message>
+            <source>System files</source>
+            <translation>सिस्टम फाइल्स</translation>
+        </message>
+        <message>
+            <source>Wild OS's settings and data outside your home folder</source>
+            <translation>तुमच्या होम फोल्डरबाहेरील Wild OS च्या सेटिंग्ज आणि डेटा</translation>
+        </message>
+        <message>
+            <source>Restore points</source>
+            <translation>रिस्टोअर पॉइंट्स</translation>
+        </message>
+        <message>
+            <source>Copies of the system to go back to</source>
+            <translation>परत जाण्यासाठी सिस्टमच्या प्रती</translation>
+        </message>
+        <message>
+            <source>Measuring them needs an administrator, so their space is part of Other.</source>
+            <translation>ते मोजण्यासाठी प्रशासक आवश्यक आहे, म्हणून त्यांची जागा इतर मध्ये गणली जाते.</translation>
+        </message>
+        <message>
+            <source>Swap file</source>
+            <translation>स्वॅप फाइल</translation>
+        </message>
+        <message>
+            <source>Room for memory to move to when the RAM is full</source>
+            <translation>RAM भरल्यावर मेमरी हलवण्यासाठी जागा</translation>
+        </message>
+        <message>
+            <source>Reserved space</source>
+            <translation>राखीव जागा</translation>
+        </message>
+        <message>
+            <source>Kept free by the drive so the system can still start when it is full</source>
+            <translation>ड्राइव्ह भरल्यावरही सिस्टम सुरू होऊ शकावी म्हणून ड्राइव्हने मोकळी ठेवलेली जागा</translation>
+        </message>
+        <message>
+            <source>Storage used on other drives</source>
+            <translation>इतर ड्राइव्हवर वापरलेले स्टोरेज</translation>
+        </message>
+        <message>
+            <source>%1 free of %2</source>
+            <translation>%2 पैकी %1 मोकळे</translation>
         </message>
     </context>
     <context>

@@ -12090,10 +12090,6 @@
             <translation>Storan</translation>
         </message>
         <message>
-            <source>Disk space and the Recycle Bin</source>
-            <translation>Ruang cakera dan Tong Kitar Semula</translation>
-        </message>
-        <message>
             <source>Free up space</source>
             <translation>Bebaskan ruang</translation>
         </message>
@@ -12720,6 +12716,10 @@
         <message>
             <source>This computer, your files and the Recycle Bin on the desktop</source>
             <translation>Komputer ini, fail anda dan Tong Kitar Semula pada desktop</translation>
+        </message>
+        <message>
+            <source>What is using space on each drive</source>
+            <translation>Apa yang menggunakan ruang pada setiap pemacu</translation>
         </message>
     </context>
     <context>
@@ -19590,7 +19590,205 @@
         </message>
     </context>
     <context>
-        <name>StoragePage</name>
+        <name>StorageCategories</name>
+        <message>
+            <source>Looking at what is using space</source>
+            <translation>Melihat apa yang menggunakan ruang</translation>
+        </message>
+        <message>
+            <source>Not counted</source>
+            <translation>Tidak dikira</translation>
+        </message>
+        <message>
+            <source>Show fewer categories</source>
+            <translation>Tunjukkan lebih sedikit kategori</translation>
+        </message>
+        <message>
+            <source>Show more categories</source>
+            <translation>Tunjukkan lebih banyak kategori</translation>
+        </message>
+    </context>
+    <context>
+        <name>StorageCategoryView</name>
+        <message>
+            <source>Not counted</source>
+            <translation>Tidak dikira</translation>
+        </message>
+        <message>
+            <source>%1 of the %2 used on this drive</source>
+            <translation>%1 daripada %2 yang digunakan pada pemacu ini</translation>
+        </message>
+        <message>
+            <source>Open in Files</source>
+            <translation>Buka dalam Fail</translation>
+        </message>
+        <message>
+            <source>Biggest folders and files that fit no other category</source>
+            <translation>Folder dan fail terbesar yang tidak sesuai dengan mana-mana kategori lain</translation>
+        </message>
+        <message>
+            <source>Biggest folders and files</source>
+            <translation>Folder dan fail terbesar</translation>
+        </message>
+        <message>
+            <source>This folder is empty</source>
+            <translation>Folder ini kosong</translation>
+        </message>
+        <message>
+            <source>Nothing here could be looked at</source>
+            <translation>Tiada apa-apa di sini yang dapat diperiksa</translation>
+        </message>
+        <message>
+            <source>Files Wild OS can't look into</source>
+            <translation>Fail yang tidak dapat dilihat oleh Wild OS</translation>
+        </message>
+        <message>
+            <source>System files only an administrator can read, restore points and other people's files</source>
+            <translation>Fail sistem yang hanya boleh dibaca oleh pentadbir, titik pemulihan dan fail orang lain</translation>
+        </message>
+        <message>
+            <source>Folders only an administrator can read</source>
+            <translation>Folder yang hanya boleh dibaca oleh pentadbir</translation>
+        </message>
+        <message>
+            <source>Only its owner can open this folder, so it is not counted. Its space is part of Other.</source>
+            <translation>Hanya pemiliknya boleh membuka folder ini, jadi ia tidak dikira. Ruangnya termasuk dalam Lain-lain.</translation>
+        </message>
+        <message>
+            <source>%1 packages, Wild OS itself included</source>
+            <translation>%1 pakej, termasuk Wild OS sendiri</translation>
+        </message>
+        <message>
+            <source>Installed apps</source>
+            <translation>Apl dipasang</translation>
+        </message>
+        <message>
+            <source>Uninstall apps you no longer use</source>
+            <translation>Nyahpasang apl yang tidak lagi anda gunakan</translation>
+        </message>
+        <message>
+            <source>Biggest Flatpak apps</source>
+            <translation>Apl Flatpak terbesar</translation>
+        </message>
+        <message>
+            <source>Steam games</source>
+            <translation>Permainan Steam</translation>
+        </message>
+        <message>
+            <source>Biggest packages</source>
+            <translation>Pakej terbesar</translation>
+        </message>
+        <message>
+            <source>App caches</source>
+            <translation>Cache apl</translation>
+        </message>
+        <message>
+            <source>Files apps keep to start faster. They are made again when needed.</source>
+            <translation>Fail yang disimpan oleh apl supaya bermula lebih pantas. Fail ini dibuat semula apabila diperlukan.</translation>
+        </message>
+        <message>
+            <source>Recycle Bin</source>
+            <translation>Tong Kitar Semula</translation>
+        </message>
+        <message>
+            <source>Files you have deleted. Removing them here is for good.</source>
+            <translation>Fail yang telah anda padamkan. Mengalih keluarnya di sini adalah kekal.</translation>
+        </message>
+        <message>
+            <source>Update files already installed</source>
+            <translation>Fail kemas kini yang sudah dipasang</translation>
+        </message>
+        <message>
+            <source>Downloaded updates, old kernels and unused Flatpak runtimes. Needs an administrator's password.</source>
+            <translation>Kemas kini yang dimuat turun, kernel lama dan masa jalan Flatpak yang tidak digunakan. Memerlukan kata laluan pentadbir.</translation>
+        </message>
+        <message>
+            <source>%1 was removed</source>
+            <translation>%1 telah dialih keluar</translation>
+        </message>
+        <message>
+            <source>Nothing was removed</source>
+            <translation>Tiada apa-apa dialih keluar</translation>
+        </message>
+        <message>
+            <source>Files that open apps are using were left.</source>
+            <translation>Fail yang sedang digunakan oleh apl yang terbuka telah dibiarkan.</translation>
+        </message>
+        <message>
+            <source>Measuring what can be removed</source>
+            <translation>Mengukur apa yang boleh dialih keluar</translation>
+        </message>
+        <message>
+            <source>%1 can be removed</source>
+            <translation>%1 boleh dialih keluar</translation>
+        </message>
+        <message>
+            <source>Removing files</source>
+            <translation>Mengalih keluar fail</translation>
+        </message>
+        <message>
+            <source>Remove files</source>
+            <translation>Alih keluar fail</translation>
+        </message>
+        <message>
+            <source>Looked after automatically</source>
+            <translation>Diuruskan secara automatik</translation>
+        </message>
+        <message>
+            <source>Temporary folders</source>
+            <translation>Folder sementara</translation>
+        </message>
+        <message>
+            <source>Emptied when you restart, or after 30 days</source>
+            <translation>Dikosongkan apabila anda memulakan semula, atau selepas 30 hari</translation>
+        </message>
+        <message>
+            <source>System logs</source>
+            <translation>Log sistem</translation>
+        </message>
+        <message>
+            <source>Kept under a size limit, the oldest removed first</source>
+            <translation>Disimpan di bawah had saiz, yang paling lama dialih keluar dahulu</translation>
+        </message>
+        <message>
+            <source>More ways to free up space</source>
+            <translation>Lebih banyak cara untuk membebaskan ruang</translation>
+        </message>
+        <message>
+            <source>Old restore points, leftovers from removed apps and large downloads</source>
+            <translation>Titik pemulihan lama, sisa daripada apl yang dialih keluar dan muat turun yang besar</translation>
+        </message>
+        <message>
+            <source>Remove %1?</source>
+            <translation>Alih keluar %1?</translation>
+        </message>
+        <message>
+            <source>These files are removed for good. Your documents, pictures and settings are not touched.</source>
+            <translation>Fail ini dialih keluar secara kekal. Dokumen, gambar dan tetapan anda tidak disentuh.</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Batal</translation>
+        </message>
+        <message>
+            <source>Other users</source>
+            <translation>Pengguna lain</translation>
+        </message>
+        <message>
+            <source>Add or remove people who use this PC</source>
+            <translation>Tambah atau alih keluar orang yang menggunakan PC ini</translation>
+        </message>
+        <message>
+            <source>Free up space</source>
+            <translation>Bebaskan ruang</translation>
+        </message>
+        <message>
+            <source>Old restore points and update files can be cleared</source>
+            <translation>Titik pemulihan lama dan fail kemas kini boleh dikosongkan</translation>
+        </message>
+    </context>
+    <context>
+        <name>StorageDriveCard</name>
         <message>
             <source>%1 used of %2</source>
             <translation>%1 digunakan daripada %2</translation>
@@ -19599,6 +19797,9 @@
             <source>%1 free</source>
             <translation>%1 kosong</translation>
         </message>
+    </context>
+    <context>
+        <name>StoragePage</name>
         <message>
             <source>Free up space</source>
             <translation>Bebaskan ruang</translation>
@@ -19620,12 +19821,164 @@
             <translation>Format pemacu dan tukar partition</translation>
         </message>
         <message>
-            <source>See what is taking up space</source>
-            <translation>Lihat apa yang mengambil ruang</translation>
+            <source>Apps and features</source>
+            <translation>Apl dan ciri</translation>
         </message>
         <message>
-            <source>Open your Home folder in Files</source>
-            <translation>Buka folder Utama anda dalam Fail</translation>
+            <source>Wild OS and the apps installed with it, Flatpak apps, games and Windows mode</source>
+            <translation>Wild OS dan apl yang dipasang bersamanya, apl Flatpak, permainan dan Mod Windows</translation>
+        </message>
+        <message>
+            <source>Temporary files</source>
+            <translation>Fail sementara</translation>
+        </message>
+        <message>
+            <source>Files apps and updates leave behind, and the Recycle Bin</source>
+            <translation>Fail yang ditinggalkan oleh apl dan kemas kini, serta Tong Kitar Semula</translation>
+        </message>
+        <message>
+            <source>Documents</source>
+            <translation>Dokumen</translation>
+        </message>
+        <message>
+            <source>Your Documents folder</source>
+            <translation>Folder Dokumen anda</translation>
+        </message>
+        <message>
+            <source>Pictures</source>
+            <translation>Gambar</translation>
+        </message>
+        <message>
+            <source>Your Pictures folder</source>
+            <translation>Folder Gambar anda</translation>
+        </message>
+        <message>
+            <source>Videos</source>
+            <translation>Video</translation>
+        </message>
+        <message>
+            <source>Your Videos folder</source>
+            <translation>Folder Video anda</translation>
+        </message>
+        <message>
+            <source>Music</source>
+            <translation>Muzik</translation>
+        </message>
+        <message>
+            <source>Your Music folder</source>
+            <translation>Folder Muzik anda</translation>
+        </message>
+        <message>
+            <source>Downloads</source>
+            <translation>Muat Turun</translation>
+        </message>
+        <message>
+            <source>Your Downloads folder</source>
+            <translation>Folder Muat Turun anda</translation>
+        </message>
+        <message>
+            <source>Desktop</source>
+            <translation>Desktop</translation>
+        </message>
+        <message>
+            <source>Files on your desktop</source>
+            <translation>Fail pada desktop anda</translation>
+        </message>
+        <message>
+            <source>Other people</source>
+            <translation>Orang lain</translation>
+        </message>
+        <message>
+            <source>The home folders of other people who use this PC</source>
+            <translation>Folder utama orang lain yang menggunakan PC ini</translation>
+        </message>
+        <message>
+            <source>System and reserved</source>
+            <translation>Sistem dan dikhaskan</translation>
+        </message>
+        <message>
+            <source>What Wild OS needs to run: its settings and data, restore points, the swap file and reserved space</source>
+            <translation>Apa yang diperlukan Wild OS untuk berjalan: tetapan dan datanya, titik pemulihan, fail swap dan ruang dikhaskan</translation>
+        </message>
+        <message>
+            <source>Other</source>
+            <translation>Lain-lain</translation>
+        </message>
+        <message>
+            <source>Files and folders that don't fit the other categories</source>
+            <translation>Fail dan folder yang tidak sesuai dengan kategori lain</translation>
+        </message>
+        <message>
+            <source>Wild OS and apps from packages</source>
+            <translation>Wild OS dan apl daripada pakej</translation>
+        </message>
+        <message>
+            <source>Flatpak apps</source>
+            <translation>Apl Flatpak</translation>
+        </message>
+        <message>
+            <source>Apps from the Store and the runtimes they share</source>
+            <translation>Apl daripada Store dan masa jalan yang dikongsinya</translation>
+        </message>
+        <message>
+            <source>Steam games</source>
+            <translation>Permainan Steam</translation>
+        </message>
+        <message>
+            <source>Games in your Steam libraries on this drive</source>
+            <translation>Permainan dalam pustaka Steam anda pada pemacu ini</translation>
+        </message>
+        <message>
+            <source>Windows mode</source>
+            <translation>Mod Windows</translation>
+        </message>
+        <message>
+            <source>The disk Windows runs from</source>
+            <translation>Cakera tempat Windows berjalan</translation>
+        </message>
+        <message>
+            <source>System files</source>
+            <translation>Fail sistem</translation>
+        </message>
+        <message>
+            <source>Wild OS's settings and data outside your home folder</source>
+            <translation>Tetapan dan data Wild OS di luar folder utama anda</translation>
+        </message>
+        <message>
+            <source>Restore points</source>
+            <translation>Titik pemulihan</translation>
+        </message>
+        <message>
+            <source>Copies of the system to go back to</source>
+            <translation>Salinan sistem yang boleh anda kembali kepadanya</translation>
+        </message>
+        <message>
+            <source>Measuring them needs an administrator, so their space is part of Other.</source>
+            <translation>Mengukurnya memerlukan pentadbir, jadi ruangnya termasuk dalam Lain-lain.</translation>
+        </message>
+        <message>
+            <source>Swap file</source>
+            <translation>Fail swap</translation>
+        </message>
+        <message>
+            <source>Room for memory to move to when the RAM is full</source>
+            <translation>Ruang untuk memori dipindahkan apabila RAM penuh</translation>
+        </message>
+        <message>
+            <source>Reserved space</source>
+            <translation>Ruang dikhaskan</translation>
+        </message>
+        <message>
+            <source>Kept free by the drive so the system can still start when it is full</source>
+            <translation>Dikekalkan kosong oleh pemacu supaya sistem masih boleh dimulakan apabila pemacu penuh</translation>
+        </message>
+        <message>
+            <source>Storage used on other drives</source>
+            <translation>Storan yang digunakan pada pemacu lain</translation>
+        </message>
+        <message>
+            <source>%1 free of %2</source>
+            <translation>%1 kosong daripada %2</translation>
         </message>
     </context>
     <context>

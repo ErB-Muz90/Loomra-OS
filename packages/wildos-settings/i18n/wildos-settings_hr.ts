@@ -12106,10 +12106,6 @@
             <translation>Pohrana</translation>
         </message>
         <message>
-            <source>Disk space and the Recycle Bin</source>
-            <translation>Prostor na disku i koš za smeće</translation>
-        </message>
-        <message>
             <source>Free up space</source>
             <translation>Oslobodi prostor</translation>
         </message>
@@ -12736,6 +12732,10 @@
         <message>
             <source>This computer, your files and the Recycle Bin on the desktop</source>
             <translation>Ovo računalo, vaše datoteke i Koš za smeće na radnoj površini</translation>
+        </message>
+        <message>
+            <source>What is using space on each drive</source>
+            <translation>Što zauzima prostor na svakom pogonu</translation>
         </message>
     </context>
     <context>
@@ -19616,7 +19616,205 @@
         </message>
     </context>
     <context>
-        <name>StoragePage</name>
+        <name>StorageCategories</name>
+        <message>
+            <source>Looking at what is using space</source>
+            <translation>Provjerava se što zauzima prostor</translation>
+        </message>
+        <message>
+            <source>Not counted</source>
+            <translation>Nije izračunato</translation>
+        </message>
+        <message>
+            <source>Show fewer categories</source>
+            <translation>Prikaži manje kategorija</translation>
+        </message>
+        <message>
+            <source>Show more categories</source>
+            <translation>Prikaži više kategorija</translation>
+        </message>
+    </context>
+    <context>
+        <name>StorageCategoryView</name>
+        <message>
+            <source>Not counted</source>
+            <translation>Nije izračunato</translation>
+        </message>
+        <message>
+            <source>%1 of the %2 used on this drive</source>
+            <translation>%1 od %2 iskorištenih na ovom pogonu</translation>
+        </message>
+        <message>
+            <source>Open in Files</source>
+            <translation>Otvori u Datotekama</translation>
+        </message>
+        <message>
+            <source>Biggest folders and files that fit no other category</source>
+            <translation>Najveće mape i datoteke koje ne pripadaju nijednoj drugoj kategoriji</translation>
+        </message>
+        <message>
+            <source>Biggest folders and files</source>
+            <translation>Najveće mape i datoteke</translation>
+        </message>
+        <message>
+            <source>This folder is empty</source>
+            <translation>Ova je mapa prazna</translation>
+        </message>
+        <message>
+            <source>Nothing here could be looked at</source>
+            <translation>Ovdje se ništa nije moglo pregledati</translation>
+        </message>
+        <message>
+            <source>Files Wild OS can't look into</source>
+            <translation>Datoteke koje Wild OS ne može pregledati</translation>
+        </message>
+        <message>
+            <source>System files only an administrator can read, restore points and other people's files</source>
+            <translation>Datoteke sustava koje može čitati samo administrator, točke vraćanja i datoteke drugih osoba</translation>
+        </message>
+        <message>
+            <source>Folders only an administrator can read</source>
+            <translation>Mape koje može čitati samo administrator</translation>
+        </message>
+        <message>
+            <source>Only its owner can open this folder, so it is not counted. Its space is part of Other.</source>
+            <translation>Ovu mapu može otvoriti samo njezin vlasnik pa nije izračunata. Njezin prostor dio je kategorije Ostalo.</translation>
+        </message>
+        <message>
+            <source>%1 packages, Wild OS itself included</source>
+            <translation>Paketa: %1, uključujući sam Wild OS</translation>
+        </message>
+        <message>
+            <source>Installed apps</source>
+            <translation>Instalirane aplikacije</translation>
+        </message>
+        <message>
+            <source>Uninstall apps you no longer use</source>
+            <translation>Deinstalirajte aplikacije koje više ne koristite</translation>
+        </message>
+        <message>
+            <source>Biggest Flatpak apps</source>
+            <translation>Najveće Flatpak aplikacije</translation>
+        </message>
+        <message>
+            <source>Steam games</source>
+            <translation>Steam igre</translation>
+        </message>
+        <message>
+            <source>Biggest packages</source>
+            <translation>Najveći paketi</translation>
+        </message>
+        <message>
+            <source>App caches</source>
+            <translation>Predmemorije aplikacija</translation>
+        </message>
+        <message>
+            <source>Files apps keep to start faster. They are made again when needed.</source>
+            <translation>Datoteke koje aplikacije čuvaju da bi se brže pokretale. Ponovno se stvaraju kad su potrebne.</translation>
+        </message>
+        <message>
+            <source>Recycle Bin</source>
+            <translation>Koš za smeće</translation>
+        </message>
+        <message>
+            <source>Files you have deleted. Removing them here is for good.</source>
+            <translation>Datoteke koje ste izbrisali. Uklanjanje ovdje je trajno.</translation>
+        </message>
+        <message>
+            <source>Update files already installed</source>
+            <translation>Već instalirane datoteke ažuriranja</translation>
+        </message>
+        <message>
+            <source>Downloaded updates, old kernels and unused Flatpak runtimes. Needs an administrator's password.</source>
+            <translation>Preuzeta ažuriranja, stare jezgre i nekorištena Flatpak okruženja. Potrebna je zaporka administratora.</translation>
+        </message>
+        <message>
+            <source>%1 was removed</source>
+            <translation>Uklonjeno: %1</translation>
+        </message>
+        <message>
+            <source>Nothing was removed</source>
+            <translation>Ništa nije uklonjeno</translation>
+        </message>
+        <message>
+            <source>Files that open apps are using were left.</source>
+            <translation>Datoteke koje koriste otvorene aplikacije su zadržane.</translation>
+        </message>
+        <message>
+            <source>Measuring what can be removed</source>
+            <translation>Mjeri se što se može ukloniti</translation>
+        </message>
+        <message>
+            <source>%1 can be removed</source>
+            <translation>Može se ukloniti %1</translation>
+        </message>
+        <message>
+            <source>Removing files</source>
+            <translation>Uklanjanje datoteka</translation>
+        </message>
+        <message>
+            <source>Remove files</source>
+            <translation>Ukloni datoteke</translation>
+        </message>
+        <message>
+            <source>Looked after automatically</source>
+            <translation>Održava se automatski</translation>
+        </message>
+        <message>
+            <source>Temporary folders</source>
+            <translation>Privremene mape</translation>
+        </message>
+        <message>
+            <source>Emptied when you restart, or after 30 days</source>
+            <translation>Prazne se pri ponovnom pokretanju ili nakon 30 dana</translation>
+        </message>
+        <message>
+            <source>System logs</source>
+            <translation>Zapisnici sustava</translation>
+        </message>
+        <message>
+            <source>Kept under a size limit, the oldest removed first</source>
+            <translation>Drže se ispod ograničenja veličine, najstariji se uklanjaju prvi</translation>
+        </message>
+        <message>
+            <source>More ways to free up space</source>
+            <translation>Još načina za oslobađanje prostora</translation>
+        </message>
+        <message>
+            <source>Old restore points, leftovers from removed apps and large downloads</source>
+            <translation>Stare točke vraćanja, ostaci uklonjenih aplikacija i velika preuzimanja</translation>
+        </message>
+        <message>
+            <source>Remove %1?</source>
+            <translation>Ukloniti %1?</translation>
+        </message>
+        <message>
+            <source>These files are removed for good. Your documents, pictures and settings are not touched.</source>
+            <translation>Ove se datoteke trajno uklanjaju. Vaši dokumenti, slike i postavke ostaju netaknuti.</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Odustani</translation>
+        </message>
+        <message>
+            <source>Other users</source>
+            <translation>Drugi korisnici</translation>
+        </message>
+        <message>
+            <source>Add or remove people who use this PC</source>
+            <translation>Dodajte ili uklonite osobe koje koriste ovo računalo</translation>
+        </message>
+        <message>
+            <source>Free up space</source>
+            <translation>Oslobodi prostor</translation>
+        </message>
+        <message>
+            <source>Old restore points and update files can be cleared</source>
+            <translation>Stare točke vraćanja i datoteke ažuriranja mogu se očistiti</translation>
+        </message>
+    </context>
+    <context>
+        <name>StorageDriveCard</name>
         <message>
             <source>%1 used of %2</source>
             <translation>%1 iskorišteno od %2</translation>
@@ -19625,6 +19823,9 @@
             <source>%1 free</source>
             <translation>%1 slobodno</translation>
         </message>
+    </context>
+    <context>
+        <name>StoragePage</name>
         <message>
             <source>Free up space</source>
             <translation>Oslobodi prostor</translation>
@@ -19646,12 +19847,164 @@
             <translation>Formatirajte pogone i mijenjajte particije</translation>
         </message>
         <message>
-            <source>See what is taking up space</source>
-            <translation>Pogledajte što zauzima prostor</translation>
+            <source>Apps and features</source>
+            <translation>Aplikacije i značajke</translation>
         </message>
         <message>
-            <source>Open your Home folder in Files</source>
-            <translation>Otvorite svoju osobnu mapu u Datotekama</translation>
+            <source>Wild OS and the apps installed with it, Flatpak apps, games and Windows mode</source>
+            <translation>Wild OS i aplikacije instalirane s njim, Flatpak aplikacije, igre i Windows način rada</translation>
+        </message>
+        <message>
+            <source>Temporary files</source>
+            <translation>Privremene datoteke</translation>
+        </message>
+        <message>
+            <source>Files apps and updates leave behind, and the Recycle Bin</source>
+            <translation>Datoteke koje ostavljaju aplikacije i ažuriranja te Koš za smeće</translation>
+        </message>
+        <message>
+            <source>Documents</source>
+            <translation>Dokumenti</translation>
+        </message>
+        <message>
+            <source>Your Documents folder</source>
+            <translation>Vaša mapa Dokumenti</translation>
+        </message>
+        <message>
+            <source>Pictures</source>
+            <translation>Slike</translation>
+        </message>
+        <message>
+            <source>Your Pictures folder</source>
+            <translation>Vaša mapa Slike</translation>
+        </message>
+        <message>
+            <source>Videos</source>
+            <translation>Videozapisi</translation>
+        </message>
+        <message>
+            <source>Your Videos folder</source>
+            <translation>Vaša mapa Videozapisi</translation>
+        </message>
+        <message>
+            <source>Music</source>
+            <translation>Glazba</translation>
+        </message>
+        <message>
+            <source>Your Music folder</source>
+            <translation>Vaša mapa Glazba</translation>
+        </message>
+        <message>
+            <source>Downloads</source>
+            <translation>Preuzimanja</translation>
+        </message>
+        <message>
+            <source>Your Downloads folder</source>
+            <translation>Vaša mapa Preuzimanja</translation>
+        </message>
+        <message>
+            <source>Desktop</source>
+            <translation>Radna površina</translation>
+        </message>
+        <message>
+            <source>Files on your desktop</source>
+            <translation>Datoteke na vašoj radnoj površini</translation>
+        </message>
+        <message>
+            <source>Other people</source>
+            <translation>Druge osobe</translation>
+        </message>
+        <message>
+            <source>The home folders of other people who use this PC</source>
+            <translation>Osobne mape drugih osoba koje koriste ovo računalo</translation>
+        </message>
+        <message>
+            <source>System and reserved</source>
+            <translation>Sustav i rezervirano</translation>
+        </message>
+        <message>
+            <source>What Wild OS needs to run: its settings and data, restore points, the swap file and reserved space</source>
+            <translation>Ono što je Wild OS-u potrebno za rad: njegove postavke i podaci, točke vraćanja, datoteka razmjene i rezervirani prostor</translation>
+        </message>
+        <message>
+            <source>Other</source>
+            <translation>Ostalo</translation>
+        </message>
+        <message>
+            <source>Files and folders that don't fit the other categories</source>
+            <translation>Datoteke i mape koje ne pripadaju drugim kategorijama</translation>
+        </message>
+        <message>
+            <source>Wild OS and apps from packages</source>
+            <translation>Wild OS i aplikacije iz paketa</translation>
+        </message>
+        <message>
+            <source>Flatpak apps</source>
+            <translation>Flatpak aplikacije</translation>
+        </message>
+        <message>
+            <source>Apps from the Store and the runtimes they share</source>
+            <translation>Aplikacije iz Storea i okruženja koja dijele</translation>
+        </message>
+        <message>
+            <source>Steam games</source>
+            <translation>Steam igre</translation>
+        </message>
+        <message>
+            <source>Games in your Steam libraries on this drive</source>
+            <translation>Igre u vašim Steam bibliotekama na ovom pogonu</translation>
+        </message>
+        <message>
+            <source>Windows mode</source>
+            <translation>Windows način rada</translation>
+        </message>
+        <message>
+            <source>The disk Windows runs from</source>
+            <translation>Disk s kojeg se pokreće Windows</translation>
+        </message>
+        <message>
+            <source>System files</source>
+            <translation>Datoteke sustava</translation>
+        </message>
+        <message>
+            <source>Wild OS's settings and data outside your home folder</source>
+            <translation>Postavke i podaci Wild OS-a izvan vaše osobne mape</translation>
+        </message>
+        <message>
+            <source>Restore points</source>
+            <translation>Točke vraćanja</translation>
+        </message>
+        <message>
+            <source>Copies of the system to go back to</source>
+            <translation>Kopije sustava na koje se možete vratiti</translation>
+        </message>
+        <message>
+            <source>Measuring them needs an administrator, so their space is part of Other.</source>
+            <translation>Za njihovo mjerenje potreban je administrator pa je njihov prostor dio kategorije Ostalo.</translation>
+        </message>
+        <message>
+            <source>Swap file</source>
+            <translation>Datoteka razmjene</translation>
+        </message>
+        <message>
+            <source>Room for memory to move to when the RAM is full</source>
+            <translation>Prostor u koji se memorija premješta kad je RAM pun</translation>
+        </message>
+        <message>
+            <source>Reserved space</source>
+            <translation>Rezervirani prostor</translation>
+        </message>
+        <message>
+            <source>Kept free by the drive so the system can still start when it is full</source>
+            <translation>Pogon ga drži slobodnim kako bi se sustav mogao pokrenuti i kad je pun</translation>
+        </message>
+        <message>
+            <source>Storage used on other drives</source>
+            <translation>Pohrana iskorištena na drugim pogonima</translation>
+        </message>
+        <message>
+            <source>%1 free of %2</source>
+            <translation>%1 slobodno od %2</translation>
         </message>
     </context>
     <context>

@@ -12098,10 +12098,6 @@
             <translation>Opslag</translation>
         </message>
         <message>
-            <source>Disk space and the Recycle Bin</source>
-            <translation>Schijfruimte en de Prullenbak</translation>
-        </message>
-        <message>
             <source>Free up space</source>
             <translation>Ruimte vrijmaken</translation>
         </message>
@@ -12728,6 +12724,10 @@
         <message>
             <source>This computer, your files and the Recycle Bin on the desktop</source>
             <translation>Deze computer, je bestanden en de Prullenbak op het bureaublad</translation>
+        </message>
+        <message>
+            <source>What is using space on each drive</source>
+            <translation>Wat ruimte inneemt op elke schijf</translation>
         </message>
     </context>
     <context>
@@ -19603,7 +19603,205 @@
         </message>
     </context>
     <context>
-        <name>StoragePage</name>
+        <name>StorageCategories</name>
+        <message>
+            <source>Looking at what is using space</source>
+            <translation>Bekijken wat ruimte inneemt</translation>
+        </message>
+        <message>
+            <source>Not counted</source>
+            <translation>Niet meegeteld</translation>
+        </message>
+        <message>
+            <source>Show fewer categories</source>
+            <translation>Minder categorieën weergeven</translation>
+        </message>
+        <message>
+            <source>Show more categories</source>
+            <translation>Meer categorieën weergeven</translation>
+        </message>
+    </context>
+    <context>
+        <name>StorageCategoryView</name>
+        <message>
+            <source>Not counted</source>
+            <translation>Niet meegeteld</translation>
+        </message>
+        <message>
+            <source>%1 of the %2 used on this drive</source>
+            <translation>%1 van de %2 gebruikt op deze schijf</translation>
+        </message>
+        <message>
+            <source>Open in Files</source>
+            <translation>Openen in Bestanden</translation>
+        </message>
+        <message>
+            <source>Biggest folders and files that fit no other category</source>
+            <translation>Grootste mappen en bestanden die in geen andere categorie passen</translation>
+        </message>
+        <message>
+            <source>Biggest folders and files</source>
+            <translation>Grootste mappen en bestanden</translation>
+        </message>
+        <message>
+            <source>This folder is empty</source>
+            <translation>Deze map is leeg</translation>
+        </message>
+        <message>
+            <source>Nothing here could be looked at</source>
+            <translation>Hier kon niets worden bekeken</translation>
+        </message>
+        <message>
+            <source>Files Wild OS can't look into</source>
+            <translation>Bestanden waar Wild OS niet in kan kijken</translation>
+        </message>
+        <message>
+            <source>System files only an administrator can read, restore points and other people's files</source>
+            <translation>Systeembestanden die alleen een beheerder kan lezen, herstelpunten en bestanden van andere personen</translation>
+        </message>
+        <message>
+            <source>Folders only an administrator can read</source>
+            <translation>Mappen die alleen een beheerder kan lezen</translation>
+        </message>
+        <message>
+            <source>Only its owner can open this folder, so it is not counted. Its space is part of Other.</source>
+            <translation>Alleen de eigenaar kan deze map openen, dus wordt deze niet meegeteld. De ruimte valt onder Overig.</translation>
+        </message>
+        <message>
+            <source>%1 packages, Wild OS itself included</source>
+            <translation>%1 pakketten, inclusief Wild OS zelf</translation>
+        </message>
+        <message>
+            <source>Installed apps</source>
+            <translation>Geïnstalleerde apps</translation>
+        </message>
+        <message>
+            <source>Uninstall apps you no longer use</source>
+            <translation>Apps verwijderen die je niet meer gebruikt</translation>
+        </message>
+        <message>
+            <source>Biggest Flatpak apps</source>
+            <translation>Grootste Flatpak-apps</translation>
+        </message>
+        <message>
+            <source>Steam games</source>
+            <translation>Steam-games</translation>
+        </message>
+        <message>
+            <source>Biggest packages</source>
+            <translation>Grootste pakketten</translation>
+        </message>
+        <message>
+            <source>App caches</source>
+            <translation>App-caches</translation>
+        </message>
+        <message>
+            <source>Files apps keep to start faster. They are made again when needed.</source>
+            <translation>Bestanden die apps bewaren om sneller te starten. Ze worden opnieuw gemaakt wanneer dat nodig is.</translation>
+        </message>
+        <message>
+            <source>Recycle Bin</source>
+            <translation>Prullenbak</translation>
+        </message>
+        <message>
+            <source>Files you have deleted. Removing them here is for good.</source>
+            <translation>Bestanden die je hebt verwijderd. Hier verwijderen is definitief.</translation>
+        </message>
+        <message>
+            <source>Update files already installed</source>
+            <translation>Reeds geïnstalleerde updatebestanden</translation>
+        </message>
+        <message>
+            <source>Downloaded updates, old kernels and unused Flatpak runtimes. Needs an administrator's password.</source>
+            <translation>Gedownloade updates, oude kernels en ongebruikte Flatpak-runtimes. Hiervoor is het wachtwoord van een beheerder nodig.</translation>
+        </message>
+        <message>
+            <source>%1 was removed</source>
+            <translation>%1 is verwijderd</translation>
+        </message>
+        <message>
+            <source>Nothing was removed</source>
+            <translation>Er is niets verwijderd</translation>
+        </message>
+        <message>
+            <source>Files that open apps are using were left.</source>
+            <translation>Bestanden die geopende apps gebruiken, zijn blijven staan.</translation>
+        </message>
+        <message>
+            <source>Measuring what can be removed</source>
+            <translation>Meten wat kan worden verwijderd</translation>
+        </message>
+        <message>
+            <source>%1 can be removed</source>
+            <translation>%1 kan worden verwijderd</translation>
+        </message>
+        <message>
+            <source>Removing files</source>
+            <translation>Bestanden worden verwijderd</translation>
+        </message>
+        <message>
+            <source>Remove files</source>
+            <translation>Bestanden verwijderen</translation>
+        </message>
+        <message>
+            <source>Looked after automatically</source>
+            <translation>Wordt automatisch bijgehouden</translation>
+        </message>
+        <message>
+            <source>Temporary folders</source>
+            <translation>Tijdelijke mappen</translation>
+        </message>
+        <message>
+            <source>Emptied when you restart, or after 30 days</source>
+            <translation>Geleegd als je opnieuw opstart, of na 30 dagen</translation>
+        </message>
+        <message>
+            <source>System logs</source>
+            <translation>Systeemlogboeken</translation>
+        </message>
+        <message>
+            <source>Kept under a size limit, the oldest removed first</source>
+            <translation>Onder een maximale grootte gehouden, de oudste worden eerst verwijderd</translation>
+        </message>
+        <message>
+            <source>More ways to free up space</source>
+            <translation>Meer manieren om ruimte vrij te maken</translation>
+        </message>
+        <message>
+            <source>Old restore points, leftovers from removed apps and large downloads</source>
+            <translation>Oude herstelpunten, restanten van verwijderde apps en grote downloads</translation>
+        </message>
+        <message>
+            <source>Remove %1?</source>
+            <translation>%1 verwijderen?</translation>
+        </message>
+        <message>
+            <source>These files are removed for good. Your documents, pictures and settings are not touched.</source>
+            <translation>Deze bestanden worden definitief verwijderd. Je documenten, afbeeldingen en instellingen blijven ongemoeid.</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Annuleren</translation>
+        </message>
+        <message>
+            <source>Other users</source>
+            <translation>Andere gebruikers</translation>
+        </message>
+        <message>
+            <source>Add or remove people who use this PC</source>
+            <translation>Personen toevoegen of verwijderen die deze pc gebruiken</translation>
+        </message>
+        <message>
+            <source>Free up space</source>
+            <translation>Ruimte vrijmaken</translation>
+        </message>
+        <message>
+            <source>Old restore points and update files can be cleared</source>
+            <translation>Oude herstelpunten en updatebestanden kunnen worden gewist</translation>
+        </message>
+    </context>
+    <context>
+        <name>StorageDriveCard</name>
         <message>
             <source>%1 used of %2</source>
             <translation>%1 gebruikt van %2</translation>
@@ -19612,6 +19810,9 @@
             <source>%1 free</source>
             <translation>%1 vrij</translation>
         </message>
+    </context>
+    <context>
+        <name>StoragePage</name>
         <message>
             <source>Free up space</source>
             <translation>Ruimte vrijmaken</translation>
@@ -19633,12 +19834,164 @@
             <translation>Stations formatteren en partities wijzigen</translation>
         </message>
         <message>
-            <source>See what is taking up space</source>
-            <translation>Bekijken wat ruimte inneemt</translation>
+            <source>Apps and features</source>
+            <translation>Apps en onderdelen</translation>
         </message>
         <message>
-            <source>Open your Home folder in Files</source>
-            <translation>Je persoonlijke map openen in Bestanden</translation>
+            <source>Wild OS and the apps installed with it, Flatpak apps, games and Windows mode</source>
+            <translation>Wild OS en de apps die ermee zijn geïnstalleerd, Flatpak-apps, games en Windows-modus</translation>
+        </message>
+        <message>
+            <source>Temporary files</source>
+            <translation>Tijdelijke bestanden</translation>
+        </message>
+        <message>
+            <source>Files apps and updates leave behind, and the Recycle Bin</source>
+            <translation>Bestanden die apps en updates achterlaten, en de Prullenbak</translation>
+        </message>
+        <message>
+            <source>Documents</source>
+            <translation>Documenten</translation>
+        </message>
+        <message>
+            <source>Your Documents folder</source>
+            <translation>Je map Documenten</translation>
+        </message>
+        <message>
+            <source>Pictures</source>
+            <translation>Afbeeldingen</translation>
+        </message>
+        <message>
+            <source>Your Pictures folder</source>
+            <translation>Je map Afbeeldingen</translation>
+        </message>
+        <message>
+            <source>Videos</source>
+            <translation>Video's</translation>
+        </message>
+        <message>
+            <source>Your Videos folder</source>
+            <translation>Je map Video's</translation>
+        </message>
+        <message>
+            <source>Music</source>
+            <translation>Muziek</translation>
+        </message>
+        <message>
+            <source>Your Music folder</source>
+            <translation>Je map Muziek</translation>
+        </message>
+        <message>
+            <source>Downloads</source>
+            <translation>Downloads</translation>
+        </message>
+        <message>
+            <source>Your Downloads folder</source>
+            <translation>Je map Downloads</translation>
+        </message>
+        <message>
+            <source>Desktop</source>
+            <translation>Bureaublad</translation>
+        </message>
+        <message>
+            <source>Files on your desktop</source>
+            <translation>Bestanden op je bureaublad</translation>
+        </message>
+        <message>
+            <source>Other people</source>
+            <translation>Andere personen</translation>
+        </message>
+        <message>
+            <source>The home folders of other people who use this PC</source>
+            <translation>De persoonlijke mappen van andere personen die deze pc gebruiken</translation>
+        </message>
+        <message>
+            <source>System and reserved</source>
+            <translation>Systeem en gereserveerd</translation>
+        </message>
+        <message>
+            <source>What Wild OS needs to run: its settings and data, restore points, the swap file and reserved space</source>
+            <translation>Wat Wild OS nodig heeft om te werken: de instellingen en gegevens, herstelpunten, het wisselbestand en gereserveerde ruimte</translation>
+        </message>
+        <message>
+            <source>Other</source>
+            <translation>Overig</translation>
+        </message>
+        <message>
+            <source>Files and folders that don't fit the other categories</source>
+            <translation>Bestanden en mappen die niet in de andere categorieën passen</translation>
+        </message>
+        <message>
+            <source>Wild OS and apps from packages</source>
+            <translation>Wild OS en apps uit pakketten</translation>
+        </message>
+        <message>
+            <source>Flatpak apps</source>
+            <translation>Flatpak-apps</translation>
+        </message>
+        <message>
+            <source>Apps from the Store and the runtimes they share</source>
+            <translation>Apps uit de Store en de runtimes die ze delen</translation>
+        </message>
+        <message>
+            <source>Steam games</source>
+            <translation>Steam-games</translation>
+        </message>
+        <message>
+            <source>Games in your Steam libraries on this drive</source>
+            <translation>Games in je Steam-bibliotheken op deze schijf</translation>
+        </message>
+        <message>
+            <source>Windows mode</source>
+            <translation>Windows-modus</translation>
+        </message>
+        <message>
+            <source>The disk Windows runs from</source>
+            <translation>De schijf waarvan Windows draait</translation>
+        </message>
+        <message>
+            <source>System files</source>
+            <translation>Systeembestanden</translation>
+        </message>
+        <message>
+            <source>Wild OS's settings and data outside your home folder</source>
+            <translation>Instellingen en gegevens van Wild OS buiten je persoonlijke map</translation>
+        </message>
+        <message>
+            <source>Restore points</source>
+            <translation>Herstelpunten</translation>
+        </message>
+        <message>
+            <source>Copies of the system to go back to</source>
+            <translation>Kopieën van het systeem om naar terug te gaan</translation>
+        </message>
+        <message>
+            <source>Measuring them needs an administrator, so their space is part of Other.</source>
+            <translation>Voor het meten is een beheerder nodig, dus de ruimte valt onder Overig.</translation>
+        </message>
+        <message>
+            <source>Swap file</source>
+            <translation>Wisselbestand</translation>
+        </message>
+        <message>
+            <source>Room for memory to move to when the RAM is full</source>
+            <translation>Ruimte waar geheugen naartoe kan als het RAM vol is</translation>
+        </message>
+        <message>
+            <source>Reserved space</source>
+            <translation>Gereserveerde ruimte</translation>
+        </message>
+        <message>
+            <source>Kept free by the drive so the system can still start when it is full</source>
+            <translation>Door de schijf vrijgehouden zodat het systeem nog kan starten als de schijf vol is</translation>
+        </message>
+        <message>
+            <source>Storage used on other drives</source>
+            <translation>Opslag gebruikt op andere schijven</translation>
+        </message>
+        <message>
+            <source>%1 free of %2</source>
+            <translation>%1 vrij van %2</translation>
         </message>
     </context>
     <context>

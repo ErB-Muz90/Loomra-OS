@@ -12098,10 +12098,6 @@
             <translation>Storage</translation>
         </message>
         <message>
-            <source>Disk space and the Recycle Bin</source>
-            <translation>Espasyo ng disk at ang Recycle Bin</translation>
-        </message>
-        <message>
             <source>Free up space</source>
             <translation>Magpalaya ng espasyo</translation>
         </message>
@@ -12728,6 +12724,10 @@
         <message>
             <source>This computer, your files and the Recycle Bin on the desktop</source>
             <translation>Itong computer, ang iyong mga file at ang Recycle Bin sa desktop</translation>
+        </message>
+        <message>
+            <source>What is using space on each drive</source>
+            <translation>Kung ano ang gumagamit ng espasyo sa bawat drive</translation>
         </message>
     </context>
     <context>
@@ -19603,7 +19603,205 @@
         </message>
     </context>
     <context>
-        <name>StoragePage</name>
+        <name>StorageCategories</name>
+        <message>
+            <source>Looking at what is using space</source>
+            <translation>Tinitingnan kung ano ang gumagamit ng espasyo</translation>
+        </message>
+        <message>
+            <source>Not counted</source>
+            <translation>Hindi nabilang</translation>
+        </message>
+        <message>
+            <source>Show fewer categories</source>
+            <translation>Magpakita ng mas kaunting kategorya</translation>
+        </message>
+        <message>
+            <source>Show more categories</source>
+            <translation>Magpakita ng higit pang kategorya</translation>
+        </message>
+    </context>
+    <context>
+        <name>StorageCategoryView</name>
+        <message>
+            <source>Not counted</source>
+            <translation>Hindi nabilang</translation>
+        </message>
+        <message>
+            <source>%1 of the %2 used on this drive</source>
+            <translation>%1 sa %2 na nagamit sa drive na ito</translation>
+        </message>
+        <message>
+            <source>Open in Files</source>
+            <translation>Buksan sa Mga File</translation>
+        </message>
+        <message>
+            <source>Biggest folders and files that fit no other category</source>
+            <translation>Pinakamalalaking folder at file na hindi kasya sa ibang kategorya</translation>
+        </message>
+        <message>
+            <source>Biggest folders and files</source>
+            <translation>Pinakamalalaking folder at file</translation>
+        </message>
+        <message>
+            <source>This folder is empty</source>
+            <translation>Walang laman ang folder na ito</translation>
+        </message>
+        <message>
+            <source>Nothing here could be looked at</source>
+            <translation>Walang matingnan dito</translation>
+        </message>
+        <message>
+            <source>Files Wild OS can't look into</source>
+            <translation>Mga file na hindi matingnan ng Wild OS</translation>
+        </message>
+        <message>
+            <source>System files only an administrator can read, restore points and other people's files</source>
+            <translation>Mga system file na administrator lang ang makakabasa, mga restore point at mga file ng ibang tao</translation>
+        </message>
+        <message>
+            <source>Folders only an administrator can read</source>
+            <translation>Mga folder na administrator lang ang makakabasa</translation>
+        </message>
+        <message>
+            <source>Only its owner can open this folder, so it is not counted. Its space is part of Other.</source>
+            <translation>Ang may-ari lang nito ang makakapagbukas ng folder na ito, kaya hindi ito nabilang. Bahagi ng Iba pa ang espasyo nito.</translation>
+        </message>
+        <message>
+            <source>%1 packages, Wild OS itself included</source>
+            <translation>%1 package, kasama ang Wild OS mismo</translation>
+        </message>
+        <message>
+            <source>Installed apps</source>
+            <translation>Mga naka-install na app</translation>
+        </message>
+        <message>
+            <source>Uninstall apps you no longer use</source>
+            <translation>I-uninstall ang mga app na hindi mo na ginagamit</translation>
+        </message>
+        <message>
+            <source>Biggest Flatpak apps</source>
+            <translation>Pinakamalalaking Flatpak app</translation>
+        </message>
+        <message>
+            <source>Steam games</source>
+            <translation>Mga Steam game</translation>
+        </message>
+        <message>
+            <source>Biggest packages</source>
+            <translation>Pinakamalalaking package</translation>
+        </message>
+        <message>
+            <source>App caches</source>
+            <translation>Mga cache ng app</translation>
+        </message>
+        <message>
+            <source>Files apps keep to start faster. They are made again when needed.</source>
+            <translation>Mga file na itinatago ng mga app para mas mabilis magsimula. Ginagawa ulit ang mga ito kapag kailangan.</translation>
+        </message>
+        <message>
+            <source>Recycle Bin</source>
+            <translation>Recycle Bin</translation>
+        </message>
+        <message>
+            <source>Files you have deleted. Removing them here is for good.</source>
+            <translation>Mga file na binura mo. Permanente na ang pag-alis sa kanila rito.</translation>
+        </message>
+        <message>
+            <source>Update files already installed</source>
+            <translation>Mga update file na na-install na</translation>
+        </message>
+        <message>
+            <source>Downloaded updates, old kernels and unused Flatpak runtimes. Needs an administrator's password.</source>
+            <translation>Mga na-download na update, lumang kernel at hindi ginagamit na Flatpak runtime. Kailangan ng password ng administrator.</translation>
+        </message>
+        <message>
+            <source>%1 was removed</source>
+            <translation>Naalis ang %1</translation>
+        </message>
+        <message>
+            <source>Nothing was removed</source>
+            <translation>Walang naalis</translation>
+        </message>
+        <message>
+            <source>Files that open apps are using were left.</source>
+            <translation>Iniwan ang mga file na ginagamit ng mga bukas na app.</translation>
+        </message>
+        <message>
+            <source>Measuring what can be removed</source>
+            <translation>Sinusukat kung ano ang puwedeng alisin</translation>
+        </message>
+        <message>
+            <source>%1 can be removed</source>
+            <translation>Puwedeng alisin ang %1</translation>
+        </message>
+        <message>
+            <source>Removing files</source>
+            <translation>Inaalis ang mga file</translation>
+        </message>
+        <message>
+            <source>Remove files</source>
+            <translation>Alisin ang mga file</translation>
+        </message>
+        <message>
+            <source>Looked after automatically</source>
+            <translation>Awtomatikong inaasikaso</translation>
+        </message>
+        <message>
+            <source>Temporary folders</source>
+            <translation>Mga pansamantalang folder</translation>
+        </message>
+        <message>
+            <source>Emptied when you restart, or after 30 days</source>
+            <translation>Nililinis kapag nag-restart ka, o pagkalipas ng 30 araw</translation>
+        </message>
+        <message>
+            <source>System logs</source>
+            <translation>Mga system log</translation>
+        </message>
+        <message>
+            <source>Kept under a size limit, the oldest removed first</source>
+            <translation>Pinapanatili sa ilalim ng limitasyon sa laki, inaalis muna ang pinakaluma</translation>
+        </message>
+        <message>
+            <source>More ways to free up space</source>
+            <translation>Iba pang paraan para magpalaya ng espasyo</translation>
+        </message>
+        <message>
+            <source>Old restore points, leftovers from removed apps and large downloads</source>
+            <translation>Mga lumang restore point, mga tira mula sa mga inalis na app at malalaking download</translation>
+        </message>
+        <message>
+            <source>Remove %1?</source>
+            <translation>Alisin ang %1?</translation>
+        </message>
+        <message>
+            <source>These files are removed for good. Your documents, pictures and settings are not touched.</source>
+            <translation>Permanenteng aalisin ang mga file na ito. Hindi gagalawin ang iyong mga dokumento, larawan at setting.</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Kanselahin</translation>
+        </message>
+        <message>
+            <source>Other users</source>
+            <translation>Ibang mga user</translation>
+        </message>
+        <message>
+            <source>Add or remove people who use this PC</source>
+            <translation>Magdagdag o mag-alis ng mga taong gumagamit ng PC na ito</translation>
+        </message>
+        <message>
+            <source>Free up space</source>
+            <translation>Magpalaya ng espasyo</translation>
+        </message>
+        <message>
+            <source>Old restore points and update files can be cleared</source>
+            <translation>Puwedeng linisin ang mga lumang restore point at update file</translation>
+        </message>
+    </context>
+    <context>
+        <name>StorageDriveCard</name>
         <message>
             <source>%1 used of %2</source>
             <translation>%1 ang nagamit sa %2</translation>
@@ -19612,6 +19810,9 @@
             <source>%1 free</source>
             <translation>%1 ang libre</translation>
         </message>
+    </context>
+    <context>
+        <name>StoragePage</name>
         <message>
             <source>Free up space</source>
             <translation>Magpalaya ng espasyo</translation>
@@ -19633,12 +19834,164 @@
             <translation>I-format ang mga drive at baguhin ang mga partition</translation>
         </message>
         <message>
-            <source>See what is taking up space</source>
-            <translation>Tingnan kung ano ang kumukuha ng espasyo</translation>
+            <source>Apps and features</source>
+            <translation>Mga app at feature</translation>
         </message>
         <message>
-            <source>Open your Home folder in Files</source>
-            <translation>Buksan ang Home folder mo sa Mga File</translation>
+            <source>Wild OS and the apps installed with it, Flatpak apps, games and Windows mode</source>
+            <translation>Ang Wild OS at ang mga app na naka-install kasama nito, mga Flatpak app, mga game at Windows mode</translation>
+        </message>
+        <message>
+            <source>Temporary files</source>
+            <translation>Mga pansamantalang file</translation>
+        </message>
+        <message>
+            <source>Files apps and updates leave behind, and the Recycle Bin</source>
+            <translation>Mga file na iniiwan ng mga app at update, at ang Recycle Bin</translation>
+        </message>
+        <message>
+            <source>Documents</source>
+            <translation>Mga Dokumento</translation>
+        </message>
+        <message>
+            <source>Your Documents folder</source>
+            <translation>Ang iyong folder na Mga Dokumento</translation>
+        </message>
+        <message>
+            <source>Pictures</source>
+            <translation>Mga Larawan</translation>
+        </message>
+        <message>
+            <source>Your Pictures folder</source>
+            <translation>Ang iyong folder na Mga Larawan</translation>
+        </message>
+        <message>
+            <source>Videos</source>
+            <translation>Mga Video</translation>
+        </message>
+        <message>
+            <source>Your Videos folder</source>
+            <translation>Ang iyong folder na Mga Video</translation>
+        </message>
+        <message>
+            <source>Music</source>
+            <translation>Musika</translation>
+        </message>
+        <message>
+            <source>Your Music folder</source>
+            <translation>Ang iyong folder na Musika</translation>
+        </message>
+        <message>
+            <source>Downloads</source>
+            <translation>Mga Download</translation>
+        </message>
+        <message>
+            <source>Your Downloads folder</source>
+            <translation>Ang iyong folder na Mga Download</translation>
+        </message>
+        <message>
+            <source>Desktop</source>
+            <translation>Desktop</translation>
+        </message>
+        <message>
+            <source>Files on your desktop</source>
+            <translation>Mga file sa iyong desktop</translation>
+        </message>
+        <message>
+            <source>Other people</source>
+            <translation>Ibang mga tao</translation>
+        </message>
+        <message>
+            <source>The home folders of other people who use this PC</source>
+            <translation>Ang mga home folder ng ibang taong gumagamit ng PC na ito</translation>
+        </message>
+        <message>
+            <source>System and reserved</source>
+            <translation>System at nakareserba</translation>
+        </message>
+        <message>
+            <source>What Wild OS needs to run: its settings and data, restore points, the swap file and reserved space</source>
+            <translation>Ang kailangan ng Wild OS para tumakbo: ang mga setting at data nito, mga restore point, ang swap file at nakareserbang espasyo</translation>
+        </message>
+        <message>
+            <source>Other</source>
+            <translation>Iba pa</translation>
+        </message>
+        <message>
+            <source>Files and folders that don't fit the other categories</source>
+            <translation>Mga file at folder na hindi kasya sa ibang kategorya</translation>
+        </message>
+        <message>
+            <source>Wild OS and apps from packages</source>
+            <translation>Wild OS at mga app mula sa mga package</translation>
+        </message>
+        <message>
+            <source>Flatpak apps</source>
+            <translation>Mga Flatpak app</translation>
+        </message>
+        <message>
+            <source>Apps from the Store and the runtimes they share</source>
+            <translation>Mga app mula sa Store at ang mga runtime na pinagsasaluhan nila</translation>
+        </message>
+        <message>
+            <source>Steam games</source>
+            <translation>Mga Steam game</translation>
+        </message>
+        <message>
+            <source>Games in your Steam libraries on this drive</source>
+            <translation>Mga game sa iyong mga Steam library sa drive na ito</translation>
+        </message>
+        <message>
+            <source>Windows mode</source>
+            <translation>Windows mode</translation>
+        </message>
+        <message>
+            <source>The disk Windows runs from</source>
+            <translation>Ang disk na pinapatakbuhan ng Windows</translation>
+        </message>
+        <message>
+            <source>System files</source>
+            <translation>Mga system file</translation>
+        </message>
+        <message>
+            <source>Wild OS's settings and data outside your home folder</source>
+            <translation>Mga setting at data ng Wild OS sa labas ng iyong home folder</translation>
+        </message>
+        <message>
+            <source>Restore points</source>
+            <translation>Mga restore point</translation>
+        </message>
+        <message>
+            <source>Copies of the system to go back to</source>
+            <translation>Mga kopya ng system na puwedeng balikan</translation>
+        </message>
+        <message>
+            <source>Measuring them needs an administrator, so their space is part of Other.</source>
+            <translation>Kailangan ng administrator para sukatin ang mga ito, kaya bahagi ng Iba pa ang espasyo nila.</translation>
+        </message>
+        <message>
+            <source>Swap file</source>
+            <translation>Swap file</translation>
+        </message>
+        <message>
+            <source>Room for memory to move to when the RAM is full</source>
+            <translation>Espasyong malilipatan ng memory kapag puno na ang RAM</translation>
+        </message>
+        <message>
+            <source>Reserved space</source>
+            <translation>Nakareserbang espasyo</translation>
+        </message>
+        <message>
+            <source>Kept free by the drive so the system can still start when it is full</source>
+            <translation>Pinananatiling bakante ng drive para makapagsimula pa rin ang system kahit puno na ito</translation>
+        </message>
+        <message>
+            <source>Storage used on other drives</source>
+            <translation>Storage na nagamit sa ibang mga drive</translation>
+        </message>
+        <message>
+            <source>%1 free of %2</source>
+            <translation>%1 ang libre sa %2</translation>
         </message>
     </context>
     <context>

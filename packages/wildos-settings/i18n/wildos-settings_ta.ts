@@ -12098,10 +12098,6 @@
             <translation>சேமிப்பகம்</translation>
         </message>
         <message>
-            <source>Disk space and the Recycle Bin</source>
-            <translation>வட்டு இடம் மற்றும் மறுசுழற்சி தொட்டி</translation>
-        </message>
-        <message>
             <source>Free up space</source>
             <translation>இடத்தை விடுவி</translation>
         </message>
@@ -12728,6 +12724,10 @@
         <message>
             <source>This computer, your files and the Recycle Bin on the desktop</source>
             <translation>டெஸ்க்டாப்பில் இந்தக் கணினி, உங்கள் கோப்புகள் மற்றும் மறுசுழற்சி தொட்டி</translation>
+        </message>
+        <message>
+            <source>What is using space on each drive</source>
+            <translation>ஒவ்வொரு இயக்ககத்திலும் இடத்தைப் பயன்படுத்துவது எது</translation>
         </message>
     </context>
     <context>
@@ -19603,7 +19603,205 @@
         </message>
     </context>
     <context>
-        <name>StoragePage</name>
+        <name>StorageCategories</name>
+        <message>
+            <source>Looking at what is using space</source>
+            <translation>இடத்தைப் பயன்படுத்துவது எது எனப் பார்க்கிறது</translation>
+        </message>
+        <message>
+            <source>Not counted</source>
+            <translation>கணக்கிடப்படவில்லை</translation>
+        </message>
+        <message>
+            <source>Show fewer categories</source>
+            <translation>குறைவான வகைகளைக் காட்டு</translation>
+        </message>
+        <message>
+            <source>Show more categories</source>
+            <translation>மேலும் வகைகளைக் காட்டு</translation>
+        </message>
+    </context>
+    <context>
+        <name>StorageCategoryView</name>
+        <message>
+            <source>Not counted</source>
+            <translation>கணக்கிடப்படவில்லை</translation>
+        </message>
+        <message>
+            <source>%1 of the %2 used on this drive</source>
+            <translation>இந்த இயக்ககத்தில் பயன்படுத்தப்பட்ட %2 இல் %1</translation>
+        </message>
+        <message>
+            <source>Open in Files</source>
+            <translation>கோப்புகளில் திற</translation>
+        </message>
+        <message>
+            <source>Biggest folders and files that fit no other category</source>
+            <translation>வேறு எந்த வகையிலும் சேராத மிகப்பெரிய கோப்புறைகளும் கோப்புகளும்</translation>
+        </message>
+        <message>
+            <source>Biggest folders and files</source>
+            <translation>மிகப்பெரிய கோப்புறைகளும் கோப்புகளும்</translation>
+        </message>
+        <message>
+            <source>This folder is empty</source>
+            <translation>இந்தக் கோப்புறை காலியாக உள்ளது</translation>
+        </message>
+        <message>
+            <source>Nothing here could be looked at</source>
+            <translation>இங்கே எதையும் பார்க்க முடியவில்லை</translation>
+        </message>
+        <message>
+            <source>Files Wild OS can't look into</source>
+            <translation>Wild OS உள்ளே பார்க்க முடியாத கோப்புகள்</translation>
+        </message>
+        <message>
+            <source>System files only an administrator can read, restore points and other people's files</source>
+            <translation>நிர்வாகி மட்டுமே படிக்கக்கூடிய கணினிக் கோப்புகள், மீட்டெடுப்புப் புள்ளிகள் மற்றும் பிற நபர்களின் கோப்புகள்</translation>
+        </message>
+        <message>
+            <source>Folders only an administrator can read</source>
+            <translation>நிர்வாகி மட்டுமே படிக்கக்கூடிய கோப்புறைகள்</translation>
+        </message>
+        <message>
+            <source>Only its owner can open this folder, so it is not counted. Its space is part of Other.</source>
+            <translation>இந்தக் கோப்புறையை அதன் உரிமையாளர் மட்டுமே திறக்க முடியும், எனவே இது கணக்கிடப்படவில்லை. இதன் இடம் பிற என்பதில் சேரும்.</translation>
+        </message>
+        <message>
+            <source>%1 packages, Wild OS itself included</source>
+            <translation>%1 தொகுப்புகள், Wild OS உட்பட</translation>
+        </message>
+        <message>
+            <source>Installed apps</source>
+            <translation>நிறுவப்பட்ட பயன்பாடுகள்</translation>
+        </message>
+        <message>
+            <source>Uninstall apps you no longer use</source>
+            <translation>இனி பயன்படுத்தாத பயன்பாடுகளை நிறுவல் நீக்கவும்</translation>
+        </message>
+        <message>
+            <source>Biggest Flatpak apps</source>
+            <translation>மிகப்பெரிய Flatpak பயன்பாடுகள்</translation>
+        </message>
+        <message>
+            <source>Steam games</source>
+            <translation>Steam கேம்கள்</translation>
+        </message>
+        <message>
+            <source>Biggest packages</source>
+            <translation>மிகப்பெரிய தொகுப்புகள்</translation>
+        </message>
+        <message>
+            <source>App caches</source>
+            <translation>பயன்பாட்டுத் தற்காலிகச் சேமிப்புகள்</translation>
+        </message>
+        <message>
+            <source>Files apps keep to start faster. They are made again when needed.</source>
+            <translation>பயன்பாடுகள் வேகமாகத் தொடங்க வைத்திருக்கும் கோப்புகள். தேவைப்படும்போது இவை மீண்டும் உருவாக்கப்படும்.</translation>
+        </message>
+        <message>
+            <source>Recycle Bin</source>
+            <translation>மறுசுழற்சி தொட்டி</translation>
+        </message>
+        <message>
+            <source>Files you have deleted. Removing them here is for good.</source>
+            <translation>நீங்கள் நீக்கிய கோப்புகள். இங்கிருந்து அகற்றினால் நிரந்தரமாக நீங்கும்.</translation>
+        </message>
+        <message>
+            <source>Update files already installed</source>
+            <translation>ஏற்கெனவே நிறுவப்பட்ட புதுப்பிப்புக் கோப்புகள்</translation>
+        </message>
+        <message>
+            <source>Downloaded updates, old kernels and unused Flatpak runtimes. Needs an administrator's password.</source>
+            <translation>பதிவிறக்கப்பட்ட புதுப்பிப்புகள், பழைய கெர்னல்கள் மற்றும் பயன்படுத்தப்படாத Flatpak இயக்கச்சூழல்கள். நிர்வாகியின் கடவுச்சொல் தேவை.</translation>
+        </message>
+        <message>
+            <source>%1 was removed</source>
+            <translation>%1 அகற்றப்பட்டது</translation>
+        </message>
+        <message>
+            <source>Nothing was removed</source>
+            <translation>எதுவும் அகற்றப்படவில்லை</translation>
+        </message>
+        <message>
+            <source>Files that open apps are using were left.</source>
+            <translation>திறந்திருக்கும் பயன்பாடுகள் பயன்படுத்தும் கோப்புகள் விடப்பட்டன.</translation>
+        </message>
+        <message>
+            <source>Measuring what can be removed</source>
+            <translation>அகற்றக்கூடியதை அளவிடுகிறது</translation>
+        </message>
+        <message>
+            <source>%1 can be removed</source>
+            <translation>%1 அகற்றலாம்</translation>
+        </message>
+        <message>
+            <source>Removing files</source>
+            <translation>கோப்புகளை அகற்றுகிறது</translation>
+        </message>
+        <message>
+            <source>Remove files</source>
+            <translation>கோப்புகளை அகற்று</translation>
+        </message>
+        <message>
+            <source>Looked after automatically</source>
+            <translation>தானாகவே பராமரிக்கப்படுகிறது</translation>
+        </message>
+        <message>
+            <source>Temporary folders</source>
+            <translation>தற்காலிகக் கோப்புறைகள்</translation>
+        </message>
+        <message>
+            <source>Emptied when you restart, or after 30 days</source>
+            <translation>மறுதொடக்கம் செய்யும்போது அல்லது 30 நாட்களுக்குப் பிறகு காலியாக்கப்படும்</translation>
+        </message>
+        <message>
+            <source>System logs</source>
+            <translation>கணினிப் பதிவுகள்</translation>
+        </message>
+        <message>
+            <source>Kept under a size limit, the oldest removed first</source>
+            <translation>அளவு வரம்புக்குள் வைக்கப்படும், பழையவை முதலில் அகற்றப்படும்</translation>
+        </message>
+        <message>
+            <source>More ways to free up space</source>
+            <translation>இடத்தை விடுவிக்க மேலும் வழிகள்</translation>
+        </message>
+        <message>
+            <source>Old restore points, leftovers from removed apps and large downloads</source>
+            <translation>பழைய மீட்டெடுப்புப் புள்ளிகள், அகற்றப்பட்ட பயன்பாடுகளின் மீதங்கள் மற்றும் பெரிய பதிவிறக்கங்கள்</translation>
+        </message>
+        <message>
+            <source>Remove %1?</source>
+            <translation>%1 அகற்றவா?</translation>
+        </message>
+        <message>
+            <source>These files are removed for good. Your documents, pictures and settings are not touched.</source>
+            <translation>இந்தக் கோப்புகள் நிரந்தரமாக அகற்றப்படும். உங்கள் ஆவணங்கள், படங்கள் மற்றும் அமைப்புகள் தொடப்படாது.</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>ரத்துசெய்</translation>
+        </message>
+        <message>
+            <source>Other users</source>
+            <translation>பிற பயனர்கள்</translation>
+        </message>
+        <message>
+            <source>Add or remove people who use this PC</source>
+            <translation>இந்த PC ஐப் பயன்படுத்தும் நபர்களைச் சேர்க்கவும் அல்லது அகற்றவும்</translation>
+        </message>
+        <message>
+            <source>Free up space</source>
+            <translation>இடத்தை விடுவி</translation>
+        </message>
+        <message>
+            <source>Old restore points and update files can be cleared</source>
+            <translation>பழைய மீட்டெடுப்புப் புள்ளிகளையும் புதுப்பிப்புக் கோப்புகளையும் அழிக்கலாம்</translation>
+        </message>
+    </context>
+    <context>
+        <name>StorageDriveCard</name>
         <message>
             <source>%1 used of %2</source>
             <translation>%2 இல் %1 பயன்படுத்தப்பட்டது</translation>
@@ -19612,6 +19810,9 @@
             <source>%1 free</source>
             <translation>%1 காலி</translation>
         </message>
+    </context>
+    <context>
+        <name>StoragePage</name>
         <message>
             <source>Free up space</source>
             <translation>இடத்தை விடுவி</translation>
@@ -19633,12 +19834,164 @@
             <translation>டிரைவ்களை வடிவமைத்து பகிர்வுகளை மாற்று</translation>
         </message>
         <message>
-            <source>See what is taking up space</source>
-            <translation>எது இடத்தை எடுக்கிறது என்று பார்</translation>
+            <source>Apps and features</source>
+            <translation>பயன்பாடுகள் மற்றும் அம்சங்கள்</translation>
         </message>
         <message>
-            <source>Open your Home folder in Files</source>
-            <translation>கோப்புகளில் உங்கள் முகப்புக் கோப்புறையைத் திற</translation>
+            <source>Wild OS and the apps installed with it, Flatpak apps, games and Windows mode</source>
+            <translation>Wild OS மற்றும் அதனுடன் நிறுவப்பட்ட பயன்பாடுகள், Flatpak பயன்பாடுகள், கேம்கள் மற்றும் Windows பயன்முறை</translation>
+        </message>
+        <message>
+            <source>Temporary files</source>
+            <translation>தற்காலிகக் கோப்புகள்</translation>
+        </message>
+        <message>
+            <source>Files apps and updates leave behind, and the Recycle Bin</source>
+            <translation>பயன்பாடுகளும் புதுப்பிப்புகளும் விட்டுச்செல்லும் கோப்புகள், மற்றும் மறுசுழற்சி தொட்டி</translation>
+        </message>
+        <message>
+            <source>Documents</source>
+            <translation>ஆவணங்கள்</translation>
+        </message>
+        <message>
+            <source>Your Documents folder</source>
+            <translation>உங்கள் ஆவணங்கள் கோப்புறை</translation>
+        </message>
+        <message>
+            <source>Pictures</source>
+            <translation>படங்கள்</translation>
+        </message>
+        <message>
+            <source>Your Pictures folder</source>
+            <translation>உங்கள் படங்கள் கோப்புறை</translation>
+        </message>
+        <message>
+            <source>Videos</source>
+            <translation>வீடியோக்கள்</translation>
+        </message>
+        <message>
+            <source>Your Videos folder</source>
+            <translation>உங்கள் வீடியோக்கள் கோப்புறை</translation>
+        </message>
+        <message>
+            <source>Music</source>
+            <translation>இசை</translation>
+        </message>
+        <message>
+            <source>Your Music folder</source>
+            <translation>உங்கள் இசை கோப்புறை</translation>
+        </message>
+        <message>
+            <source>Downloads</source>
+            <translation>பதிவிறக்கங்கள்</translation>
+        </message>
+        <message>
+            <source>Your Downloads folder</source>
+            <translation>உங்கள் பதிவிறக்கங்கள் கோப்புறை</translation>
+        </message>
+        <message>
+            <source>Desktop</source>
+            <translation>டெஸ்க்டாப்</translation>
+        </message>
+        <message>
+            <source>Files on your desktop</source>
+            <translation>உங்கள் டெஸ்க்டாப்பில் உள்ள கோப்புகள்</translation>
+        </message>
+        <message>
+            <source>Other people</source>
+            <translation>பிற நபர்கள்</translation>
+        </message>
+        <message>
+            <source>The home folders of other people who use this PC</source>
+            <translation>இந்த PC ஐப் பயன்படுத்தும் பிற நபர்களின் முகப்புக் கோப்புறைகள்</translation>
+        </message>
+        <message>
+            <source>System and reserved</source>
+            <translation>கணினி மற்றும் ஒதுக்கப்பட்டவை</translation>
+        </message>
+        <message>
+            <source>What Wild OS needs to run: its settings and data, restore points, the swap file and reserved space</source>
+            <translation>Wild OS இயங்கத் தேவையானவை: அதன் அமைப்புகள் மற்றும் தரவு, மீட்டெடுப்புப் புள்ளிகள், ஸ்வாப் கோப்பு மற்றும் ஒதுக்கப்பட்ட இடம்</translation>
+        </message>
+        <message>
+            <source>Other</source>
+            <translation>பிற</translation>
+        </message>
+        <message>
+            <source>Files and folders that don't fit the other categories</source>
+            <translation>மற்ற வகைகளில் சேராத கோப்புகளும் கோப்புறைகளும்</translation>
+        </message>
+        <message>
+            <source>Wild OS and apps from packages</source>
+            <translation>Wild OS மற்றும் தொகுப்புகளிலிருந்து வந்த பயன்பாடுகள்</translation>
+        </message>
+        <message>
+            <source>Flatpak apps</source>
+            <translation>Flatpak பயன்பாடுகள்</translation>
+        </message>
+        <message>
+            <source>Apps from the Store and the runtimes they share</source>
+            <translation>Store இலிருந்து வந்த பயன்பாடுகளும் அவை பகிரும் இயக்கச்சூழல்களும்</translation>
+        </message>
+        <message>
+            <source>Steam games</source>
+            <translation>Steam கேம்கள்</translation>
+        </message>
+        <message>
+            <source>Games in your Steam libraries on this drive</source>
+            <translation>இந்த இயக்ககத்தில் உள்ள உங்கள் Steam நூலகங்களில் உள்ள கேம்கள்</translation>
+        </message>
+        <message>
+            <source>Windows mode</source>
+            <translation>Windows பயன்முறை</translation>
+        </message>
+        <message>
+            <source>The disk Windows runs from</source>
+            <translation>Windows இயங்கும் வட்டு</translation>
+        </message>
+        <message>
+            <source>System files</source>
+            <translation>கணினிக் கோப்புகள்</translation>
+        </message>
+        <message>
+            <source>Wild OS's settings and data outside your home folder</source>
+            <translation>உங்கள் முகப்புக் கோப்புறைக்கு வெளியே உள்ள Wild OS இன் அமைப்புகளும் தரவும்</translation>
+        </message>
+        <message>
+            <source>Restore points</source>
+            <translation>மீட்டெடுப்புப் புள்ளிகள்</translation>
+        </message>
+        <message>
+            <source>Copies of the system to go back to</source>
+            <translation>திரும்பிச் செல்லக்கூடிய கணினியின் நகல்கள்</translation>
+        </message>
+        <message>
+            <source>Measuring them needs an administrator, so their space is part of Other.</source>
+            <translation>இவற்றை அளவிட நிர்வாகி தேவை, எனவே இவற்றின் இடம் பிற என்பதில் சேரும்.</translation>
+        </message>
+        <message>
+            <source>Swap file</source>
+            <translation>ஸ்வாப் கோப்பு</translation>
+        </message>
+        <message>
+            <source>Room for memory to move to when the RAM is full</source>
+            <translation>RAM நிரம்பும்போது நினைவகம் நகர்வதற்கான இடம்</translation>
+        </message>
+        <message>
+            <source>Reserved space</source>
+            <translation>ஒதுக்கப்பட்ட இடம்</translation>
+        </message>
+        <message>
+            <source>Kept free by the drive so the system can still start when it is full</source>
+            <translation>இயக்ககம் நிரம்பினாலும் கணினி தொடங்க இயக்ககம் காலியாக வைத்திருக்கும் இடம்</translation>
+        </message>
+        <message>
+            <source>Storage used on other drives</source>
+            <translation>பிற இயக்ககங்களில் பயன்படுத்தப்பட்ட சேமிப்பகம்</translation>
+        </message>
+        <message>
+            <source>%1 free of %2</source>
+            <translation>%2 இல் %1 காலி</translation>
         </message>
     </context>
     <context>

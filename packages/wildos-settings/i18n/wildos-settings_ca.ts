@@ -12098,10 +12098,6 @@
             <translation>Emmagatzematge</translation>
         </message>
         <message>
-            <source>Disk space and the Recycle Bin</source>
-            <translation>Espai del disc i la Paperera de reciclatge</translation>
-        </message>
-        <message>
             <source>Free up space</source>
             <translation>Allibera espai</translation>
         </message>
@@ -12728,6 +12724,10 @@
         <message>
             <source>This computer, your files and the Recycle Bin on the desktop</source>
             <translation>Aquest ordinador, els teus fitxers i la Paperera de reciclatge a l'escriptori</translation>
+        </message>
+        <message>
+            <source>What is using space on each drive</source>
+            <translation>Què ocupa espai a cada unitat</translation>
         </message>
     </context>
     <context>
@@ -19603,7 +19603,205 @@
         </message>
     </context>
     <context>
-        <name>StoragePage</name>
+        <name>StorageCategories</name>
+        <message>
+            <source>Looking at what is using space</source>
+            <translation>S'està comprovant què ocupa espai</translation>
+        </message>
+        <message>
+            <source>Not counted</source>
+            <translation>No comptat</translation>
+        </message>
+        <message>
+            <source>Show fewer categories</source>
+            <translation>Mostra menys categories</translation>
+        </message>
+        <message>
+            <source>Show more categories</source>
+            <translation>Mostra més categories</translation>
+        </message>
+    </context>
+    <context>
+        <name>StorageCategoryView</name>
+        <message>
+            <source>Not counted</source>
+            <translation>No comptat</translation>
+        </message>
+        <message>
+            <source>%1 of the %2 used on this drive</source>
+            <translation>%1 dels %2 utilitzats en aquesta unitat</translation>
+        </message>
+        <message>
+            <source>Open in Files</source>
+            <translation>Obre a Fitxers</translation>
+        </message>
+        <message>
+            <source>Biggest folders and files that fit no other category</source>
+            <translation>Carpetes i fitxers més grans que no encaixen en cap altra categoria</translation>
+        </message>
+        <message>
+            <source>Biggest folders and files</source>
+            <translation>Carpetes i fitxers més grans</translation>
+        </message>
+        <message>
+            <source>This folder is empty</source>
+            <translation>Aquesta carpeta és buida</translation>
+        </message>
+        <message>
+            <source>Nothing here could be looked at</source>
+            <translation>No s'ha pogut examinar res aquí</translation>
+        </message>
+        <message>
+            <source>Files Wild OS can't look into</source>
+            <translation>Fitxers que Wild OS no pot examinar</translation>
+        </message>
+        <message>
+            <source>System files only an administrator can read, restore points and other people's files</source>
+            <translation>Fitxers del sistema que només pot llegir un administrador, punts de restauració i fitxers d'altres persones</translation>
+        </message>
+        <message>
+            <source>Folders only an administrator can read</source>
+            <translation>Carpetes que només pot llegir un administrador</translation>
+        </message>
+        <message>
+            <source>Only its owner can open this folder, so it is not counted. Its space is part of Other.</source>
+            <translation>Només el propietari pot obrir aquesta carpeta, així que no es compta. El seu espai forma part d'Altres.</translation>
+        </message>
+        <message>
+            <source>%1 packages, Wild OS itself included</source>
+            <translation>%1 paquets, inclòs el mateix Wild OS</translation>
+        </message>
+        <message>
+            <source>Installed apps</source>
+            <translation>Aplicacions instal·lades</translation>
+        </message>
+        <message>
+            <source>Uninstall apps you no longer use</source>
+            <translation>Desinstal·la les aplicacions que ja no facis servir</translation>
+        </message>
+        <message>
+            <source>Biggest Flatpak apps</source>
+            <translation>Aplicacions Flatpak més grans</translation>
+        </message>
+        <message>
+            <source>Steam games</source>
+            <translation>Jocs de Steam</translation>
+        </message>
+        <message>
+            <source>Biggest packages</source>
+            <translation>Paquets més grans</translation>
+        </message>
+        <message>
+            <source>App caches</source>
+            <translation>Memòries cau d'aplicacions</translation>
+        </message>
+        <message>
+            <source>Files apps keep to start faster. They are made again when needed.</source>
+            <translation>Fitxers que les aplicacions guarden per iniciar-se més de pressa. Es tornen a crear quan cal.</translation>
+        </message>
+        <message>
+            <source>Recycle Bin</source>
+            <translation>Paperera de reciclatge</translation>
+        </message>
+        <message>
+            <source>Files you have deleted. Removing them here is for good.</source>
+            <translation>Fitxers que has suprimit. Si els elimines aquí, desapareixen per sempre.</translation>
+        </message>
+        <message>
+            <source>Update files already installed</source>
+            <translation>Fitxers d'actualització ja instal·lats</translation>
+        </message>
+        <message>
+            <source>Downloaded updates, old kernels and unused Flatpak runtimes. Needs an administrator's password.</source>
+            <translation>Actualitzacions baixades, nuclis antics i runtimes de Flatpak sense ús. Cal la contrasenya d'un administrador.</translation>
+        </message>
+        <message>
+            <source>%1 was removed</source>
+            <translation>S'han eliminat %1</translation>
+        </message>
+        <message>
+            <source>Nothing was removed</source>
+            <translation>No s'ha eliminat res</translation>
+        </message>
+        <message>
+            <source>Files that open apps are using were left.</source>
+            <translation>S'han deixat els fitxers que fan servir les aplicacions obertes.</translation>
+        </message>
+        <message>
+            <source>Measuring what can be removed</source>
+            <translation>S'està calculant què es pot eliminar</translation>
+        </message>
+        <message>
+            <source>%1 can be removed</source>
+            <translation>Es poden eliminar %1</translation>
+        </message>
+        <message>
+            <source>Removing files</source>
+            <translation>S'estan eliminant els fitxers</translation>
+        </message>
+        <message>
+            <source>Remove files</source>
+            <translation>Elimina els fitxers</translation>
+        </message>
+        <message>
+            <source>Looked after automatically</source>
+            <translation>Es gestiona automàticament</translation>
+        </message>
+        <message>
+            <source>Temporary folders</source>
+            <translation>Carpetes temporals</translation>
+        </message>
+        <message>
+            <source>Emptied when you restart, or after 30 days</source>
+            <translation>Es buiden en reiniciar o al cap de 30 dies</translation>
+        </message>
+        <message>
+            <source>System logs</source>
+            <translation>Registres del sistema</translation>
+        </message>
+        <message>
+            <source>Kept under a size limit, the oldest removed first</source>
+            <translation>Es mantenen per sota d'un límit de mida i s'eliminen primer els més antics</translation>
+        </message>
+        <message>
+            <source>More ways to free up space</source>
+            <translation>Més maneres d'alliberar espai</translation>
+        </message>
+        <message>
+            <source>Old restore points, leftovers from removed apps and large downloads</source>
+            <translation>Punts de restauració antics, restes d'aplicacions eliminades i baixades grans</translation>
+        </message>
+        <message>
+            <source>Remove %1?</source>
+            <translation>Vols eliminar %1?</translation>
+        </message>
+        <message>
+            <source>These files are removed for good. Your documents, pictures and settings are not touched.</source>
+            <translation>Aquests fitxers s'eliminen per sempre. Els teus documents, imatges i configuració no es toquen.</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Cancel·la</translation>
+        </message>
+        <message>
+            <source>Other users</source>
+            <translation>Altres usuaris</translation>
+        </message>
+        <message>
+            <source>Add or remove people who use this PC</source>
+            <translation>Afegeix o elimina les persones que fan servir aquest PC</translation>
+        </message>
+        <message>
+            <source>Free up space</source>
+            <translation>Allibera espai</translation>
+        </message>
+        <message>
+            <source>Old restore points and update files can be cleared</source>
+            <translation>Es poden netejar els punts de restauració antics i els fitxers d'actualització</translation>
+        </message>
+    </context>
+    <context>
+        <name>StorageDriveCard</name>
         <message>
             <source>%1 used of %2</source>
             <translation>%1 utilitzats de %2</translation>
@@ -19612,6 +19810,9 @@
             <source>%1 free</source>
             <translation>%1 lliures</translation>
         </message>
+    </context>
+    <context>
+        <name>StoragePage</name>
         <message>
             <source>Free up space</source>
             <translation>Allibera espai</translation>
@@ -19633,12 +19834,164 @@
             <translation>Formata unitats i canvia particions</translation>
         </message>
         <message>
-            <source>See what is taking up space</source>
-            <translation>Mira què ocupa espai</translation>
+            <source>Apps and features</source>
+            <translation>Aplicacions i característiques</translation>
         </message>
         <message>
-            <source>Open your Home folder in Files</source>
-            <translation>Obre la carpeta personal a Fitxers</translation>
+            <source>Wild OS and the apps installed with it, Flatpak apps, games and Windows mode</source>
+            <translation>Wild OS i les aplicacions instal·lades amb ell, aplicacions Flatpak, jocs i el mode Windows</translation>
+        </message>
+        <message>
+            <source>Temporary files</source>
+            <translation>Fitxers temporals</translation>
+        </message>
+        <message>
+            <source>Files apps and updates leave behind, and the Recycle Bin</source>
+            <translation>Fitxers que deixen les aplicacions i les actualitzacions, i la Paperera de reciclatge</translation>
+        </message>
+        <message>
+            <source>Documents</source>
+            <translation>Documents</translation>
+        </message>
+        <message>
+            <source>Your Documents folder</source>
+            <translation>La teva carpeta Documents</translation>
+        </message>
+        <message>
+            <source>Pictures</source>
+            <translation>Imatges</translation>
+        </message>
+        <message>
+            <source>Your Pictures folder</source>
+            <translation>La teva carpeta Imatges</translation>
+        </message>
+        <message>
+            <source>Videos</source>
+            <translation>Vídeos</translation>
+        </message>
+        <message>
+            <source>Your Videos folder</source>
+            <translation>La teva carpeta Vídeos</translation>
+        </message>
+        <message>
+            <source>Music</source>
+            <translation>Música</translation>
+        </message>
+        <message>
+            <source>Your Music folder</source>
+            <translation>La teva carpeta Música</translation>
+        </message>
+        <message>
+            <source>Downloads</source>
+            <translation>Baixades</translation>
+        </message>
+        <message>
+            <source>Your Downloads folder</source>
+            <translation>La teva carpeta Baixades</translation>
+        </message>
+        <message>
+            <source>Desktop</source>
+            <translation>Escriptori</translation>
+        </message>
+        <message>
+            <source>Files on your desktop</source>
+            <translation>Fitxers de l'escriptori</translation>
+        </message>
+        <message>
+            <source>Other people</source>
+            <translation>Altres persones</translation>
+        </message>
+        <message>
+            <source>The home folders of other people who use this PC</source>
+            <translation>Les carpetes personals d'altres persones que fan servir aquest PC</translation>
+        </message>
+        <message>
+            <source>System and reserved</source>
+            <translation>Sistema i reservat</translation>
+        </message>
+        <message>
+            <source>What Wild OS needs to run: its settings and data, restore points, the swap file and reserved space</source>
+            <translation>El que Wild OS necessita per funcionar: la configuració i les dades, els punts de restauració, el fitxer d'intercanvi i l'espai reservat</translation>
+        </message>
+        <message>
+            <source>Other</source>
+            <translation>Altres</translation>
+        </message>
+        <message>
+            <source>Files and folders that don't fit the other categories</source>
+            <translation>Fitxers i carpetes que no encaixen en les altres categories</translation>
+        </message>
+        <message>
+            <source>Wild OS and apps from packages</source>
+            <translation>Wild OS i aplicacions de paquets</translation>
+        </message>
+        <message>
+            <source>Flatpak apps</source>
+            <translation>Aplicacions Flatpak</translation>
+        </message>
+        <message>
+            <source>Apps from the Store and the runtimes they share</source>
+            <translation>Aplicacions del Store i els runtimes que comparteixen</translation>
+        </message>
+        <message>
+            <source>Steam games</source>
+            <translation>Jocs de Steam</translation>
+        </message>
+        <message>
+            <source>Games in your Steam libraries on this drive</source>
+            <translation>Jocs de les teves biblioteques de Steam en aquesta unitat</translation>
+        </message>
+        <message>
+            <source>Windows mode</source>
+            <translation>Mode Windows</translation>
+        </message>
+        <message>
+            <source>The disk Windows runs from</source>
+            <translation>El disc des d'on s'executa Windows</translation>
+        </message>
+        <message>
+            <source>System files</source>
+            <translation>Fitxers del sistema</translation>
+        </message>
+        <message>
+            <source>Wild OS's settings and data outside your home folder</source>
+            <translation>Configuració i dades de Wild OS fora de la teva carpeta personal</translation>
+        </message>
+        <message>
+            <source>Restore points</source>
+            <translation>Punts de restauració</translation>
+        </message>
+        <message>
+            <source>Copies of the system to go back to</source>
+            <translation>Còpies del sistema a les quals tornar</translation>
+        </message>
+        <message>
+            <source>Measuring them needs an administrator, so their space is part of Other.</source>
+            <translation>Per mesurar-los cal un administrador, així que el seu espai forma part d'Altres.</translation>
+        </message>
+        <message>
+            <source>Swap file</source>
+            <translation>Fitxer d'intercanvi</translation>
+        </message>
+        <message>
+            <source>Room for memory to move to when the RAM is full</source>
+            <translation>Espai on la memòria es pot moure quan la RAM és plena</translation>
+        </message>
+        <message>
+            <source>Reserved space</source>
+            <translation>Espai reservat</translation>
+        </message>
+        <message>
+            <source>Kept free by the drive so the system can still start when it is full</source>
+            <translation>La unitat el manté lliure perquè el sistema encara pugui arrencar quan és plena</translation>
+        </message>
+        <message>
+            <source>Storage used on other drives</source>
+            <translation>Emmagatzematge utilitzat en altres unitats</translation>
+        </message>
+        <message>
+            <source>%1 free of %2</source>
+            <translation>%1 lliures de %2</translation>
         </message>
     </context>
     <context>

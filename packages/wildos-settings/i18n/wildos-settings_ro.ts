@@ -12106,10 +12106,6 @@
             <translation>Stocare</translation>
         </message>
         <message>
-            <source>Disk space and the Recycle Bin</source>
-            <translation>Spațiu pe disc și Coșul de reciclare</translation>
-        </message>
-        <message>
             <source>Free up space</source>
             <translation>Eliberare spațiu</translation>
         </message>
@@ -12736,6 +12732,10 @@
         <message>
             <source>This computer, your files and the Recycle Bin on the desktop</source>
             <translation>Acest computer, fișierele dvs. și Coș de reciclare pe desktop</translation>
+        </message>
+        <message>
+            <source>What is using space on each drive</source>
+            <translation>Ce ocupă spațiu pe fiecare unitate</translation>
         </message>
     </context>
     <context>
@@ -19616,7 +19616,205 @@
         </message>
     </context>
     <context>
-        <name>StoragePage</name>
+        <name>StorageCategories</name>
+        <message>
+            <source>Looking at what is using space</source>
+            <translation>Se verifică ce ocupă spațiu</translation>
+        </message>
+        <message>
+            <source>Not counted</source>
+            <translation>Necontorizat</translation>
+        </message>
+        <message>
+            <source>Show fewer categories</source>
+            <translation>Afișare mai puține categorii</translation>
+        </message>
+        <message>
+            <source>Show more categories</source>
+            <translation>Afișare mai multe categorii</translation>
+        </message>
+    </context>
+    <context>
+        <name>StorageCategoryView</name>
+        <message>
+            <source>Not counted</source>
+            <translation>Necontorizat</translation>
+        </message>
+        <message>
+            <source>%1 of the %2 used on this drive</source>
+            <translation>%1 din cei %2 utilizați pe această unitate</translation>
+        </message>
+        <message>
+            <source>Open in Files</source>
+            <translation>Deschidere în Fișiere</translation>
+        </message>
+        <message>
+            <source>Biggest folders and files that fit no other category</source>
+            <translation>Cele mai mari foldere și fișiere care nu se încadrează în nicio altă categorie</translation>
+        </message>
+        <message>
+            <source>Biggest folders and files</source>
+            <translation>Cele mai mari foldere și fișiere</translation>
+        </message>
+        <message>
+            <source>This folder is empty</source>
+            <translation>Acest folder este gol</translation>
+        </message>
+        <message>
+            <source>Nothing here could be looked at</source>
+            <translation>Nimic de aici nu a putut fi verificat</translation>
+        </message>
+        <message>
+            <source>Files Wild OS can't look into</source>
+            <translation>Fișiere în care Wild OS nu poate vedea</translation>
+        </message>
+        <message>
+            <source>System files only an administrator can read, restore points and other people's files</source>
+            <translation>Fișiere de sistem pe care le poate citi doar un administrator, puncte de restaurare și fișierele altor persoane</translation>
+        </message>
+        <message>
+            <source>Folders only an administrator can read</source>
+            <translation>Foldere pe care le poate citi doar un administrator</translation>
+        </message>
+        <message>
+            <source>Only its owner can open this folder, so it is not counted. Its space is part of Other.</source>
+            <translation>Doar proprietarul poate deschide acest folder, așa că nu este contorizat. Spațiul său face parte din Altele.</translation>
+        </message>
+        <message>
+            <source>%1 packages, Wild OS itself included</source>
+            <translation>%1 pachete, inclusiv Wild OS</translation>
+        </message>
+        <message>
+            <source>Installed apps</source>
+            <translation>Aplicații instalate</translation>
+        </message>
+        <message>
+            <source>Uninstall apps you no longer use</source>
+            <translation>Dezinstalați aplicațiile pe care nu le mai folosiți</translation>
+        </message>
+        <message>
+            <source>Biggest Flatpak apps</source>
+            <translation>Cele mai mari aplicații Flatpak</translation>
+        </message>
+        <message>
+            <source>Steam games</source>
+            <translation>Jocuri Steam</translation>
+        </message>
+        <message>
+            <source>Biggest packages</source>
+            <translation>Cele mai mari pachete</translation>
+        </message>
+        <message>
+            <source>App caches</source>
+            <translation>Cache-uri ale aplicațiilor</translation>
+        </message>
+        <message>
+            <source>Files apps keep to start faster. They are made again when needed.</source>
+            <translation>Fișiere pe care aplicațiile le păstrează pentru a porni mai repede. Sunt create din nou când este nevoie.</translation>
+        </message>
+        <message>
+            <source>Recycle Bin</source>
+            <translation>Coș de reciclare</translation>
+        </message>
+        <message>
+            <source>Files you have deleted. Removing them here is for good.</source>
+            <translation>Fișiere pe care le-ați șters. Eliminarea lor de aici este definitivă.</translation>
+        </message>
+        <message>
+            <source>Update files already installed</source>
+            <translation>Fișiere de actualizare deja instalate</translation>
+        </message>
+        <message>
+            <source>Downloaded updates, old kernels and unused Flatpak runtimes. Needs an administrator's password.</source>
+            <translation>Actualizări descărcate, kerneluri vechi și runtime-uri Flatpak neutilizate. Necesită parola unui administrator.</translation>
+        </message>
+        <message>
+            <source>%1 was removed</source>
+            <translation>S-au eliminat %1</translation>
+        </message>
+        <message>
+            <source>Nothing was removed</source>
+            <translation>Nu s-a eliminat nimic</translation>
+        </message>
+        <message>
+            <source>Files that open apps are using were left.</source>
+            <translation>Fișierele folosite de aplicațiile deschise au fost păstrate.</translation>
+        </message>
+        <message>
+            <source>Measuring what can be removed</source>
+            <translation>Se măsoară ce poate fi eliminat</translation>
+        </message>
+        <message>
+            <source>%1 can be removed</source>
+            <translation>Se pot elimina %1</translation>
+        </message>
+        <message>
+            <source>Removing files</source>
+            <translation>Se elimină fișierele</translation>
+        </message>
+        <message>
+            <source>Remove files</source>
+            <translation>Eliminare fișiere</translation>
+        </message>
+        <message>
+            <source>Looked after automatically</source>
+            <translation>Gestionat automat</translation>
+        </message>
+        <message>
+            <source>Temporary folders</source>
+            <translation>Foldere temporare</translation>
+        </message>
+        <message>
+            <source>Emptied when you restart, or after 30 days</source>
+            <translation>Golite când reporniți sau după 30 de zile</translation>
+        </message>
+        <message>
+            <source>System logs</source>
+            <translation>Jurnale de sistem</translation>
+        </message>
+        <message>
+            <source>Kept under a size limit, the oldest removed first</source>
+            <translation>Păstrate sub o limită de dimensiune, cele mai vechi sunt eliminate primele</translation>
+        </message>
+        <message>
+            <source>More ways to free up space</source>
+            <translation>Mai multe moduri de a elibera spațiu</translation>
+        </message>
+        <message>
+            <source>Old restore points, leftovers from removed apps and large downloads</source>
+            <translation>Puncte de restaurare vechi, resturi de la aplicațiile eliminate și descărcări mari</translation>
+        </message>
+        <message>
+            <source>Remove %1?</source>
+            <translation>Eliminați %1?</translation>
+        </message>
+        <message>
+            <source>These files are removed for good. Your documents, pictures and settings are not touched.</source>
+            <translation>Aceste fișiere sunt eliminate definitiv. Documentele, imaginile și setările dvs. nu sunt atinse.</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Anulare</translation>
+        </message>
+        <message>
+            <source>Other users</source>
+            <translation>Alți utilizatori</translation>
+        </message>
+        <message>
+            <source>Add or remove people who use this PC</source>
+            <translation>Adăugați sau eliminați persoanele care folosesc acest PC</translation>
+        </message>
+        <message>
+            <source>Free up space</source>
+            <translation>Eliberare spațiu</translation>
+        </message>
+        <message>
+            <source>Old restore points and update files can be cleared</source>
+            <translation>Punctele de restaurare vechi și fișierele de actualizare pot fi șterse</translation>
+        </message>
+    </context>
+    <context>
+        <name>StorageDriveCard</name>
         <message>
             <source>%1 used of %2</source>
             <translation>%1 utilizați din %2</translation>
@@ -19625,6 +19823,9 @@
             <source>%1 free</source>
             <translation>%1 liberi</translation>
         </message>
+    </context>
+    <context>
+        <name>StoragePage</name>
         <message>
             <source>Free up space</source>
             <translation>Eliberare spațiu</translation>
@@ -19646,12 +19847,164 @@
             <translation>Formatați unități și schimbați partițiile</translation>
         </message>
         <message>
-            <source>See what is taking up space</source>
-            <translation>Vedeți ce ocupă spațiu</translation>
+            <source>Apps and features</source>
+            <translation>Aplicații și caracteristici</translation>
         </message>
         <message>
-            <source>Open your Home folder in Files</source>
-            <translation>Deschideți folderul personal în Fișiere</translation>
+            <source>Wild OS and the apps installed with it, Flatpak apps, games and Windows mode</source>
+            <translation>Wild OS și aplicațiile instalate odată cu el, aplicații Flatpak, jocuri și Mod Windows</translation>
+        </message>
+        <message>
+            <source>Temporary files</source>
+            <translation>Fișiere temporare</translation>
+        </message>
+        <message>
+            <source>Files apps and updates leave behind, and the Recycle Bin</source>
+            <translation>Fișiere lăsate în urmă de aplicații și actualizări, plus Coșul de reciclare</translation>
+        </message>
+        <message>
+            <source>Documents</source>
+            <translation>Documente</translation>
+        </message>
+        <message>
+            <source>Your Documents folder</source>
+            <translation>Folderul Documente</translation>
+        </message>
+        <message>
+            <source>Pictures</source>
+            <translation>Imagini</translation>
+        </message>
+        <message>
+            <source>Your Pictures folder</source>
+            <translation>Folderul Imagini</translation>
+        </message>
+        <message>
+            <source>Videos</source>
+            <translation>Videoclipuri</translation>
+        </message>
+        <message>
+            <source>Your Videos folder</source>
+            <translation>Folderul Videoclipuri</translation>
+        </message>
+        <message>
+            <source>Music</source>
+            <translation>Muzică</translation>
+        </message>
+        <message>
+            <source>Your Music folder</source>
+            <translation>Folderul Muzică</translation>
+        </message>
+        <message>
+            <source>Downloads</source>
+            <translation>Descărcări</translation>
+        </message>
+        <message>
+            <source>Your Downloads folder</source>
+            <translation>Folderul Descărcări</translation>
+        </message>
+        <message>
+            <source>Desktop</source>
+            <translation>Desktop</translation>
+        </message>
+        <message>
+            <source>Files on your desktop</source>
+            <translation>Fișierele de pe desktop</translation>
+        </message>
+        <message>
+            <source>Other people</source>
+            <translation>Alte persoane</translation>
+        </message>
+        <message>
+            <source>The home folders of other people who use this PC</source>
+            <translation>Folderele personale ale altor persoane care folosesc acest PC</translation>
+        </message>
+        <message>
+            <source>System and reserved</source>
+            <translation>Sistem și rezervat</translation>
+        </message>
+        <message>
+            <source>What Wild OS needs to run: its settings and data, restore points, the swap file and reserved space</source>
+            <translation>De ce are nevoie Wild OS pentru a funcționa: setările și datele sale, puncte de restaurare, fișierul swap și spațiul rezervat</translation>
+        </message>
+        <message>
+            <source>Other</source>
+            <translation>Altele</translation>
+        </message>
+        <message>
+            <source>Files and folders that don't fit the other categories</source>
+            <translation>Fișiere și foldere care nu se încadrează în celelalte categorii</translation>
+        </message>
+        <message>
+            <source>Wild OS and apps from packages</source>
+            <translation>Wild OS și aplicații din pachete</translation>
+        </message>
+        <message>
+            <source>Flatpak apps</source>
+            <translation>Aplicații Flatpak</translation>
+        </message>
+        <message>
+            <source>Apps from the Store and the runtimes they share</source>
+            <translation>Aplicații din Store și runtime-urile pe care le partajează</translation>
+        </message>
+        <message>
+            <source>Steam games</source>
+            <translation>Jocuri Steam</translation>
+        </message>
+        <message>
+            <source>Games in your Steam libraries on this drive</source>
+            <translation>Jocuri din bibliotecile Steam de pe această unitate</translation>
+        </message>
+        <message>
+            <source>Windows mode</source>
+            <translation>Mod Windows</translation>
+        </message>
+        <message>
+            <source>The disk Windows runs from</source>
+            <translation>Discul de pe care rulează Windows</translation>
+        </message>
+        <message>
+            <source>System files</source>
+            <translation>Fișierele de sistem</translation>
+        </message>
+        <message>
+            <source>Wild OS's settings and data outside your home folder</source>
+            <translation>Setările și datele Wild OS din afara folderului personal</translation>
+        </message>
+        <message>
+            <source>Restore points</source>
+            <translation>Puncte de restaurare</translation>
+        </message>
+        <message>
+            <source>Copies of the system to go back to</source>
+            <translation>Copii ale sistemului la care puteți reveni</translation>
+        </message>
+        <message>
+            <source>Measuring them needs an administrator, so their space is part of Other.</source>
+            <translation>Măsurarea lor necesită un administrator, așa că spațiul lor face parte din Altele.</translation>
+        </message>
+        <message>
+            <source>Swap file</source>
+            <translation>Fișier swap</translation>
+        </message>
+        <message>
+            <source>Room for memory to move to when the RAM is full</source>
+            <translation>Spațiu în care se mută memoria când RAM-ul este plin</translation>
+        </message>
+        <message>
+            <source>Reserved space</source>
+            <translation>Spațiu rezervat</translation>
+        </message>
+        <message>
+            <source>Kept free by the drive so the system can still start when it is full</source>
+            <translation>Păstrat liber de unitate, ca sistemul să poată porni chiar și când unitatea este plină</translation>
+        </message>
+        <message>
+            <source>Storage used on other drives</source>
+            <translation>Stocare utilizată pe alte unități</translation>
+        </message>
+        <message>
+            <source>%1 free of %2</source>
+            <translation>%1 liberi din %2</translation>
         </message>
     </context>
     <context>

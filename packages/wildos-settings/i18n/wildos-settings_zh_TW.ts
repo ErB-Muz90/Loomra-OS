@@ -12090,10 +12090,6 @@
             <translation>儲存體</translation>
         </message>
         <message>
-            <source>Disk space and the Recycle Bin</source>
-            <translation>磁碟空間和資源回收筒</translation>
-        </message>
-        <message>
             <source>Free up space</source>
             <translation>釋放空間</translation>
         </message>
@@ -12720,6 +12716,10 @@
         <message>
             <source>This computer, your files and the Recycle Bin on the desktop</source>
             <translation>桌面上的這部電腦、你的檔案和資源回收筒</translation>
+        </message>
+        <message>
+            <source>What is using space on each drive</source>
+            <translation>每個磁碟機上佔用空間的內容</translation>
         </message>
     </context>
     <context>
@@ -19590,7 +19590,205 @@
         </message>
     </context>
     <context>
-        <name>StoragePage</name>
+        <name>StorageCategories</name>
+        <message>
+            <source>Looking at what is using space</source>
+            <translation>正在查看佔用空間的內容</translation>
+        </message>
+        <message>
+            <source>Not counted</source>
+            <translation>未計算</translation>
+        </message>
+        <message>
+            <source>Show fewer categories</source>
+            <translation>顯示較少類別</translation>
+        </message>
+        <message>
+            <source>Show more categories</source>
+            <translation>顯示更多類別</translation>
+        </message>
+    </context>
+    <context>
+        <name>StorageCategoryView</name>
+        <message>
+            <source>Not counted</source>
+            <translation>未計算</translation>
+        </message>
+        <message>
+            <source>%1 of the %2 used on this drive</source>
+            <translation>此磁碟機已使用 %2 中的 %1</translation>
+        </message>
+        <message>
+            <source>Open in Files</source>
+            <translation>在檔案中開啟</translation>
+        </message>
+        <message>
+            <source>Biggest folders and files that fit no other category</source>
+            <translation>不屬於任何其他類別的最大資料夾和檔案</translation>
+        </message>
+        <message>
+            <source>Biggest folders and files</source>
+            <translation>最大的資料夾和檔案</translation>
+        </message>
+        <message>
+            <source>This folder is empty</source>
+            <translation>此資料夾是空的</translation>
+        </message>
+        <message>
+            <source>Nothing here could be looked at</source>
+            <translation>這裡沒有任何內容可以查看</translation>
+        </message>
+        <message>
+            <source>Files Wild OS can't look into</source>
+            <translation>Wild OS 無法查看的檔案</translation>
+        </message>
+        <message>
+            <source>System files only an administrator can read, restore points and other people's files</source>
+            <translation>只有系統管理員才能讀取的系統檔案、還原點和其他人的檔案</translation>
+        </message>
+        <message>
+            <source>Folders only an administrator can read</source>
+            <translation>只有系統管理員才能讀取的資料夾</translation>
+        </message>
+        <message>
+            <source>Only its owner can open this folder, so it is not counted. Its space is part of Other.</source>
+            <translation>只有擁有者才能開啟此資料夾，因此未計算。其空間計入「其他」。</translation>
+        </message>
+        <message>
+            <source>%1 packages, Wild OS itself included</source>
+            <translation>%1 個套件，包括 Wild OS 本身</translation>
+        </message>
+        <message>
+            <source>Installed apps</source>
+            <translation>已安裝的應用程式</translation>
+        </message>
+        <message>
+            <source>Uninstall apps you no longer use</source>
+            <translation>解除安裝不再使用的應用程式</translation>
+        </message>
+        <message>
+            <source>Biggest Flatpak apps</source>
+            <translation>最大的 Flatpak 應用程式</translation>
+        </message>
+        <message>
+            <source>Steam games</source>
+            <translation>Steam 遊戲</translation>
+        </message>
+        <message>
+            <source>Biggest packages</source>
+            <translation>最大的套件</translation>
+        </message>
+        <message>
+            <source>App caches</source>
+            <translation>應用程式快取</translation>
+        </message>
+        <message>
+            <source>Files apps keep to start faster. They are made again when needed.</source>
+            <translation>應用程式為了加快啟動而保留的檔案。需要時會重新建立。</translation>
+        </message>
+        <message>
+            <source>Recycle Bin</source>
+            <translation>資源回收筒</translation>
+        </message>
+        <message>
+            <source>Files you have deleted. Removing them here is for good.</source>
+            <translation>您已刪除的檔案。在此移除後將永久刪除。</translation>
+        </message>
+        <message>
+            <source>Update files already installed</source>
+            <translation>已安裝的更新檔案</translation>
+        </message>
+        <message>
+            <source>Downloaded updates, old kernels and unused Flatpak runtimes. Needs an administrator's password.</source>
+            <translation>已下載的更新、舊核心和未使用的 Flatpak 執行階段。需要系統管理員密碼。</translation>
+        </message>
+        <message>
+            <source>%1 was removed</source>
+            <translation>已移除 %1</translation>
+        </message>
+        <message>
+            <source>Nothing was removed</source>
+            <translation>未移除任何內容</translation>
+        </message>
+        <message>
+            <source>Files that open apps are using were left.</source>
+            <translation>已保留開啟中的應用程式正在使用的檔案。</translation>
+        </message>
+        <message>
+            <source>Measuring what can be removed</source>
+            <translation>正在計算可移除的內容</translation>
+        </message>
+        <message>
+            <source>%1 can be removed</source>
+            <translation>可移除 %1</translation>
+        </message>
+        <message>
+            <source>Removing files</source>
+            <translation>正在移除檔案</translation>
+        </message>
+        <message>
+            <source>Remove files</source>
+            <translation>移除檔案</translation>
+        </message>
+        <message>
+            <source>Looked after automatically</source>
+            <translation>自動管理</translation>
+        </message>
+        <message>
+            <source>Temporary folders</source>
+            <translation>暫存資料夾</translation>
+        </message>
+        <message>
+            <source>Emptied when you restart, or after 30 days</source>
+            <translation>重新啟動時或 30 天後清空</translation>
+        </message>
+        <message>
+            <source>System logs</source>
+            <translation>系統記錄</translation>
+        </message>
+        <message>
+            <source>Kept under a size limit, the oldest removed first</source>
+            <translation>保持在大小限制內，最舊的先移除</translation>
+        </message>
+        <message>
+            <source>More ways to free up space</source>
+            <translation>釋放空間的更多方式</translation>
+        </message>
+        <message>
+            <source>Old restore points, leftovers from removed apps and large downloads</source>
+            <translation>舊的還原點、已移除應用程式的殘留檔案和大型下載</translation>
+        </message>
+        <message>
+            <source>Remove %1?</source>
+            <translation>要移除 %1 嗎？</translation>
+        </message>
+        <message>
+            <source>These files are removed for good. Your documents, pictures and settings are not touched.</source>
+            <translation>這些檔案將永久移除。您的文件、圖片和設定不受影響。</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>取消</translation>
+        </message>
+        <message>
+            <source>Other users</source>
+            <translation>其他使用者</translation>
+        </message>
+        <message>
+            <source>Add or remove people who use this PC</source>
+            <translation>新增或移除使用這部電腦的人</translation>
+        </message>
+        <message>
+            <source>Free up space</source>
+            <translation>釋放空間</translation>
+        </message>
+        <message>
+            <source>Old restore points and update files can be cleared</source>
+            <translation>可以清除舊的還原點和更新檔案</translation>
+        </message>
+    </context>
+    <context>
+        <name>StorageDriveCard</name>
         <message>
             <source>%1 used of %2</source>
             <translation>已使用 %1，共 %2</translation>
@@ -19599,6 +19797,9 @@
             <source>%1 free</source>
             <translation>%1 可用</translation>
         </message>
+    </context>
+    <context>
+        <name>StoragePage</name>
         <message>
             <source>Free up space</source>
             <translation>釋放空間</translation>
@@ -19620,12 +19821,164 @@
             <translation>格式化磁碟機和變更磁碟分割</translation>
         </message>
         <message>
-            <source>See what is taking up space</source>
-            <translation>查看佔用空間的項目</translation>
+            <source>Apps and features</source>
+            <translation>應用程式與功能</translation>
         </message>
         <message>
-            <source>Open your Home folder in Files</source>
-            <translation>在「檔案」中開啟您的主資料夾</translation>
+            <source>Wild OS and the apps installed with it, Flatpak apps, games and Windows mode</source>
+            <translation>Wild OS 及隨附安裝的應用程式、Flatpak 應用程式、遊戲和 Windows 模式</translation>
+        </message>
+        <message>
+            <source>Temporary files</source>
+            <translation>暫存檔案</translation>
+        </message>
+        <message>
+            <source>Files apps and updates leave behind, and the Recycle Bin</source>
+            <translation>應用程式和更新留下的檔案，以及資源回收筒</translation>
+        </message>
+        <message>
+            <source>Documents</source>
+            <translation>文件</translation>
+        </message>
+        <message>
+            <source>Your Documents folder</source>
+            <translation>您的「文件」資料夾</translation>
+        </message>
+        <message>
+            <source>Pictures</source>
+            <translation>圖片</translation>
+        </message>
+        <message>
+            <source>Your Pictures folder</source>
+            <translation>您的「圖片」資料夾</translation>
+        </message>
+        <message>
+            <source>Videos</source>
+            <translation>影片</translation>
+        </message>
+        <message>
+            <source>Your Videos folder</source>
+            <translation>您的「影片」資料夾</translation>
+        </message>
+        <message>
+            <source>Music</source>
+            <translation>音樂</translation>
+        </message>
+        <message>
+            <source>Your Music folder</source>
+            <translation>您的「音樂」資料夾</translation>
+        </message>
+        <message>
+            <source>Downloads</source>
+            <translation>下載</translation>
+        </message>
+        <message>
+            <source>Your Downloads folder</source>
+            <translation>您的「下載」資料夾</translation>
+        </message>
+        <message>
+            <source>Desktop</source>
+            <translation>桌面</translation>
+        </message>
+        <message>
+            <source>Files on your desktop</source>
+            <translation>桌面上的檔案</translation>
+        </message>
+        <message>
+            <source>Other people</source>
+            <translation>其他人</translation>
+        </message>
+        <message>
+            <source>The home folders of other people who use this PC</source>
+            <translation>使用這部電腦的其他人的主資料夾</translation>
+        </message>
+        <message>
+            <source>System and reserved</source>
+            <translation>系統與保留</translation>
+        </message>
+        <message>
+            <source>What Wild OS needs to run: its settings and data, restore points, the swap file and reserved space</source>
+            <translation>Wild OS 執行所需的內容：其設定和資料、還原點、交換檔案和保留空間</translation>
+        </message>
+        <message>
+            <source>Other</source>
+            <translation>其他</translation>
+        </message>
+        <message>
+            <source>Files and folders that don't fit the other categories</source>
+            <translation>不屬於其他類別的檔案和資料夾</translation>
+        </message>
+        <message>
+            <source>Wild OS and apps from packages</source>
+            <translation>Wild OS 和來自套件的應用程式</translation>
+        </message>
+        <message>
+            <source>Flatpak apps</source>
+            <translation>Flatpak 應用程式</translation>
+        </message>
+        <message>
+            <source>Apps from the Store and the runtimes they share</source>
+            <translation>來自 Store 的應用程式及其共用的執行階段</translation>
+        </message>
+        <message>
+            <source>Steam games</source>
+            <translation>Steam 遊戲</translation>
+        </message>
+        <message>
+            <source>Games in your Steam libraries on this drive</source>
+            <translation>此磁碟機上 Steam 媒體櫃中的遊戲</translation>
+        </message>
+        <message>
+            <source>Windows mode</source>
+            <translation>Windows 模式</translation>
+        </message>
+        <message>
+            <source>The disk Windows runs from</source>
+            <translation>Windows 執行所在的磁碟</translation>
+        </message>
+        <message>
+            <source>System files</source>
+            <translation>系統檔案</translation>
+        </message>
+        <message>
+            <source>Wild OS's settings and data outside your home folder</source>
+            <translation>主資料夾以外的 Wild OS 設定和資料</translation>
+        </message>
+        <message>
+            <source>Restore points</source>
+            <translation>還原點</translation>
+        </message>
+        <message>
+            <source>Copies of the system to go back to</source>
+            <translation>可以返回的系統複本</translation>
+        </message>
+        <message>
+            <source>Measuring them needs an administrator, so their space is part of Other.</source>
+            <translation>測量它們需要系統管理員，因此其空間計入「其他」。</translation>
+        </message>
+        <message>
+            <source>Swap file</source>
+            <translation>交換檔案</translation>
+        </message>
+        <message>
+            <source>Room for memory to move to when the RAM is full</source>
+            <translation>RAM 已滿時用來移出記憶體的空間</translation>
+        </message>
+        <message>
+            <source>Reserved space</source>
+            <translation>保留空間</translation>
+        </message>
+        <message>
+            <source>Kept free by the drive so the system can still start when it is full</source>
+            <translation>磁碟機保留的可用空間，確保磁碟機已滿時系統仍能啟動</translation>
+        </message>
+        <message>
+            <source>Storage used on other drives</source>
+            <translation>其他磁碟機上使用的儲存體</translation>
+        </message>
+        <message>
+            <source>%1 free of %2</source>
+            <translation>%1 可用，共 %2</translation>
         </message>
     </context>
     <context>

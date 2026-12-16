@@ -12106,10 +12106,6 @@
             <translation>Krātuve</translation>
         </message>
         <message>
-            <source>Disk space and the Recycle Bin</source>
-            <translation>Diska vieta un atkritne</translation>
-        </message>
-        <message>
             <source>Free up space</source>
             <translation>Atbrīvot vietu</translation>
         </message>
@@ -12736,6 +12732,10 @@
         <message>
             <source>This computer, your files and the Recycle Bin on the desktop</source>
             <translation>Šis dators, jūsu faili un Atkritne darbvirsmā</translation>
+        </message>
+        <message>
+            <source>What is using space on each drive</source>
+            <translation>Kas aizņem vietu katrā diskā</translation>
         </message>
     </context>
     <context>
@@ -19616,15 +19616,216 @@
         </message>
     </context>
     <context>
-        <name>StoragePage</name>
+        <name>StorageCategories</name>
+        <message>
+            <source>Looking at what is using space</source>
+            <translation>Tiek pārbaudīts, kas aizņem vietu</translation>
+        </message>
+        <message>
+            <source>Not counted</source>
+            <translation>Nav saskaitīts</translation>
+        </message>
+        <message>
+            <source>Show fewer categories</source>
+            <translation>Rādīt mazāk kategoriju</translation>
+        </message>
+        <message>
+            <source>Show more categories</source>
+            <translation>Rādīt vairāk kategoriju</translation>
+        </message>
+    </context>
+    <context>
+        <name>StorageCategoryView</name>
+        <message>
+            <source>Not counted</source>
+            <translation>Nav saskaitīts</translation>
+        </message>
+        <message>
+            <source>%1 of the %2 used on this drive</source>
+            <translation>%1 no %2, kas izmantoti šajā diskā</translation>
+        </message>
+        <message>
+            <source>Open in Files</source>
+            <translation>Atvērt lietotnē Faili</translation>
+        </message>
+        <message>
+            <source>Biggest folders and files that fit no other category</source>
+            <translation>Lielākās mapes un faili, kas neietilpst nevienā citā kategorijā</translation>
+        </message>
+        <message>
+            <source>Biggest folders and files</source>
+            <translation>Lielākās mapes un faili</translation>
+        </message>
+        <message>
+            <source>This folder is empty</source>
+            <translation>Šī mape ir tukša</translation>
+        </message>
+        <message>
+            <source>Nothing here could be looked at</source>
+            <translation>Šeit neko nevarēja pārbaudīt</translation>
+        </message>
+        <message>
+            <source>Files Wild OS can't look into</source>
+            <translation>Faili, kuros Wild OS nevar ieskatīties</translation>
+        </message>
+        <message>
+            <source>System files only an administrator can read, restore points and other people's files</source>
+            <translation>Sistēmas faili, ko var lasīt tikai administrators, atjaunošanas punkti un citu cilvēku faili</translation>
+        </message>
+        <message>
+            <source>Folders only an administrator can read</source>
+            <translation>Mapes, ko var lasīt tikai administrators</translation>
+        </message>
+        <message>
+            <source>Only its owner can open this folder, so it is not counted. Its space is part of Other.</source>
+            <translation>Šo mapi var atvērt tikai tās īpašnieks, tāpēc tā netiek saskaitīta. Tās aizņemtā vieta ir daļa no kategorijas Citi.</translation>
+        </message>
+        <message>
+            <source>%1 packages, Wild OS itself included</source>
+            <translation>Pakotnes: %1, ieskaitot pašu Wild OS</translation>
+        </message>
+        <message>
+            <source>Installed apps</source>
+            <translation>Instalētās lietotnes</translation>
+        </message>
+        <message>
+            <source>Uninstall apps you no longer use</source>
+            <translation>Atinstalējiet lietotnes, kuras vairs neizmantojat</translation>
+        </message>
+        <message>
+            <source>Biggest Flatpak apps</source>
+            <translation>Lielākās Flatpak lietotnes</translation>
+        </message>
+        <message>
+            <source>Steam games</source>
+            <translation>Steam spēles</translation>
+        </message>
+        <message>
+            <source>Biggest packages</source>
+            <translation>Lielākās pakotnes</translation>
+        </message>
+        <message>
+            <source>App caches</source>
+            <translation>Lietotņu kešatmiņas</translation>
+        </message>
+        <message>
+            <source>Files apps keep to start faster. They are made again when needed.</source>
+            <translation>Faili, ko lietotnes glabā, lai ātrāk startētu. Tie tiek izveidoti no jauna, kad nepieciešams.</translation>
+        </message>
+        <message>
+            <source>Recycle Bin</source>
+            <translation>Atkritne</translation>
+        </message>
+        <message>
+            <source>Files you have deleted. Removing them here is for good.</source>
+            <translation>Jūsu izdzēstie faili. Noņemot tos šeit, tie tiek dzēsti neatgriezeniski.</translation>
+        </message>
+        <message>
+            <source>Update files already installed</source>
+            <translation>Jau instalētie atjauninājumu faili</translation>
+        </message>
+        <message>
+            <source>Downloaded updates, old kernels and unused Flatpak runtimes. Needs an administrator's password.</source>
+            <translation>Lejupielādētie atjauninājumi, vecie kodoli un neizmantotās Flatpak izpildlaika vides. Nepieciešama administratora parole.</translation>
+        </message>
+        <message>
+            <source>%1 was removed</source>
+            <translation>Noņemts: %1</translation>
+        </message>
+        <message>
+            <source>Nothing was removed</source>
+            <translation>Nekas netika noņemts</translation>
+        </message>
+        <message>
+            <source>Files that open apps are using were left.</source>
+            <translation>Faili, ko izmanto atvērtās lietotnes, tika atstāti.</translation>
+        </message>
+        <message>
+            <source>Measuring what can be removed</source>
+            <translation>Tiek mērīts, ko var noņemt</translation>
+        </message>
+        <message>
+            <source>%1 can be removed</source>
+            <translation>Var noņemt: %1</translation>
+        </message>
+        <message>
+            <source>Removing files</source>
+            <translation>Tiek noņemti faili</translation>
+        </message>
+        <message>
+            <source>Remove files</source>
+            <translation>Noņemt failus</translation>
+        </message>
+        <message>
+            <source>Looked after automatically</source>
+            <translation>Tiek pārvaldīts automātiski</translation>
+        </message>
+        <message>
+            <source>Temporary folders</source>
+            <translation>Pagaidu mapes</translation>
+        </message>
+        <message>
+            <source>Emptied when you restart, or after 30 days</source>
+            <translation>Tiek iztukšotas pēc restartēšanas vai pēc 30 dienām</translation>
+        </message>
+        <message>
+            <source>System logs</source>
+            <translation>Sistēmas žurnāli</translation>
+        </message>
+        <message>
+            <source>Kept under a size limit, the oldest removed first</source>
+            <translation>Tiek turēti zem lieluma ierobežojuma, vecākie tiek noņemti vispirms</translation>
+        </message>
+        <message>
+            <source>More ways to free up space</source>
+            <translation>Citi veidi, kā atbrīvot vietu</translation>
+        </message>
+        <message>
+            <source>Old restore points, leftovers from removed apps and large downloads</source>
+            <translation>Vecie atjaunošanas punkti, noņemto lietotņu atliekas un lielas lejupielādes</translation>
+        </message>
+        <message>
+            <source>Remove %1?</source>
+            <translation>Vai noņemt %1?</translation>
+        </message>
+        <message>
+            <source>These files are removed for good. Your documents, pictures and settings are not touched.</source>
+            <translation>Šie faili tiek noņemti neatgriezeniski. Jūsu dokumenti, attēli un iestatījumi netiek skarti.</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Atcelt</translation>
+        </message>
+        <message>
+            <source>Other users</source>
+            <translation>Citi lietotāji</translation>
+        </message>
+        <message>
+            <source>Add or remove people who use this PC</source>
+            <translation>Pievienojiet vai noņemiet cilvēkus, kas izmanto šo datoru</translation>
+        </message>
+        <message>
+            <source>Free up space</source>
+            <translation>Atbrīvot vietu</translation>
+        </message>
+        <message>
+            <source>Old restore points and update files can be cleared</source>
+            <translation>Vecos atjaunošanas punktus un atjauninājumu failus var notīrīt</translation>
+        </message>
+    </context>
+    <context>
+        <name>StorageDriveCard</name>
         <message>
             <source>%1 used of %2</source>
             <translation>Izmantoti %1 no %2</translation>
         </message>
         <message>
             <source>%1 free</source>
-            <translation>%1 brīvs</translation>
+            <translation>Brīvi %1</translation>
         </message>
+    </context>
+    <context>
+        <name>StoragePage</name>
         <message>
             <source>Free up space</source>
             <translation>Atbrīvot vietu</translation>
@@ -19646,12 +19847,164 @@
             <translation>Formatēt diskus un mainīt sadaļas</translation>
         </message>
         <message>
-            <source>See what is taking up space</source>
-            <translation>Skatīt, kas aizņem vietu</translation>
+            <source>Apps and features</source>
+            <translation>Lietotnes un līdzekļi</translation>
         </message>
         <message>
-            <source>Open your Home folder in Files</source>
-            <translation>Atvērt jūsu mājas mapi lietotnē Faili</translation>
+            <source>Wild OS and the apps installed with it, Flatpak apps, games and Windows mode</source>
+            <translation>Wild OS un kopā ar to instalētās lietotnes, Flatpak lietotnes, spēles un Windows režīms</translation>
+        </message>
+        <message>
+            <source>Temporary files</source>
+            <translation>Pagaidu faili</translation>
+        </message>
+        <message>
+            <source>Files apps and updates leave behind, and the Recycle Bin</source>
+            <translation>Faili, ko atstāj lietotnes un atjauninājumi, un Atkritne</translation>
+        </message>
+        <message>
+            <source>Documents</source>
+            <translation>Dokumenti</translation>
+        </message>
+        <message>
+            <source>Your Documents folder</source>
+            <translation>Jūsu mape Dokumenti</translation>
+        </message>
+        <message>
+            <source>Pictures</source>
+            <translation>Attēli</translation>
+        </message>
+        <message>
+            <source>Your Pictures folder</source>
+            <translation>Jūsu mape Attēli</translation>
+        </message>
+        <message>
+            <source>Videos</source>
+            <translation>Video</translation>
+        </message>
+        <message>
+            <source>Your Videos folder</source>
+            <translation>Jūsu mape Video</translation>
+        </message>
+        <message>
+            <source>Music</source>
+            <translation>Mūzika</translation>
+        </message>
+        <message>
+            <source>Your Music folder</source>
+            <translation>Jūsu mape Mūzika</translation>
+        </message>
+        <message>
+            <source>Downloads</source>
+            <translation>Lejupielādes</translation>
+        </message>
+        <message>
+            <source>Your Downloads folder</source>
+            <translation>Jūsu mape Lejupielādes</translation>
+        </message>
+        <message>
+            <source>Desktop</source>
+            <translation>Darbvirsma</translation>
+        </message>
+        <message>
+            <source>Files on your desktop</source>
+            <translation>Faili jūsu darbvirsmā</translation>
+        </message>
+        <message>
+            <source>Other people</source>
+            <translation>Citi cilvēki</translation>
+        </message>
+        <message>
+            <source>The home folders of other people who use this PC</source>
+            <translation>Citu šī datora lietotāju mājas mapes</translation>
+        </message>
+        <message>
+            <source>System and reserved</source>
+            <translation>Sistēma un rezervētais</translation>
+        </message>
+        <message>
+            <source>What Wild OS needs to run: its settings and data, restore points, the swap file and reserved space</source>
+            <translation>Kas Wild OS nepieciešams darbībai: tās iestatījumi un dati, atjaunošanas punkti, mijmaiņas fails un rezervētā vieta</translation>
+        </message>
+        <message>
+            <source>Other</source>
+            <translation>Citi</translation>
+        </message>
+        <message>
+            <source>Files and folders that don't fit the other categories</source>
+            <translation>Faili un mapes, kas neietilpst citās kategorijās</translation>
+        </message>
+        <message>
+            <source>Wild OS and apps from packages</source>
+            <translation>Wild OS un lietotnes no pakotnēm</translation>
+        </message>
+        <message>
+            <source>Flatpak apps</source>
+            <translation>Flatpak lietotnes</translation>
+        </message>
+        <message>
+            <source>Apps from the Store and the runtimes they share</source>
+            <translation>Lietotnes no Store un to koplietotās izpildlaika vides</translation>
+        </message>
+        <message>
+            <source>Steam games</source>
+            <translation>Steam spēles</translation>
+        </message>
+        <message>
+            <source>Games in your Steam libraries on this drive</source>
+            <translation>Spēles jūsu Steam bibliotēkās šajā diskā</translation>
+        </message>
+        <message>
+            <source>Windows mode</source>
+            <translation>Windows režīms</translation>
+        </message>
+        <message>
+            <source>The disk Windows runs from</source>
+            <translation>Disks, no kura darbojas Windows</translation>
+        </message>
+        <message>
+            <source>System files</source>
+            <translation>Sistēmas faili</translation>
+        </message>
+        <message>
+            <source>Wild OS's settings and data outside your home folder</source>
+            <translation>Wild OS iestatījumi un dati ārpus jūsu mājas mapes</translation>
+        </message>
+        <message>
+            <source>Restore points</source>
+            <translation>Atjaunošanas punkti</translation>
+        </message>
+        <message>
+            <source>Copies of the system to go back to</source>
+            <translation>Sistēmas kopijas, pie kurām atgriezties</translation>
+        </message>
+        <message>
+            <source>Measuring them needs an administrator, so their space is part of Other.</source>
+            <translation>To mērīšanai nepieciešams administrators, tāpēc to aizņemtā vieta ir daļa no kategorijas Citi.</translation>
+        </message>
+        <message>
+            <source>Swap file</source>
+            <translation>Mijmaiņas fails</translation>
+        </message>
+        <message>
+            <source>Room for memory to move to when the RAM is full</source>
+            <translation>Vieta, uz kuru pārvietot atmiņu, kad RAM ir pilna</translation>
+        </message>
+        <message>
+            <source>Reserved space</source>
+            <translation>Rezervētā vieta</translation>
+        </message>
+        <message>
+            <source>Kept free by the drive so the system can still start when it is full</source>
+            <translation>Disks to tur brīvu, lai sistēma varētu startēt arī tad, kad tas ir pilns</translation>
+        </message>
+        <message>
+            <source>Storage used on other drives</source>
+            <translation>Krātuve, kas izmantota citos diskos</translation>
+        </message>
+        <message>
+            <source>%1 free of %2</source>
+            <translation>Brīvi %1 no %2</translation>
         </message>
     </context>
     <context>

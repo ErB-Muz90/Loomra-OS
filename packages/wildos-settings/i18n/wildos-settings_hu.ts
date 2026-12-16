@@ -12090,10 +12090,6 @@
             <translation>Tárhely</translation>
         </message>
         <message>
-            <source>Disk space and the Recycle Bin</source>
-            <translation>Lemezterület és a Lomtár</translation>
-        </message>
-        <message>
             <source>Free up space</source>
             <translation>Hely felszabadítása</translation>
         </message>
@@ -12720,6 +12716,10 @@
         <message>
             <source>This computer, your files and the Recycle Bin on the desktop</source>
             <translation>Ez a számítógép, a fájljai és a Lomtár az asztalon</translation>
+        </message>
+        <message>
+            <source>What is using space on each drive</source>
+            <translation>Mi foglalja a helyet az egyes meghajtókon</translation>
         </message>
     </context>
     <context>
@@ -19590,15 +19590,216 @@
         </message>
     </context>
     <context>
-        <name>StoragePage</name>
+        <name>StorageCategories</name>
+        <message>
+            <source>Looking at what is using space</source>
+            <translation>Annak vizsgálata, mi foglalja a helyet</translation>
+        </message>
+        <message>
+            <source>Not counted</source>
+            <translation>Nincs felmérve</translation>
+        </message>
+        <message>
+            <source>Show fewer categories</source>
+            <translation>Kevesebb kategória megjelenítése</translation>
+        </message>
+        <message>
+            <source>Show more categories</source>
+            <translation>További kategóriák megjelenítése</translation>
+        </message>
+    </context>
+    <context>
+        <name>StorageCategoryView</name>
+        <message>
+            <source>Not counted</source>
+            <translation>Nincs felmérve</translation>
+        </message>
+        <message>
+            <source>%1 of the %2 used on this drive</source>
+            <translation>%1 a meghajtón használt %2 területből</translation>
+        </message>
+        <message>
+            <source>Open in Files</source>
+            <translation>Megnyitás a Fájlokban</translation>
+        </message>
+        <message>
+            <source>Biggest folders and files that fit no other category</source>
+            <translation>A legnagyobb mappák és fájlok, amelyek nem tartoznak más kategóriába</translation>
+        </message>
+        <message>
+            <source>Biggest folders and files</source>
+            <translation>A legnagyobb mappák és fájlok</translation>
+        </message>
+        <message>
+            <source>This folder is empty</source>
+            <translation>Ez a mappa üres</translation>
+        </message>
+        <message>
+            <source>Nothing here could be looked at</source>
+            <translation>Itt semmit nem sikerült megvizsgálni</translation>
+        </message>
+        <message>
+            <source>Files Wild OS can't look into</source>
+            <translation>Fájlok, amelyekbe a Wild OS nem lát bele</translation>
+        </message>
+        <message>
+            <source>System files only an administrator can read, restore points and other people's files</source>
+            <translation>Csak rendszergazda által olvasható rendszerfájlok, visszaállítási pontok és más személyek fájljai</translation>
+        </message>
+        <message>
+            <source>Folders only an administrator can read</source>
+            <translation>Csak rendszergazda által olvasható mappák</translation>
+        </message>
+        <message>
+            <source>Only its owner can open this folder, so it is not counted. Its space is part of Other.</source>
+            <translation>Ezt a mappát csak a tulajdonosa nyithatja meg, ezért nincs felmérve. Az általa foglalt hely az Egyéb része.</translation>
+        </message>
+        <message>
+            <source>%1 packages, Wild OS itself included</source>
+            <translation>%1 csomag, magát a Wild OS-t is beleértve</translation>
+        </message>
+        <message>
+            <source>Installed apps</source>
+            <translation>Telepített alkalmazások</translation>
+        </message>
+        <message>
+            <source>Uninstall apps you no longer use</source>
+            <translation>A már nem használt alkalmazások eltávolítása</translation>
+        </message>
+        <message>
+            <source>Biggest Flatpak apps</source>
+            <translation>A legnagyobb Flatpak-alkalmazások</translation>
+        </message>
+        <message>
+            <source>Steam games</source>
+            <translation>Steam-játékok</translation>
+        </message>
+        <message>
+            <source>Biggest packages</source>
+            <translation>A legnagyobb csomagok</translation>
+        </message>
+        <message>
+            <source>App caches</source>
+            <translation>Alkalmazás-gyorsítótárak</translation>
+        </message>
+        <message>
+            <source>Files apps keep to start faster. They are made again when needed.</source>
+            <translation>Fájlok, amelyeket az alkalmazások a gyorsabb indulás érdekében tárolnak. Szükség esetén újra létrejönnek.</translation>
+        </message>
+        <message>
+            <source>Recycle Bin</source>
+            <translation>Lomtár</translation>
+        </message>
+        <message>
+            <source>Files you have deleted. Removing them here is for good.</source>
+            <translation>A törölt fájljai. Az itteni eltávolítás végleges.</translation>
+        </message>
+        <message>
+            <source>Update files already installed</source>
+            <translation>Már telepített frissítési fájlok</translation>
+        </message>
+        <message>
+            <source>Downloaded updates, old kernels and unused Flatpak runtimes. Needs an administrator's password.</source>
+            <translation>Letöltött frissítések, régi kernelek és nem használt Flatpak-futtatókörnyezetek. Rendszergazdai jelszó szükséges.</translation>
+        </message>
+        <message>
+            <source>%1 was removed</source>
+            <translation>%1 eltávolítva</translation>
+        </message>
+        <message>
+            <source>Nothing was removed</source>
+            <translation>Semmi nem lett eltávolítva</translation>
+        </message>
+        <message>
+            <source>Files that open apps are using were left.</source>
+            <translation>A megnyitott alkalmazások által használt fájlok megmaradtak.</translation>
+        </message>
+        <message>
+            <source>Measuring what can be removed</source>
+            <translation>Az eltávolítható terület felmérése</translation>
+        </message>
+        <message>
+            <source>%1 can be removed</source>
+            <translation>%1 távolítható el</translation>
+        </message>
+        <message>
+            <source>Removing files</source>
+            <translation>Fájlok eltávolítása folyamatban</translation>
+        </message>
+        <message>
+            <source>Remove files</source>
+            <translation>Fájlok eltávolítása</translation>
+        </message>
+        <message>
+            <source>Looked after automatically</source>
+            <translation>Automatikusan kezelve</translation>
+        </message>
+        <message>
+            <source>Temporary folders</source>
+            <translation>Ideiglenes mappák</translation>
+        </message>
+        <message>
+            <source>Emptied when you restart, or after 30 days</source>
+            <translation>Újraindításkor vagy 30 nap után ürülnek</translation>
+        </message>
+        <message>
+            <source>System logs</source>
+            <translation>Rendszernaplók</translation>
+        </message>
+        <message>
+            <source>Kept under a size limit, the oldest removed first</source>
+            <translation>Méretkorlát alatt tartva, a legrégebbiek törlődnek először</translation>
+        </message>
+        <message>
+            <source>More ways to free up space</source>
+            <translation>További módok a hely felszabadítására</translation>
+        </message>
+        <message>
+            <source>Old restore points, leftovers from removed apps and large downloads</source>
+            <translation>Régi visszaállítási pontok, eltávolított alkalmazások maradványai és nagy letöltések</translation>
+        </message>
+        <message>
+            <source>Remove %1?</source>
+            <translation>%1 eltávolítása?</translation>
+        </message>
+        <message>
+            <source>These files are removed for good. Your documents, pictures and settings are not touched.</source>
+            <translation>Ezek a fájlok véglegesen törlődnek. A dokumentumai, képei és beállításai érintetlenek maradnak.</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Mégse</translation>
+        </message>
+        <message>
+            <source>Other users</source>
+            <translation>Más felhasználók</translation>
+        </message>
+        <message>
+            <source>Add or remove people who use this PC</source>
+            <translation>A számítógépet használó személyek hozzáadása vagy eltávolítása</translation>
+        </message>
+        <message>
+            <source>Free up space</source>
+            <translation>Hely felszabadítása</translation>
+        </message>
+        <message>
+            <source>Old restore points and update files can be cleared</source>
+            <translation>A régi visszaállítási pontok és frissítési fájlok törölhetők</translation>
+        </message>
+    </context>
+    <context>
+        <name>StorageDriveCard</name>
         <message>
             <source>%1 used of %2</source>
-            <translation>%1 használatban ennyiből: %2</translation>
+            <translation>%1 használatban, összesen %2</translation>
         </message>
         <message>
             <source>%1 free</source>
             <translation>%1 szabad</translation>
         </message>
+    </context>
+    <context>
+        <name>StoragePage</name>
         <message>
             <source>Free up space</source>
             <translation>Hely felszabadítása</translation>
@@ -19620,12 +19821,164 @@
             <translation>Meghajtók formázása és partíciók módosítása</translation>
         </message>
         <message>
-            <source>See what is taking up space</source>
-            <translation>Mi foglalja a helyet</translation>
+            <source>Apps and features</source>
+            <translation>Alkalmazások és funkciók</translation>
         </message>
         <message>
-            <source>Open your Home folder in Files</source>
-            <translation>A Saját mappa megnyitása a Fájlokban</translation>
+            <source>Wild OS and the apps installed with it, Flatpak apps, games and Windows mode</source>
+            <translation>A Wild OS és a vele telepített alkalmazások, Flatpak-alkalmazások, játékok és a Windows-mód</translation>
+        </message>
+        <message>
+            <source>Temporary files</source>
+            <translation>Ideiglenes fájlok</translation>
+        </message>
+        <message>
+            <source>Files apps and updates leave behind, and the Recycle Bin</source>
+            <translation>Az alkalmazások és frissítések által hátrahagyott fájlok, valamint a Lomtár</translation>
+        </message>
+        <message>
+            <source>Documents</source>
+            <translation>Dokumentumok</translation>
+        </message>
+        <message>
+            <source>Your Documents folder</source>
+            <translation>A Dokumentumok mappa</translation>
+        </message>
+        <message>
+            <source>Pictures</source>
+            <translation>Képek</translation>
+        </message>
+        <message>
+            <source>Your Pictures folder</source>
+            <translation>A Képek mappa</translation>
+        </message>
+        <message>
+            <source>Videos</source>
+            <translation>Videók</translation>
+        </message>
+        <message>
+            <source>Your Videos folder</source>
+            <translation>A Videók mappa</translation>
+        </message>
+        <message>
+            <source>Music</source>
+            <translation>Zene</translation>
+        </message>
+        <message>
+            <source>Your Music folder</source>
+            <translation>A Zene mappa</translation>
+        </message>
+        <message>
+            <source>Downloads</source>
+            <translation>Letöltések</translation>
+        </message>
+        <message>
+            <source>Your Downloads folder</source>
+            <translation>A Letöltések mappa</translation>
+        </message>
+        <message>
+            <source>Desktop</source>
+            <translation>Asztal</translation>
+        </message>
+        <message>
+            <source>Files on your desktop</source>
+            <translation>Az asztalon lévő fájlok</translation>
+        </message>
+        <message>
+            <source>Other people</source>
+            <translation>Más személyek</translation>
+        </message>
+        <message>
+            <source>The home folders of other people who use this PC</source>
+            <translation>A számítógépet használó más személyek saját mappái</translation>
+        </message>
+        <message>
+            <source>System and reserved</source>
+            <translation>Rendszer és fenntartott</translation>
+        </message>
+        <message>
+            <source>What Wild OS needs to run: its settings and data, restore points, the swap file and reserved space</source>
+            <translation>Ami a Wild OS működéséhez kell: beállításai és adatai, a visszaállítási pontok, a lapozófájl és a fenntartott terület</translation>
+        </message>
+        <message>
+            <source>Other</source>
+            <translation>Egyéb</translation>
+        </message>
+        <message>
+            <source>Files and folders that don't fit the other categories</source>
+            <translation>Fájlok és mappák, amelyek nem illenek a többi kategóriába</translation>
+        </message>
+        <message>
+            <source>Wild OS and apps from packages</source>
+            <translation>A Wild OS és a csomagokból telepített alkalmazások</translation>
+        </message>
+        <message>
+            <source>Flatpak apps</source>
+            <translation>Flatpak-alkalmazások</translation>
+        </message>
+        <message>
+            <source>Apps from the Store and the runtimes they share</source>
+            <translation>A Store alkalmazásai és az általuk megosztott futtatókörnyezetek</translation>
+        </message>
+        <message>
+            <source>Steam games</source>
+            <translation>Steam-játékok</translation>
+        </message>
+        <message>
+            <source>Games in your Steam libraries on this drive</source>
+            <translation>A meghajtón lévő Steam-könyvtárak játékai</translation>
+        </message>
+        <message>
+            <source>Windows mode</source>
+            <translation>Windows-mód</translation>
+        </message>
+        <message>
+            <source>The disk Windows runs from</source>
+            <translation>A lemez, amelyről a Windows fut</translation>
+        </message>
+        <message>
+            <source>System files</source>
+            <translation>Rendszerfájlok</translation>
+        </message>
+        <message>
+            <source>Wild OS's settings and data outside your home folder</source>
+            <translation>A Wild OS beállításai és adatai a saját mappán kívül</translation>
+        </message>
+        <message>
+            <source>Restore points</source>
+            <translation>Visszaállítási pontok</translation>
+        </message>
+        <message>
+            <source>Copies of the system to go back to</source>
+            <translation>A rendszer másolatai, amelyekhez vissza lehet térni</translation>
+        </message>
+        <message>
+            <source>Measuring them needs an administrator, so their space is part of Other.</source>
+            <translation>A felmérésükhöz rendszergazda kell, ezért az általuk foglalt hely az Egyéb része.</translation>
+        </message>
+        <message>
+            <source>Swap file</source>
+            <translation>Lapozófájl</translation>
+        </message>
+        <message>
+            <source>Room for memory to move to when the RAM is full</source>
+            <translation>Hely, ahová a memória átkerülhet, amikor a RAM megtelik</translation>
+        </message>
+        <message>
+            <source>Reserved space</source>
+            <translation>Fenntartott terület</translation>
+        </message>
+        <message>
+            <source>Kept free by the drive so the system can still start when it is full</source>
+            <translation>A meghajtó szabadon tartja, hogy a rendszer akkor is elinduljon, ha megtelt</translation>
+        </message>
+        <message>
+            <source>Storage used on other drives</source>
+            <translation>Más meghajtókon használt tárhely</translation>
+        </message>
+        <message>
+            <source>%1 free of %2</source>
+            <translation>%1 szabad, összesen %2</translation>
         </message>
     </context>
     <context>

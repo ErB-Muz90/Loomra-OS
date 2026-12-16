@@ -12090,10 +12090,6 @@
             <translation>Bộ nhớ</translation>
         </message>
         <message>
-            <source>Disk space and the Recycle Bin</source>
-            <translation>Dung lượng ổ đĩa và Thùng rác</translation>
-        </message>
-        <message>
             <source>Free up space</source>
             <translation>Giải phóng dung lượng</translation>
         </message>
@@ -12720,6 +12716,10 @@
         <message>
             <source>This computer, your files and the Recycle Bin on the desktop</source>
             <translation>Máy tính này, tệp của bạn và Thùng rác trên màn hình nền</translation>
+        </message>
+        <message>
+            <source>What is using space on each drive</source>
+            <translation>Những gì đang dùng dung lượng trên từng ổ đĩa</translation>
         </message>
     </context>
     <context>
@@ -19590,7 +19590,205 @@
         </message>
     </context>
     <context>
-        <name>StoragePage</name>
+        <name>StorageCategories</name>
+        <message>
+            <source>Looking at what is using space</source>
+            <translation>Đang xem những gì dùng dung lượng</translation>
+        </message>
+        <message>
+            <source>Not counted</source>
+            <translation>Chưa tính</translation>
+        </message>
+        <message>
+            <source>Show fewer categories</source>
+            <translation>Hiện ít danh mục hơn</translation>
+        </message>
+        <message>
+            <source>Show more categories</source>
+            <translation>Hiện thêm danh mục</translation>
+        </message>
+    </context>
+    <context>
+        <name>StorageCategoryView</name>
+        <message>
+            <source>Not counted</source>
+            <translation>Chưa tính</translation>
+        </message>
+        <message>
+            <source>%1 of the %2 used on this drive</source>
+            <translation>%1 trong %2 đã dùng trên ổ đĩa này</translation>
+        </message>
+        <message>
+            <source>Open in Files</source>
+            <translation>Mở trong Tệp</translation>
+        </message>
+        <message>
+            <source>Biggest folders and files that fit no other category</source>
+            <translation>Thư mục và tệp lớn nhất không thuộc danh mục nào khác</translation>
+        </message>
+        <message>
+            <source>Biggest folders and files</source>
+            <translation>Thư mục và tệp lớn nhất</translation>
+        </message>
+        <message>
+            <source>This folder is empty</source>
+            <translation>Thư mục này trống</translation>
+        </message>
+        <message>
+            <source>Nothing here could be looked at</source>
+            <translation>Không xem được gì ở đây</translation>
+        </message>
+        <message>
+            <source>Files Wild OS can't look into</source>
+            <translation>Tệp mà Wild OS không thể xem bên trong</translation>
+        </message>
+        <message>
+            <source>System files only an administrator can read, restore points and other people's files</source>
+            <translation>Tệp hệ thống chỉ quản trị viên mới đọc được, điểm khôi phục và tệp của người khác</translation>
+        </message>
+        <message>
+            <source>Folders only an administrator can read</source>
+            <translation>Thư mục chỉ quản trị viên mới đọc được</translation>
+        </message>
+        <message>
+            <source>Only its owner can open this folder, so it is not counted. Its space is part of Other.</source>
+            <translation>Chỉ chủ sở hữu mới mở được thư mục này nên nó không được tính. Dung lượng của nó thuộc mục Khác.</translation>
+        </message>
+        <message>
+            <source>%1 packages, Wild OS itself included</source>
+            <translation>%1 gói, bao gồm cả Wild OS</translation>
+        </message>
+        <message>
+            <source>Installed apps</source>
+            <translation>Ứng dụng đã cài đặt</translation>
+        </message>
+        <message>
+            <source>Uninstall apps you no longer use</source>
+            <translation>Gỡ cài đặt ứng dụng bạn không còn dùng</translation>
+        </message>
+        <message>
+            <source>Biggest Flatpak apps</source>
+            <translation>Ứng dụng Flatpak lớn nhất</translation>
+        </message>
+        <message>
+            <source>Steam games</source>
+            <translation>Trò chơi Steam</translation>
+        </message>
+        <message>
+            <source>Biggest packages</source>
+            <translation>Gói lớn nhất</translation>
+        </message>
+        <message>
+            <source>App caches</source>
+            <translation>Bộ nhớ đệm ứng dụng</translation>
+        </message>
+        <message>
+            <source>Files apps keep to start faster. They are made again when needed.</source>
+            <translation>Tệp ứng dụng giữ lại để khởi động nhanh hơn. Chúng được tạo lại khi cần.</translation>
+        </message>
+        <message>
+            <source>Recycle Bin</source>
+            <translation>Thùng rác</translation>
+        </message>
+        <message>
+            <source>Files you have deleted. Removing them here is for good.</source>
+            <translation>Tệp bạn đã xóa. Loại bỏ chúng ở đây là xóa vĩnh viễn.</translation>
+        </message>
+        <message>
+            <source>Update files already installed</source>
+            <translation>Tệp cập nhật đã cài đặt</translation>
+        </message>
+        <message>
+            <source>Downloaded updates, old kernels and unused Flatpak runtimes. Needs an administrator's password.</source>
+            <translation>Bản cập nhật đã tải xuống, kernel cũ và runtime Flatpak không dùng đến. Cần mật khẩu quản trị viên.</translation>
+        </message>
+        <message>
+            <source>%1 was removed</source>
+            <translation>Đã loại bỏ %1</translation>
+        </message>
+        <message>
+            <source>Nothing was removed</source>
+            <translation>Không loại bỏ gì</translation>
+        </message>
+        <message>
+            <source>Files that open apps are using were left.</source>
+            <translation>Các tệp đang được ứng dụng mở sử dụng đã được giữ lại.</translation>
+        </message>
+        <message>
+            <source>Measuring what can be removed</source>
+            <translation>Đang đo những gì có thể loại bỏ</translation>
+        </message>
+        <message>
+            <source>%1 can be removed</source>
+            <translation>Có thể loại bỏ %1</translation>
+        </message>
+        <message>
+            <source>Removing files</source>
+            <translation>Đang loại bỏ tệp</translation>
+        </message>
+        <message>
+            <source>Remove files</source>
+            <translation>Loại bỏ tệp</translation>
+        </message>
+        <message>
+            <source>Looked after automatically</source>
+            <translation>Được xử lý tự động</translation>
+        </message>
+        <message>
+            <source>Temporary folders</source>
+            <translation>Thư mục tạm thời</translation>
+        </message>
+        <message>
+            <source>Emptied when you restart, or after 30 days</source>
+            <translation>Được dọn sạch khi bạn khởi động lại hoặc sau 30 ngày</translation>
+        </message>
+        <message>
+            <source>System logs</source>
+            <translation>Nhật ký hệ thống</translation>
+        </message>
+        <message>
+            <source>Kept under a size limit, the oldest removed first</source>
+            <translation>Được giữ dưới giới hạn kích thước, cái cũ nhất bị loại bỏ trước</translation>
+        </message>
+        <message>
+            <source>More ways to free up space</source>
+            <translation>Thêm cách giải phóng dung lượng</translation>
+        </message>
+        <message>
+            <source>Old restore points, leftovers from removed apps and large downloads</source>
+            <translation>Điểm khôi phục cũ, phần còn lại của ứng dụng đã gỡ và các tệp tải xuống lớn</translation>
+        </message>
+        <message>
+            <source>Remove %1?</source>
+            <translation>Loại bỏ %1?</translation>
+        </message>
+        <message>
+            <source>These files are removed for good. Your documents, pictures and settings are not touched.</source>
+            <translation>Các tệp này sẽ bị xóa vĩnh viễn. Tài liệu, ảnh và cài đặt của bạn không bị ảnh hưởng.</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Hủy</translation>
+        </message>
+        <message>
+            <source>Other users</source>
+            <translation>Người dùng khác</translation>
+        </message>
+        <message>
+            <source>Add or remove people who use this PC</source>
+            <translation>Thêm hoặc loại bỏ người dùng PC này</translation>
+        </message>
+        <message>
+            <source>Free up space</source>
+            <translation>Giải phóng dung lượng</translation>
+        </message>
+        <message>
+            <source>Old restore points and update files can be cleared</source>
+            <translation>Có thể dọn điểm khôi phục cũ và tệp cập nhật</translation>
+        </message>
+    </context>
+    <context>
+        <name>StorageDriveCard</name>
         <message>
             <source>%1 used of %2</source>
             <translation>Đã dùng %1 trong %2</translation>
@@ -19599,6 +19797,9 @@
             <source>%1 free</source>
             <translation>%1 trống</translation>
         </message>
+    </context>
+    <context>
+        <name>StoragePage</name>
         <message>
             <source>Free up space</source>
             <translation>Giải phóng dung lượng</translation>
@@ -19620,12 +19821,164 @@
             <translation>Định dạng ổ đĩa và thay đổi phân vùng</translation>
         </message>
         <message>
-            <source>See what is taking up space</source>
-            <translation>Xem những gì đang chiếm dung lượng</translation>
+            <source>Apps and features</source>
+            <translation>Ứng dụng và tính năng</translation>
         </message>
         <message>
-            <source>Open your Home folder in Files</source>
-            <translation>Mở Thư mục cá nhân của bạn trong Tệp</translation>
+            <source>Wild OS and the apps installed with it, Flatpak apps, games and Windows mode</source>
+            <translation>Wild OS và các ứng dụng cài kèm, ứng dụng Flatpak, trò chơi và Chế độ Windows</translation>
+        </message>
+        <message>
+            <source>Temporary files</source>
+            <translation>Tệp tạm thời</translation>
+        </message>
+        <message>
+            <source>Files apps and updates leave behind, and the Recycle Bin</source>
+            <translation>Tệp do ứng dụng và bản cập nhật để lại, và Thùng rác</translation>
+        </message>
+        <message>
+            <source>Documents</source>
+            <translation>Tài liệu</translation>
+        </message>
+        <message>
+            <source>Your Documents folder</source>
+            <translation>Thư mục Tài liệu của bạn</translation>
+        </message>
+        <message>
+            <source>Pictures</source>
+            <translation>Ảnh</translation>
+        </message>
+        <message>
+            <source>Your Pictures folder</source>
+            <translation>Thư mục Ảnh của bạn</translation>
+        </message>
+        <message>
+            <source>Videos</source>
+            <translation>Video</translation>
+        </message>
+        <message>
+            <source>Your Videos folder</source>
+            <translation>Thư mục Video của bạn</translation>
+        </message>
+        <message>
+            <source>Music</source>
+            <translation>Nhạc</translation>
+        </message>
+        <message>
+            <source>Your Music folder</source>
+            <translation>Thư mục Nhạc của bạn</translation>
+        </message>
+        <message>
+            <source>Downloads</source>
+            <translation>Tải xuống</translation>
+        </message>
+        <message>
+            <source>Your Downloads folder</source>
+            <translation>Thư mục Tải xuống của bạn</translation>
+        </message>
+        <message>
+            <source>Desktop</source>
+            <translation>Màn hình nền</translation>
+        </message>
+        <message>
+            <source>Files on your desktop</source>
+            <translation>Tệp trên màn hình nền của bạn</translation>
+        </message>
+        <message>
+            <source>Other people</source>
+            <translation>Người khác</translation>
+        </message>
+        <message>
+            <source>The home folders of other people who use this PC</source>
+            <translation>Thư mục chính của những người khác dùng PC này</translation>
+        </message>
+        <message>
+            <source>System and reserved</source>
+            <translation>Hệ thống và dành riêng</translation>
+        </message>
+        <message>
+            <source>What Wild OS needs to run: its settings and data, restore points, the swap file and reserved space</source>
+            <translation>Những gì Wild OS cần để chạy: cài đặt và dữ liệu của nó, điểm khôi phục, tệp hoán đổi và dung lượng dành riêng</translation>
+        </message>
+        <message>
+            <source>Other</source>
+            <translation>Khác</translation>
+        </message>
+        <message>
+            <source>Files and folders that don't fit the other categories</source>
+            <translation>Tệp và thư mục không thuộc các danh mục khác</translation>
+        </message>
+        <message>
+            <source>Wild OS and apps from packages</source>
+            <translation>Wild OS và ứng dụng từ gói</translation>
+        </message>
+        <message>
+            <source>Flatpak apps</source>
+            <translation>Ứng dụng Flatpak</translation>
+        </message>
+        <message>
+            <source>Apps from the Store and the runtimes they share</source>
+            <translation>Ứng dụng từ Store và các runtime chúng dùng chung</translation>
+        </message>
+        <message>
+            <source>Steam games</source>
+            <translation>Trò chơi Steam</translation>
+        </message>
+        <message>
+            <source>Games in your Steam libraries on this drive</source>
+            <translation>Trò chơi trong thư viện Steam của bạn trên ổ đĩa này</translation>
+        </message>
+        <message>
+            <source>Windows mode</source>
+            <translation>Chế độ Windows</translation>
+        </message>
+        <message>
+            <source>The disk Windows runs from</source>
+            <translation>Ổ đĩa mà Windows chạy từ đó</translation>
+        </message>
+        <message>
+            <source>System files</source>
+            <translation>Tệp hệ thống</translation>
+        </message>
+        <message>
+            <source>Wild OS's settings and data outside your home folder</source>
+            <translation>Cài đặt và dữ liệu của Wild OS bên ngoài thư mục chính của bạn</translation>
+        </message>
+        <message>
+            <source>Restore points</source>
+            <translation>Điểm khôi phục</translation>
+        </message>
+        <message>
+            <source>Copies of the system to go back to</source>
+            <translation>Các bản sao của hệ thống để quay lại</translation>
+        </message>
+        <message>
+            <source>Measuring them needs an administrator, so their space is part of Other.</source>
+            <translation>Cần quản trị viên để đo chúng, vì vậy dung lượng của chúng thuộc mục Khác.</translation>
+        </message>
+        <message>
+            <source>Swap file</source>
+            <translation>Tệp hoán đổi</translation>
+        </message>
+        <message>
+            <source>Room for memory to move to when the RAM is full</source>
+            <translation>Chỗ để bộ nhớ chuyển sang khi RAM đầy</translation>
+        </message>
+        <message>
+            <source>Reserved space</source>
+            <translation>Dung lượng dành riêng</translation>
+        </message>
+        <message>
+            <source>Kept free by the drive so the system can still start when it is full</source>
+            <translation>Ổ đĩa giữ trống để hệ thống vẫn khởi động được khi ổ đầy</translation>
+        </message>
+        <message>
+            <source>Storage used on other drives</source>
+            <translation>Bộ nhớ đã dùng trên các ổ đĩa khác</translation>
+        </message>
+        <message>
+            <source>%1 free of %2</source>
+            <translation>%1 trống trong %2</translation>
         </message>
     </context>
     <context>

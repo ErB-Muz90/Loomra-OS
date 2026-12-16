@@ -12106,10 +12106,6 @@
             <translation>Сховище</translation>
         </message>
         <message>
-            <source>Disk space and the Recycle Bin</source>
-            <translation>Місце на диску та кошик</translation>
-        </message>
-        <message>
             <source>Free up space</source>
             <translation>Звільнити місце</translation>
         </message>
@@ -12736,6 +12732,10 @@
         <message>
             <source>This computer, your files and the Recycle Bin on the desktop</source>
             <translation>Цей комп'ютер, ваші файли й Кошик на робочому столі</translation>
+        </message>
+        <message>
+            <source>What is using space on each drive</source>
+            <translation>Що займає місце на кожному диску</translation>
         </message>
     </context>
     <context>
@@ -19616,15 +19616,216 @@
         </message>
     </context>
     <context>
-        <name>StoragePage</name>
+        <name>StorageCategories</name>
+        <message>
+            <source>Looking at what is using space</source>
+            <translation>Перевірка, що займає місце</translation>
+        </message>
+        <message>
+            <source>Not counted</source>
+            <translation>Не враховано</translation>
+        </message>
+        <message>
+            <source>Show fewer categories</source>
+            <translation>Показати менше категорій</translation>
+        </message>
+        <message>
+            <source>Show more categories</source>
+            <translation>Показати більше категорій</translation>
+        </message>
+    </context>
+    <context>
+        <name>StorageCategoryView</name>
+        <message>
+            <source>Not counted</source>
+            <translation>Не враховано</translation>
+        </message>
+        <message>
+            <source>%1 of the %2 used on this drive</source>
+            <translation>%1 з %2, використаних на цьому диску</translation>
+        </message>
+        <message>
+            <source>Open in Files</source>
+            <translation>Відкрити у «Файлах»</translation>
+        </message>
+        <message>
+            <source>Biggest folders and files that fit no other category</source>
+            <translation>Найбільші папки й файли, що не належать до жодної іншої категорії</translation>
+        </message>
+        <message>
+            <source>Biggest folders and files</source>
+            <translation>Найбільші папки й файли</translation>
+        </message>
+        <message>
+            <source>This folder is empty</source>
+            <translation>Ця папка порожня</translation>
+        </message>
+        <message>
+            <source>Nothing here could be looked at</source>
+            <translation>Тут нічого не вдалося переглянути</translation>
+        </message>
+        <message>
+            <source>Files Wild OS can't look into</source>
+            <translation>Файли, які Wild OS не може переглянути</translation>
+        </message>
+        <message>
+            <source>System files only an administrator can read, restore points and other people's files</source>
+            <translation>Системні файли, які може читати лише адміністратор, точки відновлення та файли інших людей</translation>
+        </message>
+        <message>
+            <source>Folders only an administrator can read</source>
+            <translation>Папки, які може читати лише адміністратор</translation>
+        </message>
+        <message>
+            <source>Only its owner can open this folder, so it is not counted. Its space is part of Other.</source>
+            <translation>Відкрити цю папку може лише її власник, тому її не враховано. Її місце входить до категорії «Інше».</translation>
+        </message>
+        <message>
+            <source>%1 packages, Wild OS itself included</source>
+            <translation>Пакетів: %1, включно із самою Wild OS</translation>
+        </message>
+        <message>
+            <source>Installed apps</source>
+            <translation>Установлені програми</translation>
+        </message>
+        <message>
+            <source>Uninstall apps you no longer use</source>
+            <translation>Видаліть програми, якими більше не користуєтеся</translation>
+        </message>
+        <message>
+            <source>Biggest Flatpak apps</source>
+            <translation>Найбільші програми Flatpak</translation>
+        </message>
+        <message>
+            <source>Steam games</source>
+            <translation>Ігри Steam</translation>
+        </message>
+        <message>
+            <source>Biggest packages</source>
+            <translation>Найбільші пакети</translation>
+        </message>
+        <message>
+            <source>App caches</source>
+            <translation>Кеші програм</translation>
+        </message>
+        <message>
+            <source>Files apps keep to start faster. They are made again when needed.</source>
+            <translation>Файли, які програми зберігають, щоб швидше запускатися. Їх буде створено знову, коли знадобляться.</translation>
+        </message>
+        <message>
+            <source>Recycle Bin</source>
+            <translation>Кошик</translation>
+        </message>
+        <message>
+            <source>Files you have deleted. Removing them here is for good.</source>
+            <translation>Файли, які ви видалили. Якщо видалити їх тут, вони зникнуть назавжди.</translation>
+        </message>
+        <message>
+            <source>Update files already installed</source>
+            <translation>Файли вже встановлених оновлень</translation>
+        </message>
+        <message>
+            <source>Downloaded updates, old kernels and unused Flatpak runtimes. Needs an administrator's password.</source>
+            <translation>Завантажені оновлення, старі ядра та невикористовувані середовища виконання Flatpak. Потрібен пароль адміністратора.</translation>
+        </message>
+        <message>
+            <source>%1 was removed</source>
+            <translation>Видалено %1</translation>
+        </message>
+        <message>
+            <source>Nothing was removed</source>
+            <translation>Нічого не видалено</translation>
+        </message>
+        <message>
+            <source>Files that open apps are using were left.</source>
+            <translation>Файли, які використовують відкриті програми, залишено.</translation>
+        </message>
+        <message>
+            <source>Measuring what can be removed</source>
+            <translation>Обчислення того, що можна видалити</translation>
+        </message>
+        <message>
+            <source>%1 can be removed</source>
+            <translation>Можна видалити %1</translation>
+        </message>
+        <message>
+            <source>Removing files</source>
+            <translation>Видалення файлів</translation>
+        </message>
+        <message>
+            <source>Remove files</source>
+            <translation>Видалити файли</translation>
+        </message>
+        <message>
+            <source>Looked after automatically</source>
+            <translation>Обслуговується автоматично</translation>
+        </message>
+        <message>
+            <source>Temporary folders</source>
+            <translation>Тимчасові папки</translation>
+        </message>
+        <message>
+            <source>Emptied when you restart, or after 30 days</source>
+            <translation>Очищуються під час перезапуску або через 30 днів</translation>
+        </message>
+        <message>
+            <source>System logs</source>
+            <translation>Системні журнали</translation>
+        </message>
+        <message>
+            <source>Kept under a size limit, the oldest removed first</source>
+            <translation>Зберігаються в межах обмеження розміру, найстаріші видаляються першими</translation>
+        </message>
+        <message>
+            <source>More ways to free up space</source>
+            <translation>Інші способи звільнити місце</translation>
+        </message>
+        <message>
+            <source>Old restore points, leftovers from removed apps and large downloads</source>
+            <translation>Старі точки відновлення, залишки видалених програм і великі завантаження</translation>
+        </message>
+        <message>
+            <source>Remove %1?</source>
+            <translation>Видалити %1?</translation>
+        </message>
+        <message>
+            <source>These files are removed for good. Your documents, pictures and settings are not touched.</source>
+            <translation>Ці файли буде видалено назавжди. Ваші документи, зображення та налаштування не постраждають.</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Скасувати</translation>
+        </message>
+        <message>
+            <source>Other users</source>
+            <translation>Інші користувачі</translation>
+        </message>
+        <message>
+            <source>Add or remove people who use this PC</source>
+            <translation>Додайте або видаліть людей, які користуються цим ПК</translation>
+        </message>
+        <message>
+            <source>Free up space</source>
+            <translation>Звільнити місце</translation>
+        </message>
+        <message>
+            <source>Old restore points and update files can be cleared</source>
+            <translation>Старі точки відновлення та файли оновлень можна очистити</translation>
+        </message>
+    </context>
+    <context>
+        <name>StorageDriveCard</name>
         <message>
             <source>%1 used of %2</source>
-            <translation>Використано %1 із %2</translation>
+            <translation>Використано %1 з %2</translation>
         </message>
         <message>
             <source>%1 free</source>
             <translation>Вільно: %1</translation>
         </message>
+    </context>
+    <context>
+        <name>StoragePage</name>
         <message>
             <source>Free up space</source>
             <translation>Звільнити місце</translation>
@@ -19646,12 +19847,164 @@
             <translation>Форматування дисків і зміна розділів</translation>
         </message>
         <message>
-            <source>See what is taking up space</source>
-            <translation>Подивіться, що займає місце</translation>
+            <source>Apps and features</source>
+            <translation>Програми та компоненти</translation>
         </message>
         <message>
-            <source>Open your Home folder in Files</source>
-            <translation>Відкрити домашню папку в Файлах</translation>
+            <source>Wild OS and the apps installed with it, Flatpak apps, games and Windows mode</source>
+            <translation>Wild OS і встановлені разом із нею програми, програми Flatpak, ігри та режим Windows</translation>
+        </message>
+        <message>
+            <source>Temporary files</source>
+            <translation>Тимчасові файли</translation>
+        </message>
+        <message>
+            <source>Files apps and updates leave behind, and the Recycle Bin</source>
+            <translation>Файли, які залишають програми й оновлення, і Кошик</translation>
+        </message>
+        <message>
+            <source>Documents</source>
+            <translation>Документи</translation>
+        </message>
+        <message>
+            <source>Your Documents folder</source>
+            <translation>Ваша папка «Документи»</translation>
+        </message>
+        <message>
+            <source>Pictures</source>
+            <translation>Зображення</translation>
+        </message>
+        <message>
+            <source>Your Pictures folder</source>
+            <translation>Ваша папка «Зображення»</translation>
+        </message>
+        <message>
+            <source>Videos</source>
+            <translation>Відео</translation>
+        </message>
+        <message>
+            <source>Your Videos folder</source>
+            <translation>Ваша папка «Відео»</translation>
+        </message>
+        <message>
+            <source>Music</source>
+            <translation>Музика</translation>
+        </message>
+        <message>
+            <source>Your Music folder</source>
+            <translation>Ваша папка «Музика»</translation>
+        </message>
+        <message>
+            <source>Downloads</source>
+            <translation>Завантаження</translation>
+        </message>
+        <message>
+            <source>Your Downloads folder</source>
+            <translation>Ваша папка «Завантаження»</translation>
+        </message>
+        <message>
+            <source>Desktop</source>
+            <translation>Робочий стіл</translation>
+        </message>
+        <message>
+            <source>Files on your desktop</source>
+            <translation>Файли на робочому столі</translation>
+        </message>
+        <message>
+            <source>Other people</source>
+            <translation>Інші люди</translation>
+        </message>
+        <message>
+            <source>The home folders of other people who use this PC</source>
+            <translation>Домашні папки інших людей, які користуються цим ПК</translation>
+        </message>
+        <message>
+            <source>System and reserved</source>
+            <translation>Система й зарезервоване</translation>
+        </message>
+        <message>
+            <source>What Wild OS needs to run: its settings and data, restore points, the swap file and reserved space</source>
+            <translation>Те, що потрібно для роботи Wild OS: її налаштування й дані, точки відновлення, файл підкачки та зарезервоване місце</translation>
+        </message>
+        <message>
+            <source>Other</source>
+            <translation>Інше</translation>
+        </message>
+        <message>
+            <source>Files and folders that don't fit the other categories</source>
+            <translation>Файли й папки, що не належать до інших категорій</translation>
+        </message>
+        <message>
+            <source>Wild OS and apps from packages</source>
+            <translation>Wild OS і програми з пакетів</translation>
+        </message>
+        <message>
+            <source>Flatpak apps</source>
+            <translation>Програми Flatpak</translation>
+        </message>
+        <message>
+            <source>Apps from the Store and the runtimes they share</source>
+            <translation>Програми зі Store і спільні середовища виконання</translation>
+        </message>
+        <message>
+            <source>Steam games</source>
+            <translation>Ігри Steam</translation>
+        </message>
+        <message>
+            <source>Games in your Steam libraries on this drive</source>
+            <translation>Ігри у ваших бібліотеках Steam на цьому диску</translation>
+        </message>
+        <message>
+            <source>Windows mode</source>
+            <translation>Режим Windows</translation>
+        </message>
+        <message>
+            <source>The disk Windows runs from</source>
+            <translation>Диск, з якого працює Windows</translation>
+        </message>
+        <message>
+            <source>System files</source>
+            <translation>Системні файли</translation>
+        </message>
+        <message>
+            <source>Wild OS's settings and data outside your home folder</source>
+            <translation>Налаштування й дані Wild OS поза вашою домашньою папкою</translation>
+        </message>
+        <message>
+            <source>Restore points</source>
+            <translation>Точки відновлення</translation>
+        </message>
+        <message>
+            <source>Copies of the system to go back to</source>
+            <translation>Копії системи, до яких можна повернутися</translation>
+        </message>
+        <message>
+            <source>Measuring them needs an administrator, so their space is part of Other.</source>
+            <translation>Щоб виміряти їх, потрібен адміністратор, тому їхнє місце входить до категорії «Інше».</translation>
+        </message>
+        <message>
+            <source>Swap file</source>
+            <translation>Файл підкачки</translation>
+        </message>
+        <message>
+            <source>Room for memory to move to when the RAM is full</source>
+            <translation>Місце, куди переміщується пам'ять, коли RAM заповнено</translation>
+        </message>
+        <message>
+            <source>Reserved space</source>
+            <translation>Зарезервоване місце</translation>
+        </message>
+        <message>
+            <source>Kept free by the drive so the system can still start when it is full</source>
+            <translation>Диск тримає його вільним, щоб система могла запуститися, навіть коли диск заповнено</translation>
+        </message>
+        <message>
+            <source>Storage used on other drives</source>
+            <translation>Використання сховища на інших дисках</translation>
+        </message>
+        <message>
+            <source>%1 free of %2</source>
+            <translation>Вільно %1 з %2</translation>
         </message>
     </context>
     <context>

@@ -1,3 +1,14 @@
+wildos-settings (0.1.223) trixie; urgency=medium
+
+  * Storage shows what is using space on each drive, the way Windows 11
+    does: apps and games, temporary files, your folders, other people,
+    system and reserved, and other, largest first. Each opens to show its
+    biggest folders and files, Temporary files can be removed from there,
+    and other drives can be opened the same way. Measuring only runs
+    while the page is open.
+
+ -- Wild OS Developers <dev@wildos.io>  Wed, 16 Dec 2026 17:30:00 +0000
+
 wildos-settings (0.1.222) trixie; urgency=medium
 
   * Taskbar settings describe dragging the taskbar's edge to any size, and

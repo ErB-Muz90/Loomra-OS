@@ -12098,10 +12098,6 @@
             <translation>Salvestusruum</translation>
         </message>
         <message>
-            <source>Disk space and the Recycle Bin</source>
-            <translation>Kettaruum ja Prügikast</translation>
-        </message>
-        <message>
             <source>Free up space</source>
             <translation>Vabasta ruumi</translation>
         </message>
@@ -12728,6 +12724,10 @@
         <message>
             <source>This computer, your files and the Recycle Bin on the desktop</source>
             <translation>See arvuti, sinu failid ja Prügikast töölaual</translation>
+        </message>
+        <message>
+            <source>What is using space on each drive</source>
+            <translation>Mis igal draivil ruumi võtab</translation>
         </message>
     </context>
     <context>
@@ -19603,15 +19603,216 @@
         </message>
     </context>
     <context>
-        <name>StoragePage</name>
+        <name>StorageCategories</name>
+        <message>
+            <source>Looking at what is using space</source>
+            <translation>Uuritakse, mis ruumi võtab</translation>
+        </message>
+        <message>
+            <source>Not counted</source>
+            <translation>Pole arvestatud</translation>
+        </message>
+        <message>
+            <source>Show fewer categories</source>
+            <translation>Kuva vähem kategooriaid</translation>
+        </message>
+        <message>
+            <source>Show more categories</source>
+            <translation>Kuva rohkem kategooriaid</translation>
+        </message>
+    </context>
+    <context>
+        <name>StorageCategoryView</name>
+        <message>
+            <source>Not counted</source>
+            <translation>Pole arvestatud</translation>
+        </message>
+        <message>
+            <source>%1 of the %2 used on this drive</source>
+            <translation>%1, sellel draivil on kokku kasutatud %2</translation>
+        </message>
+        <message>
+            <source>Open in Files</source>
+            <translation>Ava Failides</translation>
+        </message>
+        <message>
+            <source>Biggest folders and files that fit no other category</source>
+            <translation>Suurimad kaustad ja failid, mis ei sobi ühtegi teise kategooriasse</translation>
+        </message>
+        <message>
+            <source>Biggest folders and files</source>
+            <translation>Suurimad kaustad ja failid</translation>
+        </message>
+        <message>
+            <source>This folder is empty</source>
+            <translation>See kaust on tühi</translation>
+        </message>
+        <message>
+            <source>Nothing here could be looked at</source>
+            <translation>Siin ei saanud midagi uurida</translation>
+        </message>
+        <message>
+            <source>Files Wild OS can't look into</source>
+            <translation>Failid, millesse Wild OS ei näe</translation>
+        </message>
+        <message>
+            <source>System files only an administrator can read, restore points and other people's files</source>
+            <translation>Süsteemifailid, mida saab lugeda ainult administraator, taastepunktid ja teiste inimeste failid</translation>
+        </message>
+        <message>
+            <source>Folders only an administrator can read</source>
+            <translation>Kaustad, mida saab lugeda ainult administraator</translation>
+        </message>
+        <message>
+            <source>Only its owner can open this folder, so it is not counted. Its space is part of Other.</source>
+            <translation>Seda kausta saab avada ainult selle omanik, seega seda ei arvestata. Selle ruum kuulub kategooriasse Muu.</translation>
+        </message>
+        <message>
+            <source>%1 packages, Wild OS itself included</source>
+            <translation>%1 paketti, sealhulgas Wild OS ise</translation>
+        </message>
+        <message>
+            <source>Installed apps</source>
+            <translation>Installitud rakendused</translation>
+        </message>
+        <message>
+            <source>Uninstall apps you no longer use</source>
+            <translation>Desinstalli rakendused, mida sa enam ei kasuta</translation>
+        </message>
+        <message>
+            <source>Biggest Flatpak apps</source>
+            <translation>Suurimad Flatpaki rakendused</translation>
+        </message>
+        <message>
+            <source>Steam games</source>
+            <translation>Steami mängud</translation>
+        </message>
+        <message>
+            <source>Biggest packages</source>
+            <translation>Suurimad paketid</translation>
+        </message>
+        <message>
+            <source>App caches</source>
+            <translation>Rakenduste vahemälud</translation>
+        </message>
+        <message>
+            <source>Files apps keep to start faster. They are made again when needed.</source>
+            <translation>Failid, mida rakendused hoiavad kiiremaks käivitumiseks. Need luuakse vajadusel uuesti.</translation>
+        </message>
+        <message>
+            <source>Recycle Bin</source>
+            <translation>Prügikast</translation>
+        </message>
+        <message>
+            <source>Files you have deleted. Removing them here is for good.</source>
+            <translation>Failid, mille oled kustutanud. Siit eemaldamine on lõplik.</translation>
+        </message>
+        <message>
+            <source>Update files already installed</source>
+            <translation>Juba installitud värskenduste failid</translation>
+        </message>
+        <message>
+            <source>Downloaded updates, old kernels and unused Flatpak runtimes. Needs an administrator's password.</source>
+            <translation>Allalaaditud värskendused, vanad tuumad ja kasutamata Flatpaki käituskeskkonnad. Vajab administraatori parooli.</translation>
+        </message>
+        <message>
+            <source>%1 was removed</source>
+            <translation>%1 eemaldati</translation>
+        </message>
+        <message>
+            <source>Nothing was removed</source>
+            <translation>Midagi ei eemaldatud</translation>
+        </message>
+        <message>
+            <source>Files that open apps are using were left.</source>
+            <translation>Avatud rakenduste kasutatavad failid jäeti alles.</translation>
+        </message>
+        <message>
+            <source>Measuring what can be removed</source>
+            <translation>Mõõdetakse, mida saab eemaldada</translation>
+        </message>
+        <message>
+            <source>%1 can be removed</source>
+            <translation>%1 saab eemaldada</translation>
+        </message>
+        <message>
+            <source>Removing files</source>
+            <translation>Failide eemaldamine</translation>
+        </message>
+        <message>
+            <source>Remove files</source>
+            <translation>Eemalda failid</translation>
+        </message>
+        <message>
+            <source>Looked after automatically</source>
+            <translation>Hallatakse automaatselt</translation>
+        </message>
+        <message>
+            <source>Temporary folders</source>
+            <translation>Ajutised kaustad</translation>
+        </message>
+        <message>
+            <source>Emptied when you restart, or after 30 days</source>
+            <translation>Tühjendatakse taaskäivitamisel või 30 päeva pärast</translation>
+        </message>
+        <message>
+            <source>System logs</source>
+            <translation>Süsteemilogid</translation>
+        </message>
+        <message>
+            <source>Kept under a size limit, the oldest removed first</source>
+            <translation>Hoitakse mahupiirangu all, vanimad eemaldatakse esimesena</translation>
+        </message>
+        <message>
+            <source>More ways to free up space</source>
+            <translation>Veel viise ruumi vabastamiseks</translation>
+        </message>
+        <message>
+            <source>Old restore points, leftovers from removed apps and large downloads</source>
+            <translation>Vanad taastepunktid, eemaldatud rakenduste jäägid ja suured allalaadimised</translation>
+        </message>
+        <message>
+            <source>Remove %1?</source>
+            <translation>Kas eemaldada %1?</translation>
+        </message>
+        <message>
+            <source>These files are removed for good. Your documents, pictures and settings are not touched.</source>
+            <translation>Need failid eemaldatakse lõplikult. Sinu dokumente, pilte ja sätteid see ei puuduta.</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Loobu</translation>
+        </message>
+        <message>
+            <source>Other users</source>
+            <translation>Teised kasutajad</translation>
+        </message>
+        <message>
+            <source>Add or remove people who use this PC</source>
+            <translation>Lisa või eemalda inimesi, kes seda arvutit kasutavad</translation>
+        </message>
+        <message>
+            <source>Free up space</source>
+            <translation>Vabasta ruumi</translation>
+        </message>
+        <message>
+            <source>Old restore points and update files can be cleared</source>
+            <translation>Vanad taastepunktid ja värskenduste failid saab ära koristada</translation>
+        </message>
+    </context>
+    <context>
+        <name>StorageDriveCard</name>
         <message>
             <source>%1 used of %2</source>
-            <translation>%1 kasutatud %2-st</translation>
+            <translation>Kasutatud %1 / %2</translation>
         </message>
         <message>
             <source>%1 free</source>
-            <translation>%1 vaba</translation>
+            <translation>Vaba %1</translation>
         </message>
+    </context>
+    <context>
+        <name>StoragePage</name>
         <message>
             <source>Free up space</source>
             <translation>Vabasta ruumi</translation>
@@ -19633,12 +19834,164 @@
             <translation>Vorminda kettaid ja muuda partitsioone</translation>
         </message>
         <message>
-            <source>See what is taking up space</source>
-            <translation>Vaata, mis ruumi võtab</translation>
+            <source>Apps and features</source>
+            <translation>Rakendused ja funktsioonid</translation>
         </message>
         <message>
-            <source>Open your Home folder in Files</source>
-            <translation>Ava oma kodukaust rakenduses Failid</translation>
+            <source>Wild OS and the apps installed with it, Flatpak apps, games and Windows mode</source>
+            <translation>Wild OS ja koos sellega installitud rakendused, Flatpaki rakendused, mängud ja Windowsi režiim</translation>
+        </message>
+        <message>
+            <source>Temporary files</source>
+            <translation>Ajutised failid</translation>
+        </message>
+        <message>
+            <source>Files apps and updates leave behind, and the Recycle Bin</source>
+            <translation>Rakenduste ja värskenduste mahajäetud failid ning prügikast</translation>
+        </message>
+        <message>
+            <source>Documents</source>
+            <translation>Dokumendid</translation>
+        </message>
+        <message>
+            <source>Your Documents folder</source>
+            <translation>Sinu kaust Dokumendid</translation>
+        </message>
+        <message>
+            <source>Pictures</source>
+            <translation>Pildid</translation>
+        </message>
+        <message>
+            <source>Your Pictures folder</source>
+            <translation>Sinu kaust Pildid</translation>
+        </message>
+        <message>
+            <source>Videos</source>
+            <translation>Videod</translation>
+        </message>
+        <message>
+            <source>Your Videos folder</source>
+            <translation>Sinu kaust Videod</translation>
+        </message>
+        <message>
+            <source>Music</source>
+            <translation>Muusika</translation>
+        </message>
+        <message>
+            <source>Your Music folder</source>
+            <translation>Sinu kaust Muusika</translation>
+        </message>
+        <message>
+            <source>Downloads</source>
+            <translation>Allalaadimised</translation>
+        </message>
+        <message>
+            <source>Your Downloads folder</source>
+            <translation>Sinu kaust Allalaadimised</translation>
+        </message>
+        <message>
+            <source>Desktop</source>
+            <translation>Töölaud</translation>
+        </message>
+        <message>
+            <source>Files on your desktop</source>
+            <translation>Sinu töölaual olevad failid</translation>
+        </message>
+        <message>
+            <source>Other people</source>
+            <translation>Teised inimesed</translation>
+        </message>
+        <message>
+            <source>The home folders of other people who use this PC</source>
+            <translation>Teiste seda arvutit kasutavate inimeste kodukaustad</translation>
+        </message>
+        <message>
+            <source>System and reserved</source>
+            <translation>Süsteem ja reserveeritud</translation>
+        </message>
+        <message>
+            <source>What Wild OS needs to run: its settings and data, restore points, the swap file and reserved space</source>
+            <translation>Mida Wild OS töötamiseks vajab: selle sätted ja andmed, taastepunktid, saalefail ja reserveeritud ruum</translation>
+        </message>
+        <message>
+            <source>Other</source>
+            <translation>Muu</translation>
+        </message>
+        <message>
+            <source>Files and folders that don't fit the other categories</source>
+            <translation>Failid ja kaustad, mis ei sobi teistesse kategooriatesse</translation>
+        </message>
+        <message>
+            <source>Wild OS and apps from packages</source>
+            <translation>Wild OS ja pakettidest rakendused</translation>
+        </message>
+        <message>
+            <source>Flatpak apps</source>
+            <translation>Flatpaki rakendused</translation>
+        </message>
+        <message>
+            <source>Apps from the Store and the runtimes they share</source>
+            <translation>Store'i rakendused ja nende ühised käituskeskkonnad</translation>
+        </message>
+        <message>
+            <source>Steam games</source>
+            <translation>Steami mängud</translation>
+        </message>
+        <message>
+            <source>Games in your Steam libraries on this drive</source>
+            <translation>Sinu Steami teekides sellel draivil olevad mängud</translation>
+        </message>
+        <message>
+            <source>Windows mode</source>
+            <translation>Windowsi režiim</translation>
+        </message>
+        <message>
+            <source>The disk Windows runs from</source>
+            <translation>Ketas, millelt Windows töötab</translation>
+        </message>
+        <message>
+            <source>System files</source>
+            <translation>Süsteemifailid</translation>
+        </message>
+        <message>
+            <source>Wild OS's settings and data outside your home folder</source>
+            <translation>Wild OS-i sätted ja andmed väljaspool sinu kodukausta</translation>
+        </message>
+        <message>
+            <source>Restore points</source>
+            <translation>Taastepunktid</translation>
+        </message>
+        <message>
+            <source>Copies of the system to go back to</source>
+            <translation>Süsteemi koopiad, mille juurde naasta</translation>
+        </message>
+        <message>
+            <source>Measuring them needs an administrator, so their space is part of Other.</source>
+            <translation>Nende mõõtmiseks on vaja administraatorit, seega kuulub nende ruum kategooriasse Muu.</translation>
+        </message>
+        <message>
+            <source>Swap file</source>
+            <translation>Saalefail</translation>
+        </message>
+        <message>
+            <source>Room for memory to move to when the RAM is full</source>
+            <translation>Ruum, kuhu mälu saab liikuda, kui RAM on täis</translation>
+        </message>
+        <message>
+            <source>Reserved space</source>
+            <translation>Reserveeritud ruum</translation>
+        </message>
+        <message>
+            <source>Kept free by the drive so the system can still start when it is full</source>
+            <translation>Draiv hoiab selle vabana, et süsteem saaks ka täis draivi korral käivituda</translation>
+        </message>
+        <message>
+            <source>Storage used on other drives</source>
+            <translation>Teistel draividel kasutatud salvestusruum</translation>
+        </message>
+        <message>
+            <source>%1 free of %2</source>
+            <translation>Vaba %1 / %2</translation>
         </message>
     </context>
     <context>

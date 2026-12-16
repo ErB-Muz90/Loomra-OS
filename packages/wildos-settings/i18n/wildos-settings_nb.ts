@@ -12098,10 +12098,6 @@
             <translation>Lagring</translation>
         </message>
         <message>
-            <source>Disk space and the Recycle Bin</source>
-            <translation>Diskplass og Papirkurv</translation>
-        </message>
-        <message>
             <source>Free up space</source>
             <translation>Frigjør plass</translation>
         </message>
@@ -12728,6 +12724,10 @@
         <message>
             <source>This computer, your files and the Recycle Bin on the desktop</source>
             <translation>Denne datamaskinen, filene dine og Papirkurv på skrivebordet</translation>
+        </message>
+        <message>
+            <source>What is using space on each drive</source>
+            <translation>Hva som bruker plass på hver stasjon</translation>
         </message>
     </context>
     <context>
@@ -19603,7 +19603,205 @@
         </message>
     </context>
     <context>
-        <name>StoragePage</name>
+        <name>StorageCategories</name>
+        <message>
+            <source>Looking at what is using space</source>
+            <translation>Ser etter hva som bruker plass</translation>
+        </message>
+        <message>
+            <source>Not counted</source>
+            <translation>Ikke telt</translation>
+        </message>
+        <message>
+            <source>Show fewer categories</source>
+            <translation>Vis færre kategorier</translation>
+        </message>
+        <message>
+            <source>Show more categories</source>
+            <translation>Vis flere kategorier</translation>
+        </message>
+    </context>
+    <context>
+        <name>StorageCategoryView</name>
+        <message>
+            <source>Not counted</source>
+            <translation>Ikke telt</translation>
+        </message>
+        <message>
+            <source>%1 of the %2 used on this drive</source>
+            <translation>%1 av de %2 som er brukt på denne stasjonen</translation>
+        </message>
+        <message>
+            <source>Open in Files</source>
+            <translation>Åpne i Filer</translation>
+        </message>
+        <message>
+            <source>Biggest folders and files that fit no other category</source>
+            <translation>De største mappene og filene som ikke passer i noen annen kategori</translation>
+        </message>
+        <message>
+            <source>Biggest folders and files</source>
+            <translation>De største mappene og filene</translation>
+        </message>
+        <message>
+            <source>This folder is empty</source>
+            <translation>Denne mappen er tom</translation>
+        </message>
+        <message>
+            <source>Nothing here could be looked at</source>
+            <translation>Ingenting her kunne undersøkes</translation>
+        </message>
+        <message>
+            <source>Files Wild OS can't look into</source>
+            <translation>Filer Wild OS ikke kan se inn i</translation>
+        </message>
+        <message>
+            <source>System files only an administrator can read, restore points and other people's files</source>
+            <translation>Systemfiler bare en administrator kan lese, gjenopprettingspunkter og andre personers filer</translation>
+        </message>
+        <message>
+            <source>Folders only an administrator can read</source>
+            <translation>Mapper bare en administrator kan lese</translation>
+        </message>
+        <message>
+            <source>Only its owner can open this folder, so it is not counted. Its space is part of Other.</source>
+            <translation>Bare eieren kan åpne denne mappen, så den er ikke telt. Plassen den bruker, er en del av Annet.</translation>
+        </message>
+        <message>
+            <source>%1 packages, Wild OS itself included</source>
+            <translation>%1 pakker, inkludert Wild OS selv</translation>
+        </message>
+        <message>
+            <source>Installed apps</source>
+            <translation>Installerte apper</translation>
+        </message>
+        <message>
+            <source>Uninstall apps you no longer use</source>
+            <translation>Avinstaller apper du ikke lenger bruker</translation>
+        </message>
+        <message>
+            <source>Biggest Flatpak apps</source>
+            <translation>De største Flatpak-appene</translation>
+        </message>
+        <message>
+            <source>Steam games</source>
+            <translation>Steam-spill</translation>
+        </message>
+        <message>
+            <source>Biggest packages</source>
+            <translation>De største pakkene</translation>
+        </message>
+        <message>
+            <source>App caches</source>
+            <translation>Appbuffere</translation>
+        </message>
+        <message>
+            <source>Files apps keep to start faster. They are made again when needed.</source>
+            <translation>Filer apper beholder for å starte raskere. De lages på nytt ved behov.</translation>
+        </message>
+        <message>
+            <source>Recycle Bin</source>
+            <translation>Papirkurv</translation>
+        </message>
+        <message>
+            <source>Files you have deleted. Removing them here is for good.</source>
+            <translation>Filer du har slettet. Fjerner du dem her, er de borte for godt.</translation>
+        </message>
+        <message>
+            <source>Update files already installed</source>
+            <translation>Oppdateringsfiler som allerede er installert</translation>
+        </message>
+        <message>
+            <source>Downloaded updates, old kernels and unused Flatpak runtimes. Needs an administrator's password.</source>
+            <translation>Nedlastede oppdateringer, gamle kjerner og ubrukte Flatpak-kjøretider. Krever passordet til en administrator.</translation>
+        </message>
+        <message>
+            <source>%1 was removed</source>
+            <translation>%1 ble fjernet</translation>
+        </message>
+        <message>
+            <source>Nothing was removed</source>
+            <translation>Ingenting ble fjernet</translation>
+        </message>
+        <message>
+            <source>Files that open apps are using were left.</source>
+            <translation>Filer som åpne apper bruker, ble latt være.</translation>
+        </message>
+        <message>
+            <source>Measuring what can be removed</source>
+            <translation>Måler hva som kan fjernes</translation>
+        </message>
+        <message>
+            <source>%1 can be removed</source>
+            <translation>%1 kan fjernes</translation>
+        </message>
+        <message>
+            <source>Removing files</source>
+            <translation>Fjerner filer</translation>
+        </message>
+        <message>
+            <source>Remove files</source>
+            <translation>Fjern filer</translation>
+        </message>
+        <message>
+            <source>Looked after automatically</source>
+            <translation>Tas hånd om automatisk</translation>
+        </message>
+        <message>
+            <source>Temporary folders</source>
+            <translation>Midlertidige mapper</translation>
+        </message>
+        <message>
+            <source>Emptied when you restart, or after 30 days</source>
+            <translation>Tømmes når du starter på nytt, eller etter 30 dager</translation>
+        </message>
+        <message>
+            <source>System logs</source>
+            <translation>Systemlogger</translation>
+        </message>
+        <message>
+            <source>Kept under a size limit, the oldest removed first</source>
+            <translation>Holdes under en størrelsesgrense, de eldste fjernes først</translation>
+        </message>
+        <message>
+            <source>More ways to free up space</source>
+            <translation>Flere måter å frigjøre plass på</translation>
+        </message>
+        <message>
+            <source>Old restore points, leftovers from removed apps and large downloads</source>
+            <translation>Gamle gjenopprettingspunkter, rester etter fjernede apper og store nedlastinger</translation>
+        </message>
+        <message>
+            <source>Remove %1?</source>
+            <translation>Vil du fjerne %1?</translation>
+        </message>
+        <message>
+            <source>These files are removed for good. Your documents, pictures and settings are not touched.</source>
+            <translation>Disse filene fjernes for godt. Dokumentene, bildene og innstillingene dine blir ikke rørt.</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Avbryt</translation>
+        </message>
+        <message>
+            <source>Other users</source>
+            <translation>Andre brukere</translation>
+        </message>
+        <message>
+            <source>Add or remove people who use this PC</source>
+            <translation>Legg til eller fjern personer som bruker denne PC-en</translation>
+        </message>
+        <message>
+            <source>Free up space</source>
+            <translation>Frigjør plass</translation>
+        </message>
+        <message>
+            <source>Old restore points and update files can be cleared</source>
+            <translation>Gamle gjenopprettingspunkter og oppdateringsfiler kan fjernes</translation>
+        </message>
+    </context>
+    <context>
+        <name>StorageDriveCard</name>
         <message>
             <source>%1 used of %2</source>
             <translation>%1 brukt av %2</translation>
@@ -19612,6 +19810,9 @@
             <source>%1 free</source>
             <translation>%1 ledig</translation>
         </message>
+    </context>
+    <context>
+        <name>StoragePage</name>
         <message>
             <source>Free up space</source>
             <translation>Frigjør plass</translation>
@@ -19633,12 +19834,164 @@
             <translation>Formater stasjoner og endre partisjoner</translation>
         </message>
         <message>
-            <source>See what is taking up space</source>
-            <translation>Se hva som tar opp plass</translation>
+            <source>Apps and features</source>
+            <translation>Apper og funksjoner</translation>
         </message>
         <message>
-            <source>Open your Home folder in Files</source>
-            <translation>Åpne hjemmemappen din i Filer</translation>
+            <source>Wild OS and the apps installed with it, Flatpak apps, games and Windows mode</source>
+            <translation>Wild OS og appene som ble installert med det, Flatpak-apper, spill og Windows-modus</translation>
+        </message>
+        <message>
+            <source>Temporary files</source>
+            <translation>Midlertidige filer</translation>
+        </message>
+        <message>
+            <source>Files apps and updates leave behind, and the Recycle Bin</source>
+            <translation>Filer som apper og oppdateringer etterlater, og papirkurven</translation>
+        </message>
+        <message>
+            <source>Documents</source>
+            <translation>Dokumenter</translation>
+        </message>
+        <message>
+            <source>Your Documents folder</source>
+            <translation>Dokumenter-mappen din</translation>
+        </message>
+        <message>
+            <source>Pictures</source>
+            <translation>Bilder</translation>
+        </message>
+        <message>
+            <source>Your Pictures folder</source>
+            <translation>Bilder-mappen din</translation>
+        </message>
+        <message>
+            <source>Videos</source>
+            <translation>Videoer</translation>
+        </message>
+        <message>
+            <source>Your Videos folder</source>
+            <translation>Videoer-mappen din</translation>
+        </message>
+        <message>
+            <source>Music</source>
+            <translation>Musikk</translation>
+        </message>
+        <message>
+            <source>Your Music folder</source>
+            <translation>Musikk-mappen din</translation>
+        </message>
+        <message>
+            <source>Downloads</source>
+            <translation>Nedlastinger</translation>
+        </message>
+        <message>
+            <source>Your Downloads folder</source>
+            <translation>Nedlastinger-mappen din</translation>
+        </message>
+        <message>
+            <source>Desktop</source>
+            <translation>Skrivebord</translation>
+        </message>
+        <message>
+            <source>Files on your desktop</source>
+            <translation>Filer på skrivebordet ditt</translation>
+        </message>
+        <message>
+            <source>Other people</source>
+            <translation>Andre personer</translation>
+        </message>
+        <message>
+            <source>The home folders of other people who use this PC</source>
+            <translation>Hjemmemappene til andre personer som bruker denne PC-en</translation>
+        </message>
+        <message>
+            <source>System and reserved</source>
+            <translation>System og reservert</translation>
+        </message>
+        <message>
+            <source>What Wild OS needs to run: its settings and data, restore points, the swap file and reserved space</source>
+            <translation>Det Wild OS trenger for å kjøre: innstillingene og dataene, gjenopprettingspunkter, vekslefilen og reservert plass</translation>
+        </message>
+        <message>
+            <source>Other</source>
+            <translation>Annet</translation>
+        </message>
+        <message>
+            <source>Files and folders that don't fit the other categories</source>
+            <translation>Filer og mapper som ikke passer i de andre kategoriene</translation>
+        </message>
+        <message>
+            <source>Wild OS and apps from packages</source>
+            <translation>Wild OS og apper fra pakker</translation>
+        </message>
+        <message>
+            <source>Flatpak apps</source>
+            <translation>Flatpak-apper</translation>
+        </message>
+        <message>
+            <source>Apps from the Store and the runtimes they share</source>
+            <translation>Apper fra Store og kjøretidene de deler</translation>
+        </message>
+        <message>
+            <source>Steam games</source>
+            <translation>Steam-spill</translation>
+        </message>
+        <message>
+            <source>Games in your Steam libraries on this drive</source>
+            <translation>Spill i Steam-bibliotekene dine på denne stasjonen</translation>
+        </message>
+        <message>
+            <source>Windows mode</source>
+            <translation>Windows-modus</translation>
+        </message>
+        <message>
+            <source>The disk Windows runs from</source>
+            <translation>Disken Windows kjører fra</translation>
+        </message>
+        <message>
+            <source>System files</source>
+            <translation>Systemfiler</translation>
+        </message>
+        <message>
+            <source>Wild OS's settings and data outside your home folder</source>
+            <translation>Innstillingene og dataene til Wild OS utenfor hjemmemappen din</translation>
+        </message>
+        <message>
+            <source>Restore points</source>
+            <translation>Gjenopprettingspunkter</translation>
+        </message>
+        <message>
+            <source>Copies of the system to go back to</source>
+            <translation>Kopier av systemet du kan gå tilbake til</translation>
+        </message>
+        <message>
+            <source>Measuring them needs an administrator, so their space is part of Other.</source>
+            <translation>Å måle dem krever en administrator, så plassen deres er en del av Annet.</translation>
+        </message>
+        <message>
+            <source>Swap file</source>
+            <translation>Vekslefil</translation>
+        </message>
+        <message>
+            <source>Room for memory to move to when the RAM is full</source>
+            <translation>Plass som minnet kan flyttes til når RAM er full</translation>
+        </message>
+        <message>
+            <source>Reserved space</source>
+            <translation>Reservert plass</translation>
+        </message>
+        <message>
+            <source>Kept free by the drive so the system can still start when it is full</source>
+            <translation>Holdes ledig av stasjonen så systemet fortsatt kan starte når den er full</translation>
+        </message>
+        <message>
+            <source>Storage used on other drives</source>
+            <translation>Lagring brukt på andre stasjoner</translation>
+        </message>
+        <message>
+            <source>%1 free of %2</source>
+            <translation>%1 ledig av %2</translation>
         </message>
     </context>
     <context>

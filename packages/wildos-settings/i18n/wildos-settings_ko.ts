@@ -12090,10 +12090,6 @@
             <translation>저장소</translation>
         </message>
         <message>
-            <source>Disk space and the Recycle Bin</source>
-            <translation>디스크 공간 및 휴지통</translation>
-        </message>
-        <message>
             <source>Free up space</source>
             <translation>공간 확보</translation>
         </message>
@@ -12720,6 +12716,10 @@
         <message>
             <source>This computer, your files and the Recycle Bin on the desktop</source>
             <translation>바탕 화면의 내 PC, 내 파일, 휴지통</translation>
+        </message>
+        <message>
+            <source>What is using space on each drive</source>
+            <translation>각 드라이브에서 공간을 사용하는 항목</translation>
         </message>
     </context>
     <context>
@@ -19590,15 +19590,216 @@
         </message>
     </context>
     <context>
-        <name>StoragePage</name>
+        <name>StorageCategories</name>
+        <message>
+            <source>Looking at what is using space</source>
+            <translation>공간을 사용하는 항목을 확인하는 중</translation>
+        </message>
+        <message>
+            <source>Not counted</source>
+            <translation>계산되지 않음</translation>
+        </message>
+        <message>
+            <source>Show fewer categories</source>
+            <translation>범주 덜 표시</translation>
+        </message>
+        <message>
+            <source>Show more categories</source>
+            <translation>범주 더 표시</translation>
+        </message>
+    </context>
+    <context>
+        <name>StorageCategoryView</name>
+        <message>
+            <source>Not counted</source>
+            <translation>계산되지 않음</translation>
+        </message>
+        <message>
+            <source>%1 of the %2 used on this drive</source>
+            <translation>이 드라이브에서 사용된 %2 중 %1</translation>
+        </message>
+        <message>
+            <source>Open in Files</source>
+            <translation>파일에서 열기</translation>
+        </message>
+        <message>
+            <source>Biggest folders and files that fit no other category</source>
+            <translation>다른 범주에 속하지 않는 가장 큰 폴더 및 파일</translation>
+        </message>
+        <message>
+            <source>Biggest folders and files</source>
+            <translation>가장 큰 폴더 및 파일</translation>
+        </message>
+        <message>
+            <source>This folder is empty</source>
+            <translation>이 폴더는 비어 있습니다</translation>
+        </message>
+        <message>
+            <source>Nothing here could be looked at</source>
+            <translation>여기서는 아무것도 확인할 수 없었습니다</translation>
+        </message>
+        <message>
+            <source>Files Wild OS can't look into</source>
+            <translation>Wild OS가 확인할 수 없는 파일</translation>
+        </message>
+        <message>
+            <source>System files only an administrator can read, restore points and other people's files</source>
+            <translation>관리자만 읽을 수 있는 시스템 파일, 복원 지점 및 다른 사람의 파일</translation>
+        </message>
+        <message>
+            <source>Folders only an administrator can read</source>
+            <translation>관리자만 읽을 수 있는 폴더</translation>
+        </message>
+        <message>
+            <source>Only its owner can open this folder, so it is not counted. Its space is part of Other.</source>
+            <translation>이 폴더는 소유자만 열 수 있으므로 계산되지 않습니다. 이 공간은 기타에 포함됩니다.</translation>
+        </message>
+        <message>
+            <source>%1 packages, Wild OS itself included</source>
+            <translation>패키지 %1개(Wild OS 포함)</translation>
+        </message>
+        <message>
+            <source>Installed apps</source>
+            <translation>설치된 앱</translation>
+        </message>
+        <message>
+            <source>Uninstall apps you no longer use</source>
+            <translation>더 이상 사용하지 않는 앱 제거</translation>
+        </message>
+        <message>
+            <source>Biggest Flatpak apps</source>
+            <translation>가장 큰 Flatpak 앱</translation>
+        </message>
+        <message>
+            <source>Steam games</source>
+            <translation>Steam 게임</translation>
+        </message>
+        <message>
+            <source>Biggest packages</source>
+            <translation>가장 큰 패키지</translation>
+        </message>
+        <message>
+            <source>App caches</source>
+            <translation>앱 캐시</translation>
+        </message>
+        <message>
+            <source>Files apps keep to start faster. They are made again when needed.</source>
+            <translation>앱이 더 빨리 시작하기 위해 보관하는 파일입니다. 필요할 때 다시 만들어집니다.</translation>
+        </message>
+        <message>
+            <source>Recycle Bin</source>
+            <translation>휴지통</translation>
+        </message>
+        <message>
+            <source>Files you have deleted. Removing them here is for good.</source>
+            <translation>삭제한 파일입니다. 여기서 제거하면 영구적으로 삭제됩니다.</translation>
+        </message>
+        <message>
+            <source>Update files already installed</source>
+            <translation>이미 설치된 업데이트 파일</translation>
+        </message>
+        <message>
+            <source>Downloaded updates, old kernels and unused Flatpak runtimes. Needs an administrator's password.</source>
+            <translation>다운로드한 업데이트, 이전 커널 및 사용하지 않는 Flatpak 런타임입니다. 관리자 암호가 필요합니다.</translation>
+        </message>
+        <message>
+            <source>%1 was removed</source>
+            <translation>%1을(를) 제거했습니다</translation>
+        </message>
+        <message>
+            <source>Nothing was removed</source>
+            <translation>제거된 항목이 없습니다</translation>
+        </message>
+        <message>
+            <source>Files that open apps are using were left.</source>
+            <translation>열려 있는 앱이 사용 중인 파일은 남겨 두었습니다.</translation>
+        </message>
+        <message>
+            <source>Measuring what can be removed</source>
+            <translation>제거할 수 있는 항목을 측정하는 중</translation>
+        </message>
+        <message>
+            <source>%1 can be removed</source>
+            <translation>%1을(를) 제거할 수 있습니다</translation>
+        </message>
+        <message>
+            <source>Removing files</source>
+            <translation>파일을 제거하는 중</translation>
+        </message>
+        <message>
+            <source>Remove files</source>
+            <translation>파일 제거</translation>
+        </message>
+        <message>
+            <source>Looked after automatically</source>
+            <translation>자동으로 관리됨</translation>
+        </message>
+        <message>
+            <source>Temporary folders</source>
+            <translation>임시 폴더</translation>
+        </message>
+        <message>
+            <source>Emptied when you restart, or after 30 days</source>
+            <translation>다시 시작할 때 또는 30일 후에 비워집니다</translation>
+        </message>
+        <message>
+            <source>System logs</source>
+            <translation>시스템 로그</translation>
+        </message>
+        <message>
+            <source>Kept under a size limit, the oldest removed first</source>
+            <translation>크기 제한 이하로 유지되며 가장 오래된 항목부터 제거됩니다</translation>
+        </message>
+        <message>
+            <source>More ways to free up space</source>
+            <translation>공간을 확보하는 다른 방법</translation>
+        </message>
+        <message>
+            <source>Old restore points, leftovers from removed apps and large downloads</source>
+            <translation>오래된 복원 지점, 제거된 앱의 남은 파일 및 큰 다운로드</translation>
+        </message>
+        <message>
+            <source>Remove %1?</source>
+            <translation>%1을(를) 제거하시겠습니까?</translation>
+        </message>
+        <message>
+            <source>These files are removed for good. Your documents, pictures and settings are not touched.</source>
+            <translation>이 파일은 영구적으로 제거됩니다. 문서, 사진 및 설정은 그대로 유지됩니다.</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>취소</translation>
+        </message>
+        <message>
+            <source>Other users</source>
+            <translation>다른 사용자</translation>
+        </message>
+        <message>
+            <source>Add or remove people who use this PC</source>
+            <translation>이 PC를 사용하는 사람 추가 또는 제거</translation>
+        </message>
+        <message>
+            <source>Free up space</source>
+            <translation>공간 확보</translation>
+        </message>
+        <message>
+            <source>Old restore points and update files can be cleared</source>
+            <translation>오래된 복원 지점과 업데이트 파일을 정리할 수 있습니다</translation>
+        </message>
+    </context>
+    <context>
+        <name>StorageDriveCard</name>
         <message>
             <source>%1 used of %2</source>
-            <translation>%2 중 %1 사용 중</translation>
+            <translation>%2 중 %1 사용됨</translation>
         </message>
         <message>
             <source>%1 free</source>
             <translation>%1 사용 가능</translation>
         </message>
+    </context>
+    <context>
+        <name>StoragePage</name>
         <message>
             <source>Free up space</source>
             <translation>공간 확보</translation>
@@ -19620,12 +19821,164 @@
             <translation>드라이브 포맷 및 파티션 변경</translation>
         </message>
         <message>
-            <source>See what is taking up space</source>
-            <translation>공간을 차지하는 항목 보기</translation>
+            <source>Apps and features</source>
+            <translation>앱 및 기능</translation>
         </message>
         <message>
-            <source>Open your Home folder in Files</source>
-            <translation>파일에서 홈 폴더 열기</translation>
+            <source>Wild OS and the apps installed with it, Flatpak apps, games and Windows mode</source>
+            <translation>Wild OS 및 함께 설치된 앱, Flatpak 앱, 게임 및 Windows 모드</translation>
+        </message>
+        <message>
+            <source>Temporary files</source>
+            <translation>임시 파일</translation>
+        </message>
+        <message>
+            <source>Files apps and updates leave behind, and the Recycle Bin</source>
+            <translation>앱과 업데이트가 남긴 파일 및 휴지통</translation>
+        </message>
+        <message>
+            <source>Documents</source>
+            <translation>문서</translation>
+        </message>
+        <message>
+            <source>Your Documents folder</source>
+            <translation>문서 폴더</translation>
+        </message>
+        <message>
+            <source>Pictures</source>
+            <translation>사진</translation>
+        </message>
+        <message>
+            <source>Your Pictures folder</source>
+            <translation>사진 폴더</translation>
+        </message>
+        <message>
+            <source>Videos</source>
+            <translation>비디오</translation>
+        </message>
+        <message>
+            <source>Your Videos folder</source>
+            <translation>비디오 폴더</translation>
+        </message>
+        <message>
+            <source>Music</source>
+            <translation>음악</translation>
+        </message>
+        <message>
+            <source>Your Music folder</source>
+            <translation>음악 폴더</translation>
+        </message>
+        <message>
+            <source>Downloads</source>
+            <translation>다운로드</translation>
+        </message>
+        <message>
+            <source>Your Downloads folder</source>
+            <translation>다운로드 폴더</translation>
+        </message>
+        <message>
+            <source>Desktop</source>
+            <translation>바탕 화면</translation>
+        </message>
+        <message>
+            <source>Files on your desktop</source>
+            <translation>바탕 화면에 있는 파일</translation>
+        </message>
+        <message>
+            <source>Other people</source>
+            <translation>다른 사람</translation>
+        </message>
+        <message>
+            <source>The home folders of other people who use this PC</source>
+            <translation>이 PC를 사용하는 다른 사람의 홈 폴더</translation>
+        </message>
+        <message>
+            <source>System and reserved</source>
+            <translation>시스템 및 예약됨</translation>
+        </message>
+        <message>
+            <source>What Wild OS needs to run: its settings and data, restore points, the swap file and reserved space</source>
+            <translation>Wild OS 실행에 필요한 항목: 설정 및 데이터, 복원 지점, 스왑 파일 및 예약된 공간</translation>
+        </message>
+        <message>
+            <source>Other</source>
+            <translation>기타</translation>
+        </message>
+        <message>
+            <source>Files and folders that don't fit the other categories</source>
+            <translation>다른 범주에 맞지 않는 파일 및 폴더</translation>
+        </message>
+        <message>
+            <source>Wild OS and apps from packages</source>
+            <translation>Wild OS 및 패키지 앱</translation>
+        </message>
+        <message>
+            <source>Flatpak apps</source>
+            <translation>Flatpak 앱</translation>
+        </message>
+        <message>
+            <source>Apps from the Store and the runtimes they share</source>
+            <translation>Store 앱 및 앱이 공유하는 런타임</translation>
+        </message>
+        <message>
+            <source>Steam games</source>
+            <translation>Steam 게임</translation>
+        </message>
+        <message>
+            <source>Games in your Steam libraries on this drive</source>
+            <translation>이 드라이브의 Steam 라이브러리에 있는 게임</translation>
+        </message>
+        <message>
+            <source>Windows mode</source>
+            <translation>Windows 모드</translation>
+        </message>
+        <message>
+            <source>The disk Windows runs from</source>
+            <translation>Windows가 실행되는 디스크</translation>
+        </message>
+        <message>
+            <source>System files</source>
+            <translation>시스템 파일</translation>
+        </message>
+        <message>
+            <source>Wild OS's settings and data outside your home folder</source>
+            <translation>홈 폴더 밖에 있는 Wild OS의 설정 및 데이터</translation>
+        </message>
+        <message>
+            <source>Restore points</source>
+            <translation>복원 지점</translation>
+        </message>
+        <message>
+            <source>Copies of the system to go back to</source>
+            <translation>되돌아갈 수 있는 시스템 복사본</translation>
+        </message>
+        <message>
+            <source>Measuring them needs an administrator, so their space is part of Other.</source>
+            <translation>측정하려면 관리자가 필요하므로 이 공간은 기타에 포함됩니다.</translation>
+        </message>
+        <message>
+            <source>Swap file</source>
+            <translation>스왑 파일</translation>
+        </message>
+        <message>
+            <source>Room for memory to move to when the RAM is full</source>
+            <translation>RAM이 가득 찼을 때 메모리를 옮길 공간</translation>
+        </message>
+        <message>
+            <source>Reserved space</source>
+            <translation>예약된 공간</translation>
+        </message>
+        <message>
+            <source>Kept free by the drive so the system can still start when it is full</source>
+            <translation>드라이브가 가득 차도 시스템이 시작될 수 있도록 비워 두는 공간</translation>
+        </message>
+        <message>
+            <source>Storage used on other drives</source>
+            <translation>다른 드라이브에서 사용된 저장소</translation>
+        </message>
+        <message>
+            <source>%1 free of %2</source>
+            <translation>%2 중 %1 사용 가능</translation>
         </message>
     </context>
     <context>

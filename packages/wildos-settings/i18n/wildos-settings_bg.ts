@@ -12098,10 +12098,6 @@
             <translation>Хранилище</translation>
         </message>
         <message>
-            <source>Disk space and the Recycle Bin</source>
-            <translation>Място на диска и Кошчето</translation>
-        </message>
-        <message>
             <source>Free up space</source>
             <translation>Освобождаване на място</translation>
         </message>
@@ -12728,6 +12724,10 @@
         <message>
             <source>This computer, your files and the Recycle Bin on the desktop</source>
             <translation>Този компютър, вашите файлове и Кошче на работния плот</translation>
+        </message>
+        <message>
+            <source>What is using space on each drive</source>
+            <translation>Какво заема място на всяко устройство</translation>
         </message>
     </context>
     <context>
@@ -19603,15 +19603,216 @@
         </message>
     </context>
     <context>
-        <name>StoragePage</name>
+        <name>StorageCategories</name>
+        <message>
+            <source>Looking at what is using space</source>
+            <translation>Проверява се какво заема място</translation>
+        </message>
+        <message>
+            <source>Not counted</source>
+            <translation>Не е преброено</translation>
+        </message>
+        <message>
+            <source>Show fewer categories</source>
+            <translation>Показване на по-малко категории</translation>
+        </message>
+        <message>
+            <source>Show more categories</source>
+            <translation>Показване на още категории</translation>
+        </message>
+    </context>
+    <context>
+        <name>StorageCategoryView</name>
+        <message>
+            <source>Not counted</source>
+            <translation>Не е преброено</translation>
+        </message>
+        <message>
+            <source>%1 of the %2 used on this drive</source>
+            <translation>%1 от използваните %2 на това устройство</translation>
+        </message>
+        <message>
+            <source>Open in Files</source>
+            <translation>Отваряне във Файлове</translation>
+        </message>
+        <message>
+            <source>Biggest folders and files that fit no other category</source>
+            <translation>Най-големите папки и файлове, които не попадат в друга категория</translation>
+        </message>
+        <message>
+            <source>Biggest folders and files</source>
+            <translation>Най-големите папки и файлове</translation>
+        </message>
+        <message>
+            <source>This folder is empty</source>
+            <translation>Тази папка е празна</translation>
+        </message>
+        <message>
+            <source>Nothing here could be looked at</source>
+            <translation>Нищо тук не можа да бъде проверено</translation>
+        </message>
+        <message>
+            <source>Files Wild OS can't look into</source>
+            <translation>Файлове, в които Wild OS не може да надникне</translation>
+        </message>
+        <message>
+            <source>System files only an administrator can read, restore points and other people's files</source>
+            <translation>Системни файлове, които само администратор може да чете, точки за възстановяване и файлове на други хора</translation>
+        </message>
+        <message>
+            <source>Folders only an administrator can read</source>
+            <translation>Папки, които само администратор може да чете</translation>
+        </message>
+        <message>
+            <source>Only its owner can open this folder, so it is not counted. Its space is part of Other.</source>
+            <translation>Само собственикът ѝ може да отвори тази папка, затова тя не е преброена. Мястото ѝ е част от Други.</translation>
+        </message>
+        <message>
+            <source>%1 packages, Wild OS itself included</source>
+            <translation>%1 пакета, включително самата Wild OS</translation>
+        </message>
+        <message>
+            <source>Installed apps</source>
+            <translation>Инсталирани приложения</translation>
+        </message>
+        <message>
+            <source>Uninstall apps you no longer use</source>
+            <translation>Деинсталирайте приложенията, които вече не използвате</translation>
+        </message>
+        <message>
+            <source>Biggest Flatpak apps</source>
+            <translation>Най-големите Flatpak приложения</translation>
+        </message>
+        <message>
+            <source>Steam games</source>
+            <translation>Игри от Steam</translation>
+        </message>
+        <message>
+            <source>Biggest packages</source>
+            <translation>Най-големите пакети</translation>
+        </message>
+        <message>
+            <source>App caches</source>
+            <translation>Кешове на приложения</translation>
+        </message>
+        <message>
+            <source>Files apps keep to start faster. They are made again when needed.</source>
+            <translation>Файлове, които приложенията пазят, за да стартират по-бързо. Създават се отново при нужда.</translation>
+        </message>
+        <message>
+            <source>Recycle Bin</source>
+            <translation>Кошче</translation>
+        </message>
+        <message>
+            <source>Files you have deleted. Removing them here is for good.</source>
+            <translation>Файлове, които сте изтрили. Премахването им оттук е окончателно.</translation>
+        </message>
+        <message>
+            <source>Update files already installed</source>
+            <translation>Вече инсталирани файлове за актуализации</translation>
+        </message>
+        <message>
+            <source>Downloaded updates, old kernels and unused Flatpak runtimes. Needs an administrator's password.</source>
+            <translation>Изтеглени актуализации, стари ядра и неизползвани Flatpak среди. Изисква парола на администратор.</translation>
+        </message>
+        <message>
+            <source>%1 was removed</source>
+            <translation>Премахнати са %1</translation>
+        </message>
+        <message>
+            <source>Nothing was removed</source>
+            <translation>Нищо не беше премахнато</translation>
+        </message>
+        <message>
+            <source>Files that open apps are using were left.</source>
+            <translation>Файловете, които се използват от отворени приложения, бяха оставени.</translation>
+        </message>
+        <message>
+            <source>Measuring what can be removed</source>
+            <translation>Изчислява се какво може да се премахне</translation>
+        </message>
+        <message>
+            <source>%1 can be removed</source>
+            <translation>Могат да се премахнат %1</translation>
+        </message>
+        <message>
+            <source>Removing files</source>
+            <translation>Премахване на файловете</translation>
+        </message>
+        <message>
+            <source>Remove files</source>
+            <translation>Премахване на файлове</translation>
+        </message>
+        <message>
+            <source>Looked after automatically</source>
+            <translation>Управлява се автоматично</translation>
+        </message>
+        <message>
+            <source>Temporary folders</source>
+            <translation>Временни папки</translation>
+        </message>
+        <message>
+            <source>Emptied when you restart, or after 30 days</source>
+            <translation>Изпразват се при рестартиране или след 30 дни</translation>
+        </message>
+        <message>
+            <source>System logs</source>
+            <translation>Системни журнали</translation>
+        </message>
+        <message>
+            <source>Kept under a size limit, the oldest removed first</source>
+            <translation>Поддържат се под ограничение за размер, като най-старите се премахват първи</translation>
+        </message>
+        <message>
+            <source>More ways to free up space</source>
+            <translation>Още начини за освобождаване на място</translation>
+        </message>
+        <message>
+            <source>Old restore points, leftovers from removed apps and large downloads</source>
+            <translation>Стари точки за възстановяване, остатъци от премахнати приложения и големи изтеглени файлове</translation>
+        </message>
+        <message>
+            <source>Remove %1?</source>
+            <translation>Премахване на %1?</translation>
+        </message>
+        <message>
+            <source>These files are removed for good. Your documents, pictures and settings are not touched.</source>
+            <translation>Тези файлове се премахват окончателно. Вашите документи, картини и настройки не се засягат.</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Отказ</translation>
+        </message>
+        <message>
+            <source>Other users</source>
+            <translation>Други потребители</translation>
+        </message>
+        <message>
+            <source>Add or remove people who use this PC</source>
+            <translation>Добавяне или премахване на хора, които използват този компютър</translation>
+        </message>
+        <message>
+            <source>Free up space</source>
+            <translation>Освобождаване на място</translation>
+        </message>
+        <message>
+            <source>Old restore points and update files can be cleared</source>
+            <translation>Старите точки за възстановяване и файловете за актуализации могат да бъдат изчистени</translation>
+        </message>
+    </context>
+    <context>
+        <name>StorageDriveCard</name>
         <message>
             <source>%1 used of %2</source>
-            <translation>%1 използвани от %2</translation>
+            <translation>Използвани %1 от %2</translation>
         </message>
         <message>
             <source>%1 free</source>
             <translation>%1 свободни</translation>
         </message>
+    </context>
+    <context>
+        <name>StoragePage</name>
         <message>
             <source>Free up space</source>
             <translation>Освобождаване на място</translation>
@@ -19633,12 +19834,164 @@
             <translation>Форматиране на устройства и промяна на дялове</translation>
         </message>
         <message>
-            <source>See what is taking up space</source>
-            <translation>Вижте какво заема място</translation>
+            <source>Apps and features</source>
+            <translation>Приложения и функции</translation>
         </message>
         <message>
-            <source>Open your Home folder in Files</source>
-            <translation>Отваряне на вашата лична папка във Файлове</translation>
+            <source>Wild OS and the apps installed with it, Flatpak apps, games and Windows mode</source>
+            <translation>Wild OS и инсталираните с нея приложения, Flatpak приложения, игри и Режим Windows</translation>
+        </message>
+        <message>
+            <source>Temporary files</source>
+            <translation>Временни файлове</translation>
+        </message>
+        <message>
+            <source>Files apps and updates leave behind, and the Recycle Bin</source>
+            <translation>Файлове, оставени от приложения и актуализации, и Кошчето</translation>
+        </message>
+        <message>
+            <source>Documents</source>
+            <translation>Документи</translation>
+        </message>
+        <message>
+            <source>Your Documents folder</source>
+            <translation>Вашата папка „Документи“</translation>
+        </message>
+        <message>
+            <source>Pictures</source>
+            <translation>Картини</translation>
+        </message>
+        <message>
+            <source>Your Pictures folder</source>
+            <translation>Вашата папка „Картини“</translation>
+        </message>
+        <message>
+            <source>Videos</source>
+            <translation>Видеоклипове</translation>
+        </message>
+        <message>
+            <source>Your Videos folder</source>
+            <translation>Вашата папка „Видеоклипове“</translation>
+        </message>
+        <message>
+            <source>Music</source>
+            <translation>Музика</translation>
+        </message>
+        <message>
+            <source>Your Music folder</source>
+            <translation>Вашата папка „Музика“</translation>
+        </message>
+        <message>
+            <source>Downloads</source>
+            <translation>Изтегляния</translation>
+        </message>
+        <message>
+            <source>Your Downloads folder</source>
+            <translation>Вашата папка „Изтегляния“</translation>
+        </message>
+        <message>
+            <source>Desktop</source>
+            <translation>Работен плот</translation>
+        </message>
+        <message>
+            <source>Files on your desktop</source>
+            <translation>Файловете на вашия работен плот</translation>
+        </message>
+        <message>
+            <source>Other people</source>
+            <translation>Други хора</translation>
+        </message>
+        <message>
+            <source>The home folders of other people who use this PC</source>
+            <translation>Личните папки на други хора, които използват този компютър</translation>
+        </message>
+        <message>
+            <source>System and reserved</source>
+            <translation>Система и резервирано</translation>
+        </message>
+        <message>
+            <source>What Wild OS needs to run: its settings and data, restore points, the swap file and reserved space</source>
+            <translation>Това, от което Wild OS се нуждае, за да работи: нейните настройки и данни, точките за възстановяване, файлът за swap и резервираното място</translation>
+        </message>
+        <message>
+            <source>Other</source>
+            <translation>Други</translation>
+        </message>
+        <message>
+            <source>Files and folders that don't fit the other categories</source>
+            <translation>Файлове и папки, които не попадат в другите категории</translation>
+        </message>
+        <message>
+            <source>Wild OS and apps from packages</source>
+            <translation>Wild OS и приложения от пакети</translation>
+        </message>
+        <message>
+            <source>Flatpak apps</source>
+            <translation>Flatpak приложения</translation>
+        </message>
+        <message>
+            <source>Apps from the Store and the runtimes they share</source>
+            <translation>Приложения от Store и средите, които те споделят</translation>
+        </message>
+        <message>
+            <source>Steam games</source>
+            <translation>Игри от Steam</translation>
+        </message>
+        <message>
+            <source>Games in your Steam libraries on this drive</source>
+            <translation>Игри във вашите библиотеки на Steam на това устройство</translation>
+        </message>
+        <message>
+            <source>Windows mode</source>
+            <translation>Режим Windows</translation>
+        </message>
+        <message>
+            <source>The disk Windows runs from</source>
+            <translation>Дискът, от който работи Windows</translation>
+        </message>
+        <message>
+            <source>System files</source>
+            <translation>Системни файлове</translation>
+        </message>
+        <message>
+            <source>Wild OS's settings and data outside your home folder</source>
+            <translation>Настройките и данните на Wild OS извън вашата лична папка</translation>
+        </message>
+        <message>
+            <source>Restore points</source>
+            <translation>Точки за възстановяване</translation>
+        </message>
+        <message>
+            <source>Copies of the system to go back to</source>
+            <translation>Копия на системата, към които да се върнете</translation>
+        </message>
+        <message>
+            <source>Measuring them needs an administrator, so their space is part of Other.</source>
+            <translation>Измерването им изисква администратор, затова мястото им е част от Други.</translation>
+        </message>
+        <message>
+            <source>Swap file</source>
+            <translation>Файл за swap</translation>
+        </message>
+        <message>
+            <source>Room for memory to move to when the RAM is full</source>
+            <translation>Място, към което паметта може да се премести, когато RAM е пълна</translation>
+        </message>
+        <message>
+            <source>Reserved space</source>
+            <translation>Резервирано място</translation>
+        </message>
+        <message>
+            <source>Kept free by the drive so the system can still start when it is full</source>
+            <translation>Устройството го пази свободно, за да може системата да стартира и когато е пълно</translation>
+        </message>
+        <message>
+            <source>Storage used on other drives</source>
+            <translation>Използвано място на други устройства</translation>
+        </message>
+        <message>
+            <source>%1 free of %2</source>
+            <translation>%1 свободни от %2</translation>
         </message>
     </context>
     <context>

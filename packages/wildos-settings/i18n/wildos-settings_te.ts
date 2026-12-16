@@ -12098,10 +12098,6 @@
             <translation>నిల్వ</translation>
         </message>
         <message>
-            <source>Disk space and the Recycle Bin</source>
-            <translation>డిస్క్ స్థలం మరియు రీసైకిల్ బిన్</translation>
-        </message>
-        <message>
             <source>Free up space</source>
             <translation>స్థలాన్ని ఖాళీ చేయి</translation>
         </message>
@@ -12728,6 +12724,10 @@
         <message>
             <source>This computer, your files and the Recycle Bin on the desktop</source>
             <translation>డెస్క్‌టాప్‌పై ఈ కంప్యూటర్, మీ ఫైల్‌లు మరియు రీసైకిల్ బిన్</translation>
+        </message>
+        <message>
+            <source>What is using space on each drive</source>
+            <translation>ప్రతి డ్రైవ్‌లో స్థలాన్ని ఏది ఉపయోగిస్తోంది</translation>
         </message>
     </context>
     <context>
@@ -19603,15 +19603,216 @@
         </message>
     </context>
     <context>
-        <name>StoragePage</name>
+        <name>StorageCategories</name>
+        <message>
+            <source>Looking at what is using space</source>
+            <translation>స్థలాన్ని ఏది ఉపయోగిస్తోందో చూస్తోంది</translation>
+        </message>
+        <message>
+            <source>Not counted</source>
+            <translation>లెక్కించబడలేదు</translation>
+        </message>
+        <message>
+            <source>Show fewer categories</source>
+            <translation>తక్కువ వర్గాలను చూపించు</translation>
+        </message>
+        <message>
+            <source>Show more categories</source>
+            <translation>మరిన్ని వర్గాలను చూపించు</translation>
+        </message>
+    </context>
+    <context>
+        <name>StorageCategoryView</name>
+        <message>
+            <source>Not counted</source>
+            <translation>లెక్కించబడలేదు</translation>
+        </message>
+        <message>
+            <source>%1 of the %2 used on this drive</source>
+            <translation>ఈ డ్రైవ్‌లో ఉపయోగించిన %2 లో %1</translation>
+        </message>
+        <message>
+            <source>Open in Files</source>
+            <translation>ఫైళ్లలో తెరువు</translation>
+        </message>
+        <message>
+            <source>Biggest folders and files that fit no other category</source>
+            <translation>ఏ ఇతర వర్గంలోనూ సరిపోని అతిపెద్ద ఫోల్డర్‌లు మరియు ఫైళ్లు</translation>
+        </message>
+        <message>
+            <source>Biggest folders and files</source>
+            <translation>అతిపెద్ద ఫోల్డర్‌లు మరియు ఫైళ్లు</translation>
+        </message>
+        <message>
+            <source>This folder is empty</source>
+            <translation>ఈ ఫోల్డర్ ఖాళీగా ఉంది</translation>
+        </message>
+        <message>
+            <source>Nothing here could be looked at</source>
+            <translation>ఇక్కడ దేనినీ పరిశీలించలేకపోయింది</translation>
+        </message>
+        <message>
+            <source>Files Wild OS can't look into</source>
+            <translation>Wild OS లోపలికి చూడలేని ఫైళ్లు</translation>
+        </message>
+        <message>
+            <source>System files only an administrator can read, restore points and other people's files</source>
+            <translation>అడ్మినిస్ట్రేటర్ మాత్రమే చదవగల సిస్టమ్ ఫైళ్లు, పునరుద్ధరణ పాయింట్‌లు మరియు ఇతర వ్యక్తుల ఫైళ్లు</translation>
+        </message>
+        <message>
+            <source>Folders only an administrator can read</source>
+            <translation>అడ్మినిస్ట్రేటర్ మాత్రమే చదవగల ఫోల్డర్‌లు</translation>
+        </message>
+        <message>
+            <source>Only its owner can open this folder, so it is not counted. Its space is part of Other.</source>
+            <translation>ఈ ఫోల్డర్‌ను దాని యజమాని మాత్రమే తెరవగలరు, కాబట్టి ఇది లెక్కించబడలేదు. దీని స్థలం ఇతర లో భాగం.</translation>
+        </message>
+        <message>
+            <source>%1 packages, Wild OS itself included</source>
+            <translation>%1 ప్యాకేజీలు, Wild OS తో సహా</translation>
+        </message>
+        <message>
+            <source>Installed apps</source>
+            <translation>ఇన్‌స్టాల్ చేసిన యాప్‌లు</translation>
+        </message>
+        <message>
+            <source>Uninstall apps you no longer use</source>
+            <translation>మీరు ఇకపై ఉపయోగించని యాప్‌లను అన్‌ఇన్‌స్టాల్ చేయండి</translation>
+        </message>
+        <message>
+            <source>Biggest Flatpak apps</source>
+            <translation>అతిపెద్ద Flatpak యాప్‌లు</translation>
+        </message>
+        <message>
+            <source>Steam games</source>
+            <translation>Steam గేమ్‌లు</translation>
+        </message>
+        <message>
+            <source>Biggest packages</source>
+            <translation>అతిపెద్ద ప్యాకేజీలు</translation>
+        </message>
+        <message>
+            <source>App caches</source>
+            <translation>యాప్ కాష్‌లు</translation>
+        </message>
+        <message>
+            <source>Files apps keep to start faster. They are made again when needed.</source>
+            <translation>యాప్‌లు వేగంగా ప్రారంభం కావడానికి ఉంచుకునే ఫైళ్లు. అవసరమైనప్పుడు ఇవి మళ్లీ సృష్టించబడతాయి.</translation>
+        </message>
+        <message>
+            <source>Recycle Bin</source>
+            <translation>రీసైకిల్ బిన్</translation>
+        </message>
+        <message>
+            <source>Files you have deleted. Removing them here is for good.</source>
+            <translation>మీరు తొలగించిన ఫైళ్లు. వీటిని ఇక్కడ తీసివేస్తే శాశ్వతంగా పోతాయి.</translation>
+        </message>
+        <message>
+            <source>Update files already installed</source>
+            <translation>ఇప్పటికే ఇన్‌స్టాల్ చేసిన నవీకరణ ఫైళ్లు</translation>
+        </message>
+        <message>
+            <source>Downloaded updates, old kernels and unused Flatpak runtimes. Needs an administrator's password.</source>
+            <translation>డౌన్‌లోడ్ చేసిన నవీకరణలు, పాత కెర్నల్‌లు మరియు ఉపయోగించని Flatpak రన్‌టైమ్‌లు. అడ్మినిస్ట్రేటర్ పాస్‌వర్డ్ అవసరం.</translation>
+        </message>
+        <message>
+            <source>%1 was removed</source>
+            <translation>%1 తీసివేయబడింది</translation>
+        </message>
+        <message>
+            <source>Nothing was removed</source>
+            <translation>ఏదీ తీసివేయబడలేదు</translation>
+        </message>
+        <message>
+            <source>Files that open apps are using were left.</source>
+            <translation>తెరిచి ఉన్న యాప్‌లు ఉపయోగిస్తున్న ఫైళ్లు వదిలివేయబడ్డాయి.</translation>
+        </message>
+        <message>
+            <source>Measuring what can be removed</source>
+            <translation>తీసివేయగలిగేది కొలుస్తోంది</translation>
+        </message>
+        <message>
+            <source>%1 can be removed</source>
+            <translation>%1 తీసివేయవచ్చు</translation>
+        </message>
+        <message>
+            <source>Removing files</source>
+            <translation>ఫైళ్లను తీసివేస్తోంది</translation>
+        </message>
+        <message>
+            <source>Remove files</source>
+            <translation>ఫైళ్లను తీసివేయి</translation>
+        </message>
+        <message>
+            <source>Looked after automatically</source>
+            <translation>స్వయంచాలకంగా నిర్వహించబడుతుంది</translation>
+        </message>
+        <message>
+            <source>Temporary folders</source>
+            <translation>తాత్కాలిక ఫోల్డర్‌లు</translation>
+        </message>
+        <message>
+            <source>Emptied when you restart, or after 30 days</source>
+            <translation>మీరు పునఃప్రారంభించినప్పుడు లేదా 30 రోజుల తర్వాత ఖాళీ చేయబడతాయి</translation>
+        </message>
+        <message>
+            <source>System logs</source>
+            <translation>సిస్టమ్ లాగ్‌లు</translation>
+        </message>
+        <message>
+            <source>Kept under a size limit, the oldest removed first</source>
+            <translation>పరిమాణ పరిమితిలో ఉంచబడతాయి, పాతవి ముందుగా తీసివేయబడతాయి</translation>
+        </message>
+        <message>
+            <source>More ways to free up space</source>
+            <translation>స్థలాన్ని ఖాళీ చేయడానికి మరిన్ని మార్గాలు</translation>
+        </message>
+        <message>
+            <source>Old restore points, leftovers from removed apps and large downloads</source>
+            <translation>పాత పునరుద్ధరణ పాయింట్‌లు, తీసివేసిన యాప్‌ల మిగులు మరియు పెద్ద డౌన్‌లోడ్‌లు</translation>
+        </message>
+        <message>
+            <source>Remove %1?</source>
+            <translation>%1 తీసివేయాలా?</translation>
+        </message>
+        <message>
+            <source>These files are removed for good. Your documents, pictures and settings are not touched.</source>
+            <translation>ఈ ఫైళ్లు శాశ్వతంగా తీసివేయబడతాయి. మీ పత్రాలు, చిత్రాలు మరియు సెట్టింగ్‌లు ముట్టుకోబడవు.</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>రద్దు చేయి</translation>
+        </message>
+        <message>
+            <source>Other users</source>
+            <translation>ఇతర వినియోగదారులు</translation>
+        </message>
+        <message>
+            <source>Add or remove people who use this PC</source>
+            <translation>ఈ PC ని ఉపయోగించే వ్యక్తులను జోడించండి లేదా తీసివేయండి</translation>
+        </message>
+        <message>
+            <source>Free up space</source>
+            <translation>స్థలాన్ని ఖాళీ చేయి</translation>
+        </message>
+        <message>
+            <source>Old restore points and update files can be cleared</source>
+            <translation>పాత పునరుద్ధరణ పాయింట్‌లు మరియు నవీకరణ ఫైళ్లను క్లియర్ చేయవచ్చు</translation>
+        </message>
+    </context>
+    <context>
+        <name>StorageDriveCard</name>
         <message>
             <source>%1 used of %2</source>
-            <translation>%2లో %1 ఉపయోగించబడింది</translation>
+            <translation>%2 లో %1 ఉపయోగించబడింది</translation>
         </message>
         <message>
             <source>%1 free</source>
             <translation>%1 ఖాళీ</translation>
         </message>
+    </context>
+    <context>
+        <name>StoragePage</name>
         <message>
             <source>Free up space</source>
             <translation>స్థలాన్ని ఖాళీ చేయి</translation>
@@ -19633,12 +19834,164 @@
             <translation>డ్రైవ్‌లను ఫార్మాట్ చేయండి మరియు విభజనలను మార్చండి</translation>
         </message>
         <message>
-            <source>See what is taking up space</source>
-            <translation>స్థలాన్ని ఏమి తీసుకుంటోందో చూడండి</translation>
+            <source>Apps and features</source>
+            <translation>యాప్‌లు మరియు ఫీచర్‌లు</translation>
         </message>
         <message>
-            <source>Open your Home folder in Files</source>
-            <translation>ఫైళ్లలో మీ హోమ్ ఫోల్డర్‌ను తెరవండి</translation>
+            <source>Wild OS and the apps installed with it, Flatpak apps, games and Windows mode</source>
+            <translation>Wild OS మరియు దానితో ఇన్‌స్టాల్ చేసిన యాప్‌లు, Flatpak యాప్‌లు, గేమ్‌లు మరియు Windows మోడ్</translation>
+        </message>
+        <message>
+            <source>Temporary files</source>
+            <translation>తాత్కాలిక ఫైళ్లు</translation>
+        </message>
+        <message>
+            <source>Files apps and updates leave behind, and the Recycle Bin</source>
+            <translation>యాప్‌లు మరియు నవీకరణలు వదిలివేసే ఫైళ్లు, మరియు రీసైకిల్ బిన్</translation>
+        </message>
+        <message>
+            <source>Documents</source>
+            <translation>పత్రాలు</translation>
+        </message>
+        <message>
+            <source>Your Documents folder</source>
+            <translation>మీ పత్రాలు ఫోల్డర్</translation>
+        </message>
+        <message>
+            <source>Pictures</source>
+            <translation>చిత్రాలు</translation>
+        </message>
+        <message>
+            <source>Your Pictures folder</source>
+            <translation>మీ చిత్రాలు ఫోల్డర్</translation>
+        </message>
+        <message>
+            <source>Videos</source>
+            <translation>వీడియోలు</translation>
+        </message>
+        <message>
+            <source>Your Videos folder</source>
+            <translation>మీ వీడియోలు ఫోల్డర్</translation>
+        </message>
+        <message>
+            <source>Music</source>
+            <translation>సంగీతం</translation>
+        </message>
+        <message>
+            <source>Your Music folder</source>
+            <translation>మీ సంగీతం ఫోల్డర్</translation>
+        </message>
+        <message>
+            <source>Downloads</source>
+            <translation>డౌన్‌లోడ్‌లు</translation>
+        </message>
+        <message>
+            <source>Your Downloads folder</source>
+            <translation>మీ డౌన్‌లోడ్‌లు ఫోల్డర్</translation>
+        </message>
+        <message>
+            <source>Desktop</source>
+            <translation>డెస్క్‌టాప్</translation>
+        </message>
+        <message>
+            <source>Files on your desktop</source>
+            <translation>మీ డెస్క్‌టాప్‌లోని ఫైళ్లు</translation>
+        </message>
+        <message>
+            <source>Other people</source>
+            <translation>ఇతర వ్యక్తులు</translation>
+        </message>
+        <message>
+            <source>The home folders of other people who use this PC</source>
+            <translation>ఈ PC ని ఉపయోగించే ఇతర వ్యక్తుల హోమ్ ఫోల్డర్‌లు</translation>
+        </message>
+        <message>
+            <source>System and reserved</source>
+            <translation>సిస్టమ్ మరియు రిజర్వ్ చేయబడినవి</translation>
+        </message>
+        <message>
+            <source>What Wild OS needs to run: its settings and data, restore points, the swap file and reserved space</source>
+            <translation>Wild OS అమలు కావడానికి అవసరమైనవి: దాని సెట్టింగ్‌లు మరియు డేటా, పునరుద్ధరణ పాయింట్‌లు, స్వాప్ ఫైల్ మరియు రిజర్వ్ చేసిన స్థలం</translation>
+        </message>
+        <message>
+            <source>Other</source>
+            <translation>ఇతర</translation>
+        </message>
+        <message>
+            <source>Files and folders that don't fit the other categories</source>
+            <translation>ఇతర వర్గాలలో సరిపోని ఫైళ్లు మరియు ఫోల్డర్‌లు</translation>
+        </message>
+        <message>
+            <source>Wild OS and apps from packages</source>
+            <translation>Wild OS మరియు ప్యాకేజీల నుండి యాప్‌లు</translation>
+        </message>
+        <message>
+            <source>Flatpak apps</source>
+            <translation>Flatpak యాప్‌లు</translation>
+        </message>
+        <message>
+            <source>Apps from the Store and the runtimes they share</source>
+            <translation>Store నుండి యాప్‌లు మరియు అవి పంచుకునే రన్‌టైమ్‌లు</translation>
+        </message>
+        <message>
+            <source>Steam games</source>
+            <translation>Steam గేమ్‌లు</translation>
+        </message>
+        <message>
+            <source>Games in your Steam libraries on this drive</source>
+            <translation>ఈ డ్రైవ్‌లోని మీ Steam లైబ్రరీలలో ఉన్న గేమ్‌లు</translation>
+        </message>
+        <message>
+            <source>Windows mode</source>
+            <translation>Windows మోడ్</translation>
+        </message>
+        <message>
+            <source>The disk Windows runs from</source>
+            <translation>Windows నడిచే డిస్క్</translation>
+        </message>
+        <message>
+            <source>System files</source>
+            <translation>సిస్టమ్ ఫైళ్లు</translation>
+        </message>
+        <message>
+            <source>Wild OS's settings and data outside your home folder</source>
+            <translation>మీ హోమ్ ఫోల్డర్ వెలుపల ఉన్న Wild OS సెట్టింగ్‌లు మరియు డేటా</translation>
+        </message>
+        <message>
+            <source>Restore points</source>
+            <translation>పునరుద్ధరణ పాయింట్‌లు</translation>
+        </message>
+        <message>
+            <source>Copies of the system to go back to</source>
+            <translation>తిరిగి వెళ్లగల సిస్టమ్ కాపీలు</translation>
+        </message>
+        <message>
+            <source>Measuring them needs an administrator, so their space is part of Other.</source>
+            <translation>వీటిని కొలవడానికి అడ్మినిస్ట్రేటర్ అవసరం, కాబట్టి వీటి స్థలం ఇతర లో భాగం.</translation>
+        </message>
+        <message>
+            <source>Swap file</source>
+            <translation>స్వాప్ ఫైల్</translation>
+        </message>
+        <message>
+            <source>Room for memory to move to when the RAM is full</source>
+            <translation>RAM నిండినప్పుడు మెమరీ తరలించడానికి స్థలం</translation>
+        </message>
+        <message>
+            <source>Reserved space</source>
+            <translation>రిజర్వ్ చేసిన స్థలం</translation>
+        </message>
+        <message>
+            <source>Kept free by the drive so the system can still start when it is full</source>
+            <translation>డ్రైవ్ నిండినప్పుడు కూడా సిస్టమ్ ప్రారంభం కావడానికి డ్రైవ్ ఖాళీగా ఉంచే స్థలం</translation>
+        </message>
+        <message>
+            <source>Storage used on other drives</source>
+            <translation>ఇతర డ్రైవ్‌లలో ఉపయోగించిన నిల్వ</translation>
+        </message>
+        <message>
+            <source>%1 free of %2</source>
+            <translation>%2 లో %1 ఖాళీ</translation>
         </message>
     </context>
     <context>

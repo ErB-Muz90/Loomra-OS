@@ -12090,10 +12090,6 @@
             <translation>ที่เก็บข้อมูล</translation>
         </message>
         <message>
-            <source>Disk space and the Recycle Bin</source>
-            <translation>พื้นที่ดิสก์และถังรีไซเคิล</translation>
-        </message>
-        <message>
             <source>Free up space</source>
             <translation>เพิ่มพื้นที่ว่าง</translation>
         </message>
@@ -12720,6 +12716,10 @@
         <message>
             <source>This computer, your files and the Recycle Bin on the desktop</source>
             <translation>พีซีเครื่องนี้ ไฟล์ของคุณ และถังรีไซเคิลบนเดสก์ท็อป</translation>
+        </message>
+        <message>
+            <source>What is using space on each drive</source>
+            <translation>สิ่งที่ใช้พื้นที่ในแต่ละไดรฟ์</translation>
         </message>
     </context>
     <context>
@@ -19590,7 +19590,205 @@
         </message>
     </context>
     <context>
-        <name>StoragePage</name>
+        <name>StorageCategories</name>
+        <message>
+            <source>Looking at what is using space</source>
+            <translation>กำลังดูว่าอะไรใช้พื้นที่</translation>
+        </message>
+        <message>
+            <source>Not counted</source>
+            <translation>ไม่ได้นับ</translation>
+        </message>
+        <message>
+            <source>Show fewer categories</source>
+            <translation>แสดงหมวดหมู่น้อยลง</translation>
+        </message>
+        <message>
+            <source>Show more categories</source>
+            <translation>แสดงหมวดหมู่เพิ่มเติม</translation>
+        </message>
+    </context>
+    <context>
+        <name>StorageCategoryView</name>
+        <message>
+            <source>Not counted</source>
+            <translation>ไม่ได้นับ</translation>
+        </message>
+        <message>
+            <source>%1 of the %2 used on this drive</source>
+            <translation>%1 จาก %2 ที่ใช้ในไดรฟ์นี้</translation>
+        </message>
+        <message>
+            <source>Open in Files</source>
+            <translation>เปิดในไฟล์</translation>
+        </message>
+        <message>
+            <source>Biggest folders and files that fit no other category</source>
+            <translation>โฟลเดอร์และไฟล์ที่ใหญ่ที่สุดที่ไม่อยู่ในหมวดหมู่อื่น</translation>
+        </message>
+        <message>
+            <source>Biggest folders and files</source>
+            <translation>โฟลเดอร์และไฟล์ที่ใหญ่ที่สุด</translation>
+        </message>
+        <message>
+            <source>This folder is empty</source>
+            <translation>โฟลเดอร์นี้ว่างเปล่า</translation>
+        </message>
+        <message>
+            <source>Nothing here could be looked at</source>
+            <translation>ไม่สามารถดูสิ่งใดในที่นี้ได้</translation>
+        </message>
+        <message>
+            <source>Files Wild OS can't look into</source>
+            <translation>ไฟล์ที่ Wild OS ดูข้างในไม่ได้</translation>
+        </message>
+        <message>
+            <source>System files only an administrator can read, restore points and other people's files</source>
+            <translation>ไฟล์ระบบที่มีเพียงผู้ดูแลระบบอ่านได้ จุดคืนค่า และไฟล์ของบุคคลอื่น</translation>
+        </message>
+        <message>
+            <source>Folders only an administrator can read</source>
+            <translation>โฟลเดอร์ที่มีเพียงผู้ดูแลระบบอ่านได้</translation>
+        </message>
+        <message>
+            <source>Only its owner can open this folder, so it is not counted. Its space is part of Other.</source>
+            <translation>มีเพียงเจ้าของเท่านั้นที่เปิดโฟลเดอร์นี้ได้ จึงไม่ได้นับ พื้นที่ของโฟลเดอร์นี้เป็นส่วนหนึ่งของอื่นๆ</translation>
+        </message>
+        <message>
+            <source>%1 packages, Wild OS itself included</source>
+            <translation>%1 แพ็กเกจ รวม Wild OS ด้วย</translation>
+        </message>
+        <message>
+            <source>Installed apps</source>
+            <translation>แอปที่ติดตั้ง</translation>
+        </message>
+        <message>
+            <source>Uninstall apps you no longer use</source>
+            <translation>ถอนการติดตั้งแอปที่คุณไม่ได้ใช้แล้ว</translation>
+        </message>
+        <message>
+            <source>Biggest Flatpak apps</source>
+            <translation>แอป Flatpak ที่ใหญ่ที่สุด</translation>
+        </message>
+        <message>
+            <source>Steam games</source>
+            <translation>เกม Steam</translation>
+        </message>
+        <message>
+            <source>Biggest packages</source>
+            <translation>แพ็กเกจที่ใหญ่ที่สุด</translation>
+        </message>
+        <message>
+            <source>App caches</source>
+            <translation>แคชของแอป</translation>
+        </message>
+        <message>
+            <source>Files apps keep to start faster. They are made again when needed.</source>
+            <translation>ไฟล์ที่แอปเก็บไว้เพื่อให้เริ่มทำงานได้เร็วขึ้น จะถูกสร้างใหม่เมื่อจำเป็น</translation>
+        </message>
+        <message>
+            <source>Recycle Bin</source>
+            <translation>ถังรีไซเคิล</translation>
+        </message>
+        <message>
+            <source>Files you have deleted. Removing them here is for good.</source>
+            <translation>ไฟล์ที่คุณลบไปแล้ว การเอาออกที่นี่จะลบอย่างถาวร</translation>
+        </message>
+        <message>
+            <source>Update files already installed</source>
+            <translation>ไฟล์อัปเดตที่ติดตั้งแล้ว</translation>
+        </message>
+        <message>
+            <source>Downloaded updates, old kernels and unused Flatpak runtimes. Needs an administrator's password.</source>
+            <translation>อัปเดตที่ดาวน์โหลดไว้ เคอร์เนลเก่า และรันไทม์ Flatpak ที่ไม่ได้ใช้ ต้องใช้รหัสผ่านของผู้ดูแลระบบ</translation>
+        </message>
+        <message>
+            <source>%1 was removed</source>
+            <translation>เอาออก %1 แล้ว</translation>
+        </message>
+        <message>
+            <source>Nothing was removed</source>
+            <translation>ไม่มีสิ่งใดถูกเอาออก</translation>
+        </message>
+        <message>
+            <source>Files that open apps are using were left.</source>
+            <translation>ไฟล์ที่แอปที่เปิดอยู่กำลังใช้ถูกเก็บไว้</translation>
+        </message>
+        <message>
+            <source>Measuring what can be removed</source>
+            <translation>กำลังวัดสิ่งที่เอาออกได้</translation>
+        </message>
+        <message>
+            <source>%1 can be removed</source>
+            <translation>เอาออกได้ %1</translation>
+        </message>
+        <message>
+            <source>Removing files</source>
+            <translation>กำลังเอาไฟล์ออก</translation>
+        </message>
+        <message>
+            <source>Remove files</source>
+            <translation>เอาไฟล์ออก</translation>
+        </message>
+        <message>
+            <source>Looked after automatically</source>
+            <translation>ดูแลโดยอัตโนมัติ</translation>
+        </message>
+        <message>
+            <source>Temporary folders</source>
+            <translation>โฟลเดอร์ชั่วคราว</translation>
+        </message>
+        <message>
+            <source>Emptied when you restart, or after 30 days</source>
+            <translation>ล้างเมื่อคุณรีสตาร์ท หรือหลังจาก 30 วัน</translation>
+        </message>
+        <message>
+            <source>System logs</source>
+            <translation>บันทึกของระบบ</translation>
+        </message>
+        <message>
+            <source>Kept under a size limit, the oldest removed first</source>
+            <translation>เก็บไว้ไม่เกินขนาดที่กำหนด โดยลบรายการเก่าที่สุดก่อน</translation>
+        </message>
+        <message>
+            <source>More ways to free up space</source>
+            <translation>วิธีอื่นๆ ในการเพิ่มพื้นที่ว่าง</translation>
+        </message>
+        <message>
+            <source>Old restore points, leftovers from removed apps and large downloads</source>
+            <translation>จุดคืนค่าเก่า ส่วนที่เหลือจากแอปที่เอาออกแล้ว และไฟล์ดาวน์โหลดขนาดใหญ่</translation>
+        </message>
+        <message>
+            <source>Remove %1?</source>
+            <translation>เอาออก %1 หรือไม่</translation>
+        </message>
+        <message>
+            <source>These files are removed for good. Your documents, pictures and settings are not touched.</source>
+            <translation>ไฟล์เหล่านี้จะถูกลบอย่างถาวร เอกสาร รูปภาพ และการตั้งค่าของคุณจะไม่ได้รับผลกระทบ</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>ยกเลิก</translation>
+        </message>
+        <message>
+            <source>Other users</source>
+            <translation>ผู้ใช้อื่น</translation>
+        </message>
+        <message>
+            <source>Add or remove people who use this PC</source>
+            <translation>เพิ่มหรือเอาบุคคลที่ใช้พีซีนี้ออก</translation>
+        </message>
+        <message>
+            <source>Free up space</source>
+            <translation>เพิ่มพื้นที่ว่าง</translation>
+        </message>
+        <message>
+            <source>Old restore points and update files can be cleared</source>
+            <translation>ล้างจุดคืนค่าเก่าและไฟล์อัปเดตได้</translation>
+        </message>
+    </context>
+    <context>
+        <name>StorageDriveCard</name>
         <message>
             <source>%1 used of %2</source>
             <translation>ใช้ไป %1 จาก %2</translation>
@@ -19599,6 +19797,9 @@
             <source>%1 free</source>
             <translation>ว่าง %1</translation>
         </message>
+    </context>
+    <context>
+        <name>StoragePage</name>
         <message>
             <source>Free up space</source>
             <translation>เพิ่มพื้นที่ว่าง</translation>
@@ -19620,12 +19821,164 @@
             <translation>ฟอร์แมตไดรฟ์และเปลี่ยนพาร์ติชัน</translation>
         </message>
         <message>
-            <source>See what is taking up space</source>
-            <translation>ดูว่าอะไรใช้พื้นที่อยู่</translation>
+            <source>Apps and features</source>
+            <translation>แอปและฟีเจอร์</translation>
         </message>
         <message>
-            <source>Open your Home folder in Files</source>
-            <translation>เปิดโฟลเดอร์หลักของคุณในไฟล์</translation>
+            <source>Wild OS and the apps installed with it, Flatpak apps, games and Windows mode</source>
+            <translation>Wild OS และแอปที่ติดตั้งมาด้วย แอป Flatpak เกม และโหมด Windows</translation>
+        </message>
+        <message>
+            <source>Temporary files</source>
+            <translation>ไฟล์ชั่วคราว</translation>
+        </message>
+        <message>
+            <source>Files apps and updates leave behind, and the Recycle Bin</source>
+            <translation>ไฟล์ที่แอปและอัปเดตทิ้งไว้ และถังรีไซเคิล</translation>
+        </message>
+        <message>
+            <source>Documents</source>
+            <translation>เอกสาร</translation>
+        </message>
+        <message>
+            <source>Your Documents folder</source>
+            <translation>โฟลเดอร์เอกสารของคุณ</translation>
+        </message>
+        <message>
+            <source>Pictures</source>
+            <translation>รูปภาพ</translation>
+        </message>
+        <message>
+            <source>Your Pictures folder</source>
+            <translation>โฟลเดอร์รูปภาพของคุณ</translation>
+        </message>
+        <message>
+            <source>Videos</source>
+            <translation>วิดีโอ</translation>
+        </message>
+        <message>
+            <source>Your Videos folder</source>
+            <translation>โฟลเดอร์วิดีโอของคุณ</translation>
+        </message>
+        <message>
+            <source>Music</source>
+            <translation>เพลง</translation>
+        </message>
+        <message>
+            <source>Your Music folder</source>
+            <translation>โฟลเดอร์เพลงของคุณ</translation>
+        </message>
+        <message>
+            <source>Downloads</source>
+            <translation>ดาวน์โหลด</translation>
+        </message>
+        <message>
+            <source>Your Downloads folder</source>
+            <translation>โฟลเดอร์ดาวน์โหลดของคุณ</translation>
+        </message>
+        <message>
+            <source>Desktop</source>
+            <translation>เดสก์ท็อป</translation>
+        </message>
+        <message>
+            <source>Files on your desktop</source>
+            <translation>ไฟล์บนเดสก์ท็อปของคุณ</translation>
+        </message>
+        <message>
+            <source>Other people</source>
+            <translation>บุคคลอื่น</translation>
+        </message>
+        <message>
+            <source>The home folders of other people who use this PC</source>
+            <translation>โฟลเดอร์หลักของบุคคลอื่นที่ใช้พีซีนี้</translation>
+        </message>
+        <message>
+            <source>System and reserved</source>
+            <translation>ระบบและที่สงวนไว้</translation>
+        </message>
+        <message>
+            <source>What Wild OS needs to run: its settings and data, restore points, the swap file and reserved space</source>
+            <translation>สิ่งที่ Wild OS ต้องใช้ในการทำงาน ได้แก่ การตั้งค่าและข้อมูล จุดคืนค่า ไฟล์สลับ และพื้นที่สงวน</translation>
+        </message>
+        <message>
+            <source>Other</source>
+            <translation>อื่นๆ</translation>
+        </message>
+        <message>
+            <source>Files and folders that don't fit the other categories</source>
+            <translation>ไฟล์และโฟลเดอร์ที่ไม่อยู่ในหมวดหมู่อื่น</translation>
+        </message>
+        <message>
+            <source>Wild OS and apps from packages</source>
+            <translation>Wild OS และแอปจากแพ็กเกจ</translation>
+        </message>
+        <message>
+            <source>Flatpak apps</source>
+            <translation>แอป Flatpak</translation>
+        </message>
+        <message>
+            <source>Apps from the Store and the runtimes they share</source>
+            <translation>แอปจาก Store และรันไทม์ที่ใช้ร่วมกัน</translation>
+        </message>
+        <message>
+            <source>Steam games</source>
+            <translation>เกม Steam</translation>
+        </message>
+        <message>
+            <source>Games in your Steam libraries on this drive</source>
+            <translation>เกมในไลบรารี Steam ของคุณบนไดรฟ์นี้</translation>
+        </message>
+        <message>
+            <source>Windows mode</source>
+            <translation>โหมด Windows</translation>
+        </message>
+        <message>
+            <source>The disk Windows runs from</source>
+            <translation>ดิสก์ที่ Windows ทำงานอยู่</translation>
+        </message>
+        <message>
+            <source>System files</source>
+            <translation>ไฟล์ระบบ</translation>
+        </message>
+        <message>
+            <source>Wild OS's settings and data outside your home folder</source>
+            <translation>การตั้งค่าและข้อมูลของ Wild OS นอกโฟลเดอร์หลักของคุณ</translation>
+        </message>
+        <message>
+            <source>Restore points</source>
+            <translation>จุดคืนค่า</translation>
+        </message>
+        <message>
+            <source>Copies of the system to go back to</source>
+            <translation>สำเนาของระบบที่ใช้ย้อนกลับได้</translation>
+        </message>
+        <message>
+            <source>Measuring them needs an administrator, so their space is part of Other.</source>
+            <translation>การวัดขนาดต้องใช้ผู้ดูแลระบบ พื้นที่จึงเป็นส่วนหนึ่งของอื่นๆ</translation>
+        </message>
+        <message>
+            <source>Swap file</source>
+            <translation>ไฟล์สลับ</translation>
+        </message>
+        <message>
+            <source>Room for memory to move to when the RAM is full</source>
+            <translation>พื้นที่สำหรับย้ายหน่วยความจำไปเมื่อ RAM เต็ม</translation>
+        </message>
+        <message>
+            <source>Reserved space</source>
+            <translation>พื้นที่สงวน</translation>
+        </message>
+        <message>
+            <source>Kept free by the drive so the system can still start when it is full</source>
+            <translation>ไดรฟ์กันไว้ให้ว่างเพื่อให้ระบบยังเริ่มทำงานได้เมื่อไดรฟ์เต็ม</translation>
+        </message>
+        <message>
+            <source>Storage used on other drives</source>
+            <translation>ที่เก็บข้อมูลที่ใช้ในไดรฟ์อื่น</translation>
+        </message>
+        <message>
+            <source>%1 free of %2</source>
+            <translation>ว่าง %1 จาก %2</translation>
         </message>
     </context>
     <context>

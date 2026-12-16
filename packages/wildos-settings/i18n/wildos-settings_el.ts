@@ -12098,10 +12098,6 @@
             <translation>Αποθήκευση</translation>
         </message>
         <message>
-            <source>Disk space and the Recycle Bin</source>
-            <translation>Χώρος δίσκου και Κάδος ανακύκλωσης</translation>
-        </message>
-        <message>
             <source>Free up space</source>
             <translation>Αποδέσμευση χώρου</translation>
         </message>
@@ -12728,6 +12724,10 @@
         <message>
             <source>This computer, your files and the Recycle Bin on the desktop</source>
             <translation>Αυτός ο υπολογιστής, τα αρχεία σας και ο Κάδος ανακύκλωσης στην επιφάνεια εργασίας</translation>
+        </message>
+        <message>
+            <source>What is using space on each drive</source>
+            <translation>Τι καταλαμβάνει χώρο σε κάθε μονάδα δίσκου</translation>
         </message>
     </context>
     <context>
@@ -19603,15 +19603,216 @@
         </message>
     </context>
     <context>
-        <name>StoragePage</name>
+        <name>StorageCategories</name>
+        <message>
+            <source>Looking at what is using space</source>
+            <translation>Εξετάζεται τι καταλαμβάνει χώρο</translation>
+        </message>
+        <message>
+            <source>Not counted</source>
+            <translation>Δεν υπολογίστηκε</translation>
+        </message>
+        <message>
+            <source>Show fewer categories</source>
+            <translation>Εμφάνιση λιγότερων κατηγοριών</translation>
+        </message>
+        <message>
+            <source>Show more categories</source>
+            <translation>Εμφάνιση περισσότερων κατηγοριών</translation>
+        </message>
+    </context>
+    <context>
+        <name>StorageCategoryView</name>
+        <message>
+            <source>Not counted</source>
+            <translation>Δεν υπολογίστηκε</translation>
+        </message>
+        <message>
+            <source>%1 of the %2 used on this drive</source>
+            <translation>%1 από τα %2 που χρησιμοποιούνται σε αυτήν τη μονάδα</translation>
+        </message>
+        <message>
+            <source>Open in Files</source>
+            <translation>Άνοιγμα στα Αρχεία</translation>
+        </message>
+        <message>
+            <source>Biggest folders and files that fit no other category</source>
+            <translation>Οι μεγαλύτεροι φάκελοι και αρχεία που δεν ανήκουν σε καμία άλλη κατηγορία</translation>
+        </message>
+        <message>
+            <source>Biggest folders and files</source>
+            <translation>Οι μεγαλύτεροι φάκελοι και αρχεία</translation>
+        </message>
+        <message>
+            <source>This folder is empty</source>
+            <translation>Αυτός ο φάκελος είναι κενός</translation>
+        </message>
+        <message>
+            <source>Nothing here could be looked at</source>
+            <translation>Δεν ήταν δυνατή η εξέταση κανενός στοιχείου εδώ</translation>
+        </message>
+        <message>
+            <source>Files Wild OS can't look into</source>
+            <translation>Αρχεία που δεν μπορεί να εξετάσει το Wild OS</translation>
+        </message>
+        <message>
+            <source>System files only an administrator can read, restore points and other people's files</source>
+            <translation>Αρχεία συστήματος που μπορεί να διαβάσει μόνο ένας διαχειριστής, σημεία επαναφοράς και αρχεία άλλων ατόμων</translation>
+        </message>
+        <message>
+            <source>Folders only an administrator can read</source>
+            <translation>Φάκελοι που μπορεί να διαβάσει μόνο ένας διαχειριστής</translation>
+        </message>
+        <message>
+            <source>Only its owner can open this folder, so it is not counted. Its space is part of Other.</source>
+            <translation>Μόνο ο κάτοχός του μπορεί να ανοίξει αυτόν τον φάκελο, οπότε δεν υπολογίζεται. Ο χώρος του ανήκει στην κατηγορία Άλλο.</translation>
+        </message>
+        <message>
+            <source>%1 packages, Wild OS itself included</source>
+            <translation>%1 πακέτα, μαζί με το ίδιο το Wild OS</translation>
+        </message>
+        <message>
+            <source>Installed apps</source>
+            <translation>Εγκατεστημένες εφαρμογές</translation>
+        </message>
+        <message>
+            <source>Uninstall apps you no longer use</source>
+            <translation>Καταργήστε την εγκατάσταση εφαρμογών που δεν χρησιμοποιείτε πια</translation>
+        </message>
+        <message>
+            <source>Biggest Flatpak apps</source>
+            <translation>Οι μεγαλύτερες εφαρμογές Flatpak</translation>
+        </message>
+        <message>
+            <source>Steam games</source>
+            <translation>Παιχνίδια Steam</translation>
+        </message>
+        <message>
+            <source>Biggest packages</source>
+            <translation>Τα μεγαλύτερα πακέτα</translation>
+        </message>
+        <message>
+            <source>App caches</source>
+            <translation>Προσωρινή μνήμη εφαρμογών</translation>
+        </message>
+        <message>
+            <source>Files apps keep to start faster. They are made again when needed.</source>
+            <translation>Αρχεία που κρατούν οι εφαρμογές για να ξεκινούν πιο γρήγορα. Δημιουργούνται ξανά όταν χρειάζεται.</translation>
+        </message>
+        <message>
+            <source>Recycle Bin</source>
+            <translation>Κάδος ανακύκλωσης</translation>
+        </message>
+        <message>
+            <source>Files you have deleted. Removing them here is for good.</source>
+            <translation>Αρχεία που έχετε διαγράψει. Αν τα καταργήσετε εδώ, χάνονται οριστικά.</translation>
+        </message>
+        <message>
+            <source>Update files already installed</source>
+            <translation>Αρχεία ενημερώσεων που έχουν ήδη εγκατασταθεί</translation>
+        </message>
+        <message>
+            <source>Downloaded updates, old kernels and unused Flatpak runtimes. Needs an administrator's password.</source>
+            <translation>Ληφθείσες ενημερώσεις, παλιοί πυρήνες και αχρησιμοποίητα runtime του Flatpak. Χρειάζεται κωδικός πρόσβασης διαχειριστή.</translation>
+        </message>
+        <message>
+            <source>%1 was removed</source>
+            <translation>Καταργήθηκαν %1</translation>
+        </message>
+        <message>
+            <source>Nothing was removed</source>
+            <translation>Δεν καταργήθηκε τίποτα</translation>
+        </message>
+        <message>
+            <source>Files that open apps are using were left.</source>
+            <translation>Τα αρχεία που χρησιμοποιούν ανοιχτές εφαρμογές παρέμειναν.</translation>
+        </message>
+        <message>
+            <source>Measuring what can be removed</source>
+            <translation>Υπολογίζεται τι μπορεί να καταργηθεί</translation>
+        </message>
+        <message>
+            <source>%1 can be removed</source>
+            <translation>Μπορούν να καταργηθούν %1</translation>
+        </message>
+        <message>
+            <source>Removing files</source>
+            <translation>Κατάργηση αρχείων</translation>
+        </message>
+        <message>
+            <source>Remove files</source>
+            <translation>Κατάργηση αρχείων</translation>
+        </message>
+        <message>
+            <source>Looked after automatically</source>
+            <translation>Διαχειρίζεται αυτόματα</translation>
+        </message>
+        <message>
+            <source>Temporary folders</source>
+            <translation>Προσωρινοί φάκελοι</translation>
+        </message>
+        <message>
+            <source>Emptied when you restart, or after 30 days</source>
+            <translation>Αδειάζουν κατά την επανεκκίνηση ή μετά από 30 ημέρες</translation>
+        </message>
+        <message>
+            <source>System logs</source>
+            <translation>Αρχεία καταγραφής συστήματος</translation>
+        </message>
+        <message>
+            <source>Kept under a size limit, the oldest removed first</source>
+            <translation>Διατηρούνται κάτω από ένα όριο μεγέθους, με τα παλαιότερα να καταργούνται πρώτα</translation>
+        </message>
+        <message>
+            <source>More ways to free up space</source>
+            <translation>Περισσότεροι τρόποι αποδέσμευσης χώρου</translation>
+        </message>
+        <message>
+            <source>Old restore points, leftovers from removed apps and large downloads</source>
+            <translation>Παλιά σημεία επαναφοράς, υπολείμματα εφαρμογών που καταργήθηκαν και μεγάλες λήψεις</translation>
+        </message>
+        <message>
+            <source>Remove %1?</source>
+            <translation>Κατάργηση %1;</translation>
+        </message>
+        <message>
+            <source>These files are removed for good. Your documents, pictures and settings are not touched.</source>
+            <translation>Αυτά τα αρχεία καταργούνται οριστικά. Τα έγγραφα, οι εικόνες και οι ρυθμίσεις σας δεν επηρεάζονται.</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Άκυρο</translation>
+        </message>
+        <message>
+            <source>Other users</source>
+            <translation>Άλλοι χρήστες</translation>
+        </message>
+        <message>
+            <source>Add or remove people who use this PC</source>
+            <translation>Προσθήκη ή κατάργηση ατόμων που χρησιμοποιούν αυτόν τον υπολογιστή</translation>
+        </message>
+        <message>
+            <source>Free up space</source>
+            <translation>Αποδέσμευση χώρου</translation>
+        </message>
+        <message>
+            <source>Old restore points and update files can be cleared</source>
+            <translation>Τα παλιά σημεία επαναφοράς και τα αρχεία ενημερώσεων μπορούν να εκκαθαριστούν</translation>
+        </message>
+    </context>
+    <context>
+        <name>StorageDriveCard</name>
         <message>
             <source>%1 used of %2</source>
-            <translation>Χρήση %1 από %2</translation>
+            <translation>Χρησιμοποιούνται %1 από %2</translation>
         </message>
         <message>
             <source>%1 free</source>
             <translation>%1 ελεύθερα</translation>
         </message>
+    </context>
+    <context>
+        <name>StoragePage</name>
         <message>
             <source>Free up space</source>
             <translation>Αποδέσμευση χώρου</translation>
@@ -19633,12 +19834,164 @@
             <translation>Διαμόρφωση μονάδων και αλλαγή κατατμήσεων</translation>
         </message>
         <message>
-            <source>See what is taking up space</source>
-            <translation>Δείτε τι καταλαμβάνει χώρο</translation>
+            <source>Apps and features</source>
+            <translation>Εφαρμογές και δυνατότητες</translation>
         </message>
         <message>
-            <source>Open your Home folder in Files</source>
-            <translation>Άνοιγμα του Αρχικού φακέλου στα Αρχεία</translation>
+            <source>Wild OS and the apps installed with it, Flatpak apps, games and Windows mode</source>
+            <translation>Το Wild OS και οι εφαρμογές που εγκαταστάθηκαν μαζί του, εφαρμογές Flatpak, παιχνίδια και η λειτουργία Windows</translation>
+        </message>
+        <message>
+            <source>Temporary files</source>
+            <translation>Προσωρινά αρχεία</translation>
+        </message>
+        <message>
+            <source>Files apps and updates leave behind, and the Recycle Bin</source>
+            <translation>Αρχεία που αφήνουν πίσω τους οι εφαρμογές και οι ενημερώσεις, και ο Κάδος ανακύκλωσης</translation>
+        </message>
+        <message>
+            <source>Documents</source>
+            <translation>Έγγραφα</translation>
+        </message>
+        <message>
+            <source>Your Documents folder</source>
+            <translation>Ο φάκελος Έγγραφα</translation>
+        </message>
+        <message>
+            <source>Pictures</source>
+            <translation>Εικόνες</translation>
+        </message>
+        <message>
+            <source>Your Pictures folder</source>
+            <translation>Ο φάκελος Εικόνες</translation>
+        </message>
+        <message>
+            <source>Videos</source>
+            <translation>Βίντεο</translation>
+        </message>
+        <message>
+            <source>Your Videos folder</source>
+            <translation>Ο φάκελος Βίντεο</translation>
+        </message>
+        <message>
+            <source>Music</source>
+            <translation>Μουσική</translation>
+        </message>
+        <message>
+            <source>Your Music folder</source>
+            <translation>Ο φάκελος Μουσική</translation>
+        </message>
+        <message>
+            <source>Downloads</source>
+            <translation>Λήψεις</translation>
+        </message>
+        <message>
+            <source>Your Downloads folder</source>
+            <translation>Ο φάκελος Λήψεις</translation>
+        </message>
+        <message>
+            <source>Desktop</source>
+            <translation>Επιφάνεια εργασίας</translation>
+        </message>
+        <message>
+            <source>Files on your desktop</source>
+            <translation>Αρχεία στην επιφάνεια εργασίας σας</translation>
+        </message>
+        <message>
+            <source>Other people</source>
+            <translation>Άλλα άτομα</translation>
+        </message>
+        <message>
+            <source>The home folders of other people who use this PC</source>
+            <translation>Οι αρχικοί φάκελοι άλλων ατόμων που χρησιμοποιούν αυτόν τον υπολογιστή</translation>
+        </message>
+        <message>
+            <source>System and reserved</source>
+            <translation>Σύστημα και δεσμευμένα</translation>
+        </message>
+        <message>
+            <source>What Wild OS needs to run: its settings and data, restore points, the swap file and reserved space</source>
+            <translation>Ό,τι χρειάζεται το Wild OS για να λειτουργεί: οι ρυθμίσεις και τα δεδομένα του, τα σημεία επαναφοράς, το αρχείο swap και ο δεσμευμένος χώρος</translation>
+        </message>
+        <message>
+            <source>Other</source>
+            <translation>Άλλο</translation>
+        </message>
+        <message>
+            <source>Files and folders that don't fit the other categories</source>
+            <translation>Αρχεία και φάκελοι που δεν ανήκουν στις άλλες κατηγορίες</translation>
+        </message>
+        <message>
+            <source>Wild OS and apps from packages</source>
+            <translation>Το Wild OS και εφαρμογές από πακέτα</translation>
+        </message>
+        <message>
+            <source>Flatpak apps</source>
+            <translation>Εφαρμογές Flatpak</translation>
+        </message>
+        <message>
+            <source>Apps from the Store and the runtimes they share</source>
+            <translation>Εφαρμογές από το Store και τα runtime που μοιράζονται</translation>
+        </message>
+        <message>
+            <source>Steam games</source>
+            <translation>Παιχνίδια Steam</translation>
+        </message>
+        <message>
+            <source>Games in your Steam libraries on this drive</source>
+            <translation>Παιχνίδια στις βιβλιοθήκες Steam σας σε αυτήν τη μονάδα</translation>
+        </message>
+        <message>
+            <source>Windows mode</source>
+            <translation>Λειτουργία Windows</translation>
+        </message>
+        <message>
+            <source>The disk Windows runs from</source>
+            <translation>Ο δίσκος από τον οποίο εκτελούνται τα Windows</translation>
+        </message>
+        <message>
+            <source>System files</source>
+            <translation>Αρχεία συστήματος</translation>
+        </message>
+        <message>
+            <source>Wild OS's settings and data outside your home folder</source>
+            <translation>Ρυθμίσεις και δεδομένα του Wild OS εκτός του αρχικού σας φακέλου</translation>
+        </message>
+        <message>
+            <source>Restore points</source>
+            <translation>Σημεία επαναφοράς</translation>
+        </message>
+        <message>
+            <source>Copies of the system to go back to</source>
+            <translation>Αντίγραφα του συστήματος για να επιστρέψετε σε αυτά</translation>
+        </message>
+        <message>
+            <source>Measuring them needs an administrator, so their space is part of Other.</source>
+            <translation>Η μέτρησή τους χρειάζεται διαχειριστή, οπότε ο χώρος τους ανήκει στην κατηγορία Άλλο.</translation>
+        </message>
+        <message>
+            <source>Swap file</source>
+            <translation>Αρχείο swap</translation>
+        </message>
+        <message>
+            <source>Room for memory to move to when the RAM is full</source>
+            <translation>Χώρος όπου μπορεί να μετακινηθεί η μνήμη όταν η RAM είναι γεμάτη</translation>
+        </message>
+        <message>
+            <source>Reserved space</source>
+            <translation>Δεσμευμένος χώρος</translation>
+        </message>
+        <message>
+            <source>Kept free by the drive so the system can still start when it is full</source>
+            <translation>Η μονάδα τον κρατά ελεύθερο ώστε το σύστημα να μπορεί να ξεκινήσει ακόμη και όταν είναι γεμάτη</translation>
+        </message>
+        <message>
+            <source>Storage used on other drives</source>
+            <translation>Αποθηκευτικός χώρος που χρησιμοποιείται σε άλλες μονάδες</translation>
+        </message>
+        <message>
+            <source>%1 free of %2</source>
+            <translation>%1 ελεύθερα από %2</translation>
         </message>
     </context>
     <context>

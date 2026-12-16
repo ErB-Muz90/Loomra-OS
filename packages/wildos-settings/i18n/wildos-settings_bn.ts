@@ -12098,10 +12098,6 @@
             <translation>স্টোরেজ</translation>
         </message>
         <message>
-            <source>Disk space and the Recycle Bin</source>
-            <translation>ডিস্কের জায়গা ও রিসাইকেল বিন</translation>
-        </message>
-        <message>
             <source>Free up space</source>
             <translation>জায়গা খালি করুন</translation>
         </message>
@@ -12728,6 +12724,10 @@
         <message>
             <source>This computer, your files and the Recycle Bin on the desktop</source>
             <translation>ডেস্কটপে এই কম্পিউটার, আপনার ফাইল এবং রিসাইকেল বিন</translation>
+        </message>
+        <message>
+            <source>What is using space on each drive</source>
+            <translation>প্রতিটি ড্রাইভে কী জায়গা নিচ্ছে</translation>
         </message>
     </context>
     <context>
@@ -19603,7 +19603,205 @@
         </message>
     </context>
     <context>
-        <name>StoragePage</name>
+        <name>StorageCategories</name>
+        <message>
+            <source>Looking at what is using space</source>
+            <translation>কী জায়গা নিচ্ছে তা দেখা হচ্ছে</translation>
+        </message>
+        <message>
+            <source>Not counted</source>
+            <translation>গণনা করা হয়নি</translation>
+        </message>
+        <message>
+            <source>Show fewer categories</source>
+            <translation>কম বিভাগ দেখান</translation>
+        </message>
+        <message>
+            <source>Show more categories</source>
+            <translation>আরও বিভাগ দেখান</translation>
+        </message>
+    </context>
+    <context>
+        <name>StorageCategoryView</name>
+        <message>
+            <source>Not counted</source>
+            <translation>গণনা করা হয়নি</translation>
+        </message>
+        <message>
+            <source>%1 of the %2 used on this drive</source>
+            <translation>এই ড্রাইভে ব্যবহৃত %2-এর মধ্যে %1</translation>
+        </message>
+        <message>
+            <source>Open in Files</source>
+            <translation>ফাইলে খুলুন</translation>
+        </message>
+        <message>
+            <source>Biggest folders and files that fit no other category</source>
+            <translation>সবচেয়ে বড় ফোল্ডার ও ফাইল যেগুলো অন্য কোনো বিভাগে পড়ে না</translation>
+        </message>
+        <message>
+            <source>Biggest folders and files</source>
+            <translation>সবচেয়ে বড় ফোল্ডার ও ফাইল</translation>
+        </message>
+        <message>
+            <source>This folder is empty</source>
+            <translation>এই ফোল্ডারটি খালি</translation>
+        </message>
+        <message>
+            <source>Nothing here could be looked at</source>
+            <translation>এখানে কিছুই দেখা যায়নি</translation>
+        </message>
+        <message>
+            <source>Files Wild OS can't look into</source>
+            <translation>যেসব ফাইলের ভেতরে Wild OS দেখতে পারে না</translation>
+        </message>
+        <message>
+            <source>System files only an administrator can read, restore points and other people's files</source>
+            <translation>যেসব সিস্টেম ফাইল শুধু অ্যাডমিনিস্ট্রেটর পড়তে পারেন, রিস্টোর পয়েন্ট এবং অন্য ব্যক্তিদের ফাইল</translation>
+        </message>
+        <message>
+            <source>Folders only an administrator can read</source>
+            <translation>যেসব ফোল্ডার শুধু অ্যাডমিনিস্ট্রেটর পড়তে পারেন</translation>
+        </message>
+        <message>
+            <source>Only its owner can open this folder, so it is not counted. Its space is part of Other.</source>
+            <translation>শুধু এর মালিক এই ফোল্ডারটি খুলতে পারেন, তাই এটি গণনা করা হয়নি। এর জায়গা অন্যান্য-এর অংশ।</translation>
+        </message>
+        <message>
+            <source>%1 packages, Wild OS itself included</source>
+            <translation>%1টি প্যাকেজ, Wild OS নিজেও সহ</translation>
+        </message>
+        <message>
+            <source>Installed apps</source>
+            <translation>ইনস্টল করা অ্যাপ</translation>
+        </message>
+        <message>
+            <source>Uninstall apps you no longer use</source>
+            <translation>যেসব অ্যাপ আর ব্যবহার করেন না সেগুলো আনইনস্টল করুন</translation>
+        </message>
+        <message>
+            <source>Biggest Flatpak apps</source>
+            <translation>সবচেয়ে বড় Flatpak অ্যাপ</translation>
+        </message>
+        <message>
+            <source>Steam games</source>
+            <translation>Steam গেম</translation>
+        </message>
+        <message>
+            <source>Biggest packages</source>
+            <translation>সবচেয়ে বড় প্যাকেজ</translation>
+        </message>
+        <message>
+            <source>App caches</source>
+            <translation>অ্যাপ ক্যাশ</translation>
+        </message>
+        <message>
+            <source>Files apps keep to start faster. They are made again when needed.</source>
+            <translation>দ্রুত চালু হওয়ার জন্য অ্যাপ যেসব ফাইল রাখে। দরকার হলে এগুলো আবার তৈরি হয়।</translation>
+        </message>
+        <message>
+            <source>Recycle Bin</source>
+            <translation>রিসাইকেল বিন</translation>
+        </message>
+        <message>
+            <source>Files you have deleted. Removing them here is for good.</source>
+            <translation>আপনার মুছে ফেলা ফাইল। এখান থেকে সরালে চিরতরে চলে যায়।</translation>
+        </message>
+        <message>
+            <source>Update files already installed</source>
+            <translation>ইনস্টল হয়ে যাওয়া আপডেট ফাইল</translation>
+        </message>
+        <message>
+            <source>Downloaded updates, old kernels and unused Flatpak runtimes. Needs an administrator's password.</source>
+            <translation>ডাউনলোড করা আপডেট, পুরনো কার্নেল ও অব্যবহৃত Flatpak রানটাইম। অ্যাডমিনিস্ট্রেটরের পাসওয়ার্ড লাগে।</translation>
+        </message>
+        <message>
+            <source>%1 was removed</source>
+            <translation>%1 সরানো হয়েছে</translation>
+        </message>
+        <message>
+            <source>Nothing was removed</source>
+            <translation>কিছুই সরানো হয়নি</translation>
+        </message>
+        <message>
+            <source>Files that open apps are using were left.</source>
+            <translation>খোলা অ্যাপ যেসব ফাইল ব্যবহার করছে সেগুলো রেখে দেওয়া হয়েছে।</translation>
+        </message>
+        <message>
+            <source>Measuring what can be removed</source>
+            <translation>কী সরানো যায় তা মাপা হচ্ছে</translation>
+        </message>
+        <message>
+            <source>%1 can be removed</source>
+            <translation>%1 সরানো যায়</translation>
+        </message>
+        <message>
+            <source>Removing files</source>
+            <translation>ফাইল সরানো হচ্ছে</translation>
+        </message>
+        <message>
+            <source>Remove files</source>
+            <translation>ফাইল সরান</translation>
+        </message>
+        <message>
+            <source>Looked after automatically</source>
+            <translation>স্বয়ংক্রিয়ভাবে দেখাশোনা করা হয়</translation>
+        </message>
+        <message>
+            <source>Temporary folders</source>
+            <translation>অস্থায়ী ফোল্ডার</translation>
+        </message>
+        <message>
+            <source>Emptied when you restart, or after 30 days</source>
+            <translation>রিস্টার্ট করলে বা 30 দিন পরে খালি হয়</translation>
+        </message>
+        <message>
+            <source>System logs</source>
+            <translation>সিস্টেম লগ</translation>
+        </message>
+        <message>
+            <source>Kept under a size limit, the oldest removed first</source>
+            <translation>একটি আকারের সীমার মধ্যে রাখা হয়, সবচেয়ে পুরনোগুলো আগে সরানো হয়</translation>
+        </message>
+        <message>
+            <source>More ways to free up space</source>
+            <translation>জায়গা খালি করার আরও উপায়</translation>
+        </message>
+        <message>
+            <source>Old restore points, leftovers from removed apps and large downloads</source>
+            <translation>পুরনো রিস্টোর পয়েন্ট, সরানো অ্যাপের অবশিষ্টাংশ ও বড় ডাউনলোড</translation>
+        </message>
+        <message>
+            <source>Remove %1?</source>
+            <translation>%1 সরাবেন?</translation>
+        </message>
+        <message>
+            <source>These files are removed for good. Your documents, pictures and settings are not touched.</source>
+            <translation>এই ফাইলগুলো চিরতরে সরানো হবে। আপনার ডকুমেন্ট, ছবি ও সেটিংসে হাত দেওয়া হবে না।</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>বাতিল</translation>
+        </message>
+        <message>
+            <source>Other users</source>
+            <translation>অন্য ব্যবহারকারী</translation>
+        </message>
+        <message>
+            <source>Add or remove people who use this PC</source>
+            <translation>এই পিসি যাঁরা ব্যবহার করেন তাঁদের যোগ করুন বা সরান</translation>
+        </message>
+        <message>
+            <source>Free up space</source>
+            <translation>জায়গা খালি করুন</translation>
+        </message>
+        <message>
+            <source>Old restore points and update files can be cleared</source>
+            <translation>পুরনো রিস্টোর পয়েন্ট ও আপডেট ফাইল মুছে ফেলা যায়</translation>
+        </message>
+    </context>
+    <context>
+        <name>StorageDriveCard</name>
         <message>
             <source>%1 used of %2</source>
             <translation>%2-এর মধ্যে %1 ব্যবহৃত</translation>
@@ -19612,6 +19810,9 @@
             <source>%1 free</source>
             <translation>%1 খালি</translation>
         </message>
+    </context>
+    <context>
+        <name>StoragePage</name>
         <message>
             <source>Free up space</source>
             <translation>জায়গা খালি করুন</translation>
@@ -19633,12 +19834,164 @@
             <translation>ড্রাইভ ফরম্যাট করুন ও পার্টিশন বদলান</translation>
         </message>
         <message>
-            <source>See what is taking up space</source>
-            <translation>কী জায়গা নিচ্ছে দেখুন</translation>
+            <source>Apps and features</source>
+            <translation>অ্যাপ ও বৈশিষ্ট্য</translation>
         </message>
         <message>
-            <source>Open your Home folder in Files</source>
-            <translation>ফাইলে আপনার হোম ফোল্ডার খুলুন</translation>
+            <source>Wild OS and the apps installed with it, Flatpak apps, games and Windows mode</source>
+            <translation>Wild OS ও এর সঙ্গে ইনস্টল হওয়া অ্যাপ, Flatpak অ্যাপ, গেম ও Windows মোড</translation>
+        </message>
+        <message>
+            <source>Temporary files</source>
+            <translation>অস্থায়ী ফাইল</translation>
+        </message>
+        <message>
+            <source>Files apps and updates leave behind, and the Recycle Bin</source>
+            <translation>অ্যাপ ও আপডেট যেসব ফাইল রেখে যায়, এবং রিসাইকেল বিন</translation>
+        </message>
+        <message>
+            <source>Documents</source>
+            <translation>ডকুমেন্ট</translation>
+        </message>
+        <message>
+            <source>Your Documents folder</source>
+            <translation>আপনার ডকুমেন্ট ফোল্ডার</translation>
+        </message>
+        <message>
+            <source>Pictures</source>
+            <translation>ছবি</translation>
+        </message>
+        <message>
+            <source>Your Pictures folder</source>
+            <translation>আপনার ছবি ফোল্ডার</translation>
+        </message>
+        <message>
+            <source>Videos</source>
+            <translation>ভিডিও</translation>
+        </message>
+        <message>
+            <source>Your Videos folder</source>
+            <translation>আপনার ভিডিও ফোল্ডার</translation>
+        </message>
+        <message>
+            <source>Music</source>
+            <translation>সংগীত</translation>
+        </message>
+        <message>
+            <source>Your Music folder</source>
+            <translation>আপনার সংগীত ফোল্ডার</translation>
+        </message>
+        <message>
+            <source>Downloads</source>
+            <translation>ডাউনলোড</translation>
+        </message>
+        <message>
+            <source>Your Downloads folder</source>
+            <translation>আপনার ডাউনলোড ফোল্ডার</translation>
+        </message>
+        <message>
+            <source>Desktop</source>
+            <translation>ডেস্কটপ</translation>
+        </message>
+        <message>
+            <source>Files on your desktop</source>
+            <translation>আপনার ডেস্কটপের ফাইল</translation>
+        </message>
+        <message>
+            <source>Other people</source>
+            <translation>অন্য ব্যক্তিরা</translation>
+        </message>
+        <message>
+            <source>The home folders of other people who use this PC</source>
+            <translation>এই পিসি ব্যবহার করেন এমন অন্য ব্যক্তিদের হোম ফোল্ডার</translation>
+        </message>
+        <message>
+            <source>System and reserved</source>
+            <translation>সিস্টেম ও সংরক্ষিত</translation>
+        </message>
+        <message>
+            <source>What Wild OS needs to run: its settings and data, restore points, the swap file and reserved space</source>
+            <translation>Wild OS চলতে যা দরকার: এর সেটিংস ও ডেটা, রিস্টোর পয়েন্ট, সোয়াপ ফাইল ও সংরক্ষিত জায়গা</translation>
+        </message>
+        <message>
+            <source>Other</source>
+            <translation>অন্যান্য</translation>
+        </message>
+        <message>
+            <source>Files and folders that don't fit the other categories</source>
+            <translation>যেসব ফাইল ও ফোল্ডার অন্য বিভাগগুলোতে পড়ে না</translation>
+        </message>
+        <message>
+            <source>Wild OS and apps from packages</source>
+            <translation>Wild OS ও প্যাকেজ থেকে আসা অ্যাপ</translation>
+        </message>
+        <message>
+            <source>Flatpak apps</source>
+            <translation>Flatpak অ্যাপ</translation>
+        </message>
+        <message>
+            <source>Apps from the Store and the runtimes they share</source>
+            <translation>Store থেকে আসা অ্যাপ ও সেগুলোর শেয়ার করা রানটাইম</translation>
+        </message>
+        <message>
+            <source>Steam games</source>
+            <translation>Steam গেম</translation>
+        </message>
+        <message>
+            <source>Games in your Steam libraries on this drive</source>
+            <translation>এই ড্রাইভে আপনার Steam লাইব্রেরির গেম</translation>
+        </message>
+        <message>
+            <source>Windows mode</source>
+            <translation>Windows মোড</translation>
+        </message>
+        <message>
+            <source>The disk Windows runs from</source>
+            <translation>যে ডিস্ক থেকে Windows চলে</translation>
+        </message>
+        <message>
+            <source>System files</source>
+            <translation>সিস্টেম ফাইল</translation>
+        </message>
+        <message>
+            <source>Wild OS's settings and data outside your home folder</source>
+            <translation>আপনার হোম ফোল্ডারের বাইরে Wild OS-এর সেটিংস ও ডেটা</translation>
+        </message>
+        <message>
+            <source>Restore points</source>
+            <translation>রিস্টোর পয়েন্ট</translation>
+        </message>
+        <message>
+            <source>Copies of the system to go back to</source>
+            <translation>সিস্টেমের কপি, যেগুলোতে ফিরে যাওয়া যায়</translation>
+        </message>
+        <message>
+            <source>Measuring them needs an administrator, so their space is part of Other.</source>
+            <translation>এগুলো মাপতে অ্যাডমিনিস্ট্রেটর লাগে, তাই এদের জায়গা অন্যান্য-এর অংশ।</translation>
+        </message>
+        <message>
+            <source>Swap file</source>
+            <translation>সোয়াপ ফাইল</translation>
+        </message>
+        <message>
+            <source>Room for memory to move to when the RAM is full</source>
+            <translation>RAM ভরে গেলে মেমরি যেখানে সরে যেতে পারে</translation>
+        </message>
+        <message>
+            <source>Reserved space</source>
+            <translation>সংরক্ষিত জায়গা</translation>
+        </message>
+        <message>
+            <source>Kept free by the drive so the system can still start when it is full</source>
+            <translation>ড্রাইভ এটি খালি রাখে যাতে ড্রাইভ ভরে গেলেও সিস্টেম চালু হতে পারে</translation>
+        </message>
+        <message>
+            <source>Storage used on other drives</source>
+            <translation>অন্যান্য ড্রাইভে ব্যবহৃত স্টোরেজ</translation>
+        </message>
+        <message>
+            <source>%1 free of %2</source>
+            <translation>%2-এর মধ্যে %1 খালি</translation>
         </message>
     </context>
     <context>

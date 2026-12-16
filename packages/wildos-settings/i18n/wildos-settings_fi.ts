@@ -12098,10 +12098,6 @@
             <translation>Tallennustila</translation>
         </message>
         <message>
-            <source>Disk space and the Recycle Bin</source>
-            <translation>Levytila ja Roskakori</translation>
-        </message>
-        <message>
             <source>Free up space</source>
             <translation>Vapauta tilaa</translation>
         </message>
@@ -12728,6 +12724,10 @@
         <message>
             <source>This computer, your files and the Recycle Bin on the desktop</source>
             <translation>Tämä tietokone, tiedostosi ja Roskakori työpöydällä</translation>
+        </message>
+        <message>
+            <source>What is using space on each drive</source>
+            <translation>Mikä vie tilaa kullakin asemalla</translation>
         </message>
     </context>
     <context>
@@ -19603,15 +19603,216 @@
         </message>
     </context>
     <context>
-        <name>StoragePage</name>
+        <name>StorageCategories</name>
+        <message>
+            <source>Looking at what is using space</source>
+            <translation>Tarkistetaan, mikä vie tilaa</translation>
+        </message>
+        <message>
+            <source>Not counted</source>
+            <translation>Ei laskettu</translation>
+        </message>
+        <message>
+            <source>Show fewer categories</source>
+            <translation>Näytä vähemmän luokkia</translation>
+        </message>
+        <message>
+            <source>Show more categories</source>
+            <translation>Näytä lisää luokkia</translation>
+        </message>
+    </context>
+    <context>
+        <name>StorageCategoryView</name>
+        <message>
+            <source>Not counted</source>
+            <translation>Ei laskettu</translation>
+        </message>
+        <message>
+            <source>%1 of the %2 used on this drive</source>
+            <translation>%1 tällä asemalla käytetystä tilasta (%2)</translation>
+        </message>
+        <message>
+            <source>Open in Files</source>
+            <translation>Avaa Tiedostoissa</translation>
+        </message>
+        <message>
+            <source>Biggest folders and files that fit no other category</source>
+            <translation>Suurimmat kansiot ja tiedostot, jotka eivät kuulu muihin luokkiin</translation>
+        </message>
+        <message>
+            <source>Biggest folders and files</source>
+            <translation>Suurimmat kansiot ja tiedostot</translation>
+        </message>
+        <message>
+            <source>This folder is empty</source>
+            <translation>Tämä kansio on tyhjä</translation>
+        </message>
+        <message>
+            <source>Nothing here could be looked at</source>
+            <translation>Mitään tästä ei voitu tarkistaa</translation>
+        </message>
+        <message>
+            <source>Files Wild OS can't look into</source>
+            <translation>Tiedostot, joihin Wild OS ei näe</translation>
+        </message>
+        <message>
+            <source>System files only an administrator can read, restore points and other people's files</source>
+            <translation>Vain järjestelmänvalvojan luettavissa olevat järjestelmätiedostot, palautuspisteet ja muiden käyttäjien tiedostot</translation>
+        </message>
+        <message>
+            <source>Folders only an administrator can read</source>
+            <translation>Vain järjestelmänvalvojan luettavissa olevat kansiot</translation>
+        </message>
+        <message>
+            <source>Only its owner can open this folder, so it is not counted. Its space is part of Other.</source>
+            <translation>Vain omistaja voi avata tämän kansion, joten sitä ei lasketa. Sen viemä tila kuuluu luokkaan Muu.</translation>
+        </message>
+        <message>
+            <source>%1 packages, Wild OS itself included</source>
+            <translation>%1 pakettia, Wild OS mukaan lukien</translation>
+        </message>
+        <message>
+            <source>Installed apps</source>
+            <translation>Asennetut sovellukset</translation>
+        </message>
+        <message>
+            <source>Uninstall apps you no longer use</source>
+            <translation>Poista sovellukset, joita et enää käytä</translation>
+        </message>
+        <message>
+            <source>Biggest Flatpak apps</source>
+            <translation>Suurimmat Flatpak-sovellukset</translation>
+        </message>
+        <message>
+            <source>Steam games</source>
+            <translation>Steam-pelit</translation>
+        </message>
+        <message>
+            <source>Biggest packages</source>
+            <translation>Suurimmat paketit</translation>
+        </message>
+        <message>
+            <source>App caches</source>
+            <translation>Sovellusten välimuistit</translation>
+        </message>
+        <message>
+            <source>Files apps keep to start faster. They are made again when needed.</source>
+            <translation>Tiedostot, joiden avulla sovellukset käynnistyvät nopeammin. Ne luodaan uudelleen tarvittaessa.</translation>
+        </message>
+        <message>
+            <source>Recycle Bin</source>
+            <translation>Roskakori</translation>
+        </message>
+        <message>
+            <source>Files you have deleted. Removing them here is for good.</source>
+            <translation>Poistamasi tiedostot. Täällä poistaminen on lopullista.</translation>
+        </message>
+        <message>
+            <source>Update files already installed</source>
+            <translation>Jo asennetut päivitystiedostot</translation>
+        </message>
+        <message>
+            <source>Downloaded updates, old kernels and unused Flatpak runtimes. Needs an administrator's password.</source>
+            <translation>Ladatut päivitykset, vanhat ytimet ja käyttämättömät Flatpak-suoritusympäristöt. Vaatii järjestelmänvalvojan salasanan.</translation>
+        </message>
+        <message>
+            <source>%1 was removed</source>
+            <translation>%1 poistettiin</translation>
+        </message>
+        <message>
+            <source>Nothing was removed</source>
+            <translation>Mitään ei poistettu</translation>
+        </message>
+        <message>
+            <source>Files that open apps are using were left.</source>
+            <translation>Avoinna olevien sovellusten käyttämät tiedostot jätettiin.</translation>
+        </message>
+        <message>
+            <source>Measuring what can be removed</source>
+            <translation>Mitataan, mitä voidaan poistaa</translation>
+        </message>
+        <message>
+            <source>%1 can be removed</source>
+            <translation>%1 voidaan poistaa</translation>
+        </message>
+        <message>
+            <source>Removing files</source>
+            <translation>Poistetaan tiedostoja</translation>
+        </message>
+        <message>
+            <source>Remove files</source>
+            <translation>Poista tiedostot</translation>
+        </message>
+        <message>
+            <source>Looked after automatically</source>
+            <translation>Hoidetaan automaattisesti</translation>
+        </message>
+        <message>
+            <source>Temporary folders</source>
+            <translation>Väliaikaiset kansiot</translation>
+        </message>
+        <message>
+            <source>Emptied when you restart, or after 30 days</source>
+            <translation>Tyhjennetään uudelleenkäynnistyksessä tai 30 päivän kuluttua</translation>
+        </message>
+        <message>
+            <source>System logs</source>
+            <translation>Järjestelmälokit</translation>
+        </message>
+        <message>
+            <source>Kept under a size limit, the oldest removed first</source>
+            <translation>Pidetään kokorajan alla, vanhimmat poistetaan ensin</translation>
+        </message>
+        <message>
+            <source>More ways to free up space</source>
+            <translation>Lisää tapoja vapauttaa tilaa</translation>
+        </message>
+        <message>
+            <source>Old restore points, leftovers from removed apps and large downloads</source>
+            <translation>Vanhat palautuspisteet, poistettujen sovellusten jäänteet ja suuret lataukset</translation>
+        </message>
+        <message>
+            <source>Remove %1?</source>
+            <translation>Poistetaanko %1?</translation>
+        </message>
+        <message>
+            <source>These files are removed for good. Your documents, pictures and settings are not touched.</source>
+            <translation>Nämä tiedostot poistetaan lopullisesti. Asiakirjoihisi, kuviisi ja asetuksiisi ei kosketa.</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Peruuta</translation>
+        </message>
+        <message>
+            <source>Other users</source>
+            <translation>Muut käyttäjät</translation>
+        </message>
+        <message>
+            <source>Add or remove people who use this PC</source>
+            <translation>Lisää tai poista tämän tietokoneen käyttäjiä</translation>
+        </message>
+        <message>
+            <source>Free up space</source>
+            <translation>Vapauta tilaa</translation>
+        </message>
+        <message>
+            <source>Old restore points and update files can be cleared</source>
+            <translation>Vanhat palautuspisteet ja päivitystiedostot voidaan tyhjentää</translation>
+        </message>
+    </context>
+    <context>
+        <name>StorageDriveCard</name>
         <message>
             <source>%1 used of %2</source>
-            <translation>%1 käytössä, yhteensä %2</translation>
+            <translation>%1 käytössä, %2 yhteensä</translation>
         </message>
         <message>
             <source>%1 free</source>
             <translation>%1 vapaana</translation>
         </message>
+    </context>
+    <context>
+        <name>StoragePage</name>
         <message>
             <source>Free up space</source>
             <translation>Vapauta tilaa</translation>
@@ -19633,12 +19834,164 @@
             <translation>Alusta asemia ja muuta osioita</translation>
         </message>
         <message>
-            <source>See what is taking up space</source>
-            <translation>Katso, mikä vie tilaa</translation>
+            <source>Apps and features</source>
+            <translation>Sovellukset ja ominaisuudet</translation>
         </message>
         <message>
-            <source>Open your Home folder in Files</source>
-            <translation>Avaa Kotikansio Tiedostoissa</translation>
+            <source>Wild OS and the apps installed with it, Flatpak apps, games and Windows mode</source>
+            <translation>Wild OS ja sen mukana asennetut sovellukset, Flatpak-sovellukset, pelit ja Windows-tila</translation>
+        </message>
+        <message>
+            <source>Temporary files</source>
+            <translation>Väliaikaiset tiedostot</translation>
+        </message>
+        <message>
+            <source>Files apps and updates leave behind, and the Recycle Bin</source>
+            <translation>Sovellusten ja päivitysten jälkeensä jättämät tiedostot sekä roskakori</translation>
+        </message>
+        <message>
+            <source>Documents</source>
+            <translation>Asiakirjat</translation>
+        </message>
+        <message>
+            <source>Your Documents folder</source>
+            <translation>Asiakirjat-kansiosi</translation>
+        </message>
+        <message>
+            <source>Pictures</source>
+            <translation>Kuvat</translation>
+        </message>
+        <message>
+            <source>Your Pictures folder</source>
+            <translation>Kuvat-kansiosi</translation>
+        </message>
+        <message>
+            <source>Videos</source>
+            <translation>Videot</translation>
+        </message>
+        <message>
+            <source>Your Videos folder</source>
+            <translation>Videot-kansiosi</translation>
+        </message>
+        <message>
+            <source>Music</source>
+            <translation>Musiikki</translation>
+        </message>
+        <message>
+            <source>Your Music folder</source>
+            <translation>Musiikki-kansiosi</translation>
+        </message>
+        <message>
+            <source>Downloads</source>
+            <translation>Lataukset</translation>
+        </message>
+        <message>
+            <source>Your Downloads folder</source>
+            <translation>Lataukset-kansiosi</translation>
+        </message>
+        <message>
+            <source>Desktop</source>
+            <translation>Työpöytä</translation>
+        </message>
+        <message>
+            <source>Files on your desktop</source>
+            <translation>Työpöydälläsi olevat tiedostot</translation>
+        </message>
+        <message>
+            <source>Other people</source>
+            <translation>Muut henkilöt</translation>
+        </message>
+        <message>
+            <source>The home folders of other people who use this PC</source>
+            <translation>Muiden tämän tietokoneen käyttäjien kotikansiot</translation>
+        </message>
+        <message>
+            <source>System and reserved</source>
+            <translation>Järjestelmä ja varattu</translation>
+        </message>
+        <message>
+            <source>What Wild OS needs to run: its settings and data, restore points, the swap file and reserved space</source>
+            <translation>Mitä Wild OS tarvitsee toimiakseen: sen asetukset ja tiedot, palautuspisteet, sivutustiedosto ja varattu tila</translation>
+        </message>
+        <message>
+            <source>Other</source>
+            <translation>Muu</translation>
+        </message>
+        <message>
+            <source>Files and folders that don't fit the other categories</source>
+            <translation>Tiedostot ja kansiot, jotka eivät sovi muihin luokkiin</translation>
+        </message>
+        <message>
+            <source>Wild OS and apps from packages</source>
+            <translation>Wild OS ja paketeista asennetut sovellukset</translation>
+        </message>
+        <message>
+            <source>Flatpak apps</source>
+            <translation>Flatpak-sovellukset</translation>
+        </message>
+        <message>
+            <source>Apps from the Store and the runtimes they share</source>
+            <translation>Storen sovellukset ja niiden jakamat suoritusympäristöt</translation>
+        </message>
+        <message>
+            <source>Steam games</source>
+            <translation>Steam-pelit</translation>
+        </message>
+        <message>
+            <source>Games in your Steam libraries on this drive</source>
+            <translation>Tämän aseman Steam-kirjastoissa olevat pelit</translation>
+        </message>
+        <message>
+            <source>Windows mode</source>
+            <translation>Windows-tila</translation>
+        </message>
+        <message>
+            <source>The disk Windows runs from</source>
+            <translation>Levy, jolta Windows toimii</translation>
+        </message>
+        <message>
+            <source>System files</source>
+            <translation>Järjestelmätiedostot</translation>
+        </message>
+        <message>
+            <source>Wild OS's settings and data outside your home folder</source>
+            <translation>Wild OS:n asetukset ja tiedot kotikansiosi ulkopuolella</translation>
+        </message>
+        <message>
+            <source>Restore points</source>
+            <translation>Palautuspisteet</translation>
+        </message>
+        <message>
+            <source>Copies of the system to go back to</source>
+            <translation>Järjestelmän kopiot, joihin voi palata</translation>
+        </message>
+        <message>
+            <source>Measuring them needs an administrator, so their space is part of Other.</source>
+            <translation>Niiden mittaaminen vaatii järjestelmänvalvojan, joten niiden viemä tila kuuluu luokkaan Muu.</translation>
+        </message>
+        <message>
+            <source>Swap file</source>
+            <translation>Sivutustiedosto</translation>
+        </message>
+        <message>
+            <source>Room for memory to move to when the RAM is full</source>
+            <translation>Tila, johon muistia siirretään, kun RAM on täynnä</translation>
+        </message>
+        <message>
+            <source>Reserved space</source>
+            <translation>Varattu tila</translation>
+        </message>
+        <message>
+            <source>Kept free by the drive so the system can still start when it is full</source>
+            <translation>Aseman vapaana pitämä tila, jotta järjestelmä käynnistyy vielä, kun asema on täynnä</translation>
+        </message>
+        <message>
+            <source>Storage used on other drives</source>
+            <translation>Muilla asemilla käytetty tallennustila</translation>
+        </message>
+        <message>
+            <source>%1 free of %2</source>
+            <translation>%1 vapaana, %2 yhteensä</translation>
         </message>
     </context>
     <context>

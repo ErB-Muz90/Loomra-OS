@@ -106,6 +106,8 @@ qt_add_qml_module(wildos-settings
         src/phonelink.cpp src/phonelink.h
         src/mirror.cpp src/mirror.h
         src/freespace.cpp src/freespace.h
+        src/storagescan.cpp src/storagescan.h
+        src/storageusage.cpp src/storageusage.h
         src/savememory.cpp src/savememory.h
         src/firewall.cpp src/firewall.h
         src/advanced.cpp src/advanced.h
@@ -141,6 +143,18 @@ target_link_libraries(wildos-settings PRIVATE
     PolkitQt6-1::Agent PolkitQt6-1::Core
     util
 )
+
+# The Storage page's scanner against a tree made by the test:
+# cmake -DWILDOS_SETTINGS_TESTS=ON, then ctest.
+option(WILDOS_SETTINGS_TESTS "Build the unit tests" OFF)
+if(WILDOS_SETTINGS_TESTS)
+    find_package(Qt6 REQUIRED COMPONENTS Test)
+    enable_testing()
+    qt_add_executable(storagescan-test tests/storagescan_test.cpp src/storagescan.cpp)
+    target_include_directories(storagescan-test PRIVATE ${CMAKE_CURRENT_SOURCE_DIR}/src)
+    target_link_libraries(storagescan-test PRIVATE Qt6::Core Qt6::Test)
+    add_test(NAME storagescan COMMAND storagescan-test)
+endif()
 
 install(TARGETS wildos-settings RUNTIME DESTINATION ${CMAKE_INSTALL_BINDIR})
 install(FILES data/org.wildos.settings.desktop DESTINATION ${CMAKE_INSTALL_DATADIR}/applications)

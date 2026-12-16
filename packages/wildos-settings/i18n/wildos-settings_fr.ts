@@ -12098,10 +12098,6 @@
             <translation>Stockage</translation>
         </message>
         <message>
-            <source>Disk space and the Recycle Bin</source>
-            <translation>Espace disque et Corbeille</translation>
-        </message>
-        <message>
             <source>Free up space</source>
             <translation>Libérer de l'espace</translation>
         </message>
@@ -12728,6 +12724,10 @@
         <message>
             <source>This computer, your files and the Recycle Bin on the desktop</source>
             <translation>Ce PC, vos fichiers et la Corbeille sur le Bureau</translation>
+        </message>
+        <message>
+            <source>What is using space on each drive</source>
+            <translation>Ce qui occupe de l'espace sur chaque lecteur</translation>
         </message>
     </context>
     <context>
@@ -19603,7 +19603,205 @@
         </message>
     </context>
     <context>
-        <name>StoragePage</name>
+        <name>StorageCategories</name>
+        <message>
+            <source>Looking at what is using space</source>
+            <translation>Analyse de ce qui occupe de l'espace</translation>
+        </message>
+        <message>
+            <source>Not counted</source>
+            <translation>Non comptabilisé</translation>
+        </message>
+        <message>
+            <source>Show fewer categories</source>
+            <translation>Afficher moins de catégories</translation>
+        </message>
+        <message>
+            <source>Show more categories</source>
+            <translation>Afficher plus de catégories</translation>
+        </message>
+    </context>
+    <context>
+        <name>StorageCategoryView</name>
+        <message>
+            <source>Not counted</source>
+            <translation>Non comptabilisé</translation>
+        </message>
+        <message>
+            <source>%1 of the %2 used on this drive</source>
+            <translation>%1 sur les %2 utilisés sur ce lecteur</translation>
+        </message>
+        <message>
+            <source>Open in Files</source>
+            <translation>Ouvrir dans Fichiers</translation>
+        </message>
+        <message>
+            <source>Biggest folders and files that fit no other category</source>
+            <translation>Les plus gros dossiers et fichiers qui n'entrent dans aucune autre catégorie</translation>
+        </message>
+        <message>
+            <source>Biggest folders and files</source>
+            <translation>Les plus gros dossiers et fichiers</translation>
+        </message>
+        <message>
+            <source>This folder is empty</source>
+            <translation>Ce dossier est vide</translation>
+        </message>
+        <message>
+            <source>Nothing here could be looked at</source>
+            <translation>Rien ici n'a pu être analysé</translation>
+        </message>
+        <message>
+            <source>Files Wild OS can't look into</source>
+            <translation>Fichiers que Wild OS ne peut pas analyser</translation>
+        </message>
+        <message>
+            <source>System files only an administrator can read, restore points and other people's files</source>
+            <translation>Fichiers système lisibles uniquement par un administrateur, points de restauration et fichiers des autres personnes</translation>
+        </message>
+        <message>
+            <source>Folders only an administrator can read</source>
+            <translation>Dossiers lisibles uniquement par un administrateur</translation>
+        </message>
+        <message>
+            <source>Only its owner can open this folder, so it is not counted. Its space is part of Other.</source>
+            <translation>Seul son propriétaire peut ouvrir ce dossier, il n'est donc pas comptabilisé. Son espace fait partie de Autre.</translation>
+        </message>
+        <message>
+            <source>%1 packages, Wild OS itself included</source>
+            <translation>%1 paquets, Wild OS compris</translation>
+        </message>
+        <message>
+            <source>Installed apps</source>
+            <translation>Applications installées</translation>
+        </message>
+        <message>
+            <source>Uninstall apps you no longer use</source>
+            <translation>Désinstallez les applications que vous n'utilisez plus</translation>
+        </message>
+        <message>
+            <source>Biggest Flatpak apps</source>
+            <translation>Les plus grosses applications Flatpak</translation>
+        </message>
+        <message>
+            <source>Steam games</source>
+            <translation>Jeux Steam</translation>
+        </message>
+        <message>
+            <source>Biggest packages</source>
+            <translation>Les plus gros paquets</translation>
+        </message>
+        <message>
+            <source>App caches</source>
+            <translation>Caches des applications</translation>
+        </message>
+        <message>
+            <source>Files apps keep to start faster. They are made again when needed.</source>
+            <translation>Fichiers que les applications conservent pour démarrer plus vite. Ils sont recréés au besoin.</translation>
+        </message>
+        <message>
+            <source>Recycle Bin</source>
+            <translation>Corbeille</translation>
+        </message>
+        <message>
+            <source>Files you have deleted. Removing them here is for good.</source>
+            <translation>Fichiers que vous avez supprimés. Les supprimer ici est définitif.</translation>
+        </message>
+        <message>
+            <source>Update files already installed</source>
+            <translation>Fichiers de mises à jour déjà installées</translation>
+        </message>
+        <message>
+            <source>Downloaded updates, old kernels and unused Flatpak runtimes. Needs an administrator's password.</source>
+            <translation>Mises à jour téléchargées, anciens noyaux et runtimes Flatpak inutilisés. Nécessite le mot de passe d'un administrateur.</translation>
+        </message>
+        <message>
+            <source>%1 was removed</source>
+            <translation>%1 supprimé</translation>
+        </message>
+        <message>
+            <source>Nothing was removed</source>
+            <translation>Rien n'a été supprimé</translation>
+        </message>
+        <message>
+            <source>Files that open apps are using were left.</source>
+            <translation>Les fichiers utilisés par des applications ouvertes ont été conservés.</translation>
+        </message>
+        <message>
+            <source>Measuring what can be removed</source>
+            <translation>Mesure de ce qui peut être supprimé</translation>
+        </message>
+        <message>
+            <source>%1 can be removed</source>
+            <translation>%1 peuvent être supprimés</translation>
+        </message>
+        <message>
+            <source>Removing files</source>
+            <translation>Suppression des fichiers</translation>
+        </message>
+        <message>
+            <source>Remove files</source>
+            <translation>Supprimer les fichiers</translation>
+        </message>
+        <message>
+            <source>Looked after automatically</source>
+            <translation>Géré automatiquement</translation>
+        </message>
+        <message>
+            <source>Temporary folders</source>
+            <translation>Dossiers temporaires</translation>
+        </message>
+        <message>
+            <source>Emptied when you restart, or after 30 days</source>
+            <translation>Vidés au redémarrage ou après 30 jours</translation>
+        </message>
+        <message>
+            <source>System logs</source>
+            <translation>Journaux système</translation>
+        </message>
+        <message>
+            <source>Kept under a size limit, the oldest removed first</source>
+            <translation>Limités en taille, les plus anciens sont supprimés en premier</translation>
+        </message>
+        <message>
+            <source>More ways to free up space</source>
+            <translation>Plus de façons de libérer de l'espace</translation>
+        </message>
+        <message>
+            <source>Old restore points, leftovers from removed apps and large downloads</source>
+            <translation>Anciens points de restauration, restes d'applications supprimées et téléchargements volumineux</translation>
+        </message>
+        <message>
+            <source>Remove %1?</source>
+            <translation>Supprimer %1 ?</translation>
+        </message>
+        <message>
+            <source>These files are removed for good. Your documents, pictures and settings are not touched.</source>
+            <translation>Ces fichiers seront définitivement supprimés. Vos documents, images et paramètres ne sont pas touchés.</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Annuler</translation>
+        </message>
+        <message>
+            <source>Other users</source>
+            <translation>Autres utilisateurs</translation>
+        </message>
+        <message>
+            <source>Add or remove people who use this PC</source>
+            <translation>Ajouter ou supprimer des personnes qui utilisent ce PC</translation>
+        </message>
+        <message>
+            <source>Free up space</source>
+            <translation>Libérer de l'espace</translation>
+        </message>
+        <message>
+            <source>Old restore points and update files can be cleared</source>
+            <translation>Les anciens points de restauration et fichiers de mise à jour peuvent être effacés</translation>
+        </message>
+    </context>
+    <context>
+        <name>StorageDriveCard</name>
         <message>
             <source>%1 used of %2</source>
             <translation>%1 utilisés sur %2</translation>
@@ -19612,6 +19810,9 @@
             <source>%1 free</source>
             <translation>%1 libres</translation>
         </message>
+    </context>
+    <context>
+        <name>StoragePage</name>
         <message>
             <source>Free up space</source>
             <translation>Libérer de l'espace</translation>
@@ -19633,12 +19834,164 @@
             <translation>Formater des lecteurs et modifier des partitions</translation>
         </message>
         <message>
-            <source>See what is taking up space</source>
-            <translation>Voir ce qui occupe de l'espace</translation>
+            <source>Apps and features</source>
+            <translation>Applications et fonctionnalités</translation>
         </message>
         <message>
-            <source>Open your Home folder in Files</source>
-            <translation>Ouvrir votre Dossier personnel dans Fichiers</translation>
+            <source>Wild OS and the apps installed with it, Flatpak apps, games and Windows mode</source>
+            <translation>Wild OS et les applications installées avec, applications Flatpak, jeux et mode Windows</translation>
+        </message>
+        <message>
+            <source>Temporary files</source>
+            <translation>Fichiers temporaires</translation>
+        </message>
+        <message>
+            <source>Files apps and updates leave behind, and the Recycle Bin</source>
+            <translation>Fichiers laissés par les applications et les mises à jour, et la Corbeille</translation>
+        </message>
+        <message>
+            <source>Documents</source>
+            <translation>Documents</translation>
+        </message>
+        <message>
+            <source>Your Documents folder</source>
+            <translation>Votre dossier Documents</translation>
+        </message>
+        <message>
+            <source>Pictures</source>
+            <translation>Images</translation>
+        </message>
+        <message>
+            <source>Your Pictures folder</source>
+            <translation>Votre dossier Images</translation>
+        </message>
+        <message>
+            <source>Videos</source>
+            <translation>Vidéos</translation>
+        </message>
+        <message>
+            <source>Your Videos folder</source>
+            <translation>Votre dossier Vidéos</translation>
+        </message>
+        <message>
+            <source>Music</source>
+            <translation>Musique</translation>
+        </message>
+        <message>
+            <source>Your Music folder</source>
+            <translation>Votre dossier Musique</translation>
+        </message>
+        <message>
+            <source>Downloads</source>
+            <translation>Téléchargements</translation>
+        </message>
+        <message>
+            <source>Your Downloads folder</source>
+            <translation>Votre dossier Téléchargements</translation>
+        </message>
+        <message>
+            <source>Desktop</source>
+            <translation>Bureau</translation>
+        </message>
+        <message>
+            <source>Files on your desktop</source>
+            <translation>Fichiers sur votre bureau</translation>
+        </message>
+        <message>
+            <source>Other people</source>
+            <translation>Autres personnes</translation>
+        </message>
+        <message>
+            <source>The home folders of other people who use this PC</source>
+            <translation>Les dossiers personnels des autres personnes qui utilisent ce PC</translation>
+        </message>
+        <message>
+            <source>System and reserved</source>
+            <translation>Système et réservé</translation>
+        </message>
+        <message>
+            <source>What Wild OS needs to run: its settings and data, restore points, the swap file and reserved space</source>
+            <translation>Ce dont Wild OS a besoin pour fonctionner : ses paramètres et données, les points de restauration, le fichier d'échange et l'espace réservé</translation>
+        </message>
+        <message>
+            <source>Other</source>
+            <translation>Autre</translation>
+        </message>
+        <message>
+            <source>Files and folders that don't fit the other categories</source>
+            <translation>Fichiers et dossiers qui n'entrent pas dans les autres catégories</translation>
+        </message>
+        <message>
+            <source>Wild OS and apps from packages</source>
+            <translation>Wild OS et les applications issues de paquets</translation>
+        </message>
+        <message>
+            <source>Flatpak apps</source>
+            <translation>Applications Flatpak</translation>
+        </message>
+        <message>
+            <source>Apps from the Store and the runtimes they share</source>
+            <translation>Applications du Store et les runtimes qu'elles partagent</translation>
+        </message>
+        <message>
+            <source>Steam games</source>
+            <translation>Jeux Steam</translation>
+        </message>
+        <message>
+            <source>Games in your Steam libraries on this drive</source>
+            <translation>Jeux de vos bibliothèques Steam sur ce lecteur</translation>
+        </message>
+        <message>
+            <source>Windows mode</source>
+            <translation>Mode Windows</translation>
+        </message>
+        <message>
+            <source>The disk Windows runs from</source>
+            <translation>Le disque à partir duquel Windows s'exécute</translation>
+        </message>
+        <message>
+            <source>System files</source>
+            <translation>Fichiers système</translation>
+        </message>
+        <message>
+            <source>Wild OS's settings and data outside your home folder</source>
+            <translation>Paramètres et données de Wild OS en dehors de votre dossier personnel</translation>
+        </message>
+        <message>
+            <source>Restore points</source>
+            <translation>Points de restauration</translation>
+        </message>
+        <message>
+            <source>Copies of the system to go back to</source>
+            <translation>Copies du système auxquelles revenir</translation>
+        </message>
+        <message>
+            <source>Measuring them needs an administrator, so their space is part of Other.</source>
+            <translation>Leur mesure nécessite un administrateur, leur espace fait donc partie de Autre.</translation>
+        </message>
+        <message>
+            <source>Swap file</source>
+            <translation>Fichier d'échange</translation>
+        </message>
+        <message>
+            <source>Room for memory to move to when the RAM is full</source>
+            <translation>Espace où la mémoire peut être déplacée quand la RAM est pleine</translation>
+        </message>
+        <message>
+            <source>Reserved space</source>
+            <translation>Espace réservé</translation>
+        </message>
+        <message>
+            <source>Kept free by the drive so the system can still start when it is full</source>
+            <translation>Gardé libre par le lecteur pour que le système puisse encore démarrer quand il est plein</translation>
+        </message>
+        <message>
+            <source>Storage used on other drives</source>
+            <translation>Stockage utilisé sur d'autres lecteurs</translation>
+        </message>
+        <message>
+            <source>%1 free of %2</source>
+            <translation>%1 libres sur %2</translation>
         </message>
     </context>
     <context>

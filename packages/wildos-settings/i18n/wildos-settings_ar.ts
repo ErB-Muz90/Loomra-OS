@@ -12130,10 +12130,6 @@
             <translation>التخزين</translation>
         </message>
         <message>
-            <source>Disk space and the Recycle Bin</source>
-            <translation>مساحة القرص وسلة المحذوفات</translation>
-        </message>
-        <message>
             <source>Free up space</source>
             <translation>تحرير مساحة</translation>
         </message>
@@ -12760,6 +12756,10 @@
         <message>
             <source>This computer, your files and the Recycle Bin on the desktop</source>
             <translation>هذا الكمبيوتر وملفاتك وسلة المحذوفات على سطح المكتب</translation>
+        </message>
+        <message>
+            <source>What is using space on each drive</source>
+            <translation>ما الذي يستخدم المساحة على كل محرك أقراص</translation>
         </message>
     </context>
     <context>
@@ -19655,7 +19655,205 @@
         </message>
     </context>
     <context>
-        <name>StoragePage</name>
+        <name>StorageCategories</name>
+        <message>
+            <source>Looking at what is using space</source>
+            <translation>جارٍ التحقق مما يستخدم المساحة</translation>
+        </message>
+        <message>
+            <source>Not counted</source>
+            <translation>غير محسوب</translation>
+        </message>
+        <message>
+            <source>Show fewer categories</source>
+            <translation>إظهار فئات أقل</translation>
+        </message>
+        <message>
+            <source>Show more categories</source>
+            <translation>إظهار المزيد من الفئات</translation>
+        </message>
+    </context>
+    <context>
+        <name>StorageCategoryView</name>
+        <message>
+            <source>Not counted</source>
+            <translation>غير محسوب</translation>
+        </message>
+        <message>
+            <source>%1 of the %2 used on this drive</source>
+            <translation>%1 من أصل %2 مستخدمة على محرك الأقراص هذا</translation>
+        </message>
+        <message>
+            <source>Open in Files</source>
+            <translation>فتح في الملفات</translation>
+        </message>
+        <message>
+            <source>Biggest folders and files that fit no other category</source>
+            <translation>أكبر المجلدات والملفات التي لا تنتمي إلى أي فئة أخرى</translation>
+        </message>
+        <message>
+            <source>Biggest folders and files</source>
+            <translation>أكبر المجلدات والملفات</translation>
+        </message>
+        <message>
+            <source>This folder is empty</source>
+            <translation>هذا المجلد فارغ</translation>
+        </message>
+        <message>
+            <source>Nothing here could be looked at</source>
+            <translation>تعذّر فحص أي شيء هنا</translation>
+        </message>
+        <message>
+            <source>Files Wild OS can't look into</source>
+            <translation>ملفات لا يستطيع Wild OS فحصها</translation>
+        </message>
+        <message>
+            <source>System files only an administrator can read, restore points and other people's files</source>
+            <translation>ملفات نظام لا يقرؤها إلا المسؤول، ونقاط الاستعادة، وملفات الأشخاص الآخرين</translation>
+        </message>
+        <message>
+            <source>Folders only an administrator can read</source>
+            <translation>مجلدات لا يقرؤها إلا المسؤول</translation>
+        </message>
+        <message>
+            <source>Only its owner can open this folder, so it is not counted. Its space is part of Other.</source>
+            <translation>لا يستطيع فتح هذا المجلد إلا مالكه، لذا لا يتم حسابه. مساحته جزء من «أخرى».</translation>
+        </message>
+        <message>
+            <source>%1 packages, Wild OS itself included</source>
+            <translation>%1 من الحزم، بما فيها Wild OS نفسه</translation>
+        </message>
+        <message>
+            <source>Installed apps</source>
+            <translation>التطبيقات المثبّتة</translation>
+        </message>
+        <message>
+            <source>Uninstall apps you no longer use</source>
+            <translation>ألغِ تثبيت التطبيقات التي لم تعد تستخدمها</translation>
+        </message>
+        <message>
+            <source>Biggest Flatpak apps</source>
+            <translation>أكبر تطبيقات Flatpak</translation>
+        </message>
+        <message>
+            <source>Steam games</source>
+            <translation>ألعاب Steam</translation>
+        </message>
+        <message>
+            <source>Biggest packages</source>
+            <translation>أكبر الحزم</translation>
+        </message>
+        <message>
+            <source>App caches</source>
+            <translation>ذاكرات التخزين المؤقت للتطبيقات</translation>
+        </message>
+        <message>
+            <source>Files apps keep to start faster. They are made again when needed.</source>
+            <translation>ملفات تحتفظ بها التطبيقات لتبدأ بشكل أسرع. يُعاد إنشاؤها عند الحاجة.</translation>
+        </message>
+        <message>
+            <source>Recycle Bin</source>
+            <translation>سلة المحذوفات</translation>
+        </message>
+        <message>
+            <source>Files you have deleted. Removing them here is for good.</source>
+            <translation>ملفات حذفتها. إزالتها من هنا نهائية.</translation>
+        </message>
+        <message>
+            <source>Update files already installed</source>
+            <translation>ملفات التحديث المثبّتة بالفعل</translation>
+        </message>
+        <message>
+            <source>Downloaded updates, old kernels and unused Flatpak runtimes. Needs an administrator's password.</source>
+            <translation>التحديثات التي تم تنزيلها والأنوية القديمة وبيئات تشغيل Flatpak غير المستخدمة. يتطلب كلمة مرور المسؤول.</translation>
+        </message>
+        <message>
+            <source>%1 was removed</source>
+            <translation>تمت إزالة %1</translation>
+        </message>
+        <message>
+            <source>Nothing was removed</source>
+            <translation>لم تتم إزالة أي شيء</translation>
+        </message>
+        <message>
+            <source>Files that open apps are using were left.</source>
+            <translation>تم ترك الملفات التي تستخدمها التطبيقات المفتوحة.</translation>
+        </message>
+        <message>
+            <source>Measuring what can be removed</source>
+            <translation>جارٍ حساب ما يمكن إزالته</translation>
+        </message>
+        <message>
+            <source>%1 can be removed</source>
+            <translation>يمكن إزالة %1</translation>
+        </message>
+        <message>
+            <source>Removing files</source>
+            <translation>جارٍ إزالة الملفات</translation>
+        </message>
+        <message>
+            <source>Remove files</source>
+            <translation>إزالة الملفات</translation>
+        </message>
+        <message>
+            <source>Looked after automatically</source>
+            <translation>تتم إدارتها تلقائيًا</translation>
+        </message>
+        <message>
+            <source>Temporary folders</source>
+            <translation>المجلدات المؤقتة</translation>
+        </message>
+        <message>
+            <source>Emptied when you restart, or after 30 days</source>
+            <translation>تُفرَّغ عند إعادة التشغيل أو بعد 30 يومًا</translation>
+        </message>
+        <message>
+            <source>System logs</source>
+            <translation>سجلات النظام</translation>
+        </message>
+        <message>
+            <source>Kept under a size limit, the oldest removed first</source>
+            <translation>تبقى ضمن حد للحجم، وتُزال الأقدم أولًا</translation>
+        </message>
+        <message>
+            <source>More ways to free up space</source>
+            <translation>مزيد من الطرق لتحرير المساحة</translation>
+        </message>
+        <message>
+            <source>Old restore points, leftovers from removed apps and large downloads</source>
+            <translation>نقاط الاستعادة القديمة، وبقايا التطبيقات المُزالة، والتنزيلات الكبيرة</translation>
+        </message>
+        <message>
+            <source>Remove %1?</source>
+            <translation>هل تريد إزالة %1؟</translation>
+        </message>
+        <message>
+            <source>These files are removed for good. Your documents, pictures and settings are not touched.</source>
+            <translation>تُزال هذه الملفات نهائيًا. لن تُمس مستنداتك وصورك وإعداداتك.</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>إلغاء الأمر</translation>
+        </message>
+        <message>
+            <source>Other users</source>
+            <translation>مستخدمون آخرون</translation>
+        </message>
+        <message>
+            <source>Add or remove people who use this PC</source>
+            <translation>إضافة أشخاص يستخدمون هذا الكمبيوتر أو إزالتهم</translation>
+        </message>
+        <message>
+            <source>Free up space</source>
+            <translation>تحرير مساحة</translation>
+        </message>
+        <message>
+            <source>Old restore points and update files can be cleared</source>
+            <translation>يمكن مسح نقاط الاستعادة القديمة وملفات التحديث</translation>
+        </message>
+    </context>
+    <context>
+        <name>StorageDriveCard</name>
         <message>
             <source>%1 used of %2</source>
             <translation>%1 مستخدمة من %2</translation>
@@ -19664,6 +19862,9 @@
             <source>%1 free</source>
             <translation>%1 متاحة</translation>
         </message>
+    </context>
+    <context>
+        <name>StoragePage</name>
         <message>
             <source>Free up space</source>
             <translation>تحرير مساحة</translation>
@@ -19685,12 +19886,164 @@
             <translation>تهيئة محركات الأقراص وتغيير الأقسام</translation>
         </message>
         <message>
-            <source>See what is taking up space</source>
-            <translation>عرض ما يشغل المساحة</translation>
+            <source>Apps and features</source>
+            <translation>التطبيقات والميزات</translation>
         </message>
         <message>
-            <source>Open your Home folder in Files</source>
-            <translation>فتح مجلدك الشخصي في الملفات</translation>
+            <source>Wild OS and the apps installed with it, Flatpak apps, games and Windows mode</source>
+            <translation>Wild OS والتطبيقات المثبّتة معه، وتطبيقات Flatpak، والألعاب، ووضع Windows</translation>
+        </message>
+        <message>
+            <source>Temporary files</source>
+            <translation>الملفات المؤقتة</translation>
+        </message>
+        <message>
+            <source>Files apps and updates leave behind, and the Recycle Bin</source>
+            <translation>الملفات التي تتركها التطبيقات والتحديثات، وسلة المحذوفات</translation>
+        </message>
+        <message>
+            <source>Documents</source>
+            <translation>المستندات</translation>
+        </message>
+        <message>
+            <source>Your Documents folder</source>
+            <translation>مجلد المستندات</translation>
+        </message>
+        <message>
+            <source>Pictures</source>
+            <translation>الصور</translation>
+        </message>
+        <message>
+            <source>Your Pictures folder</source>
+            <translation>مجلد الصور</translation>
+        </message>
+        <message>
+            <source>Videos</source>
+            <translation>مقاطع الفيديو</translation>
+        </message>
+        <message>
+            <source>Your Videos folder</source>
+            <translation>مجلد مقاطع الفيديو</translation>
+        </message>
+        <message>
+            <source>Music</source>
+            <translation>الموسيقى</translation>
+        </message>
+        <message>
+            <source>Your Music folder</source>
+            <translation>مجلد الموسيقى</translation>
+        </message>
+        <message>
+            <source>Downloads</source>
+            <translation>التنزيلات</translation>
+        </message>
+        <message>
+            <source>Your Downloads folder</source>
+            <translation>مجلد التنزيلات</translation>
+        </message>
+        <message>
+            <source>Desktop</source>
+            <translation>سطح المكتب</translation>
+        </message>
+        <message>
+            <source>Files on your desktop</source>
+            <translation>الملفات الموجودة على سطح المكتب</translation>
+        </message>
+        <message>
+            <source>Other people</source>
+            <translation>أشخاص آخرون</translation>
+        </message>
+        <message>
+            <source>The home folders of other people who use this PC</source>
+            <translation>المجلدات الشخصية للأشخاص الآخرين الذين يستخدمون هذا الكمبيوتر</translation>
+        </message>
+        <message>
+            <source>System and reserved</source>
+            <translation>النظام والمحجوز</translation>
+        </message>
+        <message>
+            <source>What Wild OS needs to run: its settings and data, restore points, the swap file and reserved space</source>
+            <translation>ما يحتاجه Wild OS ليعمل: إعداداته وبياناته، ونقاط الاستعادة، وملف التبديل، والمساحة المحجوزة</translation>
+        </message>
+        <message>
+            <source>Other</source>
+            <translation>أخرى</translation>
+        </message>
+        <message>
+            <source>Files and folders that don't fit the other categories</source>
+            <translation>الملفات والمجلدات التي لا تنتمي إلى الفئات الأخرى</translation>
+        </message>
+        <message>
+            <source>Wild OS and apps from packages</source>
+            <translation>Wild OS والتطبيقات من الحزم</translation>
+        </message>
+        <message>
+            <source>Flatpak apps</source>
+            <translation>تطبيقات Flatpak</translation>
+        </message>
+        <message>
+            <source>Apps from the Store and the runtimes they share</source>
+            <translation>التطبيقات من Store وبيئات التشغيل التي تتشاركها</translation>
+        </message>
+        <message>
+            <source>Steam games</source>
+            <translation>ألعاب Steam</translation>
+        </message>
+        <message>
+            <source>Games in your Steam libraries on this drive</source>
+            <translation>الألعاب في مكتبات Steam على محرك الأقراص هذا</translation>
+        </message>
+        <message>
+            <source>Windows mode</source>
+            <translation>وضع Windows</translation>
+        </message>
+        <message>
+            <source>The disk Windows runs from</source>
+            <translation>القرص الذي يعمل منه Windows</translation>
+        </message>
+        <message>
+            <source>System files</source>
+            <translation>ملفات النظام</translation>
+        </message>
+        <message>
+            <source>Wild OS's settings and data outside your home folder</source>
+            <translation>إعدادات Wild OS وبياناته خارج مجلدك الشخصي</translation>
+        </message>
+        <message>
+            <source>Restore points</source>
+            <translation>نقاط الاستعادة</translation>
+        </message>
+        <message>
+            <source>Copies of the system to go back to</source>
+            <translation>نُسخ من النظام يمكن الرجوع إليها</translation>
+        </message>
+        <message>
+            <source>Measuring them needs an administrator, so their space is part of Other.</source>
+            <translation>يتطلب قياسها مسؤولًا، لذا فإن مساحتها جزء من «أخرى».</translation>
+        </message>
+        <message>
+            <source>Swap file</source>
+            <translation>ملف التبديل</translation>
+        </message>
+        <message>
+            <source>Room for memory to move to when the RAM is full</source>
+            <translation>مساحة يمكن نقل الذاكرة إليها عند امتلاء ذاكرة RAM</translation>
+        </message>
+        <message>
+            <source>Reserved space</source>
+            <translation>المساحة المحجوزة</translation>
+        </message>
+        <message>
+            <source>Kept free by the drive so the system can still start when it is full</source>
+            <translation>يُبقيها محرك الأقراص فارغة كي يتمكن النظام من بدء التشغيل حتى عند امتلائه</translation>
+        </message>
+        <message>
+            <source>Storage used on other drives</source>
+            <translation>مساحة التخزين المستخدمة على محركات الأقراص الأخرى</translation>
+        </message>
+        <message>
+            <source>%1 free of %2</source>
+            <translation>%1 متاحة من %2</translation>
         </message>
     </context>
     <context>

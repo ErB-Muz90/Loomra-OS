@@ -12090,10 +12090,6 @@
             <translation>ストレージ</translation>
         </message>
         <message>
-            <source>Disk space and the Recycle Bin</source>
-            <translation>ディスクの空き容量とごみ箱</translation>
-        </message>
-        <message>
             <source>Free up space</source>
             <translation>空き領域を確保</translation>
         </message>
@@ -12720,6 +12716,10 @@
         <message>
             <source>This computer, your files and the Recycle Bin on the desktop</source>
             <translation>デスクトップのPC、あなたのファイル、ごみ箱</translation>
+        </message>
+        <message>
+            <source>What is using space on each drive</source>
+            <translation>各ドライブで領域を使用しているもの</translation>
         </message>
     </context>
     <context>
@@ -19590,15 +19590,216 @@
         </message>
     </context>
     <context>
-        <name>StoragePage</name>
+        <name>StorageCategories</name>
+        <message>
+            <source>Looking at what is using space</source>
+            <translation>領域を使用しているものを確認しています</translation>
+        </message>
+        <message>
+            <source>Not counted</source>
+            <translation>未集計</translation>
+        </message>
+        <message>
+            <source>Show fewer categories</source>
+            <translation>表示するカテゴリを減らす</translation>
+        </message>
+        <message>
+            <source>Show more categories</source>
+            <translation>さらにカテゴリを表示する</translation>
+        </message>
+    </context>
+    <context>
+        <name>StorageCategoryView</name>
+        <message>
+            <source>Not counted</source>
+            <translation>未集計</translation>
+        </message>
+        <message>
+            <source>%1 of the %2 used on this drive</source>
+            <translation>このドライブの使用済み %2 のうち %1</translation>
+        </message>
+        <message>
+            <source>Open in Files</source>
+            <translation>ファイルで開く</translation>
+        </message>
+        <message>
+            <source>Biggest folders and files that fit no other category</source>
+            <translation>他のどのカテゴリにも当てはまらない最も大きいフォルダーとファイル</translation>
+        </message>
+        <message>
+            <source>Biggest folders and files</source>
+            <translation>最も大きいフォルダーとファイル</translation>
+        </message>
+        <message>
+            <source>This folder is empty</source>
+            <translation>このフォルダーは空です</translation>
+        </message>
+        <message>
+            <source>Nothing here could be looked at</source>
+            <translation>ここでは何も確認できませんでした</translation>
+        </message>
+        <message>
+            <source>Files Wild OS can't look into</source>
+            <translation>Wild OS が中を確認できないファイル</translation>
+        </message>
+        <message>
+            <source>System files only an administrator can read, restore points and other people's files</source>
+            <translation>管理者だけが読み取れるシステム ファイル、復元ポイント、他の人のファイル</translation>
+        </message>
+        <message>
+            <source>Folders only an administrator can read</source>
+            <translation>管理者だけが読み取れるフォルダー</translation>
+        </message>
+        <message>
+            <source>Only its owner can open this folder, so it is not counted. Its space is part of Other.</source>
+            <translation>このフォルダーは所有者しか開けないため、集計されません。その領域は「その他」に含まれます。</translation>
+        </message>
+        <message>
+            <source>%1 packages, Wild OS itself included</source>
+            <translation>%1 個のパッケージ (Wild OS 自体を含む)</translation>
+        </message>
+        <message>
+            <source>Installed apps</source>
+            <translation>インストールされているアプリ</translation>
+        </message>
+        <message>
+            <source>Uninstall apps you no longer use</source>
+            <translation>使わなくなったアプリをアンインストールします</translation>
+        </message>
+        <message>
+            <source>Biggest Flatpak apps</source>
+            <translation>最も大きい Flatpak アプリ</translation>
+        </message>
+        <message>
+            <source>Steam games</source>
+            <translation>Steam ゲーム</translation>
+        </message>
+        <message>
+            <source>Biggest packages</source>
+            <translation>最も大きいパッケージ</translation>
+        </message>
+        <message>
+            <source>App caches</source>
+            <translation>アプリのキャッシュ</translation>
+        </message>
+        <message>
+            <source>Files apps keep to start faster. They are made again when needed.</source>
+            <translation>アプリが速く起動するために保持しているファイル。必要に応じて再作成されます。</translation>
+        </message>
+        <message>
+            <source>Recycle Bin</source>
+            <translation>ごみ箱</translation>
+        </message>
+        <message>
+            <source>Files you have deleted. Removing them here is for good.</source>
+            <translation>削除したファイル。ここで削除すると元に戻せません。</translation>
+        </message>
+        <message>
+            <source>Update files already installed</source>
+            <translation>インストール済みの更新ファイル</translation>
+        </message>
+        <message>
+            <source>Downloaded updates, old kernels and unused Flatpak runtimes. Needs an administrator's password.</source>
+            <translation>ダウンロードした更新プログラム、古いカーネル、使われていない Flatpak ランタイム。管理者のパスワードが必要です。</translation>
+        </message>
+        <message>
+            <source>%1 was removed</source>
+            <translation>%1 を削除しました</translation>
+        </message>
+        <message>
+            <source>Nothing was removed</source>
+            <translation>何も削除されませんでした</translation>
+        </message>
+        <message>
+            <source>Files that open apps are using were left.</source>
+            <translation>開いているアプリが使用中のファイルは残されました。</translation>
+        </message>
+        <message>
+            <source>Measuring what can be removed</source>
+            <translation>削除できる量を測定しています</translation>
+        </message>
+        <message>
+            <source>%1 can be removed</source>
+            <translation>%1 を削除できます</translation>
+        </message>
+        <message>
+            <source>Removing files</source>
+            <translation>ファイルを削除しています</translation>
+        </message>
+        <message>
+            <source>Remove files</source>
+            <translation>ファイルの削除</translation>
+        </message>
+        <message>
+            <source>Looked after automatically</source>
+            <translation>自動的に管理</translation>
+        </message>
+        <message>
+            <source>Temporary folders</source>
+            <translation>一時フォルダー</translation>
+        </message>
+        <message>
+            <source>Emptied when you restart, or after 30 days</source>
+            <translation>再起動時または 30 日後に空になります</translation>
+        </message>
+        <message>
+            <source>System logs</source>
+            <translation>システム ログ</translation>
+        </message>
+        <message>
+            <source>Kept under a size limit, the oldest removed first</source>
+            <translation>サイズの上限内に保たれ、古いものから削除されます</translation>
+        </message>
+        <message>
+            <source>More ways to free up space</source>
+            <translation>空き領域を確保するその他の方法</translation>
+        </message>
+        <message>
+            <source>Old restore points, leftovers from removed apps and large downloads</source>
+            <translation>古い復元ポイント、削除したアプリの残り、サイズの大きいダウンロード</translation>
+        </message>
+        <message>
+            <source>Remove %1?</source>
+            <translation>%1 を削除しますか?</translation>
+        </message>
+        <message>
+            <source>These files are removed for good. Your documents, pictures and settings are not touched.</source>
+            <translation>これらのファイルは完全に削除されます。ドキュメント、画像、設定には影響しません。</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>キャンセル</translation>
+        </message>
+        <message>
+            <source>Other users</source>
+            <translation>他のユーザー</translation>
+        </message>
+        <message>
+            <source>Add or remove people who use this PC</source>
+            <translation>この PC を使う人を追加または削除します</translation>
+        </message>
+        <message>
+            <source>Free up space</source>
+            <translation>空き領域を確保</translation>
+        </message>
+        <message>
+            <source>Old restore points and update files can be cleared</source>
+            <translation>古い復元ポイントと更新ファイルを消去できます</translation>
+        </message>
+    </context>
+    <context>
+        <name>StorageDriveCard</name>
         <message>
             <source>%1 used of %2</source>
-            <translation>%2 中 %1 を使用</translation>
+            <translation>%2 のうち %1 を使用中</translation>
         </message>
         <message>
             <source>%1 free</source>
             <translation>空き %1</translation>
         </message>
+    </context>
+    <context>
+        <name>StoragePage</name>
         <message>
             <source>Free up space</source>
             <translation>空き領域を確保</translation>
@@ -19620,12 +19821,164 @@
             <translation>ドライブのフォーマットとパーティションの変更</translation>
         </message>
         <message>
-            <source>See what is taking up space</source>
-            <translation>容量を使っているものを確認</translation>
+            <source>Apps and features</source>
+            <translation>アプリと機能</translation>
         </message>
         <message>
-            <source>Open your Home folder in Files</source>
-            <translation>ファイルでホームフォルダーを開く</translation>
+            <source>Wild OS and the apps installed with it, Flatpak apps, games and Windows mode</source>
+            <translation>Wild OS と一緒にインストールされたアプリ、Flatpak アプリ、ゲーム、Windows モード</translation>
+        </message>
+        <message>
+            <source>Temporary files</source>
+            <translation>一時ファイル</translation>
+        </message>
+        <message>
+            <source>Files apps and updates leave behind, and the Recycle Bin</source>
+            <translation>アプリや更新プログラムが残したファイルと、ごみ箱</translation>
+        </message>
+        <message>
+            <source>Documents</source>
+            <translation>ドキュメント</translation>
+        </message>
+        <message>
+            <source>Your Documents folder</source>
+            <translation>ドキュメント フォルダー</translation>
+        </message>
+        <message>
+            <source>Pictures</source>
+            <translation>ピクチャ</translation>
+        </message>
+        <message>
+            <source>Your Pictures folder</source>
+            <translation>ピクチャ フォルダー</translation>
+        </message>
+        <message>
+            <source>Videos</source>
+            <translation>ビデオ</translation>
+        </message>
+        <message>
+            <source>Your Videos folder</source>
+            <translation>ビデオ フォルダー</translation>
+        </message>
+        <message>
+            <source>Music</source>
+            <translation>ミュージック</translation>
+        </message>
+        <message>
+            <source>Your Music folder</source>
+            <translation>ミュージック フォルダー</translation>
+        </message>
+        <message>
+            <source>Downloads</source>
+            <translation>ダウンロード</translation>
+        </message>
+        <message>
+            <source>Your Downloads folder</source>
+            <translation>ダウンロード フォルダー</translation>
+        </message>
+        <message>
+            <source>Desktop</source>
+            <translation>デスクトップ</translation>
+        </message>
+        <message>
+            <source>Files on your desktop</source>
+            <translation>デスクトップ上のファイル</translation>
+        </message>
+        <message>
+            <source>Other people</source>
+            <translation>他の人</translation>
+        </message>
+        <message>
+            <source>The home folders of other people who use this PC</source>
+            <translation>この PC を使う他の人のホーム フォルダー</translation>
+        </message>
+        <message>
+            <source>System and reserved</source>
+            <translation>システムと予約済み</translation>
+        </message>
+        <message>
+            <source>What Wild OS needs to run: its settings and data, restore points, the swap file and reserved space</source>
+            <translation>Wild OS の実行に必要なもの: 設定とデータ、復元ポイント、スワップ ファイル、予約済み領域</translation>
+        </message>
+        <message>
+            <source>Other</source>
+            <translation>その他</translation>
+        </message>
+        <message>
+            <source>Files and folders that don't fit the other categories</source>
+            <translation>他のカテゴリに当てはまらないファイルとフォルダー</translation>
+        </message>
+        <message>
+            <source>Wild OS and apps from packages</source>
+            <translation>Wild OS とパッケージのアプリ</translation>
+        </message>
+        <message>
+            <source>Flatpak apps</source>
+            <translation>Flatpak アプリ</translation>
+        </message>
+        <message>
+            <source>Apps from the Store and the runtimes they share</source>
+            <translation>Store のアプリと、それらが共有するランタイム</translation>
+        </message>
+        <message>
+            <source>Steam games</source>
+            <translation>Steam ゲーム</translation>
+        </message>
+        <message>
+            <source>Games in your Steam libraries on this drive</source>
+            <translation>このドライブ上の Steam ライブラリにあるゲーム</translation>
+        </message>
+        <message>
+            <source>Windows mode</source>
+            <translation>Windows モード</translation>
+        </message>
+        <message>
+            <source>The disk Windows runs from</source>
+            <translation>Windows が実行されるディスク</translation>
+        </message>
+        <message>
+            <source>System files</source>
+            <translation>システム ファイル</translation>
+        </message>
+        <message>
+            <source>Wild OS's settings and data outside your home folder</source>
+            <translation>ホーム フォルダー以外にある Wild OS の設定とデータ</translation>
+        </message>
+        <message>
+            <source>Restore points</source>
+            <translation>復元ポイント</translation>
+        </message>
+        <message>
+            <source>Copies of the system to go back to</source>
+            <translation>戻ることができるシステムのコピー</translation>
+        </message>
+        <message>
+            <source>Measuring them needs an administrator, so their space is part of Other.</source>
+            <translation>測定には管理者が必要なため、その領域は「その他」に含まれます。</translation>
+        </message>
+        <message>
+            <source>Swap file</source>
+            <translation>スワップ ファイル</translation>
+        </message>
+        <message>
+            <source>Room for memory to move to when the RAM is full</source>
+            <translation>RAM がいっぱいになったときにメモリを移すための領域</translation>
+        </message>
+        <message>
+            <source>Reserved space</source>
+            <translation>予約済み領域</translation>
+        </message>
+        <message>
+            <source>Kept free by the drive so the system can still start when it is full</source>
+            <translation>ドライブがいっぱいになってもシステムが起動できるように空けておく領域</translation>
+        </message>
+        <message>
+            <source>Storage used on other drives</source>
+            <translation>他のドライブで使用されている記憶域</translation>
+        </message>
+        <message>
+            <source>%1 free of %2</source>
+            <translation>%2 のうち %1 空き</translation>
         </message>
     </context>
     <context>
