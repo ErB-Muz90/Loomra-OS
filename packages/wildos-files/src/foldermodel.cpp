@@ -4,6 +4,7 @@
 #include "drives.h"
 #include "fileops.h"
 #include "format.h"
+#include "gallery.h"
 #include "home.h"
 #include "searchengine.h"
 #include "settings.h"
@@ -60,6 +61,11 @@ bool isComputer(const QUrl &url)
 bool isHome(const QUrl &url)
 {
     return url == Home::pageUrl();
+}
+
+bool isGallery(const QUrl &url)
+{
+    return url == Gallery::pageUrl();
 }
 
 // The home folder goes by its own name, as the user folder does on
@@ -288,6 +294,10 @@ FolderModel::FolderModel(QObject *parent)
         setLoading(false);
     });
     connect(m_lister, &KCoreDirLister::clear, this, [this] {
+        // Gallery's rows come from its own look through the collection.
+        if (isGallery(m_url)) {
+            return;
+        }
         m_base.clear();
         rebuild();
     });
@@ -467,6 +477,9 @@ QString FolderModel::kind() const
     if (isHome(m_url)) {
         return QStringLiteral("home");
     }
+    if (isGallery(m_url)) {
+        return QStringLiteral("gallery");
+    }
     if (isBin(m_url)) {
         return QStringLiteral("bin");
     }
@@ -477,6 +490,9 @@ QString FolderModel::title() const
 {
     if (isComputer(m_url)) {
         return QCoreApplication::translate("FolderModel", "This computer");
+    }
+    if (isGallery(m_url)) {
+        return QCoreApplication::translate("FolderModel", "Gallery");
     }
     if (isHome(m_url)) {
         return QCoreApplication::translate("FolderModel", "Home");
@@ -519,6 +535,9 @@ QString FolderModel::iconName() const
     if (isHome(m_url)) {
         return QStringLiteral("user-home");
     }
+    if (isGallery(m_url)) {
+        return QStringLiteral("folder-pictures");
+    }
     if (isBin(m_url) && (m_url.path().isEmpty() || m_url.path() == QStringLiteral("/"))) {
         return m_rows.isEmpty() ? QStringLiteral("user-trash") : QStringLiteral("user-trash-full");
     }
@@ -538,6 +557,9 @@ QString FolderModel::editText() const
 {
     if (isComputer(m_url)) {
         return QCoreApplication::translate("FolderModel", "This computer");
+    }
+    if (isGallery(m_url)) {
+        return QCoreApplication::translate("FolderModel", "Gallery");
     }
     if (isHome(m_url)) {
         return QCoreApplication::translate("FolderModel", "Home");
@@ -570,6 +592,10 @@ QVariantList FolderModel::crumbs() const
     }
     if (isHome(m_url)) {
         add(QCoreApplication::translate("FolderModel", "Home"), homeUrl());
+        return list;
+    }
+    if (isGallery(m_url)) {
+        add(QCoreApplication::translate("FolderModel", "Gallery"), m_url);
         return list;
     }
     if (isBin(m_url)) {
@@ -639,7 +665,7 @@ bool FolderModel::writable() const
     if (m_url.isLocalFile()) {
         return QFileInfo(m_url.toLocalFile()).isWritable();
     }
-    if (isBin(m_url) || isComputer(m_url) || isHome(m_url)) {
+    if (isBin(m_url) || isComputer(m_url) || isHome(m_url) || isGallery(m_url)) {
         return false;
     }
     const KFileItem root = m_lister->rootItem();
@@ -648,7 +674,7 @@ bool FolderModel::writable() const
 
 QString FolderModel::scope() const
 {
-    if (isComputer(m_url) || isHome(m_url)) {
+    if (isComputer(m_url) || isHome(m_url) || isGallery(m_url)) {
         return QString();
     }
     if (isBin(m_url)) {
@@ -679,7 +705,7 @@ QString FolderModel::scope() const
 
 QString FolderModel::scopeDetail() const
 {
-    if (isComputer(m_url) || isHome(m_url)) {
+    if (isComputer(m_url) || isHome(m_url) || isGallery(m_url)) {
         return QString();
     }
     if (isBin(m_url) || (m_url.isLocalFile() && isUnder(QDir::cleanPath(m_url.toLocalFile()), homePath()))) {
@@ -717,6 +743,9 @@ QStringList FolderModel::columnTitles() const
         // opened.
         return {QCoreApplication::translate("FolderModel", "Name"), QCoreApplication::translate("FolderModel", "Date"), QCoreApplication::translate("FolderModel", "File location"), QCoreApplication::translate("FolderModel", "Size")};
     }
+    if (isGallery(m_url)) {
+        return {QCoreApplication::translate("FolderModel", "Name"), QCoreApplication::translate("FolderModel", "Date taken"), QCoreApplication::translate("FolderModel", "Type"), QCoreApplication::translate("FolderModel", "Size")};
+    }
     QStringList titles;
     if (!m_searchText.isEmpty()) {
         titles = {QCoreApplication::translate("FolderModel", "Name"), QCoreApplication::translate("FolderModel", "Date modified"), QCoreApplication::translate("FolderModel", "Folder"), QCoreApplication::translate("FolderModel", "Size")};
@@ -732,7 +761,7 @@ QStringList FolderModel::columnTitles() const
 
 QStringList FolderModel::extraColumns() const
 {
-    return isComputer(m_url) || isBin(m_url) || isHome(m_url) ? QStringList() : m_extra;
+    return isComputer(m_url) || isBin(m_url) || isHome(m_url) || isGallery(m_url) ? QStringList() : m_extra;
 }
 
 QVariantList FolderModel::columnChoices() const
@@ -742,7 +771,7 @@ QVariantList FolderModel::columnChoices() const
     for (int i = 0; i < 4 && i < titles.size(); ++i) {
         list.append(QVariantMap{{QStringLiteral("id"), QString()}, {QStringLiteral("title"), titles.at(i)}, {QStringLiteral("checked"), true}, {QStringLiteral("fixed"), true}});
     }
-    if (isComputer(m_url) || isBin(m_url) || isHome(m_url)) {
+    if (isComputer(m_url) || isBin(m_url) || isHome(m_url) || isGallery(m_url)) {
         return list;
     }
     for (const char *raw : extraIds) {
@@ -769,7 +798,7 @@ qreal FolderModel::widestText(int column, const QFont &font) const
 
 void FolderModel::toggleColumn(const QString &id)
 {
-    if (extraTitle(id).isEmpty() || isComputer(m_url) || isBin(m_url) || isHome(m_url)) {
+    if (extraTitle(id).isEmpty() || isComputer(m_url) || isBin(m_url) || isHome(m_url) || isGallery(m_url)) {
         return;
     }
     const int at = int(m_extra.indexOf(id));
@@ -972,7 +1001,7 @@ void FolderModel::loadDetails()
 
 bool FolderModel::canGoUp() const
 {
-    if (isComputer(m_url) || isHome(m_url)) {
+    if (isComputer(m_url) || isHome(m_url) || isGallery(m_url)) {
         return false;
     }
     if (isBin(m_url)) {
@@ -998,6 +1027,7 @@ QVariantList FolderModel::recent() const
                                 {QStringLiteral("name"), it->isLocalFile() ? friendlyPath(QDir::cleanPath(it->toLocalFile()))
                                                          : isComputer(*it) ? QCoreApplication::translate("FolderModel", "This computer")
                                                          : isHome(*it) ? QCoreApplication::translate("FolderModel", "Home")
+                                                         : isGallery(*it) ? QCoreApplication::translate("FolderModel", "Gallery")
                                                          : isBin(*it) ? QCoreApplication::translate("FolderModel", "Recycle Bin")
                                                                       : it->toDisplayString()}});
     }
@@ -1010,11 +1040,18 @@ QString FolderModel::viewMode() const
     if (isHome(m_url)) {
         return QStringLiteral("details");
     }
+    if (isGallery(m_url)) {
+        return Gallery::instance()->viewMode();
+    }
     return Settings::instance()->viewFor(m_url);
 }
 
 void FolderModel::setViewMode(const QString &mode)
 {
+    if (isGallery(m_url)) {
+        Gallery::instance()->setViewMode(mode);
+        return;
+    }
     if (!isHome(m_url) && mode != viewMode()) {
         Settings::instance()->setViewFor(m_url, mode);
     }
@@ -1077,6 +1114,10 @@ bool FolderModel::openText(const QString &input)
     }
     if (lower == QStringLiteral("home") || lower == tr("Home").toLower()) {
         openUrl(homeUrl());
+        return true;
+    }
+    if (lower == QStringLiteral("gallery") || lower == tr("Gallery").toLower()) {
+        openUrl(Gallery::pageUrl());
         return true;
     }
     if (text.startsWith(QLatin1Char('~'))) {
@@ -1185,6 +1226,9 @@ void FolderModel::navigate(const QUrl &target, bool record)
     Q_EMIT historyChanged();
     Q_EMIT viewModeChanged();
 
+    if (!isGallery(url)) {
+        delete m_gallery;
+    }
     if (isHome(url)) {
         m_lister->stop();
         setLoading(false);
@@ -1193,6 +1237,11 @@ void FolderModel::navigate(const QUrl &target, bool record)
         return;
     }
     Home::instance()->detach(this);
+    if (isGallery(url)) {
+        m_lister->stop();
+        startGallery();
+        return;
+    }
     if (isComputer(url)) {
         Drives::instance()->refresh();
         m_lister->stop();
@@ -1257,6 +1306,10 @@ void FolderModel::refresh()
     if (isComputer(m_url)) {
         Drives::instance()->refresh();
         rebuild();
+        return;
+    }
+    if (isGallery(m_url)) {
+        startGallery();
         return;
     }
     m_lister->updateDirectory(m_url);
@@ -1556,6 +1609,8 @@ void FolderModel::rebuild()
     m_grouping = groupingWanted();
     if (isComputer(m_url)) {
         rows = driveEntries();
+    } else if (isGallery(m_url)) {
+        galleryRows(rows);
     } else if (isHome(m_url)) {
         // Favourites, then Recent newest first: an order of their own.
         const QList<Entry> home = homeEntries();
@@ -1581,7 +1636,7 @@ void FolderModel::rebuild()
         // The search has already chosen these.
         rows.append(m_deep);
     }
-    if (!isHome(m_url)) {
+    if (!isHome(m_url) && !isGallery(m_url)) {
         for (Entry &e : rows) {
             assignGroup(e);
         }
@@ -1731,7 +1786,7 @@ int FolderModel::groupSize(const QString &group) const
 void FolderModel::setGroupBy(int by)
 {
     by = std::clamp(by, 0, 4);
-    if (isComputer(m_url) || isBin(m_url) || isHome(m_url)) {
+    if (isComputer(m_url) || isBin(m_url) || isHome(m_url) || isGallery(m_url)) {
         return;
     }
     if (by != m_groupBy) {
@@ -1830,6 +1885,11 @@ void FolderModel::takePending(int row)
 
 void FolderModel::onNewItems(const KFileItemList &items)
 {
+    // The folder open before Gallery is still watched; its changes are not
+    // Gallery's.
+    if (isGallery(m_url)) {
+        return;
+    }
     const qsizetype first = m_base.size();
     m_base.reserve(first + items.size());
     for (const KFileItem &item : items) {
@@ -1854,6 +1914,9 @@ void FolderModel::onNewItems(const KFileItemList &items)
 
 void FolderModel::onItemsDeleted(const KFileItemList &items)
 {
+    if (isGallery(m_url)) {
+        return;
+    }
     for (const KFileItem &item : items) {
         // The open folder itself went away (deleted, or its drive pulled
         // out): step up to the nearest folder that still exists.
@@ -1882,6 +1945,9 @@ void FolderModel::onItemsDeleted(const KFileItemList &items)
 
 void FolderModel::onRefreshItems(const QList<QPair<KFileItem, KFileItem>> &items)
 {
+    if (isGallery(m_url)) {
+        return;
+    }
     for (const auto &pair : items) {
         Entry e = makeEntry(pair.second);
         for (Entry &base : m_base) {
@@ -1983,7 +2049,7 @@ void FolderModel::setSearchText(const QString &text)
     if (wasEmpty != text.isEmpty()) {
         Q_EMIT columnsChanged();
     }
-    if (!text.isEmpty() && !isComputer(m_url) && !isBin(m_url) && !isHome(m_url)) {
+    if (!text.isEmpty() && !isComputer(m_url) && !isBin(m_url) && !isHome(m_url) && !isGallery(m_url)) {
         m_searchDelay.start();
     }
 }
@@ -2084,7 +2150,7 @@ void FolderModel::setCurrentIndex(int row)
 void FolderModel::setSortColumn(int column)
 {
     column = std::clamp(column, 0, 3 + int(extraColumns().size()));
-    if (column == m_sortColumn || isHome(m_url)) {
+    if (column == m_sortColumn || isHome(m_url) || isGallery(m_url)) {
         return;
     }
     m_sortColumn = column;

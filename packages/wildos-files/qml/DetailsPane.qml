@@ -11,7 +11,7 @@ Item {
     id: pane
 
     required property var folder
-    readonly property var selection: folder && folder.selectionRevision >= 0 && folder.selectedCount > 0 ? folder.selectedUrls() : (folder && folder.kind !== "computer" && folder.kind !== "home" ? [folder.url] : [])
+    readonly property var selection: folder && folder.selectionRevision >= 0 && folder.selectedCount > 0 ? folder.selectedUrls() : (folder && folder.kind !== "computer" && folder.kind !== "home" && folder.kind !== "gallery" ? [folder.url] : [])
 
     width: 264
 

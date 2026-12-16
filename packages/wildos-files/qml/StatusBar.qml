@@ -72,7 +72,7 @@ Item {
             width: 26
             height: 24
             radius: 5
-            enabled: status.folder && status.folder.kind !== "computer" && status.folder.kind !== "home"
+            enabled: status.folder && status.folder.kind !== "computer" && status.folder.kind !== "home" && status.folder.kind !== "gallery"
             iconName: "list"
             iconSize: 14
             tip: qsTr("Details")

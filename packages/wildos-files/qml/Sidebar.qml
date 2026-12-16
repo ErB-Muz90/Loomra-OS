@@ -306,7 +306,7 @@ Item {
                 // The gap a drop here pins in, or -1 to drop into the place.
                 property int gap: -1
                 readonly property bool into: containsDrag && gap < 0
-                readonly property bool takesFiles: place.kind !== "separator" && place.kind !== "computer" && place.kind !== "home" && place.url.toString().length > 0
+                readonly property bool takesFiles: place.kind !== "separator" && place.kind !== "computer" && place.kind !== "home" && place.kind !== "gallery" && place.url.toString().length > 0
                 anchors.fill: parent
                 enabled: place.kind !== "separator" || place.placeRow === sidebar.firstPin + sidebar.pinCount
 

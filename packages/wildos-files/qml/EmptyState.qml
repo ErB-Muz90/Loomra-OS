@@ -27,6 +27,9 @@ Item {
         if (folder.kind === "bin") {
             return qsTr("The Recycle Bin is empty.");
         }
+        if (folder.kind === "gallery") {
+            return qsTr("No pictures or videos here yet. Add folders with Collection > Manage collection.");
+        }
         return qsTr("This folder is empty.");
     }
     // A folder that is slow to list (a network place, a drive waking up)

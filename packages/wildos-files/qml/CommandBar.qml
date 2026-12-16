@@ -15,6 +15,7 @@ Item {
     readonly property bool inBin: folder && folder.kind === "bin"
     readonly property bool inComputer: folder && folder.kind === "computer"
     readonly property bool inHome: folder && folder.kind === "home"
+    readonly property bool inGallery: folder && folder.kind === "gallery"
     readonly property int selected: folder ? folder.selectedCount : 0
     readonly property bool rewinding: view && view.rewinding
 
@@ -98,9 +99,19 @@ Item {
         spacing: 2
         enabled: !bar.rewinding
 
+        // Gallery's Collection takes New's place, as on Windows.
+        CommandButton {
+            id: collectionButton
+            visible: bar.inGallery
+            iconName: "image"
+            label: qsTr("Collection")
+            dropDown: true
+            onClicked: bar.view.openCollectionMenu(collectionButton)
+        }
+
         CommandButton {
             id: newButton
-            visible: !bar.inBin
+            visible: !bar.inBin && !bar.inGallery
             iconName: "new"
             iconSize: 18
             iconStroke: 2
@@ -133,7 +144,7 @@ Item {
             visible: !bar.inBin
             iconName: "cut"
             tip: qsTr("Cut (Ctrl+X)")
-            enabled: bar.selected > 0 && bar.folder.writable && !bar.inComputer
+            enabled: bar.selected > 0 && (bar.folder.writable || bar.inGallery) && !bar.inComputer
             onClicked: bar.view.cut()
         }
         CommandIcon {
@@ -144,7 +155,7 @@ Item {
             onClicked: bar.view.copy()
         }
         CommandIcon {
-            visible: !bar.inBin
+            visible: !bar.inBin && !bar.inGallery
             iconName: "paste"
             tip: qsTr("Paste (Ctrl+V)")
             enabled: FileOps.canPaste && bar.folder && bar.folder.writable
@@ -154,7 +165,7 @@ Item {
             visible: !bar.inBin
             iconName: "rename"
             tip: qsTr("Rename (F2)")
-            enabled: bar.selected === 1 && bar.folder.writable && !bar.inComputer
+            enabled: bar.selected === 1 && bar.folder.writable && !bar.inComputer && !bar.inGallery
             onClicked: bar.view.rename()
         }
         CommandIcon {
@@ -177,7 +188,7 @@ Item {
         CommandButton {
             id: sortButton
             iconName: "sort"
-            enabled: !bar.inComputer && !bar.inHome
+            enabled: !bar.inComputer && !bar.inHome && !bar.inGallery
             label: qsTr("Sort")
             dropAt: 1
             dropDown: true

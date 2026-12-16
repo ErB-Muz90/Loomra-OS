@@ -13,6 +13,7 @@
 #include <QTimer>
 #include <QUrl>
 
+class GalleryScan;
 class KCoreDirLister;
 class SearchJob;
 struct SearchHit;
@@ -210,6 +211,8 @@ public:
     // Folds a group away under its header, or opens it again.
     Q_INVOKABLE void toggleGroup(const QString &group);
     Q_INVOKABLE int groupSize(const QString &group) const;
+    // Orders the groups; in Gallery, the year times 12 plus the month.
+    int groupRankAt(int row) const;
 
 Q_SIGNALS:
     void urlChanged();
@@ -295,6 +298,16 @@ private:
     void onJobError(KIO::Job *job);
     void onSearchFound(const QList<SearchHit> &hits);
 
+    // Gallery (foldermodelgallery.cpp).
+    void startGallery();
+    void addGalleryItems(const KFileItemList &items);
+    void applyTaken(const QHash<QUrl, qint64> &dates);
+    void galleryRows(QList<Entry> &rows) const;
+    void watchGallery();
+    void galleryRemoved(const QStringList &urls);
+    void galleryRenamed(const QString &from, const QString &to);
+    void galleryAdded(const QString &folder);
+
     KCoreDirLister *m_lister;
     QUrl m_url;
     QList<QUrl> m_back;
@@ -333,4 +346,7 @@ private:
     QSet<QString> m_collapsed;
     QStringList m_extra;
     int m_detailsGeneration = 0;
+    QPointer<GalleryScan> m_gallery;
+    QTimer m_galleryFlush;
+    bool m_galleryWatched = false;
 };

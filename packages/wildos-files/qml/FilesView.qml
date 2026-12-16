@@ -478,7 +478,7 @@ Item {
     function properties(urls) {
         const list = urls && urls.length > 0 ? urls
             : folder.selectedCount > 0 ? selection()
-            : folder.kind === "computer" ? []
+            : folder.kind === "computer" || folder.kind === "gallery" ? []
             : [folder.url];
         if (list.length === 0) {
             return;
@@ -523,7 +523,13 @@ Item {
         return !folder || folder.kind === "computer" || folder.kind === "home";
     }
 
+    // Gallery comes in the four picture sizes only, as on Windows.
+    readonly property var galleryLayouts: ["xlarge", "large", "icons", "small"]
+
     function setLayout(index) {
+        if (folder && folder.kind === "gallery" && index >= 0 && index < layouts.length && galleryLayouts.indexOf(layouts[index].mode) < 0) {
+            return;
+        }
         if (!fixedLayout() && index >= 0 && index < layouts.length) {
             folder.viewMode = layouts[index].mode;
         }
@@ -547,7 +553,8 @@ Item {
         const step = wheelTravel > 0 ? -1 : 1;
         wheelTravel = 0;
         const at = layouts.findIndex(l => l.mode === folder.viewMode);
-        const next = Math.max(0, Math.min(layouts.length - 1, at + step));
+        const last = folder.kind === "gallery" ? galleryLayouts.length - 1 : layouts.length - 1;
+        const next = Math.max(0, Math.min(last, at + step));
         if (at >= 0 && next !== at) {
             Qt.callLater(() => root.setLayout(next));
         }
@@ -558,11 +565,12 @@ Item {
     function viewEntries() {
         const mode = folder.viewMode;
         const fixed = fixedLayout();
+        const gallery = folder.kind === "gallery";
         return layouts.map((l, i) => ({
             text: l.text,
             icon: l.icon,
             radio: true,
-            enabled: !fixed,
+            enabled: !fixed && (!gallery || galleryLayouts.indexOf(l.mode) >= 0),
             checked: !fixed && mode === l.mode,
             shortcut: qsTr("Ctrl+Shift+%1").arg(i + 1),
             run: () => root.setLayout(i)
@@ -881,11 +889,11 @@ Item {
         // Properties.
         const local = urls.length > 0 && urls.every(u => u.toString().startsWith("file:"));
         const quick = [
-            { icon: "cut", tip: qsTr("Cut (Ctrl+X)"), enabled: f.writable, run: () => root.cut() },
+            { icon: "cut", tip: qsTr("Cut (Ctrl+X)"), enabled: f.writable || f.kind === "gallery", run: () => root.cut() },
             { icon: "copy", tip: qsTr("Copy (Ctrl+C)"), run: () => root.copy() },
             { icon: "rename", tip: qsTr("Rename (F2)"), enabled: one && f.writable, run: () => root.rename() },
             { icon: "share", tip: qsTr("Share"), enabled: !f.selectionHasFolders(), run: () => root.openShareMenuAt(item, x, y) },
-            { icon: "delete", tip: qsTr("Delete (Delete)"), enabled: f.writable, run: () => root.remove(false) }
+            { icon: "delete", tip: qsTr("Delete (Delete)"), enabled: f.writable || f.kind === "gallery", run: () => root.remove(false) }
         ];
         // A disc image's first item is Mount, as in File Explorer.
         const image = one && !isDir && f.isDiscImageAt(row);
@@ -959,6 +967,9 @@ Item {
             if (targets.length > 0) {
                 entries.push({ text: qsTr("Send to"), icon: "send", submenu: targets });
             }
+        }
+        if (f.kind === "gallery") {
+            entries.push({ text: qsTr("Open file location"), icon: "open-folder", enabled: one, run: () => root.folder.openUrl(urls[0]) });
         }
         entries.push({ text: qsTr("Copy as path"), icon: "link", shortcut: qsTr("Ctrl+Shift+C"), run: () => FileOps.copyPaths(urls) });
         if (local && FileOps.canPinToStart()) {
@@ -1159,7 +1170,7 @@ Item {
         }
         const entries = [
             { text: qsTr("View"), icon: "view", enabled: !fixedLayout(), submenu: viewEntries() },
-            { text: qsTr("Sort by"), icon: "sort", enabled: !fixedLayout(), submenu: sortEntries() },
+            { text: qsTr("Sort by"), icon: "sort", enabled: !fixedLayout() && f.kind !== "gallery", submenu: sortEntries() },
             { text: qsTr("Refresh"), icon: "refresh", shortcut: "F5", run: () => root.folder.refresh() },
             { separator: true }
         ];
@@ -1169,6 +1180,9 @@ Item {
         }
         if (f.kind === "home") {
             entries.push({ text: qsTr("Privacy"), icon: "shield", submenu: privacyEntries() });
+        }
+        if (f.kind === "gallery") {
+            entries.push({ text: qsTr("Manage collection"), icon: "options", run: () => galleryDialog.open() });
         }
         if (f.kind === "bin") {
             entries.push({ text: qsTr("Empty Recycle Bin"), icon: "bin", enabled: FileOps.binCount > 0, run: () => FileOps.emptyBin() });
@@ -1279,6 +1293,22 @@ Item {
             { icon: "delete", tip: qsTr("Delete (Delete)"), run: () => FileOps.trash(urls) }
         ];
         openMenu(entries, item, false, x, y, 270, quick);
+    }
+
+    // Gallery's Collection button: all the folders, one of them, or
+    // Manage collection to change which folders there are.
+    function openCollectionMenu(anchorItem) {
+        const chosen = Gallery.collection.toString();
+        const entries = [
+            { text: qsTr("All collections"), radio: true, checked: chosen.length === 0, run: () => Gallery.collection = "" }
+        ];
+        for (const f of Gallery.folders) {
+            const url = f.url;
+            entries.push({ text: f.name, radio: true, checked: chosen === url.toString(), run: () => Gallery.collection = url });
+        }
+        entries.push({ separator: true });
+        entries.push({ text: qsTr("Manage collection"), icon: "options", run: () => galleryDialog.open() });
+        openMenu(entries, anchorItem, true, 0, 0, 260);
     }
 
     function showScope(anchorItem) {
@@ -1571,7 +1601,7 @@ Item {
                 anchors.right: pane.visible ? pane.left : parent.right
                 height: parent.height
                 focus: true
-                sourceComponent: !root.folder ? null : root.rewinding ? rewindComponent : root.folder.kind === "computer" ? computerComponent : root.folder.viewMode === "details" ? detailsComponent : root.folder.viewMode === "content" ? contentComponent : iconsComponent
+                sourceComponent: !root.folder ? null : root.rewinding ? rewindComponent : root.folder.kind === "computer" ? computerComponent : root.folder.kind === "gallery" ? galleryComponent : root.folder.viewMode === "details" ? detailsComponent : root.folder.viewMode === "content" ? contentComponent : iconsComponent
                 onLoaded: if (root.Window.window && root.Window.window.active) item.forceActiveFocus()
                 // A folder opened rises a few pixels as it fades in, as
                 // Settings pages do. It is quick and only moves what is
@@ -1736,6 +1766,14 @@ Item {
     Component {
         id: computerComponent
         ComputerView {
+            folder: root.folder
+            view: root
+        }
+    }
+
+    Component {
+        id: galleryComponent
+        GalleryView {
             folder: root.folder
             view: root
         }
@@ -2120,6 +2158,11 @@ Item {
         id: formatDialog
         onClosed: root.focusContent()
         onOpenDrive: path => root.folder.openUrl("file://" + path)
+    }
+
+    GalleryCollectionDialog {
+        id: galleryDialog
+        hostWindow: root.Window.window
     }
 
     ShortcutDialog {

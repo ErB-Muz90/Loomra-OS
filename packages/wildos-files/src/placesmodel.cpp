@@ -2,6 +2,7 @@
 
 #include "drives.h"
 #include "fileops.h"
+#include "gallery.h"
 #include "foldermodel.h"
 #include "home.h"
 #include "settings.h"
@@ -108,6 +109,8 @@ void PlacesModel::reload()
     // Explorer; the home folder itself goes by its own name, as Windows
     // shows the user folder.
     places.append({QCoreApplication::translate("PlacesModel", "Home"), QStringLiteral("home"), Home::pageUrl(), QStringLiteral("home"), QString(), false});
+    // Every picture and video in one place, under Home as on Windows 11.
+    places.append({QCoreApplication::translate("PlacesModel", "Gallery"), QStringLiteral("image"), Gallery::pageUrl(), QStringLiteral("gallery"), QString(), false});
     places.append({QDir::home().dirName(), QStringLiteral("account"), QUrl::fromLocalFile(QDir::homePath()), QStringLiteral("place"), QString(), false});
     folder(QCoreApplication::translate("PlacesModel", "Desktop"), QStringLiteral("desktop"), QStandardPaths::DesktopLocation);
     folder(QCoreApplication::translate("PlacesModel", "Documents"), QStringLiteral("document"), QStandardPaths::DocumentsLocation);
