@@ -5,7 +5,8 @@ import WildOS.UI as UI
 
 // A page in Cooler's list (10.9): 34px, radius 6, 8px in from the column's
 // edges, a 16px line icon and the name in 13px. The current page sits on
-// the selected fill in weight 550 with the accent bar at its left; with no
+// the selected fill with the accent pill at its left, which travels to it
+// from the last one; its name keeps its weight, as Windows' does. With no
 // cooler (10.13) every page is there but faded and cannot be opened.
 T.AbstractButton {
     id: item
@@ -25,22 +26,15 @@ T.AbstractButton {
 
     background: Rectangle {
         radius: UI.Style.radiusXs
-        // Fades in on hover and clears at once, so moving along a list
-        // never lights two items. It comes before the colour so it sees
-        // the change in hover first.
         Behavior on color {
-            enabled: item.hovered
             ColorAnimation { duration: UI.Style.hoverDuration }
         }
-        color: item.down ? UI.Style.surfacePressed : item.current ? UI.Style.surfaceSelected : item.hovered ? UI.Style.surfaceControl : "transparent"
+        color: item.down ? UI.Style.surfaceControlPressed : item.current ? UI.Style.surfaceSelected : item.hovered ? UI.Style.surfaceHover : UI.Style.surfaceHoverClear
 
-        Rectangle {
-            visible: item.current
-            y: 9
-            width: 3
-            height: parent.height - 18
-            radius: 2
-            color: UI.Style.accent
+        UI.SelectionPill {
+            anchors.verticalCenter: parent.verticalCenter
+            current: item.current
+            length: parent.height - 18
         }
 
         UI.FocusRing {
@@ -65,7 +59,7 @@ T.AbstractButton {
             width: parent.width - x - 10
             anchors.verticalCenter: parent.verticalCenter
             text: item.text
-            font.weight: item.current ? UI.Style.weightSemiBold : UI.Style.weightRegular
+            color: item.down ? UI.Style.inkPressed : UI.Style.ink
             opacity: item.enabled ? 1 : 0.45
         }
     }

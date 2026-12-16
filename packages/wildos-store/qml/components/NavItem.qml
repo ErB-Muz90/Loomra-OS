@@ -3,8 +3,10 @@ import QtQuick.Templates as T
 import WildOS.UI as UI
 
 // A section in the Store's sidebar: 34px, a 17px line icon, 14px name. The
-// current one gets the accent wash, an accent icon and a bolder name.
-// Updates carries a count; Library a small ring while apps install.
+// current one gets the selected wash, an accent icon and the accent pill,
+// which travels to it from the last one; its name keeps its weight, as
+// Windows' does. Updates carries a count; Library a small ring while apps
+// install.
 T.AbstractButton {
     id: item
 
@@ -30,11 +32,17 @@ T.AbstractButton {
 
     background: Rectangle {
         radius: UI.Style.radiusSm
-        color: item.current ? Metrics.navSelected
-             : item.down ? Metrics.pill
-             : item.hovered ? Metrics.rowHover : "transparent"
+        color: item.down ? UI.Style.surfaceControlPressed
+             : item.current ? Metrics.navSelected
+             : item.hovered ? Metrics.rowHover : Qt.alpha(Metrics.rowHover, 0)
         Behavior on color {
             ColorAnimation { duration: UI.Style.hoverDuration }
+        }
+
+        UI.SelectionPill {
+            anchors.verticalCenter: parent.verticalCenter
+            current: item.current
+            length: 16
         }
 
         UI.FocusRing {
@@ -72,7 +80,8 @@ T.AbstractButton {
             anchors.verticalCenter: parent.verticalCenter
             text: item.text
             size: 14
-            font.weight: item.current ? UI.Style.weightSemiBold : UI.Style.weightMedium
+            font.weight: UI.Style.weightMedium
+            color: item.down ? UI.Style.inkPressed : UI.Style.ink
         }
 
         Rectangle {

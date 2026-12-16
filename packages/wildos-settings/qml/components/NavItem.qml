@@ -3,8 +3,10 @@ import QtQuick.Templates as T
 import WildOS.UI as UI
 
 // A navigation entry: 38px, line icon and label. The current one gets the
-// selected fill, a short accent bar and an accent icon, as in the design;
-// the sidebar items take the token radius 8.
+// selected fill, the accent pill that travels to it from the last one and
+// an accent icon, as in the design; its label keeps its weight, as
+// Windows' does, so it never shifts. The sidebar items take the token
+// radius 8.
 T.AbstractButton {
     id: item
 
@@ -22,23 +24,16 @@ T.AbstractButton {
 
     background: Rectangle {
         radius: UI.Style.radiusSm
-        // Fades in on hover and clears at once, so moving along a list
-        // never lights two items. It comes before the colour so it sees
-        // the change in hover first.
         Behavior on color {
-            enabled: item.hovered
             ColorAnimation { duration: UI.Style.hoverDuration }
         }
-        color: item.down ? UI.Style.surfacePressed : item.hovered ? UI.Style.surfaceHover : item.current ? UI.Style.surfaceSelected : UI.Style.surfaceHoverClear
+        color: item.down ? UI.Style.surfaceControlPressed : item.hovered ? UI.Style.surfaceHover : item.current ? UI.Style.surfaceSelected : UI.Style.surfaceHoverClear
 
-        Rectangle {
-            visible: item.current
+        UI.SelectionPill {
             x: 0
             anchors.verticalCenter: parent.verticalCenter
-            width: 3
-            height: 16
-            radius: 2
-            color: UI.Style.accent
+            current: item.current
+            length: 16
         }
 
         UI.FocusRing {
@@ -66,7 +61,7 @@ T.AbstractButton {
                 id: label
                 anchors.verticalCenter: parent.verticalCenter
                 text: item.text
-                font.weight: item.current ? UI.Style.weightSemiBold : UI.Style.weightRegular
+                color: item.down ? UI.Style.inkPressed : UI.Style.ink
             }
         }
     }

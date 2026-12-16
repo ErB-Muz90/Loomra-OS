@@ -18,7 +18,7 @@ qt_standard_project_setup(REQUIRES 6.8)
 set(QT_QML_OUTPUT_DIRECTORY ${CMAKE_BINARY_DIR}/qml)
 
 file(GLOB QML_SOURCES RELATIVE ${CMAKE_CURRENT_SOURCE_DIR} qml/*.qml)
-set_source_files_properties(qml/Style.qml qml/Icons.qml PROPERTIES QT_QML_SINGLETON_TYPE TRUE)
+set_source_files_properties(qml/Style.qml qml/Icons.qml qml/SelectionTrail.qml PROPERTIES QT_QML_SINGLETON_TYPE TRUE)
 # Files in qml/ are listed by their bare names in the module.
 foreach(file ${QML_SOURCES})
     get_filename_component(name ${file} NAME)
