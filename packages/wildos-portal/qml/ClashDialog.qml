@@ -49,6 +49,10 @@ UI.AppWindow {
         property string iconName: win.clash.iconName
 
         Layout.fillWidth: true
+        // ChoiceCard sizes itself from its own layout, which this card
+        // replaces: without this, a description that wraps to more lines
+        // runs out of the card.
+        implicitHeight: contentItem.implicitHeight + topPadding + bottomPadding
         topPadding: 14
         bottomPadding: 14
         leftPadding: 16

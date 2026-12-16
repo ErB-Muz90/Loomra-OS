@@ -30,17 +30,18 @@ QString suggestKeepBothName(const QUrl &dest, bool isDir)
 {
     const QUrl folder = KIO::upUrl(dest);
     const QString fileName = dest.fileName();
-    if (!folder.isLocalFile()) {
-        return KFileUtils::suggestName(folder, fileName);
-    }
+    // Only a file has an extension: a folder called "app-2.6.9" becomes
+    // "app-2.6.9 (2)", not "app-2.6 (2).9".
     static QMimeDatabase db;
     const QString suffix = isDir ? QString() : db.suffixForFileName(fileName);
     const QString ext = suffix.isEmpty() ? QString() : QLatin1Char('.') + suffix;
     const QString base = fileName.left(fileName.size() - ext.size());
-    const QDir dir(folder.toLocalFile());
+    // On a network share the name is not looked up first; if it is taken
+    // too, the copy asks again.
+    const QDir dir(folder.isLocalFile() ? folder.toLocalFile() : QString());
     for (int n = 2;; ++n) {
         const QString name = QStringLiteral("%1 (%2)%3").arg(base).arg(n).arg(ext);
-        if (!dir.exists(name)) {
+        if (!folder.isLocalFile() || !dir.exists(name)) {
             return name;
         }
     }
