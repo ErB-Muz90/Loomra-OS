@@ -61,6 +61,11 @@ UI.AppWindow {
     // connected and comes back at once. The message being written stays
     // open, its draft filed on the server now.
     readonly property bool stayWarm: Notifier.enabled && Notifier.background && MailEngine.hasAccounts
+    // main.cpp lets the hidden window go after a while, unless something
+    // in it is still being written or open in a window of its own.
+    function canRelease() {
+        return !visible && !composing && popups.length === 0;
+    }
     onClosing: function (close) {
         if (composing) {
             composePane.composer.flushDraft();
@@ -340,6 +345,10 @@ UI.AppWindow {
     onSectionChanged: {
         if (!sectionFromOutside) {
             prefs.section = section;
+        }
+        // A page once made stays made.
+        if (section !== "mail") {
+            preloadPages = true;
         }
     }
 
@@ -824,7 +833,7 @@ UI.AppWindow {
             // after Mail opens, so the first click on their tabs doesn't wait.
             Loader {
                 id: calendarLoader
-                active: window.section === "calendar" || item !== null || window.preloadPages
+                active: window.section === "calendar" || window.preloadPages
                 asynchronous: true
                 visible: window.section === "calendar"
                 onVisibleChanged: if (visible) calendarIn.restart()
@@ -849,7 +858,7 @@ UI.AppWindow {
 
             Loader {
                 id: peopleLoader
-                active: window.section === "people" || item !== null || window.preloadPages
+                active: window.section === "people" || window.preloadPages
                 asynchronous: true
                 visible: window.section === "people"
                 onVisibleChanged: if (visible) peopleIn.restart()
@@ -894,7 +903,7 @@ UI.AppWindow {
             }
             Loader {
                 id: tasksLoader
-                active: window.section === "tasks" || item !== null || window.preloadPages
+                active: window.section === "tasks" || window.preloadPages
                 asynchronous: true
                 visible: window.section === "tasks"
                 onVisibleChanged: if (visible) tasksIn.restart()

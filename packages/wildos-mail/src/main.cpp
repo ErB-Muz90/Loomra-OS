@@ -105,79 +105,6 @@ QVariantMap fromMailto(const QString &arg)
 }
 }
 
-// Opening Mail again (or a mailto: link) brings the open window forward
-// instead of starting a second one.
-class Remote : public QObject
-{
-    Q_OBJECT
-    Q_CLASSINFO("D-Bus Interface", "org.wildos.Mail")
-
-public:
-    explicit Remote(QQmlApplicationEngine *engine)
-        : QObject(engine)
-        , m_engine(engine)
-    {
-    }
-
-public Q_SLOTS:
-    Q_SCRIPTABLE void open(const QString &arg)
-    {
-        const auto roots = m_engine->rootObjects();
-        if (roots.isEmpty()) {
-            return;
-        }
-        QObject *root = roots.constFirst();
-        // Google sends the browser back here after "Sign in with Google";
-        // Mail comes forward only if the sign-in was its own.
-        if (GoogleSignIn::isRedirect(arg)) {
-            const bool mine = GoogleSignIn::instance()->waiting();
-            GoogleSignIn::instance()->handleRedirect(arg);
-            if (mine) {
-                raise(m_engine);
-            }
-            return;
-        }
-        const QVariantMap mailto = fromMailto(arg);
-        if (!mailto.isEmpty()) {
-            QMetaObject::invokeMethod(root, "compose", Q_ARG(QVariant, mailto));
-        }
-        raise(m_engine);
-    }
-    // A new-mail notification's Open, from the copy of Mail that watches
-    // the Inbox while this window is closed.
-    Q_SCRIPTABLE void showMessage(const QString &key)
-    {
-        const auto roots = m_engine->rootObjects();
-        if (!roots.isEmpty() && !key.isEmpty()) {
-            QMetaObject::invokeMethod(roots.constFirst(), "showMessage", Q_ARG(QVariant, key));
-        }
-        raise(m_engine);
-    }
-    // wildos-mail --people or --tasks, or a task's reminder: that tab.
-    Q_SCRIPTABLE void showSection(const QString &section)
-    {
-        const auto roots = m_engine->rootObjects();
-        if (!roots.isEmpty()) {
-            QMetaObject::invokeMethod(roots.constFirst(), "showSection", Q_ARG(QVariant, section));
-        }
-        raise(m_engine);
-    }
-    // Calendar's launcher, or a reminder's Open: the Calendar tab, at the
-    // event if one is named.
-    Q_SCRIPTABLE void showCalendar(const QString &key, const QString &day)
-    {
-        const auto roots = m_engine->rootObjects();
-        if (!roots.isEmpty()) {
-            QMetaObject::invokeMethod(roots.constFirst(), "showCalendar", Q_ARG(QVariant, key),
-                                      Q_ARG(QVariant, QVariant::fromValue(QDate::fromString(day, Qt::ISODate))));
-        }
-        raise(m_engine);
-    }
-
-private:
-    QQmlApplicationEngine *m_engine;
-};
-
 // The same for Calendar: opening it again, or a reminder's Open, which
 // names an event and its day.
 class CalendarRemote : public QObject
@@ -505,6 +432,179 @@ QObject *showSplash(QQmlApplicationEngine *engine, bool calendar)
     return splash;
 }
 
+// Set when Mail, closed for ten minutes, ends and hands notifications to
+// the background copy.
+bool handOverOnQuit = false;
+
+// Mail's window and everything drawn in it. Closing it with background
+// notifications on only hides it (Main.qml), so it comes back at once. Left
+// hidden for ten minutes Mail ends and the background copy carries on
+// (the accounts watched, notifications shown) at its usual small memory.
+class WindowHost : public QObject
+{
+public:
+    explicit WindowHost(QObject *parent)
+        : QObject(parent)
+    {
+        m_release.setSingleShot(true);
+        m_release.setInterval(std::chrono::minutes(10));
+        connect(&m_release, &QTimer::timeout, this, &WindowHost::release);
+    }
+
+    ~WindowHost() override
+    {
+        m_engine.reset();
+    }
+
+    // The window, built first if it was let go.
+    QObject *root()
+    {
+        if (!m_engine) {
+            build(QSettings().value(QStringLiteral("Window/section")).toString() == QLatin1String("calendar"), false);
+        }
+        const auto roots = m_engine->rootObjects();
+        return roots.isEmpty() ? nullptr : roots.constFirst();
+    }
+
+    void raise()
+    {
+        if (auto *window = qobject_cast<QQuickWindow *>(root())) {
+            if (window->visibility() == QWindow::Minimized) {
+                window->showNormal();
+            }
+            window->show();
+            window->raise();
+            window->requestActivate();
+        }
+    }
+
+    // As Office apps do, a slow start shows Mail's splash (board 12.5): the
+    // window is built hidden behind it and shown as it fades.
+    void build(bool calendarSplash, bool first)
+    {
+        m_engine = std::make_unique<QQmlApplicationEngine>();
+        QObject::connect(m_engine.get(), &QQmlApplicationEngine::objectCreationFailed, this, []() {
+            QCoreApplication::exit(1);
+        }, Qt::QueuedConnection);
+        QObject *splash = showSplash(m_engine.get(), calendarSplash);
+        if (first) {
+            stopBackground();
+        }
+        if (splash) {
+            m_engine->setInitialProperties({{QStringLiteral("visible"), false}});
+        }
+        m_engine->loadFromModule("WildOS.Mail", "Main");
+        m_engine->setInitialProperties({});
+        auto *window = qobject_cast<QWindow *>(m_engine->rootObjects().value(0));
+        if (splash) {
+            if (window) {
+                QObject::connect(splash, SIGNAL(finished()), window, SLOT(show()));
+                QObject::connect(splash, SIGNAL(finished()), window, SLOT(requestActivate()));
+            }
+            QObject::connect(splash, SIGNAL(finished()), splash, SLOT(deleteLater()));
+            QMetaObject::invokeMethod(splash, "finish");
+        }
+        if (window) {
+            connect(window, &QWindow::visibleChanged, this, [this](bool visible) {
+                if (visible) {
+                    m_release.stop();
+                } else {
+                    m_release.start();
+                }
+            });
+        }
+    }
+
+private:
+    void release()
+    {
+        QObject *window = m_engine ? m_engine->rootObjects().value(0) : nullptr;
+        QVariant can;
+        if (!window || !QMetaObject::invokeMethod(window, "canRelease", Q_RETURN_ARG(QVariant, can)) || !can.toBool()) {
+            // A message being written or a window of its own still open:
+            // asked again later.
+            if (window && !window->property("visible").toBool()) {
+                m_release.start();
+            }
+            return;
+        }
+        // Mail ends and the small background copy takes over, so a Mail
+        // left closed costs no more memory than before it stayed warm.
+        handOverOnQuit = true;
+        QCoreApplication::quit();
+    }
+
+    std::unique_ptr<QQmlApplicationEngine> m_engine;
+    QTimer m_release;
+};
+
+// Opening Mail again (or a mailto: link) brings the window forward instead
+// of starting a second one, building it again if it was let go.
+class Remote : public QObject
+{
+    Q_OBJECT
+    Q_CLASSINFO("D-Bus Interface", "org.wildos.Mail")
+
+public:
+    explicit Remote(WindowHost *host)
+        : QObject(host)
+        , m_host(host)
+    {
+    }
+
+public Q_SLOTS:
+    Q_SCRIPTABLE void open(const QString &arg)
+    {
+        // Google sends the browser back here after "Sign in with Google";
+        // Mail comes forward only if the sign-in was its own.
+        if (GoogleSignIn::isRedirect(arg)) {
+            const bool mine = GoogleSignIn::instance()->waiting();
+            GoogleSignIn::instance()->handleRedirect(arg);
+            if (mine) {
+                m_host->raise();
+            }
+            return;
+        }
+        QObject *root = m_host->root();
+        const QVariantMap mailto = fromMailto(arg);
+        if (root && !mailto.isEmpty()) {
+            QMetaObject::invokeMethod(root, "compose", Q_ARG(QVariant, mailto));
+        }
+        m_host->raise();
+    }
+    // A new-mail notification's Open, from the copy of Mail that watches
+    // the Inbox while this window is closed.
+    Q_SCRIPTABLE void showMessage(const QString &key)
+    {
+        QObject *root = m_host->root();
+        if (root && !key.isEmpty()) {
+            QMetaObject::invokeMethod(root, "showMessage", Q_ARG(QVariant, key));
+        }
+        m_host->raise();
+    }
+    // wildos-mail --people or --tasks, or a task's reminder: that tab.
+    Q_SCRIPTABLE void showSection(const QString &section)
+    {
+        if (QObject *root = m_host->root()) {
+            QMetaObject::invokeMethod(root, "showSection", Q_ARG(QVariant, section));
+        }
+        m_host->raise();
+    }
+    // Calendar's launcher, or a reminder's Open: the Calendar tab, at the
+    // event if one is named.
+    Q_SCRIPTABLE void showCalendar(const QString &key, const QString &day)
+    {
+        if (QObject *root = m_host->root()) {
+            QMetaObject::invokeMethod(root, "showCalendar", Q_ARG(QVariant, key),
+                                      Q_ARG(QVariant, QVariant::fromValue(QDate::fromString(day, Qt::ISODate))));
+        }
+        m_host->raise();
+    }
+
+private:
+    WindowHost *m_host;
+};
+
 int main(int argc, char *argv[])
 {
     // Qt 6.8's QML garbage collector works in slices between frames, and a
@@ -593,39 +693,18 @@ int main(int argc, char *argv[])
         return 0;
     }
 
-    QQmlApplicationEngine engine;
-    QObject::connect(&engine, &QQmlApplicationEngine::objectCreationFailed, &app, []() {
-        QCoreApplication::exit(1);
-    }, Qt::QueuedConnection);
-    // Mail's splash (board 12.5) covers a slow start: the window is built
-    // hidden behind it and shown as it fades. Mail opens on the tab it was
-    // closed on (Main.qml), so when nothing asks for another the splash is
-    // that tab's too.
+    // Mail opens on the tab it was closed on (Main.qml), so when nothing
+    // asks for another the splash is that tab's too.
     const bool lastWasCalendar = section.isEmpty() && arg.isEmpty()
         && QSettings().value(QStringLiteral("Window/section")).toString() == QLatin1String("calendar");
-    QObject *splash = showSplash(&engine, calendar || lastWasCalendar);
-    stopBackground();
-    if (splash) {
-        engine.setInitialProperties({{QStringLiteral("visible"), false}});
-    }
-    engine.loadFromModule("WildOS.Mail", "Main");
-    engine.setInitialProperties({});
-    if (splash) {
-        auto *window = qobject_cast<QWindow *>(engine.rootObjects().value(engine.rootObjects().size() - 1));
-        if (window && window != splash) {
-            QObject::connect(splash, SIGNAL(finished()), window, SLOT(show()));
-            QObject::connect(splash, SIGNAL(finished()), window, SLOT(requestActivate()));
-            QMetaObject::invokeMethod(splash, "finish");
-        } else if (window) {
-            QMetaObject::invokeMethod(splash, "finish");
-        }
-    }
+    WindowHost host(nullptr);
+    host.build(calendar || lastWasCalendar, true);
 
-    auto *remote = new Remote(&engine);
+    auto *remote = new Remote(&host);
     if (bus.isConnected()) {
         bus.registerObject(objectPath, remote, QDBusConnection::ExportScriptableSlots);
         bus.registerService(serviceName);
-        (new DataService(&engine))->publish(true);
+        (new DataService(&app))->publish(true);
     }
     if (!arg.isEmpty()) {
         remote->open(arg);
@@ -663,6 +742,9 @@ int main(int argc, char *argv[])
     });
     const int result = app.exec();
     bus.unregisterService(serviceName);
+    if (handOverOnQuit && backgroundWanted()) {
+        QProcess::startDetached(QCoreApplication::applicationFilePath(), {QStringLiteral("--background")});
+    }
     return result;
 }
 
