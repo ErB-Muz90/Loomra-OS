@@ -596,8 +596,10 @@ IMPRESS = [
 # Contextual tabs, as Office's Table Design, Picture Format and Shape Format:
 # a tab whose last element lists LibreOffice selection contexts shows only
 # while the selection is one of them, as in LibreOffice's own tabbed
-# notebookbars. LibreOffice also brings such a tab to the front when it
-# appears, and goes back to Home (the "default" context) when it goes.
+# notebookbars. The patched ribbon (wildos-xp-ribbon-context.patch) names
+# them in the accent colour and, as Office does, opens one only for
+# something just inserted from the Insert tab; when such a tab goes, the
+# ribbon goes back to the tab it was on, or Home (the "default" context).
 HOME_CONTEXTS = ["default", "any"]
 SHAPE_CONTEXTS = ["Draw", "DrawLine", "3DObject", "MultiObject"]
 

@@ -1,0 +1,240 @@
+Description: Contextual ribbon tabs as Office has them, and Save, Undo and Redo by File
+ Office names contextual tabs (Table Design, Picture Format, Shape Format) in
+ its accent colour, and selecting a table or a picture brings its tabs into
+ the row without leaving the tab you are on; only something just inserted
+ takes you to its tab. LibreOffice switched to a contextual tab every time
+ its context came up, picking the last matching tab (Table Layout rather
+ than Table Design), and went to Home when it went.
+ In the Wild OS ribbon a tab whose page has contexts of its own (no "any" or
+ "default") is labelled in the accent colour. A context change shows and
+ hides tabs; it opens the first matching contextual tab only when the Insert
+ tab is current (an object just inserted from it), and when the current tab
+ goes away it returns to the ordinary tab that was open before, or Home.
+ The tab row also holds Save, Undo and Redo between File and the tabs, the
+ commands of Office's Quick Access Toolbar, as LibreOffice's own shortcuts
+ toolbox (with its controllers, so Undo greys out and has its list), filled
+ with those three rather than from notebookbarshortcuts.
+Author: Wild OS Developers <dev@wildos.io>
+Forwarded: not-needed
+
+--- a/vcl/source/control/tabctrl.cxx
++++ b/vcl/source/control/tabctrl.cxx
+@@ -2215,11 +2215,87 @@
+     disposeOnce();
+ }
+ 
++namespace
++{
++// Wild OS: a contextual tab (Table Design, Picture Format...) is one that only
++// shows for some selections.
++bool lcl_wildosContextual(const TabPage* pPage)
++{
++    return pPage && !pPage->HasContext(vcl::EnumContext::Context::Any)
++           && !pPage->HasContext(vcl::EnumContext::Context::Default);
++}
++
++// The ordinary tab each ribbon was on before a contextual tab took over.
++std::unordered_map<const NotebookbarTabControlBase*, sal_uInt16>& lcl_wildosPlainTabs()
++{
++    static std::unordered_map<const NotebookbarTabControlBase*, sal_uInt16> aTabs;
++    return aTabs;
++}
++
++// As Office does it: selecting a table or a picture brings its tabs into the
++// row without leaving the tab you are on. Only something just inserted from
++// the Insert tab takes you to its first tab. When the selection goes, so do
++// its tabs, and if you were on one you go back to where you were before.
++void lcl_wildosSetContext(NotebookbarTabControlBase& rTabs, vcl::EnumContext::Context eContext)
++{
++    const sal_uInt16 nCur = rTabs.GetCurPageId();
++    TabPage* pCur = rTabs.GetTabPage(nCur);
++    const bool bFromInsert = rTabs.GetPageName(nCur) == "InsertLabel";
++    if (pCur && !lcl_wildosContextual(pCur))
++        lcl_wildosPlainTabs()[&rTabs] = nCur;
++
++    sal_uInt16 nFirstContextual = 0;
++    sal_uInt16 nHome = 0;
++    std::vector<sal_uInt16> aShown;
++    for (sal_uInt16 nChild = 0; nChild < rTabs.GetPageCount(); ++nChild)
++    {
++        const sal_uInt16 nPageId = rTabs.GetPageId(nChild);
++        TabPage* pPage = rTabs.GetTabPage(nPageId);
++        if (!pPage)
++            continue;
++        const bool bShow = pPage->HasContext(eContext)
++                           || pPage->HasContext(vcl::EnumContext::Context::Any);
++        rTabs.SetPageVisible(nPageId, bShow);
++        if (bShow)
++            aShown.push_back(nPageId);
++        if (bShow && !nFirstContextual && lcl_wildosContextual(pPage))
++            nFirstContextual = nPageId;
++        if (!nHome && pPage->HasContext(vcl::EnumContext::Context::Default))
++            nHome = nPageId;
++    }
++
++    auto shown = [&aShown](sal_uInt16 nId) {
++        return std::find(aShown.begin(), aShown.end(), nId) != aShown.end();
++    };
++    if (nFirstContextual && bFromInsert)
++        rTabs.SetCurPageId(nFirstContextual);
++    else if (pCur && !shown(nCur))
++    {
++        auto it = lcl_wildosPlainTabs().find(&rTabs);
++        const sal_uInt16 nBack
++            = it != lcl_wildosPlainTabs().end() && shown(it->second) ? it->second : nHome;
++        if (nBack)
++            rTabs.SetCurPageId(nBack);
++    }
++    else if (pCur && rTabs.GetCurPageId() != nCur)
++        rTabs.SetCurPageId(nCur);
++}
++}
++
+ void NotebookbarTabControlBase::SetContext( vcl::EnumContext::Context eContext )
+ {
+     if (eLastContext == eContext)
+         return;
+ 
++    if (m_bWildOS)
++    {
++        lcl_wildosSetContext(*this, eContext);
++        eLastContext = eContext;
++        Resize();
++        Invalidate();
++        return;
++    }
++
+     bool bHandled = false;
+ 
+     TabPage* pPage = GetTabPage(mnCurPageId);
+@@ -2279,6 +2355,7 @@
+         pChevron->release();
+         xChevron.disposeAndClear();
+     }
++    lcl_wildosPlainTabs().erase(this);
+     m_pWildOSFile.disposeAndClear();
+     m_pWildOSSearch.disposeAndClear();
+     m_pShortcuts.disposeAndClear();
+@@ -2727,8 +2804,6 @@
+ 
+     if (m_bWildOS)
+     {
+-        if (m_pShortcuts)
+-            m_pShortcuts->Hide();
+         tools::Long nX = lcl_wpx(this, WILDOS_ROW_PADDING);
+         if (m_pWildOSFile)
+         {
+@@ -2737,6 +2812,18 @@
+                                            aSize);
+             nX += aSize.Width() + lcl_wpx(this, WILDOS_START_GAP);
+         }
++        // Save, Undo and Redo between File and the tabs, as Office keeps them
++        // in reach whatever tab is open.
++        if (m_pShortcuts && m_pShortcuts->GetItemCount())
++        {
++            const Size aSize(m_pShortcuts->CalcWindowSizePixel());
++            m_pShortcuts->SetPosSizePixel(Point(nX, (lcl_wpx(this, WILDOS_ROW_HEIGHT) - aSize.Height()) / 2),
++                                          aSize);
++            m_pShortcuts->Show();
++            nX += aSize.Width() + lcl_wpx(this, WILDOS_START_GAP);
++        }
++        else if (m_pShortcuts)
++            m_pShortcuts->Hide();
+ 
+         // Measured in the current tab's weight for every tab, so the row
+         // does not shift when another tab is picked.
+@@ -2972,6 +3059,9 @@
+         aFont.SetTransparent(true);
+         rRenderContext.SetFont(aFont);
+         Color aText = (bCurrent || bHover) ? rInk : lcl_mix(rWindow, rInk, 0.62);
++        // Contextual tabs are named in the accent colour, as Office does.
++        if (lcl_wildosContextual(GetTabPage(item.id())))
++            aText = rAccent;
+         if (!item.m_bEnabled || !IsEnabled())
+             aText = lcl_mix(rWindow, rInk, 0.35);
+         rRenderContext.SetTextColor(aText);
+--- a/sfx2/inc/notebookbar/NotebookbarTabControl.hxx
++++ b/sfx2/inc/notebookbar/NotebookbarTabControl.hxx
+@@ -16,6 +16,7 @@
+ 
+ namespace com::sun::star::uno { class XComponentContext; }
+ class ChangedUIEventListener;
++class SfxViewFrame;
+ class CommandPopupHandler;
+ 
+ class NotebookbarTabControl final : public NotebookbarTabControlBase
+@@ -31,6 +32,7 @@
+     virtual bool EventNotify( NotifyEvent& rNEvt ) override;
+     virtual void StateChanged(StateChangedType nStateChange) override;
+     virtual Size calculateRequisition() const override;
++    virtual bool set_property(const OUString& rKey, const OUString& rValue) override;
+ 
+ private:
+     // time-based debounce: track when the last tab switch via scroll happened
+@@ -48,6 +50,7 @@
+ 
+     std::unique_ptr<CommandPopupHandler> m_pCommandPopup;
+     css::uno::Reference<css::frame::XFrame> GetWildOSFrame() const;
++    void WildOSQuickAccess(SfxViewFrame* pViewFrm);
+ 
+     rtl::Reference<ChangedUIEventListener> m_pListener;
+     css::uno::Reference<css::frame::XFrame> m_xFrame;
+--- a/sfx2/source/notebookbar/NotebookbarTabControl.cxx
++++ b/sfx2/source/notebookbar/NotebookbarTabControl.cxx
+@@ -318,6 +318,48 @@
+     return NotebookbarTabControlBase::EventNotify( rNEvt );
+ }
+ 
++// Save, Undo and Redo sit in the tab row next to File, the commands Office
++// keeps in its Quick Access Toolbar. Fixed rather than read from
++// notebookbarshortcuts, which also lists the menu bar, Open and Print. The
++// row can be set up before the .ui turns the Wild OS look on, filling
++// LibreOffice's own list, so that is replaced.
++void NotebookbarTabControl::WildOSQuickAccess(SfxViewFrame* pViewFrm)
++{
++    if (pViewFrm && !m_xFrame.is())
++        m_xFrame = pViewFrm->GetFrame().GetFrameInterface();
++    if (m_xFrame.is())
++    {
++        m_bInitialized = true;
++        ToolBox* pToolBox = GetToolBox();
++        if (!pToolBox)
++        {
++            VclPtr<ShortcutsToolBox> pShortcuts = VclPtr<ShortcutsToolBox>::Create(this);
++            SetToolBox(pShortcuts.get());
++            pToolBox = pShortcuts.get();
++        }
++        if (pToolBox->GetItemCount() != 3
++            || pToolBox->GetItemCommand(pToolBox->GetItemId(0)) != ".uno:Save")
++        {
++            pToolBox->Clear();
++            pToolBox->SetPaintTransparent(true);
++            pToolBox->SetBackground();
++            for (const OUString& rCommand : { u".uno:Save"_ustr, u".uno:Undo"_ustr, u".uno:Redo"_ustr })
++                pToolBox->InsertItem(rCommand, m_xFrame, ToolBoxItemBits::ICON_ONLY,
++                                     Size(ICON_SIZE, ICON_SIZE));
++            Resize();
++        }
++    }
++}
++
++bool NotebookbarTabControl::set_property(const OUString& rKey, const OUString& rValue)
++{
++    const bool bWasWildOS = IsWildOS();
++    const bool bRet = NotebookbarTabControlBase::set_property(rKey, rValue);
++    if (!bWasWildOS && IsWildOS())
++        WildOSQuickAccess(SfxViewFrame::Current());
++    return bRet;
++}
++
+ void NotebookbarTabControl::StateChanged(StateChangedType nStateChange)
+ {
+     SfxViewFrame* pViewFrm = SfxViewFrame::Current();
+@@ -325,6 +367,7 @@
+     // menu button would.
+     if (IsWildOS())
+     {
++        WildOSQuickAccess(pViewFrm);
+         NotebookbarTabControlBase::StateChanged(nStateChange);
+         return;
+     }
