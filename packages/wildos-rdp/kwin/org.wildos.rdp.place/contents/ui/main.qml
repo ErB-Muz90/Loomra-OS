@@ -5,7 +5,12 @@ import org.kde.kwin as KWin
 // placing windows to the compositor, so this script does it for wildos-rdp:
 // the client keeps each app's place between sessions (Placements and
 // SavePlacement on org.wildos.RemoteApp), and this puts the app's first
-// window there as it opens and reports where it is moved to.
+// window there as it opens and reports where it is moved to. Only a place
+// the person chose counts: one dragged to, not one a maximise, a tile or an
+// arranged desktop gave it.
+//
+// The loading window an app opens in while Windows gets it ready comes up
+// in the middle of the screen the person is using, where they clicked.
 //
 // Every other window goes where Windows has it, as it would on Windows: an
 // app that lays out windows of its own (a bar along the top, panels below)
@@ -93,7 +98,7 @@ Item {
     }
 
     function remember(window) {
-        if (!root.placeable(window)) {
+        if (!root.placeable(window) || window.maximizeMode !== 0 || window.tile) {
             return;
         }
         const g = window.frameGeometry;
@@ -102,15 +107,25 @@ Item {
         root.call("SavePlacement", [app, Math.round(g.x), Math.round(g.y)]);
     }
 
+    function centre(window) {
+        const g = window.frameGeometry;
+        const area = KWin.Workspace.clientArea(KWin.Workspace.PlacementArea, KWin.Workspace.activeScreen, KWin.Workspace.currentDesktop);
+        if (!area || area.width <= 0) {
+            return;
+        }
+        const x = area.x + Math.max(0, (area.width - g.width) / 2);
+        const y = area.y + Math.max(0, (area.height - g.height) / 2);
+        window.frameGeometry = Qt.rect(Math.round(x), Math.round(y), g.width, g.height);
+    }
+
     function track(window) {
+        // Every change goes to Windows, so the app there is where it is here;
+        // only the person's own moves are kept as the app's place.
         window.frameGeometryChanged.connect(() => {
             if (window.move || window.resize || window.deleted) {
                 return;
             }
-            Qt.callLater(() => {
-                root.remember(window);
-                root.report(window);
-            });
+            Qt.callLater(() => root.report(window));
         });
         window.interactiveMoveResizeFinished.connect(() => {
             root.remember(window);
@@ -167,7 +182,9 @@ Item {
                 if (offer && offer.key !== undefined) {
                     root.keys[String(window.internalId)] = String(offer.key);
                 }
-                if (offer && offer.x !== undefined && !window.fullScreen) {
+                if (offer && offer.loading) {
+                    root.centre(window);
+                } else if (offer && offer.x !== undefined && !window.fullScreen) {
                     const at = root.clamped(window, offer.x, offer.y);
                     const now = window.frameGeometry;
                     window.frameGeometry = Qt.rect(at.x, at.y, now.width, now.height);
