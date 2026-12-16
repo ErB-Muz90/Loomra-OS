@@ -4,6 +4,7 @@
 #include <QDBusConnection>
 #include <QDBusMessage>
 #include <QDBusPendingCall>
+#include <QDBusPendingCallWatcher>
 #include <QDir>
 #include <QFile>
 #include <QJsonArray>
@@ -74,18 +75,21 @@ bool KWinPlace::resizeAroundCentre(QWindow *window, const QString &appId, const 
     if (!file.commit()) {
         return false;
     }
+    // Never waited for: the loading window's animation and the app's first
+    // frames run on this thread. Scripting.start runs every script loaded
+    // and not yet running, where ScriptN.run could name another script once
+    // KWin reuses the number.
     QDBusConnection bus = QDBusConnection::sessionBus();
-    const QDBusMessage loaded = bus.call(kwinCall(QStringLiteral("/Scripting"), QStringLiteral("org.kde.kwin.Scripting"),
-                                                  QStringLiteral("loadDeclarativeScript"), {path, name}),
-                                         QDBus::Block, 500);
-    const int id = loaded.arguments().value(0).toInt();
-    bool ok = loaded.type() == QDBusMessage::ReplyMessage && id >= 0;
-    if (ok) {
-        const QDBusMessage ran = bus.call(kwinCall(QStringLiteral("/Scripting/Script%1").arg(id), QStringLiteral("org.kde.kwin.Script"),
-                                                   QStringLiteral("run"), {}),
-                                          QDBus::Block, 500);
-        ok = ran.type() == QDBusMessage::ReplyMessage;
-    }
+    auto *loading = new QDBusPendingCallWatcher(
+        bus.asyncCall(kwinCall(QStringLiteral("/Scripting"), QStringLiteral("org.kde.kwin.Scripting"), QStringLiteral("loadDeclarativeScript"), {path, name})),
+        window);
+    QObject::connect(loading, &QDBusPendingCallWatcher::finished, window, [loading] {
+        const QDBusMessage loaded = loading->reply();
+        if (loaded.type() == QDBusMessage::ReplyMessage && loaded.arguments().value(0).toInt() >= 0) {
+            QDBusConnection::sessionBus().asyncCall(kwinCall(QStringLiteral("/Scripting"), QStringLiteral("org.kde.kwin.Scripting"), QStringLiteral("start"), {}));
+        }
+        loading->deleteLater();
+    });
     // KWin has read the file once the script is running; the script is
     // unloaded when it has had time to run.
     QTimer::singleShot(2000, [name, path] {
@@ -93,5 +97,5 @@ bool KWinPlace::resizeAroundCentre(QWindow *window, const QString &appId, const 
             kwinCall(QStringLiteral("/Scripting"), QStringLiteral("org.kde.kwin.Scripting"), QStringLiteral("unloadScript"), {name}));
         QFile::remove(path);
     });
-    return ok;
+    return true;
 }
