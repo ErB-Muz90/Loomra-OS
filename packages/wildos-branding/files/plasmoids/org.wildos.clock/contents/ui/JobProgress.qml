@@ -48,6 +48,36 @@ ColumnLayout {
     // while later files come from folders inside it.
     property string fromFolder: ""
     property var samples: []
+    // How far along the graph and the bar have got. KIO changes its totals
+    // as it goes (a skipped or overwritten file comes off the count, a
+    // folder it reaches adds to it), so the share done can step back or
+    // swap between bytes and items; held here it only ever moves right.
+    property real progress: 0
+    // The speed graph: points of {p, s}, one each time the copy moved on,
+    // with s the average speed reported since the point before. Nothing is
+    // added while the copy stands still, so a question about a file that
+    // already exists, or a file being skipped, holds the line where it is.
+    property var points: []
+    property real speedSum: 0
+    property int speedCount: 0
+
+    onPercentChanged: progress = Math.min(100, Math.max(progress, percent))
+
+    function sampleGraph() {
+        if (speed > 0) {
+            speedSum += speed;
+            speedCount++;
+        }
+        const last = points.length > 0 ? points[points.length - 1].p : 0;
+        if (progress - last < 0.25 || speedCount === 0) {
+            return;
+        }
+        const list = points.slice(-400);
+        list.push({ p: progress, s: speedSum / speedCount });
+        points = list;
+        speedSum = 0;
+        speedCount = 0;
+    }
 
     signal killRequested()
 
@@ -170,6 +200,7 @@ ColumnLayout {
         if (details && details.descriptionValue1) {
             fromFolder = folderOf(details.descriptionValue1);
         }
+        progress = Math.min(100, percent);
     }
 
     // One sample a second: how far along against how fast, so the graph
@@ -183,6 +214,7 @@ ColumnLayout {
             const list = job.samples.slice(-240);
             list.push({ p: job.percent, s: job.speed });
             job.samples = list;
+            job.sampleGraph();
         }
     }
 
@@ -246,7 +278,7 @@ ColumnLayout {
         Layout.topMargin: 12
 
         UI.Label {
-            text: job.suspended ? qsTr("Paused at %1%").arg(Math.round(job.percent)) : qsTr("%1% complete").arg(Math.round(job.percent))
+            text: job.suspended ? qsTr("Paused at %1%").arg(Math.round(job.progress)) : qsTr("%1% complete").arg(Math.round(job.progress))
             size: job.toast ? 22 : 18
             font.weight: UI.Style.weightSemiBold
         }
@@ -273,7 +305,7 @@ ColumnLayout {
         clip: true
 
         Rectangle {
-            width: parent.width * job.percent / 100
+            width: parent.width * job.progress / 100
             height: parent.height
             radius: job.expanded ? 0 : 3
             color: job.expanded ? UI.Style.accentAlpha(0.12, 0.10) : UI.Style.accent
@@ -287,22 +319,23 @@ ColumnLayout {
             onLineChanged: requestPaint()
             Connections {
                 target: job
-                function onSamplesChanged() {
+                function onPointsChanged() {
                     canvas.requestPaint();
                 }
             }
             onPaint: {
                 const ctx = getContext("2d");
                 ctx.reset();
-                const points = job.samples.filter(s => s.p > 0);
-                if (points.length < 2) {
+                const points = job.points;
+                if (points.length === 0) {
                     return;
                 }
                 const top = Math.max(...points.map(s => s.s)) * 1.15 || 1;
-                const x = s => width * s.p / 100;
+                const x = s => width * Math.min(100, s.p) / 100;
                 const y = s => height - (height - 6) * s.s / top;
+                // From the lower left corner: no speed before the first file.
                 ctx.beginPath();
-                ctx.moveTo(x(points[0]), height);
+                ctx.moveTo(0, height);
                 for (const s of points) {
                     ctx.lineTo(x(s), y(s));
                 }
@@ -313,7 +346,7 @@ ColumnLayout {
                 ctx.fill();
                 ctx.globalAlpha = 1;
                 ctx.beginPath();
-                ctx.moveTo(x(points[0]), y(points[0]));
+                ctx.moveTo(0, height);
                 for (const s of points) {
                     ctx.lineTo(x(s), y(s));
                 }
