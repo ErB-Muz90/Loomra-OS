@@ -123,6 +123,11 @@ application/vnd.microsoft.portable-executable=org.wildos.run.desktop
 # Shortcuts Windows apps put on the shared Desktop open in Windows mode.
 application/x-ms-shortcut=org.wildos.winmode.shortcut.desktop
 
+# AppImages open in their installer, which puts them in Start or runs them
+# once.
+application/vnd.appimage=org.wildos.appimage.desktop
+application/x-iso9660-appimage=org.wildos.appimage.desktop
+
 # Documents, spreadsheets and presentations open in Write, Tables and Slides,
 # under LibreOffice's
 # launcher ids. Windows mode's "Open Windows files in Windows apps" writes

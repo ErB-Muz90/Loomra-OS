@@ -2,6 +2,120 @@
 <!DOCTYPE TS>
 <TS version="2.1" language="ko">
     <context>
+        <name>AppImageSetup</name>
+        <message>
+            <source>The Applications folder in your Home folder couldn't be made.</source>
+            <translation>홈 폴더에 Applications 폴더를 만들 수 없습니다.</translation>
+        </message>
+        <message>
+            <source>The file can't be read. It may have been moved, or the drive taken out.</source>
+            <translation>파일을 읽을 수 없습니다. 이동되었거나 드라이브가 분리되었을 수 있습니다.</translation>
+        </message>
+        <message>
+            <source>There isn't enough free space. It needs %1 MB.</source>
+            <translation>여유 공간이 부족합니다. %1 MB가 필요합니다.</translation>
+        </message>
+        <message>
+            <source>Wild OS couldn't write to the Applications folder in your Home folder.</source>
+            <translation>Wild OS가 홈 폴더의 Applications 폴더에 쓸 수 없습니다.</translation>
+        </message>
+        <message>
+            <source>Wild OS couldn't add it to Start.</source>
+            <translation>Wild OS가 시작에 추가하지 못했습니다.</translation>
+        </message>
+        <message>
+            <source>This file isn't an app that can be installed.</source>
+            <translation>이 파일은 설치할 수 있는 앱이 아닙니다.</translation>
+        </message>
+        <message>
+            <source>%1 is made for a different type of processor, so it can't run on this PC. Download the version marked x86_64 or amd64 instead.</source>
+            <translation>%1은(는) 다른 종류의 프로세서용이라 이 PC에서 실행할 수 없습니다. 대신 x86_64 또는 amd64로 표시된 버전을 다운로드하세요.</translation>
+        </message>
+        <message>
+            <source>%1 can't run from here. Copy it to a folder in Home, such as Downloads, and try again.</source>
+            <translation>%1은(는) 여기에서 실행할 수 없습니다. 다운로드 같은 홈 안의 폴더에 복사한 후 다시 시도하세요.</translation>
+        </message>
+    </context>
+    <context>
+        <name>AppImageWindow</name>
+        <message>
+            <source>Updating %1</source>
+            <translation>%1 업데이트 중</translation>
+        </message>
+        <message>
+            <source>This app can't be installed</source>
+            <translation>이 앱은 설치할 수 없습니다</translation>
+        </message>
+        <message>
+            <source>%1 is installed</source>
+            <translation>%1이(가) 설치되었습니다</translation>
+        </message>
+        <message>
+            <source>%1 is already installed</source>
+            <translation>%1이(가) 이미 설치되어 있습니다</translation>
+        </message>
+        <message>
+            <source>Update %1?</source>
+            <translation>%1을(를) 업데이트하시겠습니까?</translation>
+        </message>
+        <message>
+            <source>This is the installed copy, and it's already in Start.</source>
+            <translation>설치된 복사본이며, 이미 시작에 있습니다.</translation>
+        </message>
+        <message>
+            <source>This version is already installed. Installing it again repairs it.</source>
+            <translation>이 버전은 이미 설치되어 있습니다. 다시 설치하면 복구됩니다.</translation>
+        </message>
+        <message>
+            <source>Version %1 is installed now. Updating replaces it and keeps your settings.</source>
+            <translation>현재 버전 %1이(가) 설치되어 있습니다. 업데이트하면 교체되며 설정은 유지됩니다.</translation>
+        </message>
+        <message>
+            <source>An earlier copy is installed now. Updating replaces it and keeps your settings.</source>
+            <translation>현재 이전 복사본이 설치되어 있습니다. 업데이트하면 교체되며 설정은 유지됩니다.</translation>
+        </message>
+        <message>
+            <source>This app didn't come from the Store. Installing puts a copy in your Applications folder and adds it to Start, so it opens like any other app.</source>
+            <translation>이 앱은 Store에서 받은 앱이 아닙니다. 설치하면 Applications 폴더에 복사본이 들어가고 시작에 추가되어 다른 앱처럼 열 수 있습니다.</translation>
+        </message>
+        <message>
+            <source>Goes in Start</source>
+            <translation>시작에 추가됨</translation>
+        </message>
+        <message>
+            <source>Version %1</source>
+            <translation>버전 %1</translation>
+        </message>
+        <message>
+            <source>Uninstall it any time in Settings</source>
+            <translation>언제든지 설정에서 제거할 수 있습니다</translation>
+        </message>
+        <message>
+            <source>Adding it to Start</source>
+            <translation>시작에 추가하는 중</translation>
+        </message>
+        <message>
+            <source>Copying it to your Applications folder</source>
+            <translation>Applications 폴더에 복사하는 중</translation>
+        </message>
+        <message>
+            <source>Just run it once</source>
+            <translation>한 번만 실행</translation>
+        </message>
+        <message>
+            <source>Run in safe box</source>
+            <translation>안전 상자에서 실행</translation>
+        </message>
+        <message>
+            <source>Reinstall</source>
+            <translation>다시 설치</translation>
+        </message>
+        <message>
+            <source>Update</source>
+            <translation>업데이트</translation>
+        </message>
+    </context>
+    <context>
         <name>Bridge</name>
         <message>
             <source>This file isn't a Windows program, or it's damaged. Check where it came from and download it again.</source>

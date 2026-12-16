@@ -2,6 +2,120 @@
 <!DOCTYPE TS>
 <TS version="2.1" language="lt">
     <context>
+        <name>AppImageSetup</name>
+        <message>
+            <source>The Applications folder in your Home folder couldn't be made.</source>
+            <translation>Nepavyko sukurti aplanko „Applications“ jūsų namų aplanke.</translation>
+        </message>
+        <message>
+            <source>The file can't be read. It may have been moved, or the drive taken out.</source>
+            <translation>Failo nepavyksta perskaityti. Galbūt jis buvo perkeltas arba ištrauktas diskas.</translation>
+        </message>
+        <message>
+            <source>There isn't enough free space. It needs %1 MB.</source>
+            <translation>Nepakanka laisvos vietos. Reikia %1 MB.</translation>
+        </message>
+        <message>
+            <source>Wild OS couldn't write to the Applications folder in your Home folder.</source>
+            <translation>Wild OS nepavyko įrašyti į aplanką „Applications“ jūsų namų aplanke.</translation>
+        </message>
+        <message>
+            <source>Wild OS couldn't add it to Start.</source>
+            <translation>Wild OS nepavyko jos įtraukti į Pradžią.</translation>
+        </message>
+        <message>
+            <source>This file isn't an app that can be installed.</source>
+            <translation>Šis failas nėra programa, kurią galima įdiegti.</translation>
+        </message>
+        <message>
+            <source>%1 is made for a different type of processor, so it can't run on this PC. Download the version marked x86_64 or amd64 instead.</source>
+            <translation>%1 sukurta kitokio tipo procesoriui, todėl šiame kompiuteryje negali veikti. Vietoj jos atsisiųskite versiją, pažymėtą x86_64 arba amd64.</translation>
+        </message>
+        <message>
+            <source>%1 can't run from here. Copy it to a folder in Home, such as Downloads, and try again.</source>
+            <translation>%1 negali veikti iš čia. Nukopijuokite ją į aplanką savo namų aplanke, pvz., Atsisiuntimai, ir bandykite dar kartą.</translation>
+        </message>
+    </context>
+    <context>
+        <name>AppImageWindow</name>
+        <message>
+            <source>Updating %1</source>
+            <translation>Naujinama %1</translation>
+        </message>
+        <message>
+            <source>This app can't be installed</source>
+            <translation>Šios programos negalima įdiegti</translation>
+        </message>
+        <message>
+            <source>%1 is installed</source>
+            <translation>%1 įdiegta</translation>
+        </message>
+        <message>
+            <source>%1 is already installed</source>
+            <translation>%1 jau įdiegta</translation>
+        </message>
+        <message>
+            <source>Update %1?</source>
+            <translation>Naujinti %1?</translation>
+        </message>
+        <message>
+            <source>This is the installed copy, and it's already in Start.</source>
+            <translation>Tai įdiegta kopija, ir ji jau yra Pradžioje.</translation>
+        </message>
+        <message>
+            <source>This version is already installed. Installing it again repairs it.</source>
+            <translation>Ši versija jau įdiegta. Įdiegus ją dar kartą, ji pataisoma.</translation>
+        </message>
+        <message>
+            <source>Version %1 is installed now. Updating replaces it and keeps your settings.</source>
+            <translation>Dabar įdiegta %1 versija. Naujinant ji pakeičiama, o jūsų parametrai išlieka.</translation>
+        </message>
+        <message>
+            <source>An earlier copy is installed now. Updating replaces it and keeps your settings.</source>
+            <translation>Dabar įdiegta ankstesnė kopija. Naujinant ji pakeičiama, o jūsų parametrai išlieka.</translation>
+        </message>
+        <message>
+            <source>This app didn't come from the Store. Installing puts a copy in your Applications folder and adds it to Start, so it opens like any other app.</source>
+            <translation>Ši programa gauta ne iš Store. Diegiant jos kopija įdedama į aplanką „Applications“ ir įtraukiama į Pradžią, todėl ji atsidaro kaip bet kuri kita programa.</translation>
+        </message>
+        <message>
+            <source>Goes in Start</source>
+            <translation>Bus Pradžioje</translation>
+        </message>
+        <message>
+            <source>Version %1</source>
+            <translation>Versija %1</translation>
+        </message>
+        <message>
+            <source>Uninstall it any time in Settings</source>
+            <translation>Pašalinti galite bet kada Parametruose</translation>
+        </message>
+        <message>
+            <source>Adding it to Start</source>
+            <translation>Įtraukiama į Pradžią</translation>
+        </message>
+        <message>
+            <source>Copying it to your Applications folder</source>
+            <translation>Kopijuojama į aplanką „Applications“</translation>
+        </message>
+        <message>
+            <source>Just run it once</source>
+            <translation>Tik paleisti kartą</translation>
+        </message>
+        <message>
+            <source>Run in safe box</source>
+            <translation>Vykdyti saugioje dėžėje</translation>
+        </message>
+        <message>
+            <source>Reinstall</source>
+            <translation>Įdiegti iš naujo</translation>
+        </message>
+        <message>
+            <source>Update</source>
+            <translation>Naujinti</translation>
+        </message>
+    </context>
+    <context>
         <name>Bridge</name>
         <message>
             <source>This file isn't a Windows program, or it's damaged. Check where it came from and download it again.</source>

@@ -2,6 +2,120 @@
 <!DOCTYPE TS>
 <TS version="2.1" language="nl">
     <context>
+        <name>AppImageSetup</name>
+        <message>
+            <source>The Applications folder in your Home folder couldn't be made.</source>
+            <translation>De map Applications in je persoonlijke map kan niet worden gemaakt.</translation>
+        </message>
+        <message>
+            <source>The file can't be read. It may have been moved, or the drive taken out.</source>
+            <translation>Het bestand kan niet worden gelezen. Het is misschien verplaatst, of het station is losgekoppeld.</translation>
+        </message>
+        <message>
+            <source>There isn't enough free space. It needs %1 MB.</source>
+            <translation>Er is niet genoeg vrije ruimte. Er is %1 MB nodig.</translation>
+        </message>
+        <message>
+            <source>Wild OS couldn't write to the Applications folder in your Home folder.</source>
+            <translation>Wild OS kan niet schrijven naar de map Applications in je persoonlijke map.</translation>
+        </message>
+        <message>
+            <source>Wild OS couldn't add it to Start.</source>
+            <translation>Wild OS kan het niet toevoegen aan Start.</translation>
+        </message>
+        <message>
+            <source>This file isn't an app that can be installed.</source>
+            <translation>Dit bestand is geen app die kan worden geïnstalleerd.</translation>
+        </message>
+        <message>
+            <source>%1 is made for a different type of processor, so it can't run on this PC. Download the version marked x86_64 or amd64 instead.</source>
+            <translation>%1 is gemaakt voor een ander type processor en kan dus niet draaien op deze pc. Download in plaats daarvan de versie met x86_64 of amd64.</translation>
+        </message>
+        <message>
+            <source>%1 can't run from here. Copy it to a folder in Home, such as Downloads, and try again.</source>
+            <translation>%1 kan niet vanaf hier draaien. Kopieer het naar een map in je persoonlijke map, zoals Downloads, en probeer het opnieuw.</translation>
+        </message>
+    </context>
+    <context>
+        <name>AppImageWindow</name>
+        <message>
+            <source>Updating %1</source>
+            <translation>%1 wordt bijgewerkt</translation>
+        </message>
+        <message>
+            <source>This app can't be installed</source>
+            <translation>Deze app kan niet worden geïnstalleerd</translation>
+        </message>
+        <message>
+            <source>%1 is installed</source>
+            <translation>%1 is geïnstalleerd</translation>
+        </message>
+        <message>
+            <source>%1 is already installed</source>
+            <translation>%1 is al geïnstalleerd</translation>
+        </message>
+        <message>
+            <source>Update %1?</source>
+            <translation>%1 bijwerken?</translation>
+        </message>
+        <message>
+            <source>This is the installed copy, and it's already in Start.</source>
+            <translation>Dit is de geïnstalleerde kopie en deze staat al in Start.</translation>
+        </message>
+        <message>
+            <source>This version is already installed. Installing it again repairs it.</source>
+            <translation>Deze versie is al geïnstalleerd. Opnieuw installeren herstelt deze.</translation>
+        </message>
+        <message>
+            <source>Version %1 is installed now. Updating replaces it and keeps your settings.</source>
+            <translation>Versie %1 is nu geïnstalleerd. Bijwerken vervangt deze en je instellingen blijven bewaard.</translation>
+        </message>
+        <message>
+            <source>An earlier copy is installed now. Updating replaces it and keeps your settings.</source>
+            <translation>Er is nu een eerdere kopie geïnstalleerd. Bijwerken vervangt deze en je instellingen blijven bewaard.</translation>
+        </message>
+        <message>
+            <source>This app didn't come from the Store. Installing puts a copy in your Applications folder and adds it to Start, so it opens like any other app.</source>
+            <translation>Deze app komt niet uit de Store. Bij installeren komt er een kopie in je map Applications en wordt de app toegevoegd aan Start, zodat deze opent zoals elke andere app.</translation>
+        </message>
+        <message>
+            <source>Goes in Start</source>
+            <translation>Komt in Start</translation>
+        </message>
+        <message>
+            <source>Version %1</source>
+            <translation>Versie %1</translation>
+        </message>
+        <message>
+            <source>Uninstall it any time in Settings</source>
+            <translation>Je kunt het altijd verwijderen in Instellingen</translation>
+        </message>
+        <message>
+            <source>Adding it to Start</source>
+            <translation>Toevoegen aan Start</translation>
+        </message>
+        <message>
+            <source>Copying it to your Applications folder</source>
+            <translation>Kopiëren naar je map Applications</translation>
+        </message>
+        <message>
+            <source>Just run it once</source>
+            <translation>Eén keer uitvoeren</translation>
+        </message>
+        <message>
+            <source>Run in safe box</source>
+            <translation>Uitvoeren in veilige box</translation>
+        </message>
+        <message>
+            <source>Reinstall</source>
+            <translation>Opnieuw installeren</translation>
+        </message>
+        <message>
+            <source>Update</source>
+            <translation>Bijwerken</translation>
+        </message>
+    </context>
+    <context>
         <name>Bridge</name>
         <message>
             <source>This file isn't a Windows program, or it's damaged. Check where it came from and download it again.</source>

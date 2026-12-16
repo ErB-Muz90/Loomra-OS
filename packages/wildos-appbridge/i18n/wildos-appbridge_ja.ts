@@ -2,6 +2,120 @@
 <!DOCTYPE TS>
 <TS version="2.1" language="ja">
     <context>
+        <name>AppImageSetup</name>
+        <message>
+            <source>The Applications folder in your Home folder couldn't be made.</source>
+            <translation>ホーム フォルダーに Applications フォルダーを作成できませんでした。</translation>
+        </message>
+        <message>
+            <source>The file can't be read. It may have been moved, or the drive taken out.</source>
+            <translation>ファイルを読み取れません。移動されたか、ドライブが取り外された可能性があります。</translation>
+        </message>
+        <message>
+            <source>There isn't enough free space. It needs %1 MB.</source>
+            <translation>空き領域が足りません。%1 MB 必要です。</translation>
+        </message>
+        <message>
+            <source>Wild OS couldn't write to the Applications folder in your Home folder.</source>
+            <translation>Wild OS はホーム フォルダー内の Applications フォルダーに書き込めませんでした。</translation>
+        </message>
+        <message>
+            <source>Wild OS couldn't add it to Start.</source>
+            <translation>Wild OS はスタートに追加できませんでした。</translation>
+        </message>
+        <message>
+            <source>This file isn't an app that can be installed.</source>
+            <translation>このファイルはインストールできるアプリではありません。</translation>
+        </message>
+        <message>
+            <source>%1 is made for a different type of processor, so it can't run on this PC. Download the version marked x86_64 or amd64 instead.</source>
+            <translation>%1 は別の種類のプロセッサ用に作られているため、この PC では実行できません。代わりに x86_64 または amd64 と書かれたバージョンをダウンロードしてください。</translation>
+        </message>
+        <message>
+            <source>%1 can't run from here. Copy it to a folder in Home, such as Downloads, and try again.</source>
+            <translation>%1 はここからは実行できません。ダウンロードなど、ホーム内のフォルダーにコピーしてから、もう一度お試しください。</translation>
+        </message>
+    </context>
+    <context>
+        <name>AppImageWindow</name>
+        <message>
+            <source>Updating %1</source>
+            <translation>%1 を更新しています</translation>
+        </message>
+        <message>
+            <source>This app can't be installed</source>
+            <translation>このアプリはインストールできません</translation>
+        </message>
+        <message>
+            <source>%1 is installed</source>
+            <translation>%1 がインストールされました</translation>
+        </message>
+        <message>
+            <source>%1 is already installed</source>
+            <translation>%1 は既にインストールされています</translation>
+        </message>
+        <message>
+            <source>Update %1?</source>
+            <translation>%1 を更新しますか?</translation>
+        </message>
+        <message>
+            <source>This is the installed copy, and it's already in Start.</source>
+            <translation>これはインストール済みのコピーで、既にスタートにあります。</translation>
+        </message>
+        <message>
+            <source>This version is already installed. Installing it again repairs it.</source>
+            <translation>このバージョンは既にインストールされています。もう一度インストールすると修復されます。</translation>
+        </message>
+        <message>
+            <source>Version %1 is installed now. Updating replaces it and keeps your settings.</source>
+            <translation>現在バージョン %1 がインストールされています。更新すると置き換えられ、設定はそのまま残ります。</translation>
+        </message>
+        <message>
+            <source>An earlier copy is installed now. Updating replaces it and keeps your settings.</source>
+            <translation>現在、以前のコピーがインストールされています。更新すると置き換えられ、設定はそのまま残ります。</translation>
+        </message>
+        <message>
+            <source>This app didn't come from the Store. Installing puts a copy in your Applications folder and adds it to Start, so it opens like any other app.</source>
+            <translation>このアプリは Store から入手したものではありません。インストールすると Applications フォルダーにコピーされ、スタートに追加されるので、ほかのアプリと同じように開けます。</translation>
+        </message>
+        <message>
+            <source>Goes in Start</source>
+            <translation>スタートに追加されます</translation>
+        </message>
+        <message>
+            <source>Version %1</source>
+            <translation>バージョン %1</translation>
+        </message>
+        <message>
+            <source>Uninstall it any time in Settings</source>
+            <translation>設定からいつでもアンインストールできます</translation>
+        </message>
+        <message>
+            <source>Adding it to Start</source>
+            <translation>スタートに追加しています</translation>
+        </message>
+        <message>
+            <source>Copying it to your Applications folder</source>
+            <translation>Applications フォルダーにコピーしています</translation>
+        </message>
+        <message>
+            <source>Just run it once</source>
+            <translation>1 回だけ実行</translation>
+        </message>
+        <message>
+            <source>Run in safe box</source>
+            <translation>セーフ ボックスで実行</translation>
+        </message>
+        <message>
+            <source>Reinstall</source>
+            <translation>再インストール</translation>
+        </message>
+        <message>
+            <source>Update</source>
+            <translation>更新</translation>
+        </message>
+    </context>
+    <context>
         <name>Bridge</name>
         <message>
             <source>This file isn't a Windows program, or it's damaged. Check where it came from and download it again.</source>

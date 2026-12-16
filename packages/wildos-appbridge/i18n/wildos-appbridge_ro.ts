@@ -2,6 +2,120 @@
 <!DOCTYPE TS>
 <TS version="2.1" language="ro">
     <context>
+        <name>AppImageSetup</name>
+        <message>
+            <source>The Applications folder in your Home folder couldn't be made.</source>
+            <translation>Folderul Applications din folderul personal nu a putut fi creat.</translation>
+        </message>
+        <message>
+            <source>The file can't be read. It may have been moved, or the drive taken out.</source>
+            <translation>Fișierul nu poate fi citit. Poate a fost mutat sau unitatea a fost scoasă.</translation>
+        </message>
+        <message>
+            <source>There isn't enough free space. It needs %1 MB.</source>
+            <translation>Nu există suficient spațiu liber. Sunt necesari %1 MB.</translation>
+        </message>
+        <message>
+            <source>Wild OS couldn't write to the Applications folder in your Home folder.</source>
+            <translation>Wild OS nu a putut scrie în folderul Applications din folderul personal.</translation>
+        </message>
+        <message>
+            <source>Wild OS couldn't add it to Start.</source>
+            <translation>Wild OS nu a putut să o adauge în Start.</translation>
+        </message>
+        <message>
+            <source>This file isn't an app that can be installed.</source>
+            <translation>Acest fișier nu este o aplicație care poate fi instalată.</translation>
+        </message>
+        <message>
+            <source>%1 is made for a different type of processor, so it can't run on this PC. Download the version marked x86_64 or amd64 instead.</source>
+            <translation>%1 este creată pentru alt tip de procesor, deci nu poate rula pe acest PC. Descărcați în schimb versiunea marcată x86_64 sau amd64.</translation>
+        </message>
+        <message>
+            <source>%1 can't run from here. Copy it to a folder in Home, such as Downloads, and try again.</source>
+            <translation>%1 nu poate rula de aici. Copiați-l într-un folder din Folder personal, de exemplu Descărcări, și încercați din nou.</translation>
+        </message>
+    </context>
+    <context>
+        <name>AppImageWindow</name>
+        <message>
+            <source>Updating %1</source>
+            <translation>Se actualizează %1</translation>
+        </message>
+        <message>
+            <source>This app can't be installed</source>
+            <translation>Această aplicație nu poate fi instalată</translation>
+        </message>
+        <message>
+            <source>%1 is installed</source>
+            <translation>%1 este instalată</translation>
+        </message>
+        <message>
+            <source>%1 is already installed</source>
+            <translation>%1 este deja instalată</translation>
+        </message>
+        <message>
+            <source>Update %1?</source>
+            <translation>Actualizați %1?</translation>
+        </message>
+        <message>
+            <source>This is the installed copy, and it's already in Start.</source>
+            <translation>Aceasta este copia instalată și este deja în Start.</translation>
+        </message>
+        <message>
+            <source>This version is already installed. Installing it again repairs it.</source>
+            <translation>Această versiune este deja instalată. Dacă o instalați din nou, o reparați.</translation>
+        </message>
+        <message>
+            <source>Version %1 is installed now. Updating replaces it and keeps your settings.</source>
+            <translation>Acum este instalată versiunea %1. Actualizarea o înlocuiește și vă păstrează setările.</translation>
+        </message>
+        <message>
+            <source>An earlier copy is installed now. Updating replaces it and keeps your settings.</source>
+            <translation>Acum este instalată o copie mai veche. Actualizarea o înlocuiește și vă păstrează setările.</translation>
+        </message>
+        <message>
+            <source>This app didn't come from the Store. Installing puts a copy in your Applications folder and adds it to Start, so it opens like any other app.</source>
+            <translation>Această aplicație nu provine din Store. La instalare, o copie este pusă în folderul Applications și adăugată în Start, astfel încât se deschide ca orice altă aplicație.</translation>
+        </message>
+        <message>
+            <source>Goes in Start</source>
+            <translation>Apare în Start</translation>
+        </message>
+        <message>
+            <source>Version %1</source>
+            <translation>Versiunea %1</translation>
+        </message>
+        <message>
+            <source>Uninstall it any time in Settings</source>
+            <translation>O puteți dezinstala oricând din Setări</translation>
+        </message>
+        <message>
+            <source>Adding it to Start</source>
+            <translation>Se adaugă în Start</translation>
+        </message>
+        <message>
+            <source>Copying it to your Applications folder</source>
+            <translation>Se copiază în folderul Applications</translation>
+        </message>
+        <message>
+            <source>Just run it once</source>
+            <translation>Rulare o singură dată</translation>
+        </message>
+        <message>
+            <source>Run in safe box</source>
+            <translation>Executare în spațiu izolat</translation>
+        </message>
+        <message>
+            <source>Reinstall</source>
+            <translation>Reinstalare</translation>
+        </message>
+        <message>
+            <source>Update</source>
+            <translation>Actualizare</translation>
+        </message>
+    </context>
+    <context>
         <name>Bridge</name>
         <message>
             <source>This file isn't a Windows program, or it's damaged. Check where it came from and download it again.</source>

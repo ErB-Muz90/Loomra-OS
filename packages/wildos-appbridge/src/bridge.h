@@ -113,6 +113,9 @@ public:
     Q_INVOKABLE void openApp(int index = 0);
     Q_INVOKABLE void close();
     Q_INVOKABLE void setDialogGeometry(QQuickWindow *window, const QRectF &rect, qreal radius);
+    // Cuts the window down to the dialog's rounded shape, with the desktop's
+    // blur behind it; the AppImage installer shares it.
+    static void shapeWindow(QQuickWindow *window, const QRectF &rect, qreal radius);
 
 Q_SIGNALS:
     void stateChanged();

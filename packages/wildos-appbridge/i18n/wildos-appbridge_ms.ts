@@ -2,6 +2,120 @@
 <!DOCTYPE TS>
 <TS version="2.1" language="ms">
     <context>
+        <name>AppImageSetup</name>
+        <message>
+            <source>The Applications folder in your Home folder couldn't be made.</source>
+            <translation>Folder Applications dalam folder Utama anda tidak dapat dibuat.</translation>
+        </message>
+        <message>
+            <source>The file can't be read. It may have been moved, or the drive taken out.</source>
+            <translation>Fail tidak dapat dibaca. Ia mungkin telah dialihkan, atau pemacu telah dikeluarkan.</translation>
+        </message>
+        <message>
+            <source>There isn't enough free space. It needs %1 MB.</source>
+            <translation>Ruang kosong tidak mencukupi. Ia memerlukan %1 MB.</translation>
+        </message>
+        <message>
+            <source>Wild OS couldn't write to the Applications folder in your Home folder.</source>
+            <translation>Wild OS tidak dapat menulis ke folder Applications dalam folder Utama anda.</translation>
+        </message>
+        <message>
+            <source>Wild OS couldn't add it to Start.</source>
+            <translation>Wild OS tidak dapat menambahkannya pada Mula.</translation>
+        </message>
+        <message>
+            <source>This file isn't an app that can be installed.</source>
+            <translation>Fail ini bukan apl yang boleh dipasang.</translation>
+        </message>
+        <message>
+            <source>%1 is made for a different type of processor, so it can't run on this PC. Download the version marked x86_64 or amd64 instead.</source>
+            <translation>%1 dibuat untuk jenis pemproses yang berbeza, jadi ia tidak boleh berjalan pada PC ini. Muat turun versi yang bertanda x86_64 atau amd64 sebaliknya.</translation>
+        </message>
+        <message>
+            <source>%1 can't run from here. Copy it to a folder in Home, such as Downloads, and try again.</source>
+            <translation>%1 tidak boleh berjalan dari sini. Salin ke folder dalam Utama, seperti Muat Turun, dan cuba lagi.</translation>
+        </message>
+    </context>
+    <context>
+        <name>AppImageWindow</name>
+        <message>
+            <source>Updating %1</source>
+            <translation>Mengemas kini %1</translation>
+        </message>
+        <message>
+            <source>This app can't be installed</source>
+            <translation>Apl ini tidak boleh dipasang</translation>
+        </message>
+        <message>
+            <source>%1 is installed</source>
+            <translation>%1 telah dipasang</translation>
+        </message>
+        <message>
+            <source>%1 is already installed</source>
+            <translation>%1 sudah dipasang</translation>
+        </message>
+        <message>
+            <source>Update %1?</source>
+            <translation>Kemas kini %1?</translation>
+        </message>
+        <message>
+            <source>This is the installed copy, and it's already in Start.</source>
+            <translation>Ini salinan yang dipasang, dan ia sudah ada dalam Mula.</translation>
+        </message>
+        <message>
+            <source>This version is already installed. Installing it again repairs it.</source>
+            <translation>Versi ini sudah dipasang. Memasangnya semula akan membaikinya.</translation>
+        </message>
+        <message>
+            <source>Version %1 is installed now. Updating replaces it and keeps your settings.</source>
+            <translation>Versi %1 dipasang sekarang. Kemas kini akan menggantikannya dan mengekalkan tetapan anda.</translation>
+        </message>
+        <message>
+            <source>An earlier copy is installed now. Updating replaces it and keeps your settings.</source>
+            <translation>Salinan yang lebih awal dipasang sekarang. Kemas kini akan menggantikannya dan mengekalkan tetapan anda.</translation>
+        </message>
+        <message>
+            <source>This app didn't come from the Store. Installing puts a copy in your Applications folder and adds it to Start, so it opens like any other app.</source>
+            <translation>Apl ini tidak datang daripada Store. Memasangnya meletakkan salinan dalam folder Applications anda dan menambahkannya pada Mula, jadi ia dibuka seperti apl lain.</translation>
+        </message>
+        <message>
+            <source>Goes in Start</source>
+            <translation>Masuk ke Mula</translation>
+        </message>
+        <message>
+            <source>Version %1</source>
+            <translation>Versi %1</translation>
+        </message>
+        <message>
+            <source>Uninstall it any time in Settings</source>
+            <translation>Nyahpasang bila-bila masa dalam Tetapan</translation>
+        </message>
+        <message>
+            <source>Adding it to Start</source>
+            <translation>Menambahkannya pada Mula</translation>
+        </message>
+        <message>
+            <source>Copying it to your Applications folder</source>
+            <translation>Menyalinnya ke folder Applications anda</translation>
+        </message>
+        <message>
+            <source>Just run it once</source>
+            <translation>Jalankan sekali sahaja</translation>
+        </message>
+        <message>
+            <source>Run in safe box</source>
+            <translation>Jalankan dalam kotak selamat</translation>
+        </message>
+        <message>
+            <source>Reinstall</source>
+            <translation>Pasang semula</translation>
+        </message>
+        <message>
+            <source>Update</source>
+            <translation>Kemas kini</translation>
+        </message>
+    </context>
+    <context>
         <name>Bridge</name>
         <message>
             <source>This file isn't a Windows program, or it's damaged. Check where it came from and download it again.</source>

@@ -2,6 +2,120 @@
 <!DOCTYPE TS>
 <TS version="2.1" language="th">
     <context>
+        <name>AppImageSetup</name>
+        <message>
+            <source>The Applications folder in your Home folder couldn't be made.</source>
+            <translation>ไม่สามารถสร้างโฟลเดอร์ Applications ในโฟลเดอร์หลักของคุณได้</translation>
+        </message>
+        <message>
+            <source>The file can't be read. It may have been moved, or the drive taken out.</source>
+            <translation>อ่านไฟล์ไม่ได้ ไฟล์อาจถูกย้าย หรือไดรฟ์ถูกถอดออกไปแล้ว</translation>
+        </message>
+        <message>
+            <source>There isn't enough free space. It needs %1 MB.</source>
+            <translation>พื้นที่ว่างไม่พอ ต้องใช้ %1 MB</translation>
+        </message>
+        <message>
+            <source>Wild OS couldn't write to the Applications folder in your Home folder.</source>
+            <translation>Wild OS เขียนลงในโฟลเดอร์ Applications ในโฟลเดอร์หลักของคุณไม่ได้</translation>
+        </message>
+        <message>
+            <source>Wild OS couldn't add it to Start.</source>
+            <translation>Wild OS เพิ่มแอปนี้ลงใน เริ่ม ไม่ได้</translation>
+        </message>
+        <message>
+            <source>This file isn't an app that can be installed.</source>
+            <translation>ไฟล์นี้ไม่ใช่แอปที่ติดตั้งได้</translation>
+        </message>
+        <message>
+            <source>%1 is made for a different type of processor, so it can't run on this PC. Download the version marked x86_64 or amd64 instead.</source>
+            <translation>%1 สร้างมาสำหรับโปรเซสเซอร์ประเภทอื่น จึงทำงานบนพีซีเครื่องนี้ไม่ได้ ให้ดาวน์โหลดเวอร์ชันที่ระบุว่า x86_64 หรือ amd64 แทน</translation>
+        </message>
+        <message>
+            <source>%1 can't run from here. Copy it to a folder in Home, such as Downloads, and try again.</source>
+            <translation>%1 ทำงานจากที่นี่ไม่ได้ คัดลอกไปยังโฟลเดอร์ในโฟลเดอร์หลัก เช่น ดาวน์โหลด แล้วลองอีกครั้ง</translation>
+        </message>
+    </context>
+    <context>
+        <name>AppImageWindow</name>
+        <message>
+            <source>Updating %1</source>
+            <translation>กำลังอัปเดต %1</translation>
+        </message>
+        <message>
+            <source>This app can't be installed</source>
+            <translation>ติดตั้งแอปนี้ไม่ได้</translation>
+        </message>
+        <message>
+            <source>%1 is installed</source>
+            <translation>ติดตั้ง %1 แล้ว</translation>
+        </message>
+        <message>
+            <source>%1 is already installed</source>
+            <translation>ติดตั้ง %1 ไว้แล้ว</translation>
+        </message>
+        <message>
+            <source>Update %1?</source>
+            <translation>อัปเดต %1 หรือไม่</translation>
+        </message>
+        <message>
+            <source>This is the installed copy, and it's already in Start.</source>
+            <translation>นี่คือสำเนาที่ติดตั้งไว้ และอยู่ใน เริ่ม แล้ว</translation>
+        </message>
+        <message>
+            <source>This version is already installed. Installing it again repairs it.</source>
+            <translation>ติดตั้งเวอร์ชันนี้ไว้แล้ว การติดตั้งอีกครั้งจะซ่อมแซมแอป</translation>
+        </message>
+        <message>
+            <source>Version %1 is installed now. Updating replaces it and keeps your settings.</source>
+            <translation>ตอนนี้ติดตั้งเวอร์ชัน %1 อยู่ การอัปเดตจะแทนที่เวอร์ชันนั้นและเก็บการตั้งค่าของคุณไว้</translation>
+        </message>
+        <message>
+            <source>An earlier copy is installed now. Updating replaces it and keeps your settings.</source>
+            <translation>ตอนนี้ติดตั้งสำเนาที่เก่ากว่าอยู่ การอัปเดตจะแทนที่สำเนานั้นและเก็บการตั้งค่าของคุณไว้</translation>
+        </message>
+        <message>
+            <source>This app didn't come from the Store. Installing puts a copy in your Applications folder and adds it to Start, so it opens like any other app.</source>
+            <translation>แอปนี้ไม่ได้มาจาก Store การติดตั้งจะวางสำเนาไว้ในโฟลเดอร์ Applications ของคุณและเพิ่มลงใน เริ่ม จึงเปิดได้เหมือนแอปอื่นๆ</translation>
+        </message>
+        <message>
+            <source>Goes in Start</source>
+            <translation>จะอยู่ใน เริ่ม</translation>
+        </message>
+        <message>
+            <source>Version %1</source>
+            <translation>เวอร์ชัน %1</translation>
+        </message>
+        <message>
+            <source>Uninstall it any time in Settings</source>
+            <translation>ถอนการติดตั้งได้ทุกเมื่อในการตั้งค่า</translation>
+        </message>
+        <message>
+            <source>Adding it to Start</source>
+            <translation>กำลังเพิ่มลงใน เริ่ม</translation>
+        </message>
+        <message>
+            <source>Copying it to your Applications folder</source>
+            <translation>กำลังคัดลอกไปยังโฟลเดอร์ Applications ของคุณ</translation>
+        </message>
+        <message>
+            <source>Just run it once</source>
+            <translation>เรียกใช้ครั้งเดียว</translation>
+        </message>
+        <message>
+            <source>Run in safe box</source>
+            <translation>เรียกใช้ในกล่องปลอดภัย</translation>
+        </message>
+        <message>
+            <source>Reinstall</source>
+            <translation>ติดตั้งใหม่</translation>
+        </message>
+        <message>
+            <source>Update</source>
+            <translation>อัปเดต</translation>
+        </message>
+    </context>
+    <context>
         <name>Bridge</name>
         <message>
             <source>This file isn't a Windows program, or it's damaged. Check where it came from and download it again.</source>

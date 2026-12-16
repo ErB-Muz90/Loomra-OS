@@ -2,6 +2,120 @@
 <!DOCTYPE TS>
 <TS version="2.1" language="zh_TW">
     <context>
+        <name>AppImageSetup</name>
+        <message>
+            <source>The Applications folder in your Home folder couldn't be made.</source>
+            <translation>無法在主資料夾中建立 Applications 資料夾。</translation>
+        </message>
+        <message>
+            <source>The file can't be read. It may have been moved, or the drive taken out.</source>
+            <translation>無法讀取檔案。檔案可能已移動，或磁碟機已拔除。</translation>
+        </message>
+        <message>
+            <source>There isn't enough free space. It needs %1 MB.</source>
+            <translation>可用空間不足。需要 %1 MB。</translation>
+        </message>
+        <message>
+            <source>Wild OS couldn't write to the Applications folder in your Home folder.</source>
+            <translation>Wild OS 無法寫入主資料夾中的 Applications 資料夾。</translation>
+        </message>
+        <message>
+            <source>Wild OS couldn't add it to Start.</source>
+            <translation>Wild OS 無法將它新增到「開始」。</translation>
+        </message>
+        <message>
+            <source>This file isn't an app that can be installed.</source>
+            <translation>這個檔案不是可安裝的應用程式。</translation>
+        </message>
+        <message>
+            <source>%1 is made for a different type of processor, so it can't run on this PC. Download the version marked x86_64 or amd64 instead.</source>
+            <translation>%1 是為其他類型的處理器所製作，因此無法在這部電腦上執行。請改為下載標示為 x86_64 或 amd64 的版本。</translation>
+        </message>
+        <message>
+            <source>%1 can't run from here. Copy it to a folder in Home, such as Downloads, and try again.</source>
+            <translation>%1 無法從這裡執行。請將它複製到主資料夾中的某個資料夾，例如「下載」，然後再試一次。</translation>
+        </message>
+    </context>
+    <context>
+        <name>AppImageWindow</name>
+        <message>
+            <source>Updating %1</source>
+            <translation>正在更新 %1</translation>
+        </message>
+        <message>
+            <source>This app can't be installed</source>
+            <translation>無法安裝這個應用程式</translation>
+        </message>
+        <message>
+            <source>%1 is installed</source>
+            <translation>%1 已安裝</translation>
+        </message>
+        <message>
+            <source>%1 is already installed</source>
+            <translation>%1 已經安裝</translation>
+        </message>
+        <message>
+            <source>Update %1?</source>
+            <translation>要更新 %1 嗎？</translation>
+        </message>
+        <message>
+            <source>This is the installed copy, and it's already in Start.</source>
+            <translation>這是已安裝的複本，而且已在「開始」中。</translation>
+        </message>
+        <message>
+            <source>This version is already installed. Installing it again repairs it.</source>
+            <translation>這個版本已經安裝。再次安裝即可修復。</translation>
+        </message>
+        <message>
+            <source>Version %1 is installed now. Updating replaces it and keeps your settings.</source>
+            <translation>目前已安裝版本 %1。更新會取代它，並保留您的設定。</translation>
+        </message>
+        <message>
+            <source>An earlier copy is installed now. Updating replaces it and keeps your settings.</source>
+            <translation>目前已安裝較早的複本。更新會取代它，並保留您的設定。</translation>
+        </message>
+        <message>
+            <source>This app didn't come from the Store. Installing puts a copy in your Applications folder and adds it to Start, so it opens like any other app.</source>
+            <translation>這個應用程式不是來自 Store。安裝時會將複本放入您的 Applications 資料夾並新增到「開始」，讓它像其他應用程式一樣開啟。</translation>
+        </message>
+        <message>
+            <source>Goes in Start</source>
+            <translation>會加入「開始」</translation>
+        </message>
+        <message>
+            <source>Version %1</source>
+            <translation>版本 %1</translation>
+        </message>
+        <message>
+            <source>Uninstall it any time in Settings</source>
+            <translation>隨時可在「設定」中解除安裝</translation>
+        </message>
+        <message>
+            <source>Adding it to Start</source>
+            <translation>正在新增到「開始」</translation>
+        </message>
+        <message>
+            <source>Copying it to your Applications folder</source>
+            <translation>正在複製到您的 Applications 資料夾</translation>
+        </message>
+        <message>
+            <source>Just run it once</source>
+            <translation>只執行一次</translation>
+        </message>
+        <message>
+            <source>Run in safe box</source>
+            <translation>在安全沙箱中執行</translation>
+        </message>
+        <message>
+            <source>Reinstall</source>
+            <translation>重新安裝</translation>
+        </message>
+        <message>
+            <source>Update</source>
+            <translation>更新</translation>
+        </message>
+    </context>
+    <context>
         <name>Bridge</name>
         <message>
             <source>This file isn't a Windows program, or it's damaged. Check where it came from and download it again.</source>

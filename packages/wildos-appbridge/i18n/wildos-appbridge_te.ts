@@ -2,6 +2,120 @@
 <!DOCTYPE TS>
 <TS version="2.1" language="te">
     <context>
+        <name>AppImageSetup</name>
+        <message>
+            <source>The Applications folder in your Home folder couldn't be made.</source>
+            <translation>మీ హోమ్ ఫోల్డర్‌లో Applications ఫోల్డర్‌ను సృష్టించలేకపోయింది.</translation>
+        </message>
+        <message>
+            <source>The file can't be read. It may have been moved, or the drive taken out.</source>
+            <translation>ఫైల్‌ను చదవలేకపోయింది. అది తరలించబడి ఉండవచ్చు, లేదా డ్రైవ్ తీసివేయబడి ఉండవచ్చు.</translation>
+        </message>
+        <message>
+            <source>There isn't enough free space. It needs %1 MB.</source>
+            <translation>తగినంత ఖాళీ స్థలం లేదు. దీనికి %1 MB కావాలి.</translation>
+        </message>
+        <message>
+            <source>Wild OS couldn't write to the Applications folder in your Home folder.</source>
+            <translation>Wild OS మీ హోమ్ ఫోల్డర్‌లోని Applications ఫోల్డర్‌కు రాయలేకపోయింది.</translation>
+        </message>
+        <message>
+            <source>Wild OS couldn't add it to Start.</source>
+            <translation>Wild OS దీన్ని ప్రారంభానికి జోడించలేకపోయింది.</translation>
+        </message>
+        <message>
+            <source>This file isn't an app that can be installed.</source>
+            <translation>ఈ ఫైల్ ఇన్‌స్టాల్ చేయగల యాప్ కాదు.</translation>
+        </message>
+        <message>
+            <source>%1 is made for a different type of processor, so it can't run on this PC. Download the version marked x86_64 or amd64 instead.</source>
+            <translation>%1 వేరే రకమైన ప్రాసెసర్ కోసం తయారు చేయబడింది, కాబట్టి ఇది ఈ PCలో నడవదు. బదులుగా x86_64 లేదా amd64 అని గుర్తించిన వెర్షన్‌ను డౌన్‌లోడ్ చేయండి.</translation>
+        </message>
+        <message>
+            <source>%1 can't run from here. Copy it to a folder in Home, such as Downloads, and try again.</source>
+            <translation>%1 ఇక్కడినుండి నడవదు. దాన్ని డౌన్‌లోడ్‌లు వంటి హోమ్‌లోని ఫోల్డర్‌కు కాపీ చేసి, మళ్లీ ప్రయత్నించండి.</translation>
+        </message>
+    </context>
+    <context>
+        <name>AppImageWindow</name>
+        <message>
+            <source>Updating %1</source>
+            <translation>%1 నవీకరించబడుతోంది</translation>
+        </message>
+        <message>
+            <source>This app can't be installed</source>
+            <translation>ఈ యాప్‌ను ఇన్‌స్టాల్ చేయలేరు</translation>
+        </message>
+        <message>
+            <source>%1 is installed</source>
+            <translation>%1 ఇన్‌స్టాల్ అయింది</translation>
+        </message>
+        <message>
+            <source>%1 is already installed</source>
+            <translation>%1 ఇప్పటికే ఇన్‌స్టాల్ అయింది</translation>
+        </message>
+        <message>
+            <source>Update %1?</source>
+            <translation>%1 నవీకరించాలా?</translation>
+        </message>
+        <message>
+            <source>This is the installed copy, and it's already in Start.</source>
+            <translation>ఇది ఇన్‌స్టాల్ అయిన కాపీ, ఇది ఇప్పటికే ప్రారంభంలో ఉంది.</translation>
+        </message>
+        <message>
+            <source>This version is already installed. Installing it again repairs it.</source>
+            <translation>ఈ వెర్షన్ ఇప్పటికే ఇన్‌స్టాల్ అయింది. మళ్లీ ఇన్‌స్టాల్ చేస్తే అది రిపేర్ అవుతుంది.</translation>
+        </message>
+        <message>
+            <source>Version %1 is installed now. Updating replaces it and keeps your settings.</source>
+            <translation>ప్రస్తుతం వెర్షన్ %1 ఇన్‌స్టాల్ అయి ఉంది. నవీకరిస్తే అది భర్తీ అవుతుంది, మీ సెట్టింగ్‌లు అలాగే ఉంటాయి.</translation>
+        </message>
+        <message>
+            <source>An earlier copy is installed now. Updating replaces it and keeps your settings.</source>
+            <translation>ప్రస్తుతం పాత కాపీ ఇన్‌స్టాల్ అయి ఉంది. నవీకరిస్తే అది భర్తీ అవుతుంది, మీ సెట్టింగ్‌లు అలాగే ఉంటాయి.</translation>
+        </message>
+        <message>
+            <source>This app didn't come from the Store. Installing puts a copy in your Applications folder and adds it to Start, so it opens like any other app.</source>
+            <translation>ఈ యాప్ Store నుండి రాలేదు. ఇన్‌స్టాల్ చేస్తే మీ Applications ఫోల్డర్‌లో ఒక కాపీ ఉంచబడి ప్రారంభానికి జోడించబడుతుంది, కాబట్టి ఇది ఏ ఇతర యాప్ లాగానే తెరుచుకుంటుంది.</translation>
+        </message>
+        <message>
+            <source>Goes in Start</source>
+            <translation>ప్రారంభంలో చేరుతుంది</translation>
+        </message>
+        <message>
+            <source>Version %1</source>
+            <translation>వెర్షన్ %1</translation>
+        </message>
+        <message>
+            <source>Uninstall it any time in Settings</source>
+            <translation>సెట్టింగ్‌లలో ఎప్పుడైనా అన్‌ఇన్‌స్టాల్ చేయవచ్చు</translation>
+        </message>
+        <message>
+            <source>Adding it to Start</source>
+            <translation>ప్రారంభానికి జోడిస్తోంది</translation>
+        </message>
+        <message>
+            <source>Copying it to your Applications folder</source>
+            <translation>మీ Applications ఫోల్డర్‌కు కాపీ చేస్తోంది</translation>
+        </message>
+        <message>
+            <source>Just run it once</source>
+            <translation>ఒక్కసారి మాత్రమే రన్ చేయి</translation>
+        </message>
+        <message>
+            <source>Run in safe box</source>
+            <translation>సేఫ్ బాక్స్‌లో రన్ చేయి</translation>
+        </message>
+        <message>
+            <source>Reinstall</source>
+            <translation>మళ్లీ ఇన్‌స్టాల్ చేయి</translation>
+        </message>
+        <message>
+            <source>Update</source>
+            <translation>నవీకరించు</translation>
+        </message>
+    </context>
+    <context>
         <name>Bridge</name>
         <message>
             <source>This file isn't a Windows program, or it's damaged. Check where it came from and download it again.</source>

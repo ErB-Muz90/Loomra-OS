@@ -2,6 +2,120 @@
 <!DOCTYPE TS>
 <TS version="2.1" language="fi">
     <context>
+        <name>AppImageSetup</name>
+        <message>
+            <source>The Applications folder in your Home folder couldn't be made.</source>
+            <translation>Applications-kansiota ei voitu luoda Koti-kansioosi.</translation>
+        </message>
+        <message>
+            <source>The file can't be read. It may have been moved, or the drive taken out.</source>
+            <translation>Tiedostoa ei voi lukea. Se on ehkä siirretty, tai asema on irrotettu.</translation>
+        </message>
+        <message>
+            <source>There isn't enough free space. It needs %1 MB.</source>
+            <translation>Vapaata tilaa ei ole tarpeeksi. Tarvitaan %1 Mt.</translation>
+        </message>
+        <message>
+            <source>Wild OS couldn't write to the Applications folder in your Home folder.</source>
+            <translation>Wild OS ei voinut kirjoittaa Koti-kansiosi Applications-kansioon.</translation>
+        </message>
+        <message>
+            <source>Wild OS couldn't add it to Start.</source>
+            <translation>Wild OS ei voinut lisätä sitä Käynnistä-valikkoon.</translation>
+        </message>
+        <message>
+            <source>This file isn't an app that can be installed.</source>
+            <translation>Tämä tiedosto ei ole sovellus, jonka voi asentaa.</translation>
+        </message>
+        <message>
+            <source>%1 is made for a different type of processor, so it can't run on this PC. Download the version marked x86_64 or amd64 instead.</source>
+            <translation>%1 on tehty toisenlaiselle suorittimelle, joten se ei toimi tässä tietokoneessa. Lataa sen sijaan versio, jossa on merkintä x86_64 tai amd64.</translation>
+        </message>
+        <message>
+            <source>%1 can't run from here. Copy it to a folder in Home, such as Downloads, and try again.</source>
+            <translation>%1 ei voi toimia täältä. Kopioi se johonkin Koti-kansion kansioon, kuten Latauksiin, ja yritä uudelleen.</translation>
+        </message>
+    </context>
+    <context>
+        <name>AppImageWindow</name>
+        <message>
+            <source>Updating %1</source>
+            <translation>Päivitetään %1</translation>
+        </message>
+        <message>
+            <source>This app can't be installed</source>
+            <translation>Tätä sovellusta ei voi asentaa</translation>
+        </message>
+        <message>
+            <source>%1 is installed</source>
+            <translation>%1 on asennettu</translation>
+        </message>
+        <message>
+            <source>%1 is already installed</source>
+            <translation>%1 on jo asennettu</translation>
+        </message>
+        <message>
+            <source>Update %1?</source>
+            <translation>Päivitetäänkö %1?</translation>
+        </message>
+        <message>
+            <source>This is the installed copy, and it's already in Start.</source>
+            <translation>Tämä on asennettu kopio, ja se on jo Käynnistä-valikossa.</translation>
+        </message>
+        <message>
+            <source>This version is already installed. Installing it again repairs it.</source>
+            <translation>Tämä versio on jo asennettu. Uudelleenasennus korjaa sen.</translation>
+        </message>
+        <message>
+            <source>Version %1 is installed now. Updating replaces it and keeps your settings.</source>
+            <translation>Nyt on asennettuna versio %1. Päivitys korvaa sen ja säilyttää asetuksesi.</translation>
+        </message>
+        <message>
+            <source>An earlier copy is installed now. Updating replaces it and keeps your settings.</source>
+            <translation>Nyt on asennettuna aiempi kopio. Päivitys korvaa sen ja säilyttää asetuksesi.</translation>
+        </message>
+        <message>
+            <source>This app didn't come from the Store. Installing puts a copy in your Applications folder and adds it to Start, so it opens like any other app.</source>
+            <translation>Tämä sovellus ei ole Storesta. Asennus laittaa kopion Applications-kansioosi ja lisää sen Käynnistä-valikkoon, joten se avautuu kuin mikä tahansa muu sovellus.</translation>
+        </message>
+        <message>
+            <source>Goes in Start</source>
+            <translation>Tulee Käynnistä-valikkoon</translation>
+        </message>
+        <message>
+            <source>Version %1</source>
+            <translation>Versio %1</translation>
+        </message>
+        <message>
+            <source>Uninstall it any time in Settings</source>
+            <translation>Poista asennus milloin tahansa Asetuksista</translation>
+        </message>
+        <message>
+            <source>Adding it to Start</source>
+            <translation>Lisätään Käynnistä-valikkoon</translation>
+        </message>
+        <message>
+            <source>Copying it to your Applications folder</source>
+            <translation>Kopioidaan Applications-kansioosi</translation>
+        </message>
+        <message>
+            <source>Just run it once</source>
+            <translation>Suorita vain kerran</translation>
+        </message>
+        <message>
+            <source>Run in safe box</source>
+            <translation>Suorita turvalaatikossa</translation>
+        </message>
+        <message>
+            <source>Reinstall</source>
+            <translation>Asenna uudelleen</translation>
+        </message>
+        <message>
+            <source>Update</source>
+            <translation>Päivitä</translation>
+        </message>
+    </context>
+    <context>
         <name>Bridge</name>
         <message>
             <source>This file isn't a Windows program, or it's damaged. Check where it came from and download it again.</source>

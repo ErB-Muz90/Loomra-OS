@@ -2,6 +2,120 @@
 <!DOCTYPE TS>
 <TS version="2.1" language="sl">
     <context>
+        <name>AppImageSetup</name>
+        <message>
+            <source>The Applications folder in your Home folder couldn't be made.</source>
+            <translation>Mape Applications v domači mapi ni bilo mogoče ustvariti.</translation>
+        </message>
+        <message>
+            <source>The file can't be read. It may have been moved, or the drive taken out.</source>
+            <translation>Datoteke ni mogoče prebrati. Morda je bila premaknjena ali pa je bil pogon odstranjen.</translation>
+        </message>
+        <message>
+            <source>There isn't enough free space. It needs %1 MB.</source>
+            <translation>Ni dovolj prostega prostora. Potrebnih je %1 MB.</translation>
+        </message>
+        <message>
+            <source>Wild OS couldn't write to the Applications folder in your Home folder.</source>
+            <translation>Wild OS ni mogel pisati v mapo Applications v domači mapi.</translation>
+        </message>
+        <message>
+            <source>Wild OS couldn't add it to Start.</source>
+            <translation>Wild OS je ni mogel dodati v Začetek.</translation>
+        </message>
+        <message>
+            <source>This file isn't an app that can be installed.</source>
+            <translation>Ta datoteka ni aplikacija, ki jo je mogoče namestiti.</translation>
+        </message>
+        <message>
+            <source>%1 is made for a different type of processor, so it can't run on this PC. Download the version marked x86_64 or amd64 instead.</source>
+            <translation>%1 je narejena za drugo vrsto procesorja, zato se v tem računalniku ne more izvajati. Namesto tega prenesite različico z oznako x86_64 ali amd64.</translation>
+        </message>
+        <message>
+            <source>%1 can't run from here. Copy it to a folder in Home, such as Downloads, and try again.</source>
+            <translation>%1 se od tu ne more izvajati. Kopirajte ga v mapo v Domači mapi, na primer Prenosi, in poskusite znova.</translation>
+        </message>
+    </context>
+    <context>
+        <name>AppImageWindow</name>
+        <message>
+            <source>Updating %1</source>
+            <translation>Posodabljanje %1</translation>
+        </message>
+        <message>
+            <source>This app can't be installed</source>
+            <translation>Te aplikacije ni mogoče namestiti</translation>
+        </message>
+        <message>
+            <source>%1 is installed</source>
+            <translation>%1 je nameščen</translation>
+        </message>
+        <message>
+            <source>%1 is already installed</source>
+            <translation>%1 je že nameščen</translation>
+        </message>
+        <message>
+            <source>Update %1?</source>
+            <translation>Želite posodobiti %1?</translation>
+        </message>
+        <message>
+            <source>This is the installed copy, and it's already in Start.</source>
+            <translation>To je nameščena kopija in je že v Začetku.</translation>
+        </message>
+        <message>
+            <source>This version is already installed. Installing it again repairs it.</source>
+            <translation>Ta različica je že nameščena. Če jo znova namestite, jo popravite.</translation>
+        </message>
+        <message>
+            <source>Version %1 is installed now. Updating replaces it and keeps your settings.</source>
+            <translation>Zdaj je nameščena različica %1. Posodobitev jo zamenja in ohrani vaše nastavitve.</translation>
+        </message>
+        <message>
+            <source>An earlier copy is installed now. Updating replaces it and keeps your settings.</source>
+            <translation>Zdaj je nameščena starejša kopija. Posodobitev jo zamenja in ohrani vaše nastavitve.</translation>
+        </message>
+        <message>
+            <source>This app didn't come from the Store. Installing puts a copy in your Applications folder and adds it to Start, so it opens like any other app.</source>
+            <translation>Ta aplikacija ni iz aplikacije Store. Namestitev shrani kopijo v mapo Applications in jo doda v Začetek, zato se odpre kot vsaka druga aplikacija.</translation>
+        </message>
+        <message>
+            <source>Goes in Start</source>
+            <translation>Doda se v Začetek</translation>
+        </message>
+        <message>
+            <source>Version %1</source>
+            <translation>Različica %1</translation>
+        </message>
+        <message>
+            <source>Uninstall it any time in Settings</source>
+            <translation>Kadar koli jo lahko odstranite v Nastavitvah</translation>
+        </message>
+        <message>
+            <source>Adding it to Start</source>
+            <translation>Dodajanje v Začetek</translation>
+        </message>
+        <message>
+            <source>Copying it to your Applications folder</source>
+            <translation>Kopiranje v mapo Applications</translation>
+        </message>
+        <message>
+            <source>Just run it once</source>
+            <translation>Zaženi samo enkrat</translation>
+        </message>
+        <message>
+            <source>Run in safe box</source>
+            <translation>Zaženi v varni škatli</translation>
+        </message>
+        <message>
+            <source>Reinstall</source>
+            <translation>Znova namesti</translation>
+        </message>
+        <message>
+            <source>Update</source>
+            <translation>Posodobi</translation>
+        </message>
+    </context>
+    <context>
         <name>Bridge</name>
         <message>
             <source>This file isn't a Windows program, or it's damaged. Check where it came from and download it again.</source>

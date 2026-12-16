@@ -1,3 +1,11 @@
+wildos-settings (0.1.215) trixie; urgency=medium
+
+  * AppImages installed with the App installer uninstall cleanly from
+    Apps: their copy in Applications, Start entry and icon go to the
+    Recycle Bin, and nothing else is touched.
+
+ -- Wild OS Developers <dev@wildos.io>  Wed, 16 Dec 2026 11:21:48 +0000
+
 wildos-settings (0.1.214) trixie; urgency=medium
 
   * Plugging in an Xbox Wireless Adapter offers its driver: Game controllers

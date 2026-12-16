@@ -24,6 +24,7 @@ qt_add_qml_module(wildos-appbridge
         src/bridge.cpp src/bridge.h
         src/peinfo.cpp src/peinfo.h
         src/winapps.cpp src/winapps.h
+        src/appimage.cpp src/appimage.h
 )
 
 target_include_directories(wildos-appbridge PRIVATE ${CMAKE_CURRENT_SOURCE_DIR}/src)
@@ -34,7 +35,7 @@ target_link_libraries(wildos-appbridge PRIVATE
 )
 
 install(TARGETS wildos-appbridge RUNTIME DESTINATION ${CMAKE_INSTALL_BINDIR})
-install(FILES data/org.wildos.appbridge.desktop DESTINATION ${CMAKE_INSTALL_DATADIR}/applications)
+install(FILES data/org.wildos.appbridge.desktop data/org.wildos.appimage.desktop DESTINATION ${CMAKE_INSTALL_DATADIR}/applications)
 install(FILES data/alternatives.json DESTINATION ${CMAKE_INSTALL_DATADIR}/wildos-appbridge)
 install(FILES images/windows-app.svg DESTINATION ${CMAKE_INSTALL_DATADIR}/icons/hicolor/scalable/apps RENAME wildos-windows-app.svg)
 install(FILES data/autostart/org.wildos.appbridge-tidy.desktop DESTINATION ${CMAKE_INSTALL_FULL_SYSCONFDIR}/xdg/autostart)

@@ -2,6 +2,120 @@
 <!DOCTYPE TS>
 <TS version="2.1" language="hu">
     <context>
+        <name>AppImageSetup</name>
+        <message>
+            <source>The Applications folder in your Home folder couldn't be made.</source>
+            <translation>Az Applications mappát nem sikerült létrehozni a Saját mappában.</translation>
+        </message>
+        <message>
+            <source>The file can't be read. It may have been moved, or the drive taken out.</source>
+            <translation>A fájl nem olvasható. Lehet, hogy áthelyezték, vagy kivették a meghajtót.</translation>
+        </message>
+        <message>
+            <source>There isn't enough free space. It needs %1 MB.</source>
+            <translation>Nincs elég szabad hely. %1 MB szükséges.</translation>
+        </message>
+        <message>
+            <source>Wild OS couldn't write to the Applications folder in your Home folder.</source>
+            <translation>A Wild OS nem tudott írni a Saját mappában lévő Applications mappába.</translation>
+        </message>
+        <message>
+            <source>Wild OS couldn't add it to Start.</source>
+            <translation>A Wild OS nem tudta hozzáadni a Start menühöz.</translation>
+        </message>
+        <message>
+            <source>This file isn't an app that can be installed.</source>
+            <translation>Ez a fájl nem telepíthető alkalmazás.</translation>
+        </message>
+        <message>
+            <source>%1 is made for a different type of processor, so it can't run on this PC. Download the version marked x86_64 or amd64 instead.</source>
+            <translation>A(z) %1 másik típusú processzorra készült, ezért nem futtatható ezen a számítógépen. Töltse le inkább az x86_64 vagy amd64 jelölésű verziót.</translation>
+        </message>
+        <message>
+            <source>%1 can't run from here. Copy it to a folder in Home, such as Downloads, and try again.</source>
+            <translation>A(z) %1 innen nem futtatható. Másolja a Saját mappa egyik mappájába, például a Letöltések mappába, majd próbálja újra.</translation>
+        </message>
+    </context>
+    <context>
+        <name>AppImageWindow</name>
+        <message>
+            <source>Updating %1</source>
+            <translation>%1 frissítése folyamatban</translation>
+        </message>
+        <message>
+            <source>This app can't be installed</source>
+            <translation>Ez az alkalmazás nem telepíthető</translation>
+        </message>
+        <message>
+            <source>%1 is installed</source>
+            <translation>A(z) %1 telepítve van</translation>
+        </message>
+        <message>
+            <source>%1 is already installed</source>
+            <translation>A(z) %1 már telepítve van</translation>
+        </message>
+        <message>
+            <source>Update %1?</source>
+            <translation>Frissíti a következőt: %1?</translation>
+        </message>
+        <message>
+            <source>This is the installed copy, and it's already in Start.</source>
+            <translation>Ez a telepített példány, és már szerepel a Start menüben.</translation>
+        </message>
+        <message>
+            <source>This version is already installed. Installing it again repairs it.</source>
+            <translation>Ez a verzió már telepítve van. Az újbóli telepítés kijavítja.</translation>
+        </message>
+        <message>
+            <source>Version %1 is installed now. Updating replaces it and keeps your settings.</source>
+            <translation>Jelenleg ez a verzió van telepítve: %1. A frissítés lecseréli, és megtartja a beállításait.</translation>
+        </message>
+        <message>
+            <source>An earlier copy is installed now. Updating replaces it and keeps your settings.</source>
+            <translation>Jelenleg egy korábbi példány van telepítve. A frissítés lecseréli, és megtartja a beállításait.</translation>
+        </message>
+        <message>
+            <source>This app didn't come from the Store. Installing puts a copy in your Applications folder and adds it to Start, so it opens like any other app.</source>
+            <translation>Ez az alkalmazás nem a Store-ból származik. A telepítés egy példányt tesz az Applications mappába, és hozzáadja a Start menühöz, így úgy nyílik meg, mint bármely más alkalmazás.</translation>
+        </message>
+        <message>
+            <source>Goes in Start</source>
+            <translation>Bekerül a Start menübe</translation>
+        </message>
+        <message>
+            <source>Version %1</source>
+            <translation>Verzió: %1</translation>
+        </message>
+        <message>
+            <source>Uninstall it any time in Settings</source>
+            <translation>Bármikor eltávolíthatja a Beállításokban</translation>
+        </message>
+        <message>
+            <source>Adding it to Start</source>
+            <translation>Hozzáadás a Start menühöz</translation>
+        </message>
+        <message>
+            <source>Copying it to your Applications folder</source>
+            <translation>Másolás az Applications mappába</translation>
+        </message>
+        <message>
+            <source>Just run it once</source>
+            <translation>Csak egyszeri futtatás</translation>
+        </message>
+        <message>
+            <source>Run in safe box</source>
+            <translation>Futtatás biztonságos dobozban</translation>
+        </message>
+        <message>
+            <source>Reinstall</source>
+            <translation>Újratelepítés</translation>
+        </message>
+        <message>
+            <source>Update</source>
+            <translation>Frissítés</translation>
+        </message>
+    </context>
+    <context>
         <name>Bridge</name>
         <message>
             <source>This file isn't a Windows program, or it's damaged. Check where it came from and download it again.</source>

@@ -605,6 +605,18 @@ void DeskOps::askToRun(const QUrl &url)
                                      "Download the version marked x86_64 or amd64 instead.").arg(name));
         return;
     }
+    // An AppImage opens its installer, which offers to put it in Start or
+    // just run it once, as a setup program would.
+    const QMimeType type = QMimeDatabase().mimeTypeForFile(path);
+    if ((type.inherits(QStringLiteral("application/vnd.appimage")) || type.inherits(QStringLiteral("application/x-iso9660-appimage")))
+        && KService::serviceByDesktopName(QStringLiteral("org.wildos.appimage"))) {
+        const QStringList arguments = {QStringLiteral("--appimage"), path};
+        auto job = new KIO::CommandLauncherJob(QStringLiteral("wildos-appbridge"), arguments);
+        job->setDesktopName(QStringLiteral("org.wildos.appimage"));
+        reportLaunch(job);
+        job->start();
+        return;
+    }
     QVariantMap prompt;
     prompt[QStringLiteral("kind")] = QStringLiteral("confirm");
     prompt[QStringLiteral("title")] = QCoreApplication::translate("DeskOps", "Run %1?").arg(name);

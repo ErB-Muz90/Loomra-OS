@@ -2,6 +2,120 @@
 <!DOCTYPE TS>
 <TS version="2.1" language="et">
     <context>
+        <name>AppImageSetup</name>
+        <message>
+            <source>The Applications folder in your Home folder couldn't be made.</source>
+            <translation>Sinu kodukausta ei saanud luua kausta Applications.</translation>
+        </message>
+        <message>
+            <source>The file can't be read. It may have been moved, or the drive taken out.</source>
+            <translation>Faili ei saa lugeda. See võib olla teisaldatud või draiv eemaldatud.</translation>
+        </message>
+        <message>
+            <source>There isn't enough free space. It needs %1 MB.</source>
+            <translation>Vaba ruumi pole piisavalt. Vaja on %1 MB.</translation>
+        </message>
+        <message>
+            <source>Wild OS couldn't write to the Applications folder in your Home folder.</source>
+            <translation>Wild OS ei saanud kirjutada sinu kodukausta kausta Applications.</translation>
+        </message>
+        <message>
+            <source>Wild OS couldn't add it to Start.</source>
+            <translation>Wild OS ei saanud seda Starti lisada.</translation>
+        </message>
+        <message>
+            <source>This file isn't an app that can be installed.</source>
+            <translation>See fail pole rakendus, mida saab installida.</translation>
+        </message>
+        <message>
+            <source>%1 is made for a different type of processor, so it can't run on this PC. Download the version marked x86_64 or amd64 instead.</source>
+            <translation>%1 on tehtud teist tüüpi protsessorile, seega ei saa see sellel arvutil töötada. Laadi selle asemel alla versioon, millel on märge x86_64 või amd64.</translation>
+        </message>
+        <message>
+            <source>%1 can't run from here. Copy it to a folder in Home, such as Downloads, and try again.</source>
+            <translation>%1 ei saa siit käivituda. Kopeeri see mõnda kodukausta kausta, näiteks Allalaadimised, ja proovi uuesti.</translation>
+        </message>
+    </context>
+    <context>
+        <name>AppImageWindow</name>
+        <message>
+            <source>Updating %1</source>
+            <translation>%1 värskendamine</translation>
+        </message>
+        <message>
+            <source>This app can't be installed</source>
+            <translation>Seda rakendust ei saa installida</translation>
+        </message>
+        <message>
+            <source>%1 is installed</source>
+            <translation>%1 on installitud</translation>
+        </message>
+        <message>
+            <source>%1 is already installed</source>
+            <translation>%1 on juba installitud</translation>
+        </message>
+        <message>
+            <source>Update %1?</source>
+            <translation>Kas värskendada %1?</translation>
+        </message>
+        <message>
+            <source>This is the installed copy, and it's already in Start.</source>
+            <translation>See on installitud koopia ja see on juba Startis.</translation>
+        </message>
+        <message>
+            <source>This version is already installed. Installing it again repairs it.</source>
+            <translation>See versioon on juba installitud. Uuesti installimine parandab selle.</translation>
+        </message>
+        <message>
+            <source>Version %1 is installed now. Updating replaces it and keeps your settings.</source>
+            <translation>Praegu on installitud versioon %1. Värskendamine asendab selle ja jätab sinu sätted alles.</translation>
+        </message>
+        <message>
+            <source>An earlier copy is installed now. Updating replaces it and keeps your settings.</source>
+            <translation>Praegu on installitud varasem koopia. Värskendamine asendab selle ja jätab sinu sätted alles.</translation>
+        </message>
+        <message>
+            <source>This app didn't come from the Store. Installing puts a copy in your Applications folder and adds it to Start, so it opens like any other app.</source>
+            <translation>See rakendus ei tulnud Store'ist. Installimine paneb koopia sinu kausta Applications ja lisab selle Starti, nii et see avaneb nagu iga teine rakendus.</translation>
+        </message>
+        <message>
+            <source>Goes in Start</source>
+            <translation>Läheb Starti</translation>
+        </message>
+        <message>
+            <source>Version %1</source>
+            <translation>Versioon %1</translation>
+        </message>
+        <message>
+            <source>Uninstall it any time in Settings</source>
+            <translation>Desinstalli see millal tahes Sätetes</translation>
+        </message>
+        <message>
+            <source>Adding it to Start</source>
+            <translation>Starti lisamine</translation>
+        </message>
+        <message>
+            <source>Copying it to your Applications folder</source>
+            <translation>Kausta Applications kopeerimine</translation>
+        </message>
+        <message>
+            <source>Just run it once</source>
+            <translation>Käivita ainult üks kord</translation>
+        </message>
+        <message>
+            <source>Run in safe box</source>
+            <translation>Käivita turvakastis</translation>
+        </message>
+        <message>
+            <source>Reinstall</source>
+            <translation>Installi uuesti</translation>
+        </message>
+        <message>
+            <source>Update</source>
+            <translation>Värskenda</translation>
+        </message>
+    </context>
+    <context>
         <name>Bridge</name>
         <message>
             <source>This file isn't a Windows program, or it's damaged. Check where it came from and download it again.</source>

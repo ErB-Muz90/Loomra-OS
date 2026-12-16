@@ -2,6 +2,120 @@
 <!DOCTYPE TS>
 <TS version="2.1" language="hi">
     <context>
+        <name>AppImageSetup</name>
+        <message>
+            <source>The Applications folder in your Home folder couldn't be made.</source>
+            <translation>आपके होम फ़ोल्डर में Applications फ़ोल्डर नहीं बनाया जा सका।</translation>
+        </message>
+        <message>
+            <source>The file can't be read. It may have been moved, or the drive taken out.</source>
+            <translation>फ़ाइल पढ़ी नहीं जा सकती। हो सकता है वह हटा दी गई हो, या ड्राइव निकाल दी गई हो।</translation>
+        </message>
+        <message>
+            <source>There isn't enough free space. It needs %1 MB.</source>
+            <translation>पर्याप्त खाली जगह नहीं है। इसे %1 MB चाहिए।</translation>
+        </message>
+        <message>
+            <source>Wild OS couldn't write to the Applications folder in your Home folder.</source>
+            <translation>Wild OS आपके होम फ़ोल्डर के Applications फ़ोल्डर में नहीं लिख सका।</translation>
+        </message>
+        <message>
+            <source>Wild OS couldn't add it to Start.</source>
+            <translation>Wild OS इसे प्रारंभ में नहीं जोड़ सका।</translation>
+        </message>
+        <message>
+            <source>This file isn't an app that can be installed.</source>
+            <translation>यह फ़ाइल ऐसा ऐप नहीं है जिसे इंस्टॉल किया जा सके।</translation>
+        </message>
+        <message>
+            <source>%1 is made for a different type of processor, so it can't run on this PC. Download the version marked x86_64 or amd64 instead.</source>
+            <translation>%1 किसी दूसरे प्रकार के प्रोसेसर के लिए बना है, इसलिए यह इस PC पर नहीं चल सकता। इसके बजाय x86_64 या amd64 वाला संस्करण डाउनलोड करें।</translation>
+        </message>
+        <message>
+            <source>%1 can't run from here. Copy it to a folder in Home, such as Downloads, and try again.</source>
+            <translation>%1 यहाँ से नहीं चल सकता। इसे होम के किसी फ़ोल्डर में, जैसे डाउनलोड में, कॉपी करें और फिर से कोशिश करें।</translation>
+        </message>
+    </context>
+    <context>
+        <name>AppImageWindow</name>
+        <message>
+            <source>Updating %1</source>
+            <translation>%1 अपडेट हो रहा है</translation>
+        </message>
+        <message>
+            <source>This app can't be installed</source>
+            <translation>यह ऐप इंस्टॉल नहीं किया जा सकता</translation>
+        </message>
+        <message>
+            <source>%1 is installed</source>
+            <translation>%1 इंस्टॉल हो गया है</translation>
+        </message>
+        <message>
+            <source>%1 is already installed</source>
+            <translation>%1 पहले से इंस्टॉल है</translation>
+        </message>
+        <message>
+            <source>Update %1?</source>
+            <translation>%1 अपडेट करें?</translation>
+        </message>
+        <message>
+            <source>This is the installed copy, and it's already in Start.</source>
+            <translation>यह इंस्टॉल की गई कॉपी है, और यह पहले से प्रारंभ में है।</translation>
+        </message>
+        <message>
+            <source>This version is already installed. Installing it again repairs it.</source>
+            <translation>यह संस्करण पहले से इंस्टॉल है। इसे फिर से इंस्टॉल करने पर यह ठीक हो जाता है।</translation>
+        </message>
+        <message>
+            <source>Version %1 is installed now. Updating replaces it and keeps your settings.</source>
+            <translation>अभी संस्करण %1 इंस्टॉल है। अपडेट करने से यह बदल जाता है और आपकी सेटिंग बनी रहती हैं।</translation>
+        </message>
+        <message>
+            <source>An earlier copy is installed now. Updating replaces it and keeps your settings.</source>
+            <translation>अभी एक पुरानी कॉपी इंस्टॉल है। अपडेट करने से यह बदल जाती है और आपकी सेटिंग बनी रहती हैं।</translation>
+        </message>
+        <message>
+            <source>This app didn't come from the Store. Installing puts a copy in your Applications folder and adds it to Start, so it opens like any other app.</source>
+            <translation>यह ऐप Store से नहीं आया है। इंस्टॉल करने पर इसकी एक कॉपी आपके Applications फ़ोल्डर में रखी जाती है और यह प्रारंभ में जुड़ जाता है, ताकि यह किसी भी दूसरे ऐप की तरह खुले।</translation>
+        </message>
+        <message>
+            <source>Goes in Start</source>
+            <translation>प्रारंभ में जुड़ेगा</translation>
+        </message>
+        <message>
+            <source>Version %1</source>
+            <translation>संस्करण %1</translation>
+        </message>
+        <message>
+            <source>Uninstall it any time in Settings</source>
+            <translation>इसे कभी भी सेटिंग में अनइंस्टॉल करें</translation>
+        </message>
+        <message>
+            <source>Adding it to Start</source>
+            <translation>प्रारंभ में जोड़ा जा रहा है</translation>
+        </message>
+        <message>
+            <source>Copying it to your Applications folder</source>
+            <translation>आपके Applications फ़ोल्डर में कॉपी किया जा रहा है</translation>
+        </message>
+        <message>
+            <source>Just run it once</source>
+            <translation>बस एक बार चलाएँ</translation>
+        </message>
+        <message>
+            <source>Run in safe box</source>
+            <translation>सुरक्षित बॉक्स में चलाएँ</translation>
+        </message>
+        <message>
+            <source>Reinstall</source>
+            <translation>फिर से इंस्टॉल करें</translation>
+        </message>
+        <message>
+            <source>Update</source>
+            <translation>अपडेट करें</translation>
+        </message>
+    </context>
+    <context>
         <name>Bridge</name>
         <message>
             <source>This file isn't a Windows program, or it's damaged. Check where it came from and download it again.</source>

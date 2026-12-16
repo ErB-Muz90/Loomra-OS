@@ -2,6 +2,120 @@
 <!DOCTYPE TS>
 <TS version="2.1" language="sv">
     <context>
+        <name>AppImageSetup</name>
+        <message>
+            <source>The Applications folder in your Home folder couldn't be made.</source>
+            <translation>Det gick inte att skapa mappen Applications i din personliga mapp.</translation>
+        </message>
+        <message>
+            <source>The file can't be read. It may have been moved, or the drive taken out.</source>
+            <translation>Filen kan inte läsas. Den kan ha flyttats eller så har enheten tagits bort.</translation>
+        </message>
+        <message>
+            <source>There isn't enough free space. It needs %1 MB.</source>
+            <translation>Det finns inte tillräckligt med ledigt utrymme. Det behövs %1 MB.</translation>
+        </message>
+        <message>
+            <source>Wild OS couldn't write to the Applications folder in your Home folder.</source>
+            <translation>Wild OS kunde inte skriva till mappen Applications i din personliga mapp.</translation>
+        </message>
+        <message>
+            <source>Wild OS couldn't add it to Start.</source>
+            <translation>Wild OS kunde inte lägga till den i Start.</translation>
+        </message>
+        <message>
+            <source>This file isn't an app that can be installed.</source>
+            <translation>Den här filen är inte en app som kan installeras.</translation>
+        </message>
+        <message>
+            <source>%1 is made for a different type of processor, so it can't run on this PC. Download the version marked x86_64 or amd64 instead.</source>
+            <translation>%1 är gjord för en annan typ av processor, så den kan inte köras på den här datorn. Hämta versionen märkt x86_64 eller amd64 i stället.</translation>
+        </message>
+        <message>
+            <source>%1 can't run from here. Copy it to a folder in Home, such as Downloads, and try again.</source>
+            <translation>%1 kan inte köras härifrån. Kopiera den till en mapp i Personlig mapp, till exempel Hämtade filer, och försök igen.</translation>
+        </message>
+    </context>
+    <context>
+        <name>AppImageWindow</name>
+        <message>
+            <source>Updating %1</source>
+            <translation>Uppdaterar %1</translation>
+        </message>
+        <message>
+            <source>This app can't be installed</source>
+            <translation>Den här appen kan inte installeras</translation>
+        </message>
+        <message>
+            <source>%1 is installed</source>
+            <translation>%1 är installerad</translation>
+        </message>
+        <message>
+            <source>%1 is already installed</source>
+            <translation>%1 är redan installerad</translation>
+        </message>
+        <message>
+            <source>Update %1?</source>
+            <translation>Uppdatera %1?</translation>
+        </message>
+        <message>
+            <source>This is the installed copy, and it's already in Start.</source>
+            <translation>Det här är den installerade kopian, och den finns redan i Start.</translation>
+        </message>
+        <message>
+            <source>This version is already installed. Installing it again repairs it.</source>
+            <translation>Den här versionen är redan installerad. Om du installerar den igen repareras den.</translation>
+        </message>
+        <message>
+            <source>Version %1 is installed now. Updating replaces it and keeps your settings.</source>
+            <translation>Version %1 är installerad nu. Om du uppdaterar ersätts den och dina inställningar behålls.</translation>
+        </message>
+        <message>
+            <source>An earlier copy is installed now. Updating replaces it and keeps your settings.</source>
+            <translation>En tidigare kopia är installerad nu. Om du uppdaterar ersätts den och dina inställningar behålls.</translation>
+        </message>
+        <message>
+            <source>This app didn't come from the Store. Installing puts a copy in your Applications folder and adds it to Start, so it opens like any other app.</source>
+            <translation>Den här appen kommer inte från Store. När du installerar den läggs en kopia i mappen Applications och den läggs till i Start, så den öppnas som alla andra appar.</translation>
+        </message>
+        <message>
+            <source>Goes in Start</source>
+            <translation>Läggs till i Start</translation>
+        </message>
+        <message>
+            <source>Version %1</source>
+            <translation>Version %1</translation>
+        </message>
+        <message>
+            <source>Uninstall it any time in Settings</source>
+            <translation>Avinstallera när du vill i Inställningar</translation>
+        </message>
+        <message>
+            <source>Adding it to Start</source>
+            <translation>Lägger till i Start</translation>
+        </message>
+        <message>
+            <source>Copying it to your Applications folder</source>
+            <translation>Kopierar till mappen Applications</translation>
+        </message>
+        <message>
+            <source>Just run it once</source>
+            <translation>Kör bara en gång</translation>
+        </message>
+        <message>
+            <source>Run in safe box</source>
+            <translation>Kör i säkert fack</translation>
+        </message>
+        <message>
+            <source>Reinstall</source>
+            <translation>Installera om</translation>
+        </message>
+        <message>
+            <source>Update</source>
+            <translation>Uppdatera</translation>
+        </message>
+    </context>
+    <context>
         <name>Bridge</name>
         <message>
             <source>This file isn't a Windows program, or it's damaged. Check where it came from and download it again.</source>

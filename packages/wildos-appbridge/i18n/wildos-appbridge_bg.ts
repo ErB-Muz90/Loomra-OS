@@ -2,6 +2,120 @@
 <!DOCTYPE TS>
 <TS version="2.1" language="bg">
     <context>
+        <name>AppImageSetup</name>
+        <message>
+            <source>The Applications folder in your Home folder couldn't be made.</source>
+            <translation>Папката Applications в личната ви папка не можа да се създаде.</translation>
+        </message>
+        <message>
+            <source>The file can't be read. It may have been moved, or the drive taken out.</source>
+            <translation>Файлът не може да се прочете. Може да е преместен или устройството да е извадено.</translation>
+        </message>
+        <message>
+            <source>There isn't enough free space. It needs %1 MB.</source>
+            <translation>Няма достатъчно свободно място. Нужни са %1 MB.</translation>
+        </message>
+        <message>
+            <source>Wild OS couldn't write to the Applications folder in your Home folder.</source>
+            <translation>Wild OS не можа да запише в папката Applications в личната ви папка.</translation>
+        </message>
+        <message>
+            <source>Wild OS couldn't add it to Start.</source>
+            <translation>Wild OS не можа да го добави в Старт.</translation>
+        </message>
+        <message>
+            <source>This file isn't an app that can be installed.</source>
+            <translation>Този файл не е приложение, което може да се инсталира.</translation>
+        </message>
+        <message>
+            <source>%1 is made for a different type of processor, so it can't run on this PC. Download the version marked x86_64 or amd64 instead.</source>
+            <translation>%1 е направено за друг тип процесор, затова не може да работи на този компютър. Изтеглете версията с x86_64 или amd64.</translation>
+        </message>
+        <message>
+            <source>%1 can't run from here. Copy it to a folder in Home, such as Downloads, and try again.</source>
+            <translation>%1 не може да се стартира оттук. Копирайте го в папка в личната ви папка, например Изтегляния, и опитайте отново.</translation>
+        </message>
+    </context>
+    <context>
+        <name>AppImageWindow</name>
+        <message>
+            <source>Updating %1</source>
+            <translation>%1 се актуализира</translation>
+        </message>
+        <message>
+            <source>This app can't be installed</source>
+            <translation>Това приложение не може да се инсталира</translation>
+        </message>
+        <message>
+            <source>%1 is installed</source>
+            <translation>%1 е инсталирано</translation>
+        </message>
+        <message>
+            <source>%1 is already installed</source>
+            <translation>%1 вече е инсталирано</translation>
+        </message>
+        <message>
+            <source>Update %1?</source>
+            <translation>Да се актуализира ли %1?</translation>
+        </message>
+        <message>
+            <source>This is the installed copy, and it's already in Start.</source>
+            <translation>Това е инсталираното копие и то вече е в Старт.</translation>
+        </message>
+        <message>
+            <source>This version is already installed. Installing it again repairs it.</source>
+            <translation>Тази версия вече е инсталирана. Повторното инсталиране я поправя.</translation>
+        </message>
+        <message>
+            <source>Version %1 is installed now. Updating replaces it and keeps your settings.</source>
+            <translation>В момента е инсталирана версия %1. Актуализирането я заменя и запазва настройките ви.</translation>
+        </message>
+        <message>
+            <source>An earlier copy is installed now. Updating replaces it and keeps your settings.</source>
+            <translation>В момента е инсталирано по-старо копие. Актуализирането го заменя и запазва настройките ви.</translation>
+        </message>
+        <message>
+            <source>This app didn't come from the Store. Installing puts a copy in your Applications folder and adds it to Start, so it opens like any other app.</source>
+            <translation>Това приложение не е от Store. Инсталирането слага копие в папката Applications и го добавя в Старт, така че се отваря като всяко друго приложение.</translation>
+        </message>
+        <message>
+            <source>Goes in Start</source>
+            <translation>Отива в Старт</translation>
+        </message>
+        <message>
+            <source>Version %1</source>
+            <translation>Версия %1</translation>
+        </message>
+        <message>
+            <source>Uninstall it any time in Settings</source>
+            <translation>Можете да го деинсталирате по всяко време от Настройки</translation>
+        </message>
+        <message>
+            <source>Adding it to Start</source>
+            <translation>Добавя се в Старт</translation>
+        </message>
+        <message>
+            <source>Copying it to your Applications folder</source>
+            <translation>Копира се в папката Applications</translation>
+        </message>
+        <message>
+            <source>Just run it once</source>
+            <translation>Само стартиране веднъж</translation>
+        </message>
+        <message>
+            <source>Run in safe box</source>
+            <translation>Стартиране в защитена кутия</translation>
+        </message>
+        <message>
+            <source>Reinstall</source>
+            <translation>Преинсталиране</translation>
+        </message>
+        <message>
+            <source>Update</source>
+            <translation>Актуализиране</translation>
+        </message>
+    </context>
+    <context>
         <name>Bridge</name>
         <message>
             <source>This file isn't a Windows program, or it's damaged. Check where it came from and download it again.</source>

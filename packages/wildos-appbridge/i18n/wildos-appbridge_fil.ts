@@ -2,6 +2,120 @@
 <!DOCTYPE TS>
 <TS version="2.1" language="fil">
     <context>
+        <name>AppImageSetup</name>
+        <message>
+            <source>The Applications folder in your Home folder couldn't be made.</source>
+            <translation>Hindi magawa ang folder na Applications sa iyong Home folder.</translation>
+        </message>
+        <message>
+            <source>The file can't be read. It may have been moved, or the drive taken out.</source>
+            <translation>Hindi mabasa ang file. Baka nailipat ito, o tinanggal ang drive.</translation>
+        </message>
+        <message>
+            <source>There isn't enough free space. It needs %1 MB.</source>
+            <translation>Walang sapat na libreng espasyo. Kailangan nito ng %1 MB.</translation>
+        </message>
+        <message>
+            <source>Wild OS couldn't write to the Applications folder in your Home folder.</source>
+            <translation>Hindi makapagsulat ang Wild OS sa folder na Applications sa iyong Home folder.</translation>
+        </message>
+        <message>
+            <source>Wild OS couldn't add it to Start.</source>
+            <translation>Hindi ito maidagdag ng Wild OS sa Start.</translation>
+        </message>
+        <message>
+            <source>This file isn't an app that can be installed.</source>
+            <translation>Hindi app na puwedeng i-install ang file na ito.</translation>
+        </message>
+        <message>
+            <source>%1 is made for a different type of processor, so it can't run on this PC. Download the version marked x86_64 or amd64 instead.</source>
+            <translation>Ginawa ang %1 para sa ibang uri ng processor, kaya hindi ito tatakbo sa PC na ito. I-download na lang ang bersyong may markang x86_64 o amd64.</translation>
+        </message>
+        <message>
+            <source>%1 can't run from here. Copy it to a folder in Home, such as Downloads, and try again.</source>
+            <translation>Hindi tatakbo ang %1 mula rito. Kopyahin ito sa isang folder sa Home, gaya ng Mga Download, at subukan ulit.</translation>
+        </message>
+    </context>
+    <context>
+        <name>AppImageWindow</name>
+        <message>
+            <source>Updating %1</source>
+            <translation>Ina-update ang %1</translation>
+        </message>
+        <message>
+            <source>This app can't be installed</source>
+            <translation>Hindi ma-install ang app na ito</translation>
+        </message>
+        <message>
+            <source>%1 is installed</source>
+            <translation>Naka-install na ang %1</translation>
+        </message>
+        <message>
+            <source>%1 is already installed</source>
+            <translation>Naka-install na dati ang %1</translation>
+        </message>
+        <message>
+            <source>Update %1?</source>
+            <translation>I-update ang %1?</translation>
+        </message>
+        <message>
+            <source>This is the installed copy, and it's already in Start.</source>
+            <translation>Ito ang naka-install na kopya, at nasa Start na ito.</translation>
+        </message>
+        <message>
+            <source>This version is already installed. Installing it again repairs it.</source>
+            <translation>Naka-install na ang bersyong ito. Kapag in-install ulit, maaayos ito.</translation>
+        </message>
+        <message>
+            <source>Version %1 is installed now. Updating replaces it and keeps your settings.</source>
+            <translation>Bersyon %1 ang naka-install ngayon. Papalitan ito ng pag-update at mananatili ang iyong mga setting.</translation>
+        </message>
+        <message>
+            <source>An earlier copy is installed now. Updating replaces it and keeps your settings.</source>
+            <translation>Mas lumang kopya ang naka-install ngayon. Papalitan ito ng pag-update at mananatili ang iyong mga setting.</translation>
+        </message>
+        <message>
+            <source>This app didn't come from the Store. Installing puts a copy in your Applications folder and adds it to Start, so it opens like any other app.</source>
+            <translation>Hindi galing sa Store ang app na ito. Kapag in-install, maglalagay ng kopya sa iyong folder na Applications at idadagdag ito sa Start, kaya magbubukas ito gaya ng ibang app.</translation>
+        </message>
+        <message>
+            <source>Goes in Start</source>
+            <translation>Mapupunta sa Start</translation>
+        </message>
+        <message>
+            <source>Version %1</source>
+            <translation>Bersyon %1</translation>
+        </message>
+        <message>
+            <source>Uninstall it any time in Settings</source>
+            <translation>I-uninstall ito kahit kailan sa Mga Setting</translation>
+        </message>
+        <message>
+            <source>Adding it to Start</source>
+            <translation>Idinadagdag sa Start</translation>
+        </message>
+        <message>
+            <source>Copying it to your Applications folder</source>
+            <translation>Kinokopya sa iyong folder na Applications</translation>
+        </message>
+        <message>
+            <source>Just run it once</source>
+            <translation>Patakbuhin lang nang isang beses</translation>
+        </message>
+        <message>
+            <source>Run in safe box</source>
+            <translation>Patakbuhin sa safe box</translation>
+        </message>
+        <message>
+            <source>Reinstall</source>
+            <translation>I-install ulit</translation>
+        </message>
+        <message>
+            <source>Update</source>
+            <translation>I-update</translation>
+        </message>
+    </context>
+    <context>
         <name>Bridge</name>
         <message>
             <source>This file isn't a Windows program, or it's damaged. Check where it came from and download it again.</source>

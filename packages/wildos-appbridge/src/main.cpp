@@ -1,15 +1,38 @@
+#include "appimage.h"
 #include "bridge.h"
 #include "winapps.h"
 
 #include <QCommandLineParser>
+#include <QFile>
 #include <QFileInfo>
 #include <QGuiApplication>
 #include <QIcon>
 #include <QJsonDocument>
 #include <QQmlApplicationEngine>
 #include <QQuickStyle>
+#include <QTemporaryDir>
 #include <QTextStream>
 #include <QUrl>
+
+namespace
+{
+QString localPath(const QString &argument)
+{
+    return argument.startsWith(QLatin1String("file:")) ? QUrl(argument).toLocalFile() : argument;
+}
+
+// An AppImage handed over as a Windows program, by Open with or an older
+// file manager, goes to its own installer.
+bool isAppImage(const QString &path)
+{
+    QFile file(path);
+    if (!file.open(QIODevice::ReadOnly)) {
+        return false;
+    }
+    const QByteArray head = file.read(11);
+    return head.size() == 11 && head.startsWith("\x7f" "ELF") && head.at(8) == 'A' && head.at(9) == 'I' && (head.at(10) == 1 || head.at(10) == 2);
+}
+}
 
 int main(int argc, char *argv[])
 {
@@ -23,7 +46,11 @@ int main(int argc, char *argv[])
     QCommandLineOption removeOption(QStringLiteral("remove"), QStringLiteral("Remove the installed Windows app with this id."), QStringLiteral("id"));
     QCommandLineOption backdropOption(QStringLiteral("backdrop"), QStringLiteral("Draw the dialog over this picture in a 1440 by 900 window, for previews."),
                                       QStringLiteral("image"));
-    parser.addOptions({listOption, removeOption, tidyOption, backdropOption});
+    QCommandLineOption appImageOption(QStringLiteral("appimage"), QStringLiteral("Open the installer for an AppImage."));
+    QCommandLineOption safeBoxOption(QStringLiteral("safe-box"), QStringLiteral("Offer to run the AppImage in the safe box."));
+    QCommandLineOption infoOption(QStringLiteral("appimage-info"), QStringLiteral("Print what an AppImage says about itself as JSON."));
+    QCommandLineOption installOption(QStringLiteral("appimage-install"), QStringLiteral("Install an AppImage without a window."));
+    parser.addOptions({listOption, removeOption, tidyOption, backdropOption, appImageOption, safeBoxOption, infoOption, installOption});
 
     // The command-line modes run without a window, so they are handled
     // before a GUI application exists.
@@ -46,6 +73,33 @@ int main(int argc, char *argv[])
         if (parser.positionalArguments().isEmpty()) {
             parser.showHelp(1);
         }
+        if (parser.isSet(infoOption) || parser.isSet(installOption)) {
+            QTemporaryDir dir;
+            const AppImageInfo info = AppImageFiles::read(localPath(parser.positionalArguments().constFirst()), dir.path());
+            if (parser.isSet(infoOption)) {
+                QTextStream(stdout) << QJsonDocument(info.toJson()).toJson();
+                return 0;
+            }
+            if (!AppImageFiles::canRunHere(info)) {
+                QTextStream(stderr) << "Not an AppImage for this PC\n";
+                return 1;
+            }
+            QString placed;
+            const QString error = AppImageFiles::install(info, [](int) {}, &placed);
+            QTextStream(error.isEmpty() ? stdout : stderr) << (error.isEmpty() ? placed : error) << '\n';
+            return error.isEmpty() ? 0 : 1;
+        }
+    }
+
+    // The installed copy itself, opened from Applications, just runs.
+    const QString file = localPath(parser.positionalArguments().constFirst());
+    const bool appImage = parser.isSet(appImageOption) || isAppImage(file);
+    if (appImage && parser.value(backdropOption).isEmpty()) {
+        QCoreApplication core(argc, argv);
+        if (AppImageFiles::isInstalledCopy(file)) {
+            AppImageFiles::run(file);
+            return 0;
+        }
     }
 
     QGuiApplication app(argc, argv);
@@ -56,11 +110,14 @@ int main(int argc, char *argv[])
     app.setDesktopFileName(QStringLiteral("org.wildos.appbridge"));
     app.setWindowIcon(QIcon::fromTheme(QStringLiteral("wildos-windows-app")));
 
-    QString file = parser.positionalArguments().constFirst();
-    if (file.startsWith(QLatin1String("file:"))) {
-        file = QUrl(file).toLocalFile();
+    if (appImage) {
+        app.setApplicationDisplayName(QStringLiteral("App installer"));
+        app.setDesktopFileName(QStringLiteral("org.wildos.appimage"));
+        app.setWindowIcon(QIcon::fromTheme(QStringLiteral("system-software-install")));
+        AppImageSetup::setFile(file, parser.isSet(safeBoxOption));
+    } else {
+        Bridge::setFile(file);
     }
-    Bridge::setFile(file);
 
     QQuickStyle::setStyle(QStringLiteral("Basic"));
     QQmlApplicationEngine engine;
@@ -71,6 +128,6 @@ int main(int argc, char *argv[])
     QObject::connect(&engine, &QQmlApplicationEngine::objectCreationFailed, &app, [] {
         QCoreApplication::exit(1);
     }, Qt::QueuedConnection);
-    engine.loadFromModule("WildOS.AppBridge", "Main");
+    engine.loadFromModule("WildOS.AppBridge", appImage ? "AppImageWindow" : "Main");
     return app.exec();
 }

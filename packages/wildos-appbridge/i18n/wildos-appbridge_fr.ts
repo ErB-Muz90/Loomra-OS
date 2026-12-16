@@ -2,6 +2,120 @@
 <!DOCTYPE TS>
 <TS version="2.1" language="fr">
     <context>
+        <name>AppImageSetup</name>
+        <message>
+            <source>The Applications folder in your Home folder couldn't be made.</source>
+            <translation>Le dossier Applications n'a pas pu être créé dans votre dossier personnel.</translation>
+        </message>
+        <message>
+            <source>The file can't be read. It may have been moved, or the drive taken out.</source>
+            <translation>Le fichier ne peut pas être lu. Il a peut-être été déplacé, ou le lecteur retiré.</translation>
+        </message>
+        <message>
+            <source>There isn't enough free space. It needs %1 MB.</source>
+            <translation>Il n'y a pas assez d'espace libre. Il faut %1 Mo.</translation>
+        </message>
+        <message>
+            <source>Wild OS couldn't write to the Applications folder in your Home folder.</source>
+            <translation>Wild OS n'a pas pu écrire dans le dossier Applications de votre dossier personnel.</translation>
+        </message>
+        <message>
+            <source>Wild OS couldn't add it to Start.</source>
+            <translation>Wild OS n'a pas pu l'ajouter à Démarrer.</translation>
+        </message>
+        <message>
+            <source>This file isn't an app that can be installed.</source>
+            <translation>Ce fichier n'est pas une application qui peut être installée.</translation>
+        </message>
+        <message>
+            <source>%1 is made for a different type of processor, so it can't run on this PC. Download the version marked x86_64 or amd64 instead.</source>
+            <translation>%1 est conçu pour un autre type de processeur et ne peut donc pas s'exécuter sur ce PC. Téléchargez plutôt la version marquée x86_64 ou amd64.</translation>
+        </message>
+        <message>
+            <source>%1 can't run from here. Copy it to a folder in Home, such as Downloads, and try again.</source>
+            <translation>%1 ne peut pas s'exécuter depuis cet emplacement. Copiez-le dans un dossier de votre dossier personnel, comme Téléchargements, puis réessayez.</translation>
+        </message>
+    </context>
+    <context>
+        <name>AppImageWindow</name>
+        <message>
+            <source>Updating %1</source>
+            <translation>Mise à jour de %1</translation>
+        </message>
+        <message>
+            <source>This app can't be installed</source>
+            <translation>Impossible d'installer cette application</translation>
+        </message>
+        <message>
+            <source>%1 is installed</source>
+            <translation>%1 est installé</translation>
+        </message>
+        <message>
+            <source>%1 is already installed</source>
+            <translation>%1 est déjà installé</translation>
+        </message>
+        <message>
+            <source>Update %1?</source>
+            <translation>Mettre à jour %1 ?</translation>
+        </message>
+        <message>
+            <source>This is the installed copy, and it's already in Start.</source>
+            <translation>C'est la copie installée, et elle est déjà dans Démarrer.</translation>
+        </message>
+        <message>
+            <source>This version is already installed. Installing it again repairs it.</source>
+            <translation>Cette version est déjà installée. La réinstaller permet de la réparer.</translation>
+        </message>
+        <message>
+            <source>Version %1 is installed now. Updating replaces it and keeps your settings.</source>
+            <translation>La version %1 est installée actuellement. La mise à jour la remplace et conserve vos paramètres.</translation>
+        </message>
+        <message>
+            <source>An earlier copy is installed now. Updating replaces it and keeps your settings.</source>
+            <translation>Une copie plus ancienne est installée actuellement. La mise à jour la remplace et conserve vos paramètres.</translation>
+        </message>
+        <message>
+            <source>This app didn't come from the Store. Installing puts a copy in your Applications folder and adds it to Start, so it opens like any other app.</source>
+            <translation>Cette application ne vient pas du Store. L'installation place une copie dans votre dossier Applications et l'ajoute à Démarrer, pour qu'elle s'ouvre comme n'importe quelle autre application.</translation>
+        </message>
+        <message>
+            <source>Goes in Start</source>
+            <translation>Ajoutée à Démarrer</translation>
+        </message>
+        <message>
+            <source>Version %1</source>
+            <translation>Version %1</translation>
+        </message>
+        <message>
+            <source>Uninstall it any time in Settings</source>
+            <translation>Désinstallez-la à tout moment dans Paramètres</translation>
+        </message>
+        <message>
+            <source>Adding it to Start</source>
+            <translation>Ajout à Démarrer</translation>
+        </message>
+        <message>
+            <source>Copying it to your Applications folder</source>
+            <translation>Copie dans votre dossier Applications</translation>
+        </message>
+        <message>
+            <source>Just run it once</source>
+            <translation>L'exécuter une seule fois</translation>
+        </message>
+        <message>
+            <source>Run in safe box</source>
+            <translation>Exécuter dans le bac à sable</translation>
+        </message>
+        <message>
+            <source>Reinstall</source>
+            <translation>Réinstaller</translation>
+        </message>
+        <message>
+            <source>Update</source>
+            <translation>Mettre à jour</translation>
+        </message>
+    </context>
+    <context>
         <name>Bridge</name>
         <message>
             <source>This file isn't a Windows program, or it's damaged. Check where it came from and download it again.</source>

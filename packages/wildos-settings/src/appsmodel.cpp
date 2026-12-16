@@ -281,6 +281,18 @@ void AppsModel::reload()
         if (id.startsWith(QLatin1String("wildos-winmode-")) && service->property<QString>(QStringLiteral("X-WildOS-Engine")) == QLatin1String("windows-mode")) {
             app.windowsApp = true;
             app.protectedApp = false;
+        } else if (app.flatpak.isEmpty() && app.package.isEmpty() && !service->property<QString>(QStringLiteral("X-WildOS-AppImage")).isEmpty()
+                   && entry.startsWith(homePath() + QStringLiteral("/.local/share/applications/"))) {
+            // An AppImage the App installer put in Applications: it says
+            // which file is its copy, so nothing has to be guessed. Its
+            // settings stay, as an update keeps them.
+            app.files << entry;
+            addPath(app.files, QFileInfo(service->property<QString>(QStringLiteral("X-WildOS-AppImage-File"))).canonicalFilePath());
+            if (QFileInfo(service->icon()).isAbsolute()) {
+                addPath(app.files, QFileInfo(service->icon()).canonicalFilePath());
+            }
+            app.homeApp = true;
+            app.protectedApp = false;
         } else if (app.flatpak.isEmpty() && app.package.isEmpty() && !id.startsWith(QLatin1String("wildos-"))
             && entry.startsWith(homePath() + QStringLiteral("/.local/share/applications/"))) {
             findHomeFiles(app, entry, service->exec(), service->icon());

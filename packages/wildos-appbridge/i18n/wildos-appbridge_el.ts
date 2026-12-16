@@ -2,6 +2,120 @@
 <!DOCTYPE TS>
 <TS version="2.1" language="el">
     <context>
+        <name>AppImageSetup</name>
+        <message>
+            <source>The Applications folder in your Home folder couldn't be made.</source>
+            <translation>Δεν ήταν δυνατή η δημιουργία του φακέλου Applications στον αρχικό σας φάκελο.</translation>
+        </message>
+        <message>
+            <source>The file can't be read. It may have been moved, or the drive taken out.</source>
+            <translation>Δεν είναι δυνατή η ανάγνωση του αρχείου. Μπορεί να μετακινήθηκε ή να αφαιρέθηκε η μονάδα δίσκου.</translation>
+        </message>
+        <message>
+            <source>There isn't enough free space. It needs %1 MB.</source>
+            <translation>Δεν υπάρχει αρκετός ελεύθερος χώρος. Χρειάζονται %1 MB.</translation>
+        </message>
+        <message>
+            <source>Wild OS couldn't write to the Applications folder in your Home folder.</source>
+            <translation>Το Wild OS δεν μπόρεσε να γράψει στον φάκελο Applications του αρχικού σας φακέλου.</translation>
+        </message>
+        <message>
+            <source>Wild OS couldn't add it to Start.</source>
+            <translation>Το Wild OS δεν μπόρεσε να το προσθέσει στην Έναρξη.</translation>
+        </message>
+        <message>
+            <source>This file isn't an app that can be installed.</source>
+            <translation>Αυτό το αρχείο δεν είναι εφαρμογή που μπορεί να εγκατασταθεί.</translation>
+        </message>
+        <message>
+            <source>%1 is made for a different type of processor, so it can't run on this PC. Download the version marked x86_64 or amd64 instead.</source>
+            <translation>Το %1 έχει κατασκευαστεί για διαφορετικό τύπο επεξεργαστή, επομένως δεν μπορεί να εκτελεστεί σε αυτόν τον υπολογιστή. Κάντε λήψη της έκδοσης με την ένδειξη x86_64 ή amd64.</translation>
+        </message>
+        <message>
+            <source>%1 can't run from here. Copy it to a folder in Home, such as Downloads, and try again.</source>
+            <translation>Το %1 δεν μπορεί να εκτελεστεί από εδώ. Αντιγράψτε το σε έναν φάκελο του αρχικού σας φακέλου, όπως οι Λήψεις, και δοκιμάστε ξανά.</translation>
+        </message>
+    </context>
+    <context>
+        <name>AppImageWindow</name>
+        <message>
+            <source>Updating %1</source>
+            <translation>Γίνεται ενημέρωση του %1</translation>
+        </message>
+        <message>
+            <source>This app can't be installed</source>
+            <translation>Δεν είναι δυνατή η εγκατάσταση αυτής της εφαρμογής</translation>
+        </message>
+        <message>
+            <source>%1 is installed</source>
+            <translation>Το %1 εγκαταστάθηκε</translation>
+        </message>
+        <message>
+            <source>%1 is already installed</source>
+            <translation>Το %1 είναι ήδη εγκατεστημένο</translation>
+        </message>
+        <message>
+            <source>Update %1?</source>
+            <translation>Να γίνει ενημέρωση του %1;</translation>
+        </message>
+        <message>
+            <source>This is the installed copy, and it's already in Start.</source>
+            <translation>Αυτό είναι το εγκατεστημένο αντίγραφο και βρίσκεται ήδη στην Έναρξη.</translation>
+        </message>
+        <message>
+            <source>This version is already installed. Installing it again repairs it.</source>
+            <translation>Αυτή η έκδοση είναι ήδη εγκατεστημένη. Η επανεγκατάσταση την επιδιορθώνει.</translation>
+        </message>
+        <message>
+            <source>Version %1 is installed now. Updating replaces it and keeps your settings.</source>
+            <translation>Τώρα είναι εγκατεστημένη η έκδοση %1. Η ενημέρωση την αντικαθιστά και διατηρεί τις ρυθμίσεις σας.</translation>
+        </message>
+        <message>
+            <source>An earlier copy is installed now. Updating replaces it and keeps your settings.</source>
+            <translation>Τώρα είναι εγκατεστημένο ένα παλαιότερο αντίγραφο. Η ενημέρωση το αντικαθιστά και διατηρεί τις ρυθμίσεις σας.</translation>
+        </message>
+        <message>
+            <source>This app didn't come from the Store. Installing puts a copy in your Applications folder and adds it to Start, so it opens like any other app.</source>
+            <translation>Αυτή η εφαρμογή δεν προέρχεται από το Store. Η εγκατάσταση βάζει ένα αντίγραφο στον φάκελο Applications και την προσθέτει στην Έναρξη, ώστε να ανοίγει όπως κάθε άλλη εφαρμογή.</translation>
+        </message>
+        <message>
+            <source>Goes in Start</source>
+            <translation>Μπαίνει στην Έναρξη</translation>
+        </message>
+        <message>
+            <source>Version %1</source>
+            <translation>Έκδοση %1</translation>
+        </message>
+        <message>
+            <source>Uninstall it any time in Settings</source>
+            <translation>Καταργήστε την εγκατάσταση οποιαδήποτε στιγμή στις Ρυθμίσεις</translation>
+        </message>
+        <message>
+            <source>Adding it to Start</source>
+            <translation>Γίνεται προσθήκη στην Έναρξη</translation>
+        </message>
+        <message>
+            <source>Copying it to your Applications folder</source>
+            <translation>Γίνεται αντιγραφή στον φάκελο Applications</translation>
+        </message>
+        <message>
+            <source>Just run it once</source>
+            <translation>Απλή εκτέλεση μία φορά</translation>
+        </message>
+        <message>
+            <source>Run in safe box</source>
+            <translation>Εκτέλεση σε ασφαλές κουτί</translation>
+        </message>
+        <message>
+            <source>Reinstall</source>
+            <translation>Επανεγκατάσταση</translation>
+        </message>
+        <message>
+            <source>Update</source>
+            <translation>Ενημέρωση</translation>
+        </message>
+    </context>
+    <context>
         <name>Bridge</name>
         <message>
             <source>This file isn't a Windows program, or it's damaged. Check where it came from and download it again.</source>

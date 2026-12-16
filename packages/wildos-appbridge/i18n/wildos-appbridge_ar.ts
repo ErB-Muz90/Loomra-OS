@@ -2,6 +2,120 @@
 <!DOCTYPE TS>
 <TS version="2.1" language="ar">
     <context>
+        <name>AppImageSetup</name>
+        <message>
+            <source>The Applications folder in your Home folder couldn't be made.</source>
+            <translation>تعذر إنشاء المجلد Applications في المجلد الرئيسي.</translation>
+        </message>
+        <message>
+            <source>The file can't be read. It may have been moved, or the drive taken out.</source>
+            <translation>تتعذر قراءة الملف. ربما نُقل، أو أُزيل محرك الأقراص.</translation>
+        </message>
+        <message>
+            <source>There isn't enough free space. It needs %1 MB.</source>
+            <translation>لا توجد مساحة خالية كافية. يحتاج إلى %1 ميغابايت.</translation>
+        </message>
+        <message>
+            <source>Wild OS couldn't write to the Applications folder in your Home folder.</source>
+            <translation>تعذر على Wild OS الكتابة في المجلد Applications في المجلد الرئيسي.</translation>
+        </message>
+        <message>
+            <source>Wild OS couldn't add it to Start.</source>
+            <translation>تعذر على Wild OS إضافته إلى ابدأ.</translation>
+        </message>
+        <message>
+            <source>This file isn't an app that can be installed.</source>
+            <translation>هذا الملف ليس تطبيقًا يمكن تثبيته.</translation>
+        </message>
+        <message>
+            <source>%1 is made for a different type of processor, so it can't run on this PC. Download the version marked x86_64 or amd64 instead.</source>
+            <translation>%1 مصمم لنوع مختلف من المعالجات، لذلك لا يمكنه العمل على هذا الكمبيوتر. نزّل الإصدار الذي يحمل x86_64 أو amd64 بدلًا منه.</translation>
+        </message>
+        <message>
+            <source>%1 can't run from here. Copy it to a folder in Home, such as Downloads, and try again.</source>
+            <translation>لا يمكن تشغيل %1 من هنا. انسخه إلى مجلد في المجلد الرئيسي، مثل التنزيلات، ثم حاول مرة أخرى.</translation>
+        </message>
+    </context>
+    <context>
+        <name>AppImageWindow</name>
+        <message>
+            <source>Updating %1</source>
+            <translation>جارٍ تحديث %1</translation>
+        </message>
+        <message>
+            <source>This app can't be installed</source>
+            <translation>لا يمكن تثبيت هذا التطبيق</translation>
+        </message>
+        <message>
+            <source>%1 is installed</source>
+            <translation>تم تثبيت %1</translation>
+        </message>
+        <message>
+            <source>%1 is already installed</source>
+            <translation>%1 مثبت بالفعل</translation>
+        </message>
+        <message>
+            <source>Update %1?</source>
+            <translation>هل تريد تحديث %1؟</translation>
+        </message>
+        <message>
+            <source>This is the installed copy, and it's already in Start.</source>
+            <translation>هذه هي النسخة المثبتة، وهي موجودة بالفعل في ابدأ.</translation>
+        </message>
+        <message>
+            <source>This version is already installed. Installing it again repairs it.</source>
+            <translation>هذا الإصدار مثبت بالفعل. تثبيته مرة أخرى يصلحه.</translation>
+        </message>
+        <message>
+            <source>Version %1 is installed now. Updating replaces it and keeps your settings.</source>
+            <translation>الإصدار %1 مثبت الآن. التحديث يستبدله ويحتفظ بإعداداتك.</translation>
+        </message>
+        <message>
+            <source>An earlier copy is installed now. Updating replaces it and keeps your settings.</source>
+            <translation>نسخة أقدم مثبتة الآن. التحديث يستبدلها ويحتفظ بإعداداتك.</translation>
+        </message>
+        <message>
+            <source>This app didn't come from the Store. Installing puts a copy in your Applications folder and adds it to Start, so it opens like any other app.</source>
+            <translation>لم يأتِ هذا التطبيق من Store. التثبيت يضع نسخة منه في المجلد Applications ويضيفه إلى ابدأ، ليُفتح مثل أي تطبيق آخر.</translation>
+        </message>
+        <message>
+            <source>Goes in Start</source>
+            <translation>يُضاف إلى ابدأ</translation>
+        </message>
+        <message>
+            <source>Version %1</source>
+            <translation>الإصدار %1</translation>
+        </message>
+        <message>
+            <source>Uninstall it any time in Settings</source>
+            <translation>يمكنك إلغاء تثبيته في أي وقت من الإعدادات</translation>
+        </message>
+        <message>
+            <source>Adding it to Start</source>
+            <translation>جارٍ إضافته إلى ابدأ</translation>
+        </message>
+        <message>
+            <source>Copying it to your Applications folder</source>
+            <translation>جارٍ نسخه إلى المجلد Applications</translation>
+        </message>
+        <message>
+            <source>Just run it once</source>
+            <translation>تشغيله مرة واحدة فقط</translation>
+        </message>
+        <message>
+            <source>Run in safe box</source>
+            <translation>التشغيل في الصندوق الآمن</translation>
+        </message>
+        <message>
+            <source>Reinstall</source>
+            <translation>إعادة التثبيت</translation>
+        </message>
+        <message>
+            <source>Update</source>
+            <translation>تحديث</translation>
+        </message>
+    </context>
+    <context>
         <name>Bridge</name>
         <message>
             <source>This file isn't a Windows program, or it's damaged. Check where it came from and download it again.</source>

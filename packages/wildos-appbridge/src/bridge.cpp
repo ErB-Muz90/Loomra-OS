@@ -420,6 +420,11 @@ void Bridge::close()
 
 void Bridge::setDialogGeometry(QQuickWindow *window, const QRectF &rect, qreal radius)
 {
+    shapeWindow(window, rect, radius);
+}
+
+void Bridge::shapeWindow(QQuickWindow *window, const QRectF &rect, qreal radius)
+{
     if (!window) {
         return;
     }

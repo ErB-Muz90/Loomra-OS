@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=App installer
+Comment=Install AppImage apps
+Exec=wildos-appbridge --appimage %f
+Icon=system-software-install
+MimeType=application/vnd.appimage;application/x-iso9660-appimage;
+NoDisplay=true
+Terminal=false
+StartupNotify=false

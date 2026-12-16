@@ -1,3 +1,13 @@
+wildos-appbridge (0.1.12) trixie; urgency=medium
+
+  * Installing an AppImage works like a Windows setup. Opening one
+    shows its name and icon with Install and Just run it once. Install
+    copies it to the Applications folder in Home and adds it to Start
+    and to Settings > Apps, where it uninstalls. Opening a newer version
+    of an installed app offers Update, which replaces the old copy.
+
+ -- Wild OS Developers <dev@wildos.io>  Wed, 16 Dec 2026 10:50:46 +0000
+
 wildos-appbridge (0.1.11) trixie; urgency=medium
 
   * The "Install in Windows mode" prompt is tall enough for its buttons

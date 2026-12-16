@@ -2,6 +2,120 @@
 <!DOCTYPE TS>
 <TS version="2.1" language="tr">
     <context>
+        <name>AppImageSetup</name>
+        <message>
+            <source>The Applications folder in your Home folder couldn't be made.</source>
+            <translation>Kişisel klasörünüzde Applications klasörü oluşturulamadı.</translation>
+        </message>
+        <message>
+            <source>The file can't be read. It may have been moved, or the drive taken out.</source>
+            <translation>Dosya okunamıyor. Taşınmış veya sürücü çıkarılmış olabilir.</translation>
+        </message>
+        <message>
+            <source>There isn't enough free space. It needs %1 MB.</source>
+            <translation>Yeterli boş alan yok. %1 MB gerekiyor.</translation>
+        </message>
+        <message>
+            <source>Wild OS couldn't write to the Applications folder in your Home folder.</source>
+            <translation>Wild OS, Kişisel klasörünüzdeki Applications klasörüne yazamadı.</translation>
+        </message>
+        <message>
+            <source>Wild OS couldn't add it to Start.</source>
+            <translation>Wild OS bunu Başlat'a ekleyemedi.</translation>
+        </message>
+        <message>
+            <source>This file isn't an app that can be installed.</source>
+            <translation>Bu dosya yüklenebilecek bir uygulama değil.</translation>
+        </message>
+        <message>
+            <source>%1 is made for a different type of processor, so it can't run on this PC. Download the version marked x86_64 or amd64 instead.</source>
+            <translation>%1 farklı bir işlemci türü için yapılmış, bu yüzden bu bilgisayarda çalışamaz. Bunun yerine x86_64 veya amd64 olarak işaretlenmiş sürümü indirin.</translation>
+        </message>
+        <message>
+            <source>%1 can't run from here. Copy it to a folder in Home, such as Downloads, and try again.</source>
+            <translation>%1 buradan çalışamaz. Onu Kişisel klasör içindeki İndirilenler gibi bir klasöre kopyalayıp yeniden deneyin.</translation>
+        </message>
+    </context>
+    <context>
+        <name>AppImageWindow</name>
+        <message>
+            <source>Updating %1</source>
+            <translation>%1 güncelleştiriliyor</translation>
+        </message>
+        <message>
+            <source>This app can't be installed</source>
+            <translation>Bu uygulama yüklenemez</translation>
+        </message>
+        <message>
+            <source>%1 is installed</source>
+            <translation>%1 yüklendi</translation>
+        </message>
+        <message>
+            <source>%1 is already installed</source>
+            <translation>%1 zaten yüklü</translation>
+        </message>
+        <message>
+            <source>Update %1?</source>
+            <translation>%1 güncelleştirilsin mi?</translation>
+        </message>
+        <message>
+            <source>This is the installed copy, and it's already in Start.</source>
+            <translation>Bu, yüklü kopyadır ve zaten Başlat'ta.</translation>
+        </message>
+        <message>
+            <source>This version is already installed. Installing it again repairs it.</source>
+            <translation>Bu sürüm zaten yüklü. Yeniden yüklemek onu onarır.</translation>
+        </message>
+        <message>
+            <source>Version %1 is installed now. Updating replaces it and keeps your settings.</source>
+            <translation>Şu anda %1 sürümü yüklü. Güncelleştirme onu değiştirir ve ayarlarınızı korur.</translation>
+        </message>
+        <message>
+            <source>An earlier copy is installed now. Updating replaces it and keeps your settings.</source>
+            <translation>Şu anda daha eski bir kopya yüklü. Güncelleştirme onu değiştirir ve ayarlarınızı korur.</translation>
+        </message>
+        <message>
+            <source>This app didn't come from the Store. Installing puts a copy in your Applications folder and adds it to Start, so it opens like any other app.</source>
+            <translation>Bu uygulama Store'dan gelmedi. Yükleme, bir kopyasını Applications klasörünüze koyar ve Başlat'a ekler, böylece diğer uygulamalar gibi açılır.</translation>
+        </message>
+        <message>
+            <source>Goes in Start</source>
+            <translation>Başlat'a eklenir</translation>
+        </message>
+        <message>
+            <source>Version %1</source>
+            <translation>Sürüm %1</translation>
+        </message>
+        <message>
+            <source>Uninstall it any time in Settings</source>
+            <translation>İstediğiniz zaman Ayarlar'dan kaldırabilirsiniz</translation>
+        </message>
+        <message>
+            <source>Adding it to Start</source>
+            <translation>Başlat'a ekleniyor</translation>
+        </message>
+        <message>
+            <source>Copying it to your Applications folder</source>
+            <translation>Applications klasörünüze kopyalanıyor</translation>
+        </message>
+        <message>
+            <source>Just run it once</source>
+            <translation>Yalnızca bir kez çalıştır</translation>
+        </message>
+        <message>
+            <source>Run in safe box</source>
+            <translation>Güvenli kutuda çalıştır</translation>
+        </message>
+        <message>
+            <source>Reinstall</source>
+            <translation>Yeniden yükle</translation>
+        </message>
+        <message>
+            <source>Update</source>
+            <translation>Güncelleştir</translation>
+        </message>
+    </context>
+    <context>
         <name>Bridge</name>
         <message>
             <source>This file isn't a Windows program, or it's damaged. Check where it came from and download it again.</source>

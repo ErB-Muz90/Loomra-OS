@@ -2,6 +2,120 @@
 <!DOCTYPE TS>
 <TS version="2.1" language="vi">
     <context>
+        <name>AppImageSetup</name>
+        <message>
+            <source>The Applications folder in your Home folder couldn't be made.</source>
+            <translation>Không thể tạo thư mục Applications trong Thư mục cá nhân của bạn.</translation>
+        </message>
+        <message>
+            <source>The file can't be read. It may have been moved, or the drive taken out.</source>
+            <translation>Không thể đọc tệp. Có thể tệp đã bị di chuyển hoặc ổ đĩa đã bị tháo ra.</translation>
+        </message>
+        <message>
+            <source>There isn't enough free space. It needs %1 MB.</source>
+            <translation>Không đủ dung lượng trống. Cần %1 MB.</translation>
+        </message>
+        <message>
+            <source>Wild OS couldn't write to the Applications folder in your Home folder.</source>
+            <translation>Wild OS không thể ghi vào thư mục Applications trong Thư mục cá nhân của bạn.</translation>
+        </message>
+        <message>
+            <source>Wild OS couldn't add it to Start.</source>
+            <translation>Wild OS không thể thêm ứng dụng vào Bắt đầu.</translation>
+        </message>
+        <message>
+            <source>This file isn't an app that can be installed.</source>
+            <translation>Tệp này không phải là ứng dụng có thể cài đặt.</translation>
+        </message>
+        <message>
+            <source>%1 is made for a different type of processor, so it can't run on this PC. Download the version marked x86_64 or amd64 instead.</source>
+            <translation>%1 được tạo cho loại bộ xử lý khác nên không thể chạy trên PC này. Hãy tải xuống phiên bản có ghi x86_64 hoặc amd64.</translation>
+        </message>
+        <message>
+            <source>%1 can't run from here. Copy it to a folder in Home, such as Downloads, and try again.</source>
+            <translation>%1 không thể chạy từ đây. Hãy sao chép vào một thư mục trong Thư mục cá nhân, chẳng hạn Tải xuống, rồi thử lại.</translation>
+        </message>
+    </context>
+    <context>
+        <name>AppImageWindow</name>
+        <message>
+            <source>Updating %1</source>
+            <translation>Đang cập nhật %1</translation>
+        </message>
+        <message>
+            <source>This app can't be installed</source>
+            <translation>Không thể cài đặt ứng dụng này</translation>
+        </message>
+        <message>
+            <source>%1 is installed</source>
+            <translation>Đã cài đặt %1</translation>
+        </message>
+        <message>
+            <source>%1 is already installed</source>
+            <translation>%1 đã được cài đặt</translation>
+        </message>
+        <message>
+            <source>Update %1?</source>
+            <translation>Cập nhật %1?</translation>
+        </message>
+        <message>
+            <source>This is the installed copy, and it's already in Start.</source>
+            <translation>Đây là bản đã cài đặt và đã có trong Bắt đầu.</translation>
+        </message>
+        <message>
+            <source>This version is already installed. Installing it again repairs it.</source>
+            <translation>Phiên bản này đã được cài đặt. Cài đặt lại sẽ sửa chữa nó.</translation>
+        </message>
+        <message>
+            <source>Version %1 is installed now. Updating replaces it and keeps your settings.</source>
+            <translation>Phiên bản %1 hiện đang được cài đặt. Cập nhật sẽ thay thế phiên bản đó và giữ nguyên cài đặt của bạn.</translation>
+        </message>
+        <message>
+            <source>An earlier copy is installed now. Updating replaces it and keeps your settings.</source>
+            <translation>Một bản cũ hơn hiện đang được cài đặt. Cập nhật sẽ thay thế bản đó và giữ nguyên cài đặt của bạn.</translation>
+        </message>
+        <message>
+            <source>This app didn't come from the Store. Installing puts a copy in your Applications folder and adds it to Start, so it opens like any other app.</source>
+            <translation>Ứng dụng này không đến từ Store. Khi cài đặt, một bản sao sẽ được đặt vào thư mục Applications và thêm vào Bắt đầu, nên ứng dụng mở như mọi ứng dụng khác.</translation>
+        </message>
+        <message>
+            <source>Goes in Start</source>
+            <translation>Sẽ có trong Bắt đầu</translation>
+        </message>
+        <message>
+            <source>Version %1</source>
+            <translation>Phiên bản %1</translation>
+        </message>
+        <message>
+            <source>Uninstall it any time in Settings</source>
+            <translation>Gỡ cài đặt bất cứ lúc nào trong Cài đặt</translation>
+        </message>
+        <message>
+            <source>Adding it to Start</source>
+            <translation>Đang thêm vào Bắt đầu</translation>
+        </message>
+        <message>
+            <source>Copying it to your Applications folder</source>
+            <translation>Đang sao chép vào thư mục Applications</translation>
+        </message>
+        <message>
+            <source>Just run it once</source>
+            <translation>Chỉ chạy một lần</translation>
+        </message>
+        <message>
+            <source>Run in safe box</source>
+            <translation>Chạy trong hộp an toàn</translation>
+        </message>
+        <message>
+            <source>Reinstall</source>
+            <translation>Cài lại</translation>
+        </message>
+        <message>
+            <source>Update</source>
+            <translation>Cập nhật</translation>
+        </message>
+    </context>
+    <context>
         <name>Bridge</name>
         <message>
             <source>This file isn't a Windows program, or it's damaged. Check where it came from and download it again.</source>

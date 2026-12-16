@@ -1,3 +1,10 @@
+wildos-files (0.1.49) trixie; urgency=medium
+
+  * Opening an AppImage opens the App installer, which can add it to
+    Start, run it once or run it in the safe box.
+
+ -- Wild OS Developers <dev@wildos.io>  Wed, 16 Dec 2026 10:50:46 +0000
+
 wildos-files (0.1.48) trixie; urgency=medium
 
   * Moving files to or from a network share never loses them. A file is

@@ -2,6 +2,120 @@
 <!DOCTYPE TS>
 <TS version="2.1" language="cs">
     <context>
+        <name>AppImageSetup</name>
+        <message>
+            <source>The Applications folder in your Home folder couldn't be made.</source>
+            <translation>Složku Applications ve vaší domovské složce se nepodařilo vytvořit.</translation>
+        </message>
+        <message>
+            <source>The file can't be read. It may have been moved, or the drive taken out.</source>
+            <translation>Soubor nelze přečíst. Možná byl přesunut nebo byla vyjmuta jednotka.</translation>
+        </message>
+        <message>
+            <source>There isn't enough free space. It needs %1 MB.</source>
+            <translation>Není dost volného místa. Je potřeba %1 MB.</translation>
+        </message>
+        <message>
+            <source>Wild OS couldn't write to the Applications folder in your Home folder.</source>
+            <translation>Wild OS nemůže zapisovat do složky Applications ve vaší domovské složce.</translation>
+        </message>
+        <message>
+            <source>Wild OS couldn't add it to Start.</source>
+            <translation>Wild OS ji nemohl přidat do nabídky Start.</translation>
+        </message>
+        <message>
+            <source>This file isn't an app that can be installed.</source>
+            <translation>Tento soubor není aplikace, kterou lze nainstalovat.</translation>
+        </message>
+        <message>
+            <source>%1 is made for a different type of processor, so it can't run on this PC. Download the version marked x86_64 or amd64 instead.</source>
+            <translation>%1 je určen pro jiný typ procesoru, takže na tomto počítači nepoběží. Stáhněte si místo toho verzi označenou x86_64 nebo amd64.</translation>
+        </message>
+        <message>
+            <source>%1 can't run from here. Copy it to a folder in Home, such as Downloads, and try again.</source>
+            <translation>%1 nelze spustit odsud. Zkopírujte ho do složky v domovské složce, třeba do Stažených souborů, a zkuste to znovu.</translation>
+        </message>
+    </context>
+    <context>
+        <name>AppImageWindow</name>
+        <message>
+            <source>Updating %1</source>
+            <translation>Aktualizace %1</translation>
+        </message>
+        <message>
+            <source>This app can't be installed</source>
+            <translation>Tuto aplikaci nelze nainstalovat</translation>
+        </message>
+        <message>
+            <source>%1 is installed</source>
+            <translation>%1 je nainstalován</translation>
+        </message>
+        <message>
+            <source>%1 is already installed</source>
+            <translation>%1 už je nainstalován</translation>
+        </message>
+        <message>
+            <source>Update %1?</source>
+            <translation>Aktualizovat %1?</translation>
+        </message>
+        <message>
+            <source>This is the installed copy, and it's already in Start.</source>
+            <translation>Toto je nainstalovaná kopie a už je v nabídce Start.</translation>
+        </message>
+        <message>
+            <source>This version is already installed. Installing it again repairs it.</source>
+            <translation>Tato verze už je nainstalovaná. Opětovná instalace ji opraví.</translation>
+        </message>
+        <message>
+            <source>Version %1 is installed now. Updating replaces it and keeps your settings.</source>
+            <translation>Teď je nainstalovaná verze %1. Aktualizace ji nahradí a zachová vaše nastavení.</translation>
+        </message>
+        <message>
+            <source>An earlier copy is installed now. Updating replaces it and keeps your settings.</source>
+            <translation>Teď je nainstalovaná starší kopie. Aktualizace ji nahradí a zachová vaše nastavení.</translation>
+        </message>
+        <message>
+            <source>This app didn't come from the Store. Installing puts a copy in your Applications folder and adds it to Start, so it opens like any other app.</source>
+            <translation>Tato aplikace nepochází ze Store. Instalace vloží kopii do vaší složky Applications a přidá ji do nabídky Start, takže se otevírá jako každá jiná aplikace.</translation>
+        </message>
+        <message>
+            <source>Goes in Start</source>
+            <translation>Přidá se do nabídky Start</translation>
+        </message>
+        <message>
+            <source>Version %1</source>
+            <translation>Verze %1</translation>
+        </message>
+        <message>
+            <source>Uninstall it any time in Settings</source>
+            <translation>Odinstalovat ji můžete kdykoli v Nastavení</translation>
+        </message>
+        <message>
+            <source>Adding it to Start</source>
+            <translation>Přidávání do nabídky Start</translation>
+        </message>
+        <message>
+            <source>Copying it to your Applications folder</source>
+            <translation>Kopírování do vaší složky Applications</translation>
+        </message>
+        <message>
+            <source>Just run it once</source>
+            <translation>Jen jednou spustit</translation>
+        </message>
+        <message>
+            <source>Run in safe box</source>
+            <translation>Spustit v izolovaném prostoru</translation>
+        </message>
+        <message>
+            <source>Reinstall</source>
+            <translation>Přeinstalovat</translation>
+        </message>
+        <message>
+            <source>Update</source>
+            <translation>Aktualizovat</translation>
+        </message>
+    </context>
+    <context>
         <name>Bridge</name>
         <message>
             <source>This file isn't a Windows program, or it's damaged. Check where it came from and download it again.</source>
