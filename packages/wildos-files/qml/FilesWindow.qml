@@ -10,6 +10,9 @@ UI.AppWindow {
     id: window
 
     property var startUrls: []
+    // Tabs brought from another window, as their FolderModels.
+    property var startTabs: []
+    readonly property alias filesView: view
     property string formatUdi: ""
     // The size to come back to from maximised, which is also the size the
     // next window opens at.
@@ -54,6 +57,7 @@ UI.AppWindow {
         anchors.fill: parent
         anchors.margins: window.maximised ? 0 : 1
         startUrls: window.startUrls
+        startTabs: window.startTabs
         formatUdi: window.formatUdi
         frame: window.frame
         onCloseWindow: window.close()

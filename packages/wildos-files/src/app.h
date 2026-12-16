@@ -31,6 +31,8 @@ public:
     static App *create(QQmlEngine *, QJSEngine *);
 
     void setEngine(QQmlApplicationEngine *engine) { m_engine = engine; }
+    // A Files window made with these of FilesWindow's properties set.
+    QQuickWindow *createWindow(const QVariantMap &properties);
 
 public Q_SLOTS:
     Q_SCRIPTABLE void Open(const QStringList &urls);

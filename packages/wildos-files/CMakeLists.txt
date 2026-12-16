@@ -56,6 +56,7 @@ qt_add_qml_module(wildos-files
         src/protection.cpp src/protection.h
         src/protectionops.cpp
         src/safeboxplan.cpp src/safeboxplan.h
+        src/tabdrag.cpp src/tabdrag.h
 )
 
 target_include_directories(wildos-files PRIVATE ${CMAKE_CURRENT_SOURCE_DIR}/src)

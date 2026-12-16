@@ -12,6 +12,7 @@ Item {
     id: root
 
     property var startUrls: []
+    property var startTabs: []
     // Set when another app asked Files to format a drive.
     property string formatUdi: ""
     // The window's WindowFrame, so maximising goes through it.
@@ -115,14 +116,27 @@ Item {
         FolderModel {}
     }
 
+    // What each tab's model is wired to in this window, so a tab moved to
+    // another window can be unwired from this one.
+    property var tabHooks: new Map()
+
+    function attachTab(model) {
+        const hooks = {
+            rename: row => {
+                if (model === root.folder && content.item) {
+                    content.item.startRename(row);
+                }
+            },
+            failed: message => root.showError(message)
+        };
+        model.renameRequested.connect(hooks.rename);
+        model.failed.connect(hooks.failed);
+        tabHooks.set(model, hooks);
+    }
+
     function newTab(url, activate) {
         const model = folderComponent.createObject(root);
-        model.renameRequested.connect(row => {
-            if (model === root.folder && content.item) {
-                content.item.startRename(row);
-            }
-        });
-        model.failed.connect(message => root.showError(message));
+        attachTab(model);
         model.openUrl(url && url.toString().length > 0 ? url : root.home);
         const list = tabs.slice();
         const at = tabs.length === 0 ? 0 : currentIndex + 1;
@@ -162,6 +176,48 @@ Item {
         currentIndex = list.indexOf(current);
     }
 
+    // Takes a tab out without closing it, for another window to show. A
+    // window left with no tabs goes away.
+    function releaseTab(model) {
+        const index = tabs.indexOf(model);
+        if (index < 0) {
+            return false;
+        }
+        const hooks = tabHooks.get(model);
+        if (hooks) {
+            model.renameRequested.disconnect(hooks.rename);
+            model.failed.disconnect(hooks.failed);
+            tabHooks.delete(model);
+        }
+        const list = tabs.slice();
+        list.splice(index, 1);
+        if (index < currentIndex || (index === currentIndex && currentIndex === list.length)) {
+            currentIndex = Math.max(0, currentIndex - 1);
+        }
+        tabs = list;
+        if (rewinding && !canRewind(folder)) {
+            rewinding = false;
+        }
+        if (list.length === 0) {
+            closeWindow();
+        } else {
+            focusContent();
+        }
+        return true;
+    }
+
+    // A tab from another window joins this one at `index` and is shown.
+    function adoptTab(model, index) {
+        TabDrag.adopt(model, root);
+        attachTab(model);
+        const at = index >= 0 && index <= tabs.length ? index : tabs.length;
+        const list = tabs.slice();
+        list.splice(at, 0, model);
+        tabs = list;
+        currentIndex = at;
+        focusContent();
+    }
+
     function showTab(index) {
         if (index >= 0 && index < tabs.length) {
             currentIndex = index;
@@ -172,6 +228,10 @@ Item {
     // With "Reopen tabs next time" on, the window's tabs are kept when it
     // closes; Settings ignores this otherwise.
     function saveTabs() {
+        // A window whose last tab joined another window has nothing to keep.
+        if (tabs.length === 0) {
+            return;
+        }
         Settings.saveTabs(tabs.map(tab => tab.url), currentIndex);
     }
 
@@ -188,6 +248,7 @@ Item {
             currentIndex = Math.max(0, currentIndex - 1);
         }
         tabs = list;
+        tabHooks.delete(removed);
         removed.destroy();
         focusContent();
     }
@@ -252,6 +313,13 @@ Item {
     }
 
     Component.onCompleted: {
+        if (startTabs && startTabs.length > 0) {
+            for (const model of startTabs) {
+                adoptTab(model, tabs.length);
+            }
+            currentIndex = 0;
+            return;
+        }
         let urls = startUrls && startUrls.length > 0 ? startUrls : [];
         let first = 0;
         if (urls.length === 0 && formatUdi.length === 0) {
@@ -655,6 +723,7 @@ Item {
             { text: qsTr("Close tabs to the right"), enabled: index < tabs.length - 1, run: () => root.closeTabsToRight(index) },
             { separator: true },
             { text: qsTr("Duplicate tab"), icon: "duplicate", run: () => root.duplicateTab(index) },
+            { text: qsTr("Move tab to new window"), icon: "new-window", enabled: tabs.length > 1, run: () => TabDrag.moveToNewWindow(root, root.tabs[index]) },
             { text: qsTr("Reopen closed tab"), icon: "restore", shortcut: "Ctrl+Shift+T", enabled: closedTabs.length > 0, run: () => root.reopenTab() }
         ], anchorItem, false, x, y, 260);
     }

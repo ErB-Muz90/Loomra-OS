@@ -139,23 +139,29 @@ void App::Format(const QString &device)
 
 void App::openWindow(const QList<QUrl> &urls, const QString &formatUdi)
 {
-    if (!m_engine) {
-        return;
-    }
-    if (!m_component) {
-        m_component = new QQmlComponent(m_engine, QStringLiteral("WildOS.Files"), QStringLiteral("FilesWindow"), this);
-    }
     QVariantList list;
     for (const QUrl &url : urls) {
         list.append(url);
     }
-    QObject *object = m_component->createWithInitialProperties({{QStringLiteral("startUrls"), list}, {QStringLiteral("formatUdi"), formatUdi}});
+    createWindow({{QStringLiteral("startUrls"), list}, {QStringLiteral("formatUdi"), formatUdi}});
+}
+
+QQuickWindow *App::createWindow(const QVariantMap &properties)
+{
+    if (!m_engine) {
+        return nullptr;
+    }
+    if (!m_component) {
+        m_component = new QQmlComponent(m_engine, QStringLiteral("WildOS.Files"), QStringLiteral("FilesWindow"), this);
+    }
+    QObject *object = m_component->createWithInitialProperties(properties);
     if (!object) {
         qWarning() << m_component->errors();
-        return;
+        return nullptr;
     }
     object->setParent(this);
-    if (auto window = qobject_cast<QQuickWindow *>(object)) {
+    auto window = qobject_cast<QQuickWindow *>(object);
+    if (window) {
         // The window frees itself when closed; the process stays only while
         // a window is open.
         connect(window, &QQuickWindow::visibleChanged, window, [window] {
@@ -167,6 +173,7 @@ void App::openWindow(const QList<QUrl> &urls, const QString &formatUdi)
         window->requestActivate();
         KWindowSystem::activateWindow(window);
     }
+    return window;
 }
 
 void App::ChooseRemovedDetails()
