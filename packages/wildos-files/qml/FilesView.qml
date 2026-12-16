@@ -1008,6 +1008,11 @@ Item {
             const pinned = place.url;
             entries.push({ separator: true });
             entries.push({ text: qsTr("Unpin from sidebar"), icon: "unpin", run: () => PlacesModel.unpin(pinned) });
+            // The keyboard's way to rearrange the pins, which the mouse
+            // drags up and down.
+            const at = PlacesModel.rowFor(pinned) - PlacesModel.firstPinRow();
+            entries.push({ text: qsTr("Move up"), icon: "chevron-up", enabled: at > 0, run: () => PlacesModel.movePin(at, at - 1) });
+            entries.push({ text: qsTr("Move down"), icon: "chevron-down", enabled: at < PlacesModel.pinCount() - 1, run: () => PlacesModel.movePin(at, at + 1) });
         }
         if (place.kind === "place" || place.kind === "pinned" || (place.kind === "drive" && hasUrl)) {
             const target = place.url;

@@ -1280,6 +1280,14 @@
             <source>Clear</source>
             <translation>Esborra</translation>
         </message>
+        <message>
+            <source>Move up</source>
+            <translation>Mou amunt</translation>
+        </message>
+        <message>
+            <source>Move down</source>
+            <translation>Mou avall</translation>
+        </message>
     </context>
     <context>
         <name>FolderModel</name>

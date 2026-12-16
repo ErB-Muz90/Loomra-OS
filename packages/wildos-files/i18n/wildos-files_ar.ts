@@ -1288,6 +1288,14 @@
             <source>Clear</source>
             <translation>مسح</translation>
         </message>
+        <message>
+            <source>Move up</source>
+            <translation>نقل لأعلى</translation>
+        </message>
+        <message>
+            <source>Move down</source>
+            <translation>نقل لأسفل</translation>
+        </message>
     </context>
     <context>
         <name>FolderModel</name>

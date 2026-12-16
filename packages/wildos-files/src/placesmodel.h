@@ -44,6 +44,17 @@ public:
     Q_INVOKABLE bool isPinned(const QUrl &url) const;
     Q_INVOKABLE void pin(const QUrl &url);
     Q_INVOKABLE void unpin(const QUrl &url);
+    // The pins are kept in the order they were put in; these let the
+    // sidebar rearrange them as Quick access in File Explorer does.
+    // Positions count from the first pin.
+    Q_INVOKABLE int pinCount() const;
+    // The row of the first pin, or of where one would go when there are none.
+    Q_INVOKABLE int firstPinRow() const;
+    Q_INVOKABLE void movePin(int from, int to);
+    // Whether every one of these can go among the pins: folders not pinned
+    // yet, or pins being put somewhere else.
+    Q_INVOKABLE bool canPinAll(const QList<QUrl> &urls) const;
+    Q_INVOKABLE void pinAt(const QList<QUrl> &urls, int position);
     Q_INVOKABLE void mount(const QString &udi);
 
 Q_SIGNALS:
@@ -52,6 +63,8 @@ Q_SIGNALS:
 private:
     explicit PlacesModel(QObject *parent = nullptr);
     void reload();
+    QStringList pinOrder() const;
+    void savePins(const QStringList &order);
 
     struct Place {
         QString name;

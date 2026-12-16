@@ -1280,6 +1280,14 @@
             <source>Clear</source>
             <translation>I-clear</translation>
         </message>
+        <message>
+            <source>Move up</source>
+            <translation>Ilipat pataas</translation>
+        </message>
+        <message>
+            <source>Move down</source>
+            <translation>Ilipat pababa</translation>
+        </message>
     </context>
     <context>
         <name>FolderModel</name>

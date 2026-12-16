@@ -1280,6 +1280,14 @@
             <source>Clear</source>
             <translation>அழி</translation>
         </message>
+        <message>
+            <source>Move up</source>
+            <translation>மேலே நகர்த்து</translation>
+        </message>
+        <message>
+            <source>Move down</source>
+            <translation>கீழே நகர்த்து</translation>
+        </message>
     </context>
     <context>
         <name>FolderModel</name>

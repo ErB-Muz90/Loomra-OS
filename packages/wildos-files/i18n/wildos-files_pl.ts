@@ -1282,6 +1282,14 @@
             <source>Clear</source>
             <translation>Wyczyść</translation>
         </message>
+        <message>
+            <source>Move up</source>
+            <translation>Przenieś w górę</translation>
+        </message>
+        <message>
+            <source>Move down</source>
+            <translation>Przenieś w dół</translation>
+        </message>
     </context>
     <context>
         <name>FolderModel</name>

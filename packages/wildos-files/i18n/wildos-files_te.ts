@@ -1280,6 +1280,14 @@
             <source>Clear</source>
             <translation>క్లియర్ చేయి</translation>
         </message>
+        <message>
+            <source>Move up</source>
+            <translation>పైకి జరుపు</translation>
+        </message>
+        <message>
+            <source>Move down</source>
+            <translation>కిందికి జరుపు</translation>
+        </message>
     </context>
     <context>
         <name>FolderModel</name>

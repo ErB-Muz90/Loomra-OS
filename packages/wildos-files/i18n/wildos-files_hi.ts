@@ -1280,6 +1280,14 @@
             <source>Clear</source>
             <translation>साफ़ करें</translation>
         </message>
+        <message>
+            <source>Move up</source>
+            <translation>ऊपर ले जाएँ</translation>
+        </message>
+        <message>
+            <source>Move down</source>
+            <translation>नीचे ले जाएँ</translation>
+        </message>
     </context>
     <context>
         <name>FolderModel</name>

@@ -1,3 +1,16 @@
+wildos-files (0.1.51) trixie; urgency=medium
+
+  * Folders pinned to the sidebar can be put in any order, as in Quick
+    access on Windows: drag one up or down and a line shows where it will
+    land. Move up and Move down in a pin's right-click menu do the same
+    from the keyboard. The order is kept and Home's Quick access follows
+    it.
+  * A folder dragged from the files onto the edge between two pins, or
+    onto the divider under them, is pinned right there. Dropped onto the
+    middle of a pin it still goes into that folder.
+
+ -- Wild OS Developers <dev@wildos.io>  Wed, 16 Dec 2026 16:30:05 +0000
+
 wildos-files (0.1.50) trixie; urgency=medium
 
   * A mapped network drive is now a real folder, Network in the Home folder,

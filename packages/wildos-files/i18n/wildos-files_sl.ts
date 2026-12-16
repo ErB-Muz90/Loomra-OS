@@ -1284,6 +1284,14 @@
             <source>Clear</source>
             <translation>Počisti</translation>
         </message>
+        <message>
+            <source>Move up</source>
+            <translation>Premakni navzgor</translation>
+        </message>
+        <message>
+            <source>Move down</source>
+            <translation>Premakni navzdol</translation>
+        </message>
     </context>
     <context>
         <name>FolderModel</name>

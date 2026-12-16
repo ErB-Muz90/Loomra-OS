@@ -1280,6 +1280,14 @@
             <source>Clear</source>
             <translation>Borrar</translation>
         </message>
+        <message>
+            <source>Move up</source>
+            <translation>Subir</translation>
+        </message>
+        <message>
+            <source>Move down</source>
+            <translation>Bajar</translation>
+        </message>
     </context>
     <context>
         <name>FolderModel</name>

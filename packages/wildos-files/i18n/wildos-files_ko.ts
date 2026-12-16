@@ -1278,6 +1278,14 @@
             <source>Clear</source>
             <translation>지우기</translation>
         </message>
+        <message>
+            <source>Move up</source>
+            <translation>위로 이동</translation>
+        </message>
+        <message>
+            <source>Move down</source>
+            <translation>아래로 이동</translation>
+        </message>
     </context>
     <context>
         <name>FolderModel</name>

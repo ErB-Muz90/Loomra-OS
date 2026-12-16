@@ -1278,6 +1278,14 @@
             <source>Clear</source>
             <translation>Xóa</translation>
         </message>
+        <message>
+            <source>Move up</source>
+            <translation>Di chuyển lên</translation>
+        </message>
+        <message>
+            <source>Move down</source>
+            <translation>Di chuyển xuống</translation>
+        </message>
     </context>
     <context>
         <name>FolderModel</name>

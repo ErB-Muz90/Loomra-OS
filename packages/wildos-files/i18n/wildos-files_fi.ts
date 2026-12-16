@@ -1280,6 +1280,14 @@
             <source>Clear</source>
             <translation>Tyhjennä</translation>
         </message>
+        <message>
+            <source>Move up</source>
+            <translation>Siirrä ylös</translation>
+        </message>
+        <message>
+            <source>Move down</source>
+            <translation>Siirrä alas</translation>
+        </message>
     </context>
     <context>
         <name>FolderModel</name>

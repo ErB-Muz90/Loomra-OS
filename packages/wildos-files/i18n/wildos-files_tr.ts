@@ -1278,6 +1278,14 @@
             <source>Clear</source>
             <translation>Temizle</translation>
         </message>
+        <message>
+            <source>Move up</source>
+            <translation>Yukarı taşı</translation>
+        </message>
+        <message>
+            <source>Move down</source>
+            <translation>Aşağı taşı</translation>
+        </message>
     </context>
     <context>
         <name>FolderModel</name>

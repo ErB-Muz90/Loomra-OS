@@ -1280,6 +1280,14 @@
             <source>Clear</source>
             <translation>Изчистване</translation>
         </message>
+        <message>
+            <source>Move up</source>
+            <translation>Нагоре</translation>
+        </message>
+        <message>
+            <source>Move down</source>
+            <translation>Надолу</translation>
+        </message>
     </context>
     <context>
         <name>FolderModel</name>

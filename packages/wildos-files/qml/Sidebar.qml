@@ -22,6 +22,16 @@ Item {
 
     width: dragWidth > 0 ? dragWidth : Math.min(Settings.sidebarWidth, widest)
 
+    // Rearranging the pins, as Quick access in File Explorer: the line
+    // shows the gap a pin or a dropped folder lands in, counted from above
+    // the first pin; -1 when there is none.
+    property int insertGap: -1
+    // The pin being dragged up or down the sidebar, or -1.
+    property int movingPin: -1
+    property point movingAt
+    readonly property int firstPin: PlacesModel.revision >= 0 ? PlacesModel.firstPinRow() : -1
+    readonly property int pinCount: PlacesModel.revision >= 0 ? PlacesModel.pinCount() : 0
+
     function takeFocus() {
         view.keyboardUsed = true;
         list.forceActiveFocus(Qt.TabFocusReason);
@@ -77,6 +87,64 @@ Item {
         event.accepted = true;
     }
 
+    // The gap a folder dropped at y on a row would be pinned in, or -1 to
+    // drop it into the place as before. Only a row's top and bottom edges
+    // are gaps, so the middle of a pin still takes files, as on Windows.
+    function dropGap(row, y, h, urls) {
+        const edge = Math.max(6, Math.round(h / 4));
+        let gap = -1;
+        if (row >= firstPin && row < firstPin + pinCount) {
+            if (y < edge) {
+                gap = row - firstPin;
+            } else if (y >= h - edge) {
+                gap = row - firstPin + 1;
+            }
+        } else if (row === firstPin - 1 && y >= h - edge) {
+            gap = 0;
+        } else if (row === firstPin + pinCount) {
+            // The divider under the pins.
+            gap = pinCount;
+        }
+        return gap >= 0 && PlacesModel.canPinAll(urls) ? gap : -1;
+    }
+
+    // The gap nearest a point while a pin is dragged, in the list's own
+    // coordinates; anywhere above the pins is the top, below them the end.
+    function reorderGap(y) {
+        for (let i = 0; i < pinCount; ++i) {
+            const item = list.itemAtIndex(firstPin + i);
+            if (item && y < item.y + item.height / 2) {
+                return i;
+            }
+        }
+        return pinCount;
+    }
+
+    function trackPin(scenePoint) {
+        const inSidebar = sidebar.mapFromItem(null, scenePoint.x, scenePoint.y);
+        movingAt = inSidebar;
+        // Taken out sideways, the drag is called off.
+        if (inSidebar.x < -24 || inSidebar.x > width + 24) {
+            insertGap = -1;
+            return;
+        }
+        insertGap = reorderGap(list.contentItem.mapFromItem(null, scenePoint.x, scenePoint.y).y);
+        // Near the top or bottom the list scrolls on its own.
+        const y = inSidebar.y - list.y;
+        scroller.step = y < 24 ? -8 : y > list.height - 24 ? 8 : 0;
+    }
+
+    function dropPin() {
+        const from = movingPin;
+        const gap = insertGap;
+        movingPin = -1;
+        insertGap = -1;
+        scroller.step = 0;
+        if (from >= 0 && gap >= 0) {
+            PlacesModel.movePin(from, gap > from ? gap - 1 : gap);
+        }
+    }
+
     function openMenuAt(row) {
         const item = list.itemAtIndex(row);
         if (item) {
@@ -123,6 +191,29 @@ Item {
         }
         Keys.onPressed: event => sidebar.handleKey(event)
 
+        Timer {
+            id: scroller
+            property int step: 0
+            interval: 16
+            repeat: true
+            running: step !== 0 && sidebar.movingPin >= 0
+            onTriggered: list.contentY = Math.max(list.originY, Math.min(list.contentY + step, list.originY + list.contentHeight - list.height))
+        }
+
+        // In the list's content, so it scrolls with the places.
+        Rectangle {
+            id: insertLine
+            readonly property Item below: sidebar.insertGap >= 0 ? list.itemAtIndex(sidebar.firstPin + sidebar.insertGap) : null
+            visible: below !== null
+            z: 10
+            x: 4
+            y: below ? Math.round(below.y - list.spacing / 2 - height / 2) : 0
+            width: list.width - 8
+            height: 2
+            radius: 1
+            color: UI.Style.accent
+        }
+
         delegate: Item {
             id: place
 
@@ -135,9 +226,53 @@ Item {
             required property int index
             readonly property bool current: index === sidebar.currentRow
             readonly property bool focusMarked: list.activeFocus && index === list.currentIndex
+            readonly property bool moving: kind === "pinned" && sidebar.movingPin === index - sidebar.firstPin
 
             width: ListView.view.width
             height: kind === "separator" ? 17 : Metrics.placeHeight
+            opacity: moving ? 0.45 : 1
+
+            DropArea {
+                id: placeDrop
+                // The gap a drop here pins in, or -1 to drop into the place.
+                property int gap: -1
+                readonly property bool into: containsDrag && gap < 0
+                readonly property bool takesFiles: place.kind !== "separator" && place.kind !== "computer" && place.kind !== "home" && place.url.toString().length > 0
+                anchors.fill: parent
+                enabled: place.kind !== "separator" || place.index === sidebar.firstPin + sidebar.pinCount
+
+                function track(drag) {
+                    gap = sidebar.dropGap(place.index, drag.y, place.height, drag.urls);
+                    sidebar.insertGap = gap;
+                    if (gap >= 0) {
+                        drag.accept(Qt.LinkAction);
+                    } else if (takesFiles) {
+                        drag.accept(drag.proposedAction);
+                    } else {
+                        drag.accepted = false;
+                    }
+                }
+
+                onEntered: drag => track(drag)
+                onPositionChanged: drag => track(drag)
+                onExited: {
+                    if (gap >= 0 && sidebar.insertGap === gap) {
+                        sidebar.insertGap = -1;
+                    }
+                    gap = -1;
+                }
+                onDropped: drop => {
+                    const at = gap;
+                    gap = -1;
+                    sidebar.insertGap = -1;
+                    if (at >= 0) {
+                        drop.accept(Qt.LinkAction);
+                        PlacesModel.pinAt(drop.urls, at);
+                    } else if (takesFiles) {
+                        sidebar.view.dropUrls(drop, place.url);
+                    }
+                }
+            }
 
             Rectangle {
                 visible: place.kind === "separator"
@@ -166,11 +301,11 @@ Item {
                     // white hover never fades through grey. It comes before
                     // the colour so it sees the change in hover first.
                     Behavior on color {
-                        enabled: button.hovered || eject.hovered || placeDrop.containsDrag
+                        enabled: button.hovered || eject.hovered || placeDrop.into
                         ColorAnimation { duration: UI.Style.hoverDuration }
                     }
                     color: button.down ? UI.Style.surfacePressed
-                         : button.hovered || eject.hovered || placeDrop.containsDrag ? UI.Style.surfaceHover
+                         : (button.hovered || eject.hovered) && sidebar.movingPin < 0 || placeDrop.into ? UI.Style.surfaceHover
                          : place.current ? UI.Style.surfaceSelected : UI.Style.surfaceHoverClear
 
                     // On the row's own edge: the list clips at its sides.
@@ -228,13 +363,66 @@ Item {
                     onClicked: FileOps.ejectDrive(place.udi)
                 }
 
-                DropArea {
-                    id: placeDrop
-                    anchors.fill: parent
-                    enabled: place.kind !== "computer" && place.kind !== "home" && place.url.toString().length > 0
-                    onEntered: drag => drag.accept(drag.proposedAction)
-                    onDropped: drop => sidebar.view.dropUrls(drop, place.url)
+                // A pin is dragged up or down within the sidebar only, so
+                // dropping it anywhere else never moves the folder itself.
+                DragHandler {
+                    id: reorder
+                    enabled: place.kind === "pinned"
+                    target: null
+                    // A finger on a touch screen scrolls the places.
+                    acceptedDevices: PointerDevice.Mouse | PointerDevice.TouchPad | PointerDevice.Stylus
+                    grabPermissions: PointerHandler.CanTakeOverFromAnything
+                    onActiveChanged: {
+                        if (active) {
+                            sidebar.movingPin = place.index - sidebar.firstPin;
+                            sidebar.trackPin(centroid.scenePosition);
+                        } else {
+                            sidebar.dropPin();
+                        }
+                    }
+                    onCentroidChanged: {
+                        if (active) {
+                            sidebar.trackPin(centroid.scenePosition);
+                        }
+                    }
+                    onCanceled: sidebar.insertGap = -1
                 }
+            }
+        }
+    }
+
+    // What follows the pointer while a pin is dragged.
+    Rectangle {
+        id: ghost
+        visible: sidebar.movingPin >= 0
+        readonly property var pin: visible ? PlacesModel.get(sidebar.firstPin + sidebar.movingPin) : null
+        x: Math.round(Math.max(4, Math.min(sidebar.width - width - 4, sidebar.movingAt.x - 24)))
+        y: Math.round(sidebar.movingAt.y - height / 2)
+        z: 20
+        width: Math.min(sidebar.width - 8, ghostRow.implicitWidth + 24)
+        height: Metrics.placeHeight
+        radius: UI.Style.radiusXs
+        color: UI.Style.surfaceSelected
+        border.width: 1
+        border.color: UI.Style.accentBorder
+        opacity: 0.92
+
+        Row {
+            id: ghostRow
+            x: 10
+            spacing: 10
+            anchors.verticalCenter: parent.verticalCenter
+            UI.Icon {
+                anchors.verticalCenter: parent.verticalCenter
+                name: ghost.pin ? ghost.pin.iconName : ""
+                size: 16
+                strokeWidth: 1.8
+                color: UI.Style.ink
+            }
+            UI.Label {
+                anchors.verticalCenter: parent.verticalCenter
+                width: Math.min(implicitWidth, sidebar.width - 60)
+                text: ghost.pin ? ghost.pin.name : ""
             }
         }
     }

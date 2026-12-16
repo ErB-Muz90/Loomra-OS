@@ -1280,6 +1280,14 @@
             <source>Clear</source>
             <translation>Rensa</translation>
         </message>
+        <message>
+            <source>Move up</source>
+            <translation>Flytta upp</translation>
+        </message>
+        <message>
+            <source>Move down</source>
+            <translation>Flytta ned</translation>
+        </message>
     </context>
     <context>
         <name>FolderModel</name>

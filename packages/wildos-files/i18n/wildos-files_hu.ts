@@ -1278,6 +1278,14 @@
             <source>Clear</source>
             <translation>Törlés</translation>
         </message>
+        <message>
+            <source>Move up</source>
+            <translation>Feljebb</translation>
+        </message>
+        <message>
+            <source>Move down</source>
+            <translation>Lejjebb</translation>
+        </message>
     </context>
     <context>
         <name>FolderModel</name>

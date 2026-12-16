@@ -1278,6 +1278,14 @@
             <source>Clear</source>
             <translation>ล้าง</translation>
         </message>
+        <message>
+            <source>Move up</source>
+            <translation>ย้ายขึ้น</translation>
+        </message>
+        <message>
+            <source>Move down</source>
+            <translation>ย้ายลง</translation>
+        </message>
     </context>
     <context>
         <name>FolderModel</name>

@@ -1282,6 +1282,14 @@
             <source>Clear</source>
             <translation>Vymazat</translation>
         </message>
+        <message>
+            <source>Move up</source>
+            <translation>Posunout nahoru</translation>
+        </message>
+        <message>
+            <source>Move down</source>
+            <translation>Posunout dolů</translation>
+        </message>
     </context>
     <context>
         <name>FolderModel</name>

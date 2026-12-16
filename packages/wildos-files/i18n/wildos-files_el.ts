@@ -1280,6 +1280,14 @@
             <source>Clear</source>
             <translation>Απαλοιφή</translation>
         </message>
+        <message>
+            <source>Move up</source>
+            <translation>Μετακίνηση προς τα πάνω</translation>
+        </message>
+        <message>
+            <source>Move down</source>
+            <translation>Μετακίνηση προς τα κάτω</translation>
+        </message>
     </context>
     <context>
         <name>FolderModel</name>

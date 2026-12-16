@@ -16,6 +16,8 @@
 #include <QJsonObject>
 #include <QStandardPaths>
 
+#include <algorithm>
+
 namespace
 {
 // Network folders Files opens through KIO: a NAS or another PC's share
@@ -223,6 +225,7 @@ QVariantMap PlacesModel::get(int row) const
     const Place &p = m_places.at(row);
     return {
         {QStringLiteral("name"), p.name},
+        {QStringLiteral("iconName"), p.icon},
         {QStringLiteral("url"), p.url},
         {QStringLiteral("kind"), p.kind},
         {QStringLiteral("udi"), p.udi},
@@ -268,6 +271,114 @@ void PlacesModel::unpin(const QUrl &url)
     reload();
     // Quick access on Home shows the same pins.
     Home::instance()->refresh();
+}
+
+int PlacesModel::pinCount() const
+{
+    return int(std::count_if(m_places.cbegin(), m_places.cend(), [](const Place &p) {
+        return p.kind == QLatin1String("pinned");
+    }));
+}
+
+int PlacesModel::firstPinRow() const
+{
+    // The pins sit right above the first divider.
+    for (int i = 0; i < m_places.size(); ++i) {
+        if (m_places.at(i).kind == QLatin1String("separator")) {
+            return i - pinCount();
+        }
+    }
+    return -1;
+}
+
+QStringList PlacesModel::pinOrder() const
+{
+    QStringList order;
+    for (const Place &p : m_places) {
+        if (p.kind == QLatin1String("pinned")) {
+            order.append(pinAddress(p.url));
+        }
+    }
+    return order;
+}
+
+void PlacesModel::savePins(const QStringList &order)
+{
+    // Pins the sidebar cannot show right now keep their place at the end,
+    // so rearranging never loses one.
+    QStringList pinned = order;
+    const QStringList stored = Settings::instance()->pinnedPlaces();
+    for (const QString &address : stored) {
+        if (!order.contains(pinAddress(QUrl(address)))) {
+            pinned.append(address);
+        }
+    }
+    Settings::instance()->setPinnedPlaces(pinned);
+    // Quick access on Home shows the same pins in the same order.
+    Home::instance()->refresh();
+}
+
+void PlacesModel::movePin(int from, int to)
+{
+    const int count = pinCount();
+    const int first = firstPinRow();
+    if (from < 0 || from >= count || to < 0 || to >= count || from == to) {
+        return;
+    }
+    // A move rather than a reload, so the sidebar keeps its place, focus
+    // and scroll.
+    beginMoveRows(QModelIndex(), first + from, first + from, QModelIndex(), first + (to > from ? to + 1 : to));
+    m_places.move(first + from, first + to);
+    endMoveRows();
+    ++m_revision;
+    Q_EMIT revisionChanged();
+    savePins(pinOrder());
+}
+
+bool PlacesModel::canPinAll(const QList<QUrl> &urls) const
+{
+    if (urls.isEmpty()) {
+        return false;
+    }
+    return std::all_of(urls.cbegin(), urls.cend(), [this](const QUrl &url) {
+        return isPinned(url) || canPin(url);
+    });
+}
+
+void PlacesModel::pinAt(const QList<QUrl> &urls, int position)
+{
+    QStringList order = pinOrder();
+    position = std::clamp(position, 0, int(order.size()));
+    bool changed = false;
+    for (const QUrl &url : urls) {
+        QString address;
+        if (isPinned(url)) {
+            // Already a pin: it moves to where it was dropped.
+            address = pinAddress(m_places.at(rowFor(url)).url);
+            const int at = int(order.indexOf(address));
+            if (at < 0) {
+                continue;
+            }
+            order.removeAt(at);
+            if (at < position) {
+                --position;
+            }
+        } else if (canPin(url)) {
+            address = pinAddress(url);
+            if (order.contains(address)) {
+                continue;
+            }
+        } else {
+            continue;
+        }
+        order.insert(position++, address);
+        changed = true;
+    }
+    if (!changed) {
+        return;
+    }
+    savePins(order);
+    reload();
 }
 
 void PlacesModel::mount(const QString &udi)

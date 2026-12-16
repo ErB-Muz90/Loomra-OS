@@ -1278,6 +1278,14 @@
             <source>Clear</source>
             <translation>Kosongkan</translation>
         </message>
+        <message>
+            <source>Move up</source>
+            <translation>Alih ke atas</translation>
+        </message>
+        <message>
+            <source>Move down</source>
+            <translation>Alih ke bawah</translation>
+        </message>
     </context>
     <context>
         <name>FolderModel</name>

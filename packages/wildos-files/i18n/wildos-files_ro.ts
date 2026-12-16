@@ -1282,6 +1282,14 @@
             <source>Clear</source>
             <translation>Ștergere</translation>
         </message>
+        <message>
+            <source>Move up</source>
+            <translation>Mutare în sus</translation>
+        </message>
+        <message>
+            <source>Move down</source>
+            <translation>Mutare în jos</translation>
+        </message>
     </context>
     <context>
         <name>FolderModel</name>

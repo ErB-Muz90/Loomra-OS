@@ -1280,6 +1280,14 @@
             <source>Clear</source>
             <translation>Wissen</translation>
         </message>
+        <message>
+            <source>Move up</source>
+            <translation>Omhoog</translation>
+        </message>
+        <message>
+            <source>Move down</source>
+            <translation>Omlaag</translation>
+        </message>
     </context>
     <context>
         <name>FolderModel</name>

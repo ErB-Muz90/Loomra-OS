@@ -1280,6 +1280,14 @@
             <source>Clear</source>
             <translation>মুছুন</translation>
         </message>
+        <message>
+            <source>Move up</source>
+            <translation>উপরে সরান</translation>
+        </message>
+        <message>
+            <source>Move down</source>
+            <translation>নিচে সরান</translation>
+        </message>
     </context>
     <context>
         <name>FolderModel</name>

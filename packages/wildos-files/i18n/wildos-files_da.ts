@@ -1280,6 +1280,14 @@
             <source>Clear</source>
             <translation>Ryd</translation>
         </message>
+        <message>
+            <source>Move up</source>
+            <translation>Flyt op</translation>
+        </message>
+        <message>
+            <source>Move down</source>
+            <translation>Flyt ned</translation>
+        </message>
     </context>
     <context>
         <name>FolderModel</name>

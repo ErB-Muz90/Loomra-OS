@@ -1278,6 +1278,14 @@
             <source>Clear</source>
             <translation>Hapus</translation>
         </message>
+        <message>
+            <source>Move up</source>
+            <translation>Naikkan</translation>
+        </message>
+        <message>
+            <source>Move down</source>
+            <translation>Turunkan</translation>
+        </message>
     </context>
     <context>
         <name>FolderModel</name>
