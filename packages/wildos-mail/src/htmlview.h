@@ -32,9 +32,12 @@ class HtmlView : public QQuickPaintedItem, private litehtml::document_container
     Q_PROPERTY(MessageView *message READ message WRITE setMessage NOTIFY messageChanged)
     Q_PROPERTY(bool allowRemote READ allowRemote WRITE setAllowRemote NOTIFY allowRemoteChanged)
     Q_PROPERTY(bool paper READ paper WRITE setPaper NOTIFY paperChanged)
-    // Designed mail turned dark: every colour it sets has its lightness
-    // turned over, pictures stay as they are.
+    // Designed mail turned dark, as Outlook's dark mode does: light
+    // backgrounds darkened and dark ink lightened, hue kept, text held to
+    // 4.5:1, pictures as they are.
     Q_PROPERTY(bool darken READ darken WRITE setDarken NOTIFY paperChanged)
+    // The pane under the dark sheet, which white in the message becomes.
+    Q_PROPERTY(QColor surfaceColor READ surfaceColor WRITE setSurfaceColor NOTIFY coloursChanged)
     Q_PROPERTY(QColor textColor READ textColor WRITE setTextColor NOTIFY coloursChanged)
     Q_PROPERTY(QColor linkColor READ linkColor WRITE setLinkColor NOTIFY coloursChanged)
     Q_PROPERTY(QColor quoteColor READ quoteColor WRITE setQuoteColor NOTIFY coloursChanged)
@@ -80,6 +83,11 @@ public:
         return m_darken;
     }
     void setDarken(bool darken);
+    QColor surfaceColor() const
+    {
+        return m_surface;
+    }
+    void setSurfaceColor(const QColor &c);
     QColor textColor() const
     {
         return m_textColor;
@@ -202,7 +210,11 @@ private:
     void scheduleRebuild();
     void relayout();
     void placeArrivedImages();
-    QColor shown(const QColor &c) const;
+    QColor behindAt(const QPointF &at) const;
+    QColor darkBack(const QColor &c);
+    QColor darkLine(const QColor &c);
+    QColor darkInk(const QColor &c, const QPointF &at);
+    bool needsPlate(const QString &url, const QImage &image);
     QColor readable(const QColor &text, const QPointF &at);
     QImage scaledImage(const QString &url, const QImage &image, const QSize &device);
     void drawSlice(QPainter *painter, int top, int bottom);
@@ -241,6 +253,7 @@ private:
     bool m_allowRemote = false;
     bool m_paper = false;
     bool m_darken = false;
+    QColor m_surface = QColor(33, 35, 42);
     bool m_rebuildPending = false;
     QColor m_textColor = QColor(238, 241, 248);
     QColor m_linkColor = QColor(143, 180, 255);
@@ -296,6 +309,14 @@ private:
     // Backgrounds painted so far in this frame, for the colour behind a word.
     QList<QPair<QRectF, QColor>> m_backs;
     QHash<quint64, QRgb> m_readable;
+    // The dark sheet's colours, worked out once per colour the message
+    // uses, and what the page itself is painted (or left) as this frame.
+    QHash<QRgb, QRgb> m_darkBacks;
+    QHash<QRgb, QRgb> m_darkLines;
+    QHash<quint64, QRgb> m_darkInk;
+    QColor m_pageBehind;
+    // Transparent pictures drawn dark, which get a light plate.
+    QHash<QString, bool> m_plates;
     QString m_baseUrl;
     QPainter *m_painter = nullptr;
     QStack<QRect> m_clips;

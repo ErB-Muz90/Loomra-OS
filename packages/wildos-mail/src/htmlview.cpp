@@ -28,6 +28,7 @@
 
 #include <utility>
 
+#include "darkmail.h"
 #include "messageview.h"
 
 namespace
@@ -99,31 +100,6 @@ QNetworkAccessManager *network()
         return m;
     }();
     return manager;
-}
-
-qreal luminance(const QColor &c)
-{
-    const auto channel = [](qreal v) {
-        return v <= 0.03928 ? v / 12.92 : std::pow((v + 0.055) / 1.055, 2.4);
-    };
-    return 0.2126 * channel(c.redF()) + 0.7152 * channel(c.greenF()) + 0.0722 * channel(c.blueF());
-}
-
-qreal contrast(const QColor &a, const QColor &b)
-{
-    const qreal la = luminance(a);
-    const qreal lb = luminance(b);
-    return (qMax(la, lb) + 0.05) / (qMin(la, lb) + 0.05);
-}
-
-// Light turned dark and dark turned light, hue and saturation kept. White
-// lands on the dark window's grey rather than on black.
-QColor darkened(const QColor &c)
-{
-    constexpr float floor = 0.12f;
-    const QColor hsl = c.toHsl();
-    const float lightness = floor + (1.0f - hsl.lightnessF()) * (1.0f - floor);
-    return QColor::fromHslF(qMax(0.0f, hsl.hslHueF()), hsl.hslSaturationF(), lightness, c.alphaF());
 }
 
 // Metric twins of the fonts mail is written in, so lines break where the
@@ -198,6 +174,7 @@ void HtmlView::setHtml(const QString &html)
     m_html = html;
     ++m_htmlGeneration;
     m_images.clear();
+    m_plates.clear();
     m_fetching.clear();
     m_unplaced.clear();
     m_placeTimer.stop();
@@ -241,6 +218,18 @@ void HtmlView::setDarken(bool darken)
         m_darken = darken;
         Q_EMIT paperChanged();
         scheduleRebuild();
+    }
+}
+
+void HtmlView::setSurfaceColor(const QColor &c)
+{
+    if (c != m_surface) {
+        m_surface = c;
+        m_darkBacks.clear();
+        m_darkLines.clear();
+        m_darkInk.clear();
+        Q_EMIT coloursChanged();
+        update();
     }
 }
 
@@ -327,6 +316,7 @@ void HtmlView::rebuild()
     m_fonts.clear();
     m_staticText.clear();
     m_readable.clear();
+    m_darkInk.clear();
     m_runs.clear();
     m_runsStale = true;
     clearSelection();
@@ -424,6 +414,7 @@ void HtmlView::paint(QPainter *painter)
     }
     m_painter = painter;
     m_backs.clear();
+    m_pageBehind = QColor();
     painter->setRenderHint(QPainter::Antialiasing);
     painter->setRenderHint(QPainter::TextAntialiasing);
     painter->setRenderHint(QPainter::SmoothPixmapTransform);
@@ -1007,9 +998,12 @@ void HtmlView::draw_text(litehtml::uint_ptr hdc, const litehtml::tchar_t *text, 
     }
     auto *painter = reinterpret_cast<QPainter *>(hdc);
     painter->setFont(font);
-    QColor ink = shown(colourOf(color));
-    if (!m_paper && !m_darken) {
-        ink = readable(ink, QPointF(pos.x + pos.width / 2.0, pos.y + pos.height / 2.0));
+    QColor ink = colourOf(color);
+    const QPointF middle(pos.x + pos.width / 2.0, pos.y + pos.height / 2.0);
+    if (m_darken) {
+        ink = darkInk(ink, middle);
+    } else if (!m_paper) {
+        ink = readable(ink, middle);
     }
     painter->setPen(ink);
     const int ascent = QFontMetrics(font).ascent();
@@ -1032,9 +1026,54 @@ void HtmlView::draw_text(litehtml::uint_ptr hdc, const litehtml::tchar_t *text, 
     }
 }
 
-QColor HtmlView::shown(const QColor &c) const
+QColor HtmlView::behindAt(const QPointF &at) const
 {
-    return m_darken ? darkened(c) : c;
+    for (auto it = m_backs.crbegin(); it != m_backs.crend(); ++it) {
+        if (it->first.contains(at)) {
+            return it->second;
+        }
+    }
+    return QColor();
+}
+
+QColor HtmlView::darkBack(const QColor &c)
+{
+    if (!m_darken) {
+        return c;
+    }
+    auto it = m_darkBacks.constFind(c.rgba());
+    if (it == m_darkBacks.cend()) {
+        it = m_darkBacks.insert(c.rgba(), DarkMail::background(c, m_surface).rgba());
+    }
+    return QColor::fromRgba(it.value());
+}
+
+QColor HtmlView::darkLine(const QColor &c)
+{
+    if (!m_darken) {
+        return c;
+    }
+    auto it = m_darkLines.constFind(c.rgba());
+    if (it == m_darkLines.cend()) {
+        it = m_darkLines.insert(c.rgba(), DarkMail::line(c, m_surface).rgba());
+    }
+    return QColor::fromRgba(it.value());
+}
+
+// Ink on the dark sheet: turned light where its background turned dark,
+// then held to 4.5:1 against what is really behind it now.
+QColor HtmlView::darkInk(const QColor &c, const QPointF &at)
+{
+    QColor behind = behindAt(at);
+    if (!behind.isValid()) {
+        behind = m_pageBehind.isValid() ? m_pageBehind : m_surface;
+    }
+    const quint64 key = (quint64(c.rgba()) << 32) | behind.rgb();
+    auto it = m_darkInk.constFind(key);
+    if (it == m_darkInk.cend()) {
+        it = m_darkInk.insert(key, DarkMail::legible(DarkMail::ink(c, behind), behind, 4.5).rgba());
+    }
+    return QColor::fromRgba(it.value());
 }
 
 // A colour the sender gave words, raised to at least 3:1 against what is
@@ -1042,13 +1081,7 @@ QColor HtmlView::shown(const QColor &c) const
 // Dark blue signature text stays blue on a dark pane, only lighter.
 QColor HtmlView::readable(const QColor &text, const QPointF &at)
 {
-    QColor behind;
-    for (auto it = m_backs.crbegin(); it != m_backs.crend(); ++it) {
-        if (it->first.contains(at)) {
-            behind = it->second;
-            break;
-        }
-    }
+    QColor behind = behindAt(at);
     const bool darkPane = m_textColor.lightnessF() > 0.5;
     if (!behind.isValid()) {
         behind = darkPane ? QColor(32, 32, 32) : QColor(Qt::white);
@@ -1058,12 +1091,12 @@ QColor HtmlView::readable(const QColor &text, const QPointF &at)
         return QColor::fromRgba(it.value());
     }
     QColor out = text;
-    if (text.alpha() > 0 && contrast(text, behind) < 3.0) {
+    if (text.alpha() > 0 && DarkMail::contrast(text, behind) < 3.0) {
         // Lighter on a dark background, darker on a light one.
-        const bool lighten = luminance(behind) < 0.18;
+        const bool lighten = DarkMail::luminance(behind) < 0.18;
         const QColor hsl = text.toHsl();
         float lightness = hsl.lightnessF();
-        for (int i = 0; i < 25 && contrast(out, behind) < 3.0; i++) {
+        for (int i = 0; i < 25 && DarkMail::contrast(out, behind) < 3.0; i++) {
             lightness = qBound(0.0f, lightness + (lighten ? 0.04f : -0.04f), 1.0f);
             out = QColor::fromHslF(qMax(0.0f, hsl.hslHueF()), hsl.hslSaturationF(), lightness, text.alphaF()).toRgb();
         }
@@ -1091,7 +1124,7 @@ void HtmlView::draw_list_marker(litehtml::uint_ptr hdc, const litehtml::list_mar
 {
     auto *painter = reinterpret_cast<QPainter *>(hdc);
     const QRectF r(marker.pos.x, marker.pos.y, marker.pos.width, marker.pos.height);
-    const QColor colour = shown(colourOf(marker.color));
+    const QColor colour = m_darken ? darkInk(colourOf(marker.color), r.center()) : colourOf(marker.color);
     painter->setPen(QPen(colour, 1));
     switch (marker.marker_type) {
     case litehtml::list_style_type_disc:
@@ -1215,6 +1248,15 @@ void HtmlView::get_image_size(const litehtml::tchar_t *src, const litehtml::tcha
 // The picture at the size it covers on the screen, made once from its own
 // pixels. Bigger than the source is left to the painter, which then scales
 // the original once.
+bool HtmlView::needsPlate(const QString &url, const QImage &image)
+{
+    auto it = m_plates.constFind(url);
+    if (it == m_plates.cend()) {
+        it = m_plates.insert(url, DarkMail::needsPlate(image));
+    }
+    return it.value();
+}
+
 QImage HtmlView::scaledImage(const QString &url, const QImage &image, const QSize &device)
 {
     if (device.width() >= image.width() || device.height() >= image.height() || device.isEmpty()) {
@@ -1241,10 +1283,22 @@ void HtmlView::draw_background(litehtml::uint_ptr hdc, const litehtml::backgroun
         if (m_paper) {
             painter->fillRect(page, Qt::white);
         }
+        QColor colour;
         if (bg.color.alpha > 0 && (m_paper || m_darken)) {
-            painter->fillRect(page, shown(colourOf(bg.color)));
+            colour = darkBack(colourOf(bg.color));
         } else if (m_pageColour.isValid() && (m_paper || m_darken)) {
-            painter->fillRect(page, shown(m_pageColour));
+            colour = darkBack(m_pageColour);
+        }
+        // On the dark sheet a white page is the pane itself, left unpainted
+        // so the window's own glass shows through.
+        if (m_darken) {
+            m_pageBehind = colour.isValid() && colour.alpha() > 0 ? colour : m_surface;
+            if (m_pageBehind.rgb() == m_surface.rgb()) {
+                colour = QColor();
+            }
+        }
+        if (colour.isValid()) {
+            painter->fillRect(page, colour);
         }
         if (bg.image.empty()) {
             return;
@@ -1257,11 +1311,23 @@ void HtmlView::draw_background(litehtml::uint_ptr hdc, const litehtml::backgroun
     painter->save();
     painter->setClipRect(QRect(bg.clip_box.x, bg.clip_box.y, bg.clip_box.width, bg.clip_box.height), Qt::IntersectClip);
     if (bg.color.alpha > 0 && !bg.is_root) {
-        const QColor colour = shown(colourOf(bg.color));
-        if (hasRadius(bg.border_radius)) {
-            painter->fillPath(roundedPath(box, bg.border_radius), colour);
-        } else {
-            painter->fillRect(box, colour);
+        const QColor colour = darkBack(colourOf(bg.color));
+        // A white box straight on a white page stays unpainted on the dark
+        // sheet too; on a coloured one it needs the pane's colour to show.
+        bool paint = true;
+        if (m_darken && colour.rgb() == m_surface.rgb()) {
+            QColor under = behindAt(box.center());
+            if (!under.isValid()) {
+                under = m_pageBehind.isValid() ? m_pageBehind : m_surface;
+            }
+            paint = under.rgb() != m_surface.rgb();
+        }
+        if (paint) {
+            if (hasRadius(bg.border_radius)) {
+                painter->fillPath(roundedPath(box, bg.border_radius), colour);
+            } else {
+                painter->fillRect(box, colour);
+            }
         }
         m_backs.append({box, colour});
     }
@@ -1280,6 +1346,12 @@ void HtmlView::draw_background(litehtml::uint_ptr hdc, const litehtml::backgroun
                 painter->setOpacity(qBound(0.0, (QDateTime::currentMSecsSinceEpoch() - fade.value()) / 150.0, 1.0));
             }
             if (bg.repeat == litehtml::background_repeat_no_repeat) {
+                if (m_darken && needsPlate(url, image)) {
+                    painter->setPen(Qt::NoPen);
+                    painter->setBrush(QColor(0xf3, 0xf3, 0xf3));
+                    painter->drawRoundedRect(QRectF(start, logical), 4, 4);
+                    painter->setBrush(Qt::NoBrush);
+                }
                 painter->drawImage(QRectF(start, logical), scaled);
             } else {
                 QPixmap tile = QPixmap::fromImage(scaled);
@@ -1309,7 +1381,7 @@ void HtmlView::draw_borders(litehtml::uint_ptr hdc, const litehtml::borders &bor
     auto *painter = reinterpret_cast<QPainter *>(hdc);
     const QRectF r(draw_pos.x, draw_pos.y, draw_pos.width, draw_pos.height);
     const auto penFor = [this](const litehtml::border &b) {
-        QPen pen(shown(colourOf(b.color)), b.width);
+        QPen pen(darkLine(colourOf(b.color)), b.width);
         pen.setCapStyle(Qt::FlatCap);
         if (b.style == litehtml::border_style_dashed) {
             pen.setStyle(Qt::DashLine);
