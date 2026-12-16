@@ -22,21 +22,42 @@ ColumnLayout {
 
     readonly property var details: n?.jobDetails ?? null
     readonly property bool suspended: n?.jobState === NotificationManager.Notifications.JobStateSuspended
-    // KIO counts bytes against the whole copy only when it could size it
-    // first; copies from the web count one file at a time, so the share of
-    // items done is used when the two disagree.
+    // The share done goes by bytes whenever KIO has a byte total, so one
+    // big file moves the bar as it copies instead of jumping by a whole
+    // item. Copies from the web count bytes one file at a time (the count
+    // starts again with each file); those go by items, with the file being
+    // copied filling in its share of one item. Only with no byte total at
+    // all is it items alone, or the job's own percentage.
     readonly property real percent: {
         const own = Math.max(0, Math.min(100, n?.percentage ?? 0));
-        if (totalItems > 1) {
-            const byItems = 100 * processedItems / totalItems;
-            if (Math.abs(own - byItems) > 25) {
-                return byItems;
-            }
+        const file = totalBytes > 0 && processedBytes <= totalBytes ? processedBytes / totalBytes : -1;
+        if (file >= 0 && !bytesPerFile) {
+            return 100 * file;
         }
-        return own;
+        if (totalItems > 1) {
+            // A finished file adds nothing: its count may already have
+            // gone up before the bytes start again for the next one.
+            const done = Math.min(processedItems, totalItems);
+            const part = file > 0 && file < 1 && done < totalItems ? file : 0;
+            return 100 * (done + part) / totalItems;
+        }
+        return file >= 0 ? 100 * file : own;
     }
-    readonly property bool bytesKnown: totalBytes > 0 && processedBytes <= totalBytes
-        && Math.abs(100 * processedBytes / totalBytes - percent) < 25
+    readonly property bool bytesKnown: totalBytes > 0 && processedBytes <= totalBytes && !bytesPerFile
+    // Set once the byte count starts again, which only a copy counted one
+    // file at a time does.
+    property bool bytesPerFile: false
+    property real bytesSeen: 0
+    onProcessedBytesChanged: {
+        if (totalItems > 1 && processedBytes < bytesSeen && !bytesPerFile) {
+            // Until now the first file read as the whole copy: the one time
+            // the line is allowed back, to where the items say it is.
+            bytesPerFile = true;
+            progress = Math.min(100, percent);
+            points = points.filter(s => s.p < progress);
+        }
+        bytesSeen = processedBytes;
+    }
     readonly property real speed: details ? details.speed : 0
     readonly property real totalBytes: details ? details.totalBytes : 0
     readonly property real processedBytes: details ? details.processedBytes : 0
@@ -326,16 +347,26 @@ ColumnLayout {
             onPaint: {
                 const ctx = getContext("2d");
                 ctx.reset();
-                const points = job.points;
+                const points = job.points.slice();
                 if (points.length === 0) {
                     return;
+                }
+                // KIO's first speed readings are often a burst from small
+                // files or the cache; the first few points are held to the
+                // speed that follows, so the line starts level instead of
+                // with a spike that squashes the rest of the graph.
+                const settled = points[Math.min(3, points.length - 1)].s;
+                for (let i = 0; i < Math.min(3, points.length - 1); i++) {
+                    points[i] = { p: points[i].p, s: Math.min(points[i].s, settled) };
                 }
                 const top = Math.max(...points.map(s => s.s)) * 1.15 || 1;
                 const x = s => width * Math.min(100, s.p) / 100;
                 const y = s => height - (height - 6) * s.s / top;
-                // From the lower left corner: no speed before the first file.
+                // From the left edge at the first speed measured, so the line
+                // does not climb from nothing before anything was copied.
                 ctx.beginPath();
                 ctx.moveTo(0, height);
+                ctx.lineTo(0, y(points[0]));
                 for (const s of points) {
                     ctx.lineTo(x(s), y(s));
                 }
@@ -346,7 +377,7 @@ ColumnLayout {
                 ctx.fill();
                 ctx.globalAlpha = 1;
                 ctx.beginPath();
-                ctx.moveTo(0, height);
+                ctx.moveTo(0, y(points[0]));
                 for (const s of points) {
                     ctx.lineTo(x(s), y(s));
                 }
