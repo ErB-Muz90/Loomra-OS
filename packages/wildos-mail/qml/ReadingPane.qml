@@ -131,7 +131,9 @@ Rectangle {
     signal back()
 
     radius: UI.Style.radiusPanel
-    color: UI.Style.surfaceRest
+    // Light panes sit lighter than the window behind, as Windows 11's do,
+    // matching the message list.
+    color: UI.Style.dark || UI.Style.contrast ? UI.Style.surfaceRest : UI.Style.surfaceRaised
     border.width: 1
     border.color: UI.Style.borderSubtle
     clip: true
