@@ -218,8 +218,14 @@ FocusScope {
         function onPinRevisionChanged() { scene.relayout(); }
     }
     Component.onCompleted: sync()
+    // Every tile's place and whether its row shows are worked out here, so
+    // anything that moves the grid (Start dragged bigger, a row scrolled,
+    // the text size) lays it out again.
     onWidthChanged: relayout()
     onFirstRowChanged: relayout()
+    onColumnsChanged: relayout()
+    onMaxRowsChanged: relayout()
+    onCellHeightChanged: relayout()
 
     function appRow(id: string): int {
         return home.pinIds().indexOf(id);
