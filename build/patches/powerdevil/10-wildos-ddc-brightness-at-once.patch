@@ -1,0 +1,117 @@
+Description: External monitor brightness is written at once, then throttled
+ DDCutilDisplay::setBrightness restarted a one second single-shot timer on
+ every change and only wrote when it fired, so a click reached the monitor a
+ second late and a drag wrote nothing until the pointer rested for a second.
+ Now a change is sent to the worker at once if no write is in flight; while
+ one is, only the latest value is kept and sent when the write finishes. The
+ retry backoff on a failed write is unchanged.
+Author: Wild OS Developers <dev@wildos.io>
+Forwarded: no
+
+diff --git a/daemon/controllers/ddcutildisplay.cpp b/daemon/controllers/ddcutildisplay.cpp
+index 28be7fd..1ea3164 100644
+--- a/daemon/controllers/ddcutildisplay.cpp
++++ b/daemon/controllers/ddcutildisplay.cpp
+@@ -14,7 +14,6 @@
+ 
+ using namespace std::chrono_literals;
+ 
+-constexpr std::chrono::milliseconds s_setBrightnessDelay = 1s;
+ constexpr std::array<std::chrono::milliseconds, 3> s_backoffRetryIntervals = {1s, 2s, 3s};
+ 
+ #ifdef WITH_DDCUTIL
+@@ -192,24 +191,51 @@ void DDCutilDisplay::onInitRetryTimeout()
+     Q_EMIT retryInitFinished(m_supportsBrightness);
+ }
+ 
++// Wild OS: a throttle, not a debounce. Upstream waited for a second of quiet
++// before writing, so a click took a second to show on the monitor and a drag
++// showed nothing until the pointer rested. Now the first change is written at
++// once and, while the monitor is busy with a write (one DDC/CI write with its
++// read takes 100 ms or more), only the latest value is kept and written next.
+ void DDCutilDisplay::setBrightness(int value, bool allowAnimations)
+ {
+ #ifdef WITH_DDCUTIL
+     if (m_supportsBrightness) {
+         m_retryCounter = 0;
+-        m_timer->start(s_setBrightnessDelay);
+         m_brightness = value;
++        if (m_writeInFlight) {
++            m_writePending = true;
++        } else {
++            // A failed write may be waiting out its backoff; a new value from
++            // the user is worth trying straight away, as upstream's restart of
++            // the timer also reset the retries.
++            m_timer->stop();
++            requestBrightnessWrite();
++        }
+     }
+ #endif
+ }
+ 
+-void DDCutilDisplay::onSetBrightnessTimeout()
++void DDCutilDisplay::requestBrightnessWrite()
+ {
++    m_writeInFlight = true;
++    m_writePending = false;
+     Q_EMIT ddcBrightnessChangeRequested(m_brightness, this);
+ }
+ 
++void DDCutilDisplay::onSetBrightnessTimeout()
++{
++    // Only the retry backoff starts the timer now, and never with a write
++    // in flight, but a pending flag is the safe answer if that changes.
++    if (m_writeInFlight) {
++        m_writePending = true;
++        return;
++    }
++    requestBrightnessWrite();
++}
++
+ void DDCutilDisplay::ddcBrightnessChangeFinished(bool success)
+ {
++    m_writeInFlight = false;
+     if (!success) {
+         if (m_retryCounter < s_backoffRetryIntervals.size()) {
+             m_timer->start(s_backoffRetryIntervals[m_retryCounter]);
+@@ -221,8 +247,14 @@ void DDCutilDisplay::ddcBrightnessChangeFinished(bool success)
+         qCWarning(POWERDEVIL) << "[DDCutilDisplay]:" << m_label << "failed to set DDC/CI brightness";
+         m_supportsBrightness = false;
+         Q_EMIT supportsBrightnessChanged(false);
+-    } else if (m_retryCounter > 0) { // only yell if we also logged the "retrying" message
+-        qCWarning(POWERDEVIL) << "[DDCutilDisplay]:" << m_label << "succeeded to set DDC/CI brightness";
++    } else {
++        if (m_retryCounter > 0) { // only yell if we also logged the "retrying" message
++            qCWarning(POWERDEVIL) << "[DDCutilDisplay]:" << m_label << "succeeded to set DDC/CI brightness";
++            m_retryCounter = 0;
++        }
++        if (m_writePending) {
++            requestBrightnessWrite();
++        }
+     }
+ }
+ 
+diff --git a/daemon/controllers/ddcutildisplay.h b/daemon/controllers/ddcutildisplay.h
+index 8f0c533..37996ea 100644
+--- a/daemon/controllers/ddcutildisplay.h
++++ b/daemon/controllers/ddcutildisplay.h
+@@ -62,6 +62,8 @@ private Q_SLOTS:
+     void ddcBrightnessChangeFinished(bool success);
+ 
+ private:
++    void requestBrightnessWrite();
++
+ #ifdef WITH_DDCUTIL
+     DDCA_Display_Ref m_displayRef;
+     DDCA_IO_Path m_ioPath;
+@@ -76,6 +78,10 @@ private:
+     int m_brightness;
+     int m_maxBrightness;
+     bool m_supportsBrightness;
++    // A write is with the worker; changes meanwhile only update m_brightness
++    // and set m_writePending, so the worker never queues stale values.
++    bool m_writeInFlight = false;
++    bool m_writePending = false;
+     QByteArray m_edidData;
+ };
+ 
