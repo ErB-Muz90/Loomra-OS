@@ -37,6 +37,10 @@
 #include <QThread>
 #include <QFileInfo>
 #include <QProcess>
+#include <QSessionManager>
+#include <QSocketNotifier>
+#include <sys/socket.h>
+#include <unistd.h>
 
 namespace
 {
@@ -250,6 +254,31 @@ bool backgroundWanted()
         && !AccountStore().accounts().isEmpty();
 }
 
+// The session ending (systemd stops the app's unit) or kill: quit through
+// the event loop instead of dying, so drafts being written reach the server.
+void quitOnSignals(QCoreApplication *app)
+{
+    static int fds[2] = {-1, -1};
+    if (::socketpair(AF_UNIX, SOCK_STREAM, 0, fds) != 0) {
+        return;
+    }
+    auto *notifier = new QSocketNotifier(fds[1], QSocketNotifier::Read, app);
+    QObject::connect(notifier, &QSocketNotifier::activated, app, [notifier]() {
+        notifier->setEnabled(false);
+        QCoreApplication::quit();
+    });
+    struct sigaction action = {};
+    action.sa_handler = [](int) {
+        const char byte = 1;
+        [[maybe_unused]] const auto written = ::write(fds[0], &byte, 1);
+    };
+    sigemptyset(&action.sa_mask);
+    action.sa_flags = SA_RESTART;
+    for (const int sig : {SIGTERM, SIGINT, SIGHUP}) {
+        ::sigaction(sig, &action, nullptr);
+    }
+}
+
 // Only one copy of Mail may have the accounts open at a time: both would
 // write the same mail cache. Mail's window asks the background copy to quit
 // and waits for it to be gone before starting its own.
@@ -269,13 +298,17 @@ void stopBackground()
     const QString proc = QStringLiteral("/proc/%1").arg(pid.value());
     QElapsedTimer waited;
     waited.start();
+    // Events keep flowing while it goes, so the splash appears if this is
+    // slow.
     while (QFileInfo::exists(proc) && waited.elapsed() < 3000) {
-        QThread::msleep(20);
+        QCoreApplication::processEvents(QEventLoop::AllEvents, 20);
+        QThread::msleep(10);
     }
     if (QFileInfo::exists(proc)) {
         ::kill(pid_t(pid.value()), SIGKILL);
         while (QFileInfo::exists(proc) && waited.elapsed() < 5000) {
-            QThread::msleep(20);
+            QCoreApplication::processEvents(QEventLoop::AllEvents, 20);
+            QThread::msleep(10);
         }
     }
 }
@@ -460,25 +493,15 @@ QObject *showSplash(QQmlApplicationEngine *engine, bool calendar)
               {QStringLiteral("status"), QCoreApplication::translate("Splash", "Opening your inbox")},
               {QStringLiteral("noteStart"), QCoreApplication::translate("Splash", "Gmail, iCloud and other IMAP accounts")},
           };
-    properties.insert(QStringLiteral("showDelay"), 0);
-    properties.insert(QStringLiteral("minimumTime"), 900);
+    // Only a slow start shows it, and then only as long as it is slow: a
+    // start that is quick opens straight on the window.
+    properties.insert(QStringLiteral("showDelay"), 400);
+    properties.insert(QStringLiteral("minimumTime"), 0);
     QObject *splash = component.createWithInitialProperties(properties);
-    auto *window = qobject_cast<QQuickWindow *>(splash);
-    if (!window) {
+    if (!qobject_cast<QQuickWindow *>(splash)) {
         delete splash;
         return nullptr;
     }
-    // Let it reach the screen before building the window blocks the loop.
-    QElapsedTimer waited;
-    waited.start();
-    bool drawn = false;
-    QObject::connect(window, &QQuickWindow::frameSwapped, window, [&drawn]() {
-        drawn = true;
-    }, Qt::DirectConnection);
-    while (!drawn && waited.elapsed() < 500) {
-        QCoreApplication::processEvents(QEventLoop::AllEvents, 20);
-    }
-    QObject::disconnect(window, &QQuickWindow::frameSwapped, window, nullptr);
     return splash;
 }
 
@@ -570,19 +593,18 @@ int main(int argc, char *argv[])
         return 0;
     }
 
-    stopBackground();
-
     QQmlApplicationEngine engine;
     QObject::connect(&engine, &QQmlApplicationEngine::objectCreationFailed, &app, []() {
         QCoreApplication::exit(1);
     }, Qt::QueuedConnection);
-    // As Office apps do, Mail opens on its splash (board 12.5) and the window
-    // follows: it is built hidden behind the splash and shown as it fades.
-    // Mail opens on the tab it was closed on (Main.qml), so when nothing
-    // asks for another the splash is that tab's too.
+    // Mail's splash (board 12.5) covers a slow start: the window is built
+    // hidden behind it and shown as it fades. Mail opens on the tab it was
+    // closed on (Main.qml), so when nothing asks for another the splash is
+    // that tab's too.
     const bool lastWasCalendar = section.isEmpty() && arg.isEmpty()
         && QSettings().value(QStringLiteral("Window/section")).toString() == QLatin1String("calendar");
     QObject *splash = showSplash(&engine, calendar || lastWasCalendar);
+    stopBackground();
     if (splash) {
         engine.setInitialProperties({{QStringLiteral("visible"), false}});
     }
@@ -625,12 +647,22 @@ int main(int argc, char *argv[])
     QTimer::singleShot(std::chrono::seconds(5), &app, []() {
         Composer::recoverDrafts();
     });
+    // With new mail notifications on, closing the window only hides it
+    // (Main.qml): the accounts stay connected, notifications carry on, and
+    // opening Mail again just shows it. Otherwise Mail ends with its last
+    // window, as before.
+    app.setQuitOnLastWindowClosed(false);
+    QObject::connect(&app, &QGuiApplication::lastWindowClosed, &app, []() {
+        if (!backgroundWanted()) {
+            QCoreApplication::quit();
+        }
+    });
+    quitOnSignals(&app);
+    QObject::connect(&app, &QGuiApplication::commitDataRequest, &app, [](QSessionManager &) {
+        Composer::flushAll();
+    });
     const int result = app.exec();
-    // The window is closed: new mail notifications carry on without it.
     bus.unregisterService(serviceName);
-    if (backgroundWanted()) {
-        QProcess::startDetached(QCoreApplication::applicationFilePath(), {QStringLiteral("--background")});
-    }
     return result;
 }
 

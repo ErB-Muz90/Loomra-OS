@@ -40,6 +40,21 @@ UI.AppWindow {
     visible: true
     title: sectionName
 
+    // With new mail notifications on while Mail is closed (main.cpp's
+    // backgroundWanted), closing only hides the window: Mail stays
+    // connected and comes back at once. The message being written stays
+    // open, its draft filed on the server now.
+    readonly property bool stayWarm: Notifier.enabled && Notifier.background && MailEngine.hasAccounts
+    onClosing: function (close) {
+        if (composing) {
+            composePane.composer.flushDraft();
+        }
+        if (stayWarm) {
+            close.accepted = false;
+            window.hide();
+        }
+    }
+
     // From main.cpp: Calendar's own launcher, or a reminder's Open.
     function showCalendar(key, day) {
         sectionFromOutside = true;
@@ -297,6 +312,7 @@ UI.AppWindow {
         target: Notifier
         function onOpenRequested(key) {
             window.showMessage(key);
+            window.show();
             window.raise();
             window.requestActivate();
         }

@@ -94,6 +94,9 @@ public:
     // Drafts a crash or power cut left on this PC before they reached the
     // server: filed in Drafts now.
     static void recoverDrafts();
+    // Files every open draft on the server and waits for it, for quitting
+    // and the session ending, when the event loop no longer runs.
+    static void flushAll();
     // Carries on the message another composer was writing (Pop out): the
     // fields, attachments and its draft, which isn't saved twice.
     Q_INVOKABLE void takeOver(Composer *from);
@@ -180,7 +183,6 @@ private:
     static void writeMeta(const std::shared_ptr<Draft> &draft);
     static void removeLocal(const std::shared_ptr<Draft> &draft);
     static QString localDir();
-    static void flushAll();
 
     QString m_accountId;
     QString m_fromAddress, m_replyTo, m_importance;
