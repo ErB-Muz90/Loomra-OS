@@ -114,6 +114,17 @@ public:
     // Asks Windows which process a window belongs to (windowProcess).
     void requestProcess(quint32 id);
 
+    // Milliseconds since anything last came from Windows (a picture, a
+    // window order, an answer), or -1 before anything has.
+    qint64 msSinceHeard() const;
+    // How long data sent to Windows may go unanswered before the
+    // connection counts as dropped. Long while Windows is paused, short
+    // while it runs. False when there is no connection to set it on.
+    bool setTcpTimeout(int ms);
+    // Drops the connection so FreeRDP makes it again: for a connection that
+    // has gone silent while Windows runs.
+    bool dropConnection();
+
     // Calls `paint` with a window's pixels from the graphics pipeline,
     // under the lock FreeRDP decodes into them with, so the copy is never
     // torn. False when the surface is gone.
@@ -141,6 +152,8 @@ Q_SIGNALS:
     void pointerHidden();
     void pointerDefault();
     void execFailed(quint16 result);
+    // Windows started the connection's app.
+    void appStarted();
     // Windows has sent every window already open in the session (the end of
     // its desktop sync); the connection's app is asked for now.
     void desktopSynced();
@@ -159,6 +172,11 @@ Q_SIGNALS:
 
 private:
     friend struct ClientCallbacks;
+
+    static qint64 steadyMs();
+    void heard();
+    int socketFd() const;
+    std::atomic<qint64> m_heardAt = 0;
 
     void run();
     void queueSurfaceDamage(quint64 windowId, quint16 surfaceId, const QRegion &damage, const QSize &size);

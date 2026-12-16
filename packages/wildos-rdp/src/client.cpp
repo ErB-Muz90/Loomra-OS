@@ -19,14 +19,31 @@
 #include <freerdp/window.h>
 #include <winpr/synch.h>
 
+#include <QDir>
 #include <QElapsedTimer>
+#include <QFileInfo>
 
 #include <algorithm>
+#include <chrono>
 #include <cstring>
 #include <vector>
 
+#include <arpa/inet.h>
+#include <netinet/in.h>
+#include <netinet/tcp.h>
+#include <sys/socket.h>
+#include <sys/stat.h>
+
 namespace
 {
+// A host given by name rather than by address.
+bool isHostName(const QString &host)
+{
+    const QByteArray h = host.toLatin1();
+    unsigned char buffer[sizeof(in6_addr)];
+    return inet_pton(AF_INET, h.constData(), buffer) != 1 && inet_pton(AF_INET6, h.constData(), buffer) != 1;
+}
+
 // Where the time goes when an app opens: one line per step of the
 // connection, in milliseconds since it began (launch-stats reads them).
 QElapsedTimer connectClock;
@@ -421,7 +438,10 @@ struct ClientCallbacks {
     {
         auto *self = static_cast<Client *>(rail->custom);
         step(5, "app started");
-        if (result->execResult != RAIL_EXEC_S_OK) {
+        self->heard();
+        if (result->execResult == RAIL_EXEC_S_OK) {
+            Q_EMIT self->appStarted();
+        } else {
             qWarning("wildos-rdp: Windows could not start the app (result %u, %u)", unsigned(result->execResult), unsigned(result->rawResult));
             Q_EMIT self->execFailed(result->execResult);
             freerdp_abort_connect_context(self->m_context);
@@ -454,6 +474,7 @@ struct ClientCallbacks {
         // than leaving them unshown; FreeRDP tells Windows its clients follow
         // this, so a cloaked window must not be on screen here either.
         auto *self = static_cast<Client *>(rail->custom);
+        self->heard();
         Q_EMIT self->windowCloaked(cloak->windowId, cloak->cloak);
         return CHANNEL_RC_OK;
     }
@@ -463,6 +484,7 @@ struct ClientCallbacks {
         auto *self = static_cast<Client *>(rail->custom);
         const QString image = QString::fromUtf16(reinterpret_cast<const char16_t *>(id->processImageName));
         const QString appUserModel = QString::fromUtf16(reinterpret_cast<const char16_t *>(id->applicationID));
+        self->heard();
         Q_EMIT self->windowProcess(id->windowID, image, appUserModel, id->processId);
         return CHANNEL_RC_OK;
     }
@@ -510,6 +532,7 @@ struct ClientCallbacks {
                 o.visibility.append(QRect(r.left, r.top, r.right - r.left, r.bottom - r.top));
             }
         }
+        clientOf(context)->heard();
         Q_EMIT clientOf(context)->windowChanged(o);
         return TRUE;
     }
@@ -545,6 +568,7 @@ struct ClientCallbacks {
             std::lock_guard lock(self->m_marginLock);
             self->m_margins.remove(info->windowId);
         }
+        clientOf(context)->heard();
         Q_EMIT clientOf(context)->windowDeleted(info->windowId);
         return TRUE;
     }
@@ -598,6 +622,7 @@ struct ClientCallbacks {
     static BOOL monitoredDesktop(rdpContext *context, const WINDOW_ORDER_INFO *info, const MONITORED_DESKTOP_ORDER *desktop)
     {
         Client *self = clientOf(context);
+        self->heard();
         if (info->fieldFlags & WINDOW_ORDER_FIELD_DESKTOP_ARC_BEGAN) {
             step(3, "Windows sends its windows");
         }
@@ -933,6 +958,7 @@ void Client::run()
 
 void Client::queueSurfaceDamage(quint64 windowId, quint16 surfaceId, const QRegion &damage, const QSize &size)
 {
+    heard();
     std::lock_guard lock(m_damageLock);
     Damage &d = m_damage[windowId];
     if (d.surfaceId != surfaceId || d.size != size) {
@@ -949,6 +975,7 @@ void Client::queueSurfaceDamage(quint64 windowId, quint16 surfaceId, const QRegi
 
 void Client::queuePrimaryDamage(const QRegion &damage)
 {
+    heard();
     std::lock_guard lock(m_damageLock);
     m_primaryDamage += damage;
     if (!m_deliveryQueued) {
@@ -1149,4 +1176,87 @@ void Client::requestProcess(quint32 id)
         request.windowId = id;
         (void)m_rail->ClientGetAppIdRequest(m_rail, &request);
     }
+}
+
+qint64 Client::steadyMs()
+{
+    return std::chrono::duration_cast<std::chrono::milliseconds>(std::chrono::steady_clock::now().time_since_epoch()).count();
+}
+
+void Client::heard()
+{
+    m_heardAt = steadyMs();
+}
+
+qint64 Client::msSinceHeard() const
+{
+    const qint64 at = m_heardAt;
+    return at ? steadyMs() - at : -1;
+}
+
+int Client::socketFd() const
+{
+    // FreeRDP keeps its socket to itself; it is the one stream socket of this
+    // process connected to Windows' Remote Desktop port.
+    if (!m_context) {
+        return -1;
+    }
+    const UINT32 port = freerdp_settings_get_uint32(m_context->settings, FreeRDP_ServerPort);
+    const QString host = QString::fromUtf8(freerdp_settings_get_string(m_context->settings, FreeRDP_ServerHostname));
+    const QFileInfoList fds = QDir(QStringLiteral("/proc/self/fd")).entryInfoList(QDir::Files | QDir::System | QDir::NoDotAndDotDot);
+    for (const QFileInfo &entry : fds) {
+        bool ok = false;
+        const int fd = entry.fileName().toInt(&ok);
+        struct stat st = {};
+        if (!ok || fstat(fd, &st) != 0 || !S_ISSOCK(st.st_mode)) {
+            continue;
+        }
+        int type = 0;
+        socklen_t len = sizeof type;
+        if (getsockopt(fd, SOL_SOCKET, SO_TYPE, &type, &len) != 0 || type != SOCK_STREAM) {
+            continue;
+        }
+        sockaddr_storage peer = {};
+        len = sizeof peer;
+        if (getpeername(fd, reinterpret_cast<sockaddr *>(&peer), &len) != 0) {
+            continue;
+        }
+        char text[INET6_ADDRSTRLEN] = {};
+        quint16 peerPort = 0;
+        if (peer.ss_family == AF_INET) {
+            const auto *in = reinterpret_cast<const sockaddr_in *>(&peer);
+            peerPort = ntohs(in->sin_port);
+            inet_ntop(AF_INET, &in->sin_addr, text, sizeof text);
+        } else if (peer.ss_family == AF_INET6) {
+            const auto *in = reinterpret_cast<const sockaddr_in6 *>(&peer);
+            peerPort = ntohs(in->sin6_port);
+            inet_ntop(AF_INET6, &in->sin6_addr, text, sizeof text);
+        } else {
+            continue;
+        }
+        // An IPv4 address can come back as IPv6's form of it (::ffff:a.b.c.d).
+        const QString peerHost = QString::fromLatin1(text);
+        if (peerPort == port && (peerHost == host || peerHost.endsWith(QLatin1Char(':') + host) || isHostName(host))) {
+            return fd;
+        }
+    }
+    return -1;
+}
+
+bool Client::setTcpTimeout(int ms)
+{
+    const int fd = socketFd();
+    if (fd < 0) {
+        return false;
+    }
+    const unsigned int timeout = unsigned(std::max(0, ms));
+    return setsockopt(fd, IPPROTO_TCP, TCP_USER_TIMEOUT, &timeout, sizeof timeout) == 0;
+}
+
+bool Client::dropConnection()
+{
+    // Ends the stream under FreeRDP: its next read fails, and it reconnects
+    // as it does for any dropped connection.
+    const int fd = socketFd();
+    return fd >= 0 && shutdown(fd, SHUT_RDWR) == 0;
 }
