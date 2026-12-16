@@ -4743,6 +4743,26 @@
             <source>Switch back</source>
             <translation>元に戻す</translation>
         </message>
+        <message>
+            <source>Contrast of %1</source>
+            <translation>%1 のコントラスト</translation>
+        </message>
+        <message>
+            <source>Contrast</source>
+            <translation>コントラスト</translation>
+        </message>
+        <message>
+            <source>Changes the contrast setting in the monitor itself</source>
+            <translation>モニター本体のコントラスト設定を変更します</translation>
+        </message>
+        <message>
+            <source>Sign out and back in to change this monitor's brightness here</source>
+            <translation>ここでこのモニターの明るさを変更するには、サインアウトしてもう一度サインインしてください</translation>
+        </message>
+        <message>
+            <source>To change this monitor's brightness here, turn on DDC/CI in the monitor's own menu, then sign out and back in</source>
+            <translation>ここでこのモニターの明るさを変更するには、モニター本体のメニューで DDC/CI をオンにしてから、サインアウトしてもう一度サインインしてください</translation>
+        </message>
     </context>
     <context>
         <name>Displays</name>

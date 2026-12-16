@@ -4749,6 +4749,26 @@
             <source>Switch back</source>
             <translation>Revenire</translation>
         </message>
+        <message>
+            <source>Contrast of %1</source>
+            <translation>Contrastul ecranului %1</translation>
+        </message>
+        <message>
+            <source>Contrast</source>
+            <translation>Contrast</translation>
+        </message>
+        <message>
+            <source>Changes the contrast setting in the monitor itself</source>
+            <translation>Modifică setarea de contrast din monitorul însuși</translation>
+        </message>
+        <message>
+            <source>Sign out and back in to change this monitor's brightness here</source>
+            <translation>Deconectați-vă și conectați-vă din nou pentru a modifica de aici luminozitatea acestui monitor</translation>
+        </message>
+        <message>
+            <source>To change this monitor's brightness here, turn on DDC/CI in the monitor's own menu, then sign out and back in</source>
+            <translation>Pentru a modifica de aici luminozitatea acestui monitor, activați DDC/CI din meniul monitorului, apoi deconectați-vă și conectați-vă din nou</translation>
+        </message>
     </context>
     <context>
         <name>Displays</name>

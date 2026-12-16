@@ -4746,6 +4746,26 @@
             <source>Switch back</source>
             <translation>తిరిగి మారు</translation>
         </message>
+        <message>
+            <source>Contrast of %1</source>
+            <translation>%1 కాంట్రాస్ట్</translation>
+        </message>
+        <message>
+            <source>Contrast</source>
+            <translation>కాంట్రాస్ట్</translation>
+        </message>
+        <message>
+            <source>Changes the contrast setting in the monitor itself</source>
+            <translation>మానిటర్‌లోని దాని స్వంత కాంట్రాస్ట్ సెట్టింగ్‌ను మారుస్తుంది</translation>
+        </message>
+        <message>
+            <source>Sign out and back in to change this monitor's brightness here</source>
+            <translation>ఇక్కడ నుండి ఈ మానిటర్ ప్రకాశాన్ని మార్చడానికి సైన్ అవుట్ చేసి మళ్లీ సైన్ ఇన్ చేయండి</translation>
+        </message>
+        <message>
+            <source>To change this monitor's brightness here, turn on DDC/CI in the monitor's own menu, then sign out and back in</source>
+            <translation>ఇక్కడ నుండి ఈ మానిటర్ ప్రకాశాన్ని మార్చడానికి, మానిటర్ స్వంత మెనూలో DDC/CI ఆన్ చేసి, ఆపై సైన్ అవుట్ చేసి మళ్లీ సైన్ ఇన్ చేయండి</translation>
+        </message>
     </context>
     <context>
         <name>Displays</name>

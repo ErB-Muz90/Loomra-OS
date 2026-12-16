@@ -4743,6 +4743,26 @@
             <source>Switch back</source>
             <translation>เปลี่ยนกลับ</translation>
         </message>
+        <message>
+            <source>Contrast of %1</source>
+            <translation>คอนทราสต์ของ %1</translation>
+        </message>
+        <message>
+            <source>Contrast</source>
+            <translation>คอนทราสต์</translation>
+        </message>
+        <message>
+            <source>Changes the contrast setting in the monitor itself</source>
+            <translation>เปลี่ยนการตั้งค่าคอนทราสต์ในจอภาพเอง</translation>
+        </message>
+        <message>
+            <source>Sign out and back in to change this monitor's brightness here</source>
+            <translation>ออกจากระบบแล้วลงชื่อเข้าใช้อีกครั้งเพื่อเปลี่ยนความสว่างของจอภาพนี้จากที่นี่</translation>
+        </message>
+        <message>
+            <source>To change this monitor's brightness here, turn on DDC/CI in the monitor's own menu, then sign out and back in</source>
+            <translation>หากต้องการเปลี่ยนความสว่างของจอภาพนี้จากที่นี่ ให้เปิด DDC/CI ในเมนูของจอภาพเอง แล้วออกจากระบบและลงชื่อเข้าใช้อีกครั้ง</translation>
+        </message>
     </context>
     <context>
         <name>Displays</name>

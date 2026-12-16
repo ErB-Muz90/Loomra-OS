@@ -4743,6 +4743,26 @@
             <source>Switch back</source>
             <translation>切換回去</translation>
         </message>
+        <message>
+            <source>Contrast of %1</source>
+            <translation>%1 的對比</translation>
+        </message>
+        <message>
+            <source>Contrast</source>
+            <translation>對比</translation>
+        </message>
+        <message>
+            <source>Changes the contrast setting in the monitor itself</source>
+            <translation>變更顯示器本身的對比設定</translation>
+        </message>
+        <message>
+            <source>Sign out and back in to change this monitor's brightness here</source>
+            <translation>登出後再重新登入，即可在這裡變更這部顯示器的亮度</translation>
+        </message>
+        <message>
+            <source>To change this monitor's brightness here, turn on DDC/CI in the monitor's own menu, then sign out and back in</source>
+            <translation>若要在這裡變更這部顯示器的亮度，請在顯示器本身的選單中開啟 DDC/CI，然後登出再重新登入</translation>
+        </message>
     </context>
     <context>
         <name>Displays</name>

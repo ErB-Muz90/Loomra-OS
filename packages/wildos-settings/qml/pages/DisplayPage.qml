@@ -99,6 +99,9 @@ PageScroll {
         if (Displays.confirming) {
             keepDialog.open();
         }
+        // Monitors answer slowly; their contrast and DDC/CI state arrive
+        // when ddcutil has them.
+        MonitorControl.detect();
     }
 
     Rectangle {
@@ -661,9 +664,20 @@ PageScroll {
         return list;
     }
 
+    // Contrast over DDC/CI, from ddcutil in the background: the monitors
+    // that answered and have it.
+    readonly property var contrastMonitors: MonitorControl.monitors.filter(m => m.ddc && m.hasContrast)
+    // External screens Plasma cannot dim, once ddcutil has had a look: each
+    // gets a line saying how to make it work instead of a slider.
+    readonly property var undimmable: !MonitorControl.detected ? [] : enabledOutputs.filter(o => !o.builtIn && !o.dimmable).map(o => {
+        const monitor = MonitorControl.monitors.find(m => m.connector === o.name);
+        return { label: o.label, answers: monitor !== undefined && monitor.ddc };
+    })
+    readonly property bool severalMonitors: dimmable.length + undimmable.length > 1 || contrastMonitors.length > 1
+
     ColumnLayout {
         Layout.fillWidth: true
-        visible: page.dimmable.length > 0 || Pages.exists("nightlight")
+        visible: page.dimmable.length > 0 || page.contrastMonitors.length > 0 || page.undimmable.length > 0 || Pages.exists("nightlight")
         spacing: 10
 
         SectionTitle {
@@ -684,8 +698,8 @@ PageScroll {
                         required property var modelData
                         readonly property int percent: modelData.maxBrightness > 0 ? Math.round(modelData.brightness / modelData.maxBrightness * 100) : 0
                         iconName: "sun"
-                        title: page.dimmable.length > 1 ? qsTr("Brightness of %1").arg(modelData.label) : qsTr("Brightness")
-                        description: page.dimmable.length > 1 ? qsTr("Makes this screen brighter or dimmer") : qsTr("Makes the screen brighter or dimmer")
+                        title: page.severalMonitors ? qsTr("Brightness of %1").arg(modelData.label) : qsTr("Brightness")
+                        description: page.severalMonitors ? qsTr("Makes this screen brighter or dimmer") : qsTr("Makes the screen brighter or dimmer")
                         status: qsTr("%1%").arg(percent)
 
                         UI.Slider {
@@ -697,6 +711,51 @@ PageScroll {
                             onMoved: brightness.setBrightness(brightnessRow.modelData.displayName,
                                 Math.max(1, Math.round(value / 100 * brightnessRow.modelData.maxBrightness)))
                         }
+                    }
+                }
+
+                Repeater {
+                    model: page.contrastMonitors
+
+                    UI.SettingRow {
+                        id: contrastRow
+                        required property var modelData
+                        readonly property int percent: MonitorControl.revision >= 0 ? MonitorControl.contrast(modelData.connector) : 0
+                        iconName: "drop"
+                        title: page.severalMonitors ? qsTr("Contrast of %1").arg(modelData.model) : qsTr("Contrast")
+                        description: qsTr("Changes the contrast setting in the monitor itself")
+                        status: qsTr("%1%").arg(percent)
+
+                        UI.Slider {
+                            id: contrastSlider
+                            anchors.verticalCenter: parent.verticalCenter
+                            width: 240
+                            accessibleName: contrastRow.title
+                            onMoved: MonitorControl.setContrast(contrastRow.modelData.connector, Math.round(value))
+                        }
+
+                        // What the monitor reports lags a drag; it only
+                        // moves the knob while nobody holds it.
+                        Binding {
+                            target: contrastSlider
+                            property: "value"
+                            value: contrastRow.percent
+                            when: !contrastSlider.pressed
+                            restoreMode: Binding.RestoreNone
+                        }
+                    }
+                }
+
+                Repeater {
+                    model: page.undimmable
+
+                    UI.SettingRow {
+                        required property var modelData
+                        iconName: "monitor"
+                        title: page.severalMonitors ? qsTr("Brightness of %1").arg(modelData.label) : qsTr("Brightness")
+                        description: modelData.answers
+                            ? qsTr("Sign out and back in to change this monitor's brightness here")
+                            : qsTr("To change this monitor's brightness here, turn on DDC/CI in the monitor's own menu, then sign out and back in")
                     }
                 }
 

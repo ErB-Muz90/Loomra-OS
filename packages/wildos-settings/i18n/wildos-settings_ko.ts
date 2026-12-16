@@ -4743,6 +4743,26 @@
             <source>Switch back</source>
             <translation>되돌리기</translation>
         </message>
+        <message>
+            <source>Contrast of %1</source>
+            <translation>%1의 대비</translation>
+        </message>
+        <message>
+            <source>Contrast</source>
+            <translation>대비</translation>
+        </message>
+        <message>
+            <source>Changes the contrast setting in the monitor itself</source>
+            <translation>모니터 자체의 대비 설정을 변경합니다</translation>
+        </message>
+        <message>
+            <source>Sign out and back in to change this monitor's brightness here</source>
+            <translation>여기서 이 모니터의 밝기를 바꾸려면 로그아웃했다가 다시 로그인하세요</translation>
+        </message>
+        <message>
+            <source>To change this monitor's brightness here, turn on DDC/CI in the monitor's own menu, then sign out and back in</source>
+            <translation>여기서 이 모니터의 밝기를 바꾸려면 모니터 자체 메뉴에서 DDC/CI를 켠 다음 로그아웃했다가 다시 로그인하세요</translation>
+        </message>
     </context>
     <context>
         <name>Displays</name>

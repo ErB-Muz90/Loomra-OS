@@ -4746,6 +4746,26 @@
             <source>Switch back</source>
             <translation>Naase</translation>
         </message>
+        <message>
+            <source>Contrast of %1</source>
+            <translation>Ekraani %1 kontrastsus</translation>
+        </message>
+        <message>
+            <source>Contrast</source>
+            <translation>Kontrastsus</translation>
+        </message>
+        <message>
+            <source>Changes the contrast setting in the monitor itself</source>
+            <translation>Muudab monitori enda kontrastsuse sätet</translation>
+        </message>
+        <message>
+            <source>Sign out and back in to change this monitor's brightness here</source>
+            <translation>Logi välja ja uuesti sisse, et selle monitori heledust siin muuta</translation>
+        </message>
+        <message>
+            <source>To change this monitor's brightness here, turn on DDC/CI in the monitor's own menu, then sign out and back in</source>
+            <translation>Selle monitori heleduse muutmiseks siin lülita monitori enda menüüs sisse DDC/CI, seejärel logi välja ja uuesti sisse</translation>
+        </message>
     </context>
     <context>
         <name>Displays</name>

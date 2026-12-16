@@ -4746,6 +4746,26 @@
             <source>Switch back</source>
             <translation>திரும்ப மாறு</translation>
         </message>
+        <message>
+            <source>Contrast of %1</source>
+            <translation>%1 இன் மாறுபாடு</translation>
+        </message>
+        <message>
+            <source>Contrast</source>
+            <translation>மாறுபாடு</translation>
+        </message>
+        <message>
+            <source>Changes the contrast setting in the monitor itself</source>
+            <translation>மானிட்டரின் சொந்த மாறுபாட்டு அமைப்பை மாற்றும்</translation>
+        </message>
+        <message>
+            <source>Sign out and back in to change this monitor's brightness here</source>
+            <translation>இந்த மானிட்டரின் பிரகாசத்தை இங்கிருந்து மாற்ற, வெளியேறி மீண்டும் உள்நுழையவும்</translation>
+        </message>
+        <message>
+            <source>To change this monitor's brightness here, turn on DDC/CI in the monitor's own menu, then sign out and back in</source>
+            <translation>இந்த மானிட்டரின் பிரகாசத்தை இங்கிருந்து மாற்ற, மானிட்டரின் சொந்த மெனுவில் DDC/CI ஐ இயக்கி, பின்னர் வெளியேறி மீண்டும் உள்நுழையவும்</translation>
+        </message>
     </context>
     <context>
         <name>Displays</name>

@@ -455,6 +455,29 @@
         </message>
     </context>
     <context>
+        <name>BrightnessRows</name>
+        <message>
+            <source>All screens</source>
+            <translation>Tutti gli schermi</translation>
+        </message>
+        <message>
+            <source>Set each screen on its own</source>
+            <translation>Regola ogni schermo separatamente</translation>
+        </message>
+        <message>
+            <source>Move all screens together</source>
+            <translation>Regola tutti gli schermi insieme</translation>
+        </message>
+        <message>
+            <source>Brightness of %1</source>
+            <translation>Luminosità di %1</translation>
+        </message>
+        <message>
+            <source>Brightness</source>
+            <translation>Luminosità</translation>
+        </message>
+    </context>
+    <context>
         <name>CalendarCard</name>
         <message>
             <source>%1 to %2</source>
@@ -1027,10 +1050,6 @@
         <message>
             <source>Balanced</source>
             <translation>Bilanciata</translation>
-        </message>
-        <message>
-            <source>Brightness</source>
-            <translation>Luminosità</translation>
         </message>
         <message>
             <source>Unmute</source>

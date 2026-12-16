@@ -4743,6 +4743,26 @@
             <source>Switch back</source>
             <translation>Geri dön</translation>
         </message>
+        <message>
+            <source>Contrast of %1</source>
+            <translation>%1 karşıtlığı</translation>
+        </message>
+        <message>
+            <source>Contrast</source>
+            <translation>Karşıtlık</translation>
+        </message>
+        <message>
+            <source>Changes the contrast setting in the monitor itself</source>
+            <translation>Monitörün kendi karşıtlık ayarını değiştirir</translation>
+        </message>
+        <message>
+            <source>Sign out and back in to change this monitor's brightness here</source>
+            <translation>Bu monitörün parlaklığını buradan değiştirmek için oturumu kapatıp yeniden açın</translation>
+        </message>
+        <message>
+            <source>To change this monitor's brightness here, turn on DDC/CI in the monitor's own menu, then sign out and back in</source>
+            <translation>Bu monitörün parlaklığını buradan değiştirmek için monitörün kendi menüsünden DDC/CI'yi açın, ardından oturumu kapatıp yeniden açın</translation>
+        </message>
     </context>
     <context>
         <name>Displays</name>

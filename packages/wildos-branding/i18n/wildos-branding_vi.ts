@@ -455,6 +455,29 @@
         </message>
     </context>
     <context>
+        <name>BrightnessRows</name>
+        <message>
+            <source>All screens</source>
+            <translation>Tất cả màn hình</translation>
+        </message>
+        <message>
+            <source>Set each screen on its own</source>
+            <translation>Đặt riêng từng màn hình</translation>
+        </message>
+        <message>
+            <source>Move all screens together</source>
+            <translation>Chỉnh tất cả màn hình cùng lúc</translation>
+        </message>
+        <message>
+            <source>Brightness of %1</source>
+            <translation>Độ sáng của %1</translation>
+        </message>
+        <message>
+            <source>Brightness</source>
+            <translation>Độ sáng</translation>
+        </message>
+    </context>
+    <context>
         <name>CalendarCard</name>
         <message>
             <source>%1 to %2</source>
@@ -1027,10 +1050,6 @@
         <message>
             <source>Balanced</source>
             <translation>Cân bằng</translation>
-        </message>
-        <message>
-            <source>Brightness</source>
-            <translation>Độ sáng</translation>
         </message>
         <message>
             <source>Unmute</source>

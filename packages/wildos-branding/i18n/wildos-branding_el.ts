@@ -455,6 +455,29 @@
         </message>
     </context>
     <context>
+        <name>BrightnessRows</name>
+        <message>
+            <source>All screens</source>
+            <translation>Όλες οι οθόνες</translation>
+        </message>
+        <message>
+            <source>Set each screen on its own</source>
+            <translation>Ρύθμιση κάθε οθόνης ξεχωριστά</translation>
+        </message>
+        <message>
+            <source>Move all screens together</source>
+            <translation>Αλλαγή όλων των οθονών μαζί</translation>
+        </message>
+        <message>
+            <source>Brightness of %1</source>
+            <translation>Φωτεινότητα του %1</translation>
+        </message>
+        <message>
+            <source>Brightness</source>
+            <translation>Φωτεινότητα</translation>
+        </message>
+    </context>
+    <context>
         <name>CalendarCard</name>
         <message>
             <source>%1 to %2</source>
@@ -1027,10 +1050,6 @@
         <message>
             <source>Balanced</source>
             <translation>Ισορροπημένο</translation>
-        </message>
-        <message>
-            <source>Brightness</source>
-            <translation>Φωτεινότητα</translation>
         </message>
         <message>
             <source>Unmute</source>

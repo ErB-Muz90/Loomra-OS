@@ -4746,6 +4746,26 @@
             <source>Switch back</source>
             <translation>Ripristina</translation>
         </message>
+        <message>
+            <source>Contrast of %1</source>
+            <translation>Contrasto di %1</translation>
+        </message>
+        <message>
+            <source>Contrast</source>
+            <translation>Contrasto</translation>
+        </message>
+        <message>
+            <source>Changes the contrast setting in the monitor itself</source>
+            <translation>Modifica l'impostazione del contrasto nel monitor stesso</translation>
+        </message>
+        <message>
+            <source>Sign out and back in to change this monitor's brightness here</source>
+            <translation>Esci e accedi di nuovo per regolare qui la luminosità di questo monitor</translation>
+        </message>
+        <message>
+            <source>To change this monitor's brightness here, turn on DDC/CI in the monitor's own menu, then sign out and back in</source>
+            <translation>Per regolare qui la luminosità di questo monitor, attiva DDC/CI nel menu del monitor, poi esci e accedi di nuovo</translation>
+        </message>
     </context>
     <context>
         <name>Displays</name>

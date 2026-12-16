@@ -455,6 +455,29 @@
         </message>
     </context>
     <context>
+        <name>BrightnessRows</name>
+        <message>
+            <source>All screens</source>
+            <translation>Всички екрани</translation>
+        </message>
+        <message>
+            <source>Set each screen on its own</source>
+            <translation>Настройване на всеки екран поотделно</translation>
+        </message>
+        <message>
+            <source>Move all screens together</source>
+            <translation>Промяна на всички екрани заедно</translation>
+        </message>
+        <message>
+            <source>Brightness of %1</source>
+            <translation>Яркост на %1</translation>
+        </message>
+        <message>
+            <source>Brightness</source>
+            <translation>Яркост</translation>
+        </message>
+    </context>
+    <context>
         <name>CalendarCard</name>
         <message>
             <source>%1 to %2</source>
@@ -1027,10 +1050,6 @@
         <message>
             <source>Balanced</source>
             <translation>Балансиран</translation>
-        </message>
-        <message>
-            <source>Brightness</source>
-            <translation>Яркост</translation>
         </message>
         <message>
             <source>Unmute</source>

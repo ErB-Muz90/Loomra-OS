@@ -4752,6 +4752,26 @@
             <source>Switch back</source>
             <translation>Povrni</translation>
         </message>
+        <message>
+            <source>Contrast of %1</source>
+            <translation>Kontrast zaslona %1</translation>
+        </message>
+        <message>
+            <source>Contrast</source>
+            <translation>Kontrast</translation>
+        </message>
+        <message>
+            <source>Changes the contrast setting in the monitor itself</source>
+            <translation>Spremeni nastavitev kontrasta v samem monitorju</translation>
+        </message>
+        <message>
+            <source>Sign out and back in to change this monitor's brightness here</source>
+            <translation>Odjavite se in znova prijavite, da boste lahko tukaj spreminjali svetlost tega monitorja</translation>
+        </message>
+        <message>
+            <source>To change this monitor's brightness here, turn on DDC/CI in the monitor's own menu, then sign out and back in</source>
+            <translation>Če želite tukaj spreminjati svetlost tega monitorja, vklopite DDC/CI v meniju samega monitorja, nato se odjavite in znova prijavite</translation>
+        </message>
     </context>
     <context>
         <name>Displays</name>

@@ -4746,6 +4746,26 @@
             <source>Switch back</source>
             <translation>Bumalik</translation>
         </message>
+        <message>
+            <source>Contrast of %1</source>
+            <translation>Contrast ng %1</translation>
+        </message>
+        <message>
+            <source>Contrast</source>
+            <translation>Contrast</translation>
+        </message>
+        <message>
+            <source>Changes the contrast setting in the monitor itself</source>
+            <translation>Binabago ang contrast setting sa mismong monitor</translation>
+        </message>
+        <message>
+            <source>Sign out and back in to change this monitor's brightness here</source>
+            <translation>Mag-sign out at mag-sign in ulit para mabago rito ang liwanag ng monitor na ito</translation>
+        </message>
+        <message>
+            <source>To change this monitor's brightness here, turn on DDC/CI in the monitor's own menu, then sign out and back in</source>
+            <translation>Para mabago rito ang liwanag ng monitor na ito, i-on ang DDC/CI sa sariling menu ng monitor, pagkatapos ay mag-sign out at mag-sign in ulit</translation>
+        </message>
     </context>
     <context>
         <name>Displays</name>

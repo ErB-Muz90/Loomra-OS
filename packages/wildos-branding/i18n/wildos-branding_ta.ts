@@ -455,6 +455,29 @@
         </message>
     </context>
     <context>
+        <name>BrightnessRows</name>
+        <message>
+            <source>All screens</source>
+            <translation>எல்லாத் திரைகளும்</translation>
+        </message>
+        <message>
+            <source>Set each screen on its own</source>
+            <translation>ஒவ்வொரு திரையையும் தனித்தனியாக அமைக்கவும்</translation>
+        </message>
+        <message>
+            <source>Move all screens together</source>
+            <translation>எல்லாத் திரைகளையும் ஒன்றாக மாற்றவும்</translation>
+        </message>
+        <message>
+            <source>Brightness of %1</source>
+            <translation>%1 இன் பிரகாசம்</translation>
+        </message>
+        <message>
+            <source>Brightness</source>
+            <translation>பிரகாசம்</translation>
+        </message>
+    </context>
+    <context>
         <name>CalendarCard</name>
         <message>
             <source>%1 to %2</source>
@@ -1027,10 +1050,6 @@
         <message>
             <source>Balanced</source>
             <translation>சமநிலை</translation>
-        </message>
-        <message>
-            <source>Brightness</source>
-            <translation>பிரகாசம்</translation>
         </message>
         <message>
             <source>Unmute</source>

@@ -4746,6 +4746,26 @@
             <source>Switch back</source>
             <translation>परत बदला</translation>
         </message>
+        <message>
+            <source>Contrast of %1</source>
+            <translation>%1 चा कॉन्ट्रास्ट</translation>
+        </message>
+        <message>
+            <source>Contrast</source>
+            <translation>कॉन्ट्रास्ट</translation>
+        </message>
+        <message>
+            <source>Changes the contrast setting in the monitor itself</source>
+            <translation>मॉनिटरमधील स्वतःची कॉन्ट्रास्ट सेटिंग बदलते</translation>
+        </message>
+        <message>
+            <source>Sign out and back in to change this monitor's brightness here</source>
+            <translation>येथून या मॉनिटरची ब्राइटनेस बदलण्यासाठी साइन आउट करून पुन्हा साइन इन करा</translation>
+        </message>
+        <message>
+            <source>To change this monitor's brightness here, turn on DDC/CI in the monitor's own menu, then sign out and back in</source>
+            <translation>येथून या मॉनिटरची ब्राइटनेस बदलण्यासाठी मॉनिटरच्या स्वतःच्या मेनूमध्ये DDC/CI चालू करा, नंतर साइन आउट करून पुन्हा साइन इन करा</translation>
+        </message>
     </context>
     <context>
         <name>Displays</name>

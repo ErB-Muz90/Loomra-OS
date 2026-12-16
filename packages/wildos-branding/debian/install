@@ -12,6 +12,7 @@ files/icons/WildOS-dark/* usr/share/icons/WildOS-dark/
 files/dracut/* etc/dracut.conf.d/
 files/dracut-modules/* usr/lib/dracut/modules.d/
 files/udev/* usr/lib/udev/rules.d/
+files/modules-load/* usr/lib/modules-load.d/
 files/usbguard/40-wildos-built-in.conf etc/usbguard/rules.d/
 files/systemd/* usr/lib/systemd/system/
 files/systemd-user/* usr/lib/systemd/user/

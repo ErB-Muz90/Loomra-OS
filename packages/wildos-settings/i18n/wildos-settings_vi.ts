@@ -4743,6 +4743,26 @@
             <source>Switch back</source>
             <translation>Hoàn nguyên</translation>
         </message>
+        <message>
+            <source>Contrast of %1</source>
+            <translation>Độ tương phản của %1</translation>
+        </message>
+        <message>
+            <source>Contrast</source>
+            <translation>Độ tương phản</translation>
+        </message>
+        <message>
+            <source>Changes the contrast setting in the monitor itself</source>
+            <translation>Thay đổi cài đặt độ tương phản trên chính màn hình</translation>
+        </message>
+        <message>
+            <source>Sign out and back in to change this monitor's brightness here</source>
+            <translation>Đăng xuất rồi đăng nhập lại để thay đổi độ sáng của màn hình này tại đây</translation>
+        </message>
+        <message>
+            <source>To change this monitor's brightness here, turn on DDC/CI in the monitor's own menu, then sign out and back in</source>
+            <translation>Để thay đổi độ sáng của màn hình này tại đây, hãy bật DDC/CI trong menu của chính màn hình, rồi đăng xuất và đăng nhập lại</translation>
+        </message>
     </context>
     <context>
         <name>Displays</name>

@@ -455,6 +455,29 @@
         </message>
     </context>
     <context>
+        <name>BrightnessRows</name>
+        <message>
+            <source>All screens</source>
+            <translation>หน้าจอทั้งหมด</translation>
+        </message>
+        <message>
+            <source>Set each screen on its own</source>
+            <translation>ตั้งค่าแต่ละหน้าจอแยกกัน</translation>
+        </message>
+        <message>
+            <source>Move all screens together</source>
+            <translation>ปรับหน้าจอทั้งหมดพร้อมกัน</translation>
+        </message>
+        <message>
+            <source>Brightness of %1</source>
+            <translation>ความสว่างของ %1</translation>
+        </message>
+        <message>
+            <source>Brightness</source>
+            <translation>ความสว่าง</translation>
+        </message>
+    </context>
+    <context>
         <name>CalendarCard</name>
         <message>
             <source>%1 to %2</source>
@@ -1027,10 +1050,6 @@
         <message>
             <source>Balanced</source>
             <translation>สมดุล</translation>
-        </message>
-        <message>
-            <source>Brightness</source>
-            <translation>ความสว่าง</translation>
         </message>
         <message>
             <source>Unmute</source>

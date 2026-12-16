@@ -2,7 +2,6 @@ import QtQuick
 import org.kde.plasma.private.battery
 import org.kde.plasma.private.brightnesscontrolplugin
 import org.kde.plasma.private.batterymonitor as BatteryMonitor
-import org.kde.plasma.plasma5support as P5Support
 
 // Battery state from Plasma's battery model and screen brightness and night
 // light from powerdevil and KWin, through the plugins the stock Power and
@@ -18,14 +17,15 @@ Item {
     readonly property bool notCharging: battery.pluggedIn && battery.state === BatteryControlModel.NoCharge
     readonly property real remainingMsec: battery.smoothedRemainingMsec
 
-    // Only a built-in screen gets the slider: external monitors dimmed over
-    // DDC are slow and often refuse, and Windows leaves them out too. A
-    // built-in panel is one the kernel lists as a backlight.
-    property bool hasBacklight: false
-    readonly property bool brightnessAvailable: hasBacklight && screenBrightness.isBrightnessAvailable && primaryDisplay !== null
-    property QtObject primaryDisplay: null
-    readonly property int brightnessPercent: primaryDisplay && primaryDisplay.maxBrightness > 0
-        ? Math.round(primaryDisplay.brightness / primaryDisplay.maxBrightness * 100) : 0
+    // Every screen Plasma's brightness service can dim: a laptop's own panel
+    // through its backlight, and external monitors over DDC/CI (through KWin,
+    // which also dims HDR screens itself). A monitor with DDC/CI switched
+    // off in its own menu is not listed, so it gets no slider. The built-in
+    // panel comes first.
+    property var screens: []
+    readonly property bool brightnessAvailable: screenBrightness.isBrightnessAvailable && screens.length > 0
+    readonly property QtObject primaryDisplay: screens.length > 0 ? screens[0] : null
+    readonly property int brightnessPercent: primaryDisplay ? primaryDisplay.percent : 0
 
     readonly property bool nightLightAvailable: nightLight.available
     readonly property bool nightLightEnabled: nightLight.enabled
@@ -37,14 +37,6 @@ Item {
 
     BatteryControlModel { id: battery }
 
-    P5Support.DataSource {
-        engine: "executable"
-        connectedSources: ["ls /sys/class/backlight"]
-        onNewData: (source, data) => {
-            power.hasBacklight = String(data.stdout).trim().length > 0;
-            disconnectSource(source);
-        }
-    }
 
     // Power mode, from power-profiles-daemon through Plasma's own control:
     // "power-saver", "balanced" and "performance".
@@ -84,24 +76,90 @@ Item {
         }
     }
 
-    // The flyout has one brightness slider, for the first display that can be
-    // dimmed, which on a laptop is the built-in panel.
     Instantiator {
         id: displays
         model: screenBrightness.displays
         delegate: QtObject {
             required property string displayName
+            required property string label
+            required property bool isInternal
             required property int brightness
             required property int maxBrightness
+            readonly property int percent: maxBrightness > 0 ? Math.round(brightness / maxBrightness * 100) : 0
         }
-        onObjectAdded: power.primaryDisplay = displays.objectAt(0)
-        onObjectRemoved: power.primaryDisplay = displays.count > 0 ? displays.objectAt(0) : null
+        onObjectAdded: power.screens = power.collectScreens()
+        onObjectRemoved: power.screens = power.collectScreens()
+    }
+
+    function collectScreens(): var {
+        const list = [];
+        for (let i = 0; i < displays.count; ++i) {
+            const screen = displays.objectAt(i);
+            if (screen) {
+                list.push(screen);
+            }
+        }
+        return list.sort((a, b) => Number(b.isInternal) - Number(a.isInternal));
+    }
+
+    // Monitors answer DDC/CI slowly (50 to 100 ms a command, and some get
+    // confused when hurried), so a drag sends at most one value per screen
+    // every 200 ms: the latest one, and the last one always.
+    property var pendingBrightness: ({})
+    // Set for a change made with the flyout closed (Ctrl and the wheel over
+    // the tray button), so the on-screen display shows the new level.
+    property bool announceBrightness: false
+
+    Timer {
+        id: brightnessWrite
+        interval: 200
+        onTriggered: {
+            const pending = power.pendingBrightness;
+            power.pendingBrightness = {};
+            screenBrightness.isSilent = !power.announceBrightness;
+            power.announceBrightness = false;
+            for (const name in pending) {
+                const screen = power.screens.find(s => s.displayName === name);
+                if (screen) {
+                    screenBrightness.setBrightness(name, Math.max(1, Math.round(pending[name] / 100 * screen.maxBrightness)));
+                }
+            }
+        }
+    }
+
+    function setScreenPercent(displayName: string, value: int): void {
+        pendingBrightness[displayName] = Math.max(1, Math.min(100, value));
+        if (!brightnessWrite.running) {
+            brightnessWrite.start();
+        }
+    }
+
+    // The level a screen is heading to: the one still waiting to be sent,
+    // or the one it reports.
+    function currentPercent(screen: QtObject): int {
+        if (!screen) {
+            return 0;
+        }
+        const pending = pendingBrightness[screen.displayName];
+        return pending !== undefined ? pending : screen.percent;
+    }
+
+    function stepScreen(displayName: string, step: real): void {
+        const screen = screens.find(s => s.displayName === displayName);
+        if (screen) {
+            setScreenPercent(displayName, Math.round(currentPercent(screen) + step));
+        }
+    }
+
+    function setAllPercent(value: int): void {
+        for (const screen of screens) {
+            setScreenPercent(screen.displayName, value);
+        }
     }
 
     function setBrightnessPercent(value: int): void {
         if (primaryDisplay) {
-            screenBrightness.setBrightness(primaryDisplay.displayName,
-                Math.max(1, Math.round(value / 100 * primaryDisplay.maxBrightness)));
+            setScreenPercent(primaryDisplay.displayName, value);
         }
     }
 

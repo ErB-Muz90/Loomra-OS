@@ -455,6 +455,29 @@
         </message>
     </context>
     <context>
+        <name>BrightnessRows</name>
+        <message>
+            <source>All screens</source>
+            <translation>Alle schermen</translation>
+        </message>
+        <message>
+            <source>Set each screen on its own</source>
+            <translation>Elk scherm apart instellen</translation>
+        </message>
+        <message>
+            <source>Move all screens together</source>
+            <translation>Alle schermen samen aanpassen</translation>
+        </message>
+        <message>
+            <source>Brightness of %1</source>
+            <translation>Helderheid van %1</translation>
+        </message>
+        <message>
+            <source>Brightness</source>
+            <translation>Helderheid</translation>
+        </message>
+    </context>
+    <context>
         <name>CalendarCard</name>
         <message>
             <source>%1 to %2</source>
@@ -1027,10 +1050,6 @@
         <message>
             <source>Balanced</source>
             <translation>Evenwichtig</translation>
-        </message>
-        <message>
-            <source>Brightness</source>
-            <translation>Helderheid</translation>
         </message>
         <message>
             <source>Unmute</source>

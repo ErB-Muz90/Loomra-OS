@@ -505,7 +505,7 @@ FocusScope {
             readonly property real gridTop: mediaHeight > 0 ? mediaHeight + Metrics.sectionGap : 0
             readonly property real slidersTop: gridTop + (grid.visible ? gridHeight + Metrics.sectionGap : 0) - 13
             implicitHeight: volumeRow.visible ? volumeRow.y + 44 - 13
-                : brightnessRow.visible ? brightnessRow.y + 44 - 13
+                : brightnessRow.visible ? brightnessRow.y + brightnessRow.implicitHeight - 13
                 : grid.visible ? gridTop + gridHeight
                 : mediaHeight
 
@@ -578,42 +578,19 @@ FocusScope {
                 }
             }
 
-            Item {
+            BrightnessRows {
                 id: brightnessRow
                 visible: flyout.hasBrightness
                 y: mainBody.slidersTop
                 width: parent.width
-                height: 44
-
-                UI.Glyph {
-                    x: 0
-                    anchors.verticalCenter: parent.verticalCenter
-                    width: 18
-                    height: 18
-                    path: Icons.sun
-                    strokeWidth: 2
-                }
-
-                UI.Slider {
-                    id: brightnessSlider
-                    anchors.left: parent.left
-                    anchors.leftMargin: 32
-                    anchors.right: parent.right
-                    anchors.verticalCenter: parent.verticalCenter
-                    height: 44
-                    flat: true
-                    wheelEnabled: true
-                    accessibleName: qsTr("Brightness")
-                    from: 1
-                    value: flyout.power ? flyout.power.brightnessPercent : 0
-                    onMoved: flyout.power.setBrightnessPercent(value)
-                }
+                power: flyout.power
+                quick: flyout.quick
             }
 
             Item {
                 id: volumeRow
                 visible: flyout.hasVolume
-                y: brightnessRow.visible ? brightnessRow.y + 18 + 14 : mainBody.slidersTop
+                y: brightnessRow.visible ? brightnessRow.y + brightnessRow.pitch : mainBody.slidersTop
                 width: parent.width
                 height: 44
 

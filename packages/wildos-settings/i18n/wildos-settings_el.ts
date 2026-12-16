@@ -4746,6 +4746,26 @@
             <source>Switch back</source>
             <translation>Επιστροφή</translation>
         </message>
+        <message>
+            <source>Contrast of %1</source>
+            <translation>Αντίθεση του %1</translation>
+        </message>
+        <message>
+            <source>Contrast</source>
+            <translation>Αντίθεση</translation>
+        </message>
+        <message>
+            <source>Changes the contrast setting in the monitor itself</source>
+            <translation>Αλλάζει τη ρύθμιση αντίθεσης στην ίδια την οθόνη</translation>
+        </message>
+        <message>
+            <source>Sign out and back in to change this monitor's brightness here</source>
+            <translation>Αποσυνδεθείτε και συνδεθείτε ξανά για να αλλάζετε τη φωτεινότητα αυτής της οθόνης από εδώ</translation>
+        </message>
+        <message>
+            <source>To change this monitor's brightness here, turn on DDC/CI in the monitor's own menu, then sign out and back in</source>
+            <translation>Για να αλλάζετε τη φωτεινότητα αυτής της οθόνης από εδώ, ενεργοποιήστε το DDC/CI στο μενού της ίδιας της οθόνης και, στη συνέχεια, αποσυνδεθείτε και συνδεθείτε ξανά</translation>
+        </message>
     </context>
     <context>
         <name>Displays</name>

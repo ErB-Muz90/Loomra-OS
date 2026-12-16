@@ -4749,6 +4749,26 @@
             <source>Switch back</source>
             <translation>Atgriezties</translation>
         </message>
+        <message>
+            <source>Contrast of %1</source>
+            <translation>%1 kontrasts</translation>
+        </message>
+        <message>
+            <source>Contrast</source>
+            <translation>Kontrasts</translation>
+        </message>
+        <message>
+            <source>Changes the contrast setting in the monitor itself</source>
+            <translation>Maina paša monitora kontrasta iestatījumu</translation>
+        </message>
+        <message>
+            <source>Sign out and back in to change this monitor's brightness here</source>
+            <translation>Izrakstieties un pierakstieties vēlreiz, lai šeit mainītu šī monitora spilgtumu</translation>
+        </message>
+        <message>
+            <source>To change this monitor's brightness here, turn on DDC/CI in the monitor's own menu, then sign out and back in</source>
+            <translation>Lai šeit mainītu šī monitora spilgtumu, ieslēdziet DDC/CI paša monitora izvēlnē, pēc tam izrakstieties un pierakstieties vēlreiz</translation>
+        </message>
     </context>
     <context>
         <name>Displays</name>

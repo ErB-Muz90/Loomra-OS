@@ -1,3 +1,11 @@
+wildos-settings (0.1.218) trixie; urgency=medium
+
+  * Display has a contrast slider for each external monitor that offers
+    it over DDC/CI, and says how to turn DDC/CI on for a monitor that
+    cannot be dimmed from Settings.
+
+ -- Wild OS Developers <dev@wildos.io>  Wed, 16 Dec 2026 11:51:55 +0000
+
 wildos-settings (0.1.216) trixie; urgency=medium
 
   * The selection mark in the sidebar slides to the page you pick.

@@ -455,6 +455,29 @@
         </message>
     </context>
     <context>
+        <name>BrightnessRows</name>
+        <message>
+            <source>All screens</source>
+            <translation>Усі екрани</translation>
+        </message>
+        <message>
+            <source>Set each screen on its own</source>
+            <translation>Налаштовувати кожен екран окремо</translation>
+        </message>
+        <message>
+            <source>Move all screens together</source>
+            <translation>Змінювати всі екрани разом</translation>
+        </message>
+        <message>
+            <source>Brightness of %1</source>
+            <translation>Яскравість %1</translation>
+        </message>
+        <message>
+            <source>Brightness</source>
+            <translation>Яскравість</translation>
+        </message>
+    </context>
+    <context>
         <name>CalendarCard</name>
         <message>
             <source>%1 to %2</source>
@@ -1027,10 +1050,6 @@
         <message>
             <source>Balanced</source>
             <translation>Збалансований</translation>
-        </message>
-        <message>
-            <source>Brightness</source>
-            <translation>Яскравість</translation>
         </message>
         <message>
             <source>Unmute</source>

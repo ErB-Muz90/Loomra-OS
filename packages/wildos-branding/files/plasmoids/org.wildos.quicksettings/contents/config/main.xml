@@ -21,5 +21,9 @@
             <label>The night light schedule (KWin NightColor Mode) to go back to when the tile, which switched night light to always on, is turned off. -1 when the tile has not changed it.</label>
             <default>-1</default>
         </entry>
+        <entry name="linkBrightness" type="Bool">
+            <label>With more than one screen that can be dimmed, whether the flyout shows one brightness slider that moves them all together instead of one slider per screen.</label>
+            <default>false</default>
+        </entry>
     </group>
 </kcfg>

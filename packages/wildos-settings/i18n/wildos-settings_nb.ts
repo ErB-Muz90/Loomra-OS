@@ -4746,6 +4746,26 @@
             <source>Switch back</source>
             <translation>Bytt tilbake</translation>
         </message>
+        <message>
+            <source>Contrast of %1</source>
+            <translation>Kontrast for %1</translation>
+        </message>
+        <message>
+            <source>Contrast</source>
+            <translation>Kontrast</translation>
+        </message>
+        <message>
+            <source>Changes the contrast setting in the monitor itself</source>
+            <translation>Endrer kontrastinnstillingen i selve skjermen</translation>
+        </message>
+        <message>
+            <source>Sign out and back in to change this monitor's brightness here</source>
+            <translation>Logg av og på igjen for å endre lysstyrken på denne skjermen her</translation>
+        </message>
+        <message>
+            <source>To change this monitor's brightness here, turn on DDC/CI in the monitor's own menu, then sign out and back in</source>
+            <translation>For å endre lysstyrken på denne skjermen her må du slå på DDC/CI i skjermens egen meny og deretter logge av og på igjen</translation>
+        </message>
     </context>
     <context>
         <name>Displays</name>

@@ -455,6 +455,29 @@
         </message>
     </context>
     <context>
+        <name>BrightnessRows</name>
+        <message>
+            <source>All screens</source>
+            <translation>所有屏幕</translation>
+        </message>
+        <message>
+            <source>Set each screen on its own</source>
+            <translation>分别设置每个屏幕</translation>
+        </message>
+        <message>
+            <source>Move all screens together</source>
+            <translation>同时调整所有屏幕</translation>
+        </message>
+        <message>
+            <source>Brightness of %1</source>
+            <translation>%1 的亮度</translation>
+        </message>
+        <message>
+            <source>Brightness</source>
+            <translation>亮度</translation>
+        </message>
+    </context>
+    <context>
         <name>CalendarCard</name>
         <message>
             <source>%1 to %2</source>
@@ -1027,10 +1050,6 @@
         <message>
             <source>Balanced</source>
             <translation>平衡</translation>
-        </message>
-        <message>
-            <source>Brightness</source>
-            <translation>亮度</translation>
         </message>
         <message>
             <source>Unmute</source>

@@ -455,6 +455,29 @@
         </message>
     </context>
     <context>
+        <name>BrightnessRows</name>
+        <message>
+            <source>All screens</source>
+            <translation>Kõik ekraanid</translation>
+        </message>
+        <message>
+            <source>Set each screen on its own</source>
+            <translation>Määra iga ekraan eraldi</translation>
+        </message>
+        <message>
+            <source>Move all screens together</source>
+            <translation>Muuda kõiki ekraane koos</translation>
+        </message>
+        <message>
+            <source>Brightness of %1</source>
+            <translation>Ekraani %1 heledus</translation>
+        </message>
+        <message>
+            <source>Brightness</source>
+            <translation>Eredus</translation>
+        </message>
+    </context>
+    <context>
         <name>CalendarCard</name>
         <message>
             <source>%1 to %2</source>
@@ -1027,10 +1050,6 @@
         <message>
             <source>Balanced</source>
             <translation>Tasakaalustatud</translation>
-        </message>
-        <message>
-            <source>Brightness</source>
-            <translation>Eredus</translation>
         </message>
         <message>
             <source>Unmute</source>

@@ -4743,6 +4743,26 @@
             <source>Switch back</source>
             <translation>Visszaváltás</translation>
         </message>
+        <message>
+            <source>Contrast of %1</source>
+            <translation>%1 kontrasztja</translation>
+        </message>
+        <message>
+            <source>Contrast</source>
+            <translation>Kontraszt</translation>
+        </message>
+        <message>
+            <source>Changes the contrast setting in the monitor itself</source>
+            <translation>A monitor saját kontrasztbeállítását módosítja</translation>
+        </message>
+        <message>
+            <source>Sign out and back in to change this monitor's brightness here</source>
+            <translation>Jelentkezzen ki, majd be újra, hogy itt módosíthassa a monitor fényerejét</translation>
+        </message>
+        <message>
+            <source>To change this monitor's brightness here, turn on DDC/CI in the monitor's own menu, then sign out and back in</source>
+            <translation>Ha itt szeretné módosítani a monitor fényerejét, kapcsolja be a DDC/CI funkciót a monitor saját menüjében, majd jelentkezzen ki és be újra</translation>
+        </message>
     </context>
     <context>
         <name>Displays</name>

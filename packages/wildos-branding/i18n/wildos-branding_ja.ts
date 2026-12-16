@@ -455,6 +455,29 @@
         </message>
     </context>
     <context>
+        <name>BrightnessRows</name>
+        <message>
+            <source>All screens</source>
+            <translation>すべての画面</translation>
+        </message>
+        <message>
+            <source>Set each screen on its own</source>
+            <translation>画面ごとに個別に設定</translation>
+        </message>
+        <message>
+            <source>Move all screens together</source>
+            <translation>すべての画面をまとめて調整</translation>
+        </message>
+        <message>
+            <source>Brightness of %1</source>
+            <translation>%1 の明るさ</translation>
+        </message>
+        <message>
+            <source>Brightness</source>
+            <translation>明るさ</translation>
+        </message>
+    </context>
+    <context>
         <name>CalendarCard</name>
         <message>
             <source>%1 to %2</source>
@@ -1027,10 +1050,6 @@
         <message>
             <source>Balanced</source>
             <translation>バランス</translation>
-        </message>
-        <message>
-            <source>Brightness</source>
-            <translation>明るさ</translation>
         </message>
         <message>
             <source>Unmute</source>

@@ -4749,6 +4749,26 @@
             <source>Switch back</source>
             <translation>Повернутися</translation>
         </message>
+        <message>
+            <source>Contrast of %1</source>
+            <translation>Контрастність %1</translation>
+        </message>
+        <message>
+            <source>Contrast</source>
+            <translation>Контрастність</translation>
+        </message>
+        <message>
+            <source>Changes the contrast setting in the monitor itself</source>
+            <translation>Змінює налаштування контрастності в самому моніторі</translation>
+        </message>
+        <message>
+            <source>Sign out and back in to change this monitor's brightness here</source>
+            <translation>Вийдіть із системи й увійдіть знову, щоб змінювати яскравість цього монітора тут</translation>
+        </message>
+        <message>
+            <source>To change this monitor's brightness here, turn on DDC/CI in the monitor's own menu, then sign out and back in</source>
+            <translation>Щоб змінювати яскравість цього монітора тут, увімкніть DDC/CI в меню самого монітора, а потім вийдіть із системи й увійдіть знову</translation>
+        </message>
     </context>
     <context>
         <name>Displays</name>

@@ -1,3 +1,15 @@
+wildos-branding (0.1.205) trixie; urgency=medium
+
+  * Quick settings has a brightness slider for every screen that can be
+    dimmed, external monitors over DDC/CI included, each under the
+    monitor's name, with a link button to move them all together.
+    Scrolling over a sun changes that screen, and Ctrl with the wheel
+    over the tray button changes them all.
+  * External monitors can be dimmed: the person at the screen may now use
+    the I2C buses of the graphics card, which DDC/CI talks over.
+
+ -- Wild OS Developers <dev@wildos.io>  Wed, 16 Dec 2026 11:51:55 +0000
+
 wildos-branding (0.1.204) trixie; urgency=medium
 
   * flatpak+https: links and .flatpakrepo files open in the Store.

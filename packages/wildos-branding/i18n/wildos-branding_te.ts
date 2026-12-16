@@ -455,6 +455,29 @@
         </message>
     </context>
     <context>
+        <name>BrightnessRows</name>
+        <message>
+            <source>All screens</source>
+            <translation>అన్ని స్క్రీన్‌లు</translation>
+        </message>
+        <message>
+            <source>Set each screen on its own</source>
+            <translation>ప్రతి స్క్రీన్‌ను విడిగా సెట్ చేయండి</translation>
+        </message>
+        <message>
+            <source>Move all screens together</source>
+            <translation>అన్ని స్క్రీన్‌లను కలిపి మార్చండి</translation>
+        </message>
+        <message>
+            <source>Brightness of %1</source>
+            <translation>%1 ప్రకాశం</translation>
+        </message>
+        <message>
+            <source>Brightness</source>
+            <translation>ప్రకాశం</translation>
+        </message>
+    </context>
+    <context>
         <name>CalendarCard</name>
         <message>
             <source>%1 to %2</source>
@@ -1027,10 +1050,6 @@
         <message>
             <source>Balanced</source>
             <translation>సమతుల్యం</translation>
-        </message>
-        <message>
-            <source>Brightness</source>
-            <translation>ప్రకాశం</translation>
         </message>
         <message>
             <source>Unmute</source>

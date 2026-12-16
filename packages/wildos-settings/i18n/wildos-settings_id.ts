@@ -4743,6 +4743,26 @@
             <source>Switch back</source>
             <translation>Kembalikan</translation>
         </message>
+        <message>
+            <source>Contrast of %1</source>
+            <translation>Kontras %1</translation>
+        </message>
+        <message>
+            <source>Contrast</source>
+            <translation>Kontras</translation>
+        </message>
+        <message>
+            <source>Changes the contrast setting in the monitor itself</source>
+            <translation>Mengubah pengaturan kontras di monitor itu sendiri</translation>
+        </message>
+        <message>
+            <source>Sign out and back in to change this monitor's brightness here</source>
+            <translation>Keluar lalu masuk lagi untuk mengubah kecerahan monitor ini dari sini</translation>
+        </message>
+        <message>
+            <source>To change this monitor's brightness here, turn on DDC/CI in the monitor's own menu, then sign out and back in</source>
+            <translation>Untuk mengubah kecerahan monitor ini dari sini, aktifkan DDC/CI di menu monitor itu sendiri, lalu keluar dan masuk lagi</translation>
+        </message>
     </context>
     <context>
         <name>Displays</name>

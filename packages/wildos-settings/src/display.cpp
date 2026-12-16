@@ -258,7 +258,9 @@ QList<OutputPtr> Displays::enabledOutputs() const
 // Keys: id, name (connector), number, label, builtIn, enabled, primary,
 // x, y, width, height (desktop pixels), rotation, scale, recommendedScale,
 // resolutions and rates ([{ value, text }]), resolution, rate, vrrCapable,
-// vrr, hdrCapable, hdr, sdrBrightness, sdrMin, sdrMax.
+// vrr, hdrCapable, hdr, sdrBrightness, sdrMin, sdrMax, dimmable (Plasma's
+// brightness service can change its brightness: a backlight, a monitor
+// answering over DDC/CI, or KWin dimming an HDR screen).
 QVariantMap Displays::describe(const OutputPtr &output, int number) const
 {
     const QRect geometry = output->geometry();
@@ -316,6 +318,7 @@ QVariantMap Displays::describe(const OutputPtr &output, int number) const
         // kcm_kscreen's "Maximum SDR Brightness" range.
         {QStringLiteral("sdrMin"), 50},
         {QStringLiteral("sdrMax"), peak > 50 ? int(peak) : 500},
+        {QStringLiteral("dimmable"), caps.testFlag(Output::Capability::BrightnessControl)},
     };
 }
 

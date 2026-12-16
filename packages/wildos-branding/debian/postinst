@@ -91,6 +91,16 @@ if [ "$1" = "configure" ]; then
     if [ -e /boot/grub/grub.cfg ] && command -v update-grub >/dev/null; then
         update-grub || echo "wildos-branding: update-grub failed; the start-up menu's look changes on its next successful run" >&2
     fi
+
+    # Monitor brightness over DDC/CI (60-wildos-ddc.rules) without waiting
+    # for a restart: the I2C device nodes, then the rule on the ones there
+    # now. Plasma's brightness service finds the monitors at the next
+    # sign-in.
+    if [ -d /run/systemd/system ] && [ ! -d /run/initramfs/live ]; then
+        modprobe i2c-dev >/dev/null 2>&1 || true
+        udevadm control --reload >/dev/null 2>&1 || true
+        udevadm trigger --subsystem-match=i2c-dev --action=change >/dev/null 2>&1 || true
+    fi
 fi
 
 if [ "$1" = "configure" ]; then

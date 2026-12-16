@@ -4758,6 +4758,26 @@
             <source>Switch back</source>
             <translation>الرجوع</translation>
         </message>
+        <message>
+            <source>Contrast of %1</source>
+            <translation>تباين %1</translation>
+        </message>
+        <message>
+            <source>Contrast</source>
+            <translation>التباين</translation>
+        </message>
+        <message>
+            <source>Changes the contrast setting in the monitor itself</source>
+            <translation>يغيّر إعداد التباين في الشاشة نفسها</translation>
+        </message>
+        <message>
+            <source>Sign out and back in to change this monitor's brightness here</source>
+            <translation>سجّل الخروج ثم سجّل الدخول مجددًا لتغيير سطوع هذه الشاشة من هنا</translation>
+        </message>
+        <message>
+            <source>To change this monitor's brightness here, turn on DDC/CI in the monitor's own menu, then sign out and back in</source>
+            <translation>لتغيير سطوع هذه الشاشة من هنا، شغّل DDC/CI من قائمة الشاشة نفسها، ثم سجّل الخروج وسجّل الدخول مجددًا</translation>
+        </message>
     </context>
     <context>
         <name>Displays</name>

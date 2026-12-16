@@ -143,6 +143,33 @@ PlasmoidItem {
         Plasmoid.configuration.tileOrder = order;
     }
 
+    // With several screens, one brightness slider moves them all together.
+    readonly property bool linkBrightness: Plasmoid.configuration.linkBrightness
+
+    function setLinkBrightness(linked: bool): void {
+        Plasmoid.configuration.linkBrightness = linked;
+    }
+
+    // A wheel step over the tray button with Ctrl held, or over a sun in the
+    // flyout: 5% a notch, the way the volume moves. Linked screens all go
+    // to the same level; otherwise each keeps its own.
+    function stepBrightness(delta: real, displayName: string): void {
+        if (!power || !power.brightnessAvailable) {
+            return;
+        }
+        const step = Math.abs(delta) >= 120 ? 5 * Math.round(delta / 120) : delta / 24;
+        power.announceBrightness = !expanded;
+        if (displayName.length > 0 && !linkBrightness) {
+            power.stepScreen(displayName, step);
+        } else if (linkBrightness) {
+            power.setAllPercent(Math.round(power.currentPercent(power.primaryDisplay) + step));
+        } else {
+            for (const screen of power.screens) {
+                power.stepScreen(screen.displayName, step);
+            }
+        }
+    }
+
     function setTileShown(id: string, shown: bool): void {
         const hidden = hiddenTiles.filter(t => t !== id);
         const added = addedTiles.filter(t => t !== id);

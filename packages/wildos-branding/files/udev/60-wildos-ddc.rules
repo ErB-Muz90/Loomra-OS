@@ -1,0 +1,16 @@
+# Monitor brightness and contrast over DDC/CI. Plasma's brightness service
+# (libddcutil, running as the person signed in) and Settings (ddcutil) talk
+# to an external monitor over the I2C bus of the graphics port it is plugged
+# into, and /dev/i2c-* is root's alone without a rule. ddcutil's own rule
+# only covers graphics cards that report the plain VGA class (0x0300), which
+# leaves out Intel and many AMD chips (0x0380, "display controller") and
+# the second GPU of hybrid laptops (0x0302), so this one takes every display
+# class.
+#
+# Only buses that belong to a graphics device: never the SMBus, where memory
+# modules and the motherboard's controllers sit, or the touchpad and sensor
+# buses. A graphics card's buses carry the monitor links, and on some cards
+# the card's own lighting controller too, as with ddcutil's rule. The uaccess
+# tag gives them to whoever is at the screen, for as long as their session is
+# in front; no other account gets anything.
+SUBSYSTEM=="i2c-dev", KERNEL=="i2c-[0-9]*", ATTRS{class}=="0x03[0-9]*", TAG+="uaccess"

@@ -455,6 +455,29 @@
         </message>
     </context>
     <context>
+        <name>BrightnessRows</name>
+        <message>
+            <source>All screens</source>
+            <translation>모든 화면</translation>
+        </message>
+        <message>
+            <source>Set each screen on its own</source>
+            <translation>화면마다 따로 설정</translation>
+        </message>
+        <message>
+            <source>Move all screens together</source>
+            <translation>모든 화면을 함께 조정</translation>
+        </message>
+        <message>
+            <source>Brightness of %1</source>
+            <translation>%1의 밝기</translation>
+        </message>
+        <message>
+            <source>Brightness</source>
+            <translation>밝기</translation>
+        </message>
+    </context>
+    <context>
         <name>CalendarCard</name>
         <message>
             <source>%1 to %2</source>
@@ -1027,10 +1050,6 @@
         <message>
             <source>Balanced</source>
             <translation>균형 조정됨</translation>
-        </message>
-        <message>
-            <source>Brightness</source>
-            <translation>밝기</translation>
         </message>
         <message>
             <source>Unmute</source>

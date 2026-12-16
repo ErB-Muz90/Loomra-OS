@@ -455,6 +455,29 @@
         </message>
     </context>
     <context>
+        <name>BrightnessRows</name>
+        <message>
+            <source>All screens</source>
+            <translation>सभी स्क्रीन</translation>
+        </message>
+        <message>
+            <source>Set each screen on its own</source>
+            <translation>हर स्क्रीन को अलग से सेट करें</translation>
+        </message>
+        <message>
+            <source>Move all screens together</source>
+            <translation>सभी स्क्रीन को एक साथ बदलें</translation>
+        </message>
+        <message>
+            <source>Brightness of %1</source>
+            <translation>%1 की चमक</translation>
+        </message>
+        <message>
+            <source>Brightness</source>
+            <translation>चमक</translation>
+        </message>
+    </context>
+    <context>
         <name>CalendarCard</name>
         <message>
             <source>%1 to %2</source>
@@ -1027,10 +1050,6 @@
         <message>
             <source>Balanced</source>
             <translation>संतुलित</translation>
-        </message>
-        <message>
-            <source>Brightness</source>
-            <translation>चमक</translation>
         </message>
         <message>
             <source>Unmute</source>
