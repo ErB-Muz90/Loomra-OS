@@ -1,3 +1,17 @@
+wildos-branding (0.1.207) trixie; urgency=medium
+
+  * Clicking a brightness slider in quick settings moves the knob once,
+    instead of jumping back to the old level and forward again.
+  * The link button above the brightness sliders takes clicks over its
+    whole area; its lower half no longer moves the slider below it.
+  * Changing brightness from quick settings shows the on-screen display,
+    as changing the volume does.
+  * The brightness on-screen display looks like the volume one: an icon,
+    a bar and the percentage, without naming a monitor, also when several
+    screens change together.
+
+ -- Wild OS Developers <dev@wildos.io>  Wed, 16 Dec 2026 15:45:10 +0000
+
 wildos-branding (0.1.206) trixie; urgency=medium
 
   * Taskbar icons are no longer cut off at the sides: Terminal, Mail,

@@ -34,7 +34,62 @@ Window {
     // MediaKeys, once built (see Component.onCompleted).
     property var keys: null
 
-    readonly property int level: showingProgress ? Math.round(Number(osdValue) || 0) : 0
+    // Plasma words a brightness change on several screens within one showing
+    // (the quick settings sliders or wheel with screens linked, two sliders
+    // in a row, or the brightness keys with a monitor attached) as a
+    // "name: level%" line for each screen. Shown as a level instead, the way
+    // the volume shows: glyph, bar and number, with no screen named. The
+    // number is the screen whose line just changed. -1 otherwise.
+    property int screensLevel: -1
+    property var screensLines: []
+
+    function percentIn(line: string): int {
+        // The number by its percent sign, whichever side a language puts
+        // it; a screen's name may have digits of its own.
+        const percent = /(\d+)\s*[%\u066A]|[%\u066A]\s*(\d+)/g;
+        let found = -1;
+        let match;
+        while ((match = percent.exec(line)) !== null) {
+            found = Number(match[1] !== undefined ? match[1] : match[2]);
+        }
+        return found;
+    }
+
+    // The last single screen level shown, to tell which line is new when a
+    // second screen joins the first.
+    property int lastBrightness: -1
+
+    function readScreens(): void {
+        if (icon !== "video-display-brightness") {
+            screensLines = [];
+            screensLevel = -1;
+            return;
+        }
+        if (showingProgress) {
+            lastBrightness = Math.round(Number(osdValue) || 0);
+            screensLines = [];
+            screensLevel = -1;
+            return;
+        }
+        // Plasma sets the words a property at a time; the number left from
+        // before is not them yet.
+        if (typeof osdValue !== "string") {
+            return;
+        }
+        const lines = osdValue.split("\n");
+        const fresh = lines.filter(line => screensLines.indexOf(line) < 0);
+        const shown = screensLevel >= 0 ? screensLevel : lastBrightness;
+        const moved = fresh.find(line => percentIn(line) !== shown);
+        const line = moved !== undefined ? moved : fresh.length > 0 ? fresh[0] : lines[0];
+        if (fresh.length > 0 || screensLevel < 0) {
+            screensLevel = percentIn(line);
+        }
+        screensLines = lines;
+    }
+
+    readonly property bool levelShown: showingProgress || screensLevel >= 0
+    readonly property int levelMax: showingProgress ? osdMaxValue : 100
+    readonly property int level: showingProgress ? Math.round(Number(osdValue) || 0) : Math.max(0, screensLevel)
     // Win+Space: Windows shows the keyboards in a small list above the
     // taskbar's right end, out of the way of what is being typed, so the
     // keyboard switch sits there rather than in the middle.
@@ -188,12 +243,25 @@ Window {
     onVisibleChanged: {
         if (visible) {
             card.opacity = 0;
+        } else {
+            screensLines = [];
+            screensLevel = -1;
+            lastBrightness = -1;
         }
         wake();
     }
-    onOsdValueChanged: wake()
-    onIconChanged: wake()
-    onShowingProgressChanged: wake()
+    onOsdValueChanged: {
+        readScreens();
+        wake();
+    }
+    onIconChanged: {
+        readScreens();
+        wake();
+    }
+    onShowingProgressChanged: {
+        readScreens();
+        wake();
+    }
 
     MediaFlyout {
         id: media
@@ -338,7 +406,7 @@ Window {
             // The level.
             Item {
                 anchors.verticalCenter: parent.verticalCenter
-                visible: osd.showingProgress
+                visible: osd.levelShown
                 width: row.width - 20 - 26 - 2 * row.spacing
                 height: 4
 
@@ -349,7 +417,7 @@ Window {
                 }
 
                 Rectangle {
-                    width: parent.width * Math.max(0, Math.min(1, osd.level / Math.max(1, osd.osdMaxValue)))
+                    width: parent.width * Math.max(0, Math.min(1, osd.level / Math.max(1, osd.levelMax)))
                     height: parent.height
                     radius: 2
                     color: UI.Style.accent
@@ -358,7 +426,7 @@ Window {
 
             UI.Label {
                 anchors.verticalCenter: parent.verticalCenter
-                visible: osd.showingProgress
+                visible: osd.levelShown
                 width: 26
                 horizontalAlignment: Text.AlignRight
                 size: 13
@@ -371,7 +439,7 @@ Window {
             UI.Label {
                 id: words
                 anchors.verticalCenter: parent.verticalCenter
-                visible: !osd.showingProgress
+                visible: !osd.levelShown
                 size: 13
                 text: osd.wordsFor(osd.icon, osd.osdValue)
             }

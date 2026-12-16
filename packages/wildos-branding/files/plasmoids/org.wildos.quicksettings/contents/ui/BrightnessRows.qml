@@ -62,6 +62,9 @@ Item {
             UI.IconButton {
                 id: link
                 visible: rows.several && entry.index === 0
+                // Above the slider, whose 44 px reach up under the button's
+                // lower half.
+                z: 1
                 anchors.right: parent.right
                 y: 12 + 8 - height / 2
                 width: 28

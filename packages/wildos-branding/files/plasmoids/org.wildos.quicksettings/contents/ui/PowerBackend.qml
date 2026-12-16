@@ -55,8 +55,9 @@ Item {
 
     ScreenBrightnessControl {
         id: screenBrightness
-        // The slider itself is the feedback, so no on-screen display.
-        isSilent: true
+        // Every change shows the on-screen display, from the sliders too,
+        // as a volume change does.
+        isSilent: false
     }
 
     NightLightControl { id: nightLight }
@@ -106,9 +107,14 @@ Item {
     // confused when hurried), so a drag sends at most one value per screen
     // every 200 ms: the latest one, and the last one always.
     property var pendingBrightness: ({})
-    // Set for a change made with the flyout closed (Ctrl and the wheel over
-    // the tray button), so the on-screen display shows the new level.
-    property bool announceBrightness: false
+
+    // What each screen was last asked for, shown in place of what it reports
+    // until a moment after the value has gone out. Until then the screen
+    // still reports the level from before the click (and powerdevil may echo
+    // it once more), which would pull the knob back before it lands again.
+    // A change from elsewhere (the brightness keys) shows once the hold ends.
+    // Replaced, never changed in place, so the sliders follow it.
+    property var heldBrightness: ({})
 
     Timer {
         id: brightnessWrite
@@ -116,32 +122,62 @@ Item {
         onTriggered: {
             const pending = power.pendingBrightness;
             power.pendingBrightness = {};
-            screenBrightness.isSilent = !power.announceBrightness;
-            power.announceBrightness = false;
+            const until = Date.now() + heldRelease.interval;
+            const held = Object.assign({}, power.heldBrightness);
             for (const name in pending) {
                 const screen = power.screens.find(s => s.displayName === name);
                 if (screen) {
                     screenBrightness.setBrightness(name, Math.max(1, Math.round(pending[name] / 100 * screen.maxBrightness)));
                 }
+                if (held[name]) {
+                    held[name] = { percent: held[name].percent, until: until };
+                }
+            }
+            power.heldBrightness = held;
+            heldRelease.restart();
+        }
+    }
+
+    Timer {
+        id: heldRelease
+        interval: 1000
+        onTriggered: {
+            const now = Date.now();
+            const held = {};
+            let waiting = false;
+            for (const name in power.heldBrightness) {
+                const entry = power.heldBrightness[name];
+                if (entry.until === 0 || entry.until > now + 20) {
+                    held[name] = entry;
+                    waiting = true;
+                }
+            }
+            power.heldBrightness = held;
+            if (waiting && !brightnessWrite.running) {
+                heldRelease.restart();
             }
         }
     }
 
     function setScreenPercent(displayName: string, value: int): void {
-        pendingBrightness[displayName] = Math.max(1, Math.min(100, value));
+        const percent = Math.max(1, Math.min(100, value));
+        pendingBrightness[displayName] = percent;
+        const held = Object.assign({}, heldBrightness);
+        held[displayName] = { percent: percent, until: 0 };
+        heldBrightness = held;
         if (!brightnessWrite.running) {
             brightnessWrite.start();
         }
     }
 
-    // The level a screen is heading to: the one still waiting to be sent,
-    // or the one it reports.
+    // The level a screen is heading to: the one last asked for while it is
+    // still on its way, or the one it reports.
     function currentPercent(screen: QtObject): int {
         if (!screen) {
             return 0;
         }
-        const pending = pendingBrightness[screen.displayName];
-        return pending !== undefined ? pending : screen.percent;
+        const held = heldBrightness[screen.displayName];
+        return held !== undefined ? held.percent : screen.percent;
     }
 
     function stepScreen(displayName: string, step: real): void {

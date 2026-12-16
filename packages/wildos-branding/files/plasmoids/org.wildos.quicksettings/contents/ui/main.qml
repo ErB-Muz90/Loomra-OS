@@ -158,7 +158,6 @@ PlasmoidItem {
             return;
         }
         const step = Math.abs(delta) >= 120 ? 5 * Math.round(delta / 120) : delta / 24;
-        power.announceBrightness = !expanded;
         if (displayName.length > 0 && !linkBrightness) {
             power.stepScreen(displayName, step);
         } else if (linkBrightness) {
