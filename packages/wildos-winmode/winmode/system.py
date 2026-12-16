@@ -699,7 +699,11 @@ class Service:
         since = self.state.get("since") or {}
         paused_for = time.time() - since["at"] if since.get("state") == "paused" and since.get("at") else None
         action = self.life.reconsider_paused(self.state["when_idle"], self.power.on_battery, *hostinfo.meminfo(),
-                                             hostinfo.under_pressure(), paused_for)
+                                             hostinfo.under_pressure(), paused_for, existing=bool(self.state.get("existing")))
+        if (action == lifecycle.SHUTDOWN and not self.busy_action and not self.life.busy_reasons
+                and time.monotonic() - self.memory_tried > MEMORY_RETRY):
+            log("your own Windows is paused, and Wild OS is on battery or needs the memory: shutting it down")
+            self.restart_for_memory("to give its memory back")
         # A wake or anything else holding Windows awake comes first.
         if action == lifecycle.SAVE and self.save_ok() and not self.busy_action and not self.life.busy_reasons:
             log("paused long enough, or the host needs the memory or is on battery: saving the paused guest to disk")
@@ -1375,11 +1379,8 @@ class Service:
             self.update_guest()
             return False
         if self.life.due(time.monotonic()) and not self.busy_action:
-            action = lifecycle.idle_action(self.state["when_idle"], self.power.on_battery, *hostinfo.meminfo(),
-                                           hostinfo.under_pressure())
-            if action == lifecycle.SAVE and self.state.get("existing"):
-                # Shut down instead: that gives the partition back to Wild OS.
-                action = lifecycle.SHUTDOWN
+            choose = lifecycle.existing_idle_action if self.state.get("existing") else lifecycle.idle_action
+            action = choose(self.state["when_idle"], self.power.on_battery, *hostinfo.meminfo(), hostinfo.under_pressure())
             if action == lifecycle.SHUTDOWN:
                 if virsh.state(self.domain) not in ("running", "paused"):
                     return False
@@ -1387,10 +1388,12 @@ class Service:
                 if left > 0:
                     self.idle_timer = GLib.timeout_add(int(left * 1000) + 50, self.idle_fired)
                     return False
-                log(f"no Windows app open for {lifecycle.SHUTDOWN_AFTER} s: shutting Windows down, as chosen in Settings")
-                self.restart_for_memory("as chosen in Settings")
+                why = "as chosen in Settings" if self.state["when_idle"] == "shutdown" else "to give its memory back"
+                log(f"no Windows app open for {lifecycle.SHUTDOWN_AFTER} s: shutting Windows down, {why}")
+                self.restart_for_memory(why)
                 return False
-            log(f"no Windows app open for {self.cfg['idle_seconds']} s: {action}")
+            log(f"no Windows app open for {self.cfg['idle_seconds']} s: {action}"
+                + (" (your own Windows stays in memory, never on disk)" if self.state.get("existing") else ""))
             self.run_idle(action)
         return False
 

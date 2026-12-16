@@ -82,6 +82,22 @@ def idle_action(policy, on_battery, mem_available, mem_total, mem_pressure=False
     return PAUSE
 
 
+def existing_idle_action(policy, on_battery, mem_available, mem_total, mem_pressure=False):
+    """The same for the person's own Windows (existing.py), which is never
+    saved to disk: its partitions could change while the save waited. It
+    stays paused in memory (about 2 GB once trimmed, back in well under a
+    second) instead of the cold start of a minute that a shutdown costs,
+    unless Settings says shut down, or Wild OS needs the memory or is on
+    battery, when it shuts down and gives everything back."""
+    if policy == "shutdown":
+        return SHUTDOWN
+    if policy == "keep":
+        return PAUSE
+    if on_battery or mem_pressure or (mem_total > 0 and mem_available < memory_floor(mem_total)):
+        return SHUTDOWN
+    return PAUSE
+
+
 def memory_floor(total):
     """The memory the host keeps available with a paused guest held. Capped
     at a quarter of the host so it means something on any size of PC."""
@@ -139,12 +155,24 @@ class Lifecycle:
         d = self.deadline()
         return d is not None and now >= d
 
-    def reconsider_paused(self, policy, on_battery, mem_available, mem_total, mem_pressure=False, paused_seconds=None):
+    def reconsider_paused(self, policy, on_battery, mem_available, mem_total, mem_pressure=False, paused_seconds=None,
+                          existing=False):
         """A paused guest under Automatic is saved to disk when the host goes
         on battery or runs short of memory, or once it has been paused for
         SAVE_AFTER_PAUSED: a short break comes back instantly from memory,
-        a long one gives all of Windows' memory back to Wild OS."""
-        if self.vm_state != "paused" or policy != "automatic":
+        a long one gives all of Windows' memory back to Wild OS.
+
+        The person's own Windows is shut down instead, and only for battery
+        or memory: it has no save to disk to fall back on, and a pause of
+        any length is still quicker than its cold start."""
+        if self.vm_state != "paused":
+            return None
+        if existing:
+            if policy in ("keep", "shutdown"):
+                return None
+            action = existing_idle_action(policy, on_battery, mem_available, mem_total, mem_pressure)
+            return SHUTDOWN if action == SHUTDOWN else None
+        if policy != "automatic":
             return None
         if idle_action(policy, on_battery, mem_available, mem_total, mem_pressure) == SAVE:
             return SAVE
