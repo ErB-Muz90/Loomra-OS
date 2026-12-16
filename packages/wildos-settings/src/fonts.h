@@ -20,12 +20,18 @@ class Fonts : public QObject
 
     // [{ family, styles, removable }], sorted by name.
     Q_PROPERTY(QVariantList families READ families NOTIFY changed)
+    // The families that can be the system font: text faces that cover
+    // English or the language Wild OS is in, so not fixed-width, emoji,
+    // symbol or script-only fonts. Names only, sorted. Fonts installed
+    // later appear at the next reload, which the picker asks for.
+    Q_PROPERTY(QStringList uiFamilies READ uiFamilies NOTIFY changed)
     Q_PROPERTY(bool busy READ busy NOTIFY busyChanged)
 
 public:
     explicit Fonts(QObject *parent = nullptr);
 
     QVariantList families() const { return m_families; }
+    QStringList uiFamilies() const { return m_uiFamilies; }
     bool busy() const { return m_busy; }
 
     Q_INVOKABLE void reload();
@@ -43,6 +49,7 @@ private:
     void setBusy(bool busy);
 
     QVariantList m_families;
+    QStringList m_uiFamilies;
     QHash<QString, QStringList> m_userFiles;
     bool m_busy = false;
 };

@@ -5792,6 +5792,52 @@
         </message>
     </context>
     <context>
+        <name>FontButton</name>
+        <message>
+            <source>Font, %1</source>
+            <translation>الخط، %1</translation>
+        </message>
+    </context>
+    <context>
+        <name>FontPickerDialog</name>
+        <message>
+            <source>Choose a font</source>
+            <translation>اختيار خط</translation>
+        </message>
+        <message>
+            <source>Search fonts</source>
+            <translation>البحث في الخطوط</translation>
+        </message>
+        <message>
+            <source>Fonts</source>
+            <translation>الخطوط</translation>
+        </message>
+        <message>
+            <source>Wild OS default</source>
+            <translation>الافتراضي في Wild OS</translation>
+        </message>
+        <message>
+            <source>Looking for fonts</source>
+            <translation>جارٍ البحث عن الخطوط</translation>
+        </message>
+        <message>
+            <source>No fonts match</source>
+            <translation>لا توجد خطوط مطابقة</translation>
+        </message>
+        <message>
+            <source>Apply</source>
+            <translation>تطبيق</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>إلغاء الأمر</translation>
+        </message>
+        <message>
+            <source>Menus, windows and text in Wild OS and your other apps use this font. Text size stays as it is.</source>
+            <translation>تستخدم القوائم والنوافذ والنصوص في Wild OS وتطبيقاتك الأخرى هذا الخط. يبقى حجم النص كما هو.</translation>
+        </message>
+    </context>
+    <context>
         <name>Fonts</name>
         <message>
             <source>No fonts were installed</source>
@@ -5931,6 +5977,34 @@
         <message>
             <source>Keep it</source>
             <translation>الاحتفاظ به</translation>
+        </message>
+        <message>
+            <source>Font</source>
+            <translation>الخط</translation>
+        </message>
+        <message>
+            <source>The font for menus, windows and text in every app</source>
+            <translation>الخط المستخدم في القوائم والنوافذ والنصوص في كل التطبيقات</translation>
+        </message>
+        <message>
+            <source>Text size</source>
+            <translation>حجم النص</translation>
+        </message>
+        <message>
+            <source>Makes text larger across every app</source>
+            <translation>يكبّر النص في كل التطبيقات</translation>
+        </message>
+        <message>
+            <source>Reset to Wild OS default</source>
+            <translation>إعادة التعيين إلى افتراضي Wild OS</translation>
+        </message>
+        <message>
+            <source>Go back to %1, the font Wild OS is designed in</source>
+            <translation>العودة إلى %1، الخط الذي صُمم به Wild OS</translation>
+        </message>
+        <message>
+            <source>Reset</source>
+            <translation>إعادة تعيين</translation>
         </message>
     </context>
     <context>
@@ -12394,10 +12468,6 @@
             <translation>الخطوط</translation>
         </message>
         <message>
-            <source>Install and remove fonts</source>
-            <translation>تثبيت الخطوط وإزالتها</translation>
-        </message>
-        <message>
             <source>Apps</source>
             <translation>التطبيقات</translation>
         </message>
@@ -12765,6 +12835,10 @@
             <source>What is using space on each drive</source>
             <translation>ما الذي يستخدم المساحة على كل محرك أقراص</translation>
         </message>
+        <message>
+            <source>The font for every app, install and remove fonts</source>
+            <translation>الخط المستخدم في كل التطبيقات، وتثبيت الخطوط وإزالتها</translation>
+        </message>
     </context>
     <context>
         <name>PairDialog</name>
@@ -13086,6 +13160,14 @@
         <message>
             <source>Show or hide This computer, your files and the Recycle Bin</source>
             <translation>إظهار هذا الكمبيوتر وملفاتك وسلة المحذوفات أو إخفاؤها</translation>
+        </message>
+        <message>
+            <source>Font</source>
+            <translation>الخط</translation>
+        </message>
+        <message>
+            <source>The font for menus, windows and text in every app</source>
+            <translation>الخط المستخدم في القوائم والنوافذ والنصوص في كل التطبيقات</translation>
         </message>
     </context>
     <context>

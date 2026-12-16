@@ -5777,6 +5777,52 @@
         </message>
     </context>
     <context>
+        <name>FontButton</name>
+        <message>
+            <source>Font, %1</source>
+            <translation>Yazı tipi, %1</translation>
+        </message>
+    </context>
+    <context>
+        <name>FontPickerDialog</name>
+        <message>
+            <source>Choose a font</source>
+            <translation>Yazı tipi seçin</translation>
+        </message>
+        <message>
+            <source>Search fonts</source>
+            <translation>Yazı tiplerinde ara</translation>
+        </message>
+        <message>
+            <source>Fonts</source>
+            <translation>Yazı tipleri</translation>
+        </message>
+        <message>
+            <source>Wild OS default</source>
+            <translation>Wild OS varsayılanı</translation>
+        </message>
+        <message>
+            <source>Looking for fonts</source>
+            <translation>Yazı tipleri aranıyor</translation>
+        </message>
+        <message>
+            <source>No fonts match</source>
+            <translation>Eşleşen yazı tipi yok</translation>
+        </message>
+        <message>
+            <source>Apply</source>
+            <translation>Uygula</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>İptal</translation>
+        </message>
+        <message>
+            <source>Menus, windows and text in Wild OS and your other apps use this font. Text size stays as it is.</source>
+            <translation>Wild OS ve diğer uygulamalarınızdaki menüler, pencereler ve metin bu yazı tipini kullanır. Metin boyutu değişmez.</translation>
+        </message>
+    </context>
+    <context>
         <name>Fonts</name>
         <message>
             <source>No fonts were installed</source>
@@ -5916,6 +5962,34 @@
         <message>
             <source>Keep it</source>
             <translation>Koru</translation>
+        </message>
+        <message>
+            <source>Font</source>
+            <translation>Yazı tipi</translation>
+        </message>
+        <message>
+            <source>The font for menus, windows and text in every app</source>
+            <translation>Tüm uygulamalarda menülerin, pencerelerin ve metnin yazı tipi</translation>
+        </message>
+        <message>
+            <source>Text size</source>
+            <translation>Metin boyutu</translation>
+        </message>
+        <message>
+            <source>Makes text larger across every app</source>
+            <translation>Metni her uygulamada büyütür</translation>
+        </message>
+        <message>
+            <source>Reset to Wild OS default</source>
+            <translation>Wild OS varsayılanına sıfırla</translation>
+        </message>
+        <message>
+            <source>Go back to %1, the font Wild OS is designed in</source>
+            <translation>Wild OS'un tasarlandığı yazı tipi olan %1 yazı tipine geri dönün</translation>
+        </message>
+        <message>
+            <source>Reset</source>
+            <translation>Sıfırla</translation>
         </message>
     </context>
     <context>
@@ -12354,10 +12428,6 @@
             <translation>Yazı tipleri</translation>
         </message>
         <message>
-            <source>Install and remove fonts</source>
-            <translation>Yazı tiplerini yükleyin ve kaldırın</translation>
-        </message>
-        <message>
             <source>Apps</source>
             <translation>Uygulamalar</translation>
         </message>
@@ -12725,6 +12795,10 @@
             <source>What is using space on each drive</source>
             <translation>Her sürücüde alanı ne kullanıyor</translation>
         </message>
+        <message>
+            <source>The font for every app, install and remove fonts</source>
+            <translation>Tüm uygulamaların yazı tipi, yazı tipi yükleme ve kaldırma</translation>
+        </message>
     </context>
     <context>
         <name>PairDialog</name>
@@ -13046,6 +13120,14 @@
         <message>
             <source>Show or hide This computer, your files and the Recycle Bin</source>
             <translation>Bu bilgisayar, dosyalarınızı ve Geri Dönüşüm Kutusu'nu göster veya gizle</translation>
+        </message>
+        <message>
+            <source>Font</source>
+            <translation>Yazı tipi</translation>
+        </message>
+        <message>
+            <source>The font for menus, windows and text in every app</source>
+            <translation>Tüm uygulamalarda menülerin, pencerelerin ve metnin yazı tipi</translation>
         </message>
     </context>
     <context>

@@ -5777,6 +5777,52 @@
         </message>
     </context>
     <context>
+        <name>FontButton</name>
+        <message>
+            <source>Font, %1</source>
+            <translation>แบบอักษร, %1</translation>
+        </message>
+    </context>
+    <context>
+        <name>FontPickerDialog</name>
+        <message>
+            <source>Choose a font</source>
+            <translation>เลือกแบบอักษร</translation>
+        </message>
+        <message>
+            <source>Search fonts</source>
+            <translation>ค้นหาแบบอักษร</translation>
+        </message>
+        <message>
+            <source>Fonts</source>
+            <translation>แบบอักษร</translation>
+        </message>
+        <message>
+            <source>Wild OS default</source>
+            <translation>ค่าเริ่มต้นของ Wild OS</translation>
+        </message>
+        <message>
+            <source>Looking for fonts</source>
+            <translation>กำลังค้นหาแบบอักษร</translation>
+        </message>
+        <message>
+            <source>No fonts match</source>
+            <translation>ไม่มีแบบอักษรที่ตรงกัน</translation>
+        </message>
+        <message>
+            <source>Apply</source>
+            <translation>ใช้</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>ยกเลิก</translation>
+        </message>
+        <message>
+            <source>Menus, windows and text in Wild OS and your other apps use this font. Text size stays as it is.</source>
+            <translation>เมนู หน้าต่าง และข้อความใน Wild OS และแอปอื่นของคุณจะใช้แบบอักษรนี้ ขนาดข้อความยังคงเดิม</translation>
+        </message>
+    </context>
+    <context>
         <name>Fonts</name>
         <message>
             <source>No fonts were installed</source>
@@ -5916,6 +5962,34 @@
         <message>
             <source>Keep it</source>
             <translation>เก็บไว้</translation>
+        </message>
+        <message>
+            <source>Font</source>
+            <translation>แบบอักษร</translation>
+        </message>
+        <message>
+            <source>The font for menus, windows and text in every app</source>
+            <translation>แบบอักษรของเมนู หน้าต่าง และข้อความในทุกแอป</translation>
+        </message>
+        <message>
+            <source>Text size</source>
+            <translation>ขนาดข้อความ</translation>
+        </message>
+        <message>
+            <source>Makes text larger across every app</source>
+            <translation>ทำให้ข้อความใหญ่ขึ้นในทุกแอป</translation>
+        </message>
+        <message>
+            <source>Reset to Wild OS default</source>
+            <translation>รีเซ็ตเป็นค่าเริ่มต้นของ Wild OS</translation>
+        </message>
+        <message>
+            <source>Go back to %1, the font Wild OS is designed in</source>
+            <translation>กลับไปใช้ %1 แบบอักษรที่ใช้ออกแบบ Wild OS</translation>
+        </message>
+        <message>
+            <source>Reset</source>
+            <translation>รีเซ็ต</translation>
         </message>
     </context>
     <context>
@@ -12354,10 +12428,6 @@
             <translation>แบบอักษร</translation>
         </message>
         <message>
-            <source>Install and remove fonts</source>
-            <translation>ติดตั้งและลบแบบอักษร</translation>
-        </message>
-        <message>
             <source>Apps</source>
             <translation>แอป</translation>
         </message>
@@ -12725,6 +12795,10 @@
             <source>What is using space on each drive</source>
             <translation>สิ่งที่ใช้พื้นที่ในแต่ละไดรฟ์</translation>
         </message>
+        <message>
+            <source>The font for every app, install and remove fonts</source>
+            <translation>แบบอักษรของทุกแอป ติดตั้งและลบแบบอักษร</translation>
+        </message>
     </context>
     <context>
         <name>PairDialog</name>
@@ -13046,6 +13120,14 @@
         <message>
             <source>Show or hide This computer, your files and the Recycle Bin</source>
             <translation>แสดงหรือซ่อน พีซีเครื่องนี้ ไฟล์ของคุณ และถังรีไซเคิล</translation>
+        </message>
+        <message>
+            <source>Font</source>
+            <translation>แบบอักษร</translation>
+        </message>
+        <message>
+            <source>The font for menus, windows and text in every app</source>
+            <translation>แบบอักษรของเมนู หน้าต่าง และข้อความในทุกแอป</translation>
         </message>
     </context>
     <context>

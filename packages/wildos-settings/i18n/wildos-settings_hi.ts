@@ -5780,6 +5780,52 @@
         </message>
     </context>
     <context>
+        <name>FontButton</name>
+        <message>
+            <source>Font, %1</source>
+            <translation>फ़ॉन्ट, %1</translation>
+        </message>
+    </context>
+    <context>
+        <name>FontPickerDialog</name>
+        <message>
+            <source>Choose a font</source>
+            <translation>फ़ॉन्ट चुनें</translation>
+        </message>
+        <message>
+            <source>Search fonts</source>
+            <translation>फ़ॉन्ट खोजें</translation>
+        </message>
+        <message>
+            <source>Fonts</source>
+            <translation>फ़ॉन्ट</translation>
+        </message>
+        <message>
+            <source>Wild OS default</source>
+            <translation>Wild OS डिफ़ॉल्ट</translation>
+        </message>
+        <message>
+            <source>Looking for fonts</source>
+            <translation>फ़ॉन्ट खोजे जा रहे हैं</translation>
+        </message>
+        <message>
+            <source>No fonts match</source>
+            <translation>कोई फ़ॉन्ट मेल नहीं खाता</translation>
+        </message>
+        <message>
+            <source>Apply</source>
+            <translation>लागू करें</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>रद्द करें</translation>
+        </message>
+        <message>
+            <source>Menus, windows and text in Wild OS and your other apps use this font. Text size stays as it is.</source>
+            <translation>Wild OS और आपके दूसरे ऐप में मेनू, विंडो और टेक्स्ट इस फ़ॉन्ट का उपयोग करते हैं। टेक्स्ट का आकार वैसा ही रहता है।</translation>
+        </message>
+    </context>
+    <context>
         <name>Fonts</name>
         <message>
             <source>No fonts were installed</source>
@@ -5919,6 +5965,34 @@
         <message>
             <source>Keep it</source>
             <translation>इसे रखें</translation>
+        </message>
+        <message>
+            <source>Font</source>
+            <translation>फ़ॉन्ट</translation>
+        </message>
+        <message>
+            <source>The font for menus, windows and text in every app</source>
+            <translation>हर ऐप में मेनू, विंडो और टेक्स्ट का फ़ॉन्ट</translation>
+        </message>
+        <message>
+            <source>Text size</source>
+            <translation>टेक्स्ट आकार</translation>
+        </message>
+        <message>
+            <source>Makes text larger across every app</source>
+            <translation>हर ऐप में टेक्स्ट बड़ा करता है</translation>
+        </message>
+        <message>
+            <source>Reset to Wild OS default</source>
+            <translation>Wild OS डिफ़ॉल्ट पर रीसेट करें</translation>
+        </message>
+        <message>
+            <source>Go back to %1, the font Wild OS is designed in</source>
+            <translation>%1 पर वापस जाएँ, वह फ़ॉन्ट जिसमें Wild OS डिज़ाइन किया गया है</translation>
+        </message>
+        <message>
+            <source>Reset</source>
+            <translation>रीसेट करें</translation>
         </message>
     </context>
     <context>
@@ -12362,10 +12436,6 @@
             <translation>फ़ॉन्ट</translation>
         </message>
         <message>
-            <source>Install and remove fonts</source>
-            <translation>फ़ॉन्ट इंस्टॉल और हटाएँ</translation>
-        </message>
-        <message>
             <source>Apps</source>
             <translation>ऐप्स</translation>
         </message>
@@ -12733,6 +12803,10 @@
             <source>What is using space on each drive</source>
             <translation>हर ड्राइव पर कौन जगह ले रहा है</translation>
         </message>
+        <message>
+            <source>The font for every app, install and remove fonts</source>
+            <translation>हर ऐप का फ़ॉन्ट, फ़ॉन्ट इंस्टॉल करें और हटाएँ</translation>
+        </message>
     </context>
     <context>
         <name>PairDialog</name>
@@ -13054,6 +13128,14 @@
         <message>
             <source>Show or hide This computer, your files and the Recycle Bin</source>
             <translation>यह PC, आपकी फ़ाइलें और रीसायकल बिन दिखाएँ या छिपाएँ</translation>
+        </message>
+        <message>
+            <source>Font</source>
+            <translation>फ़ॉन्ट</translation>
+        </message>
+        <message>
+            <source>The font for menus, windows and text in every app</source>
+            <translation>हर ऐप में मेनू, विंडो और टेक्स्ट का फ़ॉन्ट</translation>
         </message>
     </context>
     <context>

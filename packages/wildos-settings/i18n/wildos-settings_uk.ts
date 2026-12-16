@@ -5783,6 +5783,52 @@
         </message>
     </context>
     <context>
+        <name>FontButton</name>
+        <message>
+            <source>Font, %1</source>
+            <translation>Шрифт, %1</translation>
+        </message>
+    </context>
+    <context>
+        <name>FontPickerDialog</name>
+        <message>
+            <source>Choose a font</source>
+            <translation>Виберіть шрифт</translation>
+        </message>
+        <message>
+            <source>Search fonts</source>
+            <translation>Пошук шрифтів</translation>
+        </message>
+        <message>
+            <source>Fonts</source>
+            <translation>Шрифти</translation>
+        </message>
+        <message>
+            <source>Wild OS default</source>
+            <translation>Типовий у Wild OS</translation>
+        </message>
+        <message>
+            <source>Looking for fonts</source>
+            <translation>Пошук шрифтів</translation>
+        </message>
+        <message>
+            <source>No fonts match</source>
+            <translation>Немає відповідних шрифтів</translation>
+        </message>
+        <message>
+            <source>Apply</source>
+            <translation>Застосувати</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Скасувати</translation>
+        </message>
+        <message>
+            <source>Menus, windows and text in Wild OS and your other apps use this font. Text size stays as it is.</source>
+            <translation>Цей шрифт використовують меню, вікна й текст у Wild OS та інших ваших застосунках. Розмір тексту не змінюється.</translation>
+        </message>
+    </context>
+    <context>
         <name>Fonts</name>
         <message>
             <source>No fonts were installed</source>
@@ -5922,6 +5968,34 @@
         <message>
             <source>Keep it</source>
             <translation>Залишити</translation>
+        </message>
+        <message>
+            <source>Font</source>
+            <translation>Шрифт</translation>
+        </message>
+        <message>
+            <source>The font for menus, windows and text in every app</source>
+            <translation>Шрифт меню, вікон і тексту в усіх застосунках</translation>
+        </message>
+        <message>
+            <source>Text size</source>
+            <translation>Розмір тексту</translation>
+        </message>
+        <message>
+            <source>Makes text larger across every app</source>
+            <translation>Збільшує текст в усіх програмах</translation>
+        </message>
+        <message>
+            <source>Reset to Wild OS default</source>
+            <translation>Повернути типовий шрифт Wild OS</translation>
+        </message>
+        <message>
+            <source>Go back to %1, the font Wild OS is designed in</source>
+            <translation>Повернутися до %1, шрифту, у якому створено Wild OS</translation>
+        </message>
+        <message>
+            <source>Reset</source>
+            <translation>Скинути</translation>
         </message>
     </context>
     <context>
@@ -12370,10 +12444,6 @@
             <translation>Шрифти</translation>
         </message>
         <message>
-            <source>Install and remove fonts</source>
-            <translation>Установлення й вилучення шрифтів</translation>
-        </message>
-        <message>
             <source>Apps</source>
             <translation>Програми</translation>
         </message>
@@ -12741,6 +12811,10 @@
             <source>What is using space on each drive</source>
             <translation>Що займає місце на кожному диску</translation>
         </message>
+        <message>
+            <source>The font for every app, install and remove fonts</source>
+            <translation>Шрифт для всіх застосунків, установлення й видалення шрифтів</translation>
+        </message>
     </context>
     <context>
         <name>PairDialog</name>
@@ -13062,6 +13136,14 @@
         <message>
             <source>Show or hide This computer, your files and the Recycle Bin</source>
             <translation>Показати або приховати «Цей комп'ютер», ваші файли й «Кошик»</translation>
+        </message>
+        <message>
+            <source>Font</source>
+            <translation>Шрифт</translation>
+        </message>
+        <message>
+            <source>The font for menus, windows and text in every app</source>
+            <translation>Шрифт меню, вікон і тексту в усіх застосунках</translation>
         </message>
     </context>
     <context>

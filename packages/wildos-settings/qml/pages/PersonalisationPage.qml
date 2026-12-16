@@ -275,6 +275,16 @@ PageScroll {
                 }
 
                 UI.SettingRow {
+                    title: qsTr("Font")
+                    description: qsTr("The font for menus, windows and text in every app")
+
+                    FontButton {
+                        anchors.verticalCenter: parent.verticalCenter
+                        onClicked: fontPicker.start()
+                    }
+                }
+
+                UI.SettingRow {
                     title: qsTr("Text size")
                     description: qsTr("Makes text larger across every app")
 
@@ -328,5 +338,9 @@ PageScroll {
         onAccepted: System.setSlideshow(true, selectedFolder.toString())
         // No folder, no slideshow: the switch goes back to off.
         onRejected: slideshowToggle.checked = Qt.binding(() => System.slideshow)
+    }
+
+    FontPickerDialog {
+        id: fontPicker
     }
 }

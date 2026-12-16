@@ -5780,6 +5780,52 @@
         </message>
     </context>
     <context>
+        <name>FontButton</name>
+        <message>
+            <source>Font, %1</source>
+            <translation>ఫాంట్, %1</translation>
+        </message>
+    </context>
+    <context>
+        <name>FontPickerDialog</name>
+        <message>
+            <source>Choose a font</source>
+            <translation>ఫాంట్‌ను ఎంచుకోండి</translation>
+        </message>
+        <message>
+            <source>Search fonts</source>
+            <translation>ఫాంట్‌లను శోధించు</translation>
+        </message>
+        <message>
+            <source>Fonts</source>
+            <translation>ఫాంట్‌లు</translation>
+        </message>
+        <message>
+            <source>Wild OS default</source>
+            <translation>Wild OS డిఫాల్ట్</translation>
+        </message>
+        <message>
+            <source>Looking for fonts</source>
+            <translation>ఫాంట్‌ల కోసం చూస్తోంది</translation>
+        </message>
+        <message>
+            <source>No fonts match</source>
+            <translation>ఏ ఫాంట్‌లూ సరిపోలలేదు</translation>
+        </message>
+        <message>
+            <source>Apply</source>
+            <translation>వర్తింపజేయి</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>రద్దు చేయి</translation>
+        </message>
+        <message>
+            <source>Menus, windows and text in Wild OS and your other apps use this font. Text size stays as it is.</source>
+            <translation>Wild OS మరియు మీ ఇతర యాప్‌లలోని మెనూలు, విండోలు, టెక్స్ట్ ఈ ఫాంట్‌ను ఉపయోగిస్తాయి. టెక్స్ట్ పరిమాణం మారదు.</translation>
+        </message>
+    </context>
+    <context>
         <name>Fonts</name>
         <message>
             <source>No fonts were installed</source>
@@ -5919,6 +5965,34 @@
         <message>
             <source>Keep it</source>
             <translation>ఉంచు</translation>
+        </message>
+        <message>
+            <source>Font</source>
+            <translation>ఫాంట్</translation>
+        </message>
+        <message>
+            <source>The font for menus, windows and text in every app</source>
+            <translation>ప్రతి యాప్‌లోని మెనూలు, విండోలు, టెక్స్ట్ కోసం ఫాంట్</translation>
+        </message>
+        <message>
+            <source>Text size</source>
+            <translation>వచన పరిమాణం</translation>
+        </message>
+        <message>
+            <source>Makes text larger across every app</source>
+            <translation>ప్రతి యాప్‌లో వచనాన్ని పెద్దదిగా చేస్తుంది</translation>
+        </message>
+        <message>
+            <source>Reset to Wild OS default</source>
+            <translation>Wild OS డిఫాల్ట్‌కు రీసెట్ చేయి</translation>
+        </message>
+        <message>
+            <source>Go back to %1, the font Wild OS is designed in</source>
+            <translation>Wild OS రూపొందించిన ఫాంట్ అయిన %1 కి తిరిగి వెళ్లు</translation>
+        </message>
+        <message>
+            <source>Reset</source>
+            <translation>రీసెట్ చేయి</translation>
         </message>
     </context>
     <context>
@@ -12362,10 +12436,6 @@
             <translation>ఫాంట్‌లు</translation>
         </message>
         <message>
-            <source>Install and remove fonts</source>
-            <translation>ఫాంట్‌లను ఇన్‌స్టాల్ చేయండి మరియు తీసివేయండి</translation>
-        </message>
-        <message>
             <source>Apps</source>
             <translation>యాప్‌లు</translation>
         </message>
@@ -12733,6 +12803,10 @@
             <source>What is using space on each drive</source>
             <translation>ప్రతి డ్రైవ్‌లో స్థలాన్ని ఏది ఉపయోగిస్తోంది</translation>
         </message>
+        <message>
+            <source>The font for every app, install and remove fonts</source>
+            <translation>ప్రతి యాప్ కోసం ఫాంట్, ఫాంట్‌లను ఇన్‌స్టాల్ చేయడం, తీసివేయడం</translation>
+        </message>
     </context>
     <context>
         <name>PairDialog</name>
@@ -13054,6 +13128,14 @@
         <message>
             <source>Show or hide This computer, your files and the Recycle Bin</source>
             <translation>ఈ కంప్యూటర్, మీ ఫైల్‌లు మరియు రీసైకిల్ బిన్ను చూపించు లేదా దాచు</translation>
+        </message>
+        <message>
+            <source>Font</source>
+            <translation>ఫాంట్</translation>
+        </message>
+        <message>
+            <source>The font for menus, windows and text in every app</source>
+            <translation>ప్రతి యాప్‌లోని మెనూలు, విండోలు, టెక్స్ట్ కోసం ఫాంట్</translation>
         </message>
     </context>
     <context>

@@ -7,6 +7,8 @@
 #include <QVariantList>
 #include <QVariantMap>
 
+#include <functional>
+
 #include <KConfigWatcher>
 
 // Everything the Wild OS pages read about the computer, and the small set of
@@ -94,6 +96,10 @@ class System : public QObject
     Q_PROPERTY(QString slideshowFolder READ slideshowFolder NOTIFY wallpaperChanged)
     Q_PROPERTY(bool transparency READ transparency NOTIFY transparencyChanged)
     Q_PROPERTY(int textScale READ textScale NOTIFY textScaleChanged)
+    // The family of the system font, Albert Sans unless chosen in
+    // Personalisation > Fonts.
+    Q_PROPERTY(QString fontFamily READ fontFamily NOTIFY textScaleChanged)
+    Q_PROPERTY(QString defaultFontFamily READ defaultFontFamily CONSTANT)
     Q_PROPERTY(QVariantMap updatePolicy READ updatePolicy NOTIFY updatePolicyChanged)
     // standard, strict or maximum (Privacy and security), and whether a
     // change is being applied.
@@ -185,6 +191,8 @@ public:
     QString slideshowFolder() const { return m_slideshowFolder; }
     bool transparency() const;
     int textScale() const { return m_textScale; }
+    QString fontFamily() const { return m_fontFamily; }
+    QString defaultFontFamily() const;
     QVariantMap updatePolicy() const { return m_updatePolicy; }
     QString protectionLevel() const { return m_protectionLevel; }
     bool protectionBusy() const { return m_protectionBusy; }
@@ -269,6 +277,7 @@ public:
     Q_INVOKABLE void setSlideshow(bool on, const QString &folder = {});
     Q_INVOKABLE void setTransparency(bool on);
     Q_INVOKABLE void setTextScale(int percent);
+    Q_INVOKABLE void setFontFamily(const QString &family);
     Q_INVOKABLE void setUsbProtection(bool on);
     Q_INVOKABLE bool canRestartToFirmware() const;
     Q_INVOKABLE void restartToFirmware();
@@ -341,6 +350,7 @@ private:
     void readLockWallpaper();
     void readTaskbar();
     void readTextScale();
+    void writeFonts(const std::function<void(QStringList &fields, const QString &key, double base)> &change);
     void readTaskbarLayout();
     void reconfigureKWin();
     void applySnapEffect(bool layouts, bool assist);
@@ -377,6 +387,7 @@ private:
     bool m_slideshow = false;
     QString m_slideshowFolder;
     int m_textScale = 100;
+    QString m_fontFamily;
     QVariantMap m_updatePolicy;
     QString m_protectionLevel;
     bool m_protectionBusy = false;

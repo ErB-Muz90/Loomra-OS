@@ -5780,6 +5780,52 @@
         </message>
     </context>
     <context>
+        <name>FontButton</name>
+        <message>
+            <source>Font, %1</source>
+            <translation>Шрифт, %1</translation>
+        </message>
+    </context>
+    <context>
+        <name>FontPickerDialog</name>
+        <message>
+            <source>Choose a font</source>
+            <translation>Изберете шрифт</translation>
+        </message>
+        <message>
+            <source>Search fonts</source>
+            <translation>Търсене на шрифтове</translation>
+        </message>
+        <message>
+            <source>Fonts</source>
+            <translation>Шрифтове</translation>
+        </message>
+        <message>
+            <source>Wild OS default</source>
+            <translation>По подразбиране в Wild OS</translation>
+        </message>
+        <message>
+            <source>Looking for fonts</source>
+            <translation>Търсене на шрифтове</translation>
+        </message>
+        <message>
+            <source>No fonts match</source>
+            <translation>Няма съвпадащи шрифтове</translation>
+        </message>
+        <message>
+            <source>Apply</source>
+            <translation>Прилагане</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Отказ</translation>
+        </message>
+        <message>
+            <source>Menus, windows and text in Wild OS and your other apps use this font. Text size stays as it is.</source>
+            <translation>Менютата, прозорците и текстът в Wild OS и другите ви приложения използват този шрифт. Размерът на текста остава същият.</translation>
+        </message>
+    </context>
+    <context>
         <name>Fonts</name>
         <message>
             <source>No fonts were installed</source>
@@ -5919,6 +5965,34 @@
         <message>
             <source>Keep it</source>
             <translation>Запазване</translation>
+        </message>
+        <message>
+            <source>Font</source>
+            <translation>Шрифт</translation>
+        </message>
+        <message>
+            <source>The font for menus, windows and text in every app</source>
+            <translation>Шрифтът на менютата, прозорците и текста във всички приложения</translation>
+        </message>
+        <message>
+            <source>Text size</source>
+            <translation>Размер на текста</translation>
+        </message>
+        <message>
+            <source>Makes text larger across every app</source>
+            <translation>Прави текста по-голям във всяко приложение</translation>
+        </message>
+        <message>
+            <source>Reset to Wild OS default</source>
+            <translation>Връщане към шрифта по подразбиране на Wild OS</translation>
+        </message>
+        <message>
+            <source>Go back to %1, the font Wild OS is designed in</source>
+            <translation>Връщане към %1, шрифта, с който е проектирана Wild OS</translation>
+        </message>
+        <message>
+            <source>Reset</source>
+            <translation>Нулиране</translation>
         </message>
     </context>
     <context>
@@ -12362,10 +12436,6 @@
             <translation>Шрифтове</translation>
         </message>
         <message>
-            <source>Install and remove fonts</source>
-            <translation>Инсталиране и премахване на шрифтове</translation>
-        </message>
-        <message>
             <source>Apps</source>
             <translation>Приложения</translation>
         </message>
@@ -12733,6 +12803,10 @@
             <source>What is using space on each drive</source>
             <translation>Какво заема място на всяко устройство</translation>
         </message>
+        <message>
+            <source>The font for every app, install and remove fonts</source>
+            <translation>Шрифтът за всички приложения, инсталиране и премахване на шрифтове</translation>
+        </message>
     </context>
     <context>
         <name>PairDialog</name>
@@ -13054,6 +13128,14 @@
         <message>
             <source>Show or hide This computer, your files and the Recycle Bin</source>
             <translation>Показване или скриване на Този компютър, вашите файлове и Кошче</translation>
+        </message>
+        <message>
+            <source>Font</source>
+            <translation>Шрифт</translation>
+        </message>
+        <message>
+            <source>The font for menus, windows and text in every app</source>
+            <translation>Шрифтът на менютата, прозорците и текста във всички приложения</translation>
         </message>
     </context>
     <context>

@@ -5780,6 +5780,52 @@
         </message>
     </context>
     <context>
+        <name>FontButton</name>
+        <message>
+            <source>Font, %1</source>
+            <translation>எழுத்துரு, %1</translation>
+        </message>
+    </context>
+    <context>
+        <name>FontPickerDialog</name>
+        <message>
+            <source>Choose a font</source>
+            <translation>எழுத்துருவைத் தேர்வுசெய்யவும்</translation>
+        </message>
+        <message>
+            <source>Search fonts</source>
+            <translation>எழுத்துருக்களைத் தேடு</translation>
+        </message>
+        <message>
+            <source>Fonts</source>
+            <translation>எழுத்துருக்கள்</translation>
+        </message>
+        <message>
+            <source>Wild OS default</source>
+            <translation>Wild OS இயல்புநிலை</translation>
+        </message>
+        <message>
+            <source>Looking for fonts</source>
+            <translation>எழுத்துருக்களைத் தேடுகிறது</translation>
+        </message>
+        <message>
+            <source>No fonts match</source>
+            <translation>பொருந்தும் எழுத்துருக்கள் இல்லை</translation>
+        </message>
+        <message>
+            <source>Apply</source>
+            <translation>பயன்படுத்து</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>ரத்துசெய்</translation>
+        </message>
+        <message>
+            <source>Menus, windows and text in Wild OS and your other apps use this font. Text size stays as it is.</source>
+            <translation>Wild OS மற்றும் உங்கள் பிற ஆப்களில் உள்ள மெனுக்கள், சாளரங்கள், உரை இந்த எழுத்துருவைப் பயன்படுத்தும். உரையின் அளவு மாறாது.</translation>
+        </message>
+    </context>
+    <context>
         <name>Fonts</name>
         <message>
             <source>No fonts were installed</source>
@@ -5919,6 +5965,34 @@
         <message>
             <source>Keep it</source>
             <translation>வைத்திரு</translation>
+        </message>
+        <message>
+            <source>Font</source>
+            <translation>எழுத்துரு</translation>
+        </message>
+        <message>
+            <source>The font for menus, windows and text in every app</source>
+            <translation>ஒவ்வொரு ஆப்பிலும் மெனுக்கள், சாளரங்கள், உரைக்கான எழுத்துரு</translation>
+        </message>
+        <message>
+            <source>Text size</source>
+            <translation>உரை அளவு</translation>
+        </message>
+        <message>
+            <source>Makes text larger across every app</source>
+            <translation>ஒவ்வொரு பயன்பாட்டிலும் உரையைப் பெரிதாக்கும்</translation>
+        </message>
+        <message>
+            <source>Reset to Wild OS default</source>
+            <translation>Wild OS இயல்புநிலைக்கு மீட்டமை</translation>
+        </message>
+        <message>
+            <source>Go back to %1, the font Wild OS is designed in</source>
+            <translation>Wild OS வடிவமைக்கப்பட்ட எழுத்துருவான %1 க்குத் திரும்பு</translation>
+        </message>
+        <message>
+            <source>Reset</source>
+            <translation>மீட்டமை</translation>
         </message>
     </context>
     <context>
@@ -12362,10 +12436,6 @@
             <translation>எழுத்துருக்கள்</translation>
         </message>
         <message>
-            <source>Install and remove fonts</source>
-            <translation>எழுத்துருக்களை நிறுவி நீக்கு</translation>
-        </message>
-        <message>
             <source>Apps</source>
             <translation>பயன்பாடுகள்</translation>
         </message>
@@ -12733,6 +12803,10 @@
             <source>What is using space on each drive</source>
             <translation>ஒவ்வொரு இயக்ககத்திலும் இடத்தைப் பயன்படுத்துவது எது</translation>
         </message>
+        <message>
+            <source>The font for every app, install and remove fonts</source>
+            <translation>ஒவ்வொரு ஆப்புக்குமான எழுத்துரு, எழுத்துருக்களை நிறுவுதல், அகற்றுதல்</translation>
+        </message>
     </context>
     <context>
         <name>PairDialog</name>
@@ -13054,6 +13128,14 @@
         <message>
             <source>Show or hide This computer, your files and the Recycle Bin</source>
             <translation>இந்தக் கணினி, உங்கள் கோப்புகள் மற்றும் மறுசுழற்சி தொட்டி ஆகியவற்றைக் காட்டு அல்லது மறை</translation>
+        </message>
+        <message>
+            <source>Font</source>
+            <translation>எழுத்துரு</translation>
+        </message>
+        <message>
+            <source>The font for menus, windows and text in every app</source>
+            <translation>ஒவ்வொரு ஆப்பிலும் மெனுக்கள், சாளரங்கள், உரைக்கான எழுத்துரு</translation>
         </message>
     </context>
     <context>

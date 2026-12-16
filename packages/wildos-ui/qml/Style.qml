@@ -43,28 +43,35 @@ QtObject {
     }
 
     // Text size contract: Settings > Personalisation > Text size sets the
-    // system font, Albert Sans 10 pt by default, and Theme follows it live. Every
-    // font pixel size is the design size times this, so text grows with the
+    // system font, 10 pt by default, and Theme follows it live. Every font
+    // pixel size is the design size times this, so text grows with the
     // setting while spacing and icons stay at design size.
     readonly property real textScale: Math.max(0.75, Theme.fontPointSize / 10)
     function px(size) {
         return Math.round(size * textScale);
     }
 
-    readonly property string fontFamily: "Albert Sans"
+    // The system font's family, Albert Sans unless another was chosen in
+    // Settings > Personalisation > Fonts; every Label and field follows it
+    // live.
+    readonly property string fontFamily: Theme.fontFamily
+    readonly property bool albertSans: fontFamily === "Albert Sans"
     // Albert Sans at a given weight looks heavier than the General Sans the
     // design is drawn in, so every weight above Regular sits one notch
     // lighter. The in-between values need the variable font, which Wild OS
-    // ships; use these rather than Qt's Font enums.
+    // ships; use these rather than Qt's Font enums. Another font gets the
+    // standard weights, since 480 and 550 fall between a static font's
+    // Regular and Bold and Qt could round them either way.
     readonly property int weightLight: 300
     readonly property int weightRegular: 400
-    readonly property int weightMedium: 480
-    readonly property int weightSemiBold: 550
-    readonly property int weightBold: 600
+    readonly property int weightMedium: albertSans ? 480 : 500
+    readonly property int weightSemiBold: albertSans ? 550 : 600
+    readonly property int weightBold: albertSans ? 600 : 700
     // Albert Sans is set a touch wider than General Sans; every text in
-    // Style.fontFamily takes this letter spacing at its pixel size.
+    // Style.fontFamily takes this letter spacing at its pixel size. Other
+    // fonts keep the spacing their designer gave them.
     function tracking(pixelSize) {
-        return -0.006 * pixelSize;
+        return albertSans ? -0.006 * pixelSize : 0;
     }
     readonly property int fontClockLock: px(136)
     readonly property int fontDialogLarge: px(22)

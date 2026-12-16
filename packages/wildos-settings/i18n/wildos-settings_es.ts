@@ -5780,6 +5780,52 @@
         </message>
     </context>
     <context>
+        <name>FontButton</name>
+        <message>
+            <source>Font, %1</source>
+            <translation>Fuente, %1</translation>
+        </message>
+    </context>
+    <context>
+        <name>FontPickerDialog</name>
+        <message>
+            <source>Choose a font</source>
+            <translation>Elegir una fuente</translation>
+        </message>
+        <message>
+            <source>Search fonts</source>
+            <translation>Buscar fuentes</translation>
+        </message>
+        <message>
+            <source>Fonts</source>
+            <translation>Fuentes</translation>
+        </message>
+        <message>
+            <source>Wild OS default</source>
+            <translation>Predeterminada de Wild OS</translation>
+        </message>
+        <message>
+            <source>Looking for fonts</source>
+            <translation>Buscando fuentes</translation>
+        </message>
+        <message>
+            <source>No fonts match</source>
+            <translation>No hay fuentes que coincidan</translation>
+        </message>
+        <message>
+            <source>Apply</source>
+            <translation>Aplicar</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Cancelar</translation>
+        </message>
+        <message>
+            <source>Menus, windows and text in Wild OS and your other apps use this font. Text size stays as it is.</source>
+            <translation>Los menús, las ventanas y el texto de Wild OS y de tus otras aplicaciones usan esta fuente. El tamaño del texto no cambia.</translation>
+        </message>
+    </context>
+    <context>
         <name>Fonts</name>
         <message>
             <source>No fonts were installed</source>
@@ -5919,6 +5965,34 @@
         <message>
             <source>Keep it</source>
             <translation>Conservar</translation>
+        </message>
+        <message>
+            <source>Font</source>
+            <translation>Fuente</translation>
+        </message>
+        <message>
+            <source>The font for menus, windows and text in every app</source>
+            <translation>La fuente de los menús, las ventanas y el texto en todas las aplicaciones</translation>
+        </message>
+        <message>
+            <source>Text size</source>
+            <translation>Tamaño del texto</translation>
+        </message>
+        <message>
+            <source>Makes text larger across every app</source>
+            <translation>Agranda el texto en todas las aplicaciones</translation>
+        </message>
+        <message>
+            <source>Reset to Wild OS default</source>
+            <translation>Restablecer la predeterminada de Wild OS</translation>
+        </message>
+        <message>
+            <source>Go back to %1, the font Wild OS is designed in</source>
+            <translation>Volver a %1, la fuente con la que se diseñó Wild OS</translation>
+        </message>
+        <message>
+            <source>Reset</source>
+            <translation>Restablecer</translation>
         </message>
     </context>
     <context>
@@ -12362,10 +12436,6 @@
             <translation>Fuentes</translation>
         </message>
         <message>
-            <source>Install and remove fonts</source>
-            <translation>Instala y quita fuentes</translation>
-        </message>
-        <message>
             <source>Apps</source>
             <translation>Aplicaciones</translation>
         </message>
@@ -12733,6 +12803,10 @@
             <source>What is using space on each drive</source>
             <translation>Qué ocupa espacio en cada unidad</translation>
         </message>
+        <message>
+            <source>The font for every app, install and remove fonts</source>
+            <translation>La fuente de todas las aplicaciones, instalar y quitar fuentes</translation>
+        </message>
     </context>
     <context>
         <name>PairDialog</name>
@@ -13054,6 +13128,14 @@
         <message>
             <source>Show or hide This computer, your files and the Recycle Bin</source>
             <translation>Muestra u oculta Este equipo, tus archivos y la Papelera de reciclaje</translation>
+        </message>
+        <message>
+            <source>Font</source>
+            <translation>Fuente</translation>
+        </message>
+        <message>
+            <source>The font for menus, windows and text in every app</source>
+            <translation>La fuente de los menús, las ventanas y el texto en todas las aplicaciones</translation>
         </message>
     </context>
     <context>

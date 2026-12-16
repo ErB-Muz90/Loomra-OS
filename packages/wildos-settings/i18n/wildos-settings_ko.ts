@@ -5777,6 +5777,52 @@
         </message>
     </context>
     <context>
+        <name>FontButton</name>
+        <message>
+            <source>Font, %1</source>
+            <translation>글꼴, %1</translation>
+        </message>
+    </context>
+    <context>
+        <name>FontPickerDialog</name>
+        <message>
+            <source>Choose a font</source>
+            <translation>글꼴 선택</translation>
+        </message>
+        <message>
+            <source>Search fonts</source>
+            <translation>글꼴 검색</translation>
+        </message>
+        <message>
+            <source>Fonts</source>
+            <translation>글꼴</translation>
+        </message>
+        <message>
+            <source>Wild OS default</source>
+            <translation>Wild OS 기본값</translation>
+        </message>
+        <message>
+            <source>Looking for fonts</source>
+            <translation>글꼴을 찾는 중</translation>
+        </message>
+        <message>
+            <source>No fonts match</source>
+            <translation>일치하는 글꼴이 없습니다</translation>
+        </message>
+        <message>
+            <source>Apply</source>
+            <translation>적용</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>취소</translation>
+        </message>
+        <message>
+            <source>Menus, windows and text in Wild OS and your other apps use this font. Text size stays as it is.</source>
+            <translation>Wild OS와 다른 앱의 메뉴, 창, 텍스트가 이 글꼴을 사용합니다. 텍스트 크기는 그대로 유지됩니다.</translation>
+        </message>
+    </context>
+    <context>
         <name>Fonts</name>
         <message>
             <source>No fonts were installed</source>
@@ -5916,6 +5962,34 @@
         <message>
             <source>Keep it</source>
             <translation>유지</translation>
+        </message>
+        <message>
+            <source>Font</source>
+            <translation>글꼴</translation>
+        </message>
+        <message>
+            <source>The font for menus, windows and text in every app</source>
+            <translation>모든 앱의 메뉴, 창, 텍스트에 쓰이는 글꼴</translation>
+        </message>
+        <message>
+            <source>Text size</source>
+            <translation>텍스트 크기</translation>
+        </message>
+        <message>
+            <source>Makes text larger across every app</source>
+            <translation>모든 앱에서 텍스트를 크게 합니다</translation>
+        </message>
+        <message>
+            <source>Reset to Wild OS default</source>
+            <translation>Wild OS 기본값으로 초기화</translation>
+        </message>
+        <message>
+            <source>Go back to %1, the font Wild OS is designed in</source>
+            <translation>Wild OS가 디자인된 글꼴인 %1(으)로 돌아갑니다</translation>
+        </message>
+        <message>
+            <source>Reset</source>
+            <translation>초기화</translation>
         </message>
     </context>
     <context>
@@ -12354,10 +12428,6 @@
             <translation>글꼴</translation>
         </message>
         <message>
-            <source>Install and remove fonts</source>
-            <translation>글꼴 설치 및 제거</translation>
-        </message>
-        <message>
             <source>Apps</source>
             <translation>앱</translation>
         </message>
@@ -12725,6 +12795,10 @@
             <source>What is using space on each drive</source>
             <translation>각 드라이브에서 공간을 사용하는 항목</translation>
         </message>
+        <message>
+            <source>The font for every app, install and remove fonts</source>
+            <translation>모든 앱의 글꼴, 글꼴 설치 및 제거</translation>
+        </message>
     </context>
     <context>
         <name>PairDialog</name>
@@ -13046,6 +13120,14 @@
         <message>
             <source>Show or hide This computer, your files and the Recycle Bin</source>
             <translation>내 PC, 내 파일, 휴지통 표시 또는 숨기기</translation>
+        </message>
+        <message>
+            <source>Font</source>
+            <translation>글꼴</translation>
+        </message>
+        <message>
+            <source>The font for menus, windows and text in every app</source>
+            <translation>모든 앱의 메뉴, 창, 텍스트에 쓰이는 글꼴</translation>
         </message>
     </context>
     <context>

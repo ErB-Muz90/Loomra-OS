@@ -5780,6 +5780,52 @@
         </message>
     </context>
     <context>
+        <name>FontButton</name>
+        <message>
+            <source>Font, %1</source>
+            <translation>ফন্ট, %1</translation>
+        </message>
+    </context>
+    <context>
+        <name>FontPickerDialog</name>
+        <message>
+            <source>Choose a font</source>
+            <translation>একটি ফন্ট বেছে নিন</translation>
+        </message>
+        <message>
+            <source>Search fonts</source>
+            <translation>ফন্ট অনুসন্ধান করুন</translation>
+        </message>
+        <message>
+            <source>Fonts</source>
+            <translation>ফন্ট</translation>
+        </message>
+        <message>
+            <source>Wild OS default</source>
+            <translation>Wild OS-এর ডিফল্ট</translation>
+        </message>
+        <message>
+            <source>Looking for fonts</source>
+            <translation>ফন্ট খোঁজা হচ্ছে</translation>
+        </message>
+        <message>
+            <source>No fonts match</source>
+            <translation>কোনো ফন্ট মেলেনি</translation>
+        </message>
+        <message>
+            <source>Apply</source>
+            <translation>প্রয়োগ করুন</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>বাতিল</translation>
+        </message>
+        <message>
+            <source>Menus, windows and text in Wild OS and your other apps use this font. Text size stays as it is.</source>
+            <translation>Wild OS ও আপনার অন্যান্য অ্যাপের মেনু, উইন্ডো ও লেখা এই ফন্ট ব্যবহার করে। লেখার আকার যেমন আছে তেমনই থাকে।</translation>
+        </message>
+    </context>
+    <context>
         <name>Fonts</name>
         <message>
             <source>No fonts were installed</source>
@@ -5919,6 +5965,34 @@
         <message>
             <source>Keep it</source>
             <translation>রেখে দিন</translation>
+        </message>
+        <message>
+            <source>Font</source>
+            <translation>ফন্ট</translation>
+        </message>
+        <message>
+            <source>The font for menus, windows and text in every app</source>
+            <translation>প্রতিটি অ্যাপের মেনু, উইন্ডো ও লেখার ফন্ট</translation>
+        </message>
+        <message>
+            <source>Text size</source>
+            <translation>লেখার আকার</translation>
+        </message>
+        <message>
+            <source>Makes text larger across every app</source>
+            <translation>প্রতিটি অ্যাপে লেখা বড় করে</translation>
+        </message>
+        <message>
+            <source>Reset to Wild OS default</source>
+            <translation>Wild OS-এর ডিফল্টে রিসেট করুন</translation>
+        </message>
+        <message>
+            <source>Go back to %1, the font Wild OS is designed in</source>
+            <translation>%1-এ ফিরে যান, যে ফন্টে Wild OS ডিজাইন করা হয়েছে</translation>
+        </message>
+        <message>
+            <source>Reset</source>
+            <translation>রিসেট</translation>
         </message>
     </context>
     <context>
@@ -12362,10 +12436,6 @@
             <translation>ফন্ট</translation>
         </message>
         <message>
-            <source>Install and remove fonts</source>
-            <translation>ফন্ট ইনস্টল ও সরান</translation>
-        </message>
-        <message>
             <source>Apps</source>
             <translation>অ্যাপ</translation>
         </message>
@@ -12733,6 +12803,10 @@
             <source>What is using space on each drive</source>
             <translation>প্রতিটি ড্রাইভে কী জায়গা নিচ্ছে</translation>
         </message>
+        <message>
+            <source>The font for every app, install and remove fonts</source>
+            <translation>প্রতিটি অ্যাপের ফন্ট, ফন্ট ইনস্টল ও সরানো</translation>
+        </message>
     </context>
     <context>
         <name>PairDialog</name>
@@ -13054,6 +13128,14 @@
         <message>
             <source>Show or hide This computer, your files and the Recycle Bin</source>
             <translation>এই কম্পিউটার, আপনার ফাইল এবং রিসাইকেল বিন দেখান বা লুকান</translation>
+        </message>
+        <message>
+            <source>Font</source>
+            <translation>ফন্ট</translation>
+        </message>
+        <message>
+            <source>The font for menus, windows and text in every app</source>
+            <translation>প্রতিটি অ্যাপের মেনু, উইন্ডো ও লেখার ফন্ট</translation>
         </message>
     </context>
     <context>

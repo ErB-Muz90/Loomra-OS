@@ -1,7 +1,8 @@
 import QtQuick
 
-// Text in Albert Sans at Fluent's body size, 14px, scaled with the system
-// text size. Set `size` to a design pixel size; it is scaled for you.
+// Text in the system font (Albert Sans unless changed in Settings) at
+// Fluent's body size, 14px, scaled with the system text size. Set `size`
+// to a design pixel size; it is scaled for you.
 //
 // A label that has to be cut short shows its whole text in a tooltip while
 // the pointer rests on it, as Windows does. The tooltip is only made once

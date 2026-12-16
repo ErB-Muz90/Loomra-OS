@@ -1,3 +1,14 @@
+wildos-settings (0.1.226) trixie; urgency=medium
+
+  * Choose the font Wild OS uses everywhere in Settings > Fonts: every text
+    font on the computer, each name shown in its own font, with a search.
+    Menus, windows, the taskbar, Start, Wild OS apps, KDE apps and GTK apps
+    change to it, and "Reset to Wild OS default" brings back Albert Sans.
+    Personalisation has the same choice beside Text size.
+  * The Fonts page has Text size too, and KDE's fonts module opens it.
+
+ -- Wild OS Developers <dev@wildos.io>  Wed, 16 Dec 2026 19:19:24 +0000
+
 wildos-settings (0.1.225) trixie; urgency=medium
 
   * Hot corners can start the screen saver, next to Lock and Turn screen

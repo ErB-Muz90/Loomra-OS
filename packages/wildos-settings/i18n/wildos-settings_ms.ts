@@ -5777,6 +5777,52 @@
         </message>
     </context>
     <context>
+        <name>FontButton</name>
+        <message>
+            <source>Font, %1</source>
+            <translation>Fon, %1</translation>
+        </message>
+    </context>
+    <context>
+        <name>FontPickerDialog</name>
+        <message>
+            <source>Choose a font</source>
+            <translation>Pilih fon</translation>
+        </message>
+        <message>
+            <source>Search fonts</source>
+            <translation>Cari fon</translation>
+        </message>
+        <message>
+            <source>Fonts</source>
+            <translation>Fon</translation>
+        </message>
+        <message>
+            <source>Wild OS default</source>
+            <translation>Lalai Wild OS</translation>
+        </message>
+        <message>
+            <source>Looking for fonts</source>
+            <translation>Mencari fon</translation>
+        </message>
+        <message>
+            <source>No fonts match</source>
+            <translation>Tiada fon yang sepadan</translation>
+        </message>
+        <message>
+            <source>Apply</source>
+            <translation>Guna</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Batal</translation>
+        </message>
+        <message>
+            <source>Menus, windows and text in Wild OS and your other apps use this font. Text size stays as it is.</source>
+            <translation>Menu, tetingkap dan teks dalam Wild OS dan apl anda yang lain menggunakan fon ini. Saiz teks kekal sama.</translation>
+        </message>
+    </context>
+    <context>
         <name>Fonts</name>
         <message>
             <source>No fonts were installed</source>
@@ -5916,6 +5962,34 @@
         <message>
             <source>Keep it</source>
             <translation>Kekalkan</translation>
+        </message>
+        <message>
+            <source>Font</source>
+            <translation>Fon</translation>
+        </message>
+        <message>
+            <source>The font for menus, windows and text in every app</source>
+            <translation>Fon untuk menu, tetingkap dan teks dalam setiap apl</translation>
+        </message>
+        <message>
+            <source>Text size</source>
+            <translation>Saiz teks</translation>
+        </message>
+        <message>
+            <source>Makes text larger across every app</source>
+            <translation>Menjadikan teks lebih besar merentasi setiap apl</translation>
+        </message>
+        <message>
+            <source>Reset to Wild OS default</source>
+            <translation>Tetapkan semula kepada lalai Wild OS</translation>
+        </message>
+        <message>
+            <source>Go back to %1, the font Wild OS is designed in</source>
+            <translation>Kembali kepada %1, fon yang digunakan dalam reka bentuk Wild OS</translation>
+        </message>
+        <message>
+            <source>Reset</source>
+            <translation>Tetapkan semula</translation>
         </message>
     </context>
     <context>
@@ -12354,10 +12428,6 @@
             <translation>Fon</translation>
         </message>
         <message>
-            <source>Install and remove fonts</source>
-            <translation>Pasang dan alih keluar fon</translation>
-        </message>
-        <message>
             <source>Apps</source>
             <translation>Apl</translation>
         </message>
@@ -12725,6 +12795,10 @@
             <source>What is using space on each drive</source>
             <translation>Apa yang menggunakan ruang pada setiap pemacu</translation>
         </message>
+        <message>
+            <source>The font for every app, install and remove fonts</source>
+            <translation>Fon untuk setiap apl, pasang dan alih keluar fon</translation>
+        </message>
     </context>
     <context>
         <name>PairDialog</name>
@@ -13046,6 +13120,14 @@
         <message>
             <source>Show or hide This computer, your files and the Recycle Bin</source>
             <translation>Tunjukkan atau sembunyikan Komputer ini, fail anda dan Tong Kitar Semula</translation>
+        </message>
+        <message>
+            <source>Font</source>
+            <translation>Fon</translation>
+        </message>
+        <message>
+            <source>The font for menus, windows and text in every app</source>
+            <translation>Fon untuk menu, tetingkap dan teks dalam setiap apl</translation>
         </message>
     </context>
     <context>

@@ -5783,6 +5783,52 @@
         </message>
     </context>
     <context>
+        <name>FontButton</name>
+        <message>
+            <source>Font, %1</source>
+            <translation>Šriftas, %1</translation>
+        </message>
+    </context>
+    <context>
+        <name>FontPickerDialog</name>
+        <message>
+            <source>Choose a font</source>
+            <translation>Pasirinkite šriftą</translation>
+        </message>
+        <message>
+            <source>Search fonts</source>
+            <translation>Ieškoti šriftų</translation>
+        </message>
+        <message>
+            <source>Fonts</source>
+            <translation>Šriftai</translation>
+        </message>
+        <message>
+            <source>Wild OS default</source>
+            <translation>Numatytasis Wild OS</translation>
+        </message>
+        <message>
+            <source>Looking for fonts</source>
+            <translation>Ieškoma šriftų</translation>
+        </message>
+        <message>
+            <source>No fonts match</source>
+            <translation>Šriftų neatitinka</translation>
+        </message>
+        <message>
+            <source>Apply</source>
+            <translation>Taikyti</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Atšaukti</translation>
+        </message>
+        <message>
+            <source>Menus, windows and text in Wild OS and your other apps use this font. Text size stays as it is.</source>
+            <translation>Šį šriftą naudoja meniu, langai ir tekstas Wild OS ir kitose jūsų programose. Teksto dydis nesikeičia.</translation>
+        </message>
+    </context>
+    <context>
         <name>Fonts</name>
         <message>
             <source>No fonts were installed</source>
@@ -5922,6 +5968,34 @@
         <message>
             <source>Keep it</source>
             <translation>Palikti</translation>
+        </message>
+        <message>
+            <source>Font</source>
+            <translation>Šriftas</translation>
+        </message>
+        <message>
+            <source>The font for menus, windows and text in every app</source>
+            <translation>Meniu, langų ir teksto šriftas visose programose</translation>
+        </message>
+        <message>
+            <source>Text size</source>
+            <translation>Teksto dydis</translation>
+        </message>
+        <message>
+            <source>Makes text larger across every app</source>
+            <translation>Padidina tekstą visose programose</translation>
+        </message>
+        <message>
+            <source>Reset to Wild OS default</source>
+            <translation>Atkurti numatytąjį Wild OS šriftą</translation>
+        </message>
+        <message>
+            <source>Go back to %1, the font Wild OS is designed in</source>
+            <translation>Grįžti prie %1, šrifto, kuriuo sukurta Wild OS</translation>
+        </message>
+        <message>
+            <source>Reset</source>
+            <translation>Atstatyti</translation>
         </message>
     </context>
     <context>
@@ -12370,10 +12444,6 @@
             <translation>Šriftai</translation>
         </message>
         <message>
-            <source>Install and remove fonts</source>
-            <translation>Diegti ir šalinti šriftus</translation>
-        </message>
-        <message>
             <source>Apps</source>
             <translation>Programos</translation>
         </message>
@@ -12741,6 +12811,10 @@
             <source>What is using space on each drive</source>
             <translation>Kas užima vietą kiekviename diske</translation>
         </message>
+        <message>
+            <source>The font for every app, install and remove fonts</source>
+            <translation>Visų programų šriftas, šriftų diegimas ir šalinimas</translation>
+        </message>
     </context>
     <context>
         <name>PairDialog</name>
@@ -13062,6 +13136,14 @@
         <message>
             <source>Show or hide This computer, your files and the Recycle Bin</source>
             <translation>Rodyti arba slėpti „Šis kompiuteris“, jūsų failus ir „Šiukšlinė“</translation>
+        </message>
+        <message>
+            <source>Font</source>
+            <translation>Šriftas</translation>
+        </message>
+        <message>
+            <source>The font for menus, windows and text in every app</source>
+            <translation>Meniu, langų ir teksto šriftas visose programose</translation>
         </message>
     </context>
     <context>

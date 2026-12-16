@@ -5777,6 +5777,52 @@
         </message>
     </context>
     <context>
+        <name>FontButton</name>
+        <message>
+            <source>Font, %1</source>
+            <translation>フォント、%1</translation>
+        </message>
+    </context>
+    <context>
+        <name>FontPickerDialog</name>
+        <message>
+            <source>Choose a font</source>
+            <translation>フォントの選択</translation>
+        </message>
+        <message>
+            <source>Search fonts</source>
+            <translation>フォントを検索</translation>
+        </message>
+        <message>
+            <source>Fonts</source>
+            <translation>フォント</translation>
+        </message>
+        <message>
+            <source>Wild OS default</source>
+            <translation>Wild OS の既定</translation>
+        </message>
+        <message>
+            <source>Looking for fonts</source>
+            <translation>フォントを探しています</translation>
+        </message>
+        <message>
+            <source>No fonts match</source>
+            <translation>一致するフォントはありません</translation>
+        </message>
+        <message>
+            <source>Apply</source>
+            <translation>適用</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>キャンセル</translation>
+        </message>
+        <message>
+            <source>Menus, windows and text in Wild OS and your other apps use this font. Text size stays as it is.</source>
+            <translation>Wild OS とほかのアプリのメニュー、ウィンドウ、テキストにこのフォントが使われます。文字のサイズは変わりません。</translation>
+        </message>
+    </context>
+    <context>
         <name>Fonts</name>
         <message>
             <source>No fonts were installed</source>
@@ -5916,6 +5962,34 @@
         <message>
             <source>Keep it</source>
             <translation>保持する</translation>
+        </message>
+        <message>
+            <source>Font</source>
+            <translation>フォント</translation>
+        </message>
+        <message>
+            <source>The font for menus, windows and text in every app</source>
+            <translation>すべてのアプリのメニュー、ウィンドウ、テキストのフォント</translation>
+        </message>
+        <message>
+            <source>Text size</source>
+            <translation>テキストのサイズ</translation>
+        </message>
+        <message>
+            <source>Makes text larger across every app</source>
+            <translation>すべてのアプリで文字を大きくします</translation>
+        </message>
+        <message>
+            <source>Reset to Wild OS default</source>
+            <translation>Wild OS の既定に戻す</translation>
+        </message>
+        <message>
+            <source>Go back to %1, the font Wild OS is designed in</source>
+            <translation>Wild OS のデザインに使われているフォント %1 に戻します</translation>
+        </message>
+        <message>
+            <source>Reset</source>
+            <translation>リセット</translation>
         </message>
     </context>
     <context>
@@ -12354,10 +12428,6 @@
             <translation>フォント</translation>
         </message>
         <message>
-            <source>Install and remove fonts</source>
-            <translation>フォントのインストールと削除</translation>
-        </message>
-        <message>
             <source>Apps</source>
             <translation>アプリ</translation>
         </message>
@@ -12725,6 +12795,10 @@
             <source>What is using space on each drive</source>
             <translation>各ドライブで領域を使用しているもの</translation>
         </message>
+        <message>
+            <source>The font for every app, install and remove fonts</source>
+            <translation>すべてのアプリのフォント、フォントのインストールと削除</translation>
+        </message>
     </context>
     <context>
         <name>PairDialog</name>
@@ -13046,6 +13120,14 @@
         <message>
             <source>Show or hide This computer, your files and the Recycle Bin</source>
             <translation>PC、あなたのファイル、ごみ箱の表示/非表示</translation>
+        </message>
+        <message>
+            <source>Font</source>
+            <translation>フォント</translation>
+        </message>
+        <message>
+            <source>The font for menus, windows and text in every app</source>
+            <translation>すべてのアプリのメニュー、ウィンドウ、テキストのフォント</translation>
         </message>
     </context>
     <context>

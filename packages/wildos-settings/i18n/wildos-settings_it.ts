@@ -5780,6 +5780,52 @@
         </message>
     </context>
     <context>
+        <name>FontButton</name>
+        <message>
+            <source>Font, %1</source>
+            <translation>Tipo di carattere, %1</translation>
+        </message>
+    </context>
+    <context>
+        <name>FontPickerDialog</name>
+        <message>
+            <source>Choose a font</source>
+            <translation>Scegli un tipo di carattere</translation>
+        </message>
+        <message>
+            <source>Search fonts</source>
+            <translation>Cerca tipi di carattere</translation>
+        </message>
+        <message>
+            <source>Fonts</source>
+            <translation>Tipi di carattere</translation>
+        </message>
+        <message>
+            <source>Wild OS default</source>
+            <translation>Predefinito di Wild OS</translation>
+        </message>
+        <message>
+            <source>Looking for fonts</source>
+            <translation>Ricerca di tipi di carattere in corso</translation>
+        </message>
+        <message>
+            <source>No fonts match</source>
+            <translation>Nessun tipo di carattere corrisponde</translation>
+        </message>
+        <message>
+            <source>Apply</source>
+            <translation>Applica</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Annulla</translation>
+        </message>
+        <message>
+            <source>Menus, windows and text in Wild OS and your other apps use this font. Text size stays as it is.</source>
+            <translation>Menu, finestre e testo in Wild OS e nelle altre app usano questo tipo di carattere. La dimensione del testo non cambia.</translation>
+        </message>
+    </context>
+    <context>
         <name>Fonts</name>
         <message>
             <source>No fonts were installed</source>
@@ -5919,6 +5965,34 @@
         <message>
             <source>Keep it</source>
             <translation>Mantienila</translation>
+        </message>
+        <message>
+            <source>Font</source>
+            <translation>Tipo di carattere</translation>
+        </message>
+        <message>
+            <source>The font for menus, windows and text in every app</source>
+            <translation>Il tipo di carattere di menu, finestre e testo in tutte le app</translation>
+        </message>
+        <message>
+            <source>Text size</source>
+            <translation>Dimensione del testo</translation>
+        </message>
+        <message>
+            <source>Makes text larger across every app</source>
+            <translation>Ingrandisce il testo in tutte le app</translation>
+        </message>
+        <message>
+            <source>Reset to Wild OS default</source>
+            <translation>Ripristina il predefinito di Wild OS</translation>
+        </message>
+        <message>
+            <source>Go back to %1, the font Wild OS is designed in</source>
+            <translation>Torna a %1, il tipo di carattere con cui è progettato Wild OS</translation>
+        </message>
+        <message>
+            <source>Reset</source>
+            <translation>Reimposta</translation>
         </message>
     </context>
     <context>
@@ -12362,10 +12436,6 @@
             <translation>Tipi di carattere</translation>
         </message>
         <message>
-            <source>Install and remove fonts</source>
-            <translation>Installa e rimuovi tipi di carattere</translation>
-        </message>
-        <message>
             <source>Apps</source>
             <translation>App</translation>
         </message>
@@ -12733,6 +12803,10 @@
             <source>What is using space on each drive</source>
             <translation>Cosa occupa spazio su ogni unità</translation>
         </message>
+        <message>
+            <source>The font for every app, install and remove fonts</source>
+            <translation>Il tipo di carattere di tutte le app, installa e rimuovi tipi di carattere</translation>
+        </message>
     </context>
     <context>
         <name>PairDialog</name>
@@ -13054,6 +13128,14 @@
         <message>
             <source>Show or hide This computer, your files and the Recycle Bin</source>
             <translation>Mostra o nascondi Questo PC, i tuoi file e il Cestino</translation>
+        </message>
+        <message>
+            <source>Font</source>
+            <translation>Tipo di carattere</translation>
+        </message>
+        <message>
+            <source>The font for menus, windows and text in every app</source>
+            <translation>Il tipo di carattere di menu, finestre e testo in tutte le app</translation>
         </message>
     </context>
     <context>

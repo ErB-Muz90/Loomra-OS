@@ -5777,6 +5777,52 @@
         </message>
     </context>
     <context>
+        <name>FontButton</name>
+        <message>
+            <source>Font, %1</source>
+            <translation>Phông chữ, %1</translation>
+        </message>
+    </context>
+    <context>
+        <name>FontPickerDialog</name>
+        <message>
+            <source>Choose a font</source>
+            <translation>Chọn phông chữ</translation>
+        </message>
+        <message>
+            <source>Search fonts</source>
+            <translation>Tìm phông chữ</translation>
+        </message>
+        <message>
+            <source>Fonts</source>
+            <translation>Phông chữ</translation>
+        </message>
+        <message>
+            <source>Wild OS default</source>
+            <translation>Mặc định của Wild OS</translation>
+        </message>
+        <message>
+            <source>Looking for fonts</source>
+            <translation>Đang tìm phông chữ</translation>
+        </message>
+        <message>
+            <source>No fonts match</source>
+            <translation>Không có phông chữ nào khớp</translation>
+        </message>
+        <message>
+            <source>Apply</source>
+            <translation>Áp dụng</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Hủy</translation>
+        </message>
+        <message>
+            <source>Menus, windows and text in Wild OS and your other apps use this font. Text size stays as it is.</source>
+            <translation>Menu, cửa sổ và văn bản trong Wild OS và các ứng dụng khác của bạn dùng phông chữ này. Cỡ chữ vẫn giữ nguyên.</translation>
+        </message>
+    </context>
+    <context>
         <name>Fonts</name>
         <message>
             <source>No fonts were installed</source>
@@ -5916,6 +5962,34 @@
         <message>
             <source>Keep it</source>
             <translation>Giữ lại</translation>
+        </message>
+        <message>
+            <source>Font</source>
+            <translation>Phông chữ</translation>
+        </message>
+        <message>
+            <source>The font for menus, windows and text in every app</source>
+            <translation>Phông chữ cho menu, cửa sổ và văn bản trong mọi ứng dụng</translation>
+        </message>
+        <message>
+            <source>Text size</source>
+            <translation>Cỡ chữ</translation>
+        </message>
+        <message>
+            <source>Makes text larger across every app</source>
+            <translation>Làm chữ lớn hơn trong mọi ứng dụng</translation>
+        </message>
+        <message>
+            <source>Reset to Wild OS default</source>
+            <translation>Đặt lại về mặc định của Wild OS</translation>
+        </message>
+        <message>
+            <source>Go back to %1, the font Wild OS is designed in</source>
+            <translation>Quay lại %1, phông chữ dùng để thiết kế Wild OS</translation>
+        </message>
+        <message>
+            <source>Reset</source>
+            <translation>Đặt lại</translation>
         </message>
     </context>
     <context>
@@ -12354,10 +12428,6 @@
             <translation>Phông chữ</translation>
         </message>
         <message>
-            <source>Install and remove fonts</source>
-            <translation>Cài đặt và gỡ phông chữ</translation>
-        </message>
-        <message>
             <source>Apps</source>
             <translation>Ứng dụng</translation>
         </message>
@@ -12725,6 +12795,10 @@
             <source>What is using space on each drive</source>
             <translation>Những gì đang dùng dung lượng trên từng ổ đĩa</translation>
         </message>
+        <message>
+            <source>The font for every app, install and remove fonts</source>
+            <translation>Phông chữ cho mọi ứng dụng, cài đặt và gỡ phông chữ</translation>
+        </message>
     </context>
     <context>
         <name>PairDialog</name>
@@ -13046,6 +13120,14 @@
         <message>
             <source>Show or hide This computer, your files and the Recycle Bin</source>
             <translation>Hiện hoặc ẩn Máy tính này, tệp của bạn và Thùng rác</translation>
+        </message>
+        <message>
+            <source>Font</source>
+            <translation>Phông chữ</translation>
+        </message>
+        <message>
+            <source>The font for menus, windows and text in every app</source>
+            <translation>Phông chữ cho menu, cửa sổ và văn bản trong mọi ứng dụng</translation>
         </message>
     </context>
     <context>

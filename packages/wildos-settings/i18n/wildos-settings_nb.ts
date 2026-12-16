@@ -5780,6 +5780,52 @@
         </message>
     </context>
     <context>
+        <name>FontButton</name>
+        <message>
+            <source>Font, %1</source>
+            <translation>Skrifttype, %1</translation>
+        </message>
+    </context>
+    <context>
+        <name>FontPickerDialog</name>
+        <message>
+            <source>Choose a font</source>
+            <translation>Velg en skrifttype</translation>
+        </message>
+        <message>
+            <source>Search fonts</source>
+            <translation>Søk i skrifttyper</translation>
+        </message>
+        <message>
+            <source>Fonts</source>
+            <translation>Skrifttyper</translation>
+        </message>
+        <message>
+            <source>Wild OS default</source>
+            <translation>Wild OS-standard</translation>
+        </message>
+        <message>
+            <source>Looking for fonts</source>
+            <translation>Leter etter skrifttyper</translation>
+        </message>
+        <message>
+            <source>No fonts match</source>
+            <translation>Ingen skrifttyper samsvarer</translation>
+        </message>
+        <message>
+            <source>Apply</source>
+            <translation>Bruk</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Avbryt</translation>
+        </message>
+        <message>
+            <source>Menus, windows and text in Wild OS and your other apps use this font. Text size stays as it is.</source>
+            <translation>Menyer, vinduer og tekst i Wild OS og de andre appene dine bruker denne skrifttypen. Tekststørrelsen forblir den samme.</translation>
+        </message>
+    </context>
+    <context>
         <name>Fonts</name>
         <message>
             <source>No fonts were installed</source>
@@ -5919,6 +5965,34 @@
         <message>
             <source>Keep it</source>
             <translation>Behold den</translation>
+        </message>
+        <message>
+            <source>Font</source>
+            <translation>Skrifttype</translation>
+        </message>
+        <message>
+            <source>The font for menus, windows and text in every app</source>
+            <translation>Skrifttypen i menyer, vinduer og tekst i alle apper</translation>
+        </message>
+        <message>
+            <source>Text size</source>
+            <translation>Tekststørrelse</translation>
+        </message>
+        <message>
+            <source>Makes text larger across every app</source>
+            <translation>Gjør teksten større i alle apper</translation>
+        </message>
+        <message>
+            <source>Reset to Wild OS default</source>
+            <translation>Tilbakestill til Wild OS-standard</translation>
+        </message>
+        <message>
+            <source>Go back to %1, the font Wild OS is designed in</source>
+            <translation>Gå tilbake til %1, skrifttypen Wild OS er designet i</translation>
+        </message>
+        <message>
+            <source>Reset</source>
+            <translation>Tilbakestill</translation>
         </message>
     </context>
     <context>
@@ -12362,10 +12436,6 @@
             <translation>Skrifttyper</translation>
         </message>
         <message>
-            <source>Install and remove fonts</source>
-            <translation>Installer og fjern skrifttyper</translation>
-        </message>
-        <message>
             <source>Apps</source>
             <translation>Apper</translation>
         </message>
@@ -12733,6 +12803,10 @@
             <source>What is using space on each drive</source>
             <translation>Hva som bruker plass på hver stasjon</translation>
         </message>
+        <message>
+            <source>The font for every app, install and remove fonts</source>
+            <translation>Skrifttypen i alle apper, installer og fjern skrifttyper</translation>
+        </message>
     </context>
     <context>
         <name>PairDialog</name>
@@ -13054,6 +13128,14 @@
         <message>
             <source>Show or hide This computer, your files and the Recycle Bin</source>
             <translation>Vis eller skjul Denne datamaskinen, filene dine og Papirkurv</translation>
+        </message>
+        <message>
+            <source>Font</source>
+            <translation>Skrifttype</translation>
+        </message>
+        <message>
+            <source>The font for menus, windows and text in every app</source>
+            <translation>Skrifttypen i menyer, vinduer og tekst i alle apper</translation>
         </message>
     </context>
     <context>

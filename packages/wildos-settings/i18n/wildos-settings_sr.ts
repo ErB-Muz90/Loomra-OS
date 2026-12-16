@@ -5783,6 +5783,52 @@
         </message>
     </context>
     <context>
+        <name>FontButton</name>
+        <message>
+            <source>Font, %1</source>
+            <translation>Фонт, %1</translation>
+        </message>
+    </context>
+    <context>
+        <name>FontPickerDialog</name>
+        <message>
+            <source>Choose a font</source>
+            <translation>Изаберите фонт</translation>
+        </message>
+        <message>
+            <source>Search fonts</source>
+            <translation>Претражи фонтове</translation>
+        </message>
+        <message>
+            <source>Fonts</source>
+            <translation>Фонтови</translation>
+        </message>
+        <message>
+            <source>Wild OS default</source>
+            <translation>Подразумевано у Wild OS-у</translation>
+        </message>
+        <message>
+            <source>Looking for fonts</source>
+            <translation>Тражење фонтова</translation>
+        </message>
+        <message>
+            <source>No fonts match</source>
+            <translation>Ниједан фонт се не поклапа</translation>
+        </message>
+        <message>
+            <source>Apply</source>
+            <translation>Примени</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Откажи</translation>
+        </message>
+        <message>
+            <source>Menus, windows and text in Wild OS and your other apps use this font. Text size stays as it is.</source>
+            <translation>Менији, прозори и текст у Wild OS-у и вашим другим апликацијама користе овај фонт. Величина текста остаје иста.</translation>
+        </message>
+    </context>
+    <context>
         <name>Fonts</name>
         <message>
             <source>No fonts were installed</source>
@@ -5922,6 +5968,34 @@
         <message>
             <source>Keep it</source>
             <translation>Задржи га</translation>
+        </message>
+        <message>
+            <source>Font</source>
+            <translation>Фонт</translation>
+        </message>
+        <message>
+            <source>The font for menus, windows and text in every app</source>
+            <translation>Фонт менија, прозора и текста у свим апликацијама</translation>
+        </message>
+        <message>
+            <source>Text size</source>
+            <translation>Величина текста</translation>
+        </message>
+        <message>
+            <source>Makes text larger across every app</source>
+            <translation>Чини текст већим у свакој апликацији</translation>
+        </message>
+        <message>
+            <source>Reset to Wild OS default</source>
+            <translation>Врати подразумевани фонт Wild OS-а</translation>
+        </message>
+        <message>
+            <source>Go back to %1, the font Wild OS is designed in</source>
+            <translation>Вратите се на %1, фонт у ком је дизајниран Wild OS</translation>
+        </message>
+        <message>
+            <source>Reset</source>
+            <translation>Ресетуј</translation>
         </message>
     </context>
     <context>
@@ -12370,10 +12444,6 @@
             <translation>Фонтови</translation>
         </message>
         <message>
-            <source>Install and remove fonts</source>
-            <translation>Инсталирајте и уклоните фонтове</translation>
-        </message>
-        <message>
             <source>Apps</source>
             <translation>Апликације</translation>
         </message>
@@ -12741,6 +12811,10 @@
             <source>What is using space on each drive</source>
             <translation>Шта заузима простор на сваком диску</translation>
         </message>
+        <message>
+            <source>The font for every app, install and remove fonts</source>
+            <translation>Фонт за све апликације, инсталирање и уклањање фонтова</translation>
+        </message>
     </context>
     <context>
         <name>PairDialog</name>
@@ -13062,6 +13136,14 @@
         <message>
             <source>Show or hide This computer, your files and the Recycle Bin</source>
             <translation>Прикажи или сакриј „Овај рачунар“, ваше датотеке и „Корпа за отпатке“</translation>
+        </message>
+        <message>
+            <source>Font</source>
+            <translation>Фонт</translation>
+        </message>
+        <message>
+            <source>The font for menus, windows and text in every app</source>
+            <translation>Фонт менија, прозора и текста у свим апликацијама</translation>
         </message>
     </context>
     <context>

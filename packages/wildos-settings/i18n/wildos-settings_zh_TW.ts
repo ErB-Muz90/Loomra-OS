@@ -5777,6 +5777,52 @@
         </message>
     </context>
     <context>
+        <name>FontButton</name>
+        <message>
+            <source>Font, %1</source>
+            <translation>字型，%1</translation>
+        </message>
+    </context>
+    <context>
+        <name>FontPickerDialog</name>
+        <message>
+            <source>Choose a font</source>
+            <translation>選擇字型</translation>
+        </message>
+        <message>
+            <source>Search fonts</source>
+            <translation>搜尋字型</translation>
+        </message>
+        <message>
+            <source>Fonts</source>
+            <translation>字型</translation>
+        </message>
+        <message>
+            <source>Wild OS default</source>
+            <translation>Wild OS 預設</translation>
+        </message>
+        <message>
+            <source>Looking for fonts</source>
+            <translation>正在尋找字型</translation>
+        </message>
+        <message>
+            <source>No fonts match</source>
+            <translation>沒有相符的字型</translation>
+        </message>
+        <message>
+            <source>Apply</source>
+            <translation>套用</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>取消</translation>
+        </message>
+        <message>
+            <source>Menus, windows and text in Wild OS and your other apps use this font. Text size stays as it is.</source>
+            <translation>Wild OS 和您的其他應用程式中的功能表、視窗和文字都會使用此字型。文字大小維持不變。</translation>
+        </message>
+    </context>
+    <context>
         <name>Fonts</name>
         <message>
             <source>No fonts were installed</source>
@@ -5916,6 +5962,34 @@
         <message>
             <source>Keep it</source>
             <translation>保留</translation>
+        </message>
+        <message>
+            <source>Font</source>
+            <translation>字型</translation>
+        </message>
+        <message>
+            <source>The font for menus, windows and text in every app</source>
+            <translation>所有應用程式中功能表、視窗和文字所用的字型</translation>
+        </message>
+        <message>
+            <source>Text size</source>
+            <translation>文字大小</translation>
+        </message>
+        <message>
+            <source>Makes text larger across every app</source>
+            <translation>讓所有應用程式中的文字變大</translation>
+        </message>
+        <message>
+            <source>Reset to Wild OS default</source>
+            <translation>重設為 Wild OS 預設字型</translation>
+        </message>
+        <message>
+            <source>Go back to %1, the font Wild OS is designed in</source>
+            <translation>改回 %1，也就是 Wild OS 設計時使用的字型</translation>
+        </message>
+        <message>
+            <source>Reset</source>
+            <translation>重設</translation>
         </message>
     </context>
     <context>
@@ -12354,10 +12428,6 @@
             <translation>字型</translation>
         </message>
         <message>
-            <source>Install and remove fonts</source>
-            <translation>安裝和移除字型</translation>
-        </message>
-        <message>
             <source>Apps</source>
             <translation>應用程式</translation>
         </message>
@@ -12725,6 +12795,10 @@
             <source>What is using space on each drive</source>
             <translation>每個磁碟機上佔用空間的內容</translation>
         </message>
+        <message>
+            <source>The font for every app, install and remove fonts</source>
+            <translation>所有應用程式的字型，安裝和移除字型</translation>
+        </message>
     </context>
     <context>
         <name>PairDialog</name>
@@ -13046,6 +13120,14 @@
         <message>
             <source>Show or hide This computer, your files and the Recycle Bin</source>
             <translation>顯示或隱藏這部電腦、你的檔案和資源回收筒</translation>
+        </message>
+        <message>
+            <source>Font</source>
+            <translation>字型</translation>
+        </message>
+        <message>
+            <source>The font for menus, windows and text in every app</source>
+            <translation>所有應用程式中功能表、視窗和文字所用的字型</translation>
         </message>
     </context>
     <context>

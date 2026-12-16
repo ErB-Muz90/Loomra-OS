@@ -5786,6 +5786,52 @@
         </message>
     </context>
     <context>
+        <name>FontButton</name>
+        <message>
+            <source>Font, %1</source>
+            <translation>Pisava, %1</translation>
+        </message>
+    </context>
+    <context>
+        <name>FontPickerDialog</name>
+        <message>
+            <source>Choose a font</source>
+            <translation>Izberite pisavo</translation>
+        </message>
+        <message>
+            <source>Search fonts</source>
+            <translation>Išči pisave</translation>
+        </message>
+        <message>
+            <source>Fonts</source>
+            <translation>Pisave</translation>
+        </message>
+        <message>
+            <source>Wild OS default</source>
+            <translation>Privzeto v sistemu Wild OS</translation>
+        </message>
+        <message>
+            <source>Looking for fonts</source>
+            <translation>Iskanje pisav</translation>
+        </message>
+        <message>
+            <source>No fonts match</source>
+            <translation>Nobena pisava se ne ujema</translation>
+        </message>
+        <message>
+            <source>Apply</source>
+            <translation>Uveljavi</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Prekliči</translation>
+        </message>
+        <message>
+            <source>Menus, windows and text in Wild OS and your other apps use this font. Text size stays as it is.</source>
+            <translation>To pisavo uporabljajo meniji, okna in besedilo v sistemu Wild OS in vaših drugih aplikacijah. Velikost besedila ostane enaka.</translation>
+        </message>
+    </context>
+    <context>
         <name>Fonts</name>
         <message>
             <source>No fonts were installed</source>
@@ -5925,6 +5971,34 @@
         <message>
             <source>Keep it</source>
             <translation>Obdrži</translation>
+        </message>
+        <message>
+            <source>Font</source>
+            <translation>Pisava</translation>
+        </message>
+        <message>
+            <source>The font for menus, windows and text in every app</source>
+            <translation>Pisava menijev, oken in besedila v vseh aplikacijah</translation>
+        </message>
+        <message>
+            <source>Text size</source>
+            <translation>Velikost besedila</translation>
+        </message>
+        <message>
+            <source>Makes text larger across every app</source>
+            <translation>Poveča besedilo v vseh aplikacijah</translation>
+        </message>
+        <message>
+            <source>Reset to Wild OS default</source>
+            <translation>Ponastavi na privzeto pisavo sistema Wild OS</translation>
+        </message>
+        <message>
+            <source>Go back to %1, the font Wild OS is designed in</source>
+            <translation>Vrnite se na %1, pisavo, v kateri je oblikovan Wild OS</translation>
+        </message>
+        <message>
+            <source>Reset</source>
+            <translation>Ponastavi</translation>
         </message>
     </context>
     <context>
@@ -12378,10 +12452,6 @@
             <translation>Pisave</translation>
         </message>
         <message>
-            <source>Install and remove fonts</source>
-            <translation>Namestite in odstranite pisave</translation>
-        </message>
-        <message>
             <source>Apps</source>
             <translation>Aplikacije</translation>
         </message>
@@ -12749,6 +12819,10 @@
             <source>What is using space on each drive</source>
             <translation>Kaj zaseda prostor na posameznih pogonih</translation>
         </message>
+        <message>
+            <source>The font for every app, install and remove fonts</source>
+            <translation>Pisava za vse aplikacije, nameščanje in odstranjevanje pisav</translation>
+        </message>
     </context>
     <context>
         <name>PairDialog</name>
@@ -13070,6 +13144,14 @@
         <message>
             <source>Show or hide This computer, your files and the Recycle Bin</source>
             <translation>Pokaži ali skrij Ta računalnik, vaše datoteke in Koš</translation>
+        </message>
+        <message>
+            <source>Font</source>
+            <translation>Pisava</translation>
+        </message>
+        <message>
+            <source>The font for menus, windows and text in every app</source>
+            <translation>Pisava menijev, oken in besedila v vseh aplikacijah</translation>
         </message>
     </context>
     <context>

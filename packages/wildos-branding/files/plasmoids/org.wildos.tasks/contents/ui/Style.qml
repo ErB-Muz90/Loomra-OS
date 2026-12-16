@@ -8,17 +8,17 @@ import org.wildos.shell as WildOS
 // Values from the Wild OS design tokens and the Taskbar artboard, kept in one
 // place so the taskbar cannot drift from Start and the flyouts.
 QtObject {
-    readonly property string fontFamily: "Albert Sans"
-    // Settings > Personalisation > Text size sets the system font; Albert
-    // Sans 10 pt is the Wild OS default, so 10 pt draws text at the design's sizes.
+    // The system font chosen in Settings, as Start and the flyouts use it.
+    readonly property string fontFamily: UI.Style.fontFamily
+    // Settings > Personalisation > Text size sets the system font; 10 pt is
+    // the Wild OS default, so 10 pt draws text at the design's sizes.
     readonly property real textScale: Math.max(0.75, Kirigami.Theme.defaultFont.pointSize / 10)
 
     function px(size: real): int {
         return Math.round(size * textScale);
     }
-    // As WildOS.UI's Style.tracking: Albert Sans is set a touch tighter.
     function tracking(pixelSize: real): real {
-        return -0.006 * pixelSize;
+        return UI.Style.tracking(pixelSize);
     }
 
     // Colours come from the shared tokens, so the buttons follow light and

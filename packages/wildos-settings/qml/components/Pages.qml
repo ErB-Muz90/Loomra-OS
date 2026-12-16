@@ -191,8 +191,8 @@ QtObject {
             description: QT_TR_NOOP("This computer, your files and the Recycle Bin on the desktop"),
             keywords: "desktop icons desktop icon settings this computer my computer computer icon your files home folder user folder recycle bin trash bin show hide remove icons from desktop system icons" },
         "fonts": { title: QT_TR_NOOP("Fonts"), parent: "personalisation", icon: "font", component: "FontsPage",
-            description: QT_TR_NOOP("Install and remove fonts"),
-            keywords: "font fonts typeface install font remove font ttf otf typography" },
+            description: QT_TR_NOOP("The font for every app, install and remove fonts"),
+            keywords: "font fonts typeface system font change font ui font interface font menu font default font albert sans reset font install font remove font ttf otf typography text size" },
 
         "apps": { title: QT_TR_NOOP("Apps"), icon: "apps", component: "CategoryPage",
             children: ["installedapps", "defaultapps", "startup", "oldapps"],
@@ -400,9 +400,9 @@ QtObject {
         "kcm_access": "accessibility",
         "easeofaccess": "accessibility",
         "ease-of-access": "accessibility",
-        // Text size in Personalisation is the Wild OS way to change the
-        // fonts apps use; installing fonts has its own page.
-        "kcm_fonts": "personalisation",
+        // The Fonts page chooses the font and text size apps use, as KDE's
+        // fonts module does, and installs fonts.
+        "kcm_fonts": "fonts",
         "kcm_fontinst": "fonts",
         "kcmspellchecking": "typing",
         "kcm_filetypes": "filetypes"

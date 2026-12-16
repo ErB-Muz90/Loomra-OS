@@ -5780,6 +5780,52 @@
         </message>
     </context>
     <context>
+        <name>FontButton</name>
+        <message>
+            <source>Font, %1</source>
+            <translation>Font, %1</translation>
+        </message>
+    </context>
+    <context>
+        <name>FontPickerDialog</name>
+        <message>
+            <source>Choose a font</source>
+            <translation>Pumili ng font</translation>
+        </message>
+        <message>
+            <source>Search fonts</source>
+            <translation>Maghanap ng mga font</translation>
+        </message>
+        <message>
+            <source>Fonts</source>
+            <translation>Mga Font</translation>
+        </message>
+        <message>
+            <source>Wild OS default</source>
+            <translation>Default ng Wild OS</translation>
+        </message>
+        <message>
+            <source>Looking for fonts</source>
+            <translation>Naghahanap ng mga font</translation>
+        </message>
+        <message>
+            <source>No fonts match</source>
+            <translation>Walang tumutugmang font</translation>
+        </message>
+        <message>
+            <source>Apply</source>
+            <translation>Ipatupad</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Kanselahin</translation>
+        </message>
+        <message>
+            <source>Menus, windows and text in Wild OS and your other apps use this font. Text size stays as it is.</source>
+            <translation>Ginagamit ng mga menu, window at text sa Wild OS at sa iba mo pang app ang font na ito. Hindi nagbabago ang laki ng text.</translation>
+        </message>
+    </context>
+    <context>
         <name>Fonts</name>
         <message>
             <source>No fonts were installed</source>
@@ -5919,6 +5965,34 @@
         <message>
             <source>Keep it</source>
             <translation>Panatilihin ito</translation>
+        </message>
+        <message>
+            <source>Font</source>
+            <translation>Font</translation>
+        </message>
+        <message>
+            <source>The font for menus, windows and text in every app</source>
+            <translation>Ang font ng mga menu, window at text sa bawat app</translation>
+        </message>
+        <message>
+            <source>Text size</source>
+            <translation>Laki ng text</translation>
+        </message>
+        <message>
+            <source>Makes text larger across every app</source>
+            <translation>Pinalalaki ang text sa bawat app</translation>
+        </message>
+        <message>
+            <source>Reset to Wild OS default</source>
+            <translation>I-reset sa default ng Wild OS</translation>
+        </message>
+        <message>
+            <source>Go back to %1, the font Wild OS is designed in</source>
+            <translation>Bumalik sa %1, ang font na ginamit sa disenyo ng Wild OS</translation>
+        </message>
+        <message>
+            <source>Reset</source>
+            <translation>I-reset</translation>
         </message>
     </context>
     <context>
@@ -12362,10 +12436,6 @@
             <translation>Mga Font</translation>
         </message>
         <message>
-            <source>Install and remove fonts</source>
-            <translation>Mag-install at mag-alis ng mga font</translation>
-        </message>
-        <message>
             <source>Apps</source>
             <translation>Mga App</translation>
         </message>
@@ -12733,6 +12803,10 @@
             <source>What is using space on each drive</source>
             <translation>Kung ano ang gumagamit ng espasyo sa bawat drive</translation>
         </message>
+        <message>
+            <source>The font for every app, install and remove fonts</source>
+            <translation>Ang font ng bawat app, mag-install at mag-alis ng mga font</translation>
+        </message>
     </context>
     <context>
         <name>PairDialog</name>
@@ -13054,6 +13128,14 @@
         <message>
             <source>Show or hide This computer, your files and the Recycle Bin</source>
             <translation>Ipakita o itago ang Itong computer, ang iyong mga file at ang Recycle Bin</translation>
+        </message>
+        <message>
+            <source>Font</source>
+            <translation>Font</translation>
+        </message>
+        <message>
+            <source>The font for menus, windows and text in every app</source>
+            <translation>Ang font ng mga menu, window at text sa bawat app</translation>
         </message>
     </context>
     <context>

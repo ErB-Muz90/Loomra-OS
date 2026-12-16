@@ -1828,39 +1828,77 @@ void System::readTextScale()
     const QString font = config->group(QStringLiteral("General")).readEntry("font", QString::fromLatin1(fontKeys[0].fallback));
     const double size = font.section(QLatin1Char(','), 1, 1).toDouble();
     m_textScale = size > 0 ? int(std::lround(size * 10.0)) : 100;
+    m_fontFamily = font.section(QLatin1Char(','), 0, 0).trimmed();
+    if (m_fontFamily.isEmpty()) {
+        m_fontFamily = defaultFontFamily();
+    }
     Q_EMIT textScaleChanged();
 }
 
-// Every font size the desktop uses, scaled together. The sizes are written
-// in the form the defaults use: ten fields, which Qt 5 apps can still read,
-// and the Qt 6 form for the window title font, which keeps its 550 weight.
-void System::setTextScale(int percent)
+QString System::defaultFontFamily() const
+{
+    return QStringLiteral("Albert Sans");
+}
+
+// Every font entry the desktop uses, changed together by `change`, which
+// gets each entry's fields and its 100% size. The entries are written in the form the defaults use: ten fields, which
+// Qt 5 apps can still read, and the Qt 6 form for the window title font,
+// which keeps its 550 weight.
+void System::writeFonts(const std::function<void(QStringList &fields, const QString &key, double base)> &change)
 {
     KSharedConfigPtr config = KSharedConfig::openConfig(QStringLiteral("kdeglobals"));
-    const QLocale c = QLocale::c();
     for (const FontKey &f : fontKeys) {
         KConfigGroup group = config->group(QString::fromLatin1(f.group));
         QStringList fields = group.readEntry(f.key, QString::fromLatin1(f.fallback)).split(QLatin1Char(','));
         if (fields.size() < 2) {
             fields = QString::fromLatin1(f.fallback).split(QLatin1Char(','));
         }
-        const double size = std::round(f.base * percent / 100.0 * 2.0) / 2.0;
-        fields[1] = c.toString(size, 'g', 4);
-        group.writeEntry(f.key, fields.join(QLatin1Char(',')), KConfig::Notify);
+        const QStringList before = fields;
+        change(fields, QString::fromLatin1(f.key), f.base);
+        if (fields != before) {
+            group.writeEntry(f.key, fields.join(QLatin1Char(',')), KConfig::Notify);
+        }
     }
     config->sync();
-    m_textScale = percent;
-    Q_EMIT textScaleChanged();
+    readTextScale();
 
     // The same two announcements the fonts module makes: the platform theme
     // in every running Qt app rereads the font on the first, older toolkits
-    // listen for the second (1 is FontChanged).
+    // listen for the second (1 is FontChanged). KDE's GTK module (kded
+    // gtkconfig) sees the kdeglobals change itself and passes the font on to
+    // GTK's settings.ini, gsettings and xsettingsd.
     QDBusConnection::sessionBus().send(QDBusMessage::createSignal(QStringLiteral("/KDEPlatformTheme"),
                                                                   QStringLiteral("org.kde.KDEPlatformTheme"),
                                                                   QStringLiteral("refreshFonts")));
     auto notify = QDBusMessage::createSignal(QStringLiteral("/KGlobalSettings"), QStringLiteral("org.kde.KGlobalSettings"), QStringLiteral("notifyChange"));
     notify << 1 << 0;
     QDBusConnection::sessionBus().send(notify);
+    // KWin reads the window title font when it reloads its settings.
+    reconfigureKWin();
+}
+
+void System::setTextScale(int percent)
+{
+    const QLocale c = QLocale::c();
+    writeFonts([&](QStringList &fields, const QString &, double base) {
+        const double size = std::round(base * percent / 100.0 * 2.0) / 2.0;
+        fields[1] = c.toString(size, 'g', 4);
+    });
+}
+
+// The fixed-width font stays as it is: terminals and code need one.
+void System::setFontFamily(const QString &family)
+{
+    // A comma would split the entry into the wrong fields.
+    const QString name = family.trimmed();
+    if (name.isEmpty() || name.contains(QLatin1Char(','))) {
+        return;
+    }
+    writeFonts([&](QStringList &fields, const QString &key, double) {
+        if (key != QLatin1String("fixed")) {
+            fields[0] = name;
+        }
+    });
 }
 
 // USBGuard is a system service; systemd asks for the administrator password

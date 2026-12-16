@@ -5780,6 +5780,52 @@
         </message>
     </context>
     <context>
+        <name>FontButton</name>
+        <message>
+            <source>Font, %1</source>
+            <translation>Lettertype, %1</translation>
+        </message>
+    </context>
+    <context>
+        <name>FontPickerDialog</name>
+        <message>
+            <source>Choose a font</source>
+            <translation>Kies een lettertype</translation>
+        </message>
+        <message>
+            <source>Search fonts</source>
+            <translation>Lettertypen zoeken</translation>
+        </message>
+        <message>
+            <source>Fonts</source>
+            <translation>Lettertypen</translation>
+        </message>
+        <message>
+            <source>Wild OS default</source>
+            <translation>Standaard in Wild OS</translation>
+        </message>
+        <message>
+            <source>Looking for fonts</source>
+            <translation>Lettertypen zoeken</translation>
+        </message>
+        <message>
+            <source>No fonts match</source>
+            <translation>Geen overeenkomende lettertypen</translation>
+        </message>
+        <message>
+            <source>Apply</source>
+            <translation>Toepassen</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Annuleren</translation>
+        </message>
+        <message>
+            <source>Menus, windows and text in Wild OS and your other apps use this font. Text size stays as it is.</source>
+            <translation>Menu's, vensters en tekst in Wild OS en je andere apps gebruiken dit lettertype. De tekstgrootte blijft hetzelfde.</translation>
+        </message>
+    </context>
+    <context>
         <name>Fonts</name>
         <message>
             <source>No fonts were installed</source>
@@ -5919,6 +5965,34 @@
         <message>
             <source>Keep it</source>
             <translation>Behouden</translation>
+        </message>
+        <message>
+            <source>Font</source>
+            <translation>Lettertype</translation>
+        </message>
+        <message>
+            <source>The font for menus, windows and text in every app</source>
+            <translation>Het lettertype voor menu's, vensters en tekst in alle apps</translation>
+        </message>
+        <message>
+            <source>Text size</source>
+            <translation>Tekstgrootte</translation>
+        </message>
+        <message>
+            <source>Makes text larger across every app</source>
+            <translation>Maakt tekst groter in elke app</translation>
+        </message>
+        <message>
+            <source>Reset to Wild OS default</source>
+            <translation>Standaard van Wild OS herstellen</translation>
+        </message>
+        <message>
+            <source>Go back to %1, the font Wild OS is designed in</source>
+            <translation>Terug naar %1, het lettertype waarin Wild OS is ontworpen</translation>
+        </message>
+        <message>
+            <source>Reset</source>
+            <translation>Opnieuw instellen</translation>
         </message>
     </context>
     <context>
@@ -12362,10 +12436,6 @@
             <translation>Lettertypen</translation>
         </message>
         <message>
-            <source>Install and remove fonts</source>
-            <translation>Lettertypen installeren en verwijderen</translation>
-        </message>
-        <message>
             <source>Apps</source>
             <translation>Apps</translation>
         </message>
@@ -12733,6 +12803,10 @@
             <source>What is using space on each drive</source>
             <translation>Wat ruimte inneemt op elke schijf</translation>
         </message>
+        <message>
+            <source>The font for every app, install and remove fonts</source>
+            <translation>Het lettertype voor alle apps, lettertypen installeren en verwijderen</translation>
+        </message>
     </context>
     <context>
         <name>PairDialog</name>
@@ -13054,6 +13128,14 @@
         <message>
             <source>Show or hide This computer, your files and the Recycle Bin</source>
             <translation>Deze computer, je bestanden en de Prullenbak weergeven of verbergen</translation>
+        </message>
+        <message>
+            <source>Font</source>
+            <translation>Lettertype</translation>
+        </message>
+        <message>
+            <source>The font for menus, windows and text in every app</source>
+            <translation>Het lettertype voor menu's, vensters en tekst in alle apps</translation>
         </message>
     </context>
     <context>

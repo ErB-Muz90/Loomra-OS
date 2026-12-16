@@ -5780,6 +5780,52 @@
         </message>
     </context>
     <context>
+        <name>FontButton</name>
+        <message>
+            <source>Font, %1</source>
+            <translation>Police, %1</translation>
+        </message>
+    </context>
+    <context>
+        <name>FontPickerDialog</name>
+        <message>
+            <source>Choose a font</source>
+            <translation>Choisir une police</translation>
+        </message>
+        <message>
+            <source>Search fonts</source>
+            <translation>Rechercher des polices</translation>
+        </message>
+        <message>
+            <source>Fonts</source>
+            <translation>Polices</translation>
+        </message>
+        <message>
+            <source>Wild OS default</source>
+            <translation>Par défaut dans Wild OS</translation>
+        </message>
+        <message>
+            <source>Looking for fonts</source>
+            <translation>Recherche des polices</translation>
+        </message>
+        <message>
+            <source>No fonts match</source>
+            <translation>Aucune police ne correspond</translation>
+        </message>
+        <message>
+            <source>Apply</source>
+            <translation>Appliquer</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Annuler</translation>
+        </message>
+        <message>
+            <source>Menus, windows and text in Wild OS and your other apps use this font. Text size stays as it is.</source>
+            <translation>Les menus, les fenêtres et le texte de Wild OS et de vos autres applications utilisent cette police. La taille du texte ne change pas.</translation>
+        </message>
+    </context>
+    <context>
         <name>Fonts</name>
         <message>
             <source>No fonts were installed</source>
@@ -5919,6 +5965,34 @@
         <message>
             <source>Keep it</source>
             <translation>La conserver</translation>
+        </message>
+        <message>
+            <source>Font</source>
+            <translation>Police</translation>
+        </message>
+        <message>
+            <source>The font for menus, windows and text in every app</source>
+            <translation>La police des menus, des fenêtres et du texte dans toutes les applications</translation>
+        </message>
+        <message>
+            <source>Text size</source>
+            <translation>Taille du texte</translation>
+        </message>
+        <message>
+            <source>Makes text larger across every app</source>
+            <translation>Agrandit le texte dans toutes les applications</translation>
+        </message>
+        <message>
+            <source>Reset to Wild OS default</source>
+            <translation>Rétablir la police par défaut de Wild OS</translation>
+        </message>
+        <message>
+            <source>Go back to %1, the font Wild OS is designed in</source>
+            <translation>Revenir à %1, la police dans laquelle Wild OS est conçu</translation>
+        </message>
+        <message>
+            <source>Reset</source>
+            <translation>Réinitialiser</translation>
         </message>
     </context>
     <context>
@@ -12346,10 +12420,6 @@
             <translation>Polices</translation>
         </message>
         <message>
-            <source>Install and remove fonts</source>
-            <translation>Installer et supprimer des polices</translation>
-        </message>
-        <message>
             <source>Apps</source>
             <translation>Applications</translation>
         </message>
@@ -12733,6 +12803,10 @@
             <source>What is using space on each drive</source>
             <translation>Ce qui occupe de l'espace sur chaque lecteur</translation>
         </message>
+        <message>
+            <source>The font for every app, install and remove fonts</source>
+            <translation>La police de toutes les applications, installer et supprimer des polices</translation>
+        </message>
     </context>
     <context>
         <name>PairDialog</name>
@@ -13054,6 +13128,14 @@
         <message>
             <source>Show or hide This computer, your files and the Recycle Bin</source>
             <translation>Afficher ou masquer Ce PC, vos fichiers et la Corbeille</translation>
+        </message>
+        <message>
+            <source>Font</source>
+            <translation>Police</translation>
+        </message>
+        <message>
+            <source>The font for menus, windows and text in every app</source>
+            <translation>La police des menus, des fenêtres et du texte dans toutes les applications</translation>
         </message>
     </context>
     <context>

@@ -143,6 +143,17 @@ void Theme::read()
         Q_EMIT darkChanged();
     }
 
+    // The first field of "Family,10,-1,5,50,...". A name that has no font
+    // behind it any more falls back in Qt as any missing family would.
+    QString family = general.readEntry("font", QString()).section(QLatin1Char(','), 0, 0).trimmed();
+    if (family.isEmpty()) {
+        family = QStringLiteral("Albert Sans");
+    }
+    if (family != m_fontFamily) {
+        m_fontFamily = family;
+        Q_EMIT fontFamilyChanged();
+    }
+
     const qreal factor = std::clamp(config->group(QStringLiteral("KDE")).readEntry("AnimationDurationFactor", 1.0), 0.0, 4.0);
     const bool reduced = factor <= 0.0;
     if (reduced != m_reducedMotion || !qFuzzyCompare(1.0 + factor, 1.0 + m_animationFactor)) {

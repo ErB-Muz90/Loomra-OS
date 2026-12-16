@@ -5780,6 +5780,52 @@
         </message>
     </context>
     <context>
+        <name>FontButton</name>
+        <message>
+            <source>Font, %1</source>
+            <translation>Fontti, %1</translation>
+        </message>
+    </context>
+    <context>
+        <name>FontPickerDialog</name>
+        <message>
+            <source>Choose a font</source>
+            <translation>Valitse fontti</translation>
+        </message>
+        <message>
+            <source>Search fonts</source>
+            <translation>Hae fontteja</translation>
+        </message>
+        <message>
+            <source>Fonts</source>
+            <translation>Fontit</translation>
+        </message>
+        <message>
+            <source>Wild OS default</source>
+            <translation>Wild OS:n oletus</translation>
+        </message>
+        <message>
+            <source>Looking for fonts</source>
+            <translation>Etsitään fontteja</translation>
+        </message>
+        <message>
+            <source>No fonts match</source>
+            <translation>Mikään fontti ei vastaa hakua</translation>
+        </message>
+        <message>
+            <source>Apply</source>
+            <translation>Käytä</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Peruuta</translation>
+        </message>
+        <message>
+            <source>Menus, windows and text in Wild OS and your other apps use this font. Text size stays as it is.</source>
+            <translation>Wild OS:n ja muiden sovellustesi valikot, ikkunat ja teksti käyttävät tätä fonttia. Tekstin koko pysyy ennallaan.</translation>
+        </message>
+    </context>
+    <context>
         <name>Fonts</name>
         <message>
             <source>No fonts were installed</source>
@@ -5919,6 +5965,34 @@
         <message>
             <source>Keep it</source>
             <translation>Säilytä se</translation>
+        </message>
+        <message>
+            <source>Font</source>
+            <translation>Fontti</translation>
+        </message>
+        <message>
+            <source>The font for menus, windows and text in every app</source>
+            <translation>Valikoiden, ikkunoiden ja tekstin fontti kaikissa sovelluksissa</translation>
+        </message>
+        <message>
+            <source>Text size</source>
+            <translation>Tekstin koko</translation>
+        </message>
+        <message>
+            <source>Makes text larger across every app</source>
+            <translation>Suurentaa tekstiä kaikissa sovelluksissa</translation>
+        </message>
+        <message>
+            <source>Reset to Wild OS default</source>
+            <translation>Palauta Wild OS:n oletus</translation>
+        </message>
+        <message>
+            <source>Go back to %1, the font Wild OS is designed in</source>
+            <translation>Palaa fonttiin %1, jolla Wild OS on suunniteltu</translation>
+        </message>
+        <message>
+            <source>Reset</source>
+            <translation>Palauta</translation>
         </message>
     </context>
     <context>
@@ -12362,10 +12436,6 @@
             <translation>Fontit</translation>
         </message>
         <message>
-            <source>Install and remove fonts</source>
-            <translation>Asenna ja poista fontteja</translation>
-        </message>
-        <message>
             <source>Apps</source>
             <translation>Sovellukset</translation>
         </message>
@@ -12733,6 +12803,10 @@
             <source>What is using space on each drive</source>
             <translation>Mikä vie tilaa kullakin asemalla</translation>
         </message>
+        <message>
+            <source>The font for every app, install and remove fonts</source>
+            <translation>Kaikkien sovellusten fontti, fonttien asennus ja poisto</translation>
+        </message>
     </context>
     <context>
         <name>PairDialog</name>
@@ -13054,6 +13128,14 @@
         <message>
             <source>Show or hide This computer, your files and the Recycle Bin</source>
             <translation>Näytä tai piilota Tämä tietokone, tiedostosi ja Roskakori</translation>
+        </message>
+        <message>
+            <source>Font</source>
+            <translation>Fontti</translation>
+        </message>
+        <message>
+            <source>The font for menus, windows and text in every app</source>
+            <translation>Valikoiden, ikkunoiden ja tekstin fontti kaikissa sovelluksissa</translation>
         </message>
     </context>
     <context>

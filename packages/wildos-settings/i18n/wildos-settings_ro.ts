@@ -5783,6 +5783,52 @@
         </message>
     </context>
     <context>
+        <name>FontButton</name>
+        <message>
+            <source>Font, %1</source>
+            <translation>Font, %1</translation>
+        </message>
+    </context>
+    <context>
+        <name>FontPickerDialog</name>
+        <message>
+            <source>Choose a font</source>
+            <translation>Alegeți un font</translation>
+        </message>
+        <message>
+            <source>Search fonts</source>
+            <translation>Căutare fonturi</translation>
+        </message>
+        <message>
+            <source>Fonts</source>
+            <translation>Fonturi</translation>
+        </message>
+        <message>
+            <source>Wild OS default</source>
+            <translation>Implicit în Wild OS</translation>
+        </message>
+        <message>
+            <source>Looking for fonts</source>
+            <translation>Se caută fonturi</translation>
+        </message>
+        <message>
+            <source>No fonts match</source>
+            <translation>Niciun font nu se potrivește</translation>
+        </message>
+        <message>
+            <source>Apply</source>
+            <translation>Aplicare</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Anulare</translation>
+        </message>
+        <message>
+            <source>Menus, windows and text in Wild OS and your other apps use this font. Text size stays as it is.</source>
+            <translation>Meniurile, ferestrele și textul din Wild OS și din celelalte aplicații folosesc acest font. Dimensiunea textului rămâne aceeași.</translation>
+        </message>
+    </context>
+    <context>
         <name>Fonts</name>
         <message>
             <source>No fonts were installed</source>
@@ -5922,6 +5968,34 @@
         <message>
             <source>Keep it</source>
             <translation>Păstrare</translation>
+        </message>
+        <message>
+            <source>Font</source>
+            <translation>Font</translation>
+        </message>
+        <message>
+            <source>The font for menus, windows and text in every app</source>
+            <translation>Fontul pentru meniuri, ferestre și text în toate aplicațiile</translation>
+        </message>
+        <message>
+            <source>Text size</source>
+            <translation>Dimensiune text</translation>
+        </message>
+        <message>
+            <source>Makes text larger across every app</source>
+            <translation>Mărește textul în toate aplicațiile</translation>
+        </message>
+        <message>
+            <source>Reset to Wild OS default</source>
+            <translation>Resetare la fontul implicit Wild OS</translation>
+        </message>
+        <message>
+            <source>Go back to %1, the font Wild OS is designed in</source>
+            <translation>Reveniți la %1, fontul în care a fost conceput Wild OS</translation>
+        </message>
+        <message>
+            <source>Reset</source>
+            <translation>Resetare</translation>
         </message>
     </context>
     <context>
@@ -12370,10 +12444,6 @@
             <translation>Fonturi</translation>
         </message>
         <message>
-            <source>Install and remove fonts</source>
-            <translation>Instalați și eliminați fonturi</translation>
-        </message>
-        <message>
             <source>Apps</source>
             <translation>Aplicații</translation>
         </message>
@@ -12741,6 +12811,10 @@
             <source>What is using space on each drive</source>
             <translation>Ce ocupă spațiu pe fiecare unitate</translation>
         </message>
+        <message>
+            <source>The font for every app, install and remove fonts</source>
+            <translation>Fontul pentru toate aplicațiile, instalarea și eliminarea fonturilor</translation>
+        </message>
     </context>
     <context>
         <name>PairDialog</name>
@@ -13062,6 +13136,14 @@
         <message>
             <source>Show or hide This computer, your files and the Recycle Bin</source>
             <translation>Afișați sau ascundeți Acest computer, fișierele dvs. și Coș de reciclare</translation>
+        </message>
+        <message>
+            <source>Font</source>
+            <translation>Font</translation>
+        </message>
+        <message>
+            <source>The font for menus, windows and text in every app</source>
+            <translation>Fontul pentru meniuri, ferestre și text în toate aplicațiile</translation>
         </message>
     </context>
     <context>

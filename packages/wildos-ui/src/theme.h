@@ -33,6 +33,12 @@ class Theme : public QObject
     // change from Settings would only show after a restart; this follows
     // the application's font change events instead.
     Q_PROPERTY(qreal fontPointSize READ fontPointSize NOTIFY fontPointSizeChanged)
+    // The family of the system font (kdeglobals [General] font), chosen in
+    // Settings > Personalisation > Fonts; Albert Sans unless changed. Read
+    // from kdeglobals rather than the application font, so a process
+    // without KDE's platform theme (the sign-in screen, a preview) still
+    // draws Albert Sans and not fontconfig's default.
+    Q_PROPERTY(QString fontFamily READ fontFamily NOTIFY fontFamilyChanged)
     // Settings > Accessibility > Reduce motion, which sets KDE's animation
     // speed to instant (kdeglobals [KDE] AnimationDurationFactor=0).
     Q_PROPERTY(bool reducedMotion READ reducedMotion NOTIFY reducedMotionChanged)
@@ -79,6 +85,7 @@ public:
     QString colourScheme() const { return m_scheme; }
     bool highContrast() const { return m_scheme == QLatin1String("WildOSHighContrast"); }
     qreal fontPointSize() const;
+    QString fontFamily() const { return m_fontFamily; }
     bool reducedMotion() const { return m_reducedMotion; }
     qreal animationFactor() const { return m_animationFactor; }
     bool strongerText() const { return m_strongerText; }
@@ -101,6 +108,7 @@ Q_SIGNALS:
     void accentChanged();
     void darkChanged();
     void fontPointSizeChanged();
+    void fontFamilyChanged();
     void reducedMotionChanged();
     void strongerTextChanged();
     void themeChanged();
@@ -122,6 +130,7 @@ private:
     qreal m_animationFactor = 1.0;
     bool m_strongerText = false;
     QString m_scheme;
+    QString m_fontFamily;
 
     QString m_themeId;
     QString m_themeMode;

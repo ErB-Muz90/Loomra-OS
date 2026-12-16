@@ -5783,6 +5783,52 @@
         </message>
     </context>
     <context>
+        <name>FontButton</name>
+        <message>
+            <source>Font, %1</source>
+            <translation>Písmo, %1</translation>
+        </message>
+    </context>
+    <context>
+        <name>FontPickerDialog</name>
+        <message>
+            <source>Choose a font</source>
+            <translation>Zvolte písmo</translation>
+        </message>
+        <message>
+            <source>Search fonts</source>
+            <translation>Hledat písma</translation>
+        </message>
+        <message>
+            <source>Fonts</source>
+            <translation>Písma</translation>
+        </message>
+        <message>
+            <source>Wild OS default</source>
+            <translation>Výchozí ve Wild OS</translation>
+        </message>
+        <message>
+            <source>Looking for fonts</source>
+            <translation>Hledání písem</translation>
+        </message>
+        <message>
+            <source>No fonts match</source>
+            <translation>Žádná písma neodpovídají</translation>
+        </message>
+        <message>
+            <source>Apply</source>
+            <translation>Použít</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Zrušit</translation>
+        </message>
+        <message>
+            <source>Menus, windows and text in Wild OS and your other apps use this font. Text size stays as it is.</source>
+            <translation>Toto písmo používají nabídky, okna a text ve Wild OS i ve vašich dalších aplikacích. Velikost textu zůstane stejná.</translation>
+        </message>
+    </context>
+    <context>
         <name>Fonts</name>
         <message>
             <source>No fonts were installed</source>
@@ -5922,6 +5968,34 @@
         <message>
             <source>Keep it</source>
             <translation>Ponechat</translation>
+        </message>
+        <message>
+            <source>Font</source>
+            <translation>Písmo</translation>
+        </message>
+        <message>
+            <source>The font for menus, windows and text in every app</source>
+            <translation>Písmo nabídek, oken a textu ve všech aplikacích</translation>
+        </message>
+        <message>
+            <source>Text size</source>
+            <translation>Velikost textu</translation>
+        </message>
+        <message>
+            <source>Makes text larger across every app</source>
+            <translation>Zvětší text ve všech aplikacích</translation>
+        </message>
+        <message>
+            <source>Reset to Wild OS default</source>
+            <translation>Obnovit výchozí písmo Wild OS</translation>
+        </message>
+        <message>
+            <source>Go back to %1, the font Wild OS is designed in</source>
+            <translation>Vrátit se k písmu %1, ve kterém je Wild OS navržen</translation>
+        </message>
+        <message>
+            <source>Reset</source>
+            <translation>Obnovit</translation>
         </message>
     </context>
     <context>
@@ -12370,10 +12444,6 @@
             <translation>Písma</translation>
         </message>
         <message>
-            <source>Install and remove fonts</source>
-            <translation>Instalace a odebírání písem</translation>
-        </message>
-        <message>
             <source>Apps</source>
             <translation>Aplikace</translation>
         </message>
@@ -12741,6 +12811,10 @@
             <source>What is using space on each drive</source>
             <translation>Co zabírá místo na jednotlivých jednotkách</translation>
         </message>
+        <message>
+            <source>The font for every app, install and remove fonts</source>
+            <translation>Písmo všech aplikací, instalace a odebrání písem</translation>
+        </message>
     </context>
     <context>
         <name>PairDialog</name>
@@ -13062,6 +13136,14 @@
         <message>
             <source>Show or hide This computer, your files and the Recycle Bin</source>
             <translation>Zobrazit nebo skrýt Tento počítač, vaše soubory a Koš</translation>
+        </message>
+        <message>
+            <source>Font</source>
+            <translation>Písmo</translation>
+        </message>
+        <message>
+            <source>The font for menus, windows and text in every app</source>
+            <translation>Písmo nabídek, oken a textu ve všech aplikacích</translation>
         </message>
     </context>
     <context>

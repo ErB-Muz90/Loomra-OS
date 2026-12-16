@@ -5780,6 +5780,52 @@
         </message>
     </context>
     <context>
+        <name>FontButton</name>
+        <message>
+            <source>Font, %1</source>
+            <translation>Tipus de lletra, %1</translation>
+        </message>
+    </context>
+    <context>
+        <name>FontPickerDialog</name>
+        <message>
+            <source>Choose a font</source>
+            <translation>Trieu un tipus de lletra</translation>
+        </message>
+        <message>
+            <source>Search fonts</source>
+            <translation>Cerca tipus de lletra</translation>
+        </message>
+        <message>
+            <source>Fonts</source>
+            <translation>Tipus de lletra</translation>
+        </message>
+        <message>
+            <source>Wild OS default</source>
+            <translation>Predeterminat de Wild OS</translation>
+        </message>
+        <message>
+            <source>Looking for fonts</source>
+            <translation>S'estan cercant tipus de lletra</translation>
+        </message>
+        <message>
+            <source>No fonts match</source>
+            <translation>Cap tipus de lletra coincideix</translation>
+        </message>
+        <message>
+            <source>Apply</source>
+            <translation>Aplica</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Cancel·la</translation>
+        </message>
+        <message>
+            <source>Menus, windows and text in Wild OS and your other apps use this font. Text size stays as it is.</source>
+            <translation>Els menús, les finestres i el text de Wild OS i de les altres aplicacions fan servir aquest tipus de lletra. La mida del text no canvia.</translation>
+        </message>
+    </context>
+    <context>
         <name>Fonts</name>
         <message>
             <source>No fonts were installed</source>
@@ -5919,6 +5965,34 @@
         <message>
             <source>Keep it</source>
             <translation>Conserva'l</translation>
+        </message>
+        <message>
+            <source>Font</source>
+            <translation>Tipus de lletra</translation>
+        </message>
+        <message>
+            <source>The font for menus, windows and text in every app</source>
+            <translation>El tipus de lletra dels menús, les finestres i el text de totes les aplicacions</translation>
+        </message>
+        <message>
+            <source>Text size</source>
+            <translation>Mida del text</translation>
+        </message>
+        <message>
+            <source>Makes text larger across every app</source>
+            <translation>Fa el text més gran a totes les aplicacions</translation>
+        </message>
+        <message>
+            <source>Reset to Wild OS default</source>
+            <translation>Restableix el predeterminat de Wild OS</translation>
+        </message>
+        <message>
+            <source>Go back to %1, the font Wild OS is designed in</source>
+            <translation>Torna a %1, el tipus de lletra amb què s'ha dissenyat Wild OS</translation>
+        </message>
+        <message>
+            <source>Reset</source>
+            <translation>Restableix</translation>
         </message>
     </context>
     <context>
@@ -12362,10 +12436,6 @@
             <translation>Tipus de lletra</translation>
         </message>
         <message>
-            <source>Install and remove fonts</source>
-            <translation>Instal·la i elimina tipus de lletra</translation>
-        </message>
-        <message>
             <source>Apps</source>
             <translation>Aplicacions</translation>
         </message>
@@ -12733,6 +12803,10 @@
             <source>What is using space on each drive</source>
             <translation>Què ocupa espai a cada unitat</translation>
         </message>
+        <message>
+            <source>The font for every app, install and remove fonts</source>
+            <translation>El tipus de lletra de totes les aplicacions, instal·lar i suprimir tipus de lletra</translation>
+        </message>
     </context>
     <context>
         <name>PairDialog</name>
@@ -13054,6 +13128,14 @@
         <message>
             <source>Show or hide This computer, your files and the Recycle Bin</source>
             <translation>Mostra o amaga Aquest ordinador, els teus fitxers i la Paperera de reciclatge</translation>
+        </message>
+        <message>
+            <source>Font</source>
+            <translation>Tipus de lletra</translation>
+        </message>
+        <message>
+            <source>The font for menus, windows and text in every app</source>
+            <translation>El tipus de lletra dels menús, les finestres i el text de totes les aplicacions</translation>
         </message>
     </context>
     <context>

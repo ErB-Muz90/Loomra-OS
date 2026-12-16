@@ -5777,6 +5777,52 @@
         </message>
     </context>
     <context>
+        <name>FontButton</name>
+        <message>
+            <source>Font, %1</source>
+            <translation>Font, %1</translation>
+        </message>
+    </context>
+    <context>
+        <name>FontPickerDialog</name>
+        <message>
+            <source>Choose a font</source>
+            <translation>Pilih font</translation>
+        </message>
+        <message>
+            <source>Search fonts</source>
+            <translation>Cari font</translation>
+        </message>
+        <message>
+            <source>Fonts</source>
+            <translation>Font</translation>
+        </message>
+        <message>
+            <source>Wild OS default</source>
+            <translation>Bawaan Wild OS</translation>
+        </message>
+        <message>
+            <source>Looking for fonts</source>
+            <translation>Mencari font</translation>
+        </message>
+        <message>
+            <source>No fonts match</source>
+            <translation>Tidak ada font yang cocok</translation>
+        </message>
+        <message>
+            <source>Apply</source>
+            <translation>Terapkan</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Batal</translation>
+        </message>
+        <message>
+            <source>Menus, windows and text in Wild OS and your other apps use this font. Text size stays as it is.</source>
+            <translation>Menu, jendela, dan teks di Wild OS dan aplikasi Anda lainnya menggunakan font ini. Ukuran teks tetap sama.</translation>
+        </message>
+    </context>
+    <context>
         <name>Fonts</name>
         <message>
             <source>No fonts were installed</source>
@@ -5916,6 +5962,34 @@
         <message>
             <source>Keep it</source>
             <translation>Pertahankan</translation>
+        </message>
+        <message>
+            <source>Font</source>
+            <translation>Font</translation>
+        </message>
+        <message>
+            <source>The font for menus, windows and text in every app</source>
+            <translation>Font untuk menu, jendela, dan teks di setiap aplikasi</translation>
+        </message>
+        <message>
+            <source>Text size</source>
+            <translation>Ukuran teks</translation>
+        </message>
+        <message>
+            <source>Makes text larger across every app</source>
+            <translation>Membuat teks lebih besar di setiap aplikasi</translation>
+        </message>
+        <message>
+            <source>Reset to Wild OS default</source>
+            <translation>Atur ulang ke bawaan Wild OS</translation>
+        </message>
+        <message>
+            <source>Go back to %1, the font Wild OS is designed in</source>
+            <translation>Kembali ke %1, font yang dipakai dalam desain Wild OS</translation>
+        </message>
+        <message>
+            <source>Reset</source>
+            <translation>Atur ulang</translation>
         </message>
     </context>
     <context>
@@ -12354,10 +12428,6 @@
             <translation>Font</translation>
         </message>
         <message>
-            <source>Install and remove fonts</source>
-            <translation>Instal dan hapus font</translation>
-        </message>
-        <message>
             <source>Apps</source>
             <translation>Aplikasi</translation>
         </message>
@@ -12725,6 +12795,10 @@
             <source>What is using space on each drive</source>
             <translation>Apa yang memakai ruang di setiap drive</translation>
         </message>
+        <message>
+            <source>The font for every app, install and remove fonts</source>
+            <translation>Font untuk setiap aplikasi, pasang dan hapus font</translation>
+        </message>
     </context>
     <context>
         <name>PairDialog</name>
@@ -13046,6 +13120,14 @@
         <message>
             <source>Show or hide This computer, your files and the Recycle Bin</source>
             <translation>Tampilkan atau sembunyikan Komputer ini, file Anda, dan Keranjang Sampah</translation>
+        </message>
+        <message>
+            <source>Font</source>
+            <translation>Font</translation>
+        </message>
+        <message>
+            <source>The font for menus, windows and text in every app</source>
+            <translation>Font untuk menu, jendela, dan teks di setiap aplikasi</translation>
         </message>
     </context>
     <context>

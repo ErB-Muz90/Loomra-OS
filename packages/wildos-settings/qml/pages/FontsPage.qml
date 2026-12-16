@@ -5,9 +5,10 @@ import QtQuick.Layouts
 import WildOS.Settings
 import WildOS.UI as UI
 
-// Fonts, after Windows 11's Personalisation > Fonts: install a font file
-// for your account, search the fonts on this computer with a line of each,
-// and remove the ones you installed. Text size is on Personalisation.
+// Fonts, after Windows 11's Personalisation > Fonts: the font Wild OS and
+// every app use, and the text size beside it; install a font file for your
+// account, search the fonts on this computer with a line of each, and
+// remove the ones you installed.
 PageScroll {
     id: page
 
@@ -31,6 +32,45 @@ PageScroll {
 
     Notice {
         id: notice
+    }
+
+    UI.Card {
+        Layout.fillWidth: true
+
+        Column {
+            width: parent.width
+
+            UI.SettingRow {
+                title: qsTr("Font")
+                description: qsTr("The font for menus, windows and text in every app")
+
+                FontButton {
+                    anchors.verticalCenter: parent.verticalCenter
+                    onClicked: fontPicker.start()
+                }
+            }
+
+            UI.SettingRow {
+                title: qsTr("Text size")
+                description: qsTr("Makes text larger across every app")
+
+                TextSizeBox {
+                    anchors.verticalCenter: parent.verticalCenter
+                }
+            }
+
+            UI.SettingRow {
+                visible: System.fontFamily !== System.defaultFontFamily
+                title: qsTr("Reset to Wild OS default")
+                description: qsTr("Go back to %1, the font Wild OS is designed in").arg(System.defaultFontFamily)
+
+                UI.Button {
+                    anchors.verticalCenter: parent.verticalCenter
+                    text: qsTr("Reset")
+                    onClicked: System.setFontFamily(System.defaultFontFamily)
+                }
+            }
+        }
     }
 
     UI.Card {
@@ -168,5 +208,9 @@ PageScroll {
                 onClicked: confirm.close()
             }
         ]
+    }
+
+    FontPickerDialog {
+        id: fontPicker
     }
 }

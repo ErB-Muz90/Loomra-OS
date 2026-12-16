@@ -5780,6 +5780,52 @@
         </message>
     </context>
     <context>
+        <name>FontButton</name>
+        <message>
+            <source>Font, %1</source>
+            <translation>Teckensnitt, %1</translation>
+        </message>
+    </context>
+    <context>
+        <name>FontPickerDialog</name>
+        <message>
+            <source>Choose a font</source>
+            <translation>Välj ett teckensnitt</translation>
+        </message>
+        <message>
+            <source>Search fonts</source>
+            <translation>Sök efter teckensnitt</translation>
+        </message>
+        <message>
+            <source>Fonts</source>
+            <translation>Teckensnitt</translation>
+        </message>
+        <message>
+            <source>Wild OS default</source>
+            <translation>Wild OS-standard</translation>
+        </message>
+        <message>
+            <source>Looking for fonts</source>
+            <translation>Söker efter teckensnitt</translation>
+        </message>
+        <message>
+            <source>No fonts match</source>
+            <translation>Inga teckensnitt matchar</translation>
+        </message>
+        <message>
+            <source>Apply</source>
+            <translation>Tillämpa</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Avbryt</translation>
+        </message>
+        <message>
+            <source>Menus, windows and text in Wild OS and your other apps use this font. Text size stays as it is.</source>
+            <translation>Menyer, fönster och text i Wild OS och dina andra appar använder det här teckensnittet. Textstorleken är oförändrad.</translation>
+        </message>
+    </context>
+    <context>
         <name>Fonts</name>
         <message>
             <source>No fonts were installed</source>
@@ -5919,6 +5965,34 @@
         <message>
             <source>Keep it</source>
             <translation>Behåll det</translation>
+        </message>
+        <message>
+            <source>Font</source>
+            <translation>Teckensnitt</translation>
+        </message>
+        <message>
+            <source>The font for menus, windows and text in every app</source>
+            <translation>Teckensnittet för menyer, fönster och text i alla appar</translation>
+        </message>
+        <message>
+            <source>Text size</source>
+            <translation>Textstorlek</translation>
+        </message>
+        <message>
+            <source>Makes text larger across every app</source>
+            <translation>Gör text större i alla appar</translation>
+        </message>
+        <message>
+            <source>Reset to Wild OS default</source>
+            <translation>Återställ till Wild OS-standard</translation>
+        </message>
+        <message>
+            <source>Go back to %1, the font Wild OS is designed in</source>
+            <translation>Gå tillbaka till %1, teckensnittet Wild OS är formgivet i</translation>
+        </message>
+        <message>
+            <source>Reset</source>
+            <translation>Återställ</translation>
         </message>
     </context>
     <context>
@@ -12362,10 +12436,6 @@
             <translation>Teckensnitt</translation>
         </message>
         <message>
-            <source>Install and remove fonts</source>
-            <translation>Installera och ta bort teckensnitt</translation>
-        </message>
-        <message>
             <source>Apps</source>
             <translation>Appar</translation>
         </message>
@@ -12733,6 +12803,10 @@
             <source>What is using space on each drive</source>
             <translation>Vad som använder utrymme på varje enhet</translation>
         </message>
+        <message>
+            <source>The font for every app, install and remove fonts</source>
+            <translation>Teckensnittet för alla appar, installera och ta bort teckensnitt</translation>
+        </message>
     </context>
     <context>
         <name>PairDialog</name>
@@ -13054,6 +13128,14 @@
         <message>
             <source>Show or hide This computer, your files and the Recycle Bin</source>
             <translation>Visa eller dölj Den här datorn, dina filer och Papperskorgen</translation>
+        </message>
+        <message>
+            <source>Font</source>
+            <translation>Teckensnitt</translation>
+        </message>
+        <message>
+            <source>The font for menus, windows and text in every app</source>
+            <translation>Teckensnittet för menyer, fönster och text i alla appar</translation>
         </message>
     </context>
     <context>

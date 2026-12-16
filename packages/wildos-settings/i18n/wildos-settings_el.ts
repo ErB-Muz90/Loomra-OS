@@ -5780,6 +5780,52 @@
         </message>
     </context>
     <context>
+        <name>FontButton</name>
+        <message>
+            <source>Font, %1</source>
+            <translation>Γραμματοσειρά, %1</translation>
+        </message>
+    </context>
+    <context>
+        <name>FontPickerDialog</name>
+        <message>
+            <source>Choose a font</source>
+            <translation>Επιλέξτε γραμματοσειρά</translation>
+        </message>
+        <message>
+            <source>Search fonts</source>
+            <translation>Αναζήτηση γραμματοσειρών</translation>
+        </message>
+        <message>
+            <source>Fonts</source>
+            <translation>Γραμματοσειρές</translation>
+        </message>
+        <message>
+            <source>Wild OS default</source>
+            <translation>Προεπιλογή του Wild OS</translation>
+        </message>
+        <message>
+            <source>Looking for fonts</source>
+            <translation>Αναζήτηση γραμματοσειρών</translation>
+        </message>
+        <message>
+            <source>No fonts match</source>
+            <translation>Καμία γραμματοσειρά δεν ταιριάζει</translation>
+        </message>
+        <message>
+            <source>Apply</source>
+            <translation>Εφαρμογή</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Άκυρο</translation>
+        </message>
+        <message>
+            <source>Menus, windows and text in Wild OS and your other apps use this font. Text size stays as it is.</source>
+            <translation>Τα μενού, τα παράθυρα και το κείμενο στο Wild OS και στις άλλες εφαρμογές σας χρησιμοποιούν αυτήν τη γραμματοσειρά. Το μέγεθος κειμένου μένει ίδιο.</translation>
+        </message>
+    </context>
+    <context>
         <name>Fonts</name>
         <message>
             <source>No fonts were installed</source>
@@ -5919,6 +5965,34 @@
         <message>
             <source>Keep it</source>
             <translation>Διατήρηση</translation>
+        </message>
+        <message>
+            <source>Font</source>
+            <translation>Γραμματοσειρά</translation>
+        </message>
+        <message>
+            <source>The font for menus, windows and text in every app</source>
+            <translation>Η γραμματοσειρά για μενού, παράθυρα και κείμενο σε κάθε εφαρμογή</translation>
+        </message>
+        <message>
+            <source>Text size</source>
+            <translation>Μέγεθος κειμένου</translation>
+        </message>
+        <message>
+            <source>Makes text larger across every app</source>
+            <translation>Κάνει το κείμενο μεγαλύτερο σε όλες τις εφαρμογές</translation>
+        </message>
+        <message>
+            <source>Reset to Wild OS default</source>
+            <translation>Επαναφορά στην προεπιλογή του Wild OS</translation>
+        </message>
+        <message>
+            <source>Go back to %1, the font Wild OS is designed in</source>
+            <translation>Επιστροφή στη %1, τη γραμματοσειρά με την οποία σχεδιάστηκε το Wild OS</translation>
+        </message>
+        <message>
+            <source>Reset</source>
+            <translation>Επαναφορά</translation>
         </message>
     </context>
     <context>
@@ -12362,10 +12436,6 @@
             <translation>Γραμματοσειρές</translation>
         </message>
         <message>
-            <source>Install and remove fonts</source>
-            <translation>Εγκατάσταση και κατάργηση γραμματοσειρών</translation>
-        </message>
-        <message>
             <source>Apps</source>
             <translation>Εφαρμογές</translation>
         </message>
@@ -12733,6 +12803,10 @@
             <source>What is using space on each drive</source>
             <translation>Τι καταλαμβάνει χώρο σε κάθε μονάδα δίσκου</translation>
         </message>
+        <message>
+            <source>The font for every app, install and remove fonts</source>
+            <translation>Η γραμματοσειρά για κάθε εφαρμογή, εγκατάσταση και κατάργηση γραμματοσειρών</translation>
+        </message>
     </context>
     <context>
         <name>PairDialog</name>
@@ -13054,6 +13128,14 @@
         <message>
             <source>Show or hide This computer, your files and the Recycle Bin</source>
             <translation>Εμφάνιση ή απόκρυψη για Αυτός ο υπολογιστής, τα αρχεία σας και τον Κάδος ανακύκλωσης</translation>
+        </message>
+        <message>
+            <source>Font</source>
+            <translation>Γραμματοσειρά</translation>
+        </message>
+        <message>
+            <source>The font for menus, windows and text in every app</source>
+            <translation>Η γραμματοσειρά για μενού, παράθυρα και κείμενο σε κάθε εφαρμογή</translation>
         </message>
     </context>
     <context>
