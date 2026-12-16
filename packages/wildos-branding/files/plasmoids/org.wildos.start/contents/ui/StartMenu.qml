@@ -3,6 +3,7 @@ pragma ComponentBehavior: Bound
 import QtQuick
 import QtQuick.Layouts
 import org.kde.ksvg as KSvg
+import org.kde.plasma.plasmoid
 import org.kde.plasma.private.sessions as Sessions
 import WildOS.UI as UI
 
@@ -40,12 +41,148 @@ FocusScope {
     readonly property real contentWidth: Style.menuWidth - edgeLeft - edgeRight
     readonly property real contentHeight: glassHeight - edgeTop - edgeBottom
 
-    Layout.minimumWidth: contentWidth
-    Layout.preferredWidth: contentWidth
-    Layout.maximumWidth: contentWidth
-    Layout.minimumHeight: contentHeight
-    Layout.preferredHeight: contentHeight
-    Layout.maximumHeight: contentHeight
+    // Start can be made bigger by dragging its top or side edge, as on
+    // Windows 10. Plasma's pop-up offers a resize grip on every edge away
+    // from the taskbar and only lets it work while the Layout maximum is
+    // above the minimum, so the maximum is held at the most whole pinned
+    // columns and rows the screen has room for. Each taskbar's Start keeps
+    // its own size, so each screen does.
+    property int extraColumns: Plasmoid.configuration.extraColumns
+    property int extraRows: Plasmoid.configuration.extraRows
+    readonly property real columnStep: (Style.menuWidth - 2 * (border + Style.padSide) + home.pinnedGrid.gap) / 6
+    readonly property real rowStep: home.pinnedGrid.cellHeight
+
+    // Copied from the start page by hand rather than bound, so that a
+    // window resize the new smallest size forces is not taken for a drag.
+    property real minWidth: 0
+    property real minHeight: 0
+    property bool holding: false
+    onContentWidthChanged: followContent()
+    onContentHeightChanged: followContent()
+
+    function followContent(): void {
+        holding = true;
+        minWidth = contentWidth;
+        minHeight = contentHeight;
+        Qt.callLater(menu.releaseContent);
+    }
+
+    // A drag still going on is left alone; the snap that ends it sets the
+    // size.
+    function releaseContent(): void {
+        holding = false;
+        if (!snap.running) {
+            applySize();
+        }
+    }
+
+    // The work area less the gap Plasma leaves around a pop-up, and never
+    // more than Plasma lets a pop-up take: 95% of the screen.
+    readonly property real popupGap: 14
+    readonly property size screenRoom: {
+        const containment = Plasmoid.containment;
+        const screen = containment ? containment.screenGeometry : null;
+        if (!screen || screen.width <= 0 || screen.height <= 0) {
+            return Qt.size(0, 0);
+        }
+        const area = containment.availableScreenRect;
+        const free = area && area.width > 0 && area.height > 0 ? area : screen;
+        return Qt.size(Math.min(free.width - 2 * popupGap, Math.floor(screen.width * 0.95)) - edgeLeft - edgeRight,
+            Math.min(free.height - 2 * popupGap, Math.floor(screen.height * 0.95)) - edgeTop - edgeBottom);
+    }
+    readonly property int maxExtraColumns: Math.max(0, Math.floor((screenRoom.width - minWidth) / columnStep))
+    readonly property int maxExtraRows: Math.max(0, Math.floor((screenRoom.height - minHeight) / rowStep))
+    // A size chosen on a bigger screen is kept for it; here Start shows the
+    // most that fits.
+    readonly property int shownColumns: Math.min(extraColumns, maxExtraColumns)
+    readonly property int shownRows: Math.min(extraRows, maxExtraRows)
+    readonly property real wantedWidth: minWidth + shownColumns * columnStep
+    readonly property real wantedHeight: minHeight + shownRows * rowStep
+
+    // Only moved by applySize: a new preferred size makes Plasma resize the
+    // window, which in the middle of a drag would fight the pointer.
+    property real sizedWidth: 0
+    property real sizedHeight: 0
+
+    Layout.minimumWidth: minWidth
+    Layout.preferredWidth: sizedWidth
+    Layout.maximumWidth: minWidth + maxExtraColumns * columnStep
+    Layout.minimumHeight: minHeight
+    Layout.preferredHeight: sizedHeight
+    Layout.maximumHeight: minHeight + maxExtraRows * rowStep
+
+    // Plasma reopens the pop-up at the size it had when it last closed, from
+    // its own popupWidth and popupHeight settings, and from then on ignores
+    // the preferred size, so the window itself is set.
+    function applySize(): void {
+        sizedWidth = wantedWidth;
+        sizedHeight = wantedHeight;
+        const popupWindow = menu.Window.window;
+        if (!popupWindow || minWidth <= 0 || minHeight <= 0) {
+            return;
+        }
+        const w = Math.round(wantedWidth + edgeLeft + edgeRight);
+        const h = Math.round(wantedHeight + edgeTop + edgeBottom);
+        if (popupWindow.width !== w) {
+            popupWindow.width = w;
+        }
+        if (popupWindow.height !== h) {
+            popupWindow.height = h;
+        }
+    }
+
+    // While an edge is dragged the pins take the nearest whole number of
+    // columns and rows, squeezing or spreading a little between them. When
+    // the pointer rests the window snaps to that size, and only then is it
+    // saved. Width and height are followed apart, as the window reports
+    // them one at a time.
+    function dragging(): bool {
+        const popupWindow = menu.Window.window;
+        return !holding && launcher.expanded && !!popupWindow && popupWindow.visible && minWidth > 0 && minHeight > 0;
+    }
+
+    onWidthChanged: {
+        if (!dragging()) {
+            return;
+        }
+        const columns = Math.max(0, Math.min(maxExtraColumns, Math.round((width - minWidth) / columnStep)));
+        if (columns !== shownColumns) {
+            extraColumns = columns;
+        }
+        if (Math.abs(width - wantedWidth) > 1) {
+            snap.restart();
+        }
+    }
+    onHeightChanged: {
+        if (!dragging()) {
+            return;
+        }
+        const rows = Math.max(0, Math.min(maxExtraRows, Math.round((height - minHeight) / rowStep)));
+        if (rows !== shownRows) {
+            extraRows = rows;
+        }
+        if (Math.abs(height - wantedHeight) > 1) {
+            snap.restart();
+        }
+    }
+
+    function keepSize(): void {
+        if (Plasmoid.configuration.extraColumns !== extraColumns) {
+            Plasmoid.configuration.extraColumns = extraColumns;
+        }
+        if (Plasmoid.configuration.extraRows !== extraRows) {
+            Plasmoid.configuration.extraRows = extraRows;
+        }
+    }
+
+    Timer {
+        id: snap
+        interval: 350
+        onTriggered: {
+            menu.keepSize();
+            menu.applySize();
+        }
+    }
 
     focus: true
 
@@ -290,10 +427,15 @@ FocusScope {
         target: menu.launcher
         function onExpandedChanged() {
             if (menu.launcher.expanded) {
+                menu.applySize();
                 menu.centrePopup();
                 menu.reset();
                 menu.openRequestedView();
             } else {
+                if (snap.running) {
+                    snap.stop();
+                    menu.keepSize();
+                }
                 powerMenu.close();
                 contextMenu.close();
             }
@@ -420,6 +562,8 @@ FocusScope {
                 dx: -UI.Style.travelMedium
             }
             launcher: menu.launcher
+            extraColumns: menu.shownColumns
+            extraRows: menu.shownRows
             onAllAppsRequested: menu.showAllApps()
             onMoreRequested: home.showAllRecents = !home.showAllRecents
             onLeaveUp: menu.focusSearch()
@@ -523,6 +667,9 @@ FocusScope {
     }
 
     Component.onCompleted: {
+        minWidth = contentWidth;
+        minHeight = contentHeight;
+        applySize();
         centrePopup();
         reset();
         openRequestedView();

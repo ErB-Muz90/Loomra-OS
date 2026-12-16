@@ -1,3 +1,19 @@
+wildos-branding (0.1.208) trixie; urgency=medium
+
+  * Start can be made bigger by dragging its top or side edge, as on
+    Windows 10. It grows a whole column or row of pinned apps at a time,
+    settles on the nearest one when you let go, and opens at that size
+    from then on. Each screen's Start keeps its own size.
+  * A wider Start shows more pinned apps on each row and more recent
+    files side by side; a taller one shows more rows of pinned apps
+    before they scroll, and more files under More.
+  * The resize pointer on Start's edges now does what it shows: before,
+    the edges offered a resize that Start would not take.
+  * The arrow keys move through the Alt+Tab switcher again, and its hint
+    says Shift+Tab goes back.
+
+ -- Wild OS Developers <dev@wildos.io>  Wed, 16 Dec 2026 16:05:02 +0000
+
 wildos-branding (0.1.207) trixie; urgency=medium
 
   * Clicking a brightness slider in quick settings moves the knob once,

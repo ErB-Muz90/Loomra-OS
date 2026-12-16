@@ -21,6 +21,16 @@
             <label>Folders on the pinned grid, as JSON: a list of {id, name, apps}, apps being favourite ids in the folder's order. The apps stay pinned; a folder sits where its first app is among the pins.</label>
             <default></default>
         </entry>
+        <entry name="extraColumns" type="Int">
+            <label>Pinned columns Start has been dragged wider by, past its own six.</label>
+            <default>0</default>
+            <min>0</min>
+        </entry>
+        <entry name="extraRows" type="Int">
+            <label>Pinned rows Start has been dragged taller by, past its own three.</label>
+            <default>0</default>
+            <min>0</min>
+        </entry>
         <entry name="favoritesPortedToKAstats" type="Bool">
             <label>Whether the default pins have been copied into the activity manager.</label>
             <default>false</default>
