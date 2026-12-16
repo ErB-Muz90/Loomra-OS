@@ -269,6 +269,12 @@ public:
     Q_INVOKABLE QString accountForKey(const QString &key) const;
 
     Q_INVOKABLE void search(const QString &text);
+    // Enter in the search box: when this PC has fewer than five results,
+    // the server is asked as well, even with Search in > server off.
+    Q_INVOKABLE void searchEntered();
+    // The best matches from the search index for the suggestions under the
+    // box: [{key, subject, from, date}].
+    Q_INVOKABLE QVariantList topMessages(const QString &text, int limit = 3) const;
     Q_INVOKABLE void clearSearch();
     Q_INVOKABLE void setSearchOption(const QString &name, const QVariant &value);
     // Several at once, searching again only once.
@@ -705,6 +711,10 @@ private:
     QByteArray searchRefiners() const;
     void addSearchRows(int generation, const QList<MessageRow> &rows);
     void searchPassDone(int generation);
+    void searchServer(int generation);
+    // The search Enter was pressed for, which asks the server when this PC
+    // finds too little.
+    int m_serverWanted = 0;
     QString m_syncStatus;
     int m_generation = 0;
     int m_loading = 0;

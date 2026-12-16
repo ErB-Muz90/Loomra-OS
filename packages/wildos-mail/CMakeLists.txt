@@ -55,6 +55,7 @@ qt_add_qml_module(wildos-mail
         src/tasksengine.cpp src/tasksengine.h
         src/senderimages.cpp src/senderimages.h
         src/dataservice.cpp src/dataservice.h
+        src/searchindex.cpp src/searchindex.h
         src/apps.h
         src/formats.h
 )

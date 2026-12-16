@@ -599,7 +599,10 @@ UI.AppWindow {
                                 }
                             }
                         }
-                        return out.slice(0, 8);
+                        // Messages the index finds, opened straight from the list.
+                        const messages = typed.length >= 3 ? MailEngine.topMessages(text.trim(), 3).map(hit => (
+                            { kind: "message", key: hit.key, text: text.trim(), name: hit.subject, detail: hit.from })) : [];
+                        return out.slice(0, 8 - messages.length).concat(messages);
                     }
                     function remember(words) {
                         const w = words.trim();
@@ -614,6 +617,9 @@ UI.AppWindow {
                         text = entry.text;
                         remember(entry.text);
                         MailEngine.search(entry.text);
+                        if (entry.key) {
+                            MailEngine.selected = entry.key;
+                        }
                     }
                     onSuggestionsChanged: suggested = -1
                     onTextEdited: suggestionsDismissed = false
@@ -678,10 +684,10 @@ UI.AppWindow {
                                     color: suggestionMouse.pressed ? UI.Style.surfacePressed : suggestion.lit || suggestionMouse.containsMouse ? UI.Style.surfaceSelected : "transparent"
                                 }
                                 MailIcon {
-                                    visible: suggestion.modelData.kind === "recent"
+                                    visible: suggestion.modelData.kind === "recent" || suggestion.modelData.kind === "message"
                                     x: 14
                                     anchors.verticalCenter: parent.verticalCenter
-                                    name: "clock"
+                                    name: suggestion.modelData.kind === "message" ? "mail" : "clock"
                                     size: 16
                                     color: UI.Style.iconMuted
                                 }
@@ -759,6 +765,7 @@ UI.AppWindow {
                             whenLoaded(tasksLoader, page => page.search(text));
                         } else {
                             MailEngine.search(text);
+                            MailEngine.searchEntered();
                         }
                     }
                 }

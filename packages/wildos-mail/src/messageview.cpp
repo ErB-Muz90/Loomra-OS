@@ -1,5 +1,6 @@
 #include "messageview.h"
 #include "formats.h"
+#include "searchindex.h"
 
 #include <QClipboard>
 #include <QDateTime>
@@ -592,6 +593,9 @@ void MessageView::load()
             g_clear_object(&stream);
         } else if (CamelFolder *folder = engine->folderSync(accountId, folderName, &error)) {
             message = camel_folder_get_message_sync(folder, uid.toUtf8().constData(), nullptr, &error);
+            if (message) {
+                SearchIndex::instance().noteCached(folder, accountId, folderName, uid);
+            }
             result->receiptAnswered = camel_folder_get_message_user_flag(folder, uid.toUtf8().constData(), "$MDNSent");
             // Mail sent from here and drafts never ask.
             const guint32 flags = camel_folder_get_message_flags(folder, uid.toUtf8().constData());

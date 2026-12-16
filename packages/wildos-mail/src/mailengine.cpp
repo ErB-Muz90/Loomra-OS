@@ -41,6 +41,7 @@
 #include <algorithm>
 
 #include "camelsession.h"
+#include "searchindex.h"
 
 #include <gio/gio.h>
 
@@ -389,6 +390,9 @@ MailEngine::MailEngine(QObject *parent)
     // Reading the mail kept on this PC takes a few workers at most; the
     // shared pool stays free for the servers.
     m_localPool.setMaxThreadCount(3);
+    // Once the accounts have listed their folders, the search index
+    // catches up with mail kept before it last ran.
+    SearchIndex::instance().backfill(this, 30000);
 
     m_outboxTimer.setSingleShot(true);
     connect(&m_outboxTimer, &QTimer::timeout, this, &MailEngine::sendOutbox);
@@ -838,6 +842,7 @@ void MailEngine::connectAccount(const QString &id)
                 camel_offline_store_prepare_for_offline_sync(CAMEL_OFFLINE_STORE(s), nullptr, nullptr);
                 g_object_unref(s);
             }, [this]() {
+                SearchIndex::instance().backfill(this, 5000);
                 if (--m_downloading <= 0) {
                     m_downloading = 0;
                     setSyncStatus({});
@@ -1470,6 +1475,7 @@ void MailEngine::noteFolderChange(const QString &accountId, const QString &full,
     if (accountId.isEmpty() || !m_live.contains(accountId)) {
         return;
     }
+    SearchIndex::instance().folderChanged(this, accountId, full, added, removed);
     FolderChanges &c = m_folderChanges[accountId + keySep + full];
     c.accountId = accountId;
     c.full = full;
@@ -3014,95 +3020,6 @@ QByteArray headerMatch(const QString &query)
         + ") (header-contains \"cc\" " + q + "))";
 }
 
-QByteArray decodedBytes(CamelDataWrapper *wrapper)
-{
-    GByteArray *bytes = g_byte_array_new();
-    CamelStream *stream = camel_stream_mem_new_with_byte_array(bytes);
-    camel_data_wrapper_decode_to_stream_sync(wrapper, stream, nullptr, nullptr);
-    QByteArray out(reinterpret_cast<const char *>(bytes->data), int(bytes->len));
-    g_object_unref(stream);
-    return out;
-}
-
-QString partText(CamelMimePart *part)
-{
-    const QByteArray bytes = decodedBytes(camel_medium_get_content(CAMEL_MEDIUM(part)));
-    const char *charset = camel_content_type_param(camel_mime_part_get_content_type(part), "charset");
-    QStringDecoder decoder(charset && *charset ? charset : "UTF-8");
-    if (!decoder.isValid()) {
-        decoder = QStringDecoder(QStringDecoder::Utf8);
-    }
-    return decoder(bytes);
-}
-
-// The words a person reads in a message: its plain text, or its HTML with
-// the tags taken out. Attachments are left alone.
-void collectText(CamelMimePart *part, QString &plain, QString &html)
-{
-    CamelDataWrapper *content = camel_medium_get_content(CAMEL_MEDIUM(part));
-    if (!content) {
-        return;
-    }
-    if (CAMEL_IS_MULTIPART(content)) {
-        CamelMultipart *multi = CAMEL_MULTIPART(content);
-        for (guint i = 0; i < camel_multipart_get_number(multi); ++i) {
-            collectText(camel_multipart_get_part(multi, i), plain, html);
-        }
-        return;
-    }
-    const char *disposition = camel_mime_part_get_disposition(part);
-    if (disposition && g_ascii_strcasecmp(disposition, "attachment") == 0) {
-        return;
-    }
-    CamelContentType *type = camel_mime_part_get_content_type(part);
-    if (camel_content_type_is(type, "text", "plain")) {
-        plain += partText(part) + QLatin1Char('\n');
-    } else if (camel_content_type_is(type, "text", "html")) {
-        html += partText(part) + QLatin1Char('\n');
-    }
-}
-
-QString readableText(CamelMimeMessage *message)
-{
-    QString plain;
-    QString html;
-    collectText(CAMEL_MIME_PART(message), plain, html);
-    if (!plain.trimmed().isEmpty()) {
-        return plain.simplified();
-    }
-    static const QRegularExpression hidden(QStringLiteral("<(style|script|head)[^>]*>.*?</\\1>"),
-                                           QRegularExpression::CaseInsensitiveOption | QRegularExpression::DotMatchesEverythingOption);
-    static const QRegularExpression tags(QStringLiteral("<[^>]*>"));
-    html.remove(hidden);
-    html.replace(tags, QStringLiteral(" "));
-    html.replace(QLatin1String("&nbsp;"), QLatin1String(" ")).replace(QLatin1String("&amp;"), QLatin1String("&"));
-    html.replace(QLatin1String("&lt;"), QLatin1String("<")).replace(QLatin1String("&gt;"), QLatin1String(">"));
-    html.replace(QLatin1String("&quot;"), QLatin1String("\"")).replace(QLatin1String("&#39;"), QLatin1String("'"));
-    return html.simplified();
-}
-
-// A line of the message around the words found, as the list shows it.
-QString snippetAround(const QString &text, qsizetype at, qsizetype length)
-{
-    // About as much as one line of the list holds at its usual width.
-    qsizetype start = qMax<qsizetype>(0, at - 30);
-    qsizetype end = qMin<qsizetype>(text.size(), at + length + 50);
-    while (end < text.size() && end > at + length && !text.at(end).isSpace()) {
-        --end;
-    }
-    while (start > 0 && start < at && !text.at(start - 1).isSpace()) {
-        ++start;
-    }
-    QString out = text.mid(start, end - start).trimmed();
-    if (start > 0) {
-        out.prepend(QChar(0x2026));
-    }
-    if (end < text.size()) {
-        out.append(QChar(0x2026));
-    }
-    return out;
-}
-
 struct Candidate {
     QString accountId;
     QString folder;
@@ -3264,66 +3181,143 @@ void MailEngine::search(const QString &text)
             }
         }, Qt::QueuedConnection);
 
-        // Message text, read from the copies kept on this PC only, so a
-        // message never kept here is never fetched just to be searched.
-        std::sort(rest.begin(), rest.end(), [](const Candidate &a, const Candidate &b) {
+        // Message text, from the copies kept on this PC only, so a message
+        // never kept here is never fetched just to be searched. The index
+        // answers for what it holds at once; a kept message it doesn't hold
+        // yet is read here, once, and indexed on the way.
+        SearchIndex &index = SearchIndex::instance();
+        const QByteArray fts = SearchIndex::ftsQuery(query);
+        const QStringList words = query.split(QRegularExpression(QStringLiteral("\\s+")), Qt::SkipEmptyParts);
+        QHash<QString, QHash<QString, Candidate>> byFolder;
+        for (const Candidate &c : std::as_const(rest)) {
+            byFolder[c.accountId + keySep + c.folder].insert(c.uid, c);
+        }
+        struct Found {
+            Candidate c;
+            quint64 messageId = 0;
+            qint64 textId = 0;
+        };
+        QList<Found> hits;
+        QList<Candidate> notIndexed;
+        for (auto it = byFolder.cbegin(); it != byFolder.cend(); ++it) {
+            if (*cancel) {
+                return;
+            }
+            const Candidate any = it.value().cbegin().value();
+            for (const SearchIndex::Hit &h : index.match(any.accountId, any.folder, fts)) {
+                if (const auto c = it.value().constFind(h.uid); c != it.value().cend()) {
+                    hits.append({c.value(), h.messageId, h.textId});
+                }
+            }
+            const QSet<QString> held = index.indexed(any.accountId, any.folder);
+            for (const Candidate &c : it.value()) {
+                if (!held.contains(c.uid)) {
+                    notIndexed.append(c);
+                }
+            }
+        }
+        const auto newest = [](const Candidate &a, const Candidate &b) {
             return a.date > b.date;
+        };
+        std::sort(hits.begin(), hits.end(), [&newest](const Found &a, const Found &b) {
+            return newest(a.c, b.c);
         });
+        std::sort(notIndexed.begin(), notIndexed.end(), newest);
+
+        const auto snippet = [&query, &words](const QString &body) {
+            qsizetype at = body.indexOf(query, 0, Qt::CaseInsensitive);
+            qsizetype length = query.size();
+            for (qsizetype i = 0; at < 0 && i < words.size(); ++i) {
+                at = body.indexOf(words.at(i), 0, Qt::CaseInsensitive);
+                length = words.at(i).size();
+            }
+            return at < 0 ? QString() : snippetAround(body, at, length);
+        };
         QList<MessageRow> batch;
         QElapsedTimer sinceSent;
         sinceSent.start();
-        for (const Candidate &c : std::as_const(rest)) {
+        bool sentAny = false;
+        const auto send = [&](bool always) {
+            if (batch.isEmpty() || (!always && sinceSent.elapsed() <= 250)) {
+                return;
+            }
+            sentAny = true;
+            QMetaObject::invokeMethod(self, [self, generation, batch]() {
+                if (self) {
+                    self->addSearchRows(generation, batch);
+                }
+            }, Qt::QueuedConnection);
+            batch.clear();
+            sinceSent.restart();
+        };
+        const auto add = [&](const Candidate &c, const QString &body, quint64 storedId) {
+            CamelFolder *folder = opened.value(c.accountId + keySep + c.folder);
+            CamelMessageInfo *mi = folder ? camel_folder_get_message_info(folder, c.uid.toUtf8().constData()) : nullptr;
+            if (!mi) {
+                return;
+            }
+            MessageRow row = rowFrom(c.accountId, c.folder, mi);
+            g_object_unref(mi);
+            if (storedId != 0 && row.messageId != 0 && storedId != row.messageId) {
+                return;
+            }
+            const QString line = snippet(body);
+            if (!line.isEmpty()) {
+                row.preview = line;
+            }
+            batch.append(row);
+        };
+        // The first rows go at once, so results show while the rest are
+        // still being put together.
+        for (const Found &h : std::as_const(hits)) {
+            if (*cancel) {
+                return;
+            }
+            add(h.c, index.text(h.textId), h.messageId);
+            send(!sentAny && batch.size() >= 30);
+        }
+        send(true);
+        for (const Candidate &c : std::as_const(notIndexed)) {
             if (*cancel) {
                 return;
             }
             CamelFolder *folder = opened.value(c.accountId + keySep + c.folder);
-            CamelMimeMessage *message = folder ? camel_folder_get_message_cached(folder, c.uid.toUtf8().constData(), nullptr) : nullptr;
-            if (!message) {
+            if (!folder || !SearchIndex::isCached(folder, c.uid)) {
                 continue;
             }
-            const QString body = readableText(message);
-            g_object_unref(message);
-            const qsizetype at = body.indexOf(query, 0, Qt::CaseInsensitive);
-            if (at < 0) {
+            const QString body = index.indexNow(folder, c.accountId, c.folder, c.uid);
+            if (body.isEmpty() || !std::all_of(words.cbegin(), words.cend(), [&body](const QString &w) {
+                    return body.contains(w, Qt::CaseInsensitive);
+                })) {
                 continue;
             }
-            if (CamelMessageInfo *mi = camel_folder_get_message_info(folder, c.uid.toUtf8().constData())) {
-                MessageRow row = rowFrom(c.accountId, c.folder, mi);
-                row.preview = snippetAround(body, at, query.size());
-                batch.append(row);
-                g_object_unref(mi);
-            }
-            if (!batch.isEmpty() && sinceSent.elapsed() > 250) {
-                QMetaObject::invokeMethod(self, [self, generation, batch]() {
-                    if (self) {
-                        self->addSearchRows(generation, batch);
-                    }
-                }, Qt::QueuedConnection);
-                batch.clear();
-                sinceSent.restart();
-            }
+            add(c, body, 0);
+            send(false);
         }
-        QMetaObject::invokeMethod(self, [self, generation, batch]() {
-            if (self) {
-                self->addSearchRows(generation, batch);
-            }
-        }, Qt::QueuedConnection);
+        send(true);
     }, [this, generation]() {
         searchPassDone(generation);
     });
 
-    if (!server) {
-        return;
+    if (server) {
+        searchServer(generation);
     }
-    // The server: only accounts connected now, and the text match goes to
-    // the server through Camel's IMAP search.
+}
+
+// The server: only accounts connected now, and the text match goes to the
+// server through Camel's IMAP search.
+void MailEngine::searchServer(int generation)
+{
+    const QList<QPair<QString, QString>> folders = searchFolderList();
+    const QByteArray refiners = searchRefiners();
+    const std::shared_ptr<std::atomic_bool> cancel = m_searchCancel;
     QList<QPair<QString, QString>> online;
     for (const auto &pair : folders) {
         if (m_online && m_live.value(pair.first).connected) {
             online.append(pair);
         }
     }
-    const QByteArray serverExpr = "(match-all (and (body-contains " + searchQuoted(query) + ") " + refiners + "))";
+    const QByteArray serverExpr = "(match-all (and (body-contains " + searchQuoted(m_searchText) + ") " + refiners + "))";
     auto serverRows = std::make_shared<QList<MessageRow>>();
     run([this, online, serverExpr, serverRows, cancel]() {
         for (const auto &[accountId, full] : online) {
@@ -3352,6 +3346,17 @@ void MailEngine::search(const QString &text)
         addSearchRows(generation, *serverRows);
         searchPassDone(generation);
     });
+}
+
+void MailEngine::searchEntered()
+{
+    if (!searching() || m_searchOptions.value(QStringLiteral("server")).toBool()) {
+        return;
+    }
+    m_serverWanted = m_generation;
+    if (m_searchPasses == 0) {
+        searchPassDone(m_generation);
+    }
 }
 
 void MailEngine::addSearchRows(int generation, const QList<MessageRow> &rows)
@@ -3407,11 +3412,23 @@ void MailEngine::addSearchRows(int generation, const QList<MessageRow> &rows)
 
 void MailEngine::searchPassDone(int generation)
 {
-    if (generation != m_generation || m_searchPasses == 0) {
+    if (generation != m_generation) {
         return;
     }
-    --m_searchPasses;
-    Q_EMIT searchBusyChanged();
+    if (m_searchPasses > 0) {
+        --m_searchPasses;
+        Q_EMIT searchBusyChanged();
+    }
+    // Enter with next to nothing found on this PC asks the server too, as
+    // Outlook offers to search further.
+    if (m_searchPasses == 0 && m_serverWanted == generation) {
+        m_serverWanted = 0;
+        if (m_searchRows.size() < 5 && searching()) {
+            ++m_searchPasses;
+            Q_EMIT searchBusyChanged();
+            searchServer(generation);
+        }
+    }
 }
 
 void MailEngine::setSearchOption(const QString &name, const QVariant &value)
@@ -3467,6 +3484,48 @@ QVariantList MailEngine::searchSenders() const
     QVariantList out;
     for (const QString &address : addresses.mid(0, 8)) {
         out.append(QVariantMap{{QStringLiteral("name"), names.value(address)}, {QStringLiteral("address"), address}});
+    }
+    return out;
+}
+
+QVariantList MailEngine::topMessages(const QString &text, int limit) const
+{
+    QVariantList out;
+    for (const SearchIndex::Top &t : SearchIndex::instance().top(text, limit)) {
+        // Where the list would show it: a real folder rather than Gmail's
+        // All Mail, and never Deleted items or Junk email.
+        int pick = -1;
+        bool archived = false;
+        for (int i = 0; i < t.folders.size() && (pick < 0 || archived); ++i) {
+            const auto &folders = m_live.value(t.accountId).folders;
+            const auto f = std::find_if(folders.cbegin(), folders.cend(), [&](const FolderEntry &e) {
+                return e.fullName == t.folders.at(i);
+            });
+            if (f == folders.cend() || f->role == QLatin1String("trash") || f->role == QLatin1String("junk")) {
+                continue;
+            }
+            if (pick < 0 || f->role != QLatin1String("archive")) {
+                pick = i;
+                archived = f->role == QLatin1String("archive");
+            }
+        }
+        if (pick < 0) {
+            continue;
+        }
+        const QString key = t.accountId + keySep + t.folders.at(pick) + keySep + t.uids.at(pick);
+        if (m_pendingGone.contains(key)) {
+            continue;
+        }
+        QString name;
+        QString address;
+        parseAddress(t.sender.toUtf8().constData(), &name, &address);
+        out.append(QVariantMap{{QStringLiteral("key"), key},
+                               {QStringLiteral("subject"), t.subject.isEmpty() ? tr("(No subject)") : t.subject},
+                               {QStringLiteral("from"), name},
+                               {QStringLiteral("date"), QDateTime::fromSecsSinceEpoch(t.date)}});
+        if (out.size() >= limit) {
+            break;
+        }
     }
     return out;
 }
@@ -3812,6 +3871,7 @@ void MailEngine::removeAccount(const QString &id)
 {
     stopAccount(id);
     m_store.remove(id);
+    SearchIndex::instance().forgetAccount(id);
     // What was kept on this PC for the account goes with it.
     QDir(QStandardPaths::writableLocation(QStandardPaths::CacheLocation) + QStringLiteral("/") + id).removeRecursively();
     QDir(QStandardPaths::writableLocation(QStandardPaths::AppDataLocation) + QStringLiteral("/") + id).removeRecursively();
