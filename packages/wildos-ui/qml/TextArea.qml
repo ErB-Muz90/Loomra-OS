@@ -60,9 +60,12 @@ T.TextArea {
         radius: Style.radiusSm
         color: Style.surfaceSunken
         border.width: 1
-        border.color: control.error ? Style.danger : control.editingNow ? Style.accentBorderStrong : Style.borderField
-        Behavior on border.color {
-            ColorAnimation { duration: Style.hoverDuration; easing: Style.easeOut }
+        border.color: control.error ? Style.danger : Style.borderField
+
+        FieldFocusBar {
+            shown: control.editingNow
+            radius: parent.radius
+            color: control.error ? Style.danger : Style.accent
         }
     }
 

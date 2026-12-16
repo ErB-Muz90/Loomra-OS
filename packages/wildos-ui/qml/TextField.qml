@@ -2,8 +2,8 @@ import QtQuick
 import QtQuick.Templates as T
 
 // A single line of input: the sunken field from the artboards (surface
-// sunken, 1px 0.10 edge, radius 8, 36px, 13px text) whose edge turns
-// accent while typing, as wildos-settings SearchField does. `size: "large"`
+// sunken, 1px 0.10 edge, radius 8, 36px, 13px text) that shows WinUI's
+// 2px accent bar along its bottom while typing (FieldFocusBar). `size: "large"`
 // is the 42px, radius 10, 14px field of the account and installer forms
 // (Account.dc). A password field gets a show and hide button with
 // `revealable`. A right click, the Menu key or Shift+F10 opens the text
@@ -91,9 +91,12 @@ T.TextField {
         radius: control.large ? 10 : Style.radiusSm
         color: Style.surfaceSunken
         border.width: 1
-        border.color: control.error ? Style.danger : control.editingNow ? Style.accentBorderStrong : control.large ? Style.borderControl : Style.borderField
-        Behavior on border.color {
-            ColorAnimation { duration: Style.hoverDuration; easing: Style.easeOut }
+        border.color: control.error ? Style.danger : control.large ? Style.borderControl : Style.borderField
+
+        FieldFocusBar {
+            shown: control.editingNow
+            radius: parent.radius
+            color: control.error ? Style.danger : Style.accent
         }
     }
 

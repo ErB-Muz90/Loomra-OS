@@ -35,9 +35,11 @@ TextField {
         radius: field.pill ? field.height / 2 : Style.radiusSm
         color: Style.surfaceSunken
         border.width: 1
-        border.color: field.editingNow ? Style.accentBorderStrong : Style.borderField
-        Behavior on border.color {
-            ColorAnimation { duration: Style.hoverDuration; easing: Style.easeOut }
+        border.color: Style.borderField
+
+        FieldFocusBar {
+            shown: field.editingNow
+            radius: parent.radius
         }
     }
 
