@@ -80,9 +80,11 @@ ColumnLayout {
 
     Component.onCompleted: regroup()
 
-    // Every button in reading order, for the flyout's keyboard focus.
     // Clear all, as on Windows: the notifications slide away one after
     // another from the top, then the list is emptied. Running jobs stay.
+    // The rows do not close up one by one: the card is a window of its own,
+    // and resizing and moving it on every frame of every row made it judder,
+    // so it changes size once, when the list empties.
     property bool clearing: false
 
     function clearAnimated(): void {
@@ -105,7 +107,7 @@ ColumnLayout {
         }
         clearing = true;
         let left = leaving.length;
-        leaving.forEach((entry, i) => entry.leave(Math.min(i, 8) * 30, () => {
+        leaving.forEach((entry, i) => entry.leave(Math.min(i, 8) * 30, false, () => {
             if (--left === 0) {
                 card.clock.clearAll();
                 card.clearing = false;
@@ -113,6 +115,7 @@ ColumnLayout {
         }));
     }
 
+    // Every button in reading order, for the flyout's keyboard focus.
     function stops(): var {
         if (card.empty) {
             return [dndButton, settingsLink];
@@ -374,23 +377,26 @@ ColumnLayout {
 
                             onDefaultActionInvoked: card.clock.invokeDefault(card.history, sourceIndex(), !!model.resident)
                             onActionInvoked: name => card.clock.invokeAction(card.history, sourceIndex(), name, !!model.resident)
-                            onCloseRequested: leave(0, () => card.clock.closeNotification(card.history, entry.sourceIndex()))
+                            onCloseRequested: leave(0, true, () => card.clock.closeNotification(card.history, entry.sourceIndex()))
 
                             // Leaving, as on Windows: it slides off to the
                             // right as it fades, then the gap closes up.
-                            // Removed from the model only once it is gone.
+                            // Removed from the model only once it is gone,
+                            // and kept hidden until the model lets it go, so
+                            // it never flashes back in between.
                             property real collapse: 1
                             property bool leaving: false
                             height: implicitHeight * collapse
                             clip: leaving
                             transform: Translate { id: slide }
 
-                            function leave(delay: int, done: var): void {
+                            function leave(delay: int, closeUp: bool, done: var): void {
                                 if (leaving) {
                                     return;
                                 }
                                 leaving = true;
                                 leaveAnim.delay = delay;
+                                leaveAnim.closeUp = closeUp;
                                 leaveAnim.done = done;
                                 leaveAnim.start();
                             }
@@ -399,6 +405,7 @@ ColumnLayout {
                             // the app keeps) comes back into place.
                             function settle(): void {
                                 leaveAnim.stop();
+                                stayed.stop();
                                 leaving = false;
                                 slide.x = 0;
                                 opacity = 1;
@@ -409,12 +416,13 @@ ColumnLayout {
                                 id: leaveAnim
                                 property int delay: 0
                                 property var done: null
+                                property bool closeUp: true
                                 PauseAnimation { duration: leaveAnim.delay }
                                 ParallelAnimation {
                                     NumberAnimation { target: slide; property: "x"; to: entry.width * 0.5; duration: UI.Style.motionNormal; easing.type: UI.Style.easeExit }
                                     NumberAnimation { target: entry; property: "opacity"; to: 0; duration: UI.Style.motionNormal; easing.type: UI.Style.easeExit }
                                 }
-                                NumberAnimation { target: entry; property: "collapse"; to: 0; duration: UI.Style.motionFast; easing: UI.Style.easeOut }
+                                NumberAnimation { target: entry; property: "collapse"; to: leaveAnim.closeUp ? 0 : 1; duration: leaveAnim.closeUp ? UI.Style.motionFast : 0; easing: UI.Style.easeOut }
                                 ScriptAction {
                                     script: {
                                         const done = leaveAnim.done;
@@ -422,9 +430,18 @@ ColumnLayout {
                                         if (done) {
                                             done();
                                         }
-                                        Qt.callLater(() => { if (entry && entry.leaving) entry.settle(); });
+                                        stayed.restart();
                                     }
                                 }
+                            }
+
+                            // Still here well after it was closed: the app
+                            // keeps it (a running job, a resident one), so it
+                            // comes back.
+                            Timer {
+                                id: stayed
+                                interval: 1500
+                                onTriggered: if (entry.leaving) entry.settle()
                             }
                             onKillJobRequested: card.history.killJob(sourceIndex())
                             onLinkActivated: link => {

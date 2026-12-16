@@ -231,7 +231,10 @@ PlasmoidItem {
         history.clear(NotificationManager.Notifications.ClearExpired);
         for (let row = history.count - 1; row >= 0; row--) {
             const index = history.index(row, 0);
-            if (history.data(index, NotificationManager.Notifications.TypeRole) !== NotificationManager.Notifications.JobType) {
+            // Only a copy still going stays; a finished or failed one is
+            // cleared like any other notification.
+            const job = history.data(index, NotificationManager.Notifications.TypeRole) === NotificationManager.Notifications.JobType;
+            if (!job || history.data(index, NotificationManager.Notifications.JobStateRole) === NotificationManager.Notifications.JobStateStopped) {
                 history.close(index);
             }
         }

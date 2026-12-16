@@ -1,3 +1,15 @@
+wildos-branding (0.1.217) trixie; urgency=medium
+
+  * Clear all in the notifications list slides every notification away and
+    the card shrinks once at the end, instead of juddering as it resized
+    for each one.
+  * Finished and failed copies are cleared by Clear all too, instead of
+    sliding away and coming back.
+  * A closed notification stays hidden until it is gone, instead of
+    flashing back for a moment.
+
+ -- Wild OS Developers <dev@wildos.io>  Wed, 16 Dec 2026 21:20:00 +0000
+
 wildos-branding (0.1.216) trixie; urgency=medium
 
   * Apps in the rows Start shows after being dragged bigger appear at once,
