@@ -20,13 +20,51 @@ UI.AppWindow {
     // The pane stays shown while it fades out after composing ends, and the
     // reading pane takes its place only then.
     property bool composeShown: false
+    // A reply is written inside the reading pane, over the message it
+    // answers (Outlook's inline reply); a new message takes the pane's
+    // place.
+    property bool inlineReply: false
     onComposingChanged: {
         if (composing) {
-            composeOut.stop();
-            composeShown = true;
-            composeIn.restart();
+            showCompose();
         } else if (composeShown) {
-            composeOut.restart();
+            if (inlineReply) {
+                inlineOut.restart();
+            } else {
+                composeOut.restart();
+            }
+        }
+    }
+    function showCompose() {
+        composeOut.stop();
+        inlineOut.stop();
+        composeShown = true;
+        if (inlineReply) {
+            composeIn.stop();
+            composeRise.y = 0;
+            inlineIn.restart();
+            readingPane.revealReply();
+        } else {
+            inlineIn.stop();
+            readingPane.replyGrow = 0;
+            composeIn.restart();
+        }
+    }
+    // Picking another message puts a reply written inline away at once,
+    // rather than folding it up under the next message.
+    function dropInline() {
+        inlineIn.stop();
+        inlineOut.stop();
+        readingPane.replyGrow = 0;
+        composeShown = false;
+        inlineReply = false;
+    }
+    Connections {
+        target: MailEngine
+        function onSelectedChanged() {
+            if (window.composing && window.inlineReply && MailEngine.selected !== window.replyingTo) {
+                window.setAsideCompose();
+            }
         }
     }
     property bool showSettings: false
@@ -142,11 +180,17 @@ UI.AppWindow {
     }
 
     // A mailto: link, from main.cpp.
-    function compose(data) {
+    function compose(data, inline) {
         section = "mail";
         showSettings = false;
         replyingTo = "";
-        composing = true;
+        const was = inlineReply;
+        inlineReply = !!inline;
+        if (!composing) {
+            composing = true;
+        } else if (was !== inlineReply) {
+            showCompose();
+        }
         composePane.start(data || {});
     }
     // Leaves the message being written for something else to show, its
@@ -155,10 +199,14 @@ UI.AppWindow {
         if (!composing) {
             return;
         }
+        const inline = inlineReply;
         if (replyingTo.length > 0) {
             composePane.park(replyingTo);
         } else {
             composePane.close();
+        }
+        if (inline) {
+            dropInline();
         }
     }
     // Picking a message: one answered by a reply set aside brings the
@@ -168,6 +216,7 @@ UI.AppWindow {
             setAsideCompose();
         } else if (!composing && composePane.resume(key)) {
             replyingTo = key;
+            inlineReply = true;
             composing = true;
         }
     }
@@ -217,7 +266,10 @@ UI.AppWindow {
             return;
         }
         const key = MailEngine.selected.length > 0 ? MailEngine.selected : view.key;
-        compose(view.replyData(mode));
+        if (mailArea.single) {
+            readingOpen = true;
+        }
+        compose(view.replyData(mode), true);
         replyingTo = key;
     }
     function selectedKey() {
@@ -1406,8 +1458,9 @@ UI.AppWindow {
                             id: readingPane
                             Layout.fillWidth: true
                             Layout.fillHeight: true
-                            visible: MailEngine.hasAccounts && !window.composeShown && !window.showSettings
+                            visible: MailEngine.hasAccounts && !(window.composeShown && !window.inlineReply) && !window.showSettings
                                 && (mailArea.single ? window.readingOpen : prefs.readingPane !== "off" || MailEngine.selected.length > 0)
+                            replyHeight: Math.max(320, Math.min(composePane.naturalHeight, height - 96))
                             // Back after the message being written has faded out.
                             NumberAnimation {
                                 id: readingIn
@@ -1419,7 +1472,13 @@ UI.AppWindow {
                                 easing: UI.Style.easeOut
                             }
                             showBack: mailArea.single
-                            onBack: window.readingOpen = false
+                            onBack: {
+                                // A reply being written here waits under its message.
+                                if (window.inlineReply) {
+                                    window.setAsideCompose();
+                                }
+                                window.readingOpen = false;
+                            }
                             onReply: function (mode, source) {
                                 window.reply(mode, source);
                             }
@@ -1439,49 +1498,77 @@ UI.AppWindow {
                             onPrintFailed: toast.show(qsTr("The printer couldn't be reached."))
                         }
 
-                        ComposePane {
-                            id: composePane
+                        // A new message's place, the reading pane's while it
+                        // is written. A reply moves into the reading pane
+                        // (replySlot), over the message it answers.
+                        Item {
+                            id: composeHome
                             Layout.fillWidth: true
                             Layout.fillHeight: true
-                            visible: window.composeShown && !window.showSettings
-                            // A new message fades in rising 16 px, as Outlook's
-                            // compose pane does, ready to type at once. Closing
-                            // fades it out first, then the reading pane fades
-                            // back in.
-                            transform: Translate {
-                                id: composeRise
-                            }
-                            ParallelAnimation {
-                                id: composeIn
-                                NumberAnimation { target: composePane; property: "opacity"; from: 0; to: 1; duration: UI.Style.motionNormal; easing: UI.Style.easeOut }
-                                NumberAnimation { target: composeRise; property: "y"; from: UI.Style.travelMedium; to: 0; duration: UI.Style.motionNormal; easing: UI.Style.easeOut }
-                            }
-                            NumberAnimation {
-                                id: composeOut
-                                target: composePane
-                                property: "opacity"
-                                to: 0
-                                duration: UI.Style.motionFast
-                                easing.type: UI.Style.easeExit
-                                onFinished: {
-                                    window.composeShown = false;
-                                    readingIn.restart();
+                            visible: window.composeShown && !window.inlineReply && !window.showSettings
+
+                            ComposePane {
+                                id: composePane
+                                parent: window.inlineReply ? readingPane.replySlot : composeHome
+                                width: parent ? parent.width : 0
+                                height: window.inlineReply ? readingPane.replyHeight : parent ? parent.height : 0
+                                inlineMode: window.inlineReply
+                                visible: window.composeShown && !window.showSettings
+                                // A new message fades in rising 16 px, as Outlook's
+                                // compose pane does, ready to type at once. Closing
+                                // fades it out first, then the reading pane fades
+                                // back in.
+                                transform: Translate {
+                                    id: composeRise
                                 }
-                            }
-                            canPopOut: true
-                            onClosed: window.composing = false
-                            onPopOut: window.popOut()
-                            onProblem: function (text) {
-                                toast.show(text);
-                            }
-                            onSentMessage: toast.show(MailEngine.online ? qsTr("Sending") : qsTr("Saved in the Outbox. It goes when you're back online."))
-                            onNeedsSignature: window.makeSignature()
-                            onSentWithUndo: function (name, seconds) {
-                                window.sendingFrom = null;
-                                sendingBar.show(name, seconds);
-                            }
-                            onScheduled: function (when) {
-                                toast.show(qsTr("Scheduled for %1. It waits in the Outbox until then.").arg(when));
+                                ParallelAnimation {
+                                    id: composeIn
+                                    NumberAnimation { target: composePane; property: "opacity"; from: 0; to: 1; duration: UI.Style.motionNormal; easing: UI.Style.easeOut }
+                                    NumberAnimation { target: composeRise; property: "y"; from: UI.Style.travelMedium; to: 0; duration: UI.Style.motionNormal; easing: UI.Style.easeOut }
+                                }
+                                NumberAnimation {
+                                    id: composeOut
+                                    target: composePane
+                                    property: "opacity"
+                                    to: 0
+                                    duration: UI.Style.motionFast
+                                    easing.type: UI.Style.easeExit
+                                    onFinished: {
+                                        window.composeShown = false;
+                                        readingIn.restart();
+                                    }
+                                }
+                                // A reply grows open where it is written, pushing
+                                // the message down, and folds away faster.
+                                ParallelAnimation {
+                                    id: inlineIn
+                                    NumberAnimation { target: readingPane; property: "replyGrow"; from: 0; to: 1; duration: UI.Style.motionNormal; easing: UI.Style.easeDecelerate }
+                                    NumberAnimation { target: composePane; property: "opacity"; from: 0; to: 1; duration: UI.Style.motionNormal; easing: UI.Style.easeDecelerate }
+                                }
+                                ParallelAnimation {
+                                    id: inlineOut
+                                    NumberAnimation { target: readingPane; property: "replyGrow"; to: 0; duration: UI.Style.motionFast; easing.type: UI.Style.easeExit }
+                                    NumberAnimation { target: composePane; property: "opacity"; to: 0; duration: UI.Style.motionFast; easing.type: UI.Style.easeExit }
+                                    onFinished: {
+                                        window.composeShown = false;
+                                        window.inlineReply = false;
+                                    }
+                                }
+                                canPopOut: true
+                                onClosed: window.composing = false
+                                onPopOut: window.popOut()
+                                onProblem: function (text) {
+                                    toast.show(text);
+                                }
+                                onSentMessage: toast.show(MailEngine.online ? qsTr("Sending") : qsTr("Saved in the Outbox. It goes when you're back online."))
+                                onNeedsSignature: window.makeSignature()
+                                onSentWithUndo: function (name, seconds) {
+                                    window.sendingFrom = null;
+                                    sendingBar.show(name, seconds);
+                                }
+                                onScheduled: function (when) {
+                                    toast.show(qsTr("Scheduled for %1. It waits in the Outbox until then.").arg(when));
+                                }
                             }
                         }
                     }
@@ -2207,6 +2294,7 @@ UI.AppWindow {
                 }
                 window.section = "mail";
                 window.showSettings = false;
+                window.inlineReply = false;
                 window.composing = true;
                 if (!composePane.composer.undoSend()) {
                     window.composing = false;

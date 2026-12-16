@@ -74,6 +74,11 @@ Rectangle {
         if (!pane.showing || (event.modifiers & (Qt.AltModifier | Qt.MetaModifier))) {
             return;
         }
+        // Keys the reply being written here doesn't use stay with it.
+        const typing = pane.Window.activeFocusItem;
+        if (typing && typing.cursorPosition !== undefined && !typing.readOnly) {
+            return;
+        }
         const ctrl = event.modifiers & Qt.ControlModifier;
         switch (event.key) {
         case Qt.Key_Space:
@@ -147,6 +152,18 @@ Rectangle {
                 older.insert(i, { key: keys[i] });
             }
         }
+    }
+
+    // Where a reply is written inline (Main.qml moves the compose pane
+    // here): under the open message's header, or at the top of a
+    // conversation. replyGrow runs 0 to 1 as it opens.
+    readonly property Item replySlot: stacked ? topSlot : bodySlot
+    property real replyHeight: 0
+    property real replyGrow: 0
+    // Brings the reply into view as it opens.
+    function revealReply() {
+        keyScroll.stop();
+        flick.contentY = Math.max(0, Math.min(pane.replySlot.y - 12, flick.contentHeight - flick.height));
     }
 
     // source is the message answered: the open one, or one unfolded in a
@@ -319,6 +336,17 @@ Rectangle {
                 }
             }
 
+            // A reply being written in a conversation, at the top of it.
+            Item {
+                id: topSlot
+                Layout.fillWidth: true
+                Layout.leftMargin: 14
+                Layout.rightMargin: 14
+                Layout.bottomMargin: implicitHeight > 0 ? 12 : 0
+                implicitHeight: pane.stacked ? pane.replyHeight * pane.replyGrow : 0
+                clip: true
+            }
+
             Details {
                 id: primaryDetails
                 Layout.fillWidth: true
@@ -333,6 +361,18 @@ Rectangle {
                 onForwardInvitation: function (file, title) {
                     pane.forwardInvitation(file, title);
                 }
+            }
+
+            // A reply being written, under the message it answers and above
+            // its words, as in Outlook.
+            Item {
+                id: bodySlot
+                Layout.fillWidth: true
+                Layout.leftMargin: 14
+                Layout.rightMargin: 14
+                Layout.topMargin: implicitHeight > 0 ? 12 : 0
+                implicitHeight: pane.stacked ? 0 : pane.replyHeight * pane.replyGrow
+                clip: true
             }
 
             Item {

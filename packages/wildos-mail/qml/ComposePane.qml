@@ -44,6 +44,12 @@ Rectangle {
 
     // In the main window the message can move to a window of its own.
     property bool canPopOut: false
+    // A reply written inside the reading pane, over the message it answers,
+    // which stays in view under it: no title and no quoted copy.
+    property bool inlineMode: false
+    // The height everything needs with the words written so far, for the
+    // reading pane to give it.
+    readonly property real naturalHeight: layout.implicitHeight
 
     signal closed()
     signal popOut()
@@ -530,6 +536,7 @@ Rectangle {
     }
 
     ColumnLayout {
+        id: layout
         anchors.fill: parent
         spacing: 0
 
@@ -547,7 +554,7 @@ Rectangle {
 
                 UI.Label {
                     Layout.fillWidth: true
-                    text: qsTr("New message")
+                    text: pane.inlineMode ? "" : qsTr("New message")
                     size: 15
                     font.weight: UI.Style.weightMedium
                     elide: Text.ElideRight
@@ -1061,7 +1068,7 @@ Rectangle {
 
                 // The message being answered, under the reply.
                 ColumnLayout {
-                    visible: composer.quote.length > 0
+                    visible: composer.quote.length > 0 && !pane.inlineMode
                     Layout.fillWidth: true
                     Layout.leftMargin: 26
                     Layout.rightMargin: 26
