@@ -100,6 +100,12 @@
           <node oor:name="CalcCellFocus">
             <prop oor:name="Color"><value>883273</value></prop>
           </node>
+          <!-- No grey behind fields (page numbers, dates, cross-references):
+               Word shows them as plain text. View > Field shadings brings it
+               back. -->
+          <node oor:name="WriterFieldShadings">
+            <prop oor:name="IsVisible"><value>false</value></prop>
+          </node>
         </node>
       </node>
     </node>
@@ -134,6 +140,13 @@
     <node oor:name="Content">
       <node oor:name="Display">
         <prop oor:name="TextBoundaries"><value>false</value></prop>
+      </node>
+    </node>
+    <!-- No word completion while typing: Word has none, so a suggestion
+         that Enter accepts surprises anyone coming from it. -->
+    <node oor:name="AutoFunction">
+      <node oor:name="Completion">
+        <prop oor:name="Enable"><value>false</value></prop>
       </node>
     </node>
   </oor:component-data>
