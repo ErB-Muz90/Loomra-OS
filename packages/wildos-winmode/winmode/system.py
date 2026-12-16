@@ -369,6 +369,11 @@ class Service:
         self.window_list_timer = None
         self.upkeep_running = False
         self.office_checking = False
+        # Unknown at first (a boot ahead of time may have been under way when
+        # this service restarted), so the first wake sets it.
+        self.cpu_weight_full = False
+        self.trimming = False
+        self.graphics_reading = False
         self.auth_cache = {}
         # Taken from the main loop (claim) and from wake's worker thread.
         self.bind_lock = threading.Lock()
@@ -586,12 +591,19 @@ class Service:
                           GLib.Variant("((sa{sv})sa{ss}us)", (subject, config.POLKIT_ACTION, {}, 1, "")),
                           GLib.VariantType("((bba{ss}))"), Gio.DBusCallFlags.NONE, 60000, None, got_polkit)
 
+        asked = time.monotonic()
+
         def got_polkit(conn, res):
             try:
                 ok = bool(conn.call_finish(res).unpack()[0][0])
             except GLib.Error as e:
                 log("polkit:", e.message)
                 ok = False
+            # A launch's Wake waits for this once a minute; said when slow,
+            # as one cause of the unexplained seconds before a connection.
+            took = time.monotonic() - asked
+            if took > 0.5:
+                log(f"polkit took {took:.2f} s to answer")
             self.auth_cache[sender] = (ok, time.monotonic() + 60)
             reply(ok)
 
@@ -765,9 +777,23 @@ class Service:
         balloon hands back, a step every 30 s, so whatever the limit, a
         trimmed Windows worked like a 4 GB PC. The first app window and
         every launch (wake) give it everything back."""
-        if self.busy_action or self.life.busy() or time.monotonic() - self.last_wake < TRIM_AFTER:
+        if self.busy_action or self.life.busy() or time.monotonic() - self.last_wake < TRIM_AFTER or self.trimming:
             return
-        self.set_trim()
+        # Three virsh calls, in a thread: on the main loop they held up a
+        # launch's Wake or Credentials that arrived meanwhile (a running
+        # Windows with no app open is exactly when this runs, and when a
+        # launch over a new connection starts).
+        self.trimming = True
+
+        def work():
+            if not self.life.busy():
+                self.set_trim()
+
+        def finished(result):
+            self.trimming = False
+            if isinstance(result, Exception):
+                log("memory:", result)
+        dbusutil.in_thread(work, done=finished)
 
     def set_trim(self):
         """Sets the balloon to what Windows uses plus headroom and returns
@@ -1014,13 +1040,27 @@ class Service:
         held = self.state.get("gpu") or {}
         if not held.get("devices") or virsh.state(self.domain) not in ("running", "paused"):
             return
+        if self.graphics_reading:
+            return
         since = held.get("watched_to") or time.time()
         now = time.time()
-        try:
-            out = subprocess.run(["journalctl", "-k", "-o", "cat", "--no-pager", f"--since=@{int(since)}"],
-                                 capture_output=True, text=True, timeout=20).stdout
-        except (OSError, subprocess.SubprocessError):
-            return
+        self.graphics_reading = True
+
+        def work():
+            try:
+                return subprocess.run(["journalctl", "-k", "-o", "cat", "--no-pager", f"--since=@{int(since)}"],
+                                      capture_output=True, text=True, timeout=20).stdout
+            except (OSError, subprocess.SubprocessError):
+                return None
+
+        def finished(out):
+            self.graphics_reading = False
+            if isinstance(out, str):
+                self.graphics_faults(held, out, now)
+        # The kernel's log is read off the main loop, which answers launches.
+        dbusutil.in_thread(work, done=finished)
+
+    def graphics_faults(self, held, out, now):
         held["watched_to"] = now
         hits = gpu.faults(out, held.get("watch") or held["devices"])
         if not hits:

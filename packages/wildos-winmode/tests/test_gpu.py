@@ -271,7 +271,11 @@ class Service(unittest.TestCase):
         class Ran:
             stdout = Faults.LOG
         with mock.patch.object(system.virsh, "state", lambda d: "running"),                 mock.patch.object(system.subprocess, "run", lambda *a, **k: Ran()),                 mock.patch.object(system.gpu, "adapters", lambda: XPS):
-            system.Service.watch_graphics(s)
+            s.graphics_reading = False
+            s.graphics_faults = lambda held, out, now: system.Service.graphics_faults(s, held, out, now)
+            # The kernel's log is read in a thread; here, straight away.
+            with mock.patch.object(system.dbusutil, "in_thread", lambda fn, *a, done=None: done(fn(*a))):
+                system.Service.watch_graphics(s)
         self.assertIn("8086:9a49", s.state["gpu_blocked"])
         self.assertTrue(s.state["restart_pending"])
 

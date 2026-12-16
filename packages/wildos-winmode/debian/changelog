@@ -1,5 +1,7 @@
 wildos-winmode (0.3.52) trixie; urgency=medium
 
+  * Opening an app while Windows is running no longer waits for Windows
+    mode's memory or graphics checks to finish first.
   * Windows keeps its session when the last app closes again: a script
     run after setup had emptied the policy that keeps it.
   * Windows mode on the Windows already on this PC stays paused in memory
