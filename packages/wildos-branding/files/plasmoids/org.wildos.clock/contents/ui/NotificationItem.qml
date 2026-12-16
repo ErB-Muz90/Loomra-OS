@@ -42,6 +42,10 @@ CardButton {
     readonly property bool nameLine: toast && appName.length > 0 && appName !== title
     readonly property bool plainButtons: toast && !isJob
         && n?.urgency !== NotificationManager.Notifications.CriticalUrgency
+    // A finished or failed copy closes like any other notification. One still
+    // going can only be hidden from its pop-up, as Plasma's does: the copy
+    // carries on in the list, and only Cancel stops it.
+    readonly property bool canClose: runningJob ? toast : n?.closable !== false
     // The keyboard is on this notification or one of its buttons.
     readonly property bool keyboardInside: Nav.keyboard && Nav.current !== null
         && (Nav.current === item || Nav.current === closeButton || Nav.current === cancelJob
@@ -58,7 +62,8 @@ CardButton {
     // Every button in the item, in reading order, for keyboard focus.
     function stops(): var {
         if (runningJob) {
-            return jobProgress.item ? jobProgress.item.stops() : [];
+            const stops = jobProgress.item ? jobProgress.item.stops() : [];
+            return canClose ? stops.concat([closeButton]) : stops;
         }
         const list = [];
         if (opensSomething) {
@@ -79,7 +84,7 @@ CardButton {
         if (cancelJob.visible) {
             list.push(cancelJob);
         }
-        if (n?.closable !== false && !isJob) {
+        if (canClose) {
             list.push(closeButton);
         }
         return list.filter(b => b !== null);
@@ -143,14 +148,21 @@ CardButton {
         onTapped: eventPoint => item.menuRequested(eventPoint.position.x, eventPoint.position.y)
     }
 
+    function close(): void {
+        if (runningJob) {
+            n.dismissed = true;
+        } else {
+            closeRequested();
+        }
+    }
+
     // On the card's first line, in its top right corner, while the pointer
-    // or the keyboard is on the card.
+    // or the keyboard is on the card. A copy's pop-up has it in its title bar.
     CardButton {
         id: closeButton
-        visible: item.n?.closable !== false && !item.isJob
-            && (hover.hovered || item.keyboardInside)
+        visible: item.canClose && (hover.hovered || item.keyboardInside)
         x: item.width - width - (item.toast ? 0 : 14)
-        y: item.toast ? 0 : 15
+        y: item.toast ? (item.runningJob ? 6 : 0) : 15
         z: 1
         width: 20
         height: 16
@@ -158,7 +170,7 @@ CardButton {
         fillHeight: 22
         radius: 6
         accessibleName: qsTr("Dismiss %1").arg(item.title)
-        onClicked: item.closeRequested()
+        onClicked: item.close()
 
         UI.Glyph {
             anchors.centerIn: parent
@@ -174,7 +186,7 @@ CardButton {
             anchors.centerIn: parent
             width: 44
             height: 44
-            onClicked: item.closeRequested()
+            onClicked: item.close()
         }
     }
 

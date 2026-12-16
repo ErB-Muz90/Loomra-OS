@@ -1,3 +1,12 @@
+wildos-branding (0.1.212) trixie; urgency=medium
+
+  * Finished and failed file copies have the cross in the corner of their
+    notification, in the pop-up and in the notification list, so they
+    can be closed like any other. A copy still going keeps its cross in
+    the pop-up, which hides it while the copy carries on in the list.
+
+ -- Wild OS Developers <dev@wildos.io>  Wed, 16 Dec 2026 18:53:29 +0000
+
 wildos-branding (0.1.211) trixie; urgency=medium
 
   * The account photo in Start updates as soon as it is changed in

@@ -12,8 +12,8 @@ import WildOS.UI as UI
 // items left, the file being copied now, then Fewer details, Pause and
 // Cancel. Every KIO app reports its jobs here (Files, Dolphin, the desktop,
 // downloads in KDE apps), so this is the one copy window of Wild OS. In a
-// pop-up it has a title bar whose cross hides it while the copy carries on
-// in the notification list.
+// pop-up it has a title bar; the notification's cross over it hides the
+// pop-up while the copy carries on in the notification list.
 ColumnLayout {
     id: job
 
@@ -258,18 +258,10 @@ ColumnLayout {
 
         UI.Label {
             Layout.fillWidth: true
+            // Room for the notification's own cross, which hides the pop-up.
+            Layout.rightMargin: 28
             text: job.heading
             font.weight: UI.Style.weightMedium
-        }
-
-        UI.IconButton {
-            implicitWidth: 40
-            implicitHeight: 30
-            iconName: "close"
-            iconSize: 12
-            tip: qsTr("Hide")
-            // The copy carries on and stays in the notification list.
-            onClicked: job.n.dismissed = true
         }
     }
 
