@@ -1,6 +1,7 @@
 pragma Singleton
 
 import QtQuick
+import WildOS.Files
 import WildOS.UI as UI
 
 // The Files layout from Main.dc.html and FilesDetails.dc.html: the heights
@@ -21,7 +22,8 @@ QtObject {
     readonly property int commandHeight: buttonHeight + 15
     readonly property int statusHeight: fit(30, 12) + 1
     readonly property int sidebarWidth: 196
-    readonly property int rowHeight: fit(38, 13)
+    // Show > Compact view brings the rows closer, as on Windows.
+    readonly property int rowHeight: fit(Settings.compactView ? 30 : 38, 13)
     readonly property int placeHeight: fit(32, 13)
 
     // One fill per region: the title bar is shaded, the navigation row and

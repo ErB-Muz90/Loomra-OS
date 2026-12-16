@@ -571,11 +571,16 @@ Item {
 
     function showEntries() {
         return [
+            { text: qsTr("Compact view"), icon: "view-list", checked: Settings.compactView, run: () => Settings.compactView = !Settings.compactView },
+            { text: qsTr("Navigation pane"), icon: "split-right", checked: Settings.navigationPane, run: () => Settings.navigationPane = !Settings.navigationPane },
             { text: qsTr("Details pane"), icon: "pane", shortcut: "Alt+Shift+P", checked: Settings.detailsPane, run: () => Settings.detailsPane = !Settings.detailsPane },
             { text: qsTr("Preview pane"), icon: "eye", shortcut: "Alt+P", checked: Settings.previewPane, run: () => Settings.previewPane = !Settings.previewPane },
             { text: qsTr("Item check boxes"), icon: "checkmark", checked: Settings.itemCheckBoxes, run: () => Settings.itemCheckBoxes = !Settings.itemCheckBoxes },
             { text: qsTr("File name extensions"), icon: "extension", checked: Settings.showExtensions, run: () => Settings.showExtensions = !Settings.showExtensions },
-            { text: qsTr("Hidden items"), icon: "hidden", shortcut: "Ctrl+H", checked: Settings.showHidden, run: () => Settings.showHidden = !Settings.showHidden }
+            { text: qsTr("Hidden items"), icon: "hidden", shortcut: "Ctrl+H", checked: Settings.showHidden, run: () => Settings.showHidden = !Settings.showHidden },
+            // In Folder Options on Windows; Files has no such dialog, so it
+            // sits with the other things that can be shown.
+            { text: qsTr("Status bar"), icon: "taskbar", checked: Settings.statusBar, run: () => Settings.statusBar = !Settings.statusBar }
         ];
     }
 
@@ -1469,11 +1474,12 @@ Item {
 
         Item {
             width: parent.width
-            height: parent.height - titleBar.height - nav.height - Metrics.commandHeight - status.height
+            height: parent.height - titleBar.height - nav.height - Metrics.commandHeight - (status.visible ? status.height : 0)
                     - (root.rewinding ? rewindBar.height + rewindDock.height : 0)
 
             Sidebar {
                 id: sidebar
+                visible: Settings.navigationPane
                 height: parent.height
                 // Above the files, so the grip on its edge can be caught
                 // from either side of the line.
@@ -1484,7 +1490,7 @@ Item {
 
             Loader {
                 id: content
-                anchors.left: sidebar.right
+                anchors.left: sidebar.visible ? sidebar.right : parent.left
                 anchors.right: pane.visible ? pane.left : parent.right
                 height: parent.height
                 focus: true
@@ -1508,7 +1514,7 @@ Item {
                 readonly property bool open: (Settings.detailsPane || Settings.previewPane) && parent.width > 640
                 // The width while its edge is being dragged; 0 otherwise.
                 property int dragWidth: 0
-                readonly property int widest: Math.max(200, Math.min(900, parent.width - sidebar.width - 280))
+                readonly property int widest: Math.max(200, Math.min(900, parent.width - (sidebar.visible ? sidebar.width : 0) - 280))
                 visible: open
                 anchors.right: parent.right
                 width: dragWidth > 0 ? dragWidth : Math.min(Settings.paneWidth, widest)
@@ -1576,6 +1582,7 @@ Item {
 
         StatusBar {
             id: status
+            visible: Settings.statusBar
             width: parent.width
             folder: root.folder
         }
@@ -1822,7 +1829,7 @@ Item {
     // File Explorer.
     Shortcut {
         sequences: ["F6", "Shift+F6"]
-        onActivated: sidebar.focused ? root.focusContent() : sidebar.takeFocus()
+        onActivated: sidebar.focused || !sidebar.visible ? root.focusContent() : sidebar.takeFocus()
     }
 
     // Mouse back and forward buttons.

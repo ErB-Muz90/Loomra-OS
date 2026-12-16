@@ -21,6 +21,9 @@ class Settings : public QObject
     Q_PROPERTY(bool detailsPane READ detailsPane WRITE setDetailsPane NOTIFY detailsPaneChanged)
     Q_PROPERTY(bool previewPane READ previewPane WRITE setPreviewPane NOTIFY previewPaneChanged)
     Q_PROPERTY(int paneWidth READ paneWidth WRITE setPaneWidth NOTIFY paneWidthChanged)
+    Q_PROPERTY(bool compactView READ compactView WRITE setCompactView NOTIFY compactViewChanged)
+    Q_PROPERTY(bool navigationPane READ navigationPane WRITE setNavigationPane NOTIFY navigationPaneChanged)
+    Q_PROPERTY(bool statusBar READ statusBar WRITE setStatusBar NOTIFY statusBarChanged)
     Q_PROPERTY(QVariantMap columnWidths READ columnWidths WRITE setColumnWidths NOTIFY columnWidthsChanged)
     Q_PROPERTY(int sidebarWidth READ sidebarWidth WRITE setSidebarWidth NOTIFY sidebarWidthChanged)
     Q_PROPERTY(bool restoreTabs READ restoreTabs WRITE setRestoreTabs NOTIFY restoreTabsChanged)
@@ -43,6 +46,15 @@ public:
     // The width of whichever of the two is open.
     int paneWidth() const { return m_paneWidth; }
     void setPaneWidth(int width);
+    // Show > Compact view: less space between rows in Details and List.
+    bool compactView() const { return m_compactView; }
+    void setCompactView(bool on);
+    // Show > Navigation pane: the sidebar, on unless turned off.
+    bool navigationPane() const { return m_navigationPane; }
+    void setNavigationPane(bool on);
+    // The status bar, which Windows switches in Folder Options.
+    bool statusBar() const { return m_statusBar; }
+    void setStatusBar(bool on);
     // Details' column widths in pixels, by column ("name", "col2", "col3",
     // "size" or an added column's id), the same in every folder as File
     // Explorer keeps them. A column missing here has its starting width.
@@ -114,6 +126,9 @@ Q_SIGNALS:
     void detailsPaneChanged();
     void previewPaneChanged();
     void paneWidthChanged();
+    void compactViewChanged();
+    void navigationPaneChanged();
+    void statusBarChanged();
     void columnWidthsChanged();
     void sidebarWidthChanged();
     void restoreTabsChanged();
@@ -131,6 +146,9 @@ private:
     bool m_detailsPane = false;
     bool m_previewPane = false;
     int m_paneWidth = 264;
+    bool m_compactView = false;
+    bool m_navigationPane = true;
+    bool m_statusBar = true;
     QVariantMap m_columnWidths;
     int m_sidebarWidth = 196;
     bool m_restoreTabs = false;

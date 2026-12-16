@@ -33,8 +33,10 @@ FocusScope {
         if (mode === "tiles") {
             return Math.max(72, lineBody + 2 * lineSmall + 18);
         }
-        return Math.max(26, lineBody + 8);
+        return Math.max(Settings.compactView ? 20 : 26, lineBody + (Settings.compactView ? 4 : 8));
     }
+    // List and Small icons: rows closer together in Compact view.
+    readonly property real gap: !vertical && mode !== "tiles" && Settings.compactView ? 2 : 8
 
     function startRename(row) {
         grid.positionViewAtIndex(row, GridView.Contain);
@@ -105,7 +107,7 @@ FocusScope {
         // 8 px between tiles, so a selected tile's highlight keeps clear of
         // its neighbours.
         cellWidth: icons.tileWidth + 8
-        cellHeight: icons.tileHeight + 8
+        cellHeight: icons.tileHeight + icons.gap
         clip: true
         model: icons.folder
         boundsBehavior: Flickable.StopAtBounds

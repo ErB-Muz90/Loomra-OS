@@ -33,6 +33,9 @@ Settings::Settings(QObject *parent)
     m_detailsPane = group.readEntry("DetailsPane", false);
     m_previewPane = !m_detailsPane && group.readEntry("PreviewPane", false);
     m_paneWidth = std::clamp(group.readEntry("PaneWidth", 264), 200, 900);
+    m_compactView = group.readEntry("CompactView", false);
+    m_navigationPane = group.readEntry("NavigationPane", true);
+    m_statusBar = group.readEntry("StatusBar", true);
     const KConfigGroup widths(m_config, QStringLiteral("ColumnWidths"));
     const QStringList keys = widths.keyList();
     for (const QString &key : keys) {
@@ -179,6 +182,33 @@ void Settings::setPreviewPane(bool on)
         if (on) {
             setDetailsPane(false);
         }
+    }
+}
+
+void Settings::setCompactView(bool on)
+{
+    if (on != m_compactView) {
+        m_compactView = on;
+        write("CompactView", on);
+        Q_EMIT compactViewChanged();
+    }
+}
+
+void Settings::setNavigationPane(bool on)
+{
+    if (on != m_navigationPane) {
+        m_navigationPane = on;
+        write("NavigationPane", on);
+        Q_EMIT navigationPaneChanged();
+    }
+}
+
+void Settings::setStatusBar(bool on)
+{
+    if (on != m_statusBar) {
+        m_statusBar = on;
+        write("StatusBar", on);
+        Q_EMIT statusBarChanged();
     }
 }
 
