@@ -1,3 +1,10 @@
+wildos-branding (0.1.209) trixie; urgency=medium
+
+  * A brightness slider in quick settings sends the first change at once
+    instead of a fifth of a second later.
+
+ -- Wild OS Developers <dev@wildos.io>  Wed, 16 Dec 2026 16:14:26 +0000
+
 wildos-branding (0.1.208) trixie; urgency=medium
 
   * Start can be made bigger by dragging its top or side edge, as on

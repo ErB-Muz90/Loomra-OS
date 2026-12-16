@@ -105,7 +105,9 @@ Item {
 
     // Monitors answer DDC/CI slowly (50 to 100 ms a command, and some get
     // confused when hurried), so a drag sends at most one value per screen
-    // every 200 ms: the latest one, and the last one always.
+    // every 200 ms: the latest one, and the last one always. The first change
+    // goes at once, so a click reaches the screen without waiting out the
+    // 200 ms (powerdevil passes it straight on too).
     property var pendingBrightness: ({})
 
     // What each screen was last asked for, shown in place of what it reports
@@ -116,25 +118,35 @@ Item {
     // Replaced, never changed in place, so the sliders follow it.
     property var heldBrightness: ({})
 
+    function sendPendingBrightness(): void {
+        const pending = pendingBrightness;
+        pendingBrightness = {};
+        const until = Date.now() + heldRelease.interval;
+        const held = Object.assign({}, heldBrightness);
+        for (const name in pending) {
+            const screen = screens.find(s => s.displayName === name);
+            if (screen) {
+                screenBrightness.setBrightness(name, Math.max(1, Math.round(pending[name] / 100 * screen.maxBrightness)));
+            }
+            if (held[name]) {
+                held[name] = { percent: held[name].percent, until: until };
+            }
+        }
+        heldBrightness = held;
+        heldRelease.restart();
+    }
+
+    // Running means a value went out less than 200 ms ago, so the next one
+    // waits for the tick. A tick with nothing waiting ends the run, and the
+    // change after that goes out at once again.
     Timer {
         id: brightnessWrite
         interval: 200
         onTriggered: {
-            const pending = power.pendingBrightness;
-            power.pendingBrightness = {};
-            const until = Date.now() + heldRelease.interval;
-            const held = Object.assign({}, power.heldBrightness);
-            for (const name in pending) {
-                const screen = power.screens.find(s => s.displayName === name);
-                if (screen) {
-                    screenBrightness.setBrightness(name, Math.max(1, Math.round(pending[name] / 100 * screen.maxBrightness)));
-                }
-                if (held[name]) {
-                    held[name] = { percent: held[name].percent, until: until };
-                }
+            if (Object.keys(power.pendingBrightness).length > 0) {
+                power.sendPendingBrightness();
+                brightnessWrite.start();
             }
-            power.heldBrightness = held;
-            heldRelease.restart();
         }
     }
 
@@ -153,21 +165,30 @@ Item {
                 }
             }
             power.heldBrightness = held;
-            if (waiting && !brightnessWrite.running) {
+            if (waiting) {
                 heldRelease.restart();
             }
         }
     }
 
-    function setScreenPercent(displayName: string, value: int): void {
+    function queueScreenPercent(displayName: string, value: int): void {
         const percent = Math.max(1, Math.min(100, value));
         pendingBrightness[displayName] = percent;
         const held = Object.assign({}, heldBrightness);
         held[displayName] = { percent: percent, until: 0 };
         heldBrightness = held;
+    }
+
+    function writeQueuedBrightness(): void {
         if (!brightnessWrite.running) {
+            sendPendingBrightness();
             brightnessWrite.start();
         }
+    }
+
+    function setScreenPercent(displayName: string, value: int): void {
+        queueScreenPercent(displayName, value);
+        writeQueuedBrightness();
     }
 
     // The level a screen is heading to: the one last asked for while it is
@@ -188,9 +209,12 @@ Item {
     }
 
     function setAllPercent(value: int): void {
+        // Queued together so linked screens change together, not the first
+        // at once and the rest a tick later.
         for (const screen of screens) {
-            setScreenPercent(screen.displayName, value);
+            queueScreenPercent(screen.displayName, value);
         }
+        writeQueuedBrightness();
     }
 
     function setBrightnessPercent(value: int): void {
