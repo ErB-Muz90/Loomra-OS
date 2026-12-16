@@ -427,19 +427,19 @@
         </message>
         <message>
             <source>Meeting link</source>
-            <translation type="unfinished" />
+            <translation>Посилання на нараду</translation>
         </message>
         <message>
             <source>Join</source>
-            <translation type="unfinished" />
+            <translation>Приєднатися</translation>
         </message>
         <message>
             <source>Nothing coming up</source>
-            <translation type="unfinished" />
+            <translation>Найближчим часом нічого немає</translation>
         </message>
         <message>
             <source>Events in the next %1 days show here.</source>
-            <translation type="unfinished" />
+            <translation>Події наступних %1 дн. показуються тут.</translation>
         </message>
     </context>
     <context>
@@ -625,11 +625,11 @@
         </message>
         <message>
             <source>Join the meeting: %1</source>
-            <translation type="unfinished" />
+            <translation>Приєднатися до наради: %1</translation>
         </message>
         <message>
             <source>Continues</source>
-            <translation type="unfinished" />
+            <translation>Триває</translation>
         </message>
         <message>
             <source>Today</source>
@@ -641,7 +641,7 @@
         </message>
         <message>
             <source>Nothing on the calendar.</source>
-            <translation type="unfinished" />
+            <translation>У календарі нічого немає.</translation>
         </message>
         <message>
             <source>Print</source>
@@ -649,11 +649,11 @@
         </message>
         <message>
             <source>%1 (UTC%2%3:%4)</source>
-            <translation type="unfinished" />
+            <translation>%1 (UTC%2%3:%4)</translation>
         </message>
         <message>
             <source>This invitation doesn't say who sent it, so a new time can't be proposed.</source>
-            <translation type="unfinished" />
+            <translation>У цьому запрошенні не вказано відправника, тому запропонувати новий час неможливо.</translation>
         </message>
         <message>
             <source>Invitation</source>
@@ -918,15 +918,15 @@
         </message>
         <message>
             <source>Agenda</source>
-            <translation type="unfinished" />
+            <translation>Порядок денний</translation>
         </message>
         <message>
             <source>Previous 30 days</source>
-            <translation type="unfinished" />
+            <translation>Попередні 30 днів</translation>
         </message>
         <message>
             <source>Next 30 days</source>
-            <translation type="unfinished" />
+            <translation>Наступні 30 днів</translation>
         </message>
         <message>
             <source>Print</source>
@@ -934,11 +934,11 @@
         </message>
         <message>
             <source>Hide the calendars</source>
-            <translation type="unfinished" />
+            <translation>Сховати календарі</translation>
         </message>
         <message>
             <source>Show the calendars</source>
-            <translation type="unfinished" />
+            <translation>Показати календарі</translation>
         </message>
     </context>
     <context>
@@ -1109,11 +1109,11 @@
         </message>
         <message>
             <source>Second time zone</source>
-            <translation type="unfinished" />
+            <translation>Другий часовий пояс</translation>
         </message>
         <message>
             <source>Shown beside the hours in Day and Week.</source>
-            <translation type="unfinished" />
+            <translation>Показується поруч із годинами в поданнях «День» і «Тиждень».</translation>
         </message>
         <message>
             <source>None</source>
@@ -1124,15 +1124,15 @@
         <name>Categories</name>
         <message>
             <source>New category…</source>
-            <translation type="unfinished" />
+            <translation>Нова категорія…</translation>
         </message>
         <message>
             <source>Manage categories</source>
-            <translation type="unfinished" />
+            <translation>Керувати категоріями</translation>
         </message>
         <message>
             <source>New category</source>
-            <translation type="unfinished" />
+            <translation>Нова категорія</translation>
         </message>
         <message>
             <source>Name</source>
@@ -1140,7 +1140,7 @@
         </message>
         <message>
             <source>There's already a category with this name.</source>
-            <translation type="unfinished" />
+            <translation>Категорія з такою назвою вже існує.</translation>
         </message>
         <message>
             <source>Cancel</source>
@@ -1152,19 +1152,19 @@
         </message>
         <message>
             <source>No categories yet.</source>
-            <translation type="unfinished" />
+            <translation>Категорій поки немає.</translation>
         </message>
         <message>
             <source>Colour of %1</source>
-            <translation type="unfinished" />
+            <translation>Колір категорії «%1»</translation>
         </message>
         <message>
             <source>Delete %1</source>
-            <translation type="unfinished" />
+            <translation>Видалити «%1»</translation>
         </message>
         <message>
             <source>Click a colour to change it. Deleting a category takes it off this list; messages keep their label on the server.</source>
-            <translation type="unfinished" />
+            <translation>Клацніть колір, щоб змінити його. Видалення категорії прибирає її з цього списку, а повідомлення зберігають свою мітку на сервері.</translation>
         </message>
         <message>
             <source>Done</source>
@@ -1243,27 +1243,27 @@
         </message>
         <message>
             <source>Schedule send</source>
-            <translation type="unfinished" />
+            <translation>Запланована відправка</translation>
         </message>
         <message>
             <source>Tomorrow morning</source>
-            <translation type="unfinished" />
+            <translation>Завтра зранку</translation>
         </message>
         <message>
             <source>Tomorrow afternoon</source>
-            <translation type="unfinished" />
+            <translation>Завтра вдень</translation>
         </message>
         <message>
             <source>Monday morning</source>
-            <translation type="unfinished" />
+            <translation>У понеділок зранку</translation>
         </message>
         <message>
             <source>Custom time</source>
-            <translation type="unfinished" />
+            <translation>Власний час</translation>
         </message>
         <message>
             <source>Pick a time that hasn't passed yet.</source>
-            <translation type="unfinished" />
+            <translation>Виберіть час, який ще не минув.</translation>
         </message>
         <message>
             <source>Black</source>
@@ -1303,23 +1303,23 @@
         </message>
         <message>
             <source>No highlight</source>
-            <translation type="unfinished" />
+            <translation>Без виділення</translation>
         </message>
         <message>
             <source>%1 by %2</source>
-            <translation type="unfinished" />
+            <translation>%1, відправник: %2</translation>
         </message>
         <message>
             <source>Templates</source>
-            <translation type="unfinished" />
+            <translation>Шаблони</translation>
         </message>
         <message>
             <source>Remove a template</source>
-            <translation type="unfinished" />
+            <translation>Вилучити шаблон</translation>
         </message>
         <message>
             <source>Save this message as a template</source>
-            <translation type="unfinished" />
+            <translation>Зберегти це повідомлення як шаблон</translation>
         </message>
         <message>
             <source>Importance</source>
@@ -1327,35 +1327,35 @@
         </message>
         <message>
             <source>High importance</source>
-            <translation type="unfinished" />
+            <translation>Висока важливість</translation>
         </message>
         <message>
             <source>Low importance</source>
-            <translation type="unfinished" />
+            <translation>Низька важливість</translation>
         </message>
         <message>
             <source>Request a read receipt</source>
-            <translation type="unfinished" />
+            <translation>Запитати підтвердження прочитання</translation>
         </message>
         <message>
             <source>Request a delivery receipt</source>
-            <translation type="unfinished" />
+            <translation>Запитати підтвердження доставлення</translation>
         </message>
         <message>
             <source>Show Reply to</source>
-            <translation type="unfinished" />
+            <translation>Показати поле «Відповідати»</translation>
         </message>
         <message>
             <source>Save as a template</source>
-            <translation type="unfinished" />
+            <translation>Зберегти як шаблон</translation>
         </message>
         <message>
             <source>Templates keep this message's words and subject, ready to put in a new one.</source>
-            <translation type="unfinished" />
+            <translation>Шаблони зберігають текст і тему цього повідомлення, щоб використати їх у новому.</translation>
         </message>
         <message>
             <source>Template name</source>
-            <translation type="unfinished" />
+            <translation>Назва шаблону</translation>
         </message>
         <message>
             <source>Cancel</source>
@@ -1375,11 +1375,11 @@
         </message>
         <message>
             <source>Insert a picture</source>
-            <translation type="unfinished" />
+            <translation>Вставити зображення</translation>
         </message>
         <message>
             <source>Pictures (*.png *.jpg *.jpeg *.gif *.webp *.bmp)</source>
-            <translation type="unfinished" />
+            <translation>Зображення (*.png *.jpg *.jpeg *.gif *.webp *.bmp)</translation>
         </message>
         <message>
             <source>New message</source>
@@ -1391,11 +1391,11 @@
         </message>
         <message>
             <source>Close and keep the draft</source>
-            <translation type="unfinished" />
+            <translation>Закрити й зберегти чернетку</translation>
         </message>
         <message>
             <source>From, %1</source>
-            <translation type="unfinished" />
+            <translation>Від кого, %1</translation>
         </message>
         <message>
             <source>Reply to</source>
@@ -1403,31 +1403,31 @@
         </message>
         <message>
             <source>Bold (Ctrl+B)</source>
-            <translation type="unfinished" />
+            <translation>Жирний (Ctrl+B)</translation>
         </message>
         <message>
             <source>Italic (Ctrl+I)</source>
-            <translation type="unfinished" />
+            <translation>Курсив (Ctrl+I)</translation>
         </message>
         <message>
             <source>Underline (Ctrl+U)</source>
-            <translation type="unfinished" />
+            <translation>Підкреслений (Ctrl+U)</translation>
         </message>
         <message>
             <source>Font colour</source>
-            <translation type="unfinished" />
+            <translation>Колір шрифту</translation>
         </message>
         <message>
             <source>Highlight</source>
-            <translation type="unfinished" />
+            <translation>Виділення</translation>
         </message>
         <message>
             <source>Bullets</source>
-            <translation type="unfinished">Маркери</translation>
+            <translation>Маркери</translation>
         </message>
         <message>
             <source>Numbering</source>
-            <translation type="unfinished">Нумерація</translation>
+            <translation>Нумерація</translation>
         </message>
         <message>
             <source>Link</source>
@@ -1439,11 +1439,11 @@
         </message>
         <message>
             <source>Table</source>
-            <translation type="unfinished" />
+            <translation>Таблиця</translation>
         </message>
         <message>
             <source>Emoji</source>
-            <translation type="unfinished" />
+            <translation>Емодзі</translation>
         </message>
         <message>
             <source>Signature</source>
@@ -1455,7 +1455,7 @@
         </message>
         <message>
             <source>More options</source>
-            <translation type="unfinished" />
+            <translation>Більше параметрів</translation>
         </message>
     </context>
     <context>
@@ -1474,7 +1474,7 @@
         </message>
         <message>
             <source>Scheduled for %1. It waits in the Outbox until then.</source>
-            <translation type="unfinished" />
+            <translation>Заплановано на %1. До цього часу воно чекає у вихідних.</translation>
         </message>
     </context>
     <context>
@@ -1501,7 +1501,7 @@
         </message>
         <message>
             <source>Template</source>
-            <translation type="unfinished" />
+            <translation>Шаблон</translation>
         </message>
     </context>
     <context>
@@ -1604,19 +1604,19 @@
         </message>
         <message>
             <source>Change photo</source>
-            <translation type="unfinished" />
+            <translation>Змінити фото</translation>
         </message>
         <message>
             <source>Add photo</source>
-            <translation type="unfinished" />
+            <translation>Додати фото</translation>
         </message>
         <message>
             <source>Choose a photo</source>
-            <translation type="unfinished" />
+            <translation>Вибрати фото</translation>
         </message>
         <message>
             <source>Pictures (*.jpg *.jpeg *.png *.webp *.heic *.bmp)</source>
-            <translation type="unfinished" />
+            <translation>Зображення (*.jpg *.jpeg *.png *.webp *.heic *.bmp)</translation>
         </message>
     </context>
     <context>
@@ -1631,11 +1631,11 @@
         </message>
         <message>
             <source>Date</source>
-            <translation type="unfinished" />
+            <translation>Дата</translation>
         </message>
         <message>
             <source>Time</source>
-            <translation type="unfinished" />
+            <translation>Час</translation>
         </message>
         <message>
             <source>Cancel</source>
@@ -1661,7 +1661,7 @@
         <name>EmojiPicker</name>
         <message>
             <source>Emoji</source>
-            <translation type="unfinished" />
+            <translation>Емодзі</translation>
         </message>
     </context>
     <context>
@@ -1844,19 +1844,19 @@
         </message>
         <message>
             <source>Set the start and end in another time zone</source>
-            <translation type="unfinished" />
+            <translation>Указати початок і кінець в іншому часовому поясі</translation>
         </message>
         <message>
             <source>Attach</source>
-            <translation type="unfinished" />
+            <translation>Вкласти</translation>
         </message>
         <message>
             <source>Add files to this event. Invitations carry them.</source>
-            <translation type="unfinished" />
+            <translation>Додайте файли до цієї події. Запрошення їх містять.</translation>
         </message>
         <message>
             <source>Title</source>
-            <translation type="unfinished" />
+            <translation>Назва</translation>
         </message>
         <message>
             <source>People</source>
@@ -1864,51 +1864,51 @@
         </message>
         <message>
             <source>Starts and ends</source>
-            <translation type="unfinished" />
+            <translation>Початок і кінець</translation>
         </message>
         <message>
             <source>%1, this calendar's</source>
-            <translation type="unfinished" />
+            <translation>%1, як у цього календаря</translation>
         </message>
         <message>
             <source>Times above are in this zone.</source>
-            <translation type="unfinished" />
+            <translation>Наведений вище час указано в цьому поясі.</translation>
         </message>
         <message>
             <source>Location</source>
-            <translation type="unfinished" />
+            <translation>Місце</translation>
         </message>
         <message>
             <source>Meeting link</source>
-            <translation type="unfinished" />
+            <translation>Посилання на нараду</translation>
         </message>
         <message>
             <source>Paste a link</source>
-            <translation type="unfinished" />
+            <translation>Вставте посилання</translation>
         </message>
         <message>
             <source>Join</source>
-            <translation type="unfinished" />
+            <translation>Приєднатися</translation>
         </message>
         <message>
             <source>Paste a Teams, Meet or Zoom link. Invites carry it, and a Join button shows on the event and its reminder.</source>
-            <translation type="unfinished" />
+            <translation>Вставте посилання Teams, Meet або Zoom. Запрошення його містять, а кнопка «Приєднатися» з'являється на події та в її нагадуванні.</translation>
         </message>
         <message>
             <source>Category</source>
-            <translation type="unfinished" />
+            <translation>Категорія</translation>
         </message>
         <message>
             <source>No category</source>
-            <translation type="unfinished" />
+            <translation>Без категорії</translation>
         </message>
         <message>
             <source>Reminder and calendar</source>
-            <translation type="unfinished" />
+            <translation>Нагадування й календар</translation>
         </message>
         <message>
             <source>Attachments</source>
-            <translation type="unfinished" />
+            <translation>Вкладення</translation>
         </message>
         <message>
             <source>Remove</source>
@@ -1916,7 +1916,7 @@
         </message>
         <message>
             <source>Open %1</source>
-            <translation type="unfinished" />
+            <translation>Відкрити «%1»</translation>
         </message>
         <message>
             <source>Notes</source>
@@ -2055,19 +2055,19 @@
         </message>
         <message>
             <source>Meeting link</source>
-            <translation type="unfinished" />
+            <translation>Посилання на нараду</translation>
         </message>
         <message>
             <source>Join</source>
-            <translation type="unfinished" />
+            <translation>Приєднатися</translation>
         </message>
         <message>
             <source>1 attachment</source>
-            <translation type="unfinished" />
+            <translation>1 вкладення</translation>
         </message>
         <message>
             <source>%1 attachments</source>
-            <translation type="unfinished" />
+            <translation>Вкладень: %1</translation>
         </message>
     </context>
     <context>
@@ -2095,6 +2095,22 @@
         <message>
             <source>Move to top</source>
             <translation>Перемістити на початок</translation>
+        </message>
+        <message>
+            <source>Can't reach %1</source>
+            <translation>Не вдається підключитися до %1</translation>
+        </message>
+        <message>
+            <source>Updated just now</source>
+            <translation>Щойно оновлено</translation>
+        </message>
+        <message numerus="yes">
+            <source>Updated %n min ago</source>
+            <translation>
+                <numerusform>Оновлено %n хвилину тому</numerusform>
+                <numerusform>Оновлено %n хвилини тому</numerusform>
+                <numerusform>Оновлено %n хвилин тому</numerusform>
+            </translation>
         </message>
     </context>
     <context>
@@ -2267,19 +2283,19 @@
         </message>
         <message>
             <source>New time proposed: %1</source>
-            <translation type="unfinished" />
+            <translation>Запропоновано новий час: %1</translation>
         </message>
         <message>
             <source>Could we move this to %1?</source>
-            <translation type="unfinished" />
+            <translation>Чи можемо ми перенести це на %1?</translation>
         </message>
         <message>
             <source>New time proposed</source>
-            <translation type="unfinished" />
+            <translation>Запропоновано новий час</translation>
         </message>
         <message>
             <source>Propose new time</source>
-            <translation type="unfinished" />
+            <translation>Запропонувати новий час</translation>
         </message>
         <message>
             <source>Forward</source>
@@ -2295,7 +2311,7 @@
         </message>
         <message>
             <source>Add a note (optional)</source>
-            <translation type="unfinished" />
+            <translation>Додати примітку (необов'язково)</translation>
         </message>
         <message>
             <source>Cancel</source>
@@ -2722,19 +2738,19 @@
         </message>
         <message>
             <source>Sends %1</source>
-            <translation type="unfinished" />
+            <translation>Надсилається %1</translation>
         </message>
         <message>
             <source>The folder couldn't be moved. Try again in a moment.</source>
-            <translation type="unfinished" />
+            <translation>Не вдалося перемістити папку. Повторіть спробу за мить.</translation>
         </message>
         <message>
             <source>Your email provider didn't accept the sign-in for automatic replies.</source>
-            <translation type="unfinished" />
+            <translation>Ваш постачальник електронної пошти не прийняв вхід для автоматичних відповідей.</translation>
         </message>
         <message>
             <source>Your email provider didn't save the automatic reply. %1</source>
-            <translation type="unfinished" />
+            <translation>Ваш постачальник електронної пошти не зберіг автоматичну відповідь. %1</translation>
         </message>
         <message>
             <source>1 person</source>
@@ -2746,19 +2762,27 @@
         </message>
         <message>
             <source>Mail from %1 now goes to Junk email.</source>
-            <translation type="unfinished" />
+            <translation>Пошта від %1 тепер потрапляє до небажаної пошти.</translation>
         </message>
         <message>
             <source>Mail from %1 will never go to Junk email.</source>
-            <translation type="unfinished" />
+            <translation>Пошта від %1 більше ніколи не потрапить до небажаної пошти.</translation>
         </message>
         <message>
             <source>Sweep: %1</source>
-            <translation type="unfinished" />
+            <translation>Очищення: %1</translation>
         </message>
         <message>
             <source>This message isn't on this PC yet, and the server couldn't be reached.</source>
-            <translation type="unfinished" />
+            <translation>Цього повідомлення ще немає на цьому ПК, а сервер недоступний.</translation>
+        </message>
+        <message>
+            <source>Couldn't send. Open it to check the addresses, or delete it.</source>
+            <translation>Не вдалося надіслати. Відкрийте лист, щоб перевірити адреси, або видаліть його.</translation>
+        </message>
+        <message>
+            <source>A message in the Outbox couldn't be sent after several tries. Open the Outbox to check it. %1</source>
+            <translation>Не вдалося надіслати повідомлення з вихідних після кількох спроб. Відкрийте вихідні, щоб перевірити його. %1</translation>
         </message>
     </context>
     <context>
@@ -3160,23 +3184,23 @@ Move an account up or down: Alt+Up, Alt+Down</source>
         </message>
         <message>
             <source>FW: %1</source>
-            <translation type="unfinished" />
+            <translation>FW: %1</translation>
         </message>
         <message>
             <source>Categorise</source>
-            <translation type="unfinished" />
+            <translation>Призначити категорію</translation>
         </message>
         <message>
             <source>Quick steps</source>
-            <translation type="unfinished" />
+            <translation>Швидкі дії</translation>
         </message>
         <message>
             <source>Reading pane: on the bottom</source>
-            <translation type="unfinished" />
+            <translation>Область читання: знизу</translation>
         </message>
         <message>
             <source>Scheduled for %1. It waits in the Outbox until then.</source>
-            <translation type="unfinished" />
+            <translation>Заплановано на %1. До цього часу воно чекає у вихідних.</translation>
         </message>
         <message>
             <source>(No subject)</source>
@@ -3188,7 +3212,7 @@ Move an account up or down: Alt+Up, Alt+Down</source>
         </message>
         <message>
             <source>Subject: %1</source>
-            <translation type="unfinished" />
+            <translation>Тема: %1</translation>
         </message>
         <message>
             <source>Move to folder</source>
@@ -3200,51 +3224,51 @@ Move an account up or down: Alt+Up, Alt+Down</source>
         </message>
         <message>
             <source>Reply and delete</source>
-            <translation type="unfinished" />
+            <translation>Відповісти й видалити</translation>
         </message>
         <message>
             <source>Select a message first.</source>
-            <translation type="unfinished" />
+            <translation>Спершу виберіть повідомлення.</translation>
         </message>
         <message>
             <source>%1 moves mail in another account.</source>
-            <translation type="unfinished" />
+            <translation>%1 переміщує пошту в іншому обліковому записі.</translation>
         </message>
         <message>
             <source>New quick step</source>
-            <translation type="unfinished" />
+            <translation>Нова швидка дія</translation>
         </message>
         <message>
             <source>Categorise and move…</source>
-            <translation type="unfinished" />
+            <translation>Призначити категорію й перемістити…</translation>
         </message>
         <message>
             <source>Categorise and move</source>
-            <translation type="unfinished" />
+            <translation>Призначити категорію й перемістити</translation>
         </message>
         <message>
             <source>Manage quick steps</source>
-            <translation type="unfinished" />
+            <translation>Керувати швидкими діями</translation>
         </message>
         <message>
             <source>Sweep…</source>
-            <translation type="unfinished" />
+            <translation>Очистити…</translation>
         </message>
         <message>
             <source>Block sender</source>
-            <translation type="unfinished" />
+            <translation>Заблокувати відправника</translation>
         </message>
         <message>
             <source>Never block sender</source>
-            <translation type="unfinished" />
+            <translation>Не блокувати відправника</translation>
         </message>
         <message>
             <source>View message source</source>
-            <translation type="unfinished" />
+            <translation>Переглянути джерело повідомлення</translation>
         </message>
         <message>
             <source>Choose a date</source>
-            <translation type="unfinished" />
+            <translation>Вибрати дату</translation>
         </message>
         <message>
             <source>Today</source>
@@ -3256,11 +3280,11 @@ Move an account up or down: Alt+Up, Alt+Down</source>
         </message>
         <message>
             <source>No date</source>
-            <translation type="unfinished" />
+            <translation>Без дати</translation>
         </message>
         <message>
             <source>Custom…</source>
-            <translation type="unfinished" />
+            <translation>Власна…</translation>
         </message>
         <message>
             <source>Mark complete</source>
@@ -3272,43 +3296,43 @@ Move an account up or down: Alt+Up, Alt+Down</source>
         </message>
         <message>
             <source>Top level</source>
-            <translation type="unfinished" />
+            <translation>Верхній рівень</translation>
         </message>
         <message>
             <source>Remove from Favourites</source>
-            <translation type="unfinished" />
+            <translation>Вилучити з вибраного</translation>
         </message>
         <message>
             <source>Add to Favourites</source>
-            <translation type="unfinished" />
+            <translation>Додати до вибраного</translation>
         </message>
         <message>
             <source>New subfolder</source>
-            <translation type="unfinished" />
+            <translation>Нова вкладена папка</translation>
         </message>
         <message>
             <source>Move</source>
-            <translation type="unfinished" />
+            <translation>Перемістити</translation>
         </message>
         <message>
             <source>It had already gone.</source>
-            <translation type="unfinished" />
+            <translation>Його вже немає.</translation>
         </message>
         <message>
             <source>Sending stopped. The message is in Drafts.</source>
-            <translation type="unfinished" />
+            <translation>Надсилання зупинено. Повідомлення в чернетках.</translation>
         </message>
         <message>
             <source>Hide the folder pane</source>
-            <translation type="unfinished" />
+            <translation>Сховати панель папок</translation>
         </message>
         <message>
             <source>Show the folder pane</source>
-            <translation type="unfinished" />
+            <translation>Показати панель папок</translation>
         </message>
         <message>
             <source>More</source>
-            <translation type="unfinished">Ще</translation>
+            <translation>Більше</translation>
         </message>
     </context>
     <context>
@@ -3363,7 +3387,7 @@ Move an account up or down: Alt+Up, Alt+Down</source>
         </message>
         <message>
             <source>Current folder</source>
-            <translation type="unfinished" />
+            <translation>Поточна папка</translation>
         </message>
         <message>
             <source>Inbox</source>
@@ -3375,27 +3399,27 @@ Move an account up or down: Alt+Up, Alt+Down</source>
         </message>
         <message>
             <source>All folders</source>
-            <translation type="unfinished" />
+            <translation>Усі папки</translation>
         </message>
         <message>
             <source>Date: this week</source>
-            <translation type="unfinished" />
+            <translation>Дата: цей тиждень</translation>
         </message>
         <message>
             <source>Date: this month</source>
-            <translation type="unfinished" />
+            <translation>Дата: цей місяць</translation>
         </message>
         <message>
             <source>Date: this year</source>
-            <translation type="unfinished" />
+            <translation>Дата: цей рік</translation>
         </message>
         <message>
             <source>Date: %1 to %2</source>
-            <translation type="unfinished" />
+            <translation>Дата: від %1 до %2</translation>
         </message>
         <message>
             <source>Date</source>
-            <translation type="unfinished" />
+            <translation>Дата</translation>
         </message>
         <message>
             <source>Sort</source>
@@ -3403,7 +3427,7 @@ Move an account up or down: Alt+Up, Alt+Down</source>
         </message>
         <message>
             <source>Search in</source>
-            <translation type="unfinished" />
+            <translation>Шукати в</translation>
         </message>
         <message>
             <source>From: %1</source>
@@ -3415,35 +3439,35 @@ Move an account up or down: Alt+Up, Alt+Down</source>
         </message>
         <message>
             <source>Anyone</source>
-            <translation type="unfinished" />
+            <translation>Будь-хто</translation>
         </message>
         <message>
             <source>Folder: %1</source>
-            <translation type="unfinished" />
+            <translation>Папка: %1</translation>
         </message>
         <message>
             <source>Folder: all</source>
-            <translation type="unfinished" />
+            <translation>Папка: усі</translation>
         </message>
         <message>
             <source>1 result, searching subjects and message text</source>
-            <translation type="unfinished" />
+            <translation>1 результат, пошук за темами й текстом повідомлень</translation>
         </message>
         <message>
             <source>%1 results, searching subjects and message text</source>
-            <translation type="unfinished" />
+            <translation>Результатів: %1, пошук за темами й текстом повідомлень</translation>
         </message>
         <message>
             <source>Include Deleted items and Junk</source>
-            <translation type="unfinished" />
+            <translation>Включити видалені та небажану пошту</translation>
         </message>
         <message>
             <source>Also search the server</source>
-            <translation type="unfinished" />
+            <translation>Також шукати на сервері</translation>
         </message>
         <message>
             <source>Any time</source>
-            <translation type="unfinished" />
+            <translation>Будь-коли</translation>
         </message>
         <message>
             <source>This week</source>
@@ -3451,19 +3475,19 @@ Move an account up or down: Alt+Up, Alt+Down</source>
         </message>
         <message>
             <source>This month</source>
-            <translation type="unfinished" />
+            <translation>Цей місяць</translation>
         </message>
         <message>
             <source>This year</source>
-            <translation type="unfinished" />
+            <translation>Цей рік</translation>
         </message>
         <message>
             <source>Custom…</source>
-            <translation type="unfinished" />
+            <translation>Власна…</translation>
         </message>
         <message>
             <source>Choose dates</source>
-            <translation type="unfinished" />
+            <translation>Вибрати дати</translation>
         </message>
         <message>
             <source>%1 to %2</source>
@@ -3475,15 +3499,15 @@ Move an account up or down: Alt+Up, Alt+Down</source>
         </message>
         <message>
             <source>Search</source>
-            <translation type="unfinished" />
+            <translation>Пошук</translation>
         </message>
         <message>
             <source>Category</source>
-            <translation type="unfinished" />
+            <translation>Категорія</translation>
         </message>
         <message>
             <source>Sort by</source>
-            <translation type="unfinished" />
+            <translation>Сортувати за</translation>
         </message>
         <message>
             <source>Subject</source>
@@ -3491,23 +3515,43 @@ Move an account up or down: Alt+Up, Alt+Down</source>
         </message>
         <message>
             <source>Size</source>
-            <translation type="unfinished" />
+            <translation>Розмір</translation>
         </message>
         <message>
             <source>Flagged first</source>
-            <translation type="unfinished" />
+            <translation>Спершу позначені</translation>
         </message>
         <message>
             <source>Unread first</source>
-            <translation type="unfinished" />
+            <translation>Спершу непрочитані</translation>
         </message>
         <message>
             <source>Newest on top</source>
-            <translation type="unfinished" />
+            <translation>Спершу найновіші</translation>
         </message>
         <message>
             <source>Oldest on top</source>
-            <translation type="unfinished" />
+            <translation>Спершу найстаріші</translation>
+        </message>
+        <message>
+            <source>Delete for good?</source>
+            <translation>Видалити остаточно?</translation>
+        </message>
+        <message>
+            <source>The selected messages are deleted for good, from your email provider too, and can't be put back.</source>
+            <translation>Вибрані повідомлення буде видалено остаточно, у тому числі в постачальника електронної пошти, і їх не можна буде відновити.</translation>
+        </message>
+        <message>
+            <source>Delete</source>
+            <translation>Видалити</translation>
+        </message>
+        <message numerus="yes">
+            <source>Move %n messages</source>
+            <translation>
+                <numerusform>Перемістити %n повідомлення</numerusform>
+                <numerusform>Перемістити %n повідомлення</numerusform>
+                <numerusform>Перемістити %n повідомлень</numerusform>
+            </translation>
         </message>
     </context>
     <context>
@@ -3550,15 +3594,15 @@ Move an account up or down: Alt+Up, Alt+Down</source>
         </message>
         <message>
             <source>To do</source>
-            <translation type="unfinished" />
+            <translation>Зробити</translation>
         </message>
         <message>
             <source>Family</source>
-            <translation type="unfinished" />
+            <translation>Родина</translation>
         </message>
         <message>
             <source>Bills</source>
-            <translation type="unfinished" />
+            <translation>Рахунки</translation>
         </message>
         <message>
             <source>Flagged</source>
@@ -3642,7 +3686,7 @@ Subject: %4</source>
         </message>
         <message>
             <source>Read: %1</source>
-            <translation type="unfinished" />
+            <translation>Прочитано: %1</translation>
         </message>
         <message>
             <source>Your message
@@ -3652,7 +3696,13 @@ Subject: %2
 Sent: %3
 
 was read on %4.</source>
-            <translation type="unfinished" />
+            <translation>Ваше повідомлення
+
+Кому: %1
+Тема: %2
+Надіслано: %3
+
+було прочитано %4.</translation>
         </message>
     </context>
     <context>
@@ -3788,6 +3838,14 @@ was read on %4.</source>
             <source>Send</source>
             <translation>Надіслати</translation>
         </message>
+        <message numerus="yes">
+            <source>%n new messages</source>
+            <translation>
+                <numerusform>%n нове повідомлення</numerusform>
+                <numerusform>%n нові повідомлення</numerusform>
+                <numerusform>%n нових повідомлень</numerusform>
+            </translation>
+        </message>
     </context>
     <context>
         <name>OptionCard</name>
@@ -3868,11 +3926,11 @@ was read on %4.</source>
         </message>
         <message>
             <source>The contacts weren't linked. %1</source>
-            <translation type="unfinished" />
+            <translation>Контакти не пов'язано. %1</translation>
         </message>
         <message>
             <source>Linked</source>
-            <translation type="unfinished" />
+            <translation>Пов'язано</translation>
         </message>
     </context>
     <context>
@@ -4179,19 +4237,19 @@ was read on %4.</source>
         </message>
         <message>
             <source>Email group</source>
-            <translation type="unfinished" />
+            <translation>Надіслати групі</translation>
         </message>
         <message>
             <source>Link contacts</source>
-            <translation type="unfinished" />
+            <translation>Пов'язати контакти</translation>
         </message>
         <message>
             <source>These look like %1 too. Linking makes them one contact and keeps every address, number and note.</source>
-            <translation type="unfinished" />
+            <translation>Схоже, %1 також мають ці контакти. Після зв'язування вони стають одним контактом і зберігають усі адреси, номери та примітки.</translation>
         </message>
         <message>
             <source>No other contacts share this name or an address with %1.</source>
-            <translation type="unfinished" />
+            <translation>Немає інших контактів з таким самим іменем чи адресою, як у %1.</translation>
         </message>
         <message>
             <source>Close</source>
@@ -4254,15 +4312,15 @@ was read on %4.</source>
         </message>
         <message>
             <source>To do</source>
-            <translation type="unfinished" />
+            <translation>Зробити</translation>
         </message>
         <message>
             <source>Family</source>
-            <translation type="unfinished" />
+            <translation>Родина</translation>
         </message>
         <message>
             <source>Bills</source>
-            <translation type="unfinished" />
+            <translation>Рахунки</translation>
         </message>
     </context>
     <context>
@@ -4273,7 +4331,7 @@ was read on %4.</source>
         </message>
         <message>
             <source>Categorise</source>
-            <translation type="unfinished" />
+            <translation>Призначити категорію</translation>
         </message>
         <message>
             <source>Mark as read</source>
@@ -4297,7 +4355,7 @@ was read on %4.</source>
         </message>
         <message>
             <source>Move to Junk email</source>
-            <translation type="unfinished" />
+            <translation>Перемістити до небажаної пошти</translation>
         </message>
         <message>
             <source>Delete</source>
@@ -4317,11 +4375,11 @@ was read on %4.</source>
         </message>
         <message>
             <source>Edit quick step</source>
-            <translation type="unfinished" />
+            <translation>Змінити швидку дію</translation>
         </message>
         <message>
             <source>New quick step</source>
-            <translation type="unfinished" />
+            <translation>Нова швидка дія</translation>
         </message>
         <message>
             <source>Name</source>
@@ -4329,7 +4387,7 @@ was read on %4.</source>
         </message>
         <message>
             <source>Done, To manager, Team email</source>
-            <translation type="unfinished" />
+            <translation>Готово, Керівнику, Лист команді</translation>
         </message>
         <message>
             <source>Account</source>
@@ -4337,11 +4395,11 @@ was read on %4.</source>
         </message>
         <message>
             <source>Actions, in order</source>
-            <translation type="unfinished" />
+            <translation>Дії за порядком</translation>
         </message>
         <message>
             <source>Action %1</source>
-            <translation type="unfinished" />
+            <translation>Дія %1</translation>
         </message>
         <message>
             <source>Folder</source>
@@ -4349,7 +4407,7 @@ was read on %4.</source>
         </message>
         <message>
             <source>Category</source>
-            <translation type="unfinished" />
+            <translation>Категорія</translation>
         </message>
         <message>
             <source>Remove</source>
@@ -4372,7 +4430,7 @@ was read on %4.</source>
         <name>QuickStepsDialog</name>
         <message>
             <source>Move</source>
-            <translation type="unfinished" />
+            <translation>Перемістити</translation>
         </message>
         <message>
             <source>Mark as read</source>
@@ -4416,19 +4474,19 @@ was read on %4.</source>
         </message>
         <message>
             <source>Move to %1</source>
-            <translation type="unfinished" />
+            <translation>Перемістити до «%1»</translation>
         </message>
         <message>
             <source>Move, asking where</source>
-            <translation type="unfinished" />
+            <translation>Перемістити із запитом, куди</translation>
         </message>
         <message>
             <source>Manage quick steps</source>
-            <translation type="unfinished" />
+            <translation>Керувати швидкими діями</translation>
         </message>
         <message>
             <source>No quick steps. A quick step runs several actions on the selected messages in one click.</source>
-            <translation type="unfinished" />
+            <translation>Швидких дій немає. Швидка дія виконує кілька дій над вибраними повідомленнями одним клацанням.</translation>
         </message>
         <message>
             <source>Move up</source>
@@ -4440,15 +4498,15 @@ was read on %4.</source>
         </message>
         <message>
             <source>Edit %1</source>
-            <translation type="unfinished" />
+            <translation>Змінити «%1»</translation>
         </message>
         <message>
             <source>Delete %1</source>
-            <translation type="unfinished" />
+            <translation>Видалити «%1»</translation>
         </message>
         <message>
             <source>New quick step</source>
-            <translation type="unfinished" />
+            <translation>Нова швидка дія</translation>
         </message>
         <message>
             <source>Done</source>
@@ -4555,15 +4613,15 @@ was read on %4.</source>
         </message>
         <message>
             <source>%1 asked for a read receipt. Do you want to send one?</source>
-            <translation type="unfinished" />
+            <translation>%1 просить підтвердження прочитання. Надіслати його?</translation>
         </message>
         <message>
             <source>Send receipt</source>
-            <translation type="unfinished" />
+            <translation>Надіслати підтвердження</translation>
         </message>
         <message>
             <source>Don't send</source>
-            <translation type="unfinished" />
+            <translation>Не надсилати</translation>
         </message>
         <message>
             <source>This message hasn't been sent.</source>
@@ -4575,14 +4633,50 @@ was read on %4.</source>
         </message>
         <message>
             <source>Back to the list</source>
-            <translation type="unfinished" />
+            <translation>Назад до списку</translation>
+        </message>
+        <message>
+            <source>Try again</source>
+            <translation>Повторити</translation>
+        </message>
+        <message>
+            <source>Unsubscribed</source>
+            <translation>Відписано</translation>
+        </message>
+        <message>
+            <source>Unsubscribe</source>
+            <translation>Відписатися</translation>
+        </message>
+        <message>
+            <source>Switch background</source>
+            <translation>Змінити тло</translation>
+        </message>
+        <message>
+            <source>Stop always showing pictures from %1</source>
+            <translation>Більше не показувати зображення від %1</translation>
+        </message>
+        <message>
+            <source>Always show pictures from %1</source>
+            <translation>Завжди показувати зображення від %1</translation>
+        </message>
+        <message>
+            <source>Unsubscribe from %1?</source>
+            <translation>Відписатися від %1?</translation>
+        </message>
+        <message>
+            <source>Mail will ask the sender to take you off this mailing list.</source>
+            <translation>Пошта попросить відправника вилучити вас із цього списку розсилки.</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Скасувати</translation>
         </message>
     </context>
     <context>
         <name>RecipientField</name>
         <message>
             <source>Suggested people</source>
-            <translation type="unfinished" />
+            <translation>Запропоновані люди</translation>
         </message>
     </context>
     <context>
@@ -4633,7 +4727,7 @@ was read on %4.</source>
         </message>
         <message>
             <source>Join</source>
-            <translation type="unfinished" />
+            <translation>Приєднатися</translation>
         </message>
     </context>
     <context>
@@ -4795,43 +4889,43 @@ was read on %4.</source>
         </message>
         <message>
             <source>Message text</source>
-            <translation type="unfinished" />
+            <translation>Текст повідомлення</translation>
         </message>
         <message>
             <source>Size larger than</source>
-            <translation type="unfinished" />
+            <translation>Розмір більший за</translation>
         </message>
         <message>
             <source>Size smaller than</source>
-            <translation type="unfinished" />
+            <translation>Розмір менший за</translation>
         </message>
         <message>
             <source>Received after</source>
-            <translation type="unfinished" />
+            <translation>Отримано після</translation>
         </message>
         <message>
             <source>Received before</source>
-            <translation type="unfinished" />
+            <translation>Отримано до</translation>
         </message>
         <message>
             <source>Move to Junk email</source>
-            <translation type="unfinished" />
+            <translation>Перемістити до небажаної пошти</translation>
         </message>
         <message>
             <source>Size in KB</source>
-            <translation type="unfinished" />
+            <translation>Розмір у КБ</translation>
         </message>
         <message>
             <source>KB</source>
-            <translation type="unfinished" />
+            <translation>КБ</translation>
         </message>
         <message>
             <source>Date</source>
-            <translation type="unfinished" />
+            <translation>Дата</translation>
         </message>
         <message>
             <source>Words in the message</source>
-            <translation type="unfinished" />
+            <translation>Слова в повідомленні</translation>
         </message>
     </context>
     <context>
@@ -4842,14 +4936,14 @@ was read on %4.</source>
         </message>
         <message>
             <source>Schedule send</source>
-            <translation type="unfinished" />
+            <translation>Запланована відправка</translation>
         </message>
     </context>
     <context>
         <name>SendingBar</name>
         <message>
             <source>Sending to %1</source>
-            <translation type="unfinished" />
+            <translation>Надсилання до %1</translation>
         </message>
         <message>
             <source>Sending</source>
@@ -5036,39 +5130,39 @@ was read on %4.</source>
         </message>
         <message>
             <source>3 days</source>
-            <translation type="unfinished" />
+            <translation>3 дні</translation>
         </message>
         <message>
             <source>1 week</source>
-            <translation type="unfinished" />
+            <translation>1 тиждень</translation>
         </message>
         <message>
             <source>2 weeks</source>
-            <translation type="unfinished" />
+            <translation>2 тижні</translation>
         </message>
         <message>
             <source>1 month</source>
-            <translation type="unfinished" />
+            <translation>1 місяць</translation>
         </message>
         <message>
             <source>3 months</source>
-            <translation type="unfinished" />
+            <translation>3 місяці</translation>
         </message>
         <message>
             <source>6 months</source>
-            <translation type="unfinished" />
+            <translation>6 місяців</translation>
         </message>
         <message>
             <source>1 year</source>
-            <translation type="unfinished" />
+            <translation>1 рік</translation>
         </message>
         <message>
             <source>2 years</source>
-            <translation type="unfinished" />
+            <translation>2 роки</translation>
         </message>
         <message>
             <source>5 years</source>
-            <translation type="unfinished" />
+            <translation>5 років</translation>
         </message>
         <message>
             <source>All</source>
@@ -5076,15 +5170,15 @@ was read on %4.</source>
         </message>
         <message>
             <source>Keep mail on this PC from the past</source>
-            <translation type="unfinished" />
+            <translation>Зберігати на цьому ПК пошту за останній період</translation>
         </message>
         <message>
             <source>Extra From addresses</source>
-            <translation type="unfinished" />
+            <translation>Додаткові адреси «Від кого»</translation>
         </message>
         <message>
             <source>Separate addresses with commas</source>
-            <translation type="unfinished" />
+            <translation>Розділяйте адреси комами</translation>
         </message>
     </context>
     <context>
@@ -5095,7 +5189,7 @@ was read on %4.</source>
         </message>
         <message>
             <source>name@example.com or @example.com</source>
-            <translation type="unfinished" />
+            <translation>name@example.com або @example.com</translation>
         </message>
         <message>
             <source>Cancel</source>
@@ -5103,31 +5197,31 @@ was read on %4.</source>
         </message>
         <message>
             <source>whole domain</source>
-            <translation type="unfinished" />
+            <translation>увесь домен</translation>
         </message>
         <message>
             <source>Remove %1</source>
-            <translation type="unfinished" />
+            <translation>Вилучити «%1»</translation>
         </message>
         <message>
             <source>Blocked senders and domains</source>
-            <translation type="unfinished" />
+            <translation>Заблоковані відправники й домени</translation>
         </message>
         <message>
             <source>No one is blocked. Right-click a message and choose Block sender to add its sender here.</source>
-            <translation type="unfinished" />
+            <translation>Нікого не заблоковано. Клацніть повідомлення правою кнопкою миші та виберіть «Заблокувати відправника», щоб додати його сюди.</translation>
         </message>
         <message>
             <source>Safe senders and domains</source>
-            <translation type="unfinished" />
+            <translation>Безпечні відправники й домени</translation>
         </message>
         <message>
             <source>No safe senders yet. Mail from people you add here is never moved to Junk email.</source>
-            <translation type="unfinished" />
+            <translation>Безпечних відправників поки немає. Пошта від людей, яких ви додасте сюди, ніколи не переміщується до небажаної пошти.</translation>
         </message>
         <message>
             <source>Mail from a blocked sender goes straight to Junk email. Mail from a safe sender is never moved there.</source>
-            <translation type="unfinished" />
+            <translation>Пошта від заблокованого відправника одразу потрапляє до небажаної пошти. Пошта від безпечного відправника ніколи не переміщується туди.</translation>
         </message>
     </context>
     <context>
@@ -5374,31 +5468,31 @@ was read on %4.</source>
         </message>
         <message>
             <source>spam block blocked safe senders domain</source>
-            <translation type="unfinished" />
+            <translation>спам блокування заблоковані безпечні відправники домен</translation>
         </message>
         <message>
             <source>Layout</source>
-            <translation type="unfinished" />
+            <translation>Макет</translation>
         </message>
         <message>
             <source>reading pane layout conversations density preview text size quick actions bottom undo send theme dark light appearance</source>
-            <translation type="unfinished" />
+            <translation>область читання макет розмови щільність попередній перегляд розмір тексту швидкі дії знизу скасування надсилання тема темна світла вигляд</translation>
         </message>
         <message>
             <source>Senders whose mail always or never goes to Junk email</source>
-            <translation type="unfinished" />
+            <translation>Відправники, пошта від яких завжди або ніколи не потрапляє до небажаної пошти</translation>
         </message>
         <message>
             <source>Hide opens messages in the whole window</source>
-            <translation type="unfinished" />
+            <translation>Параметр «Сховати» відкриває повідомлення в усьому вікні</translation>
         </message>
         <message>
             <source>Show on the right</source>
-            <translation type="unfinished" />
+            <translation>Показувати праворуч</translation>
         </message>
         <message>
             <source>Show on the bottom</source>
-            <translation type="unfinished" />
+            <translation>Показувати знизу</translation>
         </message>
         <message>
             <source>Hide</source>
@@ -5406,55 +5500,55 @@ was read on %4.</source>
         </message>
         <message>
             <source>Density</source>
-            <translation type="unfinished" />
+            <translation>Щільність</translation>
         </message>
         <message>
             <source>Roomy</source>
-            <translation type="unfinished" />
+            <translation>Просторо</translation>
         </message>
         <message>
             <source>Cosy</source>
-            <translation type="unfinished" />
+            <translation>Затишно</translation>
         </message>
         <message>
             <source>Compact</source>
-            <translation type="unfinished" />
+            <translation>Компактно</translation>
         </message>
         <message>
             <source>Text size</source>
-            <translation type="unfinished" />
+            <translation>Розмір тексту</translation>
         </message>
         <message>
             <source>For the list and for messages you read.</source>
-            <translation type="unfinished" />
+            <translation>Для списку та повідомлень, які ви читаєте.</translation>
         </message>
         <message>
             <source>%1%</source>
-            <translation type="unfinished" />
+            <translation>%1%</translation>
         </message>
         <message>
             <source>Undo send</source>
-            <translation type="unfinished" />
+            <translation>Скасування надсилання</translation>
         </message>
         <message>
             <source>How long you can cancel a message after pressing Send.</source>
-            <translation type="unfinished" />
+            <translation>Скільки часу можна скасувати повідомлення після натискання «Надіслати».</translation>
         </message>
         <message>
             <source>5 seconds</source>
-            <translation type="unfinished" />
+            <translation>5 секунд</translation>
         </message>
         <message>
             <source>10 seconds</source>
-            <translation type="unfinished" />
+            <translation>10 секунд</translation>
         </message>
         <message>
             <source>Quick actions</source>
-            <translation type="unfinished" />
+            <translation>Швидкі дії</translation>
         </message>
         <message>
             <source>Shown when you point at a message. Up to four.</source>
-            <translation type="unfinished" />
+            <translation>Показуються, коли ви наводите вказівник на повідомлення. До чотирьох.</translation>
         </message>
         <message>
             <source>Archive</source>
@@ -5470,7 +5564,7 @@ was read on %4.</source>
         </message>
         <message>
             <source>Read</source>
-            <translation type="unfinished" />
+            <translation>Прочитати</translation>
         </message>
         <message>
             <source>Pin</source>
@@ -5482,63 +5576,63 @@ was read on %4.</source>
         </message>
         <message>
             <source>Theme</source>
-            <translation type="unfinished" />
+            <translation>Тема</translation>
         </message>
         <message>
             <source>Mail can stay light or dark whatever Wild OS uses.</source>
-            <translation type="unfinished" />
+            <translation>Пошта може залишатися світлою або темною незалежно від теми Wild OS.</translation>
         </message>
         <message>
             <source>Follow Wild OS</source>
-            <translation type="unfinished" />
+            <translation>Як у Wild OS</translation>
         </message>
         <message>
             <source>Light</source>
-            <translation type="unfinished" />
+            <translation>Світла</translation>
         </message>
         <message>
             <source>Dark</source>
-            <translation type="unfinished" />
+            <translation>Темна</translation>
         </message>
         <message>
             <source>When a message you open counts as read.</source>
-            <translation type="unfinished" />
+            <translation>Коли відкрите повідомлення вважається прочитаним.</translation>
         </message>
         <message>
             <source>As soon as I open it</source>
-            <translation type="unfinished" />
+            <translation>Одразу після відкриття</translation>
         </message>
         <message>
             <source>After 2 seconds</source>
-            <translation type="unfinished" />
+            <translation>Через 2 секунди</translation>
         </message>
         <message>
             <source>After 5 seconds</source>
-            <translation type="unfinished" />
+            <translation>Через 5 секунд</translation>
         </message>
         <message>
             <source>When I move to another message</source>
-            <translation type="unfinished" />
+            <translation>Коли я переходжу до іншого повідомлення</translation>
         </message>
         <message>
             <source>Never, I'll mark them myself</source>
-            <translation type="unfinished" />
+            <translation>Ніколи, я позначатиму їх сам(а)</translation>
         </message>
         <message>
             <source>What opens once a message leaves the list.</source>
-            <translation type="unfinished" />
+            <translation>Що відкривається, коли повідомлення зникає зі списку.</translation>
         </message>
         <message>
             <source>The next message</source>
-            <translation type="unfinished" />
+            <translation>Наступне повідомлення</translation>
         </message>
         <message>
             <source>The previous message</source>
-            <translation type="unfinished" />
+            <translation>Попереднє повідомлення</translation>
         </message>
         <message>
             <source>Back to the list</source>
-            <translation type="unfinished" />
+            <translation>Назад до списку</translation>
         </message>
     </context>
     <context>
@@ -5671,7 +5765,7 @@ was read on %4.</source>
         </message>
         <message>
             <source>Your email provider sends these from its own servers, so they go out when this PC is off.</source>
-            <translation type="unfinished" />
+            <translation>Ваш постачальник електронної пошти надсилає їх зі своїх серверів, тому вони йдуть, навіть коли цей ПК вимкнено.</translation>
         </message>
     </context>
     <context>
@@ -5786,35 +5880,35 @@ was read on %4.</source>
         </message>
         <message>
             <source>Message text has</source>
-            <translation type="unfinished" />
+            <translation>Текст повідомлення містить</translation>
         </message>
         <message>
             <source>Larger than %1 KB</source>
-            <translation type="unfinished" />
+            <translation>Більше ніж %1 КБ</translation>
         </message>
         <message>
             <source>Smaller than %1 KB</source>
-            <translation type="unfinished" />
+            <translation>Менше ніж %1 КБ</translation>
         </message>
         <message>
             <source>Received after %1</source>
-            <translation type="unfinished" />
+            <translation>Отримано після %1</translation>
         </message>
         <message>
             <source>Received before %1</source>
-            <translation type="unfinished" />
+            <translation>Отримано до %1</translation>
         </message>
         <message>
             <source>Move to Junk email</source>
-            <translation type="unfinished" />
+            <translation>Перемістити до небажаної пошти</translation>
         </message>
         <message>
             <source>, keeping the latest</source>
-            <translation type="unfinished" />
+            <translation>, зберігаючи останні</translation>
         </message>
         <message>
             <source>, once older than %1 days</source>
-            <translation type="unfinished" />
+            <translation>, коли старші за %1 дн.</translation>
         </message>
     </context>
     <context>
@@ -6171,23 +6265,23 @@ was read on %4.</source>
         <name>SourceDialog</name>
         <message>
             <source>Message source</source>
-            <translation type="unfinished" />
+            <translation>Джерело повідомлення</translation>
         </message>
         <message>
             <source>Save message source</source>
-            <translation type="unfinished" />
+            <translation>Зберегти джерело повідомлення</translation>
         </message>
         <message>
             <source>Email messages (*.eml)</source>
-            <translation type="unfinished" />
+            <translation>Повідомлення електронної пошти (*.eml)</translation>
         </message>
         <message>
             <source>Text files (*.txt)</source>
-            <translation type="unfinished" />
+            <translation>Текстові файли (*.txt)</translation>
         </message>
         <message>
             <source>The file couldn't be saved there. Try another folder.</source>
-            <translation type="unfinished" />
+            <translation>Не вдалося зберегти файл туди. Спробуйте іншу папку.</translation>
         </message>
         <message>
             <source>Copy</source>
@@ -6195,7 +6289,7 @@ was read on %4.</source>
         </message>
         <message>
             <source>Save as…</source>
-            <translation type="unfinished" />
+            <translation>Зберегти як…</translation>
         </message>
         <message>
             <source>Close</source>
@@ -6241,27 +6335,27 @@ was read on %4.</source>
         </message>
         <message>
             <source>Messages from %1</source>
-            <translation type="unfinished" />
+            <translation>Повідомлення від %1</translation>
         </message>
         <message>
             <source>Sweep</source>
-            <translation type="unfinished" />
+            <translation>Очищення</translation>
         </message>
         <message>
             <source>Move all messages from the %1 folder</source>
-            <translation type="unfinished" />
+            <translation>Перемістити всі повідомлення з папки «%1»</translation>
         </message>
         <message>
             <source>Move all messages from the %1 folder and any future messages</source>
-            <translation type="unfinished" />
+            <translation>Перемістити всі повідомлення з папки «%1» і всі майбутні</translation>
         </message>
         <message>
             <source>Always keep the latest message and move the rest</source>
-            <translation type="unfinished" />
+            <translation>Завжди залишати останнє повідомлення, а решту переміщувати</translation>
         </message>
         <message>
             <source>Always move messages older than 10 days</source>
-            <translation type="unfinished" />
+            <translation>Завжди переміщувати повідомлення, старші за 10 днів</translation>
         </message>
         <message>
             <source>Move to</source>
@@ -6273,7 +6367,7 @@ was read on %4.</source>
         </message>
         <message>
             <source>OK</source>
-            <translation type="unfinished" />
+            <translation>OK</translation>
         </message>
     </context>
     <context>

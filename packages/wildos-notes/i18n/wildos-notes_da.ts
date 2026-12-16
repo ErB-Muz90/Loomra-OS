@@ -155,6 +155,26 @@
             <source>Notes couldn't add that picture.</source>
             <translation>Noter kunne ikke tilføje det billede.</translation>
         </message>
+        <message>
+            <source>Undo (Ctrl+Z)</source>
+            <translation>Fortryd (Ctrl+Z)</translation>
+        </message>
+        <message>
+            <source>Redo (Ctrl+Y)</source>
+            <translation>Gentag (Ctrl+Y)</translation>
+        </message>
+        <message>
+            <source>Strikethrough (Ctrl+-)</source>
+            <translation>Gennemstreget (Ctrl+-)</translation>
+        </message>
+        <message>
+            <source>Highlight (Ctrl+Alt+H)</source>
+            <translation>Fremhæv (Ctrl+Alt+H)</translation>
+        </message>
+        <message>
+            <source>Numbered list</source>
+            <translation>Nummereret liste</translation>
+        </message>
     </context>
     <context>
         <name>Main</name>
@@ -386,6 +406,14 @@
         <message>
             <source>No notes here yet.</source>
             <translation>Ingen noter her endnu.</translation>
+        </message>
+        <message>
+            <source>Hide navigation</source>
+            <translation>Skjul navigation</translation>
+        </message>
+        <message>
+            <source>Show navigation</source>
+            <translation>Vis navigation</translation>
         </message>
     </context>
     <context>

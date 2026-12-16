@@ -155,6 +155,26 @@
             <source>Notes couldn't add that picture.</source>
             <translation>تعذر على الملاحظات إضافة تلك الصورة.</translation>
         </message>
+        <message>
+            <source>Undo (Ctrl+Z)</source>
+            <translation>تراجع (Ctrl+Z)</translation>
+        </message>
+        <message>
+            <source>Redo (Ctrl+Y)</source>
+            <translation>إعادة (Ctrl+Y)</translation>
+        </message>
+        <message>
+            <source>Strikethrough (Ctrl+-)</source>
+            <translation>خط يتوسطه خط (Ctrl+-)</translation>
+        </message>
+        <message>
+            <source>Highlight (Ctrl+Alt+H)</source>
+            <translation>تمييز (Ctrl+Alt+H)</translation>
+        </message>
+        <message>
+            <source>Numbered list</source>
+            <translation>قائمة مرقمة</translation>
+        </message>
     </context>
     <context>
         <name>Main</name>
@@ -386,6 +406,14 @@
         <message>
             <source>No notes here yet.</source>
             <translation>لا توجد ملاحظات هنا بعد.</translation>
+        </message>
+        <message>
+            <source>Hide navigation</source>
+            <translation>إخفاء التنقل</translation>
+        </message>
+        <message>
+            <source>Show navigation</source>
+            <translation>إظهار التنقل</translation>
         </message>
     </context>
     <context>

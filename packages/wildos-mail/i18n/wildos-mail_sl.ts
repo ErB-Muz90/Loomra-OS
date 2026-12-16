@@ -427,19 +427,19 @@
         </message>
         <message>
             <source>Meeting link</source>
-            <translation type="unfinished" />
+            <translation>Povezava do sestanka</translation>
         </message>
         <message>
             <source>Join</source>
-            <translation type="unfinished" />
+            <translation>Pridruži se</translation>
         </message>
         <message>
             <source>Nothing coming up</source>
-            <translation type="unfinished" />
+            <translation>Kmalu ni ničesar</translation>
         </message>
         <message>
             <source>Events in the next %1 days show here.</source>
-            <translation type="unfinished" />
+            <translation>Dogodki v naslednjih %1 dneh so prikazani tukaj.</translation>
         </message>
     </context>
     <context>
@@ -625,11 +625,11 @@
         </message>
         <message>
             <source>Join the meeting: %1</source>
-            <translation type="unfinished" />
+            <translation>Pridružite se sestanku: %1</translation>
         </message>
         <message>
             <source>Continues</source>
-            <translation type="unfinished" />
+            <translation>Se nadaljuje</translation>
         </message>
         <message>
             <source>Today</source>
@@ -641,7 +641,7 @@
         </message>
         <message>
             <source>Nothing on the calendar.</source>
-            <translation type="unfinished" />
+            <translation>V koledarju ni ničesar.</translation>
         </message>
         <message>
             <source>Print</source>
@@ -649,11 +649,11 @@
         </message>
         <message>
             <source>%1 (UTC%2%3:%4)</source>
-            <translation type="unfinished" />
+            <translation>%1 (UTC%2%3:%4)</translation>
         </message>
         <message>
             <source>This invitation doesn't say who sent it, so a new time can't be proposed.</source>
-            <translation type="unfinished" />
+            <translation>To povabilo ne navaja pošiljatelja, zato novega časa ni mogoče predlagati.</translation>
         </message>
         <message>
             <source>Invitation</source>
@@ -918,15 +918,15 @@
         </message>
         <message>
             <source>Agenda</source>
-            <translation type="unfinished" />
+            <translation>Agenda</translation>
         </message>
         <message>
             <source>Previous 30 days</source>
-            <translation type="unfinished" />
+            <translation>Prejšnjih 30 dni</translation>
         </message>
         <message>
             <source>Next 30 days</source>
-            <translation type="unfinished" />
+            <translation>Naslednjih 30 dni</translation>
         </message>
         <message>
             <source>Print</source>
@@ -934,11 +934,11 @@
         </message>
         <message>
             <source>Hide the calendars</source>
-            <translation type="unfinished" />
+            <translation>Skrij koledarje</translation>
         </message>
         <message>
             <source>Show the calendars</source>
-            <translation type="unfinished" />
+            <translation>Pokaži koledarje</translation>
         </message>
     </context>
     <context>
@@ -1109,11 +1109,11 @@
         </message>
         <message>
             <source>Second time zone</source>
-            <translation type="unfinished" />
+            <translation>Drugo časovno območje</translation>
         </message>
         <message>
             <source>Shown beside the hours in Day and Week.</source>
-            <translation type="unfinished" />
+            <translation>Prikazano ob urah v pogledih Dan in Teden.</translation>
         </message>
         <message>
             <source>None</source>
@@ -1124,15 +1124,15 @@
         <name>Categories</name>
         <message>
             <source>New category…</source>
-            <translation type="unfinished" />
+            <translation>Nova kategorija…</translation>
         </message>
         <message>
             <source>Manage categories</source>
-            <translation type="unfinished" />
+            <translation>Upravljanje kategorij</translation>
         </message>
         <message>
             <source>New category</source>
-            <translation type="unfinished" />
+            <translation>Nova kategorija</translation>
         </message>
         <message>
             <source>Name</source>
@@ -1140,7 +1140,7 @@
         </message>
         <message>
             <source>There's already a category with this name.</source>
-            <translation type="unfinished" />
+            <translation>Kategorija s tem imenom že obstaja.</translation>
         </message>
         <message>
             <source>Cancel</source>
@@ -1152,19 +1152,19 @@
         </message>
         <message>
             <source>No categories yet.</source>
-            <translation type="unfinished" />
+            <translation>Kategorij še ni.</translation>
         </message>
         <message>
             <source>Colour of %1</source>
-            <translation type="unfinished" />
+            <translation>Barva za %1</translation>
         </message>
         <message>
             <source>Delete %1</source>
-            <translation type="unfinished" />
+            <translation>Izbriši %1</translation>
         </message>
         <message>
             <source>Click a colour to change it. Deleting a category takes it off this list; messages keep their label on the server.</source>
-            <translation type="unfinished" />
+            <translation>Kliknite barvo, da jo spremenite. Če kategorijo izbrišete, izgine s tega seznama, sporočila pa na strežniku obdržijo svojo oznako.</translation>
         </message>
         <message>
             <source>Done</source>
@@ -1243,27 +1243,27 @@
         </message>
         <message>
             <source>Schedule send</source>
-            <translation type="unfinished" />
+            <translation>Načrtuj pošiljanje</translation>
         </message>
         <message>
             <source>Tomorrow morning</source>
-            <translation type="unfinished" />
+            <translation>Jutri zjutraj</translation>
         </message>
         <message>
             <source>Tomorrow afternoon</source>
-            <translation type="unfinished" />
+            <translation>Jutri popoldne</translation>
         </message>
         <message>
             <source>Monday morning</source>
-            <translation type="unfinished" />
+            <translation>V ponedeljek zjutraj</translation>
         </message>
         <message>
             <source>Custom time</source>
-            <translation type="unfinished" />
+            <translation>Poljuben čas</translation>
         </message>
         <message>
             <source>Pick a time that hasn't passed yet.</source>
-            <translation type="unfinished" />
+            <translation>Izberite čas, ki še ni minil.</translation>
         </message>
         <message>
             <source>Black</source>
@@ -1303,23 +1303,23 @@
         </message>
         <message>
             <source>No highlight</source>
-            <translation type="unfinished" />
+            <translation>Brez poudarka</translation>
         </message>
         <message>
             <source>%1 by %2</source>
-            <translation type="unfinished" />
+            <translation>%1 (%2)</translation>
         </message>
         <message>
             <source>Templates</source>
-            <translation type="unfinished" />
+            <translation>Predloge</translation>
         </message>
         <message>
             <source>Remove a template</source>
-            <translation type="unfinished" />
+            <translation>Odstrani predlogo</translation>
         </message>
         <message>
             <source>Save this message as a template</source>
-            <translation type="unfinished" />
+            <translation>Shrani to sporočilo kot predlogo</translation>
         </message>
         <message>
             <source>Importance</source>
@@ -1327,35 +1327,35 @@
         </message>
         <message>
             <source>High importance</source>
-            <translation type="unfinished" />
+            <translation>Visoka pomembnost</translation>
         </message>
         <message>
             <source>Low importance</source>
-            <translation type="unfinished" />
+            <translation>Nizka pomembnost</translation>
         </message>
         <message>
             <source>Request a read receipt</source>
-            <translation type="unfinished" />
+            <translation>Zahtevaj potrdilo o branju</translation>
         </message>
         <message>
             <source>Request a delivery receipt</source>
-            <translation type="unfinished" />
+            <translation>Zahtevaj potrdilo o dostavi</translation>
         </message>
         <message>
             <source>Show Reply to</source>
-            <translation type="unfinished" />
+            <translation>Pokaži Odgovori na</translation>
         </message>
         <message>
             <source>Save as a template</source>
-            <translation type="unfinished" />
+            <translation>Shrani kot predlogo</translation>
         </message>
         <message>
             <source>Templates keep this message's words and subject, ready to put in a new one.</source>
-            <translation type="unfinished" />
+            <translation>Predloge obdržijo besedilo in zadevo tega sporočila, pripravljeno za uporabo v novem.</translation>
         </message>
         <message>
             <source>Template name</source>
-            <translation type="unfinished" />
+            <translation>Ime predloge</translation>
         </message>
         <message>
             <source>Cancel</source>
@@ -1375,11 +1375,11 @@
         </message>
         <message>
             <source>Insert a picture</source>
-            <translation type="unfinished" />
+            <translation>Vstavi sliko</translation>
         </message>
         <message>
             <source>Pictures (*.png *.jpg *.jpeg *.gif *.webp *.bmp)</source>
-            <translation type="unfinished" />
+            <translation>Slike (*.png *.jpg *.jpeg *.gif *.webp *.bmp)</translation>
         </message>
         <message>
             <source>New message</source>
@@ -1391,11 +1391,11 @@
         </message>
         <message>
             <source>Close and keep the draft</source>
-            <translation type="unfinished" />
+            <translation>Zapri in obdrži osnutek</translation>
         </message>
         <message>
             <source>From, %1</source>
-            <translation type="unfinished" />
+            <translation>Od, %1</translation>
         </message>
         <message>
             <source>Reply to</source>
@@ -1403,31 +1403,31 @@
         </message>
         <message>
             <source>Bold (Ctrl+B)</source>
-            <translation type="unfinished" />
+            <translation>Krepko (Ctrl+B)</translation>
         </message>
         <message>
             <source>Italic (Ctrl+I)</source>
-            <translation type="unfinished" />
+            <translation>Ležeče (Ctrl+I)</translation>
         </message>
         <message>
             <source>Underline (Ctrl+U)</source>
-            <translation type="unfinished" />
+            <translation>Podčrtano (Ctrl+U)</translation>
         </message>
         <message>
             <source>Font colour</source>
-            <translation type="unfinished" />
+            <translation>Barva pisave</translation>
         </message>
         <message>
             <source>Highlight</source>
-            <translation type="unfinished" />
+            <translation>Poudarek</translation>
         </message>
         <message>
             <source>Bullets</source>
-            <translation type="unfinished">Označevanje</translation>
+            <translation>Oznake</translation>
         </message>
         <message>
             <source>Numbering</source>
-            <translation type="unfinished">Oštevilčevanje</translation>
+            <translation>Oštevilčenje</translation>
         </message>
         <message>
             <source>Link</source>
@@ -1439,11 +1439,11 @@
         </message>
         <message>
             <source>Table</source>
-            <translation type="unfinished" />
+            <translation>Tabela</translation>
         </message>
         <message>
             <source>Emoji</source>
-            <translation type="unfinished" />
+            <translation>Emoji</translation>
         </message>
         <message>
             <source>Signature</source>
@@ -1455,7 +1455,7 @@
         </message>
         <message>
             <source>More options</source>
-            <translation type="unfinished" />
+            <translation>Več možnosti</translation>
         </message>
     </context>
     <context>
@@ -1474,7 +1474,7 @@
         </message>
         <message>
             <source>Scheduled for %1. It waits in the Outbox until then.</source>
-            <translation type="unfinished" />
+            <translation>Načrtovano za %1. Do takrat čaka v mapi Odhodna pošta.</translation>
         </message>
     </context>
     <context>
@@ -1501,7 +1501,7 @@
         </message>
         <message>
             <source>Template</source>
-            <translation type="unfinished" />
+            <translation>Predloga</translation>
         </message>
     </context>
     <context>
@@ -1604,19 +1604,19 @@
         </message>
         <message>
             <source>Change photo</source>
-            <translation type="unfinished" />
+            <translation>Spremeni fotografijo</translation>
         </message>
         <message>
             <source>Add photo</source>
-            <translation type="unfinished" />
+            <translation>Dodaj fotografijo</translation>
         </message>
         <message>
             <source>Choose a photo</source>
-            <translation type="unfinished" />
+            <translation>Izberite fotografijo</translation>
         </message>
         <message>
             <source>Pictures (*.jpg *.jpeg *.png *.webp *.heic *.bmp)</source>
-            <translation type="unfinished" />
+            <translation>Slike (*.jpg *.jpeg *.png *.webp *.heic *.bmp)</translation>
         </message>
     </context>
     <context>
@@ -1631,11 +1631,11 @@
         </message>
         <message>
             <source>Date</source>
-            <translation type="unfinished" />
+            <translation>Datum</translation>
         </message>
         <message>
             <source>Time</source>
-            <translation type="unfinished" />
+            <translation>Ura</translation>
         </message>
         <message>
             <source>Cancel</source>
@@ -1661,7 +1661,7 @@
         <name>EmojiPicker</name>
         <message>
             <source>Emoji</source>
-            <translation type="unfinished" />
+            <translation>Emoji</translation>
         </message>
     </context>
     <context>
@@ -1844,19 +1844,19 @@
         </message>
         <message>
             <source>Set the start and end in another time zone</source>
-            <translation type="unfinished" />
+            <translation>Nastavi začetek in konec v drugem časovnem območju</translation>
         </message>
         <message>
             <source>Attach</source>
-            <translation type="unfinished" />
+            <translation>Priloži</translation>
         </message>
         <message>
             <source>Add files to this event. Invitations carry them.</source>
-            <translation type="unfinished" />
+            <translation>Temu dogodku dodajte datoteke. Povabila jih vsebujejo.</translation>
         </message>
         <message>
             <source>Title</source>
-            <translation type="unfinished" />
+            <translation>Naslov</translation>
         </message>
         <message>
             <source>People</source>
@@ -1864,51 +1864,51 @@
         </message>
         <message>
             <source>Starts and ends</source>
-            <translation type="unfinished" />
+            <translation>Začne in konča se</translation>
         </message>
         <message>
             <source>%1, this calendar's</source>
-            <translation type="unfinished" />
+            <translation>%1, ta koledar</translation>
         </message>
         <message>
             <source>Times above are in this zone.</source>
-            <translation type="unfinished" />
+            <translation>Zgornji časi so v tem časovnem območju.</translation>
         </message>
         <message>
             <source>Location</source>
-            <translation type="unfinished" />
+            <translation>Lokacija</translation>
         </message>
         <message>
             <source>Meeting link</source>
-            <translation type="unfinished" />
+            <translation>Povezava do sestanka</translation>
         </message>
         <message>
             <source>Paste a link</source>
-            <translation type="unfinished" />
+            <translation>Prilepite povezavo</translation>
         </message>
         <message>
             <source>Join</source>
-            <translation type="unfinished" />
+            <translation>Pridruži se</translation>
         </message>
         <message>
             <source>Paste a Teams, Meet or Zoom link. Invites carry it, and a Join button shows on the event and its reminder.</source>
-            <translation type="unfinished" />
+            <translation>Prilepite povezavo do Teamsa, Meeta ali Zooma. Povabila jo vsebujejo, na dogodku in njegovem opomniku pa se prikaže gumb Pridruži se.</translation>
         </message>
         <message>
             <source>Category</source>
-            <translation type="unfinished" />
+            <translation>Kategorija</translation>
         </message>
         <message>
             <source>No category</source>
-            <translation type="unfinished" />
+            <translation>Brez kategorije</translation>
         </message>
         <message>
             <source>Reminder and calendar</source>
-            <translation type="unfinished" />
+            <translation>Opomnik in koledar</translation>
         </message>
         <message>
             <source>Attachments</source>
-            <translation type="unfinished" />
+            <translation>Priloge</translation>
         </message>
         <message>
             <source>Remove</source>
@@ -1916,7 +1916,7 @@
         </message>
         <message>
             <source>Open %1</source>
-            <translation type="unfinished" />
+            <translation>Odpri %1</translation>
         </message>
         <message>
             <source>Notes</source>
@@ -2056,19 +2056,19 @@
         </message>
         <message>
             <source>Meeting link</source>
-            <translation type="unfinished" />
+            <translation>Povezava do sestanka</translation>
         </message>
         <message>
             <source>Join</source>
-            <translation type="unfinished" />
+            <translation>Pridruži se</translation>
         </message>
         <message>
             <source>1 attachment</source>
-            <translation type="unfinished" />
+            <translation>1 priloga</translation>
         </message>
         <message>
             <source>%1 attachments</source>
-            <translation type="unfinished" />
+            <translation>Št. prilog: %1</translation>
         </message>
     </context>
     <context>
@@ -2096,6 +2096,23 @@
         <message>
             <source>Move to top</source>
             <translation>Premakni na vrh</translation>
+        </message>
+        <message>
+            <source>Can't reach %1</source>
+            <translation>Povezava z %1 ni mogoča</translation>
+        </message>
+        <message>
+            <source>Updated just now</source>
+            <translation>Pravkar posodobljeno</translation>
+        </message>
+        <message numerus="yes">
+            <source>Updated %n min ago</source>
+            <translation>
+                <numerusform>Posodobljeno pred %n min</numerusform>
+                <numerusform>Posodobljeno pred %n min</numerusform>
+                <numerusform>Posodobljeno pred %n min</numerusform>
+                <numerusform>Posodobljeno pred %n min</numerusform>
+            </translation>
         </message>
     </context>
     <context>
@@ -2270,19 +2287,19 @@
         </message>
         <message>
             <source>New time proposed: %1</source>
-            <translation type="unfinished" />
+            <translation>Predlagan nov čas: %1</translation>
         </message>
         <message>
             <source>Could we move this to %1?</source>
-            <translation type="unfinished" />
+            <translation>Ali lahko to prestavimo na %1?</translation>
         </message>
         <message>
             <source>New time proposed</source>
-            <translation type="unfinished" />
+            <translation>Predlagan nov čas</translation>
         </message>
         <message>
             <source>Propose new time</source>
-            <translation type="unfinished" />
+            <translation>Predlagaj nov čas</translation>
         </message>
         <message>
             <source>Forward</source>
@@ -2298,7 +2315,7 @@
         </message>
         <message>
             <source>Add a note (optional)</source>
-            <translation type="unfinished" />
+            <translation>Dodajte opombo (neobvezno)</translation>
         </message>
         <message>
             <source>Cancel</source>
@@ -2725,19 +2742,19 @@
         </message>
         <message>
             <source>Sends %1</source>
-            <translation type="unfinished" />
+            <translation>Pošlje se %1</translation>
         </message>
         <message>
             <source>The folder couldn't be moved. Try again in a moment.</source>
-            <translation type="unfinished" />
+            <translation>Mape ni bilo mogoče premakniti. Poskusite znova čez trenutek.</translation>
         </message>
         <message>
             <source>Your email provider didn't accept the sign-in for automatic replies.</source>
-            <translation type="unfinished" />
+            <translation>Vaš ponudnik e-pošte ni sprejel prijave za samodejne odgovore.</translation>
         </message>
         <message>
             <source>Your email provider didn't save the automatic reply. %1</source>
-            <translation type="unfinished" />
+            <translation>Vaš ponudnik e-pošte ni shranil samodejnega odgovora. %1</translation>
         </message>
         <message>
             <source>1 person</source>
@@ -2749,19 +2766,27 @@
         </message>
         <message>
             <source>Mail from %1 now goes to Junk email.</source>
-            <translation type="unfinished" />
+            <translation>Pošta od %1 zdaj gre v Neželeno pošto.</translation>
         </message>
         <message>
             <source>Mail from %1 will never go to Junk email.</source>
-            <translation type="unfinished" />
+            <translation>Pošta od %1 nikoli ne bo šla v Neželeno pošto.</translation>
         </message>
         <message>
             <source>Sweep: %1</source>
-            <translation type="unfinished" />
+            <translation>Počisti: %1</translation>
         </message>
         <message>
             <source>This message isn't on this PC yet, and the server couldn't be reached.</source>
-            <translation type="unfinished" />
+            <translation>Tega sporočila še ni v tem računalniku, strežnika pa ni bilo mogoče doseči.</translation>
+        </message>
+        <message>
+            <source>Couldn't send. Open it to check the addresses, or delete it.</source>
+            <translation>Pošiljanje ni uspelo. Odprite sporočilo in preverite naslove ali ga izbrišite.</translation>
+        </message>
+        <message>
+            <source>A message in the Outbox couldn't be sent after several tries. Open the Outbox to check it. %1</source>
+            <translation>Sporočila v mapi Odhodna pošta ni bilo mogoče poslati po več poskusih. Odprite mapo Odhodna pošta in ga preverite. %1</translation>
         </message>
     </context>
     <context>
@@ -3163,23 +3188,23 @@ Premakni račun navzgor ali navzdol: Alt+Up, Alt+Down</translation>
         </message>
         <message>
             <source>FW: %1</source>
-            <translation type="unfinished" />
+            <translation>Posr: %1</translation>
         </message>
         <message>
             <source>Categorise</source>
-            <translation type="unfinished" />
+            <translation>Kategoriziraj</translation>
         </message>
         <message>
             <source>Quick steps</source>
-            <translation type="unfinished" />
+            <translation>Hitri koraki</translation>
         </message>
         <message>
             <source>Reading pane: on the bottom</source>
-            <translation type="unfinished" />
+            <translation>Podokno za branje: spodaj</translation>
         </message>
         <message>
             <source>Scheduled for %1. It waits in the Outbox until then.</source>
-            <translation type="unfinished" />
+            <translation>Načrtovano za %1. Do takrat čaka v mapi Odhodna pošta.</translation>
         </message>
         <message>
             <source>(No subject)</source>
@@ -3191,7 +3216,7 @@ Premakni račun navzgor ali navzdol: Alt+Up, Alt+Down</translation>
         </message>
         <message>
             <source>Subject: %1</source>
-            <translation type="unfinished" />
+            <translation>Zadeva: %1</translation>
         </message>
         <message>
             <source>Move to folder</source>
@@ -3203,51 +3228,51 @@ Premakni račun navzgor ali navzdol: Alt+Up, Alt+Down</translation>
         </message>
         <message>
             <source>Reply and delete</source>
-            <translation type="unfinished" />
+            <translation>Odgovori in izbriši</translation>
         </message>
         <message>
             <source>Select a message first.</source>
-            <translation type="unfinished" />
+            <translation>Najprej izberite sporočilo.</translation>
         </message>
         <message>
             <source>%1 moves mail in another account.</source>
-            <translation type="unfinished" />
+            <translation>%1 premika pošto v drugem računu.</translation>
         </message>
         <message>
             <source>New quick step</source>
-            <translation type="unfinished" />
+            <translation>Nov hitri korak</translation>
         </message>
         <message>
             <source>Categorise and move…</source>
-            <translation type="unfinished" />
+            <translation>Kategoriziraj in premakni…</translation>
         </message>
         <message>
             <source>Categorise and move</source>
-            <translation type="unfinished" />
+            <translation>Kategoriziraj in premakni</translation>
         </message>
         <message>
             <source>Manage quick steps</source>
-            <translation type="unfinished" />
+            <translation>Upravljanje hitrih korakov</translation>
         </message>
         <message>
             <source>Sweep…</source>
-            <translation type="unfinished" />
+            <translation>Počisti…</translation>
         </message>
         <message>
             <source>Block sender</source>
-            <translation type="unfinished" />
+            <translation>Blokiraj pošiljatelja</translation>
         </message>
         <message>
             <source>Never block sender</source>
-            <translation type="unfinished" />
+            <translation>Nikoli ne blokiraj pošiljatelja</translation>
         </message>
         <message>
             <source>View message source</source>
-            <translation type="unfinished" />
+            <translation>Prikaži izvor sporočila</translation>
         </message>
         <message>
             <source>Choose a date</source>
-            <translation type="unfinished" />
+            <translation>Izberite datum</translation>
         </message>
         <message>
             <source>Today</source>
@@ -3259,11 +3284,11 @@ Premakni račun navzgor ali navzdol: Alt+Up, Alt+Down</translation>
         </message>
         <message>
             <source>No date</source>
-            <translation type="unfinished" />
+            <translation>Brez datuma</translation>
         </message>
         <message>
             <source>Custom…</source>
-            <translation type="unfinished" />
+            <translation>Po meri…</translation>
         </message>
         <message>
             <source>Mark complete</source>
@@ -3275,43 +3300,43 @@ Premakni račun navzgor ali navzdol: Alt+Up, Alt+Down</translation>
         </message>
         <message>
             <source>Top level</source>
-            <translation type="unfinished" />
+            <translation>Najvišja raven</translation>
         </message>
         <message>
             <source>Remove from Favourites</source>
-            <translation type="unfinished" />
+            <translation>Odstrani iz priljubljenih</translation>
         </message>
         <message>
             <source>Add to Favourites</source>
-            <translation type="unfinished" />
+            <translation>Dodaj med priljubljene</translation>
         </message>
         <message>
             <source>New subfolder</source>
-            <translation type="unfinished" />
+            <translation>Nova podmapa</translation>
         </message>
         <message>
             <source>Move</source>
-            <translation type="unfinished" />
+            <translation>Premakni</translation>
         </message>
         <message>
             <source>It had already gone.</source>
-            <translation type="unfinished" />
+            <translation>Že ga ni bilo več.</translation>
         </message>
         <message>
             <source>Sending stopped. The message is in Drafts.</source>
-            <translation type="unfinished" />
+            <translation>Pošiljanje je ustavljeno. Sporočilo je v mapi Osnutki.</translation>
         </message>
         <message>
             <source>Hide the folder pane</source>
-            <translation type="unfinished" />
+            <translation>Skrij podokno map</translation>
         </message>
         <message>
             <source>Show the folder pane</source>
-            <translation type="unfinished" />
+            <translation>Pokaži podokno map</translation>
         </message>
         <message>
             <source>More</source>
-            <translation type="unfinished">Več</translation>
+            <translation>Več</translation>
         </message>
     </context>
     <context>
@@ -3366,7 +3391,7 @@ Premakni račun navzgor ali navzdol: Alt+Up, Alt+Down</translation>
         </message>
         <message>
             <source>Current folder</source>
-            <translation type="unfinished" />
+            <translation>Trenutna mapa</translation>
         </message>
         <message>
             <source>Inbox</source>
@@ -3378,27 +3403,27 @@ Premakni račun navzgor ali navzdol: Alt+Up, Alt+Down</translation>
         </message>
         <message>
             <source>All folders</source>
-            <translation type="unfinished" />
+            <translation>Vse mape</translation>
         </message>
         <message>
             <source>Date: this week</source>
-            <translation type="unfinished" />
+            <translation>Datum: ta teden</translation>
         </message>
         <message>
             <source>Date: this month</source>
-            <translation type="unfinished" />
+            <translation>Datum: ta mesec</translation>
         </message>
         <message>
             <source>Date: this year</source>
-            <translation type="unfinished" />
+            <translation>Datum: letos</translation>
         </message>
         <message>
             <source>Date: %1 to %2</source>
-            <translation type="unfinished" />
+            <translation>Datum: od %1 do %2</translation>
         </message>
         <message>
             <source>Date</source>
-            <translation type="unfinished" />
+            <translation>Datum</translation>
         </message>
         <message>
             <source>Sort</source>
@@ -3406,7 +3431,7 @@ Premakni račun navzgor ali navzdol: Alt+Up, Alt+Down</translation>
         </message>
         <message>
             <source>Search in</source>
-            <translation type="unfinished" />
+            <translation>Išči v</translation>
         </message>
         <message>
             <source>From: %1</source>
@@ -3418,35 +3443,35 @@ Premakni račun navzgor ali navzdol: Alt+Up, Alt+Down</translation>
         </message>
         <message>
             <source>Anyone</source>
-            <translation type="unfinished" />
+            <translation>Kdor koli</translation>
         </message>
         <message>
             <source>Folder: %1</source>
-            <translation type="unfinished" />
+            <translation>Mapa: %1</translation>
         </message>
         <message>
             <source>Folder: all</source>
-            <translation type="unfinished" />
+            <translation>Mapa: vse</translation>
         </message>
         <message>
             <source>1 result, searching subjects and message text</source>
-            <translation type="unfinished" />
+            <translation>1 rezultat, iskanje po zadevah in besedilu sporočil</translation>
         </message>
         <message>
             <source>%1 results, searching subjects and message text</source>
-            <translation type="unfinished" />
+            <translation>Št. rezultatov: %1, iskanje po zadevah in besedilu sporočil</translation>
         </message>
         <message>
             <source>Include Deleted items and Junk</source>
-            <translation type="unfinished" />
+            <translation>Vključi Izbrisano in Neželeno pošto</translation>
         </message>
         <message>
             <source>Also search the server</source>
-            <translation type="unfinished" />
+            <translation>Išči tudi na strežniku</translation>
         </message>
         <message>
             <source>Any time</source>
-            <translation type="unfinished" />
+            <translation>Kadar koli</translation>
         </message>
         <message>
             <source>This week</source>
@@ -3454,19 +3479,19 @@ Premakni račun navzgor ali navzdol: Alt+Up, Alt+Down</translation>
         </message>
         <message>
             <source>This month</source>
-            <translation type="unfinished" />
+            <translation>Ta mesec</translation>
         </message>
         <message>
             <source>This year</source>
-            <translation type="unfinished" />
+            <translation>Letos</translation>
         </message>
         <message>
             <source>Custom…</source>
-            <translation type="unfinished" />
+            <translation>Po meri…</translation>
         </message>
         <message>
             <source>Choose dates</source>
-            <translation type="unfinished" />
+            <translation>Izberite datume</translation>
         </message>
         <message>
             <source>%1 to %2</source>
@@ -3478,15 +3503,15 @@ Premakni račun navzgor ali navzdol: Alt+Up, Alt+Down</translation>
         </message>
         <message>
             <source>Search</source>
-            <translation type="unfinished" />
+            <translation>Iskanje</translation>
         </message>
         <message>
             <source>Category</source>
-            <translation type="unfinished" />
+            <translation>Kategorija</translation>
         </message>
         <message>
             <source>Sort by</source>
-            <translation type="unfinished" />
+            <translation>Razvrsti po</translation>
         </message>
         <message>
             <source>Subject</source>
@@ -3494,23 +3519,44 @@ Premakni račun navzgor ali navzdol: Alt+Up, Alt+Down</translation>
         </message>
         <message>
             <source>Size</source>
-            <translation type="unfinished" />
+            <translation>Velikost</translation>
         </message>
         <message>
             <source>Flagged first</source>
-            <translation type="unfinished" />
+            <translation>Najprej označeno z zastavico</translation>
         </message>
         <message>
             <source>Unread first</source>
-            <translation type="unfinished" />
+            <translation>Najprej neprebrano</translation>
         </message>
         <message>
             <source>Newest on top</source>
-            <translation type="unfinished" />
+            <translation>Najnovejše na vrhu</translation>
         </message>
         <message>
             <source>Oldest on top</source>
-            <translation type="unfinished" />
+            <translation>Najstarejše na vrhu</translation>
+        </message>
+        <message>
+            <source>Delete for good?</source>
+            <translation>Želite izbrisati za vedno?</translation>
+        </message>
+        <message>
+            <source>The selected messages are deleted for good, from your email provider too, and can't be put back.</source>
+            <translation>Izbrana sporočila bodo izbrisana za vedno, tudi pri vašem ponudniku e-pošte, in jih ni mogoče obnoviti.</translation>
+        </message>
+        <message>
+            <source>Delete</source>
+            <translation>Izbriši</translation>
+        </message>
+        <message numerus="yes">
+            <source>Move %n messages</source>
+            <translation>
+                <numerusform>Premakni %n sporočilo</numerusform>
+                <numerusform>Premakni %n sporočili</numerusform>
+                <numerusform>Premakni %n sporočila</numerusform>
+                <numerusform>Premakni %n sporočil</numerusform>
+            </translation>
         </message>
     </context>
     <context>
@@ -3553,15 +3599,15 @@ Premakni račun navzgor ali navzdol: Alt+Up, Alt+Down</translation>
         </message>
         <message>
             <source>To do</source>
-            <translation type="unfinished" />
+            <translation>Opravila</translation>
         </message>
         <message>
             <source>Family</source>
-            <translation type="unfinished" />
+            <translation>Družina</translation>
         </message>
         <message>
             <source>Bills</source>
-            <translation type="unfinished" />
+            <translation>Računi</translation>
         </message>
         <message>
             <source>Flagged</source>
@@ -3645,7 +3691,7 @@ Zadeva: %4</translation>
         </message>
         <message>
             <source>Read: %1</source>
-            <translation type="unfinished" />
+            <translation>Prebrano: %1</translation>
         </message>
         <message>
             <source>Your message
@@ -3655,7 +3701,13 @@ Subject: %2
 Sent: %3
 
 was read on %4.</source>
-            <translation type="unfinished" />
+            <translation>Vaše sporočilo
+
+Komu: %1
+Zadeva: %2
+Poslano: %3
+
+je bilo prebrano %4.</translation>
         </message>
     </context>
     <context>
@@ -3791,6 +3843,15 @@ was read on %4.</source>
             <source>Send</source>
             <translation>Pošlji</translation>
         </message>
+        <message numerus="yes">
+            <source>%n new messages</source>
+            <translation>
+                <numerusform>%n novo sporočilo</numerusform>
+                <numerusform>%n novi sporočili</numerusform>
+                <numerusform>%n nova sporočila</numerusform>
+                <numerusform>%n novih sporočil</numerusform>
+            </translation>
+        </message>
     </context>
     <context>
         <name>OptionCard</name>
@@ -3871,11 +3932,11 @@ was read on %4.</source>
         </message>
         <message>
             <source>The contacts weren't linked. %1</source>
-            <translation type="unfinished" />
+            <translation>Stikov ni bilo mogoče povezati. %1</translation>
         </message>
         <message>
             <source>Linked</source>
-            <translation type="unfinished" />
+            <translation>Povezano</translation>
         </message>
     </context>
     <context>
@@ -4182,19 +4243,19 @@ was read on %4.</source>
         </message>
         <message>
             <source>Email group</source>
-            <translation type="unfinished" />
+            <translation>E-poštna skupina</translation>
         </message>
         <message>
             <source>Link contacts</source>
-            <translation type="unfinished" />
+            <translation>Poveži stike</translation>
         </message>
         <message>
             <source>These look like %1 too. Linking makes them one contact and keeps every address, number and note.</source>
-            <translation type="unfinished" />
+            <translation>Videti je, da so tudi ti %1. S povezavo postanejo en stik, ohranijo pa se vsi naslovi, številke in opombe.</translation>
         </message>
         <message>
             <source>No other contacts share this name or an address with %1.</source>
-            <translation type="unfinished" />
+            <translation>Noben drug stik nima istega imena ali naslova kot %1.</translation>
         </message>
         <message>
             <source>Close</source>
@@ -4257,15 +4318,15 @@ was read on %4.</source>
         </message>
         <message>
             <source>To do</source>
-            <translation type="unfinished" />
+            <translation>Opravila</translation>
         </message>
         <message>
             <source>Family</source>
-            <translation type="unfinished" />
+            <translation>Družina</translation>
         </message>
         <message>
             <source>Bills</source>
-            <translation type="unfinished" />
+            <translation>Računi</translation>
         </message>
     </context>
     <context>
@@ -4276,7 +4337,7 @@ was read on %4.</source>
         </message>
         <message>
             <source>Categorise</source>
-            <translation type="unfinished" />
+            <translation>Kategoriziraj</translation>
         </message>
         <message>
             <source>Mark as read</source>
@@ -4300,7 +4361,7 @@ was read on %4.</source>
         </message>
         <message>
             <source>Move to Junk email</source>
-            <translation type="unfinished" />
+            <translation>Premakni v Neželeno pošto</translation>
         </message>
         <message>
             <source>Delete</source>
@@ -4320,11 +4381,11 @@ was read on %4.</source>
         </message>
         <message>
             <source>Edit quick step</source>
-            <translation type="unfinished" />
+            <translation>Uredi hitri korak</translation>
         </message>
         <message>
             <source>New quick step</source>
-            <translation type="unfinished" />
+            <translation>Nov hitri korak</translation>
         </message>
         <message>
             <source>Name</source>
@@ -4332,7 +4393,7 @@ was read on %4.</source>
         </message>
         <message>
             <source>Done, To manager, Team email</source>
-            <translation type="unfinished" />
+            <translation>Končano, Vodji, E-pošta ekipi</translation>
         </message>
         <message>
             <source>Account</source>
@@ -4340,11 +4401,11 @@ was read on %4.</source>
         </message>
         <message>
             <source>Actions, in order</source>
-            <translation type="unfinished" />
+            <translation>Dejanja po vrstnem redu</translation>
         </message>
         <message>
             <source>Action %1</source>
-            <translation type="unfinished" />
+            <translation>Dejanje %1</translation>
         </message>
         <message>
             <source>Folder</source>
@@ -4352,7 +4413,7 @@ was read on %4.</source>
         </message>
         <message>
             <source>Category</source>
-            <translation type="unfinished" />
+            <translation>Kategorija</translation>
         </message>
         <message>
             <source>Remove</source>
@@ -4375,7 +4436,7 @@ was read on %4.</source>
         <name>QuickStepsDialog</name>
         <message>
             <source>Move</source>
-            <translation type="unfinished" />
+            <translation>Premakni</translation>
         </message>
         <message>
             <source>Mark as read</source>
@@ -4419,19 +4480,19 @@ was read on %4.</source>
         </message>
         <message>
             <source>Move to %1</source>
-            <translation type="unfinished" />
+            <translation>Premakni v %1</translation>
         </message>
         <message>
             <source>Move, asking where</source>
-            <translation type="unfinished" />
+            <translation>Premakni z vprašanjem, kam</translation>
         </message>
         <message>
             <source>Manage quick steps</source>
-            <translation type="unfinished" />
+            <translation>Upravljanje hitrih korakov</translation>
         </message>
         <message>
             <source>No quick steps. A quick step runs several actions on the selected messages in one click.</source>
-            <translation type="unfinished" />
+            <translation>Ni hitrih korakov. Hitri korak z enim klikom izvede več dejanj na izbranih sporočilih.</translation>
         </message>
         <message>
             <source>Move up</source>
@@ -4443,15 +4504,15 @@ was read on %4.</source>
         </message>
         <message>
             <source>Edit %1</source>
-            <translation type="unfinished" />
+            <translation>Uredi %1</translation>
         </message>
         <message>
             <source>Delete %1</source>
-            <translation type="unfinished" />
+            <translation>Izbriši %1</translation>
         </message>
         <message>
             <source>New quick step</source>
-            <translation type="unfinished" />
+            <translation>Nov hitri korak</translation>
         </message>
         <message>
             <source>Done</source>
@@ -4558,15 +4619,15 @@ was read on %4.</source>
         </message>
         <message>
             <source>%1 asked for a read receipt. Do you want to send one?</source>
-            <translation type="unfinished" />
+            <translation>%1 je zahteval potrdilo o branju. Ali ga želite poslati?</translation>
         </message>
         <message>
             <source>Send receipt</source>
-            <translation type="unfinished" />
+            <translation>Pošlji potrdilo</translation>
         </message>
         <message>
             <source>Don't send</source>
-            <translation type="unfinished" />
+            <translation>Ne pošlji</translation>
         </message>
         <message>
             <source>This message hasn't been sent.</source>
@@ -4578,14 +4639,50 @@ was read on %4.</source>
         </message>
         <message>
             <source>Back to the list</source>
-            <translation type="unfinished" />
+            <translation>Nazaj na seznam</translation>
+        </message>
+        <message>
+            <source>Try again</source>
+            <translation>Poskusi znova</translation>
+        </message>
+        <message>
+            <source>Unsubscribed</source>
+            <translation>Odjavljeno</translation>
+        </message>
+        <message>
+            <source>Unsubscribe</source>
+            <translation>Odjava od prejemanja</translation>
+        </message>
+        <message>
+            <source>Switch background</source>
+            <translation>Preklopi ozadje</translation>
+        </message>
+        <message>
+            <source>Stop always showing pictures from %1</source>
+            <translation>Ne prikazuj več vedno slik od %1</translation>
+        </message>
+        <message>
+            <source>Always show pictures from %1</source>
+            <translation>Vedno prikaži slike od %1</translation>
+        </message>
+        <message>
+            <source>Unsubscribe from %1?</source>
+            <translation>Se želite odjaviti od prejemanja pošte od %1?</translation>
+        </message>
+        <message>
+            <source>Mail will ask the sender to take you off this mailing list.</source>
+            <translation>Pošta bo pošiljatelja prosila, naj vas odstrani s tega poštnega seznama.</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Prekliči</translation>
         </message>
     </context>
     <context>
         <name>RecipientField</name>
         <message>
             <source>Suggested people</source>
-            <translation type="unfinished" />
+            <translation>Predlagane osebe</translation>
         </message>
     </context>
     <context>
@@ -4636,7 +4733,7 @@ was read on %4.</source>
         </message>
         <message>
             <source>Join</source>
-            <translation type="unfinished" />
+            <translation>Pridruži se</translation>
         </message>
     </context>
     <context>
@@ -4798,43 +4895,43 @@ was read on %4.</source>
         </message>
         <message>
             <source>Message text</source>
-            <translation type="unfinished" />
+            <translation>Besedilo sporočila</translation>
         </message>
         <message>
             <source>Size larger than</source>
-            <translation type="unfinished" />
+            <translation>Velikost večja od</translation>
         </message>
         <message>
             <source>Size smaller than</source>
-            <translation type="unfinished" />
+            <translation>Velikost manjša od</translation>
         </message>
         <message>
             <source>Received after</source>
-            <translation type="unfinished" />
+            <translation>Prejeto po</translation>
         </message>
         <message>
             <source>Received before</source>
-            <translation type="unfinished" />
+            <translation>Prejeto pred</translation>
         </message>
         <message>
             <source>Move to Junk email</source>
-            <translation type="unfinished" />
+            <translation>Premakni v Neželeno pošto</translation>
         </message>
         <message>
             <source>Size in KB</source>
-            <translation type="unfinished" />
+            <translation>Velikost v KB</translation>
         </message>
         <message>
             <source>KB</source>
-            <translation type="unfinished" />
+            <translation>KB</translation>
         </message>
         <message>
             <source>Date</source>
-            <translation type="unfinished" />
+            <translation>Datum</translation>
         </message>
         <message>
             <source>Words in the message</source>
-            <translation type="unfinished" />
+            <translation>Besede v sporočilu</translation>
         </message>
     </context>
     <context>
@@ -4845,14 +4942,14 @@ was read on %4.</source>
         </message>
         <message>
             <source>Schedule send</source>
-            <translation type="unfinished" />
+            <translation>Načrtuj pošiljanje</translation>
         </message>
     </context>
     <context>
         <name>SendingBar</name>
         <message>
             <source>Sending to %1</source>
-            <translation type="unfinished" />
+            <translation>Pošiljanje za %1</translation>
         </message>
         <message>
             <source>Sending</source>
@@ -5039,39 +5136,39 @@ was read on %4.</source>
         </message>
         <message>
             <source>3 days</source>
-            <translation type="unfinished" />
+            <translation>3 dni</translation>
         </message>
         <message>
             <source>1 week</source>
-            <translation type="unfinished" />
+            <translation>1 teden</translation>
         </message>
         <message>
             <source>2 weeks</source>
-            <translation type="unfinished" />
+            <translation>2 tedna</translation>
         </message>
         <message>
             <source>1 month</source>
-            <translation type="unfinished" />
+            <translation>1 mesec</translation>
         </message>
         <message>
             <source>3 months</source>
-            <translation type="unfinished" />
+            <translation>3 mesece</translation>
         </message>
         <message>
             <source>6 months</source>
-            <translation type="unfinished" />
+            <translation>6 mesecev</translation>
         </message>
         <message>
             <source>1 year</source>
-            <translation type="unfinished" />
+            <translation>1 leto</translation>
         </message>
         <message>
             <source>2 years</source>
-            <translation type="unfinished" />
+            <translation>2 leti</translation>
         </message>
         <message>
             <source>5 years</source>
-            <translation type="unfinished" />
+            <translation>5 let</translation>
         </message>
         <message>
             <source>All</source>
@@ -5079,15 +5176,15 @@ was read on %4.</source>
         </message>
         <message>
             <source>Keep mail on this PC from the past</source>
-            <translation type="unfinished" />
+            <translation>Obdrži pošto v tem računalniku za zadnjih</translation>
         </message>
         <message>
             <source>Extra From addresses</source>
-            <translation type="unfinished" />
+            <translation>Dodatni naslovi Od</translation>
         </message>
         <message>
             <source>Separate addresses with commas</source>
-            <translation type="unfinished" />
+            <translation>Naslove ločite z vejicami</translation>
         </message>
     </context>
     <context>
@@ -5098,7 +5195,7 @@ was read on %4.</source>
         </message>
         <message>
             <source>name@example.com or @example.com</source>
-            <translation type="unfinished" />
+            <translation>ime@primer.si ali @primer.si</translation>
         </message>
         <message>
             <source>Cancel</source>
@@ -5106,31 +5203,31 @@ was read on %4.</source>
         </message>
         <message>
             <source>whole domain</source>
-            <translation type="unfinished" />
+            <translation>cela domena</translation>
         </message>
         <message>
             <source>Remove %1</source>
-            <translation type="unfinished" />
+            <translation>Odstrani %1</translation>
         </message>
         <message>
             <source>Blocked senders and domains</source>
-            <translation type="unfinished" />
+            <translation>Blokirani pošiljatelji in domene</translation>
         </message>
         <message>
             <source>No one is blocked. Right-click a message and choose Block sender to add its sender here.</source>
-            <translation type="unfinished" />
+            <translation>Nihče ni blokiran. Z desno tipko miške kliknite sporočilo in izberite Blokiraj pošiljatelja, da tukaj dodate njegovega pošiljatelja.</translation>
         </message>
         <message>
             <source>Safe senders and domains</source>
-            <translation type="unfinished" />
+            <translation>Varni pošiljatelji in domene</translation>
         </message>
         <message>
             <source>No safe senders yet. Mail from people you add here is never moved to Junk email.</source>
-            <translation type="unfinished" />
+            <translation>Varnih pošiljateljev še ni. Pošta oseb, ki jih dodate tukaj, se nikoli ne premakne v Neželeno pošto.</translation>
         </message>
         <message>
             <source>Mail from a blocked sender goes straight to Junk email. Mail from a safe sender is never moved there.</source>
-            <translation type="unfinished" />
+            <translation>Pošta blokiranega pošiljatelja gre naravnost v Neželeno pošto. Pošta varnega pošiljatelja se tja nikoli ne premakne.</translation>
         </message>
     </context>
     <context>
@@ -5377,31 +5474,31 @@ was read on %4.</source>
         </message>
         <message>
             <source>spam block blocked safe senders domain</source>
-            <translation type="unfinished" />
+            <translation>vsiljena pošta blokiraj blokirani varni pošiljatelji domena</translation>
         </message>
         <message>
             <source>Layout</source>
-            <translation type="unfinished" />
+            <translation>Postavitev</translation>
         </message>
         <message>
             <source>reading pane layout conversations density preview text size quick actions bottom undo send theme dark light appearance</source>
-            <translation type="unfinished" />
+            <translation>podokno za branje postavitev pogovori gostota predogled velikost besedila hitra dejanja spodaj razveljavi pošiljanje tema temna svetla videz</translation>
         </message>
         <message>
             <source>Senders whose mail always or never goes to Junk email</source>
-            <translation type="unfinished" />
+            <translation>Pošiljatelji, katerih pošta vedno ali nikoli ne gre v Neželeno pošto</translation>
         </message>
         <message>
             <source>Hide opens messages in the whole window</source>
-            <translation type="unfinished" />
+            <translation>Skrivanje odpre sporočila v celotnem oknu</translation>
         </message>
         <message>
             <source>Show on the right</source>
-            <translation type="unfinished" />
+            <translation>Pokaži desno</translation>
         </message>
         <message>
             <source>Show on the bottom</source>
-            <translation type="unfinished" />
+            <translation>Pokaži spodaj</translation>
         </message>
         <message>
             <source>Hide</source>
@@ -5409,55 +5506,55 @@ was read on %4.</source>
         </message>
         <message>
             <source>Density</source>
-            <translation type="unfinished" />
+            <translation>Gostota</translation>
         </message>
         <message>
             <source>Roomy</source>
-            <translation type="unfinished" />
+            <translation>Prostorna</translation>
         </message>
         <message>
             <source>Cosy</source>
-            <translation type="unfinished" />
+            <translation>Udobna</translation>
         </message>
         <message>
             <source>Compact</source>
-            <translation type="unfinished" />
+            <translation>Strnjena</translation>
         </message>
         <message>
             <source>Text size</source>
-            <translation type="unfinished" />
+            <translation>Velikost besedila</translation>
         </message>
         <message>
             <source>For the list and for messages you read.</source>
-            <translation type="unfinished" />
+            <translation>Za seznam in za sporočila, ki jih berete.</translation>
         </message>
         <message>
             <source>%1%</source>
-            <translation type="unfinished" />
+            <translation>%1%</translation>
         </message>
         <message>
             <source>Undo send</source>
-            <translation type="unfinished" />
+            <translation>Razveljavi pošiljanje</translation>
         </message>
         <message>
             <source>How long you can cancel a message after pressing Send.</source>
-            <translation type="unfinished" />
+            <translation>Koliko časa lahko prekličete sporočilo po pritisku na Pošlji.</translation>
         </message>
         <message>
             <source>5 seconds</source>
-            <translation type="unfinished" />
+            <translation>5 sekund</translation>
         </message>
         <message>
             <source>10 seconds</source>
-            <translation type="unfinished" />
+            <translation>10 sekund</translation>
         </message>
         <message>
             <source>Quick actions</source>
-            <translation type="unfinished" />
+            <translation>Hitra dejanja</translation>
         </message>
         <message>
             <source>Shown when you point at a message. Up to four.</source>
-            <translation type="unfinished" />
+            <translation>Prikazana, ko pokažete na sporočilo. Do štiri.</translation>
         </message>
         <message>
             <source>Archive</source>
@@ -5473,7 +5570,7 @@ was read on %4.</source>
         </message>
         <message>
             <source>Read</source>
-            <translation type="unfinished" />
+            <translation>Prebrano</translation>
         </message>
         <message>
             <source>Pin</source>
@@ -5485,63 +5582,63 @@ was read on %4.</source>
         </message>
         <message>
             <source>Theme</source>
-            <translation type="unfinished" />
+            <translation>Tema</translation>
         </message>
         <message>
             <source>Mail can stay light or dark whatever Wild OS uses.</source>
-            <translation type="unfinished" />
+            <translation>Pošta lahko ostane svetla ali temna, ne glede na to, kaj uporablja Wild OS.</translation>
         </message>
         <message>
             <source>Follow Wild OS</source>
-            <translation type="unfinished" />
+            <translation>Sledi Wild OS</translation>
         </message>
         <message>
             <source>Light</source>
-            <translation type="unfinished" />
+            <translation>Svetla</translation>
         </message>
         <message>
             <source>Dark</source>
-            <translation type="unfinished" />
+            <translation>Temna</translation>
         </message>
         <message>
             <source>When a message you open counts as read.</source>
-            <translation type="unfinished" />
+            <translation>Kdaj se odprto sporočilo šteje za prebrano.</translation>
         </message>
         <message>
             <source>As soon as I open it</source>
-            <translation type="unfinished" />
+            <translation>Takoj, ko ga odprem</translation>
         </message>
         <message>
             <source>After 2 seconds</source>
-            <translation type="unfinished" />
+            <translation>Po 2 sekundah</translation>
         </message>
         <message>
             <source>After 5 seconds</source>
-            <translation type="unfinished" />
+            <translation>Po 5 sekundah</translation>
         </message>
         <message>
             <source>When I move to another message</source>
-            <translation type="unfinished" />
+            <translation>Ko preidem na drugo sporočilo</translation>
         </message>
         <message>
             <source>Never, I'll mark them myself</source>
-            <translation type="unfinished" />
+            <translation>Nikoli, označil jih bom sam</translation>
         </message>
         <message>
             <source>What opens once a message leaves the list.</source>
-            <translation type="unfinished" />
+            <translation>Kaj se odpre, ko sporočilo zapusti seznam.</translation>
         </message>
         <message>
             <source>The next message</source>
-            <translation type="unfinished" />
+            <translation>Naslednje sporočilo</translation>
         </message>
         <message>
             <source>The previous message</source>
-            <translation type="unfinished" />
+            <translation>Prejšnje sporočilo</translation>
         </message>
         <message>
             <source>Back to the list</source>
-            <translation type="unfinished" />
+            <translation>Nazaj na seznam</translation>
         </message>
     </context>
     <context>
@@ -5674,7 +5771,7 @@ was read on %4.</source>
         </message>
         <message>
             <source>Your email provider sends these from its own servers, so they go out when this PC is off.</source>
-            <translation type="unfinished" />
+            <translation>Vaš ponudnik e-pošte jih pošilja s svojih strežnikov, zato odidejo tudi, ko je ta računalnik izklopljen.</translation>
         </message>
     </context>
     <context>
@@ -5789,35 +5886,35 @@ was read on %4.</source>
         </message>
         <message>
             <source>Message text has</source>
-            <translation type="unfinished" />
+            <translation>Besedilo sporočila vsebuje</translation>
         </message>
         <message>
             <source>Larger than %1 KB</source>
-            <translation type="unfinished" />
+            <translation>Večje od %1 KB</translation>
         </message>
         <message>
             <source>Smaller than %1 KB</source>
-            <translation type="unfinished" />
+            <translation>Manjše od %1 KB</translation>
         </message>
         <message>
             <source>Received after %1</source>
-            <translation type="unfinished" />
+            <translation>Prejeto po %1</translation>
         </message>
         <message>
             <source>Received before %1</source>
-            <translation type="unfinished" />
+            <translation>Prejeto pred %1</translation>
         </message>
         <message>
             <source>Move to Junk email</source>
-            <translation type="unfinished" />
+            <translation>Premakni v Neželeno pošto</translation>
         </message>
         <message>
             <source>, keeping the latest</source>
-            <translation type="unfinished" />
+            <translation>, obdrži najnovejše</translation>
         </message>
         <message>
             <source>, once older than %1 days</source>
-            <translation type="unfinished" />
+            <translation>, ko je starejše od %1 dni</translation>
         </message>
     </context>
     <context>
@@ -6174,23 +6271,23 @@ was read on %4.</source>
         <name>SourceDialog</name>
         <message>
             <source>Message source</source>
-            <translation type="unfinished" />
+            <translation>Izvor sporočila</translation>
         </message>
         <message>
             <source>Save message source</source>
-            <translation type="unfinished" />
+            <translation>Shrani izvor sporočila</translation>
         </message>
         <message>
             <source>Email messages (*.eml)</source>
-            <translation type="unfinished" />
+            <translation>E-poštna sporočila (*.eml)</translation>
         </message>
         <message>
             <source>Text files (*.txt)</source>
-            <translation type="unfinished" />
+            <translation>Besedilne datoteke (*.txt)</translation>
         </message>
         <message>
             <source>The file couldn't be saved there. Try another folder.</source>
-            <translation type="unfinished" />
+            <translation>Datoteke ni bilo mogoče shraniti tja. Poskusite drugo mapo.</translation>
         </message>
         <message>
             <source>Copy</source>
@@ -6198,7 +6295,7 @@ was read on %4.</source>
         </message>
         <message>
             <source>Save as…</source>
-            <translation type="unfinished" />
+            <translation>Shrani kot…</translation>
         </message>
         <message>
             <source>Close</source>
@@ -6244,27 +6341,27 @@ was read on %4.</source>
         </message>
         <message>
             <source>Messages from %1</source>
-            <translation type="unfinished" />
+            <translation>Sporočila od %1</translation>
         </message>
         <message>
             <source>Sweep</source>
-            <translation type="unfinished" />
+            <translation>Počisti</translation>
         </message>
         <message>
             <source>Move all messages from the %1 folder</source>
-            <translation type="unfinished" />
+            <translation>Premakni vsa sporočila iz mape %1</translation>
         </message>
         <message>
             <source>Move all messages from the %1 folder and any future messages</source>
-            <translation type="unfinished" />
+            <translation>Premakni vsa sporočila iz mape %1 in vsa prihodnja</translation>
         </message>
         <message>
             <source>Always keep the latest message and move the rest</source>
-            <translation type="unfinished" />
+            <translation>Vedno obdrži najnovejše sporočilo in premakni ostala</translation>
         </message>
         <message>
             <source>Always move messages older than 10 days</source>
-            <translation type="unfinished" />
+            <translation>Vedno premakni sporočila, starejša od 10 dni</translation>
         </message>
         <message>
             <source>Move to</source>
@@ -6276,7 +6373,7 @@ was read on %4.</source>
         </message>
         <message>
             <source>OK</source>
-            <translation type="unfinished" />
+            <translation>V redu</translation>
         </message>
     </context>
     <context>

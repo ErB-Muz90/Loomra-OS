@@ -155,6 +155,26 @@
             <source>Notes couldn't add that picture.</source>
             <translation>Catatan tidak dapat menambahkan gambar itu.</translation>
         </message>
+        <message>
+            <source>Undo (Ctrl+Z)</source>
+            <translation>Urungkan (Ctrl+Z)</translation>
+        </message>
+        <message>
+            <source>Redo (Ctrl+Y)</source>
+            <translation>Ulangi (Ctrl+Y)</translation>
+        </message>
+        <message>
+            <source>Strikethrough (Ctrl+-)</source>
+            <translation>Coret (Ctrl+-)</translation>
+        </message>
+        <message>
+            <source>Highlight (Ctrl+Alt+H)</source>
+            <translation>Sorot (Ctrl+Alt+H)</translation>
+        </message>
+        <message>
+            <source>Numbered list</source>
+            <translation>Daftar bernomor</translation>
+        </message>
     </context>
     <context>
         <name>Main</name>
@@ -386,6 +406,14 @@
         <message>
             <source>No notes here yet.</source>
             <translation>Belum ada catatan di sini.</translation>
+        </message>
+        <message>
+            <source>Hide navigation</source>
+            <translation>Sembunyikan navigasi</translation>
+        </message>
+        <message>
+            <source>Show navigation</source>
+            <translation>Tampilkan navigasi</translation>
         </message>
     </context>
     <context>

@@ -155,6 +155,26 @@
             <source>Notes couldn't add that picture.</source>
             <translation>टिपा ॲप ते चित्र जोडू शकले नाही.</translation>
         </message>
+        <message>
+            <source>Undo (Ctrl+Z)</source>
+            <translation>पूर्ववत करा (Ctrl+Z)</translation>
+        </message>
+        <message>
+            <source>Redo (Ctrl+Y)</source>
+            <translation>पुन्हा करा (Ctrl+Y)</translation>
+        </message>
+        <message>
+            <source>Strikethrough (Ctrl+-)</source>
+            <translation>स्ट्राइकथ्रू (Ctrl+-)</translation>
+        </message>
+        <message>
+            <source>Highlight (Ctrl+Alt+H)</source>
+            <translation>हायलाइट (Ctrl+Alt+H)</translation>
+        </message>
+        <message>
+            <source>Numbered list</source>
+            <translation>क्रमांकित यादी</translation>
+        </message>
     </context>
     <context>
         <name>Main</name>
@@ -386,6 +406,14 @@
         <message>
             <source>No notes here yet.</source>
             <translation>इथे अजून नोंदी नाहीत.</translation>
+        </message>
+        <message>
+            <source>Hide navigation</source>
+            <translation>नेव्हिगेशन लपवा</translation>
+        </message>
+        <message>
+            <source>Show navigation</source>
+            <translation>नेव्हिगेशन दाखवा</translation>
         </message>
     </context>
     <context>

@@ -427,19 +427,19 @@
         </message>
         <message>
             <source>Meeting link</source>
-            <translation type="unfinished" />
+            <translation>Odkaz na schůzku</translation>
         </message>
         <message>
             <source>Join</source>
-            <translation type="unfinished" />
+            <translation>Připojit se</translation>
         </message>
         <message>
             <source>Nothing coming up</source>
-            <translation type="unfinished" />
+            <translation>Nic se nechystá</translation>
         </message>
         <message>
             <source>Events in the next %1 days show here.</source>
-            <translation type="unfinished" />
+            <translation>Události v následujících %1 dnech se zobrazí tady.</translation>
         </message>
     </context>
     <context>
@@ -625,11 +625,11 @@
         </message>
         <message>
             <source>Join the meeting: %1</source>
-            <translation type="unfinished" />
+            <translation>Připojit se ke schůzce: %1</translation>
         </message>
         <message>
             <source>Continues</source>
-            <translation type="unfinished" />
+            <translation>Pokračuje</translation>
         </message>
         <message>
             <source>Today</source>
@@ -641,7 +641,7 @@
         </message>
         <message>
             <source>Nothing on the calendar.</source>
-            <translation type="unfinished" />
+            <translation>V kalendáři nic není.</translation>
         </message>
         <message>
             <source>Print</source>
@@ -649,11 +649,11 @@
         </message>
         <message>
             <source>%1 (UTC%2%3:%4)</source>
-            <translation type="unfinished" />
+            <translation>%1 (UTC%2%3:%4)</translation>
         </message>
         <message>
             <source>This invitation doesn't say who sent it, so a new time can't be proposed.</source>
-            <translation type="unfinished" />
+            <translation>Z pozvánky není poznat, kdo ji poslal, takže nelze navrhnout nový čas.</translation>
         </message>
         <message>
             <source>Invitation</source>
@@ -918,15 +918,15 @@
         </message>
         <message>
             <source>Agenda</source>
-            <translation type="unfinished" />
+            <translation>Agenda</translation>
         </message>
         <message>
             <source>Previous 30 days</source>
-            <translation type="unfinished" />
+            <translation>Předchozích 30 dnů</translation>
         </message>
         <message>
             <source>Next 30 days</source>
-            <translation type="unfinished" />
+            <translation>Následujících 30 dnů</translation>
         </message>
         <message>
             <source>Print</source>
@@ -934,11 +934,11 @@
         </message>
         <message>
             <source>Hide the calendars</source>
-            <translation type="unfinished" />
+            <translation>Skrýt kalendáře</translation>
         </message>
         <message>
             <source>Show the calendars</source>
-            <translation type="unfinished" />
+            <translation>Zobrazit kalendáře</translation>
         </message>
     </context>
     <context>
@@ -1109,11 +1109,11 @@
         </message>
         <message>
             <source>Second time zone</source>
-            <translation type="unfinished" />
+            <translation>Druhé časové pásmo</translation>
         </message>
         <message>
             <source>Shown beside the hours in Day and Week.</source>
-            <translation type="unfinished" />
+            <translation>Zobrazuje se vedle hodin v zobrazení Den a Týden.</translation>
         </message>
         <message>
             <source>None</source>
@@ -1124,15 +1124,15 @@
         <name>Categories</name>
         <message>
             <source>New category…</source>
-            <translation type="unfinished" />
+            <translation>Nová kategorie…</translation>
         </message>
         <message>
             <source>Manage categories</source>
-            <translation type="unfinished" />
+            <translation>Spravovat kategorie</translation>
         </message>
         <message>
             <source>New category</source>
-            <translation type="unfinished" />
+            <translation>Nová kategorie</translation>
         </message>
         <message>
             <source>Name</source>
@@ -1140,7 +1140,7 @@
         </message>
         <message>
             <source>There's already a category with this name.</source>
-            <translation type="unfinished" />
+            <translation>Kategorie s tímto názvem už existuje.</translation>
         </message>
         <message>
             <source>Cancel</source>
@@ -1152,19 +1152,19 @@
         </message>
         <message>
             <source>No categories yet.</source>
-            <translation type="unfinished" />
+            <translation>Zatím žádné kategorie.</translation>
         </message>
         <message>
             <source>Colour of %1</source>
-            <translation type="unfinished" />
+            <translation>Barva kategorie %1</translation>
         </message>
         <message>
             <source>Delete %1</source>
-            <translation type="unfinished" />
+            <translation>Odstranit %1</translation>
         </message>
         <message>
             <source>Click a colour to change it. Deleting a category takes it off this list; messages keep their label on the server.</source>
-            <translation type="unfinished" />
+            <translation>Kliknutím na barvu ji změníte. Odstraněním kategorie zmizí jen z tohoto seznamu, zprávy si štítek na serveru ponechají.</translation>
         </message>
         <message>
             <source>Done</source>
@@ -1243,27 +1243,27 @@
         </message>
         <message>
             <source>Schedule send</source>
-            <translation type="unfinished" />
+            <translation>Naplánovat odeslání</translation>
         </message>
         <message>
             <source>Tomorrow morning</source>
-            <translation type="unfinished" />
+            <translation>Zítra ráno</translation>
         </message>
         <message>
             <source>Tomorrow afternoon</source>
-            <translation type="unfinished" />
+            <translation>Zítra odpoledne</translation>
         </message>
         <message>
             <source>Monday morning</source>
-            <translation type="unfinished" />
+            <translation>V pondělí ráno</translation>
         </message>
         <message>
             <source>Custom time</source>
-            <translation type="unfinished" />
+            <translation>Vlastní čas</translation>
         </message>
         <message>
             <source>Pick a time that hasn't passed yet.</source>
-            <translation type="unfinished" />
+            <translation>Vyberte čas, který ještě nenastal.</translation>
         </message>
         <message>
             <source>Black</source>
@@ -1303,23 +1303,23 @@
         </message>
         <message>
             <source>No highlight</source>
-            <translation type="unfinished" />
+            <translation>Bez zvýraznění</translation>
         </message>
         <message>
             <source>%1 by %2</source>
-            <translation type="unfinished" />
+            <translation>%1 od %2</translation>
         </message>
         <message>
             <source>Templates</source>
-            <translation type="unfinished" />
+            <translation>Šablony</translation>
         </message>
         <message>
             <source>Remove a template</source>
-            <translation type="unfinished" />
+            <translation>Odebrat šablonu</translation>
         </message>
         <message>
             <source>Save this message as a template</source>
-            <translation type="unfinished" />
+            <translation>Uložit tuto zprávu jako šablonu</translation>
         </message>
         <message>
             <source>Importance</source>
@@ -1327,35 +1327,35 @@
         </message>
         <message>
             <source>High importance</source>
-            <translation type="unfinished" />
+            <translation>Vysoká důležitost</translation>
         </message>
         <message>
             <source>Low importance</source>
-            <translation type="unfinished" />
+            <translation>Nízká důležitost</translation>
         </message>
         <message>
             <source>Request a read receipt</source>
-            <translation type="unfinished" />
+            <translation>Požádat o potvrzení o přečtení</translation>
         </message>
         <message>
             <source>Request a delivery receipt</source>
-            <translation type="unfinished" />
+            <translation>Požádat o potvrzení o doručení</translation>
         </message>
         <message>
             <source>Show Reply to</source>
-            <translation type="unfinished" />
+            <translation>Zobrazit pole Odpovědi směrovat na</translation>
         </message>
         <message>
             <source>Save as a template</source>
-            <translation type="unfinished" />
+            <translation>Uložit jako šablonu</translation>
         </message>
         <message>
             <source>Templates keep this message's words and subject, ready to put in a new one.</source>
-            <translation type="unfinished" />
+            <translation>Šablony si pamatují text a předmět této zprávy, takže je můžete použít v nové zprávě.</translation>
         </message>
         <message>
             <source>Template name</source>
-            <translation type="unfinished" />
+            <translation>Název šablony</translation>
         </message>
         <message>
             <source>Cancel</source>
@@ -1375,11 +1375,11 @@
         </message>
         <message>
             <source>Insert a picture</source>
-            <translation type="unfinished" />
+            <translation>Vložit obrázek</translation>
         </message>
         <message>
             <source>Pictures (*.png *.jpg *.jpeg *.gif *.webp *.bmp)</source>
-            <translation type="unfinished" />
+            <translation>Obrázky (*.png *.jpg *.jpeg *.gif *.webp *.bmp)</translation>
         </message>
         <message>
             <source>New message</source>
@@ -1391,11 +1391,11 @@
         </message>
         <message>
             <source>Close and keep the draft</source>
-            <translation type="unfinished" />
+            <translation>Zavřít a ponechat koncept</translation>
         </message>
         <message>
             <source>From, %1</source>
-            <translation type="unfinished" />
+            <translation>Od, %1</translation>
         </message>
         <message>
             <source>Reply to</source>
@@ -1403,31 +1403,31 @@
         </message>
         <message>
             <source>Bold (Ctrl+B)</source>
-            <translation type="unfinished" />
+            <translation>Tučné (Ctrl+B)</translation>
         </message>
         <message>
             <source>Italic (Ctrl+I)</source>
-            <translation type="unfinished" />
+            <translation>Kurzíva (Ctrl+I)</translation>
         </message>
         <message>
             <source>Underline (Ctrl+U)</source>
-            <translation type="unfinished" />
+            <translation>Podtržení (Ctrl+U)</translation>
         </message>
         <message>
             <source>Font colour</source>
-            <translation type="unfinished" />
+            <translation>Barva písma</translation>
         </message>
         <message>
             <source>Highlight</source>
-            <translation type="unfinished" />
+            <translation>Zvýraznění</translation>
         </message>
         <message>
             <source>Bullets</source>
-            <translation type="unfinished">Odrážky</translation>
+            <translation>Odrážky</translation>
         </message>
         <message>
             <source>Numbering</source>
-            <translation type="unfinished">Číslování</translation>
+            <translation>Číslování</translation>
         </message>
         <message>
             <source>Link</source>
@@ -1439,11 +1439,11 @@
         </message>
         <message>
             <source>Table</source>
-            <translation type="unfinished" />
+            <translation>Tabulka</translation>
         </message>
         <message>
             <source>Emoji</source>
-            <translation type="unfinished" />
+            <translation>Emoji</translation>
         </message>
         <message>
             <source>Signature</source>
@@ -1455,7 +1455,7 @@
         </message>
         <message>
             <source>More options</source>
-            <translation type="unfinished" />
+            <translation>Další možnosti</translation>
         </message>
     </context>
     <context>
@@ -1474,7 +1474,7 @@
         </message>
         <message>
             <source>Scheduled for %1. It waits in the Outbox until then.</source>
-            <translation type="unfinished" />
+            <translation>Naplánováno na %1. Do té doby čeká ve složce Pošta k odeslání.</translation>
         </message>
     </context>
     <context>
@@ -1501,7 +1501,7 @@
         </message>
         <message>
             <source>Template</source>
-            <translation type="unfinished" />
+            <translation>Šablona</translation>
         </message>
     </context>
     <context>
@@ -1604,19 +1604,19 @@
         </message>
         <message>
             <source>Change photo</source>
-            <translation type="unfinished" />
+            <translation>Změnit fotku</translation>
         </message>
         <message>
             <source>Add photo</source>
-            <translation type="unfinished" />
+            <translation>Přidat fotku</translation>
         </message>
         <message>
             <source>Choose a photo</source>
-            <translation type="unfinished" />
+            <translation>Vybrat fotku</translation>
         </message>
         <message>
             <source>Pictures (*.jpg *.jpeg *.png *.webp *.heic *.bmp)</source>
-            <translation type="unfinished" />
+            <translation>Obrázky (*.jpg *.jpeg *.png *.webp *.heic *.bmp)</translation>
         </message>
     </context>
     <context>
@@ -1631,11 +1631,11 @@
         </message>
         <message>
             <source>Date</source>
-            <translation type="unfinished" />
+            <translation>Datum</translation>
         </message>
         <message>
             <source>Time</source>
-            <translation type="unfinished" />
+            <translation>Čas</translation>
         </message>
         <message>
             <source>Cancel</source>
@@ -1661,7 +1661,7 @@
         <name>EmojiPicker</name>
         <message>
             <source>Emoji</source>
-            <translation type="unfinished" />
+            <translation>Emoji</translation>
         </message>
     </context>
     <context>
@@ -1844,19 +1844,19 @@
         </message>
         <message>
             <source>Set the start and end in another time zone</source>
-            <translation type="unfinished" />
+            <translation>Nastavit začátek a konec v jiném časovém pásmu</translation>
         </message>
         <message>
             <source>Attach</source>
-            <translation type="unfinished" />
+            <translation>Připojit</translation>
         </message>
         <message>
             <source>Add files to this event. Invitations carry them.</source>
-            <translation type="unfinished" />
+            <translation>Přidejte k události soubory. Pozvánky je ponesou s sebou.</translation>
         </message>
         <message>
             <source>Title</source>
-            <translation type="unfinished" />
+            <translation>Název</translation>
         </message>
         <message>
             <source>People</source>
@@ -1864,51 +1864,51 @@
         </message>
         <message>
             <source>Starts and ends</source>
-            <translation type="unfinished" />
+            <translation>Začátek a konec</translation>
         </message>
         <message>
             <source>%1, this calendar's</source>
-            <translation type="unfinished" />
+            <translation>%1, pásmo tohoto kalendáře</translation>
         </message>
         <message>
             <source>Times above are in this zone.</source>
-            <translation type="unfinished" />
+            <translation>Časy výše jsou v tomto pásmu.</translation>
         </message>
         <message>
             <source>Location</source>
-            <translation type="unfinished" />
+            <translation>Místo</translation>
         </message>
         <message>
             <source>Meeting link</source>
-            <translation type="unfinished" />
+            <translation>Odkaz na schůzku</translation>
         </message>
         <message>
             <source>Paste a link</source>
-            <translation type="unfinished" />
+            <translation>Vložte odkaz</translation>
         </message>
         <message>
             <source>Join</source>
-            <translation type="unfinished" />
+            <translation>Připojit se</translation>
         </message>
         <message>
             <source>Paste a Teams, Meet or Zoom link. Invites carry it, and a Join button shows on the event and its reminder.</source>
-            <translation type="unfinished" />
+            <translation>Vložte odkaz na Teams, Meet nebo Zoom. Pozvánky ho ponesou s sebou a u události i jejího připomenutí se zobrazí tlačítko Připojit se.</translation>
         </message>
         <message>
             <source>Category</source>
-            <translation type="unfinished" />
+            <translation>Kategorie</translation>
         </message>
         <message>
             <source>No category</source>
-            <translation type="unfinished" />
+            <translation>Bez kategorie</translation>
         </message>
         <message>
             <source>Reminder and calendar</source>
-            <translation type="unfinished" />
+            <translation>Připomenutí a kalendář</translation>
         </message>
         <message>
             <source>Attachments</source>
-            <translation type="unfinished" />
+            <translation>Přílohy</translation>
         </message>
         <message>
             <source>Remove</source>
@@ -1916,7 +1916,7 @@
         </message>
         <message>
             <source>Open %1</source>
-            <translation type="unfinished" />
+            <translation>Otevřít %1</translation>
         </message>
         <message>
             <source>Notes</source>
@@ -2055,19 +2055,19 @@
         </message>
         <message>
             <source>Meeting link</source>
-            <translation type="unfinished" />
+            <translation>Odkaz na schůzku</translation>
         </message>
         <message>
             <source>Join</source>
-            <translation type="unfinished" />
+            <translation>Připojit se</translation>
         </message>
         <message>
             <source>1 attachment</source>
-            <translation type="unfinished" />
+            <translation>1 příloha</translation>
         </message>
         <message>
             <source>%1 attachments</source>
-            <translation type="unfinished" />
+            <translation>Přílohy: %1</translation>
         </message>
     </context>
     <context>
@@ -2095,6 +2095,22 @@
         <message>
             <source>Move to top</source>
             <translation>Přesunout úplně nahoru</translation>
+        </message>
+        <message>
+            <source>Can't reach %1</source>
+            <translation>%1 není dostupné</translation>
+        </message>
+        <message>
+            <source>Updated just now</source>
+            <translation>Právě aktualizováno</translation>
+        </message>
+        <message numerus="yes">
+            <source>Updated %n min ago</source>
+            <translation>
+                <numerusform>Aktualizováno před %n min</numerusform>
+                <numerusform>Aktualizováno před %n min</numerusform>
+                <numerusform>Aktualizováno před %n min</numerusform>
+            </translation>
         </message>
     </context>
     <context>
@@ -2267,19 +2283,19 @@
         </message>
         <message>
             <source>New time proposed: %1</source>
-            <translation type="unfinished" />
+            <translation>Navržen nový čas: %1</translation>
         </message>
         <message>
             <source>Could we move this to %1?</source>
-            <translation type="unfinished" />
+            <translation>Mohli bychom to přesunout na %1?</translation>
         </message>
         <message>
             <source>New time proposed</source>
-            <translation type="unfinished" />
+            <translation>Navržen nový čas</translation>
         </message>
         <message>
             <source>Propose new time</source>
-            <translation type="unfinished" />
+            <translation>Navrhnout nový čas</translation>
         </message>
         <message>
             <source>Forward</source>
@@ -2295,7 +2311,7 @@
         </message>
         <message>
             <source>Add a note (optional)</source>
-            <translation type="unfinished" />
+            <translation>Přidat poznámku (volitelné)</translation>
         </message>
         <message>
             <source>Cancel</source>
@@ -2722,19 +2738,19 @@
         </message>
         <message>
             <source>Sends %1</source>
-            <translation type="unfinished" />
+            <translation>Odešle se %1</translation>
         </message>
         <message>
             <source>The folder couldn't be moved. Try again in a moment.</source>
-            <translation type="unfinished" />
+            <translation>Složku se nepodařilo přesunout. Zkuste to za chvíli znovu.</translation>
         </message>
         <message>
             <source>Your email provider didn't accept the sign-in for automatic replies.</source>
-            <translation type="unfinished" />
+            <translation>Váš poskytovatel e-mailu nepřijal přihlášení pro automatické odpovědi.</translation>
         </message>
         <message>
             <source>Your email provider didn't save the automatic reply. %1</source>
-            <translation type="unfinished" />
+            <translation>Váš poskytovatel e-mailu neuložil automatickou odpověď. %1</translation>
         </message>
         <message>
             <source>1 person</source>
@@ -2746,19 +2762,27 @@
         </message>
         <message>
             <source>Mail from %1 now goes to Junk email.</source>
-            <translation type="unfinished" />
+            <translation>Pošta od %1 teď chodí do složky Nevyžádaná pošta.</translation>
         </message>
         <message>
             <source>Mail from %1 will never go to Junk email.</source>
-            <translation type="unfinished" />
+            <translation>Pošta od %1 už nikdy nepůjde do složky Nevyžádaná pošta.</translation>
         </message>
         <message>
             <source>Sweep: %1</source>
-            <translation type="unfinished" />
+            <translation>Vyčistit: %1</translation>
         </message>
         <message>
             <source>This message isn't on this PC yet, and the server couldn't be reached.</source>
-            <translation type="unfinished" />
+            <translation>Tato zpráva ještě není v tomto počítači a server není dostupný.</translation>
+        </message>
+        <message>
+            <source>Couldn't send. Open it to check the addresses, or delete it.</source>
+            <translation>Odeslání se nezdařilo. Otevřete zprávu a zkontrolujte adresy, nebo ji odstraňte.</translation>
+        </message>
+        <message>
+            <source>A message in the Outbox couldn't be sent after several tries. Open the Outbox to check it. %1</source>
+            <translation>Zprávu ve složce Pošta k odeslání se ani po několika pokusech nepodařilo odeslat. Otevřete složku a zkontrolujte ji. %1</translation>
         </message>
     </context>
     <context>
@@ -3160,23 +3184,23 @@ Posunout účet nahoru nebo dolů: Alt+šipka nahoru, Alt+šipka dolů</translat
         </message>
         <message>
             <source>FW: %1</source>
-            <translation type="unfinished" />
+            <translation>FW: %1</translation>
         </message>
         <message>
             <source>Categorise</source>
-            <translation type="unfinished" />
+            <translation>Kategorizovat</translation>
         </message>
         <message>
             <source>Quick steps</source>
-            <translation type="unfinished" />
+            <translation>Rychlé kroky</translation>
         </message>
         <message>
             <source>Reading pane: on the bottom</source>
-            <translation type="unfinished" />
+            <translation>Podokno čtení: dole</translation>
         </message>
         <message>
             <source>Scheduled for %1. It waits in the Outbox until then.</source>
-            <translation type="unfinished" />
+            <translation>Naplánováno na %1. Do té doby čeká ve složce Pošta k odeslání.</translation>
         </message>
         <message>
             <source>(No subject)</source>
@@ -3188,7 +3212,7 @@ Posunout účet nahoru nebo dolů: Alt+šipka nahoru, Alt+šipka dolů</translat
         </message>
         <message>
             <source>Subject: %1</source>
-            <translation type="unfinished" />
+            <translation>Předmět: %1</translation>
         </message>
         <message>
             <source>Move to folder</source>
@@ -3200,51 +3224,51 @@ Posunout účet nahoru nebo dolů: Alt+šipka nahoru, Alt+šipka dolů</translat
         </message>
         <message>
             <source>Reply and delete</source>
-            <translation type="unfinished" />
+            <translation>Odpovědět a odstranit</translation>
         </message>
         <message>
             <source>Select a message first.</source>
-            <translation type="unfinished" />
+            <translation>Nejdřív vyberte zprávu.</translation>
         </message>
         <message>
             <source>%1 moves mail in another account.</source>
-            <translation type="unfinished" />
+            <translation>%1 přesouvá poštu v jiném účtu.</translation>
         </message>
         <message>
             <source>New quick step</source>
-            <translation type="unfinished" />
+            <translation>Nový rychlý krok</translation>
         </message>
         <message>
             <source>Categorise and move…</source>
-            <translation type="unfinished" />
+            <translation>Kategorizovat a přesunout…</translation>
         </message>
         <message>
             <source>Categorise and move</source>
-            <translation type="unfinished" />
+            <translation>Kategorizovat a přesunout</translation>
         </message>
         <message>
             <source>Manage quick steps</source>
-            <translation type="unfinished" />
+            <translation>Spravovat rychlé kroky</translation>
         </message>
         <message>
             <source>Sweep…</source>
-            <translation type="unfinished" />
+            <translation>Vyčistit…</translation>
         </message>
         <message>
             <source>Block sender</source>
-            <translation type="unfinished" />
+            <translation>Blokovat odesílatele</translation>
         </message>
         <message>
             <source>Never block sender</source>
-            <translation type="unfinished" />
+            <translation>Neblokovat odesílatele</translation>
         </message>
         <message>
             <source>View message source</source>
-            <translation type="unfinished" />
+            <translation>Zobrazit zdroj zprávy</translation>
         </message>
         <message>
             <source>Choose a date</source>
-            <translation type="unfinished" />
+            <translation>Vyberte datum</translation>
         </message>
         <message>
             <source>Today</source>
@@ -3256,11 +3280,11 @@ Posunout účet nahoru nebo dolů: Alt+šipka nahoru, Alt+šipka dolů</translat
         </message>
         <message>
             <source>No date</source>
-            <translation type="unfinished" />
+            <translation>Bez data</translation>
         </message>
         <message>
             <source>Custom…</source>
-            <translation type="unfinished" />
+            <translation>Vlastní…</translation>
         </message>
         <message>
             <source>Mark complete</source>
@@ -3272,43 +3296,43 @@ Posunout účet nahoru nebo dolů: Alt+šipka nahoru, Alt+šipka dolů</translat
         </message>
         <message>
             <source>Top level</source>
-            <translation type="unfinished" />
+            <translation>Nejvyšší úroveň</translation>
         </message>
         <message>
             <source>Remove from Favourites</source>
-            <translation type="unfinished" />
+            <translation>Odebrat z oblíbených</translation>
         </message>
         <message>
             <source>Add to Favourites</source>
-            <translation type="unfinished" />
+            <translation>Přidat do oblíbených</translation>
         </message>
         <message>
             <source>New subfolder</source>
-            <translation type="unfinished" />
+            <translation>Nová podsložka</translation>
         </message>
         <message>
             <source>Move</source>
-            <translation type="unfinished" />
+            <translation>Přesunout</translation>
         </message>
         <message>
             <source>It had already gone.</source>
-            <translation type="unfinished" />
+            <translation>Už byla odeslána.</translation>
         </message>
         <message>
             <source>Sending stopped. The message is in Drafts.</source>
-            <translation type="unfinished" />
+            <translation>Odesílání bylo zastaveno. Zpráva je ve složce Koncepty.</translation>
         </message>
         <message>
             <source>Hide the folder pane</source>
-            <translation type="unfinished" />
+            <translation>Skrýt podokno složek</translation>
         </message>
         <message>
             <source>Show the folder pane</source>
-            <translation type="unfinished" />
+            <translation>Zobrazit podokno složek</translation>
         </message>
         <message>
             <source>More</source>
-            <translation type="unfinished">Více</translation>
+            <translation>Více</translation>
         </message>
     </context>
     <context>
@@ -3363,7 +3387,7 @@ Posunout účet nahoru nebo dolů: Alt+šipka nahoru, Alt+šipka dolů</translat
         </message>
         <message>
             <source>Current folder</source>
-            <translation type="unfinished" />
+            <translation>Aktuální složka</translation>
         </message>
         <message>
             <source>Inbox</source>
@@ -3375,27 +3399,27 @@ Posunout účet nahoru nebo dolů: Alt+šipka nahoru, Alt+šipka dolů</translat
         </message>
         <message>
             <source>All folders</source>
-            <translation type="unfinished" />
+            <translation>Všechny složky</translation>
         </message>
         <message>
             <source>Date: this week</source>
-            <translation type="unfinished" />
+            <translation>Datum: tento týden</translation>
         </message>
         <message>
             <source>Date: this month</source>
-            <translation type="unfinished" />
+            <translation>Datum: tento měsíc</translation>
         </message>
         <message>
             <source>Date: this year</source>
-            <translation type="unfinished" />
+            <translation>Datum: tento rok</translation>
         </message>
         <message>
             <source>Date: %1 to %2</source>
-            <translation type="unfinished" />
+            <translation>Datum: %1 až %2</translation>
         </message>
         <message>
             <source>Date</source>
-            <translation type="unfinished" />
+            <translation>Datum</translation>
         </message>
         <message>
             <source>Sort</source>
@@ -3403,7 +3427,7 @@ Posunout účet nahoru nebo dolů: Alt+šipka nahoru, Alt+šipka dolů</translat
         </message>
         <message>
             <source>Search in</source>
-            <translation type="unfinished" />
+            <translation>Hledat v</translation>
         </message>
         <message>
             <source>From: %1</source>
@@ -3415,35 +3439,35 @@ Posunout účet nahoru nebo dolů: Alt+šipka nahoru, Alt+šipka dolů</translat
         </message>
         <message>
             <source>Anyone</source>
-            <translation type="unfinished" />
+            <translation>Kdokoli</translation>
         </message>
         <message>
             <source>Folder: %1</source>
-            <translation type="unfinished" />
+            <translation>Složka: %1</translation>
         </message>
         <message>
             <source>Folder: all</source>
-            <translation type="unfinished" />
+            <translation>Složka: všechny</translation>
         </message>
         <message>
             <source>1 result, searching subjects and message text</source>
-            <translation type="unfinished" />
+            <translation>1 výsledek, hledá se v předmětech a textu zpráv</translation>
         </message>
         <message>
             <source>%1 results, searching subjects and message text</source>
-            <translation type="unfinished" />
+            <translation>Výsledků: %1, hledá se v předmětech a textu zpráv</translation>
         </message>
         <message>
             <source>Include Deleted items and Junk</source>
-            <translation type="unfinished" />
+            <translation>Zahrnout odstraněnou a nevyžádanou poštu</translation>
         </message>
         <message>
             <source>Also search the server</source>
-            <translation type="unfinished" />
+            <translation>Hledat také na serveru</translation>
         </message>
         <message>
             <source>Any time</source>
-            <translation type="unfinished" />
+            <translation>Kdykoli</translation>
         </message>
         <message>
             <source>This week</source>
@@ -3451,19 +3475,19 @@ Posunout účet nahoru nebo dolů: Alt+šipka nahoru, Alt+šipka dolů</translat
         </message>
         <message>
             <source>This month</source>
-            <translation type="unfinished" />
+            <translation>Tento měsíc</translation>
         </message>
         <message>
             <source>This year</source>
-            <translation type="unfinished" />
+            <translation>Tento rok</translation>
         </message>
         <message>
             <source>Custom…</source>
-            <translation type="unfinished" />
+            <translation>Vlastní…</translation>
         </message>
         <message>
             <source>Choose dates</source>
-            <translation type="unfinished" />
+            <translation>Vybrat data</translation>
         </message>
         <message>
             <source>%1 to %2</source>
@@ -3475,15 +3499,15 @@ Posunout účet nahoru nebo dolů: Alt+šipka nahoru, Alt+šipka dolů</translat
         </message>
         <message>
             <source>Search</source>
-            <translation type="unfinished" />
+            <translation>Hledat</translation>
         </message>
         <message>
             <source>Category</source>
-            <translation type="unfinished" />
+            <translation>Kategorie</translation>
         </message>
         <message>
             <source>Sort by</source>
-            <translation type="unfinished" />
+            <translation>Seřadit podle</translation>
         </message>
         <message>
             <source>Subject</source>
@@ -3491,23 +3515,43 @@ Posunout účet nahoru nebo dolů: Alt+šipka nahoru, Alt+šipka dolů</translat
         </message>
         <message>
             <source>Size</source>
-            <translation type="unfinished" />
+            <translation>Velikost</translation>
         </message>
         <message>
             <source>Flagged first</source>
-            <translation type="unfinished" />
+            <translation>Nejdřív s příznakem</translation>
         </message>
         <message>
             <source>Unread first</source>
-            <translation type="unfinished" />
+            <translation>Nejdřív nepřečtené</translation>
         </message>
         <message>
             <source>Newest on top</source>
-            <translation type="unfinished" />
+            <translation>Nejnovější nahoře</translation>
         </message>
         <message>
             <source>Oldest on top</source>
-            <translation type="unfinished" />
+            <translation>Nejstarší nahoře</translation>
+        </message>
+        <message>
+            <source>Delete for good?</source>
+            <translation>Odstranit natrvalo?</translation>
+        </message>
+        <message>
+            <source>The selected messages are deleted for good, from your email provider too, and can't be put back.</source>
+            <translation>Vybrané zprávy se odstraní natrvalo, i od vašeho poskytovatele e-mailu, a nepůjde je vrátit.</translation>
+        </message>
+        <message>
+            <source>Delete</source>
+            <translation>Odstranit</translation>
+        </message>
+        <message numerus="yes">
+            <source>Move %n messages</source>
+            <translation>
+                <numerusform>Přesunout %n zprávu</numerusform>
+                <numerusform>Přesunout %n zprávy</numerusform>
+                <numerusform>Přesunout %n zpráv</numerusform>
+            </translation>
         </message>
     </context>
     <context>
@@ -3550,15 +3594,15 @@ Posunout účet nahoru nebo dolů: Alt+šipka nahoru, Alt+šipka dolů</translat
         </message>
         <message>
             <source>To do</source>
-            <translation type="unfinished" />
+            <translation>K vyřízení</translation>
         </message>
         <message>
             <source>Family</source>
-            <translation type="unfinished" />
+            <translation>Rodina</translation>
         </message>
         <message>
             <source>Bills</source>
-            <translation type="unfinished" />
+            <translation>Účty</translation>
         </message>
         <message>
             <source>Flagged</source>
@@ -3642,7 +3686,7 @@ Předmět: %4</translation>
         </message>
         <message>
             <source>Read: %1</source>
-            <translation type="unfinished" />
+            <translation>Přečteno: %1</translation>
         </message>
         <message>
             <source>Your message
@@ -3652,7 +3696,13 @@ Subject: %2
 Sent: %3
 
 was read on %4.</source>
-            <translation type="unfinished" />
+            <translation>Vaše zpráva
+
+Komu: %1
+Předmět: %2
+Odesláno: %3
+
+byla přečtena %4.</translation>
         </message>
     </context>
     <context>
@@ -3788,6 +3838,14 @@ was read on %4.</source>
             <source>Send</source>
             <translation>Odeslat</translation>
         </message>
+        <message numerus="yes">
+            <source>%n new messages</source>
+            <translation>
+                <numerusform>%n nová zpráva</numerusform>
+                <numerusform>%n nové zprávy</numerusform>
+                <numerusform>%n nových zpráv</numerusform>
+            </translation>
+        </message>
     </context>
     <context>
         <name>OptionCard</name>
@@ -3868,11 +3926,11 @@ was read on %4.</source>
         </message>
         <message>
             <source>The contacts weren't linked. %1</source>
-            <translation type="unfinished" />
+            <translation>Kontakty se nepropojily. %1</translation>
         </message>
         <message>
             <source>Linked</source>
-            <translation type="unfinished" />
+            <translation>Propojeno</translation>
         </message>
     </context>
     <context>
@@ -4179,19 +4237,19 @@ was read on %4.</source>
         </message>
         <message>
             <source>Email group</source>
-            <translation type="unfinished" />
+            <translation>E-mailová skupina</translation>
         </message>
         <message>
             <source>Link contacts</source>
-            <translation type="unfinished" />
+            <translation>Propojit kontakty</translation>
         </message>
         <message>
             <source>These look like %1 too. Linking makes them one contact and keeps every address, number and note.</source>
-            <translation type="unfinished" />
+            <translation>Vypadá to, že i tyto kontakty jsou %1. Propojením z nich uděláte jeden kontakt a zachovají se všechny adresy, čísla i poznámky.</translation>
         </message>
         <message>
             <source>No other contacts share this name or an address with %1.</source>
-            <translation type="unfinished" />
+            <translation>Žádné jiné kontakty nemají stejné jméno nebo adresu jako %1.</translation>
         </message>
         <message>
             <source>Close</source>
@@ -4254,15 +4312,15 @@ was read on %4.</source>
         </message>
         <message>
             <source>To do</source>
-            <translation type="unfinished" />
+            <translation>K vyřízení</translation>
         </message>
         <message>
             <source>Family</source>
-            <translation type="unfinished" />
+            <translation>Rodina</translation>
         </message>
         <message>
             <source>Bills</source>
-            <translation type="unfinished" />
+            <translation>Účty</translation>
         </message>
     </context>
     <context>
@@ -4273,7 +4331,7 @@ was read on %4.</source>
         </message>
         <message>
             <source>Categorise</source>
-            <translation type="unfinished" />
+            <translation>Kategorizovat</translation>
         </message>
         <message>
             <source>Mark as read</source>
@@ -4297,7 +4355,7 @@ was read on %4.</source>
         </message>
         <message>
             <source>Move to Junk email</source>
-            <translation type="unfinished" />
+            <translation>Přesunout do nevyžádané pošty</translation>
         </message>
         <message>
             <source>Delete</source>
@@ -4317,11 +4375,11 @@ was read on %4.</source>
         </message>
         <message>
             <source>Edit quick step</source>
-            <translation type="unfinished" />
+            <translation>Upravit rychlý krok</translation>
         </message>
         <message>
             <source>New quick step</source>
-            <translation type="unfinished" />
+            <translation>Nový rychlý krok</translation>
         </message>
         <message>
             <source>Name</source>
@@ -4329,7 +4387,7 @@ was read on %4.</source>
         </message>
         <message>
             <source>Done, To manager, Team email</source>
-            <translation type="unfinished" />
+            <translation>Hotovo, Nadřízenému, E-mail týmu</translation>
         </message>
         <message>
             <source>Account</source>
@@ -4337,11 +4395,11 @@ was read on %4.</source>
         </message>
         <message>
             <source>Actions, in order</source>
-            <translation type="unfinished" />
+            <translation>Akce v pořadí</translation>
         </message>
         <message>
             <source>Action %1</source>
-            <translation type="unfinished" />
+            <translation>Akce %1</translation>
         </message>
         <message>
             <source>Folder</source>
@@ -4349,7 +4407,7 @@ was read on %4.</source>
         </message>
         <message>
             <source>Category</source>
-            <translation type="unfinished" />
+            <translation>Kategorie</translation>
         </message>
         <message>
             <source>Remove</source>
@@ -4372,7 +4430,7 @@ was read on %4.</source>
         <name>QuickStepsDialog</name>
         <message>
             <source>Move</source>
-            <translation type="unfinished" />
+            <translation>Přesunout</translation>
         </message>
         <message>
             <source>Mark as read</source>
@@ -4416,19 +4474,19 @@ was read on %4.</source>
         </message>
         <message>
             <source>Move to %1</source>
-            <translation type="unfinished" />
+            <translation>Přesunout do %1</translation>
         </message>
         <message>
             <source>Move, asking where</source>
-            <translation type="unfinished" />
+            <translation>Přesunout, zeptat se kam</translation>
         </message>
         <message>
             <source>Manage quick steps</source>
-            <translation type="unfinished" />
+            <translation>Spravovat rychlé kroky</translation>
         </message>
         <message>
             <source>No quick steps. A quick step runs several actions on the selected messages in one click.</source>
-            <translation type="unfinished" />
+            <translation>Žádné rychlé kroky. Rychlý krok provede několik akcí s vybranými zprávami jedním kliknutím.</translation>
         </message>
         <message>
             <source>Move up</source>
@@ -4440,15 +4498,15 @@ was read on %4.</source>
         </message>
         <message>
             <source>Edit %1</source>
-            <translation type="unfinished" />
+            <translation>Upravit %1</translation>
         </message>
         <message>
             <source>Delete %1</source>
-            <translation type="unfinished" />
+            <translation>Odstranit %1</translation>
         </message>
         <message>
             <source>New quick step</source>
-            <translation type="unfinished" />
+            <translation>Nový rychlý krok</translation>
         </message>
         <message>
             <source>Done</source>
@@ -4555,15 +4613,15 @@ was read on %4.</source>
         </message>
         <message>
             <source>%1 asked for a read receipt. Do you want to send one?</source>
-            <translation type="unfinished" />
+            <translation>%1 požádal(a) o potvrzení o přečtení. Chcete ho odeslat?</translation>
         </message>
         <message>
             <source>Send receipt</source>
-            <translation type="unfinished" />
+            <translation>Odeslat potvrzení</translation>
         </message>
         <message>
             <source>Don't send</source>
-            <translation type="unfinished" />
+            <translation>Neodesílat</translation>
         </message>
         <message>
             <source>This message hasn't been sent.</source>
@@ -4575,14 +4633,50 @@ was read on %4.</source>
         </message>
         <message>
             <source>Back to the list</source>
-            <translation type="unfinished" />
+            <translation>Zpět na seznam</translation>
+        </message>
+        <message>
+            <source>Try again</source>
+            <translation>Zkusit znovu</translation>
+        </message>
+        <message>
+            <source>Unsubscribed</source>
+            <translation>Odhlášeno z odběru</translation>
+        </message>
+        <message>
+            <source>Unsubscribe</source>
+            <translation>Odhlásit odběr</translation>
+        </message>
+        <message>
+            <source>Switch background</source>
+            <translation>Přepnout pozadí</translation>
+        </message>
+        <message>
+            <source>Stop always showing pictures from %1</source>
+            <translation>Přestat vždy zobrazovat obrázky od %1</translation>
+        </message>
+        <message>
+            <source>Always show pictures from %1</source>
+            <translation>Vždy zobrazovat obrázky od %1</translation>
+        </message>
+        <message>
+            <source>Unsubscribe from %1?</source>
+            <translation>Odhlásit odběr od %1?</translation>
+        </message>
+        <message>
+            <source>Mail will ask the sender to take you off this mailing list.</source>
+            <translation>Pošta požádá odesílatele, aby vás odebral z tohoto seznamu adresátů.</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Zrušit</translation>
         </message>
     </context>
     <context>
         <name>RecipientField</name>
         <message>
             <source>Suggested people</source>
-            <translation type="unfinished" />
+            <translation>Navrhovaní lidé</translation>
         </message>
     </context>
     <context>
@@ -4633,7 +4727,7 @@ was read on %4.</source>
         </message>
         <message>
             <source>Join</source>
-            <translation type="unfinished" />
+            <translation>Připojit se</translation>
         </message>
     </context>
     <context>
@@ -4795,43 +4889,43 @@ was read on %4.</source>
         </message>
         <message>
             <source>Message text</source>
-            <translation type="unfinished" />
+            <translation>Text zprávy</translation>
         </message>
         <message>
             <source>Size larger than</source>
-            <translation type="unfinished" />
+            <translation>Velikost větší než</translation>
         </message>
         <message>
             <source>Size smaller than</source>
-            <translation type="unfinished" />
+            <translation>Velikost menší než</translation>
         </message>
         <message>
             <source>Received after</source>
-            <translation type="unfinished" />
+            <translation>Přijato po</translation>
         </message>
         <message>
             <source>Received before</source>
-            <translation type="unfinished" />
+            <translation>Přijato před</translation>
         </message>
         <message>
             <source>Move to Junk email</source>
-            <translation type="unfinished" />
+            <translation>Přesunout do nevyžádané pošty</translation>
         </message>
         <message>
             <source>Size in KB</source>
-            <translation type="unfinished" />
+            <translation>Velikost v KB</translation>
         </message>
         <message>
             <source>KB</source>
-            <translation type="unfinished" />
+            <translation>KB</translation>
         </message>
         <message>
             <source>Date</source>
-            <translation type="unfinished" />
+            <translation>Datum</translation>
         </message>
         <message>
             <source>Words in the message</source>
-            <translation type="unfinished" />
+            <translation>Slova ve zprávě</translation>
         </message>
     </context>
     <context>
@@ -4842,14 +4936,14 @@ was read on %4.</source>
         </message>
         <message>
             <source>Schedule send</source>
-            <translation type="unfinished" />
+            <translation>Naplánovat odeslání</translation>
         </message>
     </context>
     <context>
         <name>SendingBar</name>
         <message>
             <source>Sending to %1</source>
-            <translation type="unfinished" />
+            <translation>Odesílání příjemci %1</translation>
         </message>
         <message>
             <source>Sending</source>
@@ -5036,39 +5130,39 @@ was read on %4.</source>
         </message>
         <message>
             <source>3 days</source>
-            <translation type="unfinished" />
+            <translation>3 dny</translation>
         </message>
         <message>
             <source>1 week</source>
-            <translation type="unfinished" />
+            <translation>1 týden</translation>
         </message>
         <message>
             <source>2 weeks</source>
-            <translation type="unfinished" />
+            <translation>2 týdny</translation>
         </message>
         <message>
             <source>1 month</source>
-            <translation type="unfinished" />
+            <translation>1 měsíc</translation>
         </message>
         <message>
             <source>3 months</source>
-            <translation type="unfinished" />
+            <translation>3 měsíce</translation>
         </message>
         <message>
             <source>6 months</source>
-            <translation type="unfinished" />
+            <translation>6 měsíců</translation>
         </message>
         <message>
             <source>1 year</source>
-            <translation type="unfinished" />
+            <translation>1 rok</translation>
         </message>
         <message>
             <source>2 years</source>
-            <translation type="unfinished" />
+            <translation>2 roky</translation>
         </message>
         <message>
             <source>5 years</source>
-            <translation type="unfinished" />
+            <translation>5 let</translation>
         </message>
         <message>
             <source>All</source>
@@ -5076,15 +5170,15 @@ was read on %4.</source>
         </message>
         <message>
             <source>Keep mail on this PC from the past</source>
-            <translation type="unfinished" />
+            <translation>Ponechat v tomto počítači poštu z posledních</translation>
         </message>
         <message>
             <source>Extra From addresses</source>
-            <translation type="unfinished" />
+            <translation>Další adresy Od</translation>
         </message>
         <message>
             <source>Separate addresses with commas</source>
-            <translation type="unfinished" />
+            <translation>Oddělte adresy čárkami</translation>
         </message>
     </context>
     <context>
@@ -5095,7 +5189,7 @@ was read on %4.</source>
         </message>
         <message>
             <source>name@example.com or @example.com</source>
-            <translation type="unfinished" />
+            <translation>jmeno@example.com nebo @example.com</translation>
         </message>
         <message>
             <source>Cancel</source>
@@ -5103,31 +5197,31 @@ was read on %4.</source>
         </message>
         <message>
             <source>whole domain</source>
-            <translation type="unfinished" />
+            <translation>celá doména</translation>
         </message>
         <message>
             <source>Remove %1</source>
-            <translation type="unfinished" />
+            <translation>Odebrat %1</translation>
         </message>
         <message>
             <source>Blocked senders and domains</source>
-            <translation type="unfinished" />
+            <translation>Blokovaní odesílatelé a domény</translation>
         </message>
         <message>
             <source>No one is blocked. Right-click a message and choose Block sender to add its sender here.</source>
-            <translation type="unfinished" />
+            <translation>Nikdo není blokován. Klikněte pravým tlačítkem na zprávu a zvolte Blokovat odesílatele, aby se zde odesílatel přidal.</translation>
         </message>
         <message>
             <source>Safe senders and domains</source>
-            <translation type="unfinished" />
+            <translation>Bezpeční odesílatelé a domény</translation>
         </message>
         <message>
             <source>No safe senders yet. Mail from people you add here is never moved to Junk email.</source>
-            <translation type="unfinished" />
+            <translation>Zatím žádní bezpeční odesílatelé. Pošta od lidí, které sem přidáte, se nikdy nepřesune do nevyžádané pošty.</translation>
         </message>
         <message>
             <source>Mail from a blocked sender goes straight to Junk email. Mail from a safe sender is never moved there.</source>
-            <translation type="unfinished" />
+            <translation>Pošta od blokovaného odesílatele jde rovnou do nevyžádané pošty. Pošta od bezpečného odesílatele se tam nikdy nepřesune.</translation>
         </message>
     </context>
     <context>
@@ -5374,31 +5468,31 @@ was read on %4.</source>
         </message>
         <message>
             <source>spam block blocked safe senders domain</source>
-            <translation type="unfinished" />
+            <translation>spam blokovat blokovaní bezpeční odesílatelé doména</translation>
         </message>
         <message>
             <source>Layout</source>
-            <translation type="unfinished" />
+            <translation>Rozložení</translation>
         </message>
         <message>
             <source>reading pane layout conversations density preview text size quick actions bottom undo send theme dark light appearance</source>
-            <translation type="unfinished" />
+            <translation>podokno čtení rozložení konverzace hustota náhled text velikost rychlé akce dole zrušit odeslání motiv tmavý světlý vzhled</translation>
         </message>
         <message>
             <source>Senders whose mail always or never goes to Junk email</source>
-            <translation type="unfinished" />
+            <translation>Odesílatelé, jejichž pošta vždy nebo nikdy nejde do nevyžádané pošty</translation>
         </message>
         <message>
             <source>Hide opens messages in the whole window</source>
-            <translation type="unfinished" />
+            <translation>Po skrytí se zprávy otevírají v celém okně</translation>
         </message>
         <message>
             <source>Show on the right</source>
-            <translation type="unfinished" />
+            <translation>Zobrazit vpravo</translation>
         </message>
         <message>
             <source>Show on the bottom</source>
-            <translation type="unfinished" />
+            <translation>Zobrazit dole</translation>
         </message>
         <message>
             <source>Hide</source>
@@ -5406,55 +5500,55 @@ was read on %4.</source>
         </message>
         <message>
             <source>Density</source>
-            <translation type="unfinished" />
+            <translation>Hustota</translation>
         </message>
         <message>
             <source>Roomy</source>
-            <translation type="unfinished" />
+            <translation>Prostorná</translation>
         </message>
         <message>
             <source>Cosy</source>
-            <translation type="unfinished" />
+            <translation>Pohodlná</translation>
         </message>
         <message>
             <source>Compact</source>
-            <translation type="unfinished" />
+            <translation>Kompaktní</translation>
         </message>
         <message>
             <source>Text size</source>
-            <translation type="unfinished" />
+            <translation>Velikost textu</translation>
         </message>
         <message>
             <source>For the list and for messages you read.</source>
-            <translation type="unfinished" />
+            <translation>Pro seznam a pro zprávy, které čtete.</translation>
         </message>
         <message>
             <source>%1%</source>
-            <translation type="unfinished" />
+            <translation>%1%</translation>
         </message>
         <message>
             <source>Undo send</source>
-            <translation type="unfinished" />
+            <translation>Zrušit odeslání</translation>
         </message>
         <message>
             <source>How long you can cancel a message after pressing Send.</source>
-            <translation type="unfinished" />
+            <translation>Jak dlouho můžete zprávu po stisknutí tlačítka Odeslat ještě zrušit.</translation>
         </message>
         <message>
             <source>5 seconds</source>
-            <translation type="unfinished" />
+            <translation>5 sekund</translation>
         </message>
         <message>
             <source>10 seconds</source>
-            <translation type="unfinished" />
+            <translation>10 sekund</translation>
         </message>
         <message>
             <source>Quick actions</source>
-            <translation type="unfinished" />
+            <translation>Rychlé akce</translation>
         </message>
         <message>
             <source>Shown when you point at a message. Up to four.</source>
-            <translation type="unfinished" />
+            <translation>Zobrazí se, když na zprávu ukážete. Nejvýše čtyři.</translation>
         </message>
         <message>
             <source>Archive</source>
@@ -5470,7 +5564,7 @@ was read on %4.</source>
         </message>
         <message>
             <source>Read</source>
-            <translation type="unfinished" />
+            <translation>Čtení</translation>
         </message>
         <message>
             <source>Pin</source>
@@ -5482,63 +5576,63 @@ was read on %4.</source>
         </message>
         <message>
             <source>Theme</source>
-            <translation type="unfinished" />
+            <translation>Motiv</translation>
         </message>
         <message>
             <source>Mail can stay light or dark whatever Wild OS uses.</source>
-            <translation type="unfinished" />
+            <translation>Pošta může zůstat světlá nebo tmavá bez ohledu na to, co používá Wild OS.</translation>
         </message>
         <message>
             <source>Follow Wild OS</source>
-            <translation type="unfinished" />
+            <translation>Podle Wild OS</translation>
         </message>
         <message>
             <source>Light</source>
-            <translation type="unfinished" />
+            <translation>Světlý</translation>
         </message>
         <message>
             <source>Dark</source>
-            <translation type="unfinished" />
+            <translation>Tmavý</translation>
         </message>
         <message>
             <source>When a message you open counts as read.</source>
-            <translation type="unfinished" />
+            <translation>Kdy se otevřená zpráva považuje za přečtenou.</translation>
         </message>
         <message>
             <source>As soon as I open it</source>
-            <translation type="unfinished" />
+            <translation>Hned po otevření</translation>
         </message>
         <message>
             <source>After 2 seconds</source>
-            <translation type="unfinished" />
+            <translation>Po 2 sekundách</translation>
         </message>
         <message>
             <source>After 5 seconds</source>
-            <translation type="unfinished" />
+            <translation>Po 5 sekundách</translation>
         </message>
         <message>
             <source>When I move to another message</source>
-            <translation type="unfinished" />
+            <translation>Když přejdu na jinou zprávu</translation>
         </message>
         <message>
             <source>Never, I'll mark them myself</source>
-            <translation type="unfinished" />
+            <translation>Nikdy, označím je sám</translation>
         </message>
         <message>
             <source>What opens once a message leaves the list.</source>
-            <translation type="unfinished" />
+            <translation>Co se otevře, když zpráva opustí seznam.</translation>
         </message>
         <message>
             <source>The next message</source>
-            <translation type="unfinished" />
+            <translation>Další zpráva</translation>
         </message>
         <message>
             <source>The previous message</source>
-            <translation type="unfinished" />
+            <translation>Předchozí zpráva</translation>
         </message>
         <message>
             <source>Back to the list</source>
-            <translation type="unfinished" />
+            <translation>Zpět na seznam</translation>
         </message>
     </context>
     <context>
@@ -5671,7 +5765,7 @@ was read on %4.</source>
         </message>
         <message>
             <source>Your email provider sends these from its own servers, so they go out when this PC is off.</source>
-            <translation type="unfinished" />
+            <translation>Váš poskytovatel e-mailu je odesílá ze svých serverů, takže odejdou i při vypnutém počítači.</translation>
         </message>
     </context>
     <context>
@@ -5786,35 +5880,35 @@ was read on %4.</source>
         </message>
         <message>
             <source>Message text has</source>
-            <translation type="unfinished" />
+            <translation>Text zprávy obsahuje</translation>
         </message>
         <message>
             <source>Larger than %1 KB</source>
-            <translation type="unfinished" />
+            <translation>Větší než %1 KB</translation>
         </message>
         <message>
             <source>Smaller than %1 KB</source>
-            <translation type="unfinished" />
+            <translation>Menší než %1 KB</translation>
         </message>
         <message>
             <source>Received after %1</source>
-            <translation type="unfinished" />
+            <translation>Přijato po %1</translation>
         </message>
         <message>
             <source>Received before %1</source>
-            <translation type="unfinished" />
+            <translation>Přijato před %1</translation>
         </message>
         <message>
             <source>Move to Junk email</source>
-            <translation type="unfinished" />
+            <translation>Přesunout do nevyžádané pošty</translation>
         </message>
         <message>
             <source>, keeping the latest</source>
-            <translation type="unfinished" />
+            <translation>, s ponecháním nejnovější</translation>
         </message>
         <message>
             <source>, once older than %1 days</source>
-            <translation type="unfinished" />
+            <translation>, jakmile je starší než %1 dnů</translation>
         </message>
     </context>
     <context>
@@ -6171,23 +6265,23 @@ was read on %4.</source>
         <name>SourceDialog</name>
         <message>
             <source>Message source</source>
-            <translation type="unfinished" />
+            <translation>Zdroj zprávy</translation>
         </message>
         <message>
             <source>Save message source</source>
-            <translation type="unfinished" />
+            <translation>Uložit zdroj zprávy</translation>
         </message>
         <message>
             <source>Email messages (*.eml)</source>
-            <translation type="unfinished" />
+            <translation>E-mailové zprávy (*.eml)</translation>
         </message>
         <message>
             <source>Text files (*.txt)</source>
-            <translation type="unfinished" />
+            <translation>Textové soubory (*.txt)</translation>
         </message>
         <message>
             <source>The file couldn't be saved there. Try another folder.</source>
-            <translation type="unfinished" />
+            <translation>Soubor se tam nepodařilo uložit. Zkuste jinou složku.</translation>
         </message>
         <message>
             <source>Copy</source>
@@ -6195,7 +6289,7 @@ was read on %4.</source>
         </message>
         <message>
             <source>Save as…</source>
-            <translation type="unfinished" />
+            <translation>Uložit jako…</translation>
         </message>
         <message>
             <source>Close</source>
@@ -6241,27 +6335,27 @@ was read on %4.</source>
         </message>
         <message>
             <source>Messages from %1</source>
-            <translation type="unfinished" />
+            <translation>Zprávy od %1</translation>
         </message>
         <message>
             <source>Sweep</source>
-            <translation type="unfinished" />
+            <translation>Vyčistit</translation>
         </message>
         <message>
             <source>Move all messages from the %1 folder</source>
-            <translation type="unfinished" />
+            <translation>Přesunout všechny zprávy ze složky %1</translation>
         </message>
         <message>
             <source>Move all messages from the %1 folder and any future messages</source>
-            <translation type="unfinished" />
+            <translation>Přesunout všechny zprávy ze složky %1 i všechny budoucí zprávy</translation>
         </message>
         <message>
             <source>Always keep the latest message and move the rest</source>
-            <translation type="unfinished" />
+            <translation>Vždy ponechat nejnovější zprávu a ostatní přesunout</translation>
         </message>
         <message>
             <source>Always move messages older than 10 days</source>
-            <translation type="unfinished" />
+            <translation>Vždy přesunout zprávy starší než 10 dnů</translation>
         </message>
         <message>
             <source>Move to</source>
@@ -6273,7 +6367,7 @@ was read on %4.</source>
         </message>
         <message>
             <source>OK</source>
-            <translation type="unfinished" />
+            <translation>OK</translation>
         </message>
     </context>
     <context>

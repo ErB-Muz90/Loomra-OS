@@ -427,19 +427,19 @@
         </message>
         <message>
             <source>Meeting link</source>
-            <translation type="unfinished" />
+            <translation>會議連結</translation>
         </message>
         <message>
             <source>Join</source>
-            <translation type="unfinished" />
+            <translation>加入</translation>
         </message>
         <message>
             <source>Nothing coming up</source>
-            <translation type="unfinished" />
+            <translation>目前沒有即將到來的活動</translation>
         </message>
         <message>
             <source>Events in the next %1 days show here.</source>
-            <translation type="unfinished" />
+            <translation>未來 %1 天內的活動會顯示在這裡。</translation>
         </message>
     </context>
     <context>
@@ -625,11 +625,11 @@
         </message>
         <message>
             <source>Join the meeting: %1</source>
-            <translation type="unfinished" />
+            <translation>加入會議：%1</translation>
         </message>
         <message>
             <source>Continues</source>
-            <translation type="unfinished" />
+            <translation>接續</translation>
         </message>
         <message>
             <source>Today</source>
@@ -641,7 +641,7 @@
         </message>
         <message>
             <source>Nothing on the calendar.</source>
-            <translation type="unfinished" />
+            <translation>行事曆上沒有活動。</translation>
         </message>
         <message>
             <source>Print</source>
@@ -649,11 +649,11 @@
         </message>
         <message>
             <source>%1 (UTC%2%3:%4)</source>
-            <translation type="unfinished" />
+            <translation>%1 (UTC%2%3:%4)</translation>
         </message>
         <message>
             <source>This invitation doesn't say who sent it, so a new time can't be proposed.</source>
-            <translation type="unfinished" />
+            <translation>這個邀請沒有說明寄件者是誰，因此無法提議新的時間。</translation>
         </message>
         <message>
             <source>Invitation</source>
@@ -918,15 +918,15 @@
         </message>
         <message>
             <source>Agenda</source>
-            <translation type="unfinished" />
+            <translation>議程</translation>
         </message>
         <message>
             <source>Previous 30 days</source>
-            <translation type="unfinished" />
+            <translation>前 30 天</translation>
         </message>
         <message>
             <source>Next 30 days</source>
-            <translation type="unfinished" />
+            <translation>後 30 天</translation>
         </message>
         <message>
             <source>Print</source>
@@ -934,11 +934,11 @@
         </message>
         <message>
             <source>Hide the calendars</source>
-            <translation type="unfinished" />
+            <translation>隱藏行事曆</translation>
         </message>
         <message>
             <source>Show the calendars</source>
-            <translation type="unfinished" />
+            <translation>顯示行事曆</translation>
         </message>
     </context>
     <context>
@@ -1109,11 +1109,11 @@
         </message>
         <message>
             <source>Second time zone</source>
-            <translation type="unfinished" />
+            <translation>第二個時區</translation>
         </message>
         <message>
             <source>Shown beside the hours in Day and Week.</source>
-            <translation type="unfinished" />
+            <translation>顯示在「日」和「週」檢視的時間旁邊。</translation>
         </message>
         <message>
             <source>None</source>
@@ -1124,15 +1124,15 @@
         <name>Categories</name>
         <message>
             <source>New category…</source>
-            <translation type="unfinished" />
+            <translation>新增類別…</translation>
         </message>
         <message>
             <source>Manage categories</source>
-            <translation type="unfinished" />
+            <translation>管理類別</translation>
         </message>
         <message>
             <source>New category</source>
-            <translation type="unfinished" />
+            <translation>新增類別</translation>
         </message>
         <message>
             <source>Name</source>
@@ -1140,7 +1140,7 @@
         </message>
         <message>
             <source>There's already a category with this name.</source>
-            <translation type="unfinished" />
+            <translation>已有相同名稱的類別。</translation>
         </message>
         <message>
             <source>Cancel</source>
@@ -1152,19 +1152,19 @@
         </message>
         <message>
             <source>No categories yet.</source>
-            <translation type="unfinished" />
+            <translation>還沒有任何類別。</translation>
         </message>
         <message>
             <source>Colour of %1</source>
-            <translation type="unfinished" />
+            <translation>%1 的色彩</translation>
         </message>
         <message>
             <source>Delete %1</source>
-            <translation type="unfinished" />
+            <translation>刪除 %1</translation>
         </message>
         <message>
             <source>Click a colour to change it. Deleting a category takes it off this list; messages keep their label on the server.</source>
-            <translation type="unfinished" />
+            <translation>按一下色彩即可變更。刪除類別只會將它從這份清單移除，郵件在伺服器上仍保有其標籤。</translation>
         </message>
         <message>
             <source>Done</source>
@@ -1243,27 +1243,27 @@
         </message>
         <message>
             <source>Schedule send</source>
-            <translation type="unfinished" />
+            <translation>排程傳送</translation>
         </message>
         <message>
             <source>Tomorrow morning</source>
-            <translation type="unfinished" />
+            <translation>明天上午</translation>
         </message>
         <message>
             <source>Tomorrow afternoon</source>
-            <translation type="unfinished" />
+            <translation>明天下午</translation>
         </message>
         <message>
             <source>Monday morning</source>
-            <translation type="unfinished" />
+            <translation>星期一上午</translation>
         </message>
         <message>
             <source>Custom time</source>
-            <translation type="unfinished" />
+            <translation>自訂時間</translation>
         </message>
         <message>
             <source>Pick a time that hasn't passed yet.</source>
-            <translation type="unfinished" />
+            <translation>請選擇尚未過去的時間。</translation>
         </message>
         <message>
             <source>Black</source>
@@ -1303,23 +1303,23 @@
         </message>
         <message>
             <source>No highlight</source>
-            <translation type="unfinished" />
+            <translation>無醒目提示</translation>
         </message>
         <message>
             <source>%1 by %2</source>
-            <translation type="unfinished" />
+            <translation>%1，由 %2</translation>
         </message>
         <message>
             <source>Templates</source>
-            <translation type="unfinished" />
+            <translation>範本</translation>
         </message>
         <message>
             <source>Remove a template</source>
-            <translation type="unfinished" />
+            <translation>移除範本</translation>
         </message>
         <message>
             <source>Save this message as a template</source>
-            <translation type="unfinished" />
+            <translation>將這封郵件儲存為範本</translation>
         </message>
         <message>
             <source>Importance</source>
@@ -1327,35 +1327,35 @@
         </message>
         <message>
             <source>High importance</source>
-            <translation type="unfinished" />
+            <translation>高重要性</translation>
         </message>
         <message>
             <source>Low importance</source>
-            <translation type="unfinished" />
+            <translation>低重要性</translation>
         </message>
         <message>
             <source>Request a read receipt</source>
-            <translation type="unfinished" />
+            <translation>要求讀取回條</translation>
         </message>
         <message>
             <source>Request a delivery receipt</source>
-            <translation type="unfinished" />
+            <translation>要求傳遞回條</translation>
         </message>
         <message>
             <source>Show Reply to</source>
-            <translation type="unfinished" />
+            <translation>顯示回覆地址</translation>
         </message>
         <message>
             <source>Save as a template</source>
-            <translation type="unfinished" />
+            <translation>儲存為範本</translation>
         </message>
         <message>
             <source>Templates keep this message's words and subject, ready to put in a new one.</source>
-            <translation type="unfinished" />
+            <translation>範本會保留這封郵件的內容和主旨，方便用在新郵件中。</translation>
         </message>
         <message>
             <source>Template name</source>
-            <translation type="unfinished" />
+            <translation>範本名稱</translation>
         </message>
         <message>
             <source>Cancel</source>
@@ -1375,11 +1375,11 @@
         </message>
         <message>
             <source>Insert a picture</source>
-            <translation type="unfinished" />
+            <translation>插入圖片</translation>
         </message>
         <message>
             <source>Pictures (*.png *.jpg *.jpeg *.gif *.webp *.bmp)</source>
-            <translation type="unfinished" />
+            <translation>圖片 (*.png *.jpg *.jpeg *.gif *.webp *.bmp)</translation>
         </message>
         <message>
             <source>New message</source>
@@ -1391,11 +1391,11 @@
         </message>
         <message>
             <source>Close and keep the draft</source>
-            <translation type="unfinished" />
+            <translation>關閉並保留草稿</translation>
         </message>
         <message>
             <source>From, %1</source>
-            <translation type="unfinished" />
+            <translation>寄件者，%1</translation>
         </message>
         <message>
             <source>Reply to</source>
@@ -1403,31 +1403,31 @@
         </message>
         <message>
             <source>Bold (Ctrl+B)</source>
-            <translation type="unfinished" />
+            <translation>粗體 (Ctrl+B)</translation>
         </message>
         <message>
             <source>Italic (Ctrl+I)</source>
-            <translation type="unfinished" />
+            <translation>斜體 (Ctrl+I)</translation>
         </message>
         <message>
             <source>Underline (Ctrl+U)</source>
-            <translation type="unfinished" />
+            <translation>底線 (Ctrl+U)</translation>
         </message>
         <message>
             <source>Font colour</source>
-            <translation type="unfinished" />
+            <translation>字型色彩</translation>
         </message>
         <message>
             <source>Highlight</source>
-            <translation type="unfinished" />
+            <translation>醒目提示</translation>
         </message>
         <message>
             <source>Bullets</source>
-            <translation type="unfinished">項目符號</translation>
+            <translation>項目符號</translation>
         </message>
         <message>
             <source>Numbering</source>
-            <translation type="unfinished">編號</translation>
+            <translation>編號</translation>
         </message>
         <message>
             <source>Link</source>
@@ -1439,11 +1439,11 @@
         </message>
         <message>
             <source>Table</source>
-            <translation type="unfinished" />
+            <translation>表格</translation>
         </message>
         <message>
             <source>Emoji</source>
-            <translation type="unfinished" />
+            <translation>表情符號</translation>
         </message>
         <message>
             <source>Signature</source>
@@ -1455,7 +1455,7 @@
         </message>
         <message>
             <source>More options</source>
-            <translation type="unfinished" />
+            <translation>更多選項</translation>
         </message>
     </context>
     <context>
@@ -1474,7 +1474,7 @@
         </message>
         <message>
             <source>Scheduled for %1. It waits in the Outbox until then.</source>
-            <translation type="unfinished" />
+            <translation>已排程於 %1 傳送。在那之前，郵件會留在寄件匣。</translation>
         </message>
     </context>
     <context>
@@ -1501,7 +1501,7 @@
         </message>
         <message>
             <source>Template</source>
-            <translation type="unfinished" />
+            <translation>範本</translation>
         </message>
     </context>
     <context>
@@ -1604,19 +1604,19 @@
         </message>
         <message>
             <source>Change photo</source>
-            <translation type="unfinished" />
+            <translation>變更相片</translation>
         </message>
         <message>
             <source>Add photo</source>
-            <translation type="unfinished" />
+            <translation>新增相片</translation>
         </message>
         <message>
             <source>Choose a photo</source>
-            <translation type="unfinished" />
+            <translation>選擇相片</translation>
         </message>
         <message>
             <source>Pictures (*.jpg *.jpeg *.png *.webp *.heic *.bmp)</source>
-            <translation type="unfinished" />
+            <translation>圖片 (*.jpg *.jpeg *.png *.webp *.heic *.bmp)</translation>
         </message>
     </context>
     <context>
@@ -1631,11 +1631,11 @@
         </message>
         <message>
             <source>Date</source>
-            <translation type="unfinished" />
+            <translation>日期</translation>
         </message>
         <message>
             <source>Time</source>
-            <translation type="unfinished" />
+            <translation>時間</translation>
         </message>
         <message>
             <source>Cancel</source>
@@ -1661,7 +1661,7 @@
         <name>EmojiPicker</name>
         <message>
             <source>Emoji</source>
-            <translation type="unfinished" />
+            <translation>表情符號</translation>
         </message>
     </context>
     <context>
@@ -1844,19 +1844,19 @@
         </message>
         <message>
             <source>Set the start and end in another time zone</source>
-            <translation type="unfinished" />
+            <translation>以其他時區設定開始和結束時間</translation>
         </message>
         <message>
             <source>Attach</source>
-            <translation type="unfinished" />
+            <translation>附加</translation>
         </message>
         <message>
             <source>Add files to this event. Invitations carry them.</source>
-            <translation type="unfinished" />
+            <translation>將檔案加入這個活動。邀請會一併附上。</translation>
         </message>
         <message>
             <source>Title</source>
-            <translation type="unfinished" />
+            <translation>標題</translation>
         </message>
         <message>
             <source>People</source>
@@ -1864,51 +1864,51 @@
         </message>
         <message>
             <source>Starts and ends</source>
-            <translation type="unfinished" />
+            <translation>開始和結束</translation>
         </message>
         <message>
             <source>%1, this calendar's</source>
-            <translation type="unfinished" />
+            <translation>%1，此行事曆的時區</translation>
         </message>
         <message>
             <source>Times above are in this zone.</source>
-            <translation type="unfinished" />
+            <translation>上方的時間使用這個時區。</translation>
         </message>
         <message>
             <source>Location</source>
-            <translation type="unfinished" />
+            <translation>地點</translation>
         </message>
         <message>
             <source>Meeting link</source>
-            <translation type="unfinished" />
+            <translation>會議連結</translation>
         </message>
         <message>
             <source>Paste a link</source>
-            <translation type="unfinished" />
+            <translation>貼上連結</translation>
         </message>
         <message>
             <source>Join</source>
-            <translation type="unfinished" />
+            <translation>加入</translation>
         </message>
         <message>
             <source>Paste a Teams, Meet or Zoom link. Invites carry it, and a Join button shows on the event and its reminder.</source>
-            <translation type="unfinished" />
+            <translation>貼上 Teams、Meet 或 Zoom 連結。邀請會附上這個連結，活動及其提醒上會顯示「加入」按鈕。</translation>
         </message>
         <message>
             <source>Category</source>
-            <translation type="unfinished" />
+            <translation>類別</translation>
         </message>
         <message>
             <source>No category</source>
-            <translation type="unfinished" />
+            <translation>無類別</translation>
         </message>
         <message>
             <source>Reminder and calendar</source>
-            <translation type="unfinished" />
+            <translation>提醒和行事曆</translation>
         </message>
         <message>
             <source>Attachments</source>
-            <translation type="unfinished" />
+            <translation>附件</translation>
         </message>
         <message>
             <source>Remove</source>
@@ -1916,7 +1916,7 @@
         </message>
         <message>
             <source>Open %1</source>
-            <translation type="unfinished" />
+            <translation>開啟 %1</translation>
         </message>
         <message>
             <source>Notes</source>
@@ -2053,19 +2053,19 @@
         </message>
         <message>
             <source>Meeting link</source>
-            <translation type="unfinished" />
+            <translation>會議連結</translation>
         </message>
         <message>
             <source>Join</source>
-            <translation type="unfinished" />
+            <translation>加入</translation>
         </message>
         <message>
             <source>1 attachment</source>
-            <translation type="unfinished" />
+            <translation>1 個附件</translation>
         </message>
         <message>
             <source>%1 attachments</source>
-            <translation type="unfinished" />
+            <translation>%1 個附件</translation>
         </message>
     </context>
     <context>
@@ -2093,6 +2093,20 @@
         <message>
             <source>Move to top</source>
             <translation>移到最上方</translation>
+        </message>
+        <message>
+            <source>Can't reach %1</source>
+            <translation>無法連線到 %1</translation>
+        </message>
+        <message>
+            <source>Updated just now</source>
+            <translation>剛剛更新</translation>
+        </message>
+        <message numerus="yes">
+            <source>Updated %n min ago</source>
+            <translation>
+                <numerusform>%n 分鐘前更新</numerusform>
+            </translation>
         </message>
     </context>
     <context>
@@ -2261,19 +2275,19 @@
         </message>
         <message>
             <source>New time proposed: %1</source>
-            <translation type="unfinished" />
+            <translation>已提議新的時間：%1</translation>
         </message>
         <message>
             <source>Could we move this to %1?</source>
-            <translation type="unfinished" />
+            <translation>我們可以改到 %1 嗎？</translation>
         </message>
         <message>
             <source>New time proposed</source>
-            <translation type="unfinished" />
+            <translation>已提議新的時間</translation>
         </message>
         <message>
             <source>Propose new time</source>
-            <translation type="unfinished" />
+            <translation>提議新時間</translation>
         </message>
         <message>
             <source>Forward</source>
@@ -2289,7 +2303,7 @@
         </message>
         <message>
             <source>Add a note (optional)</source>
-            <translation type="unfinished" />
+            <translation>新增備註（選填）</translation>
         </message>
         <message>
             <source>Cancel</source>
@@ -2716,19 +2730,19 @@
         </message>
         <message>
             <source>Sends %1</source>
-            <translation type="unfinished" />
+            <translation>於 %1 傳送</translation>
         </message>
         <message>
             <source>The folder couldn't be moved. Try again in a moment.</source>
-            <translation type="unfinished" />
+            <translation>無法移動資料夾。請稍後再試一次。</translation>
         </message>
         <message>
             <source>Your email provider didn't accept the sign-in for automatic replies.</source>
-            <translation type="unfinished" />
+            <translation>您的電子郵件提供者不接受自動回覆的登入。</translation>
         </message>
         <message>
             <source>Your email provider didn't save the automatic reply. %1</source>
-            <translation type="unfinished" />
+            <translation>您的電子郵件提供者未儲存自動回覆。%1</translation>
         </message>
         <message>
             <source>1 person</source>
@@ -2740,19 +2754,27 @@
         </message>
         <message>
             <source>Mail from %1 now goes to Junk email.</source>
-            <translation type="unfinished" />
+            <translation>來自 %1 的郵件現在會移到垃圾郵件。</translation>
         </message>
         <message>
             <source>Mail from %1 will never go to Junk email.</source>
-            <translation type="unfinished" />
+            <translation>來自 %1 的郵件永遠不會移到垃圾郵件。</translation>
         </message>
         <message>
             <source>Sweep: %1</source>
-            <translation type="unfinished" />
+            <translation>清理：%1</translation>
         </message>
         <message>
             <source>This message isn't on this PC yet, and the server couldn't be reached.</source>
-            <translation type="unfinished" />
+            <translation>這封郵件還不在這部電腦上，而且無法連線到伺服器。</translation>
+        </message>
+        <message>
+            <source>Couldn't send. Open it to check the addresses, or delete it.</source>
+            <translation>無法傳送。請開啟郵件檢查地址，或將它刪除。</translation>
+        </message>
+        <message>
+            <source>A message in the Outbox couldn't be sent after several tries. Open the Outbox to check it. %1</source>
+            <translation>寄件匣中有一封郵件在多次嘗試後仍無法傳送。請開啟寄件匣檢查。%1</translation>
         </message>
     </context>
     <context>
@@ -3154,23 +3176,23 @@ Move an account up or down: Alt+Up, Alt+Down</source>
         </message>
         <message>
             <source>FW: %1</source>
-            <translation type="unfinished" />
+            <translation>FW: %1</translation>
         </message>
         <message>
             <source>Categorise</source>
-            <translation type="unfinished" />
+            <translation>分類</translation>
         </message>
         <message>
             <source>Quick steps</source>
-            <translation type="unfinished" />
+            <translation>快速步驟</translation>
         </message>
         <message>
             <source>Reading pane: on the bottom</source>
-            <translation type="unfinished" />
+            <translation>讀取窗格：在底部</translation>
         </message>
         <message>
             <source>Scheduled for %1. It waits in the Outbox until then.</source>
-            <translation type="unfinished" />
+            <translation>已排程於 %1 傳送。在那之前，郵件會留在寄件匣。</translation>
         </message>
         <message>
             <source>(No subject)</source>
@@ -3182,7 +3204,7 @@ Move an account up or down: Alt+Up, Alt+Down</source>
         </message>
         <message>
             <source>Subject: %1</source>
-            <translation type="unfinished" />
+            <translation>主旨：%1</translation>
         </message>
         <message>
             <source>Move to folder</source>
@@ -3194,51 +3216,51 @@ Move an account up or down: Alt+Up, Alt+Down</source>
         </message>
         <message>
             <source>Reply and delete</source>
-            <translation type="unfinished" />
+            <translation>回覆並刪除</translation>
         </message>
         <message>
             <source>Select a message first.</source>
-            <translation type="unfinished" />
+            <translation>請先選取一封郵件。</translation>
         </message>
         <message>
             <source>%1 moves mail in another account.</source>
-            <translation type="unfinished" />
+            <translation>%1 會移動另一個帳戶中的郵件。</translation>
         </message>
         <message>
             <source>New quick step</source>
-            <translation type="unfinished" />
+            <translation>新增快速步驟</translation>
         </message>
         <message>
             <source>Categorise and move…</source>
-            <translation type="unfinished" />
+            <translation>分類並移動…</translation>
         </message>
         <message>
             <source>Categorise and move</source>
-            <translation type="unfinished" />
+            <translation>分類並移動</translation>
         </message>
         <message>
             <source>Manage quick steps</source>
-            <translation type="unfinished" />
+            <translation>管理快速步驟</translation>
         </message>
         <message>
             <source>Sweep…</source>
-            <translation type="unfinished" />
+            <translation>清理…</translation>
         </message>
         <message>
             <source>Block sender</source>
-            <translation type="unfinished" />
+            <translation>封鎖寄件者</translation>
         </message>
         <message>
             <source>Never block sender</source>
-            <translation type="unfinished" />
+            <translation>不再封鎖寄件者</translation>
         </message>
         <message>
             <source>View message source</source>
-            <translation type="unfinished" />
+            <translation>檢視郵件原始碼</translation>
         </message>
         <message>
             <source>Choose a date</source>
-            <translation type="unfinished" />
+            <translation>選擇日期</translation>
         </message>
         <message>
             <source>Today</source>
@@ -3250,11 +3272,11 @@ Move an account up or down: Alt+Up, Alt+Down</source>
         </message>
         <message>
             <source>No date</source>
-            <translation type="unfinished" />
+            <translation>無日期</translation>
         </message>
         <message>
             <source>Custom…</source>
-            <translation type="unfinished" />
+            <translation>自訂…</translation>
         </message>
         <message>
             <source>Mark complete</source>
@@ -3266,43 +3288,43 @@ Move an account up or down: Alt+Up, Alt+Down</source>
         </message>
         <message>
             <source>Top level</source>
-            <translation type="unfinished" />
+            <translation>最上層</translation>
         </message>
         <message>
             <source>Remove from Favourites</source>
-            <translation type="unfinished" />
+            <translation>從我的最愛移除</translation>
         </message>
         <message>
             <source>Add to Favourites</source>
-            <translation type="unfinished" />
+            <translation>新增至我的最愛</translation>
         </message>
         <message>
             <source>New subfolder</source>
-            <translation type="unfinished" />
+            <translation>新增子資料夾</translation>
         </message>
         <message>
             <source>Move</source>
-            <translation type="unfinished" />
+            <translation>移動</translation>
         </message>
         <message>
             <source>It had already gone.</source>
-            <translation type="unfinished" />
+            <translation>它已經不在了。</translation>
         </message>
         <message>
             <source>Sending stopped. The message is in Drafts.</source>
-            <translation type="unfinished" />
+            <translation>已停止傳送。郵件在草稿中。</translation>
         </message>
         <message>
             <source>Hide the folder pane</source>
-            <translation type="unfinished" />
+            <translation>隱藏資料夾窗格</translation>
         </message>
         <message>
             <source>Show the folder pane</source>
-            <translation type="unfinished" />
+            <translation>顯示資料夾窗格</translation>
         </message>
         <message>
             <source>More</source>
-            <translation type="unfinished">更多</translation>
+            <translation>更多</translation>
         </message>
     </context>
     <context>
@@ -3357,7 +3379,7 @@ Move an account up or down: Alt+Up, Alt+Down</source>
         </message>
         <message>
             <source>Current folder</source>
-            <translation type="unfinished" />
+            <translation>目前的資料夾</translation>
         </message>
         <message>
             <source>Inbox</source>
@@ -3369,27 +3391,27 @@ Move an account up or down: Alt+Up, Alt+Down</source>
         </message>
         <message>
             <source>All folders</source>
-            <translation type="unfinished" />
+            <translation>所有資料夾</translation>
         </message>
         <message>
             <source>Date: this week</source>
-            <translation type="unfinished" />
+            <translation>日期：本週</translation>
         </message>
         <message>
             <source>Date: this month</source>
-            <translation type="unfinished" />
+            <translation>日期：本月</translation>
         </message>
         <message>
             <source>Date: this year</source>
-            <translation type="unfinished" />
+            <translation>日期：今年</translation>
         </message>
         <message>
             <source>Date: %1 to %2</source>
-            <translation type="unfinished" />
+            <translation>日期：%1 至 %2</translation>
         </message>
         <message>
             <source>Date</source>
-            <translation type="unfinished" />
+            <translation>日期</translation>
         </message>
         <message>
             <source>Sort</source>
@@ -3397,7 +3419,7 @@ Move an account up or down: Alt+Up, Alt+Down</source>
         </message>
         <message>
             <source>Search in</source>
-            <translation type="unfinished" />
+            <translation>搜尋範圍</translation>
         </message>
         <message>
             <source>From: %1</source>
@@ -3409,35 +3431,35 @@ Move an account up or down: Alt+Up, Alt+Down</source>
         </message>
         <message>
             <source>Anyone</source>
-            <translation type="unfinished" />
+            <translation>任何人</translation>
         </message>
         <message>
             <source>Folder: %1</source>
-            <translation type="unfinished" />
+            <translation>資料夾：%1</translation>
         </message>
         <message>
             <source>Folder: all</source>
-            <translation type="unfinished" />
+            <translation>資料夾：全部</translation>
         </message>
         <message>
             <source>1 result, searching subjects and message text</source>
-            <translation type="unfinished" />
+            <translation>1 個結果，搜尋範圍為主旨和郵件內文</translation>
         </message>
         <message>
             <source>%1 results, searching subjects and message text</source>
-            <translation type="unfinished" />
+            <translation>%1 個結果，搜尋範圍為主旨和郵件內文</translation>
         </message>
         <message>
             <source>Include Deleted items and Junk</source>
-            <translation type="unfinished" />
+            <translation>包含刪除的郵件和垃圾郵件</translation>
         </message>
         <message>
             <source>Also search the server</source>
-            <translation type="unfinished" />
+            <translation>同時搜尋伺服器</translation>
         </message>
         <message>
             <source>Any time</source>
-            <translation type="unfinished" />
+            <translation>不限時間</translation>
         </message>
         <message>
             <source>This week</source>
@@ -3445,19 +3467,19 @@ Move an account up or down: Alt+Up, Alt+Down</source>
         </message>
         <message>
             <source>This month</source>
-            <translation type="unfinished" />
+            <translation>本月</translation>
         </message>
         <message>
             <source>This year</source>
-            <translation type="unfinished" />
+            <translation>今年</translation>
         </message>
         <message>
             <source>Custom…</source>
-            <translation type="unfinished" />
+            <translation>自訂…</translation>
         </message>
         <message>
             <source>Choose dates</source>
-            <translation type="unfinished" />
+            <translation>選擇日期</translation>
         </message>
         <message>
             <source>%1 to %2</source>
@@ -3469,15 +3491,15 @@ Move an account up or down: Alt+Up, Alt+Down</source>
         </message>
         <message>
             <source>Search</source>
-            <translation type="unfinished" />
+            <translation>搜尋</translation>
         </message>
         <message>
             <source>Category</source>
-            <translation type="unfinished" />
+            <translation>類別</translation>
         </message>
         <message>
             <source>Sort by</source>
-            <translation type="unfinished" />
+            <translation>排序方式</translation>
         </message>
         <message>
             <source>Subject</source>
@@ -3485,23 +3507,41 @@ Move an account up or down: Alt+Up, Alt+Down</source>
         </message>
         <message>
             <source>Size</source>
-            <translation type="unfinished" />
+            <translation>大小</translation>
         </message>
         <message>
             <source>Flagged first</source>
-            <translation type="unfinished" />
+            <translation>已加旗標的優先</translation>
         </message>
         <message>
             <source>Unread first</source>
-            <translation type="unfinished" />
+            <translation>未讀的優先</translation>
         </message>
         <message>
             <source>Newest on top</source>
-            <translation type="unfinished" />
+            <translation>最新的在最上面</translation>
         </message>
         <message>
             <source>Oldest on top</source>
-            <translation type="unfinished" />
+            <translation>最舊的在最上面</translation>
+        </message>
+        <message>
+            <source>Delete for good?</source>
+            <translation>要永久刪除嗎？</translation>
+        </message>
+        <message>
+            <source>The selected messages are deleted for good, from your email provider too, and can't be put back.</source>
+            <translation>選取的郵件會被永久刪除，您的電子郵件提供者那邊也會刪除，而且無法還原。</translation>
+        </message>
+        <message>
+            <source>Delete</source>
+            <translation>刪除</translation>
+        </message>
+        <message numerus="yes">
+            <source>Move %n messages</source>
+            <translation>
+                <numerusform>移動 %n 封郵件</numerusform>
+            </translation>
         </message>
     </context>
     <context>
@@ -3544,15 +3584,15 @@ Move an account up or down: Alt+Up, Alt+Down</source>
         </message>
         <message>
             <source>To do</source>
-            <translation type="unfinished" />
+            <translation>待辦事項</translation>
         </message>
         <message>
             <source>Family</source>
-            <translation type="unfinished" />
+            <translation>家人</translation>
         </message>
         <message>
             <source>Bills</source>
-            <translation type="unfinished" />
+            <translation>帳單</translation>
         </message>
         <message>
             <source>Flagged</source>
@@ -3636,7 +3676,7 @@ Subject: %4</source>
         </message>
         <message>
             <source>Read: %1</source>
-            <translation type="unfinished" />
+            <translation>已讀取：%1</translation>
         </message>
         <message>
             <source>Your message
@@ -3646,7 +3686,13 @@ Subject: %2
 Sent: %3
 
 was read on %4.</source>
-            <translation type="unfinished" />
+            <translation>您傳送的郵件
+
+收件者：%1
+主旨：%2
+傳送時間：%3
+
+已於 %4 讀取。</translation>
         </message>
     </context>
     <context>
@@ -3782,6 +3828,12 @@ was read on %4.</source>
             <source>Send</source>
             <translation>傳送</translation>
         </message>
+        <message numerus="yes">
+            <source>%n new messages</source>
+            <translation>
+                <numerusform>%n 封新郵件</numerusform>
+            </translation>
+        </message>
     </context>
     <context>
         <name>OptionCard</name>
@@ -3862,11 +3914,11 @@ was read on %4.</source>
         </message>
         <message>
             <source>The contacts weren't linked. %1</source>
-            <translation type="unfinished" />
+            <translation>未能連結連絡人。%1</translation>
         </message>
         <message>
             <source>Linked</source>
-            <translation type="unfinished" />
+            <translation>已連結</translation>
         </message>
     </context>
     <context>
@@ -4173,19 +4225,19 @@ was read on %4.</source>
         </message>
         <message>
             <source>Email group</source>
-            <translation type="unfinished" />
+            <translation>寄送電子郵件給群組</translation>
         </message>
         <message>
             <source>Link contacts</source>
-            <translation type="unfinished" />
+            <translation>連結連絡人</translation>
         </message>
         <message>
             <source>These look like %1 too. Linking makes them one contact and keeps every address, number and note.</source>
-            <translation type="unfinished" />
+            <translation>這些看起來也是 %1。連結後會合併成一位連絡人，並保留所有地址、電話號碼和備註。</translation>
         </message>
         <message>
             <source>No other contacts share this name or an address with %1.</source>
-            <translation type="unfinished" />
+            <translation>沒有其他連絡人與 %1 使用相同的名稱或地址。</translation>
         </message>
         <message>
             <source>Close</source>
@@ -4248,15 +4300,15 @@ was read on %4.</source>
         </message>
         <message>
             <source>To do</source>
-            <translation type="unfinished" />
+            <translation>待辦事項</translation>
         </message>
         <message>
             <source>Family</source>
-            <translation type="unfinished" />
+            <translation>家人</translation>
         </message>
         <message>
             <source>Bills</source>
-            <translation type="unfinished" />
+            <translation>帳單</translation>
         </message>
     </context>
     <context>
@@ -4267,7 +4319,7 @@ was read on %4.</source>
         </message>
         <message>
             <source>Categorise</source>
-            <translation type="unfinished" />
+            <translation>分類</translation>
         </message>
         <message>
             <source>Mark as read</source>
@@ -4291,7 +4343,7 @@ was read on %4.</source>
         </message>
         <message>
             <source>Move to Junk email</source>
-            <translation type="unfinished" />
+            <translation>移到垃圾郵件</translation>
         </message>
         <message>
             <source>Delete</source>
@@ -4311,11 +4363,11 @@ was read on %4.</source>
         </message>
         <message>
             <source>Edit quick step</source>
-            <translation type="unfinished" />
+            <translation>編輯快速步驟</translation>
         </message>
         <message>
             <source>New quick step</source>
-            <translation type="unfinished" />
+            <translation>新增快速步驟</translation>
         </message>
         <message>
             <source>Name</source>
@@ -4323,7 +4375,7 @@ was read on %4.</source>
         </message>
         <message>
             <source>Done, To manager, Team email</source>
-            <translation type="unfinished" />
+            <translation>完成、轉給主管、團隊郵件</translation>
         </message>
         <message>
             <source>Account</source>
@@ -4331,11 +4383,11 @@ was read on %4.</source>
         </message>
         <message>
             <source>Actions, in order</source>
-            <translation type="unfinished" />
+            <translation>動作，依順序執行</translation>
         </message>
         <message>
             <source>Action %1</source>
-            <translation type="unfinished" />
+            <translation>動作 %1</translation>
         </message>
         <message>
             <source>Folder</source>
@@ -4343,7 +4395,7 @@ was read on %4.</source>
         </message>
         <message>
             <source>Category</source>
-            <translation type="unfinished" />
+            <translation>類別</translation>
         </message>
         <message>
             <source>Remove</source>
@@ -4366,7 +4418,7 @@ was read on %4.</source>
         <name>QuickStepsDialog</name>
         <message>
             <source>Move</source>
-            <translation type="unfinished" />
+            <translation>移動</translation>
         </message>
         <message>
             <source>Mark as read</source>
@@ -4410,19 +4462,19 @@ was read on %4.</source>
         </message>
         <message>
             <source>Move to %1</source>
-            <translation type="unfinished" />
+            <translation>移到 %1</translation>
         </message>
         <message>
             <source>Move, asking where</source>
-            <translation type="unfinished" />
+            <translation>移動，並詢問位置</translation>
         </message>
         <message>
             <source>Manage quick steps</source>
-            <translation type="unfinished" />
+            <translation>管理快速步驟</translation>
         </message>
         <message>
             <source>No quick steps. A quick step runs several actions on the selected messages in one click.</source>
-            <translation type="unfinished" />
+            <translation>沒有快速步驟。快速步驟只要按一下，就能對選取的郵件執行多個動作。</translation>
         </message>
         <message>
             <source>Move up</source>
@@ -4434,15 +4486,15 @@ was read on %4.</source>
         </message>
         <message>
             <source>Edit %1</source>
-            <translation type="unfinished" />
+            <translation>編輯 %1</translation>
         </message>
         <message>
             <source>Delete %1</source>
-            <translation type="unfinished" />
+            <translation>刪除 %1</translation>
         </message>
         <message>
             <source>New quick step</source>
-            <translation type="unfinished" />
+            <translation>新增快速步驟</translation>
         </message>
         <message>
             <source>Done</source>
@@ -4549,15 +4601,15 @@ was read on %4.</source>
         </message>
         <message>
             <source>%1 asked for a read receipt. Do you want to send one?</source>
-            <translation type="unfinished" />
+            <translation>%1 要求讀取回條。要傳送嗎？</translation>
         </message>
         <message>
             <source>Send receipt</source>
-            <translation type="unfinished" />
+            <translation>傳送回條</translation>
         </message>
         <message>
             <source>Don't send</source>
-            <translation type="unfinished" />
+            <translation>不傳送</translation>
         </message>
         <message>
             <source>This message hasn't been sent.</source>
@@ -4569,14 +4621,50 @@ was read on %4.</source>
         </message>
         <message>
             <source>Back to the list</source>
-            <translation type="unfinished" />
+            <translation>返回清單</translation>
+        </message>
+        <message>
+            <source>Try again</source>
+            <translation>再試一次</translation>
+        </message>
+        <message>
+            <source>Unsubscribed</source>
+            <translation>已取消訂閱</translation>
+        </message>
+        <message>
+            <source>Unsubscribe</source>
+            <translation>取消訂閱</translation>
+        </message>
+        <message>
+            <source>Switch background</source>
+            <translation>切換背景</translation>
+        </message>
+        <message>
+            <source>Stop always showing pictures from %1</source>
+            <translation>停止一律顯示來自 %1 的圖片</translation>
+        </message>
+        <message>
+            <source>Always show pictures from %1</source>
+            <translation>一律顯示來自 %1 的圖片</translation>
+        </message>
+        <message>
+            <source>Unsubscribe from %1?</source>
+            <translation>要取消訂閱 %1 嗎？</translation>
+        </message>
+        <message>
+            <source>Mail will ask the sender to take you off this mailing list.</source>
+            <translation>「郵件」會請寄件者將您從這個郵寄清單中移除。</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>取消</translation>
         </message>
     </context>
     <context>
         <name>RecipientField</name>
         <message>
             <source>Suggested people</source>
-            <translation type="unfinished" />
+            <translation>建議的連絡人</translation>
         </message>
     </context>
     <context>
@@ -4627,7 +4715,7 @@ was read on %4.</source>
         </message>
         <message>
             <source>Join</source>
-            <translation type="unfinished" />
+            <translation>加入</translation>
         </message>
     </context>
     <context>
@@ -4789,43 +4877,43 @@ was read on %4.</source>
         </message>
         <message>
             <source>Message text</source>
-            <translation type="unfinished" />
+            <translation>郵件內文</translation>
         </message>
         <message>
             <source>Size larger than</source>
-            <translation type="unfinished" />
+            <translation>大小大於</translation>
         </message>
         <message>
             <source>Size smaller than</source>
-            <translation type="unfinished" />
+            <translation>大小小於</translation>
         </message>
         <message>
             <source>Received after</source>
-            <translation type="unfinished" />
+            <translation>接收時間晚於</translation>
         </message>
         <message>
             <source>Received before</source>
-            <translation type="unfinished" />
+            <translation>接收時間早於</translation>
         </message>
         <message>
             <source>Move to Junk email</source>
-            <translation type="unfinished" />
+            <translation>移到垃圾郵件</translation>
         </message>
         <message>
             <source>Size in KB</source>
-            <translation type="unfinished" />
+            <translation>大小 (KB)</translation>
         </message>
         <message>
             <source>KB</source>
-            <translation type="unfinished" />
+            <translation>KB</translation>
         </message>
         <message>
             <source>Date</source>
-            <translation type="unfinished" />
+            <translation>日期</translation>
         </message>
         <message>
             <source>Words in the message</source>
-            <translation type="unfinished" />
+            <translation>郵件中的字詞</translation>
         </message>
     </context>
     <context>
@@ -4836,14 +4924,14 @@ was read on %4.</source>
         </message>
         <message>
             <source>Schedule send</source>
-            <translation type="unfinished" />
+            <translation>排程傳送</translation>
         </message>
     </context>
     <context>
         <name>SendingBar</name>
         <message>
             <source>Sending to %1</source>
-            <translation type="unfinished" />
+            <translation>正在傳送給 %1</translation>
         </message>
         <message>
             <source>Sending</source>
@@ -5030,39 +5118,39 @@ was read on %4.</source>
         </message>
         <message>
             <source>3 days</source>
-            <translation type="unfinished" />
+            <translation>3 天</translation>
         </message>
         <message>
             <source>1 week</source>
-            <translation type="unfinished" />
+            <translation>1 週</translation>
         </message>
         <message>
             <source>2 weeks</source>
-            <translation type="unfinished" />
+            <translation>2 週</translation>
         </message>
         <message>
             <source>1 month</source>
-            <translation type="unfinished" />
+            <translation>1 個月</translation>
         </message>
         <message>
             <source>3 months</source>
-            <translation type="unfinished" />
+            <translation>3 個月</translation>
         </message>
         <message>
             <source>6 months</source>
-            <translation type="unfinished" />
+            <translation>6 個月</translation>
         </message>
         <message>
             <source>1 year</source>
-            <translation type="unfinished" />
+            <translation>1 年</translation>
         </message>
         <message>
             <source>2 years</source>
-            <translation type="unfinished" />
+            <translation>2 年</translation>
         </message>
         <message>
             <source>5 years</source>
-            <translation type="unfinished" />
+            <translation>5 年</translation>
         </message>
         <message>
             <source>All</source>
@@ -5070,15 +5158,15 @@ was read on %4.</source>
         </message>
         <message>
             <source>Keep mail on this PC from the past</source>
-            <translation type="unfinished" />
+            <translation>在這部電腦上保留過去這段時間的郵件</translation>
         </message>
         <message>
             <source>Extra From addresses</source>
-            <translation type="unfinished" />
+            <translation>其他寄件者地址</translation>
         </message>
         <message>
             <source>Separate addresses with commas</source>
-            <translation type="unfinished" />
+            <translation>以逗號分隔地址</translation>
         </message>
     </context>
     <context>
@@ -5089,7 +5177,7 @@ was read on %4.</source>
         </message>
         <message>
             <source>name@example.com or @example.com</source>
-            <translation type="unfinished" />
+            <translation>name@example.com 或 @example.com</translation>
         </message>
         <message>
             <source>Cancel</source>
@@ -5097,31 +5185,31 @@ was read on %4.</source>
         </message>
         <message>
             <source>whole domain</source>
-            <translation type="unfinished" />
+            <translation>整個網域</translation>
         </message>
         <message>
             <source>Remove %1</source>
-            <translation type="unfinished" />
+            <translation>移除 %1</translation>
         </message>
         <message>
             <source>Blocked senders and domains</source>
-            <translation type="unfinished" />
+            <translation>已封鎖的寄件者和網域</translation>
         </message>
         <message>
             <source>No one is blocked. Right-click a message and choose Block sender to add its sender here.</source>
-            <translation type="unfinished" />
+            <translation>沒有封鎖任何人。在郵件上按一下滑鼠右鍵並選擇「封鎖寄件者」，即可將寄件者加到這裡。</translation>
         </message>
         <message>
             <source>Safe senders and domains</source>
-            <translation type="unfinished" />
+            <translation>安全寄件者和網域</translation>
         </message>
         <message>
             <source>No safe senders yet. Mail from people you add here is never moved to Junk email.</source>
-            <translation type="unfinished" />
+            <translation>還沒有安全寄件者。您在這裡新增的人所寄的郵件，永遠不會被移到垃圾郵件。</translation>
         </message>
         <message>
             <source>Mail from a blocked sender goes straight to Junk email. Mail from a safe sender is never moved there.</source>
-            <translation type="unfinished" />
+            <translation>來自已封鎖寄件者的郵件會直接移到垃圾郵件。來自安全寄件者的郵件永遠不會被移到那裡。</translation>
         </message>
     </context>
     <context>
@@ -5368,31 +5456,31 @@ was read on %4.</source>
         </message>
         <message>
             <source>spam block blocked safe senders domain</source>
-            <translation type="unfinished" />
+            <translation>垃圾郵件 封鎖 已封鎖 安全寄件者 網域 spam block blocked safe senders domain</translation>
         </message>
         <message>
             <source>Layout</source>
-            <translation type="unfinished" />
+            <translation>版面配置</translation>
         </message>
         <message>
             <source>reading pane layout conversations density preview text size quick actions bottom undo send theme dark light appearance</source>
-            <translation type="unfinished" />
+            <translation>讀取窗格 版面配置 交談 密度 預覽 文字 大小 快速動作 底部 復原傳送 佈景主題 深色 淺色 外觀 reading pane layout conversations density preview text size quick actions bottom undo send theme dark light appearance</translation>
         </message>
         <message>
             <source>Senders whose mail always or never goes to Junk email</source>
-            <translation type="unfinished" />
+            <translation>一律或永不移到垃圾郵件的寄件者</translation>
         </message>
         <message>
             <source>Hide opens messages in the whole window</source>
-            <translation type="unfinished" />
+            <translation>隱藏後會在整個視窗中開啟郵件</translation>
         </message>
         <message>
             <source>Show on the right</source>
-            <translation type="unfinished" />
+            <translation>顯示在右側</translation>
         </message>
         <message>
             <source>Show on the bottom</source>
-            <translation type="unfinished" />
+            <translation>顯示在底部</translation>
         </message>
         <message>
             <source>Hide</source>
@@ -5400,55 +5488,55 @@ was read on %4.</source>
         </message>
         <message>
             <source>Density</source>
-            <translation type="unfinished" />
+            <translation>密度</translation>
         </message>
         <message>
             <source>Roomy</source>
-            <translation type="unfinished" />
+            <translation>寬鬆</translation>
         </message>
         <message>
             <source>Cosy</source>
-            <translation type="unfinished" />
+            <translation>舒適</translation>
         </message>
         <message>
             <source>Compact</source>
-            <translation type="unfinished" />
+            <translation>精簡</translation>
         </message>
         <message>
             <source>Text size</source>
-            <translation type="unfinished" />
+            <translation>文字大小</translation>
         </message>
         <message>
             <source>For the list and for messages you read.</source>
-            <translation type="unfinished" />
+            <translation>適用於清單和您閱讀的郵件。</translation>
         </message>
         <message>
             <source>%1%</source>
-            <translation type="unfinished" />
+            <translation>%1%</translation>
         </message>
         <message>
             <source>Undo send</source>
-            <translation type="unfinished" />
+            <translation>復原傳送</translation>
         </message>
         <message>
             <source>How long you can cancel a message after pressing Send.</source>
-            <translation type="unfinished" />
+            <translation>按下「傳送」後，您可以取消郵件的時間長度。</translation>
         </message>
         <message>
             <source>5 seconds</source>
-            <translation type="unfinished" />
+            <translation>5 秒</translation>
         </message>
         <message>
             <source>10 seconds</source>
-            <translation type="unfinished" />
+            <translation>10 秒</translation>
         </message>
         <message>
             <source>Quick actions</source>
-            <translation type="unfinished" />
+            <translation>快速動作</translation>
         </message>
         <message>
             <source>Shown when you point at a message. Up to four.</source>
-            <translation type="unfinished" />
+            <translation>將滑鼠指標移到郵件上時顯示。最多四個。</translation>
         </message>
         <message>
             <source>Archive</source>
@@ -5464,7 +5552,7 @@ was read on %4.</source>
         </message>
         <message>
             <source>Read</source>
-            <translation type="unfinished" />
+            <translation>讀取</translation>
         </message>
         <message>
             <source>Pin</source>
@@ -5476,63 +5564,63 @@ was read on %4.</source>
         </message>
         <message>
             <source>Theme</source>
-            <translation type="unfinished" />
+            <translation>佈景主題</translation>
         </message>
         <message>
             <source>Mail can stay light or dark whatever Wild OS uses.</source>
-            <translation type="unfinished" />
+            <translation>無論 Wild OS 使用哪種模式，「郵件」都可以維持淺色或深色。</translation>
         </message>
         <message>
             <source>Follow Wild OS</source>
-            <translation type="unfinished" />
+            <translation>跟隨 Wild OS</translation>
         </message>
         <message>
             <source>Light</source>
-            <translation type="unfinished" />
+            <translation>淺色</translation>
         </message>
         <message>
             <source>Dark</source>
-            <translation type="unfinished" />
+            <translation>深色</translation>
         </message>
         <message>
             <source>When a message you open counts as read.</source>
-            <translation type="unfinished" />
+            <translation>您開啟的郵件何時算作已讀。</translation>
         </message>
         <message>
             <source>As soon as I open it</source>
-            <translation type="unfinished" />
+            <translation>一開啟就算</translation>
         </message>
         <message>
             <source>After 2 seconds</source>
-            <translation type="unfinished" />
+            <translation>2 秒後</translation>
         </message>
         <message>
             <source>After 5 seconds</source>
-            <translation type="unfinished" />
+            <translation>5 秒後</translation>
         </message>
         <message>
             <source>When I move to another message</source>
-            <translation type="unfinished" />
+            <translation>移到另一封郵件時</translation>
         </message>
         <message>
             <source>Never, I'll mark them myself</source>
-            <translation type="unfinished" />
+            <translation>永不，我自己標示</translation>
         </message>
         <message>
             <source>What opens once a message leaves the list.</source>
-            <translation type="unfinished" />
+            <translation>郵件離開清單後要開啟什麼。</translation>
         </message>
         <message>
             <source>The next message</source>
-            <translation type="unfinished" />
+            <translation>下一封郵件</translation>
         </message>
         <message>
             <source>The previous message</source>
-            <translation type="unfinished" />
+            <translation>上一封郵件</translation>
         </message>
         <message>
             <source>Back to the list</source>
-            <translation type="unfinished" />
+            <translation>返回清單</translation>
         </message>
     </context>
     <context>
@@ -5665,7 +5753,7 @@ was read on %4.</source>
         </message>
         <message>
             <source>Your email provider sends these from its own servers, so they go out when this PC is off.</source>
-            <translation type="unfinished" />
+            <translation>您的電子郵件提供者會從它自己的伺服器傳送這些回覆，所以即使這部電腦關機，回覆仍會寄出。</translation>
         </message>
     </context>
     <context>
@@ -5780,35 +5868,35 @@ was read on %4.</source>
         </message>
         <message>
             <source>Message text has</source>
-            <translation type="unfinished" />
+            <translation>郵件內文包含</translation>
         </message>
         <message>
             <source>Larger than %1 KB</source>
-            <translation type="unfinished" />
+            <translation>大於 %1 KB</translation>
         </message>
         <message>
             <source>Smaller than %1 KB</source>
-            <translation type="unfinished" />
+            <translation>小於 %1 KB</translation>
         </message>
         <message>
             <source>Received after %1</source>
-            <translation type="unfinished" />
+            <translation>接收時間晚於 %1</translation>
         </message>
         <message>
             <source>Received before %1</source>
-            <translation type="unfinished" />
+            <translation>接收時間早於 %1</translation>
         </message>
         <message>
             <source>Move to Junk email</source>
-            <translation type="unfinished" />
+            <translation>移到垃圾郵件</translation>
         </message>
         <message>
             <source>, keeping the latest</source>
-            <translation type="unfinished" />
+            <translation>，保留最新的</translation>
         </message>
         <message>
             <source>, once older than %1 days</source>
-            <translation type="unfinished" />
+            <translation>，超過 %1 天後</translation>
         </message>
     </context>
     <context>
@@ -6165,23 +6253,23 @@ was read on %4.</source>
         <name>SourceDialog</name>
         <message>
             <source>Message source</source>
-            <translation type="unfinished" />
+            <translation>郵件原始碼</translation>
         </message>
         <message>
             <source>Save message source</source>
-            <translation type="unfinished" />
+            <translation>儲存郵件原始碼</translation>
         </message>
         <message>
             <source>Email messages (*.eml)</source>
-            <translation type="unfinished" />
+            <translation>電子郵件 (*.eml)</translation>
         </message>
         <message>
             <source>Text files (*.txt)</source>
-            <translation type="unfinished" />
+            <translation>文字檔 (*.txt)</translation>
         </message>
         <message>
             <source>The file couldn't be saved there. Try another folder.</source>
-            <translation type="unfinished" />
+            <translation>無法將檔案儲存在那裡。請試試其他資料夾。</translation>
         </message>
         <message>
             <source>Copy</source>
@@ -6189,7 +6277,7 @@ was read on %4.</source>
         </message>
         <message>
             <source>Save as…</source>
-            <translation type="unfinished" />
+            <translation>另存為…</translation>
         </message>
         <message>
             <source>Close</source>
@@ -6235,27 +6323,27 @@ was read on %4.</source>
         </message>
         <message>
             <source>Messages from %1</source>
-            <translation type="unfinished" />
+            <translation>來自 %1 的郵件</translation>
         </message>
         <message>
             <source>Sweep</source>
-            <translation type="unfinished" />
+            <translation>清理</translation>
         </message>
         <message>
             <source>Move all messages from the %1 folder</source>
-            <translation type="unfinished" />
+            <translation>移動 %1 資料夾中的所有郵件</translation>
         </message>
         <message>
             <source>Move all messages from the %1 folder and any future messages</source>
-            <translation type="unfinished" />
+            <translation>移動 %1 資料夾中的所有郵件和日後收到的郵件</translation>
         </message>
         <message>
             <source>Always keep the latest message and move the rest</source>
-            <translation type="unfinished" />
+            <translation>一律保留最新的郵件，並移動其餘的郵件</translation>
         </message>
         <message>
             <source>Always move messages older than 10 days</source>
-            <translation type="unfinished" />
+            <translation>一律移動超過 10 天的郵件</translation>
         </message>
         <message>
             <source>Move to</source>
@@ -6267,7 +6355,7 @@ was read on %4.</source>
         </message>
         <message>
             <source>OK</source>
-            <translation type="unfinished" />
+            <translation>確定</translation>
         </message>
     </context>
     <context>

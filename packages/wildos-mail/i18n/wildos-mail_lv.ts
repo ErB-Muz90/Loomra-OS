@@ -427,19 +427,19 @@
         </message>
         <message>
             <source>Meeting link</source>
-            <translation type="unfinished" />
+            <translation>Sapulces saite</translation>
         </message>
         <message>
             <source>Join</source>
-            <translation type="unfinished" />
+            <translation>Pievienoties</translation>
         </message>
         <message>
             <source>Nothing coming up</source>
-            <translation type="unfinished" />
+            <translation>Nekas nav gaidāms</translation>
         </message>
         <message>
             <source>Events in the next %1 days show here.</source>
-            <translation type="unfinished" />
+            <translation>Notikumi nākamajās %1 dienās tiks rādīti šeit.</translation>
         </message>
     </context>
     <context>
@@ -625,11 +625,11 @@
         </message>
         <message>
             <source>Join the meeting: %1</source>
-            <translation type="unfinished" />
+            <translation>Pievienoties sapulcei: %1</translation>
         </message>
         <message>
             <source>Continues</source>
-            <translation type="unfinished" />
+            <translation>Turpinās</translation>
         </message>
         <message>
             <source>Today</source>
@@ -641,7 +641,7 @@
         </message>
         <message>
             <source>Nothing on the calendar.</source>
-            <translation type="unfinished" />
+            <translation>Kalendārā nekā nav.</translation>
         </message>
         <message>
             <source>Print</source>
@@ -649,11 +649,11 @@
         </message>
         <message>
             <source>%1 (UTC%2%3:%4)</source>
-            <translation type="unfinished" />
+            <translation>%1 (UTC%2%3:%4)</translation>
         </message>
         <message>
             <source>This invitation doesn't say who sent it, so a new time can't be proposed.</source>
-            <translation type="unfinished" />
+            <translation>Šajā ielūgumā nav norādīts sūtītājs, tāpēc jaunu laiku nevar ieteikt.</translation>
         </message>
         <message>
             <source>Invitation</source>
@@ -918,15 +918,15 @@
         </message>
         <message>
             <source>Agenda</source>
-            <translation type="unfinished" />
+            <translation>Darba kārtība</translation>
         </message>
         <message>
             <source>Previous 30 days</source>
-            <translation type="unfinished" />
+            <translation>Iepriekšējās 30 dienas</translation>
         </message>
         <message>
             <source>Next 30 days</source>
-            <translation type="unfinished" />
+            <translation>Nākamās 30 dienas</translation>
         </message>
         <message>
             <source>Print</source>
@@ -934,11 +934,11 @@
         </message>
         <message>
             <source>Hide the calendars</source>
-            <translation type="unfinished" />
+            <translation>Paslēpt kalendārus</translation>
         </message>
         <message>
             <source>Show the calendars</source>
-            <translation type="unfinished" />
+            <translation>Rādīt kalendārus</translation>
         </message>
     </context>
     <context>
@@ -1109,11 +1109,11 @@
         </message>
         <message>
             <source>Second time zone</source>
-            <translation type="unfinished" />
+            <translation>Otrā laika josla</translation>
         </message>
         <message>
             <source>Shown beside the hours in Day and Week.</source>
-            <translation type="unfinished" />
+            <translation>Tiek rādīta blakus stundām skatos Diena un Nedēļa.</translation>
         </message>
         <message>
             <source>None</source>
@@ -1124,15 +1124,15 @@
         <name>Categories</name>
         <message>
             <source>New category…</source>
-            <translation type="unfinished" />
+            <translation>Jauna kategorija…</translation>
         </message>
         <message>
             <source>Manage categories</source>
-            <translation type="unfinished" />
+            <translation>Pārvaldīt kategorijas</translation>
         </message>
         <message>
             <source>New category</source>
-            <translation type="unfinished" />
+            <translation>Jauna kategorija</translation>
         </message>
         <message>
             <source>Name</source>
@@ -1140,7 +1140,7 @@
         </message>
         <message>
             <source>There's already a category with this name.</source>
-            <translation type="unfinished" />
+            <translation>Kategorija ar šādu nosaukumu jau pastāv.</translation>
         </message>
         <message>
             <source>Cancel</source>
@@ -1152,19 +1152,19 @@
         </message>
         <message>
             <source>No categories yet.</source>
-            <translation type="unfinished" />
+            <translation>Kategoriju vēl nav.</translation>
         </message>
         <message>
             <source>Colour of %1</source>
-            <translation type="unfinished" />
+            <translation>%1 krāsa</translation>
         </message>
         <message>
             <source>Delete %1</source>
-            <translation type="unfinished" />
+            <translation>Dzēst: %1</translation>
         </message>
         <message>
             <source>Click a colour to change it. Deleting a category takes it off this list; messages keep their label on the server.</source>
-            <translation type="unfinished" />
+            <translation>Noklikšķiniet uz krāsas, lai to mainītu. Dzēšot kategoriju, tā pazūd no šī saraksta, bet ziņojumi serverī saglabā savu etiķeti.</translation>
         </message>
         <message>
             <source>Done</source>
@@ -1243,27 +1243,27 @@
         </message>
         <message>
             <source>Schedule send</source>
-            <translation type="unfinished" />
+            <translation>Ieplānot sūtīšanu</translation>
         </message>
         <message>
             <source>Tomorrow morning</source>
-            <translation type="unfinished" />
+            <translation>Rīt no rīta</translation>
         </message>
         <message>
             <source>Tomorrow afternoon</source>
-            <translation type="unfinished" />
+            <translation>Rīt pēcpusdienā</translation>
         </message>
         <message>
             <source>Monday morning</source>
-            <translation type="unfinished" />
+            <translation>Pirmdien no rīta</translation>
         </message>
         <message>
             <source>Custom time</source>
-            <translation type="unfinished" />
+            <translation>Pielāgots laiks</translation>
         </message>
         <message>
             <source>Pick a time that hasn't passed yet.</source>
-            <translation type="unfinished" />
+            <translation>Izvēlieties laiku, kas vēl nav pagājis.</translation>
         </message>
         <message>
             <source>Black</source>
@@ -1303,23 +1303,23 @@
         </message>
         <message>
             <source>No highlight</source>
-            <translation type="unfinished" />
+            <translation>Bez izcēluma</translation>
         </message>
         <message>
             <source>%1 by %2</source>
-            <translation type="unfinished" />
+            <translation>%1, autors: %2</translation>
         </message>
         <message>
             <source>Templates</source>
-            <translation type="unfinished" />
+            <translation>Veidnes</translation>
         </message>
         <message>
             <source>Remove a template</source>
-            <translation type="unfinished" />
+            <translation>Noņemt veidni</translation>
         </message>
         <message>
             <source>Save this message as a template</source>
-            <translation type="unfinished" />
+            <translation>Saglabāt šo ziņojumu kā veidni</translation>
         </message>
         <message>
             <source>Importance</source>
@@ -1327,35 +1327,35 @@
         </message>
         <message>
             <source>High importance</source>
-            <translation type="unfinished" />
+            <translation>Augsta svarīgums</translation>
         </message>
         <message>
             <source>Low importance</source>
-            <translation type="unfinished" />
+            <translation>Zema svarīgums</translation>
         </message>
         <message>
             <source>Request a read receipt</source>
-            <translation type="unfinished" />
+            <translation>Pieprasīt lasīšanas apliecinājumu</translation>
         </message>
         <message>
             <source>Request a delivery receipt</source>
-            <translation type="unfinished" />
+            <translation>Pieprasīt piegādes apliecinājumu</translation>
         </message>
         <message>
             <source>Show Reply to</source>
-            <translation type="unfinished" />
+            <translation>Rādīt lauku Atbildēt uz</translation>
         </message>
         <message>
             <source>Save as a template</source>
-            <translation type="unfinished" />
+            <translation>Saglabāt kā veidni</translation>
         </message>
         <message>
             <source>Templates keep this message's words and subject, ready to put in a new one.</source>
-            <translation type="unfinished" />
+            <translation>Veidnēs tiek saglabāts šī ziņojuma teksts un tēma, lai tos varētu ievietot jaunā ziņojumā.</translation>
         </message>
         <message>
             <source>Template name</source>
-            <translation type="unfinished" />
+            <translation>Veidnes nosaukums</translation>
         </message>
         <message>
             <source>Cancel</source>
@@ -1375,11 +1375,11 @@
         </message>
         <message>
             <source>Insert a picture</source>
-            <translation type="unfinished" />
+            <translation>Ievietot attēlu</translation>
         </message>
         <message>
             <source>Pictures (*.png *.jpg *.jpeg *.gif *.webp *.bmp)</source>
-            <translation type="unfinished" />
+            <translation>Attēli (*.png *.jpg *.jpeg *.gif *.webp *.bmp)</translation>
         </message>
         <message>
             <source>New message</source>
@@ -1391,11 +1391,11 @@
         </message>
         <message>
             <source>Close and keep the draft</source>
-            <translation type="unfinished" />
+            <translation>Aizvērt un saglabāt melnrakstu</translation>
         </message>
         <message>
             <source>From, %1</source>
-            <translation type="unfinished" />
+            <translation>No: %1</translation>
         </message>
         <message>
             <source>Reply to</source>
@@ -1403,31 +1403,31 @@
         </message>
         <message>
             <source>Bold (Ctrl+B)</source>
-            <translation type="unfinished" />
+            <translation>Treknraksts (Ctrl+B)</translation>
         </message>
         <message>
             <source>Italic (Ctrl+I)</source>
-            <translation type="unfinished" />
+            <translation>Slīpraksts (Ctrl+I)</translation>
         </message>
         <message>
             <source>Underline (Ctrl+U)</source>
-            <translation type="unfinished" />
+            <translation>Pasvītrojums (Ctrl+U)</translation>
         </message>
         <message>
             <source>Font colour</source>
-            <translation type="unfinished" />
+            <translation>Fonta krāsa</translation>
         </message>
         <message>
             <source>Highlight</source>
-            <translation type="unfinished" />
+            <translation>Izcelt</translation>
         </message>
         <message>
             <source>Bullets</source>
-            <translation type="unfinished">Aizzīmes</translation>
+            <translation>Aizzīmes</translation>
         </message>
         <message>
             <source>Numbering</source>
-            <translation type="unfinished">Numerācija</translation>
+            <translation>Numerācija</translation>
         </message>
         <message>
             <source>Link</source>
@@ -1439,11 +1439,11 @@
         </message>
         <message>
             <source>Table</source>
-            <translation type="unfinished" />
+            <translation>Tabula</translation>
         </message>
         <message>
             <source>Emoji</source>
-            <translation type="unfinished" />
+            <translation>Emocijzīmes</translation>
         </message>
         <message>
             <source>Signature</source>
@@ -1455,7 +1455,7 @@
         </message>
         <message>
             <source>More options</source>
-            <translation type="unfinished" />
+            <translation>Citas opcijas</translation>
         </message>
     </context>
     <context>
@@ -1474,7 +1474,7 @@
         </message>
         <message>
             <source>Scheduled for %1. It waits in the Outbox until then.</source>
-            <translation type="unfinished" />
+            <translation>Ieplānots uz %1. Līdz tam ziņojums gaida izsūtnē.</translation>
         </message>
     </context>
     <context>
@@ -1501,7 +1501,7 @@
         </message>
         <message>
             <source>Template</source>
-            <translation type="unfinished" />
+            <translation>Veidne</translation>
         </message>
     </context>
     <context>
@@ -1604,19 +1604,19 @@
         </message>
         <message>
             <source>Change photo</source>
-            <translation type="unfinished" />
+            <translation>Mainīt fotoattēlu</translation>
         </message>
         <message>
             <source>Add photo</source>
-            <translation type="unfinished" />
+            <translation>Pievienot fotoattēlu</translation>
         </message>
         <message>
             <source>Choose a photo</source>
-            <translation type="unfinished" />
+            <translation>Izvēlieties fotoattēlu</translation>
         </message>
         <message>
             <source>Pictures (*.jpg *.jpeg *.png *.webp *.heic *.bmp)</source>
-            <translation type="unfinished" />
+            <translation>Attēli (*.jpg *.jpeg *.png *.webp *.heic *.bmp)</translation>
         </message>
     </context>
     <context>
@@ -1631,11 +1631,11 @@
         </message>
         <message>
             <source>Date</source>
-            <translation type="unfinished" />
+            <translation>Datums</translation>
         </message>
         <message>
             <source>Time</source>
-            <translation type="unfinished" />
+            <translation>Laiks</translation>
         </message>
         <message>
             <source>Cancel</source>
@@ -1661,7 +1661,7 @@
         <name>EmojiPicker</name>
         <message>
             <source>Emoji</source>
-            <translation type="unfinished" />
+            <translation>Emocijzīmes</translation>
         </message>
     </context>
     <context>
@@ -1844,19 +1844,19 @@
         </message>
         <message>
             <source>Set the start and end in another time zone</source>
-            <translation type="unfinished" />
+            <translation>Iestatīt sākumu un beigas citā laika joslā</translation>
         </message>
         <message>
             <source>Attach</source>
-            <translation type="unfinished" />
+            <translation>Pievienot</translation>
         </message>
         <message>
             <source>Add files to this event. Invitations carry them.</source>
-            <translation type="unfinished" />
+            <translation>Pievienojiet šim notikumam failus. Tie tiek nosūtīti kopā ar ielūgumiem.</translation>
         </message>
         <message>
             <source>Title</source>
-            <translation type="unfinished" />
+            <translation>Nosaukums</translation>
         </message>
         <message>
             <source>People</source>
@@ -1864,51 +1864,51 @@
         </message>
         <message>
             <source>Starts and ends</source>
-            <translation type="unfinished" />
+            <translation>Sākas un beidzas</translation>
         </message>
         <message>
             <source>%1, this calendar's</source>
-            <translation type="unfinished" />
+            <translation>%1, šī kalendāra josla</translation>
         </message>
         <message>
             <source>Times above are in this zone.</source>
-            <translation type="unfinished" />
+            <translation>Iepriekš norādītie laiki ir šajā joslā.</translation>
         </message>
         <message>
             <source>Location</source>
-            <translation type="unfinished" />
+            <translation>Atrašanās vieta</translation>
         </message>
         <message>
             <source>Meeting link</source>
-            <translation type="unfinished" />
+            <translation>Sapulces saite</translation>
         </message>
         <message>
             <source>Paste a link</source>
-            <translation type="unfinished" />
+            <translation>Ielīmējiet saiti</translation>
         </message>
         <message>
             <source>Join</source>
-            <translation type="unfinished" />
+            <translation>Pievienoties</translation>
         </message>
         <message>
             <source>Paste a Teams, Meet or Zoom link. Invites carry it, and a Join button shows on the event and its reminder.</source>
-            <translation type="unfinished" />
+            <translation>Ielīmējiet Teams, Meet vai Zoom saiti. Ielūgumi to satur, un notikumā un tā atgādinājumā tiek rādīta poga Pievienoties.</translation>
         </message>
         <message>
             <source>Category</source>
-            <translation type="unfinished" />
+            <translation>Kategorija</translation>
         </message>
         <message>
             <source>No category</source>
-            <translation type="unfinished" />
+            <translation>Nav kategorijas</translation>
         </message>
         <message>
             <source>Reminder and calendar</source>
-            <translation type="unfinished" />
+            <translation>Atgādinājums un kalendārs</translation>
         </message>
         <message>
             <source>Attachments</source>
-            <translation type="unfinished" />
+            <translation>Pielikumi</translation>
         </message>
         <message>
             <source>Remove</source>
@@ -1916,7 +1916,7 @@
         </message>
         <message>
             <source>Open %1</source>
-            <translation type="unfinished" />
+            <translation>Atvērt: %1</translation>
         </message>
         <message>
             <source>Notes</source>
@@ -2055,19 +2055,19 @@
         </message>
         <message>
             <source>Meeting link</source>
-            <translation type="unfinished" />
+            <translation>Sapulces saite</translation>
         </message>
         <message>
             <source>Join</source>
-            <translation type="unfinished" />
+            <translation>Pievienoties</translation>
         </message>
         <message>
             <source>1 attachment</source>
-            <translation type="unfinished" />
+            <translation>1 pielikums</translation>
         </message>
         <message>
             <source>%1 attachments</source>
-            <translation type="unfinished" />
+            <translation>%1 pielikumi</translation>
         </message>
     </context>
     <context>
@@ -2095,6 +2095,22 @@
         <message>
             <source>Move to top</source>
             <translation>Pārvietot uz pašu augšu</translation>
+        </message>
+        <message>
+            <source>Can't reach %1</source>
+            <translation>Nevar sazināties ar %1</translation>
+        </message>
+        <message>
+            <source>Updated just now</source>
+            <translation>Atjaunināts tikko</translation>
+        </message>
+        <message numerus="yes">
+            <source>Updated %n min ago</source>
+            <translation>
+                <numerusform>Atjaunināts pirms %n min.</numerusform>
+                <numerusform>Atjaunināts pirms %n min.</numerusform>
+                <numerusform>Atjaunināts pirms %n min.</numerusform>
+            </translation>
         </message>
     </context>
     <context>
@@ -2267,19 +2283,19 @@
         </message>
         <message>
             <source>New time proposed: %1</source>
-            <translation type="unfinished" />
+            <translation>Ierosināts jauns laiks: %1</translation>
         </message>
         <message>
             <source>Could we move this to %1?</source>
-            <translation type="unfinished" />
+            <translation>Vai varam to pārcelt uz %1?</translation>
         </message>
         <message>
             <source>New time proposed</source>
-            <translation type="unfinished" />
+            <translation>Ierosināts jauns laiks</translation>
         </message>
         <message>
             <source>Propose new time</source>
-            <translation type="unfinished" />
+            <translation>Ierosināt jaunu laiku</translation>
         </message>
         <message>
             <source>Forward</source>
@@ -2295,7 +2311,7 @@
         </message>
         <message>
             <source>Add a note (optional)</source>
-            <translation type="unfinished" />
+            <translation>Pievienot piezīmi (nav obligāti)</translation>
         </message>
         <message>
             <source>Cancel</source>
@@ -2722,19 +2738,19 @@
         </message>
         <message>
             <source>Sends %1</source>
-            <translation type="unfinished" />
+            <translation>Tiks nosūtīts %1</translation>
         </message>
         <message>
             <source>The folder couldn't be moved. Try again in a moment.</source>
-            <translation type="unfinished" />
+            <translation>Mapi nevarēja pārvietot. Pēc brīža mēģiniet vēlreiz.</translation>
         </message>
         <message>
             <source>Your email provider didn't accept the sign-in for automatic replies.</source>
-            <translation type="unfinished" />
+            <translation>E-pasta pakalpojumu sniedzējs nepieņēma pierakstīšanos automātiskajām atbildēm.</translation>
         </message>
         <message>
             <source>Your email provider didn't save the automatic reply. %1</source>
-            <translation type="unfinished" />
+            <translation>E-pasta pakalpojumu sniedzējs nesaglabāja automātisko atbildi. %1</translation>
         </message>
         <message>
             <source>1 person</source>
@@ -2746,19 +2762,27 @@
         </message>
         <message>
             <source>Mail from %1 now goes to Junk email.</source>
-            <translation type="unfinished" />
+            <translation>Pasts no %1 tagad nonāk mapē Mēstules.</translation>
         </message>
         <message>
             <source>Mail from %1 will never go to Junk email.</source>
-            <translation type="unfinished" />
+            <translation>Pasts no %1 nekad nenonāks mapē Mēstules.</translation>
         </message>
         <message>
             <source>Sweep: %1</source>
-            <translation type="unfinished" />
+            <translation>Tīrīšana: %1</translation>
         </message>
         <message>
             <source>This message isn't on this PC yet, and the server couldn't be reached.</source>
-            <translation type="unfinished" />
+            <translation>Šis ziņojums vēl nav šajā datorā, un serveri nevarēja sasniegt.</translation>
+        </message>
+        <message>
+            <source>Couldn't send. Open it to check the addresses, or delete it.</source>
+            <translation>Nevarēja nosūtīt. Atveriet to, lai pārbaudītu adreses, vai dzēsiet to.</translation>
+        </message>
+        <message>
+            <source>A message in the Outbox couldn't be sent after several tries. Open the Outbox to check it. %1</source>
+            <translation>Ziņojumu izsūtnē pēc vairākiem mēģinājumiem nevarēja nosūtīt. Atveriet izsūtni, lai to pārbaudītu. %1</translation>
         </message>
     </context>
     <context>
@@ -3160,23 +3184,23 @@ Pārvietot kontu uz augšu vai uz leju: Alt+Up, Alt+Down</translation>
         </message>
         <message>
             <source>FW: %1</source>
-            <translation type="unfinished" />
+            <translation>FW: %1</translation>
         </message>
         <message>
             <source>Categorise</source>
-            <translation type="unfinished" />
+            <translation>Kategorizēt</translation>
         </message>
         <message>
             <source>Quick steps</source>
-            <translation type="unfinished" />
+            <translation>Ātrās darbības</translation>
         </message>
         <message>
             <source>Reading pane: on the bottom</source>
-            <translation type="unfinished" />
+            <translation>Lasīšanas rūts: apakšā</translation>
         </message>
         <message>
             <source>Scheduled for %1. It waits in the Outbox until then.</source>
-            <translation type="unfinished" />
+            <translation>Ieplānots uz %1. Līdz tam ziņojums gaida izsūtnē.</translation>
         </message>
         <message>
             <source>(No subject)</source>
@@ -3188,7 +3212,7 @@ Pārvietot kontu uz augšu vai uz leju: Alt+Up, Alt+Down</translation>
         </message>
         <message>
             <source>Subject: %1</source>
-            <translation type="unfinished" />
+            <translation>Tēma: %1</translation>
         </message>
         <message>
             <source>Move to folder</source>
@@ -3200,51 +3224,51 @@ Pārvietot kontu uz augšu vai uz leju: Alt+Up, Alt+Down</translation>
         </message>
         <message>
             <source>Reply and delete</source>
-            <translation type="unfinished" />
+            <translation>Atbildēt un dzēst</translation>
         </message>
         <message>
             <source>Select a message first.</source>
-            <translation type="unfinished" />
+            <translation>Vispirms atlasiet ziņojumu.</translation>
         </message>
         <message>
             <source>%1 moves mail in another account.</source>
-            <translation type="unfinished" />
+            <translation>%1 pārvieto pastu citā kontā.</translation>
         </message>
         <message>
             <source>New quick step</source>
-            <translation type="unfinished" />
+            <translation>Jauna ātrā darbība</translation>
         </message>
         <message>
             <source>Categorise and move…</source>
-            <translation type="unfinished" />
+            <translation>Kategorizēt un pārvietot…</translation>
         </message>
         <message>
             <source>Categorise and move</source>
-            <translation type="unfinished" />
+            <translation>Kategorizēt un pārvietot</translation>
         </message>
         <message>
             <source>Manage quick steps</source>
-            <translation type="unfinished" />
+            <translation>Pārvaldīt ātrās darbības</translation>
         </message>
         <message>
             <source>Sweep…</source>
-            <translation type="unfinished" />
+            <translation>Tīrīt…</translation>
         </message>
         <message>
             <source>Block sender</source>
-            <translation type="unfinished" />
+            <translation>Bloķēt sūtītāju</translation>
         </message>
         <message>
             <source>Never block sender</source>
-            <translation type="unfinished" />
+            <translation>Nekad nebloķēt sūtītāju</translation>
         </message>
         <message>
             <source>View message source</source>
-            <translation type="unfinished" />
+            <translation>Skatīt ziņojuma avotu</translation>
         </message>
         <message>
             <source>Choose a date</source>
-            <translation type="unfinished" />
+            <translation>Izvēlieties datumu</translation>
         </message>
         <message>
             <source>Today</source>
@@ -3256,11 +3280,11 @@ Pārvietot kontu uz augšu vai uz leju: Alt+Up, Alt+Down</translation>
         </message>
         <message>
             <source>No date</source>
-            <translation type="unfinished" />
+            <translation>Nav datuma</translation>
         </message>
         <message>
             <source>Custom…</source>
-            <translation type="unfinished" />
+            <translation>Pielāgots…</translation>
         </message>
         <message>
             <source>Mark complete</source>
@@ -3272,43 +3296,43 @@ Pārvietot kontu uz augšu vai uz leju: Alt+Up, Alt+Down</translation>
         </message>
         <message>
             <source>Top level</source>
-            <translation type="unfinished" />
+            <translation>Augstākais līmenis</translation>
         </message>
         <message>
             <source>Remove from Favourites</source>
-            <translation type="unfinished" />
+            <translation>Noņemt no izlases</translation>
         </message>
         <message>
             <source>Add to Favourites</source>
-            <translation type="unfinished" />
+            <translation>Pievienot izlasei</translation>
         </message>
         <message>
             <source>New subfolder</source>
-            <translation type="unfinished" />
+            <translation>Jauna apakšmape</translation>
         </message>
         <message>
             <source>Move</source>
-            <translation type="unfinished" />
+            <translation>Pārvietot</translation>
         </message>
         <message>
             <source>It had already gone.</source>
-            <translation type="unfinished" />
+            <translation>Tas jau bija pazudis.</translation>
         </message>
         <message>
             <source>Sending stopped. The message is in Drafts.</source>
-            <translation type="unfinished" />
+            <translation>Sūtīšana apturēta. Ziņojums ir mapē Melnraksti.</translation>
         </message>
         <message>
             <source>Hide the folder pane</source>
-            <translation type="unfinished" />
+            <translation>Paslēpt mapju rūti</translation>
         </message>
         <message>
             <source>Show the folder pane</source>
-            <translation type="unfinished" />
+            <translation>Rādīt mapju rūti</translation>
         </message>
         <message>
             <source>More</source>
-            <translation type="unfinished">Vairāk</translation>
+            <translation>Vairāk</translation>
         </message>
     </context>
     <context>
@@ -3363,7 +3387,7 @@ Pārvietot kontu uz augšu vai uz leju: Alt+Up, Alt+Down</translation>
         </message>
         <message>
             <source>Current folder</source>
-            <translation type="unfinished" />
+            <translation>Pašreizējā mape</translation>
         </message>
         <message>
             <source>Inbox</source>
@@ -3375,27 +3399,27 @@ Pārvietot kontu uz augšu vai uz leju: Alt+Up, Alt+Down</translation>
         </message>
         <message>
             <source>All folders</source>
-            <translation type="unfinished" />
+            <translation>Visas mapes</translation>
         </message>
         <message>
             <source>Date: this week</source>
-            <translation type="unfinished" />
+            <translation>Datums: šonedēļ</translation>
         </message>
         <message>
             <source>Date: this month</source>
-            <translation type="unfinished" />
+            <translation>Datums: šomēnes</translation>
         </message>
         <message>
             <source>Date: this year</source>
-            <translation type="unfinished" />
+            <translation>Datums: šogad</translation>
         </message>
         <message>
             <source>Date: %1 to %2</source>
-            <translation type="unfinished" />
+            <translation>Datums: no %1 līdz %2</translation>
         </message>
         <message>
             <source>Date</source>
-            <translation type="unfinished" />
+            <translation>Datums</translation>
         </message>
         <message>
             <source>Sort</source>
@@ -3403,7 +3427,7 @@ Pārvietot kontu uz augšu vai uz leju: Alt+Up, Alt+Down</translation>
         </message>
         <message>
             <source>Search in</source>
-            <translation type="unfinished" />
+            <translation>Meklēt šeit</translation>
         </message>
         <message>
             <source>From: %1</source>
@@ -3415,35 +3439,35 @@ Pārvietot kontu uz augšu vai uz leju: Alt+Up, Alt+Down</translation>
         </message>
         <message>
             <source>Anyone</source>
-            <translation type="unfinished" />
+            <translation>Jebkurš</translation>
         </message>
         <message>
             <source>Folder: %1</source>
-            <translation type="unfinished" />
+            <translation>Mape: %1</translation>
         </message>
         <message>
             <source>Folder: all</source>
-            <translation type="unfinished" />
+            <translation>Mape: visas</translation>
         </message>
         <message>
             <source>1 result, searching subjects and message text</source>
-            <translation type="unfinished" />
+            <translation>1 rezultāts, meklēšana tēmās un ziņojumu tekstā</translation>
         </message>
         <message>
             <source>%1 results, searching subjects and message text</source>
-            <translation type="unfinished" />
+            <translation>%1 rezultāti, meklēšana tēmās un ziņojumu tekstā</translation>
         </message>
         <message>
             <source>Include Deleted items and Junk</source>
-            <translation type="unfinished" />
+            <translation>Iekļaut dzēstos vienumus un mēstules</translation>
         </message>
         <message>
             <source>Also search the server</source>
-            <translation type="unfinished" />
+            <translation>Meklēt arī serverī</translation>
         </message>
         <message>
             <source>Any time</source>
-            <translation type="unfinished" />
+            <translation>Jebkurā laikā</translation>
         </message>
         <message>
             <source>This week</source>
@@ -3451,19 +3475,19 @@ Pārvietot kontu uz augšu vai uz leju: Alt+Up, Alt+Down</translation>
         </message>
         <message>
             <source>This month</source>
-            <translation type="unfinished" />
+            <translation>Šomēnes</translation>
         </message>
         <message>
             <source>This year</source>
-            <translation type="unfinished" />
+            <translation>Šogad</translation>
         </message>
         <message>
             <source>Custom…</source>
-            <translation type="unfinished" />
+            <translation>Pielāgots…</translation>
         </message>
         <message>
             <source>Choose dates</source>
-            <translation type="unfinished" />
+            <translation>Izvēlieties datumus</translation>
         </message>
         <message>
             <source>%1 to %2</source>
@@ -3475,15 +3499,15 @@ Pārvietot kontu uz augšu vai uz leju: Alt+Up, Alt+Down</translation>
         </message>
         <message>
             <source>Search</source>
-            <translation type="unfinished" />
+            <translation>Meklēt</translation>
         </message>
         <message>
             <source>Category</source>
-            <translation type="unfinished" />
+            <translation>Kategorija</translation>
         </message>
         <message>
             <source>Sort by</source>
-            <translation type="unfinished" />
+            <translation>Kārtot pēc</translation>
         </message>
         <message>
             <source>Subject</source>
@@ -3491,23 +3515,43 @@ Pārvietot kontu uz augšu vai uz leju: Alt+Up, Alt+Down</translation>
         </message>
         <message>
             <source>Size</source>
-            <translation type="unfinished" />
+            <translation>Lielums</translation>
         </message>
         <message>
             <source>Flagged first</source>
-            <translation type="unfinished" />
+            <translation>Vispirms atzīmētie</translation>
         </message>
         <message>
             <source>Unread first</source>
-            <translation type="unfinished" />
+            <translation>Vispirms nelasītie</translation>
         </message>
         <message>
             <source>Newest on top</source>
-            <translation type="unfinished" />
+            <translation>Jaunākie augšā</translation>
         </message>
         <message>
             <source>Oldest on top</source>
-            <translation type="unfinished" />
+            <translation>Vecākie augšā</translation>
+        </message>
+        <message>
+            <source>Delete for good?</source>
+            <translation>Dzēst neatgriezeniski?</translation>
+        </message>
+        <message>
+            <source>The selected messages are deleted for good, from your email provider too, and can't be put back.</source>
+            <translation>Atlasītie ziņojumi tiek dzēsti neatgriezeniski, arī pie e-pasta pakalpojumu sniedzēja, un tos nevar atjaunot.</translation>
+        </message>
+        <message>
+            <source>Delete</source>
+            <translation>Dzēst</translation>
+        </message>
+        <message numerus="yes">
+            <source>Move %n messages</source>
+            <translation>
+                <numerusform>Pārvietot %n ziņojumus</numerusform>
+                <numerusform>Pārvietot %n ziņojumu</numerusform>
+                <numerusform>Pārvietot %n ziņojumus</numerusform>
+            </translation>
         </message>
     </context>
     <context>
@@ -3550,15 +3594,15 @@ Pārvietot kontu uz augšu vai uz leju: Alt+Up, Alt+Down</translation>
         </message>
         <message>
             <source>To do</source>
-            <translation type="unfinished" />
+            <translation>Jāizdara</translation>
         </message>
         <message>
             <source>Family</source>
-            <translation type="unfinished" />
+            <translation>Ģimene</translation>
         </message>
         <message>
             <source>Bills</source>
-            <translation type="unfinished" />
+            <translation>Rēķini</translation>
         </message>
         <message>
             <source>Flagged</source>
@@ -3642,7 +3686,7 @@ Tēma: %4</translation>
         </message>
         <message>
             <source>Read: %1</source>
-            <translation type="unfinished" />
+            <translation>Izlasīts: %1</translation>
         </message>
         <message>
             <source>Your message
@@ -3652,7 +3696,13 @@ Subject: %2
 Sent: %3
 
 was read on %4.</source>
-            <translation type="unfinished" />
+            <translation>Jūsu ziņojums
+
+Kam: %1
+Tēma: %2
+Nosūtīts: %3
+
+tika izlasīts %4.</translation>
         </message>
     </context>
     <context>
@@ -3788,6 +3838,14 @@ was read on %4.</source>
             <source>Send</source>
             <translation>Sūtīt</translation>
         </message>
+        <message numerus="yes">
+            <source>%n new messages</source>
+            <translation>
+                <numerusform>%n jaunu ziņojumu</numerusform>
+                <numerusform>%n jauns ziņojums</numerusform>
+                <numerusform>%n jauni ziņojumi</numerusform>
+            </translation>
+        </message>
     </context>
     <context>
         <name>OptionCard</name>
@@ -3868,11 +3926,11 @@ was read on %4.</source>
         </message>
         <message>
             <source>The contacts weren't linked. %1</source>
-            <translation type="unfinished" />
+            <translation>Kontaktpersonas netika saistītas. %1</translation>
         </message>
         <message>
             <source>Linked</source>
-            <translation type="unfinished" />
+            <translation>Saistīts</translation>
         </message>
     </context>
     <context>
@@ -4179,19 +4237,19 @@ was read on %4.</source>
         </message>
         <message>
             <source>Email group</source>
-            <translation type="unfinished" />
+            <translation>E-pasta grupa</translation>
         </message>
         <message>
             <source>Link contacts</source>
-            <translation type="unfinished" />
+            <translation>Saistīt kontaktpersonas</translation>
         </message>
         <message>
             <source>These look like %1 too. Linking makes them one contact and keeps every address, number and note.</source>
-            <translation type="unfinished" />
+            <translation>Šķiet, ka tās ir arī %1. Saistot tās kļūst par vienu kontaktpersonu, un tiek saglabātas visas adreses, numuri un piezīmes.</translation>
         </message>
         <message>
             <source>No other contacts share this name or an address with %1.</source>
-            <translation type="unfinished" />
+            <translation>Nav citu kontaktpersonu ar šādu vārdu vai adresi, kas sakristu ar %1.</translation>
         </message>
         <message>
             <source>Close</source>
@@ -4254,15 +4312,15 @@ was read on %4.</source>
         </message>
         <message>
             <source>To do</source>
-            <translation type="unfinished" />
+            <translation>Jāizdara</translation>
         </message>
         <message>
             <source>Family</source>
-            <translation type="unfinished" />
+            <translation>Ģimene</translation>
         </message>
         <message>
             <source>Bills</source>
-            <translation type="unfinished" />
+            <translation>Rēķini</translation>
         </message>
     </context>
     <context>
@@ -4273,7 +4331,7 @@ was read on %4.</source>
         </message>
         <message>
             <source>Categorise</source>
-            <translation type="unfinished" />
+            <translation>Kategorizēt</translation>
         </message>
         <message>
             <source>Mark as read</source>
@@ -4297,7 +4355,7 @@ was read on %4.</source>
         </message>
         <message>
             <source>Move to Junk email</source>
-            <translation type="unfinished" />
+            <translation>Pārvietot uz mapi Mēstules</translation>
         </message>
         <message>
             <source>Delete</source>
@@ -4317,11 +4375,11 @@ was read on %4.</source>
         </message>
         <message>
             <source>Edit quick step</source>
-            <translation type="unfinished" />
+            <translation>Rediģēt ātro darbību</translation>
         </message>
         <message>
             <source>New quick step</source>
-            <translation type="unfinished" />
+            <translation>Jauna ātrā darbība</translation>
         </message>
         <message>
             <source>Name</source>
@@ -4329,7 +4387,7 @@ was read on %4.</source>
         </message>
         <message>
             <source>Done, To manager, Team email</source>
-            <translation type="unfinished" />
+            <translation>Gatavs, Vadītājam, Komandas e-pasts</translation>
         </message>
         <message>
             <source>Account</source>
@@ -4337,11 +4395,11 @@ was read on %4.</source>
         </message>
         <message>
             <source>Actions, in order</source>
-            <translation type="unfinished" />
+            <translation>Darbības secībā</translation>
         </message>
         <message>
             <source>Action %1</source>
-            <translation type="unfinished" />
+            <translation>Darbība %1</translation>
         </message>
         <message>
             <source>Folder</source>
@@ -4349,7 +4407,7 @@ was read on %4.</source>
         </message>
         <message>
             <source>Category</source>
-            <translation type="unfinished" />
+            <translation>Kategorija</translation>
         </message>
         <message>
             <source>Remove</source>
@@ -4372,7 +4430,7 @@ was read on %4.</source>
         <name>QuickStepsDialog</name>
         <message>
             <source>Move</source>
-            <translation type="unfinished" />
+            <translation>Pārvietot</translation>
         </message>
         <message>
             <source>Mark as read</source>
@@ -4416,19 +4474,19 @@ was read on %4.</source>
         </message>
         <message>
             <source>Move to %1</source>
-            <translation type="unfinished" />
+            <translation>Pārvietot uz: %1</translation>
         </message>
         <message>
             <source>Move, asking where</source>
-            <translation type="unfinished" />
+            <translation>Pārvietot, jautājot, uz kurieni</translation>
         </message>
         <message>
             <source>Manage quick steps</source>
-            <translation type="unfinished" />
+            <translation>Pārvaldīt ātrās darbības</translation>
         </message>
         <message>
             <source>No quick steps. A quick step runs several actions on the selected messages in one click.</source>
-            <translation type="unfinished" />
+            <translation>Nav ātro darbību. Ātrā darbība ar vienu klikšķi veic vairākas darbības ar atlasītajiem ziņojumiem.</translation>
         </message>
         <message>
             <source>Move up</source>
@@ -4440,15 +4498,15 @@ was read on %4.</source>
         </message>
         <message>
             <source>Edit %1</source>
-            <translation type="unfinished" />
+            <translation>Rediģēt: %1</translation>
         </message>
         <message>
             <source>Delete %1</source>
-            <translation type="unfinished" />
+            <translation>Dzēst: %1</translation>
         </message>
         <message>
             <source>New quick step</source>
-            <translation type="unfinished" />
+            <translation>Jauna ātrā darbība</translation>
         </message>
         <message>
             <source>Done</source>
@@ -4555,15 +4613,15 @@ was read on %4.</source>
         </message>
         <message>
             <source>%1 asked for a read receipt. Do you want to send one?</source>
-            <translation type="unfinished" />
+            <translation>%1 pieprasīja lasīšanas apliecinājumu. Vai vēlaties to nosūtīt?</translation>
         </message>
         <message>
             <source>Send receipt</source>
-            <translation type="unfinished" />
+            <translation>Nosūtīt apliecinājumu</translation>
         </message>
         <message>
             <source>Don't send</source>
-            <translation type="unfinished" />
+            <translation>Nesūtīt</translation>
         </message>
         <message>
             <source>This message hasn't been sent.</source>
@@ -4575,14 +4633,50 @@ was read on %4.</source>
         </message>
         <message>
             <source>Back to the list</source>
-            <translation type="unfinished" />
+            <translation>Atpakaļ uz sarakstu</translation>
+        </message>
+        <message>
+            <source>Try again</source>
+            <translation>Mēģināt vēlreiz</translation>
+        </message>
+        <message>
+            <source>Unsubscribed</source>
+            <translation>Abonements atcelts</translation>
+        </message>
+        <message>
+            <source>Unsubscribe</source>
+            <translation>Atcelt abonementu</translation>
+        </message>
+        <message>
+            <source>Switch background</source>
+            <translation>Pārslēgt fonu</translation>
+        </message>
+        <message>
+            <source>Stop always showing pictures from %1</source>
+            <translation>Pārtraukt vienmēr rādīt attēlus no %1</translation>
+        </message>
+        <message>
+            <source>Always show pictures from %1</source>
+            <translation>Vienmēr rādīt attēlus no %1</translation>
+        </message>
+        <message>
+            <source>Unsubscribe from %1?</source>
+            <translation>Vai atcelt abonementu uz %1?</translation>
+        </message>
+        <message>
+            <source>Mail will ask the sender to take you off this mailing list.</source>
+            <translation>Pasts lūgs sūtītājam izņemt jūs no šī adresātu saraksta.</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Atcelt</translation>
         </message>
     </context>
     <context>
         <name>RecipientField</name>
         <message>
             <source>Suggested people</source>
-            <translation type="unfinished" />
+            <translation>Ieteiktie cilvēki</translation>
         </message>
     </context>
     <context>
@@ -4633,7 +4727,7 @@ was read on %4.</source>
         </message>
         <message>
             <source>Join</source>
-            <translation type="unfinished" />
+            <translation>Pievienoties</translation>
         </message>
     </context>
     <context>
@@ -4795,43 +4889,43 @@ was read on %4.</source>
         </message>
         <message>
             <source>Message text</source>
-            <translation type="unfinished" />
+            <translation>Ziņojuma teksts</translation>
         </message>
         <message>
             <source>Size larger than</source>
-            <translation type="unfinished" />
+            <translation>Lielums lielāks par</translation>
         </message>
         <message>
             <source>Size smaller than</source>
-            <translation type="unfinished" />
+            <translation>Lielums mazāks par</translation>
         </message>
         <message>
             <source>Received after</source>
-            <translation type="unfinished" />
+            <translation>Saņemts pēc</translation>
         </message>
         <message>
             <source>Received before</source>
-            <translation type="unfinished" />
+            <translation>Saņemts pirms</translation>
         </message>
         <message>
             <source>Move to Junk email</source>
-            <translation type="unfinished" />
+            <translation>Pārvietot uz mapi Mēstules</translation>
         </message>
         <message>
             <source>Size in KB</source>
-            <translation type="unfinished" />
+            <translation>Lielums KB</translation>
         </message>
         <message>
             <source>KB</source>
-            <translation type="unfinished" />
+            <translation>KB</translation>
         </message>
         <message>
             <source>Date</source>
-            <translation type="unfinished" />
+            <translation>Datums</translation>
         </message>
         <message>
             <source>Words in the message</source>
-            <translation type="unfinished" />
+            <translation>Vārdi ziņojumā</translation>
         </message>
     </context>
     <context>
@@ -4842,14 +4936,14 @@ was read on %4.</source>
         </message>
         <message>
             <source>Schedule send</source>
-            <translation type="unfinished" />
+            <translation>Ieplānot sūtīšanu</translation>
         </message>
     </context>
     <context>
         <name>SendingBar</name>
         <message>
             <source>Sending to %1</source>
-            <translation type="unfinished" />
+            <translation>Sūta uz %1</translation>
         </message>
         <message>
             <source>Sending</source>
@@ -5036,39 +5130,39 @@ was read on %4.</source>
         </message>
         <message>
             <source>3 days</source>
-            <translation type="unfinished" />
+            <translation>3 dienas</translation>
         </message>
         <message>
             <source>1 week</source>
-            <translation type="unfinished" />
+            <translation>1 nedēļa</translation>
         </message>
         <message>
             <source>2 weeks</source>
-            <translation type="unfinished" />
+            <translation>2 nedēļas</translation>
         </message>
         <message>
             <source>1 month</source>
-            <translation type="unfinished" />
+            <translation>1 mēnesis</translation>
         </message>
         <message>
             <source>3 months</source>
-            <translation type="unfinished" />
+            <translation>3 mēneši</translation>
         </message>
         <message>
             <source>6 months</source>
-            <translation type="unfinished" />
+            <translation>6 mēneši</translation>
         </message>
         <message>
             <source>1 year</source>
-            <translation type="unfinished" />
+            <translation>1 gads</translation>
         </message>
         <message>
             <source>2 years</source>
-            <translation type="unfinished" />
+            <translation>2 gadi</translation>
         </message>
         <message>
             <source>5 years</source>
-            <translation type="unfinished" />
+            <translation>5 gadi</translation>
         </message>
         <message>
             <source>All</source>
@@ -5076,15 +5170,15 @@ was read on %4.</source>
         </message>
         <message>
             <source>Keep mail on this PC from the past</source>
-            <translation type="unfinished" />
+            <translation>Glabāt pastu šajā datorā par pēdējo periodu</translation>
         </message>
         <message>
             <source>Extra From addresses</source>
-            <translation type="unfinished" />
+            <translation>Papildu adreses laukam No</translation>
         </message>
         <message>
             <source>Separate addresses with commas</source>
-            <translation type="unfinished" />
+            <translation>Atdaliet adreses ar komatiem</translation>
         </message>
     </context>
     <context>
@@ -5095,7 +5189,7 @@ was read on %4.</source>
         </message>
         <message>
             <source>name@example.com or @example.com</source>
-            <translation type="unfinished" />
+            <translation>vards@piemers.lv vai @piemers.lv</translation>
         </message>
         <message>
             <source>Cancel</source>
@@ -5103,31 +5197,31 @@ was read on %4.</source>
         </message>
         <message>
             <source>whole domain</source>
-            <translation type="unfinished" />
+            <translation>viss domēns</translation>
         </message>
         <message>
             <source>Remove %1</source>
-            <translation type="unfinished" />
+            <translation>Noņemt: %1</translation>
         </message>
         <message>
             <source>Blocked senders and domains</source>
-            <translation type="unfinished" />
+            <translation>Bloķētie sūtītāji un domēni</translation>
         </message>
         <message>
             <source>No one is blocked. Right-click a message and choose Block sender to add its sender here.</source>
-            <translation type="unfinished" />
+            <translation>Neviens nav bloķēts. Ar peles labo pogu noklikšķiniet uz ziņojuma un izvēlieties Bloķēt sūtītāju, lai pievienotu tā sūtītāju šeit.</translation>
         </message>
         <message>
             <source>Safe senders and domains</source>
-            <translation type="unfinished" />
+            <translation>Drošie sūtītāji un domēni</translation>
         </message>
         <message>
             <source>No safe senders yet. Mail from people you add here is never moved to Junk email.</source>
-            <translation type="unfinished" />
+            <translation>Drošo sūtītāju vēl nav. Pasts no šeit pievienotajiem cilvēkiem nekad netiek pārvietots uz mapi Mēstules.</translation>
         </message>
         <message>
             <source>Mail from a blocked sender goes straight to Junk email. Mail from a safe sender is never moved there.</source>
-            <translation type="unfinished" />
+            <translation>Pasts no bloķēta sūtītāja uzreiz nonāk mapē Mēstules. Pasts no droša sūtītāja tur nekad netiek pārvietots.</translation>
         </message>
     </context>
     <context>
@@ -5374,31 +5468,31 @@ was read on %4.</source>
         </message>
         <message>
             <source>spam block blocked safe senders domain</source>
-            <translation type="unfinished" />
+            <translation>mēstules bloķēt bloķētie drošie sūtītāji domēns</translation>
         </message>
         <message>
             <source>Layout</source>
-            <translation type="unfinished" />
+            <translation>Izkārtojums</translation>
         </message>
         <message>
             <source>reading pane layout conversations density preview text size quick actions bottom undo send theme dark light appearance</source>
-            <translation type="unfinished" />
+            <translation>lasīšanas rūts izkārtojums sarunas blīvums priekšskatījuma teksta izmērs ātrās darbības apakšā atsaukt sūtīšanu motīvs tumšs gaišs izskats</translation>
         </message>
         <message>
             <source>Senders whose mail always or never goes to Junk email</source>
-            <translation type="unfinished" />
+            <translation>Sūtītāji, kuru pasts vienmēr vai nekad nenonāk mapē Mēstules</translation>
         </message>
         <message>
             <source>Hide opens messages in the whole window</source>
-            <translation type="unfinished" />
+            <translation>Paslēpt atver ziņojumus visā logā</translation>
         </message>
         <message>
             <source>Show on the right</source>
-            <translation type="unfinished" />
+            <translation>Rādīt labajā pusē</translation>
         </message>
         <message>
             <source>Show on the bottom</source>
-            <translation type="unfinished" />
+            <translation>Rādīt apakšā</translation>
         </message>
         <message>
             <source>Hide</source>
@@ -5406,55 +5500,55 @@ was read on %4.</source>
         </message>
         <message>
             <source>Density</source>
-            <translation type="unfinished" />
+            <translation>Blīvums</translation>
         </message>
         <message>
             <source>Roomy</source>
-            <translation type="unfinished" />
+            <translation>Brīvs</translation>
         </message>
         <message>
             <source>Cosy</source>
-            <translation type="unfinished" />
+            <translation>Mājīgs</translation>
         </message>
         <message>
             <source>Compact</source>
-            <translation type="unfinished" />
+            <translation>Kompakts</translation>
         </message>
         <message>
             <source>Text size</source>
-            <translation type="unfinished" />
+            <translation>Teksta izmērs</translation>
         </message>
         <message>
             <source>For the list and for messages you read.</source>
-            <translation type="unfinished" />
+            <translation>Sarakstam un ziņojumiem, ko lasāt.</translation>
         </message>
         <message>
             <source>%1%</source>
-            <translation type="unfinished" />
+            <translation>%1%</translation>
         </message>
         <message>
             <source>Undo send</source>
-            <translation type="unfinished" />
+            <translation>Atsaukt sūtīšanu</translation>
         </message>
         <message>
             <source>How long you can cancel a message after pressing Send.</source>
-            <translation type="unfinished" />
+            <translation>Cik ilgi varat atcelt ziņojumu pēc pogas Sūtīt nospiešanas.</translation>
         </message>
         <message>
             <source>5 seconds</source>
-            <translation type="unfinished" />
+            <translation>5 sekundes</translation>
         </message>
         <message>
             <source>10 seconds</source>
-            <translation type="unfinished" />
+            <translation>10 sekundes</translation>
         </message>
         <message>
             <source>Quick actions</source>
-            <translation type="unfinished" />
+            <translation>Ātrās darbības</translation>
         </message>
         <message>
             <source>Shown when you point at a message. Up to four.</source>
-            <translation type="unfinished" />
+            <translation>Tiek rādītas, kad norādāt uz ziņojumu. Līdz četrām.</translation>
         </message>
         <message>
             <source>Archive</source>
@@ -5470,7 +5564,7 @@ was read on %4.</source>
         </message>
         <message>
             <source>Read</source>
-            <translation type="unfinished" />
+            <translation>Lasīts</translation>
         </message>
         <message>
             <source>Pin</source>
@@ -5482,63 +5576,63 @@ was read on %4.</source>
         </message>
         <message>
             <source>Theme</source>
-            <translation type="unfinished" />
+            <translation>Motīvs</translation>
         </message>
         <message>
             <source>Mail can stay light or dark whatever Wild OS uses.</source>
-            <translation type="unfinished" />
+            <translation>Pasts var palikt gaišs vai tumšs neatkarīgi no Wild OS izvēlētā.</translation>
         </message>
         <message>
             <source>Follow Wild OS</source>
-            <translation type="unfinished" />
+            <translation>Atbilstoši Wild OS</translation>
         </message>
         <message>
             <source>Light</source>
-            <translation type="unfinished" />
+            <translation>Gaišs</translation>
         </message>
         <message>
             <source>Dark</source>
-            <translation type="unfinished" />
+            <translation>Tumšs</translation>
         </message>
         <message>
             <source>When a message you open counts as read.</source>
-            <translation type="unfinished" />
+            <translation>Kad atvērts ziņojums tiek uzskatīts par izlasītu.</translation>
         </message>
         <message>
             <source>As soon as I open it</source>
-            <translation type="unfinished" />
+            <translation>Tiklīdz to atveru</translation>
         </message>
         <message>
             <source>After 2 seconds</source>
-            <translation type="unfinished" />
+            <translation>Pēc 2 sekundēm</translation>
         </message>
         <message>
             <source>After 5 seconds</source>
-            <translation type="unfinished" />
+            <translation>Pēc 5 sekundēm</translation>
         </message>
         <message>
             <source>When I move to another message</source>
-            <translation type="unfinished" />
+            <translation>Kad pārejiet uz citu ziņojumu</translation>
         </message>
         <message>
             <source>Never, I'll mark them myself</source>
-            <translation type="unfinished" />
+            <translation>Nekad, atzīmēšu paši</translation>
         </message>
         <message>
             <source>What opens once a message leaves the list.</source>
-            <translation type="unfinished" />
+            <translation>Kas tiek atvērts, kad ziņojums pazūd no saraksta.</translation>
         </message>
         <message>
             <source>The next message</source>
-            <translation type="unfinished" />
+            <translation>Nākamais ziņojums</translation>
         </message>
         <message>
             <source>The previous message</source>
-            <translation type="unfinished" />
+            <translation>Iepriekšējais ziņojums</translation>
         </message>
         <message>
             <source>Back to the list</source>
-            <translation type="unfinished" />
+            <translation>Atpakaļ uz sarakstu</translation>
         </message>
     </context>
     <context>
@@ -5671,7 +5765,7 @@ was read on %4.</source>
         </message>
         <message>
             <source>Your email provider sends these from its own servers, so they go out when this PC is off.</source>
-            <translation type="unfinished" />
+            <translation>E-pasta pakalpojumu sniedzējs tās sūta no saviem serveriem, tāpēc tās tiek nosūtītas arī tad, kad šis dators ir izslēgts.</translation>
         </message>
     </context>
     <context>
@@ -5786,35 +5880,35 @@ was read on %4.</source>
         </message>
         <message>
             <source>Message text has</source>
-            <translation type="unfinished" />
+            <translation>Ziņojuma tekstā ir</translation>
         </message>
         <message>
             <source>Larger than %1 KB</source>
-            <translation type="unfinished" />
+            <translation>Lielāks par %1 KB</translation>
         </message>
         <message>
             <source>Smaller than %1 KB</source>
-            <translation type="unfinished" />
+            <translation>Mazāks par %1 KB</translation>
         </message>
         <message>
             <source>Received after %1</source>
-            <translation type="unfinished" />
+            <translation>Saņemts pēc %1</translation>
         </message>
         <message>
             <source>Received before %1</source>
-            <translation type="unfinished" />
+            <translation>Saņemts pirms %1</translation>
         </message>
         <message>
             <source>Move to Junk email</source>
-            <translation type="unfinished" />
+            <translation>Pārvietot uz mapi Mēstules</translation>
         </message>
         <message>
             <source>, keeping the latest</source>
-            <translation type="unfinished" />
+            <translation>, paturot jaunāko</translation>
         </message>
         <message>
             <source>, once older than %1 days</source>
-            <translation type="unfinished" />
+            <translation>, kad vecāks par %1 dienām</translation>
         </message>
     </context>
     <context>
@@ -6171,23 +6265,23 @@ was read on %4.</source>
         <name>SourceDialog</name>
         <message>
             <source>Message source</source>
-            <translation type="unfinished" />
+            <translation>Ziņojuma avots</translation>
         </message>
         <message>
             <source>Save message source</source>
-            <translation type="unfinished" />
+            <translation>Saglabāt ziņojuma avotu</translation>
         </message>
         <message>
             <source>Email messages (*.eml)</source>
-            <translation type="unfinished" />
+            <translation>E-pasta ziņojumi (*.eml)</translation>
         </message>
         <message>
             <source>Text files (*.txt)</source>
-            <translation type="unfinished" />
+            <translation>Teksta faili (*.txt)</translation>
         </message>
         <message>
             <source>The file couldn't be saved there. Try another folder.</source>
-            <translation type="unfinished" />
+            <translation>Failu tur nevarēja saglabāt. Mēģiniet citu mapi.</translation>
         </message>
         <message>
             <source>Copy</source>
@@ -6195,7 +6289,7 @@ was read on %4.</source>
         </message>
         <message>
             <source>Save as…</source>
-            <translation type="unfinished" />
+            <translation>Saglabāt kā…</translation>
         </message>
         <message>
             <source>Close</source>
@@ -6241,27 +6335,27 @@ was read on %4.</source>
         </message>
         <message>
             <source>Messages from %1</source>
-            <translation type="unfinished" />
+            <translation>Ziņojumi no %1</translation>
         </message>
         <message>
             <source>Sweep</source>
-            <translation type="unfinished" />
+            <translation>Tīrīt</translation>
         </message>
         <message>
             <source>Move all messages from the %1 folder</source>
-            <translation type="unfinished" />
+            <translation>Pārvietot visus ziņojumus no mapes %1</translation>
         </message>
         <message>
             <source>Move all messages from the %1 folder and any future messages</source>
-            <translation type="unfinished" />
+            <translation>Pārvietot visus ziņojumus no mapes %1 un visus turpmākos ziņojumus</translation>
         </message>
         <message>
             <source>Always keep the latest message and move the rest</source>
-            <translation type="unfinished" />
+            <translation>Vienmēr paturēt jaunāko ziņojumu un pārvietot pārējos</translation>
         </message>
         <message>
             <source>Always move messages older than 10 days</source>
-            <translation type="unfinished" />
+            <translation>Vienmēr pārvietot ziņojumus, kas vecāki par 10 dienām</translation>
         </message>
         <message>
             <source>Move to</source>
@@ -6273,7 +6367,7 @@ was read on %4.</source>
         </message>
         <message>
             <source>OK</source>
-            <translation type="unfinished" />
+            <translation>Labi</translation>
         </message>
     </context>
     <context>

@@ -155,6 +155,26 @@
             <source>Notes couldn't add that picture.</source>
             <translation>గమనికలు ఆ చిత్రాన్ని జోడించలేకపోయింది.</translation>
         </message>
+        <message>
+            <source>Undo (Ctrl+Z)</source>
+            <translation>చర్యరద్దు (Ctrl+Z)</translation>
+        </message>
+        <message>
+            <source>Redo (Ctrl+Y)</source>
+            <translation>మళ్లీ చేయి (Ctrl+Y)</translation>
+        </message>
+        <message>
+            <source>Strikethrough (Ctrl+-)</source>
+            <translation>కొట్టివేత (Ctrl+-)</translation>
+        </message>
+        <message>
+            <source>Highlight (Ctrl+Alt+H)</source>
+            <translation>హైలైట్ (Ctrl+Alt+H)</translation>
+        </message>
+        <message>
+            <source>Numbered list</source>
+            <translation>సంఖ్యల జాబితా</translation>
+        </message>
     </context>
     <context>
         <name>Main</name>
@@ -386,6 +406,14 @@
         <message>
             <source>No notes here yet.</source>
             <translation>ఇక్కడ ఇంకా నోట్‌లు లేవు.</translation>
+        </message>
+        <message>
+            <source>Hide navigation</source>
+            <translation>నావిగేషన్‌ను దాచు</translation>
+        </message>
+        <message>
+            <source>Show navigation</source>
+            <translation>నావిగేషన్‌ను చూపించు</translation>
         </message>
     </context>
     <context>

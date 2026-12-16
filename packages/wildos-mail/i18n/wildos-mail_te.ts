@@ -427,19 +427,19 @@
         </message>
         <message>
             <source>Meeting link</source>
-            <translation type="unfinished" />
+            <translation>సమావేశ లింక్</translation>
         </message>
         <message>
             <source>Join</source>
-            <translation type="unfinished" />
+            <translation>చేరండి</translation>
         </message>
         <message>
             <source>Nothing coming up</source>
-            <translation type="unfinished" />
+            <translation>ఏమీ రాబోవడం లేదు</translation>
         </message>
         <message>
             <source>Events in the next %1 days show here.</source>
-            <translation type="unfinished" />
+            <translation>రాబోయే %1 రోజులలోని ఈవెంట్‌లు ఇక్కడ కనిపిస్తాయి.</translation>
         </message>
     </context>
     <context>
@@ -625,11 +625,11 @@
         </message>
         <message>
             <source>Join the meeting: %1</source>
-            <translation type="unfinished" />
+            <translation>సమావేశంలో చేరండి: %1</translation>
         </message>
         <message>
             <source>Continues</source>
-            <translation type="unfinished" />
+            <translation>కొనసాగుతుంది</translation>
         </message>
         <message>
             <source>Today</source>
@@ -641,7 +641,7 @@
         </message>
         <message>
             <source>Nothing on the calendar.</source>
-            <translation type="unfinished" />
+            <translation>క్యాలెండర్‌లో ఏమీ లేదు.</translation>
         </message>
         <message>
             <source>Print</source>
@@ -649,11 +649,11 @@
         </message>
         <message>
             <source>%1 (UTC%2%3:%4)</source>
-            <translation type="unfinished" />
+            <translation>%1 (UTC%2%3:%4)</translation>
         </message>
         <message>
             <source>This invitation doesn't say who sent it, so a new time can't be proposed.</source>
-            <translation type="unfinished" />
+            <translation>ఈ ఆహ్వానం ఎవరు పంపారో చెప్పడం లేదు, కాబట్టి కొత్త సమయాన్ని ప్రతిపాదించలేము.</translation>
         </message>
         <message>
             <source>Invitation</source>
@@ -918,15 +918,15 @@
         </message>
         <message>
             <source>Agenda</source>
-            <translation type="unfinished" />
+            <translation>ఎజెండా</translation>
         </message>
         <message>
             <source>Previous 30 days</source>
-            <translation type="unfinished" />
+            <translation>గత 30 రోజులు</translation>
         </message>
         <message>
             <source>Next 30 days</source>
-            <translation type="unfinished" />
+            <translation>తదుపరి 30 రోజులు</translation>
         </message>
         <message>
             <source>Print</source>
@@ -934,11 +934,11 @@
         </message>
         <message>
             <source>Hide the calendars</source>
-            <translation type="unfinished" />
+            <translation>క్యాలెండర్‌లను దాచు</translation>
         </message>
         <message>
             <source>Show the calendars</source>
-            <translation type="unfinished" />
+            <translation>క్యాలెండర్‌లను చూపించు</translation>
         </message>
     </context>
     <context>
@@ -1109,11 +1109,11 @@
         </message>
         <message>
             <source>Second time zone</source>
-            <translation type="unfinished" />
+            <translation>రెండవ టైమ్ జోన్</translation>
         </message>
         <message>
             <source>Shown beside the hours in Day and Week.</source>
-            <translation type="unfinished" />
+            <translation>రోజు మరియు వారం వీక్షణలలో గంటల పక్కన చూపబడుతుంది.</translation>
         </message>
         <message>
             <source>None</source>
@@ -1124,15 +1124,15 @@
         <name>Categories</name>
         <message>
             <source>New category…</source>
-            <translation type="unfinished" />
+            <translation>కొత్త వర్గం…</translation>
         </message>
         <message>
             <source>Manage categories</source>
-            <translation type="unfinished" />
+            <translation>వర్గాలను నిర్వహించు</translation>
         </message>
         <message>
             <source>New category</source>
-            <translation type="unfinished" />
+            <translation>కొత్త వర్గం</translation>
         </message>
         <message>
             <source>Name</source>
@@ -1140,7 +1140,7 @@
         </message>
         <message>
             <source>There's already a category with this name.</source>
-            <translation type="unfinished" />
+            <translation>ఈ పేరుతో ఇప్పటికే ఒక వర్గం ఉంది.</translation>
         </message>
         <message>
             <source>Cancel</source>
@@ -1152,19 +1152,19 @@
         </message>
         <message>
             <source>No categories yet.</source>
-            <translation type="unfinished" />
+            <translation>ఇంకా వర్గాలు లేవు.</translation>
         </message>
         <message>
             <source>Colour of %1</source>
-            <translation type="unfinished" />
+            <translation>%1 రంగు</translation>
         </message>
         <message>
             <source>Delete %1</source>
-            <translation type="unfinished" />
+            <translation>%1ను తొలగించు</translation>
         </message>
         <message>
             <source>Click a colour to change it. Deleting a category takes it off this list; messages keep their label on the server.</source>
-            <translation type="unfinished" />
+            <translation>రంగును మార్చడానికి దానిపై క్లిక్ చేయండి. వర్గాన్ని తొలగిస్తే అది ఈ జాబితా నుండి పోతుంది; సందేశాలు సర్వర్‌లో తమ లేబుల్‌ను ఉంచుకుంటాయి.</translation>
         </message>
         <message>
             <source>Done</source>
@@ -1243,27 +1243,27 @@
         </message>
         <message>
             <source>Schedule send</source>
-            <translation type="unfinished" />
+            <translation>పంపడాన్ని షెడ్యూల్ చేయి</translation>
         </message>
         <message>
             <source>Tomorrow morning</source>
-            <translation type="unfinished" />
+            <translation>రేపు ఉదయం</translation>
         </message>
         <message>
             <source>Tomorrow afternoon</source>
-            <translation type="unfinished" />
+            <translation>రేపు మధ్యాహ్నం</translation>
         </message>
         <message>
             <source>Monday morning</source>
-            <translation type="unfinished" />
+            <translation>సోమవారం ఉదయం</translation>
         </message>
         <message>
             <source>Custom time</source>
-            <translation type="unfinished" />
+            <translation>అనుకూల సమయం</translation>
         </message>
         <message>
             <source>Pick a time that hasn't passed yet.</source>
-            <translation type="unfinished" />
+            <translation>ఇంకా గడవని సమయాన్ని ఎంచుకోండి.</translation>
         </message>
         <message>
             <source>Black</source>
@@ -1303,23 +1303,23 @@
         </message>
         <message>
             <source>No highlight</source>
-            <translation type="unfinished" />
+            <translation>హైలైట్ లేదు</translation>
         </message>
         <message>
             <source>%1 by %2</source>
-            <translation type="unfinished" />
+            <translation>%2 ద్వారా %1</translation>
         </message>
         <message>
             <source>Templates</source>
-            <translation type="unfinished" />
+            <translation>టెంప్లేట్‌లు</translation>
         </message>
         <message>
             <source>Remove a template</source>
-            <translation type="unfinished" />
+            <translation>టెంప్లేట్‌ను తీసివేయి</translation>
         </message>
         <message>
             <source>Save this message as a template</source>
-            <translation type="unfinished" />
+            <translation>ఈ సందేశాన్ని టెంప్లేట్‌గా సేవ్ చేయి</translation>
         </message>
         <message>
             <source>Importance</source>
@@ -1327,35 +1327,35 @@
         </message>
         <message>
             <source>High importance</source>
-            <translation type="unfinished" />
+            <translation>అధిక ప్రాముఖ్యత</translation>
         </message>
         <message>
             <source>Low importance</source>
-            <translation type="unfinished" />
+            <translation>తక్కువ ప్రాముఖ్యత</translation>
         </message>
         <message>
             <source>Request a read receipt</source>
-            <translation type="unfinished" />
+            <translation>చదివిన రసీదును అభ్యర్థించు</translation>
         </message>
         <message>
             <source>Request a delivery receipt</source>
-            <translation type="unfinished" />
+            <translation>డెలివరీ రసీదును అభ్యర్థించు</translation>
         </message>
         <message>
             <source>Show Reply to</source>
-            <translation type="unfinished" />
+            <translation>ప్రత్యుత్తర చిరునామాను చూపించు</translation>
         </message>
         <message>
             <source>Save as a template</source>
-            <translation type="unfinished" />
+            <translation>టెంప్లేట్‌గా సేవ్ చేయి</translation>
         </message>
         <message>
             <source>Templates keep this message's words and subject, ready to put in a new one.</source>
-            <translation type="unfinished" />
+            <translation>టెంప్లేట్‌లు ఈ సందేశంలోని పదాలను మరియు విషయాన్ని ఉంచుతాయి, కొత్త దానిలో పెట్టడానికి సిద్ధంగా.</translation>
         </message>
         <message>
             <source>Template name</source>
-            <translation type="unfinished" />
+            <translation>టెంప్లేట్ పేరు</translation>
         </message>
         <message>
             <source>Cancel</source>
@@ -1375,11 +1375,11 @@
         </message>
         <message>
             <source>Insert a picture</source>
-            <translation type="unfinished" />
+            <translation>చిత్రాన్ని చొప్పించు</translation>
         </message>
         <message>
             <source>Pictures (*.png *.jpg *.jpeg *.gif *.webp *.bmp)</source>
-            <translation type="unfinished" />
+            <translation>చిత్రాలు (*.png *.jpg *.jpeg *.gif *.webp *.bmp)</translation>
         </message>
         <message>
             <source>New message</source>
@@ -1391,11 +1391,11 @@
         </message>
         <message>
             <source>Close and keep the draft</source>
-            <translation type="unfinished" />
+            <translation>మూసివేసి డ్రాఫ్ట్‌ను ఉంచు</translation>
         </message>
         <message>
             <source>From, %1</source>
-            <translation type="unfinished" />
+            <translation>పంపినవారు, %1</translation>
         </message>
         <message>
             <source>Reply to</source>
@@ -1403,31 +1403,31 @@
         </message>
         <message>
             <source>Bold (Ctrl+B)</source>
-            <translation type="unfinished" />
+            <translation>బోల్డ్ (Ctrl+B)</translation>
         </message>
         <message>
             <source>Italic (Ctrl+I)</source>
-            <translation type="unfinished" />
+            <translation>ఇటాలిక్ (Ctrl+I)</translation>
         </message>
         <message>
             <source>Underline (Ctrl+U)</source>
-            <translation type="unfinished" />
+            <translation>అండర్‌లైన్ (Ctrl+U)</translation>
         </message>
         <message>
             <source>Font colour</source>
-            <translation type="unfinished" />
+            <translation>ఫాంట్ రంగు</translation>
         </message>
         <message>
             <source>Highlight</source>
-            <translation type="unfinished" />
+            <translation>హైలైట్</translation>
         </message>
         <message>
             <source>Bullets</source>
-            <translation type="unfinished">బుల్లెట్‌లు</translation>
+            <translation>బుల్లెట్‌లు</translation>
         </message>
         <message>
             <source>Numbering</source>
-            <translation type="unfinished">నంబరింగ్</translation>
+            <translation>నంబరింగ్</translation>
         </message>
         <message>
             <source>Link</source>
@@ -1439,11 +1439,11 @@
         </message>
         <message>
             <source>Table</source>
-            <translation type="unfinished" />
+            <translation>పట్టిక</translation>
         </message>
         <message>
             <source>Emoji</source>
-            <translation type="unfinished" />
+            <translation>ఎమోజీ</translation>
         </message>
         <message>
             <source>Signature</source>
@@ -1455,7 +1455,7 @@
         </message>
         <message>
             <source>More options</source>
-            <translation type="unfinished" />
+            <translation>మరిన్ని ఎంపికలు</translation>
         </message>
     </context>
     <context>
@@ -1474,7 +1474,7 @@
         </message>
         <message>
             <source>Scheduled for %1. It waits in the Outbox until then.</source>
-            <translation type="unfinished" />
+            <translation>%1కి షెడ్యూల్ చేయబడింది. అప్పటివరకు ఇది అవుట్‌బాక్స్‌లో వేచి ఉంటుంది.</translation>
         </message>
     </context>
     <context>
@@ -1501,7 +1501,7 @@
         </message>
         <message>
             <source>Template</source>
-            <translation type="unfinished" />
+            <translation>టెంప్లేట్</translation>
         </message>
     </context>
     <context>
@@ -1604,19 +1604,19 @@
         </message>
         <message>
             <source>Change photo</source>
-            <translation type="unfinished" />
+            <translation>ఫోటోను మార్చు</translation>
         </message>
         <message>
             <source>Add photo</source>
-            <translation type="unfinished" />
+            <translation>ఫోటోను జోడించు</translation>
         </message>
         <message>
             <source>Choose a photo</source>
-            <translation type="unfinished" />
+            <translation>ఫోటోను ఎంచుకోండి</translation>
         </message>
         <message>
             <source>Pictures (*.jpg *.jpeg *.png *.webp *.heic *.bmp)</source>
-            <translation type="unfinished" />
+            <translation>చిత్రాలు (*.jpg *.jpeg *.png *.webp *.heic *.bmp)</translation>
         </message>
     </context>
     <context>
@@ -1631,11 +1631,11 @@
         </message>
         <message>
             <source>Date</source>
-            <translation type="unfinished" />
+            <translation>తేదీ</translation>
         </message>
         <message>
             <source>Time</source>
-            <translation type="unfinished" />
+            <translation>సమయం</translation>
         </message>
         <message>
             <source>Cancel</source>
@@ -1661,7 +1661,7 @@
         <name>EmojiPicker</name>
         <message>
             <source>Emoji</source>
-            <translation type="unfinished" />
+            <translation>ఎమోజీ</translation>
         </message>
     </context>
     <context>
@@ -1844,19 +1844,19 @@
         </message>
         <message>
             <source>Set the start and end in another time zone</source>
-            <translation type="unfinished" />
+            <translation>ప్రారంభం మరియు ముగింపును మరో టైమ్ జోన్‌లో సెట్ చేయి</translation>
         </message>
         <message>
             <source>Attach</source>
-            <translation type="unfinished" />
+            <translation>జోడించు</translation>
         </message>
         <message>
             <source>Add files to this event. Invitations carry them.</source>
-            <translation type="unfinished" />
+            <translation>ఈ ఈవెంట్‌కు ఫైళ్లను జోడించండి. ఆహ్వానాలు వాటిని మోసుకెళ్తాయి.</translation>
         </message>
         <message>
             <source>Title</source>
-            <translation type="unfinished" />
+            <translation>శీర్షిక</translation>
         </message>
         <message>
             <source>People</source>
@@ -1864,51 +1864,51 @@
         </message>
         <message>
             <source>Starts and ends</source>
-            <translation type="unfinished" />
+            <translation>ప్రారంభం మరియు ముగింపు</translation>
         </message>
         <message>
             <source>%1, this calendar's</source>
-            <translation type="unfinished" />
+            <translation>%1, ఈ క్యాలెండర్‌ది</translation>
         </message>
         <message>
             <source>Times above are in this zone.</source>
-            <translation type="unfinished" />
+            <translation>పైన ఉన్న సమయాలు ఈ జోన్‌లో ఉన్నాయి.</translation>
         </message>
         <message>
             <source>Location</source>
-            <translation type="unfinished" />
+            <translation>స్థలం</translation>
         </message>
         <message>
             <source>Meeting link</source>
-            <translation type="unfinished" />
+            <translation>సమావేశ లింక్</translation>
         </message>
         <message>
             <source>Paste a link</source>
-            <translation type="unfinished" />
+            <translation>లింక్‌ను అతికించండి</translation>
         </message>
         <message>
             <source>Join</source>
-            <translation type="unfinished" />
+            <translation>చేరండి</translation>
         </message>
         <message>
             <source>Paste a Teams, Meet or Zoom link. Invites carry it, and a Join button shows on the event and its reminder.</source>
-            <translation type="unfinished" />
+            <translation>Teams, Meet లేదా Zoom లింక్‌ను అతికించండి. ఆహ్వానాలు దాన్ని మోసుకెళ్తాయి, మరియు ఈవెంట్‌లో మరియు దాని రిమైండర్‌లో చేరండి బటన్ కనిపిస్తుంది.</translation>
         </message>
         <message>
             <source>Category</source>
-            <translation type="unfinished" />
+            <translation>వర్గం</translation>
         </message>
         <message>
             <source>No category</source>
-            <translation type="unfinished" />
+            <translation>వర్గం లేదు</translation>
         </message>
         <message>
             <source>Reminder and calendar</source>
-            <translation type="unfinished" />
+            <translation>రిమైండర్ మరియు క్యాలెండర్</translation>
         </message>
         <message>
             <source>Attachments</source>
-            <translation type="unfinished" />
+            <translation>అటాచ్‌మెంట్‌లు</translation>
         </message>
         <message>
             <source>Remove</source>
@@ -1916,7 +1916,7 @@
         </message>
         <message>
             <source>Open %1</source>
-            <translation type="unfinished" />
+            <translation>%1ను తెరువు</translation>
         </message>
         <message>
             <source>Notes</source>
@@ -2054,19 +2054,19 @@
         </message>
         <message>
             <source>Meeting link</source>
-            <translation type="unfinished" />
+            <translation>సమావేశ లింక్</translation>
         </message>
         <message>
             <source>Join</source>
-            <translation type="unfinished" />
+            <translation>చేరండి</translation>
         </message>
         <message>
             <source>1 attachment</source>
-            <translation type="unfinished" />
+            <translation>1 అటాచ్‌మెంట్</translation>
         </message>
         <message>
             <source>%1 attachments</source>
-            <translation type="unfinished" />
+            <translation>%1 అటాచ్‌మెంట్‌లు</translation>
         </message>
     </context>
     <context>
@@ -2094,6 +2094,21 @@
         <message>
             <source>Move to top</source>
             <translation>అన్నింటికంటే పైకి జరుపు</translation>
+        </message>
+        <message>
+            <source>Can't reach %1</source>
+            <translation>%1ను చేరుకోలేకపోయాము</translation>
+        </message>
+        <message>
+            <source>Updated just now</source>
+            <translation>ఇప్పుడే అప్‌డేట్ చేయబడింది</translation>
+        </message>
+        <message numerus="yes">
+            <source>Updated %n min ago</source>
+            <translation>
+                <numerusform>%n నిమిషం క్రితం అప్‌డేట్ చేయబడింది</numerusform>
+                <numerusform>%n నిమిషాల క్రితం అప్‌డేట్ చేయబడింది</numerusform>
+            </translation>
         </message>
     </context>
     <context>
@@ -2264,19 +2279,19 @@
         </message>
         <message>
             <source>New time proposed: %1</source>
-            <translation type="unfinished" />
+            <translation>కొత్త సమయం ప్రతిపాదించబడింది: %1</translation>
         </message>
         <message>
             <source>Could we move this to %1?</source>
-            <translation type="unfinished" />
+            <translation>దీన్ని %1కి మార్చగలమా?</translation>
         </message>
         <message>
             <source>New time proposed</source>
-            <translation type="unfinished" />
+            <translation>కొత్త సమయం ప్రతిపాదించబడింది</translation>
         </message>
         <message>
             <source>Propose new time</source>
-            <translation type="unfinished" />
+            <translation>కొత్త సమయాన్ని ప్రతిపాదించు</translation>
         </message>
         <message>
             <source>Forward</source>
@@ -2292,7 +2307,7 @@
         </message>
         <message>
             <source>Add a note (optional)</source>
-            <translation type="unfinished" />
+            <translation>గమనిక జోడించండి (ఐచ్ఛికం)</translation>
         </message>
         <message>
             <source>Cancel</source>
@@ -2719,19 +2734,19 @@
         </message>
         <message>
             <source>Sends %1</source>
-            <translation type="unfinished" />
+            <translation>%1 పంపుతుంది</translation>
         </message>
         <message>
             <source>The folder couldn't be moved. Try again in a moment.</source>
-            <translation type="unfinished" />
+            <translation>ఫోల్డర్‌ను తరలించలేకపోయాము. కాసేపటి తర్వాత మళ్లీ ప్రయత్నించండి.</translation>
         </message>
         <message>
             <source>Your email provider didn't accept the sign-in for automatic replies.</source>
-            <translation type="unfinished" />
+            <translation>ఆటోమేటిక్ ప్రత్యుత్తరాల కోసం సైన్-ఇన్‌ను మీ ఇమెయిల్ ప్రొవైడర్ అంగీకరించలేదు.</translation>
         </message>
         <message>
             <source>Your email provider didn't save the automatic reply. %1</source>
-            <translation type="unfinished" />
+            <translation>ఆటోమేటిక్ ప్రత్యుత్తరాన్ని మీ ఇమెయిల్ ప్రొవైడర్ సేవ్ చేయలేదు. %1</translation>
         </message>
         <message>
             <source>1 person</source>
@@ -2743,19 +2758,27 @@
         </message>
         <message>
             <source>Mail from %1 now goes to Junk email.</source>
-            <translation type="unfinished" />
+            <translation>%1 నుండి వచ్చే మెయిల్ ఇకపై జంక్ ఇమెయిల్‌కు వెళ్తుంది.</translation>
         </message>
         <message>
             <source>Mail from %1 will never go to Junk email.</source>
-            <translation type="unfinished" />
+            <translation>%1 నుండి వచ్చే మెయిల్ ఎప్పటికీ జంక్ ఇమెయిల్‌కు వెళ్లదు.</translation>
         </message>
         <message>
             <source>Sweep: %1</source>
-            <translation type="unfinished" />
+            <translation>స్వీప్: %1</translation>
         </message>
         <message>
             <source>This message isn't on this PC yet, and the server couldn't be reached.</source>
-            <translation type="unfinished" />
+            <translation>ఈ సందేశం ఇంకా ఈ PCలో లేదు, మరియు సర్వర్‌ను చేరుకోలేకపోయాము.</translation>
+        </message>
+        <message>
+            <source>Couldn't send. Open it to check the addresses, or delete it.</source>
+            <translation>పంపలేకపోయాము. చిరునామాలను తనిఖీ చేయడానికి దాన్ని తెరవండి, లేదా తొలగించండి.</translation>
+        </message>
+        <message>
+            <source>A message in the Outbox couldn't be sent after several tries. Open the Outbox to check it. %1</source>
+            <translation>అవుట్‌బాక్స్‌లోని ఒక సందేశం చాలాసార్లు ప్రయత్నించినా పంపబడలేదు. తనిఖీ చేయడానికి అవుట్‌బాక్స్‌ను తెరవండి. %1</translation>
         </message>
     </context>
     <context>
@@ -3157,23 +3180,23 @@ Move an account up or down: Alt+Up, Alt+Down</source>
         </message>
         <message>
             <source>FW: %1</source>
-            <translation type="unfinished" />
+            <translation>FW: %1</translation>
         </message>
         <message>
             <source>Categorise</source>
-            <translation type="unfinished" />
+            <translation>వర్గీకరించు</translation>
         </message>
         <message>
             <source>Quick steps</source>
-            <translation type="unfinished" />
+            <translation>త్వరిత దశలు</translation>
         </message>
         <message>
             <source>Reading pane: on the bottom</source>
-            <translation type="unfinished" />
+            <translation>రీడింగ్ పేన్: దిగువన</translation>
         </message>
         <message>
             <source>Scheduled for %1. It waits in the Outbox until then.</source>
-            <translation type="unfinished" />
+            <translation>%1కి షెడ్యూల్ చేయబడింది. అప్పటివరకు ఇది అవుట్‌బాక్స్‌లో వేచి ఉంటుంది.</translation>
         </message>
         <message>
             <source>(No subject)</source>
@@ -3185,7 +3208,7 @@ Move an account up or down: Alt+Up, Alt+Down</source>
         </message>
         <message>
             <source>Subject: %1</source>
-            <translation type="unfinished" />
+            <translation>విషయం: %1</translation>
         </message>
         <message>
             <source>Move to folder</source>
@@ -3197,51 +3220,51 @@ Move an account up or down: Alt+Up, Alt+Down</source>
         </message>
         <message>
             <source>Reply and delete</source>
-            <translation type="unfinished" />
+            <translation>ప్రత్యుత్తరం ఇచ్చి తొలగించు</translation>
         </message>
         <message>
             <source>Select a message first.</source>
-            <translation type="unfinished" />
+            <translation>ముందుగా ఒక సందేశాన్ని ఎంచుకోండి.</translation>
         </message>
         <message>
             <source>%1 moves mail in another account.</source>
-            <translation type="unfinished" />
+            <translation>%1 మరో ఖాతాలోని మెయిల్‌ను తరలిస్తుంది.</translation>
         </message>
         <message>
             <source>New quick step</source>
-            <translation type="unfinished" />
+            <translation>కొత్త త్వరిత దశ</translation>
         </message>
         <message>
             <source>Categorise and move…</source>
-            <translation type="unfinished" />
+            <translation>వర్గీకరించి తరలించు…</translation>
         </message>
         <message>
             <source>Categorise and move</source>
-            <translation type="unfinished" />
+            <translation>వర్గీకరించి తరలించు</translation>
         </message>
         <message>
             <source>Manage quick steps</source>
-            <translation type="unfinished" />
+            <translation>త్వరిత దశలను నిర్వహించు</translation>
         </message>
         <message>
             <source>Sweep…</source>
-            <translation type="unfinished" />
+            <translation>స్వీప్…</translation>
         </message>
         <message>
             <source>Block sender</source>
-            <translation type="unfinished" />
+            <translation>పంపినవారిని బ్లాక్ చేయి</translation>
         </message>
         <message>
             <source>Never block sender</source>
-            <translation type="unfinished" />
+            <translation>పంపినవారిని బ్లాక్ చేయవద్దు</translation>
         </message>
         <message>
             <source>View message source</source>
-            <translation type="unfinished" />
+            <translation>సందేశ మూలాన్ని చూడు</translation>
         </message>
         <message>
             <source>Choose a date</source>
-            <translation type="unfinished" />
+            <translation>తేదీని ఎంచుకోండి</translation>
         </message>
         <message>
             <source>Today</source>
@@ -3253,11 +3276,11 @@ Move an account up or down: Alt+Up, Alt+Down</source>
         </message>
         <message>
             <source>No date</source>
-            <translation type="unfinished" />
+            <translation>తేదీ లేదు</translation>
         </message>
         <message>
             <source>Custom…</source>
-            <translation type="unfinished" />
+            <translation>అనుకూలం…</translation>
         </message>
         <message>
             <source>Mark complete</source>
@@ -3269,43 +3292,43 @@ Move an account up or down: Alt+Up, Alt+Down</source>
         </message>
         <message>
             <source>Top level</source>
-            <translation type="unfinished" />
+            <translation>అగ్రస్థాయి</translation>
         </message>
         <message>
             <source>Remove from Favourites</source>
-            <translation type="unfinished" />
+            <translation>ఇష్టమైనవి నుండి తీసివేయి</translation>
         </message>
         <message>
             <source>Add to Favourites</source>
-            <translation type="unfinished" />
+            <translation>ఇష్టమైనవిలో జోడించు</translation>
         </message>
         <message>
             <source>New subfolder</source>
-            <translation type="unfinished" />
+            <translation>కొత్త ఉప ఫోల్డర్</translation>
         </message>
         <message>
             <source>Move</source>
-            <translation type="unfinished" />
+            <translation>తరలించు</translation>
         </message>
         <message>
             <source>It had already gone.</source>
-            <translation type="unfinished" />
+            <translation>అది ఇప్పటికే పోయింది.</translation>
         </message>
         <message>
             <source>Sending stopped. The message is in Drafts.</source>
-            <translation type="unfinished" />
+            <translation>పంపడం ఆగిపోయింది. సందేశం డ్రాఫ్ట్‌లలో ఉంది.</translation>
         </message>
         <message>
             <source>Hide the folder pane</source>
-            <translation type="unfinished" />
+            <translation>ఫోల్డర్ పేన్‌ను దాచు</translation>
         </message>
         <message>
             <source>Show the folder pane</source>
-            <translation type="unfinished" />
+            <translation>ఫోల్డర్ పేన్‌ను చూపించు</translation>
         </message>
         <message>
             <source>More</source>
-            <translation type="unfinished">మరిన్ని</translation>
+            <translation>మరిన్ని</translation>
         </message>
     </context>
     <context>
@@ -3360,7 +3383,7 @@ Move an account up or down: Alt+Up, Alt+Down</source>
         </message>
         <message>
             <source>Current folder</source>
-            <translation type="unfinished" />
+            <translation>ప్రస్తుత ఫోల్డర్</translation>
         </message>
         <message>
             <source>Inbox</source>
@@ -3372,27 +3395,27 @@ Move an account up or down: Alt+Up, Alt+Down</source>
         </message>
         <message>
             <source>All folders</source>
-            <translation type="unfinished" />
+            <translation>అన్ని ఫోల్డర్‌లు</translation>
         </message>
         <message>
             <source>Date: this week</source>
-            <translation type="unfinished" />
+            <translation>తేదీ: ఈ వారం</translation>
         </message>
         <message>
             <source>Date: this month</source>
-            <translation type="unfinished" />
+            <translation>తేదీ: ఈ నెల</translation>
         </message>
         <message>
             <source>Date: this year</source>
-            <translation type="unfinished" />
+            <translation>తేదీ: ఈ సంవత్సరం</translation>
         </message>
         <message>
             <source>Date: %1 to %2</source>
-            <translation type="unfinished" />
+            <translation>తేదీ: %1 నుండి %2 వరకు</translation>
         </message>
         <message>
             <source>Date</source>
-            <translation type="unfinished" />
+            <translation>తేదీ</translation>
         </message>
         <message>
             <source>Sort</source>
@@ -3400,7 +3423,7 @@ Move an account up or down: Alt+Up, Alt+Down</source>
         </message>
         <message>
             <source>Search in</source>
-            <translation type="unfinished" />
+            <translation>వీటిలో శోధించు</translation>
         </message>
         <message>
             <source>From: %1</source>
@@ -3412,35 +3435,35 @@ Move an account up or down: Alt+Up, Alt+Down</source>
         </message>
         <message>
             <source>Anyone</source>
-            <translation type="unfinished" />
+            <translation>ఎవరైనా</translation>
         </message>
         <message>
             <source>Folder: %1</source>
-            <translation type="unfinished" />
+            <translation>ఫోల్డర్: %1</translation>
         </message>
         <message>
             <source>Folder: all</source>
-            <translation type="unfinished" />
+            <translation>ఫోల్డర్: అన్నీ</translation>
         </message>
         <message>
             <source>1 result, searching subjects and message text</source>
-            <translation type="unfinished" />
+            <translation>1 ఫలితం, విషయాలు మరియు సందేశ పాఠంలో శోధిస్తోంది</translation>
         </message>
         <message>
             <source>%1 results, searching subjects and message text</source>
-            <translation type="unfinished" />
+            <translation>%1 ఫలితాలు, విషయాలు మరియు సందేశ పాఠంలో శోధిస్తోంది</translation>
         </message>
         <message>
             <source>Include Deleted items and Junk</source>
-            <translation type="unfinished" />
+            <translation>తొలగించిన అంశాలు మరియు జంక్‌ను చేర్చు</translation>
         </message>
         <message>
             <source>Also search the server</source>
-            <translation type="unfinished" />
+            <translation>సర్వర్‌లో కూడా శోధించు</translation>
         </message>
         <message>
             <source>Any time</source>
-            <translation type="unfinished" />
+            <translation>ఎప్పుడైనా</translation>
         </message>
         <message>
             <source>This week</source>
@@ -3448,19 +3471,19 @@ Move an account up or down: Alt+Up, Alt+Down</source>
         </message>
         <message>
             <source>This month</source>
-            <translation type="unfinished" />
+            <translation>ఈ నెల</translation>
         </message>
         <message>
             <source>This year</source>
-            <translation type="unfinished" />
+            <translation>ఈ సంవత్సరం</translation>
         </message>
         <message>
             <source>Custom…</source>
-            <translation type="unfinished" />
+            <translation>అనుకూలం…</translation>
         </message>
         <message>
             <source>Choose dates</source>
-            <translation type="unfinished" />
+            <translation>తేదీలను ఎంచుకోండి</translation>
         </message>
         <message>
             <source>%1 to %2</source>
@@ -3472,15 +3495,15 @@ Move an account up or down: Alt+Up, Alt+Down</source>
         </message>
         <message>
             <source>Search</source>
-            <translation type="unfinished" />
+            <translation>శోధించు</translation>
         </message>
         <message>
             <source>Category</source>
-            <translation type="unfinished" />
+            <translation>వర్గం</translation>
         </message>
         <message>
             <source>Sort by</source>
-            <translation type="unfinished" />
+            <translation>ఇలా క్రమబద్ధీకరించు</translation>
         </message>
         <message>
             <source>Subject</source>
@@ -3488,23 +3511,42 @@ Move an account up or down: Alt+Up, Alt+Down</source>
         </message>
         <message>
             <source>Size</source>
-            <translation type="unfinished" />
+            <translation>పరిమాణం</translation>
         </message>
         <message>
             <source>Flagged first</source>
-            <translation type="unfinished" />
+            <translation>ఫ్లాగ్ చేసినవి ముందుగా</translation>
         </message>
         <message>
             <source>Unread first</source>
-            <translation type="unfinished" />
+            <translation>చదవనివి ముందుగా</translation>
         </message>
         <message>
             <source>Newest on top</source>
-            <translation type="unfinished" />
+            <translation>కొత్తవి పైన</translation>
         </message>
         <message>
             <source>Oldest on top</source>
-            <translation type="unfinished" />
+            <translation>పాతవి పైన</translation>
+        </message>
+        <message>
+            <source>Delete for good?</source>
+            <translation>శాశ్వతంగా తొలగించాలా?</translation>
+        </message>
+        <message>
+            <source>The selected messages are deleted for good, from your email provider too, and can't be put back.</source>
+            <translation>ఎంచుకున్న సందేశాలు మీ ఇమెయిల్ ప్రొవైడర్ నుండి కూడా శాశ్వతంగా తొలగించబడతాయి, వాటిని తిరిగి తీసుకురాలేరు.</translation>
+        </message>
+        <message>
+            <source>Delete</source>
+            <translation>తొలగించు</translation>
+        </message>
+        <message numerus="yes">
+            <source>Move %n messages</source>
+            <translation>
+                <numerusform>%n సందేశాన్ని తరలించు</numerusform>
+                <numerusform>%n సందేశాలను తరలించు</numerusform>
+            </translation>
         </message>
     </context>
     <context>
@@ -3547,15 +3589,15 @@ Move an account up or down: Alt+Up, Alt+Down</source>
         </message>
         <message>
             <source>To do</source>
-            <translation type="unfinished" />
+            <translation>చేయవలసినవి</translation>
         </message>
         <message>
             <source>Family</source>
-            <translation type="unfinished" />
+            <translation>కుటుంబం</translation>
         </message>
         <message>
             <source>Bills</source>
-            <translation type="unfinished" />
+            <translation>బిల్లులు</translation>
         </message>
         <message>
             <source>Flagged</source>
@@ -3639,7 +3681,7 @@ Subject: %4</source>
         </message>
         <message>
             <source>Read: %1</source>
-            <translation type="unfinished" />
+            <translation>చదివారు: %1</translation>
         </message>
         <message>
             <source>Your message
@@ -3649,7 +3691,13 @@ Subject: %2
 Sent: %3
 
 was read on %4.</source>
-            <translation type="unfinished" />
+            <translation>మీ సందేశం
+
+వీరికి: %1
+విషయం: %2
+పంపినది: %3
+
+%4న చదవబడింది.</translation>
         </message>
     </context>
     <context>
@@ -3785,6 +3833,13 @@ was read on %4.</source>
             <source>Send</source>
             <translation>పంపు</translation>
         </message>
+        <message numerus="yes">
+            <source>%n new messages</source>
+            <translation>
+                <numerusform>%n కొత్త సందేశం</numerusform>
+                <numerusform>%n కొత్త సందేశాలు</numerusform>
+            </translation>
+        </message>
     </context>
     <context>
         <name>OptionCard</name>
@@ -3865,11 +3920,11 @@ was read on %4.</source>
         </message>
         <message>
             <source>The contacts weren't linked. %1</source>
-            <translation type="unfinished" />
+            <translation>కాంటాక్ట్‌లు లింక్ కాలేదు. %1</translation>
         </message>
         <message>
             <source>Linked</source>
-            <translation type="unfinished" />
+            <translation>లింక్ చేయబడింది</translation>
         </message>
     </context>
     <context>
@@ -4176,19 +4231,19 @@ was read on %4.</source>
         </message>
         <message>
             <source>Email group</source>
-            <translation type="unfinished" />
+            <translation>ఇమెయిల్ గ్రూప్</translation>
         </message>
         <message>
             <source>Link contacts</source>
-            <translation type="unfinished" />
+            <translation>కాంటాక్ట్‌లను లింక్ చేయి</translation>
         </message>
         <message>
             <source>These look like %1 too. Linking makes them one contact and keeps every address, number and note.</source>
-            <translation type="unfinished" />
+            <translation>ఇవి కూడా %1 లాగే కనిపిస్తున్నాయి. లింక్ చేస్తే అవి ఒకే కాంటాక్ట్‌గా మారతాయి, మరియు ప్రతి చిరునామా, నంబర్ మరియు గమనిక అలాగే ఉంటాయి.</translation>
         </message>
         <message>
             <source>No other contacts share this name or an address with %1.</source>
-            <translation type="unfinished" />
+            <translation>%1తో ఈ పేరు లేదా చిరునామా పంచుకునే ఇతర కాంటాక్ట్‌లు లేవు.</translation>
         </message>
         <message>
             <source>Close</source>
@@ -4251,15 +4306,15 @@ was read on %4.</source>
         </message>
         <message>
             <source>To do</source>
-            <translation type="unfinished" />
+            <translation>చేయవలసినవి</translation>
         </message>
         <message>
             <source>Family</source>
-            <translation type="unfinished" />
+            <translation>కుటుంబం</translation>
         </message>
         <message>
             <source>Bills</source>
-            <translation type="unfinished" />
+            <translation>బిల్లులు</translation>
         </message>
     </context>
     <context>
@@ -4270,7 +4325,7 @@ was read on %4.</source>
         </message>
         <message>
             <source>Categorise</source>
-            <translation type="unfinished" />
+            <translation>వర్గీకరించు</translation>
         </message>
         <message>
             <source>Mark as read</source>
@@ -4294,7 +4349,7 @@ was read on %4.</source>
         </message>
         <message>
             <source>Move to Junk email</source>
-            <translation type="unfinished" />
+            <translation>జంక్ ఇమెయిల్‌కు తరలించు</translation>
         </message>
         <message>
             <source>Delete</source>
@@ -4314,11 +4369,11 @@ was read on %4.</source>
         </message>
         <message>
             <source>Edit quick step</source>
-            <translation type="unfinished" />
+            <translation>త్వరిత దశను సవరించు</translation>
         </message>
         <message>
             <source>New quick step</source>
-            <translation type="unfinished" />
+            <translation>కొత్త త్వరిత దశ</translation>
         </message>
         <message>
             <source>Name</source>
@@ -4326,7 +4381,7 @@ was read on %4.</source>
         </message>
         <message>
             <source>Done, To manager, Team email</source>
-            <translation type="unfinished" />
+            <translation>పూర్తయింది, మేనేజర్‌కు, బృందానికి ఇమెయిల్</translation>
         </message>
         <message>
             <source>Account</source>
@@ -4334,11 +4389,11 @@ was read on %4.</source>
         </message>
         <message>
             <source>Actions, in order</source>
-            <translation type="unfinished" />
+            <translation>చర్యలు, క్రమంలో</translation>
         </message>
         <message>
             <source>Action %1</source>
-            <translation type="unfinished" />
+            <translation>చర్య %1</translation>
         </message>
         <message>
             <source>Folder</source>
@@ -4346,7 +4401,7 @@ was read on %4.</source>
         </message>
         <message>
             <source>Category</source>
-            <translation type="unfinished" />
+            <translation>వర్గం</translation>
         </message>
         <message>
             <source>Remove</source>
@@ -4369,7 +4424,7 @@ was read on %4.</source>
         <name>QuickStepsDialog</name>
         <message>
             <source>Move</source>
-            <translation type="unfinished" />
+            <translation>తరలించు</translation>
         </message>
         <message>
             <source>Mark as read</source>
@@ -4413,19 +4468,19 @@ was read on %4.</source>
         </message>
         <message>
             <source>Move to %1</source>
-            <translation type="unfinished" />
+            <translation>%1కు తరలించు</translation>
         </message>
         <message>
             <source>Move, asking where</source>
-            <translation type="unfinished" />
+            <translation>తరలించు, ఎక్కడికో అడుగుతుంది</translation>
         </message>
         <message>
             <source>Manage quick steps</source>
-            <translation type="unfinished" />
+            <translation>త్వరిత దశలను నిర్వహించు</translation>
         </message>
         <message>
             <source>No quick steps. A quick step runs several actions on the selected messages in one click.</source>
-            <translation type="unfinished" />
+            <translation>త్వరిత దశలు లేవు. ఒక త్వరిత దశ ఎంచుకున్న సందేశాలపై ఒకే క్లిక్‌తో అనేక చర్యలను నడుపుతుంది.</translation>
         </message>
         <message>
             <source>Move up</source>
@@ -4437,15 +4492,15 @@ was read on %4.</source>
         </message>
         <message>
             <source>Edit %1</source>
-            <translation type="unfinished" />
+            <translation>%1ను సవరించు</translation>
         </message>
         <message>
             <source>Delete %1</source>
-            <translation type="unfinished" />
+            <translation>%1ను తొలగించు</translation>
         </message>
         <message>
             <source>New quick step</source>
-            <translation type="unfinished" />
+            <translation>కొత్త త్వరిత దశ</translation>
         </message>
         <message>
             <source>Done</source>
@@ -4552,15 +4607,15 @@ was read on %4.</source>
         </message>
         <message>
             <source>%1 asked for a read receipt. Do you want to send one?</source>
-            <translation type="unfinished" />
+            <translation>%1 చదివిన రసీదును అడిగారు. ఒకటి పంపాలనుకుంటున్నారా?</translation>
         </message>
         <message>
             <source>Send receipt</source>
-            <translation type="unfinished" />
+            <translation>రసీదు పంపు</translation>
         </message>
         <message>
             <source>Don't send</source>
-            <translation type="unfinished" />
+            <translation>పంపవద్దు</translation>
         </message>
         <message>
             <source>This message hasn't been sent.</source>
@@ -4572,14 +4627,50 @@ was read on %4.</source>
         </message>
         <message>
             <source>Back to the list</source>
-            <translation type="unfinished" />
+            <translation>జాబితాకు తిరిగి</translation>
+        </message>
+        <message>
+            <source>Try again</source>
+            <translation>మళ్లీ ప్రయత్నించు</translation>
+        </message>
+        <message>
+            <source>Unsubscribed</source>
+            <translation>చందా రద్దు చేయబడింది</translation>
+        </message>
+        <message>
+            <source>Unsubscribe</source>
+            <translation>చందా రద్దు చేయి</translation>
+        </message>
+        <message>
+            <source>Switch background</source>
+            <translation>నేపథ్యాన్ని మార్చు</translation>
+        </message>
+        <message>
+            <source>Stop always showing pictures from %1</source>
+            <translation>%1 నుండి చిత్రాలను ఎల్లప్పుడూ చూపడం ఆపు</translation>
+        </message>
+        <message>
+            <source>Always show pictures from %1</source>
+            <translation>%1 నుండి చిత్రాలను ఎల్లప్పుడూ చూపు</translation>
+        </message>
+        <message>
+            <source>Unsubscribe from %1?</source>
+            <translation>%1 చందాను రద్దు చేయాలా?</translation>
+        </message>
+        <message>
+            <source>Mail will ask the sender to take you off this mailing list.</source>
+            <translation>మిమ్మల్ని ఈ మెయిలింగ్ జాబితా నుండి తీసివేయమని మెయిల్ పంపినవారిని అడుగుతుంది.</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>రద్దు చేయి</translation>
         </message>
     </context>
     <context>
         <name>RecipientField</name>
         <message>
             <source>Suggested people</source>
-            <translation type="unfinished" />
+            <translation>సూచించిన వ్యక్తులు</translation>
         </message>
     </context>
     <context>
@@ -4630,7 +4721,7 @@ was read on %4.</source>
         </message>
         <message>
             <source>Join</source>
-            <translation type="unfinished" />
+            <translation>చేరండి</translation>
         </message>
     </context>
     <context>
@@ -4792,43 +4883,43 @@ was read on %4.</source>
         </message>
         <message>
             <source>Message text</source>
-            <translation type="unfinished" />
+            <translation>సందేశ పాఠం</translation>
         </message>
         <message>
             <source>Size larger than</source>
-            <translation type="unfinished" />
+            <translation>దీని కంటే పెద్ద పరిమాణం</translation>
         </message>
         <message>
             <source>Size smaller than</source>
-            <translation type="unfinished" />
+            <translation>దీని కంటే చిన్న పరిమాణం</translation>
         </message>
         <message>
             <source>Received after</source>
-            <translation type="unfinished" />
+            <translation>దీని తర్వాత అందినవి</translation>
         </message>
         <message>
             <source>Received before</source>
-            <translation type="unfinished" />
+            <translation>దీని ముందు అందినవి</translation>
         </message>
         <message>
             <source>Move to Junk email</source>
-            <translation type="unfinished" />
+            <translation>జంక్ ఇమెయిల్‌కు తరలించు</translation>
         </message>
         <message>
             <source>Size in KB</source>
-            <translation type="unfinished" />
+            <translation>KBలో పరిమాణం</translation>
         </message>
         <message>
             <source>KB</source>
-            <translation type="unfinished" />
+            <translation>KB</translation>
         </message>
         <message>
             <source>Date</source>
-            <translation type="unfinished" />
+            <translation>తేదీ</translation>
         </message>
         <message>
             <source>Words in the message</source>
-            <translation type="unfinished" />
+            <translation>సందేశంలోని పదాలు</translation>
         </message>
     </context>
     <context>
@@ -4839,14 +4930,14 @@ was read on %4.</source>
         </message>
         <message>
             <source>Schedule send</source>
-            <translation type="unfinished" />
+            <translation>పంపడాన్ని షెడ్యూల్ చేయి</translation>
         </message>
     </context>
     <context>
         <name>SendingBar</name>
         <message>
             <source>Sending to %1</source>
-            <translation type="unfinished" />
+            <translation>%1కి పంపుతోంది</translation>
         </message>
         <message>
             <source>Sending</source>
@@ -5033,39 +5124,39 @@ was read on %4.</source>
         </message>
         <message>
             <source>3 days</source>
-            <translation type="unfinished" />
+            <translation>3 రోజులు</translation>
         </message>
         <message>
             <source>1 week</source>
-            <translation type="unfinished" />
+            <translation>1 వారం</translation>
         </message>
         <message>
             <source>2 weeks</source>
-            <translation type="unfinished" />
+            <translation>2 వారాలు</translation>
         </message>
         <message>
             <source>1 month</source>
-            <translation type="unfinished" />
+            <translation>1 నెల</translation>
         </message>
         <message>
             <source>3 months</source>
-            <translation type="unfinished" />
+            <translation>3 నెలలు</translation>
         </message>
         <message>
             <source>6 months</source>
-            <translation type="unfinished" />
+            <translation>6 నెలలు</translation>
         </message>
         <message>
             <source>1 year</source>
-            <translation type="unfinished" />
+            <translation>1 సంవత్సరం</translation>
         </message>
         <message>
             <source>2 years</source>
-            <translation type="unfinished" />
+            <translation>2 సంవత్సరాలు</translation>
         </message>
         <message>
             <source>5 years</source>
-            <translation type="unfinished" />
+            <translation>5 సంవత్సరాలు</translation>
         </message>
         <message>
             <source>All</source>
@@ -5073,15 +5164,15 @@ was read on %4.</source>
         </message>
         <message>
             <source>Keep mail on this PC from the past</source>
-            <translation type="unfinished" />
+            <translation>ఈ PCలో గతం నుండి మెయిల్‌ను ఉంచు</translation>
         </message>
         <message>
             <source>Extra From addresses</source>
-            <translation type="unfinished" />
+            <translation>అదనపు పంపినవారి చిరునామాలు</translation>
         </message>
         <message>
             <source>Separate addresses with commas</source>
-            <translation type="unfinished" />
+            <translation>చిరునామాలను కామాలతో వేరు చేయండి</translation>
         </message>
     </context>
     <context>
@@ -5092,7 +5183,7 @@ was read on %4.</source>
         </message>
         <message>
             <source>name@example.com or @example.com</source>
-            <translation type="unfinished" />
+            <translation>name@example.com లేదా @example.com</translation>
         </message>
         <message>
             <source>Cancel</source>
@@ -5100,31 +5191,31 @@ was read on %4.</source>
         </message>
         <message>
             <source>whole domain</source>
-            <translation type="unfinished" />
+            <translation>మొత్తం డొమైన్</translation>
         </message>
         <message>
             <source>Remove %1</source>
-            <translation type="unfinished" />
+            <translation>%1ను తీసివేయి</translation>
         </message>
         <message>
             <source>Blocked senders and domains</source>
-            <translation type="unfinished" />
+            <translation>బ్లాక్ చేసిన పంపినవారు మరియు డొమైన్‌లు</translation>
         </message>
         <message>
             <source>No one is blocked. Right-click a message and choose Block sender to add its sender here.</source>
-            <translation type="unfinished" />
+            <translation>ఎవరూ బ్లాక్ చేయబడలేదు. ఒక సందేశంపై రైట్-క్లిక్ చేసి, పంపినవారిని బ్లాక్ చేయి ఎంచుకుంటే దాని పంపినవారు ఇక్కడ చేరతారు.</translation>
         </message>
         <message>
             <source>Safe senders and domains</source>
-            <translation type="unfinished" />
+            <translation>సురక్షిత పంపినవారు మరియు డొమైన్‌లు</translation>
         </message>
         <message>
             <source>No safe senders yet. Mail from people you add here is never moved to Junk email.</source>
-            <translation type="unfinished" />
+            <translation>ఇంకా సురక్షిత పంపినవారు లేరు. మీరు ఇక్కడ జోడించిన వారి మెయిల్ ఎప్పటికీ జంక్ ఇమెయిల్‌కు తరలించబడదు.</translation>
         </message>
         <message>
             <source>Mail from a blocked sender goes straight to Junk email. Mail from a safe sender is never moved there.</source>
-            <translation type="unfinished" />
+            <translation>బ్లాక్ చేసిన పంపినవారి మెయిల్ నేరుగా జంక్ ఇమెయిల్‌కు వెళ్తుంది. సురక్షిత పంపినవారి మెయిల్ ఎప్పటికీ అక్కడికి తరలించబడదు.</translation>
         </message>
     </context>
     <context>
@@ -5371,31 +5462,31 @@ was read on %4.</source>
         </message>
         <message>
             <source>spam block blocked safe senders domain</source>
-            <translation type="unfinished" />
+            <translation>స్పామ్ బ్లాక్ బ్లాక్ చేసిన సురక్షిత పంపినవారు డొమైన్</translation>
         </message>
         <message>
             <source>Layout</source>
-            <translation type="unfinished" />
+            <translation>లేఅవుట్</translation>
         </message>
         <message>
             <source>reading pane layout conversations density preview text size quick actions bottom undo send theme dark light appearance</source>
-            <translation type="unfinished" />
+            <translation>రీడింగ్ పేన్ లేఅవుట్ సంభాషణలు సాంద్రత ప్రివ్యూ పాఠం పరిమాణం త్వరిత చర్యలు దిగువన పంపడాన్ని రద్దు చేయి థీమ్ డార్క్ లైట్ రూపం</translation>
         </message>
         <message>
             <source>Senders whose mail always or never goes to Junk email</source>
-            <translation type="unfinished" />
+            <translation>మెయిల్ ఎల్లప్పుడూ లేదా ఎప్పటికీ జంక్ ఇమెయిల్‌కు వెళ్లే పంపినవారు</translation>
         </message>
         <message>
             <source>Hide opens messages in the whole window</source>
-            <translation type="unfinished" />
+            <translation>దాచు ఎంచితే సందేశాలు మొత్తం విండోలో తెరుచుకుంటాయి</translation>
         </message>
         <message>
             <source>Show on the right</source>
-            <translation type="unfinished" />
+            <translation>కుడివైపు చూపించు</translation>
         </message>
         <message>
             <source>Show on the bottom</source>
-            <translation type="unfinished" />
+            <translation>దిగువన చూపించు</translation>
         </message>
         <message>
             <source>Hide</source>
@@ -5403,55 +5494,55 @@ was read on %4.</source>
         </message>
         <message>
             <source>Density</source>
-            <translation type="unfinished" />
+            <translation>సాంద్రత</translation>
         </message>
         <message>
             <source>Roomy</source>
-            <translation type="unfinished" />
+            <translation>విశాలం</translation>
         </message>
         <message>
             <source>Cosy</source>
-            <translation type="unfinished" />
+            <translation>సౌకర్యవంతం</translation>
         </message>
         <message>
             <source>Compact</source>
-            <translation type="unfinished" />
+            <translation>కాంపాక్ట్</translation>
         </message>
         <message>
             <source>Text size</source>
-            <translation type="unfinished" />
+            <translation>పాఠం పరిమాణం</translation>
         </message>
         <message>
             <source>For the list and for messages you read.</source>
-            <translation type="unfinished" />
+            <translation>జాబితా కోసం మరియు మీరు చదివే సందేశాల కోసం.</translation>
         </message>
         <message>
             <source>%1%</source>
-            <translation type="unfinished" />
+            <translation>%1%</translation>
         </message>
         <message>
             <source>Undo send</source>
-            <translation type="unfinished" />
+            <translation>పంపడాన్ని రద్దు చేయి</translation>
         </message>
         <message>
             <source>How long you can cancel a message after pressing Send.</source>
-            <translation type="unfinished" />
+            <translation>పంపు నొక్కిన తర్వాత సందేశాన్ని ఎంతసేపు రద్దు చేయగలరు.</translation>
         </message>
         <message>
             <source>5 seconds</source>
-            <translation type="unfinished" />
+            <translation>5 సెకన్లు</translation>
         </message>
         <message>
             <source>10 seconds</source>
-            <translation type="unfinished" />
+            <translation>10 సెకన్లు</translation>
         </message>
         <message>
             <source>Quick actions</source>
-            <translation type="unfinished" />
+            <translation>త్వరిత చర్యలు</translation>
         </message>
         <message>
             <source>Shown when you point at a message. Up to four.</source>
-            <translation type="unfinished" />
+            <translation>మీరు సందేశంపై పాయింట్ చేసినప్పుడు కనిపిస్తాయి. నాలుగు వరకు.</translation>
         </message>
         <message>
             <source>Archive</source>
@@ -5467,7 +5558,7 @@ was read on %4.</source>
         </message>
         <message>
             <source>Read</source>
-            <translation type="unfinished" />
+            <translation>చదివినట్లు</translation>
         </message>
         <message>
             <source>Pin</source>
@@ -5479,63 +5570,63 @@ was read on %4.</source>
         </message>
         <message>
             <source>Theme</source>
-            <translation type="unfinished" />
+            <translation>థీమ్</translation>
         </message>
         <message>
             <source>Mail can stay light or dark whatever Wild OS uses.</source>
-            <translation type="unfinished" />
+            <translation>Wild OS ఏది వాడినా, మెయిల్ లైట్ లేదా డార్క్‌గా ఉండవచ్చు.</translation>
         </message>
         <message>
             <source>Follow Wild OS</source>
-            <translation type="unfinished" />
+            <translation>Wild OSను అనుసరించు</translation>
         </message>
         <message>
             <source>Light</source>
-            <translation type="unfinished" />
+            <translation>లైట్</translation>
         </message>
         <message>
             <source>Dark</source>
-            <translation type="unfinished" />
+            <translation>డార్క్</translation>
         </message>
         <message>
             <source>When a message you open counts as read.</source>
-            <translation type="unfinished" />
+            <translation>మీరు తెరిచిన సందేశం ఎప్పుడు చదివినట్లుగా లెక్కించబడుతుంది.</translation>
         </message>
         <message>
             <source>As soon as I open it</source>
-            <translation type="unfinished" />
+            <translation>నేను తెరిచిన వెంటనే</translation>
         </message>
         <message>
             <source>After 2 seconds</source>
-            <translation type="unfinished" />
+            <translation>2 సెకన్ల తర్వాత</translation>
         </message>
         <message>
             <source>After 5 seconds</source>
-            <translation type="unfinished" />
+            <translation>5 సెకన్ల తర్వాత</translation>
         </message>
         <message>
             <source>When I move to another message</source>
-            <translation type="unfinished" />
+            <translation>నేను మరో సందేశానికి వెళ్లినప్పుడు</translation>
         </message>
         <message>
             <source>Never, I'll mark them myself</source>
-            <translation type="unfinished" />
+            <translation>ఎప్పుడూ కాదు, నేనే గుర్తు పెట్టుకుంటాను</translation>
         </message>
         <message>
             <source>What opens once a message leaves the list.</source>
-            <translation type="unfinished" />
+            <translation>సందేశం జాబితా నుండి వెళ్లిన తర్వాత ఏది తెరుచుకుంటుంది.</translation>
         </message>
         <message>
             <source>The next message</source>
-            <translation type="unfinished" />
+            <translation>తదుపరి సందేశం</translation>
         </message>
         <message>
             <source>The previous message</source>
-            <translation type="unfinished" />
+            <translation>మునుపటి సందేశం</translation>
         </message>
         <message>
             <source>Back to the list</source>
-            <translation type="unfinished" />
+            <translation>జాబితాకు తిరిగి</translation>
         </message>
     </context>
     <context>
@@ -5668,7 +5759,7 @@ was read on %4.</source>
         </message>
         <message>
             <source>Your email provider sends these from its own servers, so they go out when this PC is off.</source>
-            <translation type="unfinished" />
+            <translation>మీ ఇమెయిల్ ప్రొవైడర్ వీటిని తన సొంత సర్వర్‌ల నుండి పంపుతుంది, కాబట్టి ఈ PC ఆఫ్‌లో ఉన్నా అవి వెళ్తాయి.</translation>
         </message>
     </context>
     <context>
@@ -5783,35 +5874,35 @@ was read on %4.</source>
         </message>
         <message>
             <source>Message text has</source>
-            <translation type="unfinished" />
+            <translation>సందేశ పాఠంలో ఉన్నది</translation>
         </message>
         <message>
             <source>Larger than %1 KB</source>
-            <translation type="unfinished" />
+            <translation>%1 KB కంటే పెద్దది</translation>
         </message>
         <message>
             <source>Smaller than %1 KB</source>
-            <translation type="unfinished" />
+            <translation>%1 KB కంటే చిన్నది</translation>
         </message>
         <message>
             <source>Received after %1</source>
-            <translation type="unfinished" />
+            <translation>%1 తర్వాత అందినవి</translation>
         </message>
         <message>
             <source>Received before %1</source>
-            <translation type="unfinished" />
+            <translation>%1 ముందు అందినవి</translation>
         </message>
         <message>
             <source>Move to Junk email</source>
-            <translation type="unfinished" />
+            <translation>జంక్ ఇమెయిల్‌కు తరలించు</translation>
         </message>
         <message>
             <source>, keeping the latest</source>
-            <translation type="unfinished" />
+            <translation>, తాజావాటిని ఉంచి</translation>
         </message>
         <message>
             <source>, once older than %1 days</source>
-            <translation type="unfinished" />
+            <translation>, %1 రోజుల కంటే పాతవి అయిన తర్వాత</translation>
         </message>
     </context>
     <context>
@@ -6168,23 +6259,23 @@ was read on %4.</source>
         <name>SourceDialog</name>
         <message>
             <source>Message source</source>
-            <translation type="unfinished" />
+            <translation>సందేశ మూలం</translation>
         </message>
         <message>
             <source>Save message source</source>
-            <translation type="unfinished" />
+            <translation>సందేశ మూలాన్ని సేవ్ చేయి</translation>
         </message>
         <message>
             <source>Email messages (*.eml)</source>
-            <translation type="unfinished" />
+            <translation>ఇమెయిల్ సందేశాలు (*.eml)</translation>
         </message>
         <message>
             <source>Text files (*.txt)</source>
-            <translation type="unfinished" />
+            <translation>టెక్స్ట్ ఫైళ్లు (*.txt)</translation>
         </message>
         <message>
             <source>The file couldn't be saved there. Try another folder.</source>
-            <translation type="unfinished" />
+            <translation>ఫైల్‌ను అక్కడ సేవ్ చేయలేకపోయాము. మరో ఫోల్డర్‌ను ప్రయత్నించండి.</translation>
         </message>
         <message>
             <source>Copy</source>
@@ -6192,7 +6283,7 @@ was read on %4.</source>
         </message>
         <message>
             <source>Save as…</source>
-            <translation type="unfinished" />
+            <translation>ఇలా సేవ్ చేయి…</translation>
         </message>
         <message>
             <source>Close</source>
@@ -6238,27 +6329,27 @@ was read on %4.</source>
         </message>
         <message>
             <source>Messages from %1</source>
-            <translation type="unfinished" />
+            <translation>%1 నుండి సందేశాలు</translation>
         </message>
         <message>
             <source>Sweep</source>
-            <translation type="unfinished" />
+            <translation>స్వీప్</translation>
         </message>
         <message>
             <source>Move all messages from the %1 folder</source>
-            <translation type="unfinished" />
+            <translation>%1 ఫోల్డర్‌లోని అన్ని సందేశాలను తరలించు</translation>
         </message>
         <message>
             <source>Move all messages from the %1 folder and any future messages</source>
-            <translation type="unfinished" />
+            <translation>%1 ఫోల్డర్‌లోని అన్ని సందేశాలను మరియు భవిష్యత్తు సందేశాలను కూడా తరలించు</translation>
         </message>
         <message>
             <source>Always keep the latest message and move the rest</source>
-            <translation type="unfinished" />
+            <translation>తాజా సందేశాన్ని ఎల్లప్పుడూ ఉంచి మిగతావాటిని తరలించు</translation>
         </message>
         <message>
             <source>Always move messages older than 10 days</source>
-            <translation type="unfinished" />
+            <translation>10 రోజుల కంటే పాత సందేశాలను ఎల్లప్పుడూ తరలించు</translation>
         </message>
         <message>
             <source>Move to</source>
@@ -6270,7 +6361,7 @@ was read on %4.</source>
         </message>
         <message>
             <source>OK</source>
-            <translation type="unfinished" />
+            <translation>సరే</translation>
         </message>
     </context>
     <context>

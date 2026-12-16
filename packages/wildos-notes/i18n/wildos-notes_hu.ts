@@ -155,6 +155,26 @@
             <source>Notes couldn't add that picture.</source>
             <translation>A Jegyzetek nem tudta hozzáadni ezt a képet.</translation>
         </message>
+        <message>
+            <source>Undo (Ctrl+Z)</source>
+            <translation>Visszavonás (Ctrl+Z)</translation>
+        </message>
+        <message>
+            <source>Redo (Ctrl+Y)</source>
+            <translation>Újra (Ctrl+Y)</translation>
+        </message>
+        <message>
+            <source>Strikethrough (Ctrl+-)</source>
+            <translation>Áthúzott (Ctrl+-)</translation>
+        </message>
+        <message>
+            <source>Highlight (Ctrl+Alt+H)</source>
+            <translation>Kiemelés (Ctrl+Alt+H)</translation>
+        </message>
+        <message>
+            <source>Numbered list</source>
+            <translation>Számozott lista</translation>
+        </message>
     </context>
     <context>
         <name>Main</name>
@@ -386,6 +406,14 @@
         <message>
             <source>No notes here yet.</source>
             <translation>Itt még nincsenek jegyzetek.</translation>
+        </message>
+        <message>
+            <source>Hide navigation</source>
+            <translation>Navigáció elrejtése</translation>
+        </message>
+        <message>
+            <source>Show navigation</source>
+            <translation>Navigáció megjelenítése</translation>
         </message>
     </context>
     <context>

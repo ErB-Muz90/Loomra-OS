@@ -155,6 +155,26 @@
             <source>Notes couldn't add that picture.</source>
             <translation>Notater kunne ikke legge til det bildet.</translation>
         </message>
+        <message>
+            <source>Undo (Ctrl+Z)</source>
+            <translation>Angre (Ctrl+Z)</translation>
+        </message>
+        <message>
+            <source>Redo (Ctrl+Y)</source>
+            <translation>Gjør om (Ctrl+Y)</translation>
+        </message>
+        <message>
+            <source>Strikethrough (Ctrl+-)</source>
+            <translation>Gjennomstreking (Ctrl+-)</translation>
+        </message>
+        <message>
+            <source>Highlight (Ctrl+Alt+H)</source>
+            <translation>Utheving (Ctrl+Alt+H)</translation>
+        </message>
+        <message>
+            <source>Numbered list</source>
+            <translation>Nummerert liste</translation>
+        </message>
     </context>
     <context>
         <name>Main</name>
@@ -386,6 +406,14 @@
         <message>
             <source>No notes here yet.</source>
             <translation>Ingen notater her ennå.</translation>
+        </message>
+        <message>
+            <source>Hide navigation</source>
+            <translation>Skjul navigasjon</translation>
+        </message>
+        <message>
+            <source>Show navigation</source>
+            <translation>Vis navigasjon</translation>
         </message>
     </context>
     <context>

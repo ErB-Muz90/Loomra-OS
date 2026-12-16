@@ -155,6 +155,26 @@
             <source>Notes couldn't add that picture.</source>
             <translation>Οι Σημειώσεις δεν μπόρεσαν να προσθέσουν αυτή την εικόνα.</translation>
         </message>
+        <message>
+            <source>Undo (Ctrl+Z)</source>
+            <translation>Αναίρεση (Ctrl+Z)</translation>
+        </message>
+        <message>
+            <source>Redo (Ctrl+Y)</source>
+            <translation>Ακύρωση αναίρεσης (Ctrl+Y)</translation>
+        </message>
+        <message>
+            <source>Strikethrough (Ctrl+-)</source>
+            <translation>Διακριτή διαγραφή (Ctrl+-)</translation>
+        </message>
+        <message>
+            <source>Highlight (Ctrl+Alt+H)</source>
+            <translation>Επισήμανση (Ctrl+Alt+H)</translation>
+        </message>
+        <message>
+            <source>Numbered list</source>
+            <translation>Αριθμημένη λίστα</translation>
+        </message>
     </context>
     <context>
         <name>Main</name>
@@ -386,6 +406,14 @@
         <message>
             <source>No notes here yet.</source>
             <translation>Δεν υπάρχουν ακόμη σημειώσεις εδώ.</translation>
+        </message>
+        <message>
+            <source>Hide navigation</source>
+            <translation>Απόκρυψη πλοήγησης</translation>
+        </message>
+        <message>
+            <source>Show navigation</source>
+            <translation>Εμφάνιση πλοήγησης</translation>
         </message>
     </context>
     <context>

@@ -155,6 +155,26 @@
             <source>Notes couldn't add that picture.</source>
             <translation>“便笺”无法添加该图片。</translation>
         </message>
+        <message>
+            <source>Undo (Ctrl+Z)</source>
+            <translation>撤消 (Ctrl+Z)</translation>
+        </message>
+        <message>
+            <source>Redo (Ctrl+Y)</source>
+            <translation>恢复 (Ctrl+Y)</translation>
+        </message>
+        <message>
+            <source>Strikethrough (Ctrl+-)</source>
+            <translation>删除线 (Ctrl+-)</translation>
+        </message>
+        <message>
+            <source>Highlight (Ctrl+Alt+H)</source>
+            <translation>突出显示 (Ctrl+Alt+H)</translation>
+        </message>
+        <message>
+            <source>Numbered list</source>
+            <translation>编号列表</translation>
+        </message>
     </context>
     <context>
         <name>Main</name>
@@ -386,6 +406,14 @@
         <message>
             <source>No notes here yet.</source>
             <translation>这里还没有笔记。</translation>
+        </message>
+        <message>
+            <source>Hide navigation</source>
+            <translation>隐藏导航</translation>
+        </message>
+        <message>
+            <source>Show navigation</source>
+            <translation>显示导航</translation>
         </message>
     </context>
     <context>

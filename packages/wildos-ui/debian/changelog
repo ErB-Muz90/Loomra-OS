@@ -1,3 +1,13 @@
+wildos-ui (0.1.54) trixie; urgency=medium
+
+  * Buttons and controls dim when pressed, at Windows 11's speeds, with
+    lighter shadows, quicker tooltips, accent underlines on focused text
+    boxes and a selection mark that slides in side lists.
+  * Touchpad scrolling glides on after a flick, and text areas scroll
+    smoothly.
+
+ -- Wild OS Developers <dev@wildos.io>  Wed, 16 Dec 2026 11:30:06 +0000
+
 wildos-ui (0.1.53) trixie; urgency=medium
 
   * The Settings rows in the Start button and taskbar menus, and the

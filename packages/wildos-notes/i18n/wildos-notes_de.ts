@@ -155,6 +155,26 @@
             <source>Notes couldn't add that picture.</source>
             <translation>Notizen konnte dieses Bild nicht hinzufügen.</translation>
         </message>
+        <message>
+            <source>Undo (Ctrl+Z)</source>
+            <translation>Rückgängig (Strg+Z)</translation>
+        </message>
+        <message>
+            <source>Redo (Ctrl+Y)</source>
+            <translation>Wiederholen (Strg+Y)</translation>
+        </message>
+        <message>
+            <source>Strikethrough (Ctrl+-)</source>
+            <translation>Durchgestrichen (Strg+-)</translation>
+        </message>
+        <message>
+            <source>Highlight (Ctrl+Alt+H)</source>
+            <translation>Hervorheben (Strg+Alt+H)</translation>
+        </message>
+        <message>
+            <source>Numbered list</source>
+            <translation>Nummerierte Liste</translation>
+        </message>
     </context>
     <context>
         <name>Main</name>
@@ -386,6 +406,14 @@
         <message>
             <source>No notes here yet.</source>
             <translation>Noch keine Notizen.</translation>
+        </message>
+        <message>
+            <source>Hide navigation</source>
+            <translation>Navigation ausblenden</translation>
+        </message>
+        <message>
+            <source>Show navigation</source>
+            <translation>Navigation anzeigen</translation>
         </message>
     </context>
     <context>

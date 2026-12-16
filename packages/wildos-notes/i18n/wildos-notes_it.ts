@@ -155,6 +155,26 @@
             <source>Notes couldn't add that picture.</source>
             <translation>Impossibile aggiungere questa immagine.</translation>
         </message>
+        <message>
+            <source>Undo (Ctrl+Z)</source>
+            <translation>Annulla (Ctrl+Z)</translation>
+        </message>
+        <message>
+            <source>Redo (Ctrl+Y)</source>
+            <translation>Ripeti (Ctrl+Y)</translation>
+        </message>
+        <message>
+            <source>Strikethrough (Ctrl+-)</source>
+            <translation>Barrato (Ctrl+-)</translation>
+        </message>
+        <message>
+            <source>Highlight (Ctrl+Alt+H)</source>
+            <translation>Evidenzia (Ctrl+Alt+H)</translation>
+        </message>
+        <message>
+            <source>Numbered list</source>
+            <translation>Elenco numerato</translation>
+        </message>
     </context>
     <context>
         <name>Main</name>
@@ -386,6 +406,14 @@
         <message>
             <source>No notes here yet.</source>
             <translation>Ancora nessuna nota.</translation>
+        </message>
+        <message>
+            <source>Hide navigation</source>
+            <translation>Nascondi navigazione</translation>
+        </message>
+        <message>
+            <source>Show navigation</source>
+            <translation>Mostra navigazione</translation>
         </message>
     </context>
     <context>

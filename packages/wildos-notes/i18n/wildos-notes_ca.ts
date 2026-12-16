@@ -155,6 +155,26 @@
             <source>Notes couldn't add that picture.</source>
             <translation>Notes no ha pogut afegir aquesta imatge.</translation>
         </message>
+        <message>
+            <source>Undo (Ctrl+Z)</source>
+            <translation>Desfés (Ctrl+Z)</translation>
+        </message>
+        <message>
+            <source>Redo (Ctrl+Y)</source>
+            <translation>Refés (Ctrl+Y)</translation>
+        </message>
+        <message>
+            <source>Strikethrough (Ctrl+-)</source>
+            <translation>Ratllat (Ctrl+-)</translation>
+        </message>
+        <message>
+            <source>Highlight (Ctrl+Alt+H)</source>
+            <translation>Ressalta (Ctrl+Alt+H)</translation>
+        </message>
+        <message>
+            <source>Numbered list</source>
+            <translation>Llista numerada</translation>
+        </message>
     </context>
     <context>
         <name>Main</name>
@@ -386,6 +406,14 @@
         <message>
             <source>No notes here yet.</source>
             <translation>Encara no hi ha notes aquí.</translation>
+        </message>
+        <message>
+            <source>Hide navigation</source>
+            <translation>Amaga la navegació</translation>
+        </message>
+        <message>
+            <source>Show navigation</source>
+            <translation>Mostra la navegació</translation>
         </message>
     </context>
     <context>

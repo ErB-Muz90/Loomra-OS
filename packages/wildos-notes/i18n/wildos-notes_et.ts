@@ -155,6 +155,26 @@
             <source>Notes couldn't add that picture.</source>
             <translation>Märkmed ei saanud seda pilti lisada.</translation>
         </message>
+        <message>
+            <source>Undo (Ctrl+Z)</source>
+            <translation>Võta tagasi (Ctrl+Z)</translation>
+        </message>
+        <message>
+            <source>Redo (Ctrl+Y)</source>
+            <translation>Tee uuesti (Ctrl+Y)</translation>
+        </message>
+        <message>
+            <source>Strikethrough (Ctrl+-)</source>
+            <translation>Läbikriipsutus (Ctrl+-)</translation>
+        </message>
+        <message>
+            <source>Highlight (Ctrl+Alt+H)</source>
+            <translation>Esiletõst (Ctrl+Alt+H)</translation>
+        </message>
+        <message>
+            <source>Numbered list</source>
+            <translation>Nummerdatud loend</translation>
+        </message>
     </context>
     <context>
         <name>Main</name>
@@ -386,6 +406,14 @@
         <message>
             <source>No notes here yet.</source>
             <translation>Märkmeid siin veel pole.</translation>
+        </message>
+        <message>
+            <source>Hide navigation</source>
+            <translation>Peida navigeerimine</translation>
+        </message>
+        <message>
+            <source>Show navigation</source>
+            <translation>Näita navigeerimist</translation>
         </message>
     </context>
     <context>

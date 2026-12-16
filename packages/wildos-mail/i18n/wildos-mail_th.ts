@@ -427,19 +427,19 @@
         </message>
         <message>
             <source>Meeting link</source>
-            <translation type="unfinished" />
+            <translation>เชื่อมโยงการประชุม</translation>
         </message>
         <message>
             <source>Join</source>
-            <translation type="unfinished" />
+            <translation>เข้าร่วม</translation>
         </message>
         <message>
             <source>Nothing coming up</source>
-            <translation type="unfinished" />
+            <translation>ไม่มีรายการที่จะถึง</translation>
         </message>
         <message>
             <source>Events in the next %1 days show here.</source>
-            <translation type="unfinished" />
+            <translation>กิจกรรมใน %1 วันข้างหน้าจะแสดงที่นี่</translation>
         </message>
     </context>
     <context>
@@ -625,11 +625,11 @@
         </message>
         <message>
             <source>Join the meeting: %1</source>
-            <translation type="unfinished" />
+            <translation>เข้าร่วมการประชุม: %1</translation>
         </message>
         <message>
             <source>Continues</source>
-            <translation type="unfinished" />
+            <translation>ต่อเนื่อง</translation>
         </message>
         <message>
             <source>Today</source>
@@ -641,7 +641,7 @@
         </message>
         <message>
             <source>Nothing on the calendar.</source>
-            <translation type="unfinished" />
+            <translation>ไม่มีรายการในปฏิทิน</translation>
         </message>
         <message>
             <source>Print</source>
@@ -649,11 +649,11 @@
         </message>
         <message>
             <source>%1 (UTC%2%3:%4)</source>
-            <translation type="unfinished" />
+            <translation>%1 (UTC%2%3:%4)</translation>
         </message>
         <message>
             <source>This invitation doesn't say who sent it, so a new time can't be proposed.</source>
-            <translation type="unfinished" />
+            <translation>คำเชิญนี้ไม่ได้ระบุว่าใครเป็นผู้ส่ง จึงเสนอเวลาใหม่ไม่ได้</translation>
         </message>
         <message>
             <source>Invitation</source>
@@ -918,15 +918,15 @@
         </message>
         <message>
             <source>Agenda</source>
-            <translation type="unfinished" />
+            <translation>วาระ</translation>
         </message>
         <message>
             <source>Previous 30 days</source>
-            <translation type="unfinished" />
+            <translation>30 วันที่ผ่านมา</translation>
         </message>
         <message>
             <source>Next 30 days</source>
-            <translation type="unfinished" />
+            <translation>30 วันถัดไป</translation>
         </message>
         <message>
             <source>Print</source>
@@ -934,11 +934,11 @@
         </message>
         <message>
             <source>Hide the calendars</source>
-            <translation type="unfinished" />
+            <translation>ซ่อนปฏิทิน</translation>
         </message>
         <message>
             <source>Show the calendars</source>
-            <translation type="unfinished" />
+            <translation>แสดงปฏิทิน</translation>
         </message>
     </context>
     <context>
@@ -1109,11 +1109,11 @@
         </message>
         <message>
             <source>Second time zone</source>
-            <translation type="unfinished" />
+            <translation>เขตเวลาที่สอง</translation>
         </message>
         <message>
             <source>Shown beside the hours in Day and Week.</source>
-            <translation type="unfinished" />
+            <translation>แสดงข้างเวลาในมุมมองวันและสัปดาห์</translation>
         </message>
         <message>
             <source>None</source>
@@ -1124,15 +1124,15 @@
         <name>Categories</name>
         <message>
             <source>New category…</source>
-            <translation type="unfinished" />
+            <translation>ประเภทใหม่…</translation>
         </message>
         <message>
             <source>Manage categories</source>
-            <translation type="unfinished" />
+            <translation>จัดการประเภท</translation>
         </message>
         <message>
             <source>New category</source>
-            <translation type="unfinished" />
+            <translation>ประเภทใหม่</translation>
         </message>
         <message>
             <source>Name</source>
@@ -1140,7 +1140,7 @@
         </message>
         <message>
             <source>There's already a category with this name.</source>
-            <translation type="unfinished" />
+            <translation>มีประเภทที่ใช้ชื่อนี้อยู่แล้ว</translation>
         </message>
         <message>
             <source>Cancel</source>
@@ -1152,19 +1152,19 @@
         </message>
         <message>
             <source>No categories yet.</source>
-            <translation type="unfinished" />
+            <translation>ยังไม่มีประเภท</translation>
         </message>
         <message>
             <source>Colour of %1</source>
-            <translation type="unfinished" />
+            <translation>สีของ %1</translation>
         </message>
         <message>
             <source>Delete %1</source>
-            <translation type="unfinished" />
+            <translation>ลบ %1</translation>
         </message>
         <message>
             <source>Click a colour to change it. Deleting a category takes it off this list; messages keep their label on the server.</source>
-            <translation type="unfinished" />
+            <translation>คลิกสีเพื่อเปลี่ยน การลบประเภทจะนำออกจากรายการนี้ ส่วนข้อความจะยังมีป้ายกำกับอยู่บนเซิร์ฟเวอร์</translation>
         </message>
         <message>
             <source>Done</source>
@@ -1243,27 +1243,27 @@
         </message>
         <message>
             <source>Schedule send</source>
-            <translation type="unfinished" />
+            <translation>กำหนดเวลาส่ง</translation>
         </message>
         <message>
             <source>Tomorrow morning</source>
-            <translation type="unfinished" />
+            <translation>พรุ่งนี้เช้า</translation>
         </message>
         <message>
             <source>Tomorrow afternoon</source>
-            <translation type="unfinished" />
+            <translation>พรุ่งนี้บ่าย</translation>
         </message>
         <message>
             <source>Monday morning</source>
-            <translation type="unfinished" />
+            <translation>เช้าวันจันทร์</translation>
         </message>
         <message>
             <source>Custom time</source>
-            <translation type="unfinished" />
+            <translation>เวลาที่กำหนดเอง</translation>
         </message>
         <message>
             <source>Pick a time that hasn't passed yet.</source>
-            <translation type="unfinished" />
+            <translation>เลือกเวลาที่ยังไม่ผ่านไป</translation>
         </message>
         <message>
             <source>Black</source>
@@ -1303,23 +1303,23 @@
         </message>
         <message>
             <source>No highlight</source>
-            <translation type="unfinished" />
+            <translation>ไม่มีการเน้น</translation>
         </message>
         <message>
             <source>%1 by %2</source>
-            <translation type="unfinished" />
+            <translation>%1 โดย %2</translation>
         </message>
         <message>
             <source>Templates</source>
-            <translation type="unfinished" />
+            <translation>เทมเพลต</translation>
         </message>
         <message>
             <source>Remove a template</source>
-            <translation type="unfinished" />
+            <translation>ลบเทมเพลต</translation>
         </message>
         <message>
             <source>Save this message as a template</source>
-            <translation type="unfinished" />
+            <translation>บันทึกข้อความนี้เป็นเทมเพลต</translation>
         </message>
         <message>
             <source>Importance</source>
@@ -1327,35 +1327,35 @@
         </message>
         <message>
             <source>High importance</source>
-            <translation type="unfinished" />
+            <translation>ความสำคัญสูง</translation>
         </message>
         <message>
             <source>Low importance</source>
-            <translation type="unfinished" />
+            <translation>ความสำคัญต่ำ</translation>
         </message>
         <message>
             <source>Request a read receipt</source>
-            <translation type="unfinished" />
+            <translation>ขอใบตอบรับการอ่าน</translation>
         </message>
         <message>
             <source>Request a delivery receipt</source>
-            <translation type="unfinished" />
+            <translation>ขอใบตอบรับการส่งถึง</translation>
         </message>
         <message>
             <source>Show Reply to</source>
-            <translation type="unfinished" />
+            <translation>แสดงตอบกลับถึง</translation>
         </message>
         <message>
             <source>Save as a template</source>
-            <translation type="unfinished" />
+            <translation>บันทึกเป็นเทมเพลต</translation>
         </message>
         <message>
             <source>Templates keep this message's words and subject, ready to put in a new one.</source>
-            <translation type="unfinished" />
+            <translation>เทมเพลตจะเก็บข้อความและหัวเรื่องของข้อความนี้ไว้ พร้อมใช้ในข้อความใหม่</translation>
         </message>
         <message>
             <source>Template name</source>
-            <translation type="unfinished" />
+            <translation>ชื่อเทมเพลต</translation>
         </message>
         <message>
             <source>Cancel</source>
@@ -1375,11 +1375,11 @@
         </message>
         <message>
             <source>Insert a picture</source>
-            <translation type="unfinished" />
+            <translation>แทรกรูปภาพ</translation>
         </message>
         <message>
             <source>Pictures (*.png *.jpg *.jpeg *.gif *.webp *.bmp)</source>
-            <translation type="unfinished" />
+            <translation>รูปภาพ (*.png *.jpg *.jpeg *.gif *.webp *.bmp)</translation>
         </message>
         <message>
             <source>New message</source>
@@ -1391,11 +1391,11 @@
         </message>
         <message>
             <source>Close and keep the draft</source>
-            <translation type="unfinished" />
+            <translation>ปิดและเก็บฉบับร่างไว้</translation>
         </message>
         <message>
             <source>From, %1</source>
-            <translation type="unfinished" />
+            <translation>จาก %1</translation>
         </message>
         <message>
             <source>Reply to</source>
@@ -1403,31 +1403,31 @@
         </message>
         <message>
             <source>Bold (Ctrl+B)</source>
-            <translation type="unfinished" />
+            <translation>ตัวหนา (Ctrl+B)</translation>
         </message>
         <message>
             <source>Italic (Ctrl+I)</source>
-            <translation type="unfinished" />
+            <translation>ตัวเอียง (Ctrl+I)</translation>
         </message>
         <message>
             <source>Underline (Ctrl+U)</source>
-            <translation type="unfinished" />
+            <translation>ขีดเส้นใต้ (Ctrl+U)</translation>
         </message>
         <message>
             <source>Font colour</source>
-            <translation type="unfinished" />
+            <translation>สีแบบอักษร</translation>
         </message>
         <message>
             <source>Highlight</source>
-            <translation type="unfinished" />
+            <translation>ไฮไลต์</translation>
         </message>
         <message>
             <source>Bullets</source>
-            <translation type="unfinished">สัญลักษณ์แสดงหัวข้อย่อย</translation>
+            <translation>สัญลักษณ์แสดงหัวข้อย่อย</translation>
         </message>
         <message>
             <source>Numbering</source>
-            <translation type="unfinished">การกำหนดหมายเลข</translation>
+            <translation>การกำหนดหมายเลข</translation>
         </message>
         <message>
             <source>Link</source>
@@ -1439,11 +1439,11 @@
         </message>
         <message>
             <source>Table</source>
-            <translation type="unfinished" />
+            <translation>ตาราง</translation>
         </message>
         <message>
             <source>Emoji</source>
-            <translation type="unfinished" />
+            <translation>อีโมจิ</translation>
         </message>
         <message>
             <source>Signature</source>
@@ -1455,7 +1455,7 @@
         </message>
         <message>
             <source>More options</source>
-            <translation type="unfinished" />
+            <translation>ตัวเลือกเพิ่มเติม</translation>
         </message>
     </context>
     <context>
@@ -1474,7 +1474,7 @@
         </message>
         <message>
             <source>Scheduled for %1. It waits in the Outbox until then.</source>
-            <translation type="unfinished" />
+            <translation>กำหนดส่งเวลา %1 จะรออยู่ในกล่องจดหมายออกจนถึงเวลานั้น</translation>
         </message>
     </context>
     <context>
@@ -1501,7 +1501,7 @@
         </message>
         <message>
             <source>Template</source>
-            <translation type="unfinished" />
+            <translation>เทมเพลต</translation>
         </message>
     </context>
     <context>
@@ -1604,19 +1604,19 @@
         </message>
         <message>
             <source>Change photo</source>
-            <translation type="unfinished" />
+            <translation>เปลี่ยนรูปภาพ</translation>
         </message>
         <message>
             <source>Add photo</source>
-            <translation type="unfinished" />
+            <translation>เพิ่มรูปภาพ</translation>
         </message>
         <message>
             <source>Choose a photo</source>
-            <translation type="unfinished" />
+            <translation>เลือกรูปภาพ</translation>
         </message>
         <message>
             <source>Pictures (*.jpg *.jpeg *.png *.webp *.heic *.bmp)</source>
-            <translation type="unfinished" />
+            <translation>รูปภาพ (*.jpg *.jpeg *.png *.webp *.heic *.bmp)</translation>
         </message>
     </context>
     <context>
@@ -1631,11 +1631,11 @@
         </message>
         <message>
             <source>Date</source>
-            <translation type="unfinished" />
+            <translation>วันที่</translation>
         </message>
         <message>
             <source>Time</source>
-            <translation type="unfinished" />
+            <translation>เวลา</translation>
         </message>
         <message>
             <source>Cancel</source>
@@ -1661,7 +1661,7 @@
         <name>EmojiPicker</name>
         <message>
             <source>Emoji</source>
-            <translation type="unfinished" />
+            <translation>อีโมจิ</translation>
         </message>
     </context>
     <context>
@@ -1844,19 +1844,19 @@
         </message>
         <message>
             <source>Set the start and end in another time zone</source>
-            <translation type="unfinished" />
+            <translation>ตั้งเวลาเริ่มและสิ้นสุดในเขตเวลาอื่น</translation>
         </message>
         <message>
             <source>Attach</source>
-            <translation type="unfinished" />
+            <translation>แนบ</translation>
         </message>
         <message>
             <source>Add files to this event. Invitations carry them.</source>
-            <translation type="unfinished" />
+            <translation>เพิ่มไฟล์ลงในกิจกรรมนี้ คำเชิญจะส่งไฟล์ไปด้วย</translation>
         </message>
         <message>
             <source>Title</source>
-            <translation type="unfinished" />
+            <translation>ชื่อเรื่อง</translation>
         </message>
         <message>
             <source>People</source>
@@ -1864,51 +1864,51 @@
         </message>
         <message>
             <source>Starts and ends</source>
-            <translation type="unfinished" />
+            <translation>เริ่มและสิ้นสุด</translation>
         </message>
         <message>
             <source>%1, this calendar's</source>
-            <translation type="unfinished" />
+            <translation>%1 ของปฏิทินนี้</translation>
         </message>
         <message>
             <source>Times above are in this zone.</source>
-            <translation type="unfinished" />
+            <translation>เวลาด้านบนอยู่ในเขตเวลานี้</translation>
         </message>
         <message>
             <source>Location</source>
-            <translation type="unfinished" />
+            <translation>สถานที่</translation>
         </message>
         <message>
             <source>Meeting link</source>
-            <translation type="unfinished" />
+            <translation>เชื่อมโยงการประชุม</translation>
         </message>
         <message>
             <source>Paste a link</source>
-            <translation type="unfinished" />
+            <translation>วางลิงก์</translation>
         </message>
         <message>
             <source>Join</source>
-            <translation type="unfinished" />
+            <translation>เข้าร่วม</translation>
         </message>
         <message>
             <source>Paste a Teams, Meet or Zoom link. Invites carry it, and a Join button shows on the event and its reminder.</source>
-            <translation type="unfinished" />
+            <translation>วางลิงก์ Teams, Meet หรือ Zoom คำเชิญจะส่งลิงก์ไปด้วย และจะมีปุ่มเข้าร่วมแสดงบนกิจกรรมและการเตือนของกิจกรรม</translation>
         </message>
         <message>
             <source>Category</source>
-            <translation type="unfinished" />
+            <translation>ประเภท</translation>
         </message>
         <message>
             <source>No category</source>
-            <translation type="unfinished" />
+            <translation>ไม่มีประเภท</translation>
         </message>
         <message>
             <source>Reminder and calendar</source>
-            <translation type="unfinished" />
+            <translation>การเตือนและปฏิทิน</translation>
         </message>
         <message>
             <source>Attachments</source>
-            <translation type="unfinished" />
+            <translation>ไฟล์แนบ</translation>
         </message>
         <message>
             <source>Remove</source>
@@ -1916,7 +1916,7 @@
         </message>
         <message>
             <source>Open %1</source>
-            <translation type="unfinished" />
+            <translation>เปิด %1</translation>
         </message>
         <message>
             <source>Notes</source>
@@ -2053,19 +2053,19 @@
         </message>
         <message>
             <source>Meeting link</source>
-            <translation type="unfinished" />
+            <translation>เชื่อมโยงการประชุม</translation>
         </message>
         <message>
             <source>Join</source>
-            <translation type="unfinished" />
+            <translation>เข้าร่วม</translation>
         </message>
         <message>
             <source>1 attachment</source>
-            <translation type="unfinished" />
+            <translation>ไฟล์แนบ 1 ไฟล์</translation>
         </message>
         <message>
             <source>%1 attachments</source>
-            <translation type="unfinished" />
+            <translation>ไฟล์แนบ %1 ไฟล์</translation>
         </message>
     </context>
     <context>
@@ -2093,6 +2093,20 @@
         <message>
             <source>Move to top</source>
             <translation>ย้ายไปบนสุด</translation>
+        </message>
+        <message>
+            <source>Can't reach %1</source>
+            <translation>เข้าถึง %1 ไม่ได้</translation>
+        </message>
+        <message>
+            <source>Updated just now</source>
+            <translation>อัปเดตเมื่อสักครู่</translation>
+        </message>
+        <message numerus="yes">
+            <source>Updated %n min ago</source>
+            <translation>
+                <numerusform>อัปเดตเมื่อ %n นาทีที่แล้ว</numerusform>
+            </translation>
         </message>
     </context>
     <context>
@@ -2261,19 +2275,19 @@
         </message>
         <message>
             <source>New time proposed: %1</source>
-            <translation type="unfinished" />
+            <translation>เสนอเวลาใหม่แล้ว: %1</translation>
         </message>
         <message>
             <source>Could we move this to %1?</source>
-            <translation type="unfinished" />
+            <translation>ย้ายไปเป็น %1 ได้ไหม</translation>
         </message>
         <message>
             <source>New time proposed</source>
-            <translation type="unfinished" />
+            <translation>เสนอเวลาใหม่แล้ว</translation>
         </message>
         <message>
             <source>Propose new time</source>
-            <translation type="unfinished" />
+            <translation>เสนอเวลาใหม่</translation>
         </message>
         <message>
             <source>Forward</source>
@@ -2289,7 +2303,7 @@
         </message>
         <message>
             <source>Add a note (optional)</source>
-            <translation type="unfinished" />
+            <translation>เพิ่มหมายเหตุ (ไม่บังคับ)</translation>
         </message>
         <message>
             <source>Cancel</source>
@@ -2716,19 +2730,19 @@
         </message>
         <message>
             <source>Sends %1</source>
-            <translation type="unfinished" />
+            <translation>ส่งเวลา %1</translation>
         </message>
         <message>
             <source>The folder couldn't be moved. Try again in a moment.</source>
-            <translation type="unfinished" />
+            <translation>ย้ายโฟลเดอร์ไม่ได้ ลองอีกครั้งในอีกสักครู่</translation>
         </message>
         <message>
             <source>Your email provider didn't accept the sign-in for automatic replies.</source>
-            <translation type="unfinished" />
+            <translation>ผู้ให้บริการอีเมลของคุณไม่ยอมรับการลงชื่อเข้าใช้สำหรับการตอบกลับอัตโนมัติ</translation>
         </message>
         <message>
             <source>Your email provider didn't save the automatic reply. %1</source>
-            <translation type="unfinished" />
+            <translation>ผู้ให้บริการอีเมลของคุณไม่ได้บันทึกการตอบกลับอัตโนมัติ %1</translation>
         </message>
         <message>
             <source>1 person</source>
@@ -2740,19 +2754,27 @@
         </message>
         <message>
             <source>Mail from %1 now goes to Junk email.</source>
-            <translation type="unfinished" />
+            <translation>จดหมายจาก %1 จะไปยังอีเมลขยะจากนี้ไป</translation>
         </message>
         <message>
             <source>Mail from %1 will never go to Junk email.</source>
-            <translation type="unfinished" />
+            <translation>จดหมายจาก %1 จะไม่ไปยังอีเมลขยะอีก</translation>
         </message>
         <message>
             <source>Sweep: %1</source>
-            <translation type="unfinished" />
+            <translation>กวาดล้าง: %1</translation>
         </message>
         <message>
             <source>This message isn't on this PC yet, and the server couldn't be reached.</source>
-            <translation type="unfinished" />
+            <translation>ข้อความนี้ยังไม่อยู่ในพีซีเครื่องนี้ และเชื่อมต่อเซิร์ฟเวอร์ไม่ได้</translation>
+        </message>
+        <message>
+            <source>Couldn't send. Open it to check the addresses, or delete it.</source>
+            <translation>ส่งไม่ได้ เปิดดูเพื่อตรวจสอบที่อยู่ หรือลบทิ้ง</translation>
+        </message>
+        <message>
+            <source>A message in the Outbox couldn't be sent after several tries. Open the Outbox to check it. %1</source>
+            <translation>ข้อความในกล่องจดหมายออกส่งไม่ได้หลังจากลองหลายครั้ง เปิดกล่องจดหมายออกเพื่อตรวจสอบ %1</translation>
         </message>
     </context>
     <context>
@@ -3154,23 +3176,23 @@ Move an account up or down: Alt+Up, Alt+Down</source>
         </message>
         <message>
             <source>FW: %1</source>
-            <translation type="unfinished" />
+            <translation>FW: %1</translation>
         </message>
         <message>
             <source>Categorise</source>
-            <translation type="unfinished" />
+            <translation>จัดประเภท</translation>
         </message>
         <message>
             <source>Quick steps</source>
-            <translation type="unfinished" />
+            <translation>ขั้นตอนด่วน</translation>
         </message>
         <message>
             <source>Reading pane: on the bottom</source>
-            <translation type="unfinished" />
+            <translation>บานหน้าต่างการอ่าน: ด้านล่าง</translation>
         </message>
         <message>
             <source>Scheduled for %1. It waits in the Outbox until then.</source>
-            <translation type="unfinished" />
+            <translation>กำหนดส่งเวลา %1 จะรออยู่ในกล่องจดหมายออกจนถึงเวลานั้น</translation>
         </message>
         <message>
             <source>(No subject)</source>
@@ -3182,7 +3204,7 @@ Move an account up or down: Alt+Up, Alt+Down</source>
         </message>
         <message>
             <source>Subject: %1</source>
-            <translation type="unfinished" />
+            <translation>หัวเรื่อง: %1</translation>
         </message>
         <message>
             <source>Move to folder</source>
@@ -3194,51 +3216,51 @@ Move an account up or down: Alt+Up, Alt+Down</source>
         </message>
         <message>
             <source>Reply and delete</source>
-            <translation type="unfinished" />
+            <translation>ตอบกลับและลบ</translation>
         </message>
         <message>
             <source>Select a message first.</source>
-            <translation type="unfinished" />
+            <translation>เลือกข้อความก่อน</translation>
         </message>
         <message>
             <source>%1 moves mail in another account.</source>
-            <translation type="unfinished" />
+            <translation>%1 ย้ายจดหมายในบัญชีอื่น</translation>
         </message>
         <message>
             <source>New quick step</source>
-            <translation type="unfinished" />
+            <translation>ขั้นตอนด่วนใหม่</translation>
         </message>
         <message>
             <source>Categorise and move…</source>
-            <translation type="unfinished" />
+            <translation>จัดประเภทและย้าย…</translation>
         </message>
         <message>
             <source>Categorise and move</source>
-            <translation type="unfinished" />
+            <translation>จัดประเภทและย้าย</translation>
         </message>
         <message>
             <source>Manage quick steps</source>
-            <translation type="unfinished" />
+            <translation>จัดการขั้นตอนด่วน</translation>
         </message>
         <message>
             <source>Sweep…</source>
-            <translation type="unfinished" />
+            <translation>กวาดล้าง…</translation>
         </message>
         <message>
             <source>Block sender</source>
-            <translation type="unfinished" />
+            <translation>บล็อกผู้ส่ง</translation>
         </message>
         <message>
             <source>Never block sender</source>
-            <translation type="unfinished" />
+            <translation>ไม่บล็อกผู้ส่ง</translation>
         </message>
         <message>
             <source>View message source</source>
-            <translation type="unfinished" />
+            <translation>ดูต้นฉบับข้อความ</translation>
         </message>
         <message>
             <source>Choose a date</source>
-            <translation type="unfinished" />
+            <translation>เลือกวันที่</translation>
         </message>
         <message>
             <source>Today</source>
@@ -3250,11 +3272,11 @@ Move an account up or down: Alt+Up, Alt+Down</source>
         </message>
         <message>
             <source>No date</source>
-            <translation type="unfinished" />
+            <translation>ไม่มีวันที่</translation>
         </message>
         <message>
             <source>Custom…</source>
-            <translation type="unfinished" />
+            <translation>กำหนดเอง…</translation>
         </message>
         <message>
             <source>Mark complete</source>
@@ -3266,43 +3288,43 @@ Move an account up or down: Alt+Up, Alt+Down</source>
         </message>
         <message>
             <source>Top level</source>
-            <translation type="unfinished" />
+            <translation>ระดับบนสุด</translation>
         </message>
         <message>
             <source>Remove from Favourites</source>
-            <translation type="unfinished" />
+            <translation>เอาออกจากรายการโปรด</translation>
         </message>
         <message>
             <source>Add to Favourites</source>
-            <translation type="unfinished" />
+            <translation>เพิ่มในรายการโปรด</translation>
         </message>
         <message>
             <source>New subfolder</source>
-            <translation type="unfinished" />
+            <translation>โฟลเดอร์ย่อยใหม่</translation>
         </message>
         <message>
             <source>Move</source>
-            <translation type="unfinished" />
+            <translation>ย้าย</translation>
         </message>
         <message>
             <source>It had already gone.</source>
-            <translation type="unfinished" />
+            <translation>ไม่มีแล้ว</translation>
         </message>
         <message>
             <source>Sending stopped. The message is in Drafts.</source>
-            <translation type="unfinished" />
+            <translation>หยุดการส่งแล้ว ข้อความอยู่ในฉบับร่าง</translation>
         </message>
         <message>
             <source>Hide the folder pane</source>
-            <translation type="unfinished" />
+            <translation>ซ่อนบานหน้าต่างโฟลเดอร์</translation>
         </message>
         <message>
             <source>Show the folder pane</source>
-            <translation type="unfinished" />
+            <translation>แสดงบานหน้าต่างโฟลเดอร์</translation>
         </message>
         <message>
             <source>More</source>
-            <translation type="unfinished">เพิ่มเติม</translation>
+            <translation>เพิ่มเติม</translation>
         </message>
     </context>
     <context>
@@ -3357,7 +3379,7 @@ Move an account up or down: Alt+Up, Alt+Down</source>
         </message>
         <message>
             <source>Current folder</source>
-            <translation type="unfinished" />
+            <translation>โฟลเดอร์ปัจจุบัน</translation>
         </message>
         <message>
             <source>Inbox</source>
@@ -3369,27 +3391,27 @@ Move an account up or down: Alt+Up, Alt+Down</source>
         </message>
         <message>
             <source>All folders</source>
-            <translation type="unfinished" />
+            <translation>ทุกโฟลเดอร์</translation>
         </message>
         <message>
             <source>Date: this week</source>
-            <translation type="unfinished" />
+            <translation>วันที่: สัปดาห์นี้</translation>
         </message>
         <message>
             <source>Date: this month</source>
-            <translation type="unfinished" />
+            <translation>วันที่: เดือนนี้</translation>
         </message>
         <message>
             <source>Date: this year</source>
-            <translation type="unfinished" />
+            <translation>วันที่: ปีนี้</translation>
         </message>
         <message>
             <source>Date: %1 to %2</source>
-            <translation type="unfinished" />
+            <translation>วันที่: %1 ถึง %2</translation>
         </message>
         <message>
             <source>Date</source>
-            <translation type="unfinished" />
+            <translation>วันที่</translation>
         </message>
         <message>
             <source>Sort</source>
@@ -3397,7 +3419,7 @@ Move an account up or down: Alt+Up, Alt+Down</source>
         </message>
         <message>
             <source>Search in</source>
-            <translation type="unfinished" />
+            <translation>ค้นหาใน</translation>
         </message>
         <message>
             <source>From: %1</source>
@@ -3409,35 +3431,35 @@ Move an account up or down: Alt+Up, Alt+Down</source>
         </message>
         <message>
             <source>Anyone</source>
-            <translation type="unfinished" />
+            <translation>ทุกคน</translation>
         </message>
         <message>
             <source>Folder: %1</source>
-            <translation type="unfinished" />
+            <translation>โฟลเดอร์: %1</translation>
         </message>
         <message>
             <source>Folder: all</source>
-            <translation type="unfinished" />
+            <translation>โฟลเดอร์: ทั้งหมด</translation>
         </message>
         <message>
             <source>1 result, searching subjects and message text</source>
-            <translation type="unfinished" />
+            <translation>1 ผลลัพธ์ จากการค้นหาหัวเรื่องและข้อความ</translation>
         </message>
         <message>
             <source>%1 results, searching subjects and message text</source>
-            <translation type="unfinished" />
+            <translation>%1 ผลลัพธ์ จากการค้นหาหัวเรื่องและข้อความ</translation>
         </message>
         <message>
             <source>Include Deleted items and Junk</source>
-            <translation type="unfinished" />
+            <translation>รวมรายการที่ลบและอีเมลขยะ</translation>
         </message>
         <message>
             <source>Also search the server</source>
-            <translation type="unfinished" />
+            <translation>ค้นหาในเซิร์ฟเวอร์ด้วย</translation>
         </message>
         <message>
             <source>Any time</source>
-            <translation type="unfinished" />
+            <translation>ทุกเวลา</translation>
         </message>
         <message>
             <source>This week</source>
@@ -3445,19 +3467,19 @@ Move an account up or down: Alt+Up, Alt+Down</source>
         </message>
         <message>
             <source>This month</source>
-            <translation type="unfinished" />
+            <translation>เดือนนี้</translation>
         </message>
         <message>
             <source>This year</source>
-            <translation type="unfinished" />
+            <translation>ปีนี้</translation>
         </message>
         <message>
             <source>Custom…</source>
-            <translation type="unfinished" />
+            <translation>กำหนดเอง…</translation>
         </message>
         <message>
             <source>Choose dates</source>
-            <translation type="unfinished" />
+            <translation>เลือกวันที่</translation>
         </message>
         <message>
             <source>%1 to %2</source>
@@ -3469,15 +3491,15 @@ Move an account up or down: Alt+Up, Alt+Down</source>
         </message>
         <message>
             <source>Search</source>
-            <translation type="unfinished" />
+            <translation>ค้นหา</translation>
         </message>
         <message>
             <source>Category</source>
-            <translation type="unfinished" />
+            <translation>ประเภท</translation>
         </message>
         <message>
             <source>Sort by</source>
-            <translation type="unfinished" />
+            <translation>เรียงตาม</translation>
         </message>
         <message>
             <source>Subject</source>
@@ -3485,23 +3507,41 @@ Move an account up or down: Alt+Up, Alt+Down</source>
         </message>
         <message>
             <source>Size</source>
-            <translation type="unfinished" />
+            <translation>ขนาด</translation>
         </message>
         <message>
             <source>Flagged first</source>
-            <translation type="unfinished" />
+            <translation>ติดธงก่อน</translation>
         </message>
         <message>
             <source>Unread first</source>
-            <translation type="unfinished" />
+            <translation>ยังไม่ได้อ่านก่อน</translation>
         </message>
         <message>
             <source>Newest on top</source>
-            <translation type="unfinished" />
+            <translation>ใหม่ที่สุดอยู่บน</translation>
         </message>
         <message>
             <source>Oldest on top</source>
-            <translation type="unfinished" />
+            <translation>เก่าที่สุดอยู่บน</translation>
+        </message>
+        <message>
+            <source>Delete for good?</source>
+            <translation>ลบถาวรหรือไม่</translation>
+        </message>
+        <message>
+            <source>The selected messages are deleted for good, from your email provider too, and can't be put back.</source>
+            <translation>ข้อความที่เลือกจะถูกลบถาวร รวมถึงจากผู้ให้บริการอีเมลของคุณด้วย และกู้คืนไม่ได้</translation>
+        </message>
+        <message>
+            <source>Delete</source>
+            <translation>ลบ</translation>
+        </message>
+        <message numerus="yes">
+            <source>Move %n messages</source>
+            <translation>
+                <numerusform>ย้าย %n ข้อความ</numerusform>
+            </translation>
         </message>
     </context>
     <context>
@@ -3544,15 +3584,15 @@ Move an account up or down: Alt+Up, Alt+Down</source>
         </message>
         <message>
             <source>To do</source>
-            <translation type="unfinished" />
+            <translation>ที่ต้องทำ</translation>
         </message>
         <message>
             <source>Family</source>
-            <translation type="unfinished" />
+            <translation>ครอบครัว</translation>
         </message>
         <message>
             <source>Bills</source>
-            <translation type="unfinished" />
+            <translation>ใบเรียกเก็บเงิน</translation>
         </message>
         <message>
             <source>Flagged</source>
@@ -3636,7 +3676,7 @@ Subject: %4</source>
         </message>
         <message>
             <source>Read: %1</source>
-            <translation type="unfinished" />
+            <translation>อ่านแล้ว: %1</translation>
         </message>
         <message>
             <source>Your message
@@ -3646,7 +3686,13 @@ Subject: %2
 Sent: %3
 
 was read on %4.</source>
-            <translation type="unfinished" />
+            <translation>ข้อความของคุณ
+
+ถึง: %1
+หัวเรื่อง: %2
+ส่งเมื่อ: %3
+
+ถูกอ่านเมื่อ %4</translation>
         </message>
     </context>
     <context>
@@ -3782,6 +3828,12 @@ was read on %4.</source>
             <source>Send</source>
             <translation>ส่ง</translation>
         </message>
+        <message numerus="yes">
+            <source>%n new messages</source>
+            <translation>
+                <numerusform>%n ข้อความใหม่</numerusform>
+            </translation>
+        </message>
     </context>
     <context>
         <name>OptionCard</name>
@@ -3862,11 +3914,11 @@ was read on %4.</source>
         </message>
         <message>
             <source>The contacts weren't linked. %1</source>
-            <translation type="unfinished" />
+            <translation>เชื่อมโยงรายชื่อติดต่อไม่สำเร็จ %1</translation>
         </message>
         <message>
             <source>Linked</source>
-            <translation type="unfinished" />
+            <translation>เชื่อมโยงแล้ว</translation>
         </message>
     </context>
     <context>
@@ -4173,19 +4225,19 @@ was read on %4.</source>
         </message>
         <message>
             <source>Email group</source>
-            <translation type="unfinished" />
+            <translation>กลุ่มอีเมล</translation>
         </message>
         <message>
             <source>Link contacts</source>
-            <translation type="unfinished" />
+            <translation>เชื่อมโยงรายชื่อติดต่อ</translation>
         </message>
         <message>
             <source>These look like %1 too. Linking makes them one contact and keeps every address, number and note.</source>
-            <translation type="unfinished" />
+            <translation>รายชื่อเหล่านี้ดูเหมือนเป็น %1 ด้วย การเชื่อมโยงจะรวมเป็นรายชื่อเดียวและเก็บทุกที่อยู่ ทุกหมายเลข และทุกหมายเหตุไว้</translation>
         </message>
         <message>
             <source>No other contacts share this name or an address with %1.</source>
-            <translation type="unfinished" />
+            <translation>ไม่มีรายชื่อติดต่ออื่นที่ใช้ชื่อหรือที่อยู่ร่วมกับ %1</translation>
         </message>
         <message>
             <source>Close</source>
@@ -4248,15 +4300,15 @@ was read on %4.</source>
         </message>
         <message>
             <source>To do</source>
-            <translation type="unfinished" />
+            <translation>ที่ต้องทำ</translation>
         </message>
         <message>
             <source>Family</source>
-            <translation type="unfinished" />
+            <translation>ครอบครัว</translation>
         </message>
         <message>
             <source>Bills</source>
-            <translation type="unfinished" />
+            <translation>ใบเรียกเก็บเงิน</translation>
         </message>
     </context>
     <context>
@@ -4267,7 +4319,7 @@ was read on %4.</source>
         </message>
         <message>
             <source>Categorise</source>
-            <translation type="unfinished" />
+            <translation>จัดประเภท</translation>
         </message>
         <message>
             <source>Mark as read</source>
@@ -4291,7 +4343,7 @@ was read on %4.</source>
         </message>
         <message>
             <source>Move to Junk email</source>
-            <translation type="unfinished" />
+            <translation>ย้ายไปยังอีเมลขยะ</translation>
         </message>
         <message>
             <source>Delete</source>
@@ -4311,11 +4363,11 @@ was read on %4.</source>
         </message>
         <message>
             <source>Edit quick step</source>
-            <translation type="unfinished" />
+            <translation>แก้ไขขั้นตอนด่วน</translation>
         </message>
         <message>
             <source>New quick step</source>
-            <translation type="unfinished" />
+            <translation>ขั้นตอนด่วนใหม่</translation>
         </message>
         <message>
             <source>Name</source>
@@ -4323,7 +4375,7 @@ was read on %4.</source>
         </message>
         <message>
             <source>Done, To manager, Team email</source>
-            <translation type="unfinished" />
+            <translation>เสร็จสิ้น, ถึงผู้จัดการ, อีเมลทีม</translation>
         </message>
         <message>
             <source>Account</source>
@@ -4331,11 +4383,11 @@ was read on %4.</source>
         </message>
         <message>
             <source>Actions, in order</source>
-            <translation type="unfinished" />
+            <translation>การดำเนินการ ตามลำดับ</translation>
         </message>
         <message>
             <source>Action %1</source>
-            <translation type="unfinished" />
+            <translation>การดำเนินการ %1</translation>
         </message>
         <message>
             <source>Folder</source>
@@ -4343,7 +4395,7 @@ was read on %4.</source>
         </message>
         <message>
             <source>Category</source>
-            <translation type="unfinished" />
+            <translation>ประเภท</translation>
         </message>
         <message>
             <source>Remove</source>
@@ -4366,7 +4418,7 @@ was read on %4.</source>
         <name>QuickStepsDialog</name>
         <message>
             <source>Move</source>
-            <translation type="unfinished" />
+            <translation>ย้าย</translation>
         </message>
         <message>
             <source>Mark as read</source>
@@ -4410,19 +4462,19 @@ was read on %4.</source>
         </message>
         <message>
             <source>Move to %1</source>
-            <translation type="unfinished" />
+            <translation>ย้ายไปยัง %1</translation>
         </message>
         <message>
             <source>Move, asking where</source>
-            <translation type="unfinished" />
+            <translation>ย้าย โดยถามปลายทาง</translation>
         </message>
         <message>
             <source>Manage quick steps</source>
-            <translation type="unfinished" />
+            <translation>จัดการขั้นตอนด่วน</translation>
         </message>
         <message>
             <source>No quick steps. A quick step runs several actions on the selected messages in one click.</source>
-            <translation type="unfinished" />
+            <translation>ไม่มีขั้นตอนด่วน ขั้นตอนด่วนจะทำหลายการดำเนินการกับข้อความที่เลือกในคลิกเดียว</translation>
         </message>
         <message>
             <source>Move up</source>
@@ -4434,15 +4486,15 @@ was read on %4.</source>
         </message>
         <message>
             <source>Edit %1</source>
-            <translation type="unfinished" />
+            <translation>แก้ไข %1</translation>
         </message>
         <message>
             <source>Delete %1</source>
-            <translation type="unfinished" />
+            <translation>ลบ %1</translation>
         </message>
         <message>
             <source>New quick step</source>
-            <translation type="unfinished" />
+            <translation>ขั้นตอนด่วนใหม่</translation>
         </message>
         <message>
             <source>Done</source>
@@ -4549,15 +4601,15 @@ was read on %4.</source>
         </message>
         <message>
             <source>%1 asked for a read receipt. Do you want to send one?</source>
-            <translation type="unfinished" />
+            <translation>%1 ขอใบตอบรับการอ่าน ต้องการส่งหรือไม่</translation>
         </message>
         <message>
             <source>Send receipt</source>
-            <translation type="unfinished" />
+            <translation>ส่งใบตอบรับ</translation>
         </message>
         <message>
             <source>Don't send</source>
-            <translation type="unfinished" />
+            <translation>ไม่ส่ง</translation>
         </message>
         <message>
             <source>This message hasn't been sent.</source>
@@ -4569,14 +4621,50 @@ was read on %4.</source>
         </message>
         <message>
             <source>Back to the list</source>
-            <translation type="unfinished" />
+            <translation>กลับไปยังรายการ</translation>
+        </message>
+        <message>
+            <source>Try again</source>
+            <translation>ลองอีกครั้ง</translation>
+        </message>
+        <message>
+            <source>Unsubscribed</source>
+            <translation>ยกเลิกการสมัครรับแล้ว</translation>
+        </message>
+        <message>
+            <source>Unsubscribe</source>
+            <translation>ยกเลิกการสมัครรับ</translation>
+        </message>
+        <message>
+            <source>Switch background</source>
+            <translation>สลับพื้นหลัง</translation>
+        </message>
+        <message>
+            <source>Stop always showing pictures from %1</source>
+            <translation>เลิกแสดงรูปภาพจาก %1 เสมอ</translation>
+        </message>
+        <message>
+            <source>Always show pictures from %1</source>
+            <translation>แสดงรูปภาพจาก %1 เสมอ</translation>
+        </message>
+        <message>
+            <source>Unsubscribe from %1?</source>
+            <translation>ยกเลิกการสมัครรับจาก %1 หรือไม่</translation>
+        </message>
+        <message>
+            <source>Mail will ask the sender to take you off this mailing list.</source>
+            <translation>จดหมายจะขอให้ผู้ส่งนำคุณออกจากรายชื่อผู้รับจดหมายนี้</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>ยกเลิก</translation>
         </message>
     </context>
     <context>
         <name>RecipientField</name>
         <message>
             <source>Suggested people</source>
-            <translation type="unfinished" />
+            <translation>บุคคลที่แนะนำ</translation>
         </message>
     </context>
     <context>
@@ -4627,7 +4715,7 @@ was read on %4.</source>
         </message>
         <message>
             <source>Join</source>
-            <translation type="unfinished" />
+            <translation>เข้าร่วม</translation>
         </message>
     </context>
     <context>
@@ -4789,43 +4877,43 @@ was read on %4.</source>
         </message>
         <message>
             <source>Message text</source>
-            <translation type="unfinished" />
+            <translation>ข้อความ</translation>
         </message>
         <message>
             <source>Size larger than</source>
-            <translation type="unfinished" />
+            <translation>ขนาดใหญ่กว่า</translation>
         </message>
         <message>
             <source>Size smaller than</source>
-            <translation type="unfinished" />
+            <translation>ขนาดเล็กกว่า</translation>
         </message>
         <message>
             <source>Received after</source>
-            <translation type="unfinished" />
+            <translation>ได้รับหลังจาก</translation>
         </message>
         <message>
             <source>Received before</source>
-            <translation type="unfinished" />
+            <translation>ได้รับก่อน</translation>
         </message>
         <message>
             <source>Move to Junk email</source>
-            <translation type="unfinished" />
+            <translation>ย้ายไปยังอีเมลขยะ</translation>
         </message>
         <message>
             <source>Size in KB</source>
-            <translation type="unfinished" />
+            <translation>ขนาดเป็น KB</translation>
         </message>
         <message>
             <source>KB</source>
-            <translation type="unfinished" />
+            <translation>KB</translation>
         </message>
         <message>
             <source>Date</source>
-            <translation type="unfinished" />
+            <translation>วันที่</translation>
         </message>
         <message>
             <source>Words in the message</source>
-            <translation type="unfinished" />
+            <translation>คำในข้อความ</translation>
         </message>
     </context>
     <context>
@@ -4836,14 +4924,14 @@ was read on %4.</source>
         </message>
         <message>
             <source>Schedule send</source>
-            <translation type="unfinished" />
+            <translation>กำหนดเวลาส่ง</translation>
         </message>
     </context>
     <context>
         <name>SendingBar</name>
         <message>
             <source>Sending to %1</source>
-            <translation type="unfinished" />
+            <translation>กำลังส่งถึง %1</translation>
         </message>
         <message>
             <source>Sending</source>
@@ -5030,39 +5118,39 @@ was read on %4.</source>
         </message>
         <message>
             <source>3 days</source>
-            <translation type="unfinished" />
+            <translation>3 วัน</translation>
         </message>
         <message>
             <source>1 week</source>
-            <translation type="unfinished" />
+            <translation>1 สัปดาห์</translation>
         </message>
         <message>
             <source>2 weeks</source>
-            <translation type="unfinished" />
+            <translation>2 สัปดาห์</translation>
         </message>
         <message>
             <source>1 month</source>
-            <translation type="unfinished" />
+            <translation>1 เดือน</translation>
         </message>
         <message>
             <source>3 months</source>
-            <translation type="unfinished" />
+            <translation>3 เดือน</translation>
         </message>
         <message>
             <source>6 months</source>
-            <translation type="unfinished" />
+            <translation>6 เดือน</translation>
         </message>
         <message>
             <source>1 year</source>
-            <translation type="unfinished" />
+            <translation>1 ปี</translation>
         </message>
         <message>
             <source>2 years</source>
-            <translation type="unfinished" />
+            <translation>2 ปี</translation>
         </message>
         <message>
             <source>5 years</source>
-            <translation type="unfinished" />
+            <translation>5 ปี</translation>
         </message>
         <message>
             <source>All</source>
@@ -5070,15 +5158,15 @@ was read on %4.</source>
         </message>
         <message>
             <source>Keep mail on this PC from the past</source>
-            <translation type="unfinished" />
+            <translation>เก็บจดหมายในพีซีเครื่องนี้ย้อนหลัง</translation>
         </message>
         <message>
             <source>Extra From addresses</source>
-            <translation type="unfinished" />
+            <translation>ที่อยู่จากเพิ่มเติม</translation>
         </message>
         <message>
             <source>Separate addresses with commas</source>
-            <translation type="unfinished" />
+            <translation>คั่นที่อยู่ด้วยเครื่องหมายจุลภาค</translation>
         </message>
     </context>
     <context>
@@ -5089,7 +5177,7 @@ was read on %4.</source>
         </message>
         <message>
             <source>name@example.com or @example.com</source>
-            <translation type="unfinished" />
+            <translation>name@example.com หรือ @example.com</translation>
         </message>
         <message>
             <source>Cancel</source>
@@ -5097,31 +5185,31 @@ was read on %4.</source>
         </message>
         <message>
             <source>whole domain</source>
-            <translation type="unfinished" />
+            <translation>ทั้งโดเมน</translation>
         </message>
         <message>
             <source>Remove %1</source>
-            <translation type="unfinished" />
+            <translation>เอา %1 ออก</translation>
         </message>
         <message>
             <source>Blocked senders and domains</source>
-            <translation type="unfinished" />
+            <translation>ผู้ส่งและโดเมนที่ถูกบล็อก</translation>
         </message>
         <message>
             <source>No one is blocked. Right-click a message and choose Block sender to add its sender here.</source>
-            <translation type="unfinished" />
+            <translation>ไม่มีใครถูกบล็อก คลิกขวาที่ข้อความแล้วเลือกบล็อกผู้ส่งเพื่อเพิ่มผู้ส่งไว้ที่นี่</translation>
         </message>
         <message>
             <source>Safe senders and domains</source>
-            <translation type="unfinished" />
+            <translation>ผู้ส่งและโดเมนที่ปลอดภัย</translation>
         </message>
         <message>
             <source>No safe senders yet. Mail from people you add here is never moved to Junk email.</source>
-            <translation type="unfinished" />
+            <translation>ยังไม่มีผู้ส่งที่ปลอดภัย จดหมายจากคนที่คุณเพิ่มที่นี่จะไม่ถูกย้ายไปยังอีเมลขยะ</translation>
         </message>
         <message>
             <source>Mail from a blocked sender goes straight to Junk email. Mail from a safe sender is never moved there.</source>
-            <translation type="unfinished" />
+            <translation>จดหมายจากผู้ส่งที่ถูกบล็อกจะไปยังอีเมลขยะทันที ส่วนจดหมายจากผู้ส่งที่ปลอดภัยจะไม่ถูกย้ายไปที่นั่น</translation>
         </message>
     </context>
     <context>
@@ -5368,31 +5456,31 @@ was read on %4.</source>
         </message>
         <message>
             <source>spam block blocked safe senders domain</source>
-            <translation type="unfinished" />
+            <translation>สแปม บล็อก ถูกบล็อก ผู้ส่งที่ปลอดภัย โดเมน</translation>
         </message>
         <message>
             <source>Layout</source>
-            <translation type="unfinished" />
+            <translation>เลย์เอาต์</translation>
         </message>
         <message>
             <source>reading pane layout conversations density preview text size quick actions bottom undo send theme dark light appearance</source>
-            <translation type="unfinished" />
+            <translation>บานหน้าต่างการอ่าน เลย์เอาต์ การสนทนา ความหนาแน่น ข้อความตัวอย่าง ขนาดข้อความ การดำเนินการด่วน ด้านล่าง เลิกส่ง ธีม มืด สว่าง รูปลักษณ์</translation>
         </message>
         <message>
             <source>Senders whose mail always or never goes to Junk email</source>
-            <translation type="unfinished" />
+            <translation>ผู้ส่งที่จดหมายจะไปยังอีเมลขยะเสมอหรือไม่ไปเลย</translation>
         </message>
         <message>
             <source>Hide opens messages in the whole window</source>
-            <translation type="unfinished" />
+            <translation>ซ่อนจะเปิดข้อความในทั้งหน้าต่าง</translation>
         </message>
         <message>
             <source>Show on the right</source>
-            <translation type="unfinished" />
+            <translation>แสดงทางขวา</translation>
         </message>
         <message>
             <source>Show on the bottom</source>
-            <translation type="unfinished" />
+            <translation>แสดงด้านล่าง</translation>
         </message>
         <message>
             <source>Hide</source>
@@ -5400,55 +5488,55 @@ was read on %4.</source>
         </message>
         <message>
             <source>Density</source>
-            <translation type="unfinished" />
+            <translation>ความหนาแน่น</translation>
         </message>
         <message>
             <source>Roomy</source>
-            <translation type="unfinished" />
+            <translation>โปร่ง</translation>
         </message>
         <message>
             <source>Cosy</source>
-            <translation type="unfinished" />
+            <translation>สบาย</translation>
         </message>
         <message>
             <source>Compact</source>
-            <translation type="unfinished" />
+            <translation>กะทัดรัด</translation>
         </message>
         <message>
             <source>Text size</source>
-            <translation type="unfinished" />
+            <translation>ขนาดข้อความ</translation>
         </message>
         <message>
             <source>For the list and for messages you read.</source>
-            <translation type="unfinished" />
+            <translation>สำหรับรายการและข้อความที่คุณอ่าน</translation>
         </message>
         <message>
             <source>%1%</source>
-            <translation type="unfinished" />
+            <translation>%1%</translation>
         </message>
         <message>
             <source>Undo send</source>
-            <translation type="unfinished" />
+            <translation>เลิกส่ง</translation>
         </message>
         <message>
             <source>How long you can cancel a message after pressing Send.</source>
-            <translation type="unfinished" />
+            <translation>ระยะเวลาที่คุณยกเลิกข้อความได้หลังกดส่ง</translation>
         </message>
         <message>
             <source>5 seconds</source>
-            <translation type="unfinished" />
+            <translation>5 วินาที</translation>
         </message>
         <message>
             <source>10 seconds</source>
-            <translation type="unfinished" />
+            <translation>10 วินาที</translation>
         </message>
         <message>
             <source>Quick actions</source>
-            <translation type="unfinished" />
+            <translation>การดำเนินการด่วน</translation>
         </message>
         <message>
             <source>Shown when you point at a message. Up to four.</source>
-            <translation type="unfinished" />
+            <translation>แสดงเมื่อคุณชี้ที่ข้อความ สูงสุดสี่รายการ</translation>
         </message>
         <message>
             <source>Archive</source>
@@ -5464,7 +5552,7 @@ was read on %4.</source>
         </message>
         <message>
             <source>Read</source>
-            <translation type="unfinished" />
+            <translation>อ่านแล้ว</translation>
         </message>
         <message>
             <source>Pin</source>
@@ -5476,63 +5564,63 @@ was read on %4.</source>
         </message>
         <message>
             <source>Theme</source>
-            <translation type="unfinished" />
+            <translation>ธีม</translation>
         </message>
         <message>
             <source>Mail can stay light or dark whatever Wild OS uses.</source>
-            <translation type="unfinished" />
+            <translation>จดหมายจะเป็นสว่างหรือมืดก็ได้ ไม่ว่า Wild OS จะใช้แบบใด</translation>
         </message>
         <message>
             <source>Follow Wild OS</source>
-            <translation type="unfinished" />
+            <translation>ตาม Wild OS</translation>
         </message>
         <message>
             <source>Light</source>
-            <translation type="unfinished" />
+            <translation>สว่าง</translation>
         </message>
         <message>
             <source>Dark</source>
-            <translation type="unfinished" />
+            <translation>มืด</translation>
         </message>
         <message>
             <source>When a message you open counts as read.</source>
-            <translation type="unfinished" />
+            <translation>เมื่อใดที่ข้อความที่คุณเปิดนับว่าอ่านแล้ว</translation>
         </message>
         <message>
             <source>As soon as I open it</source>
-            <translation type="unfinished" />
+            <translation>ทันทีที่ฉันเปิด</translation>
         </message>
         <message>
             <source>After 2 seconds</source>
-            <translation type="unfinished" />
+            <translation>หลังจาก 2 วินาที</translation>
         </message>
         <message>
             <source>After 5 seconds</source>
-            <translation type="unfinished" />
+            <translation>หลังจาก 5 วินาที</translation>
         </message>
         <message>
             <source>When I move to another message</source>
-            <translation type="unfinished" />
+            <translation>เมื่อฉันย้ายไปข้อความอื่น</translation>
         </message>
         <message>
             <source>Never, I'll mark them myself</source>
-            <translation type="unfinished" />
+            <translation>ไม่เลย ฉันจะทำเครื่องหมายเอง</translation>
         </message>
         <message>
             <source>What opens once a message leaves the list.</source>
-            <translation type="unfinished" />
+            <translation>สิ่งที่จะเปิดเมื่อข้อความออกจากรายการ</translation>
         </message>
         <message>
             <source>The next message</source>
-            <translation type="unfinished" />
+            <translation>ข้อความถัดไป</translation>
         </message>
         <message>
             <source>The previous message</source>
-            <translation type="unfinished" />
+            <translation>ข้อความก่อนหน้า</translation>
         </message>
         <message>
             <source>Back to the list</source>
-            <translation type="unfinished" />
+            <translation>กลับไปยังรายการ</translation>
         </message>
     </context>
     <context>
@@ -5665,7 +5753,7 @@ was read on %4.</source>
         </message>
         <message>
             <source>Your email provider sends these from its own servers, so they go out when this PC is off.</source>
-            <translation type="unfinished" />
+            <translation>ผู้ให้บริการอีเมลของคุณส่งข้อความเหล่านี้จากเซิร์ฟเวอร์ของตนเอง จึงส่งออกไปแม้พีซีเครื่องนี้ปิดอยู่</translation>
         </message>
     </context>
     <context>
@@ -5780,35 +5868,35 @@ was read on %4.</source>
         </message>
         <message>
             <source>Message text has</source>
-            <translation type="unfinished" />
+            <translation>ข้อความมีคำว่า</translation>
         </message>
         <message>
             <source>Larger than %1 KB</source>
-            <translation type="unfinished" />
+            <translation>ใหญ่กว่า %1 KB</translation>
         </message>
         <message>
             <source>Smaller than %1 KB</source>
-            <translation type="unfinished" />
+            <translation>เล็กกว่า %1 KB</translation>
         </message>
         <message>
             <source>Received after %1</source>
-            <translation type="unfinished" />
+            <translation>ได้รับหลังจาก %1</translation>
         </message>
         <message>
             <source>Received before %1</source>
-            <translation type="unfinished" />
+            <translation>ได้รับก่อน %1</translation>
         </message>
         <message>
             <source>Move to Junk email</source>
-            <translation type="unfinished" />
+            <translation>ย้ายไปยังอีเมลขยะ</translation>
         </message>
         <message>
             <source>, keeping the latest</source>
-            <translation type="unfinished" />
+            <translation> เก็บฉบับล่าสุดไว้</translation>
         </message>
         <message>
             <source>, once older than %1 days</source>
-            <translation type="unfinished" />
+            <translation> เมื่อเก่ากว่า %1 วัน</translation>
         </message>
     </context>
     <context>
@@ -6165,23 +6253,23 @@ was read on %4.</source>
         <name>SourceDialog</name>
         <message>
             <source>Message source</source>
-            <translation type="unfinished" />
+            <translation>ต้นฉบับข้อความ</translation>
         </message>
         <message>
             <source>Save message source</source>
-            <translation type="unfinished" />
+            <translation>บันทึกต้นฉบับข้อความ</translation>
         </message>
         <message>
             <source>Email messages (*.eml)</source>
-            <translation type="unfinished" />
+            <translation>ข้อความอีเมล (*.eml)</translation>
         </message>
         <message>
             <source>Text files (*.txt)</source>
-            <translation type="unfinished" />
+            <translation>ไฟล์ข้อความ (*.txt)</translation>
         </message>
         <message>
             <source>The file couldn't be saved there. Try another folder.</source>
-            <translation type="unfinished" />
+            <translation>บันทึกไฟล์ไว้ที่นั่นไม่ได้ ลองโฟลเดอร์อื่น</translation>
         </message>
         <message>
             <source>Copy</source>
@@ -6189,7 +6277,7 @@ was read on %4.</source>
         </message>
         <message>
             <source>Save as…</source>
-            <translation type="unfinished" />
+            <translation>บันทึกเป็น…</translation>
         </message>
         <message>
             <source>Close</source>
@@ -6235,27 +6323,27 @@ was read on %4.</source>
         </message>
         <message>
             <source>Messages from %1</source>
-            <translation type="unfinished" />
+            <translation>ข้อความจาก %1</translation>
         </message>
         <message>
             <source>Sweep</source>
-            <translation type="unfinished" />
+            <translation>กวาดล้าง</translation>
         </message>
         <message>
             <source>Move all messages from the %1 folder</source>
-            <translation type="unfinished" />
+            <translation>ย้ายข้อความทั้งหมดจากโฟลเดอร์ %1</translation>
         </message>
         <message>
             <source>Move all messages from the %1 folder and any future messages</source>
-            <translation type="unfinished" />
+            <translation>ย้ายข้อความทั้งหมดจากโฟลเดอร์ %1 และข้อความในอนาคต</translation>
         </message>
         <message>
             <source>Always keep the latest message and move the rest</source>
-            <translation type="unfinished" />
+            <translation>เก็บข้อความล่าสุดไว้เสมอและย้ายที่เหลือ</translation>
         </message>
         <message>
             <source>Always move messages older than 10 days</source>
-            <translation type="unfinished" />
+            <translation>ย้ายข้อความที่เก่ากว่า 10 วันเสมอ</translation>
         </message>
         <message>
             <source>Move to</source>
@@ -6267,7 +6355,7 @@ was read on %4.</source>
         </message>
         <message>
             <source>OK</source>
-            <translation type="unfinished" />
+            <translation>ตกลง</translation>
         </message>
     </context>
     <context>

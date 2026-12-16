@@ -155,6 +155,26 @@
             <source>Notes couldn't add that picture.</source>
             <translation>Белешке нису могле да додају ту слику.</translation>
         </message>
+        <message>
+            <source>Undo (Ctrl+Z)</source>
+            <translation>Опозови (Ctrl+Z)</translation>
+        </message>
+        <message>
+            <source>Redo (Ctrl+Y)</source>
+            <translation>Понови (Ctrl+Y)</translation>
+        </message>
+        <message>
+            <source>Strikethrough (Ctrl+-)</source>
+            <translation>Прецртано (Ctrl+-)</translation>
+        </message>
+        <message>
+            <source>Highlight (Ctrl+Alt+H)</source>
+            <translation>Истицање (Ctrl+Alt+H)</translation>
+        </message>
+        <message>
+            <source>Numbered list</source>
+            <translation>Нумерисана листа</translation>
+        </message>
     </context>
     <context>
         <name>Main</name>
@@ -386,6 +406,14 @@
         <message>
             <source>No notes here yet.</source>
             <translation>Овде још нема белешака.</translation>
+        </message>
+        <message>
+            <source>Hide navigation</source>
+            <translation>Сакриј навигацију</translation>
+        </message>
+        <message>
+            <source>Show navigation</source>
+            <translation>Прикажи навигацију</translation>
         </message>
     </context>
     <context>

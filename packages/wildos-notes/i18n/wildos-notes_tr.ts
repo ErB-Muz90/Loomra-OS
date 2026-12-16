@@ -155,6 +155,26 @@
             <source>Notes couldn't add that picture.</source>
             <translation>Notlar bu resmi ekleyemedi.</translation>
         </message>
+        <message>
+            <source>Undo (Ctrl+Z)</source>
+            <translation>Geri al (Ctrl+Z)</translation>
+        </message>
+        <message>
+            <source>Redo (Ctrl+Y)</source>
+            <translation>Yinele (Ctrl+Y)</translation>
+        </message>
+        <message>
+            <source>Strikethrough (Ctrl+-)</source>
+            <translation>Üstü çizili (Ctrl+-)</translation>
+        </message>
+        <message>
+            <source>Highlight (Ctrl+Alt+H)</source>
+            <translation>Vurgula (Ctrl+Alt+H)</translation>
+        </message>
+        <message>
+            <source>Numbered list</source>
+            <translation>Numaralı liste</translation>
+        </message>
     </context>
     <context>
         <name>Main</name>
@@ -386,6 +406,14 @@
         <message>
             <source>No notes here yet.</source>
             <translation>Burada henüz not yok.</translation>
+        </message>
+        <message>
+            <source>Hide navigation</source>
+            <translation>Gezintiyi gizle</translation>
+        </message>
+        <message>
+            <source>Show navigation</source>
+            <translation>Gezintiyi göster</translation>
         </message>
     </context>
     <context>

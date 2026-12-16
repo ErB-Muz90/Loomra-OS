@@ -1,3 +1,11 @@
+wildos-notes (0.1.13) trixie; urgency=medium
+
+  * Text stays still as the cursor moves, typing in long notes is
+    lighter, pasting keeps formatting and pictures, the sidebar folds
+    away and the list can be resized.
+
+ -- Wild OS Developers <dev@wildos.io>  Wed, 16 Dec 2026 11:30:06 +0000
+
 wildos-notes (0.1.12) trixie; urgency=medium
 
   * The quick note opens with Win+Alt+N, since Win+N opens notifications as

@@ -155,6 +155,26 @@
             <source>Notes couldn't add that picture.</source>
             <translation>नोट्स वह चित्र जोड़ नहीं सका।</translation>
         </message>
+        <message>
+            <source>Undo (Ctrl+Z)</source>
+            <translation>पूर्ववत करें (Ctrl+Z)</translation>
+        </message>
+        <message>
+            <source>Redo (Ctrl+Y)</source>
+            <translation>फिर से करें (Ctrl+Y)</translation>
+        </message>
+        <message>
+            <source>Strikethrough (Ctrl+-)</source>
+            <translation>स्ट्राइकथ्रू (Ctrl+-)</translation>
+        </message>
+        <message>
+            <source>Highlight (Ctrl+Alt+H)</source>
+            <translation>हाइलाइट (Ctrl+Alt+H)</translation>
+        </message>
+        <message>
+            <source>Numbered list</source>
+            <translation>क्रमांकित सूची</translation>
+        </message>
     </context>
     <context>
         <name>Main</name>
@@ -386,6 +406,14 @@
         <message>
             <source>No notes here yet.</source>
             <translation>यहाँ अभी कोई नोट नहीं है।</translation>
+        </message>
+        <message>
+            <source>Hide navigation</source>
+            <translation>नेविगेशन छिपाएँ</translation>
+        </message>
+        <message>
+            <source>Show navigation</source>
+            <translation>नेविगेशन दिखाएँ</translation>
         </message>
     </context>
     <context>

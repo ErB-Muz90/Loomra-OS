@@ -155,6 +155,26 @@
             <source>Notes couldn't add that picture.</source>
             <translation>Note nu a putut adăuga acea imagine.</translation>
         </message>
+        <message>
+            <source>Undo (Ctrl+Z)</source>
+            <translation>Anulare (Ctrl+Z)</translation>
+        </message>
+        <message>
+            <source>Redo (Ctrl+Y)</source>
+            <translation>Refacere (Ctrl+Y)</translation>
+        </message>
+        <message>
+            <source>Strikethrough (Ctrl+-)</source>
+            <translation>Text tăiat (Ctrl+-)</translation>
+        </message>
+        <message>
+            <source>Highlight (Ctrl+Alt+H)</source>
+            <translation>Evidențiere (Ctrl+Alt+H)</translation>
+        </message>
+        <message>
+            <source>Numbered list</source>
+            <translation>Listă numerotată</translation>
+        </message>
     </context>
     <context>
         <name>Main</name>
@@ -386,6 +406,14 @@
         <message>
             <source>No notes here yet.</source>
             <translation>Nicio notiță aici încă.</translation>
+        </message>
+        <message>
+            <source>Hide navigation</source>
+            <translation>Ascundere navigare</translation>
+        </message>
+        <message>
+            <source>Show navigation</source>
+            <translation>Afișare navigare</translation>
         </message>
     </context>
     <context>

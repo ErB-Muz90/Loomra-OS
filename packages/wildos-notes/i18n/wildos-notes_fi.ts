@@ -155,6 +155,26 @@
             <source>Notes couldn't add that picture.</source>
             <translation>Muistiinpanot ei voinut lisätä tätä kuvaa.</translation>
         </message>
+        <message>
+            <source>Undo (Ctrl+Z)</source>
+            <translation>Kumoa (Ctrl+Z)</translation>
+        </message>
+        <message>
+            <source>Redo (Ctrl+Y)</source>
+            <translation>Tee uudelleen (Ctrl+Y)</translation>
+        </message>
+        <message>
+            <source>Strikethrough (Ctrl+-)</source>
+            <translation>Yliviivaus (Ctrl+-)</translation>
+        </message>
+        <message>
+            <source>Highlight (Ctrl+Alt+H)</source>
+            <translation>Korostus (Ctrl+Alt+H)</translation>
+        </message>
+        <message>
+            <source>Numbered list</source>
+            <translation>Numeroitu luettelo</translation>
+        </message>
     </context>
     <context>
         <name>Main</name>
@@ -386,6 +406,14 @@
         <message>
             <source>No notes here yet.</source>
             <translation>Täällä ei vielä ole muistiinpanoja.</translation>
+        </message>
+        <message>
+            <source>Hide navigation</source>
+            <translation>Piilota siirtymisruutu</translation>
+        </message>
+        <message>
+            <source>Show navigation</source>
+            <translation>Näytä siirtymisruutu</translation>
         </message>
     </context>
     <context>

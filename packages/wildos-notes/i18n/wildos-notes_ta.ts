@@ -155,6 +155,26 @@
             <source>Notes couldn't add that picture.</source>
             <translation>குறிப்புகளால் அந்தப் படத்தைச் சேர்க்க முடியவில்லை.</translation>
         </message>
+        <message>
+            <source>Undo (Ctrl+Z)</source>
+            <translation>செயல்தவிர் (Ctrl+Z)</translation>
+        </message>
+        <message>
+            <source>Redo (Ctrl+Y)</source>
+            <translation>மீண்டும் செய் (Ctrl+Y)</translation>
+        </message>
+        <message>
+            <source>Strikethrough (Ctrl+-)</source>
+            <translation>குறுக்குக்கோடு (Ctrl+-)</translation>
+        </message>
+        <message>
+            <source>Highlight (Ctrl+Alt+H)</source>
+            <translation>தனிப்படுத்து (Ctrl+Alt+H)</translation>
+        </message>
+        <message>
+            <source>Numbered list</source>
+            <translation>எண்ணிடப்பட்ட பட்டியல்</translation>
+        </message>
     </context>
     <context>
         <name>Main</name>
@@ -386,6 +406,14 @@
         <message>
             <source>No notes here yet.</source>
             <translation>இங்கே இன்னும் குறிப்புகள் இல்லை.</translation>
+        </message>
+        <message>
+            <source>Hide navigation</source>
+            <translation>வழிசெலுத்தலை மறை</translation>
+        </message>
+        <message>
+            <source>Show navigation</source>
+            <translation>வழிசெலுத்தலைக் காட்டு</translation>
         </message>
     </context>
     <context>

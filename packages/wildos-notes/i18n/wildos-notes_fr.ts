@@ -155,6 +155,26 @@
             <source>Notes couldn't write the PDF there. Try another folder, such as Documents.</source>
             <translation>Notes n'a pas pu écrire le PDF à cet endroit. Essayez un autre dossier, par exemple Documents.</translation>
         </message>
+        <message>
+            <source>Undo (Ctrl+Z)</source>
+            <translation>Annuler (Ctrl+Z)</translation>
+        </message>
+        <message>
+            <source>Redo (Ctrl+Y)</source>
+            <translation>Rétablir (Ctrl+Y)</translation>
+        </message>
+        <message>
+            <source>Strikethrough (Ctrl+-)</source>
+            <translation>Barré (Ctrl+-)</translation>
+        </message>
+        <message>
+            <source>Highlight (Ctrl+Alt+H)</source>
+            <translation>Surlignage (Ctrl+Alt+H)</translation>
+        </message>
+        <message>
+            <source>Numbered list</source>
+            <translation>Liste numérotée</translation>
+        </message>
     </context>
     <context>
         <name>Main</name>
@@ -386,6 +406,14 @@
         <message>
             <source>No notes here yet.</source>
             <translation>Aucune note ici pour l'instant.</translation>
+        </message>
+        <message>
+            <source>Hide navigation</source>
+            <translation>Masquer la navigation</translation>
+        </message>
+        <message>
+            <source>Show navigation</source>
+            <translation>Afficher la navigation</translation>
         </message>
     </context>
     <context>

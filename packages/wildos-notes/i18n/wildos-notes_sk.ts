@@ -155,6 +155,26 @@
             <source>Notes couldn't add that picture.</source>
             <translation>Poznámky nedokázali pridať tento obrázok.</translation>
         </message>
+        <message>
+            <source>Undo (Ctrl+Z)</source>
+            <translation>Späť (Ctrl+Z)</translation>
+        </message>
+        <message>
+            <source>Redo (Ctrl+Y)</source>
+            <translation>Znova (Ctrl+Y)</translation>
+        </message>
+        <message>
+            <source>Strikethrough (Ctrl+-)</source>
+            <translation>Prečiarknuté (Ctrl+-)</translation>
+        </message>
+        <message>
+            <source>Highlight (Ctrl+Alt+H)</source>
+            <translation>Zvýraznenie (Ctrl+Alt+H)</translation>
+        </message>
+        <message>
+            <source>Numbered list</source>
+            <translation>Číslovaný zoznam</translation>
+        </message>
     </context>
     <context>
         <name>Main</name>
@@ -386,6 +406,14 @@
         <message>
             <source>No notes here yet.</source>
             <translation>Zatiaľ tu nie sú žiadne poznámky.</translation>
+        </message>
+        <message>
+            <source>Hide navigation</source>
+            <translation>Skryť navigáciu</translation>
+        </message>
+        <message>
+            <source>Show navigation</source>
+            <translation>Zobraziť navigáciu</translation>
         </message>
     </context>
     <context>

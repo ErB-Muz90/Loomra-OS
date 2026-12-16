@@ -22,7 +22,7 @@ Architecture: any
 Depends:
  ${shlibs:Depends},
  ${misc:Depends},
- wildos-ui (>= 0.1.44),
+ wildos-ui (>= 0.1.54),
  systemd-coredump,
  pkexec,
  polkitd,

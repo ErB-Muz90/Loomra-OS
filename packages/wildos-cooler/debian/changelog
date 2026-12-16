@@ -1,3 +1,9 @@
+wildos-cooler (0.1.18) trixie; urgency=medium
+
+  * Opens straight into its window; the sidebar selection slides.
+
+ -- Wild OS Developers <dev@wildos.io>  Wed, 16 Dec 2026 11:30:06 +0000
+
 wildos-cooler (0.1.17) trixie; urgency=medium
 
   * The Store shows screenshots on this app's page.

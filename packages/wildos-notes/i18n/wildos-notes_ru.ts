@@ -155,6 +155,26 @@
             <source>Notes couldn't add that picture.</source>
             <translation>«Заметкам» не удалось добавить это изображение.</translation>
         </message>
+        <message>
+            <source>Undo (Ctrl+Z)</source>
+            <translation>Отменить (Ctrl+Z)</translation>
+        </message>
+        <message>
+            <source>Redo (Ctrl+Y)</source>
+            <translation>Повторить (Ctrl+Y)</translation>
+        </message>
+        <message>
+            <source>Strikethrough (Ctrl+-)</source>
+            <translation>Зачёркнутый (Ctrl+-)</translation>
+        </message>
+        <message>
+            <source>Highlight (Ctrl+Alt+H)</source>
+            <translation>Выделение (Ctrl+Alt+H)</translation>
+        </message>
+        <message>
+            <source>Numbered list</source>
+            <translation>Нумерованный список</translation>
+        </message>
     </context>
     <context>
         <name>Main</name>
@@ -386,6 +406,14 @@
         <message>
             <source>No notes here yet.</source>
             <translation>Заметок здесь пока нет.</translation>
+        </message>
+        <message>
+            <source>Hide navigation</source>
+            <translation>Скрыть навигацию</translation>
+        </message>
+        <message>
+            <source>Show navigation</source>
+            <translation>Показать навигацию</translation>
         </message>
     </context>
     <context>

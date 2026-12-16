@@ -24,7 +24,7 @@ Architecture: any
 Depends:
  ${shlibs:Depends},
  ${misc:Depends},
- wildos-ui (>= 0.1.16),
+ wildos-ui (>= 0.1.54),
  wildos-lighting (>= 0.2.0),
  qml6-module-qtcore,
  qml6-module-qtquick,

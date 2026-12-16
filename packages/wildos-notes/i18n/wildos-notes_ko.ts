@@ -155,6 +155,26 @@
             <source>Notes couldn't add that picture.</source>
             <translation>메모에서 해당 그림을 추가할 수 없었습니다.</translation>
         </message>
+        <message>
+            <source>Undo (Ctrl+Z)</source>
+            <translation>실행 취소 (Ctrl+Z)</translation>
+        </message>
+        <message>
+            <source>Redo (Ctrl+Y)</source>
+            <translation>다시 실행 (Ctrl+Y)</translation>
+        </message>
+        <message>
+            <source>Strikethrough (Ctrl+-)</source>
+            <translation>취소선 (Ctrl+-)</translation>
+        </message>
+        <message>
+            <source>Highlight (Ctrl+Alt+H)</source>
+            <translation>강조 (Ctrl+Alt+H)</translation>
+        </message>
+        <message>
+            <source>Numbered list</source>
+            <translation>번호 매기기 목록</translation>
+        </message>
     </context>
     <context>
         <name>Main</name>
@@ -386,6 +406,14 @@
         <message>
             <source>No notes here yet.</source>
             <translation>아직 메모가 없습니다.</translation>
+        </message>
+        <message>
+            <source>Hide navigation</source>
+            <translation>탐색 숨기기</translation>
+        </message>
+        <message>
+            <source>Show navigation</source>
+            <translation>탐색 표시</translation>
         </message>
     </context>
     <context>

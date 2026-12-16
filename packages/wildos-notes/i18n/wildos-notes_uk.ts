@@ -155,6 +155,26 @@
             <source>Notes couldn't add that picture.</source>
             <translation>Нотаткам не вдалося додати це зображення.</translation>
         </message>
+        <message>
+            <source>Undo (Ctrl+Z)</source>
+            <translation>Скасувати (Ctrl+Z)</translation>
+        </message>
+        <message>
+            <source>Redo (Ctrl+Y)</source>
+            <translation>Повторити (Ctrl+Y)</translation>
+        </message>
+        <message>
+            <source>Strikethrough (Ctrl+-)</source>
+            <translation>Закреслений (Ctrl+-)</translation>
+        </message>
+        <message>
+            <source>Highlight (Ctrl+Alt+H)</source>
+            <translation>Виділення (Ctrl+Alt+H)</translation>
+        </message>
+        <message>
+            <source>Numbered list</source>
+            <translation>Нумерований список</translation>
+        </message>
     </context>
     <context>
         <name>Main</name>
@@ -386,6 +406,14 @@
         <message>
             <source>No notes here yet.</source>
             <translation>Нотаток тут ще немає.</translation>
+        </message>
+        <message>
+            <source>Hide navigation</source>
+            <translation>Сховати навігацію</translation>
+        </message>
+        <message>
+            <source>Show navigation</source>
+            <translation>Показати навігацію</translation>
         </message>
     </context>
     <context>

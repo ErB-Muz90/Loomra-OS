@@ -155,6 +155,26 @@
             <source>Notes couldn't add that picture.</source>
             <translation>โน้ตเพิ่มรูปภาพนั้นไม่ได้</translation>
         </message>
+        <message>
+            <source>Undo (Ctrl+Z)</source>
+            <translation>เลิกทำ (Ctrl+Z)</translation>
+        </message>
+        <message>
+            <source>Redo (Ctrl+Y)</source>
+            <translation>ทำซ้ำ (Ctrl+Y)</translation>
+        </message>
+        <message>
+            <source>Strikethrough (Ctrl+-)</source>
+            <translation>ขีดทับ (Ctrl+-)</translation>
+        </message>
+        <message>
+            <source>Highlight (Ctrl+Alt+H)</source>
+            <translation>ไฮไลต์ (Ctrl+Alt+H)</translation>
+        </message>
+        <message>
+            <source>Numbered list</source>
+            <translation>รายการแบบลำดับเลข</translation>
+        </message>
     </context>
     <context>
         <name>Main</name>
@@ -386,6 +406,14 @@
         <message>
             <source>No notes here yet.</source>
             <translation>ยังไม่มีบันทึกที่นี่</translation>
+        </message>
+        <message>
+            <source>Hide navigation</source>
+            <translation>ซ่อนการนำทาง</translation>
+        </message>
+        <message>
+            <source>Show navigation</source>
+            <translation>แสดงการนำทาง</translation>
         </message>
     </context>
     <context>

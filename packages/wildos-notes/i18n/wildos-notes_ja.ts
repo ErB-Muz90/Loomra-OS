@@ -155,6 +155,26 @@
             <source>Notes couldn't add that picture.</source>
             <translation>メモでその画像を追加できませんでした。</translation>
         </message>
+        <message>
+            <source>Undo (Ctrl+Z)</source>
+            <translation>元に戻す (Ctrl+Z)</translation>
+        </message>
+        <message>
+            <source>Redo (Ctrl+Y)</source>
+            <translation>やり直し (Ctrl+Y)</translation>
+        </message>
+        <message>
+            <source>Strikethrough (Ctrl+-)</source>
+            <translation>取り消し線 (Ctrl+-)</translation>
+        </message>
+        <message>
+            <source>Highlight (Ctrl+Alt+H)</source>
+            <translation>蛍光ペン (Ctrl+Alt+H)</translation>
+        </message>
+        <message>
+            <source>Numbered list</source>
+            <translation>番号付きリスト</translation>
+        </message>
     </context>
     <context>
         <name>Main</name>
@@ -386,6 +406,14 @@
         <message>
             <source>No notes here yet.</source>
             <translation>ここにはまだメモがありません。</translation>
+        </message>
+        <message>
+            <source>Hide navigation</source>
+            <translation>ナビゲーションを非表示</translation>
+        </message>
+        <message>
+            <source>Show navigation</source>
+            <translation>ナビゲーションを表示</translation>
         </message>
     </context>
     <context>

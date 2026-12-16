@@ -155,6 +155,26 @@
             <source>Notes couldn't add that picture.</source>
             <translation>Opombe te slike niso mogle dodati.</translation>
         </message>
+        <message>
+            <source>Undo (Ctrl+Z)</source>
+            <translation>Razveljavi (Ctrl+Z)</translation>
+        </message>
+        <message>
+            <source>Redo (Ctrl+Y)</source>
+            <translation>Uveljavi (Ctrl+Y)</translation>
+        </message>
+        <message>
+            <source>Strikethrough (Ctrl+-)</source>
+            <translation>Prečrtano (Ctrl+-)</translation>
+        </message>
+        <message>
+            <source>Highlight (Ctrl+Alt+H)</source>
+            <translation>Poudarek (Ctrl+Alt+H)</translation>
+        </message>
+        <message>
+            <source>Numbered list</source>
+            <translation>Oštevilčen seznam</translation>
+        </message>
     </context>
     <context>
         <name>Main</name>
@@ -386,6 +406,14 @@
         <message>
             <source>No notes here yet.</source>
             <translation>Tu še ni zapiskov.</translation>
+        </message>
+        <message>
+            <source>Hide navigation</source>
+            <translation>Skrij krmarjenje</translation>
+        </message>
+        <message>
+            <source>Show navigation</source>
+            <translation>Pokaži krmarjenje</translation>
         </message>
     </context>
     <context>

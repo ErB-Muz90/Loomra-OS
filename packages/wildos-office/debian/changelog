@@ -1,3 +1,11 @@
+wildos-office (0.1.19) trixie; urgency=medium
+
+  * Table, Picture and Shape tabs appear when you select one, Undo is on
+    Home, right-click menus are shorter, recovery every three minutes,
+    closer fonts for Aptos documents, one splash on opening.
+
+ -- Wild OS Developers <dev@wildos.io>  Wed, 16 Dec 2026 11:30:06 +0000
+
 wildos-office (0.1.18) trixie; urgency=medium
 
   * Write, Tables and Slides open in the display language chosen in

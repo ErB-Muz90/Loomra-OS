@@ -155,6 +155,26 @@
             <source>Notes couldn't add that picture.</source>
             <translation>「筆記」無法新增該圖片。</translation>
         </message>
+        <message>
+            <source>Undo (Ctrl+Z)</source>
+            <translation>復原 (Ctrl+Z)</translation>
+        </message>
+        <message>
+            <source>Redo (Ctrl+Y)</source>
+            <translation>取消復原 (Ctrl+Y)</translation>
+        </message>
+        <message>
+            <source>Strikethrough (Ctrl+-)</source>
+            <translation>刪除線 (Ctrl+-)</translation>
+        </message>
+        <message>
+            <source>Highlight (Ctrl+Alt+H)</source>
+            <translation>醒目提示 (Ctrl+Alt+H)</translation>
+        </message>
+        <message>
+            <source>Numbered list</source>
+            <translation>編號清單</translation>
+        </message>
     </context>
     <context>
         <name>Main</name>
@@ -386,6 +406,14 @@
         <message>
             <source>No notes here yet.</source>
             <translation>這裡還沒有筆記。</translation>
+        </message>
+        <message>
+            <source>Hide navigation</source>
+            <translation>隱藏導覽</translation>
+        </message>
+        <message>
+            <source>Show navigation</source>
+            <translation>顯示導覽</translation>
         </message>
     </context>
     <context>

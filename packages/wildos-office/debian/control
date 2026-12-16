@@ -28,7 +28,7 @@ Depends:
  fonts-cascadia-code,
  hunspell-en-gb,
  hunspell-en-us,
- wildos-ui (>= 0.1.28),
+ wildos-ui (>= 0.1.54),
 # 0.1.183 brings the reader behind Read aloud.
  wildos-branding (>= 0.1.184),
  qml6-module-qtcore,

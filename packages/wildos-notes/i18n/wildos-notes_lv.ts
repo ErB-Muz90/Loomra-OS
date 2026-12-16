@@ -155,6 +155,26 @@
             <source>Notes couldn't add that picture.</source>
             <translation>Piezīmes nevarēja pievienot šo attēlu.</translation>
         </message>
+        <message>
+            <source>Undo (Ctrl+Z)</source>
+            <translation>Atsaukt (Ctrl+Z)</translation>
+        </message>
+        <message>
+            <source>Redo (Ctrl+Y)</source>
+            <translation>Atkārtot (Ctrl+Y)</translation>
+        </message>
+        <message>
+            <source>Strikethrough (Ctrl+-)</source>
+            <translation>Pārsvītrojums (Ctrl+-)</translation>
+        </message>
+        <message>
+            <source>Highlight (Ctrl+Alt+H)</source>
+            <translation>Izcelt (Ctrl+Alt+H)</translation>
+        </message>
+        <message>
+            <source>Numbered list</source>
+            <translation>Numurēts saraksts</translation>
+        </message>
     </context>
     <context>
         <name>Main</name>
@@ -386,6 +406,14 @@
         <message>
             <source>No notes here yet.</source>
             <translation>Šeit vēl nav piezīmju.</translation>
+        </message>
+        <message>
+            <source>Hide navigation</source>
+            <translation>Paslēpt navigāciju</translation>
+        </message>
+        <message>
+            <source>Show navigation</source>
+            <translation>Rādīt navigāciju</translation>
         </message>
     </context>
     <context>

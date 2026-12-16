@@ -155,6 +155,26 @@
             <source>Notes couldn't add that picture.</source>
             <translation>Ghi chú không thể thêm ảnh đó.</translation>
         </message>
+        <message>
+            <source>Undo (Ctrl+Z)</source>
+            <translation>Hoàn tác (Ctrl+Z)</translation>
+        </message>
+        <message>
+            <source>Redo (Ctrl+Y)</source>
+            <translation>Làm lại (Ctrl+Y)</translation>
+        </message>
+        <message>
+            <source>Strikethrough (Ctrl+-)</source>
+            <translation>Gạch ngang chữ (Ctrl+-)</translation>
+        </message>
+        <message>
+            <source>Highlight (Ctrl+Alt+H)</source>
+            <translation>Tô sáng (Ctrl+Alt+H)</translation>
+        </message>
+        <message>
+            <source>Numbered list</source>
+            <translation>Danh sách đánh số</translation>
+        </message>
     </context>
     <context>
         <name>Main</name>
@@ -386,6 +406,14 @@
         <message>
             <source>No notes here yet.</source>
             <translation>Chưa có ghi chú nào ở đây.</translation>
+        </message>
+        <message>
+            <source>Hide navigation</source>
+            <translation>Ẩn ngăn điều hướng</translation>
+        </message>
+        <message>
+            <source>Show navigation</source>
+            <translation>Hiện ngăn điều hướng</translation>
         </message>
     </context>
     <context>

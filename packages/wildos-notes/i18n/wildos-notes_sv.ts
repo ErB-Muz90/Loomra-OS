@@ -155,6 +155,26 @@
             <source>Notes couldn't add that picture.</source>
             <translation>Anteckningar kunde inte lägga till den bilden.</translation>
         </message>
+        <message>
+            <source>Undo (Ctrl+Z)</source>
+            <translation>Ångra (Ctrl+Z)</translation>
+        </message>
+        <message>
+            <source>Redo (Ctrl+Y)</source>
+            <translation>Gör om (Ctrl+Y)</translation>
+        </message>
+        <message>
+            <source>Strikethrough (Ctrl+-)</source>
+            <translation>Genomstruken (Ctrl+-)</translation>
+        </message>
+        <message>
+            <source>Highlight (Ctrl+Alt+H)</source>
+            <translation>Markering (Ctrl+Alt+H)</translation>
+        </message>
+        <message>
+            <source>Numbered list</source>
+            <translation>Numrerad lista</translation>
+        </message>
     </context>
     <context>
         <name>Main</name>
@@ -386,6 +406,14 @@
         <message>
             <source>No notes here yet.</source>
             <translation>Inga anteckningar här än.</translation>
+        </message>
+        <message>
+            <source>Hide navigation</source>
+            <translation>Dölj navigering</translation>
+        </message>
+        <message>
+            <source>Show navigation</source>
+            <translation>Visa navigering</translation>
         </message>
     </context>
     <context>

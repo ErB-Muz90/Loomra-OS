@@ -155,6 +155,26 @@
             <source>Notes couldn't add that picture.</source>
             <translation>Hindi naidagdag ng Mga Tala ang larawang iyon.</translation>
         </message>
+        <message>
+            <source>Undo (Ctrl+Z)</source>
+            <translation>I-undo (Ctrl+Z)</translation>
+        </message>
+        <message>
+            <source>Redo (Ctrl+Y)</source>
+            <translation>I-redo (Ctrl+Y)</translation>
+        </message>
+        <message>
+            <source>Strikethrough (Ctrl+-)</source>
+            <translation>Strikethrough (Ctrl+-)</translation>
+        </message>
+        <message>
+            <source>Highlight (Ctrl+Alt+H)</source>
+            <translation>Highlight (Ctrl+Alt+H)</translation>
+        </message>
+        <message>
+            <source>Numbered list</source>
+            <translation>Listahang may numero</translation>
+        </message>
     </context>
     <context>
         <name>Main</name>
@@ -386,6 +406,14 @@
         <message>
             <source>No notes here yet.</source>
             <translation>Wala pang tala dito.</translation>
+        </message>
+        <message>
+            <source>Hide navigation</source>
+            <translation>Itago ang navigation</translation>
+        </message>
+        <message>
+            <source>Show navigation</source>
+            <translation>Ipakita ang navigation</translation>
         </message>
     </context>
     <context>

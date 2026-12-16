@@ -1,3 +1,15 @@
+wildos-mail (0.2.36) trixie; urgency=medium
+
+  * Opening a message no longer flashes the reading pane; newsletters
+    keep their fonts and sharp pictures; pictures can always show for a
+    sender; Unsubscribe link.
+  * The message list looks and works more like Outlook, big folders no
+    longer stall, new mail arrives sooner and sync problems show.
+  * Drafts keep what you typed; Mail opens instantly after closing; read
+    other mail while replying; resizable panes; search suggestions.
+
+ -- Wild OS Developers <dev@wildos.io>  Wed, 16 Dec 2026 11:30:06 +0000
+
 wildos-mail (0.2.35) trixie; urgency=medium
 
   * The names under Mail, Calendar, People and Tasks in the rail on the

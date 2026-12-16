@@ -155,6 +155,26 @@
             <source>Notes couldn't add that picture.</source>
             <translation>Pastaboms nepavyko pridėti to paveikslėlio.</translation>
         </message>
+        <message>
+            <source>Undo (Ctrl+Z)</source>
+            <translation>Anuliuoti (Ctrl+Z)</translation>
+        </message>
+        <message>
+            <source>Redo (Ctrl+Y)</source>
+            <translation>Atkurti (Ctrl+Y)</translation>
+        </message>
+        <message>
+            <source>Strikethrough (Ctrl+-)</source>
+            <translation>Perbrauktas (Ctrl+-)</translation>
+        </message>
+        <message>
+            <source>Highlight (Ctrl+Alt+H)</source>
+            <translation>Paryškinti (Ctrl+Alt+H)</translation>
+        </message>
+        <message>
+            <source>Numbered list</source>
+            <translation>Numeruotas sąrašas</translation>
+        </message>
     </context>
     <context>
         <name>Main</name>
@@ -386,6 +406,14 @@
         <message>
             <source>No notes here yet.</source>
             <translation>Užrašų čia dar nėra.</translation>
+        </message>
+        <message>
+            <source>Hide navigation</source>
+            <translation>Slėpti naršymą</translation>
+        </message>
+        <message>
+            <source>Show navigation</source>
+            <translation>Rodyti naršymą</translation>
         </message>
     </context>
     <context>

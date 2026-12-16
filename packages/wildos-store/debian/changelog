@@ -1,3 +1,9 @@
+wildos-store (0.1.35) trixie; urgency=medium
+
+  * The selection mark in the sidebar slides to the page you pick.
+
+ -- Wild OS Developers <dev@wildos.io>  Wed, 16 Dec 2026 11:30:06 +0000
+
 wildos-store (0.1.34) trixie; urgency=medium
 
   * The install consent dialog draws its shadow directly instead of

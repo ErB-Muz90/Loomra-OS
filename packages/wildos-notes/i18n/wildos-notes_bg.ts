@@ -155,6 +155,26 @@
             <source>Notes couldn't add that picture.</source>
             <translation>Бележки не можа да добави тази картина.</translation>
         </message>
+        <message>
+            <source>Undo (Ctrl+Z)</source>
+            <translation>Отмяна (Ctrl+Z)</translation>
+        </message>
+        <message>
+            <source>Redo (Ctrl+Y)</source>
+            <translation>Повторение (Ctrl+Y)</translation>
+        </message>
+        <message>
+            <source>Strikethrough (Ctrl+-)</source>
+            <translation>Зачертан (Ctrl+-)</translation>
+        </message>
+        <message>
+            <source>Highlight (Ctrl+Alt+H)</source>
+            <translation>Открояване (Ctrl+Alt+H)</translation>
+        </message>
+        <message>
+            <source>Numbered list</source>
+            <translation>Номериран списък</translation>
+        </message>
     </context>
     <context>
         <name>Main</name>
@@ -386,6 +406,14 @@
         <message>
             <source>No notes here yet.</source>
             <translation>Тук още няма бележки.</translation>
+        </message>
+        <message>
+            <source>Hide navigation</source>
+            <translation>Скриване на навигацията</translation>
+        </message>
+        <message>
+            <source>Show navigation</source>
+            <translation>Показване на навигацията</translation>
         </message>
     </context>
     <context>

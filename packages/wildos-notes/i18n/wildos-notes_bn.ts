@@ -155,6 +155,26 @@
             <source>Notes couldn't add that picture.</source>
             <translation>নোটস ওই ছবি যোগ করতে পারেনি।</translation>
         </message>
+        <message>
+            <source>Undo (Ctrl+Z)</source>
+            <translation>পূর্বাবস্থায় ফেরান (Ctrl+Z)</translation>
+        </message>
+        <message>
+            <source>Redo (Ctrl+Y)</source>
+            <translation>আবার করুন (Ctrl+Y)</translation>
+        </message>
+        <message>
+            <source>Strikethrough (Ctrl+-)</source>
+            <translation>স্ট্রাইকথ্রু (Ctrl+-)</translation>
+        </message>
+        <message>
+            <source>Highlight (Ctrl+Alt+H)</source>
+            <translation>হাইলাইট (Ctrl+Alt+H)</translation>
+        </message>
+        <message>
+            <source>Numbered list</source>
+            <translation>ক্রমিক তালিকা</translation>
+        </message>
     </context>
     <context>
         <name>Main</name>
@@ -386,6 +406,14 @@
         <message>
             <source>No notes here yet.</source>
             <translation>এখানে এখনও কোনো নোট নেই।</translation>
+        </message>
+        <message>
+            <source>Hide navigation</source>
+            <translation>নেভিগেশন লুকান</translation>
+        </message>
+        <message>
+            <source>Show navigation</source>
+            <translation>নেভিগেশন দেখান</translation>
         </message>
     </context>
     <context>

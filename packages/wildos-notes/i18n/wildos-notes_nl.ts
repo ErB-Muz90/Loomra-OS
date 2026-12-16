@@ -155,6 +155,26 @@
             <source>Notes couldn't add that picture.</source>
             <translation>Notities kon die afbeelding niet toevoegen.</translation>
         </message>
+        <message>
+            <source>Undo (Ctrl+Z)</source>
+            <translation>Ongedaan maken (Ctrl+Z)</translation>
+        </message>
+        <message>
+            <source>Redo (Ctrl+Y)</source>
+            <translation>Opnieuw (Ctrl+Y)</translation>
+        </message>
+        <message>
+            <source>Strikethrough (Ctrl+-)</source>
+            <translation>Doorhalen (Ctrl+-)</translation>
+        </message>
+        <message>
+            <source>Highlight (Ctrl+Alt+H)</source>
+            <translation>Markeren (Ctrl+Alt+H)</translation>
+        </message>
+        <message>
+            <source>Numbered list</source>
+            <translation>Genummerde lijst</translation>
+        </message>
     </context>
     <context>
         <name>Main</name>
@@ -386,6 +406,14 @@
         <message>
             <source>No notes here yet.</source>
             <translation>Hier staan nog geen notities.</translation>
+        </message>
+        <message>
+            <source>Hide navigation</source>
+            <translation>Navigatie verbergen</translation>
+        </message>
+        <message>
+            <source>Show navigation</source>
+            <translation>Navigatie tonen</translation>
         </message>
     </context>
     <context>
