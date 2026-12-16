@@ -36,6 +36,9 @@ UI.Dialog {
         placeholderText: qsTr("Search fonts")
         Accessible.name: qsTr("Search fonts")
         onDownPressed: list.forceActiveFocus()
+        // The field takes Escape for itself, to clear the search first; with
+        // nothing typed it closes the picker without changing the font.
+        onEscapePressed: dialog.close()
     }
 
     UI.Card {
