@@ -1,3 +1,12 @@
+wildos-branding (0.1.211) trixie; urgency=medium
+
+  * Start can be made bigger again by dragging its top or side edge. It
+    grows a whole column or row of pinned apps at a time and keeps its
+    size. The other taskbar pop-ups stay a fixed size, without a resize
+    pointer.
+
+ -- Wild OS Developers <dev@wildos.io>  Wed, 16 Dec 2026 16:54:18 +0000
+
 wildos-branding (0.1.210) trixie; urgency=medium
 
   * Start is one fixed size again, as Windows 11's is: dragging its top

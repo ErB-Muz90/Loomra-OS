@@ -18,7 +18,17 @@ FocusScope {
     // "More" swaps the pinned apps for the whole recent list, as Windows'
     // Recommended page does; it is only offered when there is more to see.
     property bool showAllRecents: false
-    readonly property bool moreRecents: launcher.recentModel.count > 6
+    readonly property bool moreRecents: launcher.recentModel.count > recentGrid.columns * 3
+
+    // Whole columns and rows Start has been dragged bigger by.
+    property int extraColumns: 0
+    property int extraRows: 0
+    // The page reports its height at Start's own size, which sets Start's
+    // smallest size, so the room a drag adds is never counted twice. The
+    // pinned grid and the "More" list spill into that room, and what sits
+    // below the pins is moved down by it.
+    readonly property real growth: extraRows * pinnedGrid.cellHeight
+    readonly property real pinnedGrowth: showAllRecents ? 0 : growth
     // The page's height with the pinned apps showing. "More" swaps them for
     // a list of another length, and Start keeps the height it had.
     property real restHeight: 0
@@ -197,11 +207,16 @@ FocusScope {
 
             Item {
                 width: parent.width
-                height: pinnedGrid.implicitHeight
+                height: pinnedGrid.baseHeight
 
                 PinnedArea {
                     id: pinnedGrid
-                    anchors.fill: parent
+                    anchors.top: parent.top
+                    anchors.left: parent.left
+                    anchors.right: parent.right
+                    height: implicitHeight
+                    extraColumns: home.extraColumns
+                    extraRows: home.extraRows
                     home: home
                     onExitUp: home.leaveUp()
                     onExitDown: home.hasRecents ? recentGrid.enter(false) : home.leaveDown()
@@ -220,12 +235,18 @@ FocusScope {
         WindowsSetupSection {
             width: parent.width
             launcher: home.launcher
+            transform: Translate {
+                y: home.pinnedGrowth
+            }
         }
 
         Column {
             width: parent.width
             spacing: 8
             visible: home.hasRecents
+            transform: Translate {
+                y: home.pinnedGrowth
+            }
 
             SectionHeader {
                 id: recentHeader
@@ -236,28 +257,35 @@ FocusScope {
                 onActivated: home.moreRequested()
             }
 
-            NavGrid {
-                id: recentGrid
-                width: parent.width + gap
+            Item {
+                width: parent.width
                 // Room for every row from the first file, so Start keeps one
                 // height as files fill the list, as Windows 11's does.
-                height: home.showAllRecents ? implicitHeight : maxRows * cellHeight - gap
-                columns: 2
-                limit: home.showAllRecents ? 0 : 6
-                maxRows: home.showAllRecents ? 6 : 3
-                rowHeight: 58 + UI.Style.px(13) + UI.Style.px(12) - 25
-                model: home.launcher.recentModel
-                delegate: RecentRow {
-                    grid: recentGrid
-                }
-                onActivated: index => {
-                    if (model.trigger(index, "", null)) {
-                        home.launcher.close();
+                height: home.showAllRecents ? Math.min(recentGrid.implicitHeight, 6 * recentGrid.cellHeight - recentGrid.gap)
+                    : 3 * recentGrid.cellHeight - recentGrid.gap
+
+                NavGrid {
+                    id: recentGrid
+                    width: parent.width + gap
+                    height: home.showAllRecents ? implicitHeight : parent.height
+                    // A column more for every three Start has been made wider.
+                    columns: 2 + Math.floor(home.extraColumns / 3)
+                    limit: home.showAllRecents ? 0 : columns * 3
+                    maxRows: home.showAllRecents ? 6 + Math.floor(home.growth / cellHeight) : 3
+                    rowHeight: 58 + UI.Style.px(13) + UI.Style.px(12) - 25
+                    model: home.launcher.recentModel
+                    delegate: RecentRow {
+                        grid: recentGrid
                     }
+                    onActivated: index => {
+                        if (model.trigger(index, "", null)) {
+                            home.launcher.close();
+                        }
+                    }
+                    onMenuRequested: (index, item, x, y) => home.menuRequested(model, index, item, x, y, false)
+                    onExitUp: home.showAllRecents || pinnedGrid.count === 0 ? home.leaveUp() : pinnedGrid.enter(true)
+                    onExitDown: home.leaveDown()
                 }
-                onMenuRequested: (index, item, x, y) => home.menuRequested(model, index, item, x, y, false)
-                onExitUp: home.showAllRecents || pinnedGrid.count === 0 ? home.leaveUp() : pinnedGrid.enter(true)
-                onExitDown: home.leaveDown()
             }
         }
     }
