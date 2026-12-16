@@ -1,0 +1,89 @@
+#!/bin/sh
+# Brave's Wallet, Rewards, VPN, Leo and News used to be switched off by a
+# managed policy, which also kept people from switching them back on. They
+# are now only off by default: new profiles get that from initial_preferences,
+# and this does the same once for profiles made before, so nothing appears
+# that was hidden yesterday. Only preferences a profile has never saved are
+# set (the policy left them unsaved), so a choice someone made stays. Brave
+# rewrites Preferences while it runs, so this waits for a sign-in where Brave
+# is closed.
+
+set -u
+
+state=${XDG_STATE_HOME:-$HOME/.local/state}/wildos
+marker=$state/brave-feature-defaults
+[ -e "$marker" ] && exit 0
+
+if pgrep -u "$(id -u)" -x brave >/dev/null 2>&1; then
+    exit 0
+fi
+
+for root in "$HOME/.config/BraveSoftware/Brave-Browser" "$HOME/.var/app/com.brave.Browser/config/BraveSoftware/Brave-Browser"; do
+    for prefs in "$root"/Default/Preferences "$root"/Profile*/Preferences; do
+        [ -f "$prefs" ] || continue
+        python3 - "$prefs" <<'PY' || exit 0
+import json, os, sys
+
+DEFAULTS = {
+    "brave": {
+        "ai_chat": {
+            "autocomplete_provider_enabled": False,
+            "context_menu_enabled": False,
+            "show_toolbar_button": False,
+        },
+        "brave_vpn": {"show_button": False},
+        "new_tab_page": {
+            "show_brave_news": False,
+            "show_brave_vpn": False,
+            "show_rewards": False,
+        },
+        "rewards": {"show_brave_rewards_button_in_location_bar": False},
+        "today": {"should_show_toolbar_button": False},
+        "wallet": {
+            "default_cardano_wallet": 1,
+            "default_solana_wallet": 1,
+            "default_wallet2": 1,
+            "show_wallet_icon_on_toolbar": False,
+        },
+    },
+    "download": {"prompt_for_download": False},
+}
+# Sidebar items Brave numbers 2 (Wallet) and 7 (Leo), hidden by the policy.
+SIDEBAR_HIDDEN = [2, 7]
+
+
+def merge(into, defaults):
+    changed = False
+    for key, value in defaults.items():
+        if isinstance(value, dict):
+            sub = into.setdefault(key, {})
+            if not isinstance(sub, dict):
+                continue
+            changed |= merge(sub, value)
+        elif key not in into:
+            into[key] = value
+            changed = True
+    return changed
+
+
+path = sys.argv[1]
+with open(path, encoding="utf-8") as f:
+    prefs = json.load(f)
+changed = merge(prefs, DEFAULTS)
+sidebar = prefs.setdefault("brave", {}).setdefault("sidebar", {})
+hidden = sidebar.setdefault("hidden_built_in_items", [])
+for item in SIDEBAR_HIDDEN:
+    if item not in hidden:
+        hidden.append(item)
+        changed = True
+if not changed:
+    sys.exit(0)
+tmp = path + ".wildos"
+with open(tmp, "w", encoding="utf-8") as f:
+    json.dump(prefs, f, separators=(",", ":"))
+os.replace(tmp, path)
+PY
+    done
+done
+
+mkdir -p "$state" && : > "$marker"

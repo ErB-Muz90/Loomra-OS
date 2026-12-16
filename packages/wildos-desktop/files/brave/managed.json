@@ -1,14 +1,7 @@
 {
-  "BraveRewardsDisabled": true,
-  "BraveWalletDisabled": true,
-  "BraveVPNDisabled": true,
-  "BraveAIChatEnabled": false,
-  "BraveNewsDisabled": true,
   "BraveP3AEnabled": false,
   "BraveStatsPingEnabled": false,
   "BraveWebDiscoveryEnabled": false,
   "MetricsReportingEnabled": false,
-  "PromptForDownloadLocation": false,
-  "CommandLineFlagSecurityWarningsEnabled": false,
-  "AlwaysOpenPdfExternally": true
+  "CommandLineFlagSecurityWarningsEnabled": false
 }

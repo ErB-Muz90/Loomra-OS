@@ -3,5 +3,6 @@
   "DefaultSearchProviderName": "DuckDuckGo",
   "DefaultSearchProviderKeyword": "duckduckgo.com",
   "DefaultSearchProviderSearchURL": "https://duckduckgo.com/?q={searchTerms}",
-  "DefaultSearchProviderSuggestURL": "https://duckduckgo.com/ac/?q={searchTerms}&type=list"
+  "DefaultSearchProviderSuggestURL": "https://duckduckgo.com/ac/?q={searchTerms}&type=list",
+  "AlwaysOpenPdfExternally": true
 }

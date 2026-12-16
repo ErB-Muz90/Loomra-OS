@@ -8,15 +8,18 @@
 execute_after_dh_install:
 	mv debian/wildos-desktop/etc/pam.d/pam-kde debian/wildos-desktop/etc/pam.d/kde
 	mv debian/wildos-desktop/etc/pam.d/pam-kde-fingerprint debian/wildos-desktop/etc/pam.d/kde-fingerprint
-	# Brave: what is switched off and the default search engine (policies;
-	# the search one is recommended, so people can change it), and the
-	# launcher.
+	# Brave: the managed policy keeps Brave's telemetry off for good; the
+	# recommended one sets the search engine and PDF handling, which people
+	# can change. Brave's own features are only off by default, through
+	# initial_preferences, because none of their policies can be
+	# recommended. Then the launcher.
 	install -Dm644 files/brave/managed.json debian/wildos-desktop/etc/brave/policies/managed/wildos.json
 	install -Dm644 files/brave/recommended.json debian/wildos-desktop/etc/brave/policies/recommended/wildos.json
 	install -Dm755 files/brave/brave-browser-stable debian/wildos-desktop/usr/bin/brave-browser-stable
-	# Sponsored new tab backgrounds have no policy, only a preference, so
-	# every new profile starts with them off. Brave reads this file from
-	# beside its own binary and ships none of its own.
+	# Every new profile starts with sponsored backgrounds, Wallet, Rewards,
+	# VPN, Leo and News off, and can switch them on in Brave's settings.
+	# Brave reads this file from beside its own binary and ships none of its
+	# own.
 	install -Dm644 files/brave/initial_preferences debian/wildos-desktop/opt/brave.com/brave/initial_preferences
 	# Started with every boot without needing systemctl enable.
 	mkdir -p debian/wildos-desktop/usr/lib/systemd/system/graphical.target.wants

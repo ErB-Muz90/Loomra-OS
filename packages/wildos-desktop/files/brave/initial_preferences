@@ -1,13 +1,42 @@
 {
   "brave": {
+    "ai_chat": {
+      "autocomplete_provider_enabled": false,
+      "context_menu_enabled": false,
+      "show_toolbar_button": false
+    },
     "brave_ads": {
       "sponsored": {
         "enabled": false
       }
     },
+    "brave_vpn": {
+      "show_button": false
+    },
     "new_tab_page": {
-      "show_branded_background_image": false
+      "show_brave_news": false,
+      "show_brave_vpn": false,
+      "show_branded_background_image": false,
+      "show_rewards": false
+    },
+    "rewards": {
+      "show_brave_rewards_button_in_location_bar": false
+    },
+    "sidebar": {
+      "hidden_built_in_items": [1, 2, 7]
+    },
+    "today": {
+      "should_show_toolbar_button": false
+    },
+    "wallet": {
+      "default_cardano_wallet": 1,
+      "default_solana_wallet": 1,
+      "default_wallet2": 1,
+      "show_wallet_icon_on_toolbar": false
     }
+  },
+  "download": {
+    "prompt_for_download": false
   },
   "extensions": {
     "theme": {

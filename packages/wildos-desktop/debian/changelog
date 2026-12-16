@@ -1,3 +1,11 @@
+wildos-desktop (0.1.64) trixie; urgency=medium
+
+  * Brave's Wallet, Web3 domains, Rewards, VPN, Leo and News are off by
+    default instead of locked off, so you can switch them on in Brave's
+    settings. Brave's usage reports and telemetry stay off for good.
+
+ -- Wild OS Developers <dev@wildos.io>  Wed, 16 Dec 2026 10:39:31 +0000
+
 wildos-desktop (0.1.63) trixie; urgency=medium
 
   * Apps can find where the computer is, once you allow them: the
