@@ -61,8 +61,8 @@ QObject *makeSplash(QQmlEngine *engine)
         {QStringLiteral("status"), QCoreApplication::translate("main", "Getting ready")},
         {QStringLiteral("noteStart"), QCoreApplication::translate("main", "Notes kept as files on this PC")},
         {QStringLiteral("noteEnd"), QCoreApplication::translate("main", "Super+Alt+N for a quick note")},
-        {QStringLiteral("showDelay"), 0},
-        {QStringLiteral("minimumTime"), 900},
+        {QStringLiteral("showDelay"), 400},
+        {QStringLiteral("minimumTime"), 0},
     };
     QObject *splash = component.createWithInitialProperties(properties);
     if (!qobject_cast<QQuickWindow *>(splash)) {
