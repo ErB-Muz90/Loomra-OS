@@ -9,9 +9,9 @@ import WildOS.Files
 import WildOS.UI as UI
 
 // Properties (Alt+Enter), DialogFileMenu.dc.html: a window of its own, as on
-// Windows, with General, Sharing and Details (earlier versions are on the
-// file menu, under Rewind). Changes on General, Sharing and Details wait
-// for OK; Cancel or closing leaves the item as it was.
+// Windows, with General, Sharing, Security and Details (earlier versions
+// are on the file menu, under Rewind). Changes on every tab wait for OK;
+// Cancel or closing leaves the item as it was.
 UI.AppWindow {
     id: props
 
@@ -27,8 +27,10 @@ UI.AppWindow {
     property string typedName: ""
     property bool wantReadOnly: false
     property bool wantHidden: false
-    property bool wantOthers: false
     property bool wantShared: false
+    // Security stays loaded once opened, so its edits wait for OK.
+    property bool securitySeen: false
+    onPageChanged: if (page === 3) securitySeen = true
 
     deep: true
     stateKey: "properties"
@@ -42,19 +44,18 @@ UI.AppWindow {
         typedName = info.name;
         wantReadOnly = info.readOnly;
         wantHidden = info.hidden;
-        wantOthers = info.othersCanOpen;
         wantShared = props.share.shared === true;
     }
 
     function apply() {
         // Before a rename, which would leave the editor holding old paths.
         userDetails.commit();
+        if (security.active) {
+            security.item.commit();
+        }
         if (single && local) {
             if (info.canChangeReadOnly && wantReadOnly !== info.readOnly) {
                 info.readOnly = wantReadOnly;
-            }
-            if (info.ownedByMe && wantOthers !== info.othersCanOpen) {
-                info.othersCanOpen = wantOthers;
             }
             if (props.share.available && wantShared !== (props.share.shared === true)) {
                 FileOps.setNetworkShare(urls[0], wantShared);
@@ -209,6 +210,7 @@ UI.AppWindow {
 
             PageTab { index: 0; text: qsTr("General") }
             PageTab { index: 1; text: qsTr("Sharing"); visible: props.single && props.local }
+            PageTab { index: 3; text: qsTr("Security"); visible: props.single && props.local }
             PageTab { index: 2; text: qsTr("Details"); visible: props.single || props.local }
         }
 
@@ -330,14 +332,14 @@ UI.AppWindow {
                                     size: 12
                                     color: UI.Style.inkMuted
                                     text: !info.ownedByMe ? (info.isDir ? qsTr("%1 owns this folder.") : qsTr("%1 owns this file.")).arg(info.owner)
-                                        : props.wantOthers ? qsTr("Other people on this computer can open it.")
+                                        : info.othersCanOpen ? qsTr("Other people on this computer can open it.")
                                         : info.isDir ? qsTr("Only you can open this folder.") : qsTr("Only you can open this file.")
                                 }
                                 UI.LinkButton {
                                     y: -3
                                     size: 12
                                     text: qsTr("Change who can")
-                                    onClicked: props.page = 1
+                                    onClicked: props.page = 3
                                 }
                             }
                         }
@@ -347,27 +349,6 @@ UI.AppWindow {
                 // Sharing
                 ColumnLayout {
                     spacing: 14
-
-                    UI.Label {
-                        text: qsTr("On this computer")
-                        font.weight: UI.Style.weightSemiBold
-                    }
-                    UI.CheckBox {
-                        text: qsTr("Other people who use this computer can open it")
-                        enabled: info.ownedByMe
-                        checked: props.wantOthers
-                        onToggled: props.wantOthers = checked
-                    }
-                    UI.Label {
-                        visible: !info.ownedByMe
-                        Layout.fillWidth: true
-                        text: qsTr("Only %1, who owns it, can change this.").arg(info.owner)
-                        size: 12
-                        color: UI.Style.inkMuted
-                        wrapMode: Text.Wrap
-                    }
-
-                    Rule {}
 
                     UI.Label {
                         text: qsTr("On your network")
@@ -470,6 +451,16 @@ UI.AppWindow {
                         size: 12
                         color: UI.Style.inkMuted
                         wrapMode: Text.Wrap
+                    }
+                }
+
+                // Security, loaded once it is opened.
+                Loader {
+                    id: security
+                    active: props.page === 3 || props.securitySeen
+                    Layout.fillWidth: true
+                    sourceComponent: SecurityPage {
+                        url: props.urls[0]
                     }
                 }
             }
