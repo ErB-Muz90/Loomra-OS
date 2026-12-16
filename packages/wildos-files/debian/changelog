@@ -1,3 +1,27 @@
+wildos-files (0.1.50) trixie; urgency=medium
+
+  * A mapped network drive is now a real folder, Network in the Home folder,
+    that every app can open, as a drive letter on Windows: the share is
+    mounted there with the kernel's SMB client, owned by the person who
+    mapped it, and comes back by itself whenever the PC goes online.
+    Shares with a password ask for it once and keep it where only the
+    system can read it. A NAS that only offers SMB1 gets a clear message
+    instead of being connected the unsafe way.
+  * Two shares with the same name, such as \\nas\Media\Films and
+    \\nas\Backup\Films, each get a folder of their own, and disconnecting
+    one never disconnects the other. A drive stays on the list until it
+    has really been disconnected.
+  * While a NAS is switched off its drive's folder is read only, so nothing
+    is saved on this PC by mistake. If something is in the way when it
+    comes back, Files says which folder to move.
+  * Programs on a mapped drive can be run, as on Windows. A password is
+    kept for start-up only when it was typed in or the drive was mapped
+    with it, never picked up in the background.
+  * The SMB client is loaded only for these drives: Kicksecure's
+    security-misc keeps it switched off for everything else.
+
+ -- Wild OS Developers <dev@wildos.io>  Wed, 16 Dec 2026 16:04:19 +0000
+
 wildos-files (0.1.49) trixie; urgency=medium
 
   * Opening an AppImage opens the App installer, which can add it to

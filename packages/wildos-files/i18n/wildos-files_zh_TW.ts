@@ -301,6 +301,38 @@
             <source>This disc image could not be opened. It may be damaged, or not a kind of disc image Wild OS can read.</source>
             <translation>無法開啟此光碟映像。它可能已損毀，或不是 Wild OS 能讀取的光碟映像類型。</translation>
         </message>
+        <message>
+            <source>The user name or password is not right. Check them and try again.</source>
+            <translation>使用者名稱或密碼不正確。請檢查後再試一次。</translation>
+        </message>
+        <message>
+            <source>%1 can't be found or isn't answering. Check that it is switched on and on the same network as this PC.</source>
+            <translation>找不到 %1，或它沒有回應。請確認它已開機，並與這台電腦位於同一個網路。</translation>
+        </message>
+        <message>
+            <source>%1 has no shared folder called %2. Check the name and try again.</source>
+            <translation>%1 上沒有名為 %2 的共用資料夾。請檢查名稱後再試一次。</translation>
+        </message>
+        <message>
+            <source>%1 only shares files over SMB1, an old way that is no longer safe, so Wild OS doesn't use it. Turn on SMB2 or SMB3 in its settings, then try again.</source>
+            <translation>%1 只透過 SMB1 共用檔案。SMB1 是已不再安全的舊方式，因此 Wild OS 不會使用。請在其設定中開啟 SMB2 或 SMB3，然後再試一次。</translation>
+        </message>
+        <message>
+            <source>This PC can't connect network drives right now. Restart it and try again.</source>
+            <translation>這台電腦目前無法連線網路磁碟機。請重新啟動後再試一次。</translation>
+        </message>
+        <message>
+            <source>A folder called "%1" is already in your Network folder. Move or rename it, then try again.</source>
+            <translation>您的 Network 資料夾中已有名為「%1」的資料夾。請移動或重新命名後再試一次。</translation>
+        </message>
+        <message>
+            <source>%1 could not be connected. Try again in a moment.</source>
+            <translation>無法連線 %1。請稍後再試一次。</translation>
+        </message>
+        <message>
+            <source>%1 could not be disconnected. Try again in a moment.</source>
+            <translation>無法中斷連線 %1。請稍後再試一次。</translation>
+        </message>
     </context>
     <context>
         <name>EmptyState</name>
@@ -1863,6 +1895,34 @@
         <message>
             <source>The computer's name and the shared folder, such as %1</source>
             <translation>電腦名稱和共用資料夾，例如 %1</translation>
+        </message>
+        <message>
+            <source>Enter network password</source>
+            <translation>輸入網路密碼</translation>
+        </message>
+        <message>
+            <source>Type the user name and password for %1.</source>
+            <translation>請輸入 %1 的使用者名稱和密碼。</translation>
+        </message>
+        <message>
+            <source>Connecting to %1…</source>
+            <translation>正在連線到 %1…</translation>
+        </message>
+        <message>
+            <source>User name</source>
+            <translation>使用者名稱</translation>
+        </message>
+        <message>
+            <source>Password</source>
+            <translation>密碼</translation>
+        </message>
+        <message>
+            <source>Kept on this PC so the drive connects by itself after a restart.</source>
+            <translation>儲存在這台電腦上，讓磁碟機在重新啟動後自動連線。</translation>
+        </message>
+        <message>
+            <source>Connect</source>
+            <translation>連線</translation>
         </message>
     </context>
     <context>

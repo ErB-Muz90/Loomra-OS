@@ -301,6 +301,38 @@
             <source>This disc image could not be opened. It may be damaged, or not a kind of disc image Wild OS can read.</source>
             <translation>Không mở được ảnh đĩa này. Có thể nó bị hỏng, hoặc không phải loại ảnh đĩa Wild OS đọc được.</translation>
         </message>
+        <message>
+            <source>The user name or password is not right. Check them and try again.</source>
+            <translation>Tên người dùng hoặc mật khẩu không đúng. Hãy kiểm tra lại rồi thử lại.</translation>
+        </message>
+        <message>
+            <source>%1 can't be found or isn't answering. Check that it is switched on and on the same network as this PC.</source>
+            <translation>Không tìm thấy %1 hoặc thiết bị không phản hồi. Hãy kiểm tra xem thiết bị đã bật và ở cùng mạng với PC này chưa.</translation>
+        </message>
+        <message>
+            <source>%1 has no shared folder called %2. Check the name and try again.</source>
+            <translation>%1 không có thư mục chia sẻ nào tên %2. Hãy kiểm tra tên rồi thử lại.</translation>
+        </message>
+        <message>
+            <source>%1 only shares files over SMB1, an old way that is no longer safe, so Wild OS doesn't use it. Turn on SMB2 or SMB3 in its settings, then try again.</source>
+            <translation>%1 chỉ chia sẻ tệp qua SMB1, một cách cũ không còn an toàn, nên Wild OS không dùng. Hãy bật SMB2 hoặc SMB3 trong phần cài đặt của thiết bị rồi thử lại.</translation>
+        </message>
+        <message>
+            <source>This PC can't connect network drives right now. Restart it and try again.</source>
+            <translation>PC này hiện không thể kết nối ổ đĩa mạng. Hãy khởi động lại rồi thử lại.</translation>
+        </message>
+        <message>
+            <source>A folder called "%1" is already in your Network folder. Move or rename it, then try again.</source>
+            <translation>Thư mục Network của bạn đã có thư mục tên "%1". Hãy di chuyển hoặc đổi tên thư mục đó rồi thử lại.</translation>
+        </message>
+        <message>
+            <source>%1 could not be connected. Try again in a moment.</source>
+            <translation>Không thể kết nối %1. Hãy thử lại sau giây lát.</translation>
+        </message>
+        <message>
+            <source>%1 could not be disconnected. Try again in a moment.</source>
+            <translation>Không thể ngắt kết nối %1. Hãy thử lại sau giây lát.</translation>
+        </message>
     </context>
     <context>
         <name>EmptyState</name>
@@ -1863,6 +1895,34 @@
         <message>
             <source>The computer's name and the shared folder, such as %1</source>
             <translation>Tên máy tính và thư mục được chia sẻ, ví dụ %1</translation>
+        </message>
+        <message>
+            <source>Enter network password</source>
+            <translation>Nhập mật khẩu mạng</translation>
+        </message>
+        <message>
+            <source>Type the user name and password for %1.</source>
+            <translation>Nhập tên người dùng và mật khẩu cho %1.</translation>
+        </message>
+        <message>
+            <source>Connecting to %1…</source>
+            <translation>Đang kết nối với %1…</translation>
+        </message>
+        <message>
+            <source>User name</source>
+            <translation>Tên người dùng</translation>
+        </message>
+        <message>
+            <source>Password</source>
+            <translation>Mật khẩu</translation>
+        </message>
+        <message>
+            <source>Kept on this PC so the drive connects by itself after a restart.</source>
+            <translation>Được lưu trên PC này để ổ đĩa tự kết nối sau khi khởi động lại.</translation>
+        </message>
+        <message>
+            <source>Connect</source>
+            <translation>Kết nối</translation>
         </message>
     </context>
     <context>

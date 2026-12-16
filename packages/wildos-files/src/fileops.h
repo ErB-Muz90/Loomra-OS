@@ -177,6 +177,11 @@ public:
     Q_INVOKABLE QUrl mapNetworkDrive(const QString &text);
     Q_INVOKABLE bool isNetworkDrive(const QString &udi) const;
     Q_INVOKABLE void disconnectNetworkDrive(const QString &udi);
+    // An SMB share, which becomes a folder every app can open: mapping it
+    // ends in networkDriveResult. Connecting again with a user name and
+    // password after it asked for them.
+    Q_INVOKABLE bool isFolderShare(const QUrl &address) const;
+    Q_INVOKABLE void connectNetworkDrive(const QUrl &address, const QString &user, const QString &password);
 
     void ask(const QVariantMap &prompt, std::function<void(const QString &, bool)> reply);
 
@@ -192,6 +197,8 @@ Q_SIGNALS:
     void failedInDetail(const QString &message, const QString &detail);
     void notice(const QString &message);
     void needsFormat(const QString &udi, const QString &name);
+    // state: "connected" (opens at folder), "password" or "failed".
+    void networkDriveResult(const QUrl &address, const QString &state, const QString &message, const QUrl &folder);
     // Items that just appeared in a folder because of the user, to select
     // (and with rename, to start renaming) once they are listed.
     void created(const QUrl &folder, const QList<QUrl> &urls, bool rename);

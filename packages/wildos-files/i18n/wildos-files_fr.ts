@@ -301,6 +301,38 @@
             <source>This disc image could not be opened. It may be damaged, or not a kind of disc image Wild OS can read.</source>
             <translation>Impossible d'ouvrir cette image disque. Elle est peut-être endommagée, ou d'un type que Wild OS ne sait pas lire.</translation>
         </message>
+        <message>
+            <source>The user name or password is not right. Check them and try again.</source>
+            <translation>Le nom d'utilisateur ou le mot de passe est incorrect. Vérifiez-les, puis réessayez.</translation>
+        </message>
+        <message>
+            <source>%1 can't be found or isn't answering. Check that it is switched on and on the same network as this PC.</source>
+            <translation>%1 est introuvable ou ne répond pas. Vérifiez qu'il est allumé et sur le même réseau que ce PC.</translation>
+        </message>
+        <message>
+            <source>%1 has no shared folder called %2. Check the name and try again.</source>
+            <translation>%1 n'a pas de dossier partagé nommé %2. Vérifiez le nom, puis réessayez.</translation>
+        </message>
+        <message>
+            <source>%1 only shares files over SMB1, an old way that is no longer safe, so Wild OS doesn't use it. Turn on SMB2 or SMB3 in its settings, then try again.</source>
+            <translation>%1 partage les fichiers uniquement via SMB1, une ancienne méthode qui n'est plus sûre ; Wild OS ne l'utilise donc pas. Activez SMB2 ou SMB3 dans ses paramètres, puis réessayez.</translation>
+        </message>
+        <message>
+            <source>This PC can't connect network drives right now. Restart it and try again.</source>
+            <translation>Ce PC ne peut pas connecter de lecteurs réseau pour le moment. Redémarrez-le, puis réessayez.</translation>
+        </message>
+        <message>
+            <source>A folder called "%1" is already in your Network folder. Move or rename it, then try again.</source>
+            <translation>Un dossier nommé « %1 » existe déjà dans votre dossier Network. Déplacez-le ou renommez-le, puis réessayez.</translation>
+        </message>
+        <message>
+            <source>%1 could not be connected. Try again in a moment.</source>
+            <translation>Impossible de connecter %1. Réessayez dans un instant.</translation>
+        </message>
+        <message>
+            <source>%1 could not be disconnected. Try again in a moment.</source>
+            <translation>Impossible de déconnecter %1. Réessayez dans un instant.</translation>
+        </message>
     </context>
     <context>
         <name>EmptyState</name>
@@ -1868,6 +1900,34 @@
         <message>
             <source>The computer's name and the shared folder, such as %1</source>
             <translation>Le nom de l'ordinateur et le dossier partagé, par exemple %1</translation>
+        </message>
+        <message>
+            <source>Enter network password</source>
+            <translation>Entrer le mot de passe réseau</translation>
+        </message>
+        <message>
+            <source>Type the user name and password for %1.</source>
+            <translation>Entrez le nom d'utilisateur et le mot de passe pour %1.</translation>
+        </message>
+        <message>
+            <source>Connecting to %1…</source>
+            <translation>Connexion à %1…</translation>
+        </message>
+        <message>
+            <source>User name</source>
+            <translation>Nom d'utilisateur</translation>
+        </message>
+        <message>
+            <source>Password</source>
+            <translation>Mot de passe</translation>
+        </message>
+        <message>
+            <source>Kept on this PC so the drive connects by itself after a restart.</source>
+            <translation>Conservé sur ce PC pour que le lecteur se reconnecte tout seul après un redémarrage.</translation>
+        </message>
+        <message>
+            <source>Connect</source>
+            <translation>Connecter</translation>
         </message>
     </context>
     <context>

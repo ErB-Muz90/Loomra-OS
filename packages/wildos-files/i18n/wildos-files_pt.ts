@@ -301,6 +301,38 @@
             <source>This disc image could not be opened. It may be damaged, or not a kind of disc image Wild OS can read.</source>
             <translation>Não foi possível abrir esta imagem de disco. Pode estar danificada ou não ser um tipo de imagem de disco que o Wild OS consiga ler.</translation>
         </message>
+        <message>
+            <source>The user name or password is not right. Check them and try again.</source>
+            <translation>O nome de utilizador ou a palavra-passe não estão corretos. Verifique-os e tente novamente.</translation>
+        </message>
+        <message>
+            <source>%1 can't be found or isn't answering. Check that it is switched on and on the same network as this PC.</source>
+            <translation>Não foi possível encontrar %1 ou não está a responder. Verifique se está ligado e na mesma rede que este PC.</translation>
+        </message>
+        <message>
+            <source>%1 has no shared folder called %2. Check the name and try again.</source>
+            <translation>%1 não tem nenhuma pasta partilhada chamada %2. Verifique o nome e tente novamente.</translation>
+        </message>
+        <message>
+            <source>%1 only shares files over SMB1, an old way that is no longer safe, so Wild OS doesn't use it. Turn on SMB2 or SMB3 in its settings, then try again.</source>
+            <translation>%1 só partilha ficheiros através de SMB1, um método antigo que já não é seguro, por isso o Wild OS não o utiliza. Ative o SMB2 ou o SMB3 nas definições do dispositivo e tente novamente.</translation>
+        </message>
+        <message>
+            <source>This PC can't connect network drives right now. Restart it and try again.</source>
+            <translation>Este PC não consegue ligar unidades de rede neste momento. Reinicie-o e tente novamente.</translation>
+        </message>
+        <message>
+            <source>A folder called "%1" is already in your Network folder. Move or rename it, then try again.</source>
+            <translation>Já existe uma pasta chamada "%1" na sua pasta Network. Mova-a ou mude-lhe o nome e tente novamente.</translation>
+        </message>
+        <message>
+            <source>%1 could not be connected. Try again in a moment.</source>
+            <translation>Não foi possível ligar %1. Tente novamente daqui a pouco.</translation>
+        </message>
+        <message>
+            <source>%1 could not be disconnected. Try again in a moment.</source>
+            <translation>Não foi possível desligar %1. Tente novamente daqui a pouco.</translation>
+        </message>
     </context>
     <context>
         <name>EmptyState</name>
@@ -1868,6 +1900,34 @@
         <message>
             <source>The computer's name and the shared folder, such as %1</source>
             <translation>O nome do computador e a pasta partilhada, por exemplo %1</translation>
+        </message>
+        <message>
+            <source>Enter network password</source>
+            <translation>Introduzir palavra-passe de rede</translation>
+        </message>
+        <message>
+            <source>Type the user name and password for %1.</source>
+            <translation>Escreva o nome de utilizador e a palavra-passe para %1.</translation>
+        </message>
+        <message>
+            <source>Connecting to %1…</source>
+            <translation>A ligar a %1…</translation>
+        </message>
+        <message>
+            <source>User name</source>
+            <translation>Nome de utilizador</translation>
+        </message>
+        <message>
+            <source>Password</source>
+            <translation>Palavra-passe</translation>
+        </message>
+        <message>
+            <source>Kept on this PC so the drive connects by itself after a restart.</source>
+            <translation>Guardada neste PC para que a unidade se ligue sozinha após um reinício.</translation>
+        </message>
+        <message>
+            <source>Connect</source>
+            <translation>Ligar</translation>
         </message>
     </context>
     <context>

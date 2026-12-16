@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE policyconfig PUBLIC "-//freedesktop//DTD PolicyKit Policy Configuration 1.0//EN"
+ "http://www.freedesktop.org/standards/PolicyKit/1/policyconfig.dtd">
+<policyconfig>
+  <vendor>Wild OS</vendor>
+  <vendor_url>https://wildos.io</vendor_url>
+
+  <!-- Mapping a network drive needs no administrator, as on Windows: the
+       helper only mounts a share at a folder in the asking person's own
+       home, owned by them, with options it chooses itself. -->
+  <action id="org.wildos.files.network-drive">
+    <description>Connect a network drive</description>
+    <message>Connect this network drive as a folder?</message>
+    <icon_name>network-server</icon_name>
+    <defaults>
+      <allow_any>no</allow_any>
+      <allow_inactive>no</allow_inactive>
+      <allow_active>yes</allow_active>
+    </defaults>
+    <annotate key="org.freedesktop.policykit.exec.path">/usr/libexec/wildos/network-drive</annotate>
+  </action>
+</policyconfig>

@@ -301,6 +301,38 @@
             <source>This disc image could not be opened. It may be damaged, or not a kind of disc image Wild OS can read.</source>
             <translation>यह डिस्क इमेज खोली नहीं जा सकी। हो सकता है यह खराब हो, या ऐसी डिस्क इमेज न हो जिसे Wild OS पढ़ सकता है।</translation>
         </message>
+        <message>
+            <source>The user name or password is not right. Check them and try again.</source>
+            <translation>उपयोगकर्ता नाम या पासवर्ड सही नहीं है। इन्हें जाँचें और फिर से प्रयास करें।</translation>
+        </message>
+        <message>
+            <source>%1 can't be found or isn't answering. Check that it is switched on and on the same network as this PC.</source>
+            <translation>%1 नहीं मिल रहा या जवाब नहीं दे रहा। जाँचें कि वह चालू है और इसी PC के नेटवर्क पर है।</translation>
+        </message>
+        <message>
+            <source>%1 has no shared folder called %2. Check the name and try again.</source>
+            <translation>%1 पर %2 नाम का कोई साझा फ़ोल्डर नहीं है। नाम जाँचें और फिर से प्रयास करें।</translation>
+        </message>
+        <message>
+            <source>%1 only shares files over SMB1, an old way that is no longer safe, so Wild OS doesn't use it. Turn on SMB2 or SMB3 in its settings, then try again.</source>
+            <translation>%1 फ़ाइलें केवल SMB1 से साझा करता है, जो एक पुराना तरीका है और अब सुरक्षित नहीं है, इसलिए Wild OS इसका उपयोग नहीं करता। इसकी सेटिंग्स में SMB2 या SMB3 चालू करें, फिर से प्रयास करें।</translation>
+        </message>
+        <message>
+            <source>This PC can't connect network drives right now. Restart it and try again.</source>
+            <translation>यह PC अभी नेटवर्क ड्राइव कनेक्ट नहीं कर सकता। इसे पुनः प्रारंभ करें और फिर से प्रयास करें।</translation>
+        </message>
+        <message>
+            <source>A folder called "%1" is already in your Network folder. Move or rename it, then try again.</source>
+            <translation>आपके Network फ़ोल्डर में "%1" नाम का फ़ोल्डर पहले से है। उसे हटाकर कहीं और रखें या उसका नाम बदलें, फिर से प्रयास करें।</translation>
+        </message>
+        <message>
+            <source>%1 could not be connected. Try again in a moment.</source>
+            <translation>%1 कनेक्ट नहीं हो सका। थोड़ी देर में फिर से प्रयास करें।</translation>
+        </message>
+        <message>
+            <source>%1 could not be disconnected. Try again in a moment.</source>
+            <translation>%1 डिस्कनेक्ट नहीं हो सका। थोड़ी देर में फिर से प्रयास करें।</translation>
+        </message>
     </context>
     <context>
         <name>EmptyState</name>
@@ -1868,6 +1900,34 @@
         <message>
             <source>The computer's name and the shared folder, such as %1</source>
             <translation>कंप्यूटर का नाम और साझा फ़ोल्डर, जैसे %1</translation>
+        </message>
+        <message>
+            <source>Enter network password</source>
+            <translation>नेटवर्क पासवर्ड दर्ज करें</translation>
+        </message>
+        <message>
+            <source>Type the user name and password for %1.</source>
+            <translation>%1 के लिए उपयोगकर्ता नाम और पासवर्ड लिखें।</translation>
+        </message>
+        <message>
+            <source>Connecting to %1…</source>
+            <translation>%1 से कनेक्ट हो रहा है…</translation>
+        </message>
+        <message>
+            <source>User name</source>
+            <translation>उपयोगकर्ता नाम</translation>
+        </message>
+        <message>
+            <source>Password</source>
+            <translation>पासवर्ड</translation>
+        </message>
+        <message>
+            <source>Kept on this PC so the drive connects by itself after a restart.</source>
+            <translation>इस PC पर रखा जाता है ताकि पुनः प्रारंभ के बाद ड्राइव अपने आप कनेक्ट हो जाए।</translation>
+        </message>
+        <message>
+            <source>Connect</source>
+            <translation>कनेक्ट करें</translation>
         </message>
     </context>
     <context>

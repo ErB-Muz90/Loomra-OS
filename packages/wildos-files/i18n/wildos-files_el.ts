@@ -301,6 +301,38 @@
             <source>This disc image could not be opened. It may be damaged, or not a kind of disc image Wild OS can read.</source>
             <translation>Δεν ήταν δυνατό το άνοιγμα αυτής της εικόνας δίσκου. Μπορεί να είναι κατεστραμμένη ή να μην είναι είδος εικόνας δίσκου που διαβάζει το Wild OS.</translation>
         </message>
+        <message>
+            <source>The user name or password is not right. Check them and try again.</source>
+            <translation>Το όνομα χρήστη ή ο κωδικός πρόσβασης δεν είναι σωστά. Ελέγξτε τα και δοκιμάστε ξανά.</translation>
+        </message>
+        <message>
+            <source>%1 can't be found or isn't answering. Check that it is switched on and on the same network as this PC.</source>
+            <translation>Δεν είναι δυνατή η εύρεση του %1 ή δεν αποκρίνεται. Βεβαιωθείτε ότι είναι ενεργοποιημένο και στο ίδιο δίκτυο με αυτόν τον υπολογιστή.</translation>
+        </message>
+        <message>
+            <source>%1 has no shared folder called %2. Check the name and try again.</source>
+            <translation>Το %1 δεν έχει κοινόχρηστο φάκελο με όνομα %2. Ελέγξτε το όνομα και δοκιμάστε ξανά.</translation>
+        </message>
+        <message>
+            <source>%1 only shares files over SMB1, an old way that is no longer safe, so Wild OS doesn't use it. Turn on SMB2 or SMB3 in its settings, then try again.</source>
+            <translation>Το %1 κάνει κοινή χρήση αρχείων μόνο μέσω SMB1, έναν παλιό τρόπο που δεν είναι πλέον ασφαλής, γι' αυτό το Wild OS δεν τον χρησιμοποιεί. Ενεργοποιήστε το SMB2 ή το SMB3 στις ρυθμίσεις του και δοκιμάστε ξανά.</translation>
+        </message>
+        <message>
+            <source>This PC can't connect network drives right now. Restart it and try again.</source>
+            <translation>Αυτός ο υπολογιστής δεν μπορεί να συνδέσει μονάδες δικτύου αυτή τη στιγμή. Κάντε επανεκκίνηση και δοκιμάστε ξανά.</translation>
+        </message>
+        <message>
+            <source>A folder called "%1" is already in your Network folder. Move or rename it, then try again.</source>
+            <translation>Υπάρχει ήδη φάκελος με όνομα «%1» στον φάκελο Network. Μετακινήστε τον ή μετονομάστε τον και δοκιμάστε ξανά.</translation>
+        </message>
+        <message>
+            <source>%1 could not be connected. Try again in a moment.</source>
+            <translation>Δεν ήταν δυνατή η σύνδεση του %1. Δοκιμάστε ξανά σε λίγο.</translation>
+        </message>
+        <message>
+            <source>%1 could not be disconnected. Try again in a moment.</source>
+            <translation>Δεν ήταν δυνατή η αποσύνδεση του %1. Δοκιμάστε ξανά σε λίγο.</translation>
+        </message>
     </context>
     <context>
         <name>EmptyState</name>
@@ -1868,6 +1900,34 @@
         <message>
             <source>The computer's name and the shared folder, such as %1</source>
             <translation>Το όνομα του υπολογιστή και ο κοινόχρηστος φάκελος, για παράδειγμα %1</translation>
+        </message>
+        <message>
+            <source>Enter network password</source>
+            <translation>Εισαγωγή κωδικού πρόσβασης δικτύου</translation>
+        </message>
+        <message>
+            <source>Type the user name and password for %1.</source>
+            <translation>Πληκτρολογήστε το όνομα χρήστη και τον κωδικό πρόσβασης για το %1.</translation>
+        </message>
+        <message>
+            <source>Connecting to %1…</source>
+            <translation>Σύνδεση με %1…</translation>
+        </message>
+        <message>
+            <source>User name</source>
+            <translation>Όνομα χρήστη</translation>
+        </message>
+        <message>
+            <source>Password</source>
+            <translation>Κωδικός πρόσβασης</translation>
+        </message>
+        <message>
+            <source>Kept on this PC so the drive connects by itself after a restart.</source>
+            <translation>Φυλάσσεται σε αυτόν τον υπολογιστή, ώστε η μονάδα να συνδέεται μόνη της μετά από επανεκκίνηση.</translation>
+        </message>
+        <message>
+            <source>Connect</source>
+            <translation>Σύνδεση</translation>
         </message>
     </context>
     <context>

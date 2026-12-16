@@ -301,6 +301,38 @@
             <source>This disc image could not be opened. It may be damaged, or not a kind of disc image Wild OS can read.</source>
             <translation>Šo diska attēlu neizdevās atvērt. Tas var būt bojāts vai arī Wild OS nevar nolasīt šāda veida diska attēlu.</translation>
         </message>
+        <message>
+            <source>The user name or password is not right. Check them and try again.</source>
+            <translation>Lietotājvārds vai parole nav pareiza. Pārbaudiet tos un mēģiniet vēlreiz.</translation>
+        </message>
+        <message>
+            <source>%1 can't be found or isn't answering. Check that it is switched on and on the same network as this PC.</source>
+            <translation>Ierīci %1 nevar atrast vai tā neatbild. Pārbaudiet, vai tā ir ieslēgta un tajā pašā tīklā, kurā ir šis dators.</translation>
+        </message>
+        <message>
+            <source>%1 has no shared folder called %2. Check the name and try again.</source>
+            <translation>Ierīcē %1 nav koplietojamas mapes ar nosaukumu %2. Pārbaudiet nosaukumu un mēģiniet vēlreiz.</translation>
+        </message>
+        <message>
+            <source>%1 only shares files over SMB1, an old way that is no longer safe, so Wild OS doesn't use it. Turn on SMB2 or SMB3 in its settings, then try again.</source>
+            <translation>%1 koplieto failus tikai ar SMB1, kas ir novecojis un vairs nav drošs veids, tāpēc Wild OS to neizmanto. Ieslēdziet SMB2 vai SMB3 ierīces iestatījumos un mēģiniet vēlreiz.</translation>
+        </message>
+        <message>
+            <source>This PC can't connect network drives right now. Restart it and try again.</source>
+            <translation>Šis dators pašlaik nevar pievienot tīkla diskus. Restartējiet to un mēģiniet vēlreiz.</translation>
+        </message>
+        <message>
+            <source>A folder called "%1" is already in your Network folder. Move or rename it, then try again.</source>
+            <translation>Jūsu mapē Network jau ir mape ar nosaukumu “%1”. Pārvietojiet vai pārdēvējiet to un mēģiniet vēlreiz.</translation>
+        </message>
+        <message>
+            <source>%1 could not be connected. Try again in a moment.</source>
+            <translation>Nevarēja pievienot %1. Mēģiniet vēlreiz pēc brīža.</translation>
+        </message>
+        <message>
+            <source>%1 could not be disconnected. Try again in a moment.</source>
+            <translation>Nevarēja atvienot %1. Mēģiniet vēlreiz pēc brīža.</translation>
+        </message>
     </context>
     <context>
         <name>EmptyState</name>
@@ -1873,6 +1905,34 @@
         <message>
             <source>The computer's name and the shared folder, such as %1</source>
             <translation>Datora nosaukums un koplietotā mape, piemēram, %1</translation>
+        </message>
+        <message>
+            <source>Enter network password</source>
+            <translation>Ievadiet tīkla paroli</translation>
+        </message>
+        <message>
+            <source>Type the user name and password for %1.</source>
+            <translation>Ierakstiet lietotājvārdu un paroli resursam %1.</translation>
+        </message>
+        <message>
+            <source>Connecting to %1…</source>
+            <translation>Notiek savienošana ar %1…</translation>
+        </message>
+        <message>
+            <source>User name</source>
+            <translation>Lietotājvārds</translation>
+        </message>
+        <message>
+            <source>Password</source>
+            <translation>Parole</translation>
+        </message>
+        <message>
+            <source>Kept on this PC so the drive connects by itself after a restart.</source>
+            <translation>Tiek glabāta šajā datorā, lai disks pēc restartēšanas pievienotos pats.</translation>
+        </message>
+        <message>
+            <source>Connect</source>
+            <translation>Pievienot</translation>
         </message>
     </context>
     <context>

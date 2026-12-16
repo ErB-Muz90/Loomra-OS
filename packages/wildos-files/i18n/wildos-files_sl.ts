@@ -301,6 +301,38 @@
             <source>This disc image could not be opened. It may be damaged, or not a kind of disc image Wild OS can read.</source>
             <translation>Te slike diska ni bilo mogoče odpreti. Morda je poškodovana ali pa je Wild OS ne zna prebrati.</translation>
         </message>
+        <message>
+            <source>The user name or password is not right. Check them and try again.</source>
+            <translation>Uporabniško ime ali geslo ni pravilno. Preverite ju in poskusite znova.</translation>
+        </message>
+        <message>
+            <source>%1 can't be found or isn't answering. Check that it is switched on and on the same network as this PC.</source>
+            <translation>Naprave %1 ni mogoče najti ali se ne odziva. Preverite, ali je vklopljena in v istem omrežju kot ta računalnik.</translation>
+        </message>
+        <message>
+            <source>%1 has no shared folder called %2. Check the name and try again.</source>
+            <translation>Naprava %1 nima mape v skupni rabi z imenom %2. Preverite ime in poskusite znova.</translation>
+        </message>
+        <message>
+            <source>%1 only shares files over SMB1, an old way that is no longer safe, so Wild OS doesn't use it. Turn on SMB2 or SMB3 in its settings, then try again.</source>
+            <translation>Naprava %1 daje datoteke v skupno rabo samo prek SMB1, starega načina, ki ni več varen, zato ga Wild OS ne uporablja. V njenih nastavitvah vklopite SMB2 ali SMB3 in poskusite znova.</translation>
+        </message>
+        <message>
+            <source>This PC can't connect network drives right now. Restart it and try again.</source>
+            <translation>Ta računalnik trenutno ne more povezati omrežnih pogonov. Znova ga zaženite in poskusite znova.</translation>
+        </message>
+        <message>
+            <source>A folder called "%1" is already in your Network folder. Move or rename it, then try again.</source>
+            <translation>V vaši mapi Network že obstaja mapa z imenom »%1«. Premaknite jo ali jo preimenujte in poskusite znova.</translation>
+        </message>
+        <message>
+            <source>%1 could not be connected. Try again in a moment.</source>
+            <translation>%1 ni bilo mogoče povezati. Poskusite znova čez trenutek.</translation>
+        </message>
+        <message>
+            <source>%1 could not be disconnected. Try again in a moment.</source>
+            <translation>%1 ni bilo mogoče prekiniti. Poskusite znova čez trenutek.</translation>
+        </message>
     </context>
     <context>
         <name>EmptyState</name>
@@ -1878,6 +1910,34 @@
         <message>
             <source>The computer's name and the shared folder, such as %1</source>
             <translation>Ime računalnika in mapa v skupni rabi, na primer %1</translation>
+        </message>
+        <message>
+            <source>Enter network password</source>
+            <translation>Vnesite omrežno geslo</translation>
+        </message>
+        <message>
+            <source>Type the user name and password for %1.</source>
+            <translation>Vnesite uporabniško ime in geslo za %1.</translation>
+        </message>
+        <message>
+            <source>Connecting to %1…</source>
+            <translation>Povezovanje z %1 …</translation>
+        </message>
+        <message>
+            <source>User name</source>
+            <translation>Uporabniško ime</translation>
+        </message>
+        <message>
+            <source>Password</source>
+            <translation>Geslo</translation>
+        </message>
+        <message>
+            <source>Kept on this PC so the drive connects by itself after a restart.</source>
+            <translation>Shrani se v tem računalniku, da se pogon po vnovičnem zagonu poveže sam.</translation>
+        </message>
+        <message>
+            <source>Connect</source>
+            <translation>Poveži</translation>
         </message>
     </context>
     <context>

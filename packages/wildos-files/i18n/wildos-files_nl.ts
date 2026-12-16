@@ -301,6 +301,38 @@
             <source>This disc image could not be opened. It may be damaged, or not a kind of disc image Wild OS can read.</source>
             <translation>Deze schijfimage kan niet worden geopend. Hij is misschien beschadigd, of geen soort schijfimage die Wild OS kan lezen.</translation>
         </message>
+        <message>
+            <source>The user name or password is not right. Check them and try again.</source>
+            <translation>De gebruikersnaam of het wachtwoord klopt niet. Controleer ze en probeer het opnieuw.</translation>
+        </message>
+        <message>
+            <source>%1 can't be found or isn't answering. Check that it is switched on and on the same network as this PC.</source>
+            <translation>%1 kan niet worden gevonden of reageert niet. Controleer of het apparaat aanstaat en op hetzelfde netwerk zit als deze pc.</translation>
+        </message>
+        <message>
+            <source>%1 has no shared folder called %2. Check the name and try again.</source>
+            <translation>%1 heeft geen gedeelde map met de naam %2. Controleer de naam en probeer het opnieuw.</translation>
+        </message>
+        <message>
+            <source>%1 only shares files over SMB1, an old way that is no longer safe, so Wild OS doesn't use it. Turn on SMB2 or SMB3 in its settings, then try again.</source>
+            <translation>%1 deelt bestanden alleen via SMB1, een oude manier die niet meer veilig is, dus Wild OS gebruikt die niet. Zet SMB2 of SMB3 aan in de instellingen van het apparaat en probeer het opnieuw.</translation>
+        </message>
+        <message>
+            <source>This PC can't connect network drives right now. Restart it and try again.</source>
+            <translation>Deze pc kan nu geen netwerkstations verbinden. Start hem opnieuw op en probeer het nog eens.</translation>
+        </message>
+        <message>
+            <source>A folder called "%1" is already in your Network folder. Move or rename it, then try again.</source>
+            <translation>Er staat al een map met de naam '%1' in je map Network. Verplaats of hernoem die map en probeer het opnieuw.</translation>
+        </message>
+        <message>
+            <source>%1 could not be connected. Try again in a moment.</source>
+            <translation>%1 kan niet worden verbonden. Probeer het zo meteen opnieuw.</translation>
+        </message>
+        <message>
+            <source>%1 could not be disconnected. Try again in a moment.</source>
+            <translation>%1 kan niet worden losgekoppeld. Probeer het zo meteen opnieuw.</translation>
+        </message>
     </context>
     <context>
         <name>EmptyState</name>
@@ -1868,6 +1900,34 @@
         <message>
             <source>The computer's name and the shared folder, such as %1</source>
             <translation>De naam van de computer en de gedeelde map, bijvoorbeeld %1</translation>
+        </message>
+        <message>
+            <source>Enter network password</source>
+            <translation>Netwerkwachtwoord invoeren</translation>
+        </message>
+        <message>
+            <source>Type the user name and password for %1.</source>
+            <translation>Typ de gebruikersnaam en het wachtwoord voor %1.</translation>
+        </message>
+        <message>
+            <source>Connecting to %1…</source>
+            <translation>Verbinding maken met %1…</translation>
+        </message>
+        <message>
+            <source>User name</source>
+            <translation>Gebruikersnaam</translation>
+        </message>
+        <message>
+            <source>Password</source>
+            <translation>Wachtwoord</translation>
+        </message>
+        <message>
+            <source>Kept on this PC so the drive connects by itself after a restart.</source>
+            <translation>Wordt op deze pc bewaard, zodat het station na een herstart vanzelf weer verbinding maakt.</translation>
+        </message>
+        <message>
+            <source>Connect</source>
+            <translation>Verbinden</translation>
         </message>
     </context>
     <context>

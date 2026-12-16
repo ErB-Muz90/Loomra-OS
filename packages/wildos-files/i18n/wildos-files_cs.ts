@@ -301,6 +301,38 @@
             <source>This disc image could not be opened. It may be damaged, or not a kind of disc image Wild OS can read.</source>
             <translation>Tento obraz disku se nepodařilo otevřít. Může být poškozený, nebo jde o druh obrazu disku, který Wild OS neumí číst.</translation>
         </message>
+        <message>
+            <source>The user name or password is not right. Check them and try again.</source>
+            <translation>Uživatelské jméno nebo heslo není správné. Zkontrolujte je a zkuste to znovu.</translation>
+        </message>
+        <message>
+            <source>%1 can't be found or isn't answering. Check that it is switched on and on the same network as this PC.</source>
+            <translation>Zařízení %1 nelze najít nebo neodpovídá. Zkontrolujte, že je zapnuté a ve stejné síti jako tento počítač.</translation>
+        </message>
+        <message>
+            <source>%1 has no shared folder called %2. Check the name and try again.</source>
+            <translation>Zařízení %1 nemá sdílenou složku s názvem %2. Zkontrolujte název a zkuste to znovu.</translation>
+        </message>
+        <message>
+            <source>%1 only shares files over SMB1, an old way that is no longer safe, so Wild OS doesn't use it. Turn on SMB2 or SMB3 in its settings, then try again.</source>
+            <translation>Zařízení %1 sdílí soubory jen přes SMB1, starý způsob, který už není bezpečný, a proto ho Wild OS nepoužívá. Zapněte v jeho nastavení SMB2 nebo SMB3 a zkuste to znovu.</translation>
+        </message>
+        <message>
+            <source>This PC can't connect network drives right now. Restart it and try again.</source>
+            <translation>Tento počítač teď nemůže připojovat síťové jednotky. Restartujte ho a zkuste to znovu.</translation>
+        </message>
+        <message>
+            <source>A folder called "%1" is already in your Network folder. Move or rename it, then try again.</source>
+            <translation>Ve složce Network už je složka s názvem „%1“. Přesuňte ji nebo ji přejmenujte a zkuste to znovu.</translation>
+        </message>
+        <message>
+            <source>%1 could not be connected. Try again in a moment.</source>
+            <translation>%1 nelze připojit. Zkuste to za chvíli znovu.</translation>
+        </message>
+        <message>
+            <source>%1 could not be disconnected. Try again in a moment.</source>
+            <translation>%1 nelze odpojit. Zkuste to za chvíli znovu.</translation>
+        </message>
     </context>
     <context>
         <name>EmptyState</name>
@@ -1873,6 +1905,34 @@
         <message>
             <source>The computer's name and the shared folder, such as %1</source>
             <translation>Název počítače a sdílená složka, například %1</translation>
+        </message>
+        <message>
+            <source>Enter network password</source>
+            <translation>Zadejte síťové heslo</translation>
+        </message>
+        <message>
+            <source>Type the user name and password for %1.</source>
+            <translation>Zadejte uživatelské jméno a heslo pro %1.</translation>
+        </message>
+        <message>
+            <source>Connecting to %1…</source>
+            <translation>Připojování k %1…</translation>
+        </message>
+        <message>
+            <source>User name</source>
+            <translation>Uživatelské jméno</translation>
+        </message>
+        <message>
+            <source>Password</source>
+            <translation>Heslo</translation>
+        </message>
+        <message>
+            <source>Kept on this PC so the drive connects by itself after a restart.</source>
+            <translation>Uloží se v tomto počítači, aby se jednotka po restartu připojila sama.</translation>
+        </message>
+        <message>
+            <source>Connect</source>
+            <translation>Připojit</translation>
         </message>
     </context>
     <context>

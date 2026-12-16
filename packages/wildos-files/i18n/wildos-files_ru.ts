@@ -301,6 +301,38 @@
             <source>This disc image could not be opened. It may be damaged, or not a kind of disc image Wild OS can read.</source>
             <translation>Не удалось открыть этот образ диска. Возможно, он повреждён или Wild OS не умеет читать такие образы.</translation>
         </message>
+        <message>
+            <source>The user name or password is not right. Check them and try again.</source>
+            <translation>Неверное имя пользователя или пароль. Проверьте их и повторите попытку.</translation>
+        </message>
+        <message>
+            <source>%1 can't be found or isn't answering. Check that it is switched on and on the same network as this PC.</source>
+            <translation>Не удаётся найти %1, или устройство не отвечает. Убедитесь, что оно включено и находится в той же сети, что и этот компьютер.</translation>
+        </message>
+        <message>
+            <source>%1 has no shared folder called %2. Check the name and try again.</source>
+            <translation>На %1 нет общей папки с именем %2. Проверьте имя и повторите попытку.</translation>
+        </message>
+        <message>
+            <source>%1 only shares files over SMB1, an old way that is no longer safe, so Wild OS doesn't use it. Turn on SMB2 or SMB3 in its settings, then try again.</source>
+            <translation>%1 открывает доступ к файлам только по SMB1, устаревшему и уже небезопасному способу, поэтому Wild OS его не использует. Включите SMB2 или SMB3 в настройках устройства и повторите попытку.</translation>
+        </message>
+        <message>
+            <source>This PC can't connect network drives right now. Restart it and try again.</source>
+            <translation>Этот компьютер сейчас не может подключать сетевые диски. Перезагрузите его и повторите попытку.</translation>
+        </message>
+        <message>
+            <source>A folder called "%1" is already in your Network folder. Move or rename it, then try again.</source>
+            <translation>В папке Network уже есть папка с именем «%1». Переместите или переименуйте её и повторите попытку.</translation>
+        </message>
+        <message>
+            <source>%1 could not be connected. Try again in a moment.</source>
+            <translation>Не удалось подключить %1. Повторите попытку чуть позже.</translation>
+        </message>
+        <message>
+            <source>%1 could not be disconnected. Try again in a moment.</source>
+            <translation>Не удалось отключить %1. Повторите попытку чуть позже.</translation>
+        </message>
     </context>
     <context>
         <name>EmptyState</name>
@@ -1873,6 +1905,34 @@
         <message>
             <source>The computer's name and the shared folder, such as %1</source>
             <translation>Имя компьютера и общая папка, например %1</translation>
+        </message>
+        <message>
+            <source>Enter network password</source>
+            <translation>Введите сетевой пароль</translation>
+        </message>
+        <message>
+            <source>Type the user name and password for %1.</source>
+            <translation>Введите имя пользователя и пароль для %1.</translation>
+        </message>
+        <message>
+            <source>Connecting to %1…</source>
+            <translation>Подключение к %1…</translation>
+        </message>
+        <message>
+            <source>User name</source>
+            <translation>Имя пользователя</translation>
+        </message>
+        <message>
+            <source>Password</source>
+            <translation>Пароль</translation>
+        </message>
+        <message>
+            <source>Kept on this PC so the drive connects by itself after a restart.</source>
+            <translation>Хранится на этом компьютере, чтобы диск сам подключался после перезагрузки.</translation>
+        </message>
+        <message>
+            <source>Connect</source>
+            <translation>Подключить</translation>
         </message>
     </context>
     <context>

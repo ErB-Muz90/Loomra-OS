@@ -580,7 +580,14 @@ QVariantList FolderModel::crumbs() const
     if (m_url.isLocalFile()) {
         const QString path = QDir::cleanPath(m_url.toLocalFile());
         QString base;
-        if (isUnder(path, homePath())) {
+        // A mapped network drive reads as a drive, as in File Explorer,
+        // though its folder is in Home.
+        const Drive network = Drives::instance()->driveFor(path);
+        if (!network.folder.isEmpty()) {
+            base = network.mountPath;
+            add(QCoreApplication::translate("FolderModel", "This computer"), computerUrl());
+            add(network.name, QUrl::fromLocalFile(base));
+        } else if (isUnder(path, homePath())) {
             base = homePath();
             add(homeName(), QUrl::fromLocalFile(base));
         } else {
@@ -639,10 +646,13 @@ QString FolderModel::scope() const
     }
     if (m_url.isLocalFile()) {
         const QString path = QDir::cleanPath(m_url.toLocalFile());
+        const Drive drive = Drives::instance()->driveFor(path);
+        if (!drive.folder.isEmpty()) {
+            return drive.name;
+        }
         if (isUnder(path, homePath())) {
             return QCoreApplication::translate("FolderModel", "Your Home folder only");
         }
-        const Drive drive = Drives::instance()->driveFor(path);
         if (drive.removable) {
             return QCoreApplication::translate("FolderModel", "Removable drive");
         }
@@ -1380,7 +1390,7 @@ QList<FolderModel::Entry> FolderModel::driveEntries() const
         e.fileName = drive.name;
         e.icon = drive.themeIcon + QStringLiteral(",drive-harddisk");
         const bool network = drive.url.isValid() && !drive.url.isEmpty();
-        e.url = network ? drive.url : drive.mounted ? QUrl::fromLocalFile(drive.mountPath) : QUrl();
+        e.url = drive.target();
         e.col2 = network ? QCoreApplication::translate("FolderModel", "Network drive")
             : drive.system ? QCoreApplication::translate("FolderModel", "Local disk")
             : drive.removable ? QCoreApplication::translate("FolderModel", "Removable drive")

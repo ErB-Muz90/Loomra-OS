@@ -33,6 +33,7 @@ Depends:
  ${shlibs:Depends},
  ${misc:Depends},
  bubblewrap,
+ cifs-utils,
  dosfstools,
  e2fsprogs,
  exfatprogs,

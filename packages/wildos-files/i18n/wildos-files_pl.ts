@@ -301,6 +301,38 @@
             <source>This disc image could not be opened. It may be damaged, or not a kind of disc image Wild OS can read.</source>
             <translation>Nie można otworzyć tego obrazu dysku. Może być uszkodzony lub w formacie, którego Wild OS nie potrafi odczytać.</translation>
         </message>
+        <message>
+            <source>The user name or password is not right. Check them and try again.</source>
+            <translation>Nazwa użytkownika lub hasło są nieprawidłowe. Sprawdź je i spróbuj ponownie.</translation>
+        </message>
+        <message>
+            <source>%1 can't be found or isn't answering. Check that it is switched on and on the same network as this PC.</source>
+            <translation>Nie można znaleźć urządzenia %1 lub nie odpowiada. Sprawdź, czy jest włączone i podłączone do tej samej sieci co ten komputer.</translation>
+        </message>
+        <message>
+            <source>%1 has no shared folder called %2. Check the name and try again.</source>
+            <translation>Urządzenie %1 nie ma folderu udostępnionego o nazwie %2. Sprawdź nazwę i spróbuj ponownie.</translation>
+        </message>
+        <message>
+            <source>%1 only shares files over SMB1, an old way that is no longer safe, so Wild OS doesn't use it. Turn on SMB2 or SMB3 in its settings, then try again.</source>
+            <translation>Urządzenie %1 udostępnia pliki tylko przez SMB1, stary sposób, który nie jest już bezpieczny, więc Wild OS go nie używa. Włącz SMB2 lub SMB3 w jego ustawieniach i spróbuj ponownie.</translation>
+        </message>
+        <message>
+            <source>This PC can't connect network drives right now. Restart it and try again.</source>
+            <translation>Ten komputer nie może teraz podłączać dysków sieciowych. Uruchom go ponownie i spróbuj jeszcze raz.</translation>
+        </message>
+        <message>
+            <source>A folder called "%1" is already in your Network folder. Move or rename it, then try again.</source>
+            <translation>W folderze Network jest już folder o nazwie „%1”. Przenieś go lub zmień jego nazwę, a następnie spróbuj ponownie.</translation>
+        </message>
+        <message>
+            <source>%1 could not be connected. Try again in a moment.</source>
+            <translation>Nie można połączyć %1. Spróbuj ponownie za chwilę.</translation>
+        </message>
+        <message>
+            <source>%1 could not be disconnected. Try again in a moment.</source>
+            <translation>Nie można odłączyć %1. Spróbuj ponownie za chwilę.</translation>
+        </message>
     </context>
     <context>
         <name>EmptyState</name>
@@ -1873,6 +1905,34 @@
         <message>
             <source>The computer's name and the shared folder, such as %1</source>
             <translation>Nazwa komputera i folder udostępniony, na przykład %1</translation>
+        </message>
+        <message>
+            <source>Enter network password</source>
+            <translation>Wprowadź hasło sieciowe</translation>
+        </message>
+        <message>
+            <source>Type the user name and password for %1.</source>
+            <translation>Wpisz nazwę użytkownika i hasło dla %1.</translation>
+        </message>
+        <message>
+            <source>Connecting to %1…</source>
+            <translation>Łączenie z %1…</translation>
+        </message>
+        <message>
+            <source>User name</source>
+            <translation>Nazwa użytkownika</translation>
+        </message>
+        <message>
+            <source>Password</source>
+            <translation>Hasło</translation>
+        </message>
+        <message>
+            <source>Kept on this PC so the drive connects by itself after a restart.</source>
+            <translation>Zapisane na tym komputerze, aby dysk łączył się sam po ponownym uruchomieniu.</translation>
+        </message>
+        <message>
+            <source>Connect</source>
+            <translation>Połącz</translation>
         </message>
     </context>
     <context>

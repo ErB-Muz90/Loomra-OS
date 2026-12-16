@@ -301,6 +301,38 @@
             <source>This disc image could not be opened. It may be damaged, or not a kind of disc image Wild OS can read.</source>
             <translation>இந்த வட்டுப் படிமத்தைத் திறக்க முடியவில்லை. அது சேதமடைந்திருக்கலாம், அல்லது Wild OS படிக்கக்கூடிய வட்டுப் படிம வகையாக இல்லாமல் இருக்கலாம்.</translation>
         </message>
+        <message>
+            <source>The user name or password is not right. Check them and try again.</source>
+            <translation>பயனர்பெயர் அல்லது கடவுச்சொல் சரியில்லை. அவற்றைச் சரிபார்த்து மீண்டும் முயலவும்.</translation>
+        </message>
+        <message>
+            <source>%1 can't be found or isn't answering. Check that it is switched on and on the same network as this PC.</source>
+            <translation>%1 கண்டறியப்படவில்லை அல்லது பதிலளிக்கவில்லை. அது இயக்கத்தில் உள்ளதா, இந்த PC உள்ள அதே நெட்வொர்க்கில் உள்ளதா எனச் சரிபார்க்கவும்.</translation>
+        </message>
+        <message>
+            <source>%1 has no shared folder called %2. Check the name and try again.</source>
+            <translation>%1 இல் %2 என்ற பகிர்ந்த கோப்புறை இல்லை. பெயரைச் சரிபார்த்து மீண்டும் முயலவும்.</translation>
+        </message>
+        <message>
+            <source>%1 only shares files over SMB1, an old way that is no longer safe, so Wild OS doesn't use it. Turn on SMB2 or SMB3 in its settings, then try again.</source>
+            <translation>%1 கோப்புகளை SMB1 மூலம் மட்டுமே பகிர்கிறது. இது இனி பாதுகாப்பற்ற பழைய முறை என்பதால் Wild OS இதைப் பயன்படுத்துவதில்லை. அதன் அமைப்புகளில் SMB2 அல்லது SMB3 ஐ இயக்கி மீண்டும் முயலவும்.</translation>
+        </message>
+        <message>
+            <source>This PC can't connect network drives right now. Restart it and try again.</source>
+            <translation>இந்த PC இப்போது நெட்வொர்க் டிரைவ்களை இணைக்க முடியவில்லை. மறுதொடக்கம் செய்து மீண்டும் முயலவும்.</translation>
+        </message>
+        <message>
+            <source>A folder called "%1" is already in your Network folder. Move or rename it, then try again.</source>
+            <translation>உங்கள் Network கோப்புறையில் "%1" என்ற கோப்புறை ஏற்கனவே உள்ளது. அதை நகர்த்தவும் அல்லது பெயர் மாற்றவும், பிறகு மீண்டும் முயலவும்.</translation>
+        </message>
+        <message>
+            <source>%1 could not be connected. Try again in a moment.</source>
+            <translation>%1 ஐ இணைக்க முடியவில்லை. சிறிது நேரத்தில் மீண்டும் முயலவும்.</translation>
+        </message>
+        <message>
+            <source>%1 could not be disconnected. Try again in a moment.</source>
+            <translation>%1 ஐத் துண்டிக்க முடியவில்லை. சிறிது நேரத்தில் மீண்டும் முயலவும்.</translation>
+        </message>
     </context>
     <context>
         <name>EmptyState</name>
@@ -1868,6 +1900,34 @@
         <message>
             <source>The computer's name and the shared folder, such as %1</source>
             <translation>கணினியின் பெயரும் பகிரப்பட்ட கோப்புறையும், எடுத்துக்காட்டாக %1</translation>
+        </message>
+        <message>
+            <source>Enter network password</source>
+            <translation>நெட்வொர்க் கடவுச்சொல்லை உள்ளிடவும்</translation>
+        </message>
+        <message>
+            <source>Type the user name and password for %1.</source>
+            <translation>%1 க்கான பயனர்பெயரையும் கடவுச்சொல்லையும் தட்டச்சு செய்யவும்.</translation>
+        </message>
+        <message>
+            <source>Connecting to %1…</source>
+            <translation>%1 உடன் இணைக்கிறது…</translation>
+        </message>
+        <message>
+            <source>User name</source>
+            <translation>பயனர்பெயர்</translation>
+        </message>
+        <message>
+            <source>Password</source>
+            <translation>கடவுச்சொல்</translation>
+        </message>
+        <message>
+            <source>Kept on this PC so the drive connects by itself after a restart.</source>
+            <translation>மறுதொடக்கத்திற்குப் பிறகு டிரைவ் தானாக இணைய இந்த PC இல் வைக்கப்படும்.</translation>
+        </message>
+        <message>
+            <source>Connect</source>
+            <translation>இணை</translation>
         </message>
     </context>
     <context>

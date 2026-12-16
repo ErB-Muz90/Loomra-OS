@@ -1,0 +1,9 @@
+#!/bin/sh
+# Mapped network drives come back when a network does, as on Windows: at
+# start-up once the PC is online, and after Wi-Fi or a cable reconnects.
+case "$2" in
+    up|connectivity-change)
+        [ -d /var/lib/wildos/network-drives ] && systemctl start --no-block wildos-network-drives.service
+        ;;
+esac
+exit 0

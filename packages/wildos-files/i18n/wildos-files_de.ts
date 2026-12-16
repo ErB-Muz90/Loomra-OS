@@ -301,6 +301,38 @@
             <source>This disc image could not be opened. It may be damaged, or not a kind of disc image Wild OS can read.</source>
             <translation>Dieses Datenträgerabbild konnte nicht geöffnet werden. Es ist möglicherweise beschädigt oder keine Art von Datenträgerabbild, die Wild OS lesen kann.</translation>
         </message>
+        <message>
+            <source>The user name or password is not right. Check them and try again.</source>
+            <translation>Der Benutzername oder das Kennwort stimmt nicht. Prüfen Sie beides und versuchen Sie es erneut.</translation>
+        </message>
+        <message>
+            <source>%1 can't be found or isn't answering. Check that it is switched on and on the same network as this PC.</source>
+            <translation>%1 wurde nicht gefunden oder antwortet nicht. Prüfen Sie, ob das Gerät eingeschaltet ist und sich im selben Netzwerk wie dieser PC befindet.</translation>
+        </message>
+        <message>
+            <source>%1 has no shared folder called %2. Check the name and try again.</source>
+            <translation>%1 hat keinen freigegebenen Ordner namens %2. Prüfen Sie den Namen und versuchen Sie es erneut.</translation>
+        </message>
+        <message>
+            <source>%1 only shares files over SMB1, an old way that is no longer safe, so Wild OS doesn't use it. Turn on SMB2 or SMB3 in its settings, then try again.</source>
+            <translation>%1 gibt Dateien nur über SMB1 frei, ein altes Verfahren, das nicht mehr sicher ist, daher verwendet Wild OS es nicht. Aktivieren Sie SMB2 oder SMB3 in den Einstellungen des Geräts und versuchen Sie es dann erneut.</translation>
+        </message>
+        <message>
+            <source>This PC can't connect network drives right now. Restart it and try again.</source>
+            <translation>Dieser PC kann gerade keine Netzlaufwerke verbinden. Starten Sie ihn neu und versuchen Sie es erneut.</translation>
+        </message>
+        <message>
+            <source>A folder called "%1" is already in your Network folder. Move or rename it, then try again.</source>
+            <translation>In Ihrem Ordner Network gibt es bereits einen Ordner namens „%1“. Verschieben oder benennen Sie ihn um und versuchen Sie es dann erneut.</translation>
+        </message>
+        <message>
+            <source>%1 could not be connected. Try again in a moment.</source>
+            <translation>%1 konnte nicht verbunden werden. Versuchen Sie es gleich noch einmal.</translation>
+        </message>
+        <message>
+            <source>%1 could not be disconnected. Try again in a moment.</source>
+            <translation>%1 konnte nicht getrennt werden. Versuchen Sie es gleich noch einmal.</translation>
+        </message>
     </context>
     <context>
         <name>EmptyState</name>
@@ -1868,6 +1900,34 @@
         <message>
             <source>The computer's name and the shared folder, such as %1</source>
             <translation>Der Name des Computers und der freigegebene Ordner, zum Beispiel %1</translation>
+        </message>
+        <message>
+            <source>Enter network password</source>
+            <translation>Netzwerkkennwort eingeben</translation>
+        </message>
+        <message>
+            <source>Type the user name and password for %1.</source>
+            <translation>Geben Sie den Benutzernamen und das Kennwort für %1 ein.</translation>
+        </message>
+        <message>
+            <source>Connecting to %1…</source>
+            <translation>Verbindung mit %1 wird hergestellt…</translation>
+        </message>
+        <message>
+            <source>User name</source>
+            <translation>Benutzername</translation>
+        </message>
+        <message>
+            <source>Password</source>
+            <translation>Kennwort</translation>
+        </message>
+        <message>
+            <source>Kept on this PC so the drive connects by itself after a restart.</source>
+            <translation>Wird auf diesem PC gespeichert, damit sich das Laufwerk nach einem Neustart von selbst verbindet.</translation>
+        </message>
+        <message>
+            <source>Connect</source>
+            <translation>Verbinden</translation>
         </message>
     </context>
     <context>

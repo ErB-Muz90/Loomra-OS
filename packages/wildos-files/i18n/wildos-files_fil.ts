@@ -301,6 +301,38 @@
             <source>This disc image could not be opened. It may be damaged, or not a kind of disc image Wild OS can read.</source>
             <translation>Hindi mabuksan ang disc image na ito. Maaaring sira ito, o hindi ito uri ng disc image na nababasa ng Wild OS.</translation>
         </message>
+        <message>
+            <source>The user name or password is not right. Check them and try again.</source>
+            <translation>Mali ang user name o password. Suriin ang mga ito at subukang muli.</translation>
+        </message>
+        <message>
+            <source>%1 can't be found or isn't answering. Check that it is switched on and on the same network as this PC.</source>
+            <translation>Hindi mahanap ang %1 o hindi ito sumasagot. Tiyaking naka-on ito at nasa parehong network ng PC na ito.</translation>
+        </message>
+        <message>
+            <source>%1 has no shared folder called %2. Check the name and try again.</source>
+            <translation>Walang nakabahaging folder na %2 ang %1. Suriin ang pangalan at subukang muli.</translation>
+        </message>
+        <message>
+            <source>%1 only shares files over SMB1, an old way that is no longer safe, so Wild OS doesn't use it. Turn on SMB2 or SMB3 in its settings, then try again.</source>
+            <translation>Nagbabahagi lang ng mga file ang %1 sa pamamagitan ng SMB1, isang lumang paraan na hindi na ligtas, kaya hindi ito ginagamit ng Wild OS. I-on ang SMB2 o SMB3 sa mga setting nito, pagkatapos ay subukang muli.</translation>
+        </message>
+        <message>
+            <source>This PC can't connect network drives right now. Restart it and try again.</source>
+            <translation>Hindi makakonekta ng mga network drive ang PC na ito ngayon. I-restart ito at subukang muli.</translation>
+        </message>
+        <message>
+            <source>A folder called "%1" is already in your Network folder. Move or rename it, then try again.</source>
+            <translation>May folder nang "%1" ang pangalan sa iyong Network folder. Ilipat o palitan ang pangalan nito, pagkatapos ay subukang muli.</translation>
+        </message>
+        <message>
+            <source>%1 could not be connected. Try again in a moment.</source>
+            <translation>Hindi maikonekta ang %1. Subukang muli maya-maya.</translation>
+        </message>
+        <message>
+            <source>%1 could not be disconnected. Try again in a moment.</source>
+            <translation>Hindi madiskonekta ang %1. Subukang muli maya-maya.</translation>
+        </message>
     </context>
     <context>
         <name>EmptyState</name>
@@ -1868,6 +1900,34 @@
         <message>
             <source>The computer's name and the shared folder, such as %1</source>
             <translation>Ang pangalan ng computer at ang shared folder, gaya ng %1</translation>
+        </message>
+        <message>
+            <source>Enter network password</source>
+            <translation>Ilagay ang network password</translation>
+        </message>
+        <message>
+            <source>Type the user name and password for %1.</source>
+            <translation>I-type ang user name at password para sa %1.</translation>
+        </message>
+        <message>
+            <source>Connecting to %1…</source>
+            <translation>Kumokonekta sa %1…</translation>
+        </message>
+        <message>
+            <source>User name</source>
+            <translation>User name</translation>
+        </message>
+        <message>
+            <source>Password</source>
+            <translation>Password</translation>
+        </message>
+        <message>
+            <source>Kept on this PC so the drive connects by itself after a restart.</source>
+            <translation>Itinatago sa PC na ito para kusang kumonekta ang drive pagkatapos mag-restart.</translation>
+        </message>
+        <message>
+            <source>Connect</source>
+            <translation>Kumonekta</translation>
         </message>
     </context>
     <context>

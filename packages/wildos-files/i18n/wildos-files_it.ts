@@ -301,6 +301,38 @@
             <source>This disc image could not be opened. It may be damaged, or not a kind of disc image Wild OS can read.</source>
             <translation>Impossibile aprire questa immagine disco. Potrebbe essere danneggiata o di un tipo che Wild OS non sa leggere.</translation>
         </message>
+        <message>
+            <source>The user name or password is not right. Check them and try again.</source>
+            <translation>Il nome utente o la password non sono corretti. Controllali e riprova.</translation>
+        </message>
+        <message>
+            <source>%1 can't be found or isn't answering. Check that it is switched on and on the same network as this PC.</source>
+            <translation>%1 non è stato trovato o non risponde. Verifica che sia acceso e nella stessa rete di questo PC.</translation>
+        </message>
+        <message>
+            <source>%1 has no shared folder called %2. Check the name and try again.</source>
+            <translation>%1 non ha una cartella condivisa chiamata %2. Controlla il nome e riprova.</translation>
+        </message>
+        <message>
+            <source>%1 only shares files over SMB1, an old way that is no longer safe, so Wild OS doesn't use it. Turn on SMB2 or SMB3 in its settings, then try again.</source>
+            <translation>%1 condivide i file solo tramite SMB1, un metodo vecchio e non più sicuro, quindi Wild OS non lo usa. Attiva SMB2 o SMB3 nelle sue impostazioni, poi riprova.</translation>
+        </message>
+        <message>
+            <source>This PC can't connect network drives right now. Restart it and try again.</source>
+            <translation>Questo PC non può connettere unità di rete in questo momento. Riavvialo e riprova.</translation>
+        </message>
+        <message>
+            <source>A folder called "%1" is already in your Network folder. Move or rename it, then try again.</source>
+            <translation>Nella cartella Network c'è già una cartella chiamata "%1". Spostala o rinominala, poi riprova.</translation>
+        </message>
+        <message>
+            <source>%1 could not be connected. Try again in a moment.</source>
+            <translation>Impossibile connettere %1. Riprova tra un momento.</translation>
+        </message>
+        <message>
+            <source>%1 could not be disconnected. Try again in a moment.</source>
+            <translation>Impossibile disconnettere %1. Riprova tra un momento.</translation>
+        </message>
     </context>
     <context>
         <name>EmptyState</name>
@@ -1868,6 +1900,34 @@
         <message>
             <source>The computer's name and the shared folder, such as %1</source>
             <translation>Il nome del computer e la cartella condivisa, ad esempio %1</translation>
+        </message>
+        <message>
+            <source>Enter network password</source>
+            <translation>Immetti la password di rete</translation>
+        </message>
+        <message>
+            <source>Type the user name and password for %1.</source>
+            <translation>Digita il nome utente e la password per %1.</translation>
+        </message>
+        <message>
+            <source>Connecting to %1…</source>
+            <translation>Connessione a %1…</translation>
+        </message>
+        <message>
+            <source>User name</source>
+            <translation>Nome utente</translation>
+        </message>
+        <message>
+            <source>Password</source>
+            <translation>Password</translation>
+        </message>
+        <message>
+            <source>Kept on this PC so the drive connects by itself after a restart.</source>
+            <translation>Conservata su questo PC, così l'unità si riconnette da sola dopo un riavvio.</translation>
+        </message>
+        <message>
+            <source>Connect</source>
+            <translation>Connetti</translation>
         </message>
     </context>
     <context>

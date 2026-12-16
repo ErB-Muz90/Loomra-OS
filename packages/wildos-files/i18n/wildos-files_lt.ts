@@ -301,6 +301,38 @@
             <source>This disc image could not be opened. It may be damaged, or not a kind of disc image Wild OS can read.</source>
             <translation>Šio disko vaizdo nepavyko atidaryti. Jis gali būti sugadintas arba tokio disko vaizdo Wild OS perskaityti negali.</translation>
         </message>
+        <message>
+            <source>The user name or password is not right. Check them and try again.</source>
+            <translation>Vartotojo vardas arba slaptažodis neteisingas. Patikrinkite juos ir bandykite dar kartą.</translation>
+        </message>
+        <message>
+            <source>%1 can't be found or isn't answering. Check that it is switched on and on the same network as this PC.</source>
+            <translation>Nepavyksta rasti %1 arba įrenginys neatsako. Patikrinkite, ar jis įjungtas ir tame pačiame tinkle kaip šis kompiuteris.</translation>
+        </message>
+        <message>
+            <source>%1 has no shared folder called %2. Check the name and try again.</source>
+            <translation>%1 neturi bendrinamo aplanko pavadinimu %2. Patikrinkite pavadinimą ir bandykite dar kartą.</translation>
+        </message>
+        <message>
+            <source>%1 only shares files over SMB1, an old way that is no longer safe, so Wild OS doesn't use it. Turn on SMB2 or SMB3 in its settings, then try again.</source>
+            <translation>%1 bendrina failus tik per SMB1, seną ir nebesaugų būdą, todėl Wild OS jo nenaudoja. Įjunkite SMB2 arba SMB3 įrenginio nustatymuose ir bandykite dar kartą.</translation>
+        </message>
+        <message>
+            <source>This PC can't connect network drives right now. Restart it and try again.</source>
+            <translation>Šis kompiuteris dabar negali prijungti tinklo diskų. Paleiskite jį iš naujo ir bandykite dar kartą.</translation>
+        </message>
+        <message>
+            <source>A folder called "%1" is already in your Network folder. Move or rename it, then try again.</source>
+            <translation>Jūsų aplanke Network jau yra aplankas pavadinimu „%1“. Perkelkite arba pervardykite jį ir bandykite dar kartą.</translation>
+        </message>
+        <message>
+            <source>%1 could not be connected. Try again in a moment.</source>
+            <translation>Nepavyko prijungti %1. Bandykite dar kartą po akimirkos.</translation>
+        </message>
+        <message>
+            <source>%1 could not be disconnected. Try again in a moment.</source>
+            <translation>Nepavyko atjungti %1. Bandykite dar kartą po akimirkos.</translation>
+        </message>
     </context>
     <context>
         <name>EmptyState</name>
@@ -1873,6 +1905,34 @@
         <message>
             <source>The computer's name and the shared folder, such as %1</source>
             <translation>Kompiuterio pavadinimas ir bendrinamas aplankas, pavyzdžiui, %1</translation>
+        </message>
+        <message>
+            <source>Enter network password</source>
+            <translation>Įveskite tinklo slaptažodį</translation>
+        </message>
+        <message>
+            <source>Type the user name and password for %1.</source>
+            <translation>Įveskite %1 vartotojo vardą ir slaptažodį.</translation>
+        </message>
+        <message>
+            <source>Connecting to %1…</source>
+            <translation>Jungiamasi prie %1…</translation>
+        </message>
+        <message>
+            <source>User name</source>
+            <translation>Vartotojo vardas</translation>
+        </message>
+        <message>
+            <source>Password</source>
+            <translation>Slaptažodis</translation>
+        </message>
+        <message>
+            <source>Kept on this PC so the drive connects by itself after a restart.</source>
+            <translation>Saugomas šiame kompiuteryje, kad diskas po paleidimo iš naujo prisijungtų pats.</translation>
+        </message>
+        <message>
+            <source>Connect</source>
+            <translation>Prijungti</translation>
         </message>
     </context>
     <context>

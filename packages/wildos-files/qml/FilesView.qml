@@ -311,6 +311,13 @@ Item {
                 root.chooseApp(urls);
             }
         }
+        // Opening a mapped drive whose password is not known, or no longer
+        // works: asked for as File Explorer does.
+        function onNetworkDriveResult(share, state, message, folder) {
+            if (state === "password" && !mapDriveDialog.visible && FileOps.activeWindow === root.Window.window) {
+                mapDriveDialog.askPassword(share, message);
+            }
+        }
         function onNotice(message) {
             if (FileOps.activeWindow === root.Window.window) {
                 root.showMessage(message);

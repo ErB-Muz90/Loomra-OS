@@ -301,6 +301,38 @@
             <source>This disc image could not be opened. It may be damaged, or not a kind of disc image Wild OS can read.</source>
             <translation>Този образ на диск не можа да се отвори. Може да е повреден или да не е вид образ, който Wild OS може да чете.</translation>
         </message>
+        <message>
+            <source>The user name or password is not right. Check them and try again.</source>
+            <translation>Потребителското име или паролата не са правилни. Проверете ги и опитайте отново.</translation>
+        </message>
+        <message>
+            <source>%1 can't be found or isn't answering. Check that it is switched on and on the same network as this PC.</source>
+            <translation>%1 не може да бъде намерено или не отговаря. Проверете дали е включено и в същата мрежа като този компютър.</translation>
+        </message>
+        <message>
+            <source>%1 has no shared folder called %2. Check the name and try again.</source>
+            <translation>%1 няма споделена папка с име %2. Проверете името и опитайте отново.</translation>
+        </message>
+        <message>
+            <source>%1 only shares files over SMB1, an old way that is no longer safe, so Wild OS doesn't use it. Turn on SMB2 or SMB3 in its settings, then try again.</source>
+            <translation>%1 споделя файлове само чрез SMB1, стар начин, който вече не е безопасен, затова Wild OS не го използва. Включете SMB2 или SMB3 в настройките му и опитайте отново.</translation>
+        </message>
+        <message>
+            <source>This PC can't connect network drives right now. Restart it and try again.</source>
+            <translation>Този компютър не може да свързва мрежови устройства в момента. Рестартирайте го и опитайте отново.</translation>
+        </message>
+        <message>
+            <source>A folder called "%1" is already in your Network folder. Move or rename it, then try again.</source>
+            <translation>В папката Network вече има папка с име „%1“. Преместете я или я преименувайте и опитайте отново.</translation>
+        </message>
+        <message>
+            <source>%1 could not be connected. Try again in a moment.</source>
+            <translation>%1 не може да бъде свързано. Опитайте отново след малко.</translation>
+        </message>
+        <message>
+            <source>%1 could not be disconnected. Try again in a moment.</source>
+            <translation>%1 не може да бъде прекъснато. Опитайте отново след малко.</translation>
+        </message>
     </context>
     <context>
         <name>EmptyState</name>
@@ -1868,6 +1900,34 @@
         <message>
             <source>The computer's name and the shared folder, such as %1</source>
             <translation>Името на компютъра и споделената папка, например %1</translation>
+        </message>
+        <message>
+            <source>Enter network password</source>
+            <translation>Въведете мрежова парола</translation>
+        </message>
+        <message>
+            <source>Type the user name and password for %1.</source>
+            <translation>Въведете потребителското име и паролата за %1.</translation>
+        </message>
+        <message>
+            <source>Connecting to %1…</source>
+            <translation>Свързване с %1…</translation>
+        </message>
+        <message>
+            <source>User name</source>
+            <translation>Потребителско име</translation>
+        </message>
+        <message>
+            <source>Password</source>
+            <translation>Парола</translation>
+        </message>
+        <message>
+            <source>Kept on this PC so the drive connects by itself after a restart.</source>
+            <translation>Пази се на този компютър, за да се свързва устройството само след рестартиране.</translation>
+        </message>
+        <message>
+            <source>Connect</source>
+            <translation>Свързване</translation>
         </message>
     </context>
     <context>

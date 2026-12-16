@@ -15,4 +15,12 @@ if [ "$1" = "configure" ] && [ -d /run/systemd/system ]; then
     done
 fi
 
+# Mapped network drives and their passwords moved from /etc to /var/lib
+# after the first test builds: they are data the system keeps, not settings.
+if [ "$1" = "configure" ] && [ -d /etc/wildos/network-drives ] && [ ! -e /var/lib/wildos/network-drives ]; then
+    mkdir -p /var/lib/wildos
+    mv /etc/wildos/network-drives /var/lib/wildos/network-drives
+    chmod 700 /var/lib/wildos/network-drives
+fi
+
 #DEBHELPER#

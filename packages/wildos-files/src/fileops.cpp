@@ -380,6 +380,9 @@ FileOps::FileOps(QObject *parent)
     connect(m_sharer, &Sharer::failed, this, &FileOps::failed);
     connect(Drives::instance(), &Drives::failed, this, &FileOps::failed);
     connect(Drives::instance(), &Drives::needsFormat, this, &FileOps::needsFormat);
+    connect(Drives::instance(), &Drives::shareResult, this, [this](const QUrl &url, const QString &state, const QString &message, const QString &folder) {
+        Q_EMIT networkDriveResult(url, state, message, folder.isEmpty() ? QUrl() : QUrl::fromLocalFile(folder));
+    });
 
     // A quiet listing of the Recycle Bin keeps its icon and Empty Bin current.
     m_bin->setAutoErrorHandlingEnabled(false);
@@ -1371,6 +1374,16 @@ QUrl FileOps::mapNetworkDrive(const QString &text)
 bool FileOps::isNetworkDrive(const QString &udi) const
 {
     return udi.startsWith(QLatin1String("network:"));
+}
+
+bool FileOps::isFolderShare(const QUrl &address) const
+{
+    return Drives::isFolderShare(address);
+}
+
+void FileOps::connectNetworkDrive(const QUrl &address, const QString &user, const QString &password)
+{
+    Drives::instance()->connectShare(address, user, password);
 }
 
 void FileOps::disconnectNetworkDrive(const QString &udi)

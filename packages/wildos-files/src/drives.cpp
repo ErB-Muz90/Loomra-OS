@@ -1,9 +1,12 @@
 #include "drives.h"
 #include "driveformat.h"
 
+#include <algorithm>
 #include <QCoreApplication>
+#include <QCryptographicHash>
 #include <QDBusArgument>
 #include <QDBusConnection>
+#include <QDBusInterface>
 #include <QDBusObjectPath>
 #include <QDBusMessage>
 #include <QDBusPendingCallWatcher>
@@ -11,6 +14,12 @@
 #include <QDBusReply>
 #include <QDBusUnixFileDescriptor>
 #include <QDBusVariant>
+#include <QFutureWatcher>
+#include <QHostAddress>
+#include <QJsonDocument>
+#include <QJsonObject>
+#include <QProcess>
+#include <QtConcurrent>
 #include <QMimeDatabase>
 #include <QTimer>
 #include <unistd.h>
@@ -19,6 +28,8 @@
 #include <QFile>
 #include <QFileInfo>
 #include <KConfigGroup>
+#include <KIO/AuthInfo>
+#include <KPasswdServerClient>
 #include <KSharedConfig>
 #include <QIcon>
 #include <QUrl>
@@ -138,6 +149,96 @@ QString shareName(const QUrl &url, const QString &mountPath)
 
 const char networkGroup[] = "Network drives";
 const char networkKey[] = "Addresses";
+const QString shareHelper = QStringLiteral("/usr/libexec/wildos/network-drive");
+
+QByteArray unescapeMount(const QByteArray &field)
+{
+    // mountinfo writes a space as \040, and so on.
+    QByteArray out;
+    for (qsizetype i = 0; i < field.size(); ++i) {
+        if (field[i] == '\\' && i + 3 < field.size()) {
+            bool ok = false;
+            const int value = field.mid(i + 1, 3).toInt(&ok, 8);
+            if (ok) {
+                out.append(char(value));
+                i += 3;
+                continue;
+            }
+        }
+        out.append(field[i]);
+    }
+    return out;
+}
+
+// Where SMB shares are mounted now, read without touching the shares
+// themselves, so a NAS that has gone away never holds up Files.
+QSet<QString> smbMounts()
+{
+    QSet<QString> points;
+    QFile file(QStringLiteral("/proc/self/mountinfo"));
+    if (!file.open(QIODevice::ReadOnly)) {
+        return points;
+    }
+    const QList<QByteArray> lines = file.readAll().split('\n');
+    for (const QByteArray &line : lines) {
+        const qsizetype dash = line.indexOf(" - ");
+        if (dash < 0) {
+            continue;
+        }
+        const QList<QByteArray> tail = line.mid(dash + 3).split(' ');
+        if (tail.isEmpty() || (tail[0] != "cifs" && tail[0] != "smb3")) {
+            continue;
+        }
+        const QList<QByteArray> fields = line.left(dash).split(' ');
+        if (fields.size() >= 5) {
+            points.insert(QString::fromUtf8(unescapeMount(fields[4])));
+        }
+    }
+    return points;
+}
+
+QString shareText(const QUrl &url)
+{
+    return QStringLiteral("\\\\") + url.host() + url.path().replace(QLatin1Char('/'), QLatin1Char('\\'));
+}
+
+// The share's path on its server: "Media" or "Media/Films".
+QString sharePath(const QUrl &url)
+{
+    return url.path().split(QLatin1Char('/'), Qt::SkipEmptyParts).join(QLatin1Char('/'));
+}
+
+// Share names are not case sensitive, so \\nas\Media and \\nas\media are
+// one drive, as data/network-drive counts them.
+bool sameShare(const QUrl &a, const QUrl &b)
+{
+    return a.scheme() == b.scheme() && a.host().compare(b.host(), Qt::CaseInsensitive) == 0
+        && sharePath(a).compare(sharePath(b), Qt::CaseInsensitive) == 0;
+}
+
+// The server as data/network-drive writes it in a folder's name: lower
+// case, no trailing dot, and an address such as 10.1 as 10.0.0.1.
+QString shareServer(const QUrl &url)
+{
+    QString host = url.host().toLower();
+    while (host.endsWith(QLatin1Char('.'))) {
+        host.chop(1);
+    }
+    QHostAddress address;
+    if (address.setAddress(host) && address.protocol() == QAbstractSocket::IPv4Protocol) {
+        return address.toString();
+    }
+    return host;
+}
+
+const char foldersGroup[] = "Network drive folders";
+
+// Folders are kept by a hash of the address: a share's path can hold
+// characters KConfig reads specially in a key.
+QString folderKey(const QUrl &url)
+{
+    return QString::fromLatin1(QCryptographicHash::hash(url.toString().toUtf8(), QCryptographicHash::Sha1).toHex());
+}
 
 QString sizeName(qint64 bytes)
 {
@@ -182,6 +283,9 @@ Drives::Drives(QObject *parent)
     for (const Solid::Device &device : devices) {
         watch(device.udi());
     }
+    // Drives mapped before they became folders, or whose NAS was off when
+    // the PC came online, connect once Files is running.
+    QTimer::singleShot(2000, this, &Drives::adoptShares);
 }
 
 void Drives::watch(const QString &udi)
@@ -329,11 +433,17 @@ QList<Drive> Drives::scan() const
 
     // Network drives the person mapped, after the drives in the PC, as
     // File Explorer lists them.
+    const QSet<QString> smb = smbMounts();
     for (const QUrl &url : networkDrives()) {
         Drive drive;
         drive.udi = networkUdi(url);
         drive.url = url;
         drive.mounted = true;
+        if (isFolderShare(url)) {
+            drive.folder = shareFolder(url);
+            drive.mounted = smb.contains(drive.folder);
+            drive.mountPath = drive.mounted ? drive.folder : QString();
+        }
         drive.name = shareName(url, QString());
         drive.chip = QCoreApplication::translate("Drives", "Network");
         static const bool networkIcon = QIcon::hasThemeIcon(QStringLiteral("network-server"));
@@ -393,6 +503,29 @@ QList<QUrl> Drives::networkDrives() const
     return urls;
 }
 
+void Drives::saveNetworkDrives(const QList<QUrl> &urls)
+{
+    QStringList texts;
+    for (const QUrl &u : urls) {
+        texts << u.toString();
+    }
+    KConfigGroup group = KSharedConfig::openConfig(QStringLiteral("wildosfilesrc"))->group(QLatin1String(networkGroup));
+    group.writeEntry(networkKey, texts);
+    group.sync();
+}
+
+void Drives::forgetNetworkDrive(const QUrl &url)
+{
+    QList<QUrl> urls = networkDrives();
+    urls.removeAll(url);
+    saveNetworkDrives(urls);
+    KConfigGroup folders = KSharedConfig::openConfig(QStringLiteral("wildosfilesrc"))->group(QLatin1String(foldersGroup));
+    folders.deleteEntry(folderKey(url));
+    folders.sync();
+    m_dirty = true;
+    Q_EMIT changed();
+}
+
 QString Drives::networkUdi(const QUrl &url)
 {
     return QStringLiteral("network:") + url.toString();
@@ -438,17 +571,26 @@ QUrl Drives::mapNetworkDrive(const QString &text)
     if (!check.value(QStringLiteral("ok")).toBool()) {
         return QUrl();
     }
-    const QUrl url = check.value(QStringLiteral("url")).toUrl();
+    QUrl url = check.value(QStringLiteral("url")).toUrl();
+    for (const QUrl &mapped : networkDrives()) {
+        if (sameShare(mapped, url)) {
+            url = mapped;
+            break;
+        }
+    }
+    // An SMB share is mapped once it is connected, as on Windows, so one
+    // that can't be reached is not left behind.
+    if (isFolderShare(url)) {
+        // Asked for now, so its result is told even if Files was already
+        // trying it quietly.
+        m_quiet.remove(url);
+        connectShare(url);
+        return url;
+    }
     QList<QUrl> urls = networkDrives();
     if (!urls.contains(url)) {
         urls.append(url);
-        QStringList texts;
-        for (const QUrl &u : urls) {
-            texts << u.toString();
-        }
-        KConfigGroup group = KSharedConfig::openConfig(QStringLiteral("wildosfilesrc"))->group(QLatin1String(networkGroup));
-        group.writeEntry(networkKey, texts);
-        group.sync();
+        saveNetworkDrives(urls);
         Q_EMIT changed();
     }
     return url;
@@ -456,18 +598,40 @@ QUrl Drives::mapNetworkDrive(const QString &text)
 
 void Drives::disconnectNetworkDrive(const QUrl &url)
 {
-    QList<QUrl> urls = networkDrives();
-    if (!urls.removeAll(url)) {
+    if (!networkDrives().contains(url)) {
         return;
     }
-    QStringList texts;
-    for (const QUrl &u : urls) {
-        texts << u.toString();
+    if (!isFolderShare(url)) {
+        forgetNetworkDrive(url);
+        return;
     }
-    KConfigGroup group = KSharedConfig::openConfig(QStringLiteral("wildosfilesrc"))->group(QLatin1String(networkGroup));
-    group.writeEntry(networkKey, texts);
-    group.sync();
-    Q_EMIT changed();
+    // Unmounted, and its folder and kept password removed. It leaves the
+    // list only once that is done: otherwise the drive would still come
+    // back at start-up while Files no longer showed it.
+    const QString message = QCoreApplication::translate("Drives", "%1 could not be disconnected. Try again in a moment.").arg(shareText(url));
+    auto *p = new QProcess(this);
+    connect(p, &QProcess::finished, this, [this, p, url, message](int code, QProcess::ExitStatus status) {
+        p->deleteLater();
+        if (status == QProcess::NormalExit && code == 0) {
+            forgetNetworkDrive(url);
+            return;
+        }
+        m_dirty = true;
+        Q_EMIT changed();
+        // 126 is the password prompt being cancelled.
+        if (status != QProcess::NormalExit || code != 126) {
+            Q_EMIT failed(message);
+        }
+    });
+    connect(p, &QProcess::errorOccurred, this, [this, p, message](QProcess::ProcessError error) {
+        if (error == QProcess::FailedToStart) {
+            p->deleteLater();
+            Q_EMIT failed(message);
+        }
+    });
+    p->start(QStringLiteral("pkexec"), {shareHelper, QStringLiteral("disconnect")});
+    p->write(QJsonDocument(QJsonObject{{QStringLiteral("server"), url.host()}, {QStringLiteral("share"), sharePath(url)}}).toJson(QJsonDocument::Compact));
+    p->closeWriteChannel();
 }
 
 Drive Drives::driveFor(const QString &path) const
@@ -488,8 +652,267 @@ Drive Drives::driveFor(const QString &path) const
     return best;
 }
 
+bool Drives::isFolderShare(const QUrl &url)
+{
+    static const bool helper = QFileInfo::exists(shareHelper);
+    return helper && url.scheme() == QLatin1String("smb") && !url.host().isEmpty() && !sharePath(url).isEmpty()
+        && QHostAddress(url.host()).protocol() != QAbstractSocket::IPv6Protocol && !url.host().contains(QLatin1Char(':'));
+}
+
+QString Drives::shareFolder(const QUrl &url)
+{
+    // Where data/network-drive put it, as it said when it connected: a
+    // share whose name another drive has gets a folder of its own.
+    const KConfigGroup folders = KSharedConfig::openConfig(QStringLiteral("wildosfilesrc"))->group(QLatin1String(foldersGroup));
+    const QString kept = folders.readEntry(folderKey(url), QString());
+    if (!kept.isEmpty()) {
+        return kept;
+    }
+    // Not connected yet: the name the helper tries first.
+    QString home = QFileInfo(QDir::homePath()).canonicalFilePath();
+    if (home.isEmpty()) {
+        home = QDir::homePath();
+    }
+    const QString share = sharePath(url).section(QLatin1Char('/'), -1);
+    return home + QStringLiteral("/Network/") + share + QStringLiteral(" (") + shareServer(url) + QLatin1Char(')');
+}
+
+void Drives::connectShare(const QUrl &url, const QString &user, const QString &password)
+{
+    if (!isFolderShare(url)) {
+        return;
+    }
+    if (!user.isEmpty()) {
+        m_quiet.remove(url);
+        runShareHelper(url, user, password, Attempt::Typed);
+        return;
+    }
+    if (m_connecting.contains(url)) {
+        return;
+    }
+    // The details kept with the drive come first, then ones Files was given
+    // for the server before, then a guest; only then is the person asked.
+    runShareHelper(url, QString(), QString(), Attempt::Kept);
+}
+
+void Drives::tryWallet(const QUrl &url)
+{
+    // A user name and password Files was given for this server before, kept
+    // by KIO (and its wallet). Looked up on a thread: the lookup waits for
+    // KIO's password server. A quiet attempt only asks an open wallet, so
+    // nothing asks for the wallet's password unprompted.
+    const bool quiet = m_quiet.contains(url);
+    auto *watcher = new QFutureWatcher<QStringList>(this);
+    connect(watcher, &QFutureWatcherBase::finished, this, [this, watcher, url] {
+        watcher->deleteLater();
+        const QStringList login = watcher->result();
+        if (login.isEmpty()) {
+            runShareHelper(url, QString(), QString(), Attempt::Guest);
+        } else {
+            runShareHelper(url, login.value(0), login.value(1), Attempt::Wallet);
+        }
+    });
+    watcher->setFuture(QtConcurrent::run([url, quiet] {
+        if (quiet) {
+            QDBusInterface wallet(QStringLiteral("org.kde.kwalletd6"), QStringLiteral("/modules/kwalletd6"), QStringLiteral("org.kde.KWallet"));
+            const QDBusReply<bool> open = wallet.call(QStringLiteral("isOpen"), QStringLiteral("kdewallet"));
+            if (!open.isValid() || !open.value()) {
+                return QStringList();
+            }
+        }
+        KPasswdServerClient server;
+        KIO::AuthInfo info;
+        info.url = url;
+        info.verifyPath = true;
+        if (server.checkAuthInfo(&info, 0, 0) && !info.username.isEmpty()) {
+            return QStringList{info.username, info.password};
+        }
+        return QStringList();
+    }));
+}
+
+void Drives::runShareHelper(const QUrl &url, const QString &user, const QString &password, Attempt attempt)
+{
+    m_connecting.insert(url);
+    QJsonObject request{{QStringLiteral("server"), url.host()}, {QStringLiteral("share"), sharePath(url)}};
+    if (attempt == Attempt::Typed || attempt == Attempt::Wallet) {
+        request.insert(QStringLiteral("username"), user);
+        request.insert(QStringLiteral("password"), password);
+        // Kept for start-up when the person typed them, or asked for this
+        // drive and they came from the wallet: without them the drive would
+        // not come back until Files was opened. Never from a quiet attempt.
+        request.insert(QStringLiteral("remember"), attempt == Attempt::Typed || !m_quiet.contains(url));
+    } else {
+        request.insert(QStringLiteral("use"), attempt == Attempt::Guest ? QStringLiteral("guest") : QStringLiteral("kept"));
+    }
+    const bool typed = attempt == Attempt::Typed;
+    // The password goes on the helper's input, never its command line.
+    auto *p = new QProcess(this);
+    connect(p, &QProcess::finished, this, [this, p, url, user, password, attempt, typed](int code, QProcess::ExitStatus status) {
+        p->deleteLater();
+        if (status != QProcess::NormalExit) {
+            code = 16;
+        }
+        const QString folder = QJsonDocument::fromJson(p->readAllStandardOutput()).object().value(QStringLiteral("folder")).toString();
+        if (code == 10 && attempt == Attempt::Kept) {
+            tryWallet(url);
+            return;
+        }
+        if (code == 10 && attempt == Attempt::Wallet) {
+            runShareHelper(url, QString(), QString(), Attempt::Guest);
+            return;
+        }
+        if (code == 0 && typed) {
+            // Files' own views of the server (Network) use them too, for this
+            // session; the helper keeps them for start-up.
+            (void)QtConcurrent::run([url, user, password] {
+                KPasswdServerClient server;
+                KIO::AuthInfo info;
+                info.url = url;
+                info.username = user;
+                info.password = password;
+                server.addAuthInfo(info, 0);
+            });
+        }
+        shareDone(url, code, folder, typed);
+    });
+    connect(p, &QProcess::errorOccurred, this, [this, p, url, typed](QProcess::ProcessError error) {
+        if (error == QProcess::FailedToStart) {
+            p->deleteLater();
+            shareDone(url, 16, QString(), typed);
+        }
+    });
+    p->start(QStringLiteral("pkexec"), {shareHelper, QStringLiteral("connect")});
+    p->write(QJsonDocument(request).toJson(QJsonDocument::Compact));
+    p->closeWriteChannel();
+}
+
+void Drives::shareDone(const QUrl &url, int code, const QString &folder, bool typed)
+{
+    m_connecting.remove(url);
+    const bool quiet = m_quiet.contains(url) && !typed;
+    m_quiet.remove(url);
+    const bool opening = m_opening.contains(url);
+    if (code == 0) {
+        m_opening.remove(url);
+        QList<QUrl> urls = networkDrives();
+        if (!std::any_of(urls.cbegin(), urls.cend(), [&url](const QUrl &u) { return sameShare(u, url); })) {
+            urls.append(url);
+            saveNetworkDrives(urls);
+        }
+        if (!folder.isEmpty()) {
+            KConfigGroup folders = KSharedConfig::openConfig(QStringLiteral("wildosfilesrc"))->group(QLatin1String(foldersGroup));
+            folders.writeEntry(folderKey(url), folder);
+            folders.sync();
+        }
+        m_dirty = true;
+        Q_EMIT changed();
+        if (!quiet) {
+            Q_EMIT shareResult(url, QStringLiteral("connected"), QString(), folder);
+        }
+        if (opening) {
+            Q_EMIT mounted(networkUdi(url), folder);
+        }
+        return;
+    }
+    // A folder in the way is said even when Files was connecting quietly:
+    // the drive cannot come back until the person moves it.
+    if (quiet && code != 15) {
+        return;
+    }
+    m_opening.remove(url);
+    if (code == 10) {
+        Q_EMIT shareResult(url, QStringLiteral("password"),
+                           typed ? QCoreApplication::translate("Drives", "The user name or password is not right. Check them and try again.") : QString(),
+                           QString());
+        return;
+    }
+    const QString share = shareText(url);
+    QString message;
+    switch (code) {
+    case 11:
+        message = QCoreApplication::translate("Drives", "%1 can't be found or isn't answering. Check that it is switched on and on the same network as this PC.").arg(url.host());
+        break;
+    case 12:
+        message = QCoreApplication::translate("Drives", "%1 has no shared folder called %2. Check the name and try again.").arg(url.host(), sharePath(url).section(QLatin1Char('/'), 0, 0));
+        break;
+    case 13:
+        message = QCoreApplication::translate("Drives", "%1 only shares files over SMB1, an old way that is no longer safe, so Wild OS doesn't use it. Turn on SMB2 or SMB3 in its settings, then try again.").arg(url.host());
+        break;
+    case 14:
+        message = QCoreApplication::translate("Drives", "This PC can't connect network drives right now. Restart it and try again.");
+        break;
+    case 15:
+        message = QCoreApplication::translate("Drives", "A folder called \"%1\" is already in your Network folder. Move or rename it, then try again.")
+                      .arg(QFileInfo(folder.isEmpty() ? shareFolder(url) : folder).fileName());
+        break;
+    case 126:
+        // Cancelled at the password prompt.
+        break;
+    default:
+        message = QCoreApplication::translate("Drives", "%1 could not be connected. Try again in a moment.").arg(share);
+        break;
+    }
+    if (quiet) {
+        Q_EMIT failed(message);
+        return;
+    }
+    Q_EMIT shareResult(url, QStringLiteral("failed"), message, QString());
+    if (opening && !typed && !message.isEmpty()) {
+        Q_EMIT failed(message);
+    }
+}
+
+void Drives::adoptShares()
+{
+    const QSet<QString> smb = smbMounts();
+    QList<QUrl> waiting;
+    for (const QUrl &url : networkDrives()) {
+        if (isFolderShare(url) && !smb.contains(shareFolder(url))) {
+            waiting << url;
+        }
+    }
+    if (waiting.isEmpty()) {
+        return;
+    }
+    // Only where connecting needs no password from the person, so opening
+    // Files never brings up a prompt by itself.
+    auto *check = new QProcess(this);
+    connect(check, &QProcess::finished, this, [this, check, waiting](int code, QProcess::ExitStatus status) {
+        check->deleteLater();
+        if (status != QProcess::NormalExit || code != 0) {
+            return;
+        }
+        for (const QUrl &url : waiting) {
+            m_quiet.insert(url);
+            connectShare(url);
+        }
+    });
+    connect(check, &QProcess::errorOccurred, check, &QObject::deleteLater);
+    check->start(QStringLiteral("pkcheck"), {QStringLiteral("--action-id"), QStringLiteral("org.wildos.files.network-drive"), QStringLiteral("--process"),
+                                             QString::number(QCoreApplication::applicationPid())});
+}
+
 void Drives::mount(const QString &udi)
 {
+    if (udi.startsWith(QLatin1String("network:"))) {
+        const QUrl url(udi.mid(8));
+        if (!isFolderShare(url)) {
+            return;
+        }
+        const QString folder = shareFolder(url);
+        if (smbMounts().contains(folder)) {
+            Q_EMIT mounted(udi, folder);
+            return;
+        }
+        m_opening.insert(url);
+        m_quiet.remove(url);
+        if (m_connecting.contains(url)) {
+            return;
+        }
+        connectShare(url);
+        return;
+    }
     for (const Drive &drive : list()) {
         if (drive.udi == udi && drive.blank) {
             Q_EMIT needsFormat(udi, drive.name);

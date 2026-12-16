@@ -301,6 +301,38 @@
             <source>This disc image could not be opened. It may be damaged, or not a kind of disc image Wild OS can read.</source>
             <translation>이 디스크 이미지를 열 수 없습니다. 손상되었거나 Wild OS에서 읽을 수 없는 종류의 디스크 이미지일 수 있습니다.</translation>
         </message>
+        <message>
+            <source>The user name or password is not right. Check them and try again.</source>
+            <translation>사용자 이름 또는 암호가 올바르지 않습니다. 확인한 후 다시 시도하세요.</translation>
+        </message>
+        <message>
+            <source>%1 can't be found or isn't answering. Check that it is switched on and on the same network as this PC.</source>
+            <translation>%1을(를) 찾을 수 없거나 응답하지 않습니다. 전원이 켜져 있고 이 PC와 같은 네트워크에 있는지 확인하세요.</translation>
+        </message>
+        <message>
+            <source>%1 has no shared folder called %2. Check the name and try again.</source>
+            <translation>%1에 %2(이)라는 공유 폴더가 없습니다. 이름을 확인한 후 다시 시도하세요.</translation>
+        </message>
+        <message>
+            <source>%1 only shares files over SMB1, an old way that is no longer safe, so Wild OS doesn't use it. Turn on SMB2 or SMB3 in its settings, then try again.</source>
+            <translation>%1은(는) SMB1로만 파일을 공유합니다. SMB1은 더 이상 안전하지 않은 오래된 방식이므로 Wild OS에서는 사용하지 않습니다. 기기 설정에서 SMB2 또는 SMB3을 켠 후 다시 시도하세요.</translation>
+        </message>
+        <message>
+            <source>This PC can't connect network drives right now. Restart it and try again.</source>
+            <translation>이 PC는 지금 네트워크 드라이브를 연결할 수 없습니다. 다시 시작한 후 다시 시도하세요.</translation>
+        </message>
+        <message>
+            <source>A folder called "%1" is already in your Network folder. Move or rename it, then try again.</source>
+            <translation>Network 폴더에 "%1" 폴더가 이미 있습니다. 이동하거나 이름을 바꾼 후 다시 시도하세요.</translation>
+        </message>
+        <message>
+            <source>%1 could not be connected. Try again in a moment.</source>
+            <translation>%1을(를) 연결할 수 없습니다. 잠시 후 다시 시도하세요.</translation>
+        </message>
+        <message>
+            <source>%1 could not be disconnected. Try again in a moment.</source>
+            <translation>%1의 연결을 끊을 수 없습니다. 잠시 후 다시 시도하세요.</translation>
+        </message>
     </context>
     <context>
         <name>EmptyState</name>
@@ -1863,6 +1895,34 @@
         <message>
             <source>The computer's name and the shared folder, such as %1</source>
             <translation>컴퓨터 이름과 공유 폴더(예: %1)</translation>
+        </message>
+        <message>
+            <source>Enter network password</source>
+            <translation>네트워크 암호 입력</translation>
+        </message>
+        <message>
+            <source>Type the user name and password for %1.</source>
+            <translation>%1의 사용자 이름과 암호를 입력하세요.</translation>
+        </message>
+        <message>
+            <source>Connecting to %1…</source>
+            <translation>%1에 연결하는 중…</translation>
+        </message>
+        <message>
+            <source>User name</source>
+            <translation>사용자 이름</translation>
+        </message>
+        <message>
+            <source>Password</source>
+            <translation>암호</translation>
+        </message>
+        <message>
+            <source>Kept on this PC so the drive connects by itself after a restart.</source>
+            <translation>다시 시작한 후에도 드라이브가 자동으로 연결되도록 이 PC에 보관됩니다.</translation>
+        </message>
+        <message>
+            <source>Connect</source>
+            <translation>연결</translation>
         </message>
     </context>
     <context>

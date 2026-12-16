@@ -301,6 +301,38 @@
             <source>This disc image could not be opened. It may be damaged, or not a kind of disc image Wild OS can read.</source>
             <translation>ఈ డిస్క్ ఇమేజ్‌ను తెరవడం సాధ్యం కాలేదు. ఇది పాడై ఉండవచ్చు, లేదా Wild OS చదవగలిగే రకం డిస్క్ ఇమేజ్ కాకపోవచ్చు.</translation>
         </message>
+        <message>
+            <source>The user name or password is not right. Check them and try again.</source>
+            <translation>వినియోగదారు పేరు లేదా పాస్‌వర్డ్ సరిగా లేదు. వాటిని తనిఖీ చేసి మళ్లీ ప్రయత్నించండి.</translation>
+        </message>
+        <message>
+            <source>%1 can't be found or isn't answering. Check that it is switched on and on the same network as this PC.</source>
+            <translation>%1 కనుగొనబడలేదు లేదా స్పందించడం లేదు. అది ఆన్‌లో ఉందో, ఈ PC ఉన్న అదే నెట్‌వర్క్‌లో ఉందో తనిఖీ చేయండి.</translation>
+        </message>
+        <message>
+            <source>%1 has no shared folder called %2. Check the name and try again.</source>
+            <translation>%1లో %2 అనే భాగస్వామ్య ఫోల్డర్ లేదు. పేరును తనిఖీ చేసి మళ్లీ ప్రయత్నించండి.</translation>
+        </message>
+        <message>
+            <source>%1 only shares files over SMB1, an old way that is no longer safe, so Wild OS doesn't use it. Turn on SMB2 or SMB3 in its settings, then try again.</source>
+            <translation>%1 ఫైల్‌లను SMB1 ద్వారా మాత్రమే షేర్ చేస్తుంది, ఇది ఇకపై సురక్షితం కాని పాత పద్ధతి, అందుకే Wild OS దీన్ని ఉపయోగించదు. దాని సెట్టింగ్‌లలో SMB2 లేదా SMB3ని ఆన్ చేసి, మళ్లీ ప్రయత్నించండి.</translation>
+        </message>
+        <message>
+            <source>This PC can't connect network drives right now. Restart it and try again.</source>
+            <translation>ఈ PC ప్రస్తుతం నెట్‌వర్క్ డ్రైవ్‌లను కనెక్ట్ చేయలేదు. దీన్ని పునఃప్రారంభించి మళ్లీ ప్రయత్నించండి.</translation>
+        </message>
+        <message>
+            <source>A folder called "%1" is already in your Network folder. Move or rename it, then try again.</source>
+            <translation>మీ Network ఫోల్డర్‌లో "%1" అనే ఫోల్డర్ ఇప్పటికే ఉంది. దాన్ని తరలించండి లేదా పేరు మార్చండి, తర్వాత మళ్లీ ప్రయత్నించండి.</translation>
+        </message>
+        <message>
+            <source>%1 could not be connected. Try again in a moment.</source>
+            <translation>%1ని కనెక్ట్ చేయలేకపోయాము. కొద్దిసేపట్లో మళ్లీ ప్రయత్నించండి.</translation>
+        </message>
+        <message>
+            <source>%1 could not be disconnected. Try again in a moment.</source>
+            <translation>%1ని డిస్‌కనెక్ట్ చేయలేకపోయాము. కొద్దిసేపట్లో మళ్లీ ప్రయత్నించండి.</translation>
+        </message>
     </context>
     <context>
         <name>EmptyState</name>
@@ -1868,6 +1900,34 @@
         <message>
             <source>The computer's name and the shared folder, such as %1</source>
             <translation>కంప్యూటర్ పేరు మరియు షేర్ చేసిన ఫోల్డర్, ఉదాహరణకు %1</translation>
+        </message>
+        <message>
+            <source>Enter network password</source>
+            <translation>నెట్‌వర్క్ పాస్‌వర్డ్‌ను నమోదు చేయండి</translation>
+        </message>
+        <message>
+            <source>Type the user name and password for %1.</source>
+            <translation>%1 కోసం వినియోగదారు పేరు మరియు పాస్‌వర్డ్‌ను టైప్ చేయండి.</translation>
+        </message>
+        <message>
+            <source>Connecting to %1…</source>
+            <translation>%1కి కనెక్ట్ అవుతోంది…</translation>
+        </message>
+        <message>
+            <source>User name</source>
+            <translation>వినియోగదారు పేరు</translation>
+        </message>
+        <message>
+            <source>Password</source>
+            <translation>పాస్‌వర్డ్</translation>
+        </message>
+        <message>
+            <source>Kept on this PC so the drive connects by itself after a restart.</source>
+            <translation>పునఃప్రారంభం తర్వాత డ్రైవ్ దానంతట అదే కనెక్ట్ అయ్యేలా ఈ PCలో ఉంచబడుతుంది.</translation>
+        </message>
+        <message>
+            <source>Connect</source>
+            <translation>కనెక్ట్ చేయి</translation>
         </message>
     </context>
     <context>

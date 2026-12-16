@@ -301,6 +301,38 @@
             <source>This disc image could not be opened. It may be damaged, or not a kind of disc image Wild OS can read.</source>
             <translation>No s'ha pogut obrir aquesta imatge de disc. Pot estar malmesa o no ser un tipus d'imatge de disc que Wild OS pugui llegir.</translation>
         </message>
+        <message>
+            <source>The user name or password is not right. Check them and try again.</source>
+            <translation>El nom d'usuari o la contrasenya no són correctes. Comprova'ls i torna-ho a provar.</translation>
+        </message>
+        <message>
+            <source>%1 can't be found or isn't answering. Check that it is switched on and on the same network as this PC.</source>
+            <translation>No es troba %1 o no respon. Comprova que estigui engegat i a la mateixa xarxa que aquest ordinador.</translation>
+        </message>
+        <message>
+            <source>%1 has no shared folder called %2. Check the name and try again.</source>
+            <translation>%1 no té cap carpeta compartida anomenada %2. Comprova el nom i torna-ho a provar.</translation>
+        </message>
+        <message>
+            <source>%1 only shares files over SMB1, an old way that is no longer safe, so Wild OS doesn't use it. Turn on SMB2 or SMB3 in its settings, then try again.</source>
+            <translation>%1 només comparteix fitxers amb SMB1, un mètode antic que ja no és segur, per això Wild OS no el fa servir. Activa SMB2 o SMB3 a la seva configuració i torna-ho a provar.</translation>
+        </message>
+        <message>
+            <source>This PC can't connect network drives right now. Restart it and try again.</source>
+            <translation>Aquest ordinador no pot connectar unitats de xarxa ara mateix. Reinicia'l i torna-ho a provar.</translation>
+        </message>
+        <message>
+            <source>A folder called "%1" is already in your Network folder. Move or rename it, then try again.</source>
+            <translation>Ja hi ha una carpeta anomenada «%1» a la carpeta Network. Mou-la o canvia-li el nom i torna-ho a provar.</translation>
+        </message>
+        <message>
+            <source>%1 could not be connected. Try again in a moment.</source>
+            <translation>No s'ha pogut connectar %1. Torna-ho a provar d'aquí a un moment.</translation>
+        </message>
+        <message>
+            <source>%1 could not be disconnected. Try again in a moment.</source>
+            <translation>No s'ha pogut desconnectar %1. Torna-ho a provar d'aquí a un moment.</translation>
+        </message>
     </context>
     <context>
         <name>EmptyState</name>
@@ -1868,6 +1900,34 @@
         <message>
             <source>The computer's name and the shared folder, such as %1</source>
             <translation>El nom de l'ordinador i la carpeta compartida, per exemple %1</translation>
+        </message>
+        <message>
+            <source>Enter network password</source>
+            <translation>Introdueix la contrasenya de xarxa</translation>
+        </message>
+        <message>
+            <source>Type the user name and password for %1.</source>
+            <translation>Escriu el nom d'usuari i la contrasenya de %1.</translation>
+        </message>
+        <message>
+            <source>Connecting to %1…</source>
+            <translation>S'està connectant a %1…</translation>
+        </message>
+        <message>
+            <source>User name</source>
+            <translation>Nom d'usuari</translation>
+        </message>
+        <message>
+            <source>Password</source>
+            <translation>Contrasenya</translation>
+        </message>
+        <message>
+            <source>Kept on this PC so the drive connects by itself after a restart.</source>
+            <translation>Es desa en aquest ordinador perquè la unitat es connecti sola després de reiniciar.</translation>
+        </message>
+        <message>
+            <source>Connect</source>
+            <translation>Connecta</translation>
         </message>
     </context>
     <context>

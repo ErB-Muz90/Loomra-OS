@@ -301,6 +301,38 @@
             <source>This disc image could not be opened. It may be damaged, or not a kind of disc image Wild OS can read.</source>
             <translation>Не вдалося відкрити цей образ диска. Можливо, він пошкоджений або Wild OS не вміє читати такий тип образу.</translation>
         </message>
+        <message>
+            <source>The user name or password is not right. Check them and try again.</source>
+            <translation>Ім'я користувача або пароль неправильні. Перевірте їх і повторіть спробу.</translation>
+        </message>
+        <message>
+            <source>%1 can't be found or isn't answering. Check that it is switched on and on the same network as this PC.</source>
+            <translation>Не вдається знайти %1, або пристрій не відповідає. Переконайтеся, що він увімкнений і в тій самій мережі, що й цей комп'ютер.</translation>
+        </message>
+        <message>
+            <source>%1 has no shared folder called %2. Check the name and try again.</source>
+            <translation>На %1 немає спільної папки з назвою %2. Перевірте назву й повторіть спробу.</translation>
+        </message>
+        <message>
+            <source>%1 only shares files over SMB1, an old way that is no longer safe, so Wild OS doesn't use it. Turn on SMB2 or SMB3 in its settings, then try again.</source>
+            <translation>%1 надає доступ до файлів лише через SMB1, застарілий і вже небезпечний спосіб, тому Wild OS його не використовує. Увімкніть SMB2 або SMB3 у налаштуваннях пристрою й повторіть спробу.</translation>
+        </message>
+        <message>
+            <source>This PC can't connect network drives right now. Restart it and try again.</source>
+            <translation>Цей комп'ютер зараз не може підключати мережеві диски. Перезапустіть його й повторіть спробу.</translation>
+        </message>
+        <message>
+            <source>A folder called "%1" is already in your Network folder. Move or rename it, then try again.</source>
+            <translation>У папці Network уже є папка з назвою «%1». Перемістіть або перейменуйте її й повторіть спробу.</translation>
+        </message>
+        <message>
+            <source>%1 could not be connected. Try again in a moment.</source>
+            <translation>Не вдалося підключити %1. Повторіть спробу трохи згодом.</translation>
+        </message>
+        <message>
+            <source>%1 could not be disconnected. Try again in a moment.</source>
+            <translation>Не вдалося відключити %1. Повторіть спробу трохи згодом.</translation>
+        </message>
     </context>
     <context>
         <name>EmptyState</name>
@@ -1873,6 +1905,34 @@
         <message>
             <source>The computer's name and the shared folder, such as %1</source>
             <translation>Ім'я комп'ютера та спільна папка, наприклад %1</translation>
+        </message>
+        <message>
+            <source>Enter network password</source>
+            <translation>Введіть мережевий пароль</translation>
+        </message>
+        <message>
+            <source>Type the user name and password for %1.</source>
+            <translation>Введіть ім'я користувача й пароль для %1.</translation>
+        </message>
+        <message>
+            <source>Connecting to %1…</source>
+            <translation>Підключення до %1…</translation>
+        </message>
+        <message>
+            <source>User name</source>
+            <translation>Ім'я користувача</translation>
+        </message>
+        <message>
+            <source>Password</source>
+            <translation>Пароль</translation>
+        </message>
+        <message>
+            <source>Kept on this PC so the drive connects by itself after a restart.</source>
+            <translation>Зберігається на цьому комп'ютері, щоб диск сам підключався після перезапуску.</translation>
+        </message>
+        <message>
+            <source>Connect</source>
+            <translation>Підключити</translation>
         </message>
     </context>
     <context>

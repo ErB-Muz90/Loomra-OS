@@ -301,6 +301,38 @@
             <source>This disc image could not be opened. It may be damaged, or not a kind of disc image Wild OS can read.</source>
             <translation>Levykuvaa ei voitu avata. Se voi olla vioittunut tai levykuvatyyppiä, jota Wild OS ei osaa lukea.</translation>
         </message>
+        <message>
+            <source>The user name or password is not right. Check them and try again.</source>
+            <translation>Käyttäjänimi tai salasana on väärä. Tarkista ne ja yritä uudelleen.</translation>
+        </message>
+        <message>
+            <source>%1 can't be found or isn't answering. Check that it is switched on and on the same network as this PC.</source>
+            <translation>Laitetta %1 ei löydy tai se ei vastaa. Tarkista, että se on päällä ja samassa verkossa kuin tämä tietokone.</translation>
+        </message>
+        <message>
+            <source>%1 has no shared folder called %2. Check the name and try again.</source>
+            <translation>Laitteessa %1 ei ole jaettua kansiota nimeltä %2. Tarkista nimi ja yritä uudelleen.</translation>
+        </message>
+        <message>
+            <source>%1 only shares files over SMB1, an old way that is no longer safe, so Wild OS doesn't use it. Turn on SMB2 or SMB3 in its settings, then try again.</source>
+            <translation>%1 jakaa tiedostoja vain SMB1:n kautta, joka on vanha eikä enää turvallinen tapa, joten Wild OS ei käytä sitä. Ota SMB2 tai SMB3 käyttöön laitteen asetuksista ja yritä uudelleen.</translation>
+        </message>
+        <message>
+            <source>This PC can't connect network drives right now. Restart it and try again.</source>
+            <translation>Tämä tietokone ei voi yhdistää verkkoasemia juuri nyt. Käynnistä se uudelleen ja yritä uudelleen.</translation>
+        </message>
+        <message>
+            <source>A folder called "%1" is already in your Network folder. Move or rename it, then try again.</source>
+            <translation>Network-kansiossasi on jo kansio nimeltä "%1". Siirrä se tai nimeä se uudelleen ja yritä uudelleen.</translation>
+        </message>
+        <message>
+            <source>%1 could not be connected. Try again in a moment.</source>
+            <translation>Kohdetta %1 ei voitu yhdistää. Yritä hetken kuluttua uudelleen.</translation>
+        </message>
+        <message>
+            <source>%1 could not be disconnected. Try again in a moment.</source>
+            <translation>Kohteen %1 yhteyttä ei voitu katkaista. Yritä hetken kuluttua uudelleen.</translation>
+        </message>
     </context>
     <context>
         <name>EmptyState</name>
@@ -1868,6 +1900,34 @@
         <message>
             <source>The computer's name and the shared folder, such as %1</source>
             <translation>Tietokoneen nimi ja jaettu kansio, esimerkiksi %1</translation>
+        </message>
+        <message>
+            <source>Enter network password</source>
+            <translation>Anna verkon salasana</translation>
+        </message>
+        <message>
+            <source>Type the user name and password for %1.</source>
+            <translation>Kirjoita käyttäjänimi ja salasana kohteelle %1.</translation>
+        </message>
+        <message>
+            <source>Connecting to %1…</source>
+            <translation>Yhdistetään kohteeseen %1…</translation>
+        </message>
+        <message>
+            <source>User name</source>
+            <translation>Käyttäjänimi</translation>
+        </message>
+        <message>
+            <source>Password</source>
+            <translation>Salasana</translation>
+        </message>
+        <message>
+            <source>Kept on this PC so the drive connects by itself after a restart.</source>
+            <translation>Säilytetään tällä tietokoneella, jotta asema yhdistyy itsestään uudelleenkäynnistyksen jälkeen.</translation>
+        </message>
+        <message>
+            <source>Connect</source>
+            <translation>Yhdistä</translation>
         </message>
     </context>
     <context>

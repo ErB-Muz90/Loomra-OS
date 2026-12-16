@@ -301,6 +301,38 @@
             <source>This disc image could not be opened. It may be damaged, or not a kind of disc image Wild OS can read.</source>
             <translation>Seda plaadikujutist ei saanud avada. See võib olla kahjustatud või pole selline plaadikujutis, mida Wild OS lugeda oskab.</translation>
         </message>
+        <message>
+            <source>The user name or password is not right. Check them and try again.</source>
+            <translation>Kasutajanimi või parool pole õige. Kontrollige neid ja proovige uuesti.</translation>
+        </message>
+        <message>
+            <source>%1 can't be found or isn't answering. Check that it is switched on and on the same network as this PC.</source>
+            <translation>Seadet %1 ei leita või see ei vasta. Kontrollige, kas see on sisse lülitatud ja selle arvutiga samas võrgus.</translation>
+        </message>
+        <message>
+            <source>%1 has no shared folder called %2. Check the name and try again.</source>
+            <translation>Seadmes %1 pole ühiskausta nimega %2. Kontrollige nime ja proovige uuesti.</translation>
+        </message>
+        <message>
+            <source>%1 only shares files over SMB1, an old way that is no longer safe, so Wild OS doesn't use it. Turn on SMB2 or SMB3 in its settings, then try again.</source>
+            <translation>%1 jagab faile ainult SMB1 kaudu, mis on vana ega ole enam turvaline, seega Wild OS seda ei kasuta. Lülitage seadme sätetes sisse SMB2 või SMB3 ja proovige uuesti.</translation>
+        </message>
+        <message>
+            <source>This PC can't connect network drives right now. Restart it and try again.</source>
+            <translation>See arvuti ei saa praegu võrgudraive ühendada. Taaskäivitage see ja proovige uuesti.</translation>
+        </message>
+        <message>
+            <source>A folder called "%1" is already in your Network folder. Move or rename it, then try again.</source>
+            <translation>Teie kaustas Network on juba kaust nimega „%1“. Teisaldage see või nimetage ümber ja proovige uuesti.</translation>
+        </message>
+        <message>
+            <source>%1 could not be connected. Try again in a moment.</source>
+            <translation>%1 ühendamine ebaõnnestus. Proovige hetke pärast uuesti.</translation>
+        </message>
+        <message>
+            <source>%1 could not be disconnected. Try again in a moment.</source>
+            <translation>%1 lahtiühendamine ebaõnnestus. Proovige hetke pärast uuesti.</translation>
+        </message>
     </context>
     <context>
         <name>EmptyState</name>
@@ -1868,6 +1900,34 @@
         <message>
             <source>The computer's name and the shared folder, such as %1</source>
             <translation>Arvuti nimi ja ühiskaust, näiteks %1</translation>
+        </message>
+        <message>
+            <source>Enter network password</source>
+            <translation>Sisestage võrguparool</translation>
+        </message>
+        <message>
+            <source>Type the user name and password for %1.</source>
+            <translation>Tippige %1 kasutajanimi ja parool.</translation>
+        </message>
+        <message>
+            <source>Connecting to %1…</source>
+            <translation>Ühendamine: %1…</translation>
+        </message>
+        <message>
+            <source>User name</source>
+            <translation>Kasutajanimi</translation>
+        </message>
+        <message>
+            <source>Password</source>
+            <translation>Parool</translation>
+        </message>
+        <message>
+            <source>Kept on this PC so the drive connects by itself after a restart.</source>
+            <translation>Hoitakse selles arvutis, et draiv pärast taaskäivitust ise ühenduks.</translation>
+        </message>
+        <message>
+            <source>Connect</source>
+            <translation>Ühenda</translation>
         </message>
     </context>
     <context>

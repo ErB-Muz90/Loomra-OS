@@ -89,6 +89,12 @@ endif()
 install(TARGETS wildos-files wildos-safebox RUNTIME DESTINATION ${CMAKE_INSTALL_BINDIR})
 install(PROGRAMS data/remove-details data/files-drop-dev-tools DESTINATION ${CMAKE_INSTALL_PREFIX}/libexec/wildos)
 install(FILES data/wildos-files-dev-tools.service data/wildos-files-dev-tools.timer DESTINATION lib/systemd/system)
+# Mapped network drives as real folders: the helper Files runs through
+# pkexec, and the service NetworkManager starts to bring them back.
+install(PROGRAMS data/network-drive DESTINATION ${CMAKE_INSTALL_PREFIX}/libexec/wildos)
+install(FILES data/org.wildos.files.network-drive.policy DESTINATION ${CMAKE_INSTALL_DATADIR}/polkit-1/actions)
+install(FILES data/wildos-network-drives.service DESTINATION lib/systemd/system)
+install(PROGRAMS data/network-drives-dispatcher DESTINATION lib/NetworkManager/dispatcher.d RENAME 90-wildos-network-drives)
 # Advanced protection's rows for these two appear when their hooks exist;
 # Files itself reads the switches (src/protection.cpp).
 install(PROGRAMS data/advanced-protection/scrub_files data/advanced-protection/safebox DESTINATION lib/wildos/advanced-protection.d)

@@ -301,6 +301,38 @@
             <source>This disc image could not be opened. It may be damaged, or not a kind of disc image Wild OS can read.</source>
             <translation>Bu disk görüntüsü açılamadı. Hasarlı olabilir ya da Wild OS'un okuyabildiği bir disk görüntüsü türü olmayabilir.</translation>
         </message>
+        <message>
+            <source>The user name or password is not right. Check them and try again.</source>
+            <translation>Kullanıcı adı veya parola doğru değil. Kontrol edip yeniden deneyin.</translation>
+        </message>
+        <message>
+            <source>%1 can't be found or isn't answering. Check that it is switched on and on the same network as this PC.</source>
+            <translation>%1 bulunamıyor ya da yanıt vermiyor. Açık olduğundan ve bu bilgisayarla aynı ağda bulunduğundan emin olun.</translation>
+        </message>
+        <message>
+            <source>%1 has no shared folder called %2. Check the name and try again.</source>
+            <translation>%1 üzerinde %2 adlı paylaşılan klasör yok. Adı kontrol edip yeniden deneyin.</translation>
+        </message>
+        <message>
+            <source>%1 only shares files over SMB1, an old way that is no longer safe, so Wild OS doesn't use it. Turn on SMB2 or SMB3 in its settings, then try again.</source>
+            <translation>%1 dosyaları yalnızca SMB1 üzerinden paylaşıyor. Bu eski yöntem artık güvenli olmadığından Wild OS onu kullanmaz. Cihazın ayarlarında SMB2 veya SMB3'ü açıp yeniden deneyin.</translation>
+        </message>
+        <message>
+            <source>This PC can't connect network drives right now. Restart it and try again.</source>
+            <translation>Bu bilgisayar şu anda ağ sürücülerine bağlanamıyor. Yeniden başlatıp tekrar deneyin.</translation>
+        </message>
+        <message>
+            <source>A folder called "%1" is already in your Network folder. Move or rename it, then try again.</source>
+            <translation>Network klasörünüzde zaten "%1" adlı bir klasör var. Taşıyın veya yeniden adlandırın, ardından yeniden deneyin.</translation>
+        </message>
+        <message>
+            <source>%1 could not be connected. Try again in a moment.</source>
+            <translation>%1 bağlanamadı. Biraz sonra yeniden deneyin.</translation>
+        </message>
+        <message>
+            <source>%1 could not be disconnected. Try again in a moment.</source>
+            <translation>%1 bağlantısı kesilemedi. Biraz sonra yeniden deneyin.</translation>
+        </message>
     </context>
     <context>
         <name>EmptyState</name>
@@ -1863,6 +1895,34 @@
         <message>
             <source>The computer's name and the shared folder, such as %1</source>
             <translation>Bilgisayarın adı ve paylaşılan klasör, örneğin %1</translation>
+        </message>
+        <message>
+            <source>Enter network password</source>
+            <translation>Ağ parolasını girin</translation>
+        </message>
+        <message>
+            <source>Type the user name and password for %1.</source>
+            <translation>%1 için kullanıcı adını ve parolayı yazın.</translation>
+        </message>
+        <message>
+            <source>Connecting to %1…</source>
+            <translation>%1 ile bağlantı kuruluyor…</translation>
+        </message>
+        <message>
+            <source>User name</source>
+            <translation>Kullanıcı adı</translation>
+        </message>
+        <message>
+            <source>Password</source>
+            <translation>Parola</translation>
+        </message>
+        <message>
+            <source>Kept on this PC so the drive connects by itself after a restart.</source>
+            <translation>Sürücünün yeniden başlatmadan sonra kendiliğinden bağlanması için bu bilgisayarda saklanır.</translation>
+        </message>
+        <message>
+            <source>Connect</source>
+            <translation>Bağlan</translation>
         </message>
     </context>
     <context>

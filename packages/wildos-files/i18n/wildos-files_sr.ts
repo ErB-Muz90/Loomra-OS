@@ -301,6 +301,38 @@
             <source>This disc image could not be opened. It may be damaged, or not a kind of disc image Wild OS can read.</source>
             <translation>Ова слика диска није могла да се отвори. Можда је оштећена или није врста слике диска коју Wild OS може да чита.</translation>
         </message>
+        <message>
+            <source>The user name or password is not right. Check them and try again.</source>
+            <translation>Корисничко име или лозинка нису тачни. Проверите их и покушајте поново.</translation>
+        </message>
+        <message>
+            <source>%1 can't be found or isn't answering. Check that it is switched on and on the same network as this PC.</source>
+            <translation>Уређај %1 није пронађен или се не одазива. Проверите да ли је укључен и на истој мрежи као овај рачунар.</translation>
+        </message>
+        <message>
+            <source>%1 has no shared folder called %2. Check the name and try again.</source>
+            <translation>Уређај %1 нема дељену фасциклу под именом %2. Проверите име и покушајте поново.</translation>
+        </message>
+        <message>
+            <source>%1 only shares files over SMB1, an old way that is no longer safe, so Wild OS doesn't use it. Turn on SMB2 or SMB3 in its settings, then try again.</source>
+            <translation>Уређај %1 дели датотеке само преко SMB1, старог начина који више није безбедан, па га Wild OS не користи. Укључите SMB2 или SMB3 у његовим подешавањима, па покушајте поново.</translation>
+        </message>
+        <message>
+            <source>This PC can't connect network drives right now. Restart it and try again.</source>
+            <translation>Овај рачунар тренутно не може да повеже мрежне диск јединице. Поново га покрените и покушајте опет.</translation>
+        </message>
+        <message>
+            <source>A folder called "%1" is already in your Network folder. Move or rename it, then try again.</source>
+            <translation>У фасцикли Network већ постоји фасцикла под именом „%1“. Преместите је или јој промените име, па покушајте поново.</translation>
+        </message>
+        <message>
+            <source>%1 could not be connected. Try again in a moment.</source>
+            <translation>Повезивање са %1 није успело. Покушајте поново за тренутак.</translation>
+        </message>
+        <message>
+            <source>%1 could not be disconnected. Try again in a moment.</source>
+            <translation>Прекидање везе са %1 није успело. Покушајте поново за тренутак.</translation>
+        </message>
     </context>
     <context>
         <name>EmptyState</name>
@@ -1873,6 +1905,34 @@
         <message>
             <source>The computer's name and the shared folder, such as %1</source>
             <translation>Име рачунара и дељена фасцикла, на пример %1</translation>
+        </message>
+        <message>
+            <source>Enter network password</source>
+            <translation>Унесите мрежну лозинку</translation>
+        </message>
+        <message>
+            <source>Type the user name and password for %1.</source>
+            <translation>Унесите корисничко име и лозинку за %1.</translation>
+        </message>
+        <message>
+            <source>Connecting to %1…</source>
+            <translation>Повезивање са %1…</translation>
+        </message>
+        <message>
+            <source>User name</source>
+            <translation>Корисничко име</translation>
+        </message>
+        <message>
+            <source>Password</source>
+            <translation>Лозинка</translation>
+        </message>
+        <message>
+            <source>Kept on this PC so the drive connects by itself after a restart.</source>
+            <translation>Чува се на овом рачунару да би се диск јединица после поновног покретања сама повезала.</translation>
+        </message>
+        <message>
+            <source>Connect</source>
+            <translation>Повежи</translation>
         </message>
     </context>
     <context>

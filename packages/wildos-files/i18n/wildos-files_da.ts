@@ -301,6 +301,38 @@
             <source>This disc image could not be opened. It may be damaged, or not a kind of disc image Wild OS can read.</source>
             <translation>Diskbilledet kunne ikke åbnes. Det kan være beskadiget eller ikke en type diskbillede, Wild OS kan læse.</translation>
         </message>
+        <message>
+            <source>The user name or password is not right. Check them and try again.</source>
+            <translation>Brugernavnet eller adgangskoden er forkert. Kontrollér dem, og prøv igen.</translation>
+        </message>
+        <message>
+            <source>%1 can't be found or isn't answering. Check that it is switched on and on the same network as this PC.</source>
+            <translation>%1 kan ikke findes eller svarer ikke. Kontrollér, at den er tændt og på samme netværk som denne pc.</translation>
+        </message>
+        <message>
+            <source>%1 has no shared folder called %2. Check the name and try again.</source>
+            <translation>%1 har ingen delt mappe med navnet %2. Kontrollér navnet, og prøv igen.</translation>
+        </message>
+        <message>
+            <source>%1 only shares files over SMB1, an old way that is no longer safe, so Wild OS doesn't use it. Turn on SMB2 or SMB3 in its settings, then try again.</source>
+            <translation>%1 deler kun filer via SMB1, en gammel metode, der ikke længere er sikker, så Wild OS bruger den ikke. Slå SMB2 eller SMB3 til i dens indstillinger, og prøv igen.</translation>
+        </message>
+        <message>
+            <source>This PC can't connect network drives right now. Restart it and try again.</source>
+            <translation>Denne pc kan ikke tilslutte netværksdrev lige nu. Genstart den, og prøv igen.</translation>
+        </message>
+        <message>
+            <source>A folder called "%1" is already in your Network folder. Move or rename it, then try again.</source>
+            <translation>Der findes allerede en mappe med navnet "%1" i din Network-mappe. Flyt eller omdøb den, og prøv igen.</translation>
+        </message>
+        <message>
+            <source>%1 could not be connected. Try again in a moment.</source>
+            <translation>%1 kunne ikke tilsluttes. Prøv igen om et øjeblik.</translation>
+        </message>
+        <message>
+            <source>%1 could not be disconnected. Try again in a moment.</source>
+            <translation>%1 kunne ikke afbrydes. Prøv igen om et øjeblik.</translation>
+        </message>
     </context>
     <context>
         <name>EmptyState</name>
@@ -1868,6 +1900,34 @@
         <message>
             <source>The computer's name and the shared folder, such as %1</source>
             <translation>Computerens navn og den delte mappe, for eksempel %1</translation>
+        </message>
+        <message>
+            <source>Enter network password</source>
+            <translation>Angiv netværksadgangskode</translation>
+        </message>
+        <message>
+            <source>Type the user name and password for %1.</source>
+            <translation>Skriv brugernavnet og adgangskoden til %1.</translation>
+        </message>
+        <message>
+            <source>Connecting to %1…</source>
+            <translation>Opretter forbindelse til %1…</translation>
+        </message>
+        <message>
+            <source>User name</source>
+            <translation>Brugernavn</translation>
+        </message>
+        <message>
+            <source>Password</source>
+            <translation>Adgangskode</translation>
+        </message>
+        <message>
+            <source>Kept on this PC so the drive connects by itself after a restart.</source>
+            <translation>Gemmes på denne pc, så drevet selv opretter forbindelse efter en genstart.</translation>
+        </message>
+        <message>
+            <source>Connect</source>
+            <translation>Tilslut</translation>
         </message>
     </context>
     <context>

@@ -1,0 +1,775 @@
+#!/usr/bin/python3
+# Network drives as real folders, for Files' "Map network drive".
+#
+# A mapped share is mounted with the kernel's SMB client at
+# ~/Network/<share> (<server>), owned by the person who mapped it, so every
+# program sees an ordinary folder, as every program sees a mapped drive
+# letter on Windows.
+#
+#   connect      mount a share and remember it (pkexec, request on stdin)
+#   disconnect   unmount it and forget it, password included (pkexec)
+#   reconnect    mount every remembered share that is not mounted (root, run
+#                by wildos-network-drives.service when a network connects)
+#
+# Request, JSON on stdin: {"server": "nas", "share": "Media/Films",
+# "username": "alex", "password": "...", "domain": "", "remember": true}.
+# Without a user name connect uses the details remembered for the share
+# ("use": "kept", the default, which fails with 10 when there are none) or
+# connects as a guest ("use": "guest"). A password is kept for start-up only
+# with "remember". Answer, JSON on stdout, also when a folder is in the way:
+# {"folder": "/home/alex/Network/Films (nas)"}.
+#
+# Exit codes: 0 done, 2 not a valid request, 3 not allowed, 10 needs a user
+# name and password (or they were wrong), 11 server not found or not
+# answering, 12 no such shared folder, 13 the server only speaks SMB1,
+# 14 network drives cannot work on this PC, 15 a folder is in the way,
+# 16 anything else.
+#
+# Only these mounts are possible through it: the SMB client, at a folder in
+# the asking person's own home, owned by them, with options chosen here.
+# Passwords never go on a command line: they live in a root-only file that
+# mount.cifs reads.
+#
+# Each drive's folder is chosen once, when it is first mapped, and kept with
+# it, so two shares with the same name get a folder each and Files and the
+# start-up service always agree on where a drive is.
+
+import ctypes
+import errno
+import fcntl
+import hashlib
+import ipaddress
+import json
+import os
+import pwd
+import random
+import re
+import shutil
+import socket
+import struct
+import subprocess
+import sys
+import threading
+
+STORE = "/var/lib/wildos/network-drives"
+# Where the first builds of this helper kept them; moved on first run.
+OLD_STORE = "/etc/wildos/network-drives"
+# Not /run/lock, which anyone can write to: a file left there by someone
+# else would stop every drive from connecting.
+LOCK = "/run/wildos-network-drives.lock"
+MOUNT_CIFS = "/usr/sbin/mount.cifs"
+FOLDER = "Network"
+
+OK, BAD, NOT_ALLOWED, PASSWORD, NO_SERVER, NO_SHARE, SMB1, UNAVAILABLE, IN_THE_WAY, OTHER = (
+    0, 2, 3, 10, 11, 12, 13, 14, 15, 16)
+
+
+class Failure(Exception):
+    def __init__(self, code, why="", folder=None):
+        super().__init__(why)
+        self.code = code
+        self.folder = folder
+
+
+HOST_LABEL = re.compile(r"[A-Za-z0-9_](?:[A-Za-z0-9_-]{0,61}[A-Za-z0-9_])?")
+# What Windows refuses in a share name, plus what would break mount options.
+SHARE_BAD = re.compile(r'[\x00-\x1f\x7f\\/:*?"<>|,=;+\[\]]')
+FOLDER_BAD = re.compile(r'[\x00-\x1f\x7f\\/:*?"<>|,]')
+
+
+def check_server(server):
+    if not isinstance(server, str) or not server or len(server) > 253:
+        raise Failure(BAD, "server")
+    try:
+        address = ipaddress.ip_address(server)
+    except ValueError:
+        address = None
+    if address is not None:
+        if address.version != 4:
+            raise Failure(BAD, "IPv6 addresses go through Files itself")
+        return str(address)
+    # 10.1, 0x0a.0.0.1 or 010.0.0.1 reach an address too (the resolver reads
+    # them as inet_aton does), so they are written the usual way: one
+    # address, one drive and one folder name, as Files writes it.
+    if re.fullmatch(r"(?:0[xX][0-9a-fA-F]*|[0-9]+)(?:\.(?:0[xX][0-9a-fA-F]*|[0-9]+))*\.?", server):
+        try:
+            return socket.inet_ntoa(socket.inet_aton(server.rstrip(".")))
+        except OSError:
+            raise Failure(BAD, "server")
+    labels = server.rstrip(".").split(".")
+    if not all(HOST_LABEL.fullmatch(label) for label in labels):
+        raise Failure(BAD, "server")
+    return server.rstrip(".").lower()
+
+
+def check_share(share):
+    if not isinstance(share, str):
+        raise Failure(BAD, "share")
+    parts = [p for p in share.strip("/").split("/")]
+    if not parts or len(share) > 400:
+        raise Failure(BAD, "share")
+    for i, part in enumerate(parts):
+        bad = SHARE_BAD if i == 0 else FOLDER_BAD
+        if not part or part in (".", "..") or part != part.strip() or len(part) > 255 or bad.search(part):
+            raise Failure(BAD, "share")
+    if len(parts[0]) > 80:
+        raise Failure(BAD, "share")
+    return "/".join(parts)
+
+
+def check_credential(value, what, limit):
+    if value is None:
+        return ""
+    if not isinstance(value, str) or len(value) > limit or re.search(r"[\x00\r\n]", value):
+        raise Failure(BAD, what)
+    return value
+
+
+def check_name(value, what):
+    # mount.cifs refuses these in a user name or domain.
+    value = check_credential(value, what, 256)
+    if re.search(r"[,=]", value):
+        raise Failure(BAD, what)
+    return value
+
+
+# Share names and folders on a share are not case sensitive, so \\nas\Media
+# and \\nas\media are one drive, kept under the folder first given to it.
+def drive_id(server, share):
+    return hashlib.sha256(("%s/%s" % (server, share.lower())).encode()).hexdigest()[:24]
+
+
+def unc(server, share):
+    return "//%s/%s" % (server, share)
+
+
+def same_source(source, server, share):
+    """Whether a mount's source in mountinfo is this share."""
+    return source.replace("\\", "/").rstrip("/").lower() == unc(server, share).lower()
+
+
+def folder_names(server, share):
+    """The folder a share is given, then the ones tried when another drive
+    already has it: Films (nas), Films (nas) 2, Films (nas) 3..."""
+    name = "%s (%s)" % (share.split("/")[-1], server)
+    if len(name.encode()) > 250 or name.startswith("."):
+        raise Failure(BAD, "name")
+    yield name
+    for n in range(2, 100):
+        yield "%s %d" % (name, n)
+
+
+def choose_folder(network, server, share, taken, mounts):
+    """A folder in network for a share mapped for the first time: the first
+    of its names that no other drive keeps and nothing else is mounted on."""
+    for name in folder_names(server, share):
+        folder = os.path.join(network, name)
+        if folder in taken:
+            continue
+        if folder in mounts and not same_source(mounts[folder], server, share):
+            continue
+        return folder
+    raise Failure(IN_THE_WAY, "no free folder name")
+
+
+def valid_folder(network, folder):
+    """Whether a kept folder is one this helper could have chosen."""
+    if not isinstance(folder, str) or os.path.dirname(folder) != network:
+        return False
+    name = os.path.basename(folder)
+    return bool(name) and name not in (".", "..") and not name.startswith(".") \
+        and not FOLDER_BAD.search(name) and len(name.encode()) <= 255
+
+
+def caller():
+    """The person asking, from pkexec."""
+    try:
+        uid = int(os.environ.get("PKEXEC_UID", ""))
+    except ValueError:
+        raise Failure(NOT_ALLOWED, "not run through pkexec")
+    if uid < 1000:
+        raise Failure(NOT_ALLOWED, "system account")
+    try:
+        return pwd.getpwuid(uid)
+    except KeyError:
+        raise Failure(NOT_ALLOWED, "no such user")
+
+
+def unescape(field):
+    return re.sub(rb"\\([0-7]{3})", lambda m: bytes([int(m.group(1), 8)]), field).decode("utf-8", "surrogateescape")
+
+
+def smb_mounts():
+    """Mount point: source, for every SMB mount."""
+    found = {}
+    with open("/proc/self/mountinfo", "rb") as f:
+        for line in f:
+            left, _, right = line.partition(b" - ")
+            fields, tail = left.split(), right.split()
+            if len(fields) >= 5 and len(tail) >= 2 and tail[0] in (b"cifs", b"smb3"):
+                found[unescape(fields[4])] = unescape(tail[1])
+    return found
+
+
+# Every folder is opened one name at a time, never following a link, so a
+# link put in place of ~/Network or the drive's folder cannot send a mount
+# anywhere else on the system.
+def open_path(path, flags=os.O_PATH):
+    if not path.startswith("/") or os.path.normpath(path) != path:
+        raise Failure(IN_THE_WAY, "not a plain path")
+    fd = os.open("/", os.O_PATH | os.O_DIRECTORY)
+    try:
+        for part in [p for p in path.split("/") if p]:
+            nxt = os.open(part, os.O_PATH | os.O_DIRECTORY | os.O_NOFOLLOW, dir_fd=fd)
+            os.close(fd)
+            fd = nxt
+    except OSError:
+        os.close(fd)
+        raise Failure(IN_THE_WAY, "not a folder: " + path)
+    return fd
+
+
+def home_of(user):
+    home = os.path.realpath(user.pw_dir)
+    # Everything above the home belongs to root, and the home to its owner.
+    parts = [p for p in home.split("/") if p]
+    for i in range(len(parts)):
+        st = os.lstat("/" + "/".join(parts[:i]))
+        if st.st_uid != 0 or st.st_mode & 0o022:
+            raise Failure(NOT_ALLOWED, "home in an unusual place")
+    fd = open_path(home)
+    try:
+        st = os.fstat(fd)
+    finally:
+        os.close(fd)
+    if st.st_uid != user.pw_uid:
+        raise Failure(NOT_ALLOWED, "home not owned by its user")
+    return home
+
+
+def as_user(user, work):
+    """Runs work() in a child that is the person, not root."""
+    pid = os.fork()
+    if pid == 0:
+        try:
+            os.setgroups([])
+            os.setgid(user.pw_gid)
+            os.setuid(user.pw_uid)
+            work()
+            os._exit(0)
+        except BaseException:
+            os._exit(1)
+    _, status = os.waitpid(pid, 0)
+    return os.waitstatus_to_exitcode(status) == 0
+
+
+def make_folder(user, folder):
+    def work():
+        os.makedirs(folder, mode=0o700, exist_ok=True)
+    if not as_user(user, work):
+        raise Failure(IN_THE_WAY, "could not make " + folder, folder)
+    fd = open_path(folder)
+    st = os.fstat(fd)
+    if st.st_uid != user.pw_uid:
+        os.close(fd)
+        raise Failure(IN_THE_WAY, "folder not owned by its user", folder)
+    # Only an empty folder becomes a drive, so nothing in it is hidden.
+    try:
+        listing = os.open(".", os.O_RDONLY | os.O_DIRECTORY, dir_fd=fd)
+        try:
+            empty = not os.listdir(listing)
+        finally:
+            os.close(listing)
+    except OSError:
+        empty = False
+    if not empty:
+        os.close(fd)
+        raise Failure(IN_THE_WAY, "folder not empty: " + folder, folder)
+    # Read only while the drive is not connected, so a program saving there
+    # while the NAS is away gets an error instead of leaving files on this
+    # PC that would then keep the drive from connecting. The mount covers
+    # it with the share's own permissions.
+    try:
+        os.chmod("/proc/self/fd/%d" % fd, 0o500)
+    except OSError:
+        os.close(fd)
+        raise
+    return fd
+
+
+def store_dir(uid):
+    path = os.path.join(STORE, str(uid))
+    os.makedirs(path, mode=0o700, exist_ok=True)
+    os.chmod(STORE, 0o700)
+    os.chmod(path, 0o700)
+    return path
+
+
+def move_old_store():
+    """Passwords are data, not settings: they live in /var/lib now. The
+    package's postinst moves them on upgrade; this covers a helper run
+    before that."""
+    if not os.path.isdir(OLD_STORE) or os.path.islink(OLD_STORE) or os.path.exists(STORE):
+        return
+    os.makedirs(os.path.dirname(STORE), mode=0o755, exist_ok=True)
+    shutil.move(OLD_STORE, STORE)
+    os.chmod(STORE, 0o700)
+
+
+def load_record(path):
+    try:
+        with open(path) as f:
+            record = json.load(f)
+    except (OSError, ValueError):
+        return None
+    return record if isinstance(record, dict) else None
+
+
+def kept_folders(store, skip):
+    """The folders of every drive this person has mapped but one."""
+    taken = set()
+    for name in os.listdir(store):
+        if name.endswith(".json") and name != skip:
+            record = load_record(os.path.join(store, name))
+            if record and isinstance(record.get("folder"), str):
+                taken.add(record["folder"])
+    return taken
+
+
+def write_private(path, text):
+    tmp = path + ".new"
+    fd = os.open(tmp, os.O_WRONLY | os.O_CREAT | os.O_TRUNC | os.O_NOFOLLOW, 0o600)
+    with os.fdopen(fd, "w") as f:
+        f.write(text)
+    os.replace(tmp, path)
+
+
+def remove(path):
+    try:
+        os.unlink(path)
+    except FileNotFoundError:
+        pass
+
+
+# Names the way Windows finds them: DNS, then name.local (mDNS), then a
+# NetBIOS broadcast, which is how most NAS boxes answer to a bare name.
+def resolve(server):
+    try:
+        return str(ipaddress.IPv4Address(server))
+    except ValueError:
+        pass
+    candidates = [server]
+    if "." not in server:
+        candidates.append(server + ".local")
+    for name in candidates:
+        try:
+            infos = socket.getaddrinfo(name, 445, socket.AF_INET, socket.SOCK_STREAM)
+            if infos:
+                return infos[0][4][0]
+        except (OSError, UnicodeError):
+            pass
+    if "." not in server and len(server) <= 15:
+        address = netbios_lookup(server)
+        if address:
+            return address
+    raise Failure(NO_SERVER, "name not found")
+
+
+def netbios_lookup(name, timeout=1.5):
+    padded = name.upper().ljust(15)[:15].encode("ascii", "replace") + b"\x20"
+    encoded = bytes([32]) + b"".join(bytes([0x41 + (c >> 4), 0x41 + (c & 0x0F)]) for c in padded) + b"\x00"
+    tid = random.randrange(0x10000)
+    query = struct.pack(">HHHHHH", tid, 0x0110, 1, 0, 0, 0) + encoded + struct.pack(">HH", 0x20, 1)
+    with socket.socket(socket.AF_INET, socket.SOCK_DGRAM) as s:
+        s.setsockopt(socket.SOL_SOCKET, socket.SO_BROADCAST, 1)
+        s.settimeout(timeout)
+        try:
+            s.sendto(query, ("255.255.255.255", 137))
+            while True:
+                data, _ = s.recvfrom(1024)
+                if len(data) < 12 or struct.unpack(">H", data[:2])[0] != tid or not data[2] & 0x80:
+                    continue
+                if struct.unpack(">H", data[6:8])[0] < 1:
+                    continue
+                # Answer: the name as asked (34 bytes), type, class, TTL,
+                # length, then flags and the first address.
+                at = 12 + len(encoded) + 10
+                if len(data) >= at + 6:
+                    return socket.inet_ntoa(data[at + 2:at + 6])
+        except OSError:
+            return None
+    return None
+
+
+def smb1_only(address):
+    """Whether the server picks SMB1 when SMB2 is offered too."""
+    dialects = b"".join(b"\x02" + d + b"\x00" for d in (b"NT LM 0.12", b"SMB 2.002", b"SMB 2.???"))
+    header = b"\xffSMB" + b"\x72" + b"\x00" * 4 + b"\x18" + struct.pack("<H", 0xC853) + b"\x00" * 12 \
+        + b"\xff\xff" + struct.pack("<H", os.getpid() & 0xFFFF) + b"\x00\x00" + b"\x00\x00"
+    body = b"\x00" + struct.pack("<H", len(dialects)) + dialects
+    packet = header + body
+    try:
+        with socket.create_connection((address, 445), timeout=5) as s:
+            s.sendall(struct.pack(">I", len(packet)) + packet)
+            reply = s.recv(64)
+    except OSError:
+        return False
+    return reply[4:8] == b"\xffSMB"
+
+
+def ensure_cifs():
+    """The kernel's SMB client. security-misc stops it loading on its own
+    (an "install cifs" line that fails), to keep a little-used file system
+    out of reach; loading it here, for a share the person asked for, leaves
+    that in place for everything else."""
+    if not os.path.exists(MOUNT_CIFS):
+        raise Failure(UNAVAILABLE, "mount.cifs missing")
+    if has_cifs():
+        return
+    load_module("cifs", set())
+    if not has_cifs():
+        raise Failure(UNAVAILABLE, "cifs did not load")
+
+
+def load_module(name, seen):
+    # The block is on cifs and on cifs_md4, which it needs, so each module
+    # in the chain is loaded on its own, the ones it needs first.
+    if name in seen:
+        return
+    seen.add(name)
+    info = subprocess.run(["/usr/sbin/modinfo", "-F", "depends", name], capture_output=True, text=True)
+    for dep in [d for d in info.stdout.strip().split(",") if d]:
+        load_module(dep, seen)
+    subprocess.run(["/usr/sbin/modprobe", "--ignore-install", name], capture_output=True)
+
+
+def has_cifs():
+    try:
+        with open("/proc/filesystems") as f:
+            return any(line.split()[-1:] == ["cifs"] for line in f)
+    except OSError:
+        return False
+
+
+def mount(record, credentials, user, folder_fd):
+    """mount.cifs onto the folder already opened, through /proc/self/fd:
+    it changes into the folder before mounting on ".", so the mount lands
+    on that very folder whatever its path says by then."""
+    address = resolve(record["server"])
+    options = [
+        "uid=%d" % user.pw_uid, "gid=%d" % user.pw_gid, "forceuid", "forcegid",
+        # Programs on the share can be run, as on Windows; nosuid and nodev
+        # keep a file there from becoming anyone else or a device.
+        "file_mode=0700", "dir_mode=0700", "nosuid", "nodev",
+        # A NAS that goes away gives errors after half a minute or so
+        # instead of freezing whatever was reading from it. Shorter than 10
+        # and a NAS waking its disks could be taken for gone.
+        "soft", "echo_interval=10",
+        "ip=" + address,
+    ]
+    options.append("credentials=" + credentials if credentials else "guest")
+    source = unc(record["server"], record["share"])
+    env = {"PATH": "/usr/sbin:/usr/bin:/sbin:/bin", "LANG": "C", "LC_ALL": "C", "USER": ""}
+    try:
+        run = subprocess.run([MOUNT_CIFS, source, "/proc/self/fd/%d" % folder_fd, "-o", ",".join(options)],
+                             pass_fds=(folder_fd,), capture_output=True, text=True, env=env, timeout=60)
+    except subprocess.TimeoutExpired:
+        raise Failure(NO_SERVER, "timed out")
+    if run.returncode == 0:
+        return
+    found = re.search(r"mount error\((\d+)\)", run.stderr)
+    code = int(found.group(1)) if found else 0
+    if "filesystem not supported" in run.stderr or code == errno.ENODEV:
+        raise Failure(UNAVAILABLE, run.stderr.strip())
+    if code in (errno.EACCES, errno.EPERM, errno.ENOKEY, errno.EKEYREJECTED, errno.EKEYEXPIRED):
+        raise Failure(PASSWORD, run.stderr.strip())
+    if code in (errno.ENOENT, errno.ENXIO, errno.ENOTDIR):
+        raise Failure(NO_SHARE, run.stderr.strip())
+    if code in (errno.EHOSTDOWN, errno.EOPNOTSUPP, errno.ECONNRESET, errno.EIO, errno.EINVAL, 0) and smb1_only(address):
+        raise Failure(SMB1, run.stderr.strip())
+    if code in (errno.EHOSTUNREACH, errno.ENETUNREACH, errno.ECONNREFUSED, errno.ETIMEDOUT, errno.EHOSTDOWN):
+        raise Failure(NO_SERVER, run.stderr.strip())
+    raise Failure(OTHER, run.stderr.strip())
+
+
+def credentials_text(username, password, domain):
+    if "\\" in username and not domain:
+        domain, username = username.split("\\", 1)
+    lines = ["username=" + username, "password=" + password]
+    if domain:
+        lines.append("domain=" + domain)
+    return "\n".join(lines) + "\n"
+
+
+def connect(request):
+    user = caller()
+    server = check_server(request.get("server"))
+    share = check_share(request.get("share"))
+    username = check_name(request.get("username"), "username")
+    password = check_credential(request.get("password"), "password", 256)
+    domain = check_name(request.get("domain"), "domain")
+    if username.count("\\") > 1:
+        raise Failure(BAD, "username")
+    use = request.get("use", "kept")
+    if use not in ("kept", "guest"):
+        raise Failure(BAD, "use")
+    remember = request.get("remember") is True
+
+    home = home_of(user)
+    network = os.path.join(home, FOLDER)
+    ident = drive_id(server, share)
+    store = store_dir(user.pw_uid)
+    record_path = os.path.join(store, ident + ".json")
+    cred_path = os.path.join(store, ident + ".cred")
+    mounts = smb_mounts()
+
+    old = load_record(record_path)
+    if old and valid_folder(network, old.get("folder")):
+        folder = old["folder"]
+    else:
+        old = None
+        folder = choose_folder(network, server, share, kept_folders(store, ident + ".json"), mounts)
+    record = {"server": server, "share": share, "folder": folder}
+
+    if folder in mounts:
+        if not same_source(mounts[folder], server, share):
+            raise Failure(IN_THE_WAY, "another share is mounted there", folder)
+        if not old:
+            record["guest"] = not os.path.exists(cred_path)
+            write_private(record_path, json.dumps(record))
+        print(json.dumps({"folder": folder}))
+        return OK
+
+    ensure_cifs()
+    # New details are tried from a file of their own and kept only once
+    # they work, and only when the person gave them for this drive.
+    trial = None
+    if username:
+        trial = cred_path + ".trial"
+        write_private(trial, credentials_text(username, password, domain))
+        credentials = trial
+    elif use == "guest":
+        credentials = None
+    elif os.path.exists(cred_path):
+        credentials = cred_path
+    elif old and old.get("guest"):
+        credentials = None
+    else:
+        raise Failure(PASSWORD, "no details kept")
+
+    fd = make_folder(user, folder)
+    try:
+        mount(record, credentials, user, fd)
+    except Failure:
+        if trial:
+            remove(trial)
+        # A drive already mapped keeps its folder, read only, for when it
+        # connects again.
+        if not old:
+            tidy_folder(user, home, folder)
+        raise
+    finally:
+        os.close(fd)
+    if trial and remember:
+        os.replace(trial, cred_path)
+    elif trial:
+        remove(trial)
+    elif credentials is None:
+        remove(cred_path)
+    record["guest"] = credentials is None
+    write_private(record_path, json.dumps(record))
+    print(json.dumps({"folder": folder}))
+    return OK
+
+
+def tidy_folder(user, home, folder):
+    """Removes the drive's folder, and ~/Network once it is empty."""
+    def work():
+        for path in (folder, os.path.dirname(folder)):
+            try:
+                os.rmdir(path)
+            except OSError:
+                return
+    if os.path.dirname(os.path.dirname(folder)) == home:
+        as_user(user, work)
+
+
+def unmount(folder):
+    parent = open_path(os.path.dirname(folder))
+    name = os.path.basename(folder).encode()
+    libc = ctypes.CDLL(None, use_errno=True)
+    UMOUNT_NOFOLLOW, MNT_DETACH = 8, 2
+    here = os.open(".", os.O_PATH | os.O_DIRECTORY)
+    try:
+        os.fchdir(parent)
+        # Files still open on it are let go of as on Windows, where
+        # disconnecting a drive always disconnects it.
+        if libc.umount2(name, UMOUNT_NOFOLLOW) != 0 and ctypes.get_errno() == errno.EBUSY:
+            libc.umount2(name, UMOUNT_NOFOLLOW | MNT_DETACH)
+    finally:
+        os.fchdir(here)
+        os.close(here)
+        os.close(parent)
+
+
+def disconnect(request):
+    user = caller()
+    server = check_server(request.get("server"))
+    share = check_share(request.get("share"))
+    home = home_of(user)
+    network = os.path.join(home, FOLDER)
+    ident = drive_id(server, share)
+    store = store_dir(user.pw_uid)
+    record_path = os.path.join(store, ident + ".json")
+    record = load_record(record_path)
+    folder = record.get("folder") if record else None
+    if not valid_folder(network, folder):
+        folder = os.path.join(network, next(folder_names(server, share)))
+    # Only this share is unmounted, never another drive that has the folder.
+    mounts = smb_mounts()
+    if folder in mounts and same_source(mounts[folder], server, share):
+        unmount(folder)
+        mounts = smb_mounts()
+        if folder in mounts:
+            raise Failure(OTHER, "still mounted")
+    remove(record_path)
+    remove(os.path.join(store, ident + ".cred"))
+    if folder not in mounts:
+        tidy_folder(user, home, folder)
+    return OK
+
+
+def prepare(uid, record_path):
+    """The drive's folder, opened, when it is remembered but not mounted."""
+    record = load_record(record_path)
+    if record is None:
+        raise Failure(BAD, "unreadable")
+    user = pwd.getpwuid(uid)
+    home = home_of(user)
+    server = check_server(record.get("server"))
+    share = check_share(record.get("share"))
+    folder = record.get("folder")
+    if not valid_folder(os.path.join(home, FOLDER), folder):
+        raise Failure(BAD, "folder")
+    mounts = smb_mounts()
+    if folder in mounts:
+        if same_source(mounts[folder], server, share):
+            return None
+        raise Failure(IN_THE_WAY, "another share is mounted there", folder)
+    credentials = None
+    if not record.get("guest"):
+        credentials = record_path[:-5] + ".cred"
+        if not os.path.exists(credentials):
+            # Connected with details Files had from the wallet, which are
+            # not kept here: Files connects it when it next opens.
+            return None
+    return {"server": server, "share": share}, credentials, user, make_folder(user, folder)
+
+
+def reconnect_one(job, problems):
+    record, credentials, user, fd = job
+    try:
+        mount(record, credentials, user, fd)
+    except Failure as e:
+        problems.append("//%s/%s: %s" % (record["server"], record["share"], e))
+    finally:
+        os.close(fd)
+
+
+def reconnect():
+    if os.getuid() != 0 or "PKEXEC_UID" in os.environ:
+        raise Failure(NOT_ALLOWED, "reconnect is for the system")
+    if not os.path.isdir(STORE):
+        return OK
+    problems = []
+    jobs = []
+    for entry in sorted(os.listdir(STORE)):
+        if not entry.isdigit() or int(entry) < 1000:
+            continue
+        folder = os.path.join(STORE, entry)
+        for name in sorted(os.listdir(folder)):
+            if not name.endswith(".json"):
+                continue
+            try:
+                job = prepare(int(entry), os.path.join(folder, name))
+            except (Failure, OSError, ValueError, KeyError) as e:
+                problems.append("%s: %s" % (name, e))
+                continue
+            if job:
+                jobs.append(job)
+    if jobs:
+        try:
+            ensure_cifs()
+        except Failure as e:
+            for job in jobs:
+                os.close(job[3])
+            print(e, file=sys.stderr)
+            return e.code
+    # Each share on its own, so one NAS that is switched off does not hold
+    # up the others.
+    threads = [threading.Thread(target=reconnect_one, args=(job, problems)) for job in jobs]
+    for t in threads:
+        t.start()
+    for t in threads:
+        t.join()
+    for line in problems:
+        print(line, file=sys.stderr)
+    return OK
+
+
+def read_request():
+    data = sys.stdin.read(65536)
+    try:
+        request = json.loads(data)
+    except ValueError:
+        raise Failure(BAD, "request is not JSON")
+    if not isinstance(request, dict):
+        raise Failure(BAD, "request is not an object")
+    return request
+
+
+def answer(failure):
+    print("network-drive: %s" % failure, file=sys.stderr)
+    if failure.folder:
+        print(json.dumps({"folder": failure.folder}))
+    return failure.code
+
+
+def main(argv):
+    if os.getuid() != 0:
+        print("network-drive: run through pkexec", file=sys.stderr)
+        return NOT_ALLOWED
+    os.umask(0o077)
+    command = argv[1] if len(argv) == 2 else ""
+    if command not in ("connect", "disconnect", "reconnect"):
+        print("usage: network-drive connect | disconnect | reconnect", file=sys.stderr)
+        return BAD
+    try:
+        lock = os.open(LOCK, os.O_RDWR | os.O_CREAT | os.O_NOFOLLOW | os.O_CLOEXEC, 0o600)
+    except OSError as e:
+        print("network-drive: cannot open %s: %s" % (LOCK, e.strerror), file=sys.stderr)
+        return OTHER
+    try:
+        st = os.fstat(lock)
+        if st.st_uid != 0 or not (st.st_mode & 0o170000 == 0o100000):
+            print("network-drive: %s is not root's" % LOCK, file=sys.stderr)
+            return OTHER
+        if command == "reconnect":
+            fcntl.flock(lock, fcntl.LOCK_EX)
+            move_old_store()
+            return reconnect()
+        request = read_request()
+        fcntl.flock(lock, fcntl.LOCK_EX)
+        move_old_store()
+        return connect(request) if command == "connect" else disconnect(request)
+    except Failure as e:
+        return answer(e)
+    except OSError as e:
+        print("network-drive: %s" % e, file=sys.stderr)
+        return OTHER
+    finally:
+        os.close(lock)
+
+
+if __name__ == "__main__":
+    sys.exit(main(sys.argv))

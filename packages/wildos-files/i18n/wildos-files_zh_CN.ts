@@ -301,6 +301,38 @@
             <source>This disc image could not be opened. It may be damaged, or not a kind of disc image Wild OS can read.</source>
             <translation>无法打开此光盘映像。它可能已损坏，或者不是 Wild OS 可以读取的光盘映像类型。</translation>
         </message>
+        <message>
+            <source>The user name or password is not right. Check them and try again.</source>
+            <translation>用户名或密码不正确。请检查后重试。</translation>
+        </message>
+        <message>
+            <source>%1 can't be found or isn't answering. Check that it is switched on and on the same network as this PC.</source>
+            <translation>找不到 %1，或它没有响应。请检查它是否已开机，并与这台电脑在同一网络中。</translation>
+        </message>
+        <message>
+            <source>%1 has no shared folder called %2. Check the name and try again.</source>
+            <translation>%1 上没有名为 %2 的共享文件夹。请检查名称后重试。</translation>
+        </message>
+        <message>
+            <source>%1 only shares files over SMB1, an old way that is no longer safe, so Wild OS doesn't use it. Turn on SMB2 or SMB3 in its settings, then try again.</source>
+            <translation>%1 只通过 SMB1 共享文件。SMB1 是一种已不再安全的旧方式，因此 Wild OS 不使用它。请在其设置中开启 SMB2 或 SMB3，然后重试。</translation>
+        </message>
+        <message>
+            <source>This PC can't connect network drives right now. Restart it and try again.</source>
+            <translation>这台电脑现在无法连接网络驱动器。请重启后重试。</translation>
+        </message>
+        <message>
+            <source>A folder called "%1" is already in your Network folder. Move or rename it, then try again.</source>
+            <translation>你的 Network 文件夹中已有名为“%1”的文件夹。请移动或重命名它，然后重试。</translation>
+        </message>
+        <message>
+            <source>%1 could not be connected. Try again in a moment.</source>
+            <translation>无法连接 %1。请稍后重试。</translation>
+        </message>
+        <message>
+            <source>%1 could not be disconnected. Try again in a moment.</source>
+            <translation>无法断开 %1。请稍后重试。</translation>
+        </message>
     </context>
     <context>
         <name>EmptyState</name>
@@ -1863,6 +1895,34 @@
         <message>
             <source>The computer's name and the shared folder, such as %1</source>
             <translation>电脑名称和共享文件夹，例如 %1</translation>
+        </message>
+        <message>
+            <source>Enter network password</source>
+            <translation>输入网络密码</translation>
+        </message>
+        <message>
+            <source>Type the user name and password for %1.</source>
+            <translation>请输入 %1 的用户名和密码。</translation>
+        </message>
+        <message>
+            <source>Connecting to %1…</source>
+            <translation>正在连接到 %1…</translation>
+        </message>
+        <message>
+            <source>User name</source>
+            <translation>用户名</translation>
+        </message>
+        <message>
+            <source>Password</source>
+            <translation>密码</translation>
+        </message>
+        <message>
+            <source>Kept on this PC so the drive connects by itself after a restart.</source>
+            <translation>保存在这台电脑上，以便驱动器在重启后自动连接。</translation>
+        </message>
+        <message>
+            <source>Connect</source>
+            <translation>连接</translation>
         </message>
     </context>
     <context>

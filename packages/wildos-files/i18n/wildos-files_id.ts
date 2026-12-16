@@ -301,6 +301,38 @@
             <source>This disc image could not be opened. It may be damaged, or not a kind of disc image Wild OS can read.</source>
             <translation>Image disk ini tidak dapat dibuka. Mungkin rusak, atau bukan jenis image disk yang dapat dibaca Wild OS.</translation>
         </message>
+        <message>
+            <source>The user name or password is not right. Check them and try again.</source>
+            <translation>Nama pengguna atau kata sandi salah. Periksa lalu coba lagi.</translation>
+        </message>
+        <message>
+            <source>%1 can't be found or isn't answering. Check that it is switched on and on the same network as this PC.</source>
+            <translation>%1 tidak ditemukan atau tidak merespons. Pastikan perangkat menyala dan berada di jaringan yang sama dengan PC ini.</translation>
+        </message>
+        <message>
+            <source>%1 has no shared folder called %2. Check the name and try again.</source>
+            <translation>%1 tidak memiliki folder bersama bernama %2. Periksa namanya lalu coba lagi.</translation>
+        </message>
+        <message>
+            <source>%1 only shares files over SMB1, an old way that is no longer safe, so Wild OS doesn't use it. Turn on SMB2 or SMB3 in its settings, then try again.</source>
+            <translation>%1 hanya berbagi file melalui SMB1, cara lama yang tidak aman lagi, jadi Wild OS tidak menggunakannya. Aktifkan SMB2 atau SMB3 di pengaturannya, lalu coba lagi.</translation>
+        </message>
+        <message>
+            <source>This PC can't connect network drives right now. Restart it and try again.</source>
+            <translation>PC ini tidak dapat menyambungkan drive jaringan saat ini. Mulai ulang lalu coba lagi.</translation>
+        </message>
+        <message>
+            <source>A folder called "%1" is already in your Network folder. Move or rename it, then try again.</source>
+            <translation>Sudah ada folder bernama "%1" di folder Network Anda. Pindahkan atau ganti namanya, lalu coba lagi.</translation>
+        </message>
+        <message>
+            <source>%1 could not be connected. Try again in a moment.</source>
+            <translation>%1 tidak dapat disambungkan. Coba lagi sebentar lagi.</translation>
+        </message>
+        <message>
+            <source>%1 could not be disconnected. Try again in a moment.</source>
+            <translation>%1 tidak dapat diputuskan. Coba lagi sebentar lagi.</translation>
+        </message>
     </context>
     <context>
         <name>EmptyState</name>
@@ -1863,6 +1895,34 @@
         <message>
             <source>The computer's name and the shared folder, such as %1</source>
             <translation>Nama komputer dan folder bersama, misalnya %1</translation>
+        </message>
+        <message>
+            <source>Enter network password</source>
+            <translation>Masukkan kata sandi jaringan</translation>
+        </message>
+        <message>
+            <source>Type the user name and password for %1.</source>
+            <translation>Ketik nama pengguna dan kata sandi untuk %1.</translation>
+        </message>
+        <message>
+            <source>Connecting to %1…</source>
+            <translation>Menyambungkan ke %1…</translation>
+        </message>
+        <message>
+            <source>User name</source>
+            <translation>Nama pengguna</translation>
+        </message>
+        <message>
+            <source>Password</source>
+            <translation>Kata sandi</translation>
+        </message>
+        <message>
+            <source>Kept on this PC so the drive connects by itself after a restart.</source>
+            <translation>Disimpan di PC ini agar drive tersambung sendiri setelah mulai ulang.</translation>
+        </message>
+        <message>
+            <source>Connect</source>
+            <translation>Sambungkan</translation>
         </message>
     </context>
     <context>

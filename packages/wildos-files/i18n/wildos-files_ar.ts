@@ -301,6 +301,38 @@
             <source>This disc image could not be opened. It may be damaged, or not a kind of disc image Wild OS can read.</source>
             <translation>تعذر فتح صورة القرص هذه. قد تكون تالفة، أو ليست من أنواع صور الأقراص التي يستطيع Wild OS قراءتها.</translation>
         </message>
+        <message>
+            <source>The user name or password is not right. Check them and try again.</source>
+            <translation>اسم المستخدم أو كلمة المرور غير صحيحة. تحقق منهما وحاول مرة أخرى.</translation>
+        </message>
+        <message>
+            <source>%1 can't be found or isn't answering. Check that it is switched on and on the same network as this PC.</source>
+            <translation>تعذر العثور على %1 أو أنه لا يستجيب. تأكد من أنه قيد التشغيل وعلى نفس الشبكة التي يتصل بها هذا الكمبيوتر.</translation>
+        </message>
+        <message>
+            <source>%1 has no shared folder called %2. Check the name and try again.</source>
+            <translation>لا يحتوي %1 على مجلد مشترك باسم %2. تحقق من الاسم وحاول مرة أخرى.</translation>
+        </message>
+        <message>
+            <source>%1 only shares files over SMB1, an old way that is no longer safe, so Wild OS doesn't use it. Turn on SMB2 or SMB3 in its settings, then try again.</source>
+            <translation>يشارك %1 الملفات عبر SMB1 فقط، وهي طريقة قديمة لم تعد آمنة، لذلك لا يستخدمها Wild OS. قم بتشغيل SMB2 أو SMB3 في إعداداته، ثم حاول مرة أخرى.</translation>
+        </message>
+        <message>
+            <source>This PC can't connect network drives right now. Restart it and try again.</source>
+            <translation>يتعذر على هذا الكمبيوتر توصيل محركات أقراص الشبكة الآن. أعد تشغيله وحاول مرة أخرى.</translation>
+        </message>
+        <message>
+            <source>A folder called "%1" is already in your Network folder. Move or rename it, then try again.</source>
+            <translation>يوجد بالفعل مجلد باسم "%1" في مجلد Network. انقله أو أعد تسميته، ثم حاول مرة أخرى.</translation>
+        </message>
+        <message>
+            <source>%1 could not be connected. Try again in a moment.</source>
+            <translation>تعذر توصيل %1. حاول مرة أخرى بعد لحظات.</translation>
+        </message>
+        <message>
+            <source>%1 could not be disconnected. Try again in a moment.</source>
+            <translation>تعذر قطع اتصال %1. حاول مرة أخرى بعد لحظات.</translation>
+        </message>
     </context>
     <context>
         <name>EmptyState</name>
@@ -1888,6 +1920,34 @@
         <message>
             <source>The computer's name and the shared folder, such as %1</source>
             <translation>اسم الكمبيوتر والمجلد المشترك، مثل %1</translation>
+        </message>
+        <message>
+            <source>Enter network password</source>
+            <translation>إدخال كلمة مرور الشبكة</translation>
+        </message>
+        <message>
+            <source>Type the user name and password for %1.</source>
+            <translation>اكتب اسم المستخدم وكلمة المرور لـ %1.</translation>
+        </message>
+        <message>
+            <source>Connecting to %1…</source>
+            <translation>جارٍ الاتصال بـ %1…</translation>
+        </message>
+        <message>
+            <source>User name</source>
+            <translation>اسم المستخدم</translation>
+        </message>
+        <message>
+            <source>Password</source>
+            <translation>كلمة المرور</translation>
+        </message>
+        <message>
+            <source>Kept on this PC so the drive connects by itself after a restart.</source>
+            <translation>تُحفظ على هذا الكمبيوتر حتى يتصل محرك الأقراص تلقائيًا بعد إعادة التشغيل.</translation>
+        </message>
+        <message>
+            <source>Connect</source>
+            <translation>اتصال</translation>
         </message>
     </context>
     <context>
