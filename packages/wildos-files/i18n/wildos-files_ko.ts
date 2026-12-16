@@ -787,6 +787,18 @@
             <source>Redo</source>
             <translation>다시 실행</translation>
         </message>
+        <message numerus="yes">
+            <source>%n file(s) could not be moved, so they are still where they were.</source>
+            <translation>
+                <numerusform>파일 %n개를 이동할 수 없어 원래 위치에 그대로 있습니다.</numerusform>
+            </translation>
+        </message>
+        <message numerus="yes">
+            <source>%n link(s) to a folder could not go there, because that place cannot hold links. They are still where they were.</source>
+            <translation>
+                <numerusform>그곳은 링크를 저장할 수 없어 폴더 링크 %n개를 옮기지 못했습니다. 원래 위치에 그대로 있습니다.</numerusform>
+            </translation>
+        </message>
     </context>
     <context>
         <name>FilesView</name>

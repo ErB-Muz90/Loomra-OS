@@ -787,6 +787,22 @@
             <source>Redo</source>
             <translation>Atkārtot</translation>
         </message>
+        <message numerus="yes">
+            <source>%n file(s) could not be moved, so they are still where they were.</source>
+            <translation>
+                <numerusform>%n failu nevarēja pārvietot, tāpēc tas joprojām ir savā vietā.</numerusform>
+                <numerusform>%n failus nevarēja pārvietot, tāpēc tie joprojām ir savā vietā.</numerusform>
+                <numerusform>%n failus nevarēja pārvietot, tāpēc tie joprojām ir savā vietā.</numerusform>
+            </translation>
+        </message>
+        <message numerus="yes">
+            <source>%n link(s) to a folder could not go there, because that place cannot hold links. They are still where they were.</source>
+            <translation>
+                <numerusform>%n saiti uz mapi nevarēja tur ievietot, jo šī vieta nevar glabāt saites. Tā joprojām ir savā vietā.</numerusform>
+                <numerusform>%n saites uz mapēm nevarēja tur ievietot, jo šī vieta nevar glabāt saites. Tās joprojām ir savā vietā.</numerusform>
+                <numerusform>%n saites uz mapēm nevarēja tur ievietot, jo šī vieta nevar glabāt saites. Tās joprojām ir savā vietā.</numerusform>
+            </translation>
+        </message>
     </context>
     <context>
         <name>FilesView</name>

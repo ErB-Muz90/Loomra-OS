@@ -787,6 +787,20 @@
             <source>Redo</source>
             <translation>Ulitin</translation>
         </message>
+        <message numerus="yes">
+            <source>%n file(s) could not be moved, so they are still where they were.</source>
+            <translation>
+                <numerusform>Hindi nailipat ang %n file, kaya nasa dati pa rin itong lugar.</numerusform>
+                <numerusform>Hindi nailipat ang %n file, kaya nasa dati pa rin silang lugar.</numerusform>
+            </translation>
+        </message>
+        <message numerus="yes">
+            <source>%n link(s) to a folder could not go there, because that place cannot hold links. They are still where they were.</source>
+            <translation>
+                <numerusform>Hindi nakarating doon ang %n link sa folder, dahil hindi kayang maglaman ng link ng lugar na iyon. Nasa dati pa rin itong lugar.</numerusform>
+                <numerusform>Hindi nakarating doon ang %n link sa folder, dahil hindi kayang maglaman ng link ng lugar na iyon. Nasa dati pa rin silang lugar.</numerusform>
+            </translation>
+        </message>
     </context>
     <context>
         <name>FilesView</name>

@@ -787,6 +787,22 @@
             <source>Redo</source>
             <translation>Ponovi</translation>
         </message>
+        <message numerus="yes">
+            <source>%n file(s) could not be moved, so they are still where they were.</source>
+            <translation>
+                <numerusform>%n datoteka nije se mogla premjestiti pa je i dalje gdje je bila.</numerusform>
+                <numerusform>%n datoteke nisu se mogle premjestiti pa su i dalje gdje su bile.</numerusform>
+                <numerusform>%n datoteka nije se moglo premjestiti pa su i dalje gdje su bile.</numerusform>
+            </translation>
+        </message>
+        <message numerus="yes">
+            <source>%n link(s) to a folder could not go there, because that place cannot hold links. They are still where they were.</source>
+            <translation>
+                <numerusform>%n poveznica na mapu nije mogla tamo jer to mjesto ne može sadržavati poveznice. I dalje je gdje je bila.</numerusform>
+                <numerusform>%n poveznice na mape nisu mogle tamo jer to mjesto ne može sadržavati poveznice. I dalje su gdje su bile.</numerusform>
+                <numerusform>%n poveznica na mape nije moglo tamo jer to mjesto ne može sadržavati poveznice. I dalje su gdje su bile.</numerusform>
+            </translation>
+        </message>
     </context>
     <context>
         <name>FilesView</name>

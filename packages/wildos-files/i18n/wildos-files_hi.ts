@@ -787,6 +787,20 @@
             <source>Redo</source>
             <translation>फिर से करें</translation>
         </message>
+        <message numerus="yes">
+            <source>%n file(s) could not be moved, so they are still where they were.</source>
+            <translation>
+                <numerusform>%n फ़ाइल ले जाई नहीं जा सकी, इसलिए वह अब भी अपनी जगह पर है।</numerusform>
+                <numerusform>%n फ़ाइलें ले जाई नहीं जा सकीं, इसलिए वे अब भी अपनी जगह पर हैं।</numerusform>
+            </translation>
+        </message>
+        <message numerus="yes">
+            <source>%n link(s) to a folder could not go there, because that place cannot hold links. They are still where they were.</source>
+            <translation>
+                <numerusform>फ़ोल्डर का %n लिंक वहाँ नहीं जा सका, क्योंकि उस जगह पर लिंक नहीं रखे जा सकते। वह अब भी अपनी जगह पर है।</numerusform>
+                <numerusform>फ़ोल्डर के %n लिंक वहाँ नहीं जा सके, क्योंकि उस जगह पर लिंक नहीं रखे जा सकते। वे अब भी अपनी जगह पर हैं।</numerusform>
+            </translation>
+        </message>
     </context>
     <context>
         <name>FilesView</name>

@@ -787,6 +787,20 @@
             <source>Redo</source>
             <translation>Refés</translation>
         </message>
+        <message numerus="yes">
+            <source>%n file(s) could not be moved, so they are still where they were.</source>
+            <translation>
+                <numerusform>No s'ha pogut moure %n fitxer, així que continua on era.</numerusform>
+                <numerusform>No s'han pogut moure %n fitxers, així que continuen on eren.</numerusform>
+            </translation>
+        </message>
+        <message numerus="yes">
+            <source>%n link(s) to a folder could not go there, because that place cannot hold links. They are still where they were.</source>
+            <translation>
+                <numerusform>%n enllaç a una carpeta no hi ha pogut anar, perquè aquell lloc no pot contenir enllaços. Continua on era.</numerusform>
+                <numerusform>%n enllaços a carpetes no hi han pogut anar, perquè aquell lloc no pot contenir enllaços. Continuen on eren.</numerusform>
+            </translation>
+        </message>
     </context>
     <context>
         <name>FilesView</name>

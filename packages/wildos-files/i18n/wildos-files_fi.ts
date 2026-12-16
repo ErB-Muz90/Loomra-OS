@@ -787,6 +787,20 @@
             <source>Redo</source>
             <translation>Tee uudelleen</translation>
         </message>
+        <message numerus="yes">
+            <source>%n file(s) could not be moved, so they are still where they were.</source>
+            <translation>
+                <numerusform>%n tiedostoa ei voitu siirtää, joten se on yhä paikallaan.</numerusform>
+                <numerusform>%n tiedostoa ei voitu siirtää, joten ne ovat yhä paikallaan.</numerusform>
+            </translation>
+        </message>
+        <message numerus="yes">
+            <source>%n link(s) to a folder could not go there, because that place cannot hold links. They are still where they were.</source>
+            <translation>
+                <numerusform>%n kansiolinkkiä ei voitu viedä sinne, koska siihen paikkaan ei voi tallentaa linkkejä. Se on yhä paikallaan.</numerusform>
+                <numerusform>%n kansiolinkkiä ei voitu viedä sinne, koska siihen paikkaan ei voi tallentaa linkkejä. Ne ovat yhä paikallaan.</numerusform>
+            </translation>
+        </message>
     </context>
     <context>
         <name>FilesView</name>

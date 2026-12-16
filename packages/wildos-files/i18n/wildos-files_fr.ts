@@ -787,6 +787,20 @@
             <source>Redo</source>
             <translation>Rétablir</translation>
         </message>
+        <message numerus="yes">
+            <source>%n file(s) could not be moved, so they are still where they were.</source>
+            <translation>
+                <numerusform>%n fichier n'a pas pu être déplacé, il est donc toujours à son emplacement.</numerusform>
+                <numerusform>%n fichiers n'ont pas pu être déplacés, ils sont donc toujours à leur emplacement.</numerusform>
+            </translation>
+        </message>
+        <message numerus="yes">
+            <source>%n link(s) to a folder could not go there, because that place cannot hold links. They are still where they were.</source>
+            <translation>
+                <numerusform>%n lien vers un dossier n'a pas pu y aller, car cet emplacement ne peut pas contenir de liens. Il est toujours à son emplacement.</numerusform>
+                <numerusform>%n liens vers des dossiers n'ont pas pu y aller, car cet emplacement ne peut pas contenir de liens. Ils sont toujours à leur emplacement.</numerusform>
+            </translation>
+        </message>
     </context>
     <context>
         <name>FilesView</name>

@@ -787,6 +787,20 @@
             <source>Redo</source>
             <translation>Wiederholen</translation>
         </message>
+        <message numerus="yes">
+            <source>%n file(s) could not be moved, so they are still where they were.</source>
+            <translation>
+                <numerusform>%n Datei konnte nicht verschoben werden und ist noch dort, wo sie war.</numerusform>
+                <numerusform>%n Dateien konnten nicht verschoben werden und sind noch dort, wo sie waren.</numerusform>
+            </translation>
+        </message>
+        <message numerus="yes">
+            <source>%n link(s) to a folder could not go there, because that place cannot hold links. They are still where they were.</source>
+            <translation>
+                <numerusform>%n Verknüpfung zu einem Ordner konnte nicht dorthin, weil dieser Ort keine Verknüpfungen aufnehmen kann. Sie ist noch dort, wo sie war.</numerusform>
+                <numerusform>%n Verknüpfungen zu Ordnern konnten nicht dorthin, weil dieser Ort keine Verknüpfungen aufnehmen kann. Sie sind noch dort, wo sie waren.</numerusform>
+            </translation>
+        </message>
     </context>
     <context>
         <name>FilesView</name>

@@ -787,6 +787,18 @@
             <source>Redo</source>
             <translation>Làm lại</translation>
         </message>
+        <message numerus="yes">
+            <source>%n file(s) could not be moved, so they are still where they were.</source>
+            <translation>
+                <numerusform>Không thể di chuyển %n tệp, nên chúng vẫn ở chỗ cũ.</numerusform>
+            </translation>
+        </message>
+        <message numerus="yes">
+            <source>%n link(s) to a folder could not go there, because that place cannot hold links. They are still where they were.</source>
+            <translation>
+                <numerusform>Không thể đưa %n liên kết tới thư mục sang đó, vì nơi đó không thể chứa liên kết. Chúng vẫn ở chỗ cũ.</numerusform>
+            </translation>
+        </message>
     </context>
     <context>
         <name>FilesView</name>

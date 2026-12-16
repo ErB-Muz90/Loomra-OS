@@ -787,6 +787,22 @@
             <source>Redo</source>
             <translation>Ponów</translation>
         </message>
+        <message numerus="yes">
+            <source>%n file(s) could not be moved, so they are still where they were.</source>
+            <translation>
+                <numerusform>Nie udało się przenieść %n pliku, więc nadal jest tam, gdzie był.</numerusform>
+                <numerusform>Nie udało się przenieść %n plików, więc nadal są tam, gdzie były.</numerusform>
+                <numerusform>Nie udało się przenieść %n plików, więc nadal są tam, gdzie były.</numerusform>
+            </translation>
+        </message>
+        <message numerus="yes">
+            <source>%n link(s) to a folder could not go there, because that place cannot hold links. They are still where they were.</source>
+            <translation>
+                <numerusform>%n skrót do folderu nie mógł tam trafić, bo to miejsce nie obsługuje skrótów. Nadal jest tam, gdzie był.</numerusform>
+                <numerusform>%n skróty do folderów nie mogły tam trafić, bo to miejsce nie obsługuje skrótów. Nadal są tam, gdzie były.</numerusform>
+                <numerusform>%n skrótów do folderów nie mogło tam trafić, bo to miejsce nie obsługuje skrótów. Nadal są tam, gdzie były.</numerusform>
+            </translation>
+        </message>
     </context>
     <context>
         <name>FilesView</name>

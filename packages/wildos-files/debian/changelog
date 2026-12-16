@@ -1,4 +1,4 @@
-wildos-files (0.1.47) trixie; urgency=medium
+wildos-files (0.1.48) trixie; urgency=medium
 
   * Moving files to or from a network share never loses them. A file is
     removed from where it was only once its copy is there in full, a
@@ -11,6 +11,8 @@ wildos-files (0.1.47) trixie; urgency=medium
   * A link to a folder, which a network share cannot hold, stays where it
     was and is mentioned once, instead of an error for each one.
   * Keep both names a folder "app-2.6.9 (2)" on a network share too.
+  * The progress window says Moving, not Copying, for these moves.
+  * Translations for the new wording in every language.
 
  -- Wild OS Developers <dev@wildos.io>  Wed, 16 Dec 2026 11:10:49 +0000
 

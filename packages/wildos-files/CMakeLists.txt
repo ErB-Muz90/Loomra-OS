@@ -7,6 +7,7 @@ include(GNUInstallDirs)
 
 find_package(Qt6 6.8 REQUIRED COMPONENTS Core Gui Widgets DBus Qml Quick QuickControls2 Svg Concurrent)
 find_package(KF6KIO REQUIRED)
+find_package(KF6I18n REQUIRED)
 find_package(KF6Solid REQUIRED)
 find_package(KF6Config REQUIRED)
 find_package(KF6CoreAddons REQUIRED)
@@ -61,7 +62,7 @@ target_include_directories(wildos-files PRIVATE ${CMAKE_CURRENT_SOURCE_DIR}/src)
 
 target_link_libraries(wildos-files PRIVATE
     Qt6::Widgets Qt6::DBus Qt6::Qml Qt6::Quick Qt6::QuickControls2 Qt6::Svg Qt6::Concurrent
-    KF6::KIOCore KF6::KIOGui KF6::KIOWidgets KF6::Solid KF6::ConfigCore
+    KF6::KIOCore KF6::KIOGui KF6::KIOWidgets KF6::Solid KF6::ConfigCore KF6::I18n
     KF6::CoreAddons KF6::Service KF6::WindowSystem KF6::Purpose
     KF6::Archive KF6::FileMetaData
 )
@@ -81,7 +82,7 @@ if(WILDOS_FILES_TESTS)
     add_test(NAME formatsafety COMMAND formatsafety-test)
     qt_add_executable(safetransfer-test tests/safetransfer_test.cpp src/safetransfer.cpp)
     target_include_directories(safetransfer-test PRIVATE ${CMAKE_CURRENT_SOURCE_DIR}/src)
-    target_link_libraries(safetransfer-test PRIVATE Qt6::Core Qt6::Test KF6::KIOCore)
+    target_link_libraries(safetransfer-test PRIVATE Qt6::Core Qt6::Test KF6::KIOCore KF6::I18n)
     add_test(NAME safetransfer COMMAND safetransfer-test)
 endif()
 

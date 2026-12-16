@@ -787,6 +787,18 @@
             <source>Redo</source>
             <translation>Ulangi</translation>
         </message>
+        <message numerus="yes">
+            <source>%n file(s) could not be moved, so they are still where they were.</source>
+            <translation>
+                <numerusform>%n file tidak dapat dipindahkan, jadi masih berada di tempat semula.</numerusform>
+            </translation>
+        </message>
+        <message numerus="yes">
+            <source>%n link(s) to a folder could not go there, because that place cannot hold links. They are still where they were.</source>
+            <translation>
+                <numerusform>%n tautan ke folder tidak dapat dipindahkan ke sana, karena tempat itu tidak dapat menyimpan tautan. Tautan tersebut masih berada di tempat semula.</numerusform>
+            </translation>
+        </message>
     </context>
     <context>
         <name>FilesView</name>

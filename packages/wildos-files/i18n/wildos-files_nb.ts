@@ -787,6 +787,20 @@
             <source>Redo</source>
             <translation>Gjør om</translation>
         </message>
+        <message numerus="yes">
+            <source>%n file(s) could not be moved, so they are still where they were.</source>
+            <translation>
+                <numerusform>%n fil kunne ikke flyttes, så den ligger fortsatt der den lå.</numerusform>
+                <numerusform>%n filer kunne ikke flyttes, så de ligger fortsatt der de lå.</numerusform>
+            </translation>
+        </message>
+        <message numerus="yes">
+            <source>%n link(s) to a folder could not go there, because that place cannot hold links. They are still where they were.</source>
+            <translation>
+                <numerusform>%n lenke til en mappe kunne ikke flyttes dit, fordi det stedet ikke kan lagre lenker. Den ligger fortsatt der den lå.</numerusform>
+                <numerusform>%n lenker til mapper kunne ikke flyttes dit, fordi det stedet ikke kan lagre lenker. De ligger fortsatt der de lå.</numerusform>
+            </translation>
+        </message>
     </context>
     <context>
         <name>FilesView</name>

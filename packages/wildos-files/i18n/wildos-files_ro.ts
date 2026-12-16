@@ -787,6 +787,22 @@
             <source>Redo</source>
             <translation>Refacere</translation>
         </message>
+        <message numerus="yes">
+            <source>%n file(s) could not be moved, so they are still where they were.</source>
+            <translation>
+                <numerusform>%n fișier nu a putut fi mutat, așa că a rămas unde era.</numerusform>
+                <numerusform>%n fișiere nu au putut fi mutate, așa că au rămas unde erau.</numerusform>
+                <numerusform>%n de fișiere nu au putut fi mutate, așa că au rămas unde erau.</numerusform>
+            </translation>
+        </message>
+        <message numerus="yes">
+            <source>%n link(s) to a folder could not go there, because that place cannot hold links. They are still where they were.</source>
+            <translation>
+                <numerusform>%n link către un dosar nu a putut ajunge acolo, deoarece locul acela nu poate păstra linkuri. A rămas unde era.</numerusform>
+                <numerusform>%n linkuri către dosare nu au putut ajunge acolo, deoarece locul acela nu poate păstra linkuri. Au rămas unde erau.</numerusform>
+                <numerusform>%n de linkuri către dosare nu au putut ajunge acolo, deoarece locul acela nu poate păstra linkuri. Au rămas unde erau.</numerusform>
+            </translation>
+        </message>
     </context>
     <context>
         <name>FilesView</name>

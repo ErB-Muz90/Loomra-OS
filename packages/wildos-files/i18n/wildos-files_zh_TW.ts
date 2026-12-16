@@ -787,6 +787,18 @@
             <source>Redo</source>
             <translation>重做</translation>
         </message>
+        <message numerus="yes">
+            <source>%n file(s) could not be moved, so they are still where they were.</source>
+            <translation>
+                <numerusform>有 %n 個檔案無法移動，因此仍在原處。</numerusform>
+            </translation>
+        </message>
+        <message numerus="yes">
+            <source>%n link(s) to a folder could not go there, because that place cannot hold links. They are still where they were.</source>
+            <translation>
+                <numerusform>有 %n 個指向資料夾的連結無法放到那裡，因為該位置無法存放連結。它們仍在原處。</numerusform>
+            </translation>
+        </message>
     </context>
     <context>
         <name>FilesView</name>

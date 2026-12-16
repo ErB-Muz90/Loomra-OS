@@ -787,6 +787,20 @@
             <source>Redo</source>
             <translation>Повторение</translation>
         </message>
+        <message numerus="yes">
+            <source>%n file(s) could not be moved, so they are still where they were.</source>
+            <translation>
+                <numerusform>%n файл не можа да бъде преместен, затова е още там, където беше.</numerusform>
+                <numerusform>%n файла не можаха да бъдат преместени, затова са още там, където бяха.</numerusform>
+            </translation>
+        </message>
+        <message numerus="yes">
+            <source>%n link(s) to a folder could not go there, because that place cannot hold links. They are still where they were.</source>
+            <translation>
+                <numerusform>%n връзка към папка не можа да отиде там, защото това място не може да съдържа връзки. Тя е още там, където беше.</numerusform>
+                <numerusform>%n връзки към папки не можаха да отидат там, защото това място не може да съдържа връзки. Те са още там, където бяха.</numerusform>
+            </translation>
+        </message>
     </context>
     <context>
         <name>FilesView</name>

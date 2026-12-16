@@ -787,6 +787,18 @@
             <source>Redo</source>
             <translation>やり直し</translation>
         </message>
+        <message numerus="yes">
+            <source>%n file(s) could not be moved, so they are still where they were.</source>
+            <translation>
+                <numerusform>%n 個のファイルを移動できなかったため、元の場所に残っています。</numerusform>
+            </translation>
+        </message>
+        <message numerus="yes">
+            <source>%n link(s) to a folder could not go there, because that place cannot hold links. They are still where they were.</source>
+            <translation>
+                <numerusform>移動先はリンクを保存できないため、フォルダーへのリンク %n 個を移動できませんでした。元の場所に残っています。</numerusform>
+            </translation>
+        </message>
     </context>
     <context>
         <name>FilesView</name>

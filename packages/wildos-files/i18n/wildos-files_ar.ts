@@ -787,6 +787,28 @@
             <source>Redo</source>
             <translation>إعادة</translation>
         </message>
+        <message numerus="yes">
+            <source>%n file(s) could not be moved, so they are still where they were.</source>
+            <translation>
+                <numerusform>لم يمكن نقل أي ملف (%n)، لذا بقيت في مكانها.</numerusform>
+                <numerusform>تعذّر نقل ملف واحد، لذا ما زال في مكانه.</numerusform>
+                <numerusform>تعذّر نقل ملفين، لذا ما زالا في مكانهما.</numerusform>
+                <numerusform>تعذّر نقل %n ملفات، لذا ما زالت في مكانها.</numerusform>
+                <numerusform>تعذّر نقل %n ملفًا، لذا ما زالت في مكانها.</numerusform>
+                <numerusform>تعذّر نقل %n ملف، لذا ما زالت في مكانها.</numerusform>
+            </translation>
+        </message>
+        <message numerus="yes">
+            <source>%n link(s) to a folder could not go there, because that place cannot hold links. They are still where they were.</source>
+            <translation>
+                <numerusform>لم يمكن نقل أي رابط إلى مجلد (%n)، لأن ذلك المكان لا يقبل الروابط. بقيت في مكانها.</numerusform>
+                <numerusform>تعذّر نقل رابط واحد إلى مجلد، لأن ذلك المكان لا يقبل الروابط. ما زال في مكانه.</numerusform>
+                <numerusform>تعذّر نقل رابطين إلى مجلدات، لأن ذلك المكان لا يقبل الروابط. ما زالا في مكانهما.</numerusform>
+                <numerusform>تعذّر نقل %n روابط إلى مجلدات، لأن ذلك المكان لا يقبل الروابط. ما زالت في مكانها.</numerusform>
+                <numerusform>تعذّر نقل %n رابطًا إلى مجلدات، لأن ذلك المكان لا يقبل الروابط. ما زالت في مكانها.</numerusform>
+                <numerusform>تعذّر نقل %n رابط إلى مجلدات، لأن ذلك المكان لا يقبل الروابط. ما زالت في مكانها.</numerusform>
+            </translation>
+        </message>
     </context>
     <context>
         <name>FilesView</name>

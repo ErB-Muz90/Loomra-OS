@@ -787,6 +787,20 @@
             <source>Redo</source>
             <translation>Rehacer</translation>
         </message>
+        <message numerus="yes">
+            <source>%n file(s) could not be moved, so they are still where they were.</source>
+            <translation>
+                <numerusform>No se pudo mover %n archivo, así que sigue donde estaba.</numerusform>
+                <numerusform>No se pudieron mover %n archivos, así que siguen donde estaban.</numerusform>
+            </translation>
+        </message>
+        <message numerus="yes">
+            <source>%n link(s) to a folder could not go there, because that place cannot hold links. They are still where they were.</source>
+            <translation>
+                <numerusform>%n enlace a una carpeta no pudo ir allí, porque ese lugar no admite enlaces. Sigue donde estaba.</numerusform>
+                <numerusform>%n enlaces a carpetas no pudieron ir allí, porque ese lugar no admite enlaces. Siguen donde estaban.</numerusform>
+            </translation>
+        </message>
     </context>
     <context>
         <name>FilesView</name>

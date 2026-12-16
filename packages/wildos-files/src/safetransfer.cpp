@@ -7,6 +7,7 @@
 #include <KIO/StatJob>
 #include <KIO/StoredTransferJob>
 #include <KJobUiDelegate>
+#include <KLocalizedString>
 #include <QChildEvent>
 #include <QDir>
 #include <QFile>
@@ -139,6 +140,16 @@ SafeTransfer::SafeTransfer(const QList<QUrl> &sources, const QUrl &dest, bool as
     m_job->setProperty("wildosSafeTransfer", QVariant::fromValue<QObject *>(this));
     if (delegate) {
         m_job->setUiDelegate(delegate);
+    }
+    // The progress window names the job from its description, which KIO
+    // gives as "Copying"; this copy is a move.
+    if (move) {
+        connect(m_job, &KJob::description, this, [this](KJob *job, const QString &title, const QPair<QString, QString> &from, const QPair<QString, QString> &to) {
+            static const QString copying = i18ndc("kio6", "@title job", "Copying");
+            if (title == copying) {
+                Q_EMIT job->description(job, i18ndc("kio6", "@title job", "Moving"), from, to);
+            }
+        });
     }
     // KIO makes each file's copy job a child of the whole copy: watching
     // for them gives each file's source size before it is written and

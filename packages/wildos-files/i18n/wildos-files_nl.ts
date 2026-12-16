@@ -787,6 +787,20 @@
             <source>Redo</source>
             <translation>Opnieuw uitvoeren</translation>
         </message>
+        <message numerus="yes">
+            <source>%n file(s) could not be moved, so they are still where they were.</source>
+            <translation>
+                <numerusform>%n bestand kon niet worden verplaatst en staat dus nog waar het stond.</numerusform>
+                <numerusform>%n bestanden konden niet worden verplaatst en staan dus nog waar ze stonden.</numerusform>
+            </translation>
+        </message>
+        <message numerus="yes">
+            <source>%n link(s) to a folder could not go there, because that place cannot hold links. They are still where they were.</source>
+            <translation>
+                <numerusform>%n koppeling naar een map kon daar niet heen, omdat die plek geen koppelingen kan bevatten. Die staat nog waar hij stond.</numerusform>
+                <numerusform>%n koppelingen naar mappen konden daar niet heen, omdat die plek geen koppelingen kan bevatten. Ze staan nog waar ze stonden.</numerusform>
+            </translation>
+        </message>
     </context>
     <context>
         <name>FilesView</name>

@@ -787,6 +787,18 @@
             <source>Redo</source>
             <translation>Ismétlés</translation>
         </message>
+        <message numerus="yes">
+            <source>%n file(s) could not be moved, so they are still where they were.</source>
+            <translation>
+                <numerusform>%n fájlt nem sikerült áthelyezni, ezért ott maradtak, ahol voltak.</numerusform>
+            </translation>
+        </message>
+        <message numerus="yes">
+            <source>%n link(s) to a folder could not go there, because that place cannot hold links. They are still where they were.</source>
+            <translation>
+                <numerusform>%n mappára mutató hivatkozás nem kerülhetett oda, mert az a hely nem tud hivatkozásokat tárolni. Ott maradtak, ahol voltak.</numerusform>
+            </translation>
+        </message>
     </context>
     <context>
         <name>FilesView</name>

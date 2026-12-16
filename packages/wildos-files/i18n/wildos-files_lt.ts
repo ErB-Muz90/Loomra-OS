@@ -787,6 +787,22 @@
             <source>Redo</source>
             <translation>Perdaryti</translation>
         </message>
+        <message numerus="yes">
+            <source>%n file(s) could not be moved, so they are still where they were.</source>
+            <translation>
+                <numerusform>%n failo nepavyko perkelti, todėl jis liko ten, kur buvo.</numerusform>
+                <numerusform>%n failų nepavyko perkelti, todėl jie liko ten, kur buvo.</numerusform>
+                <numerusform>%n failų nepavyko perkelti, todėl jie liko ten, kur buvo.</numerusform>
+            </translation>
+        </message>
+        <message numerus="yes">
+            <source>%n link(s) to a folder could not go there, because that place cannot hold links. They are still where they were.</source>
+            <translation>
+                <numerusform>%n nuorodos į aplanką nepavyko ten perkelti, nes toje vietoje negalima laikyti nuorodų. Ji liko ten, kur buvo.</numerusform>
+                <numerusform>%n nuorodų į aplankus nepavyko ten perkelti, nes toje vietoje negalima laikyti nuorodų. Jos liko ten, kur buvo.</numerusform>
+                <numerusform>%n nuorodų į aplankus nepavyko ten perkelti, nes toje vietoje negalima laikyti nuorodų. Jos liko ten, kur buvo.</numerusform>
+            </translation>
+        </message>
     </context>
     <context>
         <name>FilesView</name>

@@ -787,6 +787,22 @@
             <source>Redo</source>
             <translation>Повторити</translation>
         </message>
+        <message numerus="yes">
+            <source>%n file(s) could not be moved, so they are still where they were.</source>
+            <translation>
+                <numerusform>Не вдалося перемістити %n файл, тому він лишився на місці.</numerusform>
+                <numerusform>Не вдалося перемістити %n файли, тому вони лишилися на місці.</numerusform>
+                <numerusform>Не вдалося перемістити %n файлів, тому вони лишилися на місці.</numerusform>
+            </translation>
+        </message>
+        <message numerus="yes">
+            <source>%n link(s) to a folder could not go there, because that place cannot hold links. They are still where they were.</source>
+            <translation>
+                <numerusform>%n посилання на теку не вдалося перенести туди, бо там не можна зберігати посилання. Воно лишилося на місці.</numerusform>
+                <numerusform>%n посилання на теки не вдалося перенести туди, бо там не можна зберігати посилання. Вони лишилися на місці.</numerusform>
+                <numerusform>%n посилань на теки не вдалося перенести туди, бо там не можна зберігати посилання. Вони лишилися на місці.</numerusform>
+            </translation>
+        </message>
     </context>
     <context>
         <name>FilesView</name>

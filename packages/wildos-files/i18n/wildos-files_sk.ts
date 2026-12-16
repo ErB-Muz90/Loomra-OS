@@ -787,6 +787,22 @@
             <source>Redo</source>
             <translation>Znova</translation>
         </message>
+        <message numerus="yes">
+            <source>%n file(s) could not be moved, so they are still where they were.</source>
+            <translation>
+                <numerusform>%n súbor sa nepodarilo presunúť, takže zostal tam, kde bol.</numerusform>
+                <numerusform>%n súbory sa nepodarilo presunúť, takže zostali tam, kde boli.</numerusform>
+                <numerusform>%n súborov sa nepodarilo presunúť, takže zostali tam, kde boli.</numerusform>
+            </translation>
+        </message>
+        <message numerus="yes">
+            <source>%n link(s) to a folder could not go there, because that place cannot hold links. They are still where they were.</source>
+            <translation>
+                <numerusform>%n odkaz na priečinok sa tam nepodarilo presunúť, pretože to miesto nemôže obsahovať odkazy. Zostal tam, kde bol.</numerusform>
+                <numerusform>%n odkazy na priečinky sa tam nepodarilo presunúť, pretože to miesto nemôže obsahovať odkazy. Zostali tam, kde boli.</numerusform>
+                <numerusform>%n odkazov na priečinky sa tam nepodarilo presunúť, pretože to miesto nemôže obsahovať odkazy. Zostali tam, kde boli.</numerusform>
+            </translation>
+        </message>
     </context>
     <context>
         <name>FilesView</name>

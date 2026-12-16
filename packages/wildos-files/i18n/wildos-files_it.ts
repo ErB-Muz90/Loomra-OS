@@ -787,6 +787,20 @@
             <source>Redo</source>
             <translation>Ripeti</translation>
         </message>
+        <message numerus="yes">
+            <source>%n file(s) could not be moved, so they are still where they were.</source>
+            <translation>
+                <numerusform>Non è stato possibile spostare %n file, quindi è ancora dov'era.</numerusform>
+                <numerusform>Non è stato possibile spostare %n file, quindi sono ancora dov'erano.</numerusform>
+            </translation>
+        </message>
+        <message numerus="yes">
+            <source>%n link(s) to a folder could not go there, because that place cannot hold links. They are still where they were.</source>
+            <translation>
+                <numerusform>%n collegamento a una cartella non è potuto andare lì, perché quel posto non può contenere collegamenti. È ancora dov'era.</numerusform>
+                <numerusform>%n collegamenti a cartelle non sono potuti andare lì, perché quel posto non può contenere collegamenti. Sono ancora dov'erano.</numerusform>
+            </translation>
+        </message>
     </context>
     <context>
         <name>FilesView</name>

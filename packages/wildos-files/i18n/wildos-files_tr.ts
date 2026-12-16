@@ -787,6 +787,18 @@
             <source>Redo</source>
             <translation>Yinele</translation>
         </message>
+        <message numerus="yes">
+            <source>%n file(s) could not be moved, so they are still where they were.</source>
+            <translation>
+                <numerusform>%n dosya taşınamadı, bu yüzden hâlâ eski yerinde.</numerusform>
+            </translation>
+        </message>
+        <message numerus="yes">
+            <source>%n link(s) to a folder could not go there, because that place cannot hold links. They are still where they were.</source>
+            <translation>
+                <numerusform>Klasöre giden %n bağlantı oraya gidemedi, çünkü o konum bağlantı tutamıyor. Hâlâ eski yerinde.</numerusform>
+            </translation>
+        </message>
     </context>
     <context>
         <name>FilesView</name>

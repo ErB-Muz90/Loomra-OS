@@ -787,6 +787,20 @@
             <source>Redo</source>
             <translation>Επανάληψη</translation>
         </message>
+        <message numerus="yes">
+            <source>%n file(s) could not be moved, so they are still where they were.</source>
+            <translation>
+                <numerusform>%n αρχείο δεν μπόρεσε να μετακινηθεί, οπότε είναι ακόμα εκεί που ήταν.</numerusform>
+                <numerusform>%n αρχεία δεν μπόρεσαν να μετακινηθούν, οπότε είναι ακόμα εκεί που ήταν.</numerusform>
+            </translation>
+        </message>
+        <message numerus="yes">
+            <source>%n link(s) to a folder could not go there, because that place cannot hold links. They are still where they were.</source>
+            <translation>
+                <numerusform>%n σύνδεσμος σε φάκελο δεν μπόρεσε να πάει εκεί, γιατί εκείνο το σημείο δεν μπορεί να κρατήσει συνδέσμους. Είναι ακόμα εκεί που ήταν.</numerusform>
+                <numerusform>%n σύνδεσμοι σε φακέλους δεν μπόρεσαν να πάνε εκεί, γιατί εκείνο το σημείο δεν μπορεί να κρατήσει συνδέσμους. Είναι ακόμα εκεί που ήταν.</numerusform>
+            </translation>
+        </message>
     </context>
     <context>
         <name>FilesView</name>

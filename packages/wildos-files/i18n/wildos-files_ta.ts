@@ -787,6 +787,20 @@
             <source>Redo</source>
             <translation>மீண்டும் செய்</translation>
         </message>
+        <message numerus="yes">
+            <source>%n file(s) could not be moved, so they are still where they were.</source>
+            <translation>
+                <numerusform>%n கோப்பை நகர்த்த முடியவில்லை, எனவே அது இருந்த இடத்திலேயே உள்ளது.</numerusform>
+                <numerusform>%n கோப்புகளை நகர்த்த முடியவில்லை, எனவே அவை இருந்த இடத்திலேயே உள்ளன.</numerusform>
+            </translation>
+        </message>
+        <message numerus="yes">
+            <source>%n link(s) to a folder could not go there, because that place cannot hold links. They are still where they were.</source>
+            <translation>
+                <numerusform>கோப்புறைக்கான %n இணைப்பு அங்கு செல்ல முடியவில்லை, ஏனெனில் அந்த இடத்தில் இணைப்புகளை வைக்க முடியாது. அது இருந்த இடத்திலேயே உள்ளது.</numerusform>
+                <numerusform>கோப்புறைகளுக்கான %n இணைப்புகள் அங்கு செல்ல முடியவில்லை, ஏனெனில் அந்த இடத்தில் இணைப்புகளை வைக்க முடியாது. அவை இருந்த இடத்திலேயே உள்ளன.</numerusform>
+            </translation>
+        </message>
     </context>
     <context>
         <name>FilesView</name>

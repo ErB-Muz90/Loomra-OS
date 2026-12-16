@@ -787,6 +787,20 @@
             <source>Redo</source>
             <translation>Tee uuesti</translation>
         </message>
+        <message numerus="yes">
+            <source>%n file(s) could not be moved, so they are still where they were.</source>
+            <translation>
+                <numerusform>%n faili ei saanud teisaldada, nii et see on endiselt oma kohal.</numerusform>
+                <numerusform>%n faili ei saanud teisaldada, nii et need on endiselt oma kohal.</numerusform>
+            </translation>
+        </message>
+        <message numerus="yes">
+            <source>%n link(s) to a folder could not go there, because that place cannot hold links. They are still where they were.</source>
+            <translation>
+                <numerusform>%n kaustalinki ei saanud sinna viia, sest see koht ei saa linke hoida. See on endiselt oma kohal.</numerusform>
+                <numerusform>%n kaustalinki ei saanud sinna viia, sest see koht ei saa linke hoida. Need on endiselt oma kohal.</numerusform>
+            </translation>
+        </message>
     </context>
     <context>
         <name>FilesView</name>
