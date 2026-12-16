@@ -20,6 +20,7 @@
 #include <QJsonDocument>
 #include <QJsonObject>
 #include <QProcess>
+#include <QRegularExpression>
 #include <QtConcurrent>
 #include <QMimeDatabase>
 #include <QTimer>
@@ -33,6 +34,7 @@
 #include <KPasswdServerClient>
 #include <KSharedConfig>
 #include <QIcon>
+#include <KProtocolInfo>
 #include <QUrl>
 #include <QStorageInfo>
 #include <Solid/Block>
@@ -41,6 +43,7 @@
 #include <Solid/NetworkShare>
 #include <Solid/OpticalDisc>
 #include <Solid/OpticalDrive>
+#include <Solid/PortableMediaPlayer>
 #include <Solid/StorageAccess>
 #include <Solid/StorageDrive>
 #include <Solid/StorageVolume>
@@ -484,6 +487,42 @@ QList<Drive> Drives::scan() const
             : QString();
         drive.themeIcon = !own.isEmpty() && QIcon::hasThemeIcon(own) ? own : QStringLiteral("folder-cloud");
         drive.lineIcon = QStringLiteral("cloud");
+        drives.append(drive);
+    }
+
+    // Phones and tablets plugged in by USB, under This computer as File
+    // Explorer lists them, opened through KIO (kio-extras' mtp:/ for
+    // Android, afc:/ for an iPhone). An Android phone only offers its files
+    // once "File transfer" is chosen on it.
+    const auto players = Solid::Device::listFromType(Solid::DeviceInterface::PortableMediaPlayer);
+    for (const Solid::Device &device : players) {
+        auto player = device.as<Solid::PortableMediaPlayer>();
+        const QStringList protocols = player ? player->supportedProtocols() : QStringList();
+        QUrl url;
+        if (protocols.contains(QLatin1String("mtp")) && KProtocolInfo::isKnownProtocol(QStringLiteral("mtp"))) {
+            url = QUrl(QStringLiteral("mtp:udi=") + device.udi());
+        } else if (protocols.contains(QLatin1String("afc")) && KProtocolInfo::isKnownProtocol(QStringLiteral("afc"))) {
+            url.setScheme(QStringLiteral("afc"));
+            url.setHost(device.udi().section(QLatin1Char('/'), -1));
+            url.setPath(QStringLiteral("/"));
+        } else {
+            continue;
+        }
+        Drive drive;
+        drive.udi = device.udi();
+        drive.kind = QStringLiteral("phone");
+        drive.url = url;
+        drive.mounted = true;
+        // udev falls back to the USB ids when a device gives no name.
+        static const QRegularExpression usbId(QStringLiteral("^[0-9a-fA-F]{4}$"));
+        QString product = device.product().trimmed().replace(QLatin1Char('_'), QLatin1Char(' '));
+        QString vendor = device.vendor().trimmed().replace(QLatin1Char('_'), QLatin1Char(' '));
+        product = usbId.match(product).hasMatch() ? QString() : product;
+        vendor = usbId.match(vendor).hasMatch() ? QString() : vendor;
+        drive.name = !product.isEmpty() ? product : !vendor.isEmpty() ? vendor : QCoreApplication::translate("Drives", "Portable device");
+        static const bool phoneIcon = QIcon::hasThemeIcon(QStringLiteral("smartphone"));
+        drive.themeIcon = phoneIcon ? QStringLiteral("smartphone") : QStringLiteral("phone");
+        drive.lineIcon = QStringLiteral("phone");
         drives.append(drive);
     }
 
