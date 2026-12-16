@@ -3784,6 +3784,45 @@
         </message>
     </context>
     <context>
+        <name>DesktopIconsPage</name>
+        <message>
+            <source>Choose which of these icons are on the desktop. Your own files and shortcuts there always show; to hide everything, right-click the desktop and turn off Show icons under View.</source>
+            <translation>Pilih ikon mana saja yang ada di desktop. File dan pintasan Anda sendiri di sana selalu tampil; untuk menyembunyikan semuanya, klik kanan desktop dan nonaktifkan Tampilkan ikon di Tampilan.</translation>
+        </message>
+        <message>
+            <source>This computer</source>
+            <translation>Komputer ini</translation>
+        </message>
+        <message>
+            <source>Your drives, and the USB sticks and phones you plug in</source>
+            <translation>Drive Anda, serta flashdisk USB dan ponsel yang Anda colokkan</translation>
+        </message>
+        <message>
+            <source>Your files</source>
+            <translation>File Anda</translation>
+        </message>
+        <message>
+            <source>Your home folder, with Documents, Downloads and Pictures</source>
+            <translation>Folder beranda Anda, berisi Dokumen, Unduhan, dan Gambar</translation>
+        </message>
+        <message>
+            <source>Recycle Bin</source>
+            <translation>Keranjang Sampah</translation>
+        </message>
+        <message>
+            <source>What you delete, until you empty it</source>
+            <translation>Yang Anda hapus, sampai Anda mengosongkannya</translation>
+        </message>
+        <message>
+            <source>On</source>
+            <translation>Aktif</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <translation>Nonaktif</translation>
+        </message>
+    </context>
+    <context>
         <name>DesktopPreview</name>
         <message>
             <source>Current wallpaper, %1</source>
@@ -12674,6 +12713,14 @@
             <source>Windows fill the screen in a layout, without overlapping</source>
             <translation>Jendela memenuhi layar dalam tata letak, tanpa tumpang tindih</translation>
         </message>
+        <message>
+            <source>Desktop icons</source>
+            <translation>Ikon desktop</translation>
+        </message>
+        <message>
+            <source>This computer, your files and the Recycle Bin on the desktop</source>
+            <translation>Komputer ini, file Anda, dan Keranjang Sampah di desktop</translation>
+        </message>
     </context>
     <context>
         <name>PairDialog</name>
@@ -12987,6 +13034,14 @@
             <source>Right</source>
             <comment>taskbar on the right edge of the screen</comment>
             <translation>Kanan</translation>
+        </message>
+        <message>
+            <source>Desktop icons</source>
+            <translation>Ikon desktop</translation>
+        </message>
+        <message>
+            <source>Show or hide This computer, your files and the Recycle Bin</source>
+            <translation>Tampilkan atau sembunyikan Komputer ini, file Anda, dan Keranjang Sampah</translation>
         </message>
     </context>
     <context>

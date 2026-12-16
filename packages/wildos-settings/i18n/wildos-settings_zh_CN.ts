@@ -3784,6 +3784,45 @@
         </message>
     </context>
     <context>
+        <name>DesktopIconsPage</name>
+        <message>
+            <source>Choose which of these icons are on the desktop. Your own files and shortcuts there always show; to hide everything, right-click the desktop and turn off Show icons under View.</source>
+            <translation>选择桌面上显示哪些图标。你自己放在桌面上的文件和快捷方式始终显示；要隐藏所有内容，请右键单击桌面，然后在“查看”中关闭“显示桌面图标”。</translation>
+        </message>
+        <message>
+            <source>This computer</source>
+            <translation>这台电脑</translation>
+        </message>
+        <message>
+            <source>Your drives, and the USB sticks and phones you plug in</source>
+            <translation>你的驱动器，以及你插入的 U 盘和手机</translation>
+        </message>
+        <message>
+            <source>Your files</source>
+            <translation>你的文件</translation>
+        </message>
+        <message>
+            <source>Your home folder, with Documents, Downloads and Pictures</source>
+            <translation>你的主文件夹，包含文档、下载和图片</translation>
+        </message>
+        <message>
+            <source>Recycle Bin</source>
+            <translation>回收站</translation>
+        </message>
+        <message>
+            <source>What you delete, until you empty it</source>
+            <translation>你删除的内容，直到你清空它</translation>
+        </message>
+        <message>
+            <source>On</source>
+            <translation>开</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <translation>关</translation>
+        </message>
+    </context>
+    <context>
         <name>DesktopPreview</name>
         <message>
             <source>Current wallpaper, %1</source>
@@ -12674,6 +12713,14 @@
             <source>Windows fill the screen in a layout, without overlapping</source>
             <translation>窗口按布局填满屏幕，互不重叠</translation>
         </message>
+        <message>
+            <source>Desktop icons</source>
+            <translation>桌面图标</translation>
+        </message>
+        <message>
+            <source>This computer, your files and the Recycle Bin on the desktop</source>
+            <translation>桌面上的这台电脑、你的文件和回收站</translation>
+        </message>
     </context>
     <context>
         <name>PairDialog</name>
@@ -12987,6 +13034,14 @@
             <source>Right</source>
             <comment>taskbar on the right edge of the screen</comment>
             <translation>右侧</translation>
+        </message>
+        <message>
+            <source>Desktop icons</source>
+            <translation>桌面图标</translation>
+        </message>
+        <message>
+            <source>Show or hide This computer, your files and the Recycle Bin</source>
+            <translation>显示或隐藏这台电脑、你的文件和回收站</translation>
         </message>
     </context>
     <context>

@@ -3799,6 +3799,45 @@
         </message>
     </context>
     <context>
+        <name>DesktopIconsPage</name>
+        <message>
+            <source>Choose which of these icons are on the desktop. Your own files and shortcuts there always show; to hide everything, right-click the desktop and turn off Show icons under View.</source>
+            <translation>اختر أيًّا من هذه الأيقونات يظهر على سطح المكتب. ملفاتك واختصاراتك الخاصة هناك تظهر دائمًا؛ لإخفاء كل شيء، انقر بزر الماوس الأيمن على سطح المكتب وأوقف إظهار الأيقونات ضمن عرض.</translation>
+        </message>
+        <message>
+            <source>This computer</source>
+            <translation>هذا الكمبيوتر</translation>
+        </message>
+        <message>
+            <source>Your drives, and the USB sticks and phones you plug in</source>
+            <translation>محركات الأقراص لديك، وذواكر USB والهواتف التي توصلها</translation>
+        </message>
+        <message>
+            <source>Your files</source>
+            <translation>ملفاتك</translation>
+        </message>
+        <message>
+            <source>Your home folder, with Documents, Downloads and Pictures</source>
+            <translation>مجلدك الرئيسي، وفيه المستندات والتنزيلات والصور</translation>
+        </message>
+        <message>
+            <source>Recycle Bin</source>
+            <translation>سلة المحذوفات</translation>
+        </message>
+        <message>
+            <source>What you delete, until you empty it</source>
+            <translation>ما تحذفه، إلى أن تفرغها</translation>
+        </message>
+        <message>
+            <source>On</source>
+            <translation>تشغيل</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <translation>إيقاف</translation>
+        </message>
+    </context>
+    <context>
         <name>DesktopPreview</name>
         <message>
             <source>Current wallpaper, %1</source>
@@ -12714,6 +12753,14 @@
             <source>Windows fill the screen in a layout, without overlapping</source>
             <translation>تملأ النوافذ الشاشة بتخطيط، دون تداخل</translation>
         </message>
+        <message>
+            <source>Desktop icons</source>
+            <translation>أيقونات سطح المكتب</translation>
+        </message>
+        <message>
+            <source>This computer, your files and the Recycle Bin on the desktop</source>
+            <translation>هذا الكمبيوتر وملفاتك وسلة المحذوفات على سطح المكتب</translation>
+        </message>
     </context>
     <context>
         <name>PairDialog</name>
@@ -13027,6 +13074,14 @@
             <source>Right</source>
             <comment>taskbar on the right edge of the screen</comment>
             <translation>اليمين</translation>
+        </message>
+        <message>
+            <source>Desktop icons</source>
+            <translation>أيقونات سطح المكتب</translation>
+        </message>
+        <message>
+            <source>Show or hide This computer, your files and the Recycle Bin</source>
+            <translation>إظهار هذا الكمبيوتر وملفاتك وسلة المحذوفات أو إخفاؤها</translation>
         </message>
     </context>
     <context>

@@ -3790,6 +3790,45 @@
         </message>
     </context>
     <context>
+        <name>DesktopIconsPage</name>
+        <message>
+            <source>Choose which of these icons are on the desktop. Your own files and shortcuts there always show; to hide everything, right-click the desktop and turn off Show icons under View.</source>
+            <translation>Pasirinkite, kurios iš šių piktogramų bus darbalaukyje. Jūsų pačių failai ir nuorodos ten rodomi visada; norėdami viską paslėpti, dešiniuoju pelės mygtuku spustelėkite darbalaukį ir meniu „Rodinys“ išjunkite „Rodyti piktogramas“.</translation>
+        </message>
+        <message>
+            <source>This computer</source>
+            <translation>Šis kompiuteris</translation>
+        </message>
+        <message>
+            <source>Your drives, and the USB sticks and phones you plug in</source>
+            <translation>Jūsų diskai ir prijungtos USB atmintinės bei telefonai</translation>
+        </message>
+        <message>
+            <source>Your files</source>
+            <translation>Jūsų failai</translation>
+        </message>
+        <message>
+            <source>Your home folder, with Documents, Downloads and Pictures</source>
+            <translation>Jūsų pagrindinis aplankas su „Dokumentai“, „Atsisiuntimai“ ir „Paveikslėliai“</translation>
+        </message>
+        <message>
+            <source>Recycle Bin</source>
+            <translation>Šiukšlinė</translation>
+        </message>
+        <message>
+            <source>What you delete, until you empty it</source>
+            <translation>Tai, ką ištrinate, kol ją ištuštinsite</translation>
+        </message>
+        <message>
+            <source>On</source>
+            <translation>Įjungta</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <translation>Išjungta</translation>
+        </message>
+    </context>
+    <context>
         <name>DesktopPreview</name>
         <message>
             <source>Current wallpaper, %1</source>
@@ -12690,6 +12729,14 @@
             <source>Windows fill the screen in a layout, without overlapping</source>
             <translation>Langai užpildo ekraną makete, nepersidengdami</translation>
         </message>
+        <message>
+            <source>Desktop icons</source>
+            <translation>Darbalaukio piktogramos</translation>
+        </message>
+        <message>
+            <source>This computer, your files and the Recycle Bin on the desktop</source>
+            <translation>Šis kompiuteris, jūsų failai ir Šiukšlinė darbalaukyje</translation>
+        </message>
     </context>
     <context>
         <name>PairDialog</name>
@@ -13003,6 +13050,14 @@
             <source>Right</source>
             <comment>taskbar on the right edge of the screen</comment>
             <translation>Dešinėje</translation>
+        </message>
+        <message>
+            <source>Desktop icons</source>
+            <translation>Darbalaukio piktogramos</translation>
+        </message>
+        <message>
+            <source>Show or hide This computer, your files and the Recycle Bin</source>
+            <translation>Rodyti arba slėpti „Šis kompiuteris“, jūsų failus ir „Šiukšlinė“</translation>
         </message>
     </context>
     <context>

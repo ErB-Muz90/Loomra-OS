@@ -412,6 +412,14 @@
             <source>Delete</source>
             <translation>ลบ</translation>
         </message>
+        <message>
+            <source>Desktop icon settings</source>
+            <translation>การตั้งค่าไอคอนเดสก์ท็อป</translation>
+        </message>
+        <message>
+            <source>Edit widgets</source>
+            <translation>แก้ไขวิดเจ็ต</translation>
+        </message>
     </context>
     <context>
         <name>ErrorDialog</name>

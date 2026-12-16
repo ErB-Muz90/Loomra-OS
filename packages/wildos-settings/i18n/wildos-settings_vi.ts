@@ -3784,6 +3784,45 @@
         </message>
     </context>
     <context>
+        <name>DesktopIconsPage</name>
+        <message>
+            <source>Choose which of these icons are on the desktop. Your own files and shortcuts there always show; to hide everything, right-click the desktop and turn off Show icons under View.</source>
+            <translation>Chọn những biểu tượng nào trong số này có trên màn hình nền. Tệp và lối tắt của riêng bạn ở đó luôn hiện; để ẩn mọi thứ, hãy bấm chuột phải vào màn hình nền và tắt Hiện biểu tượng trong Xem.</translation>
+        </message>
+        <message>
+            <source>This computer</source>
+            <translation>Máy tính này</translation>
+        </message>
+        <message>
+            <source>Your drives, and the USB sticks and phones you plug in</source>
+            <translation>Các ổ đĩa của bạn, cùng USB và điện thoại bạn cắm vào</translation>
+        </message>
+        <message>
+            <source>Your files</source>
+            <translation>Tệp của bạn</translation>
+        </message>
+        <message>
+            <source>Your home folder, with Documents, Downloads and Pictures</source>
+            <translation>Thư mục chính của bạn, có Tài liệu, Tải xuống và Ảnh</translation>
+        </message>
+        <message>
+            <source>Recycle Bin</source>
+            <translation>Thùng rác</translation>
+        </message>
+        <message>
+            <source>What you delete, until you empty it</source>
+            <translation>Những gì bạn xóa, cho đến khi bạn dọn sạch</translation>
+        </message>
+        <message>
+            <source>On</source>
+            <translation>Bật</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <translation>Tắt</translation>
+        </message>
+    </context>
+    <context>
         <name>DesktopPreview</name>
         <message>
             <source>Current wallpaper, %1</source>
@@ -12674,6 +12713,14 @@
             <source>Windows fill the screen in a layout, without overlapping</source>
             <translation>Các cửa sổ lấp đầy màn hình theo bố cục, không chồng lên nhau</translation>
         </message>
+        <message>
+            <source>Desktop icons</source>
+            <translation>Biểu tượng màn hình nền</translation>
+        </message>
+        <message>
+            <source>This computer, your files and the Recycle Bin on the desktop</source>
+            <translation>Máy tính này, tệp của bạn và Thùng rác trên màn hình nền</translation>
+        </message>
     </context>
     <context>
         <name>PairDialog</name>
@@ -12987,6 +13034,14 @@
             <source>Right</source>
             <comment>taskbar on the right edge of the screen</comment>
             <translation>Phải</translation>
+        </message>
+        <message>
+            <source>Desktop icons</source>
+            <translation>Biểu tượng màn hình nền</translation>
+        </message>
+        <message>
+            <source>Show or hide This computer, your files and the Recycle Bin</source>
+            <translation>Hiện hoặc ẩn Máy tính này, tệp của bạn và Thùng rác</translation>
         </message>
     </context>
     <context>

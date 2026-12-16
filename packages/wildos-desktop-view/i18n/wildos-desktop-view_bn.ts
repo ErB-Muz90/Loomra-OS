@@ -412,6 +412,14 @@
             <source>Delete</source>
             <translation>মুছুন</translation>
         </message>
+        <message>
+            <source>Desktop icon settings</source>
+            <translation>ডেস্কটপ আইকন সেটিংস</translation>
+        </message>
+        <message>
+            <source>Edit widgets</source>
+            <translation>উইজেট সম্পাদনা</translation>
+        </message>
     </context>
     <context>
         <name>ErrorDialog</name>

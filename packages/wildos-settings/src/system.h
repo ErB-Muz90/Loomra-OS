@@ -68,6 +68,8 @@ class System : public QObject
     // use. Read on demand, as it costs a call to plasmashell.
     Q_PROPERTY(bool taskbarAllDesktops READ taskbarAllDesktops NOTIFY taskbarAllDesktopsChanged)
     Q_PROPERTY(bool desktopWidgets READ desktopWidgets NOTIFY desktopWidgetsChanged)
+    // The desktop's system icons, each shown or not: {computer, home, bin}.
+    Q_PROPERTY(QVariantMap desktopIcons READ desktopIcons NOTIFY desktopIconsChanged)
     Q_PROPERTY(bool taskbarWidgets READ taskbarWidgets NOTIFY taskbarWidgetsChanged)
     Q_PROPERTY(QVariantList addedTaskbarWidgets READ addedTaskbarWidgets NOTIFY addedTaskbarWidgetsChanged)
     // Windows mode's status at the taskbar's left end (org.wildos.winmode),
@@ -163,6 +165,7 @@ public:
     void setTaskbarPosition(const QString &position);
     bool taskbarAllDesktops() const { return m_taskbarAllDesktops; }
     bool desktopWidgets() const { return m_desktopWidgets; }
+    QVariantMap desktopIcons() const { return m_desktopIcons; }
     bool taskbarWidgets() const { return m_taskbarWidgets; }
     QVariantList addedTaskbarWidgets() const { return m_addedTaskbarWidgets; }
     bool taskbarWinModeStatus() const { return m_taskbarWinModeStatus; }
@@ -253,6 +256,8 @@ public:
     Q_INVOKABLE void setTaskbarAllDesktops(bool all);
     Q_INVOKABLE void readDesktopWidgets();
     Q_INVOKABLE void setDesktopWidgets(bool allowed);
+    Q_INVOKABLE void readDesktopIcons();
+    Q_INVOKABLE void setDesktopIcon(const QString &icon, bool shown);
     Q_INVOKABLE void readTaskbarWidgets();
     Q_INVOKABLE void setTaskbarWidgets(bool allowed);
     Q_INVOKABLE void openWidgetExplorer();
@@ -303,6 +308,7 @@ Q_SIGNALS:
     void taskbarTopChanged();
     void taskbarAllDesktopsChanged();
     void desktopWidgetsChanged();
+    void desktopIconsChanged();
     void taskbarWidgetsChanged();
     void addedTaskbarWidgetsChanged();
     void taskbarWinModeStatusChanged();
@@ -363,6 +369,7 @@ private:
     QString m_taskbarPosition = QStringLiteral("bottom");
     bool m_taskbarAllDesktops = false;
     bool m_desktopWidgets = false;
+    QVariantMap m_desktopIcons{{QStringLiteral("computer"), true}, {QStringLiteral("home"), true}, {QStringLiteral("bin"), true}};
     bool m_taskbarWidgets = false;
     QVariantList m_addedTaskbarWidgets;
     bool m_taskbarWinModeStatus = true;

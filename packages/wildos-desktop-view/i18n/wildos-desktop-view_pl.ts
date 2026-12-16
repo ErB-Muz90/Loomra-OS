@@ -412,6 +412,14 @@
             <source>Delete</source>
             <translation>Usuń</translation>
         </message>
+        <message>
+            <source>Desktop icon settings</source>
+            <translation>Ustawienia ikon pulpitu</translation>
+        </message>
+        <message>
+            <source>Edit widgets</source>
+            <translation>Edytuj widżety</translation>
+        </message>
     </context>
     <context>
         <name>ErrorDialog</name>

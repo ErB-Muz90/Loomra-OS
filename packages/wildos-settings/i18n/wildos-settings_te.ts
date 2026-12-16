@@ -3787,6 +3787,45 @@
         </message>
     </context>
     <context>
+        <name>DesktopIconsPage</name>
+        <message>
+            <source>Choose which of these icons are on the desktop. Your own files and shortcuts there always show; to hide everything, right-click the desktop and turn off Show icons under View.</source>
+            <translation>ఈ చిహ్నాలలో ఏవి డెస్క్‌టాప్‌పై ఉండాలో ఎంచుకోండి. అక్కడ మీ స్వంత ఫైల్‌లు మరియు షార్ట్‌కట్‌లు ఎల్లప్పుడూ కనిపిస్తాయి; అన్నింటినీ దాచడానికి, డెస్క్‌టాప్‌పై రైట్-క్లిక్ చేసి వీక్షణలో చిహ్నాలను చూపించును ఆఫ్ చేయండి.</translation>
+        </message>
+        <message>
+            <source>This computer</source>
+            <translation>ఈ కంప్యూటర్</translation>
+        </message>
+        <message>
+            <source>Your drives, and the USB sticks and phones you plug in</source>
+            <translation>మీ డ్రైవ్‌లు, మరియు మీరు ప్లగ్ చేసే USB స్టిక్‌లు, ఫోన్‌లు</translation>
+        </message>
+        <message>
+            <source>Your files</source>
+            <translation>మీ ఫైల్‌లు</translation>
+        </message>
+        <message>
+            <source>Your home folder, with Documents, Downloads and Pictures</source>
+            <translation>పత్రాలు, డౌన్‌లోడ్‌లు, చిత్రాలు ఉన్న మీ హోమ్ ఫోల్డర్</translation>
+        </message>
+        <message>
+            <source>Recycle Bin</source>
+            <translation>రీసైకిల్ బిన్</translation>
+        </message>
+        <message>
+            <source>What you delete, until you empty it</source>
+            <translation>మీరు తొలగించేవి, దాన్ని ఖాళీ చేసే వరకు</translation>
+        </message>
+        <message>
+            <source>On</source>
+            <translation>ఆన్</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <translation>ఆఫ్</translation>
+        </message>
+    </context>
+    <context>
         <name>DesktopPreview</name>
         <message>
             <source>Current wallpaper, %1</source>
@@ -12682,6 +12721,14 @@
             <source>Windows fill the screen in a layout, without overlapping</source>
             <translation>లేఅవుట్‌లో విండోలు ఒకదానిపై ఒకటి పడకుండా స్క్రీన్‌ను నింపుతాయి</translation>
         </message>
+        <message>
+            <source>Desktop icons</source>
+            <translation>డెస్క్‌టాప్ చిహ్నాలు</translation>
+        </message>
+        <message>
+            <source>This computer, your files and the Recycle Bin on the desktop</source>
+            <translation>డెస్క్‌టాప్‌పై ఈ కంప్యూటర్, మీ ఫైల్‌లు మరియు రీసైకిల్ బిన్</translation>
+        </message>
     </context>
     <context>
         <name>PairDialog</name>
@@ -12995,6 +13042,14 @@
             <source>Right</source>
             <comment>taskbar on the right edge of the screen</comment>
             <translation>కుడి</translation>
+        </message>
+        <message>
+            <source>Desktop icons</source>
+            <translation>డెస్క్‌టాప్ చిహ్నాలు</translation>
+        </message>
+        <message>
+            <source>Show or hide This computer, your files and the Recycle Bin</source>
+            <translation>ఈ కంప్యూటర్, మీ ఫైల్‌లు మరియు రీసైకిల్ బిన్ను చూపించు లేదా దాచు</translation>
         </message>
     </context>
     <context>

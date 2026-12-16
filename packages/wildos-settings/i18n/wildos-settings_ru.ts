@@ -3790,6 +3790,45 @@
         </message>
     </context>
     <context>
+        <name>DesktopIconsPage</name>
+        <message>
+            <source>Choose which of these icons are on the desktop. Your own files and shortcuts there always show; to hide everything, right-click the desktop and turn off Show icons under View.</source>
+            <translation>Выберите, какие из этих значков будут на рабочем столе. Ваши собственные файлы и ярлыки там видны всегда; чтобы скрыть всё, щёлкните рабочий стол правой кнопкой мыши и отключите «Показать значки» в меню «Вид».</translation>
+        </message>
+        <message>
+            <source>This computer</source>
+            <translation>Этот компьютер</translation>
+        </message>
+        <message>
+            <source>Your drives, and the USB sticks and phones you plug in</source>
+            <translation>Ваши диски, а также подключённые USB-накопители и телефоны</translation>
+        </message>
+        <message>
+            <source>Your files</source>
+            <translation>Ваши файлы</translation>
+        </message>
+        <message>
+            <source>Your home folder, with Documents, Downloads and Pictures</source>
+            <translation>Ваша домашняя папка с папками «Документы», «Загрузки» и «Изображения»</translation>
+        </message>
+        <message>
+            <source>Recycle Bin</source>
+            <translation>Корзина</translation>
+        </message>
+        <message>
+            <source>What you delete, until you empty it</source>
+            <translation>То, что вы удаляете, пока вы её не очистите</translation>
+        </message>
+        <message>
+            <source>On</source>
+            <translation>Вкл.</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <translation>Откл.</translation>
+        </message>
+    </context>
+    <context>
         <name>DesktopPreview</name>
         <message>
             <source>Current wallpaper, %1</source>
@@ -12690,6 +12729,14 @@
             <source>Windows fill the screen in a layout, without overlapping</source>
             <translation>Окна заполняют экран по макету без перекрытия</translation>
         </message>
+        <message>
+            <source>Desktop icons</source>
+            <translation>Значки рабочего стола</translation>
+        </message>
+        <message>
+            <source>This computer, your files and the Recycle Bin on the desktop</source>
+            <translation>Этот компьютер, ваши файлы и Корзина на рабочем столе</translation>
+        </message>
     </context>
     <context>
         <name>PairDialog</name>
@@ -13003,6 +13050,14 @@
             <source>Right</source>
             <comment>taskbar on the right edge of the screen</comment>
             <translation>Справа</translation>
+        </message>
+        <message>
+            <source>Desktop icons</source>
+            <translation>Значки рабочего стола</translation>
+        </message>
+        <message>
+            <source>Show or hide This computer, your files and the Recycle Bin</source>
+            <translation>Показать или скрыть «Этот компьютер», ваши файлы и «Корзина»</translation>
         </message>
     </context>
     <context>

@@ -3790,6 +3790,45 @@
         </message>
     </context>
     <context>
+        <name>DesktopIconsPage</name>
+        <message>
+            <source>Choose which of these icons are on the desktop. Your own files and shortcuts there always show; to hide everything, right-click the desktop and turn off Show icons under View.</source>
+            <translation>Vyberte, které z těchto ikon budou na ploše. Vaše vlastní soubory a zástupci se tam zobrazují vždy; chcete-li skrýt vše, klikněte pravým tlačítkem na plochu a v nabídce Zobrazení vypněte Zobrazit ikony.</translation>
+        </message>
+        <message>
+            <source>This computer</source>
+            <translation>Tento počítač</translation>
+        </message>
+        <message>
+            <source>Your drives, and the USB sticks and phones you plug in</source>
+            <translation>Vaše disky a flash disky a telefony, které připojíte</translation>
+        </message>
+        <message>
+            <source>Your files</source>
+            <translation>Vaše soubory</translation>
+        </message>
+        <message>
+            <source>Your home folder, with Documents, Downloads and Pictures</source>
+            <translation>Vaše domovská složka s Dokumenty, Stažené soubory a Obrázky</translation>
+        </message>
+        <message>
+            <source>Recycle Bin</source>
+            <translation>Koš</translation>
+        </message>
+        <message>
+            <source>What you delete, until you empty it</source>
+            <translation>Co smažete, dokud ho nevysypete</translation>
+        </message>
+        <message>
+            <source>On</source>
+            <translation>Zapnuto</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <translation>Vypnuto</translation>
+        </message>
+    </context>
+    <context>
         <name>DesktopPreview</name>
         <message>
             <source>Current wallpaper, %1</source>
@@ -12690,6 +12729,14 @@
             <source>Windows fill the screen in a layout, without overlapping</source>
             <translation>Okna vyplní obrazovku v rozložení, bez překrývání</translation>
         </message>
+        <message>
+            <source>Desktop icons</source>
+            <translation>Ikony na ploše</translation>
+        </message>
+        <message>
+            <source>This computer, your files and the Recycle Bin on the desktop</source>
+            <translation>Tento počítač, vaše soubory a Koš na ploše</translation>
+        </message>
     </context>
     <context>
         <name>PairDialog</name>
@@ -13003,6 +13050,14 @@
             <source>Right</source>
             <comment>taskbar on the right edge of the screen</comment>
             <translation>Vpravo</translation>
+        </message>
+        <message>
+            <source>Desktop icons</source>
+            <translation>Ikony na ploše</translation>
+        </message>
+        <message>
+            <source>Show or hide This computer, your files and the Recycle Bin</source>
+            <translation>Zobrazit nebo skrýt Tento počítač, vaše soubory a Koš</translation>
         </message>
     </context>
     <context>

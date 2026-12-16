@@ -3787,6 +3787,45 @@
         </message>
     </context>
     <context>
+        <name>DesktopIconsPage</name>
+        <message>
+            <source>Choose which of these icons are on the desktop. Your own files and shortcuts there always show; to hide everything, right-click the desktop and turn off Show icons under View.</source>
+            <translation>Choisissez lesquelles de ces icônes figurent sur le Bureau. Vos propres fichiers et raccourcis y sont toujours affichés ; pour tout masquer, faites un clic droit sur le Bureau et désactivez Afficher les icônes dans Affichage.</translation>
+        </message>
+        <message>
+            <source>This computer</source>
+            <translation>Ce PC</translation>
+        </message>
+        <message>
+            <source>Your drives, and the USB sticks and phones you plug in</source>
+            <translation>Vos disques, et les clés USB et téléphones que vous branchez</translation>
+        </message>
+        <message>
+            <source>Your files</source>
+            <translation>Vos fichiers</translation>
+        </message>
+        <message>
+            <source>Your home folder, with Documents, Downloads and Pictures</source>
+            <translation>Votre dossier personnel, avec Documents, Téléchargements et Images</translation>
+        </message>
+        <message>
+            <source>Recycle Bin</source>
+            <translation>Corbeille</translation>
+        </message>
+        <message>
+            <source>What you delete, until you empty it</source>
+            <translation>Ce que vous supprimez, jusqu'à ce que vous la vidiez</translation>
+        </message>
+        <message>
+            <source>On</source>
+            <translation>Activé</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <translation>Désactivé</translation>
+        </message>
+    </context>
+    <context>
         <name>DesktopPreview</name>
         <message>
             <source>Current wallpaper, %1</source>
@@ -12682,6 +12721,14 @@
             <source>Windows fill the screen in a layout, without overlapping</source>
             <translation>Les fenêtres remplissent l'écran selon une disposition, sans se chevaucher</translation>
         </message>
+        <message>
+            <source>Desktop icons</source>
+            <translation>Icônes du Bureau</translation>
+        </message>
+        <message>
+            <source>This computer, your files and the Recycle Bin on the desktop</source>
+            <translation>Ce PC, vos fichiers et la Corbeille sur le Bureau</translation>
+        </message>
     </context>
     <context>
         <name>PairDialog</name>
@@ -12995,6 +13042,14 @@
             <source>Right</source>
             <comment>taskbar on the right edge of the screen</comment>
             <translation>Droite</translation>
+        </message>
+        <message>
+            <source>Desktop icons</source>
+            <translation>Icônes du Bureau</translation>
+        </message>
+        <message>
+            <source>Show or hide This computer, your files and the Recycle Bin</source>
+            <translation>Afficher ou masquer Ce PC, vos fichiers et la Corbeille</translation>
         </message>
     </context>
     <context>

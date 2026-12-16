@@ -412,6 +412,14 @@
             <source>Delete</source>
             <translation>Poista</translation>
         </message>
+        <message>
+            <source>Desktop icon settings</source>
+            <translation>Työpöydän kuvakeasetukset</translation>
+        </message>
+        <message>
+            <source>Edit widgets</source>
+            <translation>Muokkaa pienoisohjelmia</translation>
+        </message>
     </context>
     <context>
         <name>ErrorDialog</name>

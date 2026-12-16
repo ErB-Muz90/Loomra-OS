@@ -412,6 +412,14 @@
             <source>Delete</source>
             <translation>Törlés</translation>
         </message>
+        <message>
+            <source>Desktop icon settings</source>
+            <translation>Asztali ikonok beállításai</translation>
+        </message>
+        <message>
+            <source>Edit widgets</source>
+            <translation>Widgetek szerkesztése</translation>
+        </message>
     </context>
     <context>
         <name>ErrorDialog</name>

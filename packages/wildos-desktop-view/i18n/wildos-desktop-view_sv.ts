@@ -412,6 +412,14 @@
             <source>Delete</source>
             <translation>Ta bort</translation>
         </message>
+        <message>
+            <source>Desktop icon settings</source>
+            <translation>Inställningar för skrivbordsikoner</translation>
+        </message>
+        <message>
+            <source>Edit widgets</source>
+            <translation>Redigera widgetar</translation>
+        </message>
     </context>
     <context>
         <name>ErrorDialog</name>

@@ -412,6 +412,14 @@
             <source>Delete</source>
             <translation>Hapus</translation>
         </message>
+        <message>
+            <source>Desktop icon settings</source>
+            <translation>Pengaturan ikon desktop</translation>
+        </message>
+        <message>
+            <source>Edit widgets</source>
+            <translation>Edit widget</translation>
+        </message>
     </context>
     <context>
         <name>ErrorDialog</name>

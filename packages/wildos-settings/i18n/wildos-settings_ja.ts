@@ -3784,6 +3784,45 @@
         </message>
     </context>
     <context>
+        <name>DesktopIconsPage</name>
+        <message>
+            <source>Choose which of these icons are on the desktop. Your own files and shortcuts there always show; to hide everything, right-click the desktop and turn off Show icons under View.</source>
+            <translation>デスクトップに置くアイコンを選びます。デスクトップにあるあなた自身のファイルやショートカットは常に表示されます。すべてを非表示にするには、デスクトップを右クリックし、[表示] の [デスクトップ アイコンを表示] をオフにします。</translation>
+        </message>
+        <message>
+            <source>This computer</source>
+            <translation>PC</translation>
+        </message>
+        <message>
+            <source>Your drives, and the USB sticks and phones you plug in</source>
+            <translation>ドライブと、接続した USB メモリやスマートフォン</translation>
+        </message>
+        <message>
+            <source>Your files</source>
+            <translation>あなたのファイル</translation>
+        </message>
+        <message>
+            <source>Your home folder, with Documents, Downloads and Pictures</source>
+            <translation>ドキュメント、ダウンロード、ピクチャが入ったホーム フォルダー</translation>
+        </message>
+        <message>
+            <source>Recycle Bin</source>
+            <translation>ごみ箱</translation>
+        </message>
+        <message>
+            <source>What you delete, until you empty it</source>
+            <translation>削除したもの (空にするまで)</translation>
+        </message>
+        <message>
+            <source>On</source>
+            <translation>オン</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <translation>オフ</translation>
+        </message>
+    </context>
+    <context>
         <name>DesktopPreview</name>
         <message>
             <source>Current wallpaper, %1</source>
@@ -12674,6 +12713,14 @@
             <source>Windows fill the screen in a layout, without overlapping</source>
             <translation>ウィンドウがレイアウトに沿って、重ならずに画面を埋めます</translation>
         </message>
+        <message>
+            <source>Desktop icons</source>
+            <translation>デスクトップ アイコン</translation>
+        </message>
+        <message>
+            <source>This computer, your files and the Recycle Bin on the desktop</source>
+            <translation>デスクトップのPC、あなたのファイル、ごみ箱</translation>
+        </message>
     </context>
     <context>
         <name>PairDialog</name>
@@ -12987,6 +13034,14 @@
             <source>Right</source>
             <comment>taskbar on the right edge of the screen</comment>
             <translation>右</translation>
+        </message>
+        <message>
+            <source>Desktop icons</source>
+            <translation>デスクトップ アイコン</translation>
+        </message>
+        <message>
+            <source>Show or hide This computer, your files and the Recycle Bin</source>
+            <translation>PC、あなたのファイル、ごみ箱の表示/非表示</translation>
         </message>
     </context>
     <context>

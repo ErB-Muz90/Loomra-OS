@@ -3787,6 +3787,45 @@
         </message>
     </context>
     <context>
+        <name>DesktopIconsPage</name>
+        <message>
+            <source>Choose which of these icons are on the desktop. Your own files and shortcuts there always show; to hide everything, right-click the desktop and turn off Show icons under View.</source>
+            <translation>இந்த ஐகான்களில் எவை டெஸ்க்டாப்பில் இருக்க வேண்டும் என்பதைத் தேர்வுசெய்யவும். அங்குள்ள உங்கள் சொந்தக் கோப்புகளும் குறுக்குவழிகளும் எப்போதும் தெரியும்; அனைத்தையும் மறைக்க, டெஸ்க்டாப்பில் வலது கிளிக் செய்து காட்சி என்பதில் ஐகான்களைக் காட்டு என்பதை முடக்கவும்.</translation>
+        </message>
+        <message>
+            <source>This computer</source>
+            <translation>இந்தக் கணினி</translation>
+        </message>
+        <message>
+            <source>Your drives, and the USB sticks and phones you plug in</source>
+            <translation>உங்கள் இயக்ககங்கள், நீங்கள் இணைக்கும் USB ஸ்டிக்குகள் மற்றும் ஃபோன்கள்</translation>
+        </message>
+        <message>
+            <source>Your files</source>
+            <translation>உங்கள் கோப்புகள்</translation>
+        </message>
+        <message>
+            <source>Your home folder, with Documents, Downloads and Pictures</source>
+            <translation>ஆவணங்கள், பதிவிறக்கங்கள், படங்கள் உள்ள உங்கள் முகப்புக் கோப்புறை</translation>
+        </message>
+        <message>
+            <source>Recycle Bin</source>
+            <translation>மறுசுழற்சி தொட்டி</translation>
+        </message>
+        <message>
+            <source>What you delete, until you empty it</source>
+            <translation>நீங்கள் நீக்குபவை, அதைக் காலியாக்கும் வரை</translation>
+        </message>
+        <message>
+            <source>On</source>
+            <translation>இயக்கத்தில்</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <translation>முடக்கத்தில்</translation>
+        </message>
+    </context>
+    <context>
         <name>DesktopPreview</name>
         <message>
             <source>Current wallpaper, %1</source>
@@ -12682,6 +12721,14 @@
             <source>Windows fill the screen in a layout, without overlapping</source>
             <translation>ஒரு தளவமைப்பில் சாளரங்கள் ஒன்றின் மேல் ஒன்று விழாமல் திரையை நிரப்பும்</translation>
         </message>
+        <message>
+            <source>Desktop icons</source>
+            <translation>டெஸ்க்டாப் ஐகான்கள்</translation>
+        </message>
+        <message>
+            <source>This computer, your files and the Recycle Bin on the desktop</source>
+            <translation>டெஸ்க்டாப்பில் இந்தக் கணினி, உங்கள் கோப்புகள் மற்றும் மறுசுழற்சி தொட்டி</translation>
+        </message>
     </context>
     <context>
         <name>PairDialog</name>
@@ -12995,6 +13042,14 @@
             <source>Right</source>
             <comment>taskbar on the right edge of the screen</comment>
             <translation>வலது</translation>
+        </message>
+        <message>
+            <source>Desktop icons</source>
+            <translation>டெஸ்க்டாப் ஐகான்கள்</translation>
+        </message>
+        <message>
+            <source>Show or hide This computer, your files and the Recycle Bin</source>
+            <translation>இந்தக் கணினி, உங்கள் கோப்புகள் மற்றும் மறுசுழற்சி தொட்டி ஆகியவற்றைக் காட்டு அல்லது மறை</translation>
         </message>
     </context>
     <context>

@@ -412,6 +412,14 @@
             <source>Delete</source>
             <translation>Xóa</translation>
         </message>
+        <message>
+            <source>Desktop icon settings</source>
+            <translation>Cài đặt biểu tượng màn hình nền</translation>
+        </message>
+        <message>
+            <source>Edit widgets</source>
+            <translation>Sửa tiện ích</translation>
+        </message>
     </context>
     <context>
         <name>ErrorDialog</name>

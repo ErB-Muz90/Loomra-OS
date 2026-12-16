@@ -3787,6 +3787,45 @@
         </message>
     </context>
     <context>
+        <name>DesktopIconsPage</name>
+        <message>
+            <source>Choose which of these icons are on the desktop. Your own files and shortcuts there always show; to hide everything, right-click the desktop and turn off Show icons under View.</source>
+            <translation>Valitse, mitkä näistä kuvakkeista ovat työpöydällä. Omat tiedostosi ja pikakuvakkeesi näkyvät siellä aina; piilota kaikki napsauttamalla työpöytää hiiren kakkospainikkeella ja poistamalla Näytä-valikosta Näytä kuvakkeet käytöstä.</translation>
+        </message>
+        <message>
+            <source>This computer</source>
+            <translation>Tämä tietokone</translation>
+        </message>
+        <message>
+            <source>Your drives, and the USB sticks and phones you plug in</source>
+            <translation>Asemasi sekä liittämäsi USB-tikut ja puhelimet</translation>
+        </message>
+        <message>
+            <source>Your files</source>
+            <translation>Tiedostosi</translation>
+        </message>
+        <message>
+            <source>Your home folder, with Documents, Downloads and Pictures</source>
+            <translation>Kotikansiosi, jossa ovat Asiakirjat, Lataukset ja Kuvat</translation>
+        </message>
+        <message>
+            <source>Recycle Bin</source>
+            <translation>Roskakori</translation>
+        </message>
+        <message>
+            <source>What you delete, until you empty it</source>
+            <translation>Poistamasi kohteet, kunnes tyhjennät sen</translation>
+        </message>
+        <message>
+            <source>On</source>
+            <translation>Käytössä</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <translation>Ei käytössä</translation>
+        </message>
+    </context>
+    <context>
         <name>DesktopPreview</name>
         <message>
             <source>Current wallpaper, %1</source>
@@ -12682,6 +12721,14 @@
             <source>Windows fill the screen in a layout, without overlapping</source>
             <translation>Ikkunat täyttävät näytön asettelussa menemättä päällekkäin</translation>
         </message>
+        <message>
+            <source>Desktop icons</source>
+            <translation>Työpöydän kuvakkeet</translation>
+        </message>
+        <message>
+            <source>This computer, your files and the Recycle Bin on the desktop</source>
+            <translation>Tämä tietokone, tiedostosi ja Roskakori työpöydällä</translation>
+        </message>
     </context>
     <context>
         <name>PairDialog</name>
@@ -12995,6 +13042,14 @@
             <source>Right</source>
             <comment>taskbar on the right edge of the screen</comment>
             <translation>Oikealla</translation>
+        </message>
+        <message>
+            <source>Desktop icons</source>
+            <translation>Työpöydän kuvakkeet</translation>
+        </message>
+        <message>
+            <source>Show or hide This computer, your files and the Recycle Bin</source>
+            <translation>Näytä tai piilota Tämä tietokone, tiedostosi ja Roskakori</translation>
         </message>
     </context>
     <context>

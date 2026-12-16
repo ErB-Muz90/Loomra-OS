@@ -3790,6 +3790,45 @@
         </message>
     </context>
     <context>
+        <name>DesktopIconsPage</name>
+        <message>
+            <source>Choose which of these icons are on the desktop. Your own files and shortcuts there always show; to hide everything, right-click the desktop and turn off Show icons under View.</source>
+            <translation>Izvēlieties, kuras no šīm ikonām ir darbvirsmā. Jūsu pašu faili un saīsnes tur vienmēr ir redzami; lai paslēptu visu, ar peles labo pogu noklikšķiniet uz darbvirsmas un izvēlnē “Skats” izslēdziet “Rādīt ikonas”.</translation>
+        </message>
+        <message>
+            <source>This computer</source>
+            <translation>Šis dators</translation>
+        </message>
+        <message>
+            <source>Your drives, and the USB sticks and phones you plug in</source>
+            <translation>Jūsu diski un pievienotās USB zibatmiņas un tālruņi</translation>
+        </message>
+        <message>
+            <source>Your files</source>
+            <translation>Jūsu faili</translation>
+        </message>
+        <message>
+            <source>Your home folder, with Documents, Downloads and Pictures</source>
+            <translation>Jūsu mājas mape ar “Dokumenti”, “Lejupielādes” un “Attēli”</translation>
+        </message>
+        <message>
+            <source>Recycle Bin</source>
+            <translation>Atkritne</translation>
+        </message>
+        <message>
+            <source>What you delete, until you empty it</source>
+            <translation>Tas, ko izdzēšat, līdz to iztukšojat</translation>
+        </message>
+        <message>
+            <source>On</source>
+            <translation>Ieslēgts</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <translation>Izslēgts</translation>
+        </message>
+    </context>
+    <context>
         <name>DesktopPreview</name>
         <message>
             <source>Current wallpaper, %1</source>
@@ -12690,6 +12729,14 @@
             <source>Windows fill the screen in a layout, without overlapping</source>
             <translation>Logi aizpilda ekrānu izkārtojumā, nepārklājoties</translation>
         </message>
+        <message>
+            <source>Desktop icons</source>
+            <translation>Darbvirsmas ikonas</translation>
+        </message>
+        <message>
+            <source>This computer, your files and the Recycle Bin on the desktop</source>
+            <translation>Šis dators, jūsu faili un Atkritne darbvirsmā</translation>
+        </message>
     </context>
     <context>
         <name>PairDialog</name>
@@ -13003,6 +13050,14 @@
             <source>Right</source>
             <comment>taskbar on the right edge of the screen</comment>
             <translation>Pa labi</translation>
+        </message>
+        <message>
+            <source>Desktop icons</source>
+            <translation>Darbvirsmas ikonas</translation>
+        </message>
+        <message>
+            <source>Show or hide This computer, your files and the Recycle Bin</source>
+            <translation>Rādīt vai paslēpt “Šis dators”, jūsu failus un “Atkritne”</translation>
         </message>
     </context>
     <context>

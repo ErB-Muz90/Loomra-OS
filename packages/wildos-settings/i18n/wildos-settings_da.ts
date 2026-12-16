@@ -3787,6 +3787,45 @@
         </message>
     </context>
     <context>
+        <name>DesktopIconsPage</name>
+        <message>
+            <source>Choose which of these icons are on the desktop. Your own files and shortcuts there always show; to hide everything, right-click the desktop and turn off Show icons under View.</source>
+            <translation>Vælg, hvilke af disse ikoner der er på skrivebordet. Dine egne filer og genveje der vises altid; for at skjule det hele skal du højreklikke på skrivebordet og slå Vis ikoner fra under Vis.</translation>
+        </message>
+        <message>
+            <source>This computer</source>
+            <translation>Denne pc</translation>
+        </message>
+        <message>
+            <source>Your drives, and the USB sticks and phones you plug in</source>
+            <translation>Dine drev og de USB-nøgler og telefoner, du sætter i</translation>
+        </message>
+        <message>
+            <source>Your files</source>
+            <translation>Dine filer</translation>
+        </message>
+        <message>
+            <source>Your home folder, with Documents, Downloads and Pictures</source>
+            <translation>Din hjemmemappe med Dokumenter, Overførsler og Billeder</translation>
+        </message>
+        <message>
+            <source>Recycle Bin</source>
+            <translation>Papirkurv</translation>
+        </message>
+        <message>
+            <source>What you delete, until you empty it</source>
+            <translation>Det, du sletter, indtil du tømmer den</translation>
+        </message>
+        <message>
+            <source>On</source>
+            <translation>Til</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <translation>Fra</translation>
+        </message>
+    </context>
+    <context>
         <name>DesktopPreview</name>
         <message>
             <source>Current wallpaper, %1</source>
@@ -12682,6 +12721,14 @@
             <source>Windows fill the screen in a layout, without overlapping</source>
             <translation>Vinduer fylder skærmen i et layout uden at overlappe</translation>
         </message>
+        <message>
+            <source>Desktop icons</source>
+            <translation>Skrivebordsikoner</translation>
+        </message>
+        <message>
+            <source>This computer, your files and the Recycle Bin on the desktop</source>
+            <translation>Denne pc, dine filer og Papirkurv på skrivebordet</translation>
+        </message>
     </context>
     <context>
         <name>PairDialog</name>
@@ -12995,6 +13042,14 @@
             <source>Right</source>
             <comment>taskbar on the right edge of the screen</comment>
             <translation>Højre</translation>
+        </message>
+        <message>
+            <source>Desktop icons</source>
+            <translation>Skrivebordsikoner</translation>
+        </message>
+        <message>
+            <source>Show or hide This computer, your files and the Recycle Bin</source>
+            <translation>Vis eller skjul Denne pc, dine filer og Papirkurv</translation>
         </message>
     </context>
     <context>

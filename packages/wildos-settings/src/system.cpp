@@ -1596,6 +1596,58 @@ void System::setDesktopWidgets(bool allowed)
     Q_EMIT desktopWidgetsChanged();
 }
 
+// The system icons on the desktop (org.wildos.desktop's showComputer,
+// showHome and showBin), which every desktop applies as they change.
+namespace
+{
+QString desktopIconKey(const QString &icon)
+{
+    if (icon == QLatin1String("computer")) {
+        return QStringLiteral("showComputer");
+    }
+    if (icon == QLatin1String("home")) {
+        return QStringLiteral("showHome");
+    }
+    if (icon == QLatin1String("bin")) {
+        return QStringLiteral("showBin");
+    }
+    return {};
+}
+}
+
+void System::readDesktopIcons()
+{
+    const QString read = evaluatePlasmaScript(desktopsScript
+        + QStringLiteral("if (d.length) { d[0].currentConfigGroup = ['General'];"
+                         " print([d[0].readConfig('showComputer', true), d[0].readConfig('showHome', true), d[0].readConfig('showBin', true)].join(',')); }"));
+    const QStringList values = read.split(QLatin1Char(','));
+    if (values.size() != 3) {
+        return;
+    }
+    const QVariantMap icons{
+        {QStringLiteral("computer"), values.at(0) != QLatin1String("false")},
+        {QStringLiteral("home"), values.at(1) != QLatin1String("false")},
+        {QStringLiteral("bin"), values.at(2) != QLatin1String("false")},
+    };
+    if (icons != m_desktopIcons) {
+        m_desktopIcons = icons;
+        Q_EMIT desktopIconsChanged();
+    }
+}
+
+void System::setDesktopIcon(const QString &icon, bool shown)
+{
+    const QString key = desktopIconKey(icon);
+    if (key.isEmpty()) {
+        return;
+    }
+    evaluatePlasmaScript(desktopsScript
+        + QStringLiteral("d.forEach(function (x) { x.currentConfigGroup = ['General']; x.writeConfig('%1', %2); x.reloadConfig(); });")
+              .arg(key, shown ? QStringLiteral("true") : QStringLiteral("false")));
+    m_desktopIcons.insert(icon, shown);
+    Q_EMIT desktopIconsChanged();
+}
+
 // The taskbar is locked so it can't be taken apart by accident (the
 // look-and-feel layout locks the panel and each of its widgets). Widgets on
 // the taskbar lift that lock, and locking again puts it back the same way.

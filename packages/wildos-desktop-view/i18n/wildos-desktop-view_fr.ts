@@ -412,6 +412,14 @@
             <source>Dedicated graphics card</source>
             <translation>Carte graphique dédiée</translation>
         </message>
+        <message>
+            <source>Desktop icon settings</source>
+            <translation>Paramètres des icônes du Bureau</translation>
+        </message>
+        <message>
+            <source>Edit widgets</source>
+            <translation>Modifier les widgets</translation>
+        </message>
     </context>
     <context>
         <name>ErrorDialog</name>

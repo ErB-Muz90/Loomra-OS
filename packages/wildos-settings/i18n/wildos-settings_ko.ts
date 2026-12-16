@@ -3784,6 +3784,45 @@
         </message>
     </context>
     <context>
+        <name>DesktopIconsPage</name>
+        <message>
+            <source>Choose which of these icons are on the desktop. Your own files and shortcuts there always show; to hide everything, right-click the desktop and turn off Show icons under View.</source>
+            <translation>바탕 화면에 표시할 아이콘을 선택하세요. 바탕 화면에 있는 내 파일과 바로 가기는 항상 표시됩니다. 모두 숨기려면 바탕 화면을 마우스 오른쪽 단추로 클릭하고 보기에서 아이콘 표시을(를) 끄세요.</translation>
+        </message>
+        <message>
+            <source>This computer</source>
+            <translation>내 PC</translation>
+        </message>
+        <message>
+            <source>Your drives, and the USB sticks and phones you plug in</source>
+            <translation>드라이브와 연결한 USB 메모리 및 휴대폰</translation>
+        </message>
+        <message>
+            <source>Your files</source>
+            <translation>내 파일</translation>
+        </message>
+        <message>
+            <source>Your home folder, with Documents, Downloads and Pictures</source>
+            <translation>문서, 다운로드, 사진이(가) 있는 홈 폴더</translation>
+        </message>
+        <message>
+            <source>Recycle Bin</source>
+            <translation>휴지통</translation>
+        </message>
+        <message>
+            <source>What you delete, until you empty it</source>
+            <translation>삭제한 항목(비울 때까지)</translation>
+        </message>
+        <message>
+            <source>On</source>
+            <translation>켬</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <translation>꺼짐</translation>
+        </message>
+    </context>
+    <context>
         <name>DesktopPreview</name>
         <message>
             <source>Current wallpaper, %1</source>
@@ -12674,6 +12713,14 @@
             <source>Windows fill the screen in a layout, without overlapping</source>
             <translation>레이아웃에 맞춰 창이 겹치지 않고 화면을 채움</translation>
         </message>
+        <message>
+            <source>Desktop icons</source>
+            <translation>바탕 화면 아이콘</translation>
+        </message>
+        <message>
+            <source>This computer, your files and the Recycle Bin on the desktop</source>
+            <translation>바탕 화면의 내 PC, 내 파일, 휴지통</translation>
+        </message>
     </context>
     <context>
         <name>PairDialog</name>
@@ -12987,6 +13034,14 @@
             <source>Right</source>
             <comment>taskbar on the right edge of the screen</comment>
             <translation>오른쪽</translation>
+        </message>
+        <message>
+            <source>Desktop icons</source>
+            <translation>바탕 화면 아이콘</translation>
+        </message>
+        <message>
+            <source>Show or hide This computer, your files and the Recycle Bin</source>
+            <translation>내 PC, 내 파일, 휴지통 표시 또는 숨기기</translation>
         </message>
     </context>
     <context>

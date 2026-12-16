@@ -412,6 +412,14 @@
             <source>Delete</source>
             <translation>Dzēst</translation>
         </message>
+        <message>
+            <source>Desktop icon settings</source>
+            <translation>Darbvirsmas ikonu iestatījumi</translation>
+        </message>
+        <message>
+            <source>Edit widgets</source>
+            <translation>Rediģēt logrīkus</translation>
+        </message>
     </context>
     <context>
         <name>ErrorDialog</name>

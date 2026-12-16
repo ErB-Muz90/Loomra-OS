@@ -16,7 +16,9 @@ class KCoreDirLister;
 
 // What the desktop shows: This computer, the Home folder (named after the
 // user), the Recycle Bin, then everything in ~/Desktop, kept in the chosen
-// sort order with the three system icons first, as on Windows.
+// sort order with the three system icons first, as on Windows. Each system
+// icon can be left off (Settings > Personalisation > Desktop icons); a
+// hidden one keeps its place for when it comes back.
 //
 // The model also places the icons. Each icon sits in a cell of a grid that
 // fills the screen top to bottom, then left to right. Where the user has
@@ -44,6 +46,9 @@ class DesktopModel : public QAbstractListModel
     Q_PROPERTY(qreal areaHeight READ areaHeight WRITE setAreaHeight NOTIFY geometryChanged)
     Q_PROPERTY(QString positions READ positions WRITE setPositions NOTIFY positionsChanged)
     Q_PROPERTY(bool listing READ listing NOTIFY listingChanged)
+    Q_PROPERTY(bool showComputer READ showComputer WRITE setShowComputer NOTIFY systemIconsChanged)
+    Q_PROPERTY(bool showHome READ showHome WRITE setShowHome NOTIFY systemIconsChanged)
+    Q_PROPERTY(bool showBin READ showBin WRITE setShowBin NOTIFY systemIconsChanged)
 
 public:
     enum Roles {
@@ -98,6 +103,12 @@ public:
     QString positions() const;
     void setPositions(const QString &json);
     bool listing() const { return m_listing; }
+    bool showComputer() const { return m_showComputer; }
+    void setShowComputer(bool on);
+    bool showHome() const { return m_showHome; }
+    void setShowHome(bool on);
+    bool showBin() const { return m_showBin; }
+    void setShowBin(bool on);
 
     Q_INVOKABLE QUrl urlAt(int row) const;
     Q_INVOKABLE QString kindAt(int row) const;
@@ -149,6 +160,7 @@ Q_SIGNALS:
     void geometryChanged();
     void positionsChanged();
     void listingChanged();
+    void systemIconsChanged();
     // A folder or document just made from the New menu, to name.
     void renameRequested(int row);
 
@@ -170,6 +182,8 @@ private:
     };
 
     void makeSystemEntries();
+    QList<Entry> systemEntries() const;
+    void applySystemIcons();
     Entry entryFor(const KFileItem &item) const;
     void refreshNames();
     void addItems(const KFileItemList &items);
@@ -215,4 +229,7 @@ private:
     QTimer m_hintTimer;
     QTimer m_layoutTimer;
     bool m_listing = false;
+    bool m_showComputer = true;
+    bool m_showHome = true;
+    bool m_showBin = true;
 };

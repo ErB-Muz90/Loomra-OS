@@ -3787,6 +3787,45 @@
         </message>
     </context>
     <context>
+        <name>DesktopIconsPage</name>
+        <message>
+            <source>Choose which of these icons are on the desktop. Your own files and shortcuts there always show; to hide everything, right-click the desktop and turn off Show icons under View.</source>
+            <translation>Vali, millised neist ikoonidest on töölaual. Sinu enda failid ja otseteed on seal alati näha; kõige peitmiseks paremklõpsa töölaual ja lülita menüüs Vaade välja Näita ikoone.</translation>
+        </message>
+        <message>
+            <source>This computer</source>
+            <translation>See arvuti</translation>
+        </message>
+        <message>
+            <source>Your drives, and the USB sticks and phones you plug in</source>
+            <translation>Sinu kettad ning ühendatud USB-mälupulgad ja telefonid</translation>
+        </message>
+        <message>
+            <source>Your files</source>
+            <translation>Sinu failid</translation>
+        </message>
+        <message>
+            <source>Your home folder, with Documents, Downloads and Pictures</source>
+            <translation>Sinu kodukaust, kus on Dokumendid, Allalaadimised ja Pildid</translation>
+        </message>
+        <message>
+            <source>Recycle Bin</source>
+            <translation>Prügikast</translation>
+        </message>
+        <message>
+            <source>What you delete, until you empty it</source>
+            <translation>See, mille kustutad, kuni selle tühjendad</translation>
+        </message>
+        <message>
+            <source>On</source>
+            <translation>Sees</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <translation>Väljas</translation>
+        </message>
+    </context>
+    <context>
         <name>DesktopPreview</name>
         <message>
             <source>Current wallpaper, %1</source>
@@ -12682,6 +12721,14 @@
             <source>Windows fill the screen in a layout, without overlapping</source>
             <translation>Aknad täidavad ekraani paigutuse järgi ega kattu</translation>
         </message>
+        <message>
+            <source>Desktop icons</source>
+            <translation>Töölaua ikoonid</translation>
+        </message>
+        <message>
+            <source>This computer, your files and the Recycle Bin on the desktop</source>
+            <translation>See arvuti, sinu failid ja Prügikast töölaual</translation>
+        </message>
     </context>
     <context>
         <name>PairDialog</name>
@@ -12995,6 +13042,14 @@
             <source>Right</source>
             <comment>taskbar on the right edge of the screen</comment>
             <translation>Paremal</translation>
+        </message>
+        <message>
+            <source>Desktop icons</source>
+            <translation>Töölaua ikoonid</translation>
+        </message>
+        <message>
+            <source>Show or hide This computer, your files and the Recycle Bin</source>
+            <translation>Näita või peida See arvuti, sinu failid ja Prügikast</translation>
         </message>
     </context>
     <context>

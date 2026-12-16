@@ -412,6 +412,14 @@
             <source>Delete</source>
             <translation>Naikinti</translation>
         </message>
+        <message>
+            <source>Desktop icon settings</source>
+            <translation>Darbalaukio piktogramų parametrai</translation>
+        </message>
+        <message>
+            <source>Edit widgets</source>
+            <translation>Redaguoti valdiklius</translation>
+        </message>
     </context>
     <context>
         <name>ErrorDialog</name>

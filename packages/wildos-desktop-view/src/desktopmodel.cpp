@@ -118,34 +118,128 @@ DesktopModel::DesktopModel(QObject *parent)
     m_lister->openUrl(m_folder);
 }
 
+QList<DesktopModel::Entry> DesktopModel::systemEntries() const
+{
+    QList<Entry> entries;
+    if (m_showComputer) {
+        Entry computer;
+        computer.key = computerKey;
+        computer.kind = QStringLiteral("computer");
+        computer.url = QUrl(QStringLiteral("wildos:computer"));
+        computer.name = QCoreApplication::translate("DesktopModel", "This computer");
+        computer.type = QCoreApplication::translate("DesktopModel", "System folder");
+        entries.append(computer);
+    }
+    if (m_showHome) {
+        Entry home;
+        home.key = homeKey;
+        home.kind = QStringLiteral("home");
+        home.url = QUrl::fromLocalFile(QDir::homePath());
+        home.name = homeLabel();
+        home.fileName = home.name;
+        home.isDir = true;
+        home.type = QCoreApplication::translate("DesktopModel", "System folder");
+        entries.append(home);
+    }
+    if (m_showBin) {
+        Entry bin;
+        bin.key = binKey;
+        bin.kind = QStringLiteral("bin");
+        bin.url = QUrl(QStringLiteral("trash:/"));
+        bin.name = QCoreApplication::translate("DesktopModel", "Recycle Bin");
+        bin.type = QCoreApplication::translate("DesktopModel", "System folder");
+        entries.append(bin);
+    }
+    return entries;
+}
+
 void DesktopModel::makeSystemEntries()
 {
-    Entry computer;
-    computer.key = computerKey;
-    computer.kind = QStringLiteral("computer");
-    computer.url = QUrl(QStringLiteral("wildos:computer"));
-    computer.name = QCoreApplication::translate("DesktopModel", "This computer");
-    computer.type = QCoreApplication::translate("DesktopModel", "System folder");
-
-    Entry home;
-    home.key = homeKey;
-    home.kind = QStringLiteral("home");
-    home.url = QUrl::fromLocalFile(QDir::homePath());
-    home.name = homeLabel();
-    home.fileName = home.name;
-    home.isDir = true;
-    home.type = QCoreApplication::translate("DesktopModel", "System folder");
-
-    Entry bin;
-    bin.key = binKey;
-    bin.kind = QStringLiteral("bin");
-    bin.url = QUrl(QStringLiteral("trash:/"));
-    bin.name = QCoreApplication::translate("DesktopModel", "Recycle Bin");
-    bin.type = QCoreApplication::translate("DesktopModel", "System folder");
-
     beginResetModel();
-    m_entries = {computer, home, bin};
+    m_entries = systemEntries();
     endResetModel();
+}
+
+void DesktopModel::setShowComputer(bool on)
+{
+    if (on != m_showComputer) {
+        m_showComputer = on;
+        applySystemIcons();
+    }
+}
+
+void DesktopModel::setShowHome(bool on)
+{
+    if (on != m_showHome) {
+        m_showHome = on;
+        applySystemIcons();
+    }
+}
+
+void DesktopModel::setShowBin(bool on)
+{
+    if (on != m_showBin) {
+        m_showBin = on;
+        applySystemIcons();
+    }
+}
+
+// Takes off the system icons just turned off and puts back the ones turned
+// on, leaving the files where they are. A returning icon finds its old
+// place, which the positions keep for the system icons.
+void DesktopModel::applySystemIcons()
+{
+    const QList<Entry> wanted = systemEntries();
+    const auto isWanted = [&wanted](const QString &key) {
+        return std::any_of(wanted.cbegin(), wanted.cend(), [&key](const Entry &e) {
+            return e.key == key;
+        });
+    };
+    const auto shift = [](int &row, int changed, int by) {
+        if (row == changed && by < 0) {
+            row = -1;
+        } else if (row >= changed) {
+            row += by;
+        }
+    };
+
+    bool selection = false;
+    const int current = m_current;
+    for (int row = int(m_entries.size()) - 1; row >= 0; --row) {
+        const Entry &e = m_entries.at(row);
+        if (e.kind == QLatin1String("item") || isWanted(e.key)) {
+            continue;
+        }
+        selection |= m_selected.remove(e.key);
+        beginRemoveRows(QModelIndex(), row, row);
+        m_entries.removeAt(row);
+        endRemoveRows();
+        shift(m_current, row, -1);
+        shift(m_anchor, row, -1);
+    }
+    for (const Entry &e : wanted) {
+        const bool present = std::any_of(m_entries.cbegin(), m_entries.cend(), [&e](const Entry &x) {
+            return x.key == e.key;
+        });
+        if (present) {
+            continue;
+        }
+        beginInsertRows(QModelIndex(), 0, 0);
+        m_entries.prepend(e);
+        endInsertRows();
+        shift(m_current, 0, 1);
+        shift(m_anchor, 0, 1);
+    }
+
+    Q_EMIT systemIconsChanged();
+    Q_EMIT countChanged();
+    if (selection) {
+        Q_EMIT selectionChanged();
+    }
+    if (m_current != current) {
+        Q_EMIT currentIndexChanged();
+    }
+    resort();
 }
 
 // Files that belong to the system, not to the person: Windows' recycle bin

@@ -3787,6 +3787,45 @@
         </message>
     </context>
     <context>
+        <name>DesktopIconsPage</name>
+        <message>
+            <source>Choose which of these icons are on the desktop. Your own files and shortcuts there always show; to hide everything, right-click the desktop and turn off Show icons under View.</source>
+            <translation>Piliin kung alin sa mga icon na ito ang nasa desktop. Laging lumalabas doon ang sarili mong mga file at shortcut; para itago ang lahat, i-right-click ang desktop at i-off ang Ipakita ang mga icon sa ilalim ng View.</translation>
+        </message>
+        <message>
+            <source>This computer</source>
+            <translation>Itong computer</translation>
+        </message>
+        <message>
+            <source>Your drives, and the USB sticks and phones you plug in</source>
+            <translation>Ang iyong mga drive, at ang mga USB stick at phone na isinasaksak mo</translation>
+        </message>
+        <message>
+            <source>Your files</source>
+            <translation>Iyong mga file</translation>
+        </message>
+        <message>
+            <source>Your home folder, with Documents, Downloads and Pictures</source>
+            <translation>Ang iyong home folder, kasama ang Mga Dokumento, Mga Download at Mga Larawan</translation>
+        </message>
+        <message>
+            <source>Recycle Bin</source>
+            <translation>Recycle Bin</translation>
+        </message>
+        <message>
+            <source>What you delete, until you empty it</source>
+            <translation>Ang mga binubura mo, hanggang sa alisan mo ito ng laman</translation>
+        </message>
+        <message>
+            <source>On</source>
+            <translation>Naka-on</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <translation>Naka-off</translation>
+        </message>
+    </context>
+    <context>
         <name>DesktopPreview</name>
         <message>
             <source>Current wallpaper, %1</source>
@@ -12682,6 +12721,14 @@
             <source>Windows fill the screen in a layout, without overlapping</source>
             <translation>Pinupuno ng mga window ang screen sa isang layout, nang hindi nagpapatong</translation>
         </message>
+        <message>
+            <source>Desktop icons</source>
+            <translation>Mga icon sa desktop</translation>
+        </message>
+        <message>
+            <source>This computer, your files and the Recycle Bin on the desktop</source>
+            <translation>Itong computer, ang iyong mga file at ang Recycle Bin sa desktop</translation>
+        </message>
     </context>
     <context>
         <name>PairDialog</name>
@@ -12995,6 +13042,14 @@
             <source>Right</source>
             <comment>taskbar on the right edge of the screen</comment>
             <translation>Kanan</translation>
+        </message>
+        <message>
+            <source>Desktop icons</source>
+            <translation>Mga icon sa desktop</translation>
+        </message>
+        <message>
+            <source>Show or hide This computer, your files and the Recycle Bin</source>
+            <translation>Ipakita o itago ang Itong computer, ang iyong mga file at ang Recycle Bin</translation>
         </message>
     </context>
     <context>

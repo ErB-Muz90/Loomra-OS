@@ -3787,6 +3787,45 @@
         </message>
     </context>
     <context>
+        <name>DesktopIconsPage</name>
+        <message>
+            <source>Choose which of these icons are on the desktop. Your own files and shortcuts there always show; to hide everything, right-click the desktop and turn off Show icons under View.</source>
+            <translation>Välj vilka av de här ikonerna som finns på skrivbordet. Dina egna filer och genvägar där visas alltid; om du vill dölja allt högerklickar du på skrivbordet och stänger av Visa ikoner under Visa.</translation>
+        </message>
+        <message>
+            <source>This computer</source>
+            <translation>Den här datorn</translation>
+        </message>
+        <message>
+            <source>Your drives, and the USB sticks and phones you plug in</source>
+            <translation>Dina enheter och de USB-minnen och telefoner du ansluter</translation>
+        </message>
+        <message>
+            <source>Your files</source>
+            <translation>Dina filer</translation>
+        </message>
+        <message>
+            <source>Your home folder, with Documents, Downloads and Pictures</source>
+            <translation>Din hemmapp, med Dokument, Hämtade filer och Bilder</translation>
+        </message>
+        <message>
+            <source>Recycle Bin</source>
+            <translation>Papperskorgen</translation>
+        </message>
+        <message>
+            <source>What you delete, until you empty it</source>
+            <translation>Det du tar bort, tills du tömmer den</translation>
+        </message>
+        <message>
+            <source>On</source>
+            <translation>På</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <translation>Av</translation>
+        </message>
+    </context>
+    <context>
         <name>DesktopPreview</name>
         <message>
             <source>Current wallpaper, %1</source>
@@ -12682,6 +12721,14 @@
             <source>Windows fill the screen in a layout, without overlapping</source>
             <translation>Fönster fyller skärmen i en layout, utan att överlappa</translation>
         </message>
+        <message>
+            <source>Desktop icons</source>
+            <translation>Skrivbordsikoner</translation>
+        </message>
+        <message>
+            <source>This computer, your files and the Recycle Bin on the desktop</source>
+            <translation>Den här datorn, dina filer och Papperskorgen på skrivbordet</translation>
+        </message>
     </context>
     <context>
         <name>PairDialog</name>
@@ -12995,6 +13042,14 @@
             <source>Right</source>
             <comment>taskbar on the right edge of the screen</comment>
             <translation>Höger</translation>
+        </message>
+        <message>
+            <source>Desktop icons</source>
+            <translation>Skrivbordsikoner</translation>
+        </message>
+        <message>
+            <source>Show or hide This computer, your files and the Recycle Bin</source>
+            <translation>Visa eller dölj Den här datorn, dina filer och Papperskorgen</translation>
         </message>
     </context>
     <context>

@@ -18,6 +18,17 @@
     <entry name="showIcons" type="Bool">
       <default>true</default>
     </entry>
+    <!-- The system icons, each of which can be left off in Settings >
+         Personalisation > Desktop icons. -->
+    <entry name="showComputer" type="Bool">
+      <default>true</default>
+    </entry>
+    <entry name="showHome" type="Bool">
+      <default>true</default>
+    </entry>
+    <entry name="showBin" type="Bool">
+      <default>true</default>
+    </entry>
     <!-- Sort by: name, size, type or modified. -->
     <entry name="sortKey" type="String">
       <default>name</default>

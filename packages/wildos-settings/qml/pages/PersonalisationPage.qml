@@ -189,6 +189,13 @@ PageScroll {
                 }
 
                 UI.SettingRow {
+                    title: qsTr("Desktop icons")
+                    description: qsTr("Show or hide This computer, your files and the Recycle Bin")
+                    chevron: true
+                    onClicked: Navigator.open("desktopicons")
+                }
+
+                UI.SettingRow {
                     title: qsTr("Widgets on the desktop")
                     description: qsTr("Add Plasma widgets, like a clock, a calendar or the weather, from the desktop's right-click menu")
                     status: (System.desktopWidgets) ? qsTr("On") : qsTr("Off")

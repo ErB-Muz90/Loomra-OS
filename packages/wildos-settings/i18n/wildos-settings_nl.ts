@@ -3787,6 +3787,45 @@
         </message>
     </context>
     <context>
+        <name>DesktopIconsPage</name>
+        <message>
+            <source>Choose which of these icons are on the desktop. Your own files and shortcuts there always show; to hide everything, right-click the desktop and turn off Show icons under View.</source>
+            <translation>Kies welke van deze pictogrammen op het bureaublad staan. Je eigen bestanden en snelkoppelingen daar worden altijd weergegeven; om alles te verbergen, klik je met de rechtermuisknop op het bureaublad en zet je Pictogrammen weergeven onder Weergave uit.</translation>
+        </message>
+        <message>
+            <source>This computer</source>
+            <translation>Deze computer</translation>
+        </message>
+        <message>
+            <source>Your drives, and the USB sticks and phones you plug in</source>
+            <translation>Je stations, en de USB-sticks en telefoons die je aansluit</translation>
+        </message>
+        <message>
+            <source>Your files</source>
+            <translation>Je bestanden</translation>
+        </message>
+        <message>
+            <source>Your home folder, with Documents, Downloads and Pictures</source>
+            <translation>Je persoonlijke map, met Documenten, Downloads en Afbeeldingen</translation>
+        </message>
+        <message>
+            <source>Recycle Bin</source>
+            <translation>Prullenbak</translation>
+        </message>
+        <message>
+            <source>What you delete, until you empty it</source>
+            <translation>Wat je verwijdert, totdat je hem leegmaakt</translation>
+        </message>
+        <message>
+            <source>On</source>
+            <translation>Aan</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <translation>Uit</translation>
+        </message>
+    </context>
+    <context>
         <name>DesktopPreview</name>
         <message>
             <source>Current wallpaper, %1</source>
@@ -12682,6 +12721,14 @@
             <source>Windows fill the screen in a layout, without overlapping</source>
             <translation>Vensters vullen het scherm in een indeling, zonder te overlappen</translation>
         </message>
+        <message>
+            <source>Desktop icons</source>
+            <translation>Bureaubladpictogrammen</translation>
+        </message>
+        <message>
+            <source>This computer, your files and the Recycle Bin on the desktop</source>
+            <translation>Deze computer, je bestanden en de Prullenbak op het bureaublad</translation>
+        </message>
     </context>
     <context>
         <name>PairDialog</name>
@@ -12995,6 +13042,14 @@
             <source>Right</source>
             <comment>taskbar on the right edge of the screen</comment>
             <translation>Rechts</translation>
+        </message>
+        <message>
+            <source>Desktop icons</source>
+            <translation>Bureaubladpictogrammen</translation>
+        </message>
+        <message>
+            <source>Show or hide This computer, your files and the Recycle Bin</source>
+            <translation>Deze computer, je bestanden en de Prullenbak weergeven of verbergen</translation>
         </message>
     </context>
     <context>

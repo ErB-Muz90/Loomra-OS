@@ -3790,6 +3790,45 @@
         </message>
     </context>
     <context>
+        <name>DesktopIconsPage</name>
+        <message>
+            <source>Choose which of these icons are on the desktop. Your own files and shortcuts there always show; to hide everything, right-click the desktop and turn off Show icons under View.</source>
+            <translation>Изаберите које су од ових икона на радној површини. Ваше сопствене датотеке и пречице тамо се увек приказују; да бисте сакрили све, кликните десним тастером миша на радну површину и искључите „Прикажи иконе“ у менију „Приказ“.</translation>
+        </message>
+        <message>
+            <source>This computer</source>
+            <translation>Овај рачунар</translation>
+        </message>
+        <message>
+            <source>Your drives, and the USB sticks and phones you plug in</source>
+            <translation>Ваши дискови и USB меморије и телефони које прикључите</translation>
+        </message>
+        <message>
+            <source>Your files</source>
+            <translation>Ваше датотеке</translation>
+        </message>
+        <message>
+            <source>Your home folder, with Documents, Downloads and Pictures</source>
+            <translation>Ваша лична фасцикла са фасциклама Документи, Преузимања и Слике</translation>
+        </message>
+        <message>
+            <source>Recycle Bin</source>
+            <translation>Корпа за отпатке</translation>
+        </message>
+        <message>
+            <source>What you delete, until you empty it</source>
+            <translation>Оно што избришете, док је не испразните</translation>
+        </message>
+        <message>
+            <source>On</source>
+            <translation>Укључено</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <translation>Искључено</translation>
+        </message>
+    </context>
+    <context>
         <name>DesktopPreview</name>
         <message>
             <source>Current wallpaper, %1</source>
@@ -12690,6 +12729,14 @@
             <source>Windows fill the screen in a layout, without overlapping</source>
             <translation>Прозори попуњавају екран у распореду, без преклапања</translation>
         </message>
+        <message>
+            <source>Desktop icons</source>
+            <translation>Иконе радне површине</translation>
+        </message>
+        <message>
+            <source>This computer, your files and the Recycle Bin on the desktop</source>
+            <translation>Овај рачунар, ваше датотеке и Корпа за отпатке на радној површини</translation>
+        </message>
     </context>
     <context>
         <name>PairDialog</name>
@@ -13003,6 +13050,14 @@
             <source>Right</source>
             <comment>taskbar on the right edge of the screen</comment>
             <translation>Десно</translation>
+        </message>
+        <message>
+            <source>Desktop icons</source>
+            <translation>Иконе радне површине</translation>
+        </message>
+        <message>
+            <source>Show or hide This computer, your files and the Recycle Bin</source>
+            <translation>Прикажи или сакриј „Овај рачунар“, ваше датотеке и „Корпа за отпатке“</translation>
         </message>
     </context>
     <context>

@@ -412,6 +412,14 @@
             <source>Delete</source>
             <translation>削除</translation>
         </message>
+        <message>
+            <source>Desktop icon settings</source>
+            <translation>デスクトップ アイコンの設定</translation>
+        </message>
+        <message>
+            <source>Edit widgets</source>
+            <translation>ウィジェットの編集</translation>
+        </message>
     </context>
     <context>
         <name>ErrorDialog</name>

@@ -412,6 +412,14 @@
             <source>Delete</source>
             <translation>Odstranit</translation>
         </message>
+        <message>
+            <source>Desktop icon settings</source>
+            <translation>Nastavení ikon na ploše</translation>
+        </message>
+        <message>
+            <source>Edit widgets</source>
+            <translation>Upravit widgety</translation>
+        </message>
     </context>
     <context>
         <name>ErrorDialog</name>

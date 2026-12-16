@@ -412,6 +412,14 @@
             <source>Delete</source>
             <translation>Slet</translation>
         </message>
+        <message>
+            <source>Desktop icon settings</source>
+            <translation>Indstillinger for skrivebordsikoner</translation>
+        </message>
+        <message>
+            <source>Edit widgets</source>
+            <translation>Rediger widgets</translation>
+        </message>
     </context>
     <context>
         <name>ErrorDialog</name>

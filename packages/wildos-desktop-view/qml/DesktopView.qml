@@ -263,7 +263,11 @@ FocusScope {
             { separator: true },
             { text: qsTr("Auto arrange"), checked: desktopModel.autoArrange, run: () => view.setConf("autoArrange", !desktopModel.autoArrange) },
             { text: qsTr("Align to grid"), checked: desktopModel.alignToGrid, run: () => view.setConf("alignToGrid", !desktopModel.alignToGrid) },
-            { text: qsTr("Show icons"), checked: shown, run: () => view.setConf("showIcons", !shown) }
+            { text: qsTr("Show icons"), checked: shown, run: () => view.setConf("showIcons", !shown) },
+            { separator: true },
+            // Which of This computer, your files and the Recycle Bin are
+            // shown, in Settings as on Windows.
+            { text: qsTr("Desktop icon settings"), run: () => DeskOps.openSettings("desktopicons") }
         ];
     }
 
@@ -644,6 +648,11 @@ FocusScope {
         sortDescending: view.conf("sortDescending", false)
         autoArrange: view.conf("autoArrange", false)
         alignToGrid: view.conf("alignToGrid", true)
+        // Settings > Personalisation > Desktop icons sets these on every
+        // desktop, and they apply as they change.
+        showComputer: view.conf("showComputer", true)
+        showHome: view.conf("showHome", true)
+        showBin: view.conf("showBin", true)
 
         Component.onCompleted: positions = view.conf("positions", "")
         onPositionsChanged: view.setConf("positions", positions)

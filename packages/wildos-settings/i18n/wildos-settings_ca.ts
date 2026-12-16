@@ -3787,6 +3787,45 @@
         </message>
     </context>
     <context>
+        <name>DesktopIconsPage</name>
+        <message>
+            <source>Choose which of these icons are on the desktop. Your own files and shortcuts there always show; to hide everything, right-click the desktop and turn off Show icons under View.</source>
+            <translation>Tria quines d'aquestes icones hi ha a l'escriptori. Els teus fitxers i dreceres sempre s'hi mostren; per amagar-ho tot, fes clic amb el botó dret a l'escriptori i desactiva Mostra les icones a Visualització.</translation>
+        </message>
+        <message>
+            <source>This computer</source>
+            <translation>Aquest ordinador</translation>
+        </message>
+        <message>
+            <source>Your drives, and the USB sticks and phones you plug in</source>
+            <translation>Les teves unitats, i els llapis USB i telèfons que connectis</translation>
+        </message>
+        <message>
+            <source>Your files</source>
+            <translation>Els teus fitxers</translation>
+        </message>
+        <message>
+            <source>Your home folder, with Documents, Downloads and Pictures</source>
+            <translation>La teva carpeta personal, amb Documents, Baixades i Imatges</translation>
+        </message>
+        <message>
+            <source>Recycle Bin</source>
+            <translation>Paperera de reciclatge</translation>
+        </message>
+        <message>
+            <source>What you delete, until you empty it</source>
+            <translation>El que esborres, fins que la buidis</translation>
+        </message>
+        <message>
+            <source>On</source>
+            <translation>Activat</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <translation>Desactivat</translation>
+        </message>
+    </context>
+    <context>
         <name>DesktopPreview</name>
         <message>
             <source>Current wallpaper, %1</source>
@@ -12682,6 +12721,14 @@
             <source>Windows fill the screen in a layout, without overlapping</source>
             <translation>Les finestres omplen la pantalla amb una disposició, sense superposar-se</translation>
         </message>
+        <message>
+            <source>Desktop icons</source>
+            <translation>Icones de l'escriptori</translation>
+        </message>
+        <message>
+            <source>This computer, your files and the Recycle Bin on the desktop</source>
+            <translation>Aquest ordinador, els teus fitxers i la Paperera de reciclatge a l'escriptori</translation>
+        </message>
     </context>
     <context>
         <name>PairDialog</name>
@@ -12995,6 +13042,14 @@
             <source>Right</source>
             <comment>taskbar on the right edge of the screen</comment>
             <translation>Dreta</translation>
+        </message>
+        <message>
+            <source>Desktop icons</source>
+            <translation>Icones de l'escriptori</translation>
+        </message>
+        <message>
+            <source>Show or hide This computer, your files and the Recycle Bin</source>
+            <translation>Mostra o amaga Aquest ordinador, els teus fitxers i la Paperera de reciclatge</translation>
         </message>
     </context>
     <context>

@@ -412,6 +412,14 @@
             <source>Delete</source>
             <translation>Suprimeix</translation>
         </message>
+        <message>
+            <source>Desktop icon settings</source>
+            <translation>Configuració de les icones de l'escriptori</translation>
+        </message>
+        <message>
+            <source>Edit widgets</source>
+            <translation>Edita els ginys</translation>
+        </message>
     </context>
     <context>
         <name>ErrorDialog</name>

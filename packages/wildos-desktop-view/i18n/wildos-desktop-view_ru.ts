@@ -412,6 +412,14 @@
             <source>Delete</source>
             <translation>Удалить</translation>
         </message>
+        <message>
+            <source>Desktop icon settings</source>
+            <translation>Параметры значков рабочего стола</translation>
+        </message>
+        <message>
+            <source>Edit widgets</source>
+            <translation>Изменить мини-приложения</translation>
+        </message>
     </context>
     <context>
         <name>ErrorDialog</name>

@@ -1,3 +1,11 @@
+wildos-settings (0.1.221) trixie; urgency=medium
+
+  * Personalisation has a Desktop icons page, like Windows' Desktop icon
+    settings: show or hide This computer, your files and the Recycle Bin
+    on their own, without hiding your files and shortcuts.
+
+ -- Wild OS Developers <dev@wildos.io>  Wed, 16 Dec 2026 13:17:32 +0000
+
 wildos-settings (0.1.220) trixie; urgency=medium
 
   * Windows apps shows Windows mode above the list of installed apps.

@@ -412,6 +412,14 @@
             <source>Delete</source>
             <translation>Padam</translation>
         </message>
+        <message>
+            <source>Desktop icon settings</source>
+            <translation>Tetapan ikon desktop</translation>
+        </message>
+        <message>
+            <source>Edit widgets</source>
+            <translation>Edit widget</translation>
+        </message>
     </context>
     <context>
         <name>ErrorDialog</name>

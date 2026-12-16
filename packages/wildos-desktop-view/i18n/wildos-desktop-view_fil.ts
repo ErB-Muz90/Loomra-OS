@@ -412,6 +412,14 @@
             <source>Delete</source>
             <translation>Tanggalin</translation>
         </message>
+        <message>
+            <source>Desktop icon settings</source>
+            <translation>Mga setting ng icon sa desktop</translation>
+        </message>
+        <message>
+            <source>Edit widgets</source>
+            <translation>I-edit ang mga widget</translation>
+        </message>
     </context>
     <context>
         <name>ErrorDialog</name>

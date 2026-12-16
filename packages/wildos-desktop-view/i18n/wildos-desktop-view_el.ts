@@ -412,6 +412,14 @@
             <source>Delete</source>
             <translation>Διαγραφή</translation>
         </message>
+        <message>
+            <source>Desktop icon settings</source>
+            <translation>Ρυθμίσεις εικονιδίων επιφάνειας εργασίας</translation>
+        </message>
+        <message>
+            <source>Edit widgets</source>
+            <translation>Επεξεργασία γραφικών στοιχείων</translation>
+        </message>
     </context>
     <context>
         <name>ErrorDialog</name>

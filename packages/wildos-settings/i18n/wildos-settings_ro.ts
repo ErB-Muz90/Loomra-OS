@@ -3790,6 +3790,45 @@
         </message>
     </context>
     <context>
+        <name>DesktopIconsPage</name>
+        <message>
+            <source>Choose which of these icons are on the desktop. Your own files and shortcuts there always show; to hide everything, right-click the desktop and turn off Show icons under View.</source>
+            <translation>Alegeți care dintre aceste pictograme sunt pe desktop. Propriile fișiere și comenzi rapide de acolo apar întotdeauna; pentru a ascunde totul, faceți clic dreapta pe desktop și dezactivați Afișare pictograme din Vizualizare.</translation>
+        </message>
+        <message>
+            <source>This computer</source>
+            <translation>Acest computer</translation>
+        </message>
+        <message>
+            <source>Your drives, and the USB sticks and phones you plug in</source>
+            <translation>Unitățile dvs. și stick-urile USB și telefoanele pe care le conectați</translation>
+        </message>
+        <message>
+            <source>Your files</source>
+            <translation>Fișierele dvs.</translation>
+        </message>
+        <message>
+            <source>Your home folder, with Documents, Downloads and Pictures</source>
+            <translation>Folderul dvs. personal, cu Documente, Descărcări și Imagini</translation>
+        </message>
+        <message>
+            <source>Recycle Bin</source>
+            <translation>Coș de reciclare</translation>
+        </message>
+        <message>
+            <source>What you delete, until you empty it</source>
+            <translation>Ce ștergeți, până când îl goliți</translation>
+        </message>
+        <message>
+            <source>On</source>
+            <translation>Activat</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <translation>Dezactivat</translation>
+        </message>
+    </context>
+    <context>
         <name>DesktopPreview</name>
         <message>
             <source>Current wallpaper, %1</source>
@@ -12690,6 +12729,14 @@
             <source>Windows fill the screen in a layout, without overlapping</source>
             <translation>Ferestrele umplu ecranul după un aranjament, fără să se suprapună</translation>
         </message>
+        <message>
+            <source>Desktop icons</source>
+            <translation>Pictograme desktop</translation>
+        </message>
+        <message>
+            <source>This computer, your files and the Recycle Bin on the desktop</source>
+            <translation>Acest computer, fișierele dvs. și Coș de reciclare pe desktop</translation>
+        </message>
     </context>
     <context>
         <name>PairDialog</name>
@@ -13003,6 +13050,14 @@
             <source>Right</source>
             <comment>taskbar on the right edge of the screen</comment>
             <translation>Dreapta</translation>
+        </message>
+        <message>
+            <source>Desktop icons</source>
+            <translation>Pictograme desktop</translation>
+        </message>
+        <message>
+            <source>Show or hide This computer, your files and the Recycle Bin</source>
+            <translation>Afișați sau ascundeți Acest computer, fișierele dvs. și Coș de reciclare</translation>
         </message>
     </context>
     <context>

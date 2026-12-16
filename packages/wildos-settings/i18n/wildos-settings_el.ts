@@ -3787,6 +3787,45 @@
         </message>
     </context>
     <context>
+        <name>DesktopIconsPage</name>
+        <message>
+            <source>Choose which of these icons are on the desktop. Your own files and shortcuts there always show; to hide everything, right-click the desktop and turn off Show icons under View.</source>
+            <translation>Επιλέξτε ποια από αυτά τα εικονίδια βρίσκονται στην επιφάνεια εργασίας. Τα δικά σας αρχεία και οι συντομεύσεις εκεί εμφανίζονται πάντα· για να κρύψετε τα πάντα, κάντε δεξί κλικ στην επιφάνεια εργασίας και απενεργοποιήστε την επιλογή Εμφάνιση εικονιδίων στο μενού Προβολή.</translation>
+        </message>
+        <message>
+            <source>This computer</source>
+            <translation>Αυτός ο υπολογιστής</translation>
+        </message>
+        <message>
+            <source>Your drives, and the USB sticks and phones you plug in</source>
+            <translation>Οι μονάδες δίσκου σας και τα USB stick και τα τηλέφωνα που συνδέετε</translation>
+        </message>
+        <message>
+            <source>Your files</source>
+            <translation>Τα αρχεία σας</translation>
+        </message>
+        <message>
+            <source>Your home folder, with Documents, Downloads and Pictures</source>
+            <translation>Ο προσωπικός σας φάκελος, με Έγγραφα, Λήψεις και Εικόνες</translation>
+        </message>
+        <message>
+            <source>Recycle Bin</source>
+            <translation>Κάδος ανακύκλωσης</translation>
+        </message>
+        <message>
+            <source>What you delete, until you empty it</source>
+            <translation>Ό,τι διαγράφετε, μέχρι να τον αδειάσετε</translation>
+        </message>
+        <message>
+            <source>On</source>
+            <translation>Ενεργό</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <translation>Ανενεργό</translation>
+        </message>
+    </context>
+    <context>
         <name>DesktopPreview</name>
         <message>
             <source>Current wallpaper, %1</source>
@@ -12682,6 +12721,14 @@
             <source>Windows fill the screen in a layout, without overlapping</source>
             <translation>Τα παράθυρα γεμίζουν την οθόνη σε μια διάταξη, χωρίς επικάλυψη</translation>
         </message>
+        <message>
+            <source>Desktop icons</source>
+            <translation>Εικονίδια επιφάνειας εργασίας</translation>
+        </message>
+        <message>
+            <source>This computer, your files and the Recycle Bin on the desktop</source>
+            <translation>Αυτός ο υπολογιστής, τα αρχεία σας και ο Κάδος ανακύκλωσης στην επιφάνεια εργασίας</translation>
+        </message>
     </context>
     <context>
         <name>PairDialog</name>
@@ -12995,6 +13042,14 @@
             <source>Right</source>
             <comment>taskbar on the right edge of the screen</comment>
             <translation>Δεξιά</translation>
+        </message>
+        <message>
+            <source>Desktop icons</source>
+            <translation>Εικονίδια επιφάνειας εργασίας</translation>
+        </message>
+        <message>
+            <source>Show or hide This computer, your files and the Recycle Bin</source>
+            <translation>Εμφάνιση ή απόκρυψη για Αυτός ο υπολογιστής, τα αρχεία σας και τον Κάδος ανακύκλωσης</translation>
         </message>
     </context>
     <context>

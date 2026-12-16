@@ -412,6 +412,14 @@
             <source>Delete</source>
             <translation>நீக்கு</translation>
         </message>
+        <message>
+            <source>Desktop icon settings</source>
+            <translation>டெஸ்க்டாப் ஐகான் அமைப்புகள்</translation>
+        </message>
+        <message>
+            <source>Edit widgets</source>
+            <translation>விட்ஜெட்களைத் திருத்து</translation>
+        </message>
     </context>
     <context>
         <name>ErrorDialog</name>

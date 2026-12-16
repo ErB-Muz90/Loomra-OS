@@ -3784,6 +3784,45 @@
         </message>
     </context>
     <context>
+        <name>DesktopIconsPage</name>
+        <message>
+            <source>Choose which of these icons are on the desktop. Your own files and shortcuts there always show; to hide everything, right-click the desktop and turn off Show icons under View.</source>
+            <translation>Bu simgelerden hangilerinin masaüstünde olacağını seçin. Oradaki kendi dosyalarınız ve kısayollarınız her zaman görünür; her şeyi gizlemek için masaüstüne sağ tıklayın ve Görünüm altında Simgeleri göster seçeneğini kapatın.</translation>
+        </message>
+        <message>
+            <source>This computer</source>
+            <translation>Bu bilgisayar</translation>
+        </message>
+        <message>
+            <source>Your drives, and the USB sticks and phones you plug in</source>
+            <translation>Sürücüleriniz ve taktığınız USB bellekler ile telefonlar</translation>
+        </message>
+        <message>
+            <source>Your files</source>
+            <translation>Dosyalarınız</translation>
+        </message>
+        <message>
+            <source>Your home folder, with Documents, Downloads and Pictures</source>
+            <translation>Belgeler, İndirilenler ve Resimler klasörlerinin bulunduğu ana klasörünüz</translation>
+        </message>
+        <message>
+            <source>Recycle Bin</source>
+            <translation>Geri Dönüşüm Kutusu</translation>
+        </message>
+        <message>
+            <source>What you delete, until you empty it</source>
+            <translation>Sildikleriniz, siz boşaltana kadar</translation>
+        </message>
+        <message>
+            <source>On</source>
+            <translation>Açık</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <translation>Kapalı</translation>
+        </message>
+    </context>
+    <context>
         <name>DesktopPreview</name>
         <message>
             <source>Current wallpaper, %1</source>
@@ -12674,6 +12713,14 @@
             <source>Windows fill the screen in a layout, without overlapping</source>
             <translation>Pencereler bir düzende, üst üste binmeden ekranı doldurur</translation>
         </message>
+        <message>
+            <source>Desktop icons</source>
+            <translation>Masaüstü simgeleri</translation>
+        </message>
+        <message>
+            <source>This computer, your files and the Recycle Bin on the desktop</source>
+            <translation>Masaüstündeki Bu bilgisayar, dosyalarınız ve Geri Dönüşüm Kutusu</translation>
+        </message>
     </context>
     <context>
         <name>PairDialog</name>
@@ -12987,6 +13034,14 @@
             <source>Right</source>
             <comment>taskbar on the right edge of the screen</comment>
             <translation>Sağ</translation>
+        </message>
+        <message>
+            <source>Desktop icons</source>
+            <translation>Masaüstü simgeleri</translation>
+        </message>
+        <message>
+            <source>Show or hide This computer, your files and the Recycle Bin</source>
+            <translation>Bu bilgisayar, dosyalarınızı ve Geri Dönüşüm Kutusu'nu göster veya gizle</translation>
         </message>
     </context>
     <context>

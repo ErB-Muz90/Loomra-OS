@@ -412,6 +412,14 @@
             <source>Delete</source>
             <translation>삭제</translation>
         </message>
+        <message>
+            <source>Desktop icon settings</source>
+            <translation>바탕 화면 아이콘 설정</translation>
+        </message>
+        <message>
+            <source>Edit widgets</source>
+            <translation>위젯 편집</translation>
+        </message>
     </context>
     <context>
         <name>ErrorDialog</name>

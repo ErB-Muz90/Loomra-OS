@@ -412,6 +412,14 @@
             <source>Delete</source>
             <translation>Ștergere</translation>
         </message>
+        <message>
+            <source>Desktop icon settings</source>
+            <translation>Setări pictograme desktop</translation>
+        </message>
+        <message>
+            <source>Edit widgets</source>
+            <translation>Editare widgeturi</translation>
+        </message>
     </context>
     <context>
         <name>ErrorDialog</name>

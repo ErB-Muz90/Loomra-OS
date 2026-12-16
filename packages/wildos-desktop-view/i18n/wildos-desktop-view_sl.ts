@@ -412,6 +412,14 @@
             <source>Delete</source>
             <translation>Izbriši</translation>
         </message>
+        <message>
+            <source>Desktop icon settings</source>
+            <translation>Nastavitve ikon namizja</translation>
+        </message>
+        <message>
+            <source>Edit widgets</source>
+            <translation>Uredi pripomočke</translation>
+        </message>
     </context>
     <context>
         <name>ErrorDialog</name>

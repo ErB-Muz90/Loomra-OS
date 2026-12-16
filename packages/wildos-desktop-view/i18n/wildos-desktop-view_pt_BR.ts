@@ -412,6 +412,14 @@
             <source>Delete</source>
             <translation>Excluir</translation>
         </message>
+        <message>
+            <source>Desktop icon settings</source>
+            <translation>Configurações de ícones da área de trabalho</translation>
+        </message>
+        <message>
+            <source>Edit widgets</source>
+            <translation>Editar widgets</translation>
+        </message>
     </context>
     <context>
         <name>ErrorDialog</name>

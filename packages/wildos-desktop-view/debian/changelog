@@ -1,3 +1,12 @@
+wildos-desktop-view (0.1.31) trixie; urgency=medium
+
+  * This computer, your files and the Recycle Bin can each be hidden from
+    the desktop in Settings > Personalisation > Desktop icons, and come
+    back in the same place. View on the desktop menu leads there with
+    Desktop icon settings.
+
+ -- Wild OS Developers <dev@wildos.io>  Wed, 16 Dec 2026 13:17:32 +0000
+
 wildos-desktop-view (0.1.30) trixie; urgency=medium
 
   * Opening an AppImage on the desktop opens the App installer, which

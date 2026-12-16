@@ -3787,6 +3787,45 @@
         </message>
     </context>
     <context>
+        <name>DesktopIconsPage</name>
+        <message>
+            <source>Choose which of these icons are on the desktop. Your own files and shortcuts there always show; to hide everything, right-click the desktop and turn off Show icons under View.</source>
+            <translation>यापैकी कोणते आयकॉन्स डेस्कटॉपवर असतील ते निवडा. तिथल्या तुमच्या स्वतःच्या फाइल्स आणि शॉर्टकट नेहमी दिसतात; सर्व लपवण्यासाठी डेस्कटॉपवर राइट-क्लिक करा आणि पहा मधील आयकॉन्स दाखवा बंद करा.</translation>
+        </message>
+        <message>
+            <source>This computer</source>
+            <translation>हा संगणक</translation>
+        </message>
+        <message>
+            <source>Your drives, and the USB sticks and phones you plug in</source>
+            <translation>तुमच्या ड्राइव्ह्स, आणि तुम्ही जोडलेल्या USB स्टिक्स व फोन</translation>
+        </message>
+        <message>
+            <source>Your files</source>
+            <translation>तुमच्या फाइल्स</translation>
+        </message>
+        <message>
+            <source>Your home folder, with Documents, Downloads and Pictures</source>
+            <translation>तुमचे होम फोल्डर, ज्यात दस्तऐवज, डाउनलोड्स आणि चित्रे आहेत</translation>
+        </message>
+        <message>
+            <source>Recycle Bin</source>
+            <translation>रीसायकल बिन</translation>
+        </message>
+        <message>
+            <source>What you delete, until you empty it</source>
+            <translation>तुम्ही हटवलेले, ते रिकामे करेपर्यंत</translation>
+        </message>
+        <message>
+            <source>On</source>
+            <translation>चालू</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <translation>बंद</translation>
+        </message>
+    </context>
+    <context>
         <name>DesktopPreview</name>
         <message>
             <source>Current wallpaper, %1</source>
@@ -12682,6 +12721,14 @@
             <source>Windows fill the screen in a layout, without overlapping</source>
             <translation>विंडो लेआउटमध्ये स्क्रीन भरतात, एकमेकींवर न येता</translation>
         </message>
+        <message>
+            <source>Desktop icons</source>
+            <translation>डेस्कटॉप आयकॉन्स</translation>
+        </message>
+        <message>
+            <source>This computer, your files and the Recycle Bin on the desktop</source>
+            <translation>डेस्कटॉपवरील हा संगणक, तुमच्या फाइल्स आणि रीसायकल बिन</translation>
+        </message>
     </context>
     <context>
         <name>PairDialog</name>
@@ -12995,6 +13042,14 @@
             <source>Right</source>
             <comment>taskbar on the right edge of the screen</comment>
             <translation>उजवीकडे</translation>
+        </message>
+        <message>
+            <source>Desktop icons</source>
+            <translation>डेस्कटॉप आयकॉन्स</translation>
+        </message>
+        <message>
+            <source>Show or hide This computer, your files and the Recycle Bin</source>
+            <translation>हा संगणक, तुमच्या फाइल्स आणि रीसायकल बिन दाखवा किंवा लपवा</translation>
         </message>
     </context>
     <context>

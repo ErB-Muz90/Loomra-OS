@@ -412,6 +412,14 @@
             <source>Delete</source>
             <translation>刪除</translation>
         </message>
+        <message>
+            <source>Desktop icon settings</source>
+            <translation>桌面圖示設定</translation>
+        </message>
+        <message>
+            <source>Edit widgets</source>
+            <translation>編輯小工具</translation>
+        </message>
     </context>
     <context>
         <name>ErrorDialog</name>

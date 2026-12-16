@@ -412,6 +412,14 @@
             <source>Delete</source>
             <translation>Verwijderen</translation>
         </message>
+        <message>
+            <source>Desktop icon settings</source>
+            <translation>Instellingen voor bureaubladpictogrammen</translation>
+        </message>
+        <message>
+            <source>Edit widgets</source>
+            <translation>Widgets bewerken</translation>
+        </message>
     </context>
     <context>
         <name>ErrorDialog</name>

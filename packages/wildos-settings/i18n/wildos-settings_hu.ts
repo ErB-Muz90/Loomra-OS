@@ -3784,6 +3784,45 @@
         </message>
     </context>
     <context>
+        <name>DesktopIconsPage</name>
+        <message>
+            <source>Choose which of these icons are on the desktop. Your own files and shortcuts there always show; to hide everything, right-click the desktop and turn off Show icons under View.</source>
+            <translation>Válassza ki, hogy ezek közül mely ikonok legyenek az asztalon. A saját fájljai és parancsikonjai mindig megjelennek ott; ha mindent el szeretne rejteni, kattintson a jobb gombbal az asztalra, és a Nézet menüben kapcsolja ki a(z) Ikonok megjelenítése beállítást.</translation>
+        </message>
+        <message>
+            <source>This computer</source>
+            <translation>Ez a számítógép</translation>
+        </message>
+        <message>
+            <source>Your drives, and the USB sticks and phones you plug in</source>
+            <translation>A meghajtói, valamint a csatlakoztatott USB-kulcsok és telefonok</translation>
+        </message>
+        <message>
+            <source>Your files</source>
+            <translation>Az Ön fájljai</translation>
+        </message>
+        <message>
+            <source>Your home folder, with Documents, Downloads and Pictures</source>
+            <translation>A saját mappája a Dokumentumok, Letöltések és Képek mappákkal</translation>
+        </message>
+        <message>
+            <source>Recycle Bin</source>
+            <translation>Lomtár</translation>
+        </message>
+        <message>
+            <source>What you delete, until you empty it</source>
+            <translation>Amit töröl, amíg ki nem üríti</translation>
+        </message>
+        <message>
+            <source>On</source>
+            <translation>Be</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <translation>Ki</translation>
+        </message>
+    </context>
+    <context>
         <name>DesktopPreview</name>
         <message>
             <source>Current wallpaper, %1</source>
@@ -12674,6 +12713,14 @@
             <source>Windows fill the screen in a layout, without overlapping</source>
             <translation>Az ablakok átfedés nélkül töltik ki a képernyőt egy elrendezésben</translation>
         </message>
+        <message>
+            <source>Desktop icons</source>
+            <translation>Asztali ikonok</translation>
+        </message>
+        <message>
+            <source>This computer, your files and the Recycle Bin on the desktop</source>
+            <translation>Ez a számítógép, a fájljai és a Lomtár az asztalon</translation>
+        </message>
     </context>
     <context>
         <name>PairDialog</name>
@@ -12987,6 +13034,14 @@
             <source>Right</source>
             <comment>taskbar on the right edge of the screen</comment>
             <translation>Jobbra</translation>
+        </message>
+        <message>
+            <source>Desktop icons</source>
+            <translation>Asztali ikonok</translation>
+        </message>
+        <message>
+            <source>Show or hide This computer, your files and the Recycle Bin</source>
+            <translation>Ez a számítógép, a fájljai és a Lomtár megjelenítése vagy elrejtése</translation>
         </message>
     </context>
     <context>

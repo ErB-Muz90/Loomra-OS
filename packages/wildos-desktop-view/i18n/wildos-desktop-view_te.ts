@@ -412,6 +412,14 @@
             <source>Delete</source>
             <translation>తొలగించు</translation>
         </message>
+        <message>
+            <source>Desktop icon settings</source>
+            <translation>డెస్క్‌టాప్ చిహ్న సెట్టింగ్‌లు</translation>
+        </message>
+        <message>
+            <source>Edit widgets</source>
+            <translation>విడ్జెట్‌లను సవరించు</translation>
+        </message>
     </context>
     <context>
         <name>ErrorDialog</name>

@@ -3784,6 +3784,45 @@
         </message>
     </context>
     <context>
+        <name>DesktopIconsPage</name>
+        <message>
+            <source>Choose which of these icons are on the desktop. Your own files and shortcuts there always show; to hide everything, right-click the desktop and turn off Show icons under View.</source>
+            <translation>เลือกว่าไอคอนใดเหล่านี้จะอยู่บนเดสก์ท็อป ไฟล์และทางลัดของคุณเองบนเดสก์ท็อปจะแสดงเสมอ หากต้องการซ่อนทั้งหมด ให้คลิกขวาที่เดสก์ท็อปแล้วปิด แสดงไอคอน ในเมนู ดู</translation>
+        </message>
+        <message>
+            <source>This computer</source>
+            <translation>พีซีเครื่องนี้</translation>
+        </message>
+        <message>
+            <source>Your drives, and the USB sticks and phones you plug in</source>
+            <translation>ไดรฟ์ของคุณ รวมทั้งแฟลชไดรฟ์ USB และโทรศัพท์ที่คุณเสียบ</translation>
+        </message>
+        <message>
+            <source>Your files</source>
+            <translation>ไฟล์ของคุณ</translation>
+        </message>
+        <message>
+            <source>Your home folder, with Documents, Downloads and Pictures</source>
+            <translation>โฟลเดอร์หลักของคุณ ซึ่งมี เอกสาร ดาวน์โหลด และรูปภาพ</translation>
+        </message>
+        <message>
+            <source>Recycle Bin</source>
+            <translation>ถังรีไซเคิล</translation>
+        </message>
+        <message>
+            <source>What you delete, until you empty it</source>
+            <translation>สิ่งที่คุณลบ จนกว่าคุณจะล้างถัง</translation>
+        </message>
+        <message>
+            <source>On</source>
+            <translation>เปิด</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <translation>ปิด</translation>
+        </message>
+    </context>
+    <context>
         <name>DesktopPreview</name>
         <message>
             <source>Current wallpaper, %1</source>
@@ -12674,6 +12713,14 @@
             <source>Windows fill the screen in a layout, without overlapping</source>
             <translation>หน้าต่างจะเต็มหน้าจอตามเลย์เอาต์ โดยไม่ทับกัน</translation>
         </message>
+        <message>
+            <source>Desktop icons</source>
+            <translation>ไอคอนเดสก์ท็อป</translation>
+        </message>
+        <message>
+            <source>This computer, your files and the Recycle Bin on the desktop</source>
+            <translation>พีซีเครื่องนี้ ไฟล์ของคุณ และถังรีไซเคิลบนเดสก์ท็อป</translation>
+        </message>
     </context>
     <context>
         <name>PairDialog</name>
@@ -12987,6 +13034,14 @@
             <source>Right</source>
             <comment>taskbar on the right edge of the screen</comment>
             <translation>ขวา</translation>
+        </message>
+        <message>
+            <source>Desktop icons</source>
+            <translation>ไอคอนเดสก์ท็อป</translation>
+        </message>
+        <message>
+            <source>Show or hide This computer, your files and the Recycle Bin</source>
+            <translation>แสดงหรือซ่อน พีซีเครื่องนี้ ไฟล์ของคุณ และถังรีไซเคิล</translation>
         </message>
     </context>
     <context>

@@ -3787,6 +3787,45 @@
         </message>
     </context>
     <context>
+        <name>DesktopIconsPage</name>
+        <message>
+            <source>Choose which of these icons are on the desktop. Your own files and shortcuts there always show; to hide everything, right-click the desktop and turn off Show icons under View.</source>
+            <translation>ডেস্কটপে এই আইকনগুলোর কোনগুলো থাকবে তা বেছে নিন। সেখানে আপনার নিজের ফাইল ও শর্টকাট সবসময় দেখা যায়; সবকিছু লুকাতে, ডেস্কটপে রাইট-ক্লিক করে দেখুন-এর মধ্যে আইকন দেখান বন্ধ করুন।</translation>
+        </message>
+        <message>
+            <source>This computer</source>
+            <translation>এই কম্পিউটার</translation>
+        </message>
+        <message>
+            <source>Your drives, and the USB sticks and phones you plug in</source>
+            <translation>আপনার ড্রাইভ, এবং আপনি যে USB স্টিক ও ফোন লাগান</translation>
+        </message>
+        <message>
+            <source>Your files</source>
+            <translation>আপনার ফাইল</translation>
+        </message>
+        <message>
+            <source>Your home folder, with Documents, Downloads and Pictures</source>
+            <translation>আপনার হোম ফোল্ডার, যেখানে ডকুমেন্ট, ডাউনলোড এবং ছবি আছে</translation>
+        </message>
+        <message>
+            <source>Recycle Bin</source>
+            <translation>রিসাইকেল বিন</translation>
+        </message>
+        <message>
+            <source>What you delete, until you empty it</source>
+            <translation>আপনি যা মুছে ফেলেন, খালি না করা পর্যন্ত</translation>
+        </message>
+        <message>
+            <source>On</source>
+            <translation>চালু</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <translation>বন্ধ</translation>
+        </message>
+    </context>
+    <context>
         <name>DesktopPreview</name>
         <message>
             <source>Current wallpaper, %1</source>
@@ -12682,6 +12721,14 @@
             <source>Windows fill the screen in a layout, without overlapping</source>
             <translation>উইন্ডোগুলো লেআউটে স্ক্রিন ভরায়, একটির ওপর আরেকটি না পড়ে</translation>
         </message>
+        <message>
+            <source>Desktop icons</source>
+            <translation>ডেস্কটপ আইকন</translation>
+        </message>
+        <message>
+            <source>This computer, your files and the Recycle Bin on the desktop</source>
+            <translation>ডেস্কটপে এই কম্পিউটার, আপনার ফাইল এবং রিসাইকেল বিন</translation>
+        </message>
     </context>
     <context>
         <name>PairDialog</name>
@@ -12995,6 +13042,14 @@
             <source>Right</source>
             <comment>taskbar on the right edge of the screen</comment>
             <translation>ডানে</translation>
+        </message>
+        <message>
+            <source>Desktop icons</source>
+            <translation>ডেস্কটপ আইকন</translation>
+        </message>
+        <message>
+            <source>Show or hide This computer, your files and the Recycle Bin</source>
+            <translation>এই কম্পিউটার, আপনার ফাইল এবং রিসাইকেল বিন দেখান বা লুকান</translation>
         </message>
     </context>
     <context>

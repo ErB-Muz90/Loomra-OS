@@ -412,6 +412,14 @@
             <source>Delete</source>
             <translation>Sil</translation>
         </message>
+        <message>
+            <source>Desktop icon settings</source>
+            <translation>Masaüstü simgesi ayarları</translation>
+        </message>
+        <message>
+            <source>Edit widgets</source>
+            <translation>Pencere öğelerini düzenle</translation>
+        </message>
     </context>
     <context>
         <name>ErrorDialog</name>

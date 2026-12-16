@@ -412,6 +412,14 @@
             <source>Delete</source>
             <translation>हटवा</translation>
         </message>
+        <message>
+            <source>Desktop icon settings</source>
+            <translation>डेस्कटॉप आयकॉन सेटिंग्ज</translation>
+        </message>
+        <message>
+            <source>Edit widgets</source>
+            <translation>विजेट्स संपादित करा</translation>
+        </message>
     </context>
     <context>
         <name>ErrorDialog</name>

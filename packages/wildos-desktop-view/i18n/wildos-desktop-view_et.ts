@@ -412,6 +412,14 @@
             <source>Delete</source>
             <translation>Kustuta</translation>
         </message>
+        <message>
+            <source>Desktop icon settings</source>
+            <translation>Töölaua ikoonide sätted</translation>
+        </message>
+        <message>
+            <source>Edit widgets</source>
+            <translation>Muuda vidinaid</translation>
+        </message>
     </context>
     <context>
         <name>ErrorDialog</name>
