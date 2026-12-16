@@ -22725,6 +22725,96 @@
         </message>
     </context>
     <context>
+        <name>XboxAdapter</name>
+        <message>
+            <source>Waiting for your password</source>
+            <translation>Wachten op je wachtwoord</translation>
+        </message>
+        <message>
+            <source>Nothing was changed because the password was not given.</source>
+            <translation>Er is niets gewijzigd omdat het wachtwoord niet is opgegeven.</translation>
+        </message>
+        <message>
+            <source>The driver could not be set up on this PC, so nothing was changed.</source>
+            <translation>Het stuurprogramma kon niet worden ingesteld op deze pc, dus er is niets gewijzigd.</translation>
+        </message>
+        <message>
+            <source>The adapter's software could not be downloaded from Microsoft, so nothing was changed. Check the internet connection and try again.</source>
+            <translation>De software van de adapter kon niet worden gedownload van Microsoft, dus er is niets gewijzigd. Controleer de internetverbinding en probeer het opnieuw.</translation>
+        </message>
+        <message>
+            <source>The driver could not be removed. Try again.</source>
+            <translation>Het stuurprogramma kon niet worden verwijderd. Probeer het opnieuw.</translation>
+        </message>
+        <message>
+            <source>The driver could not be downloaded. Check the internet connection and try again.</source>
+            <translation>Het stuurprogramma kon niet worden gedownload. Controleer de internetverbinding en probeer het opnieuw.</translation>
+        </message>
+    </context>
+    <context>
+        <name>XboxAdapterCard</name>
+        <message>
+            <source>Xbox Wireless Adapter</source>
+            <translation>Xbox draadloze adapter</translation>
+        </message>
+        <message>
+            <source>Your Xbox Wireless Adapter needs a driver</source>
+            <translation>Je Xbox draadloze adapter heeft een stuurprogramma nodig</translation>
+        </message>
+        <message>
+            <source>This takes a minute or two.</source>
+            <translation>Dit duurt een minuut of twee.</translation>
+        </message>
+        <message>
+            <source>Wild OS can download it for you. The adapter also needs its own software, which comes from Microsoft.</source>
+            <translation>Wild OS kan het voor je downloaden. De adapter heeft ook eigen software nodig, die van Microsoft komt.</translation>
+        </message>
+        <message>
+            <source>Get driver</source>
+            <translation>Stuurprogramma ophalen</translation>
+        </message>
+        <message>
+            <source>One more step at the next restart</source>
+            <translation>Nog één stap bij de volgende herstart</translation>
+        </message>
+        <message>
+            <source>Secure Boot is on, so your PC needs to trust the key that signed the adapter's driver. When it restarts, a blue screen appears before Wild OS. Press a key to continue, then choose Enroll MOK, Continue and Yes, type this code and press Enter, then choose Reboot.</source>
+            <translation>Secure Boot is ingeschakeld, dus je pc moet de sleutel vertrouwen waarmee het stuurprogramma van de adapter is ondertekend. Bij het opnieuw opstarten verschijnt een blauw scherm vóór Wild OS. Druk op een toets om door te gaan, kies Enroll MOK, Continue en Yes, typ deze code, druk op Enter en kies Reboot.</translation>
+        </message>
+        <message>
+            <source>Nothing appears on screen as you type it. If the blue screen goes by, the adapter stays off until the key is enrolled. Remove the driver and get it again from here for a new code.</source>
+            <translation>Terwijl je typt, verschijnt er niets op het scherm. Als je het blauwe scherm mist, blijft de adapter uit totdat de sleutel is geregistreerd. Verwijder het stuurprogramma en haal het hier opnieuw op voor een nieuwe code.</translation>
+        </message>
+        <message>
+            <source>Restart to finish</source>
+            <translation>Opnieuw opstarten om af te ronden</translation>
+        </message>
+        <message>
+            <source>The adapter starts after the restart.</source>
+            <translation>De adapter start na het opnieuw opstarten.</translation>
+        </message>
+        <message>
+            <source>Restart now</source>
+            <translation>Nu opnieuw opstarten</translation>
+        </message>
+        <message>
+            <source>Ready. To connect a controller, press the button on the adapter, then hold the pair button on the controller until its Xbox button flashes fast.</source>
+            <translation>Klaar. Om een controller te verbinden druk je op de knop op de adapter en houd je daarna de koppelknop op de controller ingedrukt tot de Xbox-knop snel knippert.</translation>
+        </message>
+        <message>
+            <source>Unplug the adapter and plug it back in to start it.</source>
+            <translation>Koppel de adapter los en sluit hem opnieuw aan om hem te starten.</translation>
+        </message>
+        <message>
+            <source>Driver installed. Plug in the adapter to use it.</source>
+            <translation>Stuurprogramma geïnstalleerd. Sluit de adapter aan om hem te gebruiken.</translation>
+        </message>
+        <message>
+            <source>Remove driver</source>
+            <translation>Stuurprogramma verwijderen</translation>
+        </message>
+    </context>
+    <context>
         <name>YourInfoPage</name>
         <message>
             <source>The picture was not changed</source>

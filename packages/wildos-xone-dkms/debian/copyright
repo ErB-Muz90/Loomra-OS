@@ -1,0 +1,13 @@
+Format: https://www.debian.org/doc/packaging-manuals/copyright-format/1.0/
+Upstream-Name: xone
+Source: https://github.com/dlundqvist/xone
+
+Files: *
+Copyright: 2021-2026 Severin von Wnuck-Lipinski, Scott K Logan
+ and the xone contributors
+License: GPL-2+
+ On Debian systems the full text of the GNU General Public License version 2
+ is in /usr/share/common-licenses/GPL-2.
+Comment: The adapter's firmware is Microsoft's, is not in this package and
+ is not redistributed: get-firmware downloads it from Windows Update on
+ the PC it is used on.

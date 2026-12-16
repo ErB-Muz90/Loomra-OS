@@ -191,6 +191,18 @@
     <annotate key="org.freedesktop.policykit.exec.path">/usr/libexec/wildos/settings-wifi-driver</annotate>
   </action>
 
+  <action id="org.wildos.settings.xbox-adapter">
+    <description>Install the Xbox Wireless Adapter driver</description>
+    <message>Download and install the driver for your Xbox Wireless Adapter?</message>
+    <icon_name>input-gaming</icon_name>
+    <defaults>
+      <allow_any>no</allow_any>
+      <allow_inactive>no</allow_inactive>
+      <allow_active>auth_admin_keep</allow_active>
+    </defaults>
+    <annotate key="org.freedesktop.policykit.exec.path">/usr/libexec/wildos/settings-xbox-adapter</annotate>
+  </action>
+
   <action id="org.wildos.settings.input-method">
     <description>Add a typing method</description>
     <message>Download and install the typing method for this keyboard?</message>

@@ -22725,6 +22725,96 @@
         </message>
     </context>
     <context>
+        <name>XboxAdapter</name>
+        <message>
+            <source>Waiting for your password</source>
+            <translation>S'està esperant la contrasenya</translation>
+        </message>
+        <message>
+            <source>Nothing was changed because the password was not given.</source>
+            <translation>No s'ha canviat res perquè no s'ha introduït la contrasenya.</translation>
+        </message>
+        <message>
+            <source>The driver could not be set up on this PC, so nothing was changed.</source>
+            <translation>No s'ha pogut configurar el controlador en aquest PC, de manera que no s'ha canviat res.</translation>
+        </message>
+        <message>
+            <source>The adapter's software could not be downloaded from Microsoft, so nothing was changed. Check the internet connection and try again.</source>
+            <translation>No s'ha pogut baixar el programari de l'adaptador des de Microsoft, de manera que no s'ha canviat res. Comprova la connexió a Internet i torna-ho a provar.</translation>
+        </message>
+        <message>
+            <source>The driver could not be removed. Try again.</source>
+            <translation>No s'ha pogut eliminar el controlador. Torna-ho a provar.</translation>
+        </message>
+        <message>
+            <source>The driver could not be downloaded. Check the internet connection and try again.</source>
+            <translation>No s'ha pogut baixar el controlador. Comprova la connexió a Internet i torna-ho a provar.</translation>
+        </message>
+    </context>
+    <context>
+        <name>XboxAdapterCard</name>
+        <message>
+            <source>Xbox Wireless Adapter</source>
+            <translation>Xbox Wireless Adapter</translation>
+        </message>
+        <message>
+            <source>Your Xbox Wireless Adapter needs a driver</source>
+            <translation>El teu Xbox Wireless Adapter necessita un controlador</translation>
+        </message>
+        <message>
+            <source>This takes a minute or two.</source>
+            <translation>Això triga un minut o dos.</translation>
+        </message>
+        <message>
+            <source>Wild OS can download it for you. The adapter also needs its own software, which comes from Microsoft.</source>
+            <translation>Wild OS el pot baixar per tu. L'adaptador també necessita el seu propi programari, que prové de Microsoft.</translation>
+        </message>
+        <message>
+            <source>Get driver</source>
+            <translation>Obtén el controlador</translation>
+        </message>
+        <message>
+            <source>One more step at the next restart</source>
+            <translation>Un pas més en el proper reinici</translation>
+        </message>
+        <message>
+            <source>Secure Boot is on, so your PC needs to trust the key that signed the adapter's driver. When it restarts, a blue screen appears before Wild OS. Press a key to continue, then choose Enroll MOK, Continue and Yes, type this code and press Enter, then choose Reboot.</source>
+            <translation>L'arrencada segura està activada, de manera que el PC ha de confiar en la clau que va signar el controlador de l'adaptador. Quan es reiniciï, abans de Wild OS apareixerà una pantalla blava. Prem una tecla per continuar, tria Enroll MOK, Continue i Yes, escriu aquest codi i prem Retorn, i tria Reboot.</translation>
+        </message>
+        <message>
+            <source>Nothing appears on screen as you type it. If the blue screen goes by, the adapter stays off until the key is enrolled. Remove the driver and get it again from here for a new code.</source>
+            <translation>No apareix res a la pantalla mentre l'escrius. Si la pantalla blava passa de llarg, l'adaptador continua desactivat fins que s'inscrigui la clau. Elimina el controlador i torna'l a obtenir des d'aquí per tenir un codi nou.</translation>
+        </message>
+        <message>
+            <source>Restart to finish</source>
+            <translation>Reinicia per acabar</translation>
+        </message>
+        <message>
+            <source>The adapter starts after the restart.</source>
+            <translation>L'adaptador s'activa després del reinici.</translation>
+        </message>
+        <message>
+            <source>Restart now</source>
+            <translation>Reinicia ara</translation>
+        </message>
+        <message>
+            <source>Ready. To connect a controller, press the button on the adapter, then hold the pair button on the controller until its Xbox button flashes fast.</source>
+            <translation>Llest. Per connectar un comandament, prem el botó de l'adaptador i després mantén premut el botó d'emparellament del comandament fins que el botó Xbox parpellegi ràpid.</translation>
+        </message>
+        <message>
+            <source>Unplug the adapter and plug it back in to start it.</source>
+            <translation>Desconnecta l'adaptador i torna'l a connectar per activar-lo.</translation>
+        </message>
+        <message>
+            <source>Driver installed. Plug in the adapter to use it.</source>
+            <translation>Controlador instal·lat. Connecta l'adaptador per fer-lo servir.</translation>
+        </message>
+        <message>
+            <source>Remove driver</source>
+            <translation>Elimina el controlador</translation>
+        </message>
+    </context>
+    <context>
         <name>YourInfoPage</name>
         <message>
             <source>The picture was not changed</source>

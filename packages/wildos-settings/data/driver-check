@@ -14,11 +14,13 @@
 #                 - an AMD graphics card that fails to start with the IOMMU
 #                   forced on gets direct memory access after a restart;
 #                 - an NVIDIA card Debian's driver supports, still on the
-#                   open driver, and a Broadcom Wi-Fi chip with no driver
-#                   get one notification each, whose button opens the page
-#                   in Settings that installs it. Those need a restart and,
-#                   with Secure Boot, a code, so they are never installed
-#                   unasked.
+#                   open driver, a Broadcom Wi-Fi chip with no driver and
+#                   an Xbox Wireless Adapter with no driver get one
+#                   notification each, whose button opens the page in
+#                   Settings that installs it. Those can need a restart
+#                   and, with Secure Boot, a code, and the adapter's
+#                   firmware comes from Microsoft, so they are never
+#                   installed unasked.
 #   offer <what>  as the signed-in person: shows that notification and
 #                 opens Settings when it is clicked.
 #
@@ -266,6 +268,9 @@ offers() {
     if /usr/libexec/wildos/settings-wifi-driver check 2>/dev/null; then
         offer broadcom-wifi broadcom
     fi
+    if /usr/libexec/wildos/settings-xbox-adapter check 2>/dev/null; then
+        offer xbox-adapter xbox
+    fi
 }
 
 case "${1:-}" in
@@ -293,6 +298,11 @@ offer)
         title="Wi-Fi needs a driver"
         body="This PC's Broadcom Wi-Fi needs Broadcom's driver. Connect with a cable or phone tethering, then set it up in Settings."
         ;;
+    xbox)
+        page=gamecontrollers icon=input-gaming
+        title="Xbox Wireless Adapter needs a driver"
+        body="Controllers can't connect to your Xbox Wireless Adapter until its driver is installed. Set it up in Settings."
+        ;;
     *) exit 2 ;;
     esac
     choice=$(notify-send --app-name="Wild OS" --icon="$icon" --expire-time=0 \
@@ -302,7 +312,7 @@ offer)
     esac
     ;;
 *)
-    echo "usage: $0 scan | offer nvidia|broadcom" >&2
+    echo "usage: $0 scan | offer nvidia|broadcom|xbox" >&2
     exit 2
     ;;
 esac

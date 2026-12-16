@@ -1,0 +1,26 @@
+#!/bin/sh
+# Hands an Xbox Wireless Adapter that the kernel's mt76x2u Wi-Fi driver took
+# over to xone. Run by udev when mt76x2u binds one (70-wildos-xone.rules),
+# with the interface's name, and by Settings after installing the driver,
+# with none for every adapter plugged in.
+
+set -u
+for path in /sys/bus/usb/drivers/mt76x2u/*:*; do
+    [ -e "$path" ] || continue
+    intf=${path##*/}
+    if [ -n "${1:-}" ] && [ "$intf" != "$1" ]; then
+        continue
+    fi
+    dev=/sys/bus/usb/devices/${intf%%:*}
+    [ "$(cat "$dev/idVendor" 2>/dev/null)" = 045e ] || continue
+    case $(cat "$dev/idProduct" 2>/dev/null) in
+    02e6 | 02fe) ;;
+    *) continue ;;
+    esac
+    echo "$intf" > /sys/bus/usb/drivers/mt76x2u/unbind 2>/dev/null || continue
+    # Loading the driver takes every adapter nothing holds; an explicit
+    # bind is for when it was loaded already.
+    modprobe xone_dongle 2>/dev/null || continue
+    [ -e "/sys/bus/usb/drivers/xone-dongle/$intf" ] || echo "$intf" > /sys/bus/usb/drivers/xone-dongle/bind 2>/dev/null || true
+done
+exit 0

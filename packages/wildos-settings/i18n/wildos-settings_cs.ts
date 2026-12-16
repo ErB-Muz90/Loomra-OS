@@ -22740,6 +22740,96 @@
         </message>
     </context>
     <context>
+        <name>XboxAdapter</name>
+        <message>
+            <source>Waiting for your password</source>
+            <translation>Čeká se na vaše heslo</translation>
+        </message>
+        <message>
+            <source>Nothing was changed because the password was not given.</source>
+            <translation>Nic se nezměnilo, protože nebylo zadáno heslo.</translation>
+        </message>
+        <message>
+            <source>The driver could not be set up on this PC, so nothing was changed.</source>
+            <translation>Ovladač se na tomto počítači nepodařilo nastavit, takže se nic nezměnilo.</translation>
+        </message>
+        <message>
+            <source>The adapter's software could not be downloaded from Microsoft, so nothing was changed. Check the internet connection and try again.</source>
+            <translation>Software adaptéru se nepodařilo stáhnout od společnosti Microsoft, takže se nic nezměnilo. Zkontrolujte připojení k internetu a zkuste to znovu.</translation>
+        </message>
+        <message>
+            <source>The driver could not be removed. Try again.</source>
+            <translation>Ovladač se nepodařilo odebrat. Zkuste to znovu.</translation>
+        </message>
+        <message>
+            <source>The driver could not be downloaded. Check the internet connection and try again.</source>
+            <translation>Ovladač se nepodařilo stáhnout. Zkontrolujte připojení k internetu a zkuste to znovu.</translation>
+        </message>
+    </context>
+    <context>
+        <name>XboxAdapterCard</name>
+        <message>
+            <source>Xbox Wireless Adapter</source>
+            <translation>Bezdrátový adaptér Xbox</translation>
+        </message>
+        <message>
+            <source>Your Xbox Wireless Adapter needs a driver</source>
+            <translation>Váš bezdrátový adaptér Xbox potřebuje ovladač</translation>
+        </message>
+        <message>
+            <source>This takes a minute or two.</source>
+            <translation>Trvá to minutu nebo dvě.</translation>
+        </message>
+        <message>
+            <source>Wild OS can download it for you. The adapter also needs its own software, which comes from Microsoft.</source>
+            <translation>Wild OS ho může stáhnout za vás. Adaptér potřebuje také vlastní software, který pochází od společnosti Microsoft.</translation>
+        </message>
+        <message>
+            <source>Get driver</source>
+            <translation>Získat ovladač</translation>
+        </message>
+        <message>
+            <source>One more step at the next restart</source>
+            <translation>Ještě jeden krok při příštím restartu</translation>
+        </message>
+        <message>
+            <source>Secure Boot is on, so your PC needs to trust the key that signed the adapter's driver. When it restarts, a blue screen appears before Wild OS. Press a key to continue, then choose Enroll MOK, Continue and Yes, type this code and press Enter, then choose Reboot.</source>
+            <translation>Zabezpečené spuštění je zapnuté, takže váš počítač musí důvěřovat klíči, který podepsal ovladač adaptéru. Po restartu se před Wild OS zobrazí modrá obrazovka. Stiskněte libovolnou klávesu, poté zvolte Enroll MOK, Continue a Yes, zadejte tento kód a stiskněte Enter, poté zvolte Reboot.</translation>
+        </message>
+        <message>
+            <source>Nothing appears on screen as you type it. If the blue screen goes by, the adapter stays off until the key is enrolled. Remove the driver and get it again from here for a new code.</source>
+            <translation>Při psaní se na obrazovce nic nezobrazuje. Pokud modrá obrazovka přeběhne, adaptér zůstane vypnutý, dokud klíč není zaregistrován. Nový kód získáte tak, že ovladač odeberete a znovu ho odtud stáhnete.</translation>
+        </message>
+        <message>
+            <source>Restart to finish</source>
+            <translation>Pro dokončení restartujte</translation>
+        </message>
+        <message>
+            <source>The adapter starts after the restart.</source>
+            <translation>Adaptér se spustí po restartu.</translation>
+        </message>
+        <message>
+            <source>Restart now</source>
+            <translation>Restartovat hned</translation>
+        </message>
+        <message>
+            <source>Ready. To connect a controller, press the button on the adapter, then hold the pair button on the controller until its Xbox button flashes fast.</source>
+            <translation>Připraveno. Chcete-li připojit herní ovladač, stiskněte tlačítko na adaptéru a pak podržte tlačítko párování na herním ovladači, dokud tlačítko Xbox nezačne rychle blikat.</translation>
+        </message>
+        <message>
+            <source>Unplug the adapter and plug it back in to start it.</source>
+            <translation>Adaptér spustíte tak, že ho odpojíte a znovu připojíte.</translation>
+        </message>
+        <message>
+            <source>Driver installed. Plug in the adapter to use it.</source>
+            <translation>Ovladač je nainstalovaný. Chcete-li adaptér používat, připojte ho.</translation>
+        </message>
+        <message>
+            <source>Remove driver</source>
+            <translation>Odebrat ovladač</translation>
+        </message>
+    </context>
+    <context>
         <name>YourInfoPage</name>
         <message>
             <source>The picture was not changed</source>

@@ -22725,6 +22725,96 @@
         </message>
     </context>
     <context>
+        <name>XboxAdapter</name>
+        <message>
+            <source>Waiting for your password</source>
+            <translation>Изчакване на паролата ви</translation>
+        </message>
+        <message>
+            <source>Nothing was changed because the password was not given.</source>
+            <translation>Нищо не е променено, защото не е въведена парола.</translation>
+        </message>
+        <message>
+            <source>The driver could not be set up on this PC, so nothing was changed.</source>
+            <translation>Драйверът не можа да бъде настроен на този компютър, затова нищо не беше променено.</translation>
+        </message>
+        <message>
+            <source>The adapter's software could not be downloaded from Microsoft, so nothing was changed. Check the internet connection and try again.</source>
+            <translation>Софтуерът на адаптера не можа да бъде изтеглен от Microsoft, затова нищо не беше променено. Проверете връзката с интернет и опитайте отново.</translation>
+        </message>
+        <message>
+            <source>The driver could not be removed. Try again.</source>
+            <translation>Драйверът не можа да бъде премахнат. Опитайте отново.</translation>
+        </message>
+        <message>
+            <source>The driver could not be downloaded. Check the internet connection and try again.</source>
+            <translation>Драйверът не можа да бъде изтеглен. Проверете интернет връзката и опитайте отново.</translation>
+        </message>
+    </context>
+    <context>
+        <name>XboxAdapterCard</name>
+        <message>
+            <source>Xbox Wireless Adapter</source>
+            <translation>Xbox Wireless Adapter</translation>
+        </message>
+        <message>
+            <source>Your Xbox Wireless Adapter needs a driver</source>
+            <translation>Вашият Xbox Wireless Adapter се нуждае от драйвер</translation>
+        </message>
+        <message>
+            <source>This takes a minute or two.</source>
+            <translation>Това отнема минута-две.</translation>
+        </message>
+        <message>
+            <source>Wild OS can download it for you. The adapter also needs its own software, which comes from Microsoft.</source>
+            <translation>Wild OS може да го изтегли вместо вас. Адаптерът се нуждае и от собствен софтуер, който идва от Microsoft.</translation>
+        </message>
+        <message>
+            <source>Get driver</source>
+            <translation>Изтегляне на драйвер</translation>
+        </message>
+        <message>
+            <source>One more step at the next restart</source>
+            <translation>Още една стъпка при следващото рестартиране</translation>
+        </message>
+        <message>
+            <source>Secure Boot is on, so your PC needs to trust the key that signed the adapter's driver. When it restarts, a blue screen appears before Wild OS. Press a key to continue, then choose Enroll MOK, Continue and Yes, type this code and press Enter, then choose Reboot.</source>
+            <translation>Secure Boot е включен, затова компютърът ви трябва да се довери на ключа, подписал драйвера на адаптера. При рестартиране преди Wild OS се появява син екран. Натиснете клавиш, за да продължите, после изберете Enroll MOK, Continue и Yes, въведете този код, натиснете Enter, после изберете Reboot.</translation>
+        </message>
+        <message>
+            <source>Nothing appears on screen as you type it. If the blue screen goes by, the adapter stays off until the key is enrolled. Remove the driver and get it again from here for a new code.</source>
+            <translation>Докато го въвеждате, на екрана не се появява нищо. Ако синият екран отмине, адаптерът остава изключен, докато ключът не бъде регистриран. Премахнете драйвера и го изтеглете отново оттук, за да получите нов код.</translation>
+        </message>
+        <message>
+            <source>Restart to finish</source>
+            <translation>Рестартирайте, за да завършите</translation>
+        </message>
+        <message>
+            <source>The adapter starts after the restart.</source>
+            <translation>Адаптерът се стартира след рестартирането.</translation>
+        </message>
+        <message>
+            <source>Restart now</source>
+            <translation>Рестартиране сега</translation>
+        </message>
+        <message>
+            <source>Ready. To connect a controller, press the button on the adapter, then hold the pair button on the controller until its Xbox button flashes fast.</source>
+            <translation>Готово. За да свържете контролер, натиснете бутона на адаптера, после задръжте бутона за сдвояване на контролера, докато бутонът Xbox на контролера не започне да мига бързо.</translation>
+        </message>
+        <message>
+            <source>Unplug the adapter and plug it back in to start it.</source>
+            <translation>Извадете адаптера и го включете отново, за да го стартирате.</translation>
+        </message>
+        <message>
+            <source>Driver installed. Plug in the adapter to use it.</source>
+            <translation>Драйверът е инсталиран. Включете адаптера, за да го използвате.</translation>
+        </message>
+        <message>
+            <source>Remove driver</source>
+            <translation>Премахване на драйвера</translation>
+        </message>
+    </context>
+    <context>
         <name>YourInfoPage</name>
         <message>
             <source>The picture was not changed</source>

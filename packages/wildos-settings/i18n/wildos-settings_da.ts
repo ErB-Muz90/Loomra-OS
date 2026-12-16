@@ -22725,6 +22725,96 @@
         </message>
     </context>
     <context>
+        <name>XboxAdapter</name>
+        <message>
+            <source>Waiting for your password</source>
+            <translation>Venter på din adgangskode</translation>
+        </message>
+        <message>
+            <source>Nothing was changed because the password was not given.</source>
+            <translation>Intet blev ændret, fordi adgangskoden ikke blev angivet.</translation>
+        </message>
+        <message>
+            <source>The driver could not be set up on this PC, so nothing was changed.</source>
+            <translation>Driveren kunne ikke konfigureres på denne pc, så intet blev ændret.</translation>
+        </message>
+        <message>
+            <source>The adapter's software could not be downloaded from Microsoft, so nothing was changed. Check the internet connection and try again.</source>
+            <translation>Adapterens software kunne ikke hentes fra Microsoft, så intet blev ændret. Kontrollér internetforbindelsen, og prøv igen.</translation>
+        </message>
+        <message>
+            <source>The driver could not be removed. Try again.</source>
+            <translation>Driveren kunne ikke fjernes. Prøv igen.</translation>
+        </message>
+        <message>
+            <source>The driver could not be downloaded. Check the internet connection and try again.</source>
+            <translation>Driveren kunne ikke hentes. Tjek internetforbindelsen, og prøv igen.</translation>
+        </message>
+    </context>
+    <context>
+        <name>XboxAdapterCard</name>
+        <message>
+            <source>Xbox Wireless Adapter</source>
+            <translation>Xbox Wireless Adapter</translation>
+        </message>
+        <message>
+            <source>Your Xbox Wireless Adapter needs a driver</source>
+            <translation>Din Xbox Wireless Adapter har brug for en driver</translation>
+        </message>
+        <message>
+            <source>This takes a minute or two.</source>
+            <translation>Det tager et minut eller to.</translation>
+        </message>
+        <message>
+            <source>Wild OS can download it for you. The adapter also needs its own software, which comes from Microsoft.</source>
+            <translation>Wild OS kan hente den til dig. Adapteren skal også bruge sin egen software, som kommer fra Microsoft.</translation>
+        </message>
+        <message>
+            <source>Get driver</source>
+            <translation>Hent driver</translation>
+        </message>
+        <message>
+            <source>One more step at the next restart</source>
+            <translation>Et trin mere ved næste genstart</translation>
+        </message>
+        <message>
+            <source>Secure Boot is on, so your PC needs to trust the key that signed the adapter's driver. When it restarts, a blue screen appears before Wild OS. Press a key to continue, then choose Enroll MOK, Continue and Yes, type this code and press Enter, then choose Reboot.</source>
+            <translation>Secure Boot er slået til, så din pc skal stole på den nøgle, der underskrev adapterens driver. Når den genstarter, vises en blå skærm før Wild OS. Tryk på en tast for at fortsætte, vælg derefter Enroll MOK, Continue og Yes, skriv denne kode, og tryk på Enter, og vælg derefter Reboot.</translation>
+        </message>
+        <message>
+            <source>Nothing appears on screen as you type it. If the blue screen goes by, the adapter stays off until the key is enrolled. Remove the driver and get it again from here for a new code.</source>
+            <translation>Der vises intet på skærmen, mens du skriver den. Hvis den blå skærm går forbi, forbliver adapteren slået fra, indtil nøglen er registreret. Fjern driveren, og hent den igen herfra for at få en ny kode.</translation>
+        </message>
+        <message>
+            <source>Restart to finish</source>
+            <translation>Genstart for at afslutte</translation>
+        </message>
+        <message>
+            <source>The adapter starts after the restart.</source>
+            <translation>Adapteren starter efter genstarten.</translation>
+        </message>
+        <message>
+            <source>Restart now</source>
+            <translation>Genstart nu</translation>
+        </message>
+        <message>
+            <source>Ready. To connect a controller, press the button on the adapter, then hold the pair button on the controller until its Xbox button flashes fast.</source>
+            <translation>Klar. Du forbinder en controller ved at trykke på knappen på adapteren og derefter holde parringsknappen på controlleren nede, indtil dens Xbox-knap blinker hurtigt.</translation>
+        </message>
+        <message>
+            <source>Unplug the adapter and plug it back in to start it.</source>
+            <translation>Tag adapteren ud, og sæt den i igen for at starte den.</translation>
+        </message>
+        <message>
+            <source>Driver installed. Plug in the adapter to use it.</source>
+            <translation>Driveren er installeret. Sæt adapteren i for at bruge den.</translation>
+        </message>
+        <message>
+            <source>Remove driver</source>
+            <translation>Fjern driver</translation>
+        </message>
+    </context>
+    <context>
         <name>YourInfoPage</name>
         <message>
             <source>The picture was not changed</source>

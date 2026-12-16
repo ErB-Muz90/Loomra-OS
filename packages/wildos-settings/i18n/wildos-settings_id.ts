@@ -22710,6 +22710,96 @@
         </message>
     </context>
     <context>
+        <name>XboxAdapter</name>
+        <message>
+            <source>Waiting for your password</source>
+            <translation>Menunggu kata sandi Anda</translation>
+        </message>
+        <message>
+            <source>Nothing was changed because the password was not given.</source>
+            <translation>Tidak ada yang diubah karena kata sandi tidak diberikan.</translation>
+        </message>
+        <message>
+            <source>The driver could not be set up on this PC, so nothing was changed.</source>
+            <translation>Driver tidak dapat disiapkan di PC ini, jadi tidak ada yang diubah.</translation>
+        </message>
+        <message>
+            <source>The adapter's software could not be downloaded from Microsoft, so nothing was changed. Check the internet connection and try again.</source>
+            <translation>Perangkat lunak adaptor tidak dapat diunduh dari Microsoft, jadi tidak ada yang diubah. Periksa koneksi internet lalu coba lagi.</translation>
+        </message>
+        <message>
+            <source>The driver could not be removed. Try again.</source>
+            <translation>Driver tidak dapat dihapus. Coba lagi.</translation>
+        </message>
+        <message>
+            <source>The driver could not be downloaded. Check the internet connection and try again.</source>
+            <translation>Driver tidak dapat diunduh. Periksa koneksi internet lalu coba lagi.</translation>
+        </message>
+    </context>
+    <context>
+        <name>XboxAdapterCard</name>
+        <message>
+            <source>Xbox Wireless Adapter</source>
+            <translation>Adaptor Nirkabel Xbox</translation>
+        </message>
+        <message>
+            <source>Your Xbox Wireless Adapter needs a driver</source>
+            <translation>Adaptor Nirkabel Xbox Anda memerlukan driver</translation>
+        </message>
+        <message>
+            <source>This takes a minute or two.</source>
+            <translation>Ini memakan waktu satu atau dua menit.</translation>
+        </message>
+        <message>
+            <source>Wild OS can download it for you. The adapter also needs its own software, which comes from Microsoft.</source>
+            <translation>Wild OS dapat mengunduhnya untuk Anda. Adaptor juga memerlukan perangkat lunaknya sendiri, yang berasal dari Microsoft.</translation>
+        </message>
+        <message>
+            <source>Get driver</source>
+            <translation>Dapatkan driver</translation>
+        </message>
+        <message>
+            <source>One more step at the next restart</source>
+            <translation>Satu langkah lagi pada saat mulai ulang berikutnya</translation>
+        </message>
+        <message>
+            <source>Secure Boot is on, so your PC needs to trust the key that signed the adapter's driver. When it restarts, a blue screen appears before Wild OS. Press a key to continue, then choose Enroll MOK, Continue and Yes, type this code and press Enter, then choose Reboot.</source>
+            <translation>Secure Boot aktif, jadi PC Anda perlu memercayai kunci yang menandatangani driver adaptor. Saat dimulai ulang, layar biru muncul sebelum Wild OS. Tekan tombol apa saja untuk melanjutkan, lalu pilih Enroll MOK, Continue, dan Yes, ketik kode ini dan tekan Enter, lalu pilih Reboot.</translation>
+        </message>
+        <message>
+            <source>Nothing appears on screen as you type it. If the blue screen goes by, the adapter stays off until the key is enrolled. Remove the driver and get it again from here for a new code.</source>
+            <translation>Tidak ada yang muncul di layar saat Anda mengetiknya. Jika layar biru terlewat, adaptor tetap nonaktif sampai kunci didaftarkan. Hapus driver lalu dapatkan lagi dari sini untuk mendapatkan kode baru.</translation>
+        </message>
+        <message>
+            <source>Restart to finish</source>
+            <translation>Mulai ulang untuk menyelesaikan</translation>
+        </message>
+        <message>
+            <source>The adapter starts after the restart.</source>
+            <translation>Adaptor mulai setelah dimulai ulang.</translation>
+        </message>
+        <message>
+            <source>Restart now</source>
+            <translation>Mulai ulang sekarang</translation>
+        </message>
+        <message>
+            <source>Ready. To connect a controller, press the button on the adapter, then hold the pair button on the controller until its Xbox button flashes fast.</source>
+            <translation>Siap. Untuk menyambungkan controller, tekan tombol di adaptor, lalu tahan tombol pairing di controller sampai tombol Xbox-nya berkedip cepat.</translation>
+        </message>
+        <message>
+            <source>Unplug the adapter and plug it back in to start it.</source>
+            <translation>Cabut adaptor lalu colokkan kembali untuk memulainya.</translation>
+        </message>
+        <message>
+            <source>Driver installed. Plug in the adapter to use it.</source>
+            <translation>Driver terpasang. Colokkan adaptor untuk menggunakannya.</translation>
+        </message>
+        <message>
+            <source>Remove driver</source>
+            <translation>Hapus driver</translation>
+        </message>
+    </context>
+    <context>
         <name>YourInfoPage</name>
         <message>
             <source>The picture was not changed</source>

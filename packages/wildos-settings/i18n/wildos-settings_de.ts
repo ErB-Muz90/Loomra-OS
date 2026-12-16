@@ -22725,6 +22725,96 @@
         </message>
     </context>
     <context>
+        <name>XboxAdapter</name>
+        <message>
+            <source>Waiting for your password</source>
+            <translation>Warten auf Ihr Kennwort</translation>
+        </message>
+        <message>
+            <source>Nothing was changed because the password was not given.</source>
+            <translation>Es wurde nichts geändert, weil das Kennwort nicht eingegeben wurde.</translation>
+        </message>
+        <message>
+            <source>The driver could not be set up on this PC, so nothing was changed.</source>
+            <translation>Der Treiber konnte auf diesem PC nicht eingerichtet werden, daher wurde nichts geändert.</translation>
+        </message>
+        <message>
+            <source>The adapter's software could not be downloaded from Microsoft, so nothing was changed. Check the internet connection and try again.</source>
+            <translation>Die Software des Adapters konnte nicht von Microsoft heruntergeladen werden, daher wurde nichts geändert. Prüfen Sie die Internetverbindung und versuchen Sie es erneut.</translation>
+        </message>
+        <message>
+            <source>The driver could not be removed. Try again.</source>
+            <translation>Der Treiber konnte nicht entfernt werden. Versuchen Sie es erneut.</translation>
+        </message>
+        <message>
+            <source>The driver could not be downloaded. Check the internet connection and try again.</source>
+            <translation>Der Treiber konnte nicht heruntergeladen werden. Überprüfen Sie die Internetverbindung, und versuchen Sie es erneut.</translation>
+        </message>
+    </context>
+    <context>
+        <name>XboxAdapterCard</name>
+        <message>
+            <source>Xbox Wireless Adapter</source>
+            <translation>Xbox Wireless Adapter</translation>
+        </message>
+        <message>
+            <source>Your Xbox Wireless Adapter needs a driver</source>
+            <translation>Ihr Xbox Wireless Adapter benötigt einen Treiber</translation>
+        </message>
+        <message>
+            <source>This takes a minute or two.</source>
+            <translation>Das dauert ein bis zwei Minuten.</translation>
+        </message>
+        <message>
+            <source>Wild OS can download it for you. The adapter also needs its own software, which comes from Microsoft.</source>
+            <translation>Wild OS kann ihn für Sie herunterladen. Der Adapter benötigt außerdem eigene Software, die von Microsoft stammt.</translation>
+        </message>
+        <message>
+            <source>Get driver</source>
+            <translation>Treiber abrufen</translation>
+        </message>
+        <message>
+            <source>One more step at the next restart</source>
+            <translation>Ein weiterer Schritt beim nächsten Neustart</translation>
+        </message>
+        <message>
+            <source>Secure Boot is on, so your PC needs to trust the key that signed the adapter's driver. When it restarts, a blue screen appears before Wild OS. Press a key to continue, then choose Enroll MOK, Continue and Yes, type this code and press Enter, then choose Reboot.</source>
+            <translation>Secure Boot ist aktiviert, daher muss Ihr PC dem Schlüssel vertrauen, mit dem der Treiber des Adapters signiert wurde. Beim Neustart erscheint vor Wild OS ein blauer Bildschirm. Drücken Sie eine Taste, um fortzufahren, wählen Sie dann Enroll MOK, Continue und Yes, geben Sie diesen Code ein, drücken Sie die Eingabetaste und wählen Sie anschließend Reboot.</translation>
+        </message>
+        <message>
+            <source>Nothing appears on screen as you type it. If the blue screen goes by, the adapter stays off until the key is enrolled. Remove the driver and get it again from here for a new code.</source>
+            <translation>Beim Eingeben erscheint nichts auf dem Bildschirm. Wenn Sie den blauen Bildschirm verpassen, bleibt der Adapter ausgeschaltet, bis der Schlüssel registriert ist. Entfernen Sie den Treiber und rufen Sie ihn hier erneut ab, um einen neuen Code zu erhalten.</translation>
+        </message>
+        <message>
+            <source>Restart to finish</source>
+            <translation>Neu starten zum Abschließen</translation>
+        </message>
+        <message>
+            <source>The adapter starts after the restart.</source>
+            <translation>Der Adapter startet nach dem Neustart.</translation>
+        </message>
+        <message>
+            <source>Restart now</source>
+            <translation>Jetzt neu starten</translation>
+        </message>
+        <message>
+            <source>Ready. To connect a controller, press the button on the adapter, then hold the pair button on the controller until its Xbox button flashes fast.</source>
+            <translation>Bereit. Um einen Controller zu verbinden, drücken Sie die Taste am Adapter und halten Sie dann die Kopplungstaste am Controller gedrückt, bis seine Xbox-Taste schnell blinkt.</translation>
+        </message>
+        <message>
+            <source>Unplug the adapter and plug it back in to start it.</source>
+            <translation>Trennen Sie den Adapter und schließen Sie ihn wieder an, um ihn zu starten.</translation>
+        </message>
+        <message>
+            <source>Driver installed. Plug in the adapter to use it.</source>
+            <translation>Treiber installiert. Schließen Sie den Adapter an, um ihn zu verwenden.</translation>
+        </message>
+        <message>
+            <source>Remove driver</source>
+            <translation>Treiber entfernen</translation>
+        </message>
+    </context>
+    <context>
         <name>YourInfoPage</name>
         <message>
             <source>The picture was not changed</source>

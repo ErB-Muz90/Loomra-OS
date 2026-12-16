@@ -1,0 +1,11 @@
+#!/bin/sh
+# The firmware get-firmware downloaded isn't one of the package's files, so
+# it goes here, with the package.
+set -e
+
+if [ "$1" = remove ] || [ "$1" = purge ]; then
+    rm -f /usr/lib/firmware/xone_dongle_*.bin
+fi
+
+#DEBHELPER#
+exit 0

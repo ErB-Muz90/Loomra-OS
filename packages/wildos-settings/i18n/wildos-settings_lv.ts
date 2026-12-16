@@ -22740,6 +22740,96 @@
         </message>
     </context>
     <context>
+        <name>XboxAdapter</name>
+        <message>
+            <source>Waiting for your password</source>
+            <translation>Gaida jūsu paroli</translation>
+        </message>
+        <message>
+            <source>Nothing was changed because the password was not given.</source>
+            <translation>Nekas netika mainīts, jo parole netika ievadīta.</translation>
+        </message>
+        <message>
+            <source>The driver could not be set up on this PC, so nothing was changed.</source>
+            <translation>Draiveri neizdevās iestatīt šajā datorā, tāpēc nekas netika mainīts.</translation>
+        </message>
+        <message>
+            <source>The adapter's software could not be downloaded from Microsoft, so nothing was changed. Check the internet connection and try again.</source>
+            <translation>Adaptera programmatūru neizdevās lejupielādēt no Microsoft, tāpēc nekas netika mainīts. Pārbaudiet interneta savienojumu un mēģiniet vēlreiz.</translation>
+        </message>
+        <message>
+            <source>The driver could not be removed. Try again.</source>
+            <translation>Draiveri neizdevās noņemt. Mēģiniet vēlreiz.</translation>
+        </message>
+        <message>
+            <source>The driver could not be downloaded. Check the internet connection and try again.</source>
+            <translation>Draiveri neizdevās lejupielādēt. Pārbaudiet interneta savienojumu un mēģiniet vēlreiz.</translation>
+        </message>
+    </context>
+    <context>
+        <name>XboxAdapterCard</name>
+        <message>
+            <source>Xbox Wireless Adapter</source>
+            <translation>Xbox bezvadu adapteris</translation>
+        </message>
+        <message>
+            <source>Your Xbox Wireless Adapter needs a driver</source>
+            <translation>Jūsu Xbox bezvadu adapterim ir vajadzīgs draiveris</translation>
+        </message>
+        <message>
+            <source>This takes a minute or two.</source>
+            <translation>Tas aizņem minūti vai divas.</translation>
+        </message>
+        <message>
+            <source>Wild OS can download it for you. The adapter also needs its own software, which comes from Microsoft.</source>
+            <translation>Wild OS to var lejupielādēt jūsu vietā. Adapterim ir vajadzīga arī sava programmatūra, ko nodrošina Microsoft.</translation>
+        </message>
+        <message>
+            <source>Get driver</source>
+            <translation>Iegūt draiveri</translation>
+        </message>
+        <message>
+            <source>One more step at the next restart</source>
+            <translation>Vēl viens solis nākamajā restartēšanā</translation>
+        </message>
+        <message>
+            <source>Secure Boot is on, so your PC needs to trust the key that signed the adapter's driver. When it restarts, a blue screen appears before Wild OS. Press a key to continue, then choose Enroll MOK, Continue and Yes, type this code and press Enter, then choose Reboot.</source>
+            <translation>Secure Boot ir ieslēgts, tāpēc jūsu datoram jāuzticas atslēgai, kas parakstīja adaptera draiveri. Kad dators restartējas, pirms Wild OS parādās zils ekrāns. Nospiediet taustiņu, lai turpinātu, pēc tam izvēlieties Enroll MOK, Continue un Yes, ierakstiet šo kodu un nospiediet Enter, pēc tam izvēlieties Reboot.</translation>
+        </message>
+        <message>
+            <source>Nothing appears on screen as you type it. If the blue screen goes by, the adapter stays off until the key is enrolled. Remove the driver and get it again from here for a new code.</source>
+            <translation>Rakstot ekrānā nekas neparādās. Ja zilais ekrāns paiet garām, adapteris paliek izslēgts, līdz atslēga ir reģistrēta. Noņemiet draiveri un iegūstiet to vēlreiz no šejienes, lai iegūtu jaunu kodu.</translation>
+        </message>
+        <message>
+            <source>Restart to finish</source>
+            <translation>Restartējiet, lai pabeigtu</translation>
+        </message>
+        <message>
+            <source>The adapter starts after the restart.</source>
+            <translation>Adapteris sāk darboties pēc restartēšanas.</translation>
+        </message>
+        <message>
+            <source>Restart now</source>
+            <translation>Restartēt tagad</translation>
+        </message>
+        <message>
+            <source>Ready. To connect a controller, press the button on the adapter, then hold the pair button on the controller until its Xbox button flashes fast.</source>
+            <translation>Gatavs. Lai pievienotu kontrolleri, nospiediet adaptera pogu, pēc tam turiet nospiestu kontrollera savienošanas pārī pogu, līdz tā Xbox poga ātri mirgo.</translation>
+        </message>
+        <message>
+            <source>Unplug the adapter and plug it back in to start it.</source>
+            <translation>Atvienojiet adapteri un pievienojiet to atkal, lai to palaistu.</translation>
+        </message>
+        <message>
+            <source>Driver installed. Plug in the adapter to use it.</source>
+            <translation>Draiveris ir instalēts. Pievienojiet adapteri, lai to lietotu.</translation>
+        </message>
+        <message>
+            <source>Remove driver</source>
+            <translation>Noņemt draiveri</translation>
+        </message>
+    </context>
+    <context>
         <name>YourInfoPage</name>
         <message>
             <source>The picture was not changed</source>

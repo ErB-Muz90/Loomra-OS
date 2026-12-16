@@ -22710,6 +22710,96 @@
         </message>
     </context>
     <context>
+        <name>XboxAdapter</name>
+        <message>
+            <source>Waiting for your password</source>
+            <translation>正在等待您的密碼</translation>
+        </message>
+        <message>
+            <source>Nothing was changed because the password was not given.</source>
+            <translation>未輸入密碼，因此沒有做任何變更。</translation>
+        </message>
+        <message>
+            <source>The driver could not be set up on this PC, so nothing was changed.</source>
+            <translation>無法在這台電腦上設定驅動程式，因此沒有做任何變更。</translation>
+        </message>
+        <message>
+            <source>The adapter's software could not be downloaded from Microsoft, so nothing was changed. Check the internet connection and try again.</source>
+            <translation>無法從 Microsoft 下載轉接器的軟體，因此沒有做任何變更。請檢查網際網路連線，然後再試一次。</translation>
+        </message>
+        <message>
+            <source>The driver could not be removed. Try again.</source>
+            <translation>無法移除驅動程式。請再試一次。</translation>
+        </message>
+        <message>
+            <source>The driver could not be downloaded. Check the internet connection and try again.</source>
+            <translation>無法下載驅動程式。請檢查網際網路連線，然後再試一次。</translation>
+        </message>
+    </context>
+    <context>
+        <name>XboxAdapterCard</name>
+        <message>
+            <source>Xbox Wireless Adapter</source>
+            <translation>Xbox 無線轉接器</translation>
+        </message>
+        <message>
+            <source>Your Xbox Wireless Adapter needs a driver</source>
+            <translation>您的 Xbox 無線轉接器需要驅動程式</translation>
+        </message>
+        <message>
+            <source>This takes a minute or two.</source>
+            <translation>這需要一兩分鐘。</translation>
+        </message>
+        <message>
+            <source>Wild OS can download it for you. The adapter also needs its own software, which comes from Microsoft.</source>
+            <translation>Wild OS 可以為您下載。轉接器也需要自己的軟體，該軟體來自 Microsoft。</translation>
+        </message>
+        <message>
+            <source>Get driver</source>
+            <translation>取得驅動程式</translation>
+        </message>
+        <message>
+            <source>One more step at the next restart</source>
+            <translation>下次重新啟動時還有一個步驟</translation>
+        </message>
+        <message>
+            <source>Secure Boot is on, so your PC needs to trust the key that signed the adapter's driver. When it restarts, a blue screen appears before Wild OS. Press a key to continue, then choose Enroll MOK, Continue and Yes, type this code and press Enter, then choose Reboot.</source>
+            <translation>安全開機已開啟，因此您的電腦需要信任簽署轉接器驅動程式的金鑰。重新啟動時，Wild OS 之前會出現藍色畫面。按任意鍵繼續，然後依序選擇 Enroll MOK、Continue 和 Yes，輸入這組代碼並按 Enter，再選擇 Reboot。</translation>
+        </message>
+        <message>
+            <source>Nothing appears on screen as you type it. If the blue screen goes by, the adapter stays off until the key is enrolled. Remove the driver and get it again from here for a new code.</source>
+            <translation>輸入時畫面上不會顯示任何內容。如果藍色畫面一閃而過，在金鑰註冊完成之前，轉接器會保持關閉。請移除驅動程式，再從這裡重新取得，以取得新的代碼。</translation>
+        </message>
+        <message>
+            <source>Restart to finish</source>
+            <translation>重新啟動以完成</translation>
+        </message>
+        <message>
+            <source>The adapter starts after the restart.</source>
+            <translation>轉接器會在重新啟動後啟動。</translation>
+        </message>
+        <message>
+            <source>Restart now</source>
+            <translation>立即重新啟動</translation>
+        </message>
+        <message>
+            <source>Ready. To connect a controller, press the button on the adapter, then hold the pair button on the controller until its Xbox button flashes fast.</source>
+            <translation>已就緒。若要連接控制器，請按下轉接器上的按鈕，然後按住控制器上的配對按鈕，直到其 Xbox 按鈕快速閃爍。</translation>
+        </message>
+        <message>
+            <source>Unplug the adapter and plug it back in to start it.</source>
+            <translation>拔下轉接器再重新插入，即可啟動。</translation>
+        </message>
+        <message>
+            <source>Driver installed. Plug in the adapter to use it.</source>
+            <translation>已安裝驅動程式。插入轉接器即可使用。</translation>
+        </message>
+        <message>
+            <source>Remove driver</source>
+            <translation>移除驅動程式</translation>
+        </message>
+    </context>
+    <context>
         <name>YourInfoPage</name>
         <message>
             <source>The picture was not changed</source>

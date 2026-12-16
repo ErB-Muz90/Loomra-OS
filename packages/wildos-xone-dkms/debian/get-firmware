@@ -1,0 +1,60 @@
+#!/bin/sh
+# Downloads the Xbox Wireless Adapter's firmware from Microsoft and puts it
+# where xone asks for it (xone_dongle_<product id>.bin). Wild OS can't ship
+# it: it is Microsoft's, under Microsoft's terms of use. It comes inside
+# Microsoft's own Windows driver packages on Windows Update, the same ones
+# xone's install/firmware.sh fetches; each package and the file taken from
+# it are checked against the checksums below before anything is written.
+# One package per adapter model, about 220 KB each, all four fetched so any
+# adapter plugged in later works too.
+#
+#   get-firmware          download what is missing; exit 1 when a download
+#                         failed or did not match
+#   get-firmware remove   delete it again
+
+set -eu
+DIR=/usr/lib/firmware
+BASE=https://catalog.s.download.windowsupdate.com
+
+# product id, package on Windows Update, its sha256, file inside, its sha256
+LIST="02e6 d/msdownload/update/driver/drvs/2017/03/2ea9591b-f751-442c-80ce-8f4692cdc67b_6b555a3a288153cf04aec6e03cba360afe2fce34.cab d89a72e8dc10b7c4f16d5c887fe7f54c34c22005ac1f360704d5d9462258ef32 FW_ACC_00U.bin 080ce4091e53a4ef3e5fe29939f51fd91f46d6a88be6d67eb6e99a5723b3a223
+02fe c/msdownload/update/driver/drvs/2017/07/1cd6a87c-623f-4407-a52d-c31be49e925c_e19f60808bdcbfbd3c3df6be3e71ffc52e43261e.cab 65736a84ff4036645b8f8ec602bed91ab6353019c9cb3233decab9feec0f6f04 FW_ACC_00U.bin 48084d9fa53b9bb04358f3bb127b7495dc8f7bb0b3ca1437bd24ef2b6eabdf66
+02f9 c/msdownload/update/driver/drvs/2017/06/1dbd7cb4-53bc-4857-a5b0-5955c8acaf71_9081931e7d664429a93ffda0db41b7545b7ac257.cab 90dd91fb67460d387407fd8109c0e7d0f18f4b659be0f62db858a1849ead2ee0 FW_ACC_CL.bin 0023a7bae02974834500c665a281e25b1ba52c9226c84989f9084fa5ce591d9b
+091e d/msdownload/update/driver/drvs/2017/08/aeff215c-3bc4-4d36-a3ea-e14bfa8fa9d2_e58550c4f74a27e51e5cb6868b10ff633fa77164.cab 5a8fbad9521e58cc697a8734720ca497673098022d61d91a88be433002ccd8f2 FW_ACC_BR.bin e2710daf81e7b36d35985348f68a81d18bc537a2b0c508ffdfde6ac3eae1bad7"
+
+if [ "${1:-}" = remove ]; then
+    rm -f "$DIR"/xone_dongle_*.bin
+    exit 0
+fi
+
+tmp=$(mktemp -d)
+trap 'rm -rf "$tmp"' EXIT
+failed=0
+printf '%s\n' "$LIST" | while read -r pid path cab_sum file file_sum; do
+    dest=$DIR/xone_dongle_$pid.bin
+    if [ -s "$dest" ] && [ "$(sha256sum "$dest" | cut -d' ' -f1)" = "$file_sum" ]; then
+        continue
+    fi
+    rm -rf "${tmp:?}"/*
+    if ! curl -fsSL --proto =https --tlsv1.2 --max-time 120 --retry 2 -o "$tmp/driver.cab" "$BASE/$path"; then
+        echo "get-firmware: $pid: download failed" >&2
+        exit 1
+    fi
+    if [ "$(sha256sum "$tmp/driver.cab" | cut -d' ' -f1)" != "$cab_sum" ]; then
+        echo "get-firmware: $pid: Microsoft's package does not match its checksum" >&2
+        exit 1
+    fi
+    # Only the one file, by name, into the empty folder.
+    if ! cabextract -q -d "$tmp/out" -F "$file" "$tmp/driver.cab" >/dev/null 2>&1 || [ ! -s "$tmp/out/$file" ]; then
+        echo "get-firmware: $pid: $file is not in Microsoft's package" >&2
+        exit 1
+    fi
+    if [ "$(sha256sum "$tmp/out/$file" | cut -d' ' -f1)" != "$file_sum" ]; then
+        echo "get-firmware: $pid: $file does not match its checksum" >&2
+        exit 1
+    fi
+    install -D -m644 "$tmp/out/$file" "$dest.new"
+    mv "$dest.new" "$dest"
+    echo "get-firmware: $pid: installed $dest"
+done || failed=1
+exit "$failed"

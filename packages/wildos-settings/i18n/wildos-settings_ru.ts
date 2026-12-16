@@ -22740,6 +22740,96 @@
         </message>
     </context>
     <context>
+        <name>XboxAdapter</name>
+        <message>
+            <source>Waiting for your password</source>
+            <translation>Ожидание пароля</translation>
+        </message>
+        <message>
+            <source>Nothing was changed because the password was not given.</source>
+            <translation>Ничего не изменено, так как пароль не был введён.</translation>
+        </message>
+        <message>
+            <source>The driver could not be set up on this PC, so nothing was changed.</source>
+            <translation>Не удалось установить драйвер на этот компьютер, поэтому ничего не изменено.</translation>
+        </message>
+        <message>
+            <source>The adapter's software could not be downloaded from Microsoft, so nothing was changed. Check the internet connection and try again.</source>
+            <translation>Не удалось скачать ПО адаптера с сайта Microsoft, поэтому ничего не изменено. Проверьте подключение к Интернету и повторите попытку.</translation>
+        </message>
+        <message>
+            <source>The driver could not be removed. Try again.</source>
+            <translation>Не удалось удалить драйвер. Повторите попытку.</translation>
+        </message>
+        <message>
+            <source>The driver could not be downloaded. Check the internet connection and try again.</source>
+            <translation>Не удалось скачать драйвер. Проверьте подключение к Интернету и повторите попытку.</translation>
+        </message>
+    </context>
+    <context>
+        <name>XboxAdapterCard</name>
+        <message>
+            <source>Xbox Wireless Adapter</source>
+            <translation>Беспроводной адаптер Xbox</translation>
+        </message>
+        <message>
+            <source>Your Xbox Wireless Adapter needs a driver</source>
+            <translation>Для беспроводного адаптера Xbox нужен драйвер</translation>
+        </message>
+        <message>
+            <source>This takes a minute or two.</source>
+            <translation>Это займёт минуту-две.</translation>
+        </message>
+        <message>
+            <source>Wild OS can download it for you. The adapter also needs its own software, which comes from Microsoft.</source>
+            <translation>Wild OS может скачать его за вас. Адаптеру также нужно собственное ПО, которое предоставляет Microsoft.</translation>
+        </message>
+        <message>
+            <source>Get driver</source>
+            <translation>Получить драйвер</translation>
+        </message>
+        <message>
+            <source>One more step at the next restart</source>
+            <translation>Ещё один шаг при следующей перезагрузке</translation>
+        </message>
+        <message>
+            <source>Secure Boot is on, so your PC needs to trust the key that signed the adapter's driver. When it restarts, a blue screen appears before Wild OS. Press a key to continue, then choose Enroll MOK, Continue and Yes, type this code and press Enter, then choose Reboot.</source>
+            <translation>Безопасная загрузка включена, поэтому компьютер должен доверять ключу, которым подписан драйвер адаптера. При перезагрузке перед Wild OS появится синий экран. Нажмите любую клавишу, затем выберите «Enroll MOK», «Continue» и «Yes», введите этот код и нажмите Enter, затем выберите «Reboot».</translation>
+        </message>
+        <message>
+            <source>Nothing appears on screen as you type it. If the blue screen goes by, the adapter stays off until the key is enrolled. Remove the driver and get it again from here for a new code.</source>
+            <translation>Во время ввода на экране ничего не появляется. Если синий экран пропущен, адаптер не будет работать, пока ключ не будет зарегистрирован. Удалите драйвер и скачайте его снова отсюда, чтобы получить новый код.</translation>
+        </message>
+        <message>
+            <source>Restart to finish</source>
+            <translation>Перезагрузите, чтобы завершить</translation>
+        </message>
+        <message>
+            <source>The adapter starts after the restart.</source>
+            <translation>Адаптер заработает после перезагрузки.</translation>
+        </message>
+        <message>
+            <source>Restart now</source>
+            <translation>Перезагрузить сейчас</translation>
+        </message>
+        <message>
+            <source>Ready. To connect a controller, press the button on the adapter, then hold the pair button on the controller until its Xbox button flashes fast.</source>
+            <translation>Готово. Чтобы подключить геймпад, нажмите кнопку на адаптере, затем удерживайте кнопку сопряжения на геймпаде, пока кнопка Xbox не начнёт быстро мигать.</translation>
+        </message>
+        <message>
+            <source>Unplug the adapter and plug it back in to start it.</source>
+            <translation>Отключите адаптер и подключите его снова, чтобы запустить.</translation>
+        </message>
+        <message>
+            <source>Driver installed. Plug in the adapter to use it.</source>
+            <translation>Драйвер установлен. Подключите адаптер, чтобы начать им пользоваться.</translation>
+        </message>
+        <message>
+            <source>Remove driver</source>
+            <translation>Удалить драйвер</translation>
+        </message>
+    </context>
+    <context>
         <name>YourInfoPage</name>
         <message>
             <source>The picture was not changed</source>

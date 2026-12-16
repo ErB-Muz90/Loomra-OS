@@ -22710,6 +22710,96 @@
         </message>
     </context>
     <context>
+        <name>XboxAdapter</name>
+        <message>
+            <source>Waiting for your password</source>
+            <translation>암호를 기다리는 중</translation>
+        </message>
+        <message>
+            <source>Nothing was changed because the password was not given.</source>
+            <translation>암호를 입력하지 않아 아무것도 변경되지 않았습니다.</translation>
+        </message>
+        <message>
+            <source>The driver could not be set up on this PC, so nothing was changed.</source>
+            <translation>이 PC에서 드라이버를 설정할 수 없어서 변경된 내용이 없습니다.</translation>
+        </message>
+        <message>
+            <source>The adapter's software could not be downloaded from Microsoft, so nothing was changed. Check the internet connection and try again.</source>
+            <translation>Microsoft에서 어댑터 소프트웨어를 다운로드할 수 없어서 변경된 내용이 없습니다. 인터넷 연결을 확인한 후 다시 시도하세요.</translation>
+        </message>
+        <message>
+            <source>The driver could not be removed. Try again.</source>
+            <translation>드라이버를 제거할 수 없습니다. 다시 시도하세요.</translation>
+        </message>
+        <message>
+            <source>The driver could not be downloaded. Check the internet connection and try again.</source>
+            <translation>드라이버를 다운로드할 수 없습니다. 인터넷 연결을 확인한 후 다시 시도하세요.</translation>
+        </message>
+    </context>
+    <context>
+        <name>XboxAdapterCard</name>
+        <message>
+            <source>Xbox Wireless Adapter</source>
+            <translation>Xbox 무선 어댑터</translation>
+        </message>
+        <message>
+            <source>Your Xbox Wireless Adapter needs a driver</source>
+            <translation>Xbox 무선 어댑터에 드라이버가 필요합니다</translation>
+        </message>
+        <message>
+            <source>This takes a minute or two.</source>
+            <translation>1~2분 정도 걸립니다.</translation>
+        </message>
+        <message>
+            <source>Wild OS can download it for you. The adapter also needs its own software, which comes from Microsoft.</source>
+            <translation>Wild OS에서 다운로드할 수 있습니다. 어댑터에는 Microsoft에서 제공하는 전용 소프트웨어도 필요합니다.</translation>
+        </message>
+        <message>
+            <source>Get driver</source>
+            <translation>드라이버 받기</translation>
+        </message>
+        <message>
+            <source>One more step at the next restart</source>
+            <translation>다시 시작할 때 한 단계 더 필요합니다</translation>
+        </message>
+        <message>
+            <source>Secure Boot is on, so your PC needs to trust the key that signed the adapter's driver. When it restarts, a blue screen appears before Wild OS. Press a key to continue, then choose Enroll MOK, Continue and Yes, type this code and press Enter, then choose Reboot.</source>
+            <translation>보안 부팅이 켜져 있어서 PC에서 어댑터 드라이버에 서명한 키를 신뢰해야 합니다. 다시 시작하면 Wild OS보다 먼저 파란 화면이 나타납니다. 아무 키나 눌러 계속한 다음 Enroll MOK, Continue, Yes를 차례로 선택하고 이 코드를 입력한 후 Enter 키를 누르고 Reboot를 선택하세요.</translation>
+        </message>
+        <message>
+            <source>Nothing appears on screen as you type it. If the blue screen goes by, the adapter stays off until the key is enrolled. Remove the driver and get it again from here for a new code.</source>
+            <translation>입력해도 화면에는 아무것도 표시되지 않습니다. 파란 화면을 놓치면 키를 등록할 때까지 어댑터가 꺼진 상태로 유지됩니다. 새 코드를 받으려면 드라이버를 제거하고 여기에서 다시 받으세요.</translation>
+        </message>
+        <message>
+            <source>Restart to finish</source>
+            <translation>다시 시작하여 완료</translation>
+        </message>
+        <message>
+            <source>The adapter starts after the restart.</source>
+            <translation>어댑터는 다시 시작한 후에 켜집니다.</translation>
+        </message>
+        <message>
+            <source>Restart now</source>
+            <translation>지금 다시 시작</translation>
+        </message>
+        <message>
+            <source>Ready. To connect a controller, press the button on the adapter, then hold the pair button on the controller until its Xbox button flashes fast.</source>
+            <translation>준비되었습니다. 컨트롤러를 연결하려면 어댑터의 버튼을 누른 다음 컨트롤러의 Xbox 버튼이 빠르게 깜박일 때까지 페어링 버튼을 길게 누르세요.</translation>
+        </message>
+        <message>
+            <source>Unplug the adapter and plug it back in to start it.</source>
+            <translation>어댑터를 켜려면 뽑았다가 다시 연결하세요.</translation>
+        </message>
+        <message>
+            <source>Driver installed. Plug in the adapter to use it.</source>
+            <translation>드라이버가 설치되었습니다. 사용하려면 어댑터를 연결하세요.</translation>
+        </message>
+        <message>
+            <source>Remove driver</source>
+            <translation>드라이버 제거</translation>
+        </message>
+    </context>
+    <context>
         <name>YourInfoPage</name>
         <message>
             <source>The picture was not changed</source>

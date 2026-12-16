@@ -22710,6 +22710,96 @@
         </message>
     </context>
     <context>
+        <name>XboxAdapter</name>
+        <message>
+            <source>Waiting for your password</source>
+            <translation>Menunggu kata laluan anda</translation>
+        </message>
+        <message>
+            <source>Nothing was changed because the password was not given.</source>
+            <translation>Tiada apa-apa diubah kerana kata laluan tidak diberikan.</translation>
+        </message>
+        <message>
+            <source>The driver could not be set up on this PC, so nothing was changed.</source>
+            <translation>Pemacu tidak dapat disediakan pada PC ini, jadi tiada apa-apa diubah.</translation>
+        </message>
+        <message>
+            <source>The adapter's software could not be downloaded from Microsoft, so nothing was changed. Check the internet connection and try again.</source>
+            <translation>Perisian penyesuai tidak dapat dimuat turun daripada Microsoft, jadi tiada apa-apa diubah. Semak sambungan internet dan cuba lagi.</translation>
+        </message>
+        <message>
+            <source>The driver could not be removed. Try again.</source>
+            <translation>Pemacu tidak dapat dialih keluar. Cuba lagi.</translation>
+        </message>
+        <message>
+            <source>The driver could not be downloaded. Check the internet connection and try again.</source>
+            <translation>Pemacu tidak dapat dimuat turun. Semak sambungan internet dan cuba lagi.</translation>
+        </message>
+    </context>
+    <context>
+        <name>XboxAdapterCard</name>
+        <message>
+            <source>Xbox Wireless Adapter</source>
+            <translation>Penyesuai Wayarles Xbox</translation>
+        </message>
+        <message>
+            <source>Your Xbox Wireless Adapter needs a driver</source>
+            <translation>Penyesuai Wayarles Xbox anda memerlukan pemacu</translation>
+        </message>
+        <message>
+            <source>This takes a minute or two.</source>
+            <translation>Ini mengambil masa seminit dua.</translation>
+        </message>
+        <message>
+            <source>Wild OS can download it for you. The adapter also needs its own software, which comes from Microsoft.</source>
+            <translation>Wild OS boleh memuat turunnya untuk anda. Penyesuai juga memerlukan perisiannya sendiri, yang datang daripada Microsoft.</translation>
+        </message>
+        <message>
+            <source>Get driver</source>
+            <translation>Dapatkan pemacu</translation>
+        </message>
+        <message>
+            <source>One more step at the next restart</source>
+            <translation>Satu lagi langkah pada mula semula seterusnya</translation>
+        </message>
+        <message>
+            <source>Secure Boot is on, so your PC needs to trust the key that signed the adapter's driver. When it restarts, a blue screen appears before Wild OS. Press a key to continue, then choose Enroll MOK, Continue and Yes, type this code and press Enter, then choose Reboot.</source>
+            <translation>Secure Boot dihidupkan, jadi PC anda perlu mempercayai kunci yang menandatangani pemacu penyesuai. Apabila ia dimulakan semula, skrin biru muncul sebelum Wild OS. Tekan sebarang kekunci untuk meneruskan, kemudian pilih Enroll MOK, Continue dan Yes, taip kod ini dan tekan Enter, kemudian pilih Reboot.</translation>
+        </message>
+        <message>
+            <source>Nothing appears on screen as you type it. If the blue screen goes by, the adapter stays off until the key is enrolled. Remove the driver and get it again from here for a new code.</source>
+            <translation>Tiada apa-apa muncul pada skrin semasa anda menaipnya. Jika skrin biru berlalu, penyesuai kekal dimatikan sehingga kunci didaftarkan. Alih keluar pemacu dan dapatkannya sekali lagi dari sini untuk mendapatkan kod baharu.</translation>
+        </message>
+        <message>
+            <source>Restart to finish</source>
+            <translation>Mulakan semula untuk selesai</translation>
+        </message>
+        <message>
+            <source>The adapter starts after the restart.</source>
+            <translation>Penyesuai bermula selepas dimulakan semula.</translation>
+        </message>
+        <message>
+            <source>Restart now</source>
+            <translation>Mulakan semula sekarang</translation>
+        </message>
+        <message>
+            <source>Ready. To connect a controller, press the button on the adapter, then hold the pair button on the controller until its Xbox button flashes fast.</source>
+            <translation>Sedia. Untuk menyambungkan pengawal, tekan butang pada penyesuai, kemudian tahan butang berpasangan pada pengawal sehingga butang Xboxnya berkelip pantas.</translation>
+        </message>
+        <message>
+            <source>Unplug the adapter and plug it back in to start it.</source>
+            <translation>Cabut penyesuai dan pasangkannya semula untuk memulakannya.</translation>
+        </message>
+        <message>
+            <source>Driver installed. Plug in the adapter to use it.</source>
+            <translation>Pemacu dipasang. Pasangkan penyesuai untuk menggunakannya.</translation>
+        </message>
+        <message>
+            <source>Remove driver</source>
+            <translation>Alih keluar pemacu</translation>
+        </message>
+    </context>
+    <context>
         <name>YourInfoPage</name>
         <message>
             <source>The picture was not changed</source>

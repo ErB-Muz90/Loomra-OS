@@ -22725,6 +22725,96 @@
         </message>
     </context>
     <context>
+        <name>XboxAdapter</name>
+        <message>
+            <source>Waiting for your password</source>
+            <translation>Esperando tu contraseña</translation>
+        </message>
+        <message>
+            <source>Nothing was changed because the password was not given.</source>
+            <translation>No se cambió nada porque no se introdujo la contraseña.</translation>
+        </message>
+        <message>
+            <source>The driver could not be set up on this PC, so nothing was changed.</source>
+            <translation>No se pudo configurar el controlador en este equipo, así que no se ha cambiado nada.</translation>
+        </message>
+        <message>
+            <source>The adapter's software could not be downloaded from Microsoft, so nothing was changed. Check the internet connection and try again.</source>
+            <translation>No se pudo descargar el software del adaptador desde Microsoft, así que no se ha cambiado nada. Comprueba la conexión a Internet y vuelve a intentarlo.</translation>
+        </message>
+        <message>
+            <source>The driver could not be removed. Try again.</source>
+            <translation>No se pudo quitar el controlador. Vuelve a intentarlo.</translation>
+        </message>
+        <message>
+            <source>The driver could not be downloaded. Check the internet connection and try again.</source>
+            <translation>No se ha podido descargar el controlador. Comprueba la conexión a Internet e inténtalo de nuevo.</translation>
+        </message>
+    </context>
+    <context>
+        <name>XboxAdapterCard</name>
+        <message>
+            <source>Xbox Wireless Adapter</source>
+            <translation>Adaptador inalámbrico Xbox</translation>
+        </message>
+        <message>
+            <source>Your Xbox Wireless Adapter needs a driver</source>
+            <translation>Tu adaptador inalámbrico Xbox necesita un controlador</translation>
+        </message>
+        <message>
+            <source>This takes a minute or two.</source>
+            <translation>Tarda un minuto o dos.</translation>
+        </message>
+        <message>
+            <source>Wild OS can download it for you. The adapter also needs its own software, which comes from Microsoft.</source>
+            <translation>Wild OS puede descargarlo por ti. El adaptador también necesita su propio software, que viene de Microsoft.</translation>
+        </message>
+        <message>
+            <source>Get driver</source>
+            <translation>Obtener controlador</translation>
+        </message>
+        <message>
+            <source>One more step at the next restart</source>
+            <translation>Un paso más al reiniciar</translation>
+        </message>
+        <message>
+            <source>Secure Boot is on, so your PC needs to trust the key that signed the adapter's driver. When it restarts, a blue screen appears before Wild OS. Press a key to continue, then choose Enroll MOK, Continue and Yes, type this code and press Enter, then choose Reboot.</source>
+            <translation>Arranque seguro está activado, así que tu equipo debe confiar en la clave que firmó el controlador del adaptador. Al reiniciar, aparece una pantalla azul antes de Wild OS. Pulsa una tecla para continuar, elige Enroll MOK, Continue y Yes, escribe este código y pulsa Entrar, y después elige Reboot.</translation>
+        </message>
+        <message>
+            <source>Nothing appears on screen as you type it. If the blue screen goes by, the adapter stays off until the key is enrolled. Remove the driver and get it again from here for a new code.</source>
+            <translation>No aparece nada en pantalla mientras lo escribes. Si la pantalla azul pasa de largo, el adaptador seguirá desactivado hasta que se registre la clave. Quita el controlador y vuelve a obtenerlo desde aquí para conseguir un código nuevo.</translation>
+        </message>
+        <message>
+            <source>Restart to finish</source>
+            <translation>Reinicia para terminar</translation>
+        </message>
+        <message>
+            <source>The adapter starts after the restart.</source>
+            <translation>El adaptador se activa después de reiniciar.</translation>
+        </message>
+        <message>
+            <source>Restart now</source>
+            <translation>Reiniciar ahora</translation>
+        </message>
+        <message>
+            <source>Ready. To connect a controller, press the button on the adapter, then hold the pair button on the controller until its Xbox button flashes fast.</source>
+            <translation>Listo. Para conectar un mando, pulsa el botón del adaptador y, después, mantén pulsado el botón de emparejamiento del mando hasta que su botón Xbox parpadee rápido.</translation>
+        </message>
+        <message>
+            <source>Unplug the adapter and plug it back in to start it.</source>
+            <translation>Desconecta el adaptador y vuelve a conectarlo para activarlo.</translation>
+        </message>
+        <message>
+            <source>Driver installed. Plug in the adapter to use it.</source>
+            <translation>Controlador instalado. Conecta el adaptador para usarlo.</translation>
+        </message>
+        <message>
+            <source>Remove driver</source>
+            <translation>Quitar controlador</translation>
+        </message>
+    </context>
+    <context>
         <name>YourInfoPage</name>
         <message>
             <source>The picture was not changed</source>

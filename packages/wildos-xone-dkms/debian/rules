@@ -1,0 +1,37 @@
+#!/usr/bin/make -f
+
+VERSION := 0.5.8
+TARBALL := xone-$(VERSION).tar.gz
+SHA256 := f1905d5046ce79b94df0501045008203c4ae4ce6f43dbcf8bd04d7c944bf420e
+SRC := build/xone-$(VERSION)
+DEST := debian/wildos-xone-dkms
+
+%:
+	dh $@
+
+# GitHub's archive of dlundqvist/xone at the v0.5.8 tag (the maintained
+# fork of medusalix/xone), checked before it is used. dkms compiles it on
+# the PC, for each kernel.
+override_dh_auto_configure:
+	echo "$(SHA256)  $(TARBALL)" | sha256sum -c -
+	rm -rf build && mkdir build
+	tar -xzf $(TARBALL) -C build
+
+override_dh_auto_build:
+override_dh_auto_test:
+
+override_dh_auto_clean:
+	rm -rf build
+
+# The sources as upstream's install.sh lays them out, with the version it
+# writes in, and Wild OS's own dkms.conf: xone_wired is left out, so
+# controllers on a cable keep xpad and nothing has to be blacklisted.
+override_dh_auto_install:
+	mkdir -p $(DEST)/usr/src/xone-$(VERSION)
+	cd $(SRC) && cp -r Kbuild Makefile auth bus driver transport $(CURDIR)/$(DEST)/usr/src/xone-$(VERSION)/
+	find $(DEST)/usr/src/xone-$(VERSION) -type f -name '*.c' -exec sed -i 's/#VERSION#/$(VERSION)/' {} +
+	sed 's/#VERSION#/$(VERSION)/' debian/dkms.conf > $(DEST)/usr/src/xone-$(VERSION)/dkms.conf
+	install -D -m644 debian/modprobe.conf $(DEST)/usr/lib/modprobe.d/wildos-xone.conf
+	install -D -m755 debian/get-firmware $(DEST)/usr/lib/wildos-xone/get-firmware
+	install -D -m755 debian/take-adapter $(DEST)/usr/lib/wildos-xone/take-adapter
+	install -D -m644 debian/udev.rules $(DEST)/usr/lib/udev/rules.d/70-wildos-xone.rules

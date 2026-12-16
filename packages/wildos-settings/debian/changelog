@@ -1,3 +1,11 @@
+wildos-settings (0.1.214) trixie; urgency=medium
+
+  * Plugging in an Xbox Wireless Adapter offers its driver: Game controllers
+    in Settings downloads it, with the adapter's own software from
+    Microsoft, and walks through Secure Boot when that is on.
+
+ -- Wild OS Developers <dev@wildos.io>  Wed, 16 Dec 2026 12:00:00 +0000
+
 wildos-settings (0.1.213) trixie; urgency=medium
 
   * Screen lock has "When the PC is idle": show the lock screen, or the

@@ -22725,6 +22725,96 @@
         </message>
     </context>
     <context>
+        <name>XboxAdapter</name>
+        <message>
+            <source>Waiting for your password</source>
+            <translation>Αναμονή για τον κωδικό πρόσβασής σας</translation>
+        </message>
+        <message>
+            <source>Nothing was changed because the password was not given.</source>
+            <translation>Δεν άλλαξε τίποτα επειδή δεν δόθηκε ο κωδικός πρόσβασης.</translation>
+        </message>
+        <message>
+            <source>The driver could not be set up on this PC, so nothing was changed.</source>
+            <translation>Δεν ήταν δυνατή η ρύθμιση του προγράμματος οδήγησης σε αυτόν τον υπολογιστή, επομένως δεν άλλαξε τίποτα.</translation>
+        </message>
+        <message>
+            <source>The adapter's software could not be downloaded from Microsoft, so nothing was changed. Check the internet connection and try again.</source>
+            <translation>Δεν ήταν δυνατή η λήψη του λογισμικού του προσαρμογέα από τη Microsoft, επομένως δεν άλλαξε τίποτα. Ελέγξτε τη σύνδεση στο Διαδίκτυο και δοκιμάστε ξανά.</translation>
+        </message>
+        <message>
+            <source>The driver could not be removed. Try again.</source>
+            <translation>Δεν ήταν δυνατή η κατάργηση του προγράμματος οδήγησης. Δοκιμάστε ξανά.</translation>
+        </message>
+        <message>
+            <source>The driver could not be downloaded. Check the internet connection and try again.</source>
+            <translation>Δεν ήταν δυνατή η λήψη του προγράμματος οδήγησης. Ελέγξτε τη σύνδεση στο Διαδίκτυο και δοκιμάστε ξανά.</translation>
+        </message>
+    </context>
+    <context>
+        <name>XboxAdapterCard</name>
+        <message>
+            <source>Xbox Wireless Adapter</source>
+            <translation>Xbox Wireless Adapter</translation>
+        </message>
+        <message>
+            <source>Your Xbox Wireless Adapter needs a driver</source>
+            <translation>Το Xbox Wireless Adapter σας χρειάζεται πρόγραμμα οδήγησης</translation>
+        </message>
+        <message>
+            <source>This takes a minute or two.</source>
+            <translation>Χρειάζεται ένα ή δύο λεπτά.</translation>
+        </message>
+        <message>
+            <source>Wild OS can download it for you. The adapter also needs its own software, which comes from Microsoft.</source>
+            <translation>Το Wild OS μπορεί να το κατεβάσει για εσάς. Ο προσαρμογέας χρειάζεται επίσης το δικό του λογισμικό, το οποίο προέρχεται από τη Microsoft.</translation>
+        </message>
+        <message>
+            <source>Get driver</source>
+            <translation>Λήψη προγράμματος οδήγησης</translation>
+        </message>
+        <message>
+            <source>One more step at the next restart</source>
+            <translation>Ένα ακόμη βήμα στην επόμενη επανεκκίνηση</translation>
+        </message>
+        <message>
+            <source>Secure Boot is on, so your PC needs to trust the key that signed the adapter's driver. When it restarts, a blue screen appears before Wild OS. Press a key to continue, then choose Enroll MOK, Continue and Yes, type this code and press Enter, then choose Reboot.</source>
+            <translation>Η Ασφαλής εκκίνηση είναι ενεργή, επομένως ο υπολογιστής σας πρέπει να εμπιστευτεί το κλειδί που υπέγραψε το πρόγραμμα οδήγησης του προσαρμογέα. Όταν γίνει επανεκκίνηση, εμφανίζεται μια μπλε οθόνη πριν από το Wild OS. Πατήστε ένα πλήκτρο για να συνεχίσετε, μετά επιλέξτε Enroll MOK, Continue και Yes, πληκτρολογήστε αυτόν τον κωδικό και πατήστε Enter και έπειτα επιλέξτε Reboot.</translation>
+        </message>
+        <message>
+            <source>Nothing appears on screen as you type it. If the blue screen goes by, the adapter stays off until the key is enrolled. Remove the driver and get it again from here for a new code.</source>
+            <translation>Δεν εμφανίζεται τίποτα στην οθόνη καθώς πληκτρολογείτε. Αν η μπλε οθόνη περάσει, ο προσαρμογέας παραμένει απενεργοποιημένος μέχρι να εγγραφεί το κλειδί. Καταργήστε το πρόγραμμα οδήγησης και λάβετέ το ξανά από εδώ για να πάρετε νέο κωδικό.</translation>
+        </message>
+        <message>
+            <source>Restart to finish</source>
+            <translation>Επανεκκίνηση για ολοκλήρωση</translation>
+        </message>
+        <message>
+            <source>The adapter starts after the restart.</source>
+            <translation>Ο προσαρμογέας ξεκινά μετά την επανεκκίνηση.</translation>
+        </message>
+        <message>
+            <source>Restart now</source>
+            <translation>Επανεκκίνηση τώρα</translation>
+        </message>
+        <message>
+            <source>Ready. To connect a controller, press the button on the adapter, then hold the pair button on the controller until its Xbox button flashes fast.</source>
+            <translation>Έτοιμο. Για να συνδέσετε ένα χειριστήριο, πατήστε το κουμπί στον προσαρμογέα και, στη συνέχεια, κρατήστε πατημένο το κουμπί σύζευξης στο χειριστήριο μέχρι το κουμπί Xbox του να αναβοσβήνει γρήγορα.</translation>
+        </message>
+        <message>
+            <source>Unplug the adapter and plug it back in to start it.</source>
+            <translation>Αποσυνδέστε τον προσαρμογέα και συνδέστε τον ξανά για να ξεκινήσει.</translation>
+        </message>
+        <message>
+            <source>Driver installed. Plug in the adapter to use it.</source>
+            <translation>Το πρόγραμμα οδήγησης εγκαταστάθηκε. Συνδέστε τον προσαρμογέα για να τον χρησιμοποιήσετε.</translation>
+        </message>
+        <message>
+            <source>Remove driver</source>
+            <translation>Κατάργηση προγράμματος οδήγησης</translation>
+        </message>
+    </context>
+    <context>
         <name>YourInfoPage</name>
         <message>
             <source>The picture was not changed</source>

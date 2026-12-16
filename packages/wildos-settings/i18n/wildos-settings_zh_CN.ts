@@ -22710,6 +22710,96 @@
         </message>
     </context>
     <context>
+        <name>XboxAdapter</name>
+        <message>
+            <source>Waiting for your password</source>
+            <translation>正在等待你的密码</translation>
+        </message>
+        <message>
+            <source>Nothing was changed because the password was not given.</source>
+            <translation>未输入密码，因此没有做任何更改。</translation>
+        </message>
+        <message>
+            <source>The driver could not be set up on this PC, so nothing was changed.</source>
+            <translation>无法在这台电脑上设置驱动程序，因此没有做任何更改。</translation>
+        </message>
+        <message>
+            <source>The adapter's software could not be downloaded from Microsoft, so nothing was changed. Check the internet connection and try again.</source>
+            <translation>无法从 Microsoft 下载适配器的软件，因此没有做任何更改。请检查 Internet 连接，然后重试。</translation>
+        </message>
+        <message>
+            <source>The driver could not be removed. Try again.</source>
+            <translation>无法移除驱动程序。请重试。</translation>
+        </message>
+        <message>
+            <source>The driver could not be downloaded. Check the internet connection and try again.</source>
+            <translation>无法下载驱动程序。请检查 Internet 连接，然后重试。</translation>
+        </message>
+    </context>
+    <context>
+        <name>XboxAdapterCard</name>
+        <message>
+            <source>Xbox Wireless Adapter</source>
+            <translation>Xbox 无线适配器</translation>
+        </message>
+        <message>
+            <source>Your Xbox Wireless Adapter needs a driver</source>
+            <translation>你的 Xbox 无线适配器需要驱动程序</translation>
+        </message>
+        <message>
+            <source>This takes a minute or two.</source>
+            <translation>这需要一两分钟。</translation>
+        </message>
+        <message>
+            <source>Wild OS can download it for you. The adapter also needs its own software, which comes from Microsoft.</source>
+            <translation>Wild OS 可以为你下载。适配器还需要自己的软件，该软件来自 Microsoft。</translation>
+        </message>
+        <message>
+            <source>Get driver</source>
+            <translation>获取驱动程序</translation>
+        </message>
+        <message>
+            <source>One more step at the next restart</source>
+            <translation>下次重启时还需一步</translation>
+        </message>
+        <message>
+            <source>Secure Boot is on, so your PC needs to trust the key that signed the adapter's driver. When it restarts, a blue screen appears before Wild OS. Press a key to continue, then choose Enroll MOK, Continue and Yes, type this code and press Enter, then choose Reboot.</source>
+            <translation>安全启动已开启，因此你的电脑需要信任为适配器驱动程序签名的密钥。重启时，Wild OS 之前会出现蓝屏。按任意键继续，然后依次选择 Enroll MOK、Continue 和 Yes，输入此代码并按 Enter，然后选择 Reboot。</translation>
+        </message>
+        <message>
+            <source>Nothing appears on screen as you type it. If the blue screen goes by, the adapter stays off until the key is enrolled. Remove the driver and get it again from here for a new code.</source>
+            <translation>输入时屏幕上不会显示任何内容。如果错过了蓝屏，在密钥注册完成之前适配器会保持关闭。可移除驱动程序，然后从此处再次获取，以获取新代码。</translation>
+        </message>
+        <message>
+            <source>Restart to finish</source>
+            <translation>重启以完成</translation>
+        </message>
+        <message>
+            <source>The adapter starts after the restart.</source>
+            <translation>适配器将在重启后启动。</translation>
+        </message>
+        <message>
+            <source>Restart now</source>
+            <translation>立即重启</translation>
+        </message>
+        <message>
+            <source>Ready. To connect a controller, press the button on the adapter, then hold the pair button on the controller until its Xbox button flashes fast.</source>
+            <translation>已就绪。要连接控制器，请按适配器上的按钮，然后按住控制器上的配对按钮，直到其 Xbox 按钮快速闪烁。</translation>
+        </message>
+        <message>
+            <source>Unplug the adapter and plug it back in to start it.</source>
+            <translation>拔下适配器再重新插入以启动它。</translation>
+        </message>
+        <message>
+            <source>Driver installed. Plug in the adapter to use it.</source>
+            <translation>已安装驱动程序。插入适配器即可使用。</translation>
+        </message>
+        <message>
+            <source>Remove driver</source>
+            <translation>移除驱动程序</translation>
+        </message>
+    </context>
+    <context>
         <name>YourInfoPage</name>
         <message>
             <source>The picture was not changed</source>

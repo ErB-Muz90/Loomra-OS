@@ -1,0 +1,5 @@
+# The kernel's mt76x2u Wi-Fi driver claims the Xbox Wireless Adapter too.
+# The softdep in /usr/lib/modprobe.d/wildos-xone.conf has xone ask first;
+# when mt76x2u was loaded already for a Wi-Fi adapter, it gets there first
+# and the adapter is handed over here.
+ACTION=="bind", SUBSYSTEM=="usb", ENV{DEVTYPE}=="usb_interface", DRIVER=="mt76x2u", ATTRS{idVendor}=="045e", ATTRS{idProduct}=="02e6|02fe", RUN+="/usr/lib/wildos-xone/take-adapter %k"

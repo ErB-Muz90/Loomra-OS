@@ -1,0 +1,182 @@
+#!/bin/sh
+# The Xbox Wireless Adapter's driver (xone, Wild OS's wildos-xone-dkms) for
+# Settings > Bluetooth and devices > Game controllers. Linux has no driver
+# for the adapter, and it also needs firmware only Microsoft supplies, which
+# get-firmware downloads from Microsoft. Runs as root through pkexec
+# (org.wildos.settings.xbox-adapter).
+#
+#   check    exit 0 when an Xbox Wireless Adapter is plugged in (or built
+#            in) and its driver isn't installed, 1 when not
+#   install  install the driver and the firmware. Exit 5 when the driver
+#            did not build (it is taken away again), 6 when the download
+#            failed, 7 when Microsoft's firmware did not download or did not
+#            match (the driver is taken away again). Signed for Secure Boot
+#            with the key dkms signs every driver with: this PC's own
+#            (settings-anticheat), made here when nothing else is built by
+#            dkms yet. When the firmware doesn't trust that key yet, it is
+#            queued for enrolment as Anti-cheat does and the code printed;
+#            the adapter works after the restart. Otherwise straight away.
+#   remove   remove the driver, its firmware and its settings
+#
+# Settings reads "step <what is happening>", "code <digits>" and "ready"
+# (the adapter works now) from what this prints. Everything apt and dkms say
+# goes to /var/log/wildos/xbox-adapter.log.
+
+set -eu
+export DEBIAN_FRONTEND=noninteractive
+APT="apt-get -y -q -o Dpkg::Options::=--force-confdef -o Dpkg::Options::=--force-confold"
+LOG=/var/log/wildos/xbox-adapter.log
+PACKAGE=wildos-xone-dkms
+ANTICHEAT=/usr/libexec/wildos/settings-anticheat
+SIGNING_CERT=/var/lib/wildos/driver-signing/cert.der
+SIGNING_CONF=/etc/dkms/framework.conf.d/50-wildos-driver-signing.conf
+DKMS_KEY=/var/lib/dkms/mok.pub
+# Settings shows "Restart to finish" while this is here; gone at restart.
+RESTART=/run/wildos/xbox-adapter-restart
+# The adapter, both USB models and the two built into PCs (xone's list).
+IDS="02e6 02fe 02f9 091e"
+
+# Closing Settings must not stop an install halfway: dpkg and dkms killed
+# mid-build left a driver half installed and never built for a new kernel.
+# So the hang-up and broken pipe a closed window sends are ignored, and the
+# progress lines below carry on quietly once nobody is reading them.
+trap '' HUP PIPE
+
+step() { echo "step $*" 2>/dev/null || true; }
+
+log() { echo "$(date '+%F %T') $*" >> "$LOG"; }
+
+run() { "$@" >> "$LOG" 2>&1; }
+
+installed() {
+    [ "$(dpkg-query -W -f='${db:Status-Status}' "$PACKAGE" 2>/dev/null)" = installed ]
+}
+
+adapter() {
+    for dev in /sys/bus/usb/devices/*; do
+        [ "$(cat "$dev/idVendor" 2>/dev/null)" = 045e ] || continue
+        case " $IDS " in
+        *" $(cat "$dev/idProduct" 2>/dev/null) "*) return 0 ;;
+        esac
+    done
+    return 1
+}
+
+secure_boot() {
+    mokutil --sb-state 2>/dev/null | grep -q "SecureBoot enabled"
+}
+
+# The certificate dkms signs with, as settings-graphics-driver decides it.
+# On a PC where nothing is built by dkms yet, this PC's own key is set up
+# first (settings-anticheat key), so this and every driver after it is
+# signed with it. Where dkms already signs with its own key, that stays:
+# NVIDIA's driver is signed with it and the firmware may trust it already,
+# and changing key under it would need it built and approved again.
+signing_cert() {
+    if [ -s "$SIGNING_CONF" ] && [ -s "$SIGNING_CERT" ]; then
+        echo "$SIGNING_CERT"
+        return 0
+    fi
+    if [ ! -e "$DKMS_KEY" ] && [ -z "$(dkms status 2>/dev/null)" ]; then
+        if run "$ANTICHEAT" key && [ -s "$SIGNING_CERT" ]; then
+            echo "$SIGNING_CERT"
+            return 0
+        fi
+        log "install: this PC's key could not be made, dkms makes its own"
+    fi
+    echo "$DKMS_KEY"
+}
+
+remove_driver() {
+    # All at once, so modprobe takes them out in the order they use each other.
+    modules=$(lsmod 2>/dev/null | awk '$1 ~ /^xone_/ { print $1 }' | tr '\n' ' ')
+    # shellcheck disable=SC2086
+    [ -z "$modules" ] || modprobe -r -a $modules >/dev/null 2>&1 || true
+    run $APT purge "$PACKAGE" || true
+    # The package takes the firmware with it; this is for a package that
+    # never got that far.
+    rm -f /usr/lib/firmware/xone_dongle_*.bin
+    rm -f "$RESTART"
+}
+
+mkdir -p "$(dirname "$LOG")"
+
+case "${1:-}" in
+check)
+    adapter && ! installed
+    ;;
+install)
+    export WILDOS_RESTORE_LABEL="Before installing the Xbox Wireless Adapter driver"
+    log "install: start, kernel $(uname -r)"
+
+    step "Checking for updates"
+    run apt-get -q update || true
+
+    step "Downloading the driver"
+    headers="linux-headers-amd64"
+    if apt-cache show "linux-headers-$(uname -r)" >/dev/null 2>&1; then
+        headers="$headers linux-headers-$(uname -r)"
+    fi
+    # shellcheck disable=SC2086
+    run $APT install $headers dkms mokutil || { log "install: headers or dkms did not install"; exit 6; }
+    run $APT install --download-only "$PACKAGE" || { log "install: download failed"; exit 6; }
+
+    cert=$(signing_cert)
+    log "install: signing with $cert"
+
+    step "Installing the driver"
+    run $APT install "$PACKAGE" || true
+    if ! ls "/lib/modules/$(uname -r)/updates/dkms/"xone_dongle.ko* >/dev/null 2>&1; then
+        log "install: no xone module was built for $(uname -r), taking it away again"
+        remove_driver
+        exit 5
+    fi
+
+    step "Downloading the adapter's software from Microsoft"
+    if ! run /usr/lib/wildos-xone/get-firmware; then
+        log "install: Microsoft's firmware did not download, taking the driver away again"
+        remove_driver
+        exit 7
+    fi
+
+    if secure_boot && [ -f "$cert" ] && ! mokutil --test-key "$cert" 2>/dev/null | grep -q "already enrolled"; then
+        step "Preparing Secure Boot"
+        # Eight digits: typed once into the firmware's own screen, which
+        # shows nothing as you type.
+        code=$(od -An -N4 -tu4 /dev/urandom | tr -d ' ' | cut -c1-8)
+        while [ "${#code}" -lt 8 ]; do code="${code}0"; done
+        if [ "$cert" = "$SIGNING_CERT" ]; then
+            printf '%s\n' "$code" | run "$ANTICHEAT" enrol || { log "install: the key could not be queued"; exit 5; }
+        else
+            printf '%s\n%s\n' "$code" "$code" | mokutil --import "$cert" >/dev/null 2>&1
+        fi
+        mkdir -p "$(dirname "$RESTART")"
+        : > "$RESTART"
+        log "install: done, key queued, the adapter works after the restart"
+        echo "code $code" 2>/dev/null || true
+        step "Done"
+        exit 0
+    fi
+
+    step "Starting the adapter"
+    run /usr/lib/wildos-xone/take-adapter || true
+    if adapter; then
+        run modprobe xone_dongle || log "install: xone_dongle did not load"
+    fi
+    log "install: done"
+    echo "ready" 2>/dev/null || true
+    step "Done"
+    ;;
+remove)
+    export WILDOS_RESTORE_LABEL="Before removing the Xbox Wireless Adapter driver"
+    log "remove: start"
+    step "Removing the driver"
+    remove_driver
+    log "remove: done"
+    step "Done"
+    ;;
+*)
+    echo "usage: $0 check|install|remove" >&2
+    exit 2
+    ;;
+esac

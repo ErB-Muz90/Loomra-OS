@@ -34,6 +34,8 @@ PageScroll {
         }
     }
 
+    XboxAdapterCard {}
+
     StatusCard {
         visible: page.controllers.length === 0
         iconName: "games"

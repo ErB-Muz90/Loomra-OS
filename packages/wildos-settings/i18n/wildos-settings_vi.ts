@@ -22710,6 +22710,96 @@
         </message>
     </context>
     <context>
+        <name>XboxAdapter</name>
+        <message>
+            <source>Waiting for your password</source>
+            <translation>Đang chờ mật khẩu của bạn</translation>
+        </message>
+        <message>
+            <source>Nothing was changed because the password was not given.</source>
+            <translation>Chưa có gì thay đổi vì chưa nhập mật khẩu.</translation>
+        </message>
+        <message>
+            <source>The driver could not be set up on this PC, so nothing was changed.</source>
+            <translation>Không thiết lập được trình điều khiển trên PC này, nên chưa có gì thay đổi.</translation>
+        </message>
+        <message>
+            <source>The adapter's software could not be downloaded from Microsoft, so nothing was changed. Check the internet connection and try again.</source>
+            <translation>Không tải xuống được phần mềm của bộ điều hợp từ Microsoft, nên chưa có gì thay đổi. Hãy kiểm tra kết nối internet rồi thử lại.</translation>
+        </message>
+        <message>
+            <source>The driver could not be removed. Try again.</source>
+            <translation>Không xóa được trình điều khiển. Hãy thử lại.</translation>
+        </message>
+        <message>
+            <source>The driver could not be downloaded. Check the internet connection and try again.</source>
+            <translation>Không tải xuống được trình điều khiển. Hãy kiểm tra kết nối internet rồi thử lại.</translation>
+        </message>
+    </context>
+    <context>
+        <name>XboxAdapterCard</name>
+        <message>
+            <source>Xbox Wireless Adapter</source>
+            <translation>Bộ điều hợp không dây Xbox</translation>
+        </message>
+        <message>
+            <source>Your Xbox Wireless Adapter needs a driver</source>
+            <translation>Bộ điều hợp không dây Xbox của bạn cần một trình điều khiển</translation>
+        </message>
+        <message>
+            <source>This takes a minute or two.</source>
+            <translation>Việc này mất khoảng một hai phút.</translation>
+        </message>
+        <message>
+            <source>Wild OS can download it for you. The adapter also needs its own software, which comes from Microsoft.</source>
+            <translation>Wild OS có thể tải xuống giúp bạn. Bộ điều hợp cũng cần phần mềm riêng do Microsoft cung cấp.</translation>
+        </message>
+        <message>
+            <source>Get driver</source>
+            <translation>Lấy trình điều khiển</translation>
+        </message>
+        <message>
+            <source>One more step at the next restart</source>
+            <translation>Còn một bước nữa ở lần khởi động lại tiếp theo</translation>
+        </message>
+        <message>
+            <source>Secure Boot is on, so your PC needs to trust the key that signed the adapter's driver. When it restarts, a blue screen appears before Wild OS. Press a key to continue, then choose Enroll MOK, Continue and Yes, type this code and press Enter, then choose Reboot.</source>
+            <translation>Secure Boot đang bật, nên PC của bạn cần tin cậy khóa đã ký trình điều khiển của bộ điều hợp. Khi khởi động lại, một màn hình xanh xuất hiện trước Wild OS. Nhấn một phím để tiếp tục, rồi chọn Enroll MOK, Continue và Yes, nhập mã này và nhấn Enter, rồi chọn Reboot.</translation>
+        </message>
+        <message>
+            <source>Nothing appears on screen as you type it. If the blue screen goes by, the adapter stays off until the key is enrolled. Remove the driver and get it again from here for a new code.</source>
+            <translation>Không có gì hiện trên màn hình khi bạn nhập. Nếu màn hình xanh trôi qua, bộ điều hợp vẫn tắt cho đến khi khóa được đăng ký. Hãy xóa trình điều khiển rồi lấy lại từ đây để nhận mã mới.</translation>
+        </message>
+        <message>
+            <source>Restart to finish</source>
+            <translation>Khởi động lại để hoàn tất</translation>
+        </message>
+        <message>
+            <source>The adapter starts after the restart.</source>
+            <translation>Bộ điều hợp sẽ chạy sau khi khởi động lại.</translation>
+        </message>
+        <message>
+            <source>Restart now</source>
+            <translation>Khởi động lại ngay</translation>
+        </message>
+        <message>
+            <source>Ready. To connect a controller, press the button on the adapter, then hold the pair button on the controller until its Xbox button flashes fast.</source>
+            <translation>Sẵn sàng. Để kết nối tay cầm, nhấn nút trên bộ điều hợp, rồi nhấn giữ nút ghép nối trên tay cầm cho đến khi nút Xbox nhấp nháy nhanh.</translation>
+        </message>
+        <message>
+            <source>Unplug the adapter and plug it back in to start it.</source>
+            <translation>Rút bộ điều hợp ra rồi cắm lại để khởi động nó.</translation>
+        </message>
+        <message>
+            <source>Driver installed. Plug in the adapter to use it.</source>
+            <translation>Đã cài đặt trình điều khiển. Hãy cắm bộ điều hợp để sử dụng.</translation>
+        </message>
+        <message>
+            <source>Remove driver</source>
+            <translation>Xóa trình điều khiển</translation>
+        </message>
+    </context>
+    <context>
         <name>YourInfoPage</name>
         <message>
             <source>The picture was not changed</source>

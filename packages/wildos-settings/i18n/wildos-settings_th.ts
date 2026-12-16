@@ -22710,6 +22710,96 @@
         </message>
     </context>
     <context>
+        <name>XboxAdapter</name>
+        <message>
+            <source>Waiting for your password</source>
+            <translation>กำลังรอรหัสผ่านของคุณ</translation>
+        </message>
+        <message>
+            <source>Nothing was changed because the password was not given.</source>
+            <translation>ไม่มีการเปลี่ยนแปลงเพราะไม่ได้ป้อนรหัสผ่าน</translation>
+        </message>
+        <message>
+            <source>The driver could not be set up on this PC, so nothing was changed.</source>
+            <translation>ไม่สามารถตั้งค่าไดรเวอร์บนพีซีเครื่องนี้ได้ จึงไม่มีการเปลี่ยนแปลงใดๆ</translation>
+        </message>
+        <message>
+            <source>The adapter's software could not be downloaded from Microsoft, so nothing was changed. Check the internet connection and try again.</source>
+            <translation>ไม่สามารถดาวน์โหลดซอฟต์แวร์ของอะแดปเตอร์จาก Microsoft ได้ จึงไม่มีการเปลี่ยนแปลงใดๆ ตรวจสอบการเชื่อมต่ออินเทอร์เน็ตแล้วลองอีกครั้ง</translation>
+        </message>
+        <message>
+            <source>The driver could not be removed. Try again.</source>
+            <translation>ไม่สามารถเอาไดรเวอร์ออกได้ ลองอีกครั้ง</translation>
+        </message>
+        <message>
+            <source>The driver could not be downloaded. Check the internet connection and try again.</source>
+            <translation>ไม่สามารถดาวน์โหลดไดรเวอร์ได้ ตรวจสอบการเชื่อมต่ออินเทอร์เน็ตแล้วลองอีกครั้ง</translation>
+        </message>
+    </context>
+    <context>
+        <name>XboxAdapterCard</name>
+        <message>
+            <source>Xbox Wireless Adapter</source>
+            <translation>Xbox Wireless Adapter</translation>
+        </message>
+        <message>
+            <source>Your Xbox Wireless Adapter needs a driver</source>
+            <translation>Xbox Wireless Adapter ของคุณต้องใช้ไดรเวอร์</translation>
+        </message>
+        <message>
+            <source>This takes a minute or two.</source>
+            <translation>ขั้นตอนนี้ใช้เวลาหนึ่งถึงสองนาที</translation>
+        </message>
+        <message>
+            <source>Wild OS can download it for you. The adapter also needs its own software, which comes from Microsoft.</source>
+            <translation>Wild OS ดาวน์โหลดให้คุณได้ อะแดปเตอร์ยังต้องใช้ซอฟต์แวร์ของตัวเองซึ่งมาจาก Microsoft</translation>
+        </message>
+        <message>
+            <source>Get driver</source>
+            <translation>รับไดรเวอร์</translation>
+        </message>
+        <message>
+            <source>One more step at the next restart</source>
+            <translation>อีกหนึ่งขั้นตอนเมื่อรีสตาร์ตครั้งถัดไป</translation>
+        </message>
+        <message>
+            <source>Secure Boot is on, so your PC needs to trust the key that signed the adapter's driver. When it restarts, a blue screen appears before Wild OS. Press a key to continue, then choose Enroll MOK, Continue and Yes, type this code and press Enter, then choose Reboot.</source>
+            <translation>Secure Boot เปิดอยู่ พีซีของคุณจึงต้องเชื่อถือคีย์ที่ลงนามไดรเวอร์ของอะแดปเตอร์ เมื่อรีสตาร์ต หน้าจอสีน้ำเงินจะปรากฏก่อน Wild OS กดปุ่มใดก็ได้เพื่อดำเนินการต่อ แล้วเลือก Enroll MOK, Continue และ Yes พิมพ์รหัสนี้แล้วกด Enter จากนั้นเลือก Reboot</translation>
+        </message>
+        <message>
+            <source>Nothing appears on screen as you type it. If the blue screen goes by, the adapter stays off until the key is enrolled. Remove the driver and get it again from here for a new code.</source>
+            <translation>จะไม่มีอะไรปรากฏบนหน้าจอขณะที่คุณพิมพ์ หากหน้าจอสีน้ำเงินผ่านไป อะแดปเตอร์จะยังปิดอยู่จนกว่าจะลงทะเบียนคีย์ เอาไดรเวอร์ออกแล้วรับอีกครั้งจากที่นี่เพื่อรับรหัสใหม่</translation>
+        </message>
+        <message>
+            <source>Restart to finish</source>
+            <translation>รีสตาร์ตเพื่อให้เสร็จสิ้น</translation>
+        </message>
+        <message>
+            <source>The adapter starts after the restart.</source>
+            <translation>อะแดปเตอร์จะเริ่มทำงานหลังรีสตาร์ต</translation>
+        </message>
+        <message>
+            <source>Restart now</source>
+            <translation>รีสตาร์ตเดี๋ยวนี้</translation>
+        </message>
+        <message>
+            <source>Ready. To connect a controller, press the button on the adapter, then hold the pair button on the controller until its Xbox button flashes fast.</source>
+            <translation>พร้อม หากต้องการเชื่อมต่อคอนโทรลเลอร์ ให้กดปุ่มบนอะแดปเตอร์ แล้วกดปุ่มจับคู่บนคอนโทรลเลอร์ค้างไว้จนกว่าปุ่ม Xbox จะกะพริบเร็ว</translation>
+        </message>
+        <message>
+            <source>Unplug the adapter and plug it back in to start it.</source>
+            <translation>ถอดอะแดปเตอร์แล้วเสียบกลับเข้าไปเพื่อเริ่มทำงาน</translation>
+        </message>
+        <message>
+            <source>Driver installed. Plug in the adapter to use it.</source>
+            <translation>ติดตั้งไดรเวอร์แล้ว เสียบอะแดปเตอร์เพื่อใช้งาน</translation>
+        </message>
+        <message>
+            <source>Remove driver</source>
+            <translation>เอาไดรเวอร์ออก</translation>
+        </message>
+    </context>
+    <context>
         <name>YourInfoPage</name>
         <message>
             <source>The picture was not changed</source>

@@ -19,6 +19,9 @@
 #   startup add what Epic's Debian setup puts on the start-up line
 #           (lockdown, IOMMU translation, kexec off) and update GRUB.
 #           Offered once everything else passes; takes a restart.
+#   key     make the key if there is none and tell dkms to sign with it,
+#           building nothing again: for a PC where dkms has built nothing
+#           yet, before a driver is installed.
 #   enrol   queue the key for the firmware's MOK Manager (the blue screen at
 #           the next start-up). The one-time code is read from stdin, so it
 #           never shows in the process list. A request for this key that is
@@ -75,6 +78,18 @@ make_key() {
     log "sign: new key, serial $(openssl x509 -inform DER -in "$CERT" -noout -serial 2>/dev/null)"
 }
 
+# Tell dkms to sign every driver it builds from now on with this PC's key.
+use_key() {
+    mkdir -p "$(dirname "$CONF")"
+    (
+        umask 022
+        printf '%s\n' '# Written by Wild OS Settings (Anti-cheat): drivers built here are signed' \
+            '# with this PC'"'"'s own key, which the firmware is asked to trust.' \
+            "mok_signing_key=$KEY" \
+            "mok_certificate=$CERT" > "$CONF"
+    )
+}
+
 # Every module and version dkms holds, once each.
 dkms_modules() {
     dkms status 2>/dev/null | sed -n 's|^\([^/,]*\)/\([^,]*\),.*|\1 \2|p' | sort -u
@@ -89,12 +104,8 @@ sign)
     log "sign: start, kernel $(uname -r)"
     step key
     make_key
-    mkdir -p "$(dirname "$CONF")"
+    use_key
     umask 022
-    printf '%s\n' '# Written by Wild OS Settings (Anti-cheat): drivers built here are signed' \
-        '# with this PC'"'"'s own key, which the firmware is asked to trust.' \
-        "mok_signing_key=$KEY" \
-        "mok_certificate=$CERT" > "$CONF"
 
     failed=0
     rm -f "$DIR/failed" "$DIR/startup"
@@ -172,6 +183,15 @@ sign)
     log "sign: done, failed=$failed"
     step done
     [ "$failed" = 0 ] || exit 3
+    ;;
+key)
+    # For a driver installed on a PC where dkms has built nothing yet
+    # (settings-xbox-adapter): the key and dkms's setting alone, as there is
+    # nothing to build again.
+    log "key: start"
+    make_key
+    use_key
+    log "key: done"
     ;;
 enrol)
     if [ ! -s "$CERT" ]; then
@@ -277,7 +297,7 @@ CFG
     step done
     ;;
 *)
-    echo "usage: $0 sign | enrol | startup | service | ptrace" >&2
+    echo "usage: $0 sign | key | enrol | startup | service | ptrace" >&2
     exit 2
     ;;
 esac

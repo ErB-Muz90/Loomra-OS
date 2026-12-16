@@ -22725,6 +22725,96 @@
         </message>
     </context>
     <context>
+        <name>XboxAdapter</name>
+        <message>
+            <source>Waiting for your password</source>
+            <translation>तुमच्या पासवर्डची प्रतीक्षा करत आहे</translation>
+        </message>
+        <message>
+            <source>Nothing was changed because the password was not given.</source>
+            <translation>पासवर्ड दिला नाही म्हणून काहीही बदललेले नाही.</translation>
+        </message>
+        <message>
+            <source>The driver could not be set up on this PC, so nothing was changed.</source>
+            <translation>ड्रायव्हर या PC वर सेट करता आला नाही, म्हणून काहीही बदललेले नाही.</translation>
+        </message>
+        <message>
+            <source>The adapter's software could not be downloaded from Microsoft, so nothing was changed. Check the internet connection and try again.</source>
+            <translation>अ‍ॅडॉप्टरचे सॉफ्टवेअर Microsoft कडून डाउनलोड करता आले नाही, म्हणून काहीही बदललेले नाही. इंटरनेट कनेक्शन तपासा आणि पुन्हा प्रयत्न करा.</translation>
+        </message>
+        <message>
+            <source>The driver could not be removed. Try again.</source>
+            <translation>ड्रायव्हर काढता आला नाही. पुन्हा प्रयत्न करा.</translation>
+        </message>
+        <message>
+            <source>The driver could not be downloaded. Check the internet connection and try again.</source>
+            <translation>ड्रायव्हर डाउनलोड करता आला नाही. इंटरनेट कनेक्शन तपासा आणि पुन्हा प्रयत्न करा.</translation>
+        </message>
+    </context>
+    <context>
+        <name>XboxAdapterCard</name>
+        <message>
+            <source>Xbox Wireless Adapter</source>
+            <translation>Xbox Wireless Adapter</translation>
+        </message>
+        <message>
+            <source>Your Xbox Wireless Adapter needs a driver</source>
+            <translation>तुमच्या Xbox Wireless Adapter ला ड्रायव्हर हवा आहे</translation>
+        </message>
+        <message>
+            <source>This takes a minute or two.</source>
+            <translation>यासाठी एक-दोन मिनिटे लागतात.</translation>
+        </message>
+        <message>
+            <source>Wild OS can download it for you. The adapter also needs its own software, which comes from Microsoft.</source>
+            <translation>Wild OS तो तुमच्यासाठी डाउनलोड करू शकते. अ‍ॅडॉप्टरला स्वतःचे सॉफ्टवेअरही लागते, जे Microsoft कडून येते.</translation>
+        </message>
+        <message>
+            <source>Get driver</source>
+            <translation>ड्रायव्हर मिळवा</translation>
+        </message>
+        <message>
+            <source>One more step at the next restart</source>
+            <translation>पुढच्या रीस्टार्टला आणखी एक पायरी</translation>
+        </message>
+        <message>
+            <source>Secure Boot is on, so your PC needs to trust the key that signed the adapter's driver. When it restarts, a blue screen appears before Wild OS. Press a key to continue, then choose Enroll MOK, Continue and Yes, type this code and press Enter, then choose Reboot.</source>
+            <translation>Secure Boot चालू आहे, त्यामुळे अ‍ॅडॉप्टरच्या ड्रायव्हरवर सही करणाऱ्या कीवर तुमच्या PC ने विश्वास ठेवणे आवश्यक आहे. तो रीस्टार्ट होतो तेव्हा Wild OS आधी एक निळी स्क्रीन दिसते. पुढे जाण्यासाठी एखादी की दाबा, मग Enroll MOK, Continue आणि Yes निवडा, हा कोड टाइप करा आणि Enter दाबा, मग Reboot निवडा.</translation>
+        </message>
+        <message>
+            <source>Nothing appears on screen as you type it. If the blue screen goes by, the adapter stays off until the key is enrolled. Remove the driver and get it again from here for a new code.</source>
+            <translation>तुम्ही टाइप करताना स्क्रीनवर काहीही दिसत नाही. निळी स्क्रीन निघून गेली तर, की नोंदवली जाईपर्यंत अ‍ॅडॉप्टर बंद राहतो. नवीन कोड मिळवण्यासाठी ड्रायव्हर काढा आणि इथून पुन्हा मिळवा.</translation>
+        </message>
+        <message>
+            <source>Restart to finish</source>
+            <translation>पूर्ण करण्यासाठी रीस्टार्ट करा</translation>
+        </message>
+        <message>
+            <source>The adapter starts after the restart.</source>
+            <translation>रीस्टार्टनंतर अ‍ॅडॉप्टर सुरू होईल.</translation>
+        </message>
+        <message>
+            <source>Restart now</source>
+            <translation>आता रीस्टार्ट करा</translation>
+        </message>
+        <message>
+            <source>Ready. To connect a controller, press the button on the adapter, then hold the pair button on the controller until its Xbox button flashes fast.</source>
+            <translation>तयार. कंट्रोलर जोडण्यासाठी अ‍ॅडॉप्टरवरील बटण दाबा, मग कंट्रोलरचे Xbox बटण वेगाने चमकेपर्यंत त्यावरील पेअर बटण दाबून धरा.</translation>
+        </message>
+        <message>
+            <source>Unplug the adapter and plug it back in to start it.</source>
+            <translation>अ‍ॅडॉप्टर सुरू करण्यासाठी तो काढून पुन्हा प्लग इन करा.</translation>
+        </message>
+        <message>
+            <source>Driver installed. Plug in the adapter to use it.</source>
+            <translation>ड्रायव्हर इंस्टॉल झाला. वापरण्यासाठी अ‍ॅडॉप्टर प्लग इन करा.</translation>
+        </message>
+        <message>
+            <source>Remove driver</source>
+            <translation>ड्रायव्हर काढा</translation>
+        </message>
+    </context>
+    <context>
         <name>YourInfoPage</name>
         <message>
             <source>The picture was not changed</source>

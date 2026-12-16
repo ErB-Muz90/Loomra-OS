@@ -22725,6 +22725,96 @@
         </message>
     </context>
     <context>
+        <name>XboxAdapter</name>
+        <message>
+            <source>Waiting for your password</source>
+            <translation>Odotetaan salasanaasi</translation>
+        </message>
+        <message>
+            <source>Nothing was changed because the password was not given.</source>
+            <translation>Mitään ei muutettu, koska salasanaa ei annettu.</translation>
+        </message>
+        <message>
+            <source>The driver could not be set up on this PC, so nothing was changed.</source>
+            <translation>Ajuria ei voitu ottaa käyttöön tässä tietokoneessa, joten mitään ei muutettu.</translation>
+        </message>
+        <message>
+            <source>The adapter's software could not be downloaded from Microsoft, so nothing was changed. Check the internet connection and try again.</source>
+            <translation>Sovittimen ohjelmistoa ei voitu ladata Microsoftilta, joten mitään ei muutettu. Tarkista internetyhteys ja yritä uudelleen.</translation>
+        </message>
+        <message>
+            <source>The driver could not be removed. Try again.</source>
+            <translation>Ajuria ei voitu poistaa. Yritä uudelleen.</translation>
+        </message>
+        <message>
+            <source>The driver could not be downloaded. Check the internet connection and try again.</source>
+            <translation>Ajuria ei voitu ladata. Tarkista internetyhteys ja yritä uudelleen.</translation>
+        </message>
+    </context>
+    <context>
+        <name>XboxAdapterCard</name>
+        <message>
+            <source>Xbox Wireless Adapter</source>
+            <translation>Xbox Wireless Adapter</translation>
+        </message>
+        <message>
+            <source>Your Xbox Wireless Adapter needs a driver</source>
+            <translation>Xbox Wireless Adapter tarvitsee ajurin</translation>
+        </message>
+        <message>
+            <source>This takes a minute or two.</source>
+            <translation>Tämä kestää minuutin tai pari.</translation>
+        </message>
+        <message>
+            <source>Wild OS can download it for you. The adapter also needs its own software, which comes from Microsoft.</source>
+            <translation>Wild OS voi ladata sen puolestasi. Sovitin tarvitsee myös oman ohjelmistonsa, joka tulee Microsoftilta.</translation>
+        </message>
+        <message>
+            <source>Get driver</source>
+            <translation>Hae ajuri</translation>
+        </message>
+        <message>
+            <source>One more step at the next restart</source>
+            <translation>Yksi vaihe lisää seuraavassa uudelleenkäynnistyksessä</translation>
+        </message>
+        <message>
+            <source>Secure Boot is on, so your PC needs to trust the key that signed the adapter's driver. When it restarts, a blue screen appears before Wild OS. Press a key to continue, then choose Enroll MOK, Continue and Yes, type this code and press Enter, then choose Reboot.</source>
+            <translation>Suojattu käynnistys on käytössä, joten tietokoneen on luotettava avaimeen, jolla sovittimen ajuri on allekirjoitettu. Uudelleenkäynnistyksen yhteydessä ennen Wild OS:ää näkyy sininen ruutu. Jatka painamalla jotakin näppäintä, valitse sitten Enroll MOK, Continue ja Yes, kirjoita tämä koodi ja paina Enter, valitse sitten Reboot.</translation>
+        </message>
+        <message>
+            <source>Nothing appears on screen as you type it. If the blue screen goes by, the adapter stays off until the key is enrolled. Remove the driver and get it again from here for a new code.</source>
+            <translation>Kirjoittaessasi ruudulle ei tule mitään. Jos sininen ruutu ohitetaan, sovitin pysyy pois päältä, kunnes avain on rekisteröity. Poista ajuri ja hae se uudelleen täältä saadaksesi uuden koodin.</translation>
+        </message>
+        <message>
+            <source>Restart to finish</source>
+            <translation>Viimeistele käynnistämällä uudelleen</translation>
+        </message>
+        <message>
+            <source>The adapter starts after the restart.</source>
+            <translation>Sovitin käynnistyy uudelleenkäynnistyksen jälkeen.</translation>
+        </message>
+        <message>
+            <source>Restart now</source>
+            <translation>Käynnistä uudelleen nyt</translation>
+        </message>
+        <message>
+            <source>Ready. To connect a controller, press the button on the adapter, then hold the pair button on the controller until its Xbox button flashes fast.</source>
+            <translation>Valmis. Yhdistä ohjain painamalla sovittimen painiketta ja pidä sitten ohjaimen pariliitospainiketta painettuna, kunnes sen Xbox-painike vilkkuu nopeasti.</translation>
+        </message>
+        <message>
+            <source>Unplug the adapter and plug it back in to start it.</source>
+            <translation>Käynnistä sovitin irrottamalla se ja kytkemällä se takaisin.</translation>
+        </message>
+        <message>
+            <source>Driver installed. Plug in the adapter to use it.</source>
+            <translation>Ajuri on asennettu. Kytke sovitin, niin voit käyttää sitä.</translation>
+        </message>
+        <message>
+            <source>Remove driver</source>
+            <translation>Poista ajuri</translation>
+        </message>
+    </context>
+    <context>
         <name>YourInfoPage</name>
         <message>
             <source>The picture was not changed</source>

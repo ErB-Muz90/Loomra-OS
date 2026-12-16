@@ -22725,6 +22725,96 @@
         </message>
     </context>
     <context>
+        <name>XboxAdapter</name>
+        <message>
+            <source>Waiting for your password</source>
+            <translation>మీ పాస్‌వర్డ్ కోసం వేచి ఉంది</translation>
+        </message>
+        <message>
+            <source>Nothing was changed because the password was not given.</source>
+            <translation>పాస్‌వర్డ్ ఇవ్వనందున ఏదీ మార్చబడలేదు.</translation>
+        </message>
+        <message>
+            <source>The driver could not be set up on this PC, so nothing was changed.</source>
+            <translation>ఈ PCలో డ్రైవర్‌ను సెటప్ చేయడం సాధ్యం కాలేదు, కాబట్టి ఏదీ మార్చబడలేదు.</translation>
+        </message>
+        <message>
+            <source>The adapter's software could not be downloaded from Microsoft, so nothing was changed. Check the internet connection and try again.</source>
+            <translation>అడాప్టర్ సాఫ్ట్‌వేర్‌ను Microsoft నుండి డౌన్‌లోడ్ చేయడం సాధ్యం కాలేదు, కాబట్టి ఏదీ మార్చబడలేదు. ఇంటర్నెట్ కనెక్షన్‌ను తనిఖీ చేసి మళ్ళీ ప్రయత్నించండి.</translation>
+        </message>
+        <message>
+            <source>The driver could not be removed. Try again.</source>
+            <translation>డ్రైవర్‌ను తీసివేయడం సాధ్యం కాలేదు. మళ్ళీ ప్రయత్నించండి.</translation>
+        </message>
+        <message>
+            <source>The driver could not be downloaded. Check the internet connection and try again.</source>
+            <translation>డ్రైవర్‌ను డౌన్‌లోడ్ చేయడం సాధ్యం కాలేదు. ఇంటర్నెట్ కనెక్షన్‌ను తనిఖీ చేసి మళ్ళీ ప్రయత్నించండి.</translation>
+        </message>
+    </context>
+    <context>
+        <name>XboxAdapterCard</name>
+        <message>
+            <source>Xbox Wireless Adapter</source>
+            <translation>Xbox Wireless Adapter</translation>
+        </message>
+        <message>
+            <source>Your Xbox Wireless Adapter needs a driver</source>
+            <translation>మీ Xbox Wireless Adapterకి డ్రైవర్ అవసరం</translation>
+        </message>
+        <message>
+            <source>This takes a minute or two.</source>
+            <translation>దీనికి ఒకటి లేదా రెండు నిమిషాలు పడుతుంది.</translation>
+        </message>
+        <message>
+            <source>Wild OS can download it for you. The adapter also needs its own software, which comes from Microsoft.</source>
+            <translation>Wild OS దాన్ని మీ కోసం డౌన్‌లోడ్ చేయగలదు. అడాప్టర్‌కు దాని సొంత సాఫ్ట్‌వేర్ కూడా అవసరం, అది Microsoft నుండి వస్తుంది.</translation>
+        </message>
+        <message>
+            <source>Get driver</source>
+            <translation>డ్రైవర్‌ను పొందండి</translation>
+        </message>
+        <message>
+            <source>One more step at the next restart</source>
+            <translation>తదుపరి పునఃప్రారంభంలో మరో దశ</translation>
+        </message>
+        <message>
+            <source>Secure Boot is on, so your PC needs to trust the key that signed the adapter's driver. When it restarts, a blue screen appears before Wild OS. Press a key to continue, then choose Enroll MOK, Continue and Yes, type this code and press Enter, then choose Reboot.</source>
+            <translation>సెక్యూర్ బూట్ ఆన్‌లో ఉంది, కాబట్టి మీ PC అడాప్టర్ డ్రైవర్‌పై సంతకం చేసిన కీని విశ్వసించాలి. అది పునఃప్రారంభమైనప్పుడు, Wild OSకు ముందు నీలి స్క్రీన్ కనిపిస్తుంది. కొనసాగించడానికి ఒక కీని నొక్కండి, ఆపై Enroll MOK, Continue మరియు Yes ఎంచుకోండి, ఈ కోడ్‌ను టైప్ చేసి Enter నొక్కండి, ఆపై Reboot ఎంచుకోండి.</translation>
+        </message>
+        <message>
+            <source>Nothing appears on screen as you type it. If the blue screen goes by, the adapter stays off until the key is enrolled. Remove the driver and get it again from here for a new code.</source>
+            <translation>మీరు టైప్ చేస్తున్నప్పుడు స్క్రీన్‌పై ఏదీ కనిపించదు. నీలి స్క్రీన్ దాటిపోతే, కీ నమోదు అయ్యే వరకు అడాప్టర్ ఆఫ్‌లోనే ఉంటుంది. కొత్త కోడ్ కోసం డ్రైవర్‌ను తీసివేసి, ఇక్కడ నుండి మళ్ళీ పొందండి.</translation>
+        </message>
+        <message>
+            <source>Restart to finish</source>
+            <translation>పూర్తి చేయడానికి పునఃప్రారంభించండి</translation>
+        </message>
+        <message>
+            <source>The adapter starts after the restart.</source>
+            <translation>పునఃప్రారంభం తర్వాత అడాప్టర్ ప్రారంభమవుతుంది.</translation>
+        </message>
+        <message>
+            <source>Restart now</source>
+            <translation>ఇప్పుడే పునఃప్రారంభించండి</translation>
+        </message>
+        <message>
+            <source>Ready. To connect a controller, press the button on the adapter, then hold the pair button on the controller until its Xbox button flashes fast.</source>
+            <translation>సిద్ధంగా ఉంది. కంట్రోలర్‌ను కనెక్ట్ చేయడానికి, అడాప్టర్‌పై ఉన్న బటన్‌ను నొక్కండి, ఆపై కంట్రోలర్‌లోని Xbox బటన్ వేగంగా మెరిసే వరకు దాని పెయిర్ బటన్‌ను నొక్కి పట్టుకోండి.</translation>
+        </message>
+        <message>
+            <source>Unplug the adapter and plug it back in to start it.</source>
+            <translation>అడాప్టర్‌ను ప్రారంభించడానికి, దాన్ని తీసివేసి మళ్ళీ ప్లగ్ ఇన్ చేయండి.</translation>
+        </message>
+        <message>
+            <source>Driver installed. Plug in the adapter to use it.</source>
+            <translation>డ్రైవర్ ఇన్‌స్టాల్ అయింది. అడాప్టర్‌ను ఉపయోగించడానికి దాన్ని ప్లగ్ ఇన్ చేయండి.</translation>
+        </message>
+        <message>
+            <source>Remove driver</source>
+            <translation>డ్రైవర్‌ను తీసివేయి</translation>
+        </message>
+    </context>
+    <context>
         <name>YourInfoPage</name>
         <message>
             <source>The picture was not changed</source>

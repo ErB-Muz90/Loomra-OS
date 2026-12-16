@@ -22740,6 +22740,96 @@
         </message>
     </context>
     <context>
+        <name>XboxAdapter</name>
+        <message>
+            <source>Waiting for your password</source>
+            <translation>Se așteaptă parola</translation>
+        </message>
+        <message>
+            <source>Nothing was changed because the password was not given.</source>
+            <translation>Nu s-a modificat nimic, deoarece parola nu a fost introdusă.</translation>
+        </message>
+        <message>
+            <source>The driver could not be set up on this PC, so nothing was changed.</source>
+            <translation>Driverul nu a putut fi configurat pe acest PC, deci nu s-a modificat nimic.</translation>
+        </message>
+        <message>
+            <source>The adapter's software could not be downloaded from Microsoft, so nothing was changed. Check the internet connection and try again.</source>
+            <translation>Software-ul adaptorului nu a putut fi descărcat de la Microsoft, deci nu s-a modificat nimic. Verificați conexiunea la internet și încercați din nou.</translation>
+        </message>
+        <message>
+            <source>The driver could not be removed. Try again.</source>
+            <translation>Driverul nu a putut fi eliminat. Încercați din nou.</translation>
+        </message>
+        <message>
+            <source>The driver could not be downloaded. Check the internet connection and try again.</source>
+            <translation>Driverul nu a putut fi descărcat. Verificați conexiunea la internet și încercați din nou.</translation>
+        </message>
+    </context>
+    <context>
+        <name>XboxAdapterCard</name>
+        <message>
+            <source>Xbox Wireless Adapter</source>
+            <translation>Adaptor wireless Xbox</translation>
+        </message>
+        <message>
+            <source>Your Xbox Wireless Adapter needs a driver</source>
+            <translation>Adaptorul dvs. wireless Xbox are nevoie de un driver</translation>
+        </message>
+        <message>
+            <source>This takes a minute or two.</source>
+            <translation>Durează un minut sau două.</translation>
+        </message>
+        <message>
+            <source>Wild OS can download it for you. The adapter also needs its own software, which comes from Microsoft.</source>
+            <translation>Wild OS îl poate descărca pentru dvs. Adaptorul are nevoie și de propriul software, care vine de la Microsoft.</translation>
+        </message>
+        <message>
+            <source>Get driver</source>
+            <translation>Obțineți driverul</translation>
+        </message>
+        <message>
+            <source>One more step at the next restart</source>
+            <translation>Încă un pas la următoarea repornire</translation>
+        </message>
+        <message>
+            <source>Secure Boot is on, so your PC needs to trust the key that signed the adapter's driver. When it restarts, a blue screen appears before Wild OS. Press a key to continue, then choose Enroll MOK, Continue and Yes, type this code and press Enter, then choose Reboot.</source>
+            <translation>Boot securizat este activat, deci PC-ul trebuie să aibă încredere în cheia care a semnat driverul adaptorului. La repornire apare un ecran albastru înainte de Wild OS. Apăsați o tastă pentru a continua, apoi alegeți Enroll MOK, Continue și Yes, tastați acest cod și apăsați Enter, apoi alegeți Reboot.</translation>
+        </message>
+        <message>
+            <source>Nothing appears on screen as you type it. If the blue screen goes by, the adapter stays off until the key is enrolled. Remove the driver and get it again from here for a new code.</source>
+            <translation>Nimic nu apare pe ecran pe măsură ce îl tastați. Dacă ecranul albastru trece, adaptorul rămâne oprit până când cheia este înregistrată. Eliminați driverul și obțineți-l din nou de aici pentru a primi un cod nou.</translation>
+        </message>
+        <message>
+            <source>Restart to finish</source>
+            <translation>Reporniți pentru a finaliza</translation>
+        </message>
+        <message>
+            <source>The adapter starts after the restart.</source>
+            <translation>Adaptorul pornește după repornire.</translation>
+        </message>
+        <message>
+            <source>Restart now</source>
+            <translation>Repornire acum</translation>
+        </message>
+        <message>
+            <source>Ready. To connect a controller, press the button on the adapter, then hold the pair button on the controller until its Xbox button flashes fast.</source>
+            <translation>Gata. Pentru a conecta un controler, apăsați butonul de pe adaptor, apoi țineți apăsat butonul de asociere de pe controler până când butonul Xbox clipește rapid.</translation>
+        </message>
+        <message>
+            <source>Unplug the adapter and plug it back in to start it.</source>
+            <translation>Deconectați adaptorul și conectați-l din nou pentru a-l porni.</translation>
+        </message>
+        <message>
+            <source>Driver installed. Plug in the adapter to use it.</source>
+            <translation>Driver instalat. Conectați adaptorul pentru a-l utiliza.</translation>
+        </message>
+        <message>
+            <source>Remove driver</source>
+            <translation>Eliminare driver</translation>
+        </message>
+    </context>
+    <context>
         <name>YourInfoPage</name>
         <message>
             <source>The picture was not changed</source>

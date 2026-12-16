@@ -133,7 +133,7 @@ QtObject {
             keywords: "pen stylus tablet drawing tablet graphics tablet wacom left handed right handed map screen windows ink" },
         "gamecontrollers": { title: QT_TR_NOOP("Game controllers"), parent: "devices", icon: "games", component: "GameControllersPage",
             description: QT_TR_NOOP("Gamepads and joysticks, test buttons and sticks"),
-            keywords: "game controller gamepad joystick xbox playstation dualshock dualsense steam controller test buttons sticks" },
+            keywords: "game controller gamepad joystick xbox playstation dualshock dualsense steam controller test buttons sticks xbox wireless adapter dongle receiver driver" },
         "autoplay": { title: QT_TR_NOOP("AutoPlay"), parent: "devices", icon: "play", component: "AutoPlayPage",
             description: QT_TR_NOOP("What happens when you plug in a drive, memory card or phone"),
             keywords: "autoplay auto play usb stick usb drive flash drive memory card sd card removable drive external drive mount automount phone camera import photos open folder" },

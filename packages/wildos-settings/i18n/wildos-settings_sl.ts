@@ -22755,6 +22755,96 @@
         </message>
     </context>
     <context>
+        <name>XboxAdapter</name>
+        <message>
+            <source>Waiting for your password</source>
+            <translation>Čakanje na vaše geslo</translation>
+        </message>
+        <message>
+            <source>Nothing was changed because the password was not given.</source>
+            <translation>Nič ni bilo spremenjeno, ker geslo ni bilo vneseno.</translation>
+        </message>
+        <message>
+            <source>The driver could not be set up on this PC, so nothing was changed.</source>
+            <translation>Gonilnika ni bilo mogoče namestiti v ta računalnik, zato ni bilo nič spremenjeno.</translation>
+        </message>
+        <message>
+            <source>The adapter's software could not be downloaded from Microsoft, so nothing was changed. Check the internet connection and try again.</source>
+            <translation>Programske opreme vmesnika ni bilo mogoče prenesti od Microsofta, zato ni bilo nič spremenjeno. Preverite internetno povezavo in poskusite znova.</translation>
+        </message>
+        <message>
+            <source>The driver could not be removed. Try again.</source>
+            <translation>Gonilnika ni bilo mogoče odstraniti. Poskusite znova.</translation>
+        </message>
+        <message>
+            <source>The driver could not be downloaded. Check the internet connection and try again.</source>
+            <translation>Gonilnika ni bilo mogoče prenesti. Preverite internetno povezavo in poskusite znova.</translation>
+        </message>
+    </context>
+    <context>
+        <name>XboxAdapterCard</name>
+        <message>
+            <source>Xbox Wireless Adapter</source>
+            <translation>Xbox Wireless Adapter</translation>
+        </message>
+        <message>
+            <source>Your Xbox Wireless Adapter needs a driver</source>
+            <translation>Vaš Xbox Wireless Adapter potrebuje gonilnik</translation>
+        </message>
+        <message>
+            <source>This takes a minute or two.</source>
+            <translation>To traja minuto ali dve.</translation>
+        </message>
+        <message>
+            <source>Wild OS can download it for you. The adapter also needs its own software, which comes from Microsoft.</source>
+            <translation>Wild OS ga lahko prenese namesto vas. Vmesnik potrebuje tudi lastno programsko opremo, ki jo zagotavlja Microsoft.</translation>
+        </message>
+        <message>
+            <source>Get driver</source>
+            <translation>Pridobi gonilnik</translation>
+        </message>
+        <message>
+            <source>One more step at the next restart</source>
+            <translation>Še en korak ob naslednjem ponovnem zagonu</translation>
+        </message>
+        <message>
+            <source>Secure Boot is on, so your PC needs to trust the key that signed the adapter's driver. When it restarts, a blue screen appears before Wild OS. Press a key to continue, then choose Enroll MOK, Continue and Yes, type this code and press Enter, then choose Reboot.</source>
+            <translation>Varni zagon je vklopljen, zato mora vaš računalnik zaupati ključu, ki je podpisal gonilnik vmesnika. Ob ponovnem zagonu se pred sistemom Wild OS prikaže modri zaslon. Pritisnite tipko za nadaljevanje, nato izberite Enroll MOK, Continue in Yes, vnesite to kodo in pritisnite Enter, nato izberite Reboot.</translation>
+        </message>
+        <message>
+            <source>Nothing appears on screen as you type it. If the blue screen goes by, the adapter stays off until the key is enrolled. Remove the driver and get it again from here for a new code.</source>
+            <translation>Med tipkanjem se na zaslonu ne prikaže nič. Če modri zaslon mine, vmesnik ostane izklopljen, dokler ključ ni vpisan. Za novo kodo odstranite gonilnik in ga znova pridobite od tu.</translation>
+        </message>
+        <message>
+            <source>Restart to finish</source>
+            <translation>Za dokončanje znova zaženite</translation>
+        </message>
+        <message>
+            <source>The adapter starts after the restart.</source>
+            <translation>Vmesnik se zažene po ponovnem zagonu.</translation>
+        </message>
+        <message>
+            <source>Restart now</source>
+            <translation>Znova zaženi zdaj</translation>
+        </message>
+        <message>
+            <source>Ready. To connect a controller, press the button on the adapter, then hold the pair button on the controller until its Xbox button flashes fast.</source>
+            <translation>Pripravljeno. Če želite povezati krmilnik, pritisnite gumb na vmesniku, nato na krmilniku pridržite gumb za seznanjanje, dokler njegov gumb Xbox ne začne hitro utripati.</translation>
+        </message>
+        <message>
+            <source>Unplug the adapter and plug it back in to start it.</source>
+            <translation>Za zagon vmesnik izklopite in ga znova priklopite.</translation>
+        </message>
+        <message>
+            <source>Driver installed. Plug in the adapter to use it.</source>
+            <translation>Gonilnik je nameščen. Za uporabo priključite vmesnik.</translation>
+        </message>
+        <message>
+            <source>Remove driver</source>
+            <translation>Odstrani gonilnik</translation>
+        </message>
+    </context>
+    <context>
         <name>YourInfoPage</name>
         <message>
             <source>The picture was not changed</source>

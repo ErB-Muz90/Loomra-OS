@@ -22740,6 +22740,96 @@
         </message>
     </context>
     <context>
+        <name>XboxAdapter</name>
+        <message>
+            <source>Waiting for your password</source>
+            <translation>Laukiama slaptažodžio</translation>
+        </message>
+        <message>
+            <source>Nothing was changed because the password was not given.</source>
+            <translation>Niekas nepakeista, nes nebuvo įvestas slaptažodis.</translation>
+        </message>
+        <message>
+            <source>The driver could not be set up on this PC, so nothing was changed.</source>
+            <translation>Tvarkyklės nepavyko nustatyti šiame kompiuteryje, todėl niekas nepakeista.</translation>
+        </message>
+        <message>
+            <source>The adapter's software could not be downloaded from Microsoft, so nothing was changed. Check the internet connection and try again.</source>
+            <translation>Adapterio programinės įrangos nepavyko atsisiųsti iš Microsoft, todėl niekas nepakeista. Patikrinkite interneto ryšį ir bandykite dar kartą.</translation>
+        </message>
+        <message>
+            <source>The driver could not be removed. Try again.</source>
+            <translation>Tvarkyklės nepavyko pašalinti. Bandykite dar kartą.</translation>
+        </message>
+        <message>
+            <source>The driver could not be downloaded. Check the internet connection and try again.</source>
+            <translation>Tvarkyklės nepavyko atsisiųsti. Patikrinkite interneto ryšį ir bandykite dar kartą.</translation>
+        </message>
+    </context>
+    <context>
+        <name>XboxAdapterCard</name>
+        <message>
+            <source>Xbox Wireless Adapter</source>
+            <translation>Xbox belaidis adapteris</translation>
+        </message>
+        <message>
+            <source>Your Xbox Wireless Adapter needs a driver</source>
+            <translation>Jūsų Xbox belaidžiam adapteriui reikia tvarkyklės</translation>
+        </message>
+        <message>
+            <source>This takes a minute or two.</source>
+            <translation>Tai užtrunka minutę ar dvi.</translation>
+        </message>
+        <message>
+            <source>Wild OS can download it for you. The adapter also needs its own software, which comes from Microsoft.</source>
+            <translation>Wild OS gali ją atsisiųsti už jus. Adapteriui taip pat reikia savo programinės įrangos, kurią teikia Microsoft.</translation>
+        </message>
+        <message>
+            <source>Get driver</source>
+            <translation>Gauti tvarkyklę</translation>
+        </message>
+        <message>
+            <source>One more step at the next restart</source>
+            <translation>Dar vienas žingsnis kitą kartą paleidus iš naujo</translation>
+        </message>
+        <message>
+            <source>Secure Boot is on, so your PC needs to trust the key that signed the adapter's driver. When it restarts, a blue screen appears before Wild OS. Press a key to continue, then choose Enroll MOK, Continue and Yes, type this code and press Enter, then choose Reboot.</source>
+            <translation>Saugusis įkrovimas įjungtas, todėl jūsų kompiuteris turi pasitikėti raktu, kuriuo pasirašyta adapterio tvarkyklė. Paleidus iš naujo, prieš Wild OS pasirodo mėlynas ekranas. Paspauskite klavišą, kad tęstumėte, tada pasirinkite Enroll MOK, Continue ir Yes, įveskite šį kodą ir paspauskite Enter, tada pasirinkite Reboot.</translation>
+        </message>
+        <message>
+            <source>Nothing appears on screen as you type it. If the blue screen goes by, the adapter stays off until the key is enrolled. Remove the driver and get it again from here for a new code.</source>
+            <translation>Įvedant nieko nesimato ekrane. Jei mėlynas ekranas praslinko, adapteris lieka išjungtas, kol raktas neįregistruotas. Pašalinkite tvarkyklę ir gaukite ją dar kartą iš čia, kad gautumėte naują kodą.</translation>
+        </message>
+        <message>
+            <source>Restart to finish</source>
+            <translation>Paleiskite iš naujo, kad baigtumėte</translation>
+        </message>
+        <message>
+            <source>The adapter starts after the restart.</source>
+            <translation>Adapteris pasileidžia po paleidimo iš naujo.</translation>
+        </message>
+        <message>
+            <source>Restart now</source>
+            <translation>Paleisti iš naujo dabar</translation>
+        </message>
+        <message>
+            <source>Ready. To connect a controller, press the button on the adapter, then hold the pair button on the controller until its Xbox button flashes fast.</source>
+            <translation>Paruošta. Norėdami prijungti valdiklį, paspauskite adapterio mygtuką, tada laikykite valdiklio susiejimo mygtuką, kol jo Xbox mygtukas ims greitai mirksėti.</translation>
+        </message>
+        <message>
+            <source>Unplug the adapter and plug it back in to start it.</source>
+            <translation>Atjunkite adapterį ir vėl jį prijunkite, kad jis pasileistų.</translation>
+        </message>
+        <message>
+            <source>Driver installed. Plug in the adapter to use it.</source>
+            <translation>Tvarkyklė įdiegta. Prijunkite adapterį, kad galėtumėte jį naudoti.</translation>
+        </message>
+        <message>
+            <source>Remove driver</source>
+            <translation>Pašalinti tvarkyklę</translation>
+        </message>
+    </context>
+    <context>
         <name>YourInfoPage</name>
         <message>
             <source>The picture was not changed</source>

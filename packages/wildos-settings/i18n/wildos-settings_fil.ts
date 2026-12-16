@@ -22725,6 +22725,96 @@
         </message>
     </context>
     <context>
+        <name>XboxAdapter</name>
+        <message>
+            <source>Waiting for your password</source>
+            <translation>Hinihintay ang iyong password</translation>
+        </message>
+        <message>
+            <source>Nothing was changed because the password was not given.</source>
+            <translation>Walang binago dahil hindi naibigay ang password.</translation>
+        </message>
+        <message>
+            <source>The driver could not be set up on this PC, so nothing was changed.</source>
+            <translation>Hindi ma-set up ang driver sa PC na ito, kaya walang binago.</translation>
+        </message>
+        <message>
+            <source>The adapter's software could not be downloaded from Microsoft, so nothing was changed. Check the internet connection and try again.</source>
+            <translation>Hindi ma-download mula sa Microsoft ang software ng adapter, kaya walang binago. Tingnan ang koneksyon sa internet at subukan ulit.</translation>
+        </message>
+        <message>
+            <source>The driver could not be removed. Try again.</source>
+            <translation>Hindi maalis ang driver. Subukan ulit.</translation>
+        </message>
+        <message>
+            <source>The driver could not be downloaded. Check the internet connection and try again.</source>
+            <translation>Hindi na-download ang driver. Tingnan ang koneksyon sa internet at subukan ulit.</translation>
+        </message>
+    </context>
+    <context>
+        <name>XboxAdapterCard</name>
+        <message>
+            <source>Xbox Wireless Adapter</source>
+            <translation>Xbox Wireless Adapter</translation>
+        </message>
+        <message>
+            <source>Your Xbox Wireless Adapter needs a driver</source>
+            <translation>Kailangan ng driver ng iyong Xbox Wireless Adapter</translation>
+        </message>
+        <message>
+            <source>This takes a minute or two.</source>
+            <translation>Aabutin ito ng isa o dalawang minuto.</translation>
+        </message>
+        <message>
+            <source>Wild OS can download it for you. The adapter also needs its own software, which comes from Microsoft.</source>
+            <translation>Maaari itong i-download ng Wild OS para sa iyo. Kailangan din ng adapter ang sarili nitong software, na galing sa Microsoft.</translation>
+        </message>
+        <message>
+            <source>Get driver</source>
+            <translation>Kunin ang driver</translation>
+        </message>
+        <message>
+            <source>One more step at the next restart</source>
+            <translation>May isa pang hakbang sa susunod na restart</translation>
+        </message>
+        <message>
+            <source>Secure Boot is on, so your PC needs to trust the key that signed the adapter's driver. When it restarts, a blue screen appears before Wild OS. Press a key to continue, then choose Enroll MOK, Continue and Yes, type this code and press Enter, then choose Reboot.</source>
+            <translation>Naka-on ang Secure Boot, kaya kailangang pagkatiwalaan ng iyong PC ang key na lumagda sa driver ng adapter. Pag-restart nito, may lalabas na asul na screen bago ang Wild OS. Pumindot ng key para magpatuloy, pagkatapos piliin ang Enroll MOK, Continue at Yes, i-type ang code na ito at pindutin ang Enter, pagkatapos piliin ang Reboot.</translation>
+        </message>
+        <message>
+            <source>Nothing appears on screen as you type it. If the blue screen goes by, the adapter stays off until the key is enrolled. Remove the driver and get it again from here for a new code.</source>
+            <translation>Walang lalabas sa screen habang nagta-type ka. Kung lumampas ang asul na screen, mananatiling naka-off ang adapter hanggang ma-enroll ang key. Alisin ang driver at kunin ulit mula rito para makakuha ng bagong code.</translation>
+        </message>
+        <message>
+            <source>Restart to finish</source>
+            <translation>Mag-restart para tapusin</translation>
+        </message>
+        <message>
+            <source>The adapter starts after the restart.</source>
+            <translation>Magsisimula ang adapter pagkatapos ng restart.</translation>
+        </message>
+        <message>
+            <source>Restart now</source>
+            <translation>I-restart ngayon</translation>
+        </message>
+        <message>
+            <source>Ready. To connect a controller, press the button on the adapter, then hold the pair button on the controller until its Xbox button flashes fast.</source>
+            <translation>Handa na. Para magkonekta ng controller, pindutin ang button sa adapter, pagkatapos pindutin nang matagal ang pair button sa controller hanggang mabilis na kumislap ang Xbox button nito.</translation>
+        </message>
+        <message>
+            <source>Unplug the adapter and plug it back in to start it.</source>
+            <translation>Tanggalin ang adapter at isaksak ulit para simulan ito.</translation>
+        </message>
+        <message>
+            <source>Driver installed. Plug in the adapter to use it.</source>
+            <translation>Na-install na ang driver. Isaksak ang adapter para magamit ito.</translation>
+        </message>
+        <message>
+            <source>Remove driver</source>
+            <translation>Alisin ang driver</translation>
+        </message>
+    </context>
+    <context>
         <name>YourInfoPage</name>
         <message>
             <source>The picture was not changed</source>

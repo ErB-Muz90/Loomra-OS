@@ -22710,6 +22710,96 @@
         </message>
     </context>
     <context>
+        <name>XboxAdapter</name>
+        <message>
+            <source>Waiting for your password</source>
+            <translation>Parolanız bekleniyor</translation>
+        </message>
+        <message>
+            <source>Nothing was changed because the password was not given.</source>
+            <translation>Parola girilmediği için hiçbir şey değiştirilmedi.</translation>
+        </message>
+        <message>
+            <source>The driver could not be set up on this PC, so nothing was changed.</source>
+            <translation>Sürücü bu bilgisayarda kurulamadı, bu yüzden hiçbir şey değiştirilmedi.</translation>
+        </message>
+        <message>
+            <source>The adapter's software could not be downloaded from Microsoft, so nothing was changed. Check the internet connection and try again.</source>
+            <translation>Adaptörün yazılımı Microsoft'tan indirilemedi, bu yüzden hiçbir şey değiştirilmedi. İnternet bağlantısını denetleyip yeniden deneyin.</translation>
+        </message>
+        <message>
+            <source>The driver could not be removed. Try again.</source>
+            <translation>Sürücü kaldırılamadı. Yeniden deneyin.</translation>
+        </message>
+        <message>
+            <source>The driver could not be downloaded. Check the internet connection and try again.</source>
+            <translation>Sürücü indirilemedi. İnternet bağlantısını denetleyip yeniden deneyin.</translation>
+        </message>
+    </context>
+    <context>
+        <name>XboxAdapterCard</name>
+        <message>
+            <source>Xbox Wireless Adapter</source>
+            <translation>Xbox Kablosuz Adaptörü</translation>
+        </message>
+        <message>
+            <source>Your Xbox Wireless Adapter needs a driver</source>
+            <translation>Xbox Kablosuz Adaptörünüzün bir sürücüye ihtiyacı var</translation>
+        </message>
+        <message>
+            <source>This takes a minute or two.</source>
+            <translation>Bu bir iki dakika sürer.</translation>
+        </message>
+        <message>
+            <source>Wild OS can download it for you. The adapter also needs its own software, which comes from Microsoft.</source>
+            <translation>Wild OS bunu sizin için indirebilir. Adaptörün ayrıca Microsoft'tan gelen kendi yazılımına ihtiyacı var.</translation>
+        </message>
+        <message>
+            <source>Get driver</source>
+            <translation>Sürücüyü al</translation>
+        </message>
+        <message>
+            <source>One more step at the next restart</source>
+            <translation>Bir sonraki yeniden başlatmada bir adım daha</translation>
+        </message>
+        <message>
+            <source>Secure Boot is on, so your PC needs to trust the key that signed the adapter's driver. When it restarts, a blue screen appears before Wild OS. Press a key to continue, then choose Enroll MOK, Continue and Yes, type this code and press Enter, then choose Reboot.</source>
+            <translation>Güvenli Önyükleme açık, bu yüzden bilgisayarınızın adaptör sürücüsünü imzalayan anahtara güvenmesi gerekir. Yeniden başlatıldığında Wild OS'tan önce mavi bir ekran görünür. Devam etmek için bir tuşa basın, sonra Enroll MOK, Continue ve Yes'i seçin, bu kodu yazın ve Enter'a basın, sonra Reboot'u seçin.</translation>
+        </message>
+        <message>
+            <source>Nothing appears on screen as you type it. If the blue screen goes by, the adapter stays off until the key is enrolled. Remove the driver and get it again from here for a new code.</source>
+            <translation>Yazarken ekranda hiçbir şey görünmez. Mavi ekran geçip giderse, anahtar kaydedilene kadar adaptör kapalı kalır. Yeni bir kod almak için sürücüyü kaldırın ve buradan yeniden alın.</translation>
+        </message>
+        <message>
+            <source>Restart to finish</source>
+            <translation>Bitirmek için yeniden başlat</translation>
+        </message>
+        <message>
+            <source>The adapter starts after the restart.</source>
+            <translation>Adaptör yeniden başlatmadan sonra açılır.</translation>
+        </message>
+        <message>
+            <source>Restart now</source>
+            <translation>Şimdi yeniden başlat</translation>
+        </message>
+        <message>
+            <source>Ready. To connect a controller, press the button on the adapter, then hold the pair button on the controller until its Xbox button flashes fast.</source>
+            <translation>Hazır. Bir denetleyici bağlamak için adaptördeki düğmeye basın, sonra denetleyicideki eşleştirme düğmesini, Xbox düğmesi hızlı yanıp sönene kadar basılı tutun.</translation>
+        </message>
+        <message>
+            <source>Unplug the adapter and plug it back in to start it.</source>
+            <translation>Başlatmak için adaptörü çıkarıp yeniden takın.</translation>
+        </message>
+        <message>
+            <source>Driver installed. Plug in the adapter to use it.</source>
+            <translation>Sürücü yüklendi. Kullanmak için adaptörü takın.</translation>
+        </message>
+        <message>
+            <source>Remove driver</source>
+            <translation>Sürücüyü kaldır</translation>
+        </message>
+    </context>
+    <context>
         <name>YourInfoPage</name>
         <message>
             <source>The picture was not changed</source>

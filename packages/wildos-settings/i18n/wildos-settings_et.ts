@@ -22725,6 +22725,96 @@
         </message>
     </context>
     <context>
+        <name>XboxAdapter</name>
+        <message>
+            <source>Waiting for your password</source>
+            <translation>Ootan sinu parooli</translation>
+        </message>
+        <message>
+            <source>Nothing was changed because the password was not given.</source>
+            <translation>Midagi ei muudetud, sest parooli ei antud.</translation>
+        </message>
+        <message>
+            <source>The driver could not be set up on this PC, so nothing was changed.</source>
+            <translation>Draiverit ei õnnestunud selles arvutis seadistada, seega midagi ei muudetud.</translation>
+        </message>
+        <message>
+            <source>The adapter's software could not be downloaded from Microsoft, so nothing was changed. Check the internet connection and try again.</source>
+            <translation>Adapteri tarkvara ei õnnestunud Microsoftist alla laadida, seega midagi ei muudetud. Kontrolli internetiühendust ja proovi uuesti.</translation>
+        </message>
+        <message>
+            <source>The driver could not be removed. Try again.</source>
+            <translation>Draiverit ei õnnestunud eemaldada. Proovi uuesti.</translation>
+        </message>
+        <message>
+            <source>The driver could not be downloaded. Check the internet connection and try again.</source>
+            <translation>Draiverit ei õnnestunud alla laadida. Kontrolli internetiühendust ja proovi uuesti.</translation>
+        </message>
+    </context>
+    <context>
+        <name>XboxAdapterCard</name>
+        <message>
+            <source>Xbox Wireless Adapter</source>
+            <translation>Xbox Wireless Adapter</translation>
+        </message>
+        <message>
+            <source>Your Xbox Wireless Adapter needs a driver</source>
+            <translation>Sinu Xbox Wireless Adapter vajab draiverit</translation>
+        </message>
+        <message>
+            <source>This takes a minute or two.</source>
+            <translation>See võtab minuti või kaks.</translation>
+        </message>
+        <message>
+            <source>Wild OS can download it for you. The adapter also needs its own software, which comes from Microsoft.</source>
+            <translation>Wild OS saab selle sinu eest alla laadida. Adapter vajab ka oma tarkvara, mis tuleb Microsoftilt.</translation>
+        </message>
+        <message>
+            <source>Get driver</source>
+            <translation>Hangi draiver</translation>
+        </message>
+        <message>
+            <source>One more step at the next restart</source>
+            <translation>Veel üks samm järgmisel taaskäivitusel</translation>
+        </message>
+        <message>
+            <source>Secure Boot is on, so your PC needs to trust the key that signed the adapter's driver. When it restarts, a blue screen appears before Wild OS. Press a key to continue, then choose Enroll MOK, Continue and Yes, type this code and press Enter, then choose Reboot.</source>
+            <translation>Secure Boot on sees, seega sinu arvuti peab usaldama võtit, millega adapteri draiver allkirjastati. Taaskäivitamisel ilmub enne Wild OS-i sinine ekraan. Vajuta jätkamiseks klahvi, seejärel vali Enroll MOK, Continue ja Yes, tipi see kood ja vajuta Enter, seejärel vali Reboot.</translation>
+        </message>
+        <message>
+            <source>Nothing appears on screen as you type it. If the blue screen goes by, the adapter stays off until the key is enrolled. Remove the driver and get it again from here for a new code.</source>
+            <translation>Tippimisel ekraanil midagi ei kuvata. Kui sinine ekraan jääb vahele, jääb adapter välja lülitatuks, kuni võti on registreeritud. Uue koodi saamiseks eemalda draiver ja hangi see siit uuesti.</translation>
+        </message>
+        <message>
+            <source>Restart to finish</source>
+            <translation>Lõpetamiseks taaskäivita</translation>
+        </message>
+        <message>
+            <source>The adapter starts after the restart.</source>
+            <translation>Adapter käivitub pärast taaskäivitust.</translation>
+        </message>
+        <message>
+            <source>Restart now</source>
+            <translation>Taaskäivita kohe</translation>
+        </message>
+        <message>
+            <source>Ready. To connect a controller, press the button on the adapter, then hold the pair button on the controller until its Xbox button flashes fast.</source>
+            <translation>Valmis. Kontrolleri ühendamiseks vajuta adapteril olevat nuppu, seejärel hoia kontrolleri sidumisnuppu all, kuni selle Xboxi nupp kiiresti vilgub.</translation>
+        </message>
+        <message>
+            <source>Unplug the adapter and plug it back in to start it.</source>
+            <translation>Käivitamiseks eemalda adapter ja ühenda see uuesti.</translation>
+        </message>
+        <message>
+            <source>Driver installed. Plug in the adapter to use it.</source>
+            <translation>Draiver on installitud. Kasutamiseks ühenda adapter.</translation>
+        </message>
+        <message>
+            <source>Remove driver</source>
+            <translation>Eemalda draiver</translation>
+        </message>
+    </context>
+    <context>
         <name>YourInfoPage</name>
         <message>
             <source>The picture was not changed</source>
