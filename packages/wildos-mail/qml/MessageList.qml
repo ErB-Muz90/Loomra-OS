@@ -16,9 +16,29 @@ Rectangle {
     // A message clicked in the list, which a narrow window opens in place.
     signal picked(string key)
     readonly property bool listFocused: list.activeFocus
+    // Delete, Shift+Delete, Insert, Backspace, Ctrl+. and Ctrl+, work from
+    // anywhere in the window, as in Outlook, unless something is being
+    // typed. The window turns them off while it is writing a message.
+    property bool keysEnabled: true
+    readonly property bool typing: {
+        const item = pane.Window.activeFocusItem;
+        return !!item && item.cursorPosition !== undefined && !item.readOnly;
+    }
+    readonly property bool keysReady: keysEnabled && pane.visible && !typing && MailEngine.selection.length > 0
+    // The selection last moved with the keyboard, so the current row shows
+    // its focus outline; a click hides it again.
+    property bool keyboardMoved: false
+
+    // A message being dragged to a folder: the row it started from, whether
+    // the selection goes with it, and where the pointer is in the window.
+    property string dragKey: ""
+    property bool dragSelection: false
+    property point dragPoint
 
     radius: UI.Style.radiusPanel
-    color: UI.Style.surfaceRest
+    // Lighter than the window in light mode, as Windows 11's content panes
+    // are on Mica; dark mode keeps the soft layer.
+    color: UI.Style.dark || UI.Style.contrast ? UI.Style.surfaceRest : UI.Style.surfaceRaised
     border.width: 1
     border.color: UI.Style.borderSubtle
     clip: true
@@ -62,15 +82,141 @@ Rectangle {
         return qsTr("Date");
     }
 
-    function moveSelection(step) {
+    // step rows down (up when negative); extend keeps the anchor and
+    // widens the selection to the new row, as Shift+arrows do.
+    function moveSelection(step, extend) {
         const count = list.count;
         if (count === 0) {
             return;
         }
         let i = MailEngine.messages.indexOf(MailEngine.selected);
         i = Math.max(0, Math.min(count - 1, i < 0 ? 0 : i + step));
-        MailEngine.selected = MailEngine.messages.keyAt(i);
+        const key = MailEngine.messages.keyAt(i);
+        if (extend) {
+            MailEngine.extendSelect(key);
+        } else {
+            MailEngine.selected = key;
+        }
+        pane.keyboardMoved = true;
         list.positionViewAtIndex(i, ListView.Contain);
+    }
+    function moveTo(index, extend) {
+        const i = MailEngine.messages.indexOf(MailEngine.selected);
+        pane.moveSelection(index - Math.max(0, i), extend);
+    }
+    // About a screen of rows, for Page Up and Page Down.
+    function pageRows() {
+        const shown = list.itemAtIndex(Math.max(0, MailEngine.messages.indexOf(MailEngine.selected)));
+        return Math.max(1, Math.floor(list.height / (shown ? shown.height : 74)) - 1);
+    }
+
+    Shortcut {
+        context: Qt.WindowShortcut
+        sequence: StandardKey.Delete
+        enabled: pane.keysReady
+        onActivated: MailEngine.removeKeys(MailEngine.selection)
+    }
+    Shortcut {
+        context: Qt.WindowShortcut
+        sequence: "Shift+Del"
+        enabled: pane.keysReady
+        onActivated: forGood.ask(MailEngine.selection)
+    }
+    // The window has its own Insert and Backspace for while the list has
+    // the keyboard; these cover the rest of the window.
+    Shortcut {
+        context: Qt.WindowShortcut
+        sequence: "Ins"
+        enabled: pane.keysReady && !pane.listFocused
+        onActivated: {
+            const keys = MailEngine.selection;
+            const anyUnflagged = keys.some(k => {
+                const i = MailEngine.messages.indexOf(k);
+                return i >= 0 && !MailEngine.messages.flaggedAt(i);
+            });
+            MailEngine.setFlaggedKeys(keys, anyUnflagged);
+        }
+    }
+    Shortcut {
+        context: Qt.WindowShortcut
+        sequence: "Backspace"
+        enabled: pane.keysReady && !pane.listFocused
+        onActivated: MailEngine.archiveKeys(MailEngine.selection)
+    }
+    // Outlook's next and previous item, for reading through a folder.
+    Shortcut {
+        context: Qt.WindowShortcut
+        sequence: "Ctrl+."
+        enabled: pane.keysEnabled && pane.visible && !pane.typing
+        onActivated: pane.moveSelection(1, false)
+    }
+    Shortcut {
+        context: Qt.WindowShortcut
+        sequence: "Ctrl+,"
+        enabled: pane.keysEnabled && pane.visible && !pane.typing
+        onActivated: pane.moveSelection(-1, false)
+    }
+
+    UI.Dialog {
+        id: forGood
+        property var keys: []
+        function ask(list) {
+            keys = list;
+            open();
+        }
+        title: qsTr("Delete for good?")
+        text: qsTr("The selected messages are deleted for good, from your email provider too, and can't be put back.")
+        iconName: "warning"
+        buttons: [
+            UI.Button {
+                text: qsTr("Cancel")
+                onClicked: forGood.close()
+            },
+            UI.Button {
+                kind: "primary"
+                danger: true
+                text: qsTr("Delete")
+                onClicked: {
+                    MailEngine.deleteKeysForGood(forGood.keys);
+                    forGood.close();
+                }
+            }
+        ]
+    }
+
+    // A change that rebuilds the whole list (a reorder, a big sync) keeps
+    // the first message on screen where it was, rather than jumping to the
+    // top. A list scrolled to the top stays there, so new mail shows.
+    property string keepKey: ""
+    property real keepOffset: 0
+    Connections {
+        target: MailEngine.messages
+        function onModelAboutToBeReset() {
+            pane.keepKey = "";
+            if (list.contentY - list.originY <= 1) {
+                return;
+            }
+            const item = list.itemAt(list.width / 2, list.contentY + 1) || list.itemAt(list.width / 2, list.contentY + 40);
+            if (item && item.key !== undefined) {
+                pane.keepKey = item.key;
+                pane.keepOffset = item.y - list.contentY;
+            }
+        }
+        function onModelReset() {
+            if (pane.keepKey.length === 0) {
+                return;
+            }
+            const i = MailEngine.messages.indexOf(pane.keepKey);
+            pane.keepKey = "";
+            if (i < 0) {
+                return;
+            }
+            list.positionViewAtIndex(i, ListView.Beginning);
+            const item = list.itemAtIndex(i);
+            if (item) {
+                list.contentY = item.y - pane.keepOffset;
+            }
+        }
     }
 
     ColumnLayout {
@@ -268,21 +414,32 @@ Rectangle {
             keyNavigationEnabled: false
             activeFocusOnTab: true
             reuseItems: true
+            // Rows a screen and a half either side are made ahead, so a fast
+            // scroll finds them ready and the list's height settles sooner.
+            cacheBuffer: Math.max(320, Math.round(height * 1.5))
             QQC.ScrollBar.vertical: UI.ScrollBar {}
 
             // MailMsMotion.dc: a deleted, archived or moved row goes at once
-            // and only then do the rows under it close the gap, quickly
-            // and on the y axis alone, so nothing overlaps and a burst of
-            // deletes retargets the same slide instead of stacking. New
-            // mail grows in at the top. With Reduce motion the rows settle
-            // without sliding (the tokens are 0). There is no remove
-            // transition on purpose: with reused rows, even an instant one
-            // left the removed row painted over the list.
+            // and only then do the rows under it close the gap, on the y
+            // axis alone and long enough to read as the row closing up, so
+            // nothing overlaps and a burst of deletes retargets the same
+            // slide instead of stacking. New mail drops in at the top. With
+            // Reduce motion the rows settle without sliding (the tokens are
+            // 0). There is no remove transition on purpose: with reused
+            // rows, even an instant one left the removed row painted over
+            // the list.
             removeDisplaced: Transition {
-                NumberAnimation { property: "y"; duration: UI.Style.motionFast; easing: UI.Style.easeOut }
+                NumberAnimation { property: "y"; duration: UI.Style.motionNormal; easing: UI.Style.easeOut }
             }
             add: Transition {
-                NumberAnimation { property: "opacity"; from: 0; to: 1; duration: UI.Style.motionFast; easing: UI.Style.easeOut }
+                id: addTransition
+                NumberAnimation { property: "opacity"; from: 0; to: 1; duration: UI.Style.motionNormal; easing: UI.Style.easeOut }
+                NumberAnimation {
+                    property: "y"
+                    from: addTransition.ViewTransition.destination.y - UI.Style.travelMedium
+                    duration: UI.Style.motionNormal
+                    easing: UI.Style.easeOut
+                }
             }
             addDisplaced: Transition {
                 NumberAnimation { property: "y"; duration: UI.Style.motionFast; easing: UI.Style.easeOut }
@@ -293,15 +450,27 @@ Rectangle {
                 NumberAnimation { property: "y"; duration: UI.Style.motionFast; easing: UI.Style.easeOut }
             }
 
-            Keys.onUpPressed: pane.moveSelection(-1)
-            Keys.onDownPressed: pane.moveSelection(1)
-            Keys.onDeletePressed: if (MailEngine.selection.length > 0) MailEngine.removeKeys(MailEngine.selection)
             Keys.onReturnPressed: if (MailEngine.selected) pane.openMessage(MailEngine.selected)
             Keys.onPressed: function (event) {
+                const extend = (event.modifiers & Qt.ShiftModifier) !== 0;
                 if ((event.modifiers & Qt.ControlModifier) && event.key === Qt.Key_A) {
                     MailEngine.selectAll();
-                    event.accepted = true;
+                } else if (event.key === Qt.Key_Up) {
+                    pane.moveSelection(-1, extend);
+                } else if (event.key === Qt.Key_Down) {
+                    pane.moveSelection(1, extend);
+                } else if (event.key === Qt.Key_PageUp) {
+                    pane.moveSelection(-pane.pageRows(), extend);
+                } else if (event.key === Qt.Key_PageDown) {
+                    pane.moveSelection(pane.pageRows(), extend);
+                } else if (event.key === Qt.Key_Home) {
+                    pane.moveTo(0, extend);
+                } else if (event.key === Qt.Key_End) {
+                    pane.moveTo(list.count - 1, extend);
+                } else {
+                    return;
                 }
+                event.accepted = true;
             }
 
             section.property: pane.inSearch ? "" : "section"
@@ -327,21 +496,31 @@ Rectangle {
 
             delegate: MessageRowItem {
                 width: list.width
-                // A row from the pool may still hold where the remove
-                // animation left it.
+                // A row from the pool may still hold where a transition
+                // left it.
                 ListView.onReused: {
                     opacity = 1;
                     x = 0;
-                    scale = 1;
                 }
-                ListView.onPooled: opacity = 1
                 showFolder: pane.inSearch && MailEngine.inBinOrJunk(key)
                 highlight: pane.inSearch ? MailEngine.searchText : ""
+                listActive: list.activeFocus
+                keyboardFocus: pane.keyboardMoved
+                dragged: pane.dragKey.length > 0 && (pane.dragSelection ? isSelected : key === pane.dragKey)
                 onSelected: function (key) {
+                    pane.keyboardMoved = false;
                     MailEngine.selected = key;
                     list.forceActiveFocus();
                     pane.picked(key);
                 }
+                onDragStarted: function (key) {
+                    pane.dragSelection = isSelected;
+                    pane.dragKey = key;
+                }
+                onDragMoved: function (x, y) {
+                    pane.dragPoint = mapToItem(dragGhost.parent, x, y);
+                }
+                onDragEnded: pane.dragKey = ""
                 onMenuRequested: function (key, x, y) {
                     pane.contextMenu(key, x, y);
                 }
@@ -357,11 +536,74 @@ Rectangle {
         }
     }
 
-    // Nothing in the folder (MailMsStates.dc).
+    // A folder still being read for the first time: the shapes of a few
+    // rows, rather than "This folder is empty" flashing before the mail.
+    Column {
+        anchors.left: parent.left
+        anchors.right: parent.right
+        y: list.mapToItem(pane, 0, 0).y + 8
+        visible: list.count === 0 && MailEngine.rowsPending && !pane.inSearch
+        spacing: 0
+
+        SequentialAnimation on opacity {
+            running: parent.visible && !UI.Style.reducedMotion
+            loops: Animation.Infinite
+            NumberAnimation { from: 1; to: 0.55; duration: 700; easing.type: Easing.InOutSine }
+            NumberAnimation { from: 0.55; to: 1; duration: 700; easing.type: Easing.InOutSine }
+        }
+
+        Repeater {
+            model: 7
+            delegate: Item {
+                required property int index
+                width: parent.width
+                height: 74
+
+                Rectangle {
+                    x: 20
+                    y: 8
+                    width: 32
+                    height: 32
+                    radius: 16
+                    color: UI.Style.surfaceTile
+                }
+                Column {
+                    x: 63
+                    y: 12
+                    spacing: 9
+                    Rectangle {
+                        width: Math.min(140, pane.width * 0.35)
+                        height: 10
+                        radius: 5
+                        color: UI.Style.surfaceTile
+                    }
+                    Rectangle {
+                        width: Math.min(220, pane.width - 100) * (index % 2 ? 0.8 : 1)
+                        height: 10
+                        radius: 5
+                        color: UI.Style.surfaceTile
+                    }
+                    Rectangle {
+                        width: Math.min(260, pane.width - 100) * (index % 3 ? 0.9 : 0.7)
+                        height: 10
+                        radius: 5
+                        color: UI.Style.surfaceTile
+                    }
+                }
+            }
+        }
+    }
+
+    // Nothing in the folder (MailMsStates.dc). It fades in, so a quick
+    // reload never flashes it.
     ColumnLayout {
         anchors.centerIn: parent
         anchors.verticalCenterOffset: 20
-        visible: list.count === 0 && !MailEngine.loading && MailEngine.hasAccounts
+        visible: opacity > 0
+        opacity: list.count === 0 && !MailEngine.loading && !MailEngine.rowsPending && MailEngine.hasAccounts ? 1 : 0
+        Behavior on opacity {
+            NumberAnimation { duration: UI.Style.motionNormal; easing: UI.Style.easeOut }
+        }
         width: pane.width - 64
         spacing: 8
 
@@ -508,5 +750,51 @@ Rectangle {
             { text: qsTr("Newest on top"), radio: true, checked: !pane.model.oldestFirst, run: () => pane.model.oldestFirst = false },
             { text: qsTr("Oldest on top"), radio: true, checked: pane.model.oldestFirst, run: () => pane.model.oldestFirst = true }
         ]
+    }
+
+    // What follows the pointer while messages are dragged to a folder, as
+    // Outlook's drag card does: drawn over the whole window, since the
+    // folders are outside this pane.
+    Rectangle {
+        id: dragGhost
+        parent: QQC.Overlay.overlay
+        visible: pane.dragKey.length > 0
+        z: 1000
+        x: pane.dragPoint.x + 14
+        y: pane.dragPoint.y + 10
+        width: Math.min(ghostLabel.implicitWidth + 44, 320)
+        height: 34
+        radius: UI.Style.radiusXs
+        color: UI.Style.glassMenu
+        border.width: 1
+        border.color: UI.Style.borderSubtle
+
+        UI.BoxShadow {
+            z: -1
+            anchors.fill: parent
+            radius: parent.radius
+            color: UI.Style.shadowFlyout
+            blurMax: 16
+            verticalOffset: 4
+        }
+        MailIcon {
+            x: 12
+            anchors.verticalCenter: parent.verticalCenter
+            name: "mail"
+            size: 14
+            color: UI.Style.iconMuted
+        }
+        UI.Label {
+            id: ghostLabel
+            x: 32
+            width: parent.width - 44
+            anchors.verticalCenter: parent.verticalCenter
+            readonly property int count: pane.dragSelection ? MailEngine.selection.length : 1
+            text: count > 1 ? qsTr("Move %n messages", "", count) : (pane.dragKey.length > 0 ? MailEngine.messageInfo(pane.dragKey).subject || "" : "")
+            size: 13
+            font.weight: UI.Style.weightSemiBold
+            elide: Text.ElideRight
+            tipWhenTruncated: false
+        }
     }
 }

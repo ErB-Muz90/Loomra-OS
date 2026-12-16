@@ -13,6 +13,7 @@ T.AbstractButton {
     property string tip: text
     property UI.Menu menu: null
     property color iconColor: UI.Style.iconInk
+    property real iconSize: 17
     // Turns the icon while a sync runs, as the Updates icon does.
     property bool spinning: false
 
@@ -51,7 +52,7 @@ T.AbstractButton {
                 id: icon
                 anchors.verticalCenter: parent.verticalCenter
                 name: control.iconName
-                size: 17
+                size: control.iconSize
                 color: control.iconColor
                 visible: control.iconName.length > 0
 
