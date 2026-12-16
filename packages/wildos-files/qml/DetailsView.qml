@@ -50,11 +50,15 @@ FocusScope {
 
     // The width that shows all of column i's title and every row's text in
     // it, set out as the rows and headers set them out.
+    // Space between a column's dividing line and its text, on the side the
+    // text sits, so the lines never touch a title or a value.
+    readonly property real cellPad: 10
+
     function fitWidth(i) {
         const text = folder ? folder.widestText(i, cellFont.font) : 0;
-        const inCells = i === 0 ? text + 42 + checkGap : text + 12;
+        const inCells = i === 0 ? text + 42 + checkGap : text + 2 * cellPad;
         titleMetrics.text = folder ? folder.columnTitles[i] ?? "" : "";
-        const inTitle = titleMetrics.advanceWidth + 6 + 11 + (i === 0 ? 24 + checkGap : 24);
+        const inTitle = titleMetrics.advanceWidth + 6 + 11 + (i === 0 ? 24 + checkGap : 2 * cellPad + 12);
         return Math.max(Columns.minimum(i), Math.ceil(Math.max(inCells, inTitle)) + 2);
     }
 
@@ -184,15 +188,16 @@ FocusScope {
                 Row {
                     // Added columns keep clear of the Size figures before
                     // them, as their rows do.
-                    x: column.lead || column.index >= 4 ? 12 : 0
+                    x: column.lead ? 12 : details.cellPad
                     anchors.verticalCenter: parent.verticalCenter
                     anchors.right: column.alignRight ? parent.right : undefined
+                    anchors.rightMargin: column.alignRight ? details.cellPad : 0
                     spacing: 6
                     layoutDirection: column.alignRight ? Qt.RightToLeft : Qt.LeftToRight
 
                     UI.Label {
                         anchors.verticalCenter: parent.verticalCenter
-                        width: Math.min(implicitWidth, column.width - 24)
+                        width: Math.min(implicitWidth, column.width - 2 * details.cellPad - 17)
                         text: column.modelData
                         font.pixelSize: UI.Style.px(12)
                         font.weight: column.sorted ? UI.Style.weightMedium : UI.Style.weightRegular
@@ -469,16 +474,16 @@ FocusScope {
                 }
 
                 UI.Label {
-                    x: details.colX(1)
-                    width: details.colWidth(1) - 12
+                    x: details.colX(1) + details.cellPad
+                    width: details.colWidth(1) - 2 * details.cellPad
                     anchors.verticalCenter: parent.verticalCenter
                     text: row.col2
                     color: UI.Style.inkMuted
                 }
 
                 UI.Label {
-                    x: details.colX(2)
-                    width: details.colWidth(2) - 12
+                    x: details.colX(2) + details.cellPad
+                    width: details.colWidth(2) - 2 * details.cellPad
                     anchors.verticalCenter: parent.verticalCenter
                     text: row.col3
                     color: UI.Style.inkMuted
@@ -486,7 +491,7 @@ FocusScope {
 
                 UI.Label {
                     x: details.colX(3)
-                    width: details.colWidth(3)
+                    width: details.colWidth(3) - details.cellPad
                     anchors.verticalCenter: parent.verticalCenter
                     horizontalAlignment: Text.AlignRight
                     text: row.sizeText
@@ -499,9 +504,9 @@ FocusScope {
                     delegate: UI.Label {
                         required property string modelData
                         required property int index
-                        x: details.colX(4 + index) + 12
+                        x: details.colX(4 + index) + details.cellPad
                         y: (Metrics.rowHeight - height) / 2
-                        width: details.colWidth(4 + index) - 12
+                        width: details.colWidth(4 + index) - 2 * details.cellPad
                         text: modelData
                         color: UI.Style.inkMuted
                     }
