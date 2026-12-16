@@ -37,6 +37,135 @@
         </message>
     </context>
     <context>
+        <name>CloudBadge</name>
+        <message>
+            <source>Available when online</source>
+            <translation>Dostupné online</translation>
+        </message>
+        <message>
+            <source>Available on this device</source>
+            <translation>Dostupné v tomto zariadení</translation>
+        </message>
+        <message>
+            <source>Always available on this device</source>
+            <translation>Vždy dostupné v tomto zariadení</translation>
+        </message>
+        <message>
+            <source>Sync pending</source>
+            <translation>Čaká sa na synchronizáciu</translation>
+        </message>
+    </context>
+    <context>
+        <name>CloudDriveDialog</name>
+        <message>
+            <source>Add a cloud drive</source>
+            <translation>Pridať cloudovú jednotku</translation>
+        </message>
+        <message>
+            <source>Your files show in a folder in Home and stay online until you open them.</source>
+            <translation>Vaše súbory sa zobrazia v priečinku v časti Domov a zostanú online, kým ich neotvoríte.</translation>
+        </message>
+        <message>
+            <source>Sign in and allow access in your browser, then come back here.</source>
+            <translation>Prihláste sa a povoľte prístup v prehliadači, potom sa vráťte sem.</translation>
+        </message>
+        <message>
+            <source>Connecting your drive…</source>
+            <translation>Pripája sa jednotka…</translation>
+        </message>
+        <message>
+            <source>A Microsoft account, personal or from work or school</source>
+            <translation>Konto Microsoft, osobné alebo pracovné či školské</translation>
+        </message>
+        <message>
+            <source>A Google account</source>
+            <translation>Konto Google</translation>
+        </message>
+        <message>
+            <source>A Dropbox account</source>
+            <translation>Konto Dropbox</translation>
+        </message>
+        <message>
+            <source>Waiting for you to sign in…</source>
+            <translation>Čaká sa na vaše prihlásenie…</translation>
+        </message>
+        <message>
+            <source>Opening %1…</source>
+            <translation>Otvára sa %1…</translation>
+        </message>
+        <message>
+            <source>If your browser didn't open, open this page in it: %1</source>
+            <translation>Ak sa prehliadač neotvoril, otvorte v ňom túto stránku: %1</translation>
+        </message>
+        <message>
+            <source>Cloud drives need rclone, which is not installed on this PC.</source>
+            <translation>Cloudové jednotky potrebujú rclone, ktorý v tomto počítači nie je nainštalovaný.</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Zrušiť</translation>
+        </message>
+        <message>
+            <source>Sign in</source>
+            <translation>Prihlásiť sa</translation>
+        </message>
+        <message>
+            <source>Open sign-in page</source>
+            <translation>Otvoriť prihlasovaciu stránku</translation>
+        </message>
+    </context>
+    <context>
+        <name>CloudDrives</name>
+        <message>
+            <source>Cloud drives can't be used on this PC right now. Restart it and try again.</source>
+            <translation>Cloudové jednotky sa v tomto počítači momentálne nedajú používať. Reštartujte ho a skúste to znova.</translation>
+        </message>
+        <message>
+            <source>Cloud drives need rclone, which is not installed on this PC.</source>
+            <translation>Cloudové jednotky potrebujú rclone, ktorý v tomto počítači nie je nainštalovaný.</translation>
+        </message>
+        <message>
+            <source>You weren't signed in. Try again, and finish signing in in your browser.</source>
+            <translation>Neprihlásili ste sa. Skúste to znova a dokončite prihlásenie v prehliadači.</translation>
+        </message>
+        <message>
+            <source>You're signed in, but the drive couldn't connect. Check that you're online, then open it from the sidebar.</source>
+            <translation>Ste prihlásení, ale jednotku sa nepodarilo pripojiť. Skontrolujte, či ste online, a potom ju otvorte z bočného panela.</translation>
+        </message>
+        <message>
+            <source>There's no free folder for this drive in your Home folder.</source>
+            <translation>V priečinku Domov nie je pre túto jednotku voľný priečinok.</translation>
+        </message>
+        <message>
+            <source>The cloud drive couldn't be added. Try again in a moment.</source>
+            <translation>Cloudovú jednotku sa nepodarilo pridať. Skúste to znova o chvíľu.</translation>
+        </message>
+        <message>
+            <source>%1 can't connect because its folder in Home isn't empty. Move what is in it somewhere else, then try again.</source>
+            <translation>%1 sa nemôže pripojiť, pretože jej priečinok v časti Domov nie je prázdny. Presuňte jeho obsah inam a skúste to znova.</translation>
+        </message>
+        <message>
+            <source>%1 couldn't connect. Check that you're online and try again.</source>
+            <translation>%1 sa nepodarilo pripojiť. Skontrolujte, či ste online, a skúste to znova.</translation>
+        </message>
+        <message>
+            <source>%1 is still in use. Close any files or apps using it, then try again.</source>
+            <translation>%1 sa stále používa. Zatvorte súbory a aplikácie, ktoré ju používajú, a skúste to znova.</translation>
+        </message>
+        <message>
+            <source>Some files in %1 haven't finished uploading. Connect it and wait for them, then remove it.</source>
+            <translation>Niektoré súbory v %1 sa ešte nedokončili nahrávať. Pripojte jednotku, počkajte na ne a potom ju odstráňte.</translation>
+        </message>
+        <message>
+            <source>%1 couldn't be removed. Try again in a moment.</source>
+            <translation>%1 sa nepodarilo odstrániť. Skúste to znova o chvíľu.</translation>
+        </message>
+        <message>
+            <source>Some files are still uploading, so they stay on this PC until they're done.</source>
+            <translation>Niektoré súbory sa stále nahrávajú, takže zostanú v tomto počítači, kým sa nahrávanie nedokončí.</translation>
+        </message>
+    </context>
+    <context>
         <name>CommandBar</name>
         <message>
             <source>New</source>
@@ -102,6 +231,18 @@
             <source>Rewind</source>
             <translation>Návrat v čase</translation>
         </message>
+        <message>
+            <source>Collection</source>
+            <translation>Kolekcia</translation>
+        </message>
+        <message>
+            <source>Search options</source>
+            <translation>Možnosti vyhľadávania</translation>
+        </message>
+        <message>
+            <source>Close search</source>
+            <translation>Zavrieť vyhľadávanie</translation>
+        </message>
     </context>
     <context>
         <name>ComputerView</name>
@@ -140,6 +281,89 @@
         <message>
             <source>Eject %1</source>
             <translation>Vysunúť %1</translation>
+        </message>
+    </context>
+    <context>
+        <name>CustomizePage</name>
+        <message>
+            <source>General items</source>
+            <translation>Všeobecné položky</translation>
+        </message>
+        <message>
+            <source>Documents</source>
+            <translation>Dokumenty</translation>
+        </message>
+        <message>
+            <source>Pictures</source>
+            <translation>Obrázky</translation>
+        </message>
+        <message>
+            <source>Music</source>
+            <translation>Hudba</translation>
+        </message>
+        <message>
+            <source>Videos</source>
+            <translation>Videá</translation>
+        </message>
+        <message>
+            <source>What kind of folder do you want?</source>
+            <translation>Aký druh priečinka chcete?</translation>
+        </message>
+        <message>
+            <source>Optimise this folder for</source>
+            <translation>Optimalizovať tento priečinok pre</translation>
+        </message>
+        <message>
+            <source>Also apply this template to all subfolders</source>
+            <translation>Použiť túto šablónu aj na všetky podpriečinky</translation>
+        </message>
+        <message>
+            <source>Opens with the view chosen for photo and video folders, large icons unless another was applied to all of them.</source>
+            <translation>Otvára sa v zobrazení zvolenom pre priečinky s fotkami a videami, teda s veľkými ikonami, ak ste na všetky takéto priečinky nepoužili iné.</translation>
+        </message>
+        <message>
+            <source>Opens with the view chosen for everyday folders, medium icons unless another was applied to all of them.</source>
+            <translation>Otvára sa v zobrazení zvolenom pre bežné priečinky, teda so strednými ikonami, ak ste na všetky takéto priečinky nepoužili iné.</translation>
+        </message>
+        <message>
+            <source>Folder pictures</source>
+            <translation>Obrázky priečinkov</translation>
+        </message>
+        <message>
+            <source>Choose a picture to show on this folder's icon in large icon views.</source>
+            <translation>Vyberte obrázok, ktorý sa zobrazí na ikone tohto priečinka v zobrazeniach s veľkými ikonami.</translation>
+        </message>
+        <message>
+            <source>Choose file…</source>
+            <translation>Vybrať súbor…</translation>
+        </message>
+        <message>
+            <source>Restore default</source>
+            <translation>Obnoviť predvolené</translation>
+        </message>
+        <message>
+            <source>Folder icons</source>
+            <translation>Ikony priečinkov</translation>
+        </message>
+        <message>
+            <source>Change the icon the folder shows in every view. Other apps that follow KDE's folder settings show it too.</source>
+            <translation>Zmeňte ikonu, ktorú priečinok zobrazuje vo všetkých zobrazeniach. Zobrazia ju aj iné aplikácie, ktoré sa riadia nastaveniami priečinkov KDE.</translation>
+        </message>
+        <message>
+            <source>Change icon…</source>
+            <translation>Zmeniť ikonu…</translation>
+        </message>
+        <message>
+            <source>Restore defaults</source>
+            <translation>Obnoviť predvolené</translation>
+        </message>
+        <message>
+            <source>Icons</source>
+            <translation>Ikony</translation>
+        </message>
+        <message>
+            <source>Browse…</source>
+            <translation>Prehľadávať…</translation>
         </message>
     </context>
     <context>
@@ -341,6 +565,14 @@
             <source>%1 could not be disconnected. Try again in a moment.</source>
             <translation>%1 sa nepodarilo odpojiť. Skúste to o chvíľu znova.</translation>
         </message>
+        <message>
+            <source>Cloud</source>
+            <translation>Cloud</translation>
+        </message>
+        <message>
+            <source>Portable device</source>
+            <translation>Prenosné zariadenie</translation>
+        </message>
     </context>
     <context>
         <name>EmptyState</name>
@@ -375,6 +607,10 @@
         <message>
             <source>Continue</source>
             <translation>Pokračovať</translation>
+        </message>
+        <message>
+            <source>No pictures or videos here yet. Add folders with Collection &gt; Manage collection.</source>
+            <translation>Zatiaľ tu nie sú žiadne obrázky ani videá. Pridajte priečinky cez Kolekcia &gt; Spravovať kolekciu.</translation>
         </message>
     </context>
     <context>
@@ -843,6 +1079,10 @@
                 <numerusform>%n odkazov na priečinky sa tam nepodarilo presunúť, pretože to miesto nemôže obsahovať odkazy. Zostali tam, kde boli.</numerusform>
             </translation>
         </message>
+        <message>
+            <source>You cannot save in this folder, so the compressed file has nowhere to go. Copy the items somewhere of yours first.</source>
+            <translation>Do tohto priečinka nemôžete ukladať, takže komprimovaný súbor nemá kam ísť. Najprv skopírujte položky do niektorého zo svojich priečinkov.</translation>
+        </message>
     </context>
     <context>
         <name>FilesView</name>
@@ -1075,14 +1315,6 @@
             <translation>Rozbaliť sem</translation>
         </message>
         <message>
-            <source>Compress to ZIP file</source>
-            <translation>Komprimovať do súboru ZIP</translation>
-        </message>
-        <message>
-            <source>Compress…</source>
-            <translation>Komprimovať…</translation>
-        </message>
-        <message>
             <source>Remove personal details</source>
             <translation>Odstrániť osobné údaje</translation>
         </message>
@@ -1283,10 +1515,6 @@
             <translation>Vymazať históriu aplikácie Súbory?</translation>
         </message>
         <message>
-            <source>Home will forget the files you opened recently and the folders you open most. Start's recommended files are cleared too. Your files and favourites stay as they are.</source>
-            <translation>Domov zabudne súbory, ktoré ste nedávno otvorili, a priečinky, ktoré otvárate najčastejšie. Vymažú sa aj odporúčané súbory v ponuke Štart. Vaše súbory a obľúbené položky zostanú nezmenené.</translation>
-        </message>
-        <message>
             <source>Clear</source>
             <translation>Vymazať</translation>
         </message>
@@ -1297,6 +1525,269 @@
         <message>
             <source>Move down</source>
             <translation>Posunúť nadol</translation>
+        </message>
+        <message>
+            <source>Compact view</source>
+            <translation>Kompaktné zobrazenie</translation>
+        </message>
+        <message>
+            <source>Navigation pane</source>
+            <translation>Navigačný panel</translation>
+        </message>
+        <message>
+            <source>Preview pane</source>
+            <translation>Panel ukážky</translation>
+        </message>
+        <message>
+            <source>Status bar</source>
+            <translation>Stavový riadok</translation>
+        </message>
+        <message>
+            <source>Expand to open folder</source>
+            <translation>Rozbaliť do otvoreného priečinka</translation>
+        </message>
+        <message>
+            <source>Show all folders</source>
+            <translation>Zobraziť všetky priečinky</translation>
+        </message>
+        <message>
+            <source>Rating</source>
+            <translation>Hodnotenie</translation>
+        </message>
+        <message>
+            <source>Tags</source>
+            <translation>Značky</translation>
+        </message>
+        <message>
+            <source>Add a cloud drive…</source>
+            <translation>Pridať cloudovú jednotku…</translation>
+        </message>
+        <message>
+            <source>Calendar</source>
+            <translation>Kalendár</translation>
+        </message>
+        <message>
+            <source>Contact</source>
+            <translation>Kontakt</translation>
+        </message>
+        <message>
+            <source>Document</source>
+            <translation>Dokument</translation>
+        </message>
+        <message>
+            <source>Email</source>
+            <translation>E-mail</translation>
+        </message>
+        <message>
+            <source>Link</source>
+            <translation>Prepojenie</translation>
+        </message>
+        <message>
+            <source>Music</source>
+            <translation>Hudba</translation>
+        </message>
+        <message>
+            <source>Picture</source>
+            <translation>Obrázok</translation>
+        </message>
+        <message>
+            <source>Playlist</source>
+            <translation>Zoznam skladieb</translation>
+        </message>
+        <message>
+            <source>Program</source>
+            <translation>Program</translation>
+        </message>
+        <message>
+            <source>Video</source>
+            <translation>Video</translation>
+        </message>
+        <message>
+            <source>Today</source>
+            <translation>Dnes</translation>
+        </message>
+        <message>
+            <source>Yesterday</source>
+            <translation>Včera</translation>
+        </message>
+        <message>
+            <source>This week</source>
+            <translation>Tento týždeň</translation>
+        </message>
+        <message>
+            <source>Last week</source>
+            <translation>Minulý týždeň</translation>
+        </message>
+        <message>
+            <source>This month</source>
+            <translation>Tento mesiac</translation>
+        </message>
+        <message>
+            <source>Last month</source>
+            <translation>Minulý mesiac</translation>
+        </message>
+        <message>
+            <source>This year</source>
+            <translation>Tento rok</translation>
+        </message>
+        <message>
+            <source>Last year</source>
+            <translation>Minulý rok</translation>
+        </message>
+        <message>
+            <source>Empty (0 KB)</source>
+            <translation>Prázdne (0 KB)</translation>
+        </message>
+        <message>
+            <source>Tiny (0 to 16 KB)</source>
+            <translation>Veľmi malé (0 až 16 KB)</translation>
+        </message>
+        <message>
+            <source>Small (16 KB to 1 MB)</source>
+            <translation>Malé (16 KB až 1 MB)</translation>
+        </message>
+        <message>
+            <source>Medium (1 to 128 MB)</source>
+            <translation>Stredné (1 až 128 MB)</translation>
+        </message>
+        <message>
+            <source>Large (128 MB to 1 GB)</source>
+            <translation>Veľké (128 MB až 1 GB)</translation>
+        </message>
+        <message>
+            <source>Huge (1 to 4 GB)</source>
+            <translation>Obrovské (1 až 4 GB)</translation>
+        </message>
+        <message>
+            <source>Gigantic (over 4 GB)</source>
+            <translation>Gigantické (viac ako 4 GB)</translation>
+        </message>
+        <message>
+            <source>Folder path</source>
+            <translation>Cesta k priečinku</translation>
+        </message>
+        <message>
+            <source>Clear search history</source>
+            <translation>Vymazať históriu vyhľadávania</translation>
+        </message>
+        <message>
+            <source>Kind</source>
+            <translation>Druh</translation>
+        </message>
+        <message>
+            <source>Other properties</source>
+            <translation>Ďalšie vlastnosti</translation>
+        </message>
+        <message>
+            <source>Recent searches</source>
+            <translation>Nedávne vyhľadávania</translation>
+        </message>
+        <message>
+            <source>Advanced options</source>
+            <translation>Rozšírené možnosti</translation>
+        </message>
+        <message>
+            <source>File contents</source>
+            <translation>Obsah súborov</translation>
+        </message>
+        <message>
+            <source>Change indexed locations</source>
+            <translation>Zmeniť indexované umiestnenia</translation>
+        </message>
+        <message>
+            <source>Connect</source>
+            <translation>Pripojiť</translation>
+        </message>
+        <message>
+            <source>Remove</source>
+            <translation>Odstrániť</translation>
+        </message>
+        <message>
+            <source>Move tab to new window</source>
+            <translation>Presunúť kartu do nového okna</translation>
+        </message>
+        <message>
+            <source>Always keep on this device</source>
+            <translation>Vždy ponechať v tomto zariadení</translation>
+        </message>
+        <message>
+            <source>Free up space</source>
+            <translation>Uvoľniť miesto</translation>
+        </message>
+        <message>
+            <source>ZIP File</source>
+            <translation>Súbor ZIP</translation>
+        </message>
+        <message>
+            <source>7z File</source>
+            <translation>Súbor 7z</translation>
+        </message>
+        <message>
+            <source>TAR File</source>
+            <translation>Súbor TAR</translation>
+        </message>
+        <message>
+            <source>Additional options</source>
+            <translation>Ďalšie možnosti</translation>
+        </message>
+        <message>
+            <source>Compress to</source>
+            <translation>Komprimovať do</translation>
+        </message>
+        <message>
+            <source>Manage collection</source>
+            <translation>Spravovať kolekciu</translation>
+        </message>
+        <message>
+            <source>Collapse</source>
+            <translation>Zbaliť</translation>
+        </message>
+        <message>
+            <source>Expand</source>
+            <translation>Rozbaliť</translation>
+        </message>
+        <message>
+            <source>All collections</source>
+            <translation>Všetky kolekcie</translation>
+        </message>
+        <message>
+            <source>Pane width</source>
+            <translation>Šírka panela</translation>
+        </message>
+        <message>
+            <source>Home will forget the files you opened recently and the folders you open most. Start's recommended files and recent searches are cleared too. Your files and favourites stay as they are.</source>
+            <translation>Domov zabudne nedávno otvorené súbory a najčastejšie otvárané priečinky. Vymažú sa aj odporúčané súbory v ponuke Štart a nedávne vyhľadávania. Vaše súbory a obľúbené položky zostanú tak, ako sú.</translation>
+        </message>
+        <message>
+            <source>Remove this cloud drive?</source>
+            <translation>Odstrániť túto cloudovú jednotku?</translation>
+        </message>
+        <message>
+            <source>Files will sign out of it and forget the copies kept on this PC. Everything stays in the cloud, and you can add the drive again at any time.</source>
+            <translation>Súbory sa z nej odhlásia a zabudnú kópie uložené v tomto počítači. Všetko zostane v cloude a jednotku môžete kedykoľvek pridať znova.</translation>
+        </message>
+    </context>
+    <context>
+        <name>FolderLook</name>
+        <message>
+            <source>Pictures (%1)</source>
+            <translation>Obrázky (%1)</translation>
+        </message>
+        <message>
+            <source>Choose a picture for this folder</source>
+            <translation>Vyberte obrázok pre tento priečinok</translation>
+        </message>
+        <message>
+            <source>That file isn't a picture Files can show.</source>
+            <translation>Tento súbor nie je obrázok, ktorý dokážu Súbory zobraziť.</translation>
+        </message>
+        <message>
+            <source>Choose an icon for this folder</source>
+            <translation>Vyberte ikonu pre tento priečinok</translation>
+        </message>
+        <message>
+            <source>The picture couldn't be copied into the folder.</source>
+            <translation>Obrázok sa nepodarilo skopírovať do priečinka.</translation>
         </message>
     </context>
     <context>
@@ -1549,6 +2040,73 @@
             <source>Recent</source>
             <translation>Nedávne</translation>
         </message>
+        <message>
+            <source>Tags</source>
+            <translation>Značky</translation>
+        </message>
+        <message>
+            <source>Rating</source>
+            <translation>Hodnotenie</translation>
+        </message>
+        <message>
+            <source>Gallery</source>
+            <translation>Galéria</translation>
+        </message>
+        <message>
+            <source>Date taken</source>
+            <translation>Dátum nasnímania</translation>
+        </message>
+        <message>
+            <source>Cloud drive</source>
+            <translation>Cloudová jednotka</translation>
+        </message>
+        <message>
+            <source>Portable device</source>
+            <translation>Prenosné zariadenie</translation>
+        </message>
+        <message>
+            <source>Files stay online until you open them</source>
+            <translation>Súbory zostávajú online, kým ich neotvoríte</translation>
+        </message>
+        <message>
+            <source>Disconnected, open it to connect</source>
+            <translation>Odpojené, otvorte ju a pripojí sa</translation>
+        </message>
+        <message>
+            <source>Connected by USB</source>
+            <translation>Pripojené cez USB</translation>
+        </message>
+        <message>
+            <source>Unrated</source>
+            <translation>Bez hodnotenia</translation>
+        </message>
+        <message>
+            <source>1 star</source>
+            <translation>1 hviezdička</translation>
+        </message>
+        <message numerus="yes">
+            <source>%Ln stars</source>
+            <translation>
+                <numerusform>%Ln hviezdička</numerusform>
+                <numerusform>%Ln hviezdičky</numerusform>
+                <numerusform>%Ln hviezdičiek</numerusform>
+            </translation>
+        </message>
+        <message>
+            <source>Unspecified</source>
+            <translation>Neurčené</translation>
+        </message>
+        <message>
+            <source>Date unknown</source>
+            <translation>Dátum neznámy</translation>
+        </message>
+    </context>
+    <context>
+        <name>FolderTree</name>
+        <message>
+            <source>Desktop</source>
+            <translation>Pracovná plocha</translation>
+        </message>
     </context>
     <context>
         <name>Format</name>
@@ -1790,6 +2348,59 @@
         </message>
     </context>
     <context>
+        <name>Gallery</name>
+        <message>
+            <source>Pictures</source>
+            <translation>Obrázky</translation>
+        </message>
+        <message>
+            <source>Add folder to Gallery</source>
+            <translation>Pridať priečinok do Galérie</translation>
+        </message>
+    </context>
+    <context>
+        <name>GalleryCollectionDialog</name>
+        <message>
+            <source>Gallery locations</source>
+            <translation>Umiestnenia Galérie</translation>
+        </message>
+        <message>
+            <source>Gallery shows the pictures and videos in these folders and every folder inside them.</source>
+            <translation>Galéria zobrazuje obrázky a videá v týchto priečinkoch a vo všetkých priečinkoch v nich.</translation>
+        </message>
+        <message>
+            <source>No folders yet.</source>
+            <translation>Zatiaľ žiadne priečinky.</translation>
+        </message>
+        <message>
+            <source>Remove</source>
+            <translation>Odstrániť</translation>
+        </message>
+        <message>
+            <source>Remove %1</source>
+            <translation>Odstrániť %1</translation>
+        </message>
+        <message>
+            <source>Add folder</source>
+            <translation>Pridať priečinok</translation>
+        </message>
+        <message>
+            <source>Done</source>
+            <translation>Hotovo</translation>
+        </message>
+    </context>
+    <context>
+        <name>GalleryView</name>
+        <message>
+            <source>%1, %2</source>
+            <translation>%1, %2</translation>
+        </message>
+        <message>
+            <source>Timeline</source>
+            <translation>Časová os</translation>
+        </message>
+    </context>
+    <context>
         <name>GroupHeader</name>
         <message>
             <source>%1, %2</source>
@@ -2025,6 +2636,17 @@
         </message>
     </context>
     <context>
+        <name>Permissions</name>
+        <message>
+            <source>Everyone else</source>
+            <translation>Všetci ostatní</translation>
+        </message>
+        <message>
+            <source>The permissions couldn't be changed. You may need an administrator's permission.</source>
+            <translation>Povolenia sa nepodarilo zmeniť. Možno potrebujete povolenie správcu.</translation>
+        </message>
+    </context>
+    <context>
         <name>PlacesModel</name>
         <message>
             <source>Home</source>
@@ -2065,6 +2687,56 @@
         <message>
             <source>Phone</source>
             <translation>Telefón</translation>
+        </message>
+        <message>
+            <source>Gallery</source>
+            <translation>Galéria</translation>
+        </message>
+    </context>
+    <context>
+        <name>PreviewArea</name>
+        <message>
+            <source>Loading preview…</source>
+            <translation>Načítava sa ukážka…</translation>
+        </message>
+        <message>
+            <source>Pause</source>
+            <translation>Pozastaviť</translation>
+        </message>
+        <message>
+            <source>Play</source>
+            <translation>Prehrať</translation>
+        </message>
+        <message>
+            <source>Position</source>
+            <translation>Pozícia</translation>
+        </message>
+        <message>
+            <source>This cannot be played here.</source>
+            <translation>Toto sa tu nedá prehrať.</translation>
+        </message>
+        <message>
+            <source>Showing the first 200 KB. Open the file to read the rest.</source>
+            <translation>Zobrazuje sa prvých 200 KB. Zvyšok si prečítate po otvorení súboru.</translation>
+        </message>
+        <message>
+            <source>No preview available.</source>
+            <translation>Ukážka nie je k dispozícii.</translation>
+        </message>
+        <message>
+            <source>Modified %1</source>
+            <translation>Zmenené %1</translation>
+        </message>
+    </context>
+    <context>
+        <name>PreviewPane</name>
+        <message>
+            <source>Select a single file to preview.</source>
+            <translation>Ak chcete zobraziť ukážku, vyberte jeden súbor.</translation>
+        </message>
+        <message>
+            <source>Select a file to preview.</source>
+            <translation>Ak chcete zobraziť ukážku, vyberte súbor.</translation>
         </message>
     </context>
     <context>
@@ -2212,18 +2884,6 @@
             <translation>Zmeniť, kto môže</translation>
         </message>
         <message>
-            <source>On this computer</source>
-            <translation>V tomto počítači</translation>
-        </message>
-        <message>
-            <source>Other people who use this computer can open it</source>
-            <translation>Otvoriť ho môžu aj ďalší ľudia, ktorí používajú tento počítač</translation>
-        </message>
-        <message>
-            <source>Only %1, who owns it, can change this.</source>
-            <translation>Zmeniť to môže iba %1, ktorý je vlastníkom.</translation>
-        </message>
-        <message>
             <source>On your network</source>
             <translation>vo vašej sieti</translation>
         </message>
@@ -2279,6 +2939,18 @@
             <source>OK</source>
             <translation>OK</translation>
         </message>
+        <message>
+            <source>Digital Signatures</source>
+            <translation>Digitálne podpisy</translation>
+        </message>
+        <message>
+            <source>Security</source>
+            <translation>Zabezpečenie</translation>
+        </message>
+        <message>
+            <source>Customise</source>
+            <translation>Prispôsobiť</translation>
+        </message>
     </context>
     <context>
         <name>QuickAccess</name>
@@ -2308,30 +2980,6 @@
         <message>
             <source>Open with…</source>
             <translation>Otvoriť v aplikácii…</translation>
-        </message>
-        <message>
-            <source>Pause</source>
-            <translation>Pozastaviť</translation>
-        </message>
-        <message>
-            <source>Play</source>
-            <translation>Prehrať</translation>
-        </message>
-        <message>
-            <source>Position</source>
-            <translation>Poloha</translation>
-        </message>
-        <message>
-            <source>This cannot be played here.</source>
-            <translation>Toto sa tu nedá prehrať.</translation>
-        </message>
-        <message>
-            <source>Showing the first 200 KB. Open the file to read the rest.</source>
-            <translation>Zobrazuje sa prvých 200 kB. Ak chcete prečítať zvyšok, otvorte súbor.</translation>
-        </message>
-        <message>
-            <source>Modified %1</source>
-            <translation>Zmenené %1</translation>
         </message>
     </context>
     <context>
@@ -2611,6 +3259,117 @@
         </message>
     </context>
     <context>
+        <name>SecurityPage</name>
+        <message>
+            <source>Full control</source>
+            <translation>Úplný prístup</translation>
+        </message>
+        <message>
+            <source>Modify</source>
+            <translation>Zmena</translation>
+        </message>
+        <message>
+            <source>Read &amp; execute</source>
+            <translation>Čítanie a spúšťanie</translation>
+        </message>
+        <message>
+            <source>Read</source>
+            <translation>Čítanie</translation>
+        </message>
+        <message>
+            <source>Write</source>
+            <translation>Zápis</translation>
+        </message>
+        <message>
+            <source>This drive doesn't keep Linux permissions, so everyone who can open the drive can open and change what is on it. Drives formatted as FAT32, exFAT or NTFS, and network folders, work this way.</source>
+            <translation>Táto jednotka neuchováva povolenia systému Linux, takže každý, kto ju môže otvoriť, môže otvárať a meniť jej obsah. Takto fungujú jednotky naformátované ako FAT32, exFAT alebo NTFS a sieťové priečinky.</translation>
+        </message>
+        <message>
+            <source>Permissions can only be shown for items stored on this computer.</source>
+            <translation>Povolenia sa dajú zobraziť iba pre položky uložené v tomto počítači.</translation>
+        </message>
+        <message>
+            <source>Object name</source>
+            <translation>Názov objektu</translation>
+        </message>
+        <message>
+            <source>Owner</source>
+            <translation>Vlastník</translation>
+        </message>
+        <message>
+            <source>Change</source>
+            <translation>Zmeniť</translation>
+        </message>
+        <message>
+            <source>No one else has an account on this computer</source>
+            <translation>Nikto iný nemá v tomto počítači konto</translation>
+        </message>
+        <message>
+            <source>Group or user names</source>
+            <translation>Mená skupín alebo používateľov</translation>
+        </message>
+        <message>
+            <source>%1, owner</source>
+            <translation>%1, vlastník</translation>
+        </message>
+        <message>
+            <source>%1, the item's group</source>
+            <translation>%1, skupina položky</translation>
+        </message>
+        <message>
+            <source>Add…</source>
+            <translation>Pridať…</translation>
+        </message>
+        <message>
+            <source>Everyone on this computer is already listed</source>
+            <translation>Všetci v tomto počítači už sú v zozname</translation>
+        </message>
+        <message>
+            <source>Remove</source>
+            <translation>Odstrániť</translation>
+        </message>
+        <message>
+            <source>Permissions for %1</source>
+            <translation>Povolenia pre %1</translation>
+        </message>
+        <message>
+            <source>everyone else</source>
+            <translation>ostatných</translation>
+        </message>
+        <message>
+            <source>Allow</source>
+            <translation>Povoliť</translation>
+        </message>
+        <message>
+            <source>Allow %1</source>
+            <translation>Povoliť: %1</translation>
+        </message>
+        <message>
+            <source>Administrators can always open and change it.</source>
+            <translation>Správcovia ju môžu vždy otvoriť a zmeniť.</translation>
+        </message>
+        <message>
+            <source>Only %1, who owns it, can change the permissions of the people and groups added to it.</source>
+            <translation>Povolenia ľudí a skupín, ktoré sú k nej pridané, môže meniť iba %1, ktorý ju vlastní.</translation>
+        </message>
+        <message>
+            <source>To change permissions, select Edit.</source>
+            <translation>Ak chcete zmeniť povolenia, vyberte položku Upraviť.</translation>
+        </message>
+        <message>
+            <source>Edit…</source>
+            <translation>Upraviť…</translation>
+        </message>
+        <message>
+            <source>Your changes are kept when you select OK, after an administrator's password.</source>
+            <translation>Zmeny sa uložia, keď vyberiete OK a zadáte heslo správcu.</translation>
+        </message>
+        <message>
+            <source>Your changes are kept when you select OK.</source>
+            <translation>Zmeny sa uložia, keď vyberiete OK.</translation>
+        </message>
+    </context>
+    <context>
         <name>Sharer</name>
         <message>
             <source>That way of sharing is not available any more. Pick another from the Share menu.</source>
@@ -2674,6 +3433,80 @@
             <source>Sidebar width</source>
             <translation>Šírka bočného panela</translation>
         </message>
+        <message>
+            <source>Expanded</source>
+            <translation>Rozbalené</translation>
+        </message>
+        <message>
+            <source>Collapsed</source>
+            <translation>Zbalené</translation>
+        </message>
+    </context>
+    <context>
+        <name>SignaturesPage</name>
+        <message>
+            <source>Signature list</source>
+            <translation>Zoznam podpisov</translation>
+        </message>
+        <message>
+            <source>Name of signer</source>
+            <translation>Meno podpisujúceho</translation>
+        </message>
+        <message>
+            <source>Digest algorithm</source>
+            <translation>Algoritmus hash</translation>
+        </message>
+        <message>
+            <source>Timestamp</source>
+            <translation>Časová pečiatka</translation>
+        </message>
+        <message>
+            <source>Not available</source>
+            <translation>Nie je k dispozícii</translation>
+        </message>
+        <message>
+            <source>This digital signature is OK.</source>
+            <translation>Tento digitálny podpis je v poriadku.</translation>
+        </message>
+        <message>
+            <source>This digital signature is not valid. The file may have been changed since it was signed, or the signer isn't one Wild OS trusts.</source>
+            <translation>Tento digitálny podpis nie je platný. Súbor sa mohol od podpísania zmeniť alebo podpisujúci nie je ten, ktorému Wild OS dôveruje.</translation>
+        </message>
+        <message>
+            <source>Signed by</source>
+            <translation>Podpísal</translation>
+        </message>
+        <message>
+            <source>Issued by</source>
+            <translation>Vystavil</translation>
+        </message>
+        <message>
+            <source>Signing time</source>
+            <translation>Čas podpisu</translation>
+        </message>
+        <message>
+            <source>Checked against the certificate authorities Wild OS trusts, without going online, so a certificate withdrawn since is not caught.</source>
+            <translation>Overené voči certifikačným autoritám, ktorým Wild OS dôveruje, bez pripojenia na internet, takže certifikát odvolaný medzitým sa nezistí.</translation>
+        </message>
+    </context>
+    <context>
+        <name>Stars</name>
+        <message>
+            <source>Rating</source>
+            <translation>Hodnotenie</translation>
+        </message>
+        <message>
+            <source>Multiple values</source>
+            <translation>Viacero hodnôt</translation>
+        </message>
+        <message>
+            <source>%1 of 5 stars</source>
+            <translation>%1 z 5 hviezdičiek</translation>
+        </message>
+        <message>
+            <source>Unrated</source>
+            <translation>Bez hodnotenia</translation>
+        </message>
     </context>
     <context>
         <name>StatusBar</name>
@@ -2712,6 +3545,99 @@
         <message>
             <source>Icons</source>
             <translation>Ikony</translation>
+        </message>
+        <message>
+            <source>Showing the first %L1 results. Add words or filters to narrow the search.</source>
+            <translation>Zobrazuje sa prvých %L1 výsledkov. Pridajte slová alebo filtre a zúžte vyhľadávanie.</translation>
+        </message>
+    </context>
+    <context>
+        <name>TagsField</name>
+        <message>
+            <source>Add a tag</source>
+            <translation>Pridať značku</translation>
+        </message>
+        <message>
+            <source>Remove %1</source>
+            <translation>Odstrániť %1</translation>
+        </message>
+        <message>
+            <source>Tags</source>
+            <translation>Značky</translation>
+        </message>
+        <message>
+            <source>Suggested tags</source>
+            <translation>Navrhované značky</translation>
+        </message>
+    </context>
+    <context>
+        <name>UserDetails</name>
+        <message>
+            <source>(Multiple values)</source>
+            <translation>(Viacero hodnôt)</translation>
+        </message>
+        <message>
+            <source>Title</source>
+            <translation>Názov</translation>
+        </message>
+        <message>
+            <source>Add a title</source>
+            <translation>Pridať názov</translation>
+        </message>
+        <message>
+            <source>Rating</source>
+            <translation>Hodnotenie</translation>
+        </message>
+        <message>
+            <source>Tags</source>
+            <translation>Značky</translation>
+        </message>
+        <message>
+            <source>Add a tag</source>
+            <translation>Pridať značku</translation>
+        </message>
+        <message>
+            <source>Comments</source>
+            <translation>Komentáre</translation>
+        </message>
+        <message>
+            <source>Add comments</source>
+            <translation>Pridať komentáre</translation>
+        </message>
+        <message>
+            <source>Authors</source>
+            <translation>Autori</translation>
+        </message>
+        <message>
+            <source>Add an author</source>
+            <translation>Pridať autora</translation>
+        </message>
+    </context>
+    <context>
+        <name>UserMeta</name>
+        <message>
+            <source>Tags, ratings and comments can only be kept on items stored on this computer.</source>
+            <translation>Značky, hodnotenia a komentáre sa dajú uchovávať iba pri položkách uložených v tomto počítači.</translation>
+        </message>
+        <message>
+            <source>This drive can't keep tags, ratings or comments. Drives formatted as FAT32 or exFAT, and network folders, have nowhere to store them.</source>
+            <translation>Táto jednotka nedokáže uchovávať značky, hodnotenia ani komentáre. Jednotky naformátované ako FAT32 alebo exFAT a sieťové priečinky ich nemajú kam uložiť.</translation>
+        </message>
+        <message>
+            <source>You can't change this item, so its tags and rating can't be changed either.</source>
+            <translation>Túto položku nemôžete meniť, takže sa nedajú zmeniť ani jej značky a hodnotenie.</translation>
+        </message>
+        <message>
+            <source>You can't change some of these items, so their tags and ratings can't be changed either.</source>
+            <translation>Niektoré z týchto položiek nemôžete meniť, takže sa nedajú zmeniť ani ich značky a hodnotenia.</translation>
+        </message>
+        <message>
+            <source>That is too long to keep with the file. Try something shorter.</source>
+            <translation>Toto je príliš dlhé na uloženie so súborom. Skúste niečo kratšie.</translation>
+        </message>
+        <message>
+            <source>The details couldn't be saved.</source>
+            <translation>Podrobnosti sa nepodarilo uložiť.</translation>
         </message>
     </context>
     <context>

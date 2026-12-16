@@ -37,6 +37,135 @@
         </message>
     </context>
     <context>
+        <name>CloudBadge</name>
+        <message>
+            <source>Available when online</source>
+            <translation>Доступно када сте на мрежи</translation>
+        </message>
+        <message>
+            <source>Available on this device</source>
+            <translation>Доступно на овом уређају</translation>
+        </message>
+        <message>
+            <source>Always available on this device</source>
+            <translation>Увек доступно на овом уређају</translation>
+        </message>
+        <message>
+            <source>Sync pending</source>
+            <translation>Синхронизација на чекању</translation>
+        </message>
+    </context>
+    <context>
+        <name>CloudDriveDialog</name>
+        <message>
+            <source>Add a cloud drive</source>
+            <translation>Додај диск у облаку</translation>
+        </message>
+        <message>
+            <source>Your files show in a folder in Home and stay online until you open them.</source>
+            <translation>Ваше датотеке се приказују у фасцикли у Личној фасцикли и остају на мрежи док их не отворите.</translation>
+        </message>
+        <message>
+            <source>Sign in and allow access in your browser, then come back here.</source>
+            <translation>Пријавите се и дозволите приступ у прегледачу, па се вратите овде.</translation>
+        </message>
+        <message>
+            <source>Connecting your drive…</source>
+            <translation>Повезивање диска…</translation>
+        </message>
+        <message>
+            <source>A Microsoft account, personal or from work or school</source>
+            <translation>Microsoft налог, лични или пословни односно школски</translation>
+        </message>
+        <message>
+            <source>A Google account</source>
+            <translation>Google налог</translation>
+        </message>
+        <message>
+            <source>A Dropbox account</source>
+            <translation>Dropbox налог</translation>
+        </message>
+        <message>
+            <source>Waiting for you to sign in…</source>
+            <translation>Чека се да се пријавите…</translation>
+        </message>
+        <message>
+            <source>Opening %1…</source>
+            <translation>Отварање: %1…</translation>
+        </message>
+        <message>
+            <source>If your browser didn't open, open this page in it: %1</source>
+            <translation>Ако се прегледач није отворио, отворите у њему ову страницу: %1</translation>
+        </message>
+        <message>
+            <source>Cloud drives need rclone, which is not installed on this PC.</source>
+            <translation>Дисковима у облаку је потребан rclone, који није инсталиран на овом рачунару.</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Откажи</translation>
+        </message>
+        <message>
+            <source>Sign in</source>
+            <translation>Пријави се</translation>
+        </message>
+        <message>
+            <source>Open sign-in page</source>
+            <translation>Отвори страницу за пријављивање</translation>
+        </message>
+    </context>
+    <context>
+        <name>CloudDrives</name>
+        <message>
+            <source>Cloud drives can't be used on this PC right now. Restart it and try again.</source>
+            <translation>Дискови у облаку тренутно не могу да се користе на овом рачунару. Поново га покрените и покушајте опет.</translation>
+        </message>
+        <message>
+            <source>Cloud drives need rclone, which is not installed on this PC.</source>
+            <translation>Дисковима у облаку је потребан rclone, који није инсталиран на овом рачунару.</translation>
+        </message>
+        <message>
+            <source>You weren't signed in. Try again, and finish signing in in your browser.</source>
+            <translation>Нисте се пријавили. Покушајте поново и довршите пријављивање у прегледачу.</translation>
+        </message>
+        <message>
+            <source>You're signed in, but the drive couldn't connect. Check that you're online, then open it from the sidebar.</source>
+            <translation>Пријављени сте, али диск није могао да се повеже. Проверите да ли сте на мрежи, па га отворите са бочне траке.</translation>
+        </message>
+        <message>
+            <source>There's no free folder for this drive in your Home folder.</source>
+            <translation>У Личној фасцикли нема слободне фасцикле за овај диск.</translation>
+        </message>
+        <message>
+            <source>The cloud drive couldn't be added. Try again in a moment.</source>
+            <translation>Диск у облаку није могао да се дода. Покушајте поново за тренутак.</translation>
+        </message>
+        <message>
+            <source>%1 can't connect because its folder in Home isn't empty. Move what is in it somewhere else, then try again.</source>
+            <translation>%1 не може да се повеже јер његова фасцикла у Личној фасцикли није празна. Преместите њен садржај негде другде и покушајте поново.</translation>
+        </message>
+        <message>
+            <source>%1 couldn't connect. Check that you're online and try again.</source>
+            <translation>%1 није могао да се повеже. Проверите да ли сте на мрежи и покушајте поново.</translation>
+        </message>
+        <message>
+            <source>%1 is still in use. Close any files or apps using it, then try again.</source>
+            <translation>%1 се још користи. Затворите датотеке и апликације које га користе, па покушајте поново.</translation>
+        </message>
+        <message>
+            <source>Some files in %1 haven't finished uploading. Connect it and wait for them, then remove it.</source>
+            <translation>Неке датотеке на %1 још нису отпремљене. Повежите диск, сачекајте их, па га уклоните.</translation>
+        </message>
+        <message>
+            <source>%1 couldn't be removed. Try again in a moment.</source>
+            <translation>%1 није могао да се уклони. Покушајте поново за тренутак.</translation>
+        </message>
+        <message>
+            <source>Some files are still uploading, so they stay on this PC until they're done.</source>
+            <translation>Неке датотеке се још отпремају, па остају на овом рачунару док се то не заврши.</translation>
+        </message>
+    </context>
+    <context>
         <name>CommandBar</name>
         <message>
             <source>New</source>
@@ -102,6 +231,18 @@
             <source>Rewind</source>
             <translation>Премотавање</translation>
         </message>
+        <message>
+            <source>Collection</source>
+            <translation>Колекција</translation>
+        </message>
+        <message>
+            <source>Search options</source>
+            <translation>Опције претраге</translation>
+        </message>
+        <message>
+            <source>Close search</source>
+            <translation>Затвори претрагу</translation>
+        </message>
     </context>
     <context>
         <name>ComputerView</name>
@@ -140,6 +281,89 @@
         <message>
             <source>Eject %1</source>
             <translation>Избаци %1</translation>
+        </message>
+    </context>
+    <context>
+        <name>CustomizePage</name>
+        <message>
+            <source>General items</source>
+            <translation>Општи елементи</translation>
+        </message>
+        <message>
+            <source>Documents</source>
+            <translation>Документи</translation>
+        </message>
+        <message>
+            <source>Pictures</source>
+            <translation>Слике</translation>
+        </message>
+        <message>
+            <source>Music</source>
+            <translation>Музика</translation>
+        </message>
+        <message>
+            <source>Videos</source>
+            <translation>Видео снимци</translation>
+        </message>
+        <message>
+            <source>What kind of folder do you want?</source>
+            <translation>Какву фасциклу желите?</translation>
+        </message>
+        <message>
+            <source>Optimise this folder for</source>
+            <translation>Оптимизуј ову фасциклу за</translation>
+        </message>
+        <message>
+            <source>Also apply this template to all subfolders</source>
+            <translation>Примени овај шаблон и на све потфасцикле</translation>
+        </message>
+        <message>
+            <source>Opens with the view chosen for photo and video folders, large icons unless another was applied to all of them.</source>
+            <translation>Отвара се у приказу изабраном за фасцикле са фотографијама и видео снимцима, односно са великим иконама, осим ако сте на све такве фасцикле применили други.</translation>
+        </message>
+        <message>
+            <source>Opens with the view chosen for everyday folders, medium icons unless another was applied to all of them.</source>
+            <translation>Отвара се у приказу изабраном за обичне фасцикле, односно са средњим иконама, осим ако сте на све такве фасцикле применили други.</translation>
+        </message>
+        <message>
+            <source>Folder pictures</source>
+            <translation>Слике фасцикли</translation>
+        </message>
+        <message>
+            <source>Choose a picture to show on this folder's icon in large icon views.</source>
+            <translation>Изаберите слику која ће се приказивати на икони ове фасцикле у приказима са великим иконама.</translation>
+        </message>
+        <message>
+            <source>Choose file…</source>
+            <translation>Изабери датотеку…</translation>
+        </message>
+        <message>
+            <source>Restore default</source>
+            <translation>Врати подразумевано</translation>
+        </message>
+        <message>
+            <source>Folder icons</source>
+            <translation>Иконе фасцикли</translation>
+        </message>
+        <message>
+            <source>Change the icon the folder shows in every view. Other apps that follow KDE's folder settings show it too.</source>
+            <translation>Промените икону коју фасцикла приказује у свим приказима. Приказују је и друге апликације које прате KDE поставке фасцикли.</translation>
+        </message>
+        <message>
+            <source>Change icon…</source>
+            <translation>Промени икону…</translation>
+        </message>
+        <message>
+            <source>Restore defaults</source>
+            <translation>Врати подразумеване вредности</translation>
+        </message>
+        <message>
+            <source>Icons</source>
+            <translation>Иконе</translation>
+        </message>
+        <message>
+            <source>Browse…</source>
+            <translation>Потражи…</translation>
         </message>
     </context>
     <context>
@@ -341,6 +565,14 @@
             <source>%1 could not be disconnected. Try again in a moment.</source>
             <translation>Прекидање везе са %1 није успело. Покушајте поново за тренутак.</translation>
         </message>
+        <message>
+            <source>Cloud</source>
+            <translation>Облак</translation>
+        </message>
+        <message>
+            <source>Portable device</source>
+            <translation>Преносни уређај</translation>
+        </message>
     </context>
     <context>
         <name>EmptyState</name>
@@ -375,6 +607,10 @@
         <message>
             <source>Continue</source>
             <translation>Настави</translation>
+        </message>
+        <message>
+            <source>No pictures or videos here yet. Add folders with Collection &gt; Manage collection.</source>
+            <translation>Овде још нема слика ни видео снимака. Додајте фасцикле преко ставке Колекција &gt; Управљај колекцијом.</translation>
         </message>
     </context>
     <context>
@@ -843,6 +1079,10 @@
                 <numerusform>%n веза ка фасциклама није могло да оде тамо јер то место не може да чува везе. И даље су тамо где су биле.</numerusform>
             </translation>
         </message>
+        <message>
+            <source>You cannot save in this folder, so the compressed file has nowhere to go. Copy the items somewhere of yours first.</source>
+            <translation>Не можете да чувате у овој фасцикли, па компримована датотека нема где да оде. Прво копирајте ставке у неку од својих фасцикли.</translation>
+        </message>
     </context>
     <context>
         <name>FilesView</name>
@@ -1075,14 +1315,6 @@
             <translation>Издвој овде</translation>
         </message>
         <message>
-            <source>Compress to ZIP file</source>
-            <translation>Компресуј у ZIP датотеку</translation>
-        </message>
-        <message>
-            <source>Compress…</source>
-            <translation>Компресуј…</translation>
-        </message>
-        <message>
             <source>Remove personal details</source>
             <translation>Уклони личне податке</translation>
         </message>
@@ -1283,10 +1515,6 @@
             <translation>Обрисати историју Датотека?</translation>
         </message>
         <message>
-            <source>Home will forget the files you opened recently and the folders you open most. Start's recommended files are cleared too. Your files and favourites stay as they are.</source>
-            <translation>Почетна ће заборавити датотеке које сте недавно отварали и фасцикле које најчешће отварате. Препоручене датотеке у Старту се такође бришу. Ваше датотеке и омиљене ставке остају какве јесу.</translation>
-        </message>
-        <message>
             <source>Clear</source>
             <translation>Обриши</translation>
         </message>
@@ -1297,6 +1525,269 @@
         <message>
             <source>Move down</source>
             <translation>Помери надоле</translation>
+        </message>
+        <message>
+            <source>Compact view</source>
+            <translation>Компактни приказ</translation>
+        </message>
+        <message>
+            <source>Navigation pane</source>
+            <translation>Окно за навигацију</translation>
+        </message>
+        <message>
+            <source>Preview pane</source>
+            <translation>Окно за преглед</translation>
+        </message>
+        <message>
+            <source>Status bar</source>
+            <translation>Статусна трака</translation>
+        </message>
+        <message>
+            <source>Expand to open folder</source>
+            <translation>Прошири до отворене фасцикле</translation>
+        </message>
+        <message>
+            <source>Show all folders</source>
+            <translation>Прикажи све фасцикле</translation>
+        </message>
+        <message>
+            <source>Rating</source>
+            <translation>Оцена</translation>
+        </message>
+        <message>
+            <source>Tags</source>
+            <translation>Ознаке</translation>
+        </message>
+        <message>
+            <source>Add a cloud drive…</source>
+            <translation>Додај диск у облаку…</translation>
+        </message>
+        <message>
+            <source>Calendar</source>
+            <translation>Календар</translation>
+        </message>
+        <message>
+            <source>Contact</source>
+            <translation>Контакт</translation>
+        </message>
+        <message>
+            <source>Document</source>
+            <translation>Документ</translation>
+        </message>
+        <message>
+            <source>Email</source>
+            <translation>Е-пошта</translation>
+        </message>
+        <message>
+            <source>Link</source>
+            <translation>Веза</translation>
+        </message>
+        <message>
+            <source>Music</source>
+            <translation>Музика</translation>
+        </message>
+        <message>
+            <source>Picture</source>
+            <translation>Слика</translation>
+        </message>
+        <message>
+            <source>Playlist</source>
+            <translation>Плејлиста</translation>
+        </message>
+        <message>
+            <source>Program</source>
+            <translation>Програм</translation>
+        </message>
+        <message>
+            <source>Video</source>
+            <translation>Видео</translation>
+        </message>
+        <message>
+            <source>Today</source>
+            <translation>Данас</translation>
+        </message>
+        <message>
+            <source>Yesterday</source>
+            <translation>Јуче</translation>
+        </message>
+        <message>
+            <source>This week</source>
+            <translation>Ове недеље</translation>
+        </message>
+        <message>
+            <source>Last week</source>
+            <translation>Прошле недеље</translation>
+        </message>
+        <message>
+            <source>This month</source>
+            <translation>Овог месеца</translation>
+        </message>
+        <message>
+            <source>Last month</source>
+            <translation>Прошлог месеца</translation>
+        </message>
+        <message>
+            <source>This year</source>
+            <translation>Ове године</translation>
+        </message>
+        <message>
+            <source>Last year</source>
+            <translation>Прошле године</translation>
+        </message>
+        <message>
+            <source>Empty (0 KB)</source>
+            <translation>Празно (0 KB)</translation>
+        </message>
+        <message>
+            <source>Tiny (0 to 16 KB)</source>
+            <translation>Сићушно (од 0 до 16 KB)</translation>
+        </message>
+        <message>
+            <source>Small (16 KB to 1 MB)</source>
+            <translation>Мало (од 16 KB до 1 MB)</translation>
+        </message>
+        <message>
+            <source>Medium (1 to 128 MB)</source>
+            <translation>Средње (од 1 до 128 MB)</translation>
+        </message>
+        <message>
+            <source>Large (128 MB to 1 GB)</source>
+            <translation>Велико (од 128 MB до 1 GB)</translation>
+        </message>
+        <message>
+            <source>Huge (1 to 4 GB)</source>
+            <translation>Огромно (од 1 до 4 GB)</translation>
+        </message>
+        <message>
+            <source>Gigantic (over 4 GB)</source>
+            <translation>Гигантско (преко 4 GB)</translation>
+        </message>
+        <message>
+            <source>Folder path</source>
+            <translation>Путања фасцикле</translation>
+        </message>
+        <message>
+            <source>Clear search history</source>
+            <translation>Обриши историју претраге</translation>
+        </message>
+        <message>
+            <source>Kind</source>
+            <translation>Врста</translation>
+        </message>
+        <message>
+            <source>Other properties</source>
+            <translation>Остала својства</translation>
+        </message>
+        <message>
+            <source>Recent searches</source>
+            <translation>Недавне претраге</translation>
+        </message>
+        <message>
+            <source>Advanced options</source>
+            <translation>Напредне опције</translation>
+        </message>
+        <message>
+            <source>File contents</source>
+            <translation>Садржај датотека</translation>
+        </message>
+        <message>
+            <source>Change indexed locations</source>
+            <translation>Промени индексиране локације</translation>
+        </message>
+        <message>
+            <source>Connect</source>
+            <translation>Повежи</translation>
+        </message>
+        <message>
+            <source>Remove</source>
+            <translation>Уклони</translation>
+        </message>
+        <message>
+            <source>Move tab to new window</source>
+            <translation>Премести картицу у нови прозор</translation>
+        </message>
+        <message>
+            <source>Always keep on this device</source>
+            <translation>Увек задржи на овом уређају</translation>
+        </message>
+        <message>
+            <source>Free up space</source>
+            <translation>Ослободи простор</translation>
+        </message>
+        <message>
+            <source>ZIP File</source>
+            <translation>ZIP датотека</translation>
+        </message>
+        <message>
+            <source>7z File</source>
+            <translation>7z датотека</translation>
+        </message>
+        <message>
+            <source>TAR File</source>
+            <translation>TAR датотека</translation>
+        </message>
+        <message>
+            <source>Additional options</source>
+            <translation>Додатне опције</translation>
+        </message>
+        <message>
+            <source>Compress to</source>
+            <translation>Компримуј у</translation>
+        </message>
+        <message>
+            <source>Manage collection</source>
+            <translation>Управљај колекцијом</translation>
+        </message>
+        <message>
+            <source>Collapse</source>
+            <translation>Скупи</translation>
+        </message>
+        <message>
+            <source>Expand</source>
+            <translation>Прошири</translation>
+        </message>
+        <message>
+            <source>All collections</source>
+            <translation>Све колекције</translation>
+        </message>
+        <message>
+            <source>Pane width</source>
+            <translation>Ширина окна</translation>
+        </message>
+        <message>
+            <source>Home will forget the files you opened recently and the folders you open most. Start's recommended files and recent searches are cleared too. Your files and favourites stay as they are.</source>
+            <translation>Лична фасцикла ће заборавити недавно отваране датотеке и најчешће отваране фасцикле. Обрисаће се и препоручене датотеке у менију Старт и недавне претраге. Ваше датотеке и омиљене ставке остају какве јесу.</translation>
+        </message>
+        <message>
+            <source>Remove this cloud drive?</source>
+            <translation>Уклонити овај диск у облаку?</translation>
+        </message>
+        <message>
+            <source>Files will sign out of it and forget the copies kept on this PC. Everything stays in the cloud, and you can add the drive again at any time.</source>
+            <translation>Датотеке ће се одјавити са њега и заборавити копије сачуване на овом рачунару. Све остаје у облаку, а диск можете поново да додате у било ком тренутку.</translation>
+        </message>
+    </context>
+    <context>
+        <name>FolderLook</name>
+        <message>
+            <source>Pictures (%1)</source>
+            <translation>Слике (%1)</translation>
+        </message>
+        <message>
+            <source>Choose a picture for this folder</source>
+            <translation>Изаберите слику за ову фасциклу</translation>
+        </message>
+        <message>
+            <source>That file isn't a picture Files can show.</source>
+            <translation>Та датотека није слика коју Датотеке могу да прикажу.</translation>
+        </message>
+        <message>
+            <source>Choose an icon for this folder</source>
+            <translation>Изаберите икону за ову фасциклу</translation>
+        </message>
+        <message>
+            <source>The picture couldn't be copied into the folder.</source>
+            <translation>Слика није могла да се копира у фасциклу.</translation>
         </message>
     </context>
     <context>
@@ -1549,6 +2040,73 @@
             <source>Recent</source>
             <translation>Недавно</translation>
         </message>
+        <message>
+            <source>Tags</source>
+            <translation>Ознаке</translation>
+        </message>
+        <message>
+            <source>Rating</source>
+            <translation>Оцена</translation>
+        </message>
+        <message>
+            <source>Gallery</source>
+            <translation>Галерија</translation>
+        </message>
+        <message>
+            <source>Date taken</source>
+            <translation>Датум снимања</translation>
+        </message>
+        <message>
+            <source>Cloud drive</source>
+            <translation>Диск у облаку</translation>
+        </message>
+        <message>
+            <source>Portable device</source>
+            <translation>Преносни уређај</translation>
+        </message>
+        <message>
+            <source>Files stay online until you open them</source>
+            <translation>Датотеке остају на мрежи док их не отворите</translation>
+        </message>
+        <message>
+            <source>Disconnected, open it to connect</source>
+            <translation>Није повезано, отворите га да бисте се повезали</translation>
+        </message>
+        <message>
+            <source>Connected by USB</source>
+            <translation>Повезано преко USB-а</translation>
+        </message>
+        <message>
+            <source>Unrated</source>
+            <translation>Без оцене</translation>
+        </message>
+        <message>
+            <source>1 star</source>
+            <translation>1 звездица</translation>
+        </message>
+        <message numerus="yes">
+            <source>%Ln stars</source>
+            <translation>
+                <numerusform>%Ln звездица</numerusform>
+                <numerusform>%Ln звездице</numerusform>
+                <numerusform>%Ln звездица</numerusform>
+            </translation>
+        </message>
+        <message>
+            <source>Unspecified</source>
+            <translation>Није наведено</translation>
+        </message>
+        <message>
+            <source>Date unknown</source>
+            <translation>Датум непознат</translation>
+        </message>
+    </context>
+    <context>
+        <name>FolderTree</name>
+        <message>
+            <source>Desktop</source>
+            <translation>Радна површина</translation>
+        </message>
     </context>
     <context>
         <name>Format</name>
@@ -1790,6 +2348,59 @@
         </message>
     </context>
     <context>
+        <name>Gallery</name>
+        <message>
+            <source>Pictures</source>
+            <translation>Слике</translation>
+        </message>
+        <message>
+            <source>Add folder to Gallery</source>
+            <translation>Додај фасциклу у Галерију</translation>
+        </message>
+    </context>
+    <context>
+        <name>GalleryCollectionDialog</name>
+        <message>
+            <source>Gallery locations</source>
+            <translation>Локације Галерије</translation>
+        </message>
+        <message>
+            <source>Gallery shows the pictures and videos in these folders and every folder inside them.</source>
+            <translation>Галерија приказује слике и видео снимке у овим фасциклама и у свим фасциклама унутар њих.</translation>
+        </message>
+        <message>
+            <source>No folders yet.</source>
+            <translation>Још нема фасцикли.</translation>
+        </message>
+        <message>
+            <source>Remove</source>
+            <translation>Уклони</translation>
+        </message>
+        <message>
+            <source>Remove %1</source>
+            <translation>Уклони %1</translation>
+        </message>
+        <message>
+            <source>Add folder</source>
+            <translation>Додај фасциклу</translation>
+        </message>
+        <message>
+            <source>Done</source>
+            <translation>Готово</translation>
+        </message>
+    </context>
+    <context>
+        <name>GalleryView</name>
+        <message>
+            <source>%1, %2</source>
+            <translation>%1, %2</translation>
+        </message>
+        <message>
+            <source>Timeline</source>
+            <translation>Временска линија</translation>
+        </message>
+    </context>
+    <context>
         <name>GroupHeader</name>
         <message>
             <source>%1, %2</source>
@@ -2025,6 +2636,17 @@
         </message>
     </context>
     <context>
+        <name>Permissions</name>
+        <message>
+            <source>Everyone else</source>
+            <translation>Сви остали</translation>
+        </message>
+        <message>
+            <source>The permissions couldn't be changed. You may need an administrator's permission.</source>
+            <translation>Дозволе нису могле да се промене. Можда вам је потребна дозвола администратора.</translation>
+        </message>
+    </context>
+    <context>
         <name>PlacesModel</name>
         <message>
             <source>Home</source>
@@ -2065,6 +2687,56 @@
         <message>
             <source>Phone</source>
             <translation>Телефон</translation>
+        </message>
+        <message>
+            <source>Gallery</source>
+            <translation>Галерија</translation>
+        </message>
+    </context>
+    <context>
+        <name>PreviewArea</name>
+        <message>
+            <source>Loading preview…</source>
+            <translation>Учитавање прегледа…</translation>
+        </message>
+        <message>
+            <source>Pause</source>
+            <translation>Паузирај</translation>
+        </message>
+        <message>
+            <source>Play</source>
+            <translation>Пусти</translation>
+        </message>
+        <message>
+            <source>Position</source>
+            <translation>Позиција</translation>
+        </message>
+        <message>
+            <source>This cannot be played here.</source>
+            <translation>Ово не може да се пусти овде.</translation>
+        </message>
+        <message>
+            <source>Showing the first 200 KB. Open the file to read the rest.</source>
+            <translation>Приказује се првих 200 KB. Отворите датотеку да бисте прочитали остатак.</translation>
+        </message>
+        <message>
+            <source>No preview available.</source>
+            <translation>Преглед није доступан.</translation>
+        </message>
+        <message>
+            <source>Modified %1</source>
+            <translation>Измењено %1</translation>
+        </message>
+    </context>
+    <context>
+        <name>PreviewPane</name>
+        <message>
+            <source>Select a single file to preview.</source>
+            <translation>Изаберите једну датотеку за преглед.</translation>
+        </message>
+        <message>
+            <source>Select a file to preview.</source>
+            <translation>Изаберите датотеку за преглед.</translation>
         </message>
     </context>
     <context>
@@ -2212,18 +2884,6 @@
             <translation>Промени ко може</translation>
         </message>
         <message>
-            <source>On this computer</source>
-            <translation>На овом рачунару</translation>
-        </message>
-        <message>
-            <source>Other people who use this computer can open it</source>
-            <translation>Други људи који користе овај рачунар могу да је отворе</translation>
-        </message>
-        <message>
-            <source>Only %1, who owns it, can change this.</source>
-            <translation>Само %1, који је власник, може ово да промени.</translation>
-        </message>
-        <message>
             <source>On your network</source>
             <translation>На вашој мрежи</translation>
         </message>
@@ -2279,6 +2939,18 @@
             <source>OK</source>
             <translation>У реду</translation>
         </message>
+        <message>
+            <source>Digital Signatures</source>
+            <translation>Дигитални потписи</translation>
+        </message>
+        <message>
+            <source>Security</source>
+            <translation>Безбедност</translation>
+        </message>
+        <message>
+            <source>Customise</source>
+            <translation>Прилагођавање</translation>
+        </message>
     </context>
     <context>
         <name>QuickAccess</name>
@@ -2308,30 +2980,6 @@
         <message>
             <source>Open with…</source>
             <translation>Отвори помоћу…</translation>
-        </message>
-        <message>
-            <source>Pause</source>
-            <translation>Паузирај</translation>
-        </message>
-        <message>
-            <source>Play</source>
-            <translation>Пусти</translation>
-        </message>
-        <message>
-            <source>Position</source>
-            <translation>Позиција</translation>
-        </message>
-        <message>
-            <source>This cannot be played here.</source>
-            <translation>Ово не може да се пусти овде.</translation>
-        </message>
-        <message>
-            <source>Showing the first 200 KB. Open the file to read the rest.</source>
-            <translation>Приказује се првих 200 KB. Отворите датотеку да прочитате остало.</translation>
-        </message>
-        <message>
-            <source>Modified %1</source>
-            <translation>Измењено %1</translation>
         </message>
     </context>
     <context>
@@ -2611,6 +3259,117 @@
         </message>
     </context>
     <context>
+        <name>SecurityPage</name>
+        <message>
+            <source>Full control</source>
+            <translation>Потпуна контрола</translation>
+        </message>
+        <message>
+            <source>Modify</source>
+            <translation>Измена</translation>
+        </message>
+        <message>
+            <source>Read &amp; execute</source>
+            <translation>Читање и извршавање</translation>
+        </message>
+        <message>
+            <source>Read</source>
+            <translation>Читање</translation>
+        </message>
+        <message>
+            <source>Write</source>
+            <translation>Писање</translation>
+        </message>
+        <message>
+            <source>This drive doesn't keep Linux permissions, so everyone who can open the drive can open and change what is on it. Drives formatted as FAT32, exFAT or NTFS, and network folders, work this way.</source>
+            <translation>Овај диск не чува Linux дозволе, па свако ко може да отвори диск може да отвара и мења оно што је на њему. Тако раде дискови форматирани као FAT32, exFAT или NTFS и мрежне фасцикле.</translation>
+        </message>
+        <message>
+            <source>Permissions can only be shown for items stored on this computer.</source>
+            <translation>Дозволе могу да се прикажу само за ставке сачуване на овом рачунару.</translation>
+        </message>
+        <message>
+            <source>Object name</source>
+            <translation>Име објекта</translation>
+        </message>
+        <message>
+            <source>Owner</source>
+            <translation>Власник</translation>
+        </message>
+        <message>
+            <source>Change</source>
+            <translation>Промени</translation>
+        </message>
+        <message>
+            <source>No one else has an account on this computer</source>
+            <translation>Нико други нема налог на овом рачунару</translation>
+        </message>
+        <message>
+            <source>Group or user names</source>
+            <translation>Имена група или корисника</translation>
+        </message>
+        <message>
+            <source>%1, owner</source>
+            <translation>%1, власник</translation>
+        </message>
+        <message>
+            <source>%1, the item's group</source>
+            <translation>%1, група ставке</translation>
+        </message>
+        <message>
+            <source>Add…</source>
+            <translation>Додај…</translation>
+        </message>
+        <message>
+            <source>Everyone on this computer is already listed</source>
+            <translation>Сви на овом рачунару су већ на листи</translation>
+        </message>
+        <message>
+            <source>Remove</source>
+            <translation>Уклони</translation>
+        </message>
+        <message>
+            <source>Permissions for %1</source>
+            <translation>Дозволе за %1</translation>
+        </message>
+        <message>
+            <source>everyone else</source>
+            <translation>све остале</translation>
+        </message>
+        <message>
+            <source>Allow</source>
+            <translation>Дозволи</translation>
+        </message>
+        <message>
+            <source>Allow %1</source>
+            <translation>Дозволи: %1</translation>
+        </message>
+        <message>
+            <source>Administrators can always open and change it.</source>
+            <translation>Администратори увек могу да је отворе и промене.</translation>
+        </message>
+        <message>
+            <source>Only %1, who owns it, can change the permissions of the people and groups added to it.</source>
+            <translation>Само %1, који је власник, може да мења дозволе особа и група додатих на њу.</translation>
+        </message>
+        <message>
+            <source>To change permissions, select Edit.</source>
+            <translation>Да бисте променили дозволе, изаберите Уреди.</translation>
+        </message>
+        <message>
+            <source>Edit…</source>
+            <translation>Уреди…</translation>
+        </message>
+        <message>
+            <source>Your changes are kept when you select OK, after an administrator's password.</source>
+            <translation>Промене се чувају када изаберете У реду и унесете лозинку администратора.</translation>
+        </message>
+        <message>
+            <source>Your changes are kept when you select OK.</source>
+            <translation>Промене се чувају када изаберете У реду.</translation>
+        </message>
+    </context>
+    <context>
         <name>Sharer</name>
         <message>
             <source>That way of sharing is not available any more. Pick another from the Share menu.</source>
@@ -2674,6 +3433,80 @@
             <source>Sidebar width</source>
             <translation>Ширина бочне траке</translation>
         </message>
+        <message>
+            <source>Expanded</source>
+            <translation>Проширено</translation>
+        </message>
+        <message>
+            <source>Collapsed</source>
+            <translation>Скупљено</translation>
+        </message>
+    </context>
+    <context>
+        <name>SignaturesPage</name>
+        <message>
+            <source>Signature list</source>
+            <translation>Листа потписа</translation>
+        </message>
+        <message>
+            <source>Name of signer</source>
+            <translation>Име потписника</translation>
+        </message>
+        <message>
+            <source>Digest algorithm</source>
+            <translation>Алгоритам сажетка</translation>
+        </message>
+        <message>
+            <source>Timestamp</source>
+            <translation>Временска ознака</translation>
+        </message>
+        <message>
+            <source>Not available</source>
+            <translation>Није доступно</translation>
+        </message>
+        <message>
+            <source>This digital signature is OK.</source>
+            <translation>Овај дигитални потпис је у реду.</translation>
+        </message>
+        <message>
+            <source>This digital signature is not valid. The file may have been changed since it was signed, or the signer isn't one Wild OS trusts.</source>
+            <translation>Овај дигитални потпис није важећи. Датотека је можда промењена након потписивања или потписник није међу онима којима Wild OS верује.</translation>
+        </message>
+        <message>
+            <source>Signed by</source>
+            <translation>Потписао</translation>
+        </message>
+        <message>
+            <source>Issued by</source>
+            <translation>Издао</translation>
+        </message>
+        <message>
+            <source>Signing time</source>
+            <translation>Време потписивања</translation>
+        </message>
+        <message>
+            <source>Checked against the certificate authorities Wild OS trusts, without going online, so a certificate withdrawn since is not caught.</source>
+            <translation>Проверено према издаваоцима сертификата којима Wild OS верује, без повезивања са интернетом, па сертификат опозван у међувремену није откривен.</translation>
+        </message>
+    </context>
+    <context>
+        <name>Stars</name>
+        <message>
+            <source>Rating</source>
+            <translation>Оцена</translation>
+        </message>
+        <message>
+            <source>Multiple values</source>
+            <translation>Више вредности</translation>
+        </message>
+        <message>
+            <source>%1 of 5 stars</source>
+            <translation>%1 од 5 звездица</translation>
+        </message>
+        <message>
+            <source>Unrated</source>
+            <translation>Без оцене</translation>
+        </message>
     </context>
     <context>
         <name>StatusBar</name>
@@ -2712,6 +3545,99 @@
         <message>
             <source>Icons</source>
             <translation>Иконе</translation>
+        </message>
+        <message>
+            <source>Showing the first %L1 results. Add words or filters to narrow the search.</source>
+            <translation>Приказује се првих %L1 резултата. Додајте речи или филтере да бисте сузили претрагу.</translation>
+        </message>
+    </context>
+    <context>
+        <name>TagsField</name>
+        <message>
+            <source>Add a tag</source>
+            <translation>Додај ознаку</translation>
+        </message>
+        <message>
+            <source>Remove %1</source>
+            <translation>Уклони %1</translation>
+        </message>
+        <message>
+            <source>Tags</source>
+            <translation>Ознаке</translation>
+        </message>
+        <message>
+            <source>Suggested tags</source>
+            <translation>Предложене ознаке</translation>
+        </message>
+    </context>
+    <context>
+        <name>UserDetails</name>
+        <message>
+            <source>(Multiple values)</source>
+            <translation>(Више вредности)</translation>
+        </message>
+        <message>
+            <source>Title</source>
+            <translation>Наслов</translation>
+        </message>
+        <message>
+            <source>Add a title</source>
+            <translation>Додај наслов</translation>
+        </message>
+        <message>
+            <source>Rating</source>
+            <translation>Оцена</translation>
+        </message>
+        <message>
+            <source>Tags</source>
+            <translation>Ознаке</translation>
+        </message>
+        <message>
+            <source>Add a tag</source>
+            <translation>Додај ознаку</translation>
+        </message>
+        <message>
+            <source>Comments</source>
+            <translation>Коментари</translation>
+        </message>
+        <message>
+            <source>Add comments</source>
+            <translation>Додај коментаре</translation>
+        </message>
+        <message>
+            <source>Authors</source>
+            <translation>Аутори</translation>
+        </message>
+        <message>
+            <source>Add an author</source>
+            <translation>Додај аутора</translation>
+        </message>
+    </context>
+    <context>
+        <name>UserMeta</name>
+        <message>
+            <source>Tags, ratings and comments can only be kept on items stored on this computer.</source>
+            <translation>Ознаке, оцене и коментари могу да се чувају само за ставке сачуване на овом рачунару.</translation>
+        </message>
+        <message>
+            <source>This drive can't keep tags, ratings or comments. Drives formatted as FAT32 or exFAT, and network folders, have nowhere to store them.</source>
+            <translation>Овај диск не може да чува ознаке, оцене ни коментаре. Дискови форматирани као FAT32 или exFAT и мрежне фасцикле немају где да их сачувају.</translation>
+        </message>
+        <message>
+            <source>You can't change this item, so its tags and rating can't be changed either.</source>
+            <translation>Не можете да мењате ову ставку, па не могу да се промене ни њене ознаке и оцена.</translation>
+        </message>
+        <message>
+            <source>You can't change some of these items, so their tags and ratings can't be changed either.</source>
+            <translation>Не можете да мењате неке од ових ставки, па не могу да се промене ни њихове ознаке и оцене.</translation>
+        </message>
+        <message>
+            <source>That is too long to keep with the file. Try something shorter.</source>
+            <translation>То је предугачко да би се чувало уз датотеку. Покушајте нешто краће.</translation>
+        </message>
+        <message>
+            <source>The details couldn't be saved.</source>
+            <translation>Детаљи нису могли да се сачувају.</translation>
         </message>
     </context>
     <context>

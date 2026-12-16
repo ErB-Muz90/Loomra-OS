@@ -37,6 +37,135 @@
         </message>
     </context>
     <context>
+        <name>CloudBadge</name>
+        <message>
+            <source>Available when online</source>
+            <translation>Налично, когато сте онлайн</translation>
+        </message>
+        <message>
+            <source>Available on this device</source>
+            <translation>Налично на това устройство</translation>
+        </message>
+        <message>
+            <source>Always available on this device</source>
+            <translation>Винаги налично на това устройство</translation>
+        </message>
+        <message>
+            <source>Sync pending</source>
+            <translation>Синхронизирането е в изчакване</translation>
+        </message>
+    </context>
+    <context>
+        <name>CloudDriveDialog</name>
+        <message>
+            <source>Add a cloud drive</source>
+            <translation>Добавяне на устройство в облака</translation>
+        </message>
+        <message>
+            <source>Your files show in a folder in Home and stay online until you open them.</source>
+            <translation>Вашите файлове се показват в папка в Лична папка и остават онлайн, докато не ги отворите.</translation>
+        </message>
+        <message>
+            <source>Sign in and allow access in your browser, then come back here.</source>
+            <translation>Влезте и разрешете достъпа в браузъра, след което се върнете тук.</translation>
+        </message>
+        <message>
+            <source>Connecting your drive…</source>
+            <translation>Свързване на устройството…</translation>
+        </message>
+        <message>
+            <source>A Microsoft account, personal or from work or school</source>
+            <translation>Акаунт в Microsoft, личен или служебен или учебен</translation>
+        </message>
+        <message>
+            <source>A Google account</source>
+            <translation>Акаунт в Google</translation>
+        </message>
+        <message>
+            <source>A Dropbox account</source>
+            <translation>Акаунт в Dropbox</translation>
+        </message>
+        <message>
+            <source>Waiting for you to sign in…</source>
+            <translation>Изчакване да влезете…</translation>
+        </message>
+        <message>
+            <source>Opening %1…</source>
+            <translation>Отваряне на %1…</translation>
+        </message>
+        <message>
+            <source>If your browser didn't open, open this page in it: %1</source>
+            <translation>Ако браузърът не се е отворил, отворете в него тази страница: %1</translation>
+        </message>
+        <message>
+            <source>Cloud drives need rclone, which is not installed on this PC.</source>
+            <translation>Устройствата в облака изискват rclone, който не е инсталиран на този компютър.</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Отказ</translation>
+        </message>
+        <message>
+            <source>Sign in</source>
+            <translation>Влизане</translation>
+        </message>
+        <message>
+            <source>Open sign-in page</source>
+            <translation>Отваряне на страницата за влизане</translation>
+        </message>
+    </context>
+    <context>
+        <name>CloudDrives</name>
+        <message>
+            <source>Cloud drives can't be used on this PC right now. Restart it and try again.</source>
+            <translation>В момента устройствата в облака не могат да се използват на този компютър. Рестартирайте го и опитайте отново.</translation>
+        </message>
+        <message>
+            <source>Cloud drives need rclone, which is not installed on this PC.</source>
+            <translation>Устройствата в облака изискват rclone, който не е инсталиран на този компютър.</translation>
+        </message>
+        <message>
+            <source>You weren't signed in. Try again, and finish signing in in your browser.</source>
+            <translation>Не влязохте. Опитайте отново и завършете влизането в браузъра.</translation>
+        </message>
+        <message>
+            <source>You're signed in, but the drive couldn't connect. Check that you're online, then open it from the sidebar.</source>
+            <translation>Влязохте, но устройството не успя да се свърже. Проверете дали сте онлайн, след което го отворете от страничната лента.</translation>
+        </message>
+        <message>
+            <source>There's no free folder for this drive in your Home folder.</source>
+            <translation>Във вашата Лична папка няма свободна папка за това устройство.</translation>
+        </message>
+        <message>
+            <source>The cloud drive couldn't be added. Try again in a moment.</source>
+            <translation>Устройството в облака не можа да бъде добавено. Опитайте отново след малко.</translation>
+        </message>
+        <message>
+            <source>%1 can't connect because its folder in Home isn't empty. Move what is in it somewhere else, then try again.</source>
+            <translation>%1 не може да се свърже, защото папката му в Лична папка не е празна. Преместете съдържанието ѝ другаде и опитайте отново.</translation>
+        </message>
+        <message>
+            <source>%1 couldn't connect. Check that you're online and try again.</source>
+            <translation>%1 не успя да се свърже. Проверете дали сте онлайн и опитайте отново.</translation>
+        </message>
+        <message>
+            <source>%1 is still in use. Close any files or apps using it, then try again.</source>
+            <translation>%1 все още се използва. Затворете файловете и приложенията, които го използват, и опитайте отново.</translation>
+        </message>
+        <message>
+            <source>Some files in %1 haven't finished uploading. Connect it and wait for them, then remove it.</source>
+            <translation>Някои файлове в %1 още не са качени. Свържете го, изчакайте ги и след това го премахнете.</translation>
+        </message>
+        <message>
+            <source>%1 couldn't be removed. Try again in a moment.</source>
+            <translation>%1 не можа да бъде премахнато. Опитайте отново след малко.</translation>
+        </message>
+        <message>
+            <source>Some files are still uploading, so they stay on this PC until they're done.</source>
+            <translation>Някои файлове все още се качват, затова остават на този компютър, докато качването не приключи.</translation>
+        </message>
+    </context>
+    <context>
         <name>CommandBar</name>
         <message>
             <source>New</source>
@@ -102,6 +231,18 @@
             <source>Rewind</source>
             <translation>Връщане назад</translation>
         </message>
+        <message>
+            <source>Collection</source>
+            <translation>Колекция</translation>
+        </message>
+        <message>
+            <source>Search options</source>
+            <translation>Опции за търсене</translation>
+        </message>
+        <message>
+            <source>Close search</source>
+            <translation>Затваряне на търсенето</translation>
+        </message>
     </context>
     <context>
         <name>ComputerView</name>
@@ -140,6 +281,89 @@
         <message>
             <source>Eject %1</source>
             <translation>Изваждане на %1</translation>
+        </message>
+    </context>
+    <context>
+        <name>CustomizePage</name>
+        <message>
+            <source>General items</source>
+            <translation>Общи елементи</translation>
+        </message>
+        <message>
+            <source>Documents</source>
+            <translation>Документи</translation>
+        </message>
+        <message>
+            <source>Pictures</source>
+            <translation>Картини</translation>
+        </message>
+        <message>
+            <source>Music</source>
+            <translation>Музика</translation>
+        </message>
+        <message>
+            <source>Videos</source>
+            <translation>Видеоклипове</translation>
+        </message>
+        <message>
+            <source>What kind of folder do you want?</source>
+            <translation>Какъв тип папка искате?</translation>
+        </message>
+        <message>
+            <source>Optimise this folder for</source>
+            <translation>Оптимизиране на тази папка за</translation>
+        </message>
+        <message>
+            <source>Also apply this template to all subfolders</source>
+            <translation>Прилагане на този шаблон и към всички подпапки</translation>
+        </message>
+        <message>
+            <source>Opens with the view chosen for photo and video folders, large icons unless another was applied to all of them.</source>
+            <translation>Отваря се с изгледа, избран за папки със снимки и видеоклипове, тоест с големи икони, освен ако не сте приложили друг към всички тях.</translation>
+        </message>
+        <message>
+            <source>Opens with the view chosen for everyday folders, medium icons unless another was applied to all of them.</source>
+            <translation>Отваря се с изгледа, избран за обикновени папки, тоест със средни икони, освен ако не сте приложили друг към всички тях.</translation>
+        </message>
+        <message>
+            <source>Folder pictures</source>
+            <translation>Картини на папки</translation>
+        </message>
+        <message>
+            <source>Choose a picture to show on this folder's icon in large icon views.</source>
+            <translation>Изберете картина, която да се показва върху иконата на тази папка в изгледите с големи икони.</translation>
+        </message>
+        <message>
+            <source>Choose file…</source>
+            <translation>Избор на файл…</translation>
+        </message>
+        <message>
+            <source>Restore default</source>
+            <translation>Възстановяване на стандартната</translation>
+        </message>
+        <message>
+            <source>Folder icons</source>
+            <translation>Икони на папки</translation>
+        </message>
+        <message>
+            <source>Change the icon the folder shows in every view. Other apps that follow KDE's folder settings show it too.</source>
+            <translation>Променете иконата, която папката показва във всички изгледи. Показват я и други приложения, които следват настройките за папки на KDE.</translation>
+        </message>
+        <message>
+            <source>Change icon…</source>
+            <translation>Промяна на иконата…</translation>
+        </message>
+        <message>
+            <source>Restore defaults</source>
+            <translation>Възстановяване на стандартните</translation>
+        </message>
+        <message>
+            <source>Icons</source>
+            <translation>Икони</translation>
+        </message>
+        <message>
+            <source>Browse…</source>
+            <translation>Преглед…</translation>
         </message>
     </context>
     <context>
@@ -341,6 +565,14 @@
             <source>%1 could not be disconnected. Try again in a moment.</source>
             <translation>%1 не може да бъде прекъснато. Опитайте отново след малко.</translation>
         </message>
+        <message>
+            <source>Cloud</source>
+            <translation>Облак</translation>
+        </message>
+        <message>
+            <source>Portable device</source>
+            <translation>Преносимо устройство</translation>
+        </message>
     </context>
     <context>
         <name>EmptyState</name>
@@ -375,6 +607,10 @@
         <message>
             <source>Continue</source>
             <translation>Продължаване</translation>
+        </message>
+        <message>
+            <source>No pictures or videos here yet. Add folders with Collection &gt; Manage collection.</source>
+            <translation>Тук все още няма картини или видеоклипове. Добавете папки чрез Колекция &gt; Управление на колекцията.</translation>
         </message>
     </context>
     <context>
@@ -841,6 +1077,10 @@
                 <numerusform>%n връзки към папки не можаха да отидат там, защото това място не може да съдържа връзки. Те са още там, където бяха.</numerusform>
             </translation>
         </message>
+        <message>
+            <source>You cannot save in this folder, so the compressed file has nowhere to go. Copy the items somewhere of yours first.</source>
+            <translation>Не можете да записвате в тази папка, затова компресираният файл няма къде да отиде. Първо копирайте елементите в някоя от своите папки.</translation>
+        </message>
     </context>
     <context>
         <name>FilesView</name>
@@ -1073,14 +1313,6 @@
             <translation>Извличане тук</translation>
         </message>
         <message>
-            <source>Compress to ZIP file</source>
-            <translation>Компресиране в ZIP файл</translation>
-        </message>
-        <message>
-            <source>Compress…</source>
-            <translation>Компресиране…</translation>
-        </message>
-        <message>
             <source>Remove personal details</source>
             <translation>Премахване на лични данни</translation>
         </message>
@@ -1281,10 +1513,6 @@
             <translation>Да се изчисти ли историята на Файлове?</translation>
         </message>
         <message>
-            <source>Home will forget the files you opened recently and the folders you open most. Start's recommended files are cleared too. Your files and favourites stay as they are.</source>
-            <translation>Лична папка ще забрави файловете, които сте отваряли наскоро, и папките, които отваряте най-често. Препоръчаните файлове в Старт също се изчистват. Вашите файлове и любими остават каквито са.</translation>
-        </message>
-        <message>
             <source>Clear</source>
             <translation>Изчистване</translation>
         </message>
@@ -1295,6 +1523,269 @@
         <message>
             <source>Move down</source>
             <translation>Надолу</translation>
+        </message>
+        <message>
+            <source>Compact view</source>
+            <translation>Компактен изглед</translation>
+        </message>
+        <message>
+            <source>Navigation pane</source>
+            <translation>Област за навигация</translation>
+        </message>
+        <message>
+            <source>Preview pane</source>
+            <translation>Област за визуализация</translation>
+        </message>
+        <message>
+            <source>Status bar</source>
+            <translation>Лента на състоянието</translation>
+        </message>
+        <message>
+            <source>Expand to open folder</source>
+            <translation>Разгъване до отворената папка</translation>
+        </message>
+        <message>
+            <source>Show all folders</source>
+            <translation>Показване на всички папки</translation>
+        </message>
+        <message>
+            <source>Rating</source>
+            <translation>Оценка</translation>
+        </message>
+        <message>
+            <source>Tags</source>
+            <translation>Етикети</translation>
+        </message>
+        <message>
+            <source>Add a cloud drive…</source>
+            <translation>Добавяне на устройство в облака…</translation>
+        </message>
+        <message>
+            <source>Calendar</source>
+            <translation>Календар</translation>
+        </message>
+        <message>
+            <source>Contact</source>
+            <translation>Контакт</translation>
+        </message>
+        <message>
+            <source>Document</source>
+            <translation>Документ</translation>
+        </message>
+        <message>
+            <source>Email</source>
+            <translation>Имейл</translation>
+        </message>
+        <message>
+            <source>Link</source>
+            <translation>Връзка</translation>
+        </message>
+        <message>
+            <source>Music</source>
+            <translation>Музика</translation>
+        </message>
+        <message>
+            <source>Picture</source>
+            <translation>Картина</translation>
+        </message>
+        <message>
+            <source>Playlist</source>
+            <translation>Списък за изпълнение</translation>
+        </message>
+        <message>
+            <source>Program</source>
+            <translation>Програма</translation>
+        </message>
+        <message>
+            <source>Video</source>
+            <translation>Видеоклип</translation>
+        </message>
+        <message>
+            <source>Today</source>
+            <translation>Днес</translation>
+        </message>
+        <message>
+            <source>Yesterday</source>
+            <translation>Вчера</translation>
+        </message>
+        <message>
+            <source>This week</source>
+            <translation>Тази седмица</translation>
+        </message>
+        <message>
+            <source>Last week</source>
+            <translation>Миналата седмица</translation>
+        </message>
+        <message>
+            <source>This month</source>
+            <translation>Този месец</translation>
+        </message>
+        <message>
+            <source>Last month</source>
+            <translation>Миналия месец</translation>
+        </message>
+        <message>
+            <source>This year</source>
+            <translation>Тази година</translation>
+        </message>
+        <message>
+            <source>Last year</source>
+            <translation>Миналата година</translation>
+        </message>
+        <message>
+            <source>Empty (0 KB)</source>
+            <translation>Празен (0 KB)</translation>
+        </message>
+        <message>
+            <source>Tiny (0 to 16 KB)</source>
+            <translation>Миниатюрен (от 0 до 16 KB)</translation>
+        </message>
+        <message>
+            <source>Small (16 KB to 1 MB)</source>
+            <translation>Малък (от 16 KB до 1 MB)</translation>
+        </message>
+        <message>
+            <source>Medium (1 to 128 MB)</source>
+            <translation>Среден (от 1 до 128 MB)</translation>
+        </message>
+        <message>
+            <source>Large (128 MB to 1 GB)</source>
+            <translation>Голям (от 128 MB до 1 GB)</translation>
+        </message>
+        <message>
+            <source>Huge (1 to 4 GB)</source>
+            <translation>Огромен (от 1 до 4 GB)</translation>
+        </message>
+        <message>
+            <source>Gigantic (over 4 GB)</source>
+            <translation>Гигантски (над 4 GB)</translation>
+        </message>
+        <message>
+            <source>Folder path</source>
+            <translation>Път до папката</translation>
+        </message>
+        <message>
+            <source>Clear search history</source>
+            <translation>Изчистване на хронологията на търсенията</translation>
+        </message>
+        <message>
+            <source>Kind</source>
+            <translation>Вид</translation>
+        </message>
+        <message>
+            <source>Other properties</source>
+            <translation>Други свойства</translation>
+        </message>
+        <message>
+            <source>Recent searches</source>
+            <translation>Скорошни търсения</translation>
+        </message>
+        <message>
+            <source>Advanced options</source>
+            <translation>Разширени опции</translation>
+        </message>
+        <message>
+            <source>File contents</source>
+            <translation>Съдържание на файловете</translation>
+        </message>
+        <message>
+            <source>Change indexed locations</source>
+            <translation>Промяна на индексираните местоположения</translation>
+        </message>
+        <message>
+            <source>Connect</source>
+            <translation>Свързване</translation>
+        </message>
+        <message>
+            <source>Remove</source>
+            <translation>Премахване</translation>
+        </message>
+        <message>
+            <source>Move tab to new window</source>
+            <translation>Преместване на раздела в нов прозорец</translation>
+        </message>
+        <message>
+            <source>Always keep on this device</source>
+            <translation>Винаги да се пази на това устройство</translation>
+        </message>
+        <message>
+            <source>Free up space</source>
+            <translation>Освобождаване на място</translation>
+        </message>
+        <message>
+            <source>ZIP File</source>
+            <translation>ZIP файл</translation>
+        </message>
+        <message>
+            <source>7z File</source>
+            <translation>7z файл</translation>
+        </message>
+        <message>
+            <source>TAR File</source>
+            <translation>TAR файл</translation>
+        </message>
+        <message>
+            <source>Additional options</source>
+            <translation>Допълнителни опции</translation>
+        </message>
+        <message>
+            <source>Compress to</source>
+            <translation>Компресиране в</translation>
+        </message>
+        <message>
+            <source>Manage collection</source>
+            <translation>Управление на колекцията</translation>
+        </message>
+        <message>
+            <source>Collapse</source>
+            <translation>Свиване</translation>
+        </message>
+        <message>
+            <source>Expand</source>
+            <translation>Разгъване</translation>
+        </message>
+        <message>
+            <source>All collections</source>
+            <translation>Всички колекции</translation>
+        </message>
+        <message>
+            <source>Pane width</source>
+            <translation>Ширина на областта</translation>
+        </message>
+        <message>
+            <source>Home will forget the files you opened recently and the folders you open most. Start's recommended files and recent searches are cleared too. Your files and favourites stay as they are.</source>
+            <translation>Лична папка ще забрави файловете, отваряни наскоро, и най-често отваряните папки. Изчистват се и препоръчаните файлове в менюто „Старт“ и скорошните търсения. Вашите файлове и любими остават непроменени.</translation>
+        </message>
+        <message>
+            <source>Remove this cloud drive?</source>
+            <translation>Да се премахне ли това устройство в облака?</translation>
+        </message>
+        <message>
+            <source>Files will sign out of it and forget the copies kept on this PC. Everything stays in the cloud, and you can add the drive again at any time.</source>
+            <translation>Файлове ще излезе от него и ще забрави копията, пазени на този компютър. Всичко остава в облака и можете да добавите устройството отново по всяко време.</translation>
+        </message>
+    </context>
+    <context>
+        <name>FolderLook</name>
+        <message>
+            <source>Pictures (%1)</source>
+            <translation>Картини (%1)</translation>
+        </message>
+        <message>
+            <source>Choose a picture for this folder</source>
+            <translation>Изберете картина за тази папка</translation>
+        </message>
+        <message>
+            <source>That file isn't a picture Files can show.</source>
+            <translation>Този файл не е картина, която Файлове може да покаже.</translation>
+        </message>
+        <message>
+            <source>Choose an icon for this folder</source>
+            <translation>Изберете икона за тази папка</translation>
+        </message>
+        <message>
+            <source>The picture couldn't be copied into the folder.</source>
+            <translation>Картината не можа да бъде копирана в папката.</translation>
         </message>
     </context>
     <context>
@@ -1547,6 +2038,72 @@
             <source>Recent</source>
             <translation>Скорошни</translation>
         </message>
+        <message>
+            <source>Tags</source>
+            <translation>Етикети</translation>
+        </message>
+        <message>
+            <source>Rating</source>
+            <translation>Оценка</translation>
+        </message>
+        <message>
+            <source>Gallery</source>
+            <translation>Галерия</translation>
+        </message>
+        <message>
+            <source>Date taken</source>
+            <translation>Дата на заснемане</translation>
+        </message>
+        <message>
+            <source>Cloud drive</source>
+            <translation>Устройство в облака</translation>
+        </message>
+        <message>
+            <source>Portable device</source>
+            <translation>Преносимо устройство</translation>
+        </message>
+        <message>
+            <source>Files stay online until you open them</source>
+            <translation>Файловете остават онлайн, докато не ги отворите</translation>
+        </message>
+        <message>
+            <source>Disconnected, open it to connect</source>
+            <translation>Няма връзка, отворете го, за да се свърже</translation>
+        </message>
+        <message>
+            <source>Connected by USB</source>
+            <translation>Свързано чрез USB</translation>
+        </message>
+        <message>
+            <source>Unrated</source>
+            <translation>Без оценка</translation>
+        </message>
+        <message>
+            <source>1 star</source>
+            <translation>1 звезда</translation>
+        </message>
+        <message numerus="yes">
+            <source>%Ln stars</source>
+            <translation>
+                <numerusform>%Ln звезда</numerusform>
+                <numerusform>%Ln звезди</numerusform>
+            </translation>
+        </message>
+        <message>
+            <source>Unspecified</source>
+            <translation>Неуточнено</translation>
+        </message>
+        <message>
+            <source>Date unknown</source>
+            <translation>Неизвестна дата</translation>
+        </message>
+    </context>
+    <context>
+        <name>FolderTree</name>
+        <message>
+            <source>Desktop</source>
+            <translation>Работен плот</translation>
+        </message>
     </context>
     <context>
         <name>Format</name>
@@ -1788,6 +2345,59 @@
         </message>
     </context>
     <context>
+        <name>Gallery</name>
+        <message>
+            <source>Pictures</source>
+            <translation>Картини</translation>
+        </message>
+        <message>
+            <source>Add folder to Gallery</source>
+            <translation>Добавяне на папка към Галерия</translation>
+        </message>
+    </context>
+    <context>
+        <name>GalleryCollectionDialog</name>
+        <message>
+            <source>Gallery locations</source>
+            <translation>Местоположения в Галерия</translation>
+        </message>
+        <message>
+            <source>Gallery shows the pictures and videos in these folders and every folder inside them.</source>
+            <translation>Галерия показва картините и видеоклиповете в тези папки и във всички папки в тях.</translation>
+        </message>
+        <message>
+            <source>No folders yet.</source>
+            <translation>Все още няма папки.</translation>
+        </message>
+        <message>
+            <source>Remove</source>
+            <translation>Премахване</translation>
+        </message>
+        <message>
+            <source>Remove %1</source>
+            <translation>Премахване на %1</translation>
+        </message>
+        <message>
+            <source>Add folder</source>
+            <translation>Добавяне на папка</translation>
+        </message>
+        <message>
+            <source>Done</source>
+            <translation>Готово</translation>
+        </message>
+    </context>
+    <context>
+        <name>GalleryView</name>
+        <message>
+            <source>%1, %2</source>
+            <translation>%1, %2</translation>
+        </message>
+        <message>
+            <source>Timeline</source>
+            <translation>Времева линия</translation>
+        </message>
+    </context>
+    <context>
         <name>GroupHeader</name>
         <message>
             <source>%1, %2</source>
@@ -2020,6 +2630,17 @@
         </message>
     </context>
     <context>
+        <name>Permissions</name>
+        <message>
+            <source>Everyone else</source>
+            <translation>Всички останали</translation>
+        </message>
+        <message>
+            <source>The permissions couldn't be changed. You may need an administrator's permission.</source>
+            <translation>Разрешенията не можаха да бъдат променени. Може да ви трябва разрешение от администратор.</translation>
+        </message>
+    </context>
+    <context>
         <name>PlacesModel</name>
         <message>
             <source>Home</source>
@@ -2060,6 +2681,56 @@
         <message>
             <source>Phone</source>
             <translation>Телефон</translation>
+        </message>
+        <message>
+            <source>Gallery</source>
+            <translation>Галерия</translation>
+        </message>
+    </context>
+    <context>
+        <name>PreviewArea</name>
+        <message>
+            <source>Loading preview…</source>
+            <translation>Зареждане на визуализацията…</translation>
+        </message>
+        <message>
+            <source>Pause</source>
+            <translation>Пауза</translation>
+        </message>
+        <message>
+            <source>Play</source>
+            <translation>Възпроизвеждане</translation>
+        </message>
+        <message>
+            <source>Position</source>
+            <translation>Позиция</translation>
+        </message>
+        <message>
+            <source>This cannot be played here.</source>
+            <translation>Това не може да се възпроизведе тук.</translation>
+        </message>
+        <message>
+            <source>Showing the first 200 KB. Open the file to read the rest.</source>
+            <translation>Показани са първите 200 KB. Отворете файла, за да прочетете останалото.</translation>
+        </message>
+        <message>
+            <source>No preview available.</source>
+            <translation>Няма налична визуализация.</translation>
+        </message>
+        <message>
+            <source>Modified %1</source>
+            <translation>Променено %1</translation>
+        </message>
+    </context>
+    <context>
+        <name>PreviewPane</name>
+        <message>
+            <source>Select a single file to preview.</source>
+            <translation>Изберете един файл за визуализация.</translation>
+        </message>
+        <message>
+            <source>Select a file to preview.</source>
+            <translation>Изберете файл за визуализация.</translation>
         </message>
     </context>
     <context>
@@ -2207,18 +2878,6 @@
             <translation>Промяна на това кой може</translation>
         </message>
         <message>
-            <source>On this computer</source>
-            <translation>На този компютър</translation>
-        </message>
-        <message>
-            <source>Other people who use this computer can open it</source>
-            <translation>Другите хора, които ползват този компютър, могат да го отварят</translation>
-        </message>
-        <message>
-            <source>Only %1, who owns it, can change this.</source>
-            <translation>Само %1, който го притежава, може да промени това.</translation>
-        </message>
-        <message>
             <source>On your network</source>
             <translation>във вашата мрежа</translation>
         </message>
@@ -2274,6 +2933,18 @@
             <source>OK</source>
             <translation>OK</translation>
         </message>
+        <message>
+            <source>Digital Signatures</source>
+            <translation>Цифрови подписи</translation>
+        </message>
+        <message>
+            <source>Security</source>
+            <translation>Защита</translation>
+        </message>
+        <message>
+            <source>Customise</source>
+            <translation>Персонализиране</translation>
+        </message>
     </context>
     <context>
         <name>QuickAccess</name>
@@ -2303,30 +2974,6 @@
         <message>
             <source>Open with…</source>
             <translation>Отваряне с…</translation>
-        </message>
-        <message>
-            <source>Pause</source>
-            <translation>Пауза</translation>
-        </message>
-        <message>
-            <source>Play</source>
-            <translation>Възпроизвеждане</translation>
-        </message>
-        <message>
-            <source>Position</source>
-            <translation>Позиция</translation>
-        </message>
-        <message>
-            <source>This cannot be played here.</source>
-            <translation>Това не може да се възпроизведе тук.</translation>
-        </message>
-        <message>
-            <source>Showing the first 200 KB. Open the file to read the rest.</source>
-            <translation>Показват се първите 200 KB. Отворете файла, за да прочетете останалото.</translation>
-        </message>
-        <message>
-            <source>Modified %1</source>
-            <translation>Променен %1</translation>
         </message>
     </context>
     <context>
@@ -2600,6 +3247,117 @@
         </message>
     </context>
     <context>
+        <name>SecurityPage</name>
+        <message>
+            <source>Full control</source>
+            <translation>Пълен контрол</translation>
+        </message>
+        <message>
+            <source>Modify</source>
+            <translation>Промяна</translation>
+        </message>
+        <message>
+            <source>Read &amp; execute</source>
+            <translation>Четене и изпълнение</translation>
+        </message>
+        <message>
+            <source>Read</source>
+            <translation>Четене</translation>
+        </message>
+        <message>
+            <source>Write</source>
+            <translation>Запис</translation>
+        </message>
+        <message>
+            <source>This drive doesn't keep Linux permissions, so everyone who can open the drive can open and change what is on it. Drives formatted as FAT32, exFAT or NTFS, and network folders, work this way.</source>
+            <translation>Това устройство не пази разрешенията на Linux, затова всеки, който може да го отвори, може да отваря и променя съдържанието му. Така работят устройствата, форматирани като FAT32, exFAT или NTFS, и мрежовите папки.</translation>
+        </message>
+        <message>
+            <source>Permissions can only be shown for items stored on this computer.</source>
+            <translation>Разрешенията могат да се показват само за елементи, съхранени на този компютър.</translation>
+        </message>
+        <message>
+            <source>Object name</source>
+            <translation>Име на обект</translation>
+        </message>
+        <message>
+            <source>Owner</source>
+            <translation>Собственик</translation>
+        </message>
+        <message>
+            <source>Change</source>
+            <translation>Промяна</translation>
+        </message>
+        <message>
+            <source>No one else has an account on this computer</source>
+            <translation>Никой друг няма акаунт на този компютър</translation>
+        </message>
+        <message>
+            <source>Group or user names</source>
+            <translation>Имена на групи или потребители</translation>
+        </message>
+        <message>
+            <source>%1, owner</source>
+            <translation>%1, собственик</translation>
+        </message>
+        <message>
+            <source>%1, the item's group</source>
+            <translation>%1, групата на елемента</translation>
+        </message>
+        <message>
+            <source>Add…</source>
+            <translation>Добавяне…</translation>
+        </message>
+        <message>
+            <source>Everyone on this computer is already listed</source>
+            <translation>Всички на този компютър вече са в списъка</translation>
+        </message>
+        <message>
+            <source>Remove</source>
+            <translation>Премахване</translation>
+        </message>
+        <message>
+            <source>Permissions for %1</source>
+            <translation>Разрешения за %1</translation>
+        </message>
+        <message>
+            <source>everyone else</source>
+            <translation>всички останали</translation>
+        </message>
+        <message>
+            <source>Allow</source>
+            <translation>Разрешаване</translation>
+        </message>
+        <message>
+            <source>Allow %1</source>
+            <translation>Разрешаване: %1</translation>
+        </message>
+        <message>
+            <source>Administrators can always open and change it.</source>
+            <translation>Администраторите винаги могат да го отварят и променят.</translation>
+        </message>
+        <message>
+            <source>Only %1, who owns it, can change the permissions of the people and groups added to it.</source>
+            <translation>Само %1, който е собственик, може да променя разрешенията на хората и групите, добавени към него.</translation>
+        </message>
+        <message>
+            <source>To change permissions, select Edit.</source>
+            <translation>За да промените разрешенията, изберете „Редактиране“.</translation>
+        </message>
+        <message>
+            <source>Edit…</source>
+            <translation>Редактиране…</translation>
+        </message>
+        <message>
+            <source>Your changes are kept when you select OK, after an administrator's password.</source>
+            <translation>Промените се запазват, когато изберете OK и въведете паролата на администратор.</translation>
+        </message>
+        <message>
+            <source>Your changes are kept when you select OK.</source>
+            <translation>Промените се запазват, когато изберете OK.</translation>
+        </message>
+    </context>
+    <context>
         <name>Sharer</name>
         <message>
             <source>That way of sharing is not available any more. Pick another from the Share menu.</source>
@@ -2663,6 +3421,80 @@
             <source>Sidebar width</source>
             <translation>Ширина на страничната лента</translation>
         </message>
+        <message>
+            <source>Expanded</source>
+            <translation>Разгънато</translation>
+        </message>
+        <message>
+            <source>Collapsed</source>
+            <translation>Свито</translation>
+        </message>
+    </context>
+    <context>
+        <name>SignaturesPage</name>
+        <message>
+            <source>Signature list</source>
+            <translation>Списък с подписи</translation>
+        </message>
+        <message>
+            <source>Name of signer</source>
+            <translation>Име на подписващия</translation>
+        </message>
+        <message>
+            <source>Digest algorithm</source>
+            <translation>Алгоритъм за извлечение</translation>
+        </message>
+        <message>
+            <source>Timestamp</source>
+            <translation>Клеймо за време</translation>
+        </message>
+        <message>
+            <source>Not available</source>
+            <translation>Не е налично</translation>
+        </message>
+        <message>
+            <source>This digital signature is OK.</source>
+            <translation>Този цифров подпис е валиден.</translation>
+        </message>
+        <message>
+            <source>This digital signature is not valid. The file may have been changed since it was signed, or the signer isn't one Wild OS trusts.</source>
+            <translation>Този цифров подпис не е валиден. Възможно е файлът да е променен след подписването или подписващият да не е от тези, на които Wild OS има доверие.</translation>
+        </message>
+        <message>
+            <source>Signed by</source>
+            <translation>Подписано от</translation>
+        </message>
+        <message>
+            <source>Issued by</source>
+            <translation>Издадено от</translation>
+        </message>
+        <message>
+            <source>Signing time</source>
+            <translation>Час на подписване</translation>
+        </message>
+        <message>
+            <source>Checked against the certificate authorities Wild OS trusts, without going online, so a certificate withdrawn since is not caught.</source>
+            <translation>Проверено спрямо сертифициращите органи, на които Wild OS има доверие, без връзка с интернет, затова сертификат, отменен междувременно, не се открива.</translation>
+        </message>
+    </context>
+    <context>
+        <name>Stars</name>
+        <message>
+            <source>Rating</source>
+            <translation>Оценка</translation>
+        </message>
+        <message>
+            <source>Multiple values</source>
+            <translation>Няколко стойности</translation>
+        </message>
+        <message>
+            <source>%1 of 5 stars</source>
+            <translation>%1 от 5 звезди</translation>
+        </message>
+        <message>
+            <source>Unrated</source>
+            <translation>Без оценка</translation>
+        </message>
     </context>
     <context>
         <name>StatusBar</name>
@@ -2699,6 +3531,99 @@
         <message>
             <source>Icons</source>
             <translation>Икони</translation>
+        </message>
+        <message>
+            <source>Showing the first %L1 results. Add words or filters to narrow the search.</source>
+            <translation>Показани са първите %L1 резултата. Добавете думи или филтри, за да стесните търсенето.</translation>
+        </message>
+    </context>
+    <context>
+        <name>TagsField</name>
+        <message>
+            <source>Add a tag</source>
+            <translation>Добавяне на етикет</translation>
+        </message>
+        <message>
+            <source>Remove %1</source>
+            <translation>Премахване на %1</translation>
+        </message>
+        <message>
+            <source>Tags</source>
+            <translation>Етикети</translation>
+        </message>
+        <message>
+            <source>Suggested tags</source>
+            <translation>Предложени етикети</translation>
+        </message>
+    </context>
+    <context>
+        <name>UserDetails</name>
+        <message>
+            <source>(Multiple values)</source>
+            <translation>(Няколко стойности)</translation>
+        </message>
+        <message>
+            <source>Title</source>
+            <translation>Заглавие</translation>
+        </message>
+        <message>
+            <source>Add a title</source>
+            <translation>Добавяне на заглавие</translation>
+        </message>
+        <message>
+            <source>Rating</source>
+            <translation>Оценка</translation>
+        </message>
+        <message>
+            <source>Tags</source>
+            <translation>Етикети</translation>
+        </message>
+        <message>
+            <source>Add a tag</source>
+            <translation>Добавяне на етикет</translation>
+        </message>
+        <message>
+            <source>Comments</source>
+            <translation>Коментари</translation>
+        </message>
+        <message>
+            <source>Add comments</source>
+            <translation>Добавяне на коментари</translation>
+        </message>
+        <message>
+            <source>Authors</source>
+            <translation>Автори</translation>
+        </message>
+        <message>
+            <source>Add an author</source>
+            <translation>Добавяне на автор</translation>
+        </message>
+    </context>
+    <context>
+        <name>UserMeta</name>
+        <message>
+            <source>Tags, ratings and comments can only be kept on items stored on this computer.</source>
+            <translation>Етикети, оценки и коментари могат да се пазят само за елементи, съхранени на този компютър.</translation>
+        </message>
+        <message>
+            <source>This drive can't keep tags, ratings or comments. Drives formatted as FAT32 or exFAT, and network folders, have nowhere to store them.</source>
+            <translation>Това устройство не може да пази етикети, оценки или коментари. Устройствата, форматирани като FAT32 или exFAT, и мрежовите папки нямат къде да ги съхранят.</translation>
+        </message>
+        <message>
+            <source>You can't change this item, so its tags and rating can't be changed either.</source>
+            <translation>Не можете да променяте този елемент, затова етикетите и оценката му също не могат да бъдат променени.</translation>
+        </message>
+        <message>
+            <source>You can't change some of these items, so their tags and ratings can't be changed either.</source>
+            <translation>Не можете да променяте някои от тези елементи, затова етикетите и оценките им също не могат да бъдат променени.</translation>
+        </message>
+        <message>
+            <source>That is too long to keep with the file. Try something shorter.</source>
+            <translation>Това е твърде дълго, за да се пази с файла. Опитайте с нещо по-кратко.</translation>
+        </message>
+        <message>
+            <source>The details couldn't be saved.</source>
+            <translation>Подробностите не можаха да бъдат запазени.</translation>
         </message>
     </context>
     <context>

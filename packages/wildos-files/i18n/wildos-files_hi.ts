@@ -37,6 +37,135 @@
         </message>
     </context>
     <context>
+        <name>CloudBadge</name>
+        <message>
+            <source>Available when online</source>
+            <translation>ऑनलाइन होने पर उपलब्ध</translation>
+        </message>
+        <message>
+            <source>Available on this device</source>
+            <translation>इस डिवाइस पर उपलब्ध</translation>
+        </message>
+        <message>
+            <source>Always available on this device</source>
+            <translation>इस डिवाइस पर हमेशा उपलब्ध</translation>
+        </message>
+        <message>
+            <source>Sync pending</source>
+            <translation>सिंक लंबित</translation>
+        </message>
+    </context>
+    <context>
+        <name>CloudDriveDialog</name>
+        <message>
+            <source>Add a cloud drive</source>
+            <translation>क्लाउड ड्राइव जोड़ें</translation>
+        </message>
+        <message>
+            <source>Your files show in a folder in Home and stay online until you open them.</source>
+            <translation>आपकी फ़ाइलें होम के एक फ़ोल्डर में दिखती हैं और जब तक आप उन्हें खोलते नहीं, ऑनलाइन रहती हैं।</translation>
+        </message>
+        <message>
+            <source>Sign in and allow access in your browser, then come back here.</source>
+            <translation>अपने ब्राउज़र में साइन इन करें और एक्सेस की अनुमति दें, फिर यहाँ वापस आएँ।</translation>
+        </message>
+        <message>
+            <source>Connecting your drive…</source>
+            <translation>आपकी ड्राइव कनेक्ट हो रही है…</translation>
+        </message>
+        <message>
+            <source>A Microsoft account, personal or from work or school</source>
+            <translation>Microsoft खाता, व्यक्तिगत या कार्यस्थल या विद्यालय का</translation>
+        </message>
+        <message>
+            <source>A Google account</source>
+            <translation>Google खाता</translation>
+        </message>
+        <message>
+            <source>A Dropbox account</source>
+            <translation>Dropbox खाता</translation>
+        </message>
+        <message>
+            <source>Waiting for you to sign in…</source>
+            <translation>आपके साइन इन करने की प्रतीक्षा की जा रही है…</translation>
+        </message>
+        <message>
+            <source>Opening %1…</source>
+            <translation>%1 खोला जा रहा है…</translation>
+        </message>
+        <message>
+            <source>If your browser didn't open, open this page in it: %1</source>
+            <translation>अगर आपका ब्राउज़र नहीं खुला, तो उसमें यह पेज खोलें: %1</translation>
+        </message>
+        <message>
+            <source>Cloud drives need rclone, which is not installed on this PC.</source>
+            <translation>क्लाउड ड्राइव के लिए rclone चाहिए, जो इस PC पर इंस्टॉल नहीं है।</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>रद्द करें</translation>
+        </message>
+        <message>
+            <source>Sign in</source>
+            <translation>साइन इन करें</translation>
+        </message>
+        <message>
+            <source>Open sign-in page</source>
+            <translation>साइन-इन पेज खोलें</translation>
+        </message>
+    </context>
+    <context>
+        <name>CloudDrives</name>
+        <message>
+            <source>Cloud drives can't be used on this PC right now. Restart it and try again.</source>
+            <translation>क्लाउड ड्राइव अभी इस PC पर उपयोग नहीं की जा सकतीं। इसे पुनः आरंभ करें और फिर से प्रयास करें।</translation>
+        </message>
+        <message>
+            <source>Cloud drives need rclone, which is not installed on this PC.</source>
+            <translation>क्लाउड ड्राइव के लिए rclone चाहिए, जो इस PC पर इंस्टॉल नहीं है।</translation>
+        </message>
+        <message>
+            <source>You weren't signed in. Try again, and finish signing in in your browser.</source>
+            <translation>आप साइन इन नहीं हुए। फिर से प्रयास करें, और अपने ब्राउज़र में साइन इन पूरा करें।</translation>
+        </message>
+        <message>
+            <source>You're signed in, but the drive couldn't connect. Check that you're online, then open it from the sidebar.</source>
+            <translation>आप साइन इन हैं, लेकिन ड्राइव कनेक्ट नहीं हो सकी। जाँचें कि आप ऑनलाइन हैं, फिर इसे साइडबार से खोलें।</translation>
+        </message>
+        <message>
+            <source>There's no free folder for this drive in your Home folder.</source>
+            <translation>आपके होम फ़ोल्डर में इस ड्राइव के लिए कोई खाली फ़ोल्डर नहीं है।</translation>
+        </message>
+        <message>
+            <source>The cloud drive couldn't be added. Try again in a moment.</source>
+            <translation>क्लाउड ड्राइव नहीं जोड़ी जा सकी। थोड़ी देर में फिर से प्रयास करें।</translation>
+        </message>
+        <message>
+            <source>%1 can't connect because its folder in Home isn't empty. Move what is in it somewhere else, then try again.</source>
+            <translation>%1 कनेक्ट नहीं हो सकती क्योंकि होम में उसका फ़ोल्डर खाली नहीं है। उसमें जो है उसे कहीं और ले जाएँ, फिर दोबारा प्रयास करें।</translation>
+        </message>
+        <message>
+            <source>%1 couldn't connect. Check that you're online and try again.</source>
+            <translation>%1 कनेक्ट नहीं हो सकी। जाँचें कि आप ऑनलाइन हैं और फिर से प्रयास करें।</translation>
+        </message>
+        <message>
+            <source>%1 is still in use. Close any files or apps using it, then try again.</source>
+            <translation>%1 अभी भी उपयोग में है। इसका उपयोग कर रही फ़ाइलें या ऐप्स बंद करें, फिर दोबारा प्रयास करें।</translation>
+        </message>
+        <message>
+            <source>Some files in %1 haven't finished uploading. Connect it and wait for them, then remove it.</source>
+            <translation>%1 की कुछ फ़ाइलें अभी पूरी तरह अपलोड नहीं हुई हैं। इसे कनेक्ट करें और उनके पूरा होने की प्रतीक्षा करें, फिर इसे हटाएँ।</translation>
+        </message>
+        <message>
+            <source>%1 couldn't be removed. Try again in a moment.</source>
+            <translation>%1 को हटाया नहीं जा सका। थोड़ी देर में फिर से प्रयास करें।</translation>
+        </message>
+        <message>
+            <source>Some files are still uploading, so they stay on this PC until they're done.</source>
+            <translation>कुछ फ़ाइलें अभी भी अपलोड हो रही हैं, इसलिए वे पूरी होने तक इस PC पर रहेंगी।</translation>
+        </message>
+    </context>
+    <context>
         <name>CommandBar</name>
         <message>
             <source>New</source>
@@ -102,6 +231,18 @@
             <source>Rewind</source>
             <translation>रीवाइंड</translation>
         </message>
+        <message>
+            <source>Collection</source>
+            <translation>संग्रह</translation>
+        </message>
+        <message>
+            <source>Search options</source>
+            <translation>खोज विकल्प</translation>
+        </message>
+        <message>
+            <source>Close search</source>
+            <translation>खोज बंद करें</translation>
+        </message>
     </context>
     <context>
         <name>ComputerView</name>
@@ -140,6 +281,89 @@
         <message>
             <source>Eject %1</source>
             <translation>%1 निकालें</translation>
+        </message>
+    </context>
+    <context>
+        <name>CustomizePage</name>
+        <message>
+            <source>General items</source>
+            <translation>सामान्य आइटम</translation>
+        </message>
+        <message>
+            <source>Documents</source>
+            <translation>दस्तावेज़</translation>
+        </message>
+        <message>
+            <source>Pictures</source>
+            <translation>चित्र</translation>
+        </message>
+        <message>
+            <source>Music</source>
+            <translation>संगीत</translation>
+        </message>
+        <message>
+            <source>Videos</source>
+            <translation>वीडियो</translation>
+        </message>
+        <message>
+            <source>What kind of folder do you want?</source>
+            <translation>आप किस तरह का फ़ोल्डर चाहते हैं?</translation>
+        </message>
+        <message>
+            <source>Optimise this folder for</source>
+            <translation>इस फ़ोल्डर को इसके लिए ऑप्टिमाइज़ करें</translation>
+        </message>
+        <message>
+            <source>Also apply this template to all subfolders</source>
+            <translation>यह टेम्पलेट सभी सबफ़ोल्डर पर भी लागू करें</translation>
+        </message>
+        <message>
+            <source>Opens with the view chosen for photo and video folders, large icons unless another was applied to all of them.</source>
+            <translation>फ़ोटो और वीडियो फ़ोल्डर के लिए चुने गए दृश्य में खुलता है, बड़े आइकन, जब तक सभी पर कोई दूसरा दृश्य लागू न किया गया हो।</translation>
+        </message>
+        <message>
+            <source>Opens with the view chosen for everyday folders, medium icons unless another was applied to all of them.</source>
+            <translation>रोज़मर्रा के फ़ोल्डर के लिए चुने गए दृश्य में खुलता है, मध्यम आइकन, जब तक सभी पर कोई दूसरा दृश्य लागू न किया गया हो।</translation>
+        </message>
+        <message>
+            <source>Folder pictures</source>
+            <translation>फ़ोल्डर चित्र</translation>
+        </message>
+        <message>
+            <source>Choose a picture to show on this folder's icon in large icon views.</source>
+            <translation>बड़े आइकन दृश्यों में इस फ़ोल्डर के आइकन पर दिखाने के लिए एक चित्र चुनें।</translation>
+        </message>
+        <message>
+            <source>Choose file…</source>
+            <translation>फ़ाइल चुनें…</translation>
+        </message>
+        <message>
+            <source>Restore default</source>
+            <translation>डिफ़ॉल्ट पुनर्स्थापित करें</translation>
+        </message>
+        <message>
+            <source>Folder icons</source>
+            <translation>फ़ोल्डर आइकन</translation>
+        </message>
+        <message>
+            <source>Change the icon the folder shows in every view. Other apps that follow KDE's folder settings show it too.</source>
+            <translation>हर दृश्य में फ़ोल्डर का दिखने वाला आइकन बदलें। KDE की फ़ोल्डर सेटिंग का पालन करने वाले दूसरे ऐप्स भी इसे दिखाते हैं।</translation>
+        </message>
+        <message>
+            <source>Change icon…</source>
+            <translation>आइकन बदलें…</translation>
+        </message>
+        <message>
+            <source>Restore defaults</source>
+            <translation>डिफ़ॉल्ट मान पुनर्स्थापित करें</translation>
+        </message>
+        <message>
+            <source>Icons</source>
+            <translation>आइकन</translation>
+        </message>
+        <message>
+            <source>Browse…</source>
+            <translation>ब्राउज़ करें…</translation>
         </message>
     </context>
     <context>
@@ -341,6 +565,14 @@
             <source>%1 could not be disconnected. Try again in a moment.</source>
             <translation>%1 डिस्कनेक्ट नहीं हो सका। थोड़ी देर में फिर से प्रयास करें।</translation>
         </message>
+        <message>
+            <source>Cloud</source>
+            <translation>क्लाउड</translation>
+        </message>
+        <message>
+            <source>Portable device</source>
+            <translation>पोर्टेबल डिवाइस</translation>
+        </message>
     </context>
     <context>
         <name>EmptyState</name>
@@ -375,6 +607,10 @@
         <message>
             <source>Continue</source>
             <translation>जारी रखें</translation>
+        </message>
+        <message>
+            <source>No pictures or videos here yet. Add folders with Collection &gt; Manage collection.</source>
+            <translation>यहाँ अभी कोई चित्र या वीडियो नहीं है। संग्रह &gt; संग्रह प्रबंधित करें से फ़ोल्डर जोड़ें।</translation>
         </message>
     </context>
     <context>
@@ -841,6 +1077,10 @@
                 <numerusform>फ़ोल्डर के %n लिंक वहाँ नहीं जा सके, क्योंकि उस जगह पर लिंक नहीं रखे जा सकते। वे अब भी अपनी जगह पर हैं।</numerusform>
             </translation>
         </message>
+        <message>
+            <source>You cannot save in this folder, so the compressed file has nowhere to go. Copy the items somewhere of yours first.</source>
+            <translation>आप इस फ़ोल्डर में सहेज नहीं सकते, इसलिए संपीड़ित फ़ाइल के जाने की कोई जगह नहीं है। पहले आइटम को अपनी किसी जगह पर कॉपी करें।</translation>
+        </message>
     </context>
     <context>
         <name>FilesView</name>
@@ -1073,14 +1313,6 @@
             <translation>यहाँ निकालें</translation>
         </message>
         <message>
-            <source>Compress to ZIP file</source>
-            <translation>ZIP फ़ाइल में संपीड़ित करें</translation>
-        </message>
-        <message>
-            <source>Compress…</source>
-            <translation>संपीड़ित करें…</translation>
-        </message>
-        <message>
             <source>Remove personal details</source>
             <translation>निजी जानकारी हटाएँ</translation>
         </message>
@@ -1281,10 +1513,6 @@
             <translation>फ़ाइलें का इतिहास साफ़ करें?</translation>
         </message>
         <message>
-            <source>Home will forget the files you opened recently and the folders you open most. Start's recommended files are cleared too. Your files and favourites stay as they are.</source>
-            <translation>होम हाल में खोली गई फ़ाइलें और सबसे ज़्यादा खोले जाने वाले फ़ोल्डर भूल जाएगा। स्टार्ट की सुझाई गई फ़ाइलें भी साफ़ हो जाती हैं। आपकी फ़ाइलें और पसंदीदा जैसे हैं वैसे ही रहते हैं।</translation>
-        </message>
-        <message>
             <source>Clear</source>
             <translation>साफ़ करें</translation>
         </message>
@@ -1295,6 +1523,269 @@
         <message>
             <source>Move down</source>
             <translation>नीचे ले जाएँ</translation>
+        </message>
+        <message>
+            <source>Compact view</source>
+            <translation>संक्षिप्त दृश्य</translation>
+        </message>
+        <message>
+            <source>Navigation pane</source>
+            <translation>नेविगेशन फलक</translation>
+        </message>
+        <message>
+            <source>Preview pane</source>
+            <translation>पूर्वावलोकन फलक</translation>
+        </message>
+        <message>
+            <source>Status bar</source>
+            <translation>स्थिति पट्टी</translation>
+        </message>
+        <message>
+            <source>Expand to open folder</source>
+            <translation>खुले फ़ोल्डर तक विस्तृत करें</translation>
+        </message>
+        <message>
+            <source>Show all folders</source>
+            <translation>सभी फ़ोल्डर दिखाएँ</translation>
+        </message>
+        <message>
+            <source>Rating</source>
+            <translation>रेटिंग</translation>
+        </message>
+        <message>
+            <source>Tags</source>
+            <translation>टैग</translation>
+        </message>
+        <message>
+            <source>Add a cloud drive…</source>
+            <translation>क्लाउड ड्राइव जोड़ें…</translation>
+        </message>
+        <message>
+            <source>Calendar</source>
+            <translation>कैलेंडर</translation>
+        </message>
+        <message>
+            <source>Contact</source>
+            <translation>संपर्क</translation>
+        </message>
+        <message>
+            <source>Document</source>
+            <translation>दस्तावेज़</translation>
+        </message>
+        <message>
+            <source>Email</source>
+            <translation>ईमेल</translation>
+        </message>
+        <message>
+            <source>Link</source>
+            <translation>लिंक</translation>
+        </message>
+        <message>
+            <source>Music</source>
+            <translation>संगीत</translation>
+        </message>
+        <message>
+            <source>Picture</source>
+            <translation>चित्र</translation>
+        </message>
+        <message>
+            <source>Playlist</source>
+            <translation>प्लेलिस्ट</translation>
+        </message>
+        <message>
+            <source>Program</source>
+            <translation>प्रोग्राम</translation>
+        </message>
+        <message>
+            <source>Video</source>
+            <translation>वीडियो</translation>
+        </message>
+        <message>
+            <source>Today</source>
+            <translation>आज</translation>
+        </message>
+        <message>
+            <source>Yesterday</source>
+            <translation>कल</translation>
+        </message>
+        <message>
+            <source>This week</source>
+            <translation>इस सप्ताह</translation>
+        </message>
+        <message>
+            <source>Last week</source>
+            <translation>पिछले सप्ताह</translation>
+        </message>
+        <message>
+            <source>This month</source>
+            <translation>इस महीने</translation>
+        </message>
+        <message>
+            <source>Last month</source>
+            <translation>पिछले महीने</translation>
+        </message>
+        <message>
+            <source>This year</source>
+            <translation>इस वर्ष</translation>
+        </message>
+        <message>
+            <source>Last year</source>
+            <translation>पिछले वर्ष</translation>
+        </message>
+        <message>
+            <source>Empty (0 KB)</source>
+            <translation>खाली (0 KB)</translation>
+        </message>
+        <message>
+            <source>Tiny (0 to 16 KB)</source>
+            <translation>बहुत छोटा (0 से 16 KB)</translation>
+        </message>
+        <message>
+            <source>Small (16 KB to 1 MB)</source>
+            <translation>छोटा (16 KB से 1 MB)</translation>
+        </message>
+        <message>
+            <source>Medium (1 to 128 MB)</source>
+            <translation>मध्यम (1 से 128 MB)</translation>
+        </message>
+        <message>
+            <source>Large (128 MB to 1 GB)</source>
+            <translation>बड़ा (128 MB से 1 GB)</translation>
+        </message>
+        <message>
+            <source>Huge (1 to 4 GB)</source>
+            <translation>बहुत बड़ा (1 से 4 GB)</translation>
+        </message>
+        <message>
+            <source>Gigantic (over 4 GB)</source>
+            <translation>विशाल (4 GB से अधिक)</translation>
+        </message>
+        <message>
+            <source>Folder path</source>
+            <translation>फ़ोल्डर पथ</translation>
+        </message>
+        <message>
+            <source>Clear search history</source>
+            <translation>खोज इतिहास साफ़ करें</translation>
+        </message>
+        <message>
+            <source>Kind</source>
+            <translation>किस्म</translation>
+        </message>
+        <message>
+            <source>Other properties</source>
+            <translation>अन्य गुण</translation>
+        </message>
+        <message>
+            <source>Recent searches</source>
+            <translation>हाल की खोजें</translation>
+        </message>
+        <message>
+            <source>Advanced options</source>
+            <translation>उन्नत विकल्प</translation>
+        </message>
+        <message>
+            <source>File contents</source>
+            <translation>फ़ाइल सामग्री</translation>
+        </message>
+        <message>
+            <source>Change indexed locations</source>
+            <translation>अनुक्रमित स्थान बदलें</translation>
+        </message>
+        <message>
+            <source>Connect</source>
+            <translation>कनेक्ट करें</translation>
+        </message>
+        <message>
+            <source>Remove</source>
+            <translation>हटाएँ</translation>
+        </message>
+        <message>
+            <source>Move tab to new window</source>
+            <translation>टैब को नई विंडो में ले जाएँ</translation>
+        </message>
+        <message>
+            <source>Always keep on this device</source>
+            <translation>हमेशा इस डिवाइस पर रखें</translation>
+        </message>
+        <message>
+            <source>Free up space</source>
+            <translation>स्थान खाली करें</translation>
+        </message>
+        <message>
+            <source>ZIP File</source>
+            <translation>ZIP फ़ाइल</translation>
+        </message>
+        <message>
+            <source>7z File</source>
+            <translation>7z फ़ाइल</translation>
+        </message>
+        <message>
+            <source>TAR File</source>
+            <translation>TAR फ़ाइल</translation>
+        </message>
+        <message>
+            <source>Additional options</source>
+            <translation>अतिरिक्त विकल्प</translation>
+        </message>
+        <message>
+            <source>Compress to</source>
+            <translation>इसमें संपीड़ित करें</translation>
+        </message>
+        <message>
+            <source>Manage collection</source>
+            <translation>संग्रह प्रबंधित करें</translation>
+        </message>
+        <message>
+            <source>Collapse</source>
+            <translation>संक्षिप्त करें</translation>
+        </message>
+        <message>
+            <source>Expand</source>
+            <translation>विस्तृत करें</translation>
+        </message>
+        <message>
+            <source>All collections</source>
+            <translation>सभी संग्रह</translation>
+        </message>
+        <message>
+            <source>Pane width</source>
+            <translation>फलक की चौड़ाई</translation>
+        </message>
+        <message>
+            <source>Home will forget the files you opened recently and the folders you open most. Start's recommended files and recent searches are cleared too. Your files and favourites stay as they are.</source>
+            <translation>होम आपके हाल में खोली गई फ़ाइलें और सबसे ज़्यादा खोले जाने वाले फ़ोल्डर भूल जाएगा। प्रारंभ की सुझाई गई फ़ाइलें और हाल की खोजें भी साफ़ हो जाती हैं। आपकी फ़ाइलें और पसंदीदा जैसे हैं वैसे ही रहते हैं।</translation>
+        </message>
+        <message>
+            <source>Remove this cloud drive?</source>
+            <translation>यह क्लाउड ड्राइव हटाएँ?</translation>
+        </message>
+        <message>
+            <source>Files will sign out of it and forget the copies kept on this PC. Everything stays in the cloud, and you can add the drive again at any time.</source>
+            <translation>फ़ाइलें इससे साइन आउट कर देगा और इस PC पर रखी प्रतियाँ भूल जाएगा। सब कुछ क्लाउड में रहता है, और आप कभी भी ड्राइव फिर से जोड़ सकते हैं।</translation>
+        </message>
+    </context>
+    <context>
+        <name>FolderLook</name>
+        <message>
+            <source>Pictures (%1)</source>
+            <translation>चित्र (%1)</translation>
+        </message>
+        <message>
+            <source>Choose a picture for this folder</source>
+            <translation>इस फ़ोल्डर के लिए चित्र चुनें</translation>
+        </message>
+        <message>
+            <source>That file isn't a picture Files can show.</source>
+            <translation>वह फ़ाइल ऐसा चित्र नहीं है जिसे फ़ाइलें दिखा सके।</translation>
+        </message>
+        <message>
+            <source>Choose an icon for this folder</source>
+            <translation>इस फ़ोल्डर के लिए आइकन चुनें</translation>
+        </message>
+        <message>
+            <source>The picture couldn't be copied into the folder.</source>
+            <translation>चित्र को फ़ोल्डर में कॉपी नहीं किया जा सका।</translation>
         </message>
     </context>
     <context>
@@ -1547,6 +2038,72 @@
             <source>Recent</source>
             <translation>हाल के</translation>
         </message>
+        <message>
+            <source>Tags</source>
+            <translation>टैग</translation>
+        </message>
+        <message>
+            <source>Rating</source>
+            <translation>रेटिंग</translation>
+        </message>
+        <message>
+            <source>Gallery</source>
+            <translation>गैलरी</translation>
+        </message>
+        <message>
+            <source>Date taken</source>
+            <translation>लेने की तिथि</translation>
+        </message>
+        <message>
+            <source>Cloud drive</source>
+            <translation>क्लाउड ड्राइव</translation>
+        </message>
+        <message>
+            <source>Portable device</source>
+            <translation>पोर्टेबल डिवाइस</translation>
+        </message>
+        <message>
+            <source>Files stay online until you open them</source>
+            <translation>फ़ाइलें तब तक ऑनलाइन रहती हैं जब तक आप उन्हें खोलते नहीं</translation>
+        </message>
+        <message>
+            <source>Disconnected, open it to connect</source>
+            <translation>डिस्कनेक्ट है, कनेक्ट करने के लिए इसे खोलें</translation>
+        </message>
+        <message>
+            <source>Connected by USB</source>
+            <translation>USB से कनेक्ट है</translation>
+        </message>
+        <message>
+            <source>Unrated</source>
+            <translation>रेटिंग नहीं दी गई</translation>
+        </message>
+        <message>
+            <source>1 star</source>
+            <translation>1 स्टार</translation>
+        </message>
+        <message numerus="yes">
+            <source>%Ln stars</source>
+            <translation>
+                <numerusform>%Ln स्टार</numerusform>
+                <numerusform>%Ln स्टार</numerusform>
+            </translation>
+        </message>
+        <message>
+            <source>Unspecified</source>
+            <translation>निर्दिष्ट नहीं</translation>
+        </message>
+        <message>
+            <source>Date unknown</source>
+            <translation>तिथि अज्ञात</translation>
+        </message>
+    </context>
+    <context>
+        <name>FolderTree</name>
+        <message>
+            <source>Desktop</source>
+            <translation>डेस्कटॉप</translation>
+        </message>
     </context>
     <context>
         <name>Format</name>
@@ -1788,6 +2345,59 @@
         </message>
     </context>
     <context>
+        <name>Gallery</name>
+        <message>
+            <source>Pictures</source>
+            <translation>चित्र</translation>
+        </message>
+        <message>
+            <source>Add folder to Gallery</source>
+            <translation>फ़ोल्डर को गैलरी में जोड़ें</translation>
+        </message>
+    </context>
+    <context>
+        <name>GalleryCollectionDialog</name>
+        <message>
+            <source>Gallery locations</source>
+            <translation>गैलरी स्थान</translation>
+        </message>
+        <message>
+            <source>Gallery shows the pictures and videos in these folders and every folder inside them.</source>
+            <translation>गैलरी इन फ़ोल्डर और उनके अंदर के हर फ़ोल्डर के चित्र और वीडियो दिखाती है।</translation>
+        </message>
+        <message>
+            <source>No folders yet.</source>
+            <translation>अभी कोई फ़ोल्डर नहीं।</translation>
+        </message>
+        <message>
+            <source>Remove</source>
+            <translation>हटाएँ</translation>
+        </message>
+        <message>
+            <source>Remove %1</source>
+            <translation>%1 हटाएँ</translation>
+        </message>
+        <message>
+            <source>Add folder</source>
+            <translation>फ़ोल्डर जोड़ें</translation>
+        </message>
+        <message>
+            <source>Done</source>
+            <translation>हो गया</translation>
+        </message>
+    </context>
+    <context>
+        <name>GalleryView</name>
+        <message>
+            <source>%1, %2</source>
+            <translation>%1, %2</translation>
+        </message>
+        <message>
+            <source>Timeline</source>
+            <translation>टाइमलाइन</translation>
+        </message>
+    </context>
+    <context>
         <name>GroupHeader</name>
         <message>
             <source>%1, %2</source>
@@ -2020,6 +2630,17 @@
         </message>
     </context>
     <context>
+        <name>Permissions</name>
+        <message>
+            <source>Everyone else</source>
+            <translation>बाकी सभी</translation>
+        </message>
+        <message>
+            <source>The permissions couldn't be changed. You may need an administrator's permission.</source>
+            <translation>अनुमतियाँ नहीं बदली जा सकीं। आपको किसी व्यवस्थापक की अनुमति की आवश्यकता हो सकती है।</translation>
+        </message>
+    </context>
+    <context>
         <name>PlacesModel</name>
         <message>
             <source>Home</source>
@@ -2060,6 +2681,56 @@
         <message>
             <source>Phone</source>
             <translation>फ़ोन</translation>
+        </message>
+        <message>
+            <source>Gallery</source>
+            <translation>गैलरी</translation>
+        </message>
+    </context>
+    <context>
+        <name>PreviewArea</name>
+        <message>
+            <source>Loading preview…</source>
+            <translation>पूर्वावलोकन लोड हो रहा है…</translation>
+        </message>
+        <message>
+            <source>Pause</source>
+            <translation>रोकें</translation>
+        </message>
+        <message>
+            <source>Play</source>
+            <translation>चलाएँ</translation>
+        </message>
+        <message>
+            <source>Position</source>
+            <translation>स्थिति</translation>
+        </message>
+        <message>
+            <source>This cannot be played here.</source>
+            <translation>इसे यहाँ नहीं चलाया जा सकता।</translation>
+        </message>
+        <message>
+            <source>Showing the first 200 KB. Open the file to read the rest.</source>
+            <translation>पहले 200 KB दिखाए जा रहे हैं। बाकी पढ़ने के लिए फ़ाइल खोलें।</translation>
+        </message>
+        <message>
+            <source>No preview available.</source>
+            <translation>कोई पूर्वावलोकन उपलब्ध नहीं है।</translation>
+        </message>
+        <message>
+            <source>Modified %1</source>
+            <translation>संशोधित %1</translation>
+        </message>
+    </context>
+    <context>
+        <name>PreviewPane</name>
+        <message>
+            <source>Select a single file to preview.</source>
+            <translation>पूर्वावलोकन के लिए एक ही फ़ाइल चुनें।</translation>
+        </message>
+        <message>
+            <source>Select a file to preview.</source>
+            <translation>पूर्वावलोकन के लिए कोई फ़ाइल चुनें।</translation>
         </message>
     </context>
     <context>
@@ -2207,18 +2878,6 @@
             <translation>बदलें कि कौन</translation>
         </message>
         <message>
-            <source>On this computer</source>
-            <translation>इस कंप्यूटर पर</translation>
-        </message>
-        <message>
-            <source>Other people who use this computer can open it</source>
-            <translation>इस कंप्यूटर का उपयोग करने वाले अन्य लोग इसे खोल सकते हैं</translation>
-        </message>
-        <message>
-            <source>Only %1, who owns it, can change this.</source>
-            <translation>केवल %1, जो इसका स्वामी है, इसे बदल सकता है।</translation>
-        </message>
-        <message>
             <source>On your network</source>
             <translation>आपके नेटवर्क पर</translation>
         </message>
@@ -2274,6 +2933,18 @@
             <source>OK</source>
             <translation>ठीक है</translation>
         </message>
+        <message>
+            <source>Digital Signatures</source>
+            <translation>डिजिटल हस्ताक्षर</translation>
+        </message>
+        <message>
+            <source>Security</source>
+            <translation>सुरक्षा</translation>
+        </message>
+        <message>
+            <source>Customise</source>
+            <translation>अनुकूलित करें</translation>
+        </message>
     </context>
     <context>
         <name>QuickAccess</name>
@@ -2303,30 +2974,6 @@
         <message>
             <source>Open with…</source>
             <translation>इसके साथ खोलें…</translation>
-        </message>
-        <message>
-            <source>Pause</source>
-            <translation>रोकें</translation>
-        </message>
-        <message>
-            <source>Play</source>
-            <translation>चलाएँ</translation>
-        </message>
-        <message>
-            <source>Position</source>
-            <translation>स्थिति</translation>
-        </message>
-        <message>
-            <source>This cannot be played here.</source>
-            <translation>इसे यहाँ चलाया नहीं जा सकता।</translation>
-        </message>
-        <message>
-            <source>Showing the first 200 KB. Open the file to read the rest.</source>
-            <translation>पहले 200 KB दिखाए जा रहे हैं। बाकी पढ़ने के लिए फ़ाइल खोलें।</translation>
-        </message>
-        <message>
-            <source>Modified %1</source>
-            <translation>%1 को संशोधित किया</translation>
         </message>
     </context>
     <context>
@@ -2600,6 +3247,117 @@
         </message>
     </context>
     <context>
+        <name>SecurityPage</name>
+        <message>
+            <source>Full control</source>
+            <translation>पूर्ण नियंत्रण</translation>
+        </message>
+        <message>
+            <source>Modify</source>
+            <translation>संशोधित करें</translation>
+        </message>
+        <message>
+            <source>Read &amp; execute</source>
+            <translation>पढ़ें और निष्पादित करें</translation>
+        </message>
+        <message>
+            <source>Read</source>
+            <translation>पढ़ें</translation>
+        </message>
+        <message>
+            <source>Write</source>
+            <translation>लिखें</translation>
+        </message>
+        <message>
+            <source>This drive doesn't keep Linux permissions, so everyone who can open the drive can open and change what is on it. Drives formatted as FAT32, exFAT or NTFS, and network folders, work this way.</source>
+            <translation>यह ड्राइव Linux अनुमतियाँ नहीं रखती, इसलिए जो भी ड्राइव खोल सकता है वह उस पर मौजूद चीज़ें खोल और बदल सकता है। FAT32, exFAT या NTFS के रूप में फ़ॉर्मैट की गई ड्राइव और नेटवर्क फ़ोल्डर इसी तरह काम करते हैं।</translation>
+        </message>
+        <message>
+            <source>Permissions can only be shown for items stored on this computer.</source>
+            <translation>अनुमतियाँ केवल इस कंप्यूटर पर संग्रहीत आइटम के लिए दिखाई जा सकती हैं।</translation>
+        </message>
+        <message>
+            <source>Object name</source>
+            <translation>ऑब्जेक्ट का नाम</translation>
+        </message>
+        <message>
+            <source>Owner</source>
+            <translation>स्वामी</translation>
+        </message>
+        <message>
+            <source>Change</source>
+            <translation>बदलें</translation>
+        </message>
+        <message>
+            <source>No one else has an account on this computer</source>
+            <translation>इस कंप्यूटर पर किसी और का खाता नहीं है</translation>
+        </message>
+        <message>
+            <source>Group or user names</source>
+            <translation>समूह या उपयोगकर्ता नाम</translation>
+        </message>
+        <message>
+            <source>%1, owner</source>
+            <translation>%1, स्वामी</translation>
+        </message>
+        <message>
+            <source>%1, the item's group</source>
+            <translation>%1, आइटम का समूह</translation>
+        </message>
+        <message>
+            <source>Add…</source>
+            <translation>जोड़ें…</translation>
+        </message>
+        <message>
+            <source>Everyone on this computer is already listed</source>
+            <translation>इस कंप्यूटर पर सभी पहले से सूचीबद्ध हैं</translation>
+        </message>
+        <message>
+            <source>Remove</source>
+            <translation>हटाएँ</translation>
+        </message>
+        <message>
+            <source>Permissions for %1</source>
+            <translation>%1 के लिए अनुमतियाँ</translation>
+        </message>
+        <message>
+            <source>everyone else</source>
+            <translation>बाकी सभी</translation>
+        </message>
+        <message>
+            <source>Allow</source>
+            <translation>अनुमति दें</translation>
+        </message>
+        <message>
+            <source>Allow %1</source>
+            <translation>%1 की अनुमति दें</translation>
+        </message>
+        <message>
+            <source>Administrators can always open and change it.</source>
+            <translation>व्यवस्थापक इसे हमेशा खोल और बदल सकते हैं।</translation>
+        </message>
+        <message>
+            <source>Only %1, who owns it, can change the permissions of the people and groups added to it.</source>
+            <translation>केवल %1, जो इसके स्वामी हैं, इसमें जोड़े गए लोगों और समूहों की अनुमतियाँ बदल सकते हैं।</translation>
+        </message>
+        <message>
+            <source>To change permissions, select Edit.</source>
+            <translation>अनुमतियाँ बदलने के लिए, संपादित करें चुनें।</translation>
+        </message>
+        <message>
+            <source>Edit…</source>
+            <translation>संपादित करें…</translation>
+        </message>
+        <message>
+            <source>Your changes are kept when you select OK, after an administrator's password.</source>
+            <translation>जब आप ठीक है चुनते हैं, तो व्यवस्थापक के पासवर्ड के बाद आपके परिवर्तन रखे जाते हैं।</translation>
+        </message>
+        <message>
+            <source>Your changes are kept when you select OK.</source>
+            <translation>जब आप ठीक है चुनते हैं, तो आपके परिवर्तन रखे जाते हैं।</translation>
+        </message>
+    </context>
+    <context>
         <name>Sharer</name>
         <message>
             <source>That way of sharing is not available any more. Pick another from the Share menu.</source>
@@ -2663,6 +3421,80 @@
             <source>Sidebar width</source>
             <translation>साइडबार की चौड़ाई</translation>
         </message>
+        <message>
+            <source>Expanded</source>
+            <translation>विस्तृत</translation>
+        </message>
+        <message>
+            <source>Collapsed</source>
+            <translation>संक्षिप्त</translation>
+        </message>
+    </context>
+    <context>
+        <name>SignaturesPage</name>
+        <message>
+            <source>Signature list</source>
+            <translation>हस्ताक्षर सूची</translation>
+        </message>
+        <message>
+            <source>Name of signer</source>
+            <translation>हस्ताक्षरकर्ता का नाम</translation>
+        </message>
+        <message>
+            <source>Digest algorithm</source>
+            <translation>डाइजेस्ट एल्गोरिदम</translation>
+        </message>
+        <message>
+            <source>Timestamp</source>
+            <translation>टाइमस्टैंप</translation>
+        </message>
+        <message>
+            <source>Not available</source>
+            <translation>उपलब्ध नहीं</translation>
+        </message>
+        <message>
+            <source>This digital signature is OK.</source>
+            <translation>यह डिजिटल हस्ताक्षर ठीक है।</translation>
+        </message>
+        <message>
+            <source>This digital signature is not valid. The file may have been changed since it was signed, or the signer isn't one Wild OS trusts.</source>
+            <translation>यह डिजिटल हस्ताक्षर मान्य नहीं है। हो सकता है कि हस्ताक्षर के बाद फ़ाइल बदली गई हो, या हस्ताक्षरकर्ता ऐसा न हो जिस पर Wild OS भरोसा करता है।</translation>
+        </message>
+        <message>
+            <source>Signed by</source>
+            <translation>हस्ताक्षरकर्ता</translation>
+        </message>
+        <message>
+            <source>Issued by</source>
+            <translation>जारीकर्ता</translation>
+        </message>
+        <message>
+            <source>Signing time</source>
+            <translation>हस्ताक्षर का समय</translation>
+        </message>
+        <message>
+            <source>Checked against the certificate authorities Wild OS trusts, without going online, so a certificate withdrawn since is not caught.</source>
+            <translation>Wild OS जिन प्रमाणपत्र प्राधिकरणों पर भरोसा करता है उनसे ऑनलाइन गए बिना जाँचा गया, इसलिए बाद में वापस लिया गया प्रमाणपत्र पकड़ा नहीं जाता।</translation>
+        </message>
+    </context>
+    <context>
+        <name>Stars</name>
+        <message>
+            <source>Rating</source>
+            <translation>रेटिंग</translation>
+        </message>
+        <message>
+            <source>Multiple values</source>
+            <translation>एकाधिक मान</translation>
+        </message>
+        <message>
+            <source>%1 of 5 stars</source>
+            <translation>5 में से %1 स्टार</translation>
+        </message>
+        <message>
+            <source>Unrated</source>
+            <translation>रेटिंग नहीं दी गई</translation>
+        </message>
     </context>
     <context>
         <name>StatusBar</name>
@@ -2699,6 +3531,99 @@
                 <numerusform>%Ln आइटम चयनित</numerusform>
                 <numerusform>%Ln आइटम चयनित</numerusform>
             </translation>
+        </message>
+        <message>
+            <source>Showing the first %L1 results. Add words or filters to narrow the search.</source>
+            <translation>पहले %L1 परिणाम दिखाए जा रहे हैं। खोज सीमित करने के लिए शब्द या फ़िल्टर जोड़ें।</translation>
+        </message>
+    </context>
+    <context>
+        <name>TagsField</name>
+        <message>
+            <source>Add a tag</source>
+            <translation>टैग जोड़ें</translation>
+        </message>
+        <message>
+            <source>Remove %1</source>
+            <translation>%1 हटाएँ</translation>
+        </message>
+        <message>
+            <source>Tags</source>
+            <translation>टैग</translation>
+        </message>
+        <message>
+            <source>Suggested tags</source>
+            <translation>सुझाए गए टैग</translation>
+        </message>
+    </context>
+    <context>
+        <name>UserDetails</name>
+        <message>
+            <source>(Multiple values)</source>
+            <translation>(एकाधिक मान)</translation>
+        </message>
+        <message>
+            <source>Title</source>
+            <translation>शीर्षक</translation>
+        </message>
+        <message>
+            <source>Add a title</source>
+            <translation>शीर्षक जोड़ें</translation>
+        </message>
+        <message>
+            <source>Rating</source>
+            <translation>रेटिंग</translation>
+        </message>
+        <message>
+            <source>Tags</source>
+            <translation>टैग</translation>
+        </message>
+        <message>
+            <source>Add a tag</source>
+            <translation>टैग जोड़ें</translation>
+        </message>
+        <message>
+            <source>Comments</source>
+            <translation>टिप्पणियाँ</translation>
+        </message>
+        <message>
+            <source>Add comments</source>
+            <translation>टिप्पणियाँ जोड़ें</translation>
+        </message>
+        <message>
+            <source>Authors</source>
+            <translation>लेखक</translation>
+        </message>
+        <message>
+            <source>Add an author</source>
+            <translation>लेखक जोड़ें</translation>
+        </message>
+    </context>
+    <context>
+        <name>UserMeta</name>
+        <message>
+            <source>Tags, ratings and comments can only be kept on items stored on this computer.</source>
+            <translation>टैग, रेटिंग और टिप्पणियाँ केवल इस कंप्यूटर पर संग्रहीत आइटम पर रखी जा सकती हैं।</translation>
+        </message>
+        <message>
+            <source>This drive can't keep tags, ratings or comments. Drives formatted as FAT32 or exFAT, and network folders, have nowhere to store them.</source>
+            <translation>यह ड्राइव टैग, रेटिंग या टिप्पणियाँ नहीं रख सकती। FAT32 या exFAT के रूप में फ़ॉर्मैट की गई ड्राइव और नेटवर्क फ़ोल्डर में इन्हें रखने की कोई जगह नहीं होती।</translation>
+        </message>
+        <message>
+            <source>You can't change this item, so its tags and rating can't be changed either.</source>
+            <translation>आप इस आइटम को नहीं बदल सकते, इसलिए इसके टैग और रेटिंग भी नहीं बदले जा सकते।</translation>
+        </message>
+        <message>
+            <source>You can't change some of these items, so their tags and ratings can't be changed either.</source>
+            <translation>आप इनमें से कुछ आइटम नहीं बदल सकते, इसलिए उनके टैग और रेटिंग भी नहीं बदले जा सकते।</translation>
+        </message>
+        <message>
+            <source>That is too long to keep with the file. Try something shorter.</source>
+            <translation>यह फ़ाइल के साथ रखने के लिए बहुत लंबा है। कुछ छोटा आज़माएँ।</translation>
+        </message>
+        <message>
+            <source>The details couldn't be saved.</source>
+            <translation>विवरण सहेजे नहीं जा सके।</translation>
         </message>
     </context>
     <context>

@@ -37,6 +37,135 @@
         </message>
     </context>
     <context>
+        <name>CloudBadge</name>
+        <message>
+            <source>Available when online</source>
+            <translation>Pasiekiama, kai esate prisijungę prie interneto</translation>
+        </message>
+        <message>
+            <source>Available on this device</source>
+            <translation>Pasiekiama šiame įrenginyje</translation>
+        </message>
+        <message>
+            <source>Always available on this device</source>
+            <translation>Visada pasiekiama šiame įrenginyje</translation>
+        </message>
+        <message>
+            <source>Sync pending</source>
+            <translation>Laukiama sinchronizavimo</translation>
+        </message>
+    </context>
+    <context>
+        <name>CloudDriveDialog</name>
+        <message>
+            <source>Add a cloud drive</source>
+            <translation>Įtraukti debesies diską</translation>
+        </message>
+        <message>
+            <source>Your files show in a folder in Home and stay online until you open them.</source>
+            <translation>Jūsų failai rodomi aplanke, esančiame asmeniniame aplanke, ir lieka internete, kol juos atidarote.</translation>
+        </message>
+        <message>
+            <source>Sign in and allow access in your browser, then come back here.</source>
+            <translation>Prisijunkite ir leiskite prieigą naršyklėje, tada grįžkite čia.</translation>
+        </message>
+        <message>
+            <source>Connecting your drive…</source>
+            <translation>Jungiamas jūsų diskas…</translation>
+        </message>
+        <message>
+            <source>A Microsoft account, personal or from work or school</source>
+            <translation>„Microsoft“ paskyra, asmeninė arba darbo ar mokymo įstaigos</translation>
+        </message>
+        <message>
+            <source>A Google account</source>
+            <translation>„Google“ paskyra</translation>
+        </message>
+        <message>
+            <source>A Dropbox account</source>
+            <translation>„Dropbox“ paskyra</translation>
+        </message>
+        <message>
+            <source>Waiting for you to sign in…</source>
+            <translation>Laukiama, kol prisijungsite…</translation>
+        </message>
+        <message>
+            <source>Opening %1…</source>
+            <translation>Atidaroma %1…</translation>
+        </message>
+        <message>
+            <source>If your browser didn't open, open this page in it: %1</source>
+            <translation>Jei naršyklė neatsidarė, atidarykite joje šį puslapį: %1</translation>
+        </message>
+        <message>
+            <source>Cloud drives need rclone, which is not installed on this PC.</source>
+            <translation>Debesies diskams reikia rclone, kuri šiame kompiuteryje neįdiegta.</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Atšaukti</translation>
+        </message>
+        <message>
+            <source>Sign in</source>
+            <translation>Prisijungti</translation>
+        </message>
+        <message>
+            <source>Open sign-in page</source>
+            <translation>Atidaryti prisijungimo puslapį</translation>
+        </message>
+    </context>
+    <context>
+        <name>CloudDrives</name>
+        <message>
+            <source>Cloud drives can't be used on this PC right now. Restart it and try again.</source>
+            <translation>Debesies diskų šiame kompiuteryje dabar naudoti negalima. Paleiskite jį iš naujo ir bandykite dar kartą.</translation>
+        </message>
+        <message>
+            <source>Cloud drives need rclone, which is not installed on this PC.</source>
+            <translation>Debesies diskams reikia rclone, kuri šiame kompiuteryje neįdiegta.</translation>
+        </message>
+        <message>
+            <source>You weren't signed in. Try again, and finish signing in in your browser.</source>
+            <translation>Neprisijungėte. Bandykite dar kartą ir užbaikite prisijungimą naršyklėje.</translation>
+        </message>
+        <message>
+            <source>You're signed in, but the drive couldn't connect. Check that you're online, then open it from the sidebar.</source>
+            <translation>Esate prisijungę, bet disko prijungti nepavyko. Patikrinkite, ar esate prisijungę prie interneto, tada atidarykite jį iš šoninės juostos.</translation>
+        </message>
+        <message>
+            <source>There's no free folder for this drive in your Home folder.</source>
+            <translation>Jūsų asmeniniame aplanke nėra laisvo aplanko šiam diskui.</translation>
+        </message>
+        <message>
+            <source>The cloud drive couldn't be added. Try again in a moment.</source>
+            <translation>Debesies disko įtraukti nepavyko. Bandykite dar kartą po akimirkos.</translation>
+        </message>
+        <message>
+            <source>%1 can't connect because its folder in Home isn't empty. Move what is in it somewhere else, then try again.</source>
+            <translation>Nepavyksta prijungti %1, nes jo aplankas asmeniniame aplanke nėra tuščias. Perkelkite jo turinį kitur, tada bandykite dar kartą.</translation>
+        </message>
+        <message>
+            <source>%1 couldn't connect. Check that you're online and try again.</source>
+            <translation>Nepavyko prijungti %1. Patikrinkite, ar esate prisijungę prie interneto, ir bandykite dar kartą.</translation>
+        </message>
+        <message>
+            <source>%1 is still in use. Close any files or apps using it, then try again.</source>
+            <translation>%1 vis dar naudojamas. Uždarykite visus jį naudojančius failus ar programas, tada bandykite dar kartą.</translation>
+        </message>
+        <message>
+            <source>Some files in %1 haven't finished uploading. Connect it and wait for them, then remove it.</source>
+            <translation>Kai kurie %1 failai dar neįkelti. Prijunkite jį ir palaukite, kol jie bus įkelti, tada jį pašalinkite.</translation>
+        </message>
+        <message>
+            <source>%1 couldn't be removed. Try again in a moment.</source>
+            <translation>Nepavyko pašalinti %1. Bandykite dar kartą po akimirkos.</translation>
+        </message>
+        <message>
+            <source>Some files are still uploading, so they stay on this PC until they're done.</source>
+            <translation>Kai kurie failai vis dar įkeliami, todėl jie lieka šiame kompiuteryje, kol bus įkelti.</translation>
+        </message>
+    </context>
+    <context>
         <name>CommandBar</name>
         <message>
             <source>New</source>
@@ -102,6 +231,18 @@
             <source>Rewind</source>
             <translation>Atsukimas</translation>
         </message>
+        <message>
+            <source>Collection</source>
+            <translation>Kolekcija</translation>
+        </message>
+        <message>
+            <source>Search options</source>
+            <translation>Ieškos parinktys</translation>
+        </message>
+        <message>
+            <source>Close search</source>
+            <translation>Uždaryti iešką</translation>
+        </message>
     </context>
     <context>
         <name>ComputerView</name>
@@ -140,6 +281,89 @@
         <message>
             <source>Eject %1</source>
             <translation>Išstumti %1</translation>
+        </message>
+    </context>
+    <context>
+        <name>CustomizePage</name>
+        <message>
+            <source>General items</source>
+            <translation>Bendrieji elementai</translation>
+        </message>
+        <message>
+            <source>Documents</source>
+            <translation>Dokumentai</translation>
+        </message>
+        <message>
+            <source>Pictures</source>
+            <translation>Paveikslėliai</translation>
+        </message>
+        <message>
+            <source>Music</source>
+            <translation>Muzika</translation>
+        </message>
+        <message>
+            <source>Videos</source>
+            <translation>Vaizdo įrašai</translation>
+        </message>
+        <message>
+            <source>What kind of folder do you want?</source>
+            <translation>Kokio tipo aplanko norite?</translation>
+        </message>
+        <message>
+            <source>Optimise this folder for</source>
+            <translation>Optimizuoti šį aplanką šiam tikslui</translation>
+        </message>
+        <message>
+            <source>Also apply this template to all subfolders</source>
+            <translation>Taip pat taikyti šį šabloną visiems poaplankiams</translation>
+        </message>
+        <message>
+            <source>Opens with the view chosen for photo and video folders, large icons unless another was applied to all of them.</source>
+            <translation>Atidaromas rodinyje, pasirinktame nuotraukų ir vaizdo įrašų aplankams, su didelėmis piktogramomis, nebent visiems pritaikytas kitas rodinys.</translation>
+        </message>
+        <message>
+            <source>Opens with the view chosen for everyday folders, medium icons unless another was applied to all of them.</source>
+            <translation>Atidaromas rodinyje, pasirinktame įprastiems aplankams, su vidutinėmis piktogramomis, nebent visiems pritaikytas kitas rodinys.</translation>
+        </message>
+        <message>
+            <source>Folder pictures</source>
+            <translation>Aplanko paveikslėliai</translation>
+        </message>
+        <message>
+            <source>Choose a picture to show on this folder's icon in large icon views.</source>
+            <translation>Pasirinkite paveikslėlį, rodomą šio aplanko piktogramoje didelių piktogramų rodiniuose.</translation>
+        </message>
+        <message>
+            <source>Choose file…</source>
+            <translation>Pasirinkti failą…</translation>
+        </message>
+        <message>
+            <source>Restore default</source>
+            <translation>Atkurti numatytąjį</translation>
+        </message>
+        <message>
+            <source>Folder icons</source>
+            <translation>Aplankų piktogramos</translation>
+        </message>
+        <message>
+            <source>Change the icon the folder shows in every view. Other apps that follow KDE's folder settings show it too.</source>
+            <translation>Pakeiskite piktogramą, kurią aplankas rodo visuose rodiniuose. Ją rodo ir kitos programos, kurios laikosi KDE aplankų parametrų.</translation>
+        </message>
+        <message>
+            <source>Change icon…</source>
+            <translation>Keisti piktogramą…</translation>
+        </message>
+        <message>
+            <source>Restore defaults</source>
+            <translation>Atkurti numatytuosius</translation>
+        </message>
+        <message>
+            <source>Icons</source>
+            <translation>Piktogramos</translation>
+        </message>
+        <message>
+            <source>Browse…</source>
+            <translation>Naršyti…</translation>
         </message>
     </context>
     <context>
@@ -341,6 +565,14 @@
             <source>%1 could not be disconnected. Try again in a moment.</source>
             <translation>Nepavyko atjungti %1. Bandykite dar kartą po akimirkos.</translation>
         </message>
+        <message>
+            <source>Cloud</source>
+            <translation>Debesis</translation>
+        </message>
+        <message>
+            <source>Portable device</source>
+            <translation>Nešiojamasis įrenginys</translation>
+        </message>
     </context>
     <context>
         <name>EmptyState</name>
@@ -375,6 +607,10 @@
         <message>
             <source>Continue</source>
             <translation>Tęsti</translation>
+        </message>
+        <message>
+            <source>No pictures or videos here yet. Add folders with Collection &gt; Manage collection.</source>
+            <translation>Čia dar nėra paveikslėlių ar vaizdo įrašų. Įtraukite aplankų naudodami Kolekcija &gt; Tvarkyti kolekciją.</translation>
         </message>
     </context>
     <context>
@@ -843,6 +1079,10 @@
                 <numerusform>%n nuorodų į aplankus nepavyko ten perkelti, nes toje vietoje negalima laikyti nuorodų. Jos liko ten, kur buvo.</numerusform>
             </translation>
         </message>
+        <message>
+            <source>You cannot save in this folder, so the compressed file has nowhere to go. Copy the items somewhere of yours first.</source>
+            <translation>Šiame aplanke negalite įrašyti, todėl suglaudintam failui nėra kur būti. Pirmiausia nukopijuokite elementus į savo vietą.</translation>
+        </message>
     </context>
     <context>
         <name>FilesView</name>
@@ -1075,14 +1315,6 @@
             <translation>Išskleisti čia</translation>
         </message>
         <message>
-            <source>Compress to ZIP file</source>
-            <translation>Suglaudinti į ZIP failą</translation>
-        </message>
-        <message>
-            <source>Compress…</source>
-            <translation>Suglaudinti…</translation>
-        </message>
-        <message>
             <source>Remove personal details</source>
             <translation>Pašalinti asmeninius duomenis</translation>
         </message>
@@ -1283,10 +1515,6 @@
             <translation>Išvalyti Failų istoriją?</translation>
         </message>
         <message>
-            <source>Home will forget the files you opened recently and the folders you open most. Start's recommended files are cleared too. Your files and favourites stay as they are.</source>
-            <translation>Pradžia pamirš neseniai atidarytus failus ir dažniausiai atidaromus aplankus. Taip pat išvalomi meniu Pradžia rekomenduojami failai. Jūsų failai ir mėgstamiausi lieka tokie, kokie yra.</translation>
-        </message>
-        <message>
             <source>Clear</source>
             <translation>Išvalyti</translation>
         </message>
@@ -1297,6 +1525,269 @@
         <message>
             <source>Move down</source>
             <translation>Perkelti žemyn</translation>
+        </message>
+        <message>
+            <source>Compact view</source>
+            <translation>Kompaktiškas rodinys</translation>
+        </message>
+        <message>
+            <source>Navigation pane</source>
+            <translation>Naršymo sritis</translation>
+        </message>
+        <message>
+            <source>Preview pane</source>
+            <translation>Peržiūros sritis</translation>
+        </message>
+        <message>
+            <source>Status bar</source>
+            <translation>Būsenos juosta</translation>
+        </message>
+        <message>
+            <source>Expand to open folder</source>
+            <translation>Išplėsti iki atidaryto aplanko</translation>
+        </message>
+        <message>
+            <source>Show all folders</source>
+            <translation>Rodyti visus aplankus</translation>
+        </message>
+        <message>
+            <source>Rating</source>
+            <translation>Įvertinimas</translation>
+        </message>
+        <message>
+            <source>Tags</source>
+            <translation>Žymės</translation>
+        </message>
+        <message>
+            <source>Add a cloud drive…</source>
+            <translation>Įtraukti debesies diską…</translation>
+        </message>
+        <message>
+            <source>Calendar</source>
+            <translation>Kalendorius</translation>
+        </message>
+        <message>
+            <source>Contact</source>
+            <translation>Kontaktas</translation>
+        </message>
+        <message>
+            <source>Document</source>
+            <translation>Dokumentas</translation>
+        </message>
+        <message>
+            <source>Email</source>
+            <translation>El. paštas</translation>
+        </message>
+        <message>
+            <source>Link</source>
+            <translation>Saitas</translation>
+        </message>
+        <message>
+            <source>Music</source>
+            <translation>Muzika</translation>
+        </message>
+        <message>
+            <source>Picture</source>
+            <translation>Paveikslėlis</translation>
+        </message>
+        <message>
+            <source>Playlist</source>
+            <translation>Grojaraštis</translation>
+        </message>
+        <message>
+            <source>Program</source>
+            <translation>Programa</translation>
+        </message>
+        <message>
+            <source>Video</source>
+            <translation>Vaizdo įrašas</translation>
+        </message>
+        <message>
+            <source>Today</source>
+            <translation>Šiandien</translation>
+        </message>
+        <message>
+            <source>Yesterday</source>
+            <translation>Vakar</translation>
+        </message>
+        <message>
+            <source>This week</source>
+            <translation>Šią savaitę</translation>
+        </message>
+        <message>
+            <source>Last week</source>
+            <translation>Praėjusią savaitę</translation>
+        </message>
+        <message>
+            <source>This month</source>
+            <translation>Šį mėnesį</translation>
+        </message>
+        <message>
+            <source>Last month</source>
+            <translation>Praėjusį mėnesį</translation>
+        </message>
+        <message>
+            <source>This year</source>
+            <translation>Šiais metais</translation>
+        </message>
+        <message>
+            <source>Last year</source>
+            <translation>Praėjusiais metais</translation>
+        </message>
+        <message>
+            <source>Empty (0 KB)</source>
+            <translation>Tuščias (0 KB)</translation>
+        </message>
+        <message>
+            <source>Tiny (0 to 16 KB)</source>
+            <translation>Mažytis (nuo 0 iki 16 KB)</translation>
+        </message>
+        <message>
+            <source>Small (16 KB to 1 MB)</source>
+            <translation>Mažas (nuo 16 KB iki 1 MB)</translation>
+        </message>
+        <message>
+            <source>Medium (1 to 128 MB)</source>
+            <translation>Vidutinis (nuo 1 iki 128 MB)</translation>
+        </message>
+        <message>
+            <source>Large (128 MB to 1 GB)</source>
+            <translation>Didelis (nuo 128 MB iki 1 GB)</translation>
+        </message>
+        <message>
+            <source>Huge (1 to 4 GB)</source>
+            <translation>Labai didelis (nuo 1 iki 4 GB)</translation>
+        </message>
+        <message>
+            <source>Gigantic (over 4 GB)</source>
+            <translation>Milžiniškas (daugiau nei 4 GB)</translation>
+        </message>
+        <message>
+            <source>Folder path</source>
+            <translation>Aplanko kelias</translation>
+        </message>
+        <message>
+            <source>Clear search history</source>
+            <translation>Valyti ieškos istoriją</translation>
+        </message>
+        <message>
+            <source>Kind</source>
+            <translation>Rūšis</translation>
+        </message>
+        <message>
+            <source>Other properties</source>
+            <translation>Kitos ypatybės</translation>
+        </message>
+        <message>
+            <source>Recent searches</source>
+            <translation>Naujausios ieškos</translation>
+        </message>
+        <message>
+            <source>Advanced options</source>
+            <translation>Išplėstinės parinktys</translation>
+        </message>
+        <message>
+            <source>File contents</source>
+            <translation>Failų turinys</translation>
+        </message>
+        <message>
+            <source>Change indexed locations</source>
+            <translation>Keisti indeksuojamas vietas</translation>
+        </message>
+        <message>
+            <source>Connect</source>
+            <translation>Prijungti</translation>
+        </message>
+        <message>
+            <source>Remove</source>
+            <translation>Šalinti</translation>
+        </message>
+        <message>
+            <source>Move tab to new window</source>
+            <translation>Perkelti skirtuką į naują langą</translation>
+        </message>
+        <message>
+            <source>Always keep on this device</source>
+            <translation>Visada laikyti šiame įrenginyje</translation>
+        </message>
+        <message>
+            <source>Free up space</source>
+            <translation>Atlaisvinti vietos</translation>
+        </message>
+        <message>
+            <source>ZIP File</source>
+            <translation>ZIP failas</translation>
+        </message>
+        <message>
+            <source>7z File</source>
+            <translation>7z failas</translation>
+        </message>
+        <message>
+            <source>TAR File</source>
+            <translation>TAR failas</translation>
+        </message>
+        <message>
+            <source>Additional options</source>
+            <translation>Papildomos parinktys</translation>
+        </message>
+        <message>
+            <source>Compress to</source>
+            <translation>Suglaudinti į</translation>
+        </message>
+        <message>
+            <source>Manage collection</source>
+            <translation>Tvarkyti kolekciją</translation>
+        </message>
+        <message>
+            <source>Collapse</source>
+            <translation>Sutraukti</translation>
+        </message>
+        <message>
+            <source>Expand</source>
+            <translation>Išplėsti</translation>
+        </message>
+        <message>
+            <source>All collections</source>
+            <translation>Visos kolekcijos</translation>
+        </message>
+        <message>
+            <source>Pane width</source>
+            <translation>Srities plotis</translation>
+        </message>
+        <message>
+            <source>Home will forget the files you opened recently and the folders you open most. Start's recommended files and recent searches are cleared too. Your files and favourites stay as they are.</source>
+            <translation>Pradžia pamirš neseniai atidarytus failus ir dažniausiai atidaromus aplankus. Taip pat bus išvalyti meniu Pradžia rekomenduojami failai ir naujausios ieškos. Jūsų failai ir mėgstamiausi liks nepakitę.</translation>
+        </message>
+        <message>
+            <source>Remove this cloud drive?</source>
+            <translation>Pašalinti šį debesies diską?</translation>
+        </message>
+        <message>
+            <source>Files will sign out of it and forget the copies kept on this PC. Everything stays in the cloud, and you can add the drive again at any time.</source>
+            <translation>Failai atsijungs nuo jo ir pamirš šiame kompiuteryje laikomas kopijas. Viskas lieka debesyje, o diską bet kada galite vėl įtraukti.</translation>
+        </message>
+    </context>
+    <context>
+        <name>FolderLook</name>
+        <message>
+            <source>Pictures (%1)</source>
+            <translation>Paveikslėliai (%1)</translation>
+        </message>
+        <message>
+            <source>Choose a picture for this folder</source>
+            <translation>Pasirinkite šio aplanko paveikslėlį</translation>
+        </message>
+        <message>
+            <source>That file isn't a picture Files can show.</source>
+            <translation>Šis failas nėra paveikslėlis, kurį Failai gali parodyti.</translation>
+        </message>
+        <message>
+            <source>Choose an icon for this folder</source>
+            <translation>Pasirinkite šio aplanko piktogramą</translation>
+        </message>
+        <message>
+            <source>The picture couldn't be copied into the folder.</source>
+            <translation>Paveikslėlio nepavyko nukopijuoti į aplanką.</translation>
         </message>
     </context>
     <context>
@@ -1549,6 +2040,73 @@
             <source>Recent</source>
             <translation>Naujausi</translation>
         </message>
+        <message>
+            <source>Tags</source>
+            <translation>Žymės</translation>
+        </message>
+        <message>
+            <source>Rating</source>
+            <translation>Įvertinimas</translation>
+        </message>
+        <message>
+            <source>Gallery</source>
+            <translation>Galerija</translation>
+        </message>
+        <message>
+            <source>Date taken</source>
+            <translation>Fotografavimo data</translation>
+        </message>
+        <message>
+            <source>Cloud drive</source>
+            <translation>Debesies diskas</translation>
+        </message>
+        <message>
+            <source>Portable device</source>
+            <translation>Nešiojamasis įrenginys</translation>
+        </message>
+        <message>
+            <source>Files stay online until you open them</source>
+            <translation>Failai lieka internete, kol juos atidarote</translation>
+        </message>
+        <message>
+            <source>Disconnected, open it to connect</source>
+            <translation>Atjungta, atidarykite, kad prijungtumėte</translation>
+        </message>
+        <message>
+            <source>Connected by USB</source>
+            <translation>Prijungta per USB</translation>
+        </message>
+        <message>
+            <source>Unrated</source>
+            <translation>Neįvertinta</translation>
+        </message>
+        <message>
+            <source>1 star</source>
+            <translation>1 žvaigždutė</translation>
+        </message>
+        <message numerus="yes">
+            <source>%Ln stars</source>
+            <translation>
+                <numerusform>%Ln žvaigždutė</numerusform>
+                <numerusform>%Ln žvaigždutės</numerusform>
+                <numerusform>%Ln žvaigždučių</numerusform>
+            </translation>
+        </message>
+        <message>
+            <source>Unspecified</source>
+            <translation>Nenurodyta</translation>
+        </message>
+        <message>
+            <source>Date unknown</source>
+            <translation>Data nežinoma</translation>
+        </message>
+    </context>
+    <context>
+        <name>FolderTree</name>
+        <message>
+            <source>Desktop</source>
+            <translation>Darbalaukis</translation>
+        </message>
     </context>
     <context>
         <name>Format</name>
@@ -1790,6 +2348,59 @@
         </message>
     </context>
     <context>
+        <name>Gallery</name>
+        <message>
+            <source>Pictures</source>
+            <translation>Paveikslėliai</translation>
+        </message>
+        <message>
+            <source>Add folder to Gallery</source>
+            <translation>Įtraukti aplanką į galeriją</translation>
+        </message>
+    </context>
+    <context>
+        <name>GalleryCollectionDialog</name>
+        <message>
+            <source>Gallery locations</source>
+            <translation>Galerijos vietos</translation>
+        </message>
+        <message>
+            <source>Gallery shows the pictures and videos in these folders and every folder inside them.</source>
+            <translation>Galerijoje rodomi šių aplankų ir visų jų poaplankių paveikslėliai ir vaizdo įrašai.</translation>
+        </message>
+        <message>
+            <source>No folders yet.</source>
+            <translation>Aplankų dar nėra.</translation>
+        </message>
+        <message>
+            <source>Remove</source>
+            <translation>Šalinti</translation>
+        </message>
+        <message>
+            <source>Remove %1</source>
+            <translation>Šalinti %1</translation>
+        </message>
+        <message>
+            <source>Add folder</source>
+            <translation>Įtraukti aplanką</translation>
+        </message>
+        <message>
+            <source>Done</source>
+            <translation>Atlikta</translation>
+        </message>
+    </context>
+    <context>
+        <name>GalleryView</name>
+        <message>
+            <source>%1, %2</source>
+            <translation>%1, %2</translation>
+        </message>
+        <message>
+            <source>Timeline</source>
+            <translation>Laiko juosta</translation>
+        </message>
+    </context>
+    <context>
         <name>GroupHeader</name>
         <message>
             <source>%1, %2</source>
@@ -2025,6 +2636,17 @@
         </message>
     </context>
     <context>
+        <name>Permissions</name>
+        <message>
+            <source>Everyone else</source>
+            <translation>Visi kiti</translation>
+        </message>
+        <message>
+            <source>The permissions couldn't be changed. You may need an administrator's permission.</source>
+            <translation>Teisių pakeisti nepavyko. Gali reikėti administratoriaus leidimo.</translation>
+        </message>
+    </context>
+    <context>
         <name>PlacesModel</name>
         <message>
             <source>Home</source>
@@ -2065,6 +2687,56 @@
         <message>
             <source>Phone</source>
             <translation>Telefonas</translation>
+        </message>
+        <message>
+            <source>Gallery</source>
+            <translation>Galerija</translation>
+        </message>
+    </context>
+    <context>
+        <name>PreviewArea</name>
+        <message>
+            <source>Loading preview…</source>
+            <translation>Įkeliama peržiūra…</translation>
+        </message>
+        <message>
+            <source>Pause</source>
+            <translation>Pristabdyti</translation>
+        </message>
+        <message>
+            <source>Play</source>
+            <translation>Leisti</translation>
+        </message>
+        <message>
+            <source>Position</source>
+            <translation>Padėtis</translation>
+        </message>
+        <message>
+            <source>This cannot be played here.</source>
+            <translation>Čia to paleisti negalima.</translation>
+        </message>
+        <message>
+            <source>Showing the first 200 KB. Open the file to read the rest.</source>
+            <translation>Rodomi pirmieji 200 KB. Atidarykite failą, kad perskaitytumėte likusią dalį.</translation>
+        </message>
+        <message>
+            <source>No preview available.</source>
+            <translation>Peržiūra negalima.</translation>
+        </message>
+        <message>
+            <source>Modified %1</source>
+            <translation>Modifikuota %1</translation>
+        </message>
+    </context>
+    <context>
+        <name>PreviewPane</name>
+        <message>
+            <source>Select a single file to preview.</source>
+            <translation>Pasirinkite vieną failą, kad jį peržiūrėtumėte.</translation>
+        </message>
+        <message>
+            <source>Select a file to preview.</source>
+            <translation>Pasirinkite failą, kad jį peržiūrėtumėte.</translation>
         </message>
     </context>
     <context>
@@ -2212,18 +2884,6 @@
             <translation>Keisti, kas gali</translation>
         </message>
         <message>
-            <source>On this computer</source>
-            <translation>Šiame kompiuteryje</translation>
-        </message>
-        <message>
-            <source>Other people who use this computer can open it</source>
-            <translation>Kiti šį kompiuterį naudojantys asmenys gali jį atidaryti</translation>
-        </message>
-        <message>
-            <source>Only %1, who owns it, can change this.</source>
-            <translation>Tai gali keisti tik %1, kuris yra savininkas.</translation>
-        </message>
-        <message>
             <source>On your network</source>
             <translation>Jūsų tinkle</translation>
         </message>
@@ -2279,6 +2939,18 @@
             <source>OK</source>
             <translation>Gerai</translation>
         </message>
+        <message>
+            <source>Digital Signatures</source>
+            <translation>Skaitmeniniai parašai</translation>
+        </message>
+        <message>
+            <source>Security</source>
+            <translation>Sauga</translation>
+        </message>
+        <message>
+            <source>Customise</source>
+            <translation>Tinkinti</translation>
+        </message>
     </context>
     <context>
         <name>QuickAccess</name>
@@ -2308,30 +2980,6 @@
         <message>
             <source>Open with…</source>
             <translation>Atidaryti naudojant…</translation>
-        </message>
-        <message>
-            <source>Pause</source>
-            <translation>Pristabdyti</translation>
-        </message>
-        <message>
-            <source>Play</source>
-            <translation>Groti</translation>
-        </message>
-        <message>
-            <source>Position</source>
-            <translation>Pozicija</translation>
-        </message>
-        <message>
-            <source>This cannot be played here.</source>
-            <translation>To čia atkurti negalima.</translation>
-        </message>
-        <message>
-            <source>Showing the first 200 KB. Open the file to read the rest.</source>
-            <translation>Rodomi pirmieji 200 KB. Atidarykite failą, kad perskaitytumėte likusį turinį.</translation>
-        </message>
-        <message>
-            <source>Modified %1</source>
-            <translation>Pakeista %1</translation>
         </message>
     </context>
     <context>
@@ -2611,6 +3259,117 @@
         </message>
     </context>
     <context>
+        <name>SecurityPage</name>
+        <message>
+            <source>Full control</source>
+            <translation>Visiškas valdymas</translation>
+        </message>
+        <message>
+            <source>Modify</source>
+            <translation>Keisti</translation>
+        </message>
+        <message>
+            <source>Read &amp; execute</source>
+            <translation>Skaityti ir vykdyti</translation>
+        </message>
+        <message>
+            <source>Read</source>
+            <translation>Skaityti</translation>
+        </message>
+        <message>
+            <source>Write</source>
+            <translation>Rašyti</translation>
+        </message>
+        <message>
+            <source>This drive doesn't keep Linux permissions, so everyone who can open the drive can open and change what is on it. Drives formatted as FAT32, exFAT or NTFS, and network folders, work this way.</source>
+            <translation>Šis diskas nesaugo „Linux“ teisių, todėl kiekvienas, galintis atidaryti diską, gali atidaryti ir keisti jo turinį. Taip veikia FAT32, exFAT arba NTFS formatu suformatuoti diskai ir tinklo aplankai.</translation>
+        </message>
+        <message>
+            <source>Permissions can only be shown for items stored on this computer.</source>
+            <translation>Teises galima rodyti tik elementams, saugomiems šiame kompiuteryje.</translation>
+        </message>
+        <message>
+            <source>Object name</source>
+            <translation>Objekto pavadinimas</translation>
+        </message>
+        <message>
+            <source>Owner</source>
+            <translation>Savininkas</translation>
+        </message>
+        <message>
+            <source>Change</source>
+            <translation>Keisti</translation>
+        </message>
+        <message>
+            <source>No one else has an account on this computer</source>
+            <translation>Niekas kitas neturi paskyros šiame kompiuteryje</translation>
+        </message>
+        <message>
+            <source>Group or user names</source>
+            <translation>Grupių arba vartotojų vardai</translation>
+        </message>
+        <message>
+            <source>%1, owner</source>
+            <translation>%1, savininkas</translation>
+        </message>
+        <message>
+            <source>%1, the item's group</source>
+            <translation>%1, elemento grupė</translation>
+        </message>
+        <message>
+            <source>Add…</source>
+            <translation>Įtraukti…</translation>
+        </message>
+        <message>
+            <source>Everyone on this computer is already listed</source>
+            <translation>Visi šio kompiuterio vartotojai jau yra sąraše</translation>
+        </message>
+        <message>
+            <source>Remove</source>
+            <translation>Šalinti</translation>
+        </message>
+        <message>
+            <source>Permissions for %1</source>
+            <translation>Teisės: %1</translation>
+        </message>
+        <message>
+            <source>everyone else</source>
+            <translation>visi kiti</translation>
+        </message>
+        <message>
+            <source>Allow</source>
+            <translation>Leisti</translation>
+        </message>
+        <message>
+            <source>Allow %1</source>
+            <translation>Leisti: %1</translation>
+        </message>
+        <message>
+            <source>Administrators can always open and change it.</source>
+            <translation>Administratoriai visada gali jį atidaryti ir keisti.</translation>
+        </message>
+        <message>
+            <source>Only %1, who owns it, can change the permissions of the people and groups added to it.</source>
+            <translation>Tik savininkas %1 gali keisti jam įtrauktų žmonių ir grupių teises.</translation>
+        </message>
+        <message>
+            <source>To change permissions, select Edit.</source>
+            <translation>Norėdami keisti teises, pasirinkite Redaguoti.</translation>
+        </message>
+        <message>
+            <source>Edit…</source>
+            <translation>Redaguoti…</translation>
+        </message>
+        <message>
+            <source>Your changes are kept when you select OK, after an administrator's password.</source>
+            <translation>Jūsų pakeitimai bus įrašyti, kai pasirinksite Gerai ir įvesite administratoriaus slaptažodį.</translation>
+        </message>
+        <message>
+            <source>Your changes are kept when you select OK.</source>
+            <translation>Jūsų pakeitimai bus įrašyti, kai pasirinksite Gerai.</translation>
+        </message>
+    </context>
+    <context>
         <name>Sharer</name>
         <message>
             <source>That way of sharing is not available any more. Pick another from the Share menu.</source>
@@ -2674,6 +3433,80 @@
             <source>Sidebar width</source>
             <translation>Šoninės juostos plotis</translation>
         </message>
+        <message>
+            <source>Expanded</source>
+            <translation>Išplėsta</translation>
+        </message>
+        <message>
+            <source>Collapsed</source>
+            <translation>Sutraukta</translation>
+        </message>
+    </context>
+    <context>
+        <name>SignaturesPage</name>
+        <message>
+            <source>Signature list</source>
+            <translation>Parašų sąrašas</translation>
+        </message>
+        <message>
+            <source>Name of signer</source>
+            <translation>Pasirašiusiojo vardas</translation>
+        </message>
+        <message>
+            <source>Digest algorithm</source>
+            <translation>Santraukos algoritmas</translation>
+        </message>
+        <message>
+            <source>Timestamp</source>
+            <translation>Laiko žyma</translation>
+        </message>
+        <message>
+            <source>Not available</source>
+            <translation>Nepasiekiama</translation>
+        </message>
+        <message>
+            <source>This digital signature is OK.</source>
+            <translation>Šis skaitmeninis parašas tinkamas.</translation>
+        </message>
+        <message>
+            <source>This digital signature is not valid. The file may have been changed since it was signed, or the signer isn't one Wild OS trusts.</source>
+            <translation>Šis skaitmeninis parašas negalioja. Failas galėjo būti pakeistas po pasirašymo arba Wild OS nepasitiki pasirašiusiuoju.</translation>
+        </message>
+        <message>
+            <source>Signed by</source>
+            <translation>Pasirašė</translation>
+        </message>
+        <message>
+            <source>Issued by</source>
+            <translation>Išdavė</translation>
+        </message>
+        <message>
+            <source>Signing time</source>
+            <translation>Pasirašymo laikas</translation>
+        </message>
+        <message>
+            <source>Checked against the certificate authorities Wild OS trusts, without going online, so a certificate withdrawn since is not caught.</source>
+            <translation>Patikrinta pagal sertifikavimo institucijas, kuriomis pasitiki Wild OS, neprisijungus prie interneto, todėl vėliau atšauktas sertifikatas neaptinkamas.</translation>
+        </message>
+    </context>
+    <context>
+        <name>Stars</name>
+        <message>
+            <source>Rating</source>
+            <translation>Įvertinimas</translation>
+        </message>
+        <message>
+            <source>Multiple values</source>
+            <translation>Kelios reikšmės</translation>
+        </message>
+        <message>
+            <source>%1 of 5 stars</source>
+            <translation>%1 iš 5 žvaigždučių</translation>
+        </message>
+        <message>
+            <source>Unrated</source>
+            <translation>Neįvertinta</translation>
+        </message>
     </context>
     <context>
         <name>StatusBar</name>
@@ -2712,6 +3545,99 @@
         <message>
             <source>Icons</source>
             <translation>Piktogramos</translation>
+        </message>
+        <message>
+            <source>Showing the first %L1 results. Add words or filters to narrow the search.</source>
+            <translation>Rodomi pirmieji %L1 rezultatai. Įtraukite žodžių arba filtrų, kad susiaurintumėte iešką.</translation>
+        </message>
+    </context>
+    <context>
+        <name>TagsField</name>
+        <message>
+            <source>Add a tag</source>
+            <translation>Įtraukti žymę</translation>
+        </message>
+        <message>
+            <source>Remove %1</source>
+            <translation>Šalinti %1</translation>
+        </message>
+        <message>
+            <source>Tags</source>
+            <translation>Žymės</translation>
+        </message>
+        <message>
+            <source>Suggested tags</source>
+            <translation>Siūlomos žymės</translation>
+        </message>
+    </context>
+    <context>
+        <name>UserDetails</name>
+        <message>
+            <source>(Multiple values)</source>
+            <translation>(Kelios reikšmės)</translation>
+        </message>
+        <message>
+            <source>Title</source>
+            <translation>Pavadinimas</translation>
+        </message>
+        <message>
+            <source>Add a title</source>
+            <translation>Įtraukti pavadinimą</translation>
+        </message>
+        <message>
+            <source>Rating</source>
+            <translation>Įvertinimas</translation>
+        </message>
+        <message>
+            <source>Tags</source>
+            <translation>Žymės</translation>
+        </message>
+        <message>
+            <source>Add a tag</source>
+            <translation>Įtraukti žymę</translation>
+        </message>
+        <message>
+            <source>Comments</source>
+            <translation>Komentarai</translation>
+        </message>
+        <message>
+            <source>Add comments</source>
+            <translation>Įtraukti komentarų</translation>
+        </message>
+        <message>
+            <source>Authors</source>
+            <translation>Autoriai</translation>
+        </message>
+        <message>
+            <source>Add an author</source>
+            <translation>Įtraukti autorių</translation>
+        </message>
+    </context>
+    <context>
+        <name>UserMeta</name>
+        <message>
+            <source>Tags, ratings and comments can only be kept on items stored on this computer.</source>
+            <translation>Žymės, įvertinimai ir komentarai gali būti saugomi tik elementams, saugomiems šiame kompiuteryje.</translation>
+        </message>
+        <message>
+            <source>This drive can't keep tags, ratings or comments. Drives formatted as FAT32 or exFAT, and network folders, have nowhere to store them.</source>
+            <translation>Šis diskas negali saugoti žymių, įvertinimų ar komentarų. FAT32 arba exFAT formatu suformatuotuose diskuose ir tinklo aplankuose nėra kur jų saugoti.</translation>
+        </message>
+        <message>
+            <source>You can't change this item, so its tags and rating can't be changed either.</source>
+            <translation>Negalite keisti šio elemento, todėl negalima keisti ir jo žymių bei įvertinimo.</translation>
+        </message>
+        <message>
+            <source>You can't change some of these items, so their tags and ratings can't be changed either.</source>
+            <translation>Negalite keisti kai kurių šių elementų, todėl negalima keisti ir jų žymių bei įvertinimų.</translation>
+        </message>
+        <message>
+            <source>That is too long to keep with the file. Try something shorter.</source>
+            <translation>Tai per ilga, kad būtų laikoma su failu. Pabandykite trumpiau.</translation>
+        </message>
+        <message>
+            <source>The details couldn't be saved.</source>
+            <translation>Informacijos įrašyti nepavyko.</translation>
         </message>
     </context>
     <context>

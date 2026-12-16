@@ -37,6 +37,135 @@
         </message>
     </context>
     <context>
+        <name>CloudBadge</name>
+        <message>
+            <source>Available when online</source>
+            <translation>ఆన్‌లైన్‌లో ఉన్నప్పుడు అందుబాటులో ఉంటుంది</translation>
+        </message>
+        <message>
+            <source>Available on this device</source>
+            <translation>ఈ పరికరంలో అందుబాటులో ఉంది</translation>
+        </message>
+        <message>
+            <source>Always available on this device</source>
+            <translation>ఈ పరికరంలో ఎల్లప్పుడూ అందుబాటులో ఉంటుంది</translation>
+        </message>
+        <message>
+            <source>Sync pending</source>
+            <translation>సింక్ పెండింగ్‌లో ఉంది</translation>
+        </message>
+    </context>
+    <context>
+        <name>CloudDriveDialog</name>
+        <message>
+            <source>Add a cloud drive</source>
+            <translation>క్లౌడ్ డ్రైవ్‌ను జోడించు</translation>
+        </message>
+        <message>
+            <source>Your files show in a folder in Home and stay online until you open them.</source>
+            <translation>మీ ఫైల్‌లు హోమ్‌లోని ఒక ఫోల్డర్‌లో కనిపిస్తాయి, మీరు తెరిచే వరకు ఆన్‌లైన్‌లోనే ఉంటాయి.</translation>
+        </message>
+        <message>
+            <source>Sign in and allow access in your browser, then come back here.</source>
+            <translation>మీ బ్రౌజర్‌లో సైన్ ఇన్ చేసి యాక్సెస్‌ను అనుమతించండి, ఆపై ఇక్కడికి తిరిగి రండి.</translation>
+        </message>
+        <message>
+            <source>Connecting your drive…</source>
+            <translation>మీ డ్రైవ్‌ను కనెక్ట్ చేస్తోంది…</translation>
+        </message>
+        <message>
+            <source>A Microsoft account, personal or from work or school</source>
+            <translation>Microsoft ఖాతా, వ్యక్తిగతమైనది లేదా ఆఫీసు లేదా పాఠశాలది</translation>
+        </message>
+        <message>
+            <source>A Google account</source>
+            <translation>Google ఖాతా</translation>
+        </message>
+        <message>
+            <source>A Dropbox account</source>
+            <translation>Dropbox ఖాతా</translation>
+        </message>
+        <message>
+            <source>Waiting for you to sign in…</source>
+            <translation>మీరు సైన్ ఇన్ చేయడం కోసం వేచి ఉంది…</translation>
+        </message>
+        <message>
+            <source>Opening %1…</source>
+            <translation>%1ని తెరుస్తోంది…</translation>
+        </message>
+        <message>
+            <source>If your browser didn't open, open this page in it: %1</source>
+            <translation>మీ బ్రౌజర్ తెరుచుకోకపోతే, ఈ పేజీని అందులో తెరవండి: %1</translation>
+        </message>
+        <message>
+            <source>Cloud drives need rclone, which is not installed on this PC.</source>
+            <translation>క్లౌడ్ డ్రైవ్‌లకు rclone అవసరం, అది ఈ PCలో ఇన్‌స్టాల్ చేయబడలేదు.</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>రద్దు చేయి</translation>
+        </message>
+        <message>
+            <source>Sign in</source>
+            <translation>సైన్ ఇన్ చేయి</translation>
+        </message>
+        <message>
+            <source>Open sign-in page</source>
+            <translation>సైన్-ఇన్ పేజీని తెరువు</translation>
+        </message>
+    </context>
+    <context>
+        <name>CloudDrives</name>
+        <message>
+            <source>Cloud drives can't be used on this PC right now. Restart it and try again.</source>
+            <translation>ప్రస్తుతం ఈ PCలో క్లౌడ్ డ్రైవ్‌లను ఉపయోగించడం సాధ్యం కాదు. దీన్ని పునఃప్రారంభించి మళ్లీ ప్రయత్నించండి.</translation>
+        </message>
+        <message>
+            <source>Cloud drives need rclone, which is not installed on this PC.</source>
+            <translation>క్లౌడ్ డ్రైవ్‌లకు rclone అవసరం, అది ఈ PCలో ఇన్‌స్టాల్ చేయబడలేదు.</translation>
+        </message>
+        <message>
+            <source>You weren't signed in. Try again, and finish signing in in your browser.</source>
+            <translation>మీరు సైన్ ఇన్ కాలేదు. మళ్లీ ప్రయత్నించి, మీ బ్రౌజర్‌లో సైన్ ఇన్ చేయడం పూర్తి చేయండి.</translation>
+        </message>
+        <message>
+            <source>You're signed in, but the drive couldn't connect. Check that you're online, then open it from the sidebar.</source>
+            <translation>మీరు సైన్ ఇన్ చేశారు, కానీ డ్రైవ్ కనెక్ట్ కాలేకపోయింది. మీరు ఆన్‌లైన్‌లో ఉన్నారో లేదో తనిఖీ చేసి, ఆపై సైడ్‌బార్ నుండి దాన్ని తెరవండి.</translation>
+        </message>
+        <message>
+            <source>There's no free folder for this drive in your Home folder.</source>
+            <translation>మీ హోమ్ ఫోల్డర్‌లో ఈ డ్రైవ్ కోసం ఖాళీ ఫోల్డర్ ఏదీ లేదు.</translation>
+        </message>
+        <message>
+            <source>The cloud drive couldn't be added. Try again in a moment.</source>
+            <translation>క్లౌడ్ డ్రైవ్‌ను జోడించడం సాధ్యం కాలేదు. కొద్దిసేపటి తర్వాత మళ్లీ ప్రయత్నించండి.</translation>
+        </message>
+        <message>
+            <source>%1 can't connect because its folder in Home isn't empty. Move what is in it somewhere else, then try again.</source>
+            <translation>హోమ్‌లోని దాని ఫోల్డర్ ఖాళీగా లేనందున %1 కనెక్ట్ కాలేదు. అందులో ఉన్నవాటిని వేరే చోటికి తరలించి, మళ్లీ ప్రయత్నించండి.</translation>
+        </message>
+        <message>
+            <source>%1 couldn't connect. Check that you're online and try again.</source>
+            <translation>%1 కనెక్ట్ కాలేకపోయింది. మీరు ఆన్‌లైన్‌లో ఉన్నారో లేదో తనిఖీ చేసి మళ్లీ ప్రయత్నించండి.</translation>
+        </message>
+        <message>
+            <source>%1 is still in use. Close any files or apps using it, then try again.</source>
+            <translation>%1 ఇంకా ఉపయోగంలో ఉంది. దాన్ని ఉపయోగిస్తున్న ఫైల్‌లను లేదా యాప్‌లను మూసివేసి, మళ్లీ ప్రయత్నించండి.</translation>
+        </message>
+        <message>
+            <source>Some files in %1 haven't finished uploading. Connect it and wait for them, then remove it.</source>
+            <translation>%1లోని కొన్ని ఫైల్‌లు ఇంకా అప్‌లోడ్ కావడం పూర్తి కాలేదు. దాన్ని కనెక్ట్ చేసి అవి పూర్తయ్యే వరకు వేచి ఉండండి, ఆపై దాన్ని తీసివేయండి.</translation>
+        </message>
+        <message>
+            <source>%1 couldn't be removed. Try again in a moment.</source>
+            <translation>%1ని తీసివేయడం సాధ్యం కాలేదు. కొద్దిసేపటి తర్వాత మళ్లీ ప్రయత్నించండి.</translation>
+        </message>
+        <message>
+            <source>Some files are still uploading, so they stay on this PC until they're done.</source>
+            <translation>కొన్ని ఫైల్‌లు ఇంకా అప్‌లోడ్ అవుతున్నాయి, కాబట్టి అవి పూర్తయ్యే వరకు ఈ PCలోనే ఉంటాయి.</translation>
+        </message>
+    </context>
+    <context>
         <name>CommandBar</name>
         <message>
             <source>New</source>
@@ -102,6 +231,18 @@
             <source>Rewind</source>
             <translation>రివైండ్</translation>
         </message>
+        <message>
+            <source>Collection</source>
+            <translation>సేకరణ</translation>
+        </message>
+        <message>
+            <source>Search options</source>
+            <translation>శోధన ఎంపికలు</translation>
+        </message>
+        <message>
+            <source>Close search</source>
+            <translation>శోధనను మూసివేయి</translation>
+        </message>
     </context>
     <context>
         <name>ComputerView</name>
@@ -140,6 +281,89 @@
         <message>
             <source>Eject %1</source>
             <translation>%1ను ఎజెక్ట్ చేయి</translation>
+        </message>
+    </context>
+    <context>
+        <name>CustomizePage</name>
+        <message>
+            <source>General items</source>
+            <translation>సాధారణ అంశాలు</translation>
+        </message>
+        <message>
+            <source>Documents</source>
+            <translation>పత్రాలు</translation>
+        </message>
+        <message>
+            <source>Pictures</source>
+            <translation>చిత్రాలు</translation>
+        </message>
+        <message>
+            <source>Music</source>
+            <translation>సంగీతం</translation>
+        </message>
+        <message>
+            <source>Videos</source>
+            <translation>వీడియోలు</translation>
+        </message>
+        <message>
+            <source>What kind of folder do you want?</source>
+            <translation>మీకు ఎలాంటి ఫోల్డర్ కావాలి?</translation>
+        </message>
+        <message>
+            <source>Optimise this folder for</source>
+            <translation>ఈ ఫోల్డర్‌ను దీని కోసం ఆప్టిమైజ్ చేయి</translation>
+        </message>
+        <message>
+            <source>Also apply this template to all subfolders</source>
+            <translation>ఈ టెంప్లేట్‌ను అన్ని సబ్‌ఫోల్డర్‌లకు కూడా వర్తింపజేయి</translation>
+        </message>
+        <message>
+            <source>Opens with the view chosen for photo and video folders, large icons unless another was applied to all of them.</source>
+            <translation>ఫోటో మరియు వీడియో ఫోల్డర్‌ల కోసం ఎంచుకున్న వీక్షణలో తెరుచుకుంటుంది, అన్నింటికీ వేరే వీక్షణ వర్తింపజేయకపోతే పెద్ద చిహ్నాలు.</translation>
+        </message>
+        <message>
+            <source>Opens with the view chosen for everyday folders, medium icons unless another was applied to all of them.</source>
+            <translation>రోజువారీ ఫోల్డర్‌ల కోసం ఎంచుకున్న వీక్షణలో తెరుచుకుంటుంది, అన్నింటికీ వేరే వీక్షణ వర్తింపజేయకపోతే మధ్యస్థ చిహ్నాలు.</translation>
+        </message>
+        <message>
+            <source>Folder pictures</source>
+            <translation>ఫోల్డర్ చిత్రాలు</translation>
+        </message>
+        <message>
+            <source>Choose a picture to show on this folder's icon in large icon views.</source>
+            <translation>పెద్ద చిహ్నాల వీక్షణలలో ఈ ఫోల్డర్ చిహ్నంపై చూపడానికి ఒక చిత్రాన్ని ఎంచుకో.</translation>
+        </message>
+        <message>
+            <source>Choose file…</source>
+            <translation>ఫైల్‌ను ఎంచుకో…</translation>
+        </message>
+        <message>
+            <source>Restore default</source>
+            <translation>డిఫాల్ట్‌ను పునరుద్ధరించు</translation>
+        </message>
+        <message>
+            <source>Folder icons</source>
+            <translation>ఫోల్డర్ చిహ్నాలు</translation>
+        </message>
+        <message>
+            <source>Change the icon the folder shows in every view. Other apps that follow KDE's folder settings show it too.</source>
+            <translation>ప్రతి వీక్షణలో ఫోల్డర్ చూపే చిహ్నాన్ని మార్చు. KDE ఫోల్డర్ సెట్టింగ్‌లను అనుసరించే ఇతర యాప్‌లు కూడా దాన్ని చూపుతాయి.</translation>
+        </message>
+        <message>
+            <source>Change icon…</source>
+            <translation>చిహ్నాన్ని మార్చు…</translation>
+        </message>
+        <message>
+            <source>Restore defaults</source>
+            <translation>డిఫాల్ట్‌లను పునరుద్ధరించు</translation>
+        </message>
+        <message>
+            <source>Icons</source>
+            <translation>చిహ్నాలు</translation>
+        </message>
+        <message>
+            <source>Browse…</source>
+            <translation>బ్రౌజ్ చేయి…</translation>
         </message>
     </context>
     <context>
@@ -341,6 +565,14 @@
             <source>%1 could not be disconnected. Try again in a moment.</source>
             <translation>%1ని డిస్‌కనెక్ట్ చేయలేకపోయాము. కొద్దిసేపట్లో మళ్లీ ప్రయత్నించండి.</translation>
         </message>
+        <message>
+            <source>Cloud</source>
+            <translation>క్లౌడ్</translation>
+        </message>
+        <message>
+            <source>Portable device</source>
+            <translation>పోర్టబుల్ పరికరం</translation>
+        </message>
     </context>
     <context>
         <name>EmptyState</name>
@@ -375,6 +607,10 @@
         <message>
             <source>Continue</source>
             <translation>కొనసాగించు</translation>
+        </message>
+        <message>
+            <source>No pictures or videos here yet. Add folders with Collection &gt; Manage collection.</source>
+            <translation>ఇక్కడ ఇంకా చిత్రాలు లేదా వీడియోలు లేవు. సేకరణ &gt; సేకరణను నిర్వహించు ద్వారా ఫోల్డర్‌లను జోడించండి.</translation>
         </message>
     </context>
     <context>
@@ -841,6 +1077,10 @@
                 <numerusform>ఫోల్డర్‌లకు ఉన్న %n లింక్‌లు అక్కడికి వెళ్లలేకపోయాయి, ఎందుకంటే ఆ చోటు లింక్‌లను ఉంచలేదు. అవి ఉన్న చోటే ఉన్నాయి.</numerusform>
             </translation>
         </message>
+        <message>
+            <source>You cannot save in this folder, so the compressed file has nowhere to go. Copy the items somewhere of yours first.</source>
+            <translation>మీరు ఈ ఫోల్డర్‌లో సేవ్ చేయలేరు, కాబట్టి కంప్రెస్ చేసిన ఫైల్ వెళ్లడానికి చోటు లేదు. ముందుగా అంశాలను మీ స్వంత స్థానానికి కాపీ చేయండి.</translation>
+        </message>
     </context>
     <context>
         <name>FilesView</name>
@@ -1073,14 +1313,6 @@
             <translation>ఇక్కడ సంగ్రహించు</translation>
         </message>
         <message>
-            <source>Compress to ZIP file</source>
-            <translation>ZIP ఫైల్‌గా కంప్రెస్ చేయి</translation>
-        </message>
-        <message>
-            <source>Compress…</source>
-            <translation>కంప్రెస్ చేయి…</translation>
-        </message>
-        <message>
             <source>Remove personal details</source>
             <translation>వ్యక్తిగత వివరాలను తీసివేయి</translation>
         </message>
@@ -1281,10 +1513,6 @@
             <translation>ఫైళ్ల చరిత్రను క్లియర్ చేయాలా?</translation>
         </message>
         <message>
-            <source>Home will forget the files you opened recently and the folders you open most. Start's recommended files are cleared too. Your files and favourites stay as they are.</source>
-            <translation>మీరు ఇటీవల తెరిచిన ఫైళ్లను మరియు ఎక్కువగా తెరిచే ఫోల్డర్‌లను హోమ్ మర్చిపోతుంది. ప్రారంభం సిఫార్సు చేసే ఫైళ్లు కూడా క్లియర్ అవుతాయి. మీ ఫైళ్లు మరియు ఇష్టమైనవి అలాగే ఉంటాయి.</translation>
-        </message>
-        <message>
             <source>Clear</source>
             <translation>క్లియర్ చేయి</translation>
         </message>
@@ -1295,6 +1523,269 @@
         <message>
             <source>Move down</source>
             <translation>కిందికి జరుపు</translation>
+        </message>
+        <message>
+            <source>Compact view</source>
+            <translation>కాంపాక్ట్ వీక్షణ</translation>
+        </message>
+        <message>
+            <source>Navigation pane</source>
+            <translation>నావిగేషన్ పేన్</translation>
+        </message>
+        <message>
+            <source>Preview pane</source>
+            <translation>ప్రివ్యూ పేన్</translation>
+        </message>
+        <message>
+            <source>Status bar</source>
+            <translation>స్థితి పట్టీ</translation>
+        </message>
+        <message>
+            <source>Expand to open folder</source>
+            <translation>తెరిచిన ఫోల్డర్ వరకు విస్తరించు</translation>
+        </message>
+        <message>
+            <source>Show all folders</source>
+            <translation>అన్ని ఫోల్డర్‌లను చూపించు</translation>
+        </message>
+        <message>
+            <source>Rating</source>
+            <translation>రేటింగ్</translation>
+        </message>
+        <message>
+            <source>Tags</source>
+            <translation>ట్యాగ్‌లు</translation>
+        </message>
+        <message>
+            <source>Add a cloud drive…</source>
+            <translation>క్లౌడ్ డ్రైవ్‌ను జోడించు…</translation>
+        </message>
+        <message>
+            <source>Calendar</source>
+            <translation>క్యాలెండర్</translation>
+        </message>
+        <message>
+            <source>Contact</source>
+            <translation>పరిచయం</translation>
+        </message>
+        <message>
+            <source>Document</source>
+            <translation>పత్రం</translation>
+        </message>
+        <message>
+            <source>Email</source>
+            <translation>ఇమెయిల్</translation>
+        </message>
+        <message>
+            <source>Link</source>
+            <translation>లింక్</translation>
+        </message>
+        <message>
+            <source>Music</source>
+            <translation>సంగీతం</translation>
+        </message>
+        <message>
+            <source>Picture</source>
+            <translation>చిత్రం</translation>
+        </message>
+        <message>
+            <source>Playlist</source>
+            <translation>ప్లేలిస్ట్</translation>
+        </message>
+        <message>
+            <source>Program</source>
+            <translation>ప్రోగ్రామ్</translation>
+        </message>
+        <message>
+            <source>Video</source>
+            <translation>వీడియో</translation>
+        </message>
+        <message>
+            <source>Today</source>
+            <translation>ఈరోజు</translation>
+        </message>
+        <message>
+            <source>Yesterday</source>
+            <translation>నిన్న</translation>
+        </message>
+        <message>
+            <source>This week</source>
+            <translation>ఈ వారం</translation>
+        </message>
+        <message>
+            <source>Last week</source>
+            <translation>గత వారం</translation>
+        </message>
+        <message>
+            <source>This month</source>
+            <translation>ఈ నెల</translation>
+        </message>
+        <message>
+            <source>Last month</source>
+            <translation>గత నెల</translation>
+        </message>
+        <message>
+            <source>This year</source>
+            <translation>ఈ సంవత్సరం</translation>
+        </message>
+        <message>
+            <source>Last year</source>
+            <translation>గత సంవత్సరం</translation>
+        </message>
+        <message>
+            <source>Empty (0 KB)</source>
+            <translation>ఖాళీ (0 KB)</translation>
+        </message>
+        <message>
+            <source>Tiny (0 to 16 KB)</source>
+            <translation>అతి చిన్నది (0 నుండి 16 KB)</translation>
+        </message>
+        <message>
+            <source>Small (16 KB to 1 MB)</source>
+            <translation>చిన్నది (16 KB నుండి 1 MB)</translation>
+        </message>
+        <message>
+            <source>Medium (1 to 128 MB)</source>
+            <translation>మధ్యస్థం (1 నుండి 128 MB)</translation>
+        </message>
+        <message>
+            <source>Large (128 MB to 1 GB)</source>
+            <translation>పెద్దది (128 MB నుండి 1 GB)</translation>
+        </message>
+        <message>
+            <source>Huge (1 to 4 GB)</source>
+            <translation>చాలా పెద్దది (1 నుండి 4 GB)</translation>
+        </message>
+        <message>
+            <source>Gigantic (over 4 GB)</source>
+            <translation>భారీది (4 GB కంటే ఎక్కువ)</translation>
+        </message>
+        <message>
+            <source>Folder path</source>
+            <translation>ఫోల్డర్ పాత్</translation>
+        </message>
+        <message>
+            <source>Clear search history</source>
+            <translation>శోధన చరిత్రను క్లియర్ చేయి</translation>
+        </message>
+        <message>
+            <source>Kind</source>
+            <translation>విధం</translation>
+        </message>
+        <message>
+            <source>Other properties</source>
+            <translation>ఇతర గుణాలు</translation>
+        </message>
+        <message>
+            <source>Recent searches</source>
+            <translation>ఇటీవలి శోధనలు</translation>
+        </message>
+        <message>
+            <source>Advanced options</source>
+            <translation>అధునాతన ఎంపికలు</translation>
+        </message>
+        <message>
+            <source>File contents</source>
+            <translation>ఫైల్ కంటెంట్‌లు</translation>
+        </message>
+        <message>
+            <source>Change indexed locations</source>
+            <translation>సూచిక చేసిన స్థానాలను మార్చు</translation>
+        </message>
+        <message>
+            <source>Connect</source>
+            <translation>కనెక్ట్ చేయి</translation>
+        </message>
+        <message>
+            <source>Remove</source>
+            <translation>తీసివేయి</translation>
+        </message>
+        <message>
+            <source>Move tab to new window</source>
+            <translation>ట్యాబ్‌ను కొత్త విండోకు తరలించు</translation>
+        </message>
+        <message>
+            <source>Always keep on this device</source>
+            <translation>ఎల్లప్పుడూ ఈ పరికరంలో ఉంచు</translation>
+        </message>
+        <message>
+            <source>Free up space</source>
+            <translation>స్థలాన్ని ఖాళీ చేయి</translation>
+        </message>
+        <message>
+            <source>ZIP File</source>
+            <translation>ZIP ఫైల్</translation>
+        </message>
+        <message>
+            <source>7z File</source>
+            <translation>7z ఫైల్</translation>
+        </message>
+        <message>
+            <source>TAR File</source>
+            <translation>TAR ఫైల్</translation>
+        </message>
+        <message>
+            <source>Additional options</source>
+            <translation>అదనపు ఎంపికలు</translation>
+        </message>
+        <message>
+            <source>Compress to</source>
+            <translation>దీనికి కంప్రెస్ చేయి</translation>
+        </message>
+        <message>
+            <source>Manage collection</source>
+            <translation>సేకరణను నిర్వహించు</translation>
+        </message>
+        <message>
+            <source>Collapse</source>
+            <translation>కుదించు</translation>
+        </message>
+        <message>
+            <source>Expand</source>
+            <translation>విస్తరించు</translation>
+        </message>
+        <message>
+            <source>All collections</source>
+            <translation>అన్ని సేకరణలు</translation>
+        </message>
+        <message>
+            <source>Pane width</source>
+            <translation>పేన్ వెడల్పు</translation>
+        </message>
+        <message>
+            <source>Home will forget the files you opened recently and the folders you open most. Start's recommended files and recent searches are cleared too. Your files and favourites stay as they are.</source>
+            <translation>మీరు ఇటీవల తెరిచిన ఫైల్‌లను, ఎక్కువగా తెరిచే ఫోల్డర్‌లను హోమ్ మర్చిపోతుంది. ప్రారంభంలోని సిఫార్సు చేసిన ఫైల్‌లు, ఇటీవలి శోధనలు కూడా క్లియర్ అవుతాయి. మీ ఫైల్‌లు, ఇష్టమైనవి అలాగే ఉంటాయి.</translation>
+        </message>
+        <message>
+            <source>Remove this cloud drive?</source>
+            <translation>ఈ క్లౌడ్ డ్రైవ్‌ను తీసివేయాలా?</translation>
+        </message>
+        <message>
+            <source>Files will sign out of it and forget the copies kept on this PC. Everything stays in the cloud, and you can add the drive again at any time.</source>
+            <translation>ఫైళ్లు దాని నుండి సైన్ అవుట్ చేసి, ఈ PCలో ఉంచిన కాపీలను మర్చిపోతుంది. అన్నీ క్లౌడ్‌లోనే ఉంటాయి, మీరు ఎప్పుడైనా డ్రైవ్‌ను మళ్లీ జోడించవచ్చు.</translation>
+        </message>
+    </context>
+    <context>
+        <name>FolderLook</name>
+        <message>
+            <source>Pictures (%1)</source>
+            <translation>చిత్రాలు (%1)</translation>
+        </message>
+        <message>
+            <source>Choose a picture for this folder</source>
+            <translation>ఈ ఫోల్డర్ కోసం చిత్రాన్ని ఎంచుకో</translation>
+        </message>
+        <message>
+            <source>That file isn't a picture Files can show.</source>
+            <translation>ఆ ఫైల్ ఫైళ్లు చూపగల చిత్రం కాదు.</translation>
+        </message>
+        <message>
+            <source>Choose an icon for this folder</source>
+            <translation>ఈ ఫోల్డర్ కోసం చిహ్నాన్ని ఎంచుకో</translation>
+        </message>
+        <message>
+            <source>The picture couldn't be copied into the folder.</source>
+            <translation>చిత్రాన్ని ఫోల్డర్‌లోకి కాపీ చేయడం సాధ్యం కాలేదు.</translation>
         </message>
     </context>
     <context>
@@ -1547,6 +2038,72 @@
             <source>Recent</source>
             <translation>ఇటీవలివి</translation>
         </message>
+        <message>
+            <source>Tags</source>
+            <translation>ట్యాగ్‌లు</translation>
+        </message>
+        <message>
+            <source>Rating</source>
+            <translation>రేటింగ్</translation>
+        </message>
+        <message>
+            <source>Gallery</source>
+            <translation>గ్యాలరీ</translation>
+        </message>
+        <message>
+            <source>Date taken</source>
+            <translation>తీసిన తేదీ</translation>
+        </message>
+        <message>
+            <source>Cloud drive</source>
+            <translation>క్లౌడ్ డ్రైవ్</translation>
+        </message>
+        <message>
+            <source>Portable device</source>
+            <translation>పోర్టబుల్ పరికరం</translation>
+        </message>
+        <message>
+            <source>Files stay online until you open them</source>
+            <translation>మీరు తెరిచే వరకు ఫైల్‌లు ఆన్‌లైన్‌లోనే ఉంటాయి</translation>
+        </message>
+        <message>
+            <source>Disconnected, open it to connect</source>
+            <translation>డిస్‌కనెక్ట్ అయింది, కనెక్ట్ చేయడానికి దాన్ని తెరవండి</translation>
+        </message>
+        <message>
+            <source>Connected by USB</source>
+            <translation>USB ద్వారా కనెక్ట్ అయింది</translation>
+        </message>
+        <message>
+            <source>Unrated</source>
+            <translation>రేటింగ్ లేదు</translation>
+        </message>
+        <message>
+            <source>1 star</source>
+            <translation>1 నక్షత్రం</translation>
+        </message>
+        <message numerus="yes">
+            <source>%Ln stars</source>
+            <translation>
+                <numerusform>%Ln నక్షత్రం</numerusform>
+                <numerusform>%Ln నక్షత్రాలు</numerusform>
+            </translation>
+        </message>
+        <message>
+            <source>Unspecified</source>
+            <translation>పేర్కొనబడలేదు</translation>
+        </message>
+        <message>
+            <source>Date unknown</source>
+            <translation>తేదీ తెలియదు</translation>
+        </message>
+    </context>
+    <context>
+        <name>FolderTree</name>
+        <message>
+            <source>Desktop</source>
+            <translation>డెస్క్‌టాప్</translation>
+        </message>
     </context>
     <context>
         <name>Format</name>
@@ -1788,6 +2345,59 @@
         </message>
     </context>
     <context>
+        <name>Gallery</name>
+        <message>
+            <source>Pictures</source>
+            <translation>చిత్రాలు</translation>
+        </message>
+        <message>
+            <source>Add folder to Gallery</source>
+            <translation>ఫోల్డర్‌ను గ్యాలరీకి జోడించు</translation>
+        </message>
+    </context>
+    <context>
+        <name>GalleryCollectionDialog</name>
+        <message>
+            <source>Gallery locations</source>
+            <translation>గ్యాలరీ స్థానాలు</translation>
+        </message>
+        <message>
+            <source>Gallery shows the pictures and videos in these folders and every folder inside them.</source>
+            <translation>ఈ ఫోల్డర్‌లలో, వాటిలోని ప్రతి ఫోల్డర్‌లో ఉన్న చిత్రాలు, వీడియోలను గ్యాలరీ చూపుతుంది.</translation>
+        </message>
+        <message>
+            <source>No folders yet.</source>
+            <translation>ఇంకా ఫోల్డర్‌లు లేవు.</translation>
+        </message>
+        <message>
+            <source>Remove</source>
+            <translation>తీసివేయి</translation>
+        </message>
+        <message>
+            <source>Remove %1</source>
+            <translation>%1ని తీసివేయి</translation>
+        </message>
+        <message>
+            <source>Add folder</source>
+            <translation>ఫోల్డర్‌ను జోడించు</translation>
+        </message>
+        <message>
+            <source>Done</source>
+            <translation>పూర్తయింది</translation>
+        </message>
+    </context>
+    <context>
+        <name>GalleryView</name>
+        <message>
+            <source>%1, %2</source>
+            <translation>%1, %2</translation>
+        </message>
+        <message>
+            <source>Timeline</source>
+            <translation>టైమ్‌లైన్</translation>
+        </message>
+    </context>
+    <context>
         <name>GroupHeader</name>
         <message>
             <source>%1, %2</source>
@@ -2020,6 +2630,17 @@
         </message>
     </context>
     <context>
+        <name>Permissions</name>
+        <message>
+            <source>Everyone else</source>
+            <translation>మిగతా అందరూ</translation>
+        </message>
+        <message>
+            <source>The permissions couldn't be changed. You may need an administrator's permission.</source>
+            <translation>అనుమతులను మార్చడం సాధ్యం కాలేదు. మీకు నిర్వాహకుని అనుమతి అవసరం కావచ్చు.</translation>
+        </message>
+    </context>
+    <context>
         <name>PlacesModel</name>
         <message>
             <source>Home</source>
@@ -2060,6 +2681,56 @@
         <message>
             <source>Phone</source>
             <translation>ఫోన్</translation>
+        </message>
+        <message>
+            <source>Gallery</source>
+            <translation>గ్యాలరీ</translation>
+        </message>
+    </context>
+    <context>
+        <name>PreviewArea</name>
+        <message>
+            <source>Loading preview…</source>
+            <translation>ప్రివ్యూను లోడ్ చేస్తోంది…</translation>
+        </message>
+        <message>
+            <source>Pause</source>
+            <translation>పాజ్ చేయి</translation>
+        </message>
+        <message>
+            <source>Play</source>
+            <translation>ప్లే చేయి</translation>
+        </message>
+        <message>
+            <source>Position</source>
+            <translation>స్థానం</translation>
+        </message>
+        <message>
+            <source>This cannot be played here.</source>
+            <translation>దీన్ని ఇక్కడ ప్లే చేయడం సాధ్యం కాదు.</translation>
+        </message>
+        <message>
+            <source>Showing the first 200 KB. Open the file to read the rest.</source>
+            <translation>మొదటి 200 KB చూపుతోంది. మిగతాది చదవడానికి ఫైల్‌ను తెరవండి.</translation>
+        </message>
+        <message>
+            <source>No preview available.</source>
+            <translation>ప్రివ్యూ అందుబాటులో లేదు.</translation>
+        </message>
+        <message>
+            <source>Modified %1</source>
+            <translation>సవరించినది %1</translation>
+        </message>
+    </context>
+    <context>
+        <name>PreviewPane</name>
+        <message>
+            <source>Select a single file to preview.</source>
+            <translation>ప్రివ్యూ చేయడానికి ఒకే ఫైల్‌ను ఎంచుకోండి.</translation>
+        </message>
+        <message>
+            <source>Select a file to preview.</source>
+            <translation>ప్రివ్యూ చేయడానికి ఫైల్‌ను ఎంచుకోండి.</translation>
         </message>
     </context>
     <context>
@@ -2207,18 +2878,6 @@
             <translation>ఎవరు తెరవగలరో మార్చు</translation>
         </message>
         <message>
-            <source>On this computer</source>
-            <translation>ఈ కంప్యూటర్‌లో</translation>
-        </message>
-        <message>
-            <source>Other people who use this computer can open it</source>
-            <translation>ఈ కంప్యూటర్‌ను ఉపయోగించే ఇతరులు దీన్ని తెరవగలరు</translation>
-        </message>
-        <message>
-            <source>Only %1, who owns it, can change this.</source>
-            <translation>దీని యజమాని %1 మాత్రమే దీన్ని మార్చగలరు.</translation>
-        </message>
-        <message>
             <source>On your network</source>
             <translation>మీ నెట్‌వర్క్‌లో</translation>
         </message>
@@ -2274,6 +2933,18 @@
             <source>OK</source>
             <translation>సరే</translation>
         </message>
+        <message>
+            <source>Digital Signatures</source>
+            <translation>డిజిటల్ సంతకాలు</translation>
+        </message>
+        <message>
+            <source>Security</source>
+            <translation>భద్రత</translation>
+        </message>
+        <message>
+            <source>Customise</source>
+            <translation>అనుకూలీకరించు</translation>
+        </message>
     </context>
     <context>
         <name>QuickAccess</name>
@@ -2303,30 +2974,6 @@
         <message>
             <source>Open with…</source>
             <translation>దీనితో తెరువు…</translation>
-        </message>
-        <message>
-            <source>Pause</source>
-            <translation>పాజ్ చేయి</translation>
-        </message>
-        <message>
-            <source>Play</source>
-            <translation>ప్లే చేయి</translation>
-        </message>
-        <message>
-            <source>Position</source>
-            <translation>స్థానం</translation>
-        </message>
-        <message>
-            <source>This cannot be played here.</source>
-            <translation>దీన్ని ఇక్కడ ప్లే చేయలేము.</translation>
-        </message>
-        <message>
-            <source>Showing the first 200 KB. Open the file to read the rest.</source>
-            <translation>మొదటి 200 KBని చూపిస్తోంది. మిగతాది చదవడానికి ఫైల్‌ను తెరవండి.</translation>
-        </message>
-        <message>
-            <source>Modified %1</source>
-            <translation>సవరించబడింది %1</translation>
         </message>
     </context>
     <context>
@@ -2600,6 +3247,117 @@
         </message>
     </context>
     <context>
+        <name>SecurityPage</name>
+        <message>
+            <source>Full control</source>
+            <translation>పూర్తి నియంత్రణ</translation>
+        </message>
+        <message>
+            <source>Modify</source>
+            <translation>సవరించు</translation>
+        </message>
+        <message>
+            <source>Read &amp; execute</source>
+            <translation>చదవడం మరియు అమలు చేయడం</translation>
+        </message>
+        <message>
+            <source>Read</source>
+            <translation>చదవడం</translation>
+        </message>
+        <message>
+            <source>Write</source>
+            <translation>వ్రాయడం</translation>
+        </message>
+        <message>
+            <source>This drive doesn't keep Linux permissions, so everyone who can open the drive can open and change what is on it. Drives formatted as FAT32, exFAT or NTFS, and network folders, work this way.</source>
+            <translation>ఈ డ్రైవ్ Linux అనుమతులను ఉంచదు, కాబట్టి డ్రైవ్‌ను తెరవగల ప్రతి ఒక్కరూ అందులో ఉన్నవాటిని తెరవగలరు, మార్చగలరు. FAT32, exFAT లేదా NTFSగా ఫార్మాట్ చేసిన డ్రైవ్‌లు, నెట్‌వర్క్ ఫోల్డర్‌లు ఈ విధంగానే పని చేస్తాయి.</translation>
+        </message>
+        <message>
+            <source>Permissions can only be shown for items stored on this computer.</source>
+            <translation>ఈ కంప్యూటర్‌లో నిల్వ చేసిన అంశాలకు మాత్రమే అనుమతులను చూపగలం.</translation>
+        </message>
+        <message>
+            <source>Object name</source>
+            <translation>ఆబ్జెక్ట్ పేరు</translation>
+        </message>
+        <message>
+            <source>Owner</source>
+            <translation>యజమాని</translation>
+        </message>
+        <message>
+            <source>Change</source>
+            <translation>మార్చు</translation>
+        </message>
+        <message>
+            <source>No one else has an account on this computer</source>
+            <translation>ఈ కంప్యూటర్‌లో మరెవరికీ ఖాతా లేదు</translation>
+        </message>
+        <message>
+            <source>Group or user names</source>
+            <translation>సమూహం లేదా వినియోగదారు పేర్లు</translation>
+        </message>
+        <message>
+            <source>%1, owner</source>
+            <translation>%1, యజమాని</translation>
+        </message>
+        <message>
+            <source>%1, the item's group</source>
+            <translation>%1, అంశం యొక్క సమూహం</translation>
+        </message>
+        <message>
+            <source>Add…</source>
+            <translation>జోడించు…</translation>
+        </message>
+        <message>
+            <source>Everyone on this computer is already listed</source>
+            <translation>ఈ కంప్యూటర్‌లోని అందరూ ఇప్పటికే జాబితాలో ఉన్నారు</translation>
+        </message>
+        <message>
+            <source>Remove</source>
+            <translation>తీసివేయి</translation>
+        </message>
+        <message>
+            <source>Permissions for %1</source>
+            <translation>%1 కోసం అనుమతులు</translation>
+        </message>
+        <message>
+            <source>everyone else</source>
+            <translation>మిగతా అందరూ</translation>
+        </message>
+        <message>
+            <source>Allow</source>
+            <translation>అనుమతించు</translation>
+        </message>
+        <message>
+            <source>Allow %1</source>
+            <translation>%1ని అనుమతించు</translation>
+        </message>
+        <message>
+            <source>Administrators can always open and change it.</source>
+            <translation>నిర్వాహకులు దీన్ని ఎల్లప్పుడూ తెరవగలరు, మార్చగలరు.</translation>
+        </message>
+        <message>
+            <source>Only %1, who owns it, can change the permissions of the people and groups added to it.</source>
+            <translation>దీని యజమాని అయిన %1 మాత్రమే దీనికి జోడించిన వ్యక్తులు, సమూహాల అనుమతులను మార్చగలరు.</translation>
+        </message>
+        <message>
+            <source>To change permissions, select Edit.</source>
+            <translation>అనుమతులను మార్చడానికి, సవరించు ఎంచుకోండి.</translation>
+        </message>
+        <message>
+            <source>Edit…</source>
+            <translation>సవరించు…</translation>
+        </message>
+        <message>
+            <source>Your changes are kept when you select OK, after an administrator's password.</source>
+            <translation>మీరు సరే ఎంచుకున్నప్పుడు, నిర్వాహకుని పాస్‌వర్డ్ తర్వాత మీ మార్పులు ఉంచబడతాయి.</translation>
+        </message>
+        <message>
+            <source>Your changes are kept when you select OK.</source>
+            <translation>మీరు సరే ఎంచుకున్నప్పుడు మీ మార్పులు ఉంచబడతాయి.</translation>
+        </message>
+    </context>
+    <context>
         <name>Sharer</name>
         <message>
             <source>That way of sharing is not available any more. Pick another from the Share menu.</source>
@@ -2663,6 +3421,80 @@
             <source>Sidebar width</source>
             <translation>సైడ్‌బార్ వెడల్పు</translation>
         </message>
+        <message>
+            <source>Expanded</source>
+            <translation>విస్తరించబడింది</translation>
+        </message>
+        <message>
+            <source>Collapsed</source>
+            <translation>కుదించబడింది</translation>
+        </message>
+    </context>
+    <context>
+        <name>SignaturesPage</name>
+        <message>
+            <source>Signature list</source>
+            <translation>సంతకాల జాబితా</translation>
+        </message>
+        <message>
+            <source>Name of signer</source>
+            <translation>సంతకం చేసినవారి పేరు</translation>
+        </message>
+        <message>
+            <source>Digest algorithm</source>
+            <translation>డైజెస్ట్ అల్గారిథమ్</translation>
+        </message>
+        <message>
+            <source>Timestamp</source>
+            <translation>టైమ్‌స్టాంప్</translation>
+        </message>
+        <message>
+            <source>Not available</source>
+            <translation>అందుబాటులో లేదు</translation>
+        </message>
+        <message>
+            <source>This digital signature is OK.</source>
+            <translation>ఈ డిజిటల్ సంతకం సరిగ్గా ఉంది.</translation>
+        </message>
+        <message>
+            <source>This digital signature is not valid. The file may have been changed since it was signed, or the signer isn't one Wild OS trusts.</source>
+            <translation>ఈ డిజిటల్ సంతకం చెల్లదు. సంతకం చేసిన తర్వాత ఫైల్ మార్చబడి ఉండవచ్చు, లేదా సంతకం చేసినవారు Wild OS విశ్వసించేవారు కాకపోవచ్చు.</translation>
+        </message>
+        <message>
+            <source>Signed by</source>
+            <translation>సంతకం చేసినవారు</translation>
+        </message>
+        <message>
+            <source>Issued by</source>
+            <translation>జారీ చేసినవారు</translation>
+        </message>
+        <message>
+            <source>Signing time</source>
+            <translation>సంతకం చేసిన సమయం</translation>
+        </message>
+        <message>
+            <source>Checked against the certificate authorities Wild OS trusts, without going online, so a certificate withdrawn since is not caught.</source>
+            <translation>ఆన్‌లైన్‌కు వెళ్లకుండా, Wild OS విశ్వసించే సర్టిఫికెట్ అధికార సంస్థలతో తనిఖీ చేయబడింది, కాబట్టి తర్వాత ఉపసంహరించిన సర్టిఫికెట్ గుర్తించబడదు.</translation>
+        </message>
+    </context>
+    <context>
+        <name>Stars</name>
+        <message>
+            <source>Rating</source>
+            <translation>రేటింగ్</translation>
+        </message>
+        <message>
+            <source>Multiple values</source>
+            <translation>బహుళ విలువలు</translation>
+        </message>
+        <message>
+            <source>%1 of 5 stars</source>
+            <translation>5లో %1 నక్షత్రాలు</translation>
+        </message>
+        <message>
+            <source>Unrated</source>
+            <translation>రేటింగ్ లేదు</translation>
+        </message>
     </context>
     <context>
         <name>StatusBar</name>
@@ -2699,6 +3531,99 @@
         <message>
             <source>Icons</source>
             <translation>చిహ్నాలు</translation>
+        </message>
+        <message>
+            <source>Showing the first %L1 results. Add words or filters to narrow the search.</source>
+            <translation>మొదటి %L1 ఫలితాలను చూపుతోంది. శోధనను కుదించడానికి పదాలు లేదా ఫిల్టర్‌లను జోడించండి.</translation>
+        </message>
+    </context>
+    <context>
+        <name>TagsField</name>
+        <message>
+            <source>Add a tag</source>
+            <translation>ట్యాగ్‌ను జోడించు</translation>
+        </message>
+        <message>
+            <source>Remove %1</source>
+            <translation>%1ని తీసివేయి</translation>
+        </message>
+        <message>
+            <source>Tags</source>
+            <translation>ట్యాగ్‌లు</translation>
+        </message>
+        <message>
+            <source>Suggested tags</source>
+            <translation>సూచించిన ట్యాగ్‌లు</translation>
+        </message>
+    </context>
+    <context>
+        <name>UserDetails</name>
+        <message>
+            <source>(Multiple values)</source>
+            <translation>(బహుళ విలువలు)</translation>
+        </message>
+        <message>
+            <source>Title</source>
+            <translation>శీర్షిక</translation>
+        </message>
+        <message>
+            <source>Add a title</source>
+            <translation>శీర్షికను జోడించు</translation>
+        </message>
+        <message>
+            <source>Rating</source>
+            <translation>రేటింగ్</translation>
+        </message>
+        <message>
+            <source>Tags</source>
+            <translation>ట్యాగ్‌లు</translation>
+        </message>
+        <message>
+            <source>Add a tag</source>
+            <translation>ట్యాగ్‌ను జోడించు</translation>
+        </message>
+        <message>
+            <source>Comments</source>
+            <translation>వ్యాఖ్యలు</translation>
+        </message>
+        <message>
+            <source>Add comments</source>
+            <translation>వ్యాఖ్యలను జోడించు</translation>
+        </message>
+        <message>
+            <source>Authors</source>
+            <translation>రచయితలు</translation>
+        </message>
+        <message>
+            <source>Add an author</source>
+            <translation>రచయితను జోడించు</translation>
+        </message>
+    </context>
+    <context>
+        <name>UserMeta</name>
+        <message>
+            <source>Tags, ratings and comments can only be kept on items stored on this computer.</source>
+            <translation>ఈ కంప్యూటర్‌లో నిల్వ చేసిన అంశాలపై మాత్రమే ట్యాగ్‌లు, రేటింగ్‌లు, వ్యాఖ్యలు ఉంచగలం.</translation>
+        </message>
+        <message>
+            <source>This drive can't keep tags, ratings or comments. Drives formatted as FAT32 or exFAT, and network folders, have nowhere to store them.</source>
+            <translation>ఈ డ్రైవ్ ట్యాగ్‌లు, రేటింగ్‌లు లేదా వ్యాఖ్యలను ఉంచలేదు. FAT32 లేదా exFATగా ఫార్మాట్ చేసిన డ్రైవ్‌లు, నెట్‌వర్క్ ఫోల్డర్‌లలో వాటిని నిల్వ చేయడానికి చోటు లేదు.</translation>
+        </message>
+        <message>
+            <source>You can't change this item, so its tags and rating can't be changed either.</source>
+            <translation>మీరు ఈ అంశాన్ని మార్చలేరు, కాబట్టి దాని ట్యాగ్‌లు, రేటింగ్‌ను కూడా మార్చలేరు.</translation>
+        </message>
+        <message>
+            <source>You can't change some of these items, so their tags and ratings can't be changed either.</source>
+            <translation>వీటిలో కొన్ని అంశాలను మీరు మార్చలేరు, కాబట్టి వాటి ట్యాగ్‌లు, రేటింగ్‌లను కూడా మార్చలేరు.</translation>
+        </message>
+        <message>
+            <source>That is too long to keep with the file. Try something shorter.</source>
+            <translation>ఫైల్‌తో ఉంచడానికి ఇది చాలా పొడవుగా ఉంది. ఇంకా చిన్నదాన్ని ప్రయత్నించండి.</translation>
+        </message>
+        <message>
+            <source>The details couldn't be saved.</source>
+            <translation>వివరాలను సేవ్ చేయడం సాధ్యం కాలేదు.</translation>
         </message>
     </context>
     <context>

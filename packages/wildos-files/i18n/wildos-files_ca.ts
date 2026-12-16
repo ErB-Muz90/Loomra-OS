@@ -37,6 +37,135 @@
         </message>
     </context>
     <context>
+        <name>CloudBadge</name>
+        <message>
+            <source>Available when online</source>
+            <translation>Disponible quan hi hagi connexió</translation>
+        </message>
+        <message>
+            <source>Available on this device</source>
+            <translation>Disponible en aquest dispositiu</translation>
+        </message>
+        <message>
+            <source>Always available on this device</source>
+            <translation>Sempre disponible en aquest dispositiu</translation>
+        </message>
+        <message>
+            <source>Sync pending</source>
+            <translation>Sincronització pendent</translation>
+        </message>
+    </context>
+    <context>
+        <name>CloudDriveDialog</name>
+        <message>
+            <source>Add a cloud drive</source>
+            <translation>Afegeix una unitat al núvol</translation>
+        </message>
+        <message>
+            <source>Your files show in a folder in Home and stay online until you open them.</source>
+            <translation>Els teus fitxers es mostren en una carpeta d'Inici i es queden en línia fins que els obres.</translation>
+        </message>
+        <message>
+            <source>Sign in and allow access in your browser, then come back here.</source>
+            <translation>Inicia la sessió i permet l'accés al navegador i, després, torna aquí.</translation>
+        </message>
+        <message>
+            <source>Connecting your drive…</source>
+            <translation>S'està connectant la unitat…</translation>
+        </message>
+        <message>
+            <source>A Microsoft account, personal or from work or school</source>
+            <translation>Un compte Microsoft, personal o de la feina o l'escola</translation>
+        </message>
+        <message>
+            <source>A Google account</source>
+            <translation>Un compte de Google</translation>
+        </message>
+        <message>
+            <source>A Dropbox account</source>
+            <translation>Un compte de Dropbox</translation>
+        </message>
+        <message>
+            <source>Waiting for you to sign in…</source>
+            <translation>S'està esperant que iniciïs la sessió…</translation>
+        </message>
+        <message>
+            <source>Opening %1…</source>
+            <translation>S'està obrint %1…</translation>
+        </message>
+        <message>
+            <source>If your browser didn't open, open this page in it: %1</source>
+            <translation>Si el navegador no s'ha obert, obre-hi aquesta pàgina: %1</translation>
+        </message>
+        <message>
+            <source>Cloud drives need rclone, which is not installed on this PC.</source>
+            <translation>Les unitats al núvol necessiten rclone, que no està instal·lat en aquest PC.</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Cancel·la</translation>
+        </message>
+        <message>
+            <source>Sign in</source>
+            <translation>Inicia la sessió</translation>
+        </message>
+        <message>
+            <source>Open sign-in page</source>
+            <translation>Obre la pàgina d'inici de sessió</translation>
+        </message>
+    </context>
+    <context>
+        <name>CloudDrives</name>
+        <message>
+            <source>Cloud drives can't be used on this PC right now. Restart it and try again.</source>
+            <translation>Ara mateix no es poden fer servir unitats al núvol en aquest PC. Reinicia'l i torna-ho a provar.</translation>
+        </message>
+        <message>
+            <source>Cloud drives need rclone, which is not installed on this PC.</source>
+            <translation>Les unitats al núvol necessiten rclone, que no està instal·lat en aquest PC.</translation>
+        </message>
+        <message>
+            <source>You weren't signed in. Try again, and finish signing in in your browser.</source>
+            <translation>No s'ha iniciat la sessió. Torna-ho a provar i acaba d'iniciar la sessió al navegador.</translation>
+        </message>
+        <message>
+            <source>You're signed in, but the drive couldn't connect. Check that you're online, then open it from the sidebar.</source>
+            <translation>Has iniciat la sessió, però la unitat no s'ha pogut connectar. Comprova que estiguis en línia i obre-la des de la barra lateral.</translation>
+        </message>
+        <message>
+            <source>There's no free folder for this drive in your Home folder.</source>
+            <translation>No hi ha cap carpeta lliure per a aquesta unitat a la carpeta personal.</translation>
+        </message>
+        <message>
+            <source>The cloud drive couldn't be added. Try again in a moment.</source>
+            <translation>No s'ha pogut afegir la unitat al núvol. Torna-ho a provar d'aquí a un moment.</translation>
+        </message>
+        <message>
+            <source>%1 can't connect because its folder in Home isn't empty. Move what is in it somewhere else, then try again.</source>
+            <translation>%1 no es pot connectar perquè la seva carpeta d'Inici no és buida. Mou-ne el contingut a un altre lloc i torna-ho a provar.</translation>
+        </message>
+        <message>
+            <source>%1 couldn't connect. Check that you're online and try again.</source>
+            <translation>%1 no s'ha pogut connectar. Comprova que estiguis en línia i torna-ho a provar.</translation>
+        </message>
+        <message>
+            <source>%1 is still in use. Close any files or apps using it, then try again.</source>
+            <translation>%1 encara s'està fent servir. Tanca els fitxers o les aplicacions que l'utilitzin i torna-ho a provar.</translation>
+        </message>
+        <message>
+            <source>Some files in %1 haven't finished uploading. Connect it and wait for them, then remove it.</source>
+            <translation>Alguns fitxers de %1 encara no s'han acabat de carregar. Connecta-la, espera que acabin i després treu-la.</translation>
+        </message>
+        <message>
+            <source>%1 couldn't be removed. Try again in a moment.</source>
+            <translation>No s'ha pogut treure %1. Torna-ho a provar d'aquí a un moment.</translation>
+        </message>
+        <message>
+            <source>Some files are still uploading, so they stay on this PC until they're done.</source>
+            <translation>Alguns fitxers encara s'estan carregant, així que es queden en aquest PC fins que acabin.</translation>
+        </message>
+    </context>
+    <context>
         <name>CommandBar</name>
         <message>
             <source>New</source>
@@ -102,6 +231,18 @@
             <source>Rewind</source>
             <translation>Retrocés</translation>
         </message>
+        <message>
+            <source>Collection</source>
+            <translation>Col·lecció</translation>
+        </message>
+        <message>
+            <source>Search options</source>
+            <translation>Opcions de cerca</translation>
+        </message>
+        <message>
+            <source>Close search</source>
+            <translation>Tanca la cerca</translation>
+        </message>
     </context>
     <context>
         <name>ComputerView</name>
@@ -140,6 +281,89 @@
         <message>
             <source>Eject %1</source>
             <translation>Expulsa %1</translation>
+        </message>
+    </context>
+    <context>
+        <name>CustomizePage</name>
+        <message>
+            <source>General items</source>
+            <translation>Elements generals</translation>
+        </message>
+        <message>
+            <source>Documents</source>
+            <translation>Documents</translation>
+        </message>
+        <message>
+            <source>Pictures</source>
+            <translation>Imatges</translation>
+        </message>
+        <message>
+            <source>Music</source>
+            <translation>Música</translation>
+        </message>
+        <message>
+            <source>Videos</source>
+            <translation>Vídeos</translation>
+        </message>
+        <message>
+            <source>What kind of folder do you want?</source>
+            <translation>Quin tipus de carpeta vols?</translation>
+        </message>
+        <message>
+            <source>Optimise this folder for</source>
+            <translation>Optimitza aquesta carpeta per a</translation>
+        </message>
+        <message>
+            <source>Also apply this template to all subfolders</source>
+            <translation>Aplica també aquesta plantilla a totes les subcarpetes</translation>
+        </message>
+        <message>
+            <source>Opens with the view chosen for photo and video folders, large icons unless another was applied to all of them.</source>
+            <translation>S'obre amb la visualització triada per a les carpetes de fotos i vídeos, icones grans tret que se n'hagi aplicat una altra a totes.</translation>
+        </message>
+        <message>
+            <source>Opens with the view chosen for everyday folders, medium icons unless another was applied to all of them.</source>
+            <translation>S'obre amb la visualització triada per a les carpetes d'ús diari, icones mitjanes tret que se n'hagi aplicat una altra a totes.</translation>
+        </message>
+        <message>
+            <source>Folder pictures</source>
+            <translation>Imatges de carpeta</translation>
+        </message>
+        <message>
+            <source>Choose a picture to show on this folder's icon in large icon views.</source>
+            <translation>Tria una imatge per mostrar a la icona d'aquesta carpeta a les visualitzacions d'icones grans.</translation>
+        </message>
+        <message>
+            <source>Choose file…</source>
+            <translation>Tria un fitxer…</translation>
+        </message>
+        <message>
+            <source>Restore default</source>
+            <translation>Restaura el valor per defecte</translation>
+        </message>
+        <message>
+            <source>Folder icons</source>
+            <translation>Icones de carpeta</translation>
+        </message>
+        <message>
+            <source>Change the icon the folder shows in every view. Other apps that follow KDE's folder settings show it too.</source>
+            <translation>Canvia la icona que mostra la carpeta a totes les visualitzacions. Altres aplicacions que segueixen la configuració de carpetes del KDE també la mostren.</translation>
+        </message>
+        <message>
+            <source>Change icon…</source>
+            <translation>Canvia la icona…</translation>
+        </message>
+        <message>
+            <source>Restore defaults</source>
+            <translation>Restaura els valors per defecte</translation>
+        </message>
+        <message>
+            <source>Icons</source>
+            <translation>Icones</translation>
+        </message>
+        <message>
+            <source>Browse…</source>
+            <translation>Examina…</translation>
         </message>
     </context>
     <context>
@@ -341,6 +565,14 @@
             <source>%1 could not be disconnected. Try again in a moment.</source>
             <translation>No s'ha pogut desconnectar %1. Torna-ho a provar d'aquí a un moment.</translation>
         </message>
+        <message>
+            <source>Cloud</source>
+            <translation>Núvol</translation>
+        </message>
+        <message>
+            <source>Portable device</source>
+            <translation>Dispositiu portàtil</translation>
+        </message>
     </context>
     <context>
         <name>EmptyState</name>
@@ -375,6 +607,10 @@
         <message>
             <source>Continue</source>
             <translation>Continua</translation>
+        </message>
+        <message>
+            <source>No pictures or videos here yet. Add folders with Collection &gt; Manage collection.</source>
+            <translation>Encara no hi ha imatges ni vídeos aquí. Afegeix carpetes amb Col·lecció &gt; Gestiona la col·lecció.</translation>
         </message>
     </context>
     <context>
@@ -841,6 +1077,10 @@
                 <numerusform>%n enllaços a carpetes no hi han pogut anar, perquè aquell lloc no pot contenir enllaços. Continuen on eren.</numerusform>
             </translation>
         </message>
+        <message>
+            <source>You cannot save in this folder, so the compressed file has nowhere to go. Copy the items somewhere of yours first.</source>
+            <translation>No pots desar en aquesta carpeta, així que el fitxer comprimit no té on anar. Primer copia els elements en una ubicació teva.</translation>
+        </message>
     </context>
     <context>
         <name>FilesView</name>
@@ -1073,14 +1313,6 @@
             <translation>Extreu aquí</translation>
         </message>
         <message>
-            <source>Compress to ZIP file</source>
-            <translation>Comprimeix en un fitxer ZIP</translation>
-        </message>
-        <message>
-            <source>Compress…</source>
-            <translation>Comprimeix…</translation>
-        </message>
-        <message>
             <source>Remove personal details</source>
             <translation>Elimina les dades personals</translation>
         </message>
@@ -1281,10 +1513,6 @@
             <translation>Vols esborrar l'historial de Fitxers?</translation>
         </message>
         <message>
-            <source>Home will forget the files you opened recently and the folders you open most. Start's recommended files are cleared too. Your files and favourites stay as they are.</source>
-            <translation>Inici oblidarà els fitxers que has obert recentment i les carpetes que obres més. També s'esborren els fitxers recomanats d'Inici. Els teus fitxers i preferits es queden com estan.</translation>
-        </message>
-        <message>
             <source>Clear</source>
             <translation>Esborra</translation>
         </message>
@@ -1295,6 +1523,269 @@
         <message>
             <source>Move down</source>
             <translation>Mou avall</translation>
+        </message>
+        <message>
+            <source>Compact view</source>
+            <translation>Visualització compacta</translation>
+        </message>
+        <message>
+            <source>Navigation pane</source>
+            <translation>Panell de navegació</translation>
+        </message>
+        <message>
+            <source>Preview pane</source>
+            <translation>Panell de visualització prèvia</translation>
+        </message>
+        <message>
+            <source>Status bar</source>
+            <translation>Barra d'estat</translation>
+        </message>
+        <message>
+            <source>Expand to open folder</source>
+            <translation>Expandeix fins a la carpeta oberta</translation>
+        </message>
+        <message>
+            <source>Show all folders</source>
+            <translation>Mostra totes les carpetes</translation>
+        </message>
+        <message>
+            <source>Rating</source>
+            <translation>Valoració</translation>
+        </message>
+        <message>
+            <source>Tags</source>
+            <translation>Etiquetes</translation>
+        </message>
+        <message>
+            <source>Add a cloud drive…</source>
+            <translation>Afegeix una unitat al núvol…</translation>
+        </message>
+        <message>
+            <source>Calendar</source>
+            <translation>Calendari</translation>
+        </message>
+        <message>
+            <source>Contact</source>
+            <translation>Contacte</translation>
+        </message>
+        <message>
+            <source>Document</source>
+            <translation>Document</translation>
+        </message>
+        <message>
+            <source>Email</source>
+            <translation>Correu electrònic</translation>
+        </message>
+        <message>
+            <source>Link</source>
+            <translation>Enllaç</translation>
+        </message>
+        <message>
+            <source>Music</source>
+            <translation>Música</translation>
+        </message>
+        <message>
+            <source>Picture</source>
+            <translation>Imatge</translation>
+        </message>
+        <message>
+            <source>Playlist</source>
+            <translation>Llista de reproducció</translation>
+        </message>
+        <message>
+            <source>Program</source>
+            <translation>Programa</translation>
+        </message>
+        <message>
+            <source>Video</source>
+            <translation>Vídeo</translation>
+        </message>
+        <message>
+            <source>Today</source>
+            <translation>Avui</translation>
+        </message>
+        <message>
+            <source>Yesterday</source>
+            <translation>Ahir</translation>
+        </message>
+        <message>
+            <source>This week</source>
+            <translation>Aquesta setmana</translation>
+        </message>
+        <message>
+            <source>Last week</source>
+            <translation>La setmana passada</translation>
+        </message>
+        <message>
+            <source>This month</source>
+            <translation>Aquest mes</translation>
+        </message>
+        <message>
+            <source>Last month</source>
+            <translation>El mes passat</translation>
+        </message>
+        <message>
+            <source>This year</source>
+            <translation>Aquest any</translation>
+        </message>
+        <message>
+            <source>Last year</source>
+            <translation>L'any passat</translation>
+        </message>
+        <message>
+            <source>Empty (0 KB)</source>
+            <translation>Buit (0 KB)</translation>
+        </message>
+        <message>
+            <source>Tiny (0 to 16 KB)</source>
+            <translation>Diminut (de 0 a 16 KB)</translation>
+        </message>
+        <message>
+            <source>Small (16 KB to 1 MB)</source>
+            <translation>Petit (de 16 KB a 1 MB)</translation>
+        </message>
+        <message>
+            <source>Medium (1 to 128 MB)</source>
+            <translation>Mitjà (d'1 a 128 MB)</translation>
+        </message>
+        <message>
+            <source>Large (128 MB to 1 GB)</source>
+            <translation>Gran (de 128 MB a 1 GB)</translation>
+        </message>
+        <message>
+            <source>Huge (1 to 4 GB)</source>
+            <translation>Enorme (d'1 a 4 GB)</translation>
+        </message>
+        <message>
+            <source>Gigantic (over 4 GB)</source>
+            <translation>Gegantí (més de 4 GB)</translation>
+        </message>
+        <message>
+            <source>Folder path</source>
+            <translation>Camí de la carpeta</translation>
+        </message>
+        <message>
+            <source>Clear search history</source>
+            <translation>Esborra l'historial de cerques</translation>
+        </message>
+        <message>
+            <source>Kind</source>
+            <translation>Classe</translation>
+        </message>
+        <message>
+            <source>Other properties</source>
+            <translation>Altres propietats</translation>
+        </message>
+        <message>
+            <source>Recent searches</source>
+            <translation>Cerques recents</translation>
+        </message>
+        <message>
+            <source>Advanced options</source>
+            <translation>Opcions avançades</translation>
+        </message>
+        <message>
+            <source>File contents</source>
+            <translation>Contingut dels fitxers</translation>
+        </message>
+        <message>
+            <source>Change indexed locations</source>
+            <translation>Canvia les ubicacions indexades</translation>
+        </message>
+        <message>
+            <source>Connect</source>
+            <translation>Connecta</translation>
+        </message>
+        <message>
+            <source>Remove</source>
+            <translation>Treu</translation>
+        </message>
+        <message>
+            <source>Move tab to new window</source>
+            <translation>Mou la pestanya a una finestra nova</translation>
+        </message>
+        <message>
+            <source>Always keep on this device</source>
+            <translation>Conserva sempre en aquest dispositiu</translation>
+        </message>
+        <message>
+            <source>Free up space</source>
+            <translation>Allibera espai</translation>
+        </message>
+        <message>
+            <source>ZIP File</source>
+            <translation>Fitxer ZIP</translation>
+        </message>
+        <message>
+            <source>7z File</source>
+            <translation>Fitxer 7z</translation>
+        </message>
+        <message>
+            <source>TAR File</source>
+            <translation>Fitxer TAR</translation>
+        </message>
+        <message>
+            <source>Additional options</source>
+            <translation>Opcions addicionals</translation>
+        </message>
+        <message>
+            <source>Compress to</source>
+            <translation>Comprimeix a</translation>
+        </message>
+        <message>
+            <source>Manage collection</source>
+            <translation>Gestiona la col·lecció</translation>
+        </message>
+        <message>
+            <source>Collapse</source>
+            <translation>Redueix</translation>
+        </message>
+        <message>
+            <source>Expand</source>
+            <translation>Expandeix</translation>
+        </message>
+        <message>
+            <source>All collections</source>
+            <translation>Totes les col·leccions</translation>
+        </message>
+        <message>
+            <source>Pane width</source>
+            <translation>Amplada del panell</translation>
+        </message>
+        <message>
+            <source>Home will forget the files you opened recently and the folders you open most. Start's recommended files and recent searches are cleared too. Your files and favourites stay as they are.</source>
+            <translation>Inici oblidarà els fitxers que has obert recentment i les carpetes que més obres. També s'esborren els fitxers recomanats del menú Inici i les cerques recents. Els teus fitxers i preferits es queden com estan.</translation>
+        </message>
+        <message>
+            <source>Remove this cloud drive?</source>
+            <translation>Vols treure aquesta unitat al núvol?</translation>
+        </message>
+        <message>
+            <source>Files will sign out of it and forget the copies kept on this PC. Everything stays in the cloud, and you can add the drive again at any time.</source>
+            <translation>Fitxers en tancarà la sessió i oblidarà les còpies guardades en aquest PC. Tot es queda al núvol i pots tornar a afegir la unitat quan vulguis.</translation>
+        </message>
+    </context>
+    <context>
+        <name>FolderLook</name>
+        <message>
+            <source>Pictures (%1)</source>
+            <translation>Imatges (%1)</translation>
+        </message>
+        <message>
+            <source>Choose a picture for this folder</source>
+            <translation>Tria una imatge per a aquesta carpeta</translation>
+        </message>
+        <message>
+            <source>That file isn't a picture Files can show.</source>
+            <translation>Aquest fitxer no és una imatge que Fitxers pugui mostrar.</translation>
+        </message>
+        <message>
+            <source>Choose an icon for this folder</source>
+            <translation>Tria una icona per a aquesta carpeta</translation>
+        </message>
+        <message>
+            <source>The picture couldn't be copied into the folder.</source>
+            <translation>No s'ha pogut copiar la imatge a la carpeta.</translation>
         </message>
     </context>
     <context>
@@ -1547,6 +2038,72 @@
             <source>Recent</source>
             <translation>Recents</translation>
         </message>
+        <message>
+            <source>Tags</source>
+            <translation>Etiquetes</translation>
+        </message>
+        <message>
+            <source>Rating</source>
+            <translation>Valoració</translation>
+        </message>
+        <message>
+            <source>Gallery</source>
+            <translation>Galeria</translation>
+        </message>
+        <message>
+            <source>Date taken</source>
+            <translation>Data de captura</translation>
+        </message>
+        <message>
+            <source>Cloud drive</source>
+            <translation>Unitat al núvol</translation>
+        </message>
+        <message>
+            <source>Portable device</source>
+            <translation>Dispositiu portàtil</translation>
+        </message>
+        <message>
+            <source>Files stay online until you open them</source>
+            <translation>Els fitxers es queden en línia fins que els obres</translation>
+        </message>
+        <message>
+            <source>Disconnected, open it to connect</source>
+            <translation>Desconnectada, obre-la per connectar-la</translation>
+        </message>
+        <message>
+            <source>Connected by USB</source>
+            <translation>Connectat per USB</translation>
+        </message>
+        <message>
+            <source>Unrated</source>
+            <translation>Sense valoració</translation>
+        </message>
+        <message>
+            <source>1 star</source>
+            <translation>1 estrella</translation>
+        </message>
+        <message numerus="yes">
+            <source>%Ln stars</source>
+            <translation>
+                <numerusform>%Ln estrella</numerusform>
+                <numerusform>%Ln estrelles</numerusform>
+            </translation>
+        </message>
+        <message>
+            <source>Unspecified</source>
+            <translation>Sense especificar</translation>
+        </message>
+        <message>
+            <source>Date unknown</source>
+            <translation>Data desconeguda</translation>
+        </message>
+    </context>
+    <context>
+        <name>FolderTree</name>
+        <message>
+            <source>Desktop</source>
+            <translation>Escriptori</translation>
+        </message>
     </context>
     <context>
         <name>Format</name>
@@ -1788,6 +2345,59 @@
         </message>
     </context>
     <context>
+        <name>Gallery</name>
+        <message>
+            <source>Pictures</source>
+            <translation>Imatges</translation>
+        </message>
+        <message>
+            <source>Add folder to Gallery</source>
+            <translation>Afegeix la carpeta a la Galeria</translation>
+        </message>
+    </context>
+    <context>
+        <name>GalleryCollectionDialog</name>
+        <message>
+            <source>Gallery locations</source>
+            <translation>Ubicacions de la Galeria</translation>
+        </message>
+        <message>
+            <source>Gallery shows the pictures and videos in these folders and every folder inside them.</source>
+            <translation>La Galeria mostra les imatges i els vídeos d'aquestes carpetes i de totes les carpetes que contenen.</translation>
+        </message>
+        <message>
+            <source>No folders yet.</source>
+            <translation>Encara no hi ha cap carpeta.</translation>
+        </message>
+        <message>
+            <source>Remove</source>
+            <translation>Treu</translation>
+        </message>
+        <message>
+            <source>Remove %1</source>
+            <translation>Treu %1</translation>
+        </message>
+        <message>
+            <source>Add folder</source>
+            <translation>Afegeix una carpeta</translation>
+        </message>
+        <message>
+            <source>Done</source>
+            <translation>Fet</translation>
+        </message>
+    </context>
+    <context>
+        <name>GalleryView</name>
+        <message>
+            <source>%1, %2</source>
+            <translation>%1, %2</translation>
+        </message>
+        <message>
+            <source>Timeline</source>
+            <translation>Cronologia</translation>
+        </message>
+    </context>
+    <context>
         <name>GroupHeader</name>
         <message>
             <source>%1, %2</source>
@@ -2020,6 +2630,17 @@
         </message>
     </context>
     <context>
+        <name>Permissions</name>
+        <message>
+            <source>Everyone else</source>
+            <translation>Tota la resta</translation>
+        </message>
+        <message>
+            <source>The permissions couldn't be changed. You may need an administrator's permission.</source>
+            <translation>No s'han pogut canviar els permisos. Potser necessites el permís d'un administrador.</translation>
+        </message>
+    </context>
+    <context>
         <name>PlacesModel</name>
         <message>
             <source>Home</source>
@@ -2060,6 +2681,56 @@
         <message>
             <source>Phone</source>
             <translation>Telèfon</translation>
+        </message>
+        <message>
+            <source>Gallery</source>
+            <translation>Galeria</translation>
+        </message>
+    </context>
+    <context>
+        <name>PreviewArea</name>
+        <message>
+            <source>Loading preview…</source>
+            <translation>S'està carregant la visualització prèvia…</translation>
+        </message>
+        <message>
+            <source>Pause</source>
+            <translation>Pausa</translation>
+        </message>
+        <message>
+            <source>Play</source>
+            <translation>Reprodueix</translation>
+        </message>
+        <message>
+            <source>Position</source>
+            <translation>Posició</translation>
+        </message>
+        <message>
+            <source>This cannot be played here.</source>
+            <translation>Això no es pot reproduir aquí.</translation>
+        </message>
+        <message>
+            <source>Showing the first 200 KB. Open the file to read the rest.</source>
+            <translation>Es mostren els primers 200 KB. Obre el fitxer per llegir la resta.</translation>
+        </message>
+        <message>
+            <source>No preview available.</source>
+            <translation>No hi ha cap visualització prèvia disponible.</translation>
+        </message>
+        <message>
+            <source>Modified %1</source>
+            <translation>Modificat: %1</translation>
+        </message>
+    </context>
+    <context>
+        <name>PreviewPane</name>
+        <message>
+            <source>Select a single file to preview.</source>
+            <translation>Selecciona un sol fitxer per veure'n la visualització prèvia.</translation>
+        </message>
+        <message>
+            <source>Select a file to preview.</source>
+            <translation>Selecciona un fitxer per veure'n la visualització prèvia.</translation>
         </message>
     </context>
     <context>
@@ -2207,18 +2878,6 @@
             <translation>Canvia qui pot</translation>
         </message>
         <message>
-            <source>On this computer</source>
-            <translation>En aquest ordinador</translation>
-        </message>
-        <message>
-            <source>Other people who use this computer can open it</source>
-            <translation>Altres persones que fan servir aquest ordinador el poden obrir</translation>
-        </message>
-        <message>
-            <source>Only %1, who owns it, can change this.</source>
-            <translation>Només %1, que n'és el propietari, ho pot canviar.</translation>
-        </message>
-        <message>
             <source>On your network</source>
             <translation>A la teva xarxa</translation>
         </message>
@@ -2274,6 +2933,18 @@
             <source>OK</source>
             <translation>D'acord</translation>
         </message>
+        <message>
+            <source>Digital Signatures</source>
+            <translation>Signatures digitals</translation>
+        </message>
+        <message>
+            <source>Security</source>
+            <translation>Seguretat</translation>
+        </message>
+        <message>
+            <source>Customise</source>
+            <translation>Personalitza</translation>
+        </message>
     </context>
     <context>
         <name>QuickAccess</name>
@@ -2303,30 +2974,6 @@
         <message>
             <source>Open with…</source>
             <translation>Obre amb…</translation>
-        </message>
-        <message>
-            <source>Pause</source>
-            <translation>Posa en pausa</translation>
-        </message>
-        <message>
-            <source>Play</source>
-            <translation>Reprodueix</translation>
-        </message>
-        <message>
-            <source>Position</source>
-            <translation>Posició</translation>
-        </message>
-        <message>
-            <source>This cannot be played here.</source>
-            <translation>Això no es pot reproduir aquí.</translation>
-        </message>
-        <message>
-            <source>Showing the first 200 KB. Open the file to read the rest.</source>
-            <translation>Es mostren els primers 200 KB. Obre el fitxer per llegir la resta.</translation>
-        </message>
-        <message>
-            <source>Modified %1</source>
-            <translation>Modificat %1</translation>
         </message>
     </context>
     <context>
@@ -2600,6 +3247,117 @@
         </message>
     </context>
     <context>
+        <name>SecurityPage</name>
+        <message>
+            <source>Full control</source>
+            <translation>Control total</translation>
+        </message>
+        <message>
+            <source>Modify</source>
+            <translation>Modificació</translation>
+        </message>
+        <message>
+            <source>Read &amp; execute</source>
+            <translation>Lectura i execució</translation>
+        </message>
+        <message>
+            <source>Read</source>
+            <translation>Lectura</translation>
+        </message>
+        <message>
+            <source>Write</source>
+            <translation>Escriptura</translation>
+        </message>
+        <message>
+            <source>This drive doesn't keep Linux permissions, so everyone who can open the drive can open and change what is on it. Drives formatted as FAT32, exFAT or NTFS, and network folders, work this way.</source>
+            <translation>Aquesta unitat no conserva els permisos de Linux, així que tothom que pot obrir la unitat pot obrir i canviar el que hi ha. Les unitats amb format FAT32, exFAT o NTFS i les carpetes de xarxa funcionen així.</translation>
+        </message>
+        <message>
+            <source>Permissions can only be shown for items stored on this computer.</source>
+            <translation>Els permisos només es poden mostrar per als elements desats en aquest ordinador.</translation>
+        </message>
+        <message>
+            <source>Object name</source>
+            <translation>Nom de l'objecte</translation>
+        </message>
+        <message>
+            <source>Owner</source>
+            <translation>Propietari</translation>
+        </message>
+        <message>
+            <source>Change</source>
+            <translation>Canvia</translation>
+        </message>
+        <message>
+            <source>No one else has an account on this computer</source>
+            <translation>Ningú més té un compte en aquest ordinador</translation>
+        </message>
+        <message>
+            <source>Group or user names</source>
+            <translation>Noms de grups o d'usuaris</translation>
+        </message>
+        <message>
+            <source>%1, owner</source>
+            <translation>%1, propietari</translation>
+        </message>
+        <message>
+            <source>%1, the item's group</source>
+            <translation>%1, el grup de l'element</translation>
+        </message>
+        <message>
+            <source>Add…</source>
+            <translation>Afegeix…</translation>
+        </message>
+        <message>
+            <source>Everyone on this computer is already listed</source>
+            <translation>Tothom d'aquest ordinador ja és a la llista</translation>
+        </message>
+        <message>
+            <source>Remove</source>
+            <translation>Treu</translation>
+        </message>
+        <message>
+            <source>Permissions for %1</source>
+            <translation>Permisos per a %1</translation>
+        </message>
+        <message>
+            <source>everyone else</source>
+            <translation>tota la resta</translation>
+        </message>
+        <message>
+            <source>Allow</source>
+            <translation>Permet</translation>
+        </message>
+        <message>
+            <source>Allow %1</source>
+            <translation>Permet %1</translation>
+        </message>
+        <message>
+            <source>Administrators can always open and change it.</source>
+            <translation>Els administradors sempre ho poden obrir i canviar.</translation>
+        </message>
+        <message>
+            <source>Only %1, who owns it, can change the permissions of the people and groups added to it.</source>
+            <translation>Només %1, que n'és el propietari, pot canviar els permisos de les persones i els grups que s'hi han afegit.</translation>
+        </message>
+        <message>
+            <source>To change permissions, select Edit.</source>
+            <translation>Per canviar els permisos, selecciona Edita.</translation>
+        </message>
+        <message>
+            <source>Edit…</source>
+            <translation>Edita…</translation>
+        </message>
+        <message>
+            <source>Your changes are kept when you select OK, after an administrator's password.</source>
+            <translation>Els canvis es conserven quan selecciones D'acord, després de la contrasenya d'un administrador.</translation>
+        </message>
+        <message>
+            <source>Your changes are kept when you select OK.</source>
+            <translation>Els canvis es conserven quan selecciones D'acord.</translation>
+        </message>
+    </context>
+    <context>
         <name>Sharer</name>
         <message>
             <source>That way of sharing is not available any more. Pick another from the Share menu.</source>
@@ -2663,6 +3421,80 @@
             <source>Sidebar width</source>
             <translation>Amplada de la barra lateral</translation>
         </message>
+        <message>
+            <source>Expanded</source>
+            <translation>Expandit</translation>
+        </message>
+        <message>
+            <source>Collapsed</source>
+            <translation>Reduït</translation>
+        </message>
+    </context>
+    <context>
+        <name>SignaturesPage</name>
+        <message>
+            <source>Signature list</source>
+            <translation>Llista de signatures</translation>
+        </message>
+        <message>
+            <source>Name of signer</source>
+            <translation>Nom del signant</translation>
+        </message>
+        <message>
+            <source>Digest algorithm</source>
+            <translation>Algorisme de resum</translation>
+        </message>
+        <message>
+            <source>Timestamp</source>
+            <translation>Marca de temps</translation>
+        </message>
+        <message>
+            <source>Not available</source>
+            <translation>No disponible</translation>
+        </message>
+        <message>
+            <source>This digital signature is OK.</source>
+            <translation>Aquesta signatura digital és correcta.</translation>
+        </message>
+        <message>
+            <source>This digital signature is not valid. The file may have been changed since it was signed, or the signer isn't one Wild OS trusts.</source>
+            <translation>Aquesta signatura digital no és vàlida. Pot ser que el fitxer s'hagi modificat després de signar-lo, o que el signant no sigui de confiança per a Wild OS.</translation>
+        </message>
+        <message>
+            <source>Signed by</source>
+            <translation>Signat per</translation>
+        </message>
+        <message>
+            <source>Issued by</source>
+            <translation>Emès per</translation>
+        </message>
+        <message>
+            <source>Signing time</source>
+            <translation>Hora de la signatura</translation>
+        </message>
+        <message>
+            <source>Checked against the certificate authorities Wild OS trusts, without going online, so a certificate withdrawn since is not caught.</source>
+            <translation>Comprovat amb les entitats de certificació de confiança de Wild OS, sense connectar-se a Internet, de manera que no es detecta un certificat revocat després.</translation>
+        </message>
+    </context>
+    <context>
+        <name>Stars</name>
+        <message>
+            <source>Rating</source>
+            <translation>Valoració</translation>
+        </message>
+        <message>
+            <source>Multiple values</source>
+            <translation>Diversos valors</translation>
+        </message>
+        <message>
+            <source>%1 of 5 stars</source>
+            <translation>%1 de 5 estrelles</translation>
+        </message>
+        <message>
+            <source>Unrated</source>
+            <translation>Sense valoració</translation>
+        </message>
     </context>
     <context>
         <name>StatusBar</name>
@@ -2699,6 +3531,99 @@
         <message>
             <source>Icons</source>
             <translation>Icones</translation>
+        </message>
+        <message>
+            <source>Showing the first %L1 results. Add words or filters to narrow the search.</source>
+            <translation>Es mostren els primers %L1 resultats. Afegeix paraules o filtres per acotar la cerca.</translation>
+        </message>
+    </context>
+    <context>
+        <name>TagsField</name>
+        <message>
+            <source>Add a tag</source>
+            <translation>Afegeix una etiqueta</translation>
+        </message>
+        <message>
+            <source>Remove %1</source>
+            <translation>Treu %1</translation>
+        </message>
+        <message>
+            <source>Tags</source>
+            <translation>Etiquetes</translation>
+        </message>
+        <message>
+            <source>Suggested tags</source>
+            <translation>Etiquetes suggerides</translation>
+        </message>
+    </context>
+    <context>
+        <name>UserDetails</name>
+        <message>
+            <source>(Multiple values)</source>
+            <translation>(Diversos valors)</translation>
+        </message>
+        <message>
+            <source>Title</source>
+            <translation>Títol</translation>
+        </message>
+        <message>
+            <source>Add a title</source>
+            <translation>Afegeix un títol</translation>
+        </message>
+        <message>
+            <source>Rating</source>
+            <translation>Valoració</translation>
+        </message>
+        <message>
+            <source>Tags</source>
+            <translation>Etiquetes</translation>
+        </message>
+        <message>
+            <source>Add a tag</source>
+            <translation>Afegeix una etiqueta</translation>
+        </message>
+        <message>
+            <source>Comments</source>
+            <translation>Comentaris</translation>
+        </message>
+        <message>
+            <source>Add comments</source>
+            <translation>Afegeix comentaris</translation>
+        </message>
+        <message>
+            <source>Authors</source>
+            <translation>Autors</translation>
+        </message>
+        <message>
+            <source>Add an author</source>
+            <translation>Afegeix un autor</translation>
+        </message>
+    </context>
+    <context>
+        <name>UserMeta</name>
+        <message>
+            <source>Tags, ratings and comments can only be kept on items stored on this computer.</source>
+            <translation>Les etiquetes, les valoracions i els comentaris només es poden conservar en elements desats en aquest ordinador.</translation>
+        </message>
+        <message>
+            <source>This drive can't keep tags, ratings or comments. Drives formatted as FAT32 or exFAT, and network folders, have nowhere to store them.</source>
+            <translation>Aquesta unitat no pot conservar etiquetes, valoracions ni comentaris. Les unitats amb format FAT32 o exFAT i les carpetes de xarxa no tenen on desar-los.</translation>
+        </message>
+        <message>
+            <source>You can't change this item, so its tags and rating can't be changed either.</source>
+            <translation>No pots canviar aquest element, així que tampoc no se'n poden canviar les etiquetes ni la valoració.</translation>
+        </message>
+        <message>
+            <source>You can't change some of these items, so their tags and ratings can't be changed either.</source>
+            <translation>No pots canviar alguns d'aquests elements, així que tampoc no se'n poden canviar les etiquetes ni les valoracions.</translation>
+        </message>
+        <message>
+            <source>That is too long to keep with the file. Try something shorter.</source>
+            <translation>És massa llarg per conservar-lo amb el fitxer. Prova amb una cosa més curta.</translation>
+        </message>
+        <message>
+            <source>The details couldn't be saved.</source>
+            <translation>No s'han pogut desar els detalls.</translation>
         </message>
     </context>
     <context>

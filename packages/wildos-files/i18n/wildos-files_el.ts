@@ -37,6 +37,135 @@
         </message>
     </context>
     <context>
+        <name>CloudBadge</name>
+        <message>
+            <source>Available when online</source>
+            <translation>Διαθέσιμο όταν είστε online</translation>
+        </message>
+        <message>
+            <source>Available on this device</source>
+            <translation>Διαθέσιμο σε αυτήν τη συσκευή</translation>
+        </message>
+        <message>
+            <source>Always available on this device</source>
+            <translation>Πάντα διαθέσιμο σε αυτήν τη συσκευή</translation>
+        </message>
+        <message>
+            <source>Sync pending</source>
+            <translation>Εκκρεμεί συγχρονισμός</translation>
+        </message>
+    </context>
+    <context>
+        <name>CloudDriveDialog</name>
+        <message>
+            <source>Add a cloud drive</source>
+            <translation>Προσθήκη μονάδας cloud</translation>
+        </message>
+        <message>
+            <source>Your files show in a folder in Home and stay online until you open them.</source>
+            <translation>Τα αρχεία σας εμφανίζονται σε έναν φάκελο μέσα στον Αρχικό φάκελο και παραμένουν online μέχρι να τα ανοίξετε.</translation>
+        </message>
+        <message>
+            <source>Sign in and allow access in your browser, then come back here.</source>
+            <translation>Συνδεθείτε και επιτρέψτε την πρόσβαση στο πρόγραμμα περιήγησης και, στη συνέχεια, επιστρέψτε εδώ.</translation>
+        </message>
+        <message>
+            <source>Connecting your drive…</source>
+            <translation>Σύνδεση της μονάδας σας…</translation>
+        </message>
+        <message>
+            <source>A Microsoft account, personal or from work or school</source>
+            <translation>Ένας λογαριασμός Microsoft, προσωπικός ή εταιρικός ή σχολικός</translation>
+        </message>
+        <message>
+            <source>A Google account</source>
+            <translation>Ένας λογαριασμός Google</translation>
+        </message>
+        <message>
+            <source>A Dropbox account</source>
+            <translation>Ένας λογαριασμός Dropbox</translation>
+        </message>
+        <message>
+            <source>Waiting for you to sign in…</source>
+            <translation>Αναμονή για είσοδο…</translation>
+        </message>
+        <message>
+            <source>Opening %1…</source>
+            <translation>Άνοιγμα %1…</translation>
+        </message>
+        <message>
+            <source>If your browser didn't open, open this page in it: %1</source>
+            <translation>Αν δεν άνοιξε το πρόγραμμα περιήγησης, ανοίξτε σε αυτό την εξής σελίδα: %1</translation>
+        </message>
+        <message>
+            <source>Cloud drives need rclone, which is not installed on this PC.</source>
+            <translation>Οι μονάδες cloud χρειάζονται το rclone, το οποίο δεν είναι εγκατεστημένο σε αυτόν τον υπολογιστή.</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Άκυρο</translation>
+        </message>
+        <message>
+            <source>Sign in</source>
+            <translation>Είσοδος</translation>
+        </message>
+        <message>
+            <source>Open sign-in page</source>
+            <translation>Άνοιγμα σελίδας εισόδου</translation>
+        </message>
+    </context>
+    <context>
+        <name>CloudDrives</name>
+        <message>
+            <source>Cloud drives can't be used on this PC right now. Restart it and try again.</source>
+            <translation>Δεν είναι δυνατή η χρήση μονάδων cloud σε αυτόν τον υπολογιστή αυτή τη στιγμή. Κάντε επανεκκίνηση και δοκιμάστε ξανά.</translation>
+        </message>
+        <message>
+            <source>Cloud drives need rclone, which is not installed on this PC.</source>
+            <translation>Οι μονάδες cloud χρειάζονται το rclone, το οποίο δεν είναι εγκατεστημένο σε αυτόν τον υπολογιστή.</translation>
+        </message>
+        <message>
+            <source>You weren't signed in. Try again, and finish signing in in your browser.</source>
+            <translation>Δεν συνδεθήκατε. Δοκιμάστε ξανά και ολοκληρώστε την είσοδο στο πρόγραμμα περιήγησης.</translation>
+        </message>
+        <message>
+            <source>You're signed in, but the drive couldn't connect. Check that you're online, then open it from the sidebar.</source>
+            <translation>Συνδεθήκατε, αλλά δεν ήταν δυνατή η σύνδεση της μονάδας. Βεβαιωθείτε ότι είστε online και, στη συνέχεια, ανοίξτε την από την πλαϊνή γραμμή.</translation>
+        </message>
+        <message>
+            <source>There's no free folder for this drive in your Home folder.</source>
+            <translation>Δεν υπάρχει ελεύθερος φάκελος για αυτήν τη μονάδα στον Αρχικό φάκελο.</translation>
+        </message>
+        <message>
+            <source>The cloud drive couldn't be added. Try again in a moment.</source>
+            <translation>Δεν ήταν δυνατή η προσθήκη της μονάδας cloud. Δοκιμάστε ξανά σε λίγο.</translation>
+        </message>
+        <message>
+            <source>%1 can't connect because its folder in Home isn't empty. Move what is in it somewhere else, then try again.</source>
+            <translation>Δεν είναι δυνατή η σύνδεση του %1, επειδή ο φάκελός του στον Αρχικό φάκελο δεν είναι κενός. Μετακινήστε το περιεχόμενό του κάπου αλλού και δοκιμάστε ξανά.</translation>
+        </message>
+        <message>
+            <source>%1 couldn't connect. Check that you're online and try again.</source>
+            <translation>Δεν ήταν δυνατή η σύνδεση του %1. Βεβαιωθείτε ότι είστε online και δοκιμάστε ξανά.</translation>
+        </message>
+        <message>
+            <source>%1 is still in use. Close any files or apps using it, then try again.</source>
+            <translation>Το %1 χρησιμοποιείται ακόμα. Κλείστε τα αρχεία ή τις εφαρμογές που το χρησιμοποιούν και δοκιμάστε ξανά.</translation>
+        </message>
+        <message>
+            <source>Some files in %1 haven't finished uploading. Connect it and wait for them, then remove it.</source>
+            <translation>Ορισμένα αρχεία στο %1 δεν έχουν ολοκληρώσει την αποστολή. Συνδέστε τη μονάδα, περιμένετε να ολοκληρωθούν και, στη συνέχεια, καταργήστε την.</translation>
+        </message>
+        <message>
+            <source>%1 couldn't be removed. Try again in a moment.</source>
+            <translation>Δεν ήταν δυνατή η κατάργηση του %1. Δοκιμάστε ξανά σε λίγο.</translation>
+        </message>
+        <message>
+            <source>Some files are still uploading, so they stay on this PC until they're done.</source>
+            <translation>Ορισμένα αρχεία αποστέλλονται ακόμα, επομένως παραμένουν σε αυτόν τον υπολογιστή μέχρι να ολοκληρωθούν.</translation>
+        </message>
+    </context>
+    <context>
         <name>CommandBar</name>
         <message>
             <source>New</source>
@@ -102,6 +231,18 @@
             <source>Rewind</source>
             <translation>Αναδρομή</translation>
         </message>
+        <message>
+            <source>Collection</source>
+            <translation>Συλλογή</translation>
+        </message>
+        <message>
+            <source>Search options</source>
+            <translation>Επιλογές αναζήτησης</translation>
+        </message>
+        <message>
+            <source>Close search</source>
+            <translation>Κλείσιμο αναζήτησης</translation>
+        </message>
     </context>
     <context>
         <name>ComputerView</name>
@@ -140,6 +281,89 @@
         <message>
             <source>Eject %1</source>
             <translation>Εξαγωγή του %1</translation>
+        </message>
+    </context>
+    <context>
+        <name>CustomizePage</name>
+        <message>
+            <source>General items</source>
+            <translation>Γενικά στοιχεία</translation>
+        </message>
+        <message>
+            <source>Documents</source>
+            <translation>Έγγραφα</translation>
+        </message>
+        <message>
+            <source>Pictures</source>
+            <translation>Εικόνες</translation>
+        </message>
+        <message>
+            <source>Music</source>
+            <translation>Μουσική</translation>
+        </message>
+        <message>
+            <source>Videos</source>
+            <translation>Βίντεο</translation>
+        </message>
+        <message>
+            <source>What kind of folder do you want?</source>
+            <translation>Τι είδους φάκελο θέλετε;</translation>
+        </message>
+        <message>
+            <source>Optimise this folder for</source>
+            <translation>Βελτιστοποίηση αυτού του φακέλου για</translation>
+        </message>
+        <message>
+            <source>Also apply this template to all subfolders</source>
+            <translation>Εφαρμογή αυτού του προτύπου και σε όλους τους υποφακέλους</translation>
+        </message>
+        <message>
+            <source>Opens with the view chosen for photo and video folders, large icons unless another was applied to all of them.</source>
+            <translation>Ανοίγει με την προβολή που έχει επιλεγεί για φακέλους φωτογραφιών και βίντεο, μεγάλα εικονίδια εκτός αν εφαρμόστηκε άλλη σε όλους αυτούς.</translation>
+        </message>
+        <message>
+            <source>Opens with the view chosen for everyday folders, medium icons unless another was applied to all of them.</source>
+            <translation>Ανοίγει με την προβολή που έχει επιλεγεί για καθημερινούς φακέλους, μεσαία εικονίδια εκτός αν εφαρμόστηκε άλλη σε όλους αυτούς.</translation>
+        </message>
+        <message>
+            <source>Folder pictures</source>
+            <translation>Εικόνες φακέλων</translation>
+        </message>
+        <message>
+            <source>Choose a picture to show on this folder's icon in large icon views.</source>
+            <translation>Επιλέξτε μια εικόνα που θα εμφανίζεται στο εικονίδιο αυτού του φακέλου στις προβολές με μεγάλα εικονίδια.</translation>
+        </message>
+        <message>
+            <source>Choose file…</source>
+            <translation>Επιλογή αρχείου…</translation>
+        </message>
+        <message>
+            <source>Restore default</source>
+            <translation>Επαναφορά προεπιλογής</translation>
+        </message>
+        <message>
+            <source>Folder icons</source>
+            <translation>Εικονίδια φακέλων</translation>
+        </message>
+        <message>
+            <source>Change the icon the folder shows in every view. Other apps that follow KDE's folder settings show it too.</source>
+            <translation>Αλλάξτε το εικονίδιο που εμφανίζει ο φάκελος σε κάθε προβολή. Το εμφανίζουν και άλλες εφαρμογές που ακολουθούν τις ρυθμίσεις φακέλων του KDE.</translation>
+        </message>
+        <message>
+            <source>Change icon…</source>
+            <translation>Αλλαγή εικονιδίου…</translation>
+        </message>
+        <message>
+            <source>Restore defaults</source>
+            <translation>Επαναφορά προεπιλογών</translation>
+        </message>
+        <message>
+            <source>Icons</source>
+            <translation>Εικονίδια</translation>
+        </message>
+        <message>
+            <source>Browse…</source>
+            <translation>Αναζήτηση…</translation>
         </message>
     </context>
     <context>
@@ -341,6 +565,14 @@
             <source>%1 could not be disconnected. Try again in a moment.</source>
             <translation>Δεν ήταν δυνατή η αποσύνδεση του %1. Δοκιμάστε ξανά σε λίγο.</translation>
         </message>
+        <message>
+            <source>Cloud</source>
+            <translation>Cloud</translation>
+        </message>
+        <message>
+            <source>Portable device</source>
+            <translation>Φορητή συσκευή</translation>
+        </message>
     </context>
     <context>
         <name>EmptyState</name>
@@ -375,6 +607,10 @@
         <message>
             <source>Continue</source>
             <translation>Συνέχεια</translation>
+        </message>
+        <message>
+            <source>No pictures or videos here yet. Add folders with Collection &gt; Manage collection.</source>
+            <translation>Δεν υπάρχουν ακόμα εικόνες ή βίντεο εδώ. Προσθέστε φακέλους από Συλλογή &gt; Διαχείριση συλλογής.</translation>
         </message>
     </context>
     <context>
@@ -841,6 +1077,10 @@
                 <numerusform>%n σύνδεσμοι σε φακέλους δεν μπόρεσαν να πάνε εκεί, γιατί εκείνο το σημείο δεν μπορεί να κρατήσει συνδέσμους. Είναι ακόμα εκεί που ήταν.</numerusform>
             </translation>
         </message>
+        <message>
+            <source>You cannot save in this folder, so the compressed file has nowhere to go. Copy the items somewhere of yours first.</source>
+            <translation>Δεν μπορείτε να αποθηκεύσετε σε αυτόν τον φάκελο, επομένως το συμπιεσμένο αρχείο δεν έχει πού να αποθηκευτεί. Αντιγράψτε πρώτα τα στοιχεία σε έναν δικό σας φάκελο.</translation>
+        </message>
     </context>
     <context>
         <name>FilesView</name>
@@ -1073,14 +1313,6 @@
             <translation>Εξαγωγή εδώ</translation>
         </message>
         <message>
-            <source>Compress to ZIP file</source>
-            <translation>Συμπίεση σε αρχείο ZIP</translation>
-        </message>
-        <message>
-            <source>Compress…</source>
-            <translation>Συμπίεση…</translation>
-        </message>
-        <message>
             <source>Remove personal details</source>
             <translation>Αφαίρεση προσωπικών στοιχείων</translation>
         </message>
@@ -1281,10 +1513,6 @@
             <translation>Απαλοιφή ιστορικού των Αρχείων;</translation>
         </message>
         <message>
-            <source>Home will forget the files you opened recently and the folders you open most. Start's recommended files are cleared too. Your files and favourites stay as they are.</source>
-            <translation>Η Αρχική θα ξεχάσει τα αρχεία που ανοίξατε πρόσφατα και τους φακέλους που ανοίγετε πιο συχνά. Απαλείφονται επίσης τα προτεινόμενα αρχεία της Έναρξης. Τα αρχεία και τα αγαπημένα σας μένουν ως έχουν.</translation>
-        </message>
-        <message>
             <source>Clear</source>
             <translation>Απαλοιφή</translation>
         </message>
@@ -1295,6 +1523,269 @@
         <message>
             <source>Move down</source>
             <translation>Μετακίνηση προς τα κάτω</translation>
+        </message>
+        <message>
+            <source>Compact view</source>
+            <translation>Συμπαγής προβολή</translation>
+        </message>
+        <message>
+            <source>Navigation pane</source>
+            <translation>Παράθυρο περιήγησης</translation>
+        </message>
+        <message>
+            <source>Preview pane</source>
+            <translation>Παράθυρο προεπισκόπησης</translation>
+        </message>
+        <message>
+            <source>Status bar</source>
+            <translation>Γραμμή κατάστασης</translation>
+        </message>
+        <message>
+            <source>Expand to open folder</source>
+            <translation>Ανάπτυξη στον ανοιχτό φάκελο</translation>
+        </message>
+        <message>
+            <source>Show all folders</source>
+            <translation>Εμφάνιση όλων των φακέλων</translation>
+        </message>
+        <message>
+            <source>Rating</source>
+            <translation>Αξιολόγηση</translation>
+        </message>
+        <message>
+            <source>Tags</source>
+            <translation>Ετικέτες</translation>
+        </message>
+        <message>
+            <source>Add a cloud drive…</source>
+            <translation>Προσθήκη μονάδας cloud…</translation>
+        </message>
+        <message>
+            <source>Calendar</source>
+            <translation>Ημερολόγιο</translation>
+        </message>
+        <message>
+            <source>Contact</source>
+            <translation>Επαφή</translation>
+        </message>
+        <message>
+            <source>Document</source>
+            <translation>Έγγραφο</translation>
+        </message>
+        <message>
+            <source>Email</source>
+            <translation>Ηλεκτρονικό ταχυδρομείο</translation>
+        </message>
+        <message>
+            <source>Link</source>
+            <translation>Σύνδεσμος</translation>
+        </message>
+        <message>
+            <source>Music</source>
+            <translation>Μουσική</translation>
+        </message>
+        <message>
+            <source>Picture</source>
+            <translation>Εικόνα</translation>
+        </message>
+        <message>
+            <source>Playlist</source>
+            <translation>Λίστα αναπαραγωγής</translation>
+        </message>
+        <message>
+            <source>Program</source>
+            <translation>Πρόγραμμα</translation>
+        </message>
+        <message>
+            <source>Video</source>
+            <translation>Βίντεο</translation>
+        </message>
+        <message>
+            <source>Today</source>
+            <translation>Σήμερα</translation>
+        </message>
+        <message>
+            <source>Yesterday</source>
+            <translation>Χθες</translation>
+        </message>
+        <message>
+            <source>This week</source>
+            <translation>Αυτήν την εβδομάδα</translation>
+        </message>
+        <message>
+            <source>Last week</source>
+            <translation>Την περασμένη εβδομάδα</translation>
+        </message>
+        <message>
+            <source>This month</source>
+            <translation>Αυτόν τον μήνα</translation>
+        </message>
+        <message>
+            <source>Last month</source>
+            <translation>Τον περασμένο μήνα</translation>
+        </message>
+        <message>
+            <source>This year</source>
+            <translation>Φέτος</translation>
+        </message>
+        <message>
+            <source>Last year</source>
+            <translation>Πέρυσι</translation>
+        </message>
+        <message>
+            <source>Empty (0 KB)</source>
+            <translation>Κενό (0 KB)</translation>
+        </message>
+        <message>
+            <source>Tiny (0 to 16 KB)</source>
+            <translation>Μικροσκοπικό (0 έως 16 KB)</translation>
+        </message>
+        <message>
+            <source>Small (16 KB to 1 MB)</source>
+            <translation>Μικρό (16 KB έως 1 MB)</translation>
+        </message>
+        <message>
+            <source>Medium (1 to 128 MB)</source>
+            <translation>Μεσαίο (1 έως 128 MB)</translation>
+        </message>
+        <message>
+            <source>Large (128 MB to 1 GB)</source>
+            <translation>Μεγάλο (128 MB έως 1 GB)</translation>
+        </message>
+        <message>
+            <source>Huge (1 to 4 GB)</source>
+            <translation>Πολύ μεγάλο (1 έως 4 GB)</translation>
+        </message>
+        <message>
+            <source>Gigantic (over 4 GB)</source>
+            <translation>Τεράστιο (πάνω από 4 GB)</translation>
+        </message>
+        <message>
+            <source>Folder path</source>
+            <translation>Διαδρομή φακέλου</translation>
+        </message>
+        <message>
+            <source>Clear search history</source>
+            <translation>Απαλοιφή ιστορικού αναζήτησης</translation>
+        </message>
+        <message>
+            <source>Kind</source>
+            <translation>Είδος</translation>
+        </message>
+        <message>
+            <source>Other properties</source>
+            <translation>Άλλες ιδιότητες</translation>
+        </message>
+        <message>
+            <source>Recent searches</source>
+            <translation>Πρόσφατες αναζητήσεις</translation>
+        </message>
+        <message>
+            <source>Advanced options</source>
+            <translation>Επιλογές για προχωρημένους</translation>
+        </message>
+        <message>
+            <source>File contents</source>
+            <translation>Περιεχόμενα αρχείων</translation>
+        </message>
+        <message>
+            <source>Change indexed locations</source>
+            <translation>Αλλαγή θέσεων ευρετηρίου</translation>
+        </message>
+        <message>
+            <source>Connect</source>
+            <translation>Σύνδεση</translation>
+        </message>
+        <message>
+            <source>Remove</source>
+            <translation>Κατάργηση</translation>
+        </message>
+        <message>
+            <source>Move tab to new window</source>
+            <translation>Μετακίνηση καρτέλας σε νέο παράθυρο</translation>
+        </message>
+        <message>
+            <source>Always keep on this device</source>
+            <translation>Να διατηρείται πάντα σε αυτήν τη συσκευή</translation>
+        </message>
+        <message>
+            <source>Free up space</source>
+            <translation>Αποδέσμευση χώρου</translation>
+        </message>
+        <message>
+            <source>ZIP File</source>
+            <translation>Αρχείο ZIP</translation>
+        </message>
+        <message>
+            <source>7z File</source>
+            <translation>Αρχείο 7z</translation>
+        </message>
+        <message>
+            <source>TAR File</source>
+            <translation>Αρχείο TAR</translation>
+        </message>
+        <message>
+            <source>Additional options</source>
+            <translation>Πρόσθετες επιλογές</translation>
+        </message>
+        <message>
+            <source>Compress to</source>
+            <translation>Συμπίεση σε</translation>
+        </message>
+        <message>
+            <source>Manage collection</source>
+            <translation>Διαχείριση συλλογής</translation>
+        </message>
+        <message>
+            <source>Collapse</source>
+            <translation>Σύμπτυξη</translation>
+        </message>
+        <message>
+            <source>Expand</source>
+            <translation>Ανάπτυξη</translation>
+        </message>
+        <message>
+            <source>All collections</source>
+            <translation>Όλες οι συλλογές</translation>
+        </message>
+        <message>
+            <source>Pane width</source>
+            <translation>Πλάτος παραθύρου</translation>
+        </message>
+        <message>
+            <source>Home will forget the files you opened recently and the folders you open most. Start's recommended files and recent searches are cleared too. Your files and favourites stay as they are.</source>
+            <translation>Ο Αρχικός φάκελος θα ξεχάσει τα αρχεία που ανοίξατε πρόσφατα και τους φακέλους που ανοίγετε συχνότερα. Τα προτεινόμενα αρχεία της Έναρξης και οι πρόσφατες αναζητήσεις διαγράφονται επίσης. Τα αρχεία και τα αγαπημένα σας παραμένουν ως έχουν.</translation>
+        </message>
+        <message>
+            <source>Remove this cloud drive?</source>
+            <translation>Κατάργηση αυτής της μονάδας cloud;</translation>
+        </message>
+        <message>
+            <source>Files will sign out of it and forget the copies kept on this PC. Everything stays in the cloud, and you can add the drive again at any time.</source>
+            <translation>Η εφαρμογή Αρχεία θα αποσυνδεθεί από αυτήν και θα ξεχάσει τα αντίγραφα που φυλάσσονται σε αυτόν τον υπολογιστή. Όλα παραμένουν στο cloud και μπορείτε να προσθέσετε ξανά τη μονάδα οποιαδήποτε στιγμή.</translation>
+        </message>
+    </context>
+    <context>
+        <name>FolderLook</name>
+        <message>
+            <source>Pictures (%1)</source>
+            <translation>Εικόνες (%1)</translation>
+        </message>
+        <message>
+            <source>Choose a picture for this folder</source>
+            <translation>Επιλέξτε μια εικόνα για αυτόν τον φάκελο</translation>
+        </message>
+        <message>
+            <source>That file isn't a picture Files can show.</source>
+            <translation>Αυτό το αρχείο δεν είναι εικόνα που μπορεί να εμφανίσει η εφαρμογή Αρχεία.</translation>
+        </message>
+        <message>
+            <source>Choose an icon for this folder</source>
+            <translation>Επιλέξτε ένα εικονίδιο για αυτόν τον φάκελο</translation>
+        </message>
+        <message>
+            <source>The picture couldn't be copied into the folder.</source>
+            <translation>Δεν ήταν δυνατή η αντιγραφή της εικόνας στον φάκελο.</translation>
         </message>
     </context>
     <context>
@@ -1547,6 +2038,72 @@
             <source>Recent</source>
             <translation>Πρόσφατα</translation>
         </message>
+        <message>
+            <source>Tags</source>
+            <translation>Ετικέτες</translation>
+        </message>
+        <message>
+            <source>Rating</source>
+            <translation>Αξιολόγηση</translation>
+        </message>
+        <message>
+            <source>Gallery</source>
+            <translation>Γκαλερί</translation>
+        </message>
+        <message>
+            <source>Date taken</source>
+            <translation>Ημερομηνία λήψης</translation>
+        </message>
+        <message>
+            <source>Cloud drive</source>
+            <translation>Μονάδα cloud</translation>
+        </message>
+        <message>
+            <source>Portable device</source>
+            <translation>Φορητή συσκευή</translation>
+        </message>
+        <message>
+            <source>Files stay online until you open them</source>
+            <translation>Τα αρχεία παραμένουν online μέχρι να τα ανοίξετε</translation>
+        </message>
+        <message>
+            <source>Disconnected, open it to connect</source>
+            <translation>Αποσυνδεδεμένη, ανοίξτε την για σύνδεση</translation>
+        </message>
+        <message>
+            <source>Connected by USB</source>
+            <translation>Συνδεδεμένη μέσω USB</translation>
+        </message>
+        <message>
+            <source>Unrated</source>
+            <translation>Χωρίς αξιολόγηση</translation>
+        </message>
+        <message>
+            <source>1 star</source>
+            <translation>1 αστέρι</translation>
+        </message>
+        <message numerus="yes">
+            <source>%Ln stars</source>
+            <translation>
+                <numerusform>%Ln αστέρι</numerusform>
+                <numerusform>%Ln αστέρια</numerusform>
+            </translation>
+        </message>
+        <message>
+            <source>Unspecified</source>
+            <translation>Δεν καθορίστηκε</translation>
+        </message>
+        <message>
+            <source>Date unknown</source>
+            <translation>Άγνωστη ημερομηνία</translation>
+        </message>
+    </context>
+    <context>
+        <name>FolderTree</name>
+        <message>
+            <source>Desktop</source>
+            <translation>Επιφάνεια εργασίας</translation>
+        </message>
     </context>
     <context>
         <name>Format</name>
@@ -1788,6 +2345,59 @@
         </message>
     </context>
     <context>
+        <name>Gallery</name>
+        <message>
+            <source>Pictures</source>
+            <translation>Εικόνες</translation>
+        </message>
+        <message>
+            <source>Add folder to Gallery</source>
+            <translation>Προσθήκη φακέλου στη Γκαλερί</translation>
+        </message>
+    </context>
+    <context>
+        <name>GalleryCollectionDialog</name>
+        <message>
+            <source>Gallery locations</source>
+            <translation>Θέσεις Γκαλερί</translation>
+        </message>
+        <message>
+            <source>Gallery shows the pictures and videos in these folders and every folder inside them.</source>
+            <translation>Η Γκαλερί εμφανίζει τις εικόνες και τα βίντεο σε αυτούς τους φακέλους και σε κάθε φάκελο μέσα σε αυτούς.</translation>
+        </message>
+        <message>
+            <source>No folders yet.</source>
+            <translation>Δεν υπάρχουν φάκελοι ακόμα.</translation>
+        </message>
+        <message>
+            <source>Remove</source>
+            <translation>Κατάργηση</translation>
+        </message>
+        <message>
+            <source>Remove %1</source>
+            <translation>Κατάργηση %1</translation>
+        </message>
+        <message>
+            <source>Add folder</source>
+            <translation>Προσθήκη φακέλου</translation>
+        </message>
+        <message>
+            <source>Done</source>
+            <translation>Τέλος</translation>
+        </message>
+    </context>
+    <context>
+        <name>GalleryView</name>
+        <message>
+            <source>%1, %2</source>
+            <translation>%1, %2</translation>
+        </message>
+        <message>
+            <source>Timeline</source>
+            <translation>Χρονολόγιο</translation>
+        </message>
+    </context>
+    <context>
         <name>GroupHeader</name>
         <message>
             <source>%1, %2</source>
@@ -2020,6 +2630,17 @@
         </message>
     </context>
     <context>
+        <name>Permissions</name>
+        <message>
+            <source>Everyone else</source>
+            <translation>Όλοι οι άλλοι</translation>
+        </message>
+        <message>
+            <source>The permissions couldn't be changed. You may need an administrator's permission.</source>
+            <translation>Δεν ήταν δυνατή η αλλαγή των δικαιωμάτων. Ίσως χρειάζεστε την άδεια ενός διαχειριστή.</translation>
+        </message>
+    </context>
+    <context>
         <name>PlacesModel</name>
         <message>
             <source>Home</source>
@@ -2060,6 +2681,56 @@
         <message>
             <source>Phone</source>
             <translation>Τηλέφωνο</translation>
+        </message>
+        <message>
+            <source>Gallery</source>
+            <translation>Γκαλερί</translation>
+        </message>
+    </context>
+    <context>
+        <name>PreviewArea</name>
+        <message>
+            <source>Loading preview…</source>
+            <translation>Φόρτωση προεπισκόπησης…</translation>
+        </message>
+        <message>
+            <source>Pause</source>
+            <translation>Παύση</translation>
+        </message>
+        <message>
+            <source>Play</source>
+            <translation>Αναπαραγωγή</translation>
+        </message>
+        <message>
+            <source>Position</source>
+            <translation>Θέση</translation>
+        </message>
+        <message>
+            <source>This cannot be played here.</source>
+            <translation>Δεν είναι δυνατή η αναπαραγωγή εδώ.</translation>
+        </message>
+        <message>
+            <source>Showing the first 200 KB. Open the file to read the rest.</source>
+            <translation>Εμφανίζονται τα πρώτα 200 KB. Ανοίξτε το αρχείο για να διαβάσετε τα υπόλοιπα.</translation>
+        </message>
+        <message>
+            <source>No preview available.</source>
+            <translation>Δεν υπάρχει διαθέσιμη προεπισκόπηση.</translation>
+        </message>
+        <message>
+            <source>Modified %1</source>
+            <translation>Τροποποιήθηκε: %1</translation>
+        </message>
+    </context>
+    <context>
+        <name>PreviewPane</name>
+        <message>
+            <source>Select a single file to preview.</source>
+            <translation>Επιλέξτε ένα μόνο αρχείο για προεπισκόπηση.</translation>
+        </message>
+        <message>
+            <source>Select a file to preview.</source>
+            <translation>Επιλέξτε ένα αρχείο για προεπισκόπηση.</translation>
         </message>
     </context>
     <context>
@@ -2207,18 +2878,6 @@
             <translation>Αλλαγή του ποιος μπορεί</translation>
         </message>
         <message>
-            <source>On this computer</source>
-            <translation>Σε αυτόν τον υπολογιστή</translation>
-        </message>
-        <message>
-            <source>Other people who use this computer can open it</source>
-            <translation>Άλλα άτομα που χρησιμοποιούν αυτόν τον υπολογιστή μπορούν να το ανοίξουν</translation>
-        </message>
-        <message>
-            <source>Only %1, who owns it, can change this.</source>
-            <translation>Μόνο ο κάτοχος, %1, μπορεί να το αλλάξει.</translation>
-        </message>
-        <message>
             <source>On your network</source>
             <translation>Στο δίκτυό σας</translation>
         </message>
@@ -2274,6 +2933,18 @@
             <source>OK</source>
             <translation>OK</translation>
         </message>
+        <message>
+            <source>Digital Signatures</source>
+            <translation>Ψηφιακές υπογραφές</translation>
+        </message>
+        <message>
+            <source>Security</source>
+            <translation>Ασφάλεια</translation>
+        </message>
+        <message>
+            <source>Customise</source>
+            <translation>Προσαρμογή</translation>
+        </message>
     </context>
     <context>
         <name>QuickAccess</name>
@@ -2303,30 +2974,6 @@
         <message>
             <source>Open with…</source>
             <translation>Άνοιγμα με…</translation>
-        </message>
-        <message>
-            <source>Pause</source>
-            <translation>Παύση</translation>
-        </message>
-        <message>
-            <source>Play</source>
-            <translation>Αναπαραγωγή</translation>
-        </message>
-        <message>
-            <source>Position</source>
-            <translation>Θέση</translation>
-        </message>
-        <message>
-            <source>This cannot be played here.</source>
-            <translation>Δεν είναι δυνατή η αναπαραγωγή εδώ.</translation>
-        </message>
-        <message>
-            <source>Showing the first 200 KB. Open the file to read the rest.</source>
-            <translation>Εμφανίζονται τα πρώτα 200 KB. Ανοίξτε το αρχείο για να διαβάσετε τα υπόλοιπα.</translation>
-        </message>
-        <message>
-            <source>Modified %1</source>
-            <translation>Τροποποιήθηκε %1</translation>
         </message>
     </context>
     <context>
@@ -2600,6 +3247,117 @@
         </message>
     </context>
     <context>
+        <name>SecurityPage</name>
+        <message>
+            <source>Full control</source>
+            <translation>Πλήρης έλεγχος</translation>
+        </message>
+        <message>
+            <source>Modify</source>
+            <translation>Τροποποίηση</translation>
+        </message>
+        <message>
+            <source>Read &amp; execute</source>
+            <translation>Ανάγνωση και εκτέλεση</translation>
+        </message>
+        <message>
+            <source>Read</source>
+            <translation>Ανάγνωση</translation>
+        </message>
+        <message>
+            <source>Write</source>
+            <translation>Εγγραφή</translation>
+        </message>
+        <message>
+            <source>This drive doesn't keep Linux permissions, so everyone who can open the drive can open and change what is on it. Drives formatted as FAT32, exFAT or NTFS, and network folders, work this way.</source>
+            <translation>Αυτή η μονάδα δεν διατηρεί δικαιώματα Linux, επομένως όποιος μπορεί να ανοίξει τη μονάδα μπορεί να ανοίξει και να αλλάξει ό,τι υπάρχει σε αυτήν. Έτσι λειτουργούν οι μονάδες με μορφοποίηση FAT32, exFAT ή NTFS, καθώς και οι φάκελοι δικτύου.</translation>
+        </message>
+        <message>
+            <source>Permissions can only be shown for items stored on this computer.</source>
+            <translation>Τα δικαιώματα μπορούν να εμφανιστούν μόνο για στοιχεία που είναι αποθηκευμένα σε αυτόν τον υπολογιστή.</translation>
+        </message>
+        <message>
+            <source>Object name</source>
+            <translation>Όνομα αντικειμένου</translation>
+        </message>
+        <message>
+            <source>Owner</source>
+            <translation>Κάτοχος</translation>
+        </message>
+        <message>
+            <source>Change</source>
+            <translation>Αλλαγή</translation>
+        </message>
+        <message>
+            <source>No one else has an account on this computer</source>
+            <translation>Κανείς άλλος δεν έχει λογαριασμό σε αυτόν τον υπολογιστή</translation>
+        </message>
+        <message>
+            <source>Group or user names</source>
+            <translation>Ονόματα ομάδων ή χρηστών</translation>
+        </message>
+        <message>
+            <source>%1, owner</source>
+            <translation>%1, κάτοχος</translation>
+        </message>
+        <message>
+            <source>%1, the item's group</source>
+            <translation>%1, η ομάδα του στοιχείου</translation>
+        </message>
+        <message>
+            <source>Add…</source>
+            <translation>Προσθήκη…</translation>
+        </message>
+        <message>
+            <source>Everyone on this computer is already listed</source>
+            <translation>Όλοι σε αυτόν τον υπολογιστή βρίσκονται ήδη στη λίστα</translation>
+        </message>
+        <message>
+            <source>Remove</source>
+            <translation>Κατάργηση</translation>
+        </message>
+        <message>
+            <source>Permissions for %1</source>
+            <translation>Δικαιώματα για: %1</translation>
+        </message>
+        <message>
+            <source>everyone else</source>
+            <translation>όλοι οι άλλοι</translation>
+        </message>
+        <message>
+            <source>Allow</source>
+            <translation>Να επιτρέπεται</translation>
+        </message>
+        <message>
+            <source>Allow %1</source>
+            <translation>Να επιτρέπεται: %1</translation>
+        </message>
+        <message>
+            <source>Administrators can always open and change it.</source>
+            <translation>Οι διαχειριστές μπορούν πάντα να το ανοίξουν και να το αλλάξουν.</translation>
+        </message>
+        <message>
+            <source>Only %1, who owns it, can change the permissions of the people and groups added to it.</source>
+            <translation>Μόνο ο κάτοχος, %1, μπορεί να αλλάξει τα δικαιώματα των ατόμων και των ομάδων που έχουν προστεθεί.</translation>
+        </message>
+        <message>
+            <source>To change permissions, select Edit.</source>
+            <translation>Για να αλλάξετε τα δικαιώματα, επιλέξτε Επεξεργασία.</translation>
+        </message>
+        <message>
+            <source>Edit…</source>
+            <translation>Επεξεργασία…</translation>
+        </message>
+        <message>
+            <source>Your changes are kept when you select OK, after an administrator's password.</source>
+            <translation>Οι αλλαγές σας διατηρούνται όταν επιλέξετε OK, μετά τον κωδικό πρόσβασης ενός διαχειριστή.</translation>
+        </message>
+        <message>
+            <source>Your changes are kept when you select OK.</source>
+            <translation>Οι αλλαγές σας διατηρούνται όταν επιλέξετε OK.</translation>
+        </message>
+    </context>
+    <context>
         <name>Sharer</name>
         <message>
             <source>That way of sharing is not available any more. Pick another from the Share menu.</source>
@@ -2663,6 +3421,80 @@
             <source>Sidebar width</source>
             <translation>Πλάτος πλαϊνής στήλης</translation>
         </message>
+        <message>
+            <source>Expanded</source>
+            <translation>Αναπτυγμένο</translation>
+        </message>
+        <message>
+            <source>Collapsed</source>
+            <translation>Συμπτυγμένο</translation>
+        </message>
+    </context>
+    <context>
+        <name>SignaturesPage</name>
+        <message>
+            <source>Signature list</source>
+            <translation>Λίστα υπογραφών</translation>
+        </message>
+        <message>
+            <source>Name of signer</source>
+            <translation>Όνομα υπογράφοντος</translation>
+        </message>
+        <message>
+            <source>Digest algorithm</source>
+            <translation>Αλγόριθμος σύνοψης</translation>
+        </message>
+        <message>
+            <source>Timestamp</source>
+            <translation>Χρονική σήμανση</translation>
+        </message>
+        <message>
+            <source>Not available</source>
+            <translation>Μη διαθέσιμο</translation>
+        </message>
+        <message>
+            <source>This digital signature is OK.</source>
+            <translation>Αυτή η ψηφιακή υπογραφή είναι εντάξει.</translation>
+        </message>
+        <message>
+            <source>This digital signature is not valid. The file may have been changed since it was signed, or the signer isn't one Wild OS trusts.</source>
+            <translation>Αυτή η ψηφιακή υπογραφή δεν είναι έγκυρη. Το αρχείο μπορεί να έχει αλλάξει από τη στιγμή που υπογράφηκε ή ο υπογράφων δεν είναι κάποιος που εμπιστεύεται το Wild OS.</translation>
+        </message>
+        <message>
+            <source>Signed by</source>
+            <translation>Υπογραφή από</translation>
+        </message>
+        <message>
+            <source>Issued by</source>
+            <translation>Έκδοση από</translation>
+        </message>
+        <message>
+            <source>Signing time</source>
+            <translation>Ώρα υπογραφής</translation>
+        </message>
+        <message>
+            <source>Checked against the certificate authorities Wild OS trusts, without going online, so a certificate withdrawn since is not caught.</source>
+            <translation>Ελέγχθηκε με βάση τις αρχές έκδοσης πιστοποιητικών που εμπιστεύεται το Wild OS, χωρίς σύνδεση στο internet, επομένως ένα πιστοποιητικό που ανακλήθηκε στο μεταξύ δεν εντοπίζεται.</translation>
+        </message>
+    </context>
+    <context>
+        <name>Stars</name>
+        <message>
+            <source>Rating</source>
+            <translation>Αξιολόγηση</translation>
+        </message>
+        <message>
+            <source>Multiple values</source>
+            <translation>Πολλές τιμές</translation>
+        </message>
+        <message>
+            <source>%1 of 5 stars</source>
+            <translation>%1 από 5 αστέρια</translation>
+        </message>
+        <message>
+            <source>Unrated</source>
+            <translation>Χωρίς αξιολόγηση</translation>
+        </message>
     </context>
     <context>
         <name>StatusBar</name>
@@ -2699,6 +3531,99 @@
                 <numerusform>%Ln επιλεγμένο στοιχείο</numerusform>
                 <numerusform>%Ln επιλεγμένα στοιχεία</numerusform>
             </translation>
+        </message>
+        <message>
+            <source>Showing the first %L1 results. Add words or filters to narrow the search.</source>
+            <translation>Εμφανίζονται τα πρώτα %L1 αποτελέσματα. Προσθέστε λέξεις ή φίλτρα για να περιορίσετε την αναζήτηση.</translation>
+        </message>
+    </context>
+    <context>
+        <name>TagsField</name>
+        <message>
+            <source>Add a tag</source>
+            <translation>Προσθήκη ετικέτας</translation>
+        </message>
+        <message>
+            <source>Remove %1</source>
+            <translation>Κατάργηση %1</translation>
+        </message>
+        <message>
+            <source>Tags</source>
+            <translation>Ετικέτες</translation>
+        </message>
+        <message>
+            <source>Suggested tags</source>
+            <translation>Προτεινόμενες ετικέτες</translation>
+        </message>
+    </context>
+    <context>
+        <name>UserDetails</name>
+        <message>
+            <source>(Multiple values)</source>
+            <translation>(Πολλές τιμές)</translation>
+        </message>
+        <message>
+            <source>Title</source>
+            <translation>Τίτλος</translation>
+        </message>
+        <message>
+            <source>Add a title</source>
+            <translation>Προσθήκη τίτλου</translation>
+        </message>
+        <message>
+            <source>Rating</source>
+            <translation>Αξιολόγηση</translation>
+        </message>
+        <message>
+            <source>Tags</source>
+            <translation>Ετικέτες</translation>
+        </message>
+        <message>
+            <source>Add a tag</source>
+            <translation>Προσθήκη ετικέτας</translation>
+        </message>
+        <message>
+            <source>Comments</source>
+            <translation>Σχόλια</translation>
+        </message>
+        <message>
+            <source>Add comments</source>
+            <translation>Προσθήκη σχολίων</translation>
+        </message>
+        <message>
+            <source>Authors</source>
+            <translation>Συντάκτες</translation>
+        </message>
+        <message>
+            <source>Add an author</source>
+            <translation>Προσθήκη συντάκτη</translation>
+        </message>
+    </context>
+    <context>
+        <name>UserMeta</name>
+        <message>
+            <source>Tags, ratings and comments can only be kept on items stored on this computer.</source>
+            <translation>Οι ετικέτες, οι αξιολογήσεις και τα σχόλια μπορούν να διατηρούνται μόνο σε στοιχεία που είναι αποθηκευμένα σε αυτόν τον υπολογιστή.</translation>
+        </message>
+        <message>
+            <source>This drive can't keep tags, ratings or comments. Drives formatted as FAT32 or exFAT, and network folders, have nowhere to store them.</source>
+            <translation>Αυτή η μονάδα δεν μπορεί να διατηρήσει ετικέτες, αξιολογήσεις ή σχόλια. Οι μονάδες με μορφοποίηση FAT32 ή exFAT και οι φάκελοι δικτύου δεν έχουν πού να τα αποθηκεύσουν.</translation>
+        </message>
+        <message>
+            <source>You can't change this item, so its tags and rating can't be changed either.</source>
+            <translation>Δεν μπορείτε να αλλάξετε αυτό το στοιχείο, επομένως δεν μπορούν να αλλάξουν ούτε οι ετικέτες και η αξιολόγησή του.</translation>
+        </message>
+        <message>
+            <source>You can't change some of these items, so their tags and ratings can't be changed either.</source>
+            <translation>Δεν μπορείτε να αλλάξετε ορισμένα από αυτά τα στοιχεία, επομένως δεν μπορούν να αλλάξουν ούτε οι ετικέτες και οι αξιολογήσεις τους.</translation>
+        </message>
+        <message>
+            <source>That is too long to keep with the file. Try something shorter.</source>
+            <translation>Είναι πολύ μεγάλο για να διατηρηθεί μαζί με το αρχείο. Δοκιμάστε κάτι συντομότερο.</translation>
+        </message>
+        <message>
+            <source>The details couldn't be saved.</source>
+            <translation>Δεν ήταν δυνατή η αποθήκευση των λεπτομερειών.</translation>
         </message>
     </context>
     <context>

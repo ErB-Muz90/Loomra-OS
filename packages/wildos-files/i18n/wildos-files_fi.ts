@@ -37,6 +37,135 @@
         </message>
     </context>
     <context>
+        <name>CloudBadge</name>
+        <message>
+            <source>Available when online</source>
+            <translation>Käytettävissä, kun olet verkossa</translation>
+        </message>
+        <message>
+            <source>Available on this device</source>
+            <translation>Käytettävissä tässä laitteessa</translation>
+        </message>
+        <message>
+            <source>Always available on this device</source>
+            <translation>Aina käytettävissä tässä laitteessa</translation>
+        </message>
+        <message>
+            <source>Sync pending</source>
+            <translation>Synkronointi odottaa</translation>
+        </message>
+    </context>
+    <context>
+        <name>CloudDriveDialog</name>
+        <message>
+            <source>Add a cloud drive</source>
+            <translation>Lisää pilviasema</translation>
+        </message>
+        <message>
+            <source>Your files show in a folder in Home and stay online until you open them.</source>
+            <translation>Tiedostot näkyvät kotikansiossa olevassa kansiossa ja pysyvät verkossa, kunnes avaat ne.</translation>
+        </message>
+        <message>
+            <source>Sign in and allow access in your browser, then come back here.</source>
+            <translation>Kirjaudu sisään ja salli käyttö selaimessa ja palaa sitten tänne.</translation>
+        </message>
+        <message>
+            <source>Connecting your drive…</source>
+            <translation>Yhdistetään asemaa…</translation>
+        </message>
+        <message>
+            <source>A Microsoft account, personal or from work or school</source>
+            <translation>Microsoft-tili, henkilökohtainen tai työ- tai koulutili</translation>
+        </message>
+        <message>
+            <source>A Google account</source>
+            <translation>Google-tili</translation>
+        </message>
+        <message>
+            <source>A Dropbox account</source>
+            <translation>Dropbox-tili</translation>
+        </message>
+        <message>
+            <source>Waiting for you to sign in…</source>
+            <translation>Odotetaan sisäänkirjautumista…</translation>
+        </message>
+        <message>
+            <source>Opening %1…</source>
+            <translation>Avataan %1…</translation>
+        </message>
+        <message>
+            <source>If your browser didn't open, open this page in it: %1</source>
+            <translation>Jos selain ei avautunut, avaa tämä sivu siinä: %1</translation>
+        </message>
+        <message>
+            <source>Cloud drives need rclone, which is not installed on this PC.</source>
+            <translation>Pilviasemat edellyttävät rclonea, jota ei ole asennettu tähän tietokoneeseen.</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Peruuta</translation>
+        </message>
+        <message>
+            <source>Sign in</source>
+            <translation>Kirjaudu sisään</translation>
+        </message>
+        <message>
+            <source>Open sign-in page</source>
+            <translation>Avaa kirjautumissivu</translation>
+        </message>
+    </context>
+    <context>
+        <name>CloudDrives</name>
+        <message>
+            <source>Cloud drives can't be used on this PC right now. Restart it and try again.</source>
+            <translation>Pilviasemia ei voi käyttää tässä tietokoneessa juuri nyt. Käynnistä se uudelleen ja yritä uudelleen.</translation>
+        </message>
+        <message>
+            <source>Cloud drives need rclone, which is not installed on this PC.</source>
+            <translation>Pilviasemat edellyttävät rclonea, jota ei ole asennettu tähän tietokoneeseen.</translation>
+        </message>
+        <message>
+            <source>You weren't signed in. Try again, and finish signing in in your browser.</source>
+            <translation>Sisäänkirjautuminen ei onnistunut. Yritä uudelleen ja viimeistele kirjautuminen selaimessa.</translation>
+        </message>
+        <message>
+            <source>You're signed in, but the drive couldn't connect. Check that you're online, then open it from the sidebar.</source>
+            <translation>Olet kirjautunut sisään, mutta asemaa ei voitu yhdistää. Tarkista, että olet verkossa, ja avaa se sitten sivupalkista.</translation>
+        </message>
+        <message>
+            <source>There's no free folder for this drive in your Home folder.</source>
+            <translation>Kotikansiossasi ei ole vapaata kansiota tälle asemalle.</translation>
+        </message>
+        <message>
+            <source>The cloud drive couldn't be added. Try again in a moment.</source>
+            <translation>Pilviasemaa ei voitu lisätä. Yritä hetken kuluttua uudelleen.</translation>
+        </message>
+        <message>
+            <source>%1 can't connect because its folder in Home isn't empty. Move what is in it somewhere else, then try again.</source>
+            <translation>Kohdetta %1 ei voi yhdistää, koska sen kansio kotikansiossa ei ole tyhjä. Siirrä sen sisältö muualle ja yritä sitten uudelleen.</translation>
+        </message>
+        <message>
+            <source>%1 couldn't connect. Check that you're online and try again.</source>
+            <translation>Kohdetta %1 ei voitu yhdistää. Tarkista, että olet verkossa, ja yritä uudelleen.</translation>
+        </message>
+        <message>
+            <source>%1 is still in use. Close any files or apps using it, then try again.</source>
+            <translation>%1 on yhä käytössä. Sulje kaikki sitä käyttävät tiedostot tai sovellukset ja yritä sitten uudelleen.</translation>
+        </message>
+        <message>
+            <source>Some files in %1 haven't finished uploading. Connect it and wait for them, then remove it.</source>
+            <translation>Osaa kohteen %1 tiedostoista ei ole vielä ladattu pilveen. Yhdistä se, odota latauksen valmistumista ja poista se sitten.</translation>
+        </message>
+        <message>
+            <source>%1 couldn't be removed. Try again in a moment.</source>
+            <translation>Kohdetta %1 ei voitu poistaa. Yritä hetken kuluttua uudelleen.</translation>
+        </message>
+        <message>
+            <source>Some files are still uploading, so they stay on this PC until they're done.</source>
+            <translation>Osa tiedostoista latautuu vielä pilveen, joten ne pysyvät tässä tietokoneessa, kunnes lataus on valmis.</translation>
+        </message>
+    </context>
+    <context>
         <name>CommandBar</name>
         <message>
             <source>New</source>
@@ -102,6 +231,18 @@
             <source>Rewind</source>
             <translation>Takaisinkelaus</translation>
         </message>
+        <message>
+            <source>Collection</source>
+            <translation>Kokoelma</translation>
+        </message>
+        <message>
+            <source>Search options</source>
+            <translation>Hakuasetukset</translation>
+        </message>
+        <message>
+            <source>Close search</source>
+            <translation>Sulje haku</translation>
+        </message>
     </context>
     <context>
         <name>ComputerView</name>
@@ -140,6 +281,89 @@
         <message>
             <source>Eject %1</source>
             <translation>Poista %1</translation>
+        </message>
+    </context>
+    <context>
+        <name>CustomizePage</name>
+        <message>
+            <source>General items</source>
+            <translation>Yleiset kohteet</translation>
+        </message>
+        <message>
+            <source>Documents</source>
+            <translation>Asiakirjat</translation>
+        </message>
+        <message>
+            <source>Pictures</source>
+            <translation>Kuvat</translation>
+        </message>
+        <message>
+            <source>Music</source>
+            <translation>Musiikki</translation>
+        </message>
+        <message>
+            <source>Videos</source>
+            <translation>Videot</translation>
+        </message>
+        <message>
+            <source>What kind of folder do you want?</source>
+            <translation>Millaisen kansion haluat?</translation>
+        </message>
+        <message>
+            <source>Optimise this folder for</source>
+            <translation>Optimoi tämä kansio</translation>
+        </message>
+        <message>
+            <source>Also apply this template to all subfolders</source>
+            <translation>Käytä tätä mallia myös kaikissa alikansioissa</translation>
+        </message>
+        <message>
+            <source>Opens with the view chosen for photo and video folders, large icons unless another was applied to all of them.</source>
+            <translation>Avautuu kuva- ja videokansioille valitussa näkymässä, suurina kuvakkeina, ellei kaikkiin ole otettu käyttöön muuta näkymää.</translation>
+        </message>
+        <message>
+            <source>Opens with the view chosen for everyday folders, medium icons unless another was applied to all of them.</source>
+            <translation>Avautuu tavallisille kansioille valitussa näkymässä, keskikokoisina kuvakkeina, ellei kaikkiin ole otettu käyttöön muuta näkymää.</translation>
+        </message>
+        <message>
+            <source>Folder pictures</source>
+            <translation>Kansion kuvat</translation>
+        </message>
+        <message>
+            <source>Choose a picture to show on this folder's icon in large icon views.</source>
+            <translation>Valitse kuva, joka näytetään kansion kuvakkeessa suurten kuvakkeiden näkymissä.</translation>
+        </message>
+        <message>
+            <source>Choose file…</source>
+            <translation>Valitse tiedosto…</translation>
+        </message>
+        <message>
+            <source>Restore default</source>
+            <translation>Palauta oletus</translation>
+        </message>
+        <message>
+            <source>Folder icons</source>
+            <translation>Kansiokuvakkeet</translation>
+        </message>
+        <message>
+            <source>Change the icon the folder shows in every view. Other apps that follow KDE's folder settings show it too.</source>
+            <translation>Muuta kuvaketta, jonka kansio näyttää kaikissa näkymissä. Myös muut KDE:n kansioasetuksia noudattavat sovellukset näyttävät sen.</translation>
+        </message>
+        <message>
+            <source>Change icon…</source>
+            <translation>Muuta kuvaketta…</translation>
+        </message>
+        <message>
+            <source>Restore defaults</source>
+            <translation>Palauta oletukset</translation>
+        </message>
+        <message>
+            <source>Icons</source>
+            <translation>Kuvakkeet</translation>
+        </message>
+        <message>
+            <source>Browse…</source>
+            <translation>Selaa…</translation>
         </message>
     </context>
     <context>
@@ -341,6 +565,14 @@
             <source>%1 could not be disconnected. Try again in a moment.</source>
             <translation>Kohteen %1 yhteyttä ei voitu katkaista. Yritä hetken kuluttua uudelleen.</translation>
         </message>
+        <message>
+            <source>Cloud</source>
+            <translation>Pilvi</translation>
+        </message>
+        <message>
+            <source>Portable device</source>
+            <translation>Kannettava laite</translation>
+        </message>
     </context>
     <context>
         <name>EmptyState</name>
@@ -375,6 +607,10 @@
         <message>
             <source>Continue</source>
             <translation>Jatka</translation>
+        </message>
+        <message>
+            <source>No pictures or videos here yet. Add folders with Collection &gt; Manage collection.</source>
+            <translation>Täällä ei ole vielä kuvia tai videoita. Lisää kansioita kohdasta Kokoelma &gt; Hallitse kokoelmaa.</translation>
         </message>
     </context>
     <context>
@@ -841,6 +1077,10 @@
                 <numerusform>%n kansiolinkkiä ei voitu viedä sinne, koska siihen paikkaan ei voi tallentaa linkkejä. Ne ovat yhä paikallaan.</numerusform>
             </translation>
         </message>
+        <message>
+            <source>You cannot save in this folder, so the compressed file has nowhere to go. Copy the items somewhere of yours first.</source>
+            <translation>Et voi tallentaa tähän kansioon, joten pakatulle tiedostolle ei ole paikkaa. Kopioi kohteet ensin omaan sijaintiisi.</translation>
+        </message>
     </context>
     <context>
         <name>FilesView</name>
@@ -1073,14 +1313,6 @@
             <translation>Pura tähän</translation>
         </message>
         <message>
-            <source>Compress to ZIP file</source>
-            <translation>Pakkaa ZIP-tiedostoksi</translation>
-        </message>
-        <message>
-            <source>Compress…</source>
-            <translation>Pakkaa…</translation>
-        </message>
-        <message>
             <source>Remove personal details</source>
             <translation>Poista henkilötiedot</translation>
         </message>
@@ -1281,10 +1513,6 @@
             <translation>Tyhjennetäänkö Tiedostojen historia?</translation>
         </message>
         <message>
-            <source>Home will forget the files you opened recently and the folders you open most. Start's recommended files are cleared too. Your files and favourites stay as they are.</source>
-            <translation>Koti unohtaa äskettäin avaamasi tiedostot ja useimmin avaamasi kansiot. Myös Käynnistä-valikon suositellut tiedostot tyhjennetään. Tiedostosi ja suosikkisi pysyvät ennallaan.</translation>
-        </message>
-        <message>
             <source>Clear</source>
             <translation>Tyhjennä</translation>
         </message>
@@ -1295,6 +1523,269 @@
         <message>
             <source>Move down</source>
             <translation>Siirrä alas</translation>
+        </message>
+        <message>
+            <source>Compact view</source>
+            <translation>Tiivis näkymä</translation>
+        </message>
+        <message>
+            <source>Navigation pane</source>
+            <translation>Siirtymisruutu</translation>
+        </message>
+        <message>
+            <source>Preview pane</source>
+            <translation>Esikatseluruutu</translation>
+        </message>
+        <message>
+            <source>Status bar</source>
+            <translation>Tilarivi</translation>
+        </message>
+        <message>
+            <source>Expand to open folder</source>
+            <translation>Laajenna avoimeen kansioon</translation>
+        </message>
+        <message>
+            <source>Show all folders</source>
+            <translation>Näytä kaikki kansiot</translation>
+        </message>
+        <message>
+            <source>Rating</source>
+            <translation>Luokitus</translation>
+        </message>
+        <message>
+            <source>Tags</source>
+            <translation>Tunnisteet</translation>
+        </message>
+        <message>
+            <source>Add a cloud drive…</source>
+            <translation>Lisää pilviasema…</translation>
+        </message>
+        <message>
+            <source>Calendar</source>
+            <translation>Kalenteri</translation>
+        </message>
+        <message>
+            <source>Contact</source>
+            <translation>Yhteystieto</translation>
+        </message>
+        <message>
+            <source>Document</source>
+            <translation>Asiakirja</translation>
+        </message>
+        <message>
+            <source>Email</source>
+            <translation>Sähköposti</translation>
+        </message>
+        <message>
+            <source>Link</source>
+            <translation>Linkki</translation>
+        </message>
+        <message>
+            <source>Music</source>
+            <translation>Musiikki</translation>
+        </message>
+        <message>
+            <source>Picture</source>
+            <translation>Kuva</translation>
+        </message>
+        <message>
+            <source>Playlist</source>
+            <translation>Soittoluettelo</translation>
+        </message>
+        <message>
+            <source>Program</source>
+            <translation>Ohjelma</translation>
+        </message>
+        <message>
+            <source>Video</source>
+            <translation>Video</translation>
+        </message>
+        <message>
+            <source>Today</source>
+            <translation>Tänään</translation>
+        </message>
+        <message>
+            <source>Yesterday</source>
+            <translation>Eilen</translation>
+        </message>
+        <message>
+            <source>This week</source>
+            <translation>Tällä viikolla</translation>
+        </message>
+        <message>
+            <source>Last week</source>
+            <translation>Viime viikolla</translation>
+        </message>
+        <message>
+            <source>This month</source>
+            <translation>Tässä kuussa</translation>
+        </message>
+        <message>
+            <source>Last month</source>
+            <translation>Viime kuussa</translation>
+        </message>
+        <message>
+            <source>This year</source>
+            <translation>Tänä vuonna</translation>
+        </message>
+        <message>
+            <source>Last year</source>
+            <translation>Viime vuonna</translation>
+        </message>
+        <message>
+            <source>Empty (0 KB)</source>
+            <translation>Tyhjä (0 kt)</translation>
+        </message>
+        <message>
+            <source>Tiny (0 to 16 KB)</source>
+            <translation>Hyvin pieni (0 kt:sta 16 kt:hen)</translation>
+        </message>
+        <message>
+            <source>Small (16 KB to 1 MB)</source>
+            <translation>Pieni (16 kt:sta 1 Mt:hen)</translation>
+        </message>
+        <message>
+            <source>Medium (1 to 128 MB)</source>
+            <translation>Keskikokoinen (1 Mt:sta 128 Mt:hen)</translation>
+        </message>
+        <message>
+            <source>Large (128 MB to 1 GB)</source>
+            <translation>Suuri (128 Mt:sta 1 Gt:hen)</translation>
+        </message>
+        <message>
+            <source>Huge (1 to 4 GB)</source>
+            <translation>Erittäin suuri (1 Gt:sta 4 Gt:hen)</translation>
+        </message>
+        <message>
+            <source>Gigantic (over 4 GB)</source>
+            <translation>Valtava (yli 4 Gt)</translation>
+        </message>
+        <message>
+            <source>Folder path</source>
+            <translation>Kansiopolku</translation>
+        </message>
+        <message>
+            <source>Clear search history</source>
+            <translation>Tyhjennä hakuhistoria</translation>
+        </message>
+        <message>
+            <source>Kind</source>
+            <translation>Laji</translation>
+        </message>
+        <message>
+            <source>Other properties</source>
+            <translation>Muut ominaisuudet</translation>
+        </message>
+        <message>
+            <source>Recent searches</source>
+            <translation>Viimeisimmät haut</translation>
+        </message>
+        <message>
+            <source>Advanced options</source>
+            <translation>Lisäasetukset</translation>
+        </message>
+        <message>
+            <source>File contents</source>
+            <translation>Tiedostojen sisältö</translation>
+        </message>
+        <message>
+            <source>Change indexed locations</source>
+            <translation>Muuta indeksoituja sijainteja</translation>
+        </message>
+        <message>
+            <source>Connect</source>
+            <translation>Yhdistä</translation>
+        </message>
+        <message>
+            <source>Remove</source>
+            <translation>Poista</translation>
+        </message>
+        <message>
+            <source>Move tab to new window</source>
+            <translation>Siirrä välilehti uuteen ikkunaan</translation>
+        </message>
+        <message>
+            <source>Always keep on this device</source>
+            <translation>Säilytä aina tässä laitteessa</translation>
+        </message>
+        <message>
+            <source>Free up space</source>
+            <translation>Vapauta tilaa</translation>
+        </message>
+        <message>
+            <source>ZIP File</source>
+            <translation>ZIP-tiedosto</translation>
+        </message>
+        <message>
+            <source>7z File</source>
+            <translation>7z-tiedosto</translation>
+        </message>
+        <message>
+            <source>TAR File</source>
+            <translation>TAR-tiedosto</translation>
+        </message>
+        <message>
+            <source>Additional options</source>
+            <translation>Lisää vaihtoehtoja</translation>
+        </message>
+        <message>
+            <source>Compress to</source>
+            <translation>Pakkaa muotoon</translation>
+        </message>
+        <message>
+            <source>Manage collection</source>
+            <translation>Hallitse kokoelmaa</translation>
+        </message>
+        <message>
+            <source>Collapse</source>
+            <translation>Kutista</translation>
+        </message>
+        <message>
+            <source>Expand</source>
+            <translation>Laajenna</translation>
+        </message>
+        <message>
+            <source>All collections</source>
+            <translation>Kaikki kokoelmat</translation>
+        </message>
+        <message>
+            <source>Pane width</source>
+            <translation>Ruudun leveys</translation>
+        </message>
+        <message>
+            <source>Home will forget the files you opened recently and the folders you open most. Start's recommended files and recent searches are cleared too. Your files and favourites stay as they are.</source>
+            <translation>Koti unohtaa viimeksi avaamasi tiedostot ja useimmin avaamasi kansiot. Myös Käynnistä-valikon suositellut tiedostot ja viimeisimmät haut tyhjennetään. Tiedostosi ja suosikkisi säilyvät ennallaan.</translation>
+        </message>
+        <message>
+            <source>Remove this cloud drive?</source>
+            <translation>Poistetaanko tämä pilviasema?</translation>
+        </message>
+        <message>
+            <source>Files will sign out of it and forget the copies kept on this PC. Everything stays in the cloud, and you can add the drive again at any time.</source>
+            <translation>Tiedostot kirjautuu siitä ulos ja unohtaa tähän tietokoneeseen tallennetut kopiot. Kaikki säilyy pilvessä, ja voit lisätä aseman uudelleen milloin tahansa.</translation>
+        </message>
+    </context>
+    <context>
+        <name>FolderLook</name>
+        <message>
+            <source>Pictures (%1)</source>
+            <translation>Kuvat (%1)</translation>
+        </message>
+        <message>
+            <source>Choose a picture for this folder</source>
+            <translation>Valitse kuva tälle kansiolle</translation>
+        </message>
+        <message>
+            <source>That file isn't a picture Files can show.</source>
+            <translation>Tiedosto ei ole kuva, jota Tiedostot voi näyttää.</translation>
+        </message>
+        <message>
+            <source>Choose an icon for this folder</source>
+            <translation>Valitse kuvake tälle kansiolle</translation>
+        </message>
+        <message>
+            <source>The picture couldn't be copied into the folder.</source>
+            <translation>Kuvaa ei voitu kopioida kansioon.</translation>
         </message>
     </context>
     <context>
@@ -1547,6 +2038,72 @@
             <source>Recent</source>
             <translation>Viimeisimmät</translation>
         </message>
+        <message>
+            <source>Tags</source>
+            <translation>Tunnisteet</translation>
+        </message>
+        <message>
+            <source>Rating</source>
+            <translation>Luokitus</translation>
+        </message>
+        <message>
+            <source>Gallery</source>
+            <translation>Galleria</translation>
+        </message>
+        <message>
+            <source>Date taken</source>
+            <translation>Ottopäivä</translation>
+        </message>
+        <message>
+            <source>Cloud drive</source>
+            <translation>Pilviasema</translation>
+        </message>
+        <message>
+            <source>Portable device</source>
+            <translation>Kannettava laite</translation>
+        </message>
+        <message>
+            <source>Files stay online until you open them</source>
+            <translation>Tiedostot pysyvät verkossa, kunnes avaat ne</translation>
+        </message>
+        <message>
+            <source>Disconnected, open it to connect</source>
+            <translation>Ei yhdistetty, yhdistä avaamalla</translation>
+        </message>
+        <message>
+            <source>Connected by USB</source>
+            <translation>Yhdistetty USB:n kautta</translation>
+        </message>
+        <message>
+            <source>Unrated</source>
+            <translation>Luokittelematon</translation>
+        </message>
+        <message>
+            <source>1 star</source>
+            <translation>1 tähti</translation>
+        </message>
+        <message numerus="yes">
+            <source>%Ln stars</source>
+            <translation>
+                <numerusform>%Ln tähti</numerusform>
+                <numerusform>%Ln tähteä</numerusform>
+            </translation>
+        </message>
+        <message>
+            <source>Unspecified</source>
+            <translation>Määrittämätön</translation>
+        </message>
+        <message>
+            <source>Date unknown</source>
+            <translation>Päivämäärä tuntematon</translation>
+        </message>
+    </context>
+    <context>
+        <name>FolderTree</name>
+        <message>
+            <source>Desktop</source>
+            <translation>Työpöytä</translation>
+        </message>
     </context>
     <context>
         <name>Format</name>
@@ -1788,6 +2345,59 @@
         </message>
     </context>
     <context>
+        <name>Gallery</name>
+        <message>
+            <source>Pictures</source>
+            <translation>Kuvat</translation>
+        </message>
+        <message>
+            <source>Add folder to Gallery</source>
+            <translation>Lisää kansio Galleriaan</translation>
+        </message>
+    </context>
+    <context>
+        <name>GalleryCollectionDialog</name>
+        <message>
+            <source>Gallery locations</source>
+            <translation>Gallerian sijainnit</translation>
+        </message>
+        <message>
+            <source>Gallery shows the pictures and videos in these folders and every folder inside them.</source>
+            <translation>Galleria näyttää näiden kansioiden ja kaikkien niiden alikansioiden kuvat ja videot.</translation>
+        </message>
+        <message>
+            <source>No folders yet.</source>
+            <translation>Ei vielä kansioita.</translation>
+        </message>
+        <message>
+            <source>Remove</source>
+            <translation>Poista</translation>
+        </message>
+        <message>
+            <source>Remove %1</source>
+            <translation>Poista %1</translation>
+        </message>
+        <message>
+            <source>Add folder</source>
+            <translation>Lisää kansio</translation>
+        </message>
+        <message>
+            <source>Done</source>
+            <translation>Valmis</translation>
+        </message>
+    </context>
+    <context>
+        <name>GalleryView</name>
+        <message>
+            <source>%1, %2</source>
+            <translation>%1, %2</translation>
+        </message>
+        <message>
+            <source>Timeline</source>
+            <translation>Aikajana</translation>
+        </message>
+    </context>
+    <context>
         <name>GroupHeader</name>
         <message>
             <source>%1, %2</source>
@@ -2020,6 +2630,17 @@
         </message>
     </context>
     <context>
+        <name>Permissions</name>
+        <message>
+            <source>Everyone else</source>
+            <translation>Kaikki muut</translation>
+        </message>
+        <message>
+            <source>The permissions couldn't be changed. You may need an administrator's permission.</source>
+            <translation>Käyttöoikeuksia ei voitu muuttaa. Saatat tarvita järjestelmänvalvojan luvan.</translation>
+        </message>
+    </context>
+    <context>
         <name>PlacesModel</name>
         <message>
             <source>Home</source>
@@ -2060,6 +2681,56 @@
         <message>
             <source>Phone</source>
             <translation>Puhelin</translation>
+        </message>
+        <message>
+            <source>Gallery</source>
+            <translation>Galleria</translation>
+        </message>
+    </context>
+    <context>
+        <name>PreviewArea</name>
+        <message>
+            <source>Loading preview…</source>
+            <translation>Ladataan esikatselua…</translation>
+        </message>
+        <message>
+            <source>Pause</source>
+            <translation>Keskeytä</translation>
+        </message>
+        <message>
+            <source>Play</source>
+            <translation>Toista</translation>
+        </message>
+        <message>
+            <source>Position</source>
+            <translation>Sijainti</translation>
+        </message>
+        <message>
+            <source>This cannot be played here.</source>
+            <translation>Tätä ei voi toistaa tässä.</translation>
+        </message>
+        <message>
+            <source>Showing the first 200 KB. Open the file to read the rest.</source>
+            <translation>Näytetään ensimmäiset 200 kt. Lue loput avaamalla tiedosto.</translation>
+        </message>
+        <message>
+            <source>No preview available.</source>
+            <translation>Esikatselu ei ole käytettävissä.</translation>
+        </message>
+        <message>
+            <source>Modified %1</source>
+            <translation>Muokattu %1</translation>
+        </message>
+    </context>
+    <context>
+        <name>PreviewPane</name>
+        <message>
+            <source>Select a single file to preview.</source>
+            <translation>Valitse yksi tiedosto esikatseltavaksi.</translation>
+        </message>
+        <message>
+            <source>Select a file to preview.</source>
+            <translation>Valitse esikatseltava tiedosto.</translation>
         </message>
     </context>
     <context>
@@ -2207,18 +2878,6 @@
             <translation>Muuta, kuka voi</translation>
         </message>
         <message>
-            <source>On this computer</source>
-            <translation>Tässä tietokoneessa</translation>
-        </message>
-        <message>
-            <source>Other people who use this computer can open it</source>
-            <translation>Muut tätä tietokonetta käyttävät voivat avata sen</translation>
-        </message>
-        <message>
-            <source>Only %1, who owns it, can change this.</source>
-            <translation>Vain %1, joka omistaa sen, voi muuttaa tätä.</translation>
-        </message>
-        <message>
             <source>On your network</source>
             <translation>Verkossasi</translation>
         </message>
@@ -2274,6 +2933,18 @@
             <source>OK</source>
             <translation>OK</translation>
         </message>
+        <message>
+            <source>Digital Signatures</source>
+            <translation>Digitaaliset allekirjoitukset</translation>
+        </message>
+        <message>
+            <source>Security</source>
+            <translation>Suojaus</translation>
+        </message>
+        <message>
+            <source>Customise</source>
+            <translation>Mukauta</translation>
+        </message>
     </context>
     <context>
         <name>QuickAccess</name>
@@ -2303,30 +2974,6 @@
         <message>
             <source>Open with…</source>
             <translation>Avaa sovelluksella…</translation>
-        </message>
-        <message>
-            <source>Pause</source>
-            <translation>Keskeytä</translation>
-        </message>
-        <message>
-            <source>Play</source>
-            <translation>Toista</translation>
-        </message>
-        <message>
-            <source>Position</source>
-            <translation>Sijainti</translation>
-        </message>
-        <message>
-            <source>This cannot be played here.</source>
-            <translation>Tätä ei voi toistaa täällä.</translation>
-        </message>
-        <message>
-            <source>Showing the first 200 KB. Open the file to read the rest.</source>
-            <translation>Näytetään ensimmäiset 200 kt. Avaa tiedosto lukeaksesi loput.</translation>
-        </message>
-        <message>
-            <source>Modified %1</source>
-            <translation>Muokattu %1</translation>
         </message>
     </context>
     <context>
@@ -2600,6 +3247,117 @@
         </message>
     </context>
     <context>
+        <name>SecurityPage</name>
+        <message>
+            <source>Full control</source>
+            <translation>Täydet oikeudet</translation>
+        </message>
+        <message>
+            <source>Modify</source>
+            <translation>Muokkaus</translation>
+        </message>
+        <message>
+            <source>Read &amp; execute</source>
+            <translation>Luku ja suoritus</translation>
+        </message>
+        <message>
+            <source>Read</source>
+            <translation>Luku</translation>
+        </message>
+        <message>
+            <source>Write</source>
+            <translation>Kirjoitus</translation>
+        </message>
+        <message>
+            <source>This drive doesn't keep Linux permissions, so everyone who can open the drive can open and change what is on it. Drives formatted as FAT32, exFAT or NTFS, and network folders, work this way.</source>
+            <translation>Tämä asema ei säilytä Linux-käyttöoikeuksia, joten kaikki, jotka voivat avata aseman, voivat avata ja muuttaa sen sisältöä. FAT32-, exFAT- tai NTFS-muotoon alustetut asemat ja verkkokansiot toimivat näin.</translation>
+        </message>
+        <message>
+            <source>Permissions can only be shown for items stored on this computer.</source>
+            <translation>Käyttöoikeudet voidaan näyttää vain tähän tietokoneeseen tallennetuille kohteille.</translation>
+        </message>
+        <message>
+            <source>Object name</source>
+            <translation>Objektin nimi</translation>
+        </message>
+        <message>
+            <source>Owner</source>
+            <translation>Omistaja</translation>
+        </message>
+        <message>
+            <source>Change</source>
+            <translation>Muuta</translation>
+        </message>
+        <message>
+            <source>No one else has an account on this computer</source>
+            <translation>Kenelläkään muulla ei ole tiliä tässä tietokoneessa</translation>
+        </message>
+        <message>
+            <source>Group or user names</source>
+            <translation>Ryhmien tai käyttäjien nimet</translation>
+        </message>
+        <message>
+            <source>%1, owner</source>
+            <translation>%1, omistaja</translation>
+        </message>
+        <message>
+            <source>%1, the item's group</source>
+            <translation>%1, kohteen ryhmä</translation>
+        </message>
+        <message>
+            <source>Add…</source>
+            <translation>Lisää…</translation>
+        </message>
+        <message>
+            <source>Everyone on this computer is already listed</source>
+            <translation>Kaikki tämän tietokoneen käyttäjät ovat jo luettelossa</translation>
+        </message>
+        <message>
+            <source>Remove</source>
+            <translation>Poista</translation>
+        </message>
+        <message>
+            <source>Permissions for %1</source>
+            <translation>Käyttöoikeudet: %1</translation>
+        </message>
+        <message>
+            <source>everyone else</source>
+            <translation>kaikki muut</translation>
+        </message>
+        <message>
+            <source>Allow</source>
+            <translation>Salli</translation>
+        </message>
+        <message>
+            <source>Allow %1</source>
+            <translation>Salli: %1</translation>
+        </message>
+        <message>
+            <source>Administrators can always open and change it.</source>
+            <translation>Järjestelmänvalvojat voivat aina avata ja muuttaa sen.</translation>
+        </message>
+        <message>
+            <source>Only %1, who owns it, can change the permissions of the people and groups added to it.</source>
+            <translation>Vain sen omistaja %1 voi muuttaa siihen lisättyjen henkilöiden ja ryhmien käyttöoikeuksia.</translation>
+        </message>
+        <message>
+            <source>To change permissions, select Edit.</source>
+            <translation>Muuta käyttöoikeuksia valitsemalla Muokkaa.</translation>
+        </message>
+        <message>
+            <source>Edit…</source>
+            <translation>Muokkaa…</translation>
+        </message>
+        <message>
+            <source>Your changes are kept when you select OK, after an administrator's password.</source>
+            <translation>Muutokset tallennetaan, kun valitset OK ja annat järjestelmänvalvojan salasanan.</translation>
+        </message>
+        <message>
+            <source>Your changes are kept when you select OK.</source>
+            <translation>Muutokset tallennetaan, kun valitset OK.</translation>
+        </message>
+    </context>
+    <context>
         <name>Sharer</name>
         <message>
             <source>That way of sharing is not available any more. Pick another from the Share menu.</source>
@@ -2663,6 +3421,80 @@
             <source>Sidebar width</source>
             <translation>Sivupalkin leveys</translation>
         </message>
+        <message>
+            <source>Expanded</source>
+            <translation>Laajennettu</translation>
+        </message>
+        <message>
+            <source>Collapsed</source>
+            <translation>Kutistettu</translation>
+        </message>
+    </context>
+    <context>
+        <name>SignaturesPage</name>
+        <message>
+            <source>Signature list</source>
+            <translation>Allekirjoitusluettelo</translation>
+        </message>
+        <message>
+            <source>Name of signer</source>
+            <translation>Allekirjoittajan nimi</translation>
+        </message>
+        <message>
+            <source>Digest algorithm</source>
+            <translation>Tiivistealgoritmi</translation>
+        </message>
+        <message>
+            <source>Timestamp</source>
+            <translation>Aikaleima</translation>
+        </message>
+        <message>
+            <source>Not available</source>
+            <translation>Ei käytettävissä</translation>
+        </message>
+        <message>
+            <source>This digital signature is OK.</source>
+            <translation>Tämä digitaalinen allekirjoitus on kunnossa.</translation>
+        </message>
+        <message>
+            <source>This digital signature is not valid. The file may have been changed since it was signed, or the signer isn't one Wild OS trusts.</source>
+            <translation>Tämä digitaalinen allekirjoitus ei ole kelvollinen. Tiedostoa on ehkä muutettu allekirjoittamisen jälkeen, tai Wild OS ei luota allekirjoittajaan.</translation>
+        </message>
+        <message>
+            <source>Signed by</source>
+            <translation>Allekirjoittaja</translation>
+        </message>
+        <message>
+            <source>Issued by</source>
+            <translation>Myöntäjä</translation>
+        </message>
+        <message>
+            <source>Signing time</source>
+            <translation>Allekirjoitusaika</translation>
+        </message>
+        <message>
+            <source>Checked against the certificate authorities Wild OS trusts, without going online, so a certificate withdrawn since is not caught.</source>
+            <translation>Tarkistettu Wild OS:n luotettuja varmenteiden myöntäjiä vasten ilman verkkoyhteyttä, joten myöhemmin peruttua varmennetta ei havaita.</translation>
+        </message>
+    </context>
+    <context>
+        <name>Stars</name>
+        <message>
+            <source>Rating</source>
+            <translation>Luokitus</translation>
+        </message>
+        <message>
+            <source>Multiple values</source>
+            <translation>Useita arvoja</translation>
+        </message>
+        <message>
+            <source>%1 of 5 stars</source>
+            <translation>%1 tähteä viidestä</translation>
+        </message>
+        <message>
+            <source>Unrated</source>
+            <translation>Luokittelematon</translation>
+        </message>
     </context>
     <context>
         <name>StatusBar</name>
@@ -2699,6 +3531,99 @@
         <message>
             <source>Icons</source>
             <translation>Kuvakkeet</translation>
+        </message>
+        <message>
+            <source>Showing the first %L1 results. Add words or filters to narrow the search.</source>
+            <translation>Näytetään ensimmäiset %L1 tulosta. Rajaa hakua lisäämällä sanoja tai suodattimia.</translation>
+        </message>
+    </context>
+    <context>
+        <name>TagsField</name>
+        <message>
+            <source>Add a tag</source>
+            <translation>Lisää tunniste</translation>
+        </message>
+        <message>
+            <source>Remove %1</source>
+            <translation>Poista %1</translation>
+        </message>
+        <message>
+            <source>Tags</source>
+            <translation>Tunnisteet</translation>
+        </message>
+        <message>
+            <source>Suggested tags</source>
+            <translation>Ehdotetut tunnisteet</translation>
+        </message>
+    </context>
+    <context>
+        <name>UserDetails</name>
+        <message>
+            <source>(Multiple values)</source>
+            <translation>(Useita arvoja)</translation>
+        </message>
+        <message>
+            <source>Title</source>
+            <translation>Otsikko</translation>
+        </message>
+        <message>
+            <source>Add a title</source>
+            <translation>Lisää otsikko</translation>
+        </message>
+        <message>
+            <source>Rating</source>
+            <translation>Luokitus</translation>
+        </message>
+        <message>
+            <source>Tags</source>
+            <translation>Tunnisteet</translation>
+        </message>
+        <message>
+            <source>Add a tag</source>
+            <translation>Lisää tunniste</translation>
+        </message>
+        <message>
+            <source>Comments</source>
+            <translation>Kommentit</translation>
+        </message>
+        <message>
+            <source>Add comments</source>
+            <translation>Lisää kommentteja</translation>
+        </message>
+        <message>
+            <source>Authors</source>
+            <translation>Tekijät</translation>
+        </message>
+        <message>
+            <source>Add an author</source>
+            <translation>Lisää tekijä</translation>
+        </message>
+    </context>
+    <context>
+        <name>UserMeta</name>
+        <message>
+            <source>Tags, ratings and comments can only be kept on items stored on this computer.</source>
+            <translation>Tunnisteita, luokituksia ja kommentteja voidaan säilyttää vain tähän tietokoneeseen tallennetuissa kohteissa.</translation>
+        </message>
+        <message>
+            <source>This drive can't keep tags, ratings or comments. Drives formatted as FAT32 or exFAT, and network folders, have nowhere to store them.</source>
+            <translation>Tämä asema ei voi säilyttää tunnisteita, luokituksia tai kommentteja. FAT32- tai exFAT-muotoon alustetuilla asemilla ja verkkokansioilla ei ole paikkaa niiden tallentamiseen.</translation>
+        </message>
+        <message>
+            <source>You can't change this item, so its tags and rating can't be changed either.</source>
+            <translation>Et voi muuttaa tätä kohdetta, joten myöskään sen tunnisteita ja luokitusta ei voi muuttaa.</translation>
+        </message>
+        <message>
+            <source>You can't change some of these items, so their tags and ratings can't be changed either.</source>
+            <translation>Et voi muuttaa joitakin näistä kohteista, joten myöskään niiden tunnisteita ja luokituksia ei voi muuttaa.</translation>
+        </message>
+        <message>
+            <source>That is too long to keep with the file. Try something shorter.</source>
+            <translation>Se on liian pitkä tallennettavaksi tiedoston mukana. Kokeile lyhyempää.</translation>
+        </message>
+        <message>
+            <source>The details couldn't be saved.</source>
+            <translation>Tietoja ei voitu tallentaa.</translation>
         </message>
     </context>
     <context>

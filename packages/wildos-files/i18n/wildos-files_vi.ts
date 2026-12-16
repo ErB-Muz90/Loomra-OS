@@ -37,6 +37,135 @@
         </message>
     </context>
     <context>
+        <name>CloudBadge</name>
+        <message>
+            <source>Available when online</source>
+            <translation>Khả dụng khi trực tuyến</translation>
+        </message>
+        <message>
+            <source>Available on this device</source>
+            <translation>Khả dụng trên thiết bị này</translation>
+        </message>
+        <message>
+            <source>Always available on this device</source>
+            <translation>Luôn khả dụng trên thiết bị này</translation>
+        </message>
+        <message>
+            <source>Sync pending</source>
+            <translation>Đang chờ đồng bộ</translation>
+        </message>
+    </context>
+    <context>
+        <name>CloudDriveDialog</name>
+        <message>
+            <source>Add a cloud drive</source>
+            <translation>Thêm ổ đĩa đám mây</translation>
+        </message>
+        <message>
+            <source>Your files show in a folder in Home and stay online until you open them.</source>
+            <translation>Tệp của bạn hiển thị trong một thư mục ở Thư mục cá nhân và vẫn ở trực tuyến cho đến khi bạn mở chúng.</translation>
+        </message>
+        <message>
+            <source>Sign in and allow access in your browser, then come back here.</source>
+            <translation>Đăng nhập và cho phép truy cập trong trình duyệt, sau đó quay lại đây.</translation>
+        </message>
+        <message>
+            <source>Connecting your drive…</source>
+            <translation>Đang kết nối ổ đĩa…</translation>
+        </message>
+        <message>
+            <source>A Microsoft account, personal or from work or school</source>
+            <translation>Tài khoản Microsoft, cá nhân hoặc của cơ quan hay trường học</translation>
+        </message>
+        <message>
+            <source>A Google account</source>
+            <translation>Tài khoản Google</translation>
+        </message>
+        <message>
+            <source>A Dropbox account</source>
+            <translation>Tài khoản Dropbox</translation>
+        </message>
+        <message>
+            <source>Waiting for you to sign in…</source>
+            <translation>Đang chờ bạn đăng nhập…</translation>
+        </message>
+        <message>
+            <source>Opening %1…</source>
+            <translation>Đang mở %1…</translation>
+        </message>
+        <message>
+            <source>If your browser didn't open, open this page in it: %1</source>
+            <translation>Nếu trình duyệt không mở, hãy mở trang này trong trình duyệt: %1</translation>
+        </message>
+        <message>
+            <source>Cloud drives need rclone, which is not installed on this PC.</source>
+            <translation>Ổ đĩa đám mây cần rclone nhưng rclone chưa được cài đặt trên PC này.</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Hủy</translation>
+        </message>
+        <message>
+            <source>Sign in</source>
+            <translation>Đăng nhập</translation>
+        </message>
+        <message>
+            <source>Open sign-in page</source>
+            <translation>Mở trang đăng nhập</translation>
+        </message>
+    </context>
+    <context>
+        <name>CloudDrives</name>
+        <message>
+            <source>Cloud drives can't be used on this PC right now. Restart it and try again.</source>
+            <translation>Hiện không thể dùng ổ đĩa đám mây trên PC này. Hãy khởi động lại PC rồi thử lại.</translation>
+        </message>
+        <message>
+            <source>Cloud drives need rclone, which is not installed on this PC.</source>
+            <translation>Ổ đĩa đám mây cần rclone nhưng rclone chưa được cài đặt trên PC này.</translation>
+        </message>
+        <message>
+            <source>You weren't signed in. Try again, and finish signing in in your browser.</source>
+            <translation>Bạn chưa đăng nhập. Hãy thử lại và hoàn tất đăng nhập trong trình duyệt.</translation>
+        </message>
+        <message>
+            <source>You're signed in, but the drive couldn't connect. Check that you're online, then open it from the sidebar.</source>
+            <translation>Bạn đã đăng nhập nhưng không thể kết nối ổ đĩa. Hãy kiểm tra kết nối mạng, sau đó mở ổ đĩa từ thanh bên.</translation>
+        </message>
+        <message>
+            <source>There's no free folder for this drive in your Home folder.</source>
+            <translation>Không còn thư mục trống cho ổ đĩa này trong Thư mục cá nhân.</translation>
+        </message>
+        <message>
+            <source>The cloud drive couldn't be added. Try again in a moment.</source>
+            <translation>Không thể thêm ổ đĩa đám mây. Hãy thử lại sau giây lát.</translation>
+        </message>
+        <message>
+            <source>%1 can't connect because its folder in Home isn't empty. Move what is in it somewhere else, then try again.</source>
+            <translation>Không thể kết nối %1 vì thư mục của ổ đĩa trong Thư mục cá nhân không trống. Hãy di chuyển nội dung trong đó sang nơi khác rồi thử lại.</translation>
+        </message>
+        <message>
+            <source>%1 couldn't connect. Check that you're online and try again.</source>
+            <translation>Không thể kết nối %1. Hãy kiểm tra kết nối mạng rồi thử lại.</translation>
+        </message>
+        <message>
+            <source>%1 is still in use. Close any files or apps using it, then try again.</source>
+            <translation>%1 vẫn đang được sử dụng. Hãy đóng mọi tệp hoặc ứng dụng đang dùng ổ đĩa này rồi thử lại.</translation>
+        </message>
+        <message>
+            <source>Some files in %1 haven't finished uploading. Connect it and wait for them, then remove it.</source>
+            <translation>Một số tệp trong %1 chưa tải lên xong. Hãy kết nối ổ đĩa, chờ tải lên xong rồi mới xóa.</translation>
+        </message>
+        <message>
+            <source>%1 couldn't be removed. Try again in a moment.</source>
+            <translation>Không thể xóa %1. Hãy thử lại sau giây lát.</translation>
+        </message>
+        <message>
+            <source>Some files are still uploading, so they stay on this PC until they're done.</source>
+            <translation>Một số tệp vẫn đang tải lên nên sẽ được giữ trên PC này cho đến khi tải lên xong.</translation>
+        </message>
+    </context>
+    <context>
         <name>CommandBar</name>
         <message>
             <source>New</source>
@@ -102,6 +231,18 @@
             <source>Rewind</source>
             <translation>Tua lại</translation>
         </message>
+        <message>
+            <source>Collection</source>
+            <translation>Bộ sưu tập</translation>
+        </message>
+        <message>
+            <source>Search options</source>
+            <translation>Tùy chọn tìm kiếm</translation>
+        </message>
+        <message>
+            <source>Close search</source>
+            <translation>Đóng tìm kiếm</translation>
+        </message>
     </context>
     <context>
         <name>ComputerView</name>
@@ -140,6 +281,89 @@
         <message>
             <source>Eject %1</source>
             <translation>Đẩy %1 ra</translation>
+        </message>
+    </context>
+    <context>
+        <name>CustomizePage</name>
+        <message>
+            <source>General items</source>
+            <translation>Mục chung</translation>
+        </message>
+        <message>
+            <source>Documents</source>
+            <translation>Tài liệu</translation>
+        </message>
+        <message>
+            <source>Pictures</source>
+            <translation>Ảnh</translation>
+        </message>
+        <message>
+            <source>Music</source>
+            <translation>Nhạc</translation>
+        </message>
+        <message>
+            <source>Videos</source>
+            <translation>Video</translation>
+        </message>
+        <message>
+            <source>What kind of folder do you want?</source>
+            <translation>Bạn muốn loại thư mục nào?</translation>
+        </message>
+        <message>
+            <source>Optimise this folder for</source>
+            <translation>Tối ưu hóa thư mục này cho</translation>
+        </message>
+        <message>
+            <source>Also apply this template to all subfolders</source>
+            <translation>Đồng thời áp dụng mẫu này cho tất cả thư mục con</translation>
+        </message>
+        <message>
+            <source>Opens with the view chosen for photo and video folders, large icons unless another was applied to all of them.</source>
+            <translation>Mở bằng chế độ xem đã chọn cho thư mục ảnh và video, là biểu tượng lớn trừ khi một chế độ khác đã được áp dụng cho tất cả.</translation>
+        </message>
+        <message>
+            <source>Opens with the view chosen for everyday folders, medium icons unless another was applied to all of them.</source>
+            <translation>Mở bằng chế độ xem đã chọn cho thư mục thông thường, là biểu tượng vừa trừ khi một chế độ khác đã được áp dụng cho tất cả.</translation>
+        </message>
+        <message>
+            <source>Folder pictures</source>
+            <translation>Ảnh thư mục</translation>
+        </message>
+        <message>
+            <source>Choose a picture to show on this folder's icon in large icon views.</source>
+            <translation>Chọn ảnh để hiển thị trên biểu tượng của thư mục này ở chế độ xem biểu tượng lớn.</translation>
+        </message>
+        <message>
+            <source>Choose file…</source>
+            <translation>Chọn tệp…</translation>
+        </message>
+        <message>
+            <source>Restore default</source>
+            <translation>Khôi phục mặc định</translation>
+        </message>
+        <message>
+            <source>Folder icons</source>
+            <translation>Biểu tượng thư mục</translation>
+        </message>
+        <message>
+            <source>Change the icon the folder shows in every view. Other apps that follow KDE's folder settings show it too.</source>
+            <translation>Thay đổi biểu tượng thư mục hiển thị ở mọi chế độ xem. Các ứng dụng khác dùng cài đặt thư mục của KDE cũng hiển thị biểu tượng này.</translation>
+        </message>
+        <message>
+            <source>Change icon…</source>
+            <translation>Thay đổi biểu tượng…</translation>
+        </message>
+        <message>
+            <source>Restore defaults</source>
+            <translation>Khôi phục mặc định</translation>
+        </message>
+        <message>
+            <source>Icons</source>
+            <translation>Biểu tượng</translation>
+        </message>
+        <message>
+            <source>Browse…</source>
+            <translation>Duyệt…</translation>
         </message>
     </context>
     <context>
@@ -341,6 +565,14 @@
             <source>%1 could not be disconnected. Try again in a moment.</source>
             <translation>Không thể ngắt kết nối %1. Hãy thử lại sau giây lát.</translation>
         </message>
+        <message>
+            <source>Cloud</source>
+            <translation>Đám mây</translation>
+        </message>
+        <message>
+            <source>Portable device</source>
+            <translation>Thiết bị di động</translation>
+        </message>
     </context>
     <context>
         <name>EmptyState</name>
@@ -375,6 +607,10 @@
         <message>
             <source>Continue</source>
             <translation>Tiếp tục</translation>
+        </message>
+        <message>
+            <source>No pictures or videos here yet. Add folders with Collection &gt; Manage collection.</source>
+            <translation>Chưa có ảnh hoặc video nào ở đây. Hãy thêm thư mục bằng Bộ sưu tập &gt; Quản lý bộ sưu tập.</translation>
         </message>
     </context>
     <context>
@@ -839,6 +1075,10 @@
                 <numerusform>Không thể đưa %n liên kết tới thư mục sang đó, vì nơi đó không thể chứa liên kết. Chúng vẫn ở chỗ cũ.</numerusform>
             </translation>
         </message>
+        <message>
+            <source>You cannot save in this folder, so the compressed file has nowhere to go. Copy the items somewhere of yours first.</source>
+            <translation>Bạn không thể lưu vào thư mục này nên tệp nén không có chỗ để lưu. Hãy sao chép các mục sang một vị trí của bạn trước.</translation>
+        </message>
     </context>
     <context>
         <name>FilesView</name>
@@ -1071,14 +1311,6 @@
             <translation>Giải nén tại đây</translation>
         </message>
         <message>
-            <source>Compress to ZIP file</source>
-            <translation>Nén thành tệp ZIP</translation>
-        </message>
-        <message>
-            <source>Compress…</source>
-            <translation>Nén…</translation>
-        </message>
-        <message>
             <source>Remove personal details</source>
             <translation>Xóa thông tin cá nhân</translation>
         </message>
@@ -1279,10 +1511,6 @@
             <translation>Xóa lịch sử Tệp?</translation>
         </message>
         <message>
-            <source>Home will forget the files you opened recently and the folders you open most. Start's recommended files are cleared too. Your files and favourites stay as they are.</source>
-            <translation>Trang chủ sẽ quên các tệp bạn mở gần đây và các thư mục bạn mở nhiều nhất. Các tệp đề xuất trong Bắt đầu cũng bị xóa. Tệp và mục yêu thích của bạn vẫn giữ nguyên.</translation>
-        </message>
-        <message>
             <source>Clear</source>
             <translation>Xóa</translation>
         </message>
@@ -1293,6 +1521,269 @@
         <message>
             <source>Move down</source>
             <translation>Di chuyển xuống</translation>
+        </message>
+        <message>
+            <source>Compact view</source>
+            <translation>Chế độ xem thu gọn</translation>
+        </message>
+        <message>
+            <source>Navigation pane</source>
+            <translation>Ngăn dẫn hướng</translation>
+        </message>
+        <message>
+            <source>Preview pane</source>
+            <translation>Ngăn xem trước</translation>
+        </message>
+        <message>
+            <source>Status bar</source>
+            <translation>Thanh trạng thái</translation>
+        </message>
+        <message>
+            <source>Expand to open folder</source>
+            <translation>Mở rộng đến thư mục đang mở</translation>
+        </message>
+        <message>
+            <source>Show all folders</source>
+            <translation>Hiển thị tất cả thư mục</translation>
+        </message>
+        <message>
+            <source>Rating</source>
+            <translation>Xếp hạng</translation>
+        </message>
+        <message>
+            <source>Tags</source>
+            <translation>Thẻ</translation>
+        </message>
+        <message>
+            <source>Add a cloud drive…</source>
+            <translation>Thêm ổ đĩa đám mây…</translation>
+        </message>
+        <message>
+            <source>Calendar</source>
+            <translation>Lịch</translation>
+        </message>
+        <message>
+            <source>Contact</source>
+            <translation>Liên hệ</translation>
+        </message>
+        <message>
+            <source>Document</source>
+            <translation>Tài liệu</translation>
+        </message>
+        <message>
+            <source>Email</source>
+            <translation>Email</translation>
+        </message>
+        <message>
+            <source>Link</source>
+            <translation>Liên kết</translation>
+        </message>
+        <message>
+            <source>Music</source>
+            <translation>Nhạc</translation>
+        </message>
+        <message>
+            <source>Picture</source>
+            <translation>Ảnh</translation>
+        </message>
+        <message>
+            <source>Playlist</source>
+            <translation>Danh sách phát</translation>
+        </message>
+        <message>
+            <source>Program</source>
+            <translation>Chương trình</translation>
+        </message>
+        <message>
+            <source>Video</source>
+            <translation>Video</translation>
+        </message>
+        <message>
+            <source>Today</source>
+            <translation>Hôm nay</translation>
+        </message>
+        <message>
+            <source>Yesterday</source>
+            <translation>Hôm qua</translation>
+        </message>
+        <message>
+            <source>This week</source>
+            <translation>Tuần này</translation>
+        </message>
+        <message>
+            <source>Last week</source>
+            <translation>Tuần trước</translation>
+        </message>
+        <message>
+            <source>This month</source>
+            <translation>Tháng này</translation>
+        </message>
+        <message>
+            <source>Last month</source>
+            <translation>Tháng trước</translation>
+        </message>
+        <message>
+            <source>This year</source>
+            <translation>Năm nay</translation>
+        </message>
+        <message>
+            <source>Last year</source>
+            <translation>Năm ngoái</translation>
+        </message>
+        <message>
+            <source>Empty (0 KB)</source>
+            <translation>Trống (0 KB)</translation>
+        </message>
+        <message>
+            <source>Tiny (0 to 16 KB)</source>
+            <translation>Rất nhỏ (0 đến 16 KB)</translation>
+        </message>
+        <message>
+            <source>Small (16 KB to 1 MB)</source>
+            <translation>Nhỏ (16 KB đến 1 MB)</translation>
+        </message>
+        <message>
+            <source>Medium (1 to 128 MB)</source>
+            <translation>Trung bình (1 đến 128 MB)</translation>
+        </message>
+        <message>
+            <source>Large (128 MB to 1 GB)</source>
+            <translation>Lớn (128 MB đến 1 GB)</translation>
+        </message>
+        <message>
+            <source>Huge (1 to 4 GB)</source>
+            <translation>Rất lớn (1 đến 4 GB)</translation>
+        </message>
+        <message>
+            <source>Gigantic (over 4 GB)</source>
+            <translation>Khổng lồ (trên 4 GB)</translation>
+        </message>
+        <message>
+            <source>Folder path</source>
+            <translation>Đường dẫn thư mục</translation>
+        </message>
+        <message>
+            <source>Clear search history</source>
+            <translation>Xóa lịch sử tìm kiếm</translation>
+        </message>
+        <message>
+            <source>Kind</source>
+            <translation>Loại</translation>
+        </message>
+        <message>
+            <source>Other properties</source>
+            <translation>Thuộc tính khác</translation>
+        </message>
+        <message>
+            <source>Recent searches</source>
+            <translation>Tìm kiếm gần đây</translation>
+        </message>
+        <message>
+            <source>Advanced options</source>
+            <translation>Tùy chọn nâng cao</translation>
+        </message>
+        <message>
+            <source>File contents</source>
+            <translation>Nội dung tệp</translation>
+        </message>
+        <message>
+            <source>Change indexed locations</source>
+            <translation>Thay đổi vị trí được lập chỉ mục</translation>
+        </message>
+        <message>
+            <source>Connect</source>
+            <translation>Kết nối</translation>
+        </message>
+        <message>
+            <source>Remove</source>
+            <translation>Xóa</translation>
+        </message>
+        <message>
+            <source>Move tab to new window</source>
+            <translation>Di chuyển tab sang cửa sổ mới</translation>
+        </message>
+        <message>
+            <source>Always keep on this device</source>
+            <translation>Luôn giữ trên thiết bị này</translation>
+        </message>
+        <message>
+            <source>Free up space</source>
+            <translation>Giải phóng dung lượng</translation>
+        </message>
+        <message>
+            <source>ZIP File</source>
+            <translation>Tệp ZIP</translation>
+        </message>
+        <message>
+            <source>7z File</source>
+            <translation>Tệp 7z</translation>
+        </message>
+        <message>
+            <source>TAR File</source>
+            <translation>Tệp TAR</translation>
+        </message>
+        <message>
+            <source>Additional options</source>
+            <translation>Tùy chọn bổ sung</translation>
+        </message>
+        <message>
+            <source>Compress to</source>
+            <translation>Nén thành</translation>
+        </message>
+        <message>
+            <source>Manage collection</source>
+            <translation>Quản lý bộ sưu tập</translation>
+        </message>
+        <message>
+            <source>Collapse</source>
+            <translation>Thu gọn</translation>
+        </message>
+        <message>
+            <source>Expand</source>
+            <translation>Mở rộng</translation>
+        </message>
+        <message>
+            <source>All collections</source>
+            <translation>Tất cả bộ sưu tập</translation>
+        </message>
+        <message>
+            <source>Pane width</source>
+            <translation>Chiều rộng ngăn</translation>
+        </message>
+        <message>
+            <source>Home will forget the files you opened recently and the folders you open most. Start's recommended files and recent searches are cleared too. Your files and favourites stay as they are.</source>
+            <translation>Trang chủ sẽ quên các tệp bạn mở gần đây và các thư mục bạn mở thường xuyên nhất. Tệp được đề xuất trong Bắt đầu và các tìm kiếm gần đây cũng sẽ bị xóa. Tệp và mục yêu thích của bạn vẫn được giữ nguyên.</translation>
+        </message>
+        <message>
+            <source>Remove this cloud drive?</source>
+            <translation>Xóa ổ đĩa đám mây này?</translation>
+        </message>
+        <message>
+            <source>Files will sign out of it and forget the copies kept on this PC. Everything stays in the cloud, and you can add the drive again at any time.</source>
+            <translation>Tệp sẽ đăng xuất khỏi ổ đĩa và quên các bản sao được giữ trên PC này. Mọi thứ vẫn ở trên đám mây và bạn có thể thêm lại ổ đĩa bất cứ lúc nào.</translation>
+        </message>
+    </context>
+    <context>
+        <name>FolderLook</name>
+        <message>
+            <source>Pictures (%1)</source>
+            <translation>Ảnh (%1)</translation>
+        </message>
+        <message>
+            <source>Choose a picture for this folder</source>
+            <translation>Chọn ảnh cho thư mục này</translation>
+        </message>
+        <message>
+            <source>That file isn't a picture Files can show.</source>
+            <translation>Tệp đó không phải là ảnh mà Tệp có thể hiển thị.</translation>
+        </message>
+        <message>
+            <source>Choose an icon for this folder</source>
+            <translation>Chọn biểu tượng cho thư mục này</translation>
+        </message>
+        <message>
+            <source>The picture couldn't be copied into the folder.</source>
+            <translation>Không thể sao chép ảnh vào thư mục.</translation>
         </message>
     </context>
     <context>
@@ -1545,6 +2036,71 @@
             <source>Recent</source>
             <translation>Gần đây</translation>
         </message>
+        <message>
+            <source>Tags</source>
+            <translation>Thẻ</translation>
+        </message>
+        <message>
+            <source>Rating</source>
+            <translation>Xếp hạng</translation>
+        </message>
+        <message>
+            <source>Gallery</source>
+            <translation>Bộ sưu tập ảnh</translation>
+        </message>
+        <message>
+            <source>Date taken</source>
+            <translation>Ngày chụp</translation>
+        </message>
+        <message>
+            <source>Cloud drive</source>
+            <translation>Ổ đĩa đám mây</translation>
+        </message>
+        <message>
+            <source>Portable device</source>
+            <translation>Thiết bị di động</translation>
+        </message>
+        <message>
+            <source>Files stay online until you open them</source>
+            <translation>Tệp vẫn ở trực tuyến cho đến khi bạn mở chúng</translation>
+        </message>
+        <message>
+            <source>Disconnected, open it to connect</source>
+            <translation>Đã ngắt kết nối, hãy mở để kết nối</translation>
+        </message>
+        <message>
+            <source>Connected by USB</source>
+            <translation>Đã kết nối qua USB</translation>
+        </message>
+        <message>
+            <source>Unrated</source>
+            <translation>Chưa xếp hạng</translation>
+        </message>
+        <message>
+            <source>1 star</source>
+            <translation>1 sao</translation>
+        </message>
+        <message numerus="yes">
+            <source>%Ln stars</source>
+            <translation>
+                <numerusform>%Ln sao</numerusform>
+            </translation>
+        </message>
+        <message>
+            <source>Unspecified</source>
+            <translation>Không xác định</translation>
+        </message>
+        <message>
+            <source>Date unknown</source>
+            <translation>Không rõ ngày</translation>
+        </message>
+    </context>
+    <context>
+        <name>FolderTree</name>
+        <message>
+            <source>Desktop</source>
+            <translation>Màn hình nền</translation>
+        </message>
     </context>
     <context>
         <name>Format</name>
@@ -1786,6 +2342,59 @@
         </message>
     </context>
     <context>
+        <name>Gallery</name>
+        <message>
+            <source>Pictures</source>
+            <translation>Ảnh</translation>
+        </message>
+        <message>
+            <source>Add folder to Gallery</source>
+            <translation>Thêm thư mục vào Bộ sưu tập ảnh</translation>
+        </message>
+    </context>
+    <context>
+        <name>GalleryCollectionDialog</name>
+        <message>
+            <source>Gallery locations</source>
+            <translation>Vị trí Bộ sưu tập ảnh</translation>
+        </message>
+        <message>
+            <source>Gallery shows the pictures and videos in these folders and every folder inside them.</source>
+            <translation>Bộ sưu tập ảnh hiển thị ảnh và video trong các thư mục này và mọi thư mục bên trong chúng.</translation>
+        </message>
+        <message>
+            <source>No folders yet.</source>
+            <translation>Chưa có thư mục nào.</translation>
+        </message>
+        <message>
+            <source>Remove</source>
+            <translation>Xóa</translation>
+        </message>
+        <message>
+            <source>Remove %1</source>
+            <translation>Xóa %1</translation>
+        </message>
+        <message>
+            <source>Add folder</source>
+            <translation>Thêm thư mục</translation>
+        </message>
+        <message>
+            <source>Done</source>
+            <translation>Xong</translation>
+        </message>
+    </context>
+    <context>
+        <name>GalleryView</name>
+        <message>
+            <source>%1, %2</source>
+            <translation>%1, %2</translation>
+        </message>
+        <message>
+            <source>Timeline</source>
+            <translation>Dòng thời gian</translation>
+        </message>
+    </context>
+    <context>
         <name>GroupHeader</name>
         <message>
             <source>%1, %2</source>
@@ -2015,6 +2624,17 @@
         </message>
     </context>
     <context>
+        <name>Permissions</name>
+        <message>
+            <source>Everyone else</source>
+            <translation>Mọi người khác</translation>
+        </message>
+        <message>
+            <source>The permissions couldn't be changed. You may need an administrator's permission.</source>
+            <translation>Không thể thay đổi quyền. Bạn có thể cần quyền của người quản trị.</translation>
+        </message>
+    </context>
+    <context>
         <name>PlacesModel</name>
         <message>
             <source>Home</source>
@@ -2055,6 +2675,56 @@
         <message>
             <source>Phone</source>
             <translation>Điện thoại</translation>
+        </message>
+        <message>
+            <source>Gallery</source>
+            <translation>Bộ sưu tập ảnh</translation>
+        </message>
+    </context>
+    <context>
+        <name>PreviewArea</name>
+        <message>
+            <source>Loading preview…</source>
+            <translation>Đang tải bản xem trước…</translation>
+        </message>
+        <message>
+            <source>Pause</source>
+            <translation>Tạm dừng</translation>
+        </message>
+        <message>
+            <source>Play</source>
+            <translation>Phát</translation>
+        </message>
+        <message>
+            <source>Position</source>
+            <translation>Vị trí</translation>
+        </message>
+        <message>
+            <source>This cannot be played here.</source>
+            <translation>Không thể phát nội dung này ở đây.</translation>
+        </message>
+        <message>
+            <source>Showing the first 200 KB. Open the file to read the rest.</source>
+            <translation>Đang hiển thị 200 KB đầu tiên. Hãy mở tệp để đọc phần còn lại.</translation>
+        </message>
+        <message>
+            <source>No preview available.</source>
+            <translation>Không có bản xem trước.</translation>
+        </message>
+        <message>
+            <source>Modified %1</source>
+            <translation>Đã sửa đổi %1</translation>
+        </message>
+    </context>
+    <context>
+        <name>PreviewPane</name>
+        <message>
+            <source>Select a single file to preview.</source>
+            <translation>Chọn một tệp duy nhất để xem trước.</translation>
+        </message>
+        <message>
+            <source>Select a file to preview.</source>
+            <translation>Chọn một tệp để xem trước.</translation>
         </message>
     </context>
     <context>
@@ -2202,18 +2872,6 @@
             <translation>Thay đổi ai có thể</translation>
         </message>
         <message>
-            <source>On this computer</source>
-            <translation>Trên máy tính này</translation>
-        </message>
-        <message>
-            <source>Other people who use this computer can open it</source>
-            <translation>Những người khác dùng máy tính này có thể mở</translation>
-        </message>
-        <message>
-            <source>Only %1, who owns it, can change this.</source>
-            <translation>Chỉ %1, người sở hữu, mới có thể thay đổi mục này.</translation>
-        </message>
-        <message>
             <source>On your network</source>
             <translation>Trên mạng của bạn</translation>
         </message>
@@ -2269,6 +2927,18 @@
             <source>OK</source>
             <translation>OK</translation>
         </message>
+        <message>
+            <source>Digital Signatures</source>
+            <translation>Chữ ký số</translation>
+        </message>
+        <message>
+            <source>Security</source>
+            <translation>Bảo mật</translation>
+        </message>
+        <message>
+            <source>Customise</source>
+            <translation>Tùy chỉnh</translation>
+        </message>
     </context>
     <context>
         <name>QuickAccess</name>
@@ -2298,30 +2968,6 @@
         <message>
             <source>Open with…</source>
             <translation>Mở bằng…</translation>
-        </message>
-        <message>
-            <source>Pause</source>
-            <translation>Tạm dừng</translation>
-        </message>
-        <message>
-            <source>Play</source>
-            <translation>Phát</translation>
-        </message>
-        <message>
-            <source>Position</source>
-            <translation>Vị trí</translation>
-        </message>
-        <message>
-            <source>This cannot be played here.</source>
-            <translation>Không thể phát mục này ở đây.</translation>
-        </message>
-        <message>
-            <source>Showing the first 200 KB. Open the file to read the rest.</source>
-            <translation>Đang hiện 200 KB đầu tiên. Hãy mở tệp để đọc phần còn lại.</translation>
-        </message>
-        <message>
-            <source>Modified %1</source>
-            <translation>Đã sửa đổi %1</translation>
         </message>
     </context>
     <context>
@@ -2589,6 +3235,117 @@
         </message>
     </context>
     <context>
+        <name>SecurityPage</name>
+        <message>
+            <source>Full control</source>
+            <translation>Toàn quyền kiểm soát</translation>
+        </message>
+        <message>
+            <source>Modify</source>
+            <translation>Sửa đổi</translation>
+        </message>
+        <message>
+            <source>Read &amp; execute</source>
+            <translation>Đọc và thực thi</translation>
+        </message>
+        <message>
+            <source>Read</source>
+            <translation>Đọc</translation>
+        </message>
+        <message>
+            <source>Write</source>
+            <translation>Ghi</translation>
+        </message>
+        <message>
+            <source>This drive doesn't keep Linux permissions, so everyone who can open the drive can open and change what is on it. Drives formatted as FAT32, exFAT or NTFS, and network folders, work this way.</source>
+            <translation>Ổ đĩa này không lưu quyền Linux, vì vậy bất kỳ ai mở được ổ đĩa đều có thể mở và thay đổi nội dung trên đó. Ổ đĩa định dạng FAT32, exFAT hoặc NTFS và thư mục mạng hoạt động theo cách này.</translation>
+        </message>
+        <message>
+            <source>Permissions can only be shown for items stored on this computer.</source>
+            <translation>Chỉ có thể hiển thị quyền cho các mục được lưu trữ trên máy tính này.</translation>
+        </message>
+        <message>
+            <source>Object name</source>
+            <translation>Tên đối tượng</translation>
+        </message>
+        <message>
+            <source>Owner</source>
+            <translation>Chủ sở hữu</translation>
+        </message>
+        <message>
+            <source>Change</source>
+            <translation>Thay đổi</translation>
+        </message>
+        <message>
+            <source>No one else has an account on this computer</source>
+            <translation>Không có ai khác có tài khoản trên máy tính này</translation>
+        </message>
+        <message>
+            <source>Group or user names</source>
+            <translation>Tên nhóm hoặc người dùng</translation>
+        </message>
+        <message>
+            <source>%1, owner</source>
+            <translation>%1, chủ sở hữu</translation>
+        </message>
+        <message>
+            <source>%1, the item's group</source>
+            <translation>%1, nhóm của mục</translation>
+        </message>
+        <message>
+            <source>Add…</source>
+            <translation>Thêm…</translation>
+        </message>
+        <message>
+            <source>Everyone on this computer is already listed</source>
+            <translation>Mọi người trên máy tính này đều đã có trong danh sách</translation>
+        </message>
+        <message>
+            <source>Remove</source>
+            <translation>Xóa</translation>
+        </message>
+        <message>
+            <source>Permissions for %1</source>
+            <translation>Quyền cho %1</translation>
+        </message>
+        <message>
+            <source>everyone else</source>
+            <translation>mọi người khác</translation>
+        </message>
+        <message>
+            <source>Allow</source>
+            <translation>Cho phép</translation>
+        </message>
+        <message>
+            <source>Allow %1</source>
+            <translation>Cho phép %1</translation>
+        </message>
+        <message>
+            <source>Administrators can always open and change it.</source>
+            <translation>Người quản trị luôn có thể mở và thay đổi mục này.</translation>
+        </message>
+        <message>
+            <source>Only %1, who owns it, can change the permissions of the people and groups added to it.</source>
+            <translation>Chỉ %1, chủ sở hữu, mới có thể thay đổi quyền của những người và nhóm được thêm vào.</translation>
+        </message>
+        <message>
+            <source>To change permissions, select Edit.</source>
+            <translation>Để thay đổi quyền, hãy chọn Chỉnh sửa.</translation>
+        </message>
+        <message>
+            <source>Edit…</source>
+            <translation>Chỉnh sửa…</translation>
+        </message>
+        <message>
+            <source>Your changes are kept when you select OK, after an administrator's password.</source>
+            <translation>Thay đổi của bạn được giữ khi bạn chọn OK, sau khi nhập mật khẩu của người quản trị.</translation>
+        </message>
+        <message>
+            <source>Your changes are kept when you select OK.</source>
+            <translation>Thay đổi của bạn được giữ khi bạn chọn OK.</translation>
+        </message>
+    </context>
+    <context>
         <name>Sharer</name>
         <message>
             <source>That way of sharing is not available any more. Pick another from the Share menu.</source>
@@ -2652,6 +3409,80 @@
             <source>Sidebar width</source>
             <translation>Chiều rộng thanh bên</translation>
         </message>
+        <message>
+            <source>Expanded</source>
+            <translation>Đã mở rộng</translation>
+        </message>
+        <message>
+            <source>Collapsed</source>
+            <translation>Đã thu gọn</translation>
+        </message>
+    </context>
+    <context>
+        <name>SignaturesPage</name>
+        <message>
+            <source>Signature list</source>
+            <translation>Danh sách chữ ký</translation>
+        </message>
+        <message>
+            <source>Name of signer</source>
+            <translation>Tên người ký</translation>
+        </message>
+        <message>
+            <source>Digest algorithm</source>
+            <translation>Thuật toán chuỗi băm</translation>
+        </message>
+        <message>
+            <source>Timestamp</source>
+            <translation>Dấu thời gian</translation>
+        </message>
+        <message>
+            <source>Not available</source>
+            <translation>Không khả dụng</translation>
+        </message>
+        <message>
+            <source>This digital signature is OK.</source>
+            <translation>Chữ ký số này hợp lệ.</translation>
+        </message>
+        <message>
+            <source>This digital signature is not valid. The file may have been changed since it was signed, or the signer isn't one Wild OS trusts.</source>
+            <translation>Chữ ký số này không hợp lệ. Tệp có thể đã bị thay đổi kể từ khi được ký, hoặc người ký không phải là người mà Wild OS tin cậy.</translation>
+        </message>
+        <message>
+            <source>Signed by</source>
+            <translation>Được ký bởi</translation>
+        </message>
+        <message>
+            <source>Issued by</source>
+            <translation>Được cấp bởi</translation>
+        </message>
+        <message>
+            <source>Signing time</source>
+            <translation>Thời gian ký</translation>
+        </message>
+        <message>
+            <source>Checked against the certificate authorities Wild OS trusts, without going online, so a certificate withdrawn since is not caught.</source>
+            <translation>Được kiểm tra với các cơ quan cấp chứng chỉ mà Wild OS tin cậy mà không cần trực tuyến, nên chứng chỉ bị thu hồi sau đó sẽ không bị phát hiện.</translation>
+        </message>
+    </context>
+    <context>
+        <name>Stars</name>
+        <message>
+            <source>Rating</source>
+            <translation>Xếp hạng</translation>
+        </message>
+        <message>
+            <source>Multiple values</source>
+            <translation>Nhiều giá trị</translation>
+        </message>
+        <message>
+            <source>%1 of 5 stars</source>
+            <translation>%1 trên 5 sao</translation>
+        </message>
+        <message>
+            <source>Unrated</source>
+            <translation>Chưa xếp hạng</translation>
+        </message>
     </context>
     <context>
         <name>StatusBar</name>
@@ -2686,6 +3517,99 @@
             <translation>
                 <numerusform>Đã chọn %Ln mục</numerusform>
             </translation>
+        </message>
+        <message>
+            <source>Showing the first %L1 results. Add words or filters to narrow the search.</source>
+            <translation>Đang hiển thị %L1 kết quả đầu tiên. Hãy thêm từ hoặc bộ lọc để thu hẹp tìm kiếm.</translation>
+        </message>
+    </context>
+    <context>
+        <name>TagsField</name>
+        <message>
+            <source>Add a tag</source>
+            <translation>Thêm thẻ</translation>
+        </message>
+        <message>
+            <source>Remove %1</source>
+            <translation>Xóa %1</translation>
+        </message>
+        <message>
+            <source>Tags</source>
+            <translation>Thẻ</translation>
+        </message>
+        <message>
+            <source>Suggested tags</source>
+            <translation>Thẻ được đề xuất</translation>
+        </message>
+    </context>
+    <context>
+        <name>UserDetails</name>
+        <message>
+            <source>(Multiple values)</source>
+            <translation>(Nhiều giá trị)</translation>
+        </message>
+        <message>
+            <source>Title</source>
+            <translation>Tiêu đề</translation>
+        </message>
+        <message>
+            <source>Add a title</source>
+            <translation>Thêm tiêu đề</translation>
+        </message>
+        <message>
+            <source>Rating</source>
+            <translation>Xếp hạng</translation>
+        </message>
+        <message>
+            <source>Tags</source>
+            <translation>Thẻ</translation>
+        </message>
+        <message>
+            <source>Add a tag</source>
+            <translation>Thêm thẻ</translation>
+        </message>
+        <message>
+            <source>Comments</source>
+            <translation>Chú thích</translation>
+        </message>
+        <message>
+            <source>Add comments</source>
+            <translation>Thêm chú thích</translation>
+        </message>
+        <message>
+            <source>Authors</source>
+            <translation>Tác giả</translation>
+        </message>
+        <message>
+            <source>Add an author</source>
+            <translation>Thêm tác giả</translation>
+        </message>
+    </context>
+    <context>
+        <name>UserMeta</name>
+        <message>
+            <source>Tags, ratings and comments can only be kept on items stored on this computer.</source>
+            <translation>Chỉ có thể lưu thẻ, xếp hạng và chú thích cho các mục được lưu trữ trên máy tính này.</translation>
+        </message>
+        <message>
+            <source>This drive can't keep tags, ratings or comments. Drives formatted as FAT32 or exFAT, and network folders, have nowhere to store them.</source>
+            <translation>Ổ đĩa này không thể lưu thẻ, xếp hạng hoặc chú thích. Ổ đĩa định dạng FAT32 hoặc exFAT và thư mục mạng không có chỗ để lưu trữ chúng.</translation>
+        </message>
+        <message>
+            <source>You can't change this item, so its tags and rating can't be changed either.</source>
+            <translation>Bạn không thể thay đổi mục này nên cũng không thể thay đổi thẻ và xếp hạng của mục.</translation>
+        </message>
+        <message>
+            <source>You can't change some of these items, so their tags and ratings can't be changed either.</source>
+            <translation>Bạn không thể thay đổi một số mục này nên cũng không thể thay đổi thẻ và xếp hạng của chúng.</translation>
+        </message>
+        <message>
+            <source>That is too long to keep with the file. Try something shorter.</source>
+            <translation>Nội dung này quá dài để lưu cùng tệp. Hãy thử nội dung ngắn hơn.</translation>
+        </message>
+        <message>
+            <source>The details couldn't be saved.</source>
+            <translation>Không thể lưu chi tiết.</translation>
         </message>
     </context>
     <context>

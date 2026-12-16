@@ -37,6 +37,135 @@
         </message>
     </context>
     <context>
+        <name>CloudBadge</name>
+        <message>
+            <source>Available when online</source>
+            <translation>Tersedia saat online</translation>
+        </message>
+        <message>
+            <source>Available on this device</source>
+            <translation>Tersedia di perangkat ini</translation>
+        </message>
+        <message>
+            <source>Always available on this device</source>
+            <translation>Selalu tersedia di perangkat ini</translation>
+        </message>
+        <message>
+            <source>Sync pending</source>
+            <translation>Sinkronisasi tertunda</translation>
+        </message>
+    </context>
+    <context>
+        <name>CloudDriveDialog</name>
+        <message>
+            <source>Add a cloud drive</source>
+            <translation>Tambahkan drive cloud</translation>
+        </message>
+        <message>
+            <source>Your files show in a folder in Home and stay online until you open them.</source>
+            <translation>Berkas Anda muncul di sebuah folder di Beranda dan tetap online sampai Anda membukanya.</translation>
+        </message>
+        <message>
+            <source>Sign in and allow access in your browser, then come back here.</source>
+            <translation>Masuk dan izinkan akses di browser Anda, lalu kembali ke sini.</translation>
+        </message>
+        <message>
+            <source>Connecting your drive…</source>
+            <translation>Menyambungkan drive Anda…</translation>
+        </message>
+        <message>
+            <source>A Microsoft account, personal or from work or school</source>
+            <translation>Akun Microsoft, pribadi atau dari kantor atau sekolah</translation>
+        </message>
+        <message>
+            <source>A Google account</source>
+            <translation>Akun Google</translation>
+        </message>
+        <message>
+            <source>A Dropbox account</source>
+            <translation>Akun Dropbox</translation>
+        </message>
+        <message>
+            <source>Waiting for you to sign in…</source>
+            <translation>Menunggu Anda masuk…</translation>
+        </message>
+        <message>
+            <source>Opening %1…</source>
+            <translation>Membuka %1…</translation>
+        </message>
+        <message>
+            <source>If your browser didn't open, open this page in it: %1</source>
+            <translation>Jika browser Anda tidak terbuka, buka halaman ini di browser: %1</translation>
+        </message>
+        <message>
+            <source>Cloud drives need rclone, which is not installed on this PC.</source>
+            <translation>Drive cloud memerlukan rclone, yang tidak terinstal di PC ini.</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Batal</translation>
+        </message>
+        <message>
+            <source>Sign in</source>
+            <translation>Masuk</translation>
+        </message>
+        <message>
+            <source>Open sign-in page</source>
+            <translation>Buka halaman masuk</translation>
+        </message>
+    </context>
+    <context>
+        <name>CloudDrives</name>
+        <message>
+            <source>Cloud drives can't be used on this PC right now. Restart it and try again.</source>
+            <translation>Drive cloud tidak dapat digunakan di PC ini saat ini. Mulai ulang PC lalu coba lagi.</translation>
+        </message>
+        <message>
+            <source>Cloud drives need rclone, which is not installed on this PC.</source>
+            <translation>Drive cloud memerlukan rclone, yang tidak terinstal di PC ini.</translation>
+        </message>
+        <message>
+            <source>You weren't signed in. Try again, and finish signing in in your browser.</source>
+            <translation>Anda belum masuk. Coba lagi, dan selesaikan proses masuk di browser Anda.</translation>
+        </message>
+        <message>
+            <source>You're signed in, but the drive couldn't connect. Check that you're online, then open it from the sidebar.</source>
+            <translation>Anda sudah masuk, tetapi drive tidak dapat tersambung. Pastikan Anda online, lalu buka drive dari bilah samping.</translation>
+        </message>
+        <message>
+            <source>There's no free folder for this drive in your Home folder.</source>
+            <translation>Tidak ada folder kosong untuk drive ini di folder beranda Anda.</translation>
+        </message>
+        <message>
+            <source>The cloud drive couldn't be added. Try again in a moment.</source>
+            <translation>Drive cloud tidak dapat ditambahkan. Coba lagi sebentar lagi.</translation>
+        </message>
+        <message>
+            <source>%1 can't connect because its folder in Home isn't empty. Move what is in it somewhere else, then try again.</source>
+            <translation>%1 tidak dapat tersambung karena foldernya di Beranda tidak kosong. Pindahkan isinya ke tempat lain, lalu coba lagi.</translation>
+        </message>
+        <message>
+            <source>%1 couldn't connect. Check that you're online and try again.</source>
+            <translation>%1 tidak dapat tersambung. Pastikan Anda online lalu coba lagi.</translation>
+        </message>
+        <message>
+            <source>%1 is still in use. Close any files or apps using it, then try again.</source>
+            <translation>%1 masih digunakan. Tutup berkas atau aplikasi yang menggunakannya, lalu coba lagi.</translation>
+        </message>
+        <message>
+            <source>Some files in %1 haven't finished uploading. Connect it and wait for them, then remove it.</source>
+            <translation>Beberapa berkas di %1 belum selesai diunggah. Sambungkan drive dan tunggu hingga selesai, lalu hapus.</translation>
+        </message>
+        <message>
+            <source>%1 couldn't be removed. Try again in a moment.</source>
+            <translation>%1 tidak dapat dihapus. Coba lagi sebentar lagi.</translation>
+        </message>
+        <message>
+            <source>Some files are still uploading, so they stay on this PC until they're done.</source>
+            <translation>Beberapa berkas masih diunggah, jadi berkas itu tetap di PC ini sampai selesai.</translation>
+        </message>
+    </context>
+    <context>
         <name>CommandBar</name>
         <message>
             <source>New</source>
@@ -102,6 +231,18 @@
             <source>Rewind</source>
             <translation>Kilas Balik</translation>
         </message>
+        <message>
+            <source>Collection</source>
+            <translation>Koleksi</translation>
+        </message>
+        <message>
+            <source>Search options</source>
+            <translation>Opsi pencarian</translation>
+        </message>
+        <message>
+            <source>Close search</source>
+            <translation>Tutup pencarian</translation>
+        </message>
     </context>
     <context>
         <name>ComputerView</name>
@@ -140,6 +281,89 @@
         <message>
             <source>Eject %1</source>
             <translation>Keluarkan %1</translation>
+        </message>
+    </context>
+    <context>
+        <name>CustomizePage</name>
+        <message>
+            <source>General items</source>
+            <translation>Item umum</translation>
+        </message>
+        <message>
+            <source>Documents</source>
+            <translation>Dokumen</translation>
+        </message>
+        <message>
+            <source>Pictures</source>
+            <translation>Gambar</translation>
+        </message>
+        <message>
+            <source>Music</source>
+            <translation>Musik</translation>
+        </message>
+        <message>
+            <source>Videos</source>
+            <translation>Video</translation>
+        </message>
+        <message>
+            <source>What kind of folder do you want?</source>
+            <translation>Jenis folder apa yang Anda inginkan?</translation>
+        </message>
+        <message>
+            <source>Optimise this folder for</source>
+            <translation>Optimalkan folder ini untuk</translation>
+        </message>
+        <message>
+            <source>Also apply this template to all subfolders</source>
+            <translation>Terapkan juga templat ini ke semua subfolder</translation>
+        </message>
+        <message>
+            <source>Opens with the view chosen for photo and video folders, large icons unless another was applied to all of them.</source>
+            <translation>Dibuka dengan tampilan yang dipilih untuk folder foto dan video, ikon besar kecuali tampilan lain diterapkan ke semuanya.</translation>
+        </message>
+        <message>
+            <source>Opens with the view chosen for everyday folders, medium icons unless another was applied to all of them.</source>
+            <translation>Dibuka dengan tampilan yang dipilih untuk folder sehari-hari, ikon sedang kecuali tampilan lain diterapkan ke semuanya.</translation>
+        </message>
+        <message>
+            <source>Folder pictures</source>
+            <translation>Gambar folder</translation>
+        </message>
+        <message>
+            <source>Choose a picture to show on this folder's icon in large icon views.</source>
+            <translation>Pilih gambar untuk ditampilkan pada ikon folder ini dalam tampilan ikon besar.</translation>
+        </message>
+        <message>
+            <source>Choose file…</source>
+            <translation>Pilih berkas…</translation>
+        </message>
+        <message>
+            <source>Restore default</source>
+            <translation>Pulihkan default</translation>
+        </message>
+        <message>
+            <source>Folder icons</source>
+            <translation>Ikon folder</translation>
+        </message>
+        <message>
+            <source>Change the icon the folder shows in every view. Other apps that follow KDE's folder settings show it too.</source>
+            <translation>Ubah ikon yang ditampilkan folder di setiap tampilan. Aplikasi lain yang mengikuti pengaturan folder KDE juga menampilkannya.</translation>
+        </message>
+        <message>
+            <source>Change icon…</source>
+            <translation>Ubah ikon…</translation>
+        </message>
+        <message>
+            <source>Restore defaults</source>
+            <translation>Pulihkan default</translation>
+        </message>
+        <message>
+            <source>Icons</source>
+            <translation>Ikon</translation>
+        </message>
+        <message>
+            <source>Browse…</source>
+            <translation>Telusuri…</translation>
         </message>
     </context>
     <context>
@@ -341,6 +565,14 @@
             <source>%1 could not be disconnected. Try again in a moment.</source>
             <translation>%1 tidak dapat diputuskan. Coba lagi sebentar lagi.</translation>
         </message>
+        <message>
+            <source>Cloud</source>
+            <translation>Cloud</translation>
+        </message>
+        <message>
+            <source>Portable device</source>
+            <translation>Perangkat portabel</translation>
+        </message>
     </context>
     <context>
         <name>EmptyState</name>
@@ -375,6 +607,10 @@
         <message>
             <source>Continue</source>
             <translation>Lanjutkan</translation>
+        </message>
+        <message>
+            <source>No pictures or videos here yet. Add folders with Collection &gt; Manage collection.</source>
+            <translation>Belum ada gambar atau video di sini. Tambahkan folder dengan Koleksi &gt; Kelola koleksi.</translation>
         </message>
     </context>
     <context>
@@ -839,6 +1075,10 @@
                 <numerusform>%n tautan ke folder tidak dapat dipindahkan ke sana, karena tempat itu tidak dapat menyimpan tautan. Tautan tersebut masih berada di tempat semula.</numerusform>
             </translation>
         </message>
+        <message>
+            <source>You cannot save in this folder, so the compressed file has nowhere to go. Copy the items somewhere of yours first.</source>
+            <translation>Anda tidak dapat menyimpan di folder ini, sehingga berkas terkompresi tidak punya tujuan. Salin item ke tempat milik Anda terlebih dahulu.</translation>
+        </message>
     </context>
     <context>
         <name>FilesView</name>
@@ -1071,14 +1311,6 @@
             <translation>Ekstrak di sini</translation>
         </message>
         <message>
-            <source>Compress to ZIP file</source>
-            <translation>Kompres ke berkas ZIP</translation>
-        </message>
-        <message>
-            <source>Compress…</source>
-            <translation>Kompres…</translation>
-        </message>
-        <message>
             <source>Remove personal details</source>
             <translation>Hapus detail pribadi</translation>
         </message>
@@ -1279,10 +1511,6 @@
             <translation>Hapus riwayat Berkas?</translation>
         </message>
         <message>
-            <source>Home will forget the files you opened recently and the folders you open most. Start's recommended files are cleared too. Your files and favourites stay as they are.</source>
-            <translation>Beranda akan melupakan berkas yang baru Anda buka dan folder yang paling sering Anda buka. Berkas yang direkomendasikan di Mulai juga dihapus. Berkas dan favorit Anda tetap seperti semula.</translation>
-        </message>
-        <message>
             <source>Clear</source>
             <translation>Hapus</translation>
         </message>
@@ -1293,6 +1521,269 @@
         <message>
             <source>Move down</source>
             <translation>Turunkan</translation>
+        </message>
+        <message>
+            <source>Compact view</source>
+            <translation>Tampilan ringkas</translation>
+        </message>
+        <message>
+            <source>Navigation pane</source>
+            <translation>Panel navigasi</translation>
+        </message>
+        <message>
+            <source>Preview pane</source>
+            <translation>Panel pratinjau</translation>
+        </message>
+        <message>
+            <source>Status bar</source>
+            <translation>Bilah status</translation>
+        </message>
+        <message>
+            <source>Expand to open folder</source>
+            <translation>Perluas untuk membuka folder</translation>
+        </message>
+        <message>
+            <source>Show all folders</source>
+            <translation>Tampilkan semua folder</translation>
+        </message>
+        <message>
+            <source>Rating</source>
+            <translation>Peringkat</translation>
+        </message>
+        <message>
+            <source>Tags</source>
+            <translation>Tag</translation>
+        </message>
+        <message>
+            <source>Add a cloud drive…</source>
+            <translation>Tambahkan drive cloud…</translation>
+        </message>
+        <message>
+            <source>Calendar</source>
+            <translation>Kalender</translation>
+        </message>
+        <message>
+            <source>Contact</source>
+            <translation>Kontak</translation>
+        </message>
+        <message>
+            <source>Document</source>
+            <translation>Dokumen</translation>
+        </message>
+        <message>
+            <source>Email</source>
+            <translation>Email</translation>
+        </message>
+        <message>
+            <source>Link</source>
+            <translation>Tautan</translation>
+        </message>
+        <message>
+            <source>Music</source>
+            <translation>Musik</translation>
+        </message>
+        <message>
+            <source>Picture</source>
+            <translation>Gambar</translation>
+        </message>
+        <message>
+            <source>Playlist</source>
+            <translation>Daftar putar</translation>
+        </message>
+        <message>
+            <source>Program</source>
+            <translation>Program</translation>
+        </message>
+        <message>
+            <source>Video</source>
+            <translation>Video</translation>
+        </message>
+        <message>
+            <source>Today</source>
+            <translation>Hari ini</translation>
+        </message>
+        <message>
+            <source>Yesterday</source>
+            <translation>Kemarin</translation>
+        </message>
+        <message>
+            <source>This week</source>
+            <translation>Minggu ini</translation>
+        </message>
+        <message>
+            <source>Last week</source>
+            <translation>Minggu lalu</translation>
+        </message>
+        <message>
+            <source>This month</source>
+            <translation>Bulan ini</translation>
+        </message>
+        <message>
+            <source>Last month</source>
+            <translation>Bulan lalu</translation>
+        </message>
+        <message>
+            <source>This year</source>
+            <translation>Tahun ini</translation>
+        </message>
+        <message>
+            <source>Last year</source>
+            <translation>Tahun lalu</translation>
+        </message>
+        <message>
+            <source>Empty (0 KB)</source>
+            <translation>Kosong (0 KB)</translation>
+        </message>
+        <message>
+            <source>Tiny (0 to 16 KB)</source>
+            <translation>Sangat kecil (0 hingga 16 KB)</translation>
+        </message>
+        <message>
+            <source>Small (16 KB to 1 MB)</source>
+            <translation>Kecil (16 KB hingga 1 MB)</translation>
+        </message>
+        <message>
+            <source>Medium (1 to 128 MB)</source>
+            <translation>Sedang (1 hingga 128 MB)</translation>
+        </message>
+        <message>
+            <source>Large (128 MB to 1 GB)</source>
+            <translation>Besar (128 MB hingga 1 GB)</translation>
+        </message>
+        <message>
+            <source>Huge (1 to 4 GB)</source>
+            <translation>Sangat besar (1 hingga 4 GB)</translation>
+        </message>
+        <message>
+            <source>Gigantic (over 4 GB)</source>
+            <translation>Raksasa (lebih dari 4 GB)</translation>
+        </message>
+        <message>
+            <source>Folder path</source>
+            <translation>Jalur folder</translation>
+        </message>
+        <message>
+            <source>Clear search history</source>
+            <translation>Hapus riwayat pencarian</translation>
+        </message>
+        <message>
+            <source>Kind</source>
+            <translation>Jenis</translation>
+        </message>
+        <message>
+            <source>Other properties</source>
+            <translation>Properti lain</translation>
+        </message>
+        <message>
+            <source>Recent searches</source>
+            <translation>Pencarian terbaru</translation>
+        </message>
+        <message>
+            <source>Advanced options</source>
+            <translation>Opsi tingkat lanjut</translation>
+        </message>
+        <message>
+            <source>File contents</source>
+            <translation>Isi berkas</translation>
+        </message>
+        <message>
+            <source>Change indexed locations</source>
+            <translation>Ubah lokasi yang diindeks</translation>
+        </message>
+        <message>
+            <source>Connect</source>
+            <translation>Sambungkan</translation>
+        </message>
+        <message>
+            <source>Remove</source>
+            <translation>Hapus</translation>
+        </message>
+        <message>
+            <source>Move tab to new window</source>
+            <translation>Pindahkan tab ke jendela baru</translation>
+        </message>
+        <message>
+            <source>Always keep on this device</source>
+            <translation>Selalu simpan di perangkat ini</translation>
+        </message>
+        <message>
+            <source>Free up space</source>
+            <translation>Kosongkan ruang</translation>
+        </message>
+        <message>
+            <source>ZIP File</source>
+            <translation>Berkas ZIP</translation>
+        </message>
+        <message>
+            <source>7z File</source>
+            <translation>Berkas 7z</translation>
+        </message>
+        <message>
+            <source>TAR File</source>
+            <translation>Berkas TAR</translation>
+        </message>
+        <message>
+            <source>Additional options</source>
+            <translation>Opsi tambahan</translation>
+        </message>
+        <message>
+            <source>Compress to</source>
+            <translation>Kompres ke</translation>
+        </message>
+        <message>
+            <source>Manage collection</source>
+            <translation>Kelola koleksi</translation>
+        </message>
+        <message>
+            <source>Collapse</source>
+            <translation>Ciutkan</translation>
+        </message>
+        <message>
+            <source>Expand</source>
+            <translation>Perluas</translation>
+        </message>
+        <message>
+            <source>All collections</source>
+            <translation>Semua koleksi</translation>
+        </message>
+        <message>
+            <source>Pane width</source>
+            <translation>Lebar panel</translation>
+        </message>
+        <message>
+            <source>Home will forget the files you opened recently and the folders you open most. Start's recommended files and recent searches are cleared too. Your files and favourites stay as they are.</source>
+            <translation>Beranda akan melupakan berkas yang baru Anda buka dan folder yang paling sering Anda buka. Berkas yang direkomendasikan di Mulai dan pencarian terbaru juga dihapus. Berkas dan favorit Anda tetap seperti semula.</translation>
+        </message>
+        <message>
+            <source>Remove this cloud drive?</source>
+            <translation>Hapus drive cloud ini?</translation>
+        </message>
+        <message>
+            <source>Files will sign out of it and forget the copies kept on this PC. Everything stays in the cloud, and you can add the drive again at any time.</source>
+            <translation>Berkas akan keluar dari drive ini dan melupakan salinan yang disimpan di PC ini. Semuanya tetap ada di cloud, dan Anda dapat menambahkan drive ini lagi kapan saja.</translation>
+        </message>
+    </context>
+    <context>
+        <name>FolderLook</name>
+        <message>
+            <source>Pictures (%1)</source>
+            <translation>Gambar (%1)</translation>
+        </message>
+        <message>
+            <source>Choose a picture for this folder</source>
+            <translation>Pilih gambar untuk folder ini</translation>
+        </message>
+        <message>
+            <source>That file isn't a picture Files can show.</source>
+            <translation>Berkas itu bukan gambar yang dapat ditampilkan Berkas.</translation>
+        </message>
+        <message>
+            <source>Choose an icon for this folder</source>
+            <translation>Pilih ikon untuk folder ini</translation>
+        </message>
+        <message>
+            <source>The picture couldn't be copied into the folder.</source>
+            <translation>Gambar tidak dapat disalin ke folder.</translation>
         </message>
     </context>
     <context>
@@ -1545,6 +2036,71 @@
             <source>Recent</source>
             <translation>Terbaru</translation>
         </message>
+        <message>
+            <source>Tags</source>
+            <translation>Tag</translation>
+        </message>
+        <message>
+            <source>Rating</source>
+            <translation>Peringkat</translation>
+        </message>
+        <message>
+            <source>Gallery</source>
+            <translation>Galeri</translation>
+        </message>
+        <message>
+            <source>Date taken</source>
+            <translation>Tanggal diambil</translation>
+        </message>
+        <message>
+            <source>Cloud drive</source>
+            <translation>Drive cloud</translation>
+        </message>
+        <message>
+            <source>Portable device</source>
+            <translation>Perangkat portabel</translation>
+        </message>
+        <message>
+            <source>Files stay online until you open them</source>
+            <translation>Berkas tetap online sampai Anda membukanya</translation>
+        </message>
+        <message>
+            <source>Disconnected, open it to connect</source>
+            <translation>Terputus, buka untuk menyambungkan</translation>
+        </message>
+        <message>
+            <source>Connected by USB</source>
+            <translation>Tersambung melalui USB</translation>
+        </message>
+        <message>
+            <source>Unrated</source>
+            <translation>Tanpa peringkat</translation>
+        </message>
+        <message>
+            <source>1 star</source>
+            <translation>1 bintang</translation>
+        </message>
+        <message numerus="yes">
+            <source>%Ln stars</source>
+            <translation>
+                <numerusform>%Ln bintang</numerusform>
+            </translation>
+        </message>
+        <message>
+            <source>Unspecified</source>
+            <translation>Tidak ditentukan</translation>
+        </message>
+        <message>
+            <source>Date unknown</source>
+            <translation>Tanggal tidak diketahui</translation>
+        </message>
+    </context>
+    <context>
+        <name>FolderTree</name>
+        <message>
+            <source>Desktop</source>
+            <translation>Desktop</translation>
+        </message>
     </context>
     <context>
         <name>Format</name>
@@ -1786,6 +2342,59 @@
         </message>
     </context>
     <context>
+        <name>Gallery</name>
+        <message>
+            <source>Pictures</source>
+            <translation>Gambar</translation>
+        </message>
+        <message>
+            <source>Add folder to Gallery</source>
+            <translation>Tambahkan folder ke Galeri</translation>
+        </message>
+    </context>
+    <context>
+        <name>GalleryCollectionDialog</name>
+        <message>
+            <source>Gallery locations</source>
+            <translation>Lokasi Galeri</translation>
+        </message>
+        <message>
+            <source>Gallery shows the pictures and videos in these folders and every folder inside them.</source>
+            <translation>Galeri menampilkan gambar dan video di folder ini dan setiap folder di dalamnya.</translation>
+        </message>
+        <message>
+            <source>No folders yet.</source>
+            <translation>Belum ada folder.</translation>
+        </message>
+        <message>
+            <source>Remove</source>
+            <translation>Hapus</translation>
+        </message>
+        <message>
+            <source>Remove %1</source>
+            <translation>Hapus %1</translation>
+        </message>
+        <message>
+            <source>Add folder</source>
+            <translation>Tambahkan folder</translation>
+        </message>
+        <message>
+            <source>Done</source>
+            <translation>Selesai</translation>
+        </message>
+    </context>
+    <context>
+        <name>GalleryView</name>
+        <message>
+            <source>%1, %2</source>
+            <translation>%1, %2</translation>
+        </message>
+        <message>
+            <source>Timeline</source>
+            <translation>Linimasa</translation>
+        </message>
+    </context>
+    <context>
         <name>GroupHeader</name>
         <message>
             <source>%1, %2</source>
@@ -2015,6 +2624,17 @@
         </message>
     </context>
     <context>
+        <name>Permissions</name>
+        <message>
+            <source>Everyone else</source>
+            <translation>Semua orang lainnya</translation>
+        </message>
+        <message>
+            <source>The permissions couldn't be changed. You may need an administrator's permission.</source>
+            <translation>Izin tidak dapat diubah. Anda mungkin memerlukan izin administrator.</translation>
+        </message>
+    </context>
+    <context>
         <name>PlacesModel</name>
         <message>
             <source>Home</source>
@@ -2055,6 +2675,56 @@
         <message>
             <source>Phone</source>
             <translation>Ponsel</translation>
+        </message>
+        <message>
+            <source>Gallery</source>
+            <translation>Galeri</translation>
+        </message>
+    </context>
+    <context>
+        <name>PreviewArea</name>
+        <message>
+            <source>Loading preview…</source>
+            <translation>Memuat pratinjau…</translation>
+        </message>
+        <message>
+            <source>Pause</source>
+            <translation>Jeda</translation>
+        </message>
+        <message>
+            <source>Play</source>
+            <translation>Putar</translation>
+        </message>
+        <message>
+            <source>Position</source>
+            <translation>Posisi</translation>
+        </message>
+        <message>
+            <source>This cannot be played here.</source>
+            <translation>Berkas ini tidak dapat diputar di sini.</translation>
+        </message>
+        <message>
+            <source>Showing the first 200 KB. Open the file to read the rest.</source>
+            <translation>Menampilkan 200 KB pertama. Buka berkas untuk membaca sisanya.</translation>
+        </message>
+        <message>
+            <source>No preview available.</source>
+            <translation>Pratinjau tidak tersedia.</translation>
+        </message>
+        <message>
+            <source>Modified %1</source>
+            <translation>Diubah %1</translation>
+        </message>
+    </context>
+    <context>
+        <name>PreviewPane</name>
+        <message>
+            <source>Select a single file to preview.</source>
+            <translation>Pilih satu berkas untuk dipratinjau.</translation>
+        </message>
+        <message>
+            <source>Select a file to preview.</source>
+            <translation>Pilih berkas untuk dipratinjau.</translation>
         </message>
     </context>
     <context>
@@ -2202,18 +2872,6 @@
             <translation>Ubah siapa yang dapat</translation>
         </message>
         <message>
-            <source>On this computer</source>
-            <translation>Di komputer ini</translation>
-        </message>
-        <message>
-            <source>Other people who use this computer can open it</source>
-            <translation>Orang lain yang memakai komputer ini dapat membukanya</translation>
-        </message>
-        <message>
-            <source>Only %1, who owns it, can change this.</source>
-            <translation>Hanya %1, pemiliknya, yang dapat mengubah ini.</translation>
-        </message>
-        <message>
             <source>On your network</source>
             <translation>Di jaringan Anda</translation>
         </message>
@@ -2269,6 +2927,18 @@
             <source>OK</source>
             <translation>OK</translation>
         </message>
+        <message>
+            <source>Digital Signatures</source>
+            <translation>Tanda Tangan Digital</translation>
+        </message>
+        <message>
+            <source>Security</source>
+            <translation>Keamanan</translation>
+        </message>
+        <message>
+            <source>Customise</source>
+            <translation>Kustomisasi</translation>
+        </message>
     </context>
     <context>
         <name>QuickAccess</name>
@@ -2298,30 +2968,6 @@
         <message>
             <source>Open with…</source>
             <translation>Buka dengan…</translation>
-        </message>
-        <message>
-            <source>Pause</source>
-            <translation>Jeda</translation>
-        </message>
-        <message>
-            <source>Play</source>
-            <translation>Putar</translation>
-        </message>
-        <message>
-            <source>Position</source>
-            <translation>Posisi</translation>
-        </message>
-        <message>
-            <source>This cannot be played here.</source>
-            <translation>Ini tidak dapat diputar di sini.</translation>
-        </message>
-        <message>
-            <source>Showing the first 200 KB. Open the file to read the rest.</source>
-            <translation>Menampilkan 200 KB pertama. Buka berkas untuk membaca sisanya.</translation>
-        </message>
-        <message>
-            <source>Modified %1</source>
-            <translation>Diubah %1</translation>
         </message>
     </context>
     <context>
@@ -2589,6 +3235,117 @@
         </message>
     </context>
     <context>
+        <name>SecurityPage</name>
+        <message>
+            <source>Full control</source>
+            <translation>Kontrol penuh</translation>
+        </message>
+        <message>
+            <source>Modify</source>
+            <translation>Ubah</translation>
+        </message>
+        <message>
+            <source>Read &amp; execute</source>
+            <translation>Baca dan jalankan</translation>
+        </message>
+        <message>
+            <source>Read</source>
+            <translation>Baca</translation>
+        </message>
+        <message>
+            <source>Write</source>
+            <translation>Tulis</translation>
+        </message>
+        <message>
+            <source>This drive doesn't keep Linux permissions, so everyone who can open the drive can open and change what is on it. Drives formatted as FAT32, exFAT or NTFS, and network folders, work this way.</source>
+            <translation>Drive ini tidak menyimpan izin Linux, sehingga siapa pun yang dapat membuka drive dapat membuka dan mengubah isinya. Drive yang diformat sebagai FAT32, exFAT, atau NTFS, serta folder jaringan, bekerja seperti ini.</translation>
+        </message>
+        <message>
+            <source>Permissions can only be shown for items stored on this computer.</source>
+            <translation>Izin hanya dapat ditampilkan untuk item yang disimpan di komputer ini.</translation>
+        </message>
+        <message>
+            <source>Object name</source>
+            <translation>Nama objek</translation>
+        </message>
+        <message>
+            <source>Owner</source>
+            <translation>Pemilik</translation>
+        </message>
+        <message>
+            <source>Change</source>
+            <translation>Ubah</translation>
+        </message>
+        <message>
+            <source>No one else has an account on this computer</source>
+            <translation>Tidak ada orang lain yang memiliki akun di komputer ini</translation>
+        </message>
+        <message>
+            <source>Group or user names</source>
+            <translation>Nama grup atau pengguna</translation>
+        </message>
+        <message>
+            <source>%1, owner</source>
+            <translation>%1, pemilik</translation>
+        </message>
+        <message>
+            <source>%1, the item's group</source>
+            <translation>%1, grup item</translation>
+        </message>
+        <message>
+            <source>Add…</source>
+            <translation>Tambahkan…</translation>
+        </message>
+        <message>
+            <source>Everyone on this computer is already listed</source>
+            <translation>Semua orang di komputer ini sudah tercantum</translation>
+        </message>
+        <message>
+            <source>Remove</source>
+            <translation>Hapus</translation>
+        </message>
+        <message>
+            <source>Permissions for %1</source>
+            <translation>Izin untuk %1</translation>
+        </message>
+        <message>
+            <source>everyone else</source>
+            <translation>semua orang lainnya</translation>
+        </message>
+        <message>
+            <source>Allow</source>
+            <translation>Izinkan</translation>
+        </message>
+        <message>
+            <source>Allow %1</source>
+            <translation>Izinkan %1</translation>
+        </message>
+        <message>
+            <source>Administrators can always open and change it.</source>
+            <translation>Administrator selalu dapat membuka dan mengubahnya.</translation>
+        </message>
+        <message>
+            <source>Only %1, who owns it, can change the permissions of the people and groups added to it.</source>
+            <translation>Hanya %1, pemiliknya, yang dapat mengubah izin orang dan grup yang ditambahkan ke item ini.</translation>
+        </message>
+        <message>
+            <source>To change permissions, select Edit.</source>
+            <translation>Untuk mengubah izin, pilih Edit.</translation>
+        </message>
+        <message>
+            <source>Edit…</source>
+            <translation>Edit…</translation>
+        </message>
+        <message>
+            <source>Your changes are kept when you select OK, after an administrator's password.</source>
+            <translation>Perubahan Anda disimpan saat Anda memilih OK, setelah kata sandi administrator dimasukkan.</translation>
+        </message>
+        <message>
+            <source>Your changes are kept when you select OK.</source>
+            <translation>Perubahan Anda disimpan saat Anda memilih OK.</translation>
+        </message>
+    </context>
+    <context>
         <name>Sharer</name>
         <message>
             <source>That way of sharing is not available any more. Pick another from the Share menu.</source>
@@ -2652,6 +3409,80 @@
             <source>Sidebar width</source>
             <translation>Lebar bilah samping</translation>
         </message>
+        <message>
+            <source>Expanded</source>
+            <translation>Diperluas</translation>
+        </message>
+        <message>
+            <source>Collapsed</source>
+            <translation>Diciutkan</translation>
+        </message>
+    </context>
+    <context>
+        <name>SignaturesPage</name>
+        <message>
+            <source>Signature list</source>
+            <translation>Daftar tanda tangan</translation>
+        </message>
+        <message>
+            <source>Name of signer</source>
+            <translation>Nama penanda tangan</translation>
+        </message>
+        <message>
+            <source>Digest algorithm</source>
+            <translation>Algoritma digest</translation>
+        </message>
+        <message>
+            <source>Timestamp</source>
+            <translation>Tanda waktu</translation>
+        </message>
+        <message>
+            <source>Not available</source>
+            <translation>Tidak tersedia</translation>
+        </message>
+        <message>
+            <source>This digital signature is OK.</source>
+            <translation>Tanda tangan digital ini OK.</translation>
+        </message>
+        <message>
+            <source>This digital signature is not valid. The file may have been changed since it was signed, or the signer isn't one Wild OS trusts.</source>
+            <translation>Tanda tangan digital ini tidak valid. Berkas mungkin telah diubah sejak ditandatangani, atau penanda tangan bukan pihak yang dipercaya Wild OS.</translation>
+        </message>
+        <message>
+            <source>Signed by</source>
+            <translation>Ditandatangani oleh</translation>
+        </message>
+        <message>
+            <source>Issued by</source>
+            <translation>Diterbitkan oleh</translation>
+        </message>
+        <message>
+            <source>Signing time</source>
+            <translation>Waktu penandatanganan</translation>
+        </message>
+        <message>
+            <source>Checked against the certificate authorities Wild OS trusts, without going online, so a certificate withdrawn since is not caught.</source>
+            <translation>Diperiksa terhadap otoritas sertifikat yang dipercaya Wild OS, tanpa online, sehingga sertifikat yang dicabut setelahnya tidak terdeteksi.</translation>
+        </message>
+    </context>
+    <context>
+        <name>Stars</name>
+        <message>
+            <source>Rating</source>
+            <translation>Peringkat</translation>
+        </message>
+        <message>
+            <source>Multiple values</source>
+            <translation>Beberapa nilai</translation>
+        </message>
+        <message>
+            <source>%1 of 5 stars</source>
+            <translation>%1 dari 5 bintang</translation>
+        </message>
+        <message>
+            <source>Unrated</source>
+            <translation>Tanpa peringkat</translation>
+        </message>
     </context>
     <context>
         <name>StatusBar</name>
@@ -2686,6 +3517,99 @@
             <translation>
                 <numerusform>%Ln item dipilih</numerusform>
             </translation>
+        </message>
+        <message>
+            <source>Showing the first %L1 results. Add words or filters to narrow the search.</source>
+            <translation>Menampilkan %L1 hasil pertama. Tambahkan kata atau filter untuk mempersempit pencarian.</translation>
+        </message>
+    </context>
+    <context>
+        <name>TagsField</name>
+        <message>
+            <source>Add a tag</source>
+            <translation>Tambahkan tag</translation>
+        </message>
+        <message>
+            <source>Remove %1</source>
+            <translation>Hapus %1</translation>
+        </message>
+        <message>
+            <source>Tags</source>
+            <translation>Tag</translation>
+        </message>
+        <message>
+            <source>Suggested tags</source>
+            <translation>Tag yang disarankan</translation>
+        </message>
+    </context>
+    <context>
+        <name>UserDetails</name>
+        <message>
+            <source>(Multiple values)</source>
+            <translation>(Beberapa nilai)</translation>
+        </message>
+        <message>
+            <source>Title</source>
+            <translation>Judul</translation>
+        </message>
+        <message>
+            <source>Add a title</source>
+            <translation>Tambahkan judul</translation>
+        </message>
+        <message>
+            <source>Rating</source>
+            <translation>Peringkat</translation>
+        </message>
+        <message>
+            <source>Tags</source>
+            <translation>Tag</translation>
+        </message>
+        <message>
+            <source>Add a tag</source>
+            <translation>Tambahkan tag</translation>
+        </message>
+        <message>
+            <source>Comments</source>
+            <translation>Komentar</translation>
+        </message>
+        <message>
+            <source>Add comments</source>
+            <translation>Tambahkan komentar</translation>
+        </message>
+        <message>
+            <source>Authors</source>
+            <translation>Penulis</translation>
+        </message>
+        <message>
+            <source>Add an author</source>
+            <translation>Tambahkan penulis</translation>
+        </message>
+    </context>
+    <context>
+        <name>UserMeta</name>
+        <message>
+            <source>Tags, ratings and comments can only be kept on items stored on this computer.</source>
+            <translation>Tag, peringkat, dan komentar hanya dapat disimpan pada item yang disimpan di komputer ini.</translation>
+        </message>
+        <message>
+            <source>This drive can't keep tags, ratings or comments. Drives formatted as FAT32 or exFAT, and network folders, have nowhere to store them.</source>
+            <translation>Drive ini tidak dapat menyimpan tag, peringkat, atau komentar. Drive yang diformat sebagai FAT32 atau exFAT, serta folder jaringan, tidak punya tempat untuk menyimpannya.</translation>
+        </message>
+        <message>
+            <source>You can't change this item, so its tags and rating can't be changed either.</source>
+            <translation>Anda tidak dapat mengubah item ini, sehingga tag dan peringkatnya juga tidak dapat diubah.</translation>
+        </message>
+        <message>
+            <source>You can't change some of these items, so their tags and ratings can't be changed either.</source>
+            <translation>Anda tidak dapat mengubah sebagian item ini, sehingga tag dan peringkatnya juga tidak dapat diubah.</translation>
+        </message>
+        <message>
+            <source>That is too long to keep with the file. Try something shorter.</source>
+            <translation>Terlalu panjang untuk disimpan bersama berkas. Coba yang lebih pendek.</translation>
+        </message>
+        <message>
+            <source>The details couldn't be saved.</source>
+            <translation>Detail tidak dapat disimpan.</translation>
         </message>
     </context>
     <context>

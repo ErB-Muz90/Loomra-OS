@@ -37,6 +37,135 @@
         </message>
     </context>
     <context>
+        <name>CloudBadge</name>
+        <message>
+            <source>Available when online</source>
+            <translation>Disponibil când sunteți online</translation>
+        </message>
+        <message>
+            <source>Available on this device</source>
+            <translation>Disponibil pe acest dispozitiv</translation>
+        </message>
+        <message>
+            <source>Always available on this device</source>
+            <translation>Întotdeauna disponibil pe acest dispozitiv</translation>
+        </message>
+        <message>
+            <source>Sync pending</source>
+            <translation>Sincronizare în așteptare</translation>
+        </message>
+    </context>
+    <context>
+        <name>CloudDriveDialog</name>
+        <message>
+            <source>Add a cloud drive</source>
+            <translation>Adăugați o unitate în cloud</translation>
+        </message>
+        <message>
+            <source>Your files show in a folder in Home and stay online until you open them.</source>
+            <translation>Fișierele dvs. apar într-un folder din Acasă și rămân online până când le deschideți.</translation>
+        </message>
+        <message>
+            <source>Sign in and allow access in your browser, then come back here.</source>
+            <translation>Conectați-vă și permiteți accesul în browser, apoi reveniți aici.</translation>
+        </message>
+        <message>
+            <source>Connecting your drive…</source>
+            <translation>Se conectează unitatea…</translation>
+        </message>
+        <message>
+            <source>A Microsoft account, personal or from work or school</source>
+            <translation>Un cont Microsoft, personal sau de la locul de muncă ori de la școală</translation>
+        </message>
+        <message>
+            <source>A Google account</source>
+            <translation>Un cont Google</translation>
+        </message>
+        <message>
+            <source>A Dropbox account</source>
+            <translation>Un cont Dropbox</translation>
+        </message>
+        <message>
+            <source>Waiting for you to sign in…</source>
+            <translation>Se așteaptă să vă conectați…</translation>
+        </message>
+        <message>
+            <source>Opening %1…</source>
+            <translation>Se deschide %1…</translation>
+        </message>
+        <message>
+            <source>If your browser didn't open, open this page in it: %1</source>
+            <translation>Dacă browserul nu s-a deschis, deschideți în el această pagină: %1</translation>
+        </message>
+        <message>
+            <source>Cloud drives need rclone, which is not installed on this PC.</source>
+            <translation>Unitățile în cloud au nevoie de rclone, care nu este instalat pe acest PC.</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Anulare</translation>
+        </message>
+        <message>
+            <source>Sign in</source>
+            <translation>Conectare</translation>
+        </message>
+        <message>
+            <source>Open sign-in page</source>
+            <translation>Deschidere pagină de conectare</translation>
+        </message>
+    </context>
+    <context>
+        <name>CloudDrives</name>
+        <message>
+            <source>Cloud drives can't be used on this PC right now. Restart it and try again.</source>
+            <translation>Unitățile în cloud nu pot fi utilizate pe acest PC acum. Reporniți-l și încercați din nou.</translation>
+        </message>
+        <message>
+            <source>Cloud drives need rclone, which is not installed on this PC.</source>
+            <translation>Unitățile în cloud au nevoie de rclone, care nu este instalat pe acest PC.</translation>
+        </message>
+        <message>
+            <source>You weren't signed in. Try again, and finish signing in in your browser.</source>
+            <translation>Nu v-ați conectat. Încercați din nou și finalizați conectarea în browser.</translation>
+        </message>
+        <message>
+            <source>You're signed in, but the drive couldn't connect. Check that you're online, then open it from the sidebar.</source>
+            <translation>V-ați conectat, dar unitatea nu s-a putut conecta. Verificați dacă sunteți online, apoi deschideți-o din bara laterală.</translation>
+        </message>
+        <message>
+            <source>There's no free folder for this drive in your Home folder.</source>
+            <translation>Nu există niciun folder liber pentru această unitate în folderul Acasă.</translation>
+        </message>
+        <message>
+            <source>The cloud drive couldn't be added. Try again in a moment.</source>
+            <translation>Unitatea în cloud nu a putut fi adăugată. Încercați din nou peste câteva momente.</translation>
+        </message>
+        <message>
+            <source>%1 can't connect because its folder in Home isn't empty. Move what is in it somewhere else, then try again.</source>
+            <translation>%1 nu se poate conecta deoarece folderul său din Acasă nu este gol. Mutați ce conține în altă parte, apoi încercați din nou.</translation>
+        </message>
+        <message>
+            <source>%1 couldn't connect. Check that you're online and try again.</source>
+            <translation>%1 nu s-a putut conecta. Verificați dacă sunteți online și încercați din nou.</translation>
+        </message>
+        <message>
+            <source>%1 is still in use. Close any files or apps using it, then try again.</source>
+            <translation>%1 este încă în uz. Închideți toate fișierele sau aplicațiile care îl utilizează, apoi încercați din nou.</translation>
+        </message>
+        <message>
+            <source>Some files in %1 haven't finished uploading. Connect it and wait for them, then remove it.</source>
+            <translation>Unele fișiere din %1 nu s-au terminat de încărcat. Conectați unitatea și așteptați-le, apoi eliminați-o.</translation>
+        </message>
+        <message>
+            <source>%1 couldn't be removed. Try again in a moment.</source>
+            <translation>%1 nu a putut fi eliminat. Încercați din nou peste câteva momente.</translation>
+        </message>
+        <message>
+            <source>Some files are still uploading, so they stay on this PC until they're done.</source>
+            <translation>Unele fișiere încă se încarcă, așa că rămân pe acest PC până se termină.</translation>
+        </message>
+    </context>
+    <context>
         <name>CommandBar</name>
         <message>
             <source>New</source>
@@ -102,6 +231,18 @@
             <source>Rewind</source>
             <translation>Derulare înapoi</translation>
         </message>
+        <message>
+            <source>Collection</source>
+            <translation>Colecție</translation>
+        </message>
+        <message>
+            <source>Search options</source>
+            <translation>Opțiuni de căutare</translation>
+        </message>
+        <message>
+            <source>Close search</source>
+            <translation>Închidere căutare</translation>
+        </message>
     </context>
     <context>
         <name>ComputerView</name>
@@ -140,6 +281,89 @@
         <message>
             <source>Eject %1</source>
             <translation>Scoatere %1</translation>
+        </message>
+    </context>
+    <context>
+        <name>CustomizePage</name>
+        <message>
+            <source>General items</source>
+            <translation>Elemente generale</translation>
+        </message>
+        <message>
+            <source>Documents</source>
+            <translation>Documente</translation>
+        </message>
+        <message>
+            <source>Pictures</source>
+            <translation>Imagini</translation>
+        </message>
+        <message>
+            <source>Music</source>
+            <translation>Muzică</translation>
+        </message>
+        <message>
+            <source>Videos</source>
+            <translation>Videoclipuri</translation>
+        </message>
+        <message>
+            <source>What kind of folder do you want?</source>
+            <translation>Ce tip de folder doriți?</translation>
+        </message>
+        <message>
+            <source>Optimise this folder for</source>
+            <translation>Optimizați acest folder pentru</translation>
+        </message>
+        <message>
+            <source>Also apply this template to all subfolders</source>
+            <translation>Se aplică acest șablon și tuturor subfolderelor</translation>
+        </message>
+        <message>
+            <source>Opens with the view chosen for photo and video folders, large icons unless another was applied to all of them.</source>
+            <translation>Se deschide cu vizualizarea aleasă pentru folderele cu fotografii și videoclipuri, pictograme mari dacă nu s-a aplicat alta tuturor acestora.</translation>
+        </message>
+        <message>
+            <source>Opens with the view chosen for everyday folders, medium icons unless another was applied to all of them.</source>
+            <translation>Se deschide cu vizualizarea aleasă pentru folderele obișnuite, pictograme medii dacă nu s-a aplicat alta tuturor acestora.</translation>
+        </message>
+        <message>
+            <source>Folder pictures</source>
+            <translation>Imagini pentru foldere</translation>
+        </message>
+        <message>
+            <source>Choose a picture to show on this folder's icon in large icon views.</source>
+            <translation>Alegeți o imagine de afișat pe pictograma acestui folder în vizualizările cu pictograme mari.</translation>
+        </message>
+        <message>
+            <source>Choose file…</source>
+            <translation>Alegeți fișierul…</translation>
+        </message>
+        <message>
+            <source>Restore default</source>
+            <translation>Restaurare implicită</translation>
+        </message>
+        <message>
+            <source>Folder icons</source>
+            <translation>Pictograme folder</translation>
+        </message>
+        <message>
+            <source>Change the icon the folder shows in every view. Other apps that follow KDE's folder settings show it too.</source>
+            <translation>Modificați pictograma pe care o afișează folderul în fiecare vizualizare. O afișează și alte aplicații care respectă setările de foldere KDE.</translation>
+        </message>
+        <message>
+            <source>Change icon…</source>
+            <translation>Modificare pictogramă…</translation>
+        </message>
+        <message>
+            <source>Restore defaults</source>
+            <translation>Restaurare valori implicite</translation>
+        </message>
+        <message>
+            <source>Icons</source>
+            <translation>Pictograme</translation>
+        </message>
+        <message>
+            <source>Browse…</source>
+            <translation>Răsfoire…</translation>
         </message>
     </context>
     <context>
@@ -341,6 +565,14 @@
             <source>%1 could not be disconnected. Try again in a moment.</source>
             <translation>%1 nu a putut fi deconectat. Încercați din nou peste câteva momente.</translation>
         </message>
+        <message>
+            <source>Cloud</source>
+            <translation>Cloud</translation>
+        </message>
+        <message>
+            <source>Portable device</source>
+            <translation>Dispozitiv portabil</translation>
+        </message>
     </context>
     <context>
         <name>EmptyState</name>
@@ -375,6 +607,10 @@
         <message>
             <source>Continue</source>
             <translation>Continuare</translation>
+        </message>
+        <message>
+            <source>No pictures or videos here yet. Add folders with Collection &gt; Manage collection.</source>
+            <translation>Nu există încă imagini sau videoclipuri aici. Adăugați foldere din Colecție &gt; Gestionare colecție.</translation>
         </message>
     </context>
     <context>
@@ -843,6 +1079,10 @@
                 <numerusform>%n de linkuri către dosare nu au putut ajunge acolo, deoarece locul acela nu poate păstra linkuri. Au rămas unde erau.</numerusform>
             </translation>
         </message>
+        <message>
+            <source>You cannot save in this folder, so the compressed file has nowhere to go. Copy the items somewhere of yours first.</source>
+            <translation>Nu puteți salva în acest folder, așa că fișierul comprimat nu are unde să fie pus. Copiați mai întâi elementele într-un loc al dvs.</translation>
+        </message>
     </context>
     <context>
         <name>FilesView</name>
@@ -1075,14 +1315,6 @@
             <translation>Extragere aici</translation>
         </message>
         <message>
-            <source>Compress to ZIP file</source>
-            <translation>Comprimare în fișier ZIP</translation>
-        </message>
-        <message>
-            <source>Compress…</source>
-            <translation>Comprimare…</translation>
-        </message>
-        <message>
             <source>Remove personal details</source>
             <translation>Eliminare detalii personale</translation>
         </message>
@@ -1283,10 +1515,6 @@
             <translation>Ștergeți istoricul Fișiere?</translation>
         </message>
         <message>
-            <source>Home will forget the files you opened recently and the folders you open most. Start's recommended files are cleared too. Your files and favourites stay as they are.</source>
-            <translation>Pagina de pornire uită fișierele deschise recent și folderele deschise cel mai des. Se șterg și fișierele recomandate din Start. Fișierele și favoritele dvs. rămân neschimbate.</translation>
-        </message>
-        <message>
             <source>Clear</source>
             <translation>Ștergere</translation>
         </message>
@@ -1297,6 +1525,269 @@
         <message>
             <source>Move down</source>
             <translation>Mutare în jos</translation>
+        </message>
+        <message>
+            <source>Compact view</source>
+            <translation>Vizualizare compactă</translation>
+        </message>
+        <message>
+            <source>Navigation pane</source>
+            <translation>Panou de navigare</translation>
+        </message>
+        <message>
+            <source>Preview pane</source>
+            <translation>Panou de examinare</translation>
+        </message>
+        <message>
+            <source>Status bar</source>
+            <translation>Bară de stare</translation>
+        </message>
+        <message>
+            <source>Expand to open folder</source>
+            <translation>Extindere la folderul deschis</translation>
+        </message>
+        <message>
+            <source>Show all folders</source>
+            <translation>Afișare toate folderele</translation>
+        </message>
+        <message>
+            <source>Rating</source>
+            <translation>Evaluare</translation>
+        </message>
+        <message>
+            <source>Tags</source>
+            <translation>Etichete</translation>
+        </message>
+        <message>
+            <source>Add a cloud drive…</source>
+            <translation>Adăugare unitate în cloud…</translation>
+        </message>
+        <message>
+            <source>Calendar</source>
+            <translation>Calendar</translation>
+        </message>
+        <message>
+            <source>Contact</source>
+            <translation>Persoană de contact</translation>
+        </message>
+        <message>
+            <source>Document</source>
+            <translation>Document</translation>
+        </message>
+        <message>
+            <source>Email</source>
+            <translation>E-mail</translation>
+        </message>
+        <message>
+            <source>Link</source>
+            <translation>Link</translation>
+        </message>
+        <message>
+            <source>Music</source>
+            <translation>Muzică</translation>
+        </message>
+        <message>
+            <source>Picture</source>
+            <translation>Imagine</translation>
+        </message>
+        <message>
+            <source>Playlist</source>
+            <translation>Listă de redare</translation>
+        </message>
+        <message>
+            <source>Program</source>
+            <translation>Program</translation>
+        </message>
+        <message>
+            <source>Video</source>
+            <translation>Videoclip</translation>
+        </message>
+        <message>
+            <source>Today</source>
+            <translation>Astăzi</translation>
+        </message>
+        <message>
+            <source>Yesterday</source>
+            <translation>Ieri</translation>
+        </message>
+        <message>
+            <source>This week</source>
+            <translation>Săptămâna aceasta</translation>
+        </message>
+        <message>
+            <source>Last week</source>
+            <translation>Săptămâna trecută</translation>
+        </message>
+        <message>
+            <source>This month</source>
+            <translation>Luna aceasta</translation>
+        </message>
+        <message>
+            <source>Last month</source>
+            <translation>Luna trecută</translation>
+        </message>
+        <message>
+            <source>This year</source>
+            <translation>Anul acesta</translation>
+        </message>
+        <message>
+            <source>Last year</source>
+            <translation>Anul trecut</translation>
+        </message>
+        <message>
+            <source>Empty (0 KB)</source>
+            <translation>Gol (0 KB)</translation>
+        </message>
+        <message>
+            <source>Tiny (0 to 16 KB)</source>
+            <translation>Minuscul (0 până la 16 KB)</translation>
+        </message>
+        <message>
+            <source>Small (16 KB to 1 MB)</source>
+            <translation>Mic (16 KB până la 1 MB)</translation>
+        </message>
+        <message>
+            <source>Medium (1 to 128 MB)</source>
+            <translation>Mediu (1 până la 128 MB)</translation>
+        </message>
+        <message>
+            <source>Large (128 MB to 1 GB)</source>
+            <translation>Mare (128 MB până la 1 GB)</translation>
+        </message>
+        <message>
+            <source>Huge (1 to 4 GB)</source>
+            <translation>Foarte mare (1 până la 4 GB)</translation>
+        </message>
+        <message>
+            <source>Gigantic (over 4 GB)</source>
+            <translation>Gigantic (peste 4 GB)</translation>
+        </message>
+        <message>
+            <source>Folder path</source>
+            <translation>Cale folder</translation>
+        </message>
+        <message>
+            <source>Clear search history</source>
+            <translation>Ștergere istoric căutări</translation>
+        </message>
+        <message>
+            <source>Kind</source>
+            <translation>Gen</translation>
+        </message>
+        <message>
+            <source>Other properties</source>
+            <translation>Alte proprietăți</translation>
+        </message>
+        <message>
+            <source>Recent searches</source>
+            <translation>Căutări recente</translation>
+        </message>
+        <message>
+            <source>Advanced options</source>
+            <translation>Opțiuni avansate</translation>
+        </message>
+        <message>
+            <source>File contents</source>
+            <translation>Conținut fișiere</translation>
+        </message>
+        <message>
+            <source>Change indexed locations</source>
+            <translation>Modificare locații indexate</translation>
+        </message>
+        <message>
+            <source>Connect</source>
+            <translation>Conectare</translation>
+        </message>
+        <message>
+            <source>Remove</source>
+            <translation>Eliminare</translation>
+        </message>
+        <message>
+            <source>Move tab to new window</source>
+            <translation>Mutare filă în fereastră nouă</translation>
+        </message>
+        <message>
+            <source>Always keep on this device</source>
+            <translation>Se păstrează întotdeauna pe acest dispozitiv</translation>
+        </message>
+        <message>
+            <source>Free up space</source>
+            <translation>Eliberare spațiu</translation>
+        </message>
+        <message>
+            <source>ZIP File</source>
+            <translation>Fișier ZIP</translation>
+        </message>
+        <message>
+            <source>7z File</source>
+            <translation>Fișier 7z</translation>
+        </message>
+        <message>
+            <source>TAR File</source>
+            <translation>Fișier TAR</translation>
+        </message>
+        <message>
+            <source>Additional options</source>
+            <translation>Opțiuni suplimentare</translation>
+        </message>
+        <message>
+            <source>Compress to</source>
+            <translation>Comprimare în</translation>
+        </message>
+        <message>
+            <source>Manage collection</source>
+            <translation>Gestionare colecție</translation>
+        </message>
+        <message>
+            <source>Collapse</source>
+            <translation>Restrângere</translation>
+        </message>
+        <message>
+            <source>Expand</source>
+            <translation>Extindere</translation>
+        </message>
+        <message>
+            <source>All collections</source>
+            <translation>Toate colecțiile</translation>
+        </message>
+        <message>
+            <source>Pane width</source>
+            <translation>Lățime panou</translation>
+        </message>
+        <message>
+            <source>Home will forget the files you opened recently and the folders you open most. Start's recommended files and recent searches are cleared too. Your files and favourites stay as they are.</source>
+            <translation>Acasă va uita fișierele pe care le-ați deschis recent și folderele pe care le deschideți cel mai des. Fișierele recomandate din Start și căutările recente sunt șterse și ele. Fișierele și favoritele dvs. rămân așa cum sunt.</translation>
+        </message>
+        <message>
+            <source>Remove this cloud drive?</source>
+            <translation>Eliminați această unitate în cloud?</translation>
+        </message>
+        <message>
+            <source>Files will sign out of it and forget the copies kept on this PC. Everything stays in the cloud, and you can add the drive again at any time.</source>
+            <translation>Fișiere se va deconecta de la ea și va uita copiile păstrate pe acest PC. Totul rămâne în cloud și puteți adăuga din nou unitatea oricând.</translation>
+        </message>
+    </context>
+    <context>
+        <name>FolderLook</name>
+        <message>
+            <source>Pictures (%1)</source>
+            <translation>Imagini (%1)</translation>
+        </message>
+        <message>
+            <source>Choose a picture for this folder</source>
+            <translation>Alegeți o imagine pentru acest folder</translation>
+        </message>
+        <message>
+            <source>That file isn't a picture Files can show.</source>
+            <translation>Fișierul respectiv nu este o imagine pe care Fișiere o poate afișa.</translation>
+        </message>
+        <message>
+            <source>Choose an icon for this folder</source>
+            <translation>Alegeți o pictogramă pentru acest folder</translation>
+        </message>
+        <message>
+            <source>The picture couldn't be copied into the folder.</source>
+            <translation>Imaginea nu a putut fi copiată în folder.</translation>
         </message>
     </context>
     <context>
@@ -1549,6 +2040,73 @@
             <source>Recent</source>
             <translation>Recente</translation>
         </message>
+        <message>
+            <source>Tags</source>
+            <translation>Etichete</translation>
+        </message>
+        <message>
+            <source>Rating</source>
+            <translation>Evaluare</translation>
+        </message>
+        <message>
+            <source>Gallery</source>
+            <translation>Galerie</translation>
+        </message>
+        <message>
+            <source>Date taken</source>
+            <translation>Data fotografierii</translation>
+        </message>
+        <message>
+            <source>Cloud drive</source>
+            <translation>Unitate în cloud</translation>
+        </message>
+        <message>
+            <source>Portable device</source>
+            <translation>Dispozitiv portabil</translation>
+        </message>
+        <message>
+            <source>Files stay online until you open them</source>
+            <translation>Fișierele rămân online până când le deschideți</translation>
+        </message>
+        <message>
+            <source>Disconnected, open it to connect</source>
+            <translation>Deconectat, deschideți pentru a conecta</translation>
+        </message>
+        <message>
+            <source>Connected by USB</source>
+            <translation>Conectat prin USB</translation>
+        </message>
+        <message>
+            <source>Unrated</source>
+            <translation>Fără evaluare</translation>
+        </message>
+        <message>
+            <source>1 star</source>
+            <translation>1 stea</translation>
+        </message>
+        <message numerus="yes">
+            <source>%Ln stars</source>
+            <translation>
+                <numerusform>%Ln stea</numerusform>
+                <numerusform>%Ln stele</numerusform>
+                <numerusform>%Ln de stele</numerusform>
+            </translation>
+        </message>
+        <message>
+            <source>Unspecified</source>
+            <translation>Nespecificat</translation>
+        </message>
+        <message>
+            <source>Date unknown</source>
+            <translation>Dată necunoscută</translation>
+        </message>
+    </context>
+    <context>
+        <name>FolderTree</name>
+        <message>
+            <source>Desktop</source>
+            <translation>Desktop</translation>
+        </message>
     </context>
     <context>
         <name>Format</name>
@@ -1790,6 +2348,59 @@
         </message>
     </context>
     <context>
+        <name>Gallery</name>
+        <message>
+            <source>Pictures</source>
+            <translation>Imagini</translation>
+        </message>
+        <message>
+            <source>Add folder to Gallery</source>
+            <translation>Adăugare folder la Galerie</translation>
+        </message>
+    </context>
+    <context>
+        <name>GalleryCollectionDialog</name>
+        <message>
+            <source>Gallery locations</source>
+            <translation>Locații Galerie</translation>
+        </message>
+        <message>
+            <source>Gallery shows the pictures and videos in these folders and every folder inside them.</source>
+            <translation>Galerie afișează imaginile și videoclipurile din aceste foldere și din fiecare folder din interiorul lor.</translation>
+        </message>
+        <message>
+            <source>No folders yet.</source>
+            <translation>Încă nu există foldere.</translation>
+        </message>
+        <message>
+            <source>Remove</source>
+            <translation>Eliminare</translation>
+        </message>
+        <message>
+            <source>Remove %1</source>
+            <translation>Eliminare %1</translation>
+        </message>
+        <message>
+            <source>Add folder</source>
+            <translation>Adăugare folder</translation>
+        </message>
+        <message>
+            <source>Done</source>
+            <translation>Gata</translation>
+        </message>
+    </context>
+    <context>
+        <name>GalleryView</name>
+        <message>
+            <source>%1, %2</source>
+            <translation>%1, %2</translation>
+        </message>
+        <message>
+            <source>Timeline</source>
+            <translation>Cronologie</translation>
+        </message>
+    </context>
+    <context>
         <name>GroupHeader</name>
         <message>
             <source>%1, %2</source>
@@ -2025,6 +2636,17 @@
         </message>
     </context>
     <context>
+        <name>Permissions</name>
+        <message>
+            <source>Everyone else</source>
+            <translation>Toți ceilalți</translation>
+        </message>
+        <message>
+            <source>The permissions couldn't be changed. You may need an administrator's permission.</source>
+            <translation>Permisiunile nu au putut fi modificate. Este posibil să aveți nevoie de permisiunea unui administrator.</translation>
+        </message>
+    </context>
+    <context>
         <name>PlacesModel</name>
         <message>
             <source>Home</source>
@@ -2065,6 +2687,56 @@
         <message>
             <source>Phone</source>
             <translation>Telefon</translation>
+        </message>
+        <message>
+            <source>Gallery</source>
+            <translation>Galerie</translation>
+        </message>
+    </context>
+    <context>
+        <name>PreviewArea</name>
+        <message>
+            <source>Loading preview…</source>
+            <translation>Se încarcă examinarea…</translation>
+        </message>
+        <message>
+            <source>Pause</source>
+            <translation>Pauză</translation>
+        </message>
+        <message>
+            <source>Play</source>
+            <translation>Redare</translation>
+        </message>
+        <message>
+            <source>Position</source>
+            <translation>Poziție</translation>
+        </message>
+        <message>
+            <source>This cannot be played here.</source>
+            <translation>Acest element nu poate fi redat aici.</translation>
+        </message>
+        <message>
+            <source>Showing the first 200 KB. Open the file to read the rest.</source>
+            <translation>Se afișează primii 200 KB. Deschideți fișierul pentru a citi restul.</translation>
+        </message>
+        <message>
+            <source>No preview available.</source>
+            <translation>Nicio examinare disponibilă.</translation>
+        </message>
+        <message>
+            <source>Modified %1</source>
+            <translation>Modificat %1</translation>
+        </message>
+    </context>
+    <context>
+        <name>PreviewPane</name>
+        <message>
+            <source>Select a single file to preview.</source>
+            <translation>Selectați un singur fișier pentru examinare.</translation>
+        </message>
+        <message>
+            <source>Select a file to preview.</source>
+            <translation>Selectați un fișier pentru examinare.</translation>
         </message>
     </context>
     <context>
@@ -2212,18 +2884,6 @@
             <translation>Modificați cine poate</translation>
         </message>
         <message>
-            <source>On this computer</source>
-            <translation>Pe acest computer</translation>
-        </message>
-        <message>
-            <source>Other people who use this computer can open it</source>
-            <translation>Alte persoane care folosesc acest computer îl pot deschide</translation>
-        </message>
-        <message>
-            <source>Only %1, who owns it, can change this.</source>
-            <translation>Doar %1, proprietarul, poate modifica acest lucru.</translation>
-        </message>
-        <message>
             <source>On your network</source>
             <translation>În rețeaua dvs.</translation>
         </message>
@@ -2279,6 +2939,18 @@
             <source>OK</source>
             <translation>OK</translation>
         </message>
+        <message>
+            <source>Digital Signatures</source>
+            <translation>Semnături digitale</translation>
+        </message>
+        <message>
+            <source>Security</source>
+            <translation>Securitate</translation>
+        </message>
+        <message>
+            <source>Customise</source>
+            <translation>Particularizare</translation>
+        </message>
     </context>
     <context>
         <name>QuickAccess</name>
@@ -2308,30 +2980,6 @@
         <message>
             <source>Open with…</source>
             <translation>Deschidere cu…</translation>
-        </message>
-        <message>
-            <source>Pause</source>
-            <translation>Pauză</translation>
-        </message>
-        <message>
-            <source>Play</source>
-            <translation>Redare</translation>
-        </message>
-        <message>
-            <source>Position</source>
-            <translation>Poziție</translation>
-        </message>
-        <message>
-            <source>This cannot be played here.</source>
-            <translation>Nu poate fi redat aici.</translation>
-        </message>
-        <message>
-            <source>Showing the first 200 KB. Open the file to read the rest.</source>
-            <translation>Se afișează primii 200 KB. Deschideți fișierul pentru a citi restul.</translation>
-        </message>
-        <message>
-            <source>Modified %1</source>
-            <translation>Modificat %1</translation>
         </message>
     </context>
     <context>
@@ -2611,6 +3259,117 @@
         </message>
     </context>
     <context>
+        <name>SecurityPage</name>
+        <message>
+            <source>Full control</source>
+            <translation>Control total</translation>
+        </message>
+        <message>
+            <source>Modify</source>
+            <translation>Modificare</translation>
+        </message>
+        <message>
+            <source>Read &amp; execute</source>
+            <translation>Citire și executare</translation>
+        </message>
+        <message>
+            <source>Read</source>
+            <translation>Citire</translation>
+        </message>
+        <message>
+            <source>Write</source>
+            <translation>Scriere</translation>
+        </message>
+        <message>
+            <source>This drive doesn't keep Linux permissions, so everyone who can open the drive can open and change what is on it. Drives formatted as FAT32, exFAT or NTFS, and network folders, work this way.</source>
+            <translation>Această unitate nu păstrează permisiunile Linux, așa că oricine poate deschide unitatea poate deschide și modifica ce se află pe ea. Unitățile formatate ca FAT32, exFAT sau NTFS și folderele din rețea funcționează astfel.</translation>
+        </message>
+        <message>
+            <source>Permissions can only be shown for items stored on this computer.</source>
+            <translation>Permisiunile pot fi afișate doar pentru elementele stocate pe acest computer.</translation>
+        </message>
+        <message>
+            <source>Object name</source>
+            <translation>Nume obiect</translation>
+        </message>
+        <message>
+            <source>Owner</source>
+            <translation>Proprietar</translation>
+        </message>
+        <message>
+            <source>Change</source>
+            <translation>Modificare</translation>
+        </message>
+        <message>
+            <source>No one else has an account on this computer</source>
+            <translation>Nimeni altcineva nu are cont pe acest computer</translation>
+        </message>
+        <message>
+            <source>Group or user names</source>
+            <translation>Nume de grupuri sau de utilizatori</translation>
+        </message>
+        <message>
+            <source>%1, owner</source>
+            <translation>%1, proprietar</translation>
+        </message>
+        <message>
+            <source>%1, the item's group</source>
+            <translation>%1, grupul elementului</translation>
+        </message>
+        <message>
+            <source>Add…</source>
+            <translation>Adăugare…</translation>
+        </message>
+        <message>
+            <source>Everyone on this computer is already listed</source>
+            <translation>Toți utilizatorii acestui computer sunt deja în listă</translation>
+        </message>
+        <message>
+            <source>Remove</source>
+            <translation>Eliminare</translation>
+        </message>
+        <message>
+            <source>Permissions for %1</source>
+            <translation>Permisiuni pentru %1</translation>
+        </message>
+        <message>
+            <source>everyone else</source>
+            <translation>toți ceilalți</translation>
+        </message>
+        <message>
+            <source>Allow</source>
+            <translation>Permitere</translation>
+        </message>
+        <message>
+            <source>Allow %1</source>
+            <translation>Permitere %1</translation>
+        </message>
+        <message>
+            <source>Administrators can always open and change it.</source>
+            <translation>Administratorii îl pot deschide și modifica întotdeauna.</translation>
+        </message>
+        <message>
+            <source>Only %1, who owns it, can change the permissions of the people and groups added to it.</source>
+            <translation>Doar %1, proprietarul, poate modifica permisiunile persoanelor și grupurilor adăugate.</translation>
+        </message>
+        <message>
+            <source>To change permissions, select Edit.</source>
+            <translation>Pentru a modifica permisiunile, selectați Editare.</translation>
+        </message>
+        <message>
+            <source>Edit…</source>
+            <translation>Editare…</translation>
+        </message>
+        <message>
+            <source>Your changes are kept when you select OK, after an administrator's password.</source>
+            <translation>Modificările se păstrează când selectați OK, după parola unui administrator.</translation>
+        </message>
+        <message>
+            <source>Your changes are kept when you select OK.</source>
+            <translation>Modificările se păstrează când selectați OK.</translation>
+        </message>
+    </context>
+    <context>
         <name>Sharer</name>
         <message>
             <source>That way of sharing is not available any more. Pick another from the Share menu.</source>
@@ -2674,6 +3433,80 @@
             <source>Sidebar width</source>
             <translation>Lățimea barei laterale</translation>
         </message>
+        <message>
+            <source>Expanded</source>
+            <translation>Extins</translation>
+        </message>
+        <message>
+            <source>Collapsed</source>
+            <translation>Restrâns</translation>
+        </message>
+    </context>
+    <context>
+        <name>SignaturesPage</name>
+        <message>
+            <source>Signature list</source>
+            <translation>Listă semnături</translation>
+        </message>
+        <message>
+            <source>Name of signer</source>
+            <translation>Numele semnatarului</translation>
+        </message>
+        <message>
+            <source>Digest algorithm</source>
+            <translation>Algoritm rezumat</translation>
+        </message>
+        <message>
+            <source>Timestamp</source>
+            <translation>Marcaj de timp</translation>
+        </message>
+        <message>
+            <source>Not available</source>
+            <translation>Indisponibil</translation>
+        </message>
+        <message>
+            <source>This digital signature is OK.</source>
+            <translation>Această semnătură digitală este în regulă.</translation>
+        </message>
+        <message>
+            <source>This digital signature is not valid. The file may have been changed since it was signed, or the signer isn't one Wild OS trusts.</source>
+            <translation>Această semnătură digitală nu este validă. Este posibil ca fișierul să fi fost modificat după semnare sau ca Wild OS să nu aibă încredere în semnatar.</translation>
+        </message>
+        <message>
+            <source>Signed by</source>
+            <translation>Semnat de</translation>
+        </message>
+        <message>
+            <source>Issued by</source>
+            <translation>Emis de</translation>
+        </message>
+        <message>
+            <source>Signing time</source>
+            <translation>Ora semnării</translation>
+        </message>
+        <message>
+            <source>Checked against the certificate authorities Wild OS trusts, without going online, so a certificate withdrawn since is not caught.</source>
+            <translation>Verificată față de autoritățile de certificare în care Wild OS are încredere, fără conectare online, deci un certificat retras între timp nu este detectat.</translation>
+        </message>
+    </context>
+    <context>
+        <name>Stars</name>
+        <message>
+            <source>Rating</source>
+            <translation>Evaluare</translation>
+        </message>
+        <message>
+            <source>Multiple values</source>
+            <translation>Valori multiple</translation>
+        </message>
+        <message>
+            <source>%1 of 5 stars</source>
+            <translation>%1 din 5 stele</translation>
+        </message>
+        <message>
+            <source>Unrated</source>
+            <translation>Fără evaluare</translation>
+        </message>
     </context>
     <context>
         <name>StatusBar</name>
@@ -2712,6 +3545,99 @@
                 <numerusform>%Ln elemente selectate</numerusform>
                 <numerusform>%Ln de elemente selectate</numerusform>
             </translation>
+        </message>
+        <message>
+            <source>Showing the first %L1 results. Add words or filters to narrow the search.</source>
+            <translation>Se afișează primele %L1 rezultate. Adăugați cuvinte sau filtre pentru a restrânge căutarea.</translation>
+        </message>
+    </context>
+    <context>
+        <name>TagsField</name>
+        <message>
+            <source>Add a tag</source>
+            <translation>Adăugați o etichetă</translation>
+        </message>
+        <message>
+            <source>Remove %1</source>
+            <translation>Eliminare %1</translation>
+        </message>
+        <message>
+            <source>Tags</source>
+            <translation>Etichete</translation>
+        </message>
+        <message>
+            <source>Suggested tags</source>
+            <translation>Etichete sugerate</translation>
+        </message>
+    </context>
+    <context>
+        <name>UserDetails</name>
+        <message>
+            <source>(Multiple values)</source>
+            <translation>(Valori multiple)</translation>
+        </message>
+        <message>
+            <source>Title</source>
+            <translation>Titlu</translation>
+        </message>
+        <message>
+            <source>Add a title</source>
+            <translation>Adăugați un titlu</translation>
+        </message>
+        <message>
+            <source>Rating</source>
+            <translation>Evaluare</translation>
+        </message>
+        <message>
+            <source>Tags</source>
+            <translation>Etichete</translation>
+        </message>
+        <message>
+            <source>Add a tag</source>
+            <translation>Adăugați o etichetă</translation>
+        </message>
+        <message>
+            <source>Comments</source>
+            <translation>Comentarii</translation>
+        </message>
+        <message>
+            <source>Add comments</source>
+            <translation>Adăugați comentarii</translation>
+        </message>
+        <message>
+            <source>Authors</source>
+            <translation>Autori</translation>
+        </message>
+        <message>
+            <source>Add an author</source>
+            <translation>Adăugați un autor</translation>
+        </message>
+    </context>
+    <context>
+        <name>UserMeta</name>
+        <message>
+            <source>Tags, ratings and comments can only be kept on items stored on this computer.</source>
+            <translation>Etichetele, evaluările și comentariile pot fi păstrate doar pentru elementele stocate pe acest computer.</translation>
+        </message>
+        <message>
+            <source>This drive can't keep tags, ratings or comments. Drives formatted as FAT32 or exFAT, and network folders, have nowhere to store them.</source>
+            <translation>Această unitate nu poate păstra etichete, evaluări sau comentarii. Unitățile formatate ca FAT32 sau exFAT și folderele din rețea nu au unde să le stocheze.</translation>
+        </message>
+        <message>
+            <source>You can't change this item, so its tags and rating can't be changed either.</source>
+            <translation>Nu puteți modifica acest element, așa că nici etichetele și evaluarea lui nu pot fi modificate.</translation>
+        </message>
+        <message>
+            <source>You can't change some of these items, so their tags and ratings can't be changed either.</source>
+            <translation>Nu puteți modifica unele dintre aceste elemente, așa că nici etichetele și evaluările lor nu pot fi modificate.</translation>
+        </message>
+        <message>
+            <source>That is too long to keep with the file. Try something shorter.</source>
+            <translation>Este prea lung pentru a fi păstrat cu fișierul. Încercați ceva mai scurt.</translation>
+        </message>
+        <message>
+            <source>The details couldn't be saved.</source>
+            <translation>Detaliile nu au putut fi salvate.</translation>
         </message>
     </context>
     <context>

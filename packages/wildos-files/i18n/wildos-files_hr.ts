@@ -37,6 +37,135 @@
         </message>
     </context>
     <context>
+        <name>CloudBadge</name>
+        <message>
+            <source>Available when online</source>
+            <translation>Dostupno kada ste na mreži</translation>
+        </message>
+        <message>
+            <source>Available on this device</source>
+            <translation>Dostupno na ovom uređaju</translation>
+        </message>
+        <message>
+            <source>Always available on this device</source>
+            <translation>Uvijek dostupno na ovom uređaju</translation>
+        </message>
+        <message>
+            <source>Sync pending</source>
+            <translation>Sinkronizacija na čekanju</translation>
+        </message>
+    </context>
+    <context>
+        <name>CloudDriveDialog</name>
+        <message>
+            <source>Add a cloud drive</source>
+            <translation>Dodaj pogon u oblaku</translation>
+        </message>
+        <message>
+            <source>Your files show in a folder in Home and stay online until you open them.</source>
+            <translation>Vaše se datoteke prikazuju u mapi u osobnoj mapi i ostaju na mreži dok ih ne otvorite.</translation>
+        </message>
+        <message>
+            <source>Sign in and allow access in your browser, then come back here.</source>
+            <translation>Prijavite se i dopustite pristup u pregledniku, a zatim se vratite ovamo.</translation>
+        </message>
+        <message>
+            <source>Connecting your drive…</source>
+            <translation>Povezivanje pogona…</translation>
+        </message>
+        <message>
+            <source>A Microsoft account, personal or from work or school</source>
+            <translation>Microsoftov račun, osobni ili poslovni odnosno školski</translation>
+        </message>
+        <message>
+            <source>A Google account</source>
+            <translation>Google račun</translation>
+        </message>
+        <message>
+            <source>A Dropbox account</source>
+            <translation>Dropbox račun</translation>
+        </message>
+        <message>
+            <source>Waiting for you to sign in…</source>
+            <translation>Čekanje na vašu prijavu…</translation>
+        </message>
+        <message>
+            <source>Opening %1…</source>
+            <translation>Otvaranje: %1…</translation>
+        </message>
+        <message>
+            <source>If your browser didn't open, open this page in it: %1</source>
+            <translation>Ako se preglednik nije otvorio, otvorite u njemu ovu stranicu: %1</translation>
+        </message>
+        <message>
+            <source>Cloud drives need rclone, which is not installed on this PC.</source>
+            <translation>Pogoni u oblaku trebaju rclone, koji nije instaliran na ovom računalu.</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Odustani</translation>
+        </message>
+        <message>
+            <source>Sign in</source>
+            <translation>Prijava</translation>
+        </message>
+        <message>
+            <source>Open sign-in page</source>
+            <translation>Otvori stranicu za prijavu</translation>
+        </message>
+    </context>
+    <context>
+        <name>CloudDrives</name>
+        <message>
+            <source>Cloud drives can't be used on this PC right now. Restart it and try again.</source>
+            <translation>Pogoni u oblaku trenutačno se ne mogu koristiti na ovom računalu. Ponovno ga pokrenite i pokušajte opet.</translation>
+        </message>
+        <message>
+            <source>Cloud drives need rclone, which is not installed on this PC.</source>
+            <translation>Pogoni u oblaku trebaju rclone, koji nije instaliran na ovom računalu.</translation>
+        </message>
+        <message>
+            <source>You weren't signed in. Try again, and finish signing in in your browser.</source>
+            <translation>Niste se prijavili. Pokušajte ponovno i dovršite prijavu u pregledniku.</translation>
+        </message>
+        <message>
+            <source>You're signed in, but the drive couldn't connect. Check that you're online, then open it from the sidebar.</source>
+            <translation>Prijavljeni ste, ali pogon se nije uspio povezati. Provjerite jeste li na mreži, a zatim ga otvorite s bočne trake.</translation>
+        </message>
+        <message>
+            <source>There's no free folder for this drive in your Home folder.</source>
+            <translation>U vašoj osobnoj mapi nema slobodne mape za ovaj pogon.</translation>
+        </message>
+        <message>
+            <source>The cloud drive couldn't be added. Try again in a moment.</source>
+            <translation>Pogon u oblaku nije moguće dodati. Pokušajte ponovno za trenutak.</translation>
+        </message>
+        <message>
+            <source>%1 can't connect because its folder in Home isn't empty. Move what is in it somewhere else, then try again.</source>
+            <translation>%1 se ne može povezati jer njegova mapa u osobnoj mapi nije prazna. Premjestite njezin sadržaj negdje drugdje i pokušajte ponovno.</translation>
+        </message>
+        <message>
+            <source>%1 couldn't connect. Check that you're online and try again.</source>
+            <translation>%1 se nije uspio povezati. Provjerite jeste li na mreži i pokušajte ponovno.</translation>
+        </message>
+        <message>
+            <source>%1 is still in use. Close any files or apps using it, then try again.</source>
+            <translation>%1 se još koristi. Zatvorite datoteke i aplikacije koje ga koriste pa pokušajte ponovno.</translation>
+        </message>
+        <message>
+            <source>Some files in %1 haven't finished uploading. Connect it and wait for them, then remove it.</source>
+            <translation>Neke datoteke na %1 još se nisu prenijele. Povežite pogon, pričekajte ih, a zatim ga uklonite.</translation>
+        </message>
+        <message>
+            <source>%1 couldn't be removed. Try again in a moment.</source>
+            <translation>%1 nije moguće ukloniti. Pokušajte ponovno za trenutak.</translation>
+        </message>
+        <message>
+            <source>Some files are still uploading, so they stay on this PC until they're done.</source>
+            <translation>Neke se datoteke još prenose pa ostaju na ovom računalu dok prijenos ne završi.</translation>
+        </message>
+    </context>
+    <context>
         <name>CommandBar</name>
         <message>
             <source>New</source>
@@ -102,6 +231,18 @@
             <source>Rewind</source>
             <translation>Premotavanje</translation>
         </message>
+        <message>
+            <source>Collection</source>
+            <translation>Zbirka</translation>
+        </message>
+        <message>
+            <source>Search options</source>
+            <translation>Mogućnosti pretraživanja</translation>
+        </message>
+        <message>
+            <source>Close search</source>
+            <translation>Zatvori pretraživanje</translation>
+        </message>
     </context>
     <context>
         <name>ComputerView</name>
@@ -140,6 +281,89 @@
         <message>
             <source>Eject %1</source>
             <translation>Izbaci %1</translation>
+        </message>
+    </context>
+    <context>
+        <name>CustomizePage</name>
+        <message>
+            <source>General items</source>
+            <translation>Opće stavke</translation>
+        </message>
+        <message>
+            <source>Documents</source>
+            <translation>Dokumenti</translation>
+        </message>
+        <message>
+            <source>Pictures</source>
+            <translation>Slike</translation>
+        </message>
+        <message>
+            <source>Music</source>
+            <translation>Glazba</translation>
+        </message>
+        <message>
+            <source>Videos</source>
+            <translation>Videozapisi</translation>
+        </message>
+        <message>
+            <source>What kind of folder do you want?</source>
+            <translation>Kakvu mapu želite?</translation>
+        </message>
+        <message>
+            <source>Optimise this folder for</source>
+            <translation>Optimiziraj ovu mapu za</translation>
+        </message>
+        <message>
+            <source>Also apply this template to all subfolders</source>
+            <translation>Primijeni ovaj predložak i na sve podmape</translation>
+        </message>
+        <message>
+            <source>Opens with the view chosen for photo and video folders, large icons unless another was applied to all of them.</source>
+            <translation>Otvara se u prikazu odabranom za mape s fotografijama i videozapisima, odnosno s velikim ikonama, osim ako ste na sve takve mape primijenili drugi.</translation>
+        </message>
+        <message>
+            <source>Opens with the view chosen for everyday folders, medium icons unless another was applied to all of them.</source>
+            <translation>Otvara se u prikazu odabranom za obične mape, odnosno sa srednjim ikonama, osim ako ste na sve takve mape primijenili drugi.</translation>
+        </message>
+        <message>
+            <source>Folder pictures</source>
+            <translation>Slike mapa</translation>
+        </message>
+        <message>
+            <source>Choose a picture to show on this folder's icon in large icon views.</source>
+            <translation>Odaberite sliku koja će se prikazivati na ikoni ove mape u prikazima s velikim ikonama.</translation>
+        </message>
+        <message>
+            <source>Choose file…</source>
+            <translation>Odaberi datoteku…</translation>
+        </message>
+        <message>
+            <source>Restore default</source>
+            <translation>Vrati zadano</translation>
+        </message>
+        <message>
+            <source>Folder icons</source>
+            <translation>Ikone mapa</translation>
+        </message>
+        <message>
+            <source>Change the icon the folder shows in every view. Other apps that follow KDE's folder settings show it too.</source>
+            <translation>Promijenite ikonu koju mapa prikazuje u svim prikazima. Prikazuju je i druge aplikacije koje prate KDE postavke mapa.</translation>
+        </message>
+        <message>
+            <source>Change icon…</source>
+            <translation>Promijeni ikonu…</translation>
+        </message>
+        <message>
+            <source>Restore defaults</source>
+            <translation>Vrati zadane postavke</translation>
+        </message>
+        <message>
+            <source>Icons</source>
+            <translation>Ikone</translation>
+        </message>
+        <message>
+            <source>Browse…</source>
+            <translation>Pregledaj…</translation>
         </message>
     </context>
     <context>
@@ -341,6 +565,14 @@
             <source>%1 could not be disconnected. Try again in a moment.</source>
             <translation>Odspajanje %1 nije uspjelo. Pokušajte ponovno za trenutak.</translation>
         </message>
+        <message>
+            <source>Cloud</source>
+            <translation>Oblak</translation>
+        </message>
+        <message>
+            <source>Portable device</source>
+            <translation>Prijenosni uređaj</translation>
+        </message>
     </context>
     <context>
         <name>EmptyState</name>
@@ -375,6 +607,10 @@
         <message>
             <source>Continue</source>
             <translation>Nastavi</translation>
+        </message>
+        <message>
+            <source>No pictures or videos here yet. Add folders with Collection &gt; Manage collection.</source>
+            <translation>Ovdje još nema slika ni videozapisa. Dodajte mape putem Zbirka &gt; Upravljanje zbirkom.</translation>
         </message>
     </context>
     <context>
@@ -843,6 +1079,10 @@
                 <numerusform>%n poveznica na mape nije moglo tamo jer to mjesto ne može sadržavati poveznice. I dalje su gdje su bile.</numerusform>
             </translation>
         </message>
+        <message>
+            <source>You cannot save in this folder, so the compressed file has nowhere to go. Copy the items somewhere of yours first.</source>
+            <translation>U ovu mapu ne možete spremati pa komprimirana datoteka nema kamo. Najprije kopirajte stavke u neku od svojih mapa.</translation>
+        </message>
     </context>
     <context>
         <name>FilesView</name>
@@ -1075,14 +1315,6 @@
             <translation>Izdvoji ovdje</translation>
         </message>
         <message>
-            <source>Compress to ZIP file</source>
-            <translation>Komprimiraj u ZIP datoteku</translation>
-        </message>
-        <message>
-            <source>Compress…</source>
-            <translation>Komprimiraj…</translation>
-        </message>
-        <message>
             <source>Remove personal details</source>
             <translation>Ukloni osobne podatke</translation>
         </message>
@@ -1283,10 +1515,6 @@
             <translation>Očistiti povijest Datoteka?</translation>
         </message>
         <message>
-            <source>Home will forget the files you opened recently and the folders you open most. Start's recommended files are cleared too. Your files and favourites stay as they are.</source>
-            <translation>Početna će zaboraviti datoteke koje ste nedavno otvorili i mape koje najčešće otvarate. Očistit će se i preporučene datoteke u Startu. Vaše datoteke i favoriti ostaju kakvi jesu.</translation>
-        </message>
-        <message>
             <source>Clear</source>
             <translation>Očisti</translation>
         </message>
@@ -1297,6 +1525,269 @@
         <message>
             <source>Move down</source>
             <translation>Pomakni dolje</translation>
+        </message>
+        <message>
+            <source>Compact view</source>
+            <translation>Kompaktni prikaz</translation>
+        </message>
+        <message>
+            <source>Navigation pane</source>
+            <translation>Navigacijsko okno</translation>
+        </message>
+        <message>
+            <source>Preview pane</source>
+            <translation>Okno pretpregleda</translation>
+        </message>
+        <message>
+            <source>Status bar</source>
+            <translation>Traka stanja</translation>
+        </message>
+        <message>
+            <source>Expand to open folder</source>
+            <translation>Proširi do otvorene mape</translation>
+        </message>
+        <message>
+            <source>Show all folders</source>
+            <translation>Prikaži sve mape</translation>
+        </message>
+        <message>
+            <source>Rating</source>
+            <translation>Ocjena</translation>
+        </message>
+        <message>
+            <source>Tags</source>
+            <translation>Oznake</translation>
+        </message>
+        <message>
+            <source>Add a cloud drive…</source>
+            <translation>Dodaj pogon u oblaku…</translation>
+        </message>
+        <message>
+            <source>Calendar</source>
+            <translation>Kalendar</translation>
+        </message>
+        <message>
+            <source>Contact</source>
+            <translation>Kontakt</translation>
+        </message>
+        <message>
+            <source>Document</source>
+            <translation>Dokument</translation>
+        </message>
+        <message>
+            <source>Email</source>
+            <translation>E-pošta</translation>
+        </message>
+        <message>
+            <source>Link</source>
+            <translation>Veza</translation>
+        </message>
+        <message>
+            <source>Music</source>
+            <translation>Glazba</translation>
+        </message>
+        <message>
+            <source>Picture</source>
+            <translation>Slika</translation>
+        </message>
+        <message>
+            <source>Playlist</source>
+            <translation>Popis za reprodukciju</translation>
+        </message>
+        <message>
+            <source>Program</source>
+            <translation>Program</translation>
+        </message>
+        <message>
+            <source>Video</source>
+            <translation>Videozapis</translation>
+        </message>
+        <message>
+            <source>Today</source>
+            <translation>Danas</translation>
+        </message>
+        <message>
+            <source>Yesterday</source>
+            <translation>Jučer</translation>
+        </message>
+        <message>
+            <source>This week</source>
+            <translation>Ovaj tjedan</translation>
+        </message>
+        <message>
+            <source>Last week</source>
+            <translation>Prošli tjedan</translation>
+        </message>
+        <message>
+            <source>This month</source>
+            <translation>Ovaj mjesec</translation>
+        </message>
+        <message>
+            <source>Last month</source>
+            <translation>Prošli mjesec</translation>
+        </message>
+        <message>
+            <source>This year</source>
+            <translation>Ova godina</translation>
+        </message>
+        <message>
+            <source>Last year</source>
+            <translation>Prošla godina</translation>
+        </message>
+        <message>
+            <source>Empty (0 KB)</source>
+            <translation>Prazno (0 KB)</translation>
+        </message>
+        <message>
+            <source>Tiny (0 to 16 KB)</source>
+            <translation>Sićušno (od 0 do 16 KB)</translation>
+        </message>
+        <message>
+            <source>Small (16 KB to 1 MB)</source>
+            <translation>Malo (od 16 KB do 1 MB)</translation>
+        </message>
+        <message>
+            <source>Medium (1 to 128 MB)</source>
+            <translation>Srednje (od 1 do 128 MB)</translation>
+        </message>
+        <message>
+            <source>Large (128 MB to 1 GB)</source>
+            <translation>Veliko (od 128 MB do 1 GB)</translation>
+        </message>
+        <message>
+            <source>Huge (1 to 4 GB)</source>
+            <translation>Ogromno (od 1 do 4 GB)</translation>
+        </message>
+        <message>
+            <source>Gigantic (over 4 GB)</source>
+            <translation>Golemo (više od 4 GB)</translation>
+        </message>
+        <message>
+            <source>Folder path</source>
+            <translation>Put do mape</translation>
+        </message>
+        <message>
+            <source>Clear search history</source>
+            <translation>Očisti povijest pretraživanja</translation>
+        </message>
+        <message>
+            <source>Kind</source>
+            <translation>Vrsta</translation>
+        </message>
+        <message>
+            <source>Other properties</source>
+            <translation>Ostala svojstva</translation>
+        </message>
+        <message>
+            <source>Recent searches</source>
+            <translation>Nedavna pretraživanja</translation>
+        </message>
+        <message>
+            <source>Advanced options</source>
+            <translation>Napredne mogućnosti</translation>
+        </message>
+        <message>
+            <source>File contents</source>
+            <translation>Sadržaj datoteka</translation>
+        </message>
+        <message>
+            <source>Change indexed locations</source>
+            <translation>Promijeni indeksirana mjesta</translation>
+        </message>
+        <message>
+            <source>Connect</source>
+            <translation>Poveži</translation>
+        </message>
+        <message>
+            <source>Remove</source>
+            <translation>Ukloni</translation>
+        </message>
+        <message>
+            <source>Move tab to new window</source>
+            <translation>Premjesti karticu u novi prozor</translation>
+        </message>
+        <message>
+            <source>Always keep on this device</source>
+            <translation>Uvijek zadrži na ovom uređaju</translation>
+        </message>
+        <message>
+            <source>Free up space</source>
+            <translation>Oslobodi prostor</translation>
+        </message>
+        <message>
+            <source>ZIP File</source>
+            <translation>ZIP datoteka</translation>
+        </message>
+        <message>
+            <source>7z File</source>
+            <translation>7z datoteka</translation>
+        </message>
+        <message>
+            <source>TAR File</source>
+            <translation>TAR datoteka</translation>
+        </message>
+        <message>
+            <source>Additional options</source>
+            <translation>Dodatne mogućnosti</translation>
+        </message>
+        <message>
+            <source>Compress to</source>
+            <translation>Komprimiraj u</translation>
+        </message>
+        <message>
+            <source>Manage collection</source>
+            <translation>Upravljanje zbirkom</translation>
+        </message>
+        <message>
+            <source>Collapse</source>
+            <translation>Sažmi</translation>
+        </message>
+        <message>
+            <source>Expand</source>
+            <translation>Proširi</translation>
+        </message>
+        <message>
+            <source>All collections</source>
+            <translation>Sve zbirke</translation>
+        </message>
+        <message>
+            <source>Pane width</source>
+            <translation>Širina okna</translation>
+        </message>
+        <message>
+            <source>Home will forget the files you opened recently and the folders you open most. Start's recommended files and recent searches are cleared too. Your files and favourites stay as they are.</source>
+            <translation>Početna će zaboraviti nedavno otvorene datoteke i najčešće otvarane mape. Očistit će se i preporučene datoteke u izborniku Start te nedavna pretraživanja. Vaše datoteke i favoriti ostaju kakvi jesu.</translation>
+        </message>
+        <message>
+            <source>Remove this cloud drive?</source>
+            <translation>Ukloniti ovaj pogon u oblaku?</translation>
+        </message>
+        <message>
+            <source>Files will sign out of it and forget the copies kept on this PC. Everything stays in the cloud, and you can add the drive again at any time.</source>
+            <translation>Datoteke će se odjaviti s njega i zaboraviti kopije spremljene na ovom računalu. Sve ostaje u oblaku, a pogon možete ponovno dodati u bilo kojem trenutku.</translation>
+        </message>
+    </context>
+    <context>
+        <name>FolderLook</name>
+        <message>
+            <source>Pictures (%1)</source>
+            <translation>Slike (%1)</translation>
+        </message>
+        <message>
+            <source>Choose a picture for this folder</source>
+            <translation>Odaberite sliku za ovu mapu</translation>
+        </message>
+        <message>
+            <source>That file isn't a picture Files can show.</source>
+            <translation>Ta datoteka nije slika koju Datoteke mogu prikazati.</translation>
+        </message>
+        <message>
+            <source>Choose an icon for this folder</source>
+            <translation>Odaberite ikonu za ovu mapu</translation>
+        </message>
+        <message>
+            <source>The picture couldn't be copied into the folder.</source>
+            <translation>Sliku nije moguće kopirati u mapu.</translation>
         </message>
     </context>
     <context>
@@ -1549,6 +2040,73 @@
             <source>Recent</source>
             <translation>Nedavno</translation>
         </message>
+        <message>
+            <source>Tags</source>
+            <translation>Oznake</translation>
+        </message>
+        <message>
+            <source>Rating</source>
+            <translation>Ocjena</translation>
+        </message>
+        <message>
+            <source>Gallery</source>
+            <translation>Galerija</translation>
+        </message>
+        <message>
+            <source>Date taken</source>
+            <translation>Datum snimanja</translation>
+        </message>
+        <message>
+            <source>Cloud drive</source>
+            <translation>Pogon u oblaku</translation>
+        </message>
+        <message>
+            <source>Portable device</source>
+            <translation>Prijenosni uređaj</translation>
+        </message>
+        <message>
+            <source>Files stay online until you open them</source>
+            <translation>Datoteke ostaju na mreži dok ih ne otvorite</translation>
+        </message>
+        <message>
+            <source>Disconnected, open it to connect</source>
+            <translation>Nije povezano, otvorite ga za povezivanje</translation>
+        </message>
+        <message>
+            <source>Connected by USB</source>
+            <translation>Povezano putem USB-a</translation>
+        </message>
+        <message>
+            <source>Unrated</source>
+            <translation>Bez ocjene</translation>
+        </message>
+        <message>
+            <source>1 star</source>
+            <translation>1 zvjezdica</translation>
+        </message>
+        <message numerus="yes">
+            <source>%Ln stars</source>
+            <translation>
+                <numerusform>%Ln zvjezdica</numerusform>
+                <numerusform>%Ln zvjezdice</numerusform>
+                <numerusform>%Ln zvjezdica</numerusform>
+            </translation>
+        </message>
+        <message>
+            <source>Unspecified</source>
+            <translation>Nije navedeno</translation>
+        </message>
+        <message>
+            <source>Date unknown</source>
+            <translation>Datum nepoznat</translation>
+        </message>
+    </context>
+    <context>
+        <name>FolderTree</name>
+        <message>
+            <source>Desktop</source>
+            <translation>Radna površina</translation>
+        </message>
     </context>
     <context>
         <name>Format</name>
@@ -1790,6 +2348,59 @@
         </message>
     </context>
     <context>
+        <name>Gallery</name>
+        <message>
+            <source>Pictures</source>
+            <translation>Slike</translation>
+        </message>
+        <message>
+            <source>Add folder to Gallery</source>
+            <translation>Dodaj mapu u Galeriju</translation>
+        </message>
+    </context>
+    <context>
+        <name>GalleryCollectionDialog</name>
+        <message>
+            <source>Gallery locations</source>
+            <translation>Lokacije Galerije</translation>
+        </message>
+        <message>
+            <source>Gallery shows the pictures and videos in these folders and every folder inside them.</source>
+            <translation>Galerija prikazuje slike i videozapise u ovim mapama i u svim mapama unutar njih.</translation>
+        </message>
+        <message>
+            <source>No folders yet.</source>
+            <translation>Još nema mapa.</translation>
+        </message>
+        <message>
+            <source>Remove</source>
+            <translation>Ukloni</translation>
+        </message>
+        <message>
+            <source>Remove %1</source>
+            <translation>Ukloni %1</translation>
+        </message>
+        <message>
+            <source>Add folder</source>
+            <translation>Dodaj mapu</translation>
+        </message>
+        <message>
+            <source>Done</source>
+            <translation>Gotovo</translation>
+        </message>
+    </context>
+    <context>
+        <name>GalleryView</name>
+        <message>
+            <source>%1, %2</source>
+            <translation>%1, %2</translation>
+        </message>
+        <message>
+            <source>Timeline</source>
+            <translation>Vremenska crta</translation>
+        </message>
+    </context>
+    <context>
         <name>GroupHeader</name>
         <message>
             <source>%1, %2</source>
@@ -2025,6 +2636,17 @@
         </message>
     </context>
     <context>
+        <name>Permissions</name>
+        <message>
+            <source>Everyone else</source>
+            <translation>Svi ostali</translation>
+        </message>
+        <message>
+            <source>The permissions couldn't be changed. You may need an administrator's permission.</source>
+            <translation>Dozvole nije moguće promijeniti. Možda vam treba dozvola administratora.</translation>
+        </message>
+    </context>
+    <context>
         <name>PlacesModel</name>
         <message>
             <source>Home</source>
@@ -2065,6 +2687,56 @@
         <message>
             <source>Phone</source>
             <translation>Telefon</translation>
+        </message>
+        <message>
+            <source>Gallery</source>
+            <translation>Galerija</translation>
+        </message>
+    </context>
+    <context>
+        <name>PreviewArea</name>
+        <message>
+            <source>Loading preview…</source>
+            <translation>Učitavanje pretpregleda…</translation>
+        </message>
+        <message>
+            <source>Pause</source>
+            <translation>Pauziraj</translation>
+        </message>
+        <message>
+            <source>Play</source>
+            <translation>Reproduciraj</translation>
+        </message>
+        <message>
+            <source>Position</source>
+            <translation>Položaj</translation>
+        </message>
+        <message>
+            <source>This cannot be played here.</source>
+            <translation>Ovo se ne može reproducirati ovdje.</translation>
+        </message>
+        <message>
+            <source>Showing the first 200 KB. Open the file to read the rest.</source>
+            <translation>Prikazuje se prvih 200 KB. Otvorite datoteku da biste pročitali ostatak.</translation>
+        </message>
+        <message>
+            <source>No preview available.</source>
+            <translation>Pretpregled nije dostupan.</translation>
+        </message>
+        <message>
+            <source>Modified %1</source>
+            <translation>Izmijenjeno %1</translation>
+        </message>
+    </context>
+    <context>
+        <name>PreviewPane</name>
+        <message>
+            <source>Select a single file to preview.</source>
+            <translation>Odaberite jednu datoteku za pretpregled.</translation>
+        </message>
+        <message>
+            <source>Select a file to preview.</source>
+            <translation>Odaberite datoteku za pretpregled.</translation>
         </message>
     </context>
     <context>
@@ -2212,18 +2884,6 @@
             <translation>Promijenite tko može</translation>
         </message>
         <message>
-            <source>On this computer</source>
-            <translation>Na ovom računalu</translation>
-        </message>
-        <message>
-            <source>Other people who use this computer can open it</source>
-            <translation>Druge osobe koje koriste ovo računalo mogu je otvoriti</translation>
-        </message>
-        <message>
-            <source>Only %1, who owns it, can change this.</source>
-            <translation>Ovo može promijeniti samo %1, koji je vlasnik.</translation>
-        </message>
-        <message>
             <source>On your network</source>
             <translation>Na vašoj mreži</translation>
         </message>
@@ -2279,6 +2939,18 @@
             <source>OK</source>
             <translation>U redu</translation>
         </message>
+        <message>
+            <source>Digital Signatures</source>
+            <translation>Digitalni potpisi</translation>
+        </message>
+        <message>
+            <source>Security</source>
+            <translation>Sigurnost</translation>
+        </message>
+        <message>
+            <source>Customise</source>
+            <translation>Prilagodba</translation>
+        </message>
     </context>
     <context>
         <name>QuickAccess</name>
@@ -2308,30 +2980,6 @@
         <message>
             <source>Open with…</source>
             <translation>Otvori pomoću…</translation>
-        </message>
-        <message>
-            <source>Pause</source>
-            <translation>Pauziraj</translation>
-        </message>
-        <message>
-            <source>Play</source>
-            <translation>Reproduciraj</translation>
-        </message>
-        <message>
-            <source>Position</source>
-            <translation>Položaj</translation>
-        </message>
-        <message>
-            <source>This cannot be played here.</source>
-            <translation>Ovo se ovdje ne može reproducirati.</translation>
-        </message>
-        <message>
-            <source>Showing the first 200 KB. Open the file to read the rest.</source>
-            <translation>Prikazano prvih 200 KB. Otvorite datoteku da pročitate ostatak.</translation>
-        </message>
-        <message>
-            <source>Modified %1</source>
-            <translation>Izmijenjeno %1</translation>
         </message>
     </context>
     <context>
@@ -2611,6 +3259,117 @@
         </message>
     </context>
     <context>
+        <name>SecurityPage</name>
+        <message>
+            <source>Full control</source>
+            <translation>Potpuna kontrola</translation>
+        </message>
+        <message>
+            <source>Modify</source>
+            <translation>Izmjena</translation>
+        </message>
+        <message>
+            <source>Read &amp; execute</source>
+            <translation>Čitanje i izvršavanje</translation>
+        </message>
+        <message>
+            <source>Read</source>
+            <translation>Čitanje</translation>
+        </message>
+        <message>
+            <source>Write</source>
+            <translation>Pisanje</translation>
+        </message>
+        <message>
+            <source>This drive doesn't keep Linux permissions, so everyone who can open the drive can open and change what is on it. Drives formatted as FAT32, exFAT or NTFS, and network folders, work this way.</source>
+            <translation>Ovaj pogon ne čuva Linux dozvole, pa svatko tko može otvoriti pogon može otvarati i mijenjati ono što je na njemu. Tako rade pogoni formatirani kao FAT32, exFAT ili NTFS te mrežne mape.</translation>
+        </message>
+        <message>
+            <source>Permissions can only be shown for items stored on this computer.</source>
+            <translation>Dozvole se mogu prikazati samo za stavke spremljene na ovom računalu.</translation>
+        </message>
+        <message>
+            <source>Object name</source>
+            <translation>Naziv objekta</translation>
+        </message>
+        <message>
+            <source>Owner</source>
+            <translation>Vlasnik</translation>
+        </message>
+        <message>
+            <source>Change</source>
+            <translation>Promijeni</translation>
+        </message>
+        <message>
+            <source>No one else has an account on this computer</source>
+            <translation>Nitko drugi nema račun na ovom računalu</translation>
+        </message>
+        <message>
+            <source>Group or user names</source>
+            <translation>Nazivi grupa ili korisnika</translation>
+        </message>
+        <message>
+            <source>%1, owner</source>
+            <translation>%1, vlasnik</translation>
+        </message>
+        <message>
+            <source>%1, the item's group</source>
+            <translation>%1, grupa stavke</translation>
+        </message>
+        <message>
+            <source>Add…</source>
+            <translation>Dodaj…</translation>
+        </message>
+        <message>
+            <source>Everyone on this computer is already listed</source>
+            <translation>Svi na ovom računalu već su na popisu</translation>
+        </message>
+        <message>
+            <source>Remove</source>
+            <translation>Ukloni</translation>
+        </message>
+        <message>
+            <source>Permissions for %1</source>
+            <translation>Dozvole za %1</translation>
+        </message>
+        <message>
+            <source>everyone else</source>
+            <translation>sve ostale</translation>
+        </message>
+        <message>
+            <source>Allow</source>
+            <translation>Dopusti</translation>
+        </message>
+        <message>
+            <source>Allow %1</source>
+            <translation>Dopusti: %1</translation>
+        </message>
+        <message>
+            <source>Administrators can always open and change it.</source>
+            <translation>Administratori je uvijek mogu otvoriti i promijeniti.</translation>
+        </message>
+        <message>
+            <source>Only %1, who owns it, can change the permissions of the people and groups added to it.</source>
+            <translation>Samo %1, koji je vlasnik, može mijenjati dozvole osoba i grupa dodanih na nju.</translation>
+        </message>
+        <message>
+            <source>To change permissions, select Edit.</source>
+            <translation>Da biste promijenili dozvole, odaberite Uredi.</translation>
+        </message>
+        <message>
+            <source>Edit…</source>
+            <translation>Uredi…</translation>
+        </message>
+        <message>
+            <source>Your changes are kept when you select OK, after an administrator's password.</source>
+            <translation>Promjene se spremaju kada odaberete U redu i unesete lozinku administratora.</translation>
+        </message>
+        <message>
+            <source>Your changes are kept when you select OK.</source>
+            <translation>Promjene se spremaju kada odaberete U redu.</translation>
+        </message>
+    </context>
+    <context>
         <name>Sharer</name>
         <message>
             <source>That way of sharing is not available any more. Pick another from the Share menu.</source>
@@ -2674,6 +3433,80 @@
             <source>Sidebar width</source>
             <translation>Širina bočne trake</translation>
         </message>
+        <message>
+            <source>Expanded</source>
+            <translation>Prošireno</translation>
+        </message>
+        <message>
+            <source>Collapsed</source>
+            <translation>Sažeto</translation>
+        </message>
+    </context>
+    <context>
+        <name>SignaturesPage</name>
+        <message>
+            <source>Signature list</source>
+            <translation>Popis potpisa</translation>
+        </message>
+        <message>
+            <source>Name of signer</source>
+            <translation>Ime potpisnika</translation>
+        </message>
+        <message>
+            <source>Digest algorithm</source>
+            <translation>Algoritam sažetka</translation>
+        </message>
+        <message>
+            <source>Timestamp</source>
+            <translation>Vremenska oznaka</translation>
+        </message>
+        <message>
+            <source>Not available</source>
+            <translation>Nije dostupno</translation>
+        </message>
+        <message>
+            <source>This digital signature is OK.</source>
+            <translation>Ovaj je digitalni potpis u redu.</translation>
+        </message>
+        <message>
+            <source>This digital signature is not valid. The file may have been changed since it was signed, or the signer isn't one Wild OS trusts.</source>
+            <translation>Ovaj digitalni potpis nije valjan. Datoteka je možda promijenjena nakon potpisivanja ili potpisnik nije među onima kojima Wild OS vjeruje.</translation>
+        </message>
+        <message>
+            <source>Signed by</source>
+            <translation>Potpisao</translation>
+        </message>
+        <message>
+            <source>Issued by</source>
+            <translation>Izdao</translation>
+        </message>
+        <message>
+            <source>Signing time</source>
+            <translation>Vrijeme potpisivanja</translation>
+        </message>
+        <message>
+            <source>Checked against the certificate authorities Wild OS trusts, without going online, so a certificate withdrawn since is not caught.</source>
+            <translation>Provjereno prema izdavačima certifikata kojima Wild OS vjeruje, bez povezivanja s internetom, pa certifikat opozvan u međuvremenu nije otkriven.</translation>
+        </message>
+    </context>
+    <context>
+        <name>Stars</name>
+        <message>
+            <source>Rating</source>
+            <translation>Ocjena</translation>
+        </message>
+        <message>
+            <source>Multiple values</source>
+            <translation>Više vrijednosti</translation>
+        </message>
+        <message>
+            <source>%1 of 5 stars</source>
+            <translation>%1 od 5 zvjezdica</translation>
+        </message>
+        <message>
+            <source>Unrated</source>
+            <translation>Bez ocjene</translation>
+        </message>
     </context>
     <context>
         <name>StatusBar</name>
@@ -2712,6 +3545,99 @@
         <message>
             <source>Icons</source>
             <translation>Ikone</translation>
+        </message>
+        <message>
+            <source>Showing the first %L1 results. Add words or filters to narrow the search.</source>
+            <translation>Prikazuje se prvih %L1 rezultata. Dodajte riječi ili filtre da biste suzili pretraživanje.</translation>
+        </message>
+    </context>
+    <context>
+        <name>TagsField</name>
+        <message>
+            <source>Add a tag</source>
+            <translation>Dodaj oznaku</translation>
+        </message>
+        <message>
+            <source>Remove %1</source>
+            <translation>Ukloni %1</translation>
+        </message>
+        <message>
+            <source>Tags</source>
+            <translation>Oznake</translation>
+        </message>
+        <message>
+            <source>Suggested tags</source>
+            <translation>Predložene oznake</translation>
+        </message>
+    </context>
+    <context>
+        <name>UserDetails</name>
+        <message>
+            <source>(Multiple values)</source>
+            <translation>(Više vrijednosti)</translation>
+        </message>
+        <message>
+            <source>Title</source>
+            <translation>Naslov</translation>
+        </message>
+        <message>
+            <source>Add a title</source>
+            <translation>Dodaj naslov</translation>
+        </message>
+        <message>
+            <source>Rating</source>
+            <translation>Ocjena</translation>
+        </message>
+        <message>
+            <source>Tags</source>
+            <translation>Oznake</translation>
+        </message>
+        <message>
+            <source>Add a tag</source>
+            <translation>Dodaj oznaku</translation>
+        </message>
+        <message>
+            <source>Comments</source>
+            <translation>Komentari</translation>
+        </message>
+        <message>
+            <source>Add comments</source>
+            <translation>Dodaj komentare</translation>
+        </message>
+        <message>
+            <source>Authors</source>
+            <translation>Autori</translation>
+        </message>
+        <message>
+            <source>Add an author</source>
+            <translation>Dodaj autora</translation>
+        </message>
+    </context>
+    <context>
+        <name>UserMeta</name>
+        <message>
+            <source>Tags, ratings and comments can only be kept on items stored on this computer.</source>
+            <translation>Oznake, ocjene i komentari mogu se čuvati samo za stavke spremljene na ovom računalu.</translation>
+        </message>
+        <message>
+            <source>This drive can't keep tags, ratings or comments. Drives formatted as FAT32 or exFAT, and network folders, have nowhere to store them.</source>
+            <translation>Ovaj pogon ne može čuvati oznake, ocjene ni komentare. Pogoni formatirani kao FAT32 ili exFAT te mrežne mape nemaju ih gdje spremiti.</translation>
+        </message>
+        <message>
+            <source>You can't change this item, so its tags and rating can't be changed either.</source>
+            <translation>Ne možete mijenjati ovu stavku pa se ne mogu promijeniti ni njezine oznake i ocjena.</translation>
+        </message>
+        <message>
+            <source>You can't change some of these items, so their tags and ratings can't be changed either.</source>
+            <translation>Ne možete mijenjati neke od ovih stavki pa se ne mogu promijeniti ni njihove oznake i ocjene.</translation>
+        </message>
+        <message>
+            <source>That is too long to keep with the file. Try something shorter.</source>
+            <translation>To je predugo da bi se čuvalo uz datoteku. Pokušajte s nečim kraćim.</translation>
+        </message>
+        <message>
+            <source>The details couldn't be saved.</source>
+            <translation>Pojedinosti nije moguće spremiti.</translation>
         </message>
     </context>
     <context>

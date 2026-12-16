@@ -37,6 +37,135 @@
         </message>
     </context>
     <context>
+        <name>CloudBadge</name>
+        <message>
+            <source>Available when online</source>
+            <translation>オンラインで利用可能</translation>
+        </message>
+        <message>
+            <source>Available on this device</source>
+            <translation>このデバイスで利用可能</translation>
+        </message>
+        <message>
+            <source>Always available on this device</source>
+            <translation>このデバイスで常に利用可能</translation>
+        </message>
+        <message>
+            <source>Sync pending</source>
+            <translation>同期の保留中</translation>
+        </message>
+    </context>
+    <context>
+        <name>CloudDriveDialog</name>
+        <message>
+            <source>Add a cloud drive</source>
+            <translation>クラウド ドライブの追加</translation>
+        </message>
+        <message>
+            <source>Your files show in a folder in Home and stay online until you open them.</source>
+            <translation>ファイルはホーム内のフォルダーに表示され、開くまではオンラインのままです。</translation>
+        </message>
+        <message>
+            <source>Sign in and allow access in your browser, then come back here.</source>
+            <translation>ブラウザーでサインインしてアクセスを許可してから、ここに戻ってください。</translation>
+        </message>
+        <message>
+            <source>Connecting your drive…</source>
+            <translation>ドライブに接続しています…</translation>
+        </message>
+        <message>
+            <source>A Microsoft account, personal or from work or school</source>
+            <translation>Microsoft アカウント (個人用、または職場や学校のアカウント)</translation>
+        </message>
+        <message>
+            <source>A Google account</source>
+            <translation>Google アカウント</translation>
+        </message>
+        <message>
+            <source>A Dropbox account</source>
+            <translation>Dropbox アカウント</translation>
+        </message>
+        <message>
+            <source>Waiting for you to sign in…</source>
+            <translation>サインインを待っています…</translation>
+        </message>
+        <message>
+            <source>Opening %1…</source>
+            <translation>%1 を開いています…</translation>
+        </message>
+        <message>
+            <source>If your browser didn't open, open this page in it: %1</source>
+            <translation>ブラウザーが開かない場合は、ブラウザーで次のページを開いてください: %1</translation>
+        </message>
+        <message>
+            <source>Cloud drives need rclone, which is not installed on this PC.</source>
+            <translation>クラウド ドライブには rclone が必要ですが、この PC にはインストールされていません。</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>キャンセル</translation>
+        </message>
+        <message>
+            <source>Sign in</source>
+            <translation>サインイン</translation>
+        </message>
+        <message>
+            <source>Open sign-in page</source>
+            <translation>サインイン ページを開く</translation>
+        </message>
+    </context>
+    <context>
+        <name>CloudDrives</name>
+        <message>
+            <source>Cloud drives can't be used on this PC right now. Restart it and try again.</source>
+            <translation>現在、この PC ではクラウド ドライブを使用できません。PC を再起動してから、もう一度お試しください。</translation>
+        </message>
+        <message>
+            <source>Cloud drives need rclone, which is not installed on this PC.</source>
+            <translation>クラウド ドライブには rclone が必要ですが、この PC にはインストールされていません。</translation>
+        </message>
+        <message>
+            <source>You weren't signed in. Try again, and finish signing in in your browser.</source>
+            <translation>サインインされませんでした。もう一度お試しのうえ、ブラウザーでサインインを完了してください。</translation>
+        </message>
+        <message>
+            <source>You're signed in, but the drive couldn't connect. Check that you're online, then open it from the sidebar.</source>
+            <translation>サインインはできましたが、ドライブに接続できませんでした。オンラインであることを確認してから、サイドバーから開いてください。</translation>
+        </message>
+        <message>
+            <source>There's no free folder for this drive in your Home folder.</source>
+            <translation>ホーム フォルダーに、このドライブ用の空きフォルダーがありません。</translation>
+        </message>
+        <message>
+            <source>The cloud drive couldn't be added. Try again in a moment.</source>
+            <translation>クラウド ドライブを追加できませんでした。しばらくしてから、もう一度お試しください。</translation>
+        </message>
+        <message>
+            <source>%1 can't connect because its folder in Home isn't empty. Move what is in it somewhere else, then try again.</source>
+            <translation>ホーム内の %1 のフォルダーが空ではないため、接続できません。中身を別の場所に移動してから、もう一度お試しください。</translation>
+        </message>
+        <message>
+            <source>%1 couldn't connect. Check that you're online and try again.</source>
+            <translation>%1 に接続できませんでした。オンラインであることを確認して、もう一度お試しください。</translation>
+        </message>
+        <message>
+            <source>%1 is still in use. Close any files or apps using it, then try again.</source>
+            <translation>%1 はまだ使用中です。%1 を使用しているファイルやアプリを閉じてから、もう一度お試しください。</translation>
+        </message>
+        <message>
+            <source>Some files in %1 haven't finished uploading. Connect it and wait for them, then remove it.</source>
+            <translation>%1 の一部のファイルのアップロードが完了していません。接続してアップロードが終わるのを待ってから、削除してください。</translation>
+        </message>
+        <message>
+            <source>%1 couldn't be removed. Try again in a moment.</source>
+            <translation>%1 を削除できませんでした。しばらくしてから、もう一度お試しください。</translation>
+        </message>
+        <message>
+            <source>Some files are still uploading, so they stay on this PC until they're done.</source>
+            <translation>一部のファイルはまだアップロード中のため、完了するまでこの PC に残ります。</translation>
+        </message>
+    </context>
+    <context>
         <name>CommandBar</name>
         <message>
             <source>New</source>
@@ -102,6 +231,18 @@
             <source>Rewind</source>
             <translation>巻き戻し</translation>
         </message>
+        <message>
+            <source>Collection</source>
+            <translation>コレクション</translation>
+        </message>
+        <message>
+            <source>Search options</source>
+            <translation>検索オプション</translation>
+        </message>
+        <message>
+            <source>Close search</source>
+            <translation>検索を閉じる</translation>
+        </message>
     </context>
     <context>
         <name>ComputerView</name>
@@ -140,6 +281,89 @@
         <message>
             <source>Eject %1</source>
             <translation>%1 を取り出す</translation>
+        </message>
+    </context>
+    <context>
+        <name>CustomizePage</name>
+        <message>
+            <source>General items</source>
+            <translation>全般の項目</translation>
+        </message>
+        <message>
+            <source>Documents</source>
+            <translation>ドキュメント</translation>
+        </message>
+        <message>
+            <source>Pictures</source>
+            <translation>ピクチャ</translation>
+        </message>
+        <message>
+            <source>Music</source>
+            <translation>ミュージック</translation>
+        </message>
+        <message>
+            <source>Videos</source>
+            <translation>ビデオ</translation>
+        </message>
+        <message>
+            <source>What kind of folder do you want?</source>
+            <translation>どの種類のフォルダーにしますか?</translation>
+        </message>
+        <message>
+            <source>Optimise this folder for</source>
+            <translation>このフォルダーを次の種類に最適化</translation>
+        </message>
+        <message>
+            <source>Also apply this template to all subfolders</source>
+            <translation>このテンプレートをすべてのサブフォルダーにも適用する</translation>
+        </message>
+        <message>
+            <source>Opens with the view chosen for photo and video folders, large icons unless another was applied to all of them.</source>
+            <translation>写真とビデオのフォルダー用に選んだ表示で開きます。すべてに別の表示を適用していない限り、大アイコンです。</translation>
+        </message>
+        <message>
+            <source>Opens with the view chosen for everyday folders, medium icons unless another was applied to all of them.</source>
+            <translation>普段使いのフォルダー用に選んだ表示で開きます。すべてに別の表示を適用していない限り、中アイコンです。</translation>
+        </message>
+        <message>
+            <source>Folder pictures</source>
+            <translation>フォルダーの画像</translation>
+        </message>
+        <message>
+            <source>Choose a picture to show on this folder's icon in large icon views.</source>
+            <translation>大アイコン表示のときに、このフォルダーのアイコンに表示する画像を選んでください。</translation>
+        </message>
+        <message>
+            <source>Choose file…</source>
+            <translation>ファイルの選択…</translation>
+        </message>
+        <message>
+            <source>Restore default</source>
+            <translation>既定値に戻す</translation>
+        </message>
+        <message>
+            <source>Folder icons</source>
+            <translation>フォルダー アイコン</translation>
+        </message>
+        <message>
+            <source>Change the icon the folder shows in every view. Other apps that follow KDE's folder settings show it too.</source>
+            <translation>すべての表示でフォルダーに使うアイコンを変更します。KDE のフォルダー設定に従う他のアプリにも表示されます。</translation>
+        </message>
+        <message>
+            <source>Change icon…</source>
+            <translation>アイコンの変更…</translation>
+        </message>
+        <message>
+            <source>Restore defaults</source>
+            <translation>既定値に戻す</translation>
+        </message>
+        <message>
+            <source>Icons</source>
+            <translation>アイコン</translation>
+        </message>
+        <message>
+            <source>Browse…</source>
+            <translation>参照…</translation>
         </message>
     </context>
     <context>
@@ -341,6 +565,14 @@
             <source>%1 could not be disconnected. Try again in a moment.</source>
             <translation>%1 を切断できませんでした。しばらくしてからもう一度お試しください。</translation>
         </message>
+        <message>
+            <source>Cloud</source>
+            <translation>クラウド</translation>
+        </message>
+        <message>
+            <source>Portable device</source>
+            <translation>ポータブル デバイス</translation>
+        </message>
     </context>
     <context>
         <name>EmptyState</name>
@@ -375,6 +607,10 @@
         <message>
             <source>Continue</source>
             <translation>続行</translation>
+        </message>
+        <message>
+            <source>No pictures or videos here yet. Add folders with Collection &gt; Manage collection.</source>
+            <translation>ここにはまだ写真やビデオがありません。[コレクション] &gt; [コレクションの管理] でフォルダーを追加してください。</translation>
         </message>
     </context>
     <context>
@@ -839,6 +1075,10 @@
                 <numerusform>移動先はリンクを保存できないため、フォルダーへのリンク %n 個を移動できませんでした。元の場所に残っています。</numerusform>
             </translation>
         </message>
+        <message>
+            <source>You cannot save in this folder, so the compressed file has nowhere to go. Copy the items somewhere of yours first.</source>
+            <translation>このフォルダーには保存できないため、圧縮ファイルの保存先がありません。まず、項目を自分の場所にコピーしてください。</translation>
+        </message>
     </context>
     <context>
         <name>FilesView</name>
@@ -1071,14 +1311,6 @@
             <translation>ここに展開</translation>
         </message>
         <message>
-            <source>Compress to ZIP file</source>
-            <translation>ZIP ファイルに圧縮</translation>
-        </message>
-        <message>
-            <source>Compress…</source>
-            <translation>圧縮…</translation>
-        </message>
-        <message>
             <source>Remove personal details</source>
             <translation>個人情報を削除</translation>
         </message>
@@ -1279,10 +1511,6 @@
             <translation>ファイルの履歴を消去しますか?</translation>
         </message>
         <message>
-            <source>Home will forget the files you opened recently and the folders you open most. Start's recommended files are cleared too. Your files and favourites stay as they are.</source>
-            <translation>ホームから、最近開いたファイルとよく開くフォルダーの記録が消去されます。スタートのおすすめファイルも消去されます。ファイルとお気に入りはそのまま残ります。</translation>
-        </message>
-        <message>
             <source>Clear</source>
             <translation>消去</translation>
         </message>
@@ -1293,6 +1521,269 @@
         <message>
             <source>Move down</source>
             <translation>下へ移動</translation>
+        </message>
+        <message>
+            <source>Compact view</source>
+            <translation>コンパクト ビュー</translation>
+        </message>
+        <message>
+            <source>Navigation pane</source>
+            <translation>ナビゲーション ペイン</translation>
+        </message>
+        <message>
+            <source>Preview pane</source>
+            <translation>プレビュー ペイン</translation>
+        </message>
+        <message>
+            <source>Status bar</source>
+            <translation>ステータス バー</translation>
+        </message>
+        <message>
+            <source>Expand to open folder</source>
+            <translation>開いているフォルダーまで展開</translation>
+        </message>
+        <message>
+            <source>Show all folders</source>
+            <translation>すべてのフォルダーを表示</translation>
+        </message>
+        <message>
+            <source>Rating</source>
+            <translation>評価</translation>
+        </message>
+        <message>
+            <source>Tags</source>
+            <translation>タグ</translation>
+        </message>
+        <message>
+            <source>Add a cloud drive…</source>
+            <translation>クラウド ドライブの追加…</translation>
+        </message>
+        <message>
+            <source>Calendar</source>
+            <translation>カレンダー</translation>
+        </message>
+        <message>
+            <source>Contact</source>
+            <translation>連絡先</translation>
+        </message>
+        <message>
+            <source>Document</source>
+            <translation>ドキュメント</translation>
+        </message>
+        <message>
+            <source>Email</source>
+            <translation>電子メール</translation>
+        </message>
+        <message>
+            <source>Link</source>
+            <translation>リンク</translation>
+        </message>
+        <message>
+            <source>Music</source>
+            <translation>ミュージック</translation>
+        </message>
+        <message>
+            <source>Picture</source>
+            <translation>ピクチャ</translation>
+        </message>
+        <message>
+            <source>Playlist</source>
+            <translation>プレイリスト</translation>
+        </message>
+        <message>
+            <source>Program</source>
+            <translation>プログラム</translation>
+        </message>
+        <message>
+            <source>Video</source>
+            <translation>ビデオ</translation>
+        </message>
+        <message>
+            <source>Today</source>
+            <translation>今日</translation>
+        </message>
+        <message>
+            <source>Yesterday</source>
+            <translation>昨日</translation>
+        </message>
+        <message>
+            <source>This week</source>
+            <translation>今週</translation>
+        </message>
+        <message>
+            <source>Last week</source>
+            <translation>先週</translation>
+        </message>
+        <message>
+            <source>This month</source>
+            <translation>今月</translation>
+        </message>
+        <message>
+            <source>Last month</source>
+            <translation>先月</translation>
+        </message>
+        <message>
+            <source>This year</source>
+            <translation>今年</translation>
+        </message>
+        <message>
+            <source>Last year</source>
+            <translation>昨年</translation>
+        </message>
+        <message>
+            <source>Empty (0 KB)</source>
+            <translation>空 (0 KB)</translation>
+        </message>
+        <message>
+            <source>Tiny (0 to 16 KB)</source>
+            <translation>極小 (0～16 KB)</translation>
+        </message>
+        <message>
+            <source>Small (16 KB to 1 MB)</source>
+            <translation>小 (16 KB～1 MB)</translation>
+        </message>
+        <message>
+            <source>Medium (1 to 128 MB)</source>
+            <translation>中 (1～128 MB)</translation>
+        </message>
+        <message>
+            <source>Large (128 MB to 1 GB)</source>
+            <translation>大 (128 MB～1 GB)</translation>
+        </message>
+        <message>
+            <source>Huge (1 to 4 GB)</source>
+            <translation>特大 (1～4 GB)</translation>
+        </message>
+        <message>
+            <source>Gigantic (over 4 GB)</source>
+            <translation>巨大 (4 GB 超)</translation>
+        </message>
+        <message>
+            <source>Folder path</source>
+            <translation>フォルダーのパス</translation>
+        </message>
+        <message>
+            <source>Clear search history</source>
+            <translation>検索履歴のクリア</translation>
+        </message>
+        <message>
+            <source>Kind</source>
+            <translation>分類</translation>
+        </message>
+        <message>
+            <source>Other properties</source>
+            <translation>その他のプロパティ</translation>
+        </message>
+        <message>
+            <source>Recent searches</source>
+            <translation>最近の検索</translation>
+        </message>
+        <message>
+            <source>Advanced options</source>
+            <translation>詳細オプション</translation>
+        </message>
+        <message>
+            <source>File contents</source>
+            <translation>ファイルの内容</translation>
+        </message>
+        <message>
+            <source>Change indexed locations</source>
+            <translation>インデックスが作成された場所の変更</translation>
+        </message>
+        <message>
+            <source>Connect</source>
+            <translation>接続</translation>
+        </message>
+        <message>
+            <source>Remove</source>
+            <translation>削除</translation>
+        </message>
+        <message>
+            <source>Move tab to new window</source>
+            <translation>タブを新しいウィンドウに移動</translation>
+        </message>
+        <message>
+            <source>Always keep on this device</source>
+            <translation>このデバイス上で常に保持する</translation>
+        </message>
+        <message>
+            <source>Free up space</source>
+            <translation>空き容量を増やす</translation>
+        </message>
+        <message>
+            <source>ZIP File</source>
+            <translation>ZIP ファイル</translation>
+        </message>
+        <message>
+            <source>7z File</source>
+            <translation>7z ファイル</translation>
+        </message>
+        <message>
+            <source>TAR File</source>
+            <translation>TAR ファイル</translation>
+        </message>
+        <message>
+            <source>Additional options</source>
+            <translation>その他のオプション</translation>
+        </message>
+        <message>
+            <source>Compress to</source>
+            <translation>圧縮先</translation>
+        </message>
+        <message>
+            <source>Manage collection</source>
+            <translation>コレクションの管理</translation>
+        </message>
+        <message>
+            <source>Collapse</source>
+            <translation>折りたたむ</translation>
+        </message>
+        <message>
+            <source>Expand</source>
+            <translation>展開</translation>
+        </message>
+        <message>
+            <source>All collections</source>
+            <translation>すべてのコレクション</translation>
+        </message>
+        <message>
+            <source>Pane width</source>
+            <translation>ペインの幅</translation>
+        </message>
+        <message>
+            <source>Home will forget the files you opened recently and the folders you open most. Start's recommended files and recent searches are cleared too. Your files and favourites stay as they are.</source>
+            <translation>ホームから、最近開いたファイルとよく開くフォルダーの記録が消去されます。スタートのおすすめのファイルと最近の検索も消去されます。ファイルとお気に入りはそのまま残ります。</translation>
+        </message>
+        <message>
+            <source>Remove this cloud drive?</source>
+            <translation>このクラウド ドライブを削除しますか?</translation>
+        </message>
+        <message>
+            <source>Files will sign out of it and forget the copies kept on this PC. Everything stays in the cloud, and you can add the drive again at any time.</source>
+            <translation>ファイルはこのドライブからサインアウトし、この PC に保存されているコピーを破棄します。すべてクラウドに残り、ドライブはいつでもまた追加できます。</translation>
+        </message>
+    </context>
+    <context>
+        <name>FolderLook</name>
+        <message>
+            <source>Pictures (%1)</source>
+            <translation>ピクチャ (%1)</translation>
+        </message>
+        <message>
+            <source>Choose a picture for this folder</source>
+            <translation>このフォルダーの画像を選択</translation>
+        </message>
+        <message>
+            <source>That file isn't a picture Files can show.</source>
+            <translation>このファイルは、ファイルで表示できる画像ではありません。</translation>
+        </message>
+        <message>
+            <source>Choose an icon for this folder</source>
+            <translation>このフォルダーのアイコンを選択</translation>
+        </message>
+        <message>
+            <source>The picture couldn't be copied into the folder.</source>
+            <translation>画像をフォルダーにコピーできませんでした。</translation>
         </message>
     </context>
     <context>
@@ -1545,6 +2036,71 @@
             <source>Recent</source>
             <translation>最近使用した項目</translation>
         </message>
+        <message>
+            <source>Tags</source>
+            <translation>タグ</translation>
+        </message>
+        <message>
+            <source>Rating</source>
+            <translation>評価</translation>
+        </message>
+        <message>
+            <source>Gallery</source>
+            <translation>ギャラリー</translation>
+        </message>
+        <message>
+            <source>Date taken</source>
+            <translation>撮影日時</translation>
+        </message>
+        <message>
+            <source>Cloud drive</source>
+            <translation>クラウド ドライブ</translation>
+        </message>
+        <message>
+            <source>Portable device</source>
+            <translation>ポータブル デバイス</translation>
+        </message>
+        <message>
+            <source>Files stay online until you open them</source>
+            <translation>ファイルは開くまでオンラインのままです</translation>
+        </message>
+        <message>
+            <source>Disconnected, open it to connect</source>
+            <translation>切断されています。開くと接続します</translation>
+        </message>
+        <message>
+            <source>Connected by USB</source>
+            <translation>USB で接続</translation>
+        </message>
+        <message>
+            <source>Unrated</source>
+            <translation>評価なし</translation>
+        </message>
+        <message>
+            <source>1 star</source>
+            <translation>星 1 つ</translation>
+        </message>
+        <message numerus="yes">
+            <source>%Ln stars</source>
+            <translation>
+                <numerusform>星 %Ln つ</numerusform>
+            </translation>
+        </message>
+        <message>
+            <source>Unspecified</source>
+            <translation>指定なし</translation>
+        </message>
+        <message>
+            <source>Date unknown</source>
+            <translation>日付不明</translation>
+        </message>
+    </context>
+    <context>
+        <name>FolderTree</name>
+        <message>
+            <source>Desktop</source>
+            <translation>デスクトップ</translation>
+        </message>
     </context>
     <context>
         <name>Format</name>
@@ -1786,6 +2342,59 @@
         </message>
     </context>
     <context>
+        <name>Gallery</name>
+        <message>
+            <source>Pictures</source>
+            <translation>ピクチャ</translation>
+        </message>
+        <message>
+            <source>Add folder to Gallery</source>
+            <translation>ギャラリーにフォルダーを追加</translation>
+        </message>
+    </context>
+    <context>
+        <name>GalleryCollectionDialog</name>
+        <message>
+            <source>Gallery locations</source>
+            <translation>ギャラリーの場所</translation>
+        </message>
+        <message>
+            <source>Gallery shows the pictures and videos in these folders and every folder inside them.</source>
+            <translation>ギャラリーには、これらのフォルダーとその中のすべてのフォルダーにある写真とビデオが表示されます。</translation>
+        </message>
+        <message>
+            <source>No folders yet.</source>
+            <translation>まだフォルダーがありません。</translation>
+        </message>
+        <message>
+            <source>Remove</source>
+            <translation>削除</translation>
+        </message>
+        <message>
+            <source>Remove %1</source>
+            <translation>%1 を削除</translation>
+        </message>
+        <message>
+            <source>Add folder</source>
+            <translation>フォルダーの追加</translation>
+        </message>
+        <message>
+            <source>Done</source>
+            <translation>完了</translation>
+        </message>
+    </context>
+    <context>
+        <name>GalleryView</name>
+        <message>
+            <source>%1, %2</source>
+            <translation>%1、%2</translation>
+        </message>
+        <message>
+            <source>Timeline</source>
+            <translation>タイムライン</translation>
+        </message>
+    </context>
+    <context>
         <name>GroupHeader</name>
         <message>
             <source>%1, %2</source>
@@ -2015,6 +2624,17 @@
         </message>
     </context>
     <context>
+        <name>Permissions</name>
+        <message>
+            <source>Everyone else</source>
+            <translation>その他のすべてのユーザー</translation>
+        </message>
+        <message>
+            <source>The permissions couldn't be changed. You may need an administrator's permission.</source>
+            <translation>アクセス許可を変更できませんでした。管理者のアクセス許可が必要な場合があります。</translation>
+        </message>
+    </context>
+    <context>
         <name>PlacesModel</name>
         <message>
             <source>Home</source>
@@ -2055,6 +2675,56 @@
         <message>
             <source>Phone</source>
             <translation>スマートフォン</translation>
+        </message>
+        <message>
+            <source>Gallery</source>
+            <translation>ギャラリー</translation>
+        </message>
+    </context>
+    <context>
+        <name>PreviewArea</name>
+        <message>
+            <source>Loading preview…</source>
+            <translation>プレビューを読み込んでいます…</translation>
+        </message>
+        <message>
+            <source>Pause</source>
+            <translation>一時停止</translation>
+        </message>
+        <message>
+            <source>Play</source>
+            <translation>再生</translation>
+        </message>
+        <message>
+            <source>Position</source>
+            <translation>再生位置</translation>
+        </message>
+        <message>
+            <source>This cannot be played here.</source>
+            <translation>これはここでは再生できません。</translation>
+        </message>
+        <message>
+            <source>Showing the first 200 KB. Open the file to read the rest.</source>
+            <translation>最初の 200 KB を表示しています。残りを読むにはファイルを開いてください。</translation>
+        </message>
+        <message>
+            <source>No preview available.</source>
+            <translation>プレビューは利用できません。</translation>
+        </message>
+        <message>
+            <source>Modified %1</source>
+            <translation>更新日時 %1</translation>
+        </message>
+    </context>
+    <context>
+        <name>PreviewPane</name>
+        <message>
+            <source>Select a single file to preview.</source>
+            <translation>プレビューするファイルを 1 つ選択してください。</translation>
+        </message>
+        <message>
+            <source>Select a file to preview.</source>
+            <translation>プレビューするファイルを選択してください。</translation>
         </message>
     </context>
     <context>
@@ -2202,18 +2872,6 @@
             <translation>アクセスできるユーザーを変更</translation>
         </message>
         <message>
-            <source>On this computer</source>
-            <translation>この PC 上</translation>
-        </message>
-        <message>
-            <source>Other people who use this computer can open it</source>
-            <translation>この PC を使う他のユーザーも開けます</translation>
-        </message>
-        <message>
-            <source>Only %1, who owns it, can change this.</source>
-            <translation>これを変更できるのは、所有者の %1 のみです。</translation>
-        </message>
-        <message>
             <source>On your network</source>
             <translation>ネットワーク上</translation>
         </message>
@@ -2269,6 +2927,18 @@
             <source>OK</source>
             <translation>OK</translation>
         </message>
+        <message>
+            <source>Digital Signatures</source>
+            <translation>デジタル署名</translation>
+        </message>
+        <message>
+            <source>Security</source>
+            <translation>セキュリティ</translation>
+        </message>
+        <message>
+            <source>Customise</source>
+            <translation>カスタマイズ</translation>
+        </message>
     </context>
     <context>
         <name>QuickAccess</name>
@@ -2298,30 +2968,6 @@
         <message>
             <source>Open with…</source>
             <translation>プログラムから開く…</translation>
-        </message>
-        <message>
-            <source>Pause</source>
-            <translation>一時停止</translation>
-        </message>
-        <message>
-            <source>Play</source>
-            <translation>再生</translation>
-        </message>
-        <message>
-            <source>Position</source>
-            <translation>位置</translation>
-        </message>
-        <message>
-            <source>This cannot be played here.</source>
-            <translation>ここでは再生できません。</translation>
-        </message>
-        <message>
-            <source>Showing the first 200 KB. Open the file to read the rest.</source>
-            <translation>最初の 200 KB を表示しています。残りを読むにはファイルを開いてください。</translation>
-        </message>
-        <message>
-            <source>Modified %1</source>
-            <translation>更新日時: %1</translation>
         </message>
     </context>
     <context>
@@ -2589,6 +3235,117 @@
         </message>
     </context>
     <context>
+        <name>SecurityPage</name>
+        <message>
+            <source>Full control</source>
+            <translation>フル コントロール</translation>
+        </message>
+        <message>
+            <source>Modify</source>
+            <translation>変更</translation>
+        </message>
+        <message>
+            <source>Read &amp; execute</source>
+            <translation>読み取りと実行</translation>
+        </message>
+        <message>
+            <source>Read</source>
+            <translation>読み取り</translation>
+        </message>
+        <message>
+            <source>Write</source>
+            <translation>書き込み</translation>
+        </message>
+        <message>
+            <source>This drive doesn't keep Linux permissions, so everyone who can open the drive can open and change what is on it. Drives formatted as FAT32, exFAT or NTFS, and network folders, work this way.</source>
+            <translation>このドライブは Linux のアクセス許可を保持しないため、ドライブを開けるすべてのユーザーが中身を開いたり変更したりできます。FAT32、exFAT、NTFS でフォーマットされたドライブとネットワーク フォルダーはこのように動作します。</translation>
+        </message>
+        <message>
+            <source>Permissions can only be shown for items stored on this computer.</source>
+            <translation>アクセス許可は、このコンピューターに保存されている項目に対してのみ表示できます。</translation>
+        </message>
+        <message>
+            <source>Object name</source>
+            <translation>オブジェクト名</translation>
+        </message>
+        <message>
+            <source>Owner</source>
+            <translation>所有者</translation>
+        </message>
+        <message>
+            <source>Change</source>
+            <translation>変更</translation>
+        </message>
+        <message>
+            <source>No one else has an account on this computer</source>
+            <translation>このコンピューターには他にアカウントを持つユーザーがいません</translation>
+        </message>
+        <message>
+            <source>Group or user names</source>
+            <translation>グループ名またはユーザー名</translation>
+        </message>
+        <message>
+            <source>%1, owner</source>
+            <translation>%1 (所有者)</translation>
+        </message>
+        <message>
+            <source>%1, the item's group</source>
+            <translation>%1 (項目のグループ)</translation>
+        </message>
+        <message>
+            <source>Add…</source>
+            <translation>追加…</translation>
+        </message>
+        <message>
+            <source>Everyone on this computer is already listed</source>
+            <translation>このコンピューターのすべてのユーザーが既に一覧にあります</translation>
+        </message>
+        <message>
+            <source>Remove</source>
+            <translation>削除</translation>
+        </message>
+        <message>
+            <source>Permissions for %1</source>
+            <translation>%1 のアクセス許可</translation>
+        </message>
+        <message>
+            <source>everyone else</source>
+            <translation>その他のすべてのユーザー</translation>
+        </message>
+        <message>
+            <source>Allow</source>
+            <translation>許可</translation>
+        </message>
+        <message>
+            <source>Allow %1</source>
+            <translation>%1 を許可</translation>
+        </message>
+        <message>
+            <source>Administrators can always open and change it.</source>
+            <translation>管理者はいつでも開いて変更できます。</translation>
+        </message>
+        <message>
+            <source>Only %1, who owns it, can change the permissions of the people and groups added to it.</source>
+            <translation>追加されたユーザーやグループのアクセス許可を変更できるのは、所有者の %1 だけです。</translation>
+        </message>
+        <message>
+            <source>To change permissions, select Edit.</source>
+            <translation>アクセス許可を変更するには、[編集] を選択してください。</translation>
+        </message>
+        <message>
+            <source>Edit…</source>
+            <translation>編集…</translation>
+        </message>
+        <message>
+            <source>Your changes are kept when you select OK, after an administrator's password.</source>
+            <translation>[OK] を選択すると、管理者のパスワードの入力後に変更が保存されます。</translation>
+        </message>
+        <message>
+            <source>Your changes are kept when you select OK.</source>
+            <translation>[OK] を選択すると、変更が保存されます。</translation>
+        </message>
+    </context>
+    <context>
         <name>Sharer</name>
         <message>
             <source>That way of sharing is not available any more. Pick another from the Share menu.</source>
@@ -2652,6 +3409,80 @@
             <source>Sidebar width</source>
             <translation>サイドバーの幅</translation>
         </message>
+        <message>
+            <source>Expanded</source>
+            <translation>展開</translation>
+        </message>
+        <message>
+            <source>Collapsed</source>
+            <translation>折りたたみ</translation>
+        </message>
+    </context>
+    <context>
+        <name>SignaturesPage</name>
+        <message>
+            <source>Signature list</source>
+            <translation>署名の一覧</translation>
+        </message>
+        <message>
+            <source>Name of signer</source>
+            <translation>署名者名</translation>
+        </message>
+        <message>
+            <source>Digest algorithm</source>
+            <translation>ダイジェスト アルゴリズム</translation>
+        </message>
+        <message>
+            <source>Timestamp</source>
+            <translation>タイムスタンプ</translation>
+        </message>
+        <message>
+            <source>Not available</source>
+            <translation>利用できません</translation>
+        </message>
+        <message>
+            <source>This digital signature is OK.</source>
+            <translation>このデジタル署名は正常です。</translation>
+        </message>
+        <message>
+            <source>This digital signature is not valid. The file may have been changed since it was signed, or the signer isn't one Wild OS trusts.</source>
+            <translation>このデジタル署名は無効です。署名後にファイルが変更されたか、署名者が Wild OS の信頼する署名者ではない可能性があります。</translation>
+        </message>
+        <message>
+            <source>Signed by</source>
+            <translation>署名者</translation>
+        </message>
+        <message>
+            <source>Issued by</source>
+            <translation>発行者</translation>
+        </message>
+        <message>
+            <source>Signing time</source>
+            <translation>署名時刻</translation>
+        </message>
+        <message>
+            <source>Checked against the certificate authorities Wild OS trusts, without going online, so a certificate withdrawn since is not caught.</source>
+            <translation>Wild OS が信頼する証明機関に対してオフラインで確認しているため、その後に失効した証明書は検出されません。</translation>
+        </message>
+    </context>
+    <context>
+        <name>Stars</name>
+        <message>
+            <source>Rating</source>
+            <translation>評価</translation>
+        </message>
+        <message>
+            <source>Multiple values</source>
+            <translation>複数の値</translation>
+        </message>
+        <message>
+            <source>%1 of 5 stars</source>
+            <translation>5 つ星中 %1</translation>
+        </message>
+        <message>
+            <source>Unrated</source>
+            <translation>評価なし</translation>
+        </message>
     </context>
     <context>
         <name>StatusBar</name>
@@ -2686,6 +3517,99 @@
             <translation>
                 <numerusform>%Ln 個の項目を選択</numerusform>
             </translation>
+        </message>
+        <message>
+            <source>Showing the first %L1 results. Add words or filters to narrow the search.</source>
+            <translation>最初の %L1 件の結果を表示しています。検索を絞り込むには、語句やフィルターを追加してください。</translation>
+        </message>
+    </context>
+    <context>
+        <name>TagsField</name>
+        <message>
+            <source>Add a tag</source>
+            <translation>タグの追加</translation>
+        </message>
+        <message>
+            <source>Remove %1</source>
+            <translation>%1 を削除</translation>
+        </message>
+        <message>
+            <source>Tags</source>
+            <translation>タグ</translation>
+        </message>
+        <message>
+            <source>Suggested tags</source>
+            <translation>おすすめのタグ</translation>
+        </message>
+    </context>
+    <context>
+        <name>UserDetails</name>
+        <message>
+            <source>(Multiple values)</source>
+            <translation>(複数の値)</translation>
+        </message>
+        <message>
+            <source>Title</source>
+            <translation>タイトル</translation>
+        </message>
+        <message>
+            <source>Add a title</source>
+            <translation>タイトルの追加</translation>
+        </message>
+        <message>
+            <source>Rating</source>
+            <translation>評価</translation>
+        </message>
+        <message>
+            <source>Tags</source>
+            <translation>タグ</translation>
+        </message>
+        <message>
+            <source>Add a tag</source>
+            <translation>タグの追加</translation>
+        </message>
+        <message>
+            <source>Comments</source>
+            <translation>コメント</translation>
+        </message>
+        <message>
+            <source>Add comments</source>
+            <translation>コメントの追加</translation>
+        </message>
+        <message>
+            <source>Authors</source>
+            <translation>作成者</translation>
+        </message>
+        <message>
+            <source>Add an author</source>
+            <translation>作成者の追加</translation>
+        </message>
+    </context>
+    <context>
+        <name>UserMeta</name>
+        <message>
+            <source>Tags, ratings and comments can only be kept on items stored on this computer.</source>
+            <translation>タグ、評価、コメントは、このコンピューターに保存されている項目にのみ保持できます。</translation>
+        </message>
+        <message>
+            <source>This drive can't keep tags, ratings or comments. Drives formatted as FAT32 or exFAT, and network folders, have nowhere to store them.</source>
+            <translation>このドライブにはタグ、評価、コメントを保持できません。FAT32 または exFAT でフォーマットされたドライブとネットワーク フォルダーには、保存する場所がありません。</translation>
+        </message>
+        <message>
+            <source>You can't change this item, so its tags and rating can't be changed either.</source>
+            <translation>この項目は変更できないため、タグと評価も変更できません。</translation>
+        </message>
+        <message>
+            <source>You can't change some of these items, so their tags and ratings can't be changed either.</source>
+            <translation>これらの項目の一部は変更できないため、タグと評価も変更できません。</translation>
+        </message>
+        <message>
+            <source>That is too long to keep with the file. Try something shorter.</source>
+            <translation>長すぎるため、ファイルと一緒に保持できません。短くしてください。</translation>
+        </message>
+        <message>
+            <source>The details couldn't be saved.</source>
+            <translation>詳細を保存できませんでした。</translation>
         </message>
     </context>
     <context>

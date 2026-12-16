@@ -37,6 +37,135 @@
         </message>
     </context>
     <context>
+        <name>CloudBadge</name>
+        <message>
+            <source>Available when online</source>
+            <translation>متوفر عند الاتصال بالإنترنت</translation>
+        </message>
+        <message>
+            <source>Available on this device</source>
+            <translation>متوفر على هذا الجهاز</translation>
+        </message>
+        <message>
+            <source>Always available on this device</source>
+            <translation>متوفر دائمًا على هذا الجهاز</translation>
+        </message>
+        <message>
+            <source>Sync pending</source>
+            <translation>المزامنة معلّقة</translation>
+        </message>
+    </context>
+    <context>
+        <name>CloudDriveDialog</name>
+        <message>
+            <source>Add a cloud drive</source>
+            <translation>إضافة محرك أقراص سحابي</translation>
+        </message>
+        <message>
+            <source>Your files show in a folder in Home and stay online until you open them.</source>
+            <translation>تظهر ملفاتك في مجلد داخل المجلد الشخصي، وتبقى على الإنترنت إلى أن تفتحها.</translation>
+        </message>
+        <message>
+            <source>Sign in and allow access in your browser, then come back here.</source>
+            <translation>سجّل الدخول واسمح بالوصول في المستعرض، ثم عد إلى هنا.</translation>
+        </message>
+        <message>
+            <source>Connecting your drive…</source>
+            <translation>جارٍ توصيل محرك الأقراص…</translation>
+        </message>
+        <message>
+            <source>A Microsoft account, personal or from work or school</source>
+            <translation>حساب Microsoft، شخصي أو حساب العمل أو المؤسسة التعليمية</translation>
+        </message>
+        <message>
+            <source>A Google account</source>
+            <translation>حساب Google</translation>
+        </message>
+        <message>
+            <source>A Dropbox account</source>
+            <translation>حساب Dropbox</translation>
+        </message>
+        <message>
+            <source>Waiting for you to sign in…</source>
+            <translation>في انتظار تسجيل دخولك…</translation>
+        </message>
+        <message>
+            <source>Opening %1…</source>
+            <translation>جارٍ فتح %1…</translation>
+        </message>
+        <message>
+            <source>If your browser didn't open, open this page in it: %1</source>
+            <translation>إذا لم يفتح المستعرض، فافتح فيه هذه الصفحة: %1</translation>
+        </message>
+        <message>
+            <source>Cloud drives need rclone, which is not installed on this PC.</source>
+            <translation>تحتاج محركات الأقراص السحابية إلى rclone، وهو غير مثبّت على هذا الكمبيوتر.</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>إلغاء الأمر</translation>
+        </message>
+        <message>
+            <source>Sign in</source>
+            <translation>تسجيل الدخول</translation>
+        </message>
+        <message>
+            <source>Open sign-in page</source>
+            <translation>فتح صفحة تسجيل الدخول</translation>
+        </message>
+    </context>
+    <context>
+        <name>CloudDrives</name>
+        <message>
+            <source>Cloud drives can't be used on this PC right now. Restart it and try again.</source>
+            <translation>لا يمكن استخدام محركات الأقراص السحابية على هذا الكمبيوتر حاليًا. أعد تشغيله وحاول مرة أخرى.</translation>
+        </message>
+        <message>
+            <source>Cloud drives need rclone, which is not installed on this PC.</source>
+            <translation>تحتاج محركات الأقراص السحابية إلى rclone، وهو غير مثبّت على هذا الكمبيوتر.</translation>
+        </message>
+        <message>
+            <source>You weren't signed in. Try again, and finish signing in in your browser.</source>
+            <translation>لم يتم تسجيل دخولك. حاول مرة أخرى، وأكمل تسجيل الدخول في المستعرض.</translation>
+        </message>
+        <message>
+            <source>You're signed in, but the drive couldn't connect. Check that you're online, then open it from the sidebar.</source>
+            <translation>تم تسجيل دخولك، لكن تعذّر توصيل محرك الأقراص. تحقق من اتصالك بالإنترنت، ثم افتحه من الشريط الجانبي.</translation>
+        </message>
+        <message>
+            <source>There's no free folder for this drive in your Home folder.</source>
+            <translation>لا يوجد مجلد متاح لمحرك الأقراص هذا في المجلد الشخصي.</translation>
+        </message>
+        <message>
+            <source>The cloud drive couldn't be added. Try again in a moment.</source>
+            <translation>تعذّرت إضافة محرك الأقراص السحابي. حاول مرة أخرى بعد قليل.</translation>
+        </message>
+        <message>
+            <source>%1 can't connect because its folder in Home isn't empty. Move what is in it somewhere else, then try again.</source>
+            <translation>لا يمكن توصيل %1 لأن مجلده في المجلد الشخصي ليس فارغًا. انقل ما فيه إلى مكان آخر، ثم حاول مرة أخرى.</translation>
+        </message>
+        <message>
+            <source>%1 couldn't connect. Check that you're online and try again.</source>
+            <translation>تعذّر توصيل %1. تحقق من اتصالك بالإنترنت وحاول مرة أخرى.</translation>
+        </message>
+        <message>
+            <source>%1 is still in use. Close any files or apps using it, then try again.</source>
+            <translation>لا يزال %1 قيد الاستخدام. أغلق أي ملفات أو تطبيقات تستخدمه، ثم حاول مرة أخرى.</translation>
+        </message>
+        <message>
+            <source>Some files in %1 haven't finished uploading. Connect it and wait for them, then remove it.</source>
+            <translation>لم يكتمل تحميل بعض الملفات في %1. وصّله وانتظر اكتمالها، ثم أزله.</translation>
+        </message>
+        <message>
+            <source>%1 couldn't be removed. Try again in a moment.</source>
+            <translation>تعذّرت إزالة %1. حاول مرة أخرى بعد قليل.</translation>
+        </message>
+        <message>
+            <source>Some files are still uploading, so they stay on this PC until they're done.</source>
+            <translation>لا يزال تحميل بعض الملفات جاريًا، لذلك ستبقى على هذا الكمبيوتر إلى أن يكتمل.</translation>
+        </message>
+    </context>
+    <context>
         <name>CommandBar</name>
         <message>
             <source>New</source>
@@ -102,6 +231,18 @@
             <source>Rewind</source>
             <translation>الرجوع بالزمن</translation>
         </message>
+        <message>
+            <source>Collection</source>
+            <translation>المجموعة</translation>
+        </message>
+        <message>
+            <source>Search options</source>
+            <translation>خيارات البحث</translation>
+        </message>
+        <message>
+            <source>Close search</source>
+            <translation>إغلاق البحث</translation>
+        </message>
     </context>
     <context>
         <name>ComputerView</name>
@@ -140,6 +281,89 @@
         <message>
             <source>Eject %1</source>
             <translation>إخراج %1</translation>
+        </message>
+    </context>
+    <context>
+        <name>CustomizePage</name>
+        <message>
+            <source>General items</source>
+            <translation>عناصر عامة</translation>
+        </message>
+        <message>
+            <source>Documents</source>
+            <translation>المستندات</translation>
+        </message>
+        <message>
+            <source>Pictures</source>
+            <translation>الصور</translation>
+        </message>
+        <message>
+            <source>Music</source>
+            <translation>الموسيقى</translation>
+        </message>
+        <message>
+            <source>Videos</source>
+            <translation>مقاطع الفيديو</translation>
+        </message>
+        <message>
+            <source>What kind of folder do you want?</source>
+            <translation>ما نوع المجلد الذي تريده؟</translation>
+        </message>
+        <message>
+            <source>Optimise this folder for</source>
+            <translation>تحسين هذا المجلد لـ</translation>
+        </message>
+        <message>
+            <source>Also apply this template to all subfolders</source>
+            <translation>تطبيق هذا القالب أيضًا على كل المجلدات الفرعية</translation>
+        </message>
+        <message>
+            <source>Opens with the view chosen for photo and video folders, large icons unless another was applied to all of them.</source>
+            <translation>يُفتح بطريقة العرض المختارة لمجلدات الصور والفيديو، وهي الأيقونات الكبيرة ما لم تُطبَّق طريقة أخرى عليها كلها.</translation>
+        </message>
+        <message>
+            <source>Opens with the view chosen for everyday folders, medium icons unless another was applied to all of them.</source>
+            <translation>يُفتح بطريقة العرض المختارة للمجلدات العادية، وهي الأيقونات المتوسطة ما لم تُطبَّق طريقة أخرى عليها كلها.</translation>
+        </message>
+        <message>
+            <source>Folder pictures</source>
+            <translation>صور المجلدات</translation>
+        </message>
+        <message>
+            <source>Choose a picture to show on this folder's icon in large icon views.</source>
+            <translation>اختر صورة لإظهارها على أيقونة هذا المجلد في طرق العرض بالأيقونات الكبيرة.</translation>
+        </message>
+        <message>
+            <source>Choose file…</source>
+            <translation>اختيار ملف…</translation>
+        </message>
+        <message>
+            <source>Restore default</source>
+            <translation>استعادة الافتراضي</translation>
+        </message>
+        <message>
+            <source>Folder icons</source>
+            <translation>أيقونات المجلدات</translation>
+        </message>
+        <message>
+            <source>Change the icon the folder shows in every view. Other apps that follow KDE's folder settings show it too.</source>
+            <translation>غيّر الأيقونة التي يظهرها المجلد في كل طرق العرض. تظهرها أيضًا التطبيقات الأخرى التي تتبع إعدادات مجلدات KDE.</translation>
+        </message>
+        <message>
+            <source>Change icon…</source>
+            <translation>تغيير الأيقونة…</translation>
+        </message>
+        <message>
+            <source>Restore defaults</source>
+            <translation>استعادة الإعدادات الافتراضية</translation>
+        </message>
+        <message>
+            <source>Icons</source>
+            <translation>الأيقونات</translation>
+        </message>
+        <message>
+            <source>Browse…</source>
+            <translation>استعراض…</translation>
         </message>
     </context>
     <context>
@@ -341,6 +565,14 @@
             <source>%1 could not be disconnected. Try again in a moment.</source>
             <translation>تعذر قطع اتصال %1. حاول مرة أخرى بعد لحظات.</translation>
         </message>
+        <message>
+            <source>Cloud</source>
+            <translation>السحابة</translation>
+        </message>
+        <message>
+            <source>Portable device</source>
+            <translation>جهاز محمول</translation>
+        </message>
     </context>
     <context>
         <name>EmptyState</name>
@@ -375,6 +607,10 @@
         <message>
             <source>Continue</source>
             <translation>متابعة</translation>
+        </message>
+        <message>
+            <source>No pictures or videos here yet. Add folders with Collection &gt; Manage collection.</source>
+            <translation>لا توجد صور أو مقاطع فيديو هنا بعد. أضف مجلدات من المجموعة &gt; إدارة المجموعة.</translation>
         </message>
     </context>
     <context>
@@ -849,6 +1085,10 @@
                 <numerusform>تعذّر نقل %n رابط إلى مجلدات، لأن ذلك المكان لا يقبل الروابط. ما زالت في مكانها.</numerusform>
             </translation>
         </message>
+        <message>
+            <source>You cannot save in this folder, so the compressed file has nowhere to go. Copy the items somewhere of yours first.</source>
+            <translation>لا يمكنك الحفظ في هذا المجلد، لذلك لا يوجد مكان للملف المضغوط. انسخ العناصر أولاً إلى مكان خاص بك.</translation>
+        </message>
     </context>
     <context>
         <name>FilesView</name>
@@ -1081,14 +1321,6 @@
             <translation>استخراج هنا</translation>
         </message>
         <message>
-            <source>Compress to ZIP file</source>
-            <translation>ضغط إلى ملف ZIP</translation>
-        </message>
-        <message>
-            <source>Compress…</source>
-            <translation>ضغط…</translation>
-        </message>
-        <message>
             <source>Remove personal details</source>
             <translation>إزالة التفاصيل الشخصية</translation>
         </message>
@@ -1289,10 +1521,6 @@
             <translation>هل تريد مسح سجل الملفات؟</translation>
         </message>
         <message>
-            <source>Home will forget the files you opened recently and the folders you open most. Start's recommended files are cleared too. Your files and favourites stay as they are.</source>
-            <translation>ستنسى الرئيسية الملفات التي فتحتها مؤخرًا والمجلدات التي تفتحها أكثر من غيرها. وتُمسح الملفات الموصى بها في ابدأ أيضًا. تبقى ملفاتك ومفضلتك كما هي.</translation>
-        </message>
-        <message>
             <source>Clear</source>
             <translation>مسح</translation>
         </message>
@@ -1303,6 +1531,269 @@
         <message>
             <source>Move down</source>
             <translation>نقل لأسفل</translation>
+        </message>
+        <message>
+            <source>Compact view</source>
+            <translation>طريقة العرض المضغوطة</translation>
+        </message>
+        <message>
+            <source>Navigation pane</source>
+            <translation>جزء التنقل</translation>
+        </message>
+        <message>
+            <source>Preview pane</source>
+            <translation>جزء المعاينة</translation>
+        </message>
+        <message>
+            <source>Status bar</source>
+            <translation>شريط الحالة</translation>
+        </message>
+        <message>
+            <source>Expand to open folder</source>
+            <translation>توسيع إلى المجلد المفتوح</translation>
+        </message>
+        <message>
+            <source>Show all folders</source>
+            <translation>إظهار كل المجلدات</translation>
+        </message>
+        <message>
+            <source>Rating</source>
+            <translation>التقييم</translation>
+        </message>
+        <message>
+            <source>Tags</source>
+            <translation>العلامات</translation>
+        </message>
+        <message>
+            <source>Add a cloud drive…</source>
+            <translation>إضافة محرك أقراص سحابي…</translation>
+        </message>
+        <message>
+            <source>Calendar</source>
+            <translation>التقويم</translation>
+        </message>
+        <message>
+            <source>Contact</source>
+            <translation>جهة اتصال</translation>
+        </message>
+        <message>
+            <source>Document</source>
+            <translation>مستند</translation>
+        </message>
+        <message>
+            <source>Email</source>
+            <translation>البريد الإلكتروني</translation>
+        </message>
+        <message>
+            <source>Link</source>
+            <translation>ارتباط</translation>
+        </message>
+        <message>
+            <source>Music</source>
+            <translation>موسيقى</translation>
+        </message>
+        <message>
+            <source>Picture</source>
+            <translation>صورة</translation>
+        </message>
+        <message>
+            <source>Playlist</source>
+            <translation>قائمة تشغيل</translation>
+        </message>
+        <message>
+            <source>Program</source>
+            <translation>برنامج</translation>
+        </message>
+        <message>
+            <source>Video</source>
+            <translation>فيديو</translation>
+        </message>
+        <message>
+            <source>Today</source>
+            <translation>اليوم</translation>
+        </message>
+        <message>
+            <source>Yesterday</source>
+            <translation>أمس</translation>
+        </message>
+        <message>
+            <source>This week</source>
+            <translation>هذا الأسبوع</translation>
+        </message>
+        <message>
+            <source>Last week</source>
+            <translation>الأسبوع الماضي</translation>
+        </message>
+        <message>
+            <source>This month</source>
+            <translation>هذا الشهر</translation>
+        </message>
+        <message>
+            <source>Last month</source>
+            <translation>الشهر الماضي</translation>
+        </message>
+        <message>
+            <source>This year</source>
+            <translation>هذا العام</translation>
+        </message>
+        <message>
+            <source>Last year</source>
+            <translation>العام الماضي</translation>
+        </message>
+        <message>
+            <source>Empty (0 KB)</source>
+            <translation>فارغ (0 KB)</translation>
+        </message>
+        <message>
+            <source>Tiny (0 to 16 KB)</source>
+            <translation>صغير جدًا (0 إلى 16 KB)</translation>
+        </message>
+        <message>
+            <source>Small (16 KB to 1 MB)</source>
+            <translation>صغير (16 KB إلى 1 MB)</translation>
+        </message>
+        <message>
+            <source>Medium (1 to 128 MB)</source>
+            <translation>متوسط (1 إلى 128 MB)</translation>
+        </message>
+        <message>
+            <source>Large (128 MB to 1 GB)</source>
+            <translation>كبير (128 MB إلى 1 GB)</translation>
+        </message>
+        <message>
+            <source>Huge (1 to 4 GB)</source>
+            <translation>ضخم (1 إلى 4 GB)</translation>
+        </message>
+        <message>
+            <source>Gigantic (over 4 GB)</source>
+            <translation>هائل (أكثر من 4 GB)</translation>
+        </message>
+        <message>
+            <source>Folder path</source>
+            <translation>مسار المجلد</translation>
+        </message>
+        <message>
+            <source>Clear search history</source>
+            <translation>مسح سجل البحث</translation>
+        </message>
+        <message>
+            <source>Kind</source>
+            <translation>النوع</translation>
+        </message>
+        <message>
+            <source>Other properties</source>
+            <translation>خصائص أخرى</translation>
+        </message>
+        <message>
+            <source>Recent searches</source>
+            <translation>عمليات البحث الأخيرة</translation>
+        </message>
+        <message>
+            <source>Advanced options</source>
+            <translation>خيارات متقدمة</translation>
+        </message>
+        <message>
+            <source>File contents</source>
+            <translation>محتويات الملفات</translation>
+        </message>
+        <message>
+            <source>Change indexed locations</source>
+            <translation>تغيير المواقع المفهرسة</translation>
+        </message>
+        <message>
+            <source>Connect</source>
+            <translation>توصيل</translation>
+        </message>
+        <message>
+            <source>Remove</source>
+            <translation>إزالة</translation>
+        </message>
+        <message>
+            <source>Move tab to new window</source>
+            <translation>نقل علامة التبويب إلى نافذة جديدة</translation>
+        </message>
+        <message>
+            <source>Always keep on this device</source>
+            <translation>الاحتفاظ دائمًا على هذا الجهاز</translation>
+        </message>
+        <message>
+            <source>Free up space</source>
+            <translation>تحرير مساحة</translation>
+        </message>
+        <message>
+            <source>ZIP File</source>
+            <translation>ملف ZIP</translation>
+        </message>
+        <message>
+            <source>7z File</source>
+            <translation>ملف 7z</translation>
+        </message>
+        <message>
+            <source>TAR File</source>
+            <translation>ملف TAR</translation>
+        </message>
+        <message>
+            <source>Additional options</source>
+            <translation>خيارات إضافية</translation>
+        </message>
+        <message>
+            <source>Compress to</source>
+            <translation>ضغط إلى</translation>
+        </message>
+        <message>
+            <source>Manage collection</source>
+            <translation>إدارة المجموعة</translation>
+        </message>
+        <message>
+            <source>Collapse</source>
+            <translation>طي</translation>
+        </message>
+        <message>
+            <source>Expand</source>
+            <translation>توسيع</translation>
+        </message>
+        <message>
+            <source>All collections</source>
+            <translation>كل المجموعات</translation>
+        </message>
+        <message>
+            <source>Pane width</source>
+            <translation>عرض الجزء</translation>
+        </message>
+        <message>
+            <source>Home will forget the files you opened recently and the folders you open most. Start's recommended files and recent searches are cleared too. Your files and favourites stay as they are.</source>
+            <translation>ستنسى الرئيسية الملفات التي فتحتها مؤخرًا والمجلدات التي تفتحها أكثر من غيرها. ويتم أيضًا مسح الملفات الموصى بها في قائمة البدء وعمليات البحث الأخيرة. تبقى ملفاتك ومفضلاتك كما هي.</translation>
+        </message>
+        <message>
+            <source>Remove this cloud drive?</source>
+            <translation>هل تريد إزالة محرك الأقراص السحابي هذا؟</translation>
+        </message>
+        <message>
+            <source>Files will sign out of it and forget the copies kept on this PC. Everything stays in the cloud, and you can add the drive again at any time.</source>
+            <translation>سيسجّل تطبيق الملفات الخروج منه وينسى النسخ المحفوظة على هذا الكمبيوتر. يبقى كل شيء في السحابة، ويمكنك إضافة محرك الأقراص مرة أخرى في أي وقت.</translation>
+        </message>
+    </context>
+    <context>
+        <name>FolderLook</name>
+        <message>
+            <source>Pictures (%1)</source>
+            <translation>الصور (%1)</translation>
+        </message>
+        <message>
+            <source>Choose a picture for this folder</source>
+            <translation>اختر صورة لهذا المجلد</translation>
+        </message>
+        <message>
+            <source>That file isn't a picture Files can show.</source>
+            <translation>هذا الملف ليس صورة يمكن لتطبيق الملفات عرضها.</translation>
+        </message>
+        <message>
+            <source>Choose an icon for this folder</source>
+            <translation>اختر أيقونة لهذا المجلد</translation>
+        </message>
+        <message>
+            <source>The picture couldn't be copied into the folder.</source>
+            <translation>تعذّر نسخ الصورة إلى المجلد.</translation>
         </message>
     </context>
     <context>
@@ -1555,6 +2046,76 @@
             <source>Recent</source>
             <translation>الأخيرة</translation>
         </message>
+        <message>
+            <source>Tags</source>
+            <translation>العلامات</translation>
+        </message>
+        <message>
+            <source>Rating</source>
+            <translation>التقييم</translation>
+        </message>
+        <message>
+            <source>Gallery</source>
+            <translation>المعرض</translation>
+        </message>
+        <message>
+            <source>Date taken</source>
+            <translation>تاريخ الالتقاط</translation>
+        </message>
+        <message>
+            <source>Cloud drive</source>
+            <translation>محرك أقراص سحابي</translation>
+        </message>
+        <message>
+            <source>Portable device</source>
+            <translation>جهاز محمول</translation>
+        </message>
+        <message>
+            <source>Files stay online until you open them</source>
+            <translation>تبقى الملفات على الإنترنت إلى أن تفتحها</translation>
+        </message>
+        <message>
+            <source>Disconnected, open it to connect</source>
+            <translation>غير متصل، افتحه للاتصال</translation>
+        </message>
+        <message>
+            <source>Connected by USB</source>
+            <translation>متصل عبر USB</translation>
+        </message>
+        <message>
+            <source>Unrated</source>
+            <translation>غير مُقيَّم</translation>
+        </message>
+        <message>
+            <source>1 star</source>
+            <translation>نجمة واحدة</translation>
+        </message>
+        <message numerus="yes">
+            <source>%Ln stars</source>
+            <translation>
+                <numerusform>%Ln نجمة</numerusform>
+                <numerusform>%Ln نجمة</numerusform>
+                <numerusform>%Ln نجمتان</numerusform>
+                <numerusform>%Ln نجمات</numerusform>
+                <numerusform>%Ln نجمة</numerusform>
+                <numerusform>%Ln نجمة</numerusform>
+            </translation>
+        </message>
+        <message>
+            <source>Unspecified</source>
+            <translation>غير محدد</translation>
+        </message>
+        <message>
+            <source>Date unknown</source>
+            <translation>تاريخ غير معروف</translation>
+        </message>
+    </context>
+    <context>
+        <name>FolderTree</name>
+        <message>
+            <source>Desktop</source>
+            <translation>سطح المكتب</translation>
+        </message>
     </context>
     <context>
         <name>Format</name>
@@ -1793,6 +2354,59 @@
         <message>
             <source>Open drive</source>
             <translation>فتح محرك الأقراص</translation>
+        </message>
+    </context>
+    <context>
+        <name>Gallery</name>
+        <message>
+            <source>Pictures</source>
+            <translation>الصور</translation>
+        </message>
+        <message>
+            <source>Add folder to Gallery</source>
+            <translation>إضافة مجلد إلى المعرض</translation>
+        </message>
+    </context>
+    <context>
+        <name>GalleryCollectionDialog</name>
+        <message>
+            <source>Gallery locations</source>
+            <translation>مواقع المعرض</translation>
+        </message>
+        <message>
+            <source>Gallery shows the pictures and videos in these folders and every folder inside them.</source>
+            <translation>يعرض المعرض الصور ومقاطع الفيديو الموجودة في هذه المجلدات وفي كل مجلد بداخلها.</translation>
+        </message>
+        <message>
+            <source>No folders yet.</source>
+            <translation>لا توجد مجلدات بعد.</translation>
+        </message>
+        <message>
+            <source>Remove</source>
+            <translation>إزالة</translation>
+        </message>
+        <message>
+            <source>Remove %1</source>
+            <translation>إزالة %1</translation>
+        </message>
+        <message>
+            <source>Add folder</source>
+            <translation>إضافة مجلد</translation>
+        </message>
+        <message>
+            <source>Done</source>
+            <translation>تم</translation>
+        </message>
+    </context>
+    <context>
+        <name>GalleryView</name>
+        <message>
+            <source>%1, %2</source>
+            <translation>%1، %2</translation>
+        </message>
+        <message>
+            <source>Timeline</source>
+            <translation>المخطط الزمني</translation>
         </message>
     </context>
     <context>
@@ -2040,6 +2654,17 @@
         </message>
     </context>
     <context>
+        <name>Permissions</name>
+        <message>
+            <source>Everyone else</source>
+            <translation>كل الآخرين</translation>
+        </message>
+        <message>
+            <source>The permissions couldn't be changed. You may need an administrator's permission.</source>
+            <translation>تعذّر تغيير الأذونات. قد تحتاج إلى إذن المسؤول.</translation>
+        </message>
+    </context>
+    <context>
         <name>PlacesModel</name>
         <message>
             <source>Home</source>
@@ -2080,6 +2705,56 @@
         <message>
             <source>Phone</source>
             <translation>الهاتف</translation>
+        </message>
+        <message>
+            <source>Gallery</source>
+            <translation>المعرض</translation>
+        </message>
+    </context>
+    <context>
+        <name>PreviewArea</name>
+        <message>
+            <source>Loading preview…</source>
+            <translation>جارٍ تحميل المعاينة…</translation>
+        </message>
+        <message>
+            <source>Pause</source>
+            <translation>إيقاف مؤقت</translation>
+        </message>
+        <message>
+            <source>Play</source>
+            <translation>تشغيل</translation>
+        </message>
+        <message>
+            <source>Position</source>
+            <translation>الموضع</translation>
+        </message>
+        <message>
+            <source>This cannot be played here.</source>
+            <translation>لا يمكن تشغيل هذا هنا.</translation>
+        </message>
+        <message>
+            <source>Showing the first 200 KB. Open the file to read the rest.</source>
+            <translation>يتم عرض أول 200 KB. افتح الملف لقراءة الباقي.</translation>
+        </message>
+        <message>
+            <source>No preview available.</source>
+            <translation>لا تتوفر معاينة.</translation>
+        </message>
+        <message>
+            <source>Modified %1</source>
+            <translation>تم التعديل في %1</translation>
+        </message>
+    </context>
+    <context>
+        <name>PreviewPane</name>
+        <message>
+            <source>Select a single file to preview.</source>
+            <translation>حدد ملفًا واحدًا لمعاينته.</translation>
+        </message>
+        <message>
+            <source>Select a file to preview.</source>
+            <translation>حدد ملفًا لمعاينته.</translation>
         </message>
     </context>
     <context>
@@ -2227,18 +2902,6 @@
             <translation>تغيير من يمكنه</translation>
         </message>
         <message>
-            <source>On this computer</source>
-            <translation>على هذا الكمبيوتر</translation>
-        </message>
-        <message>
-            <source>Other people who use this computer can open it</source>
-            <translation>يمكن للأشخاص الآخرين الذين يستخدمون هذا الكمبيوتر فتحه</translation>
-        </message>
-        <message>
-            <source>Only %1, who owns it, can change this.</source>
-            <translation>فقط %1، مالكه، يمكنه تغيير هذا.</translation>
-        </message>
-        <message>
             <source>On your network</source>
             <translation>على شبكتك</translation>
         </message>
@@ -2294,6 +2957,18 @@
             <source>OK</source>
             <translation>موافق</translation>
         </message>
+        <message>
+            <source>Digital Signatures</source>
+            <translation>التواقيع الرقمية</translation>
+        </message>
+        <message>
+            <source>Security</source>
+            <translation>الأمان</translation>
+        </message>
+        <message>
+            <source>Customise</source>
+            <translation>تخصيص</translation>
+        </message>
     </context>
     <context>
         <name>QuickAccess</name>
@@ -2323,30 +2998,6 @@
         <message>
             <source>Open with…</source>
             <translation>فتح باستخدام…</translation>
-        </message>
-        <message>
-            <source>Pause</source>
-            <translation>إيقاف مؤقت</translation>
-        </message>
-        <message>
-            <source>Play</source>
-            <translation>تشغيل</translation>
-        </message>
-        <message>
-            <source>Position</source>
-            <translation>الموضع</translation>
-        </message>
-        <message>
-            <source>This cannot be played here.</source>
-            <translation>لا يمكن تشغيل هذا هنا.</translation>
-        </message>
-        <message>
-            <source>Showing the first 200 KB. Open the file to read the rest.</source>
-            <translation>يعرض أول 200 KB. افتح الملف لقراءة الباقي.</translation>
-        </message>
-        <message>
-            <source>Modified %1</source>
-            <translation>تاريخ التعديل %1</translation>
         </message>
     </context>
     <context>
@@ -2644,6 +3295,117 @@
         </message>
     </context>
     <context>
+        <name>SecurityPage</name>
+        <message>
+            <source>Full control</source>
+            <translation>تحكم كامل</translation>
+        </message>
+        <message>
+            <source>Modify</source>
+            <translation>تعديل</translation>
+        </message>
+        <message>
+            <source>Read &amp; execute</source>
+            <translation>قراءة وتنفيذ</translation>
+        </message>
+        <message>
+            <source>Read</source>
+            <translation>قراءة</translation>
+        </message>
+        <message>
+            <source>Write</source>
+            <translation>كتابة</translation>
+        </message>
+        <message>
+            <source>This drive doesn't keep Linux permissions, so everyone who can open the drive can open and change what is on it. Drives formatted as FAT32, exFAT or NTFS, and network folders, work this way.</source>
+            <translation>لا يحتفظ محرك الأقراص هذا بأذونات Linux، لذلك يمكن لأي شخص يستطيع فتح محرك الأقراص أن يفتح محتوياته ويغيّرها. هكذا تعمل محركات الأقراص المهيأة بنظام FAT32 أو exFAT أو NTFS، وكذلك مجلدات الشبكة.</translation>
+        </message>
+        <message>
+            <source>Permissions can only be shown for items stored on this computer.</source>
+            <translation>لا يمكن عرض الأذونات إلا للعناصر المخزنة على هذا الكمبيوتر.</translation>
+        </message>
+        <message>
+            <source>Object name</source>
+            <translation>اسم الكائن</translation>
+        </message>
+        <message>
+            <source>Owner</source>
+            <translation>المالك</translation>
+        </message>
+        <message>
+            <source>Change</source>
+            <translation>تغيير</translation>
+        </message>
+        <message>
+            <source>No one else has an account on this computer</source>
+            <translation>لا يوجد أي شخص آخر لديه حساب على هذا الكمبيوتر</translation>
+        </message>
+        <message>
+            <source>Group or user names</source>
+            <translation>أسماء المجموعات أو المستخدمين</translation>
+        </message>
+        <message>
+            <source>%1, owner</source>
+            <translation>%1، المالك</translation>
+        </message>
+        <message>
+            <source>%1, the item's group</source>
+            <translation>%1، مجموعة العنصر</translation>
+        </message>
+        <message>
+            <source>Add…</source>
+            <translation>إضافة…</translation>
+        </message>
+        <message>
+            <source>Everyone on this computer is already listed</source>
+            <translation>كل من على هذا الكمبيوتر مدرج بالفعل</translation>
+        </message>
+        <message>
+            <source>Remove</source>
+            <translation>إزالة</translation>
+        </message>
+        <message>
+            <source>Permissions for %1</source>
+            <translation>أذونات %1</translation>
+        </message>
+        <message>
+            <source>everyone else</source>
+            <translation>كل الآخرين</translation>
+        </message>
+        <message>
+            <source>Allow</source>
+            <translation>سماح</translation>
+        </message>
+        <message>
+            <source>Allow %1</source>
+            <translation>سماح %1</translation>
+        </message>
+        <message>
+            <source>Administrators can always open and change it.</source>
+            <translation>يمكن للمسؤولين دائمًا فتحه وتغييره.</translation>
+        </message>
+        <message>
+            <source>Only %1, who owns it, can change the permissions of the people and groups added to it.</source>
+            <translation>يمكن لـ %1 فقط، وهو المالك، تغيير أذونات الأشخاص والمجموعات المضافة إليه.</translation>
+        </message>
+        <message>
+            <source>To change permissions, select Edit.</source>
+            <translation>لتغيير الأذونات، حدد تحرير.</translation>
+        </message>
+        <message>
+            <source>Edit…</source>
+            <translation>تحرير…</translation>
+        </message>
+        <message>
+            <source>Your changes are kept when you select OK, after an administrator's password.</source>
+            <translation>يتم الاحتفاظ بتغييراتك عند تحديد موافق، بعد إدخال كلمة مرور المسؤول.</translation>
+        </message>
+        <message>
+            <source>Your changes are kept when you select OK.</source>
+            <translation>يتم الاحتفاظ بتغييراتك عند تحديد موافق.</translation>
+        </message>
+    </context>
+    <context>
         <name>Sharer</name>
         <message>
             <source>That way of sharing is not available any more. Pick another from the Share menu.</source>
@@ -2707,6 +3469,80 @@
             <source>Sidebar width</source>
             <translation>عرض الشريط الجانبي</translation>
         </message>
+        <message>
+            <source>Expanded</source>
+            <translation>موسَّع</translation>
+        </message>
+        <message>
+            <source>Collapsed</source>
+            <translation>مطوي</translation>
+        </message>
+    </context>
+    <context>
+        <name>SignaturesPage</name>
+        <message>
+            <source>Signature list</source>
+            <translation>قائمة التواقيع</translation>
+        </message>
+        <message>
+            <source>Name of signer</source>
+            <translation>اسم الموقِّع</translation>
+        </message>
+        <message>
+            <source>Digest algorithm</source>
+            <translation>خوارزمية الملخص</translation>
+        </message>
+        <message>
+            <source>Timestamp</source>
+            <translation>الطابع الزمني</translation>
+        </message>
+        <message>
+            <source>Not available</source>
+            <translation>غير متوفر</translation>
+        </message>
+        <message>
+            <source>This digital signature is OK.</source>
+            <translation>هذا التوقيع الرقمي سليم.</translation>
+        </message>
+        <message>
+            <source>This digital signature is not valid. The file may have been changed since it was signed, or the signer isn't one Wild OS trusts.</source>
+            <translation>هذا التوقيع الرقمي غير صالح. ربما تم تغيير الملف بعد توقيعه، أو أن الموقِّع ليس ممن يثق بهم Wild OS.</translation>
+        </message>
+        <message>
+            <source>Signed by</source>
+            <translation>الموقِّع</translation>
+        </message>
+        <message>
+            <source>Issued by</source>
+            <translation>جهة الإصدار</translation>
+        </message>
+        <message>
+            <source>Signing time</source>
+            <translation>وقت التوقيع</translation>
+        </message>
+        <message>
+            <source>Checked against the certificate authorities Wild OS trusts, without going online, so a certificate withdrawn since is not caught.</source>
+            <translation>تم التحقق مقابل جهات إصدار الشهادات التي يثق بها Wild OS دون الاتصال بالإنترنت، لذلك لا تُكتشف الشهادة التي أُلغيت منذ ذلك الحين.</translation>
+        </message>
+    </context>
+    <context>
+        <name>Stars</name>
+        <message>
+            <source>Rating</source>
+            <translation>التقييم</translation>
+        </message>
+        <message>
+            <source>Multiple values</source>
+            <translation>قيم متعددة</translation>
+        </message>
+        <message>
+            <source>%1 of 5 stars</source>
+            <translation>%1 من 5 نجوم</translation>
+        </message>
+        <message>
+            <source>Unrated</source>
+            <translation>غير مُقيَّم</translation>
+        </message>
     </context>
     <context>
         <name>StatusBar</name>
@@ -2751,6 +3587,99 @@
                 <numerusform>%Ln عنصرًا محددًا</numerusform>
                 <numerusform>%Ln عنصر محدد</numerusform>
             </translation>
+        </message>
+        <message>
+            <source>Showing the first %L1 results. Add words or filters to narrow the search.</source>
+            <translation>يتم عرض أول %L1 نتيجة. أضف كلمات أو عوامل تصفية لتضييق نطاق البحث.</translation>
+        </message>
+    </context>
+    <context>
+        <name>TagsField</name>
+        <message>
+            <source>Add a tag</source>
+            <translation>إضافة علامة</translation>
+        </message>
+        <message>
+            <source>Remove %1</source>
+            <translation>إزالة %1</translation>
+        </message>
+        <message>
+            <source>Tags</source>
+            <translation>العلامات</translation>
+        </message>
+        <message>
+            <source>Suggested tags</source>
+            <translation>العلامات المقترحة</translation>
+        </message>
+    </context>
+    <context>
+        <name>UserDetails</name>
+        <message>
+            <source>(Multiple values)</source>
+            <translation>(قيم متعددة)</translation>
+        </message>
+        <message>
+            <source>Title</source>
+            <translation>العنوان</translation>
+        </message>
+        <message>
+            <source>Add a title</source>
+            <translation>إضافة عنوان</translation>
+        </message>
+        <message>
+            <source>Rating</source>
+            <translation>التقييم</translation>
+        </message>
+        <message>
+            <source>Tags</source>
+            <translation>العلامات</translation>
+        </message>
+        <message>
+            <source>Add a tag</source>
+            <translation>إضافة علامة</translation>
+        </message>
+        <message>
+            <source>Comments</source>
+            <translation>التعليقات</translation>
+        </message>
+        <message>
+            <source>Add comments</source>
+            <translation>إضافة تعليقات</translation>
+        </message>
+        <message>
+            <source>Authors</source>
+            <translation>المؤلفون</translation>
+        </message>
+        <message>
+            <source>Add an author</source>
+            <translation>إضافة مؤلف</translation>
+        </message>
+    </context>
+    <context>
+        <name>UserMeta</name>
+        <message>
+            <source>Tags, ratings and comments can only be kept on items stored on this computer.</source>
+            <translation>لا يمكن الاحتفاظ بالعلامات والتقييمات والتعليقات إلا للعناصر المخزنة على هذا الكمبيوتر.</translation>
+        </message>
+        <message>
+            <source>This drive can't keep tags, ratings or comments. Drives formatted as FAT32 or exFAT, and network folders, have nowhere to store them.</source>
+            <translation>لا يمكن لمحرك الأقراص هذا الاحتفاظ بالعلامات أو التقييمات أو التعليقات. لا يوجد مكان لتخزينها في محركات الأقراص المهيأة بنظام FAT32 أو exFAT ولا في مجلدات الشبكة.</translation>
+        </message>
+        <message>
+            <source>You can't change this item, so its tags and rating can't be changed either.</source>
+            <translation>لا يمكنك تغيير هذا العنصر، لذلك لا يمكن تغيير علاماته وتقييمه أيضًا.</translation>
+        </message>
+        <message>
+            <source>You can't change some of these items, so their tags and ratings can't be changed either.</source>
+            <translation>لا يمكنك تغيير بعض هذه العناصر، لذلك لا يمكن تغيير علاماتها وتقييماتها أيضًا.</translation>
+        </message>
+        <message>
+            <source>That is too long to keep with the file. Try something shorter.</source>
+            <translation>هذا طويل جدًا للاحتفاظ به مع الملف. جرّب نصًا أقصر.</translation>
+        </message>
+        <message>
+            <source>The details couldn't be saved.</source>
+            <translation>تعذّر حفظ التفاصيل.</translation>
         </message>
     </context>
     <context>

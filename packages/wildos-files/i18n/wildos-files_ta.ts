@@ -37,6 +37,135 @@
         </message>
     </context>
     <context>
+        <name>CloudBadge</name>
+        <message>
+            <source>Available when online</source>
+            <translation>ஆன்லைனில் இருக்கும்போது கிடைக்கும்</translation>
+        </message>
+        <message>
+            <source>Available on this device</source>
+            <translation>இந்தச் சாதனத்தில் கிடைக்கும்</translation>
+        </message>
+        <message>
+            <source>Always available on this device</source>
+            <translation>இந்தச் சாதனத்தில் எப்போதும் கிடைக்கும்</translation>
+        </message>
+        <message>
+            <source>Sync pending</source>
+            <translation>ஒத்திசைவு நிலுவையில் உள்ளது</translation>
+        </message>
+    </context>
+    <context>
+        <name>CloudDriveDialog</name>
+        <message>
+            <source>Add a cloud drive</source>
+            <translation>கிளவுட் டிரைவைச் சேர்</translation>
+        </message>
+        <message>
+            <source>Your files show in a folder in Home and stay online until you open them.</source>
+            <translation>உங்கள் கோப்புகள் முகப்பில் உள்ள ஒரு கோப்புறையில் காட்டப்படும், நீங்கள் திறக்கும் வரை ஆன்லைனிலேயே இருக்கும்.</translation>
+        </message>
+        <message>
+            <source>Sign in and allow access in your browser, then come back here.</source>
+            <translation>உங்கள் உலாவியில் உள்நுழைந்து அணுகலை அனுமதித்து, பிறகு இங்கே திரும்பி வாருங்கள்.</translation>
+        </message>
+        <message>
+            <source>Connecting your drive…</source>
+            <translation>உங்கள் டிரைவை இணைக்கிறது…</translation>
+        </message>
+        <message>
+            <source>A Microsoft account, personal or from work or school</source>
+            <translation>Microsoft கணக்கு, தனிப்பட்ட அல்லது பணி அல்லது பள்ளிக் கணக்கு</translation>
+        </message>
+        <message>
+            <source>A Google account</source>
+            <translation>Google கணக்கு</translation>
+        </message>
+        <message>
+            <source>A Dropbox account</source>
+            <translation>Dropbox கணக்கு</translation>
+        </message>
+        <message>
+            <source>Waiting for you to sign in…</source>
+            <translation>நீங்கள் உள்நுழையக் காத்திருக்கிறது…</translation>
+        </message>
+        <message>
+            <source>Opening %1…</source>
+            <translation>%1 ஐத் திறக்கிறது…</translation>
+        </message>
+        <message>
+            <source>If your browser didn't open, open this page in it: %1</source>
+            <translation>உங்கள் உலாவி திறக்கவில்லை எனில், இந்தப் பக்கத்தை அதில் திறக்கவும்: %1</translation>
+        </message>
+        <message>
+            <source>Cloud drives need rclone, which is not installed on this PC.</source>
+            <translation>கிளவுட் டிரைவ்களுக்கு rclone தேவை, அது இந்த PC இல் நிறுவப்படவில்லை.</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>ரத்துசெய்</translation>
+        </message>
+        <message>
+            <source>Sign in</source>
+            <translation>உள்நுழை</translation>
+        </message>
+        <message>
+            <source>Open sign-in page</source>
+            <translation>உள்நுழைவுப் பக்கத்தைத் திற</translation>
+        </message>
+    </context>
+    <context>
+        <name>CloudDrives</name>
+        <message>
+            <source>Cloud drives can't be used on this PC right now. Restart it and try again.</source>
+            <translation>கிளவுட் டிரைவ்களை இப்போது இந்த PC இல் பயன்படுத்த முடியாது. இதை மறுதொடக்கம் செய்து மீண்டும் முயலவும்.</translation>
+        </message>
+        <message>
+            <source>Cloud drives need rclone, which is not installed on this PC.</source>
+            <translation>கிளவுட் டிரைவ்களுக்கு rclone தேவை, அது இந்த PC இல் நிறுவப்படவில்லை.</translation>
+        </message>
+        <message>
+            <source>You weren't signed in. Try again, and finish signing in in your browser.</source>
+            <translation>நீங்கள் உள்நுழையவில்லை. மீண்டும் முயன்று, உங்கள் உலாவியில் உள்நுழைவதை முடிக்கவும்.</translation>
+        </message>
+        <message>
+            <source>You're signed in, but the drive couldn't connect. Check that you're online, then open it from the sidebar.</source>
+            <translation>நீங்கள் உள்நுழைந்துள்ளீர்கள், ஆனால் டிரைவை இணைக்க முடியவில்லை. நீங்கள் ஆன்லைனில் உள்ளீர்களா எனச் சரிபார்த்து, பக்கப்பட்டியிலிருந்து அதைத் திறக்கவும்.</translation>
+        </message>
+        <message>
+            <source>There's no free folder for this drive in your Home folder.</source>
+            <translation>உங்கள் முகப்புக் கோப்புறையில் இந்த டிரைவுக்கான காலியான கோப்புறை இல்லை.</translation>
+        </message>
+        <message>
+            <source>The cloud drive couldn't be added. Try again in a moment.</source>
+            <translation>கிளவுட் டிரைவைச் சேர்க்க முடியவில்லை. சிறிது நேரம் கழித்து மீண்டும் முயலவும்.</translation>
+        </message>
+        <message>
+            <source>%1 can't connect because its folder in Home isn't empty. Move what is in it somewhere else, then try again.</source>
+            <translation>முகப்பில் உள்ள அதன் கோப்புறை காலியாக இல்லாததால் %1 இணைக்க முடியாது. அதில் உள்ளவற்றை வேறு இடத்துக்கு நகர்த்தி, மீண்டும் முயலவும்.</translation>
+        </message>
+        <message>
+            <source>%1 couldn't connect. Check that you're online and try again.</source>
+            <translation>%1 இணைக்க முடியவில்லை. நீங்கள் ஆன்லைனில் உள்ளீர்களா எனச் சரிபார்த்து மீண்டும் முயலவும்.</translation>
+        </message>
+        <message>
+            <source>%1 is still in use. Close any files or apps using it, then try again.</source>
+            <translation>%1 இன்னும் பயன்பாட்டில் உள்ளது. அதைப் பயன்படுத்தும் கோப்புகளையோ பயன்பாடுகளையோ மூடி, மீண்டும் முயலவும்.</translation>
+        </message>
+        <message>
+            <source>Some files in %1 haven't finished uploading. Connect it and wait for them, then remove it.</source>
+            <translation>%1 இல் உள்ள சில கோப்புகள் இன்னும் பதிவேற்றி முடிக்கப்படவில்லை. அதை இணைத்து அவை முடியும் வரை காத்திருந்து, பிறகு அகற்றவும்.</translation>
+        </message>
+        <message>
+            <source>%1 couldn't be removed. Try again in a moment.</source>
+            <translation>%1 ஐ அகற்ற முடியவில்லை. சிறிது நேரம் கழித்து மீண்டும் முயலவும்.</translation>
+        </message>
+        <message>
+            <source>Some files are still uploading, so they stay on this PC until they're done.</source>
+            <translation>சில கோப்புகள் இன்னும் பதிவேற்றப்படுகின்றன, எனவே அவை முடியும் வரை இந்த PC இலேயே இருக்கும்.</translation>
+        </message>
+    </context>
+    <context>
         <name>CommandBar</name>
         <message>
             <source>New</source>
@@ -102,6 +231,18 @@
             <source>Rewind</source>
             <translation>பின்னோக்கு</translation>
         </message>
+        <message>
+            <source>Collection</source>
+            <translation>தொகுப்பு</translation>
+        </message>
+        <message>
+            <source>Search options</source>
+            <translation>தேடல் விருப்பங்கள்</translation>
+        </message>
+        <message>
+            <source>Close search</source>
+            <translation>தேடலை மூடு</translation>
+        </message>
     </context>
     <context>
         <name>ComputerView</name>
@@ -140,6 +281,89 @@
         <message>
             <source>Eject %1</source>
             <translation>%1 ஐ வெளியேற்று</translation>
+        </message>
+    </context>
+    <context>
+        <name>CustomizePage</name>
+        <message>
+            <source>General items</source>
+            <translation>பொதுவான உருப்படிகள்</translation>
+        </message>
+        <message>
+            <source>Documents</source>
+            <translation>ஆவணங்கள்</translation>
+        </message>
+        <message>
+            <source>Pictures</source>
+            <translation>படங்கள்</translation>
+        </message>
+        <message>
+            <source>Music</source>
+            <translation>இசை</translation>
+        </message>
+        <message>
+            <source>Videos</source>
+            <translation>வீடியோக்கள்</translation>
+        </message>
+        <message>
+            <source>What kind of folder do you want?</source>
+            <translation>உங்களுக்கு எந்த வகையான கோப்புறை வேண்டும்?</translation>
+        </message>
+        <message>
+            <source>Optimise this folder for</source>
+            <translation>இந்தக் கோப்புறையை இதற்காக மேம்படுத்து</translation>
+        </message>
+        <message>
+            <source>Also apply this template to all subfolders</source>
+            <translation>இந்த டெம்ப்ளேட்டை எல்லாத் துணைக் கோப்புறைகளுக்கும் பயன்படுத்து</translation>
+        </message>
+        <message>
+            <source>Opens with the view chosen for photo and video folders, large icons unless another was applied to all of them.</source>
+            <translation>படம் மற்றும் வீடியோ கோப்புறைகளுக்குத் தேர்ந்தெடுத்த காட்சியில் திறக்கும், எல்லாவற்றுக்கும் வேறு காட்சி பயன்படுத்தப்படவில்லை எனில் பெரிய ஐகான்கள்.</translation>
+        </message>
+        <message>
+            <source>Opens with the view chosen for everyday folders, medium icons unless another was applied to all of them.</source>
+            <translation>அன்றாடக் கோப்புறைகளுக்குத் தேர்ந்தெடுத்த காட்சியில் திறக்கும், எல்லாவற்றுக்கும் வேறு காட்சி பயன்படுத்தப்படவில்லை எனில் நடுத்தர ஐகான்கள்.</translation>
+        </message>
+        <message>
+            <source>Folder pictures</source>
+            <translation>கோப்புறைப் படங்கள்</translation>
+        </message>
+        <message>
+            <source>Choose a picture to show on this folder's icon in large icon views.</source>
+            <translation>பெரிய ஐகான் காட்சிகளில் இந்தக் கோப்புறையின் ஐகானில் காட்ட ஒரு படத்தைத் தேர்ந்தெடு.</translation>
+        </message>
+        <message>
+            <source>Choose file…</source>
+            <translation>கோப்பைத் தேர்ந்தெடு…</translation>
+        </message>
+        <message>
+            <source>Restore default</source>
+            <translation>இயல்புநிலையை மீட்டெடு</translation>
+        </message>
+        <message>
+            <source>Folder icons</source>
+            <translation>கோப்புறை ஐகான்கள்</translation>
+        </message>
+        <message>
+            <source>Change the icon the folder shows in every view. Other apps that follow KDE's folder settings show it too.</source>
+            <translation>ஒவ்வொரு காட்சியிலும் கோப்புறை காட்டும் ஐகானை மாற்று. KDE இன் கோப்புறை அமைப்புகளைப் பின்பற்றும் பிற பயன்பாடுகளும் இதைக் காட்டும்.</translation>
+        </message>
+        <message>
+            <source>Change icon…</source>
+            <translation>ஐகானை மாற்று…</translation>
+        </message>
+        <message>
+            <source>Restore defaults</source>
+            <translation>இயல்புநிலைகளை மீட்டெடு</translation>
+        </message>
+        <message>
+            <source>Icons</source>
+            <translation>ஐகான்கள்</translation>
+        </message>
+        <message>
+            <source>Browse…</source>
+            <translation>உலாவு…</translation>
         </message>
     </context>
     <context>
@@ -341,6 +565,14 @@
             <source>%1 could not be disconnected. Try again in a moment.</source>
             <translation>%1 ஐத் துண்டிக்க முடியவில்லை. சிறிது நேரத்தில் மீண்டும் முயலவும்.</translation>
         </message>
+        <message>
+            <source>Cloud</source>
+            <translation>கிளவுட்</translation>
+        </message>
+        <message>
+            <source>Portable device</source>
+            <translation>கையடக்கச் சாதனம்</translation>
+        </message>
     </context>
     <context>
         <name>EmptyState</name>
@@ -375,6 +607,10 @@
         <message>
             <source>Continue</source>
             <translation>தொடர்</translation>
+        </message>
+        <message>
+            <source>No pictures or videos here yet. Add folders with Collection &gt; Manage collection.</source>
+            <translation>இங்கே இன்னும் படங்களோ வீடியோக்களோ இல்லை. தொகுப்பு &gt; தொகுப்பை நிர்வகி மூலம் கோப்புறைகளைச் சேர்க்கவும்.</translation>
         </message>
     </context>
     <context>
@@ -841,6 +1077,10 @@
                 <numerusform>கோப்புறைகளுக்கான %n இணைப்புகள் அங்கு செல்ல முடியவில்லை, ஏனெனில் அந்த இடத்தில் இணைப்புகளை வைக்க முடியாது. அவை இருந்த இடத்திலேயே உள்ளன.</numerusform>
             </translation>
         </message>
+        <message>
+            <source>You cannot save in this folder, so the compressed file has nowhere to go. Copy the items somewhere of yours first.</source>
+            <translation>இந்தக் கோப்புறையில் உங்களால் சேமிக்க முடியாது, எனவே சுருக்கப்பட்ட கோப்பு செல்ல இடமில்லை. முதலில் உருப்படிகளை உங்களுக்குச் சொந்தமான ஓர் இடத்துக்கு நகலெடுக்கவும்.</translation>
+        </message>
     </context>
     <context>
         <name>FilesView</name>
@@ -1073,14 +1313,6 @@
             <translation>இங்கே பிரித்தெடு</translation>
         </message>
         <message>
-            <source>Compress to ZIP file</source>
-            <translation>ZIP கோப்பாகச் சுருக்கு</translation>
-        </message>
-        <message>
-            <source>Compress…</source>
-            <translation>சுருக்கு…</translation>
-        </message>
-        <message>
             <source>Remove personal details</source>
             <translation>தனிப்பட்ட விவரங்களை அகற்று</translation>
         </message>
@@ -1281,10 +1513,6 @@
             <translation>கோப்புகள் வரலாற்றை அழிக்கவா?</translation>
         </message>
         <message>
-            <source>Home will forget the files you opened recently and the folders you open most. Start's recommended files are cleared too. Your files and favourites stay as they are.</source>
-            <translation>நீங்கள் சமீபத்தில் திறந்த கோப்புகளையும் அதிகம் திறக்கும் கோப்புறைகளையும் முகப்பு மறந்துவிடும். தொடக்கத்தில் பரிந்துரைக்கப்படும் கோப்புகளும் அழிக்கப்படும். உங்கள் கோப்புகளும் பிடித்தவையும் அப்படியே இருக்கும்.</translation>
-        </message>
-        <message>
             <source>Clear</source>
             <translation>அழி</translation>
         </message>
@@ -1295,6 +1523,269 @@
         <message>
             <source>Move down</source>
             <translation>கீழே நகர்த்து</translation>
+        </message>
+        <message>
+            <source>Compact view</source>
+            <translation>கச்சிதமான காட்சி</translation>
+        </message>
+        <message>
+            <source>Navigation pane</source>
+            <translation>வழிசெலுத்தல் பலகம்</translation>
+        </message>
+        <message>
+            <source>Preview pane</source>
+            <translation>முன்னோட்டப் பலகம்</translation>
+        </message>
+        <message>
+            <source>Status bar</source>
+            <translation>நிலைப் பட்டி</translation>
+        </message>
+        <message>
+            <source>Expand to open folder</source>
+            <translation>திறந்த கோப்புறை வரை விரி</translation>
+        </message>
+        <message>
+            <source>Show all folders</source>
+            <translation>எல்லாக் கோப்புறைகளையும் காட்டு</translation>
+        </message>
+        <message>
+            <source>Rating</source>
+            <translation>மதிப்பீடு</translation>
+        </message>
+        <message>
+            <source>Tags</source>
+            <translation>குறிச்சொற்கள்</translation>
+        </message>
+        <message>
+            <source>Add a cloud drive…</source>
+            <translation>கிளவுட் டிரைவைச் சேர்…</translation>
+        </message>
+        <message>
+            <source>Calendar</source>
+            <translation>நாள்காட்டி</translation>
+        </message>
+        <message>
+            <source>Contact</source>
+            <translation>தொடர்பு</translation>
+        </message>
+        <message>
+            <source>Document</source>
+            <translation>ஆவணம்</translation>
+        </message>
+        <message>
+            <source>Email</source>
+            <translation>மின்னஞ்சல்</translation>
+        </message>
+        <message>
+            <source>Link</source>
+            <translation>இணைப்பு</translation>
+        </message>
+        <message>
+            <source>Music</source>
+            <translation>இசை</translation>
+        </message>
+        <message>
+            <source>Picture</source>
+            <translation>படம்</translation>
+        </message>
+        <message>
+            <source>Playlist</source>
+            <translation>பிளேலிஸ்ட்</translation>
+        </message>
+        <message>
+            <source>Program</source>
+            <translation>நிரல்</translation>
+        </message>
+        <message>
+            <source>Video</source>
+            <translation>வீடியோ</translation>
+        </message>
+        <message>
+            <source>Today</source>
+            <translation>இன்று</translation>
+        </message>
+        <message>
+            <source>Yesterday</source>
+            <translation>நேற்று</translation>
+        </message>
+        <message>
+            <source>This week</source>
+            <translation>இந்த வாரம்</translation>
+        </message>
+        <message>
+            <source>Last week</source>
+            <translation>கடந்த வாரம்</translation>
+        </message>
+        <message>
+            <source>This month</source>
+            <translation>இந்த மாதம்</translation>
+        </message>
+        <message>
+            <source>Last month</source>
+            <translation>கடந்த மாதம்</translation>
+        </message>
+        <message>
+            <source>This year</source>
+            <translation>இந்த ஆண்டு</translation>
+        </message>
+        <message>
+            <source>Last year</source>
+            <translation>கடந்த ஆண்டு</translation>
+        </message>
+        <message>
+            <source>Empty (0 KB)</source>
+            <translation>காலி (0 KB)</translation>
+        </message>
+        <message>
+            <source>Tiny (0 to 16 KB)</source>
+            <translation>மிகச் சிறியது (0 முதல் 16 KB)</translation>
+        </message>
+        <message>
+            <source>Small (16 KB to 1 MB)</source>
+            <translation>சிறியது (16 KB முதல் 1 MB)</translation>
+        </message>
+        <message>
+            <source>Medium (1 to 128 MB)</source>
+            <translation>நடுத்தரம் (1 முதல் 128 MB)</translation>
+        </message>
+        <message>
+            <source>Large (128 MB to 1 GB)</source>
+            <translation>பெரியது (128 MB முதல் 1 GB)</translation>
+        </message>
+        <message>
+            <source>Huge (1 to 4 GB)</source>
+            <translation>மிகப் பெரியது (1 முதல் 4 GB)</translation>
+        </message>
+        <message>
+            <source>Gigantic (over 4 GB)</source>
+            <translation>பிரம்மாண்டம் (4 GB க்கு மேல்)</translation>
+        </message>
+        <message>
+            <source>Folder path</source>
+            <translation>கோப்புறைப் பாதை</translation>
+        </message>
+        <message>
+            <source>Clear search history</source>
+            <translation>தேடல் வரலாற்றை அழி</translation>
+        </message>
+        <message>
+            <source>Kind</source>
+            <translation>வகைமை</translation>
+        </message>
+        <message>
+            <source>Other properties</source>
+            <translation>பிற பண்புகள்</translation>
+        </message>
+        <message>
+            <source>Recent searches</source>
+            <translation>சமீபத்திய தேடல்கள்</translation>
+        </message>
+        <message>
+            <source>Advanced options</source>
+            <translation>மேம்பட்ட விருப்பங்கள்</translation>
+        </message>
+        <message>
+            <source>File contents</source>
+            <translation>கோப்பு உள்ளடக்கம்</translation>
+        </message>
+        <message>
+            <source>Change indexed locations</source>
+            <translation>அட்டவணைப்படுத்திய இருப்பிடங்களை மாற்று</translation>
+        </message>
+        <message>
+            <source>Connect</source>
+            <translation>இணை</translation>
+        </message>
+        <message>
+            <source>Remove</source>
+            <translation>அகற்று</translation>
+        </message>
+        <message>
+            <source>Move tab to new window</source>
+            <translation>தாவலைப் புதிய சாளரத்துக்கு நகர்த்து</translation>
+        </message>
+        <message>
+            <source>Always keep on this device</source>
+            <translation>எப்போதும் இந்தச் சாதனத்தில் வைத்திரு</translation>
+        </message>
+        <message>
+            <source>Free up space</source>
+            <translation>இடத்தைக் காலியாக்கு</translation>
+        </message>
+        <message>
+            <source>ZIP File</source>
+            <translation>ZIP கோப்பு</translation>
+        </message>
+        <message>
+            <source>7z File</source>
+            <translation>7z கோப்பு</translation>
+        </message>
+        <message>
+            <source>TAR File</source>
+            <translation>TAR கோப்பு</translation>
+        </message>
+        <message>
+            <source>Additional options</source>
+            <translation>கூடுதல் விருப்பங்கள்</translation>
+        </message>
+        <message>
+            <source>Compress to</source>
+            <translation>இதில் சுருக்கு</translation>
+        </message>
+        <message>
+            <source>Manage collection</source>
+            <translation>தொகுப்பை நிர்வகி</translation>
+        </message>
+        <message>
+            <source>Collapse</source>
+            <translation>மடக்கு</translation>
+        </message>
+        <message>
+            <source>Expand</source>
+            <translation>விரி</translation>
+        </message>
+        <message>
+            <source>All collections</source>
+            <translation>எல்லாத் தொகுப்புகளும்</translation>
+        </message>
+        <message>
+            <source>Pane width</source>
+            <translation>பலகத்தின் அகலம்</translation>
+        </message>
+        <message>
+            <source>Home will forget the files you opened recently and the folders you open most. Start's recommended files and recent searches are cleared too. Your files and favourites stay as they are.</source>
+            <translation>நீங்கள் சமீபத்தில் திறந்த கோப்புகளையும் அதிகம் திறக்கும் கோப்புறைகளையும் முகப்பு மறந்துவிடும். தொடங்கு இல் பரிந்துரைக்கப்பட்ட கோப்புகளும் சமீபத்திய தேடல்களும் அழிக்கப்படும். உங்கள் கோப்புகளும் பிடித்தவையும் அப்படியே இருக்கும்.</translation>
+        </message>
+        <message>
+            <source>Remove this cloud drive?</source>
+            <translation>இந்தக் கிளவுட் டிரைவை அகற்றவா?</translation>
+        </message>
+        <message>
+            <source>Files will sign out of it and forget the copies kept on this PC. Everything stays in the cloud, and you can add the drive again at any time.</source>
+            <translation>கோப்புகள் அதிலிருந்து வெளியேறி, இந்த PC இல் வைத்துள்ள நகல்களை மறந்துவிடும். எல்லாம் கிளவுடில் இருக்கும், எப்போது வேண்டுமானாலும் டிரைவை மீண்டும் சேர்க்கலாம்.</translation>
+        </message>
+    </context>
+    <context>
+        <name>FolderLook</name>
+        <message>
+            <source>Pictures (%1)</source>
+            <translation>படங்கள் (%1)</translation>
+        </message>
+        <message>
+            <source>Choose a picture for this folder</source>
+            <translation>இந்தக் கோப்புறைக்கு ஒரு படத்தைத் தேர்ந்தெடு</translation>
+        </message>
+        <message>
+            <source>That file isn't a picture Files can show.</source>
+            <translation>அந்தக் கோப்பு, கோப்புகள் காட்டக்கூடிய படம் அல்ல.</translation>
+        </message>
+        <message>
+            <source>Choose an icon for this folder</source>
+            <translation>இந்தக் கோப்புறைக்கு ஒரு ஐகானைத் தேர்ந்தெடு</translation>
+        </message>
+        <message>
+            <source>The picture couldn't be copied into the folder.</source>
+            <translation>படத்தைக் கோப்புறைக்குள் நகலெடுக்க முடியவில்லை.</translation>
         </message>
     </context>
     <context>
@@ -1547,6 +2038,72 @@
             <source>Recent</source>
             <translation>சமீபத்தியவை</translation>
         </message>
+        <message>
+            <source>Tags</source>
+            <translation>குறிச்சொற்கள்</translation>
+        </message>
+        <message>
+            <source>Rating</source>
+            <translation>மதிப்பீடு</translation>
+        </message>
+        <message>
+            <source>Gallery</source>
+            <translation>கேலரி</translation>
+        </message>
+        <message>
+            <source>Date taken</source>
+            <translation>எடுத்த தேதி</translation>
+        </message>
+        <message>
+            <source>Cloud drive</source>
+            <translation>கிளவுட் டிரைவ்</translation>
+        </message>
+        <message>
+            <source>Portable device</source>
+            <translation>கையடக்கச் சாதனம்</translation>
+        </message>
+        <message>
+            <source>Files stay online until you open them</source>
+            <translation>நீங்கள் திறக்கும் வரை கோப்புகள் ஆன்லைனிலேயே இருக்கும்</translation>
+        </message>
+        <message>
+            <source>Disconnected, open it to connect</source>
+            <translation>துண்டிக்கப்பட்டது, இணைக்க அதைத் திறக்கவும்</translation>
+        </message>
+        <message>
+            <source>Connected by USB</source>
+            <translation>USB மூலம் இணைக்கப்பட்டது</translation>
+        </message>
+        <message>
+            <source>Unrated</source>
+            <translation>மதிப்பிடப்படவில்லை</translation>
+        </message>
+        <message>
+            <source>1 star</source>
+            <translation>1 நட்சத்திரம்</translation>
+        </message>
+        <message numerus="yes">
+            <source>%Ln stars</source>
+            <translation>
+                <numerusform>%Ln நட்சத்திரம்</numerusform>
+                <numerusform>%Ln நட்சத்திரங்கள்</numerusform>
+            </translation>
+        </message>
+        <message>
+            <source>Unspecified</source>
+            <translation>குறிப்பிடப்படவில்லை</translation>
+        </message>
+        <message>
+            <source>Date unknown</source>
+            <translation>தேதி தெரியவில்லை</translation>
+        </message>
+    </context>
+    <context>
+        <name>FolderTree</name>
+        <message>
+            <source>Desktop</source>
+            <translation>டெஸ்க்டாப்</translation>
+        </message>
     </context>
     <context>
         <name>Format</name>
@@ -1788,6 +2345,59 @@
         </message>
     </context>
     <context>
+        <name>Gallery</name>
+        <message>
+            <source>Pictures</source>
+            <translation>படங்கள்</translation>
+        </message>
+        <message>
+            <source>Add folder to Gallery</source>
+            <translation>கோப்புறையை கேலரியில் சேர்</translation>
+        </message>
+    </context>
+    <context>
+        <name>GalleryCollectionDialog</name>
+        <message>
+            <source>Gallery locations</source>
+            <translation>கேலரி இருப்பிடங்கள்</translation>
+        </message>
+        <message>
+            <source>Gallery shows the pictures and videos in these folders and every folder inside them.</source>
+            <translation>இந்தக் கோப்புறைகளிலும் அவற்றுக்குள் உள்ள ஒவ்வொரு கோப்புறையிலும் உள்ள படங்களையும் வீடியோக்களையும் கேலரி காட்டும்.</translation>
+        </message>
+        <message>
+            <source>No folders yet.</source>
+            <translation>இன்னும் கோப்புறைகள் இல்லை.</translation>
+        </message>
+        <message>
+            <source>Remove</source>
+            <translation>அகற்று</translation>
+        </message>
+        <message>
+            <source>Remove %1</source>
+            <translation>%1 ஐ அகற்று</translation>
+        </message>
+        <message>
+            <source>Add folder</source>
+            <translation>கோப்புறையைச் சேர்</translation>
+        </message>
+        <message>
+            <source>Done</source>
+            <translation>முடிந்தது</translation>
+        </message>
+    </context>
+    <context>
+        <name>GalleryView</name>
+        <message>
+            <source>%1, %2</source>
+            <translation>%1, %2</translation>
+        </message>
+        <message>
+            <source>Timeline</source>
+            <translation>காலவரிசை</translation>
+        </message>
+    </context>
+    <context>
         <name>GroupHeader</name>
         <message>
             <source>%1, %2</source>
@@ -2020,6 +2630,17 @@
         </message>
     </context>
     <context>
+        <name>Permissions</name>
+        <message>
+            <source>Everyone else</source>
+            <translation>மற்ற அனைவரும்</translation>
+        </message>
+        <message>
+            <source>The permissions couldn't be changed. You may need an administrator's permission.</source>
+            <translation>அனுமதிகளை மாற்ற முடியவில்லை. உங்களுக்கு நிர்வாகியின் அனுமதி தேவைப்படலாம்.</translation>
+        </message>
+    </context>
+    <context>
         <name>PlacesModel</name>
         <message>
             <source>Home</source>
@@ -2060,6 +2681,56 @@
         <message>
             <source>Phone</source>
             <translation>ஃபோன்</translation>
+        </message>
+        <message>
+            <source>Gallery</source>
+            <translation>கேலரி</translation>
+        </message>
+    </context>
+    <context>
+        <name>PreviewArea</name>
+        <message>
+            <source>Loading preview…</source>
+            <translation>முன்னோட்டத்தை ஏற்றுகிறது…</translation>
+        </message>
+        <message>
+            <source>Pause</source>
+            <translation>இடைநிறுத்து</translation>
+        </message>
+        <message>
+            <source>Play</source>
+            <translation>இயக்கு</translation>
+        </message>
+        <message>
+            <source>Position</source>
+            <translation>நிலை</translation>
+        </message>
+        <message>
+            <source>This cannot be played here.</source>
+            <translation>இதை இங்கே இயக்க முடியாது.</translation>
+        </message>
+        <message>
+            <source>Showing the first 200 KB. Open the file to read the rest.</source>
+            <translation>முதல் 200 KB காட்டப்படுகிறது. மீதியைப் படிக்கக் கோப்பைத் திறக்கவும்.</translation>
+        </message>
+        <message>
+            <source>No preview available.</source>
+            <translation>முன்னோட்டம் எதுவும் இல்லை.</translation>
+        </message>
+        <message>
+            <source>Modified %1</source>
+            <translation>மாற்றியது %1</translation>
+        </message>
+    </context>
+    <context>
+        <name>PreviewPane</name>
+        <message>
+            <source>Select a single file to preview.</source>
+            <translation>முன்னோட்டமிட ஒரே ஒரு கோப்பைத் தேர்ந்தெடுக்கவும்.</translation>
+        </message>
+        <message>
+            <source>Select a file to preview.</source>
+            <translation>முன்னோட்டமிட ஒரு கோப்பைத் தேர்ந்தெடுக்கவும்.</translation>
         </message>
     </context>
     <context>
@@ -2207,18 +2878,6 @@
             <translation>யார் முடியும் என்பதை மாற்று</translation>
         </message>
         <message>
-            <source>On this computer</source>
-            <translation>இந்தக் கணினியில்</translation>
-        </message>
-        <message>
-            <source>Other people who use this computer can open it</source>
-            <translation>இந்தக் கணினியைப் பயன்படுத்தும் மற்றவர்கள் இதைத் திறக்கலாம்</translation>
-        </message>
-        <message>
-            <source>Only %1, who owns it, can change this.</source>
-            <translation>இதை உரிமையாளரான %1 மட்டுமே மாற்ற முடியும்.</translation>
-        </message>
-        <message>
             <source>On your network</source>
             <translation>உங்கள் நெட்வொர்க்கில்</translation>
         </message>
@@ -2274,6 +2933,18 @@
             <source>OK</source>
             <translation>சரி</translation>
         </message>
+        <message>
+            <source>Digital Signatures</source>
+            <translation>டிஜிட்டல் கையொப்பங்கள்</translation>
+        </message>
+        <message>
+            <source>Security</source>
+            <translation>பாதுகாப்பு</translation>
+        </message>
+        <message>
+            <source>Customise</source>
+            <translation>தனிப்பயனாக்கு</translation>
+        </message>
     </context>
     <context>
         <name>QuickAccess</name>
@@ -2303,30 +2974,6 @@
         <message>
             <source>Open with…</source>
             <translation>இதனுடன் திற…</translation>
-        </message>
-        <message>
-            <source>Pause</source>
-            <translation>இடைநிறுத்து</translation>
-        </message>
-        <message>
-            <source>Play</source>
-            <translation>இயக்கு</translation>
-        </message>
-        <message>
-            <source>Position</source>
-            <translation>நிலை</translation>
-        </message>
-        <message>
-            <source>This cannot be played here.</source>
-            <translation>இதை இங்கே இயக்க முடியாது.</translation>
-        </message>
-        <message>
-            <source>Showing the first 200 KB. Open the file to read the rest.</source>
-            <translation>முதல் 200 KB ஐக் காட்டுகிறது. மீதியைப் படிக்க கோப்பைத் திறக்கவும்.</translation>
-        </message>
-        <message>
-            <source>Modified %1</source>
-            <translation>%1 அன்று மாற்றப்பட்டது</translation>
         </message>
     </context>
     <context>
@@ -2600,6 +3247,117 @@
         </message>
     </context>
     <context>
+        <name>SecurityPage</name>
+        <message>
+            <source>Full control</source>
+            <translation>முழுக் கட்டுப்பாடு</translation>
+        </message>
+        <message>
+            <source>Modify</source>
+            <translation>மாற்று</translation>
+        </message>
+        <message>
+            <source>Read &amp; execute</source>
+            <translation>படித்தல் மற்றும் இயக்குதல்</translation>
+        </message>
+        <message>
+            <source>Read</source>
+            <translation>படித்தல்</translation>
+        </message>
+        <message>
+            <source>Write</source>
+            <translation>எழுதுதல்</translation>
+        </message>
+        <message>
+            <source>This drive doesn't keep Linux permissions, so everyone who can open the drive can open and change what is on it. Drives formatted as FAT32, exFAT or NTFS, and network folders, work this way.</source>
+            <translation>இந்த டிரைவ் Linux அனுமதிகளை வைத்திருப்பதில்லை, எனவே டிரைவைத் திறக்கக்கூடிய எவரும் அதில் உள்ளவற்றைத் திறந்து மாற்றலாம். FAT32, exFAT அல்லது NTFS ஆக வடிவமைக்கப்பட்ட டிரைவ்களும் நெட்வொர்க் கோப்புறைகளும் இப்படித்தான் செயல்படும்.</translation>
+        </message>
+        <message>
+            <source>Permissions can only be shown for items stored on this computer.</source>
+            <translation>இந்தக் கணினியில் சேமிக்கப்பட்ட உருப்படிகளுக்கு மட்டுமே அனுமதிகளைக் காட்ட முடியும்.</translation>
+        </message>
+        <message>
+            <source>Object name</source>
+            <translation>பொருளின் பெயர்</translation>
+        </message>
+        <message>
+            <source>Owner</source>
+            <translation>உரிமையாளர்</translation>
+        </message>
+        <message>
+            <source>Change</source>
+            <translation>மாற்று</translation>
+        </message>
+        <message>
+            <source>No one else has an account on this computer</source>
+            <translation>இந்தக் கணினியில் வேறு யாருக்கும் கணக்கு இல்லை</translation>
+        </message>
+        <message>
+            <source>Group or user names</source>
+            <translation>குழு அல்லது பயனர் பெயர்கள்</translation>
+        </message>
+        <message>
+            <source>%1, owner</source>
+            <translation>%1, உரிமையாளர்</translation>
+        </message>
+        <message>
+            <source>%1, the item's group</source>
+            <translation>%1, உருப்படியின் குழு</translation>
+        </message>
+        <message>
+            <source>Add…</source>
+            <translation>சேர்…</translation>
+        </message>
+        <message>
+            <source>Everyone on this computer is already listed</source>
+            <translation>இந்தக் கணினியில் உள்ள அனைவரும் ஏற்கெனவே பட்டியலில் உள்ளனர்</translation>
+        </message>
+        <message>
+            <source>Remove</source>
+            <translation>அகற்று</translation>
+        </message>
+        <message>
+            <source>Permissions for %1</source>
+            <translation>%1 க்கான அனுமதிகள்</translation>
+        </message>
+        <message>
+            <source>everyone else</source>
+            <translation>மற்ற அனைவரும்</translation>
+        </message>
+        <message>
+            <source>Allow</source>
+            <translation>அனுமதி</translation>
+        </message>
+        <message>
+            <source>Allow %1</source>
+            <translation>%1 ஐ அனுமதி</translation>
+        </message>
+        <message>
+            <source>Administrators can always open and change it.</source>
+            <translation>நிர்வாகிகள் எப்போதும் இதைத் திறந்து மாற்றலாம்.</translation>
+        </message>
+        <message>
+            <source>Only %1, who owns it, can change the permissions of the people and groups added to it.</source>
+            <translation>இதன் உரிமையாளரான %1 மட்டுமே இதில் சேர்க்கப்பட்ட நபர்கள் மற்றும் குழுக்களின் அனுமதிகளை மாற்ற முடியும்.</translation>
+        </message>
+        <message>
+            <source>To change permissions, select Edit.</source>
+            <translation>அனுமதிகளை மாற்ற, திருத்து என்பதைத் தேர்ந்தெடுக்கவும்.</translation>
+        </message>
+        <message>
+            <source>Edit…</source>
+            <translation>திருத்து…</translation>
+        </message>
+        <message>
+            <source>Your changes are kept when you select OK, after an administrator's password.</source>
+            <translation>நிர்வாகியின் கடவுச்சொல்லுக்குப் பிறகு, சரி என்பதைத் தேர்ந்தெடுக்கும்போது உங்கள் மாற்றங்கள் வைக்கப்படும்.</translation>
+        </message>
+        <message>
+            <source>Your changes are kept when you select OK.</source>
+            <translation>சரி என்பதைத் தேர்ந்தெடுக்கும்போது உங்கள் மாற்றங்கள் வைக்கப்படும்.</translation>
+        </message>
+    </context>
+    <context>
         <name>Sharer</name>
         <message>
             <source>That way of sharing is not available any more. Pick another from the Share menu.</source>
@@ -2663,6 +3421,80 @@
             <source>Sidebar width</source>
             <translation>பக்கப்பட்டி அகலம்</translation>
         </message>
+        <message>
+            <source>Expanded</source>
+            <translation>விரிக்கப்பட்டது</translation>
+        </message>
+        <message>
+            <source>Collapsed</source>
+            <translation>மடக்கப்பட்டது</translation>
+        </message>
+    </context>
+    <context>
+        <name>SignaturesPage</name>
+        <message>
+            <source>Signature list</source>
+            <translation>கையொப்பப் பட்டியல்</translation>
+        </message>
+        <message>
+            <source>Name of signer</source>
+            <translation>கையொப்பமிட்டவரின் பெயர்</translation>
+        </message>
+        <message>
+            <source>Digest algorithm</source>
+            <translation>டைஜெஸ்ட் அல்காரிதம்</translation>
+        </message>
+        <message>
+            <source>Timestamp</source>
+            <translation>நேரமுத்திரை</translation>
+        </message>
+        <message>
+            <source>Not available</source>
+            <translation>கிடைக்கவில்லை</translation>
+        </message>
+        <message>
+            <source>This digital signature is OK.</source>
+            <translation>இந்த டிஜிட்டல் கையொப்பம் சரியாக உள்ளது.</translation>
+        </message>
+        <message>
+            <source>This digital signature is not valid. The file may have been changed since it was signed, or the signer isn't one Wild OS trusts.</source>
+            <translation>இந்த டிஜிட்டல் கையொப்பம் செல்லுபடியாகாது. கையொப்பமிட்ட பிறகு கோப்பு மாற்றப்பட்டிருக்கலாம், அல்லது கையொப்பமிட்டவர் Wild OS நம்பும் ஒருவர் அல்ல.</translation>
+        </message>
+        <message>
+            <source>Signed by</source>
+            <translation>கையொப்பமிட்டவர்</translation>
+        </message>
+        <message>
+            <source>Issued by</source>
+            <translation>வழங்கியவர்</translation>
+        </message>
+        <message>
+            <source>Signing time</source>
+            <translation>கையொப்பமிட்ட நேரம்</translation>
+        </message>
+        <message>
+            <source>Checked against the certificate authorities Wild OS trusts, without going online, so a certificate withdrawn since is not caught.</source>
+            <translation>ஆன்லைனுக்குச் செல்லாமல் Wild OS நம்பும் சான்றிதழ் அதிகார அமைப்புகளுடன் சரிபார்க்கப்பட்டது, எனவே பின்னர் திரும்பப் பெறப்பட்ட சான்றிதழ் கண்டறியப்படாது.</translation>
+        </message>
+    </context>
+    <context>
+        <name>Stars</name>
+        <message>
+            <source>Rating</source>
+            <translation>மதிப்பீடு</translation>
+        </message>
+        <message>
+            <source>Multiple values</source>
+            <translation>பல மதிப்புகள்</translation>
+        </message>
+        <message>
+            <source>%1 of 5 stars</source>
+            <translation>5 இல் %1 நட்சத்திரங்கள்</translation>
+        </message>
+        <message>
+            <source>Unrated</source>
+            <translation>மதிப்பிடப்படவில்லை</translation>
+        </message>
     </context>
     <context>
         <name>StatusBar</name>
@@ -2699,6 +3531,99 @@
         <message>
             <source>Icons</source>
             <translation>ஐகான்கள்</translation>
+        </message>
+        <message>
+            <source>Showing the first %L1 results. Add words or filters to narrow the search.</source>
+            <translation>முதல் %L1 முடிவுகள் காட்டப்படுகின்றன. தேடலைக் குறைக்கச் சொற்களையோ வடிப்பான்களையோ சேர்க்கவும்.</translation>
+        </message>
+    </context>
+    <context>
+        <name>TagsField</name>
+        <message>
+            <source>Add a tag</source>
+            <translation>குறிச்சொல்லைச் சேர்</translation>
+        </message>
+        <message>
+            <source>Remove %1</source>
+            <translation>%1 ஐ அகற்று</translation>
+        </message>
+        <message>
+            <source>Tags</source>
+            <translation>குறிச்சொற்கள்</translation>
+        </message>
+        <message>
+            <source>Suggested tags</source>
+            <translation>பரிந்துரைக்கப்பட்ட குறிச்சொற்கள்</translation>
+        </message>
+    </context>
+    <context>
+        <name>UserDetails</name>
+        <message>
+            <source>(Multiple values)</source>
+            <translation>(பல மதிப்புகள்)</translation>
+        </message>
+        <message>
+            <source>Title</source>
+            <translation>தலைப்பு</translation>
+        </message>
+        <message>
+            <source>Add a title</source>
+            <translation>தலைப்பைச் சேர்</translation>
+        </message>
+        <message>
+            <source>Rating</source>
+            <translation>மதிப்பீடு</translation>
+        </message>
+        <message>
+            <source>Tags</source>
+            <translation>குறிச்சொற்கள்</translation>
+        </message>
+        <message>
+            <source>Add a tag</source>
+            <translation>குறிச்சொல்லைச் சேர்</translation>
+        </message>
+        <message>
+            <source>Comments</source>
+            <translation>கருத்துகள்</translation>
+        </message>
+        <message>
+            <source>Add comments</source>
+            <translation>கருத்துகளைச் சேர்</translation>
+        </message>
+        <message>
+            <source>Authors</source>
+            <translation>ஆசிரியர்கள்</translation>
+        </message>
+        <message>
+            <source>Add an author</source>
+            <translation>ஆசிரியரைச் சேர்</translation>
+        </message>
+    </context>
+    <context>
+        <name>UserMeta</name>
+        <message>
+            <source>Tags, ratings and comments can only be kept on items stored on this computer.</source>
+            <translation>குறிச்சொற்கள், மதிப்பீடுகள் மற்றும் கருத்துகளை இந்தக் கணினியில் சேமிக்கப்பட்ட உருப்படிகளில் மட்டுமே வைக்க முடியும்.</translation>
+        </message>
+        <message>
+            <source>This drive can't keep tags, ratings or comments. Drives formatted as FAT32 or exFAT, and network folders, have nowhere to store them.</source>
+            <translation>இந்த டிரைவால் குறிச்சொற்கள், மதிப்பீடுகள் அல்லது கருத்துகளை வைக்க முடியாது. FAT32 அல்லது exFAT ஆக வடிவமைக்கப்பட்ட டிரைவ்களிலும் நெட்வொர்க் கோப்புறைகளிலும் அவற்றைச் சேமிக்க இடமில்லை.</translation>
+        </message>
+        <message>
+            <source>You can't change this item, so its tags and rating can't be changed either.</source>
+            <translation>இந்த உருப்படியை உங்களால் மாற்ற முடியாது, எனவே அதன் குறிச்சொற்களையும் மதிப்பீட்டையும் மாற்ற முடியாது.</translation>
+        </message>
+        <message>
+            <source>You can't change some of these items, so their tags and ratings can't be changed either.</source>
+            <translation>இவற்றில் சில உருப்படிகளை உங்களால் மாற்ற முடியாது, எனவே அவற்றின் குறிச்சொற்களையும் மதிப்பீடுகளையும் மாற்ற முடியாது.</translation>
+        </message>
+        <message>
+            <source>That is too long to keep with the file. Try something shorter.</source>
+            <translation>கோப்புடன் வைக்க இது மிக நீளமாக உள்ளது. சிறியதாக ஏதாவது முயலவும்.</translation>
+        </message>
+        <message>
+            <source>The details couldn't be saved.</source>
+            <translation>விவரங்களைச் சேமிக்க முடியவில்லை.</translation>
         </message>
     </context>
     <context>

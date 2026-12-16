@@ -37,6 +37,135 @@
         </message>
     </context>
     <context>
+        <name>CloudBadge</name>
+        <message>
+            <source>Available when online</source>
+            <translation>Pieejams, kad esat tiešsaistē</translation>
+        </message>
+        <message>
+            <source>Available on this device</source>
+            <translation>Pieejams šajā ierīcē</translation>
+        </message>
+        <message>
+            <source>Always available on this device</source>
+            <translation>Vienmēr pieejams šajā ierīcē</translation>
+        </message>
+        <message>
+            <source>Sync pending</source>
+            <translation>Gaida sinhronizāciju</translation>
+        </message>
+    </context>
+    <context>
+        <name>CloudDriveDialog</name>
+        <message>
+            <source>Add a cloud drive</source>
+            <translation>Pievienot mākoņdisku</translation>
+        </message>
+        <message>
+            <source>Your files show in a folder in Home and stay online until you open them.</source>
+            <translation>Jūsu faili tiek rādīti mapē, kas atrodas mājas mapē, un paliek tiešsaistē, līdz tos atverat.</translation>
+        </message>
+        <message>
+            <source>Sign in and allow access in your browser, then come back here.</source>
+            <translation>Pierakstieties un atļaujiet piekļuvi pārlūkprogrammā, pēc tam atgriezieties šeit.</translation>
+        </message>
+        <message>
+            <source>Connecting your drive…</source>
+            <translation>Notiek diska pievienošana…</translation>
+        </message>
+        <message>
+            <source>A Microsoft account, personal or from work or school</source>
+            <translation>Microsoft konts, personīgais vai darba vai mācību iestādes konts</translation>
+        </message>
+        <message>
+            <source>A Google account</source>
+            <translation>Google konts</translation>
+        </message>
+        <message>
+            <source>A Dropbox account</source>
+            <translation>Dropbox konts</translation>
+        </message>
+        <message>
+            <source>Waiting for you to sign in…</source>
+            <translation>Gaida, līdz pierakstīsities…</translation>
+        </message>
+        <message>
+            <source>Opening %1…</source>
+            <translation>Notiek atvēršana: %1…</translation>
+        </message>
+        <message>
+            <source>If your browser didn't open, open this page in it: %1</source>
+            <translation>Ja pārlūkprogramma netika atvērta, atveriet tajā šo lapu: %1</translation>
+        </message>
+        <message>
+            <source>Cloud drives need rclone, which is not installed on this PC.</source>
+            <translation>Mākoņdiskiem ir nepieciešams rclone, kas šajā datorā nav instalēts.</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Atcelt</translation>
+        </message>
+        <message>
+            <source>Sign in</source>
+            <translation>Pierakstīties</translation>
+        </message>
+        <message>
+            <source>Open sign-in page</source>
+            <translation>Atvērt pierakstīšanās lapu</translation>
+        </message>
+    </context>
+    <context>
+        <name>CloudDrives</name>
+        <message>
+            <source>Cloud drives can't be used on this PC right now. Restart it and try again.</source>
+            <translation>Mākoņdiskus šajā datorā pašlaik nevar izmantot. Restartējiet to un mēģiniet vēlreiz.</translation>
+        </message>
+        <message>
+            <source>Cloud drives need rclone, which is not installed on this PC.</source>
+            <translation>Mākoņdiskiem ir nepieciešams rclone, kas šajā datorā nav instalēts.</translation>
+        </message>
+        <message>
+            <source>You weren't signed in. Try again, and finish signing in in your browser.</source>
+            <translation>Jūs netikāt pierakstīts. Mēģiniet vēlreiz un pabeidziet pierakstīšanos pārlūkprogrammā.</translation>
+        </message>
+        <message>
+            <source>You're signed in, but the drive couldn't connect. Check that you're online, then open it from the sidebar.</source>
+            <translation>Jūs esat pierakstījies, bet disku nevarēja pievienot. Pārbaudiet, vai esat tiešsaistē, un pēc tam atveriet to no sānjoslas.</translation>
+        </message>
+        <message>
+            <source>There's no free folder for this drive in your Home folder.</source>
+            <translation>Jūsu mājas mapē nav brīvas mapes šim diskam.</translation>
+        </message>
+        <message>
+            <source>The cloud drive couldn't be added. Try again in a moment.</source>
+            <translation>Mākoņdisku nevarēja pievienot. Mēģiniet vēlreiz pēc brīža.</translation>
+        </message>
+        <message>
+            <source>%1 can't connect because its folder in Home isn't empty. Move what is in it somewhere else, then try again.</source>
+            <translation>Nevar pievienot %1, jo tā mape mājas mapē nav tukša. Pārvietojiet tās saturu citur un pēc tam mēģiniet vēlreiz.</translation>
+        </message>
+        <message>
+            <source>%1 couldn't connect. Check that you're online and try again.</source>
+            <translation>Nevarēja pievienot %1. Pārbaudiet, vai esat tiešsaistē, un mēģiniet vēlreiz.</translation>
+        </message>
+        <message>
+            <source>%1 is still in use. Close any files or apps using it, then try again.</source>
+            <translation>%1 joprojām tiek izmantots. Aizveriet visus failus vai lietotnes, kas to izmanto, un pēc tam mēģiniet vēlreiz.</translation>
+        </message>
+        <message>
+            <source>Some files in %1 haven't finished uploading. Connect it and wait for them, then remove it.</source>
+            <translation>Daži faili diskā %1 vēl nav augšupielādēti. Pievienojiet to, pagaidiet, līdz tie tiek augšupielādēti, un pēc tam noņemiet to.</translation>
+        </message>
+        <message>
+            <source>%1 couldn't be removed. Try again in a moment.</source>
+            <translation>Nevarēja noņemt %1. Mēģiniet vēlreiz pēc brīža.</translation>
+        </message>
+        <message>
+            <source>Some files are still uploading, so they stay on this PC until they're done.</source>
+            <translation>Daži faili joprojām tiek augšupielādēti, tāpēc tie paliek šajā datorā, līdz augšupielāde ir pabeigta.</translation>
+        </message>
+    </context>
+    <context>
         <name>CommandBar</name>
         <message>
             <source>New</source>
@@ -102,6 +231,18 @@
             <source>Rewind</source>
             <translation>Atpakaļtīšana</translation>
         </message>
+        <message>
+            <source>Collection</source>
+            <translation>Kolekcija</translation>
+        </message>
+        <message>
+            <source>Search options</source>
+            <translation>Meklēšanas opcijas</translation>
+        </message>
+        <message>
+            <source>Close search</source>
+            <translation>Aizvērt meklēšanu</translation>
+        </message>
     </context>
     <context>
         <name>ComputerView</name>
@@ -140,6 +281,89 @@
         <message>
             <source>Eject %1</source>
             <translation>Izgrūst %1</translation>
+        </message>
+    </context>
+    <context>
+        <name>CustomizePage</name>
+        <message>
+            <source>General items</source>
+            <translation>Vispārīgi vienumi</translation>
+        </message>
+        <message>
+            <source>Documents</source>
+            <translation>Dokumenti</translation>
+        </message>
+        <message>
+            <source>Pictures</source>
+            <translation>Attēli</translation>
+        </message>
+        <message>
+            <source>Music</source>
+            <translation>Mūzika</translation>
+        </message>
+        <message>
+            <source>Videos</source>
+            <translation>Video</translation>
+        </message>
+        <message>
+            <source>What kind of folder do you want?</source>
+            <translation>Kāda veida mapi vēlaties?</translation>
+        </message>
+        <message>
+            <source>Optimise this folder for</source>
+            <translation>Optimizēt šo mapi šim nolūkam</translation>
+        </message>
+        <message>
+            <source>Also apply this template to all subfolders</source>
+            <translation>Lietot šo veidni arī visām apakšmapēm</translation>
+        </message>
+        <message>
+            <source>Opens with the view chosen for photo and video folders, large icons unless another was applied to all of them.</source>
+            <translation>Tiek atvērta skatā, kas izvēlēts foto un video mapēm, ar lielām ikonām, ja vien tām visām nav lietots cits skats.</translation>
+        </message>
+        <message>
+            <source>Opens with the view chosen for everyday folders, medium icons unless another was applied to all of them.</source>
+            <translation>Tiek atvērta skatā, kas izvēlēts ikdienas mapēm, ar vidējām ikonām, ja vien tām visām nav lietots cits skats.</translation>
+        </message>
+        <message>
+            <source>Folder pictures</source>
+            <translation>Mapju attēli</translation>
+        </message>
+        <message>
+            <source>Choose a picture to show on this folder's icon in large icon views.</source>
+            <translation>Izvēlieties attēlu, kas tiks rādīts šīs mapes ikonā lielo ikonu skatos.</translation>
+        </message>
+        <message>
+            <source>Choose file…</source>
+            <translation>Izvēlēties failu…</translation>
+        </message>
+        <message>
+            <source>Restore default</source>
+            <translation>Atjaunot noklusējumu</translation>
+        </message>
+        <message>
+            <source>Folder icons</source>
+            <translation>Mapju ikonas</translation>
+        </message>
+        <message>
+            <source>Change the icon the folder shows in every view. Other apps that follow KDE's folder settings show it too.</source>
+            <translation>Mainiet ikonu, ko mape rāda visos skatos. To rāda arī citas lietotnes, kas ievēro KDE mapju iestatījumus.</translation>
+        </message>
+        <message>
+            <source>Change icon…</source>
+            <translation>Mainīt ikonu…</translation>
+        </message>
+        <message>
+            <source>Restore defaults</source>
+            <translation>Atjaunot noklusējumus</translation>
+        </message>
+        <message>
+            <source>Icons</source>
+            <translation>Ikonas</translation>
+        </message>
+        <message>
+            <source>Browse…</source>
+            <translation>Pārlūkot…</translation>
         </message>
     </context>
     <context>
@@ -341,6 +565,14 @@
             <source>%1 could not be disconnected. Try again in a moment.</source>
             <translation>Nevarēja atvienot %1. Mēģiniet vēlreiz pēc brīža.</translation>
         </message>
+        <message>
+            <source>Cloud</source>
+            <translation>Mākonis</translation>
+        </message>
+        <message>
+            <source>Portable device</source>
+            <translation>Portatīvā ierīce</translation>
+        </message>
     </context>
     <context>
         <name>EmptyState</name>
@@ -375,6 +607,10 @@
         <message>
             <source>Continue</source>
             <translation>Turpināt</translation>
+        </message>
+        <message>
+            <source>No pictures or videos here yet. Add folders with Collection &gt; Manage collection.</source>
+            <translation>Šeit vēl nav attēlu vai video. Pievienojiet mapes, izmantojot Kolekcija &gt; Pārvaldīt kolekciju.</translation>
         </message>
     </context>
     <context>
@@ -843,6 +1079,10 @@
                 <numerusform>%n saites uz mapēm nevarēja tur ievietot, jo šī vieta nevar glabāt saites. Tās joprojām ir savā vietā.</numerusform>
             </translation>
         </message>
+        <message>
+            <source>You cannot save in this folder, so the compressed file has nowhere to go. Copy the items somewhere of yours first.</source>
+            <translation>Šajā mapē nevar saglabāt, tāpēc saspiestajam failam nav kur atrasties. Vispirms kopējiet vienumus uz savu vietu.</translation>
+        </message>
     </context>
     <context>
         <name>FilesView</name>
@@ -1075,14 +1315,6 @@
             <translation>Izvilkt šeit</translation>
         </message>
         <message>
-            <source>Compress to ZIP file</source>
-            <translation>Saspiest ZIP failā</translation>
-        </message>
-        <message>
-            <source>Compress…</source>
-            <translation>Saspiest…</translation>
-        </message>
-        <message>
             <source>Remove personal details</source>
             <translation>Noņemt personas datus</translation>
         </message>
@@ -1283,10 +1515,6 @@
             <translation>Vai notīrīt Failu vēsturi?</translation>
         </message>
         <message>
-            <source>Home will forget the files you opened recently and the folders you open most. Start's recommended files are cleared too. Your files and favourites stay as they are.</source>
-            <translation>Mājas mape aizmirsīs nesen atvērtos failus un visbiežāk atvērtās mapes. Tiks notīrīti arī Sākuma ieteiktie faili. Jūsu faili un izlase paliek nemainīti.</translation>
-        </message>
-        <message>
             <source>Clear</source>
             <translation>Notīrīt</translation>
         </message>
@@ -1297,6 +1525,269 @@
         <message>
             <source>Move down</source>
             <translation>Pārvietot uz leju</translation>
+        </message>
+        <message>
+            <source>Compact view</source>
+            <translation>Kompakts skats</translation>
+        </message>
+        <message>
+            <source>Navigation pane</source>
+            <translation>Navigācijas rūts</translation>
+        </message>
+        <message>
+            <source>Preview pane</source>
+            <translation>Priekšskatījuma rūts</translation>
+        </message>
+        <message>
+            <source>Status bar</source>
+            <translation>Statusa josla</translation>
+        </message>
+        <message>
+            <source>Expand to open folder</source>
+            <translation>Izvērst līdz atvērtajai mapei</translation>
+        </message>
+        <message>
+            <source>Show all folders</source>
+            <translation>Rādīt visas mapes</translation>
+        </message>
+        <message>
+            <source>Rating</source>
+            <translation>Vērtējums</translation>
+        </message>
+        <message>
+            <source>Tags</source>
+            <translation>Atzīmes</translation>
+        </message>
+        <message>
+            <source>Add a cloud drive…</source>
+            <translation>Pievienot mākoņdisku…</translation>
+        </message>
+        <message>
+            <source>Calendar</source>
+            <translation>Kalendārs</translation>
+        </message>
+        <message>
+            <source>Contact</source>
+            <translation>Kontaktpersona</translation>
+        </message>
+        <message>
+            <source>Document</source>
+            <translation>Dokuments</translation>
+        </message>
+        <message>
+            <source>Email</source>
+            <translation>E-pasts</translation>
+        </message>
+        <message>
+            <source>Link</source>
+            <translation>Saite</translation>
+        </message>
+        <message>
+            <source>Music</source>
+            <translation>Mūzika</translation>
+        </message>
+        <message>
+            <source>Picture</source>
+            <translation>Attēls</translation>
+        </message>
+        <message>
+            <source>Playlist</source>
+            <translation>Atskaņošanas saraksts</translation>
+        </message>
+        <message>
+            <source>Program</source>
+            <translation>Programma</translation>
+        </message>
+        <message>
+            <source>Video</source>
+            <translation>Video</translation>
+        </message>
+        <message>
+            <source>Today</source>
+            <translation>Šodien</translation>
+        </message>
+        <message>
+            <source>Yesterday</source>
+            <translation>Vakar</translation>
+        </message>
+        <message>
+            <source>This week</source>
+            <translation>Šonedēļ</translation>
+        </message>
+        <message>
+            <source>Last week</source>
+            <translation>Pagājušajā nedēļā</translation>
+        </message>
+        <message>
+            <source>This month</source>
+            <translation>Šomēnes</translation>
+        </message>
+        <message>
+            <source>Last month</source>
+            <translation>Pagājušajā mēnesī</translation>
+        </message>
+        <message>
+            <source>This year</source>
+            <translation>Šogad</translation>
+        </message>
+        <message>
+            <source>Last year</source>
+            <translation>Pagājušajā gadā</translation>
+        </message>
+        <message>
+            <source>Empty (0 KB)</source>
+            <translation>Tukšs (0 KB)</translation>
+        </message>
+        <message>
+            <source>Tiny (0 to 16 KB)</source>
+            <translation>Sīks (0 līdz 16 KB)</translation>
+        </message>
+        <message>
+            <source>Small (16 KB to 1 MB)</source>
+            <translation>Mazs (16 KB līdz 1 MB)</translation>
+        </message>
+        <message>
+            <source>Medium (1 to 128 MB)</source>
+            <translation>Vidējs (1 līdz 128 MB)</translation>
+        </message>
+        <message>
+            <source>Large (128 MB to 1 GB)</source>
+            <translation>Liels (128 MB līdz 1 GB)</translation>
+        </message>
+        <message>
+            <source>Huge (1 to 4 GB)</source>
+            <translation>Milzīgs (1 līdz 4 GB)</translation>
+        </message>
+        <message>
+            <source>Gigantic (over 4 GB)</source>
+            <translation>Gigantisks (virs 4 GB)</translation>
+        </message>
+        <message>
+            <source>Folder path</source>
+            <translation>Mapes ceļš</translation>
+        </message>
+        <message>
+            <source>Clear search history</source>
+            <translation>Notīrīt meklēšanas vēsturi</translation>
+        </message>
+        <message>
+            <source>Kind</source>
+            <translation>Veids</translation>
+        </message>
+        <message>
+            <source>Other properties</source>
+            <translation>Citi rekvizīti</translation>
+        </message>
+        <message>
+            <source>Recent searches</source>
+            <translation>Nesenie meklējumi</translation>
+        </message>
+        <message>
+            <source>Advanced options</source>
+            <translation>Papildu opcijas</translation>
+        </message>
+        <message>
+            <source>File contents</source>
+            <translation>Failu saturs</translation>
+        </message>
+        <message>
+            <source>Change indexed locations</source>
+            <translation>Mainīt indeksētās atrašanās vietas</translation>
+        </message>
+        <message>
+            <source>Connect</source>
+            <translation>Pievienot</translation>
+        </message>
+        <message>
+            <source>Remove</source>
+            <translation>Noņemt</translation>
+        </message>
+        <message>
+            <source>Move tab to new window</source>
+            <translation>Pārvietot cilni uz jaunu logu</translation>
+        </message>
+        <message>
+            <source>Always keep on this device</source>
+            <translation>Vienmēr paturēt šajā ierīcē</translation>
+        </message>
+        <message>
+            <source>Free up space</source>
+            <translation>Atbrīvot vietu</translation>
+        </message>
+        <message>
+            <source>ZIP File</source>
+            <translation>ZIP fails</translation>
+        </message>
+        <message>
+            <source>7z File</source>
+            <translation>7z fails</translation>
+        </message>
+        <message>
+            <source>TAR File</source>
+            <translation>TAR fails</translation>
+        </message>
+        <message>
+            <source>Additional options</source>
+            <translation>Citas opcijas</translation>
+        </message>
+        <message>
+            <source>Compress to</source>
+            <translation>Saspiest kā</translation>
+        </message>
+        <message>
+            <source>Manage collection</source>
+            <translation>Pārvaldīt kolekciju</translation>
+        </message>
+        <message>
+            <source>Collapse</source>
+            <translation>Sakļaut</translation>
+        </message>
+        <message>
+            <source>Expand</source>
+            <translation>Izvērst</translation>
+        </message>
+        <message>
+            <source>All collections</source>
+            <translation>Visas kolekcijas</translation>
+        </message>
+        <message>
+            <source>Pane width</source>
+            <translation>Rūts platums</translation>
+        </message>
+        <message>
+            <source>Home will forget the files you opened recently and the folders you open most. Start's recommended files and recent searches are cleared too. Your files and favourites stay as they are.</source>
+            <translation>Mājas mape aizmirsīs nesen atvērtos failus un visbiežāk atvērtās mapes. Tiks notīrīti arī izvēlnes Sākums ieteiktie faili un nesenie meklējumi. Jūsu faili un izlase paliks nemainīti.</translation>
+        </message>
+        <message>
+            <source>Remove this cloud drive?</source>
+            <translation>Vai noņemt šo mākoņdisku?</translation>
+        </message>
+        <message>
+            <source>Files will sign out of it and forget the copies kept on this PC. Everything stays in the cloud, and you can add the drive again at any time.</source>
+            <translation>Faili izrakstīsies no tā un aizmirsīs šajā datorā glabātās kopijas. Viss paliek mākonī, un disku jebkurā laikā varat pievienot vēlreiz.</translation>
+        </message>
+    </context>
+    <context>
+        <name>FolderLook</name>
+        <message>
+            <source>Pictures (%1)</source>
+            <translation>Attēli (%1)</translation>
+        </message>
+        <message>
+            <source>Choose a picture for this folder</source>
+            <translation>Izvēlieties attēlu šai mapei</translation>
+        </message>
+        <message>
+            <source>That file isn't a picture Files can show.</source>
+            <translation>Šis fails nav attēls, ko Faili var parādīt.</translation>
+        </message>
+        <message>
+            <source>Choose an icon for this folder</source>
+            <translation>Izvēlieties ikonu šai mapei</translation>
+        </message>
+        <message>
+            <source>The picture couldn't be copied into the folder.</source>
+            <translation>Attēlu nevarēja iekopēt mapē.</translation>
         </message>
     </context>
     <context>
@@ -1549,6 +2040,73 @@
             <source>Recent</source>
             <translation>Nesenie</translation>
         </message>
+        <message>
+            <source>Tags</source>
+            <translation>Atzīmes</translation>
+        </message>
+        <message>
+            <source>Rating</source>
+            <translation>Vērtējums</translation>
+        </message>
+        <message>
+            <source>Gallery</source>
+            <translation>Galerija</translation>
+        </message>
+        <message>
+            <source>Date taken</source>
+            <translation>Uzņemšanas datums</translation>
+        </message>
+        <message>
+            <source>Cloud drive</source>
+            <translation>Mākoņdisks</translation>
+        </message>
+        <message>
+            <source>Portable device</source>
+            <translation>Portatīvā ierīce</translation>
+        </message>
+        <message>
+            <source>Files stay online until you open them</source>
+            <translation>Faili paliek tiešsaistē, līdz tos atverat</translation>
+        </message>
+        <message>
+            <source>Disconnected, open it to connect</source>
+            <translation>Atvienots, atveriet, lai pievienotu</translation>
+        </message>
+        <message>
+            <source>Connected by USB</source>
+            <translation>Pievienots ar USB</translation>
+        </message>
+        <message>
+            <source>Unrated</source>
+            <translation>Nav novērtēts</translation>
+        </message>
+        <message>
+            <source>1 star</source>
+            <translation>1 zvaigzne</translation>
+        </message>
+        <message numerus="yes">
+            <source>%Ln stars</source>
+            <translation>
+                <numerusform>%Ln zvaigzne</numerusform>
+                <numerusform>%Ln zvaigznes</numerusform>
+                <numerusform>%Ln zvaigžņu</numerusform>
+            </translation>
+        </message>
+        <message>
+            <source>Unspecified</source>
+            <translation>Nav norādīts</translation>
+        </message>
+        <message>
+            <source>Date unknown</source>
+            <translation>Datums nav zināms</translation>
+        </message>
+    </context>
+    <context>
+        <name>FolderTree</name>
+        <message>
+            <source>Desktop</source>
+            <translation>Darbvirsma</translation>
+        </message>
     </context>
     <context>
         <name>Format</name>
@@ -1790,6 +2348,59 @@
         </message>
     </context>
     <context>
+        <name>Gallery</name>
+        <message>
+            <source>Pictures</source>
+            <translation>Attēli</translation>
+        </message>
+        <message>
+            <source>Add folder to Gallery</source>
+            <translation>Pievienot mapi galerijai</translation>
+        </message>
+    </context>
+    <context>
+        <name>GalleryCollectionDialog</name>
+        <message>
+            <source>Gallery locations</source>
+            <translation>Galerijas atrašanās vietas</translation>
+        </message>
+        <message>
+            <source>Gallery shows the pictures and videos in these folders and every folder inside them.</source>
+            <translation>Galerijā tiek rādīti attēli un video no šīm mapēm un visām to apakšmapēm.</translation>
+        </message>
+        <message>
+            <source>No folders yet.</source>
+            <translation>Vēl nav mapju.</translation>
+        </message>
+        <message>
+            <source>Remove</source>
+            <translation>Noņemt</translation>
+        </message>
+        <message>
+            <source>Remove %1</source>
+            <translation>Noņemt %1</translation>
+        </message>
+        <message>
+            <source>Add folder</source>
+            <translation>Pievienot mapi</translation>
+        </message>
+        <message>
+            <source>Done</source>
+            <translation>Gatavs</translation>
+        </message>
+    </context>
+    <context>
+        <name>GalleryView</name>
+        <message>
+            <source>%1, %2</source>
+            <translation>%1, %2</translation>
+        </message>
+        <message>
+            <source>Timeline</source>
+            <translation>Laika skala</translation>
+        </message>
+    </context>
+    <context>
         <name>GroupHeader</name>
         <message>
             <source>%1, %2</source>
@@ -1827,9 +2438,9 @@
         <message numerus="yes">
             <source>%Ln items</source>
             <translation>
-                <numerusform>%Ln vienumu</numerusform>
                 <numerusform>%Ln vienums</numerusform>
                 <numerusform>%Ln vienumi</numerusform>
+                <numerusform>%Ln vienumu</numerusform>
             </translation>
         </message>
         <message>
@@ -1859,9 +2470,9 @@
         <message numerus="yes">
             <source>%Ln files</source>
             <translation>
-                <numerusform>%Ln failu</numerusform>
                 <numerusform>%Ln fails</numerusform>
                 <numerusform>%Ln faili</numerusform>
+                <numerusform>%Ln failu</numerusform>
             </translation>
         </message>
         <message>
@@ -1871,9 +2482,9 @@
         <message numerus="yes">
             <source>%Ln folders</source>
             <translation>
-                <numerusform>%Ln mapju</numerusform>
                 <numerusform>%Ln mape</numerusform>
                 <numerusform>%Ln mapes</numerusform>
+                <numerusform>%Ln mapju</numerusform>
             </translation>
         </message>
     </context>
@@ -2025,6 +2636,17 @@
         </message>
     </context>
     <context>
+        <name>Permissions</name>
+        <message>
+            <source>Everyone else</source>
+            <translation>Visi pārējie</translation>
+        </message>
+        <message>
+            <source>The permissions couldn't be changed. You may need an administrator's permission.</source>
+            <translation>Atļaujas nevarēja mainīt. Iespējams, ir nepieciešama administratora atļauja.</translation>
+        </message>
+    </context>
+    <context>
         <name>PlacesModel</name>
         <message>
             <source>Home</source>
@@ -2065,6 +2687,56 @@
         <message>
             <source>Phone</source>
             <translation>Tālrunis</translation>
+        </message>
+        <message>
+            <source>Gallery</source>
+            <translation>Galerija</translation>
+        </message>
+    </context>
+    <context>
+        <name>PreviewArea</name>
+        <message>
+            <source>Loading preview…</source>
+            <translation>Notiek priekšskatījuma ielāde…</translation>
+        </message>
+        <message>
+            <source>Pause</source>
+            <translation>Pauzēt</translation>
+        </message>
+        <message>
+            <source>Play</source>
+            <translation>Atskaņot</translation>
+        </message>
+        <message>
+            <source>Position</source>
+            <translation>Pozīcija</translation>
+        </message>
+        <message>
+            <source>This cannot be played here.</source>
+            <translation>To šeit nevar atskaņot.</translation>
+        </message>
+        <message>
+            <source>Showing the first 200 KB. Open the file to read the rest.</source>
+            <translation>Tiek rādīti pirmie 200 KB. Lai lasītu pārējo, atveriet failu.</translation>
+        </message>
+        <message>
+            <source>No preview available.</source>
+            <translation>Priekšskatījums nav pieejams.</translation>
+        </message>
+        <message>
+            <source>Modified %1</source>
+            <translation>Modificēts %1</translation>
+        </message>
+    </context>
+    <context>
+        <name>PreviewPane</name>
+        <message>
+            <source>Select a single file to preview.</source>
+            <translation>Atlasiet vienu failu, lai to priekšskatītu.</translation>
+        </message>
+        <message>
+            <source>Select a file to preview.</source>
+            <translation>Atlasiet failu, lai to priekšskatītu.</translation>
         </message>
     </context>
     <context>
@@ -2212,18 +2884,6 @@
             <translation>Mainīt, kam ir piekļuve</translation>
         </message>
         <message>
-            <source>On this computer</source>
-            <translation>Šajā datorā</translation>
-        </message>
-        <message>
-            <source>Other people who use this computer can open it</source>
-            <translation>Citi šī datora lietotāji to var atvērt</translation>
-        </message>
-        <message>
-            <source>Only %1, who owns it, can change this.</source>
-            <translation>To var mainīt tikai %1, kam tas pieder.</translation>
-        </message>
-        <message>
             <source>On your network</source>
             <translation>Jūsu tīklā</translation>
         </message>
@@ -2279,6 +2939,18 @@
             <source>OK</source>
             <translation>Labi</translation>
         </message>
+        <message>
+            <source>Digital Signatures</source>
+            <translation>Ciparparaksti</translation>
+        </message>
+        <message>
+            <source>Security</source>
+            <translation>Drošība</translation>
+        </message>
+        <message>
+            <source>Customise</source>
+            <translation>Pielāgot</translation>
+        </message>
     </context>
     <context>
         <name>QuickAccess</name>
@@ -2308,30 +2980,6 @@
         <message>
             <source>Open with…</source>
             <translation>Atvērt ar…</translation>
-        </message>
-        <message>
-            <source>Pause</source>
-            <translation>Pauze</translation>
-        </message>
-        <message>
-            <source>Play</source>
-            <translation>Atskaņot</translation>
-        </message>
-        <message>
-            <source>Position</source>
-            <translation>Pozīcija</translation>
-        </message>
-        <message>
-            <source>This cannot be played here.</source>
-            <translation>Šo šeit nevar atskaņot.</translation>
-        </message>
-        <message>
-            <source>Showing the first 200 KB. Open the file to read the rest.</source>
-            <translation>Tiek rādīti pirmie 200 KB. Atveriet failu, lai lasītu pārējo.</translation>
-        </message>
-        <message>
-            <source>Modified %1</source>
-            <translation>Mainīts %1</translation>
         </message>
     </context>
     <context>
@@ -2611,6 +3259,117 @@
         </message>
     </context>
     <context>
+        <name>SecurityPage</name>
+        <message>
+            <source>Full control</source>
+            <translation>Pilna kontrole</translation>
+        </message>
+        <message>
+            <source>Modify</source>
+            <translation>Modificēt</translation>
+        </message>
+        <message>
+            <source>Read &amp; execute</source>
+            <translation>Lasīt un izpildīt</translation>
+        </message>
+        <message>
+            <source>Read</source>
+            <translation>Lasīt</translation>
+        </message>
+        <message>
+            <source>Write</source>
+            <translation>Rakstīt</translation>
+        </message>
+        <message>
+            <source>This drive doesn't keep Linux permissions, so everyone who can open the drive can open and change what is on it. Drives formatted as FAT32, exFAT or NTFS, and network folders, work this way.</source>
+            <translation>Šis disks nesaglabā Linux atļaujas, tāpēc ikviens, kas var atvērt disku, var atvērt un mainīt tā saturu. Šādi darbojas diski, kas formatēti kā FAT32, exFAT vai NTFS, un tīkla mapes.</translation>
+        </message>
+        <message>
+            <source>Permissions can only be shown for items stored on this computer.</source>
+            <translation>Atļaujas var parādīt tikai vienumiem, kas glabājas šajā datorā.</translation>
+        </message>
+        <message>
+            <source>Object name</source>
+            <translation>Objekta nosaukums</translation>
+        </message>
+        <message>
+            <source>Owner</source>
+            <translation>Īpašnieks</translation>
+        </message>
+        <message>
+            <source>Change</source>
+            <translation>Mainīt</translation>
+        </message>
+        <message>
+            <source>No one else has an account on this computer</source>
+            <translation>Nevienam citam šajā datorā nav konta</translation>
+        </message>
+        <message>
+            <source>Group or user names</source>
+            <translation>Grupu vai lietotāju vārdi</translation>
+        </message>
+        <message>
+            <source>%1, owner</source>
+            <translation>%1, īpašnieks</translation>
+        </message>
+        <message>
+            <source>%1, the item's group</source>
+            <translation>%1, vienuma grupa</translation>
+        </message>
+        <message>
+            <source>Add…</source>
+            <translation>Pievienot…</translation>
+        </message>
+        <message>
+            <source>Everyone on this computer is already listed</source>
+            <translation>Visi šī datora lietotāji jau ir sarakstā</translation>
+        </message>
+        <message>
+            <source>Remove</source>
+            <translation>Noņemt</translation>
+        </message>
+        <message>
+            <source>Permissions for %1</source>
+            <translation>Atļaujas: %1</translation>
+        </message>
+        <message>
+            <source>everyone else</source>
+            <translation>visi pārējie</translation>
+        </message>
+        <message>
+            <source>Allow</source>
+            <translation>Atļaut</translation>
+        </message>
+        <message>
+            <source>Allow %1</source>
+            <translation>Atļaut: %1</translation>
+        </message>
+        <message>
+            <source>Administrators can always open and change it.</source>
+            <translation>Administratori vienmēr var to atvērt un mainīt.</translation>
+        </message>
+        <message>
+            <source>Only %1, who owns it, can change the permissions of the people and groups added to it.</source>
+            <translation>Tikai īpašnieks %1 var mainīt tam pievienoto personu un grupu atļaujas.</translation>
+        </message>
+        <message>
+            <source>To change permissions, select Edit.</source>
+            <translation>Lai mainītu atļaujas, atlasiet Rediģēt.</translation>
+        </message>
+        <message>
+            <source>Edit…</source>
+            <translation>Rediģēt…</translation>
+        </message>
+        <message>
+            <source>Your changes are kept when you select OK, after an administrator's password.</source>
+            <translation>Izmaiņas tiks saglabātas, kad atlasīsit Labi un ievadīsit administratora paroli.</translation>
+        </message>
+        <message>
+            <source>Your changes are kept when you select OK.</source>
+            <translation>Izmaiņas tiks saglabātas, kad atlasīsit Labi.</translation>
+        </message>
+    </context>
+    <context>
         <name>Sharer</name>
         <message>
             <source>That way of sharing is not available any more. Pick another from the Share menu.</source>
@@ -2674,6 +3433,80 @@
             <source>Sidebar width</source>
             <translation>Sānjoslas platums</translation>
         </message>
+        <message>
+            <source>Expanded</source>
+            <translation>Izvērsts</translation>
+        </message>
+        <message>
+            <source>Collapsed</source>
+            <translation>Sakļauts</translation>
+        </message>
+    </context>
+    <context>
+        <name>SignaturesPage</name>
+        <message>
+            <source>Signature list</source>
+            <translation>Parakstu saraksts</translation>
+        </message>
+        <message>
+            <source>Name of signer</source>
+            <translation>Parakstītāja vārds</translation>
+        </message>
+        <message>
+            <source>Digest algorithm</source>
+            <translation>Īssavilkuma algoritms</translation>
+        </message>
+        <message>
+            <source>Timestamp</source>
+            <translation>Laikspiedols</translation>
+        </message>
+        <message>
+            <source>Not available</source>
+            <translation>Nav pieejams</translation>
+        </message>
+        <message>
+            <source>This digital signature is OK.</source>
+            <translation>Šis ciparparaksts ir derīgs.</translation>
+        </message>
+        <message>
+            <source>This digital signature is not valid. The file may have been changed since it was signed, or the signer isn't one Wild OS trusts.</source>
+            <translation>Šis ciparparaksts nav derīgs. Iespējams, fails ir mainīts pēc parakstīšanas, vai arī Wild OS neuzticas parakstītājam.</translation>
+        </message>
+        <message>
+            <source>Signed by</source>
+            <translation>Parakstītājs</translation>
+        </message>
+        <message>
+            <source>Issued by</source>
+            <translation>Izdevējs</translation>
+        </message>
+        <message>
+            <source>Signing time</source>
+            <translation>Parakstīšanas laiks</translation>
+        </message>
+        <message>
+            <source>Checked against the certificate authorities Wild OS trusts, without going online, so a certificate withdrawn since is not caught.</source>
+            <translation>Pārbaudīts, izmantojot sertificēšanas iestādes, kurām uzticas Wild OS, bez tiešsaistes savienojuma, tāpēc vēlāk atsaukts sertifikāts netiek konstatēts.</translation>
+        </message>
+    </context>
+    <context>
+        <name>Stars</name>
+        <message>
+            <source>Rating</source>
+            <translation>Vērtējums</translation>
+        </message>
+        <message>
+            <source>Multiple values</source>
+            <translation>Vairākas vērtības</translation>
+        </message>
+        <message>
+            <source>%1 of 5 stars</source>
+            <translation>%1 no 5 zvaigznēm</translation>
+        </message>
+        <message>
+            <source>Unrated</source>
+            <translation>Nav novērtēts</translation>
+        </message>
     </context>
     <context>
         <name>StatusBar</name>
@@ -2684,9 +3517,9 @@
         <message numerus="yes">
             <source>%Ln items</source>
             <translation>
-                <numerusform>%Ln vienumu</numerusform>
                 <numerusform>%Ln vienums</numerusform>
                 <numerusform>%Ln vienumi</numerusform>
+                <numerusform>%Ln vienumu</numerusform>
             </translation>
         </message>
         <message>
@@ -2712,6 +3545,99 @@
         <message>
             <source>Icons</source>
             <translation>Ikonas</translation>
+        </message>
+        <message>
+            <source>Showing the first %L1 results. Add words or filters to narrow the search.</source>
+            <translation>Tiek rādīti pirmie %L1 rezultāti. Lai sašaurinātu meklēšanu, pievienojiet vārdus vai filtrus.</translation>
+        </message>
+    </context>
+    <context>
+        <name>TagsField</name>
+        <message>
+            <source>Add a tag</source>
+            <translation>Pievienot atzīmi</translation>
+        </message>
+        <message>
+            <source>Remove %1</source>
+            <translation>Noņemt %1</translation>
+        </message>
+        <message>
+            <source>Tags</source>
+            <translation>Atzīmes</translation>
+        </message>
+        <message>
+            <source>Suggested tags</source>
+            <translation>Ieteiktās atzīmes</translation>
+        </message>
+    </context>
+    <context>
+        <name>UserDetails</name>
+        <message>
+            <source>(Multiple values)</source>
+            <translation>(Vairākas vērtības)</translation>
+        </message>
+        <message>
+            <source>Title</source>
+            <translation>Virsraksts</translation>
+        </message>
+        <message>
+            <source>Add a title</source>
+            <translation>Pievienot virsrakstu</translation>
+        </message>
+        <message>
+            <source>Rating</source>
+            <translation>Vērtējums</translation>
+        </message>
+        <message>
+            <source>Tags</source>
+            <translation>Atzīmes</translation>
+        </message>
+        <message>
+            <source>Add a tag</source>
+            <translation>Pievienot atzīmi</translation>
+        </message>
+        <message>
+            <source>Comments</source>
+            <translation>Komentāri</translation>
+        </message>
+        <message>
+            <source>Add comments</source>
+            <translation>Pievienot komentārus</translation>
+        </message>
+        <message>
+            <source>Authors</source>
+            <translation>Autori</translation>
+        </message>
+        <message>
+            <source>Add an author</source>
+            <translation>Pievienot autoru</translation>
+        </message>
+    </context>
+    <context>
+        <name>UserMeta</name>
+        <message>
+            <source>Tags, ratings and comments can only be kept on items stored on this computer.</source>
+            <translation>Atzīmes, vērtējumus un komentārus var saglabāt tikai vienumiem, kas glabājas šajā datorā.</translation>
+        </message>
+        <message>
+            <source>This drive can't keep tags, ratings or comments. Drives formatted as FAT32 or exFAT, and network folders, have nowhere to store them.</source>
+            <translation>Šajā diskā nevar saglabāt atzīmes, vērtējumus vai komentārus. Diskos, kas formatēti kā FAT32 vai exFAT, un tīkla mapēs tos nav kur glabāt.</translation>
+        </message>
+        <message>
+            <source>You can't change this item, so its tags and rating can't be changed either.</source>
+            <translation>Šo vienumu nevarat mainīt, tāpēc nevar mainīt arī tā atzīmes un vērtējumu.</translation>
+        </message>
+        <message>
+            <source>You can't change some of these items, so their tags and ratings can't be changed either.</source>
+            <translation>Dažus no šiem vienumiem nevarat mainīt, tāpēc nevar mainīt arī to atzīmes un vērtējumus.</translation>
+        </message>
+        <message>
+            <source>That is too long to keep with the file. Try something shorter.</source>
+            <translation>Tas ir pārāk garš, lai to saglabātu kopā ar failu. Mēģiniet ko īsāku.</translation>
+        </message>
+        <message>
+            <source>The details couldn't be saved.</source>
+            <translation>Informāciju nevarēja saglabāt.</translation>
         </message>
     </context>
     <context>

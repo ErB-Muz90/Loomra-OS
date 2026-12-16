@@ -37,6 +37,135 @@
         </message>
     </context>
     <context>
+        <name>CloudBadge</name>
+        <message>
+            <source>Available when online</source>
+            <translation>พร้อมใช้งานเมื่อออนไลน์</translation>
+        </message>
+        <message>
+            <source>Available on this device</source>
+            <translation>พร้อมใช้งานบนอุปกรณ์นี้</translation>
+        </message>
+        <message>
+            <source>Always available on this device</source>
+            <translation>พร้อมใช้งานบนอุปกรณ์นี้เสมอ</translation>
+        </message>
+        <message>
+            <source>Sync pending</source>
+            <translation>รอการซิงค์</translation>
+        </message>
+    </context>
+    <context>
+        <name>CloudDriveDialog</name>
+        <message>
+            <source>Add a cloud drive</source>
+            <translation>เพิ่มไดรฟ์ระบบคลาวด์</translation>
+        </message>
+        <message>
+            <source>Your files show in a folder in Home and stay online until you open them.</source>
+            <translation>ไฟล์ของคุณจะแสดงในโฟลเดอร์หนึ่งในโฟลเดอร์หลัก และอยู่บนระบบออนไลน์จนกว่าคุณจะเปิดไฟล์</translation>
+        </message>
+        <message>
+            <source>Sign in and allow access in your browser, then come back here.</source>
+            <translation>ลงชื่อเข้าใช้และอนุญาตการเข้าถึงในเบราว์เซอร์ แล้วกลับมาที่นี่</translation>
+        </message>
+        <message>
+            <source>Connecting your drive…</source>
+            <translation>กำลังเชื่อมต่อไดรฟ์…</translation>
+        </message>
+        <message>
+            <source>A Microsoft account, personal or from work or school</source>
+            <translation>บัญชี Microsoft ส่วนตัว หรือบัญชีที่ทำงานหรือโรงเรียน</translation>
+        </message>
+        <message>
+            <source>A Google account</source>
+            <translation>บัญชี Google</translation>
+        </message>
+        <message>
+            <source>A Dropbox account</source>
+            <translation>บัญชี Dropbox</translation>
+        </message>
+        <message>
+            <source>Waiting for you to sign in…</source>
+            <translation>กำลังรอให้คุณลงชื่อเข้าใช้…</translation>
+        </message>
+        <message>
+            <source>Opening %1…</source>
+            <translation>กำลังเปิด %1…</translation>
+        </message>
+        <message>
+            <source>If your browser didn't open, open this page in it: %1</source>
+            <translation>ถ้าเบราว์เซอร์ไม่เปิดขึ้นมา ให้เปิดหน้านี้ในเบราว์เซอร์: %1</translation>
+        </message>
+        <message>
+            <source>Cloud drives need rclone, which is not installed on this PC.</source>
+            <translation>ไดรฟ์ระบบคลาวด์ต้องใช้ rclone ซึ่งไม่ได้ติดตั้งไว้บนพีซีเครื่องนี้</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>ยกเลิก</translation>
+        </message>
+        <message>
+            <source>Sign in</source>
+            <translation>ลงชื่อเข้าใช้</translation>
+        </message>
+        <message>
+            <source>Open sign-in page</source>
+            <translation>เปิดหน้าลงชื่อเข้าใช้</translation>
+        </message>
+    </context>
+    <context>
+        <name>CloudDrives</name>
+        <message>
+            <source>Cloud drives can't be used on this PC right now. Restart it and try again.</source>
+            <translation>ไม่สามารถใช้ไดรฟ์ระบบคลาวด์บนพีซีเครื่องนี้ได้ในขณะนี้ เริ่มระบบใหม่แล้วลองอีกครั้ง</translation>
+        </message>
+        <message>
+            <source>Cloud drives need rclone, which is not installed on this PC.</source>
+            <translation>ไดรฟ์ระบบคลาวด์ต้องใช้ rclone ซึ่งไม่ได้ติดตั้งไว้บนพีซีเครื่องนี้</translation>
+        </message>
+        <message>
+            <source>You weren't signed in. Try again, and finish signing in in your browser.</source>
+            <translation>คุณยังไม่ได้ลงชื่อเข้าใช้ ลองอีกครั้ง แล้วลงชื่อเข้าใช้ในเบราว์เซอร์ให้เสร็จ</translation>
+        </message>
+        <message>
+            <source>You're signed in, but the drive couldn't connect. Check that you're online, then open it from the sidebar.</source>
+            <translation>คุณลงชื่อเข้าใช้แล้ว แต่ไม่สามารถเชื่อมต่อไดรฟ์ได้ ตรวจสอบว่าคุณออนไลน์อยู่ แล้วเปิดไดรฟ์จากแถบด้านข้าง</translation>
+        </message>
+        <message>
+            <source>There's no free folder for this drive in your Home folder.</source>
+            <translation>ไม่มีโฟลเดอร์ว่างสำหรับไดรฟ์นี้ในโฟลเดอร์หลักของคุณ</translation>
+        </message>
+        <message>
+            <source>The cloud drive couldn't be added. Try again in a moment.</source>
+            <translation>ไม่สามารถเพิ่มไดรฟ์ระบบคลาวด์ได้ ลองอีกครั้งในอีกสักครู่</translation>
+        </message>
+        <message>
+            <source>%1 can't connect because its folder in Home isn't empty. Move what is in it somewhere else, then try again.</source>
+            <translation>%1 เชื่อมต่อไม่ได้เนื่องจากโฟลเดอร์ของไดรฟ์ในโฟลเดอร์หลักไม่ว่าง ย้ายสิ่งที่อยู่ในนั้นไปที่อื่น แล้วลองอีกครั้ง</translation>
+        </message>
+        <message>
+            <source>%1 couldn't connect. Check that you're online and try again.</source>
+            <translation>%1 เชื่อมต่อไม่ได้ ตรวจสอบว่าคุณออนไลน์อยู่ แล้วลองอีกครั้ง</translation>
+        </message>
+        <message>
+            <source>%1 is still in use. Close any files or apps using it, then try again.</source>
+            <translation>%1 ยังมีการใช้งานอยู่ ปิดไฟล์หรือแอปที่ใช้งานไดรฟ์นี้ แล้วลองอีกครั้ง</translation>
+        </message>
+        <message>
+            <source>Some files in %1 haven't finished uploading. Connect it and wait for them, then remove it.</source>
+            <translation>ไฟล์บางไฟล์ใน %1 ยังอัปโหลดไม่เสร็จ เชื่อมต่อไดรฟ์และรอให้อัปโหลดเสร็จ แล้วจึงเอาออก</translation>
+        </message>
+        <message>
+            <source>%1 couldn't be removed. Try again in a moment.</source>
+            <translation>ไม่สามารถเอา %1 ออกได้ ลองอีกครั้งในอีกสักครู่</translation>
+        </message>
+        <message>
+            <source>Some files are still uploading, so they stay on this PC until they're done.</source>
+            <translation>ไฟล์บางไฟล์ยังอัปโหลดอยู่ จึงจะเก็บไว้บนพีซีเครื่องนี้จนกว่าจะอัปโหลดเสร็จ</translation>
+        </message>
+    </context>
+    <context>
         <name>CommandBar</name>
         <message>
             <source>New</source>
@@ -102,6 +231,18 @@
             <source>Rewind</source>
             <translation>ย้อนเวลา</translation>
         </message>
+        <message>
+            <source>Collection</source>
+            <translation>คอลเลกชัน</translation>
+        </message>
+        <message>
+            <source>Search options</source>
+            <translation>ตัวเลือกการค้นหา</translation>
+        </message>
+        <message>
+            <source>Close search</source>
+            <translation>ปิดการค้นหา</translation>
+        </message>
     </context>
     <context>
         <name>ComputerView</name>
@@ -140,6 +281,89 @@
         <message>
             <source>Eject %1</source>
             <translation>นำ %1 ออก</translation>
+        </message>
+    </context>
+    <context>
+        <name>CustomizePage</name>
+        <message>
+            <source>General items</source>
+            <translation>รายการทั่วไป</translation>
+        </message>
+        <message>
+            <source>Documents</source>
+            <translation>เอกสาร</translation>
+        </message>
+        <message>
+            <source>Pictures</source>
+            <translation>รูปภาพ</translation>
+        </message>
+        <message>
+            <source>Music</source>
+            <translation>เพลง</translation>
+        </message>
+        <message>
+            <source>Videos</source>
+            <translation>วิดีโอ</translation>
+        </message>
+        <message>
+            <source>What kind of folder do you want?</source>
+            <translation>คุณต้องการโฟลเดอร์ชนิดใด</translation>
+        </message>
+        <message>
+            <source>Optimise this folder for</source>
+            <translation>ปรับโฟลเดอร์นี้ให้เหมาะสมสำหรับ</translation>
+        </message>
+        <message>
+            <source>Also apply this template to all subfolders</source>
+            <translation>นำเทมเพลตนี้ไปใช้กับโฟลเดอร์ย่อยทั้งหมดด้วย</translation>
+        </message>
+        <message>
+            <source>Opens with the view chosen for photo and video folders, large icons unless another was applied to all of them.</source>
+            <translation>เปิดด้วยมุมมองที่เลือกไว้สำหรับโฟลเดอร์รูปภาพและวิดีโอ ซึ่งเป็นไอคอนขนาดใหญ่ เว้นแต่จะมีการนำมุมมองอื่นไปใช้กับโฟลเดอร์เหล่านั้นทั้งหมด</translation>
+        </message>
+        <message>
+            <source>Opens with the view chosen for everyday folders, medium icons unless another was applied to all of them.</source>
+            <translation>เปิดด้วยมุมมองที่เลือกไว้สำหรับโฟลเดอร์ทั่วไป ซึ่งเป็นไอคอนขนาดกลาง เว้นแต่จะมีการนำมุมมองอื่นไปใช้กับโฟลเดอร์เหล่านั้นทั้งหมด</translation>
+        </message>
+        <message>
+            <source>Folder pictures</source>
+            <translation>รูปภาพโฟลเดอร์</translation>
+        </message>
+        <message>
+            <source>Choose a picture to show on this folder's icon in large icon views.</source>
+            <translation>เลือกรูปภาพที่จะแสดงบนไอคอนของโฟลเดอร์นี้ในมุมมองไอคอนขนาดใหญ่</translation>
+        </message>
+        <message>
+            <source>Choose file…</source>
+            <translation>เลือกไฟล์…</translation>
+        </message>
+        <message>
+            <source>Restore default</source>
+            <translation>คืนค่าเริ่มต้น</translation>
+        </message>
+        <message>
+            <source>Folder icons</source>
+            <translation>ไอคอนโฟลเดอร์</translation>
+        </message>
+        <message>
+            <source>Change the icon the folder shows in every view. Other apps that follow KDE's folder settings show it too.</source>
+            <translation>เปลี่ยนไอคอนที่โฟลเดอร์แสดงในทุกมุมมอง แอปอื่นที่ใช้การตั้งค่าโฟลเดอร์ของ KDE จะแสดงไอคอนนี้ด้วย</translation>
+        </message>
+        <message>
+            <source>Change icon…</source>
+            <translation>เปลี่ยนไอคอน…</translation>
+        </message>
+        <message>
+            <source>Restore defaults</source>
+            <translation>คืนค่าเริ่มต้น</translation>
+        </message>
+        <message>
+            <source>Icons</source>
+            <translation>ไอคอน</translation>
+        </message>
+        <message>
+            <source>Browse…</source>
+            <translation>เรียกดู…</translation>
         </message>
     </context>
     <context>
@@ -341,6 +565,14 @@
             <source>%1 could not be disconnected. Try again in a moment.</source>
             <translation>ยกเลิกการเชื่อมต่อ %1 ไม่ได้ ลองอีกครั้งในอีกสักครู่</translation>
         </message>
+        <message>
+            <source>Cloud</source>
+            <translation>ระบบคลาวด์</translation>
+        </message>
+        <message>
+            <source>Portable device</source>
+            <translation>อุปกรณ์พกพา</translation>
+        </message>
     </context>
     <context>
         <name>EmptyState</name>
@@ -375,6 +607,10 @@
         <message>
             <source>Continue</source>
             <translation>ดำเนินการต่อ</translation>
+        </message>
+        <message>
+            <source>No pictures or videos here yet. Add folders with Collection &gt; Manage collection.</source>
+            <translation>ยังไม่มีรูปภาพหรือวิดีโอที่นี่ เพิ่มโฟลเดอร์ได้ที่ คอลเลกชัน &gt; จัดการคอลเลกชัน</translation>
         </message>
     </context>
     <context>
@@ -839,6 +1075,10 @@
                 <numerusform>ลิงก์ไปยังโฟลเดอร์ %n รายการไปที่นั่นไม่ได้ เพราะที่นั่นเก็บลิงก์ไม่ได้ จึงยังอยู่ที่เดิม</numerusform>
             </translation>
         </message>
+        <message>
+            <source>You cannot save in this folder, so the compressed file has nowhere to go. Copy the items somewhere of yours first.</source>
+            <translation>คุณไม่สามารถบันทึกในโฟลเดอร์นี้ได้ ไฟล์บีบอัดจึงไม่มีที่ให้บันทึก คัดลอกรายการไปยังตำแหน่งของคุณเองก่อน</translation>
+        </message>
     </context>
     <context>
         <name>FilesView</name>
@@ -1071,14 +1311,6 @@
             <translation>แตกไฟล์ที่นี่</translation>
         </message>
         <message>
-            <source>Compress to ZIP file</source>
-            <translation>บีบอัดเป็นไฟล์ ZIP</translation>
-        </message>
-        <message>
-            <source>Compress…</source>
-            <translation>บีบอัด…</translation>
-        </message>
-        <message>
             <source>Remove personal details</source>
             <translation>เอารายละเอียดส่วนตัวออก</translation>
         </message>
@@ -1279,10 +1511,6 @@
             <translation>ล้างประวัติไฟล์หรือไม่</translation>
         </message>
         <message>
-            <source>Home will forget the files you opened recently and the folders you open most. Start's recommended files are cleared too. Your files and favourites stay as they are.</source>
-            <translation>หน้าแรกจะลืมไฟล์ที่คุณเปิดล่าสุดและโฟลเดอร์ที่คุณเปิดบ่อยที่สุด ไฟล์แนะนำใน เริ่ม จะถูกล้างด้วย ไฟล์และรายการโปรดของคุณยังคงเหมือนเดิม</translation>
-        </message>
-        <message>
             <source>Clear</source>
             <translation>ล้าง</translation>
         </message>
@@ -1293,6 +1521,269 @@
         <message>
             <source>Move down</source>
             <translation>ย้ายลง</translation>
+        </message>
+        <message>
+            <source>Compact view</source>
+            <translation>มุมมองแบบกะทัดรัด</translation>
+        </message>
+        <message>
+            <source>Navigation pane</source>
+            <translation>บานหน้าต่างนำทาง</translation>
+        </message>
+        <message>
+            <source>Preview pane</source>
+            <translation>บานหน้าต่างแสดงตัวอย่าง</translation>
+        </message>
+        <message>
+            <source>Status bar</source>
+            <translation>แถบสถานะ</translation>
+        </message>
+        <message>
+            <source>Expand to open folder</source>
+            <translation>ขยายไปยังโฟลเดอร์ที่เปิด</translation>
+        </message>
+        <message>
+            <source>Show all folders</source>
+            <translation>แสดงโฟลเดอร์ทั้งหมด</translation>
+        </message>
+        <message>
+            <source>Rating</source>
+            <translation>การจัดอันดับ</translation>
+        </message>
+        <message>
+            <source>Tags</source>
+            <translation>แท็ก</translation>
+        </message>
+        <message>
+            <source>Add a cloud drive…</source>
+            <translation>เพิ่มไดรฟ์ระบบคลาวด์…</translation>
+        </message>
+        <message>
+            <source>Calendar</source>
+            <translation>ปฏิทิน</translation>
+        </message>
+        <message>
+            <source>Contact</source>
+            <translation>ผู้ติดต่อ</translation>
+        </message>
+        <message>
+            <source>Document</source>
+            <translation>เอกสาร</translation>
+        </message>
+        <message>
+            <source>Email</source>
+            <translation>อีเมล</translation>
+        </message>
+        <message>
+            <source>Link</source>
+            <translation>ลิงก์</translation>
+        </message>
+        <message>
+            <source>Music</source>
+            <translation>เพลง</translation>
+        </message>
+        <message>
+            <source>Picture</source>
+            <translation>รูปภาพ</translation>
+        </message>
+        <message>
+            <source>Playlist</source>
+            <translation>เพลย์ลิสต์</translation>
+        </message>
+        <message>
+            <source>Program</source>
+            <translation>โปรแกรม</translation>
+        </message>
+        <message>
+            <source>Video</source>
+            <translation>วิดีโอ</translation>
+        </message>
+        <message>
+            <source>Today</source>
+            <translation>วันนี้</translation>
+        </message>
+        <message>
+            <source>Yesterday</source>
+            <translation>เมื่อวาน</translation>
+        </message>
+        <message>
+            <source>This week</source>
+            <translation>สัปดาห์นี้</translation>
+        </message>
+        <message>
+            <source>Last week</source>
+            <translation>สัปดาห์ที่แล้ว</translation>
+        </message>
+        <message>
+            <source>This month</source>
+            <translation>เดือนนี้</translation>
+        </message>
+        <message>
+            <source>Last month</source>
+            <translation>เดือนที่แล้ว</translation>
+        </message>
+        <message>
+            <source>This year</source>
+            <translation>ปีนี้</translation>
+        </message>
+        <message>
+            <source>Last year</source>
+            <translation>ปีที่แล้ว</translation>
+        </message>
+        <message>
+            <source>Empty (0 KB)</source>
+            <translation>ว่างเปล่า (0 KB)</translation>
+        </message>
+        <message>
+            <source>Tiny (0 to 16 KB)</source>
+            <translation>เล็กมาก (0 ถึง 16 KB)</translation>
+        </message>
+        <message>
+            <source>Small (16 KB to 1 MB)</source>
+            <translation>เล็ก (16 KB ถึง 1 MB)</translation>
+        </message>
+        <message>
+            <source>Medium (1 to 128 MB)</source>
+            <translation>ปานกลาง (1 ถึง 128 MB)</translation>
+        </message>
+        <message>
+            <source>Large (128 MB to 1 GB)</source>
+            <translation>ใหญ่ (128 MB ถึง 1 GB)</translation>
+        </message>
+        <message>
+            <source>Huge (1 to 4 GB)</source>
+            <translation>ใหญ่มาก (1 ถึง 4 GB)</translation>
+        </message>
+        <message>
+            <source>Gigantic (over 4 GB)</source>
+            <translation>ใหญ่พิเศษ (มากกว่า 4 GB)</translation>
+        </message>
+        <message>
+            <source>Folder path</source>
+            <translation>เส้นทางโฟลเดอร์</translation>
+        </message>
+        <message>
+            <source>Clear search history</source>
+            <translation>ล้างประวัติการค้นหา</translation>
+        </message>
+        <message>
+            <source>Kind</source>
+            <translation>ชนิด</translation>
+        </message>
+        <message>
+            <source>Other properties</source>
+            <translation>คุณสมบัติอื่นๆ</translation>
+        </message>
+        <message>
+            <source>Recent searches</source>
+            <translation>การค้นหาล่าสุด</translation>
+        </message>
+        <message>
+            <source>Advanced options</source>
+            <translation>ตัวเลือกขั้นสูง</translation>
+        </message>
+        <message>
+            <source>File contents</source>
+            <translation>เนื้อหาไฟล์</translation>
+        </message>
+        <message>
+            <source>Change indexed locations</source>
+            <translation>เปลี่ยนตำแหน่งที่ทำดัชนี</translation>
+        </message>
+        <message>
+            <source>Connect</source>
+            <translation>เชื่อมต่อ</translation>
+        </message>
+        <message>
+            <source>Remove</source>
+            <translation>เอาออก</translation>
+        </message>
+        <message>
+            <source>Move tab to new window</source>
+            <translation>ย้ายแท็บไปยังหน้าต่างใหม่</translation>
+        </message>
+        <message>
+            <source>Always keep on this device</source>
+            <translation>เก็บไว้บนอุปกรณ์นี้เสมอ</translation>
+        </message>
+        <message>
+            <source>Free up space</source>
+            <translation>เพิ่มพื้นที่ว่าง</translation>
+        </message>
+        <message>
+            <source>ZIP File</source>
+            <translation>ไฟล์ ZIP</translation>
+        </message>
+        <message>
+            <source>7z File</source>
+            <translation>ไฟล์ 7z</translation>
+        </message>
+        <message>
+            <source>TAR File</source>
+            <translation>ไฟล์ TAR</translation>
+        </message>
+        <message>
+            <source>Additional options</source>
+            <translation>ตัวเลือกเพิ่มเติม</translation>
+        </message>
+        <message>
+            <source>Compress to</source>
+            <translation>บีบอัดเป็น</translation>
+        </message>
+        <message>
+            <source>Manage collection</source>
+            <translation>จัดการคอลเลกชัน</translation>
+        </message>
+        <message>
+            <source>Collapse</source>
+            <translation>ยุบ</translation>
+        </message>
+        <message>
+            <source>Expand</source>
+            <translation>ขยาย</translation>
+        </message>
+        <message>
+            <source>All collections</source>
+            <translation>คอลเลกชันทั้งหมด</translation>
+        </message>
+        <message>
+            <source>Pane width</source>
+            <translation>ความกว้างบานหน้าต่าง</translation>
+        </message>
+        <message>
+            <source>Home will forget the files you opened recently and the folders you open most. Start's recommended files and recent searches are cleared too. Your files and favourites stay as they are.</source>
+            <translation>หน้าแรกจะลืมไฟล์ที่คุณเปิดล่าสุดและโฟลเดอร์ที่คุณเปิดบ่อยที่สุด ไฟล์ที่แนะนำใน เริ่ม และการค้นหาล่าสุดจะถูกล้างด้วย ไฟล์และรายการโปรดของคุณจะยังคงอยู่เหมือนเดิม</translation>
+        </message>
+        <message>
+            <source>Remove this cloud drive?</source>
+            <translation>เอาไดรฟ์ระบบคลาวด์นี้ออกหรือไม่</translation>
+        </message>
+        <message>
+            <source>Files will sign out of it and forget the copies kept on this PC. Everything stays in the cloud, and you can add the drive again at any time.</source>
+            <translation>ไฟล์จะออกจากระบบของไดรฟ์นี้และลืมสำเนาที่เก็บไว้บนพีซีเครื่องนี้ ทุกอย่างยังคงอยู่บนระบบคลาวด์ และคุณสามารถเพิ่มไดรฟ์อีกครั้งได้ทุกเมื่อ</translation>
+        </message>
+    </context>
+    <context>
+        <name>FolderLook</name>
+        <message>
+            <source>Pictures (%1)</source>
+            <translation>รูปภาพ (%1)</translation>
+        </message>
+        <message>
+            <source>Choose a picture for this folder</source>
+            <translation>เลือกรูปภาพสำหรับโฟลเดอร์นี้</translation>
+        </message>
+        <message>
+            <source>That file isn't a picture Files can show.</source>
+            <translation>ไฟล์นั้นไม่ใช่รูปภาพที่ ไฟล์ สามารถแสดงได้</translation>
+        </message>
+        <message>
+            <source>Choose an icon for this folder</source>
+            <translation>เลือกไอคอนสำหรับโฟลเดอร์นี้</translation>
+        </message>
+        <message>
+            <source>The picture couldn't be copied into the folder.</source>
+            <translation>ไม่สามารถคัดลอกรูปภาพลงในโฟลเดอร์ได้</translation>
         </message>
     </context>
     <context>
@@ -1545,6 +2036,71 @@
             <source>Recent</source>
             <translation>ล่าสุด</translation>
         </message>
+        <message>
+            <source>Tags</source>
+            <translation>แท็ก</translation>
+        </message>
+        <message>
+            <source>Rating</source>
+            <translation>การจัดอันดับ</translation>
+        </message>
+        <message>
+            <source>Gallery</source>
+            <translation>แกลเลอรี</translation>
+        </message>
+        <message>
+            <source>Date taken</source>
+            <translation>วันที่ถ่าย</translation>
+        </message>
+        <message>
+            <source>Cloud drive</source>
+            <translation>ไดรฟ์ระบบคลาวด์</translation>
+        </message>
+        <message>
+            <source>Portable device</source>
+            <translation>อุปกรณ์พกพา</translation>
+        </message>
+        <message>
+            <source>Files stay online until you open them</source>
+            <translation>ไฟล์จะอยู่บนระบบออนไลน์จนกว่าคุณจะเปิด</translation>
+        </message>
+        <message>
+            <source>Disconnected, open it to connect</source>
+            <translation>ไม่ได้เชื่อมต่อ เปิดเพื่อเชื่อมต่อ</translation>
+        </message>
+        <message>
+            <source>Connected by USB</source>
+            <translation>เชื่อมต่อผ่าน USB</translation>
+        </message>
+        <message>
+            <source>Unrated</source>
+            <translation>ไม่ได้จัดอันดับ</translation>
+        </message>
+        <message>
+            <source>1 star</source>
+            <translation>1 ดาว</translation>
+        </message>
+        <message numerus="yes">
+            <source>%Ln stars</source>
+            <translation>
+                <numerusform>%Ln ดาว</numerusform>
+            </translation>
+        </message>
+        <message>
+            <source>Unspecified</source>
+            <translation>ไม่ระบุ</translation>
+        </message>
+        <message>
+            <source>Date unknown</source>
+            <translation>ไม่ทราบวันที่</translation>
+        </message>
+    </context>
+    <context>
+        <name>FolderTree</name>
+        <message>
+            <source>Desktop</source>
+            <translation>เดสก์ท็อป</translation>
+        </message>
     </context>
     <context>
         <name>Format</name>
@@ -1786,6 +2342,59 @@
         </message>
     </context>
     <context>
+        <name>Gallery</name>
+        <message>
+            <source>Pictures</source>
+            <translation>รูปภาพ</translation>
+        </message>
+        <message>
+            <source>Add folder to Gallery</source>
+            <translation>เพิ่มโฟลเดอร์ลงในแกลเลอรี</translation>
+        </message>
+    </context>
+    <context>
+        <name>GalleryCollectionDialog</name>
+        <message>
+            <source>Gallery locations</source>
+            <translation>ตำแหน่งแกลเลอรี</translation>
+        </message>
+        <message>
+            <source>Gallery shows the pictures and videos in these folders and every folder inside them.</source>
+            <translation>แกลเลอรีจะแสดงรูปภาพและวิดีโอในโฟลเดอร์เหล่านี้และทุกโฟลเดอร์ที่อยู่ภายใน</translation>
+        </message>
+        <message>
+            <source>No folders yet.</source>
+            <translation>ยังไม่มีโฟลเดอร์</translation>
+        </message>
+        <message>
+            <source>Remove</source>
+            <translation>เอาออก</translation>
+        </message>
+        <message>
+            <source>Remove %1</source>
+            <translation>เอา %1 ออก</translation>
+        </message>
+        <message>
+            <source>Add folder</source>
+            <translation>เพิ่มโฟลเดอร์</translation>
+        </message>
+        <message>
+            <source>Done</source>
+            <translation>เสร็จสิ้น</translation>
+        </message>
+    </context>
+    <context>
+        <name>GalleryView</name>
+        <message>
+            <source>%1, %2</source>
+            <translation>%1, %2</translation>
+        </message>
+        <message>
+            <source>Timeline</source>
+            <translation>ไทม์ไลน์</translation>
+        </message>
+    </context>
+    <context>
         <name>GroupHeader</name>
         <message>
             <source>%1, %2</source>
@@ -2015,6 +2624,17 @@
         </message>
     </context>
     <context>
+        <name>Permissions</name>
+        <message>
+            <source>Everyone else</source>
+            <translation>บุคคลอื่นทั้งหมด</translation>
+        </message>
+        <message>
+            <source>The permissions couldn't be changed. You may need an administrator's permission.</source>
+            <translation>ไม่สามารถเปลี่ยนสิทธิ์ได้ คุณอาจต้องได้รับสิทธิ์จากผู้ดูแลระบบ</translation>
+        </message>
+    </context>
+    <context>
         <name>PlacesModel</name>
         <message>
             <source>Home</source>
@@ -2055,6 +2675,56 @@
         <message>
             <source>Phone</source>
             <translation>โทรศัพท์</translation>
+        </message>
+        <message>
+            <source>Gallery</source>
+            <translation>แกลเลอรี</translation>
+        </message>
+    </context>
+    <context>
+        <name>PreviewArea</name>
+        <message>
+            <source>Loading preview…</source>
+            <translation>กำลังโหลดตัวอย่าง…</translation>
+        </message>
+        <message>
+            <source>Pause</source>
+            <translation>หยุดชั่วคราว</translation>
+        </message>
+        <message>
+            <source>Play</source>
+            <translation>เล่น</translation>
+        </message>
+        <message>
+            <source>Position</source>
+            <translation>ตำแหน่ง</translation>
+        </message>
+        <message>
+            <source>This cannot be played here.</source>
+            <translation>ไม่สามารถเล่นรายการนี้ที่นี่ได้</translation>
+        </message>
+        <message>
+            <source>Showing the first 200 KB. Open the file to read the rest.</source>
+            <translation>กำลังแสดง 200 KB แรก เปิดไฟล์เพื่ออ่านส่วนที่เหลือ</translation>
+        </message>
+        <message>
+            <source>No preview available.</source>
+            <translation>ไม่มีตัวอย่าง</translation>
+        </message>
+        <message>
+            <source>Modified %1</source>
+            <translation>แก้ไขเมื่อ %1</translation>
+        </message>
+    </context>
+    <context>
+        <name>PreviewPane</name>
+        <message>
+            <source>Select a single file to preview.</source>
+            <translation>เลือกไฟล์เดียวเพื่อแสดงตัวอย่าง</translation>
+        </message>
+        <message>
+            <source>Select a file to preview.</source>
+            <translation>เลือกไฟล์เพื่อแสดงตัวอย่าง</translation>
         </message>
     </context>
     <context>
@@ -2202,18 +2872,6 @@
             <translation>เปลี่ยนผู้ที่สามารถ</translation>
         </message>
         <message>
-            <source>On this computer</source>
-            <translation>ในคอมพิวเตอร์เครื่องนี้</translation>
-        </message>
-        <message>
-            <source>Other people who use this computer can open it</source>
-            <translation>บุคคลอื่นที่ใช้คอมพิวเตอร์เครื่องนี้เปิดได้</translation>
-        </message>
-        <message>
-            <source>Only %1, who owns it, can change this.</source>
-            <translation>มีเพียง %1 ผู้เป็นเจ้าของ ที่เปลี่ยนสิ่งนี้ได้</translation>
-        </message>
-        <message>
             <source>On your network</source>
             <translation>ในเครือข่ายของคุณ</translation>
         </message>
@@ -2269,6 +2927,18 @@
             <source>OK</source>
             <translation>ตกลง</translation>
         </message>
+        <message>
+            <source>Digital Signatures</source>
+            <translation>ลายเซ็นดิจิทัล</translation>
+        </message>
+        <message>
+            <source>Security</source>
+            <translation>ความปลอดภัย</translation>
+        </message>
+        <message>
+            <source>Customise</source>
+            <translation>กำหนดเอง</translation>
+        </message>
     </context>
     <context>
         <name>QuickAccess</name>
@@ -2298,30 +2968,6 @@
         <message>
             <source>Open with…</source>
             <translation>เปิดด้วย…</translation>
-        </message>
-        <message>
-            <source>Pause</source>
-            <translation>หยุดชั่วคราว</translation>
-        </message>
-        <message>
-            <source>Play</source>
-            <translation>เล่น</translation>
-        </message>
-        <message>
-            <source>Position</source>
-            <translation>ตำแหน่ง</translation>
-        </message>
-        <message>
-            <source>This cannot be played here.</source>
-            <translation>เล่นสิ่งนี้ที่นี่ไม่ได้</translation>
-        </message>
-        <message>
-            <source>Showing the first 200 KB. Open the file to read the rest.</source>
-            <translation>แสดง 200 KB แรก เปิดไฟล์เพื่ออ่านส่วนที่เหลือ</translation>
-        </message>
-        <message>
-            <source>Modified %1</source>
-            <translation>แก้ไขเมื่อ %1</translation>
         </message>
     </context>
     <context>
@@ -2589,6 +3235,117 @@
         </message>
     </context>
     <context>
+        <name>SecurityPage</name>
+        <message>
+            <source>Full control</source>
+            <translation>ควบคุมทั้งหมด</translation>
+        </message>
+        <message>
+            <source>Modify</source>
+            <translation>ปรับเปลี่ยน</translation>
+        </message>
+        <message>
+            <source>Read &amp; execute</source>
+            <translation>อ่านและเรียกใช้</translation>
+        </message>
+        <message>
+            <source>Read</source>
+            <translation>อ่าน</translation>
+        </message>
+        <message>
+            <source>Write</source>
+            <translation>เขียน</translation>
+        </message>
+        <message>
+            <source>This drive doesn't keep Linux permissions, so everyone who can open the drive can open and change what is on it. Drives formatted as FAT32, exFAT or NTFS, and network folders, work this way.</source>
+            <translation>ไดรฟ์นี้ไม่เก็บสิทธิ์ของ Linux ทุกคนที่เปิดไดรฟ์ได้จึงสามารถเปิดและเปลี่ยนแปลงสิ่งที่อยู่ในไดรฟ์ได้ ไดรฟ์ที่ฟอร์แมตเป็น FAT32, exFAT หรือ NTFS และโฟลเดอร์เครือข่ายจะทำงานในลักษณะนี้</translation>
+        </message>
+        <message>
+            <source>Permissions can only be shown for items stored on this computer.</source>
+            <translation>สามารถแสดงสิทธิ์ได้เฉพาะรายการที่จัดเก็บบนพีซีเครื่องนี้เท่านั้น</translation>
+        </message>
+        <message>
+            <source>Object name</source>
+            <translation>ชื่อออบเจ็กต์</translation>
+        </message>
+        <message>
+            <source>Owner</source>
+            <translation>เจ้าของ</translation>
+        </message>
+        <message>
+            <source>Change</source>
+            <translation>เปลี่ยน</translation>
+        </message>
+        <message>
+            <source>No one else has an account on this computer</source>
+            <translation>ไม่มีบุคคลอื่นที่มีบัญชีบนพีซีเครื่องนี้</translation>
+        </message>
+        <message>
+            <source>Group or user names</source>
+            <translation>ชื่อกลุ่มหรือผู้ใช้</translation>
+        </message>
+        <message>
+            <source>%1, owner</source>
+            <translation>%1, เจ้าของ</translation>
+        </message>
+        <message>
+            <source>%1, the item's group</source>
+            <translation>%1, กลุ่มของรายการ</translation>
+        </message>
+        <message>
+            <source>Add…</source>
+            <translation>เพิ่ม…</translation>
+        </message>
+        <message>
+            <source>Everyone on this computer is already listed</source>
+            <translation>ทุกคนบนพีซีเครื่องนี้อยู่ในรายการแล้ว</translation>
+        </message>
+        <message>
+            <source>Remove</source>
+            <translation>เอาออก</translation>
+        </message>
+        <message>
+            <source>Permissions for %1</source>
+            <translation>สิทธิ์สำหรับ %1</translation>
+        </message>
+        <message>
+            <source>everyone else</source>
+            <translation>บุคคลอื่นทั้งหมด</translation>
+        </message>
+        <message>
+            <source>Allow</source>
+            <translation>อนุญาต</translation>
+        </message>
+        <message>
+            <source>Allow %1</source>
+            <translation>อนุญาต %1</translation>
+        </message>
+        <message>
+            <source>Administrators can always open and change it.</source>
+            <translation>ผู้ดูแลระบบสามารถเปิดและเปลี่ยนแปลงรายการนี้ได้เสมอ</translation>
+        </message>
+        <message>
+            <source>Only %1, who owns it, can change the permissions of the people and groups added to it.</source>
+            <translation>เฉพาะ %1 ซึ่งเป็นเจ้าของเท่านั้นที่สามารถเปลี่ยนสิทธิ์ของบุคคลและกลุ่มที่เพิ่มเข้ามาได้</translation>
+        </message>
+        <message>
+            <source>To change permissions, select Edit.</source>
+            <translation>หากต้องการเปลี่ยนสิทธิ์ ให้เลือก แก้ไข</translation>
+        </message>
+        <message>
+            <source>Edit…</source>
+            <translation>แก้ไข…</translation>
+        </message>
+        <message>
+            <source>Your changes are kept when you select OK, after an administrator's password.</source>
+            <translation>การเปลี่ยนแปลงของคุณจะถูกเก็บไว้เมื่อคุณเลือก ตกลง หลังจากใส่รหัสผ่านของผู้ดูแลระบบ</translation>
+        </message>
+        <message>
+            <source>Your changes are kept when you select OK.</source>
+            <translation>การเปลี่ยนแปลงของคุณจะถูกเก็บไว้เมื่อคุณเลือก ตกลง</translation>
+        </message>
+    </context>
+    <context>
         <name>Sharer</name>
         <message>
             <source>That way of sharing is not available any more. Pick another from the Share menu.</source>
@@ -2652,6 +3409,80 @@
             <source>Sidebar width</source>
             <translation>ความกว้างแถบด้านข้าง</translation>
         </message>
+        <message>
+            <source>Expanded</source>
+            <translation>ขยายแล้ว</translation>
+        </message>
+        <message>
+            <source>Collapsed</source>
+            <translation>ยุบแล้ว</translation>
+        </message>
+    </context>
+    <context>
+        <name>SignaturesPage</name>
+        <message>
+            <source>Signature list</source>
+            <translation>รายการลายเซ็น</translation>
+        </message>
+        <message>
+            <source>Name of signer</source>
+            <translation>ชื่อผู้ลงนาม</translation>
+        </message>
+        <message>
+            <source>Digest algorithm</source>
+            <translation>อัลกอริทึมไดเจสต์</translation>
+        </message>
+        <message>
+            <source>Timestamp</source>
+            <translation>การประทับเวลา</translation>
+        </message>
+        <message>
+            <source>Not available</source>
+            <translation>ไม่พร้อมใช้งาน</translation>
+        </message>
+        <message>
+            <source>This digital signature is OK.</source>
+            <translation>ลายเซ็นดิจิทัลนี้ถูกต้อง</translation>
+        </message>
+        <message>
+            <source>This digital signature is not valid. The file may have been changed since it was signed, or the signer isn't one Wild OS trusts.</source>
+            <translation>ลายเซ็นดิจิทัลนี้ไม่ถูกต้อง ไฟล์อาจมีการเปลี่ยนแปลงหลังจากที่ลงนาม หรือผู้ลงนามไม่ใช่ผู้ที่ Wild OS เชื่อถือ</translation>
+        </message>
+        <message>
+            <source>Signed by</source>
+            <translation>ลงนามโดย</translation>
+        </message>
+        <message>
+            <source>Issued by</source>
+            <translation>ออกโดย</translation>
+        </message>
+        <message>
+            <source>Signing time</source>
+            <translation>เวลาที่ลงนาม</translation>
+        </message>
+        <message>
+            <source>Checked against the certificate authorities Wild OS trusts, without going online, so a certificate withdrawn since is not caught.</source>
+            <translation>ตรวจสอบกับผู้ออกใบรับรองที่ Wild OS เชื่อถือโดยไม่ต้องออนไลน์ ใบรับรองที่ถูกเพิกถอนหลังจากนั้นจึงตรวจไม่พบ</translation>
+        </message>
+    </context>
+    <context>
+        <name>Stars</name>
+        <message>
+            <source>Rating</source>
+            <translation>การจัดอันดับ</translation>
+        </message>
+        <message>
+            <source>Multiple values</source>
+            <translation>หลายค่า</translation>
+        </message>
+        <message>
+            <source>%1 of 5 stars</source>
+            <translation>%1 จาก 5 ดาว</translation>
+        </message>
+        <message>
+            <source>Unrated</source>
+            <translation>ไม่ได้จัดอันดับ</translation>
+        </message>
     </context>
     <context>
         <name>StatusBar</name>
@@ -2686,6 +3517,99 @@
         <message>
             <source>Icons</source>
             <translation>ไอคอน</translation>
+        </message>
+        <message>
+            <source>Showing the first %L1 results. Add words or filters to narrow the search.</source>
+            <translation>กำลังแสดงผลลัพธ์ %L1 รายการแรก เพิ่มคำหรือตัวกรองเพื่อจำกัดการค้นหาให้แคบลง</translation>
+        </message>
+    </context>
+    <context>
+        <name>TagsField</name>
+        <message>
+            <source>Add a tag</source>
+            <translation>เพิ่มแท็ก</translation>
+        </message>
+        <message>
+            <source>Remove %1</source>
+            <translation>เอา %1 ออก</translation>
+        </message>
+        <message>
+            <source>Tags</source>
+            <translation>แท็ก</translation>
+        </message>
+        <message>
+            <source>Suggested tags</source>
+            <translation>แท็กที่แนะนำ</translation>
+        </message>
+    </context>
+    <context>
+        <name>UserDetails</name>
+        <message>
+            <source>(Multiple values)</source>
+            <translation>(หลายค่า)</translation>
+        </message>
+        <message>
+            <source>Title</source>
+            <translation>ชื่อเรื่อง</translation>
+        </message>
+        <message>
+            <source>Add a title</source>
+            <translation>เพิ่มชื่อเรื่อง</translation>
+        </message>
+        <message>
+            <source>Rating</source>
+            <translation>การจัดอันดับ</translation>
+        </message>
+        <message>
+            <source>Tags</source>
+            <translation>แท็ก</translation>
+        </message>
+        <message>
+            <source>Add a tag</source>
+            <translation>เพิ่มแท็ก</translation>
+        </message>
+        <message>
+            <source>Comments</source>
+            <translation>ข้อคิดเห็น</translation>
+        </message>
+        <message>
+            <source>Add comments</source>
+            <translation>เพิ่มข้อคิดเห็น</translation>
+        </message>
+        <message>
+            <source>Authors</source>
+            <translation>ผู้เขียน</translation>
+        </message>
+        <message>
+            <source>Add an author</source>
+            <translation>เพิ่มผู้เขียน</translation>
+        </message>
+    </context>
+    <context>
+        <name>UserMeta</name>
+        <message>
+            <source>Tags, ratings and comments can only be kept on items stored on this computer.</source>
+            <translation>สามารถเก็บแท็ก การจัดอันดับ และข้อคิดเห็นได้เฉพาะรายการที่จัดเก็บบนพีซีเครื่องนี้เท่านั้น</translation>
+        </message>
+        <message>
+            <source>This drive can't keep tags, ratings or comments. Drives formatted as FAT32 or exFAT, and network folders, have nowhere to store them.</source>
+            <translation>ไดรฟ์นี้ไม่สามารถเก็บแท็ก การจัดอันดับ หรือข้อคิดเห็นได้ ไดรฟ์ที่ฟอร์แมตเป็น FAT32 หรือ exFAT และโฟลเดอร์เครือข่ายไม่มีที่สำหรับจัดเก็บข้อมูลเหล่านี้</translation>
+        </message>
+        <message>
+            <source>You can't change this item, so its tags and rating can't be changed either.</source>
+            <translation>คุณไม่สามารถเปลี่ยนแปลงรายการนี้ได้ จึงไม่สามารถเปลี่ยนแท็กและการจัดอันดับได้เช่นกัน</translation>
+        </message>
+        <message>
+            <source>You can't change some of these items, so their tags and ratings can't be changed either.</source>
+            <translation>คุณไม่สามารถเปลี่ยนแปลงบางรายการเหล่านี้ได้ จึงไม่สามารถเปลี่ยนแท็กและการจัดอันดับได้เช่นกัน</translation>
+        </message>
+        <message>
+            <source>That is too long to keep with the file. Try something shorter.</source>
+            <translation>ข้อความนี้ยาวเกินกว่าจะเก็บไว้กับไฟล์ได้ ลองใช้ข้อความที่สั้นกว่านี้</translation>
+        </message>
+        <message>
+            <source>The details couldn't be saved.</source>
+            <translation>ไม่สามารถบันทึกรายละเอียดได้</translation>
         </message>
     </context>
     <context>

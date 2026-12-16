@@ -37,6 +37,135 @@
         </message>
     </context>
     <context>
+        <name>CloudBadge</name>
+        <message>
+            <source>Available when online</source>
+            <translation>অনলাইন থাকলে উপলব্ধ</translation>
+        </message>
+        <message>
+            <source>Available on this device</source>
+            <translation>এই ডিভাইসে উপলব্ধ</translation>
+        </message>
+        <message>
+            <source>Always available on this device</source>
+            <translation>সবসময় এই ডিভাইসে উপলব্ধ</translation>
+        </message>
+        <message>
+            <source>Sync pending</source>
+            <translation>সিঙ্ক বাকি আছে</translation>
+        </message>
+    </context>
+    <context>
+        <name>CloudDriveDialog</name>
+        <message>
+            <source>Add a cloud drive</source>
+            <translation>একটি ক্লাউড ড্রাইভ যোগ করুন</translation>
+        </message>
+        <message>
+            <source>Your files show in a folder in Home and stay online until you open them.</source>
+            <translation>আপনার ফাইল হোম-এর একটি ফোল্ডারে দেখা যায় এবং আপনি না খোলা পর্যন্ত অনলাইনে থাকে।</translation>
+        </message>
+        <message>
+            <source>Sign in and allow access in your browser, then come back here.</source>
+            <translation>আপনার ব্রাউজারে সাইন ইন করে অ্যাক্সেসের অনুমতি দিন, তারপর এখানে ফিরে আসুন।</translation>
+        </message>
+        <message>
+            <source>Connecting your drive…</source>
+            <translation>আপনার ড্রাইভ সংযুক্ত করা হচ্ছে…</translation>
+        </message>
+        <message>
+            <source>A Microsoft account, personal or from work or school</source>
+            <translation>একটি Microsoft অ্যাকাউন্ট, ব্যক্তিগত বা কর্মস্থল বা স্কুলের</translation>
+        </message>
+        <message>
+            <source>A Google account</source>
+            <translation>একটি Google অ্যাকাউন্ট</translation>
+        </message>
+        <message>
+            <source>A Dropbox account</source>
+            <translation>একটি Dropbox অ্যাকাউন্ট</translation>
+        </message>
+        <message>
+            <source>Waiting for you to sign in…</source>
+            <translation>আপনার সাইন ইন করার অপেক্ষা করা হচ্ছে…</translation>
+        </message>
+        <message>
+            <source>Opening %1…</source>
+            <translation>%1 খোলা হচ্ছে…</translation>
+        </message>
+        <message>
+            <source>If your browser didn't open, open this page in it: %1</source>
+            <translation>আপনার ব্রাউজার না খুললে, এই পৃষ্ঠাটি তাতে খুলুন: %1</translation>
+        </message>
+        <message>
+            <source>Cloud drives need rclone, which is not installed on this PC.</source>
+            <translation>ক্লাউড ড্রাইভের জন্য rclone প্রয়োজন, যা এই PC-তে ইনস্টল করা নেই।</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>বাতিল</translation>
+        </message>
+        <message>
+            <source>Sign in</source>
+            <translation>সাইন ইন করুন</translation>
+        </message>
+        <message>
+            <source>Open sign-in page</source>
+            <translation>সাইন-ইন পৃষ্ঠা খুলুন</translation>
+        </message>
+    </context>
+    <context>
+        <name>CloudDrives</name>
+        <message>
+            <source>Cloud drives can't be used on this PC right now. Restart it and try again.</source>
+            <translation>এই মুহূর্তে এই PC-তে ক্লাউড ড্রাইভ ব্যবহার করা যাচ্ছে না। এটি রিস্টার্ট করে আবার চেষ্টা করুন।</translation>
+        </message>
+        <message>
+            <source>Cloud drives need rclone, which is not installed on this PC.</source>
+            <translation>ক্লাউড ড্রাইভের জন্য rclone প্রয়োজন, যা এই PC-তে ইনস্টল করা নেই।</translation>
+        </message>
+        <message>
+            <source>You weren't signed in. Try again, and finish signing in in your browser.</source>
+            <translation>আপনি সাইন ইন হননি। আবার চেষ্টা করুন, এবং আপনার ব্রাউজারে সাইন ইন শেষ করুন।</translation>
+        </message>
+        <message>
+            <source>You're signed in, but the drive couldn't connect. Check that you're online, then open it from the sidebar.</source>
+            <translation>আপনি সাইন ইন করেছেন, কিন্তু ড্রাইভটি সংযুক্ত হতে পারেনি। আপনি অনলাইনে আছেন কিনা দেখুন, তারপর সাইডবার থেকে এটি খুলুন।</translation>
+        </message>
+        <message>
+            <source>There's no free folder for this drive in your Home folder.</source>
+            <translation>আপনার হোম ফোল্ডারে এই ড্রাইভের জন্য কোনো খালি ফোল্ডার নেই।</translation>
+        </message>
+        <message>
+            <source>The cloud drive couldn't be added. Try again in a moment.</source>
+            <translation>ক্লাউড ড্রাইভটি যোগ করা যায়নি। একটু পরে আবার চেষ্টা করুন।</translation>
+        </message>
+        <message>
+            <source>%1 can't connect because its folder in Home isn't empty. Move what is in it somewhere else, then try again.</source>
+            <translation>%1 সংযুক্ত হতে পারছে না কারণ হোম-এ এর ফোল্ডারটি খালি নয়। এতে যা আছে তা অন্য কোথাও সরান, তারপর আবার চেষ্টা করুন।</translation>
+        </message>
+        <message>
+            <source>%1 couldn't connect. Check that you're online and try again.</source>
+            <translation>%1 সংযুক্ত হতে পারেনি। আপনি অনলাইনে আছেন কিনা দেখে আবার চেষ্টা করুন।</translation>
+        </message>
+        <message>
+            <source>%1 is still in use. Close any files or apps using it, then try again.</source>
+            <translation>%1 এখনও ব্যবহৃত হচ্ছে। এটি ব্যবহার করছে এমন ফাইল বা অ্যাপ বন্ধ করুন, তারপর আবার চেষ্টা করুন।</translation>
+        </message>
+        <message>
+            <source>Some files in %1 haven't finished uploading. Connect it and wait for them, then remove it.</source>
+            <translation>%1-এর কিছু ফাইলের আপলোড এখনও শেষ হয়নি। এটি সংযুক্ত করে সেগুলোর জন্য অপেক্ষা করুন, তারপর এটি সরান।</translation>
+        </message>
+        <message>
+            <source>%1 couldn't be removed. Try again in a moment.</source>
+            <translation>%1 সরানো যায়নি। একটু পরে আবার চেষ্টা করুন।</translation>
+        </message>
+        <message>
+            <source>Some files are still uploading, so they stay on this PC until they're done.</source>
+            <translation>কিছু ফাইল এখনও আপলোড হচ্ছে, তাই শেষ না হওয়া পর্যন্ত সেগুলো এই PC-তে থাকবে।</translation>
+        </message>
+    </context>
+    <context>
         <name>CommandBar</name>
         <message>
             <source>New</source>
@@ -102,6 +231,18 @@
             <source>Rewind</source>
             <translation>ফিরে দেখা</translation>
         </message>
+        <message>
+            <source>Collection</source>
+            <translation>সংগ্রহ</translation>
+        </message>
+        <message>
+            <source>Search options</source>
+            <translation>অনুসন্ধানের বিকল্প</translation>
+        </message>
+        <message>
+            <source>Close search</source>
+            <translation>অনুসন্ধান বন্ধ করুন</translation>
+        </message>
     </context>
     <context>
         <name>ComputerView</name>
@@ -140,6 +281,89 @@
         <message>
             <source>Eject %1</source>
             <translation>%1 বের করুন</translation>
+        </message>
+    </context>
+    <context>
+        <name>CustomizePage</name>
+        <message>
+            <source>General items</source>
+            <translation>সাধারণ আইটেম</translation>
+        </message>
+        <message>
+            <source>Documents</source>
+            <translation>ডকুমেন্ট</translation>
+        </message>
+        <message>
+            <source>Pictures</source>
+            <translation>ছবি</translation>
+        </message>
+        <message>
+            <source>Music</source>
+            <translation>সংগীত</translation>
+        </message>
+        <message>
+            <source>Videos</source>
+            <translation>ভিডিও</translation>
+        </message>
+        <message>
+            <source>What kind of folder do you want?</source>
+            <translation>আপনি কোন ধরনের ফোল্ডার চান?</translation>
+        </message>
+        <message>
+            <source>Optimise this folder for</source>
+            <translation>এই ফোল্ডারটি এর জন্য অপ্টিমাইজ করুন</translation>
+        </message>
+        <message>
+            <source>Also apply this template to all subfolders</source>
+            <translation>এই টেমপ্লেটটি সব সাবফোল্ডারেও প্রয়োগ করুন</translation>
+        </message>
+        <message>
+            <source>Opens with the view chosen for photo and video folders, large icons unless another was applied to all of them.</source>
+            <translation>ছবি ও ভিডিও ফোল্ডারের জন্য বেছে নেওয়া ভিউতে খোলে, সবগুলোতে অন্য কোনো ভিউ প্রয়োগ না করা থাকলে বড় আইকন।</translation>
+        </message>
+        <message>
+            <source>Opens with the view chosen for everyday folders, medium icons unless another was applied to all of them.</source>
+            <translation>প্রতিদিনের ফোল্ডারের জন্য বেছে নেওয়া ভিউতে খোলে, সবগুলোতে অন্য কোনো ভিউ প্রয়োগ না করা থাকলে মাঝারি আইকন।</translation>
+        </message>
+        <message>
+            <source>Folder pictures</source>
+            <translation>ফোল্ডারের ছবি</translation>
+        </message>
+        <message>
+            <source>Choose a picture to show on this folder's icon in large icon views.</source>
+            <translation>বড় আইকন ভিউতে এই ফোল্ডারের আইকনে দেখানোর জন্য একটি ছবি বেছে নিন।</translation>
+        </message>
+        <message>
+            <source>Choose file…</source>
+            <translation>ফাইল বেছে নিন…</translation>
+        </message>
+        <message>
+            <source>Restore default</source>
+            <translation>ডিফল্ট পুনরুদ্ধার করুন</translation>
+        </message>
+        <message>
+            <source>Folder icons</source>
+            <translation>ফোল্ডার আইকন</translation>
+        </message>
+        <message>
+            <source>Change the icon the folder shows in every view. Other apps that follow KDE's folder settings show it too.</source>
+            <translation>প্রতিটি ভিউতে ফোল্ডারটি যে আইকন দেখায় তা পরিবর্তন করুন। KDE-র ফোল্ডার সেটিংস মেনে চলা অন্য অ্যাপও এটি দেখায়।</translation>
+        </message>
+        <message>
+            <source>Change icon…</source>
+            <translation>আইকন পরিবর্তন করুন…</translation>
+        </message>
+        <message>
+            <source>Restore defaults</source>
+            <translation>ডিফল্টগুলো পুনরুদ্ধার করুন</translation>
+        </message>
+        <message>
+            <source>Icons</source>
+            <translation>আইকন</translation>
+        </message>
+        <message>
+            <source>Browse…</source>
+            <translation>ব্রাউজ করুন…</translation>
         </message>
     </context>
     <context>
@@ -341,6 +565,14 @@
             <source>%1 could not be disconnected. Try again in a moment.</source>
             <translation>%1 বিচ্ছিন্ন করা যায়নি। একটু পরে আবার চেষ্টা করুন।</translation>
         </message>
+        <message>
+            <source>Cloud</source>
+            <translation>ক্লাউড</translation>
+        </message>
+        <message>
+            <source>Portable device</source>
+            <translation>পোর্টেবল ডিভাইস</translation>
+        </message>
     </context>
     <context>
         <name>EmptyState</name>
@@ -375,6 +607,10 @@
         <message>
             <source>Continue</source>
             <translation>চালিয়ে যান</translation>
+        </message>
+        <message>
+            <source>No pictures or videos here yet. Add folders with Collection &gt; Manage collection.</source>
+            <translation>এখানে এখনও কোনো ছবি বা ভিডিও নেই। সংগ্রহ &gt; সংগ্রহ পরিচালনা করুন দিয়ে ফোল্ডার যোগ করুন।</translation>
         </message>
     </context>
     <context>
@@ -841,6 +1077,10 @@
                 <numerusform>ফোল্ডারের %nটি লিংক সেখানে যেতে পারেনি, কারণ ওই জায়গায় লিংক রাখা যায় না। সেগুলি আগের জায়গাতেই আছে।</numerusform>
             </translation>
         </message>
+        <message>
+            <source>You cannot save in this folder, so the compressed file has nowhere to go. Copy the items somewhere of yours first.</source>
+            <translation>আপনি এই ফোল্ডারে সংরক্ষণ করতে পারবেন না, তাই কমপ্রেস করা ফাইলের যাওয়ার কোনো জায়গা নেই। প্রথমে আইটেমগুলো আপনার নিজের কোনো জায়গায় কপি করুন।</translation>
+        </message>
     </context>
     <context>
         <name>FilesView</name>
@@ -1073,14 +1313,6 @@
             <translation>এখানে এক্সট্র্যাক্ট করুন</translation>
         </message>
         <message>
-            <source>Compress to ZIP file</source>
-            <translation>ZIP ফাইলে কমপ্রেস করুন</translation>
-        </message>
-        <message>
-            <source>Compress…</source>
-            <translation>কমপ্রেস করুন…</translation>
-        </message>
-        <message>
             <source>Remove personal details</source>
             <translation>ব্যক্তিগত তথ্য সরান</translation>
         </message>
@@ -1281,10 +1513,6 @@
             <translation>ফাইলের ইতিহাস মুছবেন?</translation>
         </message>
         <message>
-            <source>Home will forget the files you opened recently and the folders you open most. Start's recommended files are cleared too. Your files and favourites stay as they are.</source>
-            <translation>হোম আপনার সম্প্রতি খোলা ফাইল ও সবচেয়ে বেশি খোলা ফোল্ডার ভুলে যাবে। শুরুর প্রস্তাবিত ফাইলও মুছে যাবে। আপনার ফাইল ও প্রিয় যেমন আছে তেমনই থাকবে।</translation>
-        </message>
-        <message>
             <source>Clear</source>
             <translation>মুছুন</translation>
         </message>
@@ -1295,6 +1523,269 @@
         <message>
             <source>Move down</source>
             <translation>নিচে সরান</translation>
+        </message>
+        <message>
+            <source>Compact view</source>
+            <translation>কমপ্যাক্ট ভিউ</translation>
+        </message>
+        <message>
+            <source>Navigation pane</source>
+            <translation>নেভিগেশন প্যানে</translation>
+        </message>
+        <message>
+            <source>Preview pane</source>
+            <translation>প্রিভিউ প্যানে</translation>
+        </message>
+        <message>
+            <source>Status bar</source>
+            <translation>স্ট্যাটাস বার</translation>
+        </message>
+        <message>
+            <source>Expand to open folder</source>
+            <translation>খোলা ফোল্ডার পর্যন্ত প্রসারিত করুন</translation>
+        </message>
+        <message>
+            <source>Show all folders</source>
+            <translation>সব ফোল্ডার দেখান</translation>
+        </message>
+        <message>
+            <source>Rating</source>
+            <translation>রেটিং</translation>
+        </message>
+        <message>
+            <source>Tags</source>
+            <translation>ট্যাগ</translation>
+        </message>
+        <message>
+            <source>Add a cloud drive…</source>
+            <translation>একটি ক্লাউড ড্রাইভ যোগ করুন…</translation>
+        </message>
+        <message>
+            <source>Calendar</source>
+            <translation>ক্যালেন্ডার</translation>
+        </message>
+        <message>
+            <source>Contact</source>
+            <translation>পরিচিতি</translation>
+        </message>
+        <message>
+            <source>Document</source>
+            <translation>ডকুমেন্ট</translation>
+        </message>
+        <message>
+            <source>Email</source>
+            <translation>ইমেল</translation>
+        </message>
+        <message>
+            <source>Link</source>
+            <translation>লিঙ্ক</translation>
+        </message>
+        <message>
+            <source>Music</source>
+            <translation>সংগীত</translation>
+        </message>
+        <message>
+            <source>Picture</source>
+            <translation>ছবি</translation>
+        </message>
+        <message>
+            <source>Playlist</source>
+            <translation>প্লেলিস্ট</translation>
+        </message>
+        <message>
+            <source>Program</source>
+            <translation>প্রোগ্রাম</translation>
+        </message>
+        <message>
+            <source>Video</source>
+            <translation>ভিডিও</translation>
+        </message>
+        <message>
+            <source>Today</source>
+            <translation>আজ</translation>
+        </message>
+        <message>
+            <source>Yesterday</source>
+            <translation>গতকাল</translation>
+        </message>
+        <message>
+            <source>This week</source>
+            <translation>এই সপ্তাহ</translation>
+        </message>
+        <message>
+            <source>Last week</source>
+            <translation>গত সপ্তাহ</translation>
+        </message>
+        <message>
+            <source>This month</source>
+            <translation>এই মাস</translation>
+        </message>
+        <message>
+            <source>Last month</source>
+            <translation>গত মাস</translation>
+        </message>
+        <message>
+            <source>This year</source>
+            <translation>এই বছর</translation>
+        </message>
+        <message>
+            <source>Last year</source>
+            <translation>গত বছর</translation>
+        </message>
+        <message>
+            <source>Empty (0 KB)</source>
+            <translation>খালি (0 KB)</translation>
+        </message>
+        <message>
+            <source>Tiny (0 to 16 KB)</source>
+            <translation>খুবই ছোট (0 থেকে 16 KB)</translation>
+        </message>
+        <message>
+            <source>Small (16 KB to 1 MB)</source>
+            <translation>ছোট (16 KB থেকে 1 MB)</translation>
+        </message>
+        <message>
+            <source>Medium (1 to 128 MB)</source>
+            <translation>মাঝারি (1 থেকে 128 MB)</translation>
+        </message>
+        <message>
+            <source>Large (128 MB to 1 GB)</source>
+            <translation>বড় (128 MB থেকে 1 GB)</translation>
+        </message>
+        <message>
+            <source>Huge (1 to 4 GB)</source>
+            <translation>বিশাল (1 থেকে 4 GB)</translation>
+        </message>
+        <message>
+            <source>Gigantic (over 4 GB)</source>
+            <translation>অতি বিশাল (4 GB-এর বেশি)</translation>
+        </message>
+        <message>
+            <source>Folder path</source>
+            <translation>ফোল্ডারের পাথ</translation>
+        </message>
+        <message>
+            <source>Clear search history</source>
+            <translation>অনুসন্ধানের ইতিহাস মুছুন</translation>
+        </message>
+        <message>
+            <source>Kind</source>
+            <translation>প্রকার</translation>
+        </message>
+        <message>
+            <source>Other properties</source>
+            <translation>অন্যান্য বৈশিষ্ট্য</translation>
+        </message>
+        <message>
+            <source>Recent searches</source>
+            <translation>সাম্প্রতিক অনুসন্ধান</translation>
+        </message>
+        <message>
+            <source>Advanced options</source>
+            <translation>উন্নত বিকল্প</translation>
+        </message>
+        <message>
+            <source>File contents</source>
+            <translation>ফাইলের বিষয়বস্তু</translation>
+        </message>
+        <message>
+            <source>Change indexed locations</source>
+            <translation>ইনডেক্স করা অবস্থান পরিবর্তন করুন</translation>
+        </message>
+        <message>
+            <source>Connect</source>
+            <translation>সংযুক্ত করুন</translation>
+        </message>
+        <message>
+            <source>Remove</source>
+            <translation>সরান</translation>
+        </message>
+        <message>
+            <source>Move tab to new window</source>
+            <translation>ট্যাবটি নতুন উইন্ডোতে সরান</translation>
+        </message>
+        <message>
+            <source>Always keep on this device</source>
+            <translation>সবসময় এই ডিভাইসে রাখুন</translation>
+        </message>
+        <message>
+            <source>Free up space</source>
+            <translation>জায়গা খালি করুন</translation>
+        </message>
+        <message>
+            <source>ZIP File</source>
+            <translation>ZIP ফাইল</translation>
+        </message>
+        <message>
+            <source>7z File</source>
+            <translation>7z ফাইল</translation>
+        </message>
+        <message>
+            <source>TAR File</source>
+            <translation>TAR ফাইল</translation>
+        </message>
+        <message>
+            <source>Additional options</source>
+            <translation>অতিরিক্ত বিকল্প</translation>
+        </message>
+        <message>
+            <source>Compress to</source>
+            <translation>এতে কমপ্রেস করুন</translation>
+        </message>
+        <message>
+            <source>Manage collection</source>
+            <translation>সংগ্রহ পরিচালনা করুন</translation>
+        </message>
+        <message>
+            <source>Collapse</source>
+            <translation>সংকুচিত করুন</translation>
+        </message>
+        <message>
+            <source>Expand</source>
+            <translation>প্রসারিত করুন</translation>
+        </message>
+        <message>
+            <source>All collections</source>
+            <translation>সব সংগ্রহ</translation>
+        </message>
+        <message>
+            <source>Pane width</source>
+            <translation>প্যানের প্রস্থ</translation>
+        </message>
+        <message>
+            <source>Home will forget the files you opened recently and the folders you open most. Start's recommended files and recent searches are cleared too. Your files and favourites stay as they are.</source>
+            <translation>আপনি সম্প্রতি যে ফাইলগুলো খুলেছেন এবং যে ফোল্ডারগুলো সবচেয়ে বেশি খোলেন, হোম সেগুলো ভুলে যাবে। শুরু-র প্রস্তাবিত ফাইল এবং সাম্প্রতিক অনুসন্ধানও মুছে ফেলা হয়। আপনার ফাইল ও প্রিয়গুলো যেমন আছে তেমনই থাকে।</translation>
+        </message>
+        <message>
+            <source>Remove this cloud drive?</source>
+            <translation>এই ক্লাউড ড্রাইভটি সরাবেন?</translation>
+        </message>
+        <message>
+            <source>Files will sign out of it and forget the copies kept on this PC. Everything stays in the cloud, and you can add the drive again at any time.</source>
+            <translation>ফাইল এটি থেকে সাইন আউট করবে এবং এই PC-তে রাখা কপিগুলো ভুলে যাবে। সবকিছু ক্লাউডে থাকে, এবং আপনি যেকোনো সময় ড্রাইভটি আবার যোগ করতে পারেন।</translation>
+        </message>
+    </context>
+    <context>
+        <name>FolderLook</name>
+        <message>
+            <source>Pictures (%1)</source>
+            <translation>ছবি (%1)</translation>
+        </message>
+        <message>
+            <source>Choose a picture for this folder</source>
+            <translation>এই ফোল্ডারের জন্য একটি ছবি বেছে নিন</translation>
+        </message>
+        <message>
+            <source>That file isn't a picture Files can show.</source>
+            <translation>এই ফাইলটি এমন কোনো ছবি নয় যা ফাইল দেখাতে পারে।</translation>
+        </message>
+        <message>
+            <source>Choose an icon for this folder</source>
+            <translation>এই ফোল্ডারের জন্য একটি আইকন বেছে নিন</translation>
+        </message>
+        <message>
+            <source>The picture couldn't be copied into the folder.</source>
+            <translation>ছবিটি ফোল্ডারে কপি করা যায়নি।</translation>
         </message>
     </context>
     <context>
@@ -1547,6 +2038,72 @@
             <source>Recent</source>
             <translation>সাম্প্রতিক</translation>
         </message>
+        <message>
+            <source>Tags</source>
+            <translation>ট্যাগ</translation>
+        </message>
+        <message>
+            <source>Rating</source>
+            <translation>রেটিং</translation>
+        </message>
+        <message>
+            <source>Gallery</source>
+            <translation>গ্যালারি</translation>
+        </message>
+        <message>
+            <source>Date taken</source>
+            <translation>তোলার তারিখ</translation>
+        </message>
+        <message>
+            <source>Cloud drive</source>
+            <translation>ক্লাউড ড্রাইভ</translation>
+        </message>
+        <message>
+            <source>Portable device</source>
+            <translation>পোর্টেবল ডিভাইস</translation>
+        </message>
+        <message>
+            <source>Files stay online until you open them</source>
+            <translation>আপনি না খোলা পর্যন্ত ফাইলগুলো অনলাইনে থাকে</translation>
+        </message>
+        <message>
+            <source>Disconnected, open it to connect</source>
+            <translation>সংযোগ বিচ্ছিন্ন, সংযুক্ত করতে এটি খুলুন</translation>
+        </message>
+        <message>
+            <source>Connected by USB</source>
+            <translation>USB দিয়ে সংযুক্ত</translation>
+        </message>
+        <message>
+            <source>Unrated</source>
+            <translation>রেটিং নেই</translation>
+        </message>
+        <message>
+            <source>1 star</source>
+            <translation>1টি তারা</translation>
+        </message>
+        <message numerus="yes">
+            <source>%Ln stars</source>
+            <translation>
+                <numerusform>%Lnটি তারা</numerusform>
+                <numerusform>%Lnটি তারা</numerusform>
+            </translation>
+        </message>
+        <message>
+            <source>Unspecified</source>
+            <translation>অনির্দিষ্ট</translation>
+        </message>
+        <message>
+            <source>Date unknown</source>
+            <translation>তারিখ অজানা</translation>
+        </message>
+    </context>
+    <context>
+        <name>FolderTree</name>
+        <message>
+            <source>Desktop</source>
+            <translation>ডেস্কটপ</translation>
+        </message>
     </context>
     <context>
         <name>Format</name>
@@ -1788,6 +2345,59 @@
         </message>
     </context>
     <context>
+        <name>Gallery</name>
+        <message>
+            <source>Pictures</source>
+            <translation>ছবি</translation>
+        </message>
+        <message>
+            <source>Add folder to Gallery</source>
+            <translation>ফোল্ডারটি গ্যালারিতে যোগ করুন</translation>
+        </message>
+    </context>
+    <context>
+        <name>GalleryCollectionDialog</name>
+        <message>
+            <source>Gallery locations</source>
+            <translation>গ্যালারির অবস্থান</translation>
+        </message>
+        <message>
+            <source>Gallery shows the pictures and videos in these folders and every folder inside them.</source>
+            <translation>গ্যালারি এই ফোল্ডারগুলোর এবং এগুলোর ভিতরের প্রতিটি ফোল্ডারের ছবি ও ভিডিও দেখায়।</translation>
+        </message>
+        <message>
+            <source>No folders yet.</source>
+            <translation>এখনও কোনো ফোল্ডার নেই।</translation>
+        </message>
+        <message>
+            <source>Remove</source>
+            <translation>সরান</translation>
+        </message>
+        <message>
+            <source>Remove %1</source>
+            <translation>%1 সরান</translation>
+        </message>
+        <message>
+            <source>Add folder</source>
+            <translation>ফোল্ডার যোগ করুন</translation>
+        </message>
+        <message>
+            <source>Done</source>
+            <translation>সম্পন্ন</translation>
+        </message>
+    </context>
+    <context>
+        <name>GalleryView</name>
+        <message>
+            <source>%1, %2</source>
+            <translation>%1, %2</translation>
+        </message>
+        <message>
+            <source>Timeline</source>
+            <translation>টাইমলাইন</translation>
+        </message>
+    </context>
+    <context>
         <name>GroupHeader</name>
         <message>
             <source>%1, %2</source>
@@ -2020,6 +2630,17 @@
         </message>
     </context>
     <context>
+        <name>Permissions</name>
+        <message>
+            <source>Everyone else</source>
+            <translation>অন্য সবাই</translation>
+        </message>
+        <message>
+            <source>The permissions couldn't be changed. You may need an administrator's permission.</source>
+            <translation>অনুমতি পরিবর্তন করা যায়নি। আপনার কোনো প্রশাসকের অনুমতির প্রয়োজন হতে পারে।</translation>
+        </message>
+    </context>
+    <context>
         <name>PlacesModel</name>
         <message>
             <source>Home</source>
@@ -2060,6 +2681,56 @@
         <message>
             <source>Phone</source>
             <translation>ফোন</translation>
+        </message>
+        <message>
+            <source>Gallery</source>
+            <translation>গ্যালারি</translation>
+        </message>
+    </context>
+    <context>
+        <name>PreviewArea</name>
+        <message>
+            <source>Loading preview…</source>
+            <translation>প্রিভিউ লোড হচ্ছে…</translation>
+        </message>
+        <message>
+            <source>Pause</source>
+            <translation>বিরতি দিন</translation>
+        </message>
+        <message>
+            <source>Play</source>
+            <translation>চালান</translation>
+        </message>
+        <message>
+            <source>Position</source>
+            <translation>অবস্থান</translation>
+        </message>
+        <message>
+            <source>This cannot be played here.</source>
+            <translation>এটি এখানে চালানো যাবে না।</translation>
+        </message>
+        <message>
+            <source>Showing the first 200 KB. Open the file to read the rest.</source>
+            <translation>প্রথম 200 KB দেখানো হচ্ছে। বাকিটা পড়তে ফাইলটি খুলুন।</translation>
+        </message>
+        <message>
+            <source>No preview available.</source>
+            <translation>কোনো প্রিভিউ উপলব্ধ নেই।</translation>
+        </message>
+        <message>
+            <source>Modified %1</source>
+            <translation>পরিবর্তিত %1</translation>
+        </message>
+    </context>
+    <context>
+        <name>PreviewPane</name>
+        <message>
+            <source>Select a single file to preview.</source>
+            <translation>প্রিভিউ দেখতে একটিমাত্র ফাইল নির্বাচন করুন।</translation>
+        </message>
+        <message>
+            <source>Select a file to preview.</source>
+            <translation>প্রিভিউ দেখতে একটি ফাইল নির্বাচন করুন।</translation>
         </message>
     </context>
     <context>
@@ -2207,18 +2878,6 @@
             <translation>কে পারবে তা পরিবর্তন করুন</translation>
         </message>
         <message>
-            <source>On this computer</source>
-            <translation>এই কম্পিউটারে</translation>
-        </message>
-        <message>
-            <source>Other people who use this computer can open it</source>
-            <translation>এই কম্পিউটার ব্যবহার করা অন্যরা এটি খুলতে পারেন</translation>
-        </message>
-        <message>
-            <source>Only %1, who owns it, can change this.</source>
-            <translation>শুধু এর মালিক %1 এটি পরিবর্তন করতে পারেন।</translation>
-        </message>
-        <message>
             <source>On your network</source>
             <translation>আপনার নেটওয়ার্কে</translation>
         </message>
@@ -2274,6 +2933,18 @@
             <source>OK</source>
             <translation>ঠিক আছে</translation>
         </message>
+        <message>
+            <source>Digital Signatures</source>
+            <translation>ডিজিটাল স্বাক্ষর</translation>
+        </message>
+        <message>
+            <source>Security</source>
+            <translation>নিরাপত্তা</translation>
+        </message>
+        <message>
+            <source>Customise</source>
+            <translation>কাস্টমাইজ করুন</translation>
+        </message>
     </context>
     <context>
         <name>QuickAccess</name>
@@ -2303,30 +2974,6 @@
         <message>
             <source>Open with…</source>
             <translation>এটি দিয়ে খুলুন…</translation>
-        </message>
-        <message>
-            <source>Pause</source>
-            <translation>বিরতি দিন</translation>
-        </message>
-        <message>
-            <source>Play</source>
-            <translation>চালান</translation>
-        </message>
-        <message>
-            <source>Position</source>
-            <translation>অবস্থান</translation>
-        </message>
-        <message>
-            <source>This cannot be played here.</source>
-            <translation>এটি এখানে চালানো যাবে না।</translation>
-        </message>
-        <message>
-            <source>Showing the first 200 KB. Open the file to read the rest.</source>
-            <translation>প্রথম 200 KB দেখানো হচ্ছে। বাকিটা পড়তে ফাইলটি খুলুন।</translation>
-        </message>
-        <message>
-            <source>Modified %1</source>
-            <translation>পরিবর্তিত %1</translation>
         </message>
     </context>
     <context>
@@ -2600,6 +3247,117 @@
         </message>
     </context>
     <context>
+        <name>SecurityPage</name>
+        <message>
+            <source>Full control</source>
+            <translation>সম্পূর্ণ নিয়ন্ত্রণ</translation>
+        </message>
+        <message>
+            <source>Modify</source>
+            <translation>পরিবর্তন</translation>
+        </message>
+        <message>
+            <source>Read &amp; execute</source>
+            <translation>পড়ুন ও চালান</translation>
+        </message>
+        <message>
+            <source>Read</source>
+            <translation>পড়ুন</translation>
+        </message>
+        <message>
+            <source>Write</source>
+            <translation>লিখুন</translation>
+        </message>
+        <message>
+            <source>This drive doesn't keep Linux permissions, so everyone who can open the drive can open and change what is on it. Drives formatted as FAT32, exFAT or NTFS, and network folders, work this way.</source>
+            <translation>এই ড্রাইভ Linux অনুমতি রাখে না, তাই যে কেউ ড্রাইভটি খুলতে পারে সে এতে থাকা সবকিছু খুলতে ও পরিবর্তন করতে পারে। FAT32, exFAT বা NTFS হিসেবে ফরম্যাট করা ড্রাইভ এবং নেটওয়ার্ক ফোল্ডার এভাবেই কাজ করে।</translation>
+        </message>
+        <message>
+            <source>Permissions can only be shown for items stored on this computer.</source>
+            <translation>শুধুমাত্র এই কম্পিউটারে সঞ্চিত আইটেমের জন্য অনুমতি দেখানো যায়।</translation>
+        </message>
+        <message>
+            <source>Object name</source>
+            <translation>অবজেক্টের নাম</translation>
+        </message>
+        <message>
+            <source>Owner</source>
+            <translation>মালিক</translation>
+        </message>
+        <message>
+            <source>Change</source>
+            <translation>পরিবর্তন করুন</translation>
+        </message>
+        <message>
+            <source>No one else has an account on this computer</source>
+            <translation>এই কম্পিউটারে আর কারও অ্যাকাউন্ট নেই</translation>
+        </message>
+        <message>
+            <source>Group or user names</source>
+            <translation>গ্রুপ বা ব্যবহারকারীর নাম</translation>
+        </message>
+        <message>
+            <source>%1, owner</source>
+            <translation>%1, মালিক</translation>
+        </message>
+        <message>
+            <source>%1, the item's group</source>
+            <translation>%1, আইটেমের গ্রুপ</translation>
+        </message>
+        <message>
+            <source>Add…</source>
+            <translation>যোগ করুন…</translation>
+        </message>
+        <message>
+            <source>Everyone on this computer is already listed</source>
+            <translation>এই কম্পিউটারের সবাই ইতিমধ্যে তালিকায় আছে</translation>
+        </message>
+        <message>
+            <source>Remove</source>
+            <translation>সরান</translation>
+        </message>
+        <message>
+            <source>Permissions for %1</source>
+            <translation>%1-এর জন্য অনুমতি</translation>
+        </message>
+        <message>
+            <source>everyone else</source>
+            <translation>অন্য সবাই</translation>
+        </message>
+        <message>
+            <source>Allow</source>
+            <translation>অনুমতি দিন</translation>
+        </message>
+        <message>
+            <source>Allow %1</source>
+            <translation>%1-এর অনুমতি দিন</translation>
+        </message>
+        <message>
+            <source>Administrators can always open and change it.</source>
+            <translation>প্রশাসকরা সবসময় এটি খুলতে ও পরিবর্তন করতে পারেন।</translation>
+        </message>
+        <message>
+            <source>Only %1, who owns it, can change the permissions of the people and groups added to it.</source>
+            <translation>শুধুমাত্র %1, যিনি এর মালিক, এতে যোগ করা ব্যক্তি ও গ্রুপের অনুমতি পরিবর্তন করতে পারেন।</translation>
+        </message>
+        <message>
+            <source>To change permissions, select Edit.</source>
+            <translation>অনুমতি পরিবর্তন করতে, সম্পাদনা নির্বাচন করুন।</translation>
+        </message>
+        <message>
+            <source>Edit…</source>
+            <translation>সম্পাদনা…</translation>
+        </message>
+        <message>
+            <source>Your changes are kept when you select OK, after an administrator's password.</source>
+            <translation>আপনি ঠিক আছে নির্বাচন করলে, একজন প্রশাসকের পাসওয়ার্ডের পরে আপনার পরিবর্তনগুলো রাখা হয়।</translation>
+        </message>
+        <message>
+            <source>Your changes are kept when you select OK.</source>
+            <translation>আপনি ঠিক আছে নির্বাচন করলে আপনার পরিবর্তনগুলো রাখা হয়।</translation>
+        </message>
+    </context>
+    <context>
         <name>Sharer</name>
         <message>
             <source>That way of sharing is not available any more. Pick another from the Share menu.</source>
@@ -2663,6 +3421,80 @@
             <source>Sidebar width</source>
             <translation>সাইডবারের প্রস্থ</translation>
         </message>
+        <message>
+            <source>Expanded</source>
+            <translation>প্রসারিত</translation>
+        </message>
+        <message>
+            <source>Collapsed</source>
+            <translation>সংকুচিত</translation>
+        </message>
+    </context>
+    <context>
+        <name>SignaturesPage</name>
+        <message>
+            <source>Signature list</source>
+            <translation>স্বাক্ষরের তালিকা</translation>
+        </message>
+        <message>
+            <source>Name of signer</source>
+            <translation>স্বাক্ষরকারীর নাম</translation>
+        </message>
+        <message>
+            <source>Digest algorithm</source>
+            <translation>ডাইজেস্ট অ্যালগরিদম</translation>
+        </message>
+        <message>
+            <source>Timestamp</source>
+            <translation>টাইমস্ট্যাম্প</translation>
+        </message>
+        <message>
+            <source>Not available</source>
+            <translation>উপলব্ধ নয়</translation>
+        </message>
+        <message>
+            <source>This digital signature is OK.</source>
+            <translation>এই ডিজিটাল স্বাক্ষরটি ঠিক আছে।</translation>
+        </message>
+        <message>
+            <source>This digital signature is not valid. The file may have been changed since it was signed, or the signer isn't one Wild OS trusts.</source>
+            <translation>এই ডিজিটাল স্বাক্ষরটি বৈধ নয়। স্বাক্ষর করার পরে ফাইলটি পরিবর্তিত হয়ে থাকতে পারে, অথবা স্বাক্ষরকারী এমন কেউ নন যাকে Wild OS বিশ্বাস করে।</translation>
+        </message>
+        <message>
+            <source>Signed by</source>
+            <translation>স্বাক্ষরকারী</translation>
+        </message>
+        <message>
+            <source>Issued by</source>
+            <translation>প্রদানকারী</translation>
+        </message>
+        <message>
+            <source>Signing time</source>
+            <translation>স্বাক্ষরের সময়</translation>
+        </message>
+        <message>
+            <source>Checked against the certificate authorities Wild OS trusts, without going online, so a certificate withdrawn since is not caught.</source>
+            <translation>অনলাইনে না গিয়ে, Wild OS যে সার্টিফিকেট কর্তৃপক্ষগুলোকে বিশ্বাস করে তাদের সাথে মিলিয়ে দেখা হয়েছে, তাই পরে প্রত্যাহার করা সার্টিফিকেট ধরা পড়ে না।</translation>
+        </message>
+    </context>
+    <context>
+        <name>Stars</name>
+        <message>
+            <source>Rating</source>
+            <translation>রেটিং</translation>
+        </message>
+        <message>
+            <source>Multiple values</source>
+            <translation>একাধিক মান</translation>
+        </message>
+        <message>
+            <source>%1 of 5 stars</source>
+            <translation>5টির মধ্যে %1টি তারা</translation>
+        </message>
+        <message>
+            <source>Unrated</source>
+            <translation>রেটিং নেই</translation>
+        </message>
     </context>
     <context>
         <name>StatusBar</name>
@@ -2699,6 +3531,99 @@
         <message>
             <source>Icons</source>
             <translation>আইকন</translation>
+        </message>
+        <message>
+            <source>Showing the first %L1 results. Add words or filters to narrow the search.</source>
+            <translation>প্রথম %L1টি ফলাফল দেখানো হচ্ছে। অনুসন্ধান সীমিত করতে শব্দ বা ফিল্টার যোগ করুন।</translation>
+        </message>
+    </context>
+    <context>
+        <name>TagsField</name>
+        <message>
+            <source>Add a tag</source>
+            <translation>একটি ট্যাগ যোগ করুন</translation>
+        </message>
+        <message>
+            <source>Remove %1</source>
+            <translation>%1 সরান</translation>
+        </message>
+        <message>
+            <source>Tags</source>
+            <translation>ট্যাগ</translation>
+        </message>
+        <message>
+            <source>Suggested tags</source>
+            <translation>প্রস্তাবিত ট্যাগ</translation>
+        </message>
+    </context>
+    <context>
+        <name>UserDetails</name>
+        <message>
+            <source>(Multiple values)</source>
+            <translation>(একাধিক মান)</translation>
+        </message>
+        <message>
+            <source>Title</source>
+            <translation>শিরোনাম</translation>
+        </message>
+        <message>
+            <source>Add a title</source>
+            <translation>একটি শিরোনাম যোগ করুন</translation>
+        </message>
+        <message>
+            <source>Rating</source>
+            <translation>রেটিং</translation>
+        </message>
+        <message>
+            <source>Tags</source>
+            <translation>ট্যাগ</translation>
+        </message>
+        <message>
+            <source>Add a tag</source>
+            <translation>একটি ট্যাগ যোগ করুন</translation>
+        </message>
+        <message>
+            <source>Comments</source>
+            <translation>মন্তব্য</translation>
+        </message>
+        <message>
+            <source>Add comments</source>
+            <translation>মন্তব্য যোগ করুন</translation>
+        </message>
+        <message>
+            <source>Authors</source>
+            <translation>লেখক</translation>
+        </message>
+        <message>
+            <source>Add an author</source>
+            <translation>একজন লেখক যোগ করুন</translation>
+        </message>
+    </context>
+    <context>
+        <name>UserMeta</name>
+        <message>
+            <source>Tags, ratings and comments can only be kept on items stored on this computer.</source>
+            <translation>ট্যাগ, রেটিং ও মন্তব্য শুধুমাত্র এই কম্পিউটারে সঞ্চিত আইটেমে রাখা যায়।</translation>
+        </message>
+        <message>
+            <source>This drive can't keep tags, ratings or comments. Drives formatted as FAT32 or exFAT, and network folders, have nowhere to store them.</source>
+            <translation>এই ড্রাইভ ট্যাগ, রেটিং বা মন্তব্য রাখতে পারে না। FAT32 বা exFAT হিসেবে ফরম্যাট করা ড্রাইভ এবং নেটওয়ার্ক ফোল্ডারে এগুলো সঞ্চয় করার কোনো জায়গা নেই।</translation>
+        </message>
+        <message>
+            <source>You can't change this item, so its tags and rating can't be changed either.</source>
+            <translation>আপনি এই আইটেমটি পরিবর্তন করতে পারবেন না, তাই এর ট্যাগ ও রেটিংও পরিবর্তন করা যাবে না।</translation>
+        </message>
+        <message>
+            <source>You can't change some of these items, so their tags and ratings can't be changed either.</source>
+            <translation>আপনি এর মধ্যে কিছু আইটেম পরিবর্তন করতে পারবেন না, তাই সেগুলোর ট্যাগ ও রেটিংও পরিবর্তন করা যাবে না।</translation>
+        </message>
+        <message>
+            <source>That is too long to keep with the file. Try something shorter.</source>
+            <translation>এটি ফাইলের সাথে রাখার জন্য খুব বড়। আরও ছোট কিছু চেষ্টা করুন।</translation>
+        </message>
+        <message>
+            <source>The details couldn't be saved.</source>
+            <translation>বিবরণ সংরক্ষণ করা যায়নি।</translation>
         </message>
     </context>
     <context>

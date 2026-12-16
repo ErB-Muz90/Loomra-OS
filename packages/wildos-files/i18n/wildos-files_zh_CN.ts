@@ -37,6 +37,135 @@
         </message>
     </context>
     <context>
+        <name>CloudBadge</name>
+        <message>
+            <source>Available when online</source>
+            <translation>联机时可用</translation>
+        </message>
+        <message>
+            <source>Available on this device</source>
+            <translation>在此设备上可用</translation>
+        </message>
+        <message>
+            <source>Always available on this device</source>
+            <translation>始终在此设备上可用</translation>
+        </message>
+        <message>
+            <source>Sync pending</source>
+            <translation>同步挂起</translation>
+        </message>
+    </context>
+    <context>
+        <name>CloudDriveDialog</name>
+        <message>
+            <source>Add a cloud drive</source>
+            <translation>添加云驱动器</translation>
+        </message>
+        <message>
+            <source>Your files show in a folder in Home and stay online until you open them.</source>
+            <translation>你的文件会显示在主文件夹中的一个文件夹里，在你打开之前一直保留在云端。</translation>
+        </message>
+        <message>
+            <source>Sign in and allow access in your browser, then come back here.</source>
+            <translation>在浏览器中登录并允许访问，然后回到这里。</translation>
+        </message>
+        <message>
+            <source>Connecting your drive…</source>
+            <translation>正在连接你的驱动器…</translation>
+        </message>
+        <message>
+            <source>A Microsoft account, personal or from work or school</source>
+            <translation>Microsoft 帐户，个人或工作/学校帐户均可</translation>
+        </message>
+        <message>
+            <source>A Google account</source>
+            <translation>Google 帐户</translation>
+        </message>
+        <message>
+            <source>A Dropbox account</source>
+            <translation>Dropbox 帐户</translation>
+        </message>
+        <message>
+            <source>Waiting for you to sign in…</source>
+            <translation>正在等待你登录…</translation>
+        </message>
+        <message>
+            <source>Opening %1…</source>
+            <translation>正在打开 %1…</translation>
+        </message>
+        <message>
+            <source>If your browser didn't open, open this page in it: %1</source>
+            <translation>如果浏览器没有打开，请在浏览器中打开此页面：%1</translation>
+        </message>
+        <message>
+            <source>Cloud drives need rclone, which is not installed on this PC.</source>
+            <translation>云驱动器需要 rclone，但此电脑上未安装。</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>取消</translation>
+        </message>
+        <message>
+            <source>Sign in</source>
+            <translation>登录</translation>
+        </message>
+        <message>
+            <source>Open sign-in page</source>
+            <translation>打开登录页面</translation>
+        </message>
+    </context>
+    <context>
+        <name>CloudDrives</name>
+        <message>
+            <source>Cloud drives can't be used on this PC right now. Restart it and try again.</source>
+            <translation>目前无法在此电脑上使用云驱动器。请重启电脑后重试。</translation>
+        </message>
+        <message>
+            <source>Cloud drives need rclone, which is not installed on this PC.</source>
+            <translation>云驱动器需要 rclone，但此电脑上未安装。</translation>
+        </message>
+        <message>
+            <source>You weren't signed in. Try again, and finish signing in in your browser.</source>
+            <translation>你没有完成登录。请重试，并在浏览器中完成登录。</translation>
+        </message>
+        <message>
+            <source>You're signed in, but the drive couldn't connect. Check that you're online, then open it from the sidebar.</source>
+            <translation>你已登录，但驱动器无法连接。请检查你是否已联网，然后从侧边栏打开它。</translation>
+        </message>
+        <message>
+            <source>There's no free folder for this drive in your Home folder.</source>
+            <translation>主文件夹中没有可用于此驱动器的空闲文件夹。</translation>
+        </message>
+        <message>
+            <source>The cloud drive couldn't be added. Try again in a moment.</source>
+            <translation>无法添加云驱动器。请稍后重试。</translation>
+        </message>
+        <message>
+            <source>%1 can't connect because its folder in Home isn't empty. Move what is in it somewhere else, then try again.</source>
+            <translation>%1 无法连接，因为它在主文件夹中的文件夹不是空的。请将其中的内容移到别处，然后重试。</translation>
+        </message>
+        <message>
+            <source>%1 couldn't connect. Check that you're online and try again.</source>
+            <translation>%1 无法连接。请检查你是否已联网，然后重试。</translation>
+        </message>
+        <message>
+            <source>%1 is still in use. Close any files or apps using it, then try again.</source>
+            <translation>%1 仍在使用中。请关闭正在使用它的文件或应用，然后重试。</translation>
+        </message>
+        <message>
+            <source>Some files in %1 haven't finished uploading. Connect it and wait for them, then remove it.</source>
+            <translation>%1 中有些文件尚未上传完毕。请连接它并等待上传完成，然后再删除。</translation>
+        </message>
+        <message>
+            <source>%1 couldn't be removed. Try again in a moment.</source>
+            <translation>无法删除 %1。请稍后重试。</translation>
+        </message>
+        <message>
+            <source>Some files are still uploading, so they stay on this PC until they're done.</source>
+            <translation>有些文件仍在上传，因此在上传完成前会保留在此电脑上。</translation>
+        </message>
+    </context>
+    <context>
         <name>CommandBar</name>
         <message>
             <source>New</source>
@@ -102,6 +231,18 @@
             <source>Rewind</source>
             <translation>时光回溯</translation>
         </message>
+        <message>
+            <source>Collection</source>
+            <translation>集合</translation>
+        </message>
+        <message>
+            <source>Search options</source>
+            <translation>搜索选项</translation>
+        </message>
+        <message>
+            <source>Close search</source>
+            <translation>关闭搜索</translation>
+        </message>
     </context>
     <context>
         <name>ComputerView</name>
@@ -140,6 +281,89 @@
         <message>
             <source>Eject %1</source>
             <translation>弹出 %1</translation>
+        </message>
+    </context>
+    <context>
+        <name>CustomizePage</name>
+        <message>
+            <source>General items</source>
+            <translation>常规项目</translation>
+        </message>
+        <message>
+            <source>Documents</source>
+            <translation>文档</translation>
+        </message>
+        <message>
+            <source>Pictures</source>
+            <translation>图片</translation>
+        </message>
+        <message>
+            <source>Music</source>
+            <translation>音乐</translation>
+        </message>
+        <message>
+            <source>Videos</source>
+            <translation>视频</translation>
+        </message>
+        <message>
+            <source>What kind of folder do you want?</source>
+            <translation>你想要哪种文件夹？</translation>
+        </message>
+        <message>
+            <source>Optimise this folder for</source>
+            <translation>优化此文件夹</translation>
+        </message>
+        <message>
+            <source>Also apply this template to all subfolders</source>
+            <translation>同时将此模板应用到所有子文件夹</translation>
+        </message>
+        <message>
+            <source>Opens with the view chosen for photo and video folders, large icons unless another was applied to all of them.</source>
+            <translation>以照片和视频文件夹选用的视图打开，除非已对所有这类文件夹应用了其他视图，否则为大图标。</translation>
+        </message>
+        <message>
+            <source>Opens with the view chosen for everyday folders, medium icons unless another was applied to all of them.</source>
+            <translation>以日常文件夹选用的视图打开，除非已对所有这类文件夹应用了其他视图，否则为中等图标。</translation>
+        </message>
+        <message>
+            <source>Folder pictures</source>
+            <translation>文件夹图片</translation>
+        </message>
+        <message>
+            <source>Choose a picture to show on this folder's icon in large icon views.</source>
+            <translation>选择一张图片，在大图标视图中显示在此文件夹的图标上。</translation>
+        </message>
+        <message>
+            <source>Choose file…</source>
+            <translation>选择文件…</translation>
+        </message>
+        <message>
+            <source>Restore default</source>
+            <translation>还原为默认值</translation>
+        </message>
+        <message>
+            <source>Folder icons</source>
+            <translation>文件夹图标</translation>
+        </message>
+        <message>
+            <source>Change the icon the folder shows in every view. Other apps that follow KDE's folder settings show it too.</source>
+            <translation>更改文件夹在所有视图中显示的图标。遵循 KDE 文件夹设置的其他应用也会显示该图标。</translation>
+        </message>
+        <message>
+            <source>Change icon…</source>
+            <translation>更改图标…</translation>
+        </message>
+        <message>
+            <source>Restore defaults</source>
+            <translation>还原为默认值</translation>
+        </message>
+        <message>
+            <source>Icons</source>
+            <translation>图标</translation>
+        </message>
+        <message>
+            <source>Browse…</source>
+            <translation>浏览…</translation>
         </message>
     </context>
     <context>
@@ -341,6 +565,14 @@
             <source>%1 could not be disconnected. Try again in a moment.</source>
             <translation>无法断开 %1。请稍后重试。</translation>
         </message>
+        <message>
+            <source>Cloud</source>
+            <translation>云</translation>
+        </message>
+        <message>
+            <source>Portable device</source>
+            <translation>便携设备</translation>
+        </message>
     </context>
     <context>
         <name>EmptyState</name>
@@ -375,6 +607,10 @@
         <message>
             <source>Continue</source>
             <translation>继续</translation>
+        </message>
+        <message>
+            <source>No pictures or videos here yet. Add folders with Collection &gt; Manage collection.</source>
+            <translation>这里还没有图片或视频。可通过“集合 &gt; 管理集合”添加文件夹。</translation>
         </message>
     </context>
     <context>
@@ -839,6 +1075,10 @@
                 <numerusform>有 %n 个指向文件夹的链接无法放到那里，因为该位置不能存放链接。它们仍在原处。</numerusform>
             </translation>
         </message>
+        <message>
+            <source>You cannot save in this folder, so the compressed file has nowhere to go. Copy the items somewhere of yours first.</source>
+            <translation>你无法在此文件夹中保存，因此压缩文件无处存放。请先将这些项目复制到你自己的某个位置。</translation>
+        </message>
     </context>
     <context>
         <name>FilesView</name>
@@ -1071,14 +1311,6 @@
             <translation>解压到此处</translation>
         </message>
         <message>
-            <source>Compress to ZIP file</source>
-            <translation>压缩为 ZIP 文件</translation>
-        </message>
-        <message>
-            <source>Compress…</source>
-            <translation>压缩…</translation>
-        </message>
-        <message>
             <source>Remove personal details</source>
             <translation>删除个人信息</translation>
         </message>
@@ -1279,10 +1511,6 @@
             <translation>要清除“文件”历史记录吗？</translation>
         </message>
         <message>
-            <source>Home will forget the files you opened recently and the folders you open most. Start's recommended files are cleared too. Your files and favourites stay as they are.</source>
-            <translation>主页将忘记你最近打开的文件和最常打开的文件夹。“开始”中推荐的文件也会被清除。你的文件和收藏夹保持不变。</translation>
-        </message>
-        <message>
             <source>Clear</source>
             <translation>清除</translation>
         </message>
@@ -1293,6 +1521,269 @@
         <message>
             <source>Move down</source>
             <translation>下移</translation>
+        </message>
+        <message>
+            <source>Compact view</source>
+            <translation>紧凑视图</translation>
+        </message>
+        <message>
+            <source>Navigation pane</source>
+            <translation>导航窗格</translation>
+        </message>
+        <message>
+            <source>Preview pane</source>
+            <translation>预览窗格</translation>
+        </message>
+        <message>
+            <source>Status bar</source>
+            <translation>状态栏</translation>
+        </message>
+        <message>
+            <source>Expand to open folder</source>
+            <translation>展开到打开的文件夹</translation>
+        </message>
+        <message>
+            <source>Show all folders</source>
+            <translation>显示所有文件夹</translation>
+        </message>
+        <message>
+            <source>Rating</source>
+            <translation>分级</translation>
+        </message>
+        <message>
+            <source>Tags</source>
+            <translation>标记</translation>
+        </message>
+        <message>
+            <source>Add a cloud drive…</source>
+            <translation>添加云驱动器…</translation>
+        </message>
+        <message>
+            <source>Calendar</source>
+            <translation>日历</translation>
+        </message>
+        <message>
+            <source>Contact</source>
+            <translation>联系人</translation>
+        </message>
+        <message>
+            <source>Document</source>
+            <translation>文档</translation>
+        </message>
+        <message>
+            <source>Email</source>
+            <translation>电子邮件</translation>
+        </message>
+        <message>
+            <source>Link</source>
+            <translation>链接</translation>
+        </message>
+        <message>
+            <source>Music</source>
+            <translation>音乐</translation>
+        </message>
+        <message>
+            <source>Picture</source>
+            <translation>图片</translation>
+        </message>
+        <message>
+            <source>Playlist</source>
+            <translation>播放列表</translation>
+        </message>
+        <message>
+            <source>Program</source>
+            <translation>程序</translation>
+        </message>
+        <message>
+            <source>Video</source>
+            <translation>视频</translation>
+        </message>
+        <message>
+            <source>Today</source>
+            <translation>今天</translation>
+        </message>
+        <message>
+            <source>Yesterday</source>
+            <translation>昨天</translation>
+        </message>
+        <message>
+            <source>This week</source>
+            <translation>本周</translation>
+        </message>
+        <message>
+            <source>Last week</source>
+            <translation>上周</translation>
+        </message>
+        <message>
+            <source>This month</source>
+            <translation>本月</translation>
+        </message>
+        <message>
+            <source>Last month</source>
+            <translation>上月</translation>
+        </message>
+        <message>
+            <source>This year</source>
+            <translation>今年</translation>
+        </message>
+        <message>
+            <source>Last year</source>
+            <translation>去年</translation>
+        </message>
+        <message>
+            <source>Empty (0 KB)</source>
+            <translation>空 (0 KB)</translation>
+        </message>
+        <message>
+            <source>Tiny (0 to 16 KB)</source>
+            <translation>微小 (0 至 16 KB)</translation>
+        </message>
+        <message>
+            <source>Small (16 KB to 1 MB)</source>
+            <translation>小 (16 KB 至 1 MB)</translation>
+        </message>
+        <message>
+            <source>Medium (1 to 128 MB)</source>
+            <translation>中 (1 至 128 MB)</translation>
+        </message>
+        <message>
+            <source>Large (128 MB to 1 GB)</source>
+            <translation>大 (128 MB 至 1 GB)</translation>
+        </message>
+        <message>
+            <source>Huge (1 to 4 GB)</source>
+            <translation>特大 (1 至 4 GB)</translation>
+        </message>
+        <message>
+            <source>Gigantic (over 4 GB)</source>
+            <translation>巨大 (超过 4 GB)</translation>
+        </message>
+        <message>
+            <source>Folder path</source>
+            <translation>文件夹路径</translation>
+        </message>
+        <message>
+            <source>Clear search history</source>
+            <translation>清除搜索历史记录</translation>
+        </message>
+        <message>
+            <source>Kind</source>
+            <translation>种类</translation>
+        </message>
+        <message>
+            <source>Other properties</source>
+            <translation>其他属性</translation>
+        </message>
+        <message>
+            <source>Recent searches</source>
+            <translation>最近的搜索</translation>
+        </message>
+        <message>
+            <source>Advanced options</source>
+            <translation>高级选项</translation>
+        </message>
+        <message>
+            <source>File contents</source>
+            <translation>文件内容</translation>
+        </message>
+        <message>
+            <source>Change indexed locations</source>
+            <translation>更改索引位置</translation>
+        </message>
+        <message>
+            <source>Connect</source>
+            <translation>连接</translation>
+        </message>
+        <message>
+            <source>Remove</source>
+            <translation>删除</translation>
+        </message>
+        <message>
+            <source>Move tab to new window</source>
+            <translation>将标签页移动到新窗口</translation>
+        </message>
+        <message>
+            <source>Always keep on this device</source>
+            <translation>始终保留在此设备上</translation>
+        </message>
+        <message>
+            <source>Free up space</source>
+            <translation>释放空间</translation>
+        </message>
+        <message>
+            <source>ZIP File</source>
+            <translation>ZIP 文件</translation>
+        </message>
+        <message>
+            <source>7z File</source>
+            <translation>7z 文件</translation>
+        </message>
+        <message>
+            <source>TAR File</source>
+            <translation>TAR 文件</translation>
+        </message>
+        <message>
+            <source>Additional options</source>
+            <translation>其他选项</translation>
+        </message>
+        <message>
+            <source>Compress to</source>
+            <translation>压缩为</translation>
+        </message>
+        <message>
+            <source>Manage collection</source>
+            <translation>管理集合</translation>
+        </message>
+        <message>
+            <source>Collapse</source>
+            <translation>折叠</translation>
+        </message>
+        <message>
+            <source>Expand</source>
+            <translation>展开</translation>
+        </message>
+        <message>
+            <source>All collections</source>
+            <translation>所有集合</translation>
+        </message>
+        <message>
+            <source>Pane width</source>
+            <translation>窗格宽度</translation>
+        </message>
+        <message>
+            <source>Home will forget the files you opened recently and the folders you open most. Start's recommended files and recent searches are cleared too. Your files and favourites stay as they are.</source>
+            <translation>主页将忘记你最近打开的文件和最常打开的文件夹。“开始”中的推荐文件和最近的搜索也会被清除。你的文件和收藏夹保持不变。</translation>
+        </message>
+        <message>
+            <source>Remove this cloud drive?</source>
+            <translation>删除此云驱动器？</translation>
+        </message>
+        <message>
+            <source>Files will sign out of it and forget the copies kept on this PC. Everything stays in the cloud, and you can add the drive again at any time.</source>
+            <translation>“文件”将从中注销，并清除保存在此电脑上的副本。所有内容都会保留在云端，你可以随时再次添加该驱动器。</translation>
+        </message>
+    </context>
+    <context>
+        <name>FolderLook</name>
+        <message>
+            <source>Pictures (%1)</source>
+            <translation>图片 (%1)</translation>
+        </message>
+        <message>
+            <source>Choose a picture for this folder</source>
+            <translation>为此文件夹选择图片</translation>
+        </message>
+        <message>
+            <source>That file isn't a picture Files can show.</source>
+            <translation>该文件不是“文件”能够显示的图片。</translation>
+        </message>
+        <message>
+            <source>Choose an icon for this folder</source>
+            <translation>为此文件夹选择图标</translation>
+        </message>
+        <message>
+            <source>The picture couldn't be copied into the folder.</source>
+            <translation>无法将图片复制到文件夹中。</translation>
         </message>
     </context>
     <context>
@@ -1545,6 +2036,71 @@
             <source>Recent</source>
             <translation>最近</translation>
         </message>
+        <message>
+            <source>Tags</source>
+            <translation>标记</translation>
+        </message>
+        <message>
+            <source>Rating</source>
+            <translation>分级</translation>
+        </message>
+        <message>
+            <source>Gallery</source>
+            <translation>图库</translation>
+        </message>
+        <message>
+            <source>Date taken</source>
+            <translation>拍摄日期</translation>
+        </message>
+        <message>
+            <source>Cloud drive</source>
+            <translation>云驱动器</translation>
+        </message>
+        <message>
+            <source>Portable device</source>
+            <translation>便携设备</translation>
+        </message>
+        <message>
+            <source>Files stay online until you open them</source>
+            <translation>文件在打开前保留在云端</translation>
+        </message>
+        <message>
+            <source>Disconnected, open it to connect</source>
+            <translation>已断开连接，打开即可连接</translation>
+        </message>
+        <message>
+            <source>Connected by USB</source>
+            <translation>通过 USB 连接</translation>
+        </message>
+        <message>
+            <source>Unrated</source>
+            <translation>未分级</translation>
+        </message>
+        <message>
+            <source>1 star</source>
+            <translation>1 星</translation>
+        </message>
+        <message numerus="yes">
+            <source>%Ln stars</source>
+            <translation>
+                <numerusform>%Ln 星</numerusform>
+            </translation>
+        </message>
+        <message>
+            <source>Unspecified</source>
+            <translation>未指定</translation>
+        </message>
+        <message>
+            <source>Date unknown</source>
+            <translation>日期未知</translation>
+        </message>
+    </context>
+    <context>
+        <name>FolderTree</name>
+        <message>
+            <source>Desktop</source>
+            <translation>桌面</translation>
+        </message>
     </context>
     <context>
         <name>Format</name>
@@ -1786,6 +2342,59 @@
         </message>
     </context>
     <context>
+        <name>Gallery</name>
+        <message>
+            <source>Pictures</source>
+            <translation>图片</translation>
+        </message>
+        <message>
+            <source>Add folder to Gallery</source>
+            <translation>将文件夹添加到图库</translation>
+        </message>
+    </context>
+    <context>
+        <name>GalleryCollectionDialog</name>
+        <message>
+            <source>Gallery locations</source>
+            <translation>图库位置</translation>
+        </message>
+        <message>
+            <source>Gallery shows the pictures and videos in these folders and every folder inside them.</source>
+            <translation>图库会显示这些文件夹及其中所有文件夹里的图片和视频。</translation>
+        </message>
+        <message>
+            <source>No folders yet.</source>
+            <translation>还没有文件夹。</translation>
+        </message>
+        <message>
+            <source>Remove</source>
+            <translation>删除</translation>
+        </message>
+        <message>
+            <source>Remove %1</source>
+            <translation>删除 %1</translation>
+        </message>
+        <message>
+            <source>Add folder</source>
+            <translation>添加文件夹</translation>
+        </message>
+        <message>
+            <source>Done</source>
+            <translation>完成</translation>
+        </message>
+    </context>
+    <context>
+        <name>GalleryView</name>
+        <message>
+            <source>%1, %2</source>
+            <translation>%1，%2</translation>
+        </message>
+        <message>
+            <source>Timeline</source>
+            <translation>时间线</translation>
+        </message>
+    </context>
+    <context>
         <name>GroupHeader</name>
         <message>
             <source>%1, %2</source>
@@ -2015,6 +2624,17 @@
         </message>
     </context>
     <context>
+        <name>Permissions</name>
+        <message>
+            <source>Everyone else</source>
+            <translation>其他所有人</translation>
+        </message>
+        <message>
+            <source>The permissions couldn't be changed. You may need an administrator's permission.</source>
+            <translation>无法更改权限。你可能需要管理员权限。</translation>
+        </message>
+    </context>
+    <context>
         <name>PlacesModel</name>
         <message>
             <source>Home</source>
@@ -2055,6 +2675,56 @@
         <message>
             <source>Phone</source>
             <translation>手机</translation>
+        </message>
+        <message>
+            <source>Gallery</source>
+            <translation>图库</translation>
+        </message>
+    </context>
+    <context>
+        <name>PreviewArea</name>
+        <message>
+            <source>Loading preview…</source>
+            <translation>正在加载预览…</translation>
+        </message>
+        <message>
+            <source>Pause</source>
+            <translation>暂停</translation>
+        </message>
+        <message>
+            <source>Play</source>
+            <translation>播放</translation>
+        </message>
+        <message>
+            <source>Position</source>
+            <translation>位置</translation>
+        </message>
+        <message>
+            <source>This cannot be played here.</source>
+            <translation>无法在此处播放。</translation>
+        </message>
+        <message>
+            <source>Showing the first 200 KB. Open the file to read the rest.</source>
+            <translation>显示前 200 KB。打开文件以阅读其余内容。</translation>
+        </message>
+        <message>
+            <source>No preview available.</source>
+            <translation>没有可用的预览。</translation>
+        </message>
+        <message>
+            <source>Modified %1</source>
+            <translation>修改时间 %1</translation>
+        </message>
+    </context>
+    <context>
+        <name>PreviewPane</name>
+        <message>
+            <source>Select a single file to preview.</source>
+            <translation>选择单个文件进行预览。</translation>
+        </message>
+        <message>
+            <source>Select a file to preview.</source>
+            <translation>选择要预览的文件。</translation>
         </message>
     </context>
     <context>
@@ -2202,18 +2872,6 @@
             <translation>更改可访问的人员</translation>
         </message>
         <message>
-            <source>On this computer</source>
-            <translation>在这台电脑上</translation>
-        </message>
-        <message>
-            <source>Other people who use this computer can open it</source>
-            <translation>使用这台电脑的其他人可以打开它</translation>
-        </message>
-        <message>
-            <source>Only %1, who owns it, can change this.</source>
-            <translation>只有拥有者 %1 可以更改此项。</translation>
-        </message>
-        <message>
             <source>On your network</source>
             <translation>在你的网络上</translation>
         </message>
@@ -2269,6 +2927,18 @@
             <source>OK</source>
             <translation>确定</translation>
         </message>
+        <message>
+            <source>Digital Signatures</source>
+            <translation>数字签名</translation>
+        </message>
+        <message>
+            <source>Security</source>
+            <translation>安全</translation>
+        </message>
+        <message>
+            <source>Customise</source>
+            <translation>自定义</translation>
+        </message>
     </context>
     <context>
         <name>QuickAccess</name>
@@ -2298,30 +2968,6 @@
         <message>
             <source>Open with…</source>
             <translation>打开方式…</translation>
-        </message>
-        <message>
-            <source>Pause</source>
-            <translation>暂停</translation>
-        </message>
-        <message>
-            <source>Play</source>
-            <translation>播放</translation>
-        </message>
-        <message>
-            <source>Position</source>
-            <translation>位置</translation>
-        </message>
-        <message>
-            <source>This cannot be played here.</source>
-            <translation>无法在这里播放。</translation>
-        </message>
-        <message>
-            <source>Showing the first 200 KB. Open the file to read the rest.</source>
-            <translation>显示前 200 KB。打开文件可阅读其余内容。</translation>
-        </message>
-        <message>
-            <source>Modified %1</source>
-            <translation>修改于 %1</translation>
         </message>
     </context>
     <context>
@@ -2589,6 +3235,117 @@
         </message>
     </context>
     <context>
+        <name>SecurityPage</name>
+        <message>
+            <source>Full control</source>
+            <translation>完全控制</translation>
+        </message>
+        <message>
+            <source>Modify</source>
+            <translation>修改</translation>
+        </message>
+        <message>
+            <source>Read &amp; execute</source>
+            <translation>读取和执行</translation>
+        </message>
+        <message>
+            <source>Read</source>
+            <translation>读取</translation>
+        </message>
+        <message>
+            <source>Write</source>
+            <translation>写入</translation>
+        </message>
+        <message>
+            <source>This drive doesn't keep Linux permissions, so everyone who can open the drive can open and change what is on it. Drives formatted as FAT32, exFAT or NTFS, and network folders, work this way.</source>
+            <translation>此驱动器不保留 Linux 权限，因此能打开该驱动器的任何人都可以打开和更改其中的内容。格式化为 FAT32、exFAT 或 NTFS 的驱动器以及网络文件夹都是这样。</translation>
+        </message>
+        <message>
+            <source>Permissions can only be shown for items stored on this computer.</source>
+            <translation>只能显示存储在此电脑上的项目的权限。</translation>
+        </message>
+        <message>
+            <source>Object name</source>
+            <translation>对象名称</translation>
+        </message>
+        <message>
+            <source>Owner</source>
+            <translation>所有者</translation>
+        </message>
+        <message>
+            <source>Change</source>
+            <translation>更改</translation>
+        </message>
+        <message>
+            <source>No one else has an account on this computer</source>
+            <translation>此电脑上没有其他人的帐户</translation>
+        </message>
+        <message>
+            <source>Group or user names</source>
+            <translation>组或用户名</translation>
+        </message>
+        <message>
+            <source>%1, owner</source>
+            <translation>%1，所有者</translation>
+        </message>
+        <message>
+            <source>%1, the item's group</source>
+            <translation>%1，该项目的组</translation>
+        </message>
+        <message>
+            <source>Add…</source>
+            <translation>添加…</translation>
+        </message>
+        <message>
+            <source>Everyone on this computer is already listed</source>
+            <translation>此电脑上的所有人都已列出</translation>
+        </message>
+        <message>
+            <source>Remove</source>
+            <translation>删除</translation>
+        </message>
+        <message>
+            <source>Permissions for %1</source>
+            <translation>%1 的权限</translation>
+        </message>
+        <message>
+            <source>everyone else</source>
+            <translation>其他所有人</translation>
+        </message>
+        <message>
+            <source>Allow</source>
+            <translation>允许</translation>
+        </message>
+        <message>
+            <source>Allow %1</source>
+            <translation>允许%1</translation>
+        </message>
+        <message>
+            <source>Administrators can always open and change it.</source>
+            <translation>管理员始终可以打开和更改它。</translation>
+        </message>
+        <message>
+            <source>Only %1, who owns it, can change the permissions of the people and groups added to it.</source>
+            <translation>只有拥有它的 %1 才能更改添加到其中的用户和组的权限。</translation>
+        </message>
+        <message>
+            <source>To change permissions, select Edit.</source>
+            <translation>若要更改权限，请选择“编辑”。</translation>
+        </message>
+        <message>
+            <source>Edit…</source>
+            <translation>编辑…</translation>
+        </message>
+        <message>
+            <source>Your changes are kept when you select OK, after an administrator's password.</source>
+            <translation>选择“确定”并输入管理员密码后，你的更改将被保留。</translation>
+        </message>
+        <message>
+            <source>Your changes are kept when you select OK.</source>
+            <translation>选择“确定”后，你的更改将被保留。</translation>
+        </message>
+    </context>
+    <context>
         <name>Sharer</name>
         <message>
             <source>That way of sharing is not available any more. Pick another from the Share menu.</source>
@@ -2652,6 +3409,80 @@
             <source>Sidebar width</source>
             <translation>侧栏宽度</translation>
         </message>
+        <message>
+            <source>Expanded</source>
+            <translation>已展开</translation>
+        </message>
+        <message>
+            <source>Collapsed</source>
+            <translation>已折叠</translation>
+        </message>
+    </context>
+    <context>
+        <name>SignaturesPage</name>
+        <message>
+            <source>Signature list</source>
+            <translation>签名列表</translation>
+        </message>
+        <message>
+            <source>Name of signer</source>
+            <translation>签名人姓名</translation>
+        </message>
+        <message>
+            <source>Digest algorithm</source>
+            <translation>摘要算法</translation>
+        </message>
+        <message>
+            <source>Timestamp</source>
+            <translation>时间戳</translation>
+        </message>
+        <message>
+            <source>Not available</source>
+            <translation>不可用</translation>
+        </message>
+        <message>
+            <source>This digital signature is OK.</source>
+            <translation>此数字签名正常。</translation>
+        </message>
+        <message>
+            <source>This digital signature is not valid. The file may have been changed since it was signed, or the signer isn't one Wild OS trusts.</source>
+            <translation>此数字签名无效。文件可能在签名后被更改，或者签名人不是 Wild OS 信任的签名人。</translation>
+        </message>
+        <message>
+            <source>Signed by</source>
+            <translation>签名者</translation>
+        </message>
+        <message>
+            <source>Issued by</source>
+            <translation>颁发者</translation>
+        </message>
+        <message>
+            <source>Signing time</source>
+            <translation>签名时间</translation>
+        </message>
+        <message>
+            <source>Checked against the certificate authorities Wild OS trusts, without going online, so a certificate withdrawn since is not caught.</source>
+            <translation>已根据 Wild OS 信任的证书颁发机构进行检查，未联网，因此无法发现此后被吊销的证书。</translation>
+        </message>
+    </context>
+    <context>
+        <name>Stars</name>
+        <message>
+            <source>Rating</source>
+            <translation>分级</translation>
+        </message>
+        <message>
+            <source>Multiple values</source>
+            <translation>多个值</translation>
+        </message>
+        <message>
+            <source>%1 of 5 stars</source>
+            <translation>%1 星 (满分 5 星)</translation>
+        </message>
+        <message>
+            <source>Unrated</source>
+            <translation>未分级</translation>
+        </message>
     </context>
     <context>
         <name>StatusBar</name>
@@ -2686,6 +3517,99 @@
             <translation>
                 <numerusform>已选择 %Ln 个项目</numerusform>
             </translation>
+        </message>
+        <message>
+            <source>Showing the first %L1 results. Add words or filters to narrow the search.</source>
+            <translation>显示前 %L1 个结果。添加字词或筛选器以缩小搜索范围。</translation>
+        </message>
+    </context>
+    <context>
+        <name>TagsField</name>
+        <message>
+            <source>Add a tag</source>
+            <translation>添加标记</translation>
+        </message>
+        <message>
+            <source>Remove %1</source>
+            <translation>删除 %1</translation>
+        </message>
+        <message>
+            <source>Tags</source>
+            <translation>标记</translation>
+        </message>
+        <message>
+            <source>Suggested tags</source>
+            <translation>建议的标记</translation>
+        </message>
+    </context>
+    <context>
+        <name>UserDetails</name>
+        <message>
+            <source>(Multiple values)</source>
+            <translation>(多个值)</translation>
+        </message>
+        <message>
+            <source>Title</source>
+            <translation>标题</translation>
+        </message>
+        <message>
+            <source>Add a title</source>
+            <translation>添加标题</translation>
+        </message>
+        <message>
+            <source>Rating</source>
+            <translation>分级</translation>
+        </message>
+        <message>
+            <source>Tags</source>
+            <translation>标记</translation>
+        </message>
+        <message>
+            <source>Add a tag</source>
+            <translation>添加标记</translation>
+        </message>
+        <message>
+            <source>Comments</source>
+            <translation>备注</translation>
+        </message>
+        <message>
+            <source>Add comments</source>
+            <translation>添加备注</translation>
+        </message>
+        <message>
+            <source>Authors</source>
+            <translation>作者</translation>
+        </message>
+        <message>
+            <source>Add an author</source>
+            <translation>添加作者</translation>
+        </message>
+    </context>
+    <context>
+        <name>UserMeta</name>
+        <message>
+            <source>Tags, ratings and comments can only be kept on items stored on this computer.</source>
+            <translation>只能在存储于此电脑上的项目中保存标记、分级和备注。</translation>
+        </message>
+        <message>
+            <source>This drive can't keep tags, ratings or comments. Drives formatted as FAT32 or exFAT, and network folders, have nowhere to store them.</source>
+            <translation>此驱动器无法保存标记、分级或备注。格式化为 FAT32 或 exFAT 的驱动器以及网络文件夹没有地方存储它们。</translation>
+        </message>
+        <message>
+            <source>You can't change this item, so its tags and rating can't be changed either.</source>
+            <translation>你无法更改此项目，因此也无法更改其标记和分级。</translation>
+        </message>
+        <message>
+            <source>You can't change some of these items, so their tags and ratings can't be changed either.</source>
+            <translation>你无法更改其中某些项目，因此也无法更改它们的标记和分级。</translation>
+        </message>
+        <message>
+            <source>That is too long to keep with the file. Try something shorter.</source>
+            <translation>内容太长，无法随文件保存。请尝试短一些的内容。</translation>
+        </message>
+        <message>
+            <source>The details couldn't be saved.</source>
+            <translation>无法保存详细信息。</translation>
         </message>
     </context>
     <context>

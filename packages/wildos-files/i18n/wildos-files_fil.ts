@@ -37,6 +37,135 @@
         </message>
     </context>
     <context>
+        <name>CloudBadge</name>
+        <message>
+            <source>Available when online</source>
+            <translation>Available kapag online</translation>
+        </message>
+        <message>
+            <source>Available on this device</source>
+            <translation>Available sa device na ito</translation>
+        </message>
+        <message>
+            <source>Always available on this device</source>
+            <translation>Palaging available sa device na ito</translation>
+        </message>
+        <message>
+            <source>Sync pending</source>
+            <translation>Nakabinbin ang pag-sync</translation>
+        </message>
+    </context>
+    <context>
+        <name>CloudDriveDialog</name>
+        <message>
+            <source>Add a cloud drive</source>
+            <translation>Magdagdag ng cloud drive</translation>
+        </message>
+        <message>
+            <source>Your files show in a folder in Home and stay online until you open them.</source>
+            <translation>Lumalabas ang iyong mga file sa isang folder sa Home at nananatiling online hanggang buksan mo ang mga ito.</translation>
+        </message>
+        <message>
+            <source>Sign in and allow access in your browser, then come back here.</source>
+            <translation>Mag-sign in at payagan ang access sa iyong browser, pagkatapos ay bumalik dito.</translation>
+        </message>
+        <message>
+            <source>Connecting your drive…</source>
+            <translation>Ikinokonekta ang iyong drive…</translation>
+        </message>
+        <message>
+            <source>A Microsoft account, personal or from work or school</source>
+            <translation>Isang Microsoft account, personal o mula sa trabaho o paaralan</translation>
+        </message>
+        <message>
+            <source>A Google account</source>
+            <translation>Isang Google account</translation>
+        </message>
+        <message>
+            <source>A Dropbox account</source>
+            <translation>Isang Dropbox account</translation>
+        </message>
+        <message>
+            <source>Waiting for you to sign in…</source>
+            <translation>Hinihintay kang mag-sign in…</translation>
+        </message>
+        <message>
+            <source>Opening %1…</source>
+            <translation>Binubuksan ang %1…</translation>
+        </message>
+        <message>
+            <source>If your browser didn't open, open this page in it: %1</source>
+            <translation>Kung hindi nabuksan ang iyong browser, buksan dito ang page na ito: %1</translation>
+        </message>
+        <message>
+            <source>Cloud drives need rclone, which is not installed on this PC.</source>
+            <translation>Kailangan ng mga cloud drive ang rclone, na hindi naka-install sa PC na ito.</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Kanselahin</translation>
+        </message>
+        <message>
+            <source>Sign in</source>
+            <translation>Mag-sign in</translation>
+        </message>
+        <message>
+            <source>Open sign-in page</source>
+            <translation>Buksan ang sign-in page</translation>
+        </message>
+    </context>
+    <context>
+        <name>CloudDrives</name>
+        <message>
+            <source>Cloud drives can't be used on this PC right now. Restart it and try again.</source>
+            <translation>Hindi magagamit ang mga cloud drive sa PC na ito sa ngayon. I-restart ito at subukang muli.</translation>
+        </message>
+        <message>
+            <source>Cloud drives need rclone, which is not installed on this PC.</source>
+            <translation>Kailangan ng mga cloud drive ang rclone, na hindi naka-install sa PC na ito.</translation>
+        </message>
+        <message>
+            <source>You weren't signed in. Try again, and finish signing in in your browser.</source>
+            <translation>Hindi ka naka-sign in. Subukang muli, at tapusin ang pag-sign in sa iyong browser.</translation>
+        </message>
+        <message>
+            <source>You're signed in, but the drive couldn't connect. Check that you're online, then open it from the sidebar.</source>
+            <translation>Naka-sign in ka, pero hindi makakonekta ang drive. Tingnan kung online ka, pagkatapos ay buksan ito mula sa sidebar.</translation>
+        </message>
+        <message>
+            <source>There's no free folder for this drive in your Home folder.</source>
+            <translation>Walang bakanteng folder para sa drive na ito sa iyong Home folder.</translation>
+        </message>
+        <message>
+            <source>The cloud drive couldn't be added. Try again in a moment.</source>
+            <translation>Hindi maidagdag ang cloud drive. Subukang muli maya-maya.</translation>
+        </message>
+        <message>
+            <source>%1 can't connect because its folder in Home isn't empty. Move what is in it somewhere else, then try again.</source>
+            <translation>Hindi makakonekta ang %1 dahil may laman ang folder nito sa Home. Ilipat sa ibang lugar ang laman nito, pagkatapos ay subukang muli.</translation>
+        </message>
+        <message>
+            <source>%1 couldn't connect. Check that you're online and try again.</source>
+            <translation>Hindi makakonekta ang %1. Tingnan kung online ka at subukang muli.</translation>
+        </message>
+        <message>
+            <source>%1 is still in use. Close any files or apps using it, then try again.</source>
+            <translation>Ginagamit pa ang %1. Isara ang anumang file o app na gumagamit nito, pagkatapos ay subukang muli.</translation>
+        </message>
+        <message>
+            <source>Some files in %1 haven't finished uploading. Connect it and wait for them, then remove it.</source>
+            <translation>May ilang file sa %1 na hindi pa tapos mag-upload. Ikonekta ito at hintayin ang mga ito, pagkatapos ay alisin ito.</translation>
+        </message>
+        <message>
+            <source>%1 couldn't be removed. Try again in a moment.</source>
+            <translation>Hindi maalis ang %1. Subukang muli maya-maya.</translation>
+        </message>
+        <message>
+            <source>Some files are still uploading, so they stay on this PC until they're done.</source>
+            <translation>Nag-a-upload pa ang ilang file, kaya mananatili ang mga ito sa PC na ito hanggang matapos.</translation>
+        </message>
+    </context>
+    <context>
         <name>CommandBar</name>
         <message>
             <source>New</source>
@@ -102,6 +231,18 @@
             <source>Rewind</source>
             <translation>Balikan</translation>
         </message>
+        <message>
+            <source>Collection</source>
+            <translation>Koleksyon</translation>
+        </message>
+        <message>
+            <source>Search options</source>
+            <translation>Mga opsyon sa paghahanap</translation>
+        </message>
+        <message>
+            <source>Close search</source>
+            <translation>Isara ang paghahanap</translation>
+        </message>
     </context>
     <context>
         <name>ComputerView</name>
@@ -140,6 +281,89 @@
         <message>
             <source>Eject %1</source>
             <translation>I-eject ang %1</translation>
+        </message>
+    </context>
+    <context>
+        <name>CustomizePage</name>
+        <message>
+            <source>General items</source>
+            <translation>Mga pangkalahatang item</translation>
+        </message>
+        <message>
+            <source>Documents</source>
+            <translation>Mga Dokumento</translation>
+        </message>
+        <message>
+            <source>Pictures</source>
+            <translation>Mga Larawan</translation>
+        </message>
+        <message>
+            <source>Music</source>
+            <translation>Musika</translation>
+        </message>
+        <message>
+            <source>Videos</source>
+            <translation>Mga Video</translation>
+        </message>
+        <message>
+            <source>What kind of folder do you want?</source>
+            <translation>Anong uri ng folder ang gusto mo?</translation>
+        </message>
+        <message>
+            <source>Optimise this folder for</source>
+            <translation>I-optimize ang folder na ito para sa</translation>
+        </message>
+        <message>
+            <source>Also apply this template to all subfolders</source>
+            <translation>Ilapat din ang template na ito sa lahat ng subfolder</translation>
+        </message>
+        <message>
+            <source>Opens with the view chosen for photo and video folders, large icons unless another was applied to all of them.</source>
+            <translation>Bumubukas sa view na pinili para sa mga folder ng larawan at video, malalaking icon maliban kung may ibang inilapat sa lahat ng mga ito.</translation>
+        </message>
+        <message>
+            <source>Opens with the view chosen for everyday folders, medium icons unless another was applied to all of them.</source>
+            <translation>Bumubukas sa view na pinili para sa mga pang-araw-araw na folder, katamtamang icon maliban kung may ibang inilapat sa lahat ng mga ito.</translation>
+        </message>
+        <message>
+            <source>Folder pictures</source>
+            <translation>Mga larawan ng folder</translation>
+        </message>
+        <message>
+            <source>Choose a picture to show on this folder's icon in large icon views.</source>
+            <translation>Pumili ng larawang ipapakita sa icon ng folder na ito sa mga view na malalaking icon.</translation>
+        </message>
+        <message>
+            <source>Choose file…</source>
+            <translation>Pumili ng file…</translation>
+        </message>
+        <message>
+            <source>Restore default</source>
+            <translation>Ibalik ang default</translation>
+        </message>
+        <message>
+            <source>Folder icons</source>
+            <translation>Mga icon ng folder</translation>
+        </message>
+        <message>
+            <source>Change the icon the folder shows in every view. Other apps that follow KDE's folder settings show it too.</source>
+            <translation>Palitan ang icon na ipinapakita ng folder sa bawat view. Ipinapakita rin ito ng ibang app na sumusunod sa mga setting ng folder ng KDE.</translation>
+        </message>
+        <message>
+            <source>Change icon…</source>
+            <translation>Palitan ang icon…</translation>
+        </message>
+        <message>
+            <source>Restore defaults</source>
+            <translation>Ibalik ang mga default</translation>
+        </message>
+        <message>
+            <source>Icons</source>
+            <translation>Mga icon</translation>
+        </message>
+        <message>
+            <source>Browse…</source>
+            <translation>Mag-browse…</translation>
         </message>
     </context>
     <context>
@@ -341,6 +565,14 @@
             <source>%1 could not be disconnected. Try again in a moment.</source>
             <translation>Hindi madiskonekta ang %1. Subukang muli maya-maya.</translation>
         </message>
+        <message>
+            <source>Cloud</source>
+            <translation>Cloud</translation>
+        </message>
+        <message>
+            <source>Portable device</source>
+            <translation>Portable device</translation>
+        </message>
     </context>
     <context>
         <name>EmptyState</name>
@@ -375,6 +607,10 @@
         <message>
             <source>Continue</source>
             <translation>Magpatuloy</translation>
+        </message>
+        <message>
+            <source>No pictures or videos here yet. Add folders with Collection &gt; Manage collection.</source>
+            <translation>Wala pang larawan o video dito. Magdagdag ng mga folder gamit ang Koleksyon &gt; Pamahalaan ang koleksyon.</translation>
         </message>
     </context>
     <context>
@@ -841,6 +1077,10 @@
                 <numerusform>Hindi nakarating doon ang %n link sa folder, dahil hindi kayang maglaman ng link ng lugar na iyon. Nasa dati pa rin silang lugar.</numerusform>
             </translation>
         </message>
+        <message>
+            <source>You cannot save in this folder, so the compressed file has nowhere to go. Copy the items somewhere of yours first.</source>
+            <translation>Hindi ka makakapag-save sa folder na ito, kaya walang mapupuntahan ang compressed file. Kopyahin muna ang mga item sa isang lugar na sa iyo.</translation>
+        </message>
     </context>
     <context>
         <name>FilesView</name>
@@ -1073,14 +1313,6 @@
             <translation>I-extract dito</translation>
         </message>
         <message>
-            <source>Compress to ZIP file</source>
-            <translation>I-compress sa ZIP file</translation>
-        </message>
-        <message>
-            <source>Compress…</source>
-            <translation>I-compress…</translation>
-        </message>
-        <message>
             <source>Remove personal details</source>
             <translation>Alisin ang mga personal na detalye</translation>
         </message>
@@ -1281,10 +1513,6 @@
             <translation>I-clear ang history ng Files?</translation>
         </message>
         <message>
-            <source>Home will forget the files you opened recently and the folders you open most. Start's recommended files are cleared too. Your files and favourites stay as they are.</source>
-            <translation>Kakalimutan ng Home ang mga file na binuksan mo kamakailan at ang mga folder na pinakamadalas mong buksan. Mabubura rin ang mga inirerekomendang file ng Start. Mananatili ang mga file at paborito mo.</translation>
-        </message>
-        <message>
             <source>Clear</source>
             <translation>I-clear</translation>
         </message>
@@ -1295,6 +1523,269 @@
         <message>
             <source>Move down</source>
             <translation>Ilipat pababa</translation>
+        </message>
+        <message>
+            <source>Compact view</source>
+            <translation>Compact view</translation>
+        </message>
+        <message>
+            <source>Navigation pane</source>
+            <translation>Navigation pane</translation>
+        </message>
+        <message>
+            <source>Preview pane</source>
+            <translation>Preview pane</translation>
+        </message>
+        <message>
+            <source>Status bar</source>
+            <translation>Status bar</translation>
+        </message>
+        <message>
+            <source>Expand to open folder</source>
+            <translation>I-expand sa nakabukas na folder</translation>
+        </message>
+        <message>
+            <source>Show all folders</source>
+            <translation>Ipakita ang lahat ng folder</translation>
+        </message>
+        <message>
+            <source>Rating</source>
+            <translation>Rating</translation>
+        </message>
+        <message>
+            <source>Tags</source>
+            <translation>Mga Tag</translation>
+        </message>
+        <message>
+            <source>Add a cloud drive…</source>
+            <translation>Magdagdag ng cloud drive…</translation>
+        </message>
+        <message>
+            <source>Calendar</source>
+            <translation>Kalendaryo</translation>
+        </message>
+        <message>
+            <source>Contact</source>
+            <translation>Contact</translation>
+        </message>
+        <message>
+            <source>Document</source>
+            <translation>Dokumento</translation>
+        </message>
+        <message>
+            <source>Email</source>
+            <translation>Email</translation>
+        </message>
+        <message>
+            <source>Link</source>
+            <translation>Link</translation>
+        </message>
+        <message>
+            <source>Music</source>
+            <translation>Musika</translation>
+        </message>
+        <message>
+            <source>Picture</source>
+            <translation>Larawan</translation>
+        </message>
+        <message>
+            <source>Playlist</source>
+            <translation>Playlist</translation>
+        </message>
+        <message>
+            <source>Program</source>
+            <translation>Program</translation>
+        </message>
+        <message>
+            <source>Video</source>
+            <translation>Video</translation>
+        </message>
+        <message>
+            <source>Today</source>
+            <translation>Ngayong araw</translation>
+        </message>
+        <message>
+            <source>Yesterday</source>
+            <translation>Kahapon</translation>
+        </message>
+        <message>
+            <source>This week</source>
+            <translation>Ngayong linggo</translation>
+        </message>
+        <message>
+            <source>Last week</source>
+            <translation>Noong nakaraang linggo</translation>
+        </message>
+        <message>
+            <source>This month</source>
+            <translation>Ngayong buwan</translation>
+        </message>
+        <message>
+            <source>Last month</source>
+            <translation>Noong nakaraang buwan</translation>
+        </message>
+        <message>
+            <source>This year</source>
+            <translation>Ngayong taon</translation>
+        </message>
+        <message>
+            <source>Last year</source>
+            <translation>Noong nakaraang taon</translation>
+        </message>
+        <message>
+            <source>Empty (0 KB)</source>
+            <translation>Walang laman (0 KB)</translation>
+        </message>
+        <message>
+            <source>Tiny (0 to 16 KB)</source>
+            <translation>Napakaliit (0 hanggang 16 KB)</translation>
+        </message>
+        <message>
+            <source>Small (16 KB to 1 MB)</source>
+            <translation>Maliit (16 KB hanggang 1 MB)</translation>
+        </message>
+        <message>
+            <source>Medium (1 to 128 MB)</source>
+            <translation>Katamtaman (1 hanggang 128 MB)</translation>
+        </message>
+        <message>
+            <source>Large (128 MB to 1 GB)</source>
+            <translation>Malaki (128 MB hanggang 1 GB)</translation>
+        </message>
+        <message>
+            <source>Huge (1 to 4 GB)</source>
+            <translation>Napakalaki (1 hanggang 4 GB)</translation>
+        </message>
+        <message>
+            <source>Gigantic (over 4 GB)</source>
+            <translation>Dambuhala (higit sa 4 GB)</translation>
+        </message>
+        <message>
+            <source>Folder path</source>
+            <translation>Path ng folder</translation>
+        </message>
+        <message>
+            <source>Clear search history</source>
+            <translation>I-clear ang history ng paghahanap</translation>
+        </message>
+        <message>
+            <source>Kind</source>
+            <translation>Klase</translation>
+        </message>
+        <message>
+            <source>Other properties</source>
+            <translation>Iba pang katangian</translation>
+        </message>
+        <message>
+            <source>Recent searches</source>
+            <translation>Mga kamakailang paghahanap</translation>
+        </message>
+        <message>
+            <source>Advanced options</source>
+            <translation>Mga advanced na opsyon</translation>
+        </message>
+        <message>
+            <source>File contents</source>
+            <translation>Mga nilalaman ng file</translation>
+        </message>
+        <message>
+            <source>Change indexed locations</source>
+            <translation>Baguhin ang mga naka-index na lokasyon</translation>
+        </message>
+        <message>
+            <source>Connect</source>
+            <translation>Kumonekta</translation>
+        </message>
+        <message>
+            <source>Remove</source>
+            <translation>Alisin</translation>
+        </message>
+        <message>
+            <source>Move tab to new window</source>
+            <translation>Ilipat ang tab sa bagong window</translation>
+        </message>
+        <message>
+            <source>Always keep on this device</source>
+            <translation>Palaging panatilihin sa device na ito</translation>
+        </message>
+        <message>
+            <source>Free up space</source>
+            <translation>Magbakante ng espasyo</translation>
+        </message>
+        <message>
+            <source>ZIP File</source>
+            <translation>ZIP File</translation>
+        </message>
+        <message>
+            <source>7z File</source>
+            <translation>7z File</translation>
+        </message>
+        <message>
+            <source>TAR File</source>
+            <translation>TAR File</translation>
+        </message>
+        <message>
+            <source>Additional options</source>
+            <translation>Mga karagdagang opsyon</translation>
+        </message>
+        <message>
+            <source>Compress to</source>
+            <translation>I-compress sa</translation>
+        </message>
+        <message>
+            <source>Manage collection</source>
+            <translation>Pamahalaan ang koleksyon</translation>
+        </message>
+        <message>
+            <source>Collapse</source>
+            <translation>I-collapse</translation>
+        </message>
+        <message>
+            <source>Expand</source>
+            <translation>I-expand</translation>
+        </message>
+        <message>
+            <source>All collections</source>
+            <translation>Lahat ng koleksyon</translation>
+        </message>
+        <message>
+            <source>Pane width</source>
+            <translation>Lapad ng pane</translation>
+        </message>
+        <message>
+            <source>Home will forget the files you opened recently and the folders you open most. Start's recommended files and recent searches are cleared too. Your files and favourites stay as they are.</source>
+            <translation>Kakalimutan ng Home ang mga file na binuksan mo kamakailan at ang mga folder na madalas mong buksan. Kina-clear din ang mga inirerekomendang file sa Start at ang mga kamakailang paghahanap. Mananatili ang iyong mga file at paborito.</translation>
+        </message>
+        <message>
+            <source>Remove this cloud drive?</source>
+            <translation>Alisin ang cloud drive na ito?</translation>
+        </message>
+        <message>
+            <source>Files will sign out of it and forget the copies kept on this PC. Everything stays in the cloud, and you can add the drive again at any time.</source>
+            <translation>Magsa-sign out dito ang Mga File at kakalimutan ang mga kopyang nakatago sa PC na ito. Mananatili sa cloud ang lahat, at maaari mong idagdag muli ang drive anumang oras.</translation>
+        </message>
+    </context>
+    <context>
+        <name>FolderLook</name>
+        <message>
+            <source>Pictures (%1)</source>
+            <translation>Mga Larawan (%1)</translation>
+        </message>
+        <message>
+            <source>Choose a picture for this folder</source>
+            <translation>Pumili ng larawan para sa folder na ito</translation>
+        </message>
+        <message>
+            <source>That file isn't a picture Files can show.</source>
+            <translation>Ang file na iyan ay hindi larawang maipapakita ng Mga File.</translation>
+        </message>
+        <message>
+            <source>Choose an icon for this folder</source>
+            <translation>Pumili ng icon para sa folder na ito</translation>
+        </message>
+        <message>
+            <source>The picture couldn't be copied into the folder.</source>
+            <translation>Hindi makopya ang larawan sa folder.</translation>
         </message>
     </context>
     <context>
@@ -1547,6 +2038,72 @@
             <source>Recent</source>
             <translation>Kamakailan</translation>
         </message>
+        <message>
+            <source>Tags</source>
+            <translation>Mga Tag</translation>
+        </message>
+        <message>
+            <source>Rating</source>
+            <translation>Rating</translation>
+        </message>
+        <message>
+            <source>Gallery</source>
+            <translation>Gallery</translation>
+        </message>
+        <message>
+            <source>Date taken</source>
+            <translation>Petsa ng pagkuha</translation>
+        </message>
+        <message>
+            <source>Cloud drive</source>
+            <translation>Cloud drive</translation>
+        </message>
+        <message>
+            <source>Portable device</source>
+            <translation>Portable device</translation>
+        </message>
+        <message>
+            <source>Files stay online until you open them</source>
+            <translation>Nananatiling online ang mga file hanggang buksan mo ang mga ito</translation>
+        </message>
+        <message>
+            <source>Disconnected, open it to connect</source>
+            <translation>Nakadiskonekta, buksan ito para kumonekta</translation>
+        </message>
+        <message>
+            <source>Connected by USB</source>
+            <translation>Nakakonekta sa pamamagitan ng USB</translation>
+        </message>
+        <message>
+            <source>Unrated</source>
+            <translation>Walang rating</translation>
+        </message>
+        <message>
+            <source>1 star</source>
+            <translation>1 star</translation>
+        </message>
+        <message numerus="yes">
+            <source>%Ln stars</source>
+            <translation>
+                <numerusform>%Ln star</numerusform>
+                <numerusform>%Ln star</numerusform>
+            </translation>
+        </message>
+        <message>
+            <source>Unspecified</source>
+            <translation>Hindi tinukoy</translation>
+        </message>
+        <message>
+            <source>Date unknown</source>
+            <translation>Hindi alam ang petsa</translation>
+        </message>
+    </context>
+    <context>
+        <name>FolderTree</name>
+        <message>
+            <source>Desktop</source>
+            <translation>Desktop</translation>
+        </message>
     </context>
     <context>
         <name>Format</name>
@@ -1788,6 +2345,59 @@
         </message>
     </context>
     <context>
+        <name>Gallery</name>
+        <message>
+            <source>Pictures</source>
+            <translation>Mga Larawan</translation>
+        </message>
+        <message>
+            <source>Add folder to Gallery</source>
+            <translation>Idagdag ang folder sa Gallery</translation>
+        </message>
+    </context>
+    <context>
+        <name>GalleryCollectionDialog</name>
+        <message>
+            <source>Gallery locations</source>
+            <translation>Mga lokasyon ng Gallery</translation>
+        </message>
+        <message>
+            <source>Gallery shows the pictures and videos in these folders and every folder inside them.</source>
+            <translation>Ipinapakita ng Gallery ang mga larawan at video sa mga folder na ito at sa bawat folder sa loob ng mga ito.</translation>
+        </message>
+        <message>
+            <source>No folders yet.</source>
+            <translation>Wala pang folder.</translation>
+        </message>
+        <message>
+            <source>Remove</source>
+            <translation>Alisin</translation>
+        </message>
+        <message>
+            <source>Remove %1</source>
+            <translation>Alisin ang %1</translation>
+        </message>
+        <message>
+            <source>Add folder</source>
+            <translation>Magdagdag ng folder</translation>
+        </message>
+        <message>
+            <source>Done</source>
+            <translation>Tapos na</translation>
+        </message>
+    </context>
+    <context>
+        <name>GalleryView</name>
+        <message>
+            <source>%1, %2</source>
+            <translation>%1, %2</translation>
+        </message>
+        <message>
+            <source>Timeline</source>
+            <translation>Timeline</translation>
+        </message>
+    </context>
+    <context>
         <name>GroupHeader</name>
         <message>
             <source>%1, %2</source>
@@ -2020,6 +2630,17 @@
         </message>
     </context>
     <context>
+        <name>Permissions</name>
+        <message>
+            <source>Everyone else</source>
+            <translation>Lahat ng iba pa</translation>
+        </message>
+        <message>
+            <source>The permissions couldn't be changed. You may need an administrator's permission.</source>
+            <translation>Hindi mabago ang mga pahintulot. Maaaring kailangan mo ng pahintulot ng administrator.</translation>
+        </message>
+    </context>
+    <context>
         <name>PlacesModel</name>
         <message>
             <source>Home</source>
@@ -2060,6 +2681,56 @@
         <message>
             <source>Phone</source>
             <translation>Telepono</translation>
+        </message>
+        <message>
+            <source>Gallery</source>
+            <translation>Gallery</translation>
+        </message>
+    </context>
+    <context>
+        <name>PreviewArea</name>
+        <message>
+            <source>Loading preview…</source>
+            <translation>Nilo-load ang preview…</translation>
+        </message>
+        <message>
+            <source>Pause</source>
+            <translation>I-pause</translation>
+        </message>
+        <message>
+            <source>Play</source>
+            <translation>I-play</translation>
+        </message>
+        <message>
+            <source>Position</source>
+            <translation>Posisyon</translation>
+        </message>
+        <message>
+            <source>This cannot be played here.</source>
+            <translation>Hindi ito mape-play dito.</translation>
+        </message>
+        <message>
+            <source>Showing the first 200 KB. Open the file to read the rest.</source>
+            <translation>Ipinapakita ang unang 200 KB. Buksan ang file para basahin ang iba pa.</translation>
+        </message>
+        <message>
+            <source>No preview available.</source>
+            <translation>Walang available na preview.</translation>
+        </message>
+        <message>
+            <source>Modified %1</source>
+            <translation>Binago %1</translation>
+        </message>
+    </context>
+    <context>
+        <name>PreviewPane</name>
+        <message>
+            <source>Select a single file to preview.</source>
+            <translation>Pumili ng iisang file para i-preview.</translation>
+        </message>
+        <message>
+            <source>Select a file to preview.</source>
+            <translation>Pumili ng file para i-preview.</translation>
         </message>
     </context>
     <context>
@@ -2207,18 +2878,6 @@
             <translation>Baguhin kung sino ang puwede</translation>
         </message>
         <message>
-            <source>On this computer</source>
-            <translation>Sa computer na ito</translation>
-        </message>
-        <message>
-            <source>Other people who use this computer can open it</source>
-            <translation>Mabubuksan ito ng ibang gumagamit ng computer na ito</translation>
-        </message>
-        <message>
-            <source>Only %1, who owns it, can change this.</source>
-            <translation>Si %1 lang, na nagmamay-ari nito, ang makakapagbago nito.</translation>
-        </message>
-        <message>
             <source>On your network</source>
             <translation>Sa network mo</translation>
         </message>
@@ -2274,6 +2933,18 @@
             <source>OK</source>
             <translation>OK</translation>
         </message>
+        <message>
+            <source>Digital Signatures</source>
+            <translation>Mga Digital Signature</translation>
+        </message>
+        <message>
+            <source>Security</source>
+            <translation>Seguridad</translation>
+        </message>
+        <message>
+            <source>Customise</source>
+            <translation>I-customize</translation>
+        </message>
     </context>
     <context>
         <name>QuickAccess</name>
@@ -2303,30 +2974,6 @@
         <message>
             <source>Open with…</source>
             <translation>Buksan gamit ang…</translation>
-        </message>
-        <message>
-            <source>Pause</source>
-            <translation>I-pause</translation>
-        </message>
-        <message>
-            <source>Play</source>
-            <translation>I-play</translation>
-        </message>
-        <message>
-            <source>Position</source>
-            <translation>Posisyon</translation>
-        </message>
-        <message>
-            <source>This cannot be played here.</source>
-            <translation>Hindi ito mapapatugtog dito.</translation>
-        </message>
-        <message>
-            <source>Showing the first 200 KB. Open the file to read the rest.</source>
-            <translation>Ipinapakita ang unang 200 KB. Buksan ang file para mabasa ang iba.</translation>
-        </message>
-        <message>
-            <source>Modified %1</source>
-            <translation>Binago %1</translation>
         </message>
     </context>
     <context>
@@ -2600,6 +3247,117 @@
         </message>
     </context>
     <context>
+        <name>SecurityPage</name>
+        <message>
+            <source>Full control</source>
+            <translation>Ganap na kontrol</translation>
+        </message>
+        <message>
+            <source>Modify</source>
+            <translation>Baguhin</translation>
+        </message>
+        <message>
+            <source>Read &amp; execute</source>
+            <translation>Basahin at isagawa</translation>
+        </message>
+        <message>
+            <source>Read</source>
+            <translation>Basahin</translation>
+        </message>
+        <message>
+            <source>Write</source>
+            <translation>Isulat</translation>
+        </message>
+        <message>
+            <source>This drive doesn't keep Linux permissions, so everyone who can open the drive can open and change what is on it. Drives formatted as FAT32, exFAT or NTFS, and network folders, work this way.</source>
+            <translation>Hindi nagtatago ng mga Linux permission ang drive na ito, kaya kahit sinong makakapagbukas ng drive ay makakapagbukas at makakapagbago ng laman nito. Ganito gumagana ang mga drive na naka-format bilang FAT32, exFAT o NTFS, at ang mga network folder.</translation>
+        </message>
+        <message>
+            <source>Permissions can only be shown for items stored on this computer.</source>
+            <translation>Maipapakita lang ang mga pahintulot para sa mga item na nakaimbak sa computer na ito.</translation>
+        </message>
+        <message>
+            <source>Object name</source>
+            <translation>Pangalan ng object</translation>
+        </message>
+        <message>
+            <source>Owner</source>
+            <translation>May-ari</translation>
+        </message>
+        <message>
+            <source>Change</source>
+            <translation>Baguhin</translation>
+        </message>
+        <message>
+            <source>No one else has an account on this computer</source>
+            <translation>Walang ibang may account sa computer na ito</translation>
+        </message>
+        <message>
+            <source>Group or user names</source>
+            <translation>Mga pangalan ng grupo o user</translation>
+        </message>
+        <message>
+            <source>%1, owner</source>
+            <translation>%1, may-ari</translation>
+        </message>
+        <message>
+            <source>%1, the item's group</source>
+            <translation>%1, ang grupo ng item</translation>
+        </message>
+        <message>
+            <source>Add…</source>
+            <translation>Magdagdag…</translation>
+        </message>
+        <message>
+            <source>Everyone on this computer is already listed</source>
+            <translation>Nakalista na ang lahat sa computer na ito</translation>
+        </message>
+        <message>
+            <source>Remove</source>
+            <translation>Alisin</translation>
+        </message>
+        <message>
+            <source>Permissions for %1</source>
+            <translation>Mga pahintulot para sa %1</translation>
+        </message>
+        <message>
+            <source>everyone else</source>
+            <translation>lahat ng iba pa</translation>
+        </message>
+        <message>
+            <source>Allow</source>
+            <translation>Payagan</translation>
+        </message>
+        <message>
+            <source>Allow %1</source>
+            <translation>Payagan ang %1</translation>
+        </message>
+        <message>
+            <source>Administrators can always open and change it.</source>
+            <translation>Laging nabubuksan at nababago ito ng mga administrator.</translation>
+        </message>
+        <message>
+            <source>Only %1, who owns it, can change the permissions of the people and groups added to it.</source>
+            <translation>Si %1 lang, na may-ari nito, ang makakapagbago ng mga pahintulot ng mga tao at grupong idinagdag dito.</translation>
+        </message>
+        <message>
+            <source>To change permissions, select Edit.</source>
+            <translation>Para baguhin ang mga pahintulot, piliin ang I-edit.</translation>
+        </message>
+        <message>
+            <source>Edit…</source>
+            <translation>I-edit…</translation>
+        </message>
+        <message>
+            <source>Your changes are kept when you select OK, after an administrator's password.</source>
+            <translation>Mase-save ang iyong mga pagbabago kapag pinili mo ang OK, pagkatapos ng password ng isang administrator.</translation>
+        </message>
+        <message>
+            <source>Your changes are kept when you select OK.</source>
+            <translation>Mase-save ang iyong mga pagbabago kapag pinili mo ang OK.</translation>
+        </message>
+    </context>
+    <context>
         <name>Sharer</name>
         <message>
             <source>That way of sharing is not available any more. Pick another from the Share menu.</source>
@@ -2663,6 +3421,80 @@
             <source>Sidebar width</source>
             <translation>Lapad ng sidebar</translation>
         </message>
+        <message>
+            <source>Expanded</source>
+            <translation>Naka-expand</translation>
+        </message>
+        <message>
+            <source>Collapsed</source>
+            <translation>Naka-collapse</translation>
+        </message>
+    </context>
+    <context>
+        <name>SignaturesPage</name>
+        <message>
+            <source>Signature list</source>
+            <translation>Listahan ng signature</translation>
+        </message>
+        <message>
+            <source>Name of signer</source>
+            <translation>Pangalan ng signer</translation>
+        </message>
+        <message>
+            <source>Digest algorithm</source>
+            <translation>Digest algorithm</translation>
+        </message>
+        <message>
+            <source>Timestamp</source>
+            <translation>Timestamp</translation>
+        </message>
+        <message>
+            <source>Not available</source>
+            <translation>Hindi available</translation>
+        </message>
+        <message>
+            <source>This digital signature is OK.</source>
+            <translation>OK ang digital signature na ito.</translation>
+        </message>
+        <message>
+            <source>This digital signature is not valid. The file may have been changed since it was signed, or the signer isn't one Wild OS trusts.</source>
+            <translation>Hindi valid ang digital signature na ito. Maaaring binago ang file mula nang i-sign ito, o hindi pinagkakatiwalaan ng Wild OS ang signer.</translation>
+        </message>
+        <message>
+            <source>Signed by</source>
+            <translation>Na-sign ni</translation>
+        </message>
+        <message>
+            <source>Issued by</source>
+            <translation>Inisyu ni</translation>
+        </message>
+        <message>
+            <source>Signing time</source>
+            <translation>Oras ng pag-sign</translation>
+        </message>
+        <message>
+            <source>Checked against the certificate authorities Wild OS trusts, without going online, so a certificate withdrawn since is not caught.</source>
+            <translation>Sinuri laban sa mga certificate authority na pinagkakatiwalaan ng Wild OS, nang hindi nag-o-online, kaya hindi nahuhuli ang certificate na binawi pagkatapos.</translation>
+        </message>
+    </context>
+    <context>
+        <name>Stars</name>
+        <message>
+            <source>Rating</source>
+            <translation>Rating</translation>
+        </message>
+        <message>
+            <source>Multiple values</source>
+            <translation>Maraming value</translation>
+        </message>
+        <message>
+            <source>%1 of 5 stars</source>
+            <translation>%1 sa 5 star</translation>
+        </message>
+        <message>
+            <source>Unrated</source>
+            <translation>Walang rating</translation>
+        </message>
     </context>
     <context>
         <name>StatusBar</name>
@@ -2699,6 +3531,99 @@
         <message>
             <source>Icons</source>
             <translation>Mga icon</translation>
+        </message>
+        <message>
+            <source>Showing the first %L1 results. Add words or filters to narrow the search.</source>
+            <translation>Ipinapakita ang unang %L1 resulta. Magdagdag ng mga salita o filter para paliitin ang paghahanap.</translation>
+        </message>
+    </context>
+    <context>
+        <name>TagsField</name>
+        <message>
+            <source>Add a tag</source>
+            <translation>Magdagdag ng tag</translation>
+        </message>
+        <message>
+            <source>Remove %1</source>
+            <translation>Alisin ang %1</translation>
+        </message>
+        <message>
+            <source>Tags</source>
+            <translation>Mga Tag</translation>
+        </message>
+        <message>
+            <source>Suggested tags</source>
+            <translation>Mga iminumungkahing tag</translation>
+        </message>
+    </context>
+    <context>
+        <name>UserDetails</name>
+        <message>
+            <source>(Multiple values)</source>
+            <translation>(Maraming value)</translation>
+        </message>
+        <message>
+            <source>Title</source>
+            <translation>Pamagat</translation>
+        </message>
+        <message>
+            <source>Add a title</source>
+            <translation>Magdagdag ng pamagat</translation>
+        </message>
+        <message>
+            <source>Rating</source>
+            <translation>Rating</translation>
+        </message>
+        <message>
+            <source>Tags</source>
+            <translation>Mga Tag</translation>
+        </message>
+        <message>
+            <source>Add a tag</source>
+            <translation>Magdagdag ng tag</translation>
+        </message>
+        <message>
+            <source>Comments</source>
+            <translation>Mga Komento</translation>
+        </message>
+        <message>
+            <source>Add comments</source>
+            <translation>Magdagdag ng mga komento</translation>
+        </message>
+        <message>
+            <source>Authors</source>
+            <translation>Mga may-akda</translation>
+        </message>
+        <message>
+            <source>Add an author</source>
+            <translation>Magdagdag ng may-akda</translation>
+        </message>
+    </context>
+    <context>
+        <name>UserMeta</name>
+        <message>
+            <source>Tags, ratings and comments can only be kept on items stored on this computer.</source>
+            <translation>Maitatago lang ang mga tag, rating at komento sa mga item na nakaimbak sa computer na ito.</translation>
+        </message>
+        <message>
+            <source>This drive can't keep tags, ratings or comments. Drives formatted as FAT32 or exFAT, and network folders, have nowhere to store them.</source>
+            <translation>Hindi makakapagtago ng mga tag, rating o komento ang drive na ito. Walang mapag-iimbakan ng mga ito ang mga drive na naka-format bilang FAT32 o exFAT, at ang mga network folder.</translation>
+        </message>
+        <message>
+            <source>You can't change this item, so its tags and rating can't be changed either.</source>
+            <translation>Hindi mo mababago ang item na ito, kaya hindi rin mababago ang mga tag at rating nito.</translation>
+        </message>
+        <message>
+            <source>You can't change some of these items, so their tags and ratings can't be changed either.</source>
+            <translation>Hindi mo mababago ang ilan sa mga item na ito, kaya hindi rin mababago ang mga tag at rating ng mga ito.</translation>
+        </message>
+        <message>
+            <source>That is too long to keep with the file. Try something shorter.</source>
+            <translation>Masyadong mahaba iyan para itago kasama ng file. Subukan ang mas maikli.</translation>
+        </message>
+        <message>
+            <source>The details couldn't be saved.</source>
+            <translation>Hindi ma-save ang mga detalye.</translation>
         </message>
     </context>
     <context>

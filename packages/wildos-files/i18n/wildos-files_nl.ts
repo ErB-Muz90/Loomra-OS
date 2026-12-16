@@ -37,6 +37,135 @@
         </message>
     </context>
     <context>
+        <name>CloudBadge</name>
+        <message>
+            <source>Available when online</source>
+            <translation>Beschikbaar wanneer online</translation>
+        </message>
+        <message>
+            <source>Available on this device</source>
+            <translation>Beschikbaar op dit apparaat</translation>
+        </message>
+        <message>
+            <source>Always available on this device</source>
+            <translation>Altijd beschikbaar op dit apparaat</translation>
+        </message>
+        <message>
+            <source>Sync pending</source>
+            <translation>Synchronisatie in behandeling</translation>
+        </message>
+    </context>
+    <context>
+        <name>CloudDriveDialog</name>
+        <message>
+            <source>Add a cloud drive</source>
+            <translation>Een cloudschijf toevoegen</translation>
+        </message>
+        <message>
+            <source>Your files show in a folder in Home and stay online until you open them.</source>
+            <translation>Je bestanden verschijnen in een map in je persoonlijke map en blijven online tot je ze opent.</translation>
+        </message>
+        <message>
+            <source>Sign in and allow access in your browser, then come back here.</source>
+            <translation>Meld je aan en geef toegang in je browser. Kom daarna hier terug.</translation>
+        </message>
+        <message>
+            <source>Connecting your drive…</source>
+            <translation>Je schijf verbinden…</translation>
+        </message>
+        <message>
+            <source>A Microsoft account, personal or from work or school</source>
+            <translation>Een Microsoft-account, persoonlijk of van werk of school</translation>
+        </message>
+        <message>
+            <source>A Google account</source>
+            <translation>Een Google-account</translation>
+        </message>
+        <message>
+            <source>A Dropbox account</source>
+            <translation>Een Dropbox-account</translation>
+        </message>
+        <message>
+            <source>Waiting for you to sign in…</source>
+            <translation>Wachten tot je je aanmeldt…</translation>
+        </message>
+        <message>
+            <source>Opening %1…</source>
+            <translation>%1 openen…</translation>
+        </message>
+        <message>
+            <source>If your browser didn't open, open this page in it: %1</source>
+            <translation>Is je browser niet geopend? Open dan deze pagina erin: %1</translation>
+        </message>
+        <message>
+            <source>Cloud drives need rclone, which is not installed on this PC.</source>
+            <translation>Cloudschijven hebben rclone nodig, en dat is niet geïnstalleerd op deze pc.</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Annuleren</translation>
+        </message>
+        <message>
+            <source>Sign in</source>
+            <translation>Aanmelden</translation>
+        </message>
+        <message>
+            <source>Open sign-in page</source>
+            <translation>Aanmeldingspagina openen</translation>
+        </message>
+    </context>
+    <context>
+        <name>CloudDrives</name>
+        <message>
+            <source>Cloud drives can't be used on this PC right now. Restart it and try again.</source>
+            <translation>Cloudschijven kunnen nu niet worden gebruikt op deze pc. Start de pc opnieuw op en probeer het nog eens.</translation>
+        </message>
+        <message>
+            <source>Cloud drives need rclone, which is not installed on this PC.</source>
+            <translation>Cloudschijven hebben rclone nodig, en dat is niet geïnstalleerd op deze pc.</translation>
+        </message>
+        <message>
+            <source>You weren't signed in. Try again, and finish signing in in your browser.</source>
+            <translation>Je bent niet aangemeld. Probeer het opnieuw en rond het aanmelden af in je browser.</translation>
+        </message>
+        <message>
+            <source>You're signed in, but the drive couldn't connect. Check that you're online, then open it from the sidebar.</source>
+            <translation>Je bent aangemeld, maar de schijf kon geen verbinding maken. Controleer of je online bent en open hem daarna via de zijbalk.</translation>
+        </message>
+        <message>
+            <source>There's no free folder for this drive in your Home folder.</source>
+            <translation>Er is geen vrije map voor deze schijf in je persoonlijke map.</translation>
+        </message>
+        <message>
+            <source>The cloud drive couldn't be added. Try again in a moment.</source>
+            <translation>De cloudschijf kan niet worden toegevoegd. Probeer het zo meteen opnieuw.</translation>
+        </message>
+        <message>
+            <source>%1 can't connect because its folder in Home isn't empty. Move what is in it somewhere else, then try again.</source>
+            <translation>%1 kan geen verbinding maken omdat de map ervan in je persoonlijke map niet leeg is. Verplaats wat erin staat naar een andere plek en probeer het opnieuw.</translation>
+        </message>
+        <message>
+            <source>%1 couldn't connect. Check that you're online and try again.</source>
+            <translation>%1 kan geen verbinding maken. Controleer of je online bent en probeer het opnieuw.</translation>
+        </message>
+        <message>
+            <source>%1 is still in use. Close any files or apps using it, then try again.</source>
+            <translation>%1 is nog in gebruik. Sluit alle bestanden of apps die hem gebruiken en probeer het opnieuw.</translation>
+        </message>
+        <message>
+            <source>Some files in %1 haven't finished uploading. Connect it and wait for them, then remove it.</source>
+            <translation>Sommige bestanden in %1 zijn nog niet helemaal geüpload. Maak verbinding, wacht tot ze klaar zijn en verwijder hem daarna.</translation>
+        </message>
+        <message>
+            <source>%1 couldn't be removed. Try again in a moment.</source>
+            <translation>%1 kan niet worden verwijderd. Probeer het zo meteen opnieuw.</translation>
+        </message>
+        <message>
+            <source>Some files are still uploading, so they stay on this PC until they're done.</source>
+            <translation>Sommige bestanden worden nog geüpload, dus die blijven op deze pc tot ze klaar zijn.</translation>
+        </message>
+    </context>
+    <context>
         <name>CommandBar</name>
         <message>
             <source>New</source>
@@ -102,6 +231,18 @@
             <source>Rewind</source>
             <translation>Terugspoelen</translation>
         </message>
+        <message>
+            <source>Collection</source>
+            <translation>Verzameling</translation>
+        </message>
+        <message>
+            <source>Search options</source>
+            <translation>Zoekopties</translation>
+        </message>
+        <message>
+            <source>Close search</source>
+            <translation>Zoeken sluiten</translation>
+        </message>
     </context>
     <context>
         <name>ComputerView</name>
@@ -140,6 +281,89 @@
         <message>
             <source>Eject %1</source>
             <translation>%1 uitwerpen</translation>
+        </message>
+    </context>
+    <context>
+        <name>CustomizePage</name>
+        <message>
+            <source>General items</source>
+            <translation>Algemene items</translation>
+        </message>
+        <message>
+            <source>Documents</source>
+            <translation>Documenten</translation>
+        </message>
+        <message>
+            <source>Pictures</source>
+            <translation>Afbeeldingen</translation>
+        </message>
+        <message>
+            <source>Music</source>
+            <translation>Muziek</translation>
+        </message>
+        <message>
+            <source>Videos</source>
+            <translation>Video's</translation>
+        </message>
+        <message>
+            <source>What kind of folder do you want?</source>
+            <translation>Wat voor soort map wil je?</translation>
+        </message>
+        <message>
+            <source>Optimise this folder for</source>
+            <translation>Deze map optimaliseren voor</translation>
+        </message>
+        <message>
+            <source>Also apply this template to all subfolders</source>
+            <translation>Deze sjabloon ook op alle submappen toepassen</translation>
+        </message>
+        <message>
+            <source>Opens with the view chosen for photo and video folders, large icons unless another was applied to all of them.</source>
+            <translation>Opent met de weergave die is gekozen voor foto- en videomappen, grote pictogrammen tenzij er een andere op al die mappen is toegepast.</translation>
+        </message>
+        <message>
+            <source>Opens with the view chosen for everyday folders, medium icons unless another was applied to all of them.</source>
+            <translation>Opent met de weergave die is gekozen voor gewone mappen, gemiddelde pictogrammen tenzij er een andere op al die mappen is toegepast.</translation>
+        </message>
+        <message>
+            <source>Folder pictures</source>
+            <translation>Mapafbeeldingen</translation>
+        </message>
+        <message>
+            <source>Choose a picture to show on this folder's icon in large icon views.</source>
+            <translation>Kies een afbeelding die op het pictogram van deze map wordt getoond in weergaven met grote pictogrammen.</translation>
+        </message>
+        <message>
+            <source>Choose file…</source>
+            <translation>Bestand kiezen…</translation>
+        </message>
+        <message>
+            <source>Restore default</source>
+            <translation>Standaard herstellen</translation>
+        </message>
+        <message>
+            <source>Folder icons</source>
+            <translation>Mappictogrammen</translation>
+        </message>
+        <message>
+            <source>Change the icon the folder shows in every view. Other apps that follow KDE's folder settings show it too.</source>
+            <translation>Wijzig het pictogram dat de map in elke weergave toont. Andere apps die de mapinstellingen van KDE volgen, tonen het ook.</translation>
+        </message>
+        <message>
+            <source>Change icon…</source>
+            <translation>Ander pictogram…</translation>
+        </message>
+        <message>
+            <source>Restore defaults</source>
+            <translation>Standaardwaarden herstellen</translation>
+        </message>
+        <message>
+            <source>Icons</source>
+            <translation>Pictogrammen</translation>
+        </message>
+        <message>
+            <source>Browse…</source>
+            <translation>Bladeren…</translation>
         </message>
     </context>
     <context>
@@ -341,6 +565,14 @@
             <source>%1 could not be disconnected. Try again in a moment.</source>
             <translation>%1 kan niet worden losgekoppeld. Probeer het zo meteen opnieuw.</translation>
         </message>
+        <message>
+            <source>Cloud</source>
+            <translation>Cloud</translation>
+        </message>
+        <message>
+            <source>Portable device</source>
+            <translation>Draagbaar apparaat</translation>
+        </message>
     </context>
     <context>
         <name>EmptyState</name>
@@ -375,6 +607,10 @@
         <message>
             <source>Continue</source>
             <translation>Doorgaan</translation>
+        </message>
+        <message>
+            <source>No pictures or videos here yet. Add folders with Collection &gt; Manage collection.</source>
+            <translation>Hier staan nog geen afbeeldingen of video's. Voeg mappen toe via Verzameling &gt; Verzameling beheren.</translation>
         </message>
     </context>
     <context>
@@ -841,6 +1077,10 @@
                 <numerusform>%n koppelingen naar mappen konden daar niet heen, omdat die plek geen koppelingen kan bevatten. Ze staan nog waar ze stonden.</numerusform>
             </translation>
         </message>
+        <message>
+            <source>You cannot save in this folder, so the compressed file has nowhere to go. Copy the items somewhere of yours first.</source>
+            <translation>Je kunt niet opslaan in deze map, dus het gecomprimeerde bestand kan nergens heen. Kopieer de items eerst naar een eigen map.</translation>
+        </message>
     </context>
     <context>
         <name>FilesView</name>
@@ -1073,14 +1313,6 @@
             <translation>Hier uitpakken</translation>
         </message>
         <message>
-            <source>Compress to ZIP file</source>
-            <translation>Comprimeren naar ZIP-bestand</translation>
-        </message>
-        <message>
-            <source>Compress…</source>
-            <translation>Comprimeren…</translation>
-        </message>
-        <message>
             <source>Remove personal details</source>
             <translation>Persoonlijke gegevens verwijderen</translation>
         </message>
@@ -1281,10 +1513,6 @@
             <translation>Geschiedenis van Bestanden wissen?</translation>
         </message>
         <message>
-            <source>Home will forget the files you opened recently and the folders you open most. Start's recommended files are cleared too. Your files and favourites stay as they are.</source>
-            <translation>Persoonlijke map vergeet de bestanden die je onlangs hebt geopend en de mappen die je het vaakst opent. De aanbevolen bestanden in Start worden ook gewist. Je bestanden en favorieten blijven zoals ze zijn.</translation>
-        </message>
-        <message>
             <source>Clear</source>
             <translation>Wissen</translation>
         </message>
@@ -1295,6 +1523,269 @@
         <message>
             <source>Move down</source>
             <translation>Omlaag</translation>
+        </message>
+        <message>
+            <source>Compact view</source>
+            <translation>Compacte weergave</translation>
+        </message>
+        <message>
+            <source>Navigation pane</source>
+            <translation>Navigatievenster</translation>
+        </message>
+        <message>
+            <source>Preview pane</source>
+            <translation>Voorbeeldvenster</translation>
+        </message>
+        <message>
+            <source>Status bar</source>
+            <translation>Statusbalk</translation>
+        </message>
+        <message>
+            <source>Expand to open folder</source>
+            <translation>Uitvouwen naar geopende map</translation>
+        </message>
+        <message>
+            <source>Show all folders</source>
+            <translation>Alle mappen weergeven</translation>
+        </message>
+        <message>
+            <source>Rating</source>
+            <translation>Beoordeling</translation>
+        </message>
+        <message>
+            <source>Tags</source>
+            <translation>Labels</translation>
+        </message>
+        <message>
+            <source>Add a cloud drive…</source>
+            <translation>Een cloudschijf toevoegen…</translation>
+        </message>
+        <message>
+            <source>Calendar</source>
+            <translation>Agenda</translation>
+        </message>
+        <message>
+            <source>Contact</source>
+            <translation>Contactpersoon</translation>
+        </message>
+        <message>
+            <source>Document</source>
+            <translation>Document</translation>
+        </message>
+        <message>
+            <source>Email</source>
+            <translation>E-mail</translation>
+        </message>
+        <message>
+            <source>Link</source>
+            <translation>Koppeling</translation>
+        </message>
+        <message>
+            <source>Music</source>
+            <translation>Muziek</translation>
+        </message>
+        <message>
+            <source>Picture</source>
+            <translation>Afbeelding</translation>
+        </message>
+        <message>
+            <source>Playlist</source>
+            <translation>Afspeellijst</translation>
+        </message>
+        <message>
+            <source>Program</source>
+            <translation>Programma</translation>
+        </message>
+        <message>
+            <source>Video</source>
+            <translation>Video</translation>
+        </message>
+        <message>
+            <source>Today</source>
+            <translation>Vandaag</translation>
+        </message>
+        <message>
+            <source>Yesterday</source>
+            <translation>Gisteren</translation>
+        </message>
+        <message>
+            <source>This week</source>
+            <translation>Deze week</translation>
+        </message>
+        <message>
+            <source>Last week</source>
+            <translation>Vorige week</translation>
+        </message>
+        <message>
+            <source>This month</source>
+            <translation>Deze maand</translation>
+        </message>
+        <message>
+            <source>Last month</source>
+            <translation>Vorige maand</translation>
+        </message>
+        <message>
+            <source>This year</source>
+            <translation>Dit jaar</translation>
+        </message>
+        <message>
+            <source>Last year</source>
+            <translation>Vorig jaar</translation>
+        </message>
+        <message>
+            <source>Empty (0 KB)</source>
+            <translation>Leeg (0 KB)</translation>
+        </message>
+        <message>
+            <source>Tiny (0 to 16 KB)</source>
+            <translation>Heel klein (0 tot 16 KB)</translation>
+        </message>
+        <message>
+            <source>Small (16 KB to 1 MB)</source>
+            <translation>Klein (16 KB tot 1 MB)</translation>
+        </message>
+        <message>
+            <source>Medium (1 to 128 MB)</source>
+            <translation>Gemiddeld (1 tot 128 MB)</translation>
+        </message>
+        <message>
+            <source>Large (128 MB to 1 GB)</source>
+            <translation>Groot (128 MB tot 1 GB)</translation>
+        </message>
+        <message>
+            <source>Huge (1 to 4 GB)</source>
+            <translation>Heel groot (1 tot 4 GB)</translation>
+        </message>
+        <message>
+            <source>Gigantic (over 4 GB)</source>
+            <translation>Enorm (meer dan 4 GB)</translation>
+        </message>
+        <message>
+            <source>Folder path</source>
+            <translation>Mappad</translation>
+        </message>
+        <message>
+            <source>Clear search history</source>
+            <translation>Zoekgeschiedenis wissen</translation>
+        </message>
+        <message>
+            <source>Kind</source>
+            <translation>Soort</translation>
+        </message>
+        <message>
+            <source>Other properties</source>
+            <translation>Andere eigenschappen</translation>
+        </message>
+        <message>
+            <source>Recent searches</source>
+            <translation>Recente zoekopdrachten</translation>
+        </message>
+        <message>
+            <source>Advanced options</source>
+            <translation>Geavanceerde opties</translation>
+        </message>
+        <message>
+            <source>File contents</source>
+            <translation>Bestandsinhoud</translation>
+        </message>
+        <message>
+            <source>Change indexed locations</source>
+            <translation>Geïndexeerde locaties wijzigen</translation>
+        </message>
+        <message>
+            <source>Connect</source>
+            <translation>Verbinden</translation>
+        </message>
+        <message>
+            <source>Remove</source>
+            <translation>Verwijderen</translation>
+        </message>
+        <message>
+            <source>Move tab to new window</source>
+            <translation>Tabblad naar nieuw venster verplaatsen</translation>
+        </message>
+        <message>
+            <source>Always keep on this device</source>
+            <translation>Altijd behouden op dit apparaat</translation>
+        </message>
+        <message>
+            <source>Free up space</source>
+            <translation>Ruimte vrijmaken</translation>
+        </message>
+        <message>
+            <source>ZIP File</source>
+            <translation>ZIP-bestand</translation>
+        </message>
+        <message>
+            <source>7z File</source>
+            <translation>7z-bestand</translation>
+        </message>
+        <message>
+            <source>TAR File</source>
+            <translation>TAR-bestand</translation>
+        </message>
+        <message>
+            <source>Additional options</source>
+            <translation>Aanvullende opties</translation>
+        </message>
+        <message>
+            <source>Compress to</source>
+            <translation>Comprimeren naar</translation>
+        </message>
+        <message>
+            <source>Manage collection</source>
+            <translation>Verzameling beheren</translation>
+        </message>
+        <message>
+            <source>Collapse</source>
+            <translation>Samenvouwen</translation>
+        </message>
+        <message>
+            <source>Expand</source>
+            <translation>Uitvouwen</translation>
+        </message>
+        <message>
+            <source>All collections</source>
+            <translation>Alle verzamelingen</translation>
+        </message>
+        <message>
+            <source>Pane width</source>
+            <translation>Breedte van venster</translation>
+        </message>
+        <message>
+            <source>Home will forget the files you opened recently and the folders you open most. Start's recommended files and recent searches are cleared too. Your files and favourites stay as they are.</source>
+            <translation>Persoonlijke map vergeet de bestanden die je onlangs hebt geopend en de mappen die je het vaakst opent. De aanbevolen bestanden in Start en recente zoekopdrachten worden ook gewist. Je bestanden en favorieten blijven zoals ze zijn.</translation>
+        </message>
+        <message>
+            <source>Remove this cloud drive?</source>
+            <translation>Deze cloudschijf verwijderen?</translation>
+        </message>
+        <message>
+            <source>Files will sign out of it and forget the copies kept on this PC. Everything stays in the cloud, and you can add the drive again at any time.</source>
+            <translation>Bestanden meldt zich ervan af en vergeet de kopieën die op deze pc worden bewaard. Alles blijft in de cloud en je kunt de schijf altijd opnieuw toevoegen.</translation>
+        </message>
+    </context>
+    <context>
+        <name>FolderLook</name>
+        <message>
+            <source>Pictures (%1)</source>
+            <translation>Afbeeldingen (%1)</translation>
+        </message>
+        <message>
+            <source>Choose a picture for this folder</source>
+            <translation>Een afbeelding voor deze map kiezen</translation>
+        </message>
+        <message>
+            <source>That file isn't a picture Files can show.</source>
+            <translation>Dat bestand is geen afbeelding die Bestanden kan weergeven.</translation>
+        </message>
+        <message>
+            <source>Choose an icon for this folder</source>
+            <translation>Een pictogram voor deze map kiezen</translation>
+        </message>
+        <message>
+            <source>The picture couldn't be copied into the folder.</source>
+            <translation>De afbeelding kan niet naar de map worden gekopieerd.</translation>
         </message>
     </context>
     <context>
@@ -1547,6 +2038,72 @@
             <source>Recent</source>
             <translation>Recent</translation>
         </message>
+        <message>
+            <source>Tags</source>
+            <translation>Labels</translation>
+        </message>
+        <message>
+            <source>Rating</source>
+            <translation>Beoordeling</translation>
+        </message>
+        <message>
+            <source>Gallery</source>
+            <translation>Galerie</translation>
+        </message>
+        <message>
+            <source>Date taken</source>
+            <translation>Opnamedatum</translation>
+        </message>
+        <message>
+            <source>Cloud drive</source>
+            <translation>Cloudschijf</translation>
+        </message>
+        <message>
+            <source>Portable device</source>
+            <translation>Draagbaar apparaat</translation>
+        </message>
+        <message>
+            <source>Files stay online until you open them</source>
+            <translation>Bestanden blijven online tot je ze opent</translation>
+        </message>
+        <message>
+            <source>Disconnected, open it to connect</source>
+            <translation>Niet verbonden, open hem om verbinding te maken</translation>
+        </message>
+        <message>
+            <source>Connected by USB</source>
+            <translation>Verbonden via USB</translation>
+        </message>
+        <message>
+            <source>Unrated</source>
+            <translation>Niet beoordeeld</translation>
+        </message>
+        <message>
+            <source>1 star</source>
+            <translation>1 ster</translation>
+        </message>
+        <message numerus="yes">
+            <source>%Ln stars</source>
+            <translation>
+                <numerusform>%Ln ster</numerusform>
+                <numerusform>%Ln sterren</numerusform>
+            </translation>
+        </message>
+        <message>
+            <source>Unspecified</source>
+            <translation>Niet opgegeven</translation>
+        </message>
+        <message>
+            <source>Date unknown</source>
+            <translation>Datum onbekend</translation>
+        </message>
+    </context>
+    <context>
+        <name>FolderTree</name>
+        <message>
+            <source>Desktop</source>
+            <translation>Bureaublad</translation>
+        </message>
     </context>
     <context>
         <name>Format</name>
@@ -1788,6 +2345,59 @@
         </message>
     </context>
     <context>
+        <name>Gallery</name>
+        <message>
+            <source>Pictures</source>
+            <translation>Afbeeldingen</translation>
+        </message>
+        <message>
+            <source>Add folder to Gallery</source>
+            <translation>Map aan Galerie toevoegen</translation>
+        </message>
+    </context>
+    <context>
+        <name>GalleryCollectionDialog</name>
+        <message>
+            <source>Gallery locations</source>
+            <translation>Galerielocaties</translation>
+        </message>
+        <message>
+            <source>Gallery shows the pictures and videos in these folders and every folder inside them.</source>
+            <translation>Galerie toont de afbeeldingen en video's in deze mappen en in alle mappen daarbinnen.</translation>
+        </message>
+        <message>
+            <source>No folders yet.</source>
+            <translation>Nog geen mappen.</translation>
+        </message>
+        <message>
+            <source>Remove</source>
+            <translation>Verwijderen</translation>
+        </message>
+        <message>
+            <source>Remove %1</source>
+            <translation>%1 verwijderen</translation>
+        </message>
+        <message>
+            <source>Add folder</source>
+            <translation>Map toevoegen</translation>
+        </message>
+        <message>
+            <source>Done</source>
+            <translation>Gereed</translation>
+        </message>
+    </context>
+    <context>
+        <name>GalleryView</name>
+        <message>
+            <source>%1, %2</source>
+            <translation>%1, %2</translation>
+        </message>
+        <message>
+            <source>Timeline</source>
+            <translation>Tijdlijn</translation>
+        </message>
+    </context>
+    <context>
         <name>GroupHeader</name>
         <message>
             <source>%1, %2</source>
@@ -2020,6 +2630,17 @@
         </message>
     </context>
     <context>
+        <name>Permissions</name>
+        <message>
+            <source>Everyone else</source>
+            <translation>Alle anderen</translation>
+        </message>
+        <message>
+            <source>The permissions couldn't be changed. You may need an administrator's permission.</source>
+            <translation>De machtigingen kunnen niet worden gewijzigd. Mogelijk heb je toestemming van een beheerder nodig.</translation>
+        </message>
+    </context>
+    <context>
         <name>PlacesModel</name>
         <message>
             <source>Home</source>
@@ -2060,6 +2681,56 @@
         <message>
             <source>Phone</source>
             <translation>Telefoon</translation>
+        </message>
+        <message>
+            <source>Gallery</source>
+            <translation>Galerie</translation>
+        </message>
+    </context>
+    <context>
+        <name>PreviewArea</name>
+        <message>
+            <source>Loading preview…</source>
+            <translation>Voorbeeld laden…</translation>
+        </message>
+        <message>
+            <source>Pause</source>
+            <translation>Onderbreken</translation>
+        </message>
+        <message>
+            <source>Play</source>
+            <translation>Afspelen</translation>
+        </message>
+        <message>
+            <source>Position</source>
+            <translation>Positie</translation>
+        </message>
+        <message>
+            <source>This cannot be played here.</source>
+            <translation>Dit kan hier niet worden afgespeeld.</translation>
+        </message>
+        <message>
+            <source>Showing the first 200 KB. Open the file to read the rest.</source>
+            <translation>De eerste 200 KB worden weergegeven. Open het bestand om de rest te lezen.</translation>
+        </message>
+        <message>
+            <source>No preview available.</source>
+            <translation>Geen voorbeeld beschikbaar.</translation>
+        </message>
+        <message>
+            <source>Modified %1</source>
+            <translation>Gewijzigd op %1</translation>
+        </message>
+    </context>
+    <context>
+        <name>PreviewPane</name>
+        <message>
+            <source>Select a single file to preview.</source>
+            <translation>Selecteer één bestand om een voorbeeld te zien.</translation>
+        </message>
+        <message>
+            <source>Select a file to preview.</source>
+            <translation>Selecteer een bestand om een voorbeeld te zien.</translation>
         </message>
     </context>
     <context>
@@ -2207,18 +2878,6 @@
             <translation>Wijzigen wie het kan openen</translation>
         </message>
         <message>
-            <source>On this computer</source>
-            <translation>Op deze computer</translation>
-        </message>
-        <message>
-            <source>Other people who use this computer can open it</source>
-            <translation>Andere mensen die deze computer gebruiken kunnen het openen</translation>
-        </message>
-        <message>
-            <source>Only %1, who owns it, can change this.</source>
-            <translation>Alleen %1, de eigenaar, kan dit wijzigen.</translation>
-        </message>
-        <message>
             <source>On your network</source>
             <translation>In je netwerk</translation>
         </message>
@@ -2274,6 +2933,18 @@
             <source>OK</source>
             <translation>OK</translation>
         </message>
+        <message>
+            <source>Digital Signatures</source>
+            <translation>Digitale handtekeningen</translation>
+        </message>
+        <message>
+            <source>Security</source>
+            <translation>Beveiliging</translation>
+        </message>
+        <message>
+            <source>Customise</source>
+            <translation>Aanpassen</translation>
+        </message>
     </context>
     <context>
         <name>QuickAccess</name>
@@ -2303,30 +2974,6 @@
         <message>
             <source>Open with…</source>
             <translation>Openen met…</translation>
-        </message>
-        <message>
-            <source>Pause</source>
-            <translation>Onderbreken</translation>
-        </message>
-        <message>
-            <source>Play</source>
-            <translation>Afspelen</translation>
-        </message>
-        <message>
-            <source>Position</source>
-            <translation>Positie</translation>
-        </message>
-        <message>
-            <source>This cannot be played here.</source>
-            <translation>Dit kan hier niet worden afgespeeld.</translation>
-        </message>
-        <message>
-            <source>Showing the first 200 KB. Open the file to read the rest.</source>
-            <translation>De eerste 200 kB worden getoond. Open het bestand om de rest te lezen.</translation>
-        </message>
-        <message>
-            <source>Modified %1</source>
-            <translation>Gewijzigd %1</translation>
         </message>
     </context>
     <context>
@@ -2600,6 +3247,117 @@
         </message>
     </context>
     <context>
+        <name>SecurityPage</name>
+        <message>
+            <source>Full control</source>
+            <translation>Volledig beheer</translation>
+        </message>
+        <message>
+            <source>Modify</source>
+            <translation>Wijzigen</translation>
+        </message>
+        <message>
+            <source>Read &amp; execute</source>
+            <translation>Lezen en uitvoeren</translation>
+        </message>
+        <message>
+            <source>Read</source>
+            <translation>Lezen</translation>
+        </message>
+        <message>
+            <source>Write</source>
+            <translation>Schrijven</translation>
+        </message>
+        <message>
+            <source>This drive doesn't keep Linux permissions, so everyone who can open the drive can open and change what is on it. Drives formatted as FAT32, exFAT or NTFS, and network folders, work this way.</source>
+            <translation>Deze schijf bewaart geen Linux-machtigingen, dus iedereen die de schijf kan openen, kan openen en wijzigen wat erop staat. Zo werken schijven die als FAT32, exFAT of NTFS zijn geformatteerd, en netwerkmappen.</translation>
+        </message>
+        <message>
+            <source>Permissions can only be shown for items stored on this computer.</source>
+            <translation>Machtigingen kunnen alleen worden weergegeven voor items die op deze computer zijn opgeslagen.</translation>
+        </message>
+        <message>
+            <source>Object name</source>
+            <translation>Objectnaam</translation>
+        </message>
+        <message>
+            <source>Owner</source>
+            <translation>Eigenaar</translation>
+        </message>
+        <message>
+            <source>Change</source>
+            <translation>Wijzigen</translation>
+        </message>
+        <message>
+            <source>No one else has an account on this computer</source>
+            <translation>Niemand anders heeft een account op deze computer</translation>
+        </message>
+        <message>
+            <source>Group or user names</source>
+            <translation>Namen van groepen of gebruikers</translation>
+        </message>
+        <message>
+            <source>%1, owner</source>
+            <translation>%1, eigenaar</translation>
+        </message>
+        <message>
+            <source>%1, the item's group</source>
+            <translation>%1, groep van het item</translation>
+        </message>
+        <message>
+            <source>Add…</source>
+            <translation>Toevoegen…</translation>
+        </message>
+        <message>
+            <source>Everyone on this computer is already listed</source>
+            <translation>Iedereen op deze computer staat al in de lijst</translation>
+        </message>
+        <message>
+            <source>Remove</source>
+            <translation>Verwijderen</translation>
+        </message>
+        <message>
+            <source>Permissions for %1</source>
+            <translation>Machtigingen voor %1</translation>
+        </message>
+        <message>
+            <source>everyone else</source>
+            <translation>alle anderen</translation>
+        </message>
+        <message>
+            <source>Allow</source>
+            <translation>Toestaan</translation>
+        </message>
+        <message>
+            <source>Allow %1</source>
+            <translation>%1 toestaan</translation>
+        </message>
+        <message>
+            <source>Administrators can always open and change it.</source>
+            <translation>Beheerders kunnen het altijd openen en wijzigen.</translation>
+        </message>
+        <message>
+            <source>Only %1, who owns it, can change the permissions of the people and groups added to it.</source>
+            <translation>Alleen %1, de eigenaar, kan de machtigingen wijzigen van de toegevoegde personen en groepen.</translation>
+        </message>
+        <message>
+            <source>To change permissions, select Edit.</source>
+            <translation>Selecteer Bewerken om machtigingen te wijzigen.</translation>
+        </message>
+        <message>
+            <source>Edit…</source>
+            <translation>Bewerken…</translation>
+        </message>
+        <message>
+            <source>Your changes are kept when you select OK, after an administrator's password.</source>
+            <translation>Je wijzigingen worden toegepast als je OK selecteert, na het wachtwoord van een beheerder.</translation>
+        </message>
+        <message>
+            <source>Your changes are kept when you select OK.</source>
+            <translation>Je wijzigingen worden toegepast als je OK selecteert.</translation>
+        </message>
+    </context>
+    <context>
         <name>Sharer</name>
         <message>
             <source>That way of sharing is not available any more. Pick another from the Share menu.</source>
@@ -2663,6 +3421,80 @@
             <source>Sidebar width</source>
             <translation>Breedte van zijbalk</translation>
         </message>
+        <message>
+            <source>Expanded</source>
+            <translation>Uitgevouwen</translation>
+        </message>
+        <message>
+            <source>Collapsed</source>
+            <translation>Samengevouwen</translation>
+        </message>
+    </context>
+    <context>
+        <name>SignaturesPage</name>
+        <message>
+            <source>Signature list</source>
+            <translation>Lijst met handtekeningen</translation>
+        </message>
+        <message>
+            <source>Name of signer</source>
+            <translation>Naam van ondertekenaar</translation>
+        </message>
+        <message>
+            <source>Digest algorithm</source>
+            <translation>Digest-algoritme</translation>
+        </message>
+        <message>
+            <source>Timestamp</source>
+            <translation>Tijdstempel</translation>
+        </message>
+        <message>
+            <source>Not available</source>
+            <translation>Niet beschikbaar</translation>
+        </message>
+        <message>
+            <source>This digital signature is OK.</source>
+            <translation>Deze digitale handtekening is in orde.</translation>
+        </message>
+        <message>
+            <source>This digital signature is not valid. The file may have been changed since it was signed, or the signer isn't one Wild OS trusts.</source>
+            <translation>Deze digitale handtekening is niet geldig. Het bestand is mogelijk gewijzigd sinds het is ondertekend, of Wild OS vertrouwt de ondertekenaar niet.</translation>
+        </message>
+        <message>
+            <source>Signed by</source>
+            <translation>Ondertekend door</translation>
+        </message>
+        <message>
+            <source>Issued by</source>
+            <translation>Uitgegeven door</translation>
+        </message>
+        <message>
+            <source>Signing time</source>
+            <translation>Tijdstip van ondertekening</translation>
+        </message>
+        <message>
+            <source>Checked against the certificate authorities Wild OS trusts, without going online, so a certificate withdrawn since is not caught.</source>
+            <translation>Gecontroleerd met de certificeringsinstanties die Wild OS vertrouwt, zonder online te gaan, dus een certificaat dat sindsdien is ingetrokken, wordt niet opgemerkt.</translation>
+        </message>
+    </context>
+    <context>
+        <name>Stars</name>
+        <message>
+            <source>Rating</source>
+            <translation>Beoordeling</translation>
+        </message>
+        <message>
+            <source>Multiple values</source>
+            <translation>Meerdere waarden</translation>
+        </message>
+        <message>
+            <source>%1 of 5 stars</source>
+            <translation>%1 van 5 sterren</translation>
+        </message>
+        <message>
+            <source>Unrated</source>
+            <translation>Niet beoordeeld</translation>
+        </message>
     </context>
     <context>
         <name>StatusBar</name>
@@ -2699,6 +3531,99 @@
                 <numerusform>%Ln item geselecteerd</numerusform>
                 <numerusform>%Ln items geselecteerd</numerusform>
             </translation>
+        </message>
+        <message>
+            <source>Showing the first %L1 results. Add words or filters to narrow the search.</source>
+            <translation>De eerste %L1 resultaten worden weergegeven. Voeg woorden of filters toe om de zoekopdracht te verfijnen.</translation>
+        </message>
+    </context>
+    <context>
+        <name>TagsField</name>
+        <message>
+            <source>Add a tag</source>
+            <translation>Een label toevoegen</translation>
+        </message>
+        <message>
+            <source>Remove %1</source>
+            <translation>%1 verwijderen</translation>
+        </message>
+        <message>
+            <source>Tags</source>
+            <translation>Labels</translation>
+        </message>
+        <message>
+            <source>Suggested tags</source>
+            <translation>Voorgestelde labels</translation>
+        </message>
+    </context>
+    <context>
+        <name>UserDetails</name>
+        <message>
+            <source>(Multiple values)</source>
+            <translation>(Meerdere waarden)</translation>
+        </message>
+        <message>
+            <source>Title</source>
+            <translation>Titel</translation>
+        </message>
+        <message>
+            <source>Add a title</source>
+            <translation>Een titel toevoegen</translation>
+        </message>
+        <message>
+            <source>Rating</source>
+            <translation>Beoordeling</translation>
+        </message>
+        <message>
+            <source>Tags</source>
+            <translation>Labels</translation>
+        </message>
+        <message>
+            <source>Add a tag</source>
+            <translation>Een label toevoegen</translation>
+        </message>
+        <message>
+            <source>Comments</source>
+            <translation>Opmerkingen</translation>
+        </message>
+        <message>
+            <source>Add comments</source>
+            <translation>Opmerkingen toevoegen</translation>
+        </message>
+        <message>
+            <source>Authors</source>
+            <translation>Auteurs</translation>
+        </message>
+        <message>
+            <source>Add an author</source>
+            <translation>Een auteur toevoegen</translation>
+        </message>
+    </context>
+    <context>
+        <name>UserMeta</name>
+        <message>
+            <source>Tags, ratings and comments can only be kept on items stored on this computer.</source>
+            <translation>Labels, beoordelingen en opmerkingen kunnen alleen worden bewaard bij items die op deze computer zijn opgeslagen.</translation>
+        </message>
+        <message>
+            <source>This drive can't keep tags, ratings or comments. Drives formatted as FAT32 or exFAT, and network folders, have nowhere to store them.</source>
+            <translation>Deze schijf kan geen labels, beoordelingen of opmerkingen bewaren. Schijven die als FAT32 of exFAT zijn geformatteerd, en netwerkmappen hebben geen plek om ze op te slaan.</translation>
+        </message>
+        <message>
+            <source>You can't change this item, so its tags and rating can't be changed either.</source>
+            <translation>Je kunt dit item niet wijzigen, dus de labels en beoordeling ervan kunnen ook niet worden gewijzigd.</translation>
+        </message>
+        <message>
+            <source>You can't change some of these items, so their tags and ratings can't be changed either.</source>
+            <translation>Je kunt sommige van deze items niet wijzigen, dus de labels en beoordelingen ervan kunnen ook niet worden gewijzigd.</translation>
+        </message>
+        <message>
+            <source>That is too long to keep with the file. Try something shorter.</source>
+            <translation>Dat is te lang om bij het bestand te bewaren. Probeer iets korters.</translation>
+        </message>
+        <message>
+            <source>The details couldn't be saved.</source>
+            <translation>De details kunnen niet worden opgeslagen.</translation>
         </message>
     </context>
     <context>

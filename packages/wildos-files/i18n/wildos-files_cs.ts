@@ -37,6 +37,135 @@
         </message>
     </context>
     <context>
+        <name>CloudBadge</name>
+        <message>
+            <source>Available when online</source>
+            <translation>Dostupné online</translation>
+        </message>
+        <message>
+            <source>Available on this device</source>
+            <translation>Dostupné na tomto zařízení</translation>
+        </message>
+        <message>
+            <source>Always available on this device</source>
+            <translation>Vždy dostupné na tomto zařízení</translation>
+        </message>
+        <message>
+            <source>Sync pending</source>
+            <translation>Čeká na synchronizaci</translation>
+        </message>
+    </context>
+    <context>
+        <name>CloudDriveDialog</name>
+        <message>
+            <source>Add a cloud drive</source>
+            <translation>Přidat cloudovou jednotku</translation>
+        </message>
+        <message>
+            <source>Your files show in a folder in Home and stay online until you open them.</source>
+            <translation>Vaše soubory se zobrazí ve složce v Domovské složce a zůstanou online, dokud je neotevřete.</translation>
+        </message>
+        <message>
+            <source>Sign in and allow access in your browser, then come back here.</source>
+            <translation>Přihlaste se a povolte přístup v prohlížeči, pak se sem vraťte.</translation>
+        </message>
+        <message>
+            <source>Connecting your drive…</source>
+            <translation>Připojování jednotky…</translation>
+        </message>
+        <message>
+            <source>A Microsoft account, personal or from work or school</source>
+            <translation>Účet Microsoft, osobní nebo pracovní či školní</translation>
+        </message>
+        <message>
+            <source>A Google account</source>
+            <translation>Účet Google</translation>
+        </message>
+        <message>
+            <source>A Dropbox account</source>
+            <translation>Účet Dropbox</translation>
+        </message>
+        <message>
+            <source>Waiting for you to sign in…</source>
+            <translation>Čeká se na vaše přihlášení…</translation>
+        </message>
+        <message>
+            <source>Opening %1…</source>
+            <translation>Otevírání: %1…</translation>
+        </message>
+        <message>
+            <source>If your browser didn't open, open this page in it: %1</source>
+            <translation>Pokud se prohlížeč neotevřel, otevřete v něm tuto stránku: %1</translation>
+        </message>
+        <message>
+            <source>Cloud drives need rclone, which is not installed on this PC.</source>
+            <translation>Cloudové jednotky potřebují rclone, který na tomto počítači není nainstalovaný.</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Zrušit</translation>
+        </message>
+        <message>
+            <source>Sign in</source>
+            <translation>Přihlásit se</translation>
+        </message>
+        <message>
+            <source>Open sign-in page</source>
+            <translation>Otevřít přihlašovací stránku</translation>
+        </message>
+    </context>
+    <context>
+        <name>CloudDrives</name>
+        <message>
+            <source>Cloud drives can't be used on this PC right now. Restart it and try again.</source>
+            <translation>Cloudové jednotky teď na tomto počítači nelze použít. Restartujte ho a zkuste to znovu.</translation>
+        </message>
+        <message>
+            <source>Cloud drives need rclone, which is not installed on this PC.</source>
+            <translation>Cloudové jednotky potřebují rclone, který na tomto počítači není nainstalovaný.</translation>
+        </message>
+        <message>
+            <source>You weren't signed in. Try again, and finish signing in in your browser.</source>
+            <translation>Nepřihlásili jste se. Zkuste to znovu a dokončete přihlášení v prohlížeči.</translation>
+        </message>
+        <message>
+            <source>You're signed in, but the drive couldn't connect. Check that you're online, then open it from the sidebar.</source>
+            <translation>Jste přihlášeni, ale jednotku se nepodařilo připojit. Zkontrolujte, že jste online, a pak ji otevřete z bočního panelu.</translation>
+        </message>
+        <message>
+            <source>There's no free folder for this drive in your Home folder.</source>
+            <translation>Ve vaší Domovské složce není pro tuto jednotku volná složka.</translation>
+        </message>
+        <message>
+            <source>The cloud drive couldn't be added. Try again in a moment.</source>
+            <translation>Cloudovou jednotku se nepodařilo přidat. Zkuste to znovu za chvíli.</translation>
+        </message>
+        <message>
+            <source>%1 can't connect because its folder in Home isn't empty. Move what is in it somewhere else, then try again.</source>
+            <translation>%1 se nemůže připojit, protože jeho složka v Domovské složce není prázdná. Přesuňte její obsah jinam a zkuste to znovu.</translation>
+        </message>
+        <message>
+            <source>%1 couldn't connect. Check that you're online and try again.</source>
+            <translation>%1 se nepodařilo připojit. Zkontrolujte, že jste online, a zkuste to znovu.</translation>
+        </message>
+        <message>
+            <source>%1 is still in use. Close any files or apps using it, then try again.</source>
+            <translation>%1 se pořád používá. Zavřete soubory a aplikace, které ho používají, a zkuste to znovu.</translation>
+        </message>
+        <message>
+            <source>Some files in %1 haven't finished uploading. Connect it and wait for them, then remove it.</source>
+            <translation>Některé soubory v %1 se ještě nedokončily nahrávat. Připojte jednotku, počkejte na ně a pak ji odeberte.</translation>
+        </message>
+        <message>
+            <source>%1 couldn't be removed. Try again in a moment.</source>
+            <translation>%1 se nepodařilo odebrat. Zkuste to znovu za chvíli.</translation>
+        </message>
+        <message>
+            <source>Some files are still uploading, so they stay on this PC until they're done.</source>
+            <translation>Některé soubory se ještě nahrávají, takže zůstanou na tomto počítači, dokud se nahrávání nedokončí.</translation>
+        </message>
+    </context>
+    <context>
         <name>CommandBar</name>
         <message>
             <source>New</source>
@@ -102,6 +231,18 @@
             <source>Rewind</source>
             <translation>Návrat v čase</translation>
         </message>
+        <message>
+            <source>Collection</source>
+            <translation>Kolekce</translation>
+        </message>
+        <message>
+            <source>Search options</source>
+            <translation>Možnosti hledání</translation>
+        </message>
+        <message>
+            <source>Close search</source>
+            <translation>Zavřít hledání</translation>
+        </message>
     </context>
     <context>
         <name>ComputerView</name>
@@ -140,6 +281,89 @@
         <message>
             <source>Eject %1</source>
             <translation>Vysunout %1</translation>
+        </message>
+    </context>
+    <context>
+        <name>CustomizePage</name>
+        <message>
+            <source>General items</source>
+            <translation>Obecné položky</translation>
+        </message>
+        <message>
+            <source>Documents</source>
+            <translation>Dokumenty</translation>
+        </message>
+        <message>
+            <source>Pictures</source>
+            <translation>Obrázky</translation>
+        </message>
+        <message>
+            <source>Music</source>
+            <translation>Hudba</translation>
+        </message>
+        <message>
+            <source>Videos</source>
+            <translation>Videa</translation>
+        </message>
+        <message>
+            <source>What kind of folder do you want?</source>
+            <translation>Jaký typ složky požadujete?</translation>
+        </message>
+        <message>
+            <source>Optimise this folder for</source>
+            <translation>Optimalizovat tuto složku pro</translation>
+        </message>
+        <message>
+            <source>Also apply this template to all subfolders</source>
+            <translation>Použít tuto šablonu také pro všechny podsložky</translation>
+        </message>
+        <message>
+            <source>Opens with the view chosen for photo and video folders, large icons unless another was applied to all of them.</source>
+            <translation>Otevře se v zobrazení zvoleném pro složky s fotkami a videi, tedy s velkými ikonami, pokud jste pro všechny takové složky nepoužili jiné.</translation>
+        </message>
+        <message>
+            <source>Opens with the view chosen for everyday folders, medium icons unless another was applied to all of them.</source>
+            <translation>Otevře se v zobrazení zvoleném pro běžné složky, tedy se středními ikonami, pokud jste pro všechny takové složky nepoužili jiné.</translation>
+        </message>
+        <message>
+            <source>Folder pictures</source>
+            <translation>Obrázky složek</translation>
+        </message>
+        <message>
+            <source>Choose a picture to show on this folder's icon in large icon views.</source>
+            <translation>Vyberte obrázek, který se zobrazí na ikoně této složky v zobrazeních s velkými ikonami.</translation>
+        </message>
+        <message>
+            <source>Choose file…</source>
+            <translation>Zvolit soubor…</translation>
+        </message>
+        <message>
+            <source>Restore default</source>
+            <translation>Obnovit výchozí</translation>
+        </message>
+        <message>
+            <source>Folder icons</source>
+            <translation>Ikony složek</translation>
+        </message>
+        <message>
+            <source>Change the icon the folder shows in every view. Other apps that follow KDE's folder settings show it too.</source>
+            <translation>Změňte ikonu, kterou složka zobrazuje ve všech zobrazeních. Zobrazí ji i další aplikace, které se řídí nastavením složek KDE.</translation>
+        </message>
+        <message>
+            <source>Change icon…</source>
+            <translation>Změnit ikonu…</translation>
+        </message>
+        <message>
+            <source>Restore defaults</source>
+            <translation>Obnovit výchozí</translation>
+        </message>
+        <message>
+            <source>Icons</source>
+            <translation>Ikony</translation>
+        </message>
+        <message>
+            <source>Browse…</source>
+            <translation>Procházet…</translation>
         </message>
     </context>
     <context>
@@ -341,6 +565,14 @@
             <source>%1 could not be disconnected. Try again in a moment.</source>
             <translation>%1 nelze odpojit. Zkuste to za chvíli znovu.</translation>
         </message>
+        <message>
+            <source>Cloud</source>
+            <translation>Cloud</translation>
+        </message>
+        <message>
+            <source>Portable device</source>
+            <translation>Přenosné zařízení</translation>
+        </message>
     </context>
     <context>
         <name>EmptyState</name>
@@ -375,6 +607,10 @@
         <message>
             <source>Continue</source>
             <translation>Pokračovat</translation>
+        </message>
+        <message>
+            <source>No pictures or videos here yet. Add folders with Collection &gt; Manage collection.</source>
+            <translation>Zatím tu nejsou žádné obrázky ani videa. Přidejte složky přes Kolekce &gt; Spravovat kolekci.</translation>
         </message>
     </context>
     <context>
@@ -843,6 +1079,10 @@
                 <numerusform>%n odkazů na složky tam nešlo přesunout, protože to místo nemůže obsahovat odkazy. Zůstaly tam, kde byly.</numerusform>
             </translation>
         </message>
+        <message>
+            <source>You cannot save in this folder, so the compressed file has nowhere to go. Copy the items somewhere of yours first.</source>
+            <translation>Do této složky nemůžete ukládat, takže komprimovaný soubor nemá kam jít. Nejdřív zkopírujte položky do některé ze svých složek.</translation>
+        </message>
     </context>
     <context>
         <name>FilesView</name>
@@ -1075,14 +1315,6 @@
             <translation>Extrahovat sem</translation>
         </message>
         <message>
-            <source>Compress to ZIP file</source>
-            <translation>Komprimovat do souboru ZIP</translation>
-        </message>
-        <message>
-            <source>Compress…</source>
-            <translation>Komprimovat…</translation>
-        </message>
-        <message>
             <source>Remove personal details</source>
             <translation>Odebrat osobní údaje</translation>
         </message>
@@ -1283,10 +1515,6 @@
             <translation>Vymazat historii aplikace Soubory?</translation>
         </message>
         <message>
-            <source>Home will forget the files you opened recently and the folders you open most. Start's recommended files are cleared too. Your files and favourites stay as they are.</source>
-            <translation>Domů zapomene soubory, které jste nedávno otevřeli, a složky, které otevíráte nejčastěji. Vymažou se i doporučené soubory v nabídce Start. Vaše soubory a oblíbené položky zůstanou beze změny.</translation>
-        </message>
-        <message>
             <source>Clear</source>
             <translation>Vymazat</translation>
         </message>
@@ -1297,6 +1525,269 @@
         <message>
             <source>Move down</source>
             <translation>Posunout dolů</translation>
+        </message>
+        <message>
+            <source>Compact view</source>
+            <translation>Kompaktní zobrazení</translation>
+        </message>
+        <message>
+            <source>Navigation pane</source>
+            <translation>Navigační podokno</translation>
+        </message>
+        <message>
+            <source>Preview pane</source>
+            <translation>Podokno náhledu</translation>
+        </message>
+        <message>
+            <source>Status bar</source>
+            <translation>Stavový řádek</translation>
+        </message>
+        <message>
+            <source>Expand to open folder</source>
+            <translation>Rozbalit do otevřené složky</translation>
+        </message>
+        <message>
+            <source>Show all folders</source>
+            <translation>Zobrazit všechny složky</translation>
+        </message>
+        <message>
+            <source>Rating</source>
+            <translation>Hodnocení</translation>
+        </message>
+        <message>
+            <source>Tags</source>
+            <translation>Značky</translation>
+        </message>
+        <message>
+            <source>Add a cloud drive…</source>
+            <translation>Přidat cloudovou jednotku…</translation>
+        </message>
+        <message>
+            <source>Calendar</source>
+            <translation>Kalendář</translation>
+        </message>
+        <message>
+            <source>Contact</source>
+            <translation>Kontakt</translation>
+        </message>
+        <message>
+            <source>Document</source>
+            <translation>Dokument</translation>
+        </message>
+        <message>
+            <source>Email</source>
+            <translation>E-mail</translation>
+        </message>
+        <message>
+            <source>Link</source>
+            <translation>Odkaz</translation>
+        </message>
+        <message>
+            <source>Music</source>
+            <translation>Hudba</translation>
+        </message>
+        <message>
+            <source>Picture</source>
+            <translation>Obrázek</translation>
+        </message>
+        <message>
+            <source>Playlist</source>
+            <translation>Seznam stop</translation>
+        </message>
+        <message>
+            <source>Program</source>
+            <translation>Program</translation>
+        </message>
+        <message>
+            <source>Video</source>
+            <translation>Video</translation>
+        </message>
+        <message>
+            <source>Today</source>
+            <translation>Dnes</translation>
+        </message>
+        <message>
+            <source>Yesterday</source>
+            <translation>Včera</translation>
+        </message>
+        <message>
+            <source>This week</source>
+            <translation>Tento týden</translation>
+        </message>
+        <message>
+            <source>Last week</source>
+            <translation>Minulý týden</translation>
+        </message>
+        <message>
+            <source>This month</source>
+            <translation>Tento měsíc</translation>
+        </message>
+        <message>
+            <source>Last month</source>
+            <translation>Minulý měsíc</translation>
+        </message>
+        <message>
+            <source>This year</source>
+            <translation>Tento rok</translation>
+        </message>
+        <message>
+            <source>Last year</source>
+            <translation>Minulý rok</translation>
+        </message>
+        <message>
+            <source>Empty (0 KB)</source>
+            <translation>Prázdné (0 KB)</translation>
+        </message>
+        <message>
+            <source>Tiny (0 to 16 KB)</source>
+            <translation>Velmi malé (0 až 16 KB)</translation>
+        </message>
+        <message>
+            <source>Small (16 KB to 1 MB)</source>
+            <translation>Malé (16 KB až 1 MB)</translation>
+        </message>
+        <message>
+            <source>Medium (1 to 128 MB)</source>
+            <translation>Střední (1 až 128 MB)</translation>
+        </message>
+        <message>
+            <source>Large (128 MB to 1 GB)</source>
+            <translation>Velké (128 MB až 1 GB)</translation>
+        </message>
+        <message>
+            <source>Huge (1 to 4 GB)</source>
+            <translation>Obrovské (1 až 4 GB)</translation>
+        </message>
+        <message>
+            <source>Gigantic (over 4 GB)</source>
+            <translation>Gigantické (více než 4 GB)</translation>
+        </message>
+        <message>
+            <source>Folder path</source>
+            <translation>Cesta ke složce</translation>
+        </message>
+        <message>
+            <source>Clear search history</source>
+            <translation>Vymazat historii hledání</translation>
+        </message>
+        <message>
+            <source>Kind</source>
+            <translation>Druh</translation>
+        </message>
+        <message>
+            <source>Other properties</source>
+            <translation>Další vlastnosti</translation>
+        </message>
+        <message>
+            <source>Recent searches</source>
+            <translation>Poslední hledání</translation>
+        </message>
+        <message>
+            <source>Advanced options</source>
+            <translation>Upřesňující možnosti</translation>
+        </message>
+        <message>
+            <source>File contents</source>
+            <translation>Obsah souborů</translation>
+        </message>
+        <message>
+            <source>Change indexed locations</source>
+            <translation>Změnit indexovaná umístění</translation>
+        </message>
+        <message>
+            <source>Connect</source>
+            <translation>Připojit</translation>
+        </message>
+        <message>
+            <source>Remove</source>
+            <translation>Odebrat</translation>
+        </message>
+        <message>
+            <source>Move tab to new window</source>
+            <translation>Přesunout kartu do nového okna</translation>
+        </message>
+        <message>
+            <source>Always keep on this device</source>
+            <translation>Vždy uchovávat na tomto zařízení</translation>
+        </message>
+        <message>
+            <source>Free up space</source>
+            <translation>Uvolnit místo</translation>
+        </message>
+        <message>
+            <source>ZIP File</source>
+            <translation>Soubor ZIP</translation>
+        </message>
+        <message>
+            <source>7z File</source>
+            <translation>Soubor 7z</translation>
+        </message>
+        <message>
+            <source>TAR File</source>
+            <translation>Soubor TAR</translation>
+        </message>
+        <message>
+            <source>Additional options</source>
+            <translation>Další možnosti</translation>
+        </message>
+        <message>
+            <source>Compress to</source>
+            <translation>Komprimovat do</translation>
+        </message>
+        <message>
+            <source>Manage collection</source>
+            <translation>Spravovat kolekci</translation>
+        </message>
+        <message>
+            <source>Collapse</source>
+            <translation>Sbalit</translation>
+        </message>
+        <message>
+            <source>Expand</source>
+            <translation>Rozbalit</translation>
+        </message>
+        <message>
+            <source>All collections</source>
+            <translation>Všechny kolekce</translation>
+        </message>
+        <message>
+            <source>Pane width</source>
+            <translation>Šířka podokna</translation>
+        </message>
+        <message>
+            <source>Home will forget the files you opened recently and the folders you open most. Start's recommended files and recent searches are cleared too. Your files and favourites stay as they are.</source>
+            <translation>Domovská složka zapomene nedávno otevřené soubory a nejčastěji otevírané složky. Vymažou se také doporučené soubory v nabídce Start a poslední hledání. Vaše soubory a oblíbené položky zůstanou beze změny.</translation>
+        </message>
+        <message>
+            <source>Remove this cloud drive?</source>
+            <translation>Odebrat tuto cloudovou jednotku?</translation>
+        </message>
+        <message>
+            <source>Files will sign out of it and forget the copies kept on this PC. Everything stays in the cloud, and you can add the drive again at any time.</source>
+            <translation>Aplikace Soubory se z ní odhlásí a zapomene kopie uložené na tomto počítači. Vše zůstane v cloudu a jednotku můžete kdykoli přidat znovu.</translation>
+        </message>
+    </context>
+    <context>
+        <name>FolderLook</name>
+        <message>
+            <source>Pictures (%1)</source>
+            <translation>Obrázky (%1)</translation>
+        </message>
+        <message>
+            <source>Choose a picture for this folder</source>
+            <translation>Vyberte obrázek pro tuto složku</translation>
+        </message>
+        <message>
+            <source>That file isn't a picture Files can show.</source>
+            <translation>Tento soubor není obrázek, který aplikace Soubory umí zobrazit.</translation>
+        </message>
+        <message>
+            <source>Choose an icon for this folder</source>
+            <translation>Vyberte ikonu pro tuto složku</translation>
+        </message>
+        <message>
+            <source>The picture couldn't be copied into the folder.</source>
+            <translation>Obrázek se nepodařilo zkopírovat do složky.</translation>
         </message>
     </context>
     <context>
@@ -1549,6 +2040,73 @@
             <source>Recent</source>
             <translation>Nedávné</translation>
         </message>
+        <message>
+            <source>Tags</source>
+            <translation>Značky</translation>
+        </message>
+        <message>
+            <source>Rating</source>
+            <translation>Hodnocení</translation>
+        </message>
+        <message>
+            <source>Gallery</source>
+            <translation>Galerie</translation>
+        </message>
+        <message>
+            <source>Date taken</source>
+            <translation>Datum pořízení</translation>
+        </message>
+        <message>
+            <source>Cloud drive</source>
+            <translation>Cloudová jednotka</translation>
+        </message>
+        <message>
+            <source>Portable device</source>
+            <translation>Přenosné zařízení</translation>
+        </message>
+        <message>
+            <source>Files stay online until you open them</source>
+            <translation>Soubory zůstávají online, dokud je neotevřete</translation>
+        </message>
+        <message>
+            <source>Disconnected, open it to connect</source>
+            <translation>Odpojeno, otevřete ji pro připojení</translation>
+        </message>
+        <message>
+            <source>Connected by USB</source>
+            <translation>Připojeno přes USB</translation>
+        </message>
+        <message>
+            <source>Unrated</source>
+            <translation>Bez hodnocení</translation>
+        </message>
+        <message>
+            <source>1 star</source>
+            <translation>1 hvězdička</translation>
+        </message>
+        <message numerus="yes">
+            <source>%Ln stars</source>
+            <translation>
+                <numerusform>%Ln hvězdička</numerusform>
+                <numerusform>%Ln hvězdičky</numerusform>
+                <numerusform>%Ln hvězdiček</numerusform>
+            </translation>
+        </message>
+        <message>
+            <source>Unspecified</source>
+            <translation>Neurčeno</translation>
+        </message>
+        <message>
+            <source>Date unknown</source>
+            <translation>Datum neznámé</translation>
+        </message>
+    </context>
+    <context>
+        <name>FolderTree</name>
+        <message>
+            <source>Desktop</source>
+            <translation>Plocha</translation>
+        </message>
     </context>
     <context>
         <name>Format</name>
@@ -1790,6 +2348,59 @@
         </message>
     </context>
     <context>
+        <name>Gallery</name>
+        <message>
+            <source>Pictures</source>
+            <translation>Obrázky</translation>
+        </message>
+        <message>
+            <source>Add folder to Gallery</source>
+            <translation>Přidat složku do Galerie</translation>
+        </message>
+    </context>
+    <context>
+        <name>GalleryCollectionDialog</name>
+        <message>
+            <source>Gallery locations</source>
+            <translation>Umístění Galerie</translation>
+        </message>
+        <message>
+            <source>Gallery shows the pictures and videos in these folders and every folder inside them.</source>
+            <translation>Galerie zobrazuje obrázky a videa v těchto složkách a ve všech složkách uvnitř nich.</translation>
+        </message>
+        <message>
+            <source>No folders yet.</source>
+            <translation>Zatím žádné složky.</translation>
+        </message>
+        <message>
+            <source>Remove</source>
+            <translation>Odebrat</translation>
+        </message>
+        <message>
+            <source>Remove %1</source>
+            <translation>Odebrat %1</translation>
+        </message>
+        <message>
+            <source>Add folder</source>
+            <translation>Přidat složku</translation>
+        </message>
+        <message>
+            <source>Done</source>
+            <translation>Hotovo</translation>
+        </message>
+    </context>
+    <context>
+        <name>GalleryView</name>
+        <message>
+            <source>%1, %2</source>
+            <translation>%1, %2</translation>
+        </message>
+        <message>
+            <source>Timeline</source>
+            <translation>Časová osa</translation>
+        </message>
+    </context>
+    <context>
         <name>GroupHeader</name>
         <message>
             <source>%1, %2</source>
@@ -2025,6 +2636,17 @@
         </message>
     </context>
     <context>
+        <name>Permissions</name>
+        <message>
+            <source>Everyone else</source>
+            <translation>Všichni ostatní</translation>
+        </message>
+        <message>
+            <source>The permissions couldn't be changed. You may need an administrator's permission.</source>
+            <translation>Oprávnění se nepodařilo změnit. Možná potřebujete oprávnění správce.</translation>
+        </message>
+    </context>
+    <context>
         <name>PlacesModel</name>
         <message>
             <source>Home</source>
@@ -2065,6 +2687,56 @@
         <message>
             <source>Phone</source>
             <translation>Telefon</translation>
+        </message>
+        <message>
+            <source>Gallery</source>
+            <translation>Galerie</translation>
+        </message>
+    </context>
+    <context>
+        <name>PreviewArea</name>
+        <message>
+            <source>Loading preview…</source>
+            <translation>Načítání náhledu…</translation>
+        </message>
+        <message>
+            <source>Pause</source>
+            <translation>Pozastavit</translation>
+        </message>
+        <message>
+            <source>Play</source>
+            <translation>Přehrát</translation>
+        </message>
+        <message>
+            <source>Position</source>
+            <translation>Pozice</translation>
+        </message>
+        <message>
+            <source>This cannot be played here.</source>
+            <translation>Tohle tady nejde přehrát.</translation>
+        </message>
+        <message>
+            <source>Showing the first 200 KB. Open the file to read the rest.</source>
+            <translation>Zobrazuje se prvních 200 KB. Zbytek si přečtete po otevření souboru.</translation>
+        </message>
+        <message>
+            <source>No preview available.</source>
+            <translation>Náhled není k dispozici.</translation>
+        </message>
+        <message>
+            <source>Modified %1</source>
+            <translation>Změněno %1</translation>
+        </message>
+    </context>
+    <context>
+        <name>PreviewPane</name>
+        <message>
+            <source>Select a single file to preview.</source>
+            <translation>Vyberte jeden soubor, abyste zobrazili jeho náhled.</translation>
+        </message>
+        <message>
+            <source>Select a file to preview.</source>
+            <translation>Vyberte soubor, abyste zobrazili jeho náhled.</translation>
         </message>
     </context>
     <context>
@@ -2212,18 +2884,6 @@
             <translation>Změnit, kdo ho může otevřít</translation>
         </message>
         <message>
-            <source>On this computer</source>
-            <translation>V tomto počítači</translation>
-        </message>
-        <message>
-            <source>Other people who use this computer can open it</source>
-            <translation>Ostatní lidé, kteří tento počítač používají, ho mohou otevřít</translation>
-        </message>
-        <message>
-            <source>Only %1, who owns it, can change this.</source>
-            <translation>Změnit to může jen %1, který ho vlastní.</translation>
-        </message>
-        <message>
             <source>On your network</source>
             <translation>V síti</translation>
         </message>
@@ -2279,6 +2939,18 @@
             <source>OK</source>
             <translation>OK</translation>
         </message>
+        <message>
+            <source>Digital Signatures</source>
+            <translation>Digitální podpisy</translation>
+        </message>
+        <message>
+            <source>Security</source>
+            <translation>Zabezpečení</translation>
+        </message>
+        <message>
+            <source>Customise</source>
+            <translation>Vlastní nastavení</translation>
+        </message>
     </context>
     <context>
         <name>QuickAccess</name>
@@ -2308,30 +2980,6 @@
         <message>
             <source>Open with…</source>
             <translation>Otevřít v programu…</translation>
-        </message>
-        <message>
-            <source>Pause</source>
-            <translation>Pozastavit</translation>
-        </message>
-        <message>
-            <source>Play</source>
-            <translation>Přehrát</translation>
-        </message>
-        <message>
-            <source>Position</source>
-            <translation>Pozice</translation>
-        </message>
-        <message>
-            <source>This cannot be played here.</source>
-            <translation>Toto se tady nedá přehrát.</translation>
-        </message>
-        <message>
-            <source>Showing the first 200 KB. Open the file to read the rest.</source>
-            <translation>Zobrazuje se prvních 200 KB. Zbytek si přečtete po otevření souboru.</translation>
-        </message>
-        <message>
-            <source>Modified %1</source>
-            <translation>Změněno %1</translation>
         </message>
     </context>
     <context>
@@ -2611,6 +3259,117 @@
         </message>
     </context>
     <context>
+        <name>SecurityPage</name>
+        <message>
+            <source>Full control</source>
+            <translation>Úplné řízení</translation>
+        </message>
+        <message>
+            <source>Modify</source>
+            <translation>Změnit</translation>
+        </message>
+        <message>
+            <source>Read &amp; execute</source>
+            <translation>Číst a spouštět</translation>
+        </message>
+        <message>
+            <source>Read</source>
+            <translation>Číst</translation>
+        </message>
+        <message>
+            <source>Write</source>
+            <translation>Zapisovat</translation>
+        </message>
+        <message>
+            <source>This drive doesn't keep Linux permissions, so everyone who can open the drive can open and change what is on it. Drives formatted as FAT32, exFAT or NTFS, and network folders, work this way.</source>
+            <translation>Tato jednotka neuchovává oprávnění systému Linux, takže každý, kdo ji může otevřít, může otevírat a měnit její obsah. Takto fungují jednotky naformátované jako FAT32, exFAT nebo NTFS a síťové složky.</translation>
+        </message>
+        <message>
+            <source>Permissions can only be shown for items stored on this computer.</source>
+            <translation>Oprávnění lze zobrazit jen u položek uložených na tomto počítači.</translation>
+        </message>
+        <message>
+            <source>Object name</source>
+            <translation>Název objektu</translation>
+        </message>
+        <message>
+            <source>Owner</source>
+            <translation>Vlastník</translation>
+        </message>
+        <message>
+            <source>Change</source>
+            <translation>Změnit</translation>
+        </message>
+        <message>
+            <source>No one else has an account on this computer</source>
+            <translation>Nikdo jiný nemá na tomto počítači účet</translation>
+        </message>
+        <message>
+            <source>Group or user names</source>
+            <translation>Názvy skupin nebo uživatelů</translation>
+        </message>
+        <message>
+            <source>%1, owner</source>
+            <translation>%1, vlastník</translation>
+        </message>
+        <message>
+            <source>%1, the item's group</source>
+            <translation>%1, skupina položky</translation>
+        </message>
+        <message>
+            <source>Add…</source>
+            <translation>Přidat…</translation>
+        </message>
+        <message>
+            <source>Everyone on this computer is already listed</source>
+            <translation>Všichni na tomto počítači už jsou v seznamu</translation>
+        </message>
+        <message>
+            <source>Remove</source>
+            <translation>Odebrat</translation>
+        </message>
+        <message>
+            <source>Permissions for %1</source>
+            <translation>Oprávnění pro %1</translation>
+        </message>
+        <message>
+            <source>everyone else</source>
+            <translation>ostatní</translation>
+        </message>
+        <message>
+            <source>Allow</source>
+            <translation>Povolit</translation>
+        </message>
+        <message>
+            <source>Allow %1</source>
+            <translation>Povolit: %1</translation>
+        </message>
+        <message>
+            <source>Administrators can always open and change it.</source>
+            <translation>Správci ji můžou vždy otevřít a změnit.</translation>
+        </message>
+        <message>
+            <source>Only %1, who owns it, can change the permissions of the people and groups added to it.</source>
+            <translation>Oprávnění lidí a skupin, které jsou k ní přidané, může měnit jen %1, který ji vlastní.</translation>
+        </message>
+        <message>
+            <source>To change permissions, select Edit.</source>
+            <translation>Pokud chcete změnit oprávnění, vyberte Upravit.</translation>
+        </message>
+        <message>
+            <source>Edit…</source>
+            <translation>Upravit…</translation>
+        </message>
+        <message>
+            <source>Your changes are kept when you select OK, after an administrator's password.</source>
+            <translation>Změny se uloží, když vyberete OK a zadáte heslo správce.</translation>
+        </message>
+        <message>
+            <source>Your changes are kept when you select OK.</source>
+            <translation>Změny se uloží, když vyberete OK.</translation>
+        </message>
+    </context>
+    <context>
         <name>Sharer</name>
         <message>
             <source>That way of sharing is not available any more. Pick another from the Share menu.</source>
@@ -2674,6 +3433,80 @@
             <source>Sidebar width</source>
             <translation>Šířka postranního panelu</translation>
         </message>
+        <message>
+            <source>Expanded</source>
+            <translation>Rozbaleno</translation>
+        </message>
+        <message>
+            <source>Collapsed</source>
+            <translation>Sbaleno</translation>
+        </message>
+    </context>
+    <context>
+        <name>SignaturesPage</name>
+        <message>
+            <source>Signature list</source>
+            <translation>Seznam podpisů</translation>
+        </message>
+        <message>
+            <source>Name of signer</source>
+            <translation>Jméno podepisujícího</translation>
+        </message>
+        <message>
+            <source>Digest algorithm</source>
+            <translation>Algoritmus hash</translation>
+        </message>
+        <message>
+            <source>Timestamp</source>
+            <translation>Časové razítko</translation>
+        </message>
+        <message>
+            <source>Not available</source>
+            <translation>Není k dispozici</translation>
+        </message>
+        <message>
+            <source>This digital signature is OK.</source>
+            <translation>Tento digitální podpis je v pořádku.</translation>
+        </message>
+        <message>
+            <source>This digital signature is not valid. The file may have been changed since it was signed, or the signer isn't one Wild OS trusts.</source>
+            <translation>Tento digitální podpis není platný. Soubor mohl být od podepsání změněn nebo Wild OS nedůvěřuje podepisujícímu.</translation>
+        </message>
+        <message>
+            <source>Signed by</source>
+            <translation>Podepsal</translation>
+        </message>
+        <message>
+            <source>Issued by</source>
+            <translation>Vystavitel</translation>
+        </message>
+        <message>
+            <source>Signing time</source>
+            <translation>Čas podpisu</translation>
+        </message>
+        <message>
+            <source>Checked against the certificate authorities Wild OS trusts, without going online, so a certificate withdrawn since is not caught.</source>
+            <translation>Ověřeno vůči certifikačním autoritám, kterým Wild OS důvěřuje, bez připojení k internetu, takže certifikát odvolaný od té doby se nezjistí.</translation>
+        </message>
+    </context>
+    <context>
+        <name>Stars</name>
+        <message>
+            <source>Rating</source>
+            <translation>Hodnocení</translation>
+        </message>
+        <message>
+            <source>Multiple values</source>
+            <translation>Více hodnot</translation>
+        </message>
+        <message>
+            <source>%1 of 5 stars</source>
+            <translation>%1 z 5 hvězdiček</translation>
+        </message>
+        <message>
+            <source>Unrated</source>
+            <translation>Bez hodnocení</translation>
+        </message>
     </context>
     <context>
         <name>StatusBar</name>
@@ -2712,6 +3545,99 @@
                 <numerusform>Vybrány %Ln položky</numerusform>
                 <numerusform>Vybráno %Ln položek</numerusform>
             </translation>
+        </message>
+        <message>
+            <source>Showing the first %L1 results. Add words or filters to narrow the search.</source>
+            <translation>Zobrazuje se prvních %L1 výsledků. Přidejte slova nebo filtry, abyste hledání zúžili.</translation>
+        </message>
+    </context>
+    <context>
+        <name>TagsField</name>
+        <message>
+            <source>Add a tag</source>
+            <translation>Přidat značku</translation>
+        </message>
+        <message>
+            <source>Remove %1</source>
+            <translation>Odebrat %1</translation>
+        </message>
+        <message>
+            <source>Tags</source>
+            <translation>Značky</translation>
+        </message>
+        <message>
+            <source>Suggested tags</source>
+            <translation>Navrhované značky</translation>
+        </message>
+    </context>
+    <context>
+        <name>UserDetails</name>
+        <message>
+            <source>(Multiple values)</source>
+            <translation>(Více hodnot)</translation>
+        </message>
+        <message>
+            <source>Title</source>
+            <translation>Název</translation>
+        </message>
+        <message>
+            <source>Add a title</source>
+            <translation>Přidat název</translation>
+        </message>
+        <message>
+            <source>Rating</source>
+            <translation>Hodnocení</translation>
+        </message>
+        <message>
+            <source>Tags</source>
+            <translation>Značky</translation>
+        </message>
+        <message>
+            <source>Add a tag</source>
+            <translation>Přidat značku</translation>
+        </message>
+        <message>
+            <source>Comments</source>
+            <translation>Komentáře</translation>
+        </message>
+        <message>
+            <source>Add comments</source>
+            <translation>Přidat komentáře</translation>
+        </message>
+        <message>
+            <source>Authors</source>
+            <translation>Autoři</translation>
+        </message>
+        <message>
+            <source>Add an author</source>
+            <translation>Přidat autora</translation>
+        </message>
+    </context>
+    <context>
+        <name>UserMeta</name>
+        <message>
+            <source>Tags, ratings and comments can only be kept on items stored on this computer.</source>
+            <translation>Značky, hodnocení a komentáře lze uchovávat jen u položek uložených na tomto počítači.</translation>
+        </message>
+        <message>
+            <source>This drive can't keep tags, ratings or comments. Drives formatted as FAT32 or exFAT, and network folders, have nowhere to store them.</source>
+            <translation>Tato jednotka nedokáže uchovávat značky, hodnocení ani komentáře. Jednotky naformátované jako FAT32 nebo exFAT a síťové složky je nemají kam uložit.</translation>
+        </message>
+        <message>
+            <source>You can't change this item, so its tags and rating can't be changed either.</source>
+            <translation>Tuto položku nemůžete měnit, takže nejde změnit ani její značky a hodnocení.</translation>
+        </message>
+        <message>
+            <source>You can't change some of these items, so their tags and ratings can't be changed either.</source>
+            <translation>Některé z těchto položek nemůžete měnit, takže nejde změnit ani jejich značky a hodnocení.</translation>
+        </message>
+        <message>
+            <source>That is too long to keep with the file. Try something shorter.</source>
+            <translation>To je příliš dlouhé na uložení se souborem. Zkuste něco kratšího.</translation>
+        </message>
+        <message>
+            <source>The details couldn't be saved.</source>
+            <translation>Podrobnosti se nepodařilo uložit.</translation>
         </message>
     </context>
     <context>

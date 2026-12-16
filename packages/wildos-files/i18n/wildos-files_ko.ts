@@ -37,6 +37,135 @@
         </message>
     </context>
     <context>
+        <name>CloudBadge</name>
+        <message>
+            <source>Available when online</source>
+            <translation>온라인일 때 사용 가능</translation>
+        </message>
+        <message>
+            <source>Available on this device</source>
+            <translation>이 장치에서 사용 가능</translation>
+        </message>
+        <message>
+            <source>Always available on this device</source>
+            <translation>이 장치에서 항상 사용 가능</translation>
+        </message>
+        <message>
+            <source>Sync pending</source>
+            <translation>동기화 보류 중</translation>
+        </message>
+    </context>
+    <context>
+        <name>CloudDriveDialog</name>
+        <message>
+            <source>Add a cloud drive</source>
+            <translation>클라우드 드라이브 추가</translation>
+        </message>
+        <message>
+            <source>Your files show in a folder in Home and stay online until you open them.</source>
+            <translation>파일은 홈의 폴더에 표시되며 열기 전까지는 온라인에 유지됩니다.</translation>
+        </message>
+        <message>
+            <source>Sign in and allow access in your browser, then come back here.</source>
+            <translation>브라우저에서 로그인하고 액세스를 허용한 다음 여기로 돌아오세요.</translation>
+        </message>
+        <message>
+            <source>Connecting your drive…</source>
+            <translation>드라이브에 연결하는 중…</translation>
+        </message>
+        <message>
+            <source>A Microsoft account, personal or from work or school</source>
+            <translation>Microsoft 계정(개인 계정 또는 회사나 학교 계정)</translation>
+        </message>
+        <message>
+            <source>A Google account</source>
+            <translation>Google 계정</translation>
+        </message>
+        <message>
+            <source>A Dropbox account</source>
+            <translation>Dropbox 계정</translation>
+        </message>
+        <message>
+            <source>Waiting for you to sign in…</source>
+            <translation>로그인을 기다리는 중…</translation>
+        </message>
+        <message>
+            <source>Opening %1…</source>
+            <translation>%1 여는 중…</translation>
+        </message>
+        <message>
+            <source>If your browser didn't open, open this page in it: %1</source>
+            <translation>브라우저가 열리지 않으면 브라우저에서 이 페이지를 여세요: %1</translation>
+        </message>
+        <message>
+            <source>Cloud drives need rclone, which is not installed on this PC.</source>
+            <translation>클라우드 드라이브에는 rclone이 필요하지만 이 PC에 설치되어 있지 않습니다.</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>취소</translation>
+        </message>
+        <message>
+            <source>Sign in</source>
+            <translation>로그인</translation>
+        </message>
+        <message>
+            <source>Open sign-in page</source>
+            <translation>로그인 페이지 열기</translation>
+        </message>
+    </context>
+    <context>
+        <name>CloudDrives</name>
+        <message>
+            <source>Cloud drives can't be used on this PC right now. Restart it and try again.</source>
+            <translation>지금은 이 PC에서 클라우드 드라이브를 사용할 수 없습니다. PC를 다시 시작한 후 다시 시도하세요.</translation>
+        </message>
+        <message>
+            <source>Cloud drives need rclone, which is not installed on this PC.</source>
+            <translation>클라우드 드라이브에는 rclone이 필요하지만 이 PC에 설치되어 있지 않습니다.</translation>
+        </message>
+        <message>
+            <source>You weren't signed in. Try again, and finish signing in in your browser.</source>
+            <translation>로그인되지 않았습니다. 다시 시도하고 브라우저에서 로그인을 완료하세요.</translation>
+        </message>
+        <message>
+            <source>You're signed in, but the drive couldn't connect. Check that you're online, then open it from the sidebar.</source>
+            <translation>로그인은 되었지만 드라이브에 연결할 수 없습니다. 온라인 상태인지 확인한 후 사이드바에서 여세요.</translation>
+        </message>
+        <message>
+            <source>There's no free folder for this drive in your Home folder.</source>
+            <translation>홈 폴더에 이 드라이브에 사용할 빈 폴더가 없습니다.</translation>
+        </message>
+        <message>
+            <source>The cloud drive couldn't be added. Try again in a moment.</source>
+            <translation>클라우드 드라이브를 추가할 수 없습니다. 잠시 후 다시 시도하세요.</translation>
+        </message>
+        <message>
+            <source>%1 can't connect because its folder in Home isn't empty. Move what is in it somewhere else, then try again.</source>
+            <translation>홈에 있는 %1의 폴더가 비어 있지 않아 연결할 수 없습니다. 폴더 안의 항목을 다른 곳으로 옮긴 후 다시 시도하세요.</translation>
+        </message>
+        <message>
+            <source>%1 couldn't connect. Check that you're online and try again.</source>
+            <translation>%1에 연결할 수 없습니다. 온라인 상태인지 확인하고 다시 시도하세요.</translation>
+        </message>
+        <message>
+            <source>%1 is still in use. Close any files or apps using it, then try again.</source>
+            <translation>%1이(가) 아직 사용 중입니다. 사용 중인 파일이나 앱을 닫은 후 다시 시도하세요.</translation>
+        </message>
+        <message>
+            <source>Some files in %1 haven't finished uploading. Connect it and wait for them, then remove it.</source>
+            <translation>%1의 일부 파일이 아직 업로드되지 않았습니다. 연결하여 업로드가 끝날 때까지 기다린 후 제거하세요.</translation>
+        </message>
+        <message>
+            <source>%1 couldn't be removed. Try again in a moment.</source>
+            <translation>%1을(를) 제거할 수 없습니다. 잠시 후 다시 시도하세요.</translation>
+        </message>
+        <message>
+            <source>Some files are still uploading, so they stay on this PC until they're done.</source>
+            <translation>일부 파일은 아직 업로드 중이므로 완료될 때까지 이 PC에 남아 있습니다.</translation>
+        </message>
+    </context>
+    <context>
         <name>CommandBar</name>
         <message>
             <source>New</source>
@@ -102,6 +231,18 @@
             <source>Rewind</source>
             <translation>되감기</translation>
         </message>
+        <message>
+            <source>Collection</source>
+            <translation>컬렉션</translation>
+        </message>
+        <message>
+            <source>Search options</source>
+            <translation>검색 옵션</translation>
+        </message>
+        <message>
+            <source>Close search</source>
+            <translation>검색 닫기</translation>
+        </message>
     </context>
     <context>
         <name>ComputerView</name>
@@ -140,6 +281,89 @@
         <message>
             <source>Eject %1</source>
             <translation>%1 꺼내기</translation>
+        </message>
+    </context>
+    <context>
+        <name>CustomizePage</name>
+        <message>
+            <source>General items</source>
+            <translation>일반 항목</translation>
+        </message>
+        <message>
+            <source>Documents</source>
+            <translation>문서</translation>
+        </message>
+        <message>
+            <source>Pictures</source>
+            <translation>사진</translation>
+        </message>
+        <message>
+            <source>Music</source>
+            <translation>음악</translation>
+        </message>
+        <message>
+            <source>Videos</source>
+            <translation>비디오</translation>
+        </message>
+        <message>
+            <source>What kind of folder do you want?</source>
+            <translation>어떤 종류의 폴더를 원하십니까?</translation>
+        </message>
+        <message>
+            <source>Optimise this folder for</source>
+            <translation>이 폴더를 다음 용도로 최적화</translation>
+        </message>
+        <message>
+            <source>Also apply this template to all subfolders</source>
+            <translation>이 템플릿을 모든 하위 폴더에도 적용</translation>
+        </message>
+        <message>
+            <source>Opens with the view chosen for photo and video folders, large icons unless another was applied to all of them.</source>
+            <translation>사진 및 비디오 폴더용으로 선택한 보기로 열립니다. 모든 폴더에 다른 보기를 적용하지 않았다면 큰 아이콘입니다.</translation>
+        </message>
+        <message>
+            <source>Opens with the view chosen for everyday folders, medium icons unless another was applied to all of them.</source>
+            <translation>일상적인 폴더용으로 선택한 보기로 열립니다. 모든 폴더에 다른 보기를 적용하지 않았다면 보통 아이콘입니다.</translation>
+        </message>
+        <message>
+            <source>Folder pictures</source>
+            <translation>폴더 사진</translation>
+        </message>
+        <message>
+            <source>Choose a picture to show on this folder's icon in large icon views.</source>
+            <translation>큰 아이콘 보기에서 이 폴더의 아이콘에 표시할 사진을 선택하세요.</translation>
+        </message>
+        <message>
+            <source>Choose file…</source>
+            <translation>파일 선택…</translation>
+        </message>
+        <message>
+            <source>Restore default</source>
+            <translation>기본값 복원</translation>
+        </message>
+        <message>
+            <source>Folder icons</source>
+            <translation>폴더 아이콘</translation>
+        </message>
+        <message>
+            <source>Change the icon the folder shows in every view. Other apps that follow KDE's folder settings show it too.</source>
+            <translation>모든 보기에서 폴더에 표시되는 아이콘을 변경합니다. KDE 폴더 설정을 따르는 다른 앱에도 표시됩니다.</translation>
+        </message>
+        <message>
+            <source>Change icon…</source>
+            <translation>아이콘 변경…</translation>
+        </message>
+        <message>
+            <source>Restore defaults</source>
+            <translation>기본값 복원</translation>
+        </message>
+        <message>
+            <source>Icons</source>
+            <translation>아이콘</translation>
+        </message>
+        <message>
+            <source>Browse…</source>
+            <translation>찾아보기…</translation>
         </message>
     </context>
     <context>
@@ -341,6 +565,14 @@
             <source>%1 could not be disconnected. Try again in a moment.</source>
             <translation>%1의 연결을 끊을 수 없습니다. 잠시 후 다시 시도하세요.</translation>
         </message>
+        <message>
+            <source>Cloud</source>
+            <translation>클라우드</translation>
+        </message>
+        <message>
+            <source>Portable device</source>
+            <translation>휴대용 장치</translation>
+        </message>
     </context>
     <context>
         <name>EmptyState</name>
@@ -375,6 +607,10 @@
         <message>
             <source>Continue</source>
             <translation>계속</translation>
+        </message>
+        <message>
+            <source>No pictures or videos here yet. Add folders with Collection &gt; Manage collection.</source>
+            <translation>아직 사진이나 비디오가 없습니다. 컬렉션 &gt; 컬렉션 관리에서 폴더를 추가하세요.</translation>
         </message>
     </context>
     <context>
@@ -839,6 +1075,10 @@
                 <numerusform>그곳은 링크를 저장할 수 없어 폴더 링크 %n개를 옮기지 못했습니다. 원래 위치에 그대로 있습니다.</numerusform>
             </translation>
         </message>
+        <message>
+            <source>You cannot save in this folder, so the compressed file has nowhere to go. Copy the items somewhere of yours first.</source>
+            <translation>이 폴더에는 저장할 수 없어 압축 파일을 저장할 곳이 없습니다. 먼저 항목을 내 위치로 복사하세요.</translation>
+        </message>
     </context>
     <context>
         <name>FilesView</name>
@@ -1071,14 +1311,6 @@
             <translation>여기에 압축 풀기</translation>
         </message>
         <message>
-            <source>Compress to ZIP file</source>
-            <translation>ZIP 파일로 압축</translation>
-        </message>
-        <message>
-            <source>Compress…</source>
-            <translation>압축...</translation>
-        </message>
-        <message>
             <source>Remove personal details</source>
             <translation>개인 정보 제거</translation>
         </message>
@@ -1279,10 +1511,6 @@
             <translation>파일 기록을 지우시겠습니까?</translation>
         </message>
         <message>
-            <source>Home will forget the files you opened recently and the folders you open most. Start's recommended files are cleared too. Your files and favourites stay as they are.</source>
-            <translation>홈에서 최근에 연 파일과 가장 많이 연 폴더를 잊습니다. 시작의 추천 파일도 지워집니다. 파일과 즐겨찾기는 그대로 유지됩니다.</translation>
-        </message>
-        <message>
             <source>Clear</source>
             <translation>지우기</translation>
         </message>
@@ -1293,6 +1521,269 @@
         <message>
             <source>Move down</source>
             <translation>아래로 이동</translation>
+        </message>
+        <message>
+            <source>Compact view</source>
+            <translation>간단히 보기</translation>
+        </message>
+        <message>
+            <source>Navigation pane</source>
+            <translation>탐색 창</translation>
+        </message>
+        <message>
+            <source>Preview pane</source>
+            <translation>미리 보기 창</translation>
+        </message>
+        <message>
+            <source>Status bar</source>
+            <translation>상태 표시줄</translation>
+        </message>
+        <message>
+            <source>Expand to open folder</source>
+            <translation>열린 폴더까지 확장</translation>
+        </message>
+        <message>
+            <source>Show all folders</source>
+            <translation>모든 폴더 표시</translation>
+        </message>
+        <message>
+            <source>Rating</source>
+            <translation>등급</translation>
+        </message>
+        <message>
+            <source>Tags</source>
+            <translation>태그</translation>
+        </message>
+        <message>
+            <source>Add a cloud drive…</source>
+            <translation>클라우드 드라이브 추가…</translation>
+        </message>
+        <message>
+            <source>Calendar</source>
+            <translation>일정</translation>
+        </message>
+        <message>
+            <source>Contact</source>
+            <translation>연락처</translation>
+        </message>
+        <message>
+            <source>Document</source>
+            <translation>문서</translation>
+        </message>
+        <message>
+            <source>Email</source>
+            <translation>전자 메일</translation>
+        </message>
+        <message>
+            <source>Link</source>
+            <translation>링크</translation>
+        </message>
+        <message>
+            <source>Music</source>
+            <translation>음악</translation>
+        </message>
+        <message>
+            <source>Picture</source>
+            <translation>사진</translation>
+        </message>
+        <message>
+            <source>Playlist</source>
+            <translation>재생 목록</translation>
+        </message>
+        <message>
+            <source>Program</source>
+            <translation>프로그램</translation>
+        </message>
+        <message>
+            <source>Video</source>
+            <translation>비디오</translation>
+        </message>
+        <message>
+            <source>Today</source>
+            <translation>오늘</translation>
+        </message>
+        <message>
+            <source>Yesterday</source>
+            <translation>어제</translation>
+        </message>
+        <message>
+            <source>This week</source>
+            <translation>이번 주</translation>
+        </message>
+        <message>
+            <source>Last week</source>
+            <translation>지난주</translation>
+        </message>
+        <message>
+            <source>This month</source>
+            <translation>이번 달</translation>
+        </message>
+        <message>
+            <source>Last month</source>
+            <translation>지난달</translation>
+        </message>
+        <message>
+            <source>This year</source>
+            <translation>올해</translation>
+        </message>
+        <message>
+            <source>Last year</source>
+            <translation>작년</translation>
+        </message>
+        <message>
+            <source>Empty (0 KB)</source>
+            <translation>비어 있음(0KB)</translation>
+        </message>
+        <message>
+            <source>Tiny (0 to 16 KB)</source>
+            <translation>매우 작음(0~16KB)</translation>
+        </message>
+        <message>
+            <source>Small (16 KB to 1 MB)</source>
+            <translation>작음(16KB~1MB)</translation>
+        </message>
+        <message>
+            <source>Medium (1 to 128 MB)</source>
+            <translation>보통(1~128MB)</translation>
+        </message>
+        <message>
+            <source>Large (128 MB to 1 GB)</source>
+            <translation>큼(128MB~1GB)</translation>
+        </message>
+        <message>
+            <source>Huge (1 to 4 GB)</source>
+            <translation>매우 큼(1~4GB)</translation>
+        </message>
+        <message>
+            <source>Gigantic (over 4 GB)</source>
+            <translation>아주 큼(4GB 초과)</translation>
+        </message>
+        <message>
+            <source>Folder path</source>
+            <translation>폴더 경로</translation>
+        </message>
+        <message>
+            <source>Clear search history</source>
+            <translation>검색 기록 지우기</translation>
+        </message>
+        <message>
+            <source>Kind</source>
+            <translation>종류</translation>
+        </message>
+        <message>
+            <source>Other properties</source>
+            <translation>기타 속성</translation>
+        </message>
+        <message>
+            <source>Recent searches</source>
+            <translation>최근 검색</translation>
+        </message>
+        <message>
+            <source>Advanced options</source>
+            <translation>고급 옵션</translation>
+        </message>
+        <message>
+            <source>File contents</source>
+            <translation>파일 내용</translation>
+        </message>
+        <message>
+            <source>Change indexed locations</source>
+            <translation>인덱싱된 위치 변경</translation>
+        </message>
+        <message>
+            <source>Connect</source>
+            <translation>연결</translation>
+        </message>
+        <message>
+            <source>Remove</source>
+            <translation>제거</translation>
+        </message>
+        <message>
+            <source>Move tab to new window</source>
+            <translation>탭을 새 창으로 이동</translation>
+        </message>
+        <message>
+            <source>Always keep on this device</source>
+            <translation>이 장치에 항상 유지</translation>
+        </message>
+        <message>
+            <source>Free up space</source>
+            <translation>공간 확보</translation>
+        </message>
+        <message>
+            <source>ZIP File</source>
+            <translation>ZIP 파일</translation>
+        </message>
+        <message>
+            <source>7z File</source>
+            <translation>7z 파일</translation>
+        </message>
+        <message>
+            <source>TAR File</source>
+            <translation>TAR 파일</translation>
+        </message>
+        <message>
+            <source>Additional options</source>
+            <translation>추가 옵션</translation>
+        </message>
+        <message>
+            <source>Compress to</source>
+            <translation>압축 대상</translation>
+        </message>
+        <message>
+            <source>Manage collection</source>
+            <translation>컬렉션 관리</translation>
+        </message>
+        <message>
+            <source>Collapse</source>
+            <translation>축소</translation>
+        </message>
+        <message>
+            <source>Expand</source>
+            <translation>확장</translation>
+        </message>
+        <message>
+            <source>All collections</source>
+            <translation>모든 컬렉션</translation>
+        </message>
+        <message>
+            <source>Pane width</source>
+            <translation>창 너비</translation>
+        </message>
+        <message>
+            <source>Home will forget the files you opened recently and the folders you open most. Start's recommended files and recent searches are cleared too. Your files and favourites stay as they are.</source>
+            <translation>홈에서 최근에 연 파일과 자주 여는 폴더 기록이 지워집니다. 시작의 추천 파일과 최근 검색도 지워집니다. 파일과 즐겨찾기는 그대로 유지됩니다.</translation>
+        </message>
+        <message>
+            <source>Remove this cloud drive?</source>
+            <translation>이 클라우드 드라이브를 제거하시겠습니까?</translation>
+        </message>
+        <message>
+            <source>Files will sign out of it and forget the copies kept on this PC. Everything stays in the cloud, and you can add the drive again at any time.</source>
+            <translation>파일에서 이 드라이브에서 로그아웃하고 이 PC에 보관된 복사본을 삭제합니다. 모든 항목은 클라우드에 그대로 남으며 언제든지 드라이브를 다시 추가할 수 있습니다.</translation>
+        </message>
+    </context>
+    <context>
+        <name>FolderLook</name>
+        <message>
+            <source>Pictures (%1)</source>
+            <translation>사진(%1)</translation>
+        </message>
+        <message>
+            <source>Choose a picture for this folder</source>
+            <translation>이 폴더의 사진 선택</translation>
+        </message>
+        <message>
+            <source>That file isn't a picture Files can show.</source>
+            <translation>이 파일은 파일 앱에서 표시할 수 있는 사진이 아닙니다.</translation>
+        </message>
+        <message>
+            <source>Choose an icon for this folder</source>
+            <translation>이 폴더의 아이콘 선택</translation>
+        </message>
+        <message>
+            <source>The picture couldn't be copied into the folder.</source>
+            <translation>사진을 폴더에 복사할 수 없습니다.</translation>
         </message>
     </context>
     <context>
@@ -1545,6 +2036,71 @@
             <source>Recent</source>
             <translation>최근 항목</translation>
         </message>
+        <message>
+            <source>Tags</source>
+            <translation>태그</translation>
+        </message>
+        <message>
+            <source>Rating</source>
+            <translation>등급</translation>
+        </message>
+        <message>
+            <source>Gallery</source>
+            <translation>갤러리</translation>
+        </message>
+        <message>
+            <source>Date taken</source>
+            <translation>찍은 날짜</translation>
+        </message>
+        <message>
+            <source>Cloud drive</source>
+            <translation>클라우드 드라이브</translation>
+        </message>
+        <message>
+            <source>Portable device</source>
+            <translation>휴대용 장치</translation>
+        </message>
+        <message>
+            <source>Files stay online until you open them</source>
+            <translation>파일은 열기 전까지 온라인에 유지됩니다</translation>
+        </message>
+        <message>
+            <source>Disconnected, open it to connect</source>
+            <translation>연결 끊김, 열면 연결됩니다</translation>
+        </message>
+        <message>
+            <source>Connected by USB</source>
+            <translation>USB로 연결됨</translation>
+        </message>
+        <message>
+            <source>Unrated</source>
+            <translation>등급 없음</translation>
+        </message>
+        <message>
+            <source>1 star</source>
+            <translation>별 1개</translation>
+        </message>
+        <message numerus="yes">
+            <source>%Ln stars</source>
+            <translation>
+                <numerusform>별 %Ln개</numerusform>
+            </translation>
+        </message>
+        <message>
+            <source>Unspecified</source>
+            <translation>지정되지 않음</translation>
+        </message>
+        <message>
+            <source>Date unknown</source>
+            <translation>날짜 알 수 없음</translation>
+        </message>
+    </context>
+    <context>
+        <name>FolderTree</name>
+        <message>
+            <source>Desktop</source>
+            <translation>바탕 화면</translation>
+        </message>
     </context>
     <context>
         <name>Format</name>
@@ -1786,6 +2342,59 @@
         </message>
     </context>
     <context>
+        <name>Gallery</name>
+        <message>
+            <source>Pictures</source>
+            <translation>사진</translation>
+        </message>
+        <message>
+            <source>Add folder to Gallery</source>
+            <translation>갤러리에 폴더 추가</translation>
+        </message>
+    </context>
+    <context>
+        <name>GalleryCollectionDialog</name>
+        <message>
+            <source>Gallery locations</source>
+            <translation>갤러리 위치</translation>
+        </message>
+        <message>
+            <source>Gallery shows the pictures and videos in these folders and every folder inside them.</source>
+            <translation>갤러리에는 이 폴더와 그 안의 모든 폴더에 있는 사진과 비디오가 표시됩니다.</translation>
+        </message>
+        <message>
+            <source>No folders yet.</source>
+            <translation>아직 폴더가 없습니다.</translation>
+        </message>
+        <message>
+            <source>Remove</source>
+            <translation>제거</translation>
+        </message>
+        <message>
+            <source>Remove %1</source>
+            <translation>%1 제거</translation>
+        </message>
+        <message>
+            <source>Add folder</source>
+            <translation>폴더 추가</translation>
+        </message>
+        <message>
+            <source>Done</source>
+            <translation>완료</translation>
+        </message>
+    </context>
+    <context>
+        <name>GalleryView</name>
+        <message>
+            <source>%1, %2</source>
+            <translation>%1, %2</translation>
+        </message>
+        <message>
+            <source>Timeline</source>
+            <translation>타임라인</translation>
+        </message>
+    </context>
+    <context>
         <name>GroupHeader</name>
         <message>
             <source>%1, %2</source>
@@ -2015,6 +2624,17 @@
         </message>
     </context>
     <context>
+        <name>Permissions</name>
+        <message>
+            <source>Everyone else</source>
+            <translation>다른 모든 사용자</translation>
+        </message>
+        <message>
+            <source>The permissions couldn't be changed. You may need an administrator's permission.</source>
+            <translation>권한을 변경할 수 없습니다. 관리자 권한이 필요할 수 있습니다.</translation>
+        </message>
+    </context>
+    <context>
         <name>PlacesModel</name>
         <message>
             <source>Home</source>
@@ -2055,6 +2675,56 @@
         <message>
             <source>Phone</source>
             <translation>휴대폰</translation>
+        </message>
+        <message>
+            <source>Gallery</source>
+            <translation>갤러리</translation>
+        </message>
+    </context>
+    <context>
+        <name>PreviewArea</name>
+        <message>
+            <source>Loading preview…</source>
+            <translation>미리 보기를 로드하는 중…</translation>
+        </message>
+        <message>
+            <source>Pause</source>
+            <translation>일시 중지</translation>
+        </message>
+        <message>
+            <source>Play</source>
+            <translation>재생</translation>
+        </message>
+        <message>
+            <source>Position</source>
+            <translation>위치</translation>
+        </message>
+        <message>
+            <source>This cannot be played here.</source>
+            <translation>여기서 재생할 수 없습니다.</translation>
+        </message>
+        <message>
+            <source>Showing the first 200 KB. Open the file to read the rest.</source>
+            <translation>처음 200KB를 표시하는 중입니다. 나머지를 읽으려면 파일을 여세요.</translation>
+        </message>
+        <message>
+            <source>No preview available.</source>
+            <translation>미리 보기를 사용할 수 없습니다.</translation>
+        </message>
+        <message>
+            <source>Modified %1</source>
+            <translation>수정한 날짜 %1</translation>
+        </message>
+    </context>
+    <context>
+        <name>PreviewPane</name>
+        <message>
+            <source>Select a single file to preview.</source>
+            <translation>미리 볼 파일을 하나만 선택하세요.</translation>
+        </message>
+        <message>
+            <source>Select a file to preview.</source>
+            <translation>미리 볼 파일을 선택하세요.</translation>
         </message>
     </context>
     <context>
@@ -2202,18 +2872,6 @@
             <translation>접근 가능한 사용자 변경</translation>
         </message>
         <message>
-            <source>On this computer</source>
-            <translation>이 컴퓨터에서</translation>
-        </message>
-        <message>
-            <source>Other people who use this computer can open it</source>
-            <translation>이 컴퓨터를 사용하는 다른 사람이 열 수 있습니다</translation>
-        </message>
-        <message>
-            <source>Only %1, who owns it, can change this.</source>
-            <translation>소유자인 %1만 변경할 수 있습니다.</translation>
-        </message>
-        <message>
             <source>On your network</source>
             <translation>내 네트워크에서</translation>
         </message>
@@ -2269,6 +2927,18 @@
             <source>OK</source>
             <translation>확인</translation>
         </message>
+        <message>
+            <source>Digital Signatures</source>
+            <translation>디지털 서명</translation>
+        </message>
+        <message>
+            <source>Security</source>
+            <translation>보안</translation>
+        </message>
+        <message>
+            <source>Customise</source>
+            <translation>사용자 지정</translation>
+        </message>
     </context>
     <context>
         <name>QuickAccess</name>
@@ -2298,30 +2968,6 @@
         <message>
             <source>Open with…</source>
             <translation>연결 프로그램...</translation>
-        </message>
-        <message>
-            <source>Pause</source>
-            <translation>일시 중지</translation>
-        </message>
-        <message>
-            <source>Play</source>
-            <translation>재생</translation>
-        </message>
-        <message>
-            <source>Position</source>
-            <translation>위치</translation>
-        </message>
-        <message>
-            <source>This cannot be played here.</source>
-            <translation>여기서는 재생할 수 없습니다.</translation>
-        </message>
-        <message>
-            <source>Showing the first 200 KB. Open the file to read the rest.</source>
-            <translation>처음 200KB를 표시하고 있습니다. 나머지를 읽으려면 파일을 여세요.</translation>
-        </message>
-        <message>
-            <source>Modified %1</source>
-            <translation>%1에 수정됨</translation>
         </message>
     </context>
     <context>
@@ -2589,6 +3235,117 @@
         </message>
     </context>
     <context>
+        <name>SecurityPage</name>
+        <message>
+            <source>Full control</source>
+            <translation>모든 권한</translation>
+        </message>
+        <message>
+            <source>Modify</source>
+            <translation>수정</translation>
+        </message>
+        <message>
+            <source>Read &amp; execute</source>
+            <translation>읽기 및 실행</translation>
+        </message>
+        <message>
+            <source>Read</source>
+            <translation>읽기</translation>
+        </message>
+        <message>
+            <source>Write</source>
+            <translation>쓰기</translation>
+        </message>
+        <message>
+            <source>This drive doesn't keep Linux permissions, so everyone who can open the drive can open and change what is on it. Drives formatted as FAT32, exFAT or NTFS, and network folders, work this way.</source>
+            <translation>이 드라이브는 Linux 권한을 유지하지 않으므로 드라이브를 열 수 있는 모든 사용자가 드라이브의 내용을 열고 변경할 수 있습니다. FAT32, exFAT 또는 NTFS로 포맷된 드라이브와 네트워크 폴더가 이렇게 작동합니다.</translation>
+        </message>
+        <message>
+            <source>Permissions can only be shown for items stored on this computer.</source>
+            <translation>권한은 이 컴퓨터에 저장된 항목에 대해서만 표시할 수 있습니다.</translation>
+        </message>
+        <message>
+            <source>Object name</source>
+            <translation>개체 이름</translation>
+        </message>
+        <message>
+            <source>Owner</source>
+            <translation>소유자</translation>
+        </message>
+        <message>
+            <source>Change</source>
+            <translation>변경</translation>
+        </message>
+        <message>
+            <source>No one else has an account on this computer</source>
+            <translation>이 컴퓨터에 계정이 있는 다른 사용자가 없습니다</translation>
+        </message>
+        <message>
+            <source>Group or user names</source>
+            <translation>그룹 또는 사용자 이름</translation>
+        </message>
+        <message>
+            <source>%1, owner</source>
+            <translation>%1, 소유자</translation>
+        </message>
+        <message>
+            <source>%1, the item's group</source>
+            <translation>%1, 항목의 그룹</translation>
+        </message>
+        <message>
+            <source>Add…</source>
+            <translation>추가…</translation>
+        </message>
+        <message>
+            <source>Everyone on this computer is already listed</source>
+            <translation>이 컴퓨터의 모든 사용자가 이미 목록에 있습니다</translation>
+        </message>
+        <message>
+            <source>Remove</source>
+            <translation>제거</translation>
+        </message>
+        <message>
+            <source>Permissions for %1</source>
+            <translation>%1의 사용 권한</translation>
+        </message>
+        <message>
+            <source>everyone else</source>
+            <translation>다른 모든 사용자</translation>
+        </message>
+        <message>
+            <source>Allow</source>
+            <translation>허용</translation>
+        </message>
+        <message>
+            <source>Allow %1</source>
+            <translation>%1 허용</translation>
+        </message>
+        <message>
+            <source>Administrators can always open and change it.</source>
+            <translation>관리자는 항상 열고 변경할 수 있습니다.</translation>
+        </message>
+        <message>
+            <source>Only %1, who owns it, can change the permissions of the people and groups added to it.</source>
+            <translation>추가된 사용자 및 그룹의 권한은 소유자인 %1만 변경할 수 있습니다.</translation>
+        </message>
+        <message>
+            <source>To change permissions, select Edit.</source>
+            <translation>권한을 변경하려면 편집을 선택하세요.</translation>
+        </message>
+        <message>
+            <source>Edit…</source>
+            <translation>편집…</translation>
+        </message>
+        <message>
+            <source>Your changes are kept when you select OK, after an administrator's password.</source>
+            <translation>확인을 선택하면 관리자 암호를 입력한 후 변경 내용이 저장됩니다.</translation>
+        </message>
+        <message>
+            <source>Your changes are kept when you select OK.</source>
+            <translation>확인을 선택하면 변경 내용이 저장됩니다.</translation>
+        </message>
+    </context>
+    <context>
         <name>Sharer</name>
         <message>
             <source>That way of sharing is not available any more. Pick another from the Share menu.</source>
@@ -2652,6 +3409,80 @@
             <source>Sidebar width</source>
             <translation>사이드바 너비</translation>
         </message>
+        <message>
+            <source>Expanded</source>
+            <translation>확장됨</translation>
+        </message>
+        <message>
+            <source>Collapsed</source>
+            <translation>축소됨</translation>
+        </message>
+    </context>
+    <context>
+        <name>SignaturesPage</name>
+        <message>
+            <source>Signature list</source>
+            <translation>서명 목록</translation>
+        </message>
+        <message>
+            <source>Name of signer</source>
+            <translation>서명자 이름</translation>
+        </message>
+        <message>
+            <source>Digest algorithm</source>
+            <translation>다이제스트 알고리즘</translation>
+        </message>
+        <message>
+            <source>Timestamp</source>
+            <translation>타임스탬프</translation>
+        </message>
+        <message>
+            <source>Not available</source>
+            <translation>사용할 수 없음</translation>
+        </message>
+        <message>
+            <source>This digital signature is OK.</source>
+            <translation>이 디지털 서명은 정상입니다.</translation>
+        </message>
+        <message>
+            <source>This digital signature is not valid. The file may have been changed since it was signed, or the signer isn't one Wild OS trusts.</source>
+            <translation>이 디지털 서명은 유효하지 않습니다. 서명된 후 파일이 변경되었거나 서명자가 Wild OS에서 신뢰하는 서명자가 아닐 수 있습니다.</translation>
+        </message>
+        <message>
+            <source>Signed by</source>
+            <translation>서명자</translation>
+        </message>
+        <message>
+            <source>Issued by</source>
+            <translation>발급자</translation>
+        </message>
+        <message>
+            <source>Signing time</source>
+            <translation>서명 시간</translation>
+        </message>
+        <message>
+            <source>Checked against the certificate authorities Wild OS trusts, without going online, so a certificate withdrawn since is not caught.</source>
+            <translation>Wild OS에서 신뢰하는 인증 기관을 기준으로 오프라인에서 확인하므로 그 이후에 해지된 인증서는 확인되지 않습니다.</translation>
+        </message>
+    </context>
+    <context>
+        <name>Stars</name>
+        <message>
+            <source>Rating</source>
+            <translation>등급</translation>
+        </message>
+        <message>
+            <source>Multiple values</source>
+            <translation>여러 값</translation>
+        </message>
+        <message>
+            <source>%1 of 5 stars</source>
+            <translation>별 5개 중 %1개</translation>
+        </message>
+        <message>
+            <source>Unrated</source>
+            <translation>등급 없음</translation>
+        </message>
     </context>
     <context>
         <name>StatusBar</name>
@@ -2686,6 +3517,99 @@
             <translation>
                 <numerusform>항목 %Ln개 선택됨</numerusform>
             </translation>
+        </message>
+        <message>
+            <source>Showing the first %L1 results. Add words or filters to narrow the search.</source>
+            <translation>처음 %L1개의 결과를 표시하는 중입니다. 검색 범위를 좁히려면 단어나 필터를 추가하세요.</translation>
+        </message>
+    </context>
+    <context>
+        <name>TagsField</name>
+        <message>
+            <source>Add a tag</source>
+            <translation>태그 추가</translation>
+        </message>
+        <message>
+            <source>Remove %1</source>
+            <translation>%1 제거</translation>
+        </message>
+        <message>
+            <source>Tags</source>
+            <translation>태그</translation>
+        </message>
+        <message>
+            <source>Suggested tags</source>
+            <translation>추천 태그</translation>
+        </message>
+    </context>
+    <context>
+        <name>UserDetails</name>
+        <message>
+            <source>(Multiple values)</source>
+            <translation>(여러 값)</translation>
+        </message>
+        <message>
+            <source>Title</source>
+            <translation>제목</translation>
+        </message>
+        <message>
+            <source>Add a title</source>
+            <translation>제목 추가</translation>
+        </message>
+        <message>
+            <source>Rating</source>
+            <translation>등급</translation>
+        </message>
+        <message>
+            <source>Tags</source>
+            <translation>태그</translation>
+        </message>
+        <message>
+            <source>Add a tag</source>
+            <translation>태그 추가</translation>
+        </message>
+        <message>
+            <source>Comments</source>
+            <translation>메모</translation>
+        </message>
+        <message>
+            <source>Add comments</source>
+            <translation>메모 추가</translation>
+        </message>
+        <message>
+            <source>Authors</source>
+            <translation>작성자</translation>
+        </message>
+        <message>
+            <source>Add an author</source>
+            <translation>작성자 추가</translation>
+        </message>
+    </context>
+    <context>
+        <name>UserMeta</name>
+        <message>
+            <source>Tags, ratings and comments can only be kept on items stored on this computer.</source>
+            <translation>태그, 등급, 메모는 이 컴퓨터에 저장된 항목에만 유지할 수 있습니다.</translation>
+        </message>
+        <message>
+            <source>This drive can't keep tags, ratings or comments. Drives formatted as FAT32 or exFAT, and network folders, have nowhere to store them.</source>
+            <translation>이 드라이브에는 태그, 등급 또는 메모를 유지할 수 없습니다. FAT32 또는 exFAT로 포맷된 드라이브와 네트워크 폴더에는 저장할 곳이 없습니다.</translation>
+        </message>
+        <message>
+            <source>You can't change this item, so its tags and rating can't be changed either.</source>
+            <translation>이 항목을 변경할 수 없으므로 태그와 등급도 변경할 수 없습니다.</translation>
+        </message>
+        <message>
+            <source>You can't change some of these items, so their tags and ratings can't be changed either.</source>
+            <translation>이 항목 중 일부를 변경할 수 없으므로 태그와 등급도 변경할 수 없습니다.</translation>
+        </message>
+        <message>
+            <source>That is too long to keep with the file. Try something shorter.</source>
+            <translation>파일과 함께 유지하기에는 너무 깁니다. 더 짧게 입력하세요.</translation>
+        </message>
+        <message>
+            <source>The details couldn't be saved.</source>
+            <translation>세부 정보를 저장할 수 없습니다.</translation>
         </message>
     </context>
     <context>

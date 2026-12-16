@@ -37,6 +37,135 @@
         </message>
     </context>
     <context>
+        <name>CloudBadge</name>
+        <message>
+            <source>Available when online</source>
+            <translation>Saadaval, kui olete võrgus</translation>
+        </message>
+        <message>
+            <source>Available on this device</source>
+            <translation>Saadaval selles seadmes</translation>
+        </message>
+        <message>
+            <source>Always available on this device</source>
+            <translation>Alati saadaval selles seadmes</translation>
+        </message>
+        <message>
+            <source>Sync pending</source>
+            <translation>Sünkroonimine ootel</translation>
+        </message>
+    </context>
+    <context>
+        <name>CloudDriveDialog</name>
+        <message>
+            <source>Add a cloud drive</source>
+            <translation>Pilvedraivi lisamine</translation>
+        </message>
+        <message>
+            <source>Your files show in a folder in Home and stay online until you open them.</source>
+            <translation>Teie failid kuvatakse kodukaustas olevas kaustas ja jäävad võrku, kuni need avate.</translation>
+        </message>
+        <message>
+            <source>Sign in and allow access in your browser, then come back here.</source>
+            <translation>Logige brauseris sisse ja lubage juurdepääs, seejärel naaske siia.</translation>
+        </message>
+        <message>
+            <source>Connecting your drive…</source>
+            <translation>Draivi ühendamine…</translation>
+        </message>
+        <message>
+            <source>A Microsoft account, personal or from work or school</source>
+            <translation>Microsofti konto, isiklik või töö- või koolikonto</translation>
+        </message>
+        <message>
+            <source>A Google account</source>
+            <translation>Google'i konto</translation>
+        </message>
+        <message>
+            <source>A Dropbox account</source>
+            <translation>Dropboxi konto</translation>
+        </message>
+        <message>
+            <source>Waiting for you to sign in…</source>
+            <translation>Oodatakse, kuni sisse logite…</translation>
+        </message>
+        <message>
+            <source>Opening %1…</source>
+            <translation>Avamine: %1…</translation>
+        </message>
+        <message>
+            <source>If your browser didn't open, open this page in it: %1</source>
+            <translation>Kui brauser ei avanenud, avage see leht brauseris: %1</translation>
+        </message>
+        <message>
+            <source>Cloud drives need rclone, which is not installed on this PC.</source>
+            <translation>Pilvedraivid vajavad rclone'i, mis pole sellesse arvutisse installitud.</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Loobu</translation>
+        </message>
+        <message>
+            <source>Sign in</source>
+            <translation>Logi sisse</translation>
+        </message>
+        <message>
+            <source>Open sign-in page</source>
+            <translation>Ava sisselogimisleht</translation>
+        </message>
+    </context>
+    <context>
+        <name>CloudDrives</name>
+        <message>
+            <source>Cloud drives can't be used on this PC right now. Restart it and try again.</source>
+            <translation>Pilvedraive ei saa selles arvutis praegu kasutada. Taaskäivitage see ja proovige uuesti.</translation>
+        </message>
+        <message>
+            <source>Cloud drives need rclone, which is not installed on this PC.</source>
+            <translation>Pilvedraivid vajavad rclone'i, mis pole sellesse arvutisse installitud.</translation>
+        </message>
+        <message>
+            <source>You weren't signed in. Try again, and finish signing in in your browser.</source>
+            <translation>Te ei logitud sisse. Proovige uuesti ja lõpetage sisselogimine brauseris.</translation>
+        </message>
+        <message>
+            <source>You're signed in, but the drive couldn't connect. Check that you're online, then open it from the sidebar.</source>
+            <translation>Olete sisse logitud, kuid draivi ei saanud ühendada. Veenduge, et olete võrgus, ja avage see siis külgribalt.</translation>
+        </message>
+        <message>
+            <source>There's no free folder for this drive in your Home folder.</source>
+            <translation>Teie kodukaustas pole selle draivi jaoks vaba kausta.</translation>
+        </message>
+        <message>
+            <source>The cloud drive couldn't be added. Try again in a moment.</source>
+            <translation>Pilvedraivi ei saanud lisada. Proovige hetke pärast uuesti.</translation>
+        </message>
+        <message>
+            <source>%1 can't connect because its folder in Home isn't empty. Move what is in it somewhere else, then try again.</source>
+            <translation>%1 ei saa ühendust luua, sest selle kaust kodukaustas pole tühi. Teisaldage selle sisu mujale ja proovige siis uuesti.</translation>
+        </message>
+        <message>
+            <source>%1 couldn't connect. Check that you're online and try again.</source>
+            <translation>%1 ühendamine ebaõnnestus. Veenduge, et olete võrgus, ja proovige uuesti.</translation>
+        </message>
+        <message>
+            <source>%1 is still in use. Close any files or apps using it, then try again.</source>
+            <translation>%1 on endiselt kasutusel. Sulgege kõik seda kasutavad failid või rakendused ja proovige siis uuesti.</translation>
+        </message>
+        <message>
+            <source>Some files in %1 haven't finished uploading. Connect it and wait for them, then remove it.</source>
+            <translation>Mõne %1 faili üleslaadimine pole lõppenud. Ühendage see, oodake üleslaadimise lõppu ja eemaldage see siis.</translation>
+        </message>
+        <message>
+            <source>%1 couldn't be removed. Try again in a moment.</source>
+            <translation>%1 eemaldamine ebaõnnestus. Proovige hetke pärast uuesti.</translation>
+        </message>
+        <message>
+            <source>Some files are still uploading, so they stay on this PC until they're done.</source>
+            <translation>Mõnda faili laaditakse veel üles, seega jäävad need sellesse arvutisse, kuni üleslaadimine on lõpetatud.</translation>
+        </message>
+    </context>
+    <context>
         <name>CommandBar</name>
         <message>
             <source>New</source>
@@ -102,6 +231,18 @@
             <source>Rewind</source>
             <translation>Tagasikerimine</translation>
         </message>
+        <message>
+            <source>Collection</source>
+            <translation>Kogum</translation>
+        </message>
+        <message>
+            <source>Search options</source>
+            <translation>Otsingusuvandid</translation>
+        </message>
+        <message>
+            <source>Close search</source>
+            <translation>Sule otsing</translation>
+        </message>
     </context>
     <context>
         <name>ComputerView</name>
@@ -140,6 +281,89 @@
         <message>
             <source>Eject %1</source>
             <translation>Väljuta %1</translation>
+        </message>
+    </context>
+    <context>
+        <name>CustomizePage</name>
+        <message>
+            <source>General items</source>
+            <translation>Üldised üksused</translation>
+        </message>
+        <message>
+            <source>Documents</source>
+            <translation>Dokumendid</translation>
+        </message>
+        <message>
+            <source>Pictures</source>
+            <translation>Pildid</translation>
+        </message>
+        <message>
+            <source>Music</source>
+            <translation>Muusika</translation>
+        </message>
+        <message>
+            <source>Videos</source>
+            <translation>Videod</translation>
+        </message>
+        <message>
+            <source>What kind of folder do you want?</source>
+            <translation>Millist kausta soovite?</translation>
+        </message>
+        <message>
+            <source>Optimise this folder for</source>
+            <translation>Optimeeri see kaust järgmise jaoks</translation>
+        </message>
+        <message>
+            <source>Also apply this template to all subfolders</source>
+            <translation>Rakenda see mall ka kõigile alamkaustadele</translation>
+        </message>
+        <message>
+            <source>Opens with the view chosen for photo and video folders, large icons unless another was applied to all of them.</source>
+            <translation>Avaneb foto- ja videokaustade jaoks valitud vaates, suurte ikoonidena, kui kõigile pole rakendatud mõnda muud vaadet.</translation>
+        </message>
+        <message>
+            <source>Opens with the view chosen for everyday folders, medium icons unless another was applied to all of them.</source>
+            <translation>Avaneb tavaliste kaustade jaoks valitud vaates, keskmiste ikoonidena, kui kõigile pole rakendatud mõnda muud vaadet.</translation>
+        </message>
+        <message>
+            <source>Folder pictures</source>
+            <translation>Kaustapildid</translation>
+        </message>
+        <message>
+            <source>Choose a picture to show on this folder's icon in large icon views.</source>
+            <translation>Valige pilt, mida kuvatakse selle kausta ikoonil suurte ikoonide vaadetes.</translation>
+        </message>
+        <message>
+            <source>Choose file…</source>
+            <translation>Vali fail…</translation>
+        </message>
+        <message>
+            <source>Restore default</source>
+            <translation>Taasta vaikesäte</translation>
+        </message>
+        <message>
+            <source>Folder icons</source>
+            <translation>Kaustaikoonid</translation>
+        </message>
+        <message>
+            <source>Change the icon the folder shows in every view. Other apps that follow KDE's folder settings show it too.</source>
+            <translation>Muutke ikooni, mida kaust kõigis vaadetes kuvab. Seda kuvavad ka muud rakendused, mis järgivad KDE kaustasätteid.</translation>
+        </message>
+        <message>
+            <source>Change icon…</source>
+            <translation>Muuda ikooni…</translation>
+        </message>
+        <message>
+            <source>Restore defaults</source>
+            <translation>Taasta vaikesätted</translation>
+        </message>
+        <message>
+            <source>Icons</source>
+            <translation>Ikoonid</translation>
+        </message>
+        <message>
+            <source>Browse…</source>
+            <translation>Sirvi…</translation>
         </message>
     </context>
     <context>
@@ -341,6 +565,14 @@
             <source>%1 could not be disconnected. Try again in a moment.</source>
             <translation>%1 lahtiühendamine ebaõnnestus. Proovige hetke pärast uuesti.</translation>
         </message>
+        <message>
+            <source>Cloud</source>
+            <translation>Pilv</translation>
+        </message>
+        <message>
+            <source>Portable device</source>
+            <translation>Kaasaskantav seade</translation>
+        </message>
     </context>
     <context>
         <name>EmptyState</name>
@@ -375,6 +607,10 @@
         <message>
             <source>Continue</source>
             <translation>Jätka</translation>
+        </message>
+        <message>
+            <source>No pictures or videos here yet. Add folders with Collection &gt; Manage collection.</source>
+            <translation>Siin pole veel pilte ega videoid. Lisage kaustu menüüst Kogum &gt; Halda kogumit.</translation>
         </message>
     </context>
     <context>
@@ -841,6 +1077,10 @@
                 <numerusform>%n kaustalinki ei saanud sinna viia, sest see koht ei saa linke hoida. Need on endiselt oma kohal.</numerusform>
             </translation>
         </message>
+        <message>
+            <source>You cannot save in this folder, so the compressed file has nowhere to go. Copy the items somewhere of yours first.</source>
+            <translation>Te ei saa sellesse kausta salvestada, seega pole tihendatud faili kuhugi panna. Kopeerige üksused esmalt endale kuuluvasse asukohta.</translation>
+        </message>
     </context>
     <context>
         <name>FilesView</name>
@@ -1073,14 +1313,6 @@
             <translation>Paki siia lahti</translation>
         </message>
         <message>
-            <source>Compress to ZIP file</source>
-            <translation>Tihenda ZIP-failiks</translation>
-        </message>
-        <message>
-            <source>Compress…</source>
-            <translation>Tihenda…</translation>
-        </message>
-        <message>
             <source>Remove personal details</source>
             <translation>Eemalda isikuandmed</translation>
         </message>
@@ -1281,10 +1513,6 @@
             <translation>Kas tühjendada Failide ajalugu?</translation>
         </message>
         <message>
-            <source>Home will forget the files you opened recently and the folders you open most. Start's recommended files are cleared too. Your files and favourites stay as they are.</source>
-            <translation>Kodu unustab hiljuti avatud failid ja kõige sagedamini avatud kaustad. Ka Starti soovitatud failid tühjendatakse. Sinu failid ja lemmikud jäävad nii, nagu on.</translation>
-        </message>
-        <message>
             <source>Clear</source>
             <translation>Tühjenda</translation>
         </message>
@@ -1295,6 +1523,269 @@
         <message>
             <source>Move down</source>
             <translation>Liiguta alla</translation>
+        </message>
+        <message>
+            <source>Compact view</source>
+            <translation>Kompaktne vaade</translation>
+        </message>
+        <message>
+            <source>Navigation pane</source>
+            <translation>Navigeerimispaan</translation>
+        </message>
+        <message>
+            <source>Preview pane</source>
+            <translation>Eelvaatepaan</translation>
+        </message>
+        <message>
+            <source>Status bar</source>
+            <translation>Olekuriba</translation>
+        </message>
+        <message>
+            <source>Expand to open folder</source>
+            <translation>Laienda avatud kaustani</translation>
+        </message>
+        <message>
+            <source>Show all folders</source>
+            <translation>Kuva kõik kaustad</translation>
+        </message>
+        <message>
+            <source>Rating</source>
+            <translation>Hinnang</translation>
+        </message>
+        <message>
+            <source>Tags</source>
+            <translation>Sildid</translation>
+        </message>
+        <message>
+            <source>Add a cloud drive…</source>
+            <translation>Lisa pilvedraiv…</translation>
+        </message>
+        <message>
+            <source>Calendar</source>
+            <translation>Kalender</translation>
+        </message>
+        <message>
+            <source>Contact</source>
+            <translation>Kontakt</translation>
+        </message>
+        <message>
+            <source>Document</source>
+            <translation>Dokument</translation>
+        </message>
+        <message>
+            <source>Email</source>
+            <translation>Meil</translation>
+        </message>
+        <message>
+            <source>Link</source>
+            <translation>Link</translation>
+        </message>
+        <message>
+            <source>Music</source>
+            <translation>Muusika</translation>
+        </message>
+        <message>
+            <source>Picture</source>
+            <translation>Pilt</translation>
+        </message>
+        <message>
+            <source>Playlist</source>
+            <translation>Esitusloend</translation>
+        </message>
+        <message>
+            <source>Program</source>
+            <translation>Programm</translation>
+        </message>
+        <message>
+            <source>Video</source>
+            <translation>Video</translation>
+        </message>
+        <message>
+            <source>Today</source>
+            <translation>Täna</translation>
+        </message>
+        <message>
+            <source>Yesterday</source>
+            <translation>Eile</translation>
+        </message>
+        <message>
+            <source>This week</source>
+            <translation>Sel nädalal</translation>
+        </message>
+        <message>
+            <source>Last week</source>
+            <translation>Eelmisel nädalal</translation>
+        </message>
+        <message>
+            <source>This month</source>
+            <translation>Sel kuul</translation>
+        </message>
+        <message>
+            <source>Last month</source>
+            <translation>Eelmisel kuul</translation>
+        </message>
+        <message>
+            <source>This year</source>
+            <translation>Sel aastal</translation>
+        </message>
+        <message>
+            <source>Last year</source>
+            <translation>Eelmisel aastal</translation>
+        </message>
+        <message>
+            <source>Empty (0 KB)</source>
+            <translation>Tühi (0 KB)</translation>
+        </message>
+        <message>
+            <source>Tiny (0 to 16 KB)</source>
+            <translation>Pisike (0 kuni 16 KB)</translation>
+        </message>
+        <message>
+            <source>Small (16 KB to 1 MB)</source>
+            <translation>Väike (16 KB kuni 1 MB)</translation>
+        </message>
+        <message>
+            <source>Medium (1 to 128 MB)</source>
+            <translation>Keskmine (1 kuni 128 MB)</translation>
+        </message>
+        <message>
+            <source>Large (128 MB to 1 GB)</source>
+            <translation>Suur (128 MB kuni 1 GB)</translation>
+        </message>
+        <message>
+            <source>Huge (1 to 4 GB)</source>
+            <translation>Väga suur (1 kuni 4 GB)</translation>
+        </message>
+        <message>
+            <source>Gigantic (over 4 GB)</source>
+            <translation>Hiiglaslik (üle 4 GB)</translation>
+        </message>
+        <message>
+            <source>Folder path</source>
+            <translation>Kausta tee</translation>
+        </message>
+        <message>
+            <source>Clear search history</source>
+            <translation>Tühjenda otsinguajalugu</translation>
+        </message>
+        <message>
+            <source>Kind</source>
+            <translation>Liik</translation>
+        </message>
+        <message>
+            <source>Other properties</source>
+            <translation>Muud atribuudid</translation>
+        </message>
+        <message>
+            <source>Recent searches</source>
+            <translation>Hiljutised otsingud</translation>
+        </message>
+        <message>
+            <source>Advanced options</source>
+            <translation>Täpsemad suvandid</translation>
+        </message>
+        <message>
+            <source>File contents</source>
+            <translation>Faili sisu</translation>
+        </message>
+        <message>
+            <source>Change indexed locations</source>
+            <translation>Muuda indekseeritud asukohti</translation>
+        </message>
+        <message>
+            <source>Connect</source>
+            <translation>Ühenda</translation>
+        </message>
+        <message>
+            <source>Remove</source>
+            <translation>Eemalda</translation>
+        </message>
+        <message>
+            <source>Move tab to new window</source>
+            <translation>Teisalda vahekaart uude aknasse</translation>
+        </message>
+        <message>
+            <source>Always keep on this device</source>
+            <translation>Hoia alati selles seadmes</translation>
+        </message>
+        <message>
+            <source>Free up space</source>
+            <translation>Vabasta ruumi</translation>
+        </message>
+        <message>
+            <source>ZIP File</source>
+            <translation>ZIP-fail</translation>
+        </message>
+        <message>
+            <source>7z File</source>
+            <translation>7z-fail</translation>
+        </message>
+        <message>
+            <source>TAR File</source>
+            <translation>TAR-fail</translation>
+        </message>
+        <message>
+            <source>Additional options</source>
+            <translation>Lisasuvandid</translation>
+        </message>
+        <message>
+            <source>Compress to</source>
+            <translation>Tihenda vormingusse</translation>
+        </message>
+        <message>
+            <source>Manage collection</source>
+            <translation>Halda kogumit</translation>
+        </message>
+        <message>
+            <source>Collapse</source>
+            <translation>Ahenda</translation>
+        </message>
+        <message>
+            <source>Expand</source>
+            <translation>Laienda</translation>
+        </message>
+        <message>
+            <source>All collections</source>
+            <translation>Kõik kogumid</translation>
+        </message>
+        <message>
+            <source>Pane width</source>
+            <translation>Paani laius</translation>
+        </message>
+        <message>
+            <source>Home will forget the files you opened recently and the folders you open most. Start's recommended files and recent searches are cleared too. Your files and favourites stay as they are.</source>
+            <translation>Kodu unustab hiljuti avatud failid ja kõige sagedamini avatavad kaustad. Ka Starti soovitatud failid ja hiljutised otsingud tühjendatakse. Teie failid ja lemmikud jäävad samaks.</translation>
+        </message>
+        <message>
+            <source>Remove this cloud drive?</source>
+            <translation>Kas eemaldada see pilvedraiv?</translation>
+        </message>
+        <message>
+            <source>Files will sign out of it and forget the copies kept on this PC. Everything stays in the cloud, and you can add the drive again at any time.</source>
+            <translation>Failid logivad sellest välja ja unustavad sellesse arvutisse salvestatud koopiad. Kõik jääb pilve ja saate draivi igal ajal uuesti lisada.</translation>
+        </message>
+    </context>
+    <context>
+        <name>FolderLook</name>
+        <message>
+            <source>Pictures (%1)</source>
+            <translation>Pildid (%1)</translation>
+        </message>
+        <message>
+            <source>Choose a picture for this folder</source>
+            <translation>Valige selle kausta jaoks pilt</translation>
+        </message>
+        <message>
+            <source>That file isn't a picture Files can show.</source>
+            <translation>See fail pole pilt, mida Failid kuvada saavad.</translation>
+        </message>
+        <message>
+            <source>Choose an icon for this folder</source>
+            <translation>Valige selle kausta jaoks ikoon</translation>
+        </message>
+        <message>
+            <source>The picture couldn't be copied into the folder.</source>
+            <translation>Pilti ei saanud kausta kopeerida.</translation>
         </message>
     </context>
     <context>
@@ -1547,6 +2038,72 @@
             <source>Recent</source>
             <translation>Hiljutised</translation>
         </message>
+        <message>
+            <source>Tags</source>
+            <translation>Sildid</translation>
+        </message>
+        <message>
+            <source>Rating</source>
+            <translation>Hinnang</translation>
+        </message>
+        <message>
+            <source>Gallery</source>
+            <translation>Galerii</translation>
+        </message>
+        <message>
+            <source>Date taken</source>
+            <translation>Pildistamiskuupäev</translation>
+        </message>
+        <message>
+            <source>Cloud drive</source>
+            <translation>Pilvedraiv</translation>
+        </message>
+        <message>
+            <source>Portable device</source>
+            <translation>Kaasaskantav seade</translation>
+        </message>
+        <message>
+            <source>Files stay online until you open them</source>
+            <translation>Failid jäävad võrku, kuni need avate</translation>
+        </message>
+        <message>
+            <source>Disconnected, open it to connect</source>
+            <translation>Ühendus katkestatud, ühendamiseks avage see</translation>
+        </message>
+        <message>
+            <source>Connected by USB</source>
+            <translation>Ühendatud USB kaudu</translation>
+        </message>
+        <message>
+            <source>Unrated</source>
+            <translation>Hindamata</translation>
+        </message>
+        <message>
+            <source>1 star</source>
+            <translation>1 tärn</translation>
+        </message>
+        <message numerus="yes">
+            <source>%Ln stars</source>
+            <translation>
+                <numerusform>%Ln tärn</numerusform>
+                <numerusform>%Ln tärni</numerusform>
+            </translation>
+        </message>
+        <message>
+            <source>Unspecified</source>
+            <translation>Määramata</translation>
+        </message>
+        <message>
+            <source>Date unknown</source>
+            <translation>Kuupäev teadmata</translation>
+        </message>
+    </context>
+    <context>
+        <name>FolderTree</name>
+        <message>
+            <source>Desktop</source>
+            <translation>Töölaud</translation>
+        </message>
     </context>
     <context>
         <name>Format</name>
@@ -1788,6 +2345,59 @@
         </message>
     </context>
     <context>
+        <name>Gallery</name>
+        <message>
+            <source>Pictures</source>
+            <translation>Pildid</translation>
+        </message>
+        <message>
+            <source>Add folder to Gallery</source>
+            <translation>Lisa kaust galeriisse</translation>
+        </message>
+    </context>
+    <context>
+        <name>GalleryCollectionDialog</name>
+        <message>
+            <source>Gallery locations</source>
+            <translation>Galerii asukohad</translation>
+        </message>
+        <message>
+            <source>Gallery shows the pictures and videos in these folders and every folder inside them.</source>
+            <translation>Galerii kuvab nendes kaustades ja kõigis nende alamkaustades olevad pildid ja videod.</translation>
+        </message>
+        <message>
+            <source>No folders yet.</source>
+            <translation>Kaustu pole veel.</translation>
+        </message>
+        <message>
+            <source>Remove</source>
+            <translation>Eemalda</translation>
+        </message>
+        <message>
+            <source>Remove %1</source>
+            <translation>Eemalda %1</translation>
+        </message>
+        <message>
+            <source>Add folder</source>
+            <translation>Lisa kaust</translation>
+        </message>
+        <message>
+            <source>Done</source>
+            <translation>Valmis</translation>
+        </message>
+    </context>
+    <context>
+        <name>GalleryView</name>
+        <message>
+            <source>%1, %2</source>
+            <translation>%1, %2</translation>
+        </message>
+        <message>
+            <source>Timeline</source>
+            <translation>Ajaskaala</translation>
+        </message>
+    </context>
+    <context>
         <name>GroupHeader</name>
         <message>
             <source>%1, %2</source>
@@ -2020,6 +2630,17 @@
         </message>
     </context>
     <context>
+        <name>Permissions</name>
+        <message>
+            <source>Everyone else</source>
+            <translation>Kõik teised</translation>
+        </message>
+        <message>
+            <source>The permissions couldn't be changed. You may need an administrator's permission.</source>
+            <translation>Õigusi ei saanud muuta. Võib-olla vajate administraatori luba.</translation>
+        </message>
+    </context>
+    <context>
         <name>PlacesModel</name>
         <message>
             <source>Home</source>
@@ -2060,6 +2681,56 @@
         <message>
             <source>Phone</source>
             <translation>Telefon</translation>
+        </message>
+        <message>
+            <source>Gallery</source>
+            <translation>Galerii</translation>
+        </message>
+    </context>
+    <context>
+        <name>PreviewArea</name>
+        <message>
+            <source>Loading preview…</source>
+            <translation>Eelvaate laadimine…</translation>
+        </message>
+        <message>
+            <source>Pause</source>
+            <translation>Paus</translation>
+        </message>
+        <message>
+            <source>Play</source>
+            <translation>Esita</translation>
+        </message>
+        <message>
+            <source>Position</source>
+            <translation>Asukoht</translation>
+        </message>
+        <message>
+            <source>This cannot be played here.</source>
+            <translation>Seda ei saa siin esitada.</translation>
+        </message>
+        <message>
+            <source>Showing the first 200 KB. Open the file to read the rest.</source>
+            <translation>Kuvatakse esimesed 200 KB. Ülejäänu lugemiseks avage fail.</translation>
+        </message>
+        <message>
+            <source>No preview available.</source>
+            <translation>Eelvaade pole saadaval.</translation>
+        </message>
+        <message>
+            <source>Modified %1</source>
+            <translation>Muudetud %1</translation>
+        </message>
+    </context>
+    <context>
+        <name>PreviewPane</name>
+        <message>
+            <source>Select a single file to preview.</source>
+            <translation>Eelvaate kuvamiseks valige üks fail.</translation>
+        </message>
+        <message>
+            <source>Select a file to preview.</source>
+            <translation>Eelvaate kuvamiseks valige fail.</translation>
         </message>
     </context>
     <context>
@@ -2207,18 +2878,6 @@
             <translation>Muuda, kes saab</translation>
         </message>
         <message>
-            <source>On this computer</source>
-            <translation>Selles arvutis</translation>
-        </message>
-        <message>
-            <source>Other people who use this computer can open it</source>
-            <translation>Teised selle arvuti kasutajad saavad seda avada</translation>
-        </message>
-        <message>
-            <source>Only %1, who owns it, can change this.</source>
-            <translation>Seda saab muuta ainult %1, kes selle omanik on.</translation>
-        </message>
-        <message>
             <source>On your network</source>
             <translation>Sinu võrgus</translation>
         </message>
@@ -2274,6 +2933,18 @@
             <source>OK</source>
             <translation>OK</translation>
         </message>
+        <message>
+            <source>Digital Signatures</source>
+            <translation>Digiallkirjad</translation>
+        </message>
+        <message>
+            <source>Security</source>
+            <translation>Turve</translation>
+        </message>
+        <message>
+            <source>Customise</source>
+            <translation>Kohanda</translation>
+        </message>
     </context>
     <context>
         <name>QuickAccess</name>
@@ -2303,30 +2974,6 @@
         <message>
             <source>Open with…</source>
             <translation>Ava rakendusega…</translation>
-        </message>
-        <message>
-            <source>Pause</source>
-            <translation>Peata ajutiselt</translation>
-        </message>
-        <message>
-            <source>Play</source>
-            <translation>Esita</translation>
-        </message>
-        <message>
-            <source>Position</source>
-            <translation>Asukoht</translation>
-        </message>
-        <message>
-            <source>This cannot be played here.</source>
-            <translation>Seda ei saa siin esitada.</translation>
-        </message>
-        <message>
-            <source>Showing the first 200 KB. Open the file to read the rest.</source>
-            <translation>Kuvatakse esimesed 200 KB. Ülejäänu lugemiseks ava fail.</translation>
-        </message>
-        <message>
-            <source>Modified %1</source>
-            <translation>Muudetud %1</translation>
         </message>
     </context>
     <context>
@@ -2600,6 +3247,117 @@
         </message>
     </context>
     <context>
+        <name>SecurityPage</name>
+        <message>
+            <source>Full control</source>
+            <translation>Täielik juurdepääs</translation>
+        </message>
+        <message>
+            <source>Modify</source>
+            <translation>Muutmine</translation>
+        </message>
+        <message>
+            <source>Read &amp; execute</source>
+            <translation>Lugemine ja käivitamine</translation>
+        </message>
+        <message>
+            <source>Read</source>
+            <translation>Lugemine</translation>
+        </message>
+        <message>
+            <source>Write</source>
+            <translation>Kirjutamine</translation>
+        </message>
+        <message>
+            <source>This drive doesn't keep Linux permissions, so everyone who can open the drive can open and change what is on it. Drives formatted as FAT32, exFAT or NTFS, and network folders, work this way.</source>
+            <translation>See draiv ei säilita Linuxi õigusi, seega saavad kõik, kes draivi avada saavad, selle sisu avada ja muuta. Nii toimivad FAT32-, exFAT- või NTFS-vormingus draivid ja võrgukaustad.</translation>
+        </message>
+        <message>
+            <source>Permissions can only be shown for items stored on this computer.</source>
+            <translation>Õigusi saab kuvada ainult selles arvutis talletatud üksuste puhul.</translation>
+        </message>
+        <message>
+            <source>Object name</source>
+            <translation>Objekti nimi</translation>
+        </message>
+        <message>
+            <source>Owner</source>
+            <translation>Omanik</translation>
+        </message>
+        <message>
+            <source>Change</source>
+            <translation>Muuda</translation>
+        </message>
+        <message>
+            <source>No one else has an account on this computer</source>
+            <translation>Kellelgi teisel pole selles arvutis kontot</translation>
+        </message>
+        <message>
+            <source>Group or user names</source>
+            <translation>Rühma- või kasutajanimed</translation>
+        </message>
+        <message>
+            <source>%1, owner</source>
+            <translation>%1, omanik</translation>
+        </message>
+        <message>
+            <source>%1, the item's group</source>
+            <translation>%1, üksuse rühm</translation>
+        </message>
+        <message>
+            <source>Add…</source>
+            <translation>Lisa…</translation>
+        </message>
+        <message>
+            <source>Everyone on this computer is already listed</source>
+            <translation>Kõik selle arvuti kasutajad on juba loendis</translation>
+        </message>
+        <message>
+            <source>Remove</source>
+            <translation>Eemalda</translation>
+        </message>
+        <message>
+            <source>Permissions for %1</source>
+            <translation>Õigused: %1</translation>
+        </message>
+        <message>
+            <source>everyone else</source>
+            <translation>kõik teised</translation>
+        </message>
+        <message>
+            <source>Allow</source>
+            <translation>Luba</translation>
+        </message>
+        <message>
+            <source>Allow %1</source>
+            <translation>Luba: %1</translation>
+        </message>
+        <message>
+            <source>Administrators can always open and change it.</source>
+            <translation>Administraatorid saavad seda alati avada ja muuta.</translation>
+        </message>
+        <message>
+            <source>Only %1, who owns it, can change the permissions of the people and groups added to it.</source>
+            <translation>Ainult omanik %1 saab muuta sellele lisatud inimeste ja rühmade õigusi.</translation>
+        </message>
+        <message>
+            <source>To change permissions, select Edit.</source>
+            <translation>Õiguste muutmiseks valige Redigeeri.</translation>
+        </message>
+        <message>
+            <source>Edit…</source>
+            <translation>Redigeeri…</translation>
+        </message>
+        <message>
+            <source>Your changes are kept when you select OK, after an administrator's password.</source>
+            <translation>Teie muudatused jäetakse alles, kui valite OK ja sisestate administraatori parooli.</translation>
+        </message>
+        <message>
+            <source>Your changes are kept when you select OK.</source>
+            <translation>Teie muudatused jäetakse alles, kui valite OK.</translation>
+        </message>
+    </context>
+    <context>
         <name>Sharer</name>
         <message>
             <source>That way of sharing is not available any more. Pick another from the Share menu.</source>
@@ -2663,6 +3421,80 @@
             <source>Sidebar width</source>
             <translation>Külgriba laius</translation>
         </message>
+        <message>
+            <source>Expanded</source>
+            <translation>Laiendatud</translation>
+        </message>
+        <message>
+            <source>Collapsed</source>
+            <translation>Ahendatud</translation>
+        </message>
+    </context>
+    <context>
+        <name>SignaturesPage</name>
+        <message>
+            <source>Signature list</source>
+            <translation>Allkirjade loend</translation>
+        </message>
+        <message>
+            <source>Name of signer</source>
+            <translation>Allkirjastaja nimi</translation>
+        </message>
+        <message>
+            <source>Digest algorithm</source>
+            <translation>Räsialgoritm</translation>
+        </message>
+        <message>
+            <source>Timestamp</source>
+            <translation>Ajatempel</translation>
+        </message>
+        <message>
+            <source>Not available</source>
+            <translation>Pole saadaval</translation>
+        </message>
+        <message>
+            <source>This digital signature is OK.</source>
+            <translation>See digiallkiri on korras.</translation>
+        </message>
+        <message>
+            <source>This digital signature is not valid. The file may have been changed since it was signed, or the signer isn't one Wild OS trusts.</source>
+            <translation>See digiallkiri pole kehtiv. Faili võidi pärast allkirjastamist muuta või ei usalda Wild OS allkirjastajat.</translation>
+        </message>
+        <message>
+            <source>Signed by</source>
+            <translation>Allkirjastaja</translation>
+        </message>
+        <message>
+            <source>Issued by</source>
+            <translation>Väljastaja</translation>
+        </message>
+        <message>
+            <source>Signing time</source>
+            <translation>Allkirjastamise aeg</translation>
+        </message>
+        <message>
+            <source>Checked against the certificate authorities Wild OS trusts, without going online, so a certificate withdrawn since is not caught.</source>
+            <translation>Kontrollitud Wild OS-i usaldatavate sertifitseerimisasutuste järgi ilma võrguühenduseta, seega hiljem tühistatud sertifikaati ei tuvastata.</translation>
+        </message>
+    </context>
+    <context>
+        <name>Stars</name>
+        <message>
+            <source>Rating</source>
+            <translation>Hinnang</translation>
+        </message>
+        <message>
+            <source>Multiple values</source>
+            <translation>Mitu väärtust</translation>
+        </message>
+        <message>
+            <source>%1 of 5 stars</source>
+            <translation>%1 tärni viiest</translation>
+        </message>
+        <message>
+            <source>Unrated</source>
+            <translation>Hindamata</translation>
+        </message>
     </context>
     <context>
         <name>StatusBar</name>
@@ -2699,6 +3531,99 @@
         <message>
             <source>Icons</source>
             <translation>Ikoonid</translation>
+        </message>
+        <message>
+            <source>Showing the first %L1 results. Add words or filters to narrow the search.</source>
+            <translation>Kuvatakse esimesed %L1 tulemust. Otsingu kitsendamiseks lisage sõnu või filtreid.</translation>
+        </message>
+    </context>
+    <context>
+        <name>TagsField</name>
+        <message>
+            <source>Add a tag</source>
+            <translation>Lisa silt</translation>
+        </message>
+        <message>
+            <source>Remove %1</source>
+            <translation>Eemalda %1</translation>
+        </message>
+        <message>
+            <source>Tags</source>
+            <translation>Sildid</translation>
+        </message>
+        <message>
+            <source>Suggested tags</source>
+            <translation>Soovitatud sildid</translation>
+        </message>
+    </context>
+    <context>
+        <name>UserDetails</name>
+        <message>
+            <source>(Multiple values)</source>
+            <translation>(Mitu väärtust)</translation>
+        </message>
+        <message>
+            <source>Title</source>
+            <translation>Pealkiri</translation>
+        </message>
+        <message>
+            <source>Add a title</source>
+            <translation>Lisa pealkiri</translation>
+        </message>
+        <message>
+            <source>Rating</source>
+            <translation>Hinnang</translation>
+        </message>
+        <message>
+            <source>Tags</source>
+            <translation>Sildid</translation>
+        </message>
+        <message>
+            <source>Add a tag</source>
+            <translation>Lisa silt</translation>
+        </message>
+        <message>
+            <source>Comments</source>
+            <translation>Kommentaarid</translation>
+        </message>
+        <message>
+            <source>Add comments</source>
+            <translation>Lisa kommentaare</translation>
+        </message>
+        <message>
+            <source>Authors</source>
+            <translation>Autorid</translation>
+        </message>
+        <message>
+            <source>Add an author</source>
+            <translation>Lisa autor</translation>
+        </message>
+    </context>
+    <context>
+        <name>UserMeta</name>
+        <message>
+            <source>Tags, ratings and comments can only be kept on items stored on this computer.</source>
+            <translation>Silte, hinnanguid ja kommentaare saab säilitada ainult selles arvutis talletatud üksuste puhul.</translation>
+        </message>
+        <message>
+            <source>This drive can't keep tags, ratings or comments. Drives formatted as FAT32 or exFAT, and network folders, have nowhere to store them.</source>
+            <translation>See draiv ei saa säilitada silte, hinnanguid ega kommentaare. FAT32- või exFAT-vormingus draividel ja võrgukaustadel pole kohta, kuhu neid salvestada.</translation>
+        </message>
+        <message>
+            <source>You can't change this item, so its tags and rating can't be changed either.</source>
+            <translation>Te ei saa seda üksust muuta, seega ei saa muuta ka selle silte ega hinnangut.</translation>
+        </message>
+        <message>
+            <source>You can't change some of these items, so their tags and ratings can't be changed either.</source>
+            <translation>Te ei saa mõnda neist üksustest muuta, seega ei saa muuta ka nende silte ega hinnanguid.</translation>
+        </message>
+        <message>
+            <source>That is too long to keep with the file. Try something shorter.</source>
+            <translation>See on faili juures säilitamiseks liiga pikk. Proovige midagi lühemat.</translation>
+        </message>
+        <message>
+            <source>The details couldn't be saved.</source>
+            <translation>Üksikasju ei saanud salvestada.</translation>
         </message>
     </context>
     <context>

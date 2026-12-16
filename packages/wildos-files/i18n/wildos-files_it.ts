@@ -37,6 +37,135 @@
         </message>
     </context>
     <context>
+        <name>CloudBadge</name>
+        <message>
+            <source>Available when online</source>
+            <translation>Disponibile quando online</translation>
+        </message>
+        <message>
+            <source>Available on this device</source>
+            <translation>Disponibile in questo dispositivo</translation>
+        </message>
+        <message>
+            <source>Always available on this device</source>
+            <translation>Sempre disponibile in questo dispositivo</translation>
+        </message>
+        <message>
+            <source>Sync pending</source>
+            <translation>Sincronizzazione in sospeso</translation>
+        </message>
+    </context>
+    <context>
+        <name>CloudDriveDialog</name>
+        <message>
+            <source>Add a cloud drive</source>
+            <translation>Aggiungi un'unità cloud</translation>
+        </message>
+        <message>
+            <source>Your files show in a folder in Home and stay online until you open them.</source>
+            <translation>I tuoi file compaiono in una cartella nella cartella personale e restano online finché non li apri.</translation>
+        </message>
+        <message>
+            <source>Sign in and allow access in your browser, then come back here.</source>
+            <translation>Accedi e consenti l'accesso nel browser, poi torna qui.</translation>
+        </message>
+        <message>
+            <source>Connecting your drive…</source>
+            <translation>Connessione dell'unità…</translation>
+        </message>
+        <message>
+            <source>A Microsoft account, personal or from work or school</source>
+            <translation>Un account Microsoft, personale o dell'azienda o dell'istituto di istruzione</translation>
+        </message>
+        <message>
+            <source>A Google account</source>
+            <translation>Un account Google</translation>
+        </message>
+        <message>
+            <source>A Dropbox account</source>
+            <translation>Un account Dropbox</translation>
+        </message>
+        <message>
+            <source>Waiting for you to sign in…</source>
+            <translation>In attesa dell'accesso…</translation>
+        </message>
+        <message>
+            <source>Opening %1…</source>
+            <translation>Apertura di %1…</translation>
+        </message>
+        <message>
+            <source>If your browser didn't open, open this page in it: %1</source>
+            <translation>Se il browser non si è aperto, apri questa pagina nel browser: %1</translation>
+        </message>
+        <message>
+            <source>Cloud drives need rclone, which is not installed on this PC.</source>
+            <translation>Le unità cloud richiedono rclone, che non è installato in questo PC.</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Annulla</translation>
+        </message>
+        <message>
+            <source>Sign in</source>
+            <translation>Accedi</translation>
+        </message>
+        <message>
+            <source>Open sign-in page</source>
+            <translation>Apri la pagina di accesso</translation>
+        </message>
+    </context>
+    <context>
+        <name>CloudDrives</name>
+        <message>
+            <source>Cloud drives can't be used on this PC right now. Restart it and try again.</source>
+            <translation>Al momento non è possibile usare unità cloud in questo PC. Riavvialo e riprova.</translation>
+        </message>
+        <message>
+            <source>Cloud drives need rclone, which is not installed on this PC.</source>
+            <translation>Le unità cloud richiedono rclone, che non è installato in questo PC.</translation>
+        </message>
+        <message>
+            <source>You weren't signed in. Try again, and finish signing in in your browser.</source>
+            <translation>L'accesso non è stato eseguito. Riprova e completa l'accesso nel browser.</translation>
+        </message>
+        <message>
+            <source>You're signed in, but the drive couldn't connect. Check that you're online, then open it from the sidebar.</source>
+            <translation>Hai eseguito l'accesso, ma non è stato possibile connettere l'unità. Verifica di essere online, poi aprila dalla barra laterale.</translation>
+        </message>
+        <message>
+            <source>There's no free folder for this drive in your Home folder.</source>
+            <translation>Nella cartella personale non c'è una cartella libera per questa unità.</translation>
+        </message>
+        <message>
+            <source>The cloud drive couldn't be added. Try again in a moment.</source>
+            <translation>Impossibile aggiungere l'unità cloud. Riprova tra qualche istante.</translation>
+        </message>
+        <message>
+            <source>%1 can't connect because its folder in Home isn't empty. Move what is in it somewhere else, then try again.</source>
+            <translation>Impossibile connettere %1 perché la sua cartella nella cartella personale non è vuota. Sposta altrove il contenuto e riprova.</translation>
+        </message>
+        <message>
+            <source>%1 couldn't connect. Check that you're online and try again.</source>
+            <translation>Impossibile connettere %1. Verifica di essere online e riprova.</translation>
+        </message>
+        <message>
+            <source>%1 is still in use. Close any files or apps using it, then try again.</source>
+            <translation>%1 è ancora in uso. Chiudi i file o le app che la usano e riprova.</translation>
+        </message>
+        <message>
+            <source>Some files in %1 haven't finished uploading. Connect it and wait for them, then remove it.</source>
+            <translation>Alcuni file in %1 non hanno finito il caricamento. Connetti l'unità, attendi che finiscano, poi rimuovila.</translation>
+        </message>
+        <message>
+            <source>%1 couldn't be removed. Try again in a moment.</source>
+            <translation>Impossibile rimuovere %1. Riprova tra qualche istante.</translation>
+        </message>
+        <message>
+            <source>Some files are still uploading, so they stay on this PC until they're done.</source>
+            <translation>Alcuni file sono ancora in caricamento, quindi restano in questo PC finché non hanno finito.</translation>
+        </message>
+    </context>
+    <context>
         <name>CommandBar</name>
         <message>
             <source>New</source>
@@ -102,6 +231,18 @@
             <source>Rewind</source>
             <translation>Riavvolgi</translation>
         </message>
+        <message>
+            <source>Collection</source>
+            <translation>Raccolta</translation>
+        </message>
+        <message>
+            <source>Search options</source>
+            <translation>Opzioni di ricerca</translation>
+        </message>
+        <message>
+            <source>Close search</source>
+            <translation>Chiudi ricerca</translation>
+        </message>
     </context>
     <context>
         <name>ComputerView</name>
@@ -140,6 +281,89 @@
         <message>
             <source>Eject %1</source>
             <translation>Espelli %1</translation>
+        </message>
+    </context>
+    <context>
+        <name>CustomizePage</name>
+        <message>
+            <source>General items</source>
+            <translation>Elementi generici</translation>
+        </message>
+        <message>
+            <source>Documents</source>
+            <translation>Documenti</translation>
+        </message>
+        <message>
+            <source>Pictures</source>
+            <translation>Immagini</translation>
+        </message>
+        <message>
+            <source>Music</source>
+            <translation>Musica</translation>
+        </message>
+        <message>
+            <source>Videos</source>
+            <translation>Video</translation>
+        </message>
+        <message>
+            <source>What kind of folder do you want?</source>
+            <translation>Che tipo di cartella vuoi?</translation>
+        </message>
+        <message>
+            <source>Optimise this folder for</source>
+            <translation>Ottimizza questa cartella per</translation>
+        </message>
+        <message>
+            <source>Also apply this template to all subfolders</source>
+            <translation>Applica questo modello anche a tutte le sottocartelle</translation>
+        </message>
+        <message>
+            <source>Opens with the view chosen for photo and video folders, large icons unless another was applied to all of them.</source>
+            <translation>Si apre con la visualizzazione scelta per le cartelle di foto e video, icone grandi a meno che non ne sia stata applicata un'altra a tutte.</translation>
+        </message>
+        <message>
+            <source>Opens with the view chosen for everyday folders, medium icons unless another was applied to all of them.</source>
+            <translation>Si apre con la visualizzazione scelta per le cartelle comuni, icone medie a meno che non ne sia stata applicata un'altra a tutte.</translation>
+        </message>
+        <message>
+            <source>Folder pictures</source>
+            <translation>Immagini cartella</translation>
+        </message>
+        <message>
+            <source>Choose a picture to show on this folder's icon in large icon views.</source>
+            <translation>Scegli un'immagine da mostrare sull'icona di questa cartella nelle visualizzazioni a icone grandi.</translation>
+        </message>
+        <message>
+            <source>Choose file…</source>
+            <translation>Scegli file…</translation>
+        </message>
+        <message>
+            <source>Restore default</source>
+            <translation>Ripristina predefinita</translation>
+        </message>
+        <message>
+            <source>Folder icons</source>
+            <translation>Icone cartella</translation>
+        </message>
+        <message>
+            <source>Change the icon the folder shows in every view. Other apps that follow KDE's folder settings show it too.</source>
+            <translation>Cambia l'icona che la cartella mostra in ogni visualizzazione. La mostrano anche le altre app che seguono le impostazioni delle cartelle di KDE.</translation>
+        </message>
+        <message>
+            <source>Change icon…</source>
+            <translation>Cambia icona…</translation>
+        </message>
+        <message>
+            <source>Restore defaults</source>
+            <translation>Ripristina predefiniti</translation>
+        </message>
+        <message>
+            <source>Icons</source>
+            <translation>Icone</translation>
+        </message>
+        <message>
+            <source>Browse…</source>
+            <translation>Sfoglia…</translation>
         </message>
     </context>
     <context>
@@ -341,6 +565,14 @@
             <source>%1 could not be disconnected. Try again in a moment.</source>
             <translation>Impossibile disconnettere %1. Riprova tra un momento.</translation>
         </message>
+        <message>
+            <source>Cloud</source>
+            <translation>Cloud</translation>
+        </message>
+        <message>
+            <source>Portable device</source>
+            <translation>Dispositivo portatile</translation>
+        </message>
     </context>
     <context>
         <name>EmptyState</name>
@@ -375,6 +607,10 @@
         <message>
             <source>Continue</source>
             <translation>Continua</translation>
+        </message>
+        <message>
+            <source>No pictures or videos here yet. Add folders with Collection &gt; Manage collection.</source>
+            <translation>Qui non ci sono ancora immagini o video. Aggiungi cartelle con Raccolta &gt; Gestisci raccolta.</translation>
         </message>
     </context>
     <context>
@@ -841,6 +1077,10 @@
                 <numerusform>%n collegamenti a cartelle non sono potuti andare lì, perché quel posto non può contenere collegamenti. Sono ancora dov'erano.</numerusform>
             </translation>
         </message>
+        <message>
+            <source>You cannot save in this folder, so the compressed file has nowhere to go. Copy the items somewhere of yours first.</source>
+            <translation>Non puoi salvare in questa cartella, quindi il file compresso non ha dove andare. Copia prima gli elementi in una tua cartella.</translation>
+        </message>
     </context>
     <context>
         <name>FilesView</name>
@@ -1073,14 +1313,6 @@
             <translation>Estrai qui</translation>
         </message>
         <message>
-            <source>Compress to ZIP file</source>
-            <translation>Comprimi in file ZIP</translation>
-        </message>
-        <message>
-            <source>Compress…</source>
-            <translation>Comprimi…</translation>
-        </message>
-        <message>
             <source>Remove personal details</source>
             <translation>Rimuovi dati personali</translation>
         </message>
@@ -1281,10 +1513,6 @@
             <translation>Cancellare la cronologia di File?</translation>
         </message>
         <message>
-            <source>Home will forget the files you opened recently and the folders you open most. Start's recommended files are cleared too. Your files and favourites stay as they are.</source>
-            <translation>Cartella personale dimenticherà i file aperti di recente e le cartelle che apri più spesso. Vengono cancellati anche i file consigliati di Start. I tuoi file e i preferiti restano come sono.</translation>
-        </message>
-        <message>
             <source>Clear</source>
             <translation>Cancella</translation>
         </message>
@@ -1295,6 +1523,269 @@
         <message>
             <source>Move down</source>
             <translation>Sposta giù</translation>
+        </message>
+        <message>
+            <source>Compact view</source>
+            <translation>Visualizzazione compatta</translation>
+        </message>
+        <message>
+            <source>Navigation pane</source>
+            <translation>Riquadro di spostamento</translation>
+        </message>
+        <message>
+            <source>Preview pane</source>
+            <translation>Riquadro di anteprima</translation>
+        </message>
+        <message>
+            <source>Status bar</source>
+            <translation>Barra di stato</translation>
+        </message>
+        <message>
+            <source>Expand to open folder</source>
+            <translation>Espandi fino alla cartella aperta</translation>
+        </message>
+        <message>
+            <source>Show all folders</source>
+            <translation>Mostra tutte le cartelle</translation>
+        </message>
+        <message>
+            <source>Rating</source>
+            <translation>Classificazione</translation>
+        </message>
+        <message>
+            <source>Tags</source>
+            <translation>Tag</translation>
+        </message>
+        <message>
+            <source>Add a cloud drive…</source>
+            <translation>Aggiungi un'unità cloud…</translation>
+        </message>
+        <message>
+            <source>Calendar</source>
+            <translation>Calendario</translation>
+        </message>
+        <message>
+            <source>Contact</source>
+            <translation>Contatto</translation>
+        </message>
+        <message>
+            <source>Document</source>
+            <translation>Documento</translation>
+        </message>
+        <message>
+            <source>Email</source>
+            <translation>Posta elettronica</translation>
+        </message>
+        <message>
+            <source>Link</source>
+            <translation>Collegamento</translation>
+        </message>
+        <message>
+            <source>Music</source>
+            <translation>Musica</translation>
+        </message>
+        <message>
+            <source>Picture</source>
+            <translation>Immagine</translation>
+        </message>
+        <message>
+            <source>Playlist</source>
+            <translation>Playlist</translation>
+        </message>
+        <message>
+            <source>Program</source>
+            <translation>Programma</translation>
+        </message>
+        <message>
+            <source>Video</source>
+            <translation>Video</translation>
+        </message>
+        <message>
+            <source>Today</source>
+            <translation>Oggi</translation>
+        </message>
+        <message>
+            <source>Yesterday</source>
+            <translation>Ieri</translation>
+        </message>
+        <message>
+            <source>This week</source>
+            <translation>Questa settimana</translation>
+        </message>
+        <message>
+            <source>Last week</source>
+            <translation>Settimana scorsa</translation>
+        </message>
+        <message>
+            <source>This month</source>
+            <translation>Questo mese</translation>
+        </message>
+        <message>
+            <source>Last month</source>
+            <translation>Mese scorso</translation>
+        </message>
+        <message>
+            <source>This year</source>
+            <translation>Quest'anno</translation>
+        </message>
+        <message>
+            <source>Last year</source>
+            <translation>Anno scorso</translation>
+        </message>
+        <message>
+            <source>Empty (0 KB)</source>
+            <translation>Vuoto (0 KB)</translation>
+        </message>
+        <message>
+            <source>Tiny (0 to 16 KB)</source>
+            <translation>Minuscolo (da 0 a 16 KB)</translation>
+        </message>
+        <message>
+            <source>Small (16 KB to 1 MB)</source>
+            <translation>Piccolo (da 16 KB a 1 MB)</translation>
+        </message>
+        <message>
+            <source>Medium (1 to 128 MB)</source>
+            <translation>Medio (da 1 a 128 MB)</translation>
+        </message>
+        <message>
+            <source>Large (128 MB to 1 GB)</source>
+            <translation>Grande (da 128 MB a 1 GB)</translation>
+        </message>
+        <message>
+            <source>Huge (1 to 4 GB)</source>
+            <translation>Enorme (da 1 a 4 GB)</translation>
+        </message>
+        <message>
+            <source>Gigantic (over 4 GB)</source>
+            <translation>Gigantesco (oltre 4 GB)</translation>
+        </message>
+        <message>
+            <source>Folder path</source>
+            <translation>Percorso cartella</translation>
+        </message>
+        <message>
+            <source>Clear search history</source>
+            <translation>Cancella cronologia ricerche</translation>
+        </message>
+        <message>
+            <source>Kind</source>
+            <translation>Tipologia</translation>
+        </message>
+        <message>
+            <source>Other properties</source>
+            <translation>Altre proprietà</translation>
+        </message>
+        <message>
+            <source>Recent searches</source>
+            <translation>Ricerche recenti</translation>
+        </message>
+        <message>
+            <source>Advanced options</source>
+            <translation>Opzioni avanzate</translation>
+        </message>
+        <message>
+            <source>File contents</source>
+            <translation>Contenuto dei file</translation>
+        </message>
+        <message>
+            <source>Change indexed locations</source>
+            <translation>Cambia percorsi indicizzati</translation>
+        </message>
+        <message>
+            <source>Connect</source>
+            <translation>Connetti</translation>
+        </message>
+        <message>
+            <source>Remove</source>
+            <translation>Rimuovi</translation>
+        </message>
+        <message>
+            <source>Move tab to new window</source>
+            <translation>Sposta scheda in una nuova finestra</translation>
+        </message>
+        <message>
+            <source>Always keep on this device</source>
+            <translation>Mantieni sempre in questo dispositivo</translation>
+        </message>
+        <message>
+            <source>Free up space</source>
+            <translation>Libera spazio</translation>
+        </message>
+        <message>
+            <source>ZIP File</source>
+            <translation>File ZIP</translation>
+        </message>
+        <message>
+            <source>7z File</source>
+            <translation>File 7z</translation>
+        </message>
+        <message>
+            <source>TAR File</source>
+            <translation>File TAR</translation>
+        </message>
+        <message>
+            <source>Additional options</source>
+            <translation>Opzioni aggiuntive</translation>
+        </message>
+        <message>
+            <source>Compress to</source>
+            <translation>Comprimi in</translation>
+        </message>
+        <message>
+            <source>Manage collection</source>
+            <translation>Gestisci raccolta</translation>
+        </message>
+        <message>
+            <source>Collapse</source>
+            <translation>Comprimi</translation>
+        </message>
+        <message>
+            <source>Expand</source>
+            <translation>Espandi</translation>
+        </message>
+        <message>
+            <source>All collections</source>
+            <translation>Tutte le raccolte</translation>
+        </message>
+        <message>
+            <source>Pane width</source>
+            <translation>Larghezza del riquadro</translation>
+        </message>
+        <message>
+            <source>Home will forget the files you opened recently and the folders you open most. Start's recommended files and recent searches are cleared too. Your files and favourites stay as they are.</source>
+            <translation>Cartella personale dimenticherà i file aperti di recente e le cartelle che apri più spesso. Vengono cancellati anche i file consigliati di Start e le ricerche recenti. I tuoi file e i Preferiti restano come sono.</translation>
+        </message>
+        <message>
+            <source>Remove this cloud drive?</source>
+            <translation>Rimuovere questa unità cloud?</translation>
+        </message>
+        <message>
+            <source>Files will sign out of it and forget the copies kept on this PC. Everything stays in the cloud, and you can add the drive again at any time.</source>
+            <translation>File si disconnetterà dall'unità e dimenticherà le copie conservate in questo PC. Tutto resta nel cloud e puoi aggiungere di nuovo l'unità in qualsiasi momento.</translation>
+        </message>
+    </context>
+    <context>
+        <name>FolderLook</name>
+        <message>
+            <source>Pictures (%1)</source>
+            <translation>Immagini (%1)</translation>
+        </message>
+        <message>
+            <source>Choose a picture for this folder</source>
+            <translation>Scegli un'immagine per questa cartella</translation>
+        </message>
+        <message>
+            <source>That file isn't a picture Files can show.</source>
+            <translation>Questo file non è un'immagine che File può mostrare.</translation>
+        </message>
+        <message>
+            <source>Choose an icon for this folder</source>
+            <translation>Scegli un'icona per questa cartella</translation>
+        </message>
+        <message>
+            <source>The picture couldn't be copied into the folder.</source>
+            <translation>Impossibile copiare l'immagine nella cartella.</translation>
         </message>
     </context>
     <context>
@@ -1547,6 +2038,72 @@
             <source>Recent</source>
             <translation>Recenti</translation>
         </message>
+        <message>
+            <source>Tags</source>
+            <translation>Tag</translation>
+        </message>
+        <message>
+            <source>Rating</source>
+            <translation>Classificazione</translation>
+        </message>
+        <message>
+            <source>Gallery</source>
+            <translation>Galleria</translation>
+        </message>
+        <message>
+            <source>Date taken</source>
+            <translation>Data acquisizione</translation>
+        </message>
+        <message>
+            <source>Cloud drive</source>
+            <translation>Unità cloud</translation>
+        </message>
+        <message>
+            <source>Portable device</source>
+            <translation>Dispositivo portatile</translation>
+        </message>
+        <message>
+            <source>Files stay online until you open them</source>
+            <translation>I file restano online finché non li apri</translation>
+        </message>
+        <message>
+            <source>Disconnected, open it to connect</source>
+            <translation>Disconnessa, aprila per connetterla</translation>
+        </message>
+        <message>
+            <source>Connected by USB</source>
+            <translation>Connesso tramite USB</translation>
+        </message>
+        <message>
+            <source>Unrated</source>
+            <translation>Senza classificazione</translation>
+        </message>
+        <message>
+            <source>1 star</source>
+            <translation>1 stella</translation>
+        </message>
+        <message numerus="yes">
+            <source>%Ln stars</source>
+            <translation>
+                <numerusform>%Ln stella</numerusform>
+                <numerusform>%Ln stelle</numerusform>
+            </translation>
+        </message>
+        <message>
+            <source>Unspecified</source>
+            <translation>Non specificato</translation>
+        </message>
+        <message>
+            <source>Date unknown</source>
+            <translation>Data sconosciuta</translation>
+        </message>
+    </context>
+    <context>
+        <name>FolderTree</name>
+        <message>
+            <source>Desktop</source>
+            <translation>Desktop</translation>
+        </message>
     </context>
     <context>
         <name>Format</name>
@@ -1788,6 +2345,59 @@
         </message>
     </context>
     <context>
+        <name>Gallery</name>
+        <message>
+            <source>Pictures</source>
+            <translation>Immagini</translation>
+        </message>
+        <message>
+            <source>Add folder to Gallery</source>
+            <translation>Aggiungi cartella a Galleria</translation>
+        </message>
+    </context>
+    <context>
+        <name>GalleryCollectionDialog</name>
+        <message>
+            <source>Gallery locations</source>
+            <translation>Percorsi di Galleria</translation>
+        </message>
+        <message>
+            <source>Gallery shows the pictures and videos in these folders and every folder inside them.</source>
+            <translation>Galleria mostra le immagini e i video in queste cartelle e in tutte le cartelle al loro interno.</translation>
+        </message>
+        <message>
+            <source>No folders yet.</source>
+            <translation>Ancora nessuna cartella.</translation>
+        </message>
+        <message>
+            <source>Remove</source>
+            <translation>Rimuovi</translation>
+        </message>
+        <message>
+            <source>Remove %1</source>
+            <translation>Rimuovi %1</translation>
+        </message>
+        <message>
+            <source>Add folder</source>
+            <translation>Aggiungi cartella</translation>
+        </message>
+        <message>
+            <source>Done</source>
+            <translation>Fine</translation>
+        </message>
+    </context>
+    <context>
+        <name>GalleryView</name>
+        <message>
+            <source>%1, %2</source>
+            <translation>%1, %2</translation>
+        </message>
+        <message>
+            <source>Timeline</source>
+            <translation>Sequenza temporale</translation>
+        </message>
+    </context>
+    <context>
         <name>GroupHeader</name>
         <message>
             <source>%1, %2</source>
@@ -2020,6 +2630,17 @@
         </message>
     </context>
     <context>
+        <name>Permissions</name>
+        <message>
+            <source>Everyone else</source>
+            <translation>Tutti gli altri</translation>
+        </message>
+        <message>
+            <source>The permissions couldn't be changed. You may need an administrator's permission.</source>
+            <translation>Impossibile modificare le autorizzazioni. Potrebbe essere necessaria l'autorizzazione di un amministratore.</translation>
+        </message>
+    </context>
+    <context>
         <name>PlacesModel</name>
         <message>
             <source>Home</source>
@@ -2060,6 +2681,56 @@
         <message>
             <source>Phone</source>
             <translation>Telefono</translation>
+        </message>
+        <message>
+            <source>Gallery</source>
+            <translation>Galleria</translation>
+        </message>
+    </context>
+    <context>
+        <name>PreviewArea</name>
+        <message>
+            <source>Loading preview…</source>
+            <translation>Caricamento anteprima…</translation>
+        </message>
+        <message>
+            <source>Pause</source>
+            <translation>Pausa</translation>
+        </message>
+        <message>
+            <source>Play</source>
+            <translation>Riproduci</translation>
+        </message>
+        <message>
+            <source>Position</source>
+            <translation>Posizione</translation>
+        </message>
+        <message>
+            <source>This cannot be played here.</source>
+            <translation>Non è possibile riprodurlo qui.</translation>
+        </message>
+        <message>
+            <source>Showing the first 200 KB. Open the file to read the rest.</source>
+            <translation>Vengono mostrati i primi 200 KB. Apri il file per leggere il resto.</translation>
+        </message>
+        <message>
+            <source>No preview available.</source>
+            <translation>Nessuna anteprima disponibile.</translation>
+        </message>
+        <message>
+            <source>Modified %1</source>
+            <translation>Modificato il %1</translation>
+        </message>
+    </context>
+    <context>
+        <name>PreviewPane</name>
+        <message>
+            <source>Select a single file to preview.</source>
+            <translation>Seleziona un solo file per visualizzarne l'anteprima.</translation>
+        </message>
+        <message>
+            <source>Select a file to preview.</source>
+            <translation>Seleziona un file per visualizzarne l'anteprima.</translation>
         </message>
     </context>
     <context>
@@ -2207,18 +2878,6 @@
             <translation>Cambia chi può farlo</translation>
         </message>
         <message>
-            <source>On this computer</source>
-            <translation>Su questo computer</translation>
-        </message>
-        <message>
-            <source>Other people who use this computer can open it</source>
-            <translation>Le altre persone che usano questo computer possono aprirlo</translation>
-        </message>
-        <message>
-            <source>Only %1, who owns it, can change this.</source>
-            <translation>Solo %1, che ne è il proprietario, può cambiarlo.</translation>
-        </message>
-        <message>
             <source>On your network</source>
             <translation>Sulla tua rete</translation>
         </message>
@@ -2274,6 +2933,18 @@
             <source>OK</source>
             <translation>OK</translation>
         </message>
+        <message>
+            <source>Digital Signatures</source>
+            <translation>Firme digitali</translation>
+        </message>
+        <message>
+            <source>Security</source>
+            <translation>Sicurezza</translation>
+        </message>
+        <message>
+            <source>Customise</source>
+            <translation>Personalizza</translation>
+        </message>
     </context>
     <context>
         <name>QuickAccess</name>
@@ -2303,30 +2974,6 @@
         <message>
             <source>Open with…</source>
             <translation>Apri con…</translation>
-        </message>
-        <message>
-            <source>Pause</source>
-            <translation>Pausa</translation>
-        </message>
-        <message>
-            <source>Play</source>
-            <translation>Riproduci</translation>
-        </message>
-        <message>
-            <source>Position</source>
-            <translation>Posizione</translation>
-        </message>
-        <message>
-            <source>This cannot be played here.</source>
-            <translation>Non può essere riprodotto qui.</translation>
-        </message>
-        <message>
-            <source>Showing the first 200 KB. Open the file to read the rest.</source>
-            <translation>Mostra i primi 200 KB. Apri il file per leggere il resto.</translation>
-        </message>
-        <message>
-            <source>Modified %1</source>
-            <translation>Modificato %1</translation>
         </message>
     </context>
     <context>
@@ -2600,6 +3247,117 @@
         </message>
     </context>
     <context>
+        <name>SecurityPage</name>
+        <message>
+            <source>Full control</source>
+            <translation>Controllo completo</translation>
+        </message>
+        <message>
+            <source>Modify</source>
+            <translation>Modifica</translation>
+        </message>
+        <message>
+            <source>Read &amp; execute</source>
+            <translation>Lettura ed esecuzione</translation>
+        </message>
+        <message>
+            <source>Read</source>
+            <translation>Lettura</translation>
+        </message>
+        <message>
+            <source>Write</source>
+            <translation>Scrittura</translation>
+        </message>
+        <message>
+            <source>This drive doesn't keep Linux permissions, so everyone who can open the drive can open and change what is on it. Drives formatted as FAT32, exFAT or NTFS, and network folders, work this way.</source>
+            <translation>Questa unità non conserva le autorizzazioni di Linux, quindi chiunque possa aprire l'unità può aprire e modificare ciò che contiene. Funzionano così le unità formattate come FAT32, exFAT o NTFS e le cartelle di rete.</translation>
+        </message>
+        <message>
+            <source>Permissions can only be shown for items stored on this computer.</source>
+            <translation>Le autorizzazioni possono essere mostrate solo per gli elementi archiviati in questo computer.</translation>
+        </message>
+        <message>
+            <source>Object name</source>
+            <translation>Nome oggetto</translation>
+        </message>
+        <message>
+            <source>Owner</source>
+            <translation>Proprietario</translation>
+        </message>
+        <message>
+            <source>Change</source>
+            <translation>Cambia</translation>
+        </message>
+        <message>
+            <source>No one else has an account on this computer</source>
+            <translation>Nessun altro ha un account in questo computer</translation>
+        </message>
+        <message>
+            <source>Group or user names</source>
+            <translation>Utenti e gruppi</translation>
+        </message>
+        <message>
+            <source>%1, owner</source>
+            <translation>%1, proprietario</translation>
+        </message>
+        <message>
+            <source>%1, the item's group</source>
+            <translation>%1, gruppo dell'elemento</translation>
+        </message>
+        <message>
+            <source>Add…</source>
+            <translation>Aggiungi…</translation>
+        </message>
+        <message>
+            <source>Everyone on this computer is already listed</source>
+            <translation>Tutti gli utenti di questo computer sono già nell'elenco</translation>
+        </message>
+        <message>
+            <source>Remove</source>
+            <translation>Rimuovi</translation>
+        </message>
+        <message>
+            <source>Permissions for %1</source>
+            <translation>Autorizzazioni per %1</translation>
+        </message>
+        <message>
+            <source>everyone else</source>
+            <translation>tutti gli altri</translation>
+        </message>
+        <message>
+            <source>Allow</source>
+            <translation>Consenti</translation>
+        </message>
+        <message>
+            <source>Allow %1</source>
+            <translation>Consenti %1</translation>
+        </message>
+        <message>
+            <source>Administrators can always open and change it.</source>
+            <translation>Gli amministratori possono sempre aprirlo e modificarlo.</translation>
+        </message>
+        <message>
+            <source>Only %1, who owns it, can change the permissions of the people and groups added to it.</source>
+            <translation>Solo %1, il proprietario, può modificare le autorizzazioni delle persone e dei gruppi aggiunti.</translation>
+        </message>
+        <message>
+            <source>To change permissions, select Edit.</source>
+            <translation>Per modificare le autorizzazioni, seleziona Modifica.</translation>
+        </message>
+        <message>
+            <source>Edit…</source>
+            <translation>Modifica…</translation>
+        </message>
+        <message>
+            <source>Your changes are kept when you select OK, after an administrator's password.</source>
+            <translation>Le modifiche vengono applicate quando selezioni OK, dopo aver inserito la password di un amministratore.</translation>
+        </message>
+        <message>
+            <source>Your changes are kept when you select OK.</source>
+            <translation>Le modifiche vengono applicate quando selezioni OK.</translation>
+        </message>
+    </context>
+    <context>
         <name>Sharer</name>
         <message>
             <source>That way of sharing is not available any more. Pick another from the Share menu.</source>
@@ -2663,6 +3421,80 @@
             <source>Sidebar width</source>
             <translation>Larghezza della barra laterale</translation>
         </message>
+        <message>
+            <source>Expanded</source>
+            <translation>Espanso</translation>
+        </message>
+        <message>
+            <source>Collapsed</source>
+            <translation>Compresso</translation>
+        </message>
+    </context>
+    <context>
+        <name>SignaturesPage</name>
+        <message>
+            <source>Signature list</source>
+            <translation>Elenco firme</translation>
+        </message>
+        <message>
+            <source>Name of signer</source>
+            <translation>Nome firmatario</translation>
+        </message>
+        <message>
+            <source>Digest algorithm</source>
+            <translation>Algoritmo digest</translation>
+        </message>
+        <message>
+            <source>Timestamp</source>
+            <translation>Timestamp</translation>
+        </message>
+        <message>
+            <source>Not available</source>
+            <translation>Non disponibile</translation>
+        </message>
+        <message>
+            <source>This digital signature is OK.</source>
+            <translation>La firma digitale è valida.</translation>
+        </message>
+        <message>
+            <source>This digital signature is not valid. The file may have been changed since it was signed, or the signer isn't one Wild OS trusts.</source>
+            <translation>La firma digitale non è valida. Il file potrebbe essere stato modificato dopo la firma, oppure il firmatario non è tra quelli considerati attendibili da Wild OS.</translation>
+        </message>
+        <message>
+            <source>Signed by</source>
+            <translation>Firmato da</translation>
+        </message>
+        <message>
+            <source>Issued by</source>
+            <translation>Rilasciato da</translation>
+        </message>
+        <message>
+            <source>Signing time</source>
+            <translation>Ora della firma</translation>
+        </message>
+        <message>
+            <source>Checked against the certificate authorities Wild OS trusts, without going online, so a certificate withdrawn since is not caught.</source>
+            <translation>Verificata con le autorità di certificazione considerate attendibili da Wild OS, senza connettersi a Internet, quindi un certificato revocato nel frattempo non viene rilevato.</translation>
+        </message>
+    </context>
+    <context>
+        <name>Stars</name>
+        <message>
+            <source>Rating</source>
+            <translation>Classificazione</translation>
+        </message>
+        <message>
+            <source>Multiple values</source>
+            <translation>Più valori</translation>
+        </message>
+        <message>
+            <source>%1 of 5 stars</source>
+            <translation>%1 stelle su 5</translation>
+        </message>
+        <message>
+            <source>Unrated</source>
+            <translation>Senza classificazione</translation>
+        </message>
     </context>
     <context>
         <name>StatusBar</name>
@@ -2699,6 +3531,99 @@
                 <numerusform>%Ln elemento selezionato</numerusform>
                 <numerusform>%Ln elementi selezionati</numerusform>
             </translation>
+        </message>
+        <message>
+            <source>Showing the first %L1 results. Add words or filters to narrow the search.</source>
+            <translation>Vengono mostrati i primi %L1 risultati. Aggiungi parole o filtri per restringere la ricerca.</translation>
+        </message>
+    </context>
+    <context>
+        <name>TagsField</name>
+        <message>
+            <source>Add a tag</source>
+            <translation>Aggiungi un tag</translation>
+        </message>
+        <message>
+            <source>Remove %1</source>
+            <translation>Rimuovi %1</translation>
+        </message>
+        <message>
+            <source>Tags</source>
+            <translation>Tag</translation>
+        </message>
+        <message>
+            <source>Suggested tags</source>
+            <translation>Tag suggeriti</translation>
+        </message>
+    </context>
+    <context>
+        <name>UserDetails</name>
+        <message>
+            <source>(Multiple values)</source>
+            <translation>(Più valori)</translation>
+        </message>
+        <message>
+            <source>Title</source>
+            <translation>Titolo</translation>
+        </message>
+        <message>
+            <source>Add a title</source>
+            <translation>Aggiungi un titolo</translation>
+        </message>
+        <message>
+            <source>Rating</source>
+            <translation>Classificazione</translation>
+        </message>
+        <message>
+            <source>Tags</source>
+            <translation>Tag</translation>
+        </message>
+        <message>
+            <source>Add a tag</source>
+            <translation>Aggiungi un tag</translation>
+        </message>
+        <message>
+            <source>Comments</source>
+            <translation>Commenti</translation>
+        </message>
+        <message>
+            <source>Add comments</source>
+            <translation>Aggiungi commenti</translation>
+        </message>
+        <message>
+            <source>Authors</source>
+            <translation>Autori</translation>
+        </message>
+        <message>
+            <source>Add an author</source>
+            <translation>Aggiungi un autore</translation>
+        </message>
+    </context>
+    <context>
+        <name>UserMeta</name>
+        <message>
+            <source>Tags, ratings and comments can only be kept on items stored on this computer.</source>
+            <translation>Tag, classificazioni e commenti possono essere conservati solo per gli elementi archiviati in questo computer.</translation>
+        </message>
+        <message>
+            <source>This drive can't keep tags, ratings or comments. Drives formatted as FAT32 or exFAT, and network folders, have nowhere to store them.</source>
+            <translation>Questa unità non può conservare tag, classificazioni o commenti. Le unità formattate come FAT32 o exFAT e le cartelle di rete non hanno dove archiviarli.</translation>
+        </message>
+        <message>
+            <source>You can't change this item, so its tags and rating can't be changed either.</source>
+            <translation>Non puoi modificare questo elemento, quindi non puoi modificarne nemmeno i tag e la classificazione.</translation>
+        </message>
+        <message>
+            <source>You can't change some of these items, so their tags and ratings can't be changed either.</source>
+            <translation>Non puoi modificare alcuni di questi elementi, quindi non puoi modificarne nemmeno i tag e le classificazioni.</translation>
+        </message>
+        <message>
+            <source>That is too long to keep with the file. Try something shorter.</source>
+            <translation>È troppo lungo per essere conservato con il file. Prova con qualcosa di più breve.</translation>
+        </message>
+        <message>
+            <source>The details couldn't be saved.</source>
+            <translation>Impossibile salvare i dettagli.</translation>
         </message>
     </context>
     <context>

@@ -37,6 +37,135 @@
         </message>
     </context>
     <context>
+        <name>CloudBadge</name>
+        <message>
+            <source>Available when online</source>
+            <translation>Online elérhető</translation>
+        </message>
+        <message>
+            <source>Available on this device</source>
+            <translation>Elérhető ezen az eszközön</translation>
+        </message>
+        <message>
+            <source>Always available on this device</source>
+            <translation>Mindig elérhető ezen az eszközön</translation>
+        </message>
+        <message>
+            <source>Sync pending</source>
+            <translation>Szinkronizálásra vár</translation>
+        </message>
+    </context>
+    <context>
+        <name>CloudDriveDialog</name>
+        <message>
+            <source>Add a cloud drive</source>
+            <translation>Felhőmeghajtó hozzáadása</translation>
+        </message>
+        <message>
+            <source>Your files show in a folder in Home and stay online until you open them.</source>
+            <translation>A fájlok egy mappában jelennek meg a Saját mappában, és online maradnak, amíg meg nem nyitja őket.</translation>
+        </message>
+        <message>
+            <source>Sign in and allow access in your browser, then come back here.</source>
+            <translation>Jelentkezzen be, és engedélyezze a hozzáférést a böngészőben, majd térjen vissza ide.</translation>
+        </message>
+        <message>
+            <source>Connecting your drive…</source>
+            <translation>A meghajtó csatlakoztatása…</translation>
+        </message>
+        <message>
+            <source>A Microsoft account, personal or from work or school</source>
+            <translation>Microsoft-fiók, személyes vagy munkahelyi, illetve iskolai</translation>
+        </message>
+        <message>
+            <source>A Google account</source>
+            <translation>Google-fiók</translation>
+        </message>
+        <message>
+            <source>A Dropbox account</source>
+            <translation>Dropbox-fiók</translation>
+        </message>
+        <message>
+            <source>Waiting for you to sign in…</source>
+            <translation>Várakozás a bejelentkezésre…</translation>
+        </message>
+        <message>
+            <source>Opening %1…</source>
+            <translation>Megnyitás: %1…</translation>
+        </message>
+        <message>
+            <source>If your browser didn't open, open this page in it: %1</source>
+            <translation>Ha a böngésző nem nyílt meg, nyissa meg benne ezt a lapot: %1</translation>
+        </message>
+        <message>
+            <source>Cloud drives need rclone, which is not installed on this PC.</source>
+            <translation>A felhőmeghajtókhoz rclone szükséges, de ez nincs telepítve ezen a számítógépen.</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Mégse</translation>
+        </message>
+        <message>
+            <source>Sign in</source>
+            <translation>Bejelentkezés</translation>
+        </message>
+        <message>
+            <source>Open sign-in page</source>
+            <translation>Bejelentkezési lap megnyitása</translation>
+        </message>
+    </context>
+    <context>
+        <name>CloudDrives</name>
+        <message>
+            <source>Cloud drives can't be used on this PC right now. Restart it and try again.</source>
+            <translation>A felhőmeghajtók jelenleg nem használhatók ezen a számítógépen. Indítsa újra, és próbálja újra.</translation>
+        </message>
+        <message>
+            <source>Cloud drives need rclone, which is not installed on this PC.</source>
+            <translation>A felhőmeghajtókhoz rclone szükséges, de ez nincs telepítve ezen a számítógépen.</translation>
+        </message>
+        <message>
+            <source>You weren't signed in. Try again, and finish signing in in your browser.</source>
+            <translation>A bejelentkezés nem történt meg. Próbálja újra, és fejezze be a bejelentkezést a böngészőben.</translation>
+        </message>
+        <message>
+            <source>You're signed in, but the drive couldn't connect. Check that you're online, then open it from the sidebar.</source>
+            <translation>A bejelentkezés sikerült, de a meghajtó nem tudott csatlakozni. Ellenőrizze, hogy van-e internetkapcsolat, majd nyissa meg az oldalsávról.</translation>
+        </message>
+        <message>
+            <source>There's no free folder for this drive in your Home folder.</source>
+            <translation>Nincs szabad mappa ennek a meghajtónak a Saját mappában.</translation>
+        </message>
+        <message>
+            <source>The cloud drive couldn't be added. Try again in a moment.</source>
+            <translation>Nem sikerült hozzáadni a felhőmeghajtót. Próbálja újra egy kis idő múlva.</translation>
+        </message>
+        <message>
+            <source>%1 can't connect because its folder in Home isn't empty. Move what is in it somewhere else, then try again.</source>
+            <translation>%1: nem lehet csatlakozni, mert a meghajtó mappája a Saját mappában nem üres. Helyezze át máshová a tartalmát, majd próbálja újra.</translation>
+        </message>
+        <message>
+            <source>%1 couldn't connect. Check that you're online and try again.</source>
+            <translation>%1: nem sikerült csatlakozni. Ellenőrizze, hogy van-e internetkapcsolat, és próbálja újra.</translation>
+        </message>
+        <message>
+            <source>%1 is still in use. Close any files or apps using it, then try again.</source>
+            <translation>%1: még használatban van. Zárja be az ezt használó fájlokat és alkalmazásokat, majd próbálja újra.</translation>
+        </message>
+        <message>
+            <source>Some files in %1 haven't finished uploading. Connect it and wait for them, then remove it.</source>
+            <translation>%1: néhány fájl feltöltése még nem fejeződött be. Csatlakoztassa a meghajtót, várja meg a feltöltést, majd távolítsa el.</translation>
+        </message>
+        <message>
+            <source>%1 couldn't be removed. Try again in a moment.</source>
+            <translation>%1: nem sikerült eltávolítani. Próbálja újra egy kis idő múlva.</translation>
+        </message>
+        <message>
+            <source>Some files are still uploading, so they stay on this PC until they're done.</source>
+            <translation>Néhány fájl feltöltése még folyamatban van, ezért ezen a számítógépen maradnak, amíg el nem készülnek.</translation>
+        </message>
+    </context>
+    <context>
         <name>CommandBar</name>
         <message>
             <source>New</source>
@@ -102,6 +231,18 @@
             <source>Rewind</source>
             <translation>Visszatekerés</translation>
         </message>
+        <message>
+            <source>Collection</source>
+            <translation>Gyűjtemény</translation>
+        </message>
+        <message>
+            <source>Search options</source>
+            <translation>Keresési beállítások</translation>
+        </message>
+        <message>
+            <source>Close search</source>
+            <translation>Keresés bezárása</translation>
+        </message>
     </context>
     <context>
         <name>ComputerView</name>
@@ -140,6 +281,89 @@
         <message>
             <source>Eject %1</source>
             <translation>%1 kiadása</translation>
+        </message>
+    </context>
+    <context>
+        <name>CustomizePage</name>
+        <message>
+            <source>General items</source>
+            <translation>Általános elemek</translation>
+        </message>
+        <message>
+            <source>Documents</source>
+            <translation>Dokumentumok</translation>
+        </message>
+        <message>
+            <source>Pictures</source>
+            <translation>Képek</translation>
+        </message>
+        <message>
+            <source>Music</source>
+            <translation>Zene</translation>
+        </message>
+        <message>
+            <source>Videos</source>
+            <translation>Videók</translation>
+        </message>
+        <message>
+            <source>What kind of folder do you want?</source>
+            <translation>Milyen típusú mappát szeretne?</translation>
+        </message>
+        <message>
+            <source>Optimise this folder for</source>
+            <translation>A mappa optimalizálása a következőhöz</translation>
+        </message>
+        <message>
+            <source>Also apply this template to all subfolders</source>
+            <translation>A sablon alkalmazása az összes almappára is</translation>
+        </message>
+        <message>
+            <source>Opens with the view chosen for photo and video folders, large icons unless another was applied to all of them.</source>
+            <translation>A fényképes és videós mappákhoz választott nézetben nyílik meg, amely nagy ikonok, hacsak nem alkalmaztak másikat mindegyikre.</translation>
+        </message>
+        <message>
+            <source>Opens with the view chosen for everyday folders, medium icons unless another was applied to all of them.</source>
+            <translation>A hétköznapi mappákhoz választott nézetben nyílik meg, amely közepes ikonok, hacsak nem alkalmaztak másikat mindegyikre.</translation>
+        </message>
+        <message>
+            <source>Folder pictures</source>
+            <translation>Mappaképek</translation>
+        </message>
+        <message>
+            <source>Choose a picture to show on this folder's icon in large icon views.</source>
+            <translation>Válassza ki a mappa ikonján nagy ikonos nézetekben megjelenő képet.</translation>
+        </message>
+        <message>
+            <source>Choose file…</source>
+            <translation>Fájl kiválasztása…</translation>
+        </message>
+        <message>
+            <source>Restore default</source>
+            <translation>Alapértelmezés visszaállítása</translation>
+        </message>
+        <message>
+            <source>Folder icons</source>
+            <translation>Mappaikonok</translation>
+        </message>
+        <message>
+            <source>Change the icon the folder shows in every view. Other apps that follow KDE's folder settings show it too.</source>
+            <translation>A mappa minden nézetben megjelenő ikonjának módosítása. A KDE mappabeállításait követő más alkalmazások is ezt jelenítik meg.</translation>
+        </message>
+        <message>
+            <source>Change icon…</source>
+            <translation>Ikon módosítása…</translation>
+        </message>
+        <message>
+            <source>Restore defaults</source>
+            <translation>Alapértelmezések visszaállítása</translation>
+        </message>
+        <message>
+            <source>Icons</source>
+            <translation>Ikonok</translation>
+        </message>
+        <message>
+            <source>Browse…</source>
+            <translation>Tallózás…</translation>
         </message>
     </context>
     <context>
@@ -341,6 +565,14 @@
             <source>%1 could not be disconnected. Try again in a moment.</source>
             <translation>Nem sikerült leválasztani ezt: %1. Próbálja újra egy kis idő múlva.</translation>
         </message>
+        <message>
+            <source>Cloud</source>
+            <translation>Felhő</translation>
+        </message>
+        <message>
+            <source>Portable device</source>
+            <translation>Hordozható eszköz</translation>
+        </message>
     </context>
     <context>
         <name>EmptyState</name>
@@ -375,6 +607,10 @@
         <message>
             <source>Continue</source>
             <translation>Folytatás</translation>
+        </message>
+        <message>
+            <source>No pictures or videos here yet. Add folders with Collection &gt; Manage collection.</source>
+            <translation>Még nincsenek itt képek vagy videók. Mappákat a Gyűjtemény &gt; Gyűjtemény kezelése menüben adhat hozzá.</translation>
         </message>
     </context>
     <context>
@@ -839,6 +1075,10 @@
                 <numerusform>%n mappára mutató hivatkozás nem kerülhetett oda, mert az a hely nem tud hivatkozásokat tárolni. Ott maradtak, ahol voltak.</numerusform>
             </translation>
         </message>
+        <message>
+            <source>You cannot save in this folder, so the compressed file has nowhere to go. Copy the items somewhere of yours first.</source>
+            <translation>Ebbe a mappába nem lehet menteni, így a tömörített fájlnak nincs hová kerülnie. Először másolja az elemeket egy saját helyre.</translation>
+        </message>
     </context>
     <context>
         <name>FilesView</name>
@@ -1071,14 +1311,6 @@
             <translation>Kibontás ide</translation>
         </message>
         <message>
-            <source>Compress to ZIP file</source>
-            <translation>Tömörítés ZIP-fájlba</translation>
-        </message>
-        <message>
-            <source>Compress…</source>
-            <translation>Tömörítés…</translation>
-        </message>
-        <message>
             <source>Remove personal details</source>
             <translation>Személyes adatok eltávolítása</translation>
         </message>
@@ -1279,10 +1511,6 @@
             <translation>Törli a Fájlok előzményeit?</translation>
         </message>
         <message>
-            <source>Home will forget the files you opened recently and the folders you open most. Start's recommended files are cleared too. Your files and favourites stay as they are.</source>
-            <translation>A Kezdőlap elfelejti a legutóbb megnyitott fájlokat és a leggyakrabban megnyitott mappákat. A Start ajánlott fájljai is törlődnek. A fájljai és a kedvencei változatlanok maradnak.</translation>
-        </message>
-        <message>
             <source>Clear</source>
             <translation>Törlés</translation>
         </message>
@@ -1293,6 +1521,269 @@
         <message>
             <source>Move down</source>
             <translation>Lejjebb</translation>
+        </message>
+        <message>
+            <source>Compact view</source>
+            <translation>Kompakt nézet</translation>
+        </message>
+        <message>
+            <source>Navigation pane</source>
+            <translation>Navigációs panel</translation>
+        </message>
+        <message>
+            <source>Preview pane</source>
+            <translation>Betekintő panel</translation>
+        </message>
+        <message>
+            <source>Status bar</source>
+            <translation>Állapotsor</translation>
+        </message>
+        <message>
+            <source>Expand to open folder</source>
+            <translation>Kibontás a megnyitott mappáig</translation>
+        </message>
+        <message>
+            <source>Show all folders</source>
+            <translation>Az összes mappa megjelenítése</translation>
+        </message>
+        <message>
+            <source>Rating</source>
+            <translation>Értékelés</translation>
+        </message>
+        <message>
+            <source>Tags</source>
+            <translation>Címkék</translation>
+        </message>
+        <message>
+            <source>Add a cloud drive…</source>
+            <translation>Felhőmeghajtó hozzáadása…</translation>
+        </message>
+        <message>
+            <source>Calendar</source>
+            <translation>Naptár</translation>
+        </message>
+        <message>
+            <source>Contact</source>
+            <translation>Névjegy</translation>
+        </message>
+        <message>
+            <source>Document</source>
+            <translation>Dokumentum</translation>
+        </message>
+        <message>
+            <source>Email</source>
+            <translation>E-mail</translation>
+        </message>
+        <message>
+            <source>Link</source>
+            <translation>Hivatkozás</translation>
+        </message>
+        <message>
+            <source>Music</source>
+            <translation>Zene</translation>
+        </message>
+        <message>
+            <source>Picture</source>
+            <translation>Kép</translation>
+        </message>
+        <message>
+            <source>Playlist</source>
+            <translation>Lejátszási lista</translation>
+        </message>
+        <message>
+            <source>Program</source>
+            <translation>Program</translation>
+        </message>
+        <message>
+            <source>Video</source>
+            <translation>Videó</translation>
+        </message>
+        <message>
+            <source>Today</source>
+            <translation>Ma</translation>
+        </message>
+        <message>
+            <source>Yesterday</source>
+            <translation>Tegnap</translation>
+        </message>
+        <message>
+            <source>This week</source>
+            <translation>Ezen a héten</translation>
+        </message>
+        <message>
+            <source>Last week</source>
+            <translation>Múlt héten</translation>
+        </message>
+        <message>
+            <source>This month</source>
+            <translation>Ebben a hónapban</translation>
+        </message>
+        <message>
+            <source>Last month</source>
+            <translation>Múlt hónapban</translation>
+        </message>
+        <message>
+            <source>This year</source>
+            <translation>Ebben az évben</translation>
+        </message>
+        <message>
+            <source>Last year</source>
+            <translation>Tavaly</translation>
+        </message>
+        <message>
+            <source>Empty (0 KB)</source>
+            <translation>Üres (0 KB)</translation>
+        </message>
+        <message>
+            <source>Tiny (0 to 16 KB)</source>
+            <translation>Apró (0 és 16 KB között)</translation>
+        </message>
+        <message>
+            <source>Small (16 KB to 1 MB)</source>
+            <translation>Kicsi (16 KB és 1 MB között)</translation>
+        </message>
+        <message>
+            <source>Medium (1 to 128 MB)</source>
+            <translation>Közepes (1 és 128 MB között)</translation>
+        </message>
+        <message>
+            <source>Large (128 MB to 1 GB)</source>
+            <translation>Nagy (128 MB és 1 GB között)</translation>
+        </message>
+        <message>
+            <source>Huge (1 to 4 GB)</source>
+            <translation>Hatalmas (1 és 4 GB között)</translation>
+        </message>
+        <message>
+            <source>Gigantic (over 4 GB)</source>
+            <translation>Óriási (4 GB felett)</translation>
+        </message>
+        <message>
+            <source>Folder path</source>
+            <translation>Mappa elérési útja</translation>
+        </message>
+        <message>
+            <source>Clear search history</source>
+            <translation>Keresési előzmények törlése</translation>
+        </message>
+        <message>
+            <source>Kind</source>
+            <translation>Fajta</translation>
+        </message>
+        <message>
+            <source>Other properties</source>
+            <translation>Egyéb tulajdonságok</translation>
+        </message>
+        <message>
+            <source>Recent searches</source>
+            <translation>Legutóbbi keresések</translation>
+        </message>
+        <message>
+            <source>Advanced options</source>
+            <translation>Speciális beállítások</translation>
+        </message>
+        <message>
+            <source>File contents</source>
+            <translation>Fájltartalom</translation>
+        </message>
+        <message>
+            <source>Change indexed locations</source>
+            <translation>Indexelt helyek módosítása</translation>
+        </message>
+        <message>
+            <source>Connect</source>
+            <translation>Csatlakozás</translation>
+        </message>
+        <message>
+            <source>Remove</source>
+            <translation>Eltávolítás</translation>
+        </message>
+        <message>
+            <source>Move tab to new window</source>
+            <translation>Lap áthelyezése új ablakba</translation>
+        </message>
+        <message>
+            <source>Always keep on this device</source>
+            <translation>Mindig maradjon ezen az eszközön</translation>
+        </message>
+        <message>
+            <source>Free up space</source>
+            <translation>Hely felszabadítása</translation>
+        </message>
+        <message>
+            <source>ZIP File</source>
+            <translation>ZIP-fájl</translation>
+        </message>
+        <message>
+            <source>7z File</source>
+            <translation>7z-fájl</translation>
+        </message>
+        <message>
+            <source>TAR File</source>
+            <translation>TAR-fájl</translation>
+        </message>
+        <message>
+            <source>Additional options</source>
+            <translation>További beállítások</translation>
+        </message>
+        <message>
+            <source>Compress to</source>
+            <translation>Tömörítés a következőbe</translation>
+        </message>
+        <message>
+            <source>Manage collection</source>
+            <translation>Gyűjtemény kezelése</translation>
+        </message>
+        <message>
+            <source>Collapse</source>
+            <translation>Összecsukás</translation>
+        </message>
+        <message>
+            <source>Expand</source>
+            <translation>Kibontás</translation>
+        </message>
+        <message>
+            <source>All collections</source>
+            <translation>Összes gyűjtemény</translation>
+        </message>
+        <message>
+            <source>Pane width</source>
+            <translation>Panel szélessége</translation>
+        </message>
+        <message>
+            <source>Home will forget the files you opened recently and the folders you open most. Start's recommended files and recent searches are cleared too. Your files and favourites stay as they are.</source>
+            <translation>A Saját mappa elfelejti a nemrég megnyitott fájlokat és a leggyakrabban megnyitott mappákat. A Start ajánlott fájljai és a legutóbbi keresések is törlődnek. A fájlok és a kedvencek változatlanok maradnak.</translation>
+        </message>
+        <message>
+            <source>Remove this cloud drive?</source>
+            <translation>Eltávolítja ezt a felhőmeghajtót?</translation>
+        </message>
+        <message>
+            <source>Files will sign out of it and forget the copies kept on this PC. Everything stays in the cloud, and you can add the drive again at any time.</source>
+            <translation>A Fájlok alkalmazás kijelentkezik belőle, és elfelejti a számítógépen tárolt másolatokat. Minden a felhőben marad, és a meghajtó bármikor újra hozzáadható.</translation>
+        </message>
+    </context>
+    <context>
+        <name>FolderLook</name>
+        <message>
+            <source>Pictures (%1)</source>
+            <translation>Képek (%1)</translation>
+        </message>
+        <message>
+            <source>Choose a picture for this folder</source>
+            <translation>Kép kiválasztása a mappához</translation>
+        </message>
+        <message>
+            <source>That file isn't a picture Files can show.</source>
+            <translation>Ez a fájl nem olyan kép, amelyet a Fájlok alkalmazás meg tud jeleníteni.</translation>
+        </message>
+        <message>
+            <source>Choose an icon for this folder</source>
+            <translation>Ikon kiválasztása a mappához</translation>
+        </message>
+        <message>
+            <source>The picture couldn't be copied into the folder.</source>
+            <translation>Nem sikerült a képet a mappába másolni.</translation>
         </message>
     </context>
     <context>
@@ -1545,6 +2036,71 @@
             <source>Recent</source>
             <translation>Legutóbbiak</translation>
         </message>
+        <message>
+            <source>Tags</source>
+            <translation>Címkék</translation>
+        </message>
+        <message>
+            <source>Rating</source>
+            <translation>Értékelés</translation>
+        </message>
+        <message>
+            <source>Gallery</source>
+            <translation>Galéria</translation>
+        </message>
+        <message>
+            <source>Date taken</source>
+            <translation>Felvétel dátuma</translation>
+        </message>
+        <message>
+            <source>Cloud drive</source>
+            <translation>Felhőmeghajtó</translation>
+        </message>
+        <message>
+            <source>Portable device</source>
+            <translation>Hordozható eszköz</translation>
+        </message>
+        <message>
+            <source>Files stay online until you open them</source>
+            <translation>A fájlok online maradnak, amíg meg nem nyitja őket</translation>
+        </message>
+        <message>
+            <source>Disconnected, open it to connect</source>
+            <translation>Leválasztva, a csatlakozáshoz nyissa meg</translation>
+        </message>
+        <message>
+            <source>Connected by USB</source>
+            <translation>USB-n keresztül csatlakoztatva</translation>
+        </message>
+        <message>
+            <source>Unrated</source>
+            <translation>Nincs értékelve</translation>
+        </message>
+        <message>
+            <source>1 star</source>
+            <translation>1 csillag</translation>
+        </message>
+        <message numerus="yes">
+            <source>%Ln stars</source>
+            <translation>
+                <numerusform>%Ln csillag</numerusform>
+            </translation>
+        </message>
+        <message>
+            <source>Unspecified</source>
+            <translation>Nincs megadva</translation>
+        </message>
+        <message>
+            <source>Date unknown</source>
+            <translation>Ismeretlen dátum</translation>
+        </message>
+    </context>
+    <context>
+        <name>FolderTree</name>
+        <message>
+            <source>Desktop</source>
+            <translation>Asztal</translation>
+        </message>
     </context>
     <context>
         <name>Format</name>
@@ -1786,6 +2342,59 @@
         </message>
     </context>
     <context>
+        <name>Gallery</name>
+        <message>
+            <source>Pictures</source>
+            <translation>Képek</translation>
+        </message>
+        <message>
+            <source>Add folder to Gallery</source>
+            <translation>Mappa hozzáadása a Galériához</translation>
+        </message>
+    </context>
+    <context>
+        <name>GalleryCollectionDialog</name>
+        <message>
+            <source>Gallery locations</source>
+            <translation>Galéria helyei</translation>
+        </message>
+        <message>
+            <source>Gallery shows the pictures and videos in these folders and every folder inside them.</source>
+            <translation>A Galéria az ezekben a mappákban és a bennük lévő összes mappában található képeket és videókat jeleníti meg.</translation>
+        </message>
+        <message>
+            <source>No folders yet.</source>
+            <translation>Még nincsenek mappák.</translation>
+        </message>
+        <message>
+            <source>Remove</source>
+            <translation>Eltávolítás</translation>
+        </message>
+        <message>
+            <source>Remove %1</source>
+            <translation>Eltávolítás: %1</translation>
+        </message>
+        <message>
+            <source>Add folder</source>
+            <translation>Mappa hozzáadása</translation>
+        </message>
+        <message>
+            <source>Done</source>
+            <translation>Kész</translation>
+        </message>
+    </context>
+    <context>
+        <name>GalleryView</name>
+        <message>
+            <source>%1, %2</source>
+            <translation>%1, %2</translation>
+        </message>
+        <message>
+            <source>Timeline</source>
+            <translation>Idővonal</translation>
+        </message>
+    </context>
+    <context>
         <name>GroupHeader</name>
         <message>
             <source>%1, %2</source>
@@ -2015,6 +2624,17 @@
         </message>
     </context>
     <context>
+        <name>Permissions</name>
+        <message>
+            <source>Everyone else</source>
+            <translation>Mindenki más</translation>
+        </message>
+        <message>
+            <source>The permissions couldn't be changed. You may need an administrator's permission.</source>
+            <translation>Nem sikerült módosítani az engedélyeket. Lehet, hogy rendszergazdai engedély szükséges.</translation>
+        </message>
+    </context>
+    <context>
         <name>PlacesModel</name>
         <message>
             <source>Home</source>
@@ -2055,6 +2675,56 @@
         <message>
             <source>Phone</source>
             <translation>Telefon</translation>
+        </message>
+        <message>
+            <source>Gallery</source>
+            <translation>Galéria</translation>
+        </message>
+    </context>
+    <context>
+        <name>PreviewArea</name>
+        <message>
+            <source>Loading preview…</source>
+            <translation>Előnézet betöltése…</translation>
+        </message>
+        <message>
+            <source>Pause</source>
+            <translation>Szünet</translation>
+        </message>
+        <message>
+            <source>Play</source>
+            <translation>Lejátszás</translation>
+        </message>
+        <message>
+            <source>Position</source>
+            <translation>Pozíció</translation>
+        </message>
+        <message>
+            <source>This cannot be played here.</source>
+            <translation>Ez itt nem játszható le.</translation>
+        </message>
+        <message>
+            <source>Showing the first 200 KB. Open the file to read the rest.</source>
+            <translation>Az első 200 KB látható. A többi elolvasásához nyissa meg a fájlt.</translation>
+        </message>
+        <message>
+            <source>No preview available.</source>
+            <translation>Nincs elérhető előnézet.</translation>
+        </message>
+        <message>
+            <source>Modified %1</source>
+            <translation>Módosítva: %1</translation>
+        </message>
+    </context>
+    <context>
+        <name>PreviewPane</name>
+        <message>
+            <source>Select a single file to preview.</source>
+            <translation>Előnézethez jelöljön ki egyetlen fájlt.</translation>
+        </message>
+        <message>
+            <source>Select a file to preview.</source>
+            <translation>Előnézethez jelöljön ki egy fájlt.</translation>
         </message>
     </context>
     <context>
@@ -2202,18 +2872,6 @@
             <translation>Módosítás: ki nyithatja meg</translation>
         </message>
         <message>
-            <source>On this computer</source>
-            <translation>Ezen a számítógépen</translation>
-        </message>
-        <message>
-            <source>Other people who use this computer can open it</source>
-            <translation>A számítógép más felhasználói megnyithatják</translation>
-        </message>
-        <message>
-            <source>Only %1, who owns it, can change this.</source>
-            <translation>Ezt csak %1, a tulajdonosa módosíthatja.</translation>
-        </message>
-        <message>
             <source>On your network</source>
             <translation>A hálózaton</translation>
         </message>
@@ -2269,6 +2927,18 @@
             <source>OK</source>
             <translation>OK</translation>
         </message>
+        <message>
+            <source>Digital Signatures</source>
+            <translation>Digitális aláírások</translation>
+        </message>
+        <message>
+            <source>Security</source>
+            <translation>Biztonság</translation>
+        </message>
+        <message>
+            <source>Customise</source>
+            <translation>Testreszabás</translation>
+        </message>
     </context>
     <context>
         <name>QuickAccess</name>
@@ -2298,30 +2968,6 @@
         <message>
             <source>Open with…</source>
             <translation>Megnyitás ezzel…</translation>
-        </message>
-        <message>
-            <source>Pause</source>
-            <translation>Szüneteltetés</translation>
-        </message>
-        <message>
-            <source>Play</source>
-            <translation>Lejátszás</translation>
-        </message>
-        <message>
-            <source>Position</source>
-            <translation>Pozíció</translation>
-        </message>
-        <message>
-            <source>This cannot be played here.</source>
-            <translation>Ez itt nem játszható le.</translation>
-        </message>
-        <message>
-            <source>Showing the first 200 KB. Open the file to read the rest.</source>
-            <translation>Az első 200 KB látható. A többi elolvasásához nyissa meg a fájlt.</translation>
-        </message>
-        <message>
-            <source>Modified %1</source>
-            <translation>Módosítva: %1</translation>
         </message>
     </context>
     <context>
@@ -2589,6 +3235,117 @@
         </message>
     </context>
     <context>
+        <name>SecurityPage</name>
+        <message>
+            <source>Full control</source>
+            <translation>Teljes hozzáférés</translation>
+        </message>
+        <message>
+            <source>Modify</source>
+            <translation>Módosítás</translation>
+        </message>
+        <message>
+            <source>Read &amp; execute</source>
+            <translation>Olvasás és végrehajtás</translation>
+        </message>
+        <message>
+            <source>Read</source>
+            <translation>Olvasás</translation>
+        </message>
+        <message>
+            <source>Write</source>
+            <translation>Írás</translation>
+        </message>
+        <message>
+            <source>This drive doesn't keep Linux permissions, so everyone who can open the drive can open and change what is on it. Drives formatted as FAT32, exFAT or NTFS, and network folders, work this way.</source>
+            <translation>Ez a meghajtó nem tárol Linux-engedélyeket, így bárki, aki meg tudja nyitni a meghajtót, megnyithatja és módosíthatja a rajta lévő tartalmat. Így működnek a FAT32, exFAT vagy NTFS fájlrendszerű meghajtók és a hálózati mappák.</translation>
+        </message>
+        <message>
+            <source>Permissions can only be shown for items stored on this computer.</source>
+            <translation>Engedélyek csak a számítógépen tárolt elemekhez jeleníthetők meg.</translation>
+        </message>
+        <message>
+            <source>Object name</source>
+            <translation>Objektum neve</translation>
+        </message>
+        <message>
+            <source>Owner</source>
+            <translation>Tulajdonos</translation>
+        </message>
+        <message>
+            <source>Change</source>
+            <translation>Módosítás</translation>
+        </message>
+        <message>
+            <source>No one else has an account on this computer</source>
+            <translation>Ezen a számítógépen senki másnak nincs fiókja</translation>
+        </message>
+        <message>
+            <source>Group or user names</source>
+            <translation>Csoport- vagy felhasználónevek</translation>
+        </message>
+        <message>
+            <source>%1, owner</source>
+            <translation>%1, tulajdonos</translation>
+        </message>
+        <message>
+            <source>%1, the item's group</source>
+            <translation>%1, az elem csoportja</translation>
+        </message>
+        <message>
+            <source>Add…</source>
+            <translation>Hozzáadás…</translation>
+        </message>
+        <message>
+            <source>Everyone on this computer is already listed</source>
+            <translation>A számítógép minden felhasználója szerepel már a listában</translation>
+        </message>
+        <message>
+            <source>Remove</source>
+            <translation>Eltávolítás</translation>
+        </message>
+        <message>
+            <source>Permissions for %1</source>
+            <translation>Engedélyek: %1</translation>
+        </message>
+        <message>
+            <source>everyone else</source>
+            <translation>mindenki más</translation>
+        </message>
+        <message>
+            <source>Allow</source>
+            <translation>Engedélyezés</translation>
+        </message>
+        <message>
+            <source>Allow %1</source>
+            <translation>Engedélyezés: %1</translation>
+        </message>
+        <message>
+            <source>Administrators can always open and change it.</source>
+            <translation>A rendszergazdák mindig megnyithatják és módosíthatják.</translation>
+        </message>
+        <message>
+            <source>Only %1, who owns it, can change the permissions of the people and groups added to it.</source>
+            <translation>Csak a tulajdonos (%1) módosíthatja a hozzáadott személyek és csoportok engedélyeit.</translation>
+        </message>
+        <message>
+            <source>To change permissions, select Edit.</source>
+            <translation>Az engedélyek módosításához válassza a Szerkesztés lehetőséget.</translation>
+        </message>
+        <message>
+            <source>Edit…</source>
+            <translation>Szerkesztés…</translation>
+        </message>
+        <message>
+            <source>Your changes are kept when you select OK, after an administrator's password.</source>
+            <translation>A módosítások az OK gombra kattintva, rendszergazdai jelszó megadása után maradnak meg.</translation>
+        </message>
+        <message>
+            <source>Your changes are kept when you select OK.</source>
+            <translation>A módosítások az OK gombra kattintva maradnak meg.</translation>
+        </message>
+    </context>
+    <context>
         <name>Sharer</name>
         <message>
             <source>That way of sharing is not available any more. Pick another from the Share menu.</source>
@@ -2652,6 +3409,80 @@
             <source>Sidebar width</source>
             <translation>Oldalsáv szélessége</translation>
         </message>
+        <message>
+            <source>Expanded</source>
+            <translation>Kibontva</translation>
+        </message>
+        <message>
+            <source>Collapsed</source>
+            <translation>Összecsukva</translation>
+        </message>
+    </context>
+    <context>
+        <name>SignaturesPage</name>
+        <message>
+            <source>Signature list</source>
+            <translation>Aláírások listája</translation>
+        </message>
+        <message>
+            <source>Name of signer</source>
+            <translation>Aláíró neve</translation>
+        </message>
+        <message>
+            <source>Digest algorithm</source>
+            <translation>Kivonatoló algoritmus</translation>
+        </message>
+        <message>
+            <source>Timestamp</source>
+            <translation>Időbélyeg</translation>
+        </message>
+        <message>
+            <source>Not available</source>
+            <translation>Nem érhető el</translation>
+        </message>
+        <message>
+            <source>This digital signature is OK.</source>
+            <translation>Ez a digitális aláírás rendben van.</translation>
+        </message>
+        <message>
+            <source>This digital signature is not valid. The file may have been changed since it was signed, or the signer isn't one Wild OS trusts.</source>
+            <translation>Ez a digitális aláírás érvénytelen. Lehet, hogy a fájlt az aláírás óta módosították, vagy a Wild OS nem bízik meg az aláíróban.</translation>
+        </message>
+        <message>
+            <source>Signed by</source>
+            <translation>Aláíró</translation>
+        </message>
+        <message>
+            <source>Issued by</source>
+            <translation>Kibocsátó</translation>
+        </message>
+        <message>
+            <source>Signing time</source>
+            <translation>Aláírás ideje</translation>
+        </message>
+        <message>
+            <source>Checked against the certificate authorities Wild OS trusts, without going online, so a certificate withdrawn since is not caught.</source>
+            <translation>Ellenőrizve a Wild OS által megbízhatónak tartott hitelesítésszolgáltatókkal, internetkapcsolat nélkül, így az azóta visszavont tanúsítványok nem derülnek ki.</translation>
+        </message>
+    </context>
+    <context>
+        <name>Stars</name>
+        <message>
+            <source>Rating</source>
+            <translation>Értékelés</translation>
+        </message>
+        <message>
+            <source>Multiple values</source>
+            <translation>Több érték</translation>
+        </message>
+        <message>
+            <source>%1 of 5 stars</source>
+            <translation>%1/5 csillag</translation>
+        </message>
+        <message>
+            <source>Unrated</source>
+            <translation>Nincs értékelve</translation>
+        </message>
     </context>
     <context>
         <name>StatusBar</name>
@@ -2686,6 +3517,99 @@
             <translation>
                 <numerusform>%Ln elem kijelölve</numerusform>
             </translation>
+        </message>
+        <message>
+            <source>Showing the first %L1 results. Add words or filters to narrow the search.</source>
+            <translation>Az első %L1 találat látható. A keresés szűkítéséhez adjon hozzá szavakat vagy szűrőket.</translation>
+        </message>
+    </context>
+    <context>
+        <name>TagsField</name>
+        <message>
+            <source>Add a tag</source>
+            <translation>Címke hozzáadása</translation>
+        </message>
+        <message>
+            <source>Remove %1</source>
+            <translation>Eltávolítás: %1</translation>
+        </message>
+        <message>
+            <source>Tags</source>
+            <translation>Címkék</translation>
+        </message>
+        <message>
+            <source>Suggested tags</source>
+            <translation>Javasolt címkék</translation>
+        </message>
+    </context>
+    <context>
+        <name>UserDetails</name>
+        <message>
+            <source>(Multiple values)</source>
+            <translation>(Több érték)</translation>
+        </message>
+        <message>
+            <source>Title</source>
+            <translation>Cím</translation>
+        </message>
+        <message>
+            <source>Add a title</source>
+            <translation>Cím hozzáadása</translation>
+        </message>
+        <message>
+            <source>Rating</source>
+            <translation>Értékelés</translation>
+        </message>
+        <message>
+            <source>Tags</source>
+            <translation>Címkék</translation>
+        </message>
+        <message>
+            <source>Add a tag</source>
+            <translation>Címke hozzáadása</translation>
+        </message>
+        <message>
+            <source>Comments</source>
+            <translation>Megjegyzések</translation>
+        </message>
+        <message>
+            <source>Add comments</source>
+            <translation>Megjegyzések hozzáadása</translation>
+        </message>
+        <message>
+            <source>Authors</source>
+            <translation>Szerzők</translation>
+        </message>
+        <message>
+            <source>Add an author</source>
+            <translation>Szerző hozzáadása</translation>
+        </message>
+    </context>
+    <context>
+        <name>UserMeta</name>
+        <message>
+            <source>Tags, ratings and comments can only be kept on items stored on this computer.</source>
+            <translation>Címkék, értékelések és megjegyzések csak a számítógépen tárolt elemekhez menthetők.</translation>
+        </message>
+        <message>
+            <source>This drive can't keep tags, ratings or comments. Drives formatted as FAT32 or exFAT, and network folders, have nowhere to store them.</source>
+            <translation>Ez a meghajtó nem tud címkéket, értékeléseket vagy megjegyzéseket tárolni. A FAT32 vagy exFAT fájlrendszerű meghajtókon és a hálózati mappákban nincs hol tárolni őket.</translation>
+        </message>
+        <message>
+            <source>You can't change this item, so its tags and rating can't be changed either.</source>
+            <translation>Ez az elem nem módosítható, így a címkéi és az értékelése sem módosíthatók.</translation>
+        </message>
+        <message>
+            <source>You can't change some of these items, so their tags and ratings can't be changed either.</source>
+            <translation>Ezen elemek egy része nem módosítható, így a címkéik és az értékeléseik sem módosíthatók.</translation>
+        </message>
+        <message>
+            <source>That is too long to keep with the file. Try something shorter.</source>
+            <translation>Ez túl hosszú ahhoz, hogy a fájllal együtt tárolható legyen. Próbálkozzon rövidebbel.</translation>
+        </message>
+        <message>
+            <source>The details couldn't be saved.</source>
+            <translation>Nem sikerült menteni a részleteket.</translation>
         </message>
     </context>
     <context>

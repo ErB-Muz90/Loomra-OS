@@ -37,6 +37,135 @@
         </message>
     </context>
     <context>
+        <name>CloudBadge</name>
+        <message>
+            <source>Available when online</source>
+            <translation>Tillgänglig när du är online</translation>
+        </message>
+        <message>
+            <source>Available on this device</source>
+            <translation>Tillgänglig på den här enheten</translation>
+        </message>
+        <message>
+            <source>Always available on this device</source>
+            <translation>Alltid tillgänglig på den här enheten</translation>
+        </message>
+        <message>
+            <source>Sync pending</source>
+            <translation>Synkronisering väntar</translation>
+        </message>
+    </context>
+    <context>
+        <name>CloudDriveDialog</name>
+        <message>
+            <source>Add a cloud drive</source>
+            <translation>Lägg till en molnenhet</translation>
+        </message>
+        <message>
+            <source>Your files show in a folder in Home and stay online until you open them.</source>
+            <translation>Dina filer visas i en mapp i Personlig mapp och stannar online tills du öppnar dem.</translation>
+        </message>
+        <message>
+            <source>Sign in and allow access in your browser, then come back here.</source>
+            <translation>Logga in och tillåt åtkomst i webbläsaren och kom sedan tillbaka hit.</translation>
+        </message>
+        <message>
+            <source>Connecting your drive…</source>
+            <translation>Ansluter enheten…</translation>
+        </message>
+        <message>
+            <source>A Microsoft account, personal or from work or school</source>
+            <translation>Ett Microsoft-konto, privat eller från jobbet eller skolan</translation>
+        </message>
+        <message>
+            <source>A Google account</source>
+            <translation>Ett Google-konto</translation>
+        </message>
+        <message>
+            <source>A Dropbox account</source>
+            <translation>Ett Dropbox-konto</translation>
+        </message>
+        <message>
+            <source>Waiting for you to sign in…</source>
+            <translation>Väntar på att du ska logga in…</translation>
+        </message>
+        <message>
+            <source>Opening %1…</source>
+            <translation>Öppnar %1…</translation>
+        </message>
+        <message>
+            <source>If your browser didn't open, open this page in it: %1</source>
+            <translation>Om webbläsaren inte öppnades öppnar du den här sidan i den: %1</translation>
+        </message>
+        <message>
+            <source>Cloud drives need rclone, which is not installed on this PC.</source>
+            <translation>Molnenheter kräver rclone, som inte är installerat på den här datorn.</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Avbryt</translation>
+        </message>
+        <message>
+            <source>Sign in</source>
+            <translation>Logga in</translation>
+        </message>
+        <message>
+            <source>Open sign-in page</source>
+            <translation>Öppna inloggningssidan</translation>
+        </message>
+    </context>
+    <context>
+        <name>CloudDrives</name>
+        <message>
+            <source>Cloud drives can't be used on this PC right now. Restart it and try again.</source>
+            <translation>Molnenheter kan inte användas på den här datorn just nu. Starta om den och försök igen.</translation>
+        </message>
+        <message>
+            <source>Cloud drives need rclone, which is not installed on this PC.</source>
+            <translation>Molnenheter kräver rclone, som inte är installerat på den här datorn.</translation>
+        </message>
+        <message>
+            <source>You weren't signed in. Try again, and finish signing in in your browser.</source>
+            <translation>Du loggades inte in. Försök igen och slutför inloggningen i webbläsaren.</translation>
+        </message>
+        <message>
+            <source>You're signed in, but the drive couldn't connect. Check that you're online, then open it from the sidebar.</source>
+            <translation>Du är inloggad, men enheten kunde inte anslutas. Kontrollera att du är online och öppna den sedan från sidofältet.</translation>
+        </message>
+        <message>
+            <source>There's no free folder for this drive in your Home folder.</source>
+            <translation>Det finns ingen ledig mapp för den här enheten i din personliga mapp.</translation>
+        </message>
+        <message>
+            <source>The cloud drive couldn't be added. Try again in a moment.</source>
+            <translation>Molnenheten kunde inte läggas till. Försök igen om en stund.</translation>
+        </message>
+        <message>
+            <source>%1 can't connect because its folder in Home isn't empty. Move what is in it somewhere else, then try again.</source>
+            <translation>%1 kan inte anslutas eftersom dess mapp i Personlig mapp inte är tom. Flytta innehållet någon annanstans och försök sedan igen.</translation>
+        </message>
+        <message>
+            <source>%1 couldn't connect. Check that you're online and try again.</source>
+            <translation>%1 kunde inte anslutas. Kontrollera att du är online och försök igen.</translation>
+        </message>
+        <message>
+            <source>%1 is still in use. Close any files or apps using it, then try again.</source>
+            <translation>%1 används fortfarande. Stäng alla filer och appar som använder den och försök sedan igen.</translation>
+        </message>
+        <message>
+            <source>Some files in %1 haven't finished uploading. Connect it and wait for them, then remove it.</source>
+            <translation>Vissa filer i %1 har inte laddats upp klart. Anslut den och vänta på dem, och ta sedan bort den.</translation>
+        </message>
+        <message>
+            <source>%1 couldn't be removed. Try again in a moment.</source>
+            <translation>%1 kunde inte tas bort. Försök igen om en stund.</translation>
+        </message>
+        <message>
+            <source>Some files are still uploading, so they stay on this PC until they're done.</source>
+            <translation>Vissa filer laddas fortfarande upp, så de finns kvar på den här datorn tills de är klara.</translation>
+        </message>
+    </context>
+    <context>
         <name>CommandBar</name>
         <message>
             <source>New</source>
@@ -102,6 +231,18 @@
             <source>Rewind</source>
             <translation>Återspolning</translation>
         </message>
+        <message>
+            <source>Collection</source>
+            <translation>Samling</translation>
+        </message>
+        <message>
+            <source>Search options</source>
+            <translation>Sökalternativ</translation>
+        </message>
+        <message>
+            <source>Close search</source>
+            <translation>Stäng sökningen</translation>
+        </message>
     </context>
     <context>
         <name>ComputerView</name>
@@ -140,6 +281,89 @@
         <message>
             <source>Eject %1</source>
             <translation>Mata ut %1</translation>
+        </message>
+    </context>
+    <context>
+        <name>CustomizePage</name>
+        <message>
+            <source>General items</source>
+            <translation>Allmänna objekt</translation>
+        </message>
+        <message>
+            <source>Documents</source>
+            <translation>Dokument</translation>
+        </message>
+        <message>
+            <source>Pictures</source>
+            <translation>Bilder</translation>
+        </message>
+        <message>
+            <source>Music</source>
+            <translation>Musik</translation>
+        </message>
+        <message>
+            <source>Videos</source>
+            <translation>Videoklipp</translation>
+        </message>
+        <message>
+            <source>What kind of folder do you want?</source>
+            <translation>Vilken typ av mapp vill du ha?</translation>
+        </message>
+        <message>
+            <source>Optimise this folder for</source>
+            <translation>Optimera den här mappen för</translation>
+        </message>
+        <message>
+            <source>Also apply this template to all subfolders</source>
+            <translation>Använd även den här mallen för alla undermappar</translation>
+        </message>
+        <message>
+            <source>Opens with the view chosen for photo and video folders, large icons unless another was applied to all of them.</source>
+            <translation>Öppnas med vyn som valts för bild- och videomappar, stora ikoner om inte en annan har tillämpats på alla.</translation>
+        </message>
+        <message>
+            <source>Opens with the view chosen for everyday folders, medium icons unless another was applied to all of them.</source>
+            <translation>Öppnas med vyn som valts för vanliga mappar, medelstora ikoner om inte en annan har tillämpats på alla.</translation>
+        </message>
+        <message>
+            <source>Folder pictures</source>
+            <translation>Mappbilder</translation>
+        </message>
+        <message>
+            <source>Choose a picture to show on this folder's icon in large icon views.</source>
+            <translation>Välj en bild som ska visas på mappens ikon i vyer med stora ikoner.</translation>
+        </message>
+        <message>
+            <source>Choose file…</source>
+            <translation>Välj fil…</translation>
+        </message>
+        <message>
+            <source>Restore default</source>
+            <translation>Återställ standard</translation>
+        </message>
+        <message>
+            <source>Folder icons</source>
+            <translation>Mappikoner</translation>
+        </message>
+        <message>
+            <source>Change the icon the folder shows in every view. Other apps that follow KDE's folder settings show it too.</source>
+            <translation>Ändra ikonen som mappen visar i alla vyer. Andra appar som följer KDE:s mappinställningar visar den också.</translation>
+        </message>
+        <message>
+            <source>Change icon…</source>
+            <translation>Ändra ikon…</translation>
+        </message>
+        <message>
+            <source>Restore defaults</source>
+            <translation>Återställ standardvärden</translation>
+        </message>
+        <message>
+            <source>Icons</source>
+            <translation>Ikoner</translation>
+        </message>
+        <message>
+            <source>Browse…</source>
+            <translation>Bläddra…</translation>
         </message>
     </context>
     <context>
@@ -341,6 +565,14 @@
             <source>%1 could not be disconnected. Try again in a moment.</source>
             <translation>Det gick inte att koppla från %1. Försök igen om en stund.</translation>
         </message>
+        <message>
+            <source>Cloud</source>
+            <translation>Moln</translation>
+        </message>
+        <message>
+            <source>Portable device</source>
+            <translation>Bärbar enhet</translation>
+        </message>
     </context>
     <context>
         <name>EmptyState</name>
@@ -375,6 +607,10 @@
         <message>
             <source>Continue</source>
             <translation>Fortsätt</translation>
+        </message>
+        <message>
+            <source>No pictures or videos here yet. Add folders with Collection &gt; Manage collection.</source>
+            <translation>Inga bilder eller videor här än. Lägg till mappar med Samling &gt; Hantera samling.</translation>
         </message>
     </context>
     <context>
@@ -841,6 +1077,10 @@
                 <numerusform>%n länkar till mappar kunde inte flyttas dit, eftersom den platsen inte kan lagra länkar. De ligger kvar där de låg.</numerusform>
             </translation>
         </message>
+        <message>
+            <source>You cannot save in this folder, so the compressed file has nowhere to go. Copy the items somewhere of yours first.</source>
+            <translation>Du kan inte spara i den här mappen, så den komprimerade filen har ingenstans att ta vägen. Kopiera först objekten till en plats som är din.</translation>
+        </message>
     </context>
     <context>
         <name>FilesView</name>
@@ -1073,14 +1313,6 @@
             <translation>Extrahera hit</translation>
         </message>
         <message>
-            <source>Compress to ZIP file</source>
-            <translation>Komprimera till ZIP-fil</translation>
-        </message>
-        <message>
-            <source>Compress…</source>
-            <translation>Komprimera…</translation>
-        </message>
-        <message>
             <source>Remove personal details</source>
             <translation>Ta bort personliga uppgifter</translation>
         </message>
@@ -1281,10 +1513,6 @@
             <translation>Vill du rensa historiken i Filer?</translation>
         </message>
         <message>
-            <source>Home will forget the files you opened recently and the folders you open most. Start's recommended files are cleared too. Your files and favourites stay as they are.</source>
-            <translation>Hem glömmer filerna du har öppnat nyligen och mapparna du öppnar mest. De rekommenderade filerna i Start rensas också. Dina filer och favoriter förblir som de är.</translation>
-        </message>
-        <message>
             <source>Clear</source>
             <translation>Rensa</translation>
         </message>
@@ -1295,6 +1523,269 @@
         <message>
             <source>Move down</source>
             <translation>Flytta ned</translation>
+        </message>
+        <message>
+            <source>Compact view</source>
+            <translation>Kompakt vy</translation>
+        </message>
+        <message>
+            <source>Navigation pane</source>
+            <translation>Navigeringsfönster</translation>
+        </message>
+        <message>
+            <source>Preview pane</source>
+            <translation>Förhandsgranskningsfönster</translation>
+        </message>
+        <message>
+            <source>Status bar</source>
+            <translation>Statusfält</translation>
+        </message>
+        <message>
+            <source>Expand to open folder</source>
+            <translation>Expandera till öppen mapp</translation>
+        </message>
+        <message>
+            <source>Show all folders</source>
+            <translation>Visa alla mappar</translation>
+        </message>
+        <message>
+            <source>Rating</source>
+            <translation>Klassificering</translation>
+        </message>
+        <message>
+            <source>Tags</source>
+            <translation>Taggar</translation>
+        </message>
+        <message>
+            <source>Add a cloud drive…</source>
+            <translation>Lägg till en molnenhet…</translation>
+        </message>
+        <message>
+            <source>Calendar</source>
+            <translation>Kalender</translation>
+        </message>
+        <message>
+            <source>Contact</source>
+            <translation>Kontakt</translation>
+        </message>
+        <message>
+            <source>Document</source>
+            <translation>Dokument</translation>
+        </message>
+        <message>
+            <source>Email</source>
+            <translation>E-post</translation>
+        </message>
+        <message>
+            <source>Link</source>
+            <translation>Länk</translation>
+        </message>
+        <message>
+            <source>Music</source>
+            <translation>Musik</translation>
+        </message>
+        <message>
+            <source>Picture</source>
+            <translation>Bild</translation>
+        </message>
+        <message>
+            <source>Playlist</source>
+            <translation>Spellista</translation>
+        </message>
+        <message>
+            <source>Program</source>
+            <translation>Program</translation>
+        </message>
+        <message>
+            <source>Video</source>
+            <translation>Video</translation>
+        </message>
+        <message>
+            <source>Today</source>
+            <translation>I dag</translation>
+        </message>
+        <message>
+            <source>Yesterday</source>
+            <translation>I går</translation>
+        </message>
+        <message>
+            <source>This week</source>
+            <translation>Den här veckan</translation>
+        </message>
+        <message>
+            <source>Last week</source>
+            <translation>Förra veckan</translation>
+        </message>
+        <message>
+            <source>This month</source>
+            <translation>Den här månaden</translation>
+        </message>
+        <message>
+            <source>Last month</source>
+            <translation>Förra månaden</translation>
+        </message>
+        <message>
+            <source>This year</source>
+            <translation>I år</translation>
+        </message>
+        <message>
+            <source>Last year</source>
+            <translation>Förra året</translation>
+        </message>
+        <message>
+            <source>Empty (0 KB)</source>
+            <translation>Tom (0 kB)</translation>
+        </message>
+        <message>
+            <source>Tiny (0 to 16 KB)</source>
+            <translation>Mycket liten (0 till 16 kB)</translation>
+        </message>
+        <message>
+            <source>Small (16 KB to 1 MB)</source>
+            <translation>Liten (16 kB till 1 MB)</translation>
+        </message>
+        <message>
+            <source>Medium (1 to 128 MB)</source>
+            <translation>Medel (1 till 128 MB)</translation>
+        </message>
+        <message>
+            <source>Large (128 MB to 1 GB)</source>
+            <translation>Stor (128 MB till 1 GB)</translation>
+        </message>
+        <message>
+            <source>Huge (1 to 4 GB)</source>
+            <translation>Mycket stor (1 till 4 GB)</translation>
+        </message>
+        <message>
+            <source>Gigantic (over 4 GB)</source>
+            <translation>Enorm (över 4 GB)</translation>
+        </message>
+        <message>
+            <source>Folder path</source>
+            <translation>Mappsökväg</translation>
+        </message>
+        <message>
+            <source>Clear search history</source>
+            <translation>Rensa sökhistorik</translation>
+        </message>
+        <message>
+            <source>Kind</source>
+            <translation>Sort</translation>
+        </message>
+        <message>
+            <source>Other properties</source>
+            <translation>Andra egenskaper</translation>
+        </message>
+        <message>
+            <source>Recent searches</source>
+            <translation>Senaste sökningar</translation>
+        </message>
+        <message>
+            <source>Advanced options</source>
+            <translation>Avancerade alternativ</translation>
+        </message>
+        <message>
+            <source>File contents</source>
+            <translation>Filinnehåll</translation>
+        </message>
+        <message>
+            <source>Change indexed locations</source>
+            <translation>Ändra indexerade platser</translation>
+        </message>
+        <message>
+            <source>Connect</source>
+            <translation>Anslut</translation>
+        </message>
+        <message>
+            <source>Remove</source>
+            <translation>Ta bort</translation>
+        </message>
+        <message>
+            <source>Move tab to new window</source>
+            <translation>Flytta fliken till nytt fönster</translation>
+        </message>
+        <message>
+            <source>Always keep on this device</source>
+            <translation>Behåll alltid på den här enheten</translation>
+        </message>
+        <message>
+            <source>Free up space</source>
+            <translation>Frigör utrymme</translation>
+        </message>
+        <message>
+            <source>ZIP File</source>
+            <translation>ZIP-fil</translation>
+        </message>
+        <message>
+            <source>7z File</source>
+            <translation>7z-fil</translation>
+        </message>
+        <message>
+            <source>TAR File</source>
+            <translation>TAR-fil</translation>
+        </message>
+        <message>
+            <source>Additional options</source>
+            <translation>Ytterligare alternativ</translation>
+        </message>
+        <message>
+            <source>Compress to</source>
+            <translation>Komprimera till</translation>
+        </message>
+        <message>
+            <source>Manage collection</source>
+            <translation>Hantera samling</translation>
+        </message>
+        <message>
+            <source>Collapse</source>
+            <translation>Fäll ihop</translation>
+        </message>
+        <message>
+            <source>Expand</source>
+            <translation>Expandera</translation>
+        </message>
+        <message>
+            <source>All collections</source>
+            <translation>Alla samlingar</translation>
+        </message>
+        <message>
+            <source>Pane width</source>
+            <translation>Fönsterbredd</translation>
+        </message>
+        <message>
+            <source>Home will forget the files you opened recently and the folders you open most. Start's recommended files and recent searches are cleared too. Your files and favourites stay as they are.</source>
+            <translation>Personlig mapp glömmer filerna du har öppnat nyligen och de mappar du öppnar oftast. Rekommenderade filer och senaste sökningar i Start rensas också. Dina filer och favoriter förblir som de är.</translation>
+        </message>
+        <message>
+            <source>Remove this cloud drive?</source>
+            <translation>Vill du ta bort den här molnenheten?</translation>
+        </message>
+        <message>
+            <source>Files will sign out of it and forget the copies kept on this PC. Everything stays in the cloud, and you can add the drive again at any time.</source>
+            <translation>Filer loggar ut från den och glömmer kopiorna som sparats på den här datorn. Allt finns kvar i molnet, och du kan lägga till enheten igen när som helst.</translation>
+        </message>
+    </context>
+    <context>
+        <name>FolderLook</name>
+        <message>
+            <source>Pictures (%1)</source>
+            <translation>Bilder (%1)</translation>
+        </message>
+        <message>
+            <source>Choose a picture for this folder</source>
+            <translation>Välj en bild för den här mappen</translation>
+        </message>
+        <message>
+            <source>That file isn't a picture Files can show.</source>
+            <translation>Den filen är inte en bild som Filer kan visa.</translation>
+        </message>
+        <message>
+            <source>Choose an icon for this folder</source>
+            <translation>Välj en ikon för den här mappen</translation>
+        </message>
+        <message>
+            <source>The picture couldn't be copied into the folder.</source>
+            <translation>Bilden kunde inte kopieras till mappen.</translation>
         </message>
     </context>
     <context>
@@ -1547,6 +2038,72 @@
             <source>Recent</source>
             <translation>Senaste</translation>
         </message>
+        <message>
+            <source>Tags</source>
+            <translation>Taggar</translation>
+        </message>
+        <message>
+            <source>Rating</source>
+            <translation>Klassificering</translation>
+        </message>
+        <message>
+            <source>Gallery</source>
+            <translation>Galleri</translation>
+        </message>
+        <message>
+            <source>Date taken</source>
+            <translation>Fotodatum</translation>
+        </message>
+        <message>
+            <source>Cloud drive</source>
+            <translation>Molnenhet</translation>
+        </message>
+        <message>
+            <source>Portable device</source>
+            <translation>Bärbar enhet</translation>
+        </message>
+        <message>
+            <source>Files stay online until you open them</source>
+            <translation>Filerna stannar online tills du öppnar dem</translation>
+        </message>
+        <message>
+            <source>Disconnected, open it to connect</source>
+            <translation>Frånkopplad, öppna den för att ansluta</translation>
+        </message>
+        <message>
+            <source>Connected by USB</source>
+            <translation>Ansluten via USB</translation>
+        </message>
+        <message>
+            <source>Unrated</source>
+            <translation>Inte klassificerad</translation>
+        </message>
+        <message>
+            <source>1 star</source>
+            <translation>1 stjärna</translation>
+        </message>
+        <message numerus="yes">
+            <source>%Ln stars</source>
+            <translation>
+                <numerusform>%Ln stjärna</numerusform>
+                <numerusform>%Ln stjärnor</numerusform>
+            </translation>
+        </message>
+        <message>
+            <source>Unspecified</source>
+            <translation>Ospecificerat</translation>
+        </message>
+        <message>
+            <source>Date unknown</source>
+            <translation>Okänt datum</translation>
+        </message>
+    </context>
+    <context>
+        <name>FolderTree</name>
+        <message>
+            <source>Desktop</source>
+            <translation>Skrivbord</translation>
+        </message>
     </context>
     <context>
         <name>Format</name>
@@ -1788,6 +2345,59 @@
         </message>
     </context>
     <context>
+        <name>Gallery</name>
+        <message>
+            <source>Pictures</source>
+            <translation>Bilder</translation>
+        </message>
+        <message>
+            <source>Add folder to Gallery</source>
+            <translation>Lägg till mapp i Galleri</translation>
+        </message>
+    </context>
+    <context>
+        <name>GalleryCollectionDialog</name>
+        <message>
+            <source>Gallery locations</source>
+            <translation>Galleriplatser</translation>
+        </message>
+        <message>
+            <source>Gallery shows the pictures and videos in these folders and every folder inside them.</source>
+            <translation>Galleri visar bilderna och videorna i de här mapparna och alla mappar i dem.</translation>
+        </message>
+        <message>
+            <source>No folders yet.</source>
+            <translation>Inga mappar än.</translation>
+        </message>
+        <message>
+            <source>Remove</source>
+            <translation>Ta bort</translation>
+        </message>
+        <message>
+            <source>Remove %1</source>
+            <translation>Ta bort %1</translation>
+        </message>
+        <message>
+            <source>Add folder</source>
+            <translation>Lägg till mapp</translation>
+        </message>
+        <message>
+            <source>Done</source>
+            <translation>Klar</translation>
+        </message>
+    </context>
+    <context>
+        <name>GalleryView</name>
+        <message>
+            <source>%1, %2</source>
+            <translation>%1, %2</translation>
+        </message>
+        <message>
+            <source>Timeline</source>
+            <translation>Tidslinje</translation>
+        </message>
+    </context>
+    <context>
         <name>GroupHeader</name>
         <message>
             <source>%1, %2</source>
@@ -2020,6 +2630,17 @@
         </message>
     </context>
     <context>
+        <name>Permissions</name>
+        <message>
+            <source>Everyone else</source>
+            <translation>Alla andra</translation>
+        </message>
+        <message>
+            <source>The permissions couldn't be changed. You may need an administrator's permission.</source>
+            <translation>Behörigheterna kunde inte ändras. Du kan behöva tillåtelse från en administratör.</translation>
+        </message>
+    </context>
+    <context>
         <name>PlacesModel</name>
         <message>
             <source>Home</source>
@@ -2060,6 +2681,56 @@
         <message>
             <source>Phone</source>
             <translation>Telefon</translation>
+        </message>
+        <message>
+            <source>Gallery</source>
+            <translation>Galleri</translation>
+        </message>
+    </context>
+    <context>
+        <name>PreviewArea</name>
+        <message>
+            <source>Loading preview…</source>
+            <translation>Läser in förhandsgranskning…</translation>
+        </message>
+        <message>
+            <source>Pause</source>
+            <translation>Pausa</translation>
+        </message>
+        <message>
+            <source>Play</source>
+            <translation>Spela upp</translation>
+        </message>
+        <message>
+            <source>Position</source>
+            <translation>Position</translation>
+        </message>
+        <message>
+            <source>This cannot be played here.</source>
+            <translation>Det här kan inte spelas upp här.</translation>
+        </message>
+        <message>
+            <source>Showing the first 200 KB. Open the file to read the rest.</source>
+            <translation>Visar de första 200 kB. Öppna filen för att läsa resten.</translation>
+        </message>
+        <message>
+            <source>No preview available.</source>
+            <translation>Ingen förhandsgranskning tillgänglig.</translation>
+        </message>
+        <message>
+            <source>Modified %1</source>
+            <translation>Ändrad %1</translation>
+        </message>
+    </context>
+    <context>
+        <name>PreviewPane</name>
+        <message>
+            <source>Select a single file to preview.</source>
+            <translation>Markera en enskild fil för att förhandsgranska den.</translation>
+        </message>
+        <message>
+            <source>Select a file to preview.</source>
+            <translation>Markera en fil för att förhandsgranska den.</translation>
         </message>
     </context>
     <context>
@@ -2207,18 +2878,6 @@
             <translation>Ändra vem som kan öppna den</translation>
         </message>
         <message>
-            <source>On this computer</source>
-            <translation>På den här datorn</translation>
-        </message>
-        <message>
-            <source>Other people who use this computer can open it</source>
-            <translation>Andra som använder den här datorn kan öppna den</translation>
-        </message>
-        <message>
-            <source>Only %1, who owns it, can change this.</source>
-            <translation>Bara %1, som äger den, kan ändra detta.</translation>
-        </message>
-        <message>
             <source>On your network</source>
             <translation>I ditt nätverk</translation>
         </message>
@@ -2274,6 +2933,18 @@
             <source>OK</source>
             <translation>OK</translation>
         </message>
+        <message>
+            <source>Digital Signatures</source>
+            <translation>Digitala signaturer</translation>
+        </message>
+        <message>
+            <source>Security</source>
+            <translation>Säkerhet</translation>
+        </message>
+        <message>
+            <source>Customise</source>
+            <translation>Anpassa</translation>
+        </message>
     </context>
     <context>
         <name>QuickAccess</name>
@@ -2303,30 +2974,6 @@
         <message>
             <source>Open with…</source>
             <translation>Öppna med…</translation>
-        </message>
-        <message>
-            <source>Pause</source>
-            <translation>Pausa</translation>
-        </message>
-        <message>
-            <source>Play</source>
-            <translation>Spela upp</translation>
-        </message>
-        <message>
-            <source>Position</source>
-            <translation>Plats</translation>
-        </message>
-        <message>
-            <source>This cannot be played here.</source>
-            <translation>Den här kan inte spelas upp här.</translation>
-        </message>
-        <message>
-            <source>Showing the first 200 KB. Open the file to read the rest.</source>
-            <translation>Visar de första 200 kB. Öppna filen för att läsa resten.</translation>
-        </message>
-        <message>
-            <source>Modified %1</source>
-            <translation>Ändrad %1</translation>
         </message>
     </context>
     <context>
@@ -2600,6 +3247,117 @@
         </message>
     </context>
     <context>
+        <name>SecurityPage</name>
+        <message>
+            <source>Full control</source>
+            <translation>Fullständig behörighet</translation>
+        </message>
+        <message>
+            <source>Modify</source>
+            <translation>Ändra</translation>
+        </message>
+        <message>
+            <source>Read &amp; execute</source>
+            <translation>Läsa och köra</translation>
+        </message>
+        <message>
+            <source>Read</source>
+            <translation>Läsa</translation>
+        </message>
+        <message>
+            <source>Write</source>
+            <translation>Skriva</translation>
+        </message>
+        <message>
+            <source>This drive doesn't keep Linux permissions, so everyone who can open the drive can open and change what is on it. Drives formatted as FAT32, exFAT or NTFS, and network folders, work this way.</source>
+            <translation>Den här enheten sparar inte Linux-behörigheter, så alla som kan öppna enheten kan öppna och ändra det som finns på den. Enheter som är formaterade som FAT32, exFAT eller NTFS, och nätverksmappar, fungerar så här.</translation>
+        </message>
+        <message>
+            <source>Permissions can only be shown for items stored on this computer.</source>
+            <translation>Behörigheter kan bara visas för objekt som lagras på den här datorn.</translation>
+        </message>
+        <message>
+            <source>Object name</source>
+            <translation>Objektnamn</translation>
+        </message>
+        <message>
+            <source>Owner</source>
+            <translation>Ägare</translation>
+        </message>
+        <message>
+            <source>Change</source>
+            <translation>Ändra</translation>
+        </message>
+        <message>
+            <source>No one else has an account on this computer</source>
+            <translation>Ingen annan har ett konto på den här datorn</translation>
+        </message>
+        <message>
+            <source>Group or user names</source>
+            <translation>Grupp- eller användarnamn</translation>
+        </message>
+        <message>
+            <source>%1, owner</source>
+            <translation>%1, ägare</translation>
+        </message>
+        <message>
+            <source>%1, the item's group</source>
+            <translation>%1, objektets grupp</translation>
+        </message>
+        <message>
+            <source>Add…</source>
+            <translation>Lägg till…</translation>
+        </message>
+        <message>
+            <source>Everyone on this computer is already listed</source>
+            <translation>Alla på den här datorn finns redan i listan</translation>
+        </message>
+        <message>
+            <source>Remove</source>
+            <translation>Ta bort</translation>
+        </message>
+        <message>
+            <source>Permissions for %1</source>
+            <translation>Behörigheter för %1</translation>
+        </message>
+        <message>
+            <source>everyone else</source>
+            <translation>alla andra</translation>
+        </message>
+        <message>
+            <source>Allow</source>
+            <translation>Tillåt</translation>
+        </message>
+        <message>
+            <source>Allow %1</source>
+            <translation>Tillåt %1</translation>
+        </message>
+        <message>
+            <source>Administrators can always open and change it.</source>
+            <translation>Administratörer kan alltid öppna och ändra det.</translation>
+        </message>
+        <message>
+            <source>Only %1, who owns it, can change the permissions of the people and groups added to it.</source>
+            <translation>Bara %1, som äger det, kan ändra behörigheterna för de personer och grupper som har lagts till.</translation>
+        </message>
+        <message>
+            <source>To change permissions, select Edit.</source>
+            <translation>Välj Redigera om du vill ändra behörigheter.</translation>
+        </message>
+        <message>
+            <source>Edit…</source>
+            <translation>Redigera…</translation>
+        </message>
+        <message>
+            <source>Your changes are kept when you select OK, after an administrator's password.</source>
+            <translation>Dina ändringar sparas när du väljer OK, efter en administratörs lösenord.</translation>
+        </message>
+        <message>
+            <source>Your changes are kept when you select OK.</source>
+            <translation>Dina ändringar sparas när du väljer OK.</translation>
+        </message>
+    </context>
+    <context>
         <name>Sharer</name>
         <message>
             <source>That way of sharing is not available any more. Pick another from the Share menu.</source>
@@ -2663,6 +3421,80 @@
             <source>Sidebar width</source>
             <translation>Sidofältets bredd</translation>
         </message>
+        <message>
+            <source>Expanded</source>
+            <translation>Expanderad</translation>
+        </message>
+        <message>
+            <source>Collapsed</source>
+            <translation>Hopfälld</translation>
+        </message>
+    </context>
+    <context>
+        <name>SignaturesPage</name>
+        <message>
+            <source>Signature list</source>
+            <translation>Signaturlista</translation>
+        </message>
+        <message>
+            <source>Name of signer</source>
+            <translation>Signerarens namn</translation>
+        </message>
+        <message>
+            <source>Digest algorithm</source>
+            <translation>Sammandragsalgoritm</translation>
+        </message>
+        <message>
+            <source>Timestamp</source>
+            <translation>Tidsstämpel</translation>
+        </message>
+        <message>
+            <source>Not available</source>
+            <translation>Inte tillgänglig</translation>
+        </message>
+        <message>
+            <source>This digital signature is OK.</source>
+            <translation>Den här digitala signaturen är OK.</translation>
+        </message>
+        <message>
+            <source>This digital signature is not valid. The file may have been changed since it was signed, or the signer isn't one Wild OS trusts.</source>
+            <translation>Den här digitala signaturen är inte giltig. Filen kan ha ändrats sedan den signerades, eller så är signeraren inte någon som Wild OS litar på.</translation>
+        </message>
+        <message>
+            <source>Signed by</source>
+            <translation>Signerad av</translation>
+        </message>
+        <message>
+            <source>Issued by</source>
+            <translation>Utfärdad av</translation>
+        </message>
+        <message>
+            <source>Signing time</source>
+            <translation>Signeringstid</translation>
+        </message>
+        <message>
+            <source>Checked against the certificate authorities Wild OS trusts, without going online, so a certificate withdrawn since is not caught.</source>
+            <translation>Kontrollerad mot de certifikatutfärdare som Wild OS litar på, utan att gå online, så ett certifikat som har återkallats sedan dess upptäcks inte.</translation>
+        </message>
+    </context>
+    <context>
+        <name>Stars</name>
+        <message>
+            <source>Rating</source>
+            <translation>Klassificering</translation>
+        </message>
+        <message>
+            <source>Multiple values</source>
+            <translation>Flera värden</translation>
+        </message>
+        <message>
+            <source>%1 of 5 stars</source>
+            <translation>%1 av 5 stjärnor</translation>
+        </message>
+        <message>
+            <source>Unrated</source>
+            <translation>Inte klassificerad</translation>
+        </message>
     </context>
     <context>
         <name>StatusBar</name>
@@ -2699,6 +3531,99 @@
                 <numerusform>%Ln objekt markerat</numerusform>
                 <numerusform>%Ln objekt markerade</numerusform>
             </translation>
+        </message>
+        <message>
+            <source>Showing the first %L1 results. Add words or filters to narrow the search.</source>
+            <translation>Visar de första %L1 resultaten. Lägg till ord eller filter för att begränsa sökningen.</translation>
+        </message>
+    </context>
+    <context>
+        <name>TagsField</name>
+        <message>
+            <source>Add a tag</source>
+            <translation>Lägg till en tagg</translation>
+        </message>
+        <message>
+            <source>Remove %1</source>
+            <translation>Ta bort %1</translation>
+        </message>
+        <message>
+            <source>Tags</source>
+            <translation>Taggar</translation>
+        </message>
+        <message>
+            <source>Suggested tags</source>
+            <translation>Föreslagna taggar</translation>
+        </message>
+    </context>
+    <context>
+        <name>UserDetails</name>
+        <message>
+            <source>(Multiple values)</source>
+            <translation>(Flera värden)</translation>
+        </message>
+        <message>
+            <source>Title</source>
+            <translation>Rubrik</translation>
+        </message>
+        <message>
+            <source>Add a title</source>
+            <translation>Lägg till en rubrik</translation>
+        </message>
+        <message>
+            <source>Rating</source>
+            <translation>Klassificering</translation>
+        </message>
+        <message>
+            <source>Tags</source>
+            <translation>Taggar</translation>
+        </message>
+        <message>
+            <source>Add a tag</source>
+            <translation>Lägg till en tagg</translation>
+        </message>
+        <message>
+            <source>Comments</source>
+            <translation>Kommentarer</translation>
+        </message>
+        <message>
+            <source>Add comments</source>
+            <translation>Lägg till kommentarer</translation>
+        </message>
+        <message>
+            <source>Authors</source>
+            <translation>Författare</translation>
+        </message>
+        <message>
+            <source>Add an author</source>
+            <translation>Lägg till en författare</translation>
+        </message>
+    </context>
+    <context>
+        <name>UserMeta</name>
+        <message>
+            <source>Tags, ratings and comments can only be kept on items stored on this computer.</source>
+            <translation>Taggar, klassificeringar och kommentarer kan bara sparas för objekt som lagras på den här datorn.</translation>
+        </message>
+        <message>
+            <source>This drive can't keep tags, ratings or comments. Drives formatted as FAT32 or exFAT, and network folders, have nowhere to store them.</source>
+            <translation>Den här enheten kan inte spara taggar, klassificeringar eller kommentarer. Enheter som är formaterade som FAT32 eller exFAT, och nätverksmappar, har ingenstans att lagra dem.</translation>
+        </message>
+        <message>
+            <source>You can't change this item, so its tags and rating can't be changed either.</source>
+            <translation>Du kan inte ändra det här objektet, så dess taggar och klassificering kan inte heller ändras.</translation>
+        </message>
+        <message>
+            <source>You can't change some of these items, so their tags and ratings can't be changed either.</source>
+            <translation>Du kan inte ändra vissa av de här objekten, så deras taggar och klassificeringar kan inte heller ändras.</translation>
+        </message>
+        <message>
+            <source>That is too long to keep with the file. Try something shorter.</source>
+            <translation>Det är för långt för att sparas med filen. Prova något kortare.</translation>
+        </message>
+        <message>
+            <source>The details couldn't be saved.</source>
+            <translation>Informationen kunde inte sparas.</translation>
         </message>
     </context>
     <context>
