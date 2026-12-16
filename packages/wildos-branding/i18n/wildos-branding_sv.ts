@@ -3959,8 +3959,8 @@
             <translation>Använd piltangenterna för att flytta. Tryck på Retur för att byta.</translation>
         </message>
         <message>
-            <source>Hold Alt and press Tab to move along. Release to switch.</source>
-            <translation>Håll ned Alt och tryck på Tab för att flytta. Släpp för att byta.</translation>
+            <source>Hold Alt and press Tab to move along, Shift+Tab or the arrow keys to go back. Release to switch.</source>
+            <translation>Håll ned Alt och tryck på Tab för att gå framåt, eller Skift+Tab eller piltangenterna för att gå bakåt. Släpp för att byta.</translation>
         </message>
         <message>
             <source>Settings is missing</source>

@@ -3961,8 +3961,8 @@
             <translation>Користите тастере са стрелицама да се крећете. Притисните Enter да промените.</translation>
         </message>
         <message>
-            <source>Hold Alt and press Tab to move along. Release to switch.</source>
-            <translation>Држите Alt и притискајте Tab да се крећете. Отпустите да промените.</translation>
+            <source>Hold Alt and press Tab to move along, Shift+Tab or the arrow keys to go back. Release to switch.</source>
+            <translation>Држите Alt и притискајте Tab да идете напред, а Shift+Tab или стрелице да се вратите. Отпустите да промените.</translation>
         </message>
         <message>
             <source>Settings is missing</source>

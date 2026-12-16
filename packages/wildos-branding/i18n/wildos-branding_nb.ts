@@ -3959,8 +3959,8 @@
             <translation>Bruk piltastene for å flytte deg langs. Trykk Enter for å bytte.</translation>
         </message>
         <message>
-            <source>Hold Alt and press Tab to move along. Release to switch.</source>
-            <translation>Hold inne Alt og trykk Tab for å flytte deg langs. Slipp for å bytte.</translation>
+            <source>Hold Alt and press Tab to move along, Shift+Tab or the arrow keys to go back. Release to switch.</source>
+            <translation>Hold inne Alt og trykk Tab for å gå fremover, eller Shift+Tab eller piltastene for å gå tilbake. Slipp for å bytte.</translation>
         </message>
         <message>
             <source>Settings is missing</source>

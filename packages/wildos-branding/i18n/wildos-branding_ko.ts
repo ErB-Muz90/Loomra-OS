@@ -3957,8 +3957,8 @@
             <translation>방향 키로 이동하고 Enter 키를 눌러 전환하세요.</translation>
         </message>
         <message>
-            <source>Hold Alt and press Tab to move along. Release to switch.</source>
-            <translation>Alt 키를 누른 채 Tab 키를 눌러 이동하세요. 키를 놓으면 전환됩니다.</translation>
+            <source>Hold Alt and press Tab to move along, Shift+Tab or the arrow keys to go back. Release to switch.</source>
+            <translation>Alt 키를 누른 채 Tab 키로 앞으로, Shift+Tab 키나 화살표 키로 뒤로 이동하세요. 키를 놓으면 전환됩니다.</translation>
         </message>
         <message>
             <source>Settings is missing</source>

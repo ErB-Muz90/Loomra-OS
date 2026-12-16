@@ -3961,8 +3961,8 @@
             <translation>Перемещайтесь клавишами со стрелками. Нажмите Enter, чтобы переключиться.</translation>
         </message>
         <message>
-            <source>Hold Alt and press Tab to move along. Release to switch.</source>
-            <translation>Удерживайте Alt и нажимайте Tab для перемещения. Отпустите, чтобы переключиться.</translation>
+            <source>Hold Alt and press Tab to move along, Shift+Tab or the arrow keys to go back. Release to switch.</source>
+            <translation>Удерживайте Alt и нажимайте Tab, чтобы идти вперёд, или Shift+Tab и стрелки, чтобы вернуться. Отпустите, чтобы переключиться.</translation>
         </message>
         <message>
             <source>Settings is missing</source>

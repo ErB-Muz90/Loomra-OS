@@ -3957,8 +3957,8 @@
             <translation>Dùng các phím mũi tên để di chuyển. Nhấn Enter để chuyển.</translation>
         </message>
         <message>
-            <source>Hold Alt and press Tab to move along. Release to switch.</source>
-            <translation>Giữ Alt và nhấn Tab để di chuyển. Thả ra để chuyển.</translation>
+            <source>Hold Alt and press Tab to move along, Shift+Tab or the arrow keys to go back. Release to switch.</source>
+            <translation>Giữ Alt và nhấn Tab để đi tiếp, hoặc Shift+Tab hay phím mũi tên để quay lại. Thả ra để chuyển.</translation>
         </message>
         <message>
             <source>Settings is missing</source>

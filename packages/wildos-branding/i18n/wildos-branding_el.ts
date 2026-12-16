@@ -3959,8 +3959,8 @@
             <translation>Χρησιμοποιήστε τα πλήκτρα βελών για να μετακινηθείτε. Πατήστε Enter για εναλλαγή.</translation>
         </message>
         <message>
-            <source>Hold Alt and press Tab to move along. Release to switch.</source>
-            <translation>Κρατήστε πατημένο το Alt και πατήστε Tab για να μετακινηθείτε. Αφήστε το για εναλλαγή.</translation>
+            <source>Hold Alt and press Tab to move along, Shift+Tab or the arrow keys to go back. Release to switch.</source>
+            <translation>Κρατήστε πατημένο το Alt και πατήστε Tab για να προχωρήσετε, ή Shift+Tab ή τα βέλη για να επιστρέψετε. Αφήστε το για εναλλαγή.</translation>
         </message>
         <message>
             <source>Settings is missing</source>

@@ -3959,8 +3959,8 @@
             <translation>Използвайте клавишите със стрелки, за да се придвижвате. Натиснете Enter, за да превключите.</translation>
         </message>
         <message>
-            <source>Hold Alt and press Tab to move along. Release to switch.</source>
-            <translation>Задръжте Alt и натиснете Tab, за да се придвижвате. Отпуснете, за да превключите.</translation>
+            <source>Hold Alt and press Tab to move along, Shift+Tab or the arrow keys to go back. Release to switch.</source>
+            <translation>Задръжте Alt и натиснете Tab, за да се придвижвате, а Shift+Tab или стрелките, за да се върнете. Отпуснете, за да превключите.</translation>
         </message>
         <message>
             <source>Settings is missing</source>

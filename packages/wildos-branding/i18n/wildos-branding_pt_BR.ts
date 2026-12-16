@@ -3959,8 +3959,8 @@
             <translation>Use as teclas de seta para se mover. Pressione Enter para alternar.</translation>
         </message>
         <message>
-            <source>Hold Alt and press Tab to move along. Release to switch.</source>
-            <translation>Mantenha Alt pressionada e pressione Tab para se mover. Solte para alternar.</translation>
+            <source>Hold Alt and press Tab to move along, Shift+Tab or the arrow keys to go back. Release to switch.</source>
+            <translation>Mantenha Alt pressionada e pressione Tab para avançar, ou Shift+Tab ou as setas para voltar. Solte para alternar.</translation>
         </message>
         <message>
             <source>Settings is missing</source>

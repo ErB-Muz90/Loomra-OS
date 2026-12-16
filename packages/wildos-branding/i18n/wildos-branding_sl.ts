@@ -3963,8 +3963,8 @@
             <translation>S puščičnimi tipkami se premikajte. Pritisnite Enter za preklop.</translation>
         </message>
         <message>
-            <source>Hold Alt and press Tab to move along. Release to switch.</source>
-            <translation>Držite Alt in pritiskajte Tab za premik. Spustite za preklop.</translation>
+            <source>Hold Alt and press Tab to move along, Shift+Tab or the arrow keys to go back. Release to switch.</source>
+            <translation>Držite Alt in pritiskajte Tab za premik naprej, Shift+Tab ali puščice za nazaj. Spustite za preklop.</translation>
         </message>
         <message>
             <source>Settings is missing</source>

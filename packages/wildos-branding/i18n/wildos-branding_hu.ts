@@ -3957,8 +3957,8 @@
             <translation>A nyílbillentyűkkel léphet tovább. Az Enter megnyomásával válthat.</translation>
         </message>
         <message>
-            <source>Hold Alt and press Tab to move along. Release to switch.</source>
-            <translation>Tartsa lenyomva az Alt billentyűt, és nyomja a Tabot a továbblépéshez. Engedje fel a váltáshoz.</translation>
+            <source>Hold Alt and press Tab to move along, Shift+Tab or the arrow keys to go back. Release to switch.</source>
+            <translation>Tartsa lenyomva az Alt billentyűt, és a Tabbal lépjen tovább, a Shift+Tabbal vagy a nyílbillentyűkkel vissza. Engedje fel a váltáshoz.</translation>
         </message>
         <message>
             <source>Settings is missing</source>

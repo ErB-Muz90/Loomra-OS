@@ -3961,8 +3961,8 @@
             <translation>Folosiți tastele săgeți pentru a vă deplasa. Apăsați Enter pentru a comuta.</translation>
         </message>
         <message>
-            <source>Hold Alt and press Tab to move along. Release to switch.</source>
-            <translation>Țineți apăsat Alt și apăsați Tab pentru a vă deplasa. Eliberați pentru a comuta.</translation>
+            <source>Hold Alt and press Tab to move along, Shift+Tab or the arrow keys to go back. Release to switch.</source>
+            <translation>Țineți apăsat Alt și apăsați Tab pentru a avansa, sau Shift+Tab ori săgețile pentru a reveni. Eliberați pentru a comuta.</translation>
         </message>
         <message>
             <source>Settings is missing</source>

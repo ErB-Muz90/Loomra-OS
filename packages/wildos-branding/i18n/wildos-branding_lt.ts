@@ -3961,8 +3961,8 @@
             <translation>Rodyklių klavišais judėkite toliau. Paspauskite Enter, kad perjungtumėte.</translation>
         </message>
         <message>
-            <source>Hold Alt and press Tab to move along. Release to switch.</source>
-            <translation>Laikykite nuspaudę Alt ir spauskite Tab, kad judėtumėte toliau. Atleiskite, kad perjungtumėte.</translation>
+            <source>Hold Alt and press Tab to move along, Shift+Tab or the arrow keys to go back. Release to switch.</source>
+            <translation>Laikykite nuspaudę Alt ir spauskite Tab, kad judėtumėte pirmyn, arba Shift+Tab ar rodykles, kad grįžtumėte. Atleiskite, kad perjungtumėte.</translation>
         </message>
         <message>
             <source>Settings is missing</source>

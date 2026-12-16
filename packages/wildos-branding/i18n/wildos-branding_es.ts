@@ -3959,8 +3959,8 @@
             <translation>Usa las teclas de flecha para moverte. Pulsa Entrar para cambiar.</translation>
         </message>
         <message>
-            <source>Hold Alt and press Tab to move along. Release to switch.</source>
-            <translation>Mantén pulsada Alt y pulsa Tab para moverte. Suelta para cambiar.</translation>
+            <source>Hold Alt and press Tab to move along, Shift+Tab or the arrow keys to go back. Release to switch.</source>
+            <translation>Mantén pulsada Alt y pulsa Tab para avanzar, o Mayús+Tab o las flechas para volver. Suelta para cambiar.</translation>
         </message>
         <message>
             <source>Settings is missing</source>

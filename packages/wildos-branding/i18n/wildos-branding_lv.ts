@@ -3961,8 +3961,8 @@
             <translation>Izmantojiet bulttaustiņus, lai pārvietotos. Nospiediet Enter, lai pārslēgtu.</translation>
         </message>
         <message>
-            <source>Hold Alt and press Tab to move along. Release to switch.</source>
-            <translation>Turiet nospiestu Alt un spiediet Tab, lai pārvietotos. Atlaidiet, lai pārslēgtu.</translation>
+            <source>Hold Alt and press Tab to move along, Shift+Tab or the arrow keys to go back. Release to switch.</source>
+            <translation>Turiet nospiestu Alt un spiediet Tab, lai pārvietotos uz priekšu, vai Shift+Tab vai bultiņas, lai atgrieztos. Atlaidiet, lai pārslēgtu.</translation>
         </message>
         <message>
             <source>Settings is missing</source>

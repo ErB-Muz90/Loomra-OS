@@ -3959,8 +3959,8 @@
             <translation>Utilisez les touches fléchées pour vous déplacer. Appuyez sur Entrée pour basculer.</translation>
         </message>
         <message>
-            <source>Hold Alt and press Tab to move along. Release to switch.</source>
-            <translation>Maintenez Alt et appuyez sur Tab pour vous déplacer. Relâchez pour basculer.</translation>
+            <source>Hold Alt and press Tab to move along, Shift+Tab or the arrow keys to go back. Release to switch.</source>
+            <translation>Maintenez Alt et appuyez sur Tab pour avancer, ou sur Maj+Tab ou les flèches pour revenir. Relâchez pour basculer.</translation>
         </message>
         <message>
             <source>Settings is missing</source>

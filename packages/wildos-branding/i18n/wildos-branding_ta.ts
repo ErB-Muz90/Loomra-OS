@@ -3959,8 +3959,8 @@
             <translation>நகர அம்புக்குறி விசைகளைப் பயன்படுத்தவும். மாற Enter ஐ அழுத்தவும்.</translation>
         </message>
         <message>
-            <source>Hold Alt and press Tab to move along. Release to switch.</source>
-            <translation>Alt ஐ பிடித்துக்கொண்டு Tab ஐ அழுத்தி நகரவும். மாற விடுவிக்கவும்.</translation>
+            <source>Hold Alt and press Tab to move along, Shift+Tab or the arrow keys to go back. Release to switch.</source>
+            <translation>Alt ஐ பிடித்துக்கொண்டு Tab ஐ அழுத்தி முன்னே நகரவும், பின்னே செல்ல Shift+Tab அல்லது அம்புக்குறி விசைகள். மாற விடுவிக்கவும்.</translation>
         </message>
         <message>
             <source>Settings is missing</source>

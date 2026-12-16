@@ -3961,8 +3961,8 @@
             <translation>Użyj klawiszy strzałek, aby się przemieszczać. Naciśnij Enter, aby przełączyć.</translation>
         </message>
         <message>
-            <source>Hold Alt and press Tab to move along. Release to switch.</source>
-            <translation>Przytrzymaj Alt i naciskaj Tab, aby się przemieszczać. Zwolnij, aby przełączyć.</translation>
+            <source>Hold Alt and press Tab to move along, Shift+Tab or the arrow keys to go back. Release to switch.</source>
+            <translation>Przytrzymaj Alt i naciskaj Tab, aby iść dalej, albo Shift+Tab lub strzałki, aby się cofnąć. Zwolnij, aby przełączyć.</translation>
         </message>
         <message>
             <source>Settings is missing</source>

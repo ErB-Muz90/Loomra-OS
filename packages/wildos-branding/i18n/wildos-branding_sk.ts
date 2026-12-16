@@ -3961,8 +3961,8 @@
             <translation>Pohybujte sa pomocou klávesov so šípkami. Prepnete stlačením klávesu Enter.</translation>
         </message>
         <message>
-            <source>Hold Alt and press Tab to move along. Release to switch.</source>
-            <translation>Podržte Alt a stláčaním klávesu Tab sa pohybujte. Uvoľnením prepnete.</translation>
+            <source>Hold Alt and press Tab to move along, Shift+Tab or the arrow keys to go back. Release to switch.</source>
+            <translation>Podržte Alt a stláčaním klávesu Tab sa pohybujte dopredu, Shift+Tab alebo šípkami späť. Uvoľnením prepnete.</translation>
         </message>
         <message>
             <source>Settings is missing</source>

@@ -3957,8 +3957,8 @@
             <translation>Gunakan kekunci anak panah untuk bergerak. Tekan Enter untuk bertukar.</translation>
         </message>
         <message>
-            <source>Hold Alt and press Tab to move along. Release to switch.</source>
-            <translation>Tahan Alt dan tekan Tab untuk bergerak. Lepaskan untuk bertukar.</translation>
+            <source>Hold Alt and press Tab to move along, Shift+Tab or the arrow keys to go back. Release to switch.</source>
+            <translation>Tahan Alt dan tekan Tab untuk ke hadapan, atau Shift+Tab atau kekunci anak panah untuk ke belakang. Lepaskan untuk bertukar.</translation>
         </message>
         <message>
             <source>Settings is missing</source>

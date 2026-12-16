@@ -22,6 +22,40 @@ KWin.TabBoxSwitcher {
     readonly property int gap: 10
     readonly property int framePadding: 6
 
+    // The card panel, for the arrow keys. KWin hands the switcher's keys to
+    // the first window it finds, which is the dimming window whenever the
+    // desktop has effects, so both windows pass them here.
+    property Item panel: null
+
+    function keyPressed(event): void {
+        const n = panel ? panel.count : 0;
+        if (n === 0) {
+            return;
+        }
+        let next = tabBox.currentIndex;
+        if (event.key === Qt.Key_Left || event.key === Qt.Key_Backtab) {
+            next = (next - 1 + n) % n;
+        } else if (event.key === Qt.Key_Right) {
+            next = (next + 1) % n;
+        } else if (event.key === Qt.Key_Up) {
+            next = next - panel.columns >= 0 ? next - panel.columns : next;
+        } else if (event.key === Qt.Key_Down) {
+            next = next + panel.columns < n ? next + panel.columns : next;
+        } else if (event.key === Qt.Key_Delete) {
+            // Closes the selected window, as the close button on its card
+            // does.
+            if (panel.canCloseCurrent()) {
+                tabBox.model.close(tabBox.currentIndex);
+            }
+            event.accepted = true;
+            return;
+        } else {
+            return;
+        }
+        tabBox.currentIndex = next;
+        event.accepted = true;
+    }
+
     // The design dims the desktop by 30% while switching. Without a
     // compositor a translucent window would paint solid, so it is skipped.
     // Created before the panel so the panel maps above it.
@@ -42,6 +76,12 @@ KWin.TabBoxSwitcher {
             width: tabBox.screenGeometry.width
             height: tabBox.screenGeometry.height
             visible: true
+
+            Item {
+                anchors.fill: parent
+                focus: true
+                Keys.onPressed: event => tabBox.keyPressed(event)
+            }
 
             NumberAnimation on strength {
                 from: 0
@@ -86,6 +126,11 @@ KWin.TabBoxSwitcher {
 
                 readonly property int count: grid.count
 
+                function canCloseCurrent(): bool {
+                    const card = repeater.itemAt(tabBox.currentIndex);
+                    return card !== null && card.canClose;
+                }
+
                 // As many columns as fit across 90% of the screen, then balanced
                 // so a second row is never a single straggler.
                 readonly property int maxColumns: Math.max(1, Math.floor((tabBox.screenGeometry.width * 0.9 - 40 + tabBox.gap) / (tabBox.itemWidth + tabBox.gap)))
@@ -99,35 +144,9 @@ KWin.TabBoxSwitcher {
                 Accessible.role: Accessible.List
                 Accessible.name: qsTr("Switch windows")
 
-                Keys.onPressed: event => {
-                    const n = panel.count;
-                    if (n === 0) {
-                        return;
-                    }
-                    let next = tabBox.currentIndex;
-                    if (event.key === Qt.Key_Left) {
-                        next = (next - 1 + n) % n;
-                    } else if (event.key === Qt.Key_Right) {
-                        next = (next + 1) % n;
-                    } else if (event.key === Qt.Key_Up) {
-                        next = next - panel.columns >= 0 ? next - panel.columns : next;
-                    } else if (event.key === Qt.Key_Down) {
-                        next = next + panel.columns < n ? next + panel.columns : next;
-                    } else if (event.key === Qt.Key_Delete) {
-                        // Closes the selected window, as the close button on
-                        // its card does.
-                        const card = repeater.itemAt(tabBox.currentIndex);
-                        if (card && card.canClose) {
-                            tabBox.model.close(tabBox.currentIndex);
-                        }
-                        event.accepted = true;
-                        return;
-                    } else {
-                        return;
-                    }
-                    tabBox.currentIndex = next;
-                    event.accepted = true;
-                }
+                Keys.onPressed: event => tabBox.keyPressed(event)
+                Component.onCompleted: tabBox.panel = panel
+                Component.onDestruction: if (tabBox.panel === panel) tabBox.panel = null
 
                 Flickable {
                     id: scroller
@@ -250,7 +269,7 @@ KWin.TabBoxSwitcher {
                     // there is nothing to release, so Enter confirms instead.
                     text: tabBox.noModifierGrab
                           ? qsTr("Use the arrow keys to move along. Press Enter to switch.")
-                          : qsTr("Hold Alt and press Tab to move along. Release to switch.")
+                          : qsTr("Hold Alt and press Tab to move along, Shift+Tab or the arrow keys to go back. Release to switch.")
                     color: UI.Style.inkMuted
                     size: 12
                 }

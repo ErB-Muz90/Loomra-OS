@@ -3959,8 +3959,8 @@
             <translation>Liikumiseks kasuta nooleklahve. Vahetamiseks vajuta Enter.</translation>
         </message>
         <message>
-            <source>Hold Alt and press Tab to move along. Release to switch.</source>
-            <translation>Hoia all Alt ja liikumiseks vajuta Tab. Vahetamiseks lase lahti.</translation>
+            <source>Hold Alt and press Tab to move along, Shift+Tab or the arrow keys to go back. Release to switch.</source>
+            <translation>Hoia all Alt ja edasi liikumiseks vajuta Tab, tagasi liikumiseks Shift+Tab või nooleklahve. Vahetamiseks lase lahti.</translation>
         </message>
         <message>
             <source>Settings is missing</source>

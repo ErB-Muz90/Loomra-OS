@@ -3957,8 +3957,8 @@
             <translation>İlerlemek için ok tuşlarını kullanın. Geçmek için Enter'a basın.</translation>
         </message>
         <message>
-            <source>Hold Alt and press Tab to move along. Release to switch.</source>
-            <translation>İlerlemek için Alt tuşunu basılı tutup Tab'a basın. Geçmek için bırakın.</translation>
+            <source>Hold Alt and press Tab to move along, Shift+Tab or the arrow keys to go back. Release to switch.</source>
+            <translation>İlerlemek için Alt tuşunu basılı tutup Tab'a, geri gitmek için Shift+Tab'a veya ok tuşlarına basın. Geçmek için bırakın.</translation>
         </message>
         <message>
             <source>Settings is missing</source>

@@ -3959,8 +3959,8 @@
             <translation>ముందుకు వెళ్లడానికి బాణం కీలను ఉపయోగించండి. మార్చడానికి Enter నొక్కండి.</translation>
         </message>
         <message>
-            <source>Hold Alt and press Tab to move along. Release to switch.</source>
-            <translation>Alt నొక్కి ఉంచి, ముందుకు వెళ్లడానికి Tab నొక్కండి. మార్చడానికి వదలండి.</translation>
+            <source>Hold Alt and press Tab to move along, Shift+Tab or the arrow keys to go back. Release to switch.</source>
+            <translation>Alt నొక్కి ఉంచి, ముందుకు వెళ్లడానికి Tab, వెనక్కి వెళ్లడానికి Shift+Tab లేదా బాణం కీలు నొక్కండి. మార్చడానికి వదలండి.</translation>
         </message>
         <message>
             <source>Settings is missing</source>

@@ -3959,8 +3959,8 @@
             <translation>पुढे जाण्यासाठी ॲरो की वापरा. बदलण्यासाठी Enter दाबा.</translation>
         </message>
         <message>
-            <source>Hold Alt and press Tab to move along. Release to switch.</source>
-            <translation>Alt धरून ठेवा आणि पुढे जाण्यासाठी Tab दाबा. बदलण्यासाठी सोडा.</translation>
+            <source>Hold Alt and press Tab to move along, Shift+Tab or the arrow keys to go back. Release to switch.</source>
+            <translation>Alt धरून ठेवा आणि पुढे जाण्यासाठी Tab दाबा, मागे जाण्यासाठी Shift+Tab किंवा बाण कळा. बदलण्यासाठी सोडा.</translation>
         </message>
         <message>
             <source>Settings is missing</source>

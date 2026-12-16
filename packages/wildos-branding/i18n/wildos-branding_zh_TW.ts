@@ -3957,8 +3957,8 @@
             <translation>使用方向鍵移動，按 Enter 切換。</translation>
         </message>
         <message>
-            <source>Hold Alt and press Tab to move along. Release to switch.</source>
-            <translation>按住 Alt 並按 Tab 移動，放開即可切換。</translation>
+            <source>Hold Alt and press Tab to move along, Shift+Tab or the arrow keys to go back. Release to switch.</source>
+            <translation>按住 Alt 並按 Tab 向前移動，按 Shift+Tab 或方向鍵向後移動，放開即可切換。</translation>
         </message>
         <message>
             <source>Settings is missing</source>

@@ -3959,8 +3959,8 @@
             <translation>Navigieren Sie mit den Pfeiltasten. Drücken Sie die Eingabetaste, um zu wechseln.</translation>
         </message>
         <message>
-            <source>Hold Alt and press Tab to move along. Release to switch.</source>
-            <translation>Halten Sie Alt gedrückt und drücken Sie Tab, um weiterzugehen. Zum Wechseln loslassen.</translation>
+            <source>Hold Alt and press Tab to move along, Shift+Tab or the arrow keys to go back. Release to switch.</source>
+            <translation>Halten Sie Alt gedrückt und drücken Sie Tab, um weiterzugehen, oder Umschalt+Tab bzw. die Pfeiltasten, um zurückzugehen. Zum Wechseln loslassen.</translation>
         </message>
         <message>
             <source>Settings is missing</source>

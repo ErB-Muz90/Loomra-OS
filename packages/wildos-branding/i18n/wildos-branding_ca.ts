@@ -3959,8 +3959,8 @@
             <translation>Fes servir les tecles de fletxa per desplaçar-te. Prem Retorn per canviar.</translation>
         </message>
         <message>
-            <source>Hold Alt and press Tab to move along. Release to switch.</source>
-            <translation>Mantén premuda Alt i prem Tab per desplaçar-te. Deixa anar per canviar.</translation>
+            <source>Hold Alt and press Tab to move along, Shift+Tab or the arrow keys to go back. Release to switch.</source>
+            <translation>Mantén premuda Alt i prem Tab per avançar, o Maj+Tab o les fletxes per tornar enrere. Deixa anar per canviar.</translation>
         </message>
         <message>
             <source>Settings is missing</source>

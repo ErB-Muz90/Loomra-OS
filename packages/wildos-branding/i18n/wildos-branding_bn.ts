@@ -3959,8 +3959,8 @@
             <translation>এগোতে অ্যারো কী ব্যবহার করুন। পরিবর্তন করতে Enter চাপুন।</translation>
         </message>
         <message>
-            <source>Hold Alt and press Tab to move along. Release to switch.</source>
-            <translation>Alt ধরে রেখে Tab চেপে এগিয়ে যান। পরিবর্তন করতে ছেড়ে দিন।</translation>
+            <source>Hold Alt and press Tab to move along, Shift+Tab or the arrow keys to go back. Release to switch.</source>
+            <translation>Alt ধরে রেখে Tab চেপে এগিয়ে যান, পিছনে যেতে Shift+Tab বা তীর কী চাপুন। পরিবর্তন করতে ছেড়ে দিন।</translation>
         </message>
         <message>
             <source>Settings is missing</source>

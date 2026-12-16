@@ -9,7 +9,7 @@ wildos-branding (0.1.208) trixie; urgency=medium
     before they scroll, and more files under More.
   * The resize pointer on Start's edges now does what it shows: before,
     the edges offered a resize that Start would not take.
-  * The arrow keys move through the Alt+Tab switcher again, and its hint
+  * The arrow keys move through the Alt+Tab switcher, and its hint
     says Shift+Tab goes back.
 
  -- Wild OS Developers <dev@wildos.io>  Wed, 16 Dec 2026 16:05:02 +0000

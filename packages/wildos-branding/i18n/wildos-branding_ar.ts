@@ -3967,8 +3967,8 @@
             <translation>استخدم مفاتيح الأسهم للتنقل. اضغط Enter للتبديل.</translation>
         </message>
         <message>
-            <source>Hold Alt and press Tab to move along. Release to switch.</source>
-            <translation>اضغط مع الاستمرار على Alt ثم اضغط Tab للتنقل. حرّرهما للتبديل.</translation>
+            <source>Hold Alt and press Tab to move along, Shift+Tab or the arrow keys to go back. Release to switch.</source>
+            <translation>اضغط مع الاستمرار على Alt ثم اضغط Tab للتنقل، أو Shift+Tab أو مفاتيح الأسهم للرجوع. حرّرهما للتبديل.</translation>
         </message>
         <message>
             <source>Settings is missing</source>

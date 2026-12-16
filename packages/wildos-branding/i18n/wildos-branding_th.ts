@@ -3957,8 +3957,8 @@
             <translation>ใช้แป้นลูกศรเพื่อเลื่อนไป กด Enter เพื่อสลับ</translation>
         </message>
         <message>
-            <source>Hold Alt and press Tab to move along. Release to switch.</source>
-            <translation>กด Alt ค้างไว้แล้วกด Tab เพื่อเลื่อนไป ปล่อยเพื่อสลับ</translation>
+            <source>Hold Alt and press Tab to move along, Shift+Tab or the arrow keys to go back. Release to switch.</source>
+            <translation>กด Alt ค้างไว้แล้วกด Tab เพื่อเลื่อนไป หรือกด Shift+Tab หรือปุ่มลูกศรเพื่อย้อนกลับ ปล่อยเพื่อสลับ</translation>
         </message>
         <message>
             <source>Settings is missing</source>

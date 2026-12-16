@@ -3959,8 +3959,8 @@
             <translation>Utilize as teclas de seta para avançar. Prima Enter para mudar.</translation>
         </message>
         <message>
-            <source>Hold Alt and press Tab to move along. Release to switch.</source>
-            <translation>Mantenha Alt premido e prima Tab para avançar. Solte para mudar.</translation>
+            <source>Hold Alt and press Tab to move along, Shift+Tab or the arrow keys to go back. Release to switch.</source>
+            <translation>Mantenha Alt premido e prima Tab para avançar, ou Shift+Tab ou as setas para recuar. Solte para mudar.</translation>
         </message>
         <message>
             <source>Settings is missing</source>

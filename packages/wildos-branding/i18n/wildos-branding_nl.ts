@@ -3959,8 +3959,8 @@
             <translation>Gebruik de pijltoetsen om verder te gaan. Druk op Enter om te wisselen.</translation>
         </message>
         <message>
-            <source>Hold Alt and press Tab to move along. Release to switch.</source>
-            <translation>Houd Alt ingedrukt en druk op Tab om verder te gaan. Laat los om te wisselen.</translation>
+            <source>Hold Alt and press Tab to move along, Shift+Tab or the arrow keys to go back. Release to switch.</source>
+            <translation>Houd Alt ingedrukt en druk op Tab om verder te gaan, of op Shift+Tab of de pijltoetsen om terug te gaan. Laat los om te wisselen.</translation>
         </message>
         <message>
             <source>Settings is missing</source>

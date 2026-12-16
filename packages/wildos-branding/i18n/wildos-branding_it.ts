@@ -3959,8 +3959,8 @@
             <translation>Usa i tasti freccia per spostarti. Premi Invio per passare alla finestra.</translation>
         </message>
         <message>
-            <source>Hold Alt and press Tab to move along. Release to switch.</source>
-            <translation>Tieni premuto Alt e premi Tab per spostarti. Rilascia per passare alla finestra.</translation>
+            <source>Hold Alt and press Tab to move along, Shift+Tab or the arrow keys to go back. Release to switch.</source>
+            <translation>Tieni premuto Alt e premi Tab per andare avanti, Maiusc+Tab o le frecce per tornare indietro. Rilascia per passare alla finestra.</translation>
         </message>
         <message>
             <source>Settings is missing</source>

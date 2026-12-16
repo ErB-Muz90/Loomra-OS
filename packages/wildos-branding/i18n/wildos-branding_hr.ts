@@ -3961,8 +3961,8 @@
             <translation>Strelicama se pomičite. Pritisnite Enter za prebacivanje.</translation>
         </message>
         <message>
-            <source>Hold Alt and press Tab to move along. Release to switch.</source>
-            <translation>Držite Alt i pritišćite Tab za pomicanje. Pustite za prebacivanje.</translation>
+            <source>Hold Alt and press Tab to move along, Shift+Tab or the arrow keys to go back. Release to switch.</source>
+            <translation>Držite Alt i pritišćite Tab za pomicanje naprijed, a Shift+Tab ili strelice za natrag. Pustite za prebacivanje.</translation>
         </message>
         <message>
             <source>Settings is missing</source>

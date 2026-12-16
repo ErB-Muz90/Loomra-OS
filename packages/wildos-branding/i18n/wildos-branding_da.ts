@@ -3959,8 +3959,8 @@
             <translation>Brug piletasterne til at flytte. Tryk på Enter for at skifte.</translation>
         </message>
         <message>
-            <source>Hold Alt and press Tab to move along. Release to switch.</source>
-            <translation>Hold Alt nede, og tryk på Tab for at flytte. Slip for at skifte.</translation>
+            <source>Hold Alt and press Tab to move along, Shift+Tab or the arrow keys to go back. Release to switch.</source>
+            <translation>Hold Alt nede, og tryk på Tab for at gå frem, eller Shift+Tab eller piletasterne for at gå tilbage. Slip for at skifte.</translation>
         </message>
         <message>
             <source>Settings is missing</source>

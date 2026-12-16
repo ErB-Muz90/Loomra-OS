@@ -3959,8 +3959,8 @@
             <translation>Liiku nuolinäppäimillä. Vaihda painamalla Enter.</translation>
         </message>
         <message>
-            <source>Hold Alt and press Tab to move along. Release to switch.</source>
-            <translation>Pidä Alt-näppäin alhaalla ja liiku painamalla Tab. Vaihda vapauttamalla.</translation>
+            <source>Hold Alt and press Tab to move along, Shift+Tab or the arrow keys to go back. Release to switch.</source>
+            <translation>Pidä Alt-näppäin alhaalla ja siirry eteenpäin Tabilla, taaksepäin Vaihto+Tabilla tai nuolinäppäimillä. Vaihda vapauttamalla.</translation>
         </message>
         <message>
             <source>Settings is missing</source>
