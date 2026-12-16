@@ -6,6 +6,8 @@ wildos-winmode (0.3.52) trixie; urgency=medium
     "taking longer than usual" only appears when a step really is.
   * An app whose main window Windows kept hidden is shown once its loading
     window has waited for it long enough.
+  * An app cancelled while Windows was still starting no longer opens
+    once Windows is ready.
   * An app counts as opened only once its window is on screen and takes
     input. One that Windows kept hidden, or that closed first, is no longer
     recorded as a fast success.

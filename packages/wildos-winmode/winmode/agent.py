@@ -811,6 +811,8 @@ class Agent:
         self.finish_launch(launch, result, reason, window_id, seconds)
         if result == "failed" and reason == "hidden" and window_id:
             self.show_hidden(launch, window_id)
+        if result == "failed" and reason == "cancelled":
+            self.drop_cancelled(launch)
 
     def show_hidden(self, launch, window_id):
         """The app's main window exists in Windows but Windows keeps it
@@ -820,6 +822,15 @@ class Agent:
             self.launch_log(launch, f"asked Windows to show hidden window {int(window_id):08x}:", json.dumps(reply))
         self.call_json("GuestRequest", (json.dumps({"type": "show", "hwnd": int(window_id), "program": launch["path"]}),),
                        "(s)", answered, timeout=10)
+
+    def drop_cancelled(self, launch):
+        """Cancelled while still waiting for Windows to wake: it never starts
+        (a client spawned later would not know it was cancelled)."""
+        for item in list(self.queue):
+            if item[6] == launch["id"]:
+                self.queue.remove(item)
+                self.launch_log(launch, "cancelled before Windows was awake; not started")
+                item[5]("")
 
     def finish_launch(self, launch, result, reason="", window_id=0, seconds=None, message=""):
         """The launch's result, recorded. A later one (failed, then the app
@@ -1291,6 +1302,9 @@ class Agent:
         deadline = time.monotonic() + SESSION_WAIT
 
         def attempt():
+            if launch and launch["result"] == "failed" and launch.get("reason") == "cancelled":
+                done("")
+                return
             if not self.conn.running:
                 # The connection ended while this launch waited for its session
                 # (the last app was closed just as this one was opened, and

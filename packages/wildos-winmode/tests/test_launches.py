@@ -68,6 +68,34 @@ class RdpArguments(unittest.TestCase):
         self.assertEqual(args[:4], ["--launch-id", "3fa9c01b", "--stage", "starting"])
         self.assertNotIn("--reason", args)
 
+    def test_a_client_that_ended_before_its_arguments_is_replaced(self):
+        d = tempfile.mkdtemp()
+        c = rdp.Connection(lambda o: None, lambda: None, os.path.join(d, "connection.log"))
+        started = []
+
+        class Pipe:
+            def __init__(self, broken):
+                self.broken = broken
+
+            def write(self, data):
+                if self.broken:
+                    raise BrokenPipeError()
+                started.append(data)
+
+            def close(self):
+                pass
+
+        def popen(cmd, env):
+            c.proc = SimpleNamespace(stdin=Pipe(broken=False), poll=lambda: None)
+            cmds.append(cmd)
+        cmds = []
+        c.proc, c.waiting = SimpleNamespace(stdin=Pipe(True), poll=lambda: None), True
+        c._popen = popen
+        with mock.patch.object(rdp.GLib, "get_monotonic_time", lambda: 1):
+            c.start(["/v:x"], "pw")
+        self.assertEqual(len(cmds), 1)
+        self.assertEqual(started, [b"/v:x\n/p:pw\n"])
+
     def test_five_old_connection_logs_are_kept(self):
         d = tempfile.mkdtemp()
         log = os.path.join(d, "connection.log")
@@ -191,6 +219,15 @@ class AgentLaunches(unittest.TestCase):
         a.launch(r"C:\firefox.exe", [], "Firefox", "firefox", lambda m: None)
         a.asked[0][2]({"ok": False, "unanswered": True, "error": "GDBus.Error:org.freedesktop.DBus.Error.UnknownMethod: WakeLaunch"})
         self.assertEqual(a.asked[1][0], "Wake")
+
+    def test_cancelled_while_windows_wakes_never_starts(self):
+        a = self.agent()
+        out = []
+        a.launch(r"C:\firefox.exe", [], "Firefox", "firefox", out.append)
+        (lid, _), = a.pending.items()
+        a.remote_result(lid, "failed", "cancelled", 0, 3.0)
+        self.assertEqual(a.queue, [])
+        self.assertEqual(out, [""])
 
     def test_a_hidden_main_window_is_shown_by_wild_guest(self):
         a = self.agent("Running", Conn(True, True))

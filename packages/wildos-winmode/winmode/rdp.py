@@ -295,8 +295,17 @@ class Connection:
             self.waiting = False
             self._popen([self.native_client, *(["--desktop"] if self.desktop else []), "/args-from:stdin"], env)
         self.waiting = False
-        self.proc.stdin.write(("\n".join(args + [f"/p:{password}"]) + "\n").encode())
-        self.proc.stdin.close()
+        text = ("\n".join(args + [f"/p:{password}"]) + "\n").encode()
+        try:
+            self.proc.stdin.write(text)
+            self.proc.stdin.close()
+        except BrokenPipeError:
+            # The client started for the loading window ended by itself
+            # before its arguments came (its window was closed, or it waited
+            # too long): a new one connects.
+            self._popen([self.native_client, *(["--desktop"] if self.desktop else []), "/args-from:stdin"], env)
+            self.proc.stdin.write(text)
+            self.proc.stdin.close()
         self.started = GLib.get_monotonic_time()
         self.on_change(True)
 
