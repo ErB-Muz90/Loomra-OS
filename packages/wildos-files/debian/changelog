@@ -1,3 +1,11 @@
+wildos-files (0.1.56) trixie; urgency=medium
+
+  * The pointer shows a resize arrow over the lines between the column
+    headers in Details, the edge of the sidebar and the edge of the
+    Details and Preview panes.
+
+ -- Wild OS Developers <dev@wildos.io>  Wed, 16 Dec 2026 18:56:00 +0000
+
 wildos-files (0.1.55) trixie; urgency=medium
 
   * Translations for the new wording in every language.

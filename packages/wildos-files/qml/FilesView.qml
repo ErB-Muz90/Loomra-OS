@@ -1958,11 +1958,12 @@ Item {
         onActivated: sidebar.focused || !sidebar.visible ? root.focusContent() : sidebar.takeFocus()
     }
 
-    // Mouse back and forward buttons.
-    MouseArea {
-        anchors.fill: parent
+    // Mouse back and forward buttons. A handler, not a MouseArea over
+    // everything: every MouseArea claims the pointer shape where it lies,
+    // so one on top kept the arrow over the column and pane dividers.
+    TapHandler {
         acceptedButtons: Qt.BackButton | Qt.ForwardButton
-        onClicked: mouse => mouse.button === Qt.BackButton ? root.folder.back() : root.folder.forward()
+        onTapped: (point, button) => button === Qt.BackButton ? root.folder.back() : root.folder.forward()
     }
 
     // Overlays
