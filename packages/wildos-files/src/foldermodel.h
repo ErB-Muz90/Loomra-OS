@@ -1,5 +1,7 @@
 #pragma once
 
+#include "searchquery.h"
+
 #include <KFileItem>
 #include <QAbstractListModel>
 #include <QCollator>
@@ -12,6 +14,8 @@
 #include <QUrl>
 
 class KCoreDirLister;
+class SearchJob;
+struct SearchHit;
 class KJob;
 namespace KIO
 {
@@ -58,6 +62,10 @@ class FolderModel : public QAbstractListModel
     Q_PROPERTY(bool sortDescending READ sortDescending WRITE setSortDescending NOTIFY sortChanged)
     Q_PROPERTY(QString searchText READ searchText WRITE setSearchText NOTIFY searchTextChanged)
     Q_PROPERTY(bool searching READ searching NOTIFY searchingChanged)
+    // The last search walked the folders and stopped at searchLimit
+    // results rather than run on.
+    Q_PROPERTY(bool searchLimited READ searchLimited NOTIFY searchingChanged)
+    Q_PROPERTY(int searchLimit READ searchLimit CONSTANT)
     Q_PROPERTY(QString viewMode READ viewMode WRITE setViewMode NOTIFY viewModeChanged)
     // Group by, as in File Explorer: 0 none, 1 name, 2 date modified, 3 type,
     // 4 size. Groups show in Details, so choosing one there switches to it.
@@ -136,7 +144,9 @@ public:
     void setSortDescending(bool descending);
     QString searchText() const { return m_searchText; }
     void setSearchText(const QString &text);
-    bool searching() const { return m_searchJob != nullptr; }
+    bool searching() const;
+    bool searchLimited() const { return m_searchLimited; }
+    int searchLimit() const;
     QString viewMode() const;
     void setViewMode(const QString &mode);
     int groupBy() const { return m_groupBy; }
@@ -283,7 +293,7 @@ private:
     void onRefreshItems(const QList<QPair<KFileItem, KFileItem>> &items);
     void onCompleted();
     void onJobError(KIO::Job *job);
-    void onSearchEntries(KIO::Job *job, const QList<KIO::UDSEntry> &entries);
+    void onSearchFound(const QList<SearchHit> &hits);
 
     KCoreDirLister *m_lister;
     QUrl m_url;
@@ -303,7 +313,15 @@ private:
     QString m_errorDetail;
     bool m_denied = false;
     QString m_searchText;
-    QPointer<KIO::ListJob> m_searchJob;
+    SearchQuery m_query;
+    QPointer<SearchJob> m_searchJob;
+    bool m_searchLimited = false;
+    // Files straight inside the folder that only the search could match
+    // (by what they say inside, or through the index).
+    QSet<QUrl> m_searchHits;
+    // Whether a name that does not match could still match by what the
+    // file says inside, so the search has to answer for it.
+    bool m_searchReadsContents = false;
     QTimer m_searchDelay;
     QSet<QUrl> m_pending;
     QUrl m_pendingRename;

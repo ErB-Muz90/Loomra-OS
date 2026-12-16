@@ -54,6 +54,12 @@ Item {
             font.pixelSize: UI.Style.px(12)
             color: UI.Style.inkStatus
         }
+        UI.Label {
+            visible: status.folder && !status.folder.searching && status.folder.searchLimited && status.folder.searchText.length > 0
+            text: status.folder ? qsTr("Showing the first %L1 results. Add words or filters to narrow the search.").arg(status.folder.searchLimit) : ""
+            font.pixelSize: UI.Style.px(12)
+            color: UI.Style.inkStatus
+        }
     }
 
     Row {

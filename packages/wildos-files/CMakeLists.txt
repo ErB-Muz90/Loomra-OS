@@ -57,6 +57,8 @@ qt_add_qml_module(wildos-files
         src/protectionops.cpp
         src/safeboxplan.cpp src/safeboxplan.h
         src/tabdrag.cpp src/tabdrag.h
+        src/searchquery.cpp src/searchquery.h
+        src/searchengine.cpp src/searchengine.h
 )
 
 target_include_directories(wildos-files PRIVATE ${CMAKE_CURRENT_SOURCE_DIR}/src)
@@ -85,6 +87,10 @@ if(WILDOS_FILES_TESTS)
     target_include_directories(safetransfer-test PRIVATE ${CMAKE_CURRENT_SOURCE_DIR}/src)
     target_link_libraries(safetransfer-test PRIVATE Qt6::Core Qt6::Test KF6::KIOCore KF6::I18n)
     add_test(NAME safetransfer COMMAND safetransfer-test)
+    qt_add_executable(searchquery-test tests/searchquery_test.cpp src/searchquery.cpp)
+    target_include_directories(searchquery-test PRIVATE ${CMAKE_CURRENT_SOURCE_DIR}/src)
+    target_link_libraries(searchquery-test PRIVATE Qt6::Core Qt6::Test)
+    add_test(NAME searchquery COMMAND searchquery-test)
 endif()
 
 install(TARGETS wildos-files wildos-safebox RUNTIME DESTINATION ${CMAKE_INSTALL_BINDIR})

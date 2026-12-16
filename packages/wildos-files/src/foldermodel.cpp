@@ -4,6 +4,7 @@
 #include "fileops.h"
 #include "format.h"
 #include "home.h"
+#include "searchengine.h"
 #include "settings.h"
 
 #include <KCoreDirLister>
@@ -33,8 +34,6 @@
 namespace
 {
 enum Kind { FolderKind, BinKind, ComputerKind };
-
-constexpr int searchLimit = 5000;
 
 QString homePath()
 {
@@ -353,6 +352,12 @@ FolderModel::FolderModel(QObject *parent)
     m_searchDelay.setSingleShot(true);
     m_searchDelay.setInterval(250);
     connect(&m_searchDelay, &QTimer::timeout, this, &FolderModel::startSearch);
+    connect(SearchOptions::instance(), &SearchOptions::fileContentsChanged, this, [this] {
+        if (!m_searchText.isEmpty()) {
+            const QString text = std::exchange(m_searchText, QString());
+            setSearchText(text);
+        }
+    });
 }
 
 FolderModel::~FolderModel()
@@ -1142,6 +1147,9 @@ void FolderModel::navigate(const QUrl &target, bool record)
 
     stopSearch();
     m_searchText.clear();
+    m_query = SearchQuery();
+    m_searchHits.clear();
+    m_searchLimited = false;
     m_deep.clear();
     m_base.clear();
     m_url = url;
@@ -1490,7 +1498,31 @@ bool FolderModel::lessThan(const Entry &a, const Entry &b) const
 
 bool FolderModel::matchesSearch(const Entry &e) const
 {
-    return m_searchText.isEmpty() || e.name.contains(m_searchText, Qt::CaseInsensitive) || e.fileName.contains(m_searchText, Qt::CaseInsensitive);
+    if (m_searchText.isEmpty()) {
+        return true;
+    }
+    if (m_searchHits.contains(e.url)) {
+        return true;
+    }
+    SearchItem item = searchItemFor(e.item);
+    item.displayName = e.name;
+    SearchQuery::Reader reader;
+    if (!m_searchReadsContents) {
+        reader.contains = [](const QString &) {
+            return false;
+        };
+    }
+    return m_query.match(item, &reader) == SearchMatch::Yes;
+}
+
+bool FolderModel::searching() const
+{
+    return m_searchJob != nullptr;
+}
+
+int FolderModel::searchLimit() const
+{
+    return SearchJob::walkLimit;
 }
 
 void FolderModel::rebuild()
@@ -1530,11 +1562,8 @@ void FolderModel::rebuild()
                 rows.last().col3 = here;
             }
         }
-        for (const Entry &e : std::as_const(m_deep)) {
-            if (matchesSearch(e)) {
-                rows.append(e);
-            }
-        }
+        // The search has already chosen these.
+        rows.append(m_deep);
     }
     if (!isHome(m_url)) {
         for (Entry &e : rows) {
@@ -1924,8 +1953,15 @@ void FolderModel::setSearchText(const QString &text)
     }
     const bool wasEmpty = m_searchText.isEmpty();
     m_searchText = text;
+    m_query = SearchQuery::parse(text);
     stopSearch();
     m_deep.clear();
+    m_searchHits.clear();
+    m_searchReadsContents = !text.isEmpty() && (SearchOptions::instance()->fileContents() || SearchJob::indexCovers(m_url, false));
+    if (m_searchLimited) {
+        m_searchLimited = false;
+        Q_EMIT searchingChanged();
+    }
     rebuild();
     Q_EMIT searchTextChanged();
     if (wasEmpty != text.isEmpty()) {
@@ -1940,17 +1976,24 @@ void FolderModel::startSearch()
 {
     stopSearch();
     m_deep.clear();
+    m_searchHits.clear();
+    m_searchLimited = false;
     if (m_searchText.isEmpty()) {
         return;
     }
-    // Windows searches the folders inside the current one too. KIO lists
-    // the whole tree in the background; matches stream in as found.
-    m_searchJob = KIO::listRecursive(m_url, KIO::HideProgressInfo, Settings::instance()->showHidden() ? KIO::ListJob::ListFlags(KIO::ListJob::ListFlag::IncludeHidden) : KIO::ListJob::ListFlags());
-    connect(m_searchJob, &KIO::ListJob::entries, this, &FolderModel::onSearchEntries);
-    connect(m_searchJob, &KJob::result, this, [this] {
+    // Windows searches the folders inside the current one too, through
+    // the index where there is one; matches stream in as found.
+    m_searchJob = new SearchJob(m_url, m_searchText, SearchOptions::instance()->fileContents(), Settings::instance()->showHidden(), this);
+    connect(m_searchJob, &SearchJob::found, this, &FolderModel::onSearchFound);
+    connect(m_searchJob, &SearchJob::finished, this, [this] {
+        m_searchLimited = m_searchJob && m_searchJob->limited();
+        if (m_searchJob) {
+            m_searchJob->deleteLater();
+        }
         m_searchJob = nullptr;
         Q_EMIT searchingChanged();
     });
+    m_searchJob->start();
     Q_EMIT searchingChanged();
 }
 
@@ -1959,41 +2002,27 @@ void FolderModel::stopSearch()
     m_searchDelay.stop();
     if (m_searchJob) {
         m_searchJob->disconnect(this);
-        m_searchJob->kill();
+        delete m_searchJob;
         m_searchJob = nullptr;
         Q_EMIT searchingChanged();
     }
 }
 
-void FolderModel::onSearchEntries(KIO::Job *, const QList<KIO::UDSEntry> &entries)
+void FolderModel::onSearchFound(const QList<SearchHit> &hits)
 {
     bool added = false;
-    const QString base = m_url.path().endsWith(QLatin1Char('/')) ? m_url.path() : m_url.path() + QLatin1Char('/');
-    for (const KIO::UDSEntry &entry : entries) {
-        const QString relative = entry.stringValue(KIO::UDSEntry::UDS_NAME);
-        const auto slash = relative.lastIndexOf(QLatin1Char('/'));
-        // Direct children are already in the listing.
-        if (slash < 0 || relative == QStringLiteral(".") || relative == QStringLiteral("..")) {
+    for (const SearchHit &hit : hits) {
+        if (hit.relativeDir.isEmpty()) {
+            // Straight inside the folder: already listed, so the search
+            // only says it belongs in the results.
+            if (!m_searchHits.contains(hit.item.url())) {
+                m_searchHits.insert(hit.item.url());
+                added = true;
+            }
             continue;
         }
-        const QString leaf = relative.mid(slash + 1);
-        if (isSystemItem(leaf) || relative.startsWith(QStringLiteral("$RECYCLE.BIN/"), Qt::CaseInsensitive) || relative.contains(QStringLiteral("/$RECYCLE.BIN/"), Qt::CaseInsensitive)) {
-            continue;
-        }
-        if (!leaf.contains(m_searchText, Qt::CaseInsensitive)) {
-            continue;
-        }
-        QUrl url = m_url;
-        url.setPath(base + relative);
-        KIO::UDSEntry copy = entry;
-        copy.replace(KIO::UDSEntry::UDS_NAME, leaf);
-        const KFileItem item(copy, url, false, false);
-        m_deep.append(makeEntry(item, relative.left(slash)));
+        m_deep.append(makeEntry(hit.item, hit.relativeDir));
         added = true;
-        if (m_deep.size() >= searchLimit) {
-            stopSearch();
-            break;
-        }
     }
     if (added) {
         rebuild();
