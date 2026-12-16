@@ -1,0 +1,354 @@
+Description: Round object handles and a rotate handle, as in Office
+ LibreOffice draws the handles around a selected object as small coloured
+ squares, and rotating needs a second click on the object to switch them to
+ rotation mode. Office draws round white handles and keeps a rotate handle
+ above the object.
+ The eight frame handles are now round, white, 10 px across with a 1.5 px
+ ring in the accent colour (bigger where big handles are asked for), drawn
+ in screen pixels at any zoom. Selections that can be rotated get a round
+ handle with a turning arrow 24 px beyond the top middle handle, along the
+ object's own up direction; dragging it rotates the selection about its
+ centre (SdrDragRotate, with the usual angle snapping). Writer keeps its own
+ frame dragging, so it gets the round handles but no rotate handle.
+ Rotation mode and its red handles are unchanged.
+Author: Wild OS Developers <dev@wildos.io>
+Forwarded: not-needed
+
+--- a/svx/inc/wildosrotatehdl.hxx
++++ b/svx/inc/wildosrotatehdl.hxx
+@@ -0,0 +1,28 @@
++/* -*- Mode: C++; tab-width: 4; indent-tabs-mode: nil; c-basic-offset: 4 -*- */
++/*
++ * This Source Code Form is subject to the terms of the Mozilla Public
++ * License, v. 2.0. If a copy of the MPL was not distributed with this
++ * file, You can obtain one at http://mozilla.org/MPL/2.0/.
++ */
++
++#pragma once
++
++#include <basegfx/vector/b2dvector.hxx>
++#include <svx/svdhdl.hxx>
++
++// Wild OS: the round arrow above a selected object, as in Office. Dragging
++// it rotates the selection about its centre, with no second click into
++// LibreOffice's rotation mode. It sits a fixed number of pixels beyond the
++// top middle handle, in the direction away from the object.
++class WildOSRotateHdl final : public SdrHdl
++{
++    basegfx::B2DVector maDir;
++
++    virtual void CreateB2dIAObject() override;
++
++public:
++    WildOSRotateHdl(const Point& rTopMiddle, const basegfx::B2DVector& rDir);
++    virtual PointerStyle GetPointer() const override;
++};
++
++/* vim:set shiftwidth=4 softtabstop=4 expandtab: */
+--- a/svx/source/svdraw/svddrgv.cxx
++++ b/svx/source/svdraw/svddrgv.cxx
+@@ -41,6 +41,7 @@
+ #include <sfx2/objsh.hxx>
+ #include <sfx2/viewsh.hxx>
+ #include <svl/cryptosign.hxx>
++#include <wildosrotatehdl.hxx>
+ 
+ using namespace sdr;
+ 
+@@ -258,6 +259,14 @@
+         {
+             mpCurrentSdrDragMethod.reset(new SdrDragMovHdl(*this));
+         }
++        else if (dynamic_cast<WildOSRotateHdl*>(pHdl))
++        {
++            // Wild OS: the rotate handle turns the selection about its
++            // centre whatever the drag mode.
++            if (!IsRotateAllowed(true))
++                return false;
++            mpCurrentSdrDragMethod.reset(new SdrDragRotate(*this));
++        }
+         else if(!bNotDraggable)
+         {
+             switch (meDragMode)
+--- a/svx/source/svdraw/svdhdl.cxx
++++ b/svx/source/svdraw/svdhdl.cxx
+@@ -65,8 +65,173 @@
+ #include <drawinglayer/primitive2d/maskprimitive2d.hxx>
+ #include <drawinglayer/primitive2d/unifiedtransparenceprimitive2d.hxx>
+ #include <svtools/optionsdrawinglayer.hxx>
++#include <drawinglayer/attribute/lineattribute.hxx>
++#include <drawinglayer/primitive2d/PolyPolygonColorPrimitive2D.hxx>
++#include <drawinglayer/primitive2d/PolyPolygonStrokePrimitive2D.hxx>
++#include <drawinglayer/primitive2d/groupprimitive2d.hxx>
++#include <drawinglayer/primitive2d/primitivetools2d.hxx>
++#include <drawinglayer/primitive2d/drawinglayer_primitivetypes2d.hxx>
+ #include <memory>
+ #include <bitmaps.hlst>
++#include <wildosrotatehdl.hxx>
++
++namespace
++{
++// Wild OS: the handles around a selected object are round and white with an
++// accent ring, as in Office, rather than small coloured squares. Sizes are in
++// screen pixels, so they stay the same at any zoom.
++class WildOSHandlePrimitive final : public drawinglayer::primitive2d::DiscreteMetricDependentPrimitive2D
++{
++    basegfx::B2DPoint maPosition;
++    double mfRadius;
++    double mfRing;
++    basegfx::BColor maRing;
++
++    virtual drawinglayer::primitive2d::Primitive2DReference
++    create2DDecomposition(const drawinglayer::geometry::ViewInformation2D&) const override
++    {
++        if (getDiscreteUnit() <= 0.0)
++            return nullptr;
++        basegfx::B2DPolyPolygon aCircle(basegfx::utils::createPolygonFromCircle(
++            maPosition, mfRadius * getDiscreteUnit()));
++        const drawinglayer::primitive2d::Primitive2DReference xFill(
++            new drawinglayer::primitive2d::PolyPolygonColorPrimitive2D(
++                basegfx::B2DPolyPolygon(aCircle), basegfx::BColor(1.0, 1.0, 1.0)));
++        const drawinglayer::primitive2d::Primitive2DReference xRing(
++            new drawinglayer::primitive2d::PolyPolygonStrokePrimitive2D(
++                std::move(aCircle),
++                drawinglayer::attribute::LineAttribute(maRing, mfRing * getDiscreteUnit())));
++        return new drawinglayer::primitive2d::GroupPrimitive2D(
++            drawinglayer::primitive2d::Primitive2DContainer{ xFill, xRing });
++    }
++
++public:
++    WildOSHandlePrimitive(const basegfx::B2DPoint& rPosition, double fRadius, double fRing,
++                          const basegfx::BColor& rRing)
++        : maPosition(rPosition)
++        , mfRadius(fRadius)
++        , mfRing(fRing)
++        , maRing(rRing)
++    {
++    }
++
++    virtual bool operator==(const drawinglayer::primitive2d::BasePrimitive2D& rPrimitive) const override
++    {
++        if (!DiscreteMetricDependentPrimitive2D::operator==(rPrimitive))
++            return false;
++        const WildOSHandlePrimitive& rOther = static_cast<const WildOSHandlePrimitive&>(rPrimitive);
++        return maPosition == rOther.maPosition && mfRadius == rOther.mfRadius
++               && mfRing == rOther.mfRing && maRing == rOther.maRing;
++    }
++
++    // Outside the ids svx hands out, so no other primitive compares equal.
++    virtual sal_uInt32 getPrimitive2DID() const override { return PRIMITIVE2D_ID_RANGE_SVX | 200; }
++};
++
++// The rotate handle: the same round handle further out, with a turning arrow
++// drawn in it.
++class WildOSRotatePrimitive final : public drawinglayer::primitive2d::DiscreteMetricDependentPrimitive2D
++{
++    basegfx::B2DPoint maPosition;
++    basegfx::B2DVector maDir;
++    basegfx::BColor maRing;
++    double mfScale;
++
++    virtual drawinglayer::primitive2d::Primitive2DReference
++    create2DDecomposition(const drawinglayer::geometry::ViewInformation2D&) const override
++    {
++        const double fUnit = getDiscreteUnit();
++        if (fUnit <= 0.0)
++            return nullptr;
++        const double fPx = fUnit * mfScale;
++        const basegfx::B2DPoint aCentre(maPosition + maDir * (24.0 * fPx));
++        basegfx::B2DPolyPolygon aCircle(basegfx::utils::createPolygonFromCircle(aCentre, 8.0 * fPx));
++        // Three quarters of a turn, with its head at the end.
++        const double fRadius = 4.0 * fPx;
++        basegfx::B2DPolygon aArc(basegfx::utils::createPolygonFromEllipseSegment(
++            aCentre, fRadius, fRadius, 0.25 * M_PI, 2.0 * M_PI));
++        const basegfx::B2DPoint aTip(aCentre + basegfx::B2DVector(fRadius, 0.0));
++        basegfx::B2DPolygon aHead;
++        aHead.append(aTip + basegfx::B2DVector(-2.4 * fPx, -0.6 * fPx));
++        aHead.append(aTip + basegfx::B2DVector(2.4 * fPx, -0.6 * fPx));
++        aHead.append(aTip + basegfx::B2DVector(0.0, 2.6 * fPx));
++        aHead.setClosed(true);
++
++        using namespace drawinglayer::primitive2d;
++        const Primitive2DReference xFill(new PolyPolygonColorPrimitive2D(
++            basegfx::B2DPolyPolygon(aCircle), basegfx::BColor(1.0, 1.0, 1.0)));
++        const Primitive2DReference xRing(new PolyPolygonStrokePrimitive2D(
++            std::move(aCircle), drawinglayer::attribute::LineAttribute(maRing, 1.5 * fPx)));
++        const Primitive2DReference xArc(new PolyPolygonStrokePrimitive2D(
++            basegfx::B2DPolyPolygon(aArc), drawinglayer::attribute::LineAttribute(maRing, 1.4 * fPx)));
++        const Primitive2DReference xHead(
++            new PolyPolygonColorPrimitive2D(basegfx::B2DPolyPolygon(aHead), maRing));
++        return new GroupPrimitive2D(Primitive2DContainer{ xFill, xRing, xArc, xHead });
++    }
++
++public:
++    WildOSRotatePrimitive(const basegfx::B2DPoint& rPosition, const basegfx::B2DVector& rDir,
++                          const basegfx::BColor& rRing, double fScale)
++        : maPosition(rPosition)
++        , maDir(rDir)
++        , maRing(rRing)
++        , mfScale(fScale)
++    {
++    }
++
++    virtual bool operator==(const drawinglayer::primitive2d::BasePrimitive2D& rPrimitive) const override
++    {
++        if (!DiscreteMetricDependentPrimitive2D::operator==(rPrimitive))
++            return false;
++        const WildOSRotatePrimitive& rOther = static_cast<const WildOSRotatePrimitive&>(rPrimitive);
++        return maPosition == rOther.maPosition && maDir == rOther.maDir
++               && maRing == rOther.maRing && mfScale == rOther.mfScale;
++    }
++
++    virtual sal_uInt32 getPrimitive2DID() const override { return PRIMITIVE2D_ID_RANGE_SVX | 201; }
++};
++
++class WildOSRotateOverlay final : public sdr::overlay::OverlayObjectWithBasePosition
++{
++    basegfx::B2DVector maDir;
++    double mfScale;
++
++    virtual drawinglayer::primitive2d::Primitive2DContainer createOverlayObjectPrimitive2DSequence() override
++    {
++        return drawinglayer::primitive2d::Primitive2DContainer{ new WildOSRotatePrimitive(
++            getBasePosition(), maDir, getBaseColor().getBColor(), mfScale) };
++    }
++
++public:
++    WildOSRotateOverlay(const basegfx::B2DPoint& rPosition, const basegfx::B2DVector& rDir,
++                        const Color& rRing, double fScale)
++        : OverlayObjectWithBasePosition(rPosition, rRing)
++        , maDir(rDir)
++        , mfScale(fScale)
++    {
++    }
++};
++
++class WildOSHandle final : public sdr::overlay::OverlayObjectWithBasePosition
++{
++    double mfRadius;
++    double mfRing;
++
++    virtual drawinglayer::primitive2d::Primitive2DContainer createOverlayObjectPrimitive2DSequence() override
++    {
++        return drawinglayer::primitive2d::Primitive2DContainer{ new WildOSHandlePrimitive(
++            getBasePosition(), mfRadius, mfRing, getBaseColor().getBColor()) };
++    }
++
++public:
++    WildOSHandle(const basegfx::B2DPoint& rPosition, double fRadius, double fRing, const Color& rRing)
++        : OverlayObjectWithBasePosition(rPosition, rRing)
++        , mfRadius(fRadius)
++        , mfRing(fRing)
++    {
++    }
++};
++}
+ 
+ namespace {
+ 
+@@ -572,7 +737,22 @@
+             {
+                 basegfx::B2DPoint aPosition(m_aPos.X(), m_aPos.Y());
+                 std::unique_ptr<sdr::overlay::OverlayObject> pNewOverlayObject;
+-                if (getenv ("SVX_DRAW_HANDLES") && (eKindOfMarker == BitmapMarkerKind::Rect_7x7 || eKindOfMarker == BitmapMarkerKind::Rect_9x9 || eKindOfMarker == BitmapMarkerKind::Rect_11x11))
++                const bool bFrameHandle = m_eKind == SdrHdlKind::UpperLeft || m_eKind == SdrHdlKind::Upper
++                    || m_eKind == SdrHdlKind::UpperRight || m_eKind == SdrHdlKind::Left
++                    || m_eKind == SdrHdlKind::Right || m_eKind == SdrHdlKind::LowerLeft
++                    || m_eKind == SdrHdlKind::Lower || m_eKind == SdrHdlKind::LowerRight;
++                if (bFrameHandle && !bRot)
++                {
++                    // 10 px across with a 1.5 px ring; a little bigger where
++                    // the view asks for big handles.
++                    const double fScale = rOutDev.GetDPIScaleFactor();
++                    const double fRadius = (m_b1PixMore ? 6.0 : 5.0) * fScale;
++                    const Color aRing(Application::GetSettings().GetStyleSettings().GetAccentColor());
++                    pNewOverlayObject.reset(new WildOSHandle(
++                        aPosition + basegfx::B2DPoint(aMoveOutsideOffset.X(), aMoveOutsideOffset.Y()),
++                        fRadius, 1.5 * fScale, aRing));
++                }
++                else if (getenv ("SVX_DRAW_HANDLES") && (eKindOfMarker == BitmapMarkerKind::Rect_7x7 || eKindOfMarker == BitmapMarkerKind::Rect_9x9 || eKindOfMarker == BitmapMarkerKind::Rect_11x11))
+                 {
+                     double fSize = 7.0;
+                     switch (eKindOfMarker)
+@@ -2670,4 +2850,39 @@
+     }
+ }
+ 
++
++WildOSRotateHdl::WildOSRotateHdl(const Point& rTopMiddle, const basegfx::B2DVector& rDir)
++    : SdrHdl(rTopMiddle, SdrHdlKind::User)
++    , maDir(rDir)
++{
++}
++
++PointerStyle WildOSRotateHdl::GetPointer() const { return PointerStyle::Rotate; }
++
++void WildOSRotateHdl::CreateB2dIAObject()
++{
++    GetRidOfIAObject();
++    if (!m_pHdlList || !m_pHdlList->GetView() || m_pHdlList->GetView()->areMarkHandlesHidden())
++        return;
++    SdrPageView* pPageView = m_pHdlList->GetView()->GetSdrPageView();
++    if (!pPageView)
++        return;
++    for (sal_uInt32 b = 0; b < pPageView->PageWindowCount(); ++b)
++    {
++        const SdrPageWindow& rPageWindow = *pPageView->GetPageWindow(b);
++        if (!rPageWindow.GetPaintWindow().OutputToWindow())
++            continue;
++        const rtl::Reference<sdr::overlay::OverlayManager>& xManager = rPageWindow.GetOverlayManager();
++        if (!xManager.is())
++            continue;
++        OutputDevice& rOutDev = rPageWindow.GetPaintWindow().GetOutputDevice();
++        insertNewlyCreatedOverlayObjectForSdrHdl(
++            std::make_unique<WildOSRotateOverlay>(
++                basegfx::B2DPoint(m_aPos.X(), m_aPos.Y()), maDir,
++                Application::GetSettings().GetStyleSettings().GetAccentColor(),
++                rOutDev.GetDPIScaleFactor()),
++            rPageWindow.GetObjectContact(), *xManager);
++    }
++}
++
+ /* vim:set shiftwidth=4 softtabstop=4 expandtab: */
+--- a/svx/source/svdraw/svdmrkv.cxx
++++ b/svx/source/svdraw/svdmrkv.cxx
+@@ -79,6 +79,7 @@
+ 
+ #include <com/sun/star/lang/XServiceInfo.hpp>
+ #include <com/sun/star/text/XTextEmbeddedObjectsSupplier.hpp>
++#include <wildosrotatehdl.hxx>
+ 
+ using namespace com::sun::star;
+ 
+@@ -1653,6 +1654,31 @@
+         }
+     }
+ 
++    // Wild OS: a rotate handle above the selection, beyond its top middle
++    // handle, as in Office. Writer drags its frames its own way, so not there.
++    bool bCanRotate = nMarkCount > 0;
++    for (size_t nMarkNum = 0; bCanRotate && nMarkNum < nMarkCount; ++nMarkNum)
++    {
++        SdrObjTransformInfoRec aInfo;
++        rMarkList.GetMark(nMarkNum)->GetMarkedSdrObj()->TakeObjInfo(aInfo);
++        bCanRotate = aInfo.bRotateFreeAllowed && !rMarkList.GetMark(nMarkNum)->GetMarkedSdrObj()->IsMoveProtect();
++    }
++    if (bStdDrag && bCanRotate && !bTiledRendering && !GetModel().IsWriter())
++    {
++        SdrHdl* pUpper = maHdlList.GetHdl(SdrHdlKind::Upper);
++        SdrHdl* pLower = maHdlList.GetHdl(SdrHdlKind::Lower);
++        if (pUpper && pLower && pUpper->GetPos() != pLower->GetPos())
++        {
++            basegfx::B2DVector aDir(pUpper->GetPos().X() - pLower->GetPos().X(),
++                                    pUpper->GetPos().Y() - pLower->GetPos().Y());
++            aDir.normalize();
++            std::unique_ptr<SdrHdl> pRotate(new WildOSRotateHdl(pUpper->GetPos(), aDir));
++            pRotate->SetObj(pUpper->GetObj());
++            pRotate->SetPageView(pUpper->GetPageView());
++            maHdlList.AddHdl(std::move(pRotate));
++        }
++    }
++
+     // rotation point/axis of reflection
+     if(!bLimitedRotation)
+     {
