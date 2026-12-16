@@ -8,7 +8,7 @@ import "Formats.js" as Formats
 // The card an event opens (CalMsEvent.dc): when and where, your answer if
 // someone invited you, the reminder, the calendar, the notes and who's
 // going, with Edit, Delete and Message everyone.
-QQC.Popup {
+PeekPopup {
     id: peek
 
     property var event: ({})
@@ -72,11 +72,15 @@ QQC.Popup {
     focus: true
     closePolicy: QQC.Popup.CloseOnEscape | QQC.Popup.CloseOnPressOutside
 
-    background: Rectangle {
+    background: UI.BoxShadow {
         radius: 10
-        color: UI.Style.glassMenu
-        border.width: 1
-        border.color: UI.Style.borderContextMenu
+        surfaceColor: UI.Style.glassMenu
+        borderWidth: 1
+        borderColor: UI.Style.borderContextMenu
+        color: UI.Style.shadowContextMenu
+        verticalOffset: 20
+        blur: 1.0
+        blurMax: 50
         Rectangle {
             width: parent.width
             height: 3

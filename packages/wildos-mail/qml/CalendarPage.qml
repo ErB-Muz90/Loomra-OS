@@ -791,7 +791,7 @@ Item {
     }
 
     // Search results, under the search box.
-    QQC.Popup {
+    PeekPopup {
         id: results
         property var items: []
         parent: QQC.Overlay.overlay
@@ -800,12 +800,6 @@ Item {
         width: Math.min(520, parent.width - 160)
         height: Math.min(420, list.contentHeight + 16)
         padding: 8
-        background: Rectangle {
-            radius: 10
-            color: UI.Style.glassMenu
-            border.width: 1
-            border.color: UI.Style.borderContextMenu
-        }
         contentItem: ListView {
             id: list
             clip: true

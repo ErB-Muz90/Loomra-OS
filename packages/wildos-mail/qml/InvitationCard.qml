@@ -419,7 +419,7 @@ Rectangle {
     }
 
     // Propose new time: a day, a start and end, and a note.
-    QQC.Popup {
+    PeekPopup {
         id: proposePopup
         parent: proposeButton
         y: proposeButton.height + 6
@@ -450,12 +450,6 @@ Rectangle {
             return new Date(day.getFullYear(), day.getMonth(), day.getDate(), Math.floor(startMinute / 60), startMinute % 60);
         }
 
-        background: Rectangle {
-            radius: 10
-            color: UI.Style.glassMenu
-            border.width: 1
-            border.color: UI.Style.borderContextMenu
-        }
 
         contentItem: ColumnLayout {
             spacing: 10

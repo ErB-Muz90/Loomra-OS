@@ -369,17 +369,11 @@ Rectangle {
                                 color: UI.Style.iconMuted
                             }
                         }
-                        QQC.Popup {
+                        PeekPopup {
                             id: datePopup
                             y: parent.height + 4
                             width: 260
                             padding: 12
-                            background: Rectangle {
-                                radius: 10
-                                color: UI.Style.glassMenu
-                                border.width: 1
-                                border.color: UI.Style.borderContextMenu
-                            }
                             contentItem: MiniMonth {
                                 month: new Date(editor.startTime.getFullYear(), editor.startTime.getMonth(), 1)
                                 rangeFrom: new Date(editor.startTime.getFullYear(), editor.startTime.getMonth(), editor.startTime.getDate())
