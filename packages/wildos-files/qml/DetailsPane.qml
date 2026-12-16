@@ -112,6 +112,22 @@ Item {
                     }
                 }
             }
+
+            Rectangle {
+                width: parent.width
+                height: 1
+                color: UI.Style.divider
+                visible: userDetails.visible
+            }
+
+            UserDetails {
+                id: userDetails
+                width: parent.width
+                stacked: true
+                meta: UserMeta {
+                    urls: pane.selection
+                }
+            }
         }
     }
 }

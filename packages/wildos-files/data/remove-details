@@ -450,6 +450,22 @@ def kind_of(path):
 NAMES = {"location": "location", "device": "device details", "authors": "author names"}
 
 
+# Tags, rating, title, comments and authors given in Files (or Dolphin) are
+# kept beside the file, not in it, and the download address with them.
+# Whatever the tools copied of those, the copy goes without.
+def drop_user_details(path):
+    try:
+        names = os.listxattr(path)
+    except OSError:
+        return
+    for name in names:
+        if name.startswith(("user.xdg.", "user.baloo.", "user.dublincore.")):
+            try:
+                os.removexattr(path, name)
+            except OSError:
+                pass
+
+
 def clean(path, choices):
     if not os.path.isfile(path):
         raise Refused("This file is no longer there.")
@@ -478,6 +494,7 @@ def clean(path, choices):
             left = clean_office(path, temp, choices, kind == "odf")
         if left:
             raise Refused("Some " + " and ".join(NAMES[c] for c in left) + " couldn't be removed, so no copy was kept.")
+        drop_user_details(temp)
         os.chmod(temp, os.stat(path).st_mode & 0o777)
         # A name taken meanwhile is not overwritten.
         os.link(temp, dest)

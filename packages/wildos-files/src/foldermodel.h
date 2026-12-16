@@ -69,7 +69,7 @@ class FolderModel : public QAbstractListModel
     Q_PROPERTY(int searchLimit READ searchLimit CONSTANT)
     Q_PROPERTY(QString viewMode READ viewMode WRITE setViewMode NOTIFY viewModeChanged)
     // Group by, as in File Explorer: 0 none, 1 name, 2 date modified, 3 type,
-    // 4 size. Groups show in Details, so choosing one there switches to it.
+    // 4 size, 5 rating, 6 tags. Groups show in Details, so choosing one there switches to it.
     Q_PROPERTY(int groupBy READ groupBy WRITE setGroupBy NOTIFY groupChanged)
     Q_PROPERTY(bool groupDescending READ groupDescending WRITE setGroupDescending NOTIFY groupChanged)
     // Whether the rows are in groups right now, with a header for each.
@@ -259,6 +259,10 @@ private:
         qint64 pixels = -1;
         qint64 seconds = -1;
         QString authors;
+        // Read from the item's attributes once Tags or Rating is shown,
+        // grouped by or searched; stars stays -1 until then.
+        QStringList tags;
+        int stars = -1;
         qreal usage = -1;
         bool isDir = false;
         bool isDrive = false;
@@ -278,6 +282,10 @@ private:
     int compareExtra(const Entry &a, const Entry &b, const QString &id) const;
     bool hiddenAt(int row) const;
     void loadDetails();
+    bool userMetaWanted() const;
+    void loadUserMeta();
+    void readUserMeta(Entry &entry) const;
+    void onUserMetaWritten(const QList<QUrl> &urls);
     bool lessThan(const Entry &a, const Entry &b) const;
     bool matchesSearch(const Entry &entry) const;
     void rebuild();
@@ -349,4 +357,5 @@ private:
     QPointer<GalleryScan> m_gallery;
     QTimer m_galleryFlush;
     bool m_galleryWatched = false;
+    int m_userMetaGeneration = 0;
 };

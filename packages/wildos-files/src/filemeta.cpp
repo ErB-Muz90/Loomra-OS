@@ -63,7 +63,7 @@ void FileMeta::setUrl(const QUrl &url)
             const KFileMetaData::PropertyInfo info(it.key());
             const QString value = info.formatAsDisplayString(it.value()).trimmed();
             if (!info.displayName().isEmpty() && !value.isEmpty()) {
-                fields.append(QVariantMap{{QStringLiteral("label"), sentenceCase(info.displayName())}, {QStringLiteral("value"), value}});
+                fields.append(QVariantMap{{QStringLiteral("key"), info.name()}, {QStringLiteral("label"), sentenceCase(info.displayName())}, {QStringLiteral("value"), value}});
             }
         }
         QMetaObject::invokeMethod(qApp, [self, generation, fields] {

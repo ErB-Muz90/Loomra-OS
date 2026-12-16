@@ -501,14 +501,31 @@ FocusScope {
                 Repeater {
                     model: details.columnCount > 4 ? row.extra : []
 
-                    delegate: UI.Label {
+                    delegate: Item {
+                        id: cell
                         required property string modelData
                         required property int index
+                        readonly property bool rating: details.folder.extraColumns[index] === "rating"
                         x: details.colX(4 + index) + details.cellPad
-                        y: (Metrics.rowHeight - height) / 2
                         width: details.colWidth(4 + index) - 2 * details.cellPad
-                        text: modelData
-                        color: UI.Style.inkMuted
+                        height: Metrics.rowHeight
+
+                        UI.Label {
+                            visible: !cell.rating
+                            width: parent.width
+                            anchors.verticalCenter: parent.verticalCenter
+                            text: cell.modelData
+                            color: UI.Style.inkMuted
+                        }
+
+                        // Rated items show their stars, as in File Explorer;
+                        // unrated ones show grey outlines only on hover.
+                        Stars {
+                            visible: cell.rating && (cell.modelData.length > 0 || row.hovered)
+                            anchors.verticalCenter: parent.verticalCenter
+                            starSize: 14
+                            value: Number(cell.modelData)
+                        }
                     }
                 }
 

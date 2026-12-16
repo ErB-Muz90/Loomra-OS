@@ -380,7 +380,7 @@ void Settings::groupFor(const QUrl &url, int *by, bool *descending) const
     const KConfigGroup group(m_config, QStringLiteral("FolderGroups"));
     const QStringList saved = group.readEntry(url.toString(QUrl::StripTrailingSlash), QString()).split(QLatin1Char(','));
     if (saved.size() == 2) {
-        *by = std::clamp(saved.at(0).toInt(), 0, 4);
+        *by = std::clamp(saved.at(0).toInt(), 0, 6);
         *descending = saved.at(1) == QLatin1String("1");
     }
 }

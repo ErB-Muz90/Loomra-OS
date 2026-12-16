@@ -8,6 +8,7 @@
 #include "home.h"
 #include "searchengine.h"
 #include "settings.h"
+#include "usermeta.h"
 
 #include <KCoreDirLister>
 #include <KDesktopFile>
@@ -76,7 +77,7 @@ QString homeName()
 }
 
 // The columns that can be added to Details, in the order they are offered.
-const char *const extraIds[] = {"created", "dimensions", "length", "authors"};
+const char *const extraIds[] = {"created", "dimensions", "length", "authors", "tags", "rating"};
 
 QString extraTitle(const QString &id)
 {
@@ -91,6 +92,12 @@ QString extraTitle(const QString &id)
     }
     if (id == QLatin1String("authors")) {
         return QCoreApplication::translate("FolderModel", "Authors");
+    }
+    if (id == QLatin1String("tags")) {
+        return QCoreApplication::translate("FolderModel", "Tags");
+    }
+    if (id == QLatin1String("rating")) {
+        return QCoreApplication::translate("FolderModel", "Rating");
     }
     return QString();
 }
@@ -304,6 +311,7 @@ FolderModel::FolderModel(QObject *parent)
     connect(m_lister, &KCoreDirLister::newItems, this, &FolderModel::onNewItems);
     connect(m_lister, &KCoreDirLister::itemsDeleted, this, &FolderModel::onItemsDeleted);
     connect(m_lister, &KCoreDirLister::refreshItems, this, &FolderModel::onRefreshItems);
+    connect(UserMetaWatch::instance(), &UserMetaWatch::written, this, &FolderModel::onUserMetaWritten);
     connect(m_lister, &KCoreDirLister::jobError, this, &FolderModel::onJobError);
     connect(m_lister, &KCoreDirLister::redirection, this, [this](const QUrl &, const QUrl &to) {
         m_url = to;
@@ -788,6 +796,9 @@ qreal FolderModel::widestText(int column, const QFont &font) const
     if (column >= 4 && extraId.isEmpty()) {
         return 0;
     }
+    if (extraId == QLatin1String("rating")) {
+        return 5 * 16;
+    }
     qreal widest = 0;
     for (const Entry &e : m_rows) {
         const QString text = column == 0 ? e.name : column == 1 ? e.col2 : column == 2 ? e.col3 : column == 3 ? e.sizeText : extraText(e, extraId);
@@ -839,6 +850,7 @@ void FolderModel::toggleColumn(const QString &id)
         Q_EMIT dataChanged(index(0), index(int(m_rows.size()) - 1), {ExtraRole});
     }
     loadDetails();
+    loadUserMeta();
 }
 
 QString FolderModel::extraText(const Entry &e, const QString &id) const
@@ -854,6 +866,13 @@ QString FolderModel::extraText(const Entry &e, const QString &id) const
     }
     if (id == QLatin1String("authors")) {
         return e.authors;
+    }
+    if (id == QLatin1String("tags")) {
+        return e.tags.join(QStringLiteral("; "));
+    }
+    // The view draws stars; the text is the count, for reading aloud.
+    if (id == QLatin1String("rating")) {
+        return e.stars > 0 ? QString::number(e.stars) : QString();
     }
     return QString();
 }
@@ -874,6 +893,16 @@ int FolderModel::compareExtra(const Entry &a, const Entry &b, const QString &id)
     }
     if (id == QLatin1String("authors")) {
         return m_collator.compare(a.authors, b.authors);
+    }
+    if (id == QLatin1String("tags")) {
+        // Untagged items go after tagged ones, as on Windows.
+        if (a.tags.isEmpty() != b.tags.isEmpty()) {
+            return a.tags.isEmpty() ? 1 : -1;
+        }
+        return m_collator.compare(a.tags.join(QLatin1Char(';')), b.tags.join(QLatin1Char(';')));
+    }
+    if (id == QLatin1String("rating")) {
+        return order(a.stars, b.stars);
     }
     return 0;
 }
@@ -997,6 +1026,90 @@ void FolderModel::loadDetails()
             }
         });
     });
+}
+
+bool FolderModel::userMetaWanted() const
+{
+    if (isComputer(m_url) || isBin(m_url) || isHome(m_url) || !m_url.isLocalFile()) {
+        return false;
+    }
+    const QStringList columns = extraColumns();
+    return columns.contains(QLatin1String("tags")) || columns.contains(QLatin1String("rating")) || m_groupBy == 5 || m_groupBy == 6 || !m_searchText.isEmpty();
+}
+
+void FolderModel::readUserMeta(Entry &e) const
+{
+    if (!e.url.isLocalFile()) {
+        return;
+    }
+    const UserMeta::Brief brief = UserMeta::brief(e.url.toLocalFile());
+    e.tags = brief.tags;
+    e.stars = brief.stars;
+}
+
+// Tags and ratings live in each item's attributes, so they are read on a
+// worker thread after the listing, only while something needs them.
+void FolderModel::loadUserMeta()
+{
+    const int generation = ++m_userMetaGeneration;
+    if (!userMetaWanted()) {
+        return;
+    }
+    QList<QUrl> urls;
+    for (const Entry &e : std::as_const(m_base)) {
+        if (e.stars < 0 && e.url.isLocalFile()) {
+            urls.append(e.url);
+        }
+    }
+    if (urls.isEmpty()) {
+        return;
+    }
+    QPointer<FolderModel> self(this);
+    (void)QtConcurrent::run([self, generation, urls] {
+        QHash<QUrl, UserMeta::Brief> found;
+        for (const QUrl &url : urls) {
+            if (!self || self->m_userMetaGeneration != generation) {
+                return;
+            }
+            found.insert(url, UserMeta::brief(url.toLocalFile()));
+        }
+        QMetaObject::invokeMethod(qApp, [self, generation, found] {
+            if (!self || self->m_userMetaGeneration != generation) {
+                return;
+            }
+            for (Entry &e : self->m_base) {
+                const auto it = found.constFind(e.url);
+                if (it != found.cend()) {
+                    e.tags = it->tags;
+                    e.stars = it->stars;
+                }
+            }
+            self->rebuild();
+        });
+    });
+}
+
+void FolderModel::onUserMetaWritten(const QList<QUrl> &urls)
+{
+    if (!userMetaWanted()) {
+        return;
+    }
+    bool touched = false;
+    for (Entry &e : m_base) {
+        if (urls.contains(e.url)) {
+            readUserMeta(e);
+            touched = true;
+        }
+    }
+    for (Entry &e : m_deep) {
+        if (urls.contains(e.url)) {
+            readUserMeta(e);
+            touched = true;
+        }
+    }
+    if (touched) {
+        rebuild();
+    }
 }
 
 bool FolderModel::canGoUp() const
@@ -1531,7 +1644,13 @@ bool FolderModel::lessThan(const Entry &a, const Entry &b) const
         if (m_groupBy == 4 && a.isDir != b.isDir) {
             return a.isDir;
         }
-        const int g = m_groupBy == 3 ? m_collator.compare(a.group, b.group) : a.groupRank < b.groupRank ? -1 : a.groupRank > b.groupRank ? 1 : 0;
+        int g = m_groupBy == 3 ? m_collator.compare(a.group, b.group) : a.groupRank < b.groupRank ? -1 : a.groupRank > b.groupRank ? 1 : 0;
+        if (m_groupBy == 6 && g == 0) {
+            g = m_collator.compare(a.group, b.group);
+        } else if (m_groupBy == 6) {
+            // Unspecified stays last whichever way the groups run.
+            return a.groupRank < b.groupRank;
+        }
         if (g != 0) {
             return m_groupDescending ? g > 0 : g < 0;
         }
@@ -1581,7 +1700,15 @@ bool FolderModel::matchesSearch(const Entry &e) const
             return false;
         };
     }
-    return m_query.match(item, &reader) == SearchMatch::Yes;
+    if (!e.tags.isEmpty()) {
+        reader.tags = [&e] {
+            return e.tags;
+        };
+    }
+    // File Explorer also finds an item by a word in its tags.
+    return m_query.match(item, &reader) == SearchMatch::Yes || std::any_of(e.tags.cbegin(), e.tags.cend(), [this](const QString &tag) {
+               return tag.contains(m_searchText, Qt::CaseInsensitive);
+           });
 }
 
 bool FolderModel::searching() const
@@ -1702,6 +1829,16 @@ void FolderModel::assignGroup(Entry &e) const
             e.group = sizeGroup(e.sizeKey, &e.groupRank);
         }
         break;
+    case 5:
+        e.groupRank = std::max(0, e.stars);
+        e.group = e.groupRank == 0 ? QCoreApplication::translate("FolderModel", "Unrated")
+                                   : Format::count(e.groupRank, QCoreApplication::translate("FolderModel", "1 star"), QCoreApplication::translate("FolderModel", "%Ln stars", nullptr, e.groupRank));
+        break;
+    case 6:
+        // An item with several tags goes under all of them together.
+        e.group = e.tags.isEmpty() ? QCoreApplication::translate("FolderModel", "Unspecified") : e.tags.join(QStringLiteral("; "));
+        e.groupRank = e.tags.isEmpty() ? 1 : 0;
+        break;
     default:
         e.group.clear();
         break;
@@ -1785,14 +1922,14 @@ int FolderModel::groupSize(const QString &group) const
 
 void FolderModel::setGroupBy(int by)
 {
-    by = std::clamp(by, 0, 4);
+    by = std::clamp(by, 0, 6);
     if (isComputer(m_url) || isBin(m_url) || isHome(m_url) || isGallery(m_url)) {
         return;
     }
     if (by != m_groupBy) {
         m_groupBy = by;
-        // Dates and sizes read best newest and largest first.
-        m_groupDescending = by == 2 || by == 4;
+        // Dates, sizes and ratings read best newest and largest first.
+        m_groupDescending = by == 2 || by == 4 || by == 5;
         m_collapsed.clear();
         Settings::instance()->setGroupFor(m_url, m_groupBy, m_groupDescending);
     }
@@ -1801,6 +1938,7 @@ void FolderModel::setGroupBy(int by)
         setViewMode(QStringLiteral("details"));
     }
     rebuild();
+    loadUserMeta();
 }
 
 void FolderModel::setGroupDescending(bool descending)
@@ -1907,7 +2045,11 @@ void FolderModel::onNewItems(const KFileItemList &items)
         rebuild();
         return;
     }
+    const bool meta = userMetaWanted();
     for (qsizetype i = first; i < m_base.size(); ++i) {
+        if (meta) {
+            readUserMeta(m_base[i]);
+        }
         insertEntry(m_base.at(i));
     }
 }
@@ -1948,8 +2090,12 @@ void FolderModel::onRefreshItems(const QList<QPair<KFileItem, KFileItem>> &items
     if (isGallery(m_url)) {
         return;
     }
+    const bool meta = userMetaWanted();
     for (const auto &pair : items) {
         Entry e = makeEntry(pair.second);
+        if (meta) {
+            readUserMeta(e);
+        }
         for (Entry &base : m_base) {
             if (base.url == pair.first.url()) {
                 base = e;
@@ -1984,6 +2130,7 @@ void FolderModel::onCompleted()
 {
     setLoading(false);
     loadDetails();
+    loadUserMeta();
     if (isBin(m_url)) {
         Q_EMIT urlChanged();
     }
@@ -2051,6 +2198,9 @@ void FolderModel::setSearchText(const QString &text)
     }
     if (!text.isEmpty() && !isComputer(m_url) && !isBin(m_url) && !isHome(m_url) && !isGallery(m_url)) {
         m_searchDelay.start();
+        if (wasEmpty) {
+            loadUserMeta();
+        }
     }
 }
 
@@ -2156,7 +2306,7 @@ void FolderModel::setSortColumn(int column)
     m_sortColumn = column;
     // Dates, sizes and lengths read best newest and largest first.
     const QString extra = column >= 4 ? m_extra.value(column - 4) : QString();
-    m_descending = column == 1 || column == 3 || (column >= 4 && extra != QLatin1String("authors"));
+    m_descending = column == 1 || column == 3 || (column >= 4 && extra != QLatin1String("authors") && extra != QLatin1String("tags"));
     Settings::instance()->setSortFor(m_url, m_sortColumn, m_descending);
     rebuild();
     Q_EMIT sortChanged();

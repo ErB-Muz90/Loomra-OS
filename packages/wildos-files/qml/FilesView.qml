@@ -619,6 +619,13 @@ Item {
         const by = folder.groupBy;
         const choices = [qsTr("(None)"), qsTr("Name"), qsTr("Date modified"), qsTr("Type"), qsTr("Size")];
         const entries = choices.map((text, i) => ({ text: text, radio: true, checked: by === i, run: () => root.folder.groupBy = i }));
+        // As in File Explorer, the columns added to Details can group too.
+        const added = [{ id: "rating", text: qsTr("Rating"), by: 5 }, { id: "tags", text: qsTr("Tags"), by: 6 }];
+        for (const a of added) {
+            if (folder.extraColumns.includes(a.id) || by === a.by) {
+                entries.push({ text: a.text, radio: true, checked: by === a.by, run: () => root.folder.groupBy = a.by });
+            }
+        }
         entries.push({ separator: true });
         entries.push({ text: qsTr("Ascending"), radio: true, enabled: by > 0, checked: by > 0 && !folder.groupDescending, run: () => root.folder.groupDescending = false });
         entries.push({ text: qsTr("Descending"), radio: true, enabled: by > 0, checked: by > 0 && folder.groupDescending, run: () => root.folder.groupDescending = true });
@@ -1787,6 +1794,10 @@ Item {
         }
     }
 
+    Shortcut {
+        sequences: ["Alt+Shift+P"]
+        onActivated: Settings.detailsPane = !Settings.detailsPane
+    }
     // Ctrl+Shift+1 to 8 pick the layouts, as in File Explorer.
     Shortcut {
         sequences: ["Ctrl+Shift+1"]

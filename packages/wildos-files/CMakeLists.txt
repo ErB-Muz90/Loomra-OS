@@ -53,6 +53,7 @@ qt_add_qml_module(wildos-files
         src/clouddrives.cpp src/clouddrives.h
         src/zipjob.cpp src/zipjob.h
         src/filemeta.cpp src/filemeta.h
+        src/usermeta.cpp src/usermeta.h
         src/imageproviders.cpp src/imageproviders.h
         src/previewsource.cpp src/previewsource.h
         src/officepreview.cpp src/officepreview.h

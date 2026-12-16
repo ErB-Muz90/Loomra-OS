@@ -10,8 +10,8 @@ import WildOS.UI as UI
 
 // Properties (Alt+Enter), DialogFileMenu.dc.html: a window of its own, as on
 // Windows, with General, Sharing and Details (earlier versions are on the
-// file menu, under Rewind). Changes on General and Sharing wait for OK;
-// Cancel or closing leaves the item as it was.
+// file menu, under Rewind). Changes on General, Sharing and Details wait
+// for OK; Cancel or closing leaves the item as it was.
 UI.AppWindow {
     id: props
 
@@ -47,6 +47,8 @@ UI.AppWindow {
     }
 
     function apply() {
+        // Before a rename, which would leave the editor holding old paths.
+        userDetails.commit();
         if (single && local) {
             if (info.canChangeReadOnly && wantReadOnly !== info.readOnly) {
                 info.readOnly = wantReadOnly;
@@ -75,6 +77,22 @@ UI.AppWindow {
     FileMeta {
         id: meta
         url: props.single && props.page === 2 ? props.urls[0] : ""
+    }
+
+    UserMeta {
+        id: userMeta
+        // Read once Details has been opened, and kept after, so what was
+        // changed there is still waiting when OK is pressed on another tab.
+        property bool wanted: false
+        urls: props.local && (wanted || props.page === 2) ? props.urls : []
+        onUrlsChanged: if (urls.length > 0) wanted = true
+    }
+
+    // What the file says about its own title and authors, shown under the
+    // person's own until they give one.
+    function fileValue(key) {
+        const found = meta.fields.filter(f => f.key === key).map(f => f.value);
+        return found.join("; ");
     }
 
     // The rows of a tab: a muted label in a 120px column, the value beside it.
@@ -191,7 +209,7 @@ UI.AppWindow {
 
             PageTab { index: 0; text: qsTr("General") }
             PageTab { index: 1; text: qsTr("Sharing"); visible: props.single && props.local }
-            PageTab { index: 2; text: qsTr("Details"); visible: props.single }
+            PageTab { index: 2; text: qsTr("Details"); visible: props.single || props.local }
         }
 
         Flickable {
@@ -410,7 +428,19 @@ UI.AppWindow {
                 ColumnLayout {
                     spacing: 14
 
-                    Field { label: qsTr("Name"); value: info.fileName }
+                    UserDetails {
+                        id: userDetails
+                        Layout.fillWidth: true
+                        Layout.maximumWidth: pages.width
+                        meta: userMeta
+                        deferred: true
+                        fileTitle: props.fileValue("title")
+                        fileAuthors: props.fileValue("author")
+                    }
+
+                    Rule { visible: userDetails.visible }
+
+                    Field { label: qsTr("Name"); value: props.single ? info.fileName : info.name }
                     Field { label: qsTr("Type"); value: info.type }
                     Field { label: qsTr("Size"); value: info.size }
                     Field { label: qsTr("Contains"); value: info.contains }
@@ -424,7 +454,7 @@ UI.AppWindow {
                     }
 
                     Repeater {
-                        model: meta.fields
+                        model: meta.fields.filter(f => !(f.key === "title" && userMeta.title.length === 0) && !(f.key === "author" && userMeta.authors.length === 0))
 
                         delegate: Field {
                             required property var modelData
@@ -434,7 +464,7 @@ UI.AppWindow {
                     }
 
                     UI.Label {
-                        visible: !meta.loading && meta.fields.length === 0 && !info.isDir
+                        visible: props.single && !meta.loading && meta.fields.length === 0 && !info.isDir
                         Layout.fillWidth: true
                         text: qsTr("This file does not carry any other details, such as an author or a camera.")
                         size: 12

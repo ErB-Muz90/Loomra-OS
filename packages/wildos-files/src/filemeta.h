@@ -14,7 +14,8 @@ class FileMeta : public QObject
     QML_ELEMENT
 
     Q_PROPERTY(QUrl url READ url WRITE setUrl NOTIFY urlChanged)
-    // [{ label, value }], in the order the extractor reports them.
+    // [{ key, label, value }], in the order the extractor reports them;
+    // key is KFileMetaData's name for the property ("title", "author").
     Q_PROPERTY(QVariantList fields READ fields NOTIFY fieldsChanged)
     Q_PROPERTY(bool loading READ loading NOTIFY fieldsChanged)
 
