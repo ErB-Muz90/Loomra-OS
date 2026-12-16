@@ -8,6 +8,8 @@
 #include <QEventLoop>
 #include <QFile>
 #include <QFileInfo>
+#include <QHash>
+#include <QJSEngine>
 #include <QImageReader>
 #include <QImageWriter>
 #include <QMimeDatabase>
@@ -151,6 +153,13 @@ QList<std::weak_ptr<void>> &openDrafts()
     return list;
 }
 
+// Replies set aside by park(), by the key of the message each answers.
+QHash<QString, QPointer<Composer>> &parkedReplies()
+{
+    static QHash<QString, QPointer<Composer>> hash;
+    return hash;
+}
+
 int &sendsInFlight()
 {
     static int n = 0;
@@ -168,6 +177,30 @@ struct Composer::SendTicket {
     bool queued = false;
     bool cancelled = false;
 };
+
+ParkedReplies *ParkedReplies::instance()
+{
+    static ParkedReplies *replies = new ParkedReplies(QCoreApplication::instance());
+    return replies;
+}
+
+ParkedReplies *ParkedReplies::create(QQmlEngine *, QJSEngine *)
+{
+    ParkedReplies *replies = instance();
+    QJSEngine::setObjectOwnership(replies, QJSEngine::CppOwnership);
+    return replies;
+}
+
+QStringList ParkedReplies::keys() const
+{
+    QStringList out;
+    for (auto it = parkedReplies().cbegin(); it != parkedReplies().cend(); ++it) {
+        if (it.value() && it.value()->m_started) {
+            out.append(it.key());
+        }
+    }
+    return out;
+}
 
 Composer::Composer(QObject *parent)
     : QObject(parent)
@@ -267,6 +300,19 @@ void Composer::start(const QVariantMap &data)
         m_bodyText = data.value(QStringLiteral("plain")).toString();
         m_draft->uid = data.value(QStringLiteral("draftUid")).toString();
         m_draft->uidAccount = m_accountId;
+        // Opened from Drafts while also set aside: this copy carries on, so
+        // the two never file over each other.
+        for (auto it = parkedReplies().begin(); it != parkedReplies().end();) {
+            if (!it.value() || (!m_draft->uid.isEmpty() && it.value()->m_draft->uid == m_draft->uid)) {
+                if (it.value()) {
+                    it.value()->deleteLater();
+                }
+                it = parkedReplies().erase(it);
+                Q_EMIT ParkedReplies::instance()->changed();
+            } else {
+                ++it;
+            }
+        }
         for (const QVariant &v : data.value(QStringLiteral("files")).toList()) {
             const QVariantMap f = v.toMap();
             auto a = std::make_shared<Attachment>();
@@ -443,6 +489,39 @@ void Composer::takeOver(Composer *from)
     Q_EMIT changed();
     Q_EMIT attachmentsChanged();
     Q_EMIT savedAtChanged();
+}
+
+void Composer::park(const QString &key)
+{
+    if (!m_started || key.isEmpty()) {
+        return;
+    }
+    flushDraft();
+    auto *keeper = new Composer(MailEngine::instance());
+    keeper->takeOver(this);
+    if (Composer *old = parkedReplies().take(key)) {
+        old->deleteLater();
+    }
+    parkedReplies().insert(key, keeper);
+    Q_EMIT ParkedReplies::instance()->changed();
+}
+
+bool Composer::resume(const QString &key)
+{
+    if (!parkedReplies().contains(key)) {
+        return false;
+    }
+    QPointer<Composer> keeper = parkedReplies().take(key);
+    Q_EMIT ParkedReplies::instance()->changed();
+    if (!keeper || !keeper->m_started || keeper->m_draft->finished) {
+        return false;
+    }
+    if (m_started) {
+        flushDraft();
+    }
+    takeOver(keeper);
+    keeper->deleteLater();
+    return true;
 }
 
 void Composer::touch()

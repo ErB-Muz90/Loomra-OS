@@ -13,6 +13,21 @@ UI.AppWindow {
     id: window
 
     property bool composing: false
+    // The message the reply being written answers, to set it aside under
+    // when another message is picked.
+    property string replyingTo: ""
+    // The pane stays shown while it fades out after composing ends, and the
+    // reading pane takes its place only then.
+    property bool composeShown: false
+    onComposingChanged: {
+        if (composing) {
+            composeOut.stop();
+            composeShown = true;
+            composeIn.restart();
+        } else if (composeShown) {
+            composeOut.restart();
+        }
+    }
     property bool showSettings: false
     // Which tab the rail shows: mail, calendar, people or tasks.
     property string section: "mail"
@@ -83,7 +98,7 @@ UI.AppWindow {
         const parts = key.split("\x1f");
         section = "mail";
         showSettings = false;
-        composing = false;
+        setAsideCompose();
         MailEngine.openFolder(parts[0], parts[1]);
         MailEngine.selected = key;
     }
@@ -105,8 +120,31 @@ UI.AppWindow {
     function compose(data) {
         section = "mail";
         showSettings = false;
+        replyingTo = "";
         composing = true;
         composePane.start(data || {});
+    }
+    // Leaves the message being written for something else to show, its
+    // draft filed: a reply waits under the message it answers.
+    function setAsideCompose() {
+        if (!composing) {
+            return;
+        }
+        if (replyingTo.length > 0) {
+            composePane.park(replyingTo);
+        } else {
+            composePane.close();
+        }
+    }
+    // Picking a message: one answered by a reply set aside brings the
+    // reply back; any other leaves the message being written in Drafts.
+    function picked(key) {
+        if (composing && key !== replyingTo) {
+            setAsideCompose();
+        } else if (!composing && composePane.resume(key)) {
+            replyingTo = key;
+            composing = true;
+        }
     }
     function forwardInvitation(file, title) {
         compose({ subject: qsTr("FW: %1").arg(title) });
@@ -149,7 +187,9 @@ UI.AppWindow {
         if (!readingPane.view.key) {
             return;
         }
+        const key = readingPane.view.key;
         compose(readingPane.view.replyData(mode));
+        replyingTo = key;
     }
     function selectedKey() {
         return MailEngine.selected;
@@ -486,7 +526,7 @@ UI.AppWindow {
                             window.manageAccounts();
                             return;
                         }
-                        window.composing = false;
+                        window.setAsideCompose();
                         window.showSettings = !window.showSettings;
                     }
                 }
@@ -1049,9 +1089,14 @@ UI.AppWindow {
                             Layout.preferredHeight: mailArea.stacked ? mailArea.height * 0.4 : -1
                             Layout.fillHeight: !mailArea.stacked
                             visible: MailEngine.hasAccounts && !window.showSettings
-                                && (mailArea.single ? !window.readingOpen && !window.composing
+                                && (mailArea.single ? !window.readingOpen && !window.composeShown
                                     : !(prefs.readingPane === "off" && MailEngine.selected && !window.composing))
-                            onPicked: if (mailArea.single) window.readingOpen = true
+                            onPicked: function (key) {
+                                window.picked(key);
+                                if (mailArea.single) {
+                                    window.readingOpen = true;
+                                }
+                            }
                             onContextMenu: function (key, x, y) {
                                 messageMenu.popup();
                             }
@@ -1064,8 +1109,18 @@ UI.AppWindow {
                             id: readingPane
                             Layout.fillWidth: true
                             Layout.fillHeight: true
-                            visible: MailEngine.hasAccounts && !window.composing && !window.showSettings
+                            visible: MailEngine.hasAccounts && !window.composeShown && !window.showSettings
                                 && (mailArea.single ? window.readingOpen : prefs.readingPane !== "off" || MailEngine.selected.length > 0)
+                            // Back after the message being written has faded out.
+                            NumberAnimation {
+                                id: readingIn
+                                target: readingPane
+                                property: "opacity"
+                                from: 0
+                                to: 1
+                                duration: UI.Style.motionFast
+                                easing: UI.Style.easeOut
+                            }
                             showBack: mailArea.single
                             onBack: window.readingOpen = false
                             onReply: function (mode) {
@@ -1091,15 +1146,30 @@ UI.AppWindow {
                             id: composePane
                             Layout.fillWidth: true
                             Layout.fillHeight: true
-                            visible: window.composing && !window.showSettings
-                            // A new message scales up from 96% as it fades in
-                            // (MailMsMotion.dc), ready to type at once.
-                            transformOrigin: Item.Center
-                            onVisibleChanged: if (visible) composeIn.restart()
+                            visible: window.composeShown && !window.showSettings
+                            // A new message fades in rising 16 px, as Outlook's
+                            // compose pane does, ready to type at once. Closing
+                            // fades it out first, then the reading pane fades
+                            // back in.
+                            transform: Translate {
+                                id: composeRise
+                            }
                             ParallelAnimation {
                                 id: composeIn
                                 NumberAnimation { target: composePane; property: "opacity"; from: 0; to: 1; duration: UI.Style.motionNormal; easing: UI.Style.easeOut }
-                                NumberAnimation { target: composePane; property: "scale"; from: UI.Style.scaleEnter; to: 1; duration: UI.Style.motionNormal; easing: UI.Style.easeOut }
+                                NumberAnimation { target: composeRise; property: "y"; from: UI.Style.travelMedium; to: 0; duration: UI.Style.motionNormal; easing: UI.Style.easeOut }
+                            }
+                            NumberAnimation {
+                                id: composeOut
+                                target: composePane
+                                property: "opacity"
+                                to: 0
+                                duration: UI.Style.motionFast
+                                easing.type: UI.Style.easeExit
+                                onFinished: {
+                                    window.composeShown = false;
+                                    readingIn.restart();
+                                }
                             }
                             canPopOut: true
                             onClosed: window.composing = false

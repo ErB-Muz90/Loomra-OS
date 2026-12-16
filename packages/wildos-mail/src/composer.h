@@ -13,6 +13,35 @@
 #include <memory>
 #include <optional>
 
+class QQmlEngine;
+class QJSEngine;
+
+// The messages with a reply set aside under them (Composer::park), for the
+// list to mark "[Draft]" as Outlook does: keys holds each message's key.
+class ParkedReplies : public QObject
+{
+    Q_OBJECT
+    QML_ELEMENT
+    QML_SINGLETON
+
+    Q_PROPERTY(QStringList keys READ keys NOTIFY changed)
+
+public:
+    static ParkedReplies *instance();
+    static ParkedReplies *create(QQmlEngine *, QJSEngine *);
+    QStringList keys() const;
+    Q_INVOKABLE bool has(const QString &key) const
+    {
+        return keys().contains(key);
+    }
+
+Q_SIGNALS:
+    void changed();
+
+private:
+    using QObject::QObject;
+};
+
 // A message being written. QML fills in the fields; send() builds the
 // message, puts it in the Outbox and lets the engine send it, so a message
 // written offline simply waits there. Drafts save themselves to this PC a
@@ -91,6 +120,11 @@ public:
     // Files the draft on the server now if anything changed since it was
     // last filed there: closing the message, Ctrl+S and quitting.
     Q_INVOKABLE void flushDraft();
+    // Reading another message while replying, as in Outlook: the reply is
+    // filed in Drafts and set aside under the message it answers, and
+    // resume() carries on with it when that message is picked again.
+    Q_INVOKABLE void park(const QString &key);
+    Q_INVOKABLE bool resume(const QString &key);
     // Drafts a crash or power cut left on this PC before they reached the
     // server: filed in Drafts now.
     static void recoverDrafts();
@@ -116,6 +150,7 @@ Q_SIGNALS:
     void problem(const QString &text);
 
 private:
+    friend class ParkedReplies;
     // A message on its way to the Outbox, which Undo send can stop.
     struct SendTicket;
     // Filled on the worker thread, which also builds the message after it,

@@ -205,6 +205,20 @@ Rectangle {
         composer.flushDraft();
         pane.closed();
     }
+    // Another message picked while replying: the reply is filed in Drafts
+    // and set aside under the message it answers, until that is picked again.
+    function park(key) {
+        sync();
+        composer.park(key);
+        pane.closed();
+    }
+    function resume(key) {
+        if (!composer.resume(key)) {
+            return false;
+        }
+        restore();
+        return true;
+    }
     function attach() {
         fileDialog.open();
     }
