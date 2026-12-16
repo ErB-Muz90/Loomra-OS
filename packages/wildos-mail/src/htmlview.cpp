@@ -11,8 +11,13 @@
 #include <QFontMetricsF>
 #include <QGuiApplication>
 #include <QKeyEvent>
+#include <QPointer>
+#include <QQuickWindow>
+#include <QStandardPaths>
 #include <QStyleHints>
+#include <QThreadPool>
 #include <QNetworkAccessManager>
+#include <QNetworkDiskCache>
 #include <QNetworkReply>
 #include <QPainter>
 #include <QPainterPath>
@@ -78,6 +83,81 @@ bool hasRadius(const litehtml::border_radiuses &r)
 {
     return r.top_left_x || r.top_right_x || r.bottom_left_x || r.bottom_right_x;
 }
+
+// One connection and one disk cache (100 MB) for every message's pictures,
+// so a newsletter opened again doesn't download them again.
+QNetworkAccessManager *network()
+{
+    static QNetworkAccessManager *manager = [] {
+        auto *m = new QNetworkAccessManager(QCoreApplication::instance());
+        m->setCookieJar(nullptr);
+        m->setRedirectPolicy(QNetworkRequest::NoLessSafeRedirectPolicy);
+        auto *cache = new QNetworkDiskCache(m);
+        cache->setCacheDirectory(QStandardPaths::writableLocation(QStandardPaths::CacheLocation) + QStringLiteral("/pictures"));
+        cache->setMaximumCacheSize(100 * 1024 * 1024);
+        m->setCache(cache);
+        return m;
+    }();
+    return manager;
+}
+
+qreal luminance(const QColor &c)
+{
+    const auto channel = [](qreal v) {
+        return v <= 0.03928 ? v / 12.92 : std::pow((v + 0.055) / 1.055, 2.4);
+    };
+    return 0.2126 * channel(c.redF()) + 0.7152 * channel(c.greenF()) + 0.0722 * channel(c.blueF());
+}
+
+qreal contrast(const QColor &a, const QColor &b)
+{
+    const qreal la = luminance(a);
+    const qreal lb = luminance(b);
+    return (qMax(la, lb) + 0.05) / (qMin(la, lb) + 0.05);
+}
+
+// Light turned dark and dark turned light, hue and saturation kept. White
+// lands on the dark window's grey rather than on black.
+QColor darkened(const QColor &c)
+{
+    constexpr float floor = 0.12f;
+    const QColor hsl = c.toHsl();
+    const float lightness = floor + (1.0f - hsl.lightnessF()) * (1.0f - floor);
+    return QColor::fromHslF(qMax(0.0f, hsl.hslHueF()), hsl.hslSaturationF(), lightness, c.alphaF());
+}
+
+// Metric twins of the fonts mail is written in, so lines break where the
+// sender's did; the app's own face for the system and generic ones.
+QString familyFor(const QString &family)
+{
+    const QString lower = family.toLower();
+    if (lower.contains(QLatin1String("times"))) {
+        return QStringLiteral("Liberation Serif");
+    }
+    if (lower == QLatin1String("serif") || lower == QLatin1String("georgia")) {
+        return QStringLiteral("Noto Serif");
+    }
+    if (lower.contains(QLatin1String("courier"))) {
+        return QStringLiteral("Liberation Mono");
+    }
+    if (lower == QLatin1String("monospace") || lower.contains(QLatin1String("consolas"))) {
+        return QStringLiteral("Noto Sans Mono");
+    }
+    if (lower.contains(QLatin1String("arial")) || lower.contains(QLatin1String("helvetica"))) {
+        return QStringLiteral("Liberation Sans");
+    }
+    if (lower.contains(QLatin1String("calibri")) || lower.contains(QLatin1String("aptos"))) {
+        return QStringLiteral("Carlito");
+    }
+    if (lower.contains(QLatin1String("cambria"))) {
+        return QStringLiteral("Caladea");
+    }
+    if (lower == QLatin1String("sans-serif") || lower.contains(QLatin1String("segoe")) || lower == QLatin1String("system-ui")
+        || lower == QLatin1String("-apple-system") || lower == QLatin1String("blinkmacsystemfont")) {
+        return QStringLiteral("Albert Sans");
+    }
+    return family;
+}
 }
 
 HtmlView::HtmlView(QQuickItem *parent)
@@ -87,6 +167,22 @@ HtmlView::HtmlView(QQuickItem *parent)
     setAcceptedMouseButtons(Qt::LeftButton | Qt::RightButton);
     setAntialiasing(true);
     setOpaquePainting(false);
+    m_placeTimer.setSingleShot(true);
+    m_placeTimer.setInterval(100);
+    connect(&m_placeTimer, &QTimer::timeout, this, &HtmlView::placeArrivedImages);
+    m_fadeTimer.setInterval(16);
+    connect(&m_fadeTimer, &QTimer::timeout, this, [this]() {
+        const qint64 now = QDateTime::currentMSecsSinceEpoch();
+        bool fading = false;
+        for (auto it = m_fadeStart.cbegin(); it != m_fadeStart.cend(); ++it) {
+            fading = fading || now - it.value() < 150;
+        }
+        if (!fading) {
+            m_fadeTimer.stop();
+            m_fadeStart.clear();
+        }
+        update();
+    });
 }
 
 HtmlView::~HtmlView()
@@ -100,10 +196,16 @@ void HtmlView::setHtml(const QString &html)
         return;
     }
     m_html = html;
+    ++m_htmlGeneration;
     m_images.clear();
     m_fetching.clear();
+    m_unplaced.clear();
+    m_placeTimer.stop();
+    m_fadeStart.clear();
+    m_fadeTimer.stop();
+    m_scaled.clear();
     Q_EMIT htmlChanged();
-    rebuild();
+    scheduleRebuild();
 }
 
 void HtmlView::setMessage(MessageView *message)
@@ -121,7 +223,7 @@ void HtmlView::setAllowRemote(bool allow)
     }
     m_allowRemote = allow;
     Q_EMIT allowRemoteChanged();
-    rebuild();
+    scheduleRebuild();
 }
 
 void HtmlView::setPaper(bool paper)
@@ -129,6 +231,33 @@ void HtmlView::setPaper(bool paper)
     if (paper != m_paper) {
         m_paper = paper;
         Q_EMIT paperChanged();
+        scheduleRebuild();
+    }
+}
+
+void HtmlView::setDarken(bool darken)
+{
+    if (darken != m_darken) {
+        m_darken = darken;
+        Q_EMIT paperChanged();
+        scheduleRebuild();
+    }
+}
+
+void HtmlView::scheduleRebuild()
+{
+    // Away from a window there is no next frame to wait for.
+    if (!window()) {
+        rebuild();
+        return;
+    }
+    m_rebuildPending = true;
+    polish();
+}
+
+void HtmlView::updatePolish()
+{
+    if (m_rebuildPending) {
         rebuild();
     }
 }
@@ -138,7 +267,7 @@ void HtmlView::setTextColor(const QColor &c)
     if (c != m_textColor) {
         m_textColor = c;
         Q_EMIT coloursChanged();
-        rebuild();
+        scheduleRebuild();
     }
 }
 
@@ -147,7 +276,7 @@ void HtmlView::setLinkColor(const QColor &c)
     if (c != m_linkColor) {
         m_linkColor = c;
         Q_EMIT coloursChanged();
-        rebuild();
+        scheduleRebuild();
     }
 }
 
@@ -156,7 +285,7 @@ void HtmlView::setQuoteColor(const QColor &c)
     if (c != m_quoteColor) {
         m_quoteColor = c;
         Q_EMIT coloursChanged();
-        rebuild();
+        scheduleRebuild();
     }
 }
 
@@ -165,7 +294,7 @@ void HtmlView::setFontSize(qreal size)
     if (!qFuzzyCompare(size, m_fontSize)) {
         m_fontSize = size;
         Q_EMIT coloursChanged();
-        rebuild();
+        scheduleRebuild();
     }
 }
 
@@ -193,8 +322,11 @@ void HtmlView::setDragScroll(qreal speed)
 
 void HtmlView::rebuild()
 {
+    m_rebuildPending = false;
     m_document.reset();
     m_fonts.clear();
+    m_staticText.clear();
+    m_readable.clear();
     m_runs.clear();
     m_runsStale = true;
     clearSelection();
@@ -209,14 +341,22 @@ void HtmlView::rebuild()
         m_context->load_master_stylesheet(masterCss().constData());
     }
     // How Mail dresses a message: plain mail in the window's own type and
-    // colours; designed mail on white with dark text, as its sender saw it.
-    const QString ink = m_paper ? QStringLiteral("#1f2125") : m_textColor.name(QColor::HexRgb);
-    const QString link = m_paper ? QStringLiteral("#1a5fd0") : m_linkColor.name(QColor::HexRgb);
-    const QString quote = m_paper ? QStringLiteral("#5b6275") : m_quoteColor.name(QColor::HexRgb);
+    // colours; designed mail on white with dark text, as its sender saw it
+    // (turned dark afterwards, colour by colour, when asked).
+    const bool designed = m_paper || m_darken;
+    const QString ink = designed ? QStringLiteral("#1f2125") : m_textColor.name(QColor::HexRgb);
+    const QString link = designed ? QStringLiteral("#1a5fd0") : m_linkColor.name(QColor::HexRgb);
+    const QString quote = designed ? QStringLiteral("#5b6275") : m_quoteColor.name(QColor::HexRgb);
+    // Only Mail's own rendering of plain text gets the roomy line height;
+    // HTML keeps the normal one its sender designed with.
     const QString css = QStringLiteral(
                             "html, body { height: auto; }"
-                            "body { color: %1; font-family: 'Albert Sans', 'Segoe UI', Arial, sans-serif; font-size: %4px; line-height: 1.6; margin: 0; }"
+                            "body { color: %1; font-family: 'Albert Sans', 'Segoe UI', Arial, sans-serif; font-size: %4px; margin: 0; }"
+                            ".plain { line-height: 1.6; }"
                             "a { color: %2; }"
+                            // Here too: the user sheet comes after the sender's
+                            // a { text-decoration: none }.
+                            "a:hover { text-decoration: underline; }"
                             "blockquote { margin: 0 0 0 4px; padding-left: 12px; border-left: 2px solid %3; color: %3; }"
                             "img { max-width: 100%; }"
                             "p { margin: 0 0 15px 0; }")
@@ -283,6 +423,7 @@ void HtmlView::paint(QPainter *painter)
         return;
     }
     m_painter = painter;
+    m_backs.clear();
     painter->setRenderHint(QPainter::Antialiasing);
     painter->setRenderHint(QPainter::TextAntialiasing);
     painter->setRenderHint(QPainter::SmoothPixmapTransform);
@@ -298,6 +439,7 @@ void HtmlView::paint(QPainter *painter)
 void HtmlView::drawSlice(QPainter *painter, int top, int bottom)
 {
     m_painter = painter;
+    m_backs.clear();
     m_slice = QRect(0, top, qMax(int(width()), m_contentWidth), bottom - top);
     painter->setClipRect(m_slice);
     litehtml::position clip(m_slice.x(), m_slice.y(), m_slice.width(), m_slice.height());
@@ -638,6 +780,7 @@ void HtmlView::collectRuns()
     QPainter painter(&scratch);
     m_collecting = &m_runs;
     m_painter = &painter;
+    m_backs.clear();
     litehtml::position clip(0, 0, qMax(int(width()), m_contentWidth), m_contentHeight + 1);
     m_document->draw(reinterpret_cast<litehtml::uint_ptr>(&painter), 0, 0, &clip);
     m_painter = nullptr;
@@ -813,16 +956,9 @@ litehtml::uint_ptr HtmlView::create_font(const litehtml::tchar_t *faceName, int 
     QStringList families;
     for (QString family : utf8(faceName).split(QLatin1Char(','), Qt::SkipEmptyParts)) {
         family = family.trimmed().remove(QLatin1Char('"')).remove(QLatin1Char('\''));
-        const QString lower = family.toLower();
-        if (lower == QLatin1String("serif") || lower.contains(QLatin1String("times")) || lower == QLatin1String("georgia")) {
-            families << QStringLiteral("Noto Serif");
-        } else if (lower == QLatin1String("monospace") || lower.contains(QLatin1String("courier")) || lower.contains(QLatin1String("consolas"))) {
-            families << QStringLiteral("Noto Sans Mono");
-        } else if (lower == QLatin1String("sans-serif") || lower.contains(QLatin1String("arial")) || lower.contains(QLatin1String("helvetica"))
-                   || lower.contains(QLatin1String("segoe")) || lower == QLatin1String("system-ui") || lower == QLatin1String("-apple-system")) {
-            families << QStringLiteral("Albert Sans");
-        } else {
-            families << family;
+        const QString mapped = familyFor(family);
+        if (!families.contains(mapped)) {
+            families << mapped;
         }
     }
     families << QStringLiteral("Albert Sans");
@@ -871,11 +1007,69 @@ void HtmlView::draw_text(litehtml::uint_ptr hdc, const litehtml::tchar_t *text, 
     }
     auto *painter = reinterpret_cast<QPainter *>(hdc);
     painter->setFont(font);
-    painter->setPen(colourOf(color));
-    painter->drawText(pos.x, pos.y + QFontMetrics(font).ascent(), utf8(text));
+    QColor ink = shown(colourOf(color));
+    if (!m_paper && !m_darken) {
+        ink = readable(ink, QPointF(pos.x + pos.width / 2.0, pos.y + pos.height / 2.0));
+    }
+    painter->setPen(ink);
+    const int ascent = QFontMetrics(font).ascent();
+    if (font.underline() || font.strikeOut() || font.overline()) {
+        painter->drawText(pos.x, pos.y + ascent, utf8(text));
+    } else {
+        // Shaped once and kept: scrolling then only places the glyphs.
+        const QString key = QString::number(hFont) + QLatin1Char('\x1f') + utf8(text);
+        auto it = m_staticText.find(key);
+        if (it == m_staticText.end()) {
+            QStaticText prepared(utf8(text));
+            prepared.setTextFormat(Qt::PlainText);
+            it = m_staticText.insert(key, prepared);
+        }
+        // QStaticText is placed by the top of the font's ascent.
+        painter->drawStaticText(QPointF(pos.x, pos.y + ascent - QFontMetricsF(font).ascent()), it.value());
+    }
     if (m_boxes) {
         m_boxes->append(qMakePair(int(pos.y), int(pos.y + pos.height)));
     }
+}
+
+QColor HtmlView::shown(const QColor &c) const
+{
+    return m_darken ? darkened(c) : c;
+}
+
+// A colour the sender gave words, raised to at least 3:1 against what is
+// behind them: their own background if they have one, else the window.
+// Dark blue signature text stays blue on a dark pane, only lighter.
+QColor HtmlView::readable(const QColor &text, const QPointF &at)
+{
+    QColor behind;
+    for (auto it = m_backs.crbegin(); it != m_backs.crend(); ++it) {
+        if (it->first.contains(at)) {
+            behind = it->second;
+            break;
+        }
+    }
+    const bool darkPane = m_textColor.lightnessF() > 0.5;
+    if (!behind.isValid()) {
+        behind = darkPane ? QColor(32, 32, 32) : QColor(Qt::white);
+    }
+    const quint64 key = (quint64(text.rgba()) << 32) | behind.rgb();
+    if (const auto it = m_readable.constFind(key); it != m_readable.cend()) {
+        return QColor::fromRgba(it.value());
+    }
+    QColor out = text;
+    if (text.alpha() > 0 && contrast(text, behind) < 3.0) {
+        // Lighter on a dark background, darker on a light one.
+        const bool lighten = luminance(behind) < 0.18;
+        const QColor hsl = text.toHsl();
+        float lightness = hsl.lightnessF();
+        for (int i = 0; i < 25 && contrast(out, behind) < 3.0; i++) {
+            lightness = qBound(0.0f, lightness + (lighten ? 0.04f : -0.04f), 1.0f);
+            out = QColor::fromHslF(qMax(0.0f, hsl.hslHueF()), hsl.hslSaturationF(), lightness, text.alphaF()).toRgb();
+        }
+    }
+    m_readable.insert(key, out.rgba());
+    return out;
 }
 
 int HtmlView::pt_to_px(int pt) const
@@ -897,10 +1091,11 @@ void HtmlView::draw_list_marker(litehtml::uint_ptr hdc, const litehtml::list_mar
 {
     auto *painter = reinterpret_cast<QPainter *>(hdc);
     const QRectF r(marker.pos.x, marker.pos.y, marker.pos.width, marker.pos.height);
-    painter->setPen(QPen(colourOf(marker.color), 1));
+    const QColor colour = shown(colourOf(marker.color));
+    painter->setPen(QPen(colour, 1));
     switch (marker.marker_type) {
     case litehtml::list_style_type_disc:
-        painter->setBrush(colourOf(marker.color));
+        painter->setBrush(colour);
         painter->drawEllipse(r);
         break;
     case litehtml::list_style_type_circle:
@@ -908,7 +1103,7 @@ void HtmlView::draw_list_marker(litehtml::uint_ptr hdc, const litehtml::list_mar
         painter->drawEllipse(r);
         break;
     case litehtml::list_style_type_square:
-        painter->fillRect(r, colourOf(marker.color));
+        painter->fillRect(r, colour);
         break;
     default:
         break;
@@ -952,41 +1147,86 @@ void HtmlView::fetch(const QString &url)
         return;
     }
     m_fetching.insert(url);
-    if (!m_network) {
-        m_network = new QNetworkAccessManager(this);
-        m_network->setCookieJar(nullptr);
-        m_network->setRedirectPolicy(QNetworkRequest::NoLessSafeRedirectPolicy);
-    }
     QNetworkRequest request{QUrl(url)};
     // Nothing that tells the sender more than the picture's address already
     // does: no cookies, no referrer, a browser-like agent.
     request.setHeader(QNetworkRequest::UserAgentHeader, QStringLiteral("Mozilla/5.0"));
     request.setAttribute(QNetworkRequest::CookieLoadControlAttribute, QNetworkRequest::Manual);
     request.setAttribute(QNetworkRequest::CookieSaveControlAttribute, QNetworkRequest::Manual);
+    request.setAttribute(QNetworkRequest::CacheLoadControlAttribute, QNetworkRequest::PreferCache);
     request.setTransferTimeout(20000);
-    QNetworkReply *reply = m_network->get(request);
-    const QString html = m_html;
-    connect(reply, &QNetworkReply::finished, this, [this, reply, url, html]() {
+    QNetworkReply *reply = network()->get(request);
+    const int generation = m_htmlGeneration;
+    connect(reply, &QNetworkReply::finished, this, [this, reply, url, generation]() {
         reply->deleteLater();
-        if (html != m_html || reply->error() != QNetworkReply::NoError) {
+        if (generation != m_htmlGeneration || reply->error() != QNetworkReply::NoError) {
             return;
         }
-        const QImage image = QImage::fromData(reply->read(8 * 1024 * 1024));
-        if (image.isNull()) {
-            return;
-        }
-        m_images.insert(url, image);
-        // A picture arriving can change the layout around it.
-        m_renderedWidth = -1;
-        relayout();
+        // Decoded off the window's thread; a big photo takes a while.
+        const QByteArray bytes = reply->read(8 * 1024 * 1024);
+        QPointer<HtmlView> self(this);
+        QThreadPool::globalInstance()->start([self, bytes, url, generation]() {
+            QImage image = QImage::fromData(bytes);
+            if (image.isNull()) {
+                return;
+            }
+            image.convertTo(image.hasAlphaChannel() ? QImage::Format_ARGB32_Premultiplied : QImage::Format_RGB32);
+            QMetaObject::invokeMethod(QCoreApplication::instance(), [self, image, url, generation]() {
+                if (!self || generation != self->m_htmlGeneration) {
+                    return;
+                }
+                self->m_images.insert(url, image);
+                self->m_unplaced.insert(url);
+                if (!self->m_placeTimer.isActive()) {
+                    self->m_placeTimer.start();
+                }
+            }, Qt::QueuedConnection);
+        });
     });
+}
+
+// Pictures that arrived since the last layout go in together: one layout
+// for a burst of them rather than one each, then they fade in.
+void HtmlView::placeArrivedImages()
+{
+    if (m_unplaced.isEmpty()) {
+        return;
+    }
+    const qint64 now = QDateTime::currentMSecsSinceEpoch();
+    for (const QString &url : std::as_const(m_unplaced)) {
+        m_fadeStart.insert(url, now);
+    }
+    m_unplaced.clear();
+    m_renderedWidth = -1;
+    relayout();
+    if (!m_fadeTimer.isActive()) {
+        m_fadeTimer.start();
+    }
 }
 
 void HtmlView::get_image_size(const litehtml::tchar_t *src, const litehtml::tchar_t *, litehtml::size &sz)
 {
-    const QImage image = m_images.value(resolve(utf8(src)));
+    const QString url = resolve(utf8(src));
+    const QImage image = m_unplaced.contains(url) ? QImage() : m_images.value(url);
     sz.width = image.width();
     sz.height = image.height();
+}
+
+// The picture at the size it covers on the screen, made once from its own
+// pixels. Bigger than the source is left to the painter, which then scales
+// the original once.
+QImage HtmlView::scaledImage(const QString &url, const QImage &image, const QSize &device)
+{
+    if (device.width() >= image.width() || device.height() >= image.height() || device.isEmpty()) {
+        return image;
+    }
+    const QString key = url + QLatin1Char('|') + QString::number(device.width()) + QLatin1Char('x') + QString::number(device.height());
+    if (const QImage *cached = m_scaled.object(key)) {
+        return *cached;
+    }
+    const QImage scaled = image.scaled(device, Qt::IgnoreAspectRatio, Qt::SmoothTransformation);
+    m_scaled.insert(key, new QImage(scaled), qMax(1, int(scaled.sizeInBytes() / 1024)));
+    return scaled;
 }
 
 void HtmlView::draw_background(litehtml::uint_ptr hdc, const litehtml::background_paint &bg)
@@ -1001,10 +1241,10 @@ void HtmlView::draw_background(litehtml::uint_ptr hdc, const litehtml::backgroun
         if (m_paper) {
             painter->fillRect(page, Qt::white);
         }
-        if (bg.color.alpha > 0 && m_paper) {
-            painter->fillRect(page, colourOf(bg.color));
-        } else if (m_pageColour.isValid() && m_paper) {
-            painter->fillRect(page, m_pageColour);
+        if (bg.color.alpha > 0 && (m_paper || m_darken)) {
+            painter->fillRect(page, shown(colourOf(bg.color)));
+        } else if (m_pageColour.isValid() && (m_paper || m_darken)) {
+            painter->fillRect(page, shown(m_pageColour));
         }
         if (bg.image.empty()) {
             return;
@@ -1017,34 +1257,47 @@ void HtmlView::draw_background(litehtml::uint_ptr hdc, const litehtml::backgroun
     painter->save();
     painter->setClipRect(QRect(bg.clip_box.x, bg.clip_box.y, bg.clip_box.width, bg.clip_box.height), Qt::IntersectClip);
     if (bg.color.alpha > 0 && !bg.is_root) {
+        const QColor colour = shown(colourOf(bg.color));
         if (hasRadius(bg.border_radius)) {
-            painter->fillPath(roundedPath(box, bg.border_radius), colourOf(bg.color));
+            painter->fillPath(roundedPath(box, bg.border_radius), colour);
         } else {
-            painter->fillRect(box, colourOf(bg.color));
+            painter->fillRect(box, colour);
         }
+        m_backs.append({box, colour});
     }
     if (!bg.image.empty()) {
-        const QImage image = m_images.value(resolve(utf8(bg.image.c_str())));
+        const QString url = resolve(utf8(bg.image.c_str()));
+        const QImage image = m_unplaced.contains(url) ? QImage() : m_images.value(url);
         if (!image.isNull() && bg.image_size.width > 0 && bg.image_size.height > 0) {
-            const QImage scaled = image.scaled(bg.image_size.width, bg.image_size.height, Qt::IgnoreAspectRatio, Qt::SmoothTransformation);
+            const QSizeF logical(bg.image_size.width, bg.image_size.height);
+            // How many of the screen's pixels the picture covers: through
+            // the painter's scale, which includes the display's.
+            const QRectF onDevice = painter->deviceTransform().mapRect(QRectF(QPointF(0, 0), logical));
+            const QImage scaled = scaledImage(url, image, QSize(qMax(1, qRound(onDevice.width())), qMax(1, qRound(onDevice.height()))));
             const QRect origin(bg.origin_box.x, bg.origin_box.y, bg.origin_box.width, bg.origin_box.height);
-            const QPoint start(origin.x() + bg.position_x, origin.y() + bg.position_y);
-            switch (bg.repeat) {
-            case litehtml::background_repeat_no_repeat:
-                painter->drawImage(start, scaled);
-                break;
-            case litehtml::background_repeat_repeat_x:
-                painter->drawTiledPixmap(QRect(bg.clip_box.x, start.y(), bg.clip_box.width, scaled.height()), QPixmap::fromImage(scaled),
-                                         QPoint((bg.clip_box.x - start.x()) % qMax(1, scaled.width()), 0));
-                break;
-            case litehtml::background_repeat_repeat_y:
-                painter->drawTiledPixmap(QRect(start.x(), bg.clip_box.y, scaled.width(), bg.clip_box.height), QPixmap::fromImage(scaled),
-                                         QPoint(0, (bg.clip_box.y - start.y()) % qMax(1, scaled.height())));
-                break;
-            default:
-                painter->drawTiledPixmap(QRect(bg.clip_box.x, bg.clip_box.y, bg.clip_box.width, bg.clip_box.height), QPixmap::fromImage(scaled),
-                                         QPoint((bg.clip_box.x - start.x()) % qMax(1, scaled.width()), (bg.clip_box.y - start.y()) % qMax(1, scaled.height())));
-                break;
+            const QPointF start(origin.x() + bg.position_x, origin.y() + bg.position_y);
+            if (const auto fade = m_fadeStart.constFind(url); fade != m_fadeStart.cend()) {
+                painter->setOpacity(qBound(0.0, (QDateTime::currentMSecsSinceEpoch() - fade.value()) / 150.0, 1.0));
+            }
+            if (bg.repeat == litehtml::background_repeat_no_repeat) {
+                painter->drawImage(QRectF(start, logical), scaled);
+            } else {
+                QPixmap tile = QPixmap::fromImage(scaled);
+                tile.setDevicePixelRatio(scaled.width() / logical.width());
+                const qreal w = qMax(1.0, logical.width());
+                const qreal h = qMax(1.0, logical.height());
+                switch (bg.repeat) {
+                case litehtml::background_repeat_repeat_x:
+                    painter->drawTiledPixmap(QRectF(bg.clip_box.x, start.y(), bg.clip_box.width, h), tile, QPointF(std::fmod(bg.clip_box.x - start.x(), w), 0));
+                    break;
+                case litehtml::background_repeat_repeat_y:
+                    painter->drawTiledPixmap(QRectF(start.x(), bg.clip_box.y, w, bg.clip_box.height), tile, QPointF(0, std::fmod(bg.clip_box.y - start.y(), h)));
+                    break;
+                default:
+                    painter->drawTiledPixmap(QRectF(bg.clip_box.x, bg.clip_box.y, bg.clip_box.width, bg.clip_box.height), tile,
+                                             QPointF(std::fmod(bg.clip_box.x - start.x(), w), std::fmod(bg.clip_box.y - start.y(), h)));
+                    break;
+                }
             }
         }
     }
@@ -1055,8 +1308,8 @@ void HtmlView::draw_borders(litehtml::uint_ptr hdc, const litehtml::borders &bor
 {
     auto *painter = reinterpret_cast<QPainter *>(hdc);
     const QRectF r(draw_pos.x, draw_pos.y, draw_pos.width, draw_pos.height);
-    const auto penFor = [](const litehtml::border &b) {
-        QPen pen(colourOf(b.color), b.width);
+    const auto penFor = [this](const litehtml::border &b) {
+        QPen pen(shown(colourOf(b.color)), b.width);
         pen.setCapStyle(Qt::FlatCap);
         if (b.style == litehtml::border_style_dashed) {
             pen.setStyle(Qt::DashLine);
@@ -1238,7 +1491,10 @@ void HtmlView::get_media_features(litehtml::media_features &media) const
     media.color = 8;
     media.monochrome = 0;
     media.color_index = 256;
-    media.resolution = 96;
+    // Screens with more pixels to the inch say so, which is how a
+    // newsletter's media queries pick their sharper pictures.
+    const qreal ratio = window() ? window()->effectiveDevicePixelRatio() : qGuiApp->devicePixelRatio();
+    media.resolution = qRound(96 * ratio);
 }
 
 void HtmlView::get_language(litehtml::tstring &language, litehtml::tstring &culture) const

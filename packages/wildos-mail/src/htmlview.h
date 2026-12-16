@@ -1,5 +1,6 @@
 #pragma once
 
+#include <QCache>
 #include <QColor>
 #include <QFont>
 #include <QHash>
@@ -7,6 +8,8 @@
 #include <QPointer>
 #include <QQuickPaintedItem>
 #include <QStack>
+#include <QStaticText>
+#include <QTimer>
 #include <QtQml/qqmlregistration.h>
 
 #include <litehtml/litehtml.h>
@@ -29,6 +32,9 @@ class HtmlView : public QQuickPaintedItem, private litehtml::document_container
     Q_PROPERTY(MessageView *message READ message WRITE setMessage NOTIFY messageChanged)
     Q_PROPERTY(bool allowRemote READ allowRemote WRITE setAllowRemote NOTIFY allowRemoteChanged)
     Q_PROPERTY(bool paper READ paper WRITE setPaper NOTIFY paperChanged)
+    // Designed mail turned dark: every colour it sets has its lightness
+    // turned over, pictures stay as they are.
+    Q_PROPERTY(bool darken READ darken WRITE setDarken NOTIFY paperChanged)
     Q_PROPERTY(QColor textColor READ textColor WRITE setTextColor NOTIFY coloursChanged)
     Q_PROPERTY(QColor linkColor READ linkColor WRITE setLinkColor NOTIFY coloursChanged)
     Q_PROPERTY(QColor quoteColor READ quoteColor WRITE setQuoteColor NOTIFY coloursChanged)
@@ -69,6 +75,11 @@ public:
         return m_paper;
     }
     void setPaper(bool paper);
+    bool darken() const
+    {
+        return m_darken;
+    }
+    void setDarken(bool darken);
     QColor textColor() const
     {
         return m_textColor;
@@ -145,6 +156,7 @@ Q_SIGNALS:
     void contextRequested(const QString &link, qreal x, qreal y);
 
 protected:
+    void updatePolish() override;
     void geometryChange(const QRectF &newGeometry, const QRectF &oldGeometry) override;
     void hoverMoveEvent(QHoverEvent *event) override;
     void hoverLeaveEvent(QHoverEvent *event) override;
@@ -186,7 +198,13 @@ private:
     void get_language(litehtml::tstring &language, litehtml::tstring &culture) const override;
 
     void rebuild();
+    // Rebuilds before the next frame, once for any number of changes.
+    void scheduleRebuild();
     void relayout();
+    void placeArrivedImages();
+    QColor shown(const QColor &c) const;
+    QColor readable(const QColor &text, const QPointF &at);
+    QImage scaledImage(const QString &url, const QImage &image, const QSize &device);
     void drawSlice(QPainter *painter, int top, int bottom);
     int drawHeading(QPainter *painter, int width, const QString &subject, const QStringList &lines) const;
     QString resolve(const QString &src) const;
@@ -222,6 +240,8 @@ private:
     QPointer<MessageView> m_message;
     bool m_allowRemote = false;
     bool m_paper = false;
+    bool m_darken = false;
+    bool m_rebuildPending = false;
     QColor m_textColor = QColor(238, 241, 248);
     QColor m_linkColor = QColor(143, 180, 255);
     QColor m_quoteColor = QColor(238, 241, 248, 158);
@@ -259,7 +279,23 @@ private:
     litehtml::uint_ptr m_nextFont = 1;
     QHash<QString, QImage> m_images;
     QSet<QString> m_fetching;
-    QNetworkAccessManager *m_network = nullptr;
+    int m_htmlGeneration = 0;
+    // Pictures from the web that have arrived but wait for the next layout,
+    // which takes every arrival of the last 100 ms at once.
+    QSet<QString> m_unplaced;
+    QTimer m_placeTimer;
+    // When each placed picture started to fade in, and the frame clock
+    // that runs only while one is fading.
+    QHash<QString, qint64> m_fadeStart;
+    QTimer m_fadeTimer;
+    // Pictures already scaled to the screen's pixels (cost in KB), so a
+    // frame of scrolling only copies them.
+    QCache<QString, QImage> m_scaled{96 * 1024};
+    // Each word laid out once, by font and text, instead of every frame.
+    QHash<QString, QStaticText> m_staticText;
+    // Backgrounds painted so far in this frame, for the colour behind a word.
+    QList<QPair<QRectF, QColor>> m_backs;
+    QHash<quint64, QRgb> m_readable;
     QString m_baseUrl;
     QPainter *m_painter = nullptr;
     QStack<QRect> m_clips;
