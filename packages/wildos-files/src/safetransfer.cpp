@@ -112,6 +112,17 @@ QString shareOf(const QUrl &url)
     return url.path().section(QLatin1Char('/'), 1, 1, QString::SectionSkipEmpty);
 }
 
+// A link to a folder on this PC: copied anywhere that cannot hold links,
+// KIO tries to copy it as a file and fails.
+bool linksToFolder(const QUrl &url)
+{
+    if (!url.isLocalFile()) {
+        return false;
+    }
+    const QFileInfo info(url.toLocalFile());
+    return info.isSymLink() && info.isDir();
+}
+
 int depth(const QUrl &url)
 {
     return url.adjusted(QUrl::StripTrailingSlash).path().count(QLatin1Char('/'));
@@ -125,6 +136,7 @@ SafeTransfer::SafeTransfer(const QList<QUrl> &sources, const QUrl &dest, bool as
     m_job = as ? KIO::copyAs(sources.constFirst(), dest) : KIO::copy(sources, dest);
     // The questions about name clashes still say this is a move.
     m_job->setProperty("wildosMove", move);
+    m_job->setProperty("wildosSafeTransfer", QVariant::fromValue<QObject *>(this));
     if (delegate) {
         m_job->setUiDelegate(delegate);
     }
@@ -162,11 +174,28 @@ SafeTransfer::SafeTransfer(const QList<QUrl> &sources, const QUrl &dest, bool as
         m_cancelled = job->error() == KIO::ERR_USER_CANCELED || job->error() == KJob::KilledJobError;
         // A copy stopped part way (Cancel) ends its file's job without a
         // result of its own.
-        if (m_active && !m_active->ended) {
-            ended(m_active, KIO::ERR_USER_CANCELED);
+        if (const auto active = m_active; active && !active->ended) {
+            ended(active, KIO::ERR_USER_CANCELED);
         }
         runNext();
     });
+}
+
+SafeTransfer *SafeTransfer::of(KJob *job)
+{
+    return job ? qobject_cast<SafeTransfer *>(job->property("wildosSafeTransfer").value<QObject *>()) : nullptr;
+}
+
+bool SafeTransfer::skipsLinkedFolder()
+{
+    if (!m_last || !linksToFolder(m_last->source)) {
+        return false;
+    }
+    m_failed.remove(m_last->source);
+    if (!m_linked.contains(m_last->source)) {
+        m_linked.append(m_last->source);
+    }
+    return true;
 }
 
 bool SafeTransfer::eventFilter(QObject *watched, QEvent *event)
@@ -206,6 +235,7 @@ void SafeTransfer::started(KIO::FileCopyJob *fileJob)
         });
     }
     m_active = attempt;
+    m_last = attempt;
     connect(fileJob, &KJob::result, this, [this, attempt](KJob *job) {
         ended(attempt, job->error());
     });
@@ -220,6 +250,12 @@ void SafeTransfer::ended(const std::shared_ptr<Attempt> &attempt, int error)
     // A name clash is asked about and the file tried again; nothing was
     // written.
     if (!error || error == KIO::ERR_FILE_ALREADY_EXIST || error == KIO::ERR_DIR_ALREADY_EXIST || error == KIO::ERR_IDENTICAL_FILES) {
+        return;
+    }
+    if (error == KIO::ERR_IS_DIRECTORY && linksToFolder(attempt->source)) {
+        if (!m_linked.contains(attempt->source)) {
+            m_linked.append(attempt->source);
+        }
         return;
     }
     m_failed.insert(attempt->source);
@@ -333,7 +369,7 @@ void SafeTransfer::finish()
                 kept.append(url);
             }
         }
-        Q_EMIT settled(kept, m_cancelled);
+        Q_EMIT settled(kept, m_linked, m_cancelled);
         deleteLater();
     });
 }

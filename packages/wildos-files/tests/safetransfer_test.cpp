@@ -8,6 +8,7 @@
 #include <QFileInfo>
 #include <QSignalSpy>
 #include <QTemporaryDir>
+#include <QTimer>
 #include <QTest>
 
 // Answers as a person would: Replace every clash, Skip every failure.
@@ -25,6 +26,11 @@ public:
     }
     void askUserSkip(KJob *job, KIO::SkipDialog_Options, const QString &) override
     {
+        // As Files' own asker does.
+        if (auto transfer = SafeTransfer::of(job); transfer && transfer->skipsLinkedFolder()) {
+            Q_EMIT askUserSkipResult(KIO::Result_Skip, job);
+            return;
+        }
         ++skips;
         Q_EMIT askUserSkipResult(KIO::Result_Skip, job);
     }
@@ -88,18 +94,29 @@ private:
         return url;
     }
 
-    QList<QUrl> run(const QList<QUrl> &sources, const QUrl &dest, bool move, bool *cancelled = nullptr)
+    QList<QUrl> m_linked;
+    bool m_cancelled = false;
+
+    // Runs a transfer to the end; cancelAfter (ms) stops it part way.
+    QList<QUrl> run(const QList<QUrl> &sources, const QUrl &dest, bool move, int cancelAfter = -1)
     {
         auto delegate = new KJobUiDelegate(KJobUiDelegate::Flags{});
         m_answers = new Answers(delegate);
         auto transfer = new SafeTransfer(sources, dest, false, move, delegate);
         QSignalSpy settled(transfer, &SafeTransfer::settled);
+        if (cancelAfter >= 0) {
+            QPointer<KIO::CopyJob> job = transfer->job();
+            QTimer::singleShot(cancelAfter, transfer, [job] {
+                if (job) {
+                    job->kill(KJob::EmitResult);
+                }
+            });
+        }
         if (!settled.wait(120000)) {
             return {QUrl(QStringLiteral("timeout:"))};
         }
-        if (cancelled) {
-            *cancelled = settled.constFirst().at(1).toBool();
-        }
+        m_linked = settled.constFirst().at(1).value<QList<QUrl>>();
+        m_cancelled = settled.constFirst().at(2).toBool();
         return settled.constFirst().constFirst().value<QList<QUrl>>();
     }
 
@@ -221,6 +238,48 @@ private Q_SLOTS:
         QCOMPARE(size(full + QStringLiteral("/G/small.txt")), 3000);
         QCOMPARE(QDir(full + QStringLiteral("/G")).entryList(QDir::Files | QDir::Hidden), QStringList{QStringLiteral("small.txt")});
         QDir(full + QStringLiteral("/G")).removeRecursively();
+    }
+
+    void leavesFolderLinksWhereTheyAre()
+    {
+        if (env("SAFETRANSFER_SMB").isEmpty()) {
+            QSKIP("No test share");
+        }
+        // As in vdu_controls: ddcutil_simulator_data/answer -> three_monitors.
+        clearShare();
+        write(path(QStringLiteral("from/V/data/three/detect")), 920);
+        write(path(QStringLiteral("from/V/data/one/detect")), 318);
+        QVERIFY(QFile::link(QStringLiteral("three"), path(QStringLiteral("from/V/data/answer"))));
+        auto kept = run({QUrl::fromLocalFile(path(QStringLiteral("from/V")))}, smb("SAFETRANSFER_SMB", QString()), false);
+        QVERIFY(kept.isEmpty());
+        QCOMPARE(m_linked, QList<QUrl>{QUrl::fromLocalFile(path(QStringLiteral("from/V/data/answer")))});
+        QCOMPARE(m_answers->skips, 0);
+        // Again onto the copy already there, then as a move.
+        run({QUrl::fromLocalFile(path(QStringLiteral("from/V")))}, smb("SAFETRANSFER_SMB", QString()), false);
+        QCOMPARE(m_linked.size(), 1);
+        kept = run({QUrl::fromLocalFile(path(QStringLiteral("from/V")))}, smb("SAFETRANSFER_SMB", QString()), true);
+        QVERIFY(kept.isEmpty());
+        QCOMPARE(m_linked.size(), 1);
+        QCOMPARE(m_answers->skips, 0);
+        QCOMPARE(size(smbPath(QStringLiteral("V/data/three/detect"))), 920);
+        QVERIFY(QFileInfo(path(QStringLiteral("from/V/data/answer"))).isSymLink());
+        QVERIFY(!QFileInfo::exists(path(QStringLiteral("from/V/data/three"))));
+        QVERIFY(!QFileInfo::exists(smbPath(QStringLiteral("V/data/answer"))));
+    }
+
+    void cancelLeavesNoPartFile()
+    {
+        if (env("SAFETRANSFER_SMB").isEmpty()) {
+            QSKIP("No test share");
+        }
+        clearShare();
+        write(smbPath(QStringLiteral("big.bin")), 400000000);
+        QDir().mkpath(path(QStringLiteral("to")));
+        const auto kept = run({smb("SAFETRANSFER_SMB", QStringLiteral("big.bin"))}, QUrl::fromLocalFile(path(QStringLiteral("to"))), true, 60);
+        QVERIFY(m_cancelled);
+        QCOMPARE(size(smbPath(QStringLiteral("big.bin"))), 400000000);
+        QCOMPARE(QDir(path(QStringLiteral("to"))).entryList(QDir::Files | QDir::Hidden), QStringList());
+        Q_UNUSED(kept);
     }
 
     void findsTheSamePlaceUnderTwoAddresses()

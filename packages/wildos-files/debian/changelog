@@ -6,6 +6,11 @@ wildos-files (0.1.47) trixie; urgency=medium
     is taken away again instead of being left empty. A share opened under
     two addresses is recognised as one place, so replacing a file with
     itself no longer empties it.
+  * A copy that fails, is skipped or is cancelled leaves no .part file
+    behind.
+  * A link to a folder, which a network share cannot hold, stays where it
+    was and is mentioned once, instead of an error for each one.
+  * Keep both names a folder "app-2.6.9 (2)" on a network share too.
 
  -- Wild OS Developers <dev@wildos.io>  Wed, 16 Dec 2026 11:10:49 +0000
 

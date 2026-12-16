@@ -45,7 +45,7 @@ private:
     void askInWindow(KJob *job, const QString &title, const QUrl &src, const QUrl &dest, KIO::RenameDialog_Options options,
                      KIO::filesize_t sizeSrc, KIO::filesize_t sizeDest, const QDateTime &ctimeSrc, const QDateTime &ctimeDest,
                      const QDateTime &mtimeSrc, const QDateTime &mtimeDest);
-    static QUrl keepBothUrl(const QUrl &dest);
+    static QUrl keepBothUrl(const QUrl &dest, bool isDir);
 };
 
 // "Open with" for a file no app claims: Files' own chooser instead of

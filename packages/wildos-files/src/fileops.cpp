@@ -95,7 +95,7 @@ void Asker::askUserRename(KJob *job, const QString &title, const QUrl &src, cons
     QPointer<KJob> guard(job);
     const bool canSkip = options & (KIO::RenameDialog_Skip | KIO::RenameDialog_MultipleItems);
     if (job->property("wildosEveryClashKeepsBoth").toBool() && !(options & KIO::RenameDialog_NoRename)) {
-        Q_EMIT askUserRenameResult(KIO::Result_Rename, keepBothUrl(dest), job);
+        Q_EMIT askUserRenameResult(KIO::Result_Rename, keepBothUrl(dest, options & KIO::RenameDialog_SourceIsDirectory), job);
         return;
     }
     static int counter = 0;
@@ -166,29 +166,28 @@ void Asker::askUserRename(KJob *job, const QString &title, const QUrl &src, cons
                     const QString name = reply.argumentAt<2>();
                     QUrl renamed = dest.adjusted(QUrl::RemoveFilename);
                     renamed.setPath(renamed.path() + name);
-                    Q_EMIT askUserRenameResult(KIO::Result_Rename, name.isEmpty() ? keepBothUrl(dest) : renamed, guard);
+                    Q_EMIT askUserRenameResult(KIO::Result_Rename, name.isEmpty() ? keepBothUrl(dest, options & KIO::RenameDialog_SourceIsDirectory) : renamed, guard);
                 } else {
                     Q_EMIT askUserRenameResult(KIO::Result_Cancel, QUrl(), guard);
                 }
             });
 }
 
-QUrl Asker::keepBothUrl(const QUrl &dest)
+QUrl Asker::keepBothUrl(const QUrl &dest, bool isDir)
 {
+    // "Name (2).ext", counting from 2 as the system clash dialog does. Only
+    // a file has an extension, so a folder "app-2.6.9" becomes
+    // "app-2.6.9 (2)". On a network share the name is not looked up
+    // first; if it is taken too, the copy asks again.
     const QUrl folder = KIO::upUrl(dest);
     const QString fileName = dest.fileName();
+    const QString suffix = isDir ? QString() : QMimeDatabase().suffixForFileName(fileName);
+    const QString ext = suffix.isEmpty() ? QString() : QLatin1Char('.') + suffix;
+    const QString base = fileName.left(fileName.size() - ext.size());
+    const QDir dir(folder.isLocalFile() ? folder.toLocalFile() : QString());
     QString name;
-    if (folder.isLocalFile()) {
-        const bool isDir = QFileInfo(dest.toLocalFile()).isDir();
-        const QString suffix = isDir ? QString() : QMimeDatabase().suffixForFileName(fileName);
-        const QString ext = suffix.isEmpty() ? QString() : QLatin1Char('.') + suffix;
-        const QString base = fileName.left(fileName.size() - ext.size());
-        const QDir dir(folder.toLocalFile());
-        for (int n = 2; name.isEmpty() || dir.exists(name); ++n) {
-            name = QStringLiteral("%1 (%2)%3").arg(base).arg(n).arg(ext);
-        }
-    } else {
-        name = KFileUtils::suggestName(folder, fileName);
+    for (int n = 2; name.isEmpty() || (folder.isLocalFile() && dir.exists(name)); ++n) {
+        name = QStringLiteral("%1 (%2)%3").arg(base).arg(n).arg(ext);
     }
     QUrl url = folder;
     url.setPath(folder.path() + (folder.path().endsWith(QLatin1Char('/')) ? QString() : QStringLiteral("/")) + name);
@@ -227,7 +226,8 @@ void Asker::askInWindow(KJob *job, const QString &, const QUrl &src, const QUrl 
     prompt[QStringLiteral("canKeepBoth")] = !(options & KIO::RenameDialog_NoRename);
 
     QPointer<KJob> guard(job);
-    FileOps::instance()->ask(prompt, [this, guard, dest, src](const QString &choice, bool all) {
+    const bool isDir = options & KIO::RenameDialog_SourceIsDirectory;
+    FileOps::instance()->ask(prompt, [this, guard, dest, src, isDir](const QString &choice, bool all) {
         if (!guard) {
             return;
         }
@@ -239,7 +239,7 @@ void Asker::askInWindow(KJob *job, const QString &, const QUrl &src, const QUrl 
             if (all) {
                 Q_EMIT askUserRenameResult(KIO::Result_AutoRename, QUrl(), guard);
             } else {
-                Q_EMIT askUserRenameResult(KIO::Result_Rename, keepBothUrl(dest), guard);
+                Q_EMIT askUserRenameResult(KIO::Result_Rename, keepBothUrl(dest, isDir), guard);
             }
         } else {
             Q_EMIT askUserRenameResult(KIO::Result_Cancel, QUrl(), guard);
@@ -250,6 +250,10 @@ void Asker::askInWindow(KJob *job, const QString &, const QUrl &src, const QUrl 
 
 void Asker::askUserSkip(KJob *job, KIO::SkipDialog_Options options, const QString &errorText)
 {
+    if (auto transfer = SafeTransfer::of(job); transfer && transfer->skipsLinkedFolder()) {
+        Q_EMIT askUserSkipResult(KIO::Result_Skip, job);
+        return;
+    }
     QVariantMap prompt;
     prompt[QStringLiteral("kind")] = QStringLiteral("skip");
     prompt[QStringLiteral("title")] = QCoreApplication::translate("FileOps", "A file could not be copied");
@@ -878,14 +882,23 @@ void FileOps::startTransfer(const QList<QUrl> &urls, const QUrl &folder, bool mo
 KIO::CopyJob *FileOps::safeTransfer(const QList<QUrl> &urls, const QUrl &dest, bool as, bool move)
 {
     auto transfer = new SafeTransfer(urls, dest, as, move, delegate(), this);
-    if (move) {
-        connect(transfer, &SafeTransfer::settled, this, [this](const QList<QUrl> &kept, bool cancelled) {
-            if (kept.isEmpty() || cancelled) {
-                return;
-            }
-            Q_EMIT failed(QCoreApplication::translate("FileOps", "%n file(s) could not be moved, so they are still where they were.", "", int(kept.size())));
-        });
-    }
+    connect(transfer, &SafeTransfer::settled, this, [this, move](const QList<QUrl> &kept, const QList<QUrl> &linked, bool cancelled) {
+        if (cancelled) {
+            return;
+        }
+        QStringList said;
+        if (move && !kept.isEmpty()) {
+            said.append(QCoreApplication::translate("FileOps", "%n file(s) could not be moved, so they are still where they were.", "", int(kept.size())));
+        }
+        // A NAS or Windows share cannot hold a link, and copying the folder
+        // it points to could copy far more than was picked.
+        if (!linked.isEmpty()) {
+            said.append(QCoreApplication::translate("FileOps", "%n link(s) to a folder could not go there, because that place cannot hold links. They are still where they were.", "", int(linked.size())));
+        }
+        if (!said.isEmpty()) {
+            Q_EMIT failed(said.join(QLatin1Char(' ')));
+        }
+    });
     return transfer->job();
 }
 

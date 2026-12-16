@@ -45,6 +45,13 @@ public:
         return m_job;
     }
 
+    // The transfer a copy job belongs to, if it is one of these.
+    static SafeTransfer *of(KJob *job);
+    // Asked when the copy is about to ask about a file it could not copy:
+    // true when that was a link to a folder, which a network share cannot
+    // hold. It is left where it is and reported once at the end instead.
+    bool skipsLinkedFolder();
+
     // A move the system does by renaming, where nothing is copied: within
     // one local drive, or within one share or server under one address.
     static bool movesByRenaming(const QUrl &source, const QUrl &folder);
@@ -61,9 +68,9 @@ public:
 Q_SIGNALS:
     // Everything has settled: the copy, the checks and the tidying up.
     // kept lists the source files a move left where they were because
-    // their copy failed or did not check out; cancelled, when Cancel
-    // stopped it.
-    void settled(const QList<QUrl> &kept, bool cancelled);
+    // their copy failed or did not check out, linked the links to folders
+    // that could not be copied; cancelled, when Cancel stopped it.
+    void settled(const QList<QUrl> &kept, const QList<QUrl> &linked, bool cancelled);
 
 protected:
     bool eventFilter(QObject *watched, QEvent *event) override;
@@ -105,6 +112,8 @@ private:
     bool m_finished = false;
     QList<Task> m_tasks;
     std::shared_ptr<Attempt> m_active;
+    std::shared_ptr<Attempt> m_last;
+    QList<QUrl> m_linked;
     QHash<QUrl, KIO::filesize_t> m_sizes;
     QSet<QUrl> m_failed;
     QList<QUrl> m_kept;
