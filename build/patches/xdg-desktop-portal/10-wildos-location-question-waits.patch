@@ -1,0 +1,23 @@
+Description: The location question waits for an answer
+ Without a timeout of its own, the Access dialog call for location used
+ GDBus's 25 seconds; the camera and background portals already set
+ G_MAXINT.
+Author: Wild OS Developers <dev@wildos.io>
+Forwarded: no
+
+--- a/src/location.c	2026-12-16 21:23:00.474369912 +0000
++++ b/src/location.c	2026-12-16 21:23:00.487068317 +0000
+@@ -766,6 +766,13 @@
+       return NULL;
+     }
+ 
++  /* The question waits for an answer as long as the person takes, as the
++   * camera's does. With the default 25 seconds the portal gave up on a
++   * question still on screen: nothing was remembered, the app was told
++   * location failed, and answering afterwards did nothing.
++   */
++  g_dbus_proxy_set_default_timeout (G_DBUS_PROXY (access_impl), G_MAXINT);
++
+   location = g_object_new (location_get_type (), NULL);
+ 
+   return G_DBUS_INTERFACE_SKELETON (location);
