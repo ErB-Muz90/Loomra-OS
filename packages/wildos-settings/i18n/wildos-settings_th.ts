@@ -219,6 +219,10 @@
             <source>Read it, build it or take part on GitHub</source>
             <translation>อ่าน สร้าง หรือมีส่วนร่วมบน GitHub</translation>
         </message>
+        <message>
+            <source>OS build</source>
+            <translation>บิลด์ OS</translation>
+        </message>
     </context>
     <context>
         <name>AcBackLink</name>

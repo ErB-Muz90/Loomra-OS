@@ -219,6 +219,10 @@
             <source>Read it, build it or take part on GitHub</source>
             <translation>GitHub で読む、ビルドする、参加する</translation>
         </message>
+        <message>
+            <source>OS build</source>
+            <translation>OS ビルド</translation>
+        </message>
     </context>
     <context>
         <name>AcBackLink</name>

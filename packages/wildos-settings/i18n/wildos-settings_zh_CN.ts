@@ -219,6 +219,10 @@
             <source>Read it, build it or take part on GitHub</source>
             <translation>在 GitHub 上阅读、构建或参与</translation>
         </message>
+        <message>
+            <source>OS build</source>
+            <translation>操作系统内部版本</translation>
+        </message>
     </context>
     <context>
         <name>AcBackLink</name>

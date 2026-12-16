@@ -219,6 +219,10 @@
             <source>Read it, build it or take part on GitHub</source>
             <translation>Léelo, compílalo o participa en GitHub</translation>
         </message>
+        <message>
+            <source>OS build</source>
+            <translation>Compilación del SO</translation>
+        </message>
     </context>
     <context>
         <name>AcBackLink</name>

@@ -219,6 +219,10 @@
             <source>Read it, build it or take part on GitHub</source>
             <translation>GitHub-এ এটি পড়ুন, বিল্ড করুন বা অংশ নিন</translation>
         </message>
+        <message>
+            <source>OS build</source>
+            <translation>OS বিল্ড</translation>
+        </message>
     </context>
     <context>
         <name>AcBackLink</name>

@@ -27,6 +27,7 @@ PageScroll {
     readonly property var osSpecs: [
         [qsTr("Edition"), System.osName],
         [qsTr("Version"), System.osVersion],
+        [qsTr("OS build"), System.osBuild > 0 ? String(System.osBuild) : qsTr("Unknown")],
         [qsTr("Installed on"), System.installedOn],
         [qsTr("Kernel"), System.kernel]
     ].filter(row => row[1] && row[1].length > 0)

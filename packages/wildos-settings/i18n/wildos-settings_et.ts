@@ -219,6 +219,10 @@
             <source>Read it, build it or take part on GitHub</source>
             <translation>Loe seda, ehita seda või osale GitHubis</translation>
         </message>
+        <message>
+            <source>OS build</source>
+            <translation>OS-i järk</translation>
+        </message>
     </context>
     <context>
         <name>AcBackLink</name>

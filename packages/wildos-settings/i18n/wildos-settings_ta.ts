@@ -219,6 +219,10 @@
             <source>Read it, build it or take part on GitHub</source>
             <translation>GitHub இல் அதைப் படிக்கவும், உருவாக்கவும் அல்லது பங்கேற்கவும்</translation>
         </message>
+        <message>
+            <source>OS build</source>
+            <translation>OS பில்ட்</translation>
+        </message>
     </context>
     <context>
         <name>AcBackLink</name>

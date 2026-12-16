@@ -107,6 +107,7 @@ qt_add_qml_module(wildos-settings
         src/mirror.cpp src/mirror.h
         src/freespace.cpp src/freespace.h
         src/storagescan.cpp src/storagescan.h
+        src/osbuild.cpp src/osbuild.h
         src/storageusage.cpp src/storageusage.h
         src/savememory.cpp src/savememory.h
         src/firewall.cpp src/firewall.h
@@ -144,7 +145,8 @@ target_link_libraries(wildos-settings PRIVATE
     util
 )
 
-# The Storage page's scanner against a tree made by the test:
+# The Storage page's scanner against a tree made by the test, and About's
+# build number against a made-up dpkg status file:
 # cmake -DWILDOS_SETTINGS_TESTS=ON, then ctest.
 option(WILDOS_SETTINGS_TESTS "Build the unit tests" OFF)
 if(WILDOS_SETTINGS_TESTS)
@@ -154,6 +156,11 @@ if(WILDOS_SETTINGS_TESTS)
     target_include_directories(storagescan-test PRIVATE ${CMAKE_CURRENT_SOURCE_DIR}/src)
     target_link_libraries(storagescan-test PRIVATE Qt6::Core Qt6::Test)
     add_test(NAME storagescan COMMAND storagescan-test)
+
+    qt_add_executable(osbuild-test tests/osbuild_test.cpp src/osbuild.cpp)
+    target_include_directories(osbuild-test PRIVATE ${CMAKE_CURRENT_SOURCE_DIR}/src)
+    target_link_libraries(osbuild-test PRIVATE Qt6::Core Qt6::Test)
+    add_test(NAME osbuild COMMAND osbuild-test)
 endif()
 
 install(TARGETS wildos-settings RUNTIME DESTINATION ${CMAKE_INSTALL_BINDIR})

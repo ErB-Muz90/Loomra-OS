@@ -219,6 +219,10 @@
             <source>Read it, build it or take part on GitHub</source>
             <translation>Čitajte ga, izgradite ga ili sudjelujte na GitHubu</translation>
         </message>
+        <message>
+            <source>OS build</source>
+            <translation>Međuverzija OS-a</translation>
+        </message>
     </context>
     <context>
         <name>AcBackLink</name>

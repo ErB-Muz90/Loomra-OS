@@ -219,6 +219,10 @@
             <source>Read it, build it or take part on GitHub</source>
             <translation>Lees hem, bouw hem of doe mee op GitHub</translation>
         </message>
+        <message>
+            <source>OS build</source>
+            <translation>Build van besturingssysteem</translation>
+        </message>
     </context>
     <context>
         <name>AcBackLink</name>

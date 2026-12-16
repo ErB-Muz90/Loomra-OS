@@ -1,4 +1,5 @@
 #include "system.h"
+#include "osbuild.h"
 #include "updateschedule.h"
 
 #include <KConfigGroup>
@@ -316,6 +317,11 @@ QString System::kernel() const
     const QString full = QSysInfo::kernelVersion();
     const auto match = number.match(full);
     return match.hasMatch() ? match.captured(0) : full;
+}
+
+int System::osBuild() const
+{
+    return OsBuild::installed();
 }
 
 QString System::architecture() const

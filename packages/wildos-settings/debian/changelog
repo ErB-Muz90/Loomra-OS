@@ -1,3 +1,11 @@
+wildos-settings (0.1.227) trixie; urgency=medium
+
+  * About shows the OS build, the Wild OS build this PC is on, under
+    Version and in what Copy copies, so a problem report can say which
+    build it happened on.
+
+ -- Wild OS Developers <dev@wildos.io>  Wed, 16 Dec 2026 20:05:00 +0000
+
 wildos-settings (0.1.226) trixie; urgency=medium
 
   * Choose the font Wild OS uses everywhere in Settings > Fonts: every text

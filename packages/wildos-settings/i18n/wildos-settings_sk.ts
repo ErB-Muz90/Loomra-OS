@@ -219,6 +219,10 @@
             <source>Read it, build it or take part on GitHub</source>
             <translation>Čítajte ho, zostavte ho alebo sa zapojte na GitHube</translation>
         </message>
+        <message>
+            <source>OS build</source>
+            <translation>Zostava OS</translation>
+        </message>
     </context>
     <context>
         <name>AcBackLink</name>

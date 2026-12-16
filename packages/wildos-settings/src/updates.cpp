@@ -1,4 +1,5 @@
 #include "updates.h"
+#include "osbuild.h"
 #include "securetime.h"
 #include "updateschedule.h"
 
@@ -83,15 +84,6 @@ QString summaryMarker()
 QString notesCache()
 {
     return QStandardPaths::writableLocation(QStandardPaths::GenericCacheLocation) + QStringLiteral("/wildos/update-notes.json");
-}
-
-// The build a package version was made in: 0.1.0+r261 is build 261. Local
-// builds carry no +r and count as 0.
-int buildOf(const QString &version)
-{
-    static const QRegularExpression revision(QStringLiteral("\\+r(\\d+)"));
-    const auto match = revision.match(version);
-    return match.hasMatch() ? match.captured(1).toInt() : 0;
 }
 
 // The notes come from the update site, so they go the way apt goes there:
@@ -1105,7 +1097,7 @@ void Updates::readUpdates(bool quiet)
         for (const QVariant &update : std::as_const(m_updates)) {
             const auto map = update.toMap();
             if (map.value(QStringLiteral("name")).toString().startsWith(QLatin1String("wildos"))) {
-                m_pendingBuild = std::max(m_pendingBuild, buildOf(map.value(QStringLiteral("version")).toString()));
+                m_pendingBuild = std::max(m_pendingBuild, OsBuild::ofVersion(map.value(QStringLiteral("version")).toString()));
             }
         }
         Q_EMIT updatesChanged();
@@ -1443,20 +1435,7 @@ QVariantMap Updates::describe(const QString &package) const
 
 void Updates::readInstalledBuild()
 {
-    // A build stamps its number only on the packages it changed, so the
-    // highest number among them is the build this computer has.
-    QProcess query;
-    query.start(QStringLiteral("dpkg-query"), {QStringLiteral("-W"), QStringLiteral("-f=${Status}\t${Version}\n"), QStringLiteral("wildos-*")});
-    if (!query.waitForFinished(3000)) {
-        return;
-    }
-    int build = 0;
-    const auto lines = QString::fromUtf8(query.readAllStandardOutput()).split(QLatin1Char('\n'), Qt::SkipEmptyParts);
-    for (const QString &line : lines) {
-        if (line.section(QLatin1Char('\t'), 0, 0).endsWith(QLatin1String(" installed"))) {
-            build = std::max(build, buildOf(line.section(QLatin1Char('\t'), 1)));
-        }
-    }
+    const int build = OsBuild::installed();
     if (build != m_installedBuild) {
         m_installedBuild = build;
         Q_EMIT installedBuildChanged();

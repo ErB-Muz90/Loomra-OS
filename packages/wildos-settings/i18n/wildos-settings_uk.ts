@@ -219,6 +219,10 @@
             <source>Read it, build it or take part on GitHub</source>
             <translation>Читайте, збирайте або долучайтеся на GitHub</translation>
         </message>
+        <message>
+            <source>OS build</source>
+            <translation>Збірка ОС</translation>
+        </message>
     </context>
     <context>
         <name>AcBackLink</name>

@@ -23,6 +23,9 @@ class System : public QObject
     Q_PROPERTY(QString osName READ osName CONSTANT)
     Q_PROPERTY(QString osVersion READ osVersion CONSTANT)
     Q_PROPERTY(QString kernel READ kernel CONSTANT)
+    // The Wild OS build installed, as Windows shows its OS build: 0 when no
+    // Wild OS package carries one (a computer on local builds).
+    Q_PROPERTY(int osBuild READ osBuild CONSTANT)
     Q_PROPERTY(QString deviceModel READ deviceModel CONSTANT)
     Q_PROPERTY(QString processor READ processor CONSTANT)
     Q_PROPERTY(QString memory READ memory CONSTANT)
@@ -136,6 +139,7 @@ public:
     QString osName() const { return m_osName; }
     QString osVersion() const { return m_osVersion; }
     QString kernel() const;
+    int osBuild() const;
     QString deviceModel() const { return m_deviceModel; }
     QString processor() const { return m_processor; }
     QString memory() const { return m_memory; }

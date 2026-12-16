@@ -219,6 +219,10 @@
             <source>Read it, build it or take part on GitHub</source>
             <translation>GitHub वर तो वाचा, बिल्ड करा किंवा सहभागी व्हा</translation>
         </message>
+        <message>
+            <source>OS build</source>
+            <translation>OS बिल्ड</translation>
+        </message>
     </context>
     <context>
         <name>AcBackLink</name>

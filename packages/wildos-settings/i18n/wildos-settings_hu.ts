@@ -219,6 +219,10 @@
             <source>Read it, build it or take part on GitHub</source>
             <translation>Olvassa el, fordítsa le vagy vegyen részt a fejlesztésben a GitHubon</translation>
         </message>
+        <message>
+            <source>OS build</source>
+            <translation>Operációs rendszer buildje</translation>
+        </message>
     </context>
     <context>
         <name>AcBackLink</name>
