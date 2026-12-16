@@ -1,3 +1,11 @@
+wildos-branding (0.1.213) trixie; urgency=medium
+
+  * The red behind the close button of Brave, and of Chrome, Chromium or
+    Edge on their GTK look, stays inside the window and follows its
+    rounded corner, instead of sticking out past the right edge.
+
+ -- Wild OS Developers <dev@wildos.io>  Wed, 16 Dec 2026 19:09:04 +0000
+
 wildos-branding (0.1.212) trixie; urgency=medium
 
   * Finished and failed file copies have the cross in the corner of their

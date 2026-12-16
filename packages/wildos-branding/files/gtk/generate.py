@@ -1055,8 +1055,11 @@ windowcontrols > button, headerbar.default-decoration windowcontrols > button {
 4|windowcontrols > button > image { padding: 0; background: none; box-shadow: none; -gtk-icon-size: 16px; }
 3|headerbar button.titlebutton:first-child, .titlebar button.titlebutton:first-child { margin-left: 0; }
 /* Chromium lays out each button on its own (each is a first child), always
-   6px apart. */
+   6px apart. It places them from the window's edge inwards and takes the
+   outermost one's left margin as its gap from that edge, so close keeps no
+   margin or it would stick out of the window. */
 3|headerbar windowcontrols button.titlebutton, headerbar windowcontrols button.titlebutton:first-child { margin-left: -6px; }
+3|headerbar windowcontrols button.titlebutton.close, headerbar windowcontrols button.titlebutton.close:first-child { margin-left: 0; }
 4|windowcontrols > button:first-child { margin-left: 0; }
 
 3|headerbar button.titlebutton:hover, .titlebar button.titlebutton:hover,
