@@ -15,6 +15,7 @@
 #include <QSet>
 #include <QStandardPaths>
 #include <QUrl>
+#include <QtMath>
 
 #include <array>
 #include <climits>
@@ -30,13 +31,6 @@ QHash<QString, QRectF> &boundsCache()
 {
     static QHash<QString, QRectF> cache;
     return cache;
-}
-
-// Each window paints on its own render thread, so two can measure at once.
-QMutex &boundsLock()
-{
-    static QMutex lock;
-    return lock;
 }
 
 bool hasInk(const QImage &image)
@@ -238,7 +232,7 @@ public:
         return *reset;
     }
 
-    void request(QQuickItem *icon)
+    void request(ThemeIcon *icon)
     {
         m_waiting.append(icon);
         if (m_timer.isActive()) {
@@ -268,14 +262,14 @@ private:
         const auto waiting = std::exchange(m_waiting, {});
         for (const auto &icon : waiting) {
             if (icon) {
-                icon->update();
+                icon->refresh();
             }
         }
     }
 
     QTimer m_timer;
     QElapsedTimer m_last;
-    QList<QPointer<QQuickItem>> m_waiting;
+    QList<QPointer<ThemeIcon>> m_waiting;
 };
 
 // An update replaces a file in well under a second, but a whole upgrade can
@@ -349,7 +343,7 @@ void ThemeIcon::setTrim(bool trim)
     if (m_trim != trim) {
         m_trim = trim;
         Q_EMIT trimChanged();
-        update();
+        refresh();
     }
 }
 
@@ -359,7 +353,7 @@ void ThemeIcon::setContentScale(qreal scale)
     if (!qFuzzyCompare(m_contentScale, scale)) {
         m_contentScale = scale;
         Q_EMIT trimChanged();
-        update();
+        refresh();
     }
 }
 
@@ -420,7 +414,10 @@ void ThemeIcon::resolve()
     default:
         break;
     }
-    if (m_icon.isNull()) {
+    // What was asked for, kept when nothing is found for it so the retries
+    // know what to read.
+    const QString wanted = m_key;
+    if (m_icon.isNull() && !m_name.isEmpty()) {
         m_icon = iconFor(m_name);
         m_key = m_name;
     }
@@ -428,8 +425,11 @@ void ThemeIcon::resolve()
         m_icon = QIcon::fromTheme(m_fallback);
         m_key = m_fallback;
     }
+    if (m_icon.isNull()) {
+        m_key = !wanted.isEmpty() ? wanted : !m_name.isEmpty() ? m_name : m_fallback;
+    }
     Q_EMIT nameChanged();
-    update();
+    refresh();
 }
 
 QRectF ThemeIcon::visibleBounds(bool *blank)
@@ -439,13 +439,10 @@ QRectF ThemeIcon::visibleBounds(bool *blank)
     if (m_key.isEmpty()) {
         return whole;
     }
-    {
-        QMutexLocker locker(&boundsLock());
-        const auto &cache = boundsCache();
-        const auto found = cache.constFind(m_key);
-        if (found != cache.constEnd()) {
-            return *found;
-        }
+    const auto &cache = boundsCache();
+    const auto found = cache.constFind(m_key);
+    if (found != cache.constEnd()) {
+        return *found;
     }
     // Faint shadows and glows at the edge do not count as the icon.
     constexpr int side = 128;
@@ -471,7 +468,6 @@ QRectF ThemeIcon::visibleBounds(bool *blank)
     }
     const QRectF bounds = right < left ? whole
                                        : QRectF(qreal(left) / side, qreal(top) / side, qreal(right - left + 1) / side, qreal(bottom - top + 1) / side);
-    QMutexLocker locker(&boundsLock());
     boundsCache().insert(m_key, bounds);
     return bounds;
 }
@@ -489,25 +485,54 @@ void ThemeIcon::afterPaint(bool blank)
     }
 }
 
+// The file the icon is drawn from: its own path, or the theme file for its
+// name. The name the item was given is tried too, since an icon whose loader
+// has gone may no longer know its own.
+QString ThemeIcon::directFile() const
+{
+    if (m_key.startsWith(QLatin1Char('#'))) {
+        return themeFile(m_icon.name());
+    }
+    QStringList names{m_icon.name()};
+    names += m_key.split(QLatin1Char(','), Qt::SkipEmptyParts);
+    for (QString name : std::as_const(names)) {
+        name = name.trimmed();
+        if (name.startsWith(QLatin1String("file:"))) {
+            name = QUrl(name).toLocalFile();
+        }
+        const QString file = name.startsWith(QLatin1Char('/')) ? (QFileInfo::exists(name) ? name : QString()) : themeFile(name);
+        if (!file.isEmpty()) {
+            return file;
+        }
+    }
+    return {};
+}
+
 void ThemeIcon::reload()
 {
     if (!m_blank) {
         return;
     }
+    // A name that found nothing when it was set may find its icon now.
+    const bool lost = m_icon.isNull();
+    if (lost && !m_key.startsWith(QLatin1Char('#'))) {
+        const QIcon again = iconFor(m_key);
+        if (!again.isNull()) {
+            m_icon = again;
+        }
+    }
     // A fresh read of the icon's own file, past the loader's memory of the
-    // failed one. Only when there is no file to read is the loader reset.
-    const QString file = m_key.startsWith(QLatin1Char('/')) ? m_key : themeFile(m_icon.name());
+    // failed one. Only when there is no file to read, and the loader drew
+    // nothing for an icon it does know, is the loader reset.
+    const QString file = directFile();
     if (!file.isEmpty()) {
         m_direct = QIcon(file);
     }
-    {
-        QMutexLocker locker(&boundsLock());
-        boundsCache().remove(m_key);
-    }
-    if (file.isEmpty()) {
+    boundsCache().remove(m_key);
+    if (file.isEmpty() && !lost) {
         LoaderReset::instance().request(this);
     } else {
-        update();
+        refresh();
     }
 }
 
@@ -534,39 +559,74 @@ void ThemeIcon::itemChange(ItemChange change, const ItemChangeData &data)
                     reloadSoon();
                 }
             });
+            refresh();
         }
     } else if (change == ItemVisibleHasChanged && data.boolValue) {
         reloadSoon();
+    } else if (change == ItemDevicePixelRatioHasChanged) {
+        refresh();
     }
     QQuickPaintedItem::itemChange(change, data);
 }
 
-void ThemeIcon::paint(QPainter *painter)
+void ThemeIcon::refresh()
 {
-    if (m_icon.isNull() || width() <= 0 || height() <= 0) {
-        return;
-    }
-    const qreal dpr = window() ? window()->effectiveDevicePixelRatio() : 1.0;
-    painter->setRenderHint(QPainter::SmoothPixmapTransform);
+    polish();
+}
 
-    // paint() runs on the render thread; the retry belongs to the item's.
-    const auto report = [this](bool blank) {
-        QMetaObject::invokeMethod(
-            this,
-            [this, blank] {
-                afterPaint(blank);
-            },
-            Qt::QueuedConnection);
-    };
+void ThemeIcon::geometryChange(const QRectF &newGeometry, const QRectF &oldGeometry)
+{
+    QQuickPaintedItem::geometryChange(newGeometry, oldGeometry);
+    if (newGeometry.size() != oldGeometry.size()) {
+        refresh();
+    }
+}
+
+void ThemeIcon::updatePolish()
+{
+    QQuickPaintedItem::updatePolish();
+    const qreal dpr = window() ? window()->effectiveDevicePixelRatio() : 1.0;
+    bool blank = false;
+    QImage frame = render(dpr, &blank);
+    {
+        QMutexLocker locker(&m_frameLock);
+        m_frame = std::move(frame);
+        m_frameDpr = dpr;
+    }
+    update();
+    afterPaint(blank);
+}
+
+// The whole item, in device pixels, drawn here on the GUI thread.
+QImage ThemeIcon::render(qreal dpr, bool *blank)
+{
+    *blank = false;
+    if (width() <= 0 || height() <= 0) {
+        return {};
+    }
+    const QIcon &icon = shown();
+    if (icon.isNull()) {
+        // A name that found nothing, or an icon whose loader has gone.
+        *blank = !m_key.isEmpty();
+        return {};
+    }
+    QImage frame(qMax(1, qCeil(width() * dpr)), qMax(1, qCeil(height() * dpr)), QImage::Format_ARGB32_Premultiplied);
+    frame.fill(Qt::transparent);
+    QPainter painter(&frame);
+    painter.setRenderHint(QPainter::SmoothPixmapTransform);
 
     if (!m_trim) {
-        const QSize logical{int(width()), int(height())};
-        const QPixmap pixmap = iconPixmap(shown(), logical, dpr, !m_direct.isNull());
-        const QSizeF drawn = QSizeF(pixmap.size()) / pixmap.devicePixelRatio();
-        const QRectF target((width() - drawn.width()) / 2, (height() - drawn.height()) / 2, drawn.width(), drawn.height());
-        painter->drawPixmap(target, pixmap, QRectF(pixmap.rect()));
-        report(pixmap.isNull() || !hasInk(pixmap.toImage()));
-        return;
+        const QPixmap pixmap = iconPixmap(icon, QSize(int(width()), int(height())), dpr, !m_direct.isNull());
+        if (pixmap.isNull()) {
+            *blank = true;
+            return {};
+        }
+        // Drawn in device pixels, as it came out.
+        QPixmap device = pixmap;
+        device.setDevicePixelRatio(1.0);
+        painter.drawPixmap(QPoint(qRound((frame.width() - device.width()) / 2.0), qRound((frame.height() - device.height()) / 2.0)), device);
+        *blank = !hasInk(device.toImage());
+        return frame;
     }
 
     // The visible part fills the box's height (contentScale of the item) and
@@ -585,12 +645,23 @@ void ThemeIcon::paint(QPainter *painter)
     // larger or a fraction of a pixel along resampled the finished picture
     // and softened every edge in it.
     const int side = qMax(1, qRound(full * dpr));
-    const QImage image = renderSquare(shown(), side, 1.0, !m_direct.isNull());
+    const QImage image = renderSquare(icon, side, 1.0, !m_direct.isNull());
     const QPointF centre = bounds.center() * side;
-    const QPoint topLeft(qRound(width() * dpr / 2 - centre.x()), qRound(height() * dpr / 2 - centre.y()));
+    painter.drawImage(QPoint(qRound(width() * dpr / 2 - centre.x()), qRound(height() * dpr / 2 - centre.y())), image);
+    *blank = blankBounds || !hasInk(image);
+    return frame;
+}
+
+void ThemeIcon::paint(QPainter *painter)
+{
+    // On the render thread: only the picture updatePolish() made is used
+    // here, never the icon itself.
+    QMutexLocker locker(&m_frameLock);
+    if (m_frame.isNull()) {
+        return;
+    }
     painter->save();
-    painter->scale(1 / dpr, 1 / dpr);
-    painter->drawImage(topLeft, image);
+    painter->scale(1 / m_frameDpr, 1 / m_frameDpr);
+    painter->drawImage(QPoint(0, 0), m_frame);
     painter->restore();
-    report(blankBounds || !hasInk(image));
 }

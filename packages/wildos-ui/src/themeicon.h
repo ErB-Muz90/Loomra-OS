@@ -1,6 +1,8 @@
 #pragma once
 
 #include <QIcon>
+#include <QImage>
+#include <QMutex>
 #include <QQuickPaintedItem>
 #include <QQmlEngine>
 #include <QTimer>
@@ -17,9 +19,16 @@
 // same size; `contentScale` then leaves the share of the box the design's
 // own icons leave (40 of 48 for the app icon grid).
 //
-// An icon that draws as nothing at all is taken as a failed load (the file
-// was being replaced by an update when it was read) and loaded again, so it
-// never stays blank.
+// The icon is drawn into a picture on the GUI thread and paint() only copies
+// that picture. Qt binds a theme icon to the icon loader of the thread that
+// first draws it after a theme change, and under Plasma that loader is
+// per thread: drawn on a window's render thread, the icon was bound to that
+// thread's loader and came out empty, for every item in plasmashell showing
+// that icon, once the thread ended (a closed popup gives its render thread
+// up after half a minute).
+//
+// An icon that draws as nothing at all, or a name whose lookup comes back
+// empty, is read again from its own file, so it never stays blank.
 class ThemeIcon : public QQuickPaintedItem
 {
     Q_OBJECT
@@ -48,9 +57,13 @@ public:
     void setContentScale(qreal scale);
 
     void paint(QPainter *painter) override;
+    // Draws the icon again at the next frame.
+    void refresh();
 
 protected:
     void itemChange(ItemChange change, const ItemChangeData &data) override;
+    void geometryChange(const QRectF &newGeometry, const QRectF &oldGeometry) override;
+    void updatePolish() override;
 
 Q_SIGNALS:
     void nameChanged();
@@ -63,6 +76,8 @@ private:
     void afterPaint(bool blank);
     void reload();
     void reloadSoon();
+    QString directFile() const;
+    QImage render(qreal dpr, bool *blank);
     // The icon as last read from its file directly, once the loader's own
     // read came back blank.
     const QIcon &shown() const { return m_direct.isNull() ? m_icon : m_direct; }
@@ -79,4 +94,8 @@ private:
     int m_retries = 0;
     QTimer m_retry;
     QMetaObject::Connection m_windowShown;
+    // What paint() copies, in device pixels, made by updatePolish().
+    QImage m_frame;
+    qreal m_frameDpr = 1.0;
+    QMutex m_frameLock;
 };
