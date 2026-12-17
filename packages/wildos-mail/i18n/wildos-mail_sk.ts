@@ -833,10 +833,6 @@
             <translation>Dnes</translation>
         </message>
         <message>
-            <source>Check for changes</source>
-            <translation>Skontrolovať zmeny</translation>
-        </message>
-        <message>
             <source>Weeks start on Monday</source>
             <translation>Týždne začínajú v pondelok</translation>
         </message>
@@ -939,10 +935,6 @@
         <message>
             <source>Show the calendars</source>
             <translation>Zobraziť kalendáre</translation>
-        </message>
-        <message>
-            <source>Sync</source>
-            <translation>Synchronizovať</translation>
         </message>
     </context>
     <context>
@@ -4071,10 +4063,6 @@ bola prečítaná %4.</translation>
             <translation>Exportovať</translation>
         </message>
         <message>
-            <source>Check for changes</source>
-            <translation>Skontrolovať zmeny</translation>
-        </message>
-        <message>
             <source>Sort: A to Z</source>
             <translation>Zoradiť: od A po Z</translation>
         </message>
@@ -4301,10 +4289,6 @@ bola prečítaná %4.</translation>
         <message>
             <source>Link</source>
             <translation>Odkaz</translation>
-        </message>
-        <message>
-            <source>Sync</source>
-            <translation>Synchronizovať</translation>
         </message>
     </context>
     <context>
@@ -6422,6 +6406,21 @@ bola prečítaná %4.</translation>
         </message>
     </context>
     <context>
+        <name>SyncButton</name>
+        <message>
+            <source>Check for changes</source>
+            <translation>Skontrolovať zmeny</translation>
+        </message>
+        <message>
+            <source>Sync</source>
+            <translation>Synchronizovať</translation>
+        </message>
+        <message>
+            <source>No account to sync</source>
+            <translation>Nie je žiadne konto na synchronizáciu</translation>
+        </message>
+    </context>
+    <context>
         <name>TaskRow</name>
         <message>
             <source>From email: %1</source>
@@ -6660,10 +6659,6 @@ bola prečítaná %4.</translation>
         <message>
             <source>New task</source>
             <translation>Nová úloha</translation>
-        </message>
-        <message>
-            <source>Check for changes</source>
-            <translation>Skontrolovať zmeny</translation>
         </message>
         <message>
             <source>Sort</source>

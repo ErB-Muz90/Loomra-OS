@@ -833,10 +833,6 @@
             <translation>Avui</translation>
         </message>
         <message>
-            <source>Check for changes</source>
-            <translation>Cerca canvis</translation>
-        </message>
-        <message>
             <source>Weeks start on Monday</source>
             <translation>Les setmanes comencen en dilluns</translation>
         </message>
@@ -939,10 +935,6 @@
         <message>
             <source>Show the calendars</source>
             <translation>Mostra els calendaris</translation>
-        </message>
-        <message>
-            <source>Sync</source>
-            <translation>Sincronitza</translation>
         </message>
     </context>
     <context>
@@ -4065,10 +4057,6 @@ s'ha llegit el %4.</translation>
             <translation>Exporta</translation>
         </message>
         <message>
-            <source>Check for changes</source>
-            <translation>Cerca canvis</translation>
-        </message>
-        <message>
             <source>Sort: A to Z</source>
             <translation>Ordena: de A a Z</translation>
         </message>
@@ -4295,10 +4283,6 @@ s'ha llegit el %4.</translation>
         <message>
             <source>Link</source>
             <translation>Enllaç</translation>
-        </message>
-        <message>
-            <source>Sync</source>
-            <translation>Sincronitza</translation>
         </message>
     </context>
     <context>
@@ -6416,6 +6400,21 @@ s'ha llegit el %4.</translation>
         </message>
     </context>
     <context>
+        <name>SyncButton</name>
+        <message>
+            <source>Check for changes</source>
+            <translation>Cerca canvis</translation>
+        </message>
+        <message>
+            <source>Sync</source>
+            <translation>Sincronitza</translation>
+        </message>
+        <message>
+            <source>No account to sync</source>
+            <translation>No hi ha cap compte per sincronitzar</translation>
+        </message>
+    </context>
+    <context>
         <name>TaskRow</name>
         <message>
             <source>From email: %1</source>
@@ -6654,10 +6653,6 @@ s'ha llegit el %4.</translation>
         <message>
             <source>New task</source>
             <translation>Tasca nova</translation>
-        </message>
-        <message>
-            <source>Check for changes</source>
-            <translation>Cerca canvis</translation>
         </message>
         <message>
             <source>Sort</source>

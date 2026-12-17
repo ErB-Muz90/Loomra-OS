@@ -833,10 +833,6 @@
             <translation>Šodien</translation>
         </message>
         <message>
-            <source>Check for changes</source>
-            <translation>Pārbaudīt izmaiņas</translation>
-        </message>
-        <message>
             <source>Weeks start on Monday</source>
             <translation>Nedēļas sākas pirmdienā</translation>
         </message>
@@ -939,10 +935,6 @@
         <message>
             <source>Show the calendars</source>
             <translation>Rādīt kalendārus</translation>
-        </message>
-        <message>
-            <source>Sync</source>
-            <translation>Sinhronizēt</translation>
         </message>
     </context>
     <context>
@@ -4071,10 +4063,6 @@ tika izlasīts %4.</translation>
             <translation>Eksportēt</translation>
         </message>
         <message>
-            <source>Check for changes</source>
-            <translation>Pārbaudīt izmaiņas</translation>
-        </message>
-        <message>
             <source>Sort: A to Z</source>
             <translation>Kārtot: no A līdz Z</translation>
         </message>
@@ -4301,10 +4289,6 @@ tika izlasīts %4.</translation>
         <message>
             <source>Link</source>
             <translation>Saite</translation>
-        </message>
-        <message>
-            <source>Sync</source>
-            <translation>Sinhronizēt</translation>
         </message>
     </context>
     <context>
@@ -6422,6 +6406,21 @@ tika izlasīts %4.</translation>
         </message>
     </context>
     <context>
+        <name>SyncButton</name>
+        <message>
+            <source>Check for changes</source>
+            <translation>Pārbaudīt izmaiņas</translation>
+        </message>
+        <message>
+            <source>Sync</source>
+            <translation>Sinhronizēt</translation>
+        </message>
+        <message>
+            <source>No account to sync</source>
+            <translation>Nav konta, ko sinhronizēt</translation>
+        </message>
+    </context>
+    <context>
         <name>TaskRow</name>
         <message>
             <source>From email: %1</source>
@@ -6660,10 +6659,6 @@ tika izlasīts %4.</translation>
         <message>
             <source>New task</source>
             <translation>Jauns uzdevums</translation>
-        </message>
-        <message>
-            <source>Check for changes</source>
-            <translation>Pārbaudīt izmaiņas</translation>
         </message>
         <message>
             <source>Sort</source>

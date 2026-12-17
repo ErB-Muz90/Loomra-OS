@@ -40,6 +40,9 @@ class PeopleEngine : public QObject
     // True while a refresh asked of the accounts is still running, held for
     // at least a moment so a quick one still shows the icon turning.
     Q_PROPERTY(bool syncing READ syncing NOTIFY syncingChanged)
+    // An address book here belongs to an account (CardDAV, Google...), so
+    // Sync has something to check; this PC's own book has nothing.
+    Q_PROPERTY(bool canSync READ canSync NOTIFY contactsChanged)
     Q_PROPERTY(QString problem READ problem NOTIFY readyChanged)
     // [{uid, name, account, readOnly, count}]: one per address book.
     Q_PROPERTY(QVariantList books READ books NOTIFY contactsChanged)
@@ -128,6 +131,7 @@ public:
     Q_INVOKABLE QStringList accountAddresses() const;
     Q_INVOKABLE void refresh();
     bool syncing() const { return m_syncing > 0 || m_syncHold.isActive(); }
+    bool canSync() const;
     // Counts a refresh in and out; the callback ends it.
     void startRefresh(EClient *client);
     static void onRefreshed(GObject *, GAsyncResult *result, gpointer);
@@ -161,6 +165,8 @@ private:
         QString account;
         bool readOnly = false;
         bool google = false;
+        // Kept somewhere other than this PC (any backend but "local").
+        bool remote = false;
     };
 
     static void onRegistryReady(GObject *, GAsyncResult *result, gpointer self);

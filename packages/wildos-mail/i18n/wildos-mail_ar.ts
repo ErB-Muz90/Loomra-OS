@@ -833,10 +833,6 @@
             <translation>اليوم</translation>
         </message>
         <message>
-            <source>Check for changes</source>
-            <translation>التحقق من التغييرات</translation>
-        </message>
-        <message>
             <source>Weeks start on Monday</source>
             <translation>تبدأ الأسابيع يوم الاثنين</translation>
         </message>
@@ -939,10 +935,6 @@
         <message>
             <source>Show the calendars</source>
             <translation>إظهار التقاويم</translation>
-        </message>
-        <message>
-            <source>Sync</source>
-            <translation>مزامنة</translation>
         </message>
     </context>
     <context>
@@ -4089,10 +4081,6 @@ was read on %4.</source>
             <translation>تصدير</translation>
         </message>
         <message>
-            <source>Check for changes</source>
-            <translation>التحقق من التغييرات</translation>
-        </message>
-        <message>
             <source>Sort: A to Z</source>
             <translation>فرز: من أ إلى ي</translation>
         </message>
@@ -4319,10 +4307,6 @@ was read on %4.</source>
         <message>
             <source>Link</source>
             <translation>رابط</translation>
-        </message>
-        <message>
-            <source>Sync</source>
-            <translation>مزامنة</translation>
         </message>
     </context>
     <context>
@@ -6440,6 +6424,21 @@ was read on %4.</source>
         </message>
     </context>
     <context>
+        <name>SyncButton</name>
+        <message>
+            <source>Check for changes</source>
+            <translation>التحقق من التغييرات</translation>
+        </message>
+        <message>
+            <source>Sync</source>
+            <translation>مزامنة</translation>
+        </message>
+        <message>
+            <source>No account to sync</source>
+            <translation>لا يوجد حساب للمزامنة</translation>
+        </message>
+    </context>
+    <context>
         <name>TaskRow</name>
         <message>
             <source>From email: %1</source>
@@ -6678,10 +6677,6 @@ was read on %4.</source>
         <message>
             <source>New task</source>
             <translation>مهمة جديدة</translation>
-        </message>
-        <message>
-            <source>Check for changes</source>
-            <translation>التحقق من التغييرات</translation>
         </message>
         <message>
             <source>Sort</source>

@@ -308,11 +308,9 @@ Item {
                     Item {
                         Layout.fillWidth: true
                     }
-                    CommandButton {
-                        text: qsTr("Sync")
-                        iconName: "refresh"
-                        tip: qsTr("Check for changes")
-                        spinning: PeopleEngine.syncing
+                    SyncButton {
+                        canSync: PeopleEngine.canSync
+                        syncing: PeopleEngine.syncing
                         onClicked: PeopleEngine.refresh()
                     }
                 }

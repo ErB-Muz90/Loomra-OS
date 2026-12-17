@@ -833,10 +833,6 @@
             <translation>Ngayon</translation>
         </message>
         <message>
-            <source>Check for changes</source>
-            <translation>Tingnan kung may mga pagbabago</translation>
-        </message>
-        <message>
             <source>Weeks start on Monday</source>
             <translation>Nagsisimula ang mga linggo sa Lunes</translation>
         </message>
@@ -939,10 +935,6 @@
         <message>
             <source>Show the calendars</source>
             <translation>Ipakita ang mga kalendaryo</translation>
-        </message>
-        <message>
-            <source>Sync</source>
-            <translation>I-sync</translation>
         </message>
     </context>
     <context>
@@ -4065,10 +4057,6 @@ ay nabasa noong %4.</translation>
             <translation>I-export</translation>
         </message>
         <message>
-            <source>Check for changes</source>
-            <translation>Tingnan kung may mga pagbabago</translation>
-        </message>
-        <message>
             <source>Sort: A to Z</source>
             <translation>I-sort: A hanggang Z</translation>
         </message>
@@ -4295,10 +4283,6 @@ ay nabasa noong %4.</translation>
         <message>
             <source>Link</source>
             <translation>Link</translation>
-        </message>
-        <message>
-            <source>Sync</source>
-            <translation>I-sync</translation>
         </message>
     </context>
     <context>
@@ -6416,6 +6400,21 @@ ay nabasa noong %4.</translation>
         </message>
     </context>
     <context>
+        <name>SyncButton</name>
+        <message>
+            <source>Check for changes</source>
+            <translation>Tingnan kung may mga pagbabago</translation>
+        </message>
+        <message>
+            <source>Sync</source>
+            <translation>I-sync</translation>
+        </message>
+        <message>
+            <source>No account to sync</source>
+            <translation>Walang account na isi-sync</translation>
+        </message>
+    </context>
+    <context>
         <name>TaskRow</name>
         <message>
             <source>From email: %1</source>
@@ -6654,10 +6653,6 @@ ay nabasa noong %4.</translation>
         <message>
             <source>New task</source>
             <translation>Bagong gawain</translation>
-        </message>
-        <message>
-            <source>Check for changes</source>
-            <translation>Tingnan kung may mga pagbabago</translation>
         </message>
         <message>
             <source>Sort</source>

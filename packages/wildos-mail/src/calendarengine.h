@@ -57,6 +57,9 @@ public:
     // True while a refresh asked of the accounts is still running, held for
     // at least a moment so a quick one still shows the icon turning.
     Q_PROPERTY(bool syncing READ syncing NOTIFY syncingChanged)
+    // A calendar shown here comes from somewhere to check (an account or
+    // a web calendar), so Sync has something to do.
+    Q_PROPERTY(bool canSync READ canSync NOTIFY calendarsChanged)
     static CalendarEngine *instance();
     static CalendarEngine *create(QQmlEngine *, QJSEngine *);
     ~CalendarEngine() override;
@@ -152,6 +155,7 @@ public:
     Q_INVOKABLE void removeAccount(const QString &uid);
     Q_INVOKABLE void refresh();
     bool syncing() const { return m_syncing > 0 || m_syncHold.isActive(); }
+    bool canSync() const;
     // Counts a refresh in and out; the callback ends it.
     void startRefresh(EClient *client);
     static void onRefreshed(GObject *, GAsyncResult *result, gpointer);

@@ -833,10 +833,6 @@
             <translation>오늘</translation>
         </message>
         <message>
-            <source>Check for changes</source>
-            <translation>변경 사항 확인</translation>
-        </message>
-        <message>
             <source>Weeks start on Monday</source>
             <translation>주가 월요일에 시작합니다</translation>
         </message>
@@ -939,10 +935,6 @@
         <message>
             <source>Show the calendars</source>
             <translation>일정 표시</translation>
-        </message>
-        <message>
-            <source>Sync</source>
-            <translation>동기화</translation>
         </message>
     </context>
     <context>
@@ -4059,10 +4051,6 @@ was read on %4.</source>
             <translation>내보내기</translation>
         </message>
         <message>
-            <source>Check for changes</source>
-            <translation>변경 사항 확인</translation>
-        </message>
-        <message>
             <source>Sort: A to Z</source>
             <translation>정렬: 가나다순</translation>
         </message>
@@ -4289,10 +4277,6 @@ was read on %4.</source>
         <message>
             <source>Link</source>
             <translation>링크</translation>
-        </message>
-        <message>
-            <source>Sync</source>
-            <translation>동기화</translation>
         </message>
     </context>
     <context>
@@ -6410,6 +6394,21 @@ was read on %4.</source>
         </message>
     </context>
     <context>
+        <name>SyncButton</name>
+        <message>
+            <source>Check for changes</source>
+            <translation>변경 사항 확인</translation>
+        </message>
+        <message>
+            <source>Sync</source>
+            <translation>동기화</translation>
+        </message>
+        <message>
+            <source>No account to sync</source>
+            <translation>동기화할 계정이 없습니다</translation>
+        </message>
+    </context>
+    <context>
         <name>TaskRow</name>
         <message>
             <source>From email: %1</source>
@@ -6648,10 +6647,6 @@ was read on %4.</source>
         <message>
             <source>New task</source>
             <translation>새 할 일</translation>
-        </message>
-        <message>
-            <source>Check for changes</source>
-            <translation>변경 사항 확인</translation>
         </message>
         <message>
             <source>Sort</source>

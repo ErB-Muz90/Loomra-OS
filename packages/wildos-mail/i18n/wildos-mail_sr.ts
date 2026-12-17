@@ -833,10 +833,6 @@
             <translation>Данас</translation>
         </message>
         <message>
-            <source>Check for changes</source>
-            <translation>Провери промене</translation>
-        </message>
-        <message>
             <source>Weeks start on Monday</source>
             <translation>Недеље почињу у понедељак</translation>
         </message>
@@ -939,10 +935,6 @@
         <message>
             <source>Show the calendars</source>
             <translation>Прикажи календаре</translation>
-        </message>
-        <message>
-            <source>Sync</source>
-            <translation>Синхронизуј</translation>
         </message>
     </context>
     <context>
@@ -4071,10 +4063,6 @@ was read on %4.</source>
             <translation>Извези</translation>
         </message>
         <message>
-            <source>Check for changes</source>
-            <translation>Провери промене</translation>
-        </message>
-        <message>
             <source>Sort: A to Z</source>
             <translation>Сортирање: А до Ш</translation>
         </message>
@@ -4301,10 +4289,6 @@ was read on %4.</source>
         <message>
             <source>Link</source>
             <translation>Веза</translation>
-        </message>
-        <message>
-            <source>Sync</source>
-            <translation>Синхронизуј</translation>
         </message>
     </context>
     <context>
@@ -6422,6 +6406,21 @@ was read on %4.</source>
         </message>
     </context>
     <context>
+        <name>SyncButton</name>
+        <message>
+            <source>Check for changes</source>
+            <translation>Провери промене</translation>
+        </message>
+        <message>
+            <source>Sync</source>
+            <translation>Синхронизуј</translation>
+        </message>
+        <message>
+            <source>No account to sync</source>
+            <translation>Нема налога за синхронизацију</translation>
+        </message>
+    </context>
+    <context>
         <name>TaskRow</name>
         <message>
             <source>From email: %1</source>
@@ -6660,10 +6659,6 @@ was read on %4.</source>
         <message>
             <source>New task</source>
             <translation>Нови задатак</translation>
-        </message>
-        <message>
-            <source>Check for changes</source>
-            <translation>Провери промене</translation>
         </message>
         <message>
             <source>Sort</source>

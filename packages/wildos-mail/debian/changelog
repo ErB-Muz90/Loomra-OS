@@ -1,3 +1,12 @@
+wildos-mail (0.2.40) trixie; urgency=medium
+
+  * Tasks names its Sync button too, like Mail, Calendar and People.
+  * Sync in Calendar, People and Tasks is greyed out when there is no
+    account there to sync, and says so when pointed at, instead of
+    spinning with nothing to check.
+
+ -- Wild OS Developers <dev@wildos.io>  Thu, 17 Dec 2026 12:02:13 +0000
+
 wildos-mail (0.2.39) trixie; urgency=medium
 
   * Calendar and People name their Sync button too, as Mail does, so the

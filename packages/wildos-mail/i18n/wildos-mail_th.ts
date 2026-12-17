@@ -833,10 +833,6 @@
             <translation>วันนี้</translation>
         </message>
         <message>
-            <source>Check for changes</source>
-            <translation>ตรวจหาการเปลี่ยนแปลง</translation>
-        </message>
-        <message>
             <source>Weeks start on Monday</source>
             <translation>สัปดาห์เริ่มวันจันทร์</translation>
         </message>
@@ -939,10 +935,6 @@
         <message>
             <source>Show the calendars</source>
             <translation>แสดงปฏิทิน</translation>
-        </message>
-        <message>
-            <source>Sync</source>
-            <translation>ซิงค์</translation>
         </message>
     </context>
     <context>
@@ -4059,10 +4051,6 @@ was read on %4.</source>
             <translation>ส่งออก</translation>
         </message>
         <message>
-            <source>Check for changes</source>
-            <translation>ตรวจหาการเปลี่ยนแปลง</translation>
-        </message>
-        <message>
             <source>Sort: A to Z</source>
             <translation>เรียง: A ถึง Z</translation>
         </message>
@@ -4289,10 +4277,6 @@ was read on %4.</source>
         <message>
             <source>Link</source>
             <translation>ลิงก์</translation>
-        </message>
-        <message>
-            <source>Sync</source>
-            <translation>ซิงค์</translation>
         </message>
     </context>
     <context>
@@ -6410,6 +6394,21 @@ was read on %4.</source>
         </message>
     </context>
     <context>
+        <name>SyncButton</name>
+        <message>
+            <source>Check for changes</source>
+            <translation>ตรวจหาการเปลี่ยนแปลง</translation>
+        </message>
+        <message>
+            <source>Sync</source>
+            <translation>ซิงค์</translation>
+        </message>
+        <message>
+            <source>No account to sync</source>
+            <translation>ไม่มีบัญชีให้ซิงค์</translation>
+        </message>
+    </context>
+    <context>
         <name>TaskRow</name>
         <message>
             <source>From email: %1</source>
@@ -6648,10 +6647,6 @@ was read on %4.</source>
         <message>
             <source>New task</source>
             <translation>งานใหม่</translation>
-        </message>
-        <message>
-            <source>Check for changes</source>
-            <translation>ตรวจหาการเปลี่ยนแปลง</translation>
         </message>
         <message>
             <source>Sort</source>

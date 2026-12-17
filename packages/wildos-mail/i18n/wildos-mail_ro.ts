@@ -833,10 +833,6 @@
             <translation>Astăzi</translation>
         </message>
         <message>
-            <source>Check for changes</source>
-            <translation>Căutare modificări</translation>
-        </message>
-        <message>
             <source>Weeks start on Monday</source>
             <translation>Săptămânile încep luni</translation>
         </message>
@@ -939,10 +935,6 @@
         <message>
             <source>Show the calendars</source>
             <translation>Afișare calendare</translation>
-        </message>
-        <message>
-            <source>Sync</source>
-            <translation>Sincronizare</translation>
         </message>
     </context>
     <context>
@@ -4071,10 +4063,6 @@ a fost citit la %4.</translation>
             <translation>Export</translation>
         </message>
         <message>
-            <source>Check for changes</source>
-            <translation>Căutare modificări</translation>
-        </message>
-        <message>
             <source>Sort: A to Z</source>
             <translation>Sortare: A la Z</translation>
         </message>
@@ -4301,10 +4289,6 @@ a fost citit la %4.</translation>
         <message>
             <source>Link</source>
             <translation>Legătură</translation>
-        </message>
-        <message>
-            <source>Sync</source>
-            <translation>Sincronizare</translation>
         </message>
     </context>
     <context>
@@ -6422,6 +6406,21 @@ a fost citit la %4.</translation>
         </message>
     </context>
     <context>
+        <name>SyncButton</name>
+        <message>
+            <source>Check for changes</source>
+            <translation>Căutare modificări</translation>
+        </message>
+        <message>
+            <source>Sync</source>
+            <translation>Sincronizare</translation>
+        </message>
+        <message>
+            <source>No account to sync</source>
+            <translation>Niciun cont de sincronizat</translation>
+        </message>
+    </context>
+    <context>
         <name>TaskRow</name>
         <message>
             <source>From email: %1</source>
@@ -6660,10 +6659,6 @@ a fost citit la %4.</translation>
         <message>
             <source>New task</source>
             <translation>Activitate nouă</translation>
-        </message>
-        <message>
-            <source>Check for changes</source>
-            <translation>Căutare modificări</translation>
         </message>
         <message>
             <source>Sort</source>

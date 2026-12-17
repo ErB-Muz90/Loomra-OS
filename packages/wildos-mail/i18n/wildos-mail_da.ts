@@ -833,10 +833,6 @@
             <translation>I dag</translation>
         </message>
         <message>
-            <source>Check for changes</source>
-            <translation>Tjek for ændringer</translation>
-        </message>
-        <message>
             <source>Weeks start on Monday</source>
             <translation>Ugen starter på mandag</translation>
         </message>
@@ -939,10 +935,6 @@
         <message>
             <source>Show the calendars</source>
             <translation>Vis kalendrene</translation>
-        </message>
-        <message>
-            <source>Sync</source>
-            <translation>Synkroniser</translation>
         </message>
     </context>
     <context>
@@ -4065,10 +4057,6 @@ blev læst %4.</translation>
             <translation>Eksportér</translation>
         </message>
         <message>
-            <source>Check for changes</source>
-            <translation>Tjek for ændringer</translation>
-        </message>
-        <message>
             <source>Sort: A to Z</source>
             <translation>Sortér: A til Å</translation>
         </message>
@@ -4295,10 +4283,6 @@ blev læst %4.</translation>
         <message>
             <source>Link</source>
             <translation>Link</translation>
-        </message>
-        <message>
-            <source>Sync</source>
-            <translation>Synkroniser</translation>
         </message>
     </context>
     <context>
@@ -6416,6 +6400,21 @@ blev læst %4.</translation>
         </message>
     </context>
     <context>
+        <name>SyncButton</name>
+        <message>
+            <source>Check for changes</source>
+            <translation>Tjek for ændringer</translation>
+        </message>
+        <message>
+            <source>Sync</source>
+            <translation>Synkroniser</translation>
+        </message>
+        <message>
+            <source>No account to sync</source>
+            <translation>Ingen konto at synkronisere</translation>
+        </message>
+    </context>
+    <context>
         <name>TaskRow</name>
         <message>
             <source>From email: %1</source>
@@ -6654,10 +6653,6 @@ blev læst %4.</translation>
         <message>
             <source>New task</source>
             <translation>Ny opgave</translation>
-        </message>
-        <message>
-            <source>Check for changes</source>
-            <translation>Tjek for ændringer</translation>
         </message>
         <message>
             <source>Sort</source>

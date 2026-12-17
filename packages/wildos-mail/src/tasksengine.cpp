@@ -261,6 +261,7 @@ void TasksEngine::rebuildLists()
         }
         auto *ext = E_SOURCE_SELECTABLE(e_source_get_extension(source, E_SOURCE_EXTENSION_TASK_LIST));
         list.color = takeStr(e_source_selectable_dup_color(ext));
+        list.remote = g_strcmp0(e_source_backend_get_backend_name(E_SOURCE_BACKEND(ext)), "local") != 0;
         const QString parentUid = str(e_source_get_parent(source));
         if (!parentUid.isEmpty() && !parentUid.endsWith(QLatin1String("-stub"))) {
             if (ESource *parent = e_source_registry_ref_source(m_registry, parentUid.toUtf8().constData())) {
@@ -1374,6 +1375,13 @@ void TasksEngine::removeList(const QString &uid)
         }
         g_object_unref(source);
     }
+}
+
+bool TasksEngine::canSync() const
+{
+    return std::any_of(m_lists.cbegin(), m_lists.cend(), [](const List &l) {
+        return l.remote;
+    });
 }
 
 void TasksEngine::refresh()

@@ -491,11 +491,9 @@ Item {
                             Item {
                                 Layout.fillWidth: true
                             }
-                            CommandButton {
-                                text: qsTr("Sync")
-                                iconName: "refresh"
-                                tip: qsTr("Check for changes")
-                                spinning: CalendarEngine.syncing
+                            SyncButton {
+                                canSync: CalendarEngine.canSync
+                                syncing: CalendarEngine.syncing
                                 onClicked: CalendarEngine.refresh()
                             }
                         }

@@ -833,10 +833,6 @@
             <translation>Täna</translation>
         </message>
         <message>
-            <source>Check for changes</source>
-            <translation>Kontrolli muudatusi</translation>
-        </message>
-        <message>
             <source>Weeks start on Monday</source>
             <translation>Nädalad algavad esmaspäeval</translation>
         </message>
@@ -939,10 +935,6 @@
         <message>
             <source>Show the calendars</source>
             <translation>Näita kalendreid</translation>
-        </message>
-        <message>
-            <source>Sync</source>
-            <translation>Sünkrooni</translation>
         </message>
     </context>
     <context>
@@ -4065,10 +4057,6 @@ on loetud %4.</translation>
             <translation>Ekspordi</translation>
         </message>
         <message>
-            <source>Check for changes</source>
-            <translation>Kontrolli muudatusi</translation>
-        </message>
-        <message>
             <source>Sort: A to Z</source>
             <translation>Sordi: A-st Z-ni</translation>
         </message>
@@ -4295,10 +4283,6 @@ on loetud %4.</translation>
         <message>
             <source>Link</source>
             <translation>Link</translation>
-        </message>
-        <message>
-            <source>Sync</source>
-            <translation>Sünkrooni</translation>
         </message>
     </context>
     <context>
@@ -6416,6 +6400,21 @@ on loetud %4.</translation>
         </message>
     </context>
     <context>
+        <name>SyncButton</name>
+        <message>
+            <source>Check for changes</source>
+            <translation>Kontrolli muudatusi</translation>
+        </message>
+        <message>
+            <source>Sync</source>
+            <translation>Sünkrooni</translation>
+        </message>
+        <message>
+            <source>No account to sync</source>
+            <translation>Pole kontot, mida sünkroonida</translation>
+        </message>
+    </context>
+    <context>
         <name>TaskRow</name>
         <message>
             <source>From email: %1</source>
@@ -6654,10 +6653,6 @@ on loetud %4.</translation>
         <message>
             <source>New task</source>
             <translation>Uus ülesanne</translation>
-        </message>
-        <message>
-            <source>Check for changes</source>
-            <translation>Kontrolli muudatusi</translation>
         </message>
         <message>
             <source>Sort</source>

@@ -833,10 +833,6 @@
             <translation>Hôm nay</translation>
         </message>
         <message>
-            <source>Check for changes</source>
-            <translation>Kiểm tra thay đổi</translation>
-        </message>
-        <message>
             <source>Weeks start on Monday</source>
             <translation>Tuần bắt đầu vào thứ Hai</translation>
         </message>
@@ -939,10 +935,6 @@
         <message>
             <source>Show the calendars</source>
             <translation>Hiện các lịch</translation>
-        </message>
-        <message>
-            <source>Sync</source>
-            <translation>Đồng bộ</translation>
         </message>
     </context>
     <context>
@@ -4059,10 +4051,6 @@ Chủ đề: %2
             <translation>Xuất</translation>
         </message>
         <message>
-            <source>Check for changes</source>
-            <translation>Kiểm tra thay đổi</translation>
-        </message>
-        <message>
             <source>Sort: A to Z</source>
             <translation>Sắp xếp: A đến Z</translation>
         </message>
@@ -4289,10 +4277,6 @@ Chủ đề: %2
         <message>
             <source>Link</source>
             <translation>Liên kết</translation>
-        </message>
-        <message>
-            <source>Sync</source>
-            <translation>Đồng bộ</translation>
         </message>
     </context>
     <context>
@@ -6410,6 +6394,21 @@ Chủ đề: %2
         </message>
     </context>
     <context>
+        <name>SyncButton</name>
+        <message>
+            <source>Check for changes</source>
+            <translation>Kiểm tra thay đổi</translation>
+        </message>
+        <message>
+            <source>Sync</source>
+            <translation>Đồng bộ</translation>
+        </message>
+        <message>
+            <source>No account to sync</source>
+            <translation>Không có tài khoản nào để đồng bộ</translation>
+        </message>
+    </context>
+    <context>
         <name>TaskRow</name>
         <message>
             <source>From email: %1</source>
@@ -6648,10 +6647,6 @@ Chủ đề: %2
         <message>
             <source>New task</source>
             <translation>Tác vụ mới</translation>
-        </message>
-        <message>
-            <source>Check for changes</source>
-            <translation>Kiểm tra thay đổi</translation>
         </message>
         <message>
             <source>Sort</source>

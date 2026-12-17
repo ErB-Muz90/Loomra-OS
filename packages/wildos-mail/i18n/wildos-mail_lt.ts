@@ -833,10 +833,6 @@
             <translation>Šiandien</translation>
         </message>
         <message>
-            <source>Check for changes</source>
-            <translation>Tikrinti pakeitimus</translation>
-        </message>
-        <message>
             <source>Weeks start on Monday</source>
             <translation>Savaitės prasideda pirmadienį</translation>
         </message>
@@ -939,10 +935,6 @@
         <message>
             <source>Show the calendars</source>
             <translation>Rodyti kalendorius</translation>
-        </message>
-        <message>
-            <source>Sync</source>
-            <translation>Sinchronizuoti</translation>
         </message>
     </context>
     <context>
@@ -4071,10 +4063,6 @@ perskaitytas %4.</translation>
             <translation>Eksportuoti</translation>
         </message>
         <message>
-            <source>Check for changes</source>
-            <translation>Tikrinti pakeitimus</translation>
-        </message>
-        <message>
             <source>Sort: A to Z</source>
             <translation>Rūšiuoti: A iki Z</translation>
         </message>
@@ -4301,10 +4289,6 @@ perskaitytas %4.</translation>
         <message>
             <source>Link</source>
             <translation>Nuoroda</translation>
-        </message>
-        <message>
-            <source>Sync</source>
-            <translation>Sinchronizuoti</translation>
         </message>
     </context>
     <context>
@@ -6422,6 +6406,21 @@ perskaitytas %4.</translation>
         </message>
     </context>
     <context>
+        <name>SyncButton</name>
+        <message>
+            <source>Check for changes</source>
+            <translation>Tikrinti pakeitimus</translation>
+        </message>
+        <message>
+            <source>Sync</source>
+            <translation>Sinchronizuoti</translation>
+        </message>
+        <message>
+            <source>No account to sync</source>
+            <translation>Nėra paskyros, kurią būtų galima sinchronizuoti</translation>
+        </message>
+    </context>
+    <context>
         <name>TaskRow</name>
         <message>
             <source>From email: %1</source>
@@ -6660,10 +6659,6 @@ perskaitytas %4.</translation>
         <message>
             <source>New task</source>
             <translation>Nauja užduotis</translation>
-        </message>
-        <message>
-            <source>Check for changes</source>
-            <translation>Tikrinti pakeitimus</translation>
         </message>
         <message>
             <source>Sort</source>

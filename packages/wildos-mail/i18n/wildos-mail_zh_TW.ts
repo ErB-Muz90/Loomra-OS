@@ -833,10 +833,6 @@
             <translation>今天</translation>
         </message>
         <message>
-            <source>Check for changes</source>
-            <translation>檢查變更</translation>
-        </message>
-        <message>
             <source>Weeks start on Monday</source>
             <translation>每週從星期一開始</translation>
         </message>
@@ -939,10 +935,6 @@
         <message>
             <source>Show the calendars</source>
             <translation>顯示行事曆</translation>
-        </message>
-        <message>
-            <source>Sync</source>
-            <translation>同步</translation>
         </message>
     </context>
     <context>
@@ -4059,10 +4051,6 @@ was read on %4.</source>
             <translation>匯出</translation>
         </message>
         <message>
-            <source>Check for changes</source>
-            <translation>檢查變更</translation>
-        </message>
-        <message>
             <source>Sort: A to Z</source>
             <translation>排序：A 到 Z</translation>
         </message>
@@ -4289,10 +4277,6 @@ was read on %4.</source>
         <message>
             <source>Link</source>
             <translation>連結</translation>
-        </message>
-        <message>
-            <source>Sync</source>
-            <translation>同步</translation>
         </message>
     </context>
     <context>
@@ -6410,6 +6394,21 @@ was read on %4.</source>
         </message>
     </context>
     <context>
+        <name>SyncButton</name>
+        <message>
+            <source>Check for changes</source>
+            <translation>檢查變更</translation>
+        </message>
+        <message>
+            <source>Sync</source>
+            <translation>同步</translation>
+        </message>
+        <message>
+            <source>No account to sync</source>
+            <translation>沒有要同步的帳戶</translation>
+        </message>
+    </context>
+    <context>
         <name>TaskRow</name>
         <message>
             <source>From email: %1</source>
@@ -6648,10 +6647,6 @@ was read on %4.</source>
         <message>
             <source>New task</source>
             <translation>新增工作</translation>
-        </message>
-        <message>
-            <source>Check for changes</source>
-            <translation>檢查變更</translation>
         </message>
         <message>
             <source>Sort</source>

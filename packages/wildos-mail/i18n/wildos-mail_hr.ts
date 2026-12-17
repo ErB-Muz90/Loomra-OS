@@ -833,10 +833,6 @@
             <translation>Danas</translation>
         </message>
         <message>
-            <source>Check for changes</source>
-            <translation>Provjeri promjene</translation>
-        </message>
-        <message>
             <source>Weeks start on Monday</source>
             <translation>Tjedni počinju u ponedjeljak</translation>
         </message>
@@ -939,10 +935,6 @@
         <message>
             <source>Show the calendars</source>
             <translation>Prikaži kalendare</translation>
-        </message>
-        <message>
-            <source>Sync</source>
-            <translation>Sinkroniziraj</translation>
         </message>
     </context>
     <context>
@@ -4071,10 +4063,6 @@ je pročitana %4.</translation>
             <translation>Izvezi</translation>
         </message>
         <message>
-            <source>Check for changes</source>
-            <translation>Provjeri promjene</translation>
-        </message>
-        <message>
             <source>Sort: A to Z</source>
             <translation>Poredak: A do Ž</translation>
         </message>
@@ -4301,10 +4289,6 @@ je pročitana %4.</translation>
         <message>
             <source>Link</source>
             <translation>Poveznica</translation>
-        </message>
-        <message>
-            <source>Sync</source>
-            <translation>Sinkroniziraj</translation>
         </message>
     </context>
     <context>
@@ -6422,6 +6406,21 @@ je pročitana %4.</translation>
         </message>
     </context>
     <context>
+        <name>SyncButton</name>
+        <message>
+            <source>Check for changes</source>
+            <translation>Provjeri promjene</translation>
+        </message>
+        <message>
+            <source>Sync</source>
+            <translation>Sinkroniziraj</translation>
+        </message>
+        <message>
+            <source>No account to sync</source>
+            <translation>Nema računa za sinkronizaciju</translation>
+        </message>
+    </context>
+    <context>
         <name>TaskRow</name>
         <message>
             <source>From email: %1</source>
@@ -6660,10 +6659,6 @@ je pročitana %4.</translation>
         <message>
             <source>New task</source>
             <translation>Novi zadatak</translation>
-        </message>
-        <message>
-            <source>Check for changes</source>
-            <translation>Provjeri promjene</translation>
         </message>
         <message>
             <source>Sort</source>

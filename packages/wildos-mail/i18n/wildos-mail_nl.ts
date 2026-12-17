@@ -833,10 +833,6 @@
             <translation>Vandaag</translation>
         </message>
         <message>
-            <source>Check for changes</source>
-            <translation>Controleren op wijzigingen</translation>
-        </message>
-        <message>
             <source>Weeks start on Monday</source>
             <translation>Weken beginnen op maandag</translation>
         </message>
@@ -939,10 +935,6 @@
         <message>
             <source>Show the calendars</source>
             <translation>De agenda's tonen</translation>
-        </message>
-        <message>
-            <source>Sync</source>
-            <translation>Synchroniseren</translation>
         </message>
     </context>
     <context>
@@ -4065,10 +4057,6 @@ is gelezen op %4.</translation>
             <translation>Exporteren</translation>
         </message>
         <message>
-            <source>Check for changes</source>
-            <translation>Controleren op wijzigingen</translation>
-        </message>
-        <message>
             <source>Sort: A to Z</source>
             <translation>Sorteren: A tot Z</translation>
         </message>
@@ -4295,10 +4283,6 @@ is gelezen op %4.</translation>
         <message>
             <source>Link</source>
             <translation>Koppeling</translation>
-        </message>
-        <message>
-            <source>Sync</source>
-            <translation>Synchroniseren</translation>
         </message>
     </context>
     <context>
@@ -6416,6 +6400,21 @@ is gelezen op %4.</translation>
         </message>
     </context>
     <context>
+        <name>SyncButton</name>
+        <message>
+            <source>Check for changes</source>
+            <translation>Controleren op wijzigingen</translation>
+        </message>
+        <message>
+            <source>Sync</source>
+            <translation>Synchroniseren</translation>
+        </message>
+        <message>
+            <source>No account to sync</source>
+            <translation>Geen account om te synchroniseren</translation>
+        </message>
+    </context>
+    <context>
         <name>TaskRow</name>
         <message>
             <source>From email: %1</source>
@@ -6654,10 +6653,6 @@ is gelezen op %4.</translation>
         <message>
             <source>New task</source>
             <translation>Nieuwe taak</translation>
-        </message>
-        <message>
-            <source>Check for changes</source>
-            <translation>Controleren op wijzigingen</translation>
         </message>
         <message>
             <source>Sort</source>

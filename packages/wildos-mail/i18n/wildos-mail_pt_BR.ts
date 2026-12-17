@@ -833,10 +833,6 @@
             <translation>Hoje</translation>
         </message>
         <message>
-            <source>Check for changes</source>
-            <translation>Verificar alterações</translation>
-        </message>
-        <message>
             <source>Weeks start on Monday</source>
             <translation>As semanas começam na segunda-feira</translation>
         </message>
@@ -939,10 +935,6 @@
         <message>
             <source>Show the calendars</source>
             <translation>Mostrar os calendários</translation>
-        </message>
-        <message>
-            <source>Sync</source>
-            <translation>Sincronizar</translation>
         </message>
     </context>
     <context>
@@ -4065,10 +4057,6 @@ foi lida em %4.</translation>
             <translation>Exportar</translation>
         </message>
         <message>
-            <source>Check for changes</source>
-            <translation>Verificar alterações</translation>
-        </message>
-        <message>
             <source>Sort: A to Z</source>
             <translation>Ordem: A a Z</translation>
         </message>
@@ -4295,10 +4283,6 @@ foi lida em %4.</translation>
         <message>
             <source>Link</source>
             <translation>Link</translation>
-        </message>
-        <message>
-            <source>Sync</source>
-            <translation>Sincronizar</translation>
         </message>
     </context>
     <context>
@@ -6416,6 +6400,21 @@ foi lida em %4.</translation>
         </message>
     </context>
     <context>
+        <name>SyncButton</name>
+        <message>
+            <source>Check for changes</source>
+            <translation>Verificar alterações</translation>
+        </message>
+        <message>
+            <source>Sync</source>
+            <translation>Sincronizar</translation>
+        </message>
+        <message>
+            <source>No account to sync</source>
+            <translation>Nenhuma conta para sincronizar</translation>
+        </message>
+    </context>
+    <context>
         <name>TaskRow</name>
         <message>
             <source>From email: %1</source>
@@ -6654,10 +6653,6 @@ foi lida em %4.</translation>
         <message>
             <source>New task</source>
             <translation>Nova tarefa</translation>
-        </message>
-        <message>
-            <source>Check for changes</source>
-            <translation>Verificar alterações</translation>
         </message>
         <message>
             <source>Sort</source>

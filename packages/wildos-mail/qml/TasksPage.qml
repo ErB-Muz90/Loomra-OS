@@ -365,11 +365,9 @@ Item {
                     Item {
                         Layout.fillWidth: true
                     }
-                    CommandButton {
-                        iconOnly: true
-                        iconName: "refresh"
-                        tip: qsTr("Check for changes")
-                        spinning: TasksEngine.syncing
+                    SyncButton {
+                        canSync: TasksEngine.canSync
+                        syncing: TasksEngine.syncing
                         onClicked: {
                             TasksEngine.refresh();
                             MailEngine.findFlagged();

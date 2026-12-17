@@ -833,10 +833,6 @@
             <translation>Ma</translation>
         </message>
         <message>
-            <source>Check for changes</source>
-            <translation>Módosítások keresése</translation>
-        </message>
-        <message>
             <source>Weeks start on Monday</source>
             <translation>A hét hétfővel kezdődik</translation>
         </message>
@@ -939,10 +935,6 @@
         <message>
             <source>Show the calendars</source>
             <translation>Naptárak megjelenítése</translation>
-        </message>
-        <message>
-            <source>Sync</source>
-            <translation>Szinkronizálás</translation>
         </message>
     </context>
     <context>
@@ -4059,10 +4051,6 @@ elolvasva: %4.</translation>
             <translation>Exportálás</translation>
         </message>
         <message>
-            <source>Check for changes</source>
-            <translation>Módosítások keresése</translation>
-        </message>
-        <message>
             <source>Sort: A to Z</source>
             <translation>Rendezés: A-tól Z-ig</translation>
         </message>
@@ -4289,10 +4277,6 @@ elolvasva: %4.</translation>
         <message>
             <source>Link</source>
             <translation>Hivatkozás</translation>
-        </message>
-        <message>
-            <source>Sync</source>
-            <translation>Szinkronizálás</translation>
         </message>
     </context>
     <context>
@@ -6410,6 +6394,21 @@ elolvasva: %4.</translation>
         </message>
     </context>
     <context>
+        <name>SyncButton</name>
+        <message>
+            <source>Check for changes</source>
+            <translation>Módosítások keresése</translation>
+        </message>
+        <message>
+            <source>Sync</source>
+            <translation>Szinkronizálás</translation>
+        </message>
+        <message>
+            <source>No account to sync</source>
+            <translation>Nincs szinkronizálható fiók</translation>
+        </message>
+    </context>
+    <context>
         <name>TaskRow</name>
         <message>
             <source>From email: %1</source>
@@ -6648,10 +6647,6 @@ elolvasva: %4.</translation>
         <message>
             <source>New task</source>
             <translation>Új feladat</translation>
-        </message>
-        <message>
-            <source>Check for changes</source>
-            <translation>Módosítások keresése</translation>
         </message>
         <message>
             <source>Sort</source>

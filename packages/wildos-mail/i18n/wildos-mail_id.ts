@@ -833,10 +833,6 @@
             <translation>Hari ini</translation>
         </message>
         <message>
-            <source>Check for changes</source>
-            <translation>Periksa perubahan</translation>
-        </message>
-        <message>
             <source>Weeks start on Monday</source>
             <translation>Minggu dimulai pada hari Senin</translation>
         </message>
@@ -939,10 +935,6 @@
         <message>
             <source>Show the calendars</source>
             <translation>Tampilkan kalender</translation>
-        </message>
-        <message>
-            <source>Sync</source>
-            <translation>Sinkronkan</translation>
         </message>
     </context>
     <context>
@@ -4059,10 +4051,6 @@ telah dibaca pada %4.</translation>
             <translation>Ekspor</translation>
         </message>
         <message>
-            <source>Check for changes</source>
-            <translation>Periksa perubahan</translation>
-        </message>
-        <message>
             <source>Sort: A to Z</source>
             <translation>Urutkan: A ke Z</translation>
         </message>
@@ -4289,10 +4277,6 @@ telah dibaca pada %4.</translation>
         <message>
             <source>Link</source>
             <translation>Tautan</translation>
-        </message>
-        <message>
-            <source>Sync</source>
-            <translation>Sinkronkan</translation>
         </message>
     </context>
     <context>
@@ -6410,6 +6394,21 @@ telah dibaca pada %4.</translation>
         </message>
     </context>
     <context>
+        <name>SyncButton</name>
+        <message>
+            <source>Check for changes</source>
+            <translation>Periksa perubahan</translation>
+        </message>
+        <message>
+            <source>Sync</source>
+            <translation>Sinkronkan</translation>
+        </message>
+        <message>
+            <source>No account to sync</source>
+            <translation>Tidak ada akun untuk disinkronkan</translation>
+        </message>
+    </context>
+    <context>
         <name>TaskRow</name>
         <message>
             <source>From email: %1</source>
@@ -6648,10 +6647,6 @@ telah dibaca pada %4.</translation>
         <message>
             <source>New task</source>
             <translation>Tugas baru</translation>
-        </message>
-        <message>
-            <source>Check for changes</source>
-            <translation>Periksa perubahan</translation>
         </message>
         <message>
             <source>Sort</source>

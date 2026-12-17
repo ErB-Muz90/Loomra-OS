@@ -833,10 +833,6 @@
             <translation>今日</translation>
         </message>
         <message>
-            <source>Check for changes</source>
-            <translation>変更を確認</translation>
-        </message>
-        <message>
             <source>Weeks start on Monday</source>
             <translation>週の開始日は月曜日です</translation>
         </message>
@@ -939,10 +935,6 @@
         <message>
             <source>Show the calendars</source>
             <translation>カレンダーを表示</translation>
-        </message>
-        <message>
-            <source>Sync</source>
-            <translation>同期</translation>
         </message>
     </context>
     <context>
@@ -4059,10 +4051,6 @@ was read on %4.</source>
             <translation>エクスポート</translation>
         </message>
         <message>
-            <source>Check for changes</source>
-            <translation>変更を確認</translation>
-        </message>
-        <message>
             <source>Sort: A to Z</source>
             <translation>並べ替え: A から Z</translation>
         </message>
@@ -4289,10 +4277,6 @@ was read on %4.</source>
         <message>
             <source>Link</source>
             <translation>リンク</translation>
-        </message>
-        <message>
-            <source>Sync</source>
-            <translation>同期</translation>
         </message>
     </context>
     <context>
@@ -6410,6 +6394,21 @@ was read on %4.</source>
         </message>
     </context>
     <context>
+        <name>SyncButton</name>
+        <message>
+            <source>Check for changes</source>
+            <translation>変更を確認</translation>
+        </message>
+        <message>
+            <source>Sync</source>
+            <translation>同期</translation>
+        </message>
+        <message>
+            <source>No account to sync</source>
+            <translation>同期するアカウントがありません</translation>
+        </message>
+    </context>
+    <context>
         <name>TaskRow</name>
         <message>
             <source>From email: %1</source>
@@ -6648,10 +6647,6 @@ was read on %4.</source>
         <message>
             <source>New task</source>
             <translation>新しいタスク</translation>
-        </message>
-        <message>
-            <source>Check for changes</source>
-            <translation>変更を確認</translation>
         </message>
         <message>
             <source>Sort</source>

@@ -1831,6 +1831,16 @@ void CalendarEngine::removeAccount(const QString &uid)
     removeCalendar(uid);
 }
 
+bool CalendarEngine::canSync() const
+{
+    return std::any_of(m_calendars.cbegin(), m_calendars.cend(), [](const QVariant &v) {
+        const QVariantMap m = v.toMap();
+        const QString kind = m.value(QStringLiteral("kind")).toString();
+        return m.value(QStringLiteral("selected")).toBool() && kind != QLatin1String("system")
+            && kind != QLatin1String("local") && kind != QLatin1String("contacts");
+    });
+}
+
 void CalendarEngine::refresh()
 {
     for (ECalClient *c : std::as_const(m_clients)) {

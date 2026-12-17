@@ -833,10 +833,6 @@
             <translation>Σήμερα</translation>
         </message>
         <message>
-            <source>Check for changes</source>
-            <translation>Έλεγχος για αλλαγές</translation>
-        </message>
-        <message>
             <source>Weeks start on Monday</source>
             <translation>Οι εβδομάδες ξεκινούν τη Δευτέρα</translation>
         </message>
@@ -939,10 +935,6 @@
         <message>
             <source>Show the calendars</source>
             <translation>Εμφάνιση των ημερολογίων</translation>
-        </message>
-        <message>
-            <source>Sync</source>
-            <translation>Συγχρονισμός</translation>
         </message>
     </context>
     <context>
@@ -4065,10 +4057,6 @@ was read on %4.</source>
             <translation>Εξαγωγή</translation>
         </message>
         <message>
-            <source>Check for changes</source>
-            <translation>Έλεγχος για αλλαγές</translation>
-        </message>
-        <message>
             <source>Sort: A to Z</source>
             <translation>Ταξινόμηση: Α έως Ω</translation>
         </message>
@@ -4295,10 +4283,6 @@ was read on %4.</source>
         <message>
             <source>Link</source>
             <translation>Σύνδεσμος</translation>
-        </message>
-        <message>
-            <source>Sync</source>
-            <translation>Συγχρονισμός</translation>
         </message>
     </context>
     <context>
@@ -6416,6 +6400,21 @@ was read on %4.</source>
         </message>
     </context>
     <context>
+        <name>SyncButton</name>
+        <message>
+            <source>Check for changes</source>
+            <translation>Έλεγχος για αλλαγές</translation>
+        </message>
+        <message>
+            <source>Sync</source>
+            <translation>Συγχρονισμός</translation>
+        </message>
+        <message>
+            <source>No account to sync</source>
+            <translation>Δεν υπάρχει λογαριασμός για συγχρονισμό</translation>
+        </message>
+    </context>
+    <context>
         <name>TaskRow</name>
         <message>
             <source>From email: %1</source>
@@ -6654,10 +6653,6 @@ was read on %4.</source>
         <message>
             <source>New task</source>
             <translation>Νέα εργασία</translation>
-        </message>
-        <message>
-            <source>Check for changes</source>
-            <translation>Έλεγχος για αλλαγές</translation>
         </message>
         <message>
             <source>Sort</source>

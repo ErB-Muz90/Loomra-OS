@@ -394,6 +394,10 @@ void PeopleEngine::rebuildBooks()
             auto *auth = static_cast<ESourceAuthentication *>(e_source_get_extension(source, E_SOURCE_EXTENSION_AUTHENTICATION));
             b.google = str(e_source_authentication_get_host(auth)).endsWith(QLatin1String("googleapis.com"));
         }
+        if (e_source_has_extension(source, E_SOURCE_EXTENSION_ADDRESS_BOOK)) {
+            auto *backend = E_SOURCE_BACKEND(e_source_get_extension(source, E_SOURCE_EXTENSION_ADDRESS_BOOK));
+            b.remote = g_strcmp0(e_source_backend_get_backend_name(backend), "local") != 0;
+        }
         EBookClient *c = m_clients.value(b.uid);
         b.readOnly = c && e_client_is_readonly(E_CLIENT(c));
         if (!b.account.isEmpty()) {
@@ -1324,6 +1328,13 @@ QStringList PeopleEngine::accountAddresses() const
     }
     g_list_free_full(collections, g_object_unref);
     return out;
+}
+
+bool PeopleEngine::canSync() const
+{
+    return std::any_of(m_books.cbegin(), m_books.cend(), [](const Book &b) {
+        return b.remote;
+    });
 }
 
 void PeopleEngine::refresh()

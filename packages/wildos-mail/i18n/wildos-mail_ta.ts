@@ -833,10 +833,6 @@
             <translation>இன்று</translation>
         </message>
         <message>
-            <source>Check for changes</source>
-            <translation>மாற்றங்களைச் சரிபார்</translation>
-        </message>
-        <message>
             <source>Weeks start on Monday</source>
             <translation>வாரங்கள் திங்கட்கிழமை தொடங்கும்</translation>
         </message>
@@ -939,10 +935,6 @@
         <message>
             <source>Show the calendars</source>
             <translation>நாட்காட்டிகளைக் காட்டு</translation>
-        </message>
-        <message>
-            <source>Sync</source>
-            <translation>ஒத்திசை</translation>
         </message>
     </context>
     <context>
@@ -4065,10 +4057,6 @@ was read on %4.</source>
             <translation>ஏற்றுமதி</translation>
         </message>
         <message>
-            <source>Check for changes</source>
-            <translation>மாற்றங்களைச் சரிபார்</translation>
-        </message>
-        <message>
             <source>Sort: A to Z</source>
             <translation>வரிசை: A முதல் Z வரை</translation>
         </message>
@@ -4295,10 +4283,6 @@ was read on %4.</source>
         <message>
             <source>Link</source>
             <translation>இணைப்பு</translation>
-        </message>
-        <message>
-            <source>Sync</source>
-            <translation>ஒத்திசை</translation>
         </message>
     </context>
     <context>
@@ -6416,6 +6400,21 @@ was read on %4.</source>
         </message>
     </context>
     <context>
+        <name>SyncButton</name>
+        <message>
+            <source>Check for changes</source>
+            <translation>மாற்றங்களைச் சரிபார்</translation>
+        </message>
+        <message>
+            <source>Sync</source>
+            <translation>ஒத்திசை</translation>
+        </message>
+        <message>
+            <source>No account to sync</source>
+            <translation>ஒத்திசைக்க கணக்கு எதுவும் இல்லை</translation>
+        </message>
+    </context>
+    <context>
         <name>TaskRow</name>
         <message>
             <source>From email: %1</source>
@@ -6654,10 +6653,6 @@ was read on %4.</source>
         <message>
             <source>New task</source>
             <translation>புதிய பணி</translation>
-        </message>
-        <message>
-            <source>Check for changes</source>
-            <translation>மாற்றங்களைச் சரிபார்</translation>
         </message>
         <message>
             <source>Sort</source>

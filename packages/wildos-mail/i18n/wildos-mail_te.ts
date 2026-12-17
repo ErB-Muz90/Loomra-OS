@@ -833,10 +833,6 @@
             <translation>ఈ రోజు</translation>
         </message>
         <message>
-            <source>Check for changes</source>
-            <translation>మార్పుల కోసం తనిఖీ చేయి</translation>
-        </message>
-        <message>
             <source>Weeks start on Monday</source>
             <translation>వారాలు సోమవారం ప్రారంభమవుతాయి</translation>
         </message>
@@ -939,10 +935,6 @@
         <message>
             <source>Show the calendars</source>
             <translation>క్యాలెండర్‌లను చూపించు</translation>
-        </message>
-        <message>
-            <source>Sync</source>
-            <translation>సింక్</translation>
         </message>
     </context>
     <context>
@@ -4065,10 +4057,6 @@ was read on %4.</source>
             <translation>ఎగుమతి చేయి</translation>
         </message>
         <message>
-            <source>Check for changes</source>
-            <translation>మార్పుల కోసం తనిఖీ చేయి</translation>
-        </message>
-        <message>
             <source>Sort: A to Z</source>
             <translation>క్రమం: A నుండి Z</translation>
         </message>
@@ -4295,10 +4283,6 @@ was read on %4.</source>
         <message>
             <source>Link</source>
             <translation>లింక్</translation>
-        </message>
-        <message>
-            <source>Sync</source>
-            <translation>సింక్</translation>
         </message>
     </context>
     <context>
@@ -6416,6 +6400,21 @@ was read on %4.</source>
         </message>
     </context>
     <context>
+        <name>SyncButton</name>
+        <message>
+            <source>Check for changes</source>
+            <translation>మార్పుల కోసం తనిఖీ చేయి</translation>
+        </message>
+        <message>
+            <source>Sync</source>
+            <translation>సింక్</translation>
+        </message>
+        <message>
+            <source>No account to sync</source>
+            <translation>సింక్ చేయడానికి ఖాతా ఏదీ లేదు</translation>
+        </message>
+    </context>
+    <context>
         <name>TaskRow</name>
         <message>
             <source>From email: %1</source>
@@ -6654,10 +6653,6 @@ was read on %4.</source>
         <message>
             <source>New task</source>
             <translation>కొత్త టాస్క్</translation>
-        </message>
-        <message>
-            <source>Check for changes</source>
-            <translation>మార్పుల కోసం తనిఖీ చేయి</translation>
         </message>
         <message>
             <source>Sort</source>

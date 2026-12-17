@@ -83,6 +83,9 @@ T.AbstractButton {
                     easing: UI.Style.easeOut
                     onFinished: icon.rotation = 0
                 }
+                // A page made while a sync is already running (Calendar
+                // loads in the background) turns from the start too.
+                Component.onCompleted: if (control.spinning) spin.start()
                 Connections {
                     target: control
                     function onSpinningChanged() {

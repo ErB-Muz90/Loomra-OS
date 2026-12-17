@@ -833,10 +833,6 @@
             <translation>Bugün</translation>
         </message>
         <message>
-            <source>Check for changes</source>
-            <translation>Değişiklikleri denetle</translation>
-        </message>
-        <message>
             <source>Weeks start on Monday</source>
             <translation>Haftalar Pazartesi başlar</translation>
         </message>
@@ -939,10 +935,6 @@
         <message>
             <source>Show the calendars</source>
             <translation>Takvimleri göster</translation>
-        </message>
-        <message>
-            <source>Sync</source>
-            <translation>Eşitle</translation>
         </message>
     </context>
     <context>
@@ -4059,10 +4051,6 @@ Gönderilme: %3
             <translation>Dışa aktar</translation>
         </message>
         <message>
-            <source>Check for changes</source>
-            <translation>Değişiklikleri denetle</translation>
-        </message>
-        <message>
             <source>Sort: A to Z</source>
             <translation>Sırala: A'dan Z'ye</translation>
         </message>
@@ -4289,10 +4277,6 @@ Gönderilme: %3
         <message>
             <source>Link</source>
             <translation>Bağlantı</translation>
-        </message>
-        <message>
-            <source>Sync</source>
-            <translation>Eşitle</translation>
         </message>
     </context>
     <context>
@@ -6410,6 +6394,21 @@ Gönderilme: %3
         </message>
     </context>
     <context>
+        <name>SyncButton</name>
+        <message>
+            <source>Check for changes</source>
+            <translation>Değişiklikleri denetle</translation>
+        </message>
+        <message>
+            <source>Sync</source>
+            <translation>Eşitle</translation>
+        </message>
+        <message>
+            <source>No account to sync</source>
+            <translation>Eşitlenecek hesap yok</translation>
+        </message>
+    </context>
+    <context>
         <name>TaskRow</name>
         <message>
             <source>From email: %1</source>
@@ -6648,10 +6647,6 @@ Gönderilme: %3
         <message>
             <source>New task</source>
             <translation>Yeni görev</translation>
-        </message>
-        <message>
-            <source>Check for changes</source>
-            <translation>Değişiklikleri denetle</translation>
         </message>
         <message>
             <source>Sort</source>

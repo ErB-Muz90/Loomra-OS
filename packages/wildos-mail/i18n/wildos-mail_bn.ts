@@ -833,10 +833,6 @@
             <translation>আজ</translation>
         </message>
         <message>
-            <source>Check for changes</source>
-            <translation>পরিবর্তন পরীক্ষা করুন</translation>
-        </message>
-        <message>
             <source>Weeks start on Monday</source>
             <translation>সপ্তাহ সোমবার থেকে শুরু</translation>
         </message>
@@ -939,10 +935,6 @@
         <message>
             <source>Show the calendars</source>
             <translation>ক্যালেন্ডারগুলো দেখান</translation>
-        </message>
-        <message>
-            <source>Sync</source>
-            <translation>সিঙ্ক</translation>
         </message>
     </context>
     <context>
@@ -4065,10 +4057,6 @@ was read on %4.</source>
             <translation>এক্সপোর্ট</translation>
         </message>
         <message>
-            <source>Check for changes</source>
-            <translation>পরিবর্তন পরীক্ষা করুন</translation>
-        </message>
-        <message>
             <source>Sort: A to Z</source>
             <translation>সাজান: A থেকে Z</translation>
         </message>
@@ -4295,10 +4283,6 @@ was read on %4.</source>
         <message>
             <source>Link</source>
             <translation>লিংক</translation>
-        </message>
-        <message>
-            <source>Sync</source>
-            <translation>সিঙ্ক</translation>
         </message>
     </context>
     <context>
@@ -6416,6 +6400,21 @@ was read on %4.</source>
         </message>
     </context>
     <context>
+        <name>SyncButton</name>
+        <message>
+            <source>Check for changes</source>
+            <translation>পরিবর্তন পরীক্ষা করুন</translation>
+        </message>
+        <message>
+            <source>Sync</source>
+            <translation>সিঙ্ক</translation>
+        </message>
+        <message>
+            <source>No account to sync</source>
+            <translation>সিঙ্ক করার মতো কোনো অ্যাকাউন্ট নেই</translation>
+        </message>
+    </context>
+    <context>
         <name>TaskRow</name>
         <message>
             <source>From email: %1</source>
@@ -6654,10 +6653,6 @@ was read on %4.</source>
         <message>
             <source>New task</source>
             <translation>নতুন টাস্ক</translation>
-        </message>
-        <message>
-            <source>Check for changes</source>
-            <translation>পরিবর্তন পরীক্ষা করুন</translation>
         </message>
         <message>
             <source>Sort</source>
