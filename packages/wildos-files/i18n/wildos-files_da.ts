@@ -620,10 +620,6 @@
     <context>
         <name>ExtractDialog</name>
         <message>
-            <source>Extract all</source>
-            <translation>Udpak alle</translation>
-        </message>
-        <message>
             <source>Files will be extracted to this folder.</source>
             <translation>Filerne udpakkes til denne mappe.</translation>
         </message>
@@ -646,6 +642,10 @@
         <message>
             <source>Extract</source>
             <translation>Udpak</translation>
+        </message>
+        <message>
+            <source>Extract to</source>
+            <translation>Udpak til</translation>
         </message>
     </context>
     <context>
@@ -1851,8 +1851,8 @@
             <translation>Filer logger af det og glemmer de kopier, der er gemt på denne pc. Alt forbliver i skyen, og du kan tilføje drevet igen når som helst.</translation>
         </message>
         <message>
-            <source>Extract all…</source>
-            <translation>Udpak alle…</translation>
+            <source>Extract to…</source>
+            <translation>Udpak til…</translation>
         </message>
     </context>
     <context>

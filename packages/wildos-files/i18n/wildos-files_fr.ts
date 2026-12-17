@@ -620,10 +620,6 @@
     <context>
         <name>ExtractDialog</name>
         <message>
-            <source>Extract all</source>
-            <translation>Extraire tout</translation>
-        </message>
-        <message>
             <source>Files will be extracted to this folder.</source>
             <translation>Les fichiers seront extraits dans ce dossier.</translation>
         </message>
@@ -646,6 +642,10 @@
         <message>
             <source>Extract</source>
             <translation>Extraire</translation>
+        </message>
+        <message>
+            <source>Extract to</source>
+            <translation>Extraire vers</translation>
         </message>
     </context>
     <context>
@@ -1851,8 +1851,8 @@
             <translation>Fichiers va se déconnecter de ce lecteur et oublier les copies conservées sur ce PC. Tout reste dans le cloud, et vous pouvez rajouter le lecteur à tout moment.</translation>
         </message>
         <message>
-            <source>Extract all…</source>
-            <translation>Extraire tout…</translation>
+            <source>Extract to…</source>
+            <translation>Extraire vers…</translation>
         </message>
     </context>
     <context>

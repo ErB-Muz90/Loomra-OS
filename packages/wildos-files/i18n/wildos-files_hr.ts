@@ -620,10 +620,6 @@
     <context>
         <name>ExtractDialog</name>
         <message>
-            <source>Extract all</source>
-            <translation>Izdvoji sve</translation>
-        </message>
-        <message>
             <source>Files will be extracted to this folder.</source>
             <translation>Datoteke će se izdvojiti u ovu mapu.</translation>
         </message>
@@ -646,6 +642,10 @@
         <message>
             <source>Extract</source>
             <translation>Izdvoji</translation>
+        </message>
+        <message>
+            <source>Extract to</source>
+            <translation>Izdvoji u</translation>
         </message>
     </context>
     <context>
@@ -1853,8 +1853,8 @@
             <translation>Datoteke će se odjaviti s njega i zaboraviti kopije spremljene na ovom računalu. Sve ostaje u oblaku, a pogon možete ponovno dodati u bilo kojem trenutku.</translation>
         </message>
         <message>
-            <source>Extract all…</source>
-            <translation>Izdvoji sve…</translation>
+            <source>Extract to…</source>
+            <translation>Izdvoji u…</translation>
         </message>
     </context>
     <context>

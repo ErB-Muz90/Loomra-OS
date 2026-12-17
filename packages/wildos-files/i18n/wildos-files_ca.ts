@@ -620,10 +620,6 @@
     <context>
         <name>ExtractDialog</name>
         <message>
-            <source>Extract all</source>
-            <translation>Extreu-ho tot</translation>
-        </message>
-        <message>
             <source>Files will be extracted to this folder.</source>
             <translation>Els fitxers s'extrauran a aquesta carpeta.</translation>
         </message>
@@ -646,6 +642,10 @@
         <message>
             <source>Extract</source>
             <translation>Extreu</translation>
+        </message>
+        <message>
+            <source>Extract to</source>
+            <translation>Extreu a</translation>
         </message>
     </context>
     <context>
@@ -1851,8 +1851,8 @@
             <translation>Fitxers en tancarà la sessió i oblidarà les còpies guardades en aquest PC. Tot es queda al núvol i pots tornar a afegir la unitat quan vulguis.</translation>
         </message>
         <message>
-            <source>Extract all…</source>
-            <translation>Extreu-ho tot…</translation>
+            <source>Extract to…</source>
+            <translation>Extreu a…</translation>
         </message>
     </context>
     <context>

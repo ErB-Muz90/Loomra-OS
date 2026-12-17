@@ -620,10 +620,6 @@
     <context>
         <name>ExtractDialog</name>
         <message>
-            <source>Extract all</source>
-            <translation>Ekstrak semua</translation>
-        </message>
-        <message>
             <source>Files will be extracted to this folder.</source>
             <translation>Fail akan diekstrak ke folder ini.</translation>
         </message>
@@ -646,6 +642,10 @@
         <message>
             <source>Extract</source>
             <translation>Ekstrak</translation>
+        </message>
+        <message>
+            <source>Extract to</source>
+            <translation>Ekstrak ke</translation>
         </message>
     </context>
     <context>
@@ -1849,8 +1849,8 @@
             <translation>Fail akan mendaftar keluar daripadanya dan melupakan salinan yang disimpan pada PC ini. Semuanya kekal dalam awan, dan anda boleh menambah pemacu itu semula pada bila-bila masa.</translation>
         </message>
         <message>
-            <source>Extract all…</source>
-            <translation>Ekstrak semua…</translation>
+            <source>Extract to…</source>
+            <translation>Ekstrak ke…</translation>
         </message>
     </context>
     <context>

@@ -620,10 +620,6 @@
     <context>
         <name>ExtractDialog</name>
         <message>
-            <source>Extract all</source>
-            <translation>Pura kaikki</translation>
-        </message>
-        <message>
             <source>Files will be extracted to this folder.</source>
             <translation>Tiedostot puretaan tähän kansioon.</translation>
         </message>
@@ -646,6 +642,10 @@
         <message>
             <source>Extract</source>
             <translation>Pura</translation>
+        </message>
+        <message>
+            <source>Extract to</source>
+            <translation>Pura kohteeseen</translation>
         </message>
     </context>
     <context>
@@ -1851,8 +1851,8 @@
             <translation>Tiedostot kirjautuu siitä ulos ja unohtaa tähän tietokoneeseen tallennetut kopiot. Kaikki säilyy pilvessä, ja voit lisätä aseman uudelleen milloin tahansa.</translation>
         </message>
         <message>
-            <source>Extract all…</source>
-            <translation>Pura kaikki…</translation>
+            <source>Extract to…</source>
+            <translation>Pura kohteeseen…</translation>
         </message>
     </context>
     <context>

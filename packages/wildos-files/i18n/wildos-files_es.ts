@@ -620,10 +620,6 @@
     <context>
         <name>ExtractDialog</name>
         <message>
-            <source>Extract all</source>
-            <translation>Extraer todo</translation>
-        </message>
-        <message>
             <source>Files will be extracted to this folder.</source>
             <translation>Los archivos se extraerán en esta carpeta.</translation>
         </message>
@@ -646,6 +642,10 @@
         <message>
             <source>Extract</source>
             <translation>Extraer</translation>
+        </message>
+        <message>
+            <source>Extract to</source>
+            <translation>Extraer en</translation>
         </message>
     </context>
     <context>
@@ -1851,8 +1851,8 @@
             <translation>Archivos cerrará la sesión y olvidará las copias guardadas en este PC. Todo se queda en la nube, y puedes volver a añadir la unidad cuando quieras.</translation>
         </message>
         <message>
-            <source>Extract all…</source>
-            <translation>Extraer todo…</translation>
+            <source>Extract to…</source>
+            <translation>Extraer en…</translation>
         </message>
     </context>
     <context>

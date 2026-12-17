@@ -620,10 +620,6 @@
     <context>
         <name>ExtractDialog</name>
         <message>
-            <source>Extract all</source>
-            <translation>Extragere totală</translation>
-        </message>
-        <message>
             <source>Files will be extracted to this folder.</source>
             <translation>Fișierele vor fi extrase în acest folder.</translation>
         </message>
@@ -646,6 +642,10 @@
         <message>
             <source>Extract</source>
             <translation>Extragere</translation>
+        </message>
+        <message>
+            <source>Extract to</source>
+            <translation>Extragere în</translation>
         </message>
     </context>
     <context>
@@ -1853,8 +1853,8 @@
             <translation>Fișiere se va deconecta de la ea și va uita copiile păstrate pe acest PC. Totul rămâne în cloud și puteți adăuga din nou unitatea oricând.</translation>
         </message>
         <message>
-            <source>Extract all…</source>
-            <translation>Extragere totală…</translation>
+            <source>Extract to…</source>
+            <translation>Extragere în…</translation>
         </message>
     </context>
     <context>

@@ -620,10 +620,6 @@
     <context>
         <name>ExtractDialog</name>
         <message>
-            <source>Extract all</source>
-            <translation>Extrahovat vše</translation>
-        </message>
-        <message>
             <source>Files will be extracted to this folder.</source>
             <translation>Soubory budou extrahovány do této složky.</translation>
         </message>
@@ -646,6 +642,10 @@
         <message>
             <source>Extract</source>
             <translation>Extrahovat</translation>
+        </message>
+        <message>
+            <source>Extract to</source>
+            <translation>Extrahovat do</translation>
         </message>
     </context>
     <context>
@@ -1853,8 +1853,8 @@
             <translation>Aplikace Soubory se z ní odhlásí a zapomene kopie uložené na tomto počítači. Vše zůstane v cloudu a jednotku můžete kdykoli přidat znovu.</translation>
         </message>
         <message>
-            <source>Extract all…</source>
-            <translation>Extrahovat vše…</translation>
+            <source>Extract to…</source>
+            <translation>Extrahovat do…</translation>
         </message>
     </context>
     <context>

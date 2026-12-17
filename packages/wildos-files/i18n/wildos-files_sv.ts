@@ -620,10 +620,6 @@
     <context>
         <name>ExtractDialog</name>
         <message>
-            <source>Extract all</source>
-            <translation>Extrahera alla</translation>
-        </message>
-        <message>
             <source>Files will be extracted to this folder.</source>
             <translation>Filerna extraheras till den här mappen.</translation>
         </message>
@@ -646,6 +642,10 @@
         <message>
             <source>Extract</source>
             <translation>Extrahera</translation>
+        </message>
+        <message>
+            <source>Extract to</source>
+            <translation>Extrahera till</translation>
         </message>
     </context>
     <context>
@@ -1851,8 +1851,8 @@
             <translation>Filer loggar ut från den och glömmer kopiorna som sparats på den här datorn. Allt finns kvar i molnet, och du kan lägga till enheten igen när som helst.</translation>
         </message>
         <message>
-            <source>Extract all…</source>
-            <translation>Extrahera alla…</translation>
+            <source>Extract to…</source>
+            <translation>Extrahera till…</translation>
         </message>
     </context>
     <context>

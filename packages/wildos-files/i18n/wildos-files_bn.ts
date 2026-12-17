@@ -620,10 +620,6 @@
     <context>
         <name>ExtractDialog</name>
         <message>
-            <source>Extract all</source>
-            <translation>সব এক্সট্র্যাক্ট করুন</translation>
-        </message>
-        <message>
             <source>Files will be extracted to this folder.</source>
             <translation>ফাইলগুলি এই ফোল্ডারে এক্সট্র্যাক্ট করা হবে।</translation>
         </message>
@@ -646,6 +642,10 @@
         <message>
             <source>Extract</source>
             <translation>এক্সট্র্যাক্ট করুন</translation>
+        </message>
+        <message>
+            <source>Extract to</source>
+            <translation>এতে এক্সট্র্যাক্ট করুন</translation>
         </message>
     </context>
     <context>
@@ -1851,8 +1851,8 @@
             <translation>ফাইল এটি থেকে সাইন আউট করবে এবং এই PC-তে রাখা কপিগুলো ভুলে যাবে। সবকিছু ক্লাউডে থাকে, এবং আপনি যেকোনো সময় ড্রাইভটি আবার যোগ করতে পারেন।</translation>
         </message>
         <message>
-            <source>Extract all…</source>
-            <translation>সব এক্সট্র্যাক্ট করুন…</translation>
+            <source>Extract to…</source>
+            <translation>এতে এক্সট্র্যাক্ট করুন…</translation>
         </message>
     </context>
     <context>

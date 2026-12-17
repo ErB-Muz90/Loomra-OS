@@ -620,10 +620,6 @@
     <context>
         <name>ExtractDialog</name>
         <message>
-            <source>Extract all</source>
-            <translation>అన్నీ సంగ్రహించు</translation>
-        </message>
-        <message>
             <source>Files will be extracted to this folder.</source>
             <translation>ఫైళ్లు ఈ ఫోల్డర్‌లోకి సంగ్రహించబడతాయి.</translation>
         </message>
@@ -646,6 +642,10 @@
         <message>
             <source>Extract</source>
             <translation>సంగ్రహించు</translation>
+        </message>
+        <message>
+            <source>Extract to</source>
+            <translation>దీనికి సంగ్రహించు</translation>
         </message>
     </context>
     <context>
@@ -1851,8 +1851,8 @@
             <translation>ఫైళ్లు దాని నుండి సైన్ అవుట్ చేసి, ఈ PCలో ఉంచిన కాపీలను మర్చిపోతుంది. అన్నీ క్లౌడ్‌లోనే ఉంటాయి, మీరు ఎప్పుడైనా డ్రైవ్‌ను మళ్లీ జోడించవచ్చు.</translation>
         </message>
         <message>
-            <source>Extract all…</source>
-            <translation>అన్నీ సంగ్రహించు…</translation>
+            <source>Extract to…</source>
+            <translation>దీనికి సంగ్రహించు…</translation>
         </message>
     </context>
     <context>

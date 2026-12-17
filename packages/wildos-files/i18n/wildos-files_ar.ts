@@ -620,10 +620,6 @@
     <context>
         <name>ExtractDialog</name>
         <message>
-            <source>Extract all</source>
-            <translation>استخراج الكل</translation>
-        </message>
-        <message>
             <source>Files will be extracted to this folder.</source>
             <translation>سيتم استخراج الملفات إلى هذا المجلد.</translation>
         </message>
@@ -646,6 +642,10 @@
         <message>
             <source>Extract</source>
             <translation>استخراج</translation>
+        </message>
+        <message>
+            <source>Extract to</source>
+            <translation>استخراج إلى</translation>
         </message>
     </context>
     <context>
@@ -1859,8 +1859,8 @@
             <translation>سيسجّل تطبيق الملفات الخروج منه وينسى النسخ المحفوظة على هذا الكمبيوتر. يبقى كل شيء في السحابة، ويمكنك إضافة محرك الأقراص مرة أخرى في أي وقت.</translation>
         </message>
         <message>
-            <source>Extract all…</source>
-            <translation>استخراج الكل…</translation>
+            <source>Extract to…</source>
+            <translation>استخراج إلى…</translation>
         </message>
     </context>
     <context>

@@ -620,10 +620,6 @@
     <context>
         <name>ExtractDialog</name>
         <message>
-            <source>Extract all</source>
-            <translation>全部解壓縮</translation>
-        </message>
-        <message>
             <source>Files will be extracted to this folder.</source>
             <translation>檔案將解壓縮到這個資料夾。</translation>
         </message>
@@ -646,6 +642,10 @@
         <message>
             <source>Extract</source>
             <translation>解壓縮</translation>
+        </message>
+        <message>
+            <source>Extract to</source>
+            <translation>解壓縮到</translation>
         </message>
     </context>
     <context>
@@ -1849,8 +1849,8 @@
             <translation>「檔案」將會登出，並清除保存在這部電腦上的副本。所有內容都會保留在雲端，您隨時可以再次新增此雲端硬碟。</translation>
         </message>
         <message>
-            <source>Extract all…</source>
-            <translation>全部解壓縮…</translation>
+            <source>Extract to…</source>
+            <translation>解壓縮到…</translation>
         </message>
     </context>
     <context>

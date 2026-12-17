@@ -620,10 +620,6 @@
     <context>
         <name>ExtractDialog</name>
         <message>
-            <source>Extract all</source>
-            <translation>Az összes kibontása</translation>
-        </message>
-        <message>
             <source>Files will be extracted to this folder.</source>
             <translation>A fájlok ebbe a mappába lesznek kibontva.</translation>
         </message>
@@ -646,6 +642,10 @@
         <message>
             <source>Extract</source>
             <translation>Kibontás</translation>
+        </message>
+        <message>
+            <source>Extract to</source>
+            <translation>Kibontás ide</translation>
         </message>
     </context>
     <context>
@@ -1849,8 +1849,8 @@
             <translation>A Fájlok alkalmazás kijelentkezik belőle, és elfelejti a számítógépen tárolt másolatokat. Minden a felhőben marad, és a meghajtó bármikor újra hozzáadható.</translation>
         </message>
         <message>
-            <source>Extract all…</source>
-            <translation>Az összes kibontása…</translation>
+            <source>Extract to…</source>
+            <translation>Kibontás ide…</translation>
         </message>
     </context>
     <context>

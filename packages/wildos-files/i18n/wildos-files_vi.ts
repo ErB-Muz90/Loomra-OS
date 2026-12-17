@@ -620,10 +620,6 @@
     <context>
         <name>ExtractDialog</name>
         <message>
-            <source>Extract all</source>
-            <translation>Giải nén tất cả</translation>
-        </message>
-        <message>
             <source>Files will be extracted to this folder.</source>
             <translation>Các tệp sẽ được giải nén vào thư mục này.</translation>
         </message>
@@ -646,6 +642,10 @@
         <message>
             <source>Extract</source>
             <translation>Giải nén</translation>
+        </message>
+        <message>
+            <source>Extract to</source>
+            <translation>Giải nén đến</translation>
         </message>
     </context>
     <context>
@@ -1849,8 +1849,8 @@
             <translation>Tệp sẽ đăng xuất khỏi ổ đĩa và quên các bản sao được giữ trên PC này. Mọi thứ vẫn ở trên đám mây và bạn có thể thêm lại ổ đĩa bất cứ lúc nào.</translation>
         </message>
         <message>
-            <source>Extract all…</source>
-            <translation>Giải nén tất cả…</translation>
+            <source>Extract to…</source>
+            <translation>Giải nén đến…</translation>
         </message>
     </context>
     <context>

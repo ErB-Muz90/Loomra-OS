@@ -620,10 +620,6 @@
     <context>
         <name>ExtractDialog</name>
         <message>
-            <source>Extract all</source>
-            <translation>모두 압축 풀기</translation>
-        </message>
-        <message>
             <source>Files will be extracted to this folder.</source>
             <translation>파일이 이 폴더에 압축 해제됩니다.</translation>
         </message>
@@ -646,6 +642,10 @@
         <message>
             <source>Extract</source>
             <translation>압축 풀기</translation>
+        </message>
+        <message>
+            <source>Extract to</source>
+            <translation>압축 풀 위치</translation>
         </message>
     </context>
     <context>
@@ -1849,8 +1849,8 @@
             <translation>파일에서 이 드라이브에서 로그아웃하고 이 PC에 보관된 복사본을 삭제합니다. 모든 항목은 클라우드에 그대로 남으며 언제든지 드라이브를 다시 추가할 수 있습니다.</translation>
         </message>
         <message>
-            <source>Extract all…</source>
-            <translation>모두 압축 풀기…</translation>
+            <source>Extract to…</source>
+            <translation>압축 풀 위치…</translation>
         </message>
     </context>
     <context>

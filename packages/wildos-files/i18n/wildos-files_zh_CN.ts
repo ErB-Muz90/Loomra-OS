@@ -620,10 +620,6 @@
     <context>
         <name>ExtractDialog</name>
         <message>
-            <source>Extract all</source>
-            <translation>全部解压</translation>
-        </message>
-        <message>
             <source>Files will be extracted to this folder.</source>
             <translation>文件将解压到此文件夹。</translation>
         </message>
@@ -646,6 +642,10 @@
         <message>
             <source>Extract</source>
             <translation>解压</translation>
+        </message>
+        <message>
+            <source>Extract to</source>
+            <translation>解压到</translation>
         </message>
     </context>
     <context>
@@ -1849,8 +1849,8 @@
             <translation>“文件”将从中注销，并清除保存在此电脑上的副本。所有内容都会保留在云端，你可以随时再次添加该驱动器。</translation>
         </message>
         <message>
-            <source>Extract all…</source>
-            <translation>全部解压…</translation>
+            <source>Extract to…</source>
+            <translation>解压到…</translation>
         </message>
     </context>
     <context>

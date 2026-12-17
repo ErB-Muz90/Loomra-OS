@@ -620,10 +620,6 @@
     <context>
         <name>ExtractDialog</name>
         <message>
-            <source>Extract all</source>
-            <translation>Extrair tudo</translation>
-        </message>
-        <message>
             <source>Files will be extracted to this folder.</source>
             <translation>Os arquivos serão extraídos para esta pasta.</translation>
         </message>
@@ -646,6 +642,10 @@
         <message>
             <source>Extract</source>
             <translation>Extrair</translation>
+        </message>
+        <message>
+            <source>Extract to</source>
+            <translation>Extrair para</translation>
         </message>
     </context>
     <context>
@@ -1851,8 +1851,8 @@
             <translation>O Arquivos vai sair da conta dessa unidade e esquecer as cópias mantidas neste PC. Tudo continua na nuvem, e você pode adicionar a unidade novamente quando quiser.</translation>
         </message>
         <message>
-            <source>Extract all…</source>
-            <translation>Extrair tudo…</translation>
+            <source>Extract to…</source>
+            <translation>Extrair para…</translation>
         </message>
     </context>
     <context>

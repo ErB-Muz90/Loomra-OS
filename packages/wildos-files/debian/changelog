@@ -1,3 +1,13 @@
+wildos-files (0.1.60) trixie; urgency=medium
+
+  * Sharing a file from the Share list no longer closes Files once the
+    share has gone through or failed.
+  * Extract all is now Extract to in an archive's menu, and asks for the
+    folder to extract to. Extract here still extracts beside the archive
+    without asking.
+
+ -- Wild OS Developers <dev@wildos.io>  Thu, 17 Dec 2026 19:00:32 +0000
+
 wildos-files (0.1.59) trixie; urgency=medium
 
   * Right-clicking a ZIP or another archive offers Extract all, with the

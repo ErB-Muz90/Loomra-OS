@@ -620,10 +620,6 @@
     <context>
         <name>ExtractDialog</name>
         <message>
-            <source>Extract all</source>
-            <translation>Видобути все</translation>
-        </message>
-        <message>
             <source>Files will be extracted to this folder.</source>
             <translation>Файли буде видобуто в цю папку.</translation>
         </message>
@@ -646,6 +642,10 @@
         <message>
             <source>Extract</source>
             <translation>Видобути</translation>
+        </message>
+        <message>
+            <source>Extract to</source>
+            <translation>Видобути до</translation>
         </message>
     </context>
     <context>
@@ -1853,8 +1853,8 @@
             <translation>Файли вийдуть із нього й забудуть копії, збережені на цьому ПК. Усе залишиться в хмарі, і ви зможете знову додати диск будь-коли.</translation>
         </message>
         <message>
-            <source>Extract all…</source>
-            <translation>Видобути все…</translation>
+            <source>Extract to…</source>
+            <translation>Видобути до…</translation>
         </message>
     </context>
     <context>

@@ -620,10 +620,6 @@
     <context>
         <name>ExtractDialog</name>
         <message>
-            <source>Extract all</source>
-            <translation>I-extract lahat</translation>
-        </message>
-        <message>
             <source>Files will be extracted to this folder.</source>
             <translation>Ie-extract ang mga file sa folder na ito.</translation>
         </message>
@@ -646,6 +642,10 @@
         <message>
             <source>Extract</source>
             <translation>I-extract</translation>
+        </message>
+        <message>
+            <source>Extract to</source>
+            <translation>I-extract sa</translation>
         </message>
     </context>
     <context>
@@ -1851,8 +1851,8 @@
             <translation>Magsa-sign out dito ang Mga File at kakalimutan ang mga kopyang nakatago sa PC na ito. Mananatili sa cloud ang lahat, at maaari mong idagdag muli ang drive anumang oras.</translation>
         </message>
         <message>
-            <source>Extract all…</source>
-            <translation>I-extract lahat…</translation>
+            <source>Extract to…</source>
+            <translation>I-extract sa…</translation>
         </message>
     </context>
     <context>

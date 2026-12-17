@@ -620,10 +620,6 @@
     <context>
         <name>ExtractDialog</name>
         <message>
-            <source>Extract all</source>
-            <translation>Pakk ut alle</translation>
-        </message>
-        <message>
             <source>Files will be extracted to this folder.</source>
             <translation>Filene pakkes ut til denne mappen.</translation>
         </message>
@@ -646,6 +642,10 @@
         <message>
             <source>Extract</source>
             <translation>Pakk ut</translation>
+        </message>
+        <message>
+            <source>Extract to</source>
+            <translation>Pakk ut til</translation>
         </message>
     </context>
     <context>
@@ -1851,8 +1851,8 @@
             <translation>Filer logger av den og glemmer kopiene som er lagret på denne PC-en. Alt blir værende i skyen, og du kan legge til stasjonen igjen når som helst.</translation>
         </message>
         <message>
-            <source>Extract all…</source>
-            <translation>Pakk ut alle…</translation>
+            <source>Extract to…</source>
+            <translation>Pakk ut til…</translation>
         </message>
     </context>
     <context>

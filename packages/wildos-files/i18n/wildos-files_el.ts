@@ -620,10 +620,6 @@
     <context>
         <name>ExtractDialog</name>
         <message>
-            <source>Extract all</source>
-            <translation>Εξαγωγή όλων</translation>
-        </message>
-        <message>
             <source>Files will be extracted to this folder.</source>
             <translation>Τα αρχεία θα εξαχθούν σε αυτόν τον φάκελο.</translation>
         </message>
@@ -646,6 +642,10 @@
         <message>
             <source>Extract</source>
             <translation>Εξαγωγή</translation>
+        </message>
+        <message>
+            <source>Extract to</source>
+            <translation>Εξαγωγή προς</translation>
         </message>
     </context>
     <context>
@@ -1851,8 +1851,8 @@
             <translation>Η εφαρμογή Αρχεία θα αποσυνδεθεί από αυτήν και θα ξεχάσει τα αντίγραφα που φυλάσσονται σε αυτόν τον υπολογιστή. Όλα παραμένουν στο cloud και μπορείτε να προσθέσετε ξανά τη μονάδα οποιαδήποτε στιγμή.</translation>
         </message>
         <message>
-            <source>Extract all…</source>
-            <translation>Εξαγωγή όλων…</translation>
+            <source>Extract to…</source>
+            <translation>Εξαγωγή προς…</translation>
         </message>
     </context>
     <context>

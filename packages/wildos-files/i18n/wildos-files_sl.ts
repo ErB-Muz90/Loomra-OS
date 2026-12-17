@@ -620,10 +620,6 @@
     <context>
         <name>ExtractDialog</name>
         <message>
-            <source>Extract all</source>
-            <translation>Razširi vse</translation>
-        </message>
-        <message>
             <source>Files will be extracted to this folder.</source>
             <translation>Datoteke bodo razširjene v to mapo.</translation>
         </message>
@@ -646,6 +642,10 @@
         <message>
             <source>Extract</source>
             <translation>Razširi</translation>
+        </message>
+        <message>
+            <source>Extract to</source>
+            <translation>Razširi v</translation>
         </message>
     </context>
     <context>
@@ -1855,8 +1855,8 @@
             <translation>Datoteke se bodo iz njega izpisale in pozabile kopije, shranjene v tem računalniku. Vse ostane v oblaku, pogon pa lahko kadar koli znova dodate.</translation>
         </message>
         <message>
-            <source>Extract all…</source>
-            <translation>Razširi vse…</translation>
+            <source>Extract to…</source>
+            <translation>Razširi v…</translation>
         </message>
     </context>
     <context>

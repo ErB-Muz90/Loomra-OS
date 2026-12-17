@@ -151,12 +151,12 @@ public:
     // Archive (wildos-archive): Compress... opens its New archive with the
     // selection, Extract here unpacks archives beside themselves. Without
     // Archive, Files extracts them itself (extractjob.h), as it always does
-    // for Extract all.
+    // for Extract to.
     Q_INVOKABLE bool canUseArchive() const;
     Q_INVOKABLE bool areArchives(const QList<QUrl> &urls) const;
     Q_INVOKABLE void compressWith(const QList<QUrl> &urls);
     Q_INVOKABLE void extractHere(const QList<QUrl> &urls);
-    // Extract all: the folder it suggests, a check of what was typed
+    // Extract to: the folder it suggests, a check of what was typed
     // ({ ok, path, error }), a folder picker that answers with
     // extractFolderChosen, and the extraction itself.
     Q_INVOKABLE QString extractDestination(const QUrl &archive) const;
@@ -217,7 +217,7 @@ Q_SIGNALS:
     // No app is set for these files; the window shows its app chooser.
     void chooseAppRequested(const QList<QUrl> &urls);
     void extractFolderChosen(const QString &path);
-    // Extract all finished with Show extracted files ticked.
+    // Extract to finished with Show extracted files ticked.
     void showFolder(const QUrl &folder);
 
 private:

@@ -620,10 +620,6 @@
     <context>
         <name>ExtractDialog</name>
         <message>
-            <source>Extract all</source>
-            <translation>Išskleisti viską</translation>
-        </message>
-        <message>
             <source>Files will be extracted to this folder.</source>
             <translation>Failai bus išskleisti į šį aplanką.</translation>
         </message>
@@ -646,6 +642,10 @@
         <message>
             <source>Extract</source>
             <translation>Išskleisti</translation>
+        </message>
+        <message>
+            <source>Extract to</source>
+            <translation>Išskleisti į</translation>
         </message>
     </context>
     <context>
@@ -1853,8 +1853,8 @@
             <translation>Failai atsijungs nuo jo ir pamirš šiame kompiuteryje laikomas kopijas. Viskas lieka debesyje, o diską bet kada galite vėl įtraukti.</translation>
         </message>
         <message>
-            <source>Extract all…</source>
-            <translation>Išskleisti viską…</translation>
+            <source>Extract to…</source>
+            <translation>Išskleisti į…</translation>
         </message>
     </context>
     <context>

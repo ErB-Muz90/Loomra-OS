@@ -63,8 +63,16 @@ void Sharer::share(int row)
         Q_EMIT failed(QCoreApplication::translate("Sharer", "That way of sharing is not available any more. Pick another from the Share menu."));
         return;
     }
+    // Purpose makes the job a child of its configuration. Making the
+    // configuration a child of the job as well had each delete the other
+    // when the job ended, which crashed Files after every share.
     Purpose::Job *job = config->createJob();
-    config->setParent(job);
+    if (!job) {
+        delete config;
+        Q_EMIT failed(QCoreApplication::translate("Sharer", "That way of sharing is not available any more. Pick another from the Share menu."));
+        return;
+    }
+    connect(job, &KJob::finished, config, &QObject::deleteLater);
     connect(job, &KJob::result, this, [this, job] {
         if (job->error()) {
             if (job->error() != KJob::KilledJobError) {

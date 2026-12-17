@@ -620,10 +620,6 @@
     <context>
         <name>ExtractDialog</name>
         <message>
-            <source>Extract all</source>
-            <translation>Paki kõik lahti</translation>
-        </message>
-        <message>
             <source>Files will be extracted to this folder.</source>
             <translation>Failid pakitakse lahti sellesse kausta.</translation>
         </message>
@@ -646,6 +642,10 @@
         <message>
             <source>Extract</source>
             <translation>Paki lahti</translation>
+        </message>
+        <message>
+            <source>Extract to</source>
+            <translation>Paki lahti kausta</translation>
         </message>
     </context>
     <context>
@@ -1851,8 +1851,8 @@
             <translation>Failid logivad sellest välja ja unustavad sellesse arvutisse salvestatud koopiad. Kõik jääb pilve ja saate draivi igal ajal uuesti lisada.</translation>
         </message>
         <message>
-            <source>Extract all…</source>
-            <translation>Paki kõik lahti…</translation>
+            <source>Extract to…</source>
+            <translation>Paki lahti kausta…</translation>
         </message>
     </context>
     <context>

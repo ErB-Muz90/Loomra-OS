@@ -620,10 +620,6 @@
     <context>
         <name>ExtractDialog</name>
         <message>
-            <source>Extract all</source>
-            <translation>Издвој све</translation>
-        </message>
-        <message>
             <source>Files will be extracted to this folder.</source>
             <translation>Датотеке ће бити издвојене у ову фасциклу.</translation>
         </message>
@@ -646,6 +642,10 @@
         <message>
             <source>Extract</source>
             <translation>Издвој</translation>
+        </message>
+        <message>
+            <source>Extract to</source>
+            <translation>Издвој у</translation>
         </message>
     </context>
     <context>
@@ -1853,8 +1853,8 @@
             <translation>Датотеке ће се одјавити са њега и заборавити копије сачуване на овом рачунару. Све остаје у облаку, а диск можете поново да додате у било ком тренутку.</translation>
         </message>
         <message>
-            <source>Extract all…</source>
-            <translation>Издвој све…</translation>
+            <source>Extract to…</source>
+            <translation>Издвој у…</translation>
         </message>
     </context>
     <context>

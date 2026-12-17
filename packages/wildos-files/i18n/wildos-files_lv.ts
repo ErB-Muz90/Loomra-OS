@@ -620,10 +620,6 @@
     <context>
         <name>ExtractDialog</name>
         <message>
-            <source>Extract all</source>
-            <translation>Izvilkt visu</translation>
-        </message>
-        <message>
             <source>Files will be extracted to this folder.</source>
             <translation>Faili tiks izvilkti šajā mapē.</translation>
         </message>
@@ -646,6 +642,10 @@
         <message>
             <source>Extract</source>
             <translation>Izvilkt</translation>
+        </message>
+        <message>
+            <source>Extract to</source>
+            <translation>Izvilkt uz</translation>
         </message>
     </context>
     <context>
@@ -1853,8 +1853,8 @@
             <translation>Faili izrakstīsies no tā un aizmirsīs šajā datorā glabātās kopijas. Viss paliek mākonī, un disku jebkurā laikā varat pievienot vēlreiz.</translation>
         </message>
         <message>
-            <source>Extract all…</source>
-            <translation>Izvilkt visu…</translation>
+            <source>Extract to…</source>
+            <translation>Izvilkt uz…</translation>
         </message>
     </context>
     <context>

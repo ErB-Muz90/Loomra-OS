@@ -946,11 +946,12 @@ Item {
             entries.push({ text: qsTr("Always keep on this device"), icon: "cloud", checked: pinned, run: () => CloudDrives.keepOnDevice(urls, !pinned) });
             entries.push({ text: qsTr("Free up space"), icon: "cloud", run: () => CloudDrives.freeUpSpace(urls) });
         }
-        // Extract all is built in, as on Windows, so a ZIP opens without
-        // the Archive app too.
+        // Extracting is built in, so a ZIP opens without the Archive app
+        // too. Extract to asks for the folder, as Windows' Extract all
+        // does; Extract here puts it beside the archive without asking.
         if (local && FileOps.areArchives(urls)) {
             if (one) {
-                entries.push({ text: qsTr("Extract all…"), icon: "zip", run: () => extractDialog.show(urls[0]) });
+                entries.push({ text: qsTr("Extract to…"), icon: "zip", run: () => extractDialog.show(urls[0]) });
             }
             entries.push({ text: qsTr("Extract here"), icon: "zip", enabled: FileOps.canWriteIn(f.url), run: () => FileOps.extractHere(urls) });
         }

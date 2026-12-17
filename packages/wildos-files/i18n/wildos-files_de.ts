@@ -620,10 +620,6 @@
     <context>
         <name>ExtractDialog</name>
         <message>
-            <source>Extract all</source>
-            <translation>Alle extrahieren</translation>
-        </message>
-        <message>
             <source>Files will be extracted to this folder.</source>
             <translation>Die Dateien werden in diesen Ordner extrahiert.</translation>
         </message>
@@ -646,6 +642,10 @@
         <message>
             <source>Extract</source>
             <translation>Extrahieren</translation>
+        </message>
+        <message>
+            <source>Extract to</source>
+            <translation>Extrahieren nach</translation>
         </message>
     </context>
     <context>
@@ -1851,8 +1851,8 @@
             <translation>Dateien meldet sich davon ab und vergisst die Kopien, die auf diesem PC gespeichert sind. Alles bleibt in der Cloud, und Sie können das Laufwerk jederzeit wieder hinzufügen.</translation>
         </message>
         <message>
-            <source>Extract all…</source>
-            <translation>Alle extrahieren…</translation>
+            <source>Extract to…</source>
+            <translation>Extrahieren nach…</translation>
         </message>
     </context>
     <context>

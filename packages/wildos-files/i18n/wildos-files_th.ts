@@ -620,10 +620,6 @@
     <context>
         <name>ExtractDialog</name>
         <message>
-            <source>Extract all</source>
-            <translation>แตกไฟล์ทั้งหมด</translation>
-        </message>
-        <message>
             <source>Files will be extracted to this folder.</source>
             <translation>ไฟล์จะถูกแตกไปยังโฟลเดอร์นี้</translation>
         </message>
@@ -646,6 +642,10 @@
         <message>
             <source>Extract</source>
             <translation>แตกไฟล์</translation>
+        </message>
+        <message>
+            <source>Extract to</source>
+            <translation>แตกไฟล์ไปยัง</translation>
         </message>
     </context>
     <context>
@@ -1849,8 +1849,8 @@
             <translation>ไฟล์จะออกจากระบบของไดรฟ์นี้และลืมสำเนาที่เก็บไว้บนพีซีเครื่องนี้ ทุกอย่างยังคงอยู่บนระบบคลาวด์ และคุณสามารถเพิ่มไดรฟ์อีกครั้งได้ทุกเมื่อ</translation>
         </message>
         <message>
-            <source>Extract all…</source>
-            <translation>แตกไฟล์ทั้งหมด…</translation>
+            <source>Extract to…</source>
+            <translation>แตกไฟล์ไปยัง…</translation>
         </message>
     </context>
     <context>

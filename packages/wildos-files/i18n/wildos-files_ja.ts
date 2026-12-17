@@ -620,10 +620,6 @@
     <context>
         <name>ExtractDialog</name>
         <message>
-            <source>Extract all</source>
-            <translation>すべて展開</translation>
-        </message>
-        <message>
             <source>Files will be extracted to this folder.</source>
             <translation>ファイルはこのフォルダーに展開されます。</translation>
         </message>
@@ -646,6 +642,10 @@
         <message>
             <source>Extract</source>
             <translation>展開</translation>
+        </message>
+        <message>
+            <source>Extract to</source>
+            <translation>展開先</translation>
         </message>
     </context>
     <context>
@@ -1849,8 +1849,8 @@
             <translation>ファイルはこのドライブからサインアウトし、この PC に保存されているコピーを破棄します。すべてクラウドに残り、ドライブはいつでもまた追加できます。</translation>
         </message>
         <message>
-            <source>Extract all…</source>
-            <translation>すべて展開…</translation>
+            <source>Extract to…</source>
+            <translation>展開先…</translation>
         </message>
     </context>
     <context>

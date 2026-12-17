@@ -620,10 +620,6 @@
     <context>
         <name>ExtractDialog</name>
         <message>
-            <source>Extract all</source>
-            <translation>Tümünü ayıkla</translation>
-        </message>
-        <message>
             <source>Files will be extracted to this folder.</source>
             <translation>Dosyalar bu klasöre ayıklanacak.</translation>
         </message>
@@ -646,6 +642,10 @@
         <message>
             <source>Extract</source>
             <translation>Ayıkla</translation>
+        </message>
+        <message>
+            <source>Extract to</source>
+            <translation>Ayıklanacak yer</translation>
         </message>
     </context>
     <context>
@@ -1849,8 +1849,8 @@
             <translation>Dosyalar bu sürücüde oturumu kapatır ve bu bilgisayarda tutulan kopyaları unutur. Her şey bulutta kalır ve sürücüyü istediğiniz zaman yeniden ekleyebilirsiniz.</translation>
         </message>
         <message>
-            <source>Extract all…</source>
-            <translation>Tümünü ayıkla…</translation>
+            <source>Extract to…</source>
+            <translation>Ayıklanacak yer…</translation>
         </message>
     </context>
     <context>

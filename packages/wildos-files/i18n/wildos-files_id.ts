@@ -620,10 +620,6 @@
     <context>
         <name>ExtractDialog</name>
         <message>
-            <source>Extract all</source>
-            <translation>Ekstrak semua</translation>
-        </message>
-        <message>
             <source>Files will be extracted to this folder.</source>
             <translation>File akan diekstrak ke folder ini.</translation>
         </message>
@@ -646,6 +642,10 @@
         <message>
             <source>Extract</source>
             <translation>Ekstrak</translation>
+        </message>
+        <message>
+            <source>Extract to</source>
+            <translation>Ekstrak ke</translation>
         </message>
     </context>
     <context>
@@ -1849,8 +1849,8 @@
             <translation>Berkas akan keluar dari drive ini dan melupakan salinan yang disimpan di PC ini. Semuanya tetap ada di cloud, dan Anda dapat menambahkan drive ini lagi kapan saja.</translation>
         </message>
         <message>
-            <source>Extract all…</source>
-            <translation>Ekstrak semua…</translation>
+            <source>Extract to…</source>
+            <translation>Ekstrak ke…</translation>
         </message>
     </context>
     <context>

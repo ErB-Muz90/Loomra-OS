@@ -620,10 +620,6 @@
     <context>
         <name>ExtractDialog</name>
         <message>
-            <source>Extract all</source>
-            <translation>Wyodrębnij wszystko</translation>
-        </message>
-        <message>
             <source>Files will be extracted to this folder.</source>
             <translation>Pliki zostaną wyodrębnione do tego folderu.</translation>
         </message>
@@ -646,6 +642,10 @@
         <message>
             <source>Extract</source>
             <translation>Wyodrębnij</translation>
+        </message>
+        <message>
+            <source>Extract to</source>
+            <translation>Wyodrębnij do</translation>
         </message>
     </context>
     <context>
@@ -1853,8 +1853,8 @@
             <translation>Pliki wylogują się z niego i usuną kopie przechowywane na tym komputerze. Wszystko pozostanie w chmurze, a dysk możesz dodać ponownie w dowolnej chwili.</translation>
         </message>
         <message>
-            <source>Extract all…</source>
-            <translation>Wyodrębnij wszystko…</translation>
+            <source>Extract to…</source>
+            <translation>Wyodrębnij do…</translation>
         </message>
     </context>
     <context>

@@ -620,10 +620,6 @@
     <context>
         <name>ExtractDialog</name>
         <message>
-            <source>Extract all</source>
-            <translation>Извличане на всички</translation>
-        </message>
-        <message>
             <source>Files will be extracted to this folder.</source>
             <translation>Файловете ще бъдат извлечени в тази папка.</translation>
         </message>
@@ -646,6 +642,10 @@
         <message>
             <source>Extract</source>
             <translation>Извличане</translation>
+        </message>
+        <message>
+            <source>Extract to</source>
+            <translation>Извличане в</translation>
         </message>
     </context>
     <context>
@@ -1851,8 +1851,8 @@
             <translation>Файлове ще излезе от него и ще забрави копията, пазени на този компютър. Всичко остава в облака и можете да добавите устройството отново по всяко време.</translation>
         </message>
         <message>
-            <source>Extract all…</source>
-            <translation>Извличане на всички…</translation>
+            <source>Extract to…</source>
+            <translation>Извличане в…</translation>
         </message>
     </context>
     <context>

@@ -620,10 +620,6 @@
     <context>
         <name>ExtractDialog</name>
         <message>
-            <source>Extract all</source>
-            <translation>அனைத்தையும் பிரித்தெடு</translation>
-        </message>
-        <message>
             <source>Files will be extracted to this folder.</source>
             <translation>கோப்புகள் இந்தக் கோப்புறையில் பிரித்தெடுக்கப்படும்.</translation>
         </message>
@@ -646,6 +642,10 @@
         <message>
             <source>Extract</source>
             <translation>பிரித்தெடு</translation>
+        </message>
+        <message>
+            <source>Extract to</source>
+            <translation>இதில் பிரித்தெடு</translation>
         </message>
     </context>
     <context>
@@ -1851,8 +1851,8 @@
             <translation>கோப்புகள் அதிலிருந்து வெளியேறி, இந்த PC இல் வைத்துள்ள நகல்களை மறந்துவிடும். எல்லாம் கிளவுடில் இருக்கும், எப்போது வேண்டுமானாலும் டிரைவை மீண்டும் சேர்க்கலாம்.</translation>
         </message>
         <message>
-            <source>Extract all…</source>
-            <translation>அனைத்தையும் பிரித்தெடு…</translation>
+            <source>Extract to…</source>
+            <translation>இதில் பிரித்தெடு…</translation>
         </message>
     </context>
     <context>

@@ -620,10 +620,6 @@
     <context>
         <name>ExtractDialog</name>
         <message>
-            <source>Extract all</source>
-            <translation>सभी निकालें</translation>
-        </message>
-        <message>
             <source>Files will be extracted to this folder.</source>
             <translation>फ़ाइलें इस फ़ोल्डर में निकाली जाएँगी।</translation>
         </message>
@@ -646,6 +642,10 @@
         <message>
             <source>Extract</source>
             <translation>निकालें</translation>
+        </message>
+        <message>
+            <source>Extract to</source>
+            <translation>इसमें निकालें</translation>
         </message>
     </context>
     <context>
@@ -1851,8 +1851,8 @@
             <translation>फ़ाइलें इससे साइन आउट कर देगा और इस PC पर रखी प्रतियाँ भूल जाएगा। सब कुछ क्लाउड में रहता है, और आप कभी भी ड्राइव फिर से जोड़ सकते हैं।</translation>
         </message>
         <message>
-            <source>Extract all…</source>
-            <translation>सभी निकालें…</translation>
+            <source>Extract to…</source>
+            <translation>इसमें निकालें…</translation>
         </message>
     </context>
     <context>

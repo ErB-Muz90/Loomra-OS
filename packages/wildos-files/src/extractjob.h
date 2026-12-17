@@ -6,7 +6,7 @@
 #include <atomic>
 #include <memory>
 
-// Extract all and Extract here, built into Files as File Explorer has them,
+// Extract to and Extract here, built into Files as File Explorer has them,
 // so a ZIP opens with or without the Archive app. libarchive unpacks
 // everything into a folder of its own (normally an empty, hidden one that
 // FileOps then moves into place) on a worker thread; progress and Cancel go

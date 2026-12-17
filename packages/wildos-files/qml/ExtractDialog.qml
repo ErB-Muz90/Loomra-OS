@@ -3,7 +3,7 @@ import QtQuick.Layouts
 import WildOS.Files
 import WildOS.UI as UI
 
-// Extract all, as File Explorer's Extract Compressed (Zipped) Folders: the
+// Extract to, as File Explorer's Extract Compressed (Zipped) Folders: the
 // folder the files go to, a Browse button and Show extracted files when
 // complete. Files does the extracting itself, so it works without the
 // Archive app.
@@ -16,7 +16,7 @@ UI.Dialog {
     property bool showAfter: true
     readonly property var check: FileOps.checkExtractDestination(archive, folderBox.text)
 
-    title: qsTr("Extract all")
+    title: qsTr("Extract to")
     text: qsTr("Files will be extracted to this folder.")
 
     function show(target) {

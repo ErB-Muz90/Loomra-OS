@@ -620,10 +620,6 @@
     <context>
         <name>ExtractDialog</name>
         <message>
-            <source>Extract all</source>
-            <translation>Alles uitpakken</translation>
-        </message>
-        <message>
             <source>Files will be extracted to this folder.</source>
             <translation>De bestanden worden in deze map uitgepakt.</translation>
         </message>
@@ -646,6 +642,10 @@
         <message>
             <source>Extract</source>
             <translation>Uitpakken</translation>
+        </message>
+        <message>
+            <source>Extract to</source>
+            <translation>Uitpakken naar</translation>
         </message>
     </context>
     <context>
@@ -1851,8 +1851,8 @@
             <translation>Bestanden meldt zich ervan af en vergeet de kopieën die op deze pc worden bewaard. Alles blijft in de cloud en je kunt de schijf altijd opnieuw toevoegen.</translation>
         </message>
         <message>
-            <source>Extract all…</source>
-            <translation>Alles uitpakken…</translation>
+            <source>Extract to…</source>
+            <translation>Uitpakken naar…</translation>
         </message>
     </context>
     <context>
