@@ -205,6 +205,7 @@ private:
     void closeGrace(quint32 id, bool last);
     void notifyUnsaved(quint32 id);
     void reopen(quint32 id);
+    void reopenUnclosed(const QString &program);
     void connectionLost();
     void connectionBack();
     bool ownedByShownWindow(const RailOrder &state) const;
@@ -366,6 +367,9 @@ private:
         bool quiet = false;
         // Windows disabled it after the close: a modal question is up.
         bool disabled = false;
+        // Still open in Windows well after the close: kept in the background
+        // for its unsaved work, or its program was to be ended.
+        bool stalled = false;
     };
     QHash<quint32, Closing> m_closing;
     // Programs whose launch the person cancelled on the loading window, with

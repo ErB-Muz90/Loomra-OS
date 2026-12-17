@@ -416,6 +416,7 @@ quint32 Rail::prepare(const QString &appId, const QString &title, const QString 
     m_cancelled.remove(p.program);
     p.age.start();
     m_placeholders.insert(token, p);
+    reopenUnclosed(p.program);
 
     Launch l;
     l.id = launchId.isEmpty() ? QStringLiteral("rdp%1").arg(token) : launchId;
@@ -466,6 +467,30 @@ void Rail::setProgram(quint32 token, const QString &program)
     if (it->appId != genericAppId) {
         m_programApps.insert(it->program, it->appId);
         m_programIcons.insert(it->program, it->icon);
+    }
+    reopenUnclosed(it->program);
+}
+
+void Rail::reopenUnclosed(const QString &program)
+{
+    // A window closed here that Windows never closed (the app ignored the
+    // close, kept unsaved work, or could not be ended) is still open in
+    // Windows with nothing of it on screen. Opening its app again brings it
+    // back: an app that runs one copy only brings that window forward, and
+    // the loading window would close on a window nobody can see (issue 202,
+    // Affinity).
+    if (program.isEmpty()) {
+        return;
+    }
+    const QList<quint32> ids = m_closing.keys();
+    for (quint32 id : ids) {
+        const Closing c = m_closing.value(id);
+        if (!c.hidden || !c.stalled || m_processes.value(id) != program || !m_windows.contains(id)) {
+            continue;
+        }
+        log(id, QStringLiteral("closed %1 s ago and still open in Windows; its app is opened again, so it comes back").arg(c.since.elapsed() / 1000));
+        reopen(id);
+        stepAsideFor(id);
     }
 }
 
@@ -1514,6 +1539,13 @@ void Rail::noticeActivation(quint32 active)
             if (!m_placeholders.contains(token) || m_active != active) {
                 return;
             }
+            if (const auto c = m_closing.constFind(active); c != m_closing.cend() && c->hidden) {
+                // Closed here, but Windows never closed it and has brought
+                // it forward for the app opened again: it comes back rather
+                // than count as opened while nothing is on screen.
+                log(active, QStringLiteral("closed here but still open in Windows, and brought forward; shown again"));
+                reopen(active);
+            }
             log(active, QStringLiteral("already open and brought forward; loading window %1 closes").arg(token));
             cancel(token, QStringLiteral("window"), active);
             if (RailWindow *w = m_windows.value(active)) {
@@ -1901,6 +1933,11 @@ void Rail::closeUnanswered(quint32 id, bool end)
         if (m_windows.contains(dialog)) {
             return;
         }
+    }
+    if (end) {
+        // Windows has had its time: whatever happens next, the app opened
+        // again brings this window back (reopenUnclosed).
+        it->stalled = true;
     }
     // Windows apps mark a document with changes that are not saved with an
     // asterisk in the title (Notepad, Paint, most editors).

@@ -255,6 +255,66 @@ private Q_SLOTS:
         QVERIFY(!a->loading());
         QCOMPARE(rail.loadingKey(app, a->width(), a->height()), quint64(0));
     }
+
+    // Issue 202, 16 Dec: Affinity closed here, but Windows never closed it,
+    // so it stayed open in Windows with nothing on screen. Opening it again
+    // only brought that window forward in Windows; the launch counted as
+    // opened while the window stayed hidden here. Now it comes back.
+    void closedButStillOpenComesBack()
+    {
+        Client client;
+        Rail rail(&client, 1.0);
+        Q_EMIT client.desktopSynced();
+        const QString affinity = QStringLiteral("C:\\Program Files\\Affinity\\Affinity\\Affinity.exe");
+        QSignalSpy stalled(&rail, &Rail::closeStalled);
+        Q_EMIT client.windowChanged(created(0x500a1, 5, QSize(1400, 900), QStringLiteral("Affinity")));
+        Q_EMIT client.windowProcess(0x500a1, affinity, QString(), 7120);
+        RailWindow *w = rail.window(0x500a1);
+        QVERIFY(w);
+        QTRY_VERIFY_WITH_TIMEOUT(w->isVisible(), 2000);
+
+        rail.closeRequested(w);
+        QTRY_VERIFY_WITH_TIMEOUT(!w->isVisible(), 2000);
+        QTRY_COMPARE_WITH_TIMEOUT(stalled.size(), 1, 12000);
+        QVERIFY(!w->isVisible());
+
+        QSignalSpy results(&rail, &Rail::launchResult);
+        rail.prepare(QStringLiteral("wildos-winmode-affinity"), QStringLiteral("Affinity"), QString(), affinity, 0, QStringLiteral("af1"),
+                     LaunchProgress::Opening);
+        QVERIFY(logged(QStringLiteral("its app is opened again, so it comes back")));
+        QVERIFY(w->isVisible());
+        QTRY_COMPARE_WITH_TIMEOUT(results.size(), 1, 3000);
+        QCOMPARE(results[0][1].toString(), QStringLiteral("visible"));
+        QCOMPARE(results[0][3].toUInt(), 0x500a1u);
+    }
+
+    // The same, opened again soon after the close: Windows brings the
+    // window it never closed forward, and it is shown rather than counted
+    // as opened while hidden.
+    void closedButBroughtForwardComesBack()
+    {
+        Client client;
+        Rail rail(&client, 1.0);
+        Q_EMIT client.desktopSynced();
+        const QString affinity = QStringLiteral("C:\\Program Files\\Affinity\\Affinity\\Affinity.exe");
+        Q_EMIT client.windowChanged(created(0x500a2, 5, QSize(1400, 900), QStringLiteral("Affinity")));
+        Q_EMIT client.windowProcess(0x500a2, affinity, QString(), 7121);
+        RailWindow *w = rail.window(0x500a2);
+        QVERIFY(w);
+        QTRY_VERIFY_WITH_TIMEOUT(w->isVisible(), 2000);
+        rail.closeRequested(w);
+        QTRY_VERIFY_WITH_TIMEOUT(!w->isVisible(), 2000);
+
+        QSignalSpy results(&rail, &Rail::launchResult);
+        rail.prepare(QStringLiteral("wildos-winmode-affinity"), QStringLiteral("Affinity"), QString(), affinity, 0, QStringLiteral("af2"),
+                     LaunchProgress::Opening);
+        QVERIFY(!w->isVisible());
+        Q_EMIT client.desktopChanged(0x500a2, true, {}, false);
+        QTRY_COMPARE_WITH_TIMEOUT(results.size(), 1, 3000);
+        QVERIFY(logged(QStringLiteral("still open in Windows, and brought forward; shown again")));
+        QVERIFY(w->isVisible());
+        QCOMPARE(results[0][1].toString(), QStringLiteral("visible"));
+    }
 };
 
 QTEST_MAIN(RailTest)

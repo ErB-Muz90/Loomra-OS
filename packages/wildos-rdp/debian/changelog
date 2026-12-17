@@ -1,3 +1,11 @@
+wildos-rdp (0.1.39) trixie; urgency=medium
+
+  * A Windows app closed on Wild OS that Windows never closed comes back
+    when you open the app again. It stayed open in Windows with nothing
+    on screen, and opening it again only brought it forward in Windows.
+
+ -- Wild OS Developers <dev@wildos.io>  Thu, 17 Dec 2026 10:00:00 +0000
+
 wildos-rdp (0.1.37) trixie; urgency=medium
 
   * Arranged desktops can tell a Windows app's loading window from the
