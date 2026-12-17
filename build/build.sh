@@ -1315,6 +1315,50 @@ with urllib.request.urlopen(sys.argv[1], timeout=120) as r, open(sys.argv[2], "w
     fi
     cp "$cached"/*.deb "$WORK/repo/"
 )
+# Qt's Wayland support with the patch from build/patches/qt6-wayland: slow
+# two-finger scrolling on a touchpad reached apps as wheel events with no
+# pixels, which Qt Quick flicks on from, so slow scrolling shook and jumped
+# back up near the end of a list, in every Qt app and the shell (#246).
+(
+    cd "$WORK"
+    version=$(apt-cache policy libqt6waylandclient6 | sed -n 's/^  Candidate: //p')
+    if [ -z "$version" ] || [ "$version" = "(none)" ]; then
+        apt-get update -qq
+        version=$(apt-cache policy libqt6waylandclient6 | sed -n 's/^  Candidate: //p')
+    fi
+    stamp=$(cat "$SRC"/build/patches/qt6-wayland/*.patch | sha256sum | cut -c1-12)
+    cached="$REBUILDS/qt6-wayland/$version$(wildos_suffix qt6-wayland)-$stamp"
+    if [ ! -d "$cached" ]; then
+        log "Building patched Qt Wayland $version"
+        echo "deb-src http://deb.debian.org/debian $SUITE main" > /etc/apt/sources.list.d/wildos-src.list
+        apt-get update -qq
+        DEBIAN_FRONTEND=noninteractive apt-get build-dep -y -qq "qt6-wayland=$version" >/dev/null
+        rm -rf qt6-wayland-src && mkdir qt6-wayland-src && cd qt6-wayland-src
+        apt-get source -qq "qt6-wayland=$version" >/dev/null
+        cd qt6-wayland-*/
+        mkdir -p debian/patches
+        for patch in "$SRC"/build/patches/qt6-wayland/*.patch; do
+            cp "$patch" debian/patches/
+            basename "$patch" >> debian/patches/series
+        done
+        {
+            printf 'qt6-wayland (%s%s) %s; urgency=medium\n\n' "$version" "$(wildos_suffix qt6-wayland)" "$SUITE"
+            printf '  * Wild OS patches: %s\n\n' "$(cd "$SRC/build/patches/qt6-wayland" && ls *.patch | tr '\n' ' ')"
+            printf ' -- Wild OS Developers <dev@wildos.io>  %s\n\n' "$(date -R)"
+            cat debian/changelog
+        } > debian/changelog.new
+        mv debian/changelog.new debian/changelog
+        DEB_BUILD_OPTIONS="nocheck nodoc parallel=$BUILD_THREADS" dpkg-buildpackage -us -uc -b >/dev/null
+        fill="$cached.part.$BASHPID"
+        rm -rf "$fill" && mkdir -p "$fill"
+        cp ../*+wildos[0-9]*_*.deb "$fill/"
+        rm -f "$fill"/*dbgsym*
+        cd "$WORK" && rm -rf qt6-wayland-src
+        # Another build may have made the same one meanwhile; either copy is good.
+        mv -T "$fill" "$cached" 2>/dev/null || rm -rf "$fill"
+    fi
+    cp "$cached"/*.deb "$WORK/repo/"
+)
 # PowerDevil with the patch from build/patches/powerdevil: an external
 # monitor's brightness over DDC/CI is written as soon as it changes instead of
 # a second after the last change, so a click shows at once and a drag follows
