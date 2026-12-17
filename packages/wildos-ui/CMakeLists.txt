@@ -86,6 +86,21 @@ if(WILDOS_UI_GALLERY)
     install(TARGETS wildos-ui-gallery RUNTIME DESTINATION ${CMAKE_INSTALL_PREFIX}/libexec/wildos)
 endif()
 
+# Touchpad scrolling on a page with something drawn over it, with the
+# events arriving in a pile as they do on a busy PC:
+# cmake -DWILDOS_UI_TESTS=ON, then ctest.
+option(WILDOS_UI_TESTS "Build the tests" OFF)
+if(WILDOS_UI_TESTS)
+    find_package(Qt6 REQUIRED COMPONENTS Test)
+    enable_testing()
+    add_executable(smoothwheel-test tests/smoothwheel_test.cpp)
+    target_link_libraries(smoothwheel-test PRIVATE Qt6::Gui Qt6::Qml Qt6::Quick Qt6::Test)
+    target_compile_definitions(smoothwheel-test PRIVATE WILDOS_UI_QML_DIR="${CMAKE_BINARY_DIR}/qml")
+    add_dependencies(smoothwheel-test wildosui)
+    add_test(NAME smoothwheel COMMAND smoothwheel-test)
+    set_tests_properties(smoothwheel PROPERTIES ENVIRONMENT "QT_QPA_PLATFORM=offscreen")
+endif()
+
 # Translations: i18n/<package>_<lang>.ts, compiled to .qm and loaded by
 # WildOS.UI for the language chosen in Settings.
 find_package(Qt6 REQUIRED COMPONENTS LinguistTools)

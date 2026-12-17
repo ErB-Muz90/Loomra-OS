@@ -270,6 +270,7 @@ private:
         switch (wheel->phase()) {
         case Qt::ScrollBegin:
             stopGlide();
+            ++m_gesture;
             m_samples.clear();
             m_target = nullptr;
             break;
@@ -295,9 +296,13 @@ private:
                 break;
             }
             // After Qt Quick has had the end of the gesture, in case it
-            // ever starts a flick of its own.
-            QTimer::singleShot(0, this, [this, target, speed] {
-                if (target && !target->property("flicking").toBool() && !target->property("dragging").toBool()) {
+            // ever starts a flick of its own. On a busy PC (a page drawn
+            // for the first time) the fingers' next gesture can already be
+            // queued behind this end. Qt Quick drags that one from where it
+            // began, so a glide started now would be undone by its next
+            // movement and the page would jump back up.
+            QTimer::singleShot(0, this, [this, target, speed, gesture = m_gesture] {
+                if (gesture == m_gesture && target && !target->property("flicking").toBool() && !target->property("dragging").toBool()) {
                     glide(target, speed);
                 }
             });
@@ -373,6 +378,9 @@ private:
     QHash<QObject *, qreal> m_targets;
     QPointer<QVariantAnimation> m_glide;
     QPointer<QQuickItem> m_target;
+    // Counts touchpad gestures, so a glide due from one is dropped once
+    // the next has begun.
+    quint64 m_gesture = 0;
     QList<QPair<qint64, qreal>> m_samples;
 };
 
