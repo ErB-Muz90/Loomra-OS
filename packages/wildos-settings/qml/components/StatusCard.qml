@@ -34,7 +34,7 @@ Rectangle {
         : (flat ? tone === "warning" : warning) ? UI.Style.warning : UI.Style.accent
 
     Layout.fillWidth: true
-    implicitHeight: Math.max(iconCircle + 46, layout.implicitHeight + 46)
+    implicitHeight: stacked ? layout.implicitHeight + 46 : Math.max(iconCircle + 46, layout.implicitHeight + 46)
     radius: UI.Style.radiusLg
     color: flat ? UI.Style.surfaceSelected : warning ? UI.Style.warningSoft : UI.Style.accentSoft
     border.width: 1
@@ -47,14 +47,28 @@ Rectangle {
         font.pixelSize: UI.Style.fontBodySm
     }
 
-    RowLayout {
+    // The buttons sit beside the text while it keeps a readable width, and
+    // move under it when they would squeeze it into a narrow column (a long
+    // title, a translation, a window that isn't maximised).
+    readonly property bool stacked: actionRow.implicitWidth > 0
+        && width - 48 - iconCircle - 40 - actionRow.implicitWidth < 320
+
+    GridLayout {
         id: layout
         anchors.fill: parent
         anchors.leftMargin: 24
         anchors.rightMargin: 24
-        spacing: 20
+        anchors.topMargin: card.stacked ? 23 : 0
+        anchors.bottomMargin: card.stacked ? 23 : 0
+        columns: 3
+        columnSpacing: 20
+        rowSpacing: 14
 
         Rectangle {
+            Layout.row: 0
+            Layout.column: 0
+            Layout.rowSpan: card.stacked ? 2 : 1
+            Layout.alignment: card.stacked ? Qt.AlignTop : Qt.AlignVCenter
             Layout.preferredWidth: card.iconCircle
             Layout.preferredHeight: card.iconCircle
             radius: card.iconCircle / 2
@@ -88,6 +102,8 @@ Rectangle {
         }
 
         ColumnLayout {
+            Layout.row: 0
+            Layout.column: 1
             Layout.fillWidth: true
             spacing: 4
 
@@ -114,6 +130,8 @@ Rectangle {
 
         Row {
             id: actionRow
+            Layout.row: card.stacked ? 1 : 0
+            Layout.column: card.stacked ? 1 : 2
             spacing: 8
         }
     }

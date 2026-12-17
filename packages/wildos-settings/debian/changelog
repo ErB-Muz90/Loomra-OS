@@ -1,3 +1,10 @@
+wildos-settings (0.1.235) trixie; urgency=medium
+
+  * The card at the top of Updates and other pages puts its buttons under
+    the text when they would squeeze it into a narrow column.
+
+ -- Wild OS Developers <dev@wildos.io>  Thu, 17 Dec 2026 15:40:00 +0000
+
 wildos-settings (0.1.234) trixie; urgency=medium
 
   * Graphics driver: on GTX 16, RTX 20 and newer cards NVIDIA's own build
