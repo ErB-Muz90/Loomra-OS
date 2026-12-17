@@ -11782,6 +11782,58 @@
             <source>Turn off</source>
             <translation>ปิด</translation>
         </message>
+        <message>
+            <source>Warmer during the day too</source>
+            <translation>อุ่นขึ้นในตอนกลางวันด้วย</translation>
+        </message>
+        <message>
+            <source>A gentler colour by day, changing over when night light turns on and off</source>
+            <translation>สีที่อ่อนลงในตอนกลางวัน และเปลี่ยนเมื่อแสงตอนกลางคืนเปิดและปิด</translation>
+        </message>
+        <message>
+            <source>Strength during the day</source>
+            <translation>ความแรงในตอนกลางวัน</translation>
+        </message>
+        <message>
+            <source>The sun does not set or rise there today</source>
+            <translation>วันนี้ที่นั่นพระอาทิตย์ไม่ตกหรือไม่ขึ้น</translation>
+        </message>
+        <message>
+            <source>Warmer from about %1, back to normal from about %2</source>
+            <translation>อุ่นขึ้นตั้งแต่ประมาณ %1 และกลับเป็นปกติตั้งแต่ประมาณ %2</translation>
+        </message>
+        <message>
+            <source>Your location</source>
+            <translation>ตำแหน่งของคุณ</translation>
+        </message>
+        <message>
+            <source>Night light works out sunset from the place you set here. It stays on this computer.</source>
+            <translation>แสงตอนกลางคืนคำนวณเวลาพระอาทิตย์ตกจากสถานที่ที่คุณตั้งไว้ที่นี่ ข้อมูลนี้อยู่ในคอมพิวเตอร์เครื่องนี้เท่านั้น</translation>
+        </message>
+        <message>
+            <source>Use %1</source>
+            <translation>ใช้ %1</translation>
+        </message>
+        <message>
+            <source>Latitude</source>
+            <translation>ละติจูด</translation>
+        </message>
+        <message>
+            <source>Degrees north, with a minus sign for south</source>
+            <translation>องศาเหนือ ใส่เครื่องหมายลบสำหรับทิศใต้</translation>
+        </message>
+        <message>
+            <source>Longitude</source>
+            <translation>ลองจิจูด</translation>
+        </message>
+        <message>
+            <source>Degrees east, with a minus sign for west</source>
+            <translation>องศาตะวันออก ใส่เครื่องหมายลบสำหรับทิศตะวันตก</translation>
+        </message>
+        <message>
+            <source>Today</source>
+            <translation>วันนี้</translation>
+        </message>
     </context>
     <context>
         <name>Notice</name>

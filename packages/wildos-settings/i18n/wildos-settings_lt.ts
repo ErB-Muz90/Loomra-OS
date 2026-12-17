@@ -11798,6 +11798,58 @@
             <source>Turn off</source>
             <translation>Išjungti</translation>
         </message>
+        <message>
+            <source>Warmer during the day too</source>
+            <translation>Šilčiau ir dieną</translation>
+        </message>
+        <message>
+            <source>A gentler colour by day, changing over when night light turns on and off</source>
+            <translation>Švelnesnė spalva dieną, kuri keičiasi, kai naktinis apšvietimas įsijungia ir išsijungia</translation>
+        </message>
+        <message>
+            <source>Strength during the day</source>
+            <translation>Stiprumas dieną</translation>
+        </message>
+        <message>
+            <source>The sun does not set or rise there today</source>
+            <translation>Saulė ten šiandien nenusileidžia arba nepateka</translation>
+        </message>
+        <message>
+            <source>Warmer from about %1, back to normal from about %2</source>
+            <translation>Šilčiau nuo maždaug %1, vėl įprasta nuo maždaug %2</translation>
+        </message>
+        <message>
+            <source>Your location</source>
+            <translation>Jūsų vieta</translation>
+        </message>
+        <message>
+            <source>Night light works out sunset from the place you set here. It stays on this computer.</source>
+            <translation>Naktinis apšvietimas apskaičiuoja saulėlydį pagal čia nustatytą vietą. Ji lieka šiame kompiuteryje.</translation>
+        </message>
+        <message>
+            <source>Use %1</source>
+            <translation>Naudoti %1</translation>
+        </message>
+        <message>
+            <source>Latitude</source>
+            <translation>Platuma</translation>
+        </message>
+        <message>
+            <source>Degrees north, with a minus sign for south</source>
+            <translation>Laipsniai į šiaurę, pietums su minuso ženklu</translation>
+        </message>
+        <message>
+            <source>Longitude</source>
+            <translation>Ilguma</translation>
+        </message>
+        <message>
+            <source>Degrees east, with a minus sign for west</source>
+            <translation>Laipsniai į rytus, vakarams su minuso ženklu</translation>
+        </message>
+        <message>
+            <source>Today</source>
+            <translation>Šiandien</translation>
+        </message>
     </context>
     <context>
         <name>Notice</name>

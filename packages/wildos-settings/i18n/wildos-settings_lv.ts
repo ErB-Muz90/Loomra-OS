@@ -11798,6 +11798,58 @@
             <source>Turn off</source>
             <translation>Izslēgt</translation>
         </message>
+        <message>
+            <source>Warmer during the day too</source>
+            <translation>Siltāk arī dienā</translation>
+        </message>
+        <message>
+            <source>A gentler colour by day, changing over when night light turns on and off</source>
+            <translation>Maigāka krāsa dienā, kas mainās, kad nakts gaisma ieslēdzas un izslēdzas</translation>
+        </message>
+        <message>
+            <source>Strength during the day</source>
+            <translation>Stiprums dienā</translation>
+        </message>
+        <message>
+            <source>The sun does not set or rise there today</source>
+            <translation>Saule tur šodien nenoriet vai neuzlec</translation>
+        </message>
+        <message>
+            <source>Warmer from about %1, back to normal from about %2</source>
+            <translation>Siltāk no aptuveni %1, atkal parasti no aptuveni %2</translation>
+        </message>
+        <message>
+            <source>Your location</source>
+            <translation>Jūsu atrašanās vieta</translation>
+        </message>
+        <message>
+            <source>Night light works out sunset from the place you set here. It stays on this computer.</source>
+            <translation>Nakts gaisma aprēķina saulrietu pēc šeit iestatītās vietas. Tā paliek šajā datorā.</translation>
+        </message>
+        <message>
+            <source>Use %1</source>
+            <translation>Izmantot %1</translation>
+        </message>
+        <message>
+            <source>Latitude</source>
+            <translation>Platums</translation>
+        </message>
+        <message>
+            <source>Degrees north, with a minus sign for south</source>
+            <translation>Grādi uz ziemeļiem, dienvidiem ar mīnusa zīmi</translation>
+        </message>
+        <message>
+            <source>Longitude</source>
+            <translation>Garums</translation>
+        </message>
+        <message>
+            <source>Degrees east, with a minus sign for west</source>
+            <translation>Grādi uz austrumiem, rietumiem ar mīnusa zīmi</translation>
+        </message>
+        <message>
+            <source>Today</source>
+            <translation>Šodien</translation>
+        </message>
     </context>
     <context>
         <name>Notice</name>

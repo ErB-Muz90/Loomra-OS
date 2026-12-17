@@ -11822,6 +11822,58 @@
             <source>Turn off</source>
             <translation>إيقاف التشغيل</translation>
         </message>
+        <message>
+            <source>Warmer during the day too</source>
+            <translation>أكثر دفئًا خلال النهار أيضًا</translation>
+        </message>
+        <message>
+            <source>A gentler colour by day, changing over when night light turns on and off</source>
+            <translation>لون ألطف في النهار، يتبدّل عند تشغيل الإضاءة الليلية وإيقافها</translation>
+        </message>
+        <message>
+            <source>Strength during the day</source>
+            <translation>الشدة خلال النهار</translation>
+        </message>
+        <message>
+            <source>The sun does not set or rise there today</source>
+            <translation>الشمس لا تغرب أو لا تشرق هناك اليوم</translation>
+        </message>
+        <message>
+            <source>Warmer from about %1, back to normal from about %2</source>
+            <translation>أكثر دفئًا من حوالي %1، ويعود إلى الطبيعي من حوالي %2</translation>
+        </message>
+        <message>
+            <source>Your location</source>
+            <translation>موقعك</translation>
+        </message>
+        <message>
+            <source>Night light works out sunset from the place you set here. It stays on this computer.</source>
+            <translation>تحسب الإضاءة الليلية وقت الغروب من المكان الذي تحدده هنا. يبقى على هذا الكمبيوتر.</translation>
+        </message>
+        <message>
+            <source>Use %1</source>
+            <translation>استخدام %1</translation>
+        </message>
+        <message>
+            <source>Latitude</source>
+            <translation>خط العرض</translation>
+        </message>
+        <message>
+            <source>Degrees north, with a minus sign for south</source>
+            <translation>درجات شمالًا، مع علامة سالب للجنوب</translation>
+        </message>
+        <message>
+            <source>Longitude</source>
+            <translation>خط الطول</translation>
+        </message>
+        <message>
+            <source>Degrees east, with a minus sign for west</source>
+            <translation>درجات شرقًا، مع علامة سالب للغرب</translation>
+        </message>
+        <message>
+            <source>Today</source>
+            <translation>اليوم</translation>
+        </message>
     </context>
     <context>
         <name>Notice</name>

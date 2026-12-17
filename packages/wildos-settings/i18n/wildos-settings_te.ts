@@ -11790,6 +11790,58 @@
             <source>Turn off</source>
             <translation>ఆఫ్ చేయి</translation>
         </message>
+        <message>
+            <source>Warmer during the day too</source>
+            <translation>పగటిపూట కూడా వెచ్చగా</translation>
+        </message>
+        <message>
+            <source>A gentler colour by day, changing over when night light turns on and off</source>
+            <translation>పగటిపూట తేలికపాటి రంగు, రాత్రి కాంతి ఆన్ మరియు ఆఫ్ అయినప్పుడు మారుతుంది</translation>
+        </message>
+        <message>
+            <source>Strength during the day</source>
+            <translation>పగటిపూట బలం</translation>
+        </message>
+        <message>
+            <source>The sun does not set or rise there today</source>
+            <translation>ఈరోజు అక్కడ సూర్యుడు అస్తమించడు లేదా ఉదయించడు</translation>
+        </message>
+        <message>
+            <source>Warmer from about %1, back to normal from about %2</source>
+            <translation>సుమారు %1 నుండి వెచ్చగా, సుమారు %2 నుండి మళ్ళీ సాధారణంగా</translation>
+        </message>
+        <message>
+            <source>Your location</source>
+            <translation>మీ స్థానం</translation>
+        </message>
+        <message>
+            <source>Night light works out sunset from the place you set here. It stays on this computer.</source>
+            <translation>ఇక్కడ సెట్ చేసిన స్థలం నుండి రాత్రి కాంతి సూర్యాస్తమయాన్ని లెక్కిస్తుంది. ఇది ఈ కంప్యూటర్‌లోనే ఉంటుంది.</translation>
+        </message>
+        <message>
+            <source>Use %1</source>
+            <translation>%1 ఉపయోగించు</translation>
+        </message>
+        <message>
+            <source>Latitude</source>
+            <translation>అక్షాంశం</translation>
+        </message>
+        <message>
+            <source>Degrees north, with a minus sign for south</source>
+            <translation>ఉత్తరం వైపు డిగ్రీలు, దక్షిణానికి మైనస్ గుర్తు</translation>
+        </message>
+        <message>
+            <source>Longitude</source>
+            <translation>రేఖాంశం</translation>
+        </message>
+        <message>
+            <source>Degrees east, with a minus sign for west</source>
+            <translation>తూర్పు వైపు డిగ్రీలు, పడమరకు మైనస్ గుర్తు</translation>
+        </message>
+        <message>
+            <source>Today</source>
+            <translation>ఈరోజు</translation>
+        </message>
     </context>
     <context>
         <name>Notice</name>

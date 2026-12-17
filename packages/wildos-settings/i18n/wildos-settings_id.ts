@@ -11782,6 +11782,58 @@
             <source>Turn off</source>
             <translation>Nonaktifkan</translation>
         </message>
+        <message>
+            <source>Warmer during the day too</source>
+            <translation>Lebih hangat juga di siang hari</translation>
+        </message>
+        <message>
+            <source>A gentler colour by day, changing over when night light turns on and off</source>
+            <translation>Warna lebih lembut di siang hari, berganti saat cahaya malam menyala dan mati</translation>
+        </message>
+        <message>
+            <source>Strength during the day</source>
+            <translation>Kekuatan di siang hari</translation>
+        </message>
+        <message>
+            <source>The sun does not set or rise there today</source>
+            <translation>Matahari tidak terbenam atau tidak terbit di sana hari ini</translation>
+        </message>
+        <message>
+            <source>Warmer from about %1, back to normal from about %2</source>
+            <translation>Lebih hangat mulai sekitar %1, kembali normal mulai sekitar %2</translation>
+        </message>
+        <message>
+            <source>Your location</source>
+            <translation>Lokasi Anda</translation>
+        </message>
+        <message>
+            <source>Night light works out sunset from the place you set here. It stays on this computer.</source>
+            <translation>Cahaya malam menghitung waktu matahari terbenam dari tempat yang Anda atur di sini. Tempat ini tetap di komputer ini.</translation>
+        </message>
+        <message>
+            <source>Use %1</source>
+            <translation>Gunakan %1</translation>
+        </message>
+        <message>
+            <source>Latitude</source>
+            <translation>Lintang</translation>
+        </message>
+        <message>
+            <source>Degrees north, with a minus sign for south</source>
+            <translation>Derajat ke utara, dengan tanda minus untuk selatan</translation>
+        </message>
+        <message>
+            <source>Longitude</source>
+            <translation>Bujur</translation>
+        </message>
+        <message>
+            <source>Degrees east, with a minus sign for west</source>
+            <translation>Derajat ke timur, dengan tanda minus untuk barat</translation>
+        </message>
+        <message>
+            <source>Today</source>
+            <translation>Hari ini</translation>
+        </message>
     </context>
     <context>
         <name>Notice</name>

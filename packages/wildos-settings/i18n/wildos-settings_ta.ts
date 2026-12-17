@@ -11790,6 +11790,58 @@
             <source>Turn off</source>
             <translation>முடக்கு</translation>
         </message>
+        <message>
+            <source>Warmer during the day too</source>
+            <translation>பகலிலும் வெப்பமாக</translation>
+        </message>
+        <message>
+            <source>A gentler colour by day, changing over when night light turns on and off</source>
+            <translation>பகலில் மென்மையான நிறம், இரவு ஒளி இயங்கும்போதும் நிற்கும்போதும் மாறும்</translation>
+        </message>
+        <message>
+            <source>Strength during the day</source>
+            <translation>பகல் நேர வலிமை</translation>
+        </message>
+        <message>
+            <source>The sun does not set or rise there today</source>
+            <translation>இன்று அங்கு சூரியன் மறைவதில்லை அல்லது உதிப்பதில்லை</translation>
+        </message>
+        <message>
+            <source>Warmer from about %1, back to normal from about %2</source>
+            <translation>சுமார் %1 முதல் வெப்பமாக, சுமார் %2 முதல் மீண்டும் இயல்பாக</translation>
+        </message>
+        <message>
+            <source>Your location</source>
+            <translation>உங்கள் இருப்பிடம்</translation>
+        </message>
+        <message>
+            <source>Night light works out sunset from the place you set here. It stays on this computer.</source>
+            <translation>இங்கே அமைக்கும் இடத்திலிருந்து இரவு ஒளி சூரிய அஸ்தமனத்தைக் கணக்கிடும். இது இந்தக் கணினியிலேயே இருக்கும்.</translation>
+        </message>
+        <message>
+            <source>Use %1</source>
+            <translation>%1 ஐப் பயன்படுத்து</translation>
+        </message>
+        <message>
+            <source>Latitude</source>
+            <translation>அட்சரேகை</translation>
+        </message>
+        <message>
+            <source>Degrees north, with a minus sign for south</source>
+            <translation>வடக்கு நோக்கிய டிகிரி, தெற்குக்கு கழித்தல் குறி</translation>
+        </message>
+        <message>
+            <source>Longitude</source>
+            <translation>தீர்க்கரேகை</translation>
+        </message>
+        <message>
+            <source>Degrees east, with a minus sign for west</source>
+            <translation>கிழக்கு நோக்கிய டிகிரி, மேற்குக்கு கழித்தல் குறி</translation>
+        </message>
+        <message>
+            <source>Today</source>
+            <translation>இன்று</translation>
+        </message>
     </context>
     <context>
         <name>Notice</name>

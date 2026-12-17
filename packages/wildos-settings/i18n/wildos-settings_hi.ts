@@ -11790,6 +11790,58 @@
             <source>Turn off</source>
             <translation>बंद करें</translation>
         </message>
+        <message>
+            <source>Warmer during the day too</source>
+            <translation>दिन में भी गर्म</translation>
+        </message>
+        <message>
+            <source>A gentler colour by day, changing over when night light turns on and off</source>
+            <translation>दिन में हल्का रंग, जो नाइट लाइट चालू और बंद होने पर बदल जाता है</translation>
+        </message>
+        <message>
+            <source>Strength during the day</source>
+            <translation>दिन में तीव्रता</translation>
+        </message>
+        <message>
+            <source>The sun does not set or rise there today</source>
+            <translation>आज वहाँ सूरज नहीं डूबता या नहीं उगता</translation>
+        </message>
+        <message>
+            <source>Warmer from about %1, back to normal from about %2</source>
+            <translation>लगभग %1 से गर्म, लगभग %2 से फिर सामान्य</translation>
+        </message>
+        <message>
+            <source>Your location</source>
+            <translation>आपका स्थान</translation>
+        </message>
+        <message>
+            <source>Night light works out sunset from the place you set here. It stays on this computer.</source>
+            <translation>नाइट लाइट यहाँ सेट की गई जगह से सूर्यास्त का समय निकालती है। यह इसी कंप्यूटर पर रहता है।</translation>
+        </message>
+        <message>
+            <source>Use %1</source>
+            <translation>%1 इस्तेमाल करें</translation>
+        </message>
+        <message>
+            <source>Latitude</source>
+            <translation>अक्षांश</translation>
+        </message>
+        <message>
+            <source>Degrees north, with a minus sign for south</source>
+            <translation>उत्तर की ओर डिग्री, दक्षिण के लिए माइनस चिह्न</translation>
+        </message>
+        <message>
+            <source>Longitude</source>
+            <translation>देशांतर</translation>
+        </message>
+        <message>
+            <source>Degrees east, with a minus sign for west</source>
+            <translation>पूर्व की ओर डिग्री, पश्चिम के लिए माइनस चिह्न</translation>
+        </message>
+        <message>
+            <source>Today</source>
+            <translation>आज</translation>
+        </message>
     </context>
     <context>
         <name>Notice</name>

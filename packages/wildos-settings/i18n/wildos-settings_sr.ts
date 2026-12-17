@@ -11798,6 +11798,58 @@
             <source>Turn off</source>
             <translation>Искључи</translation>
         </message>
+        <message>
+            <source>Warmer during the day too</source>
+            <translation>Топлије и током дана</translation>
+        </message>
+        <message>
+            <source>A gentler colour by day, changing over when night light turns on and off</source>
+            <translation>Блажа боја дању, која се мења када се ноћно светло укључи и искључи</translation>
+        </message>
+        <message>
+            <source>Strength during the day</source>
+            <translation>Јачина током дана</translation>
+        </message>
+        <message>
+            <source>The sun does not set or rise there today</source>
+            <translation>Сунце тамо данас не залази или не излази</translation>
+        </message>
+        <message>
+            <source>Warmer from about %1, back to normal from about %2</source>
+            <translation>Топлије од отприлике %1, поново нормално од отприлике %2</translation>
+        </message>
+        <message>
+            <source>Your location</source>
+            <translation>Ваша локација</translation>
+        </message>
+        <message>
+            <source>Night light works out sunset from the place you set here. It stays on this computer.</source>
+            <translation>Ноћно светло рачуна залазак сунца према месту које овде поставите. Остаје на овом рачунару.</translation>
+        </message>
+        <message>
+            <source>Use %1</source>
+            <translation>Користи %1</translation>
+        </message>
+        <message>
+            <source>Latitude</source>
+            <translation>Географска ширина</translation>
+        </message>
+        <message>
+            <source>Degrees north, with a minus sign for south</source>
+            <translation>Степени северно, са знаком минус за југ</translation>
+        </message>
+        <message>
+            <source>Longitude</source>
+            <translation>Географска дужина</translation>
+        </message>
+        <message>
+            <source>Degrees east, with a minus sign for west</source>
+            <translation>Степени источно, са знаком минус за запад</translation>
+        </message>
+        <message>
+            <source>Today</source>
+            <translation>Данас</translation>
+        </message>
     </context>
     <context>
         <name>Notice</name>

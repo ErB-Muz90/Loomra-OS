@@ -11790,6 +11790,58 @@
             <source>Turn off</source>
             <translation>Απενεργοποίηση</translation>
         </message>
+        <message>
+            <source>Warmer during the day too</source>
+            <translation>Θερμότερα και κατά τη διάρκεια της ημέρας</translation>
+        </message>
+        <message>
+            <source>A gentler colour by day, changing over when night light turns on and off</source>
+            <translation>Πιο ήπιο χρώμα τη μέρα, που αλλάζει όταν ο νυχτερινός φωτισμός ενεργοποιείται και απενεργοποιείται</translation>
+        </message>
+        <message>
+            <source>Strength during the day</source>
+            <translation>Ένταση κατά τη διάρκεια της ημέρας</translation>
+        </message>
+        <message>
+            <source>The sun does not set or rise there today</source>
+            <translation>Ο ήλιος δεν δύει ή δεν ανατέλλει εκεί σήμερα</translation>
+        </message>
+        <message>
+            <source>Warmer from about %1, back to normal from about %2</source>
+            <translation>Θερμότερα από περίπου %1, ξανά κανονικά από περίπου %2</translation>
+        </message>
+        <message>
+            <source>Your location</source>
+            <translation>Η τοποθεσία σας</translation>
+        </message>
+        <message>
+            <source>Night light works out sunset from the place you set here. It stays on this computer.</source>
+            <translation>Ο νυχτερινός φωτισμός υπολογίζει τη δύση από το μέρος που ορίζετε εδώ. Μένει σε αυτόν τον υπολογιστή.</translation>
+        </message>
+        <message>
+            <source>Use %1</source>
+            <translation>Χρήση %1</translation>
+        </message>
+        <message>
+            <source>Latitude</source>
+            <translation>Γεωγραφικό πλάτος</translation>
+        </message>
+        <message>
+            <source>Degrees north, with a minus sign for south</source>
+            <translation>Μοίρες βόρεια, με το σύμβολο πλην για νότια</translation>
+        </message>
+        <message>
+            <source>Longitude</source>
+            <translation>Γεωγραφικό μήκος</translation>
+        </message>
+        <message>
+            <source>Degrees east, with a minus sign for west</source>
+            <translation>Μοίρες ανατολικά, με το σύμβολο πλην για δυτικά</translation>
+        </message>
+        <message>
+            <source>Today</source>
+            <translation>Σήμερα</translation>
+        </message>
     </context>
     <context>
         <name>Notice</name>

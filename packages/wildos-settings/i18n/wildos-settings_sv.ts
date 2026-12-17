@@ -11790,6 +11790,58 @@
             <source>Turn off</source>
             <translation>Inaktivera</translation>
         </message>
+        <message>
+            <source>Warmer during the day too</source>
+            <translation>Varmare under dagen också</translation>
+        </message>
+        <message>
+            <source>A gentler colour by day, changing over when night light turns on and off</source>
+            <translation>En mildare färg på dagen, som växlar när nattljuset slås på och av</translation>
+        </message>
+        <message>
+            <source>Strength during the day</source>
+            <translation>Styrka under dagen</translation>
+        </message>
+        <message>
+            <source>The sun does not set or rise there today</source>
+            <translation>Solen går inte ner eller upp där i dag</translation>
+        </message>
+        <message>
+            <source>Warmer from about %1, back to normal from about %2</source>
+            <translation>Varmare från ungefär %1, normalt igen från ungefär %2</translation>
+        </message>
+        <message>
+            <source>Your location</source>
+            <translation>Din plats</translation>
+        </message>
+        <message>
+            <source>Night light works out sunset from the place you set here. It stays on this computer.</source>
+            <translation>Nattljus räknar ut solnedgången från platsen du anger här. Den stannar på den här datorn.</translation>
+        </message>
+        <message>
+            <source>Use %1</source>
+            <translation>Använd %1</translation>
+        </message>
+        <message>
+            <source>Latitude</source>
+            <translation>Latitud</translation>
+        </message>
+        <message>
+            <source>Degrees north, with a minus sign for south</source>
+            <translation>Grader norr, med minustecken för söder</translation>
+        </message>
+        <message>
+            <source>Longitude</source>
+            <translation>Longitud</translation>
+        </message>
+        <message>
+            <source>Degrees east, with a minus sign for west</source>
+            <translation>Grader öster, med minustecken för väster</translation>
+        </message>
+        <message>
+            <source>Today</source>
+            <translation>I dag</translation>
+        </message>
     </context>
     <context>
         <name>Notice</name>

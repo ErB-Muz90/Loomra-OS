@@ -11798,6 +11798,58 @@
             <source>Turn off</source>
             <translation>Выключить</translation>
         </message>
+        <message>
+            <source>Warmer during the day too</source>
+            <translation>Теплее и днём</translation>
+        </message>
+        <message>
+            <source>A gentler colour by day, changing over when night light turns on and off</source>
+            <translation>Более мягкий оттенок днём, который меняется, когда ночной свет включается и выключается</translation>
+        </message>
+        <message>
+            <source>Strength during the day</source>
+            <translation>Интенсивность днём</translation>
+        </message>
+        <message>
+            <source>The sun does not set or rise there today</source>
+            <translation>Сегодня солнце там не заходит или не восходит</translation>
+        </message>
+        <message>
+            <source>Warmer from about %1, back to normal from about %2</source>
+            <translation>Теплее примерно с %1, снова обычно примерно с %2</translation>
+        </message>
+        <message>
+            <source>Your location</source>
+            <translation>Ваше местоположение</translation>
+        </message>
+        <message>
+            <source>Night light works out sunset from the place you set here. It stays on this computer.</source>
+            <translation>Ночной свет вычисляет закат по месту, которое вы укажете здесь. Оно остаётся на этом компьютере.</translation>
+        </message>
+        <message>
+            <source>Use %1</source>
+            <translation>Использовать %1</translation>
+        </message>
+        <message>
+            <source>Latitude</source>
+            <translation>Широта</translation>
+        </message>
+        <message>
+            <source>Degrees north, with a minus sign for south</source>
+            <translation>Градусы северной широты, со знаком минус для южной</translation>
+        </message>
+        <message>
+            <source>Longitude</source>
+            <translation>Долгота</translation>
+        </message>
+        <message>
+            <source>Degrees east, with a minus sign for west</source>
+            <translation>Градусы восточной долготы, со знаком минус для западной</translation>
+        </message>
+        <message>
+            <source>Today</source>
+            <translation>Сегодня</translation>
+        </message>
     </context>
     <context>
         <name>Notice</name>

@@ -11798,6 +11798,58 @@
             <source>Turn off</source>
             <translation>Wyłącz</translation>
         </message>
+        <message>
+            <source>Warmer during the day too</source>
+            <translation>Cieplej także w ciągu dnia</translation>
+        </message>
+        <message>
+            <source>A gentler colour by day, changing over when night light turns on and off</source>
+            <translation>Łagodniejszy kolor w dzień, zmieniany, gdy światło nocne się włącza i wyłącza</translation>
+        </message>
+        <message>
+            <source>Strength during the day</source>
+            <translation>Intensywność w ciągu dnia</translation>
+        </message>
+        <message>
+            <source>The sun does not set or rise there today</source>
+            <translation>Słońce nie zachodzi lub nie wschodzi tam dzisiaj</translation>
+        </message>
+        <message>
+            <source>Warmer from about %1, back to normal from about %2</source>
+            <translation>Cieplej od około %1, znowu normalnie od około %2</translation>
+        </message>
+        <message>
+            <source>Your location</source>
+            <translation>Twoja lokalizacja</translation>
+        </message>
+        <message>
+            <source>Night light works out sunset from the place you set here. It stays on this computer.</source>
+            <translation>Światło nocne oblicza zachód słońca na podstawie miejsca ustawionego tutaj. Pozostaje ono na tym komputerze.</translation>
+        </message>
+        <message>
+            <source>Use %1</source>
+            <translation>Użyj: %1</translation>
+        </message>
+        <message>
+            <source>Latitude</source>
+            <translation>Szerokość geograficzna</translation>
+        </message>
+        <message>
+            <source>Degrees north, with a minus sign for south</source>
+            <translation>Stopnie na północ, ze znakiem minus dla południa</translation>
+        </message>
+        <message>
+            <source>Longitude</source>
+            <translation>Długość geograficzna</translation>
+        </message>
+        <message>
+            <source>Degrees east, with a minus sign for west</source>
+            <translation>Stopnie na wschód, ze znakiem minus dla zachodu</translation>
+        </message>
+        <message>
+            <source>Today</source>
+            <translation>Dzisiaj</translation>
+        </message>
     </context>
     <context>
         <name>Notice</name>

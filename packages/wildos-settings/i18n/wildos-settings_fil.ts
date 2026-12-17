@@ -11790,6 +11790,58 @@
             <source>Turn off</source>
             <translation>I-off</translation>
         </message>
+        <message>
+            <source>Warmer during the day too</source>
+            <translation>Mas mainit din sa araw</translation>
+        </message>
+        <message>
+            <source>A gentler colour by day, changing over when night light turns on and off</source>
+            <translation>Mas banayad na kulay sa araw, na nagpapalit kapag bumukas at sumara ang night light</translation>
+        </message>
+        <message>
+            <source>Strength during the day</source>
+            <translation>Lakas sa araw</translation>
+        </message>
+        <message>
+            <source>The sun does not set or rise there today</source>
+            <translation>Hindi lumulubog o hindi sumisikat ang araw doon ngayon</translation>
+        </message>
+        <message>
+            <source>Warmer from about %1, back to normal from about %2</source>
+            <translation>Mas mainit mula mga %1, balik sa normal mula mga %2</translation>
+        </message>
+        <message>
+            <source>Your location</source>
+            <translation>Ang lokasyon mo</translation>
+        </message>
+        <message>
+            <source>Night light works out sunset from the place you set here. It stays on this computer.</source>
+            <translation>Kinukuwenta ng night light ang paglubog ng araw mula sa lugar na itatakda mo rito. Nananatili ito sa computer na ito.</translation>
+        </message>
+        <message>
+            <source>Use %1</source>
+            <translation>Gamitin ang %1</translation>
+        </message>
+        <message>
+            <source>Latitude</source>
+            <translation>Latitude</translation>
+        </message>
+        <message>
+            <source>Degrees north, with a minus sign for south</source>
+            <translation>Mga degree pahilaga, may minus sign para sa timog</translation>
+        </message>
+        <message>
+            <source>Longitude</source>
+            <translation>Longitude</translation>
+        </message>
+        <message>
+            <source>Degrees east, with a minus sign for west</source>
+            <translation>Mga degree pasilangan, may minus sign para sa kanluran</translation>
+        </message>
+        <message>
+            <source>Today</source>
+            <translation>Ngayon</translation>
+        </message>
     </context>
     <context>
         <name>Notice</name>

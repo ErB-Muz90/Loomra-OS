@@ -11790,6 +11790,58 @@
             <source>Turn off</source>
             <translation>Poista käytöstä</translation>
         </message>
+        <message>
+            <source>Warmer during the day too</source>
+            <translation>Lämpimämpi myös päivällä</translation>
+        </message>
+        <message>
+            <source>A gentler colour by day, changing over when night light turns on and off</source>
+            <translation>Miedompi väri päivällä, ja se vaihtuu, kun yövalo menee päälle ja pois</translation>
+        </message>
+        <message>
+            <source>Strength during the day</source>
+            <translation>Voimakkuus päivällä</translation>
+        </message>
+        <message>
+            <source>The sun does not set or rise there today</source>
+            <translation>Aurinko ei laske tai nouse siellä tänään</translation>
+        </message>
+        <message>
+            <source>Warmer from about %1, back to normal from about %2</source>
+            <translation>Lämpimämpi noin klo %1 alkaen, taas normaali noin klo %2 alkaen</translation>
+        </message>
+        <message>
+            <source>Your location</source>
+            <translation>Sijaintisi</translation>
+        </message>
+        <message>
+            <source>Night light works out sunset from the place you set here. It stays on this computer.</source>
+            <translation>Yövalo laskee auringonlaskun tähän asettamastasi paikasta. Se pysyy tällä tietokoneella.</translation>
+        </message>
+        <message>
+            <source>Use %1</source>
+            <translation>Käytä: %1</translation>
+        </message>
+        <message>
+            <source>Latitude</source>
+            <translation>Leveysaste</translation>
+        </message>
+        <message>
+            <source>Degrees north, with a minus sign for south</source>
+            <translation>Asteet pohjoiseen, etelään miinusmerkillä</translation>
+        </message>
+        <message>
+            <source>Longitude</source>
+            <translation>Pituusaste</translation>
+        </message>
+        <message>
+            <source>Degrees east, with a minus sign for west</source>
+            <translation>Asteet itään, länteen miinusmerkillä</translation>
+        </message>
+        <message>
+            <source>Today</source>
+            <translation>Tänään</translation>
+        </message>
     </context>
     <context>
         <name>Notice</name>

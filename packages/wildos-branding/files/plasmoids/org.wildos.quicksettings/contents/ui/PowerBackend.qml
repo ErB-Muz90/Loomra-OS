@@ -30,8 +30,13 @@ Item {
     readonly property bool nightLightAvailable: nightLight.available
     readonly property bool nightLightEnabled: nightLight.enabled
     readonly property bool nightLightInhibited: nightLight.inhibited
-    // Whether the schedule has the screen warm right now.
+    // KWin counts a schedule as running all day long, so this only says
+    // night light is on and not paused.
     readonly property bool nightLightRunning: nightLight.running
+    // Whether the screen is warmer right now: at night, all the time, or by
+    // day too when a day colour is set (KWin's DayTemperature below 6500K).
+    readonly property bool nightLightWarm: nightLight.running && !nightLight.inhibited
+        && !(nightLight.daylight && nightLight.targetTemperature >= 6500)
     readonly property bool nightLightInhibitedHere: nightLight.inhibitedFromApplet
     readonly property int nightLightMode: nightLight.mode
 

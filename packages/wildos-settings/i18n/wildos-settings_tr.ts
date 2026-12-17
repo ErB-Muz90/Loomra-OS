@@ -11782,6 +11782,58 @@
             <source>Turn off</source>
             <translation>Kapat</translation>
         </message>
+        <message>
+            <source>Warmer during the day too</source>
+            <translation>Gündüz de daha sıcak</translation>
+        </message>
+        <message>
+            <source>A gentler colour by day, changing over when night light turns on and off</source>
+            <translation>Gündüz daha hafif bir renk, gece ışığı açılıp kapandığında değişir</translation>
+        </message>
+        <message>
+            <source>Strength during the day</source>
+            <translation>Gündüz gücü</translation>
+        </message>
+        <message>
+            <source>The sun does not set or rise there today</source>
+            <translation>Güneş bugün orada batmıyor veya doğmuyor</translation>
+        </message>
+        <message>
+            <source>Warmer from about %1, back to normal from about %2</source>
+            <translation>Yaklaşık %1 itibarıyla daha sıcak, yaklaşık %2 itibarıyla yeniden normal</translation>
+        </message>
+        <message>
+            <source>Your location</source>
+            <translation>Konumunuz</translation>
+        </message>
+        <message>
+            <source>Night light works out sunset from the place you set here. It stays on this computer.</source>
+            <translation>Gece ışığı gün batımını burada belirlediğiniz yere göre hesaplar. Bu bilgi bu bilgisayarda kalır.</translation>
+        </message>
+        <message>
+            <source>Use %1</source>
+            <translation>%1 kullan</translation>
+        </message>
+        <message>
+            <source>Latitude</source>
+            <translation>Enlem</translation>
+        </message>
+        <message>
+            <source>Degrees north, with a minus sign for south</source>
+            <translation>Kuzey derecesi, güney için eksi işaretiyle</translation>
+        </message>
+        <message>
+            <source>Longitude</source>
+            <translation>Boylam</translation>
+        </message>
+        <message>
+            <source>Degrees east, with a minus sign for west</source>
+            <translation>Doğu derecesi, batı için eksi işaretiyle</translation>
+        </message>
+        <message>
+            <source>Today</source>
+            <translation>Bugün</translation>
+        </message>
     </context>
     <context>
         <name>Notice</name>

@@ -11782,6 +11782,58 @@
             <source>Turn off</source>
             <translation>끄기</translation>
         </message>
+        <message>
+            <source>Warmer during the day too</source>
+            <translation>낮에도 따뜻하게</translation>
+        </message>
+        <message>
+            <source>A gentler colour by day, changing over when night light turns on and off</source>
+            <translation>낮에는 더 은은한 색을 사용하고, 야간 모드가 켜지고 꺼질 때 바뀝니다</translation>
+        </message>
+        <message>
+            <source>Strength during the day</source>
+            <translation>낮 동안의 강도</translation>
+        </message>
+        <message>
+            <source>The sun does not set or rise there today</source>
+            <translation>오늘 그곳에서는 해가 지지 않거나 뜨지 않습니다</translation>
+        </message>
+        <message>
+            <source>Warmer from about %1, back to normal from about %2</source>
+            <translation>약 %1부터 따뜻하게, 약 %2부터 원래대로</translation>
+        </message>
+        <message>
+            <source>Your location</source>
+            <translation>내 위치</translation>
+        </message>
+        <message>
+            <source>Night light works out sunset from the place you set here. It stays on this computer.</source>
+            <translation>야간 모드는 여기에서 설정한 장소로 일몰 시간을 계산합니다. 이 정보는 이 컴퓨터에만 있습니다.</translation>
+        </message>
+        <message>
+            <source>Use %1</source>
+            <translation>%1 사용</translation>
+        </message>
+        <message>
+            <source>Latitude</source>
+            <translation>위도</translation>
+        </message>
+        <message>
+            <source>Degrees north, with a minus sign for south</source>
+            <translation>북쪽 방향 도, 남쪽은 마이너스 기호</translation>
+        </message>
+        <message>
+            <source>Longitude</source>
+            <translation>경도</translation>
+        </message>
+        <message>
+            <source>Degrees east, with a minus sign for west</source>
+            <translation>동쪽 방향 도, 서쪽은 마이너스 기호</translation>
+        </message>
+        <message>
+            <source>Today</source>
+            <translation>오늘</translation>
+        </message>
     </context>
     <context>
         <name>Notice</name>

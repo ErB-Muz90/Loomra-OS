@@ -11782,6 +11782,58 @@
             <source>Turn off</source>
             <translation>Kikapcsolás</translation>
         </message>
+        <message>
+            <source>Warmer during the day too</source>
+            <translation>Napközben is melegebb</translation>
+        </message>
+        <message>
+            <source>A gentler colour by day, changing over when night light turns on and off</source>
+            <translation>Napközben enyhébb szín, amely az éjszakai fény be- és kikapcsolásakor vált</translation>
+        </message>
+        <message>
+            <source>Strength during the day</source>
+            <translation>Erősség napközben</translation>
+        </message>
+        <message>
+            <source>The sun does not set or rise there today</source>
+            <translation>A nap ma nem nyugszik le vagy nem kel fel ott</translation>
+        </message>
+        <message>
+            <source>Warmer from about %1, back to normal from about %2</source>
+            <translation>Melegebb nagyjából %1-tól, újra normál nagyjából %2-tól</translation>
+        </message>
+        <message>
+            <source>Your location</source>
+            <translation>Az Ön helye</translation>
+        </message>
+        <message>
+            <source>Night light works out sunset from the place you set here. It stays on this computer.</source>
+            <translation>Az éjszakai fény az itt megadott helyből számolja ki a napnyugtát. Ez a számítógépen marad.</translation>
+        </message>
+        <message>
+            <source>Use %1</source>
+            <translation>%1 használata</translation>
+        </message>
+        <message>
+            <source>Latitude</source>
+            <translation>Szélesség</translation>
+        </message>
+        <message>
+            <source>Degrees north, with a minus sign for south</source>
+            <translation>Fok északra, délre mínuszjellel</translation>
+        </message>
+        <message>
+            <source>Longitude</source>
+            <translation>Hosszúság</translation>
+        </message>
+        <message>
+            <source>Degrees east, with a minus sign for west</source>
+            <translation>Fok keletre, nyugatra mínuszjellel</translation>
+        </message>
+        <message>
+            <source>Today</source>
+            <translation>Ma</translation>
+        </message>
     </context>
     <context>
         <name>Notice</name>

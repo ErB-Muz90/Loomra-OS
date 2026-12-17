@@ -11798,6 +11798,58 @@
             <source>Turn off</source>
             <translation>Dezactivare</translation>
         </message>
+        <message>
+            <source>Warmer during the day too</source>
+            <translation>Mai cald și în timpul zilei</translation>
+        </message>
+        <message>
+            <source>A gentler colour by day, changing over when night light turns on and off</source>
+            <translation>O culoare mai blândă ziua, care se schimbă când lumina de noapte pornește și se oprește</translation>
+        </message>
+        <message>
+            <source>Strength during the day</source>
+            <translation>Intensitate în timpul zilei</translation>
+        </message>
+        <message>
+            <source>The sun does not set or rise there today</source>
+            <translation>Soarele nu apune sau nu răsare acolo astăzi</translation>
+        </message>
+        <message>
+            <source>Warmer from about %1, back to normal from about %2</source>
+            <translation>Mai cald de pe la %1, din nou normal de pe la %2</translation>
+        </message>
+        <message>
+            <source>Your location</source>
+            <translation>Locația dvs.</translation>
+        </message>
+        <message>
+            <source>Night light works out sunset from the place you set here. It stays on this computer.</source>
+            <translation>Lumina de noapte calculează apusul din locul pe care îl setați aici. Rămâne pe acest computer.</translation>
+        </message>
+        <message>
+            <source>Use %1</source>
+            <translation>Folosiți %1</translation>
+        </message>
+        <message>
+            <source>Latitude</source>
+            <translation>Latitudine</translation>
+        </message>
+        <message>
+            <source>Degrees north, with a minus sign for south</source>
+            <translation>Grade nord, cu semnul minus pentru sud</translation>
+        </message>
+        <message>
+            <source>Longitude</source>
+            <translation>Longitudine</translation>
+        </message>
+        <message>
+            <source>Degrees east, with a minus sign for west</source>
+            <translation>Grade est, cu semnul minus pentru vest</translation>
+        </message>
+        <message>
+            <source>Today</source>
+            <translation>Astăzi</translation>
+        </message>
     </context>
     <context>
         <name>Notice</name>

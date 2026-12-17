@@ -11790,6 +11790,58 @@
             <source>Turn off</source>
             <translation>Slå av</translation>
         </message>
+        <message>
+            <source>Warmer during the day too</source>
+            <translation>Varmere om dagen også</translation>
+        </message>
+        <message>
+            <source>A gentler colour by day, changing over when night light turns on and off</source>
+            <translation>En mildere farge om dagen, som bytter når nattlys slås på og av</translation>
+        </message>
+        <message>
+            <source>Strength during the day</source>
+            <translation>Styrke om dagen</translation>
+        </message>
+        <message>
+            <source>The sun does not set or rise there today</source>
+            <translation>Solen går ikke ned eller opp der i dag</translation>
+        </message>
+        <message>
+            <source>Warmer from about %1, back to normal from about %2</source>
+            <translation>Varmere fra rundt %1, tilbake til normalt fra rundt %2</translation>
+        </message>
+        <message>
+            <source>Your location</source>
+            <translation>Din posisjon</translation>
+        </message>
+        <message>
+            <source>Night light works out sunset from the place you set here. It stays on this computer.</source>
+            <translation>Nattlys regner ut solnedgang fra stedet du angir her. Det blir på denne datamaskinen.</translation>
+        </message>
+        <message>
+            <source>Use %1</source>
+            <translation>Bruk %1</translation>
+        </message>
+        <message>
+            <source>Latitude</source>
+            <translation>Breddegrad</translation>
+        </message>
+        <message>
+            <source>Degrees north, with a minus sign for south</source>
+            <translation>Grader nord, med minus for sør</translation>
+        </message>
+        <message>
+            <source>Longitude</source>
+            <translation>Lengdegrad</translation>
+        </message>
+        <message>
+            <source>Degrees east, with a minus sign for west</source>
+            <translation>Grader øst, med minus for vest</translation>
+        </message>
+        <message>
+            <source>Today</source>
+            <translation>I dag</translation>
+        </message>
     </context>
     <context>
         <name>Notice</name>

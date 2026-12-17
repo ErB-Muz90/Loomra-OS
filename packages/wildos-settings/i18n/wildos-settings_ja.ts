@@ -11782,6 +11782,58 @@
             <source>Turn off</source>
             <translation>オフにする</translation>
         </message>
+        <message>
+            <source>Warmer during the day too</source>
+            <translation>日中も暖かい色にする</translation>
+        </message>
+        <message>
+            <source>A gentler colour by day, changing over when night light turns on and off</source>
+            <translation>日中は控えめな色にし、夜間モードがオンとオフになる時刻に切り替えます</translation>
+        </message>
+        <message>
+            <source>Strength during the day</source>
+            <translation>日中の強さ</translation>
+        </message>
+        <message>
+            <source>The sun does not set or rise there today</source>
+            <translation>今日はその場所で日が沈まないか昇りません</translation>
+        </message>
+        <message>
+            <source>Warmer from about %1, back to normal from about %2</source>
+            <translation>%1 ごろから暖かい色、%2 ごろから元の色</translation>
+        </message>
+        <message>
+            <source>Your location</source>
+            <translation>現在地</translation>
+        </message>
+        <message>
+            <source>Night light works out sunset from the place you set here. It stays on this computer.</source>
+            <translation>ここで設定した場所から夜間モードが日の入りを計算します。この情報はこのコンピューターから出ません。</translation>
+        </message>
+        <message>
+            <source>Use %1</source>
+            <translation>%1 を使用</translation>
+        </message>
+        <message>
+            <source>Latitude</source>
+            <translation>緯度</translation>
+        </message>
+        <message>
+            <source>Degrees north, with a minus sign for south</source>
+            <translation>北緯の度数 (南はマイナス)</translation>
+        </message>
+        <message>
+            <source>Longitude</source>
+            <translation>経度</translation>
+        </message>
+        <message>
+            <source>Degrees east, with a minus sign for west</source>
+            <translation>東経の度数 (西はマイナス)</translation>
+        </message>
+        <message>
+            <source>Today</source>
+            <translation>今日</translation>
+        </message>
     </context>
     <context>
         <name>Notice</name>

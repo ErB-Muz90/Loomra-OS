@@ -11790,6 +11790,58 @@
             <source>Turn off</source>
             <translation>Lülita välja</translation>
         </message>
+        <message>
+            <source>Warmer during the day too</source>
+            <translation>Soojem ka päeval</translation>
+        </message>
+        <message>
+            <source>A gentler colour by day, changing over when night light turns on and off</source>
+            <translation>Pehmem värv päeval, mis vahetub, kui öövalgus sisse ja välja lülitub</translation>
+        </message>
+        <message>
+            <source>Strength during the day</source>
+            <translation>Tugevus päeval</translation>
+        </message>
+        <message>
+            <source>The sun does not set or rise there today</source>
+            <translation>Päike ei looju või ei tõuse seal täna</translation>
+        </message>
+        <message>
+            <source>Warmer from about %1, back to normal from about %2</source>
+            <translation>Soojem umbes %1 alates, tavaline taas umbes %2 alates</translation>
+        </message>
+        <message>
+            <source>Your location</source>
+            <translation>Sinu asukoht</translation>
+        </message>
+        <message>
+            <source>Night light works out sunset from the place you set here. It stays on this computer.</source>
+            <translation>Öövalgus arvutab päikeseloojangu siin määratud koha järgi. See jääb sellesse arvutisse.</translation>
+        </message>
+        <message>
+            <source>Use %1</source>
+            <translation>Kasuta: %1</translation>
+        </message>
+        <message>
+            <source>Latitude</source>
+            <translation>Laiuskraad</translation>
+        </message>
+        <message>
+            <source>Degrees north, with a minus sign for south</source>
+            <translation>Kraadid põhja suunas, lõuna jaoks miinusmärgiga</translation>
+        </message>
+        <message>
+            <source>Longitude</source>
+            <translation>Pikkuskraad</translation>
+        </message>
+        <message>
+            <source>Degrees east, with a minus sign for west</source>
+            <translation>Kraadid ida suunas, lääne jaoks miinusmärgiga</translation>
+        </message>
+        <message>
+            <source>Today</source>
+            <translation>Täna</translation>
+        </message>
     </context>
     <context>
         <name>Notice</name>

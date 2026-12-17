@@ -11790,6 +11790,58 @@
             <source>Turn off</source>
             <translation>Désactiver</translation>
         </message>
+        <message>
+            <source>Warmer during the day too</source>
+            <translation>Plus chaud également en journée</translation>
+        </message>
+        <message>
+            <source>A gentler colour by day, changing over when night light turns on and off</source>
+            <translation>Une couleur plus douce le jour, qui change quand l'éclairage nocturne s'active et se désactive</translation>
+        </message>
+        <message>
+            <source>Strength during the day</source>
+            <translation>Intensité en journée</translation>
+        </message>
+        <message>
+            <source>The sun does not set or rise there today</source>
+            <translation>Le soleil ne se couche pas ou ne se lève pas là-bas aujourd'hui</translation>
+        </message>
+        <message>
+            <source>Warmer from about %1, back to normal from about %2</source>
+            <translation>Plus chaud à partir de %1 environ, normal à nouveau à partir de %2 environ</translation>
+        </message>
+        <message>
+            <source>Your location</source>
+            <translation>Votre position</translation>
+        </message>
+        <message>
+            <source>Night light works out sunset from the place you set here. It stays on this computer.</source>
+            <translation>L'éclairage nocturne calcule le coucher du soleil à partir du lieu que vous indiquez ici. Il reste sur cet ordinateur.</translation>
+        </message>
+        <message>
+            <source>Use %1</source>
+            <translation>Utiliser %1</translation>
+        </message>
+        <message>
+            <source>Latitude</source>
+            <translation>Latitude</translation>
+        </message>
+        <message>
+            <source>Degrees north, with a minus sign for south</source>
+            <translation>Degrés nord, avec un signe moins pour le sud</translation>
+        </message>
+        <message>
+            <source>Longitude</source>
+            <translation>Longitude</translation>
+        </message>
+        <message>
+            <source>Degrees east, with a minus sign for west</source>
+            <translation>Degrés est, avec un signe moins pour l'ouest</translation>
+        </message>
+        <message>
+            <source>Today</source>
+            <translation>Aujourd'hui</translation>
+        </message>
     </context>
     <context>
         <name>Notice</name>

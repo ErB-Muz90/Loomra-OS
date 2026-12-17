@@ -11806,6 +11806,58 @@
             <source>Turn off</source>
             <translation>Izklopi</translation>
         </message>
+        <message>
+            <source>Warmer during the day too</source>
+            <translation>Toplejše tudi podnevi</translation>
+        </message>
+        <message>
+            <source>A gentler colour by day, changing over when night light turns on and off</source>
+            <translation>Blažja barva podnevi, ki se zamenja, ko se nočna svetloba vklopi in izklopi</translation>
+        </message>
+        <message>
+            <source>Strength during the day</source>
+            <translation>Moč podnevi</translation>
+        </message>
+        <message>
+            <source>The sun does not set or rise there today</source>
+            <translation>Sonce tam danes ne zaide ali ne vzide</translation>
+        </message>
+        <message>
+            <source>Warmer from about %1, back to normal from about %2</source>
+            <translation>Toplejše od približno %1, spet običajno od približno %2</translation>
+        </message>
+        <message>
+            <source>Your location</source>
+            <translation>Vaša lokacija</translation>
+        </message>
+        <message>
+            <source>Night light works out sunset from the place you set here. It stays on this computer.</source>
+            <translation>Nočna svetloba izračuna sončni zahod iz kraja, ki ga nastavite tukaj. Ostane v tem računalniku.</translation>
+        </message>
+        <message>
+            <source>Use %1</source>
+            <translation>Uporabi %1</translation>
+        </message>
+        <message>
+            <source>Latitude</source>
+            <translation>Zemljepisna širina</translation>
+        </message>
+        <message>
+            <source>Degrees north, with a minus sign for south</source>
+            <translation>Stopinje proti severu, z minusom za jug</translation>
+        </message>
+        <message>
+            <source>Longitude</source>
+            <translation>Zemljepisna dolžina</translation>
+        </message>
+        <message>
+            <source>Degrees east, with a minus sign for west</source>
+            <translation>Stopinje proti vzhodu, z minusom za zahod</translation>
+        </message>
+        <message>
+            <source>Today</source>
+            <translation>Danes</translation>
+        </message>
     </context>
     <context>
         <name>Notice</name>

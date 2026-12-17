@@ -11790,6 +11790,58 @@
             <source>Turn off</source>
             <translation>Desactiva</translation>
         </message>
+        <message>
+            <source>Warmer during the day too</source>
+            <translation>Més càlid també durant el dia</translation>
+        </message>
+        <message>
+            <source>A gentler colour by day, changing over when night light turns on and off</source>
+            <translation>Un color més suau de dia, que canvia quan la llum nocturna s'encén i s'apaga</translation>
+        </message>
+        <message>
+            <source>Strength during the day</source>
+            <translation>Intensitat durant el dia</translation>
+        </message>
+        <message>
+            <source>The sun does not set or rise there today</source>
+            <translation>Avui el sol no es pon o no surt allà</translation>
+        </message>
+        <message>
+            <source>Warmer from about %1, back to normal from about %2</source>
+            <translation>Més càlid des de les %1 aproximadament, i normal de nou des de les %2</translation>
+        </message>
+        <message>
+            <source>Your location</source>
+            <translation>La teva ubicació</translation>
+        </message>
+        <message>
+            <source>Night light works out sunset from the place you set here. It stays on this computer.</source>
+            <translation>La llum nocturna calcula la posta de sol a partir del lloc que defineixis aquí. Es queda en aquest ordinador.</translation>
+        </message>
+        <message>
+            <source>Use %1</source>
+            <translation>Utilitza %1</translation>
+        </message>
+        <message>
+            <source>Latitude</source>
+            <translation>Latitud</translation>
+        </message>
+        <message>
+            <source>Degrees north, with a minus sign for south</source>
+            <translation>Graus al nord, amb un signe menys per al sud</translation>
+        </message>
+        <message>
+            <source>Longitude</source>
+            <translation>Longitud</translation>
+        </message>
+        <message>
+            <source>Degrees east, with a minus sign for west</source>
+            <translation>Graus a l'est, amb un signe menys per a l'oest</translation>
+        </message>
+        <message>
+            <source>Today</source>
+            <translation>Avui</translation>
+        </message>
     </context>
     <context>
         <name>Notice</name>

@@ -11782,6 +11782,58 @@
             <source>Turn off</source>
             <translation>關閉</translation>
         </message>
+        <message>
+            <source>Warmer during the day too</source>
+            <translation>白天也偏暖</translation>
+        </message>
+        <message>
+            <source>A gentler colour by day, changing over when night light turns on and off</source>
+            <translation>白天使用較柔和的色彩，在夜間光線開啟和關閉時切換</translation>
+        </message>
+        <message>
+            <source>Strength during the day</source>
+            <translation>白天的強度</translation>
+        </message>
+        <message>
+            <source>The sun does not set or rise there today</source>
+            <translation>今天那裡的太陽不會落下或不會升起</translation>
+        </message>
+        <message>
+            <source>Warmer from about %1, back to normal from about %2</source>
+            <translation>約 %1 起變暖，約 %2 起恢復正常</translation>
+        </message>
+        <message>
+            <source>Your location</source>
+            <translation>您的位置</translation>
+        </message>
+        <message>
+            <source>Night light works out sunset from the place you set here. It stays on this computer.</source>
+            <translation>夜間光線會依您在這裡設定的地點計算日落時間。這個地點只會保存在這台電腦上。</translation>
+        </message>
+        <message>
+            <source>Use %1</source>
+            <translation>使用 %1</translation>
+        </message>
+        <message>
+            <source>Latitude</source>
+            <translation>緯度</translation>
+        </message>
+        <message>
+            <source>Degrees north, with a minus sign for south</source>
+            <translation>北緯度數，南緯加負號</translation>
+        </message>
+        <message>
+            <source>Longitude</source>
+            <translation>經度</translation>
+        </message>
+        <message>
+            <source>Degrees east, with a minus sign for west</source>
+            <translation>東經度數，西經加負號</translation>
+        </message>
+        <message>
+            <source>Today</source>
+            <translation>今天</translation>
+        </message>
     </context>
     <context>
         <name>Notice</name>

@@ -1,3 +1,16 @@
+wildos-settings (0.1.237) trixie; urgency=medium
+
+  * Night light can keep a gentler warm colour during the day too
+    ("Warmer during the day too", with its own strength), changing over
+    at the times night light turns on and off. Sets KWin's day colour,
+    which stays at daylight (no shift) until it is turned on.
+  * "Sunset to sunrise" is always on the Night light schedule list. With
+    location services off it uses a place set by hand (latitude and
+    longitude, starting from the time zone's city, kept on the computer),
+    and the page shows today's times for it.
+
+ -- Wild OS Developers <dev@wildos.io>  Thu, 17 Dec 2026 15:28:48 +0000
+
 wildos-settings (0.1.236) trixie; urgency=medium
 
   * Installed apps: an app there both as the Wild OS version and from

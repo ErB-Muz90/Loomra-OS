@@ -11790,6 +11790,58 @@
             <source>Turn off</source>
             <translation>Uitschakelen</translation>
         </message>
+        <message>
+            <source>Warmer during the day too</source>
+            <translation>Ook overdag warmer</translation>
+        </message>
+        <message>
+            <source>A gentler colour by day, changing over when night light turns on and off</source>
+            <translation>Een zachtere kleur overdag, die wisselt wanneer het nachtlampje aan- en uitgaat</translation>
+        </message>
+        <message>
+            <source>Strength during the day</source>
+            <translation>Sterkte overdag</translation>
+        </message>
+        <message>
+            <source>The sun does not set or rise there today</source>
+            <translation>De zon gaat daar vandaag niet onder of niet op</translation>
+        </message>
+        <message>
+            <source>Warmer from about %1, back to normal from about %2</source>
+            <translation>Warmer vanaf ongeveer %1, weer normaal vanaf ongeveer %2</translation>
+        </message>
+        <message>
+            <source>Your location</source>
+            <translation>Je locatie</translation>
+        </message>
+        <message>
+            <source>Night light works out sunset from the place you set here. It stays on this computer.</source>
+            <translation>Het nachtlampje berekent zonsondergang vanaf de plek die je hier instelt. Die blijft op deze computer.</translation>
+        </message>
+        <message>
+            <source>Use %1</source>
+            <translation>%1 gebruiken</translation>
+        </message>
+        <message>
+            <source>Latitude</source>
+            <translation>Breedtegraad</translation>
+        </message>
+        <message>
+            <source>Degrees north, with a minus sign for south</source>
+            <translation>Graden noord, met een minteken voor zuid</translation>
+        </message>
+        <message>
+            <source>Longitude</source>
+            <translation>Lengtegraad</translation>
+        </message>
+        <message>
+            <source>Degrees east, with a minus sign for west</source>
+            <translation>Graden oost, met een minteken voor west</translation>
+        </message>
+        <message>
+            <source>Today</source>
+            <translation>Vandaag</translation>
+        </message>
     </context>
     <context>
         <name>Notice</name>

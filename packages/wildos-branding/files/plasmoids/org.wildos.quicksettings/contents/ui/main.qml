@@ -233,9 +233,10 @@ PlasmoidItem {
     readonly property string reconfigureKWin: "dbus-send --session --type=method_call --dest=org.kde.KWin /KWin org.kde.KWin.reconfigure"
 
     // On means warmer colours on the screen right now, which is what the tile
-    // shows: a schedule that is waiting for the evening counts as off.
+    // shows: a schedule that is waiting for the evening counts as off, unless
+    // it keeps a warmer colour during the day too.
     readonly property bool nightLightOn: power !== null && power.nightLightAvailable
-        && power.nightLightEnabled && !power.nightLightInhibited && power.nightLightRunning
+        && power.nightLightEnabled && power.nightLightWarm
 
     // KWin's night light modes as it reports them (0 and 1 follow sunset
     // where you are, 2 a set time, 3 always on) and as kwinrc spells them.
@@ -256,8 +257,8 @@ PlasmoidItem {
         }
         if (on) {
             if (power.nightLightInhibitedHere) {
-                // Unpausing is enough in the evening; by day the schedule
-                // keeps it off, which the check after it settles catches.
+                // Unpausing is enough in the evening, or all day with a day
+                // colour; otherwise the check after it settles catches it.
                 power.toggleNightLightInhibition();
                 nightLightStart.restart();
             } else if (!power.nightLightEnabled) {
@@ -265,6 +266,9 @@ PlasmoidItem {
                     + "|| kwriteconfig6 --notify --file kwinrc --group NightColor --key Mode Constant; "
                     + "kwriteconfig6 --notify --file kwinrc --group NightColor --key Active --type bool true; "
                     + reconfigureKWin);
+                // A schedule switched on during the day stays cool until the
+                // evening, so the same check keeps it on now.
+                nightLightStart.restart();
             } else {
                 keepNightLightOn();
             }
@@ -272,8 +276,9 @@ PlasmoidItem {
         }
         const schedule = Plasmoid.configuration.nightLightScheduleMode;
         if (power.nightLightMode === nightLightAlwaysOn && schedule >= 0) {
-            // Back on the schedule; if the schedule says evening it would
-            // stay on, so it is paused until the next change instead.
+            // Back on the schedule; if the schedule says evening, or keeps a
+            // day colour, it would stay on, so it is paused until the next
+            // change instead. Paused, neither colour shows.
             Plasmoid.configuration.nightLightScheduleMode = -1;
             setNightLightMode(schedule);
             nightLightSettle.restart();
@@ -285,7 +290,7 @@ PlasmoidItem {
     }
 
     function keepNightLightOn(): void {
-        if (power && !power.nightLightRunning && power.nightLightMode !== nightLightAlwaysOn) {
+        if (power && !power.nightLightWarm && power.nightLightMode !== nightLightAlwaysOn) {
             Plasmoid.configuration.nightLightScheduleMode = power.nightLightMode;
             setNightLightMode(nightLightAlwaysOn);
         }
@@ -301,7 +306,7 @@ PlasmoidItem {
         id: nightLightSettle
         interval: 1500
         onTriggered: {
-            if (quick.power && quick.power.nightLightRunning && !quick.power.nightLightInhibited) {
+            if (quick.power && quick.power.nightLightWarm) {
                 quick.power.toggleNightLightInhibition();
             }
         }

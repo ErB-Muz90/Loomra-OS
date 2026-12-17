@@ -11790,6 +11790,58 @@
             <source>Turn off</source>
             <translation>বন্ধ করুন</translation>
         </message>
+        <message>
+            <source>Warmer during the day too</source>
+            <translation>দিনের বেলাতেও উষ্ণতর</translation>
+        </message>
+        <message>
+            <source>A gentler colour by day, changing over when night light turns on and off</source>
+            <translation>দিনে হালকা রং, নাইট লাইট চালু ও বন্ধ হওয়ার সময় বদলে যায়</translation>
+        </message>
+        <message>
+            <source>Strength during the day</source>
+            <translation>দিনের বেলার তীব্রতা</translation>
+        </message>
+        <message>
+            <source>The sun does not set or rise there today</source>
+            <translation>আজ সেখানে সূর্য অস্ত যায় না বা ওঠে না</translation>
+        </message>
+        <message>
+            <source>Warmer from about %1, back to normal from about %2</source>
+            <translation>প্রায় %1 থেকে উষ্ণতর, প্রায় %2 থেকে আবার স্বাভাবিক</translation>
+        </message>
+        <message>
+            <source>Your location</source>
+            <translation>আপনার অবস্থান</translation>
+        </message>
+        <message>
+            <source>Night light works out sunset from the place you set here. It stays on this computer.</source>
+            <translation>এখানে সেট করা জায়গা থেকে নাইট লাইট সূর্যাস্তের সময় হিসাব করে। এটি এই কম্পিউটারেই থাকে।</translation>
+        </message>
+        <message>
+            <source>Use %1</source>
+            <translation>%1 ব্যবহার করুন</translation>
+        </message>
+        <message>
+            <source>Latitude</source>
+            <translation>অক্ষাংশ</translation>
+        </message>
+        <message>
+            <source>Degrees north, with a minus sign for south</source>
+            <translation>উত্তরে ডিগ্রি, দক্ষিণের জন্য বিয়োগ চিহ্ন দিন</translation>
+        </message>
+        <message>
+            <source>Longitude</source>
+            <translation>দ্রাঘিমাংশ</translation>
+        </message>
+        <message>
+            <source>Degrees east, with a minus sign for west</source>
+            <translation>পূর্বে ডিগ্রি, পশ্চিমের জন্য বিয়োগ চিহ্ন দিন</translation>
+        </message>
+        <message>
+            <source>Today</source>
+            <translation>আজ</translation>
+        </message>
     </context>
     <context>
         <name>Notice</name>

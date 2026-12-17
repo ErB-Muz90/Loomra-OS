@@ -11798,6 +11798,58 @@
             <source>Turn off</source>
             <translation>Vypnout</translation>
         </message>
+        <message>
+            <source>Warmer during the day too</source>
+            <translation>Teplejší i přes den</translation>
+        </message>
+        <message>
+            <source>A gentler colour by day, changing over when night light turns on and off</source>
+            <translation>Jemnější barva přes den, která se mění, když se noční osvětlení zapíná a vypíná</translation>
+        </message>
+        <message>
+            <source>Strength during the day</source>
+            <translation>Síla přes den</translation>
+        </message>
+        <message>
+            <source>The sun does not set or rise there today</source>
+            <translation>Slunce tam dnes nezapadá nebo nevychází</translation>
+        </message>
+        <message>
+            <source>Warmer from about %1, back to normal from about %2</source>
+            <translation>Teplejší asi od %1, zpět na normál asi od %2</translation>
+        </message>
+        <message>
+            <source>Your location</source>
+            <translation>Vaše poloha</translation>
+        </message>
+        <message>
+            <source>Night light works out sunset from the place you set here. It stays on this computer.</source>
+            <translation>Noční osvětlení počítá západ slunce z místa, které tady nastavíte. Zůstává v tomto počítači.</translation>
+        </message>
+        <message>
+            <source>Use %1</source>
+            <translation>Použít %1</translation>
+        </message>
+        <message>
+            <source>Latitude</source>
+            <translation>Zeměpisná šířka</translation>
+        </message>
+        <message>
+            <source>Degrees north, with a minus sign for south</source>
+            <translation>Stupně na sever, se znaménkem minus pro jih</translation>
+        </message>
+        <message>
+            <source>Longitude</source>
+            <translation>Zeměpisná délka</translation>
+        </message>
+        <message>
+            <source>Degrees east, with a minus sign for west</source>
+            <translation>Stupně na východ, se znaménkem minus pro západ</translation>
+        </message>
+        <message>
+            <source>Today</source>
+            <translation>Dnes</translation>
+        </message>
     </context>
     <context>
         <name>Notice</name>

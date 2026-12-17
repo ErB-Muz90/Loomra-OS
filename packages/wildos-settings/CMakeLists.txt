@@ -66,6 +66,8 @@ qt_add_qml_module(wildos-settings
         src/inputdevices.cpp src/inputdevices.h
         src/defaultapps.cpp src/defaultapps.h
         src/clock.cpp src/clock.h
+        src/nightschedule.cpp src/nightschedule.h
+        src/suntimes.cpp src/suntimes.h
         src/securetime.cpp src/securetime.h
         src/startupapps.cpp src/startupapps.h
         src/keyboard.cpp src/keyboard.h
@@ -161,6 +163,11 @@ if(WILDOS_SETTINGS_TESTS)
     target_include_directories(osbuild-test PRIVATE ${CMAKE_CURRENT_SOURCE_DIR}/src)
     target_link_libraries(osbuild-test PRIVATE Qt6::Core Qt6::Test)
     add_test(NAME osbuild COMMAND osbuild-test)
+
+    qt_add_executable(suntimes-test tests/suntimes_test.cpp src/suntimes.cpp)
+    target_include_directories(suntimes-test PRIVATE ${CMAKE_CURRENT_SOURCE_DIR}/src)
+    target_link_libraries(suntimes-test PRIVATE Qt6::Core Qt6::Test)
+    add_test(NAME suntimes COMMAND suntimes-test)
 endif()
 
 install(TARGETS wildos-settings RUNTIME DESTINATION ${CMAKE_INSTALL_BINDIR})
