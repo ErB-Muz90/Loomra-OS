@@ -3,6 +3,7 @@
 #include <QIcon>
 #include <QQuickPaintedItem>
 #include <QQmlEngine>
+#include <QTimer>
 #include <QVariant>
 
 // An icon from the icon theme (app icons, mime types) by name or path. The
@@ -15,6 +16,10 @@
 // drawn with generous padding and icons drawn edge to edge come out the
 // same size; `contentScale` then leaves the share of the box the design's
 // own icons leave (40 of 48 for the app icon grid).
+//
+// An icon that draws as nothing at all is taken as a failed load (the file
+// was being replaced by an update when it was read) and loaded again, so it
+// never stays blank.
 class ThemeIcon : public QQuickPaintedItem
 {
     Q_OBJECT
@@ -44,6 +49,9 @@ public:
 
     void paint(QPainter *painter) override;
 
+protected:
+    void itemChange(ItemChange change, const ItemChangeData &data) override;
+
 Q_SIGNALS:
     void nameChanged();
     void trimChanged();
@@ -51,7 +59,9 @@ Q_SIGNALS:
 private:
     void resolve();
     QIcon iconFor(const QString &source) const;
-    QRectF visibleBounds();
+    QRectF visibleBounds(bool *blank);
+    void afterPaint(bool blank);
+    void reload();
 
     QString m_name;
     QString m_fallback = QStringLiteral("application-x-executable");
@@ -60,4 +70,8 @@ private:
     QString m_key;
     bool m_trim = false;
     qreal m_contentScale = 1.0;
+    bool m_blank = false;
+    int m_retries = 0;
+    QTimer m_retry;
+    QMetaObject::Connection m_windowShown;
 };

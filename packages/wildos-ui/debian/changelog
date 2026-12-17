@@ -1,3 +1,12 @@
+wildos-ui (0.1.59) trixie; urgency=medium
+
+  * App icons in Start, the taskbar and the apps no longer go blank for
+    minutes after an update. An icon read while its file was being
+    replaced came back empty and stayed that way; it is now loaded again
+    over the next minute and whenever it is shown again.
+
+ -- Wild OS Developers <dev@wildos.io>  Thu, 17 Dec 2026 08:38:08 +0000
+
 wildos-ui (0.1.58) trixie; urgency=medium
 
   * Text in every Wild OS app follows the font chosen in Settings >
