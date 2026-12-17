@@ -1,3 +1,14 @@
+wildos-edgewidgets (0.1.22) trixie; urgency=medium
+
+  * The Calendar widget marks each event in its calendar's colour, as
+    Calendar does, instead of the accent.
+  * The Weather widget's days ahead are named in the display language
+    chosen in Settings, whichever weather provider the place uses.
+  * The events reader can mark which days of a month have events, for
+    the taskbar clock's calendar.
+
+ -- Wild OS Developers <dev@wildos.io>  Thu, 17 Dec 2026 14:30:36 +0000
+
 wildos-edgewidgets (0.1.21) trixie; urgency=medium
 
   * Desktop widgets are translated into every language Wild OS offers,

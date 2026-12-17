@@ -6,6 +6,7 @@
 
 #include <QCoreApplication>
 #include <QDir>
+#include <QMap>
 #include <QFile>
 #include <QPointer>
 #include <QProcess>
@@ -66,6 +67,7 @@ QDateTime toDateTime(ICalTime *time)
 struct FetchContext {
     QString calendarUid;
     QList<TodayEvents::Instance> out;
+    QSet<QDate> marked;
 };
 
 gboolean addInstance(ICalComponent *icomp, ICalTime *start, ICalTime *end, gpointer data, GCancellable *, GError **)
@@ -100,6 +102,76 @@ TodayEvents::TodayEvents(QObject *parent)
     m_midnight.setSingleShot(true);
     connect(&m_midnight, &QTimer::timeout, this, &TodayEvents::newDay);
     armMidnight();
+    // The grid's first day and length arrive one after the other.
+    m_rangeMoved.setSingleShot(true);
+    m_rangeMoved.setInterval(0);
+    connect(&m_rangeMoved, &QTimer::timeout, this, &TodayEvents::rangeMoved);
+}
+
+void TodayEvents::setMarkFrom(const QDate &from)
+{
+    if (from != m_markFrom) {
+        m_markFrom = from;
+        m_rangeMoved.start();
+    }
+}
+
+void TodayEvents::setMarkDays(int days)
+{
+    days = std::clamp(days, 0, 62);
+    if (days != m_markDays) {
+        m_markDays = days;
+        m_rangeMoved.start();
+    }
+}
+
+QDate TodayEvents::rangeStart() const
+{
+    return m_markDays > 0 && m_markFrom.isValid() ? std::min(m_day, m_markFrom) : m_day;
+}
+
+QDate TodayEvents::rangeEnd() const
+{
+    const QDate after = m_day.addDays(1);
+    return m_markDays > 0 && m_markFrom.isValid() ? std::max(after, m_markFrom.addDays(m_markDays)) : after;
+}
+
+void TodayEvents::rangeMoved()
+{
+    // The marks were another range's; none show until this one's are in.
+    m_markedPerCalendar.clear();
+    buildMarks();
+    if (!m_registry) {
+        return;
+    }
+    for (auto it = m_clients.cbegin(); it != m_clients.cend(); ++it) {
+        startView(it.key());
+    }
+    fetch();
+}
+
+void TodayEvents::buildMarks()
+{
+    QStringList uids = m_markedPerCalendar.keys();
+    uids.sort();
+    QMap<QDate, QStringList> colours;
+    for (const QString &uid : std::as_const(uids)) {
+        const QString colour = m_colours.value(uid);
+        for (const QDate &d : m_markedPerCalendar.value(uid)) {
+            QStringList &list = colours[d];
+            if (list.size() < 3 && !list.contains(colour)) {
+                list << colour;
+            }
+        }
+    }
+    QVariantMap marks;
+    for (auto it = colours.cbegin(); it != colours.cend(); ++it) {
+        marks.insert(it.key().toString(Qt::ISODate), it.value());
+    }
+    if (marks != m_marks) {
+        m_marks = marks;
+        Q_EMIT marksChanged();
+    }
 }
 
 void TodayEvents::componentComplete()
@@ -318,6 +390,9 @@ void TodayEvents::dropClient(const QString &uid)
     if (m_perCalendar.remove(uid)) {
         flatten();
     }
+    if (m_markedPerCalendar.remove(uid)) {
+        buildMarks();
+    }
 }
 
 // Only a sign that something changed today; the events themselves are
@@ -333,8 +408,8 @@ void TodayEvents::startView(const QString &uid)
         e_cal_client_view_stop(old, nullptr);
         g_object_unref(old);
     }
-    const QDateTime from(m_day, QTime(0, 0));
-    const QDateTime to(m_day.addDays(1), QTime(0, 0));
+    const QDateTime from(rangeStart(), QTime(0, 0));
+    const QDateTime to(rangeEnd(), QTime(0, 0));
     const QString sexp = QStringLiteral("(occur-in-time-range? (make-time \"%1\") (make-time \"%2\"))").arg(isoUtc(from), isoUtc(to));
     e_cal_client_get_view(client, sexp.toUtf8().constData(), m_cancel, &TodayEvents::onViewReady,
                           new Pending{this, uid});
@@ -377,6 +452,10 @@ void TodayEvents::fetch()
 {
     const int generation = ++m_generation;
     const QDate day = m_day;
+    const QDate first = rangeStart();
+    const QDate last = rangeEnd();
+    const QDate markFrom = m_markDays > 0 ? m_markFrom : QDate();
+    const QDate markTo = m_markDays > 0 ? m_markFrom.addDays(m_markDays) : QDate();
     int asked = 0;
     for (auto it = m_clients.cbegin(); it != m_clients.cend(); ++it) {
         ECalClient *client = it.value();
@@ -391,11 +470,22 @@ void TodayEvents::fetch()
         QPointer<TodayEvents> self(this);
         // Expanding repeats asks the service and can take a moment on a
         // large calendar, so it runs off the main thread, as Calendar does.
-        QThreadPool::globalInstance()->start([self, client, context, day, generation]() {
-            const time_t start = QDateTime(day, QTime(0, 0)).toSecsSinceEpoch();
-            const time_t end = QDateTime(day.addDays(1), QTime(0, 0)).toSecsSinceEpoch();
+        QThreadPool::globalInstance()->start([self, client, context, day, first, last, markFrom, markTo, generation]() {
+            const time_t start = QDateTime(first, QTime(0, 0)).toSecsSinceEpoch();
+            const time_t end = QDateTime(last, QTime(0, 0)).toSecsSinceEpoch();
             e_cal_client_generate_instances_sync(client, start, end, nullptr, &addInstance, context.get());
             g_object_unref(client);
+            // The days each event is on; an event ending at midnight is not
+            // on the next day.
+            if (markFrom.isValid()) {
+                for (const TodayEvents::Instance &i : std::as_const(context->out)) {
+                    const QDate on = i.start.date();
+                    const QDate off = (i.end > i.start ? i.end.addSecs(-1) : i.end).date();
+                    for (QDate d = std::max(on, markFrom); d <= off && d < markTo; d = d.addDays(1)) {
+                        context->marked.insert(d);
+                    }
+                }
+            }
             // The service also hands back what only touches the range's
             // ends, such as an all-day event that starts the next morning.
             const QDateTime from(day, QTime(0, 0));
@@ -408,13 +498,17 @@ void TodayEvents::fetch()
                     return;
                 }
                 self->m_perCalendar.insert(context->calendarUid, context->out);
+                self->m_markedPerCalendar.insert(context->calendarUid, context->marked);
                 self->flatten();
+                self->buildMarks();
             }, Qt::QueuedConnection);
         });
     }
     if (asked == 0 && m_waiting == 0) {
         m_perCalendar.clear();
+        m_markedPerCalendar.clear();
         flatten();
+        buildMarks();
     }
 }
 

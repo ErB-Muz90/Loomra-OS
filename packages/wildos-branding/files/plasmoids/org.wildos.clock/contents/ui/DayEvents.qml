@@ -14,6 +14,10 @@ Column {
     id: agenda
 
     property date day: new Date()
+    // The month grid's days, to dot those with events (CalendarCard).
+    property date markFrom: new Date()
+    property int markDays: 0
+    readonly property var marks: events.marks
     readonly property int most: 3
     readonly property int count: events.events.length
     readonly property var shown: events.events.slice(0, most)
@@ -51,6 +55,8 @@ Column {
         id: events
         onlyIfUsed: true
         day: agenda.day
+        markFrom: agenda.markFrom
+        markDays: agenda.markDays
     }
 
     Repeater {

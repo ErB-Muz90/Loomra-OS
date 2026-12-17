@@ -1,3 +1,10 @@
+wildos-branding (0.1.223) trixie; urgency=medium
+
+  * The clock's calendar puts a small dot under each day with events, in
+    the colour of its calendar, up to three for three calendars.
+
+ -- Wild OS Developers <dev@wildos.io>  Thu, 17 Dec 2026 14:30:36 +0000
+
 wildos-branding (0.1.222) trixie; urgency=medium
 
   * The clock's calendar lists the chosen day's events from Calendar under

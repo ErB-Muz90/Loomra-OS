@@ -202,6 +202,13 @@ ColumnLayout {
         return true;
     }
 
+    // The calendars' colours for a day with events, as DayEvents marks it.
+    readonly property var marks: agenda.item ? agenda.item.marks : ({})
+    function marksOn(day: var): var {
+        const key = day.getFullYear() + "-" + String(day.getMonth() + 1).padStart(2, "0") + "-" + String(day.getDate()).padStart(2, "0");
+        return marks[key] || [];
+    }
+
     function sameDay(a: var, b: var): bool {
         return a !== null && b !== null && a.getFullYear() === b.getFullYear()
             && a.getMonth() === b.getMonth() && a.getDate() === b.getDate();
@@ -441,6 +448,29 @@ ColumnLayout {
                         border.color: UI.Style.accent
                     }
 
+                    // A dot under the number for each calendar with events
+                    // that day (up to three), in its colour, as Calendar
+                    // colours them; on today's accent circle they take
+                    // the number's colour.
+                    Row {
+                        anchors.horizontalCenter: parent.horizontalCenter
+                        anchors.bottom: parent.bottom
+                        anchors.bottomMargin: 5
+                        spacing: 2
+                        Repeater {
+                            model: card.marksOn(cell.modelData.date)
+                            Rectangle {
+                                required property string modelData
+                                width: 4
+                                height: 4
+                                radius: 2
+                                color: cell.modelData.isToday ? UI.Style.textOnAccent
+                                    : modelData.length > 0 ? modelData : UI.Style.accent
+                                opacity: cell.modelData.inMonth ? 1 : 0.5
+                            }
+                        }
+                    }
+
                     UI.Label {
                         anchors.fill: parent
                         horizontalAlignment: Text.AlignHCenter
@@ -571,6 +601,20 @@ ColumnLayout {
             target: agenda.item
             property: "day"
             value: card.chosen !== null ? card.chosen : card.todayDate
+            when: agenda.item !== null
+        }
+        // Only the six weeks showing are asked for, and only while days
+        // are showing.
+        Binding {
+            target: agenda.item
+            property: "markFrom"
+            value: card.days[0].date
+            when: agenda.item !== null
+        }
+        Binding {
+            target: agenda.item
+            property: "markDays"
+            value: card.mode === "days" ? card.days.length : 0
             when: agenda.item !== null
         }
     }

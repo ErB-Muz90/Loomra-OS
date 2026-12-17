@@ -3,6 +3,7 @@
 #include <QDate>
 #include <QDateTime>
 #include <QHash>
+#include <QSet>
 #include <QObject>
 #include <QQmlEngine>
 #include <QQmlParserStatus>
@@ -45,6 +46,13 @@ class TodayEvents : public QObject, public QQmlParserStatus
     // service on a PC that has never had a calendar. Set it where it's
     // created; it is read once.
     Q_PROPERTY(bool onlyIfUsed MEMBER m_onlyIfUsed)
+    // Days to mark as having events, such as a month grid's six weeks:
+    // markDays days from markFrom (none while markDays is 0). marks holds,
+    // for each such day with events, as "yyyy-MM-dd", the colours of up to
+    // three of the calendars they are in.
+    Q_PROPERTY(QDate markFrom READ markFrom WRITE setMarkFrom NOTIFY marksChanged)
+    Q_PROPERTY(int markDays READ markDays WRITE setMarkDays NOTIFY marksChanged)
+    Q_PROPERTY(QVariantMap marks READ marks NOTIFY marksChanged)
 
 public:
     explicit TodayEvents(QObject *parent = nullptr);
@@ -55,6 +63,11 @@ public:
     QVariantList events() const { return m_events; }
     QDate day() const { return m_day; }
     void setDay(const QDate &day);
+    QDate markFrom() const { return m_markFrom; }
+    void setMarkFrom(const QDate &from);
+    int markDays() const { return m_markDays; }
+    void setMarkDays(int days);
+    QVariantMap marks() const { return m_marks; }
 
     void classBegin() override {}
     void componentComplete() override;
@@ -72,6 +85,7 @@ public:
 
 Q_SIGNALS:
     void eventsChanged();
+    void marksChanged();
 
 private:
     static void onRegistryReady(struct _GObject *, struct _GAsyncResult *result, void *data);
@@ -88,6 +102,11 @@ private:
     void armMidnight();
     void newDay();
     void showDay(const QDate &day);
+    void rangeMoved();
+    void buildMarks();
+    // The day and the marked days together: what is watched and fetched.
+    QDate rangeStart() const;
+    QDate rangeEnd() const;
     static bool calendarUsed();
 
     struct _GCancellable *m_cancel = nullptr;
@@ -98,6 +117,11 @@ private:
     QHash<QString, QString> m_colours;
     QHash<QString, QList<Instance>> m_perCalendar;
     QVariantList m_events;
+    QDate m_markFrom;
+    int m_markDays = 0;
+    QHash<QString, QSet<QDate>> m_markedPerCalendar;
+    QVariantMap m_marks;
+    QTimer m_rangeMoved;
     QDate m_day;
     int m_generation = 0;
     int m_waiting = 0;
