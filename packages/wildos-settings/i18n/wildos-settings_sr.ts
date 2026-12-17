@@ -22615,6 +22615,14 @@
             <source>%1 MB</source>
             <translation>%1 MB</translation>
         </message>
+        <message>
+            <source>That launch isn't recorded.</source>
+            <translation>То покретање није забележено.</translation>
+        </message>
+        <message>
+            <source>The details couldn't be read.</source>
+            <translation>Детаље није могуће прочитати.</translation>
+        </message>
     </context>
     <context>
         <name>WindowsModePage</name>
@@ -23485,6 +23493,134 @@
         <message>
             <source>%1 s</source>
             <translation>%1 с</translation>
+        </message>
+        <message>
+            <source>Recent problems</source>
+            <translation>Недавни проблеми</translation>
+        </message>
+        <message>
+            <source>1 Windows app didn't open in the last two weeks</source>
+            <translation>1 Windows апликација се није отворила у последње две недеље</translation>
+        </message>
+        <message numerus="yes">
+            <source>%n Windows apps didn't open in the last two weeks</source>
+            <translation>
+                <numerusform>%n Windows апликација се није отворила у последње две недеље</numerusform>
+                <numerusform>%n Windows апликације се нису отвориле у последње две недеље</numerusform>
+                <numerusform>Није се отворило %n Windows апликација у последње две недеље</numerusform>
+            </translation>
+        </message>
+        <message>
+            <source>%1 didn't open, and Windows mode never heard why</source>
+            <translation>Апликација %1 се није отворила, а Windows режим није сазнао зашто</translation>
+        </message>
+        <message>
+            <source>Windows mode was still being set up</source>
+            <translation>Windows режим се још подешавао</translation>
+        </message>
+        <message>
+            <source>Windows mode was busy</source>
+            <translation>Windows режим је био заузет</translation>
+        </message>
+        <message>
+            <source>Windows mode isn't set up on this PC</source>
+            <translation>Windows режим није подешен на овом рачунару</translation>
+        </message>
+        <message>
+            <source>Windows mode on this PC is set up for another account</source>
+            <translation>Windows режим на овом рачунару је подешен за други налог</translation>
+        </message>
+        <message>
+            <source>Windows couldn't start because this PC was short of free memory</source>
+            <translation>Windows није могао да се покрене јер је овом рачунару понестало слободне меморије</translation>
+        </message>
+        <message>
+            <source>Windows couldn't start because this PC's disk was full</source>
+            <translation>Windows није могао да се покрене јер је диск овог рачунара био пун</translation>
+        </message>
+        <message>
+            <source>Windows couldn't start because virtualisation isn't available</source>
+            <translation>Windows није могао да се покрене јер виртуелизација није доступна</translation>
+        </message>
+        <message>
+            <source>The part of Wild OS that runs Windows didn't answer</source>
+            <translation>Део система Wild OS који покреће Windows није одговорио</translation>
+        </message>
+        <message>
+            <source>Windows couldn't start because Wild OS was using its drive</source>
+            <translation>Windows није могао да се покрене јер је Wild OS користио његов диск</translation>
+        </message>
+        <message>
+            <source>Windows started but stopped responding</source>
+            <translation>Windows се покренуо, али је престао да одговара</translation>
+        </message>
+        <message>
+            <source>Windows started but didn't let Wild OS connect</source>
+            <translation>Windows се покренуо, али није дозволио Wild OS-у да се повеже</translation>
+        </message>
+        <message>
+            <source>Windows took too long to start</source>
+            <translation>Windows се предуго покретао</translation>
+        </message>
+        <message>
+            <source>Windows couldn't start</source>
+            <translation>Windows није могао да се покрене</translation>
+        </message>
+        <message>
+            <source>Windows mode didn't answer</source>
+            <translation>Windows режим није одговорио</translation>
+        </message>
+        <message>
+            <source>Windows mode couldn't sign in to Windows</source>
+            <translation>Windows режим се није могао пријавити у Windows</translation>
+        </message>
+        <message>
+            <source>Windows didn't accept Windows mode's sign-in</source>
+            <translation>Windows није прихватио пријаву Windows режима</translation>
+        </message>
+        <message>
+            <source>Wild OS couldn't connect to Windows</source>
+            <translation>Wild OS се није могао повезати са Windows-ом</translation>
+        </message>
+        <message>
+            <source>Wild OS couldn't open the window for %1</source>
+            <translation>Wild OS није могао да отвори прозор за %1</translation>
+        </message>
+        <message>
+            <source>Windows couldn't start %1</source>
+            <translation>Windows није могао да покрене %1</translation>
+        </message>
+        <message>
+            <source>Windows signed in but wasn't ready to open %1 in time</source>
+            <translation>Windows се пријавио, али није био спреман да на време отвори %1</translation>
+        </message>
+        <message>
+            <source>%1, %2</source>
+            <translation>%1, %2</translation>
+        </message>
+        <message>
+            <source>A Windows app</source>
+            <translation>Windows апликација</translation>
+        </message>
+        <message>
+            <source>Details copied. Paste them into your report.</source>
+            <translation>Детаљи су копирани. Налепите их у свој извештај.</translation>
+        </message>
+        <message>
+            <source>Copy details</source>
+            <translation>Копирај детаље</translation>
+        </message>
+        <message>
+            <source>Copy the details of %1 not opening</source>
+            <translation>Копирај детаље о неотварању апликације %1</translation>
+        </message>
+        <message>
+            <source>Send a report</source>
+            <translation>Пошаљи извештај</translation>
+        </message>
+        <message>
+            <source>Report a problem isn't installed on this PC.</source>
+            <translation>Пријави проблем није инсталиран на овом рачунару.</translation>
         </message>
     </context>
     <context>

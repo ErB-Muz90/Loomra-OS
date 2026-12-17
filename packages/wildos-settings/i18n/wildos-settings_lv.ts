@@ -22615,6 +22615,14 @@
             <source>%1 MB</source>
             <translation>%1 MB</translation>
         </message>
+        <message>
+            <source>That launch isn't recorded.</source>
+            <translation>Šī palaišana nav reģistrēta.</translation>
+        </message>
+        <message>
+            <source>The details couldn't be read.</source>
+            <translation>Informāciju nevarēja nolasīt.</translation>
+        </message>
     </context>
     <context>
         <name>WindowsModePage</name>
@@ -23485,6 +23493,134 @@
         <message>
             <source>%1 s</source>
             <translation>%1 s</translation>
+        </message>
+        <message>
+            <source>Recent problems</source>
+            <translation>Nesenās problēmas</translation>
+        </message>
+        <message>
+            <source>1 Windows app didn't open in the last two weeks</source>
+            <translation>Pēdējo divu nedēļu laikā neatvērās 1 Windows lietotne</translation>
+        </message>
+        <message numerus="yes">
+            <source>%n Windows apps didn't open in the last two weeks</source>
+            <translation>
+                <numerusform>Pēdējo divu nedēļu laikā neatvērās %n Windows lietotne</numerusform>
+                <numerusform>Pēdējo divu nedēļu laikā neatvērās %n Windows lietotnes</numerusform>
+                <numerusform>Pēdējo divu nedēļu laikā neatvērās %n Windows lietotņu</numerusform>
+            </translation>
+        </message>
+        <message>
+            <source>%1 didn't open, and Windows mode never heard why</source>
+            <translation>%1 neatvērās, un Windows režīms nekad neuzzināja iemeslu</translation>
+        </message>
+        <message>
+            <source>Windows mode was still being set up</source>
+            <translation>Windows režīms vēl tika iestatīts</translation>
+        </message>
+        <message>
+            <source>Windows mode was busy</source>
+            <translation>Windows režīms bija aizņemts</translation>
+        </message>
+        <message>
+            <source>Windows mode isn't set up on this PC</source>
+            <translation>Windows režīms šajā datorā nav iestatīts</translation>
+        </message>
+        <message>
+            <source>Windows mode on this PC is set up for another account</source>
+            <translation>Windows režīms šajā datorā ir iestatīts citam kontam</translation>
+        </message>
+        <message>
+            <source>Windows couldn't start because this PC was short of free memory</source>
+            <translation>Windows nevarēja startēt, jo datorā trūka brīvās atmiņas</translation>
+        </message>
+        <message>
+            <source>Windows couldn't start because this PC's disk was full</source>
+            <translation>Windows nevarēja startēt, jo datora disks bija pilns</translation>
+        </message>
+        <message>
+            <source>Windows couldn't start because virtualisation isn't available</source>
+            <translation>Windows nevarēja startēt, jo virtualizācija nav pieejama</translation>
+        </message>
+        <message>
+            <source>The part of Wild OS that runs Windows didn't answer</source>
+            <translation>Wild OS daļa, kas palaiž Windows, neatbildēja</translation>
+        </message>
+        <message>
+            <source>Windows couldn't start because Wild OS was using its drive</source>
+            <translation>Windows nevarēja startēt, jo Wild OS izmantoja tā disku</translation>
+        </message>
+        <message>
+            <source>Windows started but stopped responding</source>
+            <translation>Windows startēja, bet pārstāja reaģēt</translation>
+        </message>
+        <message>
+            <source>Windows started but didn't let Wild OS connect</source>
+            <translation>Windows startēja, bet neļāva Wild OS izveidot savienojumu</translation>
+        </message>
+        <message>
+            <source>Windows took too long to start</source>
+            <translation>Windows startēšana ilga pārāk ilgi</translation>
+        </message>
+        <message>
+            <source>Windows couldn't start</source>
+            <translation>Windows nevarēja startēt</translation>
+        </message>
+        <message>
+            <source>Windows mode didn't answer</source>
+            <translation>Windows režīms neatbildēja</translation>
+        </message>
+        <message>
+            <source>Windows mode couldn't sign in to Windows</source>
+            <translation>Windows režīms nevarēja pierakstīties sistēmā Windows</translation>
+        </message>
+        <message>
+            <source>Windows didn't accept Windows mode's sign-in</source>
+            <translation>Windows nepieņēma Windows režīma pierakstīšanos</translation>
+        </message>
+        <message>
+            <source>Wild OS couldn't connect to Windows</source>
+            <translation>Wild OS nevarēja izveidot savienojumu ar Windows</translation>
+        </message>
+        <message>
+            <source>Wild OS couldn't open the window for %1</source>
+            <translation>Wild OS nevarēja atvērt lietotnes %1 logu</translation>
+        </message>
+        <message>
+            <source>Windows couldn't start %1</source>
+            <translation>Windows nevarēja startēt lietotni %1</translation>
+        </message>
+        <message>
+            <source>Windows signed in but wasn't ready to open %1 in time</source>
+            <translation>Windows pierakstījās, bet nebija gatavs laikus atvērt lietotni %1</translation>
+        </message>
+        <message>
+            <source>%1, %2</source>
+            <translation>%1, %2</translation>
+        </message>
+        <message>
+            <source>A Windows app</source>
+            <translation>Windows lietotne</translation>
+        </message>
+        <message>
+            <source>Details copied. Paste them into your report.</source>
+            <translation>Informācija nokopēta. Ielīmējiet to savā ziņojumā.</translation>
+        </message>
+        <message>
+            <source>Copy details</source>
+            <translation>Kopēt informāciju</translation>
+        </message>
+        <message>
+            <source>Copy the details of %1 not opening</source>
+            <translation>Kopēt informāciju par to, ka %1 neatvērās</translation>
+        </message>
+        <message>
+            <source>Send a report</source>
+            <translation>Sūtīt ziņojumu</translation>
+        </message>
+        <message>
+            <source>Report a problem isn't installed on this PC.</source>
+            <translation>Lietotne Ziņot par problēmu šajā datorā nav instalēta.</translation>
         </message>
     </context>
     <context>

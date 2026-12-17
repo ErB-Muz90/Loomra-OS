@@ -22600,6 +22600,14 @@
             <source>%1 MB</source>
             <translation>%1 Mt</translation>
         </message>
+        <message>
+            <source>That launch isn't recorded.</source>
+            <translation>Tätä käynnistystä ei ole tallennettu.</translation>
+        </message>
+        <message>
+            <source>The details couldn't be read.</source>
+            <translation>Tietoja ei voitu lukea.</translation>
+        </message>
     </context>
     <context>
         <name>WindowsModePage</name>
@@ -23470,6 +23478,133 @@
         <message>
             <source>%1 s</source>
             <translation>%1 s</translation>
+        </message>
+        <message>
+            <source>Recent problems</source>
+            <translation>Viimeaikaiset ongelmat</translation>
+        </message>
+        <message>
+            <source>1 Windows app didn't open in the last two weeks</source>
+            <translation>1 Windows-sovellus ei avautunut kahden viime viikon aikana</translation>
+        </message>
+        <message numerus="yes">
+            <source>%n Windows apps didn't open in the last two weeks</source>
+            <translation>
+                <numerusform>%n Windows-sovellus ei avautunut kahden viime viikon aikana</numerusform>
+                <numerusform>%n Windows-sovellusta ei avautunut kahden viime viikon aikana</numerusform>
+            </translation>
+        </message>
+        <message>
+            <source>%1 didn't open, and Windows mode never heard why</source>
+            <translation>%1 ei avautunut, eikä Windows-tila saanut tietää syytä</translation>
+        </message>
+        <message>
+            <source>Windows mode was still being set up</source>
+            <translation>Windows-tilaa oltiin vielä määrittämässä</translation>
+        </message>
+        <message>
+            <source>Windows mode was busy</source>
+            <translation>Windows-tila oli varattu</translation>
+        </message>
+        <message>
+            <source>Windows mode isn't set up on this PC</source>
+            <translation>Windows-tilaa ei ole määritetty tässä tietokoneessa</translation>
+        </message>
+        <message>
+            <source>Windows mode on this PC is set up for another account</source>
+            <translation>Tämän tietokoneen Windows-tila on määritetty toiselle tilille</translation>
+        </message>
+        <message>
+            <source>Windows couldn't start because this PC was short of free memory</source>
+            <translation>Windows ei käynnistynyt, koska tietokoneessa oli liian vähän vapaata muistia</translation>
+        </message>
+        <message>
+            <source>Windows couldn't start because this PC's disk was full</source>
+            <translation>Windows ei käynnistynyt, koska tietokoneen levy oli täynnä</translation>
+        </message>
+        <message>
+            <source>Windows couldn't start because virtualisation isn't available</source>
+            <translation>Windows ei käynnistynyt, koska virtualisointi ei ole käytettävissä</translation>
+        </message>
+        <message>
+            <source>The part of Wild OS that runs Windows didn't answer</source>
+            <translation>Wild OS:n Windowsia suorittava osa ei vastannut</translation>
+        </message>
+        <message>
+            <source>Windows couldn't start because Wild OS was using its drive</source>
+            <translation>Windows ei käynnistynyt, koska Wild OS käytti sen asemaa</translation>
+        </message>
+        <message>
+            <source>Windows started but stopped responding</source>
+            <translation>Windows käynnistyi mutta lakkasi vastaamasta</translation>
+        </message>
+        <message>
+            <source>Windows started but didn't let Wild OS connect</source>
+            <translation>Windows käynnistyi mutta ei sallinut Wild OS:n muodostaa yhteyttä</translation>
+        </message>
+        <message>
+            <source>Windows took too long to start</source>
+            <translation>Windowsin käynnistyminen kesti liian kauan</translation>
+        </message>
+        <message>
+            <source>Windows couldn't start</source>
+            <translation>Windowsia ei voitu käynnistää</translation>
+        </message>
+        <message>
+            <source>Windows mode didn't answer</source>
+            <translation>Windows-tila ei vastannut</translation>
+        </message>
+        <message>
+            <source>Windows mode couldn't sign in to Windows</source>
+            <translation>Windows-tila ei voinut kirjautua Windowsiin</translation>
+        </message>
+        <message>
+            <source>Windows didn't accept Windows mode's sign-in</source>
+            <translation>Windows ei hyväksynyt Windows-tilan kirjautumista</translation>
+        </message>
+        <message>
+            <source>Wild OS couldn't connect to Windows</source>
+            <translation>Wild OS ei voinut muodostaa yhteyttä Windowsiin</translation>
+        </message>
+        <message>
+            <source>Wild OS couldn't open the window for %1</source>
+            <translation>Wild OS ei voinut avata ikkunaa sovellukselle %1</translation>
+        </message>
+        <message>
+            <source>Windows couldn't start %1</source>
+            <translation>Windows ei voinut käynnistää sovellusta %1</translation>
+        </message>
+        <message>
+            <source>Windows signed in but wasn't ready to open %1 in time</source>
+            <translation>Windows kirjautui sisään mutta ei ehtinyt avata sovellusta %1 ajoissa</translation>
+        </message>
+        <message>
+            <source>%1, %2</source>
+            <translation>%1, %2</translation>
+        </message>
+        <message>
+            <source>A Windows app</source>
+            <translation>Windows-sovellus</translation>
+        </message>
+        <message>
+            <source>Details copied. Paste them into your report.</source>
+            <translation>Tiedot kopioitu. Liitä ne raporttiisi.</translation>
+        </message>
+        <message>
+            <source>Copy details</source>
+            <translation>Kopioi tiedot</translation>
+        </message>
+        <message>
+            <source>Copy the details of %1 not opening</source>
+            <translation>Kopioi tiedot sovelluksen %1 avautumatta jäämisestä</translation>
+        </message>
+        <message>
+            <source>Send a report</source>
+            <translation>Lähetä raportti</translation>
+        </message>
+        <message>
+            <source>Report a problem isn't installed on this PC.</source>
+            <translation>Ilmoita ongelmasta ei ole asennettu tähän tietokoneeseen.</translation>
         </message>
     </context>
     <context>

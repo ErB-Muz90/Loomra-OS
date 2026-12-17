@@ -22600,6 +22600,14 @@
             <source>%1 MB</source>
             <translation>%1 MB</translation>
         </message>
+        <message>
+            <source>That launch isn't recorded.</source>
+            <translation>Hindi nai-record ang paglulunsad na iyon.</translation>
+        </message>
+        <message>
+            <source>The details couldn't be read.</source>
+            <translation>Hindi nabasa ang mga detalye.</translation>
+        </message>
     </context>
     <context>
         <name>WindowsModePage</name>
@@ -23470,6 +23478,133 @@
         <message>
             <source>%1 s</source>
             <translation>%1 s</translation>
+        </message>
+        <message>
+            <source>Recent problems</source>
+            <translation>Mga kamakailang problema</translation>
+        </message>
+        <message>
+            <source>1 Windows app didn't open in the last two weeks</source>
+            <translation>Hindi nabuksan ang 1 Windows app sa nakalipas na dalawang linggo</translation>
+        </message>
+        <message numerus="yes">
+            <source>%n Windows apps didn't open in the last two weeks</source>
+            <translation>
+                <numerusform>Hindi nabuksan ang %n Windows app sa nakalipas na dalawang linggo</numerusform>
+                <numerusform>Hindi nabuksan ang %n na Windows app sa nakalipas na dalawang linggo</numerusform>
+            </translation>
+        </message>
+        <message>
+            <source>%1 didn't open, and Windows mode never heard why</source>
+            <translation>Hindi nabuksan ang %1, at hindi kailanman nalaman ng Windows mode kung bakit</translation>
+        </message>
+        <message>
+            <source>Windows mode was still being set up</source>
+            <translation>Ise-set up pa lang ang Windows mode</translation>
+        </message>
+        <message>
+            <source>Windows mode was busy</source>
+            <translation>Abala ang Windows mode</translation>
+        </message>
+        <message>
+            <source>Windows mode isn't set up on this PC</source>
+            <translation>Hindi naka-set up ang Windows mode sa PC na ito</translation>
+        </message>
+        <message>
+            <source>Windows mode on this PC is set up for another account</source>
+            <translation>Naka-set up ang Windows mode sa PC na ito para sa ibang account</translation>
+        </message>
+        <message>
+            <source>Windows couldn't start because this PC was short of free memory</source>
+            <translation>Hindi nagsimula ang Windows dahil kulang sa libreng memory ang PC na ito</translation>
+        </message>
+        <message>
+            <source>Windows couldn't start because this PC's disk was full</source>
+            <translation>Hindi nagsimula ang Windows dahil puno ang disk ng PC na ito</translation>
+        </message>
+        <message>
+            <source>Windows couldn't start because virtualisation isn't available</source>
+            <translation>Hindi nagsimula ang Windows dahil hindi available ang virtualization</translation>
+        </message>
+        <message>
+            <source>The part of Wild OS that runs Windows didn't answer</source>
+            <translation>Hindi sumagot ang bahagi ng Wild OS na nagpapatakbo ng Windows</translation>
+        </message>
+        <message>
+            <source>Windows couldn't start because Wild OS was using its drive</source>
+            <translation>Hindi nagsimula ang Windows dahil ginagamit ng Wild OS ang drive nito</translation>
+        </message>
+        <message>
+            <source>Windows started but stopped responding</source>
+            <translation>Nagsimula ang Windows pero huminto sa pagtugon</translation>
+        </message>
+        <message>
+            <source>Windows started but didn't let Wild OS connect</source>
+            <translation>Nagsimula ang Windows pero hindi nito pinayagang kumonekta ang Wild OS</translation>
+        </message>
+        <message>
+            <source>Windows took too long to start</source>
+            <translation>Masyadong natagalan ang pagsisimula ng Windows</translation>
+        </message>
+        <message>
+            <source>Windows couldn't start</source>
+            <translation>Hindi nagsimula ang Windows</translation>
+        </message>
+        <message>
+            <source>Windows mode didn't answer</source>
+            <translation>Hindi sumagot ang Windows mode</translation>
+        </message>
+        <message>
+            <source>Windows mode couldn't sign in to Windows</source>
+            <translation>Hindi nakapag-sign in ang Windows mode sa Windows</translation>
+        </message>
+        <message>
+            <source>Windows didn't accept Windows mode's sign-in</source>
+            <translation>Hindi tinanggap ng Windows ang pag-sign in ng Windows mode</translation>
+        </message>
+        <message>
+            <source>Wild OS couldn't connect to Windows</source>
+            <translation>Hindi nakakonekta ang Wild OS sa Windows</translation>
+        </message>
+        <message>
+            <source>Wild OS couldn't open the window for %1</source>
+            <translation>Hindi mabuksan ng Wild OS ang window para sa %1</translation>
+        </message>
+        <message>
+            <source>Windows couldn't start %1</source>
+            <translation>Hindi masimulan ng Windows ang %1</translation>
+        </message>
+        <message>
+            <source>Windows signed in but wasn't ready to open %1 in time</source>
+            <translation>Nakapag-sign in ang Windows pero hindi pa handang buksan ang %1 sa tamang oras</translation>
+        </message>
+        <message>
+            <source>%1, %2</source>
+            <translation>%1, %2</translation>
+        </message>
+        <message>
+            <source>A Windows app</source>
+            <translation>Isang Windows app</translation>
+        </message>
+        <message>
+            <source>Details copied. Paste them into your report.</source>
+            <translation>Nakopya ang mga detalye. I-paste ang mga ito sa iyong ulat.</translation>
+        </message>
+        <message>
+            <source>Copy details</source>
+            <translation>Kopyahin ang mga detalye</translation>
+        </message>
+        <message>
+            <source>Copy the details of %1 not opening</source>
+            <translation>Kopyahin ang mga detalye ng hindi pagbukas ng %1</translation>
+        </message>
+        <message>
+            <source>Send a report</source>
+            <translation>Magpadala ng ulat</translation>
+        </message>
+        <message>
+            <source>Report a problem isn't installed on this PC.</source>
+            <translation>Hindi naka-install ang Mag-ulat ng problema sa PC na ito.</translation>
         </message>
     </context>
     <context>

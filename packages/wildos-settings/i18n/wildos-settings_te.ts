@@ -22600,6 +22600,14 @@
             <source>%1 MB</source>
             <translation>%1 MB</translation>
         </message>
+        <message>
+            <source>That launch isn't recorded.</source>
+            <translation>ఆ ప్రారంభం నమోదు కాలేదు.</translation>
+        </message>
+        <message>
+            <source>The details couldn't be read.</source>
+            <translation>వివరాలను చదవలేకపోయాం.</translation>
+        </message>
     </context>
     <context>
         <name>WindowsModePage</name>
@@ -23470,6 +23478,133 @@
         <message>
             <source>%1 s</source>
             <translation>%1 సె</translation>
+        </message>
+        <message>
+            <source>Recent problems</source>
+            <translation>ఇటీవలి సమస్యలు</translation>
+        </message>
+        <message>
+            <source>1 Windows app didn't open in the last two weeks</source>
+            <translation>గత రెండు వారాల్లో 1 Windows యాప్ తెరుచుకోలేదు</translation>
+        </message>
+        <message numerus="yes">
+            <source>%n Windows apps didn't open in the last two weeks</source>
+            <translation>
+                <numerusform>గత రెండు వారాల్లో %n Windows యాప్ తెరుచుకోలేదు</numerusform>
+                <numerusform>గత రెండు వారాల్లో %n Windows యాప్‌లు తెరుచుకోలేదు</numerusform>
+            </translation>
+        </message>
+        <message>
+            <source>%1 didn't open, and Windows mode never heard why</source>
+            <translation>%1 తెరుచుకోలేదు, ఎందుకో Windows మోడ్‌కు తెలియలేదు</translation>
+        </message>
+        <message>
+            <source>Windows mode was still being set up</source>
+            <translation>Windows మోడ్ ఇంకా సెటప్ అవుతోంది</translation>
+        </message>
+        <message>
+            <source>Windows mode was busy</source>
+            <translation>Windows మోడ్ బిజీగా ఉంది</translation>
+        </message>
+        <message>
+            <source>Windows mode isn't set up on this PC</source>
+            <translation>ఈ PCలో Windows మోడ్ సెటప్ చేయలేదు</translation>
+        </message>
+        <message>
+            <source>Windows mode on this PC is set up for another account</source>
+            <translation>ఈ PCలోని Windows మోడ్ వేరే ఖాతా కోసం సెటప్ చేయబడింది</translation>
+        </message>
+        <message>
+            <source>Windows couldn't start because this PC was short of free memory</source>
+            <translation>ఈ PCలో ఖాళీ మెమరీ తక్కువగా ఉండటంతో Windows ప్రారంభం కాలేదు</translation>
+        </message>
+        <message>
+            <source>Windows couldn't start because this PC's disk was full</source>
+            <translation>ఈ PC డిస్క్ నిండిపోవడంతో Windows ప్రారంభం కాలేదు</translation>
+        </message>
+        <message>
+            <source>Windows couldn't start because virtualisation isn't available</source>
+            <translation>వర్చువలైజేషన్ అందుబాటులో లేకపోవడంతో Windows ప్రారంభం కాలేదు</translation>
+        </message>
+        <message>
+            <source>The part of Wild OS that runs Windows didn't answer</source>
+            <translation>Windowsను నడిపే Wild OS భాగం స్పందించలేదు</translation>
+        </message>
+        <message>
+            <source>Windows couldn't start because Wild OS was using its drive</source>
+            <translation>Wild OS దాని డ్రైవ్‌ను ఉపయోగిస్తుండటంతో Windows ప్రారంభం కాలేదు</translation>
+        </message>
+        <message>
+            <source>Windows started but stopped responding</source>
+            <translation>Windows ప్రారంభమైంది, కానీ స్పందించడం ఆపేసింది</translation>
+        </message>
+        <message>
+            <source>Windows started but didn't let Wild OS connect</source>
+            <translation>Windows ప్రారంభమైంది, కానీ Wild OSను కనెక్ట్ కానివ్వలేదు</translation>
+        </message>
+        <message>
+            <source>Windows took too long to start</source>
+            <translation>Windows ప్రారంభం కావడానికి చాలా సమయం పట్టింది</translation>
+        </message>
+        <message>
+            <source>Windows couldn't start</source>
+            <translation>Windows ప్రారంభం కాలేదు</translation>
+        </message>
+        <message>
+            <source>Windows mode didn't answer</source>
+            <translation>Windows మోడ్ స్పందించలేదు</translation>
+        </message>
+        <message>
+            <source>Windows mode couldn't sign in to Windows</source>
+            <translation>Windows మోడ్ Windowsలో సైన్ ఇన్ కాలేకపోయింది</translation>
+        </message>
+        <message>
+            <source>Windows didn't accept Windows mode's sign-in</source>
+            <translation>Windows మోడ్ సైన్-ఇన్‌ను Windows అంగీకరించలేదు</translation>
+        </message>
+        <message>
+            <source>Wild OS couldn't connect to Windows</source>
+            <translation>Wild OS, Windowsకు కనెక్ట్ కాలేకపోయింది</translation>
+        </message>
+        <message>
+            <source>Wild OS couldn't open the window for %1</source>
+            <translation>%1 కోసం విండోను Wild OS తెరవలేకపోయింది</translation>
+        </message>
+        <message>
+            <source>Windows couldn't start %1</source>
+            <translation>%1ను Windows ప్రారంభించలేకపోయింది</translation>
+        </message>
+        <message>
+            <source>Windows signed in but wasn't ready to open %1 in time</source>
+            <translation>Windows సైన్ ఇన్ అయింది, కానీ %1ను సమయానికి తెరవడానికి సిద్ధంగా లేదు</translation>
+        </message>
+        <message>
+            <source>%1, %2</source>
+            <translation>%1, %2</translation>
+        </message>
+        <message>
+            <source>A Windows app</source>
+            <translation>ఒక Windows యాప్</translation>
+        </message>
+        <message>
+            <source>Details copied. Paste them into your report.</source>
+            <translation>వివరాలు కాపీ అయ్యాయి. వాటిని మీ నివేదికలో అతికించండి.</translation>
+        </message>
+        <message>
+            <source>Copy details</source>
+            <translation>వివరాలను కాపీ చేయి</translation>
+        </message>
+        <message>
+            <source>Copy the details of %1 not opening</source>
+            <translation>%1 తెరుచుకోకపోవడం వివరాలను కాపీ చేయి</translation>
+        </message>
+        <message>
+            <source>Send a report</source>
+            <translation>నివేదిక పంపండి</translation>
+        </message>
+        <message>
+            <source>Report a problem isn't installed on this PC.</source>
+            <translation>ఈ PCలో సమస్యను నివేదించండి ఇన్‌స్టాల్ చేయలేదు.</translation>
         </message>
     </context>
     <context>

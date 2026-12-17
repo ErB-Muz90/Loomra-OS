@@ -22600,6 +22600,14 @@
             <source>%1 MB</source>
             <translation>%1 MB</translation>
         </message>
+        <message>
+            <source>That launch isn't recorded.</source>
+            <translation>அந்தத் தொடக்கம் பதிவு செய்யப்படவில்லை.</translation>
+        </message>
+        <message>
+            <source>The details couldn't be read.</source>
+            <translation>விவரங்களைப் படிக்க முடியவில்லை.</translation>
+        </message>
     </context>
     <context>
         <name>WindowsModePage</name>
@@ -23470,6 +23478,133 @@
         <message>
             <source>%1 s</source>
             <translation>%1 வி</translation>
+        </message>
+        <message>
+            <source>Recent problems</source>
+            <translation>சமீபத்திய சிக்கல்கள்</translation>
+        </message>
+        <message>
+            <source>1 Windows app didn't open in the last two weeks</source>
+            <translation>கடந்த இரண்டு வாரங்களில் 1 Windows பயன்பாடு திறக்கவில்லை</translation>
+        </message>
+        <message numerus="yes">
+            <source>%n Windows apps didn't open in the last two weeks</source>
+            <translation>
+                <numerusform>கடந்த இரண்டு வாரங்களில் %n Windows பயன்பாடு திறக்கவில்லை</numerusform>
+                <numerusform>கடந்த இரண்டு வாரங்களில் %n Windows பயன்பாடுகள் திறக்கவில்லை</numerusform>
+            </translation>
+        </message>
+        <message>
+            <source>%1 didn't open, and Windows mode never heard why</source>
+            <translation>%1 திறக்கவில்லை, ஏன் என்று Windows பயன்முறைக்குத் தெரியவில்லை</translation>
+        </message>
+        <message>
+            <source>Windows mode was still being set up</source>
+            <translation>Windows பயன்முறை இன்னும் அமைக்கப்பட்டுக்கொண்டிருந்தது</translation>
+        </message>
+        <message>
+            <source>Windows mode was busy</source>
+            <translation>Windows பயன்முறை வேலையாக இருந்தது</translation>
+        </message>
+        <message>
+            <source>Windows mode isn't set up on this PC</source>
+            <translation>இந்தக் கணினியில் Windows பயன்முறை அமைக்கப்படவில்லை</translation>
+        </message>
+        <message>
+            <source>Windows mode on this PC is set up for another account</source>
+            <translation>இந்தக் கணினியில் உள்ள Windows பயன்முறை வேறொரு கணக்கிற்காக அமைக்கப்பட்டுள்ளது</translation>
+        </message>
+        <message>
+            <source>Windows couldn't start because this PC was short of free memory</source>
+            <translation>இந்தக் கணினியில் போதுமான இலவச நினைவகம் இல்லாததால் Windows தொடங்கவில்லை</translation>
+        </message>
+        <message>
+            <source>Windows couldn't start because this PC's disk was full</source>
+            <translation>இந்தக் கணினியின் வட்டு நிரம்பியிருந்ததால் Windows தொடங்கவில்லை</translation>
+        </message>
+        <message>
+            <source>Windows couldn't start because virtualisation isn't available</source>
+            <translation>மெய்நிகராக்கம் கிடைக்காததால் Windows தொடங்கவில்லை</translation>
+        </message>
+        <message>
+            <source>The part of Wild OS that runs Windows didn't answer</source>
+            <translation>Windows ஐ இயக்கும் Wild OS பகுதி பதிலளிக்கவில்லை</translation>
+        </message>
+        <message>
+            <source>Windows couldn't start because Wild OS was using its drive</source>
+            <translation>Wild OS அதன் இயக்ககத்தைப் பயன்படுத்திக்கொண்டிருந்ததால் Windows தொடங்கவில்லை</translation>
+        </message>
+        <message>
+            <source>Windows started but stopped responding</source>
+            <translation>Windows தொடங்கியது, ஆனால் பதிலளிப்பதை நிறுத்தியது</translation>
+        </message>
+        <message>
+            <source>Windows started but didn't let Wild OS connect</source>
+            <translation>Windows தொடங்கியது, ஆனால் Wild OS ஐ இணைய அனுமதிக்கவில்லை</translation>
+        </message>
+        <message>
+            <source>Windows took too long to start</source>
+            <translation>Windows தொடங்க அதிக நேரம் எடுத்தது</translation>
+        </message>
+        <message>
+            <source>Windows couldn't start</source>
+            <translation>Windows தொடங்கவில்லை</translation>
+        </message>
+        <message>
+            <source>Windows mode didn't answer</source>
+            <translation>Windows பயன்முறை பதிலளிக்கவில்லை</translation>
+        </message>
+        <message>
+            <source>Windows mode couldn't sign in to Windows</source>
+            <translation>Windows பயன்முறையால் Windows இல் உள்நுழைய முடியவில்லை</translation>
+        </message>
+        <message>
+            <source>Windows didn't accept Windows mode's sign-in</source>
+            <translation>Windows பயன்முறையின் உள்நுழைவை Windows ஏற்கவில்லை</translation>
+        </message>
+        <message>
+            <source>Wild OS couldn't connect to Windows</source>
+            <translation>Wild OS ஆல் Windows உடன் இணைய முடியவில்லை</translation>
+        </message>
+        <message>
+            <source>Wild OS couldn't open the window for %1</source>
+            <translation>%1 க்கான சாளரத்தை Wild OS ஆல் திறக்க முடியவில்லை</translation>
+        </message>
+        <message>
+            <source>Windows couldn't start %1</source>
+            <translation>%1 ஐ Windows ஆல் தொடங்க முடியவில்லை</translation>
+        </message>
+        <message>
+            <source>Windows signed in but wasn't ready to open %1 in time</source>
+            <translation>Windows உள்நுழைந்தது, ஆனால் %1 ஐ சரியான நேரத்தில் திறக்கத் தயாராக இல்லை</translation>
+        </message>
+        <message>
+            <source>%1, %2</source>
+            <translation>%1, %2</translation>
+        </message>
+        <message>
+            <source>A Windows app</source>
+            <translation>ஒரு Windows பயன்பாடு</translation>
+        </message>
+        <message>
+            <source>Details copied. Paste them into your report.</source>
+            <translation>விவரங்கள் நகலெடுக்கப்பட்டன. அவற்றை உங்கள் அறிக்கையில் ஒட்டவும்.</translation>
+        </message>
+        <message>
+            <source>Copy details</source>
+            <translation>விவரங்களை நகலெடு</translation>
+        </message>
+        <message>
+            <source>Copy the details of %1 not opening</source>
+            <translation>%1 திறக்காததன் விவரங்களை நகலெடு</translation>
+        </message>
+        <message>
+            <source>Send a report</source>
+            <translation>அறிக்கையை அனுப்பு</translation>
+        </message>
+        <message>
+            <source>Report a problem isn't installed on this PC.</source>
+            <translation>இந்தக் கணினியில் சிக்கலைப் புகாரளி நிறுவப்படவில்லை.</translation>
         </message>
     </context>
     <context>

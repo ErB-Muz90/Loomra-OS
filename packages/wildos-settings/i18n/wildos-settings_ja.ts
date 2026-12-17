@@ -22585,6 +22585,14 @@
             <source>%1 MB</source>
             <translation>%1 MB</translation>
         </message>
+        <message>
+            <source>That launch isn't recorded.</source>
+            <translation>この起動は記録されていません。</translation>
+        </message>
+        <message>
+            <source>The details couldn't be read.</source>
+            <translation>詳細を読み取れませんでした。</translation>
+        </message>
     </context>
     <context>
         <name>WindowsModePage</name>
@@ -23455,6 +23463,132 @@
         <message>
             <source>%1 s</source>
             <translation>%1 秒</translation>
+        </message>
+        <message>
+            <source>Recent problems</source>
+            <translation>最近の問題</translation>
+        </message>
+        <message>
+            <source>1 Windows app didn't open in the last two weeks</source>
+            <translation>過去 2 週間に 1 個の Windows アプリが開きませんでした</translation>
+        </message>
+        <message numerus="yes">
+            <source>%n Windows apps didn't open in the last two weeks</source>
+            <translation>
+                <numerusform>過去 2 週間に %n 個の Windows アプリが開きませんでした</numerusform>
+            </translation>
+        </message>
+        <message>
+            <source>%1 didn't open, and Windows mode never heard why</source>
+            <translation>%1 が開かず、Windows モードは理由を把握できませんでした</translation>
+        </message>
+        <message>
+            <source>Windows mode was still being set up</source>
+            <translation>Windows モードはまだセットアップ中でした</translation>
+        </message>
+        <message>
+            <source>Windows mode was busy</source>
+            <translation>Windows モードはビジー状態でした</translation>
+        </message>
+        <message>
+            <source>Windows mode isn't set up on this PC</source>
+            <translation>Windows モードはこの PC でセットアップされていません</translation>
+        </message>
+        <message>
+            <source>Windows mode on this PC is set up for another account</source>
+            <translation>この PC の Windows モードは別のアカウント用にセットアップされています</translation>
+        </message>
+        <message>
+            <source>Windows couldn't start because this PC was short of free memory</source>
+            <translation>この PC の空きメモリが不足していたため、Windows を起動できませんでした</translation>
+        </message>
+        <message>
+            <source>Windows couldn't start because this PC's disk was full</source>
+            <translation>この PC のディスクがいっぱいだったため、Windows を起動できませんでした</translation>
+        </message>
+        <message>
+            <source>Windows couldn't start because virtualisation isn't available</source>
+            <translation>仮想化が利用できないため、Windows を起動できませんでした</translation>
+        </message>
+        <message>
+            <source>The part of Wild OS that runs Windows didn't answer</source>
+            <translation>Wild OS の Windows を実行する部分が応答しませんでした</translation>
+        </message>
+        <message>
+            <source>Windows couldn't start because Wild OS was using its drive</source>
+            <translation>Wild OS がドライブを使用していたため、Windows を起動できませんでした</translation>
+        </message>
+        <message>
+            <source>Windows started but stopped responding</source>
+            <translation>Windows は起動しましたが、応答しなくなりました</translation>
+        </message>
+        <message>
+            <source>Windows started but didn't let Wild OS connect</source>
+            <translation>Windows は起動しましたが、Wild OS の接続を許可しませんでした</translation>
+        </message>
+        <message>
+            <source>Windows took too long to start</source>
+            <translation>Windows の起動に時間がかかりすぎました</translation>
+        </message>
+        <message>
+            <source>Windows couldn't start</source>
+            <translation>Windows を起動できませんでした</translation>
+        </message>
+        <message>
+            <source>Windows mode didn't answer</source>
+            <translation>Windows モードが応答しませんでした</translation>
+        </message>
+        <message>
+            <source>Windows mode couldn't sign in to Windows</source>
+            <translation>Windows モードは Windows にサインインできませんでした</translation>
+        </message>
+        <message>
+            <source>Windows didn't accept Windows mode's sign-in</source>
+            <translation>Windows は Windows モードのサインインを受け付けませんでした</translation>
+        </message>
+        <message>
+            <source>Wild OS couldn't connect to Windows</source>
+            <translation>Wild OS は Windows に接続できませんでした</translation>
+        </message>
+        <message>
+            <source>Wild OS couldn't open the window for %1</source>
+            <translation>Wild OS は %1 のウィンドウを開けませんでした</translation>
+        </message>
+        <message>
+            <source>Windows couldn't start %1</source>
+            <translation>Windows は %1 を起動できませんでした</translation>
+        </message>
+        <message>
+            <source>Windows signed in but wasn't ready to open %1 in time</source>
+            <translation>Windows にサインインしましたが、%1 を時間内に開く準備ができませんでした</translation>
+        </message>
+        <message>
+            <source>%1, %2</source>
+            <translation>%1、%2</translation>
+        </message>
+        <message>
+            <source>A Windows app</source>
+            <translation>Windows アプリ</translation>
+        </message>
+        <message>
+            <source>Details copied. Paste them into your report.</source>
+            <translation>詳細をコピーしました。レポートに貼り付けてください。</translation>
+        </message>
+        <message>
+            <source>Copy details</source>
+            <translation>詳細をコピー</translation>
+        </message>
+        <message>
+            <source>Copy the details of %1 not opening</source>
+            <translation>%1 が開かなかった問題の詳細をコピー</translation>
+        </message>
+        <message>
+            <source>Send a report</source>
+            <translation>レポートを送信</translation>
+        </message>
+        <message>
+            <source>Report a problem isn't installed on this PC.</source>
+            <translation>「問題の報告」はこの PC にインストールされていません。</translation>
         </message>
     </context>
     <context>

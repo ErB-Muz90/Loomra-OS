@@ -22585,6 +22585,14 @@
             <source>%1 MB</source>
             <translation>%1 MB</translation>
         </message>
+        <message>
+            <source>That launch isn't recorded.</source>
+            <translation>Bu başlatma kaydedilmedi.</translation>
+        </message>
+        <message>
+            <source>The details couldn't be read.</source>
+            <translation>Ayrıntılar okunamadı.</translation>
+        </message>
     </context>
     <context>
         <name>WindowsModePage</name>
@@ -23455,6 +23463,132 @@
         <message>
             <source>%1 s</source>
             <translation>%1 sn</translation>
+        </message>
+        <message>
+            <source>Recent problems</source>
+            <translation>Son sorunlar</translation>
+        </message>
+        <message>
+            <source>1 Windows app didn't open in the last two weeks</source>
+            <translation>Son iki haftada 1 Windows uygulaması açılmadı</translation>
+        </message>
+        <message numerus="yes">
+            <source>%n Windows apps didn't open in the last two weeks</source>
+            <translation>
+                <numerusform>Son iki haftada %n Windows uygulaması açılmadı</numerusform>
+            </translation>
+        </message>
+        <message>
+            <source>%1 didn't open, and Windows mode never heard why</source>
+            <translation>%1 açılmadı ve Windows modu nedenini hiç öğrenemedi</translation>
+        </message>
+        <message>
+            <source>Windows mode was still being set up</source>
+            <translation>Windows modu hâlâ ayarlanıyordu</translation>
+        </message>
+        <message>
+            <source>Windows mode was busy</source>
+            <translation>Windows modu meşguldü</translation>
+        </message>
+        <message>
+            <source>Windows mode isn't set up on this PC</source>
+            <translation>Windows modu bu bilgisayarda ayarlanmamış</translation>
+        </message>
+        <message>
+            <source>Windows mode on this PC is set up for another account</source>
+            <translation>Bu bilgisayardaki Windows modu başka bir hesap için ayarlanmış</translation>
+        </message>
+        <message>
+            <source>Windows couldn't start because this PC was short of free memory</source>
+            <translation>Bu bilgisayarda boş bellek yetersiz olduğu için Windows başlatılamadı</translation>
+        </message>
+        <message>
+            <source>Windows couldn't start because this PC's disk was full</source>
+            <translation>Bu bilgisayarın diski dolu olduğu için Windows başlatılamadı</translation>
+        </message>
+        <message>
+            <source>Windows couldn't start because virtualisation isn't available</source>
+            <translation>Sanallaştırma kullanılamadığı için Windows başlatılamadı</translation>
+        </message>
+        <message>
+            <source>The part of Wild OS that runs Windows didn't answer</source>
+            <translation>Wild OS'un Windows'u çalıştıran bölümü yanıt vermedi</translation>
+        </message>
+        <message>
+            <source>Windows couldn't start because Wild OS was using its drive</source>
+            <translation>Wild OS sürücüsünü kullandığı için Windows başlatılamadı</translation>
+        </message>
+        <message>
+            <source>Windows started but stopped responding</source>
+            <translation>Windows başladı ama yanıt vermeyi bıraktı</translation>
+        </message>
+        <message>
+            <source>Windows started but didn't let Wild OS connect</source>
+            <translation>Windows başladı ama Wild OS'un bağlanmasına izin vermedi</translation>
+        </message>
+        <message>
+            <source>Windows took too long to start</source>
+            <translation>Windows'un başlaması çok uzun sürdü</translation>
+        </message>
+        <message>
+            <source>Windows couldn't start</source>
+            <translation>Windows başlatılamadı</translation>
+        </message>
+        <message>
+            <source>Windows mode didn't answer</source>
+            <translation>Windows modu yanıt vermedi</translation>
+        </message>
+        <message>
+            <source>Windows mode couldn't sign in to Windows</source>
+            <translation>Windows modu Windows'ta oturum açamadı</translation>
+        </message>
+        <message>
+            <source>Windows didn't accept Windows mode's sign-in</source>
+            <translation>Windows, Windows modunun oturum açma isteğini kabul etmedi</translation>
+        </message>
+        <message>
+            <source>Wild OS couldn't connect to Windows</source>
+            <translation>Wild OS Windows'a bağlanamadı</translation>
+        </message>
+        <message>
+            <source>Wild OS couldn't open the window for %1</source>
+            <translation>Wild OS, %1 için pencereyi açamadı</translation>
+        </message>
+        <message>
+            <source>Windows couldn't start %1</source>
+            <translation>Windows %1 uygulamasını başlatamadı</translation>
+        </message>
+        <message>
+            <source>Windows signed in but wasn't ready to open %1 in time</source>
+            <translation>Windows oturum açtı ama %1 uygulamasını zamanında açmaya hazır değildi</translation>
+        </message>
+        <message>
+            <source>%1, %2</source>
+            <translation>%1, %2</translation>
+        </message>
+        <message>
+            <source>A Windows app</source>
+            <translation>Bir Windows uygulaması</translation>
+        </message>
+        <message>
+            <source>Details copied. Paste them into your report.</source>
+            <translation>Ayrıntılar kopyalandı. Raporunuza yapıştırın.</translation>
+        </message>
+        <message>
+            <source>Copy details</source>
+            <translation>Ayrıntıları kopyala</translation>
+        </message>
+        <message>
+            <source>Copy the details of %1 not opening</source>
+            <translation>%1 uygulamasının açılmamasıyla ilgili ayrıntıları kopyala</translation>
+        </message>
+        <message>
+            <source>Send a report</source>
+            <translation>Rapor gönder</translation>
+        </message>
+        <message>
+            <source>Report a problem isn't installed on this PC.</source>
+            <translation>Sorun bildir bu bilgisayarda yüklü değil.</translation>
         </message>
     </context>
     <context>

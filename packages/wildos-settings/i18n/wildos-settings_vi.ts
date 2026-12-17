@@ -22585,6 +22585,14 @@
             <source>%1 MB</source>
             <translation>%1 MB</translation>
         </message>
+        <message>
+            <source>That launch isn't recorded.</source>
+            <translation>Lần khởi chạy đó không được ghi lại.</translation>
+        </message>
+        <message>
+            <source>The details couldn't be read.</source>
+            <translation>Không thể đọc chi tiết.</translation>
+        </message>
     </context>
     <context>
         <name>WindowsModePage</name>
@@ -23455,6 +23463,132 @@
         <message>
             <source>%1 s</source>
             <translation>%1 giây</translation>
+        </message>
+        <message>
+            <source>Recent problems</source>
+            <translation>Sự cố gần đây</translation>
+        </message>
+        <message>
+            <source>1 Windows app didn't open in the last two weeks</source>
+            <translation>1 ứng dụng Windows không mở được trong hai tuần qua</translation>
+        </message>
+        <message numerus="yes">
+            <source>%n Windows apps didn't open in the last two weeks</source>
+            <translation>
+                <numerusform>%n ứng dụng Windows không mở được trong hai tuần qua</numerusform>
+            </translation>
+        </message>
+        <message>
+            <source>%1 didn't open, and Windows mode never heard why</source>
+            <translation>%1 không mở được và chế độ Windows không biết lý do</translation>
+        </message>
+        <message>
+            <source>Windows mode was still being set up</source>
+            <translation>Chế độ Windows vẫn đang được thiết lập</translation>
+        </message>
+        <message>
+            <source>Windows mode was busy</source>
+            <translation>Chế độ Windows đang bận</translation>
+        </message>
+        <message>
+            <source>Windows mode isn't set up on this PC</source>
+            <translation>Chế độ Windows chưa được thiết lập trên PC này</translation>
+        </message>
+        <message>
+            <source>Windows mode on this PC is set up for another account</source>
+            <translation>Chế độ Windows trên PC này được thiết lập cho một tài khoản khác</translation>
+        </message>
+        <message>
+            <source>Windows couldn't start because this PC was short of free memory</source>
+            <translation>Windows không khởi động được vì PC này không đủ bộ nhớ trống</translation>
+        </message>
+        <message>
+            <source>Windows couldn't start because this PC's disk was full</source>
+            <translation>Windows không khởi động được vì ổ đĩa của PC này đã đầy</translation>
+        </message>
+        <message>
+            <source>Windows couldn't start because virtualisation isn't available</source>
+            <translation>Windows không khởi động được vì không có tính năng ảo hóa</translation>
+        </message>
+        <message>
+            <source>The part of Wild OS that runs Windows didn't answer</source>
+            <translation>Phần của Wild OS chạy Windows không phản hồi</translation>
+        </message>
+        <message>
+            <source>Windows couldn't start because Wild OS was using its drive</source>
+            <translation>Windows không khởi động được vì Wild OS đang dùng ổ đĩa của nó</translation>
+        </message>
+        <message>
+            <source>Windows started but stopped responding</source>
+            <translation>Windows đã khởi động nhưng ngừng phản hồi</translation>
+        </message>
+        <message>
+            <source>Windows started but didn't let Wild OS connect</source>
+            <translation>Windows đã khởi động nhưng không cho Wild OS kết nối</translation>
+        </message>
+        <message>
+            <source>Windows took too long to start</source>
+            <translation>Windows khởi động quá lâu</translation>
+        </message>
+        <message>
+            <source>Windows couldn't start</source>
+            <translation>Windows không khởi động được</translation>
+        </message>
+        <message>
+            <source>Windows mode didn't answer</source>
+            <translation>Chế độ Windows không phản hồi</translation>
+        </message>
+        <message>
+            <source>Windows mode couldn't sign in to Windows</source>
+            <translation>Chế độ Windows không đăng nhập được vào Windows</translation>
+        </message>
+        <message>
+            <source>Windows didn't accept Windows mode's sign-in</source>
+            <translation>Windows không chấp nhận việc đăng nhập của chế độ Windows</translation>
+        </message>
+        <message>
+            <source>Wild OS couldn't connect to Windows</source>
+            <translation>Wild OS không kết nối được với Windows</translation>
+        </message>
+        <message>
+            <source>Wild OS couldn't open the window for %1</source>
+            <translation>Wild OS không mở được cửa sổ cho %1</translation>
+        </message>
+        <message>
+            <source>Windows couldn't start %1</source>
+            <translation>Windows không khởi động được %1</translation>
+        </message>
+        <message>
+            <source>Windows signed in but wasn't ready to open %1 in time</source>
+            <translation>Windows đã đăng nhập nhưng chưa sẵn sàng mở %1 kịp thời</translation>
+        </message>
+        <message>
+            <source>%1, %2</source>
+            <translation>%1, %2</translation>
+        </message>
+        <message>
+            <source>A Windows app</source>
+            <translation>Một ứng dụng Windows</translation>
+        </message>
+        <message>
+            <source>Details copied. Paste them into your report.</source>
+            <translation>Đã sao chép chi tiết. Hãy dán vào báo cáo của bạn.</translation>
+        </message>
+        <message>
+            <source>Copy details</source>
+            <translation>Sao chép chi tiết</translation>
+        </message>
+        <message>
+            <source>Copy the details of %1 not opening</source>
+            <translation>Sao chép chi tiết về việc %1 không mở được</translation>
+        </message>
+        <message>
+            <source>Send a report</source>
+            <translation>Gửi báo cáo</translation>
+        </message>
+        <message>
+            <source>Report a problem isn't installed on this PC.</source>
+            <translation>Báo cáo sự cố chưa được cài đặt trên PC này.</translation>
         </message>
     </context>
     <context>

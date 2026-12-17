@@ -22585,6 +22585,14 @@
             <source>%1 MB</source>
             <translation>%1MB</translation>
         </message>
+        <message>
+            <source>That launch isn't recorded.</source>
+            <translation>이 실행은 기록되지 않았습니다.</translation>
+        </message>
+        <message>
+            <source>The details couldn't be read.</source>
+            <translation>세부 정보를 읽을 수 없습니다.</translation>
+        </message>
     </context>
     <context>
         <name>WindowsModePage</name>
@@ -23455,6 +23463,132 @@
         <message>
             <source>%1 s</source>
             <translation>%1초</translation>
+        </message>
+        <message>
+            <source>Recent problems</source>
+            <translation>최근 문제</translation>
+        </message>
+        <message>
+            <source>1 Windows app didn't open in the last two weeks</source>
+            <translation>지난 2주 동안 Windows 앱 1개가 열리지 않았습니다</translation>
+        </message>
+        <message numerus="yes">
+            <source>%n Windows apps didn't open in the last two weeks</source>
+            <translation>
+                <numerusform>지난 2주 동안 Windows 앱 %n개가 열리지 않았습니다</numerusform>
+            </translation>
+        </message>
+        <message>
+            <source>%1 didn't open, and Windows mode never heard why</source>
+            <translation>%1을(를) 열지 못했으며 Windows 모드가 그 이유를 알지 못했습니다</translation>
+        </message>
+        <message>
+            <source>Windows mode was still being set up</source>
+            <translation>Windows 모드가 아직 설정 중이었습니다</translation>
+        </message>
+        <message>
+            <source>Windows mode was busy</source>
+            <translation>Windows 모드가 사용 중이었습니다</translation>
+        </message>
+        <message>
+            <source>Windows mode isn't set up on this PC</source>
+            <translation>이 PC에 Windows 모드가 설정되어 있지 않습니다</translation>
+        </message>
+        <message>
+            <source>Windows mode on this PC is set up for another account</source>
+            <translation>이 PC의 Windows 모드가 다른 계정용으로 설정되어 있습니다</translation>
+        </message>
+        <message>
+            <source>Windows couldn't start because this PC was short of free memory</source>
+            <translation>이 PC의 사용 가능한 메모리가 부족하여 Windows를 시작할 수 없었습니다</translation>
+        </message>
+        <message>
+            <source>Windows couldn't start because this PC's disk was full</source>
+            <translation>이 PC의 디스크가 가득 차서 Windows를 시작할 수 없었습니다</translation>
+        </message>
+        <message>
+            <source>Windows couldn't start because virtualisation isn't available</source>
+            <translation>가상화를 사용할 수 없어 Windows를 시작할 수 없었습니다</translation>
+        </message>
+        <message>
+            <source>The part of Wild OS that runs Windows didn't answer</source>
+            <translation>Wild OS에서 Windows를 실행하는 부분이 응답하지 않았습니다</translation>
+        </message>
+        <message>
+            <source>Windows couldn't start because Wild OS was using its drive</source>
+            <translation>Wild OS가 드라이브를 사용 중이어서 Windows를 시작할 수 없었습니다</translation>
+        </message>
+        <message>
+            <source>Windows started but stopped responding</source>
+            <translation>Windows가 시작되었지만 응답을 멈췄습니다</translation>
+        </message>
+        <message>
+            <source>Windows started but didn't let Wild OS connect</source>
+            <translation>Windows가 시작되었지만 Wild OS의 연결을 허용하지 않았습니다</translation>
+        </message>
+        <message>
+            <source>Windows took too long to start</source>
+            <translation>Windows를 시작하는 데 너무 오래 걸렸습니다</translation>
+        </message>
+        <message>
+            <source>Windows couldn't start</source>
+            <translation>Windows를 시작할 수 없었습니다</translation>
+        </message>
+        <message>
+            <source>Windows mode didn't answer</source>
+            <translation>Windows 모드가 응답하지 않았습니다</translation>
+        </message>
+        <message>
+            <source>Windows mode couldn't sign in to Windows</source>
+            <translation>Windows 모드가 Windows에 로그인할 수 없었습니다</translation>
+        </message>
+        <message>
+            <source>Windows didn't accept Windows mode's sign-in</source>
+            <translation>Windows가 Windows 모드의 로그인을 수락하지 않았습니다</translation>
+        </message>
+        <message>
+            <source>Wild OS couldn't connect to Windows</source>
+            <translation>Wild OS가 Windows에 연결할 수 없었습니다</translation>
+        </message>
+        <message>
+            <source>Wild OS couldn't open the window for %1</source>
+            <translation>Wild OS에서 %1의 창을 열 수 없었습니다</translation>
+        </message>
+        <message>
+            <source>Windows couldn't start %1</source>
+            <translation>Windows에서 %1을(를) 시작할 수 없었습니다</translation>
+        </message>
+        <message>
+            <source>Windows signed in but wasn't ready to open %1 in time</source>
+            <translation>Windows에 로그인했지만 제때 %1을(를) 열 준비가 되지 않았습니다</translation>
+        </message>
+        <message>
+            <source>%1, %2</source>
+            <translation>%1, %2</translation>
+        </message>
+        <message>
+            <source>A Windows app</source>
+            <translation>Windows 앱</translation>
+        </message>
+        <message>
+            <source>Details copied. Paste them into your report.</source>
+            <translation>세부 정보를 복사했습니다. 보고서에 붙여넣으세요.</translation>
+        </message>
+        <message>
+            <source>Copy details</source>
+            <translation>세부 정보 복사</translation>
+        </message>
+        <message>
+            <source>Copy the details of %1 not opening</source>
+            <translation>열리지 않은 %1의 세부 정보 복사</translation>
+        </message>
+        <message>
+            <source>Send a report</source>
+            <translation>보고서 보내기</translation>
+        </message>
+        <message>
+            <source>Report a problem isn't installed on this PC.</source>
+            <translation>문제 신고는 이 PC에 설치되어 있지 않습니다.</translation>
         </message>
     </context>
     <context>

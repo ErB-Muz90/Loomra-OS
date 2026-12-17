@@ -282,3 +282,37 @@ QString WindowsMode::size(double bytes) const
     const double gb = bytes / 1e9;
     return gb >= 1 ? tr("%1 GB").arg(locale.toString(gb, 'f', 1)) : tr("%1 MB").arg(qRound(bytes / 1e6));
 }
+
+void WindowsMode::copyLaunchDetails(const QString &launchId)
+{
+    static const QRegularExpression shape(QStringLiteral("^[0-9a-f]{1,32}$"));
+    if (!shape.match(launchId).hasMatch()) {
+        Q_EMIT detailsCopied(launchId, tr("That launch isn't recorded."));
+        return;
+    }
+    // The journal can take a few seconds to search, so it runs on its own.
+    auto *p = new QProcess(this);
+    connect(p, &QProcess::finished, this, [this, p, launchId](int code, QProcess::ExitStatus status) {
+        p->deleteLater();
+        const QString text = QString::fromUtf8(p->readAllStandardOutput()).trimmed();
+        if (status != QProcess::NormalExit || code != 0 || text.isEmpty()) {
+            Q_EMIT detailsCopied(launchId, tr("The details couldn't be read."));
+            return;
+        }
+        QGuiApplication::clipboard()->setText(text + QLatin1Char('\n'));
+        Q_EMIT detailsCopied(launchId, QString());
+    });
+    connect(p, &QProcess::errorOccurred, this, [this, p, launchId](QProcess::ProcessError error) {
+        if (error == QProcess::FailedToStart) {
+            p->deleteLater();
+            Q_EMIT detailsCopied(launchId, tr("The details couldn't be read."));
+        }
+    });
+    p->start(QStringLiteral("wildos-winmode"), {QStringLiteral("timeline"), QStringLiteral("--redact"), launchId});
+}
+
+bool WindowsMode::sendReport() const
+{
+    const QString program = QStandardPaths::findExecutable(QStringLiteral("wildos-report"));
+    return !program.isEmpty() && QProcess::startDetached(program, {QStringLiteral("--part"), QStringLiteral("windows")});
+}

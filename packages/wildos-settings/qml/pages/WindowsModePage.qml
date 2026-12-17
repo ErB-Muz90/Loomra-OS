@@ -552,31 +552,84 @@ PageScroll {
         }
     }
 
-    // The last Windows app opened, how long it took to be on screen and
-    // where the time went (the agent's launch record, launchlog.summary).
+    // Recent problems (#237): the last Windows apps that didn't open and
+    // why, each with its whole story to copy into a report, then the last
+    // app opened and where its time went (the agent's launch records:
+    // problems.recent and launchlog.summary). Open by itself when the
+    // newest problem is under an hour old, as it is after Details on the
+    // notification that said it.
     UI.Expander {
         id: lastLaunch
         readonly property var launch: page.status.lastLaunchSummary || null
+        readonly property var problems: page.status.recentProblems || []
         readonly property bool opened: launch !== null && launch.result === "visible"
+        property string copied
+        property string copyError
         Layout.fillWidth: true
-        visible: page.ready && launch !== null
-        iconName: "app-window"
-        title: qsTr("Last app opened")
+        visible: page.ready && (launch !== null || problems.length > 0)
+        iconName: problems.length > 0 ? "warning" : "app-window"
+        title: problems.length > 0 ? qsTr("Recent problems") : qsTr("Last app opened")
         description: {
-            if (!launch) {
-                return "";
+            if (problems.length > 0) {
+                return problems.length === 1 ? qsTr("1 Windows app didn't open in the last two weeks")
+                    : qsTr("%n Windows apps didn't open in the last two weeks", "", problems.length);
             }
-            const seconds = Number(launch.seconds || 0).toLocaleString(Qt.locale(), "f", 1);
-            if (opened) {
-                return qsTr("%1 opened in %2 s").arg(launch.app).arg(seconds);
+            return launch ? lastLaunch.outcome(launch.app, launch.result, launch.reason, launch.seconds) : "";
+        }
+        // The status comes after the page, so this waits for it, once.
+        property bool openedForProblem: false
+        onProblemsChanged: {
+            if (!openedForProblem && problems.length > 0 && Date.now() - lastLaunch.when(problems[0].at).getTime() < 3600000) {
+                openedForProblem = true;
+                expanded = true;
             }
-            switch (launch.reason) {
-            case "hidden": return qsTr("%1 started, but Windows kept its window hidden").arg(launch.app);
-            case "no_window": return qsTr("%1 didn't show a window").arg(launch.app);
-            case "closed": return qsTr("%1 closed before it opened").arg(launch.app);
-            case "connection_lost": return qsTr("The connection to Windows ended while %1 was opening").arg(launch.app);
-            case "cancelled": return qsTr("Opening %1 was cancelled").arg(launch.app);
-            default: return qsTr("%1 didn't open").arg(launch.app);
+        }
+
+        // The agent's "2026-12-17T09:03:00", in this PC's own time.
+        function when(at) {
+            const m = /^(\d+)-(\d+)-(\d+)T(\d+):(\d+):(\d+)/.exec(at || "");
+            return m ? new Date(+m[1], +m[2] - 1, +m[3], +m[4], +m[5], +m[6]) : new Date(NaN);
+        }
+
+        function outcome(app, result, reason, seconds) {
+            if (result === "visible") {
+                return qsTr("%1 opened in %2 s").arg(app).arg(Number(seconds || 0).toLocaleString(Qt.locale(), "f", 1));
+            }
+            return lastLaunch.why(app, reason, "");
+        }
+
+        // Each kind of failure the agent records, in plain words; its own
+        // English sentence for a kind newer than this page.
+        function why(app, reason, message) {
+            switch (reason) {
+            case "hidden": return qsTr("%1 started, but Windows kept its window hidden").arg(app);
+            case "no_window": return qsTr("%1 didn't show a window").arg(app);
+            case "closed": return qsTr("%1 closed before it opened").arg(app);
+            case "connection_lost": return qsTr("The connection to Windows ended while %1 was opening").arg(app);
+            case "cancelled": return qsTr("Opening %1 was cancelled").arg(app);
+            case "no_result": return qsTr("%1 didn't open, and Windows mode never heard why").arg(app);
+            case "setting_up": return qsTr("Windows mode was still being set up");
+            case "busy": return qsTr("Windows mode was busy");
+            case "not_set_up": return qsTr("Windows mode isn't set up on this PC");
+            case "other_account": return qsTr("Windows mode on this PC is set up for another account");
+            case "out_of_memory": return qsTr("Windows couldn't start because this PC was short of free memory");
+            case "disk_full": return qsTr("Windows couldn't start because this PC's disk was full");
+            case "no_virtualisation": return qsTr("Windows couldn't start because virtualisation isn't available");
+            case "libvirt_down": return qsTr("The part of Wild OS that runs Windows didn't answer");
+            case "drive_busy": return qsTr("Windows couldn't start because Wild OS was using its drive");
+            case "guest_agent_timeout": return qsTr("Windows started but stopped responding");
+            case "remote_desktop_timeout": return qsTr("Windows started but didn't let Wild OS connect");
+            case "timeout": return qsTr("Windows took too long to start");
+            case "start_failed": return qsTr("Windows couldn't start");
+            case "service_not_answering":
+            case "agent_not_answering": return qsTr("Windows mode didn't answer");
+            case "no_password": return qsTr("Windows mode couldn't sign in to Windows");
+            case "auth_failed": return qsTr("Windows didn't accept Windows mode's sign-in");
+            case "connect_failed": return qsTr("Wild OS couldn't connect to Windows");
+            case "client_failed": return qsTr("Wild OS couldn't open the window for %1").arg(app);
+            case "launch_failed": return qsTr("Windows couldn't start %1").arg(app);
+            case "session_timeout": return qsTr("Windows signed in but wasn't ready to open %1 in time").arg(app);
+            default: return message.length > 0 ? message.replace(/\.$/, "") : qsTr("%1 didn't open").arg(app);
             }
         }
 
@@ -584,8 +637,48 @@ PageScroll {
             width: parent.width
             spacing: 6
 
+            Repeater {
+                model: lastLaunch.problems
+
+                UI.ListRow {
+                    id: problemRow
+                    required property var modelData
+                    required property int index
+                    width: parent.width
+                    divider: index > 0
+                    title: qsTr("%1, %2").arg(modelData.app || qsTr("A Windows app")).arg(Format.dayAndTime(lastLaunch.when(modelData.at)))
+                    description: lastLaunch.copied === modelData.launch ? qsTr("Details copied. Paste them into your report.")
+                        : lastLaunch.copyError.length > 0 && lastLaunch.copied === "!" + modelData.launch ? lastLaunch.copyError
+                        : lastLaunch.why(modelData.app, modelData.reason, modelData.message || "")
+
+                    UI.Button {
+                        anchors.verticalCenter: parent.verticalCenter
+                        text: qsTr("Copy details")
+                        Accessible.name: qsTr("Copy the details of %1 not opening").arg(problemRow.modelData.app)
+                        onClicked: WindowsMode.copyLaunchDetails(problemRow.modelData.launch)
+                    }
+                }
+            }
+
             UI.Label {
                 width: parent.width
+                visible: lastLaunch.problems.length > 0 && lastLaunch.launch !== null
+                topPadding: 8
+                font.weight: UI.Style.weightSemiBold
+                text: qsTr("Last app opened")
+            }
+
+            UI.Label {
+                width: parent.width
+                visible: lastLaunch.problems.length > 0 && lastLaunch.launch !== null
+                wrapMode: Text.Wrap
+                text: lastLaunch.launch ? lastLaunch.outcome(lastLaunch.launch.app, lastLaunch.launch.result, lastLaunch.launch.reason,
+                                                             lastLaunch.launch.seconds) : ""
+            }
+
+            UI.Label {
+                width: parent.width
+                visible: lastLaunch.launch !== null
                 wrapMode: Text.Wrap
                 color: UI.Style.inkMuted
                 text: {
@@ -624,6 +717,32 @@ PageScroll {
                         text: qsTr("%1 s").arg(Number(modelData.seconds).toLocaleString(Qt.locale(), "f", 1))
                     }
                 }
+            }
+
+            Item {
+                width: 1
+                height: 6
+            }
+
+            Row {
+                spacing: 8
+
+                UI.Button {
+                    text: qsTr("Send a report")
+                    onClicked: {
+                        if (!WindowsMode.sendReport()) {
+                            page.show(qsTr("Report a problem isn't installed on this PC."));
+                        }
+                    }
+                }
+            }
+        }
+
+        Connections {
+            target: WindowsMode
+            function onDetailsCopied(launchId, result) {
+                lastLaunch.copyError = result;
+                lastLaunch.copied = result.length > 0 ? "!" + launchId : launchId;
             }
         }
     }

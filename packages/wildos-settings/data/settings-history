@@ -847,9 +847,11 @@ class Journal:
     # ------------------------------------------------ Windows mode, settings
 
     def winmode(self, t, e):
-        m = re.match(r"(start|resume|restart) failed: (.*)", e["MESSAGE"])
+        # The panel's actions, and since #237 a wake for an app too, which
+        # is a start as far as the person can tell.
+        m = re.match(r"(start|resume|restart|wake) failed(?: launch=[0-9a-f]+)?: (.*)", e["MESSAGE"])
         if m:
-            self.store.add("winmode-failed", t, {"action": m.group(1)},
+            self.store.add("winmode-failed", t, {"action": "start" if m.group(1) == "wake" else m.group(1)},
                            [tech_line(t, "winmoded", e["MESSAGE"])], None, event_id("winmode", t, m.group(1)))
 
     def change(self, t, e):

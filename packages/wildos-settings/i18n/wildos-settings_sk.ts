@@ -22615,6 +22615,14 @@
             <source>%1 MB</source>
             <translation>%1 MB</translation>
         </message>
+        <message>
+            <source>That launch isn't recorded.</source>
+            <translation>Toto spustenie nie je zaznamenané.</translation>
+        </message>
+        <message>
+            <source>The details couldn't be read.</source>
+            <translation>Podrobnosti sa nepodarilo prečítať.</translation>
+        </message>
     </context>
     <context>
         <name>WindowsModePage</name>
@@ -23485,6 +23493,134 @@
         <message>
             <source>%1 s</source>
             <translation>%1 s</translation>
+        </message>
+        <message>
+            <source>Recent problems</source>
+            <translation>Nedávne problémy</translation>
+        </message>
+        <message>
+            <source>1 Windows app didn't open in the last two weeks</source>
+            <translation>1 aplikácia pre Windows sa neotvorila za posledné dva týždne</translation>
+        </message>
+        <message numerus="yes">
+            <source>%n Windows apps didn't open in the last two weeks</source>
+            <translation>
+                <numerusform>%n aplikácia pre Windows sa neotvorila za posledné dva týždne</numerusform>
+                <numerusform>%n aplikácie pre Windows sa neotvorili za posledné dva týždne</numerusform>
+                <numerusform>%n aplikácií pre Windows sa neotvorilo za posledné dva týždne</numerusform>
+            </translation>
+        </message>
+        <message>
+            <source>%1 didn't open, and Windows mode never heard why</source>
+            <translation>%1 sa neotvoril a režim Windows sa nikdy nedozvedel prečo</translation>
+        </message>
+        <message>
+            <source>Windows mode was still being set up</source>
+            <translation>Režim Windows sa ešte nastavoval</translation>
+        </message>
+        <message>
+            <source>Windows mode was busy</source>
+            <translation>Režim Windows bol zaneprázdnený</translation>
+        </message>
+        <message>
+            <source>Windows mode isn't set up on this PC</source>
+            <translation>Režim Windows nie je nastavený na tomto počítači</translation>
+        </message>
+        <message>
+            <source>Windows mode on this PC is set up for another account</source>
+            <translation>Režim Windows na tomto počítači je nastavený pre iný účet</translation>
+        </message>
+        <message>
+            <source>Windows couldn't start because this PC was short of free memory</source>
+            <translation>Windows sa nepodarilo spustiť, pretože tomuto počítaču chýbala voľná pamäť</translation>
+        </message>
+        <message>
+            <source>Windows couldn't start because this PC's disk was full</source>
+            <translation>Windows sa nepodarilo spustiť, pretože disk tohto počítača bol plný</translation>
+        </message>
+        <message>
+            <source>Windows couldn't start because virtualisation isn't available</source>
+            <translation>Windows sa nepodarilo spustiť, pretože virtualizácia nie je dostupná</translation>
+        </message>
+        <message>
+            <source>The part of Wild OS that runs Windows didn't answer</source>
+            <translation>Časť Wild OS, ktorá spúšťa Windows, neodpovedala</translation>
+        </message>
+        <message>
+            <source>Windows couldn't start because Wild OS was using its drive</source>
+            <translation>Windows sa nepodarilo spustiť, pretože Wild OS používal jeho disk</translation>
+        </message>
+        <message>
+            <source>Windows started but stopped responding</source>
+            <translation>Windows sa spustil, ale prestal odpovedať</translation>
+        </message>
+        <message>
+            <source>Windows started but didn't let Wild OS connect</source>
+            <translation>Windows sa spustil, ale nedovolil Wild OS pripojiť sa</translation>
+        </message>
+        <message>
+            <source>Windows took too long to start</source>
+            <translation>Windows sa spúšťal príliš dlho</translation>
+        </message>
+        <message>
+            <source>Windows couldn't start</source>
+            <translation>Windows sa nepodarilo spustiť</translation>
+        </message>
+        <message>
+            <source>Windows mode didn't answer</source>
+            <translation>Režim Windows neodpovedal</translation>
+        </message>
+        <message>
+            <source>Windows mode couldn't sign in to Windows</source>
+            <translation>Režimu Windows sa nepodarilo prihlásiť do Windowsu</translation>
+        </message>
+        <message>
+            <source>Windows didn't accept Windows mode's sign-in</source>
+            <translation>Windows neprijal prihlásenie režimu Windows</translation>
+        </message>
+        <message>
+            <source>Wild OS couldn't connect to Windows</source>
+            <translation>Wild OS sa nepodarilo pripojiť k Windowsu</translation>
+        </message>
+        <message>
+            <source>Wild OS couldn't open the window for %1</source>
+            <translation>Wild OS sa nepodarilo otvoriť okno pre %1</translation>
+        </message>
+        <message>
+            <source>Windows couldn't start %1</source>
+            <translation>Windows sa nepodarilo spustiť %1</translation>
+        </message>
+        <message>
+            <source>Windows signed in but wasn't ready to open %1 in time</source>
+            <translation>Windows sa prihlásil, ale nebol včas pripravený otvoriť %1</translation>
+        </message>
+        <message>
+            <source>%1, %2</source>
+            <translation>%1, %2</translation>
+        </message>
+        <message>
+            <source>A Windows app</source>
+            <translation>Aplikácia pre Windows</translation>
+        </message>
+        <message>
+            <source>Details copied. Paste them into your report.</source>
+            <translation>Podrobnosti sú skopírované. Vložte ich do hlásenia.</translation>
+        </message>
+        <message>
+            <source>Copy details</source>
+            <translation>Kopírovať podrobnosti</translation>
+        </message>
+        <message>
+            <source>Copy the details of %1 not opening</source>
+            <translation>Kopírovať podrobnosti o neotvorení %1</translation>
+        </message>
+        <message>
+            <source>Send a report</source>
+            <translation>Odoslať hlásenie</translation>
+        </message>
+        <message>
+            <source>Report a problem isn't installed on this PC.</source>
+            <translation>Aplikácia Nahlásiť problém nie je nainštalovaná na tomto počítači.</translation>
         </message>
     </context>
     <context>

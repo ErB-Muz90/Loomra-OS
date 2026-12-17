@@ -22600,6 +22600,14 @@
             <source>%1 MB</source>
             <translation>%1 MB</translation>
         </message>
+        <message>
+            <source>That launch isn't recorded.</source>
+            <translation>ते लाँच नोंदवलेले नाही.</translation>
+        </message>
+        <message>
+            <source>The details couldn't be read.</source>
+            <translation>तपशील वाचता आले नाहीत.</translation>
+        </message>
     </context>
     <context>
         <name>WindowsModePage</name>
@@ -23470,6 +23478,133 @@
         <message>
             <source>%1 s</source>
             <translation>%1 से</translation>
+        </message>
+        <message>
+            <source>Recent problems</source>
+            <translation>अलीकडील समस्या</translation>
+        </message>
+        <message>
+            <source>1 Windows app didn't open in the last two weeks</source>
+            <translation>गेल्या दोन आठवड्यांत 1 Windows ॲप उघडले नाही</translation>
+        </message>
+        <message numerus="yes">
+            <source>%n Windows apps didn't open in the last two weeks</source>
+            <translation>
+                <numerusform>गेल्या दोन आठवड्यांत %n Windows ॲप उघडले नाही</numerusform>
+                <numerusform>गेल्या दोन आठवड्यांत %n Windows ॲप्स उघडले नाहीत</numerusform>
+            </translation>
+        </message>
+        <message>
+            <source>%1 didn't open, and Windows mode never heard why</source>
+            <translation>%1 उघडले नाही, आणि Windows मोडला कारण कधीच कळले नाही</translation>
+        </message>
+        <message>
+            <source>Windows mode was still being set up</source>
+            <translation>Windows मोड अजून सेट केला जात होता</translation>
+        </message>
+        <message>
+            <source>Windows mode was busy</source>
+            <translation>Windows मोड व्यस्त होता</translation>
+        </message>
+        <message>
+            <source>Windows mode isn't set up on this PC</source>
+            <translation>या PC वर Windows मोड सेट केलेला नाही</translation>
+        </message>
+        <message>
+            <source>Windows mode on this PC is set up for another account</source>
+            <translation>या PC वरील Windows मोड दुसऱ्या खात्यासाठी सेट केलेला आहे</translation>
+        </message>
+        <message>
+            <source>Windows couldn't start because this PC was short of free memory</source>
+            <translation>या PC वर मोकळी मेमरी कमी असल्यामुळे Windows सुरू होऊ शकले नाही</translation>
+        </message>
+        <message>
+            <source>Windows couldn't start because this PC's disk was full</source>
+            <translation>या PC ची डिस्क भरलेली असल्यामुळे Windows सुरू होऊ शकले नाही</translation>
+        </message>
+        <message>
+            <source>Windows couldn't start because virtualisation isn't available</source>
+            <translation>व्हर्च्युअलायझेशन उपलब्ध नसल्यामुळे Windows सुरू होऊ शकले नाही</translation>
+        </message>
+        <message>
+            <source>The part of Wild OS that runs Windows didn't answer</source>
+            <translation>Wild OS चा जो भाग Windows चालवतो त्याने उत्तर दिले नाही</translation>
+        </message>
+        <message>
+            <source>Windows couldn't start because Wild OS was using its drive</source>
+            <translation>Wild OS त्याचा ड्राइव्ह वापरत असल्यामुळे Windows सुरू होऊ शकले नाही</translation>
+        </message>
+        <message>
+            <source>Windows started but stopped responding</source>
+            <translation>Windows सुरू झाले पण प्रतिसाद देणे थांबवले</translation>
+        </message>
+        <message>
+            <source>Windows started but didn't let Wild OS connect</source>
+            <translation>Windows सुरू झाले पण Wild OS ला कनेक्ट होऊ दिले नाही</translation>
+        </message>
+        <message>
+            <source>Windows took too long to start</source>
+            <translation>Windows सुरू होण्यास खूप वेळ लागला</translation>
+        </message>
+        <message>
+            <source>Windows couldn't start</source>
+            <translation>Windows सुरू होऊ शकले नाही</translation>
+        </message>
+        <message>
+            <source>Windows mode didn't answer</source>
+            <translation>Windows मोडने उत्तर दिले नाही</translation>
+        </message>
+        <message>
+            <source>Windows mode couldn't sign in to Windows</source>
+            <translation>Windows मोड Windows मध्ये साइन इन करू शकले नाही</translation>
+        </message>
+        <message>
+            <source>Windows didn't accept Windows mode's sign-in</source>
+            <translation>Windows ने Windows मोडचे साइन इन स्वीकारले नाही</translation>
+        </message>
+        <message>
+            <source>Wild OS couldn't connect to Windows</source>
+            <translation>Wild OS Windows शी कनेक्ट होऊ शकले नाही</translation>
+        </message>
+        <message>
+            <source>Wild OS couldn't open the window for %1</source>
+            <translation>Wild OS %1 साठी विंडो उघडू शकले नाही</translation>
+        </message>
+        <message>
+            <source>Windows couldn't start %1</source>
+            <translation>Windows %1 सुरू करू शकले नाही</translation>
+        </message>
+        <message>
+            <source>Windows signed in but wasn't ready to open %1 in time</source>
+            <translation>Windows साइन इन झाले पण %1 वेळेत उघडण्यासाठी तयार नव्हते</translation>
+        </message>
+        <message>
+            <source>%1, %2</source>
+            <translation>%1, %2</translation>
+        </message>
+        <message>
+            <source>A Windows app</source>
+            <translation>एक Windows ॲप</translation>
+        </message>
+        <message>
+            <source>Details copied. Paste them into your report.</source>
+            <translation>तपशील कॉपी केले. ते तुमच्या अहवालात पेस्ट करा.</translation>
+        </message>
+        <message>
+            <source>Copy details</source>
+            <translation>तपशील कॉपी करा</translation>
+        </message>
+        <message>
+            <source>Copy the details of %1 not opening</source>
+            <translation>%1 न उघडल्याचे तपशील कॉपी करा</translation>
+        </message>
+        <message>
+            <source>Send a report</source>
+            <translation>अहवाल पाठवा</translation>
+        </message>
+        <message>
+            <source>Report a problem isn't installed on this PC.</source>
+            <translation>समस्येची तक्रार करा या PC वर इन्स्टॉल केलेले नाही.</translation>
         </message>
     </context>
     <context>

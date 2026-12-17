@@ -22600,6 +22600,14 @@
             <source>%1 MB</source>
             <translation>%1 MB</translation>
         </message>
+        <message>
+            <source>That launch isn't recorded.</source>
+            <translation>Die start is niet vastgelegd.</translation>
+        </message>
+        <message>
+            <source>The details couldn't be read.</source>
+            <translation>De details konden niet worden gelezen.</translation>
+        </message>
     </context>
     <context>
         <name>WindowsModePage</name>
@@ -23470,6 +23478,133 @@
         <message>
             <source>%1 s</source>
             <translation>%1 s</translation>
+        </message>
+        <message>
+            <source>Recent problems</source>
+            <translation>Recente problemen</translation>
+        </message>
+        <message>
+            <source>1 Windows app didn't open in the last two weeks</source>
+            <translation>1 Windows-app is de afgelopen twee weken niet geopend</translation>
+        </message>
+        <message numerus="yes">
+            <source>%n Windows apps didn't open in the last two weeks</source>
+            <translation>
+                <numerusform>%n Windows-app is de afgelopen twee weken niet geopend</numerusform>
+                <numerusform>%n Windows-apps zijn de afgelopen twee weken niet geopend</numerusform>
+            </translation>
+        </message>
+        <message>
+            <source>%1 didn't open, and Windows mode never heard why</source>
+            <translation>%1 is niet geopend en Windows-modus heeft nooit gehoord waarom</translation>
+        </message>
+        <message>
+            <source>Windows mode was still being set up</source>
+            <translation>Windows-modus werd nog ingesteld</translation>
+        </message>
+        <message>
+            <source>Windows mode was busy</source>
+            <translation>Windows-modus was bezig</translation>
+        </message>
+        <message>
+            <source>Windows mode isn't set up on this PC</source>
+            <translation>Windows-modus is niet ingesteld op deze pc</translation>
+        </message>
+        <message>
+            <source>Windows mode on this PC is set up for another account</source>
+            <translation>Windows-modus op deze pc is ingesteld voor een ander account</translation>
+        </message>
+        <message>
+            <source>Windows couldn't start because this PC was short of free memory</source>
+            <translation>Windows kon niet starten omdat deze pc te weinig vrij geheugen had</translation>
+        </message>
+        <message>
+            <source>Windows couldn't start because this PC's disk was full</source>
+            <translation>Windows kon niet starten omdat de schijf van deze pc vol was</translation>
+        </message>
+        <message>
+            <source>Windows couldn't start because virtualisation isn't available</source>
+            <translation>Windows kon niet starten omdat virtualisatie niet beschikbaar is</translation>
+        </message>
+        <message>
+            <source>The part of Wild OS that runs Windows didn't answer</source>
+            <translation>Het deel van Wild OS dat Windows uitvoert, reageerde niet</translation>
+        </message>
+        <message>
+            <source>Windows couldn't start because Wild OS was using its drive</source>
+            <translation>Windows kon niet starten omdat Wild OS de schijf gebruikte</translation>
+        </message>
+        <message>
+            <source>Windows started but stopped responding</source>
+            <translation>Windows is gestart maar reageerde niet meer</translation>
+        </message>
+        <message>
+            <source>Windows started but didn't let Wild OS connect</source>
+            <translation>Windows is gestart maar liet Wild OS niet verbinden</translation>
+        </message>
+        <message>
+            <source>Windows took too long to start</source>
+            <translation>Windows had te lang nodig om te starten</translation>
+        </message>
+        <message>
+            <source>Windows couldn't start</source>
+            <translation>Windows kon niet starten</translation>
+        </message>
+        <message>
+            <source>Windows mode didn't answer</source>
+            <translation>Windows-modus reageerde niet</translation>
+        </message>
+        <message>
+            <source>Windows mode couldn't sign in to Windows</source>
+            <translation>Windows-modus kon zich niet aanmelden bij Windows</translation>
+        </message>
+        <message>
+            <source>Windows didn't accept Windows mode's sign-in</source>
+            <translation>Windows accepteerde de aanmelding van Windows-modus niet</translation>
+        </message>
+        <message>
+            <source>Wild OS couldn't connect to Windows</source>
+            <translation>Wild OS kon geen verbinding maken met Windows</translation>
+        </message>
+        <message>
+            <source>Wild OS couldn't open the window for %1</source>
+            <translation>Wild OS kon het venster voor %1 niet openen</translation>
+        </message>
+        <message>
+            <source>Windows couldn't start %1</source>
+            <translation>Windows kon %1 niet starten</translation>
+        </message>
+        <message>
+            <source>Windows signed in but wasn't ready to open %1 in time</source>
+            <translation>Windows was aangemeld maar niet op tijd klaar om %1 te openen</translation>
+        </message>
+        <message>
+            <source>%1, %2</source>
+            <translation>%1, %2</translation>
+        </message>
+        <message>
+            <source>A Windows app</source>
+            <translation>Een Windows-app</translation>
+        </message>
+        <message>
+            <source>Details copied. Paste them into your report.</source>
+            <translation>Details gekopieerd. Plak ze in je melding.</translation>
+        </message>
+        <message>
+            <source>Copy details</source>
+            <translation>Details kopiëren</translation>
+        </message>
+        <message>
+            <source>Copy the details of %1 not opening</source>
+            <translation>De details kopiëren van %1 dat niet is geopend</translation>
+        </message>
+        <message>
+            <source>Send a report</source>
+            <translation>Een melding verzenden</translation>
+        </message>
+        <message>
+            <source>Report a problem isn't installed on this PC.</source>
+            <translation>Een probleem melden is niet geïnstalleerd op deze pc.</translation>
         </message>
     </context>
     <context>

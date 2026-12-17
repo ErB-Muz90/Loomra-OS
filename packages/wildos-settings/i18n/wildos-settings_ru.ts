@@ -22615,6 +22615,14 @@
             <source>%1 MB</source>
             <translation>%1 МБ</translation>
         </message>
+        <message>
+            <source>That launch isn't recorded.</source>
+            <translation>Этот запуск не записан.</translation>
+        </message>
+        <message>
+            <source>The details couldn't be read.</source>
+            <translation>Не удалось прочитать сведения.</translation>
+        </message>
     </context>
     <context>
         <name>WindowsModePage</name>
@@ -23485,6 +23493,134 @@
         <message>
             <source>%1 s</source>
             <translation>%1 с</translation>
+        </message>
+        <message>
+            <source>Recent problems</source>
+            <translation>Недавние проблемы</translation>
+        </message>
+        <message>
+            <source>1 Windows app didn't open in the last two weeks</source>
+            <translation>1 приложение Windows не открылось за последние две недели</translation>
+        </message>
+        <message numerus="yes">
+            <source>%n Windows apps didn't open in the last two weeks</source>
+            <translation>
+                <numerusform>%n приложение Windows не открылось за последние две недели</numerusform>
+                <numerusform>%n приложения Windows не открылись за последние две недели</numerusform>
+                <numerusform>%n приложений Windows не открылись за последние две недели</numerusform>
+            </translation>
+        </message>
+        <message>
+            <source>%1 didn't open, and Windows mode never heard why</source>
+            <translation>%1 не открылось, и режим Windows так и не узнал причину</translation>
+        </message>
+        <message>
+            <source>Windows mode was still being set up</source>
+            <translation>Режим Windows ещё настраивался</translation>
+        </message>
+        <message>
+            <source>Windows mode was busy</source>
+            <translation>Режим Windows был занят</translation>
+        </message>
+        <message>
+            <source>Windows mode isn't set up on this PC</source>
+            <translation>Режим Windows не настроен на этом компьютере</translation>
+        </message>
+        <message>
+            <source>Windows mode on this PC is set up for another account</source>
+            <translation>Режим Windows на этом компьютере настроен для другой учётной записи</translation>
+        </message>
+        <message>
+            <source>Windows couldn't start because this PC was short of free memory</source>
+            <translation>Windows не удалось запустить, так как на этом компьютере не хватало свободной памяти</translation>
+        </message>
+        <message>
+            <source>Windows couldn't start because this PC's disk was full</source>
+            <translation>Windows не удалось запустить, так как диск этого компьютера был заполнен</translation>
+        </message>
+        <message>
+            <source>Windows couldn't start because virtualisation isn't available</source>
+            <translation>Windows не удалось запустить, так как виртуализация недоступна</translation>
+        </message>
+        <message>
+            <source>The part of Wild OS that runs Windows didn't answer</source>
+            <translation>Часть Wild OS, которая запускает Windows, не ответила</translation>
+        </message>
+        <message>
+            <source>Windows couldn't start because Wild OS was using its drive</source>
+            <translation>Windows не удалось запустить, так как Wild OS использовала его диск</translation>
+        </message>
+        <message>
+            <source>Windows started but stopped responding</source>
+            <translation>Windows запустилась, но перестала отвечать</translation>
+        </message>
+        <message>
+            <source>Windows started but didn't let Wild OS connect</source>
+            <translation>Windows запустилась, но не позволила Wild OS подключиться</translation>
+        </message>
+        <message>
+            <source>Windows took too long to start</source>
+            <translation>Windows слишком долго запускалась</translation>
+        </message>
+        <message>
+            <source>Windows couldn't start</source>
+            <translation>Windows не удалось запустить</translation>
+        </message>
+        <message>
+            <source>Windows mode didn't answer</source>
+            <translation>Режим Windows не ответил</translation>
+        </message>
+        <message>
+            <source>Windows mode couldn't sign in to Windows</source>
+            <translation>Режиму Windows не удалось войти в Windows</translation>
+        </message>
+        <message>
+            <source>Windows didn't accept Windows mode's sign-in</source>
+            <translation>Windows не приняла вход режима Windows</translation>
+        </message>
+        <message>
+            <source>Wild OS couldn't connect to Windows</source>
+            <translation>Wild OS не удалось подключиться к Windows</translation>
+        </message>
+        <message>
+            <source>Wild OS couldn't open the window for %1</source>
+            <translation>Wild OS не удалось открыть окно для %1</translation>
+        </message>
+        <message>
+            <source>Windows couldn't start %1</source>
+            <translation>Windows не удалось запустить %1</translation>
+        </message>
+        <message>
+            <source>Windows signed in but wasn't ready to open %1 in time</source>
+            <translation>Windows выполнила вход, но не успела подготовиться к открытию %1</translation>
+        </message>
+        <message>
+            <source>%1, %2</source>
+            <translation>%1, %2</translation>
+        </message>
+        <message>
+            <source>A Windows app</source>
+            <translation>Приложение Windows</translation>
+        </message>
+        <message>
+            <source>Details copied. Paste them into your report.</source>
+            <translation>Сведения скопированы. Вставьте их в отчёт.</translation>
+        </message>
+        <message>
+            <source>Copy details</source>
+            <translation>Копировать сведения</translation>
+        </message>
+        <message>
+            <source>Copy the details of %1 not opening</source>
+            <translation>Копировать сведения о неоткрывшемся приложении %1</translation>
+        </message>
+        <message>
+            <source>Send a report</source>
+            <translation>Отправить отчёт</translation>
+        </message>
+        <message>
+            <source>Report a problem isn't installed on this PC.</source>
+            <translation>Приложение «Сообщить о проблеме» не установлено на этом компьютере.</translation>
         </message>
     </context>
     <context>

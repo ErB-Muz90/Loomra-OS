@@ -79,6 +79,12 @@ public:
     Q_INVOKABLE void power(const QString &action);
     // "27.4 GB" from bytes; "" for nothing.
     Q_INVOKABLE QString size(double bytes) const;
+    // One launch's whole story (wildos-winmode timeline, with the account
+    // and PC name taken out) onto the clipboard, for pasting into an issue
+    // (#237). Answers with detailsCopied: "" when copied, or why not.
+    Q_INVOKABLE void copyLaunchDetails(const QString &launchId);
+    // Report a problem, with Windows mode chosen. False when it isn't there.
+    Q_INVOKABLE bool sendReport() const;
 
 Q_SIGNALS:
     void statusChanged();
@@ -89,6 +95,7 @@ Q_SIGNALS:
     void powerDone(const QString &result);
     void removingChanged();
     void removeDone(const QString &result);
+    void detailsCopied(const QString &launchId, const QString &result);
 
 private Q_SLOTS:
     void refresh();

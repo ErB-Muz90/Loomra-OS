@@ -22600,6 +22600,14 @@
             <source>%1 MB</source>
             <translation>%1 MB</translation>
         </message>
+        <message>
+            <source>That launch isn't recorded.</source>
+            <translation>Ese inicio no está registrado.</translation>
+        </message>
+        <message>
+            <source>The details couldn't be read.</source>
+            <translation>No se pudieron leer los detalles.</translation>
+        </message>
     </context>
     <context>
         <name>WindowsModePage</name>
@@ -23470,6 +23478,133 @@
         <message>
             <source>%1 s</source>
             <translation>%1 s</translation>
+        </message>
+        <message>
+            <source>Recent problems</source>
+            <translation>Problemas recientes</translation>
+        </message>
+        <message>
+            <source>1 Windows app didn't open in the last two weeks</source>
+            <translation>1 aplicación de Windows no se abrió en las últimas dos semanas</translation>
+        </message>
+        <message numerus="yes">
+            <source>%n Windows apps didn't open in the last two weeks</source>
+            <translation>
+                <numerusform>%n aplicación de Windows no se abrió en las últimas dos semanas</numerusform>
+                <numerusform>%n aplicaciones de Windows no se abrieron en las últimas dos semanas</numerusform>
+            </translation>
+        </message>
+        <message>
+            <source>%1 didn't open, and Windows mode never heard why</source>
+            <translation>%1 no se abrió y el modo Windows nunca supo por qué</translation>
+        </message>
+        <message>
+            <source>Windows mode was still being set up</source>
+            <translation>El modo Windows todavía se estaba configurando</translation>
+        </message>
+        <message>
+            <source>Windows mode was busy</source>
+            <translation>El modo Windows estaba ocupado</translation>
+        </message>
+        <message>
+            <source>Windows mode isn't set up on this PC</source>
+            <translation>El modo Windows no está configurado en este PC</translation>
+        </message>
+        <message>
+            <source>Windows mode on this PC is set up for another account</source>
+            <translation>El modo Windows de este PC está configurado para otra cuenta</translation>
+        </message>
+        <message>
+            <source>Windows couldn't start because this PC was short of free memory</source>
+            <translation>Windows no pudo iniciarse porque este PC se quedó sin memoria libre</translation>
+        </message>
+        <message>
+            <source>Windows couldn't start because this PC's disk was full</source>
+            <translation>Windows no pudo iniciarse porque el disco de este PC estaba lleno</translation>
+        </message>
+        <message>
+            <source>Windows couldn't start because virtualisation isn't available</source>
+            <translation>Windows no pudo iniciarse porque la virtualización no está disponible</translation>
+        </message>
+        <message>
+            <source>The part of Wild OS that runs Windows didn't answer</source>
+            <translation>La parte de Wild OS que ejecuta Windows no respondió</translation>
+        </message>
+        <message>
+            <source>Windows couldn't start because Wild OS was using its drive</source>
+            <translation>Windows no pudo iniciarse porque Wild OS estaba usando su unidad</translation>
+        </message>
+        <message>
+            <source>Windows started but stopped responding</source>
+            <translation>Windows se inició, pero dejó de responder</translation>
+        </message>
+        <message>
+            <source>Windows started but didn't let Wild OS connect</source>
+            <translation>Windows se inició, pero no permitió que Wild OS se conectara</translation>
+        </message>
+        <message>
+            <source>Windows took too long to start</source>
+            <translation>Windows tardó demasiado en iniciarse</translation>
+        </message>
+        <message>
+            <source>Windows couldn't start</source>
+            <translation>Windows no pudo iniciarse</translation>
+        </message>
+        <message>
+            <source>Windows mode didn't answer</source>
+            <translation>El modo Windows no respondió</translation>
+        </message>
+        <message>
+            <source>Windows mode couldn't sign in to Windows</source>
+            <translation>El modo Windows no pudo iniciar sesión en Windows</translation>
+        </message>
+        <message>
+            <source>Windows didn't accept Windows mode's sign-in</source>
+            <translation>Windows no aceptó el inicio de sesión del modo Windows</translation>
+        </message>
+        <message>
+            <source>Wild OS couldn't connect to Windows</source>
+            <translation>Wild OS no pudo conectarse con Windows</translation>
+        </message>
+        <message>
+            <source>Wild OS couldn't open the window for %1</source>
+            <translation>Wild OS no pudo abrir la ventana de %1</translation>
+        </message>
+        <message>
+            <source>Windows couldn't start %1</source>
+            <translation>Windows no pudo iniciar %1</translation>
+        </message>
+        <message>
+            <source>Windows signed in but wasn't ready to open %1 in time</source>
+            <translation>Windows inició sesión, pero no estaba listo para abrir %1 a tiempo</translation>
+        </message>
+        <message>
+            <source>%1, %2</source>
+            <translation>%1, %2</translation>
+        </message>
+        <message>
+            <source>A Windows app</source>
+            <translation>Una aplicación de Windows</translation>
+        </message>
+        <message>
+            <source>Details copied. Paste them into your report.</source>
+            <translation>Detalles copiados. Pégalos en tu informe.</translation>
+        </message>
+        <message>
+            <source>Copy details</source>
+            <translation>Copiar detalles</translation>
+        </message>
+        <message>
+            <source>Copy the details of %1 not opening</source>
+            <translation>Copiar los detalles de que %1 no se abra</translation>
+        </message>
+        <message>
+            <source>Send a report</source>
+            <translation>Enviar un informe</translation>
+        </message>
+        <message>
+            <source>Report a problem isn't installed on this PC.</source>
+            <translation>«Informar de un problema» no está instalado en este PC.</translation>
         </message>
     </context>
     <context>

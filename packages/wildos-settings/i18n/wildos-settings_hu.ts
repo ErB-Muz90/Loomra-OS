@@ -22585,6 +22585,14 @@
             <source>%1 MB</source>
             <translation>%1 MB</translation>
         </message>
+        <message>
+            <source>That launch isn't recorded.</source>
+            <translation>Ez az indítás nincs rögzítve.</translation>
+        </message>
+        <message>
+            <source>The details couldn't be read.</source>
+            <translation>A részleteket nem sikerült beolvasni.</translation>
+        </message>
     </context>
     <context>
         <name>WindowsModePage</name>
@@ -23455,6 +23463,132 @@
         <message>
             <source>%1 s</source>
             <translation>%1 mp</translation>
+        </message>
+        <message>
+            <source>Recent problems</source>
+            <translation>Legutóbbi problémák</translation>
+        </message>
+        <message>
+            <source>1 Windows app didn't open in the last two weeks</source>
+            <translation>1 Windows-alkalmazás nem nyílt meg az elmúlt két hétben</translation>
+        </message>
+        <message numerus="yes">
+            <source>%n Windows apps didn't open in the last two weeks</source>
+            <translation>
+                <numerusform>%n Windows-alkalmazás nem nyílt meg az elmúlt két hétben</numerusform>
+            </translation>
+        </message>
+        <message>
+            <source>%1 didn't open, and Windows mode never heard why</source>
+            <translation>Nem nyílt meg: %1, és a Windows-mód sosem tudta meg, miért</translation>
+        </message>
+        <message>
+            <source>Windows mode was still being set up</source>
+            <translation>A Windows-mód beállítása még folyamatban volt</translation>
+        </message>
+        <message>
+            <source>Windows mode was busy</source>
+            <translation>A Windows-mód foglalt volt</translation>
+        </message>
+        <message>
+            <source>Windows mode isn't set up on this PC</source>
+            <translation>A Windows-mód nincs beállítva ezen a számítógépen</translation>
+        </message>
+        <message>
+            <source>Windows mode on this PC is set up for another account</source>
+            <translation>A Windows-mód ezen a számítógépen másik fiókhoz van beállítva</translation>
+        </message>
+        <message>
+            <source>Windows couldn't start because this PC was short of free memory</source>
+            <translation>A Windows nem tudott elindulni, mert a számítógépen kevés volt a szabad memória</translation>
+        </message>
+        <message>
+            <source>Windows couldn't start because this PC's disk was full</source>
+            <translation>A Windows nem tudott elindulni, mert a számítógép lemeze megtelt</translation>
+        </message>
+        <message>
+            <source>Windows couldn't start because virtualisation isn't available</source>
+            <translation>A Windows nem tudott elindulni, mert a virtualizáció nem érhető el</translation>
+        </message>
+        <message>
+            <source>The part of Wild OS that runs Windows didn't answer</source>
+            <translation>A Wild OS Windowst futtató része nem válaszolt</translation>
+        </message>
+        <message>
+            <source>Windows couldn't start because Wild OS was using its drive</source>
+            <translation>A Windows nem tudott elindulni, mert a Wild OS használta a meghajtóját</translation>
+        </message>
+        <message>
+            <source>Windows started but stopped responding</source>
+            <translation>A Windows elindult, de nem válaszolt tovább</translation>
+        </message>
+        <message>
+            <source>Windows started but didn't let Wild OS connect</source>
+            <translation>A Windows elindult, de nem engedte a Wild OS csatlakozását</translation>
+        </message>
+        <message>
+            <source>Windows took too long to start</source>
+            <translation>A Windows túl sokáig indult</translation>
+        </message>
+        <message>
+            <source>Windows couldn't start</source>
+            <translation>A Windows nem tudott elindulni</translation>
+        </message>
+        <message>
+            <source>Windows mode didn't answer</source>
+            <translation>A Windows-mód nem válaszolt</translation>
+        </message>
+        <message>
+            <source>Windows mode couldn't sign in to Windows</source>
+            <translation>A Windows-mód nem tudott bejelentkezni a Windowsba</translation>
+        </message>
+        <message>
+            <source>Windows didn't accept Windows mode's sign-in</source>
+            <translation>A Windows nem fogadta el a Windows-mód bejelentkezését</translation>
+        </message>
+        <message>
+            <source>Wild OS couldn't connect to Windows</source>
+            <translation>A Wild OS nem tudott csatlakozni a Windowshoz</translation>
+        </message>
+        <message>
+            <source>Wild OS couldn't open the window for %1</source>
+            <translation>A Wild OS nem tudta megnyitni az ablakot ehhez: %1</translation>
+        </message>
+        <message>
+            <source>Windows couldn't start %1</source>
+            <translation>A Windows nem tudta elindítani ezt: %1</translation>
+        </message>
+        <message>
+            <source>Windows signed in but wasn't ready to open %1 in time</source>
+            <translation>A Windows bejelentkezett, de nem készült fel időben ennek megnyitására: %1</translation>
+        </message>
+        <message>
+            <source>%1, %2</source>
+            <translation>%1, %2</translation>
+        </message>
+        <message>
+            <source>A Windows app</source>
+            <translation>Egy Windows-alkalmazás</translation>
+        </message>
+        <message>
+            <source>Details copied. Paste them into your report.</source>
+            <translation>A részletek másolva. Illessze be őket a jelentésbe.</translation>
+        </message>
+        <message>
+            <source>Copy details</source>
+            <translation>Részletek másolása</translation>
+        </message>
+        <message>
+            <source>Copy the details of %1 not opening</source>
+            <translation>Részletek másolása: %1 nem nyílt meg</translation>
+        </message>
+        <message>
+            <source>Send a report</source>
+            <translation>Jelentés küldése</translation>
+        </message>
+        <message>
+            <source>Report a problem isn't installed on this PC.</source>
+            <translation>A Probléma jelentése nincs telepítve ezen a számítógépen.</translation>
         </message>
     </context>
     <context>

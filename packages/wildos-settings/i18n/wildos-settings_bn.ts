@@ -22600,6 +22600,14 @@
             <source>%1 MB</source>
             <translation>%1 MB</translation>
         </message>
+        <message>
+            <source>That launch isn't recorded.</source>
+            <translation>ওই লঞ্চ রেকর্ড করা হয়নি।</translation>
+        </message>
+        <message>
+            <source>The details couldn't be read.</source>
+            <translation>বিবরণ পড়া যায়নি।</translation>
+        </message>
     </context>
     <context>
         <name>WindowsModePage</name>
@@ -23470,6 +23478,133 @@
         <message>
             <source>%1 s</source>
             <translation>%1 সে</translation>
+        </message>
+        <message>
+            <source>Recent problems</source>
+            <translation>সাম্প্রতিক সমস্যা</translation>
+        </message>
+        <message>
+            <source>1 Windows app didn't open in the last two weeks</source>
+            <translation>গত দুই সপ্তাহে 1টি Windows অ্যাপ খোলেনি</translation>
+        </message>
+        <message numerus="yes">
+            <source>%n Windows apps didn't open in the last two weeks</source>
+            <translation>
+                <numerusform>গত দুই সপ্তাহে %nটি Windows অ্যাপ খোলেনি</numerusform>
+                <numerusform>গত দুই সপ্তাহে %nটি Windows অ্যাপ খোলেনি</numerusform>
+            </translation>
+        </message>
+        <message>
+            <source>%1 didn't open, and Windows mode never heard why</source>
+            <translation>%1 খোলেনি, এবং Windows মোড কখনও কারণ জানতে পারেনি</translation>
+        </message>
+        <message>
+            <source>Windows mode was still being set up</source>
+            <translation>Windows মোড তখনও সেট আপ হচ্ছিল</translation>
+        </message>
+        <message>
+            <source>Windows mode was busy</source>
+            <translation>Windows মোড ব্যস্ত ছিল</translation>
+        </message>
+        <message>
+            <source>Windows mode isn't set up on this PC</source>
+            <translation>এই পিসিতে Windows মোড সেট আপ করা নেই</translation>
+        </message>
+        <message>
+            <source>Windows mode on this PC is set up for another account</source>
+            <translation>এই পিসির Windows মোড অন্য অ্যাকাউন্টের জন্য সেট আপ করা</translation>
+        </message>
+        <message>
+            <source>Windows couldn't start because this PC was short of free memory</source>
+            <translation>এই পিসিতে ফ্রি মেমরি কম থাকায় Windows চালু হয়নি</translation>
+        </message>
+        <message>
+            <source>Windows couldn't start because this PC's disk was full</source>
+            <translation>এই পিসির ডিস্ক পূর্ণ থাকায় Windows চালু হয়নি</translation>
+        </message>
+        <message>
+            <source>Windows couldn't start because virtualisation isn't available</source>
+            <translation>ভার্চুয়ালাইজেশন উপলব্ধ না থাকায় Windows চালু হয়নি</translation>
+        </message>
+        <message>
+            <source>The part of Wild OS that runs Windows didn't answer</source>
+            <translation>Wild OS-এর যে অংশ Windows চালায় সেটি সাড়া দেয়নি</translation>
+        </message>
+        <message>
+            <source>Windows couldn't start because Wild OS was using its drive</source>
+            <translation>Wild OS ড্রাইভটি ব্যবহার করায় Windows চালু হয়নি</translation>
+        </message>
+        <message>
+            <source>Windows started but stopped responding</source>
+            <translation>Windows চালু হয়েছিল কিন্তু সাড়া দেওয়া বন্ধ করে দিয়েছে</translation>
+        </message>
+        <message>
+            <source>Windows started but didn't let Wild OS connect</source>
+            <translation>Windows চালু হয়েছিল কিন্তু Wild OS-কে সংযোগ করতে দেয়নি</translation>
+        </message>
+        <message>
+            <source>Windows took too long to start</source>
+            <translation>Windows চালু হতে অনেক বেশি সময় নিয়েছে</translation>
+        </message>
+        <message>
+            <source>Windows couldn't start</source>
+            <translation>Windows চালু হয়নি</translation>
+        </message>
+        <message>
+            <source>Windows mode didn't answer</source>
+            <translation>Windows মোড সাড়া দেয়নি</translation>
+        </message>
+        <message>
+            <source>Windows mode couldn't sign in to Windows</source>
+            <translation>Windows মোড Windows-এ সাইন ইন করতে পারেনি</translation>
+        </message>
+        <message>
+            <source>Windows didn't accept Windows mode's sign-in</source>
+            <translation>Windows মোডের সাইন ইন Windows গ্রহণ করেনি</translation>
+        </message>
+        <message>
+            <source>Wild OS couldn't connect to Windows</source>
+            <translation>Wild OS Windows-এর সাথে সংযুক্ত হতে পারেনি</translation>
+        </message>
+        <message>
+            <source>Wild OS couldn't open the window for %1</source>
+            <translation>Wild OS %1-এর উইন্ডো খুলতে পারেনি</translation>
+        </message>
+        <message>
+            <source>Windows couldn't start %1</source>
+            <translation>Windows %1 চালু করতে পারেনি</translation>
+        </message>
+        <message>
+            <source>Windows signed in but wasn't ready to open %1 in time</source>
+            <translation>Windows সাইন ইন করেছিল কিন্তু সময়মতো %1 খোলার জন্য প্রস্তুত ছিল না</translation>
+        </message>
+        <message>
+            <source>%1, %2</source>
+            <translation>%1, %2</translation>
+        </message>
+        <message>
+            <source>A Windows app</source>
+            <translation>একটি Windows অ্যাপ</translation>
+        </message>
+        <message>
+            <source>Details copied. Paste them into your report.</source>
+            <translation>বিবরণ কপি করা হয়েছে। আপনার রিপোর্টে পেস্ট করুন।</translation>
+        </message>
+        <message>
+            <source>Copy details</source>
+            <translation>বিবরণ কপি করুন</translation>
+        </message>
+        <message>
+            <source>Copy the details of %1 not opening</source>
+            <translation>%1 না খোলার বিবরণ কপি করুন</translation>
+        </message>
+        <message>
+            <source>Send a report</source>
+            <translation>রিপোর্ট পাঠান</translation>
+        </message>
+        <message>
+            <source>Report a problem isn't installed on this PC.</source>
+            <translation>এই পিসিতে সমস্যা জানান ইনস্টল করা নেই।</translation>
         </message>
     </context>
     <context>

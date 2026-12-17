@@ -22600,6 +22600,14 @@
             <source>%1 MB</source>
             <translation>%1 MB</translation>
         </message>
+        <message>
+            <source>That launch isn't recorded.</source>
+            <translation>Seda käivitust pole salvestatud.</translation>
+        </message>
+        <message>
+            <source>The details couldn't be read.</source>
+            <translation>Üksikasju ei õnnestunud lugeda.</translation>
+        </message>
     </context>
     <context>
         <name>WindowsModePage</name>
@@ -23470,6 +23478,133 @@
         <message>
             <source>%1 s</source>
             <translation>%1 s</translation>
+        </message>
+        <message>
+            <source>Recent problems</source>
+            <translation>Hiljutised probleemid</translation>
+        </message>
+        <message>
+            <source>1 Windows app didn't open in the last two weeks</source>
+            <translation>1 Windowsi rakendus ei avanenud viimase kahe nädala jooksul</translation>
+        </message>
+        <message numerus="yes">
+            <source>%n Windows apps didn't open in the last two weeks</source>
+            <translation>
+                <numerusform>%n Windowsi rakendus ei avanenud viimase kahe nädala jooksul</numerusform>
+                <numerusform>%n Windowsi rakendust ei avanenud viimase kahe nädala jooksul</numerusform>
+            </translation>
+        </message>
+        <message>
+            <source>%1 didn't open, and Windows mode never heard why</source>
+            <translation>%1 ei avanenud ja Windowsi režiim ei saanud kunagi teada, miks</translation>
+        </message>
+        <message>
+            <source>Windows mode was still being set up</source>
+            <translation>Windowsi režiimi seadistamine oli veel pooleli</translation>
+        </message>
+        <message>
+            <source>Windows mode was busy</source>
+            <translation>Windowsi režiim oli hõivatud</translation>
+        </message>
+        <message>
+            <source>Windows mode isn't set up on this PC</source>
+            <translation>Windowsi režiim pole selles arvutis seadistatud</translation>
+        </message>
+        <message>
+            <source>Windows mode on this PC is set up for another account</source>
+            <translation>Windowsi režiim on selles arvutis seadistatud teisele kontole</translation>
+        </message>
+        <message>
+            <source>Windows couldn't start because this PC was short of free memory</source>
+            <translation>Windows ei saanud käivituda, sest arvutil oli vähe vaba mälu</translation>
+        </message>
+        <message>
+            <source>Windows couldn't start because this PC's disk was full</source>
+            <translation>Windows ei saanud käivituda, sest arvuti ketas oli täis</translation>
+        </message>
+        <message>
+            <source>Windows couldn't start because virtualisation isn't available</source>
+            <translation>Windows ei saanud käivituda, sest virtualiseerimine pole saadaval</translation>
+        </message>
+        <message>
+            <source>The part of Wild OS that runs Windows didn't answer</source>
+            <translation>See osa Wild OS-ist, mis Windowsi käitab, ei vastanud</translation>
+        </message>
+        <message>
+            <source>Windows couldn't start because Wild OS was using its drive</source>
+            <translation>Windows ei saanud käivituda, sest Wild OS kasutas draivi</translation>
+        </message>
+        <message>
+            <source>Windows started but stopped responding</source>
+            <translation>Windows käivitus, kuid lõpetas vastamise</translation>
+        </message>
+        <message>
+            <source>Windows started but didn't let Wild OS connect</source>
+            <translation>Windows käivitus, kuid ei lasknud Wild OS-il ühendust luua</translation>
+        </message>
+        <message>
+            <source>Windows took too long to start</source>
+            <translation>Windowsi käivitumine võttis liiga kaua aega</translation>
+        </message>
+        <message>
+            <source>Windows couldn't start</source>
+            <translation>Windows ei saanud käivituda</translation>
+        </message>
+        <message>
+            <source>Windows mode didn't answer</source>
+            <translation>Windowsi režiim ei vastanud</translation>
+        </message>
+        <message>
+            <source>Windows mode couldn't sign in to Windows</source>
+            <translation>Windowsi režiim ei saanud Windowsi sisse logida</translation>
+        </message>
+        <message>
+            <source>Windows didn't accept Windows mode's sign-in</source>
+            <translation>Windows ei võtnud Windowsi režiimi sisselogimist vastu</translation>
+        </message>
+        <message>
+            <source>Wild OS couldn't connect to Windows</source>
+            <translation>Wild OS ei saanud Windowsiga ühendust luua</translation>
+        </message>
+        <message>
+            <source>Wild OS couldn't open the window for %1</source>
+            <translation>Wild OS ei saanud rakenduse %1 akent avada</translation>
+        </message>
+        <message>
+            <source>Windows couldn't start %1</source>
+            <translation>Windows ei saanud rakendust %1 käivitada</translation>
+        </message>
+        <message>
+            <source>Windows signed in but wasn't ready to open %1 in time</source>
+            <translation>Windows logis sisse, kuid polnud õigel ajal valmis rakendust %1 avama</translation>
+        </message>
+        <message>
+            <source>%1, %2</source>
+            <translation>%1, %2</translation>
+        </message>
+        <message>
+            <source>A Windows app</source>
+            <translation>Windowsi rakendus</translation>
+        </message>
+        <message>
+            <source>Details copied. Paste them into your report.</source>
+            <translation>Üksikasjad kopeeriti. Kleebi need oma aruandesse.</translation>
+        </message>
+        <message>
+            <source>Copy details</source>
+            <translation>Kopeeri üksikasjad</translation>
+        </message>
+        <message>
+            <source>Copy the details of %1 not opening</source>
+            <translation>Kopeeri rakenduse %1 mitteavanemise üksikasjad</translation>
+        </message>
+        <message>
+            <source>Send a report</source>
+            <translation>Saada aruanne</translation>
+        </message>
+        <message>
+            <source>Report a problem isn't installed on this PC.</source>
+            <translation>Teata probleemist pole selles arvutis installitud.</translation>
         </message>
     </context>
     <context>

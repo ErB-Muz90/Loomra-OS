@@ -22600,6 +22600,14 @@
             <source>%1 MB</source>
             <translation>%1 MB</translation>
         </message>
+        <message>
+            <source>That launch isn't recorded.</source>
+            <translation>Αυτή η εκκίνηση δεν έχει καταγραφεί.</translation>
+        </message>
+        <message>
+            <source>The details couldn't be read.</source>
+            <translation>Δεν ήταν δυνατή η ανάγνωση των λεπτομερειών.</translation>
+        </message>
     </context>
     <context>
         <name>WindowsModePage</name>
@@ -23470,6 +23478,133 @@
         <message>
             <source>%1 s</source>
             <translation>%1 δ</translation>
+        </message>
+        <message>
+            <source>Recent problems</source>
+            <translation>Πρόσφατα προβλήματα</translation>
+        </message>
+        <message>
+            <source>1 Windows app didn't open in the last two weeks</source>
+            <translation>1 εφαρμογή Windows δεν άνοιξε τις τελευταίες δύο εβδομάδες</translation>
+        </message>
+        <message numerus="yes">
+            <source>%n Windows apps didn't open in the last two weeks</source>
+            <translation>
+                <numerusform>%n εφαρμογή Windows δεν άνοιξε τις τελευταίες δύο εβδομάδες</numerusform>
+                <numerusform>%n εφαρμογές Windows δεν άνοιξαν τις τελευταίες δύο εβδομάδες</numerusform>
+            </translation>
+        </message>
+        <message>
+            <source>%1 didn't open, and Windows mode never heard why</source>
+            <translation>Η εφαρμογή %1 δεν άνοιξε και η λειτουργία Windows δεν έμαθε ποτέ γιατί</translation>
+        </message>
+        <message>
+            <source>Windows mode was still being set up</source>
+            <translation>Η λειτουργία Windows ρυθμιζόταν ακόμη</translation>
+        </message>
+        <message>
+            <source>Windows mode was busy</source>
+            <translation>Η λειτουργία Windows ήταν απασχολημένη</translation>
+        </message>
+        <message>
+            <source>Windows mode isn't set up on this PC</source>
+            <translation>Η λειτουργία Windows δεν έχει ρυθμιστεί σε αυτόν τον υπολογιστή</translation>
+        </message>
+        <message>
+            <source>Windows mode on this PC is set up for another account</source>
+            <translation>Η λειτουργία Windows σε αυτόν τον υπολογιστή έχει ρυθμιστεί για άλλον λογαριασμό</translation>
+        </message>
+        <message>
+            <source>Windows couldn't start because this PC was short of free memory</source>
+            <translation>Δεν ήταν δυνατή η εκκίνηση των Windows επειδή ο υπολογιστής είχε λίγη ελεύθερη μνήμη</translation>
+        </message>
+        <message>
+            <source>Windows couldn't start because this PC's disk was full</source>
+            <translation>Δεν ήταν δυνατή η εκκίνηση των Windows επειδή ο δίσκος του υπολογιστή ήταν γεμάτος</translation>
+        </message>
+        <message>
+            <source>Windows couldn't start because virtualisation isn't available</source>
+            <translation>Δεν ήταν δυνατή η εκκίνηση των Windows επειδή η εικονικοποίηση δεν είναι διαθέσιμη</translation>
+        </message>
+        <message>
+            <source>The part of Wild OS that runs Windows didn't answer</source>
+            <translation>Το τμήμα του Wild OS που εκτελεί τα Windows δεν ανταποκρίθηκε</translation>
+        </message>
+        <message>
+            <source>Windows couldn't start because Wild OS was using its drive</source>
+            <translation>Δεν ήταν δυνατή η εκκίνηση των Windows επειδή το Wild OS χρησιμοποιούσε τη μονάδα δίσκου</translation>
+        </message>
+        <message>
+            <source>Windows started but stopped responding</source>
+            <translation>Τα Windows ξεκίνησαν αλλά σταμάτησαν να ανταποκρίνονται</translation>
+        </message>
+        <message>
+            <source>Windows started but didn't let Wild OS connect</source>
+            <translation>Τα Windows ξεκίνησαν αλλά δεν επέτρεψαν τη σύνδεση του Wild OS</translation>
+        </message>
+        <message>
+            <source>Windows took too long to start</source>
+            <translation>Τα Windows άργησαν πολύ να ξεκινήσουν</translation>
+        </message>
+        <message>
+            <source>Windows couldn't start</source>
+            <translation>Δεν ήταν δυνατή η εκκίνηση των Windows</translation>
+        </message>
+        <message>
+            <source>Windows mode didn't answer</source>
+            <translation>Η λειτουργία Windows δεν ανταποκρίθηκε</translation>
+        </message>
+        <message>
+            <source>Windows mode couldn't sign in to Windows</source>
+            <translation>Η λειτουργία Windows δεν μπόρεσε να συνδεθεί στα Windows</translation>
+        </message>
+        <message>
+            <source>Windows didn't accept Windows mode's sign-in</source>
+            <translation>Τα Windows δεν δέχτηκαν τη σύνδεση της λειτουργίας Windows</translation>
+        </message>
+        <message>
+            <source>Wild OS couldn't connect to Windows</source>
+            <translation>Το Wild OS δεν μπόρεσε να συνδεθεί στα Windows</translation>
+        </message>
+        <message>
+            <source>Wild OS couldn't open the window for %1</source>
+            <translation>Το Wild OS δεν μπόρεσε να ανοίξει το παράθυρο για την εφαρμογή %1</translation>
+        </message>
+        <message>
+            <source>Windows couldn't start %1</source>
+            <translation>Δεν ήταν δυνατή η εκκίνηση της εφαρμογής %1 από τα Windows</translation>
+        </message>
+        <message>
+            <source>Windows signed in but wasn't ready to open %1 in time</source>
+            <translation>Τα Windows συνδέθηκαν αλλά δεν ήταν έτοιμα να ανοίξουν την εφαρμογή %1 εγκαίρως</translation>
+        </message>
+        <message>
+            <source>%1, %2</source>
+            <translation>%1, %2</translation>
+        </message>
+        <message>
+            <source>A Windows app</source>
+            <translation>Μια εφαρμογή Windows</translation>
+        </message>
+        <message>
+            <source>Details copied. Paste them into your report.</source>
+            <translation>Οι λεπτομέρειες αντιγράφηκαν. Επικολλήστε τις στην αναφορά σας.</translation>
+        </message>
+        <message>
+            <source>Copy details</source>
+            <translation>Αντιγραφή λεπτομερειών</translation>
+        </message>
+        <message>
+            <source>Copy the details of %1 not opening</source>
+            <translation>Αντιγραφή των λεπτομερειών για το ότι δεν άνοιξε η εφαρμογή %1</translation>
+        </message>
+        <message>
+            <source>Send a report</source>
+            <translation>Αποστολή αναφοράς</translation>
+        </message>
+        <message>
+            <source>Report a problem isn't installed on this PC.</source>
+            <translation>Η Αναφορά προβλήματος δεν είναι εγκατεστημένη σε αυτόν τον υπολογιστή.</translation>
         </message>
     </context>
     <context>

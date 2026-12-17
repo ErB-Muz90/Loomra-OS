@@ -22600,6 +22600,14 @@
             <source>%1 MB</source>
             <translation>%1 MB</translation>
         </message>
+        <message>
+            <source>That launch isn't recorded.</source>
+            <translation>Den starten är inte registrerad.</translation>
+        </message>
+        <message>
+            <source>The details couldn't be read.</source>
+            <translation>Det gick inte att läsa informationen.</translation>
+        </message>
     </context>
     <context>
         <name>WindowsModePage</name>
@@ -23470,6 +23478,133 @@
         <message>
             <source>%1 s</source>
             <translation>%1 s</translation>
+        </message>
+        <message>
+            <source>Recent problems</source>
+            <translation>Senaste problem</translation>
+        </message>
+        <message>
+            <source>1 Windows app didn't open in the last two weeks</source>
+            <translation>1 Windows-app öppnades inte under de senaste två veckorna</translation>
+        </message>
+        <message numerus="yes">
+            <source>%n Windows apps didn't open in the last two weeks</source>
+            <translation>
+                <numerusform>%n Windows-app öppnades inte under de senaste två veckorna</numerusform>
+                <numerusform>%n Windows-appar öppnades inte under de senaste två veckorna</numerusform>
+            </translation>
+        </message>
+        <message>
+            <source>%1 didn't open, and Windows mode never heard why</source>
+            <translation>%1 öppnades inte, och Windows-läge fick aldrig veta varför</translation>
+        </message>
+        <message>
+            <source>Windows mode was still being set up</source>
+            <translation>Windows-läge ställdes fortfarande in</translation>
+        </message>
+        <message>
+            <source>Windows mode was busy</source>
+            <translation>Windows-läge var upptaget</translation>
+        </message>
+        <message>
+            <source>Windows mode isn't set up on this PC</source>
+            <translation>Windows-läge är inte konfigurerat på den här datorn</translation>
+        </message>
+        <message>
+            <source>Windows mode on this PC is set up for another account</source>
+            <translation>Windows-läge på den här datorn är konfigurerat för ett annat konto</translation>
+        </message>
+        <message>
+            <source>Windows couldn't start because this PC was short of free memory</source>
+            <translation>Windows kunde inte starta eftersom datorn hade för lite ledigt minne</translation>
+        </message>
+        <message>
+            <source>Windows couldn't start because this PC's disk was full</source>
+            <translation>Windows kunde inte starta eftersom datorns disk var full</translation>
+        </message>
+        <message>
+            <source>Windows couldn't start because virtualisation isn't available</source>
+            <translation>Windows kunde inte starta eftersom virtualisering inte är tillgänglig</translation>
+        </message>
+        <message>
+            <source>The part of Wild OS that runs Windows didn't answer</source>
+            <translation>Den del av Wild OS som kör Windows svarade inte</translation>
+        </message>
+        <message>
+            <source>Windows couldn't start because Wild OS was using its drive</source>
+            <translation>Windows kunde inte starta eftersom Wild OS använde dess enhet</translation>
+        </message>
+        <message>
+            <source>Windows started but stopped responding</source>
+            <translation>Windows startade men slutade svara</translation>
+        </message>
+        <message>
+            <source>Windows started but didn't let Wild OS connect</source>
+            <translation>Windows startade men lät inte Wild OS ansluta</translation>
+        </message>
+        <message>
+            <source>Windows took too long to start</source>
+            <translation>Windows tog för lång tid att starta</translation>
+        </message>
+        <message>
+            <source>Windows couldn't start</source>
+            <translation>Windows kunde inte starta</translation>
+        </message>
+        <message>
+            <source>Windows mode didn't answer</source>
+            <translation>Windows-läge svarade inte</translation>
+        </message>
+        <message>
+            <source>Windows mode couldn't sign in to Windows</source>
+            <translation>Windows-läge kunde inte logga in i Windows</translation>
+        </message>
+        <message>
+            <source>Windows didn't accept Windows mode's sign-in</source>
+            <translation>Windows godtog inte Windows-lägets inloggning</translation>
+        </message>
+        <message>
+            <source>Wild OS couldn't connect to Windows</source>
+            <translation>Wild OS kunde inte ansluta till Windows</translation>
+        </message>
+        <message>
+            <source>Wild OS couldn't open the window for %1</source>
+            <translation>Wild OS kunde inte öppna fönstret för %1</translation>
+        </message>
+        <message>
+            <source>Windows couldn't start %1</source>
+            <translation>Windows kunde inte starta %1</translation>
+        </message>
+        <message>
+            <source>Windows signed in but wasn't ready to open %1 in time</source>
+            <translation>Windows loggade in men var inte redo att öppna %1 i tid</translation>
+        </message>
+        <message>
+            <source>%1, %2</source>
+            <translation>%1, %2</translation>
+        </message>
+        <message>
+            <source>A Windows app</source>
+            <translation>En Windows-app</translation>
+        </message>
+        <message>
+            <source>Details copied. Paste them into your report.</source>
+            <translation>Informationen har kopierats. Klistra in den i din rapport.</translation>
+        </message>
+        <message>
+            <source>Copy details</source>
+            <translation>Kopiera information</translation>
+        </message>
+        <message>
+            <source>Copy the details of %1 not opening</source>
+            <translation>Kopiera informationen om att %1 inte öppnades</translation>
+        </message>
+        <message>
+            <source>Send a report</source>
+            <translation>Skicka en rapport</translation>
+        </message>
+        <message>
+            <source>Report a problem isn't installed on this PC.</source>
+            <translation>Rapportera ett problem är inte installerat på den här datorn.</translation>
         </message>
     </context>
     <context>

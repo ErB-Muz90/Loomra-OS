@@ -22615,6 +22615,14 @@
             <source>%1 MB</source>
             <translation>%1 MB</translation>
         </message>
+        <message>
+            <source>That launch isn't recorded.</source>
+            <translation>Lansarea aceea nu a fost înregistrată.</translation>
+        </message>
+        <message>
+            <source>The details couldn't be read.</source>
+            <translation>Detaliile nu au putut fi citite.</translation>
+        </message>
     </context>
     <context>
         <name>WindowsModePage</name>
@@ -23485,6 +23493,134 @@
         <message>
             <source>%1 s</source>
             <translation>%1 s</translation>
+        </message>
+        <message>
+            <source>Recent problems</source>
+            <translation>Probleme recente</translation>
+        </message>
+        <message>
+            <source>1 Windows app didn't open in the last two weeks</source>
+            <translation>1 aplicație Windows nu s-a deschis în ultimele două săptămâni</translation>
+        </message>
+        <message numerus="yes">
+            <source>%n Windows apps didn't open in the last two weeks</source>
+            <translation>
+                <numerusform>%n aplicație Windows nu s-a deschis în ultimele două săptămâni</numerusform>
+                <numerusform>%n aplicații Windows nu s-au deschis în ultimele două săptămâni</numerusform>
+                <numerusform>%n de aplicații Windows nu s-au deschis în ultimele două săptămâni</numerusform>
+            </translation>
+        </message>
+        <message>
+            <source>%1 didn't open, and Windows mode never heard why</source>
+            <translation>%1 nu s-a deschis, iar Modul Windows nu a aflat niciodată motivul</translation>
+        </message>
+        <message>
+            <source>Windows mode was still being set up</source>
+            <translation>Modul Windows era încă în curs de configurare</translation>
+        </message>
+        <message>
+            <source>Windows mode was busy</source>
+            <translation>Modul Windows era ocupat</translation>
+        </message>
+        <message>
+            <source>Windows mode isn't set up on this PC</source>
+            <translation>Modul Windows nu este configurat pe acest PC</translation>
+        </message>
+        <message>
+            <source>Windows mode on this PC is set up for another account</source>
+            <translation>Modul Windows de pe acest PC este configurat pentru alt cont</translation>
+        </message>
+        <message>
+            <source>Windows couldn't start because this PC was short of free memory</source>
+            <translation>Windows nu a putut porni deoarece acest PC avea prea puțină memorie liberă</translation>
+        </message>
+        <message>
+            <source>Windows couldn't start because this PC's disk was full</source>
+            <translation>Windows nu a putut porni deoarece discul acestui PC era plin</translation>
+        </message>
+        <message>
+            <source>Windows couldn't start because virtualisation isn't available</source>
+            <translation>Windows nu a putut porni deoarece virtualizarea nu este disponibilă</translation>
+        </message>
+        <message>
+            <source>The part of Wild OS that runs Windows didn't answer</source>
+            <translation>Partea din Wild OS care rulează Windows nu a răspuns</translation>
+        </message>
+        <message>
+            <source>Windows couldn't start because Wild OS was using its drive</source>
+            <translation>Windows nu a putut porni deoarece Wild OS folosea unitatea sa</translation>
+        </message>
+        <message>
+            <source>Windows started but stopped responding</source>
+            <translation>Windows a pornit, dar a încetat să răspundă</translation>
+        </message>
+        <message>
+            <source>Windows started but didn't let Wild OS connect</source>
+            <translation>Windows a pornit, dar nu a permis conectarea Wild OS</translation>
+        </message>
+        <message>
+            <source>Windows took too long to start</source>
+            <translation>Windows a durat prea mult să pornească</translation>
+        </message>
+        <message>
+            <source>Windows couldn't start</source>
+            <translation>Windows nu a putut porni</translation>
+        </message>
+        <message>
+            <source>Windows mode didn't answer</source>
+            <translation>Modul Windows nu a răspuns</translation>
+        </message>
+        <message>
+            <source>Windows mode couldn't sign in to Windows</source>
+            <translation>Modul Windows nu s-a putut conecta la Windows</translation>
+        </message>
+        <message>
+            <source>Windows didn't accept Windows mode's sign-in</source>
+            <translation>Windows nu a acceptat conectarea făcută de Modul Windows</translation>
+        </message>
+        <message>
+            <source>Wild OS couldn't connect to Windows</source>
+            <translation>Wild OS nu s-a putut conecta la Windows</translation>
+        </message>
+        <message>
+            <source>Wild OS couldn't open the window for %1</source>
+            <translation>Wild OS nu a putut deschide fereastra pentru %1</translation>
+        </message>
+        <message>
+            <source>Windows couldn't start %1</source>
+            <translation>Windows nu a putut porni %1</translation>
+        </message>
+        <message>
+            <source>Windows signed in but wasn't ready to open %1 in time</source>
+            <translation>Windows s-a conectat, dar nu a fost gata la timp să deschidă %1</translation>
+        </message>
+        <message>
+            <source>%1, %2</source>
+            <translation>%1, %2</translation>
+        </message>
+        <message>
+            <source>A Windows app</source>
+            <translation>O aplicație Windows</translation>
+        </message>
+        <message>
+            <source>Details copied. Paste them into your report.</source>
+            <translation>Detaliile au fost copiate. Lipiți-le în raport.</translation>
+        </message>
+        <message>
+            <source>Copy details</source>
+            <translation>Copiere detalii</translation>
+        </message>
+        <message>
+            <source>Copy the details of %1 not opening</source>
+            <translation>Copiați detaliile despre deschiderea eșuată a %1</translation>
+        </message>
+        <message>
+            <source>Send a report</source>
+            <translation>Trimiteți un raport</translation>
+        </message>
+        <message>
+            <source>Report a problem isn't installed on this PC.</source>
+            <translation>Raportați o problemă nu este instalat pe acest PC.</translation>
         </message>
     </context>
     <context>

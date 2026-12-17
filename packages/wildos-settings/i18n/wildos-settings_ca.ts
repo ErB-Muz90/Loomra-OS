@@ -22600,6 +22600,14 @@
             <source>%1 MB</source>
             <translation>%1 MB</translation>
         </message>
+        <message>
+            <source>That launch isn't recorded.</source>
+            <translation>Aquest inici no s'ha registrat.</translation>
+        </message>
+        <message>
+            <source>The details couldn't be read.</source>
+            <translation>No s'han pogut llegir els detalls.</translation>
+        </message>
     </context>
     <context>
         <name>WindowsModePage</name>
@@ -23470,6 +23478,133 @@
         <message>
             <source>%1 s</source>
             <translation>%1 s</translation>
+        </message>
+        <message>
+            <source>Recent problems</source>
+            <translation>Problemes recents</translation>
+        </message>
+        <message>
+            <source>1 Windows app didn't open in the last two weeks</source>
+            <translation>1 aplicació del Windows no s'ha obert en les últimes dues setmanes</translation>
+        </message>
+        <message numerus="yes">
+            <source>%n Windows apps didn't open in the last two weeks</source>
+            <translation>
+                <numerusform>%n aplicació del Windows no s'ha obert en les últimes dues setmanes</numerusform>
+                <numerusform>%n aplicacions del Windows no s'han obert en les últimes dues setmanes</numerusform>
+            </translation>
+        </message>
+        <message>
+            <source>%1 didn't open, and Windows mode never heard why</source>
+            <translation>%1 no s'ha obert i el mode Windows mai no n'ha sabut el motiu</translation>
+        </message>
+        <message>
+            <source>Windows mode was still being set up</source>
+            <translation>El mode Windows encara s'estava configurant</translation>
+        </message>
+        <message>
+            <source>Windows mode was busy</source>
+            <translation>El mode Windows estava ocupat</translation>
+        </message>
+        <message>
+            <source>Windows mode isn't set up on this PC</source>
+            <translation>El mode Windows no està configurat en aquest PC</translation>
+        </message>
+        <message>
+            <source>Windows mode on this PC is set up for another account</source>
+            <translation>El mode Windows d'aquest PC està configurat per a un altre compte</translation>
+        </message>
+        <message>
+            <source>Windows couldn't start because this PC was short of free memory</source>
+            <translation>El Windows no s'ha pogut iniciar perquè aquest PC no tenia prou memòria lliure</translation>
+        </message>
+        <message>
+            <source>Windows couldn't start because this PC's disk was full</source>
+            <translation>El Windows no s'ha pogut iniciar perquè el disc d'aquest PC estava ple</translation>
+        </message>
+        <message>
+            <source>Windows couldn't start because virtualisation isn't available</source>
+            <translation>El Windows no s'ha pogut iniciar perquè la virtualització no està disponible</translation>
+        </message>
+        <message>
+            <source>The part of Wild OS that runs Windows didn't answer</source>
+            <translation>La part de Wild OS que executa el Windows no ha respost</translation>
+        </message>
+        <message>
+            <source>Windows couldn't start because Wild OS was using its drive</source>
+            <translation>El Windows no s'ha pogut iniciar perquè Wild OS feia servir la unitat</translation>
+        </message>
+        <message>
+            <source>Windows started but stopped responding</source>
+            <translation>El Windows s'ha iniciat, però ha deixat de respondre</translation>
+        </message>
+        <message>
+            <source>Windows started but didn't let Wild OS connect</source>
+            <translation>El Windows s'ha iniciat, però no ha deixat que Wild OS s'hi connectés</translation>
+        </message>
+        <message>
+            <source>Windows took too long to start</source>
+            <translation>El Windows ha tardat massa a iniciar-se</translation>
+        </message>
+        <message>
+            <source>Windows couldn't start</source>
+            <translation>El Windows no s'ha pogut iniciar</translation>
+        </message>
+        <message>
+            <source>Windows mode didn't answer</source>
+            <translation>El mode Windows no ha respost</translation>
+        </message>
+        <message>
+            <source>Windows mode couldn't sign in to Windows</source>
+            <translation>El mode Windows no ha pogut iniciar la sessió al Windows</translation>
+        </message>
+        <message>
+            <source>Windows didn't accept Windows mode's sign-in</source>
+            <translation>El Windows no ha acceptat l'inici de sessió del mode Windows</translation>
+        </message>
+        <message>
+            <source>Wild OS couldn't connect to Windows</source>
+            <translation>Wild OS no s'ha pogut connectar amb el Windows</translation>
+        </message>
+        <message>
+            <source>Wild OS couldn't open the window for %1</source>
+            <translation>Wild OS no ha pogut obrir la finestra de %1</translation>
+        </message>
+        <message>
+            <source>Windows couldn't start %1</source>
+            <translation>El Windows no ha pogut iniciar %1</translation>
+        </message>
+        <message>
+            <source>Windows signed in but wasn't ready to open %1 in time</source>
+            <translation>El Windows ha iniciat la sessió, però no estava a punt per obrir %1 a temps</translation>
+        </message>
+        <message>
+            <source>%1, %2</source>
+            <translation>%1, %2</translation>
+        </message>
+        <message>
+            <source>A Windows app</source>
+            <translation>Una aplicació del Windows</translation>
+        </message>
+        <message>
+            <source>Details copied. Paste them into your report.</source>
+            <translation>Detalls copiats. Enganxa'ls a l'informe.</translation>
+        </message>
+        <message>
+            <source>Copy details</source>
+            <translation>Copia els detalls</translation>
+        </message>
+        <message>
+            <source>Copy the details of %1 not opening</source>
+            <translation>Copia els detalls de %1, que no s'ha obert</translation>
+        </message>
+        <message>
+            <source>Send a report</source>
+            <translation>Envia un informe</translation>
+        </message>
+        <message>
+            <source>Report a problem isn't installed on this PC.</source>
+            <translation>«Informa d'un problema» no està instal·lat en aquest PC.</translation>
         </message>
     </context>
     <context>

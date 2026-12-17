@@ -22585,6 +22585,14 @@
             <source>%1 MB</source>
             <translation>%1 MB</translation>
         </message>
+        <message>
+            <source>That launch isn't recorded.</source>
+            <translation>該次啟動未被記錄。</translation>
+        </message>
+        <message>
+            <source>The details couldn't be read.</source>
+            <translation>無法讀取詳細資料。</translation>
+        </message>
     </context>
     <context>
         <name>WindowsModePage</name>
@@ -23455,6 +23463,132 @@
         <message>
             <source>%1 s</source>
             <translation>%1 秒</translation>
+        </message>
+        <message>
+            <source>Recent problems</source>
+            <translation>最近的問題</translation>
+        </message>
+        <message>
+            <source>1 Windows app didn't open in the last two weeks</source>
+            <translation>最近兩週有 1 個 Windows 應用程式未能開啟</translation>
+        </message>
+        <message numerus="yes">
+            <source>%n Windows apps didn't open in the last two weeks</source>
+            <translation>
+                <numerusform>最近兩週有 %n 個 Windows 應用程式未能開啟</numerusform>
+            </translation>
+        </message>
+        <message>
+            <source>%1 didn't open, and Windows mode never heard why</source>
+            <translation>%1 未能開啟，Windows 模式也不知道原因</translation>
+        </message>
+        <message>
+            <source>Windows mode was still being set up</source>
+            <translation>Windows 模式仍在設定中</translation>
+        </message>
+        <message>
+            <source>Windows mode was busy</source>
+            <translation>Windows 模式忙碌中</translation>
+        </message>
+        <message>
+            <source>Windows mode isn't set up on this PC</source>
+            <translation>這部電腦上未設定 Windows 模式</translation>
+        </message>
+        <message>
+            <source>Windows mode on this PC is set up for another account</source>
+            <translation>這部電腦上的 Windows 模式是為另一個帳戶設定的</translation>
+        </message>
+        <message>
+            <source>Windows couldn't start because this PC was short of free memory</source>
+            <translation>Windows 無法啟動，因為這部電腦的可用記憶體不足</translation>
+        </message>
+        <message>
+            <source>Windows couldn't start because this PC's disk was full</source>
+            <translation>Windows 無法啟動，因為這部電腦的磁碟已滿</translation>
+        </message>
+        <message>
+            <source>Windows couldn't start because virtualisation isn't available</source>
+            <translation>Windows 無法啟動，因為無法使用虛擬化</translation>
+        </message>
+        <message>
+            <source>The part of Wild OS that runs Windows didn't answer</source>
+            <translation>Wild OS 中執行 Windows 的部分沒有回應</translation>
+        </message>
+        <message>
+            <source>Windows couldn't start because Wild OS was using its drive</source>
+            <translation>Windows 無法啟動，因為 Wild OS 正在使用其磁碟機</translation>
+        </message>
+        <message>
+            <source>Windows started but stopped responding</source>
+            <translation>Windows 已啟動，但停止回應</translation>
+        </message>
+        <message>
+            <source>Windows started but didn't let Wild OS connect</source>
+            <translation>Windows 已啟動，但不允許 Wild OS 連線</translation>
+        </message>
+        <message>
+            <source>Windows took too long to start</source>
+            <translation>Windows 啟動時間過長</translation>
+        </message>
+        <message>
+            <source>Windows couldn't start</source>
+            <translation>Windows 無法啟動</translation>
+        </message>
+        <message>
+            <source>Windows mode didn't answer</source>
+            <translation>Windows 模式沒有回應</translation>
+        </message>
+        <message>
+            <source>Windows mode couldn't sign in to Windows</source>
+            <translation>Windows 模式無法登入 Windows</translation>
+        </message>
+        <message>
+            <source>Windows didn't accept Windows mode's sign-in</source>
+            <translation>Windows 未接受 Windows 模式的登入</translation>
+        </message>
+        <message>
+            <source>Wild OS couldn't connect to Windows</source>
+            <translation>Wild OS 無法連線到 Windows</translation>
+        </message>
+        <message>
+            <source>Wild OS couldn't open the window for %1</source>
+            <translation>Wild OS 無法開啟 %1 的視窗</translation>
+        </message>
+        <message>
+            <source>Windows couldn't start %1</source>
+            <translation>Windows 無法啟動 %1</translation>
+        </message>
+        <message>
+            <source>Windows signed in but wasn't ready to open %1 in time</source>
+            <translation>Windows 已登入，但未能及時準備好開啟 %1</translation>
+        </message>
+        <message>
+            <source>%1, %2</source>
+            <translation>%1，%2</translation>
+        </message>
+        <message>
+            <source>A Windows app</source>
+            <translation>一個 Windows 應用程式</translation>
+        </message>
+        <message>
+            <source>Details copied. Paste them into your report.</source>
+            <translation>詳細資料已複製。請將其貼到你的報告中。</translation>
+        </message>
+        <message>
+            <source>Copy details</source>
+            <translation>複製詳細資料</translation>
+        </message>
+        <message>
+            <source>Copy the details of %1 not opening</source>
+            <translation>複製 %1 未能開啟的詳細資料</translation>
+        </message>
+        <message>
+            <source>Send a report</source>
+            <translation>傳送報告</translation>
+        </message>
+        <message>
+            <source>Report a problem isn't installed on this PC.</source>
+            <translation>這部電腦上未安裝「回報問題」。</translation>
         </message>
     </context>
     <context>

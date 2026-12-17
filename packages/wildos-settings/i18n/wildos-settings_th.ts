@@ -22585,6 +22585,14 @@
             <source>%1 MB</source>
             <translation>%1 MB</translation>
         </message>
+        <message>
+            <source>That launch isn't recorded.</source>
+            <translation>ไม่มีการบันทึกการเปิดครั้งนั้น</translation>
+        </message>
+        <message>
+            <source>The details couldn't be read.</source>
+            <translation>ไม่สามารถอ่านรายละเอียดได้</translation>
+        </message>
     </context>
     <context>
         <name>WindowsModePage</name>
@@ -23455,6 +23463,132 @@
         <message>
             <source>%1 s</source>
             <translation>%1 วิ</translation>
+        </message>
+        <message>
+            <source>Recent problems</source>
+            <translation>ปัญหาล่าสุด</translation>
+        </message>
+        <message>
+            <source>1 Windows app didn't open in the last two weeks</source>
+            <translation>แอป Windows 1 แอปไม่เปิดในช่วงสองสัปดาห์ที่ผ่านมา</translation>
+        </message>
+        <message numerus="yes">
+            <source>%n Windows apps didn't open in the last two weeks</source>
+            <translation>
+                <numerusform>แอป Windows %n แอปไม่เปิดในช่วงสองสัปดาห์ที่ผ่านมา</numerusform>
+            </translation>
+        </message>
+        <message>
+            <source>%1 didn't open, and Windows mode never heard why</source>
+            <translation>%1 ไม่เปิด และโหมด Windows ไม่ทราบสาเหตุ</translation>
+        </message>
+        <message>
+            <source>Windows mode was still being set up</source>
+            <translation>โหมด Windows ยังตั้งค่าไม่เสร็จ</translation>
+        </message>
+        <message>
+            <source>Windows mode was busy</source>
+            <translation>โหมด Windows ไม่ว่าง</translation>
+        </message>
+        <message>
+            <source>Windows mode isn't set up on this PC</source>
+            <translation>ยังไม่ได้ตั้งค่าโหมด Windows บนพีซีเครื่องนี้</translation>
+        </message>
+        <message>
+            <source>Windows mode on this PC is set up for another account</source>
+            <translation>โหมด Windows บนพีซีเครื่องนี้ตั้งค่าไว้สำหรับบัญชีอื่น</translation>
+        </message>
+        <message>
+            <source>Windows couldn't start because this PC was short of free memory</source>
+            <translation>Windows เริ่มไม่ได้เพราะพีซีเครื่องนี้มีหน่วยความจำว่างไม่พอ</translation>
+        </message>
+        <message>
+            <source>Windows couldn't start because this PC's disk was full</source>
+            <translation>Windows เริ่มไม่ได้เพราะดิสก์ของพีซีเครื่องนี้เต็ม</translation>
+        </message>
+        <message>
+            <source>Windows couldn't start because virtualisation isn't available</source>
+            <translation>Windows เริ่มไม่ได้เพราะไม่มีการจำลองเสมือน</translation>
+        </message>
+        <message>
+            <source>The part of Wild OS that runs Windows didn't answer</source>
+            <translation>ส่วนของ Wild OS ที่เรียกใช้ Windows ไม่ตอบสนอง</translation>
+        </message>
+        <message>
+            <source>Windows couldn't start because Wild OS was using its drive</source>
+            <translation>Windows เริ่มไม่ได้เพราะ Wild OS กำลังใช้ไดรฟ์ของมันอยู่</translation>
+        </message>
+        <message>
+            <source>Windows started but stopped responding</source>
+            <translation>Windows เริ่มแล้วแต่หยุดตอบสนอง</translation>
+        </message>
+        <message>
+            <source>Windows started but didn't let Wild OS connect</source>
+            <translation>Windows เริ่มแล้วแต่ไม่อนุญาตให้ Wild OS เชื่อมต่อ</translation>
+        </message>
+        <message>
+            <source>Windows took too long to start</source>
+            <translation>Windows ใช้เวลาเริ่มนานเกินไป</translation>
+        </message>
+        <message>
+            <source>Windows couldn't start</source>
+            <translation>Windows เริ่มไม่ได้</translation>
+        </message>
+        <message>
+            <source>Windows mode didn't answer</source>
+            <translation>โหมด Windows ไม่ตอบสนอง</translation>
+        </message>
+        <message>
+            <source>Windows mode couldn't sign in to Windows</source>
+            <translation>โหมด Windows ลงชื่อเข้าใช้ Windows ไม่ได้</translation>
+        </message>
+        <message>
+            <source>Windows didn't accept Windows mode's sign-in</source>
+            <translation>Windows ไม่ยอมรับการลงชื่อเข้าใช้ของโหมด Windows</translation>
+        </message>
+        <message>
+            <source>Wild OS couldn't connect to Windows</source>
+            <translation>Wild OS เชื่อมต่อกับ Windows ไม่ได้</translation>
+        </message>
+        <message>
+            <source>Wild OS couldn't open the window for %1</source>
+            <translation>Wild OS เปิดหน้าต่างสำหรับ %1 ไม่ได้</translation>
+        </message>
+        <message>
+            <source>Windows couldn't start %1</source>
+            <translation>Windows เริ่ม %1 ไม่ได้</translation>
+        </message>
+        <message>
+            <source>Windows signed in but wasn't ready to open %1 in time</source>
+            <translation>Windows ลงชื่อเข้าใช้แล้วแต่ยังไม่พร้อมเปิด %1 ทันเวลา</translation>
+        </message>
+        <message>
+            <source>%1, %2</source>
+            <translation>%1, %2</translation>
+        </message>
+        <message>
+            <source>A Windows app</source>
+            <translation>แอป Windows</translation>
+        </message>
+        <message>
+            <source>Details copied. Paste them into your report.</source>
+            <translation>คัดลอกรายละเอียดแล้ว วางลงในรายงานของคุณ</translation>
+        </message>
+        <message>
+            <source>Copy details</source>
+            <translation>คัดลอกรายละเอียด</translation>
+        </message>
+        <message>
+            <source>Copy the details of %1 not opening</source>
+            <translation>คัดลอกรายละเอียดของ %1 ที่ไม่เปิด</translation>
+        </message>
+        <message>
+            <source>Send a report</source>
+            <translation>ส่งรายงาน</translation>
+        </message>
+        <message>
+            <source>Report a problem isn't installed on this PC.</source>
+            <translation>ไม่ได้ติดตั้งรายงานปัญหาบนพีซีเครื่องนี้</translation>
         </message>
     </context>
     <context>

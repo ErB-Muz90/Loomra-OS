@@ -1,3 +1,17 @@
+wildos-settings (0.1.239) trixie; urgency=medium
+
+  * Settings > Windows apps > Windows mode lists recent problems: each
+    Windows app that didn't open in the last two weeks, when, and why in
+    plain words (#237). Copy details puts that launch's whole timeline on
+    the clipboard, without the account or PC name, and Send a report
+    opens Report a problem with Windows mode chosen. The last app opened
+    and where its time went are still there underneath. The card opens by
+    itself after Details on a notification that said an app didn't open.
+  * History counts a Windows app's start of Windows that failed as
+    "Windows mode couldn't start", as it does for the taskbar's Start.
+
+ -- Wild OS Developers <dev@wildos.io>  Thu, 17 Dec 2026 16:56:01 +0000
+
 wildos-settings (0.1.238) trixie; urgency=medium
 
   * The Night light page shows a change as soon as a switch, slider or

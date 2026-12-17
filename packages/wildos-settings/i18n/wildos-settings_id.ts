@@ -22585,6 +22585,14 @@
             <source>%1 MB</source>
             <translation>%1 MB</translation>
         </message>
+        <message>
+            <source>That launch isn't recorded.</source>
+            <translation>Peluncuran itu tidak tercatat.</translation>
+        </message>
+        <message>
+            <source>The details couldn't be read.</source>
+            <translation>Detail tidak dapat dibaca.</translation>
+        </message>
     </context>
     <context>
         <name>WindowsModePage</name>
@@ -23455,6 +23463,132 @@
         <message>
             <source>%1 s</source>
             <translation>%1 dtk</translation>
+        </message>
+        <message>
+            <source>Recent problems</source>
+            <translation>Masalah terbaru</translation>
+        </message>
+        <message>
+            <source>1 Windows app didn't open in the last two weeks</source>
+            <translation>1 aplikasi Windows tidak terbuka dalam dua minggu terakhir</translation>
+        </message>
+        <message numerus="yes">
+            <source>%n Windows apps didn't open in the last two weeks</source>
+            <translation>
+                <numerusform>%n aplikasi Windows tidak terbuka dalam dua minggu terakhir</numerusform>
+            </translation>
+        </message>
+        <message>
+            <source>%1 didn't open, and Windows mode never heard why</source>
+            <translation>%1 tidak terbuka, dan Mode Windows tidak pernah tahu sebabnya</translation>
+        </message>
+        <message>
+            <source>Windows mode was still being set up</source>
+            <translation>Mode Windows masih disiapkan</translation>
+        </message>
+        <message>
+            <source>Windows mode was busy</source>
+            <translation>Mode Windows sedang sibuk</translation>
+        </message>
+        <message>
+            <source>Windows mode isn't set up on this PC</source>
+            <translation>Mode Windows belum disiapkan di PC ini</translation>
+        </message>
+        <message>
+            <source>Windows mode on this PC is set up for another account</source>
+            <translation>Mode Windows di PC ini disiapkan untuk akun lain</translation>
+        </message>
+        <message>
+            <source>Windows couldn't start because this PC was short of free memory</source>
+            <translation>Windows tidak dapat dimulai karena memori kosong PC ini kurang</translation>
+        </message>
+        <message>
+            <source>Windows couldn't start because this PC's disk was full</source>
+            <translation>Windows tidak dapat dimulai karena disk PC ini penuh</translation>
+        </message>
+        <message>
+            <source>Windows couldn't start because virtualisation isn't available</source>
+            <translation>Windows tidak dapat dimulai karena virtualisasi tidak tersedia</translation>
+        </message>
+        <message>
+            <source>The part of Wild OS that runs Windows didn't answer</source>
+            <translation>Bagian Wild OS yang menjalankan Windows tidak merespons</translation>
+        </message>
+        <message>
+            <source>Windows couldn't start because Wild OS was using its drive</source>
+            <translation>Windows tidak dapat dimulai karena Wild OS sedang menggunakan drive-nya</translation>
+        </message>
+        <message>
+            <source>Windows started but stopped responding</source>
+            <translation>Windows dimulai, tetapi berhenti merespons</translation>
+        </message>
+        <message>
+            <source>Windows started but didn't let Wild OS connect</source>
+            <translation>Windows dimulai, tetapi tidak mengizinkan Wild OS terhubung</translation>
+        </message>
+        <message>
+            <source>Windows took too long to start</source>
+            <translation>Windows terlalu lama dimulai</translation>
+        </message>
+        <message>
+            <source>Windows couldn't start</source>
+            <translation>Windows tidak dapat dimulai</translation>
+        </message>
+        <message>
+            <source>Windows mode didn't answer</source>
+            <translation>Mode Windows tidak merespons</translation>
+        </message>
+        <message>
+            <source>Windows mode couldn't sign in to Windows</source>
+            <translation>Mode Windows tidak dapat masuk ke Windows</translation>
+        </message>
+        <message>
+            <source>Windows didn't accept Windows mode's sign-in</source>
+            <translation>Windows tidak menerima proses masuk Mode Windows</translation>
+        </message>
+        <message>
+            <source>Wild OS couldn't connect to Windows</source>
+            <translation>Wild OS tidak dapat terhubung ke Windows</translation>
+        </message>
+        <message>
+            <source>Wild OS couldn't open the window for %1</source>
+            <translation>Wild OS tidak dapat membuka jendela untuk %1</translation>
+        </message>
+        <message>
+            <source>Windows couldn't start %1</source>
+            <translation>Windows tidak dapat memulai %1</translation>
+        </message>
+        <message>
+            <source>Windows signed in but wasn't ready to open %1 in time</source>
+            <translation>Windows sudah masuk, tetapi belum siap membuka %1 tepat waktu</translation>
+        </message>
+        <message>
+            <source>%1, %2</source>
+            <translation>%1, %2</translation>
+        </message>
+        <message>
+            <source>A Windows app</source>
+            <translation>Aplikasi Windows</translation>
+        </message>
+        <message>
+            <source>Details copied. Paste them into your report.</source>
+            <translation>Detail disalin. Tempelkan ke laporan Anda.</translation>
+        </message>
+        <message>
+            <source>Copy details</source>
+            <translation>Salin detail</translation>
+        </message>
+        <message>
+            <source>Copy the details of %1 not opening</source>
+            <translation>Salin detail %1 yang tidak terbuka</translation>
+        </message>
+        <message>
+            <source>Send a report</source>
+            <translation>Kirim laporan</translation>
+        </message>
+        <message>
+            <source>Report a problem isn't installed on this PC.</source>
+            <translation>Laporkan masalah tidak terpasang di PC ini.</translation>
         </message>
     </context>
     <context>

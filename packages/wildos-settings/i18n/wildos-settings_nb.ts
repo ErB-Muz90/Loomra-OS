@@ -22600,6 +22600,14 @@
             <source>%1 MB</source>
             <translation>%1 MB</translation>
         </message>
+        <message>
+            <source>That launch isn't recorded.</source>
+            <translation>Den oppstarten er ikke registrert.</translation>
+        </message>
+        <message>
+            <source>The details couldn't be read.</source>
+            <translation>Detaljene kunne ikke leses.</translation>
+        </message>
     </context>
     <context>
         <name>WindowsModePage</name>
@@ -23470,6 +23478,133 @@
         <message>
             <source>%1 s</source>
             <translation>%1 s</translation>
+        </message>
+        <message>
+            <source>Recent problems</source>
+            <translation>Nylige problemer</translation>
+        </message>
+        <message>
+            <source>1 Windows app didn't open in the last two weeks</source>
+            <translation>1 Windows-app åpnet seg ikke de siste to ukene</translation>
+        </message>
+        <message numerus="yes">
+            <source>%n Windows apps didn't open in the last two weeks</source>
+            <translation>
+                <numerusform>%n Windows-app åpnet seg ikke de siste to ukene</numerusform>
+                <numerusform>%n Windows-apper åpnet seg ikke de siste to ukene</numerusform>
+            </translation>
+        </message>
+        <message>
+            <source>%1 didn't open, and Windows mode never heard why</source>
+            <translation>%1 åpnet seg ikke, og Windows-modus fikk aldri vite hvorfor</translation>
+        </message>
+        <message>
+            <source>Windows mode was still being set up</source>
+            <translation>Windows-modus ble fortsatt satt opp</translation>
+        </message>
+        <message>
+            <source>Windows mode was busy</source>
+            <translation>Windows-modus var opptatt</translation>
+        </message>
+        <message>
+            <source>Windows mode isn't set up on this PC</source>
+            <translation>Windows-modus er ikke satt opp på denne PC-en</translation>
+        </message>
+        <message>
+            <source>Windows mode on this PC is set up for another account</source>
+            <translation>Windows-modus på denne PC-en er satt opp for en annen konto</translation>
+        </message>
+        <message>
+            <source>Windows couldn't start because this PC was short of free memory</source>
+            <translation>Windows kunne ikke starte fordi denne PC-en hadde for lite ledig minne</translation>
+        </message>
+        <message>
+            <source>Windows couldn't start because this PC's disk was full</source>
+            <translation>Windows kunne ikke starte fordi disken på denne PC-en var full</translation>
+        </message>
+        <message>
+            <source>Windows couldn't start because virtualisation isn't available</source>
+            <translation>Windows kunne ikke starte fordi virtualisering ikke er tilgjengelig</translation>
+        </message>
+        <message>
+            <source>The part of Wild OS that runs Windows didn't answer</source>
+            <translation>Den delen av Wild OS som kjører Windows, svarte ikke</translation>
+        </message>
+        <message>
+            <source>Windows couldn't start because Wild OS was using its drive</source>
+            <translation>Windows kunne ikke starte fordi Wild OS brukte stasjonen</translation>
+        </message>
+        <message>
+            <source>Windows started but stopped responding</source>
+            <translation>Windows startet, men sluttet å svare</translation>
+        </message>
+        <message>
+            <source>Windows started but didn't let Wild OS connect</source>
+            <translation>Windows startet, men lot ikke Wild OS koble til</translation>
+        </message>
+        <message>
+            <source>Windows took too long to start</source>
+            <translation>Windows brukte for lang tid på å starte</translation>
+        </message>
+        <message>
+            <source>Windows couldn't start</source>
+            <translation>Windows kunne ikke starte</translation>
+        </message>
+        <message>
+            <source>Windows mode didn't answer</source>
+            <translation>Windows-modus svarte ikke</translation>
+        </message>
+        <message>
+            <source>Windows mode couldn't sign in to Windows</source>
+            <translation>Windows-modus kunne ikke logge på Windows</translation>
+        </message>
+        <message>
+            <source>Windows didn't accept Windows mode's sign-in</source>
+            <translation>Windows godtok ikke påloggingen fra Windows-modus</translation>
+        </message>
+        <message>
+            <source>Wild OS couldn't connect to Windows</source>
+            <translation>Wild OS kunne ikke koble til Windows</translation>
+        </message>
+        <message>
+            <source>Wild OS couldn't open the window for %1</source>
+            <translation>Wild OS kunne ikke åpne vinduet for %1</translation>
+        </message>
+        <message>
+            <source>Windows couldn't start %1</source>
+            <translation>Windows kunne ikke starte %1</translation>
+        </message>
+        <message>
+            <source>Windows signed in but wasn't ready to open %1 in time</source>
+            <translation>Windows ble logget på, men var ikke klar til å åpne %1 i tide</translation>
+        </message>
+        <message>
+            <source>%1, %2</source>
+            <translation>%1, %2</translation>
+        </message>
+        <message>
+            <source>A Windows app</source>
+            <translation>En Windows-app</translation>
+        </message>
+        <message>
+            <source>Details copied. Paste them into your report.</source>
+            <translation>Detaljene er kopiert. Lim dem inn i rapporten din.</translation>
+        </message>
+        <message>
+            <source>Copy details</source>
+            <translation>Kopier detaljer</translation>
+        </message>
+        <message>
+            <source>Copy the details of %1 not opening</source>
+            <translation>Kopier detaljene om at %1 ikke åpnet seg</translation>
+        </message>
+        <message>
+            <source>Send a report</source>
+            <translation>Send en rapport</translation>
+        </message>
+        <message>
+            <source>Report a problem isn't installed on this PC.</source>
+            <translation>Rapporter et problem er ikke installert på denne PC-en.</translation>
         </message>
     </context>
     <context>

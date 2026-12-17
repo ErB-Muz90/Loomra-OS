@@ -22660,6 +22660,14 @@
             <source>%1 MB</source>
             <translation>%1 MB</translation>
         </message>
+        <message>
+            <source>That launch isn't recorded.</source>
+            <translation>لم يتم تسجيل ذلك التشغيل.</translation>
+        </message>
+        <message>
+            <source>The details couldn't be read.</source>
+            <translation>تعذرت قراءة التفاصيل.</translation>
+        </message>
     </context>
     <context>
         <name>WindowsModePage</name>
@@ -23530,6 +23538,137 @@
         <message>
             <source>%1 s</source>
             <translation>%1 ث</translation>
+        </message>
+        <message>
+            <source>Recent problems</source>
+            <translation>المشاكل الأخيرة</translation>
+        </message>
+        <message>
+            <source>1 Windows app didn't open in the last two weeks</source>
+            <translation>لم يُفتح تطبيق Windows واحد خلال الأسبوعين الماضيين</translation>
+        </message>
+        <message numerus="yes">
+            <source>%n Windows apps didn't open in the last two weeks</source>
+            <translation>
+                <numerusform>لم يُفتح %n تطبيق من تطبيقات Windows خلال الأسبوعين الماضيين</numerusform>
+                <numerusform>لم يُفتح %n تطبيق من تطبيقات Windows خلال الأسبوعين الماضيين</numerusform>
+                <numerusform>لم يُفتح %n تطبيقان من تطبيقات Windows خلال الأسبوعين الماضيين</numerusform>
+                <numerusform>لم تُفتح %n تطبيقات من تطبيقات Windows خلال الأسبوعين الماضيين</numerusform>
+                <numerusform>لم يُفتح %n تطبيقًا من تطبيقات Windows خلال الأسبوعين الماضيين</numerusform>
+                <numerusform>لم يُفتح %n تطبيق من تطبيقات Windows خلال الأسبوعين الماضيين</numerusform>
+            </translation>
+        </message>
+        <message>
+            <source>%1 didn't open, and Windows mode never heard why</source>
+            <translation>لم يُفتح %1، ولم يعرف وضع Windows السبب أبدًا</translation>
+        </message>
+        <message>
+            <source>Windows mode was still being set up</source>
+            <translation>كان وضع Windows لا يزال قيد الإعداد</translation>
+        </message>
+        <message>
+            <source>Windows mode was busy</source>
+            <translation>كان وضع Windows مشغولًا</translation>
+        </message>
+        <message>
+            <source>Windows mode isn't set up on this PC</source>
+            <translation>وضع Windows غير مُعد على هذا الكمبيوتر</translation>
+        </message>
+        <message>
+            <source>Windows mode on this PC is set up for another account</source>
+            <translation>وضع Windows على هذا الكمبيوتر مُعد لحساب آخر</translation>
+        </message>
+        <message>
+            <source>Windows couldn't start because this PC was short of free memory</source>
+            <translation>تعذر بدء Windows لأن ذاكرة هذا الكمبيوتر الحرة كانت قليلة</translation>
+        </message>
+        <message>
+            <source>Windows couldn't start because this PC's disk was full</source>
+            <translation>تعذر بدء Windows لأن قرص هذا الكمبيوتر كان ممتلئًا</translation>
+        </message>
+        <message>
+            <source>Windows couldn't start because virtualisation isn't available</source>
+            <translation>تعذر بدء Windows لأن المحاكاة الافتراضية غير متوفرة</translation>
+        </message>
+        <message>
+            <source>The part of Wild OS that runs Windows didn't answer</source>
+            <translation>لم يستجب الجزء من Wild OS الذي يشغّل Windows</translation>
+        </message>
+        <message>
+            <source>Windows couldn't start because Wild OS was using its drive</source>
+            <translation>تعذر بدء Windows لأن Wild OS كان يستخدم محرك الأقراص</translation>
+        </message>
+        <message>
+            <source>Windows started but stopped responding</source>
+            <translation>بدأ Windows لكنه توقف عن الاستجابة</translation>
+        </message>
+        <message>
+            <source>Windows started but didn't let Wild OS connect</source>
+            <translation>بدأ Windows لكنه لم يسمح لـ Wild OS بالاتصال</translation>
+        </message>
+        <message>
+            <source>Windows took too long to start</source>
+            <translation>استغرق بدء Windows وقتًا طويلًا</translation>
+        </message>
+        <message>
+            <source>Windows couldn't start</source>
+            <translation>تعذر بدء Windows</translation>
+        </message>
+        <message>
+            <source>Windows mode didn't answer</source>
+            <translation>لم يستجب وضع Windows</translation>
+        </message>
+        <message>
+            <source>Windows mode couldn't sign in to Windows</source>
+            <translation>تعذر على وضع Windows تسجيل الدخول إلى Windows</translation>
+        </message>
+        <message>
+            <source>Windows didn't accept Windows mode's sign-in</source>
+            <translation>لم يقبل Windows تسجيل دخول وضع Windows</translation>
+        </message>
+        <message>
+            <source>Wild OS couldn't connect to Windows</source>
+            <translation>تعذر على Wild OS الاتصال بـ Windows</translation>
+        </message>
+        <message>
+            <source>Wild OS couldn't open the window for %1</source>
+            <translation>تعذر على Wild OS فتح نافذة %1</translation>
+        </message>
+        <message>
+            <source>Windows couldn't start %1</source>
+            <translation>تعذر على Windows بدء %1</translation>
+        </message>
+        <message>
+            <source>Windows signed in but wasn't ready to open %1 in time</source>
+            <translation>سجّل Windows الدخول لكنه لم يكن جاهزًا لفتح %1 في الوقت المناسب</translation>
+        </message>
+        <message>
+            <source>%1, %2</source>
+            <translation>%1، %2</translation>
+        </message>
+        <message>
+            <source>A Windows app</source>
+            <translation>تطبيق Windows</translation>
+        </message>
+        <message>
+            <source>Details copied. Paste them into your report.</source>
+            <translation>تم نسخ التفاصيل. الصقها في بلاغك.</translation>
+        </message>
+        <message>
+            <source>Copy details</source>
+            <translation>نسخ التفاصيل</translation>
+        </message>
+        <message>
+            <source>Copy the details of %1 not opening</source>
+            <translation>نسخ تفاصيل عدم فتح %1</translation>
+        </message>
+        <message>
+            <source>Send a report</source>
+            <translation>إرسال بلاغ</translation>
+        </message>
+        <message>
+            <source>Report a problem isn't installed on this PC.</source>
+            <translation>الإبلاغ عن مشكلة غير مثبّت على هذا الكمبيوتر.</translation>
         </message>
     </context>
     <context>
