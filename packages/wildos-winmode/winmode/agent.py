@@ -22,7 +22,7 @@ import time
 
 from gi.repository import Gio, GLib
 
-from . import config, dbusutil, documents, launchers, launchlog, msdl, paths, rdp, theme, xsmp
+from . import config, dbusutil, documents, launchers, launchlog, msdl, paths, problems, rdp, theme, xsmp
 
 XML = """
 <node>
@@ -327,6 +327,8 @@ class Agent:
         # This PC's usual time for each stage of a launch, by starting point.
         self.learned = launchlog.learn(launches)
         self.last_launch = launches[-1] if launches else None
+        # Settings' recent problems: the last failed launches (#237).
+        self.problems = problems.recent(launches)
         self.last_app = None
         self.refreshed = False
         # A connection opened ahead of the first app, with none in it, and
@@ -773,7 +775,11 @@ class Agent:
             waiting = [launch for launch in self.pending.values() if not launch["result"] and launch["stage"]]
             for launch in waiting:
                 if now - launch["t0"] > LAUNCH_FORGET_S:
+                    # Recorded, so a launch that never came to anything
+                    # still shows in Settings' recent problems (#237).
                     self.launch_log(launch, "no result from wildos-rdp; forgotten")
+                    self.finish_launch(launch, "failed", "no_result",
+                                       error=f"no result from wildos-rdp after {LAUNCH_FORGET_S // 60} min")
                     self.pending.pop(launch["id"], None)
                 else:
                     self.send_stage(launch)
@@ -832,9 +838,29 @@ class Agent:
                 self.launch_log(launch, "cancelled before Windows was awake; not started")
                 item[5]("")
 
-    def finish_launch(self, launch, result, reason="", window_id=0, seconds=None, message=""):
+    def fail(self, launch, kind, error="", stage=""):
+        """Why a launch is about to fail, for its record: set before its
+        done(message) runs (#237)."""
+        if launch:
+            launch["failure"] = {"kind": kind, "error": problems.short(error), "stage": stage}
+
+    def connection_problem(self):
+        """(kind, line) from the end of the connection's log, when FreeRDP
+        said why it gave up."""
+        path = getattr(self.conn, "log_path", "")
+        try:
+            with open(path, "rb") as f:
+                f.seek(max(0, os.path.getsize(path) - 16384))
+                return problems.connection_error(f.read().decode("utf-8", "replace"))
+        except (OSError, TypeError):
+            return None, ""
+
+    def finish_launch(self, launch, result, reason="", window_id=0, seconds=None, message="", error="", stage=""):
         """The launch's result, recorded. A later one (failed, then the app
-        showed after all) is recorded again and counts instead."""
+        showed after all) is recorded again and counts instead. A failure
+        is recorded with its kind (reason), the stage it was at, the error
+        behind it when known, and the sentence the person was shown, and
+        is said in the journal too (#237)."""
         now = time.monotonic()
         again = launch["result"] is not None
         # Only the app showing after all changes a result: a second failure
@@ -850,16 +876,28 @@ class Agent:
             if window_id:
                 out["window"] = int(window_id)
         else:
+            if reason == "connection_lost" and not error:
+                # FreeRDP's log says more than "it ended": a refused sign-in
+                # or a connection that never got through.
+                kind, line = self.connection_problem()
+                if kind:
+                    reason, error = kind, line
             out["reason"] = reason or "unknown"
             out["ended"] = round(now - launch["t0"], 3)
-            if message:
-                out["message"] = message
+            out["failed_stage"] = stage or launch["stage"] or ""
+            out["message"] = message or problems.sentence(out["reason"], launch["name"])
+            if error:
+                out["error"] = problems.short(error)
         if isinstance(seconds, (int, float)) and seconds >= 0:
             out["rdp_seconds"] = round(seconds, 3)
         if again:
             out["supersedes"] = True
         out["state"] = launch_state(out)
-        self.launch_log(launch, "result", result, reason or "", f"window {int(window_id):08x}" if window_id else "")
+        if result == "visible":
+            self.launch_log(launch, "result", result, f"window {int(window_id):08x}" if window_id else "")
+        else:
+            self.launch_log(launch, "result", result, out["reason"], "at", out["failed_stage"] or "-",
+                            *([f"error: {out['error']}"] if out.get("error") else []), f"said: {out['message']}")
         self.last_launch = out
         self.hide_starting()
         self.watched = [w for w in self.watched if w.get("launch") != launch["id"]]
@@ -875,6 +913,8 @@ class Agent:
             except OSError:
                 pass
             self.learned = launchlog.learn(launchlog.read(path))
+        if result != "visible" or again:
+            self.problems = problems.recent(launchlog.read(path))
         for lid, other in list(self.pending.items()):
             if other["done_at"] and now - other["done_at"] > RESULT_KEEP_S:
                 del self.pending[lid]
@@ -1016,7 +1056,9 @@ class Agent:
             if message:
                 self.hide_starting()
                 self.close_app_window(window)
-                self.finish_launch(launch, "failed", "not_started", message=message)
+                failure = launch.get("failure") or {}
+                self.finish_launch(launch, "failed", failure.get("kind") or "not_started", message=message,
+                                   error=failure.get("error", ""), stage=failure.get("stage", ""))
             finish(message)
 
         self.queue.append((path, args, name, app_id, started, done, launch["id"]))
@@ -1105,7 +1147,7 @@ class Agent:
         launch["retried"] = True
         self.launch_log(launch, "try again")
         self.ended_launches = [w for w in self.ended_launches if w.get("launch") != lid]
-        self.launch(launch["path"], launch["args"], launch["name"], launch["app_id"], lambda message: None)
+        self.launch(launch["path"], launch["args"], launch["name"], launch["app_id"], self.tell_failure)
 
     def remote_retry(self, token):
         """Try again from a wildos-rdp that doesn't send LaunchAction: the same
@@ -1121,7 +1163,7 @@ class Agent:
                     if launch:
                         launch["retried"] = True
                     self.remote.cancel(token)
-                    self.launch(w["path"], w["args"], w["name"], w["app_id"], lambda message: None)
+                    self.launch(w["path"], w["args"], w["name"], w["app_id"], self.tell_failure)
                     return False
             return False
         GLib.timeout_add(300, later)
@@ -1155,9 +1197,15 @@ class Agent:
                     launch["info"]["wake_stages"] = reply["stages"]
                 self.mark(launch, "woke", now=now)
             if not reply.get("ok"):
+                if reply.get("unanswered"):
+                    kind = "service_not_answering"
+                else:
+                    kind = reply.get("kind") or problems.kind_of(reply.get("error"))
+                message = reply.get("message") or problems.sentence(kind)
                 for item in pending:
-                    item[5](reply.get("message") or "Windows mode couldn't start. Try again, or restart the PC.")
-                log(f"launch={lid}" if lid else "", "wake failed:", reply.get("error"))
+                    self.fail(self.pending.get(item[6]), kind, reply.get("error", ""), reply.get("stage", ""))
+                    item[5](message)
+                log(f"launch={lid}" if lid else "", f"wake failed: {kind} at {reply.get('stage') or '-'}:", reply.get("error"))
                 return
             if self.conn.open:
                 for item in pending:
@@ -1325,7 +1373,11 @@ class Agent:
                     GLib.timeout_add(250, lambda: (attempt(), False)[1])
                 else:
                     log(f"launch={lid or '-'}", "launch failed:", reply)
-                    done("That Windows app didn't open. Try again.")
+                    waited = reply.get("error") in ("no-session", "not-connected", "timeout")
+                    self.fail(launch, "session_timeout" if waited else "launch_failed",
+                              (f"still {reply.get('error')} after {SESSION_WAIT} s" if waited else json.dumps(reply)),
+                              "signing_in" if waited else "opening")
+                    done(problems.sentence("session_timeout" if waited else "launch_failed", name))
             self.call_json("Launch", (path, args, ""), "(sass)", got, timeout=110)
         attempt()
 
@@ -1641,8 +1693,11 @@ class Agent:
         if not pending:
             return
         if not signs_in(creds):
+            why = creds.get("error") or creds.get("message") or "no password in the keyring or from the system service"
+            log("no password to sign in with:", why)
             for item in pending:
-                item[5]("Windows mode couldn't sign in to Windows. Restart the PC, then try again.")
+                self.fail(self.pending.get(item[6]), "no_password", why, "signing_in")
+                item[5](problems.sentence("no_password"))
             return
         path, args, name, app_id, started, done, lid = pending[0]
         launch = self.pending.get(lid)
@@ -1654,6 +1709,7 @@ class Agent:
         try:
             self.conn.start(rdp_args, creds["password"])
         except OSError as e:
+            self.fail(launch, "client_failed", f"wildos-rdp: {e}", "signing_in")
             done(f"Windows mode couldn't open {name}. ({e.strerror})")
             return
         self.set_stage(launch, "signing_in")
@@ -1711,6 +1767,9 @@ class Agent:
             # Settings' "Last app opened in X s", with its stages:
             # {launch, app, result, reason, seconds, from, at, stages: [{stage, seconds}]}.
             "lastLaunchSummary": launchlog.summary(self.last_launch),
+            # Settings' "Recent problems", newest first: [{launch, app, at,
+            # reason, stage, message}] (problems.recent).
+            "recentProblems": getattr(self, "problems", []),
             "lastHostAction": h.get("last"),
             # For the taskbar's Windows mode panel.
             "starting": self.waking or self.starting is not None,
@@ -1976,7 +2035,7 @@ class Agent:
         def finished(reply):
             self.refresh_host()
             if not reply.get("ok"):
-                log(action, "failed:", reply.get("error"))
+                log(action, "failed:", reply.get("kind") or "-", "at", reply.get("stage") or "-", reply.get("error"))
                 done(reply.get("message") or failed.get(action, "That didn't work.") + " Try again, or restart the PC.")
                 return
             if action in ("resume", "start", "restart"):
@@ -2191,6 +2250,13 @@ class Agent:
         if any(i == "word" for i, _ in apps):
             actions.append(("open-word", "Open Word", open_word))
         self.notify_actions("Windows mode is ready", body, actions)
+
+    def tell_failure(self, message):
+        """A launch the agent started itself (Try again on a loading window)
+        that failed: no command is waiting to say so, so the agent does,
+        with Details as the command's own notification has (#237)."""
+        if message:
+            self.notify_actions("Windows mode", message, [("details", "Details", lambda: self.remote_details(0))])
 
     def notify(self, text):
         self.session.call("org.freedesktop.Notifications", "/org/freedesktop/Notifications", "org.freedesktop.Notifications", "Notify",

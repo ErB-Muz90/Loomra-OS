@@ -26,10 +26,13 @@ agent itself.
                                            Intel graphics by its address
   wildos-winmode launch-stats [--check]    launch times by state, 50th and 95th percentile;
                                            --check fails when a 95th percentile misses its target
-  wildos-winmode timeline [last|<id>|<n>]  one launch from both sides, in time order: the agent's
-                                           record, its own log, wildos-rdp's and the system
-                                           service's lines with that launch's id; a number goes
-                                           that many launches back (1 is the last)
+  wildos-winmode timeline [--redact] [last|<id>|<n>]  one launch from both sides, in time order:
+                                           the agent's record, its own log, wildos-rdp's and the
+                                           system service's lines with that launch's id; a number
+                                           goes that many launches back (1 is the last); --redact
+                                           takes out the account, PC name and home folder (for
+                                           Settings' Copy details)
+  wildos-winmode problems                  the recent launches that failed, newest first, as JSON
   wildos-winmode check-iso <file>          whether a Windows 11 ISO can be used instead of the download
   wildos-winmode install-guest             put this package's wild-guest into Windows
   wildos-winmode guest '<json>'            send wild-guest one request (troubleshooting)
@@ -40,11 +43,12 @@ import os
 import shutil
 import subprocess
 import sys
+import time
 from urllib.parse import unquote, urlparse
 
 from gi.repository import Gio, GLib
 
-from . import config, launchers, launchlog
+from . import config, launchers, launchlog, problems
 
 
 def call(bus_type, interface, method, args=None, signature=None, timeout=600):
@@ -86,6 +90,76 @@ def tell(sentence):
         subprocess.run(["notify-send", "--app-name=Windows mode", "--icon=wildos-windows-app", "Windows mode", sentence])
 
 
+# The notification of a launch that failed, with Details that opens
+# Settings > Windows mode, whose recent problems has this one at the top.
+# notify-send waits for the click, so it waits on its own, after this
+# command has ended.
+DETAILS_SCRIPT = (
+    'a=$(notify-send --app-name="Windows mode" --icon=wildos-windows-app --hint=string:desktop-entry:org.wildos.winmode '
+    '--action=details="$2" "$3" "$1")\n'
+    '[ "$a" = details ] && exec wildos-settings --page windowsmode\n'
+)
+
+
+def tell_failure(sentence, record=None):
+    """A launch's failure: its sentence, and a Details button when the
+    failure was recorded (#237)."""
+    print(sentence, file=sys.stderr)
+    if record and record.get("launch"):
+        print(f"Details: wildos-winmode timeline {record['launch']}", file=sys.stderr)
+    if not shutil.which("notify-send"):
+        return
+    if not record or not shutil.which("wildos-settings"):
+        tell_quietly(sentence)
+        return
+    title = "Windows mode"
+    if record.get("name"):
+        title = f"{record['name']} didn't open"
+    try:
+        subprocess.Popen(["sh", "-c", DETAILS_SCRIPT, "sh", sentence, "Details", title], start_new_session=True,
+                         stdin=subprocess.DEVNULL, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+    except OSError:
+        tell_quietly(sentence)
+
+
+def tell_quietly(sentence):
+    subprocess.run(["notify-send", "--app-name=Windows mode", "--icon=wildos-windows-app", "Windows mode", sentence])
+
+
+def failure_record(sentence, path=None, within=300):
+    """The agent's record of the launch that just failed with this
+    sentence: written before it answered."""
+    path = path or os.path.join(config.user_data_dir(), "launches.jsonl")
+    now = time.time()
+    for rec in reversed(launchlog.read(path, tail=64 * 1024)):
+        if rec.get("result") != "failed":
+            continue
+        try:
+            when = time.mktime(time.strptime(rec.get("at") or "", "%Y-%m-%dT%H:%M:%S"))
+        except ValueError:
+            continue
+        if now - when > within:
+            return None
+        if rec.get("message") == sentence:
+            return rec
+    return None
+
+
+def record_unanswered(app, error, path=None):
+    """The agent didn't answer a launch at all, so it couldn't record it:
+    this command does, so the failure is in Settings' recent problems and
+    reports too."""
+    path = path or os.path.join(config.user_data_dir(), "launches.jsonl")
+    rec = {"launch": os.urandom(4).hex(), "app": app, "name": app, "result": "failed", "reason": "agent_not_answering",
+           "failed_stage": "checking", "error": problems.short(error), "message": problems.sentence("agent_not_answering"),
+           "at": time.strftime("%Y-%m-%dT%H:%M:%S"), "ended": 0}
+    try:
+        launchlog.append(path, rec)
+    except OSError:
+        return None
+    return rec
+
+
 def cmd_launch(app, files):
     files = [local_path(f) for f in files]
     outside = agent("OutsideSharedFolders", (files,), "(as)") if files else []
@@ -102,9 +176,14 @@ def cmd_launch(app, files):
             return 1
         swap = dict(zip(outside, copies))
         files = [swap.get(f, f) for f in files]
-    sentence = agent("Launch", (app, files), "(sas)")
+    try:
+        sentence = agent("Launch", (app, files), "(sas)")
+    except GLib.Error as e:
+        print(e.message, file=sys.stderr)
+        tell_failure(problems.sentence("agent_not_answering"), record_unanswered(app, e.message))
+        return 1
     if sentence:
-        tell(sentence)
+        tell_failure(sentence, failure_record(sentence))
         return 1
     return 0
 
@@ -210,8 +289,38 @@ def log_file_lines(path, tag):
     return out
 
 
-def timeline(which="last", path=None):
+def redact(text, home=None, user=None, host=None):
+    """The account, the PC's name and the home folder out of a timeline
+    someone may paste into a public issue; any password too, though none
+    is ever logged."""
+    import getpass
+    import re
+    import socket
+    home = home if home is not None else os.path.expanduser("~")
+    try:
+        user = user if user is not None else getpass.getuser()
+    except (KeyError, OSError):
+        user = ""
+    host = host if host is not None else socket.gethostname()
+    text = re.sub(r"(/p:|password[\"']?\s*[:=]\s*[\"']?)[^\s\"',}]+", r"\1[password]", text, flags=re.I)
+    if home and home != "/":
+        text = text.replace(home, "~")
+    for value, token in ((user, "[user]"), (host, "[pc]")):
+        if value and len(value) >= 3:
+            text = re.sub(r"(?<![\w-])" + re.escape(value) + r"(?![\w-])", token, text)
+    return text
+
+
+def timeline(which="last", path=None, redacted=False):
     from datetime import datetime
+    if redacted:
+        import io
+        from contextlib import redirect_stdout
+        out = io.StringIO()
+        with redirect_stdout(out):
+            code = timeline(which, path)
+        print(redact(out.getvalue()), end="")
+        return code
     path = path or os.path.join(config.user_data_dir(), "launches.jsonl")
     rec = find_launch(which, launchlog.read(path))
     if not rec:
@@ -222,6 +331,13 @@ def timeline(which="last", path=None):
     print(f"Launch {lid}: {rec.get('name') or rec.get('app')}, from {rec.get('from')} via {rec.get('via')}, "
           f"{rec.get('result')}{' (' + rec['reason'] + ')' if rec.get('reason') else ''}"
           f"{', in ' + str(rec['first_window']) + ' s' if rec.get('result') == 'visible' else ''}, at {rec.get('at')}")
+    if rec.get("result") == "failed":
+        if rec.get("failed_stage"):
+            print(f"  failed at: {rec['failed_stage']}")
+        if rec.get("error"):
+            print(f"  error: {rec['error']}")
+        if rec.get("message"):
+            print(f"  said: {rec['message']}")
     marks = dict(rec.get("stages") or {})
     marks = {f"stage {k}": v for k, v in marks.items()}
     for k in ("woke", "credentials_asked", "connection_started", "process_started", "window_listed", "window_taken",
@@ -322,7 +438,7 @@ def main(argv):
         if cmd == "launch-program" and rest:
             sentence = agent("LaunchProgram", (rest[0], rest[1:]), "(sas)")
             if sentence:
-                tell(sentence)
+                tell_failure(sentence, failure_record(sentence))
             return 1 if sentence else 0
         # A shortcut Windows apps leave on the shared Desktop: Windows opens
         # it, so it starts whatever it points at.
@@ -351,8 +467,15 @@ def main(argv):
             return 0
         if cmd == "launch-stats":
             return launch_stats("--check" in rest)
-        if cmd == "timeline" and len(rest) <= 1:
-            return timeline(rest[0] if rest else "last")
+        if cmd == "timeline":
+            redacted = "--redact" in rest
+            rest = [r for r in rest if r != "--redact"]
+            if len(rest) <= 1:
+                return timeline(rest[0] if rest else "last", redacted=redacted)
+        if cmd == "problems":
+            recs = launchlog.read(os.path.join(config.user_data_dir(), "launches.jsonl"))
+            print(json.dumps(problems.recent(recs, limit=20), indent=1))
+            return 0
         if cmd == "graphics" and len(rest) <= 1:
             if rest:
                 sentence = host("SetOption", ("graphics", rest[0]), "(ss)")

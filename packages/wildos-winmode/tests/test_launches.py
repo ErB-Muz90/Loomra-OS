@@ -5,11 +5,12 @@ bare and their calls recorded."""
 import json
 import os
 import tempfile
+import time
 import unittest
 from types import SimpleNamespace
 from unittest import mock
 
-from winmode import agent, launchlog, rdp, system
+from winmode import agent, launchlog, problems, rdp, system
 
 
 def visible(lid, came_from, via, stages, first_window, name="Firefox"):
@@ -205,14 +206,77 @@ class AgentLaunches(unittest.TestCase):
         a.connection_exited()
         self.assertEqual(self.records()[0]["reason"], "connection_lost")
 
-    def test_a_failed_wake_is_recorded_as_not_started(self):
+    def test_a_failed_wake_is_recorded_with_why(self):
         a = self.agent()
         a.conn.abandon = lambda: None
         out = []
         a.launch(r"C:\firefox.exe", [], "Firefox", "firefox", out.append)
-        a.asked[0][2]({"ok": False, "error": "boom"})
-        self.assertTrue(out[0])
-        self.assertEqual(self.records()[0]["reason"], "not_started")
+        a.asked[0][2]({"ok": False, "error": "error: Failed to start domain 'wildos'\nerror: cannot set up guest memory "
+                       "'pc.ram': Cannot allocate memory", "kind": "out_of_memory", "stage": "starting",
+                       "message": problems.sentence("out_of_memory")})
+        self.assertEqual(out, [problems.sentence("out_of_memory")])
+        rec = self.records()[0]
+        self.assertEqual((rec["reason"], rec["failed_stage"], rec["message"]),
+                         ("out_of_memory", "starting", problems.sentence("out_of_memory")))
+        self.assertIn("Cannot allocate memory", rec["error"])
+        self.assertNotIn("\n", rec["error"])
+        self.assertEqual(a.problems[0]["reason"], "out_of_memory")
+
+    def test_a_wake_from_an_older_service_is_still_classified(self):
+        a = self.agent()
+        a.conn.abandon = lambda: None
+        a.launch(r"C:\firefox.exe", [], "Firefox", "firefox", lambda m: None)
+        a.asked[0][2]({"ok": False, "error": "Windows didn't respond after starting"})
+        self.assertEqual(self.records()[0]["reason"], "guest_agent_timeout")
+
+    def test_a_service_that_never_answers_says_so(self):
+        a = self.agent()
+        a.conn.abandon = lambda: None
+        out = []
+        a.launch(r"C:\firefox.exe", [], "Firefox", "firefox", out.append)
+        a.asked[0][2]({"ok": False, "unanswered": True, "error": "Timeout was reached"})
+        self.assertEqual(self.records()[0]["reason"], "service_not_answering")
+        self.assertEqual(out, [problems.sentence("service_not_answering")])
+
+    def test_a_refused_sign_in_comes_from_the_connection_log(self):
+        a = self.agent()
+        log = os.path.join(self.data, "connection.log")
+        with open(log, "w") as f:
+            f.write("[ERROR][com.winpr.sspi.Kerberos] - krb5_init_creds_get (Cannot find KDC for realm)\n"
+                    "[ERROR][com.freerdp.core] - [nla_recv_pdu]: ERRCONNECT_LOGON_FAILURE [0x00020014]\n"
+                    "[ERROR][com.freerdp.core] - ERRINFO_RPC_INITIATED_DISCONNECT_BY_USER [0x0001000B]\n")
+        a.conn.log_path = log
+        a.launch(r"C:\firefox.exe", [], "Firefox", "firefox", lambda m: None)
+        a.connection_exited()
+        rec = self.records()[0]
+        self.assertEqual(rec["reason"], "auth_failed")
+        self.assertIn("ERRCONNECT_LOGON_FAILURE", rec["error"])
+        self.assertEqual(rec["failed_stage"], "starting")
+
+    def test_an_app_that_never_starts_in_the_session_is_recorded(self):
+        a = self.agent("Running", Conn(True, True))
+        out = []
+        with mock.patch.object(agent, "SESSION_WAIT", -1):
+            a.launch(r"C:\firefox.exe", [], "Firefox", "firefox", out.append)
+            a.asked[0][2]({"ok": True, "from": "running"})
+            launch_call = [x for x in a.asked if x[0] == "Launch"][0]
+            launch_call[2]({"type": "error", "error": "no-session"})
+        rec = self.records()[0]
+        self.assertEqual((rec["reason"], rec["failed_stage"]), ("session_timeout", "signing_in"))
+        self.assertEqual(out, [problems.sentence("session_timeout", "Firefox")])
+
+    def test_a_launch_with_no_result_is_recorded_when_forgotten(self):
+        a = self.agent()
+        a.launch(r"C:\firefox.exe", [], "Firefox", "firefox", lambda m: None)
+        (lid, launch), = a.pending.items()
+        launch["t0"] -= agent.LAUNCH_FORGET_S + 1
+        ticks = []
+        with mock.patch.object(agent.GLib, "timeout_add", lambda ms, fn: ticks.append(fn) or 1):
+            a.stage_timer = None
+            a.resend_stages()
+            ticks[0]()
+        self.assertEqual(self.records()[0]["reason"], "no_result")
+        self.assertEqual(a.pending, {})
 
     def test_an_older_system_service_gets_plain_wake(self):
         a = self.agent()
@@ -336,6 +400,94 @@ class WakeStages(unittest.TestCase):
         self.assertEqual(seen, ["signing_in"])
 
 
+class Problems(unittest.TestCase):
+    def test_kinds_from_the_errors_libvirt_and_the_service_give(self):
+        cases = {
+            "error: Failed to start domain 'wildos'\nerror: cannot set up guest memory 'pc.ram': Cannot allocate memory": "out_of_memory",
+            "error: internal error: qemu unexpectedly closed the monitor: No space left on device": "disk_full",
+            "error: Failed to connect socket to '/var/run/libvirt/virtqemud-sock': No such file or directory": "libvirt_down",
+            "error: unsupported configuration: Domain requires KVM, but it is not available": "no_virtualisation",
+            "Windows didn't respond after starting": "guest_agent_timeout",
+            "Windows isn't accepting the connection": "remote_desktop_timeout",
+            "Windows can't start while Files is using files in /media/x. Close it and try again.": "drive_busy",
+            "virsh start took longer than 180 s": "timeout",
+            "Windows mode isn't set up on this PC": "not_set_up",
+            "error: something nobody has seen": "start_failed",
+        }
+        for text, kind in cases.items():
+            self.assertEqual(problems.kind_of(text), kind, text)
+
+    def test_every_kind_has_words(self):
+        for kind, _ in problems.PATTERNS:
+            self.assertIn(kind, problems.SENTENCES)
+        self.assertEqual(problems.sentence("closed", "Word"), "Word closed before it opened. It may have run into a problem.")
+        self.assertTrue(problems.sentence("anything new", "Word").startswith("Word didn't open"))
+
+    def test_an_ordinary_end_of_a_connection_explains_nothing(self):
+        tail = ("[ERROR][com.winpr.sspi.Kerberos] Cannot find KDC\n"
+                "[ERROR][com.freerdp.core] ERRINFO_RPC_INITIATED_DISCONNECT_BY_USER [0x0001000B]\n"
+                "[ERROR][com.freerdp.core] ERRCONNECT_CONNECT_CANCELLED [0x0002000B]\n")
+        self.assertEqual(problems.connection_error(tail), (None, ""))
+        kind, line = problems.connection_error(tail + "[ERROR] ERRCONNECT_CONNECT_TRANSPORT_FAILED [0x0002000D]\n")
+        self.assertEqual(kind, "connect_failed")
+        self.assertIn("TRANSPORT_FAILED", line)
+
+    def test_recent_problems_newest_first_without_cancels_or_later_successes(self):
+        path = os.path.join(tempfile.mkdtemp(), "launches.jsonl")
+        launchlog.append(path, {"launch": "a", "name": "Word", "result": "failed", "reason": "start_failed",
+                                "at": "2026-12-17T09:00:00", "message": "Windows couldn't start."})
+        launchlog.append(path, {"launch": "b", "name": "Excel", "result": "failed", "reason": "cancelled", "at": "2026-12-17T09:01:00"})
+        launchlog.append(path, {"launch": "c", "name": "Firefox", "result": "failed", "reason": "hidden", "at": "2026-12-17T09:02:00"})
+        launchlog.append(path, {"launch": "c", "name": "Firefox", "result": "visible", "at": "2026-12-17T09:02:30"})
+        launchlog.append(path, {"launch": "d", "name": "Paint", "result": "failed", "reason": "closed",
+                                "failed_stage": "opening", "at": "2026-12-17T09:03:00"})
+        now = time.mktime(time.strptime("2026-12-17T10:00:00", "%Y-%m-%dT%H:%M:%S"))
+        out = problems.recent(launchlog.read(path), now=now)
+        self.assertEqual([p["launch"] for p in out], ["d", "a"])
+        self.assertEqual(out[0], {"launch": "d", "app": "Paint", "at": "2026-12-17T09:03:00", "reason": "closed",
+                                  "stage": "opening", "message": problems.sentence("closed", "Paint")})
+        self.assertEqual(out[1]["message"], "Windows couldn't start.")
+        # A fortnight on, they are old news.
+        self.assertEqual(problems.recent(launchlog.read(path), now=now + 15 * 86400), [])
+
+
+class WakeFailures(unittest.TestCase):
+    def service(self):
+        svc = system.Service.__new__(system.Service)
+        svc.domain, svc.state, svc.cfg, svc.memory = "w", {}, {"guest_address": "x", "rdp_port": 3389}, 4 << 30
+        svc.full_memory = lambda: None
+        return svc
+
+    def test_the_step_it_failed_at_goes_with_the_error(self):
+        svc = self.service()
+        svc.match_cpus = svc.drop_old_share = lambda: None
+
+        def start(d):
+            raise system.virsh.VirshError("error: Failed to start domain 'w'\nerror: Cannot allocate memory")
+        with mock.patch.object(system.virsh, "state", lambda d: "shut off"), \
+                mock.patch.object(system.firewall, "apply", lambda *a: None), \
+                mock.patch.object(system.virsh, "start", start):
+            with self.assertRaises(system.virsh.VirshError) as caught:
+                system.Service.wake(svc)
+        self.assertEqual(caught.exception.wake_stage, "starting")
+        with mock.patch.object(system.virsh, "run", lambda *a, **kw: "shut off (failed)"), \
+                mock.patch.object(system.shutil, "disk_usage", lambda p: SimpleNamespace(free=50 << 30)):
+            reply = system.Service.wake_failure(svc, caught.exception)
+        self.assertEqual((reply["kind"], reply["stage"]), ("out_of_memory", "starting"))
+        self.assertEqual(reply["message"], problems.sentence("out_of_memory"))
+        self.assertEqual(reply["facts"]["windows_memory_mb"], 4096)
+        self.assertEqual(reply["facts"]["vm"], "shut off (failed)")
+
+    def test_a_windows_paused_on_a_write_error_is_a_full_disk(self):
+        svc = self.service()
+        error = RuntimeError("Windows didn't respond after starting")
+        error.wake_stage = "guest_agent"
+        with mock.patch.object(system.virsh, "run", lambda *a, **kw: "paused (ioerror)"), \
+                mock.patch.object(system.shutil, "disk_usage", lambda p: SimpleNamespace(free=50 << 30)):
+            reply = system.Service.wake_failure(svc, error)
+        self.assertEqual((reply["kind"], reply["stage"]), ("disk_full", "guest_agent"))
+
+
 class Timeline(unittest.TestCase):
     def test_a_launch_by_id_number_or_last(self):
         from winmode import cli
@@ -365,6 +517,44 @@ class Timeline(unittest.TestCase):
         self.assertIn("agent    launch=3fa9c01b +0.000s open", text)
         self.assertIn("rdp log  2026-12-16T16:59:43.120 launch=3fa9c01b connected", text)
         self.assertNotIn("unrelated", text)
+
+    def test_a_failure_says_why_and_copies_without_the_account(self):
+        import io
+        from contextlib import redirect_stdout
+        from winmode import cli
+        d = tempfile.mkdtemp()
+        launchlog.append(os.path.join(d, "launches.jsonl"), {
+            "launch": "c0ffee11", "name": "Word", "from": "stopped", "via": "new connection", "result": "failed",
+            "reason": "out_of_memory", "failed_stage": "starting", "error": "Cannot allocate memory",
+            "message": problems.sentence("out_of_memory"), "at": "2026-12-17T09:00:00"})
+        out = io.StringIO()
+        with mock.patch.object(cli.config, "user_data_dir", lambda: d), \
+                mock.patch.object(cli, "journal_lines", lambda args: []), \
+                mock.patch.object(cli.os.path, "expanduser", lambda p: d if p == "~" else p), \
+                redirect_stdout(out):
+            self.assertEqual(cli.timeline("last", redacted=True), 0)
+        text = out.getvalue()
+        self.assertIn("out_of_memory", text)
+        self.assertIn("failed at: starting", text)
+        self.assertIn("error: Cannot allocate memory", text)
+        self.assertNotIn(d, text)
+
+    def test_redact(self):
+        from winmode import cli
+        text = "/home/tony/.local/share x /p:secret tony@tonys-pc password: hunter2 tonyx"
+        self.assertEqual(cli.redact(text, "/home/tony", "tony", "tonys-pc"),
+                         "~/.local/share x /p:[password] [user]@[pc] password: [password] tonyx")
+
+    def test_the_failure_just_recorded_is_found_for_details(self):
+        from winmode import cli
+        path = os.path.join(tempfile.mkdtemp(), "launches.jsonl")
+        launchlog.append(path, {"launch": "old", "result": "failed", "message": "X", "at": "2026-01-01T00:00:00"})
+        launchlog.append(path, {"launch": "new", "result": "failed", "message": "X", "at": time.strftime("%Y-%m-%dT%H:%M:%S")})
+        self.assertEqual(cli.failure_record("X", path)["launch"], "new")
+        self.assertIsNone(cli.failure_record("Y", path))
+        rec = cli.record_unanswered("word", "org.freedesktop.DBus.Error.NoReply", path)
+        self.assertEqual(launchlog.read(path)[-1]["reason"], "agent_not_answering")
+        self.assertEqual(cli.failure_record(rec["message"], path)["launch"], rec["launch"])
 
 
 if __name__ == "__main__":

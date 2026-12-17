@@ -23,7 +23,8 @@ import time
 
 from gi.repository import Gio, GLib
 
-from . import activation, config, cpus, dbusutil, existing, gpu, documents, firewall, guestlink, hostinfo, lifecycle, paths, qga, setup, usb, virsh
+from . import (activation, config, cpus, dbusutil, existing, gpu, documents, firewall, guestlink, hostinfo, lifecycle, paths,
+               problems, qga, setup, usb, virsh)
 
 XML = """
 <node>
@@ -1712,6 +1713,19 @@ class Service:
                   f"global_quota={quota}", check=False, timeout=10)
 
     def wake(self, background=False, progress=None):
+        """_wake, and when it fails, the step it failed at goes with the
+        error (its "stage"), for the launch's record (#237)."""
+        where = ["checking"]
+        try:
+            return self._wake(background, progress, where)
+        except Exception as e:
+            try:
+                e.wake_stage = where[0]
+            except AttributeError:
+                pass
+            raise
+
+    def _wake(self, background, progress, where):
         """Gets the guest running and ready for a RemoteApp connection:
         resume, restore or boot, then the clock, the guest agent and
         Remote Desktop (brief 5.6, Resume). In the background (started ahead
@@ -1743,8 +1757,10 @@ class Service:
             virsh.run("managedsave-remove", self.domain, check=False)
             st = "shut off"
         if st == "paused":
+            where[0] = "resuming"
             virsh.resume(self.domain)
         elif st in ("saved", "shut off"):
+            where[0] = "preparing_start"
             firewall.apply(self.cfg, self.state.get("file_sharing", False))
             if self.state.get("existing"):
                 # Wild OS lets go of Windows' partition first; Busy says what
@@ -1755,6 +1771,7 @@ class Service:
                 self.drop_old_share()
                 if self.state.get("existing"):
                     self.match_identity()
+            where[0] = "restoring" if st == "saved" else "starting"
             try:
                 virsh.start(self.domain)
                 if background:
@@ -1783,9 +1800,11 @@ class Service:
         # until no app is open (trim_memory). A restored Windows comes back
         # with the balloon it was saved with.
         if st in ("running", "paused", "saved"):
+            where[0] = "memory"
             self.full_memory()
         resumed = time.monotonic() - t0
         if st != "running":
+            where[0] = "guest_agent"
             if not qga.wait(self.domain, 30 if st != "shut off" else 240):
                 raise RuntimeError("Windows didn't respond after starting")
             stages["guest_agent"] = round(time.monotonic() - t0, 2)
@@ -1798,6 +1817,7 @@ class Service:
                 self.reopen_guest_channel()
             stages["clock"] = round(time.monotonic() - t0, 2)
         stage("signing_in")
+        where[0] = "remote_desktop"
         if not self.wait_rdp(30 if st != "shut off" else 240):
             raise RuntimeError("Windows isn't accepting the connection")
         stages["remote_desktop"] = round(time.monotonic() - t0, 2)
@@ -1810,6 +1830,39 @@ class Service:
             GLib.timeout_add_seconds(BOOT_TIMES_AFTER, lambda: (dbusutil.in_thread(self.log_boot_times), False)[1])
         return {"ok": True, "from": came_from, "seconds": round(time.monotonic() - t0, 2), "resume_seconds": round(resumed, 2),
                 "stages": stages}
+
+    def wake_failure(self, error):
+        """Why a wake failed, for the launch's record and the person (#237):
+        the kind of failure, the step it failed at, the error itself, a
+        sentence to show, and the free memory and disk space then. A
+        Windows that QEMU paused on a write error, or a full disk where
+        the error says nothing clearer, is a full disk."""
+        text = problems.short(error, 600)
+        kind = problems.kind_of(text)
+        facts = {}
+        available, total = hostinfo.meminfo()
+        if total:
+            facts["memory_available_mb"] = available // 2 ** 20
+        if getattr(self, "memory", 0):
+            facts["windows_memory_mb"] = int(self.memory) // 2 ** 20
+        try:
+            facts["disk_free_mb"] = shutil.disk_usage(config.STATE_DIR).free // 2 ** 20
+        except OSError:
+            pass
+        try:
+            facts["vm"] = virsh.run("domstate", "--reason", self.domain, timeout=10, check=False)
+        except virsh.VirshError:
+            pass
+        if kind in ("start_failed", "guest_agent_timeout", "timeout") and (
+                "ioerror" in facts.get("vm", "") or 0 <= facts.get("disk_free_mb", 1 << 30) < 1024):
+            kind = "disk_full"
+        if isinstance(error, existing.Busy):
+            # Its own words already say what to close.
+            message = str(error)
+        else:
+            message = problems.sentence(kind)
+        return {"ok": False, "error": text, "kind": kind, "stage": getattr(error, "wake_stage", "") or "checking",
+                "message": message, "facts": facts}
 
     def sign_out_console(self):
         """Windows signs a PC's only account in by itself at start-up when it
@@ -1929,11 +1982,12 @@ class Service:
         if self.state.get("setting_up"):
             # Setup owns the virtual PC until it finishes; a Windows app
             # opened meanwhile would otherwise get "couldn't start".
-            return json.dumps({"ok": False, "error": "setting up",
-                               "message": "Windows mode is still being set up. Windows apps open once it's finished."})
+            return json.dumps({"ok": False, "error": "setting up", "kind": "setting_up", "stage": "checking",
+                               "message": problems.sentence("setting_up")})
         why = self.claim(sender)
         if why:
-            return json.dumps({"ok": False, "error": why, "message": why})
+            log(f"wake refused{' launch=' + launch if launch else ''}: {why}")
+            return json.dumps({"ok": False, "error": why, "kind": "other_account", "stage": "checking", "message": why})
         now = time.monotonic()
         self.life.hold(now, LAUNCH_HOLD, True)
         self.schedule_idle()
@@ -1944,8 +1998,10 @@ class Service:
             GLib.timeout_add_seconds(20, lambda: (self.release_launch(), False)[1])
             if isinstance(result, Exception):
                 self.refresh()
-                log(f"wake failed{' launch=' + launch if launch else ''}:", result)
-                defer.done(json.dumps({"ok": False, "error": str(result)}))
+                reply = self.wake_failure(result)
+                log(f"wake failed{' launch=' + launch if launch else ''}: {reply['kind']} at {reply['stage']}:",
+                    reply["error"], json.dumps(reply["facts"]))
+                defer.done(json.dumps(reply))
                 return
             # Answered before refresh(), which asks virsh again: the launch
             # waits for nothing it doesn't need.
@@ -2127,8 +2183,15 @@ class Service:
                 GLib.timeout_add_seconds(PRESTART_SIGN_IN_SECONDS, lambda: (
                     self.life.hold(time.monotonic(), PRESTART_HOLD, False), self.schedule_idle(), False)[2])
             if isinstance(result, Exception):
-                log(f"{action} failed:", result)
                 reply = {"ok": False, "error": str(result)}
+                if action in ("resume", "start", "restart"):
+                    # Why, in words, when it is known; the agent's own
+                    # sentence for the action otherwise (#237).
+                    reply = self.wake_failure(result)
+                    if reply["kind"] == "start_failed":
+                        reply.pop("message")
+                log(f"{action} failed:", problems.short(result, 600),
+                    *([f"({reply['kind']} at {reply['stage']})", json.dumps(reply["facts"])] if "kind" in reply else []))
             else:
                 self.state["last"] = {"action": action, "seconds": result["seconds"], "at": int(time.time()),
                                       "forced": bool(result.get("forced"))}

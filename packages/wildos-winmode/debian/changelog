@@ -1,3 +1,20 @@
+wildos-winmode (0.3.54) trixie; urgency=medium
+
+  * When Windows or a Windows app doesn't start, Windows mode says why in
+    plain words where it knows: short of memory, a full disk,
+    virtualisation switched off, Windows not responding, the sign-in
+    refused, the connection failing, and so on (#237). The notification
+    has Details, which opens Settings > Windows mode at the problem.
+  * Every launch that fails is recorded in launches.jsonl and the journal
+    with the kind of failure, the step it failed at, the error behind it
+    (libvirt's, the guest agent's, FreeRDP's) and the words shown. That
+    includes a launch the agent never heard back about, one the agent
+    itself didn't answer, and a failed Try again. "wildos-winmode
+    timeline" shows them, with --redact for pasting into an issue, and
+    "wildos-winmode problems" lists the recent ones.
+
+ -- Wild OS Developers <dev@wildos.io>  Thu, 17 Dec 2026 16:53:12 +0000
+
 wildos-winmode (0.3.53) trixie; urgency=medium
 
   * Windows no longer says the Recycle Bin on \\tsclient\wildos\Desktop is
