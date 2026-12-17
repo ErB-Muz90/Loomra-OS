@@ -940,6 +940,10 @@
             <source>Show the calendars</source>
             <translation>Visa kalendrarna</translation>
         </message>
+        <message>
+            <source>Sync</source>
+            <translation>Synkronisera</translation>
+        </message>
     </context>
     <context>
         <name>CalendarSettings</name>
@@ -4291,6 +4295,10 @@ lästes %4.</translation>
         <message>
             <source>Link</source>
             <translation>Länk</translation>
+        </message>
+        <message>
+            <source>Sync</source>
+            <translation>Synkronisera</translation>
         </message>
     </context>
     <context>

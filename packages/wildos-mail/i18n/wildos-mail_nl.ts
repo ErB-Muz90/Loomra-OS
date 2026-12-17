@@ -940,6 +940,10 @@
             <source>Show the calendars</source>
             <translation>De agenda's tonen</translation>
         </message>
+        <message>
+            <source>Sync</source>
+            <translation>Synchroniseren</translation>
+        </message>
     </context>
     <context>
         <name>CalendarSettings</name>
@@ -4291,6 +4295,10 @@ is gelezen op %4.</translation>
         <message>
             <source>Link</source>
             <translation>Koppeling</translation>
+        </message>
+        <message>
+            <source>Sync</source>
+            <translation>Synchroniseren</translation>
         </message>
     </context>
     <context>

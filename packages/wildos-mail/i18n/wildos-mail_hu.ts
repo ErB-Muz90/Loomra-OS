@@ -940,6 +940,10 @@
             <source>Show the calendars</source>
             <translation>Naptárak megjelenítése</translation>
         </message>
+        <message>
+            <source>Sync</source>
+            <translation>Szinkronizálás</translation>
+        </message>
     </context>
     <context>
         <name>CalendarSettings</name>
@@ -4285,6 +4289,10 @@ elolvasva: %4.</translation>
         <message>
             <source>Link</source>
             <translation>Hivatkozás</translation>
+        </message>
+        <message>
+            <source>Sync</source>
+            <translation>Szinkronizálás</translation>
         </message>
     </context>
     <context>

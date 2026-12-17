@@ -940,6 +940,10 @@
             <source>Show the calendars</source>
             <translation>显示日历</translation>
         </message>
+        <message>
+            <source>Sync</source>
+            <translation>同步</translation>
+        </message>
     </context>
     <context>
         <name>CalendarSettings</name>
@@ -4285,6 +4289,10 @@ was read on %4.</source>
         <message>
             <source>Link</source>
             <translation>链接</translation>
+        </message>
+        <message>
+            <source>Sync</source>
+            <translation>同步</translation>
         </message>
     </context>
     <context>

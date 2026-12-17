@@ -940,6 +940,10 @@
             <source>Show the calendars</source>
             <translation>ক্যালেন্ডারগুলো দেখান</translation>
         </message>
+        <message>
+            <source>Sync</source>
+            <translation>সিঙ্ক</translation>
+        </message>
     </context>
     <context>
         <name>CalendarSettings</name>
@@ -4291,6 +4295,10 @@ was read on %4.</source>
         <message>
             <source>Link</source>
             <translation>লিংক</translation>
+        </message>
+        <message>
+            <source>Sync</source>
+            <translation>সিঙ্ক</translation>
         </message>
     </context>
     <context>

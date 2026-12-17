@@ -940,6 +940,10 @@
             <source>Show the calendars</source>
             <translation>Näita kalendreid</translation>
         </message>
+        <message>
+            <source>Sync</source>
+            <translation>Sünkrooni</translation>
+        </message>
     </context>
     <context>
         <name>CalendarSettings</name>
@@ -4291,6 +4295,10 @@ on loetud %4.</translation>
         <message>
             <source>Link</source>
             <translation>Link</translation>
+        </message>
+        <message>
+            <source>Sync</source>
+            <translation>Sünkrooni</translation>
         </message>
     </context>
     <context>

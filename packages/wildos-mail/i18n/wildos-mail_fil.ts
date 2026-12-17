@@ -940,6 +940,10 @@
             <source>Show the calendars</source>
             <translation>Ipakita ang mga kalendaryo</translation>
         </message>
+        <message>
+            <source>Sync</source>
+            <translation>I-sync</translation>
+        </message>
     </context>
     <context>
         <name>CalendarSettings</name>
@@ -4291,6 +4295,10 @@ ay nabasa noong %4.</translation>
         <message>
             <source>Link</source>
             <translation>Link</translation>
+        </message>
+        <message>
+            <source>Sync</source>
+            <translation>I-sync</translation>
         </message>
     </context>
     <context>

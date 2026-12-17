@@ -1,3 +1,10 @@
+wildos-mail (0.2.39) trixie; urgency=medium
+
+  * Calendar and People name their Sync button too, as Mail does, so the
+    button to check for changes reads the same in every part of the app.
+
+ -- Wild OS Developers <dev@wildos.io>  Thu, 17 Dec 2026 11:30:00 +0000
+
 wildos-mail (0.2.38) trixie; urgency=medium
 
   * Sync is always on the ribbon, whatever the window's width or the

@@ -940,6 +940,10 @@
             <source>Show the calendars</source>
             <translation>Mostra i calendari</translation>
         </message>
+        <message>
+            <source>Sync</source>
+            <translation>Sincronizza</translation>
+        </message>
     </context>
     <context>
         <name>CalendarSettings</name>
@@ -4291,6 +4295,10 @@ Inviato: %3
         <message>
             <source>Link</source>
             <translation>Collegamento</translation>
+        </message>
+        <message>
+            <source>Sync</source>
+            <translation>Sincronizza</translation>
         </message>
     </context>
     <context>

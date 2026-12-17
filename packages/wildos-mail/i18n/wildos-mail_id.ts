@@ -940,6 +940,10 @@
             <source>Show the calendars</source>
             <translation>Tampilkan kalender</translation>
         </message>
+        <message>
+            <source>Sync</source>
+            <translation>Sinkronkan</translation>
+        </message>
     </context>
     <context>
         <name>CalendarSettings</name>
@@ -4285,6 +4289,10 @@ telah dibaca pada %4.</translation>
         <message>
             <source>Link</source>
             <translation>Tautan</translation>
+        </message>
+        <message>
+            <source>Sync</source>
+            <translation>Sinkronkan</translation>
         </message>
     </context>
     <context>

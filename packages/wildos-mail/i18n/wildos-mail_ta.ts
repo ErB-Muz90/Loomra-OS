@@ -940,6 +940,10 @@
             <source>Show the calendars</source>
             <translation>நாட்காட்டிகளைக் காட்டு</translation>
         </message>
+        <message>
+            <source>Sync</source>
+            <translation>ஒத்திசை</translation>
+        </message>
     </context>
     <context>
         <name>CalendarSettings</name>
@@ -4291,6 +4295,10 @@ was read on %4.</source>
         <message>
             <source>Link</source>
             <translation>இணைப்பு</translation>
+        </message>
+        <message>
+            <source>Sync</source>
+            <translation>ஒத்திசை</translation>
         </message>
     </context>
     <context>

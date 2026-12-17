@@ -940,6 +940,10 @@
             <source>Show the calendars</source>
             <translation>Rādīt kalendārus</translation>
         </message>
+        <message>
+            <source>Sync</source>
+            <translation>Sinhronizēt</translation>
+        </message>
     </context>
     <context>
         <name>CalendarSettings</name>
@@ -4297,6 +4301,10 @@ tika izlasīts %4.</translation>
         <message>
             <source>Link</source>
             <translation>Saite</translation>
+        </message>
+        <message>
+            <source>Sync</source>
+            <translation>Sinhronizēt</translation>
         </message>
     </context>
     <context>

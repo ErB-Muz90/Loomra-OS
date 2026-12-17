@@ -940,6 +940,10 @@
             <source>Show the calendars</source>
             <translation>Kalender anzeigen</translation>
         </message>
+        <message>
+            <source>Sync</source>
+            <translation>Synchronisieren</translation>
+        </message>
     </context>
     <context>
         <name>CalendarSettings</name>
@@ -4291,6 +4295,10 @@ wurde am %4 gelesen.</translation>
         <message>
             <source>Link</source>
             <translation>Link</translation>
+        </message>
+        <message>
+            <source>Sync</source>
+            <translation>Synchronisieren</translation>
         </message>
     </context>
     <context>

@@ -940,6 +940,10 @@
             <source>Show the calendars</source>
             <translation>Zobraziť kalendáre</translation>
         </message>
+        <message>
+            <source>Sync</source>
+            <translation>Synchronizovať</translation>
+        </message>
     </context>
     <context>
         <name>CalendarSettings</name>
@@ -4297,6 +4301,10 @@ bola prečítaná %4.</translation>
         <message>
             <source>Link</source>
             <translation>Odkaz</translation>
+        </message>
+        <message>
+            <source>Sync</source>
+            <translation>Synchronizovať</translation>
         </message>
     </context>
     <context>

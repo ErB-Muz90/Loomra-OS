@@ -940,6 +940,10 @@
             <source>Show the calendars</source>
             <translation>Afișare calendare</translation>
         </message>
+        <message>
+            <source>Sync</source>
+            <translation>Sincronizare</translation>
+        </message>
     </context>
     <context>
         <name>CalendarSettings</name>
@@ -4297,6 +4301,10 @@ a fost citit la %4.</translation>
         <message>
             <source>Link</source>
             <translation>Legătură</translation>
+        </message>
+        <message>
+            <source>Sync</source>
+            <translation>Sincronizare</translation>
         </message>
     </context>
     <context>

@@ -940,6 +940,10 @@
             <source>Show the calendars</source>
             <translation>Hiện các lịch</translation>
         </message>
+        <message>
+            <source>Sync</source>
+            <translation>Đồng bộ</translation>
+        </message>
     </context>
     <context>
         <name>CalendarSettings</name>
@@ -4285,6 +4289,10 @@ Chủ đề: %2
         <message>
             <source>Link</source>
             <translation>Liên kết</translation>
+        </message>
+        <message>
+            <source>Sync</source>
+            <translation>Đồng bộ</translation>
         </message>
     </context>
     <context>

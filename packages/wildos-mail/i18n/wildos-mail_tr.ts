@@ -940,6 +940,10 @@
             <source>Show the calendars</source>
             <translation>Takvimleri göster</translation>
         </message>
+        <message>
+            <source>Sync</source>
+            <translation>Eşitle</translation>
+        </message>
     </context>
     <context>
         <name>CalendarSettings</name>
@@ -4285,6 +4289,10 @@ Gönderilme: %3
         <message>
             <source>Link</source>
             <translation>Bağlantı</translation>
+        </message>
+        <message>
+            <source>Sync</source>
+            <translation>Eşitle</translation>
         </message>
     </context>
     <context>

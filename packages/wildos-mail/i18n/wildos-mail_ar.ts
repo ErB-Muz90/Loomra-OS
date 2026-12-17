@@ -940,6 +940,10 @@
             <source>Show the calendars</source>
             <translation>إظهار التقاويم</translation>
         </message>
+        <message>
+            <source>Sync</source>
+            <translation>مزامنة</translation>
+        </message>
     </context>
     <context>
         <name>CalendarSettings</name>
@@ -4315,6 +4319,10 @@ was read on %4.</source>
         <message>
             <source>Link</source>
             <translation>رابط</translation>
+        </message>
+        <message>
+            <source>Sync</source>
+            <translation>مزامنة</translation>
         </message>
     </context>
     <context>

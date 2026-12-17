@@ -940,6 +940,10 @@
             <source>Show the calendars</source>
             <translation>Rodyti kalendorius</translation>
         </message>
+        <message>
+            <source>Sync</source>
+            <translation>Sinchronizuoti</translation>
+        </message>
     </context>
     <context>
         <name>CalendarSettings</name>
@@ -4297,6 +4301,10 @@ perskaitytas %4.</translation>
         <message>
             <source>Link</source>
             <translation>Nuoroda</translation>
+        </message>
+        <message>
+            <source>Sync</source>
+            <translation>Sinchronizuoti</translation>
         </message>
     </context>
     <context>

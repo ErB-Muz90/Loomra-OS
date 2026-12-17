@@ -940,6 +940,10 @@
             <source>Show the calendars</source>
             <translation>Εμφάνιση των ημερολογίων</translation>
         </message>
+        <message>
+            <source>Sync</source>
+            <translation>Συγχρονισμός</translation>
+        </message>
     </context>
     <context>
         <name>CalendarSettings</name>
@@ -4291,6 +4295,10 @@ was read on %4.</source>
         <message>
             <source>Link</source>
             <translation>Σύνδεσμος</translation>
+        </message>
+        <message>
+            <source>Sync</source>
+            <translation>Συγχρονισμός</translation>
         </message>
     </context>
     <context>

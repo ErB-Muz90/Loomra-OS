@@ -940,6 +940,10 @@
             <source>Show the calendars</source>
             <translation>Vis kalenderne</translation>
         </message>
+        <message>
+            <source>Sync</source>
+            <translation>Synkroniser</translation>
+        </message>
     </context>
     <context>
         <name>CalendarSettings</name>
@@ -4291,6 +4295,10 @@ ble lest %4.</translation>
         <message>
             <source>Link</source>
             <translation>Kobling</translation>
+        </message>
+        <message>
+            <source>Sync</source>
+            <translation>Synkroniser</translation>
         </message>
     </context>
     <context>

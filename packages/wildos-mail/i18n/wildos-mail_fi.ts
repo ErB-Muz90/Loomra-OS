@@ -940,6 +940,10 @@
             <source>Show the calendars</source>
             <translation>Näytä kalenterit</translation>
         </message>
+        <message>
+            <source>Sync</source>
+            <translation>Synkronoi</translation>
+        </message>
     </context>
     <context>
         <name>CalendarSettings</name>
@@ -4291,6 +4295,10 @@ on luettu %4.</translation>
         <message>
             <source>Link</source>
             <translation>Linkki</translation>
+        </message>
+        <message>
+            <source>Sync</source>
+            <translation>Synkronoi</translation>
         </message>
     </context>
     <context>

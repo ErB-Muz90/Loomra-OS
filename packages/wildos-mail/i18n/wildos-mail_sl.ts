@@ -940,6 +940,10 @@
             <source>Show the calendars</source>
             <translation>Pokaži koledarje</translation>
         </message>
+        <message>
+            <source>Sync</source>
+            <translation>Sinhroniziraj</translation>
+        </message>
     </context>
     <context>
         <name>CalendarSettings</name>
@@ -4303,6 +4307,10 @@ je bilo prebrano %4.</translation>
         <message>
             <source>Link</source>
             <translation>Povezava</translation>
+        </message>
+        <message>
+            <source>Sync</source>
+            <translation>Sinhroniziraj</translation>
         </message>
     </context>
     <context>
