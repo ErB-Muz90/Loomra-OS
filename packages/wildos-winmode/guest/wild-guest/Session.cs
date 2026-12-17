@@ -56,6 +56,7 @@ namespace WildOS.Guest
             try { Theme.Apply(Theme.Load()); } catch (Exception e) { Log.Write("theme: " + e.Message); }
             ConsoleDefault();
             Elevation.FoldersByShare(SharedDrive());
+            RecycleBin.OffForShare(SharedDrive());
             pool = new WarmPool();
             new Thread(Watch) { IsBackground = true, Name = "windows" }.Start();
             try

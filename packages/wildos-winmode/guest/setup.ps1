@@ -248,9 +248,20 @@ Step 'known-folders' $true {
         'Pictures'  = @('My Pictures', '{0DDD015D-B06C-45D5-8C4C-F59713854639}')
         'Desktop'   = @('Desktop', '{754AC886-DF64-4CBA-86B5-F7FBF4FBCEF5}')
     }
+    $bitbucket = 'HKCU:\Software\Microsoft\Windows\CurrentVersion\Explorer\BitBucket\KnownFolder'
+    $ids = @{
+        'Documents' = '{FDD39AD0-238F-46AF-ADB4-6C85480369C7}'
+        'Downloads' = '{374DE290-123F-4565-9164-39C4925E467B}'
+        'Pictures'  = '{33E28130-4E1E-4676-835A-98395C3BC3BB}'
+        'Desktop'   = '{B4BFCC3A-DB2C-424C-B029-7FE99A87C641}'
+    }
     foreach ($folder in $settings.folders) {
         $target = "\\tsclient\wildos\$folder"
         foreach ($value in $map[$folder]) { Set-Value $usf $value $target 'ExpandString' }
+        # Windows can't keep a recycle bin on the share and calls it
+        # corrupted at every sign-in (issue 233): deleting there deletes for
+        # good, as on a network drive. wild-guest sets the same in sessions.
+        if ($ids[$folder]) { Set-Value "$bitbucket\$($ids[$folder])" 'NukeOnDelete' 1 }
     }
 }
 

@@ -6,6 +6,7 @@ import struct
 import tempfile
 import time
 import unittest
+import unittest.mock
 
 from winmode import compat, config, firewall, guestlink, launchers, lifecycle, paths, rdp, theme, windows
 
@@ -780,6 +781,91 @@ class SharedFolders(unittest.TestCase):
             a, _ = self.agent(home)
             self.assertNotEqual(a.m_set_option(None, "folders", "Documents,../..", None), "")
             self.assertNotIn("folders", a.options)
+
+
+class RecycleBinOnShare(unittest.TestCase):
+    """Windows' recycle bin on the shared Desktop was "corrupted" at every
+    sign-in and kept Calculator from opening (issue 233). Windows no longer
+    keeps one there, and what an old one held goes to Wild OS's Trash."""
+
+    def info(self, path, original, version=2):
+        filetime = 133000000000000000
+        name = original.encode("utf-16-le") + b"\0\0"
+        if version == 2:
+            body = struct.pack("<qqqi", 2, 5, filetime, len(name) // 2) + name
+        else:
+            body = struct.pack("<qqq", 1, 5, filetime) + name.ljust(520, b"\0")
+        with open(path, "wb") as f:
+            f.write(body)
+
+    def test_deleted_files_go_to_trash_with_their_names(self):
+        with tempfile.TemporaryDirectory() as home:
+            desktop = os.path.join(home, "Desktop")
+            sid = os.path.join(desktop, "$RECYCLE.BIN", "S-1-5-21-1-2-3-1001")
+            os.makedirs(os.path.join(sid, "$RAB12CD"))
+            with open(os.path.join(sid, "$RAB12CD", "inside.txt"), "w") as f:
+                f.write("x")
+            self.info(os.path.join(sid, "$IAB12CD"), "\\\\tsclient\\wildos\\Desktop\\Old project")
+            with open(os.path.join(sid, "$R1X2Y3Z.txt"), "w") as f:
+                f.write("notes")
+            self.info(os.path.join(sid, "$I1X2Y3Z.txt"), "Z:\\Desktop\\notes.txt", version=1)
+            with open(os.path.join(sid, "$RQQQQQQ.png"), "w") as f:
+                f.write("orphan")
+            with open(os.path.join(desktop, "$RECYCLE.BIN", "desktop.ini"), "w") as f:
+                f.write("[.ShellClassInfo]")
+            self.info(os.path.join(sid, "$IEVIL00.txt"), "Z:\\Desktop\\..\\..\\etc\\passwd")
+            with open(os.path.join(sid, "$REVIL00.txt"), "w") as f:
+                f.write("e")
+
+            data = os.path.join(home, "data")
+            for name in ("Desktop", "Documents"):
+                os.makedirs(os.path.join(home, name), exist_ok=True)
+            env = {k: v for k, v in os.environ.items() if k != "XDG_DATA_HOME"}
+            with unittest.mock.patch.dict(os.environ, env, clear=True):
+                paths.drive_folder(["Desktop", "Documents"], data, home, os.path.join(home, ".config"))
+
+            self.assertFalse(os.path.exists(os.path.join(desktop, "$RECYCLE.BIN")))
+            trash = os.path.join(home, ".local", "share", "Trash")
+            self.assertEqual(sorted(os.listdir(os.path.join(trash, "files"))),
+                             ["$RQQQQQQ.png", "Old project", "notes.txt", "passwd"])
+            self.assertEqual(read(os.path.join(trash, "files", "Old project", "inside.txt")), "x")
+            info = read(os.path.join(trash, "info", "Old project.trashinfo"))
+            self.assertIn("Path=" + desktop.replace(" ", "%20") + "/Old%20project\n", info)
+            self.assertRegex(info, r"DeletionDate=2022-\d\d-\d\dT")
+            self.assertIn("Path=" + desktop + "/notes.txt\n", read(os.path.join(trash, "info", "notes.txt.trashinfo")))
+            # A path out of the folder is put back at its top.
+            self.assertIn("Path=" + desktop + "/passwd\n", read(os.path.join(trash, "info", "passwd.trashinfo")))
+
+    def test_a_name_in_trash_already_gets_another(self):
+        with tempfile.TemporaryDirectory() as home:
+            trash = os.path.join(home, "Trash")
+            for d in ("files", "info"):
+                os.makedirs(os.path.join(trash, d))
+            for i in range(2):
+                src = os.path.join(home, f"$R{i}.txt")
+                with open(src, "w") as f:
+                    f.write(str(i))
+                self.assertTrue(paths.trash_item(src, os.path.join(home, "Desktop", "a.txt"), None, trash))
+            self.assertEqual(sorted(os.listdir(os.path.join(trash, "files"))), ["a.2.txt", "a.txt"])
+
+    def test_only_the_known_folders(self):
+        with tempfile.TemporaryDirectory() as home:
+            music = os.path.join(home, "Music", "$RECYCLE.BIN")
+            os.makedirs(music)
+            with unittest.mock.patch.dict(os.environ, {"XDG_DATA_HOME": os.path.join(home, "share")}):
+                paths.drive_folder(["Music"], os.path.join(home, "data"), home, os.path.join(home, ".config"))
+            self.assertTrue(os.path.isdir(music))
+
+    def test_windows_is_told_not_to_keep_one(self):
+        setup = read(os.path.join(HERE, "..", "guest", "setup.ps1"))
+        self.assertIn("BitBucket\\KnownFolder", setup)
+        self.assertIn("'NukeOnDelete' 1", setup)
+        guest = read(os.path.join(HERE, "..", "guest", "wild-guest", "RecycleBin.cs"))
+        for folder_id in ("{B4BFCC3A-DB2C-424C-B029-7FE99A87C641}", "{FDD39AD0-238F-46AF-ADB4-6C85480369C7}",
+                          "{374DE290-123F-4565-9164-39C4925E467B}", "{33E28130-4E1E-4676-835A-98395C3BC3BB}"):
+            self.assertIn(folder_id, setup)
+            self.assertIn(folder_id, guest)
+        self.assertIn("RecycleBin.OffForShare(", read(os.path.join(HERE, "..", "guest", "wild-guest", "Session.cs")))
 
 
 class WindowsAppProblems(unittest.TestCase):

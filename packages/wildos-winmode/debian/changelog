@@ -1,3 +1,15 @@
+wildos-winmode (0.3.53) trixie; urgency=medium
+
+  * Windows no longer says the Recycle Bin on \\tsclient\wildos\Desktop is
+    corrupted at every start, and Store apps such as Calculator open
+    without it in the way (#233). Windows keeps no recycle bin in the
+    shared Desktop, Documents, Downloads and Pictures: deleting there from
+    a Windows app deletes for good after Windows asks, as on a network
+    drive. Whatever Windows' old bin there held goes to Wild OS's Trash
+    under its own name, ready to restore.
+
+ -- Wild OS Developers <dev@wildos.io>  Thu, 17 Dec 2026 11:17:18 +0000
+
 wildos-winmode (0.3.52) trixie; urgency=medium
 
   * A Windows app's loading window says what Windows is doing as it
