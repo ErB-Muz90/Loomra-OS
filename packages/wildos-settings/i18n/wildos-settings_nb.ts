@@ -7116,10 +7116,6 @@
             <translation>NVIDIA-driveren, bygget av Debian</translation>
         </message>
         <message>
-            <source>Much faster in games and 3D. Made by NVIDIA, closed source, version 550 as Debian ships it. Supports GeForce GTX 900 series cards up to RTX 40 series; RTX 50 cards keep the open driver for now.</source>
-            <translation>Mye raskere i spill og 3D. Laget av NVIDIA, lukket kildekode, versjon 550 slik Debian leverer den. Støtter GeForce-kort fra GTX 900-serien til RTX 40-serien; RTX 50-kort beholder den åpne driveren inntil videre.</translation>
-        </message>
-        <message>
             <source>NVIDIA's driver, built by NVIDIA</source>
             <translation>NVIDIA-driveren, bygget av NVIDIA</translation>
         </message>
@@ -7178,6 +7174,18 @@
         <message>
             <source>Show details</source>
             <translation>Vis detaljer</translation>
+        </message>
+        <message>
+            <source>Made by NVIDIA, closed source, version 550 as Debian ships it. Supports cards up to the RTX 40 series. NVIDIA's build is better on this card: with 550, games that run through Xwayland, like Minecraft Java Edition, can flicker or crash in full screen.</source>
+            <translation>Laget av NVIDIA, lukket kildekode, versjon 550 slik Debian leverer den. Støtter kort til og med RTX 40-serien. NVIDIAs utgave er bedre på dette kortet: med 550 kan spill som kjører gjennom Xwayland, som Minecraft Java Edition, flimre eller krasje i fullskjerm.</translation>
+        </message>
+        <message>
+            <source>Much faster in games and 3D. Made by NVIDIA, closed source, version 550 as Debian ships it. Supports GeForce GTX 900 series cards up to RTX 40 series. If a game flickers, turning on VSync in its settings usually helps.</source>
+            <translation>Mye raskere i spill og 3D. Laget av NVIDIA, lukket kildekode, versjon 550 slik Debian leverer den. Støtter GeForce-kort fra GTX 900-serien til RTX 40-serien. Hvis et spill flimrer, hjelper det som regel å slå på VSync i innstillingene til spillet.</translation>
+        </message>
+        <message>
+            <source>Recommended</source>
+            <translation>Anbefalt</translation>
         </message>
     </context>
     <context>

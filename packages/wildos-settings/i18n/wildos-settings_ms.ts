@@ -7112,10 +7112,6 @@
             <translation>Pemacu NVIDIA, dibina oleh Debian</translation>
         </message>
         <message>
-            <source>Much faster in games and 3D. Made by NVIDIA, closed source, version 550 as Debian ships it. Supports GeForce GTX 900 series cards up to RTX 40 series; RTX 50 cards keep the open driver for now.</source>
-            <translation>Jauh lebih pantas dalam permainan dan 3D. Dibuat oleh NVIDIA, sumber tertutup, versi 550 seperti yang dibekalkan Debian. Menyokong kad GeForce dari siri GTX 900 hingga siri RTX 40; kad RTX 50 kekal dengan pemacu terbuka buat masa ini.</translation>
-        </message>
-        <message>
             <source>NVIDIA's driver, built by NVIDIA</source>
             <translation>Pemacu NVIDIA, dibina oleh NVIDIA</translation>
         </message>
@@ -7174,6 +7170,18 @@
         <message>
             <source>Show details</source>
             <translation>Tunjukkan butiran</translation>
+        </message>
+        <message>
+            <source>Made by NVIDIA, closed source, version 550 as Debian ships it. Supports cards up to the RTX 40 series. NVIDIA's build is better on this card: with 550, games that run through Xwayland, like Minecraft Java Edition, can flicker or crash in full screen.</source>
+            <translation>Dibuat oleh NVIDIA, sumber tertutup, versi 550 seperti yang dibekalkan Debian. Menyokong kad hingga siri RTX 40. Binaan NVIDIA lebih baik untuk kad ini: dengan 550, permainan yang berjalan melalui Xwayland, seperti Minecraft Java Edition, boleh berkelip atau ranap dalam skrin penuh.</translation>
+        </message>
+        <message>
+            <source>Much faster in games and 3D. Made by NVIDIA, closed source, version 550 as Debian ships it. Supports GeForce GTX 900 series cards up to RTX 40 series. If a game flickers, turning on VSync in its settings usually helps.</source>
+            <translation>Jauh lebih pantas dalam permainan dan 3D. Dibuat oleh NVIDIA, sumber tertutup, versi 550 seperti yang dibekalkan Debian. Menyokong kad GeForce dari siri GTX 900 hingga siri RTX 40. Jika permainan berkelip, menghidupkan VSync dalam tetapannya biasanya membantu.</translation>
+        </message>
+        <message>
+            <source>Recommended</source>
+            <translation>Disyorkan</translation>
         </message>
     </context>
     <context>

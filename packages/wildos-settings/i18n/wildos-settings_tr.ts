@@ -7112,10 +7112,6 @@
             <translation>Debian tarafından derlenen NVIDIA sürücüsü</translation>
         </message>
         <message>
-            <source>Much faster in games and 3D. Made by NVIDIA, closed source, version 550 as Debian ships it. Supports GeForce GTX 900 series cards up to RTX 40 series; RTX 50 cards keep the open driver for now.</source>
-            <translation>Oyunlarda ve 3D'de çok daha hızlı. NVIDIA yapımı, kapalı kaynak, Debian'ın sunduğu haliyle sürüm 550. GTX 900 serisinden RTX 40 serisine kadar GeForce kartları destekler; RTX 50 kartlar şimdilik açık sürücüde kalır.</translation>
-        </message>
-        <message>
             <source>NVIDIA's driver, built by NVIDIA</source>
             <translation>NVIDIA tarafından derlenen NVIDIA sürücüsü</translation>
         </message>
@@ -7174,6 +7170,18 @@
         <message>
             <source>Show details</source>
             <translation>Ayrıntıları göster</translation>
+        </message>
+        <message>
+            <source>Made by NVIDIA, closed source, version 550 as Debian ships it. Supports cards up to the RTX 40 series. NVIDIA's build is better on this card: with 550, games that run through Xwayland, like Minecraft Java Edition, can flicker or crash in full screen.</source>
+            <translation>NVIDIA yapımı, kapalı kaynak, Debian'ın sunduğu haliyle sürüm 550. RTX 40 serisine kadar kartları destekler. Bu kartta NVIDIA'nın sürümü daha iyidir: 550 ile Minecraft Java Edition gibi Xwayland üzerinden çalışan oyunlar titreyebilir veya tam ekranda çökebilir.</translation>
+        </message>
+        <message>
+            <source>Much faster in games and 3D. Made by NVIDIA, closed source, version 550 as Debian ships it. Supports GeForce GTX 900 series cards up to RTX 40 series. If a game flickers, turning on VSync in its settings usually helps.</source>
+            <translation>Oyunlarda ve 3D'de çok daha hızlı. NVIDIA yapımı, kapalı kaynak, Debian'ın sunduğu haliyle sürüm 550. GTX 900 serisinden RTX 40 serisine kadar GeForce kartları destekler. Bir oyun titriyorsa, ayarlarında VSync'i açmak genellikle işe yarar.</translation>
+        </message>
+        <message>
+            <source>Recommended</source>
+            <translation>Önerilen</translation>
         </message>
     </context>
     <context>

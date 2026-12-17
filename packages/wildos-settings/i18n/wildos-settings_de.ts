@@ -7116,10 +7116,6 @@
             <translation>NVIDIA-Treiber, erstellt von Debian</translation>
         </message>
         <message>
-            <source>Much faster in games and 3D. Made by NVIDIA, closed source, version 550 as Debian ships it. Supports GeForce GTX 900 series cards up to RTX 40 series; RTX 50 cards keep the open driver for now.</source>
-            <translation>Viel schneller in Spielen und 3D. Von NVIDIA, Closed Source, Version 550 so, wie Debian sie ausliefert. Unterstützt GeForce-Karten von der Serie GTX 900 bis zur Serie RTX 40; Karten der Serie RTX 50 behalten vorerst den offenen Treiber.</translation>
-        </message>
-        <message>
             <source>NVIDIA's driver, built by NVIDIA</source>
             <translation>NVIDIA-Treiber, erstellt von NVIDIA</translation>
         </message>
@@ -7178,6 +7174,18 @@
         <message>
             <source>Show details</source>
             <translation>Details anzeigen</translation>
+        </message>
+        <message>
+            <source>Made by NVIDIA, closed source, version 550 as Debian ships it. Supports cards up to the RTX 40 series. NVIDIA's build is better on this card: with 550, games that run through Xwayland, like Minecraft Java Edition, can flicker or crash in full screen.</source>
+            <translation>Von NVIDIA, Closed Source, Version 550 so, wie Debian sie ausliefert. Unterstützt Karten bis zur Serie RTX 40. Auf dieser Karte ist NVIDIAs Version besser: Mit 550 können Spiele, die über Xwayland laufen, etwa Minecraft Java Edition, flackern oder im Vollbild abstürzen.</translation>
+        </message>
+        <message>
+            <source>Much faster in games and 3D. Made by NVIDIA, closed source, version 550 as Debian ships it. Supports GeForce GTX 900 series cards up to RTX 40 series. If a game flickers, turning on VSync in its settings usually helps.</source>
+            <translation>Viel schneller in Spielen und 3D. Von NVIDIA, Closed Source, Version 550 so, wie Debian sie ausliefert. Unterstützt GeForce-Karten von der Serie GTX 900 bis zur Serie RTX 40. Wenn ein Spiel flackert, hilft es meist, VSync in seinen Einstellungen einzuschalten.</translation>
+        </message>
+        <message>
+            <source>Recommended</source>
+            <translation>Empfohlen</translation>
         </message>
     </context>
     <context>

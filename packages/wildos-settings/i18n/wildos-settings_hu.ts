@@ -7112,10 +7112,6 @@
             <translation>Az NVIDIA illesztőprogramja, a Debian fordításában</translation>
         </message>
         <message>
-            <source>Much faster in games and 3D. Made by NVIDIA, closed source, version 550 as Debian ships it. Supports GeForce GTX 900 series cards up to RTX 40 series; RTX 50 cards keep the open driver for now.</source>
-            <translation>Sokkal gyorsabb játékokban és 3D-ben. Az NVIDIA készítette, zárt forráskódú, 550-es verzió, ahogy a Debian szállítja. A GeForce kártyákat a GTX 900 sorozattól az RTX 40 sorozatig támogatja; az RTX 50 kártyák egyelőre a nyílt illesztőprogramnál maradnak.</translation>
-        </message>
-        <message>
             <source>NVIDIA's driver, built by NVIDIA</source>
             <translation>Az NVIDIA illesztőprogramja, az NVIDIA fordításában</translation>
         </message>
@@ -7174,6 +7170,18 @@
         <message>
             <source>Show details</source>
             <translation>Részletek megjelenítése</translation>
+        </message>
+        <message>
+            <source>Made by NVIDIA, closed source, version 550 as Debian ships it. Supports cards up to the RTX 40 series. NVIDIA's build is better on this card: with 550, games that run through Xwayland, like Minecraft Java Edition, can flicker or crash in full screen.</source>
+            <translation>Az NVIDIA készítette, zárt forráskódú, 550-es verzió, ahogy a Debian szállítja. Az RTX 40 sorozatig támogatja a kártyákat. Ezen a kártyán az NVIDIA saját változata a jobb: az 550-essel az Xwaylanden át futó játékok, például a Minecraft Java Edition, villoghatnak vagy teljes képernyőn összeomolhatnak.</translation>
+        </message>
+        <message>
+            <source>Much faster in games and 3D. Made by NVIDIA, closed source, version 550 as Debian ships it. Supports GeForce GTX 900 series cards up to RTX 40 series. If a game flickers, turning on VSync in its settings usually helps.</source>
+            <translation>Sokkal gyorsabb játékokban és 3D-ben. Az NVIDIA készítette, zárt forráskódú, 550-es verzió, ahogy a Debian szállítja. A GeForce kártyákat a GTX 900 sorozattól az RTX 40 sorozatig támogatja. Ha egy játék villog, általában segít, ha a beállításaiban bekapcsolod a VSyncet.</translation>
+        </message>
+        <message>
+            <source>Recommended</source>
+            <translation>Ajánlott</translation>
         </message>
     </context>
     <context>

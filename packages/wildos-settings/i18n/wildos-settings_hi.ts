@@ -7116,10 +7116,6 @@
             <translation>NVIDIA का ड्राइवर, Debian द्वारा बनाया गया</translation>
         </message>
         <message>
-            <source>Much faster in games and 3D. Made by NVIDIA, closed source, version 550 as Debian ships it. Supports GeForce GTX 900 series cards up to RTX 40 series; RTX 50 cards keep the open driver for now.</source>
-            <translation>गेम और 3D में कहीं तेज़। NVIDIA का बनाया, क्लोज़्ड सोर्स, संस्करण 550 जैसा Debian देता है। GeForce GTX 900 सीरीज़ से RTX 40 सीरीज़ तक के कार्ड का समर्थन करता है; RTX 50 कार्ड फ़िलहाल ओपन ड्राइवर पर ही रहते हैं।</translation>
-        </message>
-        <message>
             <source>NVIDIA's driver, built by NVIDIA</source>
             <translation>NVIDIA का ड्राइवर, NVIDIA द्वारा बनाया गया</translation>
         </message>
@@ -7178,6 +7174,18 @@
         <message>
             <source>Show details</source>
             <translation>विवरण दिखाएँ</translation>
+        </message>
+        <message>
+            <source>Made by NVIDIA, closed source, version 550 as Debian ships it. Supports cards up to the RTX 40 series. NVIDIA's build is better on this card: with 550, games that run through Xwayland, like Minecraft Java Edition, can flicker or crash in full screen.</source>
+            <translation>NVIDIA का बनाया, क्लोज़्ड सोर्स, संस्करण 550 जैसा Debian देता है। RTX 40 सीरीज़ तक के कार्ड का समर्थन करता है। इस कार्ड पर NVIDIA का बिल्ड बेहतर है: 550 पर Xwayland से चलने वाले गेम, जैसे Minecraft Java Edition, टिमटिमा सकते हैं या फ़ुल स्क्रीन में क्रैश हो सकते हैं।</translation>
+        </message>
+        <message>
+            <source>Much faster in games and 3D. Made by NVIDIA, closed source, version 550 as Debian ships it. Supports GeForce GTX 900 series cards up to RTX 40 series. If a game flickers, turning on VSync in its settings usually helps.</source>
+            <translation>गेम और 3D में कहीं तेज़। NVIDIA का बनाया, क्लोज़्ड सोर्स, संस्करण 550 जैसा Debian देता है। GeForce GTX 900 सीरीज़ से RTX 40 सीरीज़ तक के कार्ड का समर्थन करता है। अगर कोई गेम टिमटिमाए, तो उसकी सेटिंग में VSync चालू करने से आम तौर पर मदद मिलती है।</translation>
+        </message>
+        <message>
+            <source>Recommended</source>
+            <translation>अनुशंसित</translation>
         </message>
     </context>
     <context>

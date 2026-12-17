@@ -7116,10 +7116,6 @@
             <translation>NVIDIA's driver, bygget af Debian</translation>
         </message>
         <message>
-            <source>Much faster in games and 3D. Made by NVIDIA, closed source, version 550 as Debian ships it. Supports GeForce GTX 900 series cards up to RTX 40 series; RTX 50 cards keep the open driver for now.</source>
-            <translation>Meget hurtigere i spil og 3D. Lavet af NVIDIA, lukket kildekode, version 550 som Debian leverer den. Understøtter GeForce-kort fra GTX 900-serien op til RTX 40-serien; RTX 50-kort beholder den åbne driver indtil videre.</translation>
-        </message>
-        <message>
             <source>NVIDIA's driver, built by NVIDIA</source>
             <translation>NVIDIA's driver, bygget af NVIDIA</translation>
         </message>
@@ -7178,6 +7174,18 @@
         <message>
             <source>Show details</source>
             <translation>Vis detaljer</translation>
+        </message>
+        <message>
+            <source>Made by NVIDIA, closed source, version 550 as Debian ships it. Supports cards up to the RTX 40 series. NVIDIA's build is better on this card: with 550, games that run through Xwayland, like Minecraft Java Edition, can flicker or crash in full screen.</source>
+            <translation>Lavet af NVIDIA, lukket kildekode, version 550 som Debian leverer den. Understøtter kort op til RTX 40-serien. NVIDIAs udgave er bedre på dette kort: med 550 kan spil, der kører gennem Xwayland, som Minecraft Java Edition, flimre eller gå ned i fuld skærm.</translation>
+        </message>
+        <message>
+            <source>Much faster in games and 3D. Made by NVIDIA, closed source, version 550 as Debian ships it. Supports GeForce GTX 900 series cards up to RTX 40 series. If a game flickers, turning on VSync in its settings usually helps.</source>
+            <translation>Meget hurtigere i spil og 3D. Lavet af NVIDIA, lukket kildekode, version 550 som Debian leverer den. Understøtter GeForce-kort fra GTX 900-serien op til RTX 40-serien. Hvis et spil flimrer, hjælper det som regel at slå VSync til i spillets indstillinger.</translation>
+        </message>
+        <message>
+            <source>Recommended</source>
+            <translation>Anbefalet</translation>
         </message>
     </context>
     <context>

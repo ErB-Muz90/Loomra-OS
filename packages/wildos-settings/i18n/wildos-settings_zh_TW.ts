@@ -7112,10 +7112,6 @@
             <translation>NVIDIA 驅動程式，由 Debian 建置</translation>
         </message>
         <message>
-            <source>Much faster in games and 3D. Made by NVIDIA, closed source, version 550 as Debian ships it. Supports GeForce GTX 900 series cards up to RTX 40 series; RTX 50 cards keep the open driver for now.</source>
-            <translation>在遊戲和 3D 中快得多。由 NVIDIA 製作，封閉原始碼，Debian 所提供的 550 版。支援 GeForce GTX 900 系列到 RTX 40 系列顯示卡；RTX 50 顯示卡暫時繼續使用開放原始碼驅動程式。</translation>
-        </message>
-        <message>
             <source>NVIDIA's driver, built by NVIDIA</source>
             <translation>NVIDIA 驅動程式，由 NVIDIA 建置</translation>
         </message>
@@ -7174,6 +7170,18 @@
         <message>
             <source>Show details</source>
             <translation>顯示詳細資料</translation>
+        </message>
+        <message>
+            <source>Made by NVIDIA, closed source, version 550 as Debian ships it. Supports cards up to the RTX 40 series. NVIDIA's build is better on this card: with 550, games that run through Xwayland, like Minecraft Java Edition, can flicker or crash in full screen.</source>
+            <translation>由 NVIDIA 製作，封閉原始碼，Debian 所提供的 550 版。支援到 RTX 40 系列的顯示卡。這張顯示卡更適合用 NVIDIA 的版本：在 550 上，透過 Xwayland 執行的遊戲（例如 Minecraft Java 版）可能閃爍，或在全螢幕時當掉。</translation>
+        </message>
+        <message>
+            <source>Much faster in games and 3D. Made by NVIDIA, closed source, version 550 as Debian ships it. Supports GeForce GTX 900 series cards up to RTX 40 series. If a game flickers, turning on VSync in its settings usually helps.</source>
+            <translation>在遊戲和 3D 中快得多。由 NVIDIA 製作，封閉原始碼，Debian 所提供的 550 版。支援 GeForce GTX 900 系列到 RTX 40 系列顯示卡。如果遊戲閃爍，在遊戲設定中開啟垂直同步（VSync）通常會有幫助。</translation>
+        </message>
+        <message>
+            <source>Recommended</source>
+            <translation>建議</translation>
         </message>
     </context>
     <context>

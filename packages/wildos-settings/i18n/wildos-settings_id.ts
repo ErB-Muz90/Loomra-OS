@@ -7112,10 +7112,6 @@
             <translation>Driver NVIDIA, dibuat oleh Debian</translation>
         </message>
         <message>
-            <source>Much faster in games and 3D. Made by NVIDIA, closed source, version 550 as Debian ships it. Supports GeForce GTX 900 series cards up to RTX 40 series; RTX 50 cards keep the open driver for now.</source>
-            <translation>Jauh lebih cepat untuk game dan 3D. Dibuat oleh NVIDIA, sumber tertutup, versi 550 seperti yang disediakan Debian. Mendukung kartu GeForce dari seri GTX 900 hingga seri RTX 40; kartu RTX 50 tetap memakai driver terbuka untuk saat ini.</translation>
-        </message>
-        <message>
             <source>NVIDIA's driver, built by NVIDIA</source>
             <translation>Driver NVIDIA, dibuat oleh NVIDIA</translation>
         </message>
@@ -7174,6 +7170,18 @@
         <message>
             <source>Show details</source>
             <translation>Tampilkan detail</translation>
+        </message>
+        <message>
+            <source>Made by NVIDIA, closed source, version 550 as Debian ships it. Supports cards up to the RTX 40 series. NVIDIA's build is better on this card: with 550, games that run through Xwayland, like Minecraft Java Edition, can flicker or crash in full screen.</source>
+            <translation>Dibuat oleh NVIDIA, sumber tertutup, versi 550 seperti yang disediakan Debian. Mendukung kartu hingga seri RTX 40. Build NVIDIA lebih baik untuk kartu ini: dengan 550, game yang berjalan lewat Xwayland, seperti Minecraft Java Edition, bisa berkedip atau crash dalam layar penuh.</translation>
+        </message>
+        <message>
+            <source>Much faster in games and 3D. Made by NVIDIA, closed source, version 550 as Debian ships it. Supports GeForce GTX 900 series cards up to RTX 40 series. If a game flickers, turning on VSync in its settings usually helps.</source>
+            <translation>Jauh lebih cepat untuk game dan 3D. Dibuat oleh NVIDIA, sumber tertutup, versi 550 seperti yang disediakan Debian. Mendukung kartu GeForce dari seri GTX 900 hingga seri RTX 40. Jika game berkedip, menyalakan VSync di pengaturannya biasanya membantu.</translation>
+        </message>
+        <message>
+            <source>Recommended</source>
+            <translation>Direkomendasikan</translation>
         </message>
     </context>
     <context>

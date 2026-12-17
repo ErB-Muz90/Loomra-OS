@@ -7116,10 +7116,6 @@
             <translation>NVIDIA चा ड्रायव्हर, Debian ने बनवलेला</translation>
         </message>
         <message>
-            <source>Much faster in games and 3D. Made by NVIDIA, closed source, version 550 as Debian ships it. Supports GeForce GTX 900 series cards up to RTX 40 series; RTX 50 cards keep the open driver for now.</source>
-            <translation>गेम आणि 3D मध्ये खूप वेगवान. NVIDIA ने बनवलेला, क्लोज्ड सोर्स, Debian देते ती आवृत्ती 550. GeForce GTX 900 मालिकेपासून RTX 40 मालिकेपर्यंतच्या कार्डना समर्थन देतो; RTX 50 कार्ड सध्या ओपन ड्रायव्हरवरच राहतात.</translation>
-        </message>
-        <message>
             <source>NVIDIA's driver, built by NVIDIA</source>
             <translation>NVIDIA चा ड्रायव्हर, NVIDIA ने बनवलेला</translation>
         </message>
@@ -7178,6 +7174,18 @@
         <message>
             <source>Show details</source>
             <translation>तपशील दाखवा</translation>
+        </message>
+        <message>
+            <source>Made by NVIDIA, closed source, version 550 as Debian ships it. Supports cards up to the RTX 40 series. NVIDIA's build is better on this card: with 550, games that run through Xwayland, like Minecraft Java Edition, can flicker or crash in full screen.</source>
+            <translation>NVIDIA ने बनवलेला, क्लोज्ड सोर्स, Debian देते ती आवृत्ती 550. RTX 40 मालिकेपर्यंतच्या कार्डना समर्थन देतो. या कार्डवर NVIDIA चा बिल्ड चांगला आहे: 550 वर Xwayland मधून चालणारे गेम, जसे Minecraft Java Edition, लुकलुकू शकतात किंवा फुल स्क्रीनमध्ये क्रॅश होऊ शकतात.</translation>
+        </message>
+        <message>
+            <source>Much faster in games and 3D. Made by NVIDIA, closed source, version 550 as Debian ships it. Supports GeForce GTX 900 series cards up to RTX 40 series. If a game flickers, turning on VSync in its settings usually helps.</source>
+            <translation>गेम आणि 3D मध्ये खूप वेगवान. NVIDIA ने बनवलेला, क्लोज्ड सोर्स, Debian देते ती आवृत्ती 550. GeForce GTX 900 मालिकेपासून RTX 40 मालिकेपर्यंतच्या कार्डना समर्थन देतो. एखादा गेम लुकलुकत असल्यास, त्याच्या सेटिंग्जमध्ये VSync चालू केल्याने सहसा मदत होते.</translation>
+        </message>
+        <message>
+            <source>Recommended</source>
+            <translation>शिफारस केलेले</translation>
         </message>
     </context>
     <context>

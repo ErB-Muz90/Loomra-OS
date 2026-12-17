@@ -7116,10 +7116,6 @@
             <translation>Controlador de NVIDIA, compilat per Debian</translation>
         </message>
         <message>
-            <source>Much faster in games and 3D. Made by NVIDIA, closed source, version 550 as Debian ships it. Supports GeForce GTX 900 series cards up to RTX 40 series; RTX 50 cards keep the open driver for now.</source>
-            <translation>Molt més ràpid en jocs i 3D. Fet per NVIDIA, de codi tancat, versió 550 tal com la distribueix Debian. Admet targetes GeForce des de la sèrie GTX 900 fins a la sèrie RTX 40; les targetes RTX 50 mantenen el controlador obert de moment.</translation>
-        </message>
-        <message>
             <source>NVIDIA's driver, built by NVIDIA</source>
             <translation>Controlador de NVIDIA, compilat per NVIDIA</translation>
         </message>
@@ -7178,6 +7174,18 @@
         <message>
             <source>Show details</source>
             <translation>Mostra els detalls</translation>
+        </message>
+        <message>
+            <source>Made by NVIDIA, closed source, version 550 as Debian ships it. Supports cards up to the RTX 40 series. NVIDIA's build is better on this card: with 550, games that run through Xwayland, like Minecraft Java Edition, can flicker or crash in full screen.</source>
+            <translation>Fet per NVIDIA, de codi tancat, versió 550 tal com la distribueix Debian. Admet targetes fins a la sèrie RTX 40. En aquesta targeta és millor la versió de NVIDIA: amb la 550, els jocs que funcionen a través de Xwayland, com Minecraft Java Edition, poden parpellejar o fallar a pantalla completa.</translation>
+        </message>
+        <message>
+            <source>Much faster in games and 3D. Made by NVIDIA, closed source, version 550 as Debian ships it. Supports GeForce GTX 900 series cards up to RTX 40 series. If a game flickers, turning on VSync in its settings usually helps.</source>
+            <translation>Molt més ràpid en jocs i 3D. Fet per NVIDIA, de codi tancat, versió 550 tal com la distribueix Debian. Admet targetes GeForce des de la sèrie GTX 900 fins a la sèrie RTX 40. Si un joc parpelleja, activar la VSync a la seva configuració sol ajudar.</translation>
+        </message>
+        <message>
+            <source>Recommended</source>
+            <translation>Recomanat</translation>
         </message>
     </context>
     <context>

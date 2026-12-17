@@ -7112,10 +7112,6 @@
             <translation>NVIDIA 드라이버, Debian 빌드</translation>
         </message>
         <message>
-            <source>Much faster in games and 3D. Made by NVIDIA, closed source, version 550 as Debian ships it. Supports GeForce GTX 900 series cards up to RTX 40 series; RTX 50 cards keep the open driver for now.</source>
-            <translation>게임과 3D에서 훨씬 빠릅니다. NVIDIA가 만든 비공개 소스 드라이버로, Debian이 제공하는 버전 550입니다. GeForce GTX 900 시리즈부터 RTX 40 시리즈까지의 카드를 지원하며, RTX 50 카드는 당분간 오픈 드라이버를 유지합니다.</translation>
-        </message>
-        <message>
             <source>NVIDIA's driver, built by NVIDIA</source>
             <translation>NVIDIA 드라이버, NVIDIA 빌드</translation>
         </message>
@@ -7174,6 +7170,18 @@
         <message>
             <source>Show details</source>
             <translation>세부 정보 표시</translation>
+        </message>
+        <message>
+            <source>Made by NVIDIA, closed source, version 550 as Debian ships it. Supports cards up to the RTX 40 series. NVIDIA's build is better on this card: with 550, games that run through Xwayland, like Minecraft Java Edition, can flicker or crash in full screen.</source>
+            <translation>NVIDIA가 만든 비공개 소스 드라이버로, Debian이 제공하는 버전 550입니다. RTX 40 시리즈까지의 카드를 지원합니다. 이 카드에는 NVIDIA 빌드가 더 좋습니다. 550에서는 Minecraft Java Edition처럼 Xwayland로 실행되는 게임이 깜박이거나 전체 화면에서 멈출 수 있습니다.</translation>
+        </message>
+        <message>
+            <source>Much faster in games and 3D. Made by NVIDIA, closed source, version 550 as Debian ships it. Supports GeForce GTX 900 series cards up to RTX 40 series. If a game flickers, turning on VSync in its settings usually helps.</source>
+            <translation>게임과 3D에서 훨씬 빠릅니다. NVIDIA가 만든 비공개 소스 드라이버로, Debian이 제공하는 버전 550입니다. GeForce GTX 900 시리즈부터 RTX 40 시리즈까지의 카드를 지원합니다. 게임이 깜박이면 게임 설정에서 VSync를 켜면 대개 나아집니다.</translation>
+        </message>
+        <message>
+            <source>Recommended</source>
+            <translation>추천</translation>
         </message>
     </context>
     <context>

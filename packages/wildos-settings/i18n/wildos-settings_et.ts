@@ -7116,10 +7116,6 @@
             <translation>NVIDIA draiver, koostanud Debian</translation>
         </message>
         <message>
-            <source>Much faster in games and 3D. Made by NVIDIA, closed source, version 550 as Debian ships it. Supports GeForce GTX 900 series cards up to RTX 40 series; RTX 50 cards keep the open driver for now.</source>
-            <translation>Mängudes ja 3D-s palju kiirem. NVIDIA tehtud, suletud lähtekoodiga, versioon 550 nii, nagu Debian seda pakub. Toetab GeForce kaarte alates GTX 900 seeriast kuni RTX 40 seeriani; RTX 50 kaardid jäävad praegu avatud draiveri juurde.</translation>
-        </message>
-        <message>
             <source>NVIDIA's driver, built by NVIDIA</source>
             <translation>NVIDIA draiver, koostanud NVIDIA</translation>
         </message>
@@ -7178,6 +7174,18 @@
         <message>
             <source>Show details</source>
             <translation>Näita üksikasju</translation>
+        </message>
+        <message>
+            <source>Made by NVIDIA, closed source, version 550 as Debian ships it. Supports cards up to the RTX 40 series. NVIDIA's build is better on this card: with 550, games that run through Xwayland, like Minecraft Java Edition, can flicker or crash in full screen.</source>
+            <translation>NVIDIA tehtud, suletud lähtekoodiga, versioon 550 nii, nagu Debian seda pakub. Toetab kaarte kuni RTX 40 seeriani. Sellel kaardil on NVIDIA versioon parem: 550-ga võivad Xwaylandi kaudu töötavad mängud, nagu Minecraft Java Edition, virvendada või täisekraanil kokku joosta.</translation>
+        </message>
+        <message>
+            <source>Much faster in games and 3D. Made by NVIDIA, closed source, version 550 as Debian ships it. Supports GeForce GTX 900 series cards up to RTX 40 series. If a game flickers, turning on VSync in its settings usually helps.</source>
+            <translation>Mängudes ja 3D-s palju kiirem. NVIDIA tehtud, suletud lähtekoodiga, versioon 550 nii, nagu Debian seda pakub. Toetab GeForce kaarte alates GTX 900 seeriast kuni RTX 40 seeriani. Kui mäng virvendab, aitab tavaliselt VSynci sisselülitamine mängu seadetes.</translation>
+        </message>
+        <message>
+            <source>Recommended</source>
+            <translation>Soovitatud</translation>
         </message>
     </context>
     <context>

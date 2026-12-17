@@ -7116,10 +7116,6 @@
             <translation>Драйверът на NVIDIA, създаден от Debian</translation>
         </message>
         <message>
-            <source>Much faster in games and 3D. Made by NVIDIA, closed source, version 550 as Debian ships it. Supports GeForce GTX 900 series cards up to RTX 40 series; RTX 50 cards keep the open driver for now.</source>
-            <translation>Много по-бърз в игри и 3D. Направен от NVIDIA, със затворен код, версия 550, както я предлага Debian. Поддържа карти GeForce от серия GTX 900 до серия RTX 40; картите RTX 50 засега остават с отворения драйвер.</translation>
-        </message>
-        <message>
             <source>NVIDIA's driver, built by NVIDIA</source>
             <translation>Драйверът на NVIDIA, създаден от NVIDIA</translation>
         </message>
@@ -7178,6 +7174,18 @@
         <message>
             <source>Show details</source>
             <translation>Показване на подробностите</translation>
+        </message>
+        <message>
+            <source>Made by NVIDIA, closed source, version 550 as Debian ships it. Supports cards up to the RTX 40 series. NVIDIA's build is better on this card: with 550, games that run through Xwayland, like Minecraft Java Edition, can flicker or crash in full screen.</source>
+            <translation>Направен от NVIDIA, със затворен код, версия 550, както я предлага Debian. Поддържа карти до серия RTX 40. На тази карта версията на NVIDIA е по-добра: с 550 игрите, които работят през Xwayland, като Minecraft Java Edition, може да примигват или да се сриват на цял екран.</translation>
+        </message>
+        <message>
+            <source>Much faster in games and 3D. Made by NVIDIA, closed source, version 550 as Debian ships it. Supports GeForce GTX 900 series cards up to RTX 40 series. If a game flickers, turning on VSync in its settings usually helps.</source>
+            <translation>Много по-бърз в игри и 3D. Направен от NVIDIA, със затворен код, версия 550, както я предлага Debian. Поддържа карти GeForce от серия GTX 900 до серия RTX 40. Ако някоя игра примигва, включването на VSync в настройките ѝ обикновено помага.</translation>
+        </message>
+        <message>
+            <source>Recommended</source>
+            <translation>Препоръчва се</translation>
         </message>
     </context>
     <context>

@@ -7116,10 +7116,6 @@
             <translation>NVIDIA డ్రైవర్, Debian నిర్మించినది</translation>
         </message>
         <message>
-            <source>Much faster in games and 3D. Made by NVIDIA, closed source, version 550 as Debian ships it. Supports GeForce GTX 900 series cards up to RTX 40 series; RTX 50 cards keep the open driver for now.</source>
-            <translation>గేమ్‌లు మరియు 3Dలో చాలా వేగంగా ఉంటుంది. NVIDIA తయారు చేసినది, క్లోజ్డ్ సోర్స్, Debian అందించే వెర్షన్ 550. GeForce GTX 900 సిరీస్ నుండి RTX 40 సిరీస్ వరకు కార్డ్‌లకు మద్దతు ఇస్తుంది; RTX 50 కార్డ్‌లు ప్రస్తుతానికి ఓపెన్ డ్రైవర్‌తోనే ఉంటాయి.</translation>
-        </message>
-        <message>
             <source>NVIDIA's driver, built by NVIDIA</source>
             <translation>NVIDIA డ్రైవర్, NVIDIA నిర్మించినది</translation>
         </message>
@@ -7178,6 +7174,18 @@
         <message>
             <source>Show details</source>
             <translation>వివరాలను చూపించు</translation>
+        </message>
+        <message>
+            <source>Made by NVIDIA, closed source, version 550 as Debian ships it. Supports cards up to the RTX 40 series. NVIDIA's build is better on this card: with 550, games that run through Xwayland, like Minecraft Java Edition, can flicker or crash in full screen.</source>
+            <translation>NVIDIA తయారు చేసినది, క్లోజ్డ్ సోర్స్, Debian అందించే వెర్షన్ 550. RTX 40 సిరీస్ వరకు కార్డ్‌లకు మద్దతు ఇస్తుంది. ఈ కార్డ్‌కు NVIDIA బిల్డ్ మంచిది: 550తో Minecraft Java Edition వంటి Xwayland ద్వారా నడిచే గేమ్‌లు మిణుకుమిణుకుమనవచ్చు లేదా ఫుల్ స్క్రీన్‌లో క్రాష్ కావచ్చు.</translation>
+        </message>
+        <message>
+            <source>Much faster in games and 3D. Made by NVIDIA, closed source, version 550 as Debian ships it. Supports GeForce GTX 900 series cards up to RTX 40 series. If a game flickers, turning on VSync in its settings usually helps.</source>
+            <translation>గేమ్‌లు మరియు 3Dలో చాలా వేగంగా ఉంటుంది. NVIDIA తయారు చేసినది, క్లోజ్డ్ సోర్స్, Debian అందించే వెర్షన్ 550. GeForce GTX 900 సిరీస్ నుండి RTX 40 సిరీస్ వరకు కార్డ్‌లకు మద్దతు ఇస్తుంది. ఏదైనా గేమ్ మిణుకుమిణుకుమంటే, దాని సెట్టింగ్‌లలో VSync ఆన్ చేయడం సాధారణంగా సహాయపడుతుంది.</translation>
+        </message>
+        <message>
+            <source>Recommended</source>
+            <translation>సిఫార్సు చేయబడింది</translation>
         </message>
     </context>
     <context>

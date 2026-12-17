@@ -7120,10 +7120,6 @@
             <translation>Sterownik NVIDIA skompilowany przez Debiana</translation>
         </message>
         <message>
-            <source>Much faster in games and 3D. Made by NVIDIA, closed source, version 550 as Debian ships it. Supports GeForce GTX 900 series cards up to RTX 40 series; RTX 50 cards keep the open driver for now.</source>
-            <translation>Znacznie szybszy w grach i 3D. Stworzony przez NVIDIA, o zamkniętym kodzie, wersja 550 w postaci dostarczanej przez Debiana. Obsługuje karty GeForce od serii GTX 900 do serii RTX 40; karty RTX 50 na razie zostają przy sterowniku otwartym.</translation>
-        </message>
-        <message>
             <source>NVIDIA's driver, built by NVIDIA</source>
             <translation>Sterownik NVIDIA skompilowany przez NVIDIA</translation>
         </message>
@@ -7182,6 +7178,18 @@
         <message>
             <source>Show details</source>
             <translation>Pokaż szczegóły</translation>
+        </message>
+        <message>
+            <source>Made by NVIDIA, closed source, version 550 as Debian ships it. Supports cards up to the RTX 40 series. NVIDIA's build is better on this card: with 550, games that run through Xwayland, like Minecraft Java Edition, can flicker or crash in full screen.</source>
+            <translation>Stworzony przez NVIDIA, o zamkniętym kodzie, wersja 550 w postaci dostarczanej przez Debiana. Obsługuje karty do serii RTX 40. Na tej karcie lepsza jest wersja od NVIDIA: z 550 gry działające przez Xwayland, takie jak Minecraft Java Edition, mogą migotać lub zawieszać się na pełnym ekranie.</translation>
+        </message>
+        <message>
+            <source>Much faster in games and 3D. Made by NVIDIA, closed source, version 550 as Debian ships it. Supports GeForce GTX 900 series cards up to RTX 40 series. If a game flickers, turning on VSync in its settings usually helps.</source>
+            <translation>Znacznie szybszy w grach i 3D. Stworzony przez NVIDIA, o zamkniętym kodzie, wersja 550 w postaci dostarczanej przez Debiana. Obsługuje karty GeForce od serii GTX 900 do serii RTX 40. Jeśli gra migocze, zwykle pomaga włączenie VSync w jej ustawieniach.</translation>
+        </message>
+        <message>
+            <source>Recommended</source>
+            <translation>Polecany</translation>
         </message>
     </context>
     <context>

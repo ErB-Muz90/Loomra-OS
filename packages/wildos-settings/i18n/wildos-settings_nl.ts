@@ -7116,10 +7116,6 @@
             <translation>NVIDIA-stuurprogramma, gebouwd door Debian</translation>
         </message>
         <message>
-            <source>Much faster in games and 3D. Made by NVIDIA, closed source, version 550 as Debian ships it. Supports GeForce GTX 900 series cards up to RTX 40 series; RTX 50 cards keep the open driver for now.</source>
-            <translation>Veel sneller in games en 3D. Gemaakt door NVIDIA, closed source, versie 550 zoals Debian die levert. Ondersteunt GeForce-kaarten van de GTX 900-serie tot de RTX 40-serie; RTX 50-kaarten houden voorlopig het open stuurprogramma.</translation>
-        </message>
-        <message>
             <source>NVIDIA's driver, built by NVIDIA</source>
             <translation>NVIDIA-stuurprogramma, gebouwd door NVIDIA</translation>
         </message>
@@ -7178,6 +7174,18 @@
         <message>
             <source>Show details</source>
             <translation>Details tonen</translation>
+        </message>
+        <message>
+            <source>Made by NVIDIA, closed source, version 550 as Debian ships it. Supports cards up to the RTX 40 series. NVIDIA's build is better on this card: with 550, games that run through Xwayland, like Minecraft Java Edition, can flicker or crash in full screen.</source>
+            <translation>Gemaakt door NVIDIA, closed source, versie 550 zoals Debian die levert. Ondersteunt kaarten tot en met de RTX 40-serie. Op deze kaart is de versie van NVIDIA beter: met 550 kunnen games die via Xwayland draaien, zoals Minecraft Java Edition, flikkeren of in volledig scherm crashen.</translation>
+        </message>
+        <message>
+            <source>Much faster in games and 3D. Made by NVIDIA, closed source, version 550 as Debian ships it. Supports GeForce GTX 900 series cards up to RTX 40 series. If a game flickers, turning on VSync in its settings usually helps.</source>
+            <translation>Veel sneller in games en 3D. Gemaakt door NVIDIA, closed source, versie 550 zoals Debian die levert. Ondersteunt GeForce-kaarten van de GTX 900-serie tot de RTX 40-serie. Flikkert een game, dan helpt VSync aanzetten in de instellingen van die game meestal.</translation>
+        </message>
+        <message>
+            <source>Recommended</source>
+            <translation>Aanbevolen</translation>
         </message>
     </context>
     <context>

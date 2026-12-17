@@ -7116,10 +7116,6 @@
             <translation>Πρόγραμμα οδήγησης της NVIDIA, μεταγλωττισμένο από το Debian</translation>
         </message>
         <message>
-            <source>Much faster in games and 3D. Made by NVIDIA, closed source, version 550 as Debian ships it. Supports GeForce GTX 900 series cards up to RTX 40 series; RTX 50 cards keep the open driver for now.</source>
-            <translation>Πολύ πιο γρήγορο σε παιχνίδια και 3D. Από την NVIDIA, κλειστού κώδικα, έκδοση 550 όπως τη διαθέτει το Debian. Υποστηρίζει κάρτες GeForce από τη σειρά GTX 900 έως τη σειρά RTX 40· οι κάρτες RTX 50 κρατούν το ανοιχτό πρόγραμμα οδήγησης προς το παρόν.</translation>
-        </message>
-        <message>
             <source>NVIDIA's driver, built by NVIDIA</source>
             <translation>Πρόγραμμα οδήγησης της NVIDIA, μεταγλωττισμένο από την NVIDIA</translation>
         </message>
@@ -7178,6 +7174,18 @@
         <message>
             <source>Show details</source>
             <translation>Εμφάνιση λεπτομερειών</translation>
+        </message>
+        <message>
+            <source>Made by NVIDIA, closed source, version 550 as Debian ships it. Supports cards up to the RTX 40 series. NVIDIA's build is better on this card: with 550, games that run through Xwayland, like Minecraft Java Edition, can flicker or crash in full screen.</source>
+            <translation>Από την NVIDIA, κλειστού κώδικα, έκδοση 550 όπως τη διαθέτει το Debian. Υποστηρίζει κάρτες έως τη σειρά RTX 40. Σε αυτή την κάρτα η έκδοση της NVIDIA είναι καλύτερη: με την 550, τα παιχνίδια που τρέχουν μέσω Xwayland, όπως το Minecraft Java Edition, μπορεί να τρεμοπαίζουν ή να κλείνουν απότομα σε πλήρη οθόνη.</translation>
+        </message>
+        <message>
+            <source>Much faster in games and 3D. Made by NVIDIA, closed source, version 550 as Debian ships it. Supports GeForce GTX 900 series cards up to RTX 40 series. If a game flickers, turning on VSync in its settings usually helps.</source>
+            <translation>Πολύ πιο γρήγορο σε παιχνίδια και 3D. Από την NVIDIA, κλειστού κώδικα, έκδοση 550 όπως τη διαθέτει το Debian. Υποστηρίζει κάρτες GeForce από τη σειρά GTX 900 έως τη σειρά RTX 40. Αν ένα παιχνίδι τρεμοπαίζει, συνήθως βοηθά να ενεργοποιήσετε το VSync στις ρυθμίσεις του.</translation>
+        </message>
+        <message>
+            <source>Recommended</source>
+            <translation>Προτείνεται</translation>
         </message>
     </context>
     <context>

@@ -7120,10 +7120,6 @@
             <translation>Ovládač NVIDIA zostavený projektom Debian</translation>
         </message>
         <message>
-            <source>Much faster in games and 3D. Made by NVIDIA, closed source, version 550 as Debian ships it. Supports GeForce GTX 900 series cards up to RTX 40 series; RTX 50 cards keep the open driver for now.</source>
-            <translation>Oveľa rýchlejší v hrách a 3D. Od NVIDIA, s uzavretým kódom, verzia 550 tak, ako ju dodáva Debian. Podporuje karty GeForce od radu GTX 900 po rad RTX 40; karty RTX 50 zatiaľ zostávajú pri otvorenom ovládači.</translation>
-        </message>
-        <message>
             <source>NVIDIA's driver, built by NVIDIA</source>
             <translation>Ovládač NVIDIA zostavený spoločnosťou NVIDIA</translation>
         </message>
@@ -7182,6 +7178,18 @@
         <message>
             <source>Show details</source>
             <translation>Zobraziť podrobnosti</translation>
+        </message>
+        <message>
+            <source>Made by NVIDIA, closed source, version 550 as Debian ships it. Supports cards up to the RTX 40 series. NVIDIA's build is better on this card: with 550, games that run through Xwayland, like Minecraft Java Edition, can flicker or crash in full screen.</source>
+            <translation>Od NVIDIA, s uzavretým kódom, verzia 550 tak, ako ju dodáva Debian. Podporuje karty až po rad RTX 40. Na tejto karte je lepšia zostava od NVIDIA: s verziou 550 môžu hry bežiace cez Xwayland, napríklad Minecraft Java Edition, blikať alebo na celej obrazovke padať.</translation>
+        </message>
+        <message>
+            <source>Much faster in games and 3D. Made by NVIDIA, closed source, version 550 as Debian ships it. Supports GeForce GTX 900 series cards up to RTX 40 series. If a game flickers, turning on VSync in its settings usually helps.</source>
+            <translation>Oveľa rýchlejší v hrách a 3D. Od NVIDIA, s uzavretým kódom, verzia 550 tak, ako ju dodáva Debian. Podporuje karty GeForce od radu GTX 900 po rad RTX 40. Ak hra bliká, zvyčajne pomôže zapnúť VSync v jej nastaveniach.</translation>
+        </message>
+        <message>
+            <source>Recommended</source>
+            <translation>Odporúčané</translation>
         </message>
     </context>
     <context>

@@ -7112,10 +7112,6 @@
             <translation>ไดรเวอร์ของ NVIDIA ที่ Debian สร้าง</translation>
         </message>
         <message>
-            <source>Much faster in games and 3D. Made by NVIDIA, closed source, version 550 as Debian ships it. Supports GeForce GTX 900 series cards up to RTX 40 series; RTX 50 cards keep the open driver for now.</source>
-            <translation>เร็วกว่ามากในเกมและงาน 3D สร้างโดย NVIDIA เป็นแบบปิดซอร์ส เวอร์ชัน 550 ตามที่ Debian จัดให้ รองรับการ์ด GeForce ตั้งแต่ซีรีส์ GTX 900 ถึงซีรีส์ RTX 40 ส่วนการ์ด RTX 50 ยังคงใช้ไดรเวอร์แบบเปิดไปก่อน</translation>
-        </message>
-        <message>
             <source>NVIDIA's driver, built by NVIDIA</source>
             <translation>ไดรเวอร์ของ NVIDIA ที่ NVIDIA สร้าง</translation>
         </message>
@@ -7174,6 +7170,18 @@
         <message>
             <source>Show details</source>
             <translation>แสดงรายละเอียด</translation>
+        </message>
+        <message>
+            <source>Made by NVIDIA, closed source, version 550 as Debian ships it. Supports cards up to the RTX 40 series. NVIDIA's build is better on this card: with 550, games that run through Xwayland, like Minecraft Java Edition, can flicker or crash in full screen.</source>
+            <translation>สร้างโดย NVIDIA เป็นแบบปิดซอร์ส เวอร์ชัน 550 ตามที่ Debian จัดให้ รองรับการ์ดถึงซีรีส์ RTX 40 การ์ดนี้ใช้รุ่นของ NVIDIA ดีกว่า เพราะกับ 550 เกมที่ทำงานผ่าน Xwayland เช่น Minecraft Java Edition อาจกะพริบหรือค้างเมื่อเต็มหน้าจอ</translation>
+        </message>
+        <message>
+            <source>Much faster in games and 3D. Made by NVIDIA, closed source, version 550 as Debian ships it. Supports GeForce GTX 900 series cards up to RTX 40 series. If a game flickers, turning on VSync in its settings usually helps.</source>
+            <translation>เร็วกว่ามากในเกมและงาน 3D สร้างโดย NVIDIA เป็นแบบปิดซอร์ส เวอร์ชัน 550 ตามที่ Debian จัดให้ รองรับการ์ด GeForce ตั้งแต่ซีรีส์ GTX 900 ถึงซีรีส์ RTX 40 ถ้าเกมกะพริบ การเปิด VSync ในการตั้งค่าของเกมมักช่วยได้</translation>
+        </message>
+        <message>
+            <source>Recommended</source>
+            <translation>แนะนำ</translation>
         </message>
     </context>
     <context>

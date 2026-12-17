@@ -1,3 +1,15 @@
+wildos-settings (0.1.234) trixie; urgency=medium
+
+  * Graphics driver: on GTX 16, RTX 20 and newer cards NVIDIA's own build
+    is listed first, marked Recommended and picked when no NVIDIA driver
+    is installed. Debian's 550 has no explicit sync, so Xwayland games
+    such as Minecraft Java flicker or crash in full screen on it, and its
+    card says so on those cards. Older cards keep 550, with a VSync tip.
+  * driver-check offers NVIDIA's driver on RTX 50 cards too, and not once
+    NVIDIA's own build is installed.
+
+ -- Wild OS Developers <dev@wildos.io>  Thu, 17 Dec 2026 15:00:00 +0000
+
 wildos-settings (0.1.233) trixie; urgency=medium
 
   * Translations for the newest text in every language.

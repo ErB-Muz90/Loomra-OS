@@ -17,11 +17,31 @@ PageScroll {
     // "open", "nvidia" (Debian's build) or "nvidia-own" (NVIDIA's).
     readonly property string installed: Graphics.nvidiaBuild === "nvidia" ? "nvidia-own"
         : Graphics.nvidiaBuild === "debian" ? "nvidia" : "open"
-    property string choice: installed
+    // With no NVIDIA driver yet, a card that can use NVIDIA's build starts on
+    // it: Debian's 550 has no explicit sync, so Xwayland games flicker on it.
+    // Not after the trial put the open driver back.
+    property string choice: page.installed === "open" && Graphics.canUseNvidiaBuild
+        && !Graphics.trialFailed && Graphics.nvidiaSeriesList.length > 0 ? "nvidia-own" : page.installed
     // The series of NVIDIA's own build picked: the one installed, else the newest.
     property string series: Graphics.nvidiaSeries.length > 0 ? Graphics.nvidiaSeries : Graphics.nvidiaSeriesList[0]
     readonly property bool changing: page.choice !== page.installed
         || (page.choice === "nvidia-own" && page.series !== Graphics.nvidiaSeries)
+
+    component DebianCard: UI.ChoiceCard {
+        Layout.fillWidth: true
+        title: qsTr("NVIDIA's driver, built by Debian")
+        // 550 lacks the explicit sync Xwayland needs (555 and newer), so
+        // Minecraft Java and other X11 games flicker or crash in full screen.
+        // Where that is the only choice, VSync on hides most of it.
+        description: Graphics.canUseNvidiaBuild
+            ? qsTr("Made by NVIDIA, closed source, version 550 as Debian ships it. Supports cards up to the RTX 40 series. NVIDIA's build is better on this card: with 550, games that run through Xwayland, like Minecraft Java Edition, can flicker or crash in full screen.")
+            : qsTr("Much faster in games and 3D. Made by NVIDIA, closed source, version 550 as Debian ships it. Supports GeForce GTX 900 series cards up to RTX 40 series. If a game flickers, turning on VSync in its settings usually helps.")
+        showIndicator: true
+        checkable: false
+        checked: page.choice === "nvidia"
+        enabled: !Graphics.busy
+        onClicked: page.choice = "nvidia"
+    }
 
     Notice {
         id: notice
@@ -105,20 +125,17 @@ PageScroll {
             onClicked: page.choice = "open"
         }
 
-        UI.ChoiceCard {
-            Layout.fillWidth: true
-            title: qsTr("NVIDIA's driver, built by Debian")
-            description: qsTr("Much faster in games and 3D. Made by NVIDIA, closed source, version 550 as Debian ships it. Supports GeForce GTX 900 series cards up to RTX 40 series; RTX 50 cards keep the open driver for now.")
-            showIndicator: true
-            checkable: false
-            checked: page.choice === "nvidia"
-            enabled: !Graphics.busy
-            onClicked: page.choice = "nvidia"
+        // Cards that can use NVIDIA's build get it first and recommended;
+        // older ones keep Debian's 550 as their choice, NVIDIA's greyed out
+        // below it.
+        DebianCard {
+            visible: Graphics.canUseNvidiaBuild
         }
 
         UI.ChoiceCard {
             Layout.fillWidth: true
             title: qsTr("NVIDIA's driver, built by NVIDIA")
+            note: Graphics.canUseNvidiaBuild ? qsTr("Recommended") : ""
             description: Graphics.canUseNvidiaBuild
                 ? qsTr("NVIDIA's newest drivers, straight from NVIDIA, with HDR and variable refresh rate on the desktop. Choose the version below; updates within it come with Wild OS's.")
                 : qsTr("Needs a GeForce GTX 16 or RTX 20 series card or newer, so this card can't use it.")
@@ -155,6 +172,10 @@ PageScroll {
                     }
                 }
             }
+        }
+
+        DebianCard {
+            visible: !Graphics.canUseNvidiaBuild
         }
 
         UI.Button {

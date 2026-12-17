@@ -7116,10 +7116,6 @@
             <translation>Driver ng NVIDIA, binuo ng Debian</translation>
         </message>
         <message>
-            <source>Much faster in games and 3D. Made by NVIDIA, closed source, version 550 as Debian ships it. Supports GeForce GTX 900 series cards up to RTX 40 series; RTX 50 cards keep the open driver for now.</source>
-            <translation>Mas mabilis sa mga laro at 3D. Gawa ng NVIDIA, closed source, bersyon 550 gaya ng ibinibigay ng Debian. Sinusuportahan ang mga GeForce card mula GTX 900 series hanggang RTX 40 series; nananatili muna sa open driver ang mga RTX 50 card.</translation>
-        </message>
-        <message>
             <source>NVIDIA's driver, built by NVIDIA</source>
             <translation>Driver ng NVIDIA, binuo ng NVIDIA</translation>
         </message>
@@ -7178,6 +7174,18 @@
         <message>
             <source>Show details</source>
             <translation>Ipakita ang mga detalye</translation>
+        </message>
+        <message>
+            <source>Made by NVIDIA, closed source, version 550 as Debian ships it. Supports cards up to the RTX 40 series. NVIDIA's build is better on this card: with 550, games that run through Xwayland, like Minecraft Java Edition, can flicker or crash in full screen.</source>
+            <translation>Gawa ng NVIDIA, closed source, bersyon 550 gaya ng ibinibigay ng Debian. Sinusuportahan ang mga card hanggang RTX 40 series. Mas maganda ang build ng NVIDIA sa card na ito: sa 550, puwedeng kumislap o mag-crash sa full screen ang mga larong tumatakbo sa Xwayland, gaya ng Minecraft Java Edition.</translation>
+        </message>
+        <message>
+            <source>Much faster in games and 3D. Made by NVIDIA, closed source, version 550 as Debian ships it. Supports GeForce GTX 900 series cards up to RTX 40 series. If a game flickers, turning on VSync in its settings usually helps.</source>
+            <translation>Mas mabilis sa mga laro at 3D. Gawa ng NVIDIA, closed source, bersyon 550 gaya ng ibinibigay ng Debian. Sinusuportahan ang mga GeForce card mula GTX 900 series hanggang RTX 40 series. Kung kumikislap ang isang laro, kadalasang nakakatulong ang pag-on ng VSync sa settings nito.</translation>
+        </message>
+        <message>
+            <source>Recommended</source>
+            <translation>Inirerekomenda</translation>
         </message>
     </context>
     <context>

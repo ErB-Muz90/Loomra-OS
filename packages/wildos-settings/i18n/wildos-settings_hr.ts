@@ -7120,10 +7120,6 @@
             <translation>NVIDIA-in upravljački program, izradio Debian</translation>
         </message>
         <message>
-            <source>Much faster in games and 3D. Made by NVIDIA, closed source, version 550 as Debian ships it. Supports GeForce GTX 900 series cards up to RTX 40 series; RTX 50 cards keep the open driver for now.</source>
-            <translation>Puno brži u igrama i 3D-u. Izradio NVIDIA, zatvorenog koda, verzija 550 kakvu isporučuje Debian. Podržava kartice GeForce od serije GTX 900 do serije RTX 40; kartice RTX 50 zasad zadržavaju otvoreni upravljački program.</translation>
-        </message>
-        <message>
             <source>NVIDIA's driver, built by NVIDIA</source>
             <translation>NVIDIA-in upravljački program, izradio NVIDIA</translation>
         </message>
@@ -7182,6 +7178,18 @@
         <message>
             <source>Show details</source>
             <translation>Prikaži detalje</translation>
+        </message>
+        <message>
+            <source>Made by NVIDIA, closed source, version 550 as Debian ships it. Supports cards up to the RTX 40 series. NVIDIA's build is better on this card: with 550, games that run through Xwayland, like Minecraft Java Edition, can flicker or crash in full screen.</source>
+            <translation>Izradio NVIDIA, zatvorenog koda, verzija 550 kakvu isporučuje Debian. Podržava kartice do serije RTX 40. Na ovoj kartici bolja je NVIDIA-ina verzija: s 550 igre koje rade kroz Xwayland, poput Minecraft Java Edition, mogu treperiti ili se srušiti na cijelom zaslonu.</translation>
+        </message>
+        <message>
+            <source>Much faster in games and 3D. Made by NVIDIA, closed source, version 550 as Debian ships it. Supports GeForce GTX 900 series cards up to RTX 40 series. If a game flickers, turning on VSync in its settings usually helps.</source>
+            <translation>Puno brži u igrama i 3D-u. Izradio NVIDIA, zatvorenog koda, verzija 550 kakvu isporučuje Debian. Podržava kartice GeForce od serije GTX 900 do serije RTX 40. Ako igra treperi, obično pomaže uključiti VSync u njezinim postavkama.</translation>
+        </message>
+        <message>
+            <source>Recommended</source>
+            <translation>Preporučeno</translation>
         </message>
     </context>
     <context>

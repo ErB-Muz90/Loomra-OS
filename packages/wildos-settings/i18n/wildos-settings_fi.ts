@@ -7116,10 +7116,6 @@
             <translation>NVIDIAn ajuri, Debianin kokoama</translation>
         </message>
         <message>
-            <source>Much faster in games and 3D. Made by NVIDIA, closed source, version 550 as Debian ships it. Supports GeForce GTX 900 series cards up to RTX 40 series; RTX 50 cards keep the open driver for now.</source>
-            <translation>Paljon nopeampi peleissä ja 3D:ssä. NVIDIAn tekemä, suljettua lähdekoodia, versio 550 sellaisena kuin Debian sen toimittaa. Tukee GeForce-kortteja GTX 900 -sarjasta RTX 40 -sarjaan asti; RTX 50 -kortit pitävät toistaiseksi avoimen ajurin.</translation>
-        </message>
-        <message>
             <source>NVIDIA's driver, built by NVIDIA</source>
             <translation>NVIDIAn ajuri, NVIDIAn kokoama</translation>
         </message>
@@ -7178,6 +7174,18 @@
         <message>
             <source>Show details</source>
             <translation>Näytä tiedot</translation>
+        </message>
+        <message>
+            <source>Made by NVIDIA, closed source, version 550 as Debian ships it. Supports cards up to the RTX 40 series. NVIDIA's build is better on this card: with 550, games that run through Xwayland, like Minecraft Java Edition, can flicker or crash in full screen.</source>
+            <translation>NVIDIAn tekemä, suljettua lähdekoodia, versio 550 sellaisena kuin Debian sen toimittaa. Tukee kortteja RTX 40 -sarjaan asti. Tällä kortilla NVIDIAn oma versio on parempi: 550:llä Xwaylandin kautta toimivat pelit, kuten Minecraft Java Edition, voivat välkkyä tai kaatua koko näytön tilassa.</translation>
+        </message>
+        <message>
+            <source>Much faster in games and 3D. Made by NVIDIA, closed source, version 550 as Debian ships it. Supports GeForce GTX 900 series cards up to RTX 40 series. If a game flickers, turning on VSync in its settings usually helps.</source>
+            <translation>Paljon nopeampi peleissä ja 3D:ssä. NVIDIAn tekemä, suljettua lähdekoodia, versio 550 sellaisena kuin Debian sen toimittaa. Tukee GeForce-kortteja GTX 900 -sarjasta RTX 40 -sarjaan asti. Jos peli välkkyy, VSyncin laittaminen päälle pelin asetuksista auttaa yleensä.</translation>
+        </message>
+        <message>
+            <source>Recommended</source>
+            <translation>Suositeltu</translation>
         </message>
     </context>
     <context>

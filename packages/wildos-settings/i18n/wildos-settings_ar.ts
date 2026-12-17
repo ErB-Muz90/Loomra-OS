@@ -7132,10 +7132,6 @@
             <translation>برنامج تشغيل NVIDIA، من إنشاء Debian</translation>
         </message>
         <message>
-            <source>Much faster in games and 3D. Made by NVIDIA, closed source, version 550 as Debian ships it. Supports GeForce GTX 900 series cards up to RTX 40 series; RTX 50 cards keep the open driver for now.</source>
-            <translation>أسرع بكثير في الألعاب والرسومات ثلاثية الأبعاد. من صنع NVIDIA، مغلق المصدر، الإصدار 550 كما يوفره Debian. يدعم بطاقات GeForce من سلسلة GTX 900 حتى سلسلة RTX 40؛ وتبقى بطاقات RTX 50 على برنامج التشغيل المفتوح حاليًا.</translation>
-        </message>
-        <message>
             <source>NVIDIA's driver, built by NVIDIA</source>
             <translation>برنامج تشغيل NVIDIA، من إنشاء NVIDIA</translation>
         </message>
@@ -7194,6 +7190,18 @@
         <message>
             <source>Show details</source>
             <translation>إظهار التفاصيل</translation>
+        </message>
+        <message>
+            <source>Made by NVIDIA, closed source, version 550 as Debian ships it. Supports cards up to the RTX 40 series. NVIDIA's build is better on this card: with 550, games that run through Xwayland, like Minecraft Java Edition, can flicker or crash in full screen.</source>
+            <translation>من صنع NVIDIA، مغلق المصدر، الإصدار 550 كما يوفره Debian. يدعم البطاقات حتى سلسلة RTX 40. إصدار NVIDIA أفضل على هذه البطاقة: مع 550 قد تومض الألعاب التي تعمل عبر Xwayland، مثل Minecraft Java Edition، أو تتعطل في وضع ملء الشاشة.</translation>
+        </message>
+        <message>
+            <source>Much faster in games and 3D. Made by NVIDIA, closed source, version 550 as Debian ships it. Supports GeForce GTX 900 series cards up to RTX 40 series. If a game flickers, turning on VSync in its settings usually helps.</source>
+            <translation>أسرع بكثير في الألعاب والرسومات ثلاثية الأبعاد. من صنع NVIDIA، مغلق المصدر، الإصدار 550 كما يوفره Debian. يدعم بطاقات GeForce من سلسلة GTX 900 حتى سلسلة RTX 40. إذا ومضت لعبة، فإن تشغيل VSync في إعداداتها يساعد عادةً.</translation>
+        </message>
+        <message>
+            <source>Recommended</source>
+            <translation>موصى به</translation>
         </message>
     </context>
     <context>

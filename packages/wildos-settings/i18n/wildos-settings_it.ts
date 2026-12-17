@@ -7116,10 +7116,6 @@
             <translation>Driver NVIDIA, compilato da Debian</translation>
         </message>
         <message>
-            <source>Much faster in games and 3D. Made by NVIDIA, closed source, version 550 as Debian ships it. Supports GeForce GTX 900 series cards up to RTX 40 series; RTX 50 cards keep the open driver for now.</source>
-            <translation>Molto più veloce nei giochi e nel 3D. Realizzato da NVIDIA, closed source, versione 550 come la distribuisce Debian. Supporta le schede GeForce dalla serie GTX 900 alla serie RTX 40; le schede RTX 50 per ora restano con il driver open.</translation>
-        </message>
-        <message>
             <source>NVIDIA's driver, built by NVIDIA</source>
             <translation>Driver NVIDIA, compilato da NVIDIA</translation>
         </message>
@@ -7178,6 +7174,18 @@
         <message>
             <source>Show details</source>
             <translation>Mostra dettagli</translation>
+        </message>
+        <message>
+            <source>Made by NVIDIA, closed source, version 550 as Debian ships it. Supports cards up to the RTX 40 series. NVIDIA's build is better on this card: with 550, games that run through Xwayland, like Minecraft Java Edition, can flicker or crash in full screen.</source>
+            <translation>Realizzato da NVIDIA, closed source, versione 550 come la distribuisce Debian. Supporta le schede fino alla serie RTX 40. Su questa scheda è meglio la versione di NVIDIA: con la 550, i giochi che passano da Xwayland, come Minecraft Java Edition, possono sfarfallare o bloccarsi a schermo intero.</translation>
+        </message>
+        <message>
+            <source>Much faster in games and 3D. Made by NVIDIA, closed source, version 550 as Debian ships it. Supports GeForce GTX 900 series cards up to RTX 40 series. If a game flickers, turning on VSync in its settings usually helps.</source>
+            <translation>Molto più veloce nei giochi e nel 3D. Realizzato da NVIDIA, closed source, versione 550 come la distribuisce Debian. Supporta le schede GeForce dalla serie GTX 900 alla serie RTX 40. Se un gioco sfarfalla, di solito aiuta attivare il VSync nelle sue impostazioni.</translation>
+        </message>
+        <message>
+            <source>Recommended</source>
+            <translation>Consigliato</translation>
         </message>
     </context>
     <context>

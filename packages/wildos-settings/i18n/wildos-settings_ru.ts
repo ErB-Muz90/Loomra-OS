@@ -7120,10 +7120,6 @@
             <translation>Драйвер NVIDIA, собранный Debian</translation>
         </message>
         <message>
-            <source>Much faster in games and 3D. Made by NVIDIA, closed source, version 550 as Debian ships it. Supports GeForce GTX 900 series cards up to RTX 40 series; RTX 50 cards keep the open driver for now.</source>
-            <translation>Намного быстрее в играх и 3D. Создан NVIDIA, с закрытым кодом, версия 550 в том виде, в каком её поставляет Debian. Поддерживает видеокарты GeForce от серии GTX 900 до серии RTX 40; карты RTX 50 пока остаются на открытом драйвере.</translation>
-        </message>
-        <message>
             <source>NVIDIA's driver, built by NVIDIA</source>
             <translation>Драйвер NVIDIA, собранный NVIDIA</translation>
         </message>
@@ -7182,6 +7178,18 @@
         <message>
             <source>Show details</source>
             <translation>Показать подробности</translation>
+        </message>
+        <message>
+            <source>Made by NVIDIA, closed source, version 550 as Debian ships it. Supports cards up to the RTX 40 series. NVIDIA's build is better on this card: with 550, games that run through Xwayland, like Minecraft Java Edition, can flicker or crash in full screen.</source>
+            <translation>Создан NVIDIA, с закрытым кодом, версия 550 в том виде, в каком её поставляет Debian. Поддерживает видеокарты до серии RTX 40. На этой карте лучше сборка NVIDIA: с 550 игры, которые работают через Xwayland, например Minecraft Java Edition, могут мерцать или вылетать в полноэкранном режиме.</translation>
+        </message>
+        <message>
+            <source>Much faster in games and 3D. Made by NVIDIA, closed source, version 550 as Debian ships it. Supports GeForce GTX 900 series cards up to RTX 40 series. If a game flickers, turning on VSync in its settings usually helps.</source>
+            <translation>Намного быстрее в играх и 3D. Создан NVIDIA, с закрытым кодом, версия 550 в том виде, в каком её поставляет Debian. Поддерживает видеокарты GeForce от серии GTX 900 до серии RTX 40. Если игра мерцает, обычно помогает включить VSync в её настройках.</translation>
+        </message>
+        <message>
+            <source>Recommended</source>
+            <translation>Рекомендуется</translation>
         </message>
     </context>
     <context>

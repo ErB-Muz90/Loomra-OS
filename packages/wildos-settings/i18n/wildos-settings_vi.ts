@@ -7112,10 +7112,6 @@
             <translation>Trình điều khiển của NVIDIA, do Debian dựng</translation>
         </message>
         <message>
-            <source>Much faster in games and 3D. Made by NVIDIA, closed source, version 550 as Debian ships it. Supports GeForce GTX 900 series cards up to RTX 40 series; RTX 50 cards keep the open driver for now.</source>
-            <translation>Nhanh hơn nhiều khi chơi game và xử lý 3D. Do NVIDIA làm, mã nguồn đóng, phiên bản 550 như Debian cung cấp. Hỗ trợ card GeForce từ dòng GTX 900 đến dòng RTX 40; card RTX 50 tạm thời vẫn dùng trình điều khiển mã nguồn mở.</translation>
-        </message>
-        <message>
             <source>NVIDIA's driver, built by NVIDIA</source>
             <translation>Trình điều khiển của NVIDIA, do NVIDIA dựng</translation>
         </message>
@@ -7174,6 +7170,18 @@
         <message>
             <source>Show details</source>
             <translation>Hiện chi tiết</translation>
+        </message>
+        <message>
+            <source>Made by NVIDIA, closed source, version 550 as Debian ships it. Supports cards up to the RTX 40 series. NVIDIA's build is better on this card: with 550, games that run through Xwayland, like Minecraft Java Edition, can flicker or crash in full screen.</source>
+            <translation>Do NVIDIA làm, mã nguồn đóng, phiên bản 550 như Debian cung cấp. Hỗ trợ card đến dòng RTX 40. Với card này, bản của NVIDIA tốt hơn: với 550, các game chạy qua Xwayland, như Minecraft Java Edition, có thể bị nhấp nháy hoặc bị treo khi toàn màn hình.</translation>
+        </message>
+        <message>
+            <source>Much faster in games and 3D. Made by NVIDIA, closed source, version 550 as Debian ships it. Supports GeForce GTX 900 series cards up to RTX 40 series. If a game flickers, turning on VSync in its settings usually helps.</source>
+            <translation>Nhanh hơn nhiều khi chơi game và xử lý 3D. Do NVIDIA làm, mã nguồn đóng, phiên bản 550 như Debian cung cấp. Hỗ trợ card GeForce từ dòng GTX 900 đến dòng RTX 40. Nếu game bị nhấp nháy, bật VSync trong cài đặt của game thường sẽ giúp ích.</translation>
+        </message>
+        <message>
+            <source>Recommended</source>
+            <translation>Đề xuất</translation>
         </message>
     </context>
     <context>

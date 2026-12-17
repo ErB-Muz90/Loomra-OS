@@ -13,8 +13,8 @@
 #                   the older driver, which works after a restart;
 #                 - an AMD graphics card that fails to start with the IOMMU
 #                   forced on gets direct memory access after a restart;
-#                 - an NVIDIA card Debian's driver supports, still on the
-#                   open driver, a Broadcom Wi-Fi chip with no driver and
+#                 - an NVIDIA card a driver in Settings supports, still on
+#                   the open driver, a Broadcom Wi-Fi chip with no driver and
 #                   an Xbox Wireless Adapter with no driver get one
 #                   notification each, whose button opens the page in
 #                   Settings that installs it. Those can need a restart
@@ -100,9 +100,12 @@ firmware() {
 }
 
 # The first NVIDIA display controller, when it is on the open driver and
-# the driver Settings installs supports it: prints its PCI device ID.
+# a driver Settings installs supports it: prints its PCI device ID. GTX 16,
+# RTX 20 and newer (0x1e00 on) take NVIDIA's own build, which Settings
+# picks for them, so RTX 50 cards Debian's 550 doesn't know count too.
 nvidia_card() {
     installed nvidia-driver && return 1
+    installed nvidia-open && return 1
     [ -e /var/lib/wildos/graphics-driver/failed ] && return 1
     for dev in /sys/bus/pci/devices/*; do
         [ "$(cat "$dev/vendor" 2>/dev/null)" = 0x10de ] || continue
@@ -110,7 +113,9 @@ nvidia_card() {
         driver=$(basename "$(readlink "$dev/driver" 2>/dev/null)" 2>/dev/null)
         case $driver in nvidia) return 1 ;; esac
         id=$(sed 's/^0x//' "$dev/device" 2>/dev/null)
-        grep -qx "$id" "$NVIDIA_IDS" 2>/dev/null || return 1
+        if [ $((0x${id:-0})) -lt $((0x1e00)) ]; then
+            grep -qx "$id" "$NVIDIA_IDS" 2>/dev/null || return 1
+        fi
         echo "$id"
         return 0
     done

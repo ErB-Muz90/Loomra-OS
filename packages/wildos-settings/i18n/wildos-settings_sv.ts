@@ -7116,10 +7116,6 @@
             <translation>NVIDIAs drivrutin, byggd av Debian</translation>
         </message>
         <message>
-            <source>Much faster in games and 3D. Made by NVIDIA, closed source, version 550 as Debian ships it. Supports GeForce GTX 900 series cards up to RTX 40 series; RTX 50 cards keep the open driver for now.</source>
-            <translation>Mycket snabbare i spel och 3D. Gjord av NVIDIA, stängd källkod, version 550 så som Debian levererar den. Stöder GeForce-kort från GTX 900-serien upp till RTX 40-serien; RTX 50-kort behåller den öppna drivrutinen tills vidare.</translation>
-        </message>
-        <message>
             <source>NVIDIA's driver, built by NVIDIA</source>
             <translation>NVIDIAs drivrutin, byggd av NVIDIA</translation>
         </message>
@@ -7178,6 +7174,18 @@
         <message>
             <source>Show details</source>
             <translation>Visa detaljer</translation>
+        </message>
+        <message>
+            <source>Made by NVIDIA, closed source, version 550 as Debian ships it. Supports cards up to the RTX 40 series. NVIDIA's build is better on this card: with 550, games that run through Xwayland, like Minecraft Java Edition, can flicker or crash in full screen.</source>
+            <translation>Gjord av NVIDIA, stängd källkod, version 550 så som Debian levererar den. Stöder kort upp till RTX 40-serien. NVIDIAs egen version är bättre på det här kortet: med 550 kan spel som körs via Xwayland, som Minecraft Java Edition, flimra eller krascha i helskärm.</translation>
+        </message>
+        <message>
+            <source>Much faster in games and 3D. Made by NVIDIA, closed source, version 550 as Debian ships it. Supports GeForce GTX 900 series cards up to RTX 40 series. If a game flickers, turning on VSync in its settings usually helps.</source>
+            <translation>Mycket snabbare i spel och 3D. Gjord av NVIDIA, stängd källkod, version 550 så som Debian levererar den. Stöder GeForce-kort från GTX 900-serien upp till RTX 40-serien. Om ett spel flimrar brukar det hjälpa att slå på VSync i spelets inställningar.</translation>
+        </message>
+        <message>
+            <source>Recommended</source>
+            <translation>Rekommenderas</translation>
         </message>
     </context>
     <context>

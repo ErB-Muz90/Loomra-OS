@@ -7116,10 +7116,6 @@
             <translation>NVIDIA இன் இயக்கி, Debian உருவாக்கியது</translation>
         </message>
         <message>
-            <source>Much faster in games and 3D. Made by NVIDIA, closed source, version 550 as Debian ships it. Supports GeForce GTX 900 series cards up to RTX 40 series; RTX 50 cards keep the open driver for now.</source>
-            <translation>கேம்களிலும் 3D இலும் மிக வேகமானது. NVIDIA உருவாக்கியது, மூடிய மூலம், Debian வழங்கும் பதிப்பு 550. GeForce GTX 900 தொடர் முதல் RTX 40 தொடர் வரையிலான அட்டைகளை ஆதரிக்கும்; RTX 50 அட்டைகள் இப்போதைக்குத் திறந்த மூல இயக்கியிலேயே இருக்கும்.</translation>
-        </message>
-        <message>
             <source>NVIDIA's driver, built by NVIDIA</source>
             <translation>NVIDIA இன் இயக்கி, NVIDIA உருவாக்கியது</translation>
         </message>
@@ -7178,6 +7174,18 @@
         <message>
             <source>Show details</source>
             <translation>விவரங்களைக் காட்டு</translation>
+        </message>
+        <message>
+            <source>Made by NVIDIA, closed source, version 550 as Debian ships it. Supports cards up to the RTX 40 series. NVIDIA's build is better on this card: with 550, games that run through Xwayland, like Minecraft Java Edition, can flicker or crash in full screen.</source>
+            <translation>NVIDIA உருவாக்கியது, மூடிய மூலம், Debian வழங்கும் பதிப்பு 550. RTX 40 தொடர் வரையிலான அட்டைகளை ஆதரிக்கும். இந்த அட்டைக்கு NVIDIA வின் பதிப்பே சிறந்தது: 550 இல் Minecraft Java Edition போன்ற Xwayland வழியாக இயங்கும் கேம்கள் மினுமினுக்கலாம் அல்லது முழுத் திரையில் செயலிழக்கலாம்.</translation>
+        </message>
+        <message>
+            <source>Much faster in games and 3D. Made by NVIDIA, closed source, version 550 as Debian ships it. Supports GeForce GTX 900 series cards up to RTX 40 series. If a game flickers, turning on VSync in its settings usually helps.</source>
+            <translation>கேம்களிலும் 3D இலும் மிக வேகமானது. NVIDIA உருவாக்கியது, மூடிய மூலம், Debian வழங்கும் பதிப்பு 550. GeForce GTX 900 தொடர் முதல் RTX 40 தொடர் வரையிலான அட்டைகளை ஆதரிக்கும். ஒரு கேம் மினுமினுத்தால், அதன் அமைப்புகளில் VSync ஐ இயக்குவது பொதுவாக உதவும்.</translation>
+        </message>
+        <message>
+            <source>Recommended</source>
+            <translation>பரிந்துரைக்கப்பட்டது</translation>
         </message>
     </context>
     <context>

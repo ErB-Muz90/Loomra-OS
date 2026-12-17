@@ -7116,10 +7116,6 @@
             <translation>Driver da NVIDIA, compilado pelo Debian</translation>
         </message>
         <message>
-            <source>Much faster in games and 3D. Made by NVIDIA, closed source, version 550 as Debian ships it. Supports GeForce GTX 900 series cards up to RTX 40 series; RTX 50 cards keep the open driver for now.</source>
-            <translation>Muito mais rápido em jogos e 3D. Feito pela NVIDIA, de código fechado, versão 550 do jeito que o Debian distribui. Compatível com placas GeForce da série GTX 900 até a série RTX 40; as placas RTX 50 continuam com o driver aberto por enquanto.</translation>
-        </message>
-        <message>
             <source>NVIDIA's driver, built by NVIDIA</source>
             <translation>Driver da NVIDIA, compilado pela NVIDIA</translation>
         </message>
@@ -7178,6 +7174,18 @@
         <message>
             <source>Show details</source>
             <translation>Mostrar detalhes</translation>
+        </message>
+        <message>
+            <source>Made by NVIDIA, closed source, version 550 as Debian ships it. Supports cards up to the RTX 40 series. NVIDIA's build is better on this card: with 550, games that run through Xwayland, like Minecraft Java Edition, can flicker or crash in full screen.</source>
+            <translation>Feito pela NVIDIA, de código fechado, versão 550 do jeito que o Debian distribui. Compatível com placas até a série RTX 40. Nesta placa, a versão da NVIDIA é melhor: com a 550, jogos que rodam pelo Xwayland, como o Minecraft Java Edition, podem piscar ou travar em tela cheia.</translation>
+        </message>
+        <message>
+            <source>Much faster in games and 3D. Made by NVIDIA, closed source, version 550 as Debian ships it. Supports GeForce GTX 900 series cards up to RTX 40 series. If a game flickers, turning on VSync in its settings usually helps.</source>
+            <translation>Muito mais rápido em jogos e 3D. Feito pela NVIDIA, de código fechado, versão 550 do jeito que o Debian distribui. Compatível com placas GeForce da série GTX 900 até a série RTX 40. Se um jogo piscar, ativar o VSync nas configurações dele costuma ajudar.</translation>
+        </message>
+        <message>
+            <source>Recommended</source>
+            <translation>Recomendado</translation>
         </message>
     </context>
     <context>

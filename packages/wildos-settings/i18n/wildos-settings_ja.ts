@@ -7112,10 +7112,6 @@
             <translation>Debian がビルドした NVIDIA のドライバー</translation>
         </message>
         <message>
-            <source>Much faster in games and 3D. Made by NVIDIA, closed source, version 550 as Debian ships it. Supports GeForce GTX 900 series cards up to RTX 40 series; RTX 50 cards keep the open driver for now.</source>
-            <translation>ゲームや 3D がはるかに高速です。NVIDIA 製のクローズド ソースで、Debian が提供するバージョン 550 です。GeForce GTX 900 シリーズから RTX 40 シリーズまでのカードに対応します。RTX 50 カードは当面オープン ドライバーのままです。</translation>
-        </message>
-        <message>
             <source>NVIDIA's driver, built by NVIDIA</source>
             <translation>NVIDIA がビルドした NVIDIA のドライバー</translation>
         </message>
@@ -7174,6 +7170,18 @@
         <message>
             <source>Show details</source>
             <translation>詳細を表示</translation>
+        </message>
+        <message>
+            <source>Made by NVIDIA, closed source, version 550 as Debian ships it. Supports cards up to the RTX 40 series. NVIDIA's build is better on this card: with 550, games that run through Xwayland, like Minecraft Java Edition, can flicker or crash in full screen.</source>
+            <translation>NVIDIA 製のクローズド ソースで、Debian が提供するバージョン 550 です。RTX 40 シリーズまでのカードに対応します。このカードでは NVIDIA のビルドのほうが適しています。550 では Minecraft Java Edition など Xwayland で動くゲームがちらついたり、全画面で落ちたりすることがあります。</translation>
+        </message>
+        <message>
+            <source>Much faster in games and 3D. Made by NVIDIA, closed source, version 550 as Debian ships it. Supports GeForce GTX 900 series cards up to RTX 40 series. If a game flickers, turning on VSync in its settings usually helps.</source>
+            <translation>ゲームや 3D がはるかに高速です。NVIDIA 製のクローズド ソースで、Debian が提供するバージョン 550 です。GeForce GTX 900 シリーズから RTX 40 シリーズまでのカードに対応します。ゲームがちらつく場合は、そのゲームの設定で VSync をオンにすると、たいてい改善します。</translation>
+        </message>
+        <message>
+            <source>Recommended</source>
+            <translation>おすすめ</translation>
         </message>
     </context>
     <context>

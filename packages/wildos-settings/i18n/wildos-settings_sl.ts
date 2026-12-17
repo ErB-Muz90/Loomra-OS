@@ -7124,10 +7124,6 @@
             <translation>Gonilnik NVIDIA, ki ga je pripravil Debian</translation>
         </message>
         <message>
-            <source>Much faster in games and 3D. Made by NVIDIA, closed source, version 550 as Debian ships it. Supports GeForce GTX 900 series cards up to RTX 40 series; RTX 50 cards keep the open driver for now.</source>
-            <translation>Veliko hitrejši v igrah in 3D. Izdelala ga je NVIDIA, zaprta koda, različica 550, kot jo ponuja Debian. Podpira kartice GeForce od serije GTX 900 do serije RTX 40; kartice RTX 50 zaenkrat ohranijo odprti gonilnik.</translation>
-        </message>
-        <message>
             <source>NVIDIA's driver, built by NVIDIA</source>
             <translation>Gonilnik NVIDIA, ki ga je pripravila NVIDIA</translation>
         </message>
@@ -7186,6 +7182,18 @@
         <message>
             <source>Show details</source>
             <translation>Pokaži podrobnosti</translation>
+        </message>
+        <message>
+            <source>Made by NVIDIA, closed source, version 550 as Debian ships it. Supports cards up to the RTX 40 series. NVIDIA's build is better on this card: with 550, games that run through Xwayland, like Minecraft Java Edition, can flicker or crash in full screen.</source>
+            <translation>Izdelala ga je NVIDIA, zaprta koda, različica 550, kot jo ponuja Debian. Podpira kartice do serije RTX 40. Na tej kartici je boljša NVIDIA-jeva različica: z 550 lahko igre, ki tečejo prek Xwayland, kot je Minecraft Java Edition, utripajo ali se v celozaslonskem načinu sesujejo.</translation>
+        </message>
+        <message>
+            <source>Much faster in games and 3D. Made by NVIDIA, closed source, version 550 as Debian ships it. Supports GeForce GTX 900 series cards up to RTX 40 series. If a game flickers, turning on VSync in its settings usually helps.</source>
+            <translation>Veliko hitrejši v igrah in 3D. Izdelala ga je NVIDIA, zaprta koda, različica 550, kot jo ponuja Debian. Podpira kartice GeForce od serije GTX 900 do serije RTX 40. Če igra utripa, običajno pomaga, da v njenih nastavitvah vklopite VSync.</translation>
+        </message>
+        <message>
+            <source>Recommended</source>
+            <translation>Priporočeno</translation>
         </message>
     </context>
     <context>

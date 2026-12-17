@@ -7116,10 +7116,6 @@
             <translation>NVIDIA-এর ড্রাইভার, Debian-এর তৈরি</translation>
         </message>
         <message>
-            <source>Much faster in games and 3D. Made by NVIDIA, closed source, version 550 as Debian ships it. Supports GeForce GTX 900 series cards up to RTX 40 series; RTX 50 cards keep the open driver for now.</source>
-            <translation>গেম ও 3D-তে অনেক দ্রুত। NVIDIA-এর তৈরি, ক্লোজড সোর্স, Debian যেভাবে দেয় সেই সংস্করণ 550। GeForce GTX 900 সিরিজ থেকে RTX 40 সিরিজ পর্যন্ত কার্ড সমর্থন করে; RTX 50 কার্ড আপাতত ওপেন ড্রাইভারেই থাকে।</translation>
-        </message>
-        <message>
             <source>NVIDIA's driver, built by NVIDIA</source>
             <translation>NVIDIA-এর ড্রাইভার, NVIDIA-এর তৈরি</translation>
         </message>
@@ -7178,6 +7174,18 @@
         <message>
             <source>Show details</source>
             <translation>বিস্তারিত দেখান</translation>
+        </message>
+        <message>
+            <source>Made by NVIDIA, closed source, version 550 as Debian ships it. Supports cards up to the RTX 40 series. NVIDIA's build is better on this card: with 550, games that run through Xwayland, like Minecraft Java Edition, can flicker or crash in full screen.</source>
+            <translation>NVIDIA-এর তৈরি, ক্লোজড সোর্স, Debian যেভাবে দেয় সেই সংস্করণ 550। RTX 40 সিরিজ পর্যন্ত কার্ড সমর্থন করে। এই কার্ডে NVIDIA-এর বিল্ড ভালো: 550-এ Xwayland দিয়ে চলা গেম, যেমন Minecraft Java Edition, ঝিকমিক করতে পারে বা পূর্ণ স্ক্রিনে ক্র্যাশ করতে পারে।</translation>
+        </message>
+        <message>
+            <source>Much faster in games and 3D. Made by NVIDIA, closed source, version 550 as Debian ships it. Supports GeForce GTX 900 series cards up to RTX 40 series. If a game flickers, turning on VSync in its settings usually helps.</source>
+            <translation>গেম ও 3D-তে অনেক দ্রুত। NVIDIA-এর তৈরি, ক্লোজড সোর্স, Debian যেভাবে দেয় সেই সংস্করণ 550। GeForce GTX 900 সিরিজ থেকে RTX 40 সিরিজ পর্যন্ত কার্ড সমর্থন করে। কোনো গেম ঝিকমিক করলে তার সেটিংসে VSync চালু করলে সাধারণত ঠিক হয়।</translation>
+        </message>
+        <message>
+            <source>Recommended</source>
+            <translation>প্রস্তাবিত</translation>
         </message>
     </context>
     <context>

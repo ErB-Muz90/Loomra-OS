@@ -7116,10 +7116,6 @@
             <translation>Pilote NVIDIA, compilé par Debian</translation>
         </message>
         <message>
-            <source>Much faster in games and 3D. Made by NVIDIA, closed source, version 550 as Debian ships it. Supports GeForce GTX 900 series cards up to RTX 40 series; RTX 50 cards keep the open driver for now.</source>
-            <translation>Bien plus rapide dans les jeux et la 3D. Conçu par NVIDIA, propriétaire, version 550 telle que Debian la fournit. Prend en charge les cartes GeForce de la série GTX 900 à la série RTX 40 ; les cartes RTX 50 gardent le pilote libre pour l'instant.</translation>
-        </message>
-        <message>
             <source>NVIDIA's driver, built by NVIDIA</source>
             <translation>Pilote NVIDIA, compilé par NVIDIA</translation>
         </message>
@@ -7178,6 +7174,18 @@
         <message>
             <source>Show details</source>
             <translation>Afficher les détails</translation>
+        </message>
+        <message>
+            <source>Made by NVIDIA, closed source, version 550 as Debian ships it. Supports cards up to the RTX 40 series. NVIDIA's build is better on this card: with 550, games that run through Xwayland, like Minecraft Java Edition, can flicker or crash in full screen.</source>
+            <translation>Conçu par NVIDIA, propriétaire, version 550 telle que Debian la fournit. Prend en charge les cartes jusqu'à la série RTX 40. Sur cette carte, la version de NVIDIA est meilleure : avec la 550, les jeux qui passent par Xwayland, comme Minecraft Java Edition, peuvent scintiller ou planter en plein écran.</translation>
+        </message>
+        <message>
+            <source>Much faster in games and 3D. Made by NVIDIA, closed source, version 550 as Debian ships it. Supports GeForce GTX 900 series cards up to RTX 40 series. If a game flickers, turning on VSync in its settings usually helps.</source>
+            <translation>Bien plus rapide dans les jeux et la 3D. Conçu par NVIDIA, propriétaire, version 550 telle que Debian la fournit. Prend en charge les cartes GeForce de la série GTX 900 à la série RTX 40. Si un jeu scintille, activer la VSync dans ses réglages aide généralement.</translation>
+        </message>
+        <message>
+            <source>Recommended</source>
+            <translation>Recommandé</translation>
         </message>
     </context>
     <context>
