@@ -10,10 +10,9 @@ TileGrid {
 
     round: true
     minimumTile: 150
-    model: {
-        Library.revision;
-        return Library.artists();
-    }
+    // Library.revision is part of the value so the list is read again when
+    // the library changes; compiled ahead of time, a bare mention is dropped.
+    model: Library.revision >= 0 ? Library.artists() : []
 
     onOpened: item => app.navigate("artist", item.name)
     onPlayed: item => app.play(Library.artist(item.name).tracks.map(t => t.path), 0, false)

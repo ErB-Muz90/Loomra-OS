@@ -9,10 +9,9 @@ TileGrid {
     property var app
     property string sort: "title"
 
-    model: {
-        Library.revision;
-        return Library.albums(sort);
-    }
+    // Library.revision is part of the value so the list is read again when
+    // the library changes; compiled ahead of time, a bare mention is dropped.
+    model: Library.revision >= 0 ? Library.albums(sort) : []
 
     onOpened: item => app.navigate("album", item.key)
     onPlayed: item => app.play(Library.album(item.key).tracks.map(t => t.path), 0, false)

@@ -13,8 +13,13 @@ Flickable {
     property var app
 
     readonly property bool empty: Library.ready && Library.songCount === 0
+    // Library.revision is used, not just mentioned, so these are read again
+    // when the library changes: compiled ahead of time, a bare mention is
+    // dropped.
     readonly property var recent: {
-        Library.revision;
+        if (Library.revision < 0) {
+            return [];
+        }
         const out = [];
         for (const entry of Player.recent) {
             if (entry.kind === "album") {
@@ -34,10 +39,7 @@ Flickable {
         }
         return out;
     }
-    readonly property var added: {
-        Library.revision;
-        return Library.recentlyAdded(12);
-    }
+    readonly property var added: Library.revision >= 0 ? Library.recentlyAdded(12) : []
 
     clip: true
     contentHeight: column.implicitHeight + 24

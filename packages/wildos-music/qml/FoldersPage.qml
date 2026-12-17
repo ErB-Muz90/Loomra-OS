@@ -12,8 +12,13 @@ ListView {
     property var app
     property var open: ({})
 
+    // Library.revision is used, not just mentioned, so this is read again
+    // when the library changes: compiled ahead of time, a bare mention is
+    // dropped.
     readonly property var rows: {
-        Library.revision;
+        if (Library.revision < 0) {
+            return [];
+        }
         const out = [];
         const walk = (path, depth) => {
             for (const entry of Library.folder(path)) {

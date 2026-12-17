@@ -16,13 +16,11 @@ TrackList {
     readonly property bool isPlaylist: kind === "playlist" || kind === "liked"
     // The playlist's file name, or "" on a page that is not a playlist.
     readonly property string playlist: !isPlaylist ? "" : kind === "liked" ? "Liked songs" : key
-    readonly property var info: {
-        Library.revision;
-        if (page.isPlaylist) {
-            Playlists.revision;
-        }
-        return page.load();
-    }
+    // Read again when the library, or the playlists for a playlist, change.
+    // The counters are used in the test, not just mentioned: compiled ahead
+    // of time, a bare `Library.revision;` is dropped.
+    readonly property var info: Library.revision >= 0 && (!page.isPlaylist || Playlists.revision >= 0)
+        ? page.load() : ({})
     readonly property var paths: tracks.map(t => t.path)
 
     function load() {

@@ -15,8 +15,13 @@ Rectangle {
 
     signal closeRequested()
 
+    // Library.revision is used, not just mentioned, so this is read again
+    // when the library changes: compiled ahead of time, a bare mention is
+    // dropped.
     readonly property var songs: {
-        Library.revision;
+        if (Library.revision < 0) {
+            return [];
+        }
         return panel.mode === "queue" ? Library.tracks(Player.queue) : [];
     }
     // The song the keyboard is on in the queue, and whether the keyboard

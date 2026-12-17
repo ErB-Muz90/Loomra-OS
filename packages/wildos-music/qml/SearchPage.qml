@@ -12,8 +12,13 @@ Item {
     property var app
     property string text
 
+    // Library.revision is used, not just mentioned, so this is read again
+    // when the library changes: compiled ahead of time, a bare mention is
+    // dropped.
     readonly property var results: {
-        Library.revision;
+        if (Library.revision < 0) {
+            return ({ songs: [], albums: [], artists: [] });
+        }
         return text.trim().length > 0 ? Library.search(text) : ({ songs: [], albums: [], artists: [] });
     }
 
