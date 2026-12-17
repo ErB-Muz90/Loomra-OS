@@ -115,6 +115,10 @@
             <translation>Příprava Windows</translation>
         </message>
         <message>
+            <source>Reconnecting to Windows</source>
+            <translation>Opětovné připojování k Windows</translation>
+        </message>
+        <message>
             <source>Signing in to Windows</source>
             <translation>Přihlašování do Windows</translation>
         </message>

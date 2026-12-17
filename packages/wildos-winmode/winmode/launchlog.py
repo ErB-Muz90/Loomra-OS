@@ -6,7 +6,9 @@ tested on its own and read by the command line.
 
 A record is one JSON object per line. Each launch has an id; when the
 result changes (wildos-rdp said "failed", then the app showed after all)
-a second line with the same id follows, and the last one counts.
+a second line with the same id follows, and the last one counts: result
+"visible_late" then, with first_window and why it was thought to have
+failed (reason, failed_stage, ended).
 """
 
 import json
@@ -132,12 +134,17 @@ def summary(rec):
     if not isinstance(rec, dict):
         return None
     d = durations(rec)
+    # An app that showed after its launch was recorded as failed opened, if
+    # late: Settings says so, with its time.
+    late = rec.get("result") == "visible_late"
+    result = "visible" if late else rec.get("result", "visible")
     return {
         "launch": rec.get("launch", ""),
         "app": rec.get("name") or rec.get("app") or "",
-        "result": rec.get("result", "visible"),
-        "reason": rec.get("reason", ""),
-        "seconds": rec.get("first_window") if rec.get("result", "visible") == "visible" else rec.get("ended"),
+        "result": result,
+        "late": late,
+        "reason": "" if late else rec.get("reason", ""),
+        "seconds": rec.get("first_window") if result == "visible" else rec.get("ended"),
         "from": rec.get("from"),
         "at": rec.get("at"),
         "stages": [{"stage": s, "seconds": d[s]} for s in STAGES if s in d],

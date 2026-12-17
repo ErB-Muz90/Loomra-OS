@@ -218,6 +218,69 @@ private Q_SLOTS:
         QCOMPARE(results[0][2].toString(), QStringLiteral("connection_lost"));
         QVERIFY(rail.idle());
     }
+    // #237: the connection a launch was opened through ends, and the agent
+    // starts a new one for it. Affinity's window is already open in Windows
+    // by then, so it comes with the windows the new connection is sent
+    // first; the launch's loading window takes it and the launch is visible.
+    void handedOverLaunchTakesWindowAlreadyOpen()
+    {
+        Client client;
+        Rail rail(&client, 1.0);
+        QSignalSpy results(&rail, &Rail::launchResult);
+        const QString affinity = QStringLiteral("C:\\Program Files\\Affinity\\Affinity\\Affinity.exe");
+        const quint32 token = rail.prepare(QStringLiteral("wildos-winmode-affinity"), QStringLiteral("Affinity"), QString(), affinity, 0,
+                                           QStringLiteral("1178020b"), LaunchProgress::Opening);
+        rail.setCold(token);
+        rail.setReconnecting(token);
+        QVERIFY(rail.launchesJson().at(0).toObject().value(QStringLiteral("reconnecting")).toBool());
+
+        // Word was open before the launch: not Affinity's, so not taken.
+        Q_EMIT client.windowChanged(created(0x10010, 5, QSize(900, 700), QStringLiteral("Document1 - Word")));
+        Q_EMIT client.windowProcess(0x10010, QStringLiteral("C:\\Program Files\\Microsoft Office\\root\\Office16\\WINWORD.EXE"), QString(), 4100);
+        QVERIFY(!logged(QStringLiteral("takes over loading window %1").arg(token)));
+
+        Q_EMIT client.windowChanged(created(0x20020, 5, QSize(1400, 900), QStringLiteral("Affinity")));
+        Q_EMIT client.windowProcess(0x20020, affinity, QString(), 7312);
+        QVERIFY(logged(QStringLiteral("takes over loading window %1").arg(token)));
+        Q_EMIT client.desktopSynced();
+        Q_EMIT client.surfaceDamaged(0x20020, 3, QRect(0, 0, 1400, 900), QSize(1400, 900));
+        QTRY_COMPARE_WITH_TIMEOUT(results.size(), 1, 6000);
+        QCOMPARE(results[0][0].toString(), QStringLiteral("1178020b"));
+        QCOMPARE(results[0][1].toString(), QStringLiteral("visible"));
+        QCOMPARE(results[0][3].toUInt(), 0x20020u);
+    }
+
+    // The connection's own app (not handed over) still never takes a window
+    // that was open before it connected: another copy left open would.
+    void coldLaunchLeavesWindowsAlreadyOpen()
+    {
+        Client client;
+        Rail rail(&client, 1.0);
+        const QString notepad = QStringLiteral("C:\\Windows\\notepad.exe");
+        const quint32 token = rail.prepare(QStringLiteral("wildos-winmode-notepad"), QStringLiteral("Notepad"), QString(), notepad, 0,
+                                           QStringLiteral("n3"), LaunchProgress::SigningIn);
+        rail.setCold(token);
+        QVERIFY(!rail.launchesJson().at(0).toObject().value(QStringLiteral("reconnecting")).toBool());
+        Q_EMIT client.windowChanged(created(0x30030, 5, QSize(900, 700), QStringLiteral("old.txt - Notepad")));
+        Q_EMIT client.windowProcess(0x30030, notepad, QString(), 5000);
+        QVERIFY(!logged(QStringLiteral("takes over loading window %1").arg(token)));
+        QVERIFY(rail.loadingWindow(token));
+    }
+
+    // The connection ending says why for each launch still waiting.
+    void connectionEndedSaysWhy()
+    {
+        Client client;
+        Rail rail(&client, 1.0);
+        QSignalSpy results(&rail, &Rail::launchResult);
+        rail.prepare(QStringLiteral("wildos-winmode-affinity"), QStringLiteral("Affinity"), QString(), QStringLiteral("affinity.exe"), 0,
+                     QStringLiteral("a1"), LaunchProgress::Opening);
+        rail.connectionEnded(QStringLiteral("Windows ended it (ERRINFO_DISCONNECTED_BY_OTHERCONNECTION)"));
+        QVERIFY(logged(QStringLiteral("launch=a1 the connection to Windows ended while it was waiting: Windows ended it (ERRINFO_DISCONNECTED_BY_OTHERCONNECTION)")));
+        QCOMPARE(results.size(), 1);
+        QCOMPARE(results[0][2].toString(), QStringLiteral("connection_lost"));
+    }
+
     // Arranged desktops ask whether a window KWin maps is a loading window
     // and leave it out of the layout until it is the app's: each loading
     // window is named once, by app and size, and is done once handed over.

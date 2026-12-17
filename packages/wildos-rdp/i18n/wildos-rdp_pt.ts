@@ -115,6 +115,10 @@
             <translation>A preparar o Windows</translation>
         </message>
         <message>
+            <source>Reconnecting to Windows</source>
+            <translation>A ligar novamente ao Windows</translation>
+        </message>
+        <message>
             <source>Signing in to Windows</source>
             <translation>A iniciar sessão no Windows</translation>
         </message>

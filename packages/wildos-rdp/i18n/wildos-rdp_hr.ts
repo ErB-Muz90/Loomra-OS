@@ -115,6 +115,10 @@
             <translation>Priprema Windowsa</translation>
         </message>
         <message>
+            <source>Reconnecting to Windows</source>
+            <translation>Ponovno povezivanje s Windowsom</translation>
+        </message>
+        <message>
             <source>Signing in to Windows</source>
             <translation>Prijava u Windows</translation>
         </message>

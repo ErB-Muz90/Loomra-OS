@@ -115,6 +115,10 @@
             <translation>Windows を準備しています</translation>
         </message>
         <message>
+            <source>Reconnecting to Windows</source>
+            <translation>Windows に再接続しています</translation>
+        </message>
+        <message>
             <source>Signing in to Windows</source>
             <translation>Windows にサインインしています</translation>
         </message>

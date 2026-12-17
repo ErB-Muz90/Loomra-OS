@@ -115,6 +115,10 @@
             <translation>Windows hazırlanıyor</translation>
         </message>
         <message>
+            <source>Reconnecting to Windows</source>
+            <translation>Windows'a yeniden bağlanılıyor</translation>
+        </message>
+        <message>
             <source>Signing in to Windows</source>
             <translation>Windows'ta oturum açılıyor</translation>
         </message>

@@ -115,6 +115,10 @@
             <translation>Windows előkészítése</translation>
         </message>
         <message>
+            <source>Reconnecting to Windows</source>
+            <translation>Újracsatlakozás a Windowshoz</translation>
+        </message>
+        <message>
             <source>Signing in to Windows</source>
             <translation>Bejelentkezés a Windowsba</translation>
         </message>

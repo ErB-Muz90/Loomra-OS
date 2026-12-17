@@ -138,6 +138,16 @@ LAUNCH_FORGET_S = 15 * 60
 # A finished launch is kept this long, so a later result for it (the app
 # showed after its loading window said it failed) still counts.
 RESULT_KEEP_S = 10 * 60
+# A launch whose connection ends after its app was started in Windows
+# connects again and keeps waiting for the window (#237: Affinity's window
+# came a minute after its launch was recorded as failed): at most this many
+# times, and only this long after the click. Past that, wildos-rdp's own
+# deadline says the app is late, as for any launch.
+HANDOVER_TRIES = 2
+HANDOVER_WITHIN_S = 120
+# How long after wildos-rdp said its connection was lost the process may
+# take to end before the launch is recorded as failed anyway.
+HANDOVER_EXIT_S = 10
 # After Windows becomes ready with no connection, the connection opens in
 # the background this long later, unless something else opened one.
 PRECONNECT_DELAY_S = 3
@@ -808,12 +818,48 @@ class Agent:
         launch = self.launch_for_app(app_id)
         if launch and handle not in launch["known"]:
             self.mark(launch, "window_taken" if how == "window on screen" else "window_listed", now=now)
+        if how == "window on screen":
+            failed = self.failed_launch_for_app(app_id, handle)
+            if failed:
+                # Shown through another connection than its loading
+                # window's (one made after the launch's ended), so
+                # wildos-rdp never tied it to the launch (#237).
+                self.finish_launch(failed, "visible", window_id=handle)
+
+    def failed_launch_for_app(self, app_id, handle):
+        """The launch of an app that was recorded as failed in the last few
+        minutes and whose window is only now on screen: the newest launch
+        of that app, not retried or cancelled, with the window new since it
+        began."""
+        if not app_id:
+            return None
+        ours = [launch for launch in self.pending.values() if launch["app_id"] == app_id]
+        if not ours:
+            return None
+        newest = max(ours, key=lambda launch: launch["t0"])
+        if (newest["result"] != "failed" or newest.get("reason") == "cancelled" or newest.get("retried")
+                or handle in newest["known"] or not newest["done_at"] or time.monotonic() - newest["done_at"] > RESULT_KEEP_S):
+            return None
+        return newest
 
     def remote_result(self, lid, result, reason, window_id, seconds):
         launch = self.pending.get(lid)
         if not launch:
             log(f"launch={lid} {result} {reason} from wildos-rdp, for a launch this agent doesn't know")
             return
+        if result == "failed" and reason == "connection_lost" and not launch["result"]:
+            if launch.get("handover") == "connecting" and time.monotonic() - launch.get("handover_at", 0) < 3:
+                # The connection that ended saying so, after its end was
+                # already seen.
+                return
+            if self.may_hand_over(launch):
+                launch["handover"] = "waiting"
+                self.launch_log(launch, "wildos-rdp lost the connection while it was opening; connecting again once it has ended")
+                if self.conn.running:
+                    self.lost_awhile(launch)
+                else:
+                    self.hand_over(launch)
+                return
         self.finish_launch(launch, result, reason, window_id, seconds)
         if result == "failed" and reason == "hidden" and window_id:
             self.show_hidden(launch, window_id)
@@ -844,16 +890,136 @@ class Agent:
         if launch:
             launch["failure"] = {"kind": kind, "error": problems.short(error), "stage": stage}
 
-    def connection_problem(self):
-        """(kind, line) from the end of the connection's log, when FreeRDP
-        said why it gave up."""
+    def connection_tail(self):
         path = getattr(self.conn, "log_path", "")
         try:
             with open(path, "rb") as f:
                 f.seek(max(0, os.path.getsize(path) - 16384))
-                return problems.connection_error(f.read().decode("utf-8", "replace"))
+                return f.read().decode("utf-8", "replace")
         except (OSError, TypeError):
-            return None, ""
+            return ""
+
+    def connection_problem(self):
+        """(kind, line) from the end of the connection's log, when FreeRDP
+        said why it gave up."""
+        return problems.connection_error(self.connection_tail())
+
+    # A launch's connection ending is not the launch failing (#237). The
+    # app was already started in Windows, which carries on without the
+    # connection, so a new one is made and the launch keeps waiting for
+    # the app's window, its loading window saying Windows is being
+    # reconnected to. Only a connection ended here on purpose (Windows going
+    # to disk, the whole desktop taking the session, Windows mode being
+    # removed), a refused sign-in, a launch that never got as far as
+    # starting its app, or one tried too often or for too long still fails.
+    def may_hand_over(self, launch):
+        if not launch or launch["result"] or launch.get("retried"):
+            return False
+        # Only once wild-guest has said it started the app: a new connection
+        # asks for no app, so one that wasn't started yet never would be.
+        if "process_started" not in launch["info"] or launch.get("handovers", 0) >= HANDOVER_TRIES:
+            return False
+        if time.monotonic() - launch["t0"] > HANDOVER_WITHIN_S:
+            return False
+        if getattr(self.conn, "ended_here", False) or self.removing or self.activation:
+            return False
+        desktop = getattr(self, "desktop", None)
+        if desktop is not None and desktop.running:
+            return False
+        return self.connection_problem()[0] != "auth_failed"
+
+    def hand_over(self, launch):
+        """Connects to Windows again for a launch whose connection ended,
+        with its loading window up at once."""
+        launch["handovers"] = launch.get("handovers", 0) + 1
+        launch["handover"], launch["handover_at"] = "connecting", time.monotonic()
+        why = problems.connection_end(self.connection_tail())
+        self.mark(launch, "connection_ended")
+        if why and "connection_end" not in launch["info"]:
+            launch["info"]["connection_end"] = why
+        self.launch_log(launch, "the connection to Windows ended while it was opening" + (f" ({why})" if why else "") +
+                        "; its app was started, so Windows mode connects again and keeps waiting for its window")
+        app_id, name = launch["app_id"], launch["name"]
+        known = app_id in self.registry
+        window = launch["window"] or {"app": app_id, "launch": launch["id"]}
+        self.loading.pop(window.get("token"), None)
+        window.update(token=0, spawned=False, closed=False)
+        launch["window"] = window
+        program = "" if app_id == "installer" else launch["path"]
+        if self.conn.open:
+            # Another launch has connected meanwhile: the window comes
+            # through that connection.
+            self.open_app_window(app_id, name, program, launch, window=window)
+            launch["handover"] = None
+            return
+        if self.conn.running:
+            # Another launch is connecting (one handed over with this, or a
+            # new one): the window comes through its connection once open,
+            # and if that ends first, this is handed over again.
+            def later():
+                if launch["result"] or launch.get("handover") != "connecting" or not self.conn.running:
+                    return False
+                if not self.conn.open:
+                    return True
+                self.open_app_window(app_id, name, program, launch, window=window)
+                launch["handover"] = None
+                return False
+            GLib.timeout_add(500, later)
+            return
+        window["spawned"] = self.conn.spawn(launchers.PREFIX + app_id if known else "", name,
+                                            launchers.PREFIX + app_id if known else "", "", program,
+                                            launch_id=launch["id"], stage=launch["stage"] or "", reconnecting=True)
+        self.end_preparing()
+        tries = launch["handovers"]
+
+        def woke(reply):
+            if launch["result"] or launch["handovers"] != tries:
+                return
+            if not reply.get("ok"):
+                kind = "service_not_answering" if reply.get("unanswered") else reply.get("kind") or problems.kind_of(reply.get("error"))
+                self.launch_log(launch, f"reconnecting: wake failed: {kind}:", reply.get("error"))
+                self.close_app_window(window)
+                self.finish_launch(launch, "failed", kind, error=reply.get("error", ""), stage=reply.get("stage", ""))
+                return
+            self.credentials(lambda creds: self.reconnect(launch, creds) if launch["handovers"] == tries else None)
+        self.call_json("WakeLaunch", (launch["id"],), "(s)", done=woke)
+
+    def reconnect(self, launch, creds):
+        window = launch["window"]
+        if launch["result"]:
+            return
+        if not signs_in(creds):
+            why = creds.get("error") or creds.get("message") or "no password in the keyring or from the system service"
+            self.close_app_window(window)
+            self.finish_launch(launch, "failed", "no_password", error=why, stage="signing_in")
+            return
+        if self.conn.open:
+            self.open_app_window(launch["app_id"], launch["name"], "" if launch["app_id"] == "installer" else launch["path"],
+                                 launch, window=window)
+            launch["handover"] = None
+            return
+        args = rdp.resume_arguments(self.host.get("guest_address"), self.host.get("rdp_port", 3389), creds["account"],
+                                    creds.get("domain", ""), drive=self.drive_folder())
+        try:
+            self.conn.start(args, creds["password"])
+        except OSError as e:
+            self.close_app_window(window)
+            self.finish_launch(launch, "failed", "client_failed", error=f"wildos-rdp: {e}", stage=launch["stage"] or "")
+            return
+        launch["handover"] = None
+        self.mark(launch, "reconnected")
+        self.send_windows_state()
+        self.send_stage(launch)
+
+    def lost_awhile(self, launch):
+        """wildos-rdp said its connection was lost and should end in a
+        moment; one that doesn't leaves the launch failed after all."""
+        def check():
+            if launch.get("handover") == "waiting" and not launch["result"]:
+                launch["handover"] = None
+                self.finish_launch(launch, "failed", "connection_lost")
+            return False
+        GLib.timeout_add_seconds(HANDOVER_EXIT_S, check)
 
     def finish_launch(self, launch, result, reason="", window_id=0, seconds=None, message="", error="", stage=""):
         """The launch's result, recorded. A later one (failed, then the app
@@ -867,14 +1033,24 @@ class Agent:
         # (the cancel that follows a failed start, say) says nothing new.
         if again and (launch["result"] == result or result != "visible"):
             return
+        earlier = launch.get("record") or {}
         launch["result"], launch["done_at"], launch["reason"] = result, now, reason
+        launch["handover"] = None
+        # The app showed after its launch was recorded as failed: the record
+        # says so (#237), keeping why it was thought to have failed.
+        late = again and result == "visible"
         out = dict(launch["info"], launch=launch["id"], app=launch["app_id"], name=launch["name"], **{"from": launch["from"]},
-                   via=launch["via"], result=result, stages=dict(launch["stages"]), at=time.strftime("%Y-%m-%dT%H:%M:%S"))
+                   via=launch["via"], result="visible_late" if late else result, stages=dict(launch["stages"]),
+                   at=time.strftime("%Y-%m-%dT%H:%M:%S"))
         if result == "visible":
             out["first_window"] = round(now - launch["t0"], 3)
             out["seen_by"] = "visible"
             if window_id:
                 out["window"] = int(window_id)
+            if late:
+                for k in ("reason", "failed_stage", "ended", "error"):
+                    if k in earlier:
+                        out[k] = earlier[k]
         else:
             if reason == "connection_lost" and not error:
                 # FreeRDP's log says more than "it ended": a refused sign-in
@@ -894,10 +1070,12 @@ class Agent:
             out["supersedes"] = True
         out["state"] = launch_state(out)
         if result == "visible":
-            self.launch_log(launch, "result", result, f"window {int(window_id):08x}" if window_id else "")
+            self.launch_log(launch, "result", out["result"], f"window {int(window_id):08x}" if window_id else "",
+                            *([f"(recorded as failed, {earlier.get('reason')}, at {earlier.get('ended')} s)"] if late else []))
         else:
             self.launch_log(launch, "result", result, out["reason"], "at", out["failed_stage"] or "-",
                             *([f"error: {out['error']}"] if out.get("error") else []), f"said: {out['message']}")
+        launch["record"] = out
         self.last_launch = out
         self.hide_starting()
         self.watched = [w for w in self.watched if w.get("launch") != launch["id"]]
@@ -906,7 +1084,7 @@ class Agent:
             launchlog.append(path, out)
         except OSError as e:
             log("launches.jsonl:", e)
-        if result == "visible":
+        if result == "visible" and not late:
             self.wake_times[wake_key(launch["from"], launch["via"])] = out["first_window"]
             try:
                 config.write_json(os.path.join(config.user_data_dir(), "wake-times.json"), self.wake_times)
@@ -925,7 +1103,14 @@ class Agent:
         ended with it (wildos-rdp says so itself first when it can)."""
         for launch in list(self.pending.values()):
             window = launch["window"] or {}
-            if not launch["result"] and (window.get("spawned") or window.get("token") or launch["info"].get("connection_started")):
+            if launch["result"]:
+                continue
+            if not (window.get("spawned") or window.get("token") or launch["info"].get("connection_started") or launch.get("handover")):
+                continue
+            if self.may_hand_over(launch):
+                self.hand_over(launch)
+            else:
+                launch["handover"] = None
                 self.finish_launch(launch, "failed", "connection_lost")
 
     def count_launch(self, app_id):

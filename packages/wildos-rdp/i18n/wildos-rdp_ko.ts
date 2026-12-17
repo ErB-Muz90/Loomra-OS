@@ -115,6 +115,10 @@
             <translation>Windows 준비 중</translation>
         </message>
         <message>
+            <source>Reconnecting to Windows</source>
+            <translation>Windows에 다시 연결하는 중</translation>
+        </message>
+        <message>
             <source>Signing in to Windows</source>
             <translation>Windows에 로그인 중</translation>
         </message>

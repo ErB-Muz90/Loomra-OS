@@ -115,6 +115,10 @@
             <translation>Windows wird vorbereitet</translation>
         </message>
         <message>
+            <source>Reconnecting to Windows</source>
+            <translation>Verbindung mit Windows wird wiederhergestellt</translation>
+        </message>
+        <message>
             <source>Signing in to Windows</source>
             <translation>Anmeldung bei Windows</translation>
         </message>

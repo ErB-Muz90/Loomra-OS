@@ -115,6 +115,10 @@
             <translation>Đang chuẩn bị Windows</translation>
         </message>
         <message>
+            <source>Reconnecting to Windows</source>
+            <translation>Đang kết nối lại với Windows</translation>
+        </message>
+        <message>
             <source>Signing in to Windows</source>
             <translation>Đang đăng nhập vào Windows</translation>
         </message>

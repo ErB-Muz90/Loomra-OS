@@ -115,6 +115,10 @@
             <translation>Inihahanda ang Windows</translation>
         </message>
         <message>
+            <source>Reconnecting to Windows</source>
+            <translation>Muling kumokonekta sa Windows</translation>
+        </message>
+        <message>
             <source>Signing in to Windows</source>
             <translation>Nagsa-sign in sa Windows</translation>
         </message>

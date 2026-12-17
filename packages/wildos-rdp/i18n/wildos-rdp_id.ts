@@ -115,6 +115,10 @@
             <translation>Menyiapkan Windows</translation>
         </message>
         <message>
+            <source>Reconnecting to Windows</source>
+            <translation>Menyambung ulang ke Windows</translation>
+        </message>
+        <message>
             <source>Signing in to Windows</source>
             <translation>Masuk ke Windows</translation>
         </message>

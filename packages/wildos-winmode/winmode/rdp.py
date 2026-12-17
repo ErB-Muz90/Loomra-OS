@@ -201,13 +201,15 @@ def forget_certificate(host, port, config_home=None):
         return False
 
 
-def loading_arguments(app_id, title, icon, reason="", program="", launch_id="", stage=""):
+def loading_arguments(app_id, title, icon, reason="", program="", launch_id="", stage="", reconnecting=False):
     """wildos-rdp's window for the app being opened, before the connection's
     own arguments arrive on standard input. Nothing here is secret: an app
     id, the app's name, its icon's name, why it may take a while (only when
     that is true), the program in Windows whose first window becomes the
     app's window, the launch's id for both sides' logs, and the stage to
-    show first. Each is one argument (no shell), kept to one line."""
+    show first. Each is one argument (no shell), kept to one line. With
+    reconnecting, the app was already started through a connection that
+    ended, and its window may be open in Windows before this one connects."""
     def line(text):
         return "".join(" " if ch < " " or ord(ch) == 127 else ch for ch in str(text))
     out = []
@@ -215,6 +217,8 @@ def loading_arguments(app_id, title, icon, reason="", program="", launch_id="", 
                           ("--icon", icon), ("--reason", reason), ("--program", program)):
         if value:
             out += [option, line(value)]
+    if reconnecting:
+        out.append("--reconnecting")
     return out
 
 
@@ -242,6 +246,9 @@ class Connection:
         self.started = None
         self.desktop = desktop
         self.waiting = False
+        # The process was ended here on purpose (close, stop_now, abandon),
+        # not by Windows or the network: nothing to reconnect for.
+        self.ended_here = False
 
     @property
     def running(self):
@@ -263,19 +270,20 @@ class Connection:
                     os.replace(f"{self.log_path}.{n}", f"{self.log_path}.{n + 1}")
             os.replace(self.log_path, self.log_path + ".1")
         log = open(self.log_path, "wb")
+        self.ended_here = False
         self.proc = subprocess.Popen(cmd, stdin=subprocess.PIPE, stdout=log, stderr=subprocess.STDOUT, env=env,
                                      start_new_session=True)
         log.close()
         GLib.child_watch_add(GLib.PRIORITY_DEFAULT, self.proc.pid, self._ended, self.proc)
 
-    def spawn(self, app_id="", title="", icon="", reason="", program="", env=None, launch_id="", stage=""):
+    def spawn(self, app_id="", title="", icon="", reason="", program="", env=None, launch_id="", stage="", reconnecting=False):
         """Starts wildos-rdp now, the app's window up at once, the
         connection's arguments to follow. False for the desktop, or when a
         client is already running."""
         if self.running or self.desktop:
             return False
         self.waiting = True
-        self._popen([self.native_client, *loading_arguments(app_id, title, icon, reason, program, launch_id, stage),
+        self._popen([self.native_client, *loading_arguments(app_id, title, icon, reason, program, launch_id, stage, reconnecting),
                      "/args-from:stdin"], env)
         return True
 
@@ -285,6 +293,7 @@ class Connection:
         ends."""
         if self.waiting and self.proc is not None:
             self.waiting = False
+            self.ended_here = True
             try:
                 self.proc.stdin.close()
             except OSError:
@@ -335,6 +344,7 @@ class Connection:
         """For the agent's own exit, when no main loop is left to finish
         close()'s work."""
         if self.running:
+            self.ended_here = True
             proc = self.proc
             for sig, wait in ((signal.SIGTERM, 3), (signal.SIGKILL, 2)):
                 try:
@@ -348,6 +358,7 @@ class Connection:
 
     def close(self):
         if self.running:
+            self.ended_here = True
             proc = self.proc
             try:
                 os.killpg(proc.pid, signal.SIGTERM)

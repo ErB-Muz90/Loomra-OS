@@ -87,6 +87,10 @@ public:
     void stop();
     void setPrepareOnly(bool on) { m_prepareOnly = on; }
     bool running() const { return m_running; }
+    // Once finished: whether it was ended here (stop()), and the reason
+    // Windows gave when it ended it, harmless ones included ("" for none).
+    bool stoppedHere() const { return m_stopping; }
+    QString endInfo() const;
 
     rdpContext *context() const;
     QSize desktopSize() const;
@@ -187,6 +191,8 @@ private:
     std::thread m_thread;
     std::atomic<bool> m_running = false;
     std::atomic<bool> m_stopping = false;
+    mutable std::mutex m_endMutex;
+    QString m_endInfo;
     QSize m_physical;
     double m_scale = 1.0;
     QList<Monitor> m_layout;

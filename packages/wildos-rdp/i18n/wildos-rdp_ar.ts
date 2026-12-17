@@ -115,6 +115,10 @@
             <translation>جارٍ تجهيز Windows</translation>
         </message>
         <message>
+            <source>Reconnecting to Windows</source>
+            <translation>جارٍ إعادة الاتصال بـ Windows</translation>
+        </message>
+        <message>
             <source>Signing in to Windows</source>
             <translation>جارٍ تسجيل الدخول إلى Windows</translation>
         </message>

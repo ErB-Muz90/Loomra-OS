@@ -115,6 +115,10 @@
             <translation>S'està preparant Windows</translation>
         </message>
         <message>
+            <source>Reconnecting to Windows</source>
+            <translation>S'està tornant a connectar a Windows</translation>
+        </message>
+        <message>
             <source>Signing in to Windows</source>
             <translation>S'està iniciant la sessió a Windows</translation>
         </message>

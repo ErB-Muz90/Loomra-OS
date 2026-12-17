@@ -115,6 +115,10 @@
             <translation>Ruošiama „Windows“</translation>
         </message>
         <message>
+            <source>Reconnecting to Windows</source>
+            <translation>Iš naujo jungiamasi prie „Windows“</translation>
+        </message>
+        <message>
             <source>Signing in to Windows</source>
             <translation>Prisijungiama prie „Windows“</translation>
         </message>

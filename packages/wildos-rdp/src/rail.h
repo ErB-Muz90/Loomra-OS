@@ -74,6 +74,11 @@ public:
     void setProgram(quint32 token, const QString &program);
     // The loading window of the app the connection itself asks for.
     void setCold(quint32 token);
+    // That loading window is for an app started through a connection that
+    // ended (#237): it says Windows is being reconnected to until this
+    // connection has the session's windows, and may take a window of its
+    // program that was already open in Windows when it connected.
+    void setReconnecting(quint32 token);
     // News for a loading window from the agent: stage "almost" once the
     // app's process is up, and why it is taking longer when it knows.
     bool update(quint32 token, const QString &stage, const QString &reason, int percent, const QString &progress);
@@ -103,6 +108,9 @@ public:
     void setWindowApp(quint32 id, const QString &appId);
     // Every window, loading or not, closes.
     void closeAll();
+    // The connection ended (why, in the log for each launch still waiting),
+    // and every window closes.
+    void connectionEnded(const QString &why);
 
     RailWindow *window(quint32 id) const { return m_windows.value(id); }
     RailWindow *loadingWindow(quint32 token) const
@@ -236,6 +244,8 @@ private:
         bool ended = false;
         // Past its deadline: reported as failed, still watching for the app.
         bool overdue = false;
+        // Waiting for a new connection to the session it was started in.
+        bool reconnecting = false;
         // A hidden window of the app that Windows was asked to show.
         quint32 hidden = 0;
         bool hiddenChecked = false;
@@ -314,7 +324,14 @@ private:
         // The connection's own app, asked for when it connected: its window
         // comes after Windows has sent the windows already open.
         bool cold = false;
+        // Its app was started through a connection that ended: the window
+        // may be open in Windows before this connection's first sync.
+        bool handover = false;
     };
+    // Whether a loading window may take a window Windows sent with the
+    // windows already open when the connection began (one of the program's
+    // for a handed over launch; never for the connection's own app).
+    bool takesEarly(const Placeholder &p, quint32 id) const;
     QHash<quint32, Placeholder> m_placeholders;
     quint32 m_nextToken = 1;
     // Loading windows already handed to their app, still finishing, and

@@ -115,6 +115,10 @@
             <translation>Sagatavo Windows</translation>
         </message>
         <message>
+            <source>Reconnecting to Windows</source>
+            <translation>Atkārtoti savienojas ar Windows</translation>
+        </message>
+        <message>
             <source>Signing in to Windows</source>
             <translation>Pierakstās sistēmā Windows</translation>
         </message>

@@ -454,6 +454,30 @@ void Rail::setCold(quint32 token)
     }
 }
 
+void Rail::setReconnecting(quint32 token)
+{
+    auto it = m_placeholders.find(token);
+    if (it == m_placeholders.end()) {
+        return;
+    }
+    it->handover = true;
+    if (auto l = m_launches.find(token); l != m_launches.end()) {
+        l->reconnecting = true;
+        qInfo("wildos-rdp: launch=%s connecting to the session again; %s was started through the connection before", qPrintable(l->id),
+              qPrintable(l->program.isEmpty() ? l->title : l->program));
+        refreshLaunch(token);
+    }
+}
+
+bool Rail::takesEarly(const Placeholder &p, quint32 id) const
+{
+    if (!p.cold || !m_preexisting.contains(id)) {
+        return true;
+    }
+    const QString exe = m_processes.value(id);
+    return p.handover && !exe.isEmpty() && p.program == exe;
+}
+
 void Rail::setProgram(quint32 token, const QString &program)
 {
     auto it = m_placeholders.find(token);
@@ -686,6 +710,15 @@ bool Rail::takeCancelled(const QString &program)
     return taken;
 }
 
+void Rail::connectionEnded(const QString &why)
+{
+    qInfo("wildos-rdp: the connection ended: %s", qPrintable(why));
+    for (auto l = m_launches.cbegin(); l != m_launches.cend(); ++l) {
+        qInfo("wildos-rdp: launch=%s the connection to Windows ended while it was waiting: %s", qPrintable(l->id), qPrintable(why));
+    }
+    closeAll();
+}
+
 void Rail::closeAll()
 {
     const QList<quint32> tokens = m_placeholders.keys();
@@ -716,7 +749,7 @@ RailWindow *Rail::takePlaceholder(quint32 id, const QString &title, bool early)
     QList<quint32> tokens = m_placeholders.keys();
     std::sort(tokens.begin(), tokens.end());
     if (early) {
-        tokens.removeIf([this](quint32 token) { return m_placeholders.value(token).cold; });
+        tokens.removeIf([this, id](quint32 token) { return !takesEarly(m_placeholders.value(token), id); });
     }
     const QString exe = m_processes.value(id);
     quint32 best = 0;
@@ -826,6 +859,16 @@ void Rail::desktopSynced()
     // sends again are known already, and a new one can be the window of an
     // app opened while the connection was down.
     m_synced = true;
+    // A handed over launch has the session's windows now: it is waiting
+    // for its app again, not for Windows.
+    const QList<quint32> tokens = m_launches.keys();
+    for (quint32 token : tokens) {
+        auto l = m_launches.find(token);
+        if (l != m_launches.end() && l->reconnecting) {
+            l->reconnecting = false;
+            refreshLaunch(token);
+        }
+    }
 }
 
 void Rail::order(const RailOrder &o)
@@ -1176,7 +1219,7 @@ void Rail::stepAsideFor(quint32 id)
         }
         const QList<quint32> tokens = m_placeholders.keys();
         for (quint32 token : tokens) {
-            if (m_placeholders.value(token).program == exe && !(m_placeholders.value(token).cold && m_preexisting.contains(id))) {
+            if (m_placeholders.value(token).program == exe && takesEarly(m_placeholders.value(token), id)) {
                 log(id, QStringLiteral("is on screen and loading window %1 took nothing; it goes").arg(token));
                 cancel(token, QStringLiteral("window"), id);
             }
@@ -1580,7 +1623,7 @@ void Rail::windowDrawn(RailWindow *w)
     const QList<quint32> tokens = m_placeholders.keys();
     for (quint32 token : tokens) {
         const Placeholder p = m_placeholders.value(token);
-        if (p.program != exe || (p.cold && m_preexisting.contains(w->remoteId()))) {
+        if (p.program != exe || !takesEarly(p, w->remoteId())) {
             continue;
         }
         log(w->remoteId(), QStringLiteral("its app is on screen; loading window %1 closes").arg(token));
@@ -2022,6 +2065,9 @@ void Rail::connectionLost()
     // already showing that Windows stopped answering stay, saying so.
     m_lostAt.start();
     m_railStarted = false;
+    for (quint32 token : m_launches.keys()) {
+        refreshLaunch(token);
+    }
     QTimer::singleShot(lostHideMs, this, [this] {
         if (!m_lostAt.isValid() || m_frozen) {
             return;
@@ -2038,6 +2084,9 @@ void Rail::connectionLost()
 void Rail::connectionBack()
 {
     m_lostAt.invalidate();
+    for (quint32 token : m_launches.keys()) {
+        refreshLaunch(token);
+    }
     if (m_frozen) {
         qInfo("wildos-rdp: the connection is back after %lld ms frozen", m_clock.elapsed() - m_frozenAt);
         setFrozen(false);
@@ -2127,7 +2176,7 @@ void Rail::refreshLaunch(quint32 token)
     const qint64 now = m_clock.elapsed();
     const LaunchProgress::Stage stage = l->progress.stage();
     const int left = l->progress.remaining(now);
-    const QString words = stageWords(stage, l->title);
+    const QString words = l->reconnecting || m_lostAt.isValid() ? tr("Reconnecting to Windows") : stageWords(stage, l->title);
     const QString extra = left >= 2 ? tr("about %1 s left").arg(left) : QString();
     const int percent = l->agentPercent >= 0 ? l->agentPercent : l->progress.percent(now);
     RailWindow *w = loadingWindow(token);
@@ -2325,6 +2374,7 @@ QJsonArray Rail::launchesJson() const
                                {QStringLiteral("stage"), LaunchProgress::idOf(l->progress.stage())},
                                {QStringLiteral("seconds"), l->progress.sinceClick(now)},
                                {QStringLiteral("overdue"), l->overdue},
+                               {QStringLiteral("reconnecting"), l->reconnecting || m_lostAt.isValid()},
                                {QStringLiteral("waiting"), m_placeholders.contains(l.key())}});
     }
     return out;

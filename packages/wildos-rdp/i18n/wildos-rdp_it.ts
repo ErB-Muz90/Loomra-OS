@@ -115,6 +115,10 @@
             <translation>Preparazione di Windows</translation>
         </message>
         <message>
+            <source>Reconnecting to Windows</source>
+            <translation>Riconnessione a Windows</translation>
+        </message>
+        <message>
             <source>Signing in to Windows</source>
             <translation>Accesso a Windows</translation>
         </message>

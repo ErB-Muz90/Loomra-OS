@@ -892,6 +892,12 @@ void Client::start()
     m_thread = std::thread([this] { run(); });
 }
 
+QString Client::endInfo() const
+{
+    const std::lock_guard<std::mutex> lock(m_endMutex);
+    return m_endInfo;
+}
+
 void Client::stop()
 {
     if (m_running && m_context) {
@@ -938,6 +944,10 @@ void Client::run()
             }
         }
         const UINT32 info = freerdp_error_info(instance);
+        if (info != ERRINFO_SUCCESS) {
+            const std::lock_guard<std::mutex> lock(m_endMutex);
+            m_endInfo = QString::fromUtf8(freerdp_get_error_info_name(info));
+        }
         if (error.isEmpty() && info != ERRINFO_SUCCESS && info != ERRINFO_LOGOFF_BY_USER && info != ERRINFO_RPC_INITIATED_DISCONNECT_BY_USER) {
             error = QString::fromUtf8(freerdp_get_error_info_name(info));
         }

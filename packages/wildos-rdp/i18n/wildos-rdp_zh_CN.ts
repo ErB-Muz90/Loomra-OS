@@ -115,6 +115,10 @@
             <translation>正在准备 Windows</translation>
         </message>
         <message>
+            <source>Reconnecting to Windows</source>
+            <translation>正在重新连接 Windows</translation>
+        </message>
+        <message>
             <source>Signing in to Windows</source>
             <translation>正在登录 Windows</translation>
         </message>

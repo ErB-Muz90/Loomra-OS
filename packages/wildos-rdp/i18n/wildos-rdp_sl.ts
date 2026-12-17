@@ -115,6 +115,10 @@
             <translation>Pripravljanje sistema Windows</translation>
         </message>
         <message>
+            <source>Reconnecting to Windows</source>
+            <translation>Ponovno povezovanje z Windows</translation>
+        </message>
+        <message>
             <source>Signing in to Windows</source>
             <translation>Prijavljanje v Windows</translation>
         </message>

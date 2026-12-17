@@ -1,3 +1,20 @@
+wildos-winmode (0.3.55) trixie; urgency=medium
+
+  * A Windows app whose connection to Windows ends while it opens is no
+    longer reported as failed while it carries on opening in Windows
+    (#237, Affinity, which appeared a minute after it "failed"). Once
+    Windows has started the app, Windows mode connects again, up to twice
+    within two minutes of the click, and keeps waiting for its window with
+    the loading window saying so. A connection ended on purpose (Windows
+    going to disk, the whole desktop taking over), a refused sign-in or an
+    app that never started still fail as before.
+  * A launch recorded as failed whose app shows after all is recorded
+    again as visible_late, with why it was thought to have failed, so it
+    no longer stays in Settings' recent problems. That includes a window
+    that comes through another connection than its loading window's.
+
+ -- Wild OS Developers <dev@wildos.io>  Thu, 17 Dec 2026 18:45:07 +0000
+
 wildos-winmode (0.3.54) trixie; urgency=medium
 
   * When Windows or a Windows app doesn't start, Windows mode says why in

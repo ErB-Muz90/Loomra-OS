@@ -111,6 +111,17 @@ def connection_error(tail):
     return found[0], short(found[1])
 
 
+def connection_end(tail):
+    """Why wildos-rdp's connection ended, as it said in its log ("Windows
+    ended it (ERRINFO_...)", "ended here"), or "" when it didn't say."""
+    found = ""
+    for line in (tail or "").splitlines():
+        m = re.search(r"wildos-rdp: the connection ended: (.+)$", line)
+        if m:
+            found = m.group(1).strip()
+    return short(found, 200)
+
+
 def recent(records, limit=5, now=None, within_days=14):
     """The last failed launches for Settings, newest first: {launch, app,
     at, reason, stage, message}. A launch the person cancelled is left out,

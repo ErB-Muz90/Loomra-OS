@@ -115,6 +115,10 @@
             <translation>Подготовка на Windows</translation>
         </message>
         <message>
+            <source>Reconnecting to Windows</source>
+            <translation>Повторно свързване с Windows</translation>
+        </message>
+        <message>
             <source>Signing in to Windows</source>
             <translation>Влизане в Windows</translation>
         </message>

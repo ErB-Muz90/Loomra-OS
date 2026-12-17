@@ -115,6 +115,10 @@
             <translation>Windows klaarmaken</translation>
         </message>
         <message>
+            <source>Reconnecting to Windows</source>
+            <translation>Opnieuw verbinden met Windows</translation>
+        </message>
+        <message>
             <source>Signing in to Windows</source>
             <translation>Aanmelden bij Windows</translation>
         </message>

@@ -115,6 +115,10 @@
             <translation>Windows సిద్ధమవుతోంది</translation>
         </message>
         <message>
+            <source>Reconnecting to Windows</source>
+            <translation>Windowsకి మళ్లీ కనెక్ట్ అవుతోంది</translation>
+        </message>
+        <message>
             <source>Signing in to Windows</source>
             <translation>Windowsకి సైన్ ఇన్ అవుతోంది</translation>
         </message>

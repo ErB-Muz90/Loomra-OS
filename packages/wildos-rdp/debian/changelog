@@ -1,3 +1,14 @@
+wildos-rdp (0.1.42) trixie; urgency=medium
+
+  * A Windows app's loading window says "Reconnecting to Windows" while
+    the connection to Windows is being made again, and a connection made
+    again for an app that was already starting takes that app's window
+    even when it was open in Windows before the connection was (#237).
+    When a connection ends, the log says why for each app still opening:
+    ended here, or the reason Windows gave.
+
+ -- Wild OS Developers <dev@wildos.io>  Thu, 17 Dec 2026 18:45:07 +0000
+
 wildos-rdp (0.1.41) trixie; urgency=medium
 
   * Windows apps are sharp on screens scaled below 100%. Qt never draws

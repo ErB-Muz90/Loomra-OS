@@ -115,6 +115,10 @@
             <translation>Gjør Windows klar</translation>
         </message>
         <message>
+            <source>Reconnecting to Windows</source>
+            <translation>Kobler til Windows på nytt</translation>
+        </message>
+        <message>
             <source>Signing in to Windows</source>
             <translation>Logger på Windows</translation>
         </message>

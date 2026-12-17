@@ -330,7 +330,12 @@ def timeline(which="last", path=None, redacted=False):
     tag = f"launch={lid}"
     print(f"Launch {lid}: {rec.get('name') or rec.get('app')}, from {rec.get('from')} via {rec.get('via')}, "
           f"{rec.get('result')}{' (' + rec['reason'] + ')' if rec.get('reason') else ''}"
-          f"{', in ' + str(rec['first_window']) + ' s' if rec.get('result') == 'visible' else ''}, at {rec.get('at')}")
+          f"{', in ' + str(rec['first_window']) + ' s' if rec.get('result') in ('visible', 'visible_late') else ''}, at {rec.get('at')}")
+    if rec.get("result") == "visible_late":
+        print(f"  opened after it was recorded as failed ({rec.get('reason') or 'unknown'}"
+              f"{' at ' + rec['failed_stage'] if rec.get('failed_stage') else ''}, {rec.get('ended')} s from the click)")
+    if rec.get("connection_end"):
+        print(f"  the connection ended: {rec['connection_end']}")
     if rec.get("result") == "failed":
         if rec.get("failed_stage"):
             print(f"  failed at: {rec['failed_stage']}")
@@ -341,7 +346,7 @@ def timeline(which="last", path=None, redacted=False):
     marks = dict(rec.get("stages") or {})
     marks = {f"stage {k}": v for k, v in marks.items()}
     for k in ("woke", "credentials_asked", "connection_started", "process_started", "window_listed", "window_taken",
-              "first_window", "ended"):
+              "connection_ended", "reconnected", "first_window", "ended"):
         if isinstance(rec.get(k), (int, float)):
             marks[k] = rec[k]
     print("  seconds from the click:")

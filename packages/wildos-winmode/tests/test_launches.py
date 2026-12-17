@@ -97,6 +97,18 @@ class RdpArguments(unittest.TestCase):
         self.assertEqual(len(cmds), 1)
         self.assertEqual(started, [b"/v:x\n/p:pw\n"])
 
+    def test_a_reconnecting_client_is_told_so(self):
+        args = rdp.loading_arguments("wildos-winmode-affinity", "Affinity", "", "", r"C:\Affinity.exe", "1178020b", "opening",
+                                     reconnecting=True)
+        self.assertEqual(args[-1], "--reconnecting")
+        self.assertNotIn("--reconnecting", rdp.loading_arguments("a", "A", "", "", "", "1", "opening"))
+
+    def test_why_the_connection_ended_comes_from_its_log(self):
+        tail = ("[12:30:40.262] wildos-rdp: launch=1178020b loading window 2 closes: ended\n"
+                "[12:30:40.261] wildos-rdp: the connection ended: Windows ended it (ERRINFO_LOGOFF_BY_USER)\n")
+        self.assertEqual(problems.connection_end(tail), "Windows ended it (ERRINFO_LOGOFF_BY_USER)")
+        self.assertEqual(problems.connection_end("nothing here"), "")
+
     def test_five_old_connection_logs_are_kept(self):
         d = tempfile.mkdtemp()
         log = os.path.join(d, "connection.log")
@@ -123,12 +135,27 @@ class Remote:
 class Conn:
     def __init__(self, running=False, open_=False):
         self.running, self.open, self.started = running, open_, None
-        self.spawned = []
+        self.spawned, self.connected, self.ended_here, self.log_path = [], [], False, ""
 
     def spawn(self, *args, **kw):
         self.spawned.append(kw)
         self.running = True
         return True
+
+    def start(self, args, password):
+        self.connected.append(args)
+        self.running = self.open = True
+
+    def abandon(self):
+        self.running = False
+
+    def end(self, log=""):
+        """wildos-rdp's process ended, having written this last."""
+        if log:
+            self.log_path = os.path.join(tempfile.mkdtemp(), "connection.log")
+            with open(self.log_path, "w") as f:
+                f.write(log)
+        self.running = self.open = False
 
 
 class AgentLaunches(unittest.TestCase):
@@ -138,7 +165,7 @@ class AgentLaunches(unittest.TestCase):
         a.host, a.windows, a.pending, a.learned, a.stage_timer = {"state": state, "vm": "shut off"}, [], {}, {}, None
         a.registry, a.loading, a.wake_times, a.waking = {"firefox": {"name": "Firefox"}}, {}, {}, False
         a.conn, a.remote = conn or Conn(), Remote()
-        a.last_launch = None
+        a.last_launch, a.problems = None, []
         a.end_preparing = lambda: None
         a.show_starting = lambda name, app: None
         a.hide_starting = lambda: None
@@ -190,12 +217,13 @@ class AgentLaunches(unittest.TestCase):
         a.remote_result(lid, "failed", "cancelled", 0, 25.0)
         recs = self.records()
         self.assertEqual((recs[-1]["result"], recs[-1]["reason"]), ("failed", "hidden"))
-        # Then it showed after all: that counts instead.
+        # Then it showed after all: that counts instead, as late.
         a.remote_result(lid, "visible", "", 0x8004e, 31.0)
         recs = self.records()
         self.assertEqual(len(recs), 1)
-        self.assertEqual(recs[0]["result"], "visible")
+        self.assertEqual((recs[0]["result"], recs[0]["reason"]), ("visible_late", "hidden"))
         self.assertTrue(recs[0]["supersedes"])
+        self.assertEqual(a.problems, [])
         self.assertIn("window_taken", recs[0])
         self.assertEqual(a.last_launch["launch"], lid)
 
@@ -302,6 +330,115 @@ class AgentLaunches(unittest.TestCase):
         self.assertEqual(method, "GuestRequest")
         self.assertEqual(json.loads(args[0]), {"type": "show", "hwnd": 0x8004e,
                                                "program": r"C:\Program Files\Mozilla Firefox\firefox.exe"})
+
+    def opened_in_session(self):
+        """Affinity opened through the open connection, as in #237: Windows
+        awake, the app started by wild-guest, then the wait for its window."""
+        a = self.agent("Running", Conn(True, True))
+        a.host.update(vm="running", guest_address="192.168.207.10")
+        a.registry["affinity"] = {"name": "Affinity"}
+        a.desktop = SimpleNamespace(running=False)
+        a.drive_folder = lambda: None
+        a.credentials = lambda done: done({"account": "wild", "password": "pw", "domain": ""})
+        a.send_windows_state = lambda: None
+        a.launch(r"C:\Program Files\Affinity\Affinity\Affinity.exe", [], "Affinity", "affinity", lambda m: None)
+        (lid, launch), = a.pending.items()
+        # wildos-rdp gave its loading window token 2.
+        prepare, = [x for x in a.remote.sent if x[0] == "prepare"]
+        prepare[1][5](2)
+        a.asked[0][2]({"ok": True, "from": "running"})
+        [x for x in a.asked if x[0] == "Launch"][0][2]({"type": "launched"})
+        self.assertIn("process_started", launch["info"])
+        a.asked.clear()
+        return a, lid, launch
+
+    def test_a_connection_that_ends_while_the_app_opens_is_made_again(self):
+        a, lid, launch = self.opened_in_session()
+        # 12.5 s on: wildos-rdp says its connection ended, then exits.
+        a.remote_result(lid, "failed", "connection_lost", 0, 12.55)
+        self.assertEqual(launch["handover"], "waiting")
+        a.conn.end("wildos-rdp: the connection ended: Windows ended it (ERRINFO_DISCONNECTED_BY_OTHERCONNECTION)\n")
+        a.connection_exited()
+        self.assertEqual(self.records(), [])
+        # A new connection, with the launch's loading window up at once,
+        # saying it is reconnecting.
+        spawned = a.conn.spawned[-1]
+        self.assertEqual((spawned["launch_id"], spawned["stage"], spawned["reconnecting"]), (lid, "opening", True))
+        self.assertEqual(launch["info"]["connection_end"], "Windows ended it (ERRINFO_DISCONNECTED_BY_OTHERCONNECTION)")
+        method, args, woke = a.asked[0]
+        self.assertEqual((method, args), ("WakeLaunch", (lid,)))
+        woke({"ok": True, "from": "running"})
+        self.assertEqual(len(a.conn.connected), 1)
+        # It asks for no app: Affinity is already running in Windows.
+        self.assertEqual(a.conn.connected[0], rdp.resume_arguments("192.168.207.10", 3389, "wild", "", drive=None))
+        self.assertIn("reconnected", launch["info"])
+        # The window comes through it: an ordinary visible launch.
+        a.remote_result(lid, "visible", "", 0x40128, 70.0)
+        rec, = self.records()
+        self.assertEqual(rec["result"], "visible")
+        self.assertNotIn("supersedes", rec)
+        self.assertIn("connection_ended", rec)
+        self.assertEqual(a.problems, [])
+
+    def test_the_old_connections_late_word_is_not_a_second_end(self):
+        a, lid, launch = self.opened_in_session()
+        a.conn.end()
+        a.connection_exited()
+        a.remote_result(lid, "failed", "connection_lost", 0, 12.55)
+        self.assertEqual(launch["handovers"], 1)
+        self.assertEqual(self.records(), [])
+
+    def test_a_connection_ended_here_still_fails_the_launch(self):
+        a, lid, launch = self.opened_in_session()
+        a.conn.ended_here = True
+        a.remote_result(lid, "failed", "connection_lost", 0, 3.0)
+        rec, = self.records()
+        self.assertEqual(rec["reason"], "connection_lost")
+        self.assertEqual(a.conn.spawned, [])
+
+    def test_a_reconnect_is_tried_twice_at_most(self):
+        a, lid, launch = self.opened_in_session()
+        for _ in range(2):
+            a.conn.end()
+            a.connection_exited()
+            a.asked[-1][2]({"ok": True})
+            self.assertEqual(self.records(), [])
+        a.conn.end()
+        a.connection_exited()
+        self.assertEqual(self.records()[0]["reason"], "connection_lost")
+
+    def test_a_failed_wake_while_reconnecting_says_why(self):
+        a, lid, launch = self.opened_in_session()
+        a.conn.end()
+        a.connection_exited()
+        a.asked[-1][2]({"ok": False, "kind": "out_of_memory", "error": "Cannot allocate memory", "stage": "starting"})
+        self.assertEqual(self.records()[0]["reason"], "out_of_memory")
+
+    def test_an_app_that_shows_through_another_connection_amends_its_failure(self):
+        a, lid, launch = self.opened_in_session()
+        with mock.patch.object(agent, "HANDOVER_TRIES", 0):
+            a.conn.end()
+            a.connection_exited()
+        self.assertEqual(self.records()[0]["result"], "failed")
+        self.assertEqual(a.problems[0]["launch"], lid)
+        # Only listed in Windows: not on screen, not opened.
+        a.window_appeared("affinity", 0x40128, time.monotonic(), "window listed")
+        self.assertEqual(self.records()[0]["result"], "failed")
+        a.window_appeared("affinity", 0x40128, time.monotonic(), "window on screen")
+        rec, = self.records()
+        self.assertEqual((rec["result"], rec["reason"], rec["window"]), ("visible_late", "connection_lost", 0x40128))
+        self.assertEqual(a.problems, [])
+        self.assertEqual(launchlog.summary(rec)["result"], "visible")
+        self.assertTrue(launchlog.summary(rec)["late"])
+
+    def test_a_retried_launch_is_not_amended_by_its_retry_s_window(self):
+        a, lid, launch = self.opened_in_session()
+        with mock.patch.object(agent, "HANDOVER_TRIES", 0):
+            a.conn.end()
+            a.connection_exited()
+        launch["retried"] = True
+        a.window_appeared("affinity", 0x40128, time.monotonic(), "window on screen")
+        self.assertEqual(self.records()[0]["result"], "failed")
 
     def test_try_again_is_a_new_launch(self):
         a = self.agent()

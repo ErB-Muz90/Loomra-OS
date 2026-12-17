@@ -115,6 +115,10 @@
             <translation>กำลังเตรียม Windows ให้พร้อม</translation>
         </message>
         <message>
+            <source>Reconnecting to Windows</source>
+            <translation>กำลังเชื่อมต่อกับ Windows อีกครั้ง</translation>
+        </message>
+        <message>
             <source>Signing in to Windows</source>
             <translation>กำลังลงชื่อเข้าใช้ Windows</translation>
         </message>

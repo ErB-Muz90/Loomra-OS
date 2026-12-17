@@ -115,6 +115,10 @@
             <translation>Windows প্রস্তুত হচ্ছে</translation>
         </message>
         <message>
+            <source>Reconnecting to Windows</source>
+            <translation>Windows-এর সাথে আবার সংযোগ করা হচ্ছে</translation>
+        </message>
+        <message>
             <source>Signing in to Windows</source>
             <translation>Windows-এ সাইন ইন হচ্ছে</translation>
         </message>

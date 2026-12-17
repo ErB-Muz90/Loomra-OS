@@ -115,6 +115,10 @@
             <translation>Valmistellaan Windowsia</translation>
         </message>
         <message>
+            <source>Reconnecting to Windows</source>
+            <translation>Yhdistetään uudelleen Windowsiin</translation>
+        </message>
+        <message>
             <source>Signing in to Windows</source>
             <translation>Kirjaudutaan Windowsiin</translation>
         </message>

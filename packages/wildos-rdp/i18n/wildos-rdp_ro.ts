@@ -115,6 +115,10 @@
             <translation>Se pregătește Windows</translation>
         </message>
         <message>
+            <source>Reconnecting to Windows</source>
+            <translation>Reconectare la Windows</translation>
+        </message>
+        <message>
             <source>Signing in to Windows</source>
             <translation>Conectare la Windows</translation>
         </message>

@@ -115,6 +115,10 @@
             <translation>Przygotowywanie systemu Windows</translation>
         </message>
         <message>
+            <source>Reconnecting to Windows</source>
+            <translation>Ponowne łączenie z systemem Windows</translation>
+        </message>
+        <message>
             <source>Signing in to Windows</source>
             <translation>Logowanie do systemu Windows</translation>
         </message>

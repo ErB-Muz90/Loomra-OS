@@ -115,6 +115,10 @@
             <translation>Προετοιμασία των Windows</translation>
         </message>
         <message>
+            <source>Reconnecting to Windows</source>
+            <translation>Επανασύνδεση στα Windows</translation>
+        </message>
+        <message>
             <source>Signing in to Windows</source>
             <translation>Σύνδεση στα Windows</translation>
         </message>

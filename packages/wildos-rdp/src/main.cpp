@@ -2,7 +2,7 @@
 // window of its own on the desktop, drawn at the screen's own scale.
 //
 //   wildos-rdp [--app-id ID --title TITLE --icon ICON --reason TEXT --program EXE
-//               --launch-id ID --stage STAGE] /args-from:stdin
+//               --launch-id ID --stage STAGE [--reconnecting]] /args-from:stdin
 //   wildos-rdp --desktop /args-from:stdin
 //
 // The FreeRDP arguments are the ones xfreerdp3 takes, one per line on
@@ -11,6 +11,9 @@
 // before they arrive: the agent starts this the moment an app is opened
 // and writes them once Windows is awake. --launch-id is the agent's id for
 // that launch, and --stage where Windows is with it (LaunchProgress).
+// --reconnecting: the launch's app was already started through a connection
+// that ended; this one only connects to the session again, and the app's
+// window may well be open in it already.
 //
 // --desktop opens the whole Windows desktop in one window instead, for
 // Settings' "Open Windows desktop"; the arguments arrive the same way.
@@ -62,6 +65,7 @@ struct Options {
     QString program;
     QString launchId;
     QString stage;
+    bool reconnecting = false;
     bool fromStdin = false;
     // Signs in and leaves the session ready, disconnected, for the next app.
     bool prepareSession = false;
@@ -87,6 +91,8 @@ Options parse(int argc, char **argv)
                                   : o.program) = value;
         } else if (a == "/args-from:stdin") {
             o.fromStdin = true;
+        } else if (a == "--reconnecting") {
+            o.reconnecting = true;
         } else if (a == "--prepare-session") {
             o.prepareSession = true;
         } else if (a == "--desktop") {
@@ -232,6 +238,9 @@ int main(int argc, char **argv)
     if (!options.appId.isEmpty() || !options.title.isEmpty()) {
         coldToken = rail.prepare(options.appId, options.title, options.icon, options.program, 0, options.launchId, LaunchProgress::stageOf(options.stage));
         rail.setCold(coldToken);
+        if (options.reconnecting) {
+            rail.setReconnecting(coldToken);
+        }
         if (!options.reason.isEmpty()) {
             rail.update(coldToken, QString(), options.reason, -1, QString());
         }
@@ -283,7 +292,16 @@ int main(int argc, char **argv)
         });
     }
     QObject::connect(&client, &Client::finished, &app, [&](const QString &error, bool authFailed) {
-        rail.closeAll();
+        // Said for each launch still waiting, so its timeline says why
+        // (#237: "ended" with nothing more, while the app kept opening).
+        QString why = error;
+        if (client.stoppedHere()) {
+            why = QStringLiteral("ended here");
+        } else if (why.isEmpty()) {
+            const QString info = client.endInfo();
+            why = info.isEmpty() ? QStringLiteral("Windows ended it, giving no reason") : QStringLiteral("Windows ended it (%1)").arg(info);
+        }
+        rail.connectionEnded(why);
         if (authFailed) {
             qWarning("wildos-rdp: Windows refused the account (%s)", qPrintable(error));
         }

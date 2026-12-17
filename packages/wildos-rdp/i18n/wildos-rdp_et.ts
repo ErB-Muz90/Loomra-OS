@@ -115,6 +115,10 @@
             <translation>Windowsi ettevalmistamine</translation>
         </message>
         <message>
+            <source>Reconnecting to Windows</source>
+            <translation>Windowsiga uuesti ühendamine</translation>
+        </message>
+        <message>
             <source>Signing in to Windows</source>
             <translation>Windowsi sisselogimine</translation>
         </message>

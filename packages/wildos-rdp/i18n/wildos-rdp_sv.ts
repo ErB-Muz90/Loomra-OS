@@ -115,6 +115,10 @@
             <translation>Förbereder Windows</translation>
         </message>
         <message>
+            <source>Reconnecting to Windows</source>
+            <translation>Ansluter till Windows igen</translation>
+        </message>
+        <message>
             <source>Signing in to Windows</source>
             <translation>Loggar in i Windows</translation>
         </message>
