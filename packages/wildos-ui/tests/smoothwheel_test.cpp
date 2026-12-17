@@ -204,6 +204,35 @@ private Q_SLOTS:
                           << "steps back" << back << "worst" << worst;
         QCOMPARE(back, 0);
     }
+
+    // A quick flick goes on after the fingers lift, whatever is drawn over
+    // the page (Settings' navigation, a window's resize grips).
+    void glidesOn_data()
+    {
+        QTest::addColumn<bool>("covered");
+        QTest::newRow("page alone") << false;
+        QTest::newRow("covered like Settings") << true;
+    }
+
+    void glidesOn()
+    {
+        QFETCH(bool, covered);
+        window->findChild<QQuickItem *>(QStringLiteral("cover"))->setVisible(covered);
+        post(Qt::ScrollBegin, 0);
+        for (int i = 0; i < 8; ++i) {
+            post(Qt::ScrollUpdate, -14);
+            QTest::qWait(8);
+            QCoreApplication::processEvents();
+        }
+        QTest::qWait(4);
+        QCoreApplication::processEvents();
+        const qreal lifted = flick->property("contentY").toReal();
+        post(Qt::ScrollEnd, 0);
+        frames(1500);
+        const qreal rest = flick->property("contentY").toReal();
+        qInfo().noquote() << "fingers lifted at" << lifted << "came to rest at" << rest;
+        QVERIFY(rest > lifted + 100);
+    }
 };
 
 QTEST_MAIN(SmoothWheelTest)

@@ -8,6 +8,14 @@ wildos-ui (0.1.66) trixie; urgency=medium
     drags from where the gesture began, pulled the page back up as soon as
     the fingers moved. A glide is now dropped once the next gesture has
     begun.
+  * The glide after a touchpad flick and the eased mouse wheel now work in
+    Settings and in any window that is not maximised. They looked for the
+    list under the pointer through the topmost item there, and Settings'
+    navigation pane and a window's resize grips cover the whole window, so
+    no list was ever found. The wheel is now offered to the items under the
+    pointer in the order Qt Quick offers it, passing by those that do
+    nothing with it, and a glide goes to the list the fingers were dragging
+    rather than one that had already passed the movement on to the page.
 
  -- Wild OS Developers <dev@wildos.io>  Thu, 17 Dec 2026 19:35:46 +0000
 

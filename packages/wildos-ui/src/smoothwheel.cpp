@@ -96,33 +96,38 @@ bool takesWheel(QQuickItem *item, Qt::KeyboardModifiers modifiers)
     return false;
 }
 
-QQuickItem *deepestAt(QQuickItem *item, const QPointF &scenePos)
+// The items under the pointer in the order Qt Quick offers them the wheel:
+// topmost first, each item's children before the item itself. An item
+// drawn over a page that does nothing with the wheel (Settings'
+// navigation pane, a window's resize grips) is passed by, as Qt Quick
+// passes it by, rather than hiding the page under it.
+void wheelOrder(QQuickItem *item, const QPointF &scenePos, QList<QQuickItem *> *order)
 {
-    // Topmost first: the last child drawn at the highest z.
+    if (!item->isVisible() || !item->isEnabled()) {
+        return;
+    }
+    const bool inside = item->contains(item->mapFromScene(scenePos));
+    // Children can lie outside an item that does not clip.
+    if (item->clip() && !inside) {
+        return;
+    }
     auto children = item->childItems();
     std::stable_sort(children.begin(), children.end(), [](QQuickItem *a, QQuickItem *b) {
         return a->z() < b->z();
     });
     for (auto it = children.crbegin(); it != children.crend(); ++it) {
-        QQuickItem *child = *it;
-        if (!child->isVisible() || !child->isEnabled() || child->opacity() <= 0) {
-            continue;
-        }
-        const QPointF local = child->mapFromScene(scenePos);
-        if (child->clip() && !child->contains(local)) {
-            continue;
-        }
-        if (child->contains(local)) {
-            return deepestAt(child, scenePos);
-        }
-        // Children can lie outside an item that does not clip.
-        if (!child->clip()) {
-            if (QQuickItem *inside = deepestAt(child, scenePos); inside != child) {
-                return inside;
-            }
-        }
+        wheelOrder(*it, scenePos, order);
     }
-    return item;
+    if (inside) {
+        order->append(item);
+    }
+}
+
+QList<QQuickItem *> wheelOrder(QQuickWindow *window, const QPointF &scenePos)
+{
+    QList<QQuickItem *> order;
+    wheelOrder(window->contentItem(), scenePos, &order);
+    return order;
 }
 
 // The range contentY can take, false when there is nothing to scroll.
@@ -171,7 +176,7 @@ public:
         }
         const QPointF scenePos = wheel->position();
         const qreal step = -wheel->angleDelta().y() / 120.0 * QGuiApplication::styleHints()->wheelScrollLines() * pixelsPerLine;
-        for (QQuickItem *item = deepestAt(window->contentItem(), scenePos); item; item = item->parentItem()) {
+        for (QQuickItem *item : wheelOrder(window, scenePos)) {
             if (takesWheel(item, wheel->modifiers())) {
                 return false;
             }
@@ -271,16 +276,16 @@ private:
         case Qt::ScrollBegin:
             stopGlide();
             ++m_gesture;
-            m_samples.clear();
-            m_target = nullptr;
+            forget();
             break;
         case Qt::ScrollUpdate:
             if (wheel->modifiers() != Qt::NoModifier || wheel->pixelDelta().y() == 0) {
                 break;
             }
             stopGlide();
-            if (!m_target) {
-                m_target = touchpadTarget(window, wheel->position());
+            if (!m_located) {
+                m_located = true;
+                m_lists = touchpadLists(window, wheel->position());
             }
             m_samples.append({qint64(wheel->timestamp()), qreal(wheel->pixelDelta().y())});
             while (m_samples.size() > 64) {
@@ -289,9 +294,17 @@ private:
             break;
         case Qt::ScrollEnd: {
             const qreal speed = speedAt(m_samples, qint64(wheel->timestamp()));
-            QPointer<QQuickItem> target = m_target;
-            m_samples.clear();
-            m_target = nullptr;
+            // The list the fingers moved: the one Qt Quick is dragging, not
+            // a list under the pointer that was already at its end and
+            // passed the movement on to the page around it.
+            QPointer<QQuickItem> target;
+            for (const QPointer<QQuickItem> &list : std::as_const(m_lists)) {
+                if (list && list->property("draggingVertically").toBool()) {
+                    target = list;
+                    break;
+                }
+            }
+            forget();
             if (!target || std::abs(speed) < minimumSpeed) {
                 break;
             }
@@ -311,30 +324,36 @@ private:
         case Qt::ScrollMomentum:
             // The platform glides by itself (macOS).
             stopGlide();
-            m_samples.clear();
-            m_target = nullptr;
+            forget();
             break;
         case Qt::NoScrollPhase:
             break;
         }
     }
 
-    // The list a touchpad gesture moves: the innermost one under the
-    // pointer that scrolls up and down, unless something on the way takes
-    // the wheel itself.
-    static QQuickItem *touchpadTarget(QQuickWindow *window, const QPointF &scenePos)
+    void forget()
     {
-        for (QQuickItem *item = deepestAt(window->contentItem(), scenePos); item; item = item->parentItem()) {
+        m_samples.clear();
+        m_lists.clear();
+        m_located = false;
+    }
+
+    // The lists a touchpad gesture can move, innermost first, up to
+    // anything on the way that takes the wheel itself.
+    static QList<QPointer<QQuickItem>> touchpadLists(QQuickWindow *window, const QPointF &scenePos)
+    {
+        QList<QPointer<QQuickItem>> lists;
+        for (QQuickItem *item : wheelOrder(window, scenePos)) {
             if (takesWheel(item, Qt::NoModifier)) {
-                return nullptr;
+                break;
             }
             qreal top = 0;
             qreal bottom = 0;
             if (item->inherits("QQuickFlickable") && item->property("interactive").toBool() && verticalRange(item, &top, &bottom)) {
-                return item;
+                lists.append(item);
             }
         }
-        return nullptr;
+        return lists;
     }
 
     // Eases the list by step, adding to where a scroll still under way is
@@ -377,7 +396,8 @@ private:
     QHash<QObject *, QPointer<QPropertyAnimation>> m_animations;
     QHash<QObject *, qreal> m_targets;
     QPointer<QVariantAnimation> m_glide;
-    QPointer<QQuickItem> m_target;
+    QList<QPointer<QQuickItem>> m_lists;
+    bool m_located = false;
     // Counts touchpad gestures, so a glide due from one is dropped once
     // the next has begun.
     quint64 m_gesture = 0;
