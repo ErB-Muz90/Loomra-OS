@@ -59,6 +59,14 @@ public:
     bool remoteVisible() const;
     bool remoteMinimized() const { return m_showState == 0x02; }
 
+    // What the alpha byte of part of a window's picture says. Shaped: it
+    // has see-through parts as well as solid ones. Unsure: all solid, or
+    // all zero, which GDI leaves and a layered window has before its first
+    // picture. A layered window (`layered`) can be soft-edged with no fully
+    // solid pixel; anything else needs a solid one to be believed.
+    enum class Alpha { Shaped, Unsure };
+    static Alpha alphaIn(const uchar *data, int stride, const QRegion &area, bool layered);
+
     // A loading window (boards 9.11 to 9.13).
     void startLoading(const QString &title, const QIcon &icon, const QSize &size);
     void stopLoading();
@@ -184,7 +192,8 @@ private:
     bool m_popup = false;
     bool m_fullScreen = false;
     bool m_layered = false;
-    // A popup's own transparency, looked at once in its first picture.
+    // A popup's own transparency, looked at once in its first picture; a
+    // layered window's, looked at in each picture until it shows some.
     bool m_alpha = false;
     bool m_alphaChecked = false;
     QRect m_frame;

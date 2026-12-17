@@ -1,3 +1,12 @@
+wildos-rdp (0.1.40) trixie; urgency=medium
+
+  * A Windows app's splash screen shows with its see-through edges
+    see-through, instead of a black border round the picture. Layered
+    windows that are not popups (splash screens are) had their alpha
+    thrown away.
+
+ -- Wild OS Developers <dev@wildos.io>  Thu, 17 Dec 2026 08:37:36 +0000
+
 wildos-rdp (0.1.39) trixie; urgency=medium
 
   * A Windows app closed on Wild OS that Windows never closed comes back

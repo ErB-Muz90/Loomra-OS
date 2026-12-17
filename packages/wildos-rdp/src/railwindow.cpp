@@ -247,6 +247,29 @@ QSize RailWindow::logicalSize(const QSize &remote) const
     return QSize(std::max(1, int(std::lround(remote.width() / scale()))), std::max(1, int(std::lround(remote.height() / scale()))));
 }
 
+RailWindow::Alpha RailWindow::alphaIn(const uchar *data, int stride, const QRegion &area, bool layered)
+{
+    bool solid = false;
+    bool clear = false;
+    bool soft = false;
+    auto shaped = [&] { return layered ? (solid || soft) && (clear || soft) : solid && (clear || soft); };
+    for (const QRect &r : area) {
+        for (int y = r.top(); y <= r.bottom(); ++y) {
+            const auto *row = reinterpret_cast<const quint32 *>(data + qsizetype(y) * stride);
+            for (int x = r.left(); x <= r.right(); ++x) {
+                const quint32 a = row[x] >> 24;
+                solid |= a == 0xff;
+                clear |= a == 0;
+                soft |= a != 0 && a != 0xff;
+            }
+            if (shaped()) {
+                return Alpha::Shaped;
+            }
+        }
+    }
+    return Alpha::Unsure;
+}
+
 bool RailWindow::remoteVisible() const
 {
     return m_id != 0 && m_showState != stateHidden && m_frame.width() > 0 && m_frame.height() > 0;
@@ -464,10 +487,17 @@ void RailWindow::unadopt()
 
 void RailWindow::setRemoteState(quint32 id, quint32 style, quint32 exStyle, bool popup)
 {
+    if (id != m_id) {
+        m_alpha = false;
+        m_alphaChecked = false;
+    }
     m_id = id;
     m_style = style;
     m_exStyle = exStyle;
-    m_layered = (exStyle & WS_EX_LAYERED) && popup;
+    // Not only popups: an app's splash screen is a layered window of its
+    // own, drawn with soft shadows or round corners whose see-through
+    // pixels came out black when the alpha was thrown away.
+    m_layered = exStyle & WS_EX_LAYERED;
     // A see-through window Windows passes clicks through (an app's overlay,
     // a dimmed backdrop) does the same here. Taking the clicks, one that
     // covered the screen left nothing under it usable, Wild OS's own apps
@@ -915,6 +945,7 @@ void RailWindow::renderRemote()
     for (const QRect &r : m_damage) {
         logicalDamage += monitors::toLogical(r, drawn).intersected(QRect(QPoint(0, 0), logical));
     }
+    const QRegion damage = m_damage;
     m_damage = QRegion();
     if (logicalDamage.isEmpty()) {
         return;
@@ -922,7 +953,10 @@ void RailWindow::renderRemote()
     m_store->beginPaint(logicalDamage);
     auto *image = dynamic_cast<QImage *>(m_store->paintDevice());
     const bool exact = image && std::abs(dpr - drawn) < 0.01;
-    bool opaque = !m_layered && !m_alpha;
+    // A layered popup keeps its alpha as it always has; a layered app window
+    // only once its picture shows some, so one drawn by GDI with a fixed
+    // opacity never turns invisible.
+    bool opaque = !(m_layered && m_popup) && !m_alpha;
     auto copy = [&](const uchar *data, int stride, QSize size) {
         if (exact) {
             const QSize bounds = image->size().boundedTo(size);
@@ -952,25 +986,18 @@ void RailWindow::renderRemote()
         }
     };
     bool ok = false;
-    if (m_hasSurface && m_popup && !m_alphaChecked) {
+    if (m_hasSurface && (m_popup || m_layered) && !m_alphaChecked) {
         // A popup Windows draws with real transparency (rounded menus, key
         // tips) is drawn with it here; one drawn by GDI leaves the alpha
-        // byte empty everywhere and is opaque.
-        m_client->withSurface(m_surfaceId, [this](const uchar *data, int stride, QSize size) {
-            bool full = false;
-            bool partial = false;
-            for (int y = 0; y < size.height() && !(full && partial); ++y) {
-                const auto *row = reinterpret_cast<const quint32 *>(data + qsizetype(y) * stride);
-                for (int x = 0; x < size.width(); ++x) {
-                    const quint32 a = row[x] >> 24;
-                    full |= a == 0xff;
-                    partial |= a != 0xff;
-                }
-            }
-            m_alpha = full && partial;
-            m_alphaChecked = true;
+        // byte empty everywhere and is opaque. A layered window's first
+        // pictures can be empty while it fades in, so it is looked at again
+        // in what changes until its shape shows.
+        m_client->withSurface(m_surfaceId, [&](const uchar *data, int stride, QSize size) {
+            const QRegion area = damage.intersected(QRect(QPoint(0, 0), size));
+            m_alpha = alphaIn(data, stride, area, m_layered) == Alpha::Shaped;
+            m_alphaChecked = m_popup || m_alpha;
         });
-        opaque = !m_layered && !m_alpha;
+        opaque = !(m_layered && m_popup) && !m_alpha;
     }
     if (m_hasSurface) {
         ok = m_client->withSurface(m_surfaceId, [&](const uchar *data, int stride, QSize size) { copy(data, stride, size); });

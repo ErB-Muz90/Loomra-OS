@@ -315,6 +315,47 @@ private Q_SLOTS:
         QVERIFY(w->isVisible());
         QCOMPARE(results[0][1].toString(), QStringLiteral("visible"));
     }
+
+    void splashAlpha()
+    {
+        // A splash screen: a solid picture in the middle, a soft shadow
+        // fading out to nothing round it, as UpdateLayeredWindow draws it.
+        QImage splash(40, 20, QImage::Format_ARGB32_Premultiplied);
+        splash.fill(Qt::transparent);
+        for (int y = 0; y < 20; ++y) {
+            for (int x = 0; x < 40; ++x) {
+                const int edge = std::min({x, y, 39 - x, 19 - y});
+                const int a = edge >= 4 ? 0xff : edge * 0x30;
+                splash.setPixel(x, y, qRgba(0, 0, 0, a));
+            }
+        }
+        const auto alpha = [](const QImage &i, const QRegion &area, bool layered) {
+            return RailWindow::alphaIn(i.constBits(), int(i.bytesPerLine()), area, layered);
+        };
+        const QRegion all(splash.rect());
+        QCOMPARE(alpha(splash, all, true), RailWindow::Alpha::Shaped);
+        QCOMPARE(alpha(splash, all, false), RailWindow::Alpha::Shaped);
+        // Only its edge changed: still seen as shaped, from that alone.
+        QCOMPARE(alpha(splash, QRegion(0, 0, 40, 2), true), RailWindow::Alpha::Shaped);
+        // Halfway through fading in, nothing is fully solid yet.
+        QImage fading = splash.copy();
+        for (int y = 0; y < 20; ++y) {
+            for (int x = 0; x < 40; ++x) {
+                fading.setPixel(x, y, qRgba(0, 0, 0, qAlpha(splash.pixel(x, y)) / 2));
+            }
+        }
+        QCOMPARE(alpha(fading, all, true), RailWindow::Alpha::Shaped);
+        QCOMPARE(alpha(fading, all, false), RailWindow::Alpha::Unsure);
+        // Before its first picture, or drawn by GDI: never see-through.
+        QImage empty(40, 20, QImage::Format_ARGB32_Premultiplied);
+        empty.fill(Qt::transparent);
+        QCOMPARE(alpha(empty, all, true), RailWindow::Alpha::Unsure);
+        QImage solid(40, 20, QImage::Format_ARGB32_Premultiplied);
+        solid.fill(Qt::white);
+        QCOMPARE(alpha(solid, all, true), RailWindow::Alpha::Unsure);
+        // Its solid middle alone says nothing either.
+        QCOMPARE(alpha(splash, QRegion(10, 8, 20, 4), true), RailWindow::Alpha::Unsure);
+    }
 };
 
 QTEST_MAIN(RailTest)
