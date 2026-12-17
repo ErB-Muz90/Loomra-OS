@@ -297,6 +297,18 @@
             <source>Restart now</source>
             <translation>รีสตาร์ตเดี๋ยวนี้</translation>
         </message>
+        <message>
+            <source>Installed more than once</source>
+            <translation>ติดตั้งไว้มากกว่าหนึ่งครั้ง</translation>
+        </message>
+        <message>
+            <source>%1 is on this PC as both the Wild OS version and the Flathub version. Uninstall lets you pick which to remove.</source>
+            <translation>%1 อยู่ในพีซีนี้ทั้งเวอร์ชันของ Wild OS และเวอร์ชันจาก Flathub ถอนการติดตั้งให้คุณเลือกได้ว่าจะเอาอันไหนออก</translation>
+        </message>
+        <message>
+            <source>%1 is on this PC twice from Flathub, once for you and once for everyone. Uninstall lets you pick which to remove.</source>
+            <translation>%1 อยู่ในพีซีนี้สองชุดจาก Flathub ชุดหนึ่งสำหรับคุณ อีกชุดสำหรับทุกคน ถอนการติดตั้งให้คุณเลือกได้ว่าจะเอาอันไหนออก</translation>
+        </message>
     </context>
     <context>
         <name>BrowsePage</name>
@@ -414,6 +426,10 @@
         <message>
             <source>Yesterday</source>
             <translation>เมื่อวาน</translation>
+        </message>
+        <message>
+            <source>The Flathub version installed for everyone on this PC wasn't removed. Removing it needs the administrator password.</source>
+            <translation>ไม่ได้เอาเวอร์ชันจาก Flathub ที่ติดตั้งไว้สำหรับทุกคนในพีซีนี้ออก การเอาออกต้องใช้รหัสผ่านผู้ดูแลระบบ</translation>
         </message>
     </context>
     <context>
@@ -1327,6 +1343,26 @@ Keep everything you do.</source>
         <message>
             <source>Restart now</source>
             <translation>รีสตาร์ตเดี๋ยวนี้</translation>
+        </message>
+        <message>
+            <source>The Flathub version, installed for you</source>
+            <translation>เวอร์ชันจาก Flathub ที่ติดตั้งไว้สำหรับคุณ</translation>
+        </message>
+        <message>
+            <source>The Flathub version, installed for everyone on this PC</source>
+            <translation>เวอร์ชันจาก Flathub ที่ติดตั้งไว้สำหรับทุกคนในพีซีนี้</translation>
+        </message>
+        <message>
+            <source>The Wild OS version</source>
+            <translation>เวอร์ชันของ Wild OS</translation>
+        </message>
+        <message>
+            <source>%1 is installed more than once. Pick which to uninstall. Your files stay where they are.</source>
+            <translation>%1 ติดตั้งไว้มากกว่าหนึ่งครั้ง เลือกว่าจะถอนการติดตั้งอันไหน ไฟล์ของคุณยังอยู่ที่เดิม</translation>
+        </message>
+        <message>
+            <source>Wild OS will ask for the administrator password.</source>
+            <translation>Wild OS จะขอรหัสผ่านผู้ดูแลระบบ</translation>
         </message>
     </context>
     <context>

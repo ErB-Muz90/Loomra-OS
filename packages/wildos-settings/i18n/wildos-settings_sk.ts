@@ -2770,6 +2770,18 @@
             <source>Windows mode didn't answer. Restart the PC, then try again.</source>
             <translation>Režim Windows neodpovedal. Reštartujte počítač a skúste to znova.</translation>
         </message>
+        <message>
+            <source>The Wild OS version couldn't be removed.</source>
+            <translation>Verziu pre Wild OS sa nepodarilo odstrániť.</translation>
+        </message>
+        <message>
+            <source>The Flathub version installed for everyone couldn't be removed. Removing it needs the administrator password.</source>
+            <translation>Verziu z Flathubu nainštalovanú pre všetkých sa nepodarilo odstrániť. Na jej odstránenie treba heslo správcu.</translation>
+        </message>
+        <message>
+            <source>The Flathub version couldn't be removed.</source>
+            <translation>Verziu z Flathubu sa nepodarilo odstrániť.</translation>
+        </message>
     </context>
     <context>
         <name>ArrangePage</name>
@@ -9666,6 +9678,26 @@
         <message>
             <source>Keep it</source>
             <translation>Ponechať</translation>
+        </message>
+        <message>
+            <source>Installed more than once</source>
+            <translation>Nainštalované viackrát</translation>
+        </message>
+        <message>
+            <source>The Flathub version, installed for you</source>
+            <translation>Verzia z Flathubu, nainštalovaná pre vás</translation>
+        </message>
+        <message>
+            <source>The Flathub version, installed for everyone on this PC</source>
+            <translation>Verzia z Flathubu, nainštalovaná pre všetkých na tomto počítači</translation>
+        </message>
+        <message>
+            <source>The Wild OS version</source>
+            <translation>Verzia pre Wild OS</translation>
+        </message>
+        <message>
+            <source>%1 is installed more than once. Pick which to uninstall. Your own files are not touched.</source>
+            <translation>%1 je nainštalované viackrát. Vyberte, čo odinštalovať. Vašich súborov sa to nedotkne.</translation>
         </message>
     </context>
     <context>

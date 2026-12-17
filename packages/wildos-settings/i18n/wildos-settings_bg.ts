@@ -2768,6 +2768,18 @@
             <source>Windows mode didn't answer. Restart the PC, then try again.</source>
             <translation>Режим Windows не отговори. Рестартирайте компютъра и опитайте отново.</translation>
         </message>
+        <message>
+            <source>The Wild OS version couldn't be removed.</source>
+            <translation>Версията за Wild OS не можа да бъде премахната.</translation>
+        </message>
+        <message>
+            <source>The Flathub version installed for everyone couldn't be removed. Removing it needs the administrator password.</source>
+            <translation>Версията от Flathub, инсталирана за всички, не можа да бъде премахната. Премахването ѝ изисква паролата на администратора.</translation>
+        </message>
+        <message>
+            <source>The Flathub version couldn't be removed.</source>
+            <translation>Версията от Flathub не можа да бъде премахната.</translation>
+        </message>
     </context>
     <context>
         <name>ArrangePage</name>
@@ -9658,6 +9670,26 @@
         <message>
             <source>Keep it</source>
             <translation>Запазване</translation>
+        </message>
+        <message>
+            <source>Installed more than once</source>
+            <translation>Инсталирано повече от веднъж</translation>
+        </message>
+        <message>
+            <source>The Flathub version, installed for you</source>
+            <translation>Версията от Flathub, инсталирана за вас</translation>
+        </message>
+        <message>
+            <source>The Flathub version, installed for everyone on this PC</source>
+            <translation>Версията от Flathub, инсталирана за всички на този компютър</translation>
+        </message>
+        <message>
+            <source>The Wild OS version</source>
+            <translation>Версията за Wild OS</translation>
+        </message>
+        <message>
+            <source>%1 is installed more than once. Pick which to uninstall. Your own files are not touched.</source>
+            <translation>%1 е инсталирано повече от веднъж. Изберете какво да деинсталирате. Вашите файлове не се засягат.</translation>
         </message>
     </context>
     <context>

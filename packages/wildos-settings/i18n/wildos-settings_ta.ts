@@ -2768,6 +2768,18 @@
             <source>Windows mode didn't answer. Restart the PC, then try again.</source>
             <translation>Windows பயன்முறை பதிலளிக்கவில்லை. கணினியை மறுதொடக்கம் செய்து, மீண்டும் முயலவும்.</translation>
         </message>
+        <message>
+            <source>The Wild OS version couldn't be removed.</source>
+            <translation>Wild OS பதிப்பை அகற்ற முடியவில்லை.</translation>
+        </message>
+        <message>
+            <source>The Flathub version installed for everyone couldn't be removed. Removing it needs the administrator password.</source>
+            <translation>அனைவருக்கும் நிறுவப்பட்ட Flathub பதிப்பை அகற்ற முடியவில்லை. அதை அகற்ற நிர்வாகி கடவுச்சொல் தேவை.</translation>
+        </message>
+        <message>
+            <source>The Flathub version couldn't be removed.</source>
+            <translation>Flathub பதிப்பை அகற்ற முடியவில்லை.</translation>
+        </message>
     </context>
     <context>
         <name>ArrangePage</name>
@@ -9658,6 +9670,26 @@
         <message>
             <source>Keep it</source>
             <translation>வைத்திரு</translation>
+        </message>
+        <message>
+            <source>Installed more than once</source>
+            <translation>ஒன்றுக்கு மேற்பட்ட முறை நிறுவப்பட்டுள்ளது</translation>
+        </message>
+        <message>
+            <source>The Flathub version, installed for you</source>
+            <translation>Flathub பதிப்பு, உங்களுக்கு நிறுவப்பட்டது</translation>
+        </message>
+        <message>
+            <source>The Flathub version, installed for everyone on this PC</source>
+            <translation>Flathub பதிப்பு, இந்தக் கணினியில் அனைவருக்கும் நிறுவப்பட்டது</translation>
+        </message>
+        <message>
+            <source>The Wild OS version</source>
+            <translation>Wild OS பதிப்பு</translation>
+        </message>
+        <message>
+            <source>%1 is installed more than once. Pick which to uninstall. Your own files are not touched.</source>
+            <translation>%1 ஒன்றுக்கு மேற்பட்ட முறை நிறுவப்பட்டுள்ளது. எதை நிறுவல் நீக்குவது என்று தேர்வுசெய்யுங்கள். உங்கள் சொந்தக் கோப்புகள் தொடப்படாது.</translation>
         </message>
     </context>
     <context>

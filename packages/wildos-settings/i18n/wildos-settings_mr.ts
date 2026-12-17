@@ -2768,6 +2768,18 @@
             <source>Windows mode didn't answer. Restart the PC, then try again.</source>
             <translation>Windows मोडने प्रतिसाद दिला नाही. PC रीस्टार्ट करा, मग पुन्हा प्रयत्न करा.</translation>
         </message>
+        <message>
+            <source>The Wild OS version couldn't be removed.</source>
+            <translation>Wild OS आवृत्ती काढता आली नाही.</translation>
+        </message>
+        <message>
+            <source>The Flathub version installed for everyone couldn't be removed. Removing it needs the administrator password.</source>
+            <translation>सर्वांसाठी इंस्टॉल केलेली Flathub आवृत्ती काढता आली नाही. ती काढण्यासाठी प्रशासकाचा पासवर्ड लागतो.</translation>
+        </message>
+        <message>
+            <source>The Flathub version couldn't be removed.</source>
+            <translation>Flathub आवृत्ती काढता आली नाही.</translation>
+        </message>
     </context>
     <context>
         <name>ArrangePage</name>
@@ -9658,6 +9670,26 @@
         <message>
             <source>Keep it</source>
             <translation>ठेवा</translation>
+        </message>
+        <message>
+            <source>Installed more than once</source>
+            <translation>एकापेक्षा जास्त वेळा इंस्टॉल आहे</translation>
+        </message>
+        <message>
+            <source>The Flathub version, installed for you</source>
+            <translation>Flathub आवृत्ती, तुमच्यासाठी इंस्टॉल केलेली</translation>
+        </message>
+        <message>
+            <source>The Flathub version, installed for everyone on this PC</source>
+            <translation>Flathub आवृत्ती, या पीसीवर सर्वांसाठी इंस्टॉल केलेली</translation>
+        </message>
+        <message>
+            <source>The Wild OS version</source>
+            <translation>Wild OS आवृत्ती</translation>
+        </message>
+        <message>
+            <source>%1 is installed more than once. Pick which to uninstall. Your own files are not touched.</source>
+            <translation>%1 एकापेक्षा जास्त वेळा इंस्टॉल आहे. काय अनइंस्टॉल करायचे ते निवडा. तुमच्या स्वतःच्या फायलींना हात लावला जात नाही.</translation>
         </message>
     </context>
     <context>

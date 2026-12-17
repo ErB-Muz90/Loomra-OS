@@ -2768,6 +2768,18 @@
             <source>Windows mode didn't answer. Restart the PC, then try again.</source>
             <translation>Η λειτουργία Windows δεν ανταποκρίθηκε. Κάντε επανεκκίνηση του υπολογιστή και δοκιμάστε ξανά.</translation>
         </message>
+        <message>
+            <source>The Wild OS version couldn't be removed.</source>
+            <translation>Δεν ήταν δυνατή η αφαίρεση της έκδοσης Wild OS.</translation>
+        </message>
+        <message>
+            <source>The Flathub version installed for everyone couldn't be removed. Removing it needs the administrator password.</source>
+            <translation>Δεν ήταν δυνατή η αφαίρεση της έκδοσης Flathub που είναι εγκατεστημένη για όλους. Η αφαίρεσή της χρειάζεται τον κωδικό διαχειριστή.</translation>
+        </message>
+        <message>
+            <source>The Flathub version couldn't be removed.</source>
+            <translation>Δεν ήταν δυνατή η αφαίρεση της έκδοσης Flathub.</translation>
+        </message>
     </context>
     <context>
         <name>ArrangePage</name>
@@ -9658,6 +9670,26 @@
         <message>
             <source>Keep it</source>
             <translation>Διατήρηση</translation>
+        </message>
+        <message>
+            <source>Installed more than once</source>
+            <translation>Εγκατεστημένο περισσότερες από μία φορές</translation>
+        </message>
+        <message>
+            <source>The Flathub version, installed for you</source>
+            <translation>Η έκδοση Flathub, εγκατεστημένη για εσάς</translation>
+        </message>
+        <message>
+            <source>The Flathub version, installed for everyone on this PC</source>
+            <translation>Η έκδοση Flathub, εγκατεστημένη για όλους σε αυτόν τον υπολογιστή</translation>
+        </message>
+        <message>
+            <source>The Wild OS version</source>
+            <translation>Η έκδοση Wild OS</translation>
+        </message>
+        <message>
+            <source>%1 is installed more than once. Pick which to uninstall. Your own files are not touched.</source>
+            <translation>Το %1 είναι εγκατεστημένο περισσότερες από μία φορές. Διαλέξτε τι θα καταργηθεί. Τα δικά σας αρχεία δεν αγγίζονται.</translation>
         </message>
     </context>
     <context>

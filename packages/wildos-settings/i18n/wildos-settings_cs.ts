@@ -2770,6 +2770,18 @@
             <source>Windows mode didn't answer. Restart the PC, then try again.</source>
             <translation>Režim Windows neodpověděl. Restartujte počítač a zkuste to znovu.</translation>
         </message>
+        <message>
+            <source>The Wild OS version couldn't be removed.</source>
+            <translation>Verzi Wild OS se nepodařilo odebrat.</translation>
+        </message>
+        <message>
+            <source>The Flathub version installed for everyone couldn't be removed. Removing it needs the administrator password.</source>
+            <translation>Verzi z Flathubu nainstalovanou pro všechny se nepodařilo odebrat. K jejímu odebrání je potřeba heslo správce.</translation>
+        </message>
+        <message>
+            <source>The Flathub version couldn't be removed.</source>
+            <translation>Verzi z Flathubu se nepodařilo odebrat.</translation>
+        </message>
     </context>
     <context>
         <name>ArrangePage</name>
@@ -9666,6 +9678,26 @@
         <message>
             <source>Keep it</source>
             <translation>Ponechat</translation>
+        </message>
+        <message>
+            <source>Installed more than once</source>
+            <translation>Nainstalováno vícekrát</translation>
+        </message>
+        <message>
+            <source>The Flathub version, installed for you</source>
+            <translation>Verze z Flathubu, nainstalovaná pro vás</translation>
+        </message>
+        <message>
+            <source>The Flathub version, installed for everyone on this PC</source>
+            <translation>Verze z Flathubu, nainstalovaná pro všechny na tomto počítači</translation>
+        </message>
+        <message>
+            <source>The Wild OS version</source>
+            <translation>Verze Wild OS</translation>
+        </message>
+        <message>
+            <source>%1 is installed more than once. Pick which to uninstall. Your own files are not touched.</source>
+            <translation>%1 je nainstalováno vícekrát. Vyberte, co odinstalovat. Vašich souborů se to nedotkne.</translation>
         </message>
     </context>
     <context>

@@ -297,6 +297,18 @@
             <source>Restart now</source>
             <translation>এখনই রিস্টার্ট করুন</translation>
         </message>
+        <message>
+            <source>Installed more than once</source>
+            <translation>একাধিকবার ইনস্টল করা আছে</translation>
+        </message>
+        <message>
+            <source>%1 is on this PC as both the Wild OS version and the Flathub version. Uninstall lets you pick which to remove.</source>
+            <translation>%1 এই পিসিতে Wild OS সংস্করণ এবং Flathub সংস্করণ, দুইভাবেই আছে। আনইনস্টল করুন থেকে কোনটি সরাবেন বেছে নিতে পারবেন।</translation>
+        </message>
+        <message>
+            <source>%1 is on this PC twice from Flathub, once for you and once for everyone. Uninstall lets you pick which to remove.</source>
+            <translation>%1 এই পিসিতে Flathub থেকে দুবার আছে, একবার আপনার জন্য আর একবার সবার জন্য। আনইনস্টল করুন থেকে কোনটি সরাবেন বেছে নিতে পারবেন।</translation>
+        </message>
     </context>
     <context>
         <name>BrowsePage</name>
@@ -414,6 +426,10 @@
         <message>
             <source>Yesterday</source>
             <translation>গতকাল</translation>
+        </message>
+        <message>
+            <source>The Flathub version installed for everyone on this PC wasn't removed. Removing it needs the administrator password.</source>
+            <translation>এই পিসির সবার জন্য ইনস্টল করা Flathub সংস্করণটি সরানো হয়নি। এটি সরাতে প্রশাসকের পাসওয়ার্ড লাগে।</translation>
         </message>
     </context>
     <context>
@@ -1327,6 +1343,26 @@ Keep everything you do.</source>
         <message>
             <source>Restart now</source>
             <translation>এখনই রিস্টার্ট করুন</translation>
+        </message>
+        <message>
+            <source>The Flathub version, installed for you</source>
+            <translation>Flathub সংস্করণ, আপনার জন্য ইনস্টল করা</translation>
+        </message>
+        <message>
+            <source>The Flathub version, installed for everyone on this PC</source>
+            <translation>Flathub সংস্করণ, এই পিসির সবার জন্য ইনস্টল করা</translation>
+        </message>
+        <message>
+            <source>The Wild OS version</source>
+            <translation>Wild OS সংস্করণ</translation>
+        </message>
+        <message>
+            <source>%1 is installed more than once. Pick which to uninstall. Your files stay where they are.</source>
+            <translation>%1 একাধিকবার ইনস্টল করা আছে। কোনটি আনইনস্টল করবেন বেছে নিন। আপনার ফাইলগুলো যেখানে আছে সেখানেই থাকবে।</translation>
+        </message>
+        <message>
+            <source>Wild OS will ask for the administrator password.</source>
+            <translation>Wild OS প্রশাসকের পাসওয়ার্ড চাইবে।</translation>
         </message>
     </context>
     <context>

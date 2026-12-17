@@ -2768,6 +2768,18 @@
             <source>Windows mode didn't answer. Restart the PC, then try again.</source>
             <translation>Le mode Windows n'a pas répondu. Redémarrez le PC, puis réessayez.</translation>
         </message>
+        <message>
+            <source>The Wild OS version couldn't be removed.</source>
+            <translation>Impossible de retirer la version Wild OS.</translation>
+        </message>
+        <message>
+            <source>The Flathub version installed for everyone couldn't be removed. Removing it needs the administrator password.</source>
+            <translation>Impossible de retirer la version Flathub installée pour tout le monde. La retirer demande le mot de passe administrateur.</translation>
+        </message>
+        <message>
+            <source>The Flathub version couldn't be removed.</source>
+            <translation>Impossible de retirer la version Flathub.</translation>
+        </message>
     </context>
     <context>
         <name>ArrangePage</name>
@@ -9658,6 +9670,26 @@
         <message>
             <source>Sort by</source>
             <translation>Trier par</translation>
+        </message>
+        <message>
+            <source>Installed more than once</source>
+            <translation>Installée plusieurs fois</translation>
+        </message>
+        <message>
+            <source>The Flathub version, installed for you</source>
+            <translation>La version Flathub, installée pour vous</translation>
+        </message>
+        <message>
+            <source>The Flathub version, installed for everyone on this PC</source>
+            <translation>La version Flathub, installée pour tout le monde sur ce PC</translation>
+        </message>
+        <message>
+            <source>The Wild OS version</source>
+            <translation>La version Wild OS</translation>
+        </message>
+        <message>
+            <source>%1 is installed more than once. Pick which to uninstall. Your own files are not touched.</source>
+            <translation>%1 est installée plusieurs fois. Choisissez ce qu'il faut désinstaller. Vos propres fichiers ne sont pas touchés.</translation>
         </message>
     </context>
     <context>

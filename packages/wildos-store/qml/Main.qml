@@ -1,4 +1,5 @@
 import QtQuick
+import QtQuick.Layouts
 import QtQuick.Templates as T
 import QtQuick.Window
 import WildOS.Store
@@ -206,6 +207,7 @@ UI.AppWindow {
     property var removing: null
     function askRemove(app) {
         removing = app;
+        removeDialog.picked = app.installedCopies.slice();
         removeDialog.open();
     }
 
@@ -781,10 +783,50 @@ UI.AppWindow {
 
     UI.Dialog {
         id: removeDialog
+        // Which copies to remove, when the app is on this PC more than once
+        // (the Wild OS version and the Flathub one, say). All are ticked to
+        // begin with.
+        property var picked: []
+        readonly property var copies: root.removing ? root.removing.installedCopies : []
+
+        function copyLabel(copy) {
+            switch (copy) {
+            case "flatpak": return qsTr("The Flathub version, installed for you");
+            case "system": return qsTr("The Flathub version, installed for everyone on this PC");
+            default: return qsTr("The Wild OS version");
+            }
+        }
+
         title: root.removing ? qsTr("Uninstall %1?").arg(root.removing.name) : ""
-        text: root.removing && root.removing.source === "flatpak"
+        text: copies.length > 1
+            ? qsTr("%1 is installed more than once. Pick which to uninstall. Your files stay where they are.").arg(root.removing.name)
+            : copies.length === 1 && copies[0] === "flatpak"
             ? qsTr("Your files stay where they are. Its settings stay too, in case you install it again.")
             : qsTr("Your files stay where they are. Wild OS will ask for the administrator password.")
+
+        Repeater {
+            model: removeDialog.copies.length > 1 ? removeDialog.copies : []
+
+            UI.CheckBox {
+                required property string modelData
+                text: removeDialog.copyLabel(modelData)
+                checked: removeDialog.picked.indexOf(modelData) >= 0
+                onToggled: {
+                    const rest = removeDialog.picked.filter(c => c !== modelData);
+                    removeDialog.picked = checked ? rest.concat([modelData]) : rest;
+                }
+            }
+        }
+
+        UI.Label {
+            Layout.fillWidth: true
+            visible: removeDialog.copies.length > 1 && removeDialog.picked.some(c => c !== "flatpak")
+            text: qsTr("Wild OS will ask for the administrator password.")
+            size: 13
+            color: UI.Style.inkMuted
+            wrapMode: Text.Wrap
+        }
+
         buttons: [
             UI.Button {
                 text: qsTr("Cancel")
@@ -794,9 +836,14 @@ UI.AppWindow {
                 kind: "primary"
                 danger: true
                 text: qsTr("Uninstall")
+                enabled: removeDialog.copies.length <= 1 || removeDialog.picked.length > 0
                 onClicked: {
                     removeDialog.close();
-                    root.removing.remove();
+                    if (removeDialog.copies.length > 1) {
+                        root.removing.removeCopies(removeDialog.picked);
+                    } else {
+                        root.removing.remove();
+                    }
                 }
             }
         ]

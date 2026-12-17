@@ -297,6 +297,18 @@
             <source>Restart now</source>
             <translation>今すぐ再起動</translation>
         </message>
+        <message>
+            <source>Installed more than once</source>
+            <translation>複数インストールされています</translation>
+        </message>
+        <message>
+            <source>%1 is on this PC as both the Wild OS version and the Flathub version. Uninstall lets you pick which to remove.</source>
+            <translation>%1 はこの PC に Wild OS バージョンと Flathub バージョンの両方があります。アンインストールで削除するほうを選べます。</translation>
+        </message>
+        <message>
+            <source>%1 is on this PC twice from Flathub, once for you and once for everyone. Uninstall lets you pick which to remove.</source>
+            <translation>%1 はこの PC に Flathub から 2 つあります。あなた用と全員用です。アンインストールで削除するほうを選べます。</translation>
+        </message>
     </context>
     <context>
         <name>BrowsePage</name>
@@ -414,6 +426,10 @@
         <message>
             <source>Yesterday</source>
             <translation>昨日</translation>
+        </message>
+        <message>
+            <source>The Flathub version installed for everyone on this PC wasn't removed. Removing it needs the administrator password.</source>
+            <translation>この PC の全員用にインストールされた Flathub バージョンは削除されませんでした。削除するには管理者パスワードが必要です。</translation>
         </message>
     </context>
     <context>
@@ -1327,6 +1343,26 @@ Keep everything you do.</source>
         <message>
             <source>Restart now</source>
             <translation>今すぐ再起動</translation>
+        </message>
+        <message>
+            <source>The Flathub version, installed for you</source>
+            <translation>Flathub バージョン (あなた用にインストール)</translation>
+        </message>
+        <message>
+            <source>The Flathub version, installed for everyone on this PC</source>
+            <translation>Flathub バージョン (この PC の全員用にインストール)</translation>
+        </message>
+        <message>
+            <source>The Wild OS version</source>
+            <translation>Wild OS バージョン</translation>
+        </message>
+        <message>
+            <source>%1 is installed more than once. Pick which to uninstall. Your files stay where they are.</source>
+            <translation>%1 は複数インストールされています。アンインストールするものを選んでください。ファイルはそのまま残ります。</translation>
+        </message>
+        <message>
+            <source>Wild OS will ask for the administrator password.</source>
+            <translation>Wild OS が管理者パスワードを求めます。</translation>
         </message>
     </context>
     <context>

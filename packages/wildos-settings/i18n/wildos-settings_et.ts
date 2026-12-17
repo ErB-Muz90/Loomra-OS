@@ -2768,6 +2768,18 @@
             <source>Windows mode didn't answer. Restart the PC, then try again.</source>
             <translation>Windowsi režiim ei vastanud. Taaskäivita arvuti ja proovi uuesti.</translation>
         </message>
+        <message>
+            <source>The Wild OS version couldn't be removed.</source>
+            <translation>Wild OS-i versiooni ei õnnestunud eemaldada.</translation>
+        </message>
+        <message>
+            <source>The Flathub version installed for everyone couldn't be removed. Removing it needs the administrator password.</source>
+            <translation>Kõigile paigaldatud Flathubi versiooni ei õnnestunud eemaldada. Selle eemaldamiseks on vaja administraatori parooli.</translation>
+        </message>
+        <message>
+            <source>The Flathub version couldn't be removed.</source>
+            <translation>Flathubi versiooni ei õnnestunud eemaldada.</translation>
+        </message>
     </context>
     <context>
         <name>ArrangePage</name>
@@ -9658,6 +9670,26 @@
         <message>
             <source>Keep it</source>
             <translation>Säilita see</translation>
+        </message>
+        <message>
+            <source>Installed more than once</source>
+            <translation>Paigaldatud mitu korda</translation>
+        </message>
+        <message>
+            <source>The Flathub version, installed for you</source>
+            <translation>Flathubi versioon, paigaldatud sulle</translation>
+        </message>
+        <message>
+            <source>The Flathub version, installed for everyone on this PC</source>
+            <translation>Flathubi versioon, paigaldatud kõigile selles arvutis</translation>
+        </message>
+        <message>
+            <source>The Wild OS version</source>
+            <translation>Wild OS-i versioon</translation>
+        </message>
+        <message>
+            <source>%1 is installed more than once. Pick which to uninstall. Your own files are not touched.</source>
+            <translation>%1 on paigaldatud mitu korda. Vali, mida desinstallida. Sinu enda faile ei puudutata.</translation>
         </message>
     </context>
     <context>

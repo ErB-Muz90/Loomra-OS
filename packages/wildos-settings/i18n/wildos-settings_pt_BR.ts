@@ -2768,6 +2768,18 @@
             <source>Windows mode didn't answer. Restart the PC, then try again.</source>
             <translation>O Modo Windows não respondeu. Reinicie o PC e tente novamente.</translation>
         </message>
+        <message>
+            <source>The Wild OS version couldn't be removed.</source>
+            <translation>Não foi possível remover a versão do Wild OS.</translation>
+        </message>
+        <message>
+            <source>The Flathub version installed for everyone couldn't be removed. Removing it needs the administrator password.</source>
+            <translation>Não foi possível remover a versão do Flathub instalada para todos. Removê-la exige a senha de administrador.</translation>
+        </message>
+        <message>
+            <source>The Flathub version couldn't be removed.</source>
+            <translation>Não foi possível remover a versão do Flathub.</translation>
+        </message>
     </context>
     <context>
         <name>ArrangePage</name>
@@ -9658,6 +9670,26 @@
         <message>
             <source>Keep it</source>
             <translation>Manter</translation>
+        </message>
+        <message>
+            <source>Installed more than once</source>
+            <translation>Instalado mais de uma vez</translation>
+        </message>
+        <message>
+            <source>The Flathub version, installed for you</source>
+            <translation>A versão do Flathub, instalada para você</translation>
+        </message>
+        <message>
+            <source>The Flathub version, installed for everyone on this PC</source>
+            <translation>A versão do Flathub, instalada para todos neste PC</translation>
+        </message>
+        <message>
+            <source>The Wild OS version</source>
+            <translation>A versão do Wild OS</translation>
+        </message>
+        <message>
+            <source>%1 is installed more than once. Pick which to uninstall. Your own files are not touched.</source>
+            <translation>%1 está instalado mais de uma vez. Escolha o que desinstalar. Seus próprios arquivos não são mexidos.</translation>
         </message>
     </context>
     <context>

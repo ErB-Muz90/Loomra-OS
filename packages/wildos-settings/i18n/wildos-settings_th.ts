@@ -2766,6 +2766,18 @@
             <source>Windows mode didn't answer. Restart the PC, then try again.</source>
             <translation>โหมด Windows ไม่ตอบสนอง เริ่มพีซีใหม่ แล้วลองอีกครั้ง</translation>
         </message>
+        <message>
+            <source>The Wild OS version couldn't be removed.</source>
+            <translation>เอาเวอร์ชันของ Wild OS ออกไม่ได้</translation>
+        </message>
+        <message>
+            <source>The Flathub version installed for everyone couldn't be removed. Removing it needs the administrator password.</source>
+            <translation>เอาเวอร์ชันจาก Flathub ที่ติดตั้งไว้สำหรับทุกคนออกไม่ได้ การเอาออกต้องใช้รหัสผ่านผู้ดูแลระบบ</translation>
+        </message>
+        <message>
+            <source>The Flathub version couldn't be removed.</source>
+            <translation>เอาเวอร์ชันจาก Flathub ออกไม่ได้</translation>
+        </message>
     </context>
     <context>
         <name>ArrangePage</name>
@@ -9650,6 +9662,26 @@
         <message>
             <source>Keep it</source>
             <translation>เก็บไว้</translation>
+        </message>
+        <message>
+            <source>Installed more than once</source>
+            <translation>ติดตั้งไว้มากกว่าหนึ่งครั้ง</translation>
+        </message>
+        <message>
+            <source>The Flathub version, installed for you</source>
+            <translation>เวอร์ชันจาก Flathub ที่ติดตั้งไว้สำหรับคุณ</translation>
+        </message>
+        <message>
+            <source>The Flathub version, installed for everyone on this PC</source>
+            <translation>เวอร์ชันจาก Flathub ที่ติดตั้งไว้สำหรับทุกคนในพีซีนี้</translation>
+        </message>
+        <message>
+            <source>The Wild OS version</source>
+            <translation>เวอร์ชันของ Wild OS</translation>
+        </message>
+        <message>
+            <source>%1 is installed more than once. Pick which to uninstall. Your own files are not touched.</source>
+            <translation>%1 ติดตั้งไว้มากกว่าหนึ่งครั้ง เลือกว่าจะถอนการติดตั้งอันไหน ไฟล์ของคุณเองจะไม่ถูกแตะต้อง</translation>
         </message>
     </context>
     <context>

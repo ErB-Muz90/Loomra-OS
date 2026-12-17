@@ -2768,6 +2768,18 @@
             <source>Windows mode didn't answer. Restart the PC, then try again.</source>
             <translation>Windows-modus svarte ikke. Start PC-en på nytt, og prøv igjen.</translation>
         </message>
+        <message>
+            <source>The Wild OS version couldn't be removed.</source>
+            <translation>Wild OS-versjonen kunne ikke fjernes.</translation>
+        </message>
+        <message>
+            <source>The Flathub version installed for everyone couldn't be removed. Removing it needs the administrator password.</source>
+            <translation>Flathub-versjonen som er installert for alle, kunne ikke fjernes. Det trengs administratorpassordet for å fjerne den.</translation>
+        </message>
+        <message>
+            <source>The Flathub version couldn't be removed.</source>
+            <translation>Flathub-versjonen kunne ikke fjernes.</translation>
+        </message>
     </context>
     <context>
         <name>ArrangePage</name>
@@ -9658,6 +9670,26 @@
         <message>
             <source>Keep it</source>
             <translation>Behold den</translation>
+        </message>
+        <message>
+            <source>Installed more than once</source>
+            <translation>Installert mer enn én gang</translation>
+        </message>
+        <message>
+            <source>The Flathub version, installed for you</source>
+            <translation>Flathub-versjonen, installert for deg</translation>
+        </message>
+        <message>
+            <source>The Flathub version, installed for everyone on this PC</source>
+            <translation>Flathub-versjonen, installert for alle på denne PC-en</translation>
+        </message>
+        <message>
+            <source>The Wild OS version</source>
+            <translation>Wild OS-versjonen</translation>
+        </message>
+        <message>
+            <source>%1 is installed more than once. Pick which to uninstall. Your own files are not touched.</source>
+            <translation>%1 er installert mer enn én gang. Velg hva som skal avinstalleres. Dine egne filer blir ikke rørt.</translation>
         </message>
     </context>
     <context>

@@ -2772,6 +2772,18 @@
             <source>Windows mode didn't answer. Restart the PC, then try again.</source>
             <translation>Način Windows se ni odzval. Znova zaženite računalnik in poskusite znova.</translation>
         </message>
+        <message>
+            <source>The Wild OS version couldn't be removed.</source>
+            <translation>Različice za Wild OS ni bilo mogoče odstraniti.</translation>
+        </message>
+        <message>
+            <source>The Flathub version installed for everyone couldn't be removed. Removing it needs the administrator password.</source>
+            <translation>Različice s Flathuba, nameščene za vse, ni bilo mogoče odstraniti. Za odstranitev je potrebno skrbniško geslo.</translation>
+        </message>
+        <message>
+            <source>The Flathub version couldn't be removed.</source>
+            <translation>Različice s Flathuba ni bilo mogoče odstraniti.</translation>
+        </message>
     </context>
     <context>
         <name>ArrangePage</name>
@@ -9674,6 +9686,26 @@
         <message>
             <source>Keep it</source>
             <translation>Obdrži</translation>
+        </message>
+        <message>
+            <source>Installed more than once</source>
+            <translation>Nameščeno večkrat</translation>
+        </message>
+        <message>
+            <source>The Flathub version, installed for you</source>
+            <translation>Različica s Flathuba, nameščena za vas</translation>
+        </message>
+        <message>
+            <source>The Flathub version, installed for everyone on this PC</source>
+            <translation>Različica s Flathuba, nameščena za vse na tem računalniku</translation>
+        </message>
+        <message>
+            <source>The Wild OS version</source>
+            <translation>Različica za Wild OS</translation>
+        </message>
+        <message>
+            <source>%1 is installed more than once. Pick which to uninstall. Your own files are not touched.</source>
+            <translation>%1 je nameščeno večkrat. Izberite, kaj odstraniti. Vaših datotek se to ne dotakne.</translation>
         </message>
     </context>
     <context>

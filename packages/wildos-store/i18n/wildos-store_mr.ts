@@ -297,6 +297,18 @@
             <source>Restart now</source>
             <translation>आता रीस्टार्ट करा</translation>
         </message>
+        <message>
+            <source>Installed more than once</source>
+            <translation>एकापेक्षा जास्त वेळा इंस्टॉल आहे</translation>
+        </message>
+        <message>
+            <source>%1 is on this PC as both the Wild OS version and the Flathub version. Uninstall lets you pick which to remove.</source>
+            <translation>%1 या पीसीवर Wild OS आवृत्ती आणि Flathub आवृत्ती, दोन्ही रूपांत आहे. अनइंस्टॉल करा मधून कोणती काढायची ते निवडता येते.</translation>
+        </message>
+        <message>
+            <source>%1 is on this PC twice from Flathub, once for you and once for everyone. Uninstall lets you pick which to remove.</source>
+            <translation>%1 या पीसीवर Flathub वरून दोनदा आहे, एकदा तुमच्यासाठी आणि एकदा सर्वांसाठी. अनइंस्टॉल करा मधून कोणती काढायची ते निवडता येते.</translation>
+        </message>
     </context>
     <context>
         <name>BrowsePage</name>
@@ -414,6 +426,10 @@
         <message>
             <source>Yesterday</source>
             <translation>काल</translation>
+        </message>
+        <message>
+            <source>The Flathub version installed for everyone on this PC wasn't removed. Removing it needs the administrator password.</source>
+            <translation>या पीसीवर सर्वांसाठी इंस्टॉल केलेली Flathub आवृत्ती काढली गेली नाही. ती काढण्यासाठी प्रशासकाचा पासवर्ड लागतो.</translation>
         </message>
     </context>
     <context>
@@ -1327,6 +1343,26 @@ Keep everything you do.</source>
         <message>
             <source>Restart now</source>
             <translation>आता रीस्टार्ट करा</translation>
+        </message>
+        <message>
+            <source>The Flathub version, installed for you</source>
+            <translation>Flathub आवृत्ती, तुमच्यासाठी इंस्टॉल केलेली</translation>
+        </message>
+        <message>
+            <source>The Flathub version, installed for everyone on this PC</source>
+            <translation>Flathub आवृत्ती, या पीसीवर सर्वांसाठी इंस्टॉल केलेली</translation>
+        </message>
+        <message>
+            <source>The Wild OS version</source>
+            <translation>Wild OS आवृत्ती</translation>
+        </message>
+        <message>
+            <source>%1 is installed more than once. Pick which to uninstall. Your files stay where they are.</source>
+            <translation>%1 एकापेक्षा जास्त वेळा इंस्टॉल आहे. काय अनइंस्टॉल करायचे ते निवडा. तुमच्या फायली जिथे आहेत तिथेच राहतात.</translation>
+        </message>
+        <message>
+            <source>Wild OS will ask for the administrator password.</source>
+            <translation>Wild OS प्रशासकाचा पासवर्ड विचारेल.</translation>
         </message>
     </context>
     <context>

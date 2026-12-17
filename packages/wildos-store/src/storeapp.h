@@ -55,6 +55,11 @@ class StoreApp : public QObject
     Q_PROPERTY(QString remoteTitle READ remoteTitle NOTIFY stateChanged)
     Q_PROPERTY(bool otherSources READ otherSources NOTIFY stateChanged)
     Q_PROPERTY(bool installed READ isInstalled NOTIFY stateChanged)
+    // The copies on this PC when there is more than one way to have the
+    // app: "flatpak" (the person's own Flathub copy), "system" (a Flathub
+    // copy installed for everyone) and "apt" (the Wild OS version). They
+    // share one launcher, so Start shows only one of them.
+    Q_PROPERTY(QStringList installedCopies READ installedCopies NOTIFY stateChanged)
     Q_PROPERTY(bool updateAvailable READ updateAvailable NOTIFY stateChanged)
     Q_PROPERTY(bool busy READ isBusy NOTIFY stateChanged)
     Q_PROPERTY(bool queued READ isQueued NOTIFY stateChanged)
@@ -146,6 +151,7 @@ public:
     QString remoteTitle() const;
     bool otherSources() const;
     bool isInstalled() const;
+    QStringList installedCopies() const;
     bool updateAvailable() const;
     bool isBusy() const;
     bool isQueued() const;
@@ -193,6 +199,8 @@ public:
     // overrides, then installs. choices maps a consent token to on or off.
     Q_INVOKABLE void installWith(const QVariantMap &choices);
     Q_INVOKABLE void remove();
+    // Removes only the copies named, from installedCopies.
+    Q_INVOKABLE void removeCopies(const QStringList &copies);
     Q_INVOKABLE void update();
     Q_INVOKABLE bool open();
     Q_INVOKABLE void useSource(const QString &source);

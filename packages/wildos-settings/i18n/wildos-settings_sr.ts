@@ -2770,6 +2770,18 @@
             <source>Windows mode didn't answer. Restart the PC, then try again.</source>
             <translation>Windows режим није одговорио. Поново покрените рачунар и покушајте опет.</translation>
         </message>
+        <message>
+            <source>The Wild OS version couldn't be removed.</source>
+            <translation>Верзију за Wild OS није било могуће уклонити.</translation>
+        </message>
+        <message>
+            <source>The Flathub version installed for everyone couldn't be removed. Removing it needs the administrator password.</source>
+            <translation>Верзију са Flathub-а инсталирану за све није било могуће уклонити. За уклањање је потребна администраторска лозинка.</translation>
+        </message>
+        <message>
+            <source>The Flathub version couldn't be removed.</source>
+            <translation>Верзију са Flathub-а није било могуће уклонити.</translation>
+        </message>
     </context>
     <context>
         <name>ArrangePage</name>
@@ -9666,6 +9678,26 @@
         <message>
             <source>Keep it</source>
             <translation>Задржи га</translation>
+        </message>
+        <message>
+            <source>Installed more than once</source>
+            <translation>Инсталирано више пута</translation>
+        </message>
+        <message>
+            <source>The Flathub version, installed for you</source>
+            <translation>Верзија са Flathub-а, инсталирана за вас</translation>
+        </message>
+        <message>
+            <source>The Flathub version, installed for everyone on this PC</source>
+            <translation>Верзија са Flathub-а, инсталирана за све на овом рачунару</translation>
+        </message>
+        <message>
+            <source>The Wild OS version</source>
+            <translation>Верзија за Wild OS</translation>
+        </message>
+        <message>
+            <source>%1 is installed more than once. Pick which to uninstall. Your own files are not touched.</source>
+            <translation>%1 је инсталирано више пута. Изаберите шта да деинсталирате. Ваше датотеке се не дирају.</translation>
         </message>
     </context>
     <context>

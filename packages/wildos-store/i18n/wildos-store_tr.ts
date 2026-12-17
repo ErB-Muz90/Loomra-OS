@@ -297,6 +297,18 @@
             <source>Restart now</source>
             <translation>Şimdi yeniden başlat</translation>
         </message>
+        <message>
+            <source>Installed more than once</source>
+            <translation>Birden fazla kez yüklü</translation>
+        </message>
+        <message>
+            <source>%1 is on this PC as both the Wild OS version and the Flathub version. Uninstall lets you pick which to remove.</source>
+            <translation>%1 bu bilgisayarda hem Wild OS sürümü hem de Flathub sürümü olarak var. Kaldır ile hangisinin kaldırılacağını seçebilirsiniz.</translation>
+        </message>
+        <message>
+            <source>%1 is on this PC twice from Flathub, once for you and once for everyone. Uninstall lets you pick which to remove.</source>
+            <translation>%1 bu bilgisayarda Flathub'dan iki kez var, bir kez sizin için ve bir kez herkes için. Kaldır ile hangisinin kaldırılacağını seçebilirsiniz.</translation>
+        </message>
     </context>
     <context>
         <name>BrowsePage</name>
@@ -414,6 +426,10 @@
         <message>
             <source>Yesterday</source>
             <translation>Dün</translation>
+        </message>
+        <message>
+            <source>The Flathub version installed for everyone on this PC wasn't removed. Removing it needs the administrator password.</source>
+            <translation>Bu bilgisayarda herkes için yüklenen Flathub sürümü kaldırılmadı. Kaldırmak için yönetici parolası gerekir.</translation>
         </message>
     </context>
     <context>
@@ -1327,6 +1343,26 @@ Yaptığınız her şeyi koruyun.</translation>
         <message>
             <source>Restart now</source>
             <translation>Şimdi yeniden başlat</translation>
+        </message>
+        <message>
+            <source>The Flathub version, installed for you</source>
+            <translation>Flathub sürümü, sizin için yüklü</translation>
+        </message>
+        <message>
+            <source>The Flathub version, installed for everyone on this PC</source>
+            <translation>Flathub sürümü, bu bilgisayardaki herkes için yüklü</translation>
+        </message>
+        <message>
+            <source>The Wild OS version</source>
+            <translation>Wild OS sürümü</translation>
+        </message>
+        <message>
+            <source>%1 is installed more than once. Pick which to uninstall. Your files stay where they are.</source>
+            <translation>%1 birden fazla kez yüklü. Neyin kaldırılacağını seçin. Dosyalarınız olduğu yerde kalır.</translation>
+        </message>
+        <message>
+            <source>Wild OS will ask for the administrator password.</source>
+            <translation>Wild OS yönetici parolasını soracak.</translation>
         </message>
     </context>
     <context>

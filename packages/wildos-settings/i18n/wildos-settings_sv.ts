@@ -2768,6 +2768,18 @@
             <source>Windows mode didn't answer. Restart the PC, then try again.</source>
             <translation>Windows-läge svarade inte. Starta om datorn och försök igen.</translation>
         </message>
+        <message>
+            <source>The Wild OS version couldn't be removed.</source>
+            <translation>Wild OS-versionen kunde inte tas bort.</translation>
+        </message>
+        <message>
+            <source>The Flathub version installed for everyone couldn't be removed. Removing it needs the administrator password.</source>
+            <translation>Flathub-versionen som är installerad för alla kunde inte tas bort. Det krävs administratörslösenordet för att ta bort den.</translation>
+        </message>
+        <message>
+            <source>The Flathub version couldn't be removed.</source>
+            <translation>Flathub-versionen kunde inte tas bort.</translation>
+        </message>
     </context>
     <context>
         <name>ArrangePage</name>
@@ -9658,6 +9670,26 @@
         <message>
             <source>Keep it</source>
             <translation>Behåll den</translation>
+        </message>
+        <message>
+            <source>Installed more than once</source>
+            <translation>Installerad mer än en gång</translation>
+        </message>
+        <message>
+            <source>The Flathub version, installed for you</source>
+            <translation>Flathub-versionen, installerad för dig</translation>
+        </message>
+        <message>
+            <source>The Flathub version, installed for everyone on this PC</source>
+            <translation>Flathub-versionen, installerad för alla på den här datorn</translation>
+        </message>
+        <message>
+            <source>The Wild OS version</source>
+            <translation>Wild OS-versionen</translation>
+        </message>
+        <message>
+            <source>%1 is installed more than once. Pick which to uninstall. Your own files are not touched.</source>
+            <translation>%1 är installerad mer än en gång. Välj vad som ska avinstalleras. Dina egna filer rörs inte.</translation>
         </message>
     </context>
     <context>

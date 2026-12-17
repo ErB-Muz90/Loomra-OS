@@ -297,6 +297,18 @@
             <source>Restart now</source>
             <translation>Mulakan semula sekarang</translation>
         </message>
+        <message>
+            <source>Installed more than once</source>
+            <translation>Dipasang lebih daripada sekali</translation>
+        </message>
+        <message>
+            <source>%1 is on this PC as both the Wild OS version and the Flathub version. Uninstall lets you pick which to remove.</source>
+            <translation>%1 ada pada PC ini sebagai versi Wild OS dan juga versi Flathub. Nyahpasang membolehkan anda memilih yang mana untuk dibuang.</translation>
+        </message>
+        <message>
+            <source>%1 is on this PC twice from Flathub, once for you and once for everyone. Uninstall lets you pick which to remove.</source>
+            <translation>%1 ada pada PC ini dua kali daripada Flathub, sekali untuk anda dan sekali untuk semua orang. Nyahpasang membolehkan anda memilih yang mana untuk dibuang.</translation>
+        </message>
     </context>
     <context>
         <name>BrowsePage</name>
@@ -414,6 +426,10 @@
         <message>
             <source>Yesterday</source>
             <translation>Semalam</translation>
+        </message>
+        <message>
+            <source>The Flathub version installed for everyone on this PC wasn't removed. Removing it needs the administrator password.</source>
+            <translation>Versi Flathub yang dipasang untuk semua orang pada PC ini tidak dibuang. Membuangnya memerlukan kata laluan pentadbir.</translation>
         </message>
     </context>
     <context>
@@ -1327,6 +1343,26 @@ Kekalkan semua yang anda lakukan.</translation>
         <message>
             <source>Restart now</source>
             <translation>Mulakan semula sekarang</translation>
+        </message>
+        <message>
+            <source>The Flathub version, installed for you</source>
+            <translation>Versi Flathub, dipasang untuk anda</translation>
+        </message>
+        <message>
+            <source>The Flathub version, installed for everyone on this PC</source>
+            <translation>Versi Flathub, dipasang untuk semua orang pada PC ini</translation>
+        </message>
+        <message>
+            <source>The Wild OS version</source>
+            <translation>Versi Wild OS</translation>
+        </message>
+        <message>
+            <source>%1 is installed more than once. Pick which to uninstall. Your files stay where they are.</source>
+            <translation>%1 dipasang lebih daripada sekali. Pilih yang mana untuk dinyahpasang. Fail anda kekal di tempatnya.</translation>
+        </message>
+        <message>
+            <source>Wild OS will ask for the administrator password.</source>
+            <translation>Wild OS akan meminta kata laluan pentadbir.</translation>
         </message>
     </context>
     <context>

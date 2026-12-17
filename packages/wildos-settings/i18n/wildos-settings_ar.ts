@@ -2776,6 +2776,18 @@
             <source>Windows mode didn't answer. Restart the PC, then try again.</source>
             <translation>لم يستجب وضع Windows. أعد تشغيل الكمبيوتر ثم حاول مرة أخرى.</translation>
         </message>
+        <message>
+            <source>The Wild OS version couldn't be removed.</source>
+            <translation>تعذّرت إزالة إصدار Wild OS.</translation>
+        </message>
+        <message>
+            <source>The Flathub version installed for everyone couldn't be removed. Removing it needs the administrator password.</source>
+            <translation>تعذّرت إزالة إصدار Flathub المثبّت للجميع. إزالته تحتاج إلى كلمة مرور المسؤول.</translation>
+        </message>
+        <message>
+            <source>The Flathub version couldn't be removed.</source>
+            <translation>تعذّرت إزالة إصدار Flathub.</translation>
+        </message>
     </context>
     <context>
         <name>ArrangePage</name>
@@ -9690,6 +9702,26 @@
         <message>
             <source>Keep it</source>
             <translation>الاحتفاظ به</translation>
+        </message>
+        <message>
+            <source>Installed more than once</source>
+            <translation>مثبّت أكثر من مرة</translation>
+        </message>
+        <message>
+            <source>The Flathub version, installed for you</source>
+            <translation>إصدار Flathub، مثبّت لك</translation>
+        </message>
+        <message>
+            <source>The Flathub version, installed for everyone on this PC</source>
+            <translation>إصدار Flathub، مثبّت للجميع على هذا الكمبيوتر</translation>
+        </message>
+        <message>
+            <source>The Wild OS version</source>
+            <translation>إصدار Wild OS</translation>
+        </message>
+        <message>
+            <source>%1 is installed more than once. Pick which to uninstall. Your own files are not touched.</source>
+            <translation>%1 مثبّت أكثر من مرة. اختر ما تريد إلغاء تثبيته. لن تُمس ملفاتك.</translation>
         </message>
     </context>
     <context>

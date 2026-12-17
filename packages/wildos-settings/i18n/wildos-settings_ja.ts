@@ -2766,6 +2766,18 @@
             <source>Windows mode didn't answer. Restart the PC, then try again.</source>
             <translation>Windows モードが応答しませんでした。PC を再起動して、もう一度お試しください。</translation>
         </message>
+        <message>
+            <source>The Wild OS version couldn't be removed.</source>
+            <translation>Wild OS バージョンを削除できませんでした。</translation>
+        </message>
+        <message>
+            <source>The Flathub version installed for everyone couldn't be removed. Removing it needs the administrator password.</source>
+            <translation>全員用にインストールされた Flathub バージョンを削除できませんでした。削除するには管理者パスワードが必要です。</translation>
+        </message>
+        <message>
+            <source>The Flathub version couldn't be removed.</source>
+            <translation>Flathub バージョンを削除できませんでした。</translation>
+        </message>
     </context>
     <context>
         <name>ArrangePage</name>
@@ -9650,6 +9662,26 @@
         <message>
             <source>Keep it</source>
             <translation>保持する</translation>
+        </message>
+        <message>
+            <source>Installed more than once</source>
+            <translation>複数インストールされています</translation>
+        </message>
+        <message>
+            <source>The Flathub version, installed for you</source>
+            <translation>Flathub バージョン (あなた用にインストール)</translation>
+        </message>
+        <message>
+            <source>The Flathub version, installed for everyone on this PC</source>
+            <translation>Flathub バージョン (この PC の全員用にインストール)</translation>
+        </message>
+        <message>
+            <source>The Wild OS version</source>
+            <translation>Wild OS バージョン</translation>
+        </message>
+        <message>
+            <source>%1 is installed more than once. Pick which to uninstall. Your own files are not touched.</source>
+            <translation>%1 は複数インストールされています。アンインストールするものを選んでください。あなたのファイルには触れません。</translation>
         </message>
     </context>
     <context>

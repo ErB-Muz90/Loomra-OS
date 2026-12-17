@@ -2768,6 +2768,18 @@
             <source>Windows mode didn't answer. Restart the PC, then try again.</source>
             <translation>Windows మోడ్ స్పందించలేదు. PCని పునఃప్రారంభించి, మళ్లీ ప్రయత్నించండి.</translation>
         </message>
+        <message>
+            <source>The Wild OS version couldn't be removed.</source>
+            <translation>Wild OS వెర్షన్‌ను తీసివేయలేకపోయింది.</translation>
+        </message>
+        <message>
+            <source>The Flathub version installed for everyone couldn't be removed. Removing it needs the administrator password.</source>
+            <translation>అందరి కోసం ఇన్‌స్టాల్ చేసిన Flathub వెర్షన్‌ను తీసివేయలేకపోయింది. దాన్ని తీసివేయడానికి నిర్వాహకుడి పాస్‌వర్డ్ కావాలి.</translation>
+        </message>
+        <message>
+            <source>The Flathub version couldn't be removed.</source>
+            <translation>Flathub వెర్షన్‌ను తీసివేయలేకపోయింది.</translation>
+        </message>
     </context>
     <context>
         <name>ArrangePage</name>
@@ -9658,6 +9670,26 @@
         <message>
             <source>Keep it</source>
             <translation>ఉంచు</translation>
+        </message>
+        <message>
+            <source>Installed more than once</source>
+            <translation>ఒకటి కంటే ఎక్కువసార్లు ఇన్‌స్టాల్ అయింది</translation>
+        </message>
+        <message>
+            <source>The Flathub version, installed for you</source>
+            <translation>Flathub వెర్షన్, మీ కోసం ఇన్‌స్టాల్ చేసింది</translation>
+        </message>
+        <message>
+            <source>The Flathub version, installed for everyone on this PC</source>
+            <translation>Flathub వెర్షన్, ఈ PCలో అందరి కోసం ఇన్‌స్టాల్ చేసింది</translation>
+        </message>
+        <message>
+            <source>The Wild OS version</source>
+            <translation>Wild OS వెర్షన్</translation>
+        </message>
+        <message>
+            <source>%1 is installed more than once. Pick which to uninstall. Your own files are not touched.</source>
+            <translation>%1 ఒకటి కంటే ఎక్కువసార్లు ఇన్‌స్టాల్ అయింది. దేన్ని అన్‌ఇన్‌స్టాల్ చేయాలో ఎంచుకోండి. మీ సొంత ఫైల్‌లను తాకదు.</translation>
         </message>
     </context>
     <context>

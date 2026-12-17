@@ -2770,6 +2770,18 @@
             <source>Windows mode didn't answer. Restart the PC, then try again.</source>
             <translation>Режим Windows не відповів. Перезавантажте ПК і спробуйте ще раз.</translation>
         </message>
+        <message>
+            <source>The Wild OS version couldn't be removed.</source>
+            <translation>Не вдалося видалити версію Wild OS.</translation>
+        </message>
+        <message>
+            <source>The Flathub version installed for everyone couldn't be removed. Removing it needs the administrator password.</source>
+            <translation>Не вдалося видалити версію з Flathub, встановлену для всіх. Для її видалення потрібен пароль адміністратора.</translation>
+        </message>
+        <message>
+            <source>The Flathub version couldn't be removed.</source>
+            <translation>Не вдалося видалити версію з Flathub.</translation>
+        </message>
     </context>
     <context>
         <name>ArrangePage</name>
@@ -9666,6 +9678,26 @@
         <message>
             <source>Keep it</source>
             <translation>Залишити</translation>
+        </message>
+        <message>
+            <source>Installed more than once</source>
+            <translation>Встановлено кілька разів</translation>
+        </message>
+        <message>
+            <source>The Flathub version, installed for you</source>
+            <translation>Версія з Flathub, встановлена для вас</translation>
+        </message>
+        <message>
+            <source>The Flathub version, installed for everyone on this PC</source>
+            <translation>Версія з Flathub, встановлена для всіх на цьому комп'ютері</translation>
+        </message>
+        <message>
+            <source>The Wild OS version</source>
+            <translation>Версія Wild OS</translation>
+        </message>
+        <message>
+            <source>%1 is installed more than once. Pick which to uninstall. Your own files are not touched.</source>
+            <translation>%1 встановлено кілька разів. Виберіть, що видалити. Ваших власних файлів це не торкається.</translation>
         </message>
     </context>
     <context>

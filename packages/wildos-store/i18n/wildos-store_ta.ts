@@ -297,6 +297,18 @@
             <source>Restart now</source>
             <translation>இப்போது மறுதொடக்கம் செய்</translation>
         </message>
+        <message>
+            <source>Installed more than once</source>
+            <translation>ஒன்றுக்கு மேற்பட்ட முறை நிறுவப்பட்டுள்ளது</translation>
+        </message>
+        <message>
+            <source>%1 is on this PC as both the Wild OS version and the Flathub version. Uninstall lets you pick which to remove.</source>
+            <translation>%1 இந்தக் கணினியில் Wild OS பதிப்பாகவும் Flathub பதிப்பாகவும் உள்ளது. நிறுவல் நீக்கு மூலம் எதை அகற்றுவது என்று தேர்வுசெய்யலாம்.</translation>
+        </message>
+        <message>
+            <source>%1 is on this PC twice from Flathub, once for you and once for everyone. Uninstall lets you pick which to remove.</source>
+            <translation>%1 இந்தக் கணினியில் Flathub இலிருந்து இரண்டு முறை உள்ளது, ஒருமுறை உங்களுக்கு, ஒருமுறை அனைவருக்கும். நிறுவல் நீக்கு மூலம் எதை அகற்றுவது என்று தேர்வுசெய்யலாம்.</translation>
+        </message>
     </context>
     <context>
         <name>BrowsePage</name>
@@ -414,6 +426,10 @@
         <message>
             <source>Yesterday</source>
             <translation>நேற்று</translation>
+        </message>
+        <message>
+            <source>The Flathub version installed for everyone on this PC wasn't removed. Removing it needs the administrator password.</source>
+            <translation>இந்தக் கணினியில் அனைவருக்கும் நிறுவப்பட்ட Flathub பதிப்பு அகற்றப்படவில்லை. அதை அகற்ற நிர்வாகி கடவுச்சொல் தேவை.</translation>
         </message>
     </context>
     <context>
@@ -1327,6 +1343,26 @@ Keep everything you do.</source>
         <message>
             <source>Restart now</source>
             <translation>இப்போது மறுதொடக்கம் செய்</translation>
+        </message>
+        <message>
+            <source>The Flathub version, installed for you</source>
+            <translation>Flathub பதிப்பு, உங்களுக்கு நிறுவப்பட்டது</translation>
+        </message>
+        <message>
+            <source>The Flathub version, installed for everyone on this PC</source>
+            <translation>Flathub பதிப்பு, இந்தக் கணினியில் அனைவருக்கும் நிறுவப்பட்டது</translation>
+        </message>
+        <message>
+            <source>The Wild OS version</source>
+            <translation>Wild OS பதிப்பு</translation>
+        </message>
+        <message>
+            <source>%1 is installed more than once. Pick which to uninstall. Your files stay where they are.</source>
+            <translation>%1 ஒன்றுக்கு மேற்பட்ட முறை நிறுவப்பட்டுள்ளது. எதை நிறுவல் நீக்குவது என்று தேர்வுசெய்யுங்கள். உங்கள் கோப்புகள் இருக்கும் இடத்திலேயே இருக்கும்.</translation>
+        </message>
+        <message>
+            <source>Wild OS will ask for the administrator password.</source>
+            <translation>Wild OS நிர்வாகி கடவுச்சொல்லைக் கேட்கும்.</translation>
         </message>
     </context>
     <context>

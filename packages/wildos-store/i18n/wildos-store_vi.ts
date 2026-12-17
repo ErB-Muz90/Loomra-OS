@@ -297,6 +297,18 @@
             <source>Restart now</source>
             <translation>Khởi động lại ngay</translation>
         </message>
+        <message>
+            <source>Installed more than once</source>
+            <translation>Đã cài nhiều lần</translation>
+        </message>
+        <message>
+            <source>%1 is on this PC as both the Wild OS version and the Flathub version. Uninstall lets you pick which to remove.</source>
+            <translation>%1 có trên PC này ở cả phiên bản Wild OS lẫn phiên bản Flathub. Gỡ cài đặt cho bạn chọn gỡ bản nào.</translation>
+        </message>
+        <message>
+            <source>%1 is on this PC twice from Flathub, once for you and once for everyone. Uninstall lets you pick which to remove.</source>
+            <translation>%1 có trên PC này hai lần từ Flathub, một lần cho bạn và một lần cho mọi người. Gỡ cài đặt cho bạn chọn gỡ bản nào.</translation>
+        </message>
     </context>
     <context>
         <name>BrowsePage</name>
@@ -414,6 +426,10 @@
         <message>
             <source>Yesterday</source>
             <translation>Hôm qua</translation>
+        </message>
+        <message>
+            <source>The Flathub version installed for everyone on this PC wasn't removed. Removing it needs the administrator password.</source>
+            <translation>Chưa gỡ được phiên bản Flathub cài cho mọi người trên PC này. Gỡ bản này cần mật khẩu quản trị viên.</translation>
         </message>
     </context>
     <context>
@@ -1327,6 +1343,26 @@ Giữ nguyên mọi thứ bạn làm.</translation>
         <message>
             <source>Restart now</source>
             <translation>Khởi động lại ngay</translation>
+        </message>
+        <message>
+            <source>The Flathub version, installed for you</source>
+            <translation>Phiên bản Flathub, cài cho bạn</translation>
+        </message>
+        <message>
+            <source>The Flathub version, installed for everyone on this PC</source>
+            <translation>Phiên bản Flathub, cài cho mọi người trên PC này</translation>
+        </message>
+        <message>
+            <source>The Wild OS version</source>
+            <translation>Phiên bản Wild OS</translation>
+        </message>
+        <message>
+            <source>%1 is installed more than once. Pick which to uninstall. Your files stay where they are.</source>
+            <translation>%1 đã được cài nhiều lần. Chọn bản cần gỡ. Tệp của bạn vẫn ở nguyên chỗ cũ.</translation>
+        </message>
+        <message>
+            <source>Wild OS will ask for the administrator password.</source>
+            <translation>Wild OS sẽ hỏi mật khẩu quản trị viên.</translation>
         </message>
     </context>
     <context>

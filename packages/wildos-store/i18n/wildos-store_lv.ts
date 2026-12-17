@@ -297,6 +297,18 @@
             <source>Restart now</source>
             <translation>Restartēt tagad</translation>
         </message>
+        <message>
+            <source>Installed more than once</source>
+            <translation>Instalēta vairāk nekā vienu reizi</translation>
+        </message>
+        <message>
+            <source>%1 is on this PC as both the Wild OS version and the Flathub version. Uninstall lets you pick which to remove.</source>
+            <translation>%1 šajā datorā ir gan kā Wild OS versija, gan kā Flathub versija. Sadaļā Atinstalēt varat izvēlēties, kuru noņemt.</translation>
+        </message>
+        <message>
+            <source>%1 is on this PC twice from Flathub, once for you and once for everyone. Uninstall lets you pick which to remove.</source>
+            <translation>%1 šajā datorā ir divreiz no Flathub, vienreiz jums un vienreiz visiem. Sadaļā Atinstalēt varat izvēlēties, kuru noņemt.</translation>
+        </message>
     </context>
     <context>
         <name>BrowsePage</name>
@@ -414,6 +426,10 @@
         <message>
             <source>Yesterday</source>
             <translation>Vakar</translation>
+        </message>
+        <message>
+            <source>The Flathub version installed for everyone on this PC wasn't removed. Removing it needs the administrator password.</source>
+            <translation>Visiem šajā datorā instalētā Flathub versija netika noņemta. Lai to noņemtu, vajag administratora paroli.</translation>
         </message>
     </context>
     <context>
@@ -1327,6 +1343,26 @@ Paturiet visu, ko darāt.</translation>
         <message>
             <source>Restart now</source>
             <translation>Restartēt tagad</translation>
+        </message>
+        <message>
+            <source>The Flathub version, installed for you</source>
+            <translation>Flathub versija, instalēta jums</translation>
+        </message>
+        <message>
+            <source>The Flathub version, installed for everyone on this PC</source>
+            <translation>Flathub versija, instalēta visiem šajā datorā</translation>
+        </message>
+        <message>
+            <source>The Wild OS version</source>
+            <translation>Wild OS versija</translation>
+        </message>
+        <message>
+            <source>%1 is installed more than once. Pick which to uninstall. Your files stay where they are.</source>
+            <translation>%1 ir instalēta vairāk nekā vienu reizi. Izvēlieties, ko atinstalēt. Jūsu faili paliek savās vietās.</translation>
+        </message>
+        <message>
+            <source>Wild OS will ask for the administrator password.</source>
+            <translation>Wild OS prasīs administratora paroli.</translation>
         </message>
     </context>
     <context>

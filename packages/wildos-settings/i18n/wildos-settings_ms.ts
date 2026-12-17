@@ -2766,6 +2766,18 @@
             <source>Windows mode didn't answer. Restart the PC, then try again.</source>
             <translation>Mod Windows tidak menjawab. Mulakan semula PC, kemudian cuba lagi.</translation>
         </message>
+        <message>
+            <source>The Wild OS version couldn't be removed.</source>
+            <translation>Versi Wild OS tidak dapat dibuang.</translation>
+        </message>
+        <message>
+            <source>The Flathub version installed for everyone couldn't be removed. Removing it needs the administrator password.</source>
+            <translation>Versi Flathub yang dipasang untuk semua orang tidak dapat dibuang. Membuangnya memerlukan kata laluan pentadbir.</translation>
+        </message>
+        <message>
+            <source>The Flathub version couldn't be removed.</source>
+            <translation>Versi Flathub tidak dapat dibuang.</translation>
+        </message>
     </context>
     <context>
         <name>ArrangePage</name>
@@ -9650,6 +9662,26 @@
         <message>
             <source>Keep it</source>
             <translation>Kekalkan</translation>
+        </message>
+        <message>
+            <source>Installed more than once</source>
+            <translation>Dipasang lebih daripada sekali</translation>
+        </message>
+        <message>
+            <source>The Flathub version, installed for you</source>
+            <translation>Versi Flathub, dipasang untuk anda</translation>
+        </message>
+        <message>
+            <source>The Flathub version, installed for everyone on this PC</source>
+            <translation>Versi Flathub, dipasang untuk semua orang pada PC ini</translation>
+        </message>
+        <message>
+            <source>The Wild OS version</source>
+            <translation>Versi Wild OS</translation>
+        </message>
+        <message>
+            <source>%1 is installed more than once. Pick which to uninstall. Your own files are not touched.</source>
+            <translation>%1 dipasang lebih daripada sekali. Pilih yang mana untuk dinyahpasang. Fail anda sendiri tidak disentuh.</translation>
         </message>
     </context>
     <context>

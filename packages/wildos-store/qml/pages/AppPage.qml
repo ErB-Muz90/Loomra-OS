@@ -594,6 +594,34 @@ PageFlick {
         }
     }
 
+    // The Wild OS version and a Flathub one can both be on the PC (Discover
+    // or the flatpak command put the second there). When they share a
+    // launcher Start shows only one, so removing it seemed to do nothing.
+    Column {
+        Layout.fillWidth: true
+        visible: page.app !== null && page.app.installedCopies.length > 1 && !page.working
+        spacing: 4
+
+        UI.Label {
+            width: parent.width
+            text: qsTr("Installed more than once")
+            size: 13.5
+            font.weight: UI.Style.weightSemiBold
+        }
+
+        UI.Label {
+            width: parent.width
+            text: !page.app ? ""
+                : page.app.installedCopies.indexOf("apt") >= 0 ? qsTr("%1 is on this PC as both the Wild OS version and the Flathub version. Uninstall lets you pick which to remove.").arg(page.app.name)
+                : qsTr("%1 is on this PC twice from Flathub, once for you and once for everyone. Uninstall lets you pick which to remove.").arg(page.app.name)
+            size: 13
+            lineHeight: 1.45
+            color: Metrics.inkSecondary
+            wrapMode: Text.Wrap
+            elide: Text.ElideNone
+        }
+    }
+
     // Steam, which Get installs from Valve with the 32-bit apps it needs
     // (SteamInstaller), says so before Get and until the restart that lets
     // it open.

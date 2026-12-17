@@ -2768,6 +2768,18 @@
             <source>Windows mode didn't answer. Restart the PC, then try again.</source>
             <translation>El mode Windows no ha respost. Reinicia el PC i torna-ho a provar.</translation>
         </message>
+        <message>
+            <source>The Wild OS version couldn't be removed.</source>
+            <translation>No s'ha pogut treure la versió de Wild OS.</translation>
+        </message>
+        <message>
+            <source>The Flathub version installed for everyone couldn't be removed. Removing it needs the administrator password.</source>
+            <translation>No s'ha pogut treure la versió de Flathub instal·lada per a tothom. Per treure-la cal la contrasenya d'administrador.</translation>
+        </message>
+        <message>
+            <source>The Flathub version couldn't be removed.</source>
+            <translation>No s'ha pogut treure la versió de Flathub.</translation>
+        </message>
     </context>
     <context>
         <name>ArrangePage</name>
@@ -9658,6 +9670,26 @@
         <message>
             <source>Keep it</source>
             <translation>Conserva-la</translation>
+        </message>
+        <message>
+            <source>Installed more than once</source>
+            <translation>Instal·lada més d'una vegada</translation>
+        </message>
+        <message>
+            <source>The Flathub version, installed for you</source>
+            <translation>La versió de Flathub, instal·lada per a tu</translation>
+        </message>
+        <message>
+            <source>The Flathub version, installed for everyone on this PC</source>
+            <translation>La versió de Flathub, instal·lada per a tothom en aquest PC</translation>
+        </message>
+        <message>
+            <source>The Wild OS version</source>
+            <translation>La versió de Wild OS</translation>
+        </message>
+        <message>
+            <source>%1 is installed more than once. Pick which to uninstall. Your own files are not touched.</source>
+            <translation>%1 està instal·lada més d'una vegada. Tria quina vols desinstal·lar. Els teus fitxers no es toquen.</translation>
         </message>
     </context>
     <context>

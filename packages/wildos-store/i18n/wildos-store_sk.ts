@@ -297,6 +297,18 @@
             <source>Restart now</source>
             <translation>Reštartovať teraz</translation>
         </message>
+        <message>
+            <source>Installed more than once</source>
+            <translation>Nainštalované viackrát</translation>
+        </message>
+        <message>
+            <source>%1 is on this PC as both the Wild OS version and the Flathub version. Uninstall lets you pick which to remove.</source>
+            <translation>%1 je na tomto počítači ako verzia pre Wild OS aj ako verzia z Flathubu. V Odinštalovať si vyberiete, ktorú odstrániť.</translation>
+        </message>
+        <message>
+            <source>%1 is on this PC twice from Flathub, once for you and once for everyone. Uninstall lets you pick which to remove.</source>
+            <translation>%1 je na tomto počítači dvakrát z Flathubu, raz pre vás a raz pre všetkých. V Odinštalovať si vyberiete, ktorú odstrániť.</translation>
+        </message>
     </context>
     <context>
         <name>BrowsePage</name>
@@ -414,6 +426,10 @@
         <message>
             <source>Yesterday</source>
             <translation>Včera</translation>
+        </message>
+        <message>
+            <source>The Flathub version installed for everyone on this PC wasn't removed. Removing it needs the administrator password.</source>
+            <translation>Verzia z Flathubu nainštalovaná pre všetkých na tomto počítači nebola odstránená. Na jej odstránenie treba heslo správcu.</translation>
         </message>
     </context>
     <context>
@@ -1327,6 +1343,26 @@ Zachovajte všetko, čo robíte.</translation>
         <message>
             <source>Restart now</source>
             <translation>Reštartovať teraz</translation>
+        </message>
+        <message>
+            <source>The Flathub version, installed for you</source>
+            <translation>Verzia z Flathubu, nainštalovaná pre vás</translation>
+        </message>
+        <message>
+            <source>The Flathub version, installed for everyone on this PC</source>
+            <translation>Verzia z Flathubu, nainštalovaná pre všetkých na tomto počítači</translation>
+        </message>
+        <message>
+            <source>The Wild OS version</source>
+            <translation>Verzia pre Wild OS</translation>
+        </message>
+        <message>
+            <source>%1 is installed more than once. Pick which to uninstall. Your files stay where they are.</source>
+            <translation>%1 je nainštalované viackrát. Vyberte, čo odinštalovať. Vaše súbory zostanú, kde sú.</translation>
+        </message>
+        <message>
+            <source>Wild OS will ask for the administrator password.</source>
+            <translation>Wild OS si vypýta heslo správcu.</translation>
         </message>
     </context>
     <context>

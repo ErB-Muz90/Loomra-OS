@@ -310,7 +310,14 @@ public:
     bool needsRestart(const QString &key) const;
     Q_INVOKABLE bool restartPending() const;
     Q_INVOKABLE void restartComputer();
+    // Removes every copy of the app on this PC.
     void remove(const QString &key);
+    // Removes the copies named: "flatpak" (the person's own Flathub copy),
+    // "system" (a Flathub copy installed for everyone, by Discover or the
+    // flatpak command) and "apt" (the Wild OS version).
+    void remove(const QString &key, const QStringList &copies);
+    // Which of those copies are on this PC, in that order.
+    QStringList installedCopies(const QString &key) const;
     void update(const QString &key);
     void cancel(const QString &key);
     void pause(const QString &key);
@@ -374,6 +381,11 @@ private:
     QString aptPackage(const Record &r) const;
     Job *job(int id);
     QStringList wildosPackages() const;
+    // Flathub apps installed for everyone, by app ID. libflatpak here only
+    // looks at the person's own installation, so these are read from disk,
+    // at most every few seconds.
+    QSet<QString> systemFlatpaks() const;
+    void removeSystemFlatpak(int job, const QString &appId);
     void checkWaitingApps();
 
     static Catalog *s_instance;
@@ -410,6 +422,8 @@ private:
 
     QHash<QString, Record> m_records;
     QHash<QString, QString> m_aliases;
+    mutable QSet<QString> m_systemFlatpaks;
+    mutable qint64 m_systemFlatpaksRead = -1;
     QStringList m_sorted;
     QHash<QString, QStringList> m_categories;
     QHash<QString, int> m_remoteCounts;

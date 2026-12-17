@@ -2766,6 +2766,18 @@
             <source>Windows mode didn't answer. Restart the PC, then try again.</source>
             <translation>A Windows-mód nem válaszolt. Indítsa újra a számítógépet, majd próbálja meg újra.</translation>
         </message>
+        <message>
+            <source>The Wild OS version couldn't be removed.</source>
+            <translation>A Wild OS-verziót nem sikerült eltávolítani.</translation>
+        </message>
+        <message>
+            <source>The Flathub version installed for everyone couldn't be removed. Removing it needs the administrator password.</source>
+            <translation>A mindenkinek telepített Flathub-verziót nem sikerült eltávolítani. Az eltávolításához a rendszergazdai jelszó kell.</translation>
+        </message>
+        <message>
+            <source>The Flathub version couldn't be removed.</source>
+            <translation>A Flathub-verziót nem sikerült eltávolítani.</translation>
+        </message>
     </context>
     <context>
         <name>ArrangePage</name>
@@ -9650,6 +9662,26 @@
         <message>
             <source>Keep it</source>
             <translation>Megtartás</translation>
+        </message>
+        <message>
+            <source>Installed more than once</source>
+            <translation>Többször is telepítve</translation>
+        </message>
+        <message>
+            <source>The Flathub version, installed for you</source>
+            <translation>A Flathub-verzió, Önnek telepítve</translation>
+        </message>
+        <message>
+            <source>The Flathub version, installed for everyone on this PC</source>
+            <translation>A Flathub-verzió, mindenkinek telepítve ezen a gépen</translation>
+        </message>
+        <message>
+            <source>The Wild OS version</source>
+            <translation>A Wild OS-verzió</translation>
+        </message>
+        <message>
+            <source>%1 is installed more than once. Pick which to uninstall. Your own files are not touched.</source>
+            <translation>A(z) %1 többször is telepítve van. Válassza ki, mit távolít el. A saját fájljaihoz nem nyúl.</translation>
         </message>
     </context>
     <context>

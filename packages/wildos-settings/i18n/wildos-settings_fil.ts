@@ -2768,6 +2768,18 @@
             <source>Windows mode didn't answer. Restart the PC, then try again.</source>
             <translation>Hindi sumagot ang Windows mode. I-restart ang PC, pagkatapos ay subukan ulit.</translation>
         </message>
+        <message>
+            <source>The Wild OS version couldn't be removed.</source>
+            <translation>Hindi maalis ang bersyon ng Wild OS.</translation>
+        </message>
+        <message>
+            <source>The Flathub version installed for everyone couldn't be removed. Removing it needs the administrator password.</source>
+            <translation>Hindi maalis ang bersyon ng Flathub na naka-install para sa lahat. Kailangan ang password ng administrator para alisin ito.</translation>
+        </message>
+        <message>
+            <source>The Flathub version couldn't be removed.</source>
+            <translation>Hindi maalis ang bersyon ng Flathub.</translation>
+        </message>
     </context>
     <context>
         <name>ArrangePage</name>
@@ -9658,6 +9670,26 @@
         <message>
             <source>Keep it</source>
             <translation>Panatilihin ito</translation>
+        </message>
+        <message>
+            <source>Installed more than once</source>
+            <translation>Naka-install nang higit sa isang beses</translation>
+        </message>
+        <message>
+            <source>The Flathub version, installed for you</source>
+            <translation>Ang bersyon ng Flathub, naka-install para sa iyo</translation>
+        </message>
+        <message>
+            <source>The Flathub version, installed for everyone on this PC</source>
+            <translation>Ang bersyon ng Flathub, naka-install para sa lahat sa PC na ito</translation>
+        </message>
+        <message>
+            <source>The Wild OS version</source>
+            <translation>Ang bersyon ng Wild OS</translation>
+        </message>
+        <message>
+            <source>%1 is installed more than once. Pick which to uninstall. Your own files are not touched.</source>
+            <translation>Naka-install nang higit sa isang beses ang %1. Piliin kung alin ang i-uninstall. Hindi gagalawin ang sarili mong mga file.</translation>
         </message>
     </context>
     <context>

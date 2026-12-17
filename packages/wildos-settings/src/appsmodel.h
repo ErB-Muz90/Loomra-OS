@@ -7,6 +7,8 @@
 #include <QQmlEngine>
 #include <QSet>
 
+#include <functional>
+
 // The apps someone can see in Start, with where each came from and whether
 // removing it is safe. What the desktop depends on (Settings, the Store,
 // Files) is protected, the same way Windows does not offer to uninstall
@@ -49,7 +51,14 @@ public:
     Q_INVOKABLE void reload();
     // withData also takes the app's settings and data, for apps in the home
     // folder; packages and Store apps leave them anyway.
-    Q_INVOKABLE void uninstall(const QString &id, bool withData = false);
+    // copies picks which of an app's copies go, from copiesOf; empty
+    // takes them all.
+    Q_INVOKABLE void uninstall(const QString &id, bool withData = false, const QStringList &copies = {});
+    // The copies of an app on this PC: "flatpak" (a Flathub copy installed
+    // for this account), "system" (one installed for everyone) and "apt"
+    // (the Wild OS version). A Flathub app and its Wild OS package share a
+    // launcher, so the list shows one entry for both.
+    Q_INVOKABLE QStringList copiesOf(const QString &id) const;
     // What Uninstall would move to the Trash for an app in the home folder,
     // as ~/ paths, so the dialog can show it before anything goes.
     Q_INVOKABLE QStringList homeFiles(const QString &id) const;
@@ -78,6 +87,17 @@ private:
         QString flatpak;
         bool userFlatpak = false;
         QString package;
+        // The package can be removed (for a Flathub app whose launcher a
+        // Wild OS package also ships).
+        bool packageRemovable = false;
+        // The Flathub copies, for this account and for everyone, and their
+        // app ID. A Wild OS package's renamed launcher in
+        // /usr/share/wildos/applications comes first in the search path, so
+        // a Flathub copy with the same ID hides behind it: this is how the
+        // list still knows it is there.
+        QString flatpakId;
+        bool flatpakUser = false;
+        bool flatpakSystem = false;
         bool protectedApp = false;
         // Installed by its own script or as an AppImage into the home
         // folder, so it belongs to no package: its files are moved to the
@@ -95,6 +115,10 @@ private:
 
     void applyFilter();
     void finishUninstall(const App &app, bool ok, const QString &reason);
+    // Removes the copies left, one after another, then reports on all.
+    void uninstallCopies(const App &app, QStringList left, QStringList failures);
+    void uninstallFlatpak(const App &app, bool system, const std::function<void(bool, const QString &)> &done);
+    void uninstallPackage(const App &app, const std::function<void(bool, const QString &)> &done);
     void uninstallWindowsApp(const App &app);
     QHash<QString, QString> desktopOwners() const;
     QSet<QString> protectedPackages() const;

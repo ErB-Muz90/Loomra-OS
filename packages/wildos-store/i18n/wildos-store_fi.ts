@@ -297,6 +297,18 @@
             <source>Restart now</source>
             <translation>Käynnistä uudelleen nyt</translation>
         </message>
+        <message>
+            <source>Installed more than once</source>
+            <translation>Asennettu useammin kuin kerran</translation>
+        </message>
+        <message>
+            <source>%1 is on this PC as both the Wild OS version and the Flathub version. Uninstall lets you pick which to remove.</source>
+            <translation>%1 on tässä tietokoneessa sekä Wild OS -versiona että Flathub-versiona. Poista asennus -kohdassa voit valita, kumman poistat.</translation>
+        </message>
+        <message>
+            <source>%1 is on this PC twice from Flathub, once for you and once for everyone. Uninstall lets you pick which to remove.</source>
+            <translation>%1 on tässä tietokoneessa kahdesti Flathubista, kerran sinulle ja kerran kaikille. Poista asennus -kohdassa voit valita, kumman poistat.</translation>
+        </message>
     </context>
     <context>
         <name>BrowsePage</name>
@@ -414,6 +426,10 @@
         <message>
             <source>Yesterday</source>
             <translation>Eilen</translation>
+        </message>
+        <message>
+            <source>The Flathub version installed for everyone on this PC wasn't removed. Removing it needs the administrator password.</source>
+            <translation>Kaikille tähän tietokoneeseen asennettua Flathub-versiota ei poistettu. Sen poistaminen vaatii järjestelmänvalvojan salasanan.</translation>
         </message>
     </context>
     <context>
@@ -1327,6 +1343,26 @@ Säilytä kaikki, mitä teet.</translation>
         <message>
             <source>Restart now</source>
             <translation>Käynnistä uudelleen nyt</translation>
+        </message>
+        <message>
+            <source>The Flathub version, installed for you</source>
+            <translation>Flathub-versio, asennettu sinulle</translation>
+        </message>
+        <message>
+            <source>The Flathub version, installed for everyone on this PC</source>
+            <translation>Flathub-versio, asennettu kaikille tässä tietokoneessa</translation>
+        </message>
+        <message>
+            <source>The Wild OS version</source>
+            <translation>Wild OS -versio</translation>
+        </message>
+        <message>
+            <source>%1 is installed more than once. Pick which to uninstall. Your files stay where they are.</source>
+            <translation>%1 on asennettu useammin kuin kerran. Valitse, minkä asennuksen poistat. Tiedostosi pysyvät paikallaan.</translation>
+        </message>
+        <message>
+            <source>Wild OS will ask for the administrator password.</source>
+            <translation>Wild OS kysyy järjestelmänvalvojan salasanaa.</translation>
         </message>
     </context>
     <context>

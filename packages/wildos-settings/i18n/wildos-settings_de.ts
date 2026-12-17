@@ -2768,6 +2768,18 @@
             <source>Windows mode didn't answer. Restart the PC, then try again.</source>
             <translation>Der Windows-Modus hat nicht geantwortet. Starten Sie den PC neu und versuchen Sie es dann erneut.</translation>
         </message>
+        <message>
+            <source>The Wild OS version couldn't be removed.</source>
+            <translation>Die Wild OS-Version konnte nicht entfernt werden.</translation>
+        </message>
+        <message>
+            <source>The Flathub version installed for everyone couldn't be removed. Removing it needs the administrator password.</source>
+            <translation>Die für alle installierte Flathub-Version konnte nicht entfernt werden. Zum Entfernen ist das Administratorkennwort nötig.</translation>
+        </message>
+        <message>
+            <source>The Flathub version couldn't be removed.</source>
+            <translation>Die Flathub-Version konnte nicht entfernt werden.</translation>
+        </message>
     </context>
     <context>
         <name>ArrangePage</name>
@@ -9658,6 +9670,26 @@
         <message>
             <source>Keep it</source>
             <translation>Beibehalten</translation>
+        </message>
+        <message>
+            <source>Installed more than once</source>
+            <translation>Mehrfach installiert</translation>
+        </message>
+        <message>
+            <source>The Flathub version, installed for you</source>
+            <translation>Die Flathub-Version, für Sie installiert</translation>
+        </message>
+        <message>
+            <source>The Flathub version, installed for everyone on this PC</source>
+            <translation>Die Flathub-Version, für alle auf diesem PC installiert</translation>
+        </message>
+        <message>
+            <source>The Wild OS version</source>
+            <translation>Die Wild OS-Version</translation>
+        </message>
+        <message>
+            <source>%1 is installed more than once. Pick which to uninstall. Your own files are not touched.</source>
+            <translation>%1 ist mehrfach installiert. Wählen Sie, was deinstalliert wird. Ihre eigenen Dateien bleiben unberührt.</translation>
         </message>
     </context>
     <context>

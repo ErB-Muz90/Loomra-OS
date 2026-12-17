@@ -297,6 +297,18 @@
             <source>Restart now</source>
             <translation>지금 다시 시작</translation>
         </message>
+        <message>
+            <source>Installed more than once</source>
+            <translation>두 번 이상 설치됨</translation>
+        </message>
+        <message>
+            <source>%1 is on this PC as both the Wild OS version and the Flathub version. Uninstall lets you pick which to remove.</source>
+            <translation>%1이(가) 이 PC에 Wild OS 버전과 Flathub 버전으로 모두 있습니다. 제거에서 어느 쪽을 지울지 고를 수 있습니다.</translation>
+        </message>
+        <message>
+            <source>%1 is on this PC twice from Flathub, once for you and once for everyone. Uninstall lets you pick which to remove.</source>
+            <translation>%1이(가) 이 PC에 Flathub에서 두 번 있습니다. 한 번은 나만, 한 번은 모든 사용자용입니다. 제거에서 어느 쪽을 지울지 고를 수 있습니다.</translation>
+        </message>
     </context>
     <context>
         <name>BrowsePage</name>
@@ -414,6 +426,10 @@
         <message>
             <source>Yesterday</source>
             <translation>어제</translation>
+        </message>
+        <message>
+            <source>The Flathub version installed for everyone on this PC wasn't removed. Removing it needs the administrator password.</source>
+            <translation>이 PC의 모든 사용자용으로 설치된 Flathub 버전은 제거되지 않았습니다. 제거하려면 관리자 암호가 필요합니다.</translation>
         </message>
     </context>
     <context>
@@ -1327,6 +1343,26 @@ Keep everything you do.</source>
         <message>
             <source>Restart now</source>
             <translation>지금 다시 시작</translation>
+        </message>
+        <message>
+            <source>The Flathub version, installed for you</source>
+            <translation>Flathub 버전, 나만 사용하도록 설치됨</translation>
+        </message>
+        <message>
+            <source>The Flathub version, installed for everyone on this PC</source>
+            <translation>Flathub 버전, 이 PC의 모든 사용자용으로 설치됨</translation>
+        </message>
+        <message>
+            <source>The Wild OS version</source>
+            <translation>Wild OS 버전</translation>
+        </message>
+        <message>
+            <source>%1 is installed more than once. Pick which to uninstall. Your files stay where they are.</source>
+            <translation>%1이(가) 두 번 이상 설치되어 있습니다. 제거할 항목을 고르세요. 파일은 그대로 남습니다.</translation>
+        </message>
+        <message>
+            <source>Wild OS will ask for the administrator password.</source>
+            <translation>Wild OS에서 관리자 암호를 묻습니다.</translation>
         </message>
     </context>
     <context>

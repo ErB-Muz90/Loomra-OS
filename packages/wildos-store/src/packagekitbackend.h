@@ -45,6 +45,12 @@ public:
     static QString errorText(PackageKit::Transaction::Error error, bool removing);
     // The packages new to the system in apt-get -s output, skip left out.
     static QStringList newPackageIds(const QByteArray &simulation, const QStringList &skip);
+    // The packages to remove for an app: its own, and any installed
+    // transitional package that only pulls them in. Debian's keepassxc is
+    // one, needing keepassxc-full or keepassxc-minimal; removing
+    // keepassxc-full alone makes apt install keepassxc-minimal to keep it
+    // happy, and the app stays.
+    static QStringList withTransitional(const QStringList &packages, const QString &statusFile = QStringLiteral("/var/lib/dpkg/status"));
 
 Q_SIGNALS:
     void installedChanged();

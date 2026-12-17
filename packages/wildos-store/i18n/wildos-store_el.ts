@@ -297,6 +297,18 @@
             <source>Restart now</source>
             <translation>Επανεκκίνηση τώρα</translation>
         </message>
+        <message>
+            <source>Installed more than once</source>
+            <translation>Εγκατεστημένο περισσότερες από μία φορές</translation>
+        </message>
+        <message>
+            <source>%1 is on this PC as both the Wild OS version and the Flathub version. Uninstall lets you pick which to remove.</source>
+            <translation>Το %1 υπάρχει σε αυτόν τον υπολογιστή και ως έκδοση Wild OS και ως έκδοση Flathub. Από την Κατάργηση εγκατάστασης διαλέγετε ποια θα αφαιρεθεί.</translation>
+        </message>
+        <message>
+            <source>%1 is on this PC twice from Flathub, once for you and once for everyone. Uninstall lets you pick which to remove.</source>
+            <translation>Το %1 υπάρχει σε αυτόν τον υπολογιστή δύο φορές από το Flathub, μία για εσάς και μία για όλους. Από την Κατάργηση εγκατάστασης διαλέγετε ποια θα αφαιρεθεί.</translation>
+        </message>
     </context>
     <context>
         <name>BrowsePage</name>
@@ -414,6 +426,10 @@
         <message>
             <source>Yesterday</source>
             <translation>Χθες</translation>
+        </message>
+        <message>
+            <source>The Flathub version installed for everyone on this PC wasn't removed. Removing it needs the administrator password.</source>
+            <translation>Η έκδοση Flathub που είναι εγκατεστημένη για όλους σε αυτόν τον υπολογιστή δεν αφαιρέθηκε. Η αφαίρεσή της χρειάζεται τον κωδικό διαχειριστή.</translation>
         </message>
     </context>
     <context>
@@ -1327,6 +1343,26 @@ Keep everything you do.</source>
         <message>
             <source>Restart now</source>
             <translation>Επανεκκίνηση τώρα</translation>
+        </message>
+        <message>
+            <source>The Flathub version, installed for you</source>
+            <translation>Η έκδοση Flathub, εγκατεστημένη για εσάς</translation>
+        </message>
+        <message>
+            <source>The Flathub version, installed for everyone on this PC</source>
+            <translation>Η έκδοση Flathub, εγκατεστημένη για όλους σε αυτόν τον υπολογιστή</translation>
+        </message>
+        <message>
+            <source>The Wild OS version</source>
+            <translation>Η έκδοση Wild OS</translation>
+        </message>
+        <message>
+            <source>%1 is installed more than once. Pick which to uninstall. Your files stay where they are.</source>
+            <translation>Το %1 είναι εγκατεστημένο περισσότερες από μία φορές. Διαλέξτε τι θα καταργηθεί. Τα αρχεία σας μένουν εκεί που είναι.</translation>
+        </message>
+        <message>
+            <source>Wild OS will ask for the administrator password.</source>
+            <translation>Το Wild OS θα ζητήσει τον κωδικό διαχειριστή.</translation>
         </message>
     </context>
     <context>

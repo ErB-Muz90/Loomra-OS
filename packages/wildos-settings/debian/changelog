@@ -1,3 +1,15 @@
+wildos-settings (0.1.236) trixie; urgency=medium
+
+  * Installed apps: an app there both as the Wild OS version and from
+    Flathub, which share one launcher, is marked as installed more than
+    once, and Uninstall asks which copy to remove. A Flathub copy hidden
+    behind a Wild OS launcher of the same name is found and removed too,
+    and each failure says which copy it was.
+  * Removing a Wild OS app also removes the transitional package that pulls
+    it in, so KeePassXC no longer comes back as keepassxc-minimal.
+
+ -- Wild OS Developers <dev@wildos.io>  Thu, 17 Dec 2026 15:45:00 +0000
+
 wildos-settings (0.1.235) trixie; urgency=medium
 
   * The card at the top of Updates and other pages puts its buttons under

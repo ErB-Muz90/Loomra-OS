@@ -2768,6 +2768,18 @@
             <source>Windows mode didn't answer. Restart the PC, then try again.</source>
             <translation>Windows मोड ने उत्तर नहीं दिया। PC को पुनः आरंभ करें, फिर दोबारा कोशिश करें।</translation>
         </message>
+        <message>
+            <source>The Wild OS version couldn't be removed.</source>
+            <translation>Wild OS वाला संस्करण नहीं हटाया जा सका।</translation>
+        </message>
+        <message>
+            <source>The Flathub version installed for everyone couldn't be removed. Removing it needs the administrator password.</source>
+            <translation>सबके लिए इंस्टॉल किया गया Flathub संस्करण नहीं हटाया जा सका। इसे हटाने के लिए व्यवस्थापक पासवर्ड चाहिए।</translation>
+        </message>
+        <message>
+            <source>The Flathub version couldn't be removed.</source>
+            <translation>Flathub संस्करण नहीं हटाया जा सका।</translation>
+        </message>
     </context>
     <context>
         <name>ArrangePage</name>
@@ -9658,6 +9670,26 @@
         <message>
             <source>Keep it</source>
             <translation>इसे रखें</translation>
+        </message>
+        <message>
+            <source>Installed more than once</source>
+            <translation>एक से ज़्यादा बार इंस्टॉल है</translation>
+        </message>
+        <message>
+            <source>The Flathub version, installed for you</source>
+            <translation>Flathub संस्करण, आपके लिए इंस्टॉल किया गया</translation>
+        </message>
+        <message>
+            <source>The Flathub version, installed for everyone on this PC</source>
+            <translation>Flathub संस्करण, इस पीसी पर सबके लिए इंस्टॉल किया गया</translation>
+        </message>
+        <message>
+            <source>The Wild OS version</source>
+            <translation>Wild OS वाला संस्करण</translation>
+        </message>
+        <message>
+            <source>%1 is installed more than once. Pick which to uninstall. Your own files are not touched.</source>
+            <translation>%1 एक से ज़्यादा बार इंस्टॉल है। चुनें कि क्या अनइंस्टॉल करना है। आपकी अपनी फ़ाइलों को छुआ नहीं जाता।</translation>
         </message>
     </context>
     <context>

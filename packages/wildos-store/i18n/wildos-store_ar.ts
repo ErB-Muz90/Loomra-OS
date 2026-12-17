@@ -297,6 +297,18 @@
             <source>Restart now</source>
             <translation>إعادة التشغيل الآن</translation>
         </message>
+        <message>
+            <source>Installed more than once</source>
+            <translation>مثبّت أكثر من مرة</translation>
+        </message>
+        <message>
+            <source>%1 is on this PC as both the Wild OS version and the Flathub version. Uninstall lets you pick which to remove.</source>
+            <translation>%1 موجود على هذا الكمبيوتر بإصدار Wild OS وإصدار Flathub معًا. يتيح لك إلغاء التثبيت اختيار ما تزيله.</translation>
+        </message>
+        <message>
+            <source>%1 is on this PC twice from Flathub, once for you and once for everyone. Uninstall lets you pick which to remove.</source>
+            <translation>%1 موجود على هذا الكمبيوتر مرتين من Flathub، مرة لك ومرة للجميع. يتيح لك إلغاء التثبيت اختيار ما تزيله.</translation>
+        </message>
     </context>
     <context>
         <name>BrowsePage</name>
@@ -414,6 +426,10 @@
         <message>
             <source>Yesterday</source>
             <translation>أمس</translation>
+        </message>
+        <message>
+            <source>The Flathub version installed for everyone on this PC wasn't removed. Removing it needs the administrator password.</source>
+            <translation>لم تتم إزالة إصدار Flathub المثبّت للجميع على هذا الكمبيوتر. إزالته تحتاج إلى كلمة مرور المسؤول.</translation>
         </message>
     </context>
     <context>
@@ -1327,6 +1343,26 @@ Keep everything you do.</source>
         <message>
             <source>Restart now</source>
             <translation>إعادة التشغيل الآن</translation>
+        </message>
+        <message>
+            <source>The Flathub version, installed for you</source>
+            <translation>إصدار Flathub، مثبّت لك</translation>
+        </message>
+        <message>
+            <source>The Flathub version, installed for everyone on this PC</source>
+            <translation>إصدار Flathub، مثبّت للجميع على هذا الكمبيوتر</translation>
+        </message>
+        <message>
+            <source>The Wild OS version</source>
+            <translation>إصدار Wild OS</translation>
+        </message>
+        <message>
+            <source>%1 is installed more than once. Pick which to uninstall. Your files stay where they are.</source>
+            <translation>%1 مثبّت أكثر من مرة. اختر ما تريد إلغاء تثبيته. تبقى ملفاتك في مكانها.</translation>
+        </message>
+        <message>
+            <source>Wild OS will ask for the administrator password.</source>
+            <translation>سيطلب Wild OS كلمة مرور المسؤول.</translation>
         </message>
     </context>
     <context>

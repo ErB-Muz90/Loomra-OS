@@ -297,6 +297,18 @@
             <source>Restart now</source>
             <translation>Перезавантажити зараз</translation>
         </message>
+        <message>
+            <source>Installed more than once</source>
+            <translation>Встановлено кілька разів</translation>
+        </message>
+        <message>
+            <source>%1 is on this PC as both the Wild OS version and the Flathub version. Uninstall lets you pick which to remove.</source>
+            <translation>%1 є на цьому комп'ютері і у версії Wild OS, і у версії з Flathub. У розділі «Видалити» можна вибрати, яку прибрати.</translation>
+        </message>
+        <message>
+            <source>%1 is on this PC twice from Flathub, once for you and once for everyone. Uninstall lets you pick which to remove.</source>
+            <translation>%1 є на цьому комп'ютері двічі з Flathub: для вас і для всіх. У розділі «Видалити» можна вибрати, яку прибрати.</translation>
+        </message>
     </context>
     <context>
         <name>BrowsePage</name>
@@ -414,6 +426,10 @@
         <message>
             <source>Yesterday</source>
             <translation>Учора</translation>
+        </message>
+        <message>
+            <source>The Flathub version installed for everyone on this PC wasn't removed. Removing it needs the administrator password.</source>
+            <translation>Версію з Flathub, встановлену для всіх на цьому комп'ютері, не видалено. Для її видалення потрібен пароль адміністратора.</translation>
         </message>
     </context>
     <context>
@@ -1327,6 +1343,26 @@ Keep everything you do.</source>
         <message>
             <source>Restart now</source>
             <translation>Перезавантажити зараз</translation>
+        </message>
+        <message>
+            <source>The Flathub version, installed for you</source>
+            <translation>Версія з Flathub, встановлена для вас</translation>
+        </message>
+        <message>
+            <source>The Flathub version, installed for everyone on this PC</source>
+            <translation>Версія з Flathub, встановлена для всіх на цьому комп'ютері</translation>
+        </message>
+        <message>
+            <source>The Wild OS version</source>
+            <translation>Версія Wild OS</translation>
+        </message>
+        <message>
+            <source>%1 is installed more than once. Pick which to uninstall. Your files stay where they are.</source>
+            <translation>%1 встановлено кілька разів. Виберіть, що видалити. Ваші файли залишаться на місці.</translation>
+        </message>
+        <message>
+            <source>Wild OS will ask for the administrator password.</source>
+            <translation>Wild OS попросить пароль адміністратора.</translation>
         </message>
     </context>
     <context>

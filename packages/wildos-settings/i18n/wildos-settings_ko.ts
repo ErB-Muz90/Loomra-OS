@@ -2766,6 +2766,18 @@
             <source>Windows mode didn't answer. Restart the PC, then try again.</source>
             <translation>Windows 모드가 응답하지 않습니다. PC를 다시 시작한 다음 다시 시도하세요.</translation>
         </message>
+        <message>
+            <source>The Wild OS version couldn't be removed.</source>
+            <translation>Wild OS 버전을 제거하지 못했습니다.</translation>
+        </message>
+        <message>
+            <source>The Flathub version installed for everyone couldn't be removed. Removing it needs the administrator password.</source>
+            <translation>모든 사용자용으로 설치된 Flathub 버전을 제거하지 못했습니다. 제거하려면 관리자 암호가 필요합니다.</translation>
+        </message>
+        <message>
+            <source>The Flathub version couldn't be removed.</source>
+            <translation>Flathub 버전을 제거하지 못했습니다.</translation>
+        </message>
     </context>
     <context>
         <name>ArrangePage</name>
@@ -9650,6 +9662,26 @@
         <message>
             <source>Keep it</source>
             <translation>유지</translation>
+        </message>
+        <message>
+            <source>Installed more than once</source>
+            <translation>두 번 이상 설치됨</translation>
+        </message>
+        <message>
+            <source>The Flathub version, installed for you</source>
+            <translation>Flathub 버전, 나만 사용하도록 설치됨</translation>
+        </message>
+        <message>
+            <source>The Flathub version, installed for everyone on this PC</source>
+            <translation>Flathub 버전, 이 PC의 모든 사용자용으로 설치됨</translation>
+        </message>
+        <message>
+            <source>The Wild OS version</source>
+            <translation>Wild OS 버전</translation>
+        </message>
+        <message>
+            <source>%1 is installed more than once. Pick which to uninstall. Your own files are not touched.</source>
+            <translation>%1이(가) 두 번 이상 설치되어 있습니다. 제거할 항목을 고르세요. 내 파일은 건드리지 않습니다.</translation>
         </message>
     </context>
     <context>

@@ -2766,6 +2766,18 @@
             <source>Windows mode didn't answer. Restart the PC, then try again.</source>
             <translation>Mode Windows tidak merespons. Mulai ulang PC, lalu coba lagi.</translation>
         </message>
+        <message>
+            <source>The Wild OS version couldn't be removed.</source>
+            <translation>Versi Wild OS tidak dapat dihapus.</translation>
+        </message>
+        <message>
+            <source>The Flathub version installed for everyone couldn't be removed. Removing it needs the administrator password.</source>
+            <translation>Versi Flathub yang terpasang untuk semua orang tidak dapat dihapus. Menghapusnya memerlukan kata sandi administrator.</translation>
+        </message>
+        <message>
+            <source>The Flathub version couldn't be removed.</source>
+            <translation>Versi Flathub tidak dapat dihapus.</translation>
+        </message>
     </context>
     <context>
         <name>ArrangePage</name>
@@ -9650,6 +9662,26 @@
         <message>
             <source>Keep it</source>
             <translation>Pertahankan</translation>
+        </message>
+        <message>
+            <source>Installed more than once</source>
+            <translation>Terpasang lebih dari sekali</translation>
+        </message>
+        <message>
+            <source>The Flathub version, installed for you</source>
+            <translation>Versi Flathub, terpasang untuk Anda</translation>
+        </message>
+        <message>
+            <source>The Flathub version, installed for everyone on this PC</source>
+            <translation>Versi Flathub, terpasang untuk semua orang di PC ini</translation>
+        </message>
+        <message>
+            <source>The Wild OS version</source>
+            <translation>Versi Wild OS</translation>
+        </message>
+        <message>
+            <source>%1 is installed more than once. Pick which to uninstall. Your own files are not touched.</source>
+            <translation>%1 terpasang lebih dari sekali. Pilih mana yang akan dihapus. File Anda sendiri tidak disentuh.</translation>
         </message>
     </context>
     <context>

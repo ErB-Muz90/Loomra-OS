@@ -297,6 +297,18 @@
             <source>Restart now</source>
             <translation>Paleisti iš naujo dabar</translation>
         </message>
+        <message>
+            <source>Installed more than once</source>
+            <translation>Įdiegta daugiau nei kartą</translation>
+        </message>
+        <message>
+            <source>%1 is on this PC as both the Wild OS version and the Flathub version. Uninstall lets you pick which to remove.</source>
+            <translation>%1 šiame kompiuteryje yra ir kaip Wild OS versija, ir kaip Flathub versija. Skiltyje Pašalinti galite pasirinkti, kurią šalinti.</translation>
+        </message>
+        <message>
+            <source>%1 is on this PC twice from Flathub, once for you and once for everyone. Uninstall lets you pick which to remove.</source>
+            <translation>%1 šiame kompiuteryje yra du kartus iš Flathub: kartą jums ir kartą visiems. Skiltyje Pašalinti galite pasirinkti, kurią šalinti.</translation>
+        </message>
     </context>
     <context>
         <name>BrowsePage</name>
@@ -414,6 +426,10 @@
         <message>
             <source>Yesterday</source>
             <translation>Vakar</translation>
+        </message>
+        <message>
+            <source>The Flathub version installed for everyone on this PC wasn't removed. Removing it needs the administrator password.</source>
+            <translation>Visiems šiame kompiuteryje įdiegta Flathub versija nebuvo pašalinta. Jai pašalinti reikia administratoriaus slaptažodžio.</translation>
         </message>
     </context>
     <context>
@@ -1327,6 +1343,26 @@ Pasilaikykite viską, ką darote.</translation>
         <message>
             <source>Restart now</source>
             <translation>Paleisti iš naujo dabar</translation>
+        </message>
+        <message>
+            <source>The Flathub version, installed for you</source>
+            <translation>Flathub versija, įdiegta jums</translation>
+        </message>
+        <message>
+            <source>The Flathub version, installed for everyone on this PC</source>
+            <translation>Flathub versija, įdiegta visiems šiame kompiuteryje</translation>
+        </message>
+        <message>
+            <source>The Wild OS version</source>
+            <translation>Wild OS versija</translation>
+        </message>
+        <message>
+            <source>%1 is installed more than once. Pick which to uninstall. Your files stay where they are.</source>
+            <translation>%1 įdiegta daugiau nei kartą. Pasirinkite, ką pašalinti. Jūsų failai lieka savo vietose.</translation>
+        </message>
+        <message>
+            <source>Wild OS will ask for the administrator password.</source>
+            <translation>Wild OS paprašys administratoriaus slaptažodžio.</translation>
         </message>
     </context>
     <context>

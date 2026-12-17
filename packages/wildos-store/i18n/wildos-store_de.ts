@@ -297,6 +297,18 @@
             <source>Restart now</source>
             <translation>Jetzt neu starten</translation>
         </message>
+        <message>
+            <source>Installed more than once</source>
+            <translation>Mehrfach installiert</translation>
+        </message>
+        <message>
+            <source>%1 is on this PC as both the Wild OS version and the Flathub version. Uninstall lets you pick which to remove.</source>
+            <translation>%1 ist auf diesem PC sowohl als Wild OS-Version als auch als Flathub-Version vorhanden. Unter Deinstallieren wählen Sie, welche entfernt wird.</translation>
+        </message>
+        <message>
+            <source>%1 is on this PC twice from Flathub, once for you and once for everyone. Uninstall lets you pick which to remove.</source>
+            <translation>%1 ist auf diesem PC zweimal von Flathub vorhanden, einmal für Sie und einmal für alle. Unter Deinstallieren wählen Sie, welche entfernt wird.</translation>
+        </message>
     </context>
     <context>
         <name>BrowsePage</name>
@@ -414,6 +426,10 @@
         <message>
             <source>Yesterday</source>
             <translation>Gestern</translation>
+        </message>
+        <message>
+            <source>The Flathub version installed for everyone on this PC wasn't removed. Removing it needs the administrator password.</source>
+            <translation>Die für alle auf diesem PC installierte Flathub-Version wurde nicht entfernt. Zum Entfernen ist das Administratorkennwort nötig.</translation>
         </message>
     </context>
     <context>
@@ -1327,6 +1343,26 @@ Behalten Sie alles, was Sie tun.</translation>
         <message>
             <source>Restart now</source>
             <translation>Jetzt neu starten</translation>
+        </message>
+        <message>
+            <source>The Flathub version, installed for you</source>
+            <translation>Die Flathub-Version, für Sie installiert</translation>
+        </message>
+        <message>
+            <source>The Flathub version, installed for everyone on this PC</source>
+            <translation>Die Flathub-Version, für alle auf diesem PC installiert</translation>
+        </message>
+        <message>
+            <source>The Wild OS version</source>
+            <translation>Die Wild OS-Version</translation>
+        </message>
+        <message>
+            <source>%1 is installed more than once. Pick which to uninstall. Your files stay where they are.</source>
+            <translation>%1 ist mehrfach installiert. Wählen Sie, was deinstalliert wird. Ihre Dateien bleiben, wo sie sind.</translation>
+        </message>
+        <message>
+            <source>Wild OS will ask for the administrator password.</source>
+            <translation>Wild OS fragt nach dem Administratorkennwort.</translation>
         </message>
     </context>
     <context>

@@ -2766,6 +2766,18 @@
             <source>Windows mode didn't answer. Restart the PC, then try again.</source>
             <translation>Chế độ Windows không phản hồi. Hãy khởi động lại PC, rồi thử lại.</translation>
         </message>
+        <message>
+            <source>The Wild OS version couldn't be removed.</source>
+            <translation>Không gỡ được phiên bản Wild OS.</translation>
+        </message>
+        <message>
+            <source>The Flathub version installed for everyone couldn't be removed. Removing it needs the administrator password.</source>
+            <translation>Không gỡ được phiên bản Flathub cài cho mọi người. Gỡ bản này cần mật khẩu quản trị viên.</translation>
+        </message>
+        <message>
+            <source>The Flathub version couldn't be removed.</source>
+            <translation>Không gỡ được phiên bản Flathub.</translation>
+        </message>
     </context>
     <context>
         <name>ArrangePage</name>
@@ -9650,6 +9662,26 @@
         <message>
             <source>Keep it</source>
             <translation>Giữ lại</translation>
+        </message>
+        <message>
+            <source>Installed more than once</source>
+            <translation>Đã cài nhiều lần</translation>
+        </message>
+        <message>
+            <source>The Flathub version, installed for you</source>
+            <translation>Phiên bản Flathub, cài cho bạn</translation>
+        </message>
+        <message>
+            <source>The Flathub version, installed for everyone on this PC</source>
+            <translation>Phiên bản Flathub, cài cho mọi người trên PC này</translation>
+        </message>
+        <message>
+            <source>The Wild OS version</source>
+            <translation>Phiên bản Wild OS</translation>
+        </message>
+        <message>
+            <source>%1 is installed more than once. Pick which to uninstall. Your own files are not touched.</source>
+            <translation>%1 đã được cài nhiều lần. Chọn bản cần gỡ. Tệp của chính bạn không bị động đến.</translation>
         </message>
     </context>
     <context>

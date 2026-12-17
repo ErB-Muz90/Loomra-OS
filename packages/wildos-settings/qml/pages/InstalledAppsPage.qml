@@ -49,6 +49,8 @@ PageScroll {
         confirm.data = apps.homeData(id);
         confirm.windows = apps.isWindowsApp(id);
         confirm.withData = false;
+        confirm.copies = apps.copiesOf(id);
+        confirm.picked = confirm.copies.slice();
         confirm.open();
     }
 
@@ -136,7 +138,7 @@ PageScroll {
                     themeIcon: appIcon.length > 0 ? appIcon : "application-x-executable"
                     status: apps.sort === "date" && Format.isValid(lastChanged) ? Format.dayTitle(lastChanged) : ""
                     title: name
-                    description: source === "store" ? qsTr("From the Store") : source === "home" ? qsTr("Installed in your home folder") : source === "windows" ? qsTr("Runs in Windows mode") : canUninstall ? qsTr("Installed app") : qsTr("Part of Wild OS")
+                    description: canUninstall && apps.copiesOf(appId).length > 1 ? qsTr("Installed more than once") : source === "store" ? qsTr("From the Store") : source === "home" ? qsTr("Installed in your home folder") : source === "windows" ? qsTr("Runs in Windows mode") : canUninstall ? qsTr("Installed app") : qsTr("Part of Wild OS")
 
                     UI.Button {
                         anchors.verticalCenter: parent.verticalCenter
@@ -160,13 +162,43 @@ PageScroll {
         property bool withData: false
         property bool windows: false
         readonly property bool home: files.length > 0
+        // An app on this PC more than once, as the Wild OS version and a
+        // Flathub one sharing a launcher: which copies go. All are ticked
+        // to begin with.
+        property var copies: []
+        property var picked: []
+        readonly property bool several: copies.length > 1
+
+        function copyLabel(copy) {
+            switch (copy) {
+            case "flatpak": return qsTr("The Flathub version, installed for you");
+            case "system": return qsTr("The Flathub version, installed for everyone on this PC");
+            default: return qsTr("The Wild OS version");
+            }
+        }
 
         title: qsTr("Uninstall %1?").arg(appName)
         text: windows
               ? qsTr("Windows uninstalls %1. If it has an uninstaller of its own, that opens in a window to finish. If it came as part of a bigger program, like Word in Microsoft 365, the whole program goes. Files you saved in your folders stay.").arg(appName)
               : home
               ? qsTr("%1 installed itself in your home folder. These go to the Recycle Bin, so you can put them back:").arg(appName)
+              : several
+              ? qsTr("%1 is installed more than once. Pick which to uninstall. Your own files are not touched.").arg(appName)
               : qsTr("%1 will be removed from this computer. Your own files are not touched.").arg(appName)
+
+        Repeater {
+            model: confirm.several ? confirm.copies : []
+
+            UI.CheckBox {
+                required property string modelData
+                text: confirm.copyLabel(modelData)
+                checked: confirm.picked.indexOf(modelData) >= 0
+                onToggled: {
+                    const rest = confirm.picked.filter(c => c !== modelData);
+                    confirm.picked = checked ? rest.concat([modelData]) : rest;
+                }
+            }
+        }
 
         UI.Label {
             Layout.fillWidth: true
@@ -187,10 +219,11 @@ PageScroll {
             UI.Button {
                 text: qsTr("Uninstall")
                 kind: "primary"
+                enabled: !confirm.several || confirm.picked.length > 0
                 onClicked: {
                     confirm.close();
                     page.message = "";
-                    apps.uninstall(confirm.appId, confirm.withData);
+                    apps.uninstall(confirm.appId, confirm.withData, confirm.several ? confirm.picked : []);
                 }
             },
             UI.Button {

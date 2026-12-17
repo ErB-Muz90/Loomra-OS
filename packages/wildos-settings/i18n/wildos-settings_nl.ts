@@ -2768,6 +2768,18 @@
             <source>Windows mode didn't answer. Restart the PC, then try again.</source>
             <translation>Windows-modus reageerde niet. Start de pc opnieuw op en probeer het nog eens.</translation>
         </message>
+        <message>
+            <source>The Wild OS version couldn't be removed.</source>
+            <translation>De Wild OS-versie kon niet worden verwijderd.</translation>
+        </message>
+        <message>
+            <source>The Flathub version installed for everyone couldn't be removed. Removing it needs the administrator password.</source>
+            <translation>De Flathub-versie die voor iedereen is geïnstalleerd, kon niet worden verwijderd. Daarvoor is het beheerderswachtwoord nodig.</translation>
+        </message>
+        <message>
+            <source>The Flathub version couldn't be removed.</source>
+            <translation>De Flathub-versie kon niet worden verwijderd.</translation>
+        </message>
     </context>
     <context>
         <name>ArrangePage</name>
@@ -9658,6 +9670,26 @@
         <message>
             <source>Keep it</source>
             <translation>Behouden</translation>
+        </message>
+        <message>
+            <source>Installed more than once</source>
+            <translation>Meer dan eens geïnstalleerd</translation>
+        </message>
+        <message>
+            <source>The Flathub version, installed for you</source>
+            <translation>De Flathub-versie, voor jou geïnstalleerd</translation>
+        </message>
+        <message>
+            <source>The Flathub version, installed for everyone on this PC</source>
+            <translation>De Flathub-versie, voor iedereen op deze pc geïnstalleerd</translation>
+        </message>
+        <message>
+            <source>The Wild OS version</source>
+            <translation>De Wild OS-versie</translation>
+        </message>
+        <message>
+            <source>%1 is installed more than once. Pick which to uninstall. Your own files are not touched.</source>
+            <translation>%1 is meer dan eens geïnstalleerd. Kies wat je wilt verwijderen. Je eigen bestanden worden niet aangeraakt.</translation>
         </message>
     </context>
     <context>

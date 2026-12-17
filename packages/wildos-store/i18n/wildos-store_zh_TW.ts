@@ -297,6 +297,18 @@
             <source>Restart now</source>
             <translation>立即重新啟動</translation>
         </message>
+        <message>
+            <source>Installed more than once</source>
+            <translation>安裝了不只一份</translation>
+        </message>
+        <message>
+            <source>%1 is on this PC as both the Wild OS version and the Flathub version. Uninstall lets you pick which to remove.</source>
+            <translation>%1 在這台電腦上同時有 Wild OS 版本和 Flathub 版本。在「解除安裝」中可以選擇要移除哪一個。</translation>
+        </message>
+        <message>
+            <source>%1 is on this PC twice from Flathub, once for you and once for everyone. Uninstall lets you pick which to remove.</source>
+            <translation>%1 在這台電腦上有兩份來自 Flathub，一份為你安裝，一份為所有人安裝。在「解除安裝」中可以選擇要移除哪一個。</translation>
+        </message>
     </context>
     <context>
         <name>BrowsePage</name>
@@ -414,6 +426,10 @@
         <message>
             <source>Yesterday</source>
             <translation>昨天</translation>
+        </message>
+        <message>
+            <source>The Flathub version installed for everyone on this PC wasn't removed. Removing it needs the administrator password.</source>
+            <translation>為這台電腦上所有人安裝的 Flathub 版本沒有移除。移除它需要系統管理員密碼。</translation>
         </message>
     </context>
     <context>
@@ -1327,6 +1343,26 @@ Keep everything you do.</source>
         <message>
             <source>Restart now</source>
             <translation>立即重新啟動</translation>
+        </message>
+        <message>
+            <source>The Flathub version, installed for you</source>
+            <translation>Flathub 版本，為你安裝</translation>
+        </message>
+        <message>
+            <source>The Flathub version, installed for everyone on this PC</source>
+            <translation>Flathub 版本，為這台電腦上的所有人安裝</translation>
+        </message>
+        <message>
+            <source>The Wild OS version</source>
+            <translation>Wild OS 版本</translation>
+        </message>
+        <message>
+            <source>%1 is installed more than once. Pick which to uninstall. Your files stay where they are.</source>
+            <translation>%1 安裝了不只一份。選擇要解除安裝的版本。你的檔案會留在原處。</translation>
+        </message>
+        <message>
+            <source>Wild OS will ask for the administrator password.</source>
+            <translation>Wild OS 會要求輸入系統管理員密碼。</translation>
         </message>
     </context>
     <context>

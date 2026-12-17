@@ -297,6 +297,18 @@
             <source>Restart now</source>
             <translation>立即重启</translation>
         </message>
+        <message>
+            <source>Installed more than once</source>
+            <translation>安装了不止一份</translation>
+        </message>
+        <message>
+            <source>%1 is on this PC as both the Wild OS version and the Flathub version. Uninstall lets you pick which to remove.</source>
+            <translation>%1 在这台电脑上既有 Wild OS 版本，也有 Flathub 版本。在“卸载”中可以选择删除哪一个。</translation>
+        </message>
+        <message>
+            <source>%1 is on this PC twice from Flathub, once for you and once for everyone. Uninstall lets you pick which to remove.</source>
+            <translation>%1 在这台电脑上有两份来自 Flathub，一份为你安装，一份为所有人安装。在“卸载”中可以选择删除哪一个。</translation>
+        </message>
     </context>
     <context>
         <name>BrowsePage</name>
@@ -414,6 +426,10 @@
         <message>
             <source>Yesterday</source>
             <translation>昨天</translation>
+        </message>
+        <message>
+            <source>The Flathub version installed for everyone on this PC wasn't removed. Removing it needs the administrator password.</source>
+            <translation>为这台电脑上所有人安装的 Flathub 版本没有删除。删除它需要管理员密码。</translation>
         </message>
     </context>
     <context>
@@ -1327,6 +1343,26 @@ Keep everything you do.</source>
         <message>
             <source>Restart now</source>
             <translation>立即重启</translation>
+        </message>
+        <message>
+            <source>The Flathub version, installed for you</source>
+            <translation>Flathub 版本，为你安装</translation>
+        </message>
+        <message>
+            <source>The Flathub version, installed for everyone on this PC</source>
+            <translation>Flathub 版本，为这台电脑上的所有人安装</translation>
+        </message>
+        <message>
+            <source>The Wild OS version</source>
+            <translation>Wild OS 版本</translation>
+        </message>
+        <message>
+            <source>%1 is installed more than once. Pick which to uninstall. Your files stay where they are.</source>
+            <translation>%1 安装了不止一份。选择要卸载的版本。你的文件会留在原处。</translation>
+        </message>
+        <message>
+            <source>Wild OS will ask for the administrator password.</source>
+            <translation>Wild OS 会要求输入管理员密码。</translation>
         </message>
     </context>
     <context>

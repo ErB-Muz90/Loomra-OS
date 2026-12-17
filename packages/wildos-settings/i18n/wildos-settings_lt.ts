@@ -2770,6 +2770,18 @@
             <source>Windows mode didn't answer. Restart the PC, then try again.</source>
             <translation>„Windows“ režimas neatsakė. Paleiskite kompiuterį iš naujo ir bandykite dar kartą.</translation>
         </message>
+        <message>
+            <source>The Wild OS version couldn't be removed.</source>
+            <translation>Nepavyko pašalinti Wild OS versijos.</translation>
+        </message>
+        <message>
+            <source>The Flathub version installed for everyone couldn't be removed. Removing it needs the administrator password.</source>
+            <translation>Nepavyko pašalinti visiems įdiegtos Flathub versijos. Jai pašalinti reikia administratoriaus slaptažodžio.</translation>
+        </message>
+        <message>
+            <source>The Flathub version couldn't be removed.</source>
+            <translation>Nepavyko pašalinti Flathub versijos.</translation>
+        </message>
     </context>
     <context>
         <name>ArrangePage</name>
@@ -9666,6 +9678,26 @@
         <message>
             <source>Keep it</source>
             <translation>Palikti</translation>
+        </message>
+        <message>
+            <source>Installed more than once</source>
+            <translation>Įdiegta daugiau nei kartą</translation>
+        </message>
+        <message>
+            <source>The Flathub version, installed for you</source>
+            <translation>Flathub versija, įdiegta jums</translation>
+        </message>
+        <message>
+            <source>The Flathub version, installed for everyone on this PC</source>
+            <translation>Flathub versija, įdiegta visiems šiame kompiuteryje</translation>
+        </message>
+        <message>
+            <source>The Wild OS version</source>
+            <translation>Wild OS versija</translation>
+        </message>
+        <message>
+            <source>%1 is installed more than once. Pick which to uninstall. Your own files are not touched.</source>
+            <translation>%1 įdiegta daugiau nei kartą. Pasirinkite, ką pašalinti. Jūsų pačių failai neliečiami.</translation>
         </message>
     </context>
     <context>

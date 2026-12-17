@@ -2770,6 +2770,18 @@
             <source>Windows mode didn't answer. Restart the PC, then try again.</source>
             <translation>Modul Windows nu a răspuns. Reporniți PC-ul, apoi încercați din nou.</translation>
         </message>
+        <message>
+            <source>The Wild OS version couldn't be removed.</source>
+            <translation>Versiunea Wild OS nu a putut fi eliminată.</translation>
+        </message>
+        <message>
+            <source>The Flathub version installed for everyone couldn't be removed. Removing it needs the administrator password.</source>
+            <translation>Versiunea Flathub instalată pentru toți nu a putut fi eliminată. Eliminarea ei cere parola de administrator.</translation>
+        </message>
+        <message>
+            <source>The Flathub version couldn't be removed.</source>
+            <translation>Versiunea Flathub nu a putut fi eliminată.</translation>
+        </message>
     </context>
     <context>
         <name>ArrangePage</name>
@@ -9666,6 +9678,26 @@
         <message>
             <source>Keep it</source>
             <translation>Păstrare</translation>
+        </message>
+        <message>
+            <source>Installed more than once</source>
+            <translation>Instalată de mai multe ori</translation>
+        </message>
+        <message>
+            <source>The Flathub version, installed for you</source>
+            <translation>Versiunea Flathub, instalată pentru dvs.</translation>
+        </message>
+        <message>
+            <source>The Flathub version, installed for everyone on this PC</source>
+            <translation>Versiunea Flathub, instalată pentru toți pe acest PC</translation>
+        </message>
+        <message>
+            <source>The Wild OS version</source>
+            <translation>Versiunea Wild OS</translation>
+        </message>
+        <message>
+            <source>%1 is installed more than once. Pick which to uninstall. Your own files are not touched.</source>
+            <translation>%1 este instalată de mai multe ori. Alegeți ce dezinstalați. Fișierele dvs. nu sunt atinse.</translation>
         </message>
     </context>
     <context>

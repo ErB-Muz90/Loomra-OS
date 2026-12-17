@@ -2766,6 +2766,18 @@
             <source>Windows mode didn't answer. Restart the PC, then try again.</source>
             <translation>Windows 模式沒有回應。請重新啟動電腦，然後再試一次。</translation>
         </message>
+        <message>
+            <source>The Wild OS version couldn't be removed.</source>
+            <translation>無法移除 Wild OS 版本。</translation>
+        </message>
+        <message>
+            <source>The Flathub version installed for everyone couldn't be removed. Removing it needs the administrator password.</source>
+            <translation>無法移除為所有人安裝的 Flathub 版本。移除它需要系統管理員密碼。</translation>
+        </message>
+        <message>
+            <source>The Flathub version couldn't be removed.</source>
+            <translation>無法移除 Flathub 版本。</translation>
+        </message>
     </context>
     <context>
         <name>ArrangePage</name>
@@ -9650,6 +9662,26 @@
         <message>
             <source>Keep it</source>
             <translation>保留</translation>
+        </message>
+        <message>
+            <source>Installed more than once</source>
+            <translation>安裝了不只一份</translation>
+        </message>
+        <message>
+            <source>The Flathub version, installed for you</source>
+            <translation>Flathub 版本，為你安裝</translation>
+        </message>
+        <message>
+            <source>The Flathub version, installed for everyone on this PC</source>
+            <translation>Flathub 版本，為這台電腦上的所有人安裝</translation>
+        </message>
+        <message>
+            <source>The Wild OS version</source>
+            <translation>Wild OS 版本</translation>
+        </message>
+        <message>
+            <source>%1 is installed more than once. Pick which to uninstall. Your own files are not touched.</source>
+            <translation>%1 安裝了不只一份。選擇要解除安裝的版本。你自己的檔案不會被動到。</translation>
         </message>
     </context>
     <context>

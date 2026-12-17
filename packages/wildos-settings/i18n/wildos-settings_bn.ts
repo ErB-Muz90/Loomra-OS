@@ -2768,6 +2768,18 @@
             <source>Windows mode didn't answer. Restart the PC, then try again.</source>
             <translation>Windows মোড সাড়া দেয়নি। পিসি রিস্টার্ট করে আবার চেষ্টা করুন।</translation>
         </message>
+        <message>
+            <source>The Wild OS version couldn't be removed.</source>
+            <translation>Wild OS সংস্করণটি সরানো যায়নি।</translation>
+        </message>
+        <message>
+            <source>The Flathub version installed for everyone couldn't be removed. Removing it needs the administrator password.</source>
+            <translation>সবার জন্য ইনস্টল করা Flathub সংস্করণটি সরানো যায়নি। এটি সরাতে প্রশাসকের পাসওয়ার্ড লাগে।</translation>
+        </message>
+        <message>
+            <source>The Flathub version couldn't be removed.</source>
+            <translation>Flathub সংস্করণটি সরানো যায়নি।</translation>
+        </message>
     </context>
     <context>
         <name>ArrangePage</name>
@@ -9658,6 +9670,26 @@
         <message>
             <source>Keep it</source>
             <translation>রেখে দিন</translation>
+        </message>
+        <message>
+            <source>Installed more than once</source>
+            <translation>একাধিকবার ইনস্টল করা আছে</translation>
+        </message>
+        <message>
+            <source>The Flathub version, installed for you</source>
+            <translation>Flathub সংস্করণ, আপনার জন্য ইনস্টল করা</translation>
+        </message>
+        <message>
+            <source>The Flathub version, installed for everyone on this PC</source>
+            <translation>Flathub সংস্করণ, এই পিসির সবার জন্য ইনস্টল করা</translation>
+        </message>
+        <message>
+            <source>The Wild OS version</source>
+            <translation>Wild OS সংস্করণ</translation>
+        </message>
+        <message>
+            <source>%1 is installed more than once. Pick which to uninstall. Your own files are not touched.</source>
+            <translation>%1 একাধিকবার ইনস্টল করা আছে। কোনটি আনইনস্টল করবেন বেছে নিন। আপনার নিজের ফাইলে হাত দেওয়া হবে না।</translation>
         </message>
     </context>
     <context>

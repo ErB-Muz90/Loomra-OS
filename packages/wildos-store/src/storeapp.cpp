@@ -513,6 +513,11 @@ bool StoreApp::isInstalled() const
     return m_catalog->isInstalled(m_key);
 }
 
+QStringList StoreApp::installedCopies() const
+{
+    return m_catalog->installedCopies(m_key);
+}
+
 bool StoreApp::updateAvailable() const
 {
     return m_catalog->hasUpdate(m_key);
@@ -1215,6 +1220,11 @@ void StoreApp::install()
 void StoreApp::remove()
 {
     m_catalog->remove(m_key);
+}
+
+void StoreApp::removeCopies(const QStringList &copies)
+{
+    m_catalog->remove(m_key, copies);
 }
 
 void StoreApp::update()

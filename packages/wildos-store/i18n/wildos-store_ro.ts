@@ -297,6 +297,18 @@
             <source>Restart now</source>
             <translation>Repornire acum</translation>
         </message>
+        <message>
+            <source>Installed more than once</source>
+            <translation>Instalată de mai multe ori</translation>
+        </message>
+        <message>
+            <source>%1 is on this PC as both the Wild OS version and the Flathub version. Uninstall lets you pick which to remove.</source>
+            <translation>%1 este pe acest PC atât ca versiunea Wild OS, cât și ca versiunea Flathub. Dezinstalare vă lasă să alegeți pe care o eliminați.</translation>
+        </message>
+        <message>
+            <source>%1 is on this PC twice from Flathub, once for you and once for everyone. Uninstall lets you pick which to remove.</source>
+            <translation>%1 este pe acest PC de două ori din Flathub, o dată pentru dvs. și o dată pentru toți. Dezinstalare vă lasă să alegeți pe care o eliminați.</translation>
+        </message>
     </context>
     <context>
         <name>BrowsePage</name>
@@ -414,6 +426,10 @@
         <message>
             <source>Yesterday</source>
             <translation>Ieri</translation>
+        </message>
+        <message>
+            <source>The Flathub version installed for everyone on this PC wasn't removed. Removing it needs the administrator password.</source>
+            <translation>Versiunea Flathub instalată pentru toți pe acest PC nu a fost eliminată. Eliminarea ei cere parola de administrator.</translation>
         </message>
     </context>
     <context>
@@ -1327,6 +1343,26 @@ Păstrați tot ce faceți.</translation>
         <message>
             <source>Restart now</source>
             <translation>Repornire acum</translation>
+        </message>
+        <message>
+            <source>The Flathub version, installed for you</source>
+            <translation>Versiunea Flathub, instalată pentru dvs.</translation>
+        </message>
+        <message>
+            <source>The Flathub version, installed for everyone on this PC</source>
+            <translation>Versiunea Flathub, instalată pentru toți pe acest PC</translation>
+        </message>
+        <message>
+            <source>The Wild OS version</source>
+            <translation>Versiunea Wild OS</translation>
+        </message>
+        <message>
+            <source>%1 is installed more than once. Pick which to uninstall. Your files stay where they are.</source>
+            <translation>%1 este instalată de mai multe ori. Alegeți ce dezinstalați. Fișierele dvs. rămân unde sunt.</translation>
+        </message>
+        <message>
+            <source>Wild OS will ask for the administrator password.</source>
+            <translation>Wild OS va cere parola de administrator.</translation>
         </message>
     </context>
     <context>

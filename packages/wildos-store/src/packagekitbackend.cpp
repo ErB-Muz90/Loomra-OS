@@ -12,12 +12,14 @@
 #include <QDateTime>
 #include <QDir>
 #include <QDirIterator>
+#include <QFile>
 #include <QFileInfo>
 #include <QProcess>
 #include <QProcessEnvironment>
 #include <QRegularExpression>
 #include <QTimer>
 
+#include <algorithm>
 #include <limits>
 
 using PackageKit::Daemon;
@@ -394,6 +396,82 @@ void PackageKitBackend::fetchDetails(const QString &key, const QStringList &pack
             Q_EMIT detailsReady(key, *total, 0, *version);
         });
     });
+}
+
+QStringList PackageKitBackend::withTransitional(const QStringList &packages, const QString &statusFile)
+{
+    struct Installed {
+        QList<QStringList> depends;
+        bool transitional = false;
+    };
+    QHash<QString, Installed> installed;
+    QFile file(statusFile);
+    if (!file.open(QIODevice::ReadOnly)) {
+        return packages;
+    }
+    const QStringList stanzas = QString::fromUtf8(file.readAll()).split(QStringLiteral("\n\n"), Qt::SkipEmptyParts);
+    for (const QString &stanza : stanzas) {
+        QString name;
+        bool isInstalled = false;
+        Installed entry;
+        const QStringList lines = stanza.split(QLatin1Char('\n'));
+        for (const QString &line : lines) {
+            if (line.startsWith(QLatin1String("Package: "))) {
+                name = line.mid(9).trimmed();
+            } else if (line.startsWith(QLatin1String("Status: "))) {
+                isInstalled = line.endsWith(QLatin1String(" installed"));
+            } else if (line.startsWith(QLatin1String("Depends: ")) || line.startsWith(QLatin1String("Pre-Depends: "))) {
+                const QStringList groups = line.section(QLatin1Char(':'), 1).split(QLatin1Char(','), Qt::SkipEmptyParts);
+                for (const QString &group : groups) {
+                    QStringList alternatives;
+                    for (const QString &item : group.split(QLatin1Char('|'), Qt::SkipEmptyParts)) {
+                        const QString alt = item.trimmed().section(QLatin1Char(' '), 0, 0).section(QLatin1Char(':'), 0, 0);
+                        if (!alt.isEmpty()) {
+                            alternatives << alt;
+                        }
+                    }
+                    if (!alternatives.isEmpty()) {
+                        entry.depends << alternatives;
+                    }
+                }
+            } else if (line.startsWith(QLatin1String("Description: "))) {
+                const QString summary = line.mid(13).toLower();
+                entry.transitional = summary.contains(QLatin1String("transitional")) || summary.contains(QLatin1String("dummy package"));
+            }
+        }
+        if (isInstalled && !name.isEmpty()) {
+            installed.insert(name, entry);
+        }
+    }
+
+    QStringList out = packages;
+    bool grew = true;
+    while (grew) {
+        grew = false;
+        for (auto it = installed.cbegin(); it != installed.cend(); ++it) {
+            if (!it->transitional || out.contains(it.key())) {
+                continue;
+            }
+            // Removing what is already listed would leave this one with
+            // nothing installed to satisfy one of its dependencies.
+            const bool stranded = std::any_of(it->depends.cbegin(), it->depends.cend(), [&](const QStringList &alternatives) {
+                bool touches = false;
+                for (const QString &alt : alternatives) {
+                    if (out.contains(alt)) {
+                        touches = true;
+                    } else if (installed.contains(alt)) {
+                        return false;
+                    }
+                }
+                return touches;
+            });
+            if (stranded) {
+                out << it.key();
+                grew = true;
+            }
+        }
+    }
+    return out;
 }
 
 QString PackageKitBackend::errorText(Transaction::Error error, bool removing)

@@ -2770,6 +2770,18 @@
             <source>Windows mode didn't answer. Restart the PC, then try again.</source>
             <translation>Windows režīms neatbildēja. Restartējiet datoru un mēģiniet vēlreiz.</translation>
         </message>
+        <message>
+            <source>The Wild OS version couldn't be removed.</source>
+            <translation>Wild OS versiju neizdevās noņemt.</translation>
+        </message>
+        <message>
+            <source>The Flathub version installed for everyone couldn't be removed. Removing it needs the administrator password.</source>
+            <translation>Visiem instalēto Flathub versiju neizdevās noņemt. Lai to noņemtu, vajag administratora paroli.</translation>
+        </message>
+        <message>
+            <source>The Flathub version couldn't be removed.</source>
+            <translation>Flathub versiju neizdevās noņemt.</translation>
+        </message>
     </context>
     <context>
         <name>ArrangePage</name>
@@ -9666,6 +9678,26 @@
         <message>
             <source>Keep it</source>
             <translation>Paturēt</translation>
+        </message>
+        <message>
+            <source>Installed more than once</source>
+            <translation>Instalēta vairāk nekā vienu reizi</translation>
+        </message>
+        <message>
+            <source>The Flathub version, installed for you</source>
+            <translation>Flathub versija, instalēta jums</translation>
+        </message>
+        <message>
+            <source>The Flathub version, installed for everyone on this PC</source>
+            <translation>Flathub versija, instalēta visiem šajā datorā</translation>
+        </message>
+        <message>
+            <source>The Wild OS version</source>
+            <translation>Wild OS versija</translation>
+        </message>
+        <message>
+            <source>%1 is installed more than once. Pick which to uninstall. Your own files are not touched.</source>
+            <translation>%1 ir instalēta vairāk nekā vienu reizi. Izvēlieties, ko atinstalēt. Jūsu pašu failiem nepieskaras.</translation>
         </message>
     </context>
     <context>

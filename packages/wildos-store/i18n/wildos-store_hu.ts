@@ -297,6 +297,18 @@
             <source>Restart now</source>
             <translation>Újraindítás most</translation>
         </message>
+        <message>
+            <source>Installed more than once</source>
+            <translation>Többször is telepítve</translation>
+        </message>
+        <message>
+            <source>%1 is on this PC as both the Wild OS version and the Flathub version. Uninstall lets you pick which to remove.</source>
+            <translation>A(z) %1 ezen a gépen Wild OS-verzióként és Flathub-verzióként is megvan. Az Eltávolításnál kiválaszthatja, melyiket távolítja el.</translation>
+        </message>
+        <message>
+            <source>%1 is on this PC twice from Flathub, once for you and once for everyone. Uninstall lets you pick which to remove.</source>
+            <translation>A(z) %1 ezen a gépen kétszer is megvan a Flathubról, egyszer Önnek és egyszer mindenkinek. Az Eltávolításnál kiválaszthatja, melyiket távolítja el.</translation>
+        </message>
     </context>
     <context>
         <name>BrowsePage</name>
@@ -414,6 +426,10 @@
         <message>
             <source>Yesterday</source>
             <translation>Tegnap</translation>
+        </message>
+        <message>
+            <source>The Flathub version installed for everyone on this PC wasn't removed. Removing it needs the administrator password.</source>
+            <translation>A gépen mindenkinek telepített Flathub-verzió nem lett eltávolítva. Az eltávolításához a rendszergazdai jelszó kell.</translation>
         </message>
     </context>
     <context>
@@ -1327,6 +1343,26 @@ Tartsa meg mindent, amit csinál.</translation>
         <message>
             <source>Restart now</source>
             <translation>Újraindítás most</translation>
+        </message>
+        <message>
+            <source>The Flathub version, installed for you</source>
+            <translation>A Flathub-verzió, Önnek telepítve</translation>
+        </message>
+        <message>
+            <source>The Flathub version, installed for everyone on this PC</source>
+            <translation>A Flathub-verzió, mindenkinek telepítve ezen a gépen</translation>
+        </message>
+        <message>
+            <source>The Wild OS version</source>
+            <translation>A Wild OS-verzió</translation>
+        </message>
+        <message>
+            <source>%1 is installed more than once. Pick which to uninstall. Your files stay where they are.</source>
+            <translation>A(z) %1 többször is telepítve van. Válassza ki, mit távolít el. A fájljai a helyükön maradnak.</translation>
+        </message>
+        <message>
+            <source>Wild OS will ask for the administrator password.</source>
+            <translation>A Wild OS rendszergazdai jelszót fog kérni.</translation>
         </message>
     </context>
     <context>

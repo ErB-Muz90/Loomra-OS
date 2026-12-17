@@ -2766,6 +2766,18 @@
             <source>Windows mode didn't answer. Restart the PC, then try again.</source>
             <translation>Windows modu yanıt vermedi. Bilgisayarı yeniden başlatıp tekrar deneyin.</translation>
         </message>
+        <message>
+            <source>The Wild OS version couldn't be removed.</source>
+            <translation>Wild OS sürümü kaldırılamadı.</translation>
+        </message>
+        <message>
+            <source>The Flathub version installed for everyone couldn't be removed. Removing it needs the administrator password.</source>
+            <translation>Herkes için yüklenen Flathub sürümü kaldırılamadı. Kaldırmak için yönetici parolası gerekir.</translation>
+        </message>
+        <message>
+            <source>The Flathub version couldn't be removed.</source>
+            <translation>Flathub sürümü kaldırılamadı.</translation>
+        </message>
     </context>
     <context>
         <name>ArrangePage</name>
@@ -9650,6 +9662,26 @@
         <message>
             <source>Keep it</source>
             <translation>Koru</translation>
+        </message>
+        <message>
+            <source>Installed more than once</source>
+            <translation>Birden fazla kez yüklü</translation>
+        </message>
+        <message>
+            <source>The Flathub version, installed for you</source>
+            <translation>Flathub sürümü, sizin için yüklü</translation>
+        </message>
+        <message>
+            <source>The Flathub version, installed for everyone on this PC</source>
+            <translation>Flathub sürümü, bu bilgisayardaki herkes için yüklü</translation>
+        </message>
+        <message>
+            <source>The Wild OS version</source>
+            <translation>Wild OS sürümü</translation>
+        </message>
+        <message>
+            <source>%1 is installed more than once. Pick which to uninstall. Your own files are not touched.</source>
+            <translation>%1 birden fazla kez yüklü. Neyin kaldırılacağını seçin. Kendi dosyalarınıza dokunulmaz.</translation>
         </message>
     </context>
     <context>

@@ -297,6 +297,18 @@
             <source>Restart now</source>
             <translation>I-restart ngayon</translation>
         </message>
+        <message>
+            <source>Installed more than once</source>
+            <translation>Naka-install nang higit sa isang beses</translation>
+        </message>
+        <message>
+            <source>%1 is on this PC as both the Wild OS version and the Flathub version. Uninstall lets you pick which to remove.</source>
+            <translation>Nasa PC na ito ang %1 bilang bersyon ng Wild OS at bilang bersyon ng Flathub. Sa I-uninstall, mapipili mo kung alin ang aalisin.</translation>
+        </message>
+        <message>
+            <source>%1 is on this PC twice from Flathub, once for you and once for everyone. Uninstall lets you pick which to remove.</source>
+            <translation>Dalawang beses nasa PC na ito ang %1 mula sa Flathub, isa para sa iyo at isa para sa lahat. Sa I-uninstall, mapipili mo kung alin ang aalisin.</translation>
+        </message>
     </context>
     <context>
         <name>BrowsePage</name>
@@ -414,6 +426,10 @@
         <message>
             <source>Yesterday</source>
             <translation>Kahapon</translation>
+        </message>
+        <message>
+            <source>The Flathub version installed for everyone on this PC wasn't removed. Removing it needs the administrator password.</source>
+            <translation>Hindi naalis ang bersyon ng Flathub na naka-install para sa lahat sa PC na ito. Kailangan ang password ng administrator para alisin ito.</translation>
         </message>
     </context>
     <context>
@@ -1327,6 +1343,26 @@ Panatilihin ang lahat ng ginagawa mo.</translation>
         <message>
             <source>Restart now</source>
             <translation>I-restart ngayon</translation>
+        </message>
+        <message>
+            <source>The Flathub version, installed for you</source>
+            <translation>Ang bersyon ng Flathub, naka-install para sa iyo</translation>
+        </message>
+        <message>
+            <source>The Flathub version, installed for everyone on this PC</source>
+            <translation>Ang bersyon ng Flathub, naka-install para sa lahat sa PC na ito</translation>
+        </message>
+        <message>
+            <source>The Wild OS version</source>
+            <translation>Ang bersyon ng Wild OS</translation>
+        </message>
+        <message>
+            <source>%1 is installed more than once. Pick which to uninstall. Your files stay where they are.</source>
+            <translation>Naka-install nang higit sa isang beses ang %1. Piliin kung alin ang i-uninstall. Mananatili ang mga file mo kung nasaan sila.</translation>
+        </message>
+        <message>
+            <source>Wild OS will ask for the administrator password.</source>
+            <translation>Hihingin ng Wild OS ang password ng administrator.</translation>
         </message>
     </context>
     <context>

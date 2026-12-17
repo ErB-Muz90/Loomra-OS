@@ -1274,13 +1274,50 @@ QString Catalog::installedSource(const QString &key) const
     if (!r) {
         return {};
     }
-    if (!r->flatpakId.isEmpty() && m_flatpak->installed().contains(r->flatpakId)) {
+    if (!r->flatpakId.isEmpty() && (m_flatpak->installed().contains(r->flatpakId) || systemFlatpaks().contains(r->flatpakId))) {
         return QStringLiteral("flatpak");
     }
     if (!r->packages.isEmpty() && m_packagekit->installed().contains(aptPackage(*r))) {
         return QStringLiteral("apt");
     }
     return {};
+}
+
+QStringList Catalog::installedCopies(const QString &key) const
+{
+    QStringList out;
+    const Record *r = record(key);
+    if (!r) {
+        return out;
+    }
+    if (!r->flatpakId.isEmpty() && m_flatpak->installed().contains(r->flatpakId)) {
+        out << QStringLiteral("flatpak");
+    }
+    if (!r->flatpakId.isEmpty() && systemFlatpaks().contains(r->flatpakId)) {
+        out << QStringLiteral("system");
+    }
+    if (!r->packages.isEmpty() && m_packagekit->installed().contains(aptPackage(*r))) {
+        out << QStringLiteral("apt");
+    }
+    return out;
+}
+
+QSet<QString> Catalog::systemFlatpaks() const
+{
+    const qint64 now = storeClock();
+    if (m_systemFlatpaksRead >= 0 && now - m_systemFlatpaksRead < 3000) {
+        return m_systemFlatpaks;
+    }
+    m_systemFlatpaksRead = now;
+    m_systemFlatpaks.clear();
+    const QDir apps(QStringLiteral("/var/lib/flatpak/app"));
+    const QStringList ids = apps.entryList(QDir::Dirs | QDir::NoDotAndDotDot);
+    for (const QString &id : ids) {
+        if (QFileInfo::exists(apps.filePath(id + QStringLiteral("/current/active")))) {
+            m_systemFlatpaks.insert(id);
+        }
+    }
+    return m_systemFlatpaks;
 }
 
 QString Catalog::aptPackage(const Record &r) const
@@ -2037,16 +2074,42 @@ void Catalog::install(const QString &key)
 
 void Catalog::remove(const QString &key)
 {
+    remove(key, installedCopies(key));
+}
+
+void Catalog::remove(const QString &key, const QStringList &copies)
+{
     const Record *r = record(key);
     if (!r || m_states.value(key).busy || m_states.value(key).queued) {
         return;
     }
-    const QString from = installedSource(key);
-    if (from == QLatin1String("flatpak")) {
-        enqueue(JobKind::Remove, from, {key}, {flatRef(key)});
-    } else if (from == QLatin1String("apt")) {
-        enqueue(JobKind::Remove, from, {key}, r->packages);
+    const QStringList present = installedCopies(key);
+    if (copies.contains(QLatin1String("flatpak")) && present.contains(QLatin1String("flatpak"))) {
+        enqueue(JobKind::Remove, QStringLiteral("flatpak"), {key}, {flatRef(key)});
     }
+    if (copies.contains(QLatin1String("system")) && present.contains(QLatin1String("system"))) {
+        enqueue(JobKind::Remove, QStringLiteral("flatpak-system"), {key}, {r->flatpakId});
+    }
+    if (copies.contains(QLatin1String("apt")) && present.contains(QLatin1String("apt"))) {
+        enqueue(JobKind::Remove, QStringLiteral("apt"), {key}, PackageKitBackend::withTransitional(r->packages));
+    }
+}
+
+void Catalog::removeSystemFlatpak(int job, const QString &appId)
+{
+    onProgress(job, -1, QStringLiteral("remove"), {}, -1, -1);
+    auto process = new QProcess(this);
+    connect(process, &QProcess::finished, this, [this, process, job, appId](int code, QProcess::ExitStatus status) {
+        process->deleteLater();
+        m_systemFlatpaksRead = -1;
+        StoreApp::forgetServices();
+        const bool ok = status == QProcess::NormalExit && code == 0 && !systemFlatpaks().contains(appId);
+        if (!ok) {
+            qCWarning(lcStore) << "flatpak uninstall --system" << appId << "failed:" << process->readAllStandardError();
+        }
+        onFinished(job, ok, ok ? QString() : tr("The Flathub version installed for everyone on this PC wasn't removed. Removing it needs the administrator password."));
+    });
+    process->start(QStringLiteral("flatpak"), {QStringLiteral("uninstall"), QStringLiteral("--system"), QStringLiteral("--noninteractive"), QStringLiteral("-y"), appId});
 }
 
 void Catalog::update(const QString &key)
@@ -2073,7 +2136,7 @@ void Catalog::cancel(const QString &key)
         if (j.running) {
             // Past its password prompt the helper runs as root and can't
             // be stopped from here; StoreApp shows no stop button for it.
-            if (!j.installer.isEmpty()) {
+            if (!j.installer.isEmpty() || j.source == QLatin1String("flatpak-system")) {
                 return;
             }
             m_cancelled.insert(j.id);
@@ -2268,7 +2331,7 @@ void Catalog::runNext()
 {
     // Wild OS packages and Flathub apps go through different systems, so one
     // of each can run at once.
-    for (const QString &src : {QStringLiteral("flatpak"), QStringLiteral("apt")}) {
+    for (const QString &src : {QStringLiteral("flatpak"), QStringLiteral("apt"), QStringLiteral("flatpak-system")}) {
         const bool running = std::any_of(m_jobs.cbegin(), m_jobs.cend(), [&src](const Job &j) {
             return j.running && j.source == src;
         });
@@ -2315,7 +2378,9 @@ void Catalog::start(const QList<int> &ids)
             s.phase = QStringLiteral("prepare");
             stateChangedFor(key);
         }
-        if (j->source == QLatin1String("flatpak")) {
+        if (j->source == QLatin1String("flatpak-system")) {
+            removeSystemFlatpak(j->id, j->targets.value(0));
+        } else if (j->source == QLatin1String("flatpak")) {
             switch (j->kind) {
             case JobKind::Install:
                 batch.append({j->id, j->remote, j->targets.value(0)});
@@ -2419,6 +2484,19 @@ void Catalog::onFinished(int id, bool ok, const QString &error)
                     << storeClock() - m_jobStarted.take(id) << "ms";
     for (const QString &key : std::as_const(j.keys)) {
         AppState &s = m_states[key];
+        // Removing both copies of an app is two jobs. Until the last is
+        // over the app stays busy, and a failure stays shown.
+        const auto more = std::find_if(m_jobs.cbegin(), m_jobs.cend(), [&key](const Job &x) {
+            return x.keys.contains(key);
+        });
+        if (more != m_jobs.cend()) {
+            if (!ok && !cancelled) {
+                s.error = error;
+                Q_EMIT failed(key, error);
+            }
+            stateChangedFor(key);
+            continue;
+        }
         s.busy = false;
         s.queued = false;
         s.progress = -1;
@@ -2430,7 +2508,8 @@ void Catalog::onFinished(int id, bool ok, const QString &error)
         s.secondsLeft = -1;
         s.paused = paused && j.kind != JobKind::Remove;
         s.stopping = false;
-        s.error = ok || cancelled || s.paused ? QString() : error;
+        // A failed first half of removing both copies keeps its error.
+        s.error = !(ok || cancelled || s.paused) ? error : j.kind == JobKind::Remove ? s.error : QString();
         if (ok && j.kind == JobKind::Remove) {
             s.chosenSource.clear();
             s.chosenRemote.clear();

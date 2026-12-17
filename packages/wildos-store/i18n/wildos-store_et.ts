@@ -297,6 +297,18 @@
             <source>Restart now</source>
             <translation>Taaskäivita kohe</translation>
         </message>
+        <message>
+            <source>Installed more than once</source>
+            <translation>Paigaldatud mitu korda</translation>
+        </message>
+        <message>
+            <source>%1 is on this PC as both the Wild OS version and the Flathub version. Uninstall lets you pick which to remove.</source>
+            <translation>%1 on selles arvutis nii Wild OS-i versioonina kui ka Flathubi versioonina. Desinstalli all saad valida, kumb eemaldada.</translation>
+        </message>
+        <message>
+            <source>%1 is on this PC twice from Flathub, once for you and once for everyone. Uninstall lets you pick which to remove.</source>
+            <translation>%1 on selles arvutis Flathubist kaks korda, üks kord sulle ja üks kord kõigile. Desinstalli all saad valida, kumb eemaldada.</translation>
+        </message>
     </context>
     <context>
         <name>BrowsePage</name>
@@ -414,6 +426,10 @@
         <message>
             <source>Yesterday</source>
             <translation>Eile</translation>
+        </message>
+        <message>
+            <source>The Flathub version installed for everyone on this PC wasn't removed. Removing it needs the administrator password.</source>
+            <translation>Kõigile selles arvutis paigaldatud Flathubi versiooni ei eemaldatud. Selle eemaldamiseks on vaja administraatori parooli.</translation>
         </message>
     </context>
     <context>
@@ -1327,6 +1343,26 @@ Säilita kõik, mida teed.</translation>
         <message>
             <source>Restart now</source>
             <translation>Taaskäivita kohe</translation>
+        </message>
+        <message>
+            <source>The Flathub version, installed for you</source>
+            <translation>Flathubi versioon, paigaldatud sulle</translation>
+        </message>
+        <message>
+            <source>The Flathub version, installed for everyone on this PC</source>
+            <translation>Flathubi versioon, paigaldatud kõigile selles arvutis</translation>
+        </message>
+        <message>
+            <source>The Wild OS version</source>
+            <translation>Wild OS-i versioon</translation>
+        </message>
+        <message>
+            <source>%1 is installed more than once. Pick which to uninstall. Your files stay where they are.</source>
+            <translation>%1 on paigaldatud mitu korda. Vali, mida desinstallida. Sinu failid jäävad oma kohale.</translation>
+        </message>
+        <message>
+            <source>Wild OS will ask for the administrator password.</source>
+            <translation>Wild OS küsib administraatori parooli.</translation>
         </message>
     </context>
     <context>
