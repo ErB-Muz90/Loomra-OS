@@ -2129,6 +2129,14 @@
                 <numerusform>تم التحديث منذ %n دقيقة</numerusform>
             </translation>
         </message>
+        <message>
+            <source>Checking for new mail…</source>
+            <translation>جارٍ التحقق من وجود بريد جديد…</translation>
+        </message>
+        <message>
+            <source>Check for new mail</source>
+            <translation>التحقق من وجود بريد جديد</translation>
+        </message>
     </context>
     <context>
         <name>GoogleSignIn</name>
@@ -3170,34 +3178,6 @@
             <translation>إدراج</translation>
         </message>
         <message>
-            <source>New mail: Ctrl+N
-Reply: Ctrl+R
-Reply all: Ctrl+Shift+R
-Forward: Ctrl+Shift+F
-Send: Ctrl+Enter
-Search: Ctrl+E
-Mark as read: Ctrl+Q
-Mark as unread: Ctrl+U
-Archive: Backspace
-Delete: Delete
-Check for new mail: F5
-Print: Ctrl+P
-Move an account up or down: Alt+Up, Alt+Down</source>
-            <translation>بريد جديد: Ctrl+N
-رد: Ctrl+R
-رد على الكل: Ctrl+Shift+R
-إعادة توجيه: Ctrl+Shift+F
-إرسال: Ctrl+Enter
-بحث: Ctrl+E
-وضع علامة كمقروء: Ctrl+Q
-وضع علامة كغير مقروء: Ctrl+U
-أرشفة: Backspace
-حذف: Delete
-التحقق من وجود بريد جديد: F5
-طباعة: Ctrl+P
-نقل حساب لأعلى أو لأسفل: Alt+Up وAlt+Down</translation>
-        </message>
-        <message>
             <source>Close</source>
             <translation>إغلاق</translation>
         </message>
@@ -3364,6 +3344,38 @@ Move an account up or down: Alt+Up, Alt+Down</source>
         <message>
             <source>Always move to Other</source>
             <translation>النقل دائمًا إلى أخرى</translation>
+        </message>
+        <message>
+            <source>Sync</source>
+            <translation>مزامنة</translation>
+        </message>
+        <message>
+            <source>New mail: Ctrl+N
+Reply: Ctrl+R
+Reply all: Ctrl+Shift+R
+Forward: Ctrl+Shift+F
+Send: Ctrl+Enter
+Search: Ctrl+E
+Mark as read: Ctrl+Q
+Mark as unread: Ctrl+U
+Archive: Backspace
+Delete: Delete
+Check for new mail: F5, Ctrl+M
+Print: Ctrl+P
+Move an account up or down: Alt+Up, Alt+Down</source>
+            <translation>بريد جديد: Ctrl+N
+رد: Ctrl+R
+رد على الكل: Ctrl+Shift+R
+إعادة توجيه: Ctrl+Shift+F
+إرسال: Ctrl+Enter
+بحث: Ctrl+E
+وضع علامة كمقروء: Ctrl+Q
+وضع علامة كغير مقروء: Ctrl+U
+أرشفة: Backspace
+حذف: Delete
+التحقق من وجود بريد جديد: F5, Ctrl+M
+طباعة: Ctrl+P
+نقل حساب لأعلى أو لأسفل: Alt+Up وAlt+Down</translation>
         </message>
     </context>
     <context>

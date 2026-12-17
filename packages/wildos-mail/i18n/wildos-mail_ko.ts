@@ -2119,6 +2119,14 @@
                 <numerusform>%n분 전 업데이트됨</numerusform>
             </translation>
         </message>
+        <message>
+            <source>Checking for new mail…</source>
+            <translation>새 메일 확인 중…</translation>
+        </message>
+        <message>
+            <source>Check for new mail</source>
+            <translation>새 메일 확인</translation>
+        </message>
     </context>
     <context>
         <name>GoogleSignIn</name>
@@ -3150,34 +3158,6 @@
             <translation>삽입</translation>
         </message>
         <message>
-            <source>New mail: Ctrl+N
-Reply: Ctrl+R
-Reply all: Ctrl+Shift+R
-Forward: Ctrl+Shift+F
-Send: Ctrl+Enter
-Search: Ctrl+E
-Mark as read: Ctrl+Q
-Mark as unread: Ctrl+U
-Archive: Backspace
-Delete: Delete
-Check for new mail: F5
-Print: Ctrl+P
-Move an account up or down: Alt+Up, Alt+Down</source>
-            <translation>새 메일: Ctrl+N
-답장: Ctrl+R
-전체 답장: Ctrl+Shift+R
-전달: Ctrl+Shift+F
-보내기: Ctrl+Enter
-검색: Ctrl+E
-읽음으로 표시: Ctrl+Q
-읽지 않음으로 표시: Ctrl+U
-보관: Backspace
-삭제: Delete
-새 메일 확인: F5
-인쇄: Ctrl+P
-계정 위아래 이동: Alt+Up, Alt+Down</translation>
-        </message>
-        <message>
             <source>Close</source>
             <translation>닫기</translation>
         </message>
@@ -3344,6 +3324,38 @@ Move an account up or down: Alt+Up, Alt+Down</source>
         <message>
             <source>Always move to Other</source>
             <translation>항상 기타로 이동</translation>
+        </message>
+        <message>
+            <source>Sync</source>
+            <translation>동기화</translation>
+        </message>
+        <message>
+            <source>New mail: Ctrl+N
+Reply: Ctrl+R
+Reply all: Ctrl+Shift+R
+Forward: Ctrl+Shift+F
+Send: Ctrl+Enter
+Search: Ctrl+E
+Mark as read: Ctrl+Q
+Mark as unread: Ctrl+U
+Archive: Backspace
+Delete: Delete
+Check for new mail: F5, Ctrl+M
+Print: Ctrl+P
+Move an account up or down: Alt+Up, Alt+Down</source>
+            <translation>새 메일: Ctrl+N
+답장: Ctrl+R
+전체 답장: Ctrl+Shift+R
+전달: Ctrl+Shift+F
+보내기: Ctrl+Enter
+검색: Ctrl+E
+읽음으로 표시: Ctrl+Q
+읽지 않음으로 표시: Ctrl+U
+보관: Backspace
+삭제: Delete
+새 메일 확인: F5, Ctrl+M
+인쇄: Ctrl+P
+계정 위아래 이동: Alt+Up, Alt+Down</translation>
         </message>
     </context>
     <context>

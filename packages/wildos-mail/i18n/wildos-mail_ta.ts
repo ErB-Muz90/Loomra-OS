@@ -2121,6 +2121,14 @@
                 <numerusform>%n நிமிடங்களுக்கு முன் புதுப்பிக்கப்பட்டது</numerusform>
             </translation>
         </message>
+        <message>
+            <source>Checking for new mail…</source>
+            <translation>புதிய அஞ்சல் சரிபார்க்கப்படுகிறது…</translation>
+        </message>
+        <message>
+            <source>Check for new mail</source>
+            <translation>புதிய அஞ்சலைச் சரிபார்</translation>
+        </message>
     </context>
     <context>
         <name>GoogleSignIn</name>
@@ -3154,34 +3162,6 @@
             <translation>செருகு</translation>
         </message>
         <message>
-            <source>New mail: Ctrl+N
-Reply: Ctrl+R
-Reply all: Ctrl+Shift+R
-Forward: Ctrl+Shift+F
-Send: Ctrl+Enter
-Search: Ctrl+E
-Mark as read: Ctrl+Q
-Mark as unread: Ctrl+U
-Archive: Backspace
-Delete: Delete
-Check for new mail: F5
-Print: Ctrl+P
-Move an account up or down: Alt+Up, Alt+Down</source>
-            <translation>புதிய அஞ்சல்: Ctrl+N
-பதிலளி: Ctrl+R
-அனைவருக்கும் பதிலளி: Ctrl+Shift+R
-முன்னனுப்பு: Ctrl+Shift+F
-அனுப்பு: Ctrl+Enter
-தேடு: Ctrl+E
-படித்ததாகக் குறி: Ctrl+Q
-படிக்காததாகக் குறி: Ctrl+U
-காப்பகப்படுத்து: Backspace
-நீக்கு: Delete
-புதிய அஞ்சலைச் சரிபார்: F5
-அச்சிடு: Ctrl+P
-கணக்கை மேலே அல்லது கீழே நகர்த்து: Alt+Up, Alt+Down</translation>
-        </message>
-        <message>
             <source>Close</source>
             <translation>மூடு</translation>
         </message>
@@ -3348,6 +3328,38 @@ Move an account up or down: Alt+Up, Alt+Down</source>
         <message>
             <source>Always move to Other</source>
             <translation>எப்போதும் பிறவற்றிற்கு நகர்த்து</translation>
+        </message>
+        <message>
+            <source>Sync</source>
+            <translation>ஒத்திசை</translation>
+        </message>
+        <message>
+            <source>New mail: Ctrl+N
+Reply: Ctrl+R
+Reply all: Ctrl+Shift+R
+Forward: Ctrl+Shift+F
+Send: Ctrl+Enter
+Search: Ctrl+E
+Mark as read: Ctrl+Q
+Mark as unread: Ctrl+U
+Archive: Backspace
+Delete: Delete
+Check for new mail: F5, Ctrl+M
+Print: Ctrl+P
+Move an account up or down: Alt+Up, Alt+Down</source>
+            <translation>புதிய அஞ்சல்: Ctrl+N
+பதிலளி: Ctrl+R
+அனைவருக்கும் பதிலளி: Ctrl+Shift+R
+முன்னனுப்பு: Ctrl+Shift+F
+அனுப்பு: Ctrl+Enter
+தேடு: Ctrl+E
+படித்ததாகக் குறி: Ctrl+Q
+படிக்காததாகக் குறி: Ctrl+U
+காப்பகப்படுத்து: Backspace
+நீக்கு: Delete
+புதிய அஞ்சலைச் சரிபார்: F5, Ctrl+M
+அச்சிடு: Ctrl+P
+கணக்கை மேலே அல்லது கீழே நகர்த்து: Alt+Up, Alt+Down</translation>
         </message>
     </context>
     <context>

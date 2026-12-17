@@ -2121,6 +2121,14 @@
                 <numerusform>%n min geleden bijgewerkt</numerusform>
             </translation>
         </message>
+        <message>
+            <source>Checking for new mail…</source>
+            <translation>Controleren op nieuwe e-mail…</translation>
+        </message>
+        <message>
+            <source>Check for new mail</source>
+            <translation>Op nieuwe e-mail controleren</translation>
+        </message>
     </context>
     <context>
         <name>GoogleSignIn</name>
@@ -3154,34 +3162,6 @@
             <translation>Invoegen</translation>
         </message>
         <message>
-            <source>New mail: Ctrl+N
-Reply: Ctrl+R
-Reply all: Ctrl+Shift+R
-Forward: Ctrl+Shift+F
-Send: Ctrl+Enter
-Search: Ctrl+E
-Mark as read: Ctrl+Q
-Mark as unread: Ctrl+U
-Archive: Backspace
-Delete: Delete
-Check for new mail: F5
-Print: Ctrl+P
-Move an account up or down: Alt+Up, Alt+Down</source>
-            <translation>Nieuwe e-mail: Ctrl+N
-Beantwoorden: Ctrl+R
-Allen beantwoorden: Ctrl+Shift+R
-Doorsturen: Ctrl+Shift+F
-Verzenden: Ctrl+Enter
-Zoeken: Ctrl+E
-Markeren als gelezen: Ctrl+Q
-Markeren als ongelezen: Ctrl+U
-Archiveren: Backspace
-Verwijderen: Delete
-Op nieuwe e-mail controleren: F5
-Afdrukken: Ctrl+P
-Een account omhoog of omlaag verplaatsen: Alt+Omhoog, Alt+Omlaag</translation>
-        </message>
-        <message>
             <source>Close</source>
             <translation>Sluiten</translation>
         </message>
@@ -3348,6 +3328,38 @@ Een account omhoog of omlaag verplaatsen: Alt+Omhoog, Alt+Omlaag</translation>
         <message>
             <source>Always move to Other</source>
             <translation>Altijd verplaatsen naar Overig</translation>
+        </message>
+        <message>
+            <source>Sync</source>
+            <translation>Synchroniseren</translation>
+        </message>
+        <message>
+            <source>New mail: Ctrl+N
+Reply: Ctrl+R
+Reply all: Ctrl+Shift+R
+Forward: Ctrl+Shift+F
+Send: Ctrl+Enter
+Search: Ctrl+E
+Mark as read: Ctrl+Q
+Mark as unread: Ctrl+U
+Archive: Backspace
+Delete: Delete
+Check for new mail: F5, Ctrl+M
+Print: Ctrl+P
+Move an account up or down: Alt+Up, Alt+Down</source>
+            <translation>Nieuwe e-mail: Ctrl+N
+Beantwoorden: Ctrl+R
+Allen beantwoorden: Ctrl+Shift+R
+Doorsturen: Ctrl+Shift+F
+Verzenden: Ctrl+Enter
+Zoeken: Ctrl+E
+Markeren als gelezen: Ctrl+Q
+Markeren als ongelezen: Ctrl+U
+Archiveren: Backspace
+Verwijderen: Delete
+Op nieuwe e-mail controleren: F5, Ctrl+M
+Afdrukken: Ctrl+P
+Een account omhoog of omlaag verplaatsen: Alt+Omhoog, Alt+Omlaag</translation>
         </message>
     </context>
     <context>

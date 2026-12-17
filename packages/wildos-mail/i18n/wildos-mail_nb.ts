@@ -2121,6 +2121,14 @@
                 <numerusform>Oppdatert for %n minutter siden</numerusform>
             </translation>
         </message>
+        <message>
+            <source>Checking for new mail…</source>
+            <translation>Ser etter ny e-post…</translation>
+        </message>
+        <message>
+            <source>Check for new mail</source>
+            <translation>Se etter ny e-post</translation>
+        </message>
     </context>
     <context>
         <name>GoogleSignIn</name>
@@ -3154,34 +3162,6 @@
             <translation>Sett inn</translation>
         </message>
         <message>
-            <source>New mail: Ctrl+N
-Reply: Ctrl+R
-Reply all: Ctrl+Shift+R
-Forward: Ctrl+Shift+F
-Send: Ctrl+Enter
-Search: Ctrl+E
-Mark as read: Ctrl+Q
-Mark as unread: Ctrl+U
-Archive: Backspace
-Delete: Delete
-Check for new mail: F5
-Print: Ctrl+P
-Move an account up or down: Alt+Up, Alt+Down</source>
-            <translation>Ny e-post: Ctrl+N
-Svar: Ctrl+R
-Svar til alle: Ctrl+Skift+R
-Videresend: Ctrl+Skift+F
-Send: Ctrl+Enter
-Søk: Ctrl+E
-Merk som lest: Ctrl+Q
-Merk som ulest: Ctrl+U
-Arkiver: Backspace
-Slett: Delete
-Se etter ny e-post: F5
-Skriv ut: Ctrl+P
-Flytt en konto opp eller ned: Alt+oppil, Alt+nedpil</translation>
-        </message>
-        <message>
             <source>Close</source>
             <translation>Lukk</translation>
         </message>
@@ -3348,6 +3328,38 @@ Flytt en konto opp eller ned: Alt+oppil, Alt+nedpil</translation>
         <message>
             <source>Always move to Other</source>
             <translation>Flytt alltid til Andre</translation>
+        </message>
+        <message>
+            <source>Sync</source>
+            <translation>Synkroniser</translation>
+        </message>
+        <message>
+            <source>New mail: Ctrl+N
+Reply: Ctrl+R
+Reply all: Ctrl+Shift+R
+Forward: Ctrl+Shift+F
+Send: Ctrl+Enter
+Search: Ctrl+E
+Mark as read: Ctrl+Q
+Mark as unread: Ctrl+U
+Archive: Backspace
+Delete: Delete
+Check for new mail: F5, Ctrl+M
+Print: Ctrl+P
+Move an account up or down: Alt+Up, Alt+Down</source>
+            <translation>Ny e-post: Ctrl+N
+Svar: Ctrl+R
+Svar til alle: Ctrl+Skift+R
+Videresend: Ctrl+Skift+F
+Send: Ctrl+Enter
+Søk: Ctrl+E
+Merk som lest: Ctrl+Q
+Merk som ulest: Ctrl+U
+Arkiver: Backspace
+Slett: Delete
+Se etter ny e-post: F5, Ctrl+M
+Skriv ut: Ctrl+P
+Flytt en konto opp eller ned: Alt+oppil, Alt+nedpil</translation>
         </message>
     </context>
     <context>

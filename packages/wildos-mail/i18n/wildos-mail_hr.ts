@@ -2123,6 +2123,14 @@
                 <numerusform>Ažurirano prije %n min</numerusform>
             </translation>
         </message>
+        <message>
+            <source>Checking for new mail…</source>
+            <translation>Provjera nove pošte…</translation>
+        </message>
+        <message>
+            <source>Check for new mail</source>
+            <translation>Provjeri ima li nove pošte</translation>
+        </message>
     </context>
     <context>
         <name>GoogleSignIn</name>
@@ -3158,34 +3166,6 @@
             <translation>Umetni</translation>
         </message>
         <message>
-            <source>New mail: Ctrl+N
-Reply: Ctrl+R
-Reply all: Ctrl+Shift+R
-Forward: Ctrl+Shift+F
-Send: Ctrl+Enter
-Search: Ctrl+E
-Mark as read: Ctrl+Q
-Mark as unread: Ctrl+U
-Archive: Backspace
-Delete: Delete
-Check for new mail: F5
-Print: Ctrl+P
-Move an account up or down: Alt+Up, Alt+Down</source>
-            <translation>Nova pošta: Ctrl+N
-Odgovori: Ctrl+R
-Odgovori svima: Ctrl+Shift+R
-Proslijedi: Ctrl+Shift+F
-Pošalji: Ctrl+Enter
-Traži: Ctrl+E
-Označi kao pročitano: Ctrl+Q
-Označi kao nepročitano: Ctrl+U
-Arhiviraj: Backspace
-Izbriši: Delete
-Provjeri ima li nove pošte: F5
-Ispiši: Ctrl+P
-Premjesti račun gore ili dolje: Alt+Up, Alt+Down</translation>
-        </message>
-        <message>
             <source>Close</source>
             <translation>Zatvori</translation>
         </message>
@@ -3352,6 +3332,38 @@ Premjesti račun gore ili dolje: Alt+Up, Alt+Down</translation>
         <message>
             <source>Always move to Other</source>
             <translation>Uvijek premjesti u Ostalo</translation>
+        </message>
+        <message>
+            <source>Sync</source>
+            <translation>Sinkroniziraj</translation>
+        </message>
+        <message>
+            <source>New mail: Ctrl+N
+Reply: Ctrl+R
+Reply all: Ctrl+Shift+R
+Forward: Ctrl+Shift+F
+Send: Ctrl+Enter
+Search: Ctrl+E
+Mark as read: Ctrl+Q
+Mark as unread: Ctrl+U
+Archive: Backspace
+Delete: Delete
+Check for new mail: F5, Ctrl+M
+Print: Ctrl+P
+Move an account up or down: Alt+Up, Alt+Down</source>
+            <translation>Nova pošta: Ctrl+N
+Odgovori: Ctrl+R
+Odgovori svima: Ctrl+Shift+R
+Proslijedi: Ctrl+Shift+F
+Pošalji: Ctrl+Enter
+Traži: Ctrl+E
+Označi kao pročitano: Ctrl+Q
+Označi kao nepročitano: Ctrl+U
+Arhiviraj: Backspace
+Izbriši: Delete
+Provjeri ima li nove pošte: F5, Ctrl+M
+Ispiši: Ctrl+P
+Premjesti račun gore ili dolje: Alt+Up, Alt+Down</translation>
         </message>
     </context>
     <context>

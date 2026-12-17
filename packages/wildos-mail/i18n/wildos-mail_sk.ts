@@ -2123,6 +2123,14 @@
                 <numerusform>Aktualizované pred %n min</numerusform>
             </translation>
         </message>
+        <message>
+            <source>Checking for new mail…</source>
+            <translation>Kontroluje sa nová pošta…</translation>
+        </message>
+        <message>
+            <source>Check for new mail</source>
+            <translation>Skontrolovať novú poštu</translation>
+        </message>
     </context>
     <context>
         <name>GoogleSignIn</name>
@@ -3158,34 +3166,6 @@
             <translation>Vložiť</translation>
         </message>
         <message>
-            <source>New mail: Ctrl+N
-Reply: Ctrl+R
-Reply all: Ctrl+Shift+R
-Forward: Ctrl+Shift+F
-Send: Ctrl+Enter
-Search: Ctrl+E
-Mark as read: Ctrl+Q
-Mark as unread: Ctrl+U
-Archive: Backspace
-Delete: Delete
-Check for new mail: F5
-Print: Ctrl+P
-Move an account up or down: Alt+Up, Alt+Down</source>
-            <translation>Nová pošta: Ctrl+N
-Odpovedať: Ctrl+R
-Odpovedať všetkým: Ctrl+Shift+R
-Preposlať: Ctrl+Shift+F
-Odoslať: Ctrl+Enter
-Hľadať: Ctrl+E
-Označiť ako prečítané: Ctrl+Q
-Označiť ako neprečítané: Ctrl+U
-Archivovať: Backspace
-Odstrániť: Delete
-Skontrolovať novú poštu: F5
-Tlačiť: Ctrl+P
-Presunúť účet nahor alebo nadol: Alt+Šípka nahor, Alt+Šípka nadol</translation>
-        </message>
-        <message>
             <source>Close</source>
             <translation>Zavrieť</translation>
         </message>
@@ -3352,6 +3332,38 @@ Presunúť účet nahor alebo nadol: Alt+Šípka nahor, Alt+Šípka nadol</trans
         <message>
             <source>Always move to Other</source>
             <translation>Vždy presunúť do Ostatné</translation>
+        </message>
+        <message>
+            <source>Sync</source>
+            <translation>Synchronizovať</translation>
+        </message>
+        <message>
+            <source>New mail: Ctrl+N
+Reply: Ctrl+R
+Reply all: Ctrl+Shift+R
+Forward: Ctrl+Shift+F
+Send: Ctrl+Enter
+Search: Ctrl+E
+Mark as read: Ctrl+Q
+Mark as unread: Ctrl+U
+Archive: Backspace
+Delete: Delete
+Check for new mail: F5, Ctrl+M
+Print: Ctrl+P
+Move an account up or down: Alt+Up, Alt+Down</source>
+            <translation>Nová pošta: Ctrl+N
+Odpovedať: Ctrl+R
+Odpovedať všetkým: Ctrl+Shift+R
+Preposlať: Ctrl+Shift+F
+Odoslať: Ctrl+Enter
+Hľadať: Ctrl+E
+Označiť ako prečítané: Ctrl+Q
+Označiť ako neprečítané: Ctrl+U
+Archivovať: Backspace
+Odstrániť: Delete
+Skontrolovať novú poštu: F5, Ctrl+M
+Tlačiť: Ctrl+P
+Presunúť účet nahor alebo nadol: Alt+Šípka nahor, Alt+Šípka nadol</translation>
         </message>
     </context>
     <context>

@@ -2119,6 +2119,14 @@
                 <numerusform>%n 分前に更新</numerusform>
             </translation>
         </message>
+        <message>
+            <source>Checking for new mail…</source>
+            <translation>新着メールを確認しています…</translation>
+        </message>
+        <message>
+            <source>Check for new mail</source>
+            <translation>新着メールを確認</translation>
+        </message>
     </context>
     <context>
         <name>GoogleSignIn</name>
@@ -3150,34 +3158,6 @@
             <translation>挿入</translation>
         </message>
         <message>
-            <source>New mail: Ctrl+N
-Reply: Ctrl+R
-Reply all: Ctrl+Shift+R
-Forward: Ctrl+Shift+F
-Send: Ctrl+Enter
-Search: Ctrl+E
-Mark as read: Ctrl+Q
-Mark as unread: Ctrl+U
-Archive: Backspace
-Delete: Delete
-Check for new mail: F5
-Print: Ctrl+P
-Move an account up or down: Alt+Up, Alt+Down</source>
-            <translation>新規メール: Ctrl+N
-返信: Ctrl+R
-全員に返信: Ctrl+Shift+R
-転送: Ctrl+Shift+F
-送信: Ctrl+Enter
-検索: Ctrl+E
-既読にする: Ctrl+Q
-未読にする: Ctrl+U
-アーカイブ: Backspace
-削除: Delete
-新着メールを確認: F5
-印刷: Ctrl+P
-アカウントを上下に移動: Alt+Up、Alt+Down</translation>
-        </message>
-        <message>
             <source>Close</source>
             <translation>閉じる</translation>
         </message>
@@ -3344,6 +3324,38 @@ Move an account up or down: Alt+Up, Alt+Down</source>
         <message>
             <source>Always move to Other</source>
             <translation>常にその他に移動する</translation>
+        </message>
+        <message>
+            <source>Sync</source>
+            <translation>同期</translation>
+        </message>
+        <message>
+            <source>New mail: Ctrl+N
+Reply: Ctrl+R
+Reply all: Ctrl+Shift+R
+Forward: Ctrl+Shift+F
+Send: Ctrl+Enter
+Search: Ctrl+E
+Mark as read: Ctrl+Q
+Mark as unread: Ctrl+U
+Archive: Backspace
+Delete: Delete
+Check for new mail: F5, Ctrl+M
+Print: Ctrl+P
+Move an account up or down: Alt+Up, Alt+Down</source>
+            <translation>新規メール: Ctrl+N
+返信: Ctrl+R
+全員に返信: Ctrl+Shift+R
+転送: Ctrl+Shift+F
+送信: Ctrl+Enter
+検索: Ctrl+E
+既読にする: Ctrl+Q
+未読にする: Ctrl+U
+アーカイブ: Backspace
+削除: Delete
+新着メールを確認: F5, Ctrl+M
+印刷: Ctrl+P
+アカウントを上下に移動: Alt+Up、Alt+Down</translation>
         </message>
     </context>
     <context>

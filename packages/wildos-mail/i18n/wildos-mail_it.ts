@@ -2121,6 +2121,14 @@
                 <numerusform>Aggiornato %n minuti fa</numerusform>
             </translation>
         </message>
+        <message>
+            <source>Checking for new mail…</source>
+            <translation>Controllo della nuova posta…</translation>
+        </message>
+        <message>
+            <source>Check for new mail</source>
+            <translation>Controlla nuova posta</translation>
+        </message>
     </context>
     <context>
         <name>GoogleSignIn</name>
@@ -3154,34 +3162,6 @@
             <translation>Inserisci</translation>
         </message>
         <message>
-            <source>New mail: Ctrl+N
-Reply: Ctrl+R
-Reply all: Ctrl+Shift+R
-Forward: Ctrl+Shift+F
-Send: Ctrl+Enter
-Search: Ctrl+E
-Mark as read: Ctrl+Q
-Mark as unread: Ctrl+U
-Archive: Backspace
-Delete: Delete
-Check for new mail: F5
-Print: Ctrl+P
-Move an account up or down: Alt+Up, Alt+Down</source>
-            <translation>Nuovo messaggio: Ctrl+N
-Rispondi: Ctrl+R
-Rispondi a tutti: Ctrl+Maiusc+R
-Inoltra: Ctrl+Maiusc+F
-Invia: Ctrl+Invio
-Cerca: Ctrl+E
-Segna come letto: Ctrl+Q
-Segna come non letto: Ctrl+U
-Archivia: Backspace
-Elimina: Canc
-Controlla nuova posta: F5
-Stampa: Ctrl+P
-Sposta un account su o giù: Alt+Freccia su, Alt+Freccia giù</translation>
-        </message>
-        <message>
             <source>Close</source>
             <translation>Chiudi</translation>
         </message>
@@ -3348,6 +3328,38 @@ Sposta un account su o giù: Alt+Freccia su, Alt+Freccia giù</translation>
         <message>
             <source>Always move to Other</source>
             <translation>Sposta sempre in Altro</translation>
+        </message>
+        <message>
+            <source>Sync</source>
+            <translation>Sincronizza</translation>
+        </message>
+        <message>
+            <source>New mail: Ctrl+N
+Reply: Ctrl+R
+Reply all: Ctrl+Shift+R
+Forward: Ctrl+Shift+F
+Send: Ctrl+Enter
+Search: Ctrl+E
+Mark as read: Ctrl+Q
+Mark as unread: Ctrl+U
+Archive: Backspace
+Delete: Delete
+Check for new mail: F5, Ctrl+M
+Print: Ctrl+P
+Move an account up or down: Alt+Up, Alt+Down</source>
+            <translation>Nuovo messaggio: Ctrl+N
+Rispondi: Ctrl+R
+Rispondi a tutti: Ctrl+Maiusc+R
+Inoltra: Ctrl+Maiusc+F
+Invia: Ctrl+Invio
+Cerca: Ctrl+E
+Segna come letto: Ctrl+Q
+Segna come non letto: Ctrl+U
+Archivia: Backspace
+Elimina: Canc
+Controlla nuova posta: F5, Ctrl+M
+Stampa: Ctrl+P
+Sposta un account su o giù: Alt+Freccia su, Alt+Freccia giù</translation>
         </message>
     </context>
     <context>

@@ -2123,6 +2123,14 @@
                 <numerusform>Atnaujinta prieš %n min.</numerusform>
             </translation>
         </message>
+        <message>
+            <source>Checking for new mail…</source>
+            <translation>Tikrinama, ar yra naujo pašto…</translation>
+        </message>
+        <message>
+            <source>Check for new mail</source>
+            <translation>Tikrinti, ar yra naujo pašto</translation>
+        </message>
     </context>
     <context>
         <name>GoogleSignIn</name>
@@ -3158,34 +3166,6 @@
             <translation>Įterpti</translation>
         </message>
         <message>
-            <source>New mail: Ctrl+N
-Reply: Ctrl+R
-Reply all: Ctrl+Shift+R
-Forward: Ctrl+Shift+F
-Send: Ctrl+Enter
-Search: Ctrl+E
-Mark as read: Ctrl+Q
-Mark as unread: Ctrl+U
-Archive: Backspace
-Delete: Delete
-Check for new mail: F5
-Print: Ctrl+P
-Move an account up or down: Alt+Up, Alt+Down</source>
-            <translation>Naujas laiškas: Ctrl+N
-Atsakyti: Ctrl+R
-Atsakyti visiems: Ctrl+Shift+R
-Persiųsti: Ctrl+Shift+F
-Siųsti: Ctrl+Enter
-Ieškoti: Ctrl+E
-Pažymėti kaip skaitytą: Ctrl+Q
-Pažymėti kaip neskaitytą: Ctrl+U
-Archyvuoti: Backspace
-Naikinti: Delete
-Tikrinti, ar yra naujo pašto: F5
-Spausdinti: Ctrl+P
-Perkelti paskyrą aukštyn ar žemyn: Alt+Aukštyn, Alt+Žemyn</translation>
-        </message>
-        <message>
             <source>Close</source>
             <translation>Uždaryti</translation>
         </message>
@@ -3352,6 +3332,38 @@ Perkelti paskyrą aukštyn ar žemyn: Alt+Aukštyn, Alt+Žemyn</translation>
         <message>
             <source>Always move to Other</source>
             <translation>Visada perkelti į Kiti</translation>
+        </message>
+        <message>
+            <source>Sync</source>
+            <translation>Sinchronizuoti</translation>
+        </message>
+        <message>
+            <source>New mail: Ctrl+N
+Reply: Ctrl+R
+Reply all: Ctrl+Shift+R
+Forward: Ctrl+Shift+F
+Send: Ctrl+Enter
+Search: Ctrl+E
+Mark as read: Ctrl+Q
+Mark as unread: Ctrl+U
+Archive: Backspace
+Delete: Delete
+Check for new mail: F5, Ctrl+M
+Print: Ctrl+P
+Move an account up or down: Alt+Up, Alt+Down</source>
+            <translation>Naujas laiškas: Ctrl+N
+Atsakyti: Ctrl+R
+Atsakyti visiems: Ctrl+Shift+R
+Persiųsti: Ctrl+Shift+F
+Siųsti: Ctrl+Enter
+Ieškoti: Ctrl+E
+Pažymėti kaip skaitytą: Ctrl+Q
+Pažymėti kaip neskaitytą: Ctrl+U
+Archyvuoti: Backspace
+Naikinti: Delete
+Tikrinti, ar yra naujo pašto: F5, Ctrl+M
+Spausdinti: Ctrl+P
+Perkelti paskyrą aukštyn ar žemyn: Alt+Aukštyn, Alt+Žemyn</translation>
         </message>
     </context>
     <context>

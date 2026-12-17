@@ -2121,6 +2121,14 @@
                 <numerusform>Uppdaterad för %n min sedan</numerusform>
             </translation>
         </message>
+        <message>
+            <source>Checking for new mail…</source>
+            <translation>Söker efter ny e-post…</translation>
+        </message>
+        <message>
+            <source>Check for new mail</source>
+            <translation>Sök efter ny e-post</translation>
+        </message>
     </context>
     <context>
         <name>GoogleSignIn</name>
@@ -3154,34 +3162,6 @@
             <translation>Infoga</translation>
         </message>
         <message>
-            <source>New mail: Ctrl+N
-Reply: Ctrl+R
-Reply all: Ctrl+Shift+R
-Forward: Ctrl+Shift+F
-Send: Ctrl+Enter
-Search: Ctrl+E
-Mark as read: Ctrl+Q
-Mark as unread: Ctrl+U
-Archive: Backspace
-Delete: Delete
-Check for new mail: F5
-Print: Ctrl+P
-Move an account up or down: Alt+Up, Alt+Down</source>
-            <translation>Nytt e-postmeddelande: Ctrl+N
-Svara: Ctrl+R
-Svara alla: Ctrl+Skift+R
-Vidarebefordra: Ctrl+Skift+F
-Skicka: Ctrl+Retur
-Sök: Ctrl+E
-Markera som läst: Ctrl+Q
-Markera som oläst: Ctrl+U
-Arkivera: Backsteg
-Ta bort: Delete
-Sök efter ny e-post: F5
-Skriv ut: Ctrl+P
-Flytta ett konto upp eller ned: Alt+Upp, Alt+Ned</translation>
-        </message>
-        <message>
             <source>Close</source>
             <translation>Stäng</translation>
         </message>
@@ -3348,6 +3328,38 @@ Flytta ett konto upp eller ned: Alt+Upp, Alt+Ned</translation>
         <message>
             <source>Always move to Other</source>
             <translation>Flytta alltid till Övriga</translation>
+        </message>
+        <message>
+            <source>Sync</source>
+            <translation>Synkronisera</translation>
+        </message>
+        <message>
+            <source>New mail: Ctrl+N
+Reply: Ctrl+R
+Reply all: Ctrl+Shift+R
+Forward: Ctrl+Shift+F
+Send: Ctrl+Enter
+Search: Ctrl+E
+Mark as read: Ctrl+Q
+Mark as unread: Ctrl+U
+Archive: Backspace
+Delete: Delete
+Check for new mail: F5, Ctrl+M
+Print: Ctrl+P
+Move an account up or down: Alt+Up, Alt+Down</source>
+            <translation>Nytt e-postmeddelande: Ctrl+N
+Svara: Ctrl+R
+Svara alla: Ctrl+Skift+R
+Vidarebefordra: Ctrl+Skift+F
+Skicka: Ctrl+Retur
+Sök: Ctrl+E
+Markera som läst: Ctrl+Q
+Markera som oläst: Ctrl+U
+Arkivera: Backsteg
+Ta bort: Delete
+Sök efter ny e-post: F5, Ctrl+M
+Skriv ut: Ctrl+P
+Flytta ett konto upp eller ned: Alt+Upp, Alt+Ned</translation>
         </message>
     </context>
     <context>

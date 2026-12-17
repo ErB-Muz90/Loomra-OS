@@ -2121,6 +2121,14 @@
                 <numerusform>Värskendatud %n min tagasi</numerusform>
             </translation>
         </message>
+        <message>
+            <source>Checking for new mail…</source>
+            <translation>Uue meili kontrollimine…</translation>
+        </message>
+        <message>
+            <source>Check for new mail</source>
+            <translation>Kontrolli uut meili</translation>
+        </message>
     </context>
     <context>
         <name>GoogleSignIn</name>
@@ -3154,34 +3162,6 @@
             <translation>Lisa</translation>
         </message>
         <message>
-            <source>New mail: Ctrl+N
-Reply: Ctrl+R
-Reply all: Ctrl+Shift+R
-Forward: Ctrl+Shift+F
-Send: Ctrl+Enter
-Search: Ctrl+E
-Mark as read: Ctrl+Q
-Mark as unread: Ctrl+U
-Archive: Backspace
-Delete: Delete
-Check for new mail: F5
-Print: Ctrl+P
-Move an account up or down: Alt+Up, Alt+Down</source>
-            <translation>Uus meil: Ctrl+N
-Vasta: Ctrl+R
-Vasta kõigile: Ctrl+Tõstuklahv+R
-Edasta: Ctrl+Tõstuklahv+F
-Saada: Ctrl+Enter
-Otsi: Ctrl+E
-Märgi loetuks: Ctrl+Q
-Märgi lugemata: Ctrl+U
-Arhiveeri: Backspace
-Kustuta: Delete
-Kontrolli uut meili: F5
-Prindi: Ctrl+P
-Liiguta kontot üles või alla: Alt+Üles, Alt+Alla</translation>
-        </message>
-        <message>
             <source>Close</source>
             <translation>Sule</translation>
         </message>
@@ -3348,6 +3328,38 @@ Liiguta kontot üles või alla: Alt+Üles, Alt+Alla</translation>
         <message>
             <source>Always move to Other</source>
             <translation>Teisalda alati kausta Muud</translation>
+        </message>
+        <message>
+            <source>Sync</source>
+            <translation>Sünkrooni</translation>
+        </message>
+        <message>
+            <source>New mail: Ctrl+N
+Reply: Ctrl+R
+Reply all: Ctrl+Shift+R
+Forward: Ctrl+Shift+F
+Send: Ctrl+Enter
+Search: Ctrl+E
+Mark as read: Ctrl+Q
+Mark as unread: Ctrl+U
+Archive: Backspace
+Delete: Delete
+Check for new mail: F5, Ctrl+M
+Print: Ctrl+P
+Move an account up or down: Alt+Up, Alt+Down</source>
+            <translation>Uus meil: Ctrl+N
+Vasta: Ctrl+R
+Vasta kõigile: Ctrl+Tõstuklahv+R
+Edasta: Ctrl+Tõstuklahv+F
+Saada: Ctrl+Enter
+Otsi: Ctrl+E
+Märgi loetuks: Ctrl+Q
+Märgi lugemata: Ctrl+U
+Arhiveeri: Backspace
+Kustuta: Delete
+Kontrolli uut meili: F5, Ctrl+M
+Prindi: Ctrl+P
+Liiguta kontot üles või alla: Alt+Üles, Alt+Alla</translation>
         </message>
     </context>
     <context>

@@ -2121,6 +2121,14 @@
                 <numerusform>Vor %n Min. aktualisiert</numerusform>
             </translation>
         </message>
+        <message>
+            <source>Checking for new mail…</source>
+            <translation>Neue E-Mails werden abgerufen…</translation>
+        </message>
+        <message>
+            <source>Check for new mail</source>
+            <translation>Auf neue E-Mails prüfen</translation>
+        </message>
     </context>
     <context>
         <name>GoogleSignIn</name>
@@ -3154,34 +3162,6 @@
             <translation>Einfügen</translation>
         </message>
         <message>
-            <source>New mail: Ctrl+N
-Reply: Ctrl+R
-Reply all: Ctrl+Shift+R
-Forward: Ctrl+Shift+F
-Send: Ctrl+Enter
-Search: Ctrl+E
-Mark as read: Ctrl+Q
-Mark as unread: Ctrl+U
-Archive: Backspace
-Delete: Delete
-Check for new mail: F5
-Print: Ctrl+P
-Move an account up or down: Alt+Up, Alt+Down</source>
-            <translation>Neue E-Mail: Strg+N
-Antworten: Strg+R
-Allen antworten: Strg+Umschalt+R
-Weiterleiten: Strg+Umschalt+F
-Senden: Strg+Eingabe
-Suchen: Strg+E
-Als gelesen markieren: Strg+Q
-Als ungelesen markieren: Strg+U
-Archivieren: Rücktaste
-Löschen: Entf
-Auf neue E-Mails prüfen: F5
-Drucken: Strg+P
-Konto nach oben oder unten verschieben: Alt+Nach oben, Alt+Nach unten</translation>
-        </message>
-        <message>
             <source>Close</source>
             <translation>Schließen</translation>
         </message>
@@ -3348,6 +3328,38 @@ Konto nach oben oder unten verschieben: Alt+Nach oben, Alt+Nach unten</translati
         <message>
             <source>Always move to Other</source>
             <translation>Immer in Andere verschieben</translation>
+        </message>
+        <message>
+            <source>Sync</source>
+            <translation>Synchronisieren</translation>
+        </message>
+        <message>
+            <source>New mail: Ctrl+N
+Reply: Ctrl+R
+Reply all: Ctrl+Shift+R
+Forward: Ctrl+Shift+F
+Send: Ctrl+Enter
+Search: Ctrl+E
+Mark as read: Ctrl+Q
+Mark as unread: Ctrl+U
+Archive: Backspace
+Delete: Delete
+Check for new mail: F5, Ctrl+M
+Print: Ctrl+P
+Move an account up or down: Alt+Up, Alt+Down</source>
+            <translation>Neue E-Mail: Strg+N
+Antworten: Strg+R
+Allen antworten: Strg+Umschalt+R
+Weiterleiten: Strg+Umschalt+F
+Senden: Strg+Eingabe
+Suchen: Strg+E
+Als gelesen markieren: Strg+Q
+Als ungelesen markieren: Strg+U
+Archivieren: Rücktaste
+Löschen: Entf
+Auf neue E-Mails prüfen: F5, Strg+M
+Drucken: Strg+P
+Konto nach oben oder unten verschieben: Alt+Nach oben, Alt+Nach unten</translation>
         </message>
     </context>
     <context>

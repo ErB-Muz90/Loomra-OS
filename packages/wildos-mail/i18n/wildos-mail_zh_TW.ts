@@ -2119,6 +2119,14 @@
                 <numerusform>%n 分鐘前更新</numerusform>
             </translation>
         </message>
+        <message>
+            <source>Checking for new mail…</source>
+            <translation>正在檢查新郵件…</translation>
+        </message>
+        <message>
+            <source>Check for new mail</source>
+            <translation>檢查新郵件</translation>
+        </message>
     </context>
     <context>
         <name>GoogleSignIn</name>
@@ -3150,34 +3158,6 @@
             <translation>插入</translation>
         </message>
         <message>
-            <source>New mail: Ctrl+N
-Reply: Ctrl+R
-Reply all: Ctrl+Shift+R
-Forward: Ctrl+Shift+F
-Send: Ctrl+Enter
-Search: Ctrl+E
-Mark as read: Ctrl+Q
-Mark as unread: Ctrl+U
-Archive: Backspace
-Delete: Delete
-Check for new mail: F5
-Print: Ctrl+P
-Move an account up or down: Alt+Up, Alt+Down</source>
-            <translation>新增郵件：Ctrl+N
-回覆：Ctrl+R
-全部回覆：Ctrl+Shift+R
-轉寄：Ctrl+Shift+F
-傳送：Ctrl+Enter
-搜尋：Ctrl+E
-標示為已讀：Ctrl+Q
-標示為未讀：Ctrl+U
-封存：Backspace
-刪除：Delete
-檢查新郵件：F5
-列印：Ctrl+P
-上移或下移帳戶：Alt+Up、Alt+Down</translation>
-        </message>
-        <message>
             <source>Close</source>
             <translation>關閉</translation>
         </message>
@@ -3344,6 +3324,38 @@ Move an account up or down: Alt+Up, Alt+Down</source>
         <message>
             <source>Always move to Other</source>
             <translation>一律移至其他</translation>
+        </message>
+        <message>
+            <source>Sync</source>
+            <translation>同步</translation>
+        </message>
+        <message>
+            <source>New mail: Ctrl+N
+Reply: Ctrl+R
+Reply all: Ctrl+Shift+R
+Forward: Ctrl+Shift+F
+Send: Ctrl+Enter
+Search: Ctrl+E
+Mark as read: Ctrl+Q
+Mark as unread: Ctrl+U
+Archive: Backspace
+Delete: Delete
+Check for new mail: F5, Ctrl+M
+Print: Ctrl+P
+Move an account up or down: Alt+Up, Alt+Down</source>
+            <translation>新增郵件：Ctrl+N
+回覆：Ctrl+R
+全部回覆：Ctrl+Shift+R
+轉寄：Ctrl+Shift+F
+傳送：Ctrl+Enter
+搜尋：Ctrl+E
+標示為已讀：Ctrl+Q
+標示為未讀：Ctrl+U
+封存：Backspace
+刪除：Delete
+檢查新郵件：F5, Ctrl+M
+列印：Ctrl+P
+上移或下移帳戶：Alt+Up、Alt+Down</translation>
         </message>
     </context>
     <context>

@@ -2121,6 +2121,14 @@
                 <numerusform>Päivitetty %n min sitten</numerusform>
             </translation>
         </message>
+        <message>
+            <source>Checking for new mail…</source>
+            <translation>Tarkistetaan uutta sähköpostia…</translation>
+        </message>
+        <message>
+            <source>Check for new mail</source>
+            <translation>Tarkista uusi sähköposti</translation>
+        </message>
     </context>
     <context>
         <name>GoogleSignIn</name>
@@ -3154,34 +3162,6 @@
             <translation>Lisää</translation>
         </message>
         <message>
-            <source>New mail: Ctrl+N
-Reply: Ctrl+R
-Reply all: Ctrl+Shift+R
-Forward: Ctrl+Shift+F
-Send: Ctrl+Enter
-Search: Ctrl+E
-Mark as read: Ctrl+Q
-Mark as unread: Ctrl+U
-Archive: Backspace
-Delete: Delete
-Check for new mail: F5
-Print: Ctrl+P
-Move an account up or down: Alt+Up, Alt+Down</source>
-            <translation>Uusi viesti: Ctrl+N
-Vastaa: Ctrl+R
-Vastaa kaikille: Ctrl+Vaihto+R
-Välitä: Ctrl+Vaihto+F
-Lähetä: Ctrl+Enter
-Hae: Ctrl+E
-Merkitse luetuksi: Ctrl+Q
-Merkitse lukemattomaksi: Ctrl+U
-Arkistoi: Askelpalautin
-Poista: Delete
-Tarkista uusi sähköposti: F5
-Tulosta: Ctrl+P
-Siirrä tiliä ylös tai alas: Alt+Ylös, Alt+Alas</translation>
-        </message>
-        <message>
             <source>Close</source>
             <translation>Sulje</translation>
         </message>
@@ -3348,6 +3328,38 @@ Siirrä tiliä ylös tai alas: Alt+Ylös, Alt+Alas</translation>
         <message>
             <source>Always move to Other</source>
             <translation>Siirrä aina Muihin</translation>
+        </message>
+        <message>
+            <source>Sync</source>
+            <translation>Synkronoi</translation>
+        </message>
+        <message>
+            <source>New mail: Ctrl+N
+Reply: Ctrl+R
+Reply all: Ctrl+Shift+R
+Forward: Ctrl+Shift+F
+Send: Ctrl+Enter
+Search: Ctrl+E
+Mark as read: Ctrl+Q
+Mark as unread: Ctrl+U
+Archive: Backspace
+Delete: Delete
+Check for new mail: F5, Ctrl+M
+Print: Ctrl+P
+Move an account up or down: Alt+Up, Alt+Down</source>
+            <translation>Uusi viesti: Ctrl+N
+Vastaa: Ctrl+R
+Vastaa kaikille: Ctrl+Vaihto+R
+Välitä: Ctrl+Vaihto+F
+Lähetä: Ctrl+Enter
+Hae: Ctrl+E
+Merkitse luetuksi: Ctrl+Q
+Merkitse lukemattomaksi: Ctrl+U
+Arkistoi: Askelpalautin
+Poista: Delete
+Tarkista uusi sähköposti: F5, Ctrl+M
+Tulosta: Ctrl+P
+Siirrä tiliä ylös tai alas: Alt+Ylös, Alt+Alas</translation>
         </message>
     </context>
     <context>

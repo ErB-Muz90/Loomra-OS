@@ -2121,6 +2121,14 @@
                 <numerusform>Atualizado há %n min</numerusform>
             </translation>
         </message>
+        <message>
+            <source>Checking for new mail…</source>
+            <translation>Verificando novos emails…</translation>
+        </message>
+        <message>
+            <source>Check for new mail</source>
+            <translation>Verificar novos emails</translation>
+        </message>
     </context>
     <context>
         <name>GoogleSignIn</name>
@@ -3154,34 +3162,6 @@
             <translation>Inserir</translation>
         </message>
         <message>
-            <source>New mail: Ctrl+N
-Reply: Ctrl+R
-Reply all: Ctrl+Shift+R
-Forward: Ctrl+Shift+F
-Send: Ctrl+Enter
-Search: Ctrl+E
-Mark as read: Ctrl+Q
-Mark as unread: Ctrl+U
-Archive: Backspace
-Delete: Delete
-Check for new mail: F5
-Print: Ctrl+P
-Move an account up or down: Alt+Up, Alt+Down</source>
-            <translation>Novo email: Ctrl+N
-Responder: Ctrl+R
-Responder a todos: Ctrl+Shift+R
-Encaminhar: Ctrl+Shift+F
-Enviar: Ctrl+Enter
-Pesquisar: Ctrl+E
-Marcar como lido: Ctrl+Q
-Marcar como não lido: Ctrl+U
-Arquivar: Backspace
-Excluir: Delete
-Verificar novos emails: F5
-Imprimir: Ctrl+P
-Mover uma conta para cima ou para baixo: Alt+Acima, Alt+Abaixo</translation>
-        </message>
-        <message>
             <source>Close</source>
             <translation>Fechar</translation>
         </message>
@@ -3348,6 +3328,38 @@ Mover uma conta para cima ou para baixo: Alt+Acima, Alt+Abaixo</translation>
         <message>
             <source>Always move to Other</source>
             <translation>Sempre mover para Outros</translation>
+        </message>
+        <message>
+            <source>Sync</source>
+            <translation>Sincronizar</translation>
+        </message>
+        <message>
+            <source>New mail: Ctrl+N
+Reply: Ctrl+R
+Reply all: Ctrl+Shift+R
+Forward: Ctrl+Shift+F
+Send: Ctrl+Enter
+Search: Ctrl+E
+Mark as read: Ctrl+Q
+Mark as unread: Ctrl+U
+Archive: Backspace
+Delete: Delete
+Check for new mail: F5, Ctrl+M
+Print: Ctrl+P
+Move an account up or down: Alt+Up, Alt+Down</source>
+            <translation>Novo email: Ctrl+N
+Responder: Ctrl+R
+Responder a todos: Ctrl+Shift+R
+Encaminhar: Ctrl+Shift+F
+Enviar: Ctrl+Enter
+Pesquisar: Ctrl+E
+Marcar como lido: Ctrl+Q
+Marcar como não lido: Ctrl+U
+Arquivar: Backspace
+Excluir: Delete
+Verificar novos emails: F5, Ctrl+M
+Imprimir: Ctrl+P
+Mover uma conta para cima ou para baixo: Alt+Acima, Alt+Abaixo</translation>
         </message>
     </context>
     <context>

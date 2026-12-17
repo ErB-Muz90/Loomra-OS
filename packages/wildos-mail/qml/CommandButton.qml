@@ -16,6 +16,12 @@ T.AbstractButton {
     property real iconSize: 17
     // Turns the icon while a sync runs, as the Updates icon does.
     property bool spinning: false
+    // Its width with the name showing, even while only the icon does, and
+    // with only the icon: what Mail's ribbon measures to decide which names
+    // fit. A button that folds first loses its name before the others.
+    readonly property real labelledWidth: text.length > 0 ? (iconName.length > 0 ? iconSize + row.spacing : 0) + label.implicitWidth + 20 : implicitWidth
+    property bool foldsFirst: false
+    readonly property real foldedWidth: foldsFirst ? 34 : labelledWidth
 
     implicitHeight: 34
     implicitWidth: iconOnly ? 34 : row.implicitWidth + 20
@@ -95,6 +101,7 @@ T.AbstractButton {
             }
 
             Text {
+                id: label
                 anchors.verticalCenter: parent.verticalCenter
                 visible: !control.iconOnly
                 text: control.text

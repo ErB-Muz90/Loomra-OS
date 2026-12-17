@@ -80,9 +80,14 @@ UI.AppWindow {
     // it across the window, and its back arrow returns to the list.
     readonly property bool narrow: width < 900
     property bool foldersOpen: false
-    // Below 1300px the ribbon's commands show only their icons, with their
-    // names as hover labels, rather than running off its end.
-    readonly property bool ribbonIcons: width < 1300
+    // When the ribbon's commands no longer fit with their names, the less
+    // used ones show only their icons, with their names as hover labels, and
+    // then all of them do, rather than running off its end as Sync did.
+    // Measured rather than set by the window's width, as the names are far
+    // longer in some languages.
+    readonly property real ribbonRoom: ribbonCard.width - 20 - syncButton.labelledWidth
+    readonly property bool ribbonFolded: homeCommands.labelledWidth > ribbonRoom
+    readonly property bool ribbonIcons: homeCommands.foldedWidth > ribbonRoom
     property bool readingOpen: false
     onNarrowChanged: foldersOpen = false
 
@@ -532,8 +537,9 @@ UI.AppWindow {
         sequence: "Ctrl+E"
         onActivated: search.forceActiveFocus()
     }
+    // F9 and Ctrl+M are Outlook's Send/Receive.
     Shortcut {
-        sequence: "F5"
+        sequences: ["F5", "F9", "Ctrl+M"]
         enabled: window.section === "mail"
         onActivated: MailEngine.refresh()
     }
@@ -1075,6 +1081,7 @@ UI.AppWindow {
                     }
 
                     Rectangle {
+                        id: ribbonCard
                         Layout.fillWidth: true
                         implicitHeight: 46
                         radius: UI.Style.radiusPanel
@@ -1085,14 +1092,36 @@ UI.AppWindow {
 
                         // Home
                         RowLayout {
+                            id: homeCommands
+                            // The row's width with every name showing, and with
+                            // the names that fold first gone, for window.ribbonFolded
+                            // and window.ribbonIcons. Rounded up per item, as
+                            // the layout does.
+                            readonly property real labelledWidth: measure(false)
+                            readonly property real foldedWidth: measure(true)
+                            function measure(folded) {
+                                let w = 0;
+                                let shown = 0;
+                                for (const c of children) {
+                                    if (c.visible) {
+                                        w += Math.ceil((folded ? c.foldedWidth : c.labelledWidth) ?? c.implicitWidth);
+                                        shown++;
+                                    }
+                                }
+                                return w + Math.max(0, shown - 1) * spacing;
+                            }
                             visible: !window.composing && tabs.current === "home"
-                            anchors.fill: parent
+                            anchors.left: parent.left
+                            anchors.top: parent.top
+                            anchors.bottom: parent.bottom
+                            anchors.right: syncButton.left
                             anchors.leftMargin: 8
-                            anchors.rightMargin: 8
+                            anchors.rightMargin: 4
                             spacing: 2
 
-
                             UI.Button {
+                                readonly property real labelledWidth: implicitWidth + 6
+                                readonly property real foldedWidth: labelledWidth
                                 kind: "primary"
                                 size: "small"
                                 text: qsTr("New mail")
@@ -1117,19 +1146,14 @@ UI.AppWindow {
                             }
                             CommandButton {
                                 visible: !window.narrow
-                                iconOnly: window.ribbonIcons
+                                iconOnly: window.ribbonFolded
+                                foldsFirst: true
                                 text: MailEngine.folderRole === "junk" ? qsTr("Not junk") : qsTr("Report")
                                 iconName: "report"
                                 enabled: MailEngine.selection.length > 0
                                 onClicked: MailEngine.folderRole === "junk" ? MailEngine.notJunk(MailEngine.selected) : MailEngine.junkKeys(MailEngine.selection)
                             }
-                            Rectangle {
-                                implicitWidth: 1
-                                implicitHeight: 22
-                                Layout.leftMargin: 6
-                                Layout.rightMargin: 6
-                                color: UI.Style.borderSubtle
-                            }
+                            RibbonDivider {}
                             CommandButton {
                                 id: moveButton
                                 iconOnly: window.ribbonIcons
@@ -1138,13 +1162,7 @@ UI.AppWindow {
                                 enabled: MailEngine.selection.length > 0
                                 onClicked: moveMenu.openFor(moveButton)
                             }
-                            Rectangle {
-                                implicitWidth: 1
-                                implicitHeight: 22
-                                Layout.leftMargin: 6
-                                Layout.rightMargin: 6
-                                color: UI.Style.borderSubtle
-                            }
+                            RibbonDivider {}
                             CommandButton {
                                 iconOnly: window.ribbonIcons
                                 text: qsTr("Reply")
@@ -1154,7 +1172,8 @@ UI.AppWindow {
                             }
                             CommandButton {
                                 visible: !window.narrow
-                                iconOnly: window.ribbonIcons
+                                iconOnly: window.ribbonFolded
+                                foldsFirst: true
                                 text: qsTr("Reply all")
                                 iconName: "reply-all"
                                 enabled: MailEngine.selection.length > 0
@@ -1162,29 +1181,26 @@ UI.AppWindow {
                             }
                             CommandButton {
                                 visible: !window.narrow
-                                iconOnly: window.ribbonIcons
+                                iconOnly: window.ribbonFolded
+                                foldsFirst: true
                                 text: qsTr("Forward")
                                 iconName: "forward"
                                 enabled: MailEngine.selection.length > 0
                                 onClicked: window.reply("forward")
                             }
-                            Rectangle {
-                                implicitWidth: 1
-                                implicitHeight: 22
-                                Layout.leftMargin: 6
-                                Layout.rightMargin: 6
-                                color: UI.Style.borderSubtle
-                            }
+                            RibbonDivider {}
                             CommandButton {
                                 visible: !window.narrow
-                                iconOnly: window.ribbonIcons
+                                iconOnly: window.ribbonFolded
+                                foldsFirst: true
                                 text: qsTr("Read or unread")
                                 iconName: "read-unread"
                                 enabled: MailEngine.selection.length > 0
                                 onClicked: window.toggleReadSelection()
                             }
                             CommandButton {
-                                iconOnly: window.ribbonIcons
+                                iconOnly: window.ribbonFolded
+                                foldsFirst: true
                                 text: qsTr("Flag")
                                 iconName: "flag"
                                 enabled: MailEngine.selection.length > 0
@@ -1192,7 +1208,8 @@ UI.AppWindow {
                             }
                             CommandButton {
                                 visible: !window.narrow
-                                iconOnly: window.ribbonIcons
+                                iconOnly: window.ribbonFolded
+                                foldsFirst: true
                                 text: qsTr("Pin")
                                 iconName: "pin"
                                 enabled: MailEngine.selection.length > 0
@@ -1200,7 +1217,8 @@ UI.AppWindow {
                             }
                             CommandButton {
                                 visible: !window.narrow
-                                iconOnly: window.ribbonIcons
+                                iconOnly: window.ribbonFolded
+                                foldsFirst: true
                                 text: qsTr("Categorise")
                                 iconName: "tag"
                                 enabled: MailEngine.selection.length > 0
@@ -1208,7 +1226,8 @@ UI.AppWindow {
                             }
                             CommandButton {
                                 visible: !window.narrow
-                                iconOnly: window.ribbonIcons
+                                iconOnly: window.ribbonFolded
+                                foldsFirst: true
                                 text: qsTr("Snooze")
                                 iconName: "clock"
                                 enabled: MailEngine.selection.length > 0
@@ -1228,7 +1247,8 @@ UI.AppWindow {
                             CommandButton {
                                 id: quickStepsButton
                                 visible: !window.narrow
-                                iconOnly: window.ribbonIcons
+                                iconOnly: window.ribbonFolded
+                                foldsFirst: true
                                 text: qsTr("Quick steps")
                                 iconName: "bolt"
                                 menu: quickStepsMenu
@@ -1236,13 +1256,22 @@ UI.AppWindow {
                             Item {
                                 Layout.fillWidth: true
                             }
-                            CommandButton {
-                                iconOnly: true
-                                iconName: "refresh"
-                                tip: qsTr("Check for new mail")
-                                spinning: MailEngine.syncing
-                                onClicked: MailEngine.refresh()
-                            }
+                        }
+
+                        // Outside the row, so however little room is left
+                        // checking for mail never falls off its end.
+                        CommandButton {
+                            id: syncButton
+                            visible: homeCommands.visible
+                            anchors.right: parent.right
+                            anchors.rightMargin: 8
+                            anchors.verticalCenter: parent.verticalCenter
+                            iconOnly: window.ribbonIcons
+                            text: qsTr("Sync")
+                            tip: qsTr("Check for new mail")
+                            iconName: "refresh"
+                            spinning: MailEngine.syncing
+                            onClicked: MailEngine.refresh()
                         }
 
                         // View
@@ -2222,7 +2251,7 @@ UI.AppWindow {
     UI.Dialog {
         id: shortcutsDialog
         title: qsTr("Keyboard shortcuts")
-        text: qsTr("New mail: Ctrl+N\nReply: Ctrl+R\nReply all: Ctrl+Shift+R\nForward: Ctrl+Shift+F\nSend: Ctrl+Enter\nSearch: Ctrl+E\nMark as read: Ctrl+Q\nMark as unread: Ctrl+U\nArchive: Backspace\nDelete: Delete\nCheck for new mail: F5\nPrint: Ctrl+P\nMove an account up or down: Alt+Up, Alt+Down")
+        text: qsTr("New mail: Ctrl+N\nReply: Ctrl+R\nReply all: Ctrl+Shift+R\nForward: Ctrl+Shift+F\nSend: Ctrl+Enter\nSearch: Ctrl+E\nMark as read: Ctrl+Q\nMark as unread: Ctrl+U\nArchive: Backspace\nDelete: Delete\nCheck for new mail: F5, Ctrl+M\nPrint: Ctrl+P\nMove an account up or down: Alt+Up, Alt+Down")
         buttons: [
             UI.Button {
                 kind: "primary"

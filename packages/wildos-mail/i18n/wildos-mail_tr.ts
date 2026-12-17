@@ -2119,6 +2119,14 @@
                 <numerusform>%n dk önce güncellendi</numerusform>
             </translation>
         </message>
+        <message>
+            <source>Checking for new mail…</source>
+            <translation>Yeni posta denetleniyor…</translation>
+        </message>
+        <message>
+            <source>Check for new mail</source>
+            <translation>Yeni postayı denetle</translation>
+        </message>
     </context>
     <context>
         <name>GoogleSignIn</name>
@@ -3150,34 +3158,6 @@
             <translation>Ekle</translation>
         </message>
         <message>
-            <source>New mail: Ctrl+N
-Reply: Ctrl+R
-Reply all: Ctrl+Shift+R
-Forward: Ctrl+Shift+F
-Send: Ctrl+Enter
-Search: Ctrl+E
-Mark as read: Ctrl+Q
-Mark as unread: Ctrl+U
-Archive: Backspace
-Delete: Delete
-Check for new mail: F5
-Print: Ctrl+P
-Move an account up or down: Alt+Up, Alt+Down</source>
-            <translation>Yeni posta: Ctrl+N
-Yanıtla: Ctrl+R
-Tümünü yanıtla: Ctrl+Shift+R
-İlet: Ctrl+Shift+F
-Gönder: Ctrl+Enter
-Ara: Ctrl+E
-Okundu olarak işaretle: Ctrl+Q
-Okunmadı olarak işaretle: Ctrl+U
-Arşivle: Backspace
-Sil: Delete
-Yeni postayı denetle: F5
-Yazdır: Ctrl+P
-Hesabı yukarı ya da aşağı taşı: Alt+Yukarı, Alt+Aşağı</translation>
-        </message>
-        <message>
             <source>Close</source>
             <translation>Kapat</translation>
         </message>
@@ -3344,6 +3324,38 @@ Hesabı yukarı ya da aşağı taşı: Alt+Yukarı, Alt+Aşağı</translation>
         <message>
             <source>Always move to Other</source>
             <translation>Her zaman Diğer'e taşı</translation>
+        </message>
+        <message>
+            <source>Sync</source>
+            <translation>Eşitle</translation>
+        </message>
+        <message>
+            <source>New mail: Ctrl+N
+Reply: Ctrl+R
+Reply all: Ctrl+Shift+R
+Forward: Ctrl+Shift+F
+Send: Ctrl+Enter
+Search: Ctrl+E
+Mark as read: Ctrl+Q
+Mark as unread: Ctrl+U
+Archive: Backspace
+Delete: Delete
+Check for new mail: F5, Ctrl+M
+Print: Ctrl+P
+Move an account up or down: Alt+Up, Alt+Down</source>
+            <translation>Yeni posta: Ctrl+N
+Yanıtla: Ctrl+R
+Tümünü yanıtla: Ctrl+Shift+R
+İlet: Ctrl+Shift+F
+Gönder: Ctrl+Enter
+Ara: Ctrl+E
+Okundu olarak işaretle: Ctrl+Q
+Okunmadı olarak işaretle: Ctrl+U
+Arşivle: Backspace
+Sil: Delete
+Yeni postayı denetle: F5, Ctrl+M
+Yazdır: Ctrl+P
+Hesabı yukarı ya da aşağı taşı: Alt+Yukarı, Alt+Aşağı</translation>
         </message>
     </context>
     <context>

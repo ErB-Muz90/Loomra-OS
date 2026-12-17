@@ -464,7 +464,7 @@ Item {
 
         // Whether the mail is up to date, as Outlook's status bar says it:
         // an account that can't be reached, or when the servers were last
-        // heard from.
+        // heard from. Clicking it checks now, as the ribbon's Sync does.
         UI.Label {
             id: freshness
             Layout.fillWidth: true
@@ -475,6 +475,9 @@ Item {
             property date now: new Date()
             readonly property var unreachable: MailEngine.problems.filter(p => p.kind === "unreachable")
             text: {
+                if (MailEngine.syncing) {
+                    return qsTr("Checking for new mail…");
+                }
                 if (unreachable.length > 0) {
                     return qsTr("Can't reach %1").arg(unreachable[0].name);
                 }
@@ -486,8 +489,28 @@ Item {
                 return minutes < 1 ? qsTr("Updated just now") : qsTr("Updated %n min ago", "", minutes);
             }
             size: 12
-            color: unreachable.length > 0 ? UI.Style.danger : UI.Style.inkMuted
+            color: unreachable.length > 0 && !MailEngine.syncing ? UI.Style.danger : freshnessMouse.containsMouse ? UI.Style.ink : UI.Style.inkMuted
+            font.underline: freshnessMouse.containsMouse
             elide: Text.ElideRight
+            Accessible.role: Accessible.Button
+            Accessible.name: text
+            Accessible.description: qsTr("Check for new mail")
+            Accessible.onPressAction: MailEngine.refresh()
+
+            MouseArea {
+                id: freshnessMouse
+                // Only as wide as the words, so the empty end of the line
+                // isn't a button.
+                width: Math.min(parent.width, parent.implicitWidth)
+                height: parent.height
+                hoverEnabled: true
+                cursorShape: Qt.PointingHandCursor
+                onClicked: MailEngine.refresh()
+            }
+            UI.Tooltip {
+                visible: freshnessMouse.containsMouse && !MailEngine.syncing
+                text: qsTr("Check for new mail")
+            }
 
             Timer {
                 interval: 30 * 1000

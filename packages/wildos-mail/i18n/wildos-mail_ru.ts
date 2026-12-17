@@ -2123,6 +2123,14 @@
                 <numerusform>Обновлено %n мин. назад</numerusform>
             </translation>
         </message>
+        <message>
+            <source>Checking for new mail…</source>
+            <translation>Проверка новой почты…</translation>
+        </message>
+        <message>
+            <source>Check for new mail</source>
+            <translation>Проверить новую почту</translation>
+        </message>
     </context>
     <context>
         <name>GoogleSignIn</name>
@@ -3158,34 +3166,6 @@
             <translation>Вставить</translation>
         </message>
         <message>
-            <source>New mail: Ctrl+N
-Reply: Ctrl+R
-Reply all: Ctrl+Shift+R
-Forward: Ctrl+Shift+F
-Send: Ctrl+Enter
-Search: Ctrl+E
-Mark as read: Ctrl+Q
-Mark as unread: Ctrl+U
-Archive: Backspace
-Delete: Delete
-Check for new mail: F5
-Print: Ctrl+P
-Move an account up or down: Alt+Up, Alt+Down</source>
-            <translation>Новое письмо: Ctrl+N
-Ответить: Ctrl+R
-Ответить всем: Ctrl+Shift+R
-Переслать: Ctrl+Shift+F
-Отправить: Ctrl+Enter
-Поиск: Ctrl+E
-Пометить как прочитанное: Ctrl+Q
-Пометить как непрочитанное: Ctrl+U
-В архив: Backspace
-Удалить: Delete
-Проверить новую почту: F5
-Печать: Ctrl+P
-Переместить учётную запись вверх или вниз: Alt+Up, Alt+Down</translation>
-        </message>
-        <message>
             <source>Close</source>
             <translation>Закрыть</translation>
         </message>
@@ -3352,6 +3332,38 @@ Move an account up or down: Alt+Up, Alt+Down</source>
         <message>
             <source>Always move to Other</source>
             <translation>Всегда перемещать в Другие</translation>
+        </message>
+        <message>
+            <source>Sync</source>
+            <translation>Синхронизировать</translation>
+        </message>
+        <message>
+            <source>New mail: Ctrl+N
+Reply: Ctrl+R
+Reply all: Ctrl+Shift+R
+Forward: Ctrl+Shift+F
+Send: Ctrl+Enter
+Search: Ctrl+E
+Mark as read: Ctrl+Q
+Mark as unread: Ctrl+U
+Archive: Backspace
+Delete: Delete
+Check for new mail: F5, Ctrl+M
+Print: Ctrl+P
+Move an account up or down: Alt+Up, Alt+Down</source>
+            <translation>Новое письмо: Ctrl+N
+Ответить: Ctrl+R
+Ответить всем: Ctrl+Shift+R
+Переслать: Ctrl+Shift+F
+Отправить: Ctrl+Enter
+Поиск: Ctrl+E
+Пометить как прочитанное: Ctrl+Q
+Пометить как непрочитанное: Ctrl+U
+В архив: Backspace
+Удалить: Delete
+Проверить новую почту: F5, Ctrl+M
+Печать: Ctrl+P
+Переместить учётную запись вверх или вниз: Alt+Up, Alt+Down</translation>
         </message>
     </context>
     <context>

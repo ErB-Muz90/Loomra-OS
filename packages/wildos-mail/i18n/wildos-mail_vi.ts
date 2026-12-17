@@ -2119,6 +2119,14 @@
                 <numerusform>Đã cập nhật %n phút trước</numerusform>
             </translation>
         </message>
+        <message>
+            <source>Checking for new mail…</source>
+            <translation>Đang kiểm tra thư mới…</translation>
+        </message>
+        <message>
+            <source>Check for new mail</source>
+            <translation>Kiểm tra thư mới</translation>
+        </message>
     </context>
     <context>
         <name>GoogleSignIn</name>
@@ -3150,34 +3158,6 @@
             <translation>Chèn</translation>
         </message>
         <message>
-            <source>New mail: Ctrl+N
-Reply: Ctrl+R
-Reply all: Ctrl+Shift+R
-Forward: Ctrl+Shift+F
-Send: Ctrl+Enter
-Search: Ctrl+E
-Mark as read: Ctrl+Q
-Mark as unread: Ctrl+U
-Archive: Backspace
-Delete: Delete
-Check for new mail: F5
-Print: Ctrl+P
-Move an account up or down: Alt+Up, Alt+Down</source>
-            <translation>Thư mới: Ctrl+N
-Trả lời: Ctrl+R
-Trả lời tất cả: Ctrl+Shift+R
-Chuyển tiếp: Ctrl+Shift+F
-Gửi: Ctrl+Enter
-Tìm kiếm: Ctrl+E
-Đánh dấu là đã đọc: Ctrl+Q
-Đánh dấu là chưa đọc: Ctrl+U
-Lưu trữ: Backspace
-Xóa: Delete
-Kiểm tra thư mới: F5
-In: Ctrl+P
-Di chuyển tài khoản lên hoặc xuống: Alt+Up, Alt+Down</translation>
-        </message>
-        <message>
             <source>Close</source>
             <translation>Đóng</translation>
         </message>
@@ -3344,6 +3324,38 @@ Di chuyển tài khoản lên hoặc xuống: Alt+Up, Alt+Down</translation>
         <message>
             <source>Always move to Other</source>
             <translation>Luôn chuyển đến Khác</translation>
+        </message>
+        <message>
+            <source>Sync</source>
+            <translation>Đồng bộ</translation>
+        </message>
+        <message>
+            <source>New mail: Ctrl+N
+Reply: Ctrl+R
+Reply all: Ctrl+Shift+R
+Forward: Ctrl+Shift+F
+Send: Ctrl+Enter
+Search: Ctrl+E
+Mark as read: Ctrl+Q
+Mark as unread: Ctrl+U
+Archive: Backspace
+Delete: Delete
+Check for new mail: F5, Ctrl+M
+Print: Ctrl+P
+Move an account up or down: Alt+Up, Alt+Down</source>
+            <translation>Thư mới: Ctrl+N
+Trả lời: Ctrl+R
+Trả lời tất cả: Ctrl+Shift+R
+Chuyển tiếp: Ctrl+Shift+F
+Gửi: Ctrl+Enter
+Tìm kiếm: Ctrl+E
+Đánh dấu là đã đọc: Ctrl+Q
+Đánh dấu là chưa đọc: Ctrl+U
+Lưu trữ: Backspace
+Xóa: Delete
+Kiểm tra thư mới: F5, Ctrl+M
+In: Ctrl+P
+Di chuyển tài khoản lên hoặc xuống: Alt+Up, Alt+Down</translation>
         </message>
     </context>
     <context>

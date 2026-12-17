@@ -2119,6 +2119,14 @@
                 <numerusform>Frissítve %n perccel ezelőtt</numerusform>
             </translation>
         </message>
+        <message>
+            <source>Checking for new mail…</source>
+            <translation>Új levelek keresése…</translation>
+        </message>
+        <message>
+            <source>Check for new mail</source>
+            <translation>Új levelek keresése</translation>
+        </message>
     </context>
     <context>
         <name>GoogleSignIn</name>
@@ -3150,34 +3158,6 @@
             <translation>Beszúrás</translation>
         </message>
         <message>
-            <source>New mail: Ctrl+N
-Reply: Ctrl+R
-Reply all: Ctrl+Shift+R
-Forward: Ctrl+Shift+F
-Send: Ctrl+Enter
-Search: Ctrl+E
-Mark as read: Ctrl+Q
-Mark as unread: Ctrl+U
-Archive: Backspace
-Delete: Delete
-Check for new mail: F5
-Print: Ctrl+P
-Move an account up or down: Alt+Up, Alt+Down</source>
-            <translation>Új levél: Ctrl+N
-Válasz: Ctrl+R
-Válasz mindenkinek: Ctrl+Shift+R
-Továbbítás: Ctrl+Shift+F
-Küldés: Ctrl+Enter
-Keresés: Ctrl+E
-Megjelölés olvasottként: Ctrl+Q
-Megjelölés olvasatlanként: Ctrl+U
-Archiválás: Backspace
-Törlés: Delete
-Új levelek keresése: F5
-Nyomtatás: Ctrl+P
-Fiók mozgatása fel vagy le: Alt+Fel, Alt+Le</translation>
-        </message>
-        <message>
             <source>Close</source>
             <translation>Bezárás</translation>
         </message>
@@ -3344,6 +3324,38 @@ Fiók mozgatása fel vagy le: Alt+Fel, Alt+Le</translation>
         <message>
             <source>Always move to Other</source>
             <translation>Mindig áthelyezés az Egyéb közé</translation>
+        </message>
+        <message>
+            <source>Sync</source>
+            <translation>Szinkronizálás</translation>
+        </message>
+        <message>
+            <source>New mail: Ctrl+N
+Reply: Ctrl+R
+Reply all: Ctrl+Shift+R
+Forward: Ctrl+Shift+F
+Send: Ctrl+Enter
+Search: Ctrl+E
+Mark as read: Ctrl+Q
+Mark as unread: Ctrl+U
+Archive: Backspace
+Delete: Delete
+Check for new mail: F5, Ctrl+M
+Print: Ctrl+P
+Move an account up or down: Alt+Up, Alt+Down</source>
+            <translation>Új levél: Ctrl+N
+Válasz: Ctrl+R
+Válasz mindenkinek: Ctrl+Shift+R
+Továbbítás: Ctrl+Shift+F
+Küldés: Ctrl+Enter
+Keresés: Ctrl+E
+Megjelölés olvasottként: Ctrl+Q
+Megjelölés olvasatlanként: Ctrl+U
+Archiválás: Backspace
+Törlés: Delete
+Új levelek keresése: F5, Ctrl+M
+Nyomtatás: Ctrl+P
+Fiók mozgatása fel vagy le: Alt+Fel, Alt+Le</translation>
         </message>
     </context>
     <context>

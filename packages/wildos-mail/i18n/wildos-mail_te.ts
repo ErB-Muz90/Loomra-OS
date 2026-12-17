@@ -2121,6 +2121,14 @@
                 <numerusform>%n నిమిషాల క్రితం అప్‌డేట్ చేయబడింది</numerusform>
             </translation>
         </message>
+        <message>
+            <source>Checking for new mail…</source>
+            <translation>కొత్త మెయిల్ కోసం తనిఖీ చేస్తోంది…</translation>
+        </message>
+        <message>
+            <source>Check for new mail</source>
+            <translation>కొత్త మెయిల్ కోసం తనిఖీ చేయి</translation>
+        </message>
     </context>
     <context>
         <name>GoogleSignIn</name>
@@ -3154,34 +3162,6 @@
             <translation>చొప్పించు</translation>
         </message>
         <message>
-            <source>New mail: Ctrl+N
-Reply: Ctrl+R
-Reply all: Ctrl+Shift+R
-Forward: Ctrl+Shift+F
-Send: Ctrl+Enter
-Search: Ctrl+E
-Mark as read: Ctrl+Q
-Mark as unread: Ctrl+U
-Archive: Backspace
-Delete: Delete
-Check for new mail: F5
-Print: Ctrl+P
-Move an account up or down: Alt+Up, Alt+Down</source>
-            <translation>కొత్త మెయిల్: Ctrl+N
-ప్రత్యుత్తరం: Ctrl+R
-అందరికీ ప్రత్యుత్తరం: Ctrl+Shift+R
-ఫార్వర్డ్: Ctrl+Shift+F
-పంపు: Ctrl+Enter
-శోధన: Ctrl+E
-చదివినదిగా గుర్తించు: Ctrl+Q
-చదవనిదిగా గుర్తించు: Ctrl+U
-ఆర్కైవ్: Backspace
-తొలగించు: Delete
-కొత్త మెయిల్ కోసం తనిఖీ: F5
-ప్రింట్: Ctrl+P
-ఖాతాను పైకి లేదా కిందికి జరపండి: Alt+Up, Alt+Down</translation>
-        </message>
-        <message>
             <source>Close</source>
             <translation>మూసివేయి</translation>
         </message>
@@ -3348,6 +3328,38 @@ Move an account up or down: Alt+Up, Alt+Down</source>
         <message>
             <source>Always move to Other</source>
             <translation>ఎల్లప్పుడూ ఇతరకు తరలించు</translation>
+        </message>
+        <message>
+            <source>Sync</source>
+            <translation>సింక్</translation>
+        </message>
+        <message>
+            <source>New mail: Ctrl+N
+Reply: Ctrl+R
+Reply all: Ctrl+Shift+R
+Forward: Ctrl+Shift+F
+Send: Ctrl+Enter
+Search: Ctrl+E
+Mark as read: Ctrl+Q
+Mark as unread: Ctrl+U
+Archive: Backspace
+Delete: Delete
+Check for new mail: F5, Ctrl+M
+Print: Ctrl+P
+Move an account up or down: Alt+Up, Alt+Down</source>
+            <translation>కొత్త మెయిల్: Ctrl+N
+ప్రత్యుత్తరం: Ctrl+R
+అందరికీ ప్రత్యుత్తరం: Ctrl+Shift+R
+ఫార్వర్డ్: Ctrl+Shift+F
+పంపు: Ctrl+Enter
+శోధన: Ctrl+E
+చదివినదిగా గుర్తించు: Ctrl+Q
+చదవనిదిగా గుర్తించు: Ctrl+U
+ఆర్కైవ్: Backspace
+తొలగించు: Delete
+కొత్త మెయిల్ కోసం తనిఖీ: F5, Ctrl+M
+ప్రింట్: Ctrl+P
+ఖాతాను పైకి లేదా కిందికి జరపండి: Alt+Up, Alt+Down</translation>
         </message>
     </context>
     <context>

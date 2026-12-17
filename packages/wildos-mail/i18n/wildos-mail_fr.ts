@@ -2121,6 +2121,14 @@
                 <numerusform>Mis à jour il y a %n min</numerusform>
             </translation>
         </message>
+        <message>
+            <source>Checking for new mail…</source>
+            <translation>Recherche de nouveaux messages…</translation>
+        </message>
+        <message>
+            <source>Check for new mail</source>
+            <translation>Rechercher de nouveaux messages</translation>
+        </message>
     </context>
     <context>
         <name>GoogleSignIn</name>
@@ -3158,34 +3166,6 @@
             <translation>Imprimer</translation>
         </message>
         <message>
-            <source>New mail: Ctrl+N
-Reply: Ctrl+R
-Reply all: Ctrl+Shift+R
-Forward: Ctrl+Shift+F
-Send: Ctrl+Enter
-Search: Ctrl+E
-Mark as read: Ctrl+Q
-Mark as unread: Ctrl+U
-Archive: Backspace
-Delete: Delete
-Check for new mail: F5
-Print: Ctrl+P
-Move an account up or down: Alt+Up, Alt+Down</source>
-            <translation>Nouveau message : Ctrl+N
-Répondre : Ctrl+R
-Répondre à tous : Ctrl+Maj+R
-Transférer : Ctrl+Maj+F
-Envoyer : Ctrl+Entrée
-Rechercher : Ctrl+E
-Marquer comme lu : Ctrl+Q
-Marquer comme non lu : Ctrl+U
-Archiver : Retour arrière
-Supprimer : Suppr
-Rechercher de nouveaux messages : F5
-Imprimer : Ctrl+P
-Monter ou descendre un compte : Alt+Haut, Alt+Bas</translation>
-        </message>
-        <message>
             <source>Sign in on Microsoft's page in your browser.</source>
             <translation>Connectez-vous sur la page de Microsoft dans votre navigateur.</translation>
         </message>
@@ -3348,6 +3328,38 @@ Monter ou descendre un compte : Alt+Haut, Alt+Bas</translation>
         <message>
             <source>Always move to Other</source>
             <translation>Toujours déplacer vers Autre</translation>
+        </message>
+        <message>
+            <source>Sync</source>
+            <translation>Synchroniser</translation>
+        </message>
+        <message>
+            <source>New mail: Ctrl+N
+Reply: Ctrl+R
+Reply all: Ctrl+Shift+R
+Forward: Ctrl+Shift+F
+Send: Ctrl+Enter
+Search: Ctrl+E
+Mark as read: Ctrl+Q
+Mark as unread: Ctrl+U
+Archive: Backspace
+Delete: Delete
+Check for new mail: F5, Ctrl+M
+Print: Ctrl+P
+Move an account up or down: Alt+Up, Alt+Down</source>
+            <translation>Nouveau message : Ctrl+N
+Répondre : Ctrl+R
+Répondre à tous : Ctrl+Maj+R
+Transférer : Ctrl+Maj+F
+Envoyer : Ctrl+Entrée
+Rechercher : Ctrl+E
+Marquer comme lu : Ctrl+Q
+Marquer comme non lu : Ctrl+U
+Archiver : Retour arrière
+Supprimer : Suppr
+Rechercher de nouveaux messages : F5, Ctrl+M
+Imprimer : Ctrl+P
+Monter ou descendre un compte : Alt+Haut, Alt+Bas</translation>
         </message>
     </context>
     <context>

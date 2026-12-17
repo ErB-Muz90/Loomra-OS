@@ -2121,6 +2121,14 @@
                 <numerusform>Ενημερώθηκε πριν από %n λεπτά</numerusform>
             </translation>
         </message>
+        <message>
+            <source>Checking for new mail…</source>
+            <translation>Έλεγχος για νέα αλληλογραφία…</translation>
+        </message>
+        <message>
+            <source>Check for new mail</source>
+            <translation>Έλεγχος για νέα αλληλογραφία</translation>
+        </message>
     </context>
     <context>
         <name>GoogleSignIn</name>
@@ -3154,34 +3162,6 @@
             <translation>Εισαγωγή</translation>
         </message>
         <message>
-            <source>New mail: Ctrl+N
-Reply: Ctrl+R
-Reply all: Ctrl+Shift+R
-Forward: Ctrl+Shift+F
-Send: Ctrl+Enter
-Search: Ctrl+E
-Mark as read: Ctrl+Q
-Mark as unread: Ctrl+U
-Archive: Backspace
-Delete: Delete
-Check for new mail: F5
-Print: Ctrl+P
-Move an account up or down: Alt+Up, Alt+Down</source>
-            <translation>Νέο μήνυμα: Ctrl+N
-Απάντηση: Ctrl+R
-Απάντηση σε όλους: Ctrl+Shift+R
-Προώθηση: Ctrl+Shift+F
-Αποστολή: Ctrl+Enter
-Αναζήτηση: Ctrl+E
-Επισήμανση ως αναγνωσμένου: Ctrl+Q
-Επισήμανση ως μη αναγνωσμένου: Ctrl+U
-Αρχειοθέτηση: Backspace
-Διαγραφή: Delete
-Έλεγχος για νέα αλληλογραφία: F5
-Εκτύπωση: Ctrl+P
-Μετακίνηση λογαριασμού πάνω ή κάτω: Alt+Πάνω, Alt+Κάτω</translation>
-        </message>
-        <message>
             <source>Close</source>
             <translation>Κλείσιμο</translation>
         </message>
@@ -3348,6 +3328,38 @@ Move an account up or down: Alt+Up, Alt+Down</source>
         <message>
             <source>Always move to Other</source>
             <translation>Μετακίνηση πάντα στα Άλλα</translation>
+        </message>
+        <message>
+            <source>Sync</source>
+            <translation>Συγχρονισμός</translation>
+        </message>
+        <message>
+            <source>New mail: Ctrl+N
+Reply: Ctrl+R
+Reply all: Ctrl+Shift+R
+Forward: Ctrl+Shift+F
+Send: Ctrl+Enter
+Search: Ctrl+E
+Mark as read: Ctrl+Q
+Mark as unread: Ctrl+U
+Archive: Backspace
+Delete: Delete
+Check for new mail: F5, Ctrl+M
+Print: Ctrl+P
+Move an account up or down: Alt+Up, Alt+Down</source>
+            <translation>Νέο μήνυμα: Ctrl+N
+Απάντηση: Ctrl+R
+Απάντηση σε όλους: Ctrl+Shift+R
+Προώθηση: Ctrl+Shift+F
+Αποστολή: Ctrl+Enter
+Αναζήτηση: Ctrl+E
+Επισήμανση ως αναγνωσμένου: Ctrl+Q
+Επισήμανση ως μη αναγνωσμένου: Ctrl+U
+Αρχειοθέτηση: Backspace
+Διαγραφή: Delete
+Έλεγχος για νέα αλληλογραφία: F5, Ctrl+M
+Εκτύπωση: Ctrl+P
+Μετακίνηση λογαριασμού πάνω ή κάτω: Alt+Πάνω, Alt+Κάτω</translation>
         </message>
     </context>
     <context>

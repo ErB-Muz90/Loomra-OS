@@ -2121,6 +2121,14 @@
                 <numerusform>%n मिनिटांपूर्वी अपडेट केले</numerusform>
             </translation>
         </message>
+        <message>
+            <source>Checking for new mail…</source>
+            <translation>नवीन मेल तपासत आहे…</translation>
+        </message>
+        <message>
+            <source>Check for new mail</source>
+            <translation>नवीन मेल तपासा</translation>
+        </message>
     </context>
     <context>
         <name>GoogleSignIn</name>
@@ -3154,34 +3162,6 @@
             <translation>घाला</translation>
         </message>
         <message>
-            <source>New mail: Ctrl+N
-Reply: Ctrl+R
-Reply all: Ctrl+Shift+R
-Forward: Ctrl+Shift+F
-Send: Ctrl+Enter
-Search: Ctrl+E
-Mark as read: Ctrl+Q
-Mark as unread: Ctrl+U
-Archive: Backspace
-Delete: Delete
-Check for new mail: F5
-Print: Ctrl+P
-Move an account up or down: Alt+Up, Alt+Down</source>
-            <translation>नवीन मेल: Ctrl+N
-उत्तर द्या: Ctrl+R
-सर्वांना उत्तर द्या: Ctrl+Shift+R
-फॉरवर्ड करा: Ctrl+Shift+F
-पाठवा: Ctrl+Enter
-शोधा: Ctrl+E
-वाचलेले म्हणून चिन्हांकित करा: Ctrl+Q
-न वाचलेले म्हणून चिन्हांकित करा: Ctrl+U
-आर्काइव्ह करा: Backspace
-हटवा: Delete
-नवीन मेल तपासा: F5
-प्रिंट करा: Ctrl+P
-खाते वर किंवा खाली हलवा: Alt+Up, Alt+Down</translation>
-        </message>
-        <message>
             <source>Close</source>
             <translation>बंद करा</translation>
         </message>
@@ -3348,6 +3328,38 @@ Move an account up or down: Alt+Up, Alt+Down</source>
         <message>
             <source>Always move to Other</source>
             <translation>नेहमी इतरमध्ये हलवा</translation>
+        </message>
+        <message>
+            <source>Sync</source>
+            <translation>सिंक</translation>
+        </message>
+        <message>
+            <source>New mail: Ctrl+N
+Reply: Ctrl+R
+Reply all: Ctrl+Shift+R
+Forward: Ctrl+Shift+F
+Send: Ctrl+Enter
+Search: Ctrl+E
+Mark as read: Ctrl+Q
+Mark as unread: Ctrl+U
+Archive: Backspace
+Delete: Delete
+Check for new mail: F5, Ctrl+M
+Print: Ctrl+P
+Move an account up or down: Alt+Up, Alt+Down</source>
+            <translation>नवीन मेल: Ctrl+N
+उत्तर द्या: Ctrl+R
+सर्वांना उत्तर द्या: Ctrl+Shift+R
+फॉरवर्ड करा: Ctrl+Shift+F
+पाठवा: Ctrl+Enter
+शोधा: Ctrl+E
+वाचलेले म्हणून चिन्हांकित करा: Ctrl+Q
+न वाचलेले म्हणून चिन्हांकित करा: Ctrl+U
+आर्काइव्ह करा: Backspace
+हटवा: Delete
+नवीन मेल तपासा: F5, Ctrl+M
+प्रिंट करा: Ctrl+P
+खाते वर किंवा खाली हलवा: Alt+Up, Alt+Down</translation>
         </message>
     </context>
     <context>

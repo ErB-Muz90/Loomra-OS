@@ -2123,6 +2123,14 @@
                 <numerusform>Zaktualizowano %n minut temu</numerusform>
             </translation>
         </message>
+        <message>
+            <source>Checking for new mail…</source>
+            <translation>Sprawdzanie nowej poczty…</translation>
+        </message>
+        <message>
+            <source>Check for new mail</source>
+            <translation>Sprawdź nową pocztę</translation>
+        </message>
     </context>
     <context>
         <name>GoogleSignIn</name>
@@ -3158,34 +3166,6 @@
             <translation>Wstaw</translation>
         </message>
         <message>
-            <source>New mail: Ctrl+N
-Reply: Ctrl+R
-Reply all: Ctrl+Shift+R
-Forward: Ctrl+Shift+F
-Send: Ctrl+Enter
-Search: Ctrl+E
-Mark as read: Ctrl+Q
-Mark as unread: Ctrl+U
-Archive: Backspace
-Delete: Delete
-Check for new mail: F5
-Print: Ctrl+P
-Move an account up or down: Alt+Up, Alt+Down</source>
-            <translation>Nowa wiadomość: Ctrl+N
-Odpowiedz: Ctrl+R
-Odpowiedz wszystkim: Ctrl+Shift+R
-Przekaż dalej: Ctrl+Shift+F
-Wyślij: Ctrl+Enter
-Szukaj: Ctrl+E
-Oznacz jako przeczytane: Ctrl+Q
-Oznacz jako nieprzeczytane: Ctrl+U
-Archiwizuj: Backspace
-Usuń: Delete
-Sprawdź nową pocztę: F5
-Drukuj: Ctrl+P
-Przenieś konto w górę lub w dół: Alt+Strzałka w górę, Alt+Strzałka w dół</translation>
-        </message>
-        <message>
             <source>Close</source>
             <translation>Zamknij</translation>
         </message>
@@ -3352,6 +3332,38 @@ Przenieś konto w górę lub w dół: Alt+Strzałka w górę, Alt+Strzałka w d�
         <message>
             <source>Always move to Other</source>
             <translation>Zawsze przenoś do Inne</translation>
+        </message>
+        <message>
+            <source>Sync</source>
+            <translation>Synchronizuj</translation>
+        </message>
+        <message>
+            <source>New mail: Ctrl+N
+Reply: Ctrl+R
+Reply all: Ctrl+Shift+R
+Forward: Ctrl+Shift+F
+Send: Ctrl+Enter
+Search: Ctrl+E
+Mark as read: Ctrl+Q
+Mark as unread: Ctrl+U
+Archive: Backspace
+Delete: Delete
+Check for new mail: F5, Ctrl+M
+Print: Ctrl+P
+Move an account up or down: Alt+Up, Alt+Down</source>
+            <translation>Nowa wiadomość: Ctrl+N
+Odpowiedz: Ctrl+R
+Odpowiedz wszystkim: Ctrl+Shift+R
+Przekaż dalej: Ctrl+Shift+F
+Wyślij: Ctrl+Enter
+Szukaj: Ctrl+E
+Oznacz jako przeczytane: Ctrl+Q
+Oznacz jako nieprzeczytane: Ctrl+U
+Archiwizuj: Backspace
+Usuń: Delete
+Sprawdź nową pocztę: F5, Ctrl+M
+Drukuj: Ctrl+P
+Przenieś konto w górę lub w dół: Alt+Strzałka w górę, Alt+Strzałka w dół</translation>
         </message>
     </context>
     <context>

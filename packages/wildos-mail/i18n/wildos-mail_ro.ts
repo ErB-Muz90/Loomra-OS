@@ -2123,6 +2123,14 @@
                 <numerusform>Actualizat acum %n de min</numerusform>
             </translation>
         </message>
+        <message>
+            <source>Checking for new mail…</source>
+            <translation>Se caută poștă nouă…</translation>
+        </message>
+        <message>
+            <source>Check for new mail</source>
+            <translation>Căutare poștă nouă</translation>
+        </message>
     </context>
     <context>
         <name>GoogleSignIn</name>
@@ -3158,34 +3166,6 @@
             <translation>Inserare</translation>
         </message>
         <message>
-            <source>New mail: Ctrl+N
-Reply: Ctrl+R
-Reply all: Ctrl+Shift+R
-Forward: Ctrl+Shift+F
-Send: Ctrl+Enter
-Search: Ctrl+E
-Mark as read: Ctrl+Q
-Mark as unread: Ctrl+U
-Archive: Backspace
-Delete: Delete
-Check for new mail: F5
-Print: Ctrl+P
-Move an account up or down: Alt+Up, Alt+Down</source>
-            <translation>Poștă nouă: Ctrl+N
-Răspuns: Ctrl+R
-Răspuns tuturor: Ctrl+Shift+R
-Redirecționare: Ctrl+Shift+F
-Trimitere: Ctrl+Enter
-Căutare: Ctrl+E
-Marcare ca citit: Ctrl+Q
-Marcare ca necitit: Ctrl+U
-Arhivare: Backspace
-Ștergere: Delete
-Căutare poștă nouă: F5
-Imprimare: Ctrl+P
-Mutarea unui cont în sus sau în jos: Alt+Up, Alt+Down</translation>
-        </message>
-        <message>
             <source>Close</source>
             <translation>Închidere</translation>
         </message>
@@ -3352,6 +3332,38 @@ Mutarea unui cont în sus sau în jos: Alt+Up, Alt+Down</translation>
         <message>
             <source>Always move to Other</source>
             <translation>Mută întotdeauna în Altele</translation>
+        </message>
+        <message>
+            <source>Sync</source>
+            <translation>Sincronizare</translation>
+        </message>
+        <message>
+            <source>New mail: Ctrl+N
+Reply: Ctrl+R
+Reply all: Ctrl+Shift+R
+Forward: Ctrl+Shift+F
+Send: Ctrl+Enter
+Search: Ctrl+E
+Mark as read: Ctrl+Q
+Mark as unread: Ctrl+U
+Archive: Backspace
+Delete: Delete
+Check for new mail: F5, Ctrl+M
+Print: Ctrl+P
+Move an account up or down: Alt+Up, Alt+Down</source>
+            <translation>Poștă nouă: Ctrl+N
+Răspuns: Ctrl+R
+Răspuns tuturor: Ctrl+Shift+R
+Redirecționare: Ctrl+Shift+F
+Trimitere: Ctrl+Enter
+Căutare: Ctrl+E
+Marcare ca citit: Ctrl+Q
+Marcare ca necitit: Ctrl+U
+Arhivare: Backspace
+Ștergere: Delete
+Căutare poștă nouă: F5, Ctrl+M
+Imprimare: Ctrl+P
+Mutarea unui cont în sus sau în jos: Alt+Up, Alt+Down</translation>
         </message>
     </context>
     <context>

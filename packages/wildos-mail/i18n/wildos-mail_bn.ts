@@ -2121,6 +2121,14 @@
                 <numerusform>%n মিনিট আগে আপডেট হয়েছে</numerusform>
             </translation>
         </message>
+        <message>
+            <source>Checking for new mail…</source>
+            <translation>নতুন মেইল পরীক্ষা করা হচ্ছে…</translation>
+        </message>
+        <message>
+            <source>Check for new mail</source>
+            <translation>নতুন মেইল পরীক্ষা করুন</translation>
+        </message>
     </context>
     <context>
         <name>GoogleSignIn</name>
@@ -3154,34 +3162,6 @@
             <translation>ঢোকান</translation>
         </message>
         <message>
-            <source>New mail: Ctrl+N
-Reply: Ctrl+R
-Reply all: Ctrl+Shift+R
-Forward: Ctrl+Shift+F
-Send: Ctrl+Enter
-Search: Ctrl+E
-Mark as read: Ctrl+Q
-Mark as unread: Ctrl+U
-Archive: Backspace
-Delete: Delete
-Check for new mail: F5
-Print: Ctrl+P
-Move an account up or down: Alt+Up, Alt+Down</source>
-            <translation>নতুন মেইল: Ctrl+N
-উত্তর: Ctrl+R
-সবাইকে উত্তর: Ctrl+Shift+R
-ফরওয়ার্ড: Ctrl+Shift+F
-পাঠান: Ctrl+Enter
-অনুসন্ধান: Ctrl+E
-পড়া হয়েছে চিহ্নিত করুন: Ctrl+Q
-না পড়া চিহ্নিত করুন: Ctrl+U
-আর্কাইভ: Backspace
-মুছুন: Delete
-নতুন মেইল পরীক্ষা করুন: F5
-প্রিন্ট: Ctrl+P
-অ্যাকাউন্ট উপরে বা নিচে সরান: Alt+Up, Alt+Down</translation>
-        </message>
-        <message>
             <source>Close</source>
             <translation>বন্ধ করুন</translation>
         </message>
@@ -3348,6 +3328,38 @@ Move an account up or down: Alt+Up, Alt+Down</source>
         <message>
             <source>Always move to Other</source>
             <translation>সবসময় অন্যান্যে সরান</translation>
+        </message>
+        <message>
+            <source>Sync</source>
+            <translation>সিঙ্ক</translation>
+        </message>
+        <message>
+            <source>New mail: Ctrl+N
+Reply: Ctrl+R
+Reply all: Ctrl+Shift+R
+Forward: Ctrl+Shift+F
+Send: Ctrl+Enter
+Search: Ctrl+E
+Mark as read: Ctrl+Q
+Mark as unread: Ctrl+U
+Archive: Backspace
+Delete: Delete
+Check for new mail: F5, Ctrl+M
+Print: Ctrl+P
+Move an account up or down: Alt+Up, Alt+Down</source>
+            <translation>নতুন মেইল: Ctrl+N
+উত্তর: Ctrl+R
+সবাইকে উত্তর: Ctrl+Shift+R
+ফরওয়ার্ড: Ctrl+Shift+F
+পাঠান: Ctrl+Enter
+অনুসন্ধান: Ctrl+E
+পড়া হয়েছে চিহ্নিত করুন: Ctrl+Q
+না পড়া চিহ্নিত করুন: Ctrl+U
+আর্কাইভ: Backspace
+মুছুন: Delete
+নতুন মেইল পরীক্ষা করুন: F5, Ctrl+M
+প্রিন্ট: Ctrl+P
+অ্যাকাউন্ট উপরে বা নিচে সরান: Alt+Up, Alt+Down</translation>
         </message>
     </context>
     <context>

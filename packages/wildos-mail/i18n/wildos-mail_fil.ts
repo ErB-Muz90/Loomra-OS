@@ -2121,6 +2121,14 @@
                 <numerusform>Na-update %n min ang nakalipas</numerusform>
             </translation>
         </message>
+        <message>
+            <source>Checking for new mail…</source>
+            <translation>Tinitingnan kung may bagong mail…</translation>
+        </message>
+        <message>
+            <source>Check for new mail</source>
+            <translation>Tingnan kung may bagong mail</translation>
+        </message>
     </context>
     <context>
         <name>GoogleSignIn</name>
@@ -3154,34 +3162,6 @@
             <translation>Ipasok</translation>
         </message>
         <message>
-            <source>New mail: Ctrl+N
-Reply: Ctrl+R
-Reply all: Ctrl+Shift+R
-Forward: Ctrl+Shift+F
-Send: Ctrl+Enter
-Search: Ctrl+E
-Mark as read: Ctrl+Q
-Mark as unread: Ctrl+U
-Archive: Backspace
-Delete: Delete
-Check for new mail: F5
-Print: Ctrl+P
-Move an account up or down: Alt+Up, Alt+Down</source>
-            <translation>Bagong mail: Ctrl+N
-Sumagot: Ctrl+R
-Sumagot sa lahat: Ctrl+Shift+R
-I-forward: Ctrl+Shift+F
-Ipadala: Ctrl+Enter
-Maghanap: Ctrl+E
-Markahan bilang nabasa: Ctrl+Q
-Markahan bilang hindi pa nababasa: Ctrl+U
-I-archive: Backspace
-Tanggalin: Delete
-Tingnan kung may bagong mail: F5
-I-print: Ctrl+P
-Maglipat ng account pataas o pababa: Alt+Up, Alt+Down</translation>
-        </message>
-        <message>
             <source>Close</source>
             <translation>Isara</translation>
         </message>
@@ -3348,6 +3328,38 @@ Maglipat ng account pataas o pababa: Alt+Up, Alt+Down</translation>
         <message>
             <source>Always move to Other</source>
             <translation>Laging ilipat sa Iba pa</translation>
+        </message>
+        <message>
+            <source>Sync</source>
+            <translation>I-sync</translation>
+        </message>
+        <message>
+            <source>New mail: Ctrl+N
+Reply: Ctrl+R
+Reply all: Ctrl+Shift+R
+Forward: Ctrl+Shift+F
+Send: Ctrl+Enter
+Search: Ctrl+E
+Mark as read: Ctrl+Q
+Mark as unread: Ctrl+U
+Archive: Backspace
+Delete: Delete
+Check for new mail: F5, Ctrl+M
+Print: Ctrl+P
+Move an account up or down: Alt+Up, Alt+Down</source>
+            <translation>Bagong mail: Ctrl+N
+Sumagot: Ctrl+R
+Sumagot sa lahat: Ctrl+Shift+R
+I-forward: Ctrl+Shift+F
+Ipadala: Ctrl+Enter
+Maghanap: Ctrl+E
+Markahan bilang nabasa: Ctrl+Q
+Markahan bilang hindi pa nababasa: Ctrl+U
+I-archive: Backspace
+Tanggalin: Delete
+Tingnan kung may bagong mail: F5, Ctrl+M
+I-print: Ctrl+P
+Maglipat ng account pataas o pababa: Alt+Up, Alt+Down</translation>
         </message>
     </context>
     <context>

@@ -2121,6 +2121,14 @@
                 <numerusform>Actualitzat fa %n min</numerusform>
             </translation>
         </message>
+        <message>
+            <source>Checking for new mail…</source>
+            <translation>S'està cercant correu nou…</translation>
+        </message>
+        <message>
+            <source>Check for new mail</source>
+            <translation>Cerca correu nou</translation>
+        </message>
     </context>
     <context>
         <name>GoogleSignIn</name>
@@ -3154,34 +3162,6 @@
             <translation>Insereix</translation>
         </message>
         <message>
-            <source>New mail: Ctrl+N
-Reply: Ctrl+R
-Reply all: Ctrl+Shift+R
-Forward: Ctrl+Shift+F
-Send: Ctrl+Enter
-Search: Ctrl+E
-Mark as read: Ctrl+Q
-Mark as unread: Ctrl+U
-Archive: Backspace
-Delete: Delete
-Check for new mail: F5
-Print: Ctrl+P
-Move an account up or down: Alt+Up, Alt+Down</source>
-            <translation>Correu nou: Ctrl+N
-Respon: Ctrl+R
-Respon a tots: Ctrl+Maj+R
-Reenvia: Ctrl+Maj+F
-Envia: Ctrl+Retorn
-Cerca: Ctrl+E
-Marca com a llegit: Ctrl+Q
-Marca com a no llegit: Ctrl+U
-Arxiva: Retrocés
-Suprimeix: Supr
-Cerca correu nou: F5
-Imprimeix: Ctrl+P
-Mou un compte amunt o avall: Alt+Amunt, Alt+Avall</translation>
-        </message>
-        <message>
             <source>Close</source>
             <translation>Tanca</translation>
         </message>
@@ -3348,6 +3328,38 @@ Mou un compte amunt o avall: Alt+Amunt, Alt+Avall</translation>
         <message>
             <source>Always move to Other</source>
             <translation>Mou sempre a Altres</translation>
+        </message>
+        <message>
+            <source>Sync</source>
+            <translation>Sincronitza</translation>
+        </message>
+        <message>
+            <source>New mail: Ctrl+N
+Reply: Ctrl+R
+Reply all: Ctrl+Shift+R
+Forward: Ctrl+Shift+F
+Send: Ctrl+Enter
+Search: Ctrl+E
+Mark as read: Ctrl+Q
+Mark as unread: Ctrl+U
+Archive: Backspace
+Delete: Delete
+Check for new mail: F5, Ctrl+M
+Print: Ctrl+P
+Move an account up or down: Alt+Up, Alt+Down</source>
+            <translation>Correu nou: Ctrl+N
+Respon: Ctrl+R
+Respon a tots: Ctrl+Maj+R
+Reenvia: Ctrl+Maj+F
+Envia: Ctrl+Retorn
+Cerca: Ctrl+E
+Marca com a llegit: Ctrl+Q
+Marca com a no llegit: Ctrl+U
+Arxiva: Retrocés
+Suprimeix: Supr
+Cerca correu nou: F5, Ctrl+M
+Imprimeix: Ctrl+P
+Mou un compte amunt o avall: Alt+Amunt, Alt+Avall</translation>
         </message>
     </context>
     <context>

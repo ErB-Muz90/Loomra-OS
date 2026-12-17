@@ -2123,6 +2123,14 @@
                 <numerusform>Atjaunināts pirms %n min.</numerusform>
             </translation>
         </message>
+        <message>
+            <source>Checking for new mail…</source>
+            <translation>Notiek jauna pasta pārbaude…</translation>
+        </message>
+        <message>
+            <source>Check for new mail</source>
+            <translation>Pārbaudīt jaunu pastu</translation>
+        </message>
     </context>
     <context>
         <name>GoogleSignIn</name>
@@ -3158,34 +3166,6 @@
             <translation>Ievietot</translation>
         </message>
         <message>
-            <source>New mail: Ctrl+N
-Reply: Ctrl+R
-Reply all: Ctrl+Shift+R
-Forward: Ctrl+Shift+F
-Send: Ctrl+Enter
-Search: Ctrl+E
-Mark as read: Ctrl+Q
-Mark as unread: Ctrl+U
-Archive: Backspace
-Delete: Delete
-Check for new mail: F5
-Print: Ctrl+P
-Move an account up or down: Alt+Up, Alt+Down</source>
-            <translation>Jauns pasts: Ctrl+N
-Atbildēt: Ctrl+R
-Atbildēt visiem: Ctrl+Shift+R
-Pārsūtīt: Ctrl+Shift+F
-Sūtīt: Ctrl+Enter
-Meklēt: Ctrl+E
-Atzīmēt kā lasītu: Ctrl+Q
-Atzīmēt kā nelasītu: Ctrl+U
-Arhivēt: Backspace
-Dzēst: Delete
-Pārbaudīt jaunu pastu: F5
-Drukāt: Ctrl+P
-Pārvietot kontu uz augšu vai uz leju: Alt+Up, Alt+Down</translation>
-        </message>
-        <message>
             <source>Close</source>
             <translation>Aizvērt</translation>
         </message>
@@ -3352,6 +3332,38 @@ Pārvietot kontu uz augšu vai uz leju: Alt+Up, Alt+Down</translation>
         <message>
             <source>Always move to Other</source>
             <translation>Vienmēr pārvietot uz Citi</translation>
+        </message>
+        <message>
+            <source>Sync</source>
+            <translation>Sinhronizēt</translation>
+        </message>
+        <message>
+            <source>New mail: Ctrl+N
+Reply: Ctrl+R
+Reply all: Ctrl+Shift+R
+Forward: Ctrl+Shift+F
+Send: Ctrl+Enter
+Search: Ctrl+E
+Mark as read: Ctrl+Q
+Mark as unread: Ctrl+U
+Archive: Backspace
+Delete: Delete
+Check for new mail: F5, Ctrl+M
+Print: Ctrl+P
+Move an account up or down: Alt+Up, Alt+Down</source>
+            <translation>Jauns pasts: Ctrl+N
+Atbildēt: Ctrl+R
+Atbildēt visiem: Ctrl+Shift+R
+Pārsūtīt: Ctrl+Shift+F
+Sūtīt: Ctrl+Enter
+Meklēt: Ctrl+E
+Atzīmēt kā lasītu: Ctrl+Q
+Atzīmēt kā nelasītu: Ctrl+U
+Arhivēt: Backspace
+Dzēst: Delete
+Pārbaudīt jaunu pastu: F5, Ctrl+M
+Drukāt: Ctrl+P
+Pārvietot kontu uz augšu vai uz leju: Alt+Up, Alt+Down</translation>
         </message>
     </context>
     <context>

@@ -1,3 +1,12 @@
+wildos-mail (0.2.38) trixie; urgency=medium
+
+  * Sync is always on the ribbon, whatever the window's width or the
+    language: the less used commands fold to icons first instead of
+    pushing it off the end. Clicking "Updated ... ago" checks for mail too,
+    and Ctrl+M and F9 check as F5 does.
+
+ -- Wild OS Developers <dev@wildos.io>  Thu, 17 Dec 2026 10:13:56 +0000
+
 wildos-mail (0.2.37) trixie; urgency=medium
 
   * Conversations group replies properly, open in the list and stack in

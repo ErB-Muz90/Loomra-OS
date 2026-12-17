@@ -2119,6 +2119,14 @@
                 <numerusform>Diperbarui %n menit lalu</numerusform>
             </translation>
         </message>
+        <message>
+            <source>Checking for new mail…</source>
+            <translation>Memeriksa surat baru…</translation>
+        </message>
+        <message>
+            <source>Check for new mail</source>
+            <translation>Periksa surat baru</translation>
+        </message>
     </context>
     <context>
         <name>GoogleSignIn</name>
@@ -3150,34 +3158,6 @@
             <translation>Sisipkan</translation>
         </message>
         <message>
-            <source>New mail: Ctrl+N
-Reply: Ctrl+R
-Reply all: Ctrl+Shift+R
-Forward: Ctrl+Shift+F
-Send: Ctrl+Enter
-Search: Ctrl+E
-Mark as read: Ctrl+Q
-Mark as unread: Ctrl+U
-Archive: Backspace
-Delete: Delete
-Check for new mail: F5
-Print: Ctrl+P
-Move an account up or down: Alt+Up, Alt+Down</source>
-            <translation>Surat baru: Ctrl+N
-Balas: Ctrl+R
-Balas semua: Ctrl+Shift+R
-Teruskan: Ctrl+Shift+F
-Kirim: Ctrl+Enter
-Cari: Ctrl+E
-Tandai sudah dibaca: Ctrl+Q
-Tandai belum dibaca: Ctrl+U
-Arsipkan: Backspace
-Hapus: Delete
-Periksa surat baru: F5
-Cetak: Ctrl+P
-Pindahkan akun ke atas atau bawah: Alt+Up, Alt+Down</translation>
-        </message>
-        <message>
             <source>Close</source>
             <translation>Tutup</translation>
         </message>
@@ -3344,6 +3324,38 @@ Pindahkan akun ke atas atau bawah: Alt+Up, Alt+Down</translation>
         <message>
             <source>Always move to Other</source>
             <translation>Selalu pindahkan ke Lainnya</translation>
+        </message>
+        <message>
+            <source>Sync</source>
+            <translation>Sinkronkan</translation>
+        </message>
+        <message>
+            <source>New mail: Ctrl+N
+Reply: Ctrl+R
+Reply all: Ctrl+Shift+R
+Forward: Ctrl+Shift+F
+Send: Ctrl+Enter
+Search: Ctrl+E
+Mark as read: Ctrl+Q
+Mark as unread: Ctrl+U
+Archive: Backspace
+Delete: Delete
+Check for new mail: F5, Ctrl+M
+Print: Ctrl+P
+Move an account up or down: Alt+Up, Alt+Down</source>
+            <translation>Surat baru: Ctrl+N
+Balas: Ctrl+R
+Balas semua: Ctrl+Shift+R
+Teruskan: Ctrl+Shift+F
+Kirim: Ctrl+Enter
+Cari: Ctrl+E
+Tandai sudah dibaca: Ctrl+Q
+Tandai belum dibaca: Ctrl+U
+Arsipkan: Backspace
+Hapus: Delete
+Periksa surat baru: F5, Ctrl+M
+Cetak: Ctrl+P
+Pindahkan akun ke atas atau bawah: Alt+Up, Alt+Down</translation>
         </message>
     </context>
     <context>

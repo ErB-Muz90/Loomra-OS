@@ -2121,6 +2121,14 @@
                 <numerusform>Opdateret for %n min. siden</numerusform>
             </translation>
         </message>
+        <message>
+            <source>Checking for new mail…</source>
+            <translation>Søger efter ny mail…</translation>
+        </message>
+        <message>
+            <source>Check for new mail</source>
+            <translation>Søg efter ny mail</translation>
+        </message>
     </context>
     <context>
         <name>GoogleSignIn</name>
@@ -3154,34 +3162,6 @@
             <translation>Indsæt</translation>
         </message>
         <message>
-            <source>New mail: Ctrl+N
-Reply: Ctrl+R
-Reply all: Ctrl+Shift+R
-Forward: Ctrl+Shift+F
-Send: Ctrl+Enter
-Search: Ctrl+E
-Mark as read: Ctrl+Q
-Mark as unread: Ctrl+U
-Archive: Backspace
-Delete: Delete
-Check for new mail: F5
-Print: Ctrl+P
-Move an account up or down: Alt+Up, Alt+Down</source>
-            <translation>Ny mail: Ctrl+N
-Svar: Ctrl+R
-Svar til alle: Ctrl+Skift+R
-Videresend: Ctrl+Skift+F
-Send: Ctrl+Enter
-Søg: Ctrl+E
-Markér som læst: Ctrl+Q
-Markér som ulæst: Ctrl+U
-Arkivér: Backspace
-Slet: Delete
-Søg efter ny mail: F5
-Udskriv: Ctrl+P
-Flyt en konto op eller ned: Alt+Op, Alt+Ned</translation>
-        </message>
-        <message>
             <source>Close</source>
             <translation>Luk</translation>
         </message>
@@ -3348,6 +3328,38 @@ Flyt en konto op eller ned: Alt+Op, Alt+Ned</translation>
         <message>
             <source>Always move to Other</source>
             <translation>Flyt altid til Andre</translation>
+        </message>
+        <message>
+            <source>Sync</source>
+            <translation>Synkroniser</translation>
+        </message>
+        <message>
+            <source>New mail: Ctrl+N
+Reply: Ctrl+R
+Reply all: Ctrl+Shift+R
+Forward: Ctrl+Shift+F
+Send: Ctrl+Enter
+Search: Ctrl+E
+Mark as read: Ctrl+Q
+Mark as unread: Ctrl+U
+Archive: Backspace
+Delete: Delete
+Check for new mail: F5, Ctrl+M
+Print: Ctrl+P
+Move an account up or down: Alt+Up, Alt+Down</source>
+            <translation>Ny mail: Ctrl+N
+Svar: Ctrl+R
+Svar til alle: Ctrl+Skift+R
+Videresend: Ctrl+Skift+F
+Send: Ctrl+Enter
+Søg: Ctrl+E
+Markér som læst: Ctrl+Q
+Markér som ulæst: Ctrl+U
+Arkivér: Backspace
+Slet: Delete
+Søg efter ny mail: F5, Ctrl+M
+Udskriv: Ctrl+P
+Flyt en konto op eller ned: Alt+Op, Alt+Ned</translation>
         </message>
     </context>
     <context>

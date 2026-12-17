@@ -2119,6 +2119,14 @@
                 <numerusform>อัปเดตเมื่อ %n นาทีที่แล้ว</numerusform>
             </translation>
         </message>
+        <message>
+            <source>Checking for new mail…</source>
+            <translation>กำลังตรวจหาจดหมายใหม่…</translation>
+        </message>
+        <message>
+            <source>Check for new mail</source>
+            <translation>ตรวจหาจดหมายใหม่</translation>
+        </message>
     </context>
     <context>
         <name>GoogleSignIn</name>
@@ -3150,34 +3158,6 @@
             <translation>แทรก</translation>
         </message>
         <message>
-            <source>New mail: Ctrl+N
-Reply: Ctrl+R
-Reply all: Ctrl+Shift+R
-Forward: Ctrl+Shift+F
-Send: Ctrl+Enter
-Search: Ctrl+E
-Mark as read: Ctrl+Q
-Mark as unread: Ctrl+U
-Archive: Backspace
-Delete: Delete
-Check for new mail: F5
-Print: Ctrl+P
-Move an account up or down: Alt+Up, Alt+Down</source>
-            <translation>จดหมายใหม่: Ctrl+N
-ตอบกลับ: Ctrl+R
-ตอบกลับทั้งหมด: Ctrl+Shift+R
-ส่งต่อ: Ctrl+Shift+F
-ส่ง: Ctrl+Enter
-ค้นหา: Ctrl+E
-ทำเครื่องหมายว่าอ่านแล้ว: Ctrl+Q
-ทำเครื่องหมายว่ายังไม่ได้อ่าน: Ctrl+U
-เก็บถาวร: Backspace
-ลบ: Delete
-ตรวจหาจดหมายใหม่: F5
-พิมพ์: Ctrl+P
-ย้ายบัญชีขึ้นหรือลง: Alt+Up, Alt+Down</translation>
-        </message>
-        <message>
             <source>Close</source>
             <translation>ปิด</translation>
         </message>
@@ -3344,6 +3324,38 @@ Move an account up or down: Alt+Up, Alt+Down</source>
         <message>
             <source>Always move to Other</source>
             <translation>ย้ายไปที่อื่นๆ เสมอ</translation>
+        </message>
+        <message>
+            <source>Sync</source>
+            <translation>ซิงค์</translation>
+        </message>
+        <message>
+            <source>New mail: Ctrl+N
+Reply: Ctrl+R
+Reply all: Ctrl+Shift+R
+Forward: Ctrl+Shift+F
+Send: Ctrl+Enter
+Search: Ctrl+E
+Mark as read: Ctrl+Q
+Mark as unread: Ctrl+U
+Archive: Backspace
+Delete: Delete
+Check for new mail: F5, Ctrl+M
+Print: Ctrl+P
+Move an account up or down: Alt+Up, Alt+Down</source>
+            <translation>จดหมายใหม่: Ctrl+N
+ตอบกลับ: Ctrl+R
+ตอบกลับทั้งหมด: Ctrl+Shift+R
+ส่งต่อ: Ctrl+Shift+F
+ส่ง: Ctrl+Enter
+ค้นหา: Ctrl+E
+ทำเครื่องหมายว่าอ่านแล้ว: Ctrl+Q
+ทำเครื่องหมายว่ายังไม่ได้อ่าน: Ctrl+U
+เก็บถาวร: Backspace
+ลบ: Delete
+ตรวจหาจดหมายใหม่: F5, Ctrl+M
+พิมพ์: Ctrl+P
+ย้ายบัญชีขึ้นหรือลง: Alt+Up, Alt+Down</translation>
         </message>
     </context>
     <context>
