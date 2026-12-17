@@ -618,6 +618,56 @@
         </message>
     </context>
     <context>
+        <name>ExtractDialog</name>
+        <message>
+            <source>Extract all</source>
+            <translation>Udpak alle</translation>
+        </message>
+        <message>
+            <source>Files will be extracted to this folder.</source>
+            <translation>Filerne udpakkes til denne mappe.</translation>
+        </message>
+        <message>
+            <source>Folder</source>
+            <translation>Mappe</translation>
+        </message>
+        <message>
+            <source>Browse…</source>
+            <translation>Gennemse…</translation>
+        </message>
+        <message>
+            <source>Show extracted files when complete</source>
+            <translation>Vis udpakkede filer, når det er færdigt</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Annuller</translation>
+        </message>
+        <message>
+            <source>Extract</source>
+            <translation>Udpak</translation>
+        </message>
+    </context>
+    <context>
+        <name>ExtractJob</name>
+        <message>
+            <source>%1 could not be opened. It may be damaged, or not finished downloading.</source>
+            <translation>%1 kunne ikke åbnes. Den kan være beskadiget eller ikke færdig med at blive hentet.</translation>
+        </message>
+        <message>
+            <source>%1 could not be saved. Check there is enough space and you can save in this folder.</source>
+            <translation>%1 kunne ikke gemmes. Kontrollér, at der er plads nok, og at du kan gemme i denne mappe.</translation>
+        </message>
+        <message>
+            <source>Extracting</source>
+            <translation>Udpakker</translation>
+        </message>
+        <message>
+            <source>From</source>
+            <translation>Fra</translation>
+        </message>
+    </context>
+    <context>
         <name>FileOps</name>
         <message>
             <source>You cannot save in this folder, so the ZIP file has nowhere to go. Copy the items somewhere of yours first.</source>
@@ -1084,6 +1134,38 @@
         <message>
             <source>You cannot save in this folder, so the compressed file has nowhere to go. Copy the items somewhere of yours first.</source>
             <translation>Du kan ikke gemme i denne mappe, så den komprimerede fil har ingen steder at være. Kopiér først elementerne til et sted, der er dit.</translation>
+        </message>
+        <message>
+            <source>Type the folder to extract the files to.</source>
+            <translation>Skriv den mappe, filerne skal udpakkes til.</translation>
+        </message>
+        <message>
+            <source>There is a file with that name. Choose a folder.</source>
+            <translation>Der findes en fil med det navn. Vælg en mappe.</translation>
+        </message>
+        <message>
+            <source>You cannot save in this folder. Choose one of yours, such as Downloads.</source>
+            <translation>Du kan ikke gemme i denne mappe. Vælg en af dine egne, f.eks. Overførsler.</translation>
+        </message>
+        <message>
+            <source>Extract to</source>
+            <translation>Udpak til</translation>
+        </message>
+        <message>
+            <source>%1 is protected with a password. Open it in Archive to type the password.</source>
+            <translation>%1 er beskyttet med en adgangskode. Åbn den i Archive for at skrive adgangskoden.</translation>
+        </message>
+        <message>
+            <source>%1 is protected with a password, which Files cannot open. The Archive app can.</source>
+            <translation>%1 er beskyttet med en adgangskode, som Files ikke kan åbne. Det kan appen Archive.</translation>
+        </message>
+        <message>
+            <source>There was nothing in %1 to extract.</source>
+            <translation>Der var intet i %1 at udpakke.</translation>
+        </message>
+        <message>
+            <source>extract</source>
+            <translation>udpakke</translation>
         </message>
     </context>
     <context>
@@ -1767,6 +1849,10 @@
         <message>
             <source>Files will sign out of it and forget the copies kept on this PC. Everything stays in the cloud, and you can add the drive again at any time.</source>
             <translation>Filer logger af det og glemmer de kopier, der er gemt på denne pc. Alt forbliver i skyen, og du kan tilføje drevet igen når som helst.</translation>
+        </message>
+        <message>
+            <source>Extract all…</source>
+            <translation>Udpak alle…</translation>
         </message>
     </context>
     <context>

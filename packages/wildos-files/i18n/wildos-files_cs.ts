@@ -618,6 +618,56 @@
         </message>
     </context>
     <context>
+        <name>ExtractDialog</name>
+        <message>
+            <source>Extract all</source>
+            <translation>Extrahovat vše</translation>
+        </message>
+        <message>
+            <source>Files will be extracted to this folder.</source>
+            <translation>Soubory budou extrahovány do této složky.</translation>
+        </message>
+        <message>
+            <source>Folder</source>
+            <translation>Složka</translation>
+        </message>
+        <message>
+            <source>Browse…</source>
+            <translation>Procházet…</translation>
+        </message>
+        <message>
+            <source>Show extracted files when complete</source>
+            <translation>Po dokončení zobrazit extrahované soubory</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Zrušit</translation>
+        </message>
+        <message>
+            <source>Extract</source>
+            <translation>Extrahovat</translation>
+        </message>
+    </context>
+    <context>
+        <name>ExtractJob</name>
+        <message>
+            <source>%1 could not be opened. It may be damaged, or not finished downloading.</source>
+            <translation>%1 se nepodařilo otevřít. Může být poškozený, nebo se nedokončilo stahování.</translation>
+        </message>
+        <message>
+            <source>%1 could not be saved. Check there is enough space and you can save in this folder.</source>
+            <translation>%1 se nepodařilo uložit. Zkontrolujte, že je dost místa a že do této složky můžete ukládat.</translation>
+        </message>
+        <message>
+            <source>Extracting</source>
+            <translation>Extrahování</translation>
+        </message>
+        <message>
+            <source>From</source>
+            <translation>Z</translation>
+        </message>
+    </context>
+    <context>
         <name>FileOps</name>
         <message>
             <source>You cannot save in this folder, so the ZIP file has nowhere to go. Copy the items somewhere of yours first.</source>
@@ -1086,6 +1136,38 @@
         <message>
             <source>You cannot save in this folder, so the compressed file has nowhere to go. Copy the items somewhere of yours first.</source>
             <translation>Do této složky nemůžete ukládat, takže komprimovaný soubor nemá kam jít. Nejdřív zkopírujte položky do některé ze svých složek.</translation>
+        </message>
+        <message>
+            <source>Type the folder to extract the files to.</source>
+            <translation>Zadejte složku, do které se mají soubory extrahovat.</translation>
+        </message>
+        <message>
+            <source>There is a file with that name. Choose a folder.</source>
+            <translation>Soubor s tímto názvem už existuje. Vyberte složku.</translation>
+        </message>
+        <message>
+            <source>You cannot save in this folder. Choose one of yours, such as Downloads.</source>
+            <translation>Do této složky nemůžete ukládat. Vyberte některou svou, například Stažené soubory.</translation>
+        </message>
+        <message>
+            <source>Extract to</source>
+            <translation>Extrahovat do</translation>
+        </message>
+        <message>
+            <source>%1 is protected with a password. Open it in Archive to type the password.</source>
+            <translation>%1 je chráněn heslem. Otevřete ho v aplikaci Archive a zadejte heslo.</translation>
+        </message>
+        <message>
+            <source>%1 is protected with a password, which Files cannot open. The Archive app can.</source>
+            <translation>%1 je chráněn heslem, které Files neumí otevřít. Aplikace Archive to umí.</translation>
+        </message>
+        <message>
+            <source>There was nothing in %1 to extract.</source>
+            <translation>V %1 nebylo nic k extrahování.</translation>
+        </message>
+        <message>
+            <source>extract</source>
+            <translation>extrahovat</translation>
         </message>
     </context>
     <context>
@@ -1769,6 +1851,10 @@
         <message>
             <source>Files will sign out of it and forget the copies kept on this PC. Everything stays in the cloud, and you can add the drive again at any time.</source>
             <translation>Aplikace Soubory se z ní odhlásí a zapomene kopie uložené na tomto počítači. Vše zůstane v cloudu a jednotku můžete kdykoli přidat znovu.</translation>
+        </message>
+        <message>
+            <source>Extract all…</source>
+            <translation>Extrahovat vše…</translation>
         </message>
     </context>
     <context>

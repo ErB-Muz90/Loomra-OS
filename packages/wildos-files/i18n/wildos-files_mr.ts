@@ -618,6 +618,56 @@
         </message>
     </context>
     <context>
+        <name>ExtractDialog</name>
+        <message>
+            <source>Extract all</source>
+            <translation>सर्व एक्स्ट्रॅक्ट करा</translation>
+        </message>
+        <message>
+            <source>Files will be extracted to this folder.</source>
+            <translation>फायली या फोल्डरमध्ये एक्स्ट्रॅक्ट केल्या जातील.</translation>
+        </message>
+        <message>
+            <source>Folder</source>
+            <translation>फोल्डर</translation>
+        </message>
+        <message>
+            <source>Browse…</source>
+            <translation>ब्राउझ करा…</translation>
+        </message>
+        <message>
+            <source>Show extracted files when complete</source>
+            <translation>पूर्ण झाल्यावर एक्स्ट्रॅक्ट केलेल्या फायली दाखवा</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>रद्द करा</translation>
+        </message>
+        <message>
+            <source>Extract</source>
+            <translation>एक्स्ट्रॅक्ट करा</translation>
+        </message>
+    </context>
+    <context>
+        <name>ExtractJob</name>
+        <message>
+            <source>%1 could not be opened. It may be damaged, or not finished downloading.</source>
+            <translation>%1 उघडता आले नाही. ते खराब झालेले असू शकते किंवा त्याचे डाउनलोड पूर्ण झाले नसेल.</translation>
+        </message>
+        <message>
+            <source>%1 could not be saved. Check there is enough space and you can save in this folder.</source>
+            <translation>%1 सेव्ह करता आले नाही. पुरेशी जागा आहे आणि तुम्ही या फोल्डरमध्ये सेव्ह करू शकता हे तपासा.</translation>
+        </message>
+        <message>
+            <source>Extracting</source>
+            <translation>एक्स्ट्रॅक्ट करत आहे</translation>
+        </message>
+        <message>
+            <source>From</source>
+            <translation>कुठून</translation>
+        </message>
+    </context>
+    <context>
         <name>FileOps</name>
         <message>
             <source>You cannot save in this folder, so the ZIP file has nowhere to go. Copy the items somewhere of yours first.</source>
@@ -1084,6 +1134,38 @@
         <message>
             <source>You cannot save in this folder, so the compressed file has nowhere to go. Copy the items somewhere of yours first.</source>
             <translation>आपण या फोल्डरमध्ये जतन करू शकत नाही, म्हणून कॉम्प्रेस केलेल्या फाइलला जाण्यासाठी जागा नाही. आधी आयटम्स आपल्या स्वतःच्या एखाद्या ठिकाणी कॉपी करा.</translation>
+        </message>
+        <message>
+            <source>Type the folder to extract the files to.</source>
+            <translation>फायली ज्या फोल्डरमध्ये एक्स्ट्रॅक्ट करायच्या ते टाइप करा.</translation>
+        </message>
+        <message>
+            <source>There is a file with that name. Choose a folder.</source>
+            <translation>त्या नावाची फाइल आधीच आहे. एक फोल्डर निवडा.</translation>
+        </message>
+        <message>
+            <source>You cannot save in this folder. Choose one of yours, such as Downloads.</source>
+            <translation>तुम्ही या फोल्डरमध्ये सेव्ह करू शकत नाही. तुमचे एखादे फोल्डर निवडा, जसे डाउनलोड.</translation>
+        </message>
+        <message>
+            <source>Extract to</source>
+            <translation>इथे एक्स्ट्रॅक्ट करा:</translation>
+        </message>
+        <message>
+            <source>%1 is protected with a password. Open it in Archive to type the password.</source>
+            <translation>%1 पासवर्डने सुरक्षित आहे. पासवर्ड टाइप करण्यासाठी ते Archive मध्ये उघडा.</translation>
+        </message>
+        <message>
+            <source>%1 is protected with a password, which Files cannot open. The Archive app can.</source>
+            <translation>%1 अशा पासवर्डने सुरक्षित आहे जो Files उघडू शकत नाही. Archive अ‍ॅप उघडू शकते.</translation>
+        </message>
+        <message>
+            <source>There was nothing in %1 to extract.</source>
+            <translation>%1 मध्ये एक्स्ट्रॅक्ट करण्यासारखे काही नव्हते.</translation>
+        </message>
+        <message>
+            <source>extract</source>
+            <translation>एक्स्ट्रॅक्ट करण्याची</translation>
         </message>
     </context>
     <context>
@@ -1767,6 +1849,10 @@
         <message>
             <source>Files will sign out of it and forget the copies kept on this PC. Everything stays in the cloud, and you can add the drive again at any time.</source>
             <translation>फायली त्यातून साइन आउट करेल आणि या PC वर ठेवलेल्या प्रती विसरेल. सर्व काही क्लाउडमध्ये राहते आणि आपण कधीही ड्राइव्ह पुन्हा जोडू शकता.</translation>
+        </message>
+        <message>
+            <source>Extract all…</source>
+            <translation>सर्व एक्स्ट्रॅक्ट करा…</translation>
         </message>
     </context>
     <context>

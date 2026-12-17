@@ -618,6 +618,56 @@
         </message>
     </context>
     <context>
+        <name>ExtractDialog</name>
+        <message>
+            <source>Extract all</source>
+            <translation>Wyodrębnij wszystko</translation>
+        </message>
+        <message>
+            <source>Files will be extracted to this folder.</source>
+            <translation>Pliki zostaną wyodrębnione do tego folderu.</translation>
+        </message>
+        <message>
+            <source>Folder</source>
+            <translation>Folder</translation>
+        </message>
+        <message>
+            <source>Browse…</source>
+            <translation>Przeglądaj…</translation>
+        </message>
+        <message>
+            <source>Show extracted files when complete</source>
+            <translation>Pokaż wyodrębnione pliki po zakończeniu</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Anuluj</translation>
+        </message>
+        <message>
+            <source>Extract</source>
+            <translation>Wyodrębnij</translation>
+        </message>
+    </context>
+    <context>
+        <name>ExtractJob</name>
+        <message>
+            <source>%1 could not be opened. It may be damaged, or not finished downloading.</source>
+            <translation>Nie można otworzyć %1. Plik może być uszkodzony lub nie został do końca pobrany.</translation>
+        </message>
+        <message>
+            <source>%1 could not be saved. Check there is enough space and you can save in this folder.</source>
+            <translation>Nie można zapisać %1. Sprawdź, czy jest dość miejsca i czy możesz zapisywać w tym folderze.</translation>
+        </message>
+        <message>
+            <source>Extracting</source>
+            <translation>Wyodrębnianie</translation>
+        </message>
+        <message>
+            <source>From</source>
+            <translation>Z</translation>
+        </message>
+    </context>
+    <context>
         <name>FileOps</name>
         <message>
             <source>You cannot save in this folder, so the ZIP file has nowhere to go. Copy the items somewhere of yours first.</source>
@@ -1086,6 +1136,38 @@
         <message>
             <source>You cannot save in this folder, so the compressed file has nowhere to go. Copy the items somewhere of yours first.</source>
             <translation>Nie możesz zapisywać w tym folderze, więc nie ma gdzie umieścić skompresowanego pliku. Najpierw skopiuj elementy do jednego ze swoich folderów.</translation>
+        </message>
+        <message>
+            <source>Type the folder to extract the files to.</source>
+            <translation>Wpisz folder, do którego mają zostać wyodrębnione pliki.</translation>
+        </message>
+        <message>
+            <source>There is a file with that name. Choose a folder.</source>
+            <translation>Istnieje plik o tej nazwie. Wybierz folder.</translation>
+        </message>
+        <message>
+            <source>You cannot save in this folder. Choose one of yours, such as Downloads.</source>
+            <translation>Nie możesz zapisywać w tym folderze. Wybierz własny, na przykład Pobrane.</translation>
+        </message>
+        <message>
+            <source>Extract to</source>
+            <translation>Wyodrębnij do</translation>
+        </message>
+        <message>
+            <source>%1 is protected with a password. Open it in Archive to type the password.</source>
+            <translation>%1 jest chroniony hasłem. Otwórz go w aplikacji Archive, aby wpisać hasło.</translation>
+        </message>
+        <message>
+            <source>%1 is protected with a password, which Files cannot open. The Archive app can.</source>
+            <translation>%1 jest chroniony hasłem, którego Files nie potrafi otworzyć. Aplikacja Archive potrafi.</translation>
+        </message>
+        <message>
+            <source>There was nothing in %1 to extract.</source>
+            <translation>W %1 nie było nic do wyodrębnienia.</translation>
+        </message>
+        <message>
+            <source>extract</source>
+            <translation>wyodrębnić</translation>
         </message>
     </context>
     <context>
@@ -1769,6 +1851,10 @@
         <message>
             <source>Files will sign out of it and forget the copies kept on this PC. Everything stays in the cloud, and you can add the drive again at any time.</source>
             <translation>Pliki wylogują się z niego i usuną kopie przechowywane na tym komputerze. Wszystko pozostanie w chmurze, a dysk możesz dodać ponownie w dowolnej chwili.</translation>
+        </message>
+        <message>
+            <source>Extract all…</source>
+            <translation>Wyodrębnij wszystko…</translation>
         </message>
     </context>
     <context>

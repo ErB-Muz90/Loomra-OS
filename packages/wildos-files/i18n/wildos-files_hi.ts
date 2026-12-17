@@ -618,6 +618,56 @@
         </message>
     </context>
     <context>
+        <name>ExtractDialog</name>
+        <message>
+            <source>Extract all</source>
+            <translation>सभी निकालें</translation>
+        </message>
+        <message>
+            <source>Files will be extracted to this folder.</source>
+            <translation>फ़ाइलें इस फ़ोल्डर में निकाली जाएँगी।</translation>
+        </message>
+        <message>
+            <source>Folder</source>
+            <translation>फ़ोल्डर</translation>
+        </message>
+        <message>
+            <source>Browse…</source>
+            <translation>ब्राउज़ करें…</translation>
+        </message>
+        <message>
+            <source>Show extracted files when complete</source>
+            <translation>पूरा होने पर निकाली गई फ़ाइलें दिखाएँ</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>रद्द करें</translation>
+        </message>
+        <message>
+            <source>Extract</source>
+            <translation>निकालें</translation>
+        </message>
+    </context>
+    <context>
+        <name>ExtractJob</name>
+        <message>
+            <source>%1 could not be opened. It may be damaged, or not finished downloading.</source>
+            <translation>%1 नहीं खोला जा सका। यह खराब हो सकता है, या इसका डाउनलोड पूरा नहीं हुआ है।</translation>
+        </message>
+        <message>
+            <source>%1 could not be saved. Check there is enough space and you can save in this folder.</source>
+            <translation>%1 सहेजा नहीं जा सका। देखें कि पर्याप्त जगह है और आप इस फ़ोल्डर में सहेज सकते हैं।</translation>
+        </message>
+        <message>
+            <source>Extracting</source>
+            <translation>निकाला जा रहा है</translation>
+        </message>
+        <message>
+            <source>From</source>
+            <translation>से</translation>
+        </message>
+    </context>
+    <context>
         <name>FileOps</name>
         <message>
             <source>You cannot save in this folder, so the ZIP file has nowhere to go. Copy the items somewhere of yours first.</source>
@@ -1084,6 +1134,38 @@
         <message>
             <source>You cannot save in this folder, so the compressed file has nowhere to go. Copy the items somewhere of yours first.</source>
             <translation>आप इस फ़ोल्डर में सहेज नहीं सकते, इसलिए संपीड़ित फ़ाइल के जाने की कोई जगह नहीं है। पहले आइटम को अपनी किसी जगह पर कॉपी करें।</translation>
+        </message>
+        <message>
+            <source>Type the folder to extract the files to.</source>
+            <translation>वह फ़ोल्डर लिखें जिसमें फ़ाइलें निकालनी हैं।</translation>
+        </message>
+        <message>
+            <source>There is a file with that name. Choose a folder.</source>
+            <translation>इस नाम की एक फ़ाइल पहले से है। कोई फ़ोल्डर चुनें।</translation>
+        </message>
+        <message>
+            <source>You cannot save in this folder. Choose one of yours, such as Downloads.</source>
+            <translation>आप इस फ़ोल्डर में सहेज नहीं सकते। अपना कोई फ़ोल्डर चुनें, जैसे डाउनलोड।</translation>
+        </message>
+        <message>
+            <source>Extract to</source>
+            <translation>यहाँ निकालें:</translation>
+        </message>
+        <message>
+            <source>%1 is protected with a password. Open it in Archive to type the password.</source>
+            <translation>%1 पासवर्ड से सुरक्षित है। पासवर्ड लिखने के लिए इसे Archive में खोलें।</translation>
+        </message>
+        <message>
+            <source>%1 is protected with a password, which Files cannot open. The Archive app can.</source>
+            <translation>%1 ऐसे पासवर्ड से सुरक्षित है जिसे Files नहीं खोल सकता। Archive ऐप खोल सकता है।</translation>
+        </message>
+        <message>
+            <source>There was nothing in %1 to extract.</source>
+            <translation>%1 में निकालने के लिए कुछ नहीं था।</translation>
+        </message>
+        <message>
+            <source>extract</source>
+            <translation>निकालने</translation>
         </message>
     </context>
     <context>
@@ -1767,6 +1849,10 @@
         <message>
             <source>Files will sign out of it and forget the copies kept on this PC. Everything stays in the cloud, and you can add the drive again at any time.</source>
             <translation>फ़ाइलें इससे साइन आउट कर देगा और इस PC पर रखी प्रतियाँ भूल जाएगा। सब कुछ क्लाउड में रहता है, और आप कभी भी ड्राइव फिर से जोड़ सकते हैं।</translation>
+        </message>
+        <message>
+            <source>Extract all…</source>
+            <translation>सभी निकालें…</translation>
         </message>
     </context>
     <context>

@@ -618,6 +618,56 @@
         </message>
     </context>
     <context>
+        <name>ExtractDialog</name>
+        <message>
+            <source>Extract all</source>
+            <translation>Alles uitpakken</translation>
+        </message>
+        <message>
+            <source>Files will be extracted to this folder.</source>
+            <translation>De bestanden worden in deze map uitgepakt.</translation>
+        </message>
+        <message>
+            <source>Folder</source>
+            <translation>Map</translation>
+        </message>
+        <message>
+            <source>Browse…</source>
+            <translation>Bladeren…</translation>
+        </message>
+        <message>
+            <source>Show extracted files when complete</source>
+            <translation>Uitgepakte bestanden weergeven als het klaar is</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Annuleren</translation>
+        </message>
+        <message>
+            <source>Extract</source>
+            <translation>Uitpakken</translation>
+        </message>
+    </context>
+    <context>
+        <name>ExtractJob</name>
+        <message>
+            <source>%1 could not be opened. It may be damaged, or not finished downloading.</source>
+            <translation>%1 kon niet worden geopend. Het is misschien beschadigd of nog niet helemaal gedownload.</translation>
+        </message>
+        <message>
+            <source>%1 could not be saved. Check there is enough space and you can save in this folder.</source>
+            <translation>%1 kon niet worden opgeslagen. Controleer of er genoeg ruimte is en of je in deze map kunt opslaan.</translation>
+        </message>
+        <message>
+            <source>Extracting</source>
+            <translation>Uitpakken</translation>
+        </message>
+        <message>
+            <source>From</source>
+            <translation>Van</translation>
+        </message>
+    </context>
+    <context>
         <name>FileOps</name>
         <message>
             <source>You cannot save in this folder, so the ZIP file has nowhere to go. Copy the items somewhere of yours first.</source>
@@ -1084,6 +1134,38 @@
         <message>
             <source>You cannot save in this folder, so the compressed file has nowhere to go. Copy the items somewhere of yours first.</source>
             <translation>Je kunt niet opslaan in deze map, dus het gecomprimeerde bestand kan nergens heen. Kopieer de items eerst naar een eigen map.</translation>
+        </message>
+        <message>
+            <source>Type the folder to extract the files to.</source>
+            <translation>Typ de map waarin de bestanden moeten worden uitgepakt.</translation>
+        </message>
+        <message>
+            <source>There is a file with that name. Choose a folder.</source>
+            <translation>Er is al een bestand met die naam. Kies een map.</translation>
+        </message>
+        <message>
+            <source>You cannot save in this folder. Choose one of yours, such as Downloads.</source>
+            <translation>Je kunt niet opslaan in deze map. Kies een eigen map, zoals Downloads.</translation>
+        </message>
+        <message>
+            <source>Extract to</source>
+            <translation>Uitpakken naar</translation>
+        </message>
+        <message>
+            <source>%1 is protected with a password. Open it in Archive to type the password.</source>
+            <translation>%1 is beveiligd met een wachtwoord. Open het in Archive om het wachtwoord te typen.</translation>
+        </message>
+        <message>
+            <source>%1 is protected with a password, which Files cannot open. The Archive app can.</source>
+            <translation>%1 is beveiligd met een wachtwoord dat Files niet kan openen. De app Archive kan dat wel.</translation>
+        </message>
+        <message>
+            <source>There was nothing in %1 to extract.</source>
+            <translation>Er was niets in %1 om uit te pakken.</translation>
+        </message>
+        <message>
+            <source>extract</source>
+            <translation>uitpakken</translation>
         </message>
     </context>
     <context>
@@ -1767,6 +1849,10 @@
         <message>
             <source>Files will sign out of it and forget the copies kept on this PC. Everything stays in the cloud, and you can add the drive again at any time.</source>
             <translation>Bestanden meldt zich ervan af en vergeet de kopieën die op deze pc worden bewaard. Alles blijft in de cloud en je kunt de schijf altijd opnieuw toevoegen.</translation>
+        </message>
+        <message>
+            <source>Extract all…</source>
+            <translation>Alles uitpakken…</translation>
         </message>
     </context>
     <context>

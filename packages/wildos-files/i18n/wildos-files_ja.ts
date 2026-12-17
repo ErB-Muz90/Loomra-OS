@@ -618,6 +618,56 @@
         </message>
     </context>
     <context>
+        <name>ExtractDialog</name>
+        <message>
+            <source>Extract all</source>
+            <translation>すべて展開</translation>
+        </message>
+        <message>
+            <source>Files will be extracted to this folder.</source>
+            <translation>ファイルはこのフォルダーに展開されます。</translation>
+        </message>
+        <message>
+            <source>Folder</source>
+            <translation>フォルダー</translation>
+        </message>
+        <message>
+            <source>Browse…</source>
+            <translation>参照…</translation>
+        </message>
+        <message>
+            <source>Show extracted files when complete</source>
+            <translation>完了時に展開されたファイルを表示する</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>キャンセル</translation>
+        </message>
+        <message>
+            <source>Extract</source>
+            <translation>展開</translation>
+        </message>
+    </context>
+    <context>
+        <name>ExtractJob</name>
+        <message>
+            <source>%1 could not be opened. It may be damaged, or not finished downloading.</source>
+            <translation>%1 を開けませんでした。破損しているか、ダウンロードが完了していない可能性があります。</translation>
+        </message>
+        <message>
+            <source>%1 could not be saved. Check there is enough space and you can save in this folder.</source>
+            <translation>%1 を保存できませんでした。空き容量が十分あり、このフォルダーに保存できることを確認してください。</translation>
+        </message>
+        <message>
+            <source>Extracting</source>
+            <translation>展開中</translation>
+        </message>
+        <message>
+            <source>From</source>
+            <translation>展開元</translation>
+        </message>
+    </context>
+    <context>
         <name>FileOps</name>
         <message>
             <source>You cannot save in this folder, so the ZIP file has nowhere to go. Copy the items somewhere of yours first.</source>
@@ -1082,6 +1132,38 @@
         <message>
             <source>You cannot save in this folder, so the compressed file has nowhere to go. Copy the items somewhere of yours first.</source>
             <translation>このフォルダーには保存できないため、圧縮ファイルの保存先がありません。まず、項目を自分の場所にコピーしてください。</translation>
+        </message>
+        <message>
+            <source>Type the folder to extract the files to.</source>
+            <translation>ファイルの展開先フォルダーを入力してください。</translation>
+        </message>
+        <message>
+            <source>There is a file with that name. Choose a folder.</source>
+            <translation>その名前のファイルがあります。フォルダーを選んでください。</translation>
+        </message>
+        <message>
+            <source>You cannot save in this folder. Choose one of yours, such as Downloads.</source>
+            <translation>このフォルダーには保存できません。ダウンロードなど、自分のフォルダーを選んでください。</translation>
+        </message>
+        <message>
+            <source>Extract to</source>
+            <translation>展開先</translation>
+        </message>
+        <message>
+            <source>%1 is protected with a password. Open it in Archive to type the password.</source>
+            <translation>%1 はパスワードで保護されています。Archive で開いてパスワードを入力してください。</translation>
+        </message>
+        <message>
+            <source>%1 is protected with a password, which Files cannot open. The Archive app can.</source>
+            <translation>%1 は Files では開けないパスワードで保護されています。Archive アプリなら開けます。</translation>
+        </message>
+        <message>
+            <source>There was nothing in %1 to extract.</source>
+            <translation>%1 には展開するものがありませんでした。</translation>
+        </message>
+        <message>
+            <source>extract</source>
+            <translation>展開する</translation>
         </message>
     </context>
     <context>
@@ -1765,6 +1847,10 @@
         <message>
             <source>Files will sign out of it and forget the copies kept on this PC. Everything stays in the cloud, and you can add the drive again at any time.</source>
             <translation>ファイルはこのドライブからサインアウトし、この PC に保存されているコピーを破棄します。すべてクラウドに残り、ドライブはいつでもまた追加できます。</translation>
+        </message>
+        <message>
+            <source>Extract all…</source>
+            <translation>すべて展開…</translation>
         </message>
     </context>
     <context>

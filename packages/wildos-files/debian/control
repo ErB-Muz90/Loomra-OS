@@ -17,6 +17,7 @@ Build-Depends:
  libkf6windowsystem-dev,
  libkf6purpose-dev,
  libkf6archive-dev,
+ libarchive-dev,
  libkf6filemetadata-dev,
  libseccomp-dev,
  pkgconf,

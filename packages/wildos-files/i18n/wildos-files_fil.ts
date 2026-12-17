@@ -618,6 +618,56 @@
         </message>
     </context>
     <context>
+        <name>ExtractDialog</name>
+        <message>
+            <source>Extract all</source>
+            <translation>I-extract lahat</translation>
+        </message>
+        <message>
+            <source>Files will be extracted to this folder.</source>
+            <translation>Ie-extract ang mga file sa folder na ito.</translation>
+        </message>
+        <message>
+            <source>Folder</source>
+            <translation>Folder</translation>
+        </message>
+        <message>
+            <source>Browse…</source>
+            <translation>Mag-browse…</translation>
+        </message>
+        <message>
+            <source>Show extracted files when complete</source>
+            <translation>Ipakita ang mga na-extract na file kapag tapos na</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Kanselahin</translation>
+        </message>
+        <message>
+            <source>Extract</source>
+            <translation>I-extract</translation>
+        </message>
+    </context>
+    <context>
+        <name>ExtractJob</name>
+        <message>
+            <source>%1 could not be opened. It may be damaged, or not finished downloading.</source>
+            <translation>Hindi mabuksan ang %1. Maaaring sira ito o hindi pa tapos ma-download.</translation>
+        </message>
+        <message>
+            <source>%1 could not be saved. Check there is enough space and you can save in this folder.</source>
+            <translation>Hindi ma-save ang %1. Tiyaking may sapat na espasyo at makakapag-save ka sa folder na ito.</translation>
+        </message>
+        <message>
+            <source>Extracting</source>
+            <translation>Ine-extract</translation>
+        </message>
+        <message>
+            <source>From</source>
+            <translation>Mula sa</translation>
+        </message>
+    </context>
+    <context>
         <name>FileOps</name>
         <message>
             <source>You cannot save in this folder, so the ZIP file has nowhere to go. Copy the items somewhere of yours first.</source>
@@ -1084,6 +1134,38 @@
         <message>
             <source>You cannot save in this folder, so the compressed file has nowhere to go. Copy the items somewhere of yours first.</source>
             <translation>Hindi ka makakapag-save sa folder na ito, kaya walang mapupuntahan ang compressed file. Kopyahin muna ang mga item sa isang lugar na sa iyo.</translation>
+        </message>
+        <message>
+            <source>Type the folder to extract the files to.</source>
+            <translation>I-type ang folder kung saan ie-extract ang mga file.</translation>
+        </message>
+        <message>
+            <source>There is a file with that name. Choose a folder.</source>
+            <translation>May file na may ganyang pangalan. Pumili ng folder.</translation>
+        </message>
+        <message>
+            <source>You cannot save in this folder. Choose one of yours, such as Downloads.</source>
+            <translation>Hindi ka makakapag-save sa folder na ito. Pumili ng sa iyo, gaya ng Downloads.</translation>
+        </message>
+        <message>
+            <source>Extract to</source>
+            <translation>I-extract sa</translation>
+        </message>
+        <message>
+            <source>%1 is protected with a password. Open it in Archive to type the password.</source>
+            <translation>Protektado ng password ang %1. Buksan ito sa Archive para i-type ang password.</translation>
+        </message>
+        <message>
+            <source>%1 is protected with a password, which Files cannot open. The Archive app can.</source>
+            <translation>Protektado ng password ang %1, na hindi mabuksan ng Files. Kaya ito ng Archive app.</translation>
+        </message>
+        <message>
+            <source>There was nothing in %1 to extract.</source>
+            <translation>Walang ma-extract sa %1.</translation>
+        </message>
+        <message>
+            <source>extract</source>
+            <translation>mag-extract</translation>
         </message>
     </context>
     <context>
@@ -1767,6 +1849,10 @@
         <message>
             <source>Files will sign out of it and forget the copies kept on this PC. Everything stays in the cloud, and you can add the drive again at any time.</source>
             <translation>Magsa-sign out dito ang Mga File at kakalimutan ang mga kopyang nakatago sa PC na ito. Mananatili sa cloud ang lahat, at maaari mong idagdag muli ang drive anumang oras.</translation>
+        </message>
+        <message>
+            <source>Extract all…</source>
+            <translation>I-extract lahat…</translation>
         </message>
     </context>
     <context>

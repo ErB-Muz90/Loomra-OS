@@ -149,11 +149,20 @@ public:
     // or "tar".
     Q_INVOKABLE void compressAs(const QList<QUrl> &urls, const QString &format);
     // Archive (wildos-archive): Compress... opens its New archive with the
-    // selection, Extract here unpacks archives beside themselves.
+    // selection, Extract here unpacks archives beside themselves. Without
+    // Archive, Files extracts them itself (extractjob.h), as it always does
+    // for Extract all.
     Q_INVOKABLE bool canUseArchive() const;
     Q_INVOKABLE bool areArchives(const QList<QUrl> &urls) const;
     Q_INVOKABLE void compressWith(const QList<QUrl> &urls);
     Q_INVOKABLE void extractHere(const QList<QUrl> &urls);
+    // Extract all: the folder it suggests, a check of what was typed
+    // ({ ok, path, error }), a folder picker that answers with
+    // extractFolderChosen, and the extraction itself.
+    Q_INVOKABLE QString extractDestination(const QUrl &archive) const;
+    Q_INVOKABLE QVariantMap checkExtractDestination(const QUrl &archive, const QString &typed) const;
+    Q_INVOKABLE void chooseExtractFolder(QObject *window, const QString &start);
+    Q_INVOKABLE void extractAll(const QUrl &archive, const QString &destination, bool show);
     Q_INVOKABLE bool canWriteIn(const QUrl &folder) const;
     Q_INVOKABLE QVariantList sendTargets(const QList<QUrl> &urls) const;
     Q_INVOKABLE void sendTo(const QList<QUrl> &urls, const QString &kind, const QUrl &target);
@@ -207,10 +216,14 @@ Q_SIGNALS:
     void created(const QUrl &folder, const QList<QUrl> &urls, bool rename);
     // No app is set for these files; the window shows its app chooser.
     void chooseAppRequested(const QList<QUrl> &urls);
+    void extractFolderChosen(const QString &path);
+    // Extract all finished with Show extracted files ticked.
+    void showFolder(const QUrl &folder);
 
 private:
     explicit FileOps(QObject *parent = nullptr);
     KJobUiDelegate *delegate();
+    void startExtract(const QString &archive, const QString &destination, bool here, bool show);
     void reportLaunch(KJob *job);
     void askToRun(const QUrl &url);
     // A shortcut whose Exec line only GNOME reads (desktopexec.h).

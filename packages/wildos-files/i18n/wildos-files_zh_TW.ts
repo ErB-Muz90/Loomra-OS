@@ -618,6 +618,56 @@
         </message>
     </context>
     <context>
+        <name>ExtractDialog</name>
+        <message>
+            <source>Extract all</source>
+            <translation>全部解壓縮</translation>
+        </message>
+        <message>
+            <source>Files will be extracted to this folder.</source>
+            <translation>檔案將解壓縮到這個資料夾。</translation>
+        </message>
+        <message>
+            <source>Folder</source>
+            <translation>資料夾</translation>
+        </message>
+        <message>
+            <source>Browse…</source>
+            <translation>瀏覽…</translation>
+        </message>
+        <message>
+            <source>Show extracted files when complete</source>
+            <translation>完成後顯示解壓縮的檔案</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>取消</translation>
+        </message>
+        <message>
+            <source>Extract</source>
+            <translation>解壓縮</translation>
+        </message>
+    </context>
+    <context>
+        <name>ExtractJob</name>
+        <message>
+            <source>%1 could not be opened. It may be damaged, or not finished downloading.</source>
+            <translation>無法開啟 %1。它可能已損毀，或尚未下載完成。</translation>
+        </message>
+        <message>
+            <source>%1 could not be saved. Check there is enough space and you can save in this folder.</source>
+            <translation>無法儲存 %1。請確認空間足夠，且你可以在這個資料夾中儲存。</translation>
+        </message>
+        <message>
+            <source>Extracting</source>
+            <translation>正在解壓縮</translation>
+        </message>
+        <message>
+            <source>From</source>
+            <translation>來源</translation>
+        </message>
+    </context>
+    <context>
         <name>FileOps</name>
         <message>
             <source>You cannot save in this folder, so the ZIP file has nowhere to go. Copy the items somewhere of yours first.</source>
@@ -1082,6 +1132,38 @@
         <message>
             <source>You cannot save in this folder, so the compressed file has nowhere to go. Copy the items somewhere of yours first.</source>
             <translation>您無法在此資料夾中儲存，因此壓縮檔沒有地方可以存放。請先將這些項目複製到您自己的某個位置。</translation>
+        </message>
+        <message>
+            <source>Type the folder to extract the files to.</source>
+            <translation>輸入要將檔案解壓縮到的資料夾。</translation>
+        </message>
+        <message>
+            <source>There is a file with that name. Choose a folder.</source>
+            <translation>已有同名檔案。請選擇資料夾。</translation>
+        </message>
+        <message>
+            <source>You cannot save in this folder. Choose one of yours, such as Downloads.</source>
+            <translation>你無法在這個資料夾中儲存。請選擇你自己的資料夾，例如「下載」。</translation>
+        </message>
+        <message>
+            <source>Extract to</source>
+            <translation>解壓縮到</translation>
+        </message>
+        <message>
+            <source>%1 is protected with a password. Open it in Archive to type the password.</source>
+            <translation>%1 受密碼保護。請在 Archive 中開啟以輸入密碼。</translation>
+        </message>
+        <message>
+            <source>%1 is protected with a password, which Files cannot open. The Archive app can.</source>
+            <translation>%1 受 Files 無法開啟的密碼保護。Archive 應用程式可以開啟。</translation>
+        </message>
+        <message>
+            <source>There was nothing in %1 to extract.</source>
+            <translation>%1 中沒有可解壓縮的內容。</translation>
+        </message>
+        <message>
+            <source>extract</source>
+            <translation>解壓縮</translation>
         </message>
     </context>
     <context>
@@ -1765,6 +1847,10 @@
         <message>
             <source>Files will sign out of it and forget the copies kept on this PC. Everything stays in the cloud, and you can add the drive again at any time.</source>
             <translation>「檔案」將會登出，並清除保存在這部電腦上的副本。所有內容都會保留在雲端，您隨時可以再次新增此雲端硬碟。</translation>
+        </message>
+        <message>
+            <source>Extract all…</source>
+            <translation>全部解壓縮…</translation>
         </message>
     </context>
     <context>

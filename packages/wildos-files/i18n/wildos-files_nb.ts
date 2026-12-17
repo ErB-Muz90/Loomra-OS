@@ -618,6 +618,56 @@
         </message>
     </context>
     <context>
+        <name>ExtractDialog</name>
+        <message>
+            <source>Extract all</source>
+            <translation>Pakk ut alle</translation>
+        </message>
+        <message>
+            <source>Files will be extracted to this folder.</source>
+            <translation>Filene pakkes ut til denne mappen.</translation>
+        </message>
+        <message>
+            <source>Folder</source>
+            <translation>Mappe</translation>
+        </message>
+        <message>
+            <source>Browse…</source>
+            <translation>Bla gjennom…</translation>
+        </message>
+        <message>
+            <source>Show extracted files when complete</source>
+            <translation>Vis utpakkede filer når det er ferdig</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Avbryt</translation>
+        </message>
+        <message>
+            <source>Extract</source>
+            <translation>Pakk ut</translation>
+        </message>
+    </context>
+    <context>
+        <name>ExtractJob</name>
+        <message>
+            <source>%1 could not be opened. It may be damaged, or not finished downloading.</source>
+            <translation>%1 kunne ikke åpnes. Den kan være skadet eller ikke ferdig lastet ned.</translation>
+        </message>
+        <message>
+            <source>%1 could not be saved. Check there is enough space and you can save in this folder.</source>
+            <translation>%1 kunne ikke lagres. Sjekk at det er nok plass og at du kan lagre i denne mappen.</translation>
+        </message>
+        <message>
+            <source>Extracting</source>
+            <translation>Pakker ut</translation>
+        </message>
+        <message>
+            <source>From</source>
+            <translation>Fra</translation>
+        </message>
+    </context>
+    <context>
         <name>FileOps</name>
         <message>
             <source>You cannot save in this folder, so the ZIP file has nowhere to go. Copy the items somewhere of yours first.</source>
@@ -1084,6 +1134,38 @@
         <message>
             <source>You cannot save in this folder, so the compressed file has nowhere to go. Copy the items somewhere of yours first.</source>
             <translation>Du kan ikke lagre i denne mappen, så den komprimerte filen har ingen steder å gå. Kopier elementene til et sted som er ditt, først.</translation>
+        </message>
+        <message>
+            <source>Type the folder to extract the files to.</source>
+            <translation>Skriv inn mappen filene skal pakkes ut til.</translation>
+        </message>
+        <message>
+            <source>There is a file with that name. Choose a folder.</source>
+            <translation>Det finnes en fil med det navnet. Velg en mappe.</translation>
+        </message>
+        <message>
+            <source>You cannot save in this folder. Choose one of yours, such as Downloads.</source>
+            <translation>Du kan ikke lagre i denne mappen. Velg en av dine egne, for eksempel Nedlastinger.</translation>
+        </message>
+        <message>
+            <source>Extract to</source>
+            <translation>Pakk ut til</translation>
+        </message>
+        <message>
+            <source>%1 is protected with a password. Open it in Archive to type the password.</source>
+            <translation>%1 er beskyttet med passord. Åpne den i Archive for å skrive inn passordet.</translation>
+        </message>
+        <message>
+            <source>%1 is protected with a password, which Files cannot open. The Archive app can.</source>
+            <translation>%1 er beskyttet med et passord Files ikke kan åpne. Appen Archive kan det.</translation>
+        </message>
+        <message>
+            <source>There was nothing in %1 to extract.</source>
+            <translation>Det var ingenting i %1 å pakke ut.</translation>
+        </message>
+        <message>
+            <source>extract</source>
+            <translation>pakke ut</translation>
         </message>
     </context>
     <context>
@@ -1767,6 +1849,10 @@
         <message>
             <source>Files will sign out of it and forget the copies kept on this PC. Everything stays in the cloud, and you can add the drive again at any time.</source>
             <translation>Filer logger av den og glemmer kopiene som er lagret på denne PC-en. Alt blir værende i skyen, og du kan legge til stasjonen igjen når som helst.</translation>
+        </message>
+        <message>
+            <source>Extract all…</source>
+            <translation>Pakk ut alle…</translation>
         </message>
     </context>
     <context>

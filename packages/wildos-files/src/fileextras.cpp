@@ -5,6 +5,7 @@
 #include "fileops.h"
 
 #include "drives.h"
+#include "extractjob.h"
 #include "format.h"
 #include "linkeddevices.h"
 #include "settings.h"
@@ -20,10 +21,13 @@
 #include <QDBusMessage>
 #include <QDir>
 #include <QDirIterator>
+#include <QFileDialog>
 #include <QFileInfo>
 #include <QMimeDatabase>
 #include <QProcess>
 #include <QStandardPaths>
+#include <QTemporaryDir>
+#include <QWindow>
 
 namespace
 {
@@ -148,7 +152,7 @@ bool FileOps::areArchives(const QList<QUrl> &urls) const
         QStringLiteral("application/zstd"), QStringLiteral("application/x-lzma"), QStringLiteral("application/x-cpio"),
         QStringLiteral("application/vnd.ms-cab-compressed"), QStringLiteral("application/x-lha"),
     };
-    if (urls.isEmpty() || !canUseArchive()) {
+    if (urls.isEmpty()) {
         return false;
     }
     static QMimeDatabase db;
@@ -192,13 +196,223 @@ void FileOps::extractHere(const QList<QUrl> &urls)
             args.append(url.toLocalFile());
         }
     }
+    if (args.size() < 2) {
+        return;
+    }
     if (!QFileInfo(QFileInfo(urls.value(0).toLocalFile()).absolutePath()).isWritable()) {
         Q_EMIT failed(QCoreApplication::translate("FileOps", "You cannot save in this folder, so there is nowhere to extract to. Copy the archive somewhere of yours first."));
         return;
     }
-    if (!QProcess::startDetached(QStringLiteral("wildos-archive"), args)) {
-        Q_EMIT failed(QCoreApplication::translate("FileOps", "Archive could not be opened."));
+    // Archive asks for a password and what to do when the folder is already
+    // there; without it Files does the extracting.
+    if (canUseArchive()) {
+        if (QProcess::startDetached(QStringLiteral("wildos-archive"), args)) {
+            return;
+        }
     }
+    for (const QString &path : args.mid(1)) {
+        startExtract(path, QFileInfo(path).absolutePath(), true, false);
+    }
+}
+
+namespace
+{
+// "Holiday photos" for Holiday photos.zip and Holiday photos.tar.gz.
+QString archiveBaseName(const QString &path)
+{
+    static QMimeDatabase db;
+    const QString name = QFileInfo(path).fileName();
+    const QString suffix = db.suffixForFileName(name);
+    QString base = suffix.isEmpty() ? QFileInfo(path).completeBaseName() : name.chopped(suffix.size() + 1);
+    if (base.isEmpty() || base.startsWith(QLatin1Char('.'))) {
+        base = name;
+    }
+    return base;
+}
+
+QString expandPath(const QString &typed, const QString &relativeTo)
+{
+    QString path = typed.trimmed();
+    if (path == QLatin1String("~") || path.startsWith(QLatin1String("~/"))) {
+        path = QDir::homePath() + path.mid(1);
+    } else if (path.startsWith(QLatin1String("file:"))) {
+        path = QUrl(path).toLocalFile();
+    }
+    if (path.isEmpty()) {
+        return QString();
+    }
+    return QDir::cleanPath(QDir(relativeTo).absoluteFilePath(path));
+}
+}
+
+QString FileOps::extractDestination(const QUrl &archive) const
+{
+    // Beside the archive, as File Explorer suggests, or in Downloads when
+    // that folder cannot be saved in (a disc, someone else's folder).
+    const QString path = archive.toLocalFile();
+    QString folder = QFileInfo(path).absolutePath();
+    if (!QFileInfo(folder).isWritable()) {
+        folder = QStandardPaths::writableLocation(QStandardPaths::DownloadLocation);
+    }
+    return QDir(folder).filePath(archiveBaseName(path));
+}
+
+QVariantMap FileOps::checkExtractDestination(const QUrl &archive, const QString &typed) const
+{
+    const QString path = expandPath(typed, QFileInfo(archive.toLocalFile()).absolutePath());
+    QVariantMap check{{QStringLiteral("ok"), false}, {QStringLiteral("path"), path}};
+    if (path.isEmpty()) {
+        check[QStringLiteral("error")] = QCoreApplication::translate("FileOps", "Type the folder to extract the files to.");
+        return check;
+    }
+    const QFileInfo info(path);
+    if (info.exists() && !info.isDir()) {
+        check[QStringLiteral("error")] = QCoreApplication::translate("FileOps", "There is a file with that name. Choose a folder.");
+        return check;
+    }
+    // The nearest folder that is already there has to take new things.
+    QFileInfo existing = info;
+    while (!existing.exists() && existing.absoluteFilePath() != QDir::rootPath()) {
+        existing = QFileInfo(existing.absolutePath());
+    }
+    if (!existing.isDir() || !existing.isWritable()) {
+        check[QStringLiteral("error")] = QCoreApplication::translate("FileOps", "You cannot save in this folder. Choose one of yours, such as Downloads.");
+        return check;
+    }
+    check[QStringLiteral("ok")] = true;
+    return check;
+}
+
+void FileOps::chooseExtractFolder(QObject *window, const QString &start)
+{
+    QString from = start;
+    while (!from.isEmpty() && !QFileInfo(from).isDir() && from != QDir::rootPath()) {
+        from = QFileInfo(from).absolutePath();
+    }
+    auto *dialog = new QFileDialog(nullptr, QCoreApplication::translate("FileOps", "Extract to"), from.isEmpty() ? QDir::homePath() : from);
+    dialog->setAttribute(Qt::WA_DeleteOnClose);
+    dialog->setFileMode(QFileDialog::Directory);
+    dialog->setOption(QFileDialog::ShowDirsOnly);
+    dialog->setAcceptMode(QFileDialog::AcceptOpen);
+    connect(dialog, &QFileDialog::urlSelected, this, [this](const QUrl &url) {
+        if (url.isLocalFile()) {
+            Q_EMIT extractFolderChosen(url.toLocalFile());
+        }
+    });
+    if (auto *parent = qobject_cast<QWindow *>(window)) {
+        dialog->winId();
+        if (dialog->windowHandle()) {
+            dialog->windowHandle()->setTransientParent(parent);
+        }
+    }
+    dialog->open();
+}
+
+void FileOps::extractAll(const QUrl &archive, const QString &destination, bool show)
+{
+    const QVariantMap check = checkExtractDestination(archive, destination);
+    if (!check.value(QStringLiteral("ok")).toBool()) {
+        Q_EMIT failed(check.value(QStringLiteral("error")).toString());
+        return;
+    }
+    startExtract(archive.toLocalFile(), check.value(QStringLiteral("path")).toString(), false, show);
+}
+
+void FileOps::startExtract(const QString &archive, const QString &destination, bool here, bool show)
+{
+    // Everything is unpacked into an empty hidden folder first, on the same
+    // drive as where it ends up, then moved into place in one go: a
+    // cancelled or failed extraction leaves nothing half done, and Extract
+    // here can tell whether the archive holds one folder (which goes
+    // straight in) or loose files (which get a folder of their own).
+    const bool merge = !here && QFileInfo(destination).isDir();
+    const QString base = here || merge ? destination : QFileInfo(destination).absolutePath();
+    if (!QDir().mkpath(base)) {
+        Q_EMIT failed(QCoreApplication::translate("FileOps", "You cannot save in this folder, so there is nowhere to extract to. Copy the archive somewhere of yours first."));
+        return;
+    }
+    QTemporaryDir temp(QDir(base).filePath(QStringLiteral(".extracting-XXXXXX")));
+    if (!temp.isValid()) {
+        Q_EMIT failed(QCoreApplication::translate("FileOps", "You cannot save in this folder, so there is nowhere to extract to. Copy the archive somewhere of yours first."));
+        return;
+    }
+    temp.setAutoRemove(false);
+    const QString into = temp.path();
+
+    auto job = new ExtractJob(archive, into, this);
+    if (auto tracker = KIO::getJobTracker()) {
+        tracker->registerJob(job);
+    }
+    connect(job, &KJob::result, this, [this, job, archive, destination, base, into, here, merge, show] {
+        if (job->error() == KJob::KilledJobError) {
+            return;
+        }
+        if (job->error() == ExtractJob::PasswordNeeded) {
+            Q_EMIT failed(canUseArchive()
+                    ? QCoreApplication::translate("FileOps", "%1 is protected with a password. Open it in Archive to type the password.").arg(QFileInfo(archive).fileName())
+                    : QCoreApplication::translate("FileOps", "%1 is protected with a password, which Files cannot open. The Archive app can.").arg(QFileInfo(archive).fileName()));
+            return;
+        }
+        if (job->error()) {
+            Q_EMIT failedInDetail(job->errorText(), job->detail());
+            return;
+        }
+        QDir dir(into);
+        const QStringList top = dir.entryList(QDir::AllEntries | QDir::Hidden | QDir::System | QDir::NoDotAndDotDot);
+        if (top.isEmpty()) {
+            dir.removeRecursively();
+            Q_EMIT notice(QCoreApplication::translate("FileOps", "There was nothing in %1 to extract.").arg(QFileInfo(archive).fileName()));
+            return;
+        }
+        const QUrl baseUrl = QUrl::fromLocalFile(base);
+        const auto done = [this, show](const QUrl &folder, const QUrl &result) {
+            if (show) {
+                Q_EMIT showFolder(result);
+            } else {
+                Q_EMIT created(folder, {result}, false);
+            }
+        };
+        if (here) {
+            QString target;
+            if (top.size() == 1) {
+                const QFileInfo only(dir.filePath(top.constFirst()));
+                const QString suffix = only.isDir() || only.completeSuffix().isEmpty() ? QString() : QLatin1Char('.') + only.suffix();
+                target = QDir(base).filePath(uniqueName(baseUrl, top.constFirst().chopped(suffix.size()), suffix));
+                QFile::rename(only.absoluteFilePath(), target);
+                dir.removeRecursively();
+            } else {
+                target = QDir(base).filePath(uniqueName(baseUrl, archiveBaseName(archive), QString()));
+                QDir().rename(into, target);
+            }
+            Q_EMIT created(baseUrl, {QUrl::fromLocalFile(target)}, false);
+            return;
+        }
+        if (!merge) {
+            if (!QDir().rename(into, destination)) {
+                dir.removeRecursively();
+                Q_EMIT failed(QCoreApplication::translate("FileOps", "You cannot save in this folder, so there is nowhere to extract to. Copy the archive somewhere of yours first."));
+                return;
+            }
+            done(QUrl::fromLocalFile(QFileInfo(destination).absolutePath()), QUrl::fromLocalFile(destination));
+            return;
+        }
+        // Into a folder that is already there: a move, which asks about
+        // anything with the same name as a copy does.
+        QList<QUrl> items;
+        for (const QString &name : top) {
+            items.append(QUrl::fromLocalFile(dir.filePath(name)));
+        }
+        auto move = KIO::move(items, QUrl::fromLocalFile(destination));
+        move->setUiDelegate(delegate());
+        connect(move, &KJob::result, this, [move, into, destination, done] {
+            QDir(into).removeRecursively();
+            if (!move->error()) {
+                done(QUrl::fromLocalFile(QFileInfo(destination).absolutePath()), QUrl::fromLocalFile(destination));
+            }
+        });
+        watchJob(move, QCoreApplication::translate("FileOps", "extract"));
+    });
+    job->start();
 }
 
 QVariantList FileOps::sendTargets(const QList<QUrl> &urls) const

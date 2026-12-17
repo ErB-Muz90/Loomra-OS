@@ -618,6 +618,56 @@
         </message>
     </context>
     <context>
+        <name>ExtractDialog</name>
+        <message>
+            <source>Extract all</source>
+            <translation>Ekstrak semua</translation>
+        </message>
+        <message>
+            <source>Files will be extracted to this folder.</source>
+            <translation>Fail akan diekstrak ke folder ini.</translation>
+        </message>
+        <message>
+            <source>Folder</source>
+            <translation>Folder</translation>
+        </message>
+        <message>
+            <source>Browse…</source>
+            <translation>Semak imbas…</translation>
+        </message>
+        <message>
+            <source>Show extracted files when complete</source>
+            <translation>Tunjukkan fail yang diekstrak apabila selesai</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Batal</translation>
+        </message>
+        <message>
+            <source>Extract</source>
+            <translation>Ekstrak</translation>
+        </message>
+    </context>
+    <context>
+        <name>ExtractJob</name>
+        <message>
+            <source>%1 could not be opened. It may be damaged, or not finished downloading.</source>
+            <translation>%1 tidak dapat dibuka. Fail mungkin rosak atau belum selesai dimuat turun.</translation>
+        </message>
+        <message>
+            <source>%1 could not be saved. Check there is enough space and you can save in this folder.</source>
+            <translation>%1 tidak dapat disimpan. Pastikan ruang mencukupi dan anda boleh menyimpan dalam folder ini.</translation>
+        </message>
+        <message>
+            <source>Extracting</source>
+            <translation>Mengekstrak</translation>
+        </message>
+        <message>
+            <source>From</source>
+            <translation>Daripada</translation>
+        </message>
+    </context>
+    <context>
         <name>FileOps</name>
         <message>
             <source>You cannot save in this folder, so the ZIP file has nowhere to go. Copy the items somewhere of yours first.</source>
@@ -1082,6 +1132,38 @@
         <message>
             <source>You cannot save in this folder, so the compressed file has nowhere to go. Copy the items somewhere of yours first.</source>
             <translation>Anda tidak boleh menyimpan dalam folder ini, jadi fail termampat tiada tempat untuk pergi. Salin item ke tempat anda sendiri dahulu.</translation>
+        </message>
+        <message>
+            <source>Type the folder to extract the files to.</source>
+            <translation>Taip folder untuk mengekstrak fail.</translation>
+        </message>
+        <message>
+            <source>There is a file with that name. Choose a folder.</source>
+            <translation>Sudah ada fail dengan nama itu. Pilih folder.</translation>
+        </message>
+        <message>
+            <source>You cannot save in this folder. Choose one of yours, such as Downloads.</source>
+            <translation>Anda tidak boleh menyimpan dalam folder ini. Pilih folder anda sendiri, seperti Muat Turun.</translation>
+        </message>
+        <message>
+            <source>Extract to</source>
+            <translation>Ekstrak ke</translation>
+        </message>
+        <message>
+            <source>%1 is protected with a password. Open it in Archive to type the password.</source>
+            <translation>%1 dilindungi kata laluan. Buka dalam Archive untuk menaip kata laluan.</translation>
+        </message>
+        <message>
+            <source>%1 is protected with a password, which Files cannot open. The Archive app can.</source>
+            <translation>%1 dilindungi kata laluan yang tidak dapat dibuka oleh Files. Apl Archive boleh.</translation>
+        </message>
+        <message>
+            <source>There was nothing in %1 to extract.</source>
+            <translation>Tiada apa-apa dalam %1 untuk diekstrak.</translation>
+        </message>
+        <message>
+            <source>extract</source>
+            <translation>mengekstrak</translation>
         </message>
     </context>
     <context>
@@ -1765,6 +1847,10 @@
         <message>
             <source>Files will sign out of it and forget the copies kept on this PC. Everything stays in the cloud, and you can add the drive again at any time.</source>
             <translation>Fail akan mendaftar keluar daripadanya dan melupakan salinan yang disimpan pada PC ini. Semuanya kekal dalam awan, dan anda boleh menambah pemacu itu semula pada bila-bila masa.</translation>
+        </message>
+        <message>
+            <source>Extract all…</source>
+            <translation>Ekstrak semua…</translation>
         </message>
     </context>
     <context>

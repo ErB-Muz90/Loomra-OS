@@ -1,3 +1,15 @@
+wildos-files (0.1.59) trixie; urgency=medium
+
+  * Right-clicking a ZIP or another archive offers Extract all, with the
+    folder to extract to and Show extracted files when complete, as on
+    Windows. Files extracts it itself, so Extract all and Extract here
+    work without the Archive app; with Archive installed, Extract here
+    still goes through it.
+  * Share in the row of icons at the top of the file menu opens its list
+    and keeps it open, instead of closing the whole menu.
+
+ -- Wild OS Developers <dev@wildos.io>  Thu, 17 Dec 2026 17:30:36 +0000
+
 wildos-files (0.1.58) trixie; urgency=medium
 
   * The cloud badge on a file changes as soon as the file is downloaded,

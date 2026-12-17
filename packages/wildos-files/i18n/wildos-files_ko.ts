@@ -618,6 +618,56 @@
         </message>
     </context>
     <context>
+        <name>ExtractDialog</name>
+        <message>
+            <source>Extract all</source>
+            <translation>모두 압축 풀기</translation>
+        </message>
+        <message>
+            <source>Files will be extracted to this folder.</source>
+            <translation>파일이 이 폴더에 압축 해제됩니다.</translation>
+        </message>
+        <message>
+            <source>Folder</source>
+            <translation>폴더</translation>
+        </message>
+        <message>
+            <source>Browse…</source>
+            <translation>찾아보기…</translation>
+        </message>
+        <message>
+            <source>Show extracted files when complete</source>
+            <translation>완료되면 압축을 푼 파일 표시</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>취소</translation>
+        </message>
+        <message>
+            <source>Extract</source>
+            <translation>압축 풀기</translation>
+        </message>
+    </context>
+    <context>
+        <name>ExtractJob</name>
+        <message>
+            <source>%1 could not be opened. It may be damaged, or not finished downloading.</source>
+            <translation>%1을(를) 열 수 없었습니다. 손상되었거나 다운로드가 완료되지 않았을 수 있습니다.</translation>
+        </message>
+        <message>
+            <source>%1 could not be saved. Check there is enough space and you can save in this folder.</source>
+            <translation>%1을(를) 저장할 수 없었습니다. 공간이 충분하고 이 폴더에 저장할 수 있는지 확인하세요.</translation>
+        </message>
+        <message>
+            <source>Extracting</source>
+            <translation>압축을 푸는 중</translation>
+        </message>
+        <message>
+            <source>From</source>
+            <translation>원본</translation>
+        </message>
+    </context>
+    <context>
         <name>FileOps</name>
         <message>
             <source>You cannot save in this folder, so the ZIP file has nowhere to go. Copy the items somewhere of yours first.</source>
@@ -1082,6 +1132,38 @@
         <message>
             <source>You cannot save in this folder, so the compressed file has nowhere to go. Copy the items somewhere of yours first.</source>
             <translation>이 폴더에는 저장할 수 없어 압축 파일을 저장할 곳이 없습니다. 먼저 항목을 내 위치로 복사하세요.</translation>
+        </message>
+        <message>
+            <source>Type the folder to extract the files to.</source>
+            <translation>파일의 압축을 풀 폴더를 입력하세요.</translation>
+        </message>
+        <message>
+            <source>There is a file with that name. Choose a folder.</source>
+            <translation>같은 이름의 파일이 있습니다. 폴더를 선택하세요.</translation>
+        </message>
+        <message>
+            <source>You cannot save in this folder. Choose one of yours, such as Downloads.</source>
+            <translation>이 폴더에는 저장할 수 없습니다. 다운로드처럼 내 폴더를 선택하세요.</translation>
+        </message>
+        <message>
+            <source>Extract to</source>
+            <translation>압축 풀 위치</translation>
+        </message>
+        <message>
+            <source>%1 is protected with a password. Open it in Archive to type the password.</source>
+            <translation>%1은(는) 암호로 보호되어 있습니다. Archive에서 열어 암호를 입력하세요.</translation>
+        </message>
+        <message>
+            <source>%1 is protected with a password, which Files cannot open. The Archive app can.</source>
+            <translation>%1은(는) Files에서 열 수 없는 암호로 보호되어 있습니다. Archive 앱은 열 수 있습니다.</translation>
+        </message>
+        <message>
+            <source>There was nothing in %1 to extract.</source>
+            <translation>%1에 압축을 풀 항목이 없었습니다.</translation>
+        </message>
+        <message>
+            <source>extract</source>
+            <translation>압축을 풀</translation>
         </message>
     </context>
     <context>
@@ -1765,6 +1847,10 @@
         <message>
             <source>Files will sign out of it and forget the copies kept on this PC. Everything stays in the cloud, and you can add the drive again at any time.</source>
             <translation>파일에서 이 드라이브에서 로그아웃하고 이 PC에 보관된 복사본을 삭제합니다. 모든 항목은 클라우드에 그대로 남으며 언제든지 드라이브를 다시 추가할 수 있습니다.</translation>
+        </message>
+        <message>
+            <source>Extract all…</source>
+            <translation>모두 압축 풀기…</translation>
         </message>
     </context>
     <context>

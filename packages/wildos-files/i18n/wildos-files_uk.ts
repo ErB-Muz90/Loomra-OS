@@ -618,6 +618,56 @@
         </message>
     </context>
     <context>
+        <name>ExtractDialog</name>
+        <message>
+            <source>Extract all</source>
+            <translation>Видобути все</translation>
+        </message>
+        <message>
+            <source>Files will be extracted to this folder.</source>
+            <translation>Файли буде видобуто в цю папку.</translation>
+        </message>
+        <message>
+            <source>Folder</source>
+            <translation>Папка</translation>
+        </message>
+        <message>
+            <source>Browse…</source>
+            <translation>Огляд…</translation>
+        </message>
+        <message>
+            <source>Show extracted files when complete</source>
+            <translation>Показати видобуті файли після завершення</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Скасувати</translation>
+        </message>
+        <message>
+            <source>Extract</source>
+            <translation>Видобути</translation>
+        </message>
+    </context>
+    <context>
+        <name>ExtractJob</name>
+        <message>
+            <source>%1 could not be opened. It may be damaged, or not finished downloading.</source>
+            <translation>Не вдалося відкрити %1. Можливо, файл пошкоджено або його ще не завантажено повністю.</translation>
+        </message>
+        <message>
+            <source>%1 could not be saved. Check there is enough space and you can save in this folder.</source>
+            <translation>Не вдалося зберегти %1. Перевірте, чи достатньо місця і чи можна зберігати в цю папку.</translation>
+        </message>
+        <message>
+            <source>Extracting</source>
+            <translation>Видобування</translation>
+        </message>
+        <message>
+            <source>From</source>
+            <translation>З</translation>
+        </message>
+    </context>
+    <context>
         <name>FileOps</name>
         <message>
             <source>You cannot save in this folder, so the ZIP file has nowhere to go. Copy the items somewhere of yours first.</source>
@@ -1086,6 +1136,38 @@
         <message>
             <source>You cannot save in this folder, so the compressed file has nowhere to go. Copy the items somewhere of yours first.</source>
             <translation>У цій папці не можна зберігати, тому стиснутий файл нікуди помістити. Спершу скопіюйте елементи у свою папку.</translation>
+        </message>
+        <message>
+            <source>Type the folder to extract the files to.</source>
+            <translation>Введіть папку, в яку потрібно видобути файли.</translation>
+        </message>
+        <message>
+            <source>There is a file with that name. Choose a folder.</source>
+            <translation>Файл із такою назвою вже є. Виберіть папку.</translation>
+        </message>
+        <message>
+            <source>You cannot save in this folder. Choose one of yours, such as Downloads.</source>
+            <translation>У цю папку не можна зберігати. Виберіть свою, наприклад «Завантаження».</translation>
+        </message>
+        <message>
+            <source>Extract to</source>
+            <translation>Видобути в</translation>
+        </message>
+        <message>
+            <source>%1 is protected with a password. Open it in Archive to type the password.</source>
+            <translation>%1 захищено паролем. Відкрийте його в Archive, щоб ввести пароль.</translation>
+        </message>
+        <message>
+            <source>%1 is protected with a password, which Files cannot open. The Archive app can.</source>
+            <translation>%1 захищено паролем, який Files не може відкрити. Застосунок Archive може.</translation>
+        </message>
+        <message>
+            <source>There was nothing in %1 to extract.</source>
+            <translation>У %1 нічого видобувати.</translation>
+        </message>
+        <message>
+            <source>extract</source>
+            <translation>видобути</translation>
         </message>
     </context>
     <context>
@@ -1769,6 +1851,10 @@
         <message>
             <source>Files will sign out of it and forget the copies kept on this PC. Everything stays in the cloud, and you can add the drive again at any time.</source>
             <translation>Файли вийдуть із нього й забудуть копії, збережені на цьому ПК. Усе залишиться в хмарі, і ви зможете знову додати диск будь-коли.</translation>
+        </message>
+        <message>
+            <source>Extract all…</source>
+            <translation>Видобути все…</translation>
         </message>
     </context>
     <context>

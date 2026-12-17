@@ -618,6 +618,56 @@
         </message>
     </context>
     <context>
+        <name>ExtractDialog</name>
+        <message>
+            <source>Extract all</source>
+            <translation>Paki kõik lahti</translation>
+        </message>
+        <message>
+            <source>Files will be extracted to this folder.</source>
+            <translation>Failid pakitakse lahti sellesse kausta.</translation>
+        </message>
+        <message>
+            <source>Folder</source>
+            <translation>Kaust</translation>
+        </message>
+        <message>
+            <source>Browse…</source>
+            <translation>Sirvi…</translation>
+        </message>
+        <message>
+            <source>Show extracted files when complete</source>
+            <translation>Näita lahtipakitud faile, kui valmis</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Loobu</translation>
+        </message>
+        <message>
+            <source>Extract</source>
+            <translation>Paki lahti</translation>
+        </message>
+    </context>
+    <context>
+        <name>ExtractJob</name>
+        <message>
+            <source>%1 could not be opened. It may be damaged, or not finished downloading.</source>
+            <translation>Faili %1 ei saanud avada. See võib olla rikutud või pole allalaadimine lõppenud.</translation>
+        </message>
+        <message>
+            <source>%1 could not be saved. Check there is enough space and you can save in this folder.</source>
+            <translation>Faili %1 ei saanud salvestada. Kontrolli, et ruumi on piisavalt ja et saad sellesse kausta salvestada.</translation>
+        </message>
+        <message>
+            <source>Extracting</source>
+            <translation>Lahtipakkimine</translation>
+        </message>
+        <message>
+            <source>From</source>
+            <translation>Allikas</translation>
+        </message>
+    </context>
+    <context>
         <name>FileOps</name>
         <message>
             <source>You cannot save in this folder, so the ZIP file has nowhere to go. Copy the items somewhere of yours first.</source>
@@ -1084,6 +1134,38 @@
         <message>
             <source>You cannot save in this folder, so the compressed file has nowhere to go. Copy the items somewhere of yours first.</source>
             <translation>Te ei saa sellesse kausta salvestada, seega pole tihendatud faili kuhugi panna. Kopeerige üksused esmalt endale kuuluvasse asukohta.</translation>
+        </message>
+        <message>
+            <source>Type the folder to extract the files to.</source>
+            <translation>Sisesta kaust, kuhu failid lahti pakkida.</translation>
+        </message>
+        <message>
+            <source>There is a file with that name. Choose a folder.</source>
+            <translation>Selle nimega fail on juba olemas. Vali kaust.</translation>
+        </message>
+        <message>
+            <source>You cannot save in this folder. Choose one of yours, such as Downloads.</source>
+            <translation>Sellesse kausta ei saa salvestada. Vali mõni oma kaust, näiteks Allalaadimised.</translation>
+        </message>
+        <message>
+            <source>Extract to</source>
+            <translation>Paki lahti asukohta</translation>
+        </message>
+        <message>
+            <source>%1 is protected with a password. Open it in Archive to type the password.</source>
+            <translation>%1 on kaitstud parooliga. Ava see rakenduses Archive, et parool sisestada.</translation>
+        </message>
+        <message>
+            <source>%1 is protected with a password, which Files cannot open. The Archive app can.</source>
+            <translation>%1 on kaitstud parooliga, mida Files avada ei saa. Rakendus Archive saab.</translation>
+        </message>
+        <message>
+            <source>There was nothing in %1 to extract.</source>
+            <translation>Failis %1 polnud midagi lahti pakkida.</translation>
+        </message>
+        <message>
+            <source>extract</source>
+            <translation>lahti pakkida</translation>
         </message>
     </context>
     <context>
@@ -1767,6 +1849,10 @@
         <message>
             <source>Files will sign out of it and forget the copies kept on this PC. Everything stays in the cloud, and you can add the drive again at any time.</source>
             <translation>Failid logivad sellest välja ja unustavad sellesse arvutisse salvestatud koopiad. Kõik jääb pilve ja saate draivi igal ajal uuesti lisada.</translation>
+        </message>
+        <message>
+            <source>Extract all…</source>
+            <translation>Paki kõik lahti…</translation>
         </message>
     </context>
     <context>

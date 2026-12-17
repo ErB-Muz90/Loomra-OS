@@ -16,6 +16,7 @@ find_package(KF6WindowSystem REQUIRED)
 find_package(KF6Purpose REQUIRED)
 find_package(KF6Archive REQUIRED)
 find_package(KF6FileMetaData REQUIRED)
+find_package(LibArchive REQUIRED)
 find_package(PkgConfig REQUIRED)
 pkg_check_modules(SECCOMP REQUIRED IMPORTED_TARGET libseccomp)
 
@@ -52,6 +53,7 @@ qt_add_qml_module(wildos-files
         src/linkeddevices.cpp src/linkeddevices.h
         src/clouddrives.cpp src/clouddrives.h
         src/zipjob.cpp src/zipjob.h
+        src/extractjob.cpp src/extractjob.h
         src/filemeta.cpp src/filemeta.h
         src/usermeta.cpp src/usermeta.h
         src/permissions.cpp src/permissions.h
@@ -76,7 +78,7 @@ target_link_libraries(wildos-files PRIVATE
     Qt6::Widgets Qt6::DBus Qt6::Qml Qt6::Quick Qt6::QuickControls2 Qt6::Svg Qt6::Concurrent
     KF6::KIOCore KF6::KIOGui KF6::KIOWidgets KF6::Solid KF6::ConfigCore KF6::I18n
     KF6::CoreAddons KF6::Service KF6::WindowSystem KF6::Purpose
-    KF6::Archive KF6::FileMetaData
+    KF6::Archive KF6::FileMetaData LibArchive::LibArchive
 )
 
 # The safe box: a small program of its own, so the box outlives the Files
@@ -100,6 +102,10 @@ if(WILDOS_FILES_TESTS)
     target_include_directories(searchquery-test PRIVATE ${CMAKE_CURRENT_SOURCE_DIR}/src)
     target_link_libraries(searchquery-test PRIVATE Qt6::Core Qt6::Test)
     add_test(NAME searchquery COMMAND searchquery-test)
+    qt_add_executable(extractjob-test tests/extractjob_test.cpp src/extractjob.cpp)
+    target_include_directories(extractjob-test PRIVATE ${CMAKE_CURRENT_SOURCE_DIR}/src)
+    target_link_libraries(extractjob-test PRIVATE Qt6::Core Qt6::Concurrent Qt6::Test KF6::CoreAddons KF6::Archive LibArchive::LibArchive)
+    add_test(NAME extractjob COMMAND extractjob-test)
 endif()
 
 install(TARGETS wildos-files wildos-safebox RUNTIME DESTINATION ${CMAKE_INSTALL_BINDIR})

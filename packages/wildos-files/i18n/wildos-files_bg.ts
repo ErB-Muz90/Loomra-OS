@@ -618,6 +618,56 @@
         </message>
     </context>
     <context>
+        <name>ExtractDialog</name>
+        <message>
+            <source>Extract all</source>
+            <translation>Извличане на всички</translation>
+        </message>
+        <message>
+            <source>Files will be extracted to this folder.</source>
+            <translation>Файловете ще бъдат извлечени в тази папка.</translation>
+        </message>
+        <message>
+            <source>Folder</source>
+            <translation>Папка</translation>
+        </message>
+        <message>
+            <source>Browse…</source>
+            <translation>Преглед…</translation>
+        </message>
+        <message>
+            <source>Show extracted files when complete</source>
+            <translation>Показване на извлечените файлове след завършване</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Отказ</translation>
+        </message>
+        <message>
+            <source>Extract</source>
+            <translation>Извличане</translation>
+        </message>
+    </context>
+    <context>
+        <name>ExtractJob</name>
+        <message>
+            <source>%1 could not be opened. It may be damaged, or not finished downloading.</source>
+            <translation>%1 не можа да се отвори. Може да е повреден или изтеглянето му да не е завършило.</translation>
+        </message>
+        <message>
+            <source>%1 could not be saved. Check there is enough space and you can save in this folder.</source>
+            <translation>%1 не можа да се запише. Проверете дали има достатъчно място и дали можете да записвате в тази папка.</translation>
+        </message>
+        <message>
+            <source>Extracting</source>
+            <translation>Извличане</translation>
+        </message>
+        <message>
+            <source>From</source>
+            <translation>От</translation>
+        </message>
+    </context>
+    <context>
         <name>FileOps</name>
         <message>
             <source>You cannot save in this folder, so the ZIP file has nowhere to go. Copy the items somewhere of yours first.</source>
@@ -1084,6 +1134,38 @@
         <message>
             <source>You cannot save in this folder, so the compressed file has nowhere to go. Copy the items somewhere of yours first.</source>
             <translation>Не можете да записвате в тази папка, затова компресираният файл няма къде да отиде. Първо копирайте елементите в някоя от своите папки.</translation>
+        </message>
+        <message>
+            <source>Type the folder to extract the files to.</source>
+            <translation>Въведете папката, в която да се извлекат файловете.</translation>
+        </message>
+        <message>
+            <source>There is a file with that name. Choose a folder.</source>
+            <translation>Има файл с това име. Изберете папка.</translation>
+        </message>
+        <message>
+            <source>You cannot save in this folder. Choose one of yours, such as Downloads.</source>
+            <translation>Не можете да записвате в тази папка. Изберете своя, например Изтегляния.</translation>
+        </message>
+        <message>
+            <source>Extract to</source>
+            <translation>Извличане в</translation>
+        </message>
+        <message>
+            <source>%1 is protected with a password. Open it in Archive to type the password.</source>
+            <translation>%1 е защитен с парола. Отворете го в Archive, за да въведете паролата.</translation>
+        </message>
+        <message>
+            <source>%1 is protected with a password, which Files cannot open. The Archive app can.</source>
+            <translation>%1 е защитен с парола, която Files не може да отвори. Приложението Archive може.</translation>
+        </message>
+        <message>
+            <source>There was nothing in %1 to extract.</source>
+            <translation>В %1 нямаше нищо за извличане.</translation>
+        </message>
+        <message>
+            <source>extract</source>
+            <translation>извлечете</translation>
         </message>
     </context>
     <context>
@@ -1767,6 +1849,10 @@
         <message>
             <source>Files will sign out of it and forget the copies kept on this PC. Everything stays in the cloud, and you can add the drive again at any time.</source>
             <translation>Файлове ще излезе от него и ще забрави копията, пазени на този компютър. Всичко остава в облака и можете да добавите устройството отново по всяко време.</translation>
+        </message>
+        <message>
+            <source>Extract all…</source>
+            <translation>Извличане на всички…</translation>
         </message>
     </context>
     <context>

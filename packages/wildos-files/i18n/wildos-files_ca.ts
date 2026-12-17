@@ -618,6 +618,56 @@
         </message>
     </context>
     <context>
+        <name>ExtractDialog</name>
+        <message>
+            <source>Extract all</source>
+            <translation>Extreu-ho tot</translation>
+        </message>
+        <message>
+            <source>Files will be extracted to this folder.</source>
+            <translation>Els fitxers s'extrauran a aquesta carpeta.</translation>
+        </message>
+        <message>
+            <source>Folder</source>
+            <translation>Carpeta</translation>
+        </message>
+        <message>
+            <source>Browse…</source>
+            <translation>Examina…</translation>
+        </message>
+        <message>
+            <source>Show extracted files when complete</source>
+            <translation>Mostra els fitxers extrets en acabar</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Cancel·la</translation>
+        </message>
+        <message>
+            <source>Extract</source>
+            <translation>Extreu</translation>
+        </message>
+    </context>
+    <context>
+        <name>ExtractJob</name>
+        <message>
+            <source>%1 could not be opened. It may be damaged, or not finished downloading.</source>
+            <translation>No s'ha pogut obrir %1. Pot estar malmès o la baixada no ha acabat.</translation>
+        </message>
+        <message>
+            <source>%1 could not be saved. Check there is enough space and you can save in this folder.</source>
+            <translation>No s'ha pogut desar %1. Comproveu que hi hagi prou espai i que pugueu desar en aquesta carpeta.</translation>
+        </message>
+        <message>
+            <source>Extracting</source>
+            <translation>S'està extraient</translation>
+        </message>
+        <message>
+            <source>From</source>
+            <translation>De</translation>
+        </message>
+    </context>
+    <context>
         <name>FileOps</name>
         <message>
             <source>You cannot save in this folder, so the ZIP file has nowhere to go. Copy the items somewhere of yours first.</source>
@@ -1084,6 +1134,38 @@
         <message>
             <source>You cannot save in this folder, so the compressed file has nowhere to go. Copy the items somewhere of yours first.</source>
             <translation>No pots desar en aquesta carpeta, així que el fitxer comprimit no té on anar. Primer copia els elements en una ubicació teva.</translation>
+        </message>
+        <message>
+            <source>Type the folder to extract the files to.</source>
+            <translation>Escriviu la carpeta on voleu extreure els fitxers.</translation>
+        </message>
+        <message>
+            <source>There is a file with that name. Choose a folder.</source>
+            <translation>Hi ha un fitxer amb aquest nom. Trieu una carpeta.</translation>
+        </message>
+        <message>
+            <source>You cannot save in this folder. Choose one of yours, such as Downloads.</source>
+            <translation>No podeu desar en aquesta carpeta. Trieu-ne una de vostra, com ara Baixades.</translation>
+        </message>
+        <message>
+            <source>Extract to</source>
+            <translation>Extreu a</translation>
+        </message>
+        <message>
+            <source>%1 is protected with a password. Open it in Archive to type the password.</source>
+            <translation>%1 està protegit amb una contrasenya. Obriu-lo a Archive per escriure la contrasenya.</translation>
+        </message>
+        <message>
+            <source>%1 is protected with a password, which Files cannot open. The Archive app can.</source>
+            <translation>%1 està protegit amb una contrasenya que Files no pot obrir. L'aplicació Archive sí que pot.</translation>
+        </message>
+        <message>
+            <source>There was nothing in %1 to extract.</source>
+            <translation>No hi havia res a extreure de %1.</translation>
+        </message>
+        <message>
+            <source>extract</source>
+            <translation>extreure-ho</translation>
         </message>
     </context>
     <context>
@@ -1767,6 +1849,10 @@
         <message>
             <source>Files will sign out of it and forget the copies kept on this PC. Everything stays in the cloud, and you can add the drive again at any time.</source>
             <translation>Fitxers en tancarà la sessió i oblidarà les còpies guardades en aquest PC. Tot es queda al núvol i pots tornar a afegir la unitat quan vulguis.</translation>
+        </message>
+        <message>
+            <source>Extract all…</source>
+            <translation>Extreu-ho tot…</translation>
         </message>
     </context>
     <context>

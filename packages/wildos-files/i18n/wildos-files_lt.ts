@@ -618,6 +618,56 @@
         </message>
     </context>
     <context>
+        <name>ExtractDialog</name>
+        <message>
+            <source>Extract all</source>
+            <translation>Išskleisti viską</translation>
+        </message>
+        <message>
+            <source>Files will be extracted to this folder.</source>
+            <translation>Failai bus išskleisti į šį aplanką.</translation>
+        </message>
+        <message>
+            <source>Folder</source>
+            <translation>Aplankas</translation>
+        </message>
+        <message>
+            <source>Browse…</source>
+            <translation>Naršyti…</translation>
+        </message>
+        <message>
+            <source>Show extracted files when complete</source>
+            <translation>Baigus rodyti išskleistus failus</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Atšaukti</translation>
+        </message>
+        <message>
+            <source>Extract</source>
+            <translation>Išskleisti</translation>
+        </message>
+    </context>
+    <context>
+        <name>ExtractJob</name>
+        <message>
+            <source>%1 could not be opened. It may be damaged, or not finished downloading.</source>
+            <translation>Nepavyko atidaryti %1. Failas gali būti sugadintas arba dar neatsisiųstas iki galo.</translation>
+        </message>
+        <message>
+            <source>%1 could not be saved. Check there is enough space and you can save in this folder.</source>
+            <translation>Nepavyko įrašyti %1. Patikrinkite, ar pakanka vietos ir ar galite įrašyti į šį aplanką.</translation>
+        </message>
+        <message>
+            <source>Extracting</source>
+            <translation>Išskleidžiama</translation>
+        </message>
+        <message>
+            <source>From</source>
+            <translation>Iš</translation>
+        </message>
+    </context>
+    <context>
         <name>FileOps</name>
         <message>
             <source>You cannot save in this folder, so the ZIP file has nowhere to go. Copy the items somewhere of yours first.</source>
@@ -1086,6 +1136,38 @@
         <message>
             <source>You cannot save in this folder, so the compressed file has nowhere to go. Copy the items somewhere of yours first.</source>
             <translation>Šiame aplanke negalite įrašyti, todėl suglaudintam failui nėra kur būti. Pirmiausia nukopijuokite elementus į savo vietą.</translation>
+        </message>
+        <message>
+            <source>Type the folder to extract the files to.</source>
+            <translation>Įveskite aplanką, į kurį išskleisti failus.</translation>
+        </message>
+        <message>
+            <source>There is a file with that name. Choose a folder.</source>
+            <translation>Yra failas tokiu pavadinimu. Pasirinkite aplanką.</translation>
+        </message>
+        <message>
+            <source>You cannot save in this folder. Choose one of yours, such as Downloads.</source>
+            <translation>Į šį aplanką įrašyti negalite. Pasirinkite savo aplanką, pavyzdžiui, Atsisiuntimai.</translation>
+        </message>
+        <message>
+            <source>Extract to</source>
+            <translation>Išskleisti į</translation>
+        </message>
+        <message>
+            <source>%1 is protected with a password. Open it in Archive to type the password.</source>
+            <translation>%1 apsaugotas slaptažodžiu. Atidarykite jį programoje Archive, kad įvestumėte slaptažodį.</translation>
+        </message>
+        <message>
+            <source>%1 is protected with a password, which Files cannot open. The Archive app can.</source>
+            <translation>%1 apsaugotas slaptažodžiu, kurio Files negali atidaryti. Programa Archive gali.</translation>
+        </message>
+        <message>
+            <source>There was nothing in %1 to extract.</source>
+            <translation>%1 nebuvo ką išskleisti.</translation>
+        </message>
+        <message>
+            <source>extract</source>
+            <translation>išskleisti</translation>
         </message>
     </context>
     <context>
@@ -1769,6 +1851,10 @@
         <message>
             <source>Files will sign out of it and forget the copies kept on this PC. Everything stays in the cloud, and you can add the drive again at any time.</source>
             <translation>Failai atsijungs nuo jo ir pamirš šiame kompiuteryje laikomas kopijas. Viskas lieka debesyje, o diską bet kada galite vėl įtraukti.</translation>
+        </message>
+        <message>
+            <source>Extract all…</source>
+            <translation>Išskleisti viską…</translation>
         </message>
     </context>
     <context>

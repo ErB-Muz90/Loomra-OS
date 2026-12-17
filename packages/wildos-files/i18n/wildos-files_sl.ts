@@ -618,6 +618,56 @@
         </message>
     </context>
     <context>
+        <name>ExtractDialog</name>
+        <message>
+            <source>Extract all</source>
+            <translation>Razširi vse</translation>
+        </message>
+        <message>
+            <source>Files will be extracted to this folder.</source>
+            <translation>Datoteke bodo razširjene v to mapo.</translation>
+        </message>
+        <message>
+            <source>Folder</source>
+            <translation>Mapa</translation>
+        </message>
+        <message>
+            <source>Browse…</source>
+            <translation>Prebrskaj …</translation>
+        </message>
+        <message>
+            <source>Show extracted files when complete</source>
+            <translation>Po končanem prikaži razširjene datoteke</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Prekliči</translation>
+        </message>
+        <message>
+            <source>Extract</source>
+            <translation>Razširi</translation>
+        </message>
+    </context>
+    <context>
+        <name>ExtractJob</name>
+        <message>
+            <source>%1 could not be opened. It may be damaged, or not finished downloading.</source>
+            <translation>%1 ni bilo mogoče odpreti. Morda je poškodovan ali pa prenos še ni končan.</translation>
+        </message>
+        <message>
+            <source>%1 could not be saved. Check there is enough space and you can save in this folder.</source>
+            <translation>%1 ni bilo mogoče shraniti. Preverite, ali je dovolj prostora in ali lahko shranjujete v to mapo.</translation>
+        </message>
+        <message>
+            <source>Extracting</source>
+            <translation>Razširjanje</translation>
+        </message>
+        <message>
+            <source>From</source>
+            <translation>Iz</translation>
+        </message>
+    </context>
+    <context>
         <name>FileOps</name>
         <message>
             <source>You cannot save in this folder, so the ZIP file has nowhere to go. Copy the items somewhere of yours first.</source>
@@ -1088,6 +1138,38 @@
         <message>
             <source>You cannot save in this folder, so the compressed file has nowhere to go. Copy the items somewhere of yours first.</source>
             <translation>V to mapo ne morete shranjevati, zato stisnjena datoteka nima kam. Elemente najprej kopirajte v eno od svojih map.</translation>
+        </message>
+        <message>
+            <source>Type the folder to extract the files to.</source>
+            <translation>Vnesite mapo, v katero želite razširiti datoteke.</translation>
+        </message>
+        <message>
+            <source>There is a file with that name. Choose a folder.</source>
+            <translation>Datoteka s tem imenom že obstaja. Izberite mapo.</translation>
+        </message>
+        <message>
+            <source>You cannot save in this folder. Choose one of yours, such as Downloads.</source>
+            <translation>V to mapo ne morete shranjevati. Izberite svojo, na primer Prenosi.</translation>
+        </message>
+        <message>
+            <source>Extract to</source>
+            <translation>Razširi v</translation>
+        </message>
+        <message>
+            <source>%1 is protected with a password. Open it in Archive to type the password.</source>
+            <translation>%1 je zaščiten z geslom. Odprite ga v aplikaciji Archive, da vnesete geslo.</translation>
+        </message>
+        <message>
+            <source>%1 is protected with a password, which Files cannot open. The Archive app can.</source>
+            <translation>%1 je zaščiten z geslom, ki ga Files ne more odpreti. Aplikacija Archive ga lahko.</translation>
+        </message>
+        <message>
+            <source>There was nothing in %1 to extract.</source>
+            <translation>V %1 ni bilo ničesar za razširjanje.</translation>
+        </message>
+        <message>
+            <source>extract</source>
+            <translation>razširiti</translation>
         </message>
     </context>
     <context>
@@ -1771,6 +1853,10 @@
         <message>
             <source>Files will sign out of it and forget the copies kept on this PC. Everything stays in the cloud, and you can add the drive again at any time.</source>
             <translation>Datoteke se bodo iz njega izpisale in pozabile kopije, shranjene v tem računalniku. Vse ostane v oblaku, pogon pa lahko kadar koli znova dodate.</translation>
+        </message>
+        <message>
+            <source>Extract all…</source>
+            <translation>Razširi vse…</translation>
         </message>
     </context>
     <context>

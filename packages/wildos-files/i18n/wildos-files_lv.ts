@@ -618,6 +618,56 @@
         </message>
     </context>
     <context>
+        <name>ExtractDialog</name>
+        <message>
+            <source>Extract all</source>
+            <translation>Izvilkt visu</translation>
+        </message>
+        <message>
+            <source>Files will be extracted to this folder.</source>
+            <translation>Faili tiks izvilkti šajā mapē.</translation>
+        </message>
+        <message>
+            <source>Folder</source>
+            <translation>Mape</translation>
+        </message>
+        <message>
+            <source>Browse…</source>
+            <translation>Pārlūkot…</translation>
+        </message>
+        <message>
+            <source>Show extracted files when complete</source>
+            <translation>Pēc pabeigšanas rādīt izvilktos failus</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Atcelt</translation>
+        </message>
+        <message>
+            <source>Extract</source>
+            <translation>Izvilkt</translation>
+        </message>
+    </context>
+    <context>
+        <name>ExtractJob</name>
+        <message>
+            <source>%1 could not be opened. It may be damaged, or not finished downloading.</source>
+            <translation>%1 nevarēja atvērt. Tas var būt bojāts vai vēl nav pilnībā lejupielādēts.</translation>
+        </message>
+        <message>
+            <source>%1 could not be saved. Check there is enough space and you can save in this folder.</source>
+            <translation>%1 nevarēja saglabāt. Pārbaudiet, vai pietiek vietas un vai varat saglabāt šajā mapē.</translation>
+        </message>
+        <message>
+            <source>Extracting</source>
+            <translation>Notiek izvilkšana</translation>
+        </message>
+        <message>
+            <source>From</source>
+            <translation>No</translation>
+        </message>
+    </context>
+    <context>
         <name>FileOps</name>
         <message>
             <source>You cannot save in this folder, so the ZIP file has nowhere to go. Copy the items somewhere of yours first.</source>
@@ -1086,6 +1136,38 @@
         <message>
             <source>You cannot save in this folder, so the compressed file has nowhere to go. Copy the items somewhere of yours first.</source>
             <translation>Šajā mapē nevar saglabāt, tāpēc saspiestajam failam nav kur atrasties. Vispirms kopējiet vienumus uz savu vietu.</translation>
+        </message>
+        <message>
+            <source>Type the folder to extract the files to.</source>
+            <translation>Ierakstiet mapi, kurā izvilkt failus.</translation>
+        </message>
+        <message>
+            <source>There is a file with that name. Choose a folder.</source>
+            <translation>Ir fails ar šādu nosaukumu. Izvēlieties mapi.</translation>
+        </message>
+        <message>
+            <source>You cannot save in this folder. Choose one of yours, such as Downloads.</source>
+            <translation>Šajā mapē nevarat saglabāt. Izvēlieties kādu savu mapi, piemēram, Lejupielādes.</translation>
+        </message>
+        <message>
+            <source>Extract to</source>
+            <translation>Izvilkt uz</translation>
+        </message>
+        <message>
+            <source>%1 is protected with a password. Open it in Archive to type the password.</source>
+            <translation>%1 ir aizsargāts ar paroli. Atveriet to lietotnē Archive, lai ierakstītu paroli.</translation>
+        </message>
+        <message>
+            <source>%1 is protected with a password, which Files cannot open. The Archive app can.</source>
+            <translation>%1 ir aizsargāts ar paroli, ko Files nevar atvērt. Lietotne Archive var.</translation>
+        </message>
+        <message>
+            <source>There was nothing in %1 to extract.</source>
+            <translation>%1 nebija nekā, ko izvilkt.</translation>
+        </message>
+        <message>
+            <source>extract</source>
+            <translation>izvilktu</translation>
         </message>
     </context>
     <context>
@@ -1769,6 +1851,10 @@
         <message>
             <source>Files will sign out of it and forget the copies kept on this PC. Everything stays in the cloud, and you can add the drive again at any time.</source>
             <translation>Faili izrakstīsies no tā un aizmirsīs šajā datorā glabātās kopijas. Viss paliek mākonī, un disku jebkurā laikā varat pievienot vēlreiz.</translation>
+        </message>
+        <message>
+            <source>Extract all…</source>
+            <translation>Izvilkt visu…</translation>
         </message>
     </context>
     <context>

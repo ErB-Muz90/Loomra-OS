@@ -618,6 +618,56 @@
         </message>
     </context>
     <context>
+        <name>ExtractDialog</name>
+        <message>
+            <source>Extract all</source>
+            <translation>Pura kaikki</translation>
+        </message>
+        <message>
+            <source>Files will be extracted to this folder.</source>
+            <translation>Tiedostot puretaan tähän kansioon.</translation>
+        </message>
+        <message>
+            <source>Folder</source>
+            <translation>Kansio</translation>
+        </message>
+        <message>
+            <source>Browse…</source>
+            <translation>Selaa…</translation>
+        </message>
+        <message>
+            <source>Show extracted files when complete</source>
+            <translation>Näytä puretut tiedostot, kun valmista</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Peruuta</translation>
+        </message>
+        <message>
+            <source>Extract</source>
+            <translation>Pura</translation>
+        </message>
+    </context>
+    <context>
+        <name>ExtractJob</name>
+        <message>
+            <source>%1 could not be opened. It may be damaged, or not finished downloading.</source>
+            <translation>Kohdetta %1 ei voitu avata. Se voi olla vioittunut, tai sen lataus on kesken.</translation>
+        </message>
+        <message>
+            <source>%1 could not be saved. Check there is enough space and you can save in this folder.</source>
+            <translation>Kohdetta %1 ei voitu tallentaa. Tarkista, että tilaa on tarpeeksi ja että voit tallentaa tähän kansioon.</translation>
+        </message>
+        <message>
+            <source>Extracting</source>
+            <translation>Puretaan</translation>
+        </message>
+        <message>
+            <source>From</source>
+            <translation>Lähde</translation>
+        </message>
+    </context>
+    <context>
         <name>FileOps</name>
         <message>
             <source>You cannot save in this folder, so the ZIP file has nowhere to go. Copy the items somewhere of yours first.</source>
@@ -1084,6 +1134,38 @@
         <message>
             <source>You cannot save in this folder, so the compressed file has nowhere to go. Copy the items somewhere of yours first.</source>
             <translation>Et voi tallentaa tähän kansioon, joten pakatulle tiedostolle ei ole paikkaa. Kopioi kohteet ensin omaan sijaintiisi.</translation>
+        </message>
+        <message>
+            <source>Type the folder to extract the files to.</source>
+            <translation>Kirjoita kansio, johon tiedostot puretaan.</translation>
+        </message>
+        <message>
+            <source>There is a file with that name. Choose a folder.</source>
+            <translation>Samanniminen tiedosto on jo olemassa. Valitse kansio.</translation>
+        </message>
+        <message>
+            <source>You cannot save in this folder. Choose one of yours, such as Downloads.</source>
+            <translation>Et voi tallentaa tähän kansioon. Valitse jokin omistasi, kuten Lataukset.</translation>
+        </message>
+        <message>
+            <source>Extract to</source>
+            <translation>Pura kohteeseen</translation>
+        </message>
+        <message>
+            <source>%1 is protected with a password. Open it in Archive to type the password.</source>
+            <translation>%1 on suojattu salasanalla. Avaa se Archivessa kirjoittaaksesi salasanan.</translation>
+        </message>
+        <message>
+            <source>%1 is protected with a password, which Files cannot open. The Archive app can.</source>
+            <translation>%1 on suojattu salasanalla, jota Files ei voi avata. Archive-sovellus voi.</translation>
+        </message>
+        <message>
+            <source>There was nothing in %1 to extract.</source>
+            <translation>Kohteessa %1 ei ollut mitään purettavaa.</translation>
+        </message>
+        <message>
+            <source>extract</source>
+            <translation>purkaa</translation>
         </message>
     </context>
     <context>
@@ -1767,6 +1849,10 @@
         <message>
             <source>Files will sign out of it and forget the copies kept on this PC. Everything stays in the cloud, and you can add the drive again at any time.</source>
             <translation>Tiedostot kirjautuu siitä ulos ja unohtaa tähän tietokoneeseen tallennetut kopiot. Kaikki säilyy pilvessä, ja voit lisätä aseman uudelleen milloin tahansa.</translation>
+        </message>
+        <message>
+            <source>Extract all…</source>
+            <translation>Pura kaikki…</translation>
         </message>
     </context>
     <context>

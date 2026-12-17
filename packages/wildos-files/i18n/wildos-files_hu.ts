@@ -618,6 +618,56 @@
         </message>
     </context>
     <context>
+        <name>ExtractDialog</name>
+        <message>
+            <source>Extract all</source>
+            <translation>Az összes kibontása</translation>
+        </message>
+        <message>
+            <source>Files will be extracted to this folder.</source>
+            <translation>A fájlok ebbe a mappába lesznek kibontva.</translation>
+        </message>
+        <message>
+            <source>Folder</source>
+            <translation>Mappa</translation>
+        </message>
+        <message>
+            <source>Browse…</source>
+            <translation>Tallózás…</translation>
+        </message>
+        <message>
+            <source>Show extracted files when complete</source>
+            <translation>A kibontott fájlok megjelenítése, ha kész</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Mégse</translation>
+        </message>
+        <message>
+            <source>Extract</source>
+            <translation>Kibontás</translation>
+        </message>
+    </context>
+    <context>
+        <name>ExtractJob</name>
+        <message>
+            <source>%1 could not be opened. It may be damaged, or not finished downloading.</source>
+            <translation>A(z) %1 nem nyitható meg. Lehet, hogy sérült, vagy nem töltődött le teljesen.</translation>
+        </message>
+        <message>
+            <source>%1 could not be saved. Check there is enough space and you can save in this folder.</source>
+            <translation>A(z) %1 nem menthető. Ellenőrizze, hogy van-e elég hely, és menthet-e ebbe a mappába.</translation>
+        </message>
+        <message>
+            <source>Extracting</source>
+            <translation>Kibontás</translation>
+        </message>
+        <message>
+            <source>From</source>
+            <translation>Forrás</translation>
+        </message>
+    </context>
+    <context>
         <name>FileOps</name>
         <message>
             <source>You cannot save in this folder, so the ZIP file has nowhere to go. Copy the items somewhere of yours first.</source>
@@ -1082,6 +1132,38 @@
         <message>
             <source>You cannot save in this folder, so the compressed file has nowhere to go. Copy the items somewhere of yours first.</source>
             <translation>Ebbe a mappába nem lehet menteni, így a tömörített fájlnak nincs hová kerülnie. Először másolja az elemeket egy saját helyre.</translation>
+        </message>
+        <message>
+            <source>Type the folder to extract the files to.</source>
+            <translation>Írja be a mappát, ahová a fájlokat ki szeretné bontani.</translation>
+        </message>
+        <message>
+            <source>There is a file with that name. Choose a folder.</source>
+            <translation>Már van ilyen nevű fájl. Válasszon egy mappát.</translation>
+        </message>
+        <message>
+            <source>You cannot save in this folder. Choose one of yours, such as Downloads.</source>
+            <translation>Ebbe a mappába nem menthet. Válassza az egyik sajátját, például a Letöltések mappát.</translation>
+        </message>
+        <message>
+            <source>Extract to</source>
+            <translation>Kibontás ide</translation>
+        </message>
+        <message>
+            <source>%1 is protected with a password. Open it in Archive to type the password.</source>
+            <translation>A(z) %1 jelszóval védett. Nyissa meg az Archive alkalmazásban a jelszó beírásához.</translation>
+        </message>
+        <message>
+            <source>%1 is protected with a password, which Files cannot open. The Archive app can.</source>
+            <translation>A(z) %1 olyan jelszóval védett, amelyet a Files nem tud megnyitni. Az Archive alkalmazás igen.</translation>
+        </message>
+        <message>
+            <source>There was nothing in %1 to extract.</source>
+            <translation>A(z) %1 nem tartalmazott semmit, amit ki lehetne bontani.</translation>
+        </message>
+        <message>
+            <source>extract</source>
+            <translation>kibontani</translation>
         </message>
     </context>
     <context>
@@ -1765,6 +1847,10 @@
         <message>
             <source>Files will sign out of it and forget the copies kept on this PC. Everything stays in the cloud, and you can add the drive again at any time.</source>
             <translation>A Fájlok alkalmazás kijelentkezik belőle, és elfelejti a számítógépen tárolt másolatokat. Minden a felhőben marad, és a meghajtó bármikor újra hozzáadható.</translation>
+        </message>
+        <message>
+            <source>Extract all…</source>
+            <translation>Az összes kibontása…</translation>
         </message>
     </context>
     <context>

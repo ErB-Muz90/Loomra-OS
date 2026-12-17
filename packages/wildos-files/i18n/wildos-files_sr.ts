@@ -618,6 +618,56 @@
         </message>
     </context>
     <context>
+        <name>ExtractDialog</name>
+        <message>
+            <source>Extract all</source>
+            <translation>Издвој све</translation>
+        </message>
+        <message>
+            <source>Files will be extracted to this folder.</source>
+            <translation>Датотеке ће бити издвојене у ову фасциклу.</translation>
+        </message>
+        <message>
+            <source>Folder</source>
+            <translation>Фасцикла</translation>
+        </message>
+        <message>
+            <source>Browse…</source>
+            <translation>Потражи…</translation>
+        </message>
+        <message>
+            <source>Show extracted files when complete</source>
+            <translation>Прикажи издвојене датотеке по завршетку</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Откажи</translation>
+        </message>
+        <message>
+            <source>Extract</source>
+            <translation>Издвој</translation>
+        </message>
+    </context>
+    <context>
+        <name>ExtractJob</name>
+        <message>
+            <source>%1 could not be opened. It may be damaged, or not finished downloading.</source>
+            <translation>%1 није могао да се отвори. Можда је оштећен или преузимање није завршено.</translation>
+        </message>
+        <message>
+            <source>%1 could not be saved. Check there is enough space and you can save in this folder.</source>
+            <translation>%1 није могао да се сачува. Проверите да ли има довољно простора и да ли можете да чувате у овој фасцикли.</translation>
+        </message>
+        <message>
+            <source>Extracting</source>
+            <translation>Издвајање</translation>
+        </message>
+        <message>
+            <source>From</source>
+            <translation>Из</translation>
+        </message>
+    </context>
+    <context>
         <name>FileOps</name>
         <message>
             <source>You cannot save in this folder, so the ZIP file has nowhere to go. Copy the items somewhere of yours first.</source>
@@ -1086,6 +1136,38 @@
         <message>
             <source>You cannot save in this folder, so the compressed file has nowhere to go. Copy the items somewhere of yours first.</source>
             <translation>Не можете да чувате у овој фасцикли, па компримована датотека нема где да оде. Прво копирајте ставке у неку од својих фасцикли.</translation>
+        </message>
+        <message>
+            <source>Type the folder to extract the files to.</source>
+            <translation>Унесите фасциклу у коју желите да издвојите датотеке.</translation>
+        </message>
+        <message>
+            <source>There is a file with that name. Choose a folder.</source>
+            <translation>Постоји датотека са тим именом. Изаберите фасциклу.</translation>
+        </message>
+        <message>
+            <source>You cannot save in this folder. Choose one of yours, such as Downloads.</source>
+            <translation>Не можете да чувате у овој фасцикли. Изаберите неку своју, на пример Преузимања.</translation>
+        </message>
+        <message>
+            <source>Extract to</source>
+            <translation>Издвој у</translation>
+        </message>
+        <message>
+            <source>%1 is protected with a password. Open it in Archive to type the password.</source>
+            <translation>%1 је заштићен лозинком. Отворите га у апликацији Archive да бисте унели лозинку.</translation>
+        </message>
+        <message>
+            <source>%1 is protected with a password, which Files cannot open. The Archive app can.</source>
+            <translation>%1 је заштићен лозинком коју Files не може да отвори. Апликација Archive може.</translation>
+        </message>
+        <message>
+            <source>There was nothing in %1 to extract.</source>
+            <translation>У %1 није било ничега за издвајање.</translation>
+        </message>
+        <message>
+            <source>extract</source>
+            <translation>издвојите</translation>
         </message>
     </context>
     <context>
@@ -1769,6 +1851,10 @@
         <message>
             <source>Files will sign out of it and forget the copies kept on this PC. Everything stays in the cloud, and you can add the drive again at any time.</source>
             <translation>Датотеке ће се одјавити са њега и заборавити копије сачуване на овом рачунару. Све остаје у облаку, а диск можете поново да додате у било ком тренутку.</translation>
+        </message>
+        <message>
+            <source>Extract all…</source>
+            <translation>Издвој све…</translation>
         </message>
     </context>
     <context>

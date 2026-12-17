@@ -618,6 +618,56 @@
         </message>
     </context>
     <context>
+        <name>ExtractDialog</name>
+        <message>
+            <source>Extract all</source>
+            <translation>Extragere totală</translation>
+        </message>
+        <message>
+            <source>Files will be extracted to this folder.</source>
+            <translation>Fișierele vor fi extrase în acest folder.</translation>
+        </message>
+        <message>
+            <source>Folder</source>
+            <translation>Folder</translation>
+        </message>
+        <message>
+            <source>Browse…</source>
+            <translation>Răsfoire…</translation>
+        </message>
+        <message>
+            <source>Show extracted files when complete</source>
+            <translation>Afișează fișierele extrase la final</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Anulare</translation>
+        </message>
+        <message>
+            <source>Extract</source>
+            <translation>Extragere</translation>
+        </message>
+    </context>
+    <context>
+        <name>ExtractJob</name>
+        <message>
+            <source>%1 could not be opened. It may be damaged, or not finished downloading.</source>
+            <translation>%1 nu a putut fi deschis. Poate fi deteriorat sau descărcarea nu s-a terminat.</translation>
+        </message>
+        <message>
+            <source>%1 could not be saved. Check there is enough space and you can save in this folder.</source>
+            <translation>%1 nu a putut fi salvat. Verificați dacă există spațiu suficient și dacă puteți salva în acest folder.</translation>
+        </message>
+        <message>
+            <source>Extracting</source>
+            <translation>Se extrage</translation>
+        </message>
+        <message>
+            <source>From</source>
+            <translation>Din</translation>
+        </message>
+    </context>
+    <context>
         <name>FileOps</name>
         <message>
             <source>You cannot save in this folder, so the ZIP file has nowhere to go. Copy the items somewhere of yours first.</source>
@@ -1086,6 +1136,38 @@
         <message>
             <source>You cannot save in this folder, so the compressed file has nowhere to go. Copy the items somewhere of yours first.</source>
             <translation>Nu puteți salva în acest folder, așa că fișierul comprimat nu are unde să fie pus. Copiați mai întâi elementele într-un loc al dvs.</translation>
+        </message>
+        <message>
+            <source>Type the folder to extract the files to.</source>
+            <translation>Tastați folderul în care să fie extrase fișierele.</translation>
+        </message>
+        <message>
+            <source>There is a file with that name. Choose a folder.</source>
+            <translation>Există un fișier cu acest nume. Alegeți un folder.</translation>
+        </message>
+        <message>
+            <source>You cannot save in this folder. Choose one of yours, such as Downloads.</source>
+            <translation>Nu puteți salva în acest folder. Alegeți unul al dvs., cum ar fi Descărcări.</translation>
+        </message>
+        <message>
+            <source>Extract to</source>
+            <translation>Extragere în</translation>
+        </message>
+        <message>
+            <source>%1 is protected with a password. Open it in Archive to type the password.</source>
+            <translation>%1 este protejat cu parolă. Deschideți-l în Archive pentru a tasta parola.</translation>
+        </message>
+        <message>
+            <source>%1 is protected with a password, which Files cannot open. The Archive app can.</source>
+            <translation>%1 este protejat cu o parolă pe care Files nu o poate deschide. Aplicația Archive poate.</translation>
+        </message>
+        <message>
+            <source>There was nothing in %1 to extract.</source>
+            <translation>Nu era nimic de extras în %1.</translation>
+        </message>
+        <message>
+            <source>extract</source>
+            <translation>extrage</translation>
         </message>
     </context>
     <context>
@@ -1769,6 +1851,10 @@
         <message>
             <source>Files will sign out of it and forget the copies kept on this PC. Everything stays in the cloud, and you can add the drive again at any time.</source>
             <translation>Fișiere se va deconecta de la ea și va uita copiile păstrate pe acest PC. Totul rămâne în cloud și puteți adăuga din nou unitatea oricând.</translation>
+        </message>
+        <message>
+            <source>Extract all…</source>
+            <translation>Extragere totală…</translation>
         </message>
     </context>
     <context>

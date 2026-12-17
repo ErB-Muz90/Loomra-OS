@@ -361,6 +361,11 @@ Item {
                 root.folder.selectWhenListed(urls, rename);
             }
         }
+        function onShowFolder(folderUrl) {
+            if (FileOps.activeWindow === root.Window.window) {
+                root.newTab(folderUrl, true);
+            }
+        }
         function onFailed(message) {
             if (FileOps.activeWindow === root.Window.window) {
                 root.showError(message);
@@ -941,7 +946,12 @@ Item {
             entries.push({ text: qsTr("Always keep on this device"), icon: "cloud", checked: pinned, run: () => CloudDrives.keepOnDevice(urls, !pinned) });
             entries.push({ text: qsTr("Free up space"), icon: "cloud", run: () => CloudDrives.freeUpSpace(urls) });
         }
+        // Extract all is built in, as on Windows, so a ZIP opens without
+        // the Archive app too.
         if (local && FileOps.areArchives(urls)) {
+            if (one) {
+                entries.push({ text: qsTr("Extract all…"), icon: "zip", run: () => extractDialog.show(urls[0]) });
+            }
             entries.push({ text: qsTr("Extract here"), icon: "zip", enabled: FileOps.canWriteIn(f.url), run: () => FileOps.extractHere(urls) });
         }
         if (local) {
@@ -1118,14 +1128,25 @@ Item {
         openMenu(entries, item, false, x, y, 260);
     }
 
+    // Share from the row of icons at the top of the file menu. It has a
+    // menu of its own, so it opens at once while the file menu fades out,
+    // and only once the click on the icon is over: the file menu reopened
+    // as the share list vanished when its fade ended (#241).
     function openShareMenuAt(item, x, y) {
-        const targets = FileOps.shareTargets(selection());
-        const entries = targets.map(t => ({ text: t.name, themeIcon: t.icon + ",document-share", run: () => FileOps.share(t.row) }));
-        if (entries.length > 0) {
-            entries.push({ separator: true });
-        }
-        entries.push({ text: qsTr("Copy as path"), icon: "link", run: () => FileOps.copyPaths(root.selection()) });
-        openMenu(entries, item, false, x, y, 240);
+        const urls = selection();
+        Qt.callLater(() => {
+            const targets = FileOps.shareTargets(urls);
+            const entries = targets.map(t => ({ text: t.name, themeIcon: t.icon + ",document-share", run: () => FileOps.share(t.row) }));
+            if (entries.length > 0) {
+                entries.push({ separator: true });
+            }
+            entries.push({ text: qsTr("Copy as path"), icon: "link", run: () => FileOps.copyPaths(urls) });
+            const w = Math.round(240 * Math.max(1, UI.Style.textScale));
+            shareMenu.minimumWidth = w;
+            shareMenu.maximumWidth = Math.max(380, w);
+            shareMenu.entries = entries;
+            shareMenu.popup(item, x, y);
+        });
     }
 
     // MenusApps.dc "Files, empty space in a folder": new items and Paste
@@ -1974,6 +1995,11 @@ Item {
         onClosed: root.searchMenuShown = false
     }
 
+    UI.Menu {
+        id: shareMenu
+        onClosed: root.focusContent()
+    }
+
     FocusScope {
         id: scopeCard
         property string title
@@ -2203,6 +2229,12 @@ Item {
 
     ShortcutDialog {
         id: shortcutDialog
+        onClosed: root.focusContent()
+    }
+
+    ExtractDialog {
+        id: extractDialog
+        hostWindow: root.Window.window
         onClosed: root.focusContent()
     }
 

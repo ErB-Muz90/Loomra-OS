@@ -618,6 +618,56 @@
         </message>
     </context>
     <context>
+        <name>ExtractDialog</name>
+        <message>
+            <source>Extract all</source>
+            <translation>Extrahera alla</translation>
+        </message>
+        <message>
+            <source>Files will be extracted to this folder.</source>
+            <translation>Filerna extraheras till den här mappen.</translation>
+        </message>
+        <message>
+            <source>Folder</source>
+            <translation>Mapp</translation>
+        </message>
+        <message>
+            <source>Browse…</source>
+            <translation>Bläddra…</translation>
+        </message>
+        <message>
+            <source>Show extracted files when complete</source>
+            <translation>Visa extraherade filer när det är klart</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Avbryt</translation>
+        </message>
+        <message>
+            <source>Extract</source>
+            <translation>Extrahera</translation>
+        </message>
+    </context>
+    <context>
+        <name>ExtractJob</name>
+        <message>
+            <source>%1 could not be opened. It may be damaged, or not finished downloading.</source>
+            <translation>%1 kunde inte öppnas. Den kan vara skadad eller inte färdignedladdad.</translation>
+        </message>
+        <message>
+            <source>%1 could not be saved. Check there is enough space and you can save in this folder.</source>
+            <translation>%1 kunde inte sparas. Kontrollera att det finns tillräckligt med utrymme och att du kan spara i den här mappen.</translation>
+        </message>
+        <message>
+            <source>Extracting</source>
+            <translation>Extraherar</translation>
+        </message>
+        <message>
+            <source>From</source>
+            <translation>Från</translation>
+        </message>
+    </context>
+    <context>
         <name>FileOps</name>
         <message>
             <source>You cannot save in this folder, so the ZIP file has nowhere to go. Copy the items somewhere of yours first.</source>
@@ -1084,6 +1134,38 @@
         <message>
             <source>You cannot save in this folder, so the compressed file has nowhere to go. Copy the items somewhere of yours first.</source>
             <translation>Du kan inte spara i den här mappen, så den komprimerade filen har ingenstans att ta vägen. Kopiera först objekten till en plats som är din.</translation>
+        </message>
+        <message>
+            <source>Type the folder to extract the files to.</source>
+            <translation>Skriv mappen som filerna ska extraheras till.</translation>
+        </message>
+        <message>
+            <source>There is a file with that name. Choose a folder.</source>
+            <translation>Det finns en fil med det namnet. Välj en mapp.</translation>
+        </message>
+        <message>
+            <source>You cannot save in this folder. Choose one of yours, such as Downloads.</source>
+            <translation>Du kan inte spara i den här mappen. Välj en egen, till exempel Hämtade filer.</translation>
+        </message>
+        <message>
+            <source>Extract to</source>
+            <translation>Extrahera till</translation>
+        </message>
+        <message>
+            <source>%1 is protected with a password. Open it in Archive to type the password.</source>
+            <translation>%1 är skyddad med lösenord. Öppna den i Archive för att skriva lösenordet.</translation>
+        </message>
+        <message>
+            <source>%1 is protected with a password, which Files cannot open. The Archive app can.</source>
+            <translation>%1 är skyddad med ett lösenord som Files inte kan öppna. Appen Archive kan det.</translation>
+        </message>
+        <message>
+            <source>There was nothing in %1 to extract.</source>
+            <translation>Det fanns inget att extrahera i %1.</translation>
+        </message>
+        <message>
+            <source>extract</source>
+            <translation>extrahera</translation>
         </message>
     </context>
     <context>
@@ -1767,6 +1849,10 @@
         <message>
             <source>Files will sign out of it and forget the copies kept on this PC. Everything stays in the cloud, and you can add the drive again at any time.</source>
             <translation>Filer loggar ut från den och glömmer kopiorna som sparats på den här datorn. Allt finns kvar i molnet, och du kan lägga till enheten igen när som helst.</translation>
+        </message>
+        <message>
+            <source>Extract all…</source>
+            <translation>Extrahera alla…</translation>
         </message>
     </context>
     <context>

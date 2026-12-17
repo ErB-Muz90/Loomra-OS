@@ -618,6 +618,56 @@
         </message>
     </context>
     <context>
+        <name>ExtractDialog</name>
+        <message>
+            <source>Extract all</source>
+            <translation>แตกไฟล์ทั้งหมด</translation>
+        </message>
+        <message>
+            <source>Files will be extracted to this folder.</source>
+            <translation>ไฟล์จะถูกแตกไปยังโฟลเดอร์นี้</translation>
+        </message>
+        <message>
+            <source>Folder</source>
+            <translation>โฟลเดอร์</translation>
+        </message>
+        <message>
+            <source>Browse…</source>
+            <translation>เรียกดู…</translation>
+        </message>
+        <message>
+            <source>Show extracted files when complete</source>
+            <translation>แสดงไฟล์ที่แตกแล้วเมื่อเสร็จ</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>ยกเลิก</translation>
+        </message>
+        <message>
+            <source>Extract</source>
+            <translation>แตกไฟล์</translation>
+        </message>
+    </context>
+    <context>
+        <name>ExtractJob</name>
+        <message>
+            <source>%1 could not be opened. It may be damaged, or not finished downloading.</source>
+            <translation>ไม่สามารถเปิด %1 ได้ ไฟล์อาจเสียหายหรือดาวน์โหลดยังไม่เสร็จ</translation>
+        </message>
+        <message>
+            <source>%1 could not be saved. Check there is enough space and you can save in this folder.</source>
+            <translation>ไม่สามารถบันทึก %1 ได้ ตรวจสอบว่ามีพื้นที่เพียงพอและคุณบันทึกในโฟลเดอร์นี้ได้</translation>
+        </message>
+        <message>
+            <source>Extracting</source>
+            <translation>กำลังแตกไฟล์</translation>
+        </message>
+        <message>
+            <source>From</source>
+            <translation>จาก</translation>
+        </message>
+    </context>
+    <context>
         <name>FileOps</name>
         <message>
             <source>You cannot save in this folder, so the ZIP file has nowhere to go. Copy the items somewhere of yours first.</source>
@@ -1082,6 +1132,38 @@
         <message>
             <source>You cannot save in this folder, so the compressed file has nowhere to go. Copy the items somewhere of yours first.</source>
             <translation>คุณไม่สามารถบันทึกในโฟลเดอร์นี้ได้ ไฟล์บีบอัดจึงไม่มีที่ให้บันทึก คัดลอกรายการไปยังตำแหน่งของคุณเองก่อน</translation>
+        </message>
+        <message>
+            <source>Type the folder to extract the files to.</source>
+            <translation>พิมพ์โฟลเดอร์ที่จะแตกไฟล์ไป</translation>
+        </message>
+        <message>
+            <source>There is a file with that name. Choose a folder.</source>
+            <translation>มีไฟล์ชื่อนี้อยู่แล้ว เลือกโฟลเดอร์</translation>
+        </message>
+        <message>
+            <source>You cannot save in this folder. Choose one of yours, such as Downloads.</source>
+            <translation>คุณบันทึกในโฟลเดอร์นี้ไม่ได้ เลือกโฟลเดอร์ของคุณ เช่น ดาวน์โหลด</translation>
+        </message>
+        <message>
+            <source>Extract to</source>
+            <translation>แตกไฟล์ไปที่</translation>
+        </message>
+        <message>
+            <source>%1 is protected with a password. Open it in Archive to type the password.</source>
+            <translation>%1 มีรหัสผ่านป้องกันไว้ เปิดใน Archive เพื่อพิมพ์รหัสผ่าน</translation>
+        </message>
+        <message>
+            <source>%1 is protected with a password, which Files cannot open. The Archive app can.</source>
+            <translation>%1 มีรหัสผ่านป้องกันไว้ซึ่ง Files เปิดไม่ได้ แอป Archive เปิดได้</translation>
+        </message>
+        <message>
+            <source>There was nothing in %1 to extract.</source>
+            <translation>ไม่มีอะไรใน %1 ให้แตกไฟล์</translation>
+        </message>
+        <message>
+            <source>extract</source>
+            <translation>แตกไฟล์</translation>
         </message>
     </context>
     <context>
@@ -1765,6 +1847,10 @@
         <message>
             <source>Files will sign out of it and forget the copies kept on this PC. Everything stays in the cloud, and you can add the drive again at any time.</source>
             <translation>ไฟล์จะออกจากระบบของไดรฟ์นี้และลืมสำเนาที่เก็บไว้บนพีซีเครื่องนี้ ทุกอย่างยังคงอยู่บนระบบคลาวด์ และคุณสามารถเพิ่มไดรฟ์อีกครั้งได้ทุกเมื่อ</translation>
+        </message>
+        <message>
+            <source>Extract all…</source>
+            <translation>แตกไฟล์ทั้งหมด…</translation>
         </message>
     </context>
     <context>

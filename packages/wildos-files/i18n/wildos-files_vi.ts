@@ -618,6 +618,56 @@
         </message>
     </context>
     <context>
+        <name>ExtractDialog</name>
+        <message>
+            <source>Extract all</source>
+            <translation>Giải nén tất cả</translation>
+        </message>
+        <message>
+            <source>Files will be extracted to this folder.</source>
+            <translation>Các tệp sẽ được giải nén vào thư mục này.</translation>
+        </message>
+        <message>
+            <source>Folder</source>
+            <translation>Thư mục</translation>
+        </message>
+        <message>
+            <source>Browse…</source>
+            <translation>Duyệt…</translation>
+        </message>
+        <message>
+            <source>Show extracted files when complete</source>
+            <translation>Hiện các tệp đã giải nén khi hoàn tất</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Hủy</translation>
+        </message>
+        <message>
+            <source>Extract</source>
+            <translation>Giải nén</translation>
+        </message>
+    </context>
+    <context>
+        <name>ExtractJob</name>
+        <message>
+            <source>%1 could not be opened. It may be damaged, or not finished downloading.</source>
+            <translation>Không thể mở %1. Tệp có thể bị hỏng hoặc chưa tải xuống xong.</translation>
+        </message>
+        <message>
+            <source>%1 could not be saved. Check there is enough space and you can save in this folder.</source>
+            <translation>Không thể lưu %1. Hãy kiểm tra còn đủ dung lượng và bạn có thể lưu vào thư mục này.</translation>
+        </message>
+        <message>
+            <source>Extracting</source>
+            <translation>Đang giải nén</translation>
+        </message>
+        <message>
+            <source>From</source>
+            <translation>Từ</translation>
+        </message>
+    </context>
+    <context>
         <name>FileOps</name>
         <message>
             <source>You cannot save in this folder, so the ZIP file has nowhere to go. Copy the items somewhere of yours first.</source>
@@ -1082,6 +1132,38 @@
         <message>
             <source>You cannot save in this folder, so the compressed file has nowhere to go. Copy the items somewhere of yours first.</source>
             <translation>Bạn không thể lưu vào thư mục này nên tệp nén không có chỗ để lưu. Hãy sao chép các mục sang một vị trí của bạn trước.</translation>
+        </message>
+        <message>
+            <source>Type the folder to extract the files to.</source>
+            <translation>Nhập thư mục để giải nén tệp vào.</translation>
+        </message>
+        <message>
+            <source>There is a file with that name. Choose a folder.</source>
+            <translation>Đã có tệp trùng tên. Hãy chọn một thư mục.</translation>
+        </message>
+        <message>
+            <source>You cannot save in this folder. Choose one of yours, such as Downloads.</source>
+            <translation>Bạn không thể lưu vào thư mục này. Hãy chọn một thư mục của bạn, chẳng hạn Tải xuống.</translation>
+        </message>
+        <message>
+            <source>Extract to</source>
+            <translation>Giải nén vào</translation>
+        </message>
+        <message>
+            <source>%1 is protected with a password. Open it in Archive to type the password.</source>
+            <translation>%1 được bảo vệ bằng mật khẩu. Hãy mở trong Archive để nhập mật khẩu.</translation>
+        </message>
+        <message>
+            <source>%1 is protected with a password, which Files cannot open. The Archive app can.</source>
+            <translation>%1 được bảo vệ bằng mật khẩu mà Files không mở được. Ứng dụng Archive có thể mở.</translation>
+        </message>
+        <message>
+            <source>There was nothing in %1 to extract.</source>
+            <translation>Không có gì trong %1 để giải nén.</translation>
+        </message>
+        <message>
+            <source>extract</source>
+            <translation>giải nén</translation>
         </message>
     </context>
     <context>
@@ -1765,6 +1847,10 @@
         <message>
             <source>Files will sign out of it and forget the copies kept on this PC. Everything stays in the cloud, and you can add the drive again at any time.</source>
             <translation>Tệp sẽ đăng xuất khỏi ổ đĩa và quên các bản sao được giữ trên PC này. Mọi thứ vẫn ở trên đám mây và bạn có thể thêm lại ổ đĩa bất cứ lúc nào.</translation>
+        </message>
+        <message>
+            <source>Extract all…</source>
+            <translation>Giải nén tất cả…</translation>
         </message>
     </context>
     <context>

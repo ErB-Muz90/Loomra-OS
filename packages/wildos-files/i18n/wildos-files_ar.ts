@@ -618,6 +618,56 @@
         </message>
     </context>
     <context>
+        <name>ExtractDialog</name>
+        <message>
+            <source>Extract all</source>
+            <translation>استخراج الكل</translation>
+        </message>
+        <message>
+            <source>Files will be extracted to this folder.</source>
+            <translation>سيتم استخراج الملفات إلى هذا المجلد.</translation>
+        </message>
+        <message>
+            <source>Folder</source>
+            <translation>المجلد</translation>
+        </message>
+        <message>
+            <source>Browse…</source>
+            <translation>استعراض…</translation>
+        </message>
+        <message>
+            <source>Show extracted files when complete</source>
+            <translation>إظهار الملفات المستخرجة عند الانتهاء</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>إلغاء الأمر</translation>
+        </message>
+        <message>
+            <source>Extract</source>
+            <translation>استخراج</translation>
+        </message>
+    </context>
+    <context>
+        <name>ExtractJob</name>
+        <message>
+            <source>%1 could not be opened. It may be damaged, or not finished downloading.</source>
+            <translation>تعذر فتح %1. قد يكون تالفًا أو لم يكتمل تنزيله.</translation>
+        </message>
+        <message>
+            <source>%1 could not be saved. Check there is enough space and you can save in this folder.</source>
+            <translation>تعذر حفظ %1. تحقق من وجود مساحة كافية ومن أنه يمكنك الحفظ في هذا المجلد.</translation>
+        </message>
+        <message>
+            <source>Extracting</source>
+            <translation>جارٍ الاستخراج</translation>
+        </message>
+        <message>
+            <source>From</source>
+            <translation>من</translation>
+        </message>
+    </context>
+    <context>
         <name>FileOps</name>
         <message>
             <source>You cannot save in this folder, so the ZIP file has nowhere to go. Copy the items somewhere of yours first.</source>
@@ -1092,6 +1142,38 @@
         <message>
             <source>You cannot save in this folder, so the compressed file has nowhere to go. Copy the items somewhere of yours first.</source>
             <translation>لا يمكنك الحفظ في هذا المجلد، لذلك لا يوجد مكان للملف المضغوط. انسخ العناصر أولاً إلى مكان خاص بك.</translation>
+        </message>
+        <message>
+            <source>Type the folder to extract the files to.</source>
+            <translation>اكتب المجلد الذي تريد استخراج الملفات إليه.</translation>
+        </message>
+        <message>
+            <source>There is a file with that name. Choose a folder.</source>
+            <translation>يوجد ملف بهذا الاسم. اختر مجلدًا.</translation>
+        </message>
+        <message>
+            <source>You cannot save in this folder. Choose one of yours, such as Downloads.</source>
+            <translation>لا يمكنك الحفظ في هذا المجلد. اختر أحد مجلداتك، مثل التنزيلات.</translation>
+        </message>
+        <message>
+            <source>Extract to</source>
+            <translation>استخراج إلى</translation>
+        </message>
+        <message>
+            <source>%1 is protected with a password. Open it in Archive to type the password.</source>
+            <translation>%1 محمي بكلمة مرور. افتحه في Archive لكتابة كلمة المرور.</translation>
+        </message>
+        <message>
+            <source>%1 is protected with a password, which Files cannot open. The Archive app can.</source>
+            <translation>%1 محمي بكلمة مرور لا يستطيع Files فتحها. يستطيع تطبيق Archive ذلك.</translation>
+        </message>
+        <message>
+            <source>There was nothing in %1 to extract.</source>
+            <translation>لا يوجد شيء في %1 لاستخراجه.</translation>
+        </message>
+        <message>
+            <source>extract</source>
+            <translation>الاستخراج</translation>
         </message>
     </context>
     <context>
@@ -1775,6 +1857,10 @@
         <message>
             <source>Files will sign out of it and forget the copies kept on this PC. Everything stays in the cloud, and you can add the drive again at any time.</source>
             <translation>سيسجّل تطبيق الملفات الخروج منه وينسى النسخ المحفوظة على هذا الكمبيوتر. يبقى كل شيء في السحابة، ويمكنك إضافة محرك الأقراص مرة أخرى في أي وقت.</translation>
+        </message>
+        <message>
+            <source>Extract all…</source>
+            <translation>استخراج الكل…</translation>
         </message>
     </context>
     <context>

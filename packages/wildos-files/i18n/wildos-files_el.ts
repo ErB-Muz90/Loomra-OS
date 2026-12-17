@@ -618,6 +618,56 @@
         </message>
     </context>
     <context>
+        <name>ExtractDialog</name>
+        <message>
+            <source>Extract all</source>
+            <translation>Εξαγωγή όλων</translation>
+        </message>
+        <message>
+            <source>Files will be extracted to this folder.</source>
+            <translation>Τα αρχεία θα εξαχθούν σε αυτόν τον φάκελο.</translation>
+        </message>
+        <message>
+            <source>Folder</source>
+            <translation>Φάκελος</translation>
+        </message>
+        <message>
+            <source>Browse…</source>
+            <translation>Αναζήτηση…</translation>
+        </message>
+        <message>
+            <source>Show extracted files when complete</source>
+            <translation>Εμφάνιση των αρχείων που εξήχθησαν μετά την ολοκλήρωση</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Άκυρο</translation>
+        </message>
+        <message>
+            <source>Extract</source>
+            <translation>Εξαγωγή</translation>
+        </message>
+    </context>
+    <context>
+        <name>ExtractJob</name>
+        <message>
+            <source>%1 could not be opened. It may be damaged, or not finished downloading.</source>
+            <translation>Δεν ήταν δυνατό το άνοιγμα του %1. Ίσως είναι κατεστραμμένο ή δεν ολοκληρώθηκε η λήψη του.</translation>
+        </message>
+        <message>
+            <source>%1 could not be saved. Check there is enough space and you can save in this folder.</source>
+            <translation>Δεν ήταν δυνατή η αποθήκευση του %1. Ελέγξτε ότι υπάρχει αρκετός χώρος και ότι μπορείτε να αποθηκεύετε σε αυτόν τον φάκελο.</translation>
+        </message>
+        <message>
+            <source>Extracting</source>
+            <translation>Εξαγωγή</translation>
+        </message>
+        <message>
+            <source>From</source>
+            <translation>Από</translation>
+        </message>
+    </context>
+    <context>
         <name>FileOps</name>
         <message>
             <source>You cannot save in this folder, so the ZIP file has nowhere to go. Copy the items somewhere of yours first.</source>
@@ -1084,6 +1134,38 @@
         <message>
             <source>You cannot save in this folder, so the compressed file has nowhere to go. Copy the items somewhere of yours first.</source>
             <translation>Δεν μπορείτε να αποθηκεύσετε σε αυτόν τον φάκελο, επομένως το συμπιεσμένο αρχείο δεν έχει πού να αποθηκευτεί. Αντιγράψτε πρώτα τα στοιχεία σε έναν δικό σας φάκελο.</translation>
+        </message>
+        <message>
+            <source>Type the folder to extract the files to.</source>
+            <translation>Πληκτρολογήστε τον φάκελο στον οποίο θα εξαχθούν τα αρχεία.</translation>
+        </message>
+        <message>
+            <source>There is a file with that name. Choose a folder.</source>
+            <translation>Υπάρχει αρχείο με αυτό το όνομα. Επιλέξτε φάκελο.</translation>
+        </message>
+        <message>
+            <source>You cannot save in this folder. Choose one of yours, such as Downloads.</source>
+            <translation>Δεν μπορείτε να αποθηκεύσετε σε αυτόν τον φάκελο. Επιλέξτε έναν δικό σας, όπως τις Λήψεις.</translation>
+        </message>
+        <message>
+            <source>Extract to</source>
+            <translation>Εξαγωγή σε</translation>
+        </message>
+        <message>
+            <source>%1 is protected with a password. Open it in Archive to type the password.</source>
+            <translation>Το %1 προστατεύεται με κωδικό πρόσβασης. Ανοίξτε το στο Archive για να πληκτρολογήσετε τον κωδικό.</translation>
+        </message>
+        <message>
+            <source>%1 is protected with a password, which Files cannot open. The Archive app can.</source>
+            <translation>Το %1 προστατεύεται με κωδικό πρόσβασης που το Files δεν μπορεί να ανοίξει. Η εφαρμογή Archive μπορεί.</translation>
+        </message>
+        <message>
+            <source>There was nothing in %1 to extract.</source>
+            <translation>Δεν υπήρχε τίποτα για εξαγωγή στο %1.</translation>
+        </message>
+        <message>
+            <source>extract</source>
+            <translation>κάνει εξαγωγή</translation>
         </message>
     </context>
     <context>
@@ -1767,6 +1849,10 @@
         <message>
             <source>Files will sign out of it and forget the copies kept on this PC. Everything stays in the cloud, and you can add the drive again at any time.</source>
             <translation>Η εφαρμογή Αρχεία θα αποσυνδεθεί από αυτήν και θα ξεχάσει τα αντίγραφα που φυλάσσονται σε αυτόν τον υπολογιστή. Όλα παραμένουν στο cloud και μπορείτε να προσθέσετε ξανά τη μονάδα οποιαδήποτε στιγμή.</translation>
+        </message>
+        <message>
+            <source>Extract all…</source>
+            <translation>Εξαγωγή όλων…</translation>
         </message>
     </context>
     <context>

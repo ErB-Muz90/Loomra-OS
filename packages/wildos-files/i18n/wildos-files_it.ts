@@ -618,6 +618,56 @@
         </message>
     </context>
     <context>
+        <name>ExtractDialog</name>
+        <message>
+            <source>Extract all</source>
+            <translation>Estrai tutto</translation>
+        </message>
+        <message>
+            <source>Files will be extracted to this folder.</source>
+            <translation>I file verranno estratti in questa cartella.</translation>
+        </message>
+        <message>
+            <source>Folder</source>
+            <translation>Cartella</translation>
+        </message>
+        <message>
+            <source>Browse…</source>
+            <translation>Sfoglia…</translation>
+        </message>
+        <message>
+            <source>Show extracted files when complete</source>
+            <translation>Mostra i file estratti al termine</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>Annulla</translation>
+        </message>
+        <message>
+            <source>Extract</source>
+            <translation>Estrai</translation>
+        </message>
+    </context>
+    <context>
+        <name>ExtractJob</name>
+        <message>
+            <source>%1 could not be opened. It may be damaged, or not finished downloading.</source>
+            <translation>Impossibile aprire %1. Potrebbe essere danneggiato o il download potrebbe non essere terminato.</translation>
+        </message>
+        <message>
+            <source>%1 could not be saved. Check there is enough space and you can save in this folder.</source>
+            <translation>Impossibile salvare %1. Verifica che ci sia spazio sufficiente e di poter salvare in questa cartella.</translation>
+        </message>
+        <message>
+            <source>Extracting</source>
+            <translation>Estrazione in corso</translation>
+        </message>
+        <message>
+            <source>From</source>
+            <translation>Da</translation>
+        </message>
+    </context>
+    <context>
         <name>FileOps</name>
         <message>
             <source>You cannot save in this folder, so the ZIP file has nowhere to go. Copy the items somewhere of yours first.</source>
@@ -1084,6 +1134,38 @@
         <message>
             <source>You cannot save in this folder, so the compressed file has nowhere to go. Copy the items somewhere of yours first.</source>
             <translation>Non puoi salvare in questa cartella, quindi il file compresso non ha dove andare. Copia prima gli elementi in una tua cartella.</translation>
+        </message>
+        <message>
+            <source>Type the folder to extract the files to.</source>
+            <translation>Digita la cartella in cui estrarre i file.</translation>
+        </message>
+        <message>
+            <source>There is a file with that name. Choose a folder.</source>
+            <translation>Esiste già un file con questo nome. Scegli una cartella.</translation>
+        </message>
+        <message>
+            <source>You cannot save in this folder. Choose one of yours, such as Downloads.</source>
+            <translation>Non puoi salvare in questa cartella. Scegline una tua, ad esempio Download.</translation>
+        </message>
+        <message>
+            <source>Extract to</source>
+            <translation>Estrai in</translation>
+        </message>
+        <message>
+            <source>%1 is protected with a password. Open it in Archive to type the password.</source>
+            <translation>%1 è protetto da password. Aprilo in Archive per digitare la password.</translation>
+        </message>
+        <message>
+            <source>%1 is protected with a password, which Files cannot open. The Archive app can.</source>
+            <translation>%1 è protetto da una password che Files non può aprire. L'app Archive può farlo.</translation>
+        </message>
+        <message>
+            <source>There was nothing in %1 to extract.</source>
+            <translation>In %1 non c'era niente da estrarre.</translation>
+        </message>
+        <message>
+            <source>extract</source>
+            <translation>estrarre</translation>
         </message>
     </context>
     <context>
@@ -1767,6 +1849,10 @@
         <message>
             <source>Files will sign out of it and forget the copies kept on this PC. Everything stays in the cloud, and you can add the drive again at any time.</source>
             <translation>File si disconnetterà dall'unità e dimenticherà le copie conservate in questo PC. Tutto resta nel cloud e puoi aggiungere di nuovo l'unità in qualsiasi momento.</translation>
+        </message>
+        <message>
+            <source>Extract all…</source>
+            <translation>Estrai tutto…</translation>
         </message>
     </context>
     <context>

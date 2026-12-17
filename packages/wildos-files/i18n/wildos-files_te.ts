@@ -618,6 +618,56 @@
         </message>
     </context>
     <context>
+        <name>ExtractDialog</name>
+        <message>
+            <source>Extract all</source>
+            <translation>అన్నీ సంగ్రహించు</translation>
+        </message>
+        <message>
+            <source>Files will be extracted to this folder.</source>
+            <translation>ఫైళ్లు ఈ ఫోల్డర్‌లోకి సంగ్రహించబడతాయి.</translation>
+        </message>
+        <message>
+            <source>Folder</source>
+            <translation>ఫోల్డర్</translation>
+        </message>
+        <message>
+            <source>Browse…</source>
+            <translation>బ్రౌజ్ చేయి…</translation>
+        </message>
+        <message>
+            <source>Show extracted files when complete</source>
+            <translation>పూర్తయినప్పుడు సంగ్రహించిన ఫైళ్లను చూపించు</translation>
+        </message>
+        <message>
+            <source>Cancel</source>
+            <translation>రద్దు చేయి</translation>
+        </message>
+        <message>
+            <source>Extract</source>
+            <translation>సంగ్రహించు</translation>
+        </message>
+    </context>
+    <context>
+        <name>ExtractJob</name>
+        <message>
+            <source>%1 could not be opened. It may be damaged, or not finished downloading.</source>
+            <translation>%1ను తెరవడం సాధ్యం కాలేదు. అది పాడై ఉండవచ్చు లేదా డౌన్‌లోడ్ పూర్తి కాకపోయి ఉండవచ్చు.</translation>
+        </message>
+        <message>
+            <source>%1 could not be saved. Check there is enough space and you can save in this folder.</source>
+            <translation>%1ను సేవ్ చేయడం సాధ్యం కాలేదు. తగినంత స్థలం ఉందో, ఈ ఫోల్డర్‌లో మీరు సేవ్ చేయగలరో చూడండి.</translation>
+        </message>
+        <message>
+            <source>Extracting</source>
+            <translation>సంగ్రహిస్తోంది</translation>
+        </message>
+        <message>
+            <source>From</source>
+            <translation>దీని నుండి</translation>
+        </message>
+    </context>
+    <context>
         <name>FileOps</name>
         <message>
             <source>You cannot save in this folder, so the ZIP file has nowhere to go. Copy the items somewhere of yours first.</source>
@@ -1084,6 +1134,38 @@
         <message>
             <source>You cannot save in this folder, so the compressed file has nowhere to go. Copy the items somewhere of yours first.</source>
             <translation>మీరు ఈ ఫోల్డర్‌లో సేవ్ చేయలేరు, కాబట్టి కంప్రెస్ చేసిన ఫైల్ వెళ్లడానికి చోటు లేదు. ముందుగా అంశాలను మీ స్వంత స్థానానికి కాపీ చేయండి.</translation>
+        </message>
+        <message>
+            <source>Type the folder to extract the files to.</source>
+            <translation>ఫైళ్లను సంగ్రహించాల్సిన ఫోల్డర్‌ను టైప్ చేయండి.</translation>
+        </message>
+        <message>
+            <source>There is a file with that name. Choose a folder.</source>
+            <translation>ఆ పేరుతో ఒక ఫైల్ ఉంది. ఒక ఫోల్డర్‌ను ఎంచుకోండి.</translation>
+        </message>
+        <message>
+            <source>You cannot save in this folder. Choose one of yours, such as Downloads.</source>
+            <translation>మీరు ఈ ఫోల్డర్‌లో సేవ్ చేయలేరు. డౌన్‌లోడ్‌లు వంటి మీ ఫోల్డర్‌ను ఎంచుకోండి.</translation>
+        </message>
+        <message>
+            <source>Extract to</source>
+            <translation>ఇక్కడికి సంగ్రహించు:</translation>
+        </message>
+        <message>
+            <source>%1 is protected with a password. Open it in Archive to type the password.</source>
+            <translation>%1 పాస్‌వర్డ్‌తో రక్షించబడింది. పాస్‌వర్డ్ టైప్ చేయడానికి దీన్ని Archiveలో తెరవండి.</translation>
+        </message>
+        <message>
+            <source>%1 is protected with a password, which Files cannot open. The Archive app can.</source>
+            <translation>%1, Files తెరవలేని పాస్‌వర్డ్‌తో రక్షించబడింది. Archive యాప్ తెరవగలదు.</translation>
+        </message>
+        <message>
+            <source>There was nothing in %1 to extract.</source>
+            <translation>%1లో సంగ్రహించడానికి ఏమీ లేదు.</translation>
+        </message>
+        <message>
+            <source>extract</source>
+            <translation>సంగ్రహించడానికి</translation>
         </message>
     </context>
     <context>
@@ -1767,6 +1849,10 @@
         <message>
             <source>Files will sign out of it and forget the copies kept on this PC. Everything stays in the cloud, and you can add the drive again at any time.</source>
             <translation>ఫైళ్లు దాని నుండి సైన్ అవుట్ చేసి, ఈ PCలో ఉంచిన కాపీలను మర్చిపోతుంది. అన్నీ క్లౌడ్‌లోనే ఉంటాయి, మీరు ఎప్పుడైనా డ్రైవ్‌ను మళ్లీ జోడించవచ్చు.</translation>
+        </message>
+        <message>
+            <source>Extract all…</source>
+            <translation>అన్నీ సంగ్రహించు…</translation>
         </message>
     </context>
     <context>
