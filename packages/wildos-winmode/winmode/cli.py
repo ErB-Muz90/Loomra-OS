@@ -346,7 +346,8 @@ def timeline(which="last", path=None, redacted=False):
     marks = dict(rec.get("stages") or {})
     marks = {f"stage {k}": v for k, v in marks.items()}
     for k in ("woke", "credentials_asked", "connection_started", "process_started", "window_listed", "window_taken",
-              "listed_not_shown", "connection_ended", "reconnected", "first_window", "ended"):
+              "listed_not_shown", "stuck_asked", "stuck_ended", "reopened", "connection_ended", "reconnected", "first_window",
+              "ended"):
         if isinstance(rec.get(k), (int, float)):
             marks[k] = rec[k]
     print("  seconds from the click:")
@@ -357,6 +358,28 @@ def timeline(which="last", path=None, redacted=False):
             print(f"    {k}: {rec[k]}")
     if rec.get("wake_stages"):
         print(f"    wake stages (seconds from the wake's start): {json.dumps(rec['wake_stages'])}")
+    stuck = rec.get("stuck")
+    if isinstance(stuck, dict):
+        # The app was already running in Windows with no window (#253).
+        copies = [c for c in stuck.get("copies") or [] if isinstance(c, dict)]
+        print(f"  already running in Windows with no window, asked at {stuck.get('at')} s "
+              f"({stuck.get('cpu_pct')}% of a processor over {stuck.get('over_s')} s):")
+        for c in copies:
+            print(f"    {c.get('image') or '?'}: {'since before the click, ' if c.get('before') else ''}{c.get('age_s')} s old, "
+                  f"{c.get('processes')} process(es), {c.get('memory_mb')} MB, {c.get('helper_windows') or 0} helper window(s)")
+        if stuck.get("asked") is False:
+            print("    the window client couldn't ask")
+        choice = {"end": "end it and open again", "wait": "keep waiting", "closed": "closed the loading window"}.get(stuck.get("choice"))
+        print(f"    answer: {choice} at {stuck.get('choice_at')} s" if choice else "    no answer")
+        end = stuck.get("end")
+        if isinstance(end, dict):
+            if end.get("gone"):
+                print(f"    ended: {end.get('ended', 0)} process(es)")
+            else:
+                print(f"    not ended: {end.get('why') or end.get('error') or ''}"
+                      + (f" ({end.get('failed', 0)} refused, {end.get('left', 0)} still running)" if "failed" in end else ""))
+    if rec.get("copies_seen"):
+        print(f"  copies of the program seen in Windows: {json.dumps(rec['copies_seen'])}")
     handles = []
     for entry in rec.get("listed_windows") or []:
         # A window Windows had on screen that didn't appear here (#253),

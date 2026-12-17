@@ -35,6 +35,14 @@
             <source>Show details</source>
             <translation>إظهار التفاصيل</translation>
         </message>
+        <message>
+            <source>End it and open again</source>
+            <translation>إنهاؤه وفتحه مرة أخرى</translation>
+        </message>
+        <message>
+            <source>Keep waiting</source>
+            <translation>متابعة الانتظار</translation>
+        </message>
     </context>
     <context>
         <name>Rail</name>
@@ -169,6 +177,30 @@
         <message>
             <source>If it starts, it will still open here. You can also try again.</source>
             <translation>إذا بدأ، فسيُفتح هنا على أي حال. يمكنك أيضًا المحاولة مرة أخرى.</translation>
+        </message>
+        <message>
+            <source>%1 is already running</source>
+            <translation>%1 قيد التشغيل بالفعل</translation>
+        </message>
+        <message>
+            <source>%1 is already running in Windows but isn't showing a window.</source>
+            <translation>%1 قيد التشغيل بالفعل في Windows لكنه لا يعرض أي نافذة.</translation>
+        </message>
+        <message>
+            <source>Ending it loses anything it hasn't saved.</source>
+            <translation>سيؤدي إنهاؤه إلى فقدان أي شيء لم يُحفظ.</translation>
+        </message>
+        <message>
+            <source>%1 couldn't be ended</source>
+            <translation>تعذّر إنهاء %1</translation>
+        </message>
+        <message>
+            <source>Windows didn't end it. Shut Windows down in Settings, then try again.</source>
+            <translation>لم يُنهِه Windows. أوقف تشغيل Windows من الإعدادات، ثم حاول مرة أخرى.</translation>
+        </message>
+        <message>
+            <source>Ending %1 in Windows</source>
+            <translation>جارٍ إنهاء %1 في Windows</translation>
         </message>
     </context>
     <context>

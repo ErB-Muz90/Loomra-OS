@@ -35,6 +35,14 @@
             <source>Show details</source>
             <translation>Показати подробиці</translation>
         </message>
+        <message>
+            <source>End it and open again</source>
+            <translation>Завершити й відкрити знову</translation>
+        </message>
+        <message>
+            <source>Keep waiting</source>
+            <translation>Чекати далі</translation>
+        </message>
     </context>
     <context>
         <name>Rail</name>
@@ -169,6 +177,30 @@
         <message>
             <source>If it starts, it will still open here. You can also try again.</source>
             <translation>Якщо він запуститься, то все одно відкриється тут. Також можна спробувати ще раз.</translation>
+        </message>
+        <message>
+            <source>%1 is already running</source>
+            <translation>%1 уже запущено</translation>
+        </message>
+        <message>
+            <source>%1 is already running in Windows but isn't showing a window.</source>
+            <translation>%1 уже запущено у Windows, але він не показує жодного вікна.</translation>
+        </message>
+        <message>
+            <source>Ending it loses anything it hasn't saved.</source>
+            <translation>Під час завершення все незбережене буде втрачено.</translation>
+        </message>
+        <message>
+            <source>%1 couldn't be ended</source>
+            <translation>Не вдалося завершити %1</translation>
+        </message>
+        <message>
+            <source>Windows didn't end it. Shut Windows down in Settings, then try again.</source>
+            <translation>Windows не завершила його. Завершіть роботу Windows у Параметрах і повторіть спробу.</translation>
+        </message>
+        <message>
+            <source>Ending %1 in Windows</source>
+            <translation>Завершення %1 у Windows</translation>
         </message>
     </context>
     <context>

@@ -302,6 +302,8 @@ namespace WildOS.Guest
                 case "windows":
                 case "window":
                 case "running":
+                case "copies":
+                case "end":
                 case "launch":
                 case "warm-list":
                 case "documents":

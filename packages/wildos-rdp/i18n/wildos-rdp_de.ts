@@ -35,6 +35,14 @@
             <source>Show details</source>
             <translation>Details anzeigen</translation>
         </message>
+        <message>
+            <source>End it and open again</source>
+            <translation>Beenden und erneut öffnen</translation>
+        </message>
+        <message>
+            <source>Keep waiting</source>
+            <translation>Weiter warten</translation>
+        </message>
     </context>
     <context>
         <name>Rail</name>
@@ -169,6 +177,30 @@
         <message>
             <source>If it starts, it will still open here. You can also try again.</source>
             <translation>Wenn es startet, wird es trotzdem hier geöffnet. Sie können es auch erneut versuchen.</translation>
+        </message>
+        <message>
+            <source>%1 is already running</source>
+            <translation>%1 läuft bereits</translation>
+        </message>
+        <message>
+            <source>%1 is already running in Windows but isn't showing a window.</source>
+            <translation>%1 läuft bereits in Windows, zeigt aber kein Fenster.</translation>
+        </message>
+        <message>
+            <source>Ending it loses anything it hasn't saved.</source>
+            <translation>Beim Beenden geht alles verloren, was nicht gespeichert ist.</translation>
+        </message>
+        <message>
+            <source>%1 couldn't be ended</source>
+            <translation>%1 konnte nicht beendet werden</translation>
+        </message>
+        <message>
+            <source>Windows didn't end it. Shut Windows down in Settings, then try again.</source>
+            <translation>Windows hat es nicht beendet. Fahren Sie Windows in den Einstellungen herunter und versuchen Sie es erneut.</translation>
+        </message>
+        <message>
+            <source>Ending %1 in Windows</source>
+            <translation>%1 wird in Windows beendet</translation>
         </message>
     </context>
     <context>

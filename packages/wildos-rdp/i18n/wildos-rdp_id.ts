@@ -35,6 +35,14 @@
             <source>Show details</source>
             <translation>Tampilkan detail</translation>
         </message>
+        <message>
+            <source>End it and open again</source>
+            <translation>Hentikan dan buka lagi</translation>
+        </message>
+        <message>
+            <source>Keep waiting</source>
+            <translation>Tetap tunggu</translation>
+        </message>
     </context>
     <context>
         <name>Rail</name>
@@ -169,6 +177,30 @@
         <message>
             <source>If it starts, it will still open here. You can also try again.</source>
             <translation>Jika sudah dimulai, aplikasi tetap akan terbuka di sini. Anda juga bisa mencoba lagi.</translation>
+        </message>
+        <message>
+            <source>%1 is already running</source>
+            <translation>%1 sudah berjalan</translation>
+        </message>
+        <message>
+            <source>%1 is already running in Windows but isn't showing a window.</source>
+            <translation>%1 sudah berjalan di Windows, tetapi tidak menampilkan jendela apa pun.</translation>
+        </message>
+        <message>
+            <source>Ending it loses anything it hasn't saved.</source>
+            <translation>Menghentikannya akan menghilangkan apa pun yang belum disimpan.</translation>
+        </message>
+        <message>
+            <source>%1 couldn't be ended</source>
+            <translation>%1 tidak dapat dihentikan</translation>
+        </message>
+        <message>
+            <source>Windows didn't end it. Shut Windows down in Settings, then try again.</source>
+            <translation>Windows tidak menghentikannya. Matikan Windows di Pengaturan, lalu coba lagi.</translation>
+        </message>
+        <message>
+            <source>Ending %1 in Windows</source>
+            <translation>Menghentikan %1 di Windows</translation>
         </message>
     </context>
     <context>

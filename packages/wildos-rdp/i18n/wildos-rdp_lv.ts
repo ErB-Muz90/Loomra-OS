@@ -35,6 +35,14 @@
             <source>Show details</source>
             <translation>Rādīt informāciju</translation>
         </message>
+        <message>
+            <source>End it and open again</source>
+            <translation>Beigt un atvērt vēlreiz</translation>
+        </message>
+        <message>
+            <source>Keep waiting</source>
+            <translation>Turpināt gaidīt</translation>
+        </message>
     </context>
     <context>
         <name>Rail</name>
@@ -169,6 +177,30 @@
         <message>
             <source>If it starts, it will still open here. You can also try again.</source>
             <translation>Ja tā startēsies, tā joprojām tiks atvērta šeit. Varat arī mēģināt vēlreiz.</translation>
+        </message>
+        <message>
+            <source>%1 is already running</source>
+            <translation>%1 jau darbojas</translation>
+        </message>
+        <message>
+            <source>%1 is already running in Windows but isn't showing a window.</source>
+            <translation>%1 jau darbojas sistēmā Windows, bet nerāda nevienu logu.</translation>
+        </message>
+        <message>
+            <source>Ending it loses anything it hasn't saved.</source>
+            <translation>Ja to beigsiet, viss nesaglabātais tiks zaudēts.</translation>
+        </message>
+        <message>
+            <source>%1 couldn't be ended</source>
+            <translation>%1 nevarēja beigt</translation>
+        </message>
+        <message>
+            <source>Windows didn't end it. Shut Windows down in Settings, then try again.</source>
+            <translation>Windows to nebeidza. Izslēdziet Windows sadaļā Iestatījumi un mēģiniet vēlreiz.</translation>
+        </message>
+        <message>
+            <source>Ending %1 in Windows</source>
+            <translation>Beidz %1 sistēmā Windows</translation>
         </message>
     </context>
     <context>

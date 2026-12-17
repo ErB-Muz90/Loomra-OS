@@ -1,3 +1,28 @@
+wildos-winmode (0.3.57) trixie; urgency=medium
+
+  * A Windows app that was already running in Windows before it was opened,
+    with no window at all, no longer leaves its loading window waiting ten
+    minutes (#253, Affinity, running in the background at 441 MB and 0%
+    CPU). wild-guest lists the program's copies in the session with what
+    each has of windows (hidden and cloaked ones included, Windows' own
+    helper windows aside), processor time and memory. Once the launch has
+    waited 15 s with no window of the program and those copies idle, the
+    loading window asks whether to end them and open the app again. Only
+    on that answer does wild-guest end them and everything they started,
+    then the app opens again in the same loading window. A copy with any
+    window, or one that is busy, is never offered for ending.
+  * A start handed to such a copy is no longer reported as having closed
+    before it opened; the loading window keeps waiting for that copy.
+  * wild-guest no longer ends a program's windowless copies by itself when
+    it is started again (#202): that is now the person's choice.
+  * The launch record keeps what was seen of the copies, the question, the
+    answer and what ending them did, and "wildos-winmode timeline" prints
+    it. The updated wild-guest goes into Windows the next time no app is
+    open.
+  * Needs wildos-rdp 0.1.44 for the question on the loading window.
+
+ -- Wild OS Developers <dev@wildos.io>  Thu, 17 Dec 2026 21:42:46 +0000
+
 wildos-winmode (0.3.56) trixie; urgency=medium
 
   * A Windows app whose window Windows lists as on screen but that doesn't

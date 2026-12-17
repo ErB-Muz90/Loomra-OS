@@ -35,6 +35,14 @@
             <source>Show details</source>
             <translation>Εμφάνιση λεπτομερειών</translation>
         </message>
+        <message>
+            <source>End it and open again</source>
+            <translation>Τερματισμός και νέο άνοιγμα</translation>
+        </message>
+        <message>
+            <source>Keep waiting</source>
+            <translation>Συνέχιση αναμονής</translation>
+        </message>
     </context>
     <context>
         <name>Rail</name>
@@ -169,6 +177,30 @@
         <message>
             <source>If it starts, it will still open here. You can also try again.</source>
             <translation>Αν ξεκινήσει, θα ανοίξει κανονικά εδώ. Μπορείτε επίσης να δοκιμάσετε ξανά.</translation>
+        </message>
+        <message>
+            <source>%1 is already running</source>
+            <translation>Το %1 εκτελείται ήδη</translation>
+        </message>
+        <message>
+            <source>%1 is already running in Windows but isn't showing a window.</source>
+            <translation>Το %1 εκτελείται ήδη στα Windows, αλλά δεν εμφανίζει κανένα παράθυρο.</translation>
+        </message>
+        <message>
+            <source>Ending it loses anything it hasn't saved.</source>
+            <translation>Με τον τερματισμό χάνεται ό,τι δεν έχει αποθηκευτεί.</translation>
+        </message>
+        <message>
+            <source>%1 couldn't be ended</source>
+            <translation>Δεν ήταν δυνατός ο τερματισμός του %1</translation>
+        </message>
+        <message>
+            <source>Windows didn't end it. Shut Windows down in Settings, then try again.</source>
+            <translation>Τα Windows δεν το τερμάτισαν. Τερματίστε τη λειτουργία των Windows από τις Ρυθμίσεις και δοκιμάστε ξανά.</translation>
+        </message>
+        <message>
+            <source>Ending %1 in Windows</source>
+            <translation>Τερματισμός του %1 στα Windows</translation>
         </message>
     </context>
     <context>

@@ -101,6 +101,12 @@ void LaunchProgress::reopen(qint64 now)
     }
 }
 
+void LaunchProgress::startAgain(qint64 now)
+{
+    m_stage = Opening;
+    m_stageAt = now;
+}
+
 double LaunchProgress::expected(Stage stage) const
 {
     return stage == Unknown ? -1 : m_expected.value(idOf(stage), -1);

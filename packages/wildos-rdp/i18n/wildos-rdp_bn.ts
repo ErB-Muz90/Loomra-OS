@@ -35,6 +35,14 @@
             <source>Show details</source>
             <translation>বিস্তারিত দেখান</translation>
         </message>
+        <message>
+            <source>End it and open again</source>
+            <translation>বন্ধ করে আবার খুলুন</translation>
+        </message>
+        <message>
+            <source>Keep waiting</source>
+            <translation>অপেক্ষা করতে থাকুন</translation>
+        </message>
     </context>
     <context>
         <name>Rail</name>
@@ -169,6 +177,30 @@
         <message>
             <source>If it starts, it will still open here. You can also try again.</source>
             <translation>এটি চালু হলে এখানেই খুলবে। আপনি আবার চেষ্টাও করতে পারেন।</translation>
+        </message>
+        <message>
+            <source>%1 is already running</source>
+            <translation>%1 ইতিমধ্যে চলছে</translation>
+        </message>
+        <message>
+            <source>%1 is already running in Windows but isn't showing a window.</source>
+            <translation>%1 ইতিমধ্যে Windows-এ চলছে, কিন্তু কোনো উইন্ডো দেখাচ্ছে না।</translation>
+        </message>
+        <message>
+            <source>Ending it loses anything it hasn't saved.</source>
+            <translation>এটি বন্ধ করলে যা সংরক্ষণ করা হয়নি তা হারিয়ে যাবে।</translation>
+        </message>
+        <message>
+            <source>%1 couldn't be ended</source>
+            <translation>%1 বন্ধ করা যায়নি</translation>
+        </message>
+        <message>
+            <source>Windows didn't end it. Shut Windows down in Settings, then try again.</source>
+            <translation>Windows এটি বন্ধ করেনি। সেটিংস থেকে Windows শাট ডাউন করুন, তারপর আবার চেষ্টা করুন।</translation>
+        </message>
+        <message>
+            <source>Ending %1 in Windows</source>
+            <translation>Windows-এ %1 বন্ধ করা হচ্ছে</translation>
         </message>
     </context>
     <context>

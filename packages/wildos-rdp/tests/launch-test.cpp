@@ -49,6 +49,11 @@ private Q_SLOTS:
         p.reopen(2500);
         QCOMPARE(p.stage(), LaunchProgress::Opening);
         QCOMPARE(p.inStage(2500), 0.0);
+        // Started afresh (a stuck copy ended first): opening's clock starts
+        // again even when it was opening already.
+        p.startAgain(4000);
+        QCOMPARE(p.stage(), LaunchProgress::Opening);
+        QCOMPARE(p.inStage(4500), 0.5);
     }
 
     void slowOnlyPastUsual()

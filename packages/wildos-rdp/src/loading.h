@@ -26,7 +26,7 @@ class QPainter;
 class LoadingView
 {
 public:
-    enum class Hit { None, Drag, Minimise, Maximise, Close, Cancel, Details, Retry };
+    enum class Hit { None, Drag, Minimise, Maximise, Close, Cancel, Details, Retry, EndAndReopen, KeepWaiting };
 
     LoadingView();
 
@@ -49,6 +49,12 @@ public:
     // The app came after all.
     void clearEnded();
     bool ended() const { return m_ended; }
+    // The app is already running in Windows with no window (#253): the
+    // loading window asks whether to end it and open the app again, or
+    // keep waiting (the slow state's layout, the light still).
+    void setAsking(const QString &heading, const QString &question);
+    void clearAsking() { m_asking = false; }
+    bool asking() const { return m_asking; }
     // The window it took was not the app's after all.
     void unarrive() { m_arrived = false; }
 
@@ -74,7 +80,8 @@ private:
     void paintTitleBar(QPainter &p, const QSizeF &size) const;
     void paintMark(QPainter &p, const QPointF &origin, double x, double t) const;
     QRectF buttonRect(Hit which, const QSizeF &size) const;
-    // The two buttons of the slow and ended states, with what each does.
+    // The two buttons of the slow, ended and asking states, with what each
+    // does.
     std::pair<std::pair<QString, Hit>, std::pair<QString, Hit>> buttons() const;
 
     QElapsedTimer m_clock;
@@ -88,6 +95,7 @@ private:
     bool m_slow = false;
     bool m_arrived = false;
     bool m_ended = false;
+    bool m_asking = false;
     QString m_endedHeading;
     QString m_reason;
     int m_percent = -1;

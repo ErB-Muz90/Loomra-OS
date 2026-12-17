@@ -35,6 +35,14 @@
             <source>Show details</source>
             <translation>แสดงรายละเอียด</translation>
         </message>
+        <message>
+            <source>End it and open again</source>
+            <translation>ปิดแล้วเปิดใหม่</translation>
+        </message>
+        <message>
+            <source>Keep waiting</source>
+            <translation>รอต่อไป</translation>
+        </message>
     </context>
     <context>
         <name>Rail</name>
@@ -169,6 +177,30 @@
         <message>
             <source>If it starts, it will still open here. You can also try again.</source>
             <translation>หากแอปเริ่มต้นได้ ก็จะยังเปิดขึ้นที่นี่ คุณลองอีกครั้งได้เช่นกัน</translation>
+        </message>
+        <message>
+            <source>%1 is already running</source>
+            <translation>%1 ทำงานอยู่แล้ว</translation>
+        </message>
+        <message>
+            <source>%1 is already running in Windows but isn't showing a window.</source>
+            <translation>%1 ทำงานอยู่แล้วใน Windows แต่ไม่แสดงหน้าต่างใดๆ</translation>
+        </message>
+        <message>
+            <source>Ending it loses anything it hasn't saved.</source>
+            <translation>การปิดจะทำให้สิ่งที่ยังไม่ได้บันทึกหายไปทั้งหมด</translation>
+        </message>
+        <message>
+            <source>%1 couldn't be ended</source>
+            <translation>ไม่สามารถปิด %1 ได้</translation>
+        </message>
+        <message>
+            <source>Windows didn't end it. Shut Windows down in Settings, then try again.</source>
+            <translation>Windows ไม่ได้ปิดให้ ปิดเครื่อง Windows ในการตั้งค่า แล้วลองอีกครั้ง</translation>
+        </message>
+        <message>
+            <source>Ending %1 in Windows</source>
+            <translation>กำลังปิด %1 ใน Windows</translation>
         </message>
     </context>
     <context>

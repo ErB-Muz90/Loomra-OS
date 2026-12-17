@@ -35,6 +35,14 @@
             <source>Show details</source>
             <translation>Ayrıntıları göster</translation>
         </message>
+        <message>
+            <source>End it and open again</source>
+            <translation>Sonlandır ve yeniden aç</translation>
+        </message>
+        <message>
+            <source>Keep waiting</source>
+            <translation>Beklemeye devam et</translation>
+        </message>
     </context>
     <context>
         <name>Rail</name>
@@ -169,6 +177,30 @@
         <message>
             <source>If it starts, it will still open here. You can also try again.</source>
             <translation>Başlarsa yine burada açılacak. Yeniden de deneyebilirsiniz.</translation>
+        </message>
+        <message>
+            <source>%1 is already running</source>
+            <translation>%1 zaten çalışıyor</translation>
+        </message>
+        <message>
+            <source>%1 is already running in Windows but isn't showing a window.</source>
+            <translation>%1 Windows'ta zaten çalışıyor, ancak hiçbir pencere göstermiyor.</translation>
+        </message>
+        <message>
+            <source>Ending it loses anything it hasn't saved.</source>
+            <translation>Sonlandırılırsa kaydedilmemiş her şey kaybolur.</translation>
+        </message>
+        <message>
+            <source>%1 couldn't be ended</source>
+            <translation>%1 sonlandırılamadı</translation>
+        </message>
+        <message>
+            <source>Windows didn't end it. Shut Windows down in Settings, then try again.</source>
+            <translation>Windows onu sonlandırmadı. Ayarlar'dan Windows'u kapatın, ardından yeniden deneyin.</translation>
+        </message>
+        <message>
+            <source>Ending %1 in Windows</source>
+            <translation>%1 Windows'ta sonlandırılıyor</translation>
         </message>
     </context>
     <context>

@@ -35,6 +35,14 @@
             <source>Show details</source>
             <translation>Zobrazit podrobnosti</translation>
         </message>
+        <message>
+            <source>End it and open again</source>
+            <translation>Ukončit a otevřít znovu</translation>
+        </message>
+        <message>
+            <source>Keep waiting</source>
+            <translation>Čekat dál</translation>
+        </message>
     </context>
     <context>
         <name>Rail</name>
@@ -169,6 +177,30 @@
         <message>
             <source>If it starts, it will still open here. You can also try again.</source>
             <translation>Pokud se spustí, otevře se i tak tady. Můžete to také zkusit znovu.</translation>
+        </message>
+        <message>
+            <source>%1 is already running</source>
+            <translation>%1 už běží</translation>
+        </message>
+        <message>
+            <source>%1 is already running in Windows but isn't showing a window.</source>
+            <translation>%1 už běží ve Windows, ale nezobrazuje žádné okno.</translation>
+        </message>
+        <message>
+            <source>Ending it loses anything it hasn't saved.</source>
+            <translation>Ukončením se ztratí vše, co není uložené.</translation>
+        </message>
+        <message>
+            <source>%1 couldn't be ended</source>
+            <translation>%1 se nepodařilo ukončit</translation>
+        </message>
+        <message>
+            <source>Windows didn't end it. Shut Windows down in Settings, then try again.</source>
+            <translation>Windows ji neukončila. Vypněte Windows v Nastavení a zkuste to znovu.</translation>
+        </message>
+        <message>
+            <source>Ending %1 in Windows</source>
+            <translation>Ukončuje se %1 ve Windows</translation>
         </message>
     </context>
     <context>

@@ -462,6 +462,14 @@ class RemoteApp:
 
         self.call("ShowListed", "(sts)", (launch_id or "", int(window_id), guest or "{}"), got, failed)
 
+    def launch_stuck(self, launch_id, state, done=None):
+        """A launch's app already running in Windows with no window (#253):
+        "asking", "waiting", "reopening" or "not_ended" on its loading
+        window. done(True) once wildos-rdp has it; False from an older
+        wildos-rdp, or when the loading window has gone."""
+        self.call("LaunchStuck", "(ss)", (launch_id, state), lambda ok: done(bool(ok)) if done else None,
+                  lambda e: done(False) if done else None)
+
     def cancel_launch(self, launch_id):
         if launch_id:
             self.call("CancelLaunch", "(s)", (launch_id,), failed=lambda e: None)

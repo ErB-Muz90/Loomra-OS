@@ -35,6 +35,14 @@
             <source>Show details</source>
             <translation>Afișare detalii</translation>
         </message>
+        <message>
+            <source>End it and open again</source>
+            <translation>Închide și deschide din nou</translation>
+        </message>
+        <message>
+            <source>Keep waiting</source>
+            <translation>Așteaptă în continuare</translation>
+        </message>
     </context>
     <context>
         <name>Rail</name>
@@ -169,6 +177,30 @@
         <message>
             <source>If it starts, it will still open here. You can also try again.</source>
             <translation>Dacă pornește, se va deschide tot aici. Puteți și să încercați din nou.</translation>
+        </message>
+        <message>
+            <source>%1 is already running</source>
+            <translation>%1 rulează deja</translation>
+        </message>
+        <message>
+            <source>%1 is already running in Windows but isn't showing a window.</source>
+            <translation>%1 rulează deja în Windows, dar nu afișează nicio fereastră.</translation>
+        </message>
+        <message>
+            <source>Ending it loses anything it hasn't saved.</source>
+            <translation>Dacă îl închideți, se pierde tot ce nu a fost salvat.</translation>
+        </message>
+        <message>
+            <source>%1 couldn't be ended</source>
+            <translation>%1 nu a putut fi închis</translation>
+        </message>
+        <message>
+            <source>Windows didn't end it. Shut Windows down in Settings, then try again.</source>
+            <translation>Windows nu l-a închis. Închideți Windows din Setări, apoi încercați din nou.</translation>
+        </message>
+        <message>
+            <source>Ending %1 in Windows</source>
+            <translation>Se închide %1 în Windows</translation>
         </message>
     </context>
     <context>

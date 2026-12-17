@@ -35,6 +35,14 @@
             <source>Show details</source>
             <translation>Прикажи детаље</translation>
         </message>
+        <message>
+            <source>End it and open again</source>
+            <translation>Заврши и поново отвори</translation>
+        </message>
+        <message>
+            <source>Keep waiting</source>
+            <translation>Настави да чекаш</translation>
+        </message>
     </context>
     <context>
         <name>Rail</name>
@@ -169,6 +177,30 @@
         <message>
             <source>If it starts, it will still open here. You can also try again.</source>
             <translation>Ако се покрене, ипак ће се отворити овде. Можете и да покушате поново.</translation>
+        </message>
+        <message>
+            <source>%1 is already running</source>
+            <translation>%1 већ ради</translation>
+        </message>
+        <message>
+            <source>%1 is already running in Windows but isn't showing a window.</source>
+            <translation>%1 већ ради у Windows-у, али не приказује ниједан прозор.</translation>
+        </message>
+        <message>
+            <source>Ending it loses anything it hasn't saved.</source>
+            <translation>Завршавањем се губи све што није сачувано.</translation>
+        </message>
+        <message>
+            <source>%1 couldn't be ended</source>
+            <translation>%1 није могуће завршити</translation>
+        </message>
+        <message>
+            <source>Windows didn't end it. Shut Windows down in Settings, then try again.</source>
+            <translation>Windows га није завршио. Искључите Windows у Подешавањима, па покушајте поново.</translation>
+        </message>
+        <message>
+            <source>Ending %1 in Windows</source>
+            <translation>Завршава се %1 у Windows-у</translation>
         </message>
     </context>
     <context>

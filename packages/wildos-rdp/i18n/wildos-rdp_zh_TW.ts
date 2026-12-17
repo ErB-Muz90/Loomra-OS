@@ -35,6 +35,14 @@
             <source>Show details</source>
             <translation>顯示詳細資料</translation>
         </message>
+        <message>
+            <source>End it and open again</source>
+            <translation>結束並重新開啟</translation>
+        </message>
+        <message>
+            <source>Keep waiting</source>
+            <translation>繼續等待</translation>
+        </message>
     </context>
     <context>
         <name>Rail</name>
@@ -169,6 +177,30 @@
         <message>
             <source>If it starts, it will still open here. You can also try again.</source>
             <translation>如果它啟動了，仍會在這裡開啟。你也可以再試一次。</translation>
+        </message>
+        <message>
+            <source>%1 is already running</source>
+            <translation>%1 已在執行</translation>
+        </message>
+        <message>
+            <source>%1 is already running in Windows but isn't showing a window.</source>
+            <translation>%1 已在 Windows 中執行，但沒有顯示任何視窗。</translation>
+        </message>
+        <message>
+            <source>Ending it loses anything it hasn't saved.</source>
+            <translation>結束它會遺失所有尚未儲存的內容。</translation>
+        </message>
+        <message>
+            <source>%1 couldn't be ended</source>
+            <translation>無法結束 %1</translation>
+        </message>
+        <message>
+            <source>Windows didn't end it. Shut Windows down in Settings, then try again.</source>
+            <translation>Windows 未能結束它。請在設定中將 Windows 關機，然後再試一次。</translation>
+        </message>
+        <message>
+            <source>Ending %1 in Windows</source>
+            <translation>正在 Windows 中結束 %1</translation>
         </message>
     </context>
     <context>

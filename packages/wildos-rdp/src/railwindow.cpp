@@ -367,6 +367,23 @@ void RailWindow::setLoadingEnded(const QString &heading, const QString &reason)
     requestUpdate();
 }
 
+void RailWindow::setLoadingAsking(const QString &heading, const QString &question)
+{
+    m_view.setAsking(heading, question);
+    m_fullRepaint = true;
+    requestUpdate();
+}
+
+void RailWindow::clearLoadingAsking()
+{
+    if (!m_view.asking()) {
+        return;
+    }
+    m_view.clearAsking();
+    m_fullRepaint = true;
+    requestUpdate();
+}
+
 void RailWindow::setLoadingReason(const QString &reason, int percent, const QString &progress)
 {
     m_view.setReason(reason, percent, progress);
@@ -375,9 +392,11 @@ void RailWindow::setLoadingReason(const QString &reason, int percent, const QStr
 
 void RailWindow::beginHandoff()
 {
-    if (m_view.ended()) {
-        // The app came after the loading window had given up on it.
+    if (m_view.ended() || m_view.asking()) {
+        // The app came after the loading window had given up on it, or
+        // while it asked about a copy that showed nothing.
         m_view.clearEnded();
+        m_view.clearAsking();
         m_fullRepaint = true;
     }
     m_view.arrive();
@@ -1195,6 +1214,8 @@ void RailWindow::loadingPress(QMouseEvent *event)
     case LoadingView::Hit::Cancel: m_rail->cancelledHere(token); break;
     case LoadingView::Hit::Details: m_rail->detailsRequested(token); break;
     case LoadingView::Hit::Retry: m_rail->retryRequested(token); break;
+    case LoadingView::Hit::EndAndReopen: m_rail->stuckChoice(token, QStringLiteral("end_and_reopen")); break;
+    case LoadingView::Hit::KeepWaiting: m_rail->stuckChoice(token, QStringLiteral("keep_waiting")); break;
     case LoadingView::Hit::None: break;
     }
 }

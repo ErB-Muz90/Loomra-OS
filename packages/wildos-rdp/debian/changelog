@@ -1,3 +1,16 @@
+wildos-rdp (0.1.44) trixie; urgency=medium
+
+  * When a Windows app being opened is already running in Windows with no
+    window at all and doing nothing (#253, Affinity: a copy that hung while
+    it started takes every later start), its loading window says so and
+    asks whether to end that copy and open the app again, or keep waiting.
+    Nothing is ended without that answer. While Windows mode ends it the
+    loading window says so, then waits for the app afresh; if Windows
+    won't end it, the loading window says so and offers Try again.
+  * The question and its answer go in the log with the launch's id.
+
+ -- Wild OS Developers <dev@wildos.io>  Thu, 17 Dec 2026 21:42:46 +0000
+
 wildos-rdp (0.1.43) trixie; urgency=medium
 
   * A Windows app whose window Windows has on screen but that never

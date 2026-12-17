@@ -35,6 +35,14 @@
             <source>Show details</source>
             <translation>Näita üksikasju</translation>
         </message>
+        <message>
+            <source>End it and open again</source>
+            <translation>Lõpeta ja ava uuesti</translation>
+        </message>
+        <message>
+            <source>Keep waiting</source>
+            <translation>Oota edasi</translation>
+        </message>
     </context>
     <context>
         <name>Rail</name>
@@ -169,6 +177,30 @@
         <message>
             <source>If it starts, it will still open here. You can also try again.</source>
             <translation>Kui see käivitub, avaneb see ikkagi siin. Võid ka uuesti proovida.</translation>
+        </message>
+        <message>
+            <source>%1 is already running</source>
+            <translation>%1 juba töötab</translation>
+        </message>
+        <message>
+            <source>%1 is already running in Windows but isn't showing a window.</source>
+            <translation>%1 juba töötab Windowsis, kuid ei näita ühtegi akent.</translation>
+        </message>
+        <message>
+            <source>Ending it loses anything it hasn't saved.</source>
+            <translation>Lõpetamisel läheb kaotsi kõik, mis pole salvestatud.</translation>
+        </message>
+        <message>
+            <source>%1 couldn't be ended</source>
+            <translation>%1 ei õnnestunud lõpetada</translation>
+        </message>
+        <message>
+            <source>Windows didn't end it. Shut Windows down in Settings, then try again.</source>
+            <translation>Windows ei lõpetanud seda. Lülita Windows sätetes välja ja proovi uuesti.</translation>
+        </message>
+        <message>
+            <source>Ending %1 in Windows</source>
+            <translation>%1 lõpetatakse Windowsis</translation>
         </message>
     </context>
     <context>

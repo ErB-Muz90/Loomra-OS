@@ -35,6 +35,14 @@
             <source>Show details</source>
             <translation>Показать подробности</translation>
         </message>
+        <message>
+            <source>End it and open again</source>
+            <translation>Завершить и открыть заново</translation>
+        </message>
+        <message>
+            <source>Keep waiting</source>
+            <translation>Подождать ещё</translation>
+        </message>
     </context>
     <context>
         <name>Rail</name>
@@ -169,6 +177,30 @@
         <message>
             <source>If it starts, it will still open here. You can also try again.</source>
             <translation>Если оно запустится, то всё равно откроется здесь. Также можно попробовать ещё раз.</translation>
+        </message>
+        <message>
+            <source>%1 is already running</source>
+            <translation>Приложение %1 уже запущено</translation>
+        </message>
+        <message>
+            <source>%1 is already running in Windows but isn't showing a window.</source>
+            <translation>Приложение %1 уже запущено в Windows, но не показывает ни одного окна.</translation>
+        </message>
+        <message>
+            <source>Ending it loses anything it hasn't saved.</source>
+            <translation>При завершении всё несохранённое будет потеряно.</translation>
+        </message>
+        <message>
+            <source>%1 couldn't be ended</source>
+            <translation>Не удалось завершить приложение %1</translation>
+        </message>
+        <message>
+            <source>Windows didn't end it. Shut Windows down in Settings, then try again.</source>
+            <translation>Windows не завершила его. Завершите работу Windows в Параметрах и повторите попытку.</translation>
+        </message>
+        <message>
+            <source>Ending %1 in Windows</source>
+            <translation>Завершение приложения %1 в Windows</translation>
         </message>
     </context>
     <context>

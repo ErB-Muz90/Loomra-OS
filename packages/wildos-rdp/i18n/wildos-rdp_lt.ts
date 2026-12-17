@@ -35,6 +35,14 @@
             <source>Show details</source>
             <translation>Rodyti išsamią informaciją</translation>
         </message>
+        <message>
+            <source>End it and open again</source>
+            <translation>Baigti ir atidaryti iš naujo</translation>
+        </message>
+        <message>
+            <source>Keep waiting</source>
+            <translation>Laukti toliau</translation>
+        </message>
     </context>
     <context>
         <name>Rail</name>
@@ -169,6 +177,30 @@
         <message>
             <source>If it starts, it will still open here. You can also try again.</source>
             <translation>Jei ji pasileis, vis tiek atsidarys čia. Taip pat galite bandyti dar kartą.</translation>
+        </message>
+        <message>
+            <source>%1 is already running</source>
+            <translation>%1 jau veikia</translation>
+        </message>
+        <message>
+            <source>%1 is already running in Windows but isn't showing a window.</source>
+            <translation>%1 jau veikia „Windows“, bet nerodo jokio lango.</translation>
+        </message>
+        <message>
+            <source>Ending it loses anything it hasn't saved.</source>
+            <translation>Ją baigus, prarandama viskas, kas neįrašyta.</translation>
+        </message>
+        <message>
+            <source>%1 couldn't be ended</source>
+            <translation>Nepavyko baigti %1</translation>
+        </message>
+        <message>
+            <source>Windows didn't end it. Shut Windows down in Settings, then try again.</source>
+            <translation>„Windows“ jos nebaigė. Išjunkite „Windows“ nustatymuose, tada bandykite dar kartą.</translation>
+        </message>
+        <message>
+            <source>Ending %1 in Windows</source>
+            <translation>Baigiama %1 „Windows“</translation>
         </message>
     </context>
     <context>

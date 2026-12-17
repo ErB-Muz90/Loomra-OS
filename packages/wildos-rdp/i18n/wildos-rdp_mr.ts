@@ -35,6 +35,14 @@
             <source>Show details</source>
             <translation>तपशील दाखवा</translation>
         </message>
+        <message>
+            <source>End it and open again</source>
+            <translation>बंद करा आणि पुन्हा उघडा</translation>
+        </message>
+        <message>
+            <source>Keep waiting</source>
+            <translation>वाट पाहत राहा</translation>
+        </message>
     </context>
     <context>
         <name>Rail</name>
@@ -169,6 +177,30 @@
         <message>
             <source>If it starts, it will still open here. You can also try again.</source>
             <translation>ते सुरू झाल्यास ते इथेच उघडेल. तुम्ही पुन्हा प्रयत्नही करू शकता.</translation>
+        </message>
+        <message>
+            <source>%1 is already running</source>
+            <translation>%1 आधीच चालू आहे</translation>
+        </message>
+        <message>
+            <source>%1 is already running in Windows but isn't showing a window.</source>
+            <translation>%1 Windows मध्ये आधीच चालू आहे, पण कोणतीही विंडो दाखवत नाही.</translation>
+        </message>
+        <message>
+            <source>Ending it loses anything it hasn't saved.</source>
+            <translation>ते बंद केल्यास जतन न केलेले सर्व काही गमावले जाईल.</translation>
+        </message>
+        <message>
+            <source>%1 couldn't be ended</source>
+            <translation>%1 बंद करता आले नाही</translation>
+        </message>
+        <message>
+            <source>Windows didn't end it. Shut Windows down in Settings, then try again.</source>
+            <translation>Windows ने ते बंद केले नाही. सेटिंग्ज मधून Windows शट डाउन करा, मग पुन्हा प्रयत्न करा.</translation>
+        </message>
+        <message>
+            <source>Ending %1 in Windows</source>
+            <translation>Windows मध्ये %1 बंद करत आहे</translation>
         </message>
     </context>
     <context>

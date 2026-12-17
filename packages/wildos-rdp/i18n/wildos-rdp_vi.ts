@@ -35,6 +35,14 @@
             <source>Show details</source>
             <translation>Hiện chi tiết</translation>
         </message>
+        <message>
+            <source>End it and open again</source>
+            <translation>Kết thúc và mở lại</translation>
+        </message>
+        <message>
+            <source>Keep waiting</source>
+            <translation>Tiếp tục chờ</translation>
+        </message>
     </context>
     <context>
         <name>Rail</name>
@@ -169,6 +177,30 @@
         <message>
             <source>If it starts, it will still open here. You can also try again.</source>
             <translation>Nếu ứng dụng khởi động, ứng dụng vẫn sẽ mở ở đây. Bạn cũng có thể thử lại.</translation>
+        </message>
+        <message>
+            <source>%1 is already running</source>
+            <translation>%1 đang chạy rồi</translation>
+        </message>
+        <message>
+            <source>%1 is already running in Windows but isn't showing a window.</source>
+            <translation>%1 đang chạy trong Windows nhưng không hiển thị cửa sổ nào.</translation>
+        </message>
+        <message>
+            <source>Ending it loses anything it hasn't saved.</source>
+            <translation>Kết thúc ứng dụng sẽ làm mất mọi thứ chưa được lưu.</translation>
+        </message>
+        <message>
+            <source>%1 couldn't be ended</source>
+            <translation>Không thể kết thúc %1</translation>
+        </message>
+        <message>
+            <source>Windows didn't end it. Shut Windows down in Settings, then try again.</source>
+            <translation>Windows không kết thúc ứng dụng. Hãy tắt Windows trong Cài đặt rồi thử lại.</translation>
+        </message>
+        <message>
+            <source>Ending %1 in Windows</source>
+            <translation>Đang kết thúc %1 trong Windows</translation>
         </message>
     </context>
     <context>

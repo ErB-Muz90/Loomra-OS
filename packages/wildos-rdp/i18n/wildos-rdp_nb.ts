@@ -35,6 +35,14 @@
             <source>Show details</source>
             <translation>Vis detaljer</translation>
         </message>
+        <message>
+            <source>End it and open again</source>
+            <translation>Avslutt og åpne på nytt</translation>
+        </message>
+        <message>
+            <source>Keep waiting</source>
+            <translation>Fortsett å vente</translation>
+        </message>
     </context>
     <context>
         <name>Rail</name>
@@ -169,6 +177,30 @@
         <message>
             <source>If it starts, it will still open here. You can also try again.</source>
             <translation>Hvis den starter, åpnes den fortsatt her. Du kan også prøve igjen.</translation>
+        </message>
+        <message>
+            <source>%1 is already running</source>
+            <translation>%1 kjører allerede</translation>
+        </message>
+        <message>
+            <source>%1 is already running in Windows but isn't showing a window.</source>
+            <translation>%1 kjører allerede i Windows, men viser ikke noe vindu.</translation>
+        </message>
+        <message>
+            <source>Ending it loses anything it hasn't saved.</source>
+            <translation>Hvis du avslutter det, mister du alt som ikke er lagret.</translation>
+        </message>
+        <message>
+            <source>%1 couldn't be ended</source>
+            <translation>%1 kunne ikke avsluttes</translation>
+        </message>
+        <message>
+            <source>Windows didn't end it. Shut Windows down in Settings, then try again.</source>
+            <translation>Windows avsluttet det ikke. Slå av Windows i Innstillinger, og prøv igjen.</translation>
+        </message>
+        <message>
+            <source>Ending %1 in Windows</source>
+            <translation>Avslutter %1 i Windows</translation>
         </message>
     </context>
     <context>

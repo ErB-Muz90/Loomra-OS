@@ -35,6 +35,14 @@
             <source>Show details</source>
             <translation>Részletek megjelenítése</translation>
         </message>
+        <message>
+            <source>End it and open again</source>
+            <translation>Leállítás és újbóli megnyitás</translation>
+        </message>
+        <message>
+            <source>Keep waiting</source>
+            <translation>Várakozás tovább</translation>
+        </message>
     </context>
     <context>
         <name>Rail</name>
@@ -169,6 +177,30 @@
         <message>
             <source>If it starts, it will still open here. You can also try again.</source>
             <translation>Ha elindul, akkor is itt nyílik meg. Újra is próbálkozhat.</translation>
+        </message>
+        <message>
+            <source>%1 is already running</source>
+            <translation>%1 már fut</translation>
+        </message>
+        <message>
+            <source>%1 is already running in Windows but isn't showing a window.</source>
+            <translation>%1 már fut a Windowsban, de nem jelenít meg ablakot.</translation>
+        </message>
+        <message>
+            <source>Ending it loses anything it hasn't saved.</source>
+            <translation>Leállításakor minden elvész, ami nincs mentve.</translation>
+        </message>
+        <message>
+            <source>%1 couldn't be ended</source>
+            <translation>%1 nem állítható le</translation>
+        </message>
+        <message>
+            <source>Windows didn't end it. Shut Windows down in Settings, then try again.</source>
+            <translation>A Windows nem állította le. Állítsa le a Windowst a Beállításokban, majd próbálja újra.</translation>
+        </message>
+        <message>
+            <source>Ending %1 in Windows</source>
+            <translation>%1 leállítása a Windowsban</translation>
         </message>
     </context>
     <context>

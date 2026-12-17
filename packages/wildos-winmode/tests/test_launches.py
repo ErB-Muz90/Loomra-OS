@@ -531,6 +531,145 @@ class AgentLaunches(unittest.TestCase):
                             for line in logged))
         self.assertFalse(any("Untitled.af" in line for line in logged))
 
+    def stuck_affinity(self, cpu_ms=5000, windows=(), before=True):
+        """#253: Affinity hung while it started, 10 minutes before the click;
+        its Crashpad handler with it, 441 MB, and only Windows' own hidden
+        windows."""
+        return {"pid": 4120, "started_ms": 1797519000000, "before": before, "age_s": 600, "processes": 2, "cpu_ms": cpu_ms,
+                "memory_mb": 441, "windows": list(windows), "helper_windows": 3, "image": "Affinity.exe"}
+
+    def stuck_in_session(self):
+        """Affinity opened 20 s ago through the open connection, with its
+        copies looked at when the launch began."""
+        a, lid, launch = self.opened_in_session()
+        launch["t0"] -= 20
+        now = time.monotonic()
+        a.copies_seen(launch, {"type": "copies", "copies": [self.stuck_affinity(5000)]}, now - 6)
+        return a, lid, launch, now
+
+    def test_an_idle_copy_with_no_window_is_asked_about_then_ended_and_the_app_opened_again(self):
+        a, lid, launch, now = self.stuck_in_session()
+        # Busy: 600 ms of processor time in 3 s. Not asked.
+        a.copies_seen(launch, {"type": "copies", "copies": [self.stuck_affinity(5600)]}, now - 3)
+        self.assertEqual([x for x in a.remote.sent if x[0] == "launch_stuck"], [])
+        # Idle since: 10 ms in 3 s.
+        a.copies_seen(launch, {"type": "copies", "copies": [self.stuck_affinity(5610)]}, now)
+        (_, args, _), = [x for x in a.remote.sent if x[0] == "launch_stuck"]
+        self.assertEqual(args[:2], (lid, "asking"))
+        self.assertTrue(agent.Agent.stuck_over(a, launch))
+        # Nothing is ended until the person says so.
+        self.assertEqual([x for x in a.asked if x[0] == "GuestRequest" and json.loads(x[1][0])["type"] == "end"], [])
+
+        a.remote_action(lid, "end_and_reopen")
+        method, gargs, ended = a.asked[-1]
+        self.assertEqual(method, "GuestRequest")
+        self.assertEqual(json.loads(gargs[0]), {"type": "end", "path": r"C:\Program Files\Affinity\Affinity\Affinity.exe",
+                                                "copies": [{"pid": 4120, "started_ms": 1797519000000}]})
+        # A second click changes nothing.
+        a.remote_action(lid, "end_and_reopen")
+        self.assertEqual(a.asked[-1][2], ended)
+        ended({"type": "end", "gone": True, "ended": 2, "failed": 0, "left": 0})
+        self.assertEqual([x[1][:2] for x in a.remote.sent if x[0] == "launch_stuck"], [(lid, "asking"), (lid, "reopening")])
+        # Started again in the same launch and loading window.
+        method, largs, launched = a.asked[-1]
+        self.assertEqual((method, largs[0]), ("Launch", r"C:\Program Files\Affinity\Affinity\Affinity.exe"))
+        self.assertEqual(list(a.pending), [lid])
+        launched({"type": "launched"})
+        a.remote_result(lid, "visible", "", 0x1a0b2c, 31.0)
+        rec, = self.records()
+        self.assertEqual(rec["result"], "visible")
+        for mark in ("stuck_asked", "stuck_ended", "reopened"):
+            self.assertIn(mark, rec)
+        stuck = rec["stuck"]
+        self.assertEqual(stuck["choice"], "end")
+        self.assertEqual(stuck["end"], {"gone": True, "ended": 2, "failed": 0, "left": 0})
+        self.assertEqual(stuck["copies"], [{"image": "Affinity.exe", "before": True, "age_s": 600, "processes": 2, "memory_mb": 441,
+                                            "helper_windows": 3}])
+        self.assertLessEqual(stuck["cpu_pct"], agent.STUCK_IDLE_PCT)
+        self.assertEqual([s.get("cpu_pct") for s in rec["copies_seen"]], [None, 20.0, 0.3])
+
+    def test_a_copy_with_a_window_even_a_hidden_one_is_never_asked_about(self):
+        a, lid, launch, now = self.stuck_in_session()
+        hidden = {"hwnd": 0x1a0b2c, "class": "HwndWrapper[Affinity;;1]", "visible": False, "cloaked": False, "width": 1400, "height": 900}
+        a.copies_seen(launch, {"type": "copies", "copies": [self.stuck_affinity(5000, [hidden])]}, now)
+        self.assertEqual([x for x in a.remote.sent if x[0] == "launch_stuck"], [])
+        self.assertNotIn("stuck", launch["info"])
+
+    def test_nothing_is_asked_without_a_copy_from_before_the_click(self):
+        a, lid, launch = self.opened_in_session()
+        launch["t0"] -= 20
+        now = time.monotonic()
+        for at in (now - 3, now):
+            a.copies_seen(launch, {"type": "copies", "copies": [self.stuck_affinity(5000, before=False)]}, at)
+        self.assertEqual([x for x in a.remote.sent if x[0] == "launch_stuck"], [])
+
+    def test_not_before_the_launch_has_waited_long_enough(self):
+        a, lid, launch = self.opened_in_session()
+        now = time.monotonic()
+        for at in (now - 3, now):
+            a.copies_seen(launch, {"type": "copies", "copies": [self.stuck_affinity(5000)]}, at)
+        self.assertEqual([x for x in a.remote.sent if x[0] == "launch_stuck"], [])
+
+    def test_keep_waiting_ends_nothing(self):
+        a, lid, launch, now = self.stuck_in_session()
+        a.copies_seen(launch, {"type": "copies", "copies": [self.stuck_affinity(5000)]}, now)
+        a.remote_action(lid, "keep_waiting")
+        self.assertEqual([x for x in a.asked if x[0] == "GuestRequest" and json.loads(x[1][0])["type"] == "end"], [])
+        a.remote_result(lid, "failed", "cancelled", 0, 60.0)
+        self.assertEqual(self.records()[0]["stuck"]["choice"], "wait")
+
+    def test_closing_the_question_is_recorded(self):
+        a, lid, launch, now = self.stuck_in_session()
+        a.copies_seen(launch, {"type": "copies", "copies": [self.stuck_affinity(5000)]}, now)
+        a.remote_result(lid, "failed", "cancelled", 0, 30.0)
+        self.assertEqual(self.records()[0]["stuck"]["choice"], "closed")
+
+    def test_a_copy_windows_wont_end_is_said_and_recorded(self):
+        a, lid, launch, now = self.stuck_in_session()
+        a.copies_seen(launch, {"type": "copies", "copies": [self.stuck_affinity(5000)]}, now)
+        a.remote_action(lid, "end_and_reopen")
+        a.asked[-1][2]({"type": "end", "gone": False, "ended": 1, "failed": 1, "left": 0})
+        self.assertEqual([x[1][:2] for x in a.remote.sent if x[0] == "launch_stuck"][-1], (lid, "not_ended"))
+        rec, = self.records()
+        self.assertEqual((rec["result"], rec["reason"]), ("failed", "no_window"))
+        self.assertIn("couldn't be ended: 1 refused, 0 still running", rec["error"])
+        self.assertFalse([x for x in a.asked if x[0] == "Launch"])
+
+    def test_a_copy_that_shows_a_window_meanwhile_is_left_alone(self):
+        a, lid, launch, now = self.stuck_in_session()
+        a.copies_seen(launch, {"type": "copies", "copies": [self.stuck_affinity(5000)]}, now)
+        a.remote_action(lid, "end_and_reopen")
+        a.asked[-1][2]({"type": "end", "gone": False, "why": "window"})
+        self.assertEqual([x[1][:2] for x in a.remote.sent if x[0] == "launch_stuck"][-1], (lid, "waiting"))
+        self.assertEqual(self.records(), [])
+
+    def test_an_older_wild_guest_is_left_alone(self):
+        a, lid, launch = self.opened_in_session()
+        # The look at the click is left unanswered here.
+        launch["stuck_probe"]["asking"] = False
+        a.probe_copies(launch)
+        a.asked[-1][2]({"type": "error", "error": "unknown type copies"})
+        self.assertTrue(launch["stuck_probe"]["off"])
+        self.assertTrue(a.stuck_over(launch))
+
+    def test_a_start_handed_to_a_stuck_copy_keeps_its_loading_window(self):
+        a, lid, launch = self.opened_in_session()
+        launch["stuck_probe"]["asking"] = False
+        timers = []
+        with mock.patch.object(agent.GLib, "timeout_add", lambda ms, fn: timers.append((ms, fn)) or 1):
+            a.watch_launch(launch["window"], launch["path"], [], "Affinity", "affinity", launch)
+        poll = timers[-1][1]
+        a.watched = [w for w in a.watched if w["since_ms"] == a.watched[-1]["since_ms"]][-1:]
+        for _ in range(agent.LAUNCH_GONE_POLLS):
+            poll()
+            a.asked[-1][2]({"type": "running", "running": False, "started": True})
+        # Nothing seen of its copies yet: they are looked at first.
+        method, args, answered = a.asked[-1]
+        self.assertEqual(json.loads(args[0])["type"], "copies")
+        answered({"type": "copies", "copies": [self.stuck_affinity(5000)]})
+        self.assertEqual([x for x in a.remote.sent if x[0] == "update"], [])
+        self.assertEqual(self.records(), [])
+
     def test_try_again_is_a_new_launch(self):
         a = self.agent()
         a.launch(r"C:\firefox.exe", ["-x"], "Firefox", "firefox", lambda m: None)
@@ -775,6 +914,30 @@ class Timeline(unittest.TestCase):
         self.assertIn("window client: sent by Windows, not shown (see-through popup); did: shown as the app's window", text)
         self.assertIn("wild-guest: frame refreshed, activated", text)
         self.assertIn("not shown: see-through popup", text)
+
+    def test_a_stuck_copy_and_the_answer_are_printed(self):
+        import io
+        from contextlib import redirect_stdout
+        from winmode import cli
+        d = tempfile.mkdtemp()
+        launchlog.append(os.path.join(d, "launches.jsonl"), {
+            "launch": "253af001", "name": "Affinity", "from": "running", "via": "session", "result": "visible",
+            "first_window": 31.0, "stuck_asked": 15.2, "stuck_ended": 19.8, "reopened": 19.8, "at": "2026-12-17T15:00:00",
+            "copies_seen": [{"at": 0.1, "before": 1, "after": 0, "windows": 0}],
+            "stuck": {"at": 15.2, "cpu_pct": 0.0, "over_s": 3.0, "choice": "end", "choice_at": 18.1,
+                      "copies": [{"image": "Affinity.exe", "before": True, "age_s": 600, "processes": 2, "memory_mb": 441,
+                                  "helper_windows": 3}],
+                      "end": {"gone": True, "ended": 2, "failed": 0, "left": 0}}})
+        out = io.StringIO()
+        with mock.patch.object(cli.config, "user_data_dir", lambda: d), mock.patch.object(cli, "journal_lines", lambda args: []), \
+                redirect_stdout(out):
+            self.assertEqual(cli.timeline("last"), 0)
+        text = out.getvalue()
+        self.assertIn("already running in Windows with no window, asked at 15.2 s (0.0% of a processor over 3.0 s):", text)
+        self.assertIn("Affinity.exe: since before the click, 600 s old, 2 process(es), 441 MB, 3 helper window(s)", text)
+        self.assertIn("answer: end it and open again at 18.1 s", text)
+        self.assertIn("ended: 2 process(es)", text)
+        self.assertIn("reopened", text)
 
     def test_a_failure_says_why_and_copies_without_the_account(self):
         import io

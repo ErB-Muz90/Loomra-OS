@@ -188,6 +188,76 @@ private Q_SLOTS:
         QVERIFY(!rail.launchStage(QStringLiteral("p1"), LaunchProgress::Almost, 3, -1, {}));
     }
 
+    // #253: Affinity already running in Windows with no window. The agent
+    // has the loading window ask; ending it and opening again goes back to
+    // the agent as a launch action, and the loading window waits for the
+    // app afresh. Nothing is ended or reported from here.
+    void stuckCopyAsksFirst()
+    {
+        Client client;
+        Rail rail(&client, 1.0);
+        QSignalSpy results(&rail, &Rail::launchResult);
+        QSignalSpy actions(&rail, &Rail::launchAction);
+        const quint32 token = rail.prepare(QStringLiteral("wildos-winmode-affinity"), QStringLiteral("Affinity"), QString(),
+                                           QStringLiteral("C:\\Program Files\\Affinity\\Affinity\\Affinity.exe"), 0, QStringLiteral("af1"),
+                                           LaunchProgress::Opening);
+        QVERIFY(!rail.launchStuck(QStringLiteral("nobody"), QStringLiteral("asking")));
+        QVERIFY(rail.launchStuck(QStringLiteral("af1"), QStringLiteral("asking")));
+        RailWindow *w = rail.loadingWindow(token);
+        QVERIFY(w->loadingAsking());
+        QVERIFY(w->loadingSlow());
+        QVERIFY(logged(QStringLiteral("launch=af1 asks whether to end the copy of Affinity")));
+        QCOMPARE(rail.launchesJson()[0].toObject().value(QStringLiteral("stuck")).toString(), QStringLiteral("asking"));
+
+        rail.stuckChoice(token, QStringLiteral("end_and_reopen"));
+        QCOMPARE(actions.size(), 1);
+        QCOMPARE(actions[0][0].toString(), QStringLiteral("af1"));
+        QCOMPARE(actions[0][1].toString(), QStringLiteral("end_and_reopen"));
+        QVERIFY(!w->loadingAsking());
+        QVERIFY(!w->loadingSlow());
+        QCOMPARE(rail.launchesJson()[0].toObject().value(QStringLiteral("stuck")).toString(), QStringLiteral("ending"));
+        // Only once.
+        rail.stuckChoice(token, QStringLiteral("end_and_reopen"));
+        QCOMPARE(actions.size(), 1);
+
+        QVERIFY(rail.launchStuck(QStringLiteral("af1"), QStringLiteral("reopening")));
+        QCOMPARE(rail.launchesJson()[0].toObject().value(QStringLiteral("stuck")).toString(), QString());
+        QVERIFY(results.isEmpty());
+
+        // Asked again, the person keeps waiting.
+        QVERIFY(rail.launchStuck(QStringLiteral("af1"), QStringLiteral("asking")));
+        rail.stuckChoice(token, QStringLiteral("keep_waiting"));
+        QCOMPARE(actions.size(), 2);
+        QCOMPARE(actions[1][1].toString(), QStringLiteral("keep_waiting"));
+        QVERIFY(!w->loadingAsking());
+
+        // The app's window comes: it takes the loading window as any would.
+        Q_EMIT client.desktopSynced();
+        Q_EMIT client.windowChanged(created(0x1a0b2c, 5, QSize(1400, 900), QStringLiteral("Affinity")));
+        Q_EMIT client.windowProcess(0x1a0b2c, QStringLiteral("C:\\Program Files\\Affinity\\Affinity\\Affinity.exe"), QString(), 4120);
+        QVERIFY(logged(QStringLiteral("takes over loading window %1").arg(token)));
+    }
+
+    // A copy that couldn't be ended: the loading window says so and offers
+    // Try again; the agent records the result, not wildos-rdp.
+    void stuckCopyNotEnded()
+    {
+        Client client;
+        Rail rail(&client, 1.0);
+        QSignalSpy results(&rail, &Rail::launchResult);
+        const quint32 token = rail.prepare(QStringLiteral("wildos-winmode-affinity"), QStringLiteral("Affinity"), QString(),
+                                           QStringLiteral("Affinity.exe"), 0, QStringLiteral("af2"), LaunchProgress::Opening);
+        QVERIFY(rail.launchStuck(QStringLiteral("af2"), QStringLiteral("asking")));
+        rail.stuckChoice(token, QStringLiteral("end_and_reopen"));
+        QVERIFY(rail.launchStuck(QStringLiteral("af2"), QStringLiteral("not_ended")));
+        RailWindow *w = rail.loadingWindow(token);
+        QVERIFY(!w->loadingAsking());
+        QVERIFY(w->loadingSlow());
+        QVERIFY(results.isEmpty());
+        // Over: it isn't asked again.
+        QVERIFY(!rail.launchStuck(QStringLiteral("af2"), QStringLiteral("asking")));
+    }
+
     // Stages from the agent and from what wildos-rdp sees itself.
     void stagesMoveOn()
     {

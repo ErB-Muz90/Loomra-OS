@@ -75,6 +75,11 @@ public:
     void setLoadingSlow(bool slow);
     bool loadingSlow() const { return m_view.slow(); }
     void setLoadingEnded(const QString &heading, const QString &reason);
+    // Asks whether to end the app's copy that is stuck in Windows and open
+    // it again (#253); cleared when the person answers or the app comes.
+    void setLoadingAsking(const QString &heading, const QString &question);
+    void clearLoadingAsking();
+    bool loadingAsking() const { return m_view.asking(); }
     void setLoadingReason(const QString &reason, int percent, const QString &progress);
     // Windows has sent a picture of the window.
     bool hasPicture() const { return m_hasSurface || m_primary; }

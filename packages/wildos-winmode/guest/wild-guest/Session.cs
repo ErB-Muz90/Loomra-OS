@@ -333,6 +333,12 @@ namespace WildOS.Guest
                     case "running":
                         reply = Running(m);
                         break;
+                    case "copies":
+                        reply = Stuck.Copies(Json.Str(m, "path"), Json.Num(m, "since", 0));
+                        break;
+                    case "end":
+                        EndCopies(id, m);
+                        return;
                     case "launch":
                         if (!Mapped(SharedDrive()))
                         {
@@ -401,6 +407,22 @@ namespace WildOS.Guest
                 Send(reply);
             });
             t.SetApartmentState(ApartmentState.STA);
+            t.IsBackground = true;
+            t.Start();
+        }
+
+        // Ending a stuck copy waits a few seconds for it to go; the window
+        // list Wild OS asks for meanwhile mustn't wait behind it.
+        static void EndCopies(object id, Dictionary<string, object> m)
+        {
+            var t = new Thread(delegate ()
+            {
+                Dictionary<string, object> reply;
+                try { reply = Stuck.End(Json.Str(m, "path"), Json.List(m, "copies")); }
+                catch (Exception e) { reply = Message("error", "error", e.Message); }
+                reply["id"] = id;
+                Send(reply);
+            });
             t.IsBackground = true;
             t.Start();
         }
@@ -949,12 +971,10 @@ namespace WildOS.Guest
                 WorkingDirectory = folderToRun,
             };
             if (installer) start.Verb = "runas";
-            var leftovers = program == null ? new Dictionary<long, long>() : Leftovers.Find(program);
             try
             {
                 var p = Process.Start(start);
                 Started(path, p == null ? 0 : (uint)p.Id);
-                Leftovers.Watch(program, leftovers, start);
                 return Message("launched", "pid", p == null ? 0L : (long)p.Id, "warm", false);
             }
             catch (Win32Exception e)

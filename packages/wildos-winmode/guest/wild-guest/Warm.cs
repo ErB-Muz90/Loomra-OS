@@ -36,6 +36,17 @@ namespace WildOS.Guest
             { "winword", "Word.Application" }, { "excel", "Excel.Application" }, { "powerpnt", "PowerPoint.Application" },
         };
 
+        // Whether a program is one kept warm here: Office's apps, whose
+        // automation copies run with no window by design (warm ones, and
+        // those other programs start).
+        public static bool KeepsWarm(string program)
+        {
+            string stem = "";
+            try { stem = Path.GetFileNameWithoutExtension(program ?? ""); }
+            catch (ArgumentException) { }
+            return officeProgIds.ContainsKey(stem);
+        }
+
         const long MinFreeBytes = 1200L * 1024 * 1024;
 
         readonly List<Action> work = new List<Action>();

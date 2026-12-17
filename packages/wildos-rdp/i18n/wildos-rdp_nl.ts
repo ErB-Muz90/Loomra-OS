@@ -35,6 +35,14 @@
             <source>Show details</source>
             <translation>Details tonen</translation>
         </message>
+        <message>
+            <source>End it and open again</source>
+            <translation>Beëindigen en opnieuw openen</translation>
+        </message>
+        <message>
+            <source>Keep waiting</source>
+            <translation>Blijven wachten</translation>
+        </message>
     </context>
     <context>
         <name>Rail</name>
@@ -169,6 +177,30 @@
         <message>
             <source>If it starts, it will still open here. You can also try again.</source>
             <translation>Als het toch start, wordt het hier nog geopend. Je kunt het ook opnieuw proberen.</translation>
+        </message>
+        <message>
+            <source>%1 is already running</source>
+            <translation>%1 draait al</translation>
+        </message>
+        <message>
+            <source>%1 is already running in Windows but isn't showing a window.</source>
+            <translation>%1 draait al in Windows, maar toont geen venster.</translation>
+        </message>
+        <message>
+            <source>Ending it loses anything it hasn't saved.</source>
+            <translation>Als je het beëindigt, gaat alles verloren wat niet is opgeslagen.</translation>
+        </message>
+        <message>
+            <source>%1 couldn't be ended</source>
+            <translation>%1 kon niet worden beëindigd</translation>
+        </message>
+        <message>
+            <source>Windows didn't end it. Shut Windows down in Settings, then try again.</source>
+            <translation>Windows heeft het niet beëindigd. Sluit Windows af via Instellingen en probeer het opnieuw.</translation>
+        </message>
+        <message>
+            <source>Ending %1 in Windows</source>
+            <translation>%1 wordt beëindigd in Windows</translation>
         </message>
     </context>
     <context>

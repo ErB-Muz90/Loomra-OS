@@ -35,6 +35,14 @@
             <source>Show details</source>
             <translation>詳細を表示</translation>
         </message>
+        <message>
+            <source>End it and open again</source>
+            <translation>終了して開き直す</translation>
+        </message>
+        <message>
+            <source>Keep waiting</source>
+            <translation>待機を続ける</translation>
+        </message>
     </context>
     <context>
         <name>Rail</name>
@@ -169,6 +177,30 @@
         <message>
             <source>If it starts, it will still open here. You can also try again.</source>
             <translation>起動した場合は、このままここで開きます。もう一度試すこともできます。</translation>
+        </message>
+        <message>
+            <source>%1 is already running</source>
+            <translation>%1 は既に実行中です</translation>
+        </message>
+        <message>
+            <source>%1 is already running in Windows but isn't showing a window.</source>
+            <translation>%1 は Windows で既に実行中ですが、ウィンドウを表示していません。</translation>
+        </message>
+        <message>
+            <source>Ending it loses anything it hasn't saved.</source>
+            <translation>終了すると、保存されていない内容はすべて失われます。</translation>
+        </message>
+        <message>
+            <source>%1 couldn't be ended</source>
+            <translation>%1 を終了できませんでした</translation>
+        </message>
+        <message>
+            <source>Windows didn't end it. Shut Windows down in Settings, then try again.</source>
+            <translation>Windows が終了しませんでした。設定で Windows をシャットダウンしてから、もう一度お試しください。</translation>
+        </message>
+        <message>
+            <source>Ending %1 in Windows</source>
+            <translation>Windows で %1 を終了しています</translation>
         </message>
     </context>
     <context>

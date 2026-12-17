@@ -58,6 +58,10 @@ public Q_SLOTS:
     // of it and what it did to show it, as JSON (Rail::showListed).
     // `guest` is wild-guest's description of the window.
     QString ShowListed(const QString &launchId, qulonglong windowId, const QString &guest);
+    // A launch's app already running in Windows with no window (#253):
+    // "asking", "waiting", "reopening" or "not_ended" (Rail::launchStuck).
+    // The answer comes as LaunchAction "end_and_reopen" or "keep_waiting".
+    bool LaunchStuck(const QString &launchId, const QString &state);
     // Ends the session.
     void Disconnect();
     // {"connected": bool, "windows": [{"id": n, "app": s, "visible": b}],
@@ -96,7 +100,8 @@ Q_SIGNALS:
     void CloseStalled(qulonglong windowId, uint pid, const QString &program);
     // How a launch ended; see Rail::launchResult.
     void LaunchResult(const QString &launchId, const QString &result, const QString &reason, qulonglong windowId, double seconds);
-    // "retry" or "details" on a launch's loading window.
+    // "retry" or "details" on a launch's loading window, or the answer to
+    // LaunchStuck's question: "end_and_reopen" or "keep_waiting".
     void LaunchAction(const QString &launchId, const QString &action);
     void LoadingWindowDone(qulonglong key);
     void Connected();

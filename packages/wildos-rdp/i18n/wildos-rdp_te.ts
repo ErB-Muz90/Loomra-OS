@@ -35,6 +35,14 @@
             <source>Show details</source>
             <translation>వివరాలను చూపించు</translation>
         </message>
+        <message>
+            <source>End it and open again</source>
+            <translation>ముగించి మళ్లీ తెరువు</translation>
+        </message>
+        <message>
+            <source>Keep waiting</source>
+            <translation>వేచి ఉండు</translation>
+        </message>
     </context>
     <context>
         <name>Rail</name>
@@ -169,6 +177,30 @@
         <message>
             <source>If it starts, it will still open here. You can also try again.</source>
             <translation>అది ప్రారంభమైతే, ఇక్కడే తెరుచుకుంటుంది. మీరు మళ్లీ ప్రయత్నించవచ్చు కూడా.</translation>
+        </message>
+        <message>
+            <source>%1 is already running</source>
+            <translation>%1 ఇప్పటికే రన్ అవుతోంది</translation>
+        </message>
+        <message>
+            <source>%1 is already running in Windows but isn't showing a window.</source>
+            <translation>%1 Windowsలో ఇప్పటికే రన్ అవుతోంది, కానీ ఏ విండోనూ చూపించడం లేదు.</translation>
+        </message>
+        <message>
+            <source>Ending it loses anything it hasn't saved.</source>
+            <translation>దీన్ని ముగిస్తే సేవ్ చేయనిది అంతా పోతుంది.</translation>
+        </message>
+        <message>
+            <source>%1 couldn't be ended</source>
+            <translation>%1ని ముగించడం సాధ్యం కాలేదు</translation>
+        </message>
+        <message>
+            <source>Windows didn't end it. Shut Windows down in Settings, then try again.</source>
+            <translation>Windows దీన్ని ముగించలేదు. సెట్టింగ్‌లలో Windowsని షట్ డౌన్ చేసి, మళ్లీ ప్రయత్నించండి.</translation>
+        </message>
+        <message>
+            <source>Ending %1 in Windows</source>
+            <translation>Windowsలో %1ని ముగిస్తోంది</translation>
         </message>
     </context>
     <context>

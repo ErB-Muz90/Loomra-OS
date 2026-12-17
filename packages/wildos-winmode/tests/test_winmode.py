@@ -1477,6 +1477,7 @@ class LaunchLoadingWindow(unittest.TestCase):
         a.wake_then_launch = lambda: None
         a.watch_launch = lambda *args: None
         a.watch_installer = lambda path: None
+        a.watch_stuck = lambda launch: None
         seen = []
         a.open_app_window = lambda app, name, program="", *rest: seen.append(program) or {"token": 0, "closed": False,
                                                                                         "spawned": False}

@@ -33,6 +33,9 @@ public:
     // The window the app showed went before it drew: the app is opening
     // again, which is the one time the stage goes back.
     void reopen(qint64 now);
+    // The app is started afresh (#253: a stuck copy was ended first): it is
+    // opening, and opening's time counts from now.
+    void startAgain(qint64 now);
 
     Stage stage() const { return m_stage; }
     // Seconds in the stage so far.

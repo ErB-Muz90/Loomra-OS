@@ -35,6 +35,14 @@
             <source>Show details</source>
             <translation>விவரங்களைக் காட்டு</translation>
         </message>
+        <message>
+            <source>End it and open again</source>
+            <translation>முடித்துவிட்டு மீண்டும் திற</translation>
+        </message>
+        <message>
+            <source>Keep waiting</source>
+            <translation>தொடர்ந்து காத்திரு</translation>
+        </message>
     </context>
     <context>
         <name>Rail</name>
@@ -169,6 +177,30 @@
         <message>
             <source>If it starts, it will still open here. You can also try again.</source>
             <translation>அது தொடங்கினால், இங்கேயே திறக்கும். மீண்டும் முயலவும் செய்யலாம்.</translation>
+        </message>
+        <message>
+            <source>%1 is already running</source>
+            <translation>%1 ஏற்கனவே இயங்குகிறது</translation>
+        </message>
+        <message>
+            <source>%1 is already running in Windows but isn't showing a window.</source>
+            <translation>%1 Windows-இல் ஏற்கனவே இயங்குகிறது, ஆனால் எந்தச் சாளரத்தையும் காட்டவில்லை.</translation>
+        </message>
+        <message>
+            <source>Ending it loses anything it hasn't saved.</source>
+            <translation>இதை முடித்தால் சேமிக்கப்படாத அனைத்தும் இழக்கப்படும்.</translation>
+        </message>
+        <message>
+            <source>%1 couldn't be ended</source>
+            <translation>%1 ஐ முடிக்க முடியவில்லை</translation>
+        </message>
+        <message>
+            <source>Windows didn't end it. Shut Windows down in Settings, then try again.</source>
+            <translation>Windows இதை முடிக்கவில்லை. அமைப்புகளில் Windows-ஐ நிறுத்திவிட்டு, மீண்டும் முயலவும்.</translation>
+        </message>
+        <message>
+            <source>Ending %1 in Windows</source>
+            <translation>Windows-இல் %1 முடிக்கப்படுகிறது</translation>
         </message>
     </context>
     <context>

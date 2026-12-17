@@ -35,6 +35,14 @@
             <source>Show details</source>
             <translation>세부 정보 표시</translation>
         </message>
+        <message>
+            <source>End it and open again</source>
+            <translation>종료하고 다시 열기</translation>
+        </message>
+        <message>
+            <source>Keep waiting</source>
+            <translation>계속 기다리기</translation>
+        </message>
     </context>
     <context>
         <name>Rail</name>
@@ -169,6 +177,30 @@
         <message>
             <source>If it starts, it will still open here. You can also try again.</source>
             <translation>시작되면 여기에서 계속 열립니다. 다시 시도할 수도 있습니다.</translation>
+        </message>
+        <message>
+            <source>%1 is already running</source>
+            <translation>%1이(가) 이미 실행 중입니다</translation>
+        </message>
+        <message>
+            <source>%1 is already running in Windows but isn't showing a window.</source>
+            <translation>%1이(가) Windows에서 이미 실행 중이지만 창을 표시하지 않습니다.</translation>
+        </message>
+        <message>
+            <source>Ending it loses anything it hasn't saved.</source>
+            <translation>종료하면 저장하지 않은 내용은 모두 사라집니다.</translation>
+        </message>
+        <message>
+            <source>%1 couldn't be ended</source>
+            <translation>%1을(를) 종료할 수 없습니다</translation>
+        </message>
+        <message>
+            <source>Windows didn't end it. Shut Windows down in Settings, then try again.</source>
+            <translation>Windows에서 종료하지 못했습니다. 설정에서 Windows를 시스템 종료한 다음 다시 시도하세요.</translation>
+        </message>
+        <message>
+            <source>Ending %1 in Windows</source>
+            <translation>Windows에서 %1 종료 중</translation>
         </message>
     </context>
     <context>

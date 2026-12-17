@@ -35,6 +35,14 @@
             <source>Show details</source>
             <translation>Pokaži podrobnosti</translation>
         </message>
+        <message>
+            <source>End it and open again</source>
+            <translation>Končaj in znova odpri</translation>
+        </message>
+        <message>
+            <source>Keep waiting</source>
+            <translation>Še počakaj</translation>
+        </message>
     </context>
     <context>
         <name>Rail</name>
@@ -169,6 +177,30 @@
         <message>
             <source>If it starts, it will still open here. You can also try again.</source>
             <translation>Če se zažene, se bo vseeno odprla tukaj. Lahko pa tudi poskusite znova.</translation>
+        </message>
+        <message>
+            <source>%1 is already running</source>
+            <translation>Aplikacija %1 se že izvaja</translation>
+        </message>
+        <message>
+            <source>%1 is already running in Windows but isn't showing a window.</source>
+            <translation>Aplikacija %1 se že izvaja v sistemu Windows, vendar ne prikazuje nobenega okna.</translation>
+        </message>
+        <message>
+            <source>Ending it loses anything it hasn't saved.</source>
+            <translation>Če jo končate, se izgubi vse, kar ni shranjeno.</translation>
+        </message>
+        <message>
+            <source>%1 couldn't be ended</source>
+            <translation>Aplikacije %1 ni bilo mogoče končati</translation>
+        </message>
+        <message>
+            <source>Windows didn't end it. Shut Windows down in Settings, then try again.</source>
+            <translation>Windows je ni končal. Zaustavite Windows v Nastavitvah in poskusite znova.</translation>
+        </message>
+        <message>
+            <source>Ending %1 in Windows</source>
+            <translation>Končevanje aplikacije %1 v sistemu Windows</translation>
         </message>
     </context>
     <context>

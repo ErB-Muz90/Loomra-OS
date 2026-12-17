@@ -157,6 +157,24 @@ LISTED_GRACE_MS = 5000
 LISTED_AGAIN_MS = 8000
 LISTED_TRIES = 3
 LISTED_MAX = 8
+# An app that was already running in Windows before the click, with no
+# window at all, takes every later start of itself when it runs one copy
+# only, and nothing ever shows (#253: Affinity had hung while it started).
+# Its copies are looked at when the launch begins and every STUCK_PROBE_MS
+# from STUCK_FIRST_MS; once STUCK_AFTER_S have passed with still no window
+# of the program, hidden ones included, and its copies idle (at most
+# STUCK_IDLE_PCT of one processor between two looks STUCK_SPAN_S or more
+# apart), the loading window asks whether to end them and open the app
+# again. Never ended without that yes: a copy may hold unsaved work.
+# Looked for until STUCK_WATCH_S after the click; a few looks are kept in
+# the launch's record.
+STUCK_FIRST_MS = 9000
+STUCK_PROBE_MS = 3000
+STUCK_AFTER_S = 15
+STUCK_SPAN_S = 2.5
+STUCK_IDLE_PCT = 2.0
+STUCK_WATCH_S = 180
+STUCK_PROBES_KEPT = 12
 # After Windows becomes ready with no connection, the connection opens in
 # the background this long later, unless something else opened one.
 PRECONNECT_DELAY_S = 3
@@ -774,6 +792,7 @@ class Agent:
         lid = os.urandom(4).hex()
         came_from = {"Running": "running", "Paused": "paused", "Saved": "saved"}.get(self.host.get("state"), "stopped")
         launch = {"id": lid, "path": path, "args": list(args), "name": name, "app_id": app_id, "t0": started,
+                  "since_ms": int((time.time() - (time.monotonic() - started)) * 1000),
                   "from": came_from, "via": "session" if self.conn.open else "new connection", "stage": None,
                   "stage_at": started, "stages": {}, "info": {}, "window": None, "result": None, "done_at": None,
                   "known": {w.get("hwnd") for w in self.windows if self.app_for(w) == app_id}}
@@ -964,6 +983,176 @@ class Agent:
         self.remote.show_listed(launch["id"], handle, json.dumps(w), answered)
         return False
 
+    # A copy of the app already running in Windows with no window (#253).
+    def watch_stuck(self, launch):
+        """Looks at the copies of the launch's program in Windows: now,
+        while the click is fresh (what ran before it, and how much processor
+        time it had used), then every few seconds while the launch waits."""
+        launch["stuck_probe"] = {"last": None, "seen": []}
+        if self.conn.open and self.host.get("state") == "Running":
+            self.probe_copies(launch)
+
+        def tick():
+            if self.stuck_over(launch):
+                return False
+            if time.monotonic() - launch["t0"] >= STUCK_FIRST_MS / 1000 - 0.05:
+                self.probe_copies(launch)
+            return True
+        GLib.timeout_add(STUCK_PROBE_MS, tick)
+
+    def stuck_over(self, launch):
+        probe = launch.get("stuck_probe") or {}
+        return bool(launch["result"] or launch.get("retried") or "stuck" in launch["info"] or probe.get("off")
+                    or time.monotonic() - launch["t0"] > STUCK_WATCH_S)
+
+    def probe_copies(self, launch, then=None):
+        """Asks wild-guest about the program's copies; `then` runs once it
+        has answered, whatever it said."""
+        probe = launch["stuck_probe"]
+        if then:
+            probe.setdefault("then", []).append(then)
+        if probe.get("asking"):
+            return
+
+        def answered(reply):
+            probe["asking"] = False
+            try:
+                heard(reply)
+            finally:
+                for fn in probe.pop("then", []):
+                    fn()
+
+        def heard(reply):
+            if self.stuck_over(launch):
+                return
+            if not isinstance(reply, dict) or reply.get("type") != "copies":
+                error = str((reply or {}).get("error") if isinstance(reply, dict) else "")
+                if "unknown type" in error:
+                    probe["off"] = True
+                    self.launch_log(launch, "this Windows has an older wild-guest that can't list a program's copies")
+                # Otherwise (no session yet, say) the next look asks again.
+                return
+            self.copies_seen(launch, reply, time.monotonic())
+
+        probe["asking"] = True
+        self.call_json("GuestRequest", (json.dumps({"type": "copies", "path": launch["path"], "since": launch["since_ms"]}),),
+                       "(s)", answered, timeout=10)
+
+    def copies_seen(self, launch, reply, now):
+        """What wild-guest said of the program's copies: kept for the
+        record, and once the launch has waited long enough with a copy from
+        before the click, no window of the program at all and nothing
+        running, the person is asked."""
+        probe = launch["stuck_probe"]
+        copies = [c for c in reply.get("copies") or [] if isinstance(c, dict)]
+        before = [c for c in copies if c.get("before")]
+        windows = sum(len(c.get("windows") or []) for c in copies)
+        cpu = {(c.get("pid"), c.get("started_ms")): int(c.get("cpu_ms") or 0) for c in copies}
+        last, probe["last"] = probe.get("last"), {"at": now, "cpu": cpu, "copies": copies}
+        pct, span = None, None
+        if last and now - last["at"] >= STUCK_SPAN_S and set(last["cpu"]) >= {(c.get("pid"), c.get("started_ms")) for c in before}:
+            span = now - last["at"]
+            pct = sum(max(0, ms - last["cpu"].get(k, ms)) for k, ms in cpu.items()) / (span * 1000) * 100
+        seconds = round(now - launch["t0"], 3)
+        seen = {"at": seconds, "before": len(before), "after": len(copies) - len(before), "windows": windows}
+        if pct is not None:
+            seen["cpu_pct"] = round(pct, 1)
+        if reply.get("why"):
+            seen["why"] = reply["why"]
+        if len(probe["seen"]) < STUCK_PROBES_KEPT and (not probe["seen"] or {**probe["seen"][-1], "at": 0} != {**seen, "at": 0}):
+            probe["seen"].append(seen)
+            launch["info"]["copies_seen"] = probe["seen"]
+        if not before or seconds < STUCK_AFTER_S or pct is None:
+            return
+        if windows:
+            why = f"{windows} window(s)"
+        elif pct > STUCK_IDLE_PCT:
+            why = f"busy, {pct:.1f}% of a processor"
+        else:
+            self.ask_stuck(launch, copies, pct, span)
+            return
+        if not probe.get("not_asked"):
+            probe["not_asked"] = True
+            self.launch_log(launch, f"{len(before)} copy(ies) of {launch['name']} running in Windows since before the click; "
+                                    f"not asking about ending them: {why}")
+
+    def ask_stuck(self, launch, copies, pct, span):
+        seconds = round(time.monotonic() - launch["t0"], 3)
+        launch["stuck_copies"] = [{"pid": c.get("pid"), "started_ms": c.get("started_ms")} for c in copies]
+        launch["info"]["stuck"] = {
+            "at": seconds, "cpu_pct": round(pct, 2), "over_s": round(span, 1),
+            "copies": [{k: c.get(k) for k in ("image", "before", "age_s", "processes", "memory_mb", "helper_windows")} for c in copies]}
+        self.mark(launch, "stuck_asked")
+        olds = [c for c in copies if c.get("before")]
+        self.launch_log(launch, f"{len(olds)} copy(ies) of {launch['name']} running in Windows since before the click "
+                                f"({', '.join(str(c.get('age_s')) + ' s' for c in olds)} old, "
+                                f"{sum(int(c.get('memory_mb') or 0) for c in copies)} MB) with no window and "
+                                f"{pct:.1f}% of a processor over {span:.1f} s; asking whether to end and open again")
+
+        def told(ok):
+            if not ok:
+                launch["info"]["stuck"]["asked"] = False
+                self.launch_log(launch, "wildos-rdp couldn't ask (an older one, or the loading window has gone)")
+        self.remote.launch_stuck(launch["id"], "asking", told)
+
+    def stuck_answered(self, launch, action):
+        stuck = launch["info"].get("stuck")
+        if not stuck or stuck.get("choice") or launch["result"]:
+            return
+        stuck["choice"] = "end" if action == "end_and_reopen" else "wait"
+        stuck["choice_at"] = round(time.monotonic() - launch["t0"], 3)
+        if action != "end_and_reopen":
+            self.launch_log(launch, "keep waiting, the person said")
+            return
+        self.launch_log(launch, "end it and open again, the person said; asking Windows to end it")
+
+        def ended(reply):
+            reply = reply if isinstance(reply, dict) else {}
+            stuck["end"] = {k: reply[k] for k in ("gone", "ended", "failed", "left", "why", "error") if k in reply}
+            if launch["result"]:
+                return
+            if reply.get("gone"):
+                self.mark(launch, "stuck_ended")
+                self.launch_log(launch, f"Windows ended {reply.get('ended', 0)} process(es); opening {launch['name']} again")
+                self.reopen_after_end(launch)
+            elif reply.get("why") == "window":
+                self.launch_log(launch, f"{launch['name']} has a window now; nothing was ended, still waiting")
+                self.remote.launch_stuck(launch["id"], "waiting")
+            else:
+                said = reply.get("error") or reply.get("why") or (f"{reply.get('failed', 0)} refused, {reply.get('left', 0)} still running"
+                                                                  if reply else "no answer")
+                self.launch_log(launch, f"Windows couldn't end it: {said}")
+                self.remote.launch_stuck(launch["id"], "not_ended")
+                self.finish_launch(launch, "failed", "no_window",
+                                   error=f"already running in Windows with no window, and couldn't be ended: {said}")
+        self.call_json("GuestRequest", (json.dumps({"type": "end", "path": launch["path"], "copies": launch.get("stuck_copies") or []}),),
+                       "(s)", ended, timeout=30)
+
+    def reopen_after_end(self, launch):
+        """The app again, in the same loading window and launch."""
+        self.mark(launch, "reopened")
+        self.remote.launch_stuck(launch["id"], "reopening")
+        path, args, name, app_id = launch["path"], launch["args"], launch["name"], launch["app_id"]
+
+        def done(message):
+            if message:
+                self.close_app_window(launch["window"])
+                failure = launch.get("failure") or {}
+                self.finish_launch(launch, "failed", failure.get("kind") or "not_started", message=message,
+                                   error=failure.get("error", ""), stage=failure.get("stage", ""))
+                self.tell_failure(message)
+        if launch["window"]:
+            self.watched = [w for w in self.watched if w.get("launch") != launch["id"]]
+            self.watch_launch(launch["window"], path, args, name, app_id, launch)
+        self.launch_in_session(path, args, name, app_id, launch["t0"], done, wake={}, lid=launch["id"])
+
+    def handed_to_stuck(self, launch):
+        """Whether the copies last seen include one from before the click,
+        and none of them has a window."""
+        last = (launch.get("stuck_probe") or {}).get("last")
+        copies = last["copies"] if last else []
+        return any(c.get("before") for c in copies) and not any(c.get("windows") for c in copies)
+
     def failed_launch_for_app(self, app_id, handle):
         """The launch of an app that was recorded as failed in the last few
         minutes and whose window is only now on screen: the newest launch
@@ -998,6 +1187,11 @@ class Agent:
                 else:
                     self.hand_over(launch)
                 return
+        stuck = launch["info"].get("stuck")
+        if stuck and not stuck.get("choice") and result == "failed" and reason == "cancelled":
+            stuck["choice"] = "closed"
+            stuck["choice_at"] = round(time.monotonic() - launch["t0"], 3)
+            self.launch_log(launch, "the question about the copy with no window was closed")
         self.finish_launch(launch, result, reason, window_id, seconds)
         if result == "failed" and reason == "hidden" and window_id:
             self.show_hidden(launch, window_id)
@@ -1389,6 +1583,8 @@ class Agent:
         self.watch_launch(window, path, args, name, app_id, launch)
         if app_id == "installer":
             self.watch_installer(path)
+        else:
+            self.watch_stuck(launch)
 
     def watch_installer(self, path):
         """Keeps Windows running while an installer it started is at work
@@ -1450,12 +1646,30 @@ class Agent:
                     w["gone"] += 1
                 if w["gone"] >= LAUNCH_GONE_POLLS:
                     self.watched.remove(w)
-                    self.ended_launches = self.ended_launches[-4:] + [w]
-                    if launch:
-                        self.launch_log(launch, name, "ended in Windows before it showed a window")
+                    if launch and not self.stuck_over(launch) and launch.get("stuck_probe") is not None \
+                            and launch["stuck_probe"].get("last") is None:
+                        # Nothing seen of its copies yet: looked at first.
+                        self.probe_copies(launch, then=gone)
                     else:
-                        log(name, "ended before it showed a window")
-                    self.remote.update(window["token"], "ended")
+                        gone()
+
+            def gone():
+                if launch and launch["result"]:
+                    return
+                if launch and self.handed_to_stuck(launch):
+                    # It handed itself to a copy already running with no
+                    # window (#253): that copy is what is awaited, and the
+                    # person is asked about it if it stays so.
+                    self.launch_log(launch, name, "ended in Windows, handing over to a copy that was already running "
+                                                  "with no window; still waiting")
+                    return
+                self.ended_launches = self.ended_launches[-4:] + [w]
+                if launch:
+                    self.launch_log(launch, name, "ended in Windows before it showed a window")
+                else:
+                    log(name, "ended before it showed a window")
+                self.remote.update(window["token"], "ended")
+
             self.call_json("GuestRequest", (json.dumps({"type": "running", "path": path, "since": w["since_ms"]}),), "(s)",
                            answered, timeout=10)
             return True
@@ -1463,8 +1677,12 @@ class Agent:
 
     def remote_action(self, lid, action):
         """Try again on a loading window: the same app, as a new launch.
-        wildos-rdp closes the old window itself."""
+        wildos-rdp closes the old window itself. Or the answer to the
+        question about a copy already running with no window."""
         launch = self.pending.get(lid)
+        if action in ("end_and_reopen", "keep_waiting") and launch:
+            self.stuck_answered(launch, action)
+            return
         if action != "retry" or not launch or launch.get("retried"):
             return
         launch["retried"] = True

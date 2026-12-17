@@ -35,6 +35,14 @@
             <source>Show details</source>
             <translation>Mostra els detalls</translation>
         </message>
+        <message>
+            <source>End it and open again</source>
+            <translation>Finalitza'l i torna'l a obrir</translation>
+        </message>
+        <message>
+            <source>Keep waiting</source>
+            <translation>Continua esperant</translation>
+        </message>
     </context>
     <context>
         <name>Rail</name>
@@ -169,6 +177,30 @@
         <message>
             <source>If it starts, it will still open here. You can also try again.</source>
             <translation>Si s'inicia, s'obrirà aquí igualment. També ho pots tornar a provar.</translation>
+        </message>
+        <message>
+            <source>%1 is already running</source>
+            <translation>%1 ja s'està executant</translation>
+        </message>
+        <message>
+            <source>%1 is already running in Windows but isn't showing a window.</source>
+            <translation>%1 ja s'està executant a Windows, però no mostra cap finestra.</translation>
+        </message>
+        <message>
+            <source>Ending it loses anything it hasn't saved.</source>
+            <translation>Si el finalitzes, es perdrà tot el que no s'hagi desat.</translation>
+        </message>
+        <message>
+            <source>%1 couldn't be ended</source>
+            <translation>No s'ha pogut finalitzar %1</translation>
+        </message>
+        <message>
+            <source>Windows didn't end it. Shut Windows down in Settings, then try again.</source>
+            <translation>Windows no l'ha finalitzat. Apaga Windows a Configuració i torna-ho a provar.</translation>
+        </message>
+        <message>
+            <source>Ending %1 in Windows</source>
+            <translation>S'està finalitzant %1 a Windows</translation>
         </message>
     </context>
     <context>

@@ -72,7 +72,7 @@ Depends:
  ovmf,
  swtpm,
  swtpm-tools,
- wildos-rdp (>= 0.1.43),
+ wildos-rdp (>= 0.1.44),
  python3-virt-firmware,
  xorriso,
 Description: Wild OS Windows mode, the virtual PC it runs on

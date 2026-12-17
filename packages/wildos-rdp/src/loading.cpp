@@ -270,11 +270,20 @@ void LoadingView::setReason(const QString &reason, int percent, const QString &p
 
 bool LoadingView::slow() const
 {
-    return m_ended || (m_slow && !m_arrived);
+    return m_ended || m_asking || (m_slow && !m_arrived);
+}
+
+void LoadingView::setAsking(const QString &heading, const QString &question)
+{
+    m_asking = true;
+    m_endedHeading = heading;
+    m_reason = question;
+    m_percent = -1;
 }
 
 void LoadingView::setEnded(const QString &heading, const QString &reason)
 {
+    m_asking = false;
     m_ended = true;
     m_endedHeading = heading;
     m_reason = reason;
@@ -299,8 +308,9 @@ bool LoadingView::animating() const
 {
     // The light keeps running its laps however long opening takes: a still
     // picture on screen reads as something that has stopped. Once the app
-    // has ended nothing is under way, and nothing moves.
-    return !m_still && !m_ended;
+    // has ended nothing is under way, and nothing moves; nor while the
+    // person is asked what to do.
+    return !m_still && !m_ended && !m_asking;
 }
 
 QRectF LoadingView::buttonRect(Hit which, const QSizeF &size) const
@@ -386,7 +396,7 @@ void LoadingView::paintMark(QPainter &p, const QPointF &origin, double x, double
     // 9.13 stops it when opening takes longer; it keeps running here, so
     // the slow state never looks like a crash.
     if (!m_still) {
-        const double on = m_ended ? 0 : keyframes(x, {{12, 0}, {14, 1}});
+        const double on = m_ended || m_asking ? 0 : keyframes(x, {{12, 0}, {14, 1}});
         if (on > 0) {
             const double offset = boardLength * (1 - std::fmod(t + introOffset, lap) / lap);
             glowStroke(p, along(boardLength - offset, 64, m_length), on, true);
@@ -501,7 +511,7 @@ void LoadingView::paint(QPainter &p, const QSizeF &size, bool background, bool f
     const double rise = m_still ? 0 : keyframes(x, {{6, 6}, {10, 0}});
     p.setOpacity(intro * title);
     p.setPen(Qt::white);
-    const QString heading = m_ended ? m_endedHeading : (isSlow ? tr("Still opening %1") : tr("Opening %1")).arg(m_app);
+    const QString heading = m_ended || m_asking ? m_endedHeading : (isSlow ? tr("Still opening %1") : tr("Opening %1")).arg(m_app);
     // A long name or a long language gets a smaller heading rather than one
     // cut off at the window's edges.
     QFont headingFont = titleFont;
@@ -618,6 +628,9 @@ std::pair<std::pair<QString, LoadingView::Hit>, std::pair<QString, LoadingView::
 {
     if (m_ended) {
         return {{tr("Try again"), Hit::Retry}, {tr("Close"), Hit::Cancel}};
+    }
+    if (m_asking) {
+        return {{tr("End it and open again"), Hit::EndAndReopen}, {tr("Keep waiting"), Hit::KeepWaiting}};
     }
     return {{tr("Cancel"), Hit::Cancel}, {tr("Show details"), Hit::Details}};
 }

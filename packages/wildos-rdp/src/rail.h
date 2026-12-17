@@ -84,6 +84,14 @@ public:
     bool update(quint32 token, const QString &stage, const QString &reason, int percent, const QString &progress);
     // Where a launch is now, from the agent (see LaunchProgress::update).
     bool launchStage(const QString &launchId, LaunchProgress::Stage stage, double elapsed, double remaining, const QHash<QString, double> &expected);
+    // A launch whose app was already running in Windows with no window and
+    // is idle (#253), from the agent: "asking" puts the question on its
+    // loading window (end that copy and open the app again, or keep
+    // waiting); "waiting" takes it back to waiting for the app;
+    // "reopening" says the copy was ended and the app is starting again;
+    // "not_ended" says it couldn't be ended. False when the launch has no
+    // loading window waiting.
+    bool launchStuck(const QString &launchId, const QString &state);
     // wildos-rdp's own news for the launches still waiting: connecting
     // began, Windows started the connection's app.
     void advanceLaunches(LaunchProgress::Stage stage, bool connectionOnly);
@@ -155,6 +163,9 @@ public:
     void loadingShown(quint32 token);
     void detailsRequested(quint32 token);
     void retryRequested(quint32 token);
+    // The answer to launchStuck's question: "end_and_reopen" or
+    // "keep_waiting", passed on to the agent as a launch action.
+    void stuckChoice(quint32 token, const QString &action);
     // A window's first picture is on screen.
     void windowDrawn(RailWindow *window);
     // A loading window has become its app's window and takes input.
@@ -191,7 +202,8 @@ Q_SIGNALS:
     // with why ("hidden", "no_window", "closed", "connection_lost",
     // "cancelled"); seconds since the click.
     void launchResult(const QString &launchId, const QString &result, const QString &reason, quint32 window, double seconds);
-    // Try again ("retry") or Show details ("details") on a launch's window.
+    // Try again ("retry"), Show details ("details"), or the answer to the
+    // question about a stuck copy ("end_and_reopen", "keep_waiting").
     void launchAction(const QString &launchId, const QString &action);
     // The loading window with this key is its app's window now.
     void loadingDone(quint64 key);
@@ -256,6 +268,10 @@ private:
         bool overdue = false;
         // Waiting for a new connection to the session it was started in.
         bool reconnecting = false;
+        // The question about a copy of the app already running with no
+        // window (#253) is on the loading window ("asking"), or the person
+        // said to end it and the agent is at it ("ending").
+        QString stuck;
         // A hidden window of the app that Windows was asked to show.
         quint32 hidden = 0;
         bool hiddenChecked = false;

@@ -112,6 +112,11 @@ QString Service::ShowListed(const QString &launchId, qulonglong windowId, const 
     return QString::fromUtf8(QJsonDocument(view).toJson(QJsonDocument::Compact));
 }
 
+bool Service::LaunchStuck(const QString &launchId, const QString &state)
+{
+    return m_rail->launchStuck(launchId, state);
+}
+
 void Service::Disconnect()
 {
     m_client->stop();

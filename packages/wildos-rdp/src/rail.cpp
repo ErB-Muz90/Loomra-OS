@@ -596,6 +596,68 @@ bool Rail::launchStage(const QString &launchId, LaunchProgress::Stage stage, dou
     return true;
 }
 
+bool Rail::launchStuck(const QString &launchId, const QString &state)
+{
+    const quint32 token = m_launchTokens.value(launchId);
+    auto l = m_launches.find(token);
+    RailWindow *w = loadingWindow(token);
+    if (!token || l == m_launches.end() || !w || !w->loading() || !m_placeholders.contains(token)) {
+        return false;
+    }
+    if (state == QLatin1String("asking")) {
+        // A loading window that already says the launch is over keeps
+        // saying that.
+        if (l->ended || l->overdue) {
+            return false;
+        }
+        l->stuck = state;
+        w->setLoadingAsking(tr("%1 is already running").arg(l->title),
+                            tr("%1 is already running in Windows but isn't showing a window.").arg(l->title) + u' '
+                                + tr("Ending it loses anything it hasn't saved."));
+        qInfo("wildos-rdp: launch=%s asks whether to end the copy of %s already running in Windows with no window", qPrintable(l->id),
+              qPrintable(l->title));
+    } else if (state == QLatin1String("waiting") || state == QLatin1String("reopening")) {
+        l->stuck.clear();
+        w->clearLoadingAsking();
+        if (state == QLatin1String("reopening")) {
+            // Opening starts again: its usual time counts from now.
+            l->progress.startAgain(m_clock.elapsed());
+            l->slowChecked = false;
+            qInfo("wildos-rdp: launch=%s the stuck copy was ended; %s is starting again", qPrintable(l->id), qPrintable(l->title));
+        }
+    } else if (state == QLatin1String("not_ended")) {
+        l->stuck.clear();
+        l->ended = true;
+        w->setLoadingEnded(tr("%1 couldn't be ended").arg(l->title),
+                           tr("Windows didn't end it. Shut Windows down in Settings, then try again."));
+        qInfo("wildos-rdp: launch=%s the stuck copy of %s couldn't be ended", qPrintable(l->id), qPrintable(l->title));
+    } else {
+        return false;
+    }
+    refreshLaunch(token);
+    return true;
+}
+
+void Rail::stuckChoice(quint32 token, const QString &action)
+{
+    auto l = m_launches.find(token);
+    if (l == m_launches.end() || l->stuck != QLatin1String("asking")) {
+        return;
+    }
+    const bool end = action == QLatin1String("end_and_reopen");
+    qInfo("wildos-rdp: launch=%s %s", qPrintable(l->id), end ? "End it and open again" : "Keep waiting");
+    if (RailWindow *w = loadingWindow(token)) {
+        w->clearLoadingAsking();
+    }
+    if (end) {
+        l->stuck = QStringLiteral("ending");
+    } else {
+        l->stuck.clear();
+    }
+    Q_EMIT launchAction(l->id, action);
+    refreshLaunch(token);
+}
+
 void Rail::advanceLaunches(LaunchProgress::Stage stage, bool connectionOnly)
 {
     const qint64 now = m_clock.elapsed();
@@ -2285,7 +2347,9 @@ void Rail::tick()
             cancel(token, QStringLiteral("timeout"));
             continue;
         }
-        if (!l->overdue && !l->ended && now >= l->progress.deadline() && m_placeholders.contains(token)) {
+        // Not while the person is asked about a stuck copy, or it is being
+        // ended: the loading window says what is going on.
+        if (!l->overdue && !l->ended && l->stuck.isEmpty() && now >= l->progress.deadline() && m_placeholders.contains(token)) {
             overdue(token);
             continue;
         }
@@ -2310,18 +2374,22 @@ void Rail::refreshLaunch(quint32 token)
     const qint64 now = m_clock.elapsed();
     const LaunchProgress::Stage stage = l->progress.stage();
     const int left = l->progress.remaining(now);
-    const QString words = l->reconnecting || m_lostAt.isValid() ? tr("Reconnecting to Windows") : stageWords(stage, l->title);
-    const QString extra = left >= 2 ? tr("about %1 s left").arg(left) : QString();
+    const bool ending = l->stuck == QLatin1String("ending");
+    const QString words = ending                                  ? tr("Ending %1 in Windows").arg(l->title)
+                          : l->reconnecting || m_lostAt.isValid() ? tr("Reconnecting to Windows")
+                                                                  : stageWords(stage, l->title);
+    const QString extra = left >= 2 && !ending ? tr("about %1 s left").arg(left) : QString();
     const int percent = l->agentPercent >= 0 ? l->agentPercent : l->progress.percent(now);
     RailWindow *w = loadingWindow(token);
-    if (w && w->loading()) {
+    // The question about a stuck copy stays as it is until it is answered.
+    if (w && w->loading() && l->stuck != QLatin1String("asking")) {
         if (words != l->words || extra != l->extra) {
             l->words = words;
             l->extra = extra;
             w->setLoadingStatus(words, extra);
         }
         if (!l->overdue && !l->ended) {
-            const bool slow = l->progress.slow(now);
+            const bool slow = !ending && l->progress.slow(now);
             if (slow && !l->slowChecked && stage >= LaunchProgress::Opening) {
                 // Opening is slow: the app may already have a window that
                 // Windows keeps hidden.
@@ -2508,6 +2576,7 @@ QJsonArray Rail::launchesJson() const
                                {QStringLiteral("stage"), LaunchProgress::idOf(l->progress.stage())},
                                {QStringLiteral("seconds"), l->progress.sinceClick(now)},
                                {QStringLiteral("overdue"), l->overdue},
+                               {QStringLiteral("stuck"), l->stuck},
                                {QStringLiteral("reconnecting"), l->reconnecting || m_lostAt.isValid()},
                                {QStringLiteral("waiting"), m_placeholders.contains(l.key())}});
     }
