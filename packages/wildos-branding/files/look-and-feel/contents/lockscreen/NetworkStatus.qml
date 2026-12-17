@@ -52,11 +52,22 @@ Item {
 
     UI.Icon {
         anchors.centerIn: parent
-        visible: net.kind === "wifi" || net.kind === "wired"
-        name: net.kind === "wired" ? "ethernet" : net.strength >= 70 ? "wifi" : net.strength >= 45 ? "wifi-mid" : "wifi-low"
+        visible: net.kind === "wifi"
+        name: net.strength >= 70 ? "wifi" : net.strength >= 45 ? "wifi-mid" : "wifi-low"
         size: 18
         strokeWidth: 2
         color: UI.Style.inkOnWallpaper
+    }
+
+    // Wired: the taskbar's screen with the network plug beside it.
+    UI.Glyph {
+        anchors.centerIn: parent
+        visible: net.kind === "wired"
+        width: 18
+        height: 18
+        color: UI.Style.inkOnWallpaper
+        path: "M3.5 4.5h10a1.5 1.5 0 0 1 1.5 1.5v7a1.5 1.5 0 0 1-1.5 1.5h-10A1.5 1.5 0 0 1 2 13V6a1.5 1.5 0 0 1 1.5-1.5zM8.5 14.5v3.5M5.5 18h6M20 8.5V20.5"
+        fillPath: "M18 3h4v5.5h-4z"
     }
 
     // Flight mode, or a globe struck through for no connection, as the

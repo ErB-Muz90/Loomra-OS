@@ -14,7 +14,10 @@ QtObject {
     readonly property string slash: "M3.5 3.5l17 17"
     // Windows 11's Ethernet glyph: a screen with a network plug hanging
     // from its lower left corner, so it does not read as a plain monitor.
-    readonly property string ethernet: "M6 3.5h12.5a1.5 1.5 0 0 1 1.5 1.5v8.5a1.5 1.5 0 0 1-1.5 1.5H6a1.5 1.5 0 0 1-1.5-1.5V5A1.5 1.5 0 0 1 6 3.5zM8 15v2.5M5.5 17.5h5V21h-5z"
+    // A screen on its stand with the network plug and cable beside it, as
+    // Windows 11 draws a wired connection; the plug is ethernetPlug, filled.
+    readonly property string ethernet: "M3.5 4.5h10a1.5 1.5 0 0 1 1.5 1.5v7a1.5 1.5 0 0 1-1.5 1.5h-10A1.5 1.5 0 0 1 2 13V6a1.5 1.5 0 0 1 1.5-1.5zM8.5 14.5v3.5M5.5 18h6M20 8.5V20.5"
+    readonly property string ethernetPlug: "M18 3h4v5.5h-4z"
     // The Ethernet port drawn on the desktop quick settings (EmptyStates.dc).
     readonly property string ethernetPort: "M6 4h12a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2zM9 16v4h6v-4M8 8v3M12 8v3M16 8v3"
     readonly property string globe: "M21 12a9 9 0 1 1-18 0a9 9 0 1 1 18 0zM3 12h18M12 3c2.4 2.5 3.6 5.5 3.6 9s-1.2 6.5-3.6 9c-2.4-2.5-3.6-5.5-3.6-9S9.6 5.5 12 3z"

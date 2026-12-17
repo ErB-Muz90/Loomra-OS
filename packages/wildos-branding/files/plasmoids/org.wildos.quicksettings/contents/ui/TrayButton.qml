@@ -136,6 +136,7 @@ MouseArea {
                 anchors.fill: parent
                 visible: button.quick.networkKind === "wired"
                 path: Icons.ethernet
+                fillPath: Icons.ethernetPlug
                 color: UI.Style.iconInk
             }
             UI.Glyph {
