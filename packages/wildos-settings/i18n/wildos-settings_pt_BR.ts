@@ -3555,7 +3555,7 @@
         </message>
         <message>
             <source>Install Steam first. The Store takes you to Valve's download.</source>
-            <translation type="unfinished" />
+            <translation>Instale o Steam primeiro. A Store leva você ao download da Valve.</translation>
         </message>
     </context>
     <context>
@@ -6778,7 +6778,7 @@
         </message>
         <message>
             <source>Frame rate, frame time, and processor and graphics readings, in Vulkan and Proton games. Install Steam first: Get it in the Store, which also turns on 32-bit apps. This switch works as soon as Steam is installed.</source>
-            <translation type="unfinished" />
+            <translation>Taxa de quadros, tempo de quadro e leituras do processador e da placa de vídeo, em jogos Vulkan e Proton. Instale o Steam primeiro: obtenha-o na Store, que também ativa os aplicativos de 32 bits. Esta opção funciona assim que o Steam estiver instalado.</translation>
         </message>
     </context>
     <context>
@@ -6825,7 +6825,7 @@
         </message>
         <message>
             <source>Runs a game in a window of its own size: upscale an older game to your screen, or give it a resolution or frame rate cap of its own. Install Steam first: Get it in the Store, which also turns on 32-bit apps. This switch works as soon as Steam is installed.</source>
-            <translation type="unfinished" />
+            <translation>Executa um jogo em uma janela do seu próprio tamanho: amplie um jogo mais antigo para a tela ou dê a ele uma resolução ou limite de quadros próprios. Instale o Steam primeiro: obtenha-o na Store, que também ativa os aplicativos de 32 bits. Esta opção funciona assim que o Steam estiver instalado.</translation>
         </message>
     </context>
     <context>
@@ -14881,11 +14881,11 @@
         </message>
         <message>
             <source>Screen lock</source>
-            <translation type="unfinished">Bloqueio de tela</translation>
+            <translation>Bloqueio de tela</translation>
         </message>
         <message>
             <source>When the screen locks and asks for your password</source>
-            <translation type="unfinished">Quando a tela bloqueia e pede sua senha</translation>
+            <translation>Quando a tela bloqueia e pede sua senha</translation>
         </message>
     </context>
     <context>
@@ -21872,7 +21872,7 @@
         </message>
         <message>
             <source>Restart when no one is using the PC</source>
-            <translation type="unfinished" />
+            <translation>Reiniciar quando ninguém estiver usando o computador</translation>
         </message>
     </context>
     <context>

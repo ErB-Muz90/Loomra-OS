@@ -825,19 +825,19 @@
         </message>
         <message>
             <source>Wild OS will restart at %1</source>
-            <translation type="unfinished" />
+            <translation>Wild OS 將在 %1 重新啟動</translation>
         </message>
         <message>
             <source>To finish updating, at the time you chose. Save your work before then.</source>
-            <translation type="unfinished" />
+            <translation>為了完成更新，於您選擇的時間進行。請在那之前儲存您的工作。</translation>
         </message>
         <message>
             <source>Wild OS will restart in %1 minutes</source>
-            <translation type="unfinished" />
+            <translation>Wild OS 將在 %1 分鐘後重新啟動</translation>
         </message>
         <message>
             <source>To finish updating, as no one is using the PC. Using it again puts the restart off.</source>
-            <translation type="unfinished" />
+            <translation>為了完成更新，因為目前沒有人使用電腦。再次使用電腦會延後重新啟動。</translation>
         </message>
         <message>
             <source>Restart now</source>
@@ -912,15 +912,15 @@
         </message>
         <message>
             <source>Wild OS will restart in 1 second, as no one is using the PC. Apps with unsaved work will ask to save it first.</source>
-            <translation type="unfinished" />
+            <translation>由於沒有人使用電腦，Wild OS 將在 1 秒後重新啟動。有未儲存工作的應用程式會先請您儲存。</translation>
         </message>
         <message>
             <source>Wild OS will restart in %1 seconds, as no one is using the PC. Apps with unsaved work will ask to save it first.</source>
-            <translation type="unfinished" />
+            <translation>由於沒有人使用電腦，Wild OS 將在 %1 秒後重新啟動。有未儲存工作的應用程式會先請您儲存。</translation>
         </message>
         <message>
             <source>Snooze for:</source>
-            <translation type="unfinished" />
+            <translation>延後時間：</translation>
         </message>
         <message>
             <source>5 minutes</source>
@@ -936,7 +936,7 @@
         </message>
         <message>
             <source>Snooze for</source>
-            <translation type="unfinished" />
+            <translation>延後時間</translation>
         </message>
         <message>
             <source>Snooze</source>

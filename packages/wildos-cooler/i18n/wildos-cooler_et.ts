@@ -393,15 +393,15 @@
         </message>
         <message>
             <source>In games</source>
-            <translation type="unfinished" />
+            <translation>Mängudes</translation>
         </message>
         <message>
             <source>Usual mode</source>
-            <translation type="unfinished" />
+            <translation>Tavarežiim</translation>
         </message>
         <message>
             <source>Full speed</source>
-            <translation type="unfinished" />
+            <translation>Täiskiirus</translation>
         </message>
     </context>
     <context>

@@ -277,6 +277,26 @@
             <source>Install from %1 instead</source>
             <translation>Cài đặt từ %1 thay thế</translation>
         </message>
+        <message>
+            <source>Restart to finish setting up Steam</source>
+            <translation>Khởi động lại để hoàn tất thiết lập Steam</translation>
+        </message>
+        <message>
+            <source>Installing Steam from Valve</source>
+            <translation>Đang cài đặt Steam từ Valve</translation>
+        </message>
+        <message>
+            <source>Steam opens once your PC has restarted with 32-bit apps on.</source>
+            <translation>Steam sẽ mở sau khi PC của bạn khởi động lại với ứng dụng 32 bit đã bật.</translation>
+        </message>
+        <message>
+            <source>Get installs Valve's own Steam and turns on Steam and 32-bit apps, which it needs, all with one password. If 32-bit apps were off, Steam opens after a restart. The Flathub version isn't used, as its sandbox can stop controllers, overlays and games with anti-cheat from working.</source>
+            <translation>Tải về sẽ cài đặt Steam chính chủ của Valve và bật Steam và ứng dụng 32 bit mà Steam cần, tất cả chỉ với một mật khẩu. Nếu ứng dụng 32 bit đang tắt, Steam sẽ mở sau khi khởi động lại. Phiên bản Flathub không được dùng, vì sandbox của nó có thể khiến tay cầm, lớp phủ và trò chơi có chống gian lận không hoạt động.</translation>
+        </message>
+        <message>
+            <source>Restart now</source>
+            <translation>Khởi động lại ngay</translation>
+        </message>
     </context>
     <context>
         <name>BrowsePage</name>
@@ -908,6 +928,18 @@ Giữ nguyên mọi thứ bạn làm.</translation>
             <source>Downloading the file</source>
             <translation>Đang tải tệp xuống</translation>
         </message>
+        <message>
+            <source>Turning on 32-bit apps</source>
+            <translation>Đang bật ứng dụng 32 bit</translation>
+        </message>
+        <message>
+            <source>Installed. Restart your PC before opening it, so the 32-bit apps it needs are on.</source>
+            <translation>Đã cài đặt. Hãy khởi động lại PC trước khi mở, để bật các ứng dụng 32 bit mà nó cần.</translation>
+        </message>
+        <message>
+            <source>Restart now</source>
+            <translation>Khởi động lại ngay</translation>
+        </message>
     </context>
     <context>
         <name>FlatpakBackend</name>
@@ -1280,6 +1312,22 @@ Giữ nguyên mọi thứ bạn làm.</translation>
             <source>Settings</source>
             <translation>Cài đặt</translation>
         </message>
+        <message>
+            <source>Restart to finish setting up %1</source>
+            <translation>Khởi động lại để hoàn tất thiết lập %1</translation>
+        </message>
+        <message>
+            <source>%1 is installed. It needs 32-bit apps, which are on from the next start. Restart now, or later before you open it.</source>
+            <translation>Đã cài đặt %1. Ứng dụng này cần ứng dụng 32 bit, sẽ được bật từ lần khởi động tới. Hãy khởi động lại ngay, hoặc để sau nhưng trước khi mở ứng dụng.</translation>
+        </message>
+        <message>
+            <source>Later</source>
+            <translation>Để sau</translation>
+        </message>
+        <message>
+            <source>Restart now</source>
+            <translation>Khởi động lại ngay</translation>
+        </message>
     </context>
     <context>
         <name>NavItem</name>
@@ -1608,6 +1656,41 @@ Giữ nguyên mọi thứ bạn làm.</translation>
         </message>
     </context>
     <context>
+        <name>SteamInstaller</name>
+        <message>
+            <source>Steam needs 32-bit apps, which Strict and Maximum protection keep off. Choose another level in Settings &gt; Privacy and security, then try again.</source>
+            <translation>Steam cần ứng dụng 32 bit, mà chế độ bảo vệ Nghiêm ngặt và Tối đa luôn tắt. Hãy chọn mức khác trong Cài đặt &gt; Quyền riêng tư và bảo mật, rồi thử lại.</translation>
+        </message>
+        <message>
+            <source>Couldn't reach Valve's download. Check you're online and try again.</source>
+            <translation>Không thể kết nối tới trang tải về của Valve. Hãy kiểm tra bạn đang trực tuyến và thử lại.</translation>
+        </message>
+        <message>
+            <source>Valve's download wasn't the Steam package it should be, so nothing was installed. Try again later.</source>
+            <translation>Tệp tải về từ Valve không phải gói Steam đúng như mong đợi, nên chưa có gì được cài đặt. Hãy thử lại sau.</translation>
+        </message>
+        <message>
+            <source>Steam is installed, but the 32-bit parts it needs couldn't be. Steam asks for them when it first opens.</source>
+            <translation>Đã cài đặt Steam, nhưng không thể cài các thành phần 32 bit mà Steam cần. Steam sẽ yêu cầu chúng khi mở lần đầu.</translation>
+        </message>
+        <message>
+            <source>Steam is installed, but 32-bit apps couldn't be turned on. Turn on Steam and 32-bit apps in Settings &gt; Privacy and security.</source>
+            <translation>Đã cài đặt Steam, nhưng không thể bật ứng dụng 32 bit. Hãy bật Steam và ứng dụng 32 bit trong Cài đặt &gt; Quyền riêng tư và bảo mật.</translation>
+        </message>
+        <message>
+            <source>Steam couldn't be installed. Try again in a few minutes.</source>
+            <translation>Không thể cài đặt Steam. Hãy thử lại sau vài phút.</translation>
+        </message>
+        <message>
+            <source>Steam is already being installed.</source>
+            <translation>Steam đang được cài đặt.</translation>
+        </message>
+        <message>
+            <source>Installing Steam needs a newer Wild OS. Update in Settings &gt; Updates, then try again.</source>
+            <translation>Cần phiên bản Wild OS mới hơn để cài đặt Steam. Hãy cập nhật trong Cài đặt &gt; Bản cập nhật, rồi thử lại.</translation>
+        </message>
+    </context>
+    <context>
         <name>StoreApp</name>
         <message>
             <source>Every file on this computer</source>
@@ -1848,6 +1931,10 @@ Giữ nguyên mọi thứ bạn làm.</translation>
         <message>
             <source>Waiting for another install to finish</source>
             <translation>Đang chờ một lượt cài đặt khác xong</translation>
+        </message>
+        <message>
+            <source>Turning on 32-bit apps</source>
+            <translation>Đang bật ứng dụng 32 bit</translation>
         </message>
     </context>
     <context>

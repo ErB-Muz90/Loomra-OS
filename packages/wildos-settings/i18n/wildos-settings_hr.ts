@@ -3558,7 +3558,7 @@
         </message>
         <message>
             <source>Install Steam first. The Store takes you to Valve's download.</source>
-            <translation type="unfinished" />
+            <translation>Najprije instalirajte Steam. Store vas vodi do Valveova preuzimanja.</translation>
         </message>
     </context>
     <context>
@@ -6781,7 +6781,7 @@
         </message>
         <message>
             <source>Frame rate, frame time, and processor and graphics readings, in Vulkan and Proton games. Install Steam first: Get it in the Store, which also turns on 32-bit apps. This switch works as soon as Steam is installed.</source>
-            <translation type="unfinished" />
+            <translation>Broj sličica u sekundi, vrijeme sličice te očitanja procesora i grafike, u Vulkan i Proton igrama. Najprije instalirajte Steam: preuzmite ga u Storeu, koji uključuje i 32-bitne aplikacije. Ovaj prekidač radi čim se Steam instalira.</translation>
         </message>
     </context>
     <context>
@@ -6828,7 +6828,7 @@
         </message>
         <message>
             <source>Runs a game in a window of its own size: upscale an older game to your screen, or give it a resolution or frame rate cap of its own. Install Steam first: Get it in the Store, which also turns on 32-bit apps. This switch works as soon as Steam is installed.</source>
-            <translation type="unfinished" />
+            <translation>Pokreće igru u prozoru vlastite veličine: povećajte stariju igru na veličinu zaslona ili joj zadajte vlastitu razlučivost ili ograničenje sličica. Najprije instalirajte Steam: preuzmite ga u Storeu, koji uključuje i 32-bitne aplikacije. Ovaj prekidač radi čim se Steam instalira.</translation>
         </message>
     </context>
     <context>
@@ -14893,11 +14893,11 @@
         </message>
         <message>
             <source>Screen lock</source>
-            <translation type="unfinished">Zaključavanje zaslona</translation>
+            <translation>Zaključavanje zaslona</translation>
         </message>
         <message>
             <source>When the screen locks and asks for your password</source>
-            <translation type="unfinished" />
+            <translation>Kada se zaslon zaključava i traži vašu zaporku</translation>
         </message>
     </context>
     <context>
@@ -21886,7 +21886,7 @@
         </message>
         <message>
             <source>Restart when no one is using the PC</source>
-            <translation type="unfinished" />
+            <translation>Ponovno pokreni kad nitko ne koristi PC</translation>
         </message>
     </context>
     <context>

@@ -277,6 +277,26 @@
             <source>Install from %1 instead</source>
             <translation>Stattdessen von %1 installieren</translation>
         </message>
+        <message>
+            <source>Restart to finish setting up Steam</source>
+            <translation>Neu starten, um die Einrichtung von Steam abzuschließen</translation>
+        </message>
+        <message>
+            <source>Installing Steam from Valve</source>
+            <translation>Steam wird von Valve installiert</translation>
+        </message>
+        <message>
+            <source>Steam opens once your PC has restarted with 32-bit apps on.</source>
+            <translation>Steam öffnet sich, sobald Ihr PC mit eingeschalteten 32-Bit-Apps neu gestartet ist.</translation>
+        </message>
+        <message>
+            <source>Get installs Valve's own Steam and turns on Steam and 32-bit apps, which it needs, all with one password. If 32-bit apps were off, Steam opens after a restart. The Flathub version isn't used, as its sandbox can stop controllers, overlays and games with anti-cheat from working.</source>
+            <translation>„Laden“ installiert das Steam von Valve selbst und schaltet Steam und 32-Bit-Apps ein, die es braucht, alles mit einem Kennwort. Waren 32-Bit-Apps aus, öffnet sich Steam nach einem Neustart. Die Flathub-Version wird nicht verwendet, da ihre Sandbox Controller, Overlays und Spiele mit Anti-Cheat am Funktionieren hindern kann.</translation>
+        </message>
+        <message>
+            <source>Restart now</source>
+            <translation>Jetzt neu starten</translation>
+        </message>
     </context>
     <context>
         <name>BrowsePage</name>
@@ -908,6 +928,18 @@ Behalten Sie alles, was Sie tun.</translation>
             <source>Downloading the file</source>
             <translation>Datei wird heruntergeladen</translation>
         </message>
+        <message>
+            <source>Turning on 32-bit apps</source>
+            <translation>32-Bit-Apps werden eingeschaltet</translation>
+        </message>
+        <message>
+            <source>Installed. Restart your PC before opening it, so the 32-bit apps it needs are on.</source>
+            <translation>Installiert. Starten Sie Ihren PC neu, bevor Sie es öffnen, damit die 32-Bit-Apps eingeschaltet sind, die es braucht.</translation>
+        </message>
+        <message>
+            <source>Restart now</source>
+            <translation>Jetzt neu starten</translation>
+        </message>
     </context>
     <context>
         <name>FlatpakBackend</name>
@@ -1280,6 +1312,22 @@ Behalten Sie alles, was Sie tun.</translation>
             <source>Settings</source>
             <translation>Einstellungen</translation>
         </message>
+        <message>
+            <source>Restart to finish setting up %1</source>
+            <translation>Neu starten, um die Einrichtung von %1 abzuschließen</translation>
+        </message>
+        <message>
+            <source>%1 is installed. It needs 32-bit apps, which are on from the next start. Restart now, or later before you open it.</source>
+            <translation>%1 ist installiert. Es braucht 32-Bit-Apps, die ab dem nächsten Start eingeschaltet sind. Starten Sie jetzt neu oder später, bevor Sie es öffnen.</translation>
+        </message>
+        <message>
+            <source>Later</source>
+            <translation>Später</translation>
+        </message>
+        <message>
+            <source>Restart now</source>
+            <translation>Jetzt neu starten</translation>
+        </message>
     </context>
     <context>
         <name>NavItem</name>
@@ -1608,6 +1656,41 @@ Behalten Sie alles, was Sie tun.</translation>
         </message>
     </context>
     <context>
+        <name>SteamInstaller</name>
+        <message>
+            <source>Steam needs 32-bit apps, which Strict and Maximum protection keep off. Choose another level in Settings &gt; Privacy and security, then try again.</source>
+            <translation>Steam braucht 32-Bit-Apps, die der strenge und der maximale Schutz ausgeschaltet halten. Wählen Sie unter Einstellungen &gt; Datenschutz und Sicherheit eine andere Stufe und versuchen Sie es dann erneut.</translation>
+        </message>
+        <message>
+            <source>Couldn't reach Valve's download. Check you're online and try again.</source>
+            <translation>Der Download von Valve war nicht erreichbar. Prüfen Sie, ob Sie online sind, und versuchen Sie es erneut.</translation>
+        </message>
+        <message>
+            <source>Valve's download wasn't the Steam package it should be, so nothing was installed. Try again later.</source>
+            <translation>Der Download von Valve war nicht das erwartete Steam-Paket, daher wurde nichts installiert. Versuchen Sie es später erneut.</translation>
+        </message>
+        <message>
+            <source>Steam is installed, but the 32-bit parts it needs couldn't be. Steam asks for them when it first opens.</source>
+            <translation>Steam ist installiert, aber die benötigten 32-Bit-Komponenten konnten nicht installiert werden. Steam fragt beim ersten Öffnen danach.</translation>
+        </message>
+        <message>
+            <source>Steam is installed, but 32-bit apps couldn't be turned on. Turn on Steam and 32-bit apps in Settings &gt; Privacy and security.</source>
+            <translation>Steam ist installiert, aber 32-Bit-Apps konnten nicht eingeschaltet werden. Schalten Sie Steam und 32-Bit-Apps unter Einstellungen &gt; Datenschutz und Sicherheit ein.</translation>
+        </message>
+        <message>
+            <source>Steam couldn't be installed. Try again in a few minutes.</source>
+            <translation>Steam konnte nicht installiert werden. Versuchen Sie es in ein paar Minuten erneut.</translation>
+        </message>
+        <message>
+            <source>Steam is already being installed.</source>
+            <translation>Steam wird bereits installiert.</translation>
+        </message>
+        <message>
+            <source>Installing Steam needs a newer Wild OS. Update in Settings &gt; Updates, then try again.</source>
+            <translation>Für die Installation von Steam ist ein neueres Wild OS nötig. Aktualisieren Sie unter Einstellungen &gt; Updates und versuchen Sie es dann erneut.</translation>
+        </message>
+    </context>
+    <context>
         <name>StoreApp</name>
         <message>
             <source>Every file on this computer</source>
@@ -1848,6 +1931,10 @@ Behalten Sie alles, was Sie tun.</translation>
         <message>
             <source>Waiting for another install to finish</source>
             <translation>Warten, bis eine andere Installation fertig ist</translation>
+        </message>
+        <message>
+            <source>Turning on 32-bit apps</source>
+            <translation>32-Bit-Apps werden eingeschaltet</translation>
         </message>
     </context>
     <context>

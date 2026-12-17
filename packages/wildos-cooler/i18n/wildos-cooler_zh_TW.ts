@@ -380,10 +380,6 @@
             <translation>幫浦轉速不低於</translation>
         </message>
         <message>
-            <source>Full speed in games</source>
-            <translation>遊戲中全速運轉</translation>
-        </message>
-        <message>
             <source>When a game is running</source>
             <translation>遊戲執行時</translation>
         </message>
@@ -394,6 +390,18 @@
         <message>
             <source>These settings are saved to the cooler, so they still apply before you sign in and if Cooler is closed.</source>
             <translation>這些設定會儲存到散熱器中，因此在您登入前以及 Cooler 關閉後仍然有效。</translation>
+        </message>
+        <message>
+            <source>In games</source>
+            <translation>遊戲中</translation>
+        </message>
+        <message>
+            <source>Usual mode</source>
+            <translation>一般模式</translation>
+        </message>
+        <message>
+            <source>Full speed</source>
+            <translation>全速</translation>
         </message>
     </context>
     <context>

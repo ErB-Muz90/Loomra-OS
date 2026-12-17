@@ -393,15 +393,15 @@
         </message>
         <message>
             <source>In games</source>
-            <translation type="unfinished" />
+            <translation>V igrah</translation>
         </message>
         <message>
             <source>Usual mode</source>
-            <translation type="unfinished" />
+            <translation>Običajni način</translation>
         </message>
         <message>
             <source>Full speed</source>
-            <translation type="unfinished" />
+            <translation>Polna hitrost</translation>
         </message>
     </context>
     <context>

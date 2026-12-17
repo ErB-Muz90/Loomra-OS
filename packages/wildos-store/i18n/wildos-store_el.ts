@@ -277,6 +277,26 @@
             <source>Install from %1 instead</source>
             <translation>Εγκατάσταση από το %1 αντί αυτού</translation>
         </message>
+        <message>
+            <source>Restart to finish setting up Steam</source>
+            <translation>Κάντε επανεκκίνηση για να ολοκληρωθεί η ρύθμιση του Steam</translation>
+        </message>
+        <message>
+            <source>Installing Steam from Valve</source>
+            <translation>Εγκατάσταση του Steam από τη Valve</translation>
+        </message>
+        <message>
+            <source>Steam opens once your PC has restarted with 32-bit apps on.</source>
+            <translation>Το Steam ανοίγει μόλις ο υπολογιστής σας κάνει επανεκκίνηση με ενεργές τις εφαρμογές 32 bit.</translation>
+        </message>
+        <message>
+            <source>Get installs Valve's own Steam and turns on Steam and 32-bit apps, which it needs, all with one password. If 32-bit apps were off, Steam opens after a restart. The Flathub version isn't used, as its sandbox can stop controllers, overlays and games with anti-cheat from working.</source>
+            <translation>Η Λήψη εγκαθιστά το Steam της ίδιας της Valve και ενεργοποιεί το Steam και τις εφαρμογές 32 bit που χρειάζεται, όλα με έναν κωδικό πρόσβασης. Αν οι εφαρμογές 32 bit ήταν απενεργοποιημένες, το Steam ανοίγει μετά από επανεκκίνηση. Η έκδοση του Flathub δεν χρησιμοποιείται, καθώς το απομονωμένο περιβάλλον της μπορεί να εμποδίσει χειριστήρια, επικαλύμματα και παιχνίδια με anti-cheat να λειτουργήσουν.</translation>
+        </message>
+        <message>
+            <source>Restart now</source>
+            <translation>Επανεκκίνηση τώρα</translation>
+        </message>
     </context>
     <context>
         <name>BrowsePage</name>
@@ -908,6 +928,18 @@ Keep everything you do.</source>
             <source>Downloading the file</source>
             <translation>Λήψη του αρχείου</translation>
         </message>
+        <message>
+            <source>Turning on 32-bit apps</source>
+            <translation>Ενεργοποίηση εφαρμογών 32 bit</translation>
+        </message>
+        <message>
+            <source>Installed. Restart your PC before opening it, so the 32-bit apps it needs are on.</source>
+            <translation>Εγκαταστάθηκε. Κάντε επανεκκίνηση του υπολογιστή πριν το ανοίξετε, ώστε να είναι ενεργές οι εφαρμογές 32 bit που χρειάζεται.</translation>
+        </message>
+        <message>
+            <source>Restart now</source>
+            <translation>Επανεκκίνηση τώρα</translation>
+        </message>
     </context>
     <context>
         <name>FlatpakBackend</name>
@@ -1280,6 +1312,22 @@ Keep everything you do.</source>
             <source>Settings</source>
             <translation>Ρυθμίσεις</translation>
         </message>
+        <message>
+            <source>Restart to finish setting up %1</source>
+            <translation>Κάντε επανεκκίνηση για να ολοκληρωθεί η ρύθμιση του %1</translation>
+        </message>
+        <message>
+            <source>%1 is installed. It needs 32-bit apps, which are on from the next start. Restart now, or later before you open it.</source>
+            <translation>Το %1 εγκαταστάθηκε. Χρειάζεται εφαρμογές 32 bit, οι οποίες είναι ενεργές από την επόμενη εκκίνηση. Κάντε επανεκκίνηση τώρα ή αργότερα, πριν το ανοίξετε.</translation>
+        </message>
+        <message>
+            <source>Later</source>
+            <translation>Αργότερα</translation>
+        </message>
+        <message>
+            <source>Restart now</source>
+            <translation>Επανεκκίνηση τώρα</translation>
+        </message>
     </context>
     <context>
         <name>NavItem</name>
@@ -1608,6 +1656,41 @@ Keep everything you do.</source>
         </message>
     </context>
     <context>
+        <name>SteamInstaller</name>
+        <message>
+            <source>Steam needs 32-bit apps, which Strict and Maximum protection keep off. Choose another level in Settings &gt; Privacy and security, then try again.</source>
+            <translation>Το Steam χρειάζεται εφαρμογές 32 bit, τις οποίες η Αυστηρή και η Μέγιστη προστασία διατηρούν απενεργοποιημένες. Επιλέξτε άλλο επίπεδο στις Ρυθμίσεις &gt; Απόρρητο και ασφάλεια και δοκιμάστε ξανά.</translation>
+        </message>
+        <message>
+            <source>Couldn't reach Valve's download. Check you're online and try again.</source>
+            <translation>Δεν ήταν δυνατή η πρόσβαση στη λήψη της Valve. Ελέγξτε ότι είστε συνδεδεμένοι στο Διαδίκτυο και δοκιμάστε ξανά.</translation>
+        </message>
+        <message>
+            <source>Valve's download wasn't the Steam package it should be, so nothing was installed. Try again later.</source>
+            <translation>Η λήψη της Valve δεν ήταν το αναμενόμενο πακέτο Steam, οπότε δεν εγκαταστάθηκε τίποτα. Δοκιμάστε ξανά αργότερα.</translation>
+        </message>
+        <message>
+            <source>Steam is installed, but the 32-bit parts it needs couldn't be. Steam asks for them when it first opens.</source>
+            <translation>Το Steam εγκαταστάθηκε, αλλά τα στοιχεία 32 bit που χρειάζεται δεν ήταν δυνατό να εγκατασταθούν. Το Steam θα τα ζητήσει όταν ανοίξει για πρώτη φορά.</translation>
+        </message>
+        <message>
+            <source>Steam is installed, but 32-bit apps couldn't be turned on. Turn on Steam and 32-bit apps in Settings &gt; Privacy and security.</source>
+            <translation>Το Steam εγκαταστάθηκε, αλλά δεν ήταν δυνατή η ενεργοποίηση των εφαρμογών 32 bit. Ενεργοποιήστε το Steam και τις εφαρμογές 32 bit στις Ρυθμίσεις &gt; Απόρρητο και ασφάλεια.</translation>
+        </message>
+        <message>
+            <source>Steam couldn't be installed. Try again in a few minutes.</source>
+            <translation>Δεν ήταν δυνατή η εγκατάσταση του Steam. Δοκιμάστε ξανά σε λίγα λεπτά.</translation>
+        </message>
+        <message>
+            <source>Steam is already being installed.</source>
+            <translation>Το Steam εγκαθίσταται ήδη.</translation>
+        </message>
+        <message>
+            <source>Installing Steam needs a newer Wild OS. Update in Settings &gt; Updates, then try again.</source>
+            <translation>Η εγκατάσταση του Steam απαιτεί νεότερη έκδοση του Wild OS. Ενημερώστε από τις Ρυθμίσεις &gt; Ενημερώσεις και δοκιμάστε ξανά.</translation>
+        </message>
+    </context>
+    <context>
         <name>StoreApp</name>
         <message>
             <source>Every file on this computer</source>
@@ -1848,6 +1931,10 @@ Keep everything you do.</source>
         <message>
             <source>Waiting for another install to finish</source>
             <translation>Αναμονή για να ολοκληρωθεί άλλη εγκατάσταση</translation>
+        </message>
+        <message>
+            <source>Turning on 32-bit apps</source>
+            <translation>Ενεργοποίηση εφαρμογών 32 bit</translation>
         </message>
     </context>
     <context>

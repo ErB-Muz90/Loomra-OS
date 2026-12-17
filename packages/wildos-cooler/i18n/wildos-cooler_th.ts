@@ -393,15 +393,15 @@
         </message>
         <message>
             <source>In games</source>
-            <translation type="unfinished" />
+            <translation>ในเกม</translation>
         </message>
         <message>
             <source>Usual mode</source>
-            <translation type="unfinished" />
+            <translation>โหมดปกติ</translation>
         </message>
         <message>
             <source>Full speed</source>
-            <translation type="unfinished" />
+            <translation>ความเร็วสูงสุด</translation>
         </message>
     </context>
     <context>

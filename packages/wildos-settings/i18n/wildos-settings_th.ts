@@ -3552,7 +3552,7 @@
         </message>
         <message>
             <source>Install Steam first. The Store takes you to Valve's download.</source>
-            <translation type="unfinished" />
+            <translation>ติดตั้ง Steam ก่อน Store จะพาคุณไปที่หน้าดาวน์โหลดของ Valve</translation>
         </message>
     </context>
     <context>
@@ -6775,7 +6775,7 @@
         </message>
         <message>
             <source>Frame rate, frame time, and processor and graphics readings, in Vulkan and Proton games. Install Steam first: Get it in the Store, which also turns on 32-bit apps. This switch works as soon as Steam is installed.</source>
-            <translation type="unfinished" />
+            <translation>อัตราเฟรม เวลาเฟรม และค่าที่อ่านได้ของโปรเซสเซอร์และกราฟิก ในเกม Vulkan และ Proton ติดตั้ง Steam ก่อน: รับได้ใน Store ซึ่งจะเปิดแอป 32 บิตให้ด้วย สวิตช์นี้ใช้งานได้ทันทีที่ติดตั้ง Steam แล้ว</translation>
         </message>
     </context>
     <context>
@@ -6822,7 +6822,7 @@
         </message>
         <message>
             <source>Runs a game in a window of its own size: upscale an older game to your screen, or give it a resolution or frame rate cap of its own. Install Steam first: Get it in the Store, which also turns on 32-bit apps. This switch works as soon as Steam is installed.</source>
-            <translation type="unfinished" />
+            <translation>เรียกใช้เกมในหน้าต่างขนาดของตัวเอง: ขยายเกมเก่าให้เต็มหน้าจอ หรือกำหนดความละเอียดหรือขีดจำกัดอัตราเฟรมเฉพาะให้เกม ติดตั้ง Steam ก่อน: รับได้ใน Store ซึ่งจะเปิดแอป 32 บิตให้ด้วย สวิตช์นี้ใช้งานได้ทันทีที่ติดตั้ง Steam แล้ว</translation>
         </message>
     </context>
     <context>
@@ -14869,11 +14869,11 @@
         </message>
         <message>
             <source>Screen lock</source>
-            <translation type="unfinished">การล็อกหน้าจอ</translation>
+            <translation>การล็อกหน้าจอ</translation>
         </message>
         <message>
             <source>When the screen locks and asks for your password</source>
-            <translation type="unfinished">เมื่อหน้าจอล็อกและขอรหัสผ่านของคุณ</translation>
+            <translation>เมื่อหน้าจอล็อกและขอรหัสผ่านของคุณ</translation>
         </message>
     </context>
     <context>
@@ -21858,7 +21858,7 @@
         </message>
         <message>
             <source>Restart when no one is using the PC</source>
-            <translation type="unfinished" />
+            <translation>เริ่มระบบใหม่เมื่อไม่มีใครใช้พีซี</translation>
         </message>
     </context>
     <context>

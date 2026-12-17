@@ -393,15 +393,15 @@
         </message>
         <message>
             <source>In games</source>
-            <translation type="unfinished" />
+            <translation>Dalam permainan</translation>
         </message>
         <message>
             <source>Usual mode</source>
-            <translation type="unfinished" />
+            <translation>Mod biasa</translation>
         </message>
         <message>
             <source>Full speed</source>
-            <translation type="unfinished" />
+            <translation>Kelajuan penuh</translation>
         </message>
     </context>
     <context>

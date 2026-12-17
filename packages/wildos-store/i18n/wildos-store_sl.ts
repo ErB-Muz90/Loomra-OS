@@ -277,6 +277,26 @@
             <source>Install from %1 instead</source>
             <translation>Namesto tega namesti iz %1</translation>
         </message>
+        <message>
+            <source>Restart to finish setting up Steam</source>
+            <translation>Znova zaženite, da dokončate nastavitev aplikacije Steam</translation>
+        </message>
+        <message>
+            <source>Installing Steam from Valve</source>
+            <translation>Nameščanje aplikacije Steam od Valve</translation>
+        </message>
+        <message>
+            <source>Steam opens once your PC has restarted with 32-bit apps on.</source>
+            <translation>Steam se odpre, ko se računalnik znova zažene z vklopljenimi 32-bitnimi aplikacijami.</translation>
+        </message>
+        <message>
+            <source>Get installs Valve's own Steam and turns on Steam and 32-bit apps, which it needs, all with one password. If 32-bit apps were off, Steam opens after a restart. The Flathub version isn't used, as its sandbox can stop controllers, overlays and games with anti-cheat from working.</source>
+            <translation>Pridobi namesti Valvov lastni Steam in vklopi Steam in 32-bitne aplikacije, ki jih potrebuje, vse z enim geslom. Če so bile 32-bitne aplikacije izklopljene, se Steam odpre po ponovnem zagonu. Različica s Flathuba se ne uporablja, ker lahko njen peskovnik prepreči delovanje krmilnikov, prekrivnih slojev in iger z zaščito pred goljufanjem.</translation>
+        </message>
+        <message>
+            <source>Restart now</source>
+            <translation>Znova zaženi zdaj</translation>
+        </message>
     </context>
     <context>
         <name>BrowsePage</name>
@@ -908,6 +928,18 @@ Obdržite vse, kar počnete.</translation>
             <source>Downloading the file</source>
             <translation>Prenašanje datoteke</translation>
         </message>
+        <message>
+            <source>Turning on 32-bit apps</source>
+            <translation>Vklapljanje 32-bitnih aplikacij</translation>
+        </message>
+        <message>
+            <source>Installed. Restart your PC before opening it, so the 32-bit apps it needs are on.</source>
+            <translation>Nameščeno. Pred odpiranjem znova zaženite računalnik, da bodo vklopljene 32-bitne aplikacije, ki jih potrebuje.</translation>
+        </message>
+        <message>
+            <source>Restart now</source>
+            <translation>Znova zaženi zdaj</translation>
+        </message>
     </context>
     <context>
         <name>FlatpakBackend</name>
@@ -1280,6 +1312,22 @@ Obdržite vse, kar počnete.</translation>
             <source>Settings</source>
             <translation>Nastavitve</translation>
         </message>
+        <message>
+            <source>Restart to finish setting up %1</source>
+            <translation>Znova zaženite, da dokončate nastavitev aplikacije %1</translation>
+        </message>
+        <message>
+            <source>%1 is installed. It needs 32-bit apps, which are on from the next start. Restart now, or later before you open it.</source>
+            <translation>Aplikacija %1 je nameščena. Potrebuje 32-bitne aplikacije, ki bodo vklopljene od naslednjega zagona. Znova zaženite zdaj ali pozneje, preden jo odprete.</translation>
+        </message>
+        <message>
+            <source>Later</source>
+            <translation>Pozneje</translation>
+        </message>
+        <message>
+            <source>Restart now</source>
+            <translation>Znova zaženi zdaj</translation>
+        </message>
     </context>
     <context>
         <name>NavItem</name>
@@ -1608,6 +1656,41 @@ Obdržite vse, kar počnete.</translation>
         </message>
     </context>
     <context>
+        <name>SteamInstaller</name>
+        <message>
+            <source>Steam needs 32-bit apps, which Strict and Maximum protection keep off. Choose another level in Settings &gt; Privacy and security, then try again.</source>
+            <translation>Steam potrebuje 32-bitne aplikacije, ki jih stroga in največja zaščita ne dovolita. Izberite drugo raven v Nastavitve &gt; Zasebnost in varnost in poskusite znova.</translation>
+        </message>
+        <message>
+            <source>Couldn't reach Valve's download. Check you're online and try again.</source>
+            <translation>Prenosa pri Valve ni bilo mogoče doseči. Preverite, ali ste na spletu, in poskusite znova.</translation>
+        </message>
+        <message>
+            <source>Valve's download wasn't the Steam package it should be, so nothing was installed. Try again later.</source>
+            <translation>Prenos pri Valve ni bil pričakovani paket Steam, zato ni bilo nič nameščeno. Poskusite znova pozneje.</translation>
+        </message>
+        <message>
+            <source>Steam is installed, but the 32-bit parts it needs couldn't be. Steam asks for them when it first opens.</source>
+            <translation>Steam je nameščen, vendar 32-bitnih delov, ki jih potrebuje, ni bilo mogoče namestiti. Steam jih zahteva ob prvem odpiranju.</translation>
+        </message>
+        <message>
+            <source>Steam is installed, but 32-bit apps couldn't be turned on. Turn on Steam and 32-bit apps in Settings &gt; Privacy and security.</source>
+            <translation>Steam je nameščen, vendar 32-bitnih aplikacij ni bilo mogoče vklopiti. Vklopite Steam in 32-bitne aplikacije v Nastavitve &gt; Zasebnost in varnost.</translation>
+        </message>
+        <message>
+            <source>Steam couldn't be installed. Try again in a few minutes.</source>
+            <translation>Aplikacije Steam ni bilo mogoče namestiti. Poskusite znova čez nekaj minut.</translation>
+        </message>
+        <message>
+            <source>Steam is already being installed.</source>
+            <translation>Steam se že namešča.</translation>
+        </message>
+        <message>
+            <source>Installing Steam needs a newer Wild OS. Update in Settings &gt; Updates, then try again.</source>
+            <translation>Za namestitev aplikacije Steam potrebujete novejši Wild OS. Posodobite ga v Nastavitve &gt; Posodobitve in poskusite znova.</translation>
+        </message>
+    </context>
+    <context>
         <name>StoreApp</name>
         <message>
             <source>Every file on this computer</source>
@@ -1848,6 +1931,10 @@ Obdržite vse, kar počnete.</translation>
         <message>
             <source>Waiting for another install to finish</source>
             <translation>Čakanje, da se konča druga namestitev</translation>
+        </message>
+        <message>
+            <source>Turning on 32-bit apps</source>
+            <translation>Vklapljanje 32-bitnih aplikacij</translation>
         </message>
     </context>
     <context>

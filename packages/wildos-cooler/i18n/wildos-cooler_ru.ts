@@ -393,15 +393,15 @@
         </message>
         <message>
             <source>In games</source>
-            <translation type="unfinished" />
+            <translation>В играх</translation>
         </message>
         <message>
             <source>Usual mode</source>
-            <translation type="unfinished" />
+            <translation>Обычный режим</translation>
         </message>
         <message>
             <source>Full speed</source>
-            <translation type="unfinished" />
+            <translation>Максимальная скорость</translation>
         </message>
     </context>
     <context>

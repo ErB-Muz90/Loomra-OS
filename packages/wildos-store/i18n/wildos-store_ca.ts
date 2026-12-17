@@ -277,6 +277,26 @@
             <source>Install from %1 instead</source>
             <translation>Instal·la-la des de %1</translation>
         </message>
+        <message>
+            <source>Restart to finish setting up Steam</source>
+            <translation>Reinicia per acabar de configurar Steam</translation>
+        </message>
+        <message>
+            <source>Installing Steam from Valve</source>
+            <translation>S'està instal·lant Steam des de Valve</translation>
+        </message>
+        <message>
+            <source>Steam opens once your PC has restarted with 32-bit apps on.</source>
+            <translation>Steam s'obrirà quan el PC s'hagi reiniciat amb les aplicacions de 32 bits activades.</translation>
+        </message>
+        <message>
+            <source>Get installs Valve's own Steam and turns on Steam and 32-bit apps, which it needs, all with one password. If 32-bit apps were off, Steam opens after a restart. The Flathub version isn't used, as its sandbox can stop controllers, overlays and games with anti-cheat from working.</source>
+            <translation>Obtén instal·la el Steam propi de Valve i activa Steam i aplicacions de 32 bits, que necessita, tot amb una sola contrasenya. Si les aplicacions de 32 bits estaven desactivades, Steam s'obrirà després de reiniciar. No s'utilitza la versió de Flathub, perquè el seu entorn aïllat pot impedir que funcionin els comandaments, les superposicions i els jocs amb antitrampes.</translation>
+        </message>
+        <message>
+            <source>Restart now</source>
+            <translation>Reinicia ara</translation>
+        </message>
     </context>
     <context>
         <name>BrowsePage</name>
@@ -908,6 +928,18 @@ Conserva tot el que fas.</translation>
             <source>Downloading the file</source>
             <translation>S'està baixant el fitxer</translation>
         </message>
+        <message>
+            <source>Turning on 32-bit apps</source>
+            <translation>S'estan activant les aplicacions de 32 bits</translation>
+        </message>
+        <message>
+            <source>Installed. Restart your PC before opening it, so the 32-bit apps it needs are on.</source>
+            <translation>Instal·lat. Reinicia el PC abans d'obrir-lo, perquè estiguin activades les aplicacions de 32 bits que necessita.</translation>
+        </message>
+        <message>
+            <source>Restart now</source>
+            <translation>Reinicia ara</translation>
+        </message>
     </context>
     <context>
         <name>FlatpakBackend</name>
@@ -1280,6 +1312,22 @@ Conserva tot el que fas.</translation>
             <source>Settings</source>
             <translation>Configuració</translation>
         </message>
+        <message>
+            <source>Restart to finish setting up %1</source>
+            <translation>Reinicia per acabar de configurar %1</translation>
+        </message>
+        <message>
+            <source>%1 is installed. It needs 32-bit apps, which are on from the next start. Restart now, or later before you open it.</source>
+            <translation>%1 està instal·lat. Necessita aplicacions de 32 bits, que s'activen a partir del proper inici. Reinicia ara, o més tard abans d'obrir-lo.</translation>
+        </message>
+        <message>
+            <source>Later</source>
+            <translation>Més tard</translation>
+        </message>
+        <message>
+            <source>Restart now</source>
+            <translation>Reinicia ara</translation>
+        </message>
     </context>
     <context>
         <name>NavItem</name>
@@ -1608,6 +1656,41 @@ Conserva tot el que fas.</translation>
         </message>
     </context>
     <context>
+        <name>SteamInstaller</name>
+        <message>
+            <source>Steam needs 32-bit apps, which Strict and Maximum protection keep off. Choose another level in Settings &gt; Privacy and security, then try again.</source>
+            <translation>Steam necessita aplicacions de 32 bits, que la protecció Estricta i la Màxima mantenen desactivades. Tria un altre nivell a Configuració &gt; Privadesa i seguretat i torna-ho a provar.</translation>
+        </message>
+        <message>
+            <source>Couldn't reach Valve's download. Check you're online and try again.</source>
+            <translation>No s'ha pogut accedir a la baixada de Valve. Comprova que tens connexió i torna-ho a provar.</translation>
+        </message>
+        <message>
+            <source>Valve's download wasn't the Steam package it should be, so nothing was installed. Try again later.</source>
+            <translation>La baixada de Valve no era el paquet de Steam que hauria de ser, així que no s'ha instal·lat res. Torna-ho a provar més tard.</translation>
+        </message>
+        <message>
+            <source>Steam is installed, but the 32-bit parts it needs couldn't be. Steam asks for them when it first opens.</source>
+            <translation>Steam està instal·lat, però no s'han pogut instal·lar les parts de 32 bits que necessita. Steam les demanarà quan s'obri per primer cop.</translation>
+        </message>
+        <message>
+            <source>Steam is installed, but 32-bit apps couldn't be turned on. Turn on Steam and 32-bit apps in Settings &gt; Privacy and security.</source>
+            <translation>Steam està instal·lat, però no s'han pogut activar les aplicacions de 32 bits. Activa Steam i aplicacions de 32 bits a Configuració &gt; Privadesa i seguretat.</translation>
+        </message>
+        <message>
+            <source>Steam couldn't be installed. Try again in a few minutes.</source>
+            <translation>No s'ha pogut instal·lar Steam. Torna-ho a provar d'aquí a uns minuts.</translation>
+        </message>
+        <message>
+            <source>Steam is already being installed.</source>
+            <translation>Steam ja s'està instal·lant.</translation>
+        </message>
+        <message>
+            <source>Installing Steam needs a newer Wild OS. Update in Settings &gt; Updates, then try again.</source>
+            <translation>Per instal·lar Steam cal un Wild OS més nou. Actualitza a Configuració &gt; Actualitzacions i torna-ho a provar.</translation>
+        </message>
+    </context>
+    <context>
         <name>StoreApp</name>
         <message>
             <source>Every file on this computer</source>
@@ -1848,6 +1931,10 @@ Conserva tot el que fas.</translation>
         <message>
             <source>Waiting for another install to finish</source>
             <translation>S'està esperant que acabi una altra instal·lació</translation>
+        </message>
+        <message>
+            <source>Turning on 32-bit apps</source>
+            <translation>S'estan activant les aplicacions de 32 bits</translation>
         </message>
     </context>
     <context>

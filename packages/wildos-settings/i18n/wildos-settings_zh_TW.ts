@@ -3552,7 +3552,7 @@
         </message>
         <message>
             <source>Install Steam first. The Store takes you to Valve's download.</source>
-            <translation type="unfinished" />
+            <translation>請先安裝 Steam。Store 會帶您前往 Valve 的下載頁面。</translation>
         </message>
     </context>
     <context>
@@ -6775,7 +6775,7 @@
         </message>
         <message>
             <source>Frame rate, frame time, and processor and graphics readings, in Vulkan and Proton games. Install Steam first: Get it in the Store, which also turns on 32-bit apps. This switch works as soon as Steam is installed.</source>
-            <translation type="unfinished" />
+            <translation>Vulkan 和 Proton 遊戲中的畫面播放速率、畫面時間，以及處理器和顯示卡讀數。請先安裝 Steam：在 Store 中取得，這也會開啟 32 位元應用程式。Steam 一安裝好，這個開關就能運作。</translation>
         </message>
     </context>
     <context>
@@ -6822,7 +6822,7 @@
         </message>
         <message>
             <source>Runs a game in a window of its own size: upscale an older game to your screen, or give it a resolution or frame rate cap of its own. Install Steam first: Get it in the Store, which also turns on 32-bit apps. This switch works as soon as Steam is installed.</source>
-            <translation type="unfinished" />
+            <translation>讓遊戲在自身尺寸的視窗中執行：把舊遊戲放大到整個螢幕，或為它單獨設定解析度或影格率上限。請先安裝 Steam：在 Store 中取得，這也會開啟 32 位元應用程式。Steam 一安裝好，這個開關就能運作。</translation>
         </message>
     </context>
     <context>
@@ -14869,11 +14869,11 @@
         </message>
         <message>
             <source>Screen lock</source>
-            <translation type="unfinished">螢幕鎖定</translation>
+            <translation>螢幕鎖定</translation>
         </message>
         <message>
             <source>When the screen locks and asks for your password</source>
-            <translation type="unfinished" />
+            <translation>螢幕何時鎖定並要求輸入密碼</translation>
         </message>
     </context>
     <context>
@@ -21858,7 +21858,7 @@
         </message>
         <message>
             <source>Restart when no one is using the PC</source>
-            <translation type="unfinished" />
+            <translation>沒有人使用電腦時重新啟動</translation>
         </message>
     </context>
     <context>

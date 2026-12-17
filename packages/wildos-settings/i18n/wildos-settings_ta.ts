@@ -3555,7 +3555,7 @@
         </message>
         <message>
             <source>Install Steam first. The Store takes you to Valve's download.</source>
-            <translation type="unfinished" />
+            <translation>முதலில் Steam ஐ நிறுவவும். Store உங்களை Valve இன் பதிவிறக்கத்துக்கு அழைத்துச் செல்லும்.</translation>
         </message>
     </context>
     <context>
@@ -6778,7 +6778,7 @@
         </message>
         <message>
             <source>Frame rate, frame time, and processor and graphics readings, in Vulkan and Proton games. Install Steam first: Get it in the Store, which also turns on 32-bit apps. This switch works as soon as Steam is installed.</source>
-            <translation type="unfinished" />
+            <translation>Vulkan மற்றும் Proton கேம்களில் பிரேம் வீதம், பிரேம் நேரம், செயலி மற்றும் வரைகலை அளவீடுகள். முதலில் Steam ஐ நிறுவவும்: அதை Store இல் பெறவும், அது 32-பிட் பயன்பாடுகளையும் இயக்கும். Steam நிறுவப்பட்டவுடனே இந்த ஸ்விட்ச் செயல்படும்.</translation>
         </message>
     </context>
     <context>
@@ -6825,7 +6825,7 @@
         </message>
         <message>
             <source>Runs a game in a window of its own size: upscale an older game to your screen, or give it a resolution or frame rate cap of its own. Install Steam first: Get it in the Store, which also turns on 32-bit apps. This switch works as soon as Steam is installed.</source>
-            <translation type="unfinished" />
+            <translation>ஒரு விளையாட்டை அதன் சொந்த அளவிலான சாளரத்தில் இயக்கும்: பழைய விளையாட்டை உங்கள் திரை அளவுக்குப் பெரிதாக்கவும், அல்லது அதற்கென தெளிவுத்திறன் அல்லது பிரேம் வீத வரம்பைக் கொடுக்கவும். முதலில் Steam ஐ நிறுவவும்: அதை Store இல் பெறவும், அது 32-பிட் பயன்பாடுகளையும் இயக்கும். Steam நிறுவப்பட்டவுடனே இந்த ஸ்விட்ச் செயல்படும்.</translation>
         </message>
     </context>
     <context>
@@ -14881,11 +14881,11 @@
         </message>
         <message>
             <source>Screen lock</source>
-            <translation type="unfinished">திரைப் பூட்டு</translation>
+            <translation>திரைப் பூட்டு</translation>
         </message>
         <message>
             <source>When the screen locks and asks for your password</source>
-            <translation type="unfinished" />
+            <translation>திரை எப்போது பூட்டப்பட்டு உங்கள் கடவுச்சொல்லைக் கேட்கும்</translation>
         </message>
     </context>
     <context>
@@ -21872,7 +21872,7 @@
         </message>
         <message>
             <source>Restart when no one is using the PC</source>
-            <translation type="unfinished" />
+            <translation>கணினியை யாரும் பயன்படுத்தாதபோது மறுதொடக்கம் செய்</translation>
         </message>
     </context>
     <context>

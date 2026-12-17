@@ -277,6 +277,26 @@
             <source>Install from %1 instead</source>
             <translation>Inkább telepítés innen: %1</translation>
         </message>
+        <message>
+            <source>Restart to finish setting up Steam</source>
+            <translation>Indítsa újra a Steam beállításának befejezéséhez</translation>
+        </message>
+        <message>
+            <source>Installing Steam from Valve</source>
+            <translation>A Steam telepítése a Valve-tól</translation>
+        </message>
+        <message>
+            <source>Steam opens once your PC has restarted with 32-bit apps on.</source>
+            <translation>A Steam azután nyílik meg, hogy a gép bekapcsolt 32 bites alkalmazásokkal újraindult.</translation>
+        </message>
+        <message>
+            <source>Get installs Valve's own Steam and turns on Steam and 32-bit apps, which it needs, all with one password. If 32-bit apps were off, Steam opens after a restart. The Flathub version isn't used, as its sandbox can stop controllers, overlays and games with anti-cheat from working.</source>
+            <translation>A Letöltés a Valve saját Steamjét telepíti, és bekapcsolja a Steam és 32 bites alkalmazások támogatását, amelyre szüksége van, mindezt egyetlen jelszóval. Ha a 32 bites alkalmazások ki voltak kapcsolva, a Steam újraindítás után nyílik meg. A Flathubos verziót nem használjuk, mert annak védett környezete megakadályozhatja a kontrollerek, a fedvények és a csalásvédelmet használó játékok működését.</translation>
+        </message>
+        <message>
+            <source>Restart now</source>
+            <translation>Újraindítás most</translation>
+        </message>
     </context>
     <context>
         <name>BrowsePage</name>
@@ -908,6 +928,18 @@ Tartsa meg mindent, amit csinál.</translation>
             <source>Downloading the file</source>
             <translation>A fájl letöltése</translation>
         </message>
+        <message>
+            <source>Turning on 32-bit apps</source>
+            <translation>32 bites alkalmazások bekapcsolása</translation>
+        </message>
+        <message>
+            <source>Installed. Restart your PC before opening it, so the 32-bit apps it needs are on.</source>
+            <translation>Telepítve. Megnyitás előtt indítsa újra a gépet, hogy a szükséges 32 bites alkalmazások be legyenek kapcsolva.</translation>
+        </message>
+        <message>
+            <source>Restart now</source>
+            <translation>Újraindítás most</translation>
+        </message>
     </context>
     <context>
         <name>FlatpakBackend</name>
@@ -1280,6 +1312,22 @@ Tartsa meg mindent, amit csinál.</translation>
             <source>Settings</source>
             <translation>Beállítások</translation>
         </message>
+        <message>
+            <source>Restart to finish setting up %1</source>
+            <translation>Indítsa újra a(z) %1 beállításának befejezéséhez</translation>
+        </message>
+        <message>
+            <source>%1 is installed. It needs 32-bit apps, which are on from the next start. Restart now, or later before you open it.</source>
+            <translation>A(z) %1 telepítve van. 32 bites alkalmazásokra van szüksége, amelyek a következő indítástól be vannak kapcsolva. Indítsa újra most, vagy később, mielőtt megnyitja.</translation>
+        </message>
+        <message>
+            <source>Later</source>
+            <translation>Később</translation>
+        </message>
+        <message>
+            <source>Restart now</source>
+            <translation>Újraindítás most</translation>
+        </message>
     </context>
     <context>
         <name>NavItem</name>
@@ -1608,6 +1656,41 @@ Tartsa meg mindent, amit csinál.</translation>
         </message>
     </context>
     <context>
+        <name>SteamInstaller</name>
+        <message>
+            <source>Steam needs 32-bit apps, which Strict and Maximum protection keep off. Choose another level in Settings &gt; Privacy and security, then try again.</source>
+            <translation>A Steamhez 32 bites alkalmazások kellenek, amelyeket a szigorú és a maximális védelem kikapcsolva tart. Válasszon másik szintet a Beállítások &gt; Adatvédelem és biztonság területen, majd próbálja újra.</translation>
+        </message>
+        <message>
+            <source>Couldn't reach Valve's download. Check you're online and try again.</source>
+            <translation>A Valve letöltése nem érhető el. Ellenőrizze az internetkapcsolatot, és próbálja újra.</translation>
+        </message>
+        <message>
+            <source>Valve's download wasn't the Steam package it should be, so nothing was installed. Try again later.</source>
+            <translation>A Valve letöltése nem a várt Steam-csomag volt, ezért semmi sem lett telepítve. Próbálja újra később.</translation>
+        </message>
+        <message>
+            <source>Steam is installed, but the 32-bit parts it needs couldn't be. Steam asks for them when it first opens.</source>
+            <translation>A Steam telepítve van, de a szükséges 32 bites részeit nem sikerült telepíteni. A Steam az első megnyitáskor kéri őket.</translation>
+        </message>
+        <message>
+            <source>Steam is installed, but 32-bit apps couldn't be turned on. Turn on Steam and 32-bit apps in Settings &gt; Privacy and security.</source>
+            <translation>A Steam telepítve van, de a 32 bites alkalmazásokat nem sikerült bekapcsolni. Kapcsolja be a Steam és 32 bites alkalmazások támogatását a Beállítások &gt; Adatvédelem és biztonság területen.</translation>
+        </message>
+        <message>
+            <source>Steam couldn't be installed. Try again in a few minutes.</source>
+            <translation>A Steamet nem sikerült telepíteni. Próbálja újra néhány perc múlva.</translation>
+        </message>
+        <message>
+            <source>Steam is already being installed.</source>
+            <translation>A Steam telepítése már folyamatban van.</translation>
+        </message>
+        <message>
+            <source>Installing Steam needs a newer Wild OS. Update in Settings &gt; Updates, then try again.</source>
+            <translation>A Steam telepítéséhez újabb Wild OS kell. Frissítsen a Beállítások &gt; Frissítések területen, majd próbálja újra.</translation>
+        </message>
+    </context>
+    <context>
         <name>StoreApp</name>
         <message>
             <source>Every file on this computer</source>
@@ -1848,6 +1931,10 @@ Tartsa meg mindent, amit csinál.</translation>
         <message>
             <source>Waiting for another install to finish</source>
             <translation>Várakozás egy másik telepítés befejezésére</translation>
+        </message>
+        <message>
+            <source>Turning on 32-bit apps</source>
+            <translation>32 bites alkalmazások bekapcsolása</translation>
         </message>
     </context>
     <context>

@@ -3552,7 +3552,7 @@
         </message>
         <message>
             <source>Install Steam first. The Store takes you to Valve's download.</source>
-            <translation type="unfinished" />
+            <translation>请先安装 Steam。Store 会带你前往 Valve 的下载页面。</translation>
         </message>
     </context>
     <context>
@@ -6775,7 +6775,7 @@
         </message>
         <message>
             <source>Frame rate, frame time, and processor and graphics readings, in Vulkan and Proton games. Install Steam first: Get it in the Store, which also turns on 32-bit apps. This switch works as soon as Steam is installed.</source>
-            <translation type="unfinished" />
+            <translation>在 Vulkan 和 Proton 游戏中显示帧率、帧时间以及处理器和显卡读数。请先安装 Steam：在 Store 中获取，这也会打开 32 位应用。Steam 一安装好，这个开关就能用。</translation>
         </message>
     </context>
     <context>
@@ -6822,7 +6822,7 @@
         </message>
         <message>
             <source>Runs a game in a window of its own size: upscale an older game to your screen, or give it a resolution or frame rate cap of its own. Install Steam first: Get it in the Store, which also turns on 32-bit apps. This switch works as soon as Steam is installed.</source>
-            <translation type="unfinished" />
+            <translation>让游戏在自身尺寸的窗口中运行：把旧游戏放大到整个屏幕，或为它单独设置分辨率或帧率上限。请先安装 Steam：在 Store 中获取，这也会打开 32 位应用。Steam 一安装好，这个开关就能用。</translation>
         </message>
     </context>
     <context>
@@ -14869,11 +14869,11 @@
         </message>
         <message>
             <source>Screen lock</source>
-            <translation type="unfinished">屏幕锁定</translation>
+            <translation>屏幕锁定</translation>
         </message>
         <message>
             <source>When the screen locks and asks for your password</source>
-            <translation type="unfinished">屏幕何时锁定并要求输入密码</translation>
+            <translation>屏幕何时锁定并要求输入密码</translation>
         </message>
     </context>
     <context>
@@ -21858,7 +21858,7 @@
         </message>
         <message>
             <source>Restart when no one is using the PC</source>
-            <translation type="unfinished" />
+            <translation>无人使用电脑时重启</translation>
         </message>
     </context>
     <context>

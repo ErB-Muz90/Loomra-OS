@@ -826,19 +826,19 @@
         </message>
         <message>
             <source>Wild OS will restart at %1</source>
-            <translation type="unfinished" />
+            <translation>Wild OS starter på nytt klokken %1</translation>
         </message>
         <message>
             <source>To finish updating, at the time you chose. Save your work before then.</source>
-            <translation type="unfinished" />
+            <translation>For å fullføre oppdateringen, til tidspunktet du valgte. Lagre arbeidet ditt før det.</translation>
         </message>
         <message>
             <source>Wild OS will restart in %1 minutes</source>
-            <translation type="unfinished" />
+            <translation>Wild OS starter på nytt om %1 minutter</translation>
         </message>
         <message>
             <source>To finish updating, as no one is using the PC. Using it again puts the restart off.</source>
-            <translation type="unfinished" />
+            <translation>For å fullføre oppdateringen, siden ingen bruker PC-en. Hvis du bruker den igjen, utsettes omstarten.</translation>
         </message>
         <message>
             <source>Restart now</source>
@@ -913,15 +913,15 @@
         </message>
         <message>
             <source>Wild OS will restart in 1 second, as no one is using the PC. Apps with unsaved work will ask to save it first.</source>
-            <translation type="unfinished" />
+            <translation>Wild OS starter på nytt om 1 sekund, siden ingen bruker PC-en. Apper med ulagret arbeid ber deg lagre det først.</translation>
         </message>
         <message>
             <source>Wild OS will restart in %1 seconds, as no one is using the PC. Apps with unsaved work will ask to save it first.</source>
-            <translation type="unfinished" />
+            <translation>Wild OS starter på nytt om %1 sekunder, siden ingen bruker PC-en. Apper med ulagret arbeid ber deg lagre det først.</translation>
         </message>
         <message>
             <source>Snooze for:</source>
-            <translation type="unfinished" />
+            <translation>Utsett i:</translation>
         </message>
         <message>
             <source>5 minutes</source>
@@ -937,7 +937,7 @@
         </message>
         <message>
             <source>Snooze for</source>
-            <translation type="unfinished" />
+            <translation>Utsett i</translation>
         </message>
         <message>
             <source>Snooze</source>

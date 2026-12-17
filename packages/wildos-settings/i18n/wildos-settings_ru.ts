@@ -3558,7 +3558,7 @@
         </message>
         <message>
             <source>Install Steam first. The Store takes you to Valve's download.</source>
-            <translation type="unfinished" />
+            <translation>Сначала установите Steam. Store откроет загрузку от Valve.</translation>
         </message>
     </context>
     <context>
@@ -6781,7 +6781,7 @@
         </message>
         <message>
             <source>Frame rate, frame time, and processor and graphics readings, in Vulkan and Proton games. Install Steam first: Get it in the Store, which also turns on 32-bit apps. This switch works as soon as Steam is installed.</source>
-            <translation type="unfinished" />
+            <translation>Частота кадров, время кадра и показатели процессора и видеокарты в играх на Vulkan и Proton. Сначала установите Steam: получите его в Store, который заодно включит 32-разрядные приложения. Переключатель заработает сразу после установки Steam.</translation>
         </message>
     </context>
     <context>
@@ -6828,7 +6828,7 @@
         </message>
         <message>
             <source>Runs a game in a window of its own size: upscale an older game to your screen, or give it a resolution or frame rate cap of its own. Install Steam first: Get it in the Store, which also turns on 32-bit apps. This switch works as soon as Steam is installed.</source>
-            <translation type="unfinished" />
+            <translation>Запускает игру в окне собственного размера: растяните старую игру на весь экран или задайте ей своё разрешение или ограничение кадров. Сначала установите Steam: получите его в Store, который заодно включит 32-разрядные приложения. Переключатель заработает сразу после установки Steam.</translation>
         </message>
     </context>
     <context>
@@ -14893,11 +14893,11 @@
         </message>
         <message>
             <source>Screen lock</source>
-            <translation type="unfinished">Блокировка экрана</translation>
+            <translation>Блокировка экрана</translation>
         </message>
         <message>
             <source>When the screen locks and asks for your password</source>
-            <translation type="unfinished">Когда экран блокируется и запрашивает пароль</translation>
+            <translation>Когда экран блокируется и запрашивает пароль</translation>
         </message>
     </context>
     <context>
@@ -21886,7 +21886,7 @@
         </message>
         <message>
             <source>Restart when no one is using the PC</source>
-            <translation type="unfinished" />
+            <translation>Перезагружать, когда компьютером никто не пользуется</translation>
         </message>
     </context>
     <context>

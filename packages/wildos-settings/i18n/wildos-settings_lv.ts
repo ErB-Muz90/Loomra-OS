@@ -3558,7 +3558,7 @@
         </message>
         <message>
             <source>Install Steam first. The Store takes you to Valve's download.</source>
-            <translation type="unfinished" />
+            <translation>Vispirms instalējiet Steam. Store jūs aizvedīs uz Valve lejupielādi.</translation>
         </message>
     </context>
     <context>
@@ -6781,7 +6781,7 @@
         </message>
         <message>
             <source>Frame rate, frame time, and processor and graphics readings, in Vulkan and Proton games. Install Steam first: Get it in the Store, which also turns on 32-bit apps. This switch works as soon as Steam is installed.</source>
-            <translation type="unfinished" />
+            <translation>Kadru nomaiņas ātrums, kadra laiks un procesora un grafikas rādījumi Vulkan un Proton spēlēs. Vispirms instalējiet Steam: iegūstiet to Store, kas arī ieslēdz 32 bitu lietotnes. Šis slēdzis darbojas, tiklīdz Steam ir instalēts.</translation>
         </message>
     </context>
     <context>
@@ -6828,7 +6828,7 @@
         </message>
         <message>
             <source>Runs a game in a window of its own size: upscale an older game to your screen, or give it a resolution or frame rate cap of its own. Install Steam first: Get it in the Store, which also turns on 32-bit apps. This switch works as soon as Steam is installed.</source>
-            <translation type="unfinished" />
+            <translation>Palaiž spēli pašas izmēra logā: palieliniet vecāku spēli līdz ekrānam vai piešķiriet tai savu izšķirtspēju vai kadru nomaiņas ierobežojumu. Vispirms instalējiet Steam: iegūstiet to Store, kas arī ieslēdz 32 bitu lietotnes. Šis slēdzis darbojas, tiklīdz Steam ir instalēts.</translation>
         </message>
     </context>
     <context>
@@ -14893,11 +14893,11 @@
         </message>
         <message>
             <source>Screen lock</source>
-            <translation type="unfinished">Ekrāna bloķēšana</translation>
+            <translation>Ekrāna bloķēšana</translation>
         </message>
         <message>
             <source>When the screen locks and asks for your password</source>
-            <translation type="unfinished" />
+            <translation>Kad ekrāns tiek bloķēts un pieprasa paroli</translation>
         </message>
     </context>
     <context>
@@ -21886,7 +21886,7 @@
         </message>
         <message>
             <source>Restart when no one is using the PC</source>
-            <translation type="unfinished" />
+            <translation>Restartēt, kad datoru neviens neizmanto</translation>
         </message>
     </context>
     <context>

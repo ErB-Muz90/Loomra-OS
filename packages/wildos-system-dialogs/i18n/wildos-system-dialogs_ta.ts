@@ -826,19 +826,19 @@
         </message>
         <message>
             <source>Wild OS will restart at %1</source>
-            <translation type="unfinished" />
+            <translation>Wild OS %1 மணிக்கு மறுதொடக்கம் செய்யும்</translation>
         </message>
         <message>
             <source>To finish updating, at the time you chose. Save your work before then.</source>
-            <translation type="unfinished" />
+            <translation>புதுப்பிப்பை முடிக்க, நீங்கள் தேர்ந்தெடுத்த நேரத்தில். அதற்கு முன் உங்கள் வேலையைச் சேமிக்கவும்.</translation>
         </message>
         <message>
             <source>Wild OS will restart in %1 minutes</source>
-            <translation type="unfinished" />
+            <translation>Wild OS %1 நிமிடங்களில் மறுதொடக்கம் செய்யும்</translation>
         </message>
         <message>
             <source>To finish updating, as no one is using the PC. Using it again puts the restart off.</source>
-            <translation type="unfinished" />
+            <translation>புதுப்பிப்பை முடிக்க, கணினியை யாரும் பயன்படுத்தாததால். மீண்டும் பயன்படுத்தினால் மறுதொடக்கம் தள்ளிப்போகும்.</translation>
         </message>
         <message>
             <source>Restart now</source>
@@ -913,15 +913,15 @@
         </message>
         <message>
             <source>Wild OS will restart in 1 second, as no one is using the PC. Apps with unsaved work will ask to save it first.</source>
-            <translation type="unfinished" />
+            <translation>கணினியை யாரும் பயன்படுத்தாததால் Wild OS 1 விநாடியில் மறுதொடக்கம் செய்யும். சேமிக்காத வேலை உள்ள பயன்பாடுகள் முதலில் அதைச் சேமிக்கக் கேட்கும்.</translation>
         </message>
         <message>
             <source>Wild OS will restart in %1 seconds, as no one is using the PC. Apps with unsaved work will ask to save it first.</source>
-            <translation type="unfinished" />
+            <translation>கணினியை யாரும் பயன்படுத்தாததால் Wild OS %1 விநாடிகளில் மறுதொடக்கம் செய்யும். சேமிக்காத வேலை உள்ள பயன்பாடுகள் முதலில் அதைச் சேமிக்கக் கேட்கும்.</translation>
         </message>
         <message>
             <source>Snooze for:</source>
-            <translation type="unfinished" />
+            <translation>இவ்வளவு நேரம் ஒத்திவை:</translation>
         </message>
         <message>
             <source>5 minutes</source>
@@ -937,7 +937,7 @@
         </message>
         <message>
             <source>Snooze for</source>
-            <translation type="unfinished" />
+            <translation>இவ்வளவு நேரம் ஒத்திவை</translation>
         </message>
         <message>
             <source>Snooze</source>

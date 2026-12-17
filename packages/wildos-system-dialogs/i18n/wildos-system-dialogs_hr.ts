@@ -827,19 +827,19 @@
         </message>
         <message>
             <source>Wild OS will restart at %1</source>
-            <translation type="unfinished" />
+            <translation>Wild OS će se ponovno pokrenuti u %1</translation>
         </message>
         <message>
             <source>To finish updating, at the time you chose. Save your work before then.</source>
-            <translation type="unfinished" />
+            <translation>Radi dovršetka ažuriranja, u vrijeme koje ste odabrali. Prije toga spremite svoj rad.</translation>
         </message>
         <message>
             <source>Wild OS will restart in %1 minutes</source>
-            <translation type="unfinished" />
+            <translation>Wild OS će se ponovno pokrenuti za %1 min</translation>
         </message>
         <message>
             <source>To finish updating, as no one is using the PC. Using it again puts the restart off.</source>
-            <translation type="unfinished" />
+            <translation>Radi dovršetka ažuriranja, jer nitko ne koristi PC. Ako ga ponovno počnete koristiti, ponovno pokretanje se odgađa.</translation>
         </message>
         <message>
             <source>Restart now</source>
@@ -914,15 +914,15 @@
         </message>
         <message>
             <source>Wild OS will restart in 1 second, as no one is using the PC. Apps with unsaved work will ask to save it first.</source>
-            <translation type="unfinished" />
+            <translation>Wild OS će se ponovno pokrenuti za 1 sekundu, jer nitko ne koristi PC. Aplikacije s nespremljenim radom najprije će zatražiti da ga spremite.</translation>
         </message>
         <message>
             <source>Wild OS will restart in %1 seconds, as no one is using the PC. Apps with unsaved work will ask to save it first.</source>
-            <translation type="unfinished" />
+            <translation>Wild OS će se ponovno pokrenuti za %1 s, jer nitko ne koristi PC. Aplikacije s nespremljenim radom najprije će zatražiti da ga spremite.</translation>
         </message>
         <message>
             <source>Snooze for:</source>
-            <translation type="unfinished" />
+            <translation>Odgodi za:</translation>
         </message>
         <message>
             <source>5 minutes</source>
@@ -938,7 +938,7 @@
         </message>
         <message>
             <source>Snooze for</source>
-            <translation type="unfinished" />
+            <translation>Odgodi za</translation>
         </message>
         <message>
             <source>Snooze</source>

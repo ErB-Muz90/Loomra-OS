@@ -277,6 +277,26 @@
             <source>Install from %1 instead</source>
             <translation>Instal dari %1 sebagai gantinya</translation>
         </message>
+        <message>
+            <source>Restart to finish setting up Steam</source>
+            <translation>Mulai ulang untuk menyelesaikan penyiapan Steam</translation>
+        </message>
+        <message>
+            <source>Installing Steam from Valve</source>
+            <translation>Menginstal Steam dari Valve</translation>
+        </message>
+        <message>
+            <source>Steam opens once your PC has restarted with 32-bit apps on.</source>
+            <translation>Steam terbuka setelah PC Anda dimulai ulang dengan aplikasi 32-bit aktif.</translation>
+        </message>
+        <message>
+            <source>Get installs Valve's own Steam and turns on Steam and 32-bit apps, which it needs, all with one password. If 32-bit apps were off, Steam opens after a restart. The Flathub version isn't used, as its sandbox can stop controllers, overlays and games with anti-cheat from working.</source>
+            <translation>Dapatkan menginstal Steam resmi dari Valve dan mengaktifkan Steam dan aplikasi 32-bit, yang dibutuhkannya, semuanya dengan satu kata sandi. Jika aplikasi 32-bit sebelumnya nonaktif, Steam terbuka setelah mulai ulang. Versi Flathub tidak dipakai, karena sandbox-nya dapat membuat controller, overlay, dan game dengan anti-cheat tidak berfungsi.</translation>
+        </message>
+        <message>
+            <source>Restart now</source>
+            <translation>Mulai ulang sekarang</translation>
+        </message>
     </context>
     <context>
         <name>BrowsePage</name>
@@ -908,6 +928,18 @@ Pertahankan semua yang Anda lakukan.</translation>
             <source>Downloading the file</source>
             <translation>Mengunduh file</translation>
         </message>
+        <message>
+            <source>Turning on 32-bit apps</source>
+            <translation>Mengaktifkan aplikasi 32-bit</translation>
+        </message>
+        <message>
+            <source>Installed. Restart your PC before opening it, so the 32-bit apps it needs are on.</source>
+            <translation>Terinstal. Mulai ulang PC Anda sebelum membukanya, agar aplikasi 32-bit yang dibutuhkannya aktif.</translation>
+        </message>
+        <message>
+            <source>Restart now</source>
+            <translation>Mulai ulang sekarang</translation>
+        </message>
     </context>
     <context>
         <name>FlatpakBackend</name>
@@ -1280,6 +1312,22 @@ Pertahankan semua yang Anda lakukan.</translation>
             <source>Settings</source>
             <translation>Pengaturan</translation>
         </message>
+        <message>
+            <source>Restart to finish setting up %1</source>
+            <translation>Mulai ulang untuk menyelesaikan penyiapan %1</translation>
+        </message>
+        <message>
+            <source>%1 is installed. It needs 32-bit apps, which are on from the next start. Restart now, or later before you open it.</source>
+            <translation>%1 sudah terinstal. Aplikasi ini membutuhkan aplikasi 32-bit, yang aktif mulai dari start berikutnya. Mulai ulang sekarang, atau nanti sebelum Anda membukanya.</translation>
+        </message>
+        <message>
+            <source>Later</source>
+            <translation>Nanti</translation>
+        </message>
+        <message>
+            <source>Restart now</source>
+            <translation>Mulai ulang sekarang</translation>
+        </message>
     </context>
     <context>
         <name>NavItem</name>
@@ -1608,6 +1656,41 @@ Pertahankan semua yang Anda lakukan.</translation>
         </message>
     </context>
     <context>
+        <name>SteamInstaller</name>
+        <message>
+            <source>Steam needs 32-bit apps, which Strict and Maximum protection keep off. Choose another level in Settings &gt; Privacy and security, then try again.</source>
+            <translation>Steam membutuhkan aplikasi 32-bit, yang dijaga tetap nonaktif oleh perlindungan Ketat dan Maksimum. Pilih tingkat lain di Pengaturan &gt; Privasi dan keamanan, lalu coba lagi.</translation>
+        </message>
+        <message>
+            <source>Couldn't reach Valve's download. Check you're online and try again.</source>
+            <translation>Unduhan Valve tidak dapat dijangkau. Pastikan Anda online lalu coba lagi.</translation>
+        </message>
+        <message>
+            <source>Valve's download wasn't the Steam package it should be, so nothing was installed. Try again later.</source>
+            <translation>Unduhan Valve bukan paket Steam yang seharusnya, jadi tidak ada yang diinstal. Coba lagi nanti.</translation>
+        </message>
+        <message>
+            <source>Steam is installed, but the 32-bit parts it needs couldn't be. Steam asks for them when it first opens.</source>
+            <translation>Steam sudah terinstal, tetapi komponen 32-bit yang dibutuhkannya tidak dapat diinstal. Steam akan memintanya saat pertama kali dibuka.</translation>
+        </message>
+        <message>
+            <source>Steam is installed, but 32-bit apps couldn't be turned on. Turn on Steam and 32-bit apps in Settings &gt; Privacy and security.</source>
+            <translation>Steam sudah terinstal, tetapi aplikasi 32-bit tidak dapat diaktifkan. Aktifkan Steam dan aplikasi 32-bit di Pengaturan &gt; Privasi dan keamanan.</translation>
+        </message>
+        <message>
+            <source>Steam couldn't be installed. Try again in a few minutes.</source>
+            <translation>Steam tidak dapat diinstal. Coba lagi dalam beberapa menit.</translation>
+        </message>
+        <message>
+            <source>Steam is already being installed.</source>
+            <translation>Steam sedang diinstal.</translation>
+        </message>
+        <message>
+            <source>Installing Steam needs a newer Wild OS. Update in Settings &gt; Updates, then try again.</source>
+            <translation>Menginstal Steam membutuhkan Wild OS yang lebih baru. Perbarui di Pengaturan &gt; Pembaruan, lalu coba lagi.</translation>
+        </message>
+    </context>
+    <context>
         <name>StoreApp</name>
         <message>
             <source>Every file on this computer</source>
@@ -1848,6 +1931,10 @@ Pertahankan semua yang Anda lakukan.</translation>
         <message>
             <source>Waiting for another install to finish</source>
             <translation>Menunggu penginstalan lain selesai</translation>
+        </message>
+        <message>
+            <source>Turning on 32-bit apps</source>
+            <translation>Mengaktifkan aplikasi 32-bit</translation>
         </message>
     </context>
     <context>

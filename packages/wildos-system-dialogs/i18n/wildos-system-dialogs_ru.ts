@@ -827,19 +827,19 @@
         </message>
         <message>
             <source>Wild OS will restart at %1</source>
-            <translation type="unfinished" />
+            <translation>Wild OS перезагрузится в %1</translation>
         </message>
         <message>
             <source>To finish updating, at the time you chose. Save your work before then.</source>
-            <translation type="unfinished" />
+            <translation>Чтобы завершить обновление, в выбранное вами время. Сохраните работу до этого.</translation>
         </message>
         <message>
             <source>Wild OS will restart in %1 minutes</source>
-            <translation type="unfinished" />
+            <translation>Wild OS перезагрузится через %1 мин</translation>
         </message>
         <message>
             <source>To finish updating, as no one is using the PC. Using it again puts the restart off.</source>
-            <translation type="unfinished" />
+            <translation>Чтобы завершить обновление, так как компьютером никто не пользуется. Если вы снова начнёте работать, перезагрузка отложится.</translation>
         </message>
         <message>
             <source>Restart now</source>
@@ -914,15 +914,15 @@
         </message>
         <message>
             <source>Wild OS will restart in 1 second, as no one is using the PC. Apps with unsaved work will ask to save it first.</source>
-            <translation type="unfinished" />
+            <translation>Wild OS перезагрузится через 1 секунду, так как компьютером никто не пользуется. Приложения с несохранёнными данными сначала предложат их сохранить.</translation>
         </message>
         <message>
             <source>Wild OS will restart in %1 seconds, as no one is using the PC. Apps with unsaved work will ask to save it first.</source>
-            <translation type="unfinished" />
+            <translation>Wild OS перезагрузится через %1 с, так как компьютером никто не пользуется. Приложения с несохранёнными данными сначала предложат их сохранить.</translation>
         </message>
         <message>
             <source>Snooze for:</source>
-            <translation type="unfinished" />
+            <translation>Отложить на:</translation>
         </message>
         <message>
             <source>5 minutes</source>
@@ -938,7 +938,7 @@
         </message>
         <message>
             <source>Snooze for</source>
-            <translation type="unfinished" />
+            <translation>Отложить на</translation>
         </message>
         <message>
             <source>Snooze</source>

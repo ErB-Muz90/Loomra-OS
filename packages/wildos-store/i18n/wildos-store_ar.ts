@@ -277,6 +277,26 @@
             <source>Install from %1 instead</source>
             <translation>التثبيت من %1 بدلًا من ذلك</translation>
         </message>
+        <message>
+            <source>Restart to finish setting up Steam</source>
+            <translation>أعد التشغيل لإنهاء إعداد Steam</translation>
+        </message>
+        <message>
+            <source>Installing Steam from Valve</source>
+            <translation>جارٍ تثبيت Steam من Valve</translation>
+        </message>
+        <message>
+            <source>Steam opens once your PC has restarted with 32-bit apps on.</source>
+            <translation>سيُفتح Steam بعد إعادة تشغيل الكمبيوتر مع تشغيل تطبيقات 32 بت.</translation>
+        </message>
+        <message>
+            <source>Get installs Valve's own Steam and turns on Steam and 32-bit apps, which it needs, all with one password. If 32-bit apps were off, Steam opens after a restart. The Flathub version isn't used, as its sandbox can stop controllers, overlays and games with anti-cheat from working.</source>
+            <translation>يثبّت زر "احصل عليه" إصدار Steam الخاص بـ Valve ويشغّل Steam وتطبيقات 32 بت التي يحتاجها، وكل ذلك بكلمة مرور واحدة. إذا كانت تطبيقات 32 بت متوقفة، فسيُفتح Steam بعد إعادة التشغيل. لا يُستخدم إصدار Flathub، لأن صندوق الحماية الخاص به قد يمنع وحدات التحكم والطبقات والألعاب المزودة بمكافحة الغش من العمل.</translation>
+        </message>
+        <message>
+            <source>Restart now</source>
+            <translation>إعادة التشغيل الآن</translation>
+        </message>
     </context>
     <context>
         <name>BrowsePage</name>
@@ -908,6 +928,18 @@ Keep everything you do.</source>
             <source>Downloading the file</source>
             <translation>جارٍ تنزيل الملف</translation>
         </message>
+        <message>
+            <source>Turning on 32-bit apps</source>
+            <translation>جارٍ تشغيل تطبيقات 32 بت</translation>
+        </message>
+        <message>
+            <source>Installed. Restart your PC before opening it, so the 32-bit apps it needs are on.</source>
+            <translation>تم التثبيت. أعد تشغيل الكمبيوتر قبل فتحه، حتى تعمل تطبيقات 32 بت التي يحتاجها.</translation>
+        </message>
+        <message>
+            <source>Restart now</source>
+            <translation>إعادة التشغيل الآن</translation>
+        </message>
     </context>
     <context>
         <name>FlatpakBackend</name>
@@ -1280,6 +1312,22 @@ Keep everything you do.</source>
             <source>Settings</source>
             <translation>الإعدادات</translation>
         </message>
+        <message>
+            <source>Restart to finish setting up %1</source>
+            <translation>أعد التشغيل لإنهاء إعداد %1</translation>
+        </message>
+        <message>
+            <source>%1 is installed. It needs 32-bit apps, which are on from the next start. Restart now, or later before you open it.</source>
+            <translation>تم تثبيت %1. يحتاج إلى تطبيقات 32 بت، التي تعمل بدءًا من التشغيل التالي. أعد التشغيل الآن، أو لاحقًا قبل أن تفتحه.</translation>
+        </message>
+        <message>
+            <source>Later</source>
+            <translation>لاحقًا</translation>
+        </message>
+        <message>
+            <source>Restart now</source>
+            <translation>إعادة التشغيل الآن</translation>
+        </message>
     </context>
     <context>
         <name>NavItem</name>
@@ -1608,6 +1656,41 @@ Keep everything you do.</source>
         </message>
     </context>
     <context>
+        <name>SteamInstaller</name>
+        <message>
+            <source>Steam needs 32-bit apps, which Strict and Maximum protection keep off. Choose another level in Settings &gt; Privacy and security, then try again.</source>
+            <translation>يحتاج Steam إلى تطبيقات 32 بت، التي تُبقيها الحماية الصارمة والقصوى متوقفة. اختر مستوى آخر في الإعدادات &gt; الخصوصية والأمان، ثم حاول مرة أخرى.</translation>
+        </message>
+        <message>
+            <source>Couldn't reach Valve's download. Check you're online and try again.</source>
+            <translation>تعذر الوصول إلى تنزيل Valve. تحقق من اتصالك بالإنترنت وحاول مرة أخرى.</translation>
+        </message>
+        <message>
+            <source>Valve's download wasn't the Steam package it should be, so nothing was installed. Try again later.</source>
+            <translation>لم يكن تنزيل Valve حزمة Steam المتوقعة، لذلك لم يُثبَّت أي شيء. حاول مرة أخرى لاحقًا.</translation>
+        </message>
+        <message>
+            <source>Steam is installed, but the 32-bit parts it needs couldn't be. Steam asks for them when it first opens.</source>
+            <translation>تم تثبيت Steam، لكن تعذر تثبيت أجزاء 32 بت التي يحتاجها. سيطلبها Steam عند فتحه لأول مرة.</translation>
+        </message>
+        <message>
+            <source>Steam is installed, but 32-bit apps couldn't be turned on. Turn on Steam and 32-bit apps in Settings &gt; Privacy and security.</source>
+            <translation>تم تثبيت Steam، لكن تعذر تشغيل تطبيقات 32 بت. شغّل Steam وتطبيقات 32 بت في الإعدادات &gt; الخصوصية والأمان.</translation>
+        </message>
+        <message>
+            <source>Steam couldn't be installed. Try again in a few minutes.</source>
+            <translation>تعذر تثبيت Steam. حاول مرة أخرى بعد بضع دقائق.</translation>
+        </message>
+        <message>
+            <source>Steam is already being installed.</source>
+            <translation>Steam قيد التثبيت بالفعل.</translation>
+        </message>
+        <message>
+            <source>Installing Steam needs a newer Wild OS. Update in Settings &gt; Updates, then try again.</source>
+            <translation>يحتاج تثبيت Steam إلى إصدار أحدث من Wild OS. حدّث من الإعدادات &gt; التحديثات، ثم حاول مرة أخرى.</translation>
+        </message>
+    </context>
+    <context>
         <name>StoreApp</name>
         <message>
             <source>Every file on this computer</source>
@@ -1848,6 +1931,10 @@ Keep everything you do.</source>
         <message>
             <source>Waiting for another install to finish</source>
             <translation>في انتظار انتهاء تثبيت آخر</translation>
+        </message>
+        <message>
+            <source>Turning on 32-bit apps</source>
+            <translation>جارٍ تشغيل تطبيقات 32 بت</translation>
         </message>
     </context>
     <context>

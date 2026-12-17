@@ -277,6 +277,26 @@
             <source>Install from %1 instead</source>
             <translation>Instalați din %1 în schimb</translation>
         </message>
+        <message>
+            <source>Restart to finish setting up Steam</source>
+            <translation>Reporniți pentru a termina configurarea Steam</translation>
+        </message>
+        <message>
+            <source>Installing Steam from Valve</source>
+            <translation>Se instalează Steam de la Valve</translation>
+        </message>
+        <message>
+            <source>Steam opens once your PC has restarted with 32-bit apps on.</source>
+            <translation>Steam se deschide după ce PC-ul a repornit cu aplicațiile pe 32 de biți activate.</translation>
+        </message>
+        <message>
+            <source>Get installs Valve's own Steam and turns on Steam and 32-bit apps, which it needs, all with one password. If 32-bit apps were off, Steam opens after a restart. The Flathub version isn't used, as its sandbox can stop controllers, overlays and games with anti-cheat from working.</source>
+            <translation>Obține instalează Steam-ul oficial de la Valve și activează Steam și aplicații pe 32 de biți, de care are nevoie, totul cu o singură parolă. Dacă aplicațiile pe 32 de biți erau dezactivate, Steam se deschide după o repornire. Versiunea de pe Flathub nu este folosită, deoarece sandboxul ei poate împiedica funcționarea controlerelor, suprapunerilor și jocurilor cu anti-cheat.</translation>
+        </message>
+        <message>
+            <source>Restart now</source>
+            <translation>Repornire acum</translation>
+        </message>
     </context>
     <context>
         <name>BrowsePage</name>
@@ -908,6 +928,18 @@ Păstrați tot ce faceți.</translation>
             <source>Downloading the file</source>
             <translation>Se descarcă fișierul</translation>
         </message>
+        <message>
+            <source>Turning on 32-bit apps</source>
+            <translation>Se activează aplicațiile pe 32 de biți</translation>
+        </message>
+        <message>
+            <source>Installed. Restart your PC before opening it, so the 32-bit apps it needs are on.</source>
+            <translation>Instalat. Reporniți PC-ul înainte de a-l deschide, ca aplicațiile pe 32 de biți de care are nevoie să fie activate.</translation>
+        </message>
+        <message>
+            <source>Restart now</source>
+            <translation>Repornire acum</translation>
+        </message>
     </context>
     <context>
         <name>FlatpakBackend</name>
@@ -1280,6 +1312,22 @@ Păstrați tot ce faceți.</translation>
             <source>Settings</source>
             <translation>Setări</translation>
         </message>
+        <message>
+            <source>Restart to finish setting up %1</source>
+            <translation>Reporniți pentru a termina configurarea %1</translation>
+        </message>
+        <message>
+            <source>%1 is installed. It needs 32-bit apps, which are on from the next start. Restart now, or later before you open it.</source>
+            <translation>%1 este instalat. Are nevoie de aplicațiile pe 32 de biți, care sunt activate de la următoarea pornire. Reporniți acum sau mai târziu, înainte de a-l deschide.</translation>
+        </message>
+        <message>
+            <source>Later</source>
+            <translation>Mai târziu</translation>
+        </message>
+        <message>
+            <source>Restart now</source>
+            <translation>Repornire acum</translation>
+        </message>
     </context>
     <context>
         <name>NavItem</name>
@@ -1608,6 +1656,41 @@ Păstrați tot ce faceți.</translation>
         </message>
     </context>
     <context>
+        <name>SteamInstaller</name>
+        <message>
+            <source>Steam needs 32-bit apps, which Strict and Maximum protection keep off. Choose another level in Settings &gt; Privacy and security, then try again.</source>
+            <translation>Steam are nevoie de aplicațiile pe 32 de biți, pe care protecția Strictă și Maximă le țin dezactivate. Alegeți alt nivel în Setări &gt; Confidențialitate și securitate, apoi încercați din nou.</translation>
+        </message>
+        <message>
+            <source>Couldn't reach Valve's download. Check you're online and try again.</source>
+            <translation>Descărcarea de la Valve nu a putut fi accesată. Verificați dacă sunteți online și încercați din nou.</translation>
+        </message>
+        <message>
+            <source>Valve's download wasn't the Steam package it should be, so nothing was installed. Try again later.</source>
+            <translation>Descărcarea de la Valve nu era pachetul Steam așteptat, așa că nu s-a instalat nimic. Încercați din nou mai târziu.</translation>
+        </message>
+        <message>
+            <source>Steam is installed, but the 32-bit parts it needs couldn't be. Steam asks for them when it first opens.</source>
+            <translation>Steam este instalat, dar componentele pe 32 de biți de care are nevoie nu au putut fi instalate. Steam le cere la prima deschidere.</translation>
+        </message>
+        <message>
+            <source>Steam is installed, but 32-bit apps couldn't be turned on. Turn on Steam and 32-bit apps in Settings &gt; Privacy and security.</source>
+            <translation>Steam este instalat, dar aplicațiile pe 32 de biți nu au putut fi activate. Activați Steam și aplicații pe 32 de biți în Setări &gt; Confidențialitate și securitate.</translation>
+        </message>
+        <message>
+            <source>Steam couldn't be installed. Try again in a few minutes.</source>
+            <translation>Steam nu a putut fi instalat. Încercați din nou peste câteva minute.</translation>
+        </message>
+        <message>
+            <source>Steam is already being installed.</source>
+            <translation>Steam se instalează deja.</translation>
+        </message>
+        <message>
+            <source>Installing Steam needs a newer Wild OS. Update in Settings &gt; Updates, then try again.</source>
+            <translation>Instalarea Steam necesită un Wild OS mai nou. Actualizați în Setări &gt; Actualizări, apoi încercați din nou.</translation>
+        </message>
+    </context>
+    <context>
         <name>StoreApp</name>
         <message>
             <source>Every file on this computer</source>
@@ -1848,6 +1931,10 @@ Păstrați tot ce faceți.</translation>
         <message>
             <source>Waiting for another install to finish</source>
             <translation>Se așteaptă terminarea altei instalări</translation>
+        </message>
+        <message>
+            <source>Turning on 32-bit apps</source>
+            <translation>Se activează aplicațiile pe 32 de biți</translation>
         </message>
     </context>
     <context>

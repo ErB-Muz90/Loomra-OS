@@ -826,19 +826,19 @@
         </message>
         <message>
             <source>Wild OS will restart at %1</source>
-            <translation type="unfinished" />
+            <translation>Wild OS %1-এ রিস্টার্ট হবে</translation>
         </message>
         <message>
             <source>To finish updating, at the time you chose. Save your work before then.</source>
-            <translation type="unfinished" />
+            <translation>আপডেট শেষ করতে, আপনার বেছে নেওয়া সময়ে। তার আগে আপনার কাজ সংরক্ষণ করুন।</translation>
         </message>
         <message>
             <source>Wild OS will restart in %1 minutes</source>
-            <translation type="unfinished" />
+            <translation>Wild OS %1 মিনিটের মধ্যে রিস্টার্ট হবে</translation>
         </message>
         <message>
             <source>To finish updating, as no one is using the PC. Using it again puts the restart off.</source>
-            <translation type="unfinished" />
+            <translation>আপডেট শেষ করতে, কারণ কেউ পিসি ব্যবহার করছে না। আবার ব্যবহার করলে রিস্টার্ট পিছিয়ে যাবে।</translation>
         </message>
         <message>
             <source>Restart now</source>
@@ -913,15 +913,15 @@
         </message>
         <message>
             <source>Wild OS will restart in 1 second, as no one is using the PC. Apps with unsaved work will ask to save it first.</source>
-            <translation type="unfinished" />
+            <translation>কেউ পিসি ব্যবহার করছে না বলে Wild OS 1 সেকেন্ডের মধ্যে রিস্টার্ট হবে। যে অ্যাপে অসংরক্ষিত কাজ আছে সেগুলো আগে তা সংরক্ষণ করতে বলবে।</translation>
         </message>
         <message>
             <source>Wild OS will restart in %1 seconds, as no one is using the PC. Apps with unsaved work will ask to save it first.</source>
-            <translation type="unfinished" />
+            <translation>কেউ পিসি ব্যবহার করছে না বলে Wild OS %1 সেকেন্ডের মধ্যে রিস্টার্ট হবে। যে অ্যাপে অসংরক্ষিত কাজ আছে সেগুলো আগে তা সংরক্ষণ করতে বলবে।</translation>
         </message>
         <message>
             <source>Snooze for:</source>
-            <translation type="unfinished" />
+            <translation>স্নুজের সময়:</translation>
         </message>
         <message>
             <source>5 minutes</source>
@@ -937,7 +937,7 @@
         </message>
         <message>
             <source>Snooze for</source>
-            <translation type="unfinished" />
+            <translation>স্নুজের সময়</translation>
         </message>
         <message>
             <source>Snooze</source>

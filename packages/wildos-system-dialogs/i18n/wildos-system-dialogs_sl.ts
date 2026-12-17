@@ -828,19 +828,19 @@
         </message>
         <message>
             <source>Wild OS will restart at %1</source>
-            <translation type="unfinished" />
+            <translation>Wild OS se bo znova zagnal ob %1</translation>
         </message>
         <message>
             <source>To finish updating, at the time you chose. Save your work before then.</source>
-            <translation type="unfinished" />
+            <translation>Za dokončanje posodabljanja, ob času, ki ste ga izbrali. Pred tem shranite svoje delo.</translation>
         </message>
         <message>
             <source>Wild OS will restart in %1 minutes</source>
-            <translation type="unfinished" />
+            <translation>Wild OS se bo znova zagnal čez toliko minut: %1</translation>
         </message>
         <message>
             <source>To finish updating, as no one is using the PC. Using it again puts the restart off.</source>
-            <translation type="unfinished" />
+            <translation>Za dokončanje posodabljanja, ker računalnika nihče ne uporablja. Če ga znova začnete uporabljati, se ponovni zagon odloži.</translation>
         </message>
         <message>
             <source>Restart now</source>
@@ -915,15 +915,15 @@
         </message>
         <message>
             <source>Wild OS will restart in 1 second, as no one is using the PC. Apps with unsaved work will ask to save it first.</source>
-            <translation type="unfinished" />
+            <translation>Wild OS se bo znova zagnal čez 1 sekundo, ker računalnika nihče ne uporablja. Aplikacije z neshranjenim delom vas bodo najprej prosile, da ga shranite.</translation>
         </message>
         <message>
             <source>Wild OS will restart in %1 seconds, as no one is using the PC. Apps with unsaved work will ask to save it first.</source>
-            <translation type="unfinished" />
+            <translation>Wild OS se bo znova zagnal čez toliko sekund: %1, ker računalnika nihče ne uporablja. Aplikacije z neshranjenim delom vas bodo najprej prosile, da ga shranite.</translation>
         </message>
         <message>
             <source>Snooze for:</source>
-            <translation type="unfinished" />
+            <translation>Odloži za:</translation>
         </message>
         <message>
             <source>5 minutes</source>
@@ -939,7 +939,7 @@
         </message>
         <message>
             <source>Snooze for</source>
-            <translation type="unfinished" />
+            <translation>Odloži za</translation>
         </message>
         <message>
             <source>Snooze</source>

@@ -830,19 +830,19 @@
         </message>
         <message>
             <source>Wild OS will restart at %1</source>
-            <translation type="unfinished" />
+            <translation>سيعيد Wild OS التشغيل في %1</translation>
         </message>
         <message>
             <source>To finish updating, at the time you chose. Save your work before then.</source>
-            <translation type="unfinished" />
+            <translation>لإنهاء التحديث، في الوقت الذي اخترته. احفظ عملك قبل ذلك.</translation>
         </message>
         <message>
             <source>Wild OS will restart in %1 minutes</source>
-            <translation type="unfinished" />
+            <translation>سيعيد Wild OS التشغيل بعد %1 دقائق</translation>
         </message>
         <message>
             <source>To finish updating, as no one is using the PC. Using it again puts the restart off.</source>
-            <translation type="unfinished" />
+            <translation>لإنهاء التحديث، لأن لا أحد يستخدم الكمبيوتر. استخدامه مرة أخرى يؤجل إعادة التشغيل.</translation>
         </message>
         <message>
             <source>Restart now</source>
@@ -917,15 +917,15 @@
         </message>
         <message>
             <source>Wild OS will restart in 1 second, as no one is using the PC. Apps with unsaved work will ask to save it first.</source>
-            <translation type="unfinished" />
+            <translation>سيعيد Wild OS التشغيل بعد ثانية واحدة، لأن لا أحد يستخدم الكمبيوتر. ستطلب التطبيقات التي بها عمل غير محفوظ حفظه أولًا.</translation>
         </message>
         <message>
             <source>Wild OS will restart in %1 seconds, as no one is using the PC. Apps with unsaved work will ask to save it first.</source>
-            <translation type="unfinished" />
+            <translation>سيعيد Wild OS التشغيل بعد %1 ثوانٍ، لأن لا أحد يستخدم الكمبيوتر. ستطلب التطبيقات التي بها عمل غير محفوظ حفظه أولًا.</translation>
         </message>
         <message>
             <source>Snooze for:</source>
-            <translation type="unfinished" />
+            <translation>غفوة لمدة:</translation>
         </message>
         <message>
             <source>5 minutes</source>
@@ -941,7 +941,7 @@
         </message>
         <message>
             <source>Snooze for</source>
-            <translation type="unfinished" />
+            <translation>غفوة لمدة</translation>
         </message>
         <message>
             <source>Snooze</source>

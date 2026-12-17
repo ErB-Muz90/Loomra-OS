@@ -825,19 +825,19 @@
         </message>
         <message>
             <source>Wild OS will restart at %1</source>
-            <translation type="unfinished" />
+            <translation>Wild OS가 %1에 다시 시작됩니다</translation>
         </message>
         <message>
             <source>To finish updating, at the time you chose. Save your work before then.</source>
-            <translation type="unfinished" />
+            <translation>선택한 시간에 업데이트를 완료합니다. 그 전에 작업을 저장하세요.</translation>
         </message>
         <message>
             <source>Wild OS will restart in %1 minutes</source>
-            <translation type="unfinished" />
+            <translation>Wild OS가 %1분 후 다시 시작됩니다</translation>
         </message>
         <message>
             <source>To finish updating, as no one is using the PC. Using it again puts the restart off.</source>
-            <translation type="unfinished" />
+            <translation>아무도 PC를 사용하지 않으므로 업데이트를 완료합니다. PC를 다시 사용하면 다시 시작이 미뤄집니다.</translation>
         </message>
         <message>
             <source>Restart now</source>
@@ -912,15 +912,15 @@
         </message>
         <message>
             <source>Wild OS will restart in 1 second, as no one is using the PC. Apps with unsaved work will ask to save it first.</source>
-            <translation type="unfinished" />
+            <translation>아무도 PC를 사용하지 않으므로 Wild OS가 1초 후 다시 시작됩니다. 저장하지 않은 작업이 있는 앱은 먼저 저장할지 묻습니다.</translation>
         </message>
         <message>
             <source>Wild OS will restart in %1 seconds, as no one is using the PC. Apps with unsaved work will ask to save it first.</source>
-            <translation type="unfinished" />
+            <translation>아무도 PC를 사용하지 않으므로 Wild OS가 %1초 후 다시 시작됩니다. 저장하지 않은 작업이 있는 앱은 먼저 저장할지 묻습니다.</translation>
         </message>
         <message>
             <source>Snooze for:</source>
-            <translation type="unfinished" />
+            <translation>다시 알림 시간:</translation>
         </message>
         <message>
             <source>5 minutes</source>
@@ -936,7 +936,7 @@
         </message>
         <message>
             <source>Snooze for</source>
-            <translation type="unfinished" />
+            <translation>다시 알림 시간</translation>
         </message>
         <message>
             <source>Snooze</source>

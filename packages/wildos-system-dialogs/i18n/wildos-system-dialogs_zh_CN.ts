@@ -825,19 +825,19 @@
         </message>
         <message>
             <source>Wild OS will restart at %1</source>
-            <translation type="unfinished" />
+            <translation>Wild OS 将在 %1 重启</translation>
         </message>
         <message>
             <source>To finish updating, at the time you chose. Save your work before then.</source>
-            <translation type="unfinished" />
+            <translation>为完成更新，在你选择的时间进行。请在此之前保存你的工作。</translation>
         </message>
         <message>
             <source>Wild OS will restart in %1 minutes</source>
-            <translation type="unfinished" />
+            <translation>Wild OS 将在 %1 分钟后重启</translation>
         </message>
         <message>
             <source>To finish updating, as no one is using the PC. Using it again puts the restart off.</source>
-            <translation type="unfinished" />
+            <translation>为完成更新，因为当前无人使用电脑。再次使用电脑会推迟重启。</translation>
         </message>
         <message>
             <source>Restart now</source>
@@ -912,15 +912,15 @@
         </message>
         <message>
             <source>Wild OS will restart in 1 second, as no one is using the PC. Apps with unsaved work will ask to save it first.</source>
-            <translation type="unfinished" />
+            <translation>由于无人使用电脑，Wild OS 将在 1 秒后重启。有未保存工作的应用会先请你保存。</translation>
         </message>
         <message>
             <source>Wild OS will restart in %1 seconds, as no one is using the PC. Apps with unsaved work will ask to save it first.</source>
-            <translation type="unfinished" />
+            <translation>由于无人使用电脑，Wild OS 将在 %1 秒后重启。有未保存工作的应用会先请你保存。</translation>
         </message>
         <message>
             <source>Snooze for:</source>
-            <translation type="unfinished" />
+            <translation>稍后提醒间隔：</translation>
         </message>
         <message>
             <source>5 minutes</source>
@@ -936,7 +936,7 @@
         </message>
         <message>
             <source>Snooze for</source>
-            <translation type="unfinished" />
+            <translation>稍后提醒间隔</translation>
         </message>
         <message>
             <source>Snooze</source>

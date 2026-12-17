@@ -277,6 +277,26 @@
             <source>Install from %1 instead</source>
             <translation>代わりに %1 からインストール</translation>
         </message>
+        <message>
+            <source>Restart to finish setting up Steam</source>
+            <translation>再起動して Steam のセットアップを完了</translation>
+        </message>
+        <message>
+            <source>Installing Steam from Valve</source>
+            <translation>Valve から Steam をインストールしています</translation>
+        </message>
+        <message>
+            <source>Steam opens once your PC has restarted with 32-bit apps on.</source>
+            <translation>32 ビット アプリをオンにして PC を再起動すると、Steam が開きます。</translation>
+        </message>
+        <message>
+            <source>Get installs Valve's own Steam and turns on Steam and 32-bit apps, which it needs, all with one password. If 32-bit apps were off, Steam opens after a restart. The Flathub version isn't used, as its sandbox can stop controllers, overlays and games with anti-cheat from working.</source>
+            <translation>[入手] を選ぶと、Valve 純正の Steam がインストールされ、Steam に必要な Steam と 32 ビット アプリもオンになります。パスワードの入力は 1 回だけです。32 ビット アプリがオフだった場合、Steam は再起動後に開きます。Flathub 版は使用しません。サンドボックスのせいで、コントローラー、オーバーレイ、アンチチート対応のゲームが動作しなくなることがあるためです。</translation>
+        </message>
+        <message>
+            <source>Restart now</source>
+            <translation>今すぐ再起動</translation>
+        </message>
     </context>
     <context>
         <name>BrowsePage</name>
@@ -908,6 +928,18 @@ Keep everything you do.</source>
             <source>Downloading the file</source>
             <translation>ファイルをダウンロードしています</translation>
         </message>
+        <message>
+            <source>Turning on 32-bit apps</source>
+            <translation>32 ビット アプリをオンにしています</translation>
+        </message>
+        <message>
+            <source>Installed. Restart your PC before opening it, so the 32-bit apps it needs are on.</source>
+            <translation>インストールしました。必要な 32 ビット アプリがオンになるよう、開く前に PC を再起動してください。</translation>
+        </message>
+        <message>
+            <source>Restart now</source>
+            <translation>今すぐ再起動</translation>
+        </message>
     </context>
     <context>
         <name>FlatpakBackend</name>
@@ -1280,6 +1312,22 @@ Keep everything you do.</source>
             <source>Settings</source>
             <translation>設定</translation>
         </message>
+        <message>
+            <source>Restart to finish setting up %1</source>
+            <translation>再起動して %1 のセットアップを完了</translation>
+        </message>
+        <message>
+            <source>%1 is installed. It needs 32-bit apps, which are on from the next start. Restart now, or later before you open it.</source>
+            <translation>%1 をインストールしました。32 ビット アプリが必要で、次回の起動からオンになります。今すぐ再起動するか、開く前に後で再起動してください。</translation>
+        </message>
+        <message>
+            <source>Later</source>
+            <translation>後で</translation>
+        </message>
+        <message>
+            <source>Restart now</source>
+            <translation>今すぐ再起動</translation>
+        </message>
     </context>
     <context>
         <name>NavItem</name>
@@ -1608,6 +1656,41 @@ Keep everything you do.</source>
         </message>
     </context>
     <context>
+        <name>SteamInstaller</name>
+        <message>
+            <source>Steam needs 32-bit apps, which Strict and Maximum protection keep off. Choose another level in Settings &gt; Privacy and security, then try again.</source>
+            <translation>Steam には 32 ビット アプリが必要ですが、[厳格] と [最大] の保護ではオフのままです。[設定] &gt; [プライバシーとセキュリティ] で別のレベルを選んでから、もう一度お試しください。</translation>
+        </message>
+        <message>
+            <source>Couldn't reach Valve's download. Check you're online and try again.</source>
+            <translation>Valve のダウンロードに接続できませんでした。オンラインであることを確認して、もう一度お試しください。</translation>
+        </message>
+        <message>
+            <source>Valve's download wasn't the Steam package it should be, so nothing was installed. Try again later.</source>
+            <translation>Valve からダウンロードしたものが正しい Steam パッケージではなかったため、何もインストールされませんでした。後でもう一度お試しください。</translation>
+        </message>
+        <message>
+            <source>Steam is installed, but the 32-bit parts it needs couldn't be. Steam asks for them when it first opens.</source>
+            <translation>Steam はインストールされましたが、必要な 32 ビットのパーツをインストールできませんでした。Steam の初回起動時に要求されます。</translation>
+        </message>
+        <message>
+            <source>Steam is installed, but 32-bit apps couldn't be turned on. Turn on Steam and 32-bit apps in Settings &gt; Privacy and security.</source>
+            <translation>Steam はインストールされましたが、32 ビット アプリをオンにできませんでした。[設定] &gt; [プライバシーとセキュリティ] で Steam と 32 ビット アプリをオンにしてください。</translation>
+        </message>
+        <message>
+            <source>Steam couldn't be installed. Try again in a few minutes.</source>
+            <translation>Steam をインストールできませんでした。数分後にもう一度お試しください。</translation>
+        </message>
+        <message>
+            <source>Steam is already being installed.</source>
+            <translation>Steam は既にインストール中です。</translation>
+        </message>
+        <message>
+            <source>Installing Steam needs a newer Wild OS. Update in Settings &gt; Updates, then try again.</source>
+            <translation>Steam をインストールするには、新しい Wild OS が必要です。[設定] &gt; [更新プログラム] で更新してから、もう一度お試しください。</translation>
+        </message>
+    </context>
+    <context>
         <name>StoreApp</name>
         <message>
             <source>Every file on this computer</source>
@@ -1848,6 +1931,10 @@ Keep everything you do.</source>
         <message>
             <source>Waiting for another install to finish</source>
             <translation>別のインストールが終わるのを待っています</translation>
+        </message>
+        <message>
+            <source>Turning on 32-bit apps</source>
+            <translation>32 ビット アプリをオンにしています</translation>
         </message>
     </context>
     <context>

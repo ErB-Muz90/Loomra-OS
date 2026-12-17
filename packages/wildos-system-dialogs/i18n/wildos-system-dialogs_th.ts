@@ -825,19 +825,19 @@
         </message>
         <message>
             <source>Wild OS will restart at %1</source>
-            <translation type="unfinished" />
+            <translation>Wild OS จะเริ่มระบบใหม่เวลา %1</translation>
         </message>
         <message>
             <source>To finish updating, at the time you chose. Save your work before then.</source>
-            <translation type="unfinished" />
+            <translation>เพื่ออัปเดตให้เสร็จ ตามเวลาที่คุณเลือก บันทึกงานของคุณก่อนถึงเวลานั้น</translation>
         </message>
         <message>
             <source>Wild OS will restart in %1 minutes</source>
-            <translation type="unfinished" />
+            <translation>Wild OS จะเริ่มระบบใหม่ใน %1 นาที</translation>
         </message>
         <message>
             <source>To finish updating, as no one is using the PC. Using it again puts the restart off.</source>
-            <translation type="unfinished" />
+            <translation>เพื่ออัปเดตให้เสร็จ เนื่องจากไม่มีใครใช้พีซี หากกลับมาใช้อีกครั้ง การเริ่มระบบใหม่จะถูกเลื่อนออกไป</translation>
         </message>
         <message>
             <source>Restart now</source>
@@ -912,15 +912,15 @@
         </message>
         <message>
             <source>Wild OS will restart in 1 second, as no one is using the PC. Apps with unsaved work will ask to save it first.</source>
-            <translation type="unfinished" />
+            <translation>Wild OS จะเริ่มระบบใหม่ใน 1 วินาที เนื่องจากไม่มีใครใช้พีซี แอปที่มีงานที่ยังไม่ได้บันทึกจะขอให้บันทึกก่อน</translation>
         </message>
         <message>
             <source>Wild OS will restart in %1 seconds, as no one is using the PC. Apps with unsaved work will ask to save it first.</source>
-            <translation type="unfinished" />
+            <translation>Wild OS จะเริ่มระบบใหม่ใน %1 วินาที เนื่องจากไม่มีใครใช้พีซี แอปที่มีงานที่ยังไม่ได้บันทึกจะขอให้บันทึกก่อน</translation>
         </message>
         <message>
             <source>Snooze for:</source>
-            <translation type="unfinished" />
+            <translation>เลื่อนการเตือนไป:</translation>
         </message>
         <message>
             <source>5 minutes</source>
@@ -936,7 +936,7 @@
         </message>
         <message>
             <source>Snooze for</source>
-            <translation type="unfinished" />
+            <translation>เลื่อนการเตือนไป</translation>
         </message>
         <message>
             <source>Snooze</source>

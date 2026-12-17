@@ -277,6 +277,26 @@
             <source>Install from %1 instead</source>
             <translation>Инсталиране от %1 вместо това</translation>
         </message>
+        <message>
+            <source>Restart to finish setting up Steam</source>
+            <translation>Рестартирайте, за да завършите настройването на Steam</translation>
+        </message>
+        <message>
+            <source>Installing Steam from Valve</source>
+            <translation>Инсталиране на Steam от Valve</translation>
+        </message>
+        <message>
+            <source>Steam opens once your PC has restarted with 32-bit apps on.</source>
+            <translation>Steam ще се отвори, след като компютърът се рестартира с включени 32-битови приложения.</translation>
+        </message>
+        <message>
+            <source>Get installs Valve's own Steam and turns on Steam and 32-bit apps, which it needs, all with one password. If 32-bit apps were off, Steam opens after a restart. The Flathub version isn't used, as its sandbox can stop controllers, overlays and games with anti-cheat from working.</source>
+            <translation>„Вземане“ инсталира собствения Steam на Valve и включва Steam и 32-битовите приложения, които са му нужни, всичко с една парола. Ако 32-битовите приложения са били изключени, Steam ще се отвори след рестартиране. Версията от Flathub не се използва, тъй като изолираната ѝ среда може да попречи на контролерите, наслагванията и игрите с античийт да работят.</translation>
+        </message>
+        <message>
+            <source>Restart now</source>
+            <translation>Рестартиране сега</translation>
+        </message>
     </context>
     <context>
         <name>BrowsePage</name>
@@ -908,6 +928,18 @@ Keep everything you do.</source>
             <source>Downloading the file</source>
             <translation>Файлът се изтегля</translation>
         </message>
+        <message>
+            <source>Turning on 32-bit apps</source>
+            <translation>Включване на 32-битовите приложения</translation>
+        </message>
+        <message>
+            <source>Installed. Restart your PC before opening it, so the 32-bit apps it needs are on.</source>
+            <translation>Инсталирано. Рестартирайте компютъра, преди да го отворите, за да са включени 32-битовите приложения, от които се нуждае.</translation>
+        </message>
+        <message>
+            <source>Restart now</source>
+            <translation>Рестартиране сега</translation>
+        </message>
     </context>
     <context>
         <name>FlatpakBackend</name>
@@ -1280,6 +1312,22 @@ Keep everything you do.</source>
             <source>Settings</source>
             <translation>Настройки</translation>
         </message>
+        <message>
+            <source>Restart to finish setting up %1</source>
+            <translation>Рестартирайте, за да завършите настройването на %1</translation>
+        </message>
+        <message>
+            <source>%1 is installed. It needs 32-bit apps, which are on from the next start. Restart now, or later before you open it.</source>
+            <translation>%1 е инсталиран. Нужни са му 32-битови приложения, които се включват от следващото стартиране. Рестартирайте сега или по-късно, преди да го отворите.</translation>
+        </message>
+        <message>
+            <source>Later</source>
+            <translation>По-късно</translation>
+        </message>
+        <message>
+            <source>Restart now</source>
+            <translation>Рестартиране сега</translation>
+        </message>
     </context>
     <context>
         <name>NavItem</name>
@@ -1608,6 +1656,41 @@ Keep everything you do.</source>
         </message>
     </context>
     <context>
+        <name>SteamInstaller</name>
+        <message>
+            <source>Steam needs 32-bit apps, which Strict and Maximum protection keep off. Choose another level in Settings &gt; Privacy and security, then try again.</source>
+            <translation>Steam се нуждае от 32-битови приложения, които Строгата и Максималната защита държат изключени. Изберете друго ниво в Настройки &gt; Поверителност и защита и опитайте отново.</translation>
+        </message>
+        <message>
+            <source>Couldn't reach Valve's download. Check you're online and try again.</source>
+            <translation>Изтеглянето от Valve не можа да бъде достигнато. Проверете дали сте онлайн и опитайте отново.</translation>
+        </message>
+        <message>
+            <source>Valve's download wasn't the Steam package it should be, so nothing was installed. Try again later.</source>
+            <translation>Изтеглянето от Valve не беше очакваният пакет на Steam, затова нищо не беше инсталирано. Опитайте отново по-късно.</translation>
+        </message>
+        <message>
+            <source>Steam is installed, but the 32-bit parts it needs couldn't be. Steam asks for them when it first opens.</source>
+            <translation>Steam е инсталиран, но 32-битовите части, които са му нужни, не можаха да бъдат инсталирани. Steam ще ги поиска при първото си отваряне.</translation>
+        </message>
+        <message>
+            <source>Steam is installed, but 32-bit apps couldn't be turned on. Turn on Steam and 32-bit apps in Settings &gt; Privacy and security.</source>
+            <translation>Steam е инсталиран, но 32-битовите приложения не можаха да бъдат включени. Включете Steam и 32-битови приложения в Настройки &gt; Поверителност и защита.</translation>
+        </message>
+        <message>
+            <source>Steam couldn't be installed. Try again in a few minutes.</source>
+            <translation>Steam не можа да бъде инсталиран. Опитайте отново след няколко минути.</translation>
+        </message>
+        <message>
+            <source>Steam is already being installed.</source>
+            <translation>Steam вече се инсталира.</translation>
+        </message>
+        <message>
+            <source>Installing Steam needs a newer Wild OS. Update in Settings &gt; Updates, then try again.</source>
+            <translation>Инсталирането на Steam изисква по-нов Wild OS. Актуализирайте в Настройки &gt; Актуализации и опитайте отново.</translation>
+        </message>
+    </context>
+    <context>
         <name>StoreApp</name>
         <message>
             <source>Every file on this computer</source>
@@ -1848,6 +1931,10 @@ Keep everything you do.</source>
         <message>
             <source>Waiting for another install to finish</source>
             <translation>Изчакване да завърши друга инсталация</translation>
+        </message>
+        <message>
+            <source>Turning on 32-bit apps</source>
+            <translation>Включване на 32-битовите приложения</translation>
         </message>
     </context>
     <context>

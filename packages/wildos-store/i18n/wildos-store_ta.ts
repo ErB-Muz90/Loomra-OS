@@ -277,6 +277,26 @@
             <source>Install from %1 instead</source>
             <translation>அதற்குப் பதிலாக %1 இலிருந்து நிறு</translation>
         </message>
+        <message>
+            <source>Restart to finish setting up Steam</source>
+            <translation>Steam அமைப்பை முடிக்க மறுதொடக்கம் செய்யவும்</translation>
+        </message>
+        <message>
+            <source>Installing Steam from Valve</source>
+            <translation>Valve இலிருந்து Steam ஐ நிறுவுகிறது</translation>
+        </message>
+        <message>
+            <source>Steam opens once your PC has restarted with 32-bit apps on.</source>
+            <translation>32-பிட் பயன்பாடுகள் இயக்கத்தில் உள்ள நிலையில் உங்கள் கணினி மறுதொடக்கம் செய்ததும் Steam திறக்கும்.</translation>
+        </message>
+        <message>
+            <source>Get installs Valve's own Steam and turns on Steam and 32-bit apps, which it needs, all with one password. If 32-bit apps were off, Steam opens after a restart. The Flathub version isn't used, as its sandbox can stop controllers, overlays and games with anti-cheat from working.</source>
+            <translation>பெறு என்பது Valve இன் சொந்த Steam ஐ நிறுவி, அதற்குத் தேவையான Steam மற்றும் 32-பிட் பயன்பாடுகளை இயக்கும், அனைத்தும் ஒரே கடவுச்சொல்லுடன். 32-பிட் பயன்பாடுகள் முடக்கத்தில் இருந்தால், மறுதொடக்கத்திற்குப் பிறகு Steam திறக்கும். Flathub பதிப்பு பயன்படுத்தப்படவில்லை, ஏனெனில் அதன் சாண்ட்பாக்ஸ் கட்டுப்படுத்திகள், மேலடுக்குகள் மற்றும் ஆன்டி-சீட் உள்ள கேம்கள் இயங்குவதைத் தடுக்கலாம்.</translation>
+        </message>
+        <message>
+            <source>Restart now</source>
+            <translation>இப்போது மறுதொடக்கம் செய்</translation>
+        </message>
     </context>
     <context>
         <name>BrowsePage</name>
@@ -908,6 +928,18 @@ Keep everything you do.</source>
             <source>Downloading the file</source>
             <translation>கோப்பு பதிவிறக்கப்படுகிறது</translation>
         </message>
+        <message>
+            <source>Turning on 32-bit apps</source>
+            <translation>32-பிட் பயன்பாடுகளை இயக்குகிறது</translation>
+        </message>
+        <message>
+            <source>Installed. Restart your PC before opening it, so the 32-bit apps it needs are on.</source>
+            <translation>நிறுவப்பட்டது. அதைத் திறப்பதற்கு முன் உங்கள் கணினியை மறுதொடக்கம் செய்யவும், அப்போதுதான் அதற்குத் தேவையான 32-பிட் பயன்பாடுகள் இயக்கத்தில் இருக்கும்.</translation>
+        </message>
+        <message>
+            <source>Restart now</source>
+            <translation>இப்போது மறுதொடக்கம் செய்</translation>
+        </message>
     </context>
     <context>
         <name>FlatpakBackend</name>
@@ -1280,6 +1312,22 @@ Keep everything you do.</source>
             <source>Settings</source>
             <translation>அமைப்புகள்</translation>
         </message>
+        <message>
+            <source>Restart to finish setting up %1</source>
+            <translation>%1 அமைப்பை முடிக்க மறுதொடக்கம் செய்யவும்</translation>
+        </message>
+        <message>
+            <source>%1 is installed. It needs 32-bit apps, which are on from the next start. Restart now, or later before you open it.</source>
+            <translation>%1 நிறுவப்பட்டது. அதற்கு 32-பிட் பயன்பாடுகள் தேவை, அவை அடுத்த தொடக்கத்திலிருந்து இயக்கத்தில் இருக்கும். இப்போதே மறுதொடக்கம் செய்யவும், அல்லது அதைத் திறப்பதற்கு முன் பிறகு செய்யவும்.</translation>
+        </message>
+        <message>
+            <source>Later</source>
+            <translation>பிறகு</translation>
+        </message>
+        <message>
+            <source>Restart now</source>
+            <translation>இப்போது மறுதொடக்கம் செய்</translation>
+        </message>
     </context>
     <context>
         <name>NavItem</name>
@@ -1608,6 +1656,41 @@ Keep everything you do.</source>
         </message>
     </context>
     <context>
+        <name>SteamInstaller</name>
+        <message>
+            <source>Steam needs 32-bit apps, which Strict and Maximum protection keep off. Choose another level in Settings &gt; Privacy and security, then try again.</source>
+            <translation>Steam க்கு 32-பிட் பயன்பாடுகள் தேவை, கடுமையான மற்றும் அதிகபட்சப் பாதுகாப்பு அவற்றை முடக்கி வைக்கும். அமைப்புகள் &gt; தனியுரிமை மற்றும் பாதுகாப்பு என்பதில் வேறொரு நிலையைத் தேர்ந்தெடுத்து, மீண்டும் முயலவும்.</translation>
+        </message>
+        <message>
+            <source>Couldn't reach Valve's download. Check you're online and try again.</source>
+            <translation>Valve இன் பதிவிறக்கத்தை அணுக முடியவில்லை. நீங்கள் இணையத்தில் உள்ளீர்களா எனச் சரிபார்த்து மீண்டும் முயலவும்.</translation>
+        </message>
+        <message>
+            <source>Valve's download wasn't the Steam package it should be, so nothing was installed. Try again later.</source>
+            <translation>Valve இன் பதிவிறக்கம் சரியான Steam தொகுப்பாக இல்லை, எனவே எதுவும் நிறுவப்படவில்லை. பிறகு மீண்டும் முயலவும்.</translation>
+        </message>
+        <message>
+            <source>Steam is installed, but the 32-bit parts it needs couldn't be. Steam asks for them when it first opens.</source>
+            <translation>Steam நிறுவப்பட்டது, ஆனால் அதற்குத் தேவையான 32-பிட் பகுதிகளை நிறுவ முடியவில்லை. Steam முதல் முறை திறக்கும்போது அவற்றைக் கேட்கும்.</translation>
+        </message>
+        <message>
+            <source>Steam is installed, but 32-bit apps couldn't be turned on. Turn on Steam and 32-bit apps in Settings &gt; Privacy and security.</source>
+            <translation>Steam நிறுவப்பட்டது, ஆனால் 32-பிட் பயன்பாடுகளை இயக்க முடியவில்லை. அமைப்புகள் &gt; தனியுரிமை மற்றும் பாதுகாப்பு என்பதில் Steam மற்றும் 32-பிட் பயன்பாடுகளை இயக்கவும்.</translation>
+        </message>
+        <message>
+            <source>Steam couldn't be installed. Try again in a few minutes.</source>
+            <translation>Steam ஐ நிறுவ முடியவில்லை. சில நிமிடங்களில் மீண்டும் முயலவும்.</translation>
+        </message>
+        <message>
+            <source>Steam is already being installed.</source>
+            <translation>Steam ஏற்கெனவே நிறுவப்படுகிறது.</translation>
+        </message>
+        <message>
+            <source>Installing Steam needs a newer Wild OS. Update in Settings &gt; Updates, then try again.</source>
+            <translation>Steam ஐ நிறுவ புதிய Wild OS தேவை. அமைப்புகள் &gt; புதுப்பிப்புகள் என்பதில் புதுப்பித்து, மீண்டும் முயலவும்.</translation>
+        </message>
+    </context>
+    <context>
         <name>StoreApp</name>
         <message>
             <source>Every file on this computer</source>
@@ -1848,6 +1931,10 @@ Keep everything you do.</source>
         <message>
             <source>Waiting for another install to finish</source>
             <translation>மற்றொரு நிறுவல் முடிவதற்காகக் காத்திருக்கிறது</translation>
+        </message>
+        <message>
+            <source>Turning on 32-bit apps</source>
+            <translation>32-பிட் பயன்பாடுகளை இயக்குகிறது</translation>
         </message>
     </context>
     <context>

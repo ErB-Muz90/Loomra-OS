@@ -380,10 +380,6 @@
             <translation>水泵转速不低于</translation>
         </message>
         <message>
-            <source>Full speed in games</source>
-            <translation>游戏中全速运行</translation>
-        </message>
-        <message>
             <source>When a game is running</source>
             <translation>游戏运行时</translation>
         </message>
@@ -394,6 +390,18 @@
         <message>
             <source>These settings are saved to the cooler, so they still apply before you sign in and if Cooler is closed.</source>
             <translation>这些设置会保存到散热器，因此在你登录之前以及 Cooler 关闭时仍然有效。</translation>
+        </message>
+        <message>
+            <source>In games</source>
+            <translation>游戏中</translation>
+        </message>
+        <message>
+            <source>Usual mode</source>
+            <translation>常规模式</translation>
+        </message>
+        <message>
+            <source>Full speed</source>
+            <translation>全速</translation>
         </message>
     </context>
     <context>

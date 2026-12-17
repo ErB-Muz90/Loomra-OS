@@ -826,19 +826,19 @@
         </message>
         <message>
             <source>Wild OS will restart at %1</source>
-            <translation type="unfinished" />
+            <translation>Wild OS start om %1 opnieuw op</translation>
         </message>
         <message>
             <source>To finish updating, at the time you chose. Save your work before then.</source>
-            <translation type="unfinished" />
+            <translation>Om het bijwerken af te ronden, op het tijdstip dat je hebt gekozen. Sla je werk voor die tijd op.</translation>
         </message>
         <message>
             <source>Wild OS will restart in %1 minutes</source>
-            <translation type="unfinished" />
+            <translation>Wild OS start over %1 minuten opnieuw op</translation>
         </message>
         <message>
             <source>To finish updating, as no one is using the PC. Using it again puts the restart off.</source>
-            <translation type="unfinished" />
+            <translation>Om het bijwerken af te ronden, omdat niemand de pc gebruikt. Als je hem weer gebruikt, wordt het opnieuw opstarten uitgesteld.</translation>
         </message>
         <message>
             <source>Restart now</source>
@@ -913,15 +913,15 @@
         </message>
         <message>
             <source>Wild OS will restart in 1 second, as no one is using the PC. Apps with unsaved work will ask to save it first.</source>
-            <translation type="unfinished" />
+            <translation>Wild OS start over 1 seconde opnieuw op, omdat niemand de pc gebruikt. Apps met niet-opgeslagen werk vragen eerst of je het wilt opslaan.</translation>
         </message>
         <message>
             <source>Wild OS will restart in %1 seconds, as no one is using the PC. Apps with unsaved work will ask to save it first.</source>
-            <translation type="unfinished" />
+            <translation>Wild OS start over %1 seconden opnieuw op, omdat niemand de pc gebruikt. Apps met niet-opgeslagen werk vragen eerst of je het wilt opslaan.</translation>
         </message>
         <message>
             <source>Snooze for:</source>
-            <translation type="unfinished" />
+            <translation>Uitstellen voor:</translation>
         </message>
         <message>
             <source>5 minutes</source>
@@ -937,7 +937,7 @@
         </message>
         <message>
             <source>Snooze for</source>
-            <translation type="unfinished" />
+            <translation>Uitstellen voor</translation>
         </message>
         <message>
             <source>Snooze</source>

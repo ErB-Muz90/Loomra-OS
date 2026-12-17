@@ -3552,7 +3552,7 @@
         </message>
         <message>
             <source>Install Steam first. The Store takes you to Valve's download.</source>
-            <translation type="unfinished" />
+            <translation>Előbb telepítse a Steamet. A Store a Valve letöltéséhez viszi.</translation>
         </message>
     </context>
     <context>
@@ -6775,7 +6775,7 @@
         </message>
         <message>
             <source>Frame rate, frame time, and processor and graphics readings, in Vulkan and Proton games. Install Steam first: Get it in the Store, which also turns on 32-bit apps. This switch works as soon as Steam is installed.</source>
-            <translation type="unfinished" />
+            <translation>Képkockasebesség, képkockaidő, valamint processzor- és grafikus mérések Vulkan- és Proton-játékokban. Előbb telepítse a Steamet: töltse le a Store-ból, amely a 32 bites alkalmazásokat is bekapcsolja. Ez a kapcsoló azonnal működik, amint a Steam telepítve van.</translation>
         </message>
     </context>
     <context>
@@ -6822,7 +6822,7 @@
         </message>
         <message>
             <source>Runs a game in a window of its own size: upscale an older game to your screen, or give it a resolution or frame rate cap of its own. Install Steam first: Get it in the Store, which also turns on 32-bit apps. This switch works as soon as Steam is installed.</source>
-            <translation type="unfinished" />
+            <translation>Saját méretű ablakban futtatja a játékot: egy régebbi játékot a képernyőhöz nagyíthat, vagy saját felbontást és képkockasebesség-korlátot adhat neki. Előbb telepítse a Steamet: töltse le a Store-ból, amely a 32 bites alkalmazásokat is bekapcsolja. Ez a kapcsoló azonnal működik, amint a Steam telepítve van.</translation>
         </message>
     </context>
     <context>
@@ -14869,11 +14869,11 @@
         </message>
         <message>
             <source>Screen lock</source>
-            <translation type="unfinished">Képernyőzár</translation>
+            <translation>Képernyőzár</translation>
         </message>
         <message>
             <source>When the screen locks and asks for your password</source>
-            <translation type="unfinished" />
+            <translation>Mikor zárolódik a képernyő, és mikor kéri a jelszavát</translation>
         </message>
     </context>
     <context>
@@ -21858,7 +21858,7 @@
         </message>
         <message>
             <source>Restart when no one is using the PC</source>
-            <translation type="unfinished" />
+            <translation>Újraindítás, amikor senki sem használja a gépet</translation>
         </message>
     </context>
     <context>

@@ -277,6 +277,26 @@
             <source>Install from %1 instead</source>
             <translation>Tā vietā instalēt no %1</translation>
         </message>
+        <message>
+            <source>Restart to finish setting up Steam</source>
+            <translation>Restartējiet, lai pabeigtu Steam iestatīšanu</translation>
+        </message>
+        <message>
+            <source>Installing Steam from Valve</source>
+            <translation>Notiek Steam instalēšana no Valve</translation>
+        </message>
+        <message>
+            <source>Steam opens once your PC has restarted with 32-bit apps on.</source>
+            <translation>Steam atvērsies, kad dators būs restartēts ar ieslēgtām 32 bitu lietotnēm.</translation>
+        </message>
+        <message>
+            <source>Get installs Valve's own Steam and turns on Steam and 32-bit apps, which it needs, all with one password. If 32-bit apps were off, Steam opens after a restart. The Flathub version isn't used, as its sandbox can stop controllers, overlays and games with anti-cheat from working.</source>
+            <translation>Iegūt instalē paša Valve Steam un ieslēdz tam nepieciešamās Steam un 32 bitu lietotnes, un tas viss ar vienu paroli. Ja 32 bitu lietotnes bija izslēgtas, Steam atvērsies pēc restartēšanas. Flathub versija netiek izmantota, jo tās izolācija var traucēt darboties kontrolleriem, pārklājumiem un spēlēm ar anti-cheat.</translation>
+        </message>
+        <message>
+            <source>Restart now</source>
+            <translation>Restartēt tagad</translation>
+        </message>
     </context>
     <context>
         <name>BrowsePage</name>
@@ -908,6 +928,18 @@ Paturiet visu, ko darāt.</translation>
             <source>Downloading the file</source>
             <translation>Lejupielādē failu</translation>
         </message>
+        <message>
+            <source>Turning on 32-bit apps</source>
+            <translation>Tiek ieslēgtas 32 bitu lietotnes</translation>
+        </message>
+        <message>
+            <source>Installed. Restart your PC before opening it, so the 32-bit apps it needs are on.</source>
+            <translation>Instalēts. Pirms atvēršanas restartējiet datoru, lai būtu ieslēgtas tai nepieciešamās 32 bitu lietotnes.</translation>
+        </message>
+        <message>
+            <source>Restart now</source>
+            <translation>Restartēt tagad</translation>
+        </message>
     </context>
     <context>
         <name>FlatpakBackend</name>
@@ -1280,6 +1312,22 @@ Paturiet visu, ko darāt.</translation>
             <source>Settings</source>
             <translation>Iestatījumi</translation>
         </message>
+        <message>
+            <source>Restart to finish setting up %1</source>
+            <translation>Restartējiet, lai pabeigtu %1 iestatīšanu</translation>
+        </message>
+        <message>
+            <source>%1 is installed. It needs 32-bit apps, which are on from the next start. Restart now, or later before you open it.</source>
+            <translation>%1 ir instalēta. Tai nepieciešamas 32 bitu lietotnes, kas būs ieslēgtas no nākamās palaišanas. Restartējiet tagad vai vēlāk, pirms to atverat.</translation>
+        </message>
+        <message>
+            <source>Later</source>
+            <translation>Vēlāk</translation>
+        </message>
+        <message>
+            <source>Restart now</source>
+            <translation>Restartēt tagad</translation>
+        </message>
     </context>
     <context>
         <name>NavItem</name>
@@ -1608,6 +1656,41 @@ Paturiet visu, ko darāt.</translation>
         </message>
     </context>
     <context>
+        <name>SteamInstaller</name>
+        <message>
+            <source>Steam needs 32-bit apps, which Strict and Maximum protection keep off. Choose another level in Settings &gt; Privacy and security, then try again.</source>
+            <translation>Steam nepieciešamas 32 bitu lietotnes, ko stingrā un maksimālā aizsardzība izslēdz. Izvēlieties citu līmeni sadaļā Iestatījumi &gt; Konfidencialitāte un drošība un mēģiniet vēlreiz.</translation>
+        </message>
+        <message>
+            <source>Couldn't reach Valve's download. Check you're online and try again.</source>
+            <translation>Neizdevās piekļūt Valve lejupielādei. Pārbaudiet, vai esat tiešsaistē, un mēģiniet vēlreiz.</translation>
+        </message>
+        <message>
+            <source>Valve's download wasn't the Steam package it should be, so nothing was installed. Try again later.</source>
+            <translation>Valve lejupielāde nebija pareizā Steam pakotne, tāpēc nekas netika instalēts. Mēģiniet vēlreiz vēlāk.</translation>
+        </message>
+        <message>
+            <source>Steam is installed, but the 32-bit parts it needs couldn't be. Steam asks for them when it first opens.</source>
+            <translation>Steam ir instalēts, bet tam nepieciešamās 32 bitu daļas nevarēja instalēt. Steam tās pieprasīs, kad pirmo reizi tiks atvērts.</translation>
+        </message>
+        <message>
+            <source>Steam is installed, but 32-bit apps couldn't be turned on. Turn on Steam and 32-bit apps in Settings &gt; Privacy and security.</source>
+            <translation>Steam ir instalēts, bet 32 bitu lietotnes nevarēja ieslēgt. Ieslēdziet Steam un 32 bitu lietotnes sadaļā Iestatījumi &gt; Konfidencialitāte un drošība.</translation>
+        </message>
+        <message>
+            <source>Steam couldn't be installed. Try again in a few minutes.</source>
+            <translation>Steam nevarēja instalēt. Mēģiniet vēlreiz pēc dažām minūtēm.</translation>
+        </message>
+        <message>
+            <source>Steam is already being installed.</source>
+            <translation>Steam jau tiek instalēts.</translation>
+        </message>
+        <message>
+            <source>Installing Steam needs a newer Wild OS. Update in Settings &gt; Updates, then try again.</source>
+            <translation>Lai instalētu Steam, nepieciešama jaunāka Wild OS. Atjauniniet sadaļā Iestatījumi &gt; Atjauninājumi un mēģiniet vēlreiz.</translation>
+        </message>
+    </context>
+    <context>
         <name>StoreApp</name>
         <message>
             <source>Every file on this computer</source>
@@ -1848,6 +1931,10 @@ Paturiet visu, ko darāt.</translation>
         <message>
             <source>Waiting for another install to finish</source>
             <translation>Gaida, kamēr beigsies cita instalēšana</translation>
+        </message>
+        <message>
+            <source>Turning on 32-bit apps</source>
+            <translation>Tiek ieslēgtas 32 bitu lietotnes</translation>
         </message>
     </context>
     <context>

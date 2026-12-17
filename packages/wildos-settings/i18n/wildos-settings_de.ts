@@ -3555,7 +3555,7 @@
         </message>
         <message>
             <source>Install Steam first. The Store takes you to Valve's download.</source>
-            <translation type="unfinished" />
+            <translation>Installieren Sie zuerst Steam. Der Store führt Sie zum Download von Valve.</translation>
         </message>
     </context>
     <context>
@@ -6778,7 +6778,7 @@
         </message>
         <message>
             <source>Frame rate, frame time, and processor and graphics readings, in Vulkan and Proton games. Install Steam first: Get it in the Store, which also turns on 32-bit apps. This switch works as soon as Steam is installed.</source>
-            <translation type="unfinished" />
+            <translation>Bildrate, Frame-Zeit sowie Prozessor- und Grafikwerte in Vulkan- und Proton-Spielen. Installieren Sie zuerst Steam: Laden Sie es im Store, der dabei auch 32-Bit-Apps einschaltet. Dieser Schalter funktioniert, sobald Steam installiert ist.</translation>
         </message>
     </context>
     <context>
@@ -6825,7 +6825,7 @@
         </message>
         <message>
             <source>Runs a game in a window of its own size: upscale an older game to your screen, or give it a resolution or frame rate cap of its own. Install Steam first: Get it in the Store, which also turns on 32-bit apps. This switch works as soon as Steam is installed.</source>
-            <translation type="unfinished" />
+            <translation>Führt ein Spiel in einem Fenster mit eigener Größe aus: ältere Spiele auf den Bildschirm hochskalieren oder ihnen eine eigene Auflösung oder Bildratenbegrenzung geben. Installieren Sie zuerst Steam: Laden Sie es im Store, der dabei auch 32-Bit-Apps einschaltet. Dieser Schalter funktioniert, sobald Steam installiert ist.</translation>
         </message>
     </context>
     <context>
@@ -14881,11 +14881,11 @@
         </message>
         <message>
             <source>Screen lock</source>
-            <translation type="unfinished">Bildschirmsperre</translation>
+            <translation>Bildschirmsperre</translation>
         </message>
         <message>
             <source>When the screen locks and asks for your password</source>
-            <translation type="unfinished" />
+            <translation>Wann der Bildschirm sperrt und nach Ihrem Kennwort fragt</translation>
         </message>
     </context>
     <context>
@@ -21872,7 +21872,7 @@
         </message>
         <message>
             <source>Restart when no one is using the PC</source>
-            <translation type="unfinished" />
+            <translation>Neu starten, wenn niemand den PC verwendet</translation>
         </message>
     </context>
     <context>

@@ -277,6 +277,26 @@
             <source>Install from %1 instead</source>
             <translation>Asenna sen sijaan lähteestä %1</translation>
         </message>
+        <message>
+            <source>Restart to finish setting up Steam</source>
+            <translation>Viimeistele Steamin käyttöönotto käynnistämällä uudelleen</translation>
+        </message>
+        <message>
+            <source>Installing Steam from Valve</source>
+            <translation>Asennetaan Steam Valvelta</translation>
+        </message>
+        <message>
+            <source>Steam opens once your PC has restarted with 32-bit apps on.</source>
+            <translation>Steam avautuu, kun tietokone on käynnistynyt uudelleen 32-bittiset sovellukset käytössä.</translation>
+        </message>
+        <message>
+            <source>Get installs Valve's own Steam and turns on Steam and 32-bit apps, which it needs, all with one password. If 32-bit apps were off, Steam opens after a restart. The Flathub version isn't used, as its sandbox can stop controllers, overlays and games with anti-cheat from working.</source>
+            <translation>Hanki asentaa Valven oman Steamin ja ottaa käyttöön Steamin ja 32-bittiset sovellukset, joita se tarvitsee, kaiken yhdellä salasanalla. Jos 32-bittiset sovellukset olivat pois käytöstä, Steam avautuu uudelleenkäynnistyksen jälkeen. Flathub-versiota ei käytetä, koska sen hiekkalaatikko voi estää ohjaimia, peittokuvia ja huijauksenestoa käyttäviä pelejä toimimasta.</translation>
+        </message>
+        <message>
+            <source>Restart now</source>
+            <translation>Käynnistä uudelleen nyt</translation>
+        </message>
     </context>
     <context>
         <name>BrowsePage</name>
@@ -908,6 +928,18 @@ Säilytä kaikki, mitä teet.</translation>
             <source>Downloading the file</source>
             <translation>Ladataan tiedostoa</translation>
         </message>
+        <message>
+            <source>Turning on 32-bit apps</source>
+            <translation>Otetaan käyttöön 32-bittiset sovellukset</translation>
+        </message>
+        <message>
+            <source>Installed. Restart your PC before opening it, so the 32-bit apps it needs are on.</source>
+            <translation>Asennettu. Käynnistä tietokone uudelleen ennen kuin avaat sen, jotta sen tarvitsemat 32-bittiset sovellukset ovat käytössä.</translation>
+        </message>
+        <message>
+            <source>Restart now</source>
+            <translation>Käynnistä uudelleen nyt</translation>
+        </message>
     </context>
     <context>
         <name>FlatpakBackend</name>
@@ -1280,6 +1312,22 @@ Säilytä kaikki, mitä teet.</translation>
             <source>Settings</source>
             <translation>Asetukset</translation>
         </message>
+        <message>
+            <source>Restart to finish setting up %1</source>
+            <translation>Viimeistele sovelluksen %1 käyttöönotto käynnistämällä uudelleen</translation>
+        </message>
+        <message>
+            <source>%1 is installed. It needs 32-bit apps, which are on from the next start. Restart now, or later before you open it.</source>
+            <translation>%1 on asennettu. Se tarvitsee 32-bittiset sovellukset, jotka ovat käytössä seuraavasta käynnistyksestä alkaen. Käynnistä uudelleen nyt tai myöhemmin ennen kuin avaat sen.</translation>
+        </message>
+        <message>
+            <source>Later</source>
+            <translation>Myöhemmin</translation>
+        </message>
+        <message>
+            <source>Restart now</source>
+            <translation>Käynnistä uudelleen nyt</translation>
+        </message>
     </context>
     <context>
         <name>NavItem</name>
@@ -1608,6 +1656,41 @@ Säilytä kaikki, mitä teet.</translation>
         </message>
     </context>
     <context>
+        <name>SteamInstaller</name>
+        <message>
+            <source>Steam needs 32-bit apps, which Strict and Maximum protection keep off. Choose another level in Settings &gt; Privacy and security, then try again.</source>
+            <translation>Steam tarvitsee 32-bittiset sovellukset, jotka Tiukka ja Maksimaalinen suojaus pitävät pois käytöstä. Valitse toinen taso kohdassa Asetukset &gt; Tietosuoja ja suojaus ja yritä sitten uudelleen.</translation>
+        </message>
+        <message>
+            <source>Couldn't reach Valve's download. Check you're online and try again.</source>
+            <translation>Valven latausta ei tavoitettu. Tarkista, että olet verkossa, ja yritä uudelleen.</translation>
+        </message>
+        <message>
+            <source>Valve's download wasn't the Steam package it should be, so nothing was installed. Try again later.</source>
+            <translation>Valven lataus ei ollut oikea Steam-paketti, joten mitään ei asennettu. Yritä myöhemmin uudelleen.</translation>
+        </message>
+        <message>
+            <source>Steam is installed, but the 32-bit parts it needs couldn't be. Steam asks for them when it first opens.</source>
+            <translation>Steam on asennettu, mutta sen tarvitsemia 32-bittisiä osia ei voitu asentaa. Steam pyytää niitä, kun se avataan ensimmäisen kerran.</translation>
+        </message>
+        <message>
+            <source>Steam is installed, but 32-bit apps couldn't be turned on. Turn on Steam and 32-bit apps in Settings &gt; Privacy and security.</source>
+            <translation>Steam on asennettu, mutta 32-bittisiä sovelluksia ei voitu ottaa käyttöön. Ota Steam ja 32-bittiset sovellukset käyttöön kohdassa Asetukset &gt; Tietosuoja ja suojaus.</translation>
+        </message>
+        <message>
+            <source>Steam couldn't be installed. Try again in a few minutes.</source>
+            <translation>Steamia ei voitu asentaa. Yritä uudelleen muutaman minuutin kuluttua.</translation>
+        </message>
+        <message>
+            <source>Steam is already being installed.</source>
+            <translation>Steamia asennetaan jo.</translation>
+        </message>
+        <message>
+            <source>Installing Steam needs a newer Wild OS. Update in Settings &gt; Updates, then try again.</source>
+            <translation>Steamin asentaminen vaatii uudemman Wild OS:n. Päivitä kohdassa Asetukset &gt; Päivitykset ja yritä sitten uudelleen.</translation>
+        </message>
+    </context>
+    <context>
         <name>StoreApp</name>
         <message>
             <source>Every file on this computer</source>
@@ -1848,6 +1931,10 @@ Säilytä kaikki, mitä teet.</translation>
         <message>
             <source>Waiting for another install to finish</source>
             <translation>Odotetaan toisen asennuksen valmistumista</translation>
+        </message>
+        <message>
+            <source>Turning on 32-bit apps</source>
+            <translation>Otetaan käyttöön 32-bittiset sovellukset</translation>
         </message>
     </context>
     <context>

@@ -3555,7 +3555,7 @@
         </message>
         <message>
             <source>Install Steam first. The Store takes you to Valve's download.</source>
-            <translation type="unfinished" />
+            <translation>Εγκαταστήστε πρώτα το Steam. Το Store σας μεταφέρει στη λήψη της Valve.</translation>
         </message>
     </context>
     <context>
@@ -6778,7 +6778,7 @@
         </message>
         <message>
             <source>Frame rate, frame time, and processor and graphics readings, in Vulkan and Proton games. Install Steam first: Get it in the Store, which also turns on 32-bit apps. This switch works as soon as Steam is installed.</source>
-            <translation type="unfinished" />
+            <translation>Ρυθμός καρέ, χρόνος καρέ και ενδείξεις επεξεργαστή και γραφικών, σε παιχνίδια Vulkan και Proton. Εγκαταστήστε πρώτα το Steam: αποκτήστε το από το Store, το οποίο ενεργοποιεί επίσης τις εφαρμογές 32 bit. Αυτός ο διακόπτης λειτουργεί μόλις εγκατασταθεί το Steam.</translation>
         </message>
     </context>
     <context>
@@ -6825,7 +6825,7 @@
         </message>
         <message>
             <source>Runs a game in a window of its own size: upscale an older game to your screen, or give it a resolution or frame rate cap of its own. Install Steam first: Get it in the Store, which also turns on 32-bit apps. This switch works as soon as Steam is installed.</source>
-            <translation type="unfinished" />
+            <translation>Εκτελεί ένα παιχνίδι σε παράθυρο με δικό του μέγεθος: μεγεθύνετε ένα παλαιότερο παιχνίδι στην οθόνη σας ή δώστε του δική του ανάλυση ή όριο καρέ. Εγκαταστήστε πρώτα το Steam: αποκτήστε το από το Store, το οποίο ενεργοποιεί επίσης τις εφαρμογές 32 bit. Αυτός ο διακόπτης λειτουργεί μόλις εγκατασταθεί το Steam.</translation>
         </message>
     </context>
     <context>
@@ -14881,11 +14881,11 @@
         </message>
         <message>
             <source>Screen lock</source>
-            <translation type="unfinished">Κλείδωμα οθόνης</translation>
+            <translation>Κλείδωμα οθόνης</translation>
         </message>
         <message>
             <source>When the screen locks and asks for your password</source>
-            <translation type="unfinished" />
+            <translation>Πότε κλειδώνει η οθόνη και ζητά τον κωδικό πρόσβασής σας</translation>
         </message>
     </context>
     <context>
@@ -21872,7 +21872,7 @@
         </message>
         <message>
             <source>Restart when no one is using the PC</source>
-            <translation type="unfinished" />
+            <translation>Επανεκκίνηση όταν κανείς δεν χρησιμοποιεί τον υπολογιστή</translation>
         </message>
     </context>
     <context>

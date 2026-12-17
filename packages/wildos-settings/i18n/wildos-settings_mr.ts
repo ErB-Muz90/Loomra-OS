@@ -3555,7 +3555,7 @@
         </message>
         <message>
             <source>Install Steam first. The Store takes you to Valve's download.</source>
-            <translation type="unfinished" />
+            <translation>आधी Steam इंस्टॉल करा. Store तुम्हाला Valve च्या डाउनलोडवर घेऊन जाते.</translation>
         </message>
     </context>
     <context>
@@ -6778,7 +6778,7 @@
         </message>
         <message>
             <source>Frame rate, frame time, and processor and graphics readings, in Vulkan and Proton games. Install Steam first: Get it in the Store, which also turns on 32-bit apps. This switch works as soon as Steam is installed.</source>
-            <translation type="unfinished" />
+            <translation>Vulkan आणि Proton गेम्समध्ये फ्रेम रेट, फ्रेम टाइम, आणि प्रोसेसर व ग्राफिक्स रीडिंग्ज. आधी Steam इंस्टॉल करा: ते Store मधून मिळवा, जे 32-बिट ॲप्सही चालू करते. Steam इंस्टॉल होताच हे स्विच काम करते.</translation>
         </message>
     </context>
     <context>
@@ -6825,7 +6825,7 @@
         </message>
         <message>
             <source>Runs a game in a window of its own size: upscale an older game to your screen, or give it a resolution or frame rate cap of its own. Install Steam first: Get it in the Store, which also turns on 32-bit apps. This switch works as soon as Steam is installed.</source>
-            <translation type="unfinished" />
+            <translation>गेम त्याच्या स्वतःच्या आकाराच्या विंडोमध्ये चालवते: जुना गेम तुमच्या स्क्रीनएवढा मोठा करा, किंवा त्याला स्वतःचे रिझोल्यूशन किंवा फ्रेम रेट मर्यादा द्या. आधी Steam इंस्टॉल करा: ते Store मधून मिळवा, जे 32-बिट ॲप्सही चालू करते. Steam इंस्टॉल होताच हे स्विच काम करते.</translation>
         </message>
     </context>
     <context>
@@ -14881,11 +14881,11 @@
         </message>
         <message>
             <source>Screen lock</source>
-            <translation type="unfinished">स्क्रीन लॉक</translation>
+            <translation>स्क्रीन लॉक</translation>
         </message>
         <message>
             <source>When the screen locks and asks for your password</source>
-            <translation type="unfinished" />
+            <translation>स्क्रीन केव्हा लॉक होते आणि तुमचा पासवर्ड विचारते</translation>
         </message>
     </context>
     <context>
@@ -21872,7 +21872,7 @@
         </message>
         <message>
             <source>Restart when no one is using the PC</source>
-            <translation type="unfinished" />
+            <translation>PC कोणीही वापरत नसताना रीस्टार्ट करा</translation>
         </message>
     </context>
     <context>

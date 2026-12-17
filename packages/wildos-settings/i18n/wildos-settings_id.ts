@@ -3552,7 +3552,7 @@
         </message>
         <message>
             <source>Install Steam first. The Store takes you to Valve's download.</source>
-            <translation type="unfinished" />
+            <translation>Instal Steam terlebih dahulu. Store akan membawa Anda ke unduhan Valve.</translation>
         </message>
     </context>
     <context>
@@ -6775,7 +6775,7 @@
         </message>
         <message>
             <source>Frame rate, frame time, and processor and graphics readings, in Vulkan and Proton games. Install Steam first: Get it in the Store, which also turns on 32-bit apps. This switch works as soon as Steam is installed.</source>
-            <translation type="unfinished" />
+            <translation>Frame rate, frame time, serta pembacaan prosesor dan grafis, di game Vulkan dan Proton. Instal Steam terlebih dahulu: Dapatkan di Store, yang juga mengaktifkan aplikasi 32-bit. Sakelar ini langsung berfungsi begitu Steam terinstal.</translation>
         </message>
     </context>
     <context>
@@ -6822,7 +6822,7 @@
         </message>
         <message>
             <source>Runs a game in a window of its own size: upscale an older game to your screen, or give it a resolution or frame rate cap of its own. Install Steam first: Get it in the Store, which also turns on 32-bit apps. This switch works as soon as Steam is installed.</source>
-            <translation type="unfinished" />
+            <translation>Menjalankan game dalam jendela berukuran sendiri: perbesar game lama ke layar Anda, atau beri resolusi atau batas frame rate sendiri. Instal Steam terlebih dahulu: Dapatkan di Store, yang juga mengaktifkan aplikasi 32-bit. Sakelar ini langsung berfungsi begitu Steam terinstal.</translation>
         </message>
     </context>
     <context>
@@ -14869,11 +14869,11 @@
         </message>
         <message>
             <source>Screen lock</source>
-            <translation type="unfinished">Kunci layar</translation>
+            <translation>Kunci layar</translation>
         </message>
         <message>
             <source>When the screen locks and asks for your password</source>
-            <translation type="unfinished">Saat layar terkunci dan meminta kata sandi Anda</translation>
+            <translation>Kapan layar terkunci dan meminta kata sandi Anda</translation>
         </message>
     </context>
     <context>
@@ -21858,7 +21858,7 @@
         </message>
         <message>
             <source>Restart when no one is using the PC</source>
-            <translation type="unfinished" />
+            <translation>Mulai ulang saat tidak ada yang memakai PC</translation>
         </message>
     </context>
     <context>

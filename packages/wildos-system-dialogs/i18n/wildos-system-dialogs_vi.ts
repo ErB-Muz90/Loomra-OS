@@ -825,19 +825,19 @@
         </message>
         <message>
             <source>Wild OS will restart at %1</source>
-            <translation type="unfinished" />
+            <translation>Wild OS sẽ khởi động lại lúc %1</translation>
         </message>
         <message>
             <source>To finish updating, at the time you chose. Save your work before then.</source>
-            <translation type="unfinished" />
+            <translation>Để hoàn tất cập nhật, vào thời điểm bạn đã chọn. Hãy lưu công việc trước lúc đó.</translation>
         </message>
         <message>
             <source>Wild OS will restart in %1 minutes</source>
-            <translation type="unfinished" />
+            <translation>Wild OS sẽ khởi động lại sau %1 phút</translation>
         </message>
         <message>
             <source>To finish updating, as no one is using the PC. Using it again puts the restart off.</source>
-            <translation type="unfinished" />
+            <translation>Để hoàn tất cập nhật, vì không ai đang dùng PC. Dùng lại PC sẽ hoãn việc khởi động lại.</translation>
         </message>
         <message>
             <source>Restart now</source>
@@ -912,15 +912,15 @@
         </message>
         <message>
             <source>Wild OS will restart in 1 second, as no one is using the PC. Apps with unsaved work will ask to save it first.</source>
-            <translation type="unfinished" />
+            <translation>Wild OS sẽ khởi động lại sau 1 giây, vì không ai đang dùng PC. Ứng dụng có công việc chưa lưu sẽ yêu cầu lưu trước.</translation>
         </message>
         <message>
             <source>Wild OS will restart in %1 seconds, as no one is using the PC. Apps with unsaved work will ask to save it first.</source>
-            <translation type="unfinished" />
+            <translation>Wild OS sẽ khởi động lại sau %1 giây, vì không ai đang dùng PC. Ứng dụng có công việc chưa lưu sẽ yêu cầu lưu trước.</translation>
         </message>
         <message>
             <source>Snooze for:</source>
-            <translation type="unfinished" />
+            <translation>Báo lại sau:</translation>
         </message>
         <message>
             <source>5 minutes</source>
@@ -936,7 +936,7 @@
         </message>
         <message>
             <source>Snooze for</source>
-            <translation type="unfinished" />
+            <translation>Báo lại sau</translation>
         </message>
         <message>
             <source>Snooze</source>

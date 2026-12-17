@@ -277,6 +277,26 @@
             <source>Install from %1 instead</source>
             <translation>Místo toho nainstalovat z %1</translation>
         </message>
+        <message>
+            <source>Restart to finish setting up Steam</source>
+            <translation>Dokončete nastavení Steamu restartováním</translation>
+        </message>
+        <message>
+            <source>Installing Steam from Valve</source>
+            <translation>Instalace Steamu od Valve</translation>
+        </message>
+        <message>
+            <source>Steam opens once your PC has restarted with 32-bit apps on.</source>
+            <translation>Steam se otevře, jakmile se počítač restartuje se zapnutými 32bitovými aplikacemi.</translation>
+        </message>
+        <message>
+            <source>Get installs Valve's own Steam and turns on Steam and 32-bit apps, which it needs, all with one password. If 32-bit apps were off, Steam opens after a restart. The Flathub version isn't used, as its sandbox can stop controllers, overlays and games with anti-cheat from working.</source>
+            <translation>Tlačítko Získat nainstaluje vlastní Steam od Valve a zapne Steam a 32bitové aplikace, které potřebuje, a to vše s jedním heslem. Pokud byly 32bitové aplikace vypnuté, Steam se otevře po restartu. Verze z Flathubu se nepoužívá, protože její izolované prostředí může bránit fungování ovladačů, překryvných vrstev a her s anti-cheatem.</translation>
+        </message>
+        <message>
+            <source>Restart now</source>
+            <translation>Restartovat hned</translation>
+        </message>
     </context>
     <context>
         <name>BrowsePage</name>
@@ -908,6 +928,18 @@ Zachovejte vše, co děláte.</translation>
             <source>Downloading the file</source>
             <translation>Stahuje se soubor</translation>
         </message>
+        <message>
+            <source>Turning on 32-bit apps</source>
+            <translation>Zapínání 32bitových aplikací</translation>
+        </message>
+        <message>
+            <source>Installed. Restart your PC before opening it, so the 32-bit apps it needs are on.</source>
+            <translation>Nainstalováno. Před otevřením restartujte počítač, aby byly zapnuté 32bitové aplikace, které potřebuje.</translation>
+        </message>
+        <message>
+            <source>Restart now</source>
+            <translation>Restartovat hned</translation>
+        </message>
     </context>
     <context>
         <name>FlatpakBackend</name>
@@ -1280,6 +1312,22 @@ Zachovejte vše, co děláte.</translation>
             <source>Settings</source>
             <translation>Nastavení</translation>
         </message>
+        <message>
+            <source>Restart to finish setting up %1</source>
+            <translation>Dokončete nastavení aplikace %1 restartováním</translation>
+        </message>
+        <message>
+            <source>%1 is installed. It needs 32-bit apps, which are on from the next start. Restart now, or later before you open it.</source>
+            <translation>Aplikace %1 je nainstalovaná. Potřebuje 32bitové aplikace, které budou zapnuté od příštího spuštění. Restartujte hned, nebo později před jejím otevřením.</translation>
+        </message>
+        <message>
+            <source>Later</source>
+            <translation>Později</translation>
+        </message>
+        <message>
+            <source>Restart now</source>
+            <translation>Restartovat hned</translation>
+        </message>
     </context>
     <context>
         <name>NavItem</name>
@@ -1608,6 +1656,41 @@ Zachovejte vše, co děláte.</translation>
         </message>
     </context>
     <context>
+        <name>SteamInstaller</name>
+        <message>
+            <source>Steam needs 32-bit apps, which Strict and Maximum protection keep off. Choose another level in Settings &gt; Privacy and security, then try again.</source>
+            <translation>Steam potřebuje 32bitové aplikace, které Přísná a Maximální ochrana ponechávají vypnuté. Zvolte jinou úroveň v Nastavení &gt; Ochrana osobních údajů a zabezpečení a zkuste to znovu.</translation>
+        </message>
+        <message>
+            <source>Couldn't reach Valve's download. Check you're online and try again.</source>
+            <translation>Stahování od Valve není dostupné. Zkontrolujte, zda jste online, a zkuste to znovu.</translation>
+        </message>
+        <message>
+            <source>Valve's download wasn't the Steam package it should be, so nothing was installed. Try again later.</source>
+            <translation>Stažený soubor od Valve nebyl očekávaný balíček Steamu, takže se nic nenainstalovalo. Zkuste to znovu později.</translation>
+        </message>
+        <message>
+            <source>Steam is installed, but the 32-bit parts it needs couldn't be. Steam asks for them when it first opens.</source>
+            <translation>Steam je nainstalovaný, ale 32bitové součásti, které potřebuje, se nainstalovat nepodařilo. Steam si o ně řekne při prvním otevření.</translation>
+        </message>
+        <message>
+            <source>Steam is installed, but 32-bit apps couldn't be turned on. Turn on Steam and 32-bit apps in Settings &gt; Privacy and security.</source>
+            <translation>Steam je nainstalovaný, ale 32bitové aplikace se nepodařilo zapnout. Zapněte Steam a 32bitové aplikace v Nastavení &gt; Ochrana osobních údajů a zabezpečení.</translation>
+        </message>
+        <message>
+            <source>Steam couldn't be installed. Try again in a few minutes.</source>
+            <translation>Steam se nepodařilo nainstalovat. Zkuste to znovu za pár minut.</translation>
+        </message>
+        <message>
+            <source>Steam is already being installed.</source>
+            <translation>Steam se už instaluje.</translation>
+        </message>
+        <message>
+            <source>Installing Steam needs a newer Wild OS. Update in Settings &gt; Updates, then try again.</source>
+            <translation>Instalace Steamu vyžaduje novější Wild OS. Aktualizujte v Nastavení &gt; Aktualizace a zkuste to znovu.</translation>
+        </message>
+    </context>
+    <context>
         <name>StoreApp</name>
         <message>
             <source>Every file on this computer</source>
@@ -1848,6 +1931,10 @@ Zachovejte vše, co děláte.</translation>
         <message>
             <source>Waiting for another install to finish</source>
             <translation>Čeká se na dokončení jiné instalace</translation>
+        </message>
+        <message>
+            <source>Turning on 32-bit apps</source>
+            <translation>Zapínání 32bitových aplikací</translation>
         </message>
     </context>
     <context>

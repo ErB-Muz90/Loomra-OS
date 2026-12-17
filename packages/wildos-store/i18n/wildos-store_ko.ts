@@ -277,6 +277,26 @@
             <source>Install from %1 instead</source>
             <translation>대신 %1에서 설치</translation>
         </message>
+        <message>
+            <source>Restart to finish setting up Steam</source>
+            <translation>다시 시작하여 Steam 설정 완료</translation>
+        </message>
+        <message>
+            <source>Installing Steam from Valve</source>
+            <translation>Valve에서 Steam을 설치하는 중</translation>
+        </message>
+        <message>
+            <source>Steam opens once your PC has restarted with 32-bit apps on.</source>
+            <translation>32비트 앱이 켜진 상태로 PC가 다시 시작되면 Steam이 열립니다.</translation>
+        </message>
+        <message>
+            <source>Get installs Valve's own Steam and turns on Steam and 32-bit apps, which it needs, all with one password. If 32-bit apps were off, Steam opens after a restart. The Flathub version isn't used, as its sandbox can stop controllers, overlays and games with anti-cheat from working.</source>
+            <translation>받기를 누르면 Valve의 공식 Steam을 설치하고, Steam에 필요한 Steam 및 32비트 앱도 켭니다. 암호는 한 번만 입력하면 됩니다. 32비트 앱이 꺼져 있었다면 Steam은 다시 시작한 후에 열립니다. Flathub 버전은 사용하지 않습니다. 샌드박스 때문에 컨트롤러, 오버레이, 안티치트를 쓰는 게임이 작동하지 않을 수 있기 때문입니다.</translation>
+        </message>
+        <message>
+            <source>Restart now</source>
+            <translation>지금 다시 시작</translation>
+        </message>
     </context>
     <context>
         <name>BrowsePage</name>
@@ -908,6 +928,18 @@ Keep everything you do.</source>
             <source>Downloading the file</source>
             <translation>파일 다운로드 중</translation>
         </message>
+        <message>
+            <source>Turning on 32-bit apps</source>
+            <translation>32비트 앱을 켜는 중</translation>
+        </message>
+        <message>
+            <source>Installed. Restart your PC before opening it, so the 32-bit apps it needs are on.</source>
+            <translation>설치되었습니다. 필요한 32비트 앱이 켜지도록 열기 전에 PC를 다시 시작하세요.</translation>
+        </message>
+        <message>
+            <source>Restart now</source>
+            <translation>지금 다시 시작</translation>
+        </message>
     </context>
     <context>
         <name>FlatpakBackend</name>
@@ -1280,6 +1312,22 @@ Keep everything you do.</source>
             <source>Settings</source>
             <translation>설정</translation>
         </message>
+        <message>
+            <source>Restart to finish setting up %1</source>
+            <translation>다시 시작하여 %1 설정 완료</translation>
+        </message>
+        <message>
+            <source>%1 is installed. It needs 32-bit apps, which are on from the next start. Restart now, or later before you open it.</source>
+            <translation>%1이(가) 설치되었습니다. 32비트 앱이 필요하며, 다음 시작부터 켜집니다. 지금 다시 시작하거나, 나중에 열기 전에 다시 시작하세요.</translation>
+        </message>
+        <message>
+            <source>Later</source>
+            <translation>나중에</translation>
+        </message>
+        <message>
+            <source>Restart now</source>
+            <translation>지금 다시 시작</translation>
+        </message>
     </context>
     <context>
         <name>NavItem</name>
@@ -1608,6 +1656,41 @@ Keep everything you do.</source>
         </message>
     </context>
     <context>
+        <name>SteamInstaller</name>
+        <message>
+            <source>Steam needs 32-bit apps, which Strict and Maximum protection keep off. Choose another level in Settings &gt; Privacy and security, then try again.</source>
+            <translation>Steam에는 32비트 앱이 필요하지만, 엄격 및 최대 보호에서는 꺼져 있습니다. 설정 &gt; 개인 정보 및 보안에서 다른 수준을 선택한 다음 다시 시도하세요.</translation>
+        </message>
+        <message>
+            <source>Couldn't reach Valve's download. Check you're online and try again.</source>
+            <translation>Valve 다운로드에 연결할 수 없습니다. 온라인 상태인지 확인하고 다시 시도하세요.</translation>
+        </message>
+        <message>
+            <source>Valve's download wasn't the Steam package it should be, so nothing was installed. Try again later.</source>
+            <translation>Valve에서 받은 파일이 올바른 Steam 패키지가 아니어서 아무것도 설치하지 않았습니다. 나중에 다시 시도하세요.</translation>
+        </message>
+        <message>
+            <source>Steam is installed, but the 32-bit parts it needs couldn't be. Steam asks for them when it first opens.</source>
+            <translation>Steam은 설치되었지만 필요한 32비트 구성 요소를 설치할 수 없습니다. Steam을 처음 열 때 요청합니다.</translation>
+        </message>
+        <message>
+            <source>Steam is installed, but 32-bit apps couldn't be turned on. Turn on Steam and 32-bit apps in Settings &gt; Privacy and security.</source>
+            <translation>Steam은 설치되었지만 32비트 앱을 켤 수 없습니다. 설정 &gt; 개인 정보 및 보안에서 Steam 및 32비트 앱을 켜세요.</translation>
+        </message>
+        <message>
+            <source>Steam couldn't be installed. Try again in a few minutes.</source>
+            <translation>Steam을 설치할 수 없습니다. 몇 분 후에 다시 시도하세요.</translation>
+        </message>
+        <message>
+            <source>Steam is already being installed.</source>
+            <translation>Steam을 이미 설치하는 중입니다.</translation>
+        </message>
+        <message>
+            <source>Installing Steam needs a newer Wild OS. Update in Settings &gt; Updates, then try again.</source>
+            <translation>Steam을 설치하려면 최신 Wild OS가 필요합니다. 설정 &gt; 업데이트에서 업데이트한 다음 다시 시도하세요.</translation>
+        </message>
+    </context>
+    <context>
         <name>StoreApp</name>
         <message>
             <source>Every file on this computer</source>
@@ -1848,6 +1931,10 @@ Keep everything you do.</source>
         <message>
             <source>Waiting for another install to finish</source>
             <translation>다른 설치가 끝나기를 기다리는 중</translation>
+        </message>
+        <message>
+            <source>Turning on 32-bit apps</source>
+            <translation>32비트 앱을 켜는 중</translation>
         </message>
     </context>
     <context>

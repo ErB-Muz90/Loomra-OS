@@ -277,6 +277,26 @@
             <source>Install from %1 instead</source>
             <translation>బదులుగా %1 నుండి ఇన్‌స్టాల్ చేయండి</translation>
         </message>
+        <message>
+            <source>Restart to finish setting up Steam</source>
+            <translation>Steam సెటప్‌ను పూర్తి చేయడానికి పునఃప్రారంభించండి</translation>
+        </message>
+        <message>
+            <source>Installing Steam from Valve</source>
+            <translation>Valve నుండి Steamను ఇన్‌స్టాల్ చేస్తోంది</translation>
+        </message>
+        <message>
+            <source>Steam opens once your PC has restarted with 32-bit apps on.</source>
+            <translation>32-బిట్ యాప్‌లు ఆన్‌లో ఉండగా మీ కంప్యూటర్ పునఃప్రారంభమైన తర్వాత Steam తెరుచుకుంటుంది.</translation>
+        </message>
+        <message>
+            <source>Get installs Valve's own Steam and turns on Steam and 32-bit apps, which it needs, all with one password. If 32-bit apps were off, Steam opens after a restart. The Flathub version isn't used, as its sandbox can stop controllers, overlays and games with anti-cheat from working.</source>
+            <translation>పొందు Valve స్వంత Steamను ఇన్‌స్టాల్ చేసి, దానికి అవసరమైన Steam మరియు 32-బిట్ యాప్‌లను ఆన్ చేస్తుంది, అంతా ఒకే పాస్‌వర్డ్‌తో. 32-బిట్ యాప్‌లు ఆఫ్‌లో ఉంటే, పునఃప్రారంభం తర్వాత Steam తెరుచుకుంటుంది. Flathub వెర్షన్ ఉపయోగించబడదు, ఎందుకంటే దాని శాండ్‌బాక్స్ కంట్రోలర్‌లు, ఓవర్‌లేలు మరియు యాంటీ-చీట్ ఉన్న గేమ్‌లు పనిచేయకుండా ఆపగలదు.</translation>
+        </message>
+        <message>
+            <source>Restart now</source>
+            <translation>ఇప్పుడే పునఃప్రారంభించండి</translation>
+        </message>
     </context>
     <context>
         <name>BrowsePage</name>
@@ -908,6 +928,18 @@ Keep everything you do.</source>
             <source>Downloading the file</source>
             <translation>ఫైల్ డౌన్‌లోడ్ అవుతోంది</translation>
         </message>
+        <message>
+            <source>Turning on 32-bit apps</source>
+            <translation>32-బిట్ యాప్‌లను ఆన్ చేస్తోంది</translation>
+        </message>
+        <message>
+            <source>Installed. Restart your PC before opening it, so the 32-bit apps it needs are on.</source>
+            <translation>ఇన్‌స్టాల్ చేయబడింది. దాన్ని తెరిచే ముందు మీ కంప్యూటర్‌ను పునఃప్రారంభించండి, అప్పుడు దానికి అవసరమైన 32-బిట్ యాప్‌లు ఆన్‌లో ఉంటాయి.</translation>
+        </message>
+        <message>
+            <source>Restart now</source>
+            <translation>ఇప్పుడే పునఃప్రారంభించండి</translation>
+        </message>
     </context>
     <context>
         <name>FlatpakBackend</name>
@@ -1280,6 +1312,22 @@ Keep everything you do.</source>
             <source>Settings</source>
             <translation>సెట్టింగ్‌లు</translation>
         </message>
+        <message>
+            <source>Restart to finish setting up %1</source>
+            <translation>%1 సెటప్‌ను పూర్తి చేయడానికి పునఃప్రారంభించండి</translation>
+        </message>
+        <message>
+            <source>%1 is installed. It needs 32-bit apps, which are on from the next start. Restart now, or later before you open it.</source>
+            <translation>%1 ఇన్‌స్టాల్ చేయబడింది. దానికి 32-బిట్ యాప్‌లు అవసరం, అవి తదుపరి ప్రారంభం నుండి ఆన్‌లో ఉంటాయి. ఇప్పుడే పునఃప్రారంభించండి, లేదా దాన్ని తెరిచే ముందు తర్వాత చేయండి.</translation>
+        </message>
+        <message>
+            <source>Later</source>
+            <translation>తర్వాత</translation>
+        </message>
+        <message>
+            <source>Restart now</source>
+            <translation>ఇప్పుడే పునఃప్రారంభించండి</translation>
+        </message>
     </context>
     <context>
         <name>NavItem</name>
@@ -1608,6 +1656,41 @@ Keep everything you do.</source>
         </message>
     </context>
     <context>
+        <name>SteamInstaller</name>
+        <message>
+            <source>Steam needs 32-bit apps, which Strict and Maximum protection keep off. Choose another level in Settings &gt; Privacy and security, then try again.</source>
+            <translation>Steamకు 32-బిట్ యాప్‌లు అవసరం, కఠినమైన మరియు గరిష్ఠ రక్షణ వాటిని ఆఫ్‌లో ఉంచుతాయి. సెట్టింగ్‌లు &gt; గోప్యత మరియు భద్రతలో వేరే స్థాయిని ఎంచుకుని, మళ్లీ ప్రయత్నించండి.</translation>
+        </message>
+        <message>
+            <source>Couldn't reach Valve's download. Check you're online and try again.</source>
+            <translation>Valve డౌన్‌లోడ్‌ను చేరుకోలేకపోయాం. మీరు ఆన్‌లైన్‌లో ఉన్నారో లేదో తనిఖీ చేసి మళ్ళీ ప్రయత్నించండి.</translation>
+        </message>
+        <message>
+            <source>Valve's download wasn't the Steam package it should be, so nothing was installed. Try again later.</source>
+            <translation>Valve డౌన్‌లోడ్ సరైన Steam ప్యాకేజీ కాదు, కాబట్టి ఏదీ ఇన్‌స్టాల్ చేయబడలేదు. తర్వాత మళ్లీ ప్రయత్నించండి.</translation>
+        </message>
+        <message>
+            <source>Steam is installed, but the 32-bit parts it needs couldn't be. Steam asks for them when it first opens.</source>
+            <translation>Steam ఇన్‌స్టాల్ చేయబడింది, కానీ దానికి అవసరమైన 32-బిట్ భాగాలను ఇన్‌స్టాల్ చేయలేకపోయాం. Steam మొదటిసారి తెరుచుకున్నప్పుడు వాటిని అడుగుతుంది.</translation>
+        </message>
+        <message>
+            <source>Steam is installed, but 32-bit apps couldn't be turned on. Turn on Steam and 32-bit apps in Settings &gt; Privacy and security.</source>
+            <translation>Steam ఇన్‌స్టాల్ చేయబడింది, కానీ 32-బిట్ యాప్‌లను ఆన్ చేయలేకపోయాం. సెట్టింగ్‌లు &gt; గోప్యత మరియు భద్రతలో Steam మరియు 32-బిట్ యాప్‌లను ఆన్ చేయండి.</translation>
+        </message>
+        <message>
+            <source>Steam couldn't be installed. Try again in a few minutes.</source>
+            <translation>Steamను ఇన్‌స్టాల్ చేయలేకపోయాం. కొన్ని నిమిషాల్లో మళ్లీ ప్రయత్నించండి.</translation>
+        </message>
+        <message>
+            <source>Steam is already being installed.</source>
+            <translation>Steam ఇప్పటికే ఇన్‌స్టాల్ అవుతోంది.</translation>
+        </message>
+        <message>
+            <source>Installing Steam needs a newer Wild OS. Update in Settings &gt; Updates, then try again.</source>
+            <translation>Steamను ఇన్‌స్టాల్ చేయడానికి కొత్త Wild OS అవసరం. సెట్టింగ్‌లు &gt; నవీకరణలలో నవీకరించి, మళ్లీ ప్రయత్నించండి.</translation>
+        </message>
+    </context>
+    <context>
         <name>StoreApp</name>
         <message>
             <source>Every file on this computer</source>
@@ -1848,6 +1931,10 @@ Keep everything you do.</source>
         <message>
             <source>Waiting for another install to finish</source>
             <translation>మరొక ఇన్‌స్టాల్ పూర్తి కావడానికి వేచి ఉంది</translation>
+        </message>
+        <message>
+            <source>Turning on 32-bit apps</source>
+            <translation>32-బిట్ యాప్‌లను ఆన్ చేస్తోంది</translation>
         </message>
     </context>
     <context>

@@ -3555,7 +3555,7 @@
         </message>
         <message>
             <source>Install Steam first. The Store takes you to Valve's download.</source>
-            <translation type="unfinished" />
+            <translation>Installez d'abord Steam. Le Store vous mène au téléchargement de Valve.</translation>
         </message>
     </context>
     <context>
@@ -6778,7 +6778,7 @@
         </message>
         <message>
             <source>Frame rate, frame time, and processor and graphics readings, in Vulkan and Proton games. Install Steam first: Get it in the Store, which also turns on 32-bit apps. This switch works as soon as Steam is installed.</source>
-            <translation type="unfinished" />
+            <translation>Fréquence d'images, temps d'image et relevés du processeur et de la carte graphique, dans les jeux Vulkan et Proton. Installez d'abord Steam : obtenez-le dans le Store, qui active aussi les applications 32 bits. Ce bouton fonctionne dès que Steam est installé.</translation>
         </message>
     </context>
     <context>
@@ -6825,7 +6825,7 @@
         </message>
         <message>
             <source>Runs a game in a window of its own size: upscale an older game to your screen, or give it a resolution or frame rate cap of its own. Install Steam first: Get it in the Store, which also turns on 32-bit apps. This switch works as soon as Steam is installed.</source>
-            <translation type="unfinished" />
+            <translation>Lance un jeu dans une fenêtre à sa propre taille : agrandissez un jeu ancien à la taille de l'écran, ou donnez-lui sa propre résolution ou sa propre limite d'images par seconde. Installez d'abord Steam : obtenez-le dans le Store, qui active aussi les applications 32 bits. Ce bouton fonctionne dès que Steam est installé.</translation>
         </message>
     </context>
     <context>
@@ -14881,11 +14881,11 @@
         </message>
         <message>
             <source>Screen lock</source>
-            <translation type="unfinished">Verrouillage de l'écran</translation>
+            <translation>Verrouillage de l'écran</translation>
         </message>
         <message>
             <source>When the screen locks and asks for your password</source>
-            <translation type="unfinished">Quand l'écran se verrouille et demande votre mot de passe</translation>
+            <translation>Quand l'écran se verrouille et demande votre mot de passe</translation>
         </message>
     </context>
     <context>
@@ -21872,7 +21872,7 @@
         </message>
         <message>
             <source>Restart when no one is using the PC</source>
-            <translation type="unfinished" />
+            <translation>Redémarrer quand personne n'utilise le PC</translation>
         </message>
     </context>
     <context>

@@ -825,19 +825,19 @@
         </message>
         <message>
             <source>Wild OS will restart at %1</source>
-            <translation type="unfinished" />
+            <translation>Wild OS akan dimulai ulang pukul %1</translation>
         </message>
         <message>
             <source>To finish updating, at the time you chose. Save your work before then.</source>
-            <translation type="unfinished" />
+            <translation>Untuk menyelesaikan pembaruan, pada waktu yang Anda pilih. Simpan pekerjaan Anda sebelum itu.</translation>
         </message>
         <message>
             <source>Wild OS will restart in %1 minutes</source>
-            <translation type="unfinished" />
+            <translation>Wild OS akan dimulai ulang dalam %1 menit</translation>
         </message>
         <message>
             <source>To finish updating, as no one is using the PC. Using it again puts the restart off.</source>
-            <translation type="unfinished" />
+            <translation>Untuk menyelesaikan pembaruan, karena tidak ada yang memakai PC. Memakainya lagi akan menunda mulai ulang.</translation>
         </message>
         <message>
             <source>Restart now</source>
@@ -912,15 +912,15 @@
         </message>
         <message>
             <source>Wild OS will restart in 1 second, as no one is using the PC. Apps with unsaved work will ask to save it first.</source>
-            <translation type="unfinished" />
+            <translation>Wild OS akan dimulai ulang dalam 1 detik, karena tidak ada yang memakai PC. Aplikasi dengan pekerjaan yang belum disimpan akan meminta untuk menyimpannya terlebih dahulu.</translation>
         </message>
         <message>
             <source>Wild OS will restart in %1 seconds, as no one is using the PC. Apps with unsaved work will ask to save it first.</source>
-            <translation type="unfinished" />
+            <translation>Wild OS akan dimulai ulang dalam %1 detik, karena tidak ada yang memakai PC. Aplikasi dengan pekerjaan yang belum disimpan akan meminta untuk menyimpannya terlebih dahulu.</translation>
         </message>
         <message>
             <source>Snooze for:</source>
-            <translation type="unfinished" />
+            <translation>Tunda selama:</translation>
         </message>
         <message>
             <source>5 minutes</source>
@@ -936,7 +936,7 @@
         </message>
         <message>
             <source>Snooze for</source>
-            <translation type="unfinished" />
+            <translation>Tunda selama</translation>
         </message>
         <message>
             <source>Snooze</source>

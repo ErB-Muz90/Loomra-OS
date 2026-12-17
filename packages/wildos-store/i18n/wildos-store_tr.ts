@@ -277,6 +277,26 @@
             <source>Install from %1 instead</source>
             <translation>Bunun yerine %1 kaynağından yükle</translation>
         </message>
+        <message>
+            <source>Restart to finish setting up Steam</source>
+            <translation>Steam kurulumunu bitirmek için yeniden başlatın</translation>
+        </message>
+        <message>
+            <source>Installing Steam from Valve</source>
+            <translation>Steam, Valve'dan yükleniyor</translation>
+        </message>
+        <message>
+            <source>Steam opens once your PC has restarted with 32-bit apps on.</source>
+            <translation>Steam, bilgisayarınız 32 bit uygulamalar açık olarak yeniden başladığında açılır.</translation>
+        </message>
+        <message>
+            <source>Get installs Valve's own Steam and turns on Steam and 32-bit apps, which it needs, all with one password. If 32-bit apps were off, Steam opens after a restart. The Flathub version isn't used, as its sandbox can stop controllers, overlays and games with anti-cheat from working.</source>
+            <translation>Edin, Valve'ın kendi Steam'ini yükler ve Steam'in ihtiyaç duyduğu Steam ve 32 bit uygulamalar ayarını açar, hepsi tek bir parolayla. 32 bit uygulamalar kapalıysa Steam yeniden başlatmadan sonra açılır. Flathub sürümü kullanılmaz, çünkü korumalı alanı denetleyicilerin, katmanların ve hile önleme kullanan oyunların çalışmasını engelleyebilir.</translation>
+        </message>
+        <message>
+            <source>Restart now</source>
+            <translation>Şimdi yeniden başlat</translation>
+        </message>
     </context>
     <context>
         <name>BrowsePage</name>
@@ -908,6 +928,18 @@ Yaptığınız her şeyi koruyun.</translation>
             <source>Downloading the file</source>
             <translation>Dosya indiriliyor</translation>
         </message>
+        <message>
+            <source>Turning on 32-bit apps</source>
+            <translation>32 bit uygulamalar açılıyor</translation>
+        </message>
+        <message>
+            <source>Installed. Restart your PC before opening it, so the 32-bit apps it needs are on.</source>
+            <translation>Yüklendi. Açmadan önce bilgisayarınızı yeniden başlatın, böylece ihtiyaç duyduğu 32 bit uygulamalar açık olur.</translation>
+        </message>
+        <message>
+            <source>Restart now</source>
+            <translation>Şimdi yeniden başlat</translation>
+        </message>
     </context>
     <context>
         <name>FlatpakBackend</name>
@@ -1280,6 +1312,22 @@ Yaptığınız her şeyi koruyun.</translation>
             <source>Settings</source>
             <translation>Ayarlar</translation>
         </message>
+        <message>
+            <source>Restart to finish setting up %1</source>
+            <translation>%1 kurulumunu bitirmek için yeniden başlatın</translation>
+        </message>
+        <message>
+            <source>%1 is installed. It needs 32-bit apps, which are on from the next start. Restart now, or later before you open it.</source>
+            <translation>%1 yüklendi. 32 bit uygulamalara ihtiyaç duyar, bunlar bir sonraki başlatmadan itibaren açık olur. Şimdi ya da açmadan önce daha sonra yeniden başlatın.</translation>
+        </message>
+        <message>
+            <source>Later</source>
+            <translation>Daha sonra</translation>
+        </message>
+        <message>
+            <source>Restart now</source>
+            <translation>Şimdi yeniden başlat</translation>
+        </message>
     </context>
     <context>
         <name>NavItem</name>
@@ -1608,6 +1656,41 @@ Yaptığınız her şeyi koruyun.</translation>
         </message>
     </context>
     <context>
+        <name>SteamInstaller</name>
+        <message>
+            <source>Steam needs 32-bit apps, which Strict and Maximum protection keep off. Choose another level in Settings &gt; Privacy and security, then try again.</source>
+            <translation>Steam'in 32 bit uygulamalara ihtiyacı var, Sıkı ve Maksimum koruma bunları kapalı tutar. Ayarlar &gt; Gizlilik ve güvenlik bölümünden başka bir düzey seçip yeniden deneyin.</translation>
+        </message>
+        <message>
+            <source>Couldn't reach Valve's download. Check you're online and try again.</source>
+            <translation>Valve'ın indirme sayfasına ulaşılamadı. Çevrimiçi olduğunuzu denetleyip yeniden deneyin.</translation>
+        </message>
+        <message>
+            <source>Valve's download wasn't the Steam package it should be, so nothing was installed. Try again later.</source>
+            <translation>Valve'dan inen dosya olması gereken Steam paketi değildi, bu yüzden hiçbir şey yüklenmedi. Daha sonra yeniden deneyin.</translation>
+        </message>
+        <message>
+            <source>Steam is installed, but the 32-bit parts it needs couldn't be. Steam asks for them when it first opens.</source>
+            <translation>Steam yüklendi, ancak ihtiyaç duyduğu 32 bit parçalar yüklenemedi. Steam ilk açıldığında bunları ister.</translation>
+        </message>
+        <message>
+            <source>Steam is installed, but 32-bit apps couldn't be turned on. Turn on Steam and 32-bit apps in Settings &gt; Privacy and security.</source>
+            <translation>Steam yüklendi, ancak 32 bit uygulamalar açılamadı. Ayarlar &gt; Gizlilik ve güvenlik bölümünden Steam ve 32 bit uygulamalar ayarını açın.</translation>
+        </message>
+        <message>
+            <source>Steam couldn't be installed. Try again in a few minutes.</source>
+            <translation>Steam yüklenemedi. Birkaç dakika sonra yeniden deneyin.</translation>
+        </message>
+        <message>
+            <source>Steam is already being installed.</source>
+            <translation>Steam zaten yükleniyor.</translation>
+        </message>
+        <message>
+            <source>Installing Steam needs a newer Wild OS. Update in Settings &gt; Updates, then try again.</source>
+            <translation>Steam'i yüklemek için daha yeni bir Wild OS gerekir. Ayarlar &gt; Güncelleştirmeler bölümünden güncelleştirip yeniden deneyin.</translation>
+        </message>
+    </context>
+    <context>
         <name>StoreApp</name>
         <message>
             <source>Every file on this computer</source>
@@ -1848,6 +1931,10 @@ Yaptığınız her şeyi koruyun.</translation>
         <message>
             <source>Waiting for another install to finish</source>
             <translation>Başka bir yüklemenin bitmesi bekleniyor</translation>
+        </message>
+        <message>
+            <source>Turning on 32-bit apps</source>
+            <translation>32 bit uygulamalar açılıyor</translation>
         </message>
     </context>
     <context>

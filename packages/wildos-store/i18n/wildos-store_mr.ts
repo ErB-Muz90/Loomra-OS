@@ -277,6 +277,26 @@
             <source>Install from %1 instead</source>
             <translation>त्याऐवजी %1 वरून इंस्टॉल करा</translation>
         </message>
+        <message>
+            <source>Restart to finish setting up Steam</source>
+            <translation>Steam सेट अप पूर्ण करण्यासाठी रीस्टार्ट करा</translation>
+        </message>
+        <message>
+            <source>Installing Steam from Valve</source>
+            <translation>Valve वरून Steam इंस्टॉल होत आहे</translation>
+        </message>
+        <message>
+            <source>Steam opens once your PC has restarted with 32-bit apps on.</source>
+            <translation>32-बिट ॲप्स चालू करून तुमचा PC रीस्टार्ट झाल्यावर Steam उघडेल.</translation>
+        </message>
+        <message>
+            <source>Get installs Valve's own Steam and turns on Steam and 32-bit apps, which it needs, all with one password. If 32-bit apps were off, Steam opens after a restart. The Flathub version isn't used, as its sandbox can stop controllers, overlays and games with anti-cheat from working.</source>
+            <translation>मिळवा हे Valve चे स्वतःचे Steam इंस्टॉल करते आणि त्याला लागणारे Steam आणि 32-बिट ॲप्स चालू करते, तेही एकाच पासवर्डने. 32-बिट ॲप्स बंद असल्यास, Steam रीस्टार्टनंतर उघडेल. Flathub आवृत्ती वापरली जात नाही, कारण तिच्या सँडबॉक्समुळे कंट्रोलर, ओव्हरले आणि अँटी-चीट असलेले गेम काम करणे थांबू शकतात.</translation>
+        </message>
+        <message>
+            <source>Restart now</source>
+            <translation>आता रीस्टार्ट करा</translation>
+        </message>
     </context>
     <context>
         <name>BrowsePage</name>
@@ -908,6 +928,18 @@ Keep everything you do.</source>
             <source>Downloading the file</source>
             <translation>फाइल डाउनलोड होत आहे</translation>
         </message>
+        <message>
+            <source>Turning on 32-bit apps</source>
+            <translation>32-बिट ॲप्स चालू करत आहे</translation>
+        </message>
+        <message>
+            <source>Installed. Restart your PC before opening it, so the 32-bit apps it needs are on.</source>
+            <translation>इंस्टॉल झाले. ते उघडण्यापूर्वी तुमचा PC रीस्टार्ट करा, म्हणजे त्याला लागणारी 32-बिट ॲप्स चालू होतील.</translation>
+        </message>
+        <message>
+            <source>Restart now</source>
+            <translation>आता रीस्टार्ट करा</translation>
+        </message>
     </context>
     <context>
         <name>FlatpakBackend</name>
@@ -1280,6 +1312,22 @@ Keep everything you do.</source>
             <source>Settings</source>
             <translation>सेटिंग्ज</translation>
         </message>
+        <message>
+            <source>Restart to finish setting up %1</source>
+            <translation>%1 सेट अप पूर्ण करण्यासाठी रीस्टार्ट करा</translation>
+        </message>
+        <message>
+            <source>%1 is installed. It needs 32-bit apps, which are on from the next start. Restart now, or later before you open it.</source>
+            <translation>%1 इंस्टॉल झाले आहे. त्याला 32-बिट ॲप्स लागतात, जी पुढच्या सुरुवातीपासून चालू होतील. आता रीस्टार्ट करा, किंवा ते उघडण्यापूर्वी नंतर करा.</translation>
+        </message>
+        <message>
+            <source>Later</source>
+            <translation>नंतर</translation>
+        </message>
+        <message>
+            <source>Restart now</source>
+            <translation>आता रीस्टार्ट करा</translation>
+        </message>
     </context>
     <context>
         <name>NavItem</name>
@@ -1608,6 +1656,41 @@ Keep everything you do.</source>
         </message>
     </context>
     <context>
+        <name>SteamInstaller</name>
+        <message>
+            <source>Steam needs 32-bit apps, which Strict and Maximum protection keep off. Choose another level in Settings &gt; Privacy and security, then try again.</source>
+            <translation>Steam ला 32-बिट ॲप्स लागतात, जी कडक आणि कमाल संरक्षण बंद ठेवतात. सेटिंग्ज &gt; गोपनीयता आणि सुरक्षितता मध्ये दुसरी पातळी निवडा, मग पुन्हा प्रयत्न करा.</translation>
+        </message>
+        <message>
+            <source>Couldn't reach Valve's download. Check you're online and try again.</source>
+            <translation>Valve च्या डाउनलोडपर्यंत पोहोचता आले नाही. तुम्ही ऑनलाइन आहात का ते तपासा आणि पुन्हा प्रयत्न करा.</translation>
+        </message>
+        <message>
+            <source>Valve's download wasn't the Steam package it should be, so nothing was installed. Try again later.</source>
+            <translation>Valve चे डाउनलोड योग्य Steam पॅकेज नव्हते, म्हणून काहीही इंस्टॉल केले नाही. नंतर पुन्हा प्रयत्न करा.</translation>
+        </message>
+        <message>
+            <source>Steam is installed, but the 32-bit parts it needs couldn't be. Steam asks for them when it first opens.</source>
+            <translation>Steam इंस्टॉल झाले, पण त्याला लागणारे 32-बिट भाग इंस्टॉल करता आले नाहीत. Steam पहिल्यांदा उघडल्यावर ते मागेल.</translation>
+        </message>
+        <message>
+            <source>Steam is installed, but 32-bit apps couldn't be turned on. Turn on Steam and 32-bit apps in Settings &gt; Privacy and security.</source>
+            <translation>Steam इंस्टॉल झाले, पण 32-बिट ॲप्स चालू करता आली नाहीत. सेटिंग्ज &gt; गोपनीयता आणि सुरक्षितता मध्ये Steam आणि 32-बिट ॲप्स चालू करा.</translation>
+        </message>
+        <message>
+            <source>Steam couldn't be installed. Try again in a few minutes.</source>
+            <translation>Steam इंस्टॉल करता आले नाही. काही मिनिटांनी पुन्हा प्रयत्न करा.</translation>
+        </message>
+        <message>
+            <source>Steam is already being installed.</source>
+            <translation>Steam आधीच इंस्टॉल होत आहे.</translation>
+        </message>
+        <message>
+            <source>Installing Steam needs a newer Wild OS. Update in Settings &gt; Updates, then try again.</source>
+            <translation>Steam इंस्टॉल करण्यासाठी नवीन Wild OS आवश्यक आहे. सेटिंग्ज &gt; अपडेट्स मध्ये अपडेट करा, मग पुन्हा प्रयत्न करा.</translation>
+        </message>
+    </context>
+    <context>
         <name>StoreApp</name>
         <message>
             <source>Every file on this computer</source>
@@ -1848,6 +1931,10 @@ Keep everything you do.</source>
         <message>
             <source>Waiting for another install to finish</source>
             <translation>दुसरे इंस्टॉल पूर्ण होण्याची वाट पाहत आहे</translation>
+        </message>
+        <message>
+            <source>Turning on 32-bit apps</source>
+            <translation>32-बिट ॲप्स चालू करत आहे</translation>
         </message>
     </context>
     <context>

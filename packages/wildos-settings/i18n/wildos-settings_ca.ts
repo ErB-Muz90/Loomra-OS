@@ -3555,7 +3555,7 @@
         </message>
         <message>
             <source>Install Steam first. The Store takes you to Valve's download.</source>
-            <translation type="unfinished" />
+            <translation>Instal·la primer Steam. El Store et porta a la baixada de Valve.</translation>
         </message>
     </context>
     <context>
@@ -6778,7 +6778,7 @@
         </message>
         <message>
             <source>Frame rate, frame time, and processor and graphics readings, in Vulkan and Proton games. Install Steam first: Get it in the Store, which also turns on 32-bit apps. This switch works as soon as Steam is installed.</source>
-            <translation type="unfinished" />
+            <translation>Fotogrames per segon, temps de fotograma i lectures del processador i la gràfica, en jocs Vulkan i Proton. Instal·la primer Steam: obtén-lo al Store, que també activa les aplicacions de 32 bits. Aquest interruptor funciona tan aviat com Steam està instal·lat.</translation>
         </message>
     </context>
     <context>
@@ -6825,7 +6825,7 @@
         </message>
         <message>
             <source>Runs a game in a window of its own size: upscale an older game to your screen, or give it a resolution or frame rate cap of its own. Install Steam first: Get it in the Store, which also turns on 32-bit apps. This switch works as soon as Steam is installed.</source>
-            <translation type="unfinished" />
+            <translation>Executa un joc en una finestra de la seva pròpia mida: amplia un joc antic a la pantalla, o dona-li una resolució o un límit de fotogrames propis. Instal·la primer Steam: obtén-lo al Store, que també activa les aplicacions de 32 bits. Aquest interruptor funciona tan aviat com Steam està instal·lat.</translation>
         </message>
     </context>
     <context>
@@ -14881,11 +14881,11 @@
         </message>
         <message>
             <source>Screen lock</source>
-            <translation type="unfinished">Bloqueig de pantalla</translation>
+            <translation>Bloqueig de pantalla</translation>
         </message>
         <message>
             <source>When the screen locks and asks for your password</source>
-            <translation type="unfinished">Quan la pantalla es bloqueja i demana la contrasenya</translation>
+            <translation>Quan es bloqueja la pantalla i et demana la contrasenya</translation>
         </message>
     </context>
     <context>
@@ -21872,7 +21872,7 @@
         </message>
         <message>
             <source>Restart when no one is using the PC</source>
-            <translation type="unfinished" />
+            <translation>Reinicia quan ningú no faci servir el PC</translation>
         </message>
     </context>
     <context>

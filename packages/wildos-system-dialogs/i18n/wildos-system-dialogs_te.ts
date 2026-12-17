@@ -826,19 +826,19 @@
         </message>
         <message>
             <source>Wild OS will restart at %1</source>
-            <translation type="unfinished" />
+            <translation>Wild OS %1కి పునఃప్రారంభమవుతుంది</translation>
         </message>
         <message>
             <source>To finish updating, at the time you chose. Save your work before then.</source>
-            <translation type="unfinished" />
+            <translation>నవీకరణను పూర్తి చేయడానికి, మీరు ఎంచుకున్న సమయానికి. అంతకు ముందే మీ పనిని సేవ్ చేయండి.</translation>
         </message>
         <message>
             <source>Wild OS will restart in %1 minutes</source>
-            <translation type="unfinished" />
+            <translation>Wild OS %1 నిమిషాల్లో పునఃప్రారంభమవుతుంది</translation>
         </message>
         <message>
             <source>To finish updating, as no one is using the PC. Using it again puts the restart off.</source>
-            <translation type="unfinished" />
+            <translation>నవీకరణను పూర్తి చేయడానికి, కంప్యూటర్‌ను ఎవరూ ఉపయోగించడం లేనందున. దాన్ని మళ్లీ ఉపయోగిస్తే పునఃప్రారంభం వాయిదా పడుతుంది.</translation>
         </message>
         <message>
             <source>Restart now</source>
@@ -913,15 +913,15 @@
         </message>
         <message>
             <source>Wild OS will restart in 1 second, as no one is using the PC. Apps with unsaved work will ask to save it first.</source>
-            <translation type="unfinished" />
+            <translation>కంప్యూటర్‌ను ఎవరూ ఉపయోగించడం లేనందున Wild OS 1 సెకనులో పునఃప్రారంభమవుతుంది. సేవ్ చేయని పని ఉన్న యాప్‌లు ముందుగా దాన్ని సేవ్ చేయమని అడుగుతాయి.</translation>
         </message>
         <message>
             <source>Wild OS will restart in %1 seconds, as no one is using the PC. Apps with unsaved work will ask to save it first.</source>
-            <translation type="unfinished" />
+            <translation>కంప్యూటర్‌ను ఎవరూ ఉపయోగించడం లేనందున Wild OS %1 సెకన్లలో పునఃప్రారంభమవుతుంది. సేవ్ చేయని పని ఉన్న యాప్‌లు ముందుగా దాన్ని సేవ్ చేయమని అడుగుతాయి.</translation>
         </message>
         <message>
             <source>Snooze for:</source>
-            <translation type="unfinished" />
+            <translation>తర్వాత గుర్తు చేసే సమయం:</translation>
         </message>
         <message>
             <source>5 minutes</source>
@@ -937,7 +937,7 @@
         </message>
         <message>
             <source>Snooze for</source>
-            <translation type="unfinished" />
+            <translation>తర్వాత గుర్తు చేసే సమయం</translation>
         </message>
         <message>
             <source>Snooze</source>

@@ -277,6 +277,26 @@
             <source>Install from %1 instead</source>
             <translation>Vietoj to įdiegti iš %1</translation>
         </message>
+        <message>
+            <source>Restart to finish setting up Steam</source>
+            <translation>Paleiskite iš naujo, kad baigtumėte nustatyti Steam</translation>
+        </message>
+        <message>
+            <source>Installing Steam from Valve</source>
+            <translation>Diegiama Steam iš Valve</translation>
+        </message>
+        <message>
+            <source>Steam opens once your PC has restarted with 32-bit apps on.</source>
+            <translation>Steam atsidarys, kai kompiuteris bus paleistas iš naujo su įjungtomis 32 bitų programomis.</translation>
+        </message>
+        <message>
+            <source>Get installs Valve's own Steam and turns on Steam and 32-bit apps, which it needs, all with one password. If 32-bit apps were off, Steam opens after a restart. The Flathub version isn't used, as its sandbox can stop controllers, overlays and games with anti-cheat from working.</source>
+            <translation>Gauti įdiegia originalią Valve Steam ir įjungia jai reikalingas Steam ir 32 bitų programas, ir visa tai su vienu slaptažodžiu. Jei 32 bitų programos buvo išjungtos, Steam atsidarys paleidus iš naujo. Flathub versija nenaudojama, nes jos izoliacija gali neleisti veikti valdikliams, perdangoms ir žaidimams su anti-cheat apsauga.</translation>
+        </message>
+        <message>
+            <source>Restart now</source>
+            <translation>Paleisti iš naujo dabar</translation>
+        </message>
     </context>
     <context>
         <name>BrowsePage</name>
@@ -908,6 +928,18 @@ Pasilaikykite viską, ką darote.</translation>
             <source>Downloading the file</source>
             <translation>Atsisiunčiamas failas</translation>
         </message>
+        <message>
+            <source>Turning on 32-bit apps</source>
+            <translation>Įjungiamos 32 bitų programos</translation>
+        </message>
+        <message>
+            <source>Installed. Restart your PC before opening it, so the 32-bit apps it needs are on.</source>
+            <translation>Įdiegta. Prieš atidarydami paleiskite kompiuterį iš naujo, kad būtų įjungtos jai reikalingos 32 bitų programos.</translation>
+        </message>
+        <message>
+            <source>Restart now</source>
+            <translation>Paleisti iš naujo dabar</translation>
+        </message>
     </context>
     <context>
         <name>FlatpakBackend</name>
@@ -1280,6 +1312,22 @@ Pasilaikykite viską, ką darote.</translation>
             <source>Settings</source>
             <translation>Nustatymai</translation>
         </message>
+        <message>
+            <source>Restart to finish setting up %1</source>
+            <translation>Paleiskite iš naujo, kad baigtumėte nustatyti %1</translation>
+        </message>
+        <message>
+            <source>%1 is installed. It needs 32-bit apps, which are on from the next start. Restart now, or later before you open it.</source>
+            <translation>%1 įdiegta. Jai reikia 32 bitų programų, kurios įsijungs nuo kito paleidimo. Paleiskite iš naujo dabar arba vėliau, prieš ją atidarydami.</translation>
+        </message>
+        <message>
+            <source>Later</source>
+            <translation>Vėliau</translation>
+        </message>
+        <message>
+            <source>Restart now</source>
+            <translation>Paleisti iš naujo dabar</translation>
+        </message>
     </context>
     <context>
         <name>NavItem</name>
@@ -1608,6 +1656,41 @@ Pasilaikykite viską, ką darote.</translation>
         </message>
     </context>
     <context>
+        <name>SteamInstaller</name>
+        <message>
+            <source>Steam needs 32-bit apps, which Strict and Maximum protection keep off. Choose another level in Settings &gt; Privacy and security, then try again.</source>
+            <translation>Steam reikia 32 bitų programų, kurias griežta ir didžiausia apsauga laiko išjungtas. Pasirinkite kitą lygį srityje Nustatymai &gt; Privatumas ir sauga ir bandykite dar kartą.</translation>
+        </message>
+        <message>
+            <source>Couldn't reach Valve's download. Check you're online and try again.</source>
+            <translation>Nepavyko pasiekti Valve atsisiuntimo. Patikrinkite, ar esate prisijungę prie interneto, ir bandykite dar kartą.</translation>
+        </message>
+        <message>
+            <source>Valve's download wasn't the Steam package it should be, so nothing was installed. Try again later.</source>
+            <translation>Valve atsisiuntimas nebuvo tinkamas Steam paketas, todėl nieko neįdiegta. Bandykite dar kartą vėliau.</translation>
+        </message>
+        <message>
+            <source>Steam is installed, but the 32-bit parts it needs couldn't be. Steam asks for them when it first opens.</source>
+            <translation>Steam įdiegta, bet jai reikalingų 32 bitų dalių įdiegti nepavyko. Steam jų paprašys pirmą kartą atidaryta.</translation>
+        </message>
+        <message>
+            <source>Steam is installed, but 32-bit apps couldn't be turned on. Turn on Steam and 32-bit apps in Settings &gt; Privacy and security.</source>
+            <translation>Steam įdiegta, bet nepavyko įjungti 32 bitų programų. Įjunkite Steam ir 32 bitų programas srityje Nustatymai &gt; Privatumas ir sauga.</translation>
+        </message>
+        <message>
+            <source>Steam couldn't be installed. Try again in a few minutes.</source>
+            <translation>Nepavyko įdiegti Steam. Bandykite dar kartą po kelių minučių.</translation>
+        </message>
+        <message>
+            <source>Steam is already being installed.</source>
+            <translation>Steam jau diegiama.</translation>
+        </message>
+        <message>
+            <source>Installing Steam needs a newer Wild OS. Update in Settings &gt; Updates, then try again.</source>
+            <translation>Norint įdiegti Steam, reikia naujesnės Wild OS. Atnaujinkite srityje Nustatymai &gt; Naujinimai ir bandykite dar kartą.</translation>
+        </message>
+    </context>
+    <context>
         <name>StoreApp</name>
         <message>
             <source>Every file on this computer</source>
@@ -1848,6 +1931,10 @@ Pasilaikykite viską, ką darote.</translation>
         <message>
             <source>Waiting for another install to finish</source>
             <translation>Laukiama, kol baigsis kitas diegimas</translation>
+        </message>
+        <message>
+            <source>Turning on 32-bit apps</source>
+            <translation>Įjungiamos 32 bitų programos</translation>
         </message>
     </context>
     <context>

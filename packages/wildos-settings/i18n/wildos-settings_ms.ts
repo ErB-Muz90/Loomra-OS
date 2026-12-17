@@ -3552,7 +3552,7 @@
         </message>
         <message>
             <source>Install Steam first. The Store takes you to Valve's download.</source>
-            <translation type="unfinished" />
+            <translation>Pasang Steam dahulu. Store membawa anda ke muat turun Valve.</translation>
         </message>
     </context>
     <context>
@@ -6775,7 +6775,7 @@
         </message>
         <message>
             <source>Frame rate, frame time, and processor and graphics readings, in Vulkan and Proton games. Install Steam first: Get it in the Store, which also turns on 32-bit apps. This switch works as soon as Steam is installed.</source>
-            <translation type="unfinished" />
+            <translation>Kadar bingkai, masa bingkai, serta bacaan pemproses dan grafik, dalam permainan Vulkan dan Proton. Pasang Steam dahulu: dapatkannya dalam Store, yang turut menghidupkan apl 32-bit. Suis ini berfungsi sebaik sahaja Steam dipasang.</translation>
         </message>
     </context>
     <context>
@@ -6822,7 +6822,7 @@
         </message>
         <message>
             <source>Runs a game in a window of its own size: upscale an older game to your screen, or give it a resolution or frame rate cap of its own. Install Steam first: Get it in the Store, which also turns on 32-bit apps. This switch works as soon as Steam is installed.</source>
-            <translation type="unfinished" />
+            <translation>Menjalankan permainan dalam tetingkap bersaiz sendiri: besarkan permainan lama ke skrin anda, atau berikan resolusi atau had kadar bingkai tersendiri. Pasang Steam dahulu: dapatkannya dalam Store, yang turut menghidupkan apl 32-bit. Suis ini berfungsi sebaik sahaja Steam dipasang.</translation>
         </message>
     </context>
     <context>
@@ -14869,11 +14869,11 @@
         </message>
         <message>
             <source>Screen lock</source>
-            <translation type="unfinished">Kunci skrin</translation>
+            <translation>Kunci skrin</translation>
         </message>
         <message>
             <source>When the screen locks and asks for your password</source>
-            <translation type="unfinished">Apabila skrin dikunci dan meminta kata laluan anda</translation>
+            <translation>Bila skrin dikunci dan meminta kata laluan anda</translation>
         </message>
     </context>
     <context>
@@ -21858,7 +21858,7 @@
         </message>
         <message>
             <source>Restart when no one is using the PC</source>
-            <translation type="unfinished" />
+            <translation>Mulakan semula apabila tiada sesiapa menggunakan PC</translation>
         </message>
     </context>
     <context>

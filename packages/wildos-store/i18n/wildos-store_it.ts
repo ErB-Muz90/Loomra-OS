@@ -277,6 +277,26 @@
             <source>Install from %1 instead</source>
             <translation>Installa invece da %1</translation>
         </message>
+        <message>
+            <source>Restart to finish setting up Steam</source>
+            <translation>Riavvia per completare la configurazione di Steam</translation>
+        </message>
+        <message>
+            <source>Installing Steam from Valve</source>
+            <translation>Installazione di Steam da Valve</translation>
+        </message>
+        <message>
+            <source>Steam opens once your PC has restarted with 32-bit apps on.</source>
+            <translation>Steam si apre dopo che il PC si è riavviato con le app a 32 bit attive.</translation>
+        </message>
+        <message>
+            <source>Get installs Valve's own Steam and turns on Steam and 32-bit apps, which it needs, all with one password. If 32-bit apps were off, Steam opens after a restart. The Flathub version isn't used, as its sandbox can stop controllers, overlays and games with anti-cheat from working.</source>
+            <translation>Ottieni installa lo Steam ufficiale di Valve e attiva Steam e app a 32 bit, che gli servono, il tutto con una sola password. Se le app a 32 bit erano disattivate, Steam si apre dopo un riavvio. La versione di Flathub non viene usata, perché la sua sandbox può impedire il funzionamento di controller, overlay e giochi con anti-cheat.</translation>
+        </message>
+        <message>
+            <source>Restart now</source>
+            <translation>Riavvia ora</translation>
+        </message>
     </context>
     <context>
         <name>BrowsePage</name>
@@ -908,6 +928,18 @@ Mantieni tutto ciò che fai.</translation>
             <source>Downloading the file</source>
             <translation>Download del file in corso</translation>
         </message>
+        <message>
+            <source>Turning on 32-bit apps</source>
+            <translation>Attivazione delle app a 32 bit</translation>
+        </message>
+        <message>
+            <source>Installed. Restart your PC before opening it, so the 32-bit apps it needs are on.</source>
+            <translation>Installata. Riavvia il PC prima di aprirla, così le app a 32 bit che le servono saranno attive.</translation>
+        </message>
+        <message>
+            <source>Restart now</source>
+            <translation>Riavvia ora</translation>
+        </message>
     </context>
     <context>
         <name>FlatpakBackend</name>
@@ -1280,6 +1312,22 @@ Mantieni tutto ciò che fai.</translation>
             <source>Settings</source>
             <translation>Impostazioni</translation>
         </message>
+        <message>
+            <source>Restart to finish setting up %1</source>
+            <translation>Riavvia per completare la configurazione di %1</translation>
+        </message>
+        <message>
+            <source>%1 is installed. It needs 32-bit apps, which are on from the next start. Restart now, or later before you open it.</source>
+            <translation>%1 è installato. Gli servono le app a 32 bit, che saranno attive dal prossimo avvio. Riavvia ora, o più tardi prima di aprirlo.</translation>
+        </message>
+        <message>
+            <source>Later</source>
+            <translation>Più tardi</translation>
+        </message>
+        <message>
+            <source>Restart now</source>
+            <translation>Riavvia ora</translation>
+        </message>
     </context>
     <context>
         <name>NavItem</name>
@@ -1608,6 +1656,41 @@ Mantieni tutto ciò che fai.</translation>
         </message>
     </context>
     <context>
+        <name>SteamInstaller</name>
+        <message>
+            <source>Steam needs 32-bit apps, which Strict and Maximum protection keep off. Choose another level in Settings &gt; Privacy and security, then try again.</source>
+            <translation>Steam ha bisogno delle app a 32 bit, che le protezioni Rigorosa e Massima tengono disattivate. Scegli un altro livello in Impostazioni &gt; Privacy e sicurezza, poi riprova.</translation>
+        </message>
+        <message>
+            <source>Couldn't reach Valve's download. Check you're online and try again.</source>
+            <translation>Impossibile raggiungere il download di Valve. Controlla di essere online e riprova.</translation>
+        </message>
+        <message>
+            <source>Valve's download wasn't the Steam package it should be, so nothing was installed. Try again later.</source>
+            <translation>Il download di Valve non era il pacchetto Steam previsto, quindi non è stato installato nulla. Riprova più tardi.</translation>
+        </message>
+        <message>
+            <source>Steam is installed, but the 32-bit parts it needs couldn't be. Steam asks for them when it first opens.</source>
+            <translation>Steam è installato, ma non è stato possibile installare i componenti a 32 bit che gli servono. Steam li chiederà alla prima apertura.</translation>
+        </message>
+        <message>
+            <source>Steam is installed, but 32-bit apps couldn't be turned on. Turn on Steam and 32-bit apps in Settings &gt; Privacy and security.</source>
+            <translation>Steam è installato, ma non è stato possibile attivare le app a 32 bit. Attiva Steam e app a 32 bit in Impostazioni &gt; Privacy e sicurezza.</translation>
+        </message>
+        <message>
+            <source>Steam couldn't be installed. Try again in a few minutes.</source>
+            <translation>Impossibile installare Steam. Riprova tra qualche minuto.</translation>
+        </message>
+        <message>
+            <source>Steam is already being installed.</source>
+            <translation>Steam è già in fase di installazione.</translation>
+        </message>
+        <message>
+            <source>Installing Steam needs a newer Wild OS. Update in Settings &gt; Updates, then try again.</source>
+            <translation>Per installare Steam serve una versione più recente di Wild OS. Aggiorna in Impostazioni &gt; Aggiornamenti, poi riprova.</translation>
+        </message>
+    </context>
+    <context>
         <name>StoreApp</name>
         <message>
             <source>Every file on this computer</source>
@@ -1848,6 +1931,10 @@ Mantieni tutto ciò che fai.</translation>
         <message>
             <source>Waiting for another install to finish</source>
             <translation>In attesa che finisca un'altra installazione</translation>
+        </message>
+        <message>
+            <source>Turning on 32-bit apps</source>
+            <translation>Attivazione delle app a 32 bit</translation>
         </message>
     </context>
     <context>

@@ -3558,7 +3558,7 @@
         </message>
         <message>
             <source>Install Steam first. The Store takes you to Valve's download.</source>
-            <translation type="unfinished" />
+            <translation>Najprv nainštalujte Steam. Store vás presmeruje na stiahnutie od Valve.</translation>
         </message>
     </context>
     <context>
@@ -6781,7 +6781,7 @@
         </message>
         <message>
             <source>Frame rate, frame time, and processor and graphics readings, in Vulkan and Proton games. Install Steam first: Get it in the Store, which also turns on 32-bit apps. This switch works as soon as Steam is installed.</source>
-            <translation type="unfinished" />
+            <translation>Snímková frekvencia, čas snímky a údaje procesora a grafiky v hrách pre Vulkan a Proton. Najprv nainštalujte Steam: získajte ho v Store, ktorý zároveň zapne 32-bitové aplikácie. Tento prepínač funguje hneď, ako je Steam nainštalovaný.</translation>
         </message>
     </context>
     <context>
@@ -6828,7 +6828,7 @@
         </message>
         <message>
             <source>Runs a game in a window of its own size: upscale an older game to your screen, or give it a resolution or frame rate cap of its own. Install Steam first: Get it in the Store, which also turns on 32-bit apps. This switch works as soon as Steam is installed.</source>
-            <translation type="unfinished" />
+            <translation>Spustí hru v okne vlastnej veľkosti: roztiahne staršiu hru na obrazovku alebo jej dá vlastné rozlíšenie či obmedzenie snímok. Najprv nainštalujte Steam: získajte ho v Store, ktorý zároveň zapne 32-bitové aplikácie. Tento prepínač funguje hneď, ako je Steam nainštalovaný.</translation>
         </message>
     </context>
     <context>
@@ -14893,11 +14893,11 @@
         </message>
         <message>
             <source>Screen lock</source>
-            <translation type="unfinished">Uzamknutie obrazovky</translation>
+            <translation>Uzamknutie obrazovky</translation>
         </message>
         <message>
             <source>When the screen locks and asks for your password</source>
-            <translation type="unfinished" />
+            <translation>Kedy sa obrazovka uzamkne a vyžiada heslo</translation>
         </message>
     </context>
     <context>
@@ -21886,7 +21886,7 @@
         </message>
         <message>
             <source>Restart when no one is using the PC</source>
-            <translation type="unfinished" />
+            <translation>Reštartovať, keď počítač nikto nepoužíva</translation>
         </message>
     </context>
     <context>

@@ -277,6 +277,26 @@
             <source>Install from %1 instead</source>
             <translation>ติดตั้งจาก %1 แทน</translation>
         </message>
+        <message>
+            <source>Restart to finish setting up Steam</source>
+            <translation>รีสตาร์ตเพื่อตั้งค่า Steam ให้เสร็จ</translation>
+        </message>
+        <message>
+            <source>Installing Steam from Valve</source>
+            <translation>กำลังติดตั้ง Steam จาก Valve</translation>
+        </message>
+        <message>
+            <source>Steam opens once your PC has restarted with 32-bit apps on.</source>
+            <translation>Steam จะเปิดเมื่อพีซีของคุณรีสตาร์ตโดยเปิดแอป 32 บิตแล้ว</translation>
+        </message>
+        <message>
+            <source>Get installs Valve's own Steam and turns on Steam and 32-bit apps, which it needs, all with one password. If 32-bit apps were off, Steam opens after a restart. The Flathub version isn't used, as its sandbox can stop controllers, overlays and games with anti-cheat from working.</source>
+            <translation>รับ จะติดตั้ง Steam ของ Valve เอง และเปิด Steam และแอป 32 บิต ซึ่ง Steam ต้องใช้ ทั้งหมดด้วยรหัสผ่านเดียว หากแอป 32 บิตปิดอยู่ Steam จะเปิดหลังรีสตาร์ต ไม่ได้ใช้เวอร์ชันจาก Flathub เพราะแซนด์บ็อกซ์ของเวอร์ชันนั้นอาจทำให้คอนโทรลเลอร์ โอเวอร์เลย์ และเกมที่มีระบบป้องกันการโกงทำงานไม่ได้</translation>
+        </message>
+        <message>
+            <source>Restart now</source>
+            <translation>รีสตาร์ตเดี๋ยวนี้</translation>
+        </message>
     </context>
     <context>
         <name>BrowsePage</name>
@@ -908,6 +928,18 @@ Keep everything you do.</source>
             <source>Downloading the file</source>
             <translation>กำลังดาวน์โหลดไฟล์</translation>
         </message>
+        <message>
+            <source>Turning on 32-bit apps</source>
+            <translation>กำลังเปิดแอป 32 บิต</translation>
+        </message>
+        <message>
+            <source>Installed. Restart your PC before opening it, so the 32-bit apps it needs are on.</source>
+            <translation>ติดตั้งแล้ว รีสตาร์ตพีซีของคุณก่อนเปิดใช้ เพื่อให้แอป 32 บิตที่ต้องใช้เปิดอยู่</translation>
+        </message>
+        <message>
+            <source>Restart now</source>
+            <translation>รีสตาร์ตเดี๋ยวนี้</translation>
+        </message>
     </context>
     <context>
         <name>FlatpakBackend</name>
@@ -1280,6 +1312,22 @@ Keep everything you do.</source>
             <source>Settings</source>
             <translation>การตั้งค่า</translation>
         </message>
+        <message>
+            <source>Restart to finish setting up %1</source>
+            <translation>รีสตาร์ตเพื่อตั้งค่า %1 ให้เสร็จ</translation>
+        </message>
+        <message>
+            <source>%1 is installed. It needs 32-bit apps, which are on from the next start. Restart now, or later before you open it.</source>
+            <translation>ติดตั้ง %1 แล้ว ต้องใช้แอป 32 บิต ซึ่งจะเปิดตั้งแต่การเริ่มระบบครั้งถัดไป รีสตาร์ตเดี๋ยวนี้ หรือภายหลังก่อนเปิดใช้</translation>
+        </message>
+        <message>
+            <source>Later</source>
+            <translation>ภายหลัง</translation>
+        </message>
+        <message>
+            <source>Restart now</source>
+            <translation>รีสตาร์ตเดี๋ยวนี้</translation>
+        </message>
     </context>
     <context>
         <name>NavItem</name>
@@ -1608,6 +1656,41 @@ Keep everything you do.</source>
         </message>
     </context>
     <context>
+        <name>SteamInstaller</name>
+        <message>
+            <source>Steam needs 32-bit apps, which Strict and Maximum protection keep off. Choose another level in Settings &gt; Privacy and security, then try again.</source>
+            <translation>Steam ต้องใช้แอป 32 บิต ซึ่งการป้องกันระดับเข้มงวดและสูงสุดปิดไว้ เลือกระดับอื่นใน การตั้งค่า &gt; ความเป็นส่วนตัวและความปลอดภัย แล้วลองอีกครั้ง</translation>
+        </message>
+        <message>
+            <source>Couldn't reach Valve's download. Check you're online and try again.</source>
+            <translation>เข้าถึงหน้าดาวน์โหลดของ Valve ไม่ได้ ตรวจสอบว่าคุณออนไลน์อยู่แล้วลองอีกครั้ง</translation>
+        </message>
+        <message>
+            <source>Valve's download wasn't the Steam package it should be, so nothing was installed. Try again later.</source>
+            <translation>ไฟล์ที่ดาวน์โหลดจาก Valve ไม่ใช่แพ็กเกจ Steam ที่ควรเป็น จึงไม่ได้ติดตั้งอะไรเลย ลองอีกครั้งภายหลัง</translation>
+        </message>
+        <message>
+            <source>Steam is installed, but the 32-bit parts it needs couldn't be. Steam asks for them when it first opens.</source>
+            <translation>ติดตั้ง Steam แล้ว แต่ติดตั้งส่วน 32 บิตที่ต้องใช้ไม่ได้ Steam จะขอส่วนเหล่านั้นเมื่อเปิดครั้งแรก</translation>
+        </message>
+        <message>
+            <source>Steam is installed, but 32-bit apps couldn't be turned on. Turn on Steam and 32-bit apps in Settings &gt; Privacy and security.</source>
+            <translation>ติดตั้ง Steam แล้ว แต่เปิดแอป 32 บิตไม่ได้ เปิด Steam และแอป 32 บิต ใน การตั้งค่า &gt; ความเป็นส่วนตัวและความปลอดภัย</translation>
+        </message>
+        <message>
+            <source>Steam couldn't be installed. Try again in a few minutes.</source>
+            <translation>ติดตั้ง Steam ไม่ได้ ลองอีกครั้งในอีกสองสามนาที</translation>
+        </message>
+        <message>
+            <source>Steam is already being installed.</source>
+            <translation>กำลังติดตั้ง Steam อยู่แล้ว</translation>
+        </message>
+        <message>
+            <source>Installing Steam needs a newer Wild OS. Update in Settings &gt; Updates, then try again.</source>
+            <translation>การติดตั้ง Steam ต้องใช้ Wild OS ที่ใหม่กว่า อัปเดตใน การตั้งค่า &gt; การอัปเดต แล้วลองอีกครั้ง</translation>
+        </message>
+    </context>
+    <context>
         <name>StoreApp</name>
         <message>
             <source>Every file on this computer</source>
@@ -1848,6 +1931,10 @@ Keep everything you do.</source>
         <message>
             <source>Waiting for another install to finish</source>
             <translation>กำลังรอให้การติดตั้งอื่นเสร็จ</translation>
+        </message>
+        <message>
+            <source>Turning on 32-bit apps</source>
+            <translation>กำลังเปิดแอป 32 บิต</translation>
         </message>
     </context>
     <context>

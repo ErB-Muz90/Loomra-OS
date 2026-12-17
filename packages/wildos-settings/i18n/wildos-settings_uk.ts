@@ -3558,7 +3558,7 @@
         </message>
         <message>
             <source>Install Steam first. The Store takes you to Valve's download.</source>
-            <translation type="unfinished" />
+            <translation>Спершу встановіть Steam. Store відкриє сторінку завантаження Valve.</translation>
         </message>
     </context>
     <context>
@@ -6781,7 +6781,7 @@
         </message>
         <message>
             <source>Frame rate, frame time, and processor and graphics readings, in Vulkan and Proton games. Install Steam first: Get it in the Store, which also turns on 32-bit apps. This switch works as soon as Steam is installed.</source>
-            <translation type="unfinished" />
+            <translation>Частота кадрів, час кадру й показники процесора та графіки в іграх Vulkan і Proton. Спершу встановіть Steam: отримайте його в Store, і це також увімкне 32-розрядні програми. Цей перемикач запрацює, щойно Steam буде встановлено.</translation>
         </message>
     </context>
     <context>
@@ -6828,7 +6828,7 @@
         </message>
         <message>
             <source>Runs a game in a window of its own size: upscale an older game to your screen, or give it a resolution or frame rate cap of its own. Install Steam first: Get it in the Store, which also turns on 32-bit apps. This switch works as soon as Steam is installed.</source>
-            <translation type="unfinished" />
+            <translation>Запускає гру у вікні власного розміру: розтягніть стару гру на весь екран або задайте їй власну роздільність чи обмеження кадрів. Спершу встановіть Steam: отримайте його в Store, і це також увімкне 32-розрядні програми. Цей перемикач запрацює, щойно Steam буде встановлено.</translation>
         </message>
     </context>
     <context>
@@ -14893,11 +14893,11 @@
         </message>
         <message>
             <source>Screen lock</source>
-            <translation type="unfinished">Блокування екрана</translation>
+            <translation>Блокування екрана</translation>
         </message>
         <message>
             <source>When the screen locks and asks for your password</source>
-            <translation type="unfinished">Коли екран блокується й запитує пароль</translation>
+            <translation>Коли екран блокується й запитує пароль</translation>
         </message>
     </context>
     <context>
@@ -21886,7 +21886,7 @@
         </message>
         <message>
             <source>Restart when no one is using the PC</source>
-            <translation type="unfinished" />
+            <translation>Перезавантажувати, коли ПК ніхто не використовує</translation>
         </message>
     </context>
     <context>

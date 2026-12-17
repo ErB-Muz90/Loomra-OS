@@ -3552,7 +3552,7 @@
         </message>
         <message>
             <source>Install Steam first. The Store takes you to Valve's download.</source>
-            <translation type="unfinished" />
+            <translation>먼저 Steam을 설치하세요. Store에서 Valve 다운로드로 이동합니다.</translation>
         </message>
     </context>
     <context>
@@ -6775,7 +6775,7 @@
         </message>
         <message>
             <source>Frame rate, frame time, and processor and graphics readings, in Vulkan and Proton games. Install Steam first: Get it in the Store, which also turns on 32-bit apps. This switch works as soon as Steam is installed.</source>
-            <translation type="unfinished" />
+            <translation>Vulkan 및 Proton 게임에서 프레임 속도, 프레임 시간, 프로세서 및 그래픽 수치를 표시합니다. 먼저 Steam을 설치하세요. Store에서 받으면 32비트 앱도 켜집니다. 이 스위치는 Steam이 설치되는 즉시 작동합니다.</translation>
         </message>
     </context>
     <context>
@@ -6822,7 +6822,7 @@
         </message>
         <message>
             <source>Runs a game in a window of its own size: upscale an older game to your screen, or give it a resolution or frame rate cap of its own. Install Steam first: Get it in the Store, which also turns on 32-bit apps. This switch works as soon as Steam is installed.</source>
-            <translation type="unfinished" />
+            <translation>게임을 자체 크기의 창에서 실행합니다. 오래된 게임을 화면 크기로 키우거나, 고유한 해상도나 프레임 제한을 줄 수 있습니다. 먼저 Steam을 설치하세요. Store에서 받으면 32비트 앱도 켜집니다. 이 스위치는 Steam이 설치되는 즉시 작동합니다.</translation>
         </message>
     </context>
     <context>
@@ -14869,11 +14869,11 @@
         </message>
         <message>
             <source>Screen lock</source>
-            <translation type="unfinished">화면 잠금</translation>
+            <translation>화면 잠금</translation>
         </message>
         <message>
             <source>When the screen locks and asks for your password</source>
-            <translation type="unfinished">화면이 잠기고 암호를 요구하는 시점</translation>
+            <translation>화면이 잠기고 암호를 요구하는 시점</translation>
         </message>
     </context>
     <context>
@@ -21858,7 +21858,7 @@
         </message>
         <message>
             <source>Restart when no one is using the PC</source>
-            <translation type="unfinished" />
+            <translation>아무도 PC를 사용하지 않을 때 다시 시작</translation>
         </message>
     </context>
     <context>

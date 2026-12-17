@@ -277,6 +277,26 @@
             <source>Install from %1 instead</source>
             <translation>Pasang daripada %1 sebaliknya</translation>
         </message>
+        <message>
+            <source>Restart to finish setting up Steam</source>
+            <translation>Mulakan semula untuk selesai menyediakan Steam</translation>
+        </message>
+        <message>
+            <source>Installing Steam from Valve</source>
+            <translation>Memasang Steam daripada Valve</translation>
+        </message>
+        <message>
+            <source>Steam opens once your PC has restarted with 32-bit apps on.</source>
+            <translation>Steam dibuka sebaik sahaja PC anda dimulakan semula dengan apl 32-bit dihidupkan.</translation>
+        </message>
+        <message>
+            <source>Get installs Valve's own Steam and turns on Steam and 32-bit apps, which it needs, all with one password. If 32-bit apps were off, Steam opens after a restart. The Flathub version isn't used, as its sandbox can stop controllers, overlays and games with anti-cheat from working.</source>
+            <translation>Dapatkan memasang Steam asli Valve dan menghidupkan Steam dan apl 32-bit yang diperlukannya, semuanya dengan satu kata laluan. Jika apl 32-bit dimatikan, Steam dibuka selepas mula semula. Versi Flathub tidak digunakan, kerana kotak pasirnya boleh menghalang pengawal, tindihan dan permainan dengan anti-cheat daripada berfungsi.</translation>
+        </message>
+        <message>
+            <source>Restart now</source>
+            <translation>Mulakan semula sekarang</translation>
+        </message>
     </context>
     <context>
         <name>BrowsePage</name>
@@ -908,6 +928,18 @@ Kekalkan semua yang anda lakukan.</translation>
             <source>Downloading the file</source>
             <translation>Memuat turun fail</translation>
         </message>
+        <message>
+            <source>Turning on 32-bit apps</source>
+            <translation>Menghidupkan apl 32-bit</translation>
+        </message>
+        <message>
+            <source>Installed. Restart your PC before opening it, so the 32-bit apps it needs are on.</source>
+            <translation>Dipasang. Mulakan semula PC anda sebelum membukanya, supaya apl 32-bit yang diperlukannya dihidupkan.</translation>
+        </message>
+        <message>
+            <source>Restart now</source>
+            <translation>Mulakan semula sekarang</translation>
+        </message>
     </context>
     <context>
         <name>FlatpakBackend</name>
@@ -1280,6 +1312,22 @@ Kekalkan semua yang anda lakukan.</translation>
             <source>Settings</source>
             <translation>Tetapan</translation>
         </message>
+        <message>
+            <source>Restart to finish setting up %1</source>
+            <translation>Mulakan semula untuk selesai menyediakan %1</translation>
+        </message>
+        <message>
+            <source>%1 is installed. It needs 32-bit apps, which are on from the next start. Restart now, or later before you open it.</source>
+            <translation>%1 telah dipasang. Ia memerlukan apl 32-bit, yang dihidupkan mulai permulaan seterusnya. Mulakan semula sekarang, atau kemudian sebelum anda membukanya.</translation>
+        </message>
+        <message>
+            <source>Later</source>
+            <translation>Nanti</translation>
+        </message>
+        <message>
+            <source>Restart now</source>
+            <translation>Mulakan semula sekarang</translation>
+        </message>
     </context>
     <context>
         <name>NavItem</name>
@@ -1608,6 +1656,41 @@ Kekalkan semua yang anda lakukan.</translation>
         </message>
     </context>
     <context>
+        <name>SteamInstaller</name>
+        <message>
+            <source>Steam needs 32-bit apps, which Strict and Maximum protection keep off. Choose another level in Settings &gt; Privacy and security, then try again.</source>
+            <translation>Steam memerlukan apl 32-bit, yang dimatikan oleh perlindungan Ketat dan Maksimum. Pilih tahap lain dalam Tetapan &gt; Privasi dan keselamatan, kemudian cuba lagi.</translation>
+        </message>
+        <message>
+            <source>Couldn't reach Valve's download. Check you're online and try again.</source>
+            <translation>Tidak dapat mencapai muat turun Valve. Semak anda dalam talian dan cuba lagi.</translation>
+        </message>
+        <message>
+            <source>Valve's download wasn't the Steam package it should be, so nothing was installed. Try again later.</source>
+            <translation>Muat turun Valve bukan pakej Steam yang sepatutnya, jadi tiada apa-apa dipasang. Cuba lagi nanti.</translation>
+        </message>
+        <message>
+            <source>Steam is installed, but the 32-bit parts it needs couldn't be. Steam asks for them when it first opens.</source>
+            <translation>Steam telah dipasang, tetapi bahagian 32-bit yang diperlukannya tidak dapat dipasang. Steam akan memintanya apabila mula-mula dibuka.</translation>
+        </message>
+        <message>
+            <source>Steam is installed, but 32-bit apps couldn't be turned on. Turn on Steam and 32-bit apps in Settings &gt; Privacy and security.</source>
+            <translation>Steam telah dipasang, tetapi apl 32-bit tidak dapat dihidupkan. Hidupkan Steam dan apl 32-bit dalam Tetapan &gt; Privasi dan keselamatan.</translation>
+        </message>
+        <message>
+            <source>Steam couldn't be installed. Try again in a few minutes.</source>
+            <translation>Steam tidak dapat dipasang. Cuba lagi dalam beberapa minit.</translation>
+        </message>
+        <message>
+            <source>Steam is already being installed.</source>
+            <translation>Steam sedang dipasang.</translation>
+        </message>
+        <message>
+            <source>Installing Steam needs a newer Wild OS. Update in Settings &gt; Updates, then try again.</source>
+            <translation>Memasang Steam memerlukan Wild OS yang lebih baharu. Kemas kini dalam Tetapan &gt; Kemas kini, kemudian cuba lagi.</translation>
+        </message>
+    </context>
+    <context>
         <name>StoreApp</name>
         <message>
             <source>Every file on this computer</source>
@@ -1848,6 +1931,10 @@ Kekalkan semua yang anda lakukan.</translation>
         <message>
             <source>Waiting for another install to finish</source>
             <translation>Menunggu pemasangan lain selesai</translation>
+        </message>
+        <message>
+            <source>Turning on 32-bit apps</source>
+            <translation>Menghidupkan apl 32-bit</translation>
         </message>
     </context>
     <context>

@@ -3552,7 +3552,7 @@
         </message>
         <message>
             <source>Install Steam first. The Store takes you to Valve's download.</source>
-            <translation type="unfinished" />
+            <translation>Hãy cài Steam trước. Store sẽ đưa bạn đến trang tải về của Valve.</translation>
         </message>
     </context>
     <context>
@@ -6775,7 +6775,7 @@
         </message>
         <message>
             <source>Frame rate, frame time, and processor and graphics readings, in Vulkan and Proton games. Install Steam first: Get it in the Store, which also turns on 32-bit apps. This switch works as soon as Steam is installed.</source>
-            <translation type="unfinished" />
+            <translation>Tốc độ khung hình, thời gian khung hình, và số đo bộ xử lý và đồ họa, trong trò chơi Vulkan và Proton. Hãy cài Steam trước: tải về trong Store, việc này cũng bật ứng dụng 32 bit. Công tắc này hoạt động ngay khi Steam được cài đặt.</translation>
         </message>
     </context>
     <context>
@@ -6822,7 +6822,7 @@
         </message>
         <message>
             <source>Runs a game in a window of its own size: upscale an older game to your screen, or give it a resolution or frame rate cap of its own. Install Steam first: Get it in the Store, which also turns on 32-bit apps. This switch works as soon as Steam is installed.</source>
-            <translation type="unfinished" />
+            <translation>Chạy trò chơi trong cửa sổ có kích thước riêng: phóng to trò chơi cũ lên màn hình của bạn, hoặc đặt độ phân giải hay giới hạn khung hình riêng cho nó. Hãy cài Steam trước: tải về trong Store, việc này cũng bật ứng dụng 32 bit. Công tắc này hoạt động ngay khi Steam được cài đặt.</translation>
         </message>
     </context>
     <context>
@@ -14869,11 +14869,11 @@
         </message>
         <message>
             <source>Screen lock</source>
-            <translation type="unfinished">Khóa màn hình</translation>
+            <translation>Khóa màn hình</translation>
         </message>
         <message>
             <source>When the screen locks and asks for your password</source>
-            <translation type="unfinished" />
+            <translation>Khi màn hình khóa và yêu cầu mật khẩu của bạn</translation>
         </message>
     </context>
     <context>
@@ -21858,7 +21858,7 @@
         </message>
         <message>
             <source>Restart when no one is using the PC</source>
-            <translation type="unfinished" />
+            <translation>Khởi động lại khi không ai dùng PC</translation>
         </message>
     </context>
     <context>

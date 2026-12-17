@@ -3555,7 +3555,7 @@
         </message>
         <message>
             <source>Install Steam first. The Store takes you to Valve's download.</source>
-            <translation type="unfinished" />
+            <translation>I-install muna ang Steam. Dadalhin ka ng Store sa download ng Valve.</translation>
         </message>
     </context>
     <context>
@@ -6778,7 +6778,7 @@
         </message>
         <message>
             <source>Frame rate, frame time, and processor and graphics readings, in Vulkan and Proton games. Install Steam first: Get it in the Store, which also turns on 32-bit apps. This switch works as soon as Steam is installed.</source>
-            <translation type="unfinished" />
+            <translation>Frame rate, frame time, at mga reading ng processor at graphics, sa mga larong Vulkan at Proton. I-install muna ang Steam: Kunin ito sa Store, na nag-o-on din ng mga 32-bit na app. Gagana ang switch na ito sa sandaling ma-install ang Steam.</translation>
         </message>
     </context>
     <context>
@@ -6825,7 +6825,7 @@
         </message>
         <message>
             <source>Runs a game in a window of its own size: upscale an older game to your screen, or give it a resolution or frame rate cap of its own. Install Steam first: Get it in the Store, which also turns on 32-bit apps. This switch works as soon as Steam is installed.</source>
-            <translation type="unfinished" />
+            <translation>Pinapatakbo ang laro sa sariling laki ng window: palakihin ang lumang laro sa iyong screen, o bigyan ito ng sariling resolution o limit sa frame rate. I-install muna ang Steam: Kunin ito sa Store, na nag-o-on din ng mga 32-bit na app. Gagana ang switch na ito sa sandaling ma-install ang Steam.</translation>
         </message>
     </context>
     <context>
@@ -14881,11 +14881,11 @@
         </message>
         <message>
             <source>Screen lock</source>
-            <translation type="unfinished" />
+            <translation>Screen lock</translation>
         </message>
         <message>
             <source>When the screen locks and asks for your password</source>
-            <translation type="unfinished" />
+            <translation>Kung kailan nagla-lock ang screen at humihingi ng iyong password</translation>
         </message>
     </context>
     <context>
@@ -21872,7 +21872,7 @@
         </message>
         <message>
             <source>Restart when no one is using the PC</source>
-            <translation type="unfinished" />
+            <translation>Mag-restart kapag walang gumagamit ng PC</translation>
         </message>
     </context>
     <context>

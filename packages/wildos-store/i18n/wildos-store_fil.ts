@@ -277,6 +277,26 @@
             <source>Install from %1 instead</source>
             <translation>I-install na lang mula sa %1</translation>
         </message>
+        <message>
+            <source>Restart to finish setting up Steam</source>
+            <translation>I-restart para matapos ang pag-set up ng Steam</translation>
+        </message>
+        <message>
+            <source>Installing Steam from Valve</source>
+            <translation>Ini-install ang Steam mula sa Valve</translation>
+        </message>
+        <message>
+            <source>Steam opens once your PC has restarted with 32-bit apps on.</source>
+            <translation>Bubukas ang Steam kapag nag-restart na ang PC mo nang naka-on ang mga 32-bit na app.</translation>
+        </message>
+        <message>
+            <source>Get installs Valve's own Steam and turns on Steam and 32-bit apps, which it needs, all with one password. If 32-bit apps were off, Steam opens after a restart. The Flathub version isn't used, as its sandbox can stop controllers, overlays and games with anti-cheat from working.</source>
+            <translation>Ini-install ng Kunin ang sariling Steam ng Valve at ino-on ang Steam at mga 32-bit na app, na kailangan nito, lahat gamit ang isang password. Kung naka-off ang mga 32-bit na app, bubukas ang Steam pagkatapos mag-restart. Hindi ginagamit ang bersyon sa Flathub, dahil maaaring pigilan ng sandbox nito na gumana ang mga controller, overlay at larong may anti-cheat.</translation>
+        </message>
+        <message>
+            <source>Restart now</source>
+            <translation>I-restart ngayon</translation>
+        </message>
     </context>
     <context>
         <name>BrowsePage</name>
@@ -908,6 +928,18 @@ Panatilihin ang lahat ng ginagawa mo.</translation>
             <source>Downloading the file</source>
             <translation>Dina-download ang file</translation>
         </message>
+        <message>
+            <source>Turning on 32-bit apps</source>
+            <translation>Ino-on ang mga 32-bit na app</translation>
+        </message>
+        <message>
+            <source>Installed. Restart your PC before opening it, so the 32-bit apps it needs are on.</source>
+            <translation>Naka-install. I-restart ang PC mo bago ito buksan, para naka-on ang mga 32-bit na app na kailangan nito.</translation>
+        </message>
+        <message>
+            <source>Restart now</source>
+            <translation>I-restart ngayon</translation>
+        </message>
     </context>
     <context>
         <name>FlatpakBackend</name>
@@ -1280,6 +1312,22 @@ Panatilihin ang lahat ng ginagawa mo.</translation>
             <source>Settings</source>
             <translation>Mga Setting</translation>
         </message>
+        <message>
+            <source>Restart to finish setting up %1</source>
+            <translation>I-restart para matapos ang pag-set up ng %1</translation>
+        </message>
+        <message>
+            <source>%1 is installed. It needs 32-bit apps, which are on from the next start. Restart now, or later before you open it.</source>
+            <translation>Naka-install ang %1. Kailangan nito ng mga 32-bit na app, na naka-on simula sa susunod na pag-start. I-restart ngayon, o mamaya bago mo ito buksan.</translation>
+        </message>
+        <message>
+            <source>Later</source>
+            <translation>Mamaya</translation>
+        </message>
+        <message>
+            <source>Restart now</source>
+            <translation>I-restart ngayon</translation>
+        </message>
     </context>
     <context>
         <name>NavItem</name>
@@ -1608,6 +1656,41 @@ Panatilihin ang lahat ng ginagawa mo.</translation>
         </message>
     </context>
     <context>
+        <name>SteamInstaller</name>
+        <message>
+            <source>Steam needs 32-bit apps, which Strict and Maximum protection keep off. Choose another level in Settings &gt; Privacy and security, then try again.</source>
+            <translation>Kailangan ng Steam ang mga 32-bit na app, na pinapanatiling naka-off ng Strict at Maximum na proteksyon. Pumili ng ibang antas sa Mga Setting &gt; Privacy at seguridad, pagkatapos ay subukan ulit.</translation>
+        </message>
+        <message>
+            <source>Couldn't reach Valve's download. Check you're online and try again.</source>
+            <translation>Hindi maabot ang download ng Valve. Tiyaking online ka at subukan ulit.</translation>
+        </message>
+        <message>
+            <source>Valve's download wasn't the Steam package it should be, so nothing was installed. Try again later.</source>
+            <translation>Hindi ang tamang Steam package ang download ng Valve, kaya walang na-install. Subukan ulit mamaya.</translation>
+        </message>
+        <message>
+            <source>Steam is installed, but the 32-bit parts it needs couldn't be. Steam asks for them when it first opens.</source>
+            <translation>Naka-install ang Steam, pero hindi ma-install ang mga 32-bit na bahagi na kailangan nito. Hihingin ito ng Steam sa unang pagbukas nito.</translation>
+        </message>
+        <message>
+            <source>Steam is installed, but 32-bit apps couldn't be turned on. Turn on Steam and 32-bit apps in Settings &gt; Privacy and security.</source>
+            <translation>Naka-install ang Steam, pero hindi ma-on ang mga 32-bit na app. I-on ang Steam at mga 32-bit na app sa Mga Setting &gt; Privacy at seguridad.</translation>
+        </message>
+        <message>
+            <source>Steam couldn't be installed. Try again in a few minutes.</source>
+            <translation>Hindi ma-install ang Steam. Subukan ulit pagkalipas ng ilang minuto.</translation>
+        </message>
+        <message>
+            <source>Steam is already being installed.</source>
+            <translation>Ini-install na ang Steam.</translation>
+        </message>
+        <message>
+            <source>Installing Steam needs a newer Wild OS. Update in Settings &gt; Updates, then try again.</source>
+            <translation>Kailangan ng mas bagong Wild OS para ma-install ang Steam. Mag-update sa Mga Setting &gt; Mga Update, pagkatapos ay subukan ulit.</translation>
+        </message>
+    </context>
+    <context>
         <name>StoreApp</name>
         <message>
             <source>Every file on this computer</source>
@@ -1848,6 +1931,10 @@ Panatilihin ang lahat ng ginagawa mo.</translation>
         <message>
             <source>Waiting for another install to finish</source>
             <translation>Hinihintay matapos ang isa pang pag-install</translation>
+        </message>
+        <message>
+            <source>Turning on 32-bit apps</source>
+            <translation>Ino-on ang mga 32-bit na app</translation>
         </message>
     </context>
     <context>

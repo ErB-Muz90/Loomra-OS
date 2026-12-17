@@ -277,6 +277,26 @@
             <source>Install from %1 instead</source>
             <translation>改為從 %1 安裝</translation>
         </message>
+        <message>
+            <source>Restart to finish setting up Steam</source>
+            <translation>重新啟動以完成 Steam 設定</translation>
+        </message>
+        <message>
+            <source>Installing Steam from Valve</source>
+            <translation>正在從 Valve 安裝 Steam</translation>
+        </message>
+        <message>
+            <source>Steam opens once your PC has restarted with 32-bit apps on.</source>
+            <translation>電腦在開啟 32 位元應用程式後重新啟動，Steam 就會開啟。</translation>
+        </message>
+        <message>
+            <source>Get installs Valve's own Steam and turns on Steam and 32-bit apps, which it needs, all with one password. If 32-bit apps were off, Steam opens after a restart. The Flathub version isn't used, as its sandbox can stop controllers, overlays and games with anti-cheat from working.</source>
+            <translation>「取得」會安裝 Valve 官方的 Steam，並開啟它需要的「Steam 和 32 位元應用程式」，只需輸入一次密碼。如果 32 位元應用程式原本是關閉的，Steam 會在重新啟動後開啟。不使用 Flathub 版本，因為它的沙箱可能導致控制器、疊加顯示和使用反作弊的遊戲無法運作。</translation>
+        </message>
+        <message>
+            <source>Restart now</source>
+            <translation>立即重新啟動</translation>
+        </message>
     </context>
     <context>
         <name>BrowsePage</name>
@@ -908,6 +928,18 @@ Keep everything you do.</source>
             <source>Downloading the file</source>
             <translation>正在下載檔案</translation>
         </message>
+        <message>
+            <source>Turning on 32-bit apps</source>
+            <translation>正在開啟 32 位元應用程式</translation>
+        </message>
+        <message>
+            <source>Installed. Restart your PC before opening it, so the 32-bit apps it needs are on.</source>
+            <translation>已安裝。開啟前請先重新啟動電腦，讓它需要的 32 位元應用程式開啟。</translation>
+        </message>
+        <message>
+            <source>Restart now</source>
+            <translation>立即重新啟動</translation>
+        </message>
     </context>
     <context>
         <name>FlatpakBackend</name>
@@ -1280,6 +1312,22 @@ Keep everything you do.</source>
             <source>Settings</source>
             <translation>設定</translation>
         </message>
+        <message>
+            <source>Restart to finish setting up %1</source>
+            <translation>重新啟動以完成 %1 設定</translation>
+        </message>
+        <message>
+            <source>%1 is installed. It needs 32-bit apps, which are on from the next start. Restart now, or later before you open it.</source>
+            <translation>%1 已安裝。它需要 32 位元應用程式，下次啟動後就會開啟。請立即重新啟動，或稍後在開啟它之前重新啟動。</translation>
+        </message>
+        <message>
+            <source>Later</source>
+            <translation>稍後</translation>
+        </message>
+        <message>
+            <source>Restart now</source>
+            <translation>立即重新啟動</translation>
+        </message>
     </context>
     <context>
         <name>NavItem</name>
@@ -1608,6 +1656,41 @@ Keep everything you do.</source>
         </message>
     </context>
     <context>
+        <name>SteamInstaller</name>
+        <message>
+            <source>Steam needs 32-bit apps, which Strict and Maximum protection keep off. Choose another level in Settings &gt; Privacy and security, then try again.</source>
+            <translation>Steam 需要 32 位元應用程式，而「嚴格」和「最高」保護等級會讓它們保持關閉。請在「設定」&gt;「隱私權與安全性」中選擇其他等級，然後再試一次。</translation>
+        </message>
+        <message>
+            <source>Couldn't reach Valve's download. Check you're online and try again.</source>
+            <translation>無法連線到 Valve 的下載。請確認您已連線到網際網路，然後再試一次。</translation>
+        </message>
+        <message>
+            <source>Valve's download wasn't the Steam package it should be, so nothing was installed. Try again later.</source>
+            <translation>從 Valve 下載的檔案不是應有的 Steam 套件，因此沒有安裝任何項目。請稍後再試一次。</translation>
+        </message>
+        <message>
+            <source>Steam is installed, but the 32-bit parts it needs couldn't be. Steam asks for them when it first opens.</source>
+            <translation>Steam 已安裝，但無法安裝它需要的 32 位元元件。Steam 第一次開啟時會要求安裝它們。</translation>
+        </message>
+        <message>
+            <source>Steam is installed, but 32-bit apps couldn't be turned on. Turn on Steam and 32-bit apps in Settings &gt; Privacy and security.</source>
+            <translation>Steam 已安裝，但無法開啟 32 位元應用程式。請在「設定」&gt;「隱私權與安全性」中開啟「Steam 和 32 位元應用程式」。</translation>
+        </message>
+        <message>
+            <source>Steam couldn't be installed. Try again in a few minutes.</source>
+            <translation>無法安裝 Steam。請在幾分鐘後再試一次。</translation>
+        </message>
+        <message>
+            <source>Steam is already being installed.</source>
+            <translation>Steam 已在安裝中。</translation>
+        </message>
+        <message>
+            <source>Installing Steam needs a newer Wild OS. Update in Settings &gt; Updates, then try again.</source>
+            <translation>安裝 Steam 需要較新版本的 Wild OS。請在「設定」&gt;「更新」中更新，然後再試一次。</translation>
+        </message>
+    </context>
+    <context>
         <name>StoreApp</name>
         <message>
             <source>Every file on this computer</source>
@@ -1848,6 +1931,10 @@ Keep everything you do.</source>
         <message>
             <source>Waiting for another install to finish</source>
             <translation>正在等待另一個安裝完成</translation>
+        </message>
+        <message>
+            <source>Turning on 32-bit apps</source>
+            <translation>正在開啟 32 位元應用程式</translation>
         </message>
     </context>
     <context>

@@ -3552,7 +3552,7 @@
         </message>
         <message>
             <source>Install Steam first. The Store takes you to Valve's download.</source>
-            <translation type="unfinished" />
+            <translation>Önce Steam'i yükleyin. Store sizi Valve'ın indirme sayfasına götürür.</translation>
         </message>
     </context>
     <context>
@@ -6775,7 +6775,7 @@
         </message>
         <message>
             <source>Frame rate, frame time, and processor and graphics readings, in Vulkan and Proton games. Install Steam first: Get it in the Store, which also turns on 32-bit apps. This switch works as soon as Steam is installed.</source>
-            <translation type="unfinished" />
+            <translation>Vulkan ve Proton oyunlarında kare hızı, kare süresi ile işlemci ve grafik ölçümleri. Önce Steam'i yükleyin: Store'dan edinin, bu işlem 32 bit uygulamaları da açar. Bu anahtar, Steam yüklenir yüklenmez çalışır.</translation>
         </message>
     </context>
     <context>
@@ -6822,7 +6822,7 @@
         </message>
         <message>
             <source>Runs a game in a window of its own size: upscale an older game to your screen, or give it a resolution or frame rate cap of its own. Install Steam first: Get it in the Store, which also turns on 32-bit apps. This switch works as soon as Steam is installed.</source>
-            <translation type="unfinished" />
+            <translation>Bir oyunu kendi boyutundaki bir pencerede çalıştırır: eski bir oyunu ekranınıza büyütün ya da ona kendi çözünürlüğünü veya kare hızı sınırını verin. Önce Steam'i yükleyin: Store'dan edinin, bu işlem 32 bit uygulamaları da açar. Bu anahtar, Steam yüklenir yüklenmez çalışır.</translation>
         </message>
     </context>
     <context>
@@ -14869,11 +14869,11 @@
         </message>
         <message>
             <source>Screen lock</source>
-            <translation type="unfinished">Ekran kilidi</translation>
+            <translation>Ekran kilidi</translation>
         </message>
         <message>
             <source>When the screen locks and asks for your password</source>
-            <translation type="unfinished" />
+            <translation>Ekranın ne zaman kilitlenip parolanızı soracağı</translation>
         </message>
     </context>
     <context>
@@ -21858,7 +21858,7 @@
         </message>
         <message>
             <source>Restart when no one is using the PC</source>
-            <translation type="unfinished" />
+            <translation>Bilgisayarı kimse kullanmıyorken yeniden başlat</translation>
         </message>
     </context>
     <context>

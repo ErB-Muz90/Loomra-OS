@@ -3555,7 +3555,7 @@
         </message>
         <message>
             <source>Install Steam first. The Store takes you to Valve's download.</source>
-            <translation type="unfinished" />
+            <translation>Installeer eerst Steam. De Store brengt je naar de download van Valve.</translation>
         </message>
     </context>
     <context>
@@ -6778,7 +6778,7 @@
         </message>
         <message>
             <source>Frame rate, frame time, and processor and graphics readings, in Vulkan and Proton games. Install Steam first: Get it in the Store, which also turns on 32-bit apps. This switch works as soon as Steam is installed.</source>
-            <translation type="unfinished" />
+            <translation>Framerate, frametijd en metingen van processor en videokaart, in Vulkan- en Proton-games. Installeer eerst Steam: haal het op in de Store, die ook 32-bits apps inschakelt. Deze schakelaar werkt zodra Steam is geïnstalleerd.</translation>
         </message>
     </context>
     <context>
@@ -6825,7 +6825,7 @@
         </message>
         <message>
             <source>Runs a game in a window of its own size: upscale an older game to your screen, or give it a resolution or frame rate cap of its own. Install Steam first: Get it in the Store, which also turns on 32-bit apps. This switch works as soon as Steam is installed.</source>
-            <translation type="unfinished" />
+            <translation>Speelt een game in een venster van zijn eigen formaat: schaal een oudere game op naar je scherm, of geef hem een eigen resolutie of framerate-limiet. Installeer eerst Steam: haal het op in de Store, die ook 32-bits apps inschakelt. Deze schakelaar werkt zodra Steam is geïnstalleerd.</translation>
         </message>
     </context>
     <context>
@@ -14881,11 +14881,11 @@
         </message>
         <message>
             <source>Screen lock</source>
-            <translation type="unfinished">Schermvergrendeling</translation>
+            <translation>Schermvergrendeling</translation>
         </message>
         <message>
             <source>When the screen locks and asks for your password</source>
-            <translation type="unfinished" />
+            <translation>Wanneer het scherm vergrendelt en om je wachtwoord vraagt</translation>
         </message>
     </context>
     <context>
@@ -21872,7 +21872,7 @@
         </message>
         <message>
             <source>Restart when no one is using the PC</source>
-            <translation type="unfinished" />
+            <translation>Opnieuw opstarten als niemand de pc gebruikt</translation>
         </message>
     </context>
     <context>

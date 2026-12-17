@@ -277,6 +277,26 @@
             <source>Install from %1 instead</source>
             <translation>Installera från %1 i stället</translation>
         </message>
+        <message>
+            <source>Restart to finish setting up Steam</source>
+            <translation>Starta om för att slutföra konfigurationen av Steam</translation>
+        </message>
+        <message>
+            <source>Installing Steam from Valve</source>
+            <translation>Installerar Steam från Valve</translation>
+        </message>
+        <message>
+            <source>Steam opens once your PC has restarted with 32-bit apps on.</source>
+            <translation>Steam öppnas när datorn har startat om med 32-bitarsappar aktiverade.</translation>
+        </message>
+        <message>
+            <source>Get installs Valve's own Steam and turns on Steam and 32-bit apps, which it needs, all with one password. If 32-bit apps were off, Steam opens after a restart. The Flathub version isn't used, as its sandbox can stop controllers, overlays and games with anti-cheat from working.</source>
+            <translation>Hämta installerar Valves egen Steam och aktiverar Steam och 32-bitarsappar, som den behöver, allt med ett enda lösenord. Om 32-bitarsappar var avstängda öppnas Steam efter en omstart. Flathub-versionen används inte, eftersom dess sandlåda kan hindra handkontroller, överlägg och spel med fuskskydd från att fungera.</translation>
+        </message>
+        <message>
+            <source>Restart now</source>
+            <translation>Starta om nu</translation>
+        </message>
     </context>
     <context>
         <name>BrowsePage</name>
@@ -908,6 +928,18 @@ Behåll allt du gör.</translation>
             <source>Downloading the file</source>
             <translation>Hämtar filen</translation>
         </message>
+        <message>
+            <source>Turning on 32-bit apps</source>
+            <translation>Aktiverar 32-bitarsappar</translation>
+        </message>
+        <message>
+            <source>Installed. Restart your PC before opening it, so the 32-bit apps it needs are on.</source>
+            <translation>Installerad. Starta om datorn innan du öppnar den, så att 32-bitarsapparna den behöver är aktiverade.</translation>
+        </message>
+        <message>
+            <source>Restart now</source>
+            <translation>Starta om nu</translation>
+        </message>
     </context>
     <context>
         <name>FlatpakBackend</name>
@@ -1280,6 +1312,22 @@ Behåll allt du gör.</translation>
             <source>Settings</source>
             <translation>Inställningar</translation>
         </message>
+        <message>
+            <source>Restart to finish setting up %1</source>
+            <translation>Starta om för att slutföra konfigurationen av %1</translation>
+        </message>
+        <message>
+            <source>%1 is installed. It needs 32-bit apps, which are on from the next start. Restart now, or later before you open it.</source>
+            <translation>%1 är installerad. Den behöver 32-bitarsappar, som är aktiverade från nästa start. Starta om nu, eller senare innan du öppnar den.</translation>
+        </message>
+        <message>
+            <source>Later</source>
+            <translation>Senare</translation>
+        </message>
+        <message>
+            <source>Restart now</source>
+            <translation>Starta om nu</translation>
+        </message>
     </context>
     <context>
         <name>NavItem</name>
@@ -1608,6 +1656,41 @@ Behåll allt du gör.</translation>
         </message>
     </context>
     <context>
+        <name>SteamInstaller</name>
+        <message>
+            <source>Steam needs 32-bit apps, which Strict and Maximum protection keep off. Choose another level in Settings &gt; Privacy and security, then try again.</source>
+            <translation>Steam behöver 32-bitarsappar, som Strikt och Maximalt skydd håller avstängda. Välj en annan nivå i Inställningar &gt; Sekretess och säkerhet och försök sedan igen.</translation>
+        </message>
+        <message>
+            <source>Couldn't reach Valve's download. Check you're online and try again.</source>
+            <translation>Det gick inte att nå Valves nedladdning. Kontrollera att du är online och försök igen.</translation>
+        </message>
+        <message>
+            <source>Valve's download wasn't the Steam package it should be, so nothing was installed. Try again later.</source>
+            <translation>Valves nedladdning var inte det Steam-paket den skulle vara, så ingenting installerades. Försök igen senare.</translation>
+        </message>
+        <message>
+            <source>Steam is installed, but the 32-bit parts it needs couldn't be. Steam asks for them when it first opens.</source>
+            <translation>Steam är installerat, men de 32-bitarsdelar som behövs kunde inte installeras. Steam ber om dem första gången det öppnas.</translation>
+        </message>
+        <message>
+            <source>Steam is installed, but 32-bit apps couldn't be turned on. Turn on Steam and 32-bit apps in Settings &gt; Privacy and security.</source>
+            <translation>Steam är installerat, men 32-bitarsappar kunde inte aktiveras. Aktivera Steam och 32-bitarsappar i Inställningar &gt; Sekretess och säkerhet.</translation>
+        </message>
+        <message>
+            <source>Steam couldn't be installed. Try again in a few minutes.</source>
+            <translation>Steam kunde inte installeras. Försök igen om några minuter.</translation>
+        </message>
+        <message>
+            <source>Steam is already being installed.</source>
+            <translation>Steam installeras redan.</translation>
+        </message>
+        <message>
+            <source>Installing Steam needs a newer Wild OS. Update in Settings &gt; Updates, then try again.</source>
+            <translation>För att installera Steam behövs en nyare Wild OS. Uppdatera i Inställningar &gt; Uppdateringar och försök sedan igen.</translation>
+        </message>
+    </context>
+    <context>
         <name>StoreApp</name>
         <message>
             <source>Every file on this computer</source>
@@ -1848,6 +1931,10 @@ Behåll allt du gör.</translation>
         <message>
             <source>Waiting for another install to finish</source>
             <translation>Väntar på att en annan installation ska bli klar</translation>
+        </message>
+        <message>
+            <source>Turning on 32-bit apps</source>
+            <translation>Aktiverar 32-bitarsappar</translation>
         </message>
     </context>
     <context>

@@ -277,6 +277,26 @@
             <source>Install from %1 instead</source>
             <translation>এর বদলে %1 থেকে ইনস্টল করুন</translation>
         </message>
+        <message>
+            <source>Restart to finish setting up Steam</source>
+            <translation>Steam সেটআপ শেষ করতে রিস্টার্ট করুন</translation>
+        </message>
+        <message>
+            <source>Installing Steam from Valve</source>
+            <translation>Valve থেকে Steam ইনস্টল হচ্ছে</translation>
+        </message>
+        <message>
+            <source>Steam opens once your PC has restarted with 32-bit apps on.</source>
+            <translation>32-বিট অ্যাপ চালু করে পিসি রিস্টার্ট হলে Steam খুলবে।</translation>
+        </message>
+        <message>
+            <source>Get installs Valve's own Steam and turns on Steam and 32-bit apps, which it needs, all with one password. If 32-bit apps were off, Steam opens after a restart. The Flathub version isn't used, as its sandbox can stop controllers, overlays and games with anti-cheat from working.</source>
+            <translation>"নিন" Valve-এর নিজস্ব Steam ইনস্টল করে এবং এর দরকারি Steam ও 32-বিট অ্যাপ চালু করে, সবই একটি পাসওয়ার্ডে। 32-বিট অ্যাপ বন্ধ থাকলে রিস্টার্টের পরে Steam খুলবে। Flathub সংস্করণ ব্যবহার করা হয় না, কারণ এর স্যান্ডবক্স কন্ট্রোলার, ওভারলে ও অ্যান্টি-চিটযুক্ত গেম চলতে বাধা দিতে পারে।</translation>
+        </message>
+        <message>
+            <source>Restart now</source>
+            <translation>এখনই রিস্টার্ট করুন</translation>
+        </message>
     </context>
     <context>
         <name>BrowsePage</name>
@@ -908,6 +928,18 @@ Keep everything you do.</source>
             <source>Downloading the file</source>
             <translation>ফাইলটি ডাউনলোড হচ্ছে</translation>
         </message>
+        <message>
+            <source>Turning on 32-bit apps</source>
+            <translation>32-বিট অ্যাপ চালু হচ্ছে</translation>
+        </message>
+        <message>
+            <source>Installed. Restart your PC before opening it, so the 32-bit apps it needs are on.</source>
+            <translation>ইনস্টল হয়েছে। খোলার আগে পিসি রিস্টার্ট করুন, যাতে এর দরকারি 32-বিট অ্যাপ চালু থাকে।</translation>
+        </message>
+        <message>
+            <source>Restart now</source>
+            <translation>এখনই রিস্টার্ট করুন</translation>
+        </message>
     </context>
     <context>
         <name>FlatpakBackend</name>
@@ -1280,6 +1312,22 @@ Keep everything you do.</source>
             <source>Settings</source>
             <translation>সেটিংস</translation>
         </message>
+        <message>
+            <source>Restart to finish setting up %1</source>
+            <translation>%1 সেটআপ শেষ করতে রিস্টার্ট করুন</translation>
+        </message>
+        <message>
+            <source>%1 is installed. It needs 32-bit apps, which are on from the next start. Restart now, or later before you open it.</source>
+            <translation>%1 ইনস্টল হয়েছে। এর 32-বিট অ্যাপ দরকার, যা পরের চালু থেকে চালু থাকবে। এখনই রিস্টার্ট করুন, অথবা খোলার আগে পরে করুন।</translation>
+        </message>
+        <message>
+            <source>Later</source>
+            <translation>পরে</translation>
+        </message>
+        <message>
+            <source>Restart now</source>
+            <translation>এখনই রিস্টার্ট করুন</translation>
+        </message>
     </context>
     <context>
         <name>NavItem</name>
@@ -1608,6 +1656,41 @@ Keep everything you do.</source>
         </message>
     </context>
     <context>
+        <name>SteamInstaller</name>
+        <message>
+            <source>Steam needs 32-bit apps, which Strict and Maximum protection keep off. Choose another level in Settings &gt; Privacy and security, then try again.</source>
+            <translation>Steam-এর 32-বিট অ্যাপ দরকার, যা স্ট্রিক্ট ও ম্যাক্সিমাম সুরক্ষা বন্ধ রাখে। সেটিংস &gt; গোপনীয়তা ও নিরাপত্তায় অন্য মাত্রা বেছে নিয়ে আবার চেষ্টা করুন।</translation>
+        </message>
+        <message>
+            <source>Couldn't reach Valve's download. Check you're online and try again.</source>
+            <translation>Valve-এর ডাউনলোডে পৌঁছানো যায়নি। অনলাইনে আছেন কি না দেখে আবার চেষ্টা করুন।</translation>
+        </message>
+        <message>
+            <source>Valve's download wasn't the Steam package it should be, so nothing was installed. Try again later.</source>
+            <translation>Valve-এর ডাউনলোডটি প্রত্যাশিত Steam প্যাকেজ ছিল না, তাই কিছুই ইনস্টল করা হয়নি। পরে আবার চেষ্টা করুন।</translation>
+        </message>
+        <message>
+            <source>Steam is installed, but the 32-bit parts it needs couldn't be. Steam asks for them when it first opens.</source>
+            <translation>Steam ইনস্টল হয়েছে, কিন্তু এর দরকারি 32-বিট অংশগুলো ইনস্টল করা যায়নি। প্রথমবার খোলার সময় Steam সেগুলো চাইবে।</translation>
+        </message>
+        <message>
+            <source>Steam is installed, but 32-bit apps couldn't be turned on. Turn on Steam and 32-bit apps in Settings &gt; Privacy and security.</source>
+            <translation>Steam ইনস্টল হয়েছে, কিন্তু 32-বিট অ্যাপ চালু করা যায়নি। সেটিংস &gt; গোপনীয়তা ও নিরাপত্তায় Steam ও 32-বিট অ্যাপ চালু করুন।</translation>
+        </message>
+        <message>
+            <source>Steam couldn't be installed. Try again in a few minutes.</source>
+            <translation>Steam ইনস্টল করা যায়নি। কয়েক মিনিট পরে আবার চেষ্টা করুন।</translation>
+        </message>
+        <message>
+            <source>Steam is already being installed.</source>
+            <translation>Steam ইতিমধ্যে ইনস্টল হচ্ছে।</translation>
+        </message>
+        <message>
+            <source>Installing Steam needs a newer Wild OS. Update in Settings &gt; Updates, then try again.</source>
+            <translation>Steam ইনস্টল করতে নতুন Wild OS দরকার। সেটিংস &gt; আপডেটে আপডেট করে আবার চেষ্টা করুন।</translation>
+        </message>
+    </context>
+    <context>
         <name>StoreApp</name>
         <message>
             <source>Every file on this computer</source>
@@ -1848,6 +1931,10 @@ Keep everything you do.</source>
         <message>
             <source>Waiting for another install to finish</source>
             <translation>আরেকটি ইনস্টল শেষ হওয়ার অপেক্ষায়</translation>
+        </message>
+        <message>
+            <source>Turning on 32-bit apps</source>
+            <translation>32-বিট অ্যাপ চালু হচ্ছে</translation>
         </message>
     </context>
     <context>

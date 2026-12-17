@@ -3555,7 +3555,7 @@
         </message>
         <message>
             <source>Install Steam first. The Store takes you to Valve's download.</source>
-            <translation type="unfinished" />
+            <translation>Installer Steam først. Store fører dig til Valves download.</translation>
         </message>
     </context>
     <context>
@@ -6778,7 +6778,7 @@
         </message>
         <message>
             <source>Frame rate, frame time, and processor and graphics readings, in Vulkan and Proton games. Install Steam first: Get it in the Store, which also turns on 32-bit apps. This switch works as soon as Steam is installed.</source>
-            <translation type="unfinished" />
+            <translation>Billedhastighed, billedtid og målinger af processor og grafik i Vulkan- og Proton-spil. Installer Steam først: Hent det i Store, som også slår 32-bit-apps til. Denne kontakt virker, så snart Steam er installeret.</translation>
         </message>
     </context>
     <context>
@@ -6825,7 +6825,7 @@
         </message>
         <message>
             <source>Runs a game in a window of its own size: upscale an older game to your screen, or give it a resolution or frame rate cap of its own. Install Steam first: Get it in the Store, which also turns on 32-bit apps. This switch works as soon as Steam is installed.</source>
-            <translation type="unfinished" />
+            <translation>Kører et spil i et vindue med sin egen størrelse: opskaler et ældre spil til din skærm, eller giv det sin egen opløsning eller billedhastighedsgrænse. Installer Steam først: Hent det i Store, som også slår 32-bit-apps til. Denne kontakt virker, så snart Steam er installeret.</translation>
         </message>
     </context>
     <context>
@@ -14881,11 +14881,11 @@
         </message>
         <message>
             <source>Screen lock</source>
-            <translation type="unfinished">Skærmlås</translation>
+            <translation>Skærmlås</translation>
         </message>
         <message>
             <source>When the screen locks and asks for your password</source>
-            <translation type="unfinished" />
+            <translation>Hvornår skærmen låses og beder om din adgangskode</translation>
         </message>
     </context>
     <context>
@@ -21872,7 +21872,7 @@
         </message>
         <message>
             <source>Restart when no one is using the PC</source>
-            <translation type="unfinished" />
+            <translation>Genstart, når ingen bruger pc'en</translation>
         </message>
     </context>
     <context>

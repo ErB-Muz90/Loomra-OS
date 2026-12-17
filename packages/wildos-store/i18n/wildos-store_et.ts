@@ -277,6 +277,26 @@
             <source>Install from %1 instead</source>
             <translation>Installi hoopis allikast %1</translation>
         </message>
+        <message>
+            <source>Restart to finish setting up Steam</source>
+            <translation>Steami seadistamise lõpetamiseks taaskäivita</translation>
+        </message>
+        <message>
+            <source>Installing Steam from Valve</source>
+            <translation>Steami installimine Valve'ilt</translation>
+        </message>
+        <message>
+            <source>Steam opens once your PC has restarted with 32-bit apps on.</source>
+            <translation>Steam avaneb, kui arvuti on taaskäivitunud ja 32-bitised rakendused on sees.</translation>
+        </message>
+        <message>
+            <source>Get installs Valve's own Steam and turns on Steam and 32-bit apps, which it needs, all with one password. If 32-bit apps were off, Steam opens after a restart. The Flathub version isn't used, as its sandbox can stop controllers, overlays and games with anti-cheat from working.</source>
+            <translation>Hangi installib Valve'i enda Steami ja lülitab sisse Steami ja 32-bitised rakendused, mida see vajab, kõik ühe parooliga. Kui 32-bitised rakendused olid väljas, avaneb Steam pärast taaskäivitust. Flathubi versiooni ei kasutata, sest selle liivakast võib takistada kontrollerite, ülekatete ja petutõrjega mängude töötamist.</translation>
+        </message>
+        <message>
+            <source>Restart now</source>
+            <translation>Taaskäivita kohe</translation>
+        </message>
     </context>
     <context>
         <name>BrowsePage</name>
@@ -908,6 +928,18 @@ Säilita kõik, mida teed.</translation>
             <source>Downloading the file</source>
             <translation>Faili allalaadimine</translation>
         </message>
+        <message>
+            <source>Turning on 32-bit apps</source>
+            <translation>32-bitiste rakenduste sisselülitamine</translation>
+        </message>
+        <message>
+            <source>Installed. Restart your PC before opening it, so the 32-bit apps it needs are on.</source>
+            <translation>Installitud. Taaskäivita arvuti enne selle avamist, et vajalikud 32-bitised rakendused oleksid sees.</translation>
+        </message>
+        <message>
+            <source>Restart now</source>
+            <translation>Taaskäivita kohe</translation>
+        </message>
     </context>
     <context>
         <name>FlatpakBackend</name>
@@ -1280,6 +1312,22 @@ Säilita kõik, mida teed.</translation>
             <source>Settings</source>
             <translation>Seaded</translation>
         </message>
+        <message>
+            <source>Restart to finish setting up %1</source>
+            <translation>%1 seadistamise lõpetamiseks taaskäivita</translation>
+        </message>
+        <message>
+            <source>%1 is installed. It needs 32-bit apps, which are on from the next start. Restart now, or later before you open it.</source>
+            <translation>%1 on installitud. See vajab 32-bitiseid rakendusi, mis on sees järgmisest käivitusest. Taaskäivita kohe või hiljem enne selle avamist.</translation>
+        </message>
+        <message>
+            <source>Later</source>
+            <translation>Hiljem</translation>
+        </message>
+        <message>
+            <source>Restart now</source>
+            <translation>Taaskäivita kohe</translation>
+        </message>
     </context>
     <context>
         <name>NavItem</name>
@@ -1608,6 +1656,41 @@ Säilita kõik, mida teed.</translation>
         </message>
     </context>
     <context>
+        <name>SteamInstaller</name>
+        <message>
+            <source>Steam needs 32-bit apps, which Strict and Maximum protection keep off. Choose another level in Settings &gt; Privacy and security, then try again.</source>
+            <translation>Steam vajab 32-bitiseid rakendusi, mida Range ja Maksimaalne kaitse hoiavad väljas. Vali Sätetes &gt; Privaatsus ja turvalisus muu tase ja proovi siis uuesti.</translation>
+        </message>
+        <message>
+            <source>Couldn't reach Valve's download. Check you're online and try again.</source>
+            <translation>Valve'i allalaadimisega ei saanud ühendust. Kontrolli, et oled võrgus, ja proovi uuesti.</translation>
+        </message>
+        <message>
+            <source>Valve's download wasn't the Steam package it should be, so nothing was installed. Try again later.</source>
+            <translation>Valve'i allalaadimine polnud see Steami pakett, mis see olema peaks, seega midagi ei installitud. Proovi hiljem uuesti.</translation>
+        </message>
+        <message>
+            <source>Steam is installed, but the 32-bit parts it needs couldn't be. Steam asks for them when it first opens.</source>
+            <translation>Steam on installitud, kuid vajalikke 32-bitiseid osi ei saanud installida. Steam küsib neid esimesel avamisel.</translation>
+        </message>
+        <message>
+            <source>Steam is installed, but 32-bit apps couldn't be turned on. Turn on Steam and 32-bit apps in Settings &gt; Privacy and security.</source>
+            <translation>Steam on installitud, kuid 32-bitiseid rakendusi ei saanud sisse lülitada. Lülita Steam ja 32-bitised rakendused sisse Sätetes &gt; Privaatsus ja turvalisus.</translation>
+        </message>
+        <message>
+            <source>Steam couldn't be installed. Try again in a few minutes.</source>
+            <translation>Steami ei saanud installida. Proovi mõne minuti pärast uuesti.</translation>
+        </message>
+        <message>
+            <source>Steam is already being installed.</source>
+            <translation>Steami juba installitakse.</translation>
+        </message>
+        <message>
+            <source>Installing Steam needs a newer Wild OS. Update in Settings &gt; Updates, then try again.</source>
+            <translation>Steami installimiseks on vaja uuemat Wild OS-i. Värskenda Sätetes &gt; Värskendused ja proovi siis uuesti.</translation>
+        </message>
+    </context>
+    <context>
         <name>StoreApp</name>
         <message>
             <source>Every file on this computer</source>
@@ -1848,6 +1931,10 @@ Säilita kõik, mida teed.</translation>
         <message>
             <source>Waiting for another install to finish</source>
             <translation>Ootab, kuni teine paigaldus lõpeb</translation>
+        </message>
+        <message>
+            <source>Turning on 32-bit apps</source>
+            <translation>32-bitiste rakenduste sisselülitamine</translation>
         </message>
     </context>
     <context>

@@ -3558,7 +3558,7 @@
         </message>
         <message>
             <source>Install Steam first. The Store takes you to Valve's download.</source>
-            <translation type="unfinished" />
+            <translation>Instalați mai întâi Steam. Store vă duce la descărcarea de la Valve.</translation>
         </message>
     </context>
     <context>
@@ -6781,7 +6781,7 @@
         </message>
         <message>
             <source>Frame rate, frame time, and processor and graphics readings, in Vulkan and Proton games. Install Steam first: Get it in the Store, which also turns on 32-bit apps. This switch works as soon as Steam is installed.</source>
-            <translation type="unfinished" />
+            <translation>Rata de cadre, timpul pe cadru și valorile procesorului și plăcii video, în jocurile Vulkan și Proton. Instalați mai întâi Steam: obțineți-l din Store, care activează și aplicațiile pe 32 de biți. Acest comutator funcționează imediat ce Steam este instalat.</translation>
         </message>
     </context>
     <context>
@@ -6828,7 +6828,7 @@
         </message>
         <message>
             <source>Runs a game in a window of its own size: upscale an older game to your screen, or give it a resolution or frame rate cap of its own. Install Steam first: Get it in the Store, which also turns on 32-bit apps. This switch works as soon as Steam is installed.</source>
-            <translation type="unfinished" />
+            <translation>Rulează un joc într-o fereastră de mărimea lui: mărește un joc mai vechi la dimensiunea ecranului sau dă-i propria rezoluție ori limită de cadre. Instalați mai întâi Steam: obțineți-l din Store, care activează și aplicațiile pe 32 de biți. Acest comutator funcționează imediat ce Steam este instalat.</translation>
         </message>
     </context>
     <context>
@@ -14893,11 +14893,11 @@
         </message>
         <message>
             <source>Screen lock</source>
-            <translation type="unfinished">Blocare ecran</translation>
+            <translation>Blocare ecran</translation>
         </message>
         <message>
             <source>When the screen locks and asks for your password</source>
-            <translation type="unfinished">Când ecranul se blochează și cere parola</translation>
+            <translation>Când se blochează ecranul și vă cere parola</translation>
         </message>
     </context>
     <context>
@@ -21886,7 +21886,7 @@
         </message>
         <message>
             <source>Restart when no one is using the PC</source>
-            <translation type="unfinished" />
+            <translation>Repornire când nimeni nu folosește PC-ul</translation>
         </message>
     </context>
     <context>

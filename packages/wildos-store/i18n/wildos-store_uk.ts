@@ -277,6 +277,26 @@
             <source>Install from %1 instead</source>
             <translation>Установити з %1</translation>
         </message>
+        <message>
+            <source>Restart to finish setting up Steam</source>
+            <translation>Перезавантажте, щоб завершити налаштування Steam</translation>
+        </message>
+        <message>
+            <source>Installing Steam from Valve</source>
+            <translation>Встановлення Steam від Valve</translation>
+        </message>
+        <message>
+            <source>Steam opens once your PC has restarted with 32-bit apps on.</source>
+            <translation>Steam відкриється, коли ПК перезавантажиться з увімкненими 32-розрядними програмами.</translation>
+        </message>
+        <message>
+            <source>Get installs Valve's own Steam and turns on Steam and 32-bit apps, which it needs, all with one password. If 32-bit apps were off, Steam opens after a restart. The Flathub version isn't used, as its sandbox can stop controllers, overlays and games with anti-cheat from working.</source>
+            <translation>«Отримати» встановлює власний Steam від Valve і вмикає потрібний йому параметр «Steam і 32-розрядні програми», усе з одним паролем. Якщо 32-розрядні програми були вимкнені, Steam відкриється після перезавантаження. Версія з Flathub не використовується, бо її ізоляція може заважати роботі контролерів, накладень та ігор з античитом.</translation>
+        </message>
+        <message>
+            <source>Restart now</source>
+            <translation>Перезавантажити зараз</translation>
+        </message>
     </context>
     <context>
         <name>BrowsePage</name>
@@ -908,6 +928,18 @@ Keep everything you do.</source>
             <source>Downloading the file</source>
             <translation>Завантаження файлу</translation>
         </message>
+        <message>
+            <source>Turning on 32-bit apps</source>
+            <translation>Увімкнення 32-розрядних програм</translation>
+        </message>
+        <message>
+            <source>Installed. Restart your PC before opening it, so the 32-bit apps it needs are on.</source>
+            <translation>Установлено. Перезавантажте ПК, перш ніж відкривати програму, щоб потрібні їй 32-розрядні програми були увімкнені.</translation>
+        </message>
+        <message>
+            <source>Restart now</source>
+            <translation>Перезавантажити зараз</translation>
+        </message>
     </context>
     <context>
         <name>FlatpakBackend</name>
@@ -1280,6 +1312,22 @@ Keep everything you do.</source>
             <source>Settings</source>
             <translation>Параметри</translation>
         </message>
+        <message>
+            <source>Restart to finish setting up %1</source>
+            <translation>Перезавантажте, щоб завершити налаштування %1</translation>
+        </message>
+        <message>
+            <source>%1 is installed. It needs 32-bit apps, which are on from the next start. Restart now, or later before you open it.</source>
+            <translation>%1 установлено. Програмі потрібні 32-розрядні програми, які буде ввімкнено з наступного запуску. Перезавантажте зараз або пізніше, перш ніж її відкривати.</translation>
+        </message>
+        <message>
+            <source>Later</source>
+            <translation>Пізніше</translation>
+        </message>
+        <message>
+            <source>Restart now</source>
+            <translation>Перезавантажити зараз</translation>
+        </message>
     </context>
     <context>
         <name>NavItem</name>
@@ -1608,6 +1656,41 @@ Keep everything you do.</source>
         </message>
     </context>
     <context>
+        <name>SteamInstaller</name>
+        <message>
+            <source>Steam needs 32-bit apps, which Strict and Maximum protection keep off. Choose another level in Settings &gt; Privacy and security, then try again.</source>
+            <translation>Steam потрібні 32-розрядні програми, а рівні захисту «Суворий» і «Максимальний» тримають їх вимкненими. Виберіть інший рівень у розділі «Параметри &gt; Конфіденційність і захист», а потім повторіть спробу.</translation>
+        </message>
+        <message>
+            <source>Couldn't reach Valve's download. Check you're online and try again.</source>
+            <translation>Не вдалося підключитися до завантаження Valve. Перевірте підключення до інтернету й повторіть спробу.</translation>
+        </message>
+        <message>
+            <source>Valve's download wasn't the Steam package it should be, so nothing was installed. Try again later.</source>
+            <translation>Завантажений від Valve файл не був потрібним пакетом Steam, тому нічого не встановлено. Повторіть спробу пізніше.</translation>
+        </message>
+        <message>
+            <source>Steam is installed, but the 32-bit parts it needs couldn't be. Steam asks for them when it first opens.</source>
+            <translation>Steam установлено, але потрібні йому 32-розрядні компоненти встановити не вдалося. Steam запитає їх під час першого запуску.</translation>
+        </message>
+        <message>
+            <source>Steam is installed, but 32-bit apps couldn't be turned on. Turn on Steam and 32-bit apps in Settings &gt; Privacy and security.</source>
+            <translation>Steam установлено, але не вдалося ввімкнути 32-розрядні програми. Увімкніть «Steam і 32-розрядні програми» в розділі «Параметри &gt; Конфіденційність і захист».</translation>
+        </message>
+        <message>
+            <source>Steam couldn't be installed. Try again in a few minutes.</source>
+            <translation>Не вдалося встановити Steam. Повторіть спробу за кілька хвилин.</translation>
+        </message>
+        <message>
+            <source>Steam is already being installed.</source>
+            <translation>Steam уже встановлюється.</translation>
+        </message>
+        <message>
+            <source>Installing Steam needs a newer Wild OS. Update in Settings &gt; Updates, then try again.</source>
+            <translation>Щоб установити Steam, потрібна новіша Wild OS. Оновіть її в розділі «Параметри &gt; Оновлення», а потім повторіть спробу.</translation>
+        </message>
+    </context>
+    <context>
         <name>StoreApp</name>
         <message>
             <source>Every file on this computer</source>
@@ -1848,6 +1931,10 @@ Keep everything you do.</source>
         <message>
             <source>Waiting for another install to finish</source>
             <translation>Очікування завершення іншого встановлення</translation>
+        </message>
+        <message>
+            <source>Turning on 32-bit apps</source>
+            <translation>Увімкнення 32-розрядних програм</translation>
         </message>
     </context>
     <context>
