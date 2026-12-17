@@ -34,12 +34,24 @@ Window {
         anchors.fill: parent
     }
 
+    // The card's height with the details closed. The card is centred on
+    // that, as Windows centres its UAC prompt, so it grows downwards when
+    // the details open rather than jumping.
+    property real restHeight: 0
+    Connections {
+        target: card
+        function onImplicitHeightChanged() {
+            if (!card.detailsShown) {
+                window.restHeight = card.implicitHeight;
+            }
+        }
+        Component.onCompleted: window.restHeight = card.implicitHeight
+    }
+
     PermissionCard {
         id: card
         x: Math.round((window.width - width) / 2)
-        // Where the board puts it (190 of 900); it grows downwards when the
-        // details open rather than jumping.
-        y: Math.max(24, Math.min(Math.round(window.height * 0.21), window.height - height - 24))
+        y: Math.max(24, Math.min(Math.round((window.height - window.restHeight) / 2), window.height - height - 24))
         height: implicitHeight
     }
 
