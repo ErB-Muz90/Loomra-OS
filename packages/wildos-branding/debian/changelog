@@ -1,3 +1,11 @@
+wildos-branding (0.1.222) trixie; urgency=medium
+
+  * The clock's calendar lists the chosen day's events from Calendar under
+    the month, as the Windows clock listed the Calendar app's. Clicking
+    one opens it in Calendar.
+
+ -- Wild OS Developers <dev@wildos.io>  Thu, 17 Dec 2026 12:13:21 +0000
+
 wildos-branding (0.1.221) trixie; urgency=medium
 
   * Solitaire is pinned in Start for new accounts, named Solitaire in

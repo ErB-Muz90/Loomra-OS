@@ -769,6 +769,25 @@
         </message>
     </context>
     <context>
+        <name>DayEvents</name>
+        <message>
+            <source>All day</source>
+            <translation>நாள் முழுவதும்</translation>
+        </message>
+        <message>
+            <source>Untitled event</source>
+            <translation>தலைப்பில்லாத நிகழ்வு</translation>
+        </message>
+        <message>
+            <source>1 more in Calendar</source>
+            <translation>நாட்காட்டியில் மேலும் 1</translation>
+        </message>
+        <message>
+            <source>%1 more in Calendar</source>
+            <translation>நாட்காட்டியில் மேலும் %1</translation>
+        </message>
+    </context>
+    <context>
         <name>DiskItem</name>
         <message>
             <source>Disk</source>

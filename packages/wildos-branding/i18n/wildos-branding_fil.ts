@@ -769,6 +769,25 @@
         </message>
     </context>
     <context>
+        <name>DayEvents</name>
+        <message>
+            <source>All day</source>
+            <translation>Buong araw</translation>
+        </message>
+        <message>
+            <source>Untitled event</source>
+            <translation>Event na walang pamagat</translation>
+        </message>
+        <message>
+            <source>1 more in Calendar</source>
+            <translation>1 pa sa Kalendaryo</translation>
+        </message>
+        <message>
+            <source>%1 more in Calendar</source>
+            <translation>%1 pa sa Kalendaryo</translation>
+        </message>
+    </context>
+    <context>
         <name>DiskItem</name>
         <message>
             <source>Disk</source>

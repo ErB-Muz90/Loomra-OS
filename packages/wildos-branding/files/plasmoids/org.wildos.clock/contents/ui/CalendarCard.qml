@@ -12,13 +12,20 @@ import "Formats.js" as Formats
 // months of the year, and the year opens twelve years, as the Windows
 // calendar zooms out from its title; the wheel and the arrows step whichever
 // is showing.
-// Wild OS has no calendar of events, so choosing a day says how far away
-// it is, the question a calendar flyout mostly answers, rather than
-// claiming the day is free.
+// Choosing a day says how far away it is, the question a calendar flyout
+// mostly answers, and lists that day's events from Calendar (DayEvents)
+// when it has any.
 ColumnLayout {
     id: card
 
     required property date today
+    // The flyout is showing. The day's events are first read when it
+    // opens, and kept from then on so they are there, without the card
+    // growing, the next time it opens.
+    property bool open: false
+    property bool everOpened: false
+    onOpenChanged: if (open) everOpened = true
+    Component.onCompleted: if (open) everOpened = true
 
     // The clock may tick every second; the grid only needs the day.
     readonly property int todayStamp: today.getFullYear() * 10000 + today.getMonth() * 100 + today.getDate()
@@ -57,7 +64,8 @@ ColumnLayout {
         if (!showingToday) {
             list.push(todayButton);
         }
-        return list.concat([previous, next, cells]);
+        const events = agenda.item && agenda.visible ? agenda.item.stops() : [];
+        return list.concat([previous, next, cells], events);
     }
 
     readonly property var locale: Formats.names()
@@ -546,6 +554,24 @@ ColumnLayout {
             text: card.footer
             size: 12
             color: UI.Style.inkMuted
+        }
+    }
+
+    Loader {
+        id: agenda
+        Layout.fillWidth: true
+        Layout.topMargin: -6
+        Layout.leftMargin: -6
+        Layout.rightMargin: -6
+        active: card.everOpened
+        visible: item !== null && item.count > 0
+        source: "DayEvents.qml"
+
+        Binding {
+            target: agenda.item
+            property: "day"
+            value: card.chosen !== null ? card.chosen : card.todayDate
+            when: agenda.item !== null
         }
     }
 }

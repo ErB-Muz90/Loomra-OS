@@ -769,6 +769,25 @@
         </message>
     </context>
     <context>
+        <name>DayEvents</name>
+        <message>
+            <source>All day</source>
+            <translation>Hele dagen</translation>
+        </message>
+        <message>
+            <source>Untitled event</source>
+            <translation>Hendelse uten tittel</translation>
+        </message>
+        <message>
+            <source>1 more in Calendar</source>
+            <translation>1 til i Kalender</translation>
+        </message>
+        <message>
+            <source>%1 more in Calendar</source>
+            <translation>%1 til i Kalender</translation>
+        </message>
+    </context>
+    <context>
         <name>DiskItem</name>
         <message>
             <source>Disk</source>

@@ -769,6 +769,25 @@
         </message>
     </context>
     <context>
+        <name>DayEvents</name>
+        <message>
+            <source>All day</source>
+            <translation>Όλη την ημέρα</translation>
+        </message>
+        <message>
+            <source>Untitled event</source>
+            <translation>Συμβάν χωρίς τίτλο</translation>
+        </message>
+        <message>
+            <source>1 more in Calendar</source>
+            <translation>1 ακόμη στο Ημερολόγιο</translation>
+        </message>
+        <message>
+            <source>%1 more in Calendar</source>
+            <translation>%1 ακόμη στο Ημερολόγιο</translation>
+        </message>
+    </context>
+    <context>
         <name>DiskItem</name>
         <message>
             <source>Disk</source>

@@ -18,6 +18,8 @@ Depends:
  wildos-helpers (>= 0.1.0),
  wildos-overlays (>= 0.1.5),
  wildos-desktop-view,
+# The clock's calendar lists the day's events with its events reader.
+ wildos-edgewidgets (>= 0.1.21),
  kbd,
  wildos-fluent-icons,
  breeze,

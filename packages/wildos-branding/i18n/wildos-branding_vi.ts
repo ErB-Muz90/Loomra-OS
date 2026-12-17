@@ -769,6 +769,25 @@
         </message>
     </context>
     <context>
+        <name>DayEvents</name>
+        <message>
+            <source>All day</source>
+            <translation>Cả ngày</translation>
+        </message>
+        <message>
+            <source>Untitled event</source>
+            <translation>Sự kiện không có tiêu đề</translation>
+        </message>
+        <message>
+            <source>1 more in Calendar</source>
+            <translation>Thêm 1 trong Lịch</translation>
+        </message>
+        <message>
+            <source>%1 more in Calendar</source>
+            <translation>Thêm %1 trong Lịch</translation>
+        </message>
+    </context>
+    <context>
         <name>DiskItem</name>
         <message>
             <source>Disk</source>

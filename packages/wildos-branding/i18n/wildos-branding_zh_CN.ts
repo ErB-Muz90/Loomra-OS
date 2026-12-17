@@ -769,6 +769,25 @@
         </message>
     </context>
     <context>
+        <name>DayEvents</name>
+        <message>
+            <source>All day</source>
+            <translation>全天</translation>
+        </message>
+        <message>
+            <source>Untitled event</source>
+            <translation>无标题事件</translation>
+        </message>
+        <message>
+            <source>1 more in Calendar</source>
+            <translation>日历中还有 1 项</translation>
+        </message>
+        <message>
+            <source>%1 more in Calendar</source>
+            <translation>日历中还有 %1 项</translation>
+        </message>
+    </context>
+    <context>
         <name>DiskItem</name>
         <message>
             <source>Disk</source>

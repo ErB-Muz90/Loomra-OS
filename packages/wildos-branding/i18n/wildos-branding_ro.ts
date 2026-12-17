@@ -769,6 +769,25 @@
         </message>
     </context>
     <context>
+        <name>DayEvents</name>
+        <message>
+            <source>All day</source>
+            <translation>Toată ziua</translation>
+        </message>
+        <message>
+            <source>Untitled event</source>
+            <translation>Eveniment fără titlu</translation>
+        </message>
+        <message>
+            <source>1 more in Calendar</source>
+            <translation>Încă 1 în Calendar</translation>
+        </message>
+        <message>
+            <source>%1 more in Calendar</source>
+            <translation>Încă %1 în Calendar</translation>
+        </message>
+    </context>
+    <context>
         <name>DiskItem</name>
         <message>
             <source>Disk</source>

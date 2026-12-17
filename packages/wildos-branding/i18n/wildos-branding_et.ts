@@ -769,6 +769,25 @@
         </message>
     </context>
     <context>
+        <name>DayEvents</name>
+        <message>
+            <source>All day</source>
+            <translation>Terve päev</translation>
+        </message>
+        <message>
+            <source>Untitled event</source>
+            <translation>Pealkirjata sündmus</translation>
+        </message>
+        <message>
+            <source>1 more in Calendar</source>
+            <translation>Veel 1 Kalendris</translation>
+        </message>
+        <message>
+            <source>%1 more in Calendar</source>
+            <translation>Veel %1 Kalendris</translation>
+        </message>
+    </context>
+    <context>
         <name>DiskItem</name>
         <message>
             <source>Disk</source>

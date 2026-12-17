@@ -769,6 +769,25 @@
         </message>
     </context>
     <context>
+        <name>DayEvents</name>
+        <message>
+            <source>All day</source>
+            <translation>Visu dienu</translation>
+        </message>
+        <message>
+            <source>Untitled event</source>
+            <translation>Notikums bez nosaukuma</translation>
+        </message>
+        <message>
+            <source>1 more in Calendar</source>
+            <translation>Vēl 1 Kalendārā</translation>
+        </message>
+        <message>
+            <source>%1 more in Calendar</source>
+            <translation>Vēl %1 Kalendārā</translation>
+        </message>
+    </context>
+    <context>
         <name>DiskItem</name>
         <message>
             <source>Disk</source>

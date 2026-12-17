@@ -769,6 +769,25 @@
         </message>
     </context>
     <context>
+        <name>DayEvents</name>
+        <message>
+            <source>All day</source>
+            <translation>Visą dieną</translation>
+        </message>
+        <message>
+            <source>Untitled event</source>
+            <translation>Įvykis be pavadinimo</translation>
+        </message>
+        <message>
+            <source>1 more in Calendar</source>
+            <translation>Dar 1 Kalendoriuje</translation>
+        </message>
+        <message>
+            <source>%1 more in Calendar</source>
+            <translation>Dar %1 Kalendoriuje</translation>
+        </message>
+    </context>
+    <context>
         <name>DiskItem</name>
         <message>
             <source>Disk</source>

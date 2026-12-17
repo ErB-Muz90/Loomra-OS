@@ -769,6 +769,25 @@
         </message>
     </context>
     <context>
+        <name>DayEvents</name>
+        <message>
+            <source>All day</source>
+            <translation>Hele dag</translation>
+        </message>
+        <message>
+            <source>Untitled event</source>
+            <translation>Afspraak zonder titel</translation>
+        </message>
+        <message>
+            <source>1 more in Calendar</source>
+            <translation>Nog 1 in Agenda</translation>
+        </message>
+        <message>
+            <source>%1 more in Calendar</source>
+            <translation>Nog %1 in Agenda</translation>
+        </message>
+    </context>
+    <context>
         <name>DiskItem</name>
         <message>
             <source>Disk</source>

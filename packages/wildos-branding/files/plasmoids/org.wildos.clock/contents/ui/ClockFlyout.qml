@@ -50,6 +50,7 @@ FocusScope {
         y: Metrics.glassBorder + 16 - 6 - flyout.edgeTop
         width: Metrics.cardWidth - 2 * (Metrics.glassBorder + 18)
         today: flyout.clock.now
+        open: flyout.clock.expanded
     }
 
     HoverHandler {

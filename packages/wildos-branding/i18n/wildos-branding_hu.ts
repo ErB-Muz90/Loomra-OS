@@ -769,6 +769,25 @@
         </message>
     </context>
     <context>
+        <name>DayEvents</name>
+        <message>
+            <source>All day</source>
+            <translation>Egész nap</translation>
+        </message>
+        <message>
+            <source>Untitled event</source>
+            <translation>Névtelen esemény</translation>
+        </message>
+        <message>
+            <source>1 more in Calendar</source>
+            <translation>Még 1 a Naptárban</translation>
+        </message>
+        <message>
+            <source>%1 more in Calendar</source>
+            <translation>Még %1 a Naptárban</translation>
+        </message>
+    </context>
+    <context>
         <name>DiskItem</name>
         <message>
             <source>Disk</source>

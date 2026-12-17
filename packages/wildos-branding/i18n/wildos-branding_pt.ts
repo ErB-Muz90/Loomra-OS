@@ -769,6 +769,25 @@
         </message>
     </context>
     <context>
+        <name>DayEvents</name>
+        <message>
+            <source>All day</source>
+            <translation>Dia inteiro</translation>
+        </message>
+        <message>
+            <source>Untitled event</source>
+            <translation>Evento sem título</translation>
+        </message>
+        <message>
+            <source>1 more in Calendar</source>
+            <translation>Mais 1 no Calendário</translation>
+        </message>
+        <message>
+            <source>%1 more in Calendar</source>
+            <translation>Mais %1 no Calendário</translation>
+        </message>
+    </context>
+    <context>
         <name>DiskItem</name>
         <message>
             <source>Disk</source>

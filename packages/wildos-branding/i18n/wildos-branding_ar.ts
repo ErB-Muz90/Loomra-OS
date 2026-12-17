@@ -769,6 +769,25 @@
         </message>
     </context>
     <context>
+        <name>DayEvents</name>
+        <message>
+            <source>All day</source>
+            <translation>طوال اليوم</translation>
+        </message>
+        <message>
+            <source>Untitled event</source>
+            <translation>حدث بلا عنوان</translation>
+        </message>
+        <message>
+            <source>1 more in Calendar</source>
+            <translation>عنصر آخر في التقويم</translation>
+        </message>
+        <message>
+            <source>%1 more in Calendar</source>
+            <translation>عناصر أخرى في التقويم: %1</translation>
+        </message>
+    </context>
+    <context>
         <name>DiskItem</name>
         <message>
             <source>Disk</source>

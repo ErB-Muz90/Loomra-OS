@@ -769,6 +769,25 @@
         </message>
     </context>
     <context>
+        <name>DayEvents</name>
+        <message>
+            <source>All day</source>
+            <translation>ทั้งวัน</translation>
+        </message>
+        <message>
+            <source>Untitled event</source>
+            <translation>กิจกรรมที่ไม่มีชื่อ</translation>
+        </message>
+        <message>
+            <source>1 more in Calendar</source>
+            <translation>อีก 1 รายการในปฏิทิน</translation>
+        </message>
+        <message>
+            <source>%1 more in Calendar</source>
+            <translation>อีก %1 รายการในปฏิทิน</translation>
+        </message>
+    </context>
+    <context>
         <name>DiskItem</name>
         <message>
             <source>Disk</source>

@@ -769,6 +769,25 @@
         </message>
     </context>
     <context>
+        <name>DayEvents</name>
+        <message>
+            <source>All day</source>
+            <translation>Celý deň</translation>
+        </message>
+        <message>
+            <source>Untitled event</source>
+            <translation>Udalosť bez názvu</translation>
+        </message>
+        <message>
+            <source>1 more in Calendar</source>
+            <translation>Ďalšia 1 v Kalendári</translation>
+        </message>
+        <message>
+            <source>%1 more in Calendar</source>
+            <translation>Ďalšie v Kalendári: %1</translation>
+        </message>
+    </context>
+    <context>
         <name>DiskItem</name>
         <message>
             <source>Disk</source>

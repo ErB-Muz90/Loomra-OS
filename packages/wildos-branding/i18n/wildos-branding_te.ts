@@ -769,6 +769,25 @@
         </message>
     </context>
     <context>
+        <name>DayEvents</name>
+        <message>
+            <source>All day</source>
+            <translation>రోజంతా</translation>
+        </message>
+        <message>
+            <source>Untitled event</source>
+            <translation>పేరులేని ఈవెంట్</translation>
+        </message>
+        <message>
+            <source>1 more in Calendar</source>
+            <translation>క్యాలెండర్‌లో మరో 1</translation>
+        </message>
+        <message>
+            <source>%1 more in Calendar</source>
+            <translation>క్యాలెండర్‌లో మరో %1</translation>
+        </message>
+    </context>
+    <context>
         <name>DiskItem</name>
         <message>
             <source>Disk</source>

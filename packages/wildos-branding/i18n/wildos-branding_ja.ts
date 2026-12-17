@@ -769,6 +769,25 @@
         </message>
     </context>
     <context>
+        <name>DayEvents</name>
+        <message>
+            <source>All day</source>
+            <translation>終日</translation>
+        </message>
+        <message>
+            <source>Untitled event</source>
+            <translation>無題のイベント</translation>
+        </message>
+        <message>
+            <source>1 more in Calendar</source>
+            <translation>カレンダーにあと 1 件</translation>
+        </message>
+        <message>
+            <source>%1 more in Calendar</source>
+            <translation>カレンダーにあと %1 件</translation>
+        </message>
+    </context>
+    <context>
         <name>DiskItem</name>
         <message>
             <source>Disk</source>

@@ -769,6 +769,25 @@
         </message>
     </context>
     <context>
+        <name>DayEvents</name>
+        <message>
+            <source>All day</source>
+            <translation>종일</translation>
+        </message>
+        <message>
+            <source>Untitled event</source>
+            <translation>제목 없는 일정</translation>
+        </message>
+        <message>
+            <source>1 more in Calendar</source>
+            <translation>일정에 1개 더 있음</translation>
+        </message>
+        <message>
+            <source>%1 more in Calendar</source>
+            <translation>일정에 %1개 더 있음</translation>
+        </message>
+    </context>
+    <context>
         <name>DiskItem</name>
         <message>
             <source>Disk</source>
