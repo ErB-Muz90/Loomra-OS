@@ -61,7 +61,8 @@ ColumnLayout {
         Layout.fillWidth: true
         implicitHeight: 46
         radius: UI.Style.radiusPanel
-        color: UI.Style.surfaceRest
+        // As Mail's ribbon: raised (white) in light mode.
+        color: UI.Style.dark || UI.Style.contrast ? UI.Style.surfaceRest : UI.Style.surfaceRaised
         border.width: 1
         border.color: UI.Style.borderSubtle
         clip: true
