@@ -3886,6 +3886,10 @@
             <source>Add to panel</source>
             <translation>Hozzáadás a panelhez</translation>
         </message>
+        <message>
+            <source>Solitaire</source>
+            <translation>Pasziánsz</translation>
+        </message>
     </context>
     <context>
         <name>layouts</name>

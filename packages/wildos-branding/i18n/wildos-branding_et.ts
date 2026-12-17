@@ -3888,6 +3888,10 @@
             <source>Add to panel</source>
             <translation>Lisa paneelile</translation>
         </message>
+        <message>
+            <source>Solitaire</source>
+            <translation>Pasjanss</translation>
+        </message>
     </context>
     <context>
         <name>layouts</name>

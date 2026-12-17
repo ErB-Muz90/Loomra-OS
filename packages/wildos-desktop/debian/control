@@ -149,6 +149,9 @@ Recommends:
  gwenview,
  kde-spectacle,
  kcalc,
+# Solitaire (Klondike, FreeCell, Spider and more): the card game people
+# look for first on a new PC, as Windows has it pinned.
+ kpat,
  plasma-systemmonitor,
  partitionmanager,
  ffmpegthumbs,

@@ -3886,6 +3886,10 @@
             <source>Add to panel</source>
             <translation>เพิ่มไปยังแผง</translation>
         </message>
+        <message>
+            <source>Solitaire</source>
+            <translation>โซลิแทร์</translation>
+        </message>
     </context>
     <context>
         <name>layouts</name>

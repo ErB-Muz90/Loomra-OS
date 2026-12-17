@@ -3888,6 +3888,10 @@
             <source>Add to panel</source>
             <translation>প্যানেলে যোগ করুন</translation>
         </message>
+        <message>
+            <source>Solitaire</source>
+            <translation>সলিটেয়ার</translation>
+        </message>
     </context>
     <context>
         <name>layouts</name>

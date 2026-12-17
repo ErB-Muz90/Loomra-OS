@@ -3888,6 +3888,10 @@
             <source>Add to panel</source>
             <translation>Afegeix al tauler</translation>
         </message>
+        <message>
+            <source>Solitaire</source>
+            <translation>Solitari</translation>
+        </message>
     </context>
     <context>
         <name>layouts</name>

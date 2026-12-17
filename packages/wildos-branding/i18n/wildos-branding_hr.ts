@@ -3890,6 +3890,10 @@
             <source>Add to panel</source>
             <translation>Dodaj na traku</translation>
         </message>
+        <message>
+            <source>Solitaire</source>
+            <translation>Pasijans</translation>
+        </message>
     </context>
     <context>
         <name>layouts</name>

@@ -3890,6 +3890,10 @@
             <source>Add to panel</source>
             <translation>Pievienot panelim</translation>
         </message>
+        <message>
+            <source>Solitaire</source>
+            <translation>Pasjanss</translation>
+        </message>
     </context>
     <context>
         <name>layouts</name>

@@ -3888,6 +3888,10 @@
             <source>Add to panel</source>
             <translation>Zur Leiste hinzufügen</translation>
         </message>
+        <message>
+            <source>Solitaire</source>
+            <translation>Solitär</translation>
+        </message>
     </context>
     <context>
         <name>layouts</name>

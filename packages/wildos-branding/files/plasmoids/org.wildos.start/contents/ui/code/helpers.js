@@ -14,6 +14,7 @@ const friendlyNames = {
     "org.wildos.terminal": QT_TR_NOOP("Terminal"),
     "org.kde.konsole": QT_TR_NOOP("Terminal"),
     "org.kde.kcalc": QT_TR_NOOP("Calculator"),
+    "org.kde.kpat": QT_TR_NOOP("Solitaire"),
     "org.kde.kwrite": QT_TR_NOOP("Text editor"),
     "libreoffice-writer": "Write",
     "libreoffice-calc": "Tables",
@@ -36,7 +37,7 @@ const replacesPin = {
 
 // Default pins only new accounts get: an account made before one of these
 // was added keeps its pins as they are, and the pin is counted as offered.
-const newAccountPins = ["org.wildos.music.desktop", "org.wildos.videos.desktop"];
+const newAccountPins = ["org.wildos.music.desktop", "org.wildos.videos.desktop", "org.kde.kpat.desktop"];
 
 // Apps that make up the system itself. Windows does not offer to uninstall
 // these from Start either.

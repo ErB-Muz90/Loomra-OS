@@ -3890,6 +3890,10 @@
             <source>Add to panel</source>
             <translation>Pridėti prie skydelio</translation>
         </message>
+        <message>
+            <source>Solitaire</source>
+            <translation>Pasjansas</translation>
+        </message>
     </context>
     <context>
         <name>layouts</name>

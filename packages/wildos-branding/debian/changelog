@@ -1,3 +1,10 @@
+wildos-branding (0.1.221) trixie; urgency=medium
+
+  * Solitaire is pinned in Start for new accounts, named Solitaire in
+    every language.
+
+ -- Wild OS Developers <dev@wildos.io>  Thu, 17 Dec 2026 14:00:00 +0000
+
 wildos-branding (0.1.220) trixie; urgency=medium
 
   * The wired network icon in the taskbar and on the lock screen is a

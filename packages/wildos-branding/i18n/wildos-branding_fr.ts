@@ -3888,6 +3888,10 @@
             <source>keyboard shortcuts shortcut hotkey hotkeys hot key key binding keybinding key combination global shortcuts custom shortcut change shortcut windows key win key super open app with keys run command</source>
             <translation>raccourcis clavier raccourci touche de raccourci combinaison de touches raccourcis globaux raccourci personnalisé modifier un raccourci touche windows touche win super ouvrir une application avec des touches exécuter une commande keyboard shortcuts hotkey</translation>
         </message>
+        <message>
+            <source>Solitaire</source>
+            <translation>Solitaire</translation>
+        </message>
     </context>
     <context>
         <name>layouts</name>

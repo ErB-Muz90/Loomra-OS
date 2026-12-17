@@ -3892,6 +3892,10 @@
             <source>Add to panel</source>
             <translation>Dodaj na ploščo</translation>
         </message>
+        <message>
+            <source>Solitaire</source>
+            <translation>Pasjansa</translation>
+        </message>
     </context>
     <context>
         <name>layouts</name>

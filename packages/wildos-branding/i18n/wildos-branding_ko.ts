@@ -3886,6 +3886,10 @@
             <source>Add to panel</source>
             <translation>패널에 추가</translation>
         </message>
+        <message>
+            <source>Solitaire</source>
+            <translation>솔리테어</translation>
+        </message>
     </context>
     <context>
         <name>layouts</name>

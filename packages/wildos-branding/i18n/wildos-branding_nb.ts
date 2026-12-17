@@ -3888,6 +3888,10 @@
             <source>Add to panel</source>
             <translation>Legg til i panelet</translation>
         </message>
+        <message>
+            <source>Solitaire</source>
+            <translation>Kabal</translation>
+        </message>
     </context>
     <context>
         <name>layouts</name>

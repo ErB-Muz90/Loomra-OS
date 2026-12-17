@@ -3886,6 +3886,10 @@
             <source>Add to panel</source>
             <translation>Panele ekle</translation>
         </message>
+        <message>
+            <source>Solitaire</source>
+            <translation>Solitaire</translation>
+        </message>
     </context>
     <context>
         <name>layouts</name>

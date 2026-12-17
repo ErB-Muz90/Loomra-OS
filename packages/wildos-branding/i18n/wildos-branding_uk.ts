@@ -3890,6 +3890,10 @@
             <source>Add to panel</source>
             <translation>Додати на панель</translation>
         </message>
+        <message>
+            <source>Solitaire</source>
+            <translation>Пасьянс</translation>
+        </message>
     </context>
     <context>
         <name>layouts</name>

@@ -3886,6 +3886,10 @@
             <source>Add to panel</source>
             <translation>パネルに追加</translation>
         </message>
+        <message>
+            <source>Solitaire</source>
+            <translation>ソリティア</translation>
+        </message>
     </context>
     <context>
         <name>layouts</name>

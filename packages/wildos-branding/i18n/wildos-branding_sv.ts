@@ -3888,6 +3888,10 @@
             <source>Add to panel</source>
             <translation>Lägg till i panelen</translation>
         </message>
+        <message>
+            <source>Solitaire</source>
+            <translation>Patiens</translation>
+        </message>
     </context>
     <context>
         <name>layouts</name>

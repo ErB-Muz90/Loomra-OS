@@ -3888,6 +3888,10 @@
             <source>Add to panel</source>
             <translation>Lisää paneeliin</translation>
         </message>
+        <message>
+            <source>Solitaire</source>
+            <translation>Pasianssi</translation>
+        </message>
     </context>
     <context>
         <name>layouts</name>

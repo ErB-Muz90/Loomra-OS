@@ -1,3 +1,10 @@
+wildos-desktop (0.1.70) trixie; urgency=medium
+
+  * Solitaire comes with Wild OS: KPatience, with Klondike, FreeCell,
+    Spider and more.
+
+ -- Wild OS Developers <dev@wildos.io>  Thu, 17 Dec 2026 14:00:00 +0000
+
 wildos-desktop (0.1.69) trixie; urgency=medium
 
   * Store apps such as Maps get your location when Location services is on:

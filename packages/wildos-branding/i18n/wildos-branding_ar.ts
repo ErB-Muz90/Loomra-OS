@@ -3896,6 +3896,10 @@
             <source>Add to panel</source>
             <translation>إضافة إلى اللوحة</translation>
         </message>
+        <message>
+            <source>Solitaire</source>
+            <translation>سوليتير</translation>
+        </message>
     </context>
     <context>
         <name>layouts</name>

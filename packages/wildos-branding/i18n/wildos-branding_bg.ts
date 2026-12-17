@@ -3888,6 +3888,10 @@
             <source>Add to panel</source>
             <translation>Добавяне към панела</translation>
         </message>
+        <message>
+            <source>Solitaire</source>
+            <translation>Пасианс</translation>
+        </message>
     </context>
     <context>
         <name>layouts</name>

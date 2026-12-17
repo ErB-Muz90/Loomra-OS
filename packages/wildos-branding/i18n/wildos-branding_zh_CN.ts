@@ -3886,6 +3886,10 @@
             <source>Add to panel</source>
             <translation>添加到面板</translation>
         </message>
+        <message>
+            <source>Solitaire</source>
+            <translation>纸牌</translation>
+        </message>
     </context>
     <context>
         <name>layouts</name>

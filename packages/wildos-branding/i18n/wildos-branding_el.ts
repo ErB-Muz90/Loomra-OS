@@ -3888,6 +3888,10 @@
             <source>Add to panel</source>
             <translation>Προσθήκη στο πάνελ</translation>
         </message>
+        <message>
+            <source>Solitaire</source>
+            <translation>Πασιέντσα</translation>
+        </message>
     </context>
     <context>
         <name>layouts</name>

@@ -3890,6 +3890,10 @@
             <source>Add to panel</source>
             <translation>Pridať na panel</translation>
         </message>
+        <message>
+            <source>Solitaire</source>
+            <translation>Solitér</translation>
+        </message>
     </context>
     <context>
         <name>layouts</name>

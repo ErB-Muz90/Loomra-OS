@@ -3888,6 +3888,10 @@
             <source>Add to panel</source>
             <translation>Añadir al panel</translation>
         </message>
+        <message>
+            <source>Solitaire</source>
+            <translation>Solitario</translation>
+        </message>
     </context>
     <context>
         <name>layouts</name>
