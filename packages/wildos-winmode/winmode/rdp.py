@@ -444,6 +444,24 @@ class RemoteApp:
                                                   {k: float(v) for k, v in (expected or {}).items()}), done,
                   lambda e: done(None) if done else None)
 
+    def show_listed(self, launch_id, window_id, guest, done):
+        """A window of a launch's app that Windows lists as on screen but
+        that hasn't appeared (#253): done(view) with what wildos-rdp knows
+        of it and what it did to show it; an older wildos-rdp, or none,
+        gives {"here": "unknown", "error": ...}."""
+        def got(value):
+            try:
+                view = json.loads(value) if isinstance(value, str) else None
+            except ValueError:
+                view = None
+            done(view if isinstance(view, dict) else {"here": "unknown", "error": "unreadable answer"})
+
+        def failed(error):
+            older = "UnknownMethod" in str(error) or "No such method" in str(error)
+            done({"here": "unknown", "error": "this wildos-rdp can't say" if older else getattr(error, "message", str(error))})
+
+        self.call("ShowListed", "(sts)", (launch_id or "", int(window_id), guest or "{}"), got, failed)
+
     def cancel_launch(self, launch_id):
         if launch_id:
             self.call("CancelLaunch", "(s)", (launch_id,), failed=lambda e: None)

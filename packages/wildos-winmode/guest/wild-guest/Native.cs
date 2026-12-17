@@ -129,9 +129,38 @@ namespace WildOS.Guest
         public static extern bool GetWindowRect(IntPtr hwnd, out RECT rect);
 
         public const int DWMWA_CLOAKED = 14;
+        public const int DWMWA_CLOAK = 13;
 
         [DllImport("dwmapi.dll")]
         public static extern int DwmGetWindowAttribute(IntPtr hwnd, int attribute, out int value, int size);
+
+        [DllImport("dwmapi.dll")]
+        public static extern int DwmSetWindowAttribute(IntPtr hwnd, int attribute, ref int value, int size);
+
+        public const int SW_RESTORE = 9;
+        public const uint SWP_NOSIZE = 0x1, SWP_NOMOVE = 0x2, SWP_NOZORDER = 0x4, SWP_NOACTIVATE = 0x10, SWP_FRAMECHANGED = 0x20;
+
+        [DllImport("user32.dll")]
+        public static extern bool SetWindowPos(IntPtr hwnd, IntPtr after, int x, int y, int width, int height, uint flags);
+
+        [DllImport("user32.dll")]
+        public static extern bool IsIconic(IntPtr hwnd);
+
+        [DllImport("user32.dll")]
+        public static extern bool SetForegroundWindow(IntPtr hwnd);
+
+        [DllImport("user32.dll")]
+        public static extern bool BringWindowToTop(IntPtr hwnd);
+
+        public const uint MONITOR_DEFAULTTONULL = 0;
+
+        [DllImport("user32.dll")]
+        public static extern IntPtr MonitorFromRect(ref RECT rect, uint flags);
+
+        public const uint SPI_GETWORKAREA = 0x30;
+
+        [DllImport("user32.dll")]
+        public static extern bool SystemParametersInfo(uint action, uint param, out RECT rect, uint winIni);
 
         public static readonly IntPtr HWND_BROADCAST = new IntPtr(0xffff);
         public const uint WM_SETTINGCHANGE = 0x1A;

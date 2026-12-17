@@ -346,7 +346,7 @@ def timeline(which="last", path=None, redacted=False):
     marks = dict(rec.get("stages") or {})
     marks = {f"stage {k}": v for k, v in marks.items()}
     for k in ("woke", "credentials_asked", "connection_started", "process_started", "window_listed", "window_taken",
-              "connection_ended", "reconnected", "first_window", "ended"):
+              "listed_not_shown", "connection_ended", "reconnected", "first_window", "ended"):
         if isinstance(rec.get(k), (int, float)):
             marks[k] = rec[k]
     print("  seconds from the click:")
@@ -357,6 +357,23 @@ def timeline(which="last", path=None, redacted=False):
             print(f"    {k}: {rec[k]}")
     if rec.get("wake_stages"):
         print(f"    wake stages (seconds from the wake's start): {json.dumps(rec['wake_stages'])}")
+    handles = []
+    for entry in rec.get("listed_windows") or []:
+        # A window Windows had on screen that didn't appear here (#253),
+        # what the window client knew of it, and what each side did.
+        if not isinstance(entry, dict):
+            continue
+        handle = entry.get("window")
+        name = f"{handle & 0xffffffff:08x}" if isinstance(handle, int) else "?"
+        if name != "?" and name not in handles:
+            handles.append(name)
+        rdp, guest = entry.get("rdp") or {}, entry.get("guest") or {}
+        print(f"  window {name} on screen in Windows but not here, at {entry.get('at')} s:")
+        print(f"    in Windows: {json.dumps(entry.get('windows') or {}, sort_keys=True)}")
+        print(f"    window client: {rdp.get('here', 'no answer')}" + (f" ({rdp['why']})" if rdp.get("why") else "")
+              + (f"; did: {rdp['did']}" if rdp.get("did") else "") + (f"; {rdp['error']}" if rdp.get("error") else ""))
+        did = guest.get("done") or ([guest["why"]] if guest.get("why") else []) or ([guest["error"]] if guest.get("error") else [])
+        print(f"    wild-guest: {', '.join(str(d) for d in did) or 'no answer'}")
     window = []
     try:
         at = datetime.fromisoformat(rec["at"]).timestamp()
@@ -366,6 +383,10 @@ def timeline(which="last", path=None, redacted=False):
     lines = []
     lines += [(t, "agent  ", m) for t, m in journal_lines(["--user", "-u", "wildos-winmode-agent", "-g", tag, *window])]
     lines += [(t, "rdp    ", m) for t, m in journal_lines(["--user", f"LAUNCH_ID={lid}", *window])]
+    if handles:
+        # What the window client decided about those windows, launch or not.
+        lines += [(t, "rdp    ", m) for t, m in journal_lines(["--user", "SYSLOG_IDENTIFIER=wildos-rdp",
+                                                                 *[f"WINDOW={h}" for h in handles], *window])]
     lines += [(t, "system ", m) for t, m in journal_lines(["-u", "wildos-winmoded", "-g", tag, *window])]
     seen = {m for _, _, m in lines}
     logs = sorted(f for f in os.listdir(config.user_data_dir()) if f.startswith("connection.log"))
@@ -373,6 +394,7 @@ def timeline(which="last", path=None, redacted=False):
         for t, m in log_file_lines(os.path.join(config.user_data_dir(), name), tag):
             if not any(m.endswith(x) or x.endswith(m) for x in seen):
                 lines.append((t, "rdp log", m))
+    lines = list(dict.fromkeys(lines))
     if not lines:
         print("  No log lines with this launch's id (the system journal needs an administrator: sudo).")
         return 0

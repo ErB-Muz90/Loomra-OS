@@ -1,3 +1,22 @@
+wildos-winmode (0.3.56) trixie; urgency=medium
+
+  * A Windows app whose window Windows lists as on screen but that doesn't
+    appear on the desktop within a few seconds is brought out (#253,
+    Affinity: listed 38 s in, then nothing for ten minutes). The window
+    client says why it wasn't shown and shows it, and wild-guest shows,
+    restores and uncloaks it in Windows, moves it onto the screen when it
+    is off every monitor, and brings it to the front. Up to three tries,
+    only while nothing of the app is on screen, never for a tool window.
+  * The launch record keeps how Windows had each such window (styles,
+    size, place, owner) with what the window client knew of it and what
+    both sides did, and "wildos-winmode timeline" prints that with the
+    window client's log lines about those windows.
+  * wild-guest reports each window's styles, place, and whether it is
+    minimised, cloaked or off every monitor. The updated wild-guest goes
+    into Windows the next time no app is open.
+
+ -- Wild OS Developers <dev@wildos.io>  Thu, 17 Dec 2026 21:18:00 +0000
+
 wildos-winmode (0.3.55) trixie; urgency=medium
 
   * A Windows app whose connection to Windows ends while it opens is no

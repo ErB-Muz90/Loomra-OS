@@ -440,6 +440,97 @@ class AgentLaunches(unittest.TestCase):
         a.window_appeared("affinity", 0x40128, time.monotonic(), "window on screen")
         self.assertEqual(self.records()[0]["result"], "failed")
 
+    def affinity_listed(self, a, launch):
+        """#253: 38 s in, wild-guest lists Affinity's main window, a
+        borderless see-through one; wildos-rdp never shows it."""
+        w = {"hwnd": 0x1a0b2c, "pid": 5120, "image": r"C:\Program Files\Affinity\Affinity\Affinity.exe", "app": "affinity",
+             "title": "Untitled.af", "class": "HwndWrapper[Affinity;;1]", "owner": 0, "tool": False, "visible": True,
+             "width": 1400, "height": 900, "style": 0x96000000, "exstyle": 0x80000, "x": 3840, "y": 0, "cloaked": 0,
+             "minimized": False, "onscreen": False}
+        splash = dict(w, hwnd=0x1a0b30, width=600, height=360, tool=True, owner=0x1a0b2c)
+        a.windows = [splash, w]
+        timers = []
+        with mock.patch.object(agent.GLib, "timeout_add", lambda ms, fn: timers.append((ms, fn)) or len(timers)):
+            a.window_appeared("affinity", 0x1a0b30, time.monotonic(), "window listed")
+            a.window_appeared("affinity", 0x1a0b2c, time.monotonic(), "window listed")
+        self.assertEqual([ms for ms, _ in timers], [agent.LISTED_GRACE_MS])
+        self.assertEqual(launch["listed"], [0x1a0b30, 0x1a0b2c])
+        # Listed a while ago, by the time the check runs.
+        launch["listed_at"] = {h: t - agent.LISTED_GRACE_MS / 1000 for h, t in launch["listed_at"].items()}
+        return timers[0][1]
+
+    def test_a_window_listed_only_just_now_is_given_its_moment(self):
+        a, lid, launch = self.opened_in_session()
+        check = self.affinity_listed(a, launch)
+        launch["listed_at"][0x1a0b2c] = time.monotonic()
+        timers = []
+        with mock.patch.object(agent.GLib, "timeout_add", lambda ms, fn: timers.append((ms, fn)) or 7):
+            check()
+        # The splash, listed long enough, is a tool window: never shown as
+        # the app's window. The main window's turn comes in a moment.
+        self.assertEqual([x for x in a.remote.sent if x[0] == "show_listed"], [])
+        self.assertEqual([ms for ms, _ in timers], [agent.LISTED_GRACE_MS])
+
+    def test_a_listed_window_that_never_appears_is_looked_into_and_brought_out(self):
+        a, lid, launch = self.opened_in_session()
+        check = self.affinity_listed(a, launch)
+        timers = []
+        with mock.patch.object(agent.GLib, "timeout_add", lambda ms, fn: timers.append((ms, fn)) or 7):
+            self.assertFalse(check())
+            # wildos-rdp is asked about the biggest one, the main window, with
+            # how Windows has it.
+            (name, args, _), = [x for x in a.remote.sent if x[0] == "show_listed"]
+            self.assertEqual(args[:2], (lid, 0x1a0b2c))
+            self.assertEqual(json.loads(args[2])["exstyle"], 0x80000)
+            args[3]({"here": "sent by Windows, not shown", "why": "see-through popup beside an app window rather than over one",
+                     "did": "shown as the app's window", "shown": True})
+        # Then wild-guest brings it out in Windows, for the program opened.
+        method, gargs, answered = a.asked[-1]
+        self.assertEqual(method, "GuestRequest")
+        self.assertEqual(json.loads(gargs[0]), {"type": "show", "surface": True, "hwnd": 0x1a0b2c,
+                                                "program": r"C:\Program Files\Affinity\Affinity\Affinity.exe"})
+        answered({"type": "show", "shown": True, "done": ["moved onto the screen", "frame refreshed", "activated"]})
+        self.assertEqual([ms for ms, _ in timers], [agent.LISTED_AGAIN_MS])
+        # Once on screen here, nothing more is done.
+        a.lookup_window = lambda handle, done: done("affinity")
+        a.remote_window(0x1a0b2c, "Affinity")
+        a.remote.sent.clear()
+        self.assertFalse(timers[0][1]())
+        self.assertEqual([x for x in a.remote.sent if x[0] == "show_listed"], [])
+        a.remote_result(lid, "visible", "", 0x1a0b2c, 45.0)
+        rec, = self.records()
+        self.assertIn("listed_not_shown", rec)
+        entry, = rec["listed_windows"]
+        self.assertEqual(entry["window"], 0x1a0b2c)
+        self.assertEqual(entry["windows"]["title"], "(set)")
+        self.assertFalse(entry["windows"]["onscreen"])
+        self.assertEqual(entry["rdp"]["why"], "see-through popup beside an app window rather than over one")
+        self.assertEqual(entry["guest"]["done"], ["moved onto the screen", "frame refreshed", "activated"])
+
+    def test_a_listed_window_is_left_alone_once_the_app_is_on_screen(self):
+        a, lid, launch = self.opened_in_session()
+        check = self.affinity_listed(a, launch)
+        a.lookup_window = lambda handle, done: done("affinity")
+        a.remote_window(0x1a0b30, "Affinity")
+        self.assertFalse(check())
+        self.assertEqual([x for x in a.remote.sent if x[0] == "show_listed"], [])
+        self.assertNotIn("listed_windows", launch["info"])
+
+    def test_an_older_client_and_guest_are_tried_and_said_so(self):
+        a, lid, launch = self.opened_in_session()
+        check = self.affinity_listed(a, launch)
+        logged = []
+        with mock.patch.object(agent, "log", lambda *parts: logged.append(" ".join(str(p) for p in parts))), \
+                mock.patch.object(agent, "LISTED_TRIES", 1):
+            check()
+            [x for x in a.remote.sent if x[0] == "show_listed"][0][1][3]({"here": "unknown", "error": "this wildos-rdp can't say"})
+            a.asked[-1][2]({"type": "show", "shown": False, "why": "visible"})
+        self.assertTrue(any("this wildos-rdp can't say" in line for line in logged))
+        self.assertTrue(any("older wild-guest" in line for line in logged))
+        self.assertTrue(any("HwndWrapper[Affinity;;1], style 96000000 ex 00080000, 1400x900 at 3840,0, off every monitor" in line
+                            for line in logged))
+        self.assertFalse(any("Untitled.af" in line for line in logged))
+
     def test_try_again_is_a_new_launch(self):
         a = self.agent()
         a.launch(r"C:\firefox.exe", ["-x"], "Firefox", "firefox", lambda m: None)
@@ -654,6 +745,36 @@ class Timeline(unittest.TestCase):
         self.assertIn("agent    launch=3fa9c01b +0.000s open", text)
         self.assertIn("rdp log  2026-12-16T16:59:43.120 launch=3fa9c01b connected", text)
         self.assertNotIn("unrelated", text)
+
+    def test_a_window_windows_listed_but_not_shown_is_explained(self):
+        import io
+        from contextlib import redirect_stdout
+        from winmode import cli
+        d = tempfile.mkdtemp()
+        launchlog.append(os.path.join(d, "launches.jsonl"), {
+            "launch": "13a9f710", "name": "Affinity", "from": "running", "via": "session", "result": "failed",
+            "reason": "no_window", "window_listed": 38.765, "listed_not_shown": 43.8, "at": "2026-12-17T14:59:44",
+            "listed_windows": [{"at": 43.8, "window": 0x1a0b2c, "windows": {"exstyle": 0x80000, "width": 1400},
+                                "rdp": {"here": "sent by Windows, not shown", "why": "see-through popup", "did": "shown as the app's window"},
+                                "guest": {"shown": True, "done": ["frame refreshed", "activated"]}}]})
+        asked = []
+
+        def journal(args):
+            asked.append(args)
+            if "WINDOW=001a0b2c" in args:
+                return [(1797519000.0, "wildos-rdp: window 001a0b2c [affinity.exe, style 96000000 ex 00080000 owner 00000000 1400x900] "
+                                       "not shown: see-through popup")]
+            return []
+        out = io.StringIO()
+        with mock.patch.object(cli.config, "user_data_dir", lambda: d), mock.patch.object(cli, "journal_lines", journal), \
+                redirect_stdout(out):
+            self.assertEqual(cli.timeline("last"), 0)
+        text = out.getvalue()
+        self.assertIn("listed_not_shown", text)
+        self.assertIn("window 001a0b2c on screen in Windows but not here, at 43.8 s:", text)
+        self.assertIn("window client: sent by Windows, not shown (see-through popup); did: shown as the app's window", text)
+        self.assertIn("wild-guest: frame refreshed, activated", text)
+        self.assertIn("not shown: see-through popup", text)
 
     def test_a_failure_says_why_and_copies_without_the_account(self):
         import io

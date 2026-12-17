@@ -148,6 +148,15 @@ HANDOVER_WITHIN_S = 120
 # How long after wildos-rdp said its connection was lost the process may
 # take to end before the launch is recorded as failed anyway.
 HANDOVER_EXIT_S = 10
+# A window of a launch's app that Windows lists as on screen but that has
+# not appeared here after this long (#253: Affinity's, listed 38 s in and
+# never shown) is looked into: wildos-rdp says why and shows it, and
+# wild-guest brings it out in Windows. Tried this many times, this far
+# apart, for at most this many of the launch's windows.
+LISTED_GRACE_MS = 5000
+LISTED_AGAIN_MS = 8000
+LISTED_TRIES = 3
+LISTED_MAX = 8
 # After Windows becomes ready with no connection, the connection opens in
 # the background this long later, unless something else opened one.
 PRECONNECT_DELAY_S = 3
@@ -219,6 +228,40 @@ def slow_reason(lifecycle, name):
     if lifecycle == "Saved":
         return f"Windows mode is being brought back from where it was saved. {name} will open as soon as it's ready."
     return ""
+
+
+def app_window(w):
+    """Whether a window Windows lists could be an app's own window, worth
+    bringing out when it doesn't appear: app sized, and not a tool window
+    (a splash, a menu, a shadow) unless it asks for a taskbar button. One
+    shown as the app's window would take its loading window and end the
+    launch."""
+    try:
+        exstyle = int(w.get("exstyle") or 0)
+        big = int(w.get("width") or 0) >= 160 and int(w.get("height") or 0) >= 100
+    except (TypeError, ValueError):
+        return False
+    return big and (not w.get("tool") or bool(exstyle & 0x40000))
+
+
+def describe_listed(w):
+    """How Windows has a window, for the log: what decides whether
+    RemoteApp's client shows it. Never its title."""
+    def num(k):
+        try:
+            return int(w.get(k) or 0)
+        except (TypeError, ValueError):
+            return 0
+    parts = [w.get("class") or "?"]
+    if "style" in w:
+        parts.append(f"style {num('style'):08x} ex {num('exstyle'):08x}")
+    if num("owner"):
+        parts.append(f"owned by {num('owner'):08x}")
+    parts.append(f"{num('width')}x{num('height')}" + (f" at {num('x')},{num('y')}" if "x" in w else ""))
+    parts += [word for key, word in (("tool", "tool window"), ("minimized", "minimised"), ("cloaked", "cloaked")) if w.get(key)]
+    if w.get("onscreen") is False:
+        parts.append("off every monitor")
+    return ", ".join(parts)
 
 
 def launch_state(rec):
@@ -386,7 +429,8 @@ class Agent:
         # wildos-rdp's windows for apps being opened, by token, and its
         # interface on the session bus.
         self.loading = {}
-        self.remote = rdp.RemoteApp(session, on_window=self.remote_window, on_loading=self.remote_loading,
+        self.remote = rdp.RemoteApp(session, on_window=self.remote_window, on_window_gone=self.remote_window_gone,
+                                    on_loading=self.remote_loading,
                                     on_details=self.remote_details, on_close_stalled=self.remote_close_stalled,
                                     on_retry=self.remote_retry, on_result=self.remote_result, on_action=self.remote_action,
                                     on_appeared=self.remote_appeared)
@@ -814,10 +858,19 @@ class Agent:
 
     def window_appeared(self, app_id, handle, now, how):
         """A new window of a launched app, in Windows' list or taken by
-        wildos-rdp: for the timeline only."""
+        wildos-rdp: for the timeline, and a listed one is watched for
+        coming through (#253)."""
         launch = self.launch_for_app(app_id)
         if launch and handle not in launch["known"]:
             self.mark(launch, "window_taken" if how == "window on screen" else "window_listed", now=now)
+            if how == "window listed":
+                self.watch_listed(launch, handle)
+        elif how == "window listed" and handle:
+            # Listed after its launch was reported late: the client still
+            # watches for it, and so does this.
+            late = self.failed_launch_for_app(app_id, handle)
+            if late and late.get("reason") in ("no_window", "hidden"):
+                self.watch_listed(late, handle)
         if how == "window on screen":
             failed = self.failed_launch_for_app(app_id, handle)
             if failed:
@@ -825,6 +878,91 @@ class Agent:
                 # window's (one made after the launch's ended), so
                 # wildos-rdp never tied it to the launch (#237).
                 self.finish_launch(failed, "visible", window_id=handle)
+
+    def shown_here(self):
+        """Handles of the windows wildos-rdp has put on screen."""
+        return self.__dict__.setdefault("shown_handles", set())
+
+    def watch_listed(self, launch, handle):
+        listed = launch.setdefault("listed", [])
+        if handle in listed or len(listed) >= LISTED_MAX or handle in self.shown_here():
+            return
+        listed.append(handle)
+        launch.setdefault("listed_at", {})[handle] = time.monotonic()
+        if not launch.get("listed_timer"):
+            launch["listed_timer"] = GLib.timeout_add(LISTED_GRACE_MS, lambda: self.check_listed(launch))
+
+    def check_listed(self, launch):
+        """A window of the launch's app that Windows lists as on screen and
+        that still isn't here: wildos-rdp says what it knows of it (never
+        sent by Windows, or held back here and by which rule) and shows it,
+        then wild-guest makes sure it is shown, restored, on a monitor and
+        in front in Windows, which makes Windows send it again. Both go in
+        the launch's record and log."""
+        launch["listed_timer"] = None
+        shown = self.shown_here()
+        # Only while nothing of the app is on screen here: a window that is
+        # (its main one, say) has the app's menus and shadows listed too.
+        if launch.get("result") == "visible" or launch.get("retried") or launch.get("listed_tries", 0) >= LISTED_TRIES \
+                or any(h in shown for h in launch.get("listed", [])):
+            return False
+        now = {w.get("hwnd"): w for w in self.windows}
+        # Still on screen in Windows, and for a while: wildos-rdp shows a
+        # window within a second or so when nothing holds it back.
+        since = launch.get("listed_at", {})
+        due = time.monotonic() - LISTED_GRACE_MS / 1000 + 0.05
+        listed = [h for h in launch.get("listed", []) if h in now and h not in shown and app_window(now[h])]
+        waiting = [now[h] for h in listed if since.get(h, 0) <= due]
+        if len(waiting) < len(listed):
+            launch["listed_timer"] = GLib.timeout_add(LISTED_GRACE_MS, lambda: self.check_listed(launch))
+        if not waiting:
+            return False
+        # The main window rather than a dialog: one with no owner, then the
+        # biggest.
+        w = max(waiting, key=lambda w: (not w.get("owner"), int(w.get("width") or 0) * int(w.get("height") or 0)))
+        handle = int(w["hwnd"])
+        launch["listed_tries"] = launch.get("listed_tries", 0) + 1
+        seconds = round(time.monotonic() - launch["t0"], 3)
+        self.mark(launch, "listed_not_shown")
+        entry = {"at": seconds, "window": handle, "windows": {k: w.get(k) for k in (
+            "app", "class", "title", "style", "exstyle", "owner", "tool", "width", "height", "x", "y", "cloaked", "minimized", "onscreen")
+            if k in w}}
+        if entry["windows"].get("title"):
+            # A document's name stays out of the record.
+            entry["windows"]["title"] = "(set)"
+        launch["info"].setdefault("listed_windows", []).append(entry)
+        self.launch_log(launch, f"window {handle:08x} is on screen in Windows ({describe_listed(w)}) but not here; "
+                                "asking wildos-rdp why, and Windows to bring it out")
+
+        def asked_windows(reply):
+            reply = reply if isinstance(reply, dict) else {}
+            entry["guest"] = {k: reply[k] for k in ("shown", "why", "done", "error") if k in reply}
+            for k in ("before", "after"):
+                # How Windows had it then, without its title.
+                if isinstance(reply.get(k), dict):
+                    entry["guest"][k] = {f: v for f, v in reply[k].items() if f not in ("title", "image")}
+            if reply.get("why") == "visible" and "done" not in reply:
+                said = "this Windows has an older wild-guest that only shows hidden windows"
+            elif reply.get("done"):
+                said = ", ".join(str(d) for d in reply["done"])
+            else:
+                said = reply.get("why") or reply.get("error") or "no answer"
+            self.launch_log(launch, f"Windows, for window {handle:08x}: {said}")
+
+        def answered(view):
+            view = view if isinstance(view, dict) else {"here": "unknown", "error": "no answer from wildos-rdp"}
+            entry["rdp"] = view
+            self.launch_log(launch, f"wildos-rdp, for window {handle:08x}: here {view.get('here')}"
+                                    + (f" ({view['why']})" if view.get("why") else "")
+                                    + (f"; did: {view['did']}" if view.get("did") else "")
+                                    + (f"; {view['error']}" if view.get("error") else ""))
+            self.call_json("GuestRequest", (json.dumps({"type": "show", "surface": True, "hwnd": handle, "program": launch["path"]}),),
+                           "(s)", asked_windows, timeout=10)
+            if launch.get("listed_tries", 0) < LISTED_TRIES and not launch.get("listed_timer"):
+                launch["listed_timer"] = GLib.timeout_add(LISTED_AGAIN_MS, lambda: self.check_listed(launch))
+
+        self.remote.show_listed(launch["id"], handle, json.dumps(w), answered)
+        return False
 
     def failed_launch_for_app(self, app_id, handle):
         """The launch of an app that was recorded as failed in the last few
@@ -1458,12 +1596,19 @@ class Agent:
         """A window from wildos-rdp: which app it is decides its taskbar
         group. Its arrival is not the launch's end (LaunchResult is)."""
         now = time.monotonic()
+        shown = self.shown_here()
+        if len(shown) > 4000:
+            shown.clear()
+        shown.add(window_id)
 
         def found(app_id):
             if app_id:
                 self.remote.set_window_app(window_id, launchers.PREFIX + app_id)
                 self.window_appeared(app_id, window_id, now, "window on screen")
         self.lookup_window(window_id, found)
+
+    def remote_window_gone(self, window_id):
+        self.shown_here().discard(window_id)
 
     def remote_loading(self, token, reason, window_id):
         window = self.loading.pop(token, None)

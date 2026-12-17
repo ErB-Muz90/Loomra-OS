@@ -87,6 +87,15 @@ namespace WildOS.Guest
             w["visible"] = visible && cloaked == 0;
             w["width"] = (long)width;
             w["height"] = (long)height;
+            // What decides whether RemoteApp's client shows a window, for
+            // the record when one Windows lists never reaches Wild OS (#253).
+            w["style"] = Native.GetWindowLong(hwnd, Native.GWL_STYLE) & 0xffffffffL;
+            w["exstyle"] = ex & 0xffffffffL;
+            w["x"] = (long)rect.Left;
+            w["y"] = (long)rect.Top;
+            w["cloaked"] = (long)cloaked;
+            w["minimized"] = Native.IsIconic(hwnd);
+            w["onscreen"] = Native.MonitorFromRect(ref rect, Native.MONITOR_DEFAULTTONULL) != IntPtr.Zero;
             return w;
         }
 

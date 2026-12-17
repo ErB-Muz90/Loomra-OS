@@ -735,6 +735,9 @@ void Rail::closeAll()
         deleted(id);
     }
     m_pending.clear();
+    m_notShown.clear();
+    m_forced.clear();
+    m_waitingPopups.clear();
 }
 
 RailWindow *Rail::takePlaceholder(quint32 id, const QString &title, bool early)
@@ -930,6 +933,8 @@ void Rail::order(const RailOrder &o)
     if (!w) {
         if (visible) {
             realize(o.id);
+        } else {
+            notShown(o.id, s.showState == stateHidden ? QStringLiteral("hidden by Windows") : QStringLiteral("no size"));
         }
         return;
     }
@@ -1008,30 +1013,39 @@ void Rail::realize(quint32 id)
 {
     Pending &p = m_pending[id];
     const RailOrder &s = p.state;
-    if (m_cloaked.contains(id) || m_deciding.contains(id)) {
+    if (m_cloaked.contains(id)) {
+        notShown(id, QStringLiteral("cloaked by Windows"));
+        return;
+    }
+    if (m_deciding.contains(id)) {
+        notShown(id, QStringLiteral("waiting for Windows to name its program"));
         return;
     }
     // A full screen window is never a popup, whatever its styles: a popup
     // here stays above every other window, Wild OS's own included, and
-    // cannot fill the screen (issue 92: LogMeIn's full screen view).
+    // cannot fill the screen (issue 92: LogMeIn's full screen view). Nor is
+    // a window Windows lists as an app's own that was held back as one
+    // (#253: a borderless, see-through main window).
     const int fullMonitor = fullScreenMonitor(s);
-    const bool popup = fullMonitor < 0 && isPopup(s.style, s.exStyle);
+    const bool popup = fullMonitor < 0 && !m_forced.contains(id) && isPopup(s.style, s.exStyle);
     const QRect rect(s.offset, s.size);
     // Windows 11 draws a window's drop shadow as see-through windows round
     // it; the compositor draws shadows here. A see-through window over an
     // app window is content (a XAML island, an overlay) and is shown.
     if ((s.exStyle & WS_EX_LAYERED) && popup && !overlapsAppWindow(rect)) {
-        log(id, QStringLiteral("not shown: see-through, beside an app window rather than over one"));
+        notShown(id, QStringLiteral("see-through popup beside an app window rather than over one"));
         return;
     }
     RailWindow *parent = nullptr;
     if (popup) {
         parent = parentFor(id);
         if (!parent) {
-            log(id, QStringLiteral("waiting: a popup with no window to belong to yet"));
+            notShown(id, QStringLiteral("a popup with no window to belong to yet"));
+            m_waitingPopups.insert(id);
             return;
         }
     }
+    m_waitingPopups.remove(id);
     // An app's main window is often owned by a hidden window of its own;
     // it is still the app's window, not a dialog of another.
     const bool topLevel = !popup && !ownedByShownWindow(s);
@@ -1043,6 +1057,7 @@ void Rail::realize(quint32 id)
     quint32 closingOwner = 0;
     if (m_closing.contains(s.owner)) {
         if (popup && m_closing.value(s.owner).hidden) {
+            notShown(id, QStringLiteral("a popup of a window closed here"));
             return;
         }
         if (!popup) {
@@ -1140,10 +1155,16 @@ void Rail::realize(quint32 id)
         w->setIcon(p.icon, p.iconBig);
     }
     m_windows.insert(id, w);
+    m_notShown.remove(id);
     if (const auto known = m_surfaces.constFind(id); known != m_surfaces.cend()) {
         w->surfaceDamaged(known->first, QRect(QPoint(0, 0), known->second), known->second);
     }
     Q_EMIT windowShown(id, s.title);
+    if (!popup && !m_waitingPopups.isEmpty()) {
+        // A menu or panel that came before any window to belong to has
+        // one once this is on screen.
+        QTimer::singleShot(appIdWaitMs + 100, this, &Rail::retryWaitingPopups);
+    }
     if (adopted) {
         m_loadingByToken.insert(w->property("token").toUInt(), w);
         if (!(s.style & WS_THICKFRAME) && !(s.style & WS_MAXIMIZE)) {
@@ -1158,6 +1179,7 @@ void Rail::realize(quint32 id)
     }
     if (topLevel && appSized && shown && !closingOwner && !launch && takeCancelled(m_processes.value(id))) {
         log(id, QStringLiteral("belongs to a launch cancelled on its loading window; closed without being shown"));
+        m_notShown.insert(id, QStringLiteral("closed on sight: its launch was cancelled on its loading window"));
         Closing c;
         c.since.start();
         c.title = s.title;
@@ -1451,6 +1473,111 @@ void Rail::log(quint32 id, const QString &what) const
           s.style, s.exStyle, s.owner, s.size.width(), s.size.height(), qPrintable(what));
 }
 
+void Rail::notShown(quint32 id, const QString &why)
+{
+    const QString before = m_notShown.value(id);
+    m_notShown.insert(id, why);
+    // Windows hides many windows of its own as a matter of course, and its
+    // creation line says so already; naming the program takes moments.
+    const bool usual = why == QLatin1String("hidden by Windows") || why.startsWith(QLatin1String("waiting for Windows"));
+    if (why != before && !usual) {
+        log(id, QStringLiteral("not shown: ") + why);
+    }
+}
+
+void Rail::retryWaitingPopups()
+{
+    const QSet<quint32> waiting = m_waitingPopups;
+    for (quint32 id : waiting) {
+        if (m_pending.contains(id) && !m_windows.contains(id)) {
+            realize(id);
+        } else {
+            m_waitingPopups.remove(id);
+        }
+    }
+}
+
+QJsonObject Rail::showListed(const QString &launchId, quint32 id, const QJsonObject &guest)
+{
+    const QString tag = launchId.isEmpty() ? QStringLiteral("launch=-") : QStringLiteral("launch=") + launchId;
+    QString here;
+    QString why;
+    QString did;
+    if (RailWindow *w = m_windows.value(id)) {
+        if (w->isVisible() || w->loading()) {
+            here = QStringLiteral("on screen");
+            did = QStringLiteral("nothing");
+        } else if (m_closing.contains(id)) {
+            here = QStringLiteral("closed here, still open in Windows");
+            did = QStringLiteral("nothing: it was closed");
+        } else {
+            here = QStringLiteral("known, not on screen");
+            showAs(w, m_pending.value(id).state.showState == stateHidden ? 0x05 : m_pending.value(id).state.showState);
+            did = QStringLiteral("shown");
+        }
+    } else if (m_pending.contains(id)) {
+        here = QStringLiteral("sent by Windows, not shown");
+        why = m_notShown.value(id, QStringLiteral("no rule recorded"));
+        RailOrder &s = m_pending[id].state;
+        QStringList done;
+        if (m_closing.contains(id) || why.startsWith(QLatin1String("closed on sight"))) {
+            did = QStringLiteral("nothing: it was closed on purpose");
+        } else {
+            // Windows lists it as on screen now: what this side last heard
+            // is out of date.
+            if (m_cloaked.remove(id)) {
+                done << QStringLiteral("taken as uncloaked");
+            }
+            if (s.showState == stateHidden || s.size.width() <= 0 || s.size.height() <= 0) {
+                const int width = guest.value(QStringLiteral("width")).toInt();
+                const int height = guest.value(QStringLiteral("height")).toInt();
+                if (width > 1 && height > 1) {
+                    s.showState = guest.value(QStringLiteral("minimized")).toBool() ? stateMinimized : 0x05;
+                    if (s.size.width() <= 0 || s.size.height() <= 0) {
+                        s.size = QSize(width, height);
+                        s.offset = QPoint(guest.value(QStringLiteral("x")).toInt(), guest.value(QStringLiteral("y")).toInt());
+                    }
+                    done << QStringLiteral("taken as shown");
+                }
+            }
+            m_forced.insert(id);
+            if (!m_deciding.contains(id)) {
+                m_notShown.remove(id);
+                realize(id);
+            }
+            if (m_windows.contains(id)) {
+                done << QStringLiteral("shown as the app's window");
+            } else if (m_deciding.contains(id)) {
+                // Which program it is decides which loading window it takes.
+                done << QStringLiteral("shown once Windows names its program");
+            } else {
+                done << QStringLiteral("still not shown: ") + m_notShown.value(id, QStringLiteral("no rule recorded"));
+                m_client->sysCommand(id, SC_RESTORE);
+                done << QStringLiteral("asked Windows to restore it");
+            }
+            did = done.join(QStringLiteral(", "));
+        }
+    } else {
+        here = m_deleted.contains(id) ? QStringLiteral("deleted by Windows") : QStringLiteral("never sent by Windows");
+        // RemoteApp sends a window it has once it is activated or restored.
+        m_client->activate(id, true);
+        m_client->sysCommand(id, SC_RESTORE);
+        did = QStringLiteral("asked Windows to activate and restore it");
+    }
+    const bool shown = m_windows.contains(id);
+    qInfo("wildos-rdp: %s window %08x is on screen in Windows [%s, style %08llx ex %08llx owner %08llx %dx%d at %d,%d%s]; here: %s%s; did: %s",
+          qPrintable(tag), id, qPrintable(guest.value(QStringLiteral("app")).toString()), guest.value(QStringLiteral("style")).toVariant().toULongLong(),
+          guest.value(QStringLiteral("exstyle")).toVariant().toULongLong(), guest.value(QStringLiteral("owner")).toVariant().toULongLong(),
+          guest.value(QStringLiteral("width")).toInt(), guest.value(QStringLiteral("height")).toInt(), guest.value(QStringLiteral("x")).toInt(),
+          guest.value(QStringLiteral("y")).toInt(), guest.value(QStringLiteral("onscreen")).toBool(true) ? "" : ", off every monitor",
+          qPrintable(here), why.isEmpty() ? "" : qPrintable(QStringLiteral(" (") + why + u')'), qPrintable(did));
+    QJsonObject out{{QStringLiteral("here"), here}, {QStringLiteral("did"), did}, {QStringLiteral("shown"), shown}};
+    if (!why.isEmpty()) {
+        out.insert(QStringLiteral("why"), why);
+    }
+    return out;
+}
+
 void Rail::process(quint32 id, const QString &image, const QString &appUserModel, quint32 pid)
 {
     const QString exe = exeOf(image);
@@ -1724,6 +1851,13 @@ void Rail::deleted(quint32 id)
     m_deciding.remove(id);
     m_preexisting.remove(id);
     m_createdAt.remove(id);
+    m_notShown.remove(id);
+    m_forced.remove(id);
+    m_waitingPopups.remove(id);
+    if (m_deleted.size() > 2000) {
+        m_deleted.clear();
+    }
+    m_deleted.insert(id);
     RailWindow *w = m_windows.take(id);
     if (!w) {
         return;

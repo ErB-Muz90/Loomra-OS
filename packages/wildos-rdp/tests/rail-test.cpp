@@ -7,6 +7,7 @@
 #include "rail.h"
 #include "railwindow.h"
 
+#include <QJsonObject>
 #include <QSignalSpy>
 #include <QTest>
 
@@ -377,6 +378,99 @@ private Q_SLOTS:
         QVERIFY(logged(QStringLiteral("still open in Windows, and brought forward; shown again")));
         QVERIFY(w->isVisible());
         QCOMPARE(results[0][1].toString(), QStringLiteral("visible"));
+    }
+
+    // #253, 17 Dec: Affinity's main window, borderless and see-through,
+    // came as what looks like a popup beside no app window, and was never
+    // shown; wild-guest listed it 38 s in and the loading window waited
+    // ten minutes. Asked about the window Windows lists, the client says
+    // which rule held it back, with the launch's id, and shows it as the
+    // app's window, which takes the loading window.
+    void listedWindowHeldBackAsPopupIsShown()
+    {
+        Client client;
+        Rail rail(&client, 1.0);
+        Q_EMIT client.desktopSynced();
+        const QString affinity = QStringLiteral("C:\\Program Files\\Affinity\\Affinity\\Affinity.exe");
+        const quint32 token = rail.prepare(QStringLiteral("wildos-winmode-affinity"), QStringLiteral("Affinity"), QString(), affinity, 0,
+                                           QStringLiteral("13a9f710"), LaunchProgress::Opening);
+        RailOrder main = created(0x1a0b2c, 5, QSize(1400, 900), QStringLiteral("Affinity"));
+        main.style = WS_POPUP | WS_CLIPCHILDREN | WS_CLIPSIBLINGS;
+        main.exStyle = WS_EX_LAYERED;
+        Q_EMIT client.windowChanged(main);
+        QVERIFY(logged(QStringLiteral("not shown: see-through popup beside an app window")));
+        QVERIFY(!rail.window(0x1a0b2c));
+
+        const QJsonObject guest{{QStringLiteral("app"), QStringLiteral("affinity")}, {QStringLiteral("width"), 1400},
+                                {QStringLiteral("height"), 900}, {QStringLiteral("style"), qint64(main.style)},
+                                {QStringLiteral("exstyle"), qint64(main.exStyle)}, {QStringLiteral("onscreen"), true}};
+        const QJsonObject view = rail.showListed(QStringLiteral("13a9f710"), 0x1a0b2c, guest);
+        QCOMPARE(view.value(QStringLiteral("here")).toString(), QStringLiteral("sent by Windows, not shown"));
+        QVERIFY(view.value(QStringLiteral("why")).toString().startsWith(QStringLiteral("see-through popup")));
+        QVERIFY(logged(QStringLiteral("launch=13a9f710 window 001a0b2c is on screen in Windows")));
+        QVERIFY(logged(QStringLiteral("here: sent by Windows, not shown (see-through popup")));
+
+        Q_EMIT client.windowProcess(0x1a0b2c, affinity, QString(), 5120);
+        QVERIFY(logged(QStringLiteral("takes over loading window %1").arg(token)));
+        RailWindow *w = rail.window(0x1a0b2c);
+        QVERIFY(w);
+        QVERIFY(!w->isPopup());
+    }
+
+    // A window Windows lists that the client was told is cloaked, and
+    // never heard was uncloaked: shown, as Windows has it now.
+    void listedWindowStillCloakedHereIsShown()
+    {
+        Client client;
+        Rail rail(&client, 1.0);
+        Q_EMIT client.desktopSynced();
+        Q_EMIT client.windowCloaked(0x30042, true);
+        Q_EMIT client.windowChanged(created(0x30042, 5, QSize(1200, 800), QStringLiteral("Affinity")));
+        QVERIFY(logged(QStringLiteral("not shown: cloaked by Windows")));
+        QVERIFY(!rail.window(0x30042));
+
+        const QJsonObject view = rail.showListed(QStringLiteral("c1"), 0x30042,
+                                                 QJsonObject{{QStringLiteral("width"), 1200}, {QStringLiteral("height"), 800}});
+        QCOMPARE(view.value(QStringLiteral("why")).toString(), QStringLiteral("cloaked by Windows"));
+        QVERIFY(view.value(QStringLiteral("did")).toString().contains(QStringLiteral("taken as uncloaked")));
+        QVERIFY(rail.window(0x30042));
+    }
+
+    // A window Windows lists but never sent: the timeline says so, and
+    // Windows is asked to activate and restore it, which makes it send it.
+    void listedWindowNeverSent()
+    {
+        Client client;
+        Rail rail(&client, 1.0);
+        const QJsonObject view = rail.showListed(QStringLiteral("n1"), 0x50066, QJsonObject{{QStringLiteral("onscreen"), false}});
+        QCOMPARE(view.value(QStringLiteral("here")).toString(), QStringLiteral("never sent by Windows"));
+        QCOMPARE(view.value(QStringLiteral("did")).toString(), QStringLiteral("asked Windows to activate and restore it"));
+        QVERIFY(!view.value(QStringLiteral("shown")).toBool());
+        QVERIFY(logged(QStringLiteral("launch=n1 window 00050066 is on screen in Windows")));
+        QVERIFY(logged(QStringLiteral("off every monitor")));
+
+        Q_EMIT client.windowChanged(created(0x50077, 5, QSize(800, 600)));
+        Q_EMIT client.windowDeleted(0x50077);
+        QCOMPARE(rail.showListed(QStringLiteral("n1"), 0x50077, {}).value(QStringLiteral("here")).toString(), QStringLiteral("deleted by Windows"));
+    }
+
+    // A menu that came before any window to belong to is shown once one
+    // is on screen, instead of waiting for Windows to send it again.
+    void waitingPopupShownWhenItsWindowComes()
+    {
+        Client client;
+        Rail rail(&client, 1.0);
+        Q_EMIT client.desktopSynced();
+        RailOrder menu = created(0x60010, 5, QSize(200, 300), QString());
+        menu.style = WS_POPUP;
+        menu.exStyle = WS_EX_TOOLWINDOW;
+        menu.offset = QPoint(150, 150);
+        Q_EMIT client.windowChanged(menu);
+        QVERIFY(logged(QStringLiteral("not shown: a popup with no window to belong to yet")));
+        QVERIFY(!rail.window(0x60010));
+        Q_EMIT client.windowChanged(created(0x60020, 5, QSize(800, 600), QStringLiteral("Untitled - Notepad")));
+        QTRY_VERIFY_WITH_TIMEOUT(rail.window(0x60010), 3000);
+        QVERIFY(rail.window(0x60010)->isPopup());
     }
 
     void splashAlpha()

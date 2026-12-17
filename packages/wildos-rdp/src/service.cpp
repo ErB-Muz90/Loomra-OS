@@ -106,6 +106,12 @@ void Service::CloseWindow(qulonglong windowId)
     m_client->sysCommand(quint32(windowId), SC_CLOSE);
 }
 
+QString Service::ShowListed(const QString &launchId, qulonglong windowId, const QString &guest)
+{
+    const QJsonObject view = m_rail->showListed(launchId, quint32(windowId), QJsonDocument::fromJson(guest.toUtf8()).object());
+    return QString::fromUtf8(QJsonDocument(view).toJson(QJsonDocument::Compact));
+}
+
 void Service::Disconnect()
 {
     m_client->stop();

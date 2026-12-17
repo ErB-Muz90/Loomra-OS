@@ -163,6 +163,16 @@ public:
     // A line in the connection log about one window.
     void log(quint32 id, const QString &what) const;
 
+    // A window of a launch's app that wild-guest lists as on screen in
+    // Windows, which has not appeared here (#253). Says what this side
+    // knows of it (never sent by Windows, or sent and not shown, and by
+    // which rule), logs that with the launch's id, and makes it appear:
+    // a window held back by a rule here is shown as the app's window, one
+    // Windows never sent is activated and restored through RemoteApp so
+    // Windows sends it. `guest` is wild-guest's description of it.
+    // {"here": s, "why": s, "did": s, "shown": b}
+    QJsonObject showListed(const QString &launchId, quint32 id, const QJsonObject &guest);
+
 Q_SIGNALS:
     // A Windows window appeared on screen, or went.
     void windowShown(quint32 id, const QString &title);
@@ -360,6 +370,16 @@ private:
     QSet<quint32> m_askedProcess;
     QSet<quint32> m_deciding;
     QSet<quint32> m_cloaked;
+    // Why each window Windows sent is not on screen, as last decided here;
+    // the ones shown anyway because Windows lists them as an app's (#253);
+    // popups that wait for a window to belong to; and windows Windows has
+    // deleted, so a stale handle is told from one never sent.
+    QHash<quint32, QString> m_notShown;
+    QSet<quint32> m_forced;
+    QSet<quint32> m_waitingPopups;
+    QSet<quint32> m_deleted;
+    void notShown(quint32 id, const QString &why);
+    void retryWaitingPopups();
     // The apps of the programs being opened, and windows whose app the agent
     // named, which nothing here overrides.
     QHash<QString, QString> m_programApps;

@@ -364,7 +364,7 @@ namespace WildOS.Guest
                         reply = Message("theme", "ok", true, "applied", true);
                         break;
                     case "show":
-                        reply = Show(m);
+                        reply = Json.Bool(m, "surface", false) ? Surface(m) : Show(m);
                         break;
                     default:
                         reply = Message("error", "error", "unknown type " + type);
@@ -746,6 +746,94 @@ namespace WildOS.Guest
             Native.ShowWindow(hwnd, Native.SW_SHOW);
             Log.Write("show: " + stem + ": a hidden window shown, " + hwnd.ToInt64().ToString(CultureInfo.InvariantCulture));
             return Message("show", "shown", Native.IsWindowVisible(hwnd));
+        }
+
+        // A window of the app being opened that Windows has on screen but
+        // that never reached Wild OS (#253: Affinity, listed 38 s in, never
+        // shown): asked for by Windows mode a few seconds after it was
+        // listed. Whatever could keep RemoteApp from showing it is undone:
+        // cloaked, hidden, minimised, or off every monitor (a position kept
+        // from another screen layout). Its frame is then refreshed, which
+        // makes RemoteApp send the window again, and it is brought to the
+        // front. Only a window of this session whose program, or a program
+        // that started it, is the one opened.
+        static Dictionary<string, object> Surface(Dictionary<string, object> m)
+        {
+            var hwnd = new IntPtr(Json.Num(m, "hwnd", 0));
+            if (hwnd == IntPtr.Zero || !Native.IsWindow(hwnd)) return Message("show", "shown", false, "why", "gone");
+            uint pid;
+            Native.GetWindowThreadProcessId(hwnd, out pid);
+            uint session;
+            if (!Native.ProcessIdToSessionId(pid, out session) || (int)session != Process.GetCurrentProcess().SessionId)
+                return Message("show", "shown", false, "why", "session");
+            if (!OfProgram(pid, Json.Str(m, "program") ?? "")) return Message("show", "shown", false, "why", "program");
+
+            var before = Windows.Describe(hwnd, false);
+            var done = new List<object>();
+            int cloaked = 0;
+            try { Native.DwmGetWindowAttribute(hwnd, Native.DWMWA_CLOAKED, out cloaked, 4); } catch (DllNotFoundException) { }
+            if (cloaked != 0)
+            {
+                // Windows only lets a window's own program uncloak it; the
+                // refusal is recorded.
+                int off = 0;
+                done.Add(Native.DwmSetWindowAttribute(hwnd, Native.DWMWA_CLOAK, ref off, 4) == 0 ? "uncloaked" : "uncloak refused");
+            }
+            if (!Native.IsWindowVisible(hwnd))
+            {
+                Native.ShowWindow(hwnd, Native.SW_SHOW);
+                done.Add("shown");
+            }
+            if (Native.IsIconic(hwnd))
+            {
+                Native.ShowWindow(hwnd, Native.SW_RESTORE);
+                done.Add("restored");
+            }
+            Native.RECT rect, area;
+            if (Native.GetWindowRect(hwnd, out rect) && Native.MonitorFromRect(ref rect, Native.MONITOR_DEFAULTTONULL) == IntPtr.Zero
+                && Native.SystemParametersInfo(Native.SPI_GETWORKAREA, 0, out area, 0))
+            {
+                // Onto the primary monitor's work area, as large as fits.
+                int width = Math.Min(rect.Right - rect.Left, area.Right - area.Left);
+                int height = Math.Min(rect.Bottom - rect.Top, area.Bottom - area.Top);
+                int x = area.Left + (area.Right - area.Left - width) / 2;
+                int y = area.Top + (area.Bottom - area.Top - height) / 2;
+                done.Add(Native.SetWindowPos(hwnd, IntPtr.Zero, x, y, width, height, Native.SWP_NOZORDER | Native.SWP_NOACTIVATE)
+                    ? "moved onto the screen" : "move refused");
+            }
+            Native.SetWindowPos(hwnd, IntPtr.Zero, 0, 0, 0, 0,
+                Native.SWP_NOMOVE | Native.SWP_NOSIZE | Native.SWP_NOZORDER | Native.SWP_NOACTIVATE | Native.SWP_FRAMECHANGED);
+            done.Add("frame refreshed");
+            Native.BringWindowToTop(hwnd);
+            done.Add(Native.SetForegroundWindow(hwnd) ? "activated" : "activation refused");
+            string said = "";
+            foreach (object d in done) said = said.Length == 0 ? (string)d : said + ", " + (string)d;
+            string which = Path.GetFileName(Windows.ImagePath(pid) ?? "") + ", " + hwnd.ToInt64().ToString(CultureInfo.InvariantCulture);
+            Log.Write("surface: " + which + ": " + said);
+            return Message("show", "shown", Native.IsWindowVisible(hwnd), "done", done, "before", before, "after", Windows.Describe(hwnd, false));
+        }
+
+        // Whether a process is the named program or was started by it (a
+        // launcher handing over to the real program, up to eight levels).
+        static bool OfProgram(uint pid, string program)
+        {
+            string want = "";
+            try { want = Path.GetFileNameWithoutExtension(program); }
+            catch (ArgumentException) { }
+            if (want.Length == 0) return false;
+            var parents = Snapshot();
+            long at = pid;
+            for (int depth = 0; depth < 8 && at > 0; depth++)
+            {
+                string stem = "";
+                try { stem = Path.GetFileNameWithoutExtension(Windows.ImagePath((uint)at) ?? ""); }
+                catch (ArgumentException) { }
+                if (string.Equals(stem, want, StringComparison.OrdinalIgnoreCase)) return true;
+                long parent;
+                if (!parents.TryGetValue(at, out parent) || parent == at) break;
+                at = parent;
+            }
+            return false;
         }
 
         static Dictionary<string, object> Running(Dictionary<string, object> m)

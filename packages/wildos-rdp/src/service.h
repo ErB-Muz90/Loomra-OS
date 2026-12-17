@@ -53,6 +53,11 @@ public Q_SLOTS:
     // Closes a Windows window as its own close button does (Windows asks
     // about unsaved work first, as it always does).
     void CloseWindow(qulonglong windowId);
+    // A window of a launch's app that wild-guest lists as on screen in
+    // Windows but that has not appeared here (#253): what this side knows
+    // of it and what it did to show it, as JSON (Rail::showListed).
+    // `guest` is wild-guest's description of the window.
+    QString ShowListed(const QString &launchId, qulonglong windowId, const QString &guest);
     // Ends the session.
     void Disconnect();
     // {"connected": bool, "windows": [{"id": n, "app": s, "visible": b}],
