@@ -1,17 +1,25 @@
 #include "themeicon.h"
 
+#include <QDateTime>
+#include <QDir>
 #include <QElapsedTimer>
+#include <QFile>
 #include <QFileInfo>
 #include <QHash>
 #include <QImage>
 #include <QMutex>
 #include <QPainter>
 #include <QPixmap>
+#include <QPointer>
 #include <QQuickWindow>
+#include <QSet>
+#include <QStandardPaths>
 #include <QUrl>
 
 #include <array>
+#include <climits>
 #include <dlfcn.h>
+#include <utility>
 
 namespace
 {
@@ -45,30 +53,230 @@ bool hasInk(const QImage &image)
     return false;
 }
 
-// Under Plasma every theme icon is drawn by KIconLoader, which keeps what it
-// read for each name and size, including a failed read: if an icon's file is
-// being replaced by an update at that moment, the icon stays an empty square
-// in that process until its cache happens to drop the entry. Starting the
-// loader afresh is what Plasma itself does when the icon theme changes. It is
-// looked up in the libraries already loaded rather than linked, because
-// outside Plasma Qt's own loader is used, which keeps no failed reads.
-void freshIconLoader()
+// What a theme's index.theme says: the themes it falls back to, and its
+// icon folders with the size each holds (0 for scalable ones).
+struct ThemeIndex {
+    QStringList inherits;
+    QList<QPair<QString, int>> folders;
+};
+
+ThemeIndex parseIndex(const QString &path)
 {
-    static QElapsedTimer last;
-    if (last.isValid() && last.elapsed() < 1000) {
-        return;
+    ThemeIndex index;
+    QFile file(path);
+    if (!file.open(QIODevice::ReadOnly | QIODevice::Text)) {
+        return index;
     }
-    last.start();
-    void *library = dlopen("libKF6IconThemes.so.6", RTLD_NOW | RTLD_NOLOAD);
-    if (!library) {
-        return;
+    QStringList folders;
+    QHash<QString, int> sizes;
+    QHash<QString, bool> scalable;
+    QString section;
+    while (!file.atEnd()) {
+        const QString line = QString::fromUtf8(file.readLine()).trimmed();
+        if (line.startsWith(QLatin1Char('['))) {
+            section = line.mid(1, line.size() - 2);
+            continue;
+        }
+        const int eq = line.indexOf(QLatin1Char('='));
+        if (eq < 0) {
+            continue;
+        }
+        const QString key = line.left(eq).trimmed();
+        const QString value = line.mid(eq + 1).trimmed();
+        if (section == QLatin1String("Icon Theme")) {
+            if (key == QLatin1String("Inherits")) {
+                index.inherits = value.split(QLatin1Char(','), Qt::SkipEmptyParts);
+            } else if (key == QLatin1String("Directories") || key == QLatin1String("ScaledDirectories")) {
+                folders += value.split(QLatin1Char(','), Qt::SkipEmptyParts);
+            }
+        } else if (key == QLatin1String("Size")) {
+            sizes[section] = value.toInt();
+        } else if (key == QLatin1String("Type")) {
+            scalable[section] = value == QLatin1String("Scalable");
+        }
     }
-    using Global = QObject *(*)();
-    if (auto global = reinterpret_cast<Global>(dlsym(library, "_ZN11KIconLoader6globalEv"))) {
-        QMetaObject::invokeMethod(global(), "newIconLoader", Qt::DirectConnection);
+    for (QString folder : std::as_const(folders)) {
+        folder = folder.trimmed();
+        index.folders.append({folder, scalable.value(folder) ? 0 : sizes.value(folder)});
     }
-    dlclose(library);
+    return index;
 }
+
+// Read once and kept while the file is unchanged: a theme's index lists
+// hundreds of folders, and a whole grid of icons can need it at once.
+ThemeIndex readIndex(const QString &path)
+{
+    static QHash<QString, QPair<QDateTime, ThemeIndex>> cache;
+    const QDateTime modified = QFileInfo(path).lastModified();
+    const auto found = cache.constFind(path);
+    if (found != cache.constEnd() && found->first == modified) {
+        return found->second;
+    }
+    const ThemeIndex index = parseIndex(path);
+    cache.insert(path, {modified, index});
+    return index;
+}
+
+// What one theme folder under one base holds.
+struct Folder {
+    QString path;
+    int rank;
+    QSet<QString> files;
+};
+
+// The folders of a theme that exist under one base, with what is in them.
+// Most of the hundreds a theme lists are missing from any one base, and one
+// listing of a folder answers every icon looked for in it, so this is kept
+// for a moment, long enough for a grid of icons retrying together to share
+// one scan.
+QList<Folder> presentFolders(const QString &root, const ThemeIndex &index)
+{
+    static QHash<QString, QPair<qint64, QList<Folder>>> cache;
+    static QElapsedTimer clock;
+    if (!clock.isValid()) {
+        clock.start();
+    }
+    const auto found = cache.constFind(root);
+    if (found != cache.constEnd() && clock.elapsed() - found->first < 2000) {
+        return found->second;
+    }
+    QList<Folder> present;
+    if (QFileInfo::exists(root)) {
+        for (const auto &[name, size] : index.folders) {
+            const QDir dir(root + QLatin1Char('/') + name);
+            if (!dir.exists()) {
+                continue;
+            }
+            const QStringList files = dir.entryList(QDir::Files);
+            present.append({dir.path(), size == 0 ? INT_MAX : size, QSet<QString>(files.begin(), files.end())});
+        }
+    }
+    cache.insert(root, {clock.elapsed(), present});
+    return present;
+}
+
+// The file a theme icon name stands for, found on disk without asking the
+// icon loader, so a read it got wrong earlier does not come back again. The
+// current theme and the ones it falls back to are searched in order, then
+// hicolor and the old pixmaps folder; within a theme a scalable file wins,
+// then the largest picture.
+QString themeFile(const QString &name)
+{
+    if (name.isEmpty() || name.contains(QLatin1Char('/'))) {
+        return {};
+    }
+    QStringList bases = QIcon::themeSearchPaths();
+    bases += QStandardPaths::locateAll(QStandardPaths::GenericDataLocation, QStringLiteral("icons"), QStandardPaths::LocateDirectory);
+    bases.removeDuplicates();
+    // The current theme, the ones it falls back to as they are found, and
+    // hicolor last, which every theme falls back to in the end.
+    QStringList themes{QIcon::themeName().trimmed(), QStringLiteral("hicolor")};
+    themes.removeAll(QString());
+    for (int i = 0; i < themes.size() && i < 10; ++i) {
+        const QString theme = themes[i];
+        // A theme's folders are listed once, in its first index.theme, and
+        // the same folders are then looked in under every base, the way a
+        // user's own ~/.local/share/icons/hicolor needs no index of its own.
+        ThemeIndex index;
+        for (const QString &base : std::as_const(bases)) {
+            const QString path = base + QLatin1Char('/') + theme + QStringLiteral("/index.theme");
+            if (QFileInfo::exists(path)) {
+                index = readIndex(path);
+                break;
+            }
+        }
+        for (const QString &inherited : std::as_const(index.inherits)) {
+            if (!themes.contains(inherited.trimmed())) {
+                themes.insert(themes.size() - 1, inherited.trimmed());
+            }
+        }
+        QString best;
+        int bestRank = -1;
+        for (const QString &base : std::as_const(bases)) {
+            for (const Folder &folder : presentFolders(base + QLatin1Char('/') + theme, index)) {
+                if (folder.rank <= bestRank) {
+                    continue;
+                }
+                for (const char *ext : {".svg", ".svgz", ".png"}) {
+                    const QString file = name + QLatin1String(ext);
+                    if (folder.files.contains(file)) {
+                        best = folder.path + QLatin1Char('/') + file;
+                        bestRank = folder.rank;
+                        break;
+                    }
+                }
+            }
+        }
+        if (!best.isEmpty()) {
+            return best;
+        }
+    }
+    for (const char *ext : {".svg", ".png", ".xpm"}) {
+        const QString path = QStringLiteral("/usr/share/pixmaps/") + name + QLatin1String(ext);
+        if (QFileInfo::exists(path)) {
+            return path;
+        }
+    }
+    return {};
+}
+
+// Under Plasma every theme icon is drawn by KIconLoader, which keeps what it
+// read for each name and size, including a failed read. Starting it afresh
+// drops every icon it holds in the process and has Plasma redraw them all,
+// so it is only the last resort, for an icon whose file could not be found
+// directly, and done at most once in ten seconds for every icon waiting on
+// it, never while a pop-up is opening. It is looked up in the libraries
+// already loaded rather than linked, because outside Plasma Qt's own loader
+// is used, which keeps no failed reads.
+class LoaderReset : public QObject
+{
+public:
+    static LoaderReset &instance()
+    {
+        // Never destroyed: its timer must not outlive the application object.
+        static auto *reset = new LoaderReset;
+        return *reset;
+    }
+
+    void request(QQuickItem *icon)
+    {
+        m_waiting.append(icon);
+        if (m_timer.isActive()) {
+            return;
+        }
+        const qint64 since = m_last.isValid() ? m_last.elapsed() : 10000;
+        m_timer.start(int(qMax<qint64>(500, 10000 - since)));
+    }
+
+private:
+    LoaderReset()
+    {
+        m_timer.setSingleShot(true);
+        connect(&m_timer, &QTimer::timeout, this, &LoaderReset::run);
+    }
+
+    void run()
+    {
+        m_last.start();
+        if (void *library = dlopen("libKF6IconThemes.so.6", RTLD_NOW | RTLD_NOLOAD)) {
+            using Global = QObject *(*)();
+            if (auto global = reinterpret_cast<Global>(dlsym(library, "_ZN11KIconLoader6globalEv"))) {
+                QMetaObject::invokeMethod(global(), "newIconLoader", Qt::DirectConnection);
+            }
+            dlclose(library);
+        }
+        const auto waiting = std::exchange(m_waiting, {});
+        for (const auto &icon : waiting) {
+            if (icon) {
+                icon->update();
+            }
+        }
+    }
+
+    QTimer m_timer;
+    QElapsedTimer m_last;
+    QList<QPointer<QQuickItem>> m_waiting;
+};
 
 // An update replaces a file in well under a second, but a whole upgrade can
 // keep a package's icons in flux for a while.
@@ -76,12 +284,26 @@ constexpr std::array retryDelays{1000, 3000, 10000, 30000, 60000};
 
 // The icon drawn centred in a square, as the item shows it; an icon that is
 // not square keeps its shape inside.
-QImage renderSquare(const QIcon &icon, int side, qreal dpr)
+// With `fit`, a picture smaller than asked for is scaled up to fill it, as
+// KIconLoader does for theme icons; Qt's own engine, which draws an icon
+// read straight from its file, leaves it at its own size.
+QPixmap iconPixmap(const QIcon &icon, QSize size, qreal dpr, bool fit)
+{
+    QPixmap pixmap = icon.pixmap(size, dpr);
+    const QSize wanted = size * dpr;
+    if (fit && !pixmap.isNull() && pixmap.width() < wanted.width() && pixmap.height() < wanted.height()) {
+        pixmap = pixmap.scaled(wanted, Qt::KeepAspectRatio, Qt::SmoothTransformation);
+        pixmap.setDevicePixelRatio(dpr);
+    }
+    return pixmap;
+}
+
+QImage renderSquare(const QIcon &icon, int side, qreal dpr, bool fit)
 {
     QImage canvas(QSize(side, side) * dpr, QImage::Format_ARGB32_Premultiplied);
     canvas.setDevicePixelRatio(dpr);
     canvas.fill(Qt::transparent);
-    const QPixmap pixmap = icon.pixmap(QSize(side, side), dpr);
+    const QPixmap pixmap = iconPixmap(icon, QSize(side, side), dpr, fit);
     const QSizeF drawn = QSizeF(pixmap.size()) / pixmap.devicePixelRatio();
     QPainter painter(&canvas);
     painter.setRenderHint(QPainter::SmoothPixmapTransform);
@@ -170,6 +392,7 @@ void ThemeIcon::resolve()
 {
     m_icon = QIcon();
     m_key.clear();
+    m_direct = QIcon();
     m_blank = false;
     m_retries = 0;
     m_retry.stop();
@@ -227,7 +450,7 @@ QRectF ThemeIcon::visibleBounds(bool *blank)
     // Faint shadows and glows at the edge do not count as the icon.
     constexpr int side = 128;
     constexpr int threshold = 24;
-    const QImage image = renderSquare(m_icon, side, 1.0).convertToFormat(QImage::Format_ARGB32);
+    const QImage image = renderSquare(shown(), side, 1.0, !m_direct.isNull()).convertToFormat(QImage::Format_ARGB32);
     int left = side, top = side, right = -1, bottom = -1;
     for (int y = 0; y < image.height(); ++y) {
         const QRgb *line = reinterpret_cast<const QRgb *>(image.constScanLine(y));
@@ -268,12 +491,35 @@ void ThemeIcon::afterPaint(bool blank)
 
 void ThemeIcon::reload()
 {
-    freshIconLoader();
+    if (!m_blank) {
+        return;
+    }
+    // A fresh read of the icon's own file, past the loader's memory of the
+    // failed one. Only when there is no file to read is the loader reset.
+    const QString file = m_key.startsWith(QLatin1Char('/')) ? m_key : themeFile(m_icon.name());
+    if (!file.isEmpty()) {
+        m_direct = QIcon(file);
+    }
     {
         QMutexLocker locker(&boundsLock());
         boundsCache().remove(m_key);
     }
-    update();
+    if (file.isEmpty()) {
+        LoaderReset::instance().request(this);
+    } else {
+        update();
+    }
+}
+
+void ThemeIcon::reloadSoon()
+{
+    // Not while the window is opening: its first frame goes out with the
+    // blank, and the retry follows once it is up. Opening and closing
+    // quickly only moves the one retry along.
+    if (m_blank) {
+        m_retries = 0;
+        m_retry.start(400);
+    }
 }
 
 void ThemeIcon::itemChange(ItemChange change, const ItemChangeData &data)
@@ -284,15 +530,13 @@ void ThemeIcon::itemChange(ItemChange change, const ItemChangeData &data)
         disconnect(m_windowShown);
         if (data.window) {
             m_windowShown = connect(data.window, &QWindow::visibleChanged, this, [this](bool shown) {
-                if (shown && m_blank) {
-                    m_retries = 0;
-                    reload();
+                if (shown) {
+                    reloadSoon();
                 }
             });
         }
-    } else if (change == ItemVisibleHasChanged && data.boolValue && m_blank) {
-        m_retries = 0;
-        reload();
+    } else if (change == ItemVisibleHasChanged && data.boolValue) {
+        reloadSoon();
     }
     QQuickPaintedItem::itemChange(change, data);
 }
@@ -317,7 +561,7 @@ void ThemeIcon::paint(QPainter *painter)
 
     if (!m_trim) {
         const QSize logical{int(width()), int(height())};
-        const QPixmap pixmap = m_icon.pixmap(logical, dpr);
+        const QPixmap pixmap = iconPixmap(shown(), logical, dpr, !m_direct.isNull());
         const QSizeF drawn = QSizeF(pixmap.size()) / pixmap.devicePixelRatio();
         const QRectF target((width() - drawn.width()) / 2, (height() - drawn.height()) / 2, drawn.width(), drawn.height());
         painter->drawPixmap(target, pixmap, QRectF(pixmap.rect()));
@@ -341,7 +585,7 @@ void ThemeIcon::paint(QPainter *painter)
     // larger or a fraction of a pixel along resampled the finished picture
     // and softened every edge in it.
     const int side = qMax(1, qRound(full * dpr));
-    const QImage image = renderSquare(m_icon, side, 1.0);
+    const QImage image = renderSquare(shown(), side, 1.0, !m_direct.isNull());
     const QPointF centre = bounds.center() * side;
     const QPoint topLeft(qRound(width() * dpr / 2 - centre.x()), qRound(height() * dpr / 2 - centre.y()));
     painter->save();

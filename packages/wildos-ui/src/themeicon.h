@@ -62,11 +62,16 @@ private:
     QRectF visibleBounds(bool *blank);
     void afterPaint(bool blank);
     void reload();
+    void reloadSoon();
+    // The icon as last read from its file directly, once the loader's own
+    // read came back blank.
+    const QIcon &shown() const { return m_direct.isNull() ? m_icon : m_direct; }
 
     QString m_name;
     QString m_fallback = QStringLiteral("application-x-executable");
     QVariant m_source;
     QIcon m_icon;
+    QIcon m_direct;
     QString m_key;
     bool m_trim = false;
     qreal m_contentScale = 1.0;

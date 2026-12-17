@@ -1,3 +1,13 @@
+wildos-ui (0.1.60) trixie; urgency=medium
+
+  * Start opens straight away while an update is replacing app icons. A
+    blank icon is now read again from its own file, after the menu is up,
+    instead of making the whole desktop reload every icon each time Start
+    opened; that full reload is kept for icons with no file to read, at
+    most once every ten seconds.
+
+ -- Wild OS Developers <dev@wildos.io>  Thu, 17 Dec 2026 10:11:51 +0000
+
 wildos-ui (0.1.59) trixie; urgency=medium
 
   * App icons in Start, the taskbar and the apps no longer go blank for
