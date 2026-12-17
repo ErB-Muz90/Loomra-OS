@@ -72,7 +72,7 @@ UI.Dialog {
                 font.family: "monospace"
                 font.pixelSize: 12
                 color: UI.Style.ink
-                selectionColor: UI.Style.accentAlpha(0.3, 0.4)
+                selectionColor: UI.Style.textSelection
                 selectedTextColor: UI.Style.ink
                 Accessible.name: qsTr("Message source")
             }

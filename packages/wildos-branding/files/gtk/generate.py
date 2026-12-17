@@ -97,7 +97,14 @@ def layer_values(dark):
             "accent_pressed": "shade(@theme_selected_bg_color_breeze, 0.92)",
             # Glacier's dark accent text is the accent 40% of the way to white.
             "accent_text": "mix(@theme_selected_bg_color_breeze, white, 0.4)",
-            "text_selection": "alpha(@theme_selected_bg_color_breeze, 0.30)",
+            # Selected text is a solid deep accent under white text, as in
+            # Windows and wildos-ui: a 30% tint of KDE's selection colour,
+            # itself the accent darkened, barely showed (#249). KDE's
+            # selection colour is never lighter than rgb(193,193,193), so
+            # 40% black keeps white text on it at 4.5:1 or more.
+            "text_selection": "mix(@theme_selected_bg_color_breeze, black, 0.4)",
+            "text_selection_fg": "#ffffff",
+            "view_selected": "alpha(@theme_selected_bg_color_breeze, 0.30)",
             "row_selected": "alpha(@theme_selected_bg_color_breeze, 0.20)",
             "row_selected_hover": "alpha(@theme_selected_bg_color_breeze, 0.26)",
             "focus": "alpha(@theme_selected_bg_color_breeze, 0.9)",
@@ -126,6 +133,8 @@ def layer_values(dark):
             "accent_pressed": "shade(@theme_selected_bg_color_breeze, 0.84)",
             "accent_text": "shade(@theme_selected_bg_color_breeze, 0.88)",
             "text_selection": "alpha(@theme_selected_bg_color_breeze, 0.24)",
+            "text_selection_fg": "@theme_text_color_breeze",
+            "view_selected": "alpha(@theme_selected_bg_color_breeze, 0.24)",
             "row_selected": "alpha(@theme_selected_bg_color_breeze, 0.16)",
             "row_selected_hover": "alpha(@theme_selected_bg_color_breeze, 0.22)",
             "focus": "alpha(@theme_selected_bg_color_breeze, 0.9)",
@@ -289,9 +298,13 @@ CSS = r"""
 
 .view:disabled, textview text:disabled { color: @wos_disabled; }
 
-.view:selected, .view:selected:focus, iconview:selected, gridview > child:selected,
-textview text selection, label selection, entry selection, text selection, spinbutton selection {
+.view:selected, .view:selected:focus, iconview:selected, gridview > child:selected {
   color: @theme_text_color_breeze;
+  background-color: @wos_view_selected;
+}
+
+textview text selection, label selection, entry selection, text selection, spinbutton selection {
+  color: @wos_text_selection_fg;
   background-color: @wos_text_selection;
 }
 

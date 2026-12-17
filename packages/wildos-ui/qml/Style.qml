@@ -258,8 +258,14 @@ QtObject {
     readonly property color accentTint: fillSubtle(0.10, 0.09)
     readonly property color accentChip: fillSubtle(0.14, 0.11)
     readonly property color accentSelected: fillSelected(0.20, 0.16)
-    // Selected text keeps the accent, or the selection would not show.
-    readonly property color textSelection: accentAlpha(0.20, 0.16)
+    // Selected text keeps the accent, or the selection would not show. In
+    // dark mode it is a solid deep accent under white text, as Windows does:
+    // a light tint of the accent barely showed on dark Mica (#249). The
+    // accent is deepened until white text on it is 5:1 or more, so any
+    // accent of your own reads too; deepen() leaves a grey one as it is, so
+    // grey takes a fixed shade.
+    readonly property color textSelection: dark && !contrast ? textSelectionDark : accentAlpha(0.20, 0.16)
+    readonly property color textSelectionDark: glacier ? "#3563d8" : systemAccent.hslSaturation <= 0 ? Qt.hsla(0, 0, 0.4, 1) : deepen(systemAccent, 0.676, 0.527, 5)
     readonly property color accentBorder: accentAlpha(0.28, 0.21)
     readonly property color accentBorderStrong: accentAlpha(0.55, 0.413)
 

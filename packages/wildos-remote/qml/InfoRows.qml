@@ -80,6 +80,7 @@ Rectangle {
                         wrapMode: TextEdit.WrapAnywhere
                         color: UI.Style.ink
                         selectionColor: UI.Style.textSelection
+                        selectedTextColor: UI.Style.ink
                         font.family: "JetBrains Mono"
                         font.pixelSize: UI.Style.px(12)
                         Keys.onPressed: event => {

@@ -729,6 +729,7 @@ Rectangle {
                     anchors.verticalCenter: parent.verticalCenter
                     color: UI.Style.ink
                     selectionColor: UI.Style.textSelection
+                    selectedTextColor: UI.Style.ink
                     font.family: UI.Style.fontFamily
                     font.letterSpacing: UI.Style.tracking(UI.Style.px(14))
                     font.pixelSize: UI.Style.px(14)

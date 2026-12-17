@@ -1,3 +1,10 @@
+wildos-remote (0.1.22) trixie; urgency=medium
+
+  * Selected text in connection details and keys stays readable with the
+    clearer dark mode selection.
+
+ -- Wild OS Developers <dev@wildos.io>  Thu, 17 Dec 2026 19:22:59 +0000
+
 wildos-remote (0.1.21) trixie; urgency=medium
 
   * The connection panel draws its shadow directly instead of keeping

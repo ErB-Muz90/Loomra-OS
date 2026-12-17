@@ -332,6 +332,7 @@ Item {
                                 wrapMode: TextEdit.WrapAnywhere
                                 color: UI.Style.ink
                                 selectionColor: UI.Style.textSelection
+                                selectedTextColor: UI.Style.ink
                                 font.family: UI.Style.fontFamily
                                 font.letterSpacing: UI.Style.tracking(UI.Style.px(12))
                                 font.pixelSize: UI.Style.px(12)

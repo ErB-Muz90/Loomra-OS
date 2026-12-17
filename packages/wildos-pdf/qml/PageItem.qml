@@ -367,7 +367,8 @@ Item {
             font.pixelSize: editor.fontPoints * page.pointScale
             color: "#000000"
             selectionColor: UI.Style.textSelection
-            selectedTextColor: "#000000"
+            // The dark mode selection is a solid deep accent, which wants white text.
+            selectedTextColor: UI.Style.dark ? "#ffffff" : "#000000"
             textFormat: TextEdit.PlainText
             wrapMode: TextEdit.NoWrap
             // Escape belongs to the text being typed, not the window's
@@ -442,7 +443,7 @@ Item {
                     font.pixelSize: Math.max(6, (field.modelData.fontSize > 0 ? field.modelData.fontSize : Math.min(12, field.modelData.height * page.height / page.pointScale * 0.62)) * page.pointScale)
                     color: page.paperInk
                     selectionColor: UI.Style.textSelection
-                    selectedTextColor: page.paperInk
+                    selectedTextColor: UI.Style.dark ? "#ffffff" : page.paperInk
                     textFormat: TextEdit.PlainText
                     wrapMode: field.modelData.multiline ? TextEdit.Wrap : TextEdit.NoWrap
                     verticalAlignment: field.modelData.multiline ? TextEdit.AlignTop : TextEdit.AlignVCenter

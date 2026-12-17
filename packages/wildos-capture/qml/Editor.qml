@@ -988,6 +988,7 @@ UI.AppWindow {
                                 font.pixelSize: 15 * win.unit
                                 font.weight: UI.Style.weightBold
                                 selectionColor: UI.Style.textSelection
+                                selectedTextColor: UI.Style.ink
                                 cursorVisible: win.typing
                                 Accessible.name: qsTr("Text to add")
                                 onAccepted: win.finishText()

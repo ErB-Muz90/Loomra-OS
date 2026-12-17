@@ -62,7 +62,9 @@
 @define-color wos_accent_hover shade(@theme_selected_bg_color_breeze, 1.08);
 @define-color wos_accent_pressed shade(@theme_selected_bg_color_breeze, 0.92);
 @define-color wos_accent_text mix(@theme_selected_bg_color_breeze, white, 0.4);
-@define-color wos_text_selection alpha(@theme_selected_bg_color_breeze, 0.30);
+@define-color wos_text_selection mix(@theme_selected_bg_color_breeze, black, 0.4);
+@define-color wos_text_selection_fg #ffffff;
+@define-color wos_view_selected alpha(@theme_selected_bg_color_breeze, 0.30);
 @define-color wos_row_selected alpha(@theme_selected_bg_color_breeze, 0.20);
 @define-color wos_row_selected_hover alpha(@theme_selected_bg_color_breeze, 0.26);
 @define-color wos_focus alpha(@theme_selected_bg_color_breeze, 0.9);
@@ -125,9 +127,13 @@ text:focus-visible, entry > text, spinbutton > text, text { outline-width: 0; }
 
 .view:disabled, textview text:disabled { color: @wos_disabled; }
 
-.view:selected, .view:selected:focus, iconview:selected, gridview > child:selected,
-textview text selection, label selection, entry selection, text selection, spinbutton selection {
+.view:selected, .view:selected:focus, iconview:selected, gridview > child:selected {
   color: @theme_text_color_breeze;
+  background-color: @wos_view_selected;
+}
+
+textview text selection, label selection, entry selection, text selection, spinbutton selection {
+  color: @wos_text_selection_fg;
   background-color: @wos_text_selection;
 }
 
