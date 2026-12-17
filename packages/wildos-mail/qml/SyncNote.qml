@@ -1,5 +1,6 @@
 import QtQuick
 import QtQuick.Layouts
+import WildOS.Mail
 import WildOS.UI as UI
 
 // The card at the bottom of People's and Tasks' left column: where the
@@ -16,7 +17,7 @@ Rectangle {
 
     implicitHeight: content.implicitHeight + 22
     radius: UI.Style.radiusPanel
-    color: UI.Style.surfaceRest
+    color: MailStyle.pane
     border.width: 1
     border.color: UI.Style.borderSubtle
 

@@ -38,9 +38,7 @@ Rectangle {
     property point dragPoint
 
     radius: UI.Style.radiusPanel
-    // Lighter than the window in light mode, as Windows 11's content panes
-    // are on Mica; dark mode keeps the soft layer.
-    color: UI.Style.dark || UI.Style.contrast ? UI.Style.surfaceRest : UI.Style.surfaceRaised
+    color: MailStyle.pane
     border.width: 1
     border.color: UI.Style.borderSubtle
     clip: true

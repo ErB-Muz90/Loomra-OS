@@ -1,3 +1,11 @@
+wildos-mail (0.2.42) trixie; urgency=medium
+
+  * Mail, Calendar, People and Tasks share one look in light mode: white
+    panes on the grey window, the same side column on every page, and a
+    white new message that stands out from the window around it.
+
+ -- Wild OS Developers <dev@wildos.io>  Thu, 17 Dec 2026 16:30:00 +0000
+
 wildos-mail (0.2.41) trixie; urgency=medium
 
   * The ribbon in Calendar, People and Tasks is the same colour as Mail's.

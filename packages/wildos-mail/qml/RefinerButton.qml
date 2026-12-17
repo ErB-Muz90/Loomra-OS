@@ -1,5 +1,6 @@
 import QtQuick
 import QtQuick.Templates as T
+import WildOS.Mail
 import WildOS.UI as UI
 
 // One of the buttons under the search box that narrow the results
@@ -33,7 +34,7 @@ T.AbstractButton {
             ColorAnimation { duration: UI.Style.hoverDuration }
         }
         color: control.active ? (control.down ? UI.Style.accentSelected : UI.Style.accentChip)
-            : control.down ? UI.Style.surfacePressed : control.hovered ? UI.Style.surfaceHover : UI.Style.surfaceHoverClear
+            : control.down ? UI.Style.surfacePressed : control.hovered ? MailStyle.paneHover : MailStyle.paneHoverClear
         border.width: control.active ? 0 : 1
         border.color: UI.Style.borderControl
         UI.FocusRing {

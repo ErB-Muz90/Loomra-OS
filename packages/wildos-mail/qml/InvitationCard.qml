@@ -36,7 +36,7 @@ Rectangle {
     visible: invite.uid !== undefined && (isRequest || isCancel)
     implicitHeight: visible ? content.implicitHeight + 32 : 0
     radius: UI.Style.radiusSm
-    color: UI.Style.surfaceRaised
+    color: UI.Style.surfaceRest
     border.width: 1
     border.color: UI.Style.borderSubtle
 

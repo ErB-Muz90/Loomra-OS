@@ -39,7 +39,7 @@ T.AbstractButton {
         }
         color: control.down ? UI.Style.surfacePressed
             : control.on ? UI.Style.accentChip
-            : control.hovered ? UI.Style.surfaceHover : UI.Style.surfaceHoverClear
+            : control.hovered ? MailStyle.paneHover : MailStyle.paneHoverClear
         UI.FocusRing {
             visible: control.visualFocus
             targetRadius: parent.radius

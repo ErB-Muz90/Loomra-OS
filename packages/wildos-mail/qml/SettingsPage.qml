@@ -21,7 +21,7 @@ Rectangle {
 
 
     radius: UI.Style.radiusPanel
-    color: UI.Style.surfaceRest
+    color: MailStyle.pane
     border.width: 1
     border.color: UI.Style.borderSubtle
     clip: true
@@ -85,7 +85,7 @@ Rectangle {
                     Layout.fillWidth: true
                     implicitHeight: 34
                     radius: UI.Style.radiusXs
-                    color: page.section === modelData.id ? UI.Style.surfaceSelected : navMouse.containsMouse ? UI.Style.surfaceHover : "transparent"
+                    color: page.section === modelData.id ? UI.Style.surfaceSelected : navMouse.containsMouse ? MailStyle.paneHover : "transparent"
 
                     MouseArea {
                         id: navMouse

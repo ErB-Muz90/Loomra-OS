@@ -182,9 +182,7 @@ Rectangle {
     signal back()
 
     radius: UI.Style.radiusPanel
-    // Light panes sit lighter than the window behind, as Windows 11's do,
-    // matching the message list.
-    color: UI.Style.dark || UI.Style.contrast ? UI.Style.surfaceRest : UI.Style.surfaceRaised
+    color: MailStyle.pane
     border.width: 1
     border.color: UI.Style.borderSubtle
     clip: true
@@ -406,7 +404,7 @@ Rectangle {
                     width: skeleton.width * modelData
                     height: 12
                     radius: 6
-                    color: UI.Style.surfaceRaised
+                    color: UI.Style.surfaceTile
                     opacity: pulse.value
                 }
             }
@@ -467,7 +465,7 @@ Rectangle {
             html: message.html
             paper: message.paper && !pane.darkSheet
             darken: message.paper && pane.darkSheet
-            surfaceColor: Qt.tint(UI.Style.windowOpaque, UI.Style.surfaceRest)
+            surfaceColor: MailStyle.paneSolid
             allowRemote: message.showPictures
             textColor: UI.Style.ink
             linkColor: UI.Style.accent
@@ -642,7 +640,7 @@ Rectangle {
             width: parent.width - 28
             height: 58
             radius: UI.Style.radiusSm
-            color: foldedMouse.containsMouse ? UI.Style.surfaceHover : "transparent"
+            color: foldedMouse.containsMouse ? MailStyle.paneHover : "transparent"
 
             MouseArea {
                 id: foldedMouse
@@ -752,7 +750,7 @@ Rectangle {
                     html: cardMail.html
                     paper: cardMail.paper && !cardDetails.darkSheet
                     darken: cardMail.paper && cardDetails.darkSheet
-                    surfaceColor: Qt.tint(UI.Style.windowOpaque, UI.Style.surfaceRest)
+                    surfaceColor: MailStyle.paneSolid
                     allowRemote: cardMail.showPictures
                     textColor: UI.Style.ink
                     linkColor: UI.Style.accent
@@ -846,7 +844,7 @@ Rectangle {
             Layout.rightMargin: 14
             implicitHeight: senderRow.implicitHeight + 24
             radius: UI.Style.radiusSm
-            color: UI.Style.surfaceRaised
+            color: UI.Style.surfaceRest
 
             MouseArea {
                 anchors.fill: parent
@@ -1155,7 +1153,7 @@ Rectangle {
                     width: 250
                     height: 52
                     radius: UI.Style.radiusXs
-                    color: tileMouse.containsMouse ? UI.Style.surfaceHover : "transparent"
+                    color: tileMouse.containsMouse ? MailStyle.paneHover : "transparent"
                     border.width: 1
                     border.color: UI.Style.borderSubtle
 

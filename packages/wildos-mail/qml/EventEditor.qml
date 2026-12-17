@@ -153,7 +153,7 @@ Rectangle {
     }
 
     radius: UI.Style.radiusPanel
-    color: UI.Style.surfaceRest
+    color: MailStyle.pane
     border.width: 1
     border.color: UI.Style.borderSubtle
     clip: true

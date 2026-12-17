@@ -63,7 +63,7 @@ Rectangle {
     signal needsSignature()
 
     radius: UI.Style.radiusPanel
-    color: UI.Style.surfaceRest
+    color: MailStyle.pane
     border.width: 1
     border.color: UI.Style.borderSubtle
     clip: true
@@ -619,7 +619,7 @@ Rectangle {
                         anchors.bottomMargin: 6
                         anchors.leftMargin: -6
                         radius: UI.Style.radiusXs
-                        color: fromArea.pressed ? UI.Style.surfacePressed : fromArea.containsMouse && fromArea.enabled ? UI.Style.surfaceHover : "transparent"
+                        color: fromArea.pressed ? UI.Style.surfacePressed : fromArea.containsMouse && fromArea.enabled ? MailStyle.paneHover : "transparent"
                         UI.FocusRing {
                             visible: fromArea.activeFocus
                             targetRadius: parent.radius

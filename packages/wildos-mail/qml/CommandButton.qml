@@ -1,5 +1,6 @@
 import QtQuick
 import QtQuick.Templates as T
+import WildOS.Mail
 import WildOS.UI as UI
 
 // A button in Mail's command bar (MailMicrosoft.dc): 34px, icon and label

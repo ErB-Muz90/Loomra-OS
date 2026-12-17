@@ -77,7 +77,7 @@ Item {
                 readonly property int room: Math.max(0, Math.floor((height - 34) / 18))
                 width: view.cellWidth
                 height: view.cellHeight
-                color: today ? UI.Style.accentSoft : cellMouse.containsMouse ? UI.Style.surfaceHover : "transparent"
+                color: today ? UI.Style.accentSoft : cellMouse.containsMouse ? MailStyle.paneHover : "transparent"
 
                 Rectangle {
                     anchors.top: parent.top
@@ -148,7 +148,7 @@ Item {
                             height: 18
                             radius: 3
                             color: bar ? Qt.rgba(Qt.color(modelData.color).r, Qt.color(modelData.color).g, Qt.color(modelData.color).b, 0.38)
-                                 : lineMouse.containsMouse || view.openKey === modelData.key ? UI.Style.surfaceHover : "transparent"
+                                 : lineMouse.containsMouse || view.openKey === modelData.key ? MailStyle.paneHover : "transparent"
                             opacity: cell.inMonth ? 1 : 0.6
                             activeFocusOnTab: true
                             Accessible.role: Accessible.Button

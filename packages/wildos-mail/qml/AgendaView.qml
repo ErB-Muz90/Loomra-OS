@@ -60,7 +60,7 @@ Item {
                             Layout.fillWidth: true
                             implicitHeight: Math.max(48, content.implicitHeight + 16)
                             radius: UI.Style.radiusXs
-                            color: rowMouse.pressed ? UI.Style.surfacePressed : current ? UI.Style.surfaceSelected : rowMouse.containsMouse ? UI.Style.surfaceHover : UI.Style.surfaceHoverClear
+                            color: rowMouse.pressed ? UI.Style.surfacePressed : current ? UI.Style.surfaceSelected : rowMouse.containsMouse ? MailStyle.paneHover : MailStyle.paneHoverClear
                             border.width: rowMouse.activeFocus ? 2 : 0
                             border.color: UI.Style.accent
                             Behavior on color {

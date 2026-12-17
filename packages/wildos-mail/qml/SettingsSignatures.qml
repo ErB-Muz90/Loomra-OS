@@ -81,7 +81,7 @@ ColumnLayout {
                             enabled: sigMouse.containsMouse
                             ColorAnimation { duration: UI.Style.hoverDuration }
                         }
-                        color: chosen ? UI.Style.surfaceSelected : sigMouse.containsMouse ? UI.Style.surfaceHover : UI.Style.surfaceHoverClear
+                        color: chosen ? UI.Style.surfaceSelected : sigMouse.containsMouse ? MailStyle.paneHover : MailStyle.paneHoverClear
                         Rectangle {
                             visible: sigRow.chosen
                             width: 3

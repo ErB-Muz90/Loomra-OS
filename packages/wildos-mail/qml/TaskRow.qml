@@ -54,7 +54,9 @@ Rectangle {
 
     implicitHeight: content.implicitHeight + 20
     radius: UI.Style.radiusSm
-    color: current ? UI.Style.surfaceSelected : rowMouse.containsMouse ? UI.Style.surfaceHover : UI.Style.surfaceRaised
+    // Rows are soft cards on the white list (MailTasksLight.dc); the one open
+    // in the details takes the accent, as the open message does in Mail.
+    color: current ? UI.Style.accentAlpha(0.20, 0.12) : rowMouse.containsMouse ? UI.Style.surfaceHover : UI.Style.surfaceRest
     border.width: 1
     border.color: UI.Style.borderSubtle
     Accessible.role: Accessible.ListItem

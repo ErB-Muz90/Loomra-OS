@@ -119,7 +119,7 @@ Item {
             enabled: mouse.containsMouse && !row.current
             ColorAnimation { duration: UI.Style.rowHoverDuration }
         }
-        readonly property color hoverFill: UI.Style.contrast ? UI.Style.surfaceHover : UI.Style.layer(0.05, false, 0.04)
+        readonly property color hoverFill: MailStyle.paneHover
         color: row.current ? (row.listActive ? UI.Style.accentAlpha(0.20, 0.12) : UI.Style.surfaceSelected)
             : mouse.containsMouse ? hoverFill : Qt.alpha(hoverFill, 0)
 
@@ -285,7 +285,7 @@ Item {
         Rectangle {
             anchors.fill: parent
             radius: UI.Style.radiusXs
-            color: chevron.pressed ? UI.Style.surfacePressed : chevron.containsMouse ? UI.Style.surfaceHover : "transparent"
+            color: chevron.pressed ? UI.Style.surfacePressed : chevron.containsMouse ? MailStyle.paneHover : "transparent"
         }
         MailIcon {
             anchors.centerIn: parent

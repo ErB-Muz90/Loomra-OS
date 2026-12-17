@@ -45,7 +45,7 @@ UI.AppWindow {
             Layout.topMargin: 8
             implicitHeight: 46
             radius: UI.Style.radiusPanel
-            color: UI.Style.surfaceRest
+            color: MailStyle.pane
             border.width: 1
             border.color: UI.Style.borderSubtle
 

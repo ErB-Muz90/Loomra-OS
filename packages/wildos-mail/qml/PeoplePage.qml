@@ -476,7 +476,7 @@ Item {
                     Layout.preferredWidth: 340
                     Layout.fillHeight: true
                     radius: UI.Style.radiusPanel
-                    color: UI.Style.surfaceRest
+                    color: MailStyle.pane
                     border.width: 1
                     border.color: UI.Style.borderSubtle
                     clip: true
@@ -580,7 +580,7 @@ Item {
                                         anchors.leftMargin: 6
                                         anchors.rightMargin: 6
                                         radius: UI.Style.radiusXs
-                                        color: person.current ? UI.Style.surfaceSelected : personMouse.containsMouse ? UI.Style.surfaceHover : "transparent"
+                                        color: person.current ? UI.Style.surfaceSelected : personMouse.containsMouse ? MailStyle.paneHover : "transparent"
                                     }
                                     RowLayout {
                                         anchors.fill: parent
@@ -664,7 +664,7 @@ Item {
                     Layout.fillWidth: true
                     Layout.fillHeight: true
                     radius: UI.Style.radiusPanel
-                    color: UI.Style.surfaceRest
+                    color: MailStyle.pane
                     border.width: 1
                     border.color: UI.Style.borderSubtle
                     clip: true

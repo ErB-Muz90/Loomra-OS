@@ -159,7 +159,7 @@ ColumnLayout {
             width: list.width
             height: 60
             radius: UI.Style.radiusMd
-            color: UI.Style.surfaceRaised
+            color: UI.Style.surfaceRest
             border.width: activeFocus ? 2 : 1
             border.color: activeFocus ? UI.Style.accent : UI.Style.borderSubtle
             z: lifted ? 10 : 0

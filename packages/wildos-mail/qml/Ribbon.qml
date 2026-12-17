@@ -1,5 +1,6 @@
 import QtQuick
 import QtQuick.Layouts
+import WildOS.Mail
 import WildOS.UI as UI
 
 // The ribbon of People and Tasks (MailPeople.dc, MailTasks.dc), drawn as
@@ -61,8 +62,7 @@ ColumnLayout {
         Layout.fillWidth: true
         implicitHeight: 46
         radius: UI.Style.radiusPanel
-        // As Mail's ribbon: raised (white) in light mode.
-        color: UI.Style.dark || UI.Style.contrast ? UI.Style.surfaceRest : UI.Style.surfaceRaised
+        color: MailStyle.pane
         border.width: 1
         border.color: UI.Style.borderSubtle
         clip: true

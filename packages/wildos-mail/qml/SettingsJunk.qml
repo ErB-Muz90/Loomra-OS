@@ -102,7 +102,7 @@ ColumnLayout {
                     required property string modelData
                     Layout.fillWidth: true
                     implicitHeight: 40
-                    color: lineHover.hovered ? UI.Style.surfaceHover : "transparent"
+                    color: lineHover.hovered ? MailStyle.paneHover : "transparent"
 
                     HoverHandler {
                         id: lineHover

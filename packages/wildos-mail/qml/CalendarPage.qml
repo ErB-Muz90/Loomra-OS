@@ -411,7 +411,7 @@ Item {
                         Layout.fillWidth: true
                         implicitHeight: 46
                         radius: UI.Style.radiusPanel
-                        color: UI.Style.dark || UI.Style.contrast ? UI.Style.surfaceRest : UI.Style.surfaceRaised
+                        color: MailStyle.pane
                         border.width: 1
                         border.color: UI.Style.borderSubtle
                         clip: true
@@ -467,7 +467,7 @@ Item {
                                             enabled: viewBackground.parent.hovered
                                             ColorAnimation { duration: UI.Style.hoverDuration }
                                         }
-                                        color: window.view === modelData.id && !window.editing ? UI.Style.surfaceSelected : parent.hovered ? UI.Style.surfaceHover : UI.Style.surfaceHoverClear
+                                        color: window.view === modelData.id && !window.editing ? UI.Style.surfaceSelected : parent.hovered ? MailStyle.paneHover : MailStyle.paneHoverClear
                                     }
                                     onClicked: window.setView(modelData.id)
                                 }
@@ -596,7 +596,7 @@ Item {
                         Layout.fillWidth: true
                         Layout.fillHeight: true
                         radius: UI.Style.radiusPanel
-                        color: UI.Style.surfaceRest
+                        color: MailStyle.pane
                         border.width: 1
                         border.color: UI.Style.borderSubtle
                         clip: true
