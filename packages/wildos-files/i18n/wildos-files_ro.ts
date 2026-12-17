@@ -573,6 +573,10 @@
             <source>Portable device</source>
             <translation>Dispozitiv portabil</translation>
         </message>
+        <message>
+            <source>Add the name of the shared folder too, such as \\%1\Media</source>
+            <translation>Adăugați și numele folderului partajat, de exemplu \\%1\Media</translation>
+        </message>
     </context>
     <context>
         <name>EmptyState</name>

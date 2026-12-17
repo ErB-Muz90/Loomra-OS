@@ -573,6 +573,10 @@
             <source>Portable device</source>
             <translation>Bærbar enhed</translation>
         </message>
+        <message>
+            <source>Add the name of the shared folder too, such as \\%1\Media</source>
+            <translation>Tilføj også navnet på den delte mappe, f.eks. \\%1\Media</translation>
+        </message>
     </context>
     <context>
         <name>EmptyState</name>

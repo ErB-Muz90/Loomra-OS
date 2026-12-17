@@ -573,6 +573,10 @@
             <source>Portable device</source>
             <translation>Kaasaskantav seade</translation>
         </message>
+        <message>
+            <source>Add the name of the shared folder too, such as \\%1\Media</source>
+            <translation>Lisage ka jagatud kausta nimi, näiteks \\%1\Media</translation>
+        </message>
     </context>
     <context>
         <name>EmptyState</name>

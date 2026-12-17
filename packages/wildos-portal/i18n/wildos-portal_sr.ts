@@ -260,6 +260,10 @@
             <source>Items here cannot go to the Recycle Bin, so they were not deleted.</source>
             <translation>Ставке овде не могу у Корпу за отпатке, па нису избрисане.</translation>
         </message>
+        <message>
+            <source>Network drive</source>
+            <translation>Мрежни диск</translation>
+        </message>
     </context>
     <context>
         <name>FileChooser</name>

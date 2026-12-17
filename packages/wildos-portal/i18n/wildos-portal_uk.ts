@@ -260,6 +260,10 @@
             <source>Items here cannot go to the Recycle Bin, so they were not deleted.</source>
             <translation>Елементи тут не можна перемістити до кошика, тому їх не видалено.</translation>
         </message>
+        <message>
+            <source>Network drive</source>
+            <translation>Мережевий диск</translation>
+        </message>
     </context>
     <context>
         <name>FileChooser</name>

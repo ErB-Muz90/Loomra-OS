@@ -260,6 +260,10 @@
             <source>Items here cannot go to the Recycle Bin, so they were not deleted.</source>
             <translation>Τα στοιχεία εδώ δεν μπορούν να μεταφερθούν στον Κάδο ανακύκλωσης, επομένως δεν διαγράφηκαν.</translation>
         </message>
+        <message>
+            <source>Network drive</source>
+            <translation>Μονάδα δικτύου</translation>
+        </message>
     </context>
     <context>
         <name>FileChooser</name>

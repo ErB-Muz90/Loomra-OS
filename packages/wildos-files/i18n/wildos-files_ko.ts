@@ -573,6 +573,10 @@
             <source>Portable device</source>
             <translation>휴대용 장치</translation>
         </message>
+        <message>
+            <source>Add the name of the shared folder too, such as \\%1\Media</source>
+            <translation>공유 폴더 이름도 추가하세요(예: \\%1\Media)</translation>
+        </message>
     </context>
     <context>
         <name>EmptyState</name>

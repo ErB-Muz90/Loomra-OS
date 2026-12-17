@@ -573,6 +573,10 @@
             <source>Portable device</source>
             <translation>पोर्टेबल डिवाइस</translation>
         </message>
+        <message>
+            <source>Add the name of the shared folder too, such as \\%1\Media</source>
+            <translation>साझा फ़ोल्डर का नाम भी जोड़ें, जैसे \\%1\Media</translation>
+        </message>
     </context>
     <context>
         <name>EmptyState</name>

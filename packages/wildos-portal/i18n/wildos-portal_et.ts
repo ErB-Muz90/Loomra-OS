@@ -260,6 +260,10 @@
             <source>Items here cannot go to the Recycle Bin, so they were not deleted.</source>
             <translation>Siinseid üksusi ei saa prügikasti paigutada, seega neid ei kustutatud.</translation>
         </message>
+        <message>
+            <source>Network drive</source>
+            <translation>Võrguketas</translation>
+        </message>
     </context>
     <context>
         <name>FileChooser</name>

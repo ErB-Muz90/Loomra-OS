@@ -260,6 +260,10 @@
             <source>Items here cannot go to the Recycle Bin, so they were not deleted.</source>
             <translation>여기 있는 항목은 휴지통으로 보낼 수 없어서 삭제하지 않았습니다.</translation>
         </message>
+        <message>
+            <source>Network drive</source>
+            <translation>네트워크 드라이브</translation>
+        </message>
     </context>
     <context>
         <name>FileChooser</name>

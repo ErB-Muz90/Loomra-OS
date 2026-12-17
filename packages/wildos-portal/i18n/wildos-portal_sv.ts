@@ -260,6 +260,10 @@
             <source>Items here cannot go to the Recycle Bin, so they were not deleted.</source>
             <translation>Objekt här kan inte läggas i Papperskorgen, så de togs inte bort.</translation>
         </message>
+        <message>
+            <source>Network drive</source>
+            <translation>Nätverksenhet</translation>
+        </message>
     </context>
     <context>
         <name>FileChooser</name>

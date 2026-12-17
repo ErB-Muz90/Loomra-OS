@@ -573,6 +573,10 @@
             <source>Portable device</source>
             <translation>Přenosné zařízení</translation>
         </message>
+        <message>
+            <source>Add the name of the shared folder too, such as \\%1\Media</source>
+            <translation>Přidejte i název sdílené složky, například \\%1\Media</translation>
+        </message>
     </context>
     <context>
         <name>EmptyState</name>

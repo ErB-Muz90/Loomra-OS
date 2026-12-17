@@ -260,6 +260,10 @@
             <source>Items here cannot go to the Recycle Bin, so they were not deleted.</source>
             <translation>এখানকার আইটেমগুলি রিসাইকেল বিনে যেতে পারে না, তাই সেগুলি মোছা হয়নি।</translation>
         </message>
+        <message>
+            <source>Network drive</source>
+            <translation>নেটওয়ার্ক ড্রাইভ</translation>
+        </message>
     </context>
     <context>
         <name>FileChooser</name>

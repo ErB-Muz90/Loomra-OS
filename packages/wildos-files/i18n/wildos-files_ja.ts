@@ -573,6 +573,10 @@
             <source>Portable device</source>
             <translation>ポータブル デバイス</translation>
         </message>
+        <message>
+            <source>Add the name of the shared folder too, such as \\%1\Media</source>
+            <translation>共有フォルダーの名前も入力してください (例: \\%1\Media)</translation>
+        </message>
     </context>
     <context>
         <name>EmptyState</name>

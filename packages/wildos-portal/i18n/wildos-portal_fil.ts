@@ -260,6 +260,10 @@
             <source>Items here cannot go to the Recycle Bin, so they were not deleted.</source>
             <translation>Hindi mapupunta sa Recycle Bin ang mga item dito, kaya hindi ito natanggal.</translation>
         </message>
+        <message>
+            <source>Network drive</source>
+            <translation>Network drive</translation>
+        </message>
     </context>
     <context>
         <name>FileChooser</name>

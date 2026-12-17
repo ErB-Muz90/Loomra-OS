@@ -573,6 +573,10 @@
             <source>Portable device</source>
             <translation>கையடக்கச் சாதனம்</translation>
         </message>
+        <message>
+            <source>Add the name of the shared folder too, such as \\%1\Media</source>
+            <translation>பகிரப்பட்ட கோப்புறையின் பெயரையும் சேர்க்கவும், எடுத்துக்காட்டாக \\%1\Media</translation>
+        </message>
     </context>
     <context>
         <name>EmptyState</name>

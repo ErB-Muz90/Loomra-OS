@@ -573,6 +573,10 @@
             <source>Portable device</source>
             <translation>Bärbar enhet</translation>
         </message>
+        <message>
+            <source>Add the name of the shared folder too, such as \\%1\Media</source>
+            <translation>Lägg också till namnet på den delade mappen, till exempel \\%1\Media</translation>
+        </message>
     </context>
     <context>
         <name>EmptyState</name>

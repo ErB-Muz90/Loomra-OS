@@ -260,6 +260,10 @@
             <source>Items here cannot go to the Recycle Bin, so they were not deleted.</source>
             <translation>Les éléments de cet emplacement ne peuvent pas être placés dans la Corbeille. Ils n'ont donc pas été supprimés.</translation>
         </message>
+        <message>
+            <source>Network drive</source>
+            <translation>Lecteur réseau</translation>
+        </message>
     </context>
     <context>
         <name>FileChooser</name>

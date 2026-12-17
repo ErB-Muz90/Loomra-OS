@@ -573,6 +573,10 @@
             <source>Portable device</source>
             <translation>Φορητή συσκευή</translation>
         </message>
+        <message>
+            <source>Add the name of the shared folder too, such as \\%1\Media</source>
+            <translation>Προσθέστε και το όνομα του κοινόχρηστου φακέλου, για παράδειγμα \\%1\Media</translation>
+        </message>
     </context>
     <context>
         <name>EmptyState</name>

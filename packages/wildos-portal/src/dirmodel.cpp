@@ -70,6 +70,7 @@ struct Volume {
     qint64 total = 0;
     qint64 free = 0;
     bool usb = false;
+    bool network = false;
 };
 
 // Whether a mounted device hangs off a USB port, from where the kernel
@@ -86,9 +87,27 @@ QList<Volume> volumes()
     const QStorageInfo root(QStringLiteral("/"));
     list.append({QStringLiteral("Wild OS"), QStringLiteral("/"), QCoreApplication::translate("DirModel", "Local disk"), root.bytesTotal(), root.bytesAvailable()});
     static const QStringList mountRoots = {QStringLiteral("/media/"), QStringLiteral("/run/media/"), QStringLiteral("/mnt/")};
+    // Network drives mapped in Files are mounted at Network in the home
+    // folder, where Store apps that may open the home folder reach them
+    // too. They are listed as drives, as a mapped drive letter is in every
+    // Open dialog on Windows (#207).
+    const QString home = QFileInfo(QDir::homePath()).canonicalFilePath();
+    const QString network = (home.isEmpty() ? QDir::homePath() : home) + QStringLiteral("/Network/");
     const auto mounted = QStorageInfo::mountedVolumes();
     for (const QStorageInfo &info : mounted) {
         const QString path = info.rootPath();
+        const QByteArray type = info.fileSystemType();
+        if (info.isValid() && (type == "cifs" || type == "smb3")
+            && (path.startsWith(network) || std::any_of(mountRoots.cbegin(), mountRoots.cend(), [&path](const QString &r) { return path.startsWith(r); }))) {
+            Volume share{QFileInfo(path).fileName(), path, QCoreApplication::translate("DirModel", "Network drive")};
+            share.network = true;
+            if (info.isReady()) {
+                share.total = info.bytesTotal();
+                share.free = info.bytesAvailable();
+            }
+            list.append(share);
+            continue;
+        }
         if (!info.isValid() || !info.isReady() || !info.device().startsWith("/dev/")) {
             continue;
         }
@@ -110,6 +129,15 @@ QList<Volume> volumes()
 QString friendlyRoot(const QString &path, QString *rootPath)
 {
     const QString home = QDir::homePath();
+    // A network drive is a drive of its own, though it sits in Home.
+    if (path.contains(QStringLiteral("/Network/"))) {
+        for (const Volume &v : volumes()) {
+            if (v.network && isUnder(path, v.path)) {
+                *rootPath = v.path;
+                return v.name;
+            }
+        }
+    }
     if (isUnder(path, home)) {
         *rootPath = home;
         return QCoreApplication::translate("DirModel", "Home");
@@ -216,7 +244,7 @@ QVariantList DirModel::drives() const
         }
         list.append(QVariantMap{
             {QStringLiteral("name"), v.name},
-            {QStringLiteral("icon"), v.usb ? QStringLiteral("usb") : QStringLiteral("drive")},
+            {QStringLiteral("icon"), v.network ? QStringLiteral("server") : v.usb ? QStringLiteral("usb") : QStringLiteral("drive")},
             {QStringLiteral("url"), QUrl::fromLocalFile(v.path)},
         });
     }
@@ -601,7 +629,9 @@ QList<DirModel::Entry> DirModel::driveEntries() const
         e.url = QUrl::fromLocalFile(v.path);
         e.fileName = v.name;
         e.name = v.name;
-        e.icon = v.path == QStringLiteral("/") ? QStringLiteral("drive-harddisk") : QStringLiteral("drive-removable-media");
+        e.icon = v.path == QStringLiteral("/") ? QStringLiteral("drive-harddisk")
+            : v.network ? QStringLiteral("network-server")
+            : QStringLiteral("drive-removable-media");
         e.isDir = true;
         e.type = v.type;
         e.size = tr("%1 free").arg(Format::size(v.free));

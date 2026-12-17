@@ -260,6 +260,10 @@
             <source>Items here cannot go to the Recycle Bin, so they were not deleted.</source>
             <translation>Item di sini tidak boleh dihantar ke Tong Kitar Semula, jadi ia tidak dipadam.</translation>
         </message>
+        <message>
+            <source>Network drive</source>
+            <translation>Pemacu rangkaian</translation>
+        </message>
     </context>
     <context>
         <name>FileChooser</name>

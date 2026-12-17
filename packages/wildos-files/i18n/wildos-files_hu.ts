@@ -573,6 +573,10 @@
             <source>Portable device</source>
             <translation>Hordozható eszköz</translation>
         </message>
+        <message>
+            <source>Add the name of the shared folder too, such as \\%1\Media</source>
+            <translation>Adja meg a megosztott mappa nevét is, például: \\%1\Media</translation>
+        </message>
     </context>
     <context>
         <name>EmptyState</name>

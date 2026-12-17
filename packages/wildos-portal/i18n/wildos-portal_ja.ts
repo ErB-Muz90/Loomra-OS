@@ -260,6 +260,10 @@
             <source>Items here cannot go to the Recycle Bin, so they were not deleted.</source>
             <translation>ここにある項目はごみ箱に移動できないため、削除されませんでした。</translation>
         </message>
+        <message>
+            <source>Network drive</source>
+            <translation>ネットワーク ドライブ</translation>
+        </message>
     </context>
     <context>
         <name>FileChooser</name>

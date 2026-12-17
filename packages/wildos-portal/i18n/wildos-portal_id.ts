@@ -260,6 +260,10 @@
             <source>Items here cannot go to the Recycle Bin, so they were not deleted.</source>
             <translation>Item di sini tidak dapat masuk ke Keranjang Sampah, jadi tidak dihapus.</translation>
         </message>
+        <message>
+            <source>Network drive</source>
+            <translation>Drive jaringan</translation>
+        </message>
     </context>
     <context>
         <name>FileChooser</name>

@@ -573,6 +573,10 @@
             <source>Portable device</source>
             <translation>便携设备</translation>
         </message>
+        <message>
+            <source>Add the name of the shared folder too, such as \\%1\Media</source>
+            <translation>请同时添加共享文件夹的名称，例如 \\%1\Media</translation>
+        </message>
     </context>
     <context>
         <name>EmptyState</name>

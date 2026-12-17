@@ -260,6 +260,10 @@
             <source>Items here cannot go to the Recycle Bin, so they were not deleted.</source>
             <translation>Các mục ở đây không thể chuyển vào Thùng rác, nên chưa bị xóa.</translation>
         </message>
+        <message>
+            <source>Network drive</source>
+            <translation>Ổ đĩa mạng</translation>
+        </message>
     </context>
     <context>
         <name>FileChooser</name>

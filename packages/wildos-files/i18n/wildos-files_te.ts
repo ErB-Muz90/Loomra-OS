@@ -573,6 +573,10 @@
             <source>Portable device</source>
             <translation>పోర్టబుల్ పరికరం</translation>
         </message>
+        <message>
+            <source>Add the name of the shared folder too, such as \\%1\Media</source>
+            <translation>షేర్ చేసిన ఫోల్డర్ పేరును కూడా జోడించండి, ఉదాహరణకు \\%1\Media</translation>
+        </message>
     </context>
     <context>
         <name>EmptyState</name>

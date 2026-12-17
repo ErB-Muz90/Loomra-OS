@@ -573,6 +573,10 @@
             <source>Portable device</source>
             <translation>Taşınabilir cihaz</translation>
         </message>
+        <message>
+            <source>Add the name of the shared folder too, such as \\%1\Media</source>
+            <translation>Paylaşılan klasörün adını da ekleyin, örneğin \\%1\Media</translation>
+        </message>
     </context>
     <context>
         <name>EmptyState</name>

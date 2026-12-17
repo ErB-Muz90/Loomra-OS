@@ -49,6 +49,7 @@ import socket
 import struct
 import subprocess
 import sys
+import syslog
 import threading
 
 STORE = "/var/lib/wildos/network-drives"
@@ -62,6 +63,18 @@ FOLDER = "Network"
 
 OK, BAD, NOT_ALLOWED, PASSWORD, NO_SERVER, NO_SHARE, SMB1, UNAVAILABLE, IN_THE_WAY, OTHER = (
     0, 2, 3, 10, 11, 12, 13, 14, 15, 16)
+
+
+def log(text, level=syslog.LOG_INFO):
+    """A line in the system journal, which Report a problem includes, so a
+    drive that would not connect can be told apart from one never asked
+    for. Never a password: only addresses, user names and what mount.cifs
+    said."""
+    try:
+        syslog.openlog("wildos-network-drive", syslog.LOG_PID, syslog.LOG_DAEMON)
+        syslog.syslog(level, text)
+    except OSError:
+        pass
 
 
 class Failure(Exception):
@@ -423,7 +436,7 @@ def ensure_cifs():
     out of reach; loading it here, for a share the person asked for, leaves
     that in place for everything else."""
     if not os.path.exists(MOUNT_CIFS):
-        raise Failure(UNAVAILABLE, "mount.cifs missing")
+        raise Failure(UNAVAILABLE, "mount.cifs missing (cifs-utils not installed)")
     if has_cifs():
         return
     load_module("cifs", set())
@@ -474,9 +487,14 @@ def mount(record, credentials, user, folder_fd):
         run = subprocess.run([MOUNT_CIFS, source, "/proc/self/fd/%d" % folder_fd, "-o", ",".join(options)],
                              pass_fds=(folder_fd,), capture_output=True, text=True, env=env, timeout=60)
     except subprocess.TimeoutExpired:
+        log("mount.cifs %s timed out" % source, syslog.LOG_WARNING)
         raise Failure(NO_SERVER, "timed out")
     if run.returncode == 0:
+        log("mounted %s at %s for uid %d (%s)" % (source, record.get("folder", "?"), user.pw_uid,
+                                                   "guest" if not credentials else "with a password"))
         return
+    log("mount.cifs %s for uid %d failed (%d): %s" % (source, user.pw_uid, run.returncode, run.stderr.strip()),
+        syslog.LOG_WARNING)
     found = re.search(r"mount error\((\d+)\)", run.stderr)
     code = int(found.group(1)) if found else 0
     if "filesystem not supported" in run.stderr or code == errno.ENODEV:
@@ -514,6 +532,9 @@ def connect(request):
     if use not in ("kept", "guest"):
         raise Failure(BAD, "use")
     remember = request.get("remember") is True
+    log("connect //%s/%s for uid %d: %s" % (server, share, user.pw_uid,
+                                            "user %s, %s" % (username, "kept" if remember else "this time only")
+                                            if username else use + " details"))
 
     home = home_of(user)
     network = os.path.join(home, FOLDER)
@@ -662,8 +683,9 @@ def prepare(uid, record_path):
         if not os.path.exists(credentials):
             # Connected with details Files had from the wallet, which are
             # not kept here: Files connects it when it next opens.
+            log("//%s/%s has no kept password: left for Files" % (server, share))
             return None
-    return {"server": server, "share": share}, credentials, user, make_folder(user, folder)
+    return {"server": server, "share": share, "folder": folder}, credentials, user, make_folder(user, folder)
 
 
 def reconnect_one(job, problems):
@@ -714,6 +736,7 @@ def reconnect():
         t.join()
     for line in problems:
         print(line, file=sys.stderr)
+        log("reconnect " + line, syslog.LOG_WARNING)
     return OK
 
 
@@ -730,6 +753,7 @@ def read_request():
 
 def answer(failure):
     print("network-drive: %s" % failure, file=sys.stderr)
+    log("failed (%d): %s" % (failure.code, failure), syslog.LOG_WARNING)
     if failure.folder:
         print(json.dumps({"folder": failure.folder}))
     return failure.code

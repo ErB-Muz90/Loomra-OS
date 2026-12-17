@@ -260,6 +260,10 @@
             <source>Items here cannot go to the Recycle Bin, so they were not deleted.</source>
             <translation>ఇక్కడి అంశాలను రీసైకిల్ బిన్‌కు పంపలేము, కాబట్టి అవి తొలగించబడలేదు.</translation>
         </message>
+        <message>
+            <source>Network drive</source>
+            <translation>నెట్‌వర్క్ డ్రైవ్</translation>
+        </message>
     </context>
     <context>
         <name>FileChooser</name>

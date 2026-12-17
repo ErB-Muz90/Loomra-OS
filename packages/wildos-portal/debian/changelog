@@ -1,3 +1,11 @@
+wildos-portal (0.1.22) trixie; urgency=medium
+
+  * Open and Save dialogs list network drives mapped in Files with the
+    other drives, in the sidebar and in This computer, so every app can
+    open and save files on them.
+
+ -- Wild OS Developers <dev@wildos.io>  Thu, 17 Dec 2026 14:55:58 +0000
+
 wildos-portal (0.1.21) trixie; urgency=medium
 
   * The name clash dialog grows to fit long names instead of letting the

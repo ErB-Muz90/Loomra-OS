@@ -260,6 +260,10 @@
             <source>Items here cannot go to the Recycle Bin, so they were not deleted.</source>
             <translation>Čia esančių elementų negalima perkelti į šiukšlinę, todėl jie nebuvo panaikinti.</translation>
         </message>
+        <message>
+            <source>Network drive</source>
+            <translation>Tinklo diskas</translation>
+        </message>
     </context>
     <context>
         <name>FileChooser</name>

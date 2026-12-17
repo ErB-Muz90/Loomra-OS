@@ -260,6 +260,10 @@
             <source>Items here cannot go to the Recycle Bin, so they were not deleted.</source>
             <translation>Položky odtiaľto nemožno presunúť do Koša, preto neboli odstránené.</translation>
         </message>
+        <message>
+            <source>Network drive</source>
+            <translation>Sieťová jednotka</translation>
+        </message>
     </context>
     <context>
         <name>FileChooser</name>

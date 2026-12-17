@@ -633,6 +633,15 @@ QVariantMap Drives::checkNetworkAddress(const QString &text)
     while (url.path().endsWith(QLatin1Char('/')) && url.path().size() > 1) {
         url.setPath(url.path().chopped(1));
     }
+    // A computer on its own (\\nas) is no drive on Windows either: only a
+    // shared folder on it becomes a real folder other apps can open.
+    // Without one, Files could only list the computer's shares itself and
+    // every other app would see nothing (#207).
+    if (url.scheme() == QLatin1String("smb") && sharePath(url).isEmpty()) {
+        result.insert(QStringLiteral("message"),
+                      QCoreApplication::translate("Drives", "Add the name of the shared folder too, such as \\\\%1\\Media").arg(url.host()));
+        return result;
+    }
     result.insert(QStringLiteral("ok"), true);
     result.insert(QStringLiteral("url"), url);
     result.insert(QStringLiteral("name"), shareName(url, QString()));
@@ -686,6 +695,7 @@ void Drives::disconnectNetworkDrive(const QUrl &url)
     auto *p = new QProcess(this);
     connect(p, &QProcess::finished, this, [this, p, url, message](int code, QProcess::ExitStatus status) {
         p->deleteLater();
+        qInfo().noquote() << "Network drive" << shareText(url) << "disconnect exit" << code << QString::fromUtf8(p->readAllStandardError()).trimmed();
         if (status == QProcess::NormalExit && code == 0) {
             forgetNetworkDrive(url);
             return;
@@ -749,6 +759,41 @@ QString Drives::shareFolder(const QUrl &url)
     }
     const QString share = sharePath(url).section(QLatin1Char('/'), -1);
     return home + QStringLiteral("/Network/") + share + QStringLiteral(" (") + shareServer(url) + QLatin1Char(')');
+}
+
+QString Drives::mappedFolder(const QUrl &url, QString *udi) const
+{
+    if (url.scheme() != QLatin1String("smb") || url.host().isEmpty()) {
+        return QString();
+    }
+    const QStringList parts = url.path().split(QLatin1Char('/'), Qt::SkipEmptyParts);
+    const QSet<QString> smb = smbMounts();
+    for (const QUrl &mapped : networkDrives()) {
+        if (!isFolderShare(mapped) || shareServer(mapped) != shareServer(url)) {
+            continue;
+        }
+        const QStringList share = sharePath(mapped).split(QLatin1Char('/'));
+        if (parts.size() < share.size()) {
+            continue;
+        }
+        bool inside = true;
+        for (qsizetype i = 0; i < share.size() && inside; ++i) {
+            inside = parts.at(i).compare(share.at(i), Qt::CaseInsensitive) == 0;
+        }
+        if (!inside) {
+            continue;
+        }
+        const QString folder = shareFolder(mapped);
+        if (!smb.contains(folder)) {
+            if (udi) {
+                *udi = networkUdi(mapped);
+            }
+            return QString();
+        }
+        const QStringList rest = parts.mid(share.size());
+        return rest.isEmpty() ? folder : folder + QLatin1Char('/') + rest.join(QLatin1Char('/'));
+    }
+    return QString();
 }
 
 void Drives::connectShare(const QUrl &url, const QString &user, const QString &password)
@@ -828,6 +873,10 @@ void Drives::runShareHelper(const QUrl &url, const QString &user, const QString 
             code = 16;
         }
         const QString folder = QJsonDocument::fromJson(p->readAllStandardOutput()).object().value(QStringLiteral("folder")).toString();
+        // In the session log, which Report a problem includes: the helper's
+        // own reason (never a password) and how Files went on from it.
+        qInfo().noquote() << "Network drive" << shareText(url) << "attempt" << int(attempt) << "exit" << code
+                          << QString::fromUtf8(p->readAllStandardError()).trimmed();
         if (code == 10 && attempt == Attempt::Kept) {
             tryWallet(url);
             return;
@@ -955,6 +1004,7 @@ void Drives::adoptShares()
     connect(check, &QProcess::finished, this, [this, check, waiting](int code, QProcess::ExitStatus status) {
         check->deleteLater();
         if (status != QProcess::NormalExit || code != 0) {
+            qInfo() << "Network drives not connected at start: connecting would ask for a password, exit" << code;
             return;
         }
         for (const QUrl &url : waiting) {

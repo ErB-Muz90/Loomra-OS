@@ -260,6 +260,10 @@
             <source>Items here cannot go to the Recycle Bin, so they were not deleted.</source>
             <translation>Elemente hier können nicht in den Papierkorb verschoben werden, daher wurden sie nicht gelöscht.</translation>
         </message>
+        <message>
+            <source>Network drive</source>
+            <translation>Netzlaufwerk</translation>
+        </message>
     </context>
     <context>
         <name>FileChooser</name>

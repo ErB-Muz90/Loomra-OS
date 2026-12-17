@@ -260,6 +260,10 @@
             <source>Items here cannot go to the Recycle Bin, so they were not deleted.</source>
             <translation>此处的项目无法移到回收站，因此未被删除。</translation>
         </message>
+        <message>
+            <source>Network drive</source>
+            <translation>网络驱动器</translation>
+        </message>
     </context>
     <context>
         <name>FileChooser</name>

@@ -260,6 +260,10 @@
             <source>Items here cannot go to the Recycle Bin, so they were not deleted.</source>
             <translation>Stavke ovdje ne mogu u koš za smeće, pa nisu izbrisane.</translation>
         </message>
+        <message>
+            <source>Network drive</source>
+            <translation>Mrežni pogon</translation>
+        </message>
     </context>
     <context>
         <name>FileChooser</name>

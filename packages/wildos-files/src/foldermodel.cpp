@@ -1304,6 +1304,16 @@ void FolderModel::navigate(const QUrl &target, bool record)
     if (url.isLocalFile() && url.toLocalFile().isEmpty()) {
         url = QUrl::fromLocalFile(QStringLiteral("/"));
     }
+    // A share that is mapped opens as its folder, however it was reached
+    // (a pin, Network, the address bar), never through KIO again.
+    QString driveUdi;
+    const QString mapped = Drives::instance()->mappedFolder(url, &driveUdi);
+    if (!mapped.isEmpty()) {
+        url = QUrl::fromLocalFile(mapped);
+    } else if (!driveUdi.isEmpty()) {
+        openDrive(driveUdi);
+        return;
+    }
     if (url == m_url && m_listed) {
         refresh();
         return;

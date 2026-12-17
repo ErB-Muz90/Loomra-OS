@@ -260,6 +260,10 @@
             <source>Items here cannot go to the Recycle Bin, so they were not deleted.</source>
             <translation>Elementów z tego miejsca nie można przenieść do Kosza, więc nie zostały usunięte.</translation>
         </message>
+        <message>
+            <source>Network drive</source>
+            <translation>Dysk sieciowy</translation>
+        </message>
     </context>
     <context>
         <name>FileChooser</name>

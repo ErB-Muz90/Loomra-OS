@@ -260,6 +260,10 @@
             <source>Items here cannot go to the Recycle Bin, so they were not deleted.</source>
             <translation>Gli elementi qui non possono andare nel Cestino, quindi non sono stati eliminati.</translation>
         </message>
+        <message>
+            <source>Network drive</source>
+            <translation>Unità di rete</translation>
+        </message>
     </context>
     <context>
         <name>FileChooser</name>

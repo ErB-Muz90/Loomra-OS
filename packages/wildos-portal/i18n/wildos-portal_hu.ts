@@ -260,6 +260,10 @@
             <source>Items here cannot go to the Recycle Bin, so they were not deleted.</source>
             <translation>Az itteni elemek nem helyezhetők a Lomtárba, ezért nem lettek törölve.</translation>
         </message>
+        <message>
+            <source>Network drive</source>
+            <translation>Hálózati meghajtó</translation>
+        </message>
     </context>
     <context>
         <name>FileChooser</name>

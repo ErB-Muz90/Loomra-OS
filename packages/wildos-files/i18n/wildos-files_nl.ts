@@ -573,6 +573,10 @@
             <source>Portable device</source>
             <translation>Draagbaar apparaat</translation>
         </message>
+        <message>
+            <source>Add the name of the shared folder too, such as \\%1\Media</source>
+            <translation>Voeg ook de naam van de gedeelde map toe, bijvoorbeeld \\%1\Media</translation>
+        </message>
     </context>
     <context>
         <name>EmptyState</name>

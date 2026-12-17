@@ -573,6 +573,10 @@
             <source>Portable device</source>
             <translation>Prenosna naprava</translation>
         </message>
+        <message>
+            <source>Add the name of the shared folder too, such as \\%1\Media</source>
+            <translation>Dodajte še ime deljene mape, na primer \\%1\Media</translation>
+        </message>
     </context>
     <context>
         <name>EmptyState</name>

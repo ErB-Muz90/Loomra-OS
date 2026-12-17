@@ -573,6 +573,10 @@
             <source>Portable device</source>
             <translation>Преносимо устройство</translation>
         </message>
+        <message>
+            <source>Add the name of the shared folder too, such as \\%1\Media</source>
+            <translation>Добавете и името на споделената папка, например \\%1\Media</translation>
+        </message>
     </context>
     <context>
         <name>EmptyState</name>

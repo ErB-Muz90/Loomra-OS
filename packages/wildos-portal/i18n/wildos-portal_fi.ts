@@ -260,6 +260,10 @@
             <source>Items here cannot go to the Recycle Bin, so they were not deleted.</source>
             <translation>Täällä olevia kohteita ei voi siirtää roskakoriin, joten niitä ei poistettu.</translation>
         </message>
+        <message>
+            <source>Network drive</source>
+            <translation>Verkkoasema</translation>
+        </message>
     </context>
     <context>
         <name>FileChooser</name>

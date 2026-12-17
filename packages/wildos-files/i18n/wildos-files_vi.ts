@@ -573,6 +573,10 @@
             <source>Portable device</source>
             <translation>Thiết bị di động</translation>
         </message>
+        <message>
+            <source>Add the name of the shared folder too, such as \\%1\Media</source>
+            <translation>Thêm cả tên thư mục dùng chung, ví dụ \\%1\Media</translation>
+        </message>
     </context>
     <context>
         <name>EmptyState</name>

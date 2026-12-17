@@ -260,6 +260,10 @@
             <source>Items here cannot go to the Recycle Bin, so they were not deleted.</source>
             <translation>Buradaki öğeler Geri Dönüşüm Kutusu'na gönderilemez, bu yüzden silinmedi.</translation>
         </message>
+        <message>
+            <source>Network drive</source>
+            <translation>Ağ sürücüsü</translation>
+        </message>
     </context>
     <context>
         <name>FileChooser</name>

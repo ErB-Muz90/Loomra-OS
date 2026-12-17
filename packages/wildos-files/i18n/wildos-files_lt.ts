@@ -573,6 +573,10 @@
             <source>Portable device</source>
             <translation>Nešiojamasis įrenginys</translation>
         </message>
+        <message>
+            <source>Add the name of the shared folder too, such as \\%1\Media</source>
+            <translation>Pridėkite ir bendrinamo aplanko pavadinimą, pavyzdžiui, \\%1\Media</translation>
+        </message>
     </context>
     <context>
         <name>EmptyState</name>

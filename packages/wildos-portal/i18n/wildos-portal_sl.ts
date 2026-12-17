@@ -260,6 +260,10 @@
             <source>Items here cannot go to the Recycle Bin, so they were not deleted.</source>
             <translation>Elementov tu ni mogoče premakniti v koš, zato niso bili izbrisani.</translation>
         </message>
+        <message>
+            <source>Network drive</source>
+            <translation>Omrežni pogon</translation>
+        </message>
     </context>
     <context>
         <name>FileChooser</name>

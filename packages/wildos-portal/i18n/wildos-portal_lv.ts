@@ -260,6 +260,10 @@
             <source>Items here cannot go to the Recycle Bin, so they were not deleted.</source>
             <translation>Šeit esošos vienumus nevar pārvietot uz atkritni, tāpēc tie netika izdzēsti.</translation>
         </message>
+        <message>
+            <source>Network drive</source>
+            <translation>Tīkla disks</translation>
+        </message>
     </context>
     <context>
         <name>FileChooser</name>

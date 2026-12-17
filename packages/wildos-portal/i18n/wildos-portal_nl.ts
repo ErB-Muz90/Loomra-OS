@@ -260,6 +260,10 @@
             <source>Items here cannot go to the Recycle Bin, so they were not deleted.</source>
             <translation>Items hier kunnen niet naar de Prullenbak, dus ze zijn niet verwijderd.</translation>
         </message>
+        <message>
+            <source>Network drive</source>
+            <translation>Netwerkstation</translation>
+        </message>
     </context>
     <context>
         <name>FileChooser</name>

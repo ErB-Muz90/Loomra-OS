@@ -260,6 +260,10 @@
             <source>Items here cannot go to the Recycle Bin, so they were not deleted.</source>
             <translation>Elementele de aici nu pot merge în Coșul de reciclare, deci nu au fost șterse.</translation>
         </message>
+        <message>
+            <source>Network drive</source>
+            <translation>Unitate de rețea</translation>
+        </message>
     </context>
     <context>
         <name>FileChooser</name>

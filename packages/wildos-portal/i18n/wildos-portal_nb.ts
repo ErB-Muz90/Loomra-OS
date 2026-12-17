@@ -260,6 +260,10 @@
             <source>Items here cannot go to the Recycle Bin, so they were not deleted.</source>
             <translation>Elementer her kan ikke flyttes til papirkurven, så de ble ikke slettet.</translation>
         </message>
+        <message>
+            <source>Network drive</source>
+            <translation>Nettverksstasjon</translation>
+        </message>
     </context>
     <context>
         <name>FileChooser</name>

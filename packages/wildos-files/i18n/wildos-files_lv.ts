@@ -573,6 +573,10 @@
             <source>Portable device</source>
             <translation>Portatīvā ierīce</translation>
         </message>
+        <message>
+            <source>Add the name of the shared folder too, such as \\%1\Media</source>
+            <translation>Pievienojiet arī koplietotās mapes nosaukumu, piemēram, \\%1\Media</translation>
+        </message>
     </context>
     <context>
         <name>EmptyState</name>

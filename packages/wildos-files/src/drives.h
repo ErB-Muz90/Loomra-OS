@@ -91,6 +91,11 @@ public:
     // and which folder that is.
     static bool isFolderShare(const QUrl &url);
     static QString shareFolder(const QUrl &url);
+    // An smb:// address inside a mapped share, as its folder: KIO never
+    // opens a mapped drive, so its password is asked for once, by Files,
+    // and not again by KIO each time (#207). Empty when no mapped drive
+    // holds it; when one does but is not connected, udi says which.
+    QString mappedFolder(const QUrl &url, QString *udi) const;
     // Mounts a share at its folder through data/network-drive: with the
     // user name and password given, else the ones kept for it, else as a
     // guest. Ends in shareResult; once connected the share is mapped.

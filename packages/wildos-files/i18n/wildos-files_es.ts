@@ -573,6 +573,10 @@
             <source>Portable device</source>
             <translation>Dispositivo portátil</translation>
         </message>
+        <message>
+            <source>Add the name of the shared folder too, such as \\%1\Media</source>
+            <translation>Añade también el nombre de la carpeta compartida, por ejemplo \\%1\Media</translation>
+        </message>
     </context>
     <context>
         <name>EmptyState</name>

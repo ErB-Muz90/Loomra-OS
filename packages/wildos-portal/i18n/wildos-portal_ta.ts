@@ -260,6 +260,10 @@
             <source>Items here cannot go to the Recycle Bin, so they were not deleted.</source>
             <translation>இங்குள்ள உருப்படிகளை மறுசுழற்சி தொட்டிக்கு அனுப்ப முடியாது, எனவே அவை நீக்கப்படவில்லை.</translation>
         </message>
+        <message>
+            <source>Network drive</source>
+            <translation>நெட்வொர்க் இயக்ககம்</translation>
+        </message>
     </context>
     <context>
         <name>FileChooser</name>

@@ -573,6 +573,10 @@
             <source>Portable device</source>
             <translation>Tragbares Gerät</translation>
         </message>
+        <message>
+            <source>Add the name of the shared folder too, such as \\%1\Media</source>
+            <translation>Geben Sie auch den Namen des freigegebenen Ordners an, zum Beispiel \\%1\Media</translation>
+        </message>
     </context>
     <context>
         <name>EmptyState</name>

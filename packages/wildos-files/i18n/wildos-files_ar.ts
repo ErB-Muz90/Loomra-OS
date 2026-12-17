@@ -573,6 +573,10 @@
             <source>Portable device</source>
             <translation>جهاز محمول</translation>
         </message>
+        <message>
+            <source>Add the name of the shared folder too, such as \\%1\Media</source>
+            <translation>أضف اسم المجلد المشترك أيضًا، مثل \\%1\Media</translation>
+        </message>
     </context>
     <context>
         <name>EmptyState</name>

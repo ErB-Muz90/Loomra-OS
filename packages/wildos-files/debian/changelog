@@ -1,3 +1,16 @@
+wildos-files (0.1.57) trixie; urgency=medium
+
+  * A mapped network drive always opens as its own folder, also from a
+    pin, Network or the address bar, so its password is not asked for
+    again each time.
+  * Map network drive asks for the shared folder when only a computer is
+    given (\\nas\Media, not \\nas): only a shared folder can be a
+    folder other apps open.
+  * Connecting, reconnecting and disconnecting network drives is written
+    to the log that Report a problem includes.
+
+ -- Wild OS Developers <dev@wildos.io>  Thu, 17 Dec 2026 14:55:58 +0000
+
 wildos-files (0.1.56) trixie; urgency=medium
 
   * The pointer shows a resize arrow over the lines between the column
