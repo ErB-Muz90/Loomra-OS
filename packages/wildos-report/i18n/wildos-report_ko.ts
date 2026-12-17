@@ -357,6 +357,14 @@
             <source>Choose a picture</source>
             <translation>사진 선택</translation>
         </message>
+        <message>
+            <source>Paste</source>
+            <translation>붙여넣기</translation>
+        </message>
+        <message>
+            <source>Drop pictures here</source>
+            <translation>여기에 사진을 놓으세요</translation>
+        </message>
     </context>
     <context>
         <name>Parts</name>
@@ -721,6 +729,14 @@
         <message>
             <source>Copied</source>
             <translation>복사됨</translation>
+        </message>
+        <message>
+            <source>The picture couldn't be pasted</source>
+            <translation>사진을 붙여넣을 수 없습니다</translation>
+        </message>
+        <message>
+            <source>The picture couldn't be added</source>
+            <translation>사진을 추가할 수 없습니다</translation>
         </message>
     </context>
     <context>

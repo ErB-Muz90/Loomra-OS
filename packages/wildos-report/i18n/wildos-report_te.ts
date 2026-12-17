@@ -357,6 +357,14 @@
             <source>Choose a picture</source>
             <translation>చిత్రాన్ని ఎంచుకో</translation>
         </message>
+        <message>
+            <source>Paste</source>
+            <translation>అతికించు</translation>
+        </message>
+        <message>
+            <source>Drop pictures here</source>
+            <translation>చిత్రాలను ఇక్కడ వదలండి</translation>
+        </message>
     </context>
     <context>
         <name>Parts</name>
@@ -721,6 +729,14 @@
         <message>
             <source>Copied</source>
             <translation>కాపీ చేయబడింది</translation>
+        </message>
+        <message>
+            <source>The picture couldn't be pasted</source>
+            <translation>చిత్రాన్ని అతికించలేకపోయాం</translation>
+        </message>
+        <message>
+            <source>The picture couldn't be added</source>
+            <translation>చిత్రాన్ని జోడించలేకపోయాం</translation>
         </message>
     </context>
     <context>

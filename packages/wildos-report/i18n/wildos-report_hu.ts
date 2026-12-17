@@ -357,6 +357,14 @@
             <source>Choose a picture</source>
             <translation>Kép kiválasztása</translation>
         </message>
+        <message>
+            <source>Paste</source>
+            <translation>Beillesztés</translation>
+        </message>
+        <message>
+            <source>Drop pictures here</source>
+            <translation>Húzza ide a képeket</translation>
+        </message>
     </context>
     <context>
         <name>Parts</name>
@@ -721,6 +729,14 @@
         <message>
             <source>Copied</source>
             <translation>Kimásolva</translation>
+        </message>
+        <message>
+            <source>The picture couldn't be pasted</source>
+            <translation>A kép nem illeszthető be</translation>
+        </message>
+        <message>
+            <source>The picture couldn't be added</source>
+            <translation>A kép nem adható hozzá</translation>
         </message>
     </context>
     <context>

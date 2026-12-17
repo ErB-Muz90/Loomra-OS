@@ -357,6 +357,14 @@
             <source>Choose a picture</source>
             <translation>เลือกรูปภาพ</translation>
         </message>
+        <message>
+            <source>Paste</source>
+            <translation>วาง</translation>
+        </message>
+        <message>
+            <source>Drop pictures here</source>
+            <translation>วางรูปภาพที่นี่</translation>
+        </message>
     </context>
     <context>
         <name>Parts</name>
@@ -721,6 +729,14 @@
         <message>
             <source>Copied</source>
             <translation>คัดลอกแล้ว</translation>
+        </message>
+        <message>
+            <source>The picture couldn't be pasted</source>
+            <translation>วางรูปภาพไม่ได้</translation>
+        </message>
+        <message>
+            <source>The picture couldn't be added</source>
+            <translation>เพิ่มรูปภาพไม่ได้</translation>
         </message>
     </context>
     <context>

@@ -357,6 +357,14 @@
             <source>Choose a picture</source>
             <translation>اختر صورة</translation>
         </message>
+        <message>
+            <source>Paste</source>
+            <translation>لصق</translation>
+        </message>
+        <message>
+            <source>Drop pictures here</source>
+            <translation>أفلت الصور هنا</translation>
+        </message>
     </context>
     <context>
         <name>Parts</name>
@@ -721,6 +729,14 @@
         <message>
             <source>Copied</source>
             <translation>تم النسخ</translation>
+        </message>
+        <message>
+            <source>The picture couldn't be pasted</source>
+            <translation>تعذر لصق الصورة</translation>
+        </message>
+        <message>
+            <source>The picture couldn't be added</source>
+            <translation>تعذرت إضافة الصورة</translation>
         </message>
     </context>
     <context>

@@ -188,6 +188,7 @@ int main(int argc, char *argv[])
 
     Report *report = Report::instance();
     report->handle(app.arguments());
+    report->watchClipboard();
     QObject::connect(&service, &KDBusService::activateRequested, report, [report](const QStringList &arguments, const QString &) {
         report->handle(arguments);
     });

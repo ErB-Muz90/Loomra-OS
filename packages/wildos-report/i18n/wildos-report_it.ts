@@ -357,6 +357,14 @@
             <source>Choose a picture</source>
             <translation>Scegli un'immagine</translation>
         </message>
+        <message>
+            <source>Paste</source>
+            <translation>Incolla</translation>
+        </message>
+        <message>
+            <source>Drop pictures here</source>
+            <translation>Rilascia qui le immagini</translation>
+        </message>
     </context>
     <context>
         <name>Parts</name>
@@ -721,6 +729,14 @@
         <message>
             <source>Copied</source>
             <translation>Copiato</translation>
+        </message>
+        <message>
+            <source>The picture couldn't be pasted</source>
+            <translation>Impossibile incollare l'immagine</translation>
+        </message>
+        <message>
+            <source>The picture couldn't be added</source>
+            <translation>Impossibile aggiungere l'immagine</translation>
         </message>
     </context>
     <context>

@@ -357,6 +357,14 @@
             <source>Choose a picture</source>
             <translation>Επιλογή εικόνας</translation>
         </message>
+        <message>
+            <source>Paste</source>
+            <translation>Επικόλληση</translation>
+        </message>
+        <message>
+            <source>Drop pictures here</source>
+            <translation>Αφήστε τις εικόνες εδώ</translation>
+        </message>
     </context>
     <context>
         <name>Parts</name>
@@ -721,6 +729,14 @@
         <message>
             <source>Copied</source>
             <translation>Αντιγράφηκε</translation>
+        </message>
+        <message>
+            <source>The picture couldn't be pasted</source>
+            <translation>Δεν ήταν δυνατή η επικόλληση της εικόνας</translation>
+        </message>
+        <message>
+            <source>The picture couldn't be added</source>
+            <translation>Δεν ήταν δυνατή η προσθήκη της εικόνας</translation>
         </message>
     </context>
     <context>

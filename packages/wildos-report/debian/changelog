@@ -1,3 +1,12 @@
+wildos-report (0.1.20) trixie; urgency=medium
+
+  * Pictures can be pasted into Screenshots with Ctrl+V or the new Paste
+    button, from a screenshot tool or copied picture files, and dragged
+    onto the list, which lights up with "Drop pictures here". They are
+    saved as a clean PNG and sized down like a chosen picture (#254).
+
+ -- Wild OS Developers <dev@wildos.io>  Thu, 17 Dec 2026 21:19:11 +0000
+
 wildos-report (0.1.19) trixie; urgency=medium
 
   * The two links under the steps in "Finish in your browser" go onto two

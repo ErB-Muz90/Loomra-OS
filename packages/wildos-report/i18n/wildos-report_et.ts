@@ -357,6 +357,14 @@
             <source>Choose a picture</source>
             <translation>Vali pilt</translation>
         </message>
+        <message>
+            <source>Paste</source>
+            <translation>Kleebi</translation>
+        </message>
+        <message>
+            <source>Drop pictures here</source>
+            <translation>Lohista pildid siia</translation>
+        </message>
     </context>
     <context>
         <name>Parts</name>
@@ -721,6 +729,14 @@
         <message>
             <source>Copied</source>
             <translation>Kopeeritud</translation>
+        </message>
+        <message>
+            <source>The picture couldn't be pasted</source>
+            <translation>Pilti ei saanud kleepida</translation>
+        </message>
+        <message>
+            <source>The picture couldn't be added</source>
+            <translation>Pilti ei saanud lisada</translation>
         </message>
     </context>
     <context>

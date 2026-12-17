@@ -357,6 +357,14 @@
             <source>Choose a picture</source>
             <translation>Alegeți o imagine</translation>
         </message>
+        <message>
+            <source>Paste</source>
+            <translation>Lipire</translation>
+        </message>
+        <message>
+            <source>Drop pictures here</source>
+            <translation>Plasați imaginile aici</translation>
+        </message>
     </context>
     <context>
         <name>Parts</name>
@@ -721,6 +729,14 @@
         <message>
             <source>Copied</source>
             <translation>Copiat</translation>
+        </message>
+        <message>
+            <source>The picture couldn't be pasted</source>
+            <translation>Imaginea nu a putut fi lipită</translation>
+        </message>
+        <message>
+            <source>The picture couldn't be added</source>
+            <translation>Imaginea nu a putut fi adăugată</translation>
         </message>
     </context>
     <context>

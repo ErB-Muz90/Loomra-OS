@@ -357,6 +357,14 @@
             <source>Choose a picture</source>
             <translation>選擇圖片</translation>
         </message>
+        <message>
+            <source>Paste</source>
+            <translation>貼上</translation>
+        </message>
+        <message>
+            <source>Drop pictures here</source>
+            <translation>將圖片拖放到這裡</translation>
+        </message>
     </context>
     <context>
         <name>Parts</name>
@@ -721,6 +729,14 @@
         <message>
             <source>Copied</source>
             <translation>已複製</translation>
+        </message>
+        <message>
+            <source>The picture couldn't be pasted</source>
+            <translation>無法貼上圖片</translation>
+        </message>
+        <message>
+            <source>The picture couldn't be added</source>
+            <translation>無法新增圖片</translation>
         </message>
     </context>
     <context>

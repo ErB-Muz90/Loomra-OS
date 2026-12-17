@@ -357,6 +357,14 @@
             <source>Choose a picture</source>
             <translation>चित्र चुनें</translation>
         </message>
+        <message>
+            <source>Paste</source>
+            <translation>चिपकाएँ</translation>
+        </message>
+        <message>
+            <source>Drop pictures here</source>
+            <translation>चित्र यहाँ छोड़ें</translation>
+        </message>
     </context>
     <context>
         <name>Parts</name>
@@ -721,6 +729,14 @@
         <message>
             <source>Copied</source>
             <translation>कॉपी हो गया</translation>
+        </message>
+        <message>
+            <source>The picture couldn't be pasted</source>
+            <translation>चित्र चिपकाया नहीं जा सका</translation>
+        </message>
+        <message>
+            <source>The picture couldn't be added</source>
+            <translation>चित्र जोड़ा नहीं जा सका</translation>
         </message>
     </context>
     <context>

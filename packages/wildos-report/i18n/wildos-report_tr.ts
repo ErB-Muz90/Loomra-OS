@@ -357,6 +357,14 @@
             <source>Choose a picture</source>
             <translation>Resim seç</translation>
         </message>
+        <message>
+            <source>Paste</source>
+            <translation>Yapıştır</translation>
+        </message>
+        <message>
+            <source>Drop pictures here</source>
+            <translation>Resimleri buraya bırakın</translation>
+        </message>
     </context>
     <context>
         <name>Parts</name>
@@ -721,6 +729,14 @@
         <message>
             <source>Copied</source>
             <translation>Kopyalandı</translation>
+        </message>
+        <message>
+            <source>The picture couldn't be pasted</source>
+            <translation>Resim yapıştırılamadı</translation>
+        </message>
+        <message>
+            <source>The picture couldn't be added</source>
+            <translation>Resim eklenemedi</translation>
         </message>
     </context>
     <context>

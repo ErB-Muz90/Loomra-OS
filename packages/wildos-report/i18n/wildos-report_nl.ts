@@ -357,6 +357,14 @@
             <source>Choose a picture</source>
             <translation>Een afbeelding kiezen</translation>
         </message>
+        <message>
+            <source>Paste</source>
+            <translation>Plakken</translation>
+        </message>
+        <message>
+            <source>Drop pictures here</source>
+            <translation>Zet afbeeldingen hier neer</translation>
+        </message>
     </context>
     <context>
         <name>Parts</name>
@@ -721,6 +729,14 @@
         <message>
             <source>Copied</source>
             <translation>Gekopieerd</translation>
+        </message>
+        <message>
+            <source>The picture couldn't be pasted</source>
+            <translation>De afbeelding kon niet worden geplakt</translation>
+        </message>
+        <message>
+            <source>The picture couldn't be added</source>
+            <translation>De afbeelding kon niet worden toegevoegd</translation>
         </message>
     </context>
     <context>

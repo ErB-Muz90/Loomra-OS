@@ -357,6 +357,14 @@
             <source>Choose a picture</source>
             <translation>Pasirinkti paveikslėlį</translation>
         </message>
+        <message>
+            <source>Paste</source>
+            <translation>Įklijuoti</translation>
+        </message>
+        <message>
+            <source>Drop pictures here</source>
+            <translation>Numeskite paveikslėlius čia</translation>
+        </message>
     </context>
     <context>
         <name>Parts</name>
@@ -721,6 +729,14 @@
         <message>
             <source>Copied</source>
             <translation>Nukopijuota</translation>
+        </message>
+        <message>
+            <source>The picture couldn't be pasted</source>
+            <translation>Paveikslėlio nepavyko įklijuoti</translation>
+        </message>
+        <message>
+            <source>The picture couldn't be added</source>
+            <translation>Paveikslėlio nepavyko pridėti</translation>
         </message>
     </context>
     <context>

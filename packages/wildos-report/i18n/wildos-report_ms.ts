@@ -357,6 +357,14 @@
             <source>Choose a picture</source>
             <translation>Pilih gambar</translation>
         </message>
+        <message>
+            <source>Paste</source>
+            <translation>Tampal</translation>
+        </message>
+        <message>
+            <source>Drop pictures here</source>
+            <translation>Lepaskan gambar di sini</translation>
+        </message>
     </context>
     <context>
         <name>Parts</name>
@@ -721,6 +729,14 @@
         <message>
             <source>Copied</source>
             <translation>Disalin</translation>
+        </message>
+        <message>
+            <source>The picture couldn't be pasted</source>
+            <translation>Gambar tidak dapat ditampal</translation>
+        </message>
+        <message>
+            <source>The picture couldn't be added</source>
+            <translation>Gambar tidak dapat ditambah</translation>
         </message>
     </context>
     <context>

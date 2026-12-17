@@ -5,6 +5,7 @@
 
 #include <QAbstractListModel>
 #include <QDateTime>
+#include <QImage>
 #include <QObject>
 #include <QPointer>
 #include <QQmlEngine>
@@ -61,6 +62,10 @@ class Report : public QObject
     Q_PROPERTY(QString repeat READ repeat WRITE setRepeat NOTIFY repeatChanged)
     Q_PROPERTY(QVariantList screenshots READ screenshots NOTIFY screenshotsChanged)
     Q_PROPERTY(bool capturing READ capturing NOTIFY capturingChanged)
+    // The clipboard holds a picture, or picture files, that Paste would add.
+    Q_PROPERTY(bool canPaste READ canPaste NOTIFY canPasteChanged)
+    // Ctrl+V adds pictures only while the Screenshots list is on screen.
+    Q_PROPERTY(bool pasteHere READ pasteHere WRITE setPasteHere NOTIFY pasteHereChanged)
     Q_PROPERTY(QString crashNote READ crashNote NOTIFY crashChanged)
     Q_PROPERTY(bool busy READ busy NOTIFY busyChanged)
     Q_PROPERTY(bool systemLogs READ systemLogs NOTIFY itemsChanged)
@@ -112,6 +117,9 @@ public:
     void setRepeat(const QString &repeat);
     QVariantList screenshots() const;
     bool capturing() const { return m_capturing; }
+    bool canPaste() const { return m_canPaste; }
+    bool pasteHere() const { return m_pasteHere; }
+    void setPasteHere(bool on);
     QString crashNote() const;
     bool busy() const { return m_collecting || m_redacting; }
     bool systemLogs() const { return m_raw.systemLogs; }
@@ -145,6 +153,17 @@ public:
     // Screenshots, in front of `window`.
     Q_INVOKABLE void chooseScreenshotFiles(QWindow *window);
     void addScreenshotFiles(const QList<QUrl> &files);
+    // Pictures from the clipboard: picture data, or copied picture files.
+    // False when it holds neither.
+    Q_INVOKABLE bool pasteScreenshots();
+    // A drag over the Screenshots list: whether it carries anything to add,
+    // and the files and picture data it dropped.
+    Q_INVOKABLE bool canDrop(const QStringList &formats, const QList<QUrl> &urls) const;
+    Q_INVOKABLE void dropScreenshots(const QList<QUrl> &urls, const QByteArray &data);
+    // Called once the app exists: follows the clipboard for canPaste and
+    // takes Ctrl+V for pictures.
+    void watchClipboard();
+    bool eventFilter(QObject *watched, QEvent *event) override;
     Q_INVOKABLE void suggestTitle();
     Q_INVOKABLE void openGitHub();
     Q_INVOKABLE void reopenGitHub();
@@ -165,6 +184,8 @@ Q_SIGNALS:
     void repeatChanged();
     void screenshotsChanged();
     void capturingChanged();
+    void canPasteChanged();
+    void pasteHereChanged();
     void crashChanged();
     void busyChanged();
     void itemsChanged();
@@ -188,6 +209,9 @@ private Q_SLOTS:
 
 private:
     QUrl screenshotsFolder() const;
+    // Saved as a clean PNG beside the other screenshots; false if it can't be.
+    bool addPicture(QImage image, const QString &name);
+    void updateCanPaste();
     // One per process: QML gets it through create(), not a constructor.
     explicit Report(QObject *parent = nullptr);
 
@@ -235,6 +259,8 @@ private:
     QString m_pickerRequest;
     QTemporaryDir m_temp;
     bool m_capturing = false;
+    bool m_canPaste = false;
+    bool m_pasteHere = false;
     QString m_capturePath;
     QTimer m_capturePoll;
     QDateTime m_captureStarted;

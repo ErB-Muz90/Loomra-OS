@@ -53,6 +53,13 @@ UI.AppWindow {
         }
     }
 
+    // Ctrl+V adds a copied picture while its list is on screen.
+    Binding {
+        target: Report
+        property: "pasteHere"
+        value: window.step === 0
+    }
+
     Component.onCompleted: what.focusDescription()
     onClosing: Qt.quit()
 

@@ -357,6 +357,14 @@
             <source>Choose a picture</source>
             <translation>Vybrat obrázek</translation>
         </message>
+        <message>
+            <source>Paste</source>
+            <translation>Vložit</translation>
+        </message>
+        <message>
+            <source>Drop pictures here</source>
+            <translation>Přetáhněte obrázky sem</translation>
+        </message>
     </context>
     <context>
         <name>Parts</name>
@@ -721,6 +729,14 @@
         <message>
             <source>Copied</source>
             <translation>Zkopírováno</translation>
+        </message>
+        <message>
+            <source>The picture couldn't be pasted</source>
+            <translation>Obrázek se nepodařilo vložit</translation>
+        </message>
+        <message>
+            <source>The picture couldn't be added</source>
+            <translation>Obrázek se nepodařilo přidat</translation>
         </message>
     </context>
     <context>

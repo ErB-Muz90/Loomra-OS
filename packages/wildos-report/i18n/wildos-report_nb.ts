@@ -357,6 +357,14 @@
             <source>Choose a picture</source>
             <translation>Velg et bilde</translation>
         </message>
+        <message>
+            <source>Paste</source>
+            <translation>Lim inn</translation>
+        </message>
+        <message>
+            <source>Drop pictures here</source>
+            <translation>Slipp bilder her</translation>
+        </message>
     </context>
     <context>
         <name>Parts</name>
@@ -721,6 +729,14 @@
         <message>
             <source>Copied</source>
             <translation>Kopiert</translation>
+        </message>
+        <message>
+            <source>The picture couldn't be pasted</source>
+            <translation>Kunne ikke lime inn bildet</translation>
+        </message>
+        <message>
+            <source>The picture couldn't be added</source>
+            <translation>Kunne ikke legge til bildet</translation>
         </message>
     </context>
     <context>

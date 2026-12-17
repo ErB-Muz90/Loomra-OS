@@ -357,6 +357,14 @@
             <source>Choose a picture</source>
             <translation>Chọn ảnh</translation>
         </message>
+        <message>
+            <source>Paste</source>
+            <translation>Dán</translation>
+        </message>
+        <message>
+            <source>Drop pictures here</source>
+            <translation>Thả ảnh vào đây</translation>
+        </message>
     </context>
     <context>
         <name>Parts</name>
@@ -721,6 +729,14 @@
         <message>
             <source>Copied</source>
             <translation>Đã sao chép</translation>
+        </message>
+        <message>
+            <source>The picture couldn't be pasted</source>
+            <translation>Không thể dán ảnh</translation>
+        </message>
+        <message>
+            <source>The picture couldn't be added</source>
+            <translation>Không thể thêm ảnh</translation>
         </message>
     </context>
     <context>

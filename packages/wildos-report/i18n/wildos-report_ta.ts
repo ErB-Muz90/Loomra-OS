@@ -357,6 +357,14 @@
             <source>Choose a picture</source>
             <translation>படத்தைத் தேர்ந்தெடு</translation>
         </message>
+        <message>
+            <source>Paste</source>
+            <translation>ஒட்டு</translation>
+        </message>
+        <message>
+            <source>Drop pictures here</source>
+            <translation>படங்களை இங்கே விடு</translation>
+        </message>
     </context>
     <context>
         <name>Parts</name>
@@ -721,6 +729,14 @@
         <message>
             <source>Copied</source>
             <translation>நகலெடுக்கப்பட்டது</translation>
+        </message>
+        <message>
+            <source>The picture couldn't be pasted</source>
+            <translation>படத்தை ஒட்ட முடியவில்லை</translation>
+        </message>
+        <message>
+            <source>The picture couldn't be added</source>
+            <translation>படத்தைச் சேர்க்க முடியவில்லை</translation>
         </message>
     </context>
     <context>

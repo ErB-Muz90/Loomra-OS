@@ -357,6 +357,14 @@
             <source>Choose a picture</source>
             <translation>Valitse kuva</translation>
         </message>
+        <message>
+            <source>Paste</source>
+            <translation>Liitä</translation>
+        </message>
+        <message>
+            <source>Drop pictures here</source>
+            <translation>Pudota kuvat tähän</translation>
+        </message>
     </context>
     <context>
         <name>Parts</name>
@@ -721,6 +729,14 @@
         <message>
             <source>Copied</source>
             <translation>Kopioitu</translation>
+        </message>
+        <message>
+            <source>The picture couldn't be pasted</source>
+            <translation>Kuvaa ei voitu liittää</translation>
+        </message>
+        <message>
+            <source>The picture couldn't be added</source>
+            <translation>Kuvaa ei voitu lisätä</translation>
         </message>
     </context>
     <context>

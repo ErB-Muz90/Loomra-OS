@@ -357,6 +357,14 @@
             <source>Choose a picture</source>
             <translation>画像を選択</translation>
         </message>
+        <message>
+            <source>Paste</source>
+            <translation>貼り付け</translation>
+        </message>
+        <message>
+            <source>Drop pictures here</source>
+            <translation>ここに画像をドロップ</translation>
+        </message>
     </context>
     <context>
         <name>Parts</name>
@@ -721,6 +729,14 @@
         <message>
             <source>Copied</source>
             <translation>コピーしました</translation>
+        </message>
+        <message>
+            <source>The picture couldn't be pasted</source>
+            <translation>画像を貼り付けられませんでした</translation>
+        </message>
+        <message>
+            <source>The picture couldn't be added</source>
+            <translation>画像を追加できませんでした</translation>
         </message>
     </context>
     <context>

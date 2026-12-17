@@ -357,6 +357,14 @@
             <source>Choose a picture</source>
             <translation>Izvēlēties attēlu</translation>
         </message>
+        <message>
+            <source>Paste</source>
+            <translation>Ielīmēt</translation>
+        </message>
+        <message>
+            <source>Drop pictures here</source>
+            <translation>Nometiet attēlus šeit</translation>
+        </message>
     </context>
     <context>
         <name>Parts</name>
@@ -721,6 +729,14 @@
         <message>
             <source>Copied</source>
             <translation>Nokopēts</translation>
+        </message>
+        <message>
+            <source>The picture couldn't be pasted</source>
+            <translation>Attēlu nevarēja ielīmēt</translation>
+        </message>
+        <message>
+            <source>The picture couldn't be added</source>
+            <translation>Attēlu nevarēja pievienot</translation>
         </message>
     </context>
     <context>

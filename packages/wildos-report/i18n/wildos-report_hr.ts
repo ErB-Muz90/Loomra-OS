@@ -357,6 +357,14 @@
             <source>Choose a picture</source>
             <translation>Odaberi sliku</translation>
         </message>
+        <message>
+            <source>Paste</source>
+            <translation>Zalijepi</translation>
+        </message>
+        <message>
+            <source>Drop pictures here</source>
+            <translation>Ispustite slike ovdje</translation>
+        </message>
     </context>
     <context>
         <name>Parts</name>
@@ -721,6 +729,14 @@
         <message>
             <source>Copied</source>
             <translation>Kopirano</translation>
+        </message>
+        <message>
+            <source>The picture couldn't be pasted</source>
+            <translation>Sliku nije bilo moguće zalijepiti</translation>
+        </message>
+        <message>
+            <source>The picture couldn't be added</source>
+            <translation>Sliku nije bilo moguće dodati</translation>
         </message>
     </context>
     <context>

@@ -25,7 +25,10 @@
 #include <QImageReader>
 #include <QJsonDocument>
 #include <QJsonObject>
+#include <QKeyEvent>
 #include <QLocale>
+#include <QMimeData>
+#include <QMimeDatabase>
 #include <QNetworkAccessManager>
 #include <QNetworkReply>
 #include <QNetworkRequest>
@@ -35,6 +38,8 @@
 #include <QStandardPaths>
 #include <QUrl>
 #include <QtConcurrentRun>
+
+#include <algorithm>
 
 #include <unistd.h>
 
@@ -96,6 +101,44 @@ QString sizeName(qint64 bytes)
         return QCoreApplication::translate("Report", "%1 KB").arg(qMax<qint64>(1, qRound64(bytes / 1024.0)));
     }
     return QCoreApplication::translate("Report", "%1 MB").arg(QLocale(QLocale::English, QLocale::UnitedKingdom).toString(bytes / (1024.0 * 1024.0), 'f', 1));
+}
+
+// The local files among `urls` that open as pictures. A copied file in
+// Files is a text/uri-list; anything not on this PC is left out. The type
+// is checked first: some image plugins complain about any other file.
+QList<QUrl> pictureFiles(const QList<QUrl> &urls)
+{
+    const QMimeDatabase types;
+    QList<QUrl> files;
+    for (const QUrl &url : urls) {
+        const QString path = url.toLocalFile();
+        if (url.isLocalFile() && QFileInfo(path).isFile() && types.mimeTypeForFile(path).name().startsWith(QLatin1String("image/"))
+            && QImageReader(path).canRead()) {
+            files << url;
+        }
+    }
+    return files;
+}
+
+// Picture data itself, as a screenshot tool or a browser's Copy image puts
+// it on the clipboard: image/png and the like.
+QImage pictureData(const QMimeData *mime)
+{
+    if (!mime) {
+        return {};
+    }
+    QImage image;
+    if (mime->hasImage()) {
+        image = qvariant_cast<QImage>(mime->imageData());
+    }
+    if (image.isNull()) {
+        for (const QString &format : mime->formats()) {
+            if (format.startsWith(QLatin1String("image/")) && image.loadFromData(mime->data(format))) {
+                break;
+            }
+        }
+    }
+    return image;
 }
 
 // A log line as it reads in the saved file: "13:09:58  files: message".
@@ -1013,35 +1056,10 @@ void Report::addScreenshotFiles(const QList<QUrl> &files)
         const QString source = file.toLocalFile();
         QImageReader reader(source);
         reader.setAutoTransform(true);
-        QImage image = reader.read();
-        if (image.isNull()) {
+        if (!addPicture(reader.read(), QFileInfo(source).fileName())) {
             unreadable << QFileInfo(source).fileName();
             continue;
         }
-        if (image.colorSpace().isValid() && image.colorSpace() != QColorSpace(QColorSpace::SRgb)) {
-            image.convertToColorSpace(QColorSpace(QColorSpace::SRgb));
-        }
-        // Photos from a phone run to 50 megapixels; a screen's worth is
-        // plenty to show a problem and keeps the report small.
-        if (image.width() > 3840 || image.height() > 3840) {
-            image = image.scaled(3840, 3840, Qt::KeepAspectRatio, Qt::SmoothTransformation);
-        }
-        // Drawn onto a blank picture and saved as a new PNG, the way a
-        // screenshot from Capture is added: the copy carries no location,
-        // camera or author details and no file name, only the pixels.
-        QImage clean(image.size(), image.hasAlphaChannel() ? QImage::Format_ARGB32 : QImage::Format_RGB32);
-        clean.fill(Qt::transparent);
-        {
-            QPainter painter(&clean);
-            painter.drawImage(0, 0, image);
-        }
-        const QString path = m_temp.filePath(QStringLiteral("picture-%1-%2.png").arg(QDateTime::currentMSecsSinceEpoch()).arg(added));
-        if (!clean.save(path, "PNG")) {
-            unreadable << QFileInfo(source).fileName();
-            continue;
-        }
-        m_shots << path;
-        m_shotNames.insert(path, QFileInfo(source).fileName());
         ++added;
     }
     if (added > 0) {
@@ -1055,6 +1073,166 @@ void Report::addScreenshotFiles(const QList<QUrl> &files)
     } else if (unreadable.size() > 1) {
         Q_EMIT message(tr("%1 files couldn't be opened as pictures").arg(unreadable.size()));
     }
+}
+
+bool Report::addPicture(QImage image, const QString &name)
+{
+    if (image.isNull()) {
+        return false;
+    }
+    if (image.colorSpace().isValid() && image.colorSpace() != QColorSpace(QColorSpace::SRgb)) {
+        image.convertToColorSpace(QColorSpace(QColorSpace::SRgb));
+    }
+    // Photos from a phone run to 50 megapixels; a screen's worth is
+    // plenty to show a problem and keeps the report small.
+    if (image.width() > 3840 || image.height() > 3840) {
+        image = image.scaled(3840, 3840, Qt::KeepAspectRatio, Qt::SmoothTransformation);
+    }
+    // Drawn onto a blank picture and saved as a new PNG, the way a
+    // screenshot from Capture is added: the copy carries no location,
+    // camera or author details and no file name, only the pixels.
+    QImage clean(image.size(), image.hasAlphaChannel() ? QImage::Format_ARGB32 : QImage::Format_RGB32);
+    clean.fill(Qt::transparent);
+    {
+        QPainter painter(&clean);
+        painter.drawImage(0, 0, image);
+    }
+    static int serial = 0;
+    const QString path = m_temp.filePath(QStringLiteral("picture-%1-%2.png").arg(QDateTime::currentMSecsSinceEpoch()).arg(++serial));
+    if (!clean.save(path, "PNG")) {
+        return false;
+    }
+    m_shots << path;
+    if (!name.isEmpty()) {
+        m_shotNames.insert(path, name);
+    }
+    return true;
+}
+
+bool Report::pasteScreenshots()
+{
+    if (!m_temp.isValid() || m_capturing) {
+        return false;
+    }
+    const QMimeData *mime = QGuiApplication::clipboard()->mimeData();
+    if (!mime) {
+        return false;
+    }
+    const QList<QUrl> files = mime->hasUrls() ? pictureFiles(mime->urls()) : QList<QUrl>();
+    if (!files.isEmpty()) {
+        addScreenshotFiles(files);
+        return true;
+    }
+    const QImage image = pictureData(mime);
+    if (image.isNull()) {
+        return false;
+    }
+    // No name: it is listed as "Screenshot" with the time, as one from
+    // Capture is.
+    if (!addPicture(image, QString())) {
+        Q_EMIT message(tr("The picture couldn't be pasted"));
+        return true;
+    }
+    Q_EMIT screenshotsChanged();
+    if (m_redactSerial > 0) {
+        redactAll();
+    }
+    return true;
+}
+
+bool Report::canDrop(const QStringList &formats, const QList<QUrl> &urls) const
+{
+    if (m_capturing) {
+        return false;
+    }
+    if (!pictureFiles(urls).isEmpty()) {
+        return true;
+    }
+    return std::any_of(formats.cbegin(), formats.cend(), [](const QString &format) {
+        return format.startsWith(QLatin1String("image/")) || format == QLatin1String("application/x-qt-image");
+    });
+}
+
+void Report::dropScreenshots(const QList<QUrl> &urls, const QByteArray &data)
+{
+    if (m_capturing) {
+        return;
+    }
+    const QList<QUrl> files = pictureFiles(urls);
+    if (!files.isEmpty()) {
+        addScreenshotFiles(files);
+        return;
+    }
+    if (data.isEmpty()) {
+        return;
+    }
+    if (!addPicture(QImage::fromData(data), QString())) {
+        Q_EMIT message(tr("The picture couldn't be added"));
+        return;
+    }
+    Q_EMIT screenshotsChanged();
+    if (m_redactSerial > 0) {
+        redactAll();
+    }
+}
+
+void Report::setPasteHere(bool on)
+{
+    if (m_pasteHere != on) {
+        m_pasteHere = on;
+        Q_EMIT pasteHereChanged();
+    }
+}
+
+void Report::watchClipboard()
+{
+    auto *app = qobject_cast<QGuiApplication *>(QCoreApplication::instance());
+    if (!app) {
+        return;
+    }
+    connect(QGuiApplication::clipboard(), &QClipboard::dataChanged, this, &Report::updateCanPaste);
+    // On Wayland the clipboard can only be read with the window focused;
+    // what was copied meanwhile is offered as it comes back.
+    connect(app, &QGuiApplication::applicationStateChanged, this, &Report::updateCanPaste);
+    app->installEventFilter(this);
+    updateCanPaste();
+}
+
+void Report::updateCanPaste()
+{
+    const QMimeData *mime = QGuiApplication::clipboard()->mimeData();
+    const bool can = mime && ((mime->hasUrls() && !pictureFiles(mime->urls()).isEmpty()) || !pictureData(mime).isNull());
+    if (m_canPaste != can) {
+        m_canPaste = can;
+        Q_EMIT canPasteChanged();
+    }
+}
+
+// Ctrl+V anywhere in the window adds a picture on the clipboard to the
+// screenshots. A text field still pastes text; with only a picture to
+// paste, which it can't take, the picture goes to the screenshots too.
+bool Report::eventFilter(QObject *watched, QEvent *event)
+{
+    if (event->type() != QEvent::KeyPress || !m_pasteHere || !qobject_cast<QWindow *>(watched)) {
+        return false;
+    }
+    auto *key = static_cast<QKeyEvent *>(event);
+    if (key->isAutoRepeat() || !key->matches(QKeySequence::Paste)) {
+        return false;
+    }
+    const QMimeData *mime = QGuiApplication::clipboard()->mimeData();
+    if (!mime) {
+        return false;
+    }
+    const bool files = mime->hasUrls() && !pictureFiles(mime->urls()).isEmpty();
+    QObject *focus = QGuiApplication::focusObject();
+    const bool textField = focus && (focus->inherits("QQuickTextInput") || focus->inherits("QQuickTextEdit")) && !focus->property("readOnly").toBool();
+    // Copied picture files also come with their paths as text, which
+    // nobody means to paste into a description.
+    if (textField && !files && mime->hasText() && !mime->text().trimmed().isEmpty()) {
+        return false;
+    }
+    return pasteScreenshots();
 }
 
 QUrl Report::screenshotsFolder() const

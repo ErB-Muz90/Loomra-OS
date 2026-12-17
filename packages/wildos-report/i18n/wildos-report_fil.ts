@@ -357,6 +357,14 @@
             <source>Choose a picture</source>
             <translation>Pumili ng larawan</translation>
         </message>
+        <message>
+            <source>Paste</source>
+            <translation>I-paste</translation>
+        </message>
+        <message>
+            <source>Drop pictures here</source>
+            <translation>I-drop ang mga larawan dito</translation>
+        </message>
     </context>
     <context>
         <name>Parts</name>
@@ -721,6 +729,14 @@
         <message>
             <source>Copied</source>
             <translation>Nakopya</translation>
+        </message>
+        <message>
+            <source>The picture couldn't be pasted</source>
+            <translation>Hindi ma-paste ang larawan</translation>
+        </message>
+        <message>
+            <source>The picture couldn't be added</source>
+            <translation>Hindi maidagdag ang larawan</translation>
         </message>
     </context>
     <context>

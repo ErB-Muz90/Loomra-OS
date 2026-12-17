@@ -357,6 +357,14 @@
             <source>Choose a picture</source>
             <translation>একটি ছবি বেছে নিন</translation>
         </message>
+        <message>
+            <source>Paste</source>
+            <translation>পেস্ট করুন</translation>
+        </message>
+        <message>
+            <source>Drop pictures here</source>
+            <translation>ছবিগুলো এখানে ছাড়ুন</translation>
+        </message>
     </context>
     <context>
         <name>Parts</name>
@@ -721,6 +729,14 @@
         <message>
             <source>Copied</source>
             <translation>কপি হয়েছে</translation>
+        </message>
+        <message>
+            <source>The picture couldn't be pasted</source>
+            <translation>ছবিটি পেস্ট করা যায়নি</translation>
+        </message>
+        <message>
+            <source>The picture couldn't be added</source>
+            <translation>ছবিটি যোগ করা যায়নি</translation>
         </message>
     </context>
     <context>

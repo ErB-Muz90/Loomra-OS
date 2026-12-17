@@ -6,7 +6,7 @@ import WildOS.UI as UI
 
 // Step 1, What happened (ReportDescribe.dc): which part, when, what went
 // wrong, whether it happens again, and screenshots: a new one taken with
-// Capture, or pictures already on the PC.
+// Capture, pictures already on the PC, or ones pasted or dropped in.
 Item {
     id: page
 
@@ -211,85 +211,152 @@ Item {
             }
         }
 
-        ColumnLayout {
+        Item {
             Layout.fillWidth: true
-            spacing: 7
+            implicitHeight: shots.implicitHeight
 
-            FieldLabel {
-                text: qsTr("Screenshots")
-            }
-            Flow {
-                Layout.fillWidth: true
-                spacing: 10
+            ColumnLayout {
+                id: shots
+                anchors.left: parent.left
+                anchors.right: parent.right
+                spacing: 7
 
-                Repeater {
-                    model: Report.screenshots
+                FieldLabel {
+                    text: qsTr("Screenshots")
+                }
+                Flow {
+                    Layout.fillWidth: true
+                    spacing: 10
 
-                    delegate: Row {
-                        id: shot
-                        required property var modelData
-                        required property int index
-                        spacing: 10
+                    Repeater {
+                        model: Report.screenshots
 
-                        Rectangle {
-                            width: 92
-                            height: 58
-                            radius: 6
-                            color: UI.Style.tone(0.08)
-                            border.width: 1
-                            border.color: Look.fieldEdge
-                            clip: true
+                        delegate: Row {
+                            id: shot
+                            required property var modelData
+                            required property int index
+                            spacing: 10
 
-                            Image {
-                                anchors.fill: parent
-                                anchors.margins: 1
-                                source: shot.modelData.url
-                                sourceSize.width: 184
-                                fillMode: Image.PreserveAspectCrop
-                                asynchronous: true
+                            Rectangle {
+                                width: 92
+                                height: 58
+                                radius: 6
+                                color: UI.Style.tone(0.08)
+                                border.width: 1
+                                border.color: Look.fieldEdge
+                                clip: true
+
+                                Image {
+                                    anchors.fill: parent
+                                    anchors.margins: 1
+                                    source: shot.modelData.url
+                                    sourceSize.width: 184
+                                    fillMode: Image.PreserveAspectCrop
+                                    asynchronous: true
+                                }
+                            }
+                            Column {
+                                anchors.verticalCenter: parent.verticalCenter
+                                spacing: 2
+
+                                UI.Label {
+                                    text: shot.modelData.label
+                                    size: 12.5
+                                }
+                                UI.LinkButton {
+                                    text: qsTr("Remove")
+                                    size: 12
+                                    onClicked: Report.removeScreenshot(shot.index)
+                                }
+                            }
+                            Item {
+                                width: 10
+                                height: 1
                             }
                         }
-                        Column {
+                    }
+
+                    Item {
+                        width: addButtons.width
+                        height: Report.screenshots.length > 0 ? 58 : addButtons.height
+
+                        Row {
+                            id: addButtons
                             anchors.verticalCenter: parent.verticalCenter
-                            spacing: 2
+                            spacing: 8
 
-                            UI.Label {
-                                text: shot.modelData.label
-                                size: 12.5
+                            ActionButton {
+                                iconName: "image-plus"
+                                text: Report.capturing ? qsTr("Waiting for Capture") : qsTr("Take a screenshot")
+                                enabled: !Report.capturing
+                                onClicked: Report.takeScreenshot()
                             }
-                            UI.LinkButton {
-                                text: qsTr("Remove")
-                                size: 12
-                                onClicked: Report.removeScreenshot(shot.index)
+                            ActionButton {
+                                iconName: "folder"
+                                text: qsTr("Choose a picture")
+                                enabled: !Report.capturing
+                                onClicked: Report.chooseScreenshotFiles(page.Window.window)
                             }
-                        }
-                        Item {
-                            width: 10
-                            height: 1
+                            ActionButton {
+                                iconName: "paste"
+                                text: qsTr("Paste")
+                                enabled: Report.canPaste && !Report.capturing
+                                onClicked: Report.pasteScreenshots()
+                            }
                         }
                     }
                 }
+            }
 
-                Item {
-                    width: addButtons.width
-                    height: Report.screenshots.length > 0 ? 58 : addButtons.height
+            // Picture files or picture data dragged here are added, as in
+            // Windows: the list lights up to say it takes them.
+            DropArea {
+                id: dropArea
+                anchors.fill: parent
+                anchors.margins: -8
+                onEntered: event => event.accepted = Report.canDrop(event.formats, event.urls)
+                onDropped: event => {
+                    let data = new ArrayBuffer(0);
+                    if (event.urls.length === 0) {
+                        const format = event.formats.find(f => f.startsWith("image/"));
+                        if (format)
+                            data = event.getDataAsArrayBuffer(format);
+                    }
+                    Report.dropScreenshots(event.urls, data);
+                    event.accept(Qt.CopyAction);
+                }
+
+                // Over the thumbnails and buttons, so the words read clearly.
+                Rectangle {
+                    anchors.fill: parent
+                    visible: dropArea.containsDrag
+                    radius: 8
+                    color: Qt.alpha(UI.Style.windowOpaque, 0.94)
+
+                    Rectangle {
+                        anchors.fill: parent
+                        radius: 8
+                        color: Qt.alpha(UI.Style.accent, 0.12)
+                        border.width: 2
+                        border.color: UI.Style.accent
+                    }
 
                     Row {
-                        id: addButtons
-                        anchors.verticalCenter: parent.verticalCenter
+                        anchors.centerIn: parent
                         spacing: 8
 
-                        ActionButton {
-                            iconName: "image-plus"
-                            text: Report.capturing ? qsTr("Waiting for Capture") : qsTr("Take a screenshot")
-                            enabled: !Report.capturing
-                            onClicked: Report.takeScreenshot()
+                        ReportIcon {
+                            anchors.verticalCenter: parent.verticalCenter
+                            name: "image-plus"
+                            size: 18
+                            color: UI.Style.accent
                         }
-                        ActionButton {
-                            iconName: "folder"
-                            text: qsTr("Choose a picture")
-                            enabled: !Report.capturing
-                            onClicked: Report.chooseScreenshotFiles(page.Window.window)
+                        UI.Label {
+                            anchors.verticalCenter: parent.verticalCenter
+                            text: qsTr("Drop pictures here")
+                            size: 14
+                            font.weight: UI.Style.weightSemiBold
+                            color: UI.Style.ink
                         }
                     }
                 }
