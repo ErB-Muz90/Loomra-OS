@@ -1,3 +1,12 @@
+wildos-settings (0.1.240) trixie; urgency=medium
+
+  * Screen lock, Notifications (quiet hours and the automatic rules),
+    Power, Power and battery advanced, Sign-in options and Typing methods
+    show a change as soon as it is made, instead of only after the page
+    is opened again.
+
+ -- Wild OS Developers <dev@wildos.io>  Thu, 17 Dec 2026 17:09:50 +0000
+
 wildos-settings (0.1.239) trixie; urgency=medium
 
   * Settings > Windows apps > Windows mode lists recent problems: each

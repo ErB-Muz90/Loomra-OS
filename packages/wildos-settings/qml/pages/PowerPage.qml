@@ -19,6 +19,9 @@ PageScroll {
 
     readonly property bool hasBattery: battery.hasInternalBatteries && battery.hasCumulative
 
+    // Bumped after each change, and read by every setting below so it is
+    // read again. A setting has to use it, not just mention it: compiled
+    // ahead of time, a bare `revision;` is dropped.
     property int revision: 0
 
     // powerdevil's own defaults, for settings nobody has changed yet.
@@ -28,7 +31,9 @@ PageScroll {
     })
 
     function screenOff(profile) {
-        revision;
+        if (revision < 0) {
+            return 0;
+        }
         if (!System.config("powerdevilrc", profile + "/Display", "TurnOffDisplayWhenIdle", true)) {
             return 0;
         }
@@ -36,7 +41,9 @@ PageScroll {
     }
 
     function sleepAfter(profile) {
-        revision;
+        if (revision < 0) {
+            return 0;
+        }
         // AutoSuspendAction 0 is "do nothing"; anything else sleeps.
         if (System.config("powerdevilrc", profile + "/SuspendAndShutdown", "AutoSuspendAction", 1) === 0) {
             return 0;
@@ -84,7 +91,9 @@ PageScroll {
     // battery. The plugged-in profile asks for balanced (powerdevilrc in
     // /etc/xdg), so it always ends when the charger goes in.
     readonly property var saverChoice: {
-        revision;
+        if (revision < 0) {
+            return "never";
+        }
         if (System.config("powerdevilrc", "Battery/Performance", "PowerProfile", "") === "power-saver") {
             return "always";
         }

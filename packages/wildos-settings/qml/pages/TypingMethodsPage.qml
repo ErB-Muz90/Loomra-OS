@@ -11,12 +11,11 @@ import WildOS.UI as UI
 PageScroll {
     id: page
 
-    // Read again whenever the list or a download changes.
-    readonly property var methods: {
-        Keyboard.layouts;
-        Keyboard.downloading;
-        return Keyboard.methods();
-    }
+    // Read again whenever the list or a download changes. Both are read as
+    // part of the value: compiled ahead of time, a line that only mentions
+    // them (`Keyboard.layouts;`) is dropped, and with it the update.
+    readonly property var methods: Keyboard.layouts.length >= 0 && (Keyboard.downloading || !Keyboard.downloading)
+        ? Keyboard.methods() : []
 
     // Each method is fetched the first time it is added; until then its
     // entry in the keyboard list types plain US English.

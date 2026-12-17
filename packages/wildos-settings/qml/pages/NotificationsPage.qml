@@ -52,10 +52,13 @@ PageScroll {
     // Quiet hours live in wildosrc; the taskbar's quick settings checks them
     // once a minute and turns do not disturb on until the end time, so it
     // still ends on time if Settings is closed.
+    // The settings read their counter as part of their value, so they are
+    // read again after a change; compiled ahead of time, a binding that
+    // only mentions it (`quietRevision;`) loses it.
     property int quietRevision: 0
-    readonly property bool quietHours: { quietRevision; return System.config("wildosrc", "QuietHours", "Enabled", false); }
-    readonly property string quietFrom: { quietRevision; return System.config("wildosrc", "QuietHours", "From", "2200"); }
-    readonly property string quietTo: { quietRevision; return System.config("wildosrc", "QuietHours", "To", "0700"); }
+    readonly property bool quietHours: quietRevision >= 0 && System.config("wildosrc", "QuietHours", "Enabled", false)
+    readonly property string quietFrom: quietRevision >= 0 ? System.config("wildosrc", "QuietHours", "From", "2200") : "2200"
+    readonly property string quietTo: quietRevision >= 0 ? System.config("wildosrc", "QuietHours", "To", "0700") : "0700"
 
     function setQuiet(key, value) {
         System.setConfig("wildosrc", "QuietHours", key, value);
@@ -65,8 +68,8 @@ PageScroll {
     // The automatic rules, on unless turned off, as on Windows. The clock
     // watches WhenFullScreen; Wild OS's game mode reads WhenGaming.
     property int rulesRevision: 0
-    readonly property bool whenGaming: { rulesRevision; return System.config("wildosrc", "DoNotDisturb", "WhenGaming", true); }
-    readonly property bool whenFullScreen: { rulesRevision; return System.config("wildosrc", "DoNotDisturb", "WhenFullScreen", true); }
+    readonly property bool whenGaming: rulesRevision >= 0 && System.config("wildosrc", "DoNotDisturb", "WhenGaming", true)
+    readonly property bool whenFullScreen: rulesRevision >= 0 && System.config("wildosrc", "DoNotDisturb", "WhenFullScreen", true)
 
     function setRule(key, on) {
         System.setConfig("wildosrc", "DoNotDisturb", key, on);

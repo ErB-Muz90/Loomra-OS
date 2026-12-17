@@ -21,6 +21,9 @@ PageScroll {
 
     readonly property bool hasBattery: battery.hasInternalBatteries && battery.hasCumulative
 
+    // Bumped after each change, and read by every setting below so it is
+    // read again. A setting has to use it, not just mention it: compiled
+    // ahead of time, a bare `revision;` is dropped.
     property int revision: 0
 
     // powerdevil's PowerButtonAction values (powerdevilenums.h).
@@ -67,12 +70,16 @@ PageScroll {
     // powerdevil's defaults (powerdevilsettingsdefaults.cpp) for keys nobody
     // has set yet.
     function lidAction(profile) {
-        revision;
+        if (revision < 0) {
+            return page.doNothing;
+        }
         return System.config("powerdevilrc", profile + "/SuspendAndShutdown", "LidAction", PowerOptions.canSuspend ? page.sleep : page.screenOff);
     }
 
     function powerButtonAction(profile) {
-        revision;
+        if (revision < 0) {
+            return page.doNothing;
+        }
         return System.config("powerdevilrc", profile + "/SuspendAndShutdown", "PowerButtonAction", page.askWhatToDo);
     }
 
@@ -88,10 +95,8 @@ PageScroll {
         revision++;
     }
 
-    readonly property bool lidWithScreen: {
-        revision;
-        return !System.config("powerdevilrc", "AC/SuspendAndShutdown", "InhibitLidActionWhenExternalMonitorPresent", true);
-    }
+    readonly property bool lidWithScreen: revision >= 0
+        && !System.config("powerdevilrc", "AC/SuspendAndShutdown", "InhibitLidActionWhenExternalMonitorPresent", true)
 
     function setLidWithScreen(on) {
         for (const profile of ["AC", "Battery", "LowBattery"]) {
@@ -105,7 +110,9 @@ PageScroll {
     readonly property var screenOffDefaults: ({ "AC": 600, "Battery": 300 })
 
     function dimAfter(profile) {
-        revision;
+        if (revision < 0) {
+            return 0;
+        }
         if (!System.config("powerdevilrc", profile + "/Display", "DimDisplayWhenIdle", true)) {
             return 0;
         }
@@ -113,7 +120,9 @@ PageScroll {
     }
 
     function screenOffAfter(profile) {
-        revision;
+        if (revision < 0) {
+            return 0;
+        }
         if (!System.config("powerdevilrc", profile + "/Display", "TurnOffDisplayWhenIdle", true)) {
             return 0;
         }
@@ -139,20 +148,16 @@ PageScroll {
     }
 
     readonly property int criticalAction: {
-        revision;
+        if (revision < 0) {
+            return page.doNothing;
+        }
         const fallback = PowerOptions.canHibernate ? page.hibernate : PowerOptions.canSuspend ? page.sleep : page.doNothing;
         return System.config("powerdevilrc", "BatteryManagement", "BatteryCriticalAction", fallback);
     }
 
-    readonly property int lowLevel: {
-        revision;
-        return System.config("powerdevilrc", "BatteryManagement", "BatteryLowLevel", 10);
-    }
+    readonly property int lowLevel: revision >= 0 ? System.config("powerdevilrc", "BatteryManagement", "BatteryLowLevel", 10) : 10
 
-    readonly property int criticalLevel: {
-        revision;
-        return System.config("powerdevilrc", "BatteryManagement", "BatteryCriticalLevel", 5);
-    }
+    readonly property int criticalLevel: revision >= 0 ? System.config("powerdevilrc", "BatteryManagement", "BatteryCriticalLevel", 5) : 5
 
     function setBattery(key, value) {
         System.setConfig("powerdevilrc", "BatteryManagement", key, value);

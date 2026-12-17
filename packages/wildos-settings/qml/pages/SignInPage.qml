@@ -23,11 +23,11 @@ PageScroll {
     // ksmserver's loginMode, as KDE's session settings write it. It saves
     // the open apps at sign-out only in restorePreviousLogout; a session
     // someone saved by hand (restoreSavedSession) also counts as on.
+    // Read again after a change: the counter is part of the value, as a
+    // bare `sessionRevision;` is dropped when the page is compiled.
     property int sessionRevision: 0
-    readonly property bool restoreApps: {
-        sessionRevision;
-        return System.config("ksmserverrc", "General", "loginMode", "restorePreviousLogout") !== "emptySession";
-    }
+    readonly property bool restoreApps: sessionRevision >= 0
+        && System.config("ksmserverrc", "General", "loginMode", "restorePreviousLogout") !== "emptySession"
 
     function setRestoreApps(on) {
         System.setConfig("ksmserverrc", "General", "loginMode", on ? "restorePreviousLogout" : "emptySession");

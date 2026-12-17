@@ -11,11 +11,14 @@ import WildOS.UI as UI
 PageScroll {
     id: page
 
+    // Each setting reads `revision` as part of its value, so it is read
+    // again after a change; compiled ahead of time, a binding that only
+    // mentions it (`revision;`) loses it.
     property int revision: 0
-    readonly property bool autoLock: { revision; return System.config("kscreenlockerrc", "Daemon", "Autolock", true); }
-    readonly property int timeout: { revision; return System.config("kscreenlockerrc", "Daemon", "Timeout", 5); }
-    readonly property bool lockOnResume: { revision; return System.config("kscreenlockerrc", "Daemon", "LockOnResume", true); }
-    readonly property int grace: { revision; return System.config("kscreenlockerrc", "Daemon", "LockGrace", 5); }
+    readonly property bool autoLock: revision >= 0 && System.config("kscreenlockerrc", "Daemon", "Autolock", true)
+    readonly property int timeout: revision >= 0 ? System.config("kscreenlockerrc", "Daemon", "Timeout", 5) : 5
+    readonly property bool lockOnResume: revision >= 0 && System.config("kscreenlockerrc", "Daemon", "LockOnResume", true)
+    readonly property int grace: revision >= 0 ? System.config("kscreenlockerrc", "Daemon", "LockGrace", 5) : 5
     readonly property var saver: Savers.ScreenSaverSettings
 
     function set(key, value) {
