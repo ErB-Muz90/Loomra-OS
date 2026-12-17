@@ -14,25 +14,23 @@ Item {
 
     // Every icon is 16 px in a 32 px button, which leaves 16 px between two
     // of them, the same as between Wi-Fi and volume. Left alone, the row put
-    // its first icon 9 px from the divider and its last 27 px from Wi-Fi
-    // (its own 8 px, the panel's 4 and Quick settings' padding). So the row
-    // starts a little further in and takes less room than it draws, its last
-    // button's empty edge lying over Quick settings' empty edge, and the gaps
-    // at both ends come out at 16 px too. The arrow is narrower than an icon
-    // and needs less of a start.
+    // its first icon 9 px from the divider, so the row starts a little
+    // further in and that gap comes out at 16 px too. The arrow is narrower
+    // than an icon and needs less of a start. The row ends where its last
+    // button does: tucked in under Quick settings' padding, that button's
+    // hover covered the pill's rounded end whenever both were lit.
     // All of it scales with the taskbar's size, 1 at Standard.
     readonly property real s: WildOS.TaskbarStyle.scale
     readonly property int cell: Math.round(32 * s)
     readonly property int lead: Math.round((tray.overflowCount > 0 ? 4 : 7) * s)
-    readonly property int overlap: Math.round(11 * s)
     // On a rail down the left or right edge the icons stack in a column.
-    // The lead and overlap above are for neighbours to the side, so here
+    // The lead above is for neighbours to the side, so here
     // every icon is simply the design's gap from the next, and half a gap
     // is kept at each end so the widgets above and below sit as far off.
     readonly property bool vertical: WildOS.TaskbarStyle.vertical
     readonly property int gap: Math.round(0.26 * WildOS.TaskbarStyle.height)
 
-    Layout.minimumWidth: vertical ? 0 : Math.max(0, row.implicitWidth + lead - overlap)
+    Layout.minimumWidth: vertical ? 0 : Math.max(0, row.implicitWidth + lead)
     Layout.preferredWidth: vertical ? -1 : Layout.minimumWidth
     Layout.maximumWidth: vertical ? Number.POSITIVE_INFINITY : Layout.minimumWidth
     Layout.minimumHeight: vertical ? row.implicitHeight + gap : Math.round(44 * s)

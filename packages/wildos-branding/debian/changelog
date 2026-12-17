@@ -1,3 +1,11 @@
+wildos-branding (0.1.225) trixie; urgency=medium
+
+  * The hover on the taskbar's arrange and phone buttons, and on the last
+    app icon in the tray, no longer covers the rounded end of Wi-Fi, sound
+    and battery beside it. Each button is now as long as its hover.
+
+ -- Wild OS Developers <dev@wildos.io>  Thu, 17 Dec 2026 18:10:00 +0000
+
 wildos-branding (0.1.224) trixie; urgency=medium
 
   * The Night light tile counts as on when the screen is warmer by day
