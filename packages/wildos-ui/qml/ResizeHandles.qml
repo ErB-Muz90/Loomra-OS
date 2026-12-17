@@ -13,6 +13,10 @@ Item {
     property int edge: 5
     property int corner: 16
 
+    // Hidden, not just disabled: Qt still shows a disabled MouseArea's
+    // cursorShape, so a maximised window had resize arrows all round the
+    // screen's edge (#239).
+    visible: active
     anchors.fill: parent
     z: 2000
 
@@ -24,7 +28,6 @@ Item {
 
     component Grip: MouseArea {
         property int edges
-        enabled: handles.active
         hoverEnabled: true
         acceptedButtons: Qt.LeftButton
         onPressed: {

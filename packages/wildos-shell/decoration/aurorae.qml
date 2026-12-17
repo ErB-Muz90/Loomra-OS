@@ -46,11 +46,14 @@ Decoration {
         // the title bar, which Aurorae gives wholly to moving, so here it is
         // just above it, at the same line. The corners take 20 px along each
         // edge (KDecoration's 2 x largeSpacing), close to Windows' own. Not
-        // on a maximised edge, where the band would lie on the next screen.
-        extendedBorders.left   = Qt.binding(function() { return decoration.client.maximizedHorizontally ? 0 : 7; });
-        extendedBorders.right  = Qt.binding(function() { return decoration.client.maximizedHorizontally ? 0 : 7; });
-        extendedBorders.top    = Qt.binding(function() { return decoration.client.maximizedVertically ? 0 : 7; });
-        extendedBorders.bottom = Qt.binding(function() { return decoration.client.maximizedVertically ? 0 : 7; });
+        // on a maximised edge, where the band would lie on the next screen,
+        // nor on the outer edges of a tiled window: as on Windows a snapped
+        // window resizes only from the edges it shares with its neighbours.
+        // effects/edges/edges.cpp leaves out the same edges.
+        extendedBorders.left   = Qt.binding(function() { return root.bandless(Qt.LeftEdge, decoration.client.maximizedHorizontally) ? 0 : 7; });
+        extendedBorders.right  = Qt.binding(function() { return root.bandless(Qt.RightEdge, decoration.client.maximizedHorizontally) ? 0 : 7; });
+        extendedBorders.top    = Qt.binding(function() { return root.bandless(Qt.TopEdge, decoration.client.maximizedVertically) ? 0 : 7; });
+        extendedBorders.bottom = Qt.binding(function() { return root.bandless(Qt.BottomEdge, decoration.client.maximizedVertically) ? 0 : 7; });
         padding.left   = auroraeTheme.paddingLeft;
         padding.right  = auroraeTheme.paddingRight;
         padding.bottom = auroraeTheme.paddingBottom;
@@ -104,6 +107,12 @@ Decoration {
             }
         }
     }
+    // adjacentScreenEdges are the screen edges KWin's tile for the window
+    // reaches (none for a window that is not tiled).
+    function bandless(edge, maximized) {
+        return maximized || (decoration.client.adjacentScreenEdges & edge) !== 0;
+    }
+
     function addMaximizedCloseFills() {
         if (!closeSvg.supportsMaximized) {
             return;

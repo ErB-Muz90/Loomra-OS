@@ -31,6 +31,70 @@ bool resizable(KWin::Window *window)
         && window->isResizable() && !window->isFullScreen();
 }
 
+// The sides of a window with no band beyond them: a maximised side, and the
+// outer sides of a tiled window, which lie along the screen's edge. As on
+// Windows a snapped window resizes only from the edges it shares with its
+// neighbours; a band beyond an outer one would lie on the next screen or
+// on the taskbar. The decoration (aurorae.qml) drops the same sides, going
+// by the tile's anchors as KWin hands them to it.
+Qt::Edges bandless(KWin::Window *window)
+{
+    Qt::Edges edges;
+    const KWin::MaximizeMode maximized = window->maximizeMode();
+    if (maximized & KWin::MaximizeHorizontal) {
+        edges |= Qt::LeftEdge | Qt::RightEdge;
+    }
+    if (maximized & KWin::MaximizeVertical) {
+        edges |= Qt::TopEdge | Qt::BottomEdge;
+    }
+    const KWin::QuickTileMode tile = window->quickTileMode();
+    if (tile == KWin::QuickTileMode(KWin::QuickTileFlag::None)) {
+        return edges;
+    }
+    if (tile & KWin::QuickTileFlag::Custom) {
+        // A tile of the layout editor's: anchored wherever it reaches the
+        // usable area's edge, short of its padding.
+        const QRectF frame = window->frameGeometry();
+        const QRectF area = KWin::workspace()->clientArea(KWin::MaximizeArea, window);
+        if (frame.left() - area.left() < band) {
+            edges |= Qt::LeftEdge;
+        }
+        if (area.right() - frame.right() < band) {
+            edges |= Qt::RightEdge;
+        }
+        if (frame.top() - area.top() < band) {
+            edges |= Qt::TopEdge;
+        }
+        if (area.bottom() - frame.bottom() < band) {
+            edges |= Qt::BottomEdge;
+        }
+        return edges;
+    }
+    // A quick tile: a half reaches both ends of its side, a quarter only
+    // the two edges of its corner.
+    const bool vertical = tile & KWin::QuickTileFlag::Vertical;
+    const bool horizontal = tile & KWin::QuickTileFlag::Horizontal;
+    if (tile & KWin::QuickTileFlag::Left) {
+        edges |= Qt::LeftEdge;
+    }
+    if (tile & KWin::QuickTileFlag::Right) {
+        edges |= Qt::RightEdge;
+    }
+    if (tile & KWin::QuickTileFlag::Top) {
+        edges |= Qt::TopEdge;
+    }
+    if (tile & KWin::QuickTileFlag::Bottom) {
+        edges |= Qt::BottomEdge;
+    }
+    if (horizontal && !vertical) {
+        edges |= Qt::TopEdge | Qt::BottomEdge;
+    }
+    if (vertical && !horizontal) {
+        edges |= Qt::LeftEdge | Qt::RightEdge;
+    }
+    return edges;
+}
+
 Qt::CursorShape shapeFor(Qt::Edges edges)
 {
     if (edges == (Qt::TopEdge | Qt::LeftEdge) || edges == (Qt::BottomEdge | Qt::RightEdge)) {
@@ -75,15 +139,17 @@ EdgesEffect::Hit EdgesEffect::hitTest(const QPointF &pos) const
             continue;
         }
         const QRectF frame = window->frameGeometry();
+        const Qt::Edges none = bandless(window);
         // A window KWin frames has its own band from the decoration on the
         // sides and the foot (wildos-shell's aurorae.qml: 7 px, none on a
-        // maximised side). Aurorae drops the top one, so above the title
-        // bar the band is drawn here as for any other window.
+        // maximised or outer tiled side). Aurorae drops the top one, so
+        // above the title bar the band is drawn here as for any other
+        // window.
         if (window->isDecorated()) {
-            const KWin::MaximizeMode mode = window->maximizeMode();
-            const qreal x = (mode & KWin::MaximizeHorizontal) ? 0 : decorationBand;
-            const qreal y = (mode & KWin::MaximizeVertical) ? 0 : decorationBand;
-            if (frame.adjusted(-x, 0, x, y).contains(pos)) {
+            const qreal left = (none & Qt::LeftEdge) ? 0 : decorationBand;
+            const qreal right = (none & Qt::RightEdge) ? 0 : decorationBand;
+            const qreal bottom = (none & Qt::BottomEdge) ? 0 : decorationBand;
+            if (frame.adjusted(-left, 0, right, bottom).contains(pos)) {
                 return {};
             }
         } else if (frame.contains(pos)) {
@@ -121,14 +187,7 @@ EdgesEffect::Hit EdgesEffect::hitTest(const QPointF &pos) const
                 edges |= Qt::RightEdge;
             }
         }
-        // A maximised side has no band: it would lie on the next screen.
-        const KWin::MaximizeMode mode = window->maximizeMode();
-        if (mode & KWin::MaximizeHorizontal) {
-            edges &= ~(Qt::LeftEdge | Qt::RightEdge);
-        }
-        if (mode & KWin::MaximizeVertical) {
-            edges &= ~(Qt::TopEdge | Qt::BottomEdge);
-        }
+        edges &= ~none;
         if (edges) {
             return {window, edges};
         }

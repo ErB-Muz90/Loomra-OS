@@ -1,3 +1,12 @@
+wildos-shell (0.1.104) trixie; urgency=medium
+
+  * A window snapped to half or a quarter of the screen resizes only from
+    the edges it shares with other windows, as on Windows. Its edges along
+    the screen's edge have no resize band, which would lie on the next
+    screen or on the taskbar.
+
+ -- Wild OS Developers <dev@wildos.io>  Thu, 17 Dec 2026 17:02:28 +0000
+
 wildos-shell (0.1.103) trixie; urgency=medium
 
   * A hot corner, or a shortcut chosen in Settings > Keyboard > Keyboard

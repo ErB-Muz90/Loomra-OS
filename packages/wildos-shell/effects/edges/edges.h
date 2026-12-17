@@ -36,8 +36,8 @@ namespace WildOS
 // would. Windows KWin frames get their band from the decoration, except
 // above the title bar: Aurorae keeps no resize border on the top edge, so
 // this effect draws that one too. Anything above the window at that point
-// (another window, a menu, the taskbar) keeps the pointer, and a maximised
-// side has no band.
+// (another window, a menu, the taskbar) keeps the pointer, and neither a
+// maximised side nor the outer side of a tiled window has a band.
 class EdgesEffect : public KWin::Effect, public KWin::InputEventFilter
 {
     Q_OBJECT
