@@ -1,3 +1,14 @@
+wildos-edgewidgets (0.1.21) trixie; urgency=medium
+
+  * Desktop widgets are translated into every language Wild OS offers,
+    and the Calendar, Clock and Weather widgets name days and months in
+    the display language chosen in Settings.
+  * The Calendar widget no longer lists tomorrow's all-day events as
+    today's.
+  * The taskbar clock's calendar can list a day's events from Calendar.
+
+ -- Wild OS Developers <dev@wildos.io>  Thu, 17 Dec 2026 12:02:13 +0000
+
 wildos-edgewidgets (0.1.20) trixie; urgency=medium
 
   * Searching for a weather place stops showing Searching after ten

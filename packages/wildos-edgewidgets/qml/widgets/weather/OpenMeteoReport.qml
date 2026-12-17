@@ -1,4 +1,5 @@
 import QtQuick
+import org.wildos.edgewidgets
 
 // Weather by coordinates from Open-Meteo, for places Plasma's providers
 // don't know (Vietnam's districts and wards, VietnamPlaces). Plasma's weather
@@ -116,7 +117,7 @@ Item {
         for (let i = 0; i < daily.time.length; ++i) {
             const day = describe(Number(daily.weather_code[i]), true);
             const date = new Date(daily.time[i] + "T12:00:00");
-            const name = i === 0 ? qsTr("Today") : Qt.locale().dayName(date.getDay(), Locale.ShortFormat);
+            const name = i === 0 ? qsTr("Today") : EdgeLocale.dayName(date.getDay(), Locale.ShortFormat);
             const chance = daily.precipitation_probability_max[i];
             result["Short Forecast Day " + i] = [name, day.icon, day.text || "N/A",
                 daily.temperature_2m_max[i], daily.temperature_2m_min[i],

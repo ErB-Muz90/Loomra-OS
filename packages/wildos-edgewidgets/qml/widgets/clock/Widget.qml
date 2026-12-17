@@ -88,7 +88,7 @@ EdgeWidget {
             width: parent.width
             size: widget.subSize
             color: UI.Style.inkMuted
-            text: Qt.locale().toString(widget.now, widget.dateFormat)
+            text: EdgeLocale.date(widget.now, widget.dateFormat)
         }
 
         Row {

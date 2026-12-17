@@ -24,7 +24,7 @@ qt_add_library(wildos-edgewidgets SHARED)
 set_target_properties(wildos-edgewidgets PROPERTIES OUTPUT_NAME wildos-edgewidgets-core)
 
 file(GLOB CORE_QML RELATIVE ${CMAKE_CURRENT_SOURCE_DIR} qml/core/*.qml)
-set_source_files_properties(qml/core/EdgeMetrics.qml PROPERTIES QT_QML_SINGLETON_TYPE TRUE)
+set_source_files_properties(qml/core/EdgeMetrics.qml qml/core/EdgeLocale.qml PROPERTIES QT_QML_SINGLETON_TYPE TRUE)
 
 # Each widget folder holds a Widget.qml, so the files are compiled into the
 # module but kept out of its qmldir, where the names would clash. The core
@@ -88,6 +88,25 @@ set_target_properties(wildos-session-edgewidgets PROPERTIES
     OUTPUT_NAME edgewidgets PREFIX ""
     INSTALL_RPATH ${CMAKE_INSTALL_FULL_LIBDIR}/wildos)
 install(TARGETS wildos-session-edgewidgets LIBRARY DESTINATION ${CMAKE_INSTALL_LIBDIR}/wildos-session)
+
+# The Calendar widget's reader of a day's events, also as a QML plugin of
+# its own (org.wildos.calendarevents) for the taskbar clock's calendar in
+# plasmashell, which can't load the core library's module.
+find_package(PkgConfig REQUIRED)
+pkg_check_modules(EVENTS_ECAL REQUIRED IMPORTED_TARGET libecal-2.0)
+pkg_check_modules(EVENTS_EDS REQUIRED IMPORTED_TARGET libedataserver-1.2)
+qt_add_qml_module(wildos-calendarevents
+    URI org.wildos.calendarevents
+    VERSION 1.0
+    PLUGIN_TARGET wildos-calendarevents
+    OUTPUT_DIRECTORY ${CMAKE_CURRENT_BINARY_DIR}/org/wildos/calendarevents
+    SOURCES src/apps/todayevents.cpp src/apps/todayevents.h
+)
+target_include_directories(wildos-calendarevents PRIVATE ${CMAKE_CURRENT_SOURCE_DIR}/src/apps)
+target_link_libraries(wildos-calendarevents PRIVATE Qt6::Core Qt6::Qml PkgConfig::EVENTS_ECAL PkgConfig::EVENTS_EDS)
+set(EVENTS_QML_DIR ${QT6_INSTALL_QML}/org/wildos/calendarevents)
+install(TARGETS wildos-calendarevents LIBRARY DESTINATION ${EVENTS_QML_DIR})
+install(FILES ${CMAKE_CURRENT_BINARY_DIR}/org/wildos/calendarevents/qmldir DESTINATION ${EVENTS_QML_DIR})
 
 # Settings starts and stops this unit when widgets are switched, and the
 # D-Bus activation file names it; both now ask wildos-session's part.

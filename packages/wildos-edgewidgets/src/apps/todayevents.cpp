@@ -5,6 +5,8 @@
 #include "todayevents.h"
 
 #include <QCoreApplication>
+#include <QDir>
+#include <QFile>
 #include <QPointer>
 #include <QProcess>
 #include <QSet>
@@ -98,13 +100,67 @@ TodayEvents::TodayEvents(QObject *parent)
     m_midnight.setSingleShot(true);
     connect(&m_midnight, &QTimer::timeout, this, &TodayEvents::newDay);
     armMidnight();
+}
 
-    if (!available()) {
+void TodayEvents::componentComplete()
+{
+    if (m_started) {
+        return;
+    }
+    m_started = true;
+    if (!available() || (m_onlyIfUsed && !calendarUsed())) {
+        // Nothing to wait for: there is nothing on the day.
+        m_ready = true;
+        Q_EMIT eventsChanged();
         return;
     }
     m_cancel = g_cancellable_new();
     // Starts the calendar service on the session bus if it isn't running.
     e_source_registry_new(m_cancel, &TodayEvents::onRegistryReady, new Pending{this, {}});
+}
+
+// An account or calendar added in Calendar leaves a .source file (the
+// service writes system-proxy.source by itself the first time it runs);
+// events in the calendar every PC has are kept in its calendar.ics.
+bool TodayEvents::calendarUsed()
+{
+    const QString config = QStandardPaths::writableLocation(QStandardPaths::GenericConfigLocation);
+    const QString data = QStandardPaths::writableLocation(QStandardPaths::GenericDataLocation);
+    const QStringList sources = QDir(config + QStringLiteral("/evolution/sources")).entryList({QStringLiteral("*.source")}, QDir::Files);
+    if (std::any_of(sources.cbegin(), sources.cend(), [](const QString &name) {
+            return name != QLatin1String("system-proxy.source");
+        })) {
+        return true;
+    }
+    QFile ics(data + QStringLiteral("/evolution/calendar/system/calendar.ics"));
+    return ics.open(QIODevice::ReadOnly) && ics.readAll().contains("BEGIN:VEVENT");
+}
+
+void TodayEvents::setDay(const QDate &day)
+{
+    m_followToday = !day.isValid() || day == QDate::currentDate();
+    showDay(day.isValid() ? day : QDate::currentDate());
+}
+
+void TodayEvents::showDay(const QDate &day)
+{
+    if (day == m_day) {
+        return;
+    }
+    m_day = day;
+    // What was fetched is another day's; nothing shows until this one's
+    // are in, rather than the wrong day's for a moment.
+    m_perCalendar.clear();
+    m_events.clear();
+    if (!m_registry) {
+        // Set before the calendar service answered: the first fetch takes
+        // this day.
+        return;
+    }
+    for (auto it = m_clients.cbegin(); it != m_clients.cend(); ++it) {
+        startView(it.key());
+    }
+    fetch();
 }
 
 TodayEvents::~TodayEvents()
@@ -340,6 +396,13 @@ void TodayEvents::fetch()
             const time_t end = QDateTime(day.addDays(1), QTime(0, 0)).toSecsSinceEpoch();
             e_cal_client_generate_instances_sync(client, start, end, nullptr, &addInstance, context.get());
             g_object_unref(client);
+            // The service also hands back what only touches the range's
+            // ends, such as an all-day event that starts the next morning.
+            const QDateTime from(day, QTime(0, 0));
+            const QDateTime to(day.addDays(1), QTime(0, 0));
+            context->out.removeIf([&](const TodayEvents::Instance &i) {
+                return i.start >= to || (i.end <= from && !(i.start == i.end && i.start == from));
+            });
             QMetaObject::invokeMethod(QCoreApplication::instance(), [self, context, generation]() {
                 if (!self || generation != self->m_generation || !self->m_clients.value(context->calendarUid)) {
                     return;
@@ -399,12 +462,8 @@ void TodayEvents::armMidnight()
 void TodayEvents::newDay()
 {
     // The timer can fire early after a suspend; the date decides.
-    if (QDate::currentDate() != m_day) {
-        m_day = QDate::currentDate();
-        for (auto it = m_clients.cbegin(); it != m_clients.cend(); ++it) {
-            startView(it.key());
-        }
-        fetch();
+    if (m_followToday && QDate::currentDate() != m_day) {
+        showDay(QDate::currentDate());
     }
     armMidnight();
 }

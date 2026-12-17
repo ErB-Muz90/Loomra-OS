@@ -83,7 +83,7 @@ EdgeWidget {
                 UI.Label {
                     size: 13
                     font.weight: UI.Style.weightMedium
-                    text: Qt.locale().dayName(widget.now.getDay(), Locale.LongFormat)
+                    text: EdgeLocale.dayName(widget.now.getDay(), Locale.LongFormat)
                 }
                 UI.Label {
                     size: widget.subSize
@@ -133,7 +133,7 @@ EdgeWidget {
                     width: parent.width
                     size: 13
                     font.weight: UI.Style.weightMedium
-                    text: Qt.locale().dayName(widget.now.getDay(), Locale.LongFormat)
+                    text: EdgeLocale.dayName(widget.now.getDay(), Locale.LongFormat)
                 }
                 UI.Label {
                     width: parent.width
