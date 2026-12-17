@@ -1,3 +1,13 @@
+wildos-shell (0.1.106) trixie; urgency=medium
+
+  * Apps closed during a session no longer open again at the next start
+    after a power cut or a forced shutdown (#252). With "Restart my apps
+    when I sign back in" on, the list of apps to restart is kept to the
+    ones open now, so after any kind of shutdown only the apps that were
+    open at the end come back.
+
+ -- Wild OS Developers <dev@wildos.io>  Thu, 17 Dec 2026 20:20:44 +0000
+
 wildos-shell (0.1.105) trixie; urgency=medium
 
   * Start's list of recent files leaves out files that have been deleted,
