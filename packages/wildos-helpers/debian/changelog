@@ -1,3 +1,9 @@
+wildos-helpers (0.1.3) trixie; urgency=medium
+
+  * The game launcher offer keeps watching after an update (#250).
+
+ -- Wild OS Developers <dev@wildos.io>  Thu, 17 Dec 2026 21:30:00 +0000
+
 wildos-helpers (0.1.2) trixie; urgency=medium
 
   * The USB lock lets security keys added in Settings through while the

@@ -1,6 +1,11 @@
 [Unit]
 Description=Wild OS install progress
 Documentation=https://help.wildos.io
+# A download writes many files in apt's partial folder, and each change
+# starts this again; without this, systemd's default limit (5
+# starts in 10 s) fails it and its path unit stops watching for the
+# rest of the session.
+StartLimitIntervalSec=0
 
 [Service]
 Type=dbus

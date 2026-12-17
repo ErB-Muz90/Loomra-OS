@@ -1,3 +1,10 @@
+wildos-installs (0.1.1) trixie; urgency=medium
+
+  * Install progress keeps starting during long downloads instead of hitting
+    systemd's start limit (#250).
+
+ -- Wild OS Developers <dev@wildos.io>  Thu, 17 Dec 2026 21:30:00 +0000
+
 wildos-installs (0.1.0) trixie; urgency=medium
 
   * New: a service that follows every install on the PC (the Store,

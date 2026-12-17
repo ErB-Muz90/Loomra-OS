@@ -4,6 +4,11 @@ Documentation=file:///usr/libexec/wildos/wildos-game-launchers
 PartOf=graphical-session.target
 After=graphical-session.target wildos-dialogs.service
 ConditionUser=!@system
+# An update rewrites dozens of files in the watched folders, and each
+# change starts this again; without this, systemd's default limit (5
+# starts in 10 s) fails it and its path unit stops watching for the
+# rest of the session.
+StartLimitIntervalSec=0
 
 [Service]
 Type=oneshot
