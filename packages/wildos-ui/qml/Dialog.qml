@@ -23,10 +23,10 @@ import QtQuick.Window
 // dialog; the text of a warning or an error can also be selected, and each
 // one shown is kept in a list Settings can show later (MessageLog).
 //
-// size "medium" (440 wide, 24 padding, 18px title, 13px text, 36px
-// buttons) is for confirmations inside an app; "large" (640 wide, 30 / 32
-// padding, 22px title, 14px text, 40px buttons on a footer band) is the
-// WinApp install dialog and other system prompts.
+// size "medium" (at least 440 wide, 24 padding, 18px title, 13px text,
+// 36px buttons) is for confirmations inside an app; "large" (at least 640
+// wide, 30 / 32 padding, 22px title, 14px text, 40px buttons on a footer
+// band) is the WinApp install dialog and other system prompts.
 T.Dialog {
     id: control
 
@@ -138,7 +138,14 @@ T.Dialog {
 
     parent: T.Overlay.overlay
     anchors.centerIn: parent
-    width: Math.min(large ? 640 : 440, parent ? parent.width - 48 : 640)
+    // 440 or 640 wide unless something in it can't be narrower (a row of
+    // links or buttons that doesn't wrap, in a language with longer words
+    // than English), then as wide as that needs, up to a limit and 24px
+    // clear of the window's edges. Content laid out wider than the card
+    // spills over its edge (#242).
+    readonly property real contentNeed: Math.max(column.Layout.minimumWidth, buttonRow.implicitWidth)
+    width: Math.min(Math.max(large ? 640 : 440, Math.ceil(contentNeed) + leftPadding + rightPadding),
+        large ? 800 : 600, parent ? parent.width - 48 : 800)
     implicitHeight: implicitContentHeight + topPadding + bottomPadding
     modal: true
     focus: true
@@ -175,6 +182,7 @@ T.Dialog {
     }
 
     contentItem: ColumnLayout {
+        id: column
         spacing: control.large ? 18 : 12
         focus: true
         Keys.onReturnPressed: event => control.pressDefault(event)

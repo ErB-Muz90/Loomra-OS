@@ -1,3 +1,13 @@
+wildos-ui (0.1.63) trixie; urgency=medium
+
+  * A dialog is as wide as what's in it needs. It was always 440 (or 640)
+    wide, so a row that can't wrap, such as two links in Italian, was laid
+    out wider than the card and spilled past its right edge along with the
+    buttons. It now grows to fit, up to 600 (800 for large ones) and 24px
+    clear of the window's edges (#242).
+
+ -- Wild OS Developers <dev@wildos.io>  Thu, 17 Dec 2026 17:26:36 +0000
+
 wildos-ui (0.1.62) trixie; urgency=medium
 
   * A maximised or full screen Wild OS app no longer shows resize arrows

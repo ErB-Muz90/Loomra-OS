@@ -94,10 +94,12 @@ UI.Dialog {
             }
         }
 
-        RowLayout {
+        // Wraps rather than widening the dialog when the two don't fit on
+        // one line, as in Italian.
+        Flow {
             Layout.fillWidth: true
             Layout.topMargin: 6
-            spacing: 16
+            spacing: 8
 
             UI.LinkButton {
                 text: qsTr("Show the report in its folder")
