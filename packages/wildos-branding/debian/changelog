@@ -3,6 +3,8 @@ wildos-branding (0.1.225) trixie; urgency=medium
   * The hover on the taskbar's arrange and phone buttons, and on the last
     app icon in the tray, no longer covers the rounded end of Wi-Fi, sound
     and battery beside it. Each button is now as long as its hover.
+  * A notification pop-up shows its cross as soon as the pointer is
+    anywhere on it, including its edges, as on Windows.
 
  -- Wild OS Developers <dev@wildos.io>  Thu, 17 Dec 2026 18:10:00 +0000
 

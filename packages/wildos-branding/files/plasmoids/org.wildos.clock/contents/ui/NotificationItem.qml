@@ -25,6 +25,9 @@ CardButton {
     // The model row goes away a moment before this item does.
     readonly property var n: notification ? notification : ({})
     property bool toast: false
+    // The pointer is on the pop-up around it, whose margins are outside
+    // this item, so its cross shows as soon as the pop-up is pointed at.
+    property bool cardHovered: false
     property real now: Date.now()
     // Toasts draw a 24px icon (Overlays.dc), the list 20px (Flyouts.dc).
     readonly property int iconSize: toast ? 24 : 20
@@ -160,7 +163,7 @@ CardButton {
     // or the keyboard is on the card. A copy's pop-up has it in its title bar.
     CardButton {
         id: closeButton
-        visible: item.canClose && (hover.hovered || item.keyboardInside)
+        visible: item.canClose && (hover.hovered || item.cardHovered || item.keyboardInside)
         x: item.width - width - (item.toast ? 0 : 14)
         y: item.toast ? (item.runningJob ? 6 : 0) : 15
         z: 1

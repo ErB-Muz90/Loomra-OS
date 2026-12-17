@@ -325,6 +325,7 @@ Item {
                     y: 14
                     width: toast.width - 32
                     toast: true
+                    cardHovered: hover.hovered
                     notification: toast.model
                     onDefaultActionInvoked: toasts.clock.invokeDefault(popups, popups.index(toast.index, 0), !!toast.model.resident)
                     onActionInvoked: name => toasts.clock.invokeAction(popups, popups.index(toast.index, 0), name, !!toast.model.resident)
