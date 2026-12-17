@@ -21,17 +21,24 @@ KConfigGroup settings()
     return KSharedConfig::openConfig(QStringLiteral("wildosclipboardrc"))->group(QStringLiteral("Emoji"));
 }
 
-// Long enough for KWin to hand the keyboard back to the app before the
-// keys arrive. A picture of the panel stays on the screen meanwhile.
+// After a clipboard item: long enough for KWin to hand the keyboard back
+// to the app once the panel has gone.
 constexpr int focusReturnDelay = 160;
+// After an emoji: the panel has seen the keyboard go to the app; the app
+// has seen it arrive by the time the keys follow.
+constexpr int lentDelay = 30;
+// The keyboard never went anywhere: there is no app to type into, the
+// desktop was in front.
+constexpr int noAppDelay = 500;
 // The app reads the clipboard when it gets Ctrl+V; give it time before
 // the earlier contents go back.
 constexpr int restoreDelay = 700;
 // Between two emoji picked in quick succession: the app has the keyboard
 // already, and only has to have read the clipboard.
 constexpr int nextDelay = 60;
-// After the last one, before the panel comes back: the keys have gone by
-// then, and the app reads the clipboard whether or not it has the keyboard.
+// After the last one, before the panel takes the keyboard back: the keys
+// have gone by then, and the app reads the clipboard whether or not it has
+// the keyboard.
 constexpr int takeBackDelay = 40;
 
 QMimeData *copyOf(const QMimeData *source)
@@ -73,6 +80,10 @@ PanelApp::PanelApp(QObject *parent)
     connect(m_takeBack, &QTimer::timeout, this, [this] {
         setTyping(false);
     });
+    m_noApp = new QTimer(this);
+    m_noApp->setSingleShot(true);
+    m_noApp->setInterval(noAppDelay);
+    connect(m_noApp, &QTimer::timeout, this, &PanelApp::giveUp);
 }
 
 PanelApp::~PanelApp()
@@ -104,9 +115,12 @@ void PanelApp::setShown(bool shown)
     if (shown) {
         ++m_opened;
     } else {
-        // Closed while lending the keyboard: nothing to take back.
+        // Closed while lending the keyboard: nothing to take back. An
+        // emoji on its way still goes in, the app has the keyboard anyway.
         m_takeBack->stop();
-        setTyping(false);
+        if (!m_busy) {
+            setTyping(false);
+        }
     }
     Q_EMIT shownChanged();
 }
@@ -117,6 +131,10 @@ void PanelApp::setTyping(bool typing)
         return;
     }
     m_typing = typing;
+    if (!typing) {
+        m_lent = false;
+        m_noApp->stop();
+    }
     Q_EMIT typingChanged();
 }
 
@@ -201,6 +219,7 @@ void PanelApp::typeNext()
     }
     m_busy = true;
     const Typed next = m_queue.takeFirst();
+    m_pendingTerminal = next.terminal;
 
     auto *clipboard = KSystemClipboard::instance();
     if (!m_before) {
@@ -213,24 +232,57 @@ void PanelApp::typeNext()
     mime->setData(QStringLiteral("x-kde-passwordManagerHint"), QByteArrayLiteral("secret"));
     clipboard->setMimeData(mime, QClipboard::Clipboard);
 
-    // The first has to wait for the app to get the keyboard.
-    const int wait = m_typing ? nextDelay : focusReturnDelay;
     m_takeBack->stop();
+    if (m_lent) {
+        QTimer::singleShot(nextDelay, this, &PanelApp::pasteNext);
+        return;
+    }
+    // The panel hands the keyboard to the app and says so (keyboardLent).
+    m_noApp->start();
     setTyping(true);
-    QTimer::singleShot(wait, this, [this, terminal = next.terminal] {
-        m_keyboard->paste(terminal);
-        QTimer::singleShot(nextDelay, this, [this] {
-            m_busy = false;
-            if (!m_queue.isEmpty()) {
-                typeNext();
-                return;
-            }
-            m_restore->start();
-            if (m_shown) {
-                m_takeBack->start();
-            }
-        });
+}
+
+void PanelApp::keyboardLent()
+{
+    if (!m_busy || m_lent) {
+        return;
+    }
+    m_lent = true;
+    m_noApp->stop();
+    QTimer::singleShot(lentDelay, this, &PanelApp::pasteNext);
+}
+
+void PanelApp::pasteNext()
+{
+    if (!m_busy) {
+        return;
+    }
+    m_keyboard->paste(m_pendingTerminal);
+    QTimer::singleShot(nextDelay, this, [this] {
+        m_busy = false;
+        if (!m_queue.isEmpty()) {
+            typeNext();
+            return;
+        }
+        m_restore->start();
+        if (m_shown) {
+            m_takeBack->start();
+        } else {
+            setTyping(false);
+        }
     });
+}
+
+void PanelApp::giveUp()
+{
+    // Nothing to type into: what was picked stays on the clipboard to
+    // paste by hand, as when nothing can press Ctrl+V for us.
+    m_queue.clear();
+    m_busy = false;
+    m_restore->stop();
+    delete m_before;
+    m_before = nullptr;
+    setTyping(false);
 }
 
 void PanelApp::copyText(const QString &text)

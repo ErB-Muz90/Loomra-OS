@@ -1,3 +1,11 @@
+wildos-overlays (0.1.21) trixie; urgency=medium
+
+  * The emoji panel stays steady while you pick emoji: each one goes into
+    the app you were typing in without the panel vanishing and sliding back
+    in.
+
+ -- Wild OS Developers <dev@wildos.io>  Thu, 17 Dec 2026 21:46:24 +0000
+
 wildos-overlays (0.1.20) trixie; urgency=medium
 
   * The clipboard tells the phone link which copies were passwords, so they

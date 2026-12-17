@@ -6,6 +6,7 @@
 #include <QEvent>
 #include <QGuiApplication>
 #include <QPlatformSurfaceEvent>
+#include <QQuickWindow>
 #include <QScreen>
 
 OverlayPlacement::OverlayPlacement(QObject *parent)
@@ -105,6 +106,17 @@ void OverlayPlacement::setLayer(Layer value)
 void OverlayPlacement::setKeyboard(Keyboard value)
 {
     SETTER(keyboard, m_keyboard)
+    // A layer surface takes a new keyboard setting with its next frame, and
+    // a window that has not changed draws none, so one is asked for. This
+    // is how a shown surface gives the keyboard away and takes it back
+    // without being hidden and shown again.
+    if (wayland() && m_window && m_window->isVisible()) {
+        if (auto *quick = qobject_cast<QQuickWindow *>(m_window)) {
+            quick->update();
+        } else {
+            m_window->requestUpdate();
+        }
+    }
 }
 
 void OverlayPlacement::setScope(const QString &value)

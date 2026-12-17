@@ -17,8 +17,8 @@ class QTimer;
 // in the same way without staying on the clipboard or in its history: what
 // was copied before comes back a moment later. The panel closes after a
 // clipboard item, as Windows' does, and stays open after an emoji or a
-// symbol so several can go in: it steps off the screen for the moment the
-// keys take, which is what gives the app the keyboard, and comes back.
+// symbol so several can go in: it stays on the screen and only lends the
+// keyboard back to the app for the moment the keys take.
 class PanelApp : public QObject
 {
     Q_OBJECT
@@ -30,7 +30,7 @@ class PanelApp : public QObject
     Q_PROPERTY(int skinTone READ skinTone WRITE setSkinTone NOTIFY skinToneChanged)
     Q_PROPERTY(int opened READ opened NOTIFY shownChanged)
     Q_PROPERTY(QString home READ home CONSTANT)
-    // The panel is off the screen for a moment so the app has the keyboard.
+    // The panel has lent the keyboard to the app for a moment.
     Q_PROPERTY(bool typing READ typing NOTIFY typingChanged)
 
 public:
@@ -62,6 +62,8 @@ public:
     Q_INVOKABLE void pasteIntoApp(bool terminal);
     // An emoji or symbol, typed into the app through the clipboard.
     Q_INVOKABLE void typeText(const QString &text, bool terminal);
+    // The app has the keyboard now, so the keys can go.
+    Q_INVOKABLE void keyboardLent();
     Q_INVOKABLE void addRecentEmoji(const QString &emoji);
     Q_INVOKABLE void copyText(const QString &text);
     // After the history has gone: what is on the clipboard and the
@@ -79,6 +81,8 @@ Q_SIGNALS:
 private:
     void setTyping(bool typing);
     void typeNext();
+    void pasteNext();
+    void giveUp();
 
     // Emoji picked faster than they can be typed wait their turn.
     struct Typed {
@@ -88,11 +92,15 @@ private:
     QList<Typed> m_queue;
     bool m_typing = false;
     bool m_busy = false;
+    // The app has the keyboard, so further emoji need not wait for it.
+    bool m_lent = false;
+    bool m_pendingTerminal = false;
     // What was on the clipboard before the first of them, put back once
     // the last has gone in.
     QMimeData *m_before = nullptr;
     QTimer *m_restore = nullptr;
     QTimer *m_takeBack = nullptr;
+    QTimer *m_noApp = nullptr;
     bool m_shown = false;
     QString m_tab = QStringLiteral("clipboard");
     QStringList m_recent;

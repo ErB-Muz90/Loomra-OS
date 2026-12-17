@@ -19,21 +19,29 @@ Window {
 
     readonly property bool clipboardTab: PanelApp.tab === "clipboard"
     property bool wasActive: false
-    // The panel is out of the way for the moment an emoji takes to go into
-    // the app, or has just come back. KWin gives the keyboard to the app
-    // only once the panel is off the screen, whatever the panel asks for.
-    property bool stepping: false
+    // The panel has lent the keyboard to the app for an emoji to go in. It
+    // stays on the screen meanwhile: hiding it and showing it again played
+    // its opening slide with every emoji.
+    property bool lending: false
 
-    // The app in front, for "· Files" under what it copied and to paste
-    // into terminals with Ctrl+Shift+V.
-    readonly property string activeApp: tasks.activeTask.valid
-        ? String(tasks.data(tasks.activeTask, TaskManager.AbstractTasksModel.AppName) || "") : ""
+    // The app that was in front when the panel opened: emoji go into it,
+    // and it is the app named under what it copied.
+    property var target: null
+    readonly property var appTask: target && target.valid ? target : tasks.activeTask
+    readonly property string activeApp: appTask.valid
+        ? String(tasks.data(appTask, TaskManager.AbstractTasksModel.AppName) || "") : ""
+    // Terminals paste with Ctrl+Shift+V.
     readonly property bool activeIsTerminal: {
-        if (!tasks.activeTask.valid) {
+        if (!appTask.valid) {
             return false;
         }
-        const id = String(tasks.data(tasks.activeTask, TaskManager.AbstractTasksModel.AppId) || "").toLowerCase();
+        const id = String(tasks.data(appTask, TaskManager.AbstractTasksModel.AppId) || "").toLowerCase();
         return id.indexOf("terminal") >= 0 || id.indexOf("konsole") >= 0 || id.indexOf("alacritty") >= 0 || id.indexOf("kitty") >= 0;
+    }
+
+    function sameTask(a: var, b: var): bool {
+        return a && b && a.valid && b.valid
+            && String(tasks.data(a, TaskManager.AbstractTasksModel.WinIdList)) === String(tasks.data(b, TaskManager.AbstractTasksModel.WinIdList));
     }
 
     width: 380
@@ -59,8 +67,7 @@ Window {
         marginBottom: (WildOS.TaskbarStyle.floating ? 76 : 52) + 14
         layer: OverlayPlacement.Overlay
         keyboard: OverlayPlacement.OnDemand
-        // Coming back after an emoji went in, it is simply there again.
-        slideFrom: UI.Style.reducedMotion || panel.stepping ? OverlayPlacement.NoEdge : OverlayPlacement.Bottom
+        slideFrom: UI.Style.reducedMotion ? OverlayPlacement.NoEdge : OverlayPlacement.Bottom
         scope: "wildos-clipboard"
     }
 
@@ -74,12 +81,17 @@ Window {
         target: PanelApp
         function onShownChanged() {
             if (PanelApp.shown) {
+                panel.target = tasks.activeTask.valid ? tasks.makePersistentModelIndex(tasks.activeTask.row) : null;
+                panel.lending = false;
+                placement.keyboard = OverlayPlacement.OnDemand;
                 panel.wasActive = false;
                 panel.visible = true;
                 panel.requestActivate();
                 pages.focusCurrent();
             } else {
                 panel.visible = false;
+                panel.lending = false;
+                placement.keyboard = OverlayPlacement.OnDemand;
             }
         }
     }
@@ -87,6 +99,8 @@ Window {
     onActiveChanged: {
         if (active) {
             wasActive = true;
+        } else if (lending || PanelApp.typing) {
+            PanelApp.keyboardLent();
         } else if (wasActive && visible) {
             PanelApp.shown = false;
         }
@@ -96,137 +110,34 @@ Window {
         target: PanelApp
         function onTypingChanged() {
             if (PanelApp.typing) {
-                panel.stepping = true;
-                // A picture of the panel takes its place first, so it never
-                // seems to blink, however fast emoji are picked.
-                const grabbing = panel.contentItem.grabToImage(result => {
-                    if (PanelApp.typing) {
-                        standIn.show(result);
-                    }
-                });
-                if (grabbing) {
-                    standInLate.restart();
-                } else {
-                    panel.visible = false;
+                // A layer surface that stops asking for the keyboard keeps
+                // it until another window is activated, so the app is.
+                panel.lending = true;
+                placement.keyboard = OverlayPlacement.NoKeyboard;
+                if (panel.target && panel.target.valid) {
+                    tasks.requestActivate(panel.target);
                 }
-            } else if (PanelApp.shown) {
-                // Back where it was, search and place in the list included.
+                if (!panel.active) {
+                    PanelApp.keyboardLent();
+                }
+            } else if (panel.lending) {
+                panel.lending = false;
+                if (!PanelApp.shown) {
+                    return;
+                }
+                // Another window was clicked meanwhile: the panel closes, as
+                // it does when it has the keyboard.
+                if (tasks.activeTask.valid && panel.target && !panel.sameTask(tasks.activeTask, panel.target)) {
+                    PanelApp.shown = false;
+                    return;
+                }
+                // KWin hands the keyboard straight back to a shown panel
+                // that asks for it again; search and place in the list are
+                // as they were.
                 panel.wasActive = false;
-                panel.visible = true;
+                placement.keyboard = OverlayPlacement.OnDemand;
                 panel.requestActivate();
-                standIn.dropAfterPanel = true;
-                settled.restart();
-            } else {
-                panel.stepping = false;
-                standIn.drop();
             }
-        }
-    }
-    Timer {
-        id: settled
-        interval: 400
-        onTriggered: panel.stepping = false
-    }
-
-    onFrameSwapped: {
-        if (standIn.dropAfterPanel) {
-            standIn.dropAfterPanel = false;
-            // The compositor shows the panel a frame after Qt has drawn it.
-            dropLater.restart();
-        }
-    }
-    // The app only gets the keyboard once the panel is gone, so it goes
-    // in time even if its picture is slow to come.
-    Timer {
-        id: standInLate
-        interval: 80
-        onTriggered: panel.visible = false
-    }
-    Timer {
-        id: dropLater
-        interval: 50
-        onTriggered: standIn.drop()
-    }
-
-    // Stands in for the panel while it is off the screen so the app can take
-    // the keyboard. It never asks for the keyboard itself, like the volume
-    // pop-up, so KWin hands it straight back to the app. Clicks on it go
-    // nowhere, rather than into the app underneath.
-    readonly property Window standIn: Window {
-        id: standIn
-
-        property var shot: null
-        property bool hidePanel: false
-        property bool dropAfterPanel: false
-
-        function show(result): void {
-            shot = result;
-            shotImage.source = result.url;
-            if (shotImage.status === Image.Ready) {
-                reveal();
-            }
-        }
-        function reveal(): void {
-            hidePanel = true;
-            visible = true;
-        }
-        function drop(): void {
-            standInLate.stop();
-            dropLater.stop();
-            dropAfterPanel = false;
-            hidePanel = false;
-            visible = false;
-            shotImage.source = "";
-            shot = null;
-        }
-
-        width: panel.width
-        height: panel.height
-        color: "transparent"
-        flags: Qt.FramelessWindowHint | Qt.WindowStaysOnTopHint | Qt.WindowDoesNotAcceptFocus | (placement.wayland ? 0 : Qt.Tool)
-        title: panel.title
-        visible: false
-
-        onFrameSwapped: {
-            if (hidePanel) {
-                hidePanel = false;
-                standInLate.stop();
-                panel.visible = false;
-            }
-        }
-
-        OverlayPlacement {
-            window: standIn
-            edges: placement.edges
-            marginRight: placement.marginRight
-            fromScreenEdge: placement.fromScreenEdge
-            marginBottom: placement.marginBottom
-            layer: OverlayPlacement.Overlay
-            keyboard: OverlayPlacement.NoKeyboard
-            slideFrom: OverlayPlacement.NoEdge
-            scope: "wildos-clipboard-standin"
-        }
-
-        UI.WindowFrame {
-            window: standIn
-            radius: UI.Style.radius2xl
-            shadowColor: UI.Style.shadowFlyout
-        }
-
-        Image {
-            id: shotImage
-            anchors.fill: parent
-            cache: false
-            smooth: true
-            onStatusChanged: {
-                if (status === Image.Ready && standIn.shot && !standIn.visible) {
-                    standIn.reveal();
-                }
-            }
-        }
-
-        MouseArea {
-            anchors.fill: parent
         }
     }
 
