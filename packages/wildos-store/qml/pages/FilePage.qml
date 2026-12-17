@@ -150,6 +150,7 @@ PageFlick {
                             case "wait": return qsTr("Waiting for another install to finish");
                             case "download": return qsTr("Downloading");
                             case "install": return qsTr("Installing");
+                            case "setup": return qsTr("Turning on 32-bit apps");
                             }
                             return qsTr("Getting ready");
                         }
@@ -222,7 +223,11 @@ PageFlick {
                         case "update": return qsTr("Version %1 is installed. This file has %2.").arg(pkg.installedVersion).arg(pkg.version);
                         case "installed": return qsTr("This version is installed.");
                         case "newer": return qsTr("A newer version is installed (%1).").arg(pkg.installedVersion);
-                        case "done": return pkg.canOpen ? qsTr("Installed. It's in Start too.") : qsTr("Installed.");
+                        case "done":
+                            if (pkg.needsRestart) {
+                                return qsTr("Installed. Restart your PC before opening it, so the 32-bit apps it needs are on.");
+                            }
+                            return pkg.canOpen ? qsTr("Installed. It's in Start too.") : qsTr("Installed.");
                         }
                         return "";
                     }
@@ -231,6 +236,12 @@ PageFlick {
                     wrapMode: Text.Wrap
                     elide: Text.ElideNone
                     maximumLineCount: 5
+                }
+
+                StoreLink {
+                    visible: pkg.state === "done" && pkg.needsRestart
+                    text: qsTr("Restart now")
+                    onClicked: Catalog.restartComputer()
                 }
 
                 Item {

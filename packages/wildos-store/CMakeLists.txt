@@ -47,6 +47,7 @@ qt_add_qml_module(wildos-store
         src/packagesizes.cpp src/packagesizes.h
         src/flatpakbackend.cpp src/flatpakbackend.h
         src/localpackage.cpp src/localpackage.h
+        src/steaminstaller.cpp src/steaminstaller.h
         src/network.cpp src/network.h
         src/sources.cpp src/sources.h
         src/themeiconprovider.h src/timing.h

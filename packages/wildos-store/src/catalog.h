@@ -24,6 +24,7 @@ class Pool;
 
 class FlatpakBackend;
 class PackageKitBackend;
+class SteamInstaller;
 class PackageSizes;
 struct FlatpakPlan;
 
@@ -47,10 +48,14 @@ struct Curated {
     QString advice;
     QString adviceLink;
     QString adviceLinkText;
-    // Only from its maker (Steam from Valve): Get opens adviceLink instead
-    // of installing, as the Flathub version breaks controllers and
+    // Only from its maker (the Epic Games Launcher from Epic): Get opens
+    // adviceLink instead of installing, as the Flathub version breaks
     // anti-cheat games. A copy already installed is left alone.
     bool vendorOnly = false;
+    // Installed by a Wild OS helper instead of PackageKit ("steam": Valve's
+    // Steam with what it needs to start, see SteamInstaller). Its packages
+    // are the ones that count as installed, whichever is there.
+    QString installer;
     QString chip;
     // One of ours that does not come with Wild OS: offered, never put on
     // a PC by Reinstall all.
@@ -295,6 +300,16 @@ public:
     int remoteOnlyCount(const QString &remote) const { return m_remoteOnly.value(remote); }
     int aptAppCount() const { return m_aptCount; }
     void install(const QString &key);
+    // Apps installed by a helper (curated installer) rather than PackageKit,
+    // and whether that helper is installing one now, which can't be
+    // stopped part way.
+    bool usesInstaller(const QString &key) const;
+    bool runsInstaller(const QString &key) const;
+    // Steam and 32-bit apps is on, but only from the next start-up, so an
+    // app that needs it (Steam) can't open yet.
+    bool needsRestart(const QString &key) const;
+    Q_INVOKABLE bool restartPending() const;
+    Q_INVOKABLE void restartComputer();
     void remove(const QString &key);
     void update(const QString &key);
     void cancel(const QString &key);
@@ -327,6 +342,8 @@ private:
         QStringList targets;
         // The Flatpak source an install comes from.
         QString remote;
+        // Installed by this helper instead of PackageKit.
+        QString installer;
         bool running = false;
         bool all = false;
     };
@@ -352,6 +369,9 @@ private:
     void saveDetails(const QString &key);
     void checkPartDone(bool ok);
     QString keyFor(const QString &id) const;
+    // The package an apt app goes by: the first listed, or for an app a
+    // helper installs, whichever of its packages is installed.
+    QString aptPackage(const Record &r) const;
     Job *job(int id);
     QStringList wildosPackages() const;
     void checkWaitingApps();
@@ -410,6 +430,7 @@ private:
 
     PackageKitBackend *m_packagekit;
     FlatpakBackend *m_flatpak;
+    SteamInstaller *m_steam;
     PackageSizes *m_sizes;
 
     bool m_checking = false;

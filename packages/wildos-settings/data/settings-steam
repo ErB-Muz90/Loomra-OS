@@ -1,0 +1,153 @@
+#!/bin/sh
+# Installs Valve's own Steam package (steam-launcher) with everything it
+# needs to start, behind one password: Get on Steam in the Store, and a
+# steam_latest.deb opened from Files or a download, run it as root through
+# pkexec (org.wildos.settings.steam).
+#
+# Valve's package on its own is not enough on a fresh Wild OS. Steam's
+# client is 32-bit, so the first time it starts it wants dpkg's i386
+# architecture and Valve's 32-bit libraries, and asks for them in a
+# terminal with sudo. And Wild OS keeps 32-bit programs out of the kernel
+# until Steam and 32-bit apps is on. This does all of that the way a
+# terminal would (dpkg --add-architecture i386, apt install), then turns
+# Steam and 32-bit apps on through settings-32bit, the helper Settings
+# itself uses.
+#
+# The package always comes from Valve's own site over HTTPS, the same file
+# the download button on Valve's page gives, never from a path a caller
+# names: a password for Steam must not install some other package as root.
+# It is checked to be Valve's steam-launcher before apt sees it. Installing
+# it adds Valve's repository and signing key, which is where its
+# libraries and later updates come from.
+#
+#   install   prints "step download|install|libraries|32bit" as it works,
+#             "progress <0-100> [download|install]" for the whole job (the
+#             word says which half of an apt step it is in), "restart" when
+#             Steam can only start after a restart, and "failed <part>
+#             <code>" before exiting with that code:
+#               3  Strict or Maximum protection keeps 32-bit apps off
+#               4  Valve's download could not be reached
+#               5  the download is not Valve's Steam package
+#               6  apt could not install it
+#               7  its 32-bit libraries could not be installed
+#               8  Steam and 32-bit apps could not be turned on
+
+set -u
+export LC_ALL=C.UTF-8
+
+LIBEXEC=/usr/libexec/wildos
+URL=https://repo.steampowered.com/steam/archive/stable/steam_latest.deb
+LEVEL_FILE=/etc/wildos/protection-level
+
+# Closing the Store must not stop dpkg or the start-up image halfway.
+trap '' HUP PIPE
+
+LOG=/dev/null
+
+# What apt said goes to the caller's error output, which the Store logs.
+fail() {
+    tail -n 20 "$LOG" >&2 2>/dev/null
+    echo "failed $1 $2"
+    exit "$2"
+}
+
+# apt-get with its progress turned into "progress" lines spread over
+# lo..hi: downloading takes the first half, installing the second.
+apt_run() {
+    lo=$1
+    hi=$2
+    shift 2
+    {
+        DEBIAN_FRONTEND=noninteractive apt-get -y -q -o APT::Status-Fd=3 -o DPkg::Lock::Timeout=300 \
+            -o Dpkg::Options::=--force-confdef -o Dpkg::Options::=--force-confold "$@" 3>&1 >>"$LOG" 2>&1
+        echo "done:$?"
+    } | {
+        code=1
+        while IFS=: read -r kind field percent _; do
+            percent=${percent%%.*}
+            case $kind in
+            dlstatus) echo "progress $((lo + (hi - lo) * ${percent:-0} / 200)) download" ;;
+            pmstatus) echo "progress $((lo + (hi - lo) / 2 + (hi - lo) * ${percent:-0} / 200)) install" ;;
+            done) code=$field ;;
+            esac
+        done
+        exit "$code"
+    }
+}
+
+case "${1:-}" in
+install) ;;
+*)
+    echo "usage: $0 install" >&2
+    exit 2
+    ;;
+esac
+
+# Steam cannot start without 32-bit programs, which these levels keep out.
+# Settings > Privacy and security changes the level.
+case "$(cat "$LEVEL_FILE" 2>/dev/null || true)" in
+strict | maximum) fail level 3 ;;
+esac
+
+echo "step download"
+echo "progress 0"
+work=$(mktemp -d /var/tmp/wildos-steam.XXXXXX) || fail download 4
+trap 'rm -rf "$work"' EXIT
+# apt reads the file as its own unprivileged user.
+chmod 0755 "$work"
+LOG=$work/apt.log
+deb=$work/steam_latest.deb
+curl -fsSL --proto =https --proto-redir =https --retry 3 --connect-timeout 20 -o "$deb" "$URL" || fail download 4
+chmod 0644 "$deb"
+[ "$(dpkg-deb -f "$deb" Package 2>/dev/null)" = steam-launcher ] || fail package 5
+[ "$(dpkg-deb -f "$deb" Architecture 2>/dev/null)" = amd64 ] || fail package 5
+
+echo "step install"
+echo "progress 5"
+if ! dpkg --print-foreign-architectures | grep -qx i386; then
+    dpkg --add-architecture i386 || fail install 6
+fi
+# The 32-bit indexes are new, and the Store's own refresh may be old.
+apt_run 5 15 update || fail install 6
+# Replaces Debian's steam-devices (the same controller rules), which
+# settings-32bit then links in from Valve's package instead.
+apt_run 15 35 install "$deb" || fail install 6
+
+echo "step libraries"
+# Valve's repository came with the package; only it needs reading again.
+valve=/etc/apt/sources.list.d/steam-stable.list
+if [ -f "$valve" ]; then
+    apt_run 35 40 update -o Dir::Etc::SourceList="$valve" -o Dir::Etc::SourceParts=- \
+        -o APT::Get::List-Cleanup=0 || fail libraries 7
+else
+    apt_run 35 40 update || fail libraries 7
+fi
+# What Steam's own first start checks for (steamdeps), so it starts
+# straight away instead of opening a terminal to ask for them. An NVIDIA
+# driver needs its 32-bit half beside it.
+packages="steam-libs-amd64:amd64 steam-libs-i386:i386 libc6:i386 libegl1:i386 libgbm1:i386 libgl1-mesa-dri:i386"
+for libs in $(dpkg-query -W -f '${db:Status-Abbrev} ${binary:Package}\n' 'nvidia*-driver-libs:amd64' 2>/dev/null | sed -n 's/^ii  *//p'); do
+    packages="$packages ${libs%:amd64}:i386"
+done
+# Only what this brings is marked as there for Steam, so removing Steam
+# takes it away again and leaves what was installed before alone.
+new=
+for package in $packages; do
+    dpkg-query -W -f '${db:Status-Abbrev}' "$package" 2>/dev/null | grep -q '^ii' || new="$new $package"
+done
+# shellcheck disable=SC2086
+apt_run 40 90 install $packages || fail libraries 7
+# shellcheck disable=SC2086
+[ -z "$new" ] || apt-mark auto $new >/dev/null 2>&1 || true
+
+echo "step 32bit"
+echo "progress 90"
+if [ ! -e /etc/wildos/32bit ]; then
+    "$LIBEXEC/settings-32bit" on >/dev/null || fail 32bit 8
+fi
+echo "progress 100"
+# The kernel decides 32-bit programs at start-up.
+if grep -qw 'ia32_emulation=0' /proc/cmdline 2>/dev/null; then
+    echo "restart"
+fi
+exit 0

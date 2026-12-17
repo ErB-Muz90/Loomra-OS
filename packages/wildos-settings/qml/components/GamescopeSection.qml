@@ -38,7 +38,7 @@ ColumnLayout {
                 description: Compat32.gamescopeBusy
                     ? (Compat32.gamescope ? qsTr("Removing gamescope…") : qsTr("Downloading gamescope…"))
                     : !section.hasSteam && !Compat32.gamescope
-                    ? qsTr("Runs a game in a window of its own size: upscale an older game to your screen, or give it a resolution or frame rate cap of its own. Install Steam first: find it in the Store, which takes you to Valve's download. This switch works as soon as Steam is installed.")
+                    ? qsTr("Runs a game in a window of its own size: upscale an older game to your screen, or give it a resolution or frame rate cap of its own. Install Steam first: Get it in the Store, which also turns on 32-bit apps. This switch works as soon as Steam is installed.")
                     : qsTr("Runs a game in a window of its own size: upscale an older game to your screen, or give it a resolution or frame rate cap of its own.")
                 status: gamescopeToggle.checked ? qsTr("On") : qsTr("Off")
 

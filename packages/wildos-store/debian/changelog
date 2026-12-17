@@ -1,3 +1,16 @@
+wildos-store (0.1.39) trixie; urgency=medium
+
+  * Get on Steam installs Valve's own Steam with everything it needs to
+    start, behind one password and with progress on the button: it turns
+    on 32-bit packages and Steam and 32-bit apps, and fetches Valve's
+    32-bit libraries, which a fresh install was missing. Before, Get sent
+    people to Valve's download, and the Steam that came from it stopped at
+    its first start asking for sudo in a terminal. Opening a downloaded
+    steam_latest.deb does the same. When 32-bit apps were off, the Store
+    asks for a restart before Steam opens (#230).
+
+ -- Wild OS Developers <dev@wildos.io>  Thu, 17 Dec 2026 09:19:58 +0000
+
 wildos-store (0.1.38) trixie; urgency=medium
 
   * Apps installed from the Store come with the extras their makers

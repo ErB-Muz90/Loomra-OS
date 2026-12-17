@@ -3,6 +3,7 @@
 #include "catalog.h"
 #include "flatpakbackend.h"
 #include "packagekitbackend.h"
+#include "steaminstaller.h"
 #include "storeapp.h"
 
 #include <PackageKit/Daemon>
@@ -973,7 +974,9 @@ void LocalPackage::adopt(const LocalInfo &info)
         m_state = info.compare > 0 ? QStringLiteral("update") : info.compare == 0 ? QStringLiteral("installed") : QStringLiteral("newer");
     }
     Q_EMIT changed();
-    if (info.kind == QLatin1String("deb") && (m_state == QLatin1String("get") || m_state == QLatin1String("update"))) {
+    // Valve's Steam brings far more than its file says (its 32-bit half
+    // comes from Valve's repository), and the helper works that out.
+    if (info.kind == QLatin1String("deb") && (m_state == QLatin1String("get") || m_state == QLatin1String("update")) && !isValveSteam()) {
         checkDepends();
     }
 }
@@ -1051,11 +1054,54 @@ void LocalPackage::install()
     m_phase = QStringLiteral("prepare");
     m_state = QStringLiteral("working");
     Q_EMIT changed();
-    if (m_info->kind == QLatin1String("deb")) {
+    if (isValveSteam()) {
+        installSteam();
+    } else if (m_info->kind == QLatin1String("deb")) {
         installDeb();
     } else {
         installFlatpak();
     }
+}
+
+bool LocalPackage::isValveSteam() const
+{
+    return m_info && m_info->kind == QLatin1String("deb") && m_info->id == QLatin1String("steam-launcher") && SteamInstaller::isAvailable();
+}
+
+// The helper downloads Valve's package itself rather than install this
+// file as root: the file only says which package it is, and anyone can
+// write that. It is the same package, possibly a newer build.
+void LocalPackage::installSteam()
+{
+    if (!m_steam) {
+        m_steam = new SteamInstaller(this);
+        connect(m_steam, &SteamInstaller::progress, this, [this](int, int percent, const QString &status, const QString &, qint64, qint64) {
+            if (m_state != QLatin1String("working")) {
+                return;
+            }
+            m_phase = status;
+            if (percent >= 0) {
+                m_progress = qMax(m_progress, percent);
+            }
+            Q_EMIT changed();
+        });
+        connect(m_steam, &SteamInstaller::finished, this, [this](int, bool ok, const QString &error) {
+            if (Catalog *catalog = Catalog::instance()) {
+                catalog->packageKitBackend()->listInstalled();
+            }
+            if (m_state != QLatin1String("working")) {
+                return;
+            }
+            finish(ok, ok || !error.isEmpty() ? error : QString::fromLatin1(cancelledMarker));
+        });
+    }
+    m_steam->install(0);
+}
+
+bool LocalPackage::needsRestart() const
+{
+    return m_info && m_info->kind == QLatin1String("deb") && m_info->id == QLatin1String("steam-launcher") && m_info->installed
+        && SteamInstaller::restartPending();
 }
 
 void LocalPackage::installDeb()
@@ -1232,7 +1278,7 @@ bool LocalPackage::canOpen() const
         return false;
     }
     if (m_info->kind == QLatin1String("deb")) {
-        return launcher(m_info->desktopId).data() != nullptr;
+        return !needsRestart() && launcher(m_info->desktopId).data() != nullptr;
     }
     return true;
 }

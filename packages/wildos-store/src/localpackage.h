@@ -10,6 +10,7 @@
 
 struct LocalInfo;
 class QNetworkAccessManager;
+class SteamInstaller;
 
 // A package file someone opened from Files or a download: a .deb, a
 // .flatpakref or a .flatpak bundle, or a .flatpakrepo, which it explains but
@@ -69,6 +70,9 @@ class LocalPackage : public QObject
     // auth, prepare, download or install, while working.
     Q_PROPERTY(QString phase READ phase NOTIFY changed)
     Q_PROPERTY(bool canOpen READ canOpen NOTIFY changed)
+    // Valve's Steam package, installed and waiting for the restart that
+    // turns 32-bit apps on before it can open.
+    Q_PROPERTY(bool needsRestart READ needsRestart NOTIFY changed)
 
 public:
     explicit LocalPackage(QObject *parent = nullptr);
@@ -101,6 +105,7 @@ public:
     int progress() const { return m_progress; }
     QString phase() const { return m_phase; }
     bool canOpen() const;
+    bool needsRestart() const;
 
     Q_INVOKABLE void install();
     Q_INVOKABLE bool open();
@@ -135,6 +140,10 @@ private:
     void checkDepends();
     void installDeb();
     void installFlatpak();
+    // Valve's steam_latest.deb: Settings' Steam helper installs it with
+    // what it needs to start, as Get on Steam in the Store does.
+    bool isValveSteam() const;
+    void installSteam();
     void finish(bool ok, const QString &error);
 
     QString m_path;
@@ -151,4 +160,5 @@ private:
     // Where the icon read from the file is kept while the page is open.
     std::shared_ptr<QTemporaryDir> m_scratch;
     QNetworkAccessManager *m_network = nullptr;
+    SteamInstaller *m_steam = nullptr;
 };

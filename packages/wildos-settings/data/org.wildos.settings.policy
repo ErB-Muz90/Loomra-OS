@@ -179,6 +179,18 @@
     <annotate key="org.freedesktop.policykit.exec.path">/usr/libexec/wildos/settings-game-ready</annotate>
   </action>
 
+  <action id="org.wildos.settings.steam">
+    <description>Install Steam</description>
+    <message>Install Steam from Valve and turn on the 32-bit apps it needs?</message>
+    <icon_name>applications-games</icon_name>
+    <defaults>
+      <allow_any>no</allow_any>
+      <allow_inactive>no</allow_inactive>
+      <allow_active>auth_admin_keep</allow_active>
+    </defaults>
+    <annotate key="org.freedesktop.policykit.exec.path">/usr/libexec/wildos/settings-steam</annotate>
+  </action>
+
   <action id="org.wildos.settings.wifi-driver">
     <description>Install a Wi-Fi driver</description>
     <message>Download and install Broadcom's driver for your Wi-Fi?</message>

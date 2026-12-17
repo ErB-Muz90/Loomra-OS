@@ -365,6 +365,12 @@ UI.AppWindow {
         }
         function onInstalled(key) {
             toast.showFor(key, "installed");
+            // PackageKit may not have listed it as installed yet.
+            const a = Catalog.app(key);
+            if (a && a.installer === "steam" && a.source !== "flatpak" && Catalog.restartPending()) {
+                root.restartApp = a;
+                restartDialog.open();
+            }
         }
         function onFailed(key, message) {
             toast.showFor(key, "failed", message);
@@ -745,6 +751,29 @@ UI.AppWindow {
                 onClicked: {
                     vendorDialog.close();
                     Qt.openUrlExternally(root.vendorApp.adviceLink);
+                }
+            }
+        ]
+    }
+
+    // An app that can only open after a restart (Steam, the first time
+    // 32-bit apps are turned on).
+    property var restartApp: null
+    UI.Dialog {
+        id: restartDialog
+        title: root.restartApp ? qsTr("Restart to finish setting up %1").arg(root.restartApp.name) : ""
+        text: root.restartApp ? qsTr("%1 is installed. It needs 32-bit apps, which are on from the next start. Restart now, or later before you open it.").arg(root.restartApp.name) : ""
+        buttons: [
+            UI.Button {
+                text: qsTr("Later")
+                onClicked: restartDialog.close()
+            },
+            UI.Button {
+                kind: "primary"
+                text: qsTr("Restart now")
+                onClicked: {
+                    restartDialog.close();
+                    Catalog.restartComputer();
                 }
             }
         ]

@@ -266,20 +266,19 @@
         },
         {
             "key": "steam",
-      "advice": "Wild OS recommends getting Steam straight from Valve. The Flathub version runs games in a sandbox, which can stop controllers, overlays and games with anti-cheat from working. Download it from Valve's site and open the file, and the Store installs it.",
-      "vendorOnly": true,
-      "adviceLink": "https://store.steampowered.com/about/",
-      "adviceLinkText": "Get Steam from Valve",
+            "advice": "Wild OS recommends Valve's own Steam. This Flathub version runs games in a sandbox, which can stop controllers, overlays and games with anti-cheat from working. Uninstall it, and Get installs Valve's.",
+            "installer": "steam",
             "ids": [
                 "com.valvesoftware.Steam",
                 "com.valvesoftware.Steam.desktop",
                 "steam.desktop"
             ],
             "packages": [
+                "steam-launcher",
                 "steam-installer"
             ],
             "flatpak": "com.valvesoftware.Steam",
-            "prefer": "flatpak",
+            "prefer": "apt",
             "name": "Steam",
             "tagline": "For your Windows games",
             "insteadOf": "Steam for Windows",

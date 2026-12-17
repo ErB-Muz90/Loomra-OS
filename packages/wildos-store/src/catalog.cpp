@@ -6,6 +6,7 @@
 #include "localpackage.h"
 #include "packagekitbackend.h"
 #include "packagesizes.h"
+#include "steaminstaller.h"
 #include "storeapp.h"
 #include "timing.h"
 
@@ -553,6 +554,7 @@ Catalog::Catalog(QObject *parent)
     : QObject(parent)
     , m_packagekit(new PackageKitBackend(this))
     , m_flatpak(new FlatpakBackend(this))
+    , m_steam(new SteamInstaller(this))
     , m_sizes(new PackageSizes(this))
 {
     s_instance = this;
@@ -574,6 +576,17 @@ Catalog::Catalog(QObject *parent)
     connect(m_packagekit, &PackageKitBackend::refreshFinished, this, &Catalog::checkPartDone);
     connect(m_packagekit, &PackageKitBackend::progress, this, &Catalog::onProgress);
     connect(m_packagekit, &PackageKitBackend::finished, this, &Catalog::onFinished);
+    connect(m_steam, &SteamInstaller::progress, this, &Catalog::onProgress);
+    connect(m_steam, &SteamInstaller::finished, this, [this](int id, bool ok, const QString &error) {
+        // The password prompt closed without one: back to Get, no error.
+        if (!ok && error.isEmpty()) {
+            m_cancelled.insert(id);
+        }
+        // What it installed, and the repository it added, are PackageKit's
+        // to report from now on.
+        m_packagekit->listInstalled();
+        onFinished(id, ok, error);
+    });
     connect(m_packagekit, &PackageKitBackend::detailsReady, this, [this](const QString &key, qint64 download, qint64, const QString &version) {
         AppState &s = m_states[key];
         s.downloadSize = download;
@@ -761,6 +774,7 @@ void Catalog::loadCurated()
         c.chip = o.value(QStringLiteral("chip")).toString();
         c.optional = o.value(QStringLiteral("optional")).toBool();
         c.vendorOnly = o.value(QStringLiteral("vendorOnly")).toBool();
+        c.installer = o.value(QStringLiteral("installer")).toString();
         c.swapTitle = o.value(QStringLiteral("swapTitle")).toString();
         c.swapText = o.value(QStringLiteral("swapText")).toString();
         c.description = o.value(QStringLiteral("description")).toString();
@@ -1182,6 +1196,10 @@ QString Catalog::source(const QString &key) const
     if (!installedFrom.isEmpty()) {
         return installedFrom;
     }
+    // Neither Flathub's version nor Debian's package of it: the helper's.
+    if (r->curated && !r->curated->installer.isEmpty()) {
+        return QStringLiteral("apt");
+    }
     const QString chosen = m_states.value(key).chosenSource;
     const bool hasApt = r->hasApt;
     const bool hasFlat = r->hasFlat || (!r->flatpakId.isEmpty() && flathubAvailable());
@@ -1259,10 +1277,51 @@ QString Catalog::installedSource(const QString &key) const
     if (!r->flatpakId.isEmpty() && m_flatpak->installed().contains(r->flatpakId)) {
         return QStringLiteral("flatpak");
     }
-    if (!r->packages.isEmpty() && m_packagekit->installed().contains(r->packages.constFirst())) {
+    if (!r->packages.isEmpty() && m_packagekit->installed().contains(aptPackage(*r))) {
         return QStringLiteral("apt");
     }
     return {};
+}
+
+QString Catalog::aptPackage(const Record &r) const
+{
+    if (r.curated && !r.curated->installer.isEmpty()) {
+        const QSet<QString> installed = m_packagekit->installed();
+        for (const QString &p : r.packages) {
+            if (installed.contains(p)) {
+                return p;
+            }
+        }
+    }
+    return r.packages.value(0);
+}
+
+bool Catalog::usesInstaller(const QString &key) const
+{
+    const Record *r = record(key);
+    return r && r->curated && !r->curated->installer.isEmpty() && installedSource(key) != QLatin1String("flatpak");
+}
+
+bool Catalog::runsInstaller(const QString &key) const
+{
+    return std::any_of(m_jobs.cbegin(), m_jobs.cend(), [&key](const Job &j) {
+        return j.running && !j.installer.isEmpty() && j.keys.contains(key);
+    });
+}
+
+bool Catalog::needsRestart(const QString &key) const
+{
+    return usesInstaller(key) && isInstalled(key) && SteamInstaller::restartPending();
+}
+
+bool Catalog::restartPending() const
+{
+    return SteamInstaller::restartPending();
+}
+
+void Catalog::restartComputer()
+{
+    SteamInstaller::restartComputer();
 }
 
 bool Catalog::isInstalled(const QString &key) const
@@ -1293,7 +1352,7 @@ QString Catalog::installedVersion(const QString &key) const
 {
     const Record *r = record(key);
     if (r && installedSource(key) == QLatin1String("apt")) {
-        return m_packagekit->installedVersion(r->packages.constFirst());
+        return m_packagekit->installedVersion(aptPackage(*r));
     }
     return {};
 }
@@ -1305,7 +1364,7 @@ qint64 Catalog::installedSize(const QString &key) const
         return m_flatpak->installedSizes().value(r->flatpakId, -1);
     }
     if (r && !r->packages.isEmpty() && installedSource(key) == QLatin1String("apt")) {
-        return m_sizes->size(r->packages.constFirst());
+        return m_sizes->size(aptPackage(*r));
     }
     return -1;
 }
@@ -1677,7 +1736,7 @@ qint64 Catalog::updatedTime(const QString &key) const
         return m_flatpak->updatedTimes().value(r->flatpakId, -1);
     }
     // dpkg rewrites a package's file list each time it unpacks a version.
-    const QString package = r->packages.constFirst();
+    const QString package = aptPackage(*r);
     for (const QString &name : {package + QStringLiteral(".list"), package + QStringLiteral(":amd64.list")}) {
         const QFileInfo info(QStringLiteral("/var/lib/dpkg/info/") + name);
         if (info.exists()) {
@@ -1810,6 +1869,9 @@ void Catalog::setAutoUpdate(bool on)
 
 void Catalog::pause(const QString &key)
 {
+    if (runsInstaller(key)) {
+        return;
+    }
     for (const Job &j : std::as_const(m_jobs)) {
         if (j.keys.contains(key) && j.running) {
             m_pausing.insert(j.id);
@@ -1830,6 +1892,11 @@ void Catalog::fetchDetails(const QString &key)
         return;
     }
     const QString from = source(key);
+    // What the helper installs comes from Valve, which PackageKit only
+    // knows about once it is installed.
+    if (usesInstaller(key) && !isInstalled(key)) {
+        return;
+    }
     if (from == QLatin1String("apt")) {
         m_packagekit->fetchDetails(key, r->packages);
     } else if (from == QLatin1String("flatpak") && !r->flatpakId.isEmpty()) {
@@ -1957,7 +2024,11 @@ void Catalog::install(const QString &key)
         return;
     }
     const QString from = source(key);
-    if (from == QLatin1String("flatpak")) {
+    if (usesInstaller(key)) {
+        // Queued with the PackageKit jobs, as both need apt's lock.
+        enqueue(JobKind::Install, QStringLiteral("apt"), {key}, {});
+        m_jobs.last().installer = r->curated->installer;
+    } else if (from == QLatin1String("flatpak")) {
         enqueue(JobKind::Install, from, {key}, {flatRef(key)}, false, flatRemote(key));
     } else if (from == QLatin1String("apt")) {
         enqueue(JobKind::Install, from, {key}, r->packages);
@@ -2000,6 +2071,11 @@ void Catalog::cancel(const QString &key)
             continue;
         }
         if (j.running) {
+            // Past its password prompt the helper runs as root and can't
+            // be stopped from here; StoreApp shows no stop button for it.
+            if (!j.installer.isEmpty()) {
+                return;
+            }
             m_cancelled.insert(j.id);
             if (j.source == QLatin1String("flatpak")) {
                 m_flatpak->cancel(j.id);
@@ -2251,6 +2327,8 @@ void Catalog::start(const QList<int> &ids)
                 m_flatpak->update(j->id, j->targets);
                 break;
             }
+        } else if (!j->installer.isEmpty()) {
+            m_steam->install(j->id);
         } else {
             switch (j->kind) {
             case JobKind::Install:

@@ -439,6 +439,17 @@ CURATED_FIELD(adviceLink, adviceLink)
 CURATED_FIELD(adviceLinkText, adviceLinkText)
 CURATED_FIELD(chip, chip)
 
+QString StoreApp::installer() const
+{
+    const Record *r = m_catalog->record(m_key);
+    return r && r->curated ? r->curated->installer : QString();
+}
+
+bool StoreApp::needsRestart() const
+{
+    return m_catalog->needsRestart(m_key);
+}
+
 bool StoreApp::vendorOnly() const
 {
     const Record *r = m_catalog->record(m_key);
@@ -594,6 +605,9 @@ QString StoreApp::progressText() const
     if (s.phase == QLatin1String("wait")) {
         return tr("Waiting for another install to finish");
     }
+    if (s.phase == QLatin1String("setup")) {
+        return tr("Turning on 32-bit apps");
+    }
     if (s.action == QLatin1String("remove")) {
         return tr("Uninstalling");
     }
@@ -636,6 +650,9 @@ bool StoreApp::cancellable() const
     // installed, so only waiting and downloading can be cancelled.
     if (s.queued) {
         return true;
+    }
+    if (m_catalog->runsInstaller(m_key)) {
+        return false;
     }
     return s.busy && s.action != QLatin1String("remove") && s.phase != QLatin1String("install") && s.phase != QLatin1String("auth");
 }
@@ -882,6 +899,10 @@ QString StoreApp::buttonState() const
         if (s.action == QLatin1String("remove")) {
             return QStringLiteral("removing");
         }
+        // The helper can't be paused, so it never shows the stop square.
+        if (m_catalog->runsInstaller(m_key)) {
+            return s.phase == QLatin1String("auth") ? QStringLiteral("preparing") : QStringLiteral("installing");
+        }
         if (s.phase == QLatin1String("install") || s.progress >= 99) {
             return QStringLiteral("installing");
         }
@@ -1026,7 +1047,7 @@ QString StoreApp::desktopId() const
 
 bool StoreApp::canOpen() const
 {
-    if (!isInstalled()) {
+    if (!isInstalled() || needsRestart()) {
         return false;
     }
     if (m_catalog->installedSource(m_key) == QLatin1String("flatpak")) {

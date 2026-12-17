@@ -1,3 +1,12 @@
+wildos-settings (0.1.231) trixie; urgency=medium
+
+  * settings-steam, for the Store: installs Valve's Steam package from
+    Valve, turns on dpkg's i386 architecture, installs Valve's 32-bit
+    libraries and turns on Steam and 32-bit apps, behind one password.
+    The Steam and games page says Get in the Store sets Steam up (#230).
+
+ -- Wild OS Developers <dev@wildos.io>  Thu, 17 Dec 2026 09:19:58 +0000
+
 wildos-settings (0.1.230) trixie; urgency=medium
 
   * Steam and games: the performance overlay and Gamescope switches work

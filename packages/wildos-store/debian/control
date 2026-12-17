@@ -44,7 +44,8 @@ Depends:
  flatpak,
  polkitd,
 Recommends:
- wildos-settings,
+# settings-steam, which Get on Steam runs.
+ wildos-settings (>= 0.1.231),
  plasma-integration,
 Description: Wild OS Store
  The app store of Wild OS, laid out the way the Microsoft Store is: a home

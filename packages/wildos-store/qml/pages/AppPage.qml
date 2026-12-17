@@ -594,12 +594,47 @@ PageFlick {
         }
     }
 
+    // Steam, which Get installs from Valve with the 32-bit apps it needs
+    // (SteamInstaller), says so before Get and until the restart that lets
+    // it open.
+    Column {
+        Layout.fillWidth: true
+        visible: page.app !== null && page.app.installer === "steam" && page.app.source === "apt"
+            && ((!page.app.installed && !page.working) || page.app.needsRestart)
+        spacing: 4
+
+        UI.Label {
+            width: parent.width
+            text: page.app && page.app.needsRestart ? qsTr("Restart to finish setting up Steam") : qsTr("Installing Steam from Valve")
+            size: 13.5
+            font.weight: UI.Style.weightSemiBold
+        }
+
+        UI.Label {
+            width: parent.width
+            text: page.app && page.app.needsRestart
+                ? qsTr("Steam opens once your PC has restarted with 32-bit apps on.")
+                : qsTr("Get installs Valve's own Steam and turns on Steam and 32-bit apps, which it needs, all with one password. If 32-bit apps were off, Steam opens after a restart. The Flathub version isn't used, as its sandbox can stop controllers, overlays and games with anti-cheat from working.")
+            size: 13
+            lineHeight: 1.45
+            color: Metrics.inkSecondary
+            wrapMode: Text.Wrap
+            elide: Text.ElideNone
+        }
+
+        StoreLink {
+            visible: page.app !== null && page.app.needsRestart
+            text: qsTr("Restart now")
+            onClicked: Catalog.restartComputer()
+        }
+    }
+
     // Some apps come both from Flathub and from Wild OS's own (Debian)
     // packages. Which one is about to install, and what that means for the
     // person, in plain words, with the switch to the other.
     Column {
         Layout.fillWidth: true
-        visible: page.app && !page.app.installed && !page.working && page.app.hasFlatpak && page.app.hasApt
+        visible: page.app && !page.app.installed && !page.working && page.app.hasFlatpak && page.app.hasApt && page.app.installer.length === 0
         spacing: 4
 
         UI.Label {
