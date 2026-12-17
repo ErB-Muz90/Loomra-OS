@@ -5,6 +5,7 @@
 #include <QStringList>
 
 class QFileSystemWatcher;
+class QTimer;
 
 // "Steam and 32-bit apps", in Privacy and security. Wild OS starts with the
 // kernel's 32-bit layer off (ia32_emulation=0); turning it on is a boot
@@ -39,7 +40,8 @@ class Compat32 : public QObject
     Q_PROPERTY(QString overlayCorner READ overlayCorner NOTIFY overlayStyleChanged)
     Q_PROPERTY(int overlayTransparency READ overlayTransparency NOTIFY overlayStyleChanged)
     Q_PROPERTY(int overlayCap READ overlayCap NOTIFY overlayStyleChanged)
-    // Steam from Valve's own package (Debian's /usr/bin/steam).
+    // Steam from a Debian package: Valve's own (/usr/bin/steam) or Debian's
+    // steam-installer (/usr/games/steam).
     Q_PROPERTY(bool steamDeb READ steamDeb NOTIFY changed)
     // Gamescope installed for whichever Steam there is (settings-gamescope).
     Q_PROPERTY(bool gamescope READ gamescope NOTIFY changed)
@@ -78,6 +80,8 @@ public:
     Q_INVOKABLE void setOverlayCap(int fps);
     Q_INVOKABLE void setGameMode(bool on);
     Q_INVOKABLE void setGamescope(bool on);
+    // Looks again at what is installed, as when the page is opened.
+    Q_INVOKABLE void refresh();
 
 Q_SIGNALS:
     void changed();
@@ -91,8 +95,10 @@ private:
     void nextGamescopeStep();
     void nextOverlayStep();
     bool hostOverlay() const;
+    void watch();
 
     QFileSystemWatcher *m_watcher = nullptr;
+    QTimer *m_settle = nullptr;
     bool m_busy = false;
     bool m_overlayBusy = false;
     bool m_gamescopeBusy = false;

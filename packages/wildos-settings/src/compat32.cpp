@@ -8,6 +8,7 @@
 #include <QProcess>
 #include <QSaveFile>
 #include <QStandardPaths>
+#include <QTimer>
 
 #include <KConfigGroup>
 #include <KSharedConfig>
@@ -20,10 +21,29 @@ const QString helper = QStringLiteral("/usr/libexec/wildos/settings-32bit");
 const QString overlayHelper = QStringLiteral("/usr/libexec/wildos/settings-game-overlay");
 const QString gamescopeHelper = QStringLiteral("/usr/libexec/wildos/settings-gamescope");
 const QString steamId = QStringLiteral("com.valvesoftware.Steam");
+// Valve's package (steam-launcher) puts Steam in /usr/bin, Debian's
+// steam-installer in /usr/games.
+const QStringList steamDebPaths{QStringLiteral("/usr/bin/steam"), QStringLiteral("/usr/games/steam")};
 
 QString userFlatpak()
 {
     return QStandardPaths::writableLocation(QStandardPaths::GenericDataLocation) + QStringLiteral("/flatpak");
+}
+
+// Where what the Steam and games page shows can change while it is open:
+// the choices root helpers write, Steam's packages, Steam and the layers
+// from Flathub in either installation, and Debian's mangohud and gamescope.
+// A folder not there yet is watched through the nearest one that is.
+QStringList watchedFolders()
+{
+    return {wildosDir,
+            QStringLiteral("/usr/bin"),
+            QStringLiteral("/usr/games"),
+            QStringLiteral("/usr/share/vulkan/implicit_layer.d"),
+            userFlatpak() + QStringLiteral("/app"),
+            userFlatpak() + QStringLiteral("/runtime"),
+            QStringLiteral("/var/lib/flatpak/app"),
+            QStringLiteral("/var/lib/flatpak/runtime")};
 }
 
 const QStringList corners{QStringLiteral("top-left"), QStringLiteral("top-right"),
@@ -134,14 +154,18 @@ bool writeFile(const QString &path, const QByteArray &data)
 Compat32::Compat32(QObject *parent)
     : QObject(parent)
     , m_watcher(new QFileSystemWatcher(this))
+    , m_settle(new QTimer(this))
 {
     // The choice and the protection level both live in /etc/wildos, written
-    // by root helpers (the 32-bit prompt can turn it on too), so the switch
-    // follows them without Settings asking.
-    if (QFile::exists(wildosDir)) {
-        m_watcher->addPath(wildosDir);
-    }
-    connect(m_watcher, &QFileSystemWatcher::directoryChanged, this, &Compat32::changed);
+    // by root helpers (the 32-bit prompt can turn it on too), and Steam may
+    // be installed while Settings is open, so the page follows them without
+    // being opened again. An install touches these folders many times, so
+    // the page looks again once they have been quiet for a moment.
+    watch();
+    m_settle->setSingleShot(true);
+    m_settle->setInterval(500);
+    connect(m_watcher, &QFileSystemWatcher::directoryChanged, m_settle, qOverload<>(&QTimer::start));
+    connect(m_settle, &QTimer::timeout, this, &Compat32::refresh);
     // The overlay lives only while 32-bit apps are on: turned off here, or
     // at Strict and Maximum, it goes too, the next time Settings sees it.
     connect(this, &Compat32::changed, this, [this] {
@@ -161,6 +185,36 @@ Compat32::Compat32(QObject *parent)
             QProcess::startDetached(overlayHelper, {QStringLiteral("config")});
         }
     }
+}
+
+void Compat32::watch()
+{
+    QStringList wanted;
+    for (QString folder : watchedFolders()) {
+        while (folder.size() > 1 && !QFileInfo(folder).isDir()) {
+            folder = QFileInfo(folder).path();
+        }
+        if (folder.size() > 1 && !wanted.contains(folder)) {
+            wanted << folder;
+        }
+    }
+    const QStringList watched = m_watcher->directories();
+    for (const QString &folder : watched) {
+        if (!wanted.contains(folder)) {
+            m_watcher->removePath(folder);
+        }
+    }
+    for (const QString &folder : std::as_const(wanted)) {
+        if (!watched.contains(folder)) {
+            m_watcher->addPath(folder);
+        }
+    }
+}
+
+void Compat32::refresh()
+{
+    watch();
+    Q_EMIT changed();
 }
 
 int Compat32::overlayLevel() const
@@ -346,7 +400,7 @@ void Compat32::setOverlay(bool on)
         steps.append({overlayHelper, on ? QStringLiteral("on") : QStringLiteral("off")});
     }
     if (steps.isEmpty()) {
-        Q_EMIT failed(tr("Install Steam from the Store first."));
+        Q_EMIT failed(tr("Install Steam first. The Store takes you to Valve's download."));
         Q_EMIT changed();
         return;
     }
@@ -377,7 +431,7 @@ void Compat32::nextOverlayStep()
         if (code == 126 || code == 127) {
             Q_EMIT failed(tr("Nothing was changed because the password was not given."));
         } else if (code == 3) {
-            Q_EMIT failed(tr("Install Steam from the Store first."));
+            Q_EMIT failed(tr("Install Steam first. The Store takes you to Valve's download."));
         } else {
             Q_EMIT failed(tr("The overlay could not be downloaded. Check you're online and try again."));
         }
@@ -390,7 +444,7 @@ void Compat32::nextOverlayStep()
 
 bool Compat32::steamDeb() const
 {
-    return QFile::exists(QStringLiteral("/usr/bin/steam"));
+    return std::any_of(steamDebPaths.cbegin(), steamDebPaths.cend(), [](const QString &path) { return QFile::exists(path); });
 }
 
 bool Compat32::gamescope() const
@@ -418,7 +472,7 @@ void Compat32::setGamescope(bool on)
         steps.append({gamescopeHelper, QStringLiteral("flatpak"), on ? QStringLiteral("on") : QStringLiteral("off")});
     }
     if (steps.isEmpty()) {
-        Q_EMIT gamescopeFailed(tr("Install Steam from the Store first."));
+        Q_EMIT gamescopeFailed(tr("Install Steam first. The Store takes you to Valve's download."));
         Q_EMIT changed();
         return;
     }
@@ -447,7 +501,7 @@ void Compat32::nextGamescopeStep()
         if (code == 126 || code == 127) {
             Q_EMIT gamescopeFailed(tr("Nothing was changed because the password was not given."));
         } else if (code == 3) {
-            Q_EMIT gamescopeFailed(tr("Install Steam from the Store first."));
+            Q_EMIT gamescopeFailed(tr("Install Steam first. The Store takes you to Valve's download."));
         } else {
             Q_EMIT gamescopeFailed(m_gamescopeTurningOn ? tr("Gamescope could not be downloaded. Check you're online and try again.")
                                                : tr("Gamescope could not be removed."));

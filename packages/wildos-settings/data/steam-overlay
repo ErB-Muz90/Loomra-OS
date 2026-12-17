@@ -1,9 +1,9 @@
 #!/bin/sh
-# Starts Valve's Steam package with the performance overlay set up the way
-# MangoHud's own `mangohud` command does it, so every game Steam starts
-# inherits it. Steam's menu entry points here while the overlay is on in
-# Settings (see settings-game-overlay); if mangohud has gone since, Steam
-# starts as usual.
+# Starts Steam from Valve's package (or Debian's steam-installer) with the
+# performance overlay set up the way MangoHud's own `mangohud` command does
+# it, so every game Steam starts inherits it. Steam's menu entry points here
+# while the overlay is on in Settings (see settings-game-overlay); if
+# mangohud has gone since, Steam starts as usual.
 
 if ls /usr/share/vulkan/implicit_layer.d/MangoHud*.json >/dev/null 2>&1; then
     config="${XDG_CONFIG_HOME:-$HOME/.config}/MangoHud"
@@ -23,4 +23,8 @@ if ls /usr/share/vulkan/implicit_layer.d/MangoHud*.json >/dev/null 2>&1; then
     *) export LD_PRELOAD="${LD_PRELOAD:+$LD_PRELOAD:}$lib" ;;
     esac
 fi
-exec /usr/bin/steam "$@"
+# Valve's package, or Debian's steam-installer.
+if [ -x /usr/bin/steam ]; then
+    exec /usr/bin/steam "$@"
+fi
+exec /usr/games/steam "$@"

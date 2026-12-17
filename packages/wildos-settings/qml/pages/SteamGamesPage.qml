@@ -12,6 +12,9 @@ import WildOS.UI as UI
 PageScroll {
     id: page
 
+    // Steam may have been installed since Settings last looked.
+    Component.onCompleted: Compat32.refresh()
+
     SteamGamingSection {
         title: qsTr("Steam and 32-bit games")
     }

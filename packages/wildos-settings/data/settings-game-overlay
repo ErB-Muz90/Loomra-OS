@@ -55,7 +55,9 @@ steam_entry() {
     if [ -e "$ENTRY" ] && ! grep -qx "$MARK" "$ENTRY"; then
         return 0
     fi
-    sed -e 's|^Exec=/usr/bin/steam|Exec=/usr/libexec/wildos/steam-overlay|' \
+    # Valve's package starts /usr/bin/steam, Debian's steam-installer
+    # /usr/games/steam; steam-overlay starts whichever is here.
+    sed -e 's#^Exec=/usr/\(bin\|games\)/steam#Exec=/usr/libexec/wildos/steam-overlay#' \
         -e "s|^\[Desktop Entry\]\$|&\n$MARK|" \
         /usr/share/applications/steam.desktop > "$ENTRY.new" && mv "$ENTRY.new" "$ENTRY"
 }
@@ -81,12 +83,12 @@ case "${1:-} ${2:-}" in
         fi
     fi
     # shellcheck disable=SC2086
-    DEBIAN_FRONTEND=noninteractive apt-get -y -q --no-install-recommends \
+    DEBIAN_FRONTEND=noninteractive apt-get -y -q --no-install-recommends -o DPkg::Lock::Timeout=300 \
         -o Dpkg::Options::=--force-confdef -o Dpkg::Options::=--force-confold install $packages >/dev/null || exit 4
     ;;
 "system off")
-    DEBIAN_FRONTEND=noninteractive apt-get -y -q remove mangohud 'mangohud:i386' >/dev/null 2>&1 \
-        || DEBIAN_FRONTEND=noninteractive apt-get -y -q remove mangohud >/dev/null || exit 4
+    DEBIAN_FRONTEND=noninteractive apt-get -y -q -o DPkg::Lock::Timeout=300 remove mangohud 'mangohud:i386' >/dev/null 2>&1 \
+        || DEBIAN_FRONTEND=noninteractive apt-get -y -q -o DPkg::Lock::Timeout=300 remove mangohud >/dev/null || exit 4
     ;;
 "steam on")
     steam_entry || exit 4
@@ -122,7 +124,7 @@ case "${1:-} ${2:-}" in
     ;;
 "status ")
     if flatpak override --user --show "$APP" 2>/dev/null | grep -q '^MANGOHUD=1$' \
-        || { [ -x /usr/bin/steam ] && ls /usr/share/vulkan/implicit_layer.d/MangoHud*.json >/dev/null 2>&1; }; then
+        || { { [ -x /usr/bin/steam ] || [ -x /usr/games/steam ]; } && ls /usr/share/vulkan/implicit_layer.d/MangoHud*.json >/dev/null 2>&1; }; then
         echo on
     else
         echo off

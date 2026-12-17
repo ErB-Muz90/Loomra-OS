@@ -39,7 +39,7 @@ ColumnLayout {
                 description: Compat32.overlayBusy
                     ? (Compat32.overlay ? qsTr("Turning it off…") : qsTr("Downloading the overlay…"))
                     : !Compat32.steamInstalled && !Compat32.steamDeb && !Compat32.overlay
-                    ? qsTr("Frame rate, frame time, and processor and graphics readings, in Vulkan and Proton games. Install Steam from the Store first.")
+                    ? qsTr("Frame rate, frame time, and processor and graphics readings, in Vulkan and Proton games. Install Steam first: find it in the Store, which takes you to Valve's download. This switch works as soon as Steam is installed.")
                     : qsTr("Frame rate, frame time, and processor and graphics readings, in Vulkan and Proton games.")
                 status: overlayToggle.checked ? qsTr("On") : qsTr("Off")
 

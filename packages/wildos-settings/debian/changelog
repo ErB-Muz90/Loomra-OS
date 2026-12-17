@@ -1,3 +1,15 @@
+wildos-settings (0.1.230) trixie; urgency=medium
+
+  * Steam and games: the performance overlay and Gamescope switches work
+    with Debian's Steam package (steam-installer, /usr/games/steam) as well
+    as Valve's, and the page notices Steam being installed while Settings
+    is open instead of keeping the switches greyed out until it is
+    reopened. With no Steam, they say where to get it. Turning either on
+    while another install is still running waits for it instead of
+    failing (#230).
+
+ -- Wild OS Developers <dev@wildos.io>  Thu, 17 Dec 2026 08:35:15 +0000
+
 wildos-settings (0.1.229) trixie; urgency=medium
 
   * App permissions > Location shows recent activity: the apps given your
