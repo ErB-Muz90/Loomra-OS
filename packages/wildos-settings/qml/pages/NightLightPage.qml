@@ -2,29 +2,62 @@ import QtQuick
 import QtQuick.Layouts
 import WildOS.Settings
 import WildOS.UI as UI
+import org.kde.plasma.private.brightnesscontrolplugin
 
 // Night light, after Windows 11: the switch, how warm, and when. The
 // settings are KWin's own (kwinrc, NightColor), which it rereads when asked.
 PageScroll {
     id: page
 
-    property int revision: 0
-    readonly property bool active: { revision; return System.config("kwinrc", "NightColor", "Active", false); }
+    // kwinrc's NightColor group, read again after every change made here
+    // and whenever KWin reports one (the Quick settings tile, for one). It
+    // is one object that is replaced. Bindings that read a counter only to
+    // depend on it lost that dependency when the page was compiled ahead
+    // of time, so the switches never showed a change until the page was
+    // opened again.
+    property var settings: read()
+
+    function read() {
+        const c = (key, fallback) => System.config("kwinrc", "NightColor", key, fallback);
+        return {
+            active: c("Active", false),
+            mode: c("Mode", ""),
+            temperature: c("NightTemperature", 4500),
+            dayTemperature: c("DayTemperature", 6500),
+            evening: c("EveningBeginFixed", "1800"),
+            morning: c("MorningBeginFixed", "0600"),
+            latitudeAuto: c("LatitudeAuto", ""),
+            longitudeAuto: c("LongitudeAuto", ""),
+            latitudeFixed: c("LatitudeFixed", ""),
+            longitudeFixed: c("LongitudeFixed", "")
+        };
+    }
+
+    function refresh() {
+        settings = read();
+    }
+
+    NightLightControl {
+        onEnabledChanged: page.refresh()
+        onModeChanged: page.refresh()
+        onTargetTemperatureChanged: page.refresh()
+    }
+
+    readonly property bool active: settings.active
     // KWin spells the schedule by name; older Wild OS wrote its number.
     readonly property var modeNames: ["Automatic", "Location", "Times", "Constant"]
     readonly property int mode: {
-        revision;
-        const stored = String(System.config("kwinrc", "NightColor", "Mode", ""));
+        const stored = String(settings.mode);
         const named = modeNames.indexOf(stored);
         return named >= 0 ? named : (parseInt(stored) || 0);
     }
-    readonly property int temperature: { revision; return System.config("kwinrc", "NightColor", "NightTemperature", 4500); }
+    readonly property int temperature: settings.temperature
     // KWin's day colour, used outside the night light hours on a schedule.
     // Daylight (6500K) is no shift at all, which is how it starts.
-    readonly property int dayTemperature: { revision; return System.config("kwinrc", "NightColor", "DayTemperature", 6500); }
+    readonly property int dayTemperature: settings.dayTemperature
     readonly property bool warmerByDay: dayTemperature < neutral
-    readonly property string evening: { revision; return System.config("kwinrc", "NightColor", "EveningBeginFixed", "1800"); }
-    readonly property string morning: { revision; return System.config("kwinrc", "NightColor", "MorningBeginFixed", "0600"); }
+    readonly property string evening: settings.evening
+    readonly property string morning: settings.morning
 
     // Warmest is 1900K; the strength slider runs from daylight to that.
     readonly property int warmest: 1900
@@ -41,7 +74,7 @@ PageScroll {
     function set(key, value) {
         System.setConfig("kwinrc", "NightColor", key, value);
         System.reloadKWin();
-        revision++;
+        refresh();
     }
 
     // Sunset needs to know where the computer is. With location services
@@ -49,14 +82,8 @@ PageScroll {
     // which starts as the time zone's city.
     readonly property bool locating: System.locationServices && AppAccess.locationOn
     readonly property var zone: NightSchedule.zonePlace()
-    readonly property real latitude: {
-        revision;
-        return parseFloat(System.config("kwinrc", "NightColor", mode === 0 ? "LatitudeAuto" : "LatitudeFixed", ""));
-    }
-    readonly property real longitude: {
-        revision;
-        return parseFloat(System.config("kwinrc", "NightColor", mode === 0 ? "LongitudeAuto" : "LongitudeFixed", ""));
-    }
+    readonly property real latitude: parseFloat(mode === 0 ? settings.latitudeAuto : settings.latitudeFixed)
+    readonly property real longitude: parseFloat(mode === 0 ? settings.longitudeAuto : settings.longitudeFixed)
     readonly property string sunText: {
         // KWin leaves 0, 0 until location services have found the computer.
         if (isNaN(latitude) || isNaN(longitude) || (mode === 0 && latitude === 0 && longitude === 0)) {
@@ -74,7 +101,7 @@ PageScroll {
             System.setConfig("kwinrc", "NightColor", key, values[key]);
         }
         System.reloadKWin();
-        revision++;
+        refresh();
     }
 
     function useSunset() {
@@ -83,7 +110,7 @@ PageScroll {
             return;
         }
         const values = { Mode: "Location" };
-        if (System.config("kwinrc", "NightColor", "LatitudeFixed", "") === "" && zone.place !== undefined) {
+        if (settings.latitudeFixed === "" && zone.place !== undefined) {
             values.LatitudeFixed = round(zone.latitude);
             values.LongitudeFixed = round(zone.longitude);
         }
