@@ -3533,10 +3533,6 @@
     <context>
         <name>Compat32</name>
         <message>
-            <source>Install Steam from the Store first.</source>
-            <translation>Najpierw zainstaluj Steam ze Store.</translation>
-        </message>
-        <message>
             <source>The overlay could not be downloaded. Check you're online and try again.</source>
             <translation>Nie można pobrać nakładki. Sprawdź połączenie z Internetem i spróbuj ponownie.</translation>
         </message>
@@ -3559,6 +3555,10 @@
         <message>
             <source>Gamescope could not be removed.</source>
             <translation>Nie udało się usunąć gamescope.</translation>
+        </message>
+        <message>
+            <source>Install Steam first. The Store takes you to Valve's download.</source>
+            <translation type="unfinished" />
         </message>
     </context>
     <context>
@@ -6644,10 +6644,6 @@
             <translation>Pobieranie nakładki…</translation>
         </message>
         <message>
-            <source>Frame rate, frame time, and processor and graphics readings, in Vulkan and Proton games. Install Steam from the Store first.</source>
-            <translation>Liczba klatek, czas klatki oraz odczyty procesora i grafiki w grach Vulkan i Proton. Najpierw zainstaluj Steam ze Store.</translation>
-        </message>
-        <message>
             <source>Frame rate, frame time, and processor and graphics readings, in Vulkan and Proton games.</source>
             <translation>Liczba klatek, czas klatki oraz odczyty procesora i grafiki w grach Vulkan i Proton.</translation>
         </message>
@@ -6783,6 +6779,10 @@
             <source>While a game is running</source>
             <translation>Podczas działania gry</translation>
         </message>
+        <message>
+            <source>Frame rate, frame time, and processor and graphics readings, in Vulkan and Proton games. Install Steam first: Get it in the Store, which also turns on 32-bit apps. This switch works as soon as Steam is installed.</source>
+            <translation type="unfinished" />
+        </message>
     </context>
     <context>
         <name>GamescopeSection</name>
@@ -6801,10 +6801,6 @@
         <message>
             <source>Downloading gamescope…</source>
             <translation>Pobieranie gamescope…</translation>
-        </message>
-        <message>
-            <source>Runs a game in a window of its own size: upscale an older game to your screen, or give it a resolution or frame rate cap of its own. Install Steam from the Store first.</source>
-            <translation>Uruchamia grę w oknie o własnym rozmiarze: przeskaluj starszą grę do ekranu albo nadaj jej własną rozdzielczość lub limit klatek. Najpierw zainstaluj Steam ze Store.</translation>
         </message>
         <message>
             <source>Runs a game in a window of its own size: upscale an older game to your screen, or give it a resolution or frame rate cap of its own.</source>
@@ -6829,6 +6825,10 @@
         <message>
             <source>Copy</source>
             <translation>Kopiuj</translation>
+        </message>
+        <message>
+            <source>Runs a game in a window of its own size: upscale an older game to your screen, or give it a resolution or frame rate cap of its own. Install Steam first: Get it in the Store, which also turns on 32-bit apps. This switch works as soon as Steam is installed.</source>
+            <translation type="unfinished" />
         </message>
     </context>
     <context>
@@ -14891,6 +14891,14 @@
             <source>Location services are off</source>
             <translation>Usługi lokalizacji są wyłączone</translation>
         </message>
+        <message>
+            <source>Screen lock</source>
+            <translation type="unfinished">Blokada ekranu</translation>
+        </message>
+        <message>
+            <source>When the screen locks and asks for your password</source>
+            <translation type="unfinished">Kiedy ekran się blokuje i prosi o hasło</translation>
+        </message>
     </context>
     <context>
         <name>Processor</name>
@@ -21697,10 +21705,6 @@
             <translation>Zapytaj mnie najpierw</translation>
         </message>
         <message>
-            <source>Restart when no one is signed in</source>
-            <translation>Uruchom ponownie, gdy nikt nie jest zalogowany</translation>
-        </message>
-        <message>
             <source>Update channel</source>
             <translation>Kanał aktualizacji</translation>
         </message>
@@ -21879,6 +21883,10 @@
         <message>
             <source>End time</source>
             <translation>Godzina zakończenia</translation>
+        </message>
+        <message>
+            <source>Restart when no one is using the PC</source>
+            <translation type="unfinished" />
         </message>
     </context>
     <context>

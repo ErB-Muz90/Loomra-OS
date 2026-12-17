@@ -3533,10 +3533,6 @@
     <context>
         <name>Compat32</name>
         <message>
-            <source>Install Steam from the Store first.</source>
-            <translation>Nejprve nainstalujte Steam ze Store.</translation>
-        </message>
-        <message>
             <source>The overlay could not be downloaded. Check you're online and try again.</source>
             <translation>Překryvnou vrstvu se nepodařilo stáhnout. Zkontrolujte, zda jste online, a zkuste to znovu.</translation>
         </message>
@@ -3559,6 +3555,10 @@
         <message>
             <source>Gamescope could not be removed.</source>
             <translation>gamescope se nepodařilo odebrat.</translation>
+        </message>
+        <message>
+            <source>Install Steam first. The Store takes you to Valve's download.</source>
+            <translation type="unfinished" />
         </message>
     </context>
     <context>
@@ -6644,10 +6644,6 @@
             <translation>Stahování překryvné vrstvy…</translation>
         </message>
         <message>
-            <source>Frame rate, frame time, and processor and graphics readings, in Vulkan and Proton games. Install Steam from the Store first.</source>
-            <translation>Snímková frekvence, doba snímku a údaje procesoru a grafiky ve hrách pro Vulkan a Proton. Nejdřív nainstalujte Steam ze Store.</translation>
-        </message>
-        <message>
             <source>Frame rate, frame time, and processor and graphics readings, in Vulkan and Proton games.</source>
             <translation>Snímková frekvence, doba snímku a údaje procesoru a grafiky ve hrách pro Vulkan a Proton.</translation>
         </message>
@@ -6783,6 +6779,10 @@
             <source>While a game is running</source>
             <translation>Když běží hra</translation>
         </message>
+        <message>
+            <source>Frame rate, frame time, and processor and graphics readings, in Vulkan and Proton games. Install Steam first: Get it in the Store, which also turns on 32-bit apps. This switch works as soon as Steam is installed.</source>
+            <translation type="unfinished" />
+        </message>
     </context>
     <context>
         <name>GamescopeSection</name>
@@ -6801,10 +6801,6 @@
         <message>
             <source>Downloading gamescope…</source>
             <translation>Stahuje se gamescope…</translation>
-        </message>
-        <message>
-            <source>Runs a game in a window of its own size: upscale an older game to your screen, or give it a resolution or frame rate cap of its own. Install Steam from the Store first.</source>
-            <translation>Spustí hru v okně vlastní velikosti: roztáhne starší hru na celou obrazovku, nebo jí dá vlastní rozlišení či omezení snímků. Nejprve nainstalujte Steam ze Store.</translation>
         </message>
         <message>
             <source>Runs a game in a window of its own size: upscale an older game to your screen, or give it a resolution or frame rate cap of its own.</source>
@@ -6829,6 +6825,10 @@
         <message>
             <source>Copy</source>
             <translation>Kopírovat</translation>
+        </message>
+        <message>
+            <source>Runs a game in a window of its own size: upscale an older game to your screen, or give it a resolution or frame rate cap of its own. Install Steam first: Get it in the Store, which also turns on 32-bit apps. This switch works as soon as Steam is installed.</source>
+            <translation type="unfinished" />
         </message>
     </context>
     <context>
@@ -14891,6 +14891,14 @@
             <source>Location services are off</source>
             <translation>Služby určování polohy jsou vypnuté</translation>
         </message>
+        <message>
+            <source>Screen lock</source>
+            <translation type="unfinished">Zamykání obrazovky</translation>
+        </message>
+        <message>
+            <source>When the screen locks and asks for your password</source>
+            <translation type="unfinished" />
+        </message>
     </context>
     <context>
         <name>Processor</name>
@@ -21697,10 +21705,6 @@
             <translation>Nejdřív se zeptat</translation>
         </message>
         <message>
-            <source>Restart when no one is signed in</source>
-            <translation>Restartovat, když není nikdo přihlášený</translation>
-        </message>
-        <message>
             <source>Update channel</source>
             <translation>Kanál aktualizací</translation>
         </message>
@@ -21879,6 +21883,10 @@
         <message>
             <source>End time</source>
             <translation>Čas konce</translation>
+        </message>
+        <message>
+            <source>Restart when no one is using the PC</source>
+            <translation type="unfinished" />
         </message>
     </context>
     <context>

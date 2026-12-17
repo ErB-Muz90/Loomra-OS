@@ -3530,10 +3530,6 @@
     <context>
         <name>Compat32</name>
         <message>
-            <source>Install Steam from the Store first.</source>
-            <translation>आधी Store मधून Steam इंस्टॉल करा.</translation>
-        </message>
-        <message>
             <source>The overlay could not be downloaded. Check you're online and try again.</source>
             <translation>ओव्हरले डाउनलोड करता आले नाही. तुम्ही ऑनलाइन आहात का ते तपासा आणि पुन्हा प्रयत्न करा.</translation>
         </message>
@@ -3556,6 +3552,10 @@
         <message>
             <source>Gamescope could not be removed.</source>
             <translation>gamescope काढता आले नाही.</translation>
+        </message>
+        <message>
+            <source>Install Steam first. The Store takes you to Valve's download.</source>
+            <translation type="unfinished" />
         </message>
     </context>
     <context>
@@ -6641,10 +6641,6 @@
             <translation>ओव्हरले डाउनलोड होत आहे…</translation>
         </message>
         <message>
-            <source>Frame rate, frame time, and processor and graphics readings, in Vulkan and Proton games. Install Steam from the Store first.</source>
-            <translation>Vulkan आणि Proton गेम्समध्ये फ्रेम रेट, फ्रेम टाइम, आणि प्रोसेसर व ग्राफिक्स रीडिंग्ज. आधी Store मधून Steam इंस्टॉल करा.</translation>
-        </message>
-        <message>
             <source>Frame rate, frame time, and processor and graphics readings, in Vulkan and Proton games.</source>
             <translation>Vulkan आणि Proton गेम्समध्ये फ्रेम रेट, फ्रेम टाइम, आणि प्रोसेसर व ग्राफिक्स रीडिंग्ज.</translation>
         </message>
@@ -6780,6 +6776,10 @@
             <source>While a game is running</source>
             <translation>गेम चालू असताना</translation>
         </message>
+        <message>
+            <source>Frame rate, frame time, and processor and graphics readings, in Vulkan and Proton games. Install Steam first: Get it in the Store, which also turns on 32-bit apps. This switch works as soon as Steam is installed.</source>
+            <translation type="unfinished" />
+        </message>
     </context>
     <context>
         <name>GamescopeSection</name>
@@ -6798,10 +6798,6 @@
         <message>
             <source>Downloading gamescope…</source>
             <translation>gamescope डाउनलोड होत आहे…</translation>
-        </message>
-        <message>
-            <source>Runs a game in a window of its own size: upscale an older game to your screen, or give it a resolution or frame rate cap of its own. Install Steam from the Store first.</source>
-            <translation>गेम त्याच्या स्वतःच्या आकाराच्या विंडोमध्ये चालवते: जुना गेम तुमच्या स्क्रीनएवढा मोठा करा, किंवा त्याला स्वतःचे रिझोल्यूशन किंवा फ्रेम रेट मर्यादा द्या. आधी Store मधून Steam इंस्टॉल करा.</translation>
         </message>
         <message>
             <source>Runs a game in a window of its own size: upscale an older game to your screen, or give it a resolution or frame rate cap of its own.</source>
@@ -6826,6 +6822,10 @@
         <message>
             <source>Copy</source>
             <translation>कॉपी करा</translation>
+        </message>
+        <message>
+            <source>Runs a game in a window of its own size: upscale an older game to your screen, or give it a resolution or frame rate cap of its own. Install Steam first: Get it in the Store, which also turns on 32-bit apps. This switch works as soon as Steam is installed.</source>
+            <translation type="unfinished" />
         </message>
     </context>
     <context>
@@ -14879,6 +14879,14 @@
             <source>Location services are off</source>
             <translation>स्थान सेवा बंद आहेत</translation>
         </message>
+        <message>
+            <source>Screen lock</source>
+            <translation type="unfinished">स्क्रीन लॉक</translation>
+        </message>
+        <message>
+            <source>When the screen locks and asks for your password</source>
+            <translation type="unfinished" />
+        </message>
     </context>
     <context>
         <name>Processor</name>
@@ -21684,10 +21692,6 @@
             <translation>आधी मला विचारा</translation>
         </message>
         <message>
-            <source>Restart when no one is signed in</source>
-            <translation>कोणीही साइन इन केलेले नसताना रीस्टार्ट करा</translation>
-        </message>
-        <message>
             <source>Update channel</source>
             <translation>अपडेट चॅनल</translation>
         </message>
@@ -21865,6 +21869,10 @@
         <message>
             <source>End time</source>
             <translation>शेवटची वेळ</translation>
+        </message>
+        <message>
+            <source>Restart when no one is using the PC</source>
+            <translation type="unfinished" />
         </message>
     </context>
     <context>

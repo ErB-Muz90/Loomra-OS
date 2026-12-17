@@ -8,8 +8,9 @@ import WildOS.SystemDialogs.Backend
 // A board drawn the way the artboards are, 1440 by 900 over a picture, for
 // design reviews. The compositor's blur is stood in for by blurring the
 // picture itself. Boards: permission (and permission-unverified,
-// permission-admins, permission-wrong), security, prompts, and Windows
-// mode's winmode-shutdown (9.9) and winmode-devices (9.10), and installs.
+// permission-admins, permission-wrong), security, prompts, restart-countdown
+// (at a picked time and automatic, side by side), and Windows mode's
+// winmode-shutdown (9.9) and winmode-devices (9.10), and installs.
 Window {
     id: window
 
@@ -19,6 +20,7 @@ Window {
 
     readonly property bool permission: board.startsWith("permission")
     readonly property bool winmode: board.startsWith("winmode")
+    readonly property bool countdown: board === "restart-countdown"
 
     width: 1440
     height: 900
@@ -48,7 +50,7 @@ Window {
     Rectangle {
         anchors.fill: parent
         visible: window.board !== "installs"
-        color: window.permission ? Qt.rgba(UI.Style.scrim.r, UI.Style.scrim.g, UI.Style.scrim.b, 0.55)
+        color: window.permission || window.countdown ? Qt.rgba(UI.Style.scrim.r, UI.Style.scrim.g, UI.Style.scrim.b, 0.55)
              : window.winmode ? UI.Style.scrim
              : window.board === "security" ? Qt.rgba(UI.Style.wallpaperDim.r, UI.Style.wallpaperDim.g, UI.Style.wallpaperDim.b, 0.5)
              : Qt.rgba(UI.Style.scrim.r, UI.Style.scrim.g, UI.Style.scrim.b, 0.2)
@@ -60,6 +62,25 @@ Window {
         y: 190
         height: implicitHeight
         Component.onCompleted: takeFocus()
+    }
+
+    Row {
+        x: 120
+        y: 190
+        spacing: 120
+        visible: window.countdown
+
+        RestartCard {
+            countdown: true
+            security: true
+            seconds: 108
+        }
+
+        RestartCard {
+            countdown: true
+            automatic: true
+            seconds: 1
+        }
     }
 
     SecurityContent {

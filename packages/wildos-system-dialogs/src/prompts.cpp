@@ -3,11 +3,13 @@
 #include "clockformat.h"
 
 #include <KConfigGroup>
+#include <KIdleTime>
 #include <KService>
 #include <KSharedConfig>
 
 #include <QCoreApplication>
 #include <QDBusConnection>
+#include <QDBusArgument>
 #include <QDBusConnectionInterface>
 #include <QDBusMessage>
 #include <QDBusPendingCallWatcher>
@@ -43,7 +45,19 @@ const QString profileInterface = QStringLiteral("org.kde.Solid.PowerManagement.A
 const QString rebootRequired = QStringLiteral("/run/reboot-required");
 const QString preparedUpdate = QStringLiteral("/var/lib/PackageKit/prepared-update");
 constexpr int snoozeHours = 4;
-constexpr int warningSeconds = 60;
+// The screen-wide countdown before a restart nobody clicked, and the
+// notification that comes this many minutes before it.
+constexpr int warningSeconds = 120;
+constexpr int noticeMinutes = 15;
+// Nobody has touched the PC for this long: it counts as not in use, as
+// Windows judges it for restarting outside active hours.
+constexpr int idleMinutes = 10;
+// After an automatic restart was tried (and an app asking to save called
+// it off), the next try waits this long.
+constexpr int retryMinutes = 60;
+const QString restartChoice = QStringLiteral("/etc/apt/apt.conf.d/52wildos-restart");
+const QString notifications = QStringLiteral("org.freedesktop.Notifications");
+const QString notificationsPath = QStringLiteral("/org/freedesktop/Notifications");
 // A restart picked for a time the computer slept through is not made
 // later without asking again.
 constexpr int lateMinutes = 30;
@@ -112,9 +126,13 @@ QDateTime bootTime()
     return QDateTime::currentDateTime().addMSecs(-qint64(seconds * 1000));
 }
 
+// Read afresh each time: a time picked from Settings > Updates comes from
+// another wildos-dialogs process, which the session's copy never saw.
 KConfigGroup restartConfig()
 {
-    return KSharedConfig::openConfig(Prompts::configFile())->group(QStringLiteral("Restart"));
+    KSharedConfigPtr config = KSharedConfig::openConfig(Prompts::configFile());
+    config->reparseConfiguration();
+    return config->group(QStringLiteral("Restart"));
 }
 
 // Settings > Updates' pause and active hours (wildos-settings
@@ -331,6 +349,10 @@ void Prompts::dismiss()
         notNow();
         return;
     }
+    if (m_showing == QLatin1String("restartcountdown")) {
+        snooze(60);
+        return;
+    }
     if (m_showing == QLatin1String("compat32")) {
         m_compat32QuietUntil = QDateTime::currentDateTime().addSecs(compat32QuietMinutes * 60);
     }
@@ -354,6 +376,33 @@ void Prompts::watch()
         setScheduled({});
     }
     m_snoozedUntil = QDateTime::currentDateTime().addSecs(120);
+
+    // Whether someone is at the PC, for automatic restarts. KIdleTime only
+    // says when a stretch without input passes and when input comes back.
+    KIdleTime *idle = KIdleTime::instance();
+    idle->addIdleTimeout(idleMinutes * 60 * 1000);
+    connect(idle, &KIdleTime::timeoutReached, this, [this, idle] {
+        m_idle = true;
+        idle->catchNextResumeEvent();
+    });
+    connect(idle, &KIdleTime::resumingFromIdle, this, [this] {
+        m_idle = false;
+        if (m_autoCountdown && m_countdownTimer.isActive()) {
+            // Someone is back: no restart under their hands. The usual
+            // question takes the countdown's place.
+            m_countdownTimer.stop();
+            m_countdown = 0;
+            m_autoCountdown = false;
+            Q_EMIT countdownChanged();
+            dropAutoRestart();
+            showRestart();
+            return;
+        }
+        dropAutoRestart();
+    });
+    QDBusConnection::sessionBus().connect(notifications, notificationsPath, notifications, QStringLiteral("ActionInvoked"), this,
+                                          SLOT(restartNoticeAction(uint, QString)));
+
     m_restartCheck.setInterval(30 * 1000);
     connect(&m_restartCheck, &QTimer::timeout, this, &Prompts::checkRestart);
     m_restartCheck.start();
@@ -814,27 +863,233 @@ void Prompts::checkRestart()
     // a file behind, so a time the person picked counts as pending too.
     if (!restartPending() && !at.isValid()) {
         m_restartAsked = false;
+        dropAutoRestart();
+        return;
+    }
+    if (m_countdownTimer.isActive()) {
         return;
     }
     if (at.isValid()) {
-        if (now < at || m_countdown > 0) {
+        if (now < at) {
+            if (now.secsTo(at) <= noticeMinutes * 60 && m_noticeFor != at) {
+                m_noticeFor = at;
+                notifyRestart(tr("Wild OS will restart at %1").arg(ClockFormat::time(at.time())),
+                              tr("To finish updating, at the time you chose. Save your work before then."));
+            }
             return;
         }
         if (at.secsTo(now) > lateMinutes * 60) {
             setScheduled({});
+            closeRestartNotice();
             showRestart();
             return;
         }
-        // The time the person picked: a minute's warning, then restart.
-        m_info.insert(QStringLiteral("mode"), QStringLiteral("countdown"));
-        m_countdown = warningSeconds;
-        m_countdownTimer.start();
-        Q_EMIT countdownChanged();
-        show(QStringLiteral("restart"));
+        // A game, a film or a presentation holds the restart until it ends;
+        // one that runs on past the late limit gets the question instead.
+        if (busy(false)) {
+            return;
+        }
+        startCountdown(false);
+        return;
+    }
+    if (checkAutoRestart(now)) {
         return;
     }
     if (m_showing.isEmpty() && (!m_snoozedUntil.isValid() || now >= m_snoozedUntil) && !quietForUpdates(now)) {
         showRestart();
+    }
+}
+
+// "Restart when no one is using the PC" (Settings > Updates): outside
+// active hours, once nobody has used the PC for a while or it is locked,
+// nothing is playing or running full screen and nobody else is signed in,
+// a notification, then the countdown 15 minutes later if all of that still
+// holds. Using the PC again calls it off. True while one is planned.
+bool Prompts::checkAutoRestart(const QDateTime &now)
+{
+    const bool allowed = !m_demo && restartPending() && QFileInfo::exists(restartChoice) && !quietForUpdates(now)
+        && (!m_autoHeldUntil.isValid() || now >= m_autoHeldUntil) && away() && !busy(true) && aloneOnPc();
+    if (!allowed) {
+        dropAutoRestart();
+        return false;
+    }
+    if (!m_autoNoticeAt.isValid()) {
+        m_autoNoticeAt = now;
+        notifyRestart(tr("Wild OS will restart in %1 minutes").arg(noticeMinutes),
+                      tr("To finish updating, as no one is using the PC. Using it again puts the restart off."));
+        return true;
+    }
+    if (m_autoNoticeAt.secsTo(now) >= noticeMinutes * 60) {
+        startCountdown(true);
+    }
+    return true;
+}
+
+void Prompts::dropAutoRestart()
+{
+    if (m_autoNoticeAt.isValid()) {
+        m_autoNoticeAt = {};
+        closeRestartNotice();
+    }
+}
+
+void Prompts::startCountdown(bool automatic)
+{
+    closeRestartNotice();
+    m_autoCountdown = automatic;
+    m_info.insert(QStringLiteral("mode"), QStringLiteral("countdown"));
+    m_info.insert(QStringLiteral("automatic"), automatic);
+    m_countdown = warningSeconds;
+    m_countdownTimer.start();
+    Q_EMIT countdownChanged();
+    playSound(QStringLiteral("dialog-warning"));
+    show(QStringLiteral("restartcountdown"));
+}
+
+// Nobody at the PC: no input for a while, or the screen locked.
+bool Prompts::away() const
+{
+    if (m_idle) {
+        return true;
+    }
+    auto message = QDBusMessage::createMethodCall(QStringLiteral("org.freedesktop.ScreenSaver"), QStringLiteral("/ScreenSaver"),
+                                                  QStringLiteral("org.freedesktop.ScreenSaver"), QStringLiteral("GetActive"));
+    const QDBusReply<bool> locked = QDBusConnection::sessionBus().call(message, QDBus::Block, 1500);
+    return locked.isValid() && locked.value();
+}
+
+// Something a restart must not cut short. Always: a game (GameMode), an
+// app keeping the screen on (a film, a presentation, a game with a
+// controller), or a program holding off shutdowns. Strictly, for restarts
+// nobody picked: also music or a download keeping the PC awake.
+bool Prompts::busy(bool strict) const
+{
+    auto gameMode = QDBusMessage::createMethodCall(QStringLiteral("com.feralinteractive.GameMode"), QStringLiteral("/com/feralinteractive/GameMode"),
+                                                   QStringLiteral("org.freedesktop.DBus.Properties"), QStringLiteral("Get"));
+    gameMode << QStringLiteral("com.feralinteractive.GameMode") << QStringLiteral("ClientCount");
+    const QDBusReply<QDBusVariant> games = QDBusConnection::sessionBus().call(gameMode, QDBus::Block, 1000);
+    if (games.isValid() && games.value().variant().toInt() > 0) {
+        return true;
+    }
+
+    // PowerDevil's policies: 1 interrupting the session (sleep), 4 the
+    // screen's settings (dimming, turning off).
+    for (uint policy : {4u, 1u}) {
+        if (policy == 1 && !strict) {
+            break;
+        }
+        auto has = QDBusMessage::createMethodCall(profileService, QStringLiteral("/org/kde/Solid/PowerManagement/PolicyAgent"),
+                                                  QStringLiteral("org.kde.Solid.PowerManagement.PolicyAgent"), QStringLiteral("HasInhibition"));
+        has << policy;
+        const QDBusReply<bool> held = QDBusConnection::sessionBus().call(has, QDBus::Block, 1500);
+        if (held.isValid() && held.value()) {
+            return true;
+        }
+    }
+
+    auto list = QDBusMessage::createMethodCall(QStringLiteral("org.freedesktop.login1"), QStringLiteral("/org/freedesktop/login1"),
+                                               QStringLiteral("org.freedesktop.login1.Manager"), QStringLiteral("ListInhibitors"));
+    const QDBusMessage reply = QDBusConnection::systemBus().call(list, QDBus::Block, 1500);
+    if (reply.type() != QDBusMessage::ReplyMessage || reply.arguments().isEmpty()) {
+        return false;
+    }
+    const QDBusArgument arg = reply.arguments().constFirst().value<QDBusArgument>();
+    arg.beginArray();
+    bool blocked = false;
+    while (!arg.atEnd()) {
+        QString what, who, why, mode;
+        uint uid = 0;
+        uint pid = 0;
+        arg.beginStructure();
+        arg >> what >> who >> why >> mode >> uid >> pid;
+        arg.endStructure();
+        if (mode != QLatin1String("block")) {
+            continue;
+        }
+        const QStringList kinds = what.split(QLatin1Char(':'));
+        if (kinds.contains(QLatin1String("shutdown")) || (strict && (kinds.contains(QLatin1String("sleep")) || kinds.contains(QLatin1String("idle"))))) {
+            blocked = true;
+        }
+    }
+    arg.endArray();
+    return blocked;
+}
+
+// Nobody else is signed in, here or over the network: the restart would
+// end their session without a word to them.
+bool Prompts::aloneOnPc() const
+{
+    QProcess loginctl;
+    loginctl.start(QStringLiteral("loginctl"), {QStringLiteral("list-sessions"), QStringLiteral("--json=short")});
+    if (!loginctl.waitForFinished(3000) || loginctl.exitCode() != 0) {
+        return false;
+    }
+    const QJsonArray sessions = QJsonDocument::fromJson(loginctl.readAllStandardOutput()).array();
+    int people = 0;
+    for (const QJsonValue &session : sessions) {
+        if (session.toObject().value(QStringLiteral("class")).toString().startsWith(QLatin1String("user"))) {
+            ++people;
+        }
+    }
+    return people == 1;
+}
+
+// One notification at a time, replaced rather than stacked, kept on screen
+// until it is answered or the restart happens.
+void Prompts::notifyRestart(const QString &title, const QString &body)
+{
+    if (m_demo) {
+        return;
+    }
+    auto message = QDBusMessage::createMethodCall(notifications, notificationsPath, notifications, QStringLiteral("Notify"));
+    const QStringList actions{QStringLiteral("restart"), tr("Restart now"), QStringLiteral("later"), tr("Not now")};
+    const QVariantMap hints{{QStringLiteral("urgency"), QVariant::fromValue(uchar(2))},
+                            {QStringLiteral("desktop-entry"), QStringLiteral("org.wildos.settings")}};
+    message << QStringLiteral("Wild OS") << m_noticeId << QStringLiteral("system-reboot") << title << body << actions << hints << -1;
+    auto *watcher = new QDBusPendingCallWatcher(QDBusConnection::sessionBus().asyncCall(message), this);
+    connect(watcher, &QDBusPendingCallWatcher::finished, this, [this, watcher] {
+        watcher->deleteLater();
+        const QDBusPendingReply<uint> reply = *watcher;
+        if (reply.isValid()) {
+            m_noticeId = reply.value();
+        }
+    });
+}
+
+void Prompts::closeRestartNotice()
+{
+    if (m_noticeId == 0) {
+        return;
+    }
+    auto message = QDBusMessage::createMethodCall(notifications, notificationsPath, notifications, QStringLiteral("CloseNotification"));
+    message << m_noticeId;
+    QDBusConnection::sessionBus().asyncCall(message);
+    m_noticeId = 0;
+}
+
+void Prompts::restartNoticeAction(uint id, const QString &key)
+{
+    if (id == 0 || id != m_noticeId) {
+        return;
+    }
+    m_noticeId = 0;
+    if (key == QLatin1String("restart")) {
+        restartNow();
+        return;
+    }
+    if (key != QLatin1String("later")) {
+        return;
+    }
+    // Not now: a picked time is dropped and the question comes back later,
+    // as Not now on the prompt does; an automatic restart waits as long.
+    const QDateTime now = QDateTime::currentDateTime();
+    if (scheduled().isValid()) {
+        setScheduled({});
+        m_noticeFor = {};
+        m_snoozedUntil = now.addSecs(snoozeHours * 3600);
+    } else {
+        m_autoNoticeAt = {};
+        m_autoHeldUntil = now.addSecs(snoozeHours * 3600);
     }
 }
 
@@ -895,12 +1150,20 @@ void Prompts::restartNow()
 {
     m_countdownTimer.stop();
     m_countdown = 0;
+    m_autoCountdown = false;
     m_showing.clear();
     Q_EMIT showingChanged();
     if (m_demo) {
         return;
     }
+    closeRestartNotice();
     setScheduled({});
+    // An app asking to save calls the sign-out off, and the restart with
+    // it; nothing is asked again straight away.
+    const QDateTime now = QDateTime::currentDateTime();
+    m_autoNoticeAt = {};
+    m_autoHeldUntil = now.addSecs(retryMinutes * 60);
+    m_snoozedUntil = now.addSecs(retryMinutes * 60);
     // An update PackageKit prepared to install while the computer starts
     // needs telling to go ahead.
     if (QFileInfo::exists(preparedUpdate) && !QFileInfo::exists(QStringLiteral("/system-update"))) {
@@ -924,6 +1187,31 @@ void Prompts::schedule(const QString &when)
     if (!m_demo) {
         setScheduled(at);
     }
+    m_showing.clear();
+    Q_EMIT showingChanged();
+    if (m_oneShot) {
+        QTimer::singleShot(150, qApp, &QCoreApplication::quit);
+    }
+}
+
+// Snooze on the countdown: a picked time moves on by that long, and comes
+// with its notice again; an automatic restart waits as long before it is
+// planned again.
+void Prompts::snooze(int minutes)
+{
+    m_countdownTimer.stop();
+    m_countdown = 0;
+    Q_EMIT countdownChanged();
+    const QDateTime until = QDateTime::currentDateTime().addSecs(qBound(1, minutes, 24 * 60) * 60);
+    if (!m_demo) {
+        if (m_autoCountdown) {
+            m_autoNoticeAt = {};
+            m_autoHeldUntil = until;
+        } else {
+            setScheduled(until);
+        }
+    }
+    m_autoCountdown = false;
     m_showing.clear();
     Q_EMIT showingChanged();
     if (m_oneShot) {
@@ -1206,10 +1494,12 @@ void Prompts::demo(const QString &kind)
         show(QStringLiteral("battery"));
     } else if (kind == QLatin1String("restart")) {
         showRestart();
-    } else if (kind == QLatin1String("countdown")) {
-        m_info = {{QStringLiteral("mode"), QStringLiteral("countdown")}, {QStringLiteral("security"), true}};
-        m_countdown = 48;
-        show(QStringLiteral("restart"));
+    } else if (kind == QLatin1String("countdown") || kind == QLatin1String("countdown-auto")) {
+        m_info = {{QStringLiteral("mode"), QStringLiteral("countdown")}, {QStringLiteral("security"), true},
+                  {QStringLiteral("automatic"), kind == QLatin1String("countdown-auto")}};
+        m_autoCountdown = kind == QLatin1String("countdown-auto");
+        m_countdown = 108;
+        show(QStringLiteral("restartcountdown"));
     } else if (kind == QLatin1String("notresponding")) {
         m_info = {{QStringLiteral("appName"), QStringLiteral("Invoice Maker")}, {QStringLiteral("local"), true}};
         show(kind);

@@ -3530,10 +3530,6 @@
     <context>
         <name>Compat32</name>
         <message>
-            <source>Install Steam from the Store first.</source>
-            <translation>Installi kõigepealt Steam Store'st.</translation>
-        </message>
-        <message>
             <source>The overlay could not be downloaded. Check you're online and try again.</source>
             <translation>Ülekatet ei saanud alla laadida. Kontrolli, et oled võrgus, ja proovi uuesti.</translation>
         </message>
@@ -3556,6 +3552,10 @@
         <message>
             <source>Gamescope could not be removed.</source>
             <translation>gamescope'i ei saanud eemaldada.</translation>
+        </message>
+        <message>
+            <source>Install Steam first. The Store takes you to Valve's download.</source>
+            <translation type="unfinished" />
         </message>
     </context>
     <context>
@@ -6641,10 +6641,6 @@
             <translation>Ülekatte allalaadimine…</translation>
         </message>
         <message>
-            <source>Frame rate, frame time, and processor and graphics readings, in Vulkan and Proton games. Install Steam from the Store first.</source>
-            <translation>Kaadrisagedus, kaadriaeg ning protsessori ja graafika näidud Vulkani ja Protoni mängudes. Installi kõigepealt Store'ist Steam.</translation>
-        </message>
-        <message>
             <source>Frame rate, frame time, and processor and graphics readings, in Vulkan and Proton games.</source>
             <translation>Kaadrisagedus, kaadriaeg ning protsessori ja graafika näidud Vulkani ja Protoni mängudes.</translation>
         </message>
@@ -6780,6 +6776,10 @@
             <source>While a game is running</source>
             <translation>Mängu töötamise ajal</translation>
         </message>
+        <message>
+            <source>Frame rate, frame time, and processor and graphics readings, in Vulkan and Proton games. Install Steam first: Get it in the Store, which also turns on 32-bit apps. This switch works as soon as Steam is installed.</source>
+            <translation type="unfinished" />
+        </message>
     </context>
     <context>
         <name>GamescopeSection</name>
@@ -6798,10 +6798,6 @@
         <message>
             <source>Downloading gamescope…</source>
             <translation>gamescope'i allalaadimine…</translation>
-        </message>
-        <message>
-            <source>Runs a game in a window of its own size: upscale an older game to your screen, or give it a resolution or frame rate cap of its own. Install Steam from the Store first.</source>
-            <translation>Käivitab mängu oma suurusega aknas: skaleerib vanema mängu ekraani suuruseks või annab sellele oma eraldusvõime või kaadrisageduse piirangu. Installi kõigepealt Steam Store'st.</translation>
         </message>
         <message>
             <source>Runs a game in a window of its own size: upscale an older game to your screen, or give it a resolution or frame rate cap of its own.</source>
@@ -6826,6 +6822,10 @@
         <message>
             <source>Copy</source>
             <translation>Kopeeri</translation>
+        </message>
+        <message>
+            <source>Runs a game in a window of its own size: upscale an older game to your screen, or give it a resolution or frame rate cap of its own. Install Steam first: Get it in the Store, which also turns on 32-bit apps. This switch works as soon as Steam is installed.</source>
+            <translation type="unfinished" />
         </message>
     </context>
     <context>
@@ -14879,6 +14879,14 @@
             <source>Location services are off</source>
             <translation>Asukohateenused on väljas</translation>
         </message>
+        <message>
+            <source>Screen lock</source>
+            <translation type="unfinished">Ekraani lukustus</translation>
+        </message>
+        <message>
+            <source>When the screen locks and asks for your password</source>
+            <translation type="unfinished">Kui ekraan lukustub ja küsib sinu parooli</translation>
+        </message>
     </context>
     <context>
         <name>Processor</name>
@@ -21684,10 +21692,6 @@
             <translation>Küsi kõigepealt</translation>
         </message>
         <message>
-            <source>Restart when no one is signed in</source>
-            <translation>Taaskäivita, kui keegi pole sisse loginud</translation>
-        </message>
-        <message>
             <source>Update channel</source>
             <translation>Värskenduskanal</translation>
         </message>
@@ -21865,6 +21869,10 @@
         <message>
             <source>End time</source>
             <translation>Lõpuaeg</translation>
+        </message>
+        <message>
+            <source>Restart when no one is using the PC</source>
+            <translation type="unfinished" />
         </message>
     </context>
     <context>

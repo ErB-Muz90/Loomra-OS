@@ -3527,10 +3527,6 @@
     <context>
         <name>Compat32</name>
         <message>
-            <source>Install Steam from the Store first.</source>
-            <translation>ติดตั้ง Steam จาก Store ก่อน</translation>
-        </message>
-        <message>
             <source>The overlay could not be downloaded. Check you're online and try again.</source>
             <translation>ดาวน์โหลดโอเวอร์เลย์ไม่ได้ ตรวจสอบว่าคุณออนไลน์อยู่แล้วลองอีกครั้ง</translation>
         </message>
@@ -3553,6 +3549,10 @@
         <message>
             <source>Gamescope could not be removed.</source>
             <translation>เอา gamescope ออกไม่ได้</translation>
+        </message>
+        <message>
+            <source>Install Steam first. The Store takes you to Valve's download.</source>
+            <translation type="unfinished" />
         </message>
     </context>
     <context>
@@ -6638,10 +6638,6 @@
             <translation>กำลังดาวน์โหลดโอเวอร์เลย์…</translation>
         </message>
         <message>
-            <source>Frame rate, frame time, and processor and graphics readings, in Vulkan and Proton games. Install Steam from the Store first.</source>
-            <translation>อัตราเฟรม เวลาเฟรม และค่าที่อ่านได้ของโปรเซสเซอร์และกราฟิก ในเกม Vulkan และ Proton ติดตั้ง Steam จาก Store ก่อน</translation>
-        </message>
-        <message>
             <source>Frame rate, frame time, and processor and graphics readings, in Vulkan and Proton games.</source>
             <translation>อัตราเฟรม เวลาเฟรม และค่าที่อ่านได้ของโปรเซสเซอร์และกราฟิก ในเกม Vulkan และ Proton</translation>
         </message>
@@ -6777,6 +6773,10 @@
             <source>While a game is running</source>
             <translation>ขณะที่เกมกำลังทำงาน</translation>
         </message>
+        <message>
+            <source>Frame rate, frame time, and processor and graphics readings, in Vulkan and Proton games. Install Steam first: Get it in the Store, which also turns on 32-bit apps. This switch works as soon as Steam is installed.</source>
+            <translation type="unfinished" />
+        </message>
     </context>
     <context>
         <name>GamescopeSection</name>
@@ -6795,10 +6795,6 @@
         <message>
             <source>Downloading gamescope…</source>
             <translation>กำลังดาวน์โหลด gamescope…</translation>
-        </message>
-        <message>
-            <source>Runs a game in a window of its own size: upscale an older game to your screen, or give it a resolution or frame rate cap of its own. Install Steam from the Store first.</source>
-            <translation>เรียกใช้เกมในหน้าต่างขนาดของตัวเอง: ขยายเกมเก่าให้เต็มหน้าจอ หรือกำหนดความละเอียดหรือขีดจำกัดอัตราเฟรมเฉพาะให้เกม ติดตั้ง Steam จาก Store ก่อน</translation>
         </message>
         <message>
             <source>Runs a game in a window of its own size: upscale an older game to your screen, or give it a resolution or frame rate cap of its own.</source>
@@ -6823,6 +6819,10 @@
         <message>
             <source>Copy</source>
             <translation>คัดลอก</translation>
+        </message>
+        <message>
+            <source>Runs a game in a window of its own size: upscale an older game to your screen, or give it a resolution or frame rate cap of its own. Install Steam first: Get it in the Store, which also turns on 32-bit apps. This switch works as soon as Steam is installed.</source>
+            <translation type="unfinished" />
         </message>
     </context>
     <context>
@@ -14867,6 +14867,14 @@
             <source>Location services are off</source>
             <translation>บริการตำแหน่งที่ตั้งปิดอยู่</translation>
         </message>
+        <message>
+            <source>Screen lock</source>
+            <translation type="unfinished">การล็อกหน้าจอ</translation>
+        </message>
+        <message>
+            <source>When the screen locks and asks for your password</source>
+            <translation type="unfinished">เมื่อหน้าจอล็อกและขอรหัสผ่านของคุณ</translation>
+        </message>
     </context>
     <context>
         <name>Processor</name>
@@ -21671,10 +21679,6 @@
             <translation>ถามฉันก่อน</translation>
         </message>
         <message>
-            <source>Restart when no one is signed in</source>
-            <translation>เริ่มระบบใหม่เมื่อไม่มีใครลงชื่อเข้าใช้</translation>
-        </message>
-        <message>
             <source>Update channel</source>
             <translation>ช่องทางการอัปเดต</translation>
         </message>
@@ -21851,6 +21855,10 @@
         <message>
             <source>End time</source>
             <translation>เวลาสิ้นสุด</translation>
+        </message>
+        <message>
+            <source>Restart when no one is using the PC</source>
+            <translation type="unfinished" />
         </message>
     </context>
     <context>

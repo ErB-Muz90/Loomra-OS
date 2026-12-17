@@ -21,9 +21,18 @@
 //             required, or an offline update PackageKit has prepared):
 //             restart now, pick a time, or not now (asked again in four
 //             hours). It waits while updates are paused and through
-//             active hours (Settings > Updates). Nothing restarts unless the person chose it; at a
-//             time they picked there is still a minute's warning they can
-//             stop.
+//             active hours (Settings > Updates).
+//   restartcountdown
+//             the screen-wide countdown (RestartScreen) before a restart
+//             nobody clicked: at a time the person picked, or, with
+//             "Restart when no one is using the PC" chosen, outside active
+//             hours once nobody has used the PC for a while (or it is
+//             locked) and nothing is playing or running full screen. A
+//             notification comes 15 minutes ahead; the countdown has
+//             Restart now and Snooze, and using the PC again during an
+//             automatic one stops it. The restart signs out as Plasma
+//             does, so an app with unsaved work can ask to save (and so
+//             stop it).
 //
 // One-shot, as a process of its own:
 //   notresponding  in place of KWin's kill helper, with KWin's arguments
@@ -58,7 +67,7 @@ class Prompts : public QObject
 {
     Q_OBJECT
 
-    // battery, restart, notresponding, windowsmode or empty
+    // battery, restart, restartcountdown, notresponding, windowsmode or empty
     Q_PROPERTY(QString showing READ showing NOTIFY showingChanged)
     Q_PROPERTY(QVariantMap info READ info NOTIFY infoChanged)
     Q_PROPERTY(QVariantList restartTimes READ restartTimes NOTIFY infoChanged)
@@ -85,6 +94,7 @@ public:
     Q_INVOKABLE void restartNow();
     Q_INVOKABLE void schedule(const QString &when);
     Q_INVOKABLE void notNow();
+    Q_INVOKABLE void snooze(int minutes);
     // Not responding
     Q_INVOKABLE void endTask();
     // Windows mode
@@ -123,6 +133,7 @@ public:
 
 private Q_SLOTS:
     void upowerChanged(const QString &interface, const QVariantMap &changed, const QStringList &invalidated);
+    void restartNoticeAction(uint id, const QString &key);
 
 Q_SIGNALS:
     void showingChanged();
@@ -144,6 +155,14 @@ private:
     QDateTime scheduled() const;
     void setScheduled(const QDateTime &when);
     bool restartPending() const;
+    bool checkAutoRestart(const QDateTime &now);
+    void dropAutoRestart();
+    void startCountdown(bool automatic);
+    bool away() const;
+    bool busy(bool strict) const;
+    bool aloneOnPc() const;
+    void notifyRestart(const QString &title, const QString &body);
+    void closeRestartNotice();
 
     QString m_showing;
     QVariantMap m_info;
@@ -164,6 +183,18 @@ private:
     int m_countdown = 0;
     QDateTime m_snoozedUntil;
     bool m_restartAsked = false;
+    // The countdown running is an automatic one, not at a picked time.
+    bool m_autoCountdown = false;
+    // The picked time the 15 minute notice went out for.
+    QDateTime m_noticeFor;
+    // When the notice of an automatic restart went out; invalid while
+    // none is planned.
+    QDateTime m_autoNoticeAt;
+    QDateTime m_autoHeldUntil;
+    // Set once nobody has touched the PC for a while, cleared on the next
+    // input.
+    bool m_idle = false;
+    uint m_noticeId = 0;
 
     qint64 m_pid = 0;
     QString m_windowsId;

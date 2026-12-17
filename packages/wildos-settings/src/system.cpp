@@ -2084,8 +2084,9 @@ void System::refreshUpdatePolicy()
             {QStringLiteral("channelAvailable"), sources.exists() && QFileInfo(policyHelper).isExecutable()},
             {QStringLiteral("available"), hasProgram(QStringLiteral("unattended-upgrade")) && QFileInfo(policyHelper).isExecutable()},
             {QStringLiteral("auto"), value(QStringLiteral("APT::Periodic::Unattended-Upgrade")) == QLatin1String("1")},
+            // settings-update-policy writes this file only for "idle".
             {QStringLiteral("restart"),
-             value(QStringLiteral("Unattended-Upgrade::Automatic-Reboot")) == QLatin1String("true") ? QStringLiteral("idle") : QStringLiteral("ask")},
+             QFileInfo::exists(QStringLiteral("/etc/apt/apt.conf.d/52wildos-restart")) ? QStringLiteral("idle") : QStringLiteral("ask")},
         };
         readUpdateSchedule();
         Q_EMIT updatePolicyChanged();

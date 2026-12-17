@@ -3530,10 +3530,6 @@
     <context>
         <name>Compat32</name>
         <message>
-            <source>Install Steam from the Store first.</source>
-            <translation>Installer Steam fra Store først.</translation>
-        </message>
-        <message>
             <source>The overlay could not be downloaded. Check you're online and try again.</source>
             <translation>Kunne ikke laste ned overlegget. Sjekk at du er på nett, og prøv igjen.</translation>
         </message>
@@ -3556,6 +3552,10 @@
         <message>
             <source>Gamescope could not be removed.</source>
             <translation>gamescope kunne ikke fjernes.</translation>
+        </message>
+        <message>
+            <source>Install Steam first. The Store takes you to Valve's download.</source>
+            <translation type="unfinished" />
         </message>
     </context>
     <context>
@@ -6641,10 +6641,6 @@
             <translation>Laster ned overlegget…</translation>
         </message>
         <message>
-            <source>Frame rate, frame time, and processor and graphics readings, in Vulkan and Proton games. Install Steam from the Store first.</source>
-            <translation>Bildefrekvens, bildetid og målinger for prosessor og grafikk, i Vulkan- og Proton-spill. Installer Steam fra Store først.</translation>
-        </message>
-        <message>
             <source>Frame rate, frame time, and processor and graphics readings, in Vulkan and Proton games.</source>
             <translation>Bildefrekvens, bildetid og målinger for prosessor og grafikk, i Vulkan- og Proton-spill.</translation>
         </message>
@@ -6780,6 +6776,10 @@
             <source>While a game is running</source>
             <translation>Mens et spill kjører</translation>
         </message>
+        <message>
+            <source>Frame rate, frame time, and processor and graphics readings, in Vulkan and Proton games. Install Steam first: Get it in the Store, which also turns on 32-bit apps. This switch works as soon as Steam is installed.</source>
+            <translation type="unfinished" />
+        </message>
     </context>
     <context>
         <name>GamescopeSection</name>
@@ -6798,10 +6798,6 @@
         <message>
             <source>Downloading gamescope…</source>
             <translation>Laster ned gamescope…</translation>
-        </message>
-        <message>
-            <source>Runs a game in a window of its own size: upscale an older game to your screen, or give it a resolution or frame rate cap of its own. Install Steam from the Store first.</source>
-            <translation>Kjører et spill i et vindu med egen størrelse: skaler opp et eldre spill til skjermen, eller gi det egen oppløsning eller bildefrekvensgrense. Installer Steam fra Store først.</translation>
         </message>
         <message>
             <source>Runs a game in a window of its own size: upscale an older game to your screen, or give it a resolution or frame rate cap of its own.</source>
@@ -6826,6 +6822,10 @@
         <message>
             <source>Copy</source>
             <translation>Kopier</translation>
+        </message>
+        <message>
+            <source>Runs a game in a window of its own size: upscale an older game to your screen, or give it a resolution or frame rate cap of its own. Install Steam first: Get it in the Store, which also turns on 32-bit apps. This switch works as soon as Steam is installed.</source>
+            <translation type="unfinished" />
         </message>
     </context>
     <context>
@@ -14879,6 +14879,14 @@
             <source>Location services are off</source>
             <translation>Posisjonstjenester er av</translation>
         </message>
+        <message>
+            <source>Screen lock</source>
+            <translation type="unfinished">Skjermlås</translation>
+        </message>
+        <message>
+            <source>When the screen locks and asks for your password</source>
+            <translation type="unfinished">Når skjermen låses og ber om passordet ditt</translation>
+        </message>
     </context>
     <context>
         <name>Processor</name>
@@ -21684,10 +21692,6 @@
             <translation>Spør meg først</translation>
         </message>
         <message>
-            <source>Restart when no one is signed in</source>
-            <translation>Start på nytt når ingen er pålogget</translation>
-        </message>
-        <message>
             <source>Update channel</source>
             <translation>Oppdateringskanal</translation>
         </message>
@@ -21865,6 +21869,10 @@
         <message>
             <source>End time</source>
             <translation>Sluttid</translation>
+        </message>
+        <message>
+            <source>Restart when no one is using the PC</source>
+            <translation type="unfinished" />
         </message>
     </context>
     <context>

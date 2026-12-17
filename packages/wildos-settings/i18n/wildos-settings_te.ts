@@ -3530,10 +3530,6 @@
     <context>
         <name>Compat32</name>
         <message>
-            <source>Install Steam from the Store first.</source>
-            <translation>ముందుగా Store నుండి Steamను ఇన్‌స్టాల్ చేయండి.</translation>
-        </message>
-        <message>
             <source>The overlay could not be downloaded. Check you're online and try again.</source>
             <translation>ఓవర్‌లేను డౌన్‌లోడ్ చేయలేకపోయాం. మీరు ఆన్‌లైన్‌లో ఉన్నారో లేదో తనిఖీ చేసి మళ్ళీ ప్రయత్నించండి.</translation>
         </message>
@@ -3556,6 +3552,10 @@
         <message>
             <source>Gamescope could not be removed.</source>
             <translation>gamescope తీసివేయబడలేదు.</translation>
+        </message>
+        <message>
+            <source>Install Steam first. The Store takes you to Valve's download.</source>
+            <translation type="unfinished" />
         </message>
     </context>
     <context>
@@ -6641,10 +6641,6 @@
             <translation>ఓవర్‌లేను డౌన్‌లోడ్ చేస్తోంది…</translation>
         </message>
         <message>
-            <source>Frame rate, frame time, and processor and graphics readings, in Vulkan and Proton games. Install Steam from the Store first.</source>
-            <translation>Vulkan మరియు Proton గేమ్‌లలో ఫ్రేమ్ రేట్, ఫ్రేమ్ సమయం, మరియు ప్రాసెసర్, గ్రాఫిక్స్ రీడింగ్‌లు. ముందుగా Store నుండి Steamను ఇన్‌స్టాల్ చేయండి.</translation>
-        </message>
-        <message>
             <source>Frame rate, frame time, and processor and graphics readings, in Vulkan and Proton games.</source>
             <translation>Vulkan మరియు Proton గేమ్‌లలో ఫ్రేమ్ రేట్, ఫ్రేమ్ సమయం, మరియు ప్రాసెసర్, గ్రాఫిక్స్ రీడింగ్‌లు.</translation>
         </message>
@@ -6780,6 +6776,10 @@
             <source>While a game is running</source>
             <translation>గేమ్ నడుస్తున్నప్పుడు</translation>
         </message>
+        <message>
+            <source>Frame rate, frame time, and processor and graphics readings, in Vulkan and Proton games. Install Steam first: Get it in the Store, which also turns on 32-bit apps. This switch works as soon as Steam is installed.</source>
+            <translation type="unfinished" />
+        </message>
     </context>
     <context>
         <name>GamescopeSection</name>
@@ -6798,10 +6798,6 @@
         <message>
             <source>Downloading gamescope…</source>
             <translation>gamescope డౌన్‌లోడ్ అవుతోంది…</translation>
-        </message>
-        <message>
-            <source>Runs a game in a window of its own size: upscale an older game to your screen, or give it a resolution or frame rate cap of its own. Install Steam from the Store first.</source>
-            <translation>ఆటను దాని స్వంత పరిమాణంలోని విండోలో నడుపుతుంది: పాత ఆటను మీ స్క్రీన్ అంత పెద్దదిగా చేయండి, లేదా దానికి స్వంత రిజల్యూషన్ లేదా ఫ్రేమ్ రేట్ పరిమితి ఇవ్వండి. ముందుగా Store నుండి Steamను ఇన్‌స్టాల్ చేయండి.</translation>
         </message>
         <message>
             <source>Runs a game in a window of its own size: upscale an older game to your screen, or give it a resolution or frame rate cap of its own.</source>
@@ -6826,6 +6822,10 @@
         <message>
             <source>Copy</source>
             <translation>కాపీ చేయి</translation>
+        </message>
+        <message>
+            <source>Runs a game in a window of its own size: upscale an older game to your screen, or give it a resolution or frame rate cap of its own. Install Steam first: Get it in the Store, which also turns on 32-bit apps. This switch works as soon as Steam is installed.</source>
+            <translation type="unfinished" />
         </message>
     </context>
     <context>
@@ -14879,6 +14879,14 @@
             <source>Location services are off</source>
             <translation>స్థాన సేవలు ఆఫ్‌లో ఉన్నాయి</translation>
         </message>
+        <message>
+            <source>Screen lock</source>
+            <translation type="unfinished">స్క్రీన్ లాక్</translation>
+        </message>
+        <message>
+            <source>When the screen locks and asks for your password</source>
+            <translation type="unfinished" />
+        </message>
     </context>
     <context>
         <name>Processor</name>
@@ -21684,10 +21692,6 @@
             <translation>ముందుగా నన్ను అడగండి</translation>
         </message>
         <message>
-            <source>Restart when no one is signed in</source>
-            <translation>ఎవరూ సైన్ ఇన్ చేయనప్పుడు పునఃప్రారంభించండి</translation>
-        </message>
-        <message>
             <source>Update channel</source>
             <translation>నవీకరణ ఛానెల్</translation>
         </message>
@@ -21865,6 +21869,10 @@
         <message>
             <source>End time</source>
             <translation>ముగింపు సమయం</translation>
+        </message>
+        <message>
+            <source>Restart when no one is using the PC</source>
+            <translation type="unfinished" />
         </message>
     </context>
     <context>

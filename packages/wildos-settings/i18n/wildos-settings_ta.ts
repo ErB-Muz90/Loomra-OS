@@ -3530,10 +3530,6 @@
     <context>
         <name>Compat32</name>
         <message>
-            <source>Install Steam from the Store first.</source>
-            <translation>முதலில் Store இலிருந்து Steam ஐ நிறுவவும்.</translation>
-        </message>
-        <message>
             <source>The overlay could not be downloaded. Check you're online and try again.</source>
             <translation>மேலடுக்கைப் பதிவிறக்க முடியவில்லை. நீங்கள் இணையத்தில் உள்ளீர்களா எனச் சரிபார்த்து மீண்டும் முயலவும்.</translation>
         </message>
@@ -3556,6 +3552,10 @@
         <message>
             <source>Gamescope could not be removed.</source>
             <translation>gamescope-ஐ அகற்ற முடியவில்லை.</translation>
+        </message>
+        <message>
+            <source>Install Steam first. The Store takes you to Valve's download.</source>
+            <translation type="unfinished" />
         </message>
     </context>
     <context>
@@ -6641,10 +6641,6 @@
             <translation>மேலடுக்கைப் பதிவிறக்குகிறது…</translation>
         </message>
         <message>
-            <source>Frame rate, frame time, and processor and graphics readings, in Vulkan and Proton games. Install Steam from the Store first.</source>
-            <translation>Vulkan மற்றும் Proton கேம்களில் பிரேம் வீதம், பிரேம் நேரம், செயலி மற்றும் வரைகலை அளவீடுகள். முதலில் Store இலிருந்து Steam ஐ நிறுவவும்.</translation>
-        </message>
-        <message>
             <source>Frame rate, frame time, and processor and graphics readings, in Vulkan and Proton games.</source>
             <translation>Vulkan மற்றும் Proton கேம்களில் பிரேம் வீதம், பிரேம் நேரம், செயலி மற்றும் வரைகலை அளவீடுகள்.</translation>
         </message>
@@ -6780,6 +6776,10 @@
             <source>While a game is running</source>
             <translation>கேம் இயங்கும்போது</translation>
         </message>
+        <message>
+            <source>Frame rate, frame time, and processor and graphics readings, in Vulkan and Proton games. Install Steam first: Get it in the Store, which also turns on 32-bit apps. This switch works as soon as Steam is installed.</source>
+            <translation type="unfinished" />
+        </message>
     </context>
     <context>
         <name>GamescopeSection</name>
@@ -6798,10 +6798,6 @@
         <message>
             <source>Downloading gamescope…</source>
             <translation>gamescope பதிவிறக்கப்படுகிறது…</translation>
-        </message>
-        <message>
-            <source>Runs a game in a window of its own size: upscale an older game to your screen, or give it a resolution or frame rate cap of its own. Install Steam from the Store first.</source>
-            <translation>ஒரு விளையாட்டை அதன் சொந்த அளவிலான சாளரத்தில் இயக்கும்: பழைய விளையாட்டை உங்கள் திரை அளவுக்குப் பெரிதாக்கவும், அல்லது அதற்கென தெளிவுத்திறன் அல்லது பிரேம் வீத வரம்பைக் கொடுக்கவும். முதலில் Store இலிருந்து Steam ஐ நிறுவவும்.</translation>
         </message>
         <message>
             <source>Runs a game in a window of its own size: upscale an older game to your screen, or give it a resolution or frame rate cap of its own.</source>
@@ -6826,6 +6822,10 @@
         <message>
             <source>Copy</source>
             <translation>நகலெடு</translation>
+        </message>
+        <message>
+            <source>Runs a game in a window of its own size: upscale an older game to your screen, or give it a resolution or frame rate cap of its own. Install Steam first: Get it in the Store, which also turns on 32-bit apps. This switch works as soon as Steam is installed.</source>
+            <translation type="unfinished" />
         </message>
     </context>
     <context>
@@ -14879,6 +14879,14 @@
             <source>Location services are off</source>
             <translation>இருப்பிடச் சேவைகள் முடக்கத்தில் உள்ளன</translation>
         </message>
+        <message>
+            <source>Screen lock</source>
+            <translation type="unfinished">திரைப் பூட்டு</translation>
+        </message>
+        <message>
+            <source>When the screen locks and asks for your password</source>
+            <translation type="unfinished" />
+        </message>
     </context>
     <context>
         <name>Processor</name>
@@ -21684,10 +21692,6 @@
             <translation>முதலில் என்னைக் கேள்</translation>
         </message>
         <message>
-            <source>Restart when no one is signed in</source>
-            <translation>யாரும் உள்நுழையாதபோது மறுதொடக்கம் செய்</translation>
-        </message>
-        <message>
             <source>Update channel</source>
             <translation>புதுப்பிப்பு சேனல்</translation>
         </message>
@@ -21865,6 +21869,10 @@
         <message>
             <source>End time</source>
             <translation>முடிவு நேரம்</translation>
+        </message>
+        <message>
+            <source>Restart when no one is using the PC</source>
+            <translation type="unfinished" />
         </message>
     </context>
     <context>

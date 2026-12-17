@@ -3527,10 +3527,6 @@
     <context>
         <name>Compat32</name>
         <message>
-            <source>Install Steam from the Store first.</source>
-            <translation>Pasang Steam daripada Store dahulu.</translation>
-        </message>
-        <message>
             <source>The overlay could not be downloaded. Check you're online and try again.</source>
             <translation>Tindihan tidak dapat dimuat turun. Semak anda dalam talian dan cuba lagi.</translation>
         </message>
@@ -3553,6 +3549,10 @@
         <message>
             <source>Gamescope could not be removed.</source>
             <translation>gamescope tidak dapat dialih keluar.</translation>
+        </message>
+        <message>
+            <source>Install Steam first. The Store takes you to Valve's download.</source>
+            <translation type="unfinished" />
         </message>
     </context>
     <context>
@@ -6638,10 +6638,6 @@
             <translation>Memuat turun tindihan…</translation>
         </message>
         <message>
-            <source>Frame rate, frame time, and processor and graphics readings, in Vulkan and Proton games. Install Steam from the Store first.</source>
-            <translation>Kadar bingkai, masa bingkai, serta bacaan pemproses dan grafik, dalam permainan Vulkan dan Proton. Pasang Steam daripada Store dahulu.</translation>
-        </message>
-        <message>
             <source>Frame rate, frame time, and processor and graphics readings, in Vulkan and Proton games.</source>
             <translation>Kadar bingkai, masa bingkai, serta bacaan pemproses dan grafik, dalam permainan Vulkan dan Proton.</translation>
         </message>
@@ -6777,6 +6773,10 @@
             <source>While a game is running</source>
             <translation>Semasa permainan sedang berjalan</translation>
         </message>
+        <message>
+            <source>Frame rate, frame time, and processor and graphics readings, in Vulkan and Proton games. Install Steam first: Get it in the Store, which also turns on 32-bit apps. This switch works as soon as Steam is installed.</source>
+            <translation type="unfinished" />
+        </message>
     </context>
     <context>
         <name>GamescopeSection</name>
@@ -6795,10 +6795,6 @@
         <message>
             <source>Downloading gamescope…</source>
             <translation>Memuat turun gamescope…</translation>
-        </message>
-        <message>
-            <source>Runs a game in a window of its own size: upscale an older game to your screen, or give it a resolution or frame rate cap of its own. Install Steam from the Store first.</source>
-            <translation>Menjalankan permainan dalam tetingkap bersaiz sendiri: besarkan permainan lama ke skrin anda, atau berikan resolusi atau had kadar bingkai tersendiri. Pasang Steam daripada Store dahulu.</translation>
         </message>
         <message>
             <source>Runs a game in a window of its own size: upscale an older game to your screen, or give it a resolution or frame rate cap of its own.</source>
@@ -6823,6 +6819,10 @@
         <message>
             <source>Copy</source>
             <translation>Salin</translation>
+        </message>
+        <message>
+            <source>Runs a game in a window of its own size: upscale an older game to your screen, or give it a resolution or frame rate cap of its own. Install Steam first: Get it in the Store, which also turns on 32-bit apps. This switch works as soon as Steam is installed.</source>
+            <translation type="unfinished" />
         </message>
     </context>
     <context>
@@ -14867,6 +14867,14 @@
             <source>Location services are off</source>
             <translation>Perkhidmatan lokasi dimatikan</translation>
         </message>
+        <message>
+            <source>Screen lock</source>
+            <translation type="unfinished">Kunci skrin</translation>
+        </message>
+        <message>
+            <source>When the screen locks and asks for your password</source>
+            <translation type="unfinished">Apabila skrin dikunci dan meminta kata laluan anda</translation>
+        </message>
     </context>
     <context>
         <name>Processor</name>
@@ -21671,10 +21679,6 @@
             <translation>Tanya saya dahulu</translation>
         </message>
         <message>
-            <source>Restart when no one is signed in</source>
-            <translation>Mulakan semula apabila tiada sesiapa mendaftar masuk</translation>
-        </message>
-        <message>
             <source>Update channel</source>
             <translation>Saluran kemas kini</translation>
         </message>
@@ -21851,6 +21855,10 @@
         <message>
             <source>End time</source>
             <translation>Masa tamat</translation>
+        </message>
+        <message>
+            <source>Restart when no one is using the PC</source>
+            <translation type="unfinished" />
         </message>
     </context>
     <context>

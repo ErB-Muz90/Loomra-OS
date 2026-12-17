@@ -3527,10 +3527,6 @@
     <context>
         <name>Compat32</name>
         <message>
-            <source>Install Steam from the Store first.</source>
-            <translation>请先从 Store 安装 Steam。</translation>
-        </message>
-        <message>
             <source>The overlay could not be downloaded. Check you're online and try again.</source>
             <translation>无法下载叠加层。请检查你是否已联网，然后重试。</translation>
         </message>
@@ -3553,6 +3549,10 @@
         <message>
             <source>Gamescope could not be removed.</source>
             <translation>无法移除 gamescope。</translation>
+        </message>
+        <message>
+            <source>Install Steam first. The Store takes you to Valve's download.</source>
+            <translation type="unfinished" />
         </message>
     </context>
     <context>
@@ -6638,10 +6638,6 @@
             <translation>正在下载叠加层…</translation>
         </message>
         <message>
-            <source>Frame rate, frame time, and processor and graphics readings, in Vulkan and Proton games. Install Steam from the Store first.</source>
-            <translation>在 Vulkan 和 Proton 游戏中显示帧率、帧时间以及处理器和显卡读数。请先从 Store 安装 Steam。</translation>
-        </message>
-        <message>
             <source>Frame rate, frame time, and processor and graphics readings, in Vulkan and Proton games.</source>
             <translation>在 Vulkan 和 Proton 游戏中显示帧率、帧时间以及处理器和显卡读数。</translation>
         </message>
@@ -6777,6 +6773,10 @@
             <source>While a game is running</source>
             <translation>游戏运行时</translation>
         </message>
+        <message>
+            <source>Frame rate, frame time, and processor and graphics readings, in Vulkan and Proton games. Install Steam first: Get it in the Store, which also turns on 32-bit apps. This switch works as soon as Steam is installed.</source>
+            <translation type="unfinished" />
+        </message>
     </context>
     <context>
         <name>GamescopeSection</name>
@@ -6795,10 +6795,6 @@
         <message>
             <source>Downloading gamescope…</source>
             <translation>正在下载 gamescope…</translation>
-        </message>
-        <message>
-            <source>Runs a game in a window of its own size: upscale an older game to your screen, or give it a resolution or frame rate cap of its own. Install Steam from the Store first.</source>
-            <translation>让游戏在自身尺寸的窗口中运行：把旧游戏放大到整个屏幕，或为它单独设置分辨率或帧率上限。 请先从 Store 安装 Steam。</translation>
         </message>
         <message>
             <source>Runs a game in a window of its own size: upscale an older game to your screen, or give it a resolution or frame rate cap of its own.</source>
@@ -6823,6 +6819,10 @@
         <message>
             <source>Copy</source>
             <translation>复制</translation>
+        </message>
+        <message>
+            <source>Runs a game in a window of its own size: upscale an older game to your screen, or give it a resolution or frame rate cap of its own. Install Steam first: Get it in the Store, which also turns on 32-bit apps. This switch works as soon as Steam is installed.</source>
+            <translation type="unfinished" />
         </message>
     </context>
     <context>
@@ -14867,6 +14867,14 @@
             <source>Location services are off</source>
             <translation>位置服务已关闭</translation>
         </message>
+        <message>
+            <source>Screen lock</source>
+            <translation type="unfinished">屏幕锁定</translation>
+        </message>
+        <message>
+            <source>When the screen locks and asks for your password</source>
+            <translation type="unfinished">屏幕何时锁定并要求输入密码</translation>
+        </message>
     </context>
     <context>
         <name>Processor</name>
@@ -21671,10 +21679,6 @@
             <translation>先询问我</translation>
         </message>
         <message>
-            <source>Restart when no one is signed in</source>
-            <translation>在无人登录时重启</translation>
-        </message>
-        <message>
             <source>Update channel</source>
             <translation>更新通道</translation>
         </message>
@@ -21851,6 +21855,10 @@
         <message>
             <source>End time</source>
             <translation>结束时间</translation>
+        </message>
+        <message>
+            <source>Restart when no one is using the PC</source>
+            <translation type="unfinished" />
         </message>
     </context>
     <context>

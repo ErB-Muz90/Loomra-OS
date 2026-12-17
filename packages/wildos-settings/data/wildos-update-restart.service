@@ -1,0 +1,13 @@
+[Unit]
+Description=Restart to finish updating while nobody is signed in
+Documentation=file:///usr/libexec/wildos/updates-background
+# Only with "Restart when no one is using the PC" chosen in Settings >
+# Updates, and only once an update has asked for a restart.
+ConditionPathExists=/etc/apt/apt.conf.d/52wildos-restart
+ConditionPathExists=/run/reboot-required
+ConditionKernelCommandLine=!wildos.mode=recovery
+ConditionKernelCommandLine=!wildos.snapshot
+
+[Service]
+Type=oneshot
+ExecStart=/usr/libexec/wildos/updates-background restart

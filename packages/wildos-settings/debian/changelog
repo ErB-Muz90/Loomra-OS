@@ -1,3 +1,15 @@
+wildos-settings (0.1.232) trixie; urgency=medium
+
+  * "Restart when no one is signed in" is now "Restart when no one is
+    using the PC" (#232). It used unattended-upgrades' own restart, which
+    looked for people signed in only when updates installed, then
+    restarted hours later with no warning, even with someone at work by
+    then. Wild OS does the restarting now: outside active hours, only
+    once nobody is signed in or the restart prompt has warned whoever is.
+    A restart unattended-upgrades had already set is called off.
+
+ -- Wild OS Developers <dev@wildos.io>  Thu, 17 Dec 2026 11:11:11 +0000
+
 wildos-settings (0.1.231) trixie; urgency=medium
 
   * settings-steam, for the Store: installs Valve's Steam package from

@@ -3527,10 +3527,6 @@
     <context>
         <name>Compat32</name>
         <message>
-            <source>Install Steam from the Store first.</source>
-            <translation>先に Store から Steam をインストールしてください。</translation>
-        </message>
-        <message>
             <source>The overlay could not be downloaded. Check you're online and try again.</source>
             <translation>オーバーレイをダウンロードできませんでした。オンラインであることを確認して、もう一度お試しください。</translation>
         </message>
@@ -3553,6 +3549,10 @@
         <message>
             <source>Gamescope could not be removed.</source>
             <translation>gamescope を削除できませんでした。</translation>
+        </message>
+        <message>
+            <source>Install Steam first. The Store takes you to Valve's download.</source>
+            <translation type="unfinished" />
         </message>
     </context>
     <context>
@@ -6638,10 +6638,6 @@
             <translation>オーバーレイをダウンロードしています…</translation>
         </message>
         <message>
-            <source>Frame rate, frame time, and processor and graphics readings, in Vulkan and Proton games. Install Steam from the Store first.</source>
-            <translation>Vulkan と Proton のゲームで、フレーム レート、フレーム時間、プロセッサとグラフィックスの測定値を表示します。先にStore から Steam をインストールしてください。</translation>
-        </message>
-        <message>
             <source>Frame rate, frame time, and processor and graphics readings, in Vulkan and Proton games.</source>
             <translation>Vulkan と Proton のゲームで、フレーム レート、フレーム時間、プロセッサとグラフィックスの測定値を表示します。</translation>
         </message>
@@ -6777,6 +6773,10 @@
             <source>While a game is running</source>
             <translation>ゲームの実行中</translation>
         </message>
+        <message>
+            <source>Frame rate, frame time, and processor and graphics readings, in Vulkan and Proton games. Install Steam first: Get it in the Store, which also turns on 32-bit apps. This switch works as soon as Steam is installed.</source>
+            <translation type="unfinished" />
+        </message>
     </context>
     <context>
         <name>GamescopeSection</name>
@@ -6795,10 +6795,6 @@
         <message>
             <source>Downloading gamescope…</source>
             <translation>gamescope をダウンロードしています…</translation>
-        </message>
-        <message>
-            <source>Runs a game in a window of its own size: upscale an older game to your screen, or give it a resolution or frame rate cap of its own. Install Steam from the Store first.</source>
-            <translation>ゲームを独自のサイズのウィンドウで実行します。古いゲームを画面いっぱいに拡大したり、独自の解像度やフレームレート上限を設定したりできます。 先に Store から Steam をインストールしてください。</translation>
         </message>
         <message>
             <source>Runs a game in a window of its own size: upscale an older game to your screen, or give it a resolution or frame rate cap of its own.</source>
@@ -6823,6 +6819,10 @@
         <message>
             <source>Copy</source>
             <translation>コピー</translation>
+        </message>
+        <message>
+            <source>Runs a game in a window of its own size: upscale an older game to your screen, or give it a resolution or frame rate cap of its own. Install Steam first: Get it in the Store, which also turns on 32-bit apps. This switch works as soon as Steam is installed.</source>
+            <translation type="unfinished" />
         </message>
     </context>
     <context>
@@ -14867,6 +14867,14 @@
             <source>Location services are off</source>
             <translation>位置情報サービスはオフです</translation>
         </message>
+        <message>
+            <source>Screen lock</source>
+            <translation type="unfinished">画面ロック</translation>
+        </message>
+        <message>
+            <source>When the screen locks and asks for your password</source>
+            <translation type="unfinished" />
+        </message>
     </context>
     <context>
         <name>Processor</name>
@@ -21671,10 +21679,6 @@
             <translation>先に確認する</translation>
         </message>
         <message>
-            <source>Restart when no one is signed in</source>
-            <translation>誰もサインインしていないときに再起動する</translation>
-        </message>
-        <message>
             <source>Update channel</source>
             <translation>更新チャネル</translation>
         </message>
@@ -21851,6 +21855,10 @@
         <message>
             <source>End time</source>
             <translation>終了時刻</translation>
+        </message>
+        <message>
+            <source>Restart when no one is using the PC</source>
+            <translation type="unfinished" />
         </message>
     </context>
     <context>

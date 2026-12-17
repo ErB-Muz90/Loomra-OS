@@ -9,6 +9,7 @@ find_package(Qt6 6.8 REQUIRED COMPONENTS Core Gui DBus Qml Quick QuickControls2)
 find_package(KF6Config REQUIRED)
 find_package(KF6Service REQUIRED)
 find_package(KF6WindowSystem REQUIRED)
+find_package(KF6IdleTime REQUIRED)
 find_package(LayerShellQt REQUIRED)
 find_package(PolkitQt6-1 REQUIRED)
 find_package(PkgConfig REQUIRED)
@@ -43,7 +44,7 @@ qt_add_qml_module(wildos-dialogs
 target_include_directories(wildos-dialogs PRIVATE ${CMAKE_CURRENT_SOURCE_DIR}/src)
 target_link_libraries(wildos-dialogs PRIVATE
     Qt6::Gui Qt6::DBus Qt6::Qml Qt6::Quick Qt6::QuickControls2
-    KF6::ConfigCore KF6::Service KF6::WindowSystem
+    KF6::ConfigCore KF6::Service KF6::WindowSystem KF6::IdleTime
     LayerShellQt::Interface
     PolkitQt6-1::Agent PolkitQt6-1::Core
     PkgConfig::UDEV

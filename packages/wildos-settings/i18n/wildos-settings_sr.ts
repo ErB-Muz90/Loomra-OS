@@ -3533,10 +3533,6 @@
     <context>
         <name>Compat32</name>
         <message>
-            <source>Install Steam from the Store first.</source>
-            <translation>Прво инсталирајте Steam из продавнице Store.</translation>
-        </message>
-        <message>
             <source>The overlay could not be downloaded. Check you're online and try again.</source>
             <translation>Преклоп није могао да се преузме. Проверите да ли сте на мрежи и покушајте поново.</translation>
         </message>
@@ -3559,6 +3555,10 @@
         <message>
             <source>Gamescope could not be removed.</source>
             <translation>gamescope није могуће уклонити.</translation>
+        </message>
+        <message>
+            <source>Install Steam first. The Store takes you to Valve's download.</source>
+            <translation type="unfinished" />
         </message>
     </context>
     <context>
@@ -6644,10 +6644,6 @@
             <translation>Преузимање преклопа…</translation>
         </message>
         <message>
-            <source>Frame rate, frame time, and processor and graphics readings, in Vulkan and Proton games. Install Steam from the Store first.</source>
-            <translation>Број кадрова, време кадра и очитавања процесора и графике, у Vulkan и Proton играма. Прво инсталирајте Steam из продавнице Store.</translation>
-        </message>
-        <message>
             <source>Frame rate, frame time, and processor and graphics readings, in Vulkan and Proton games.</source>
             <translation>Број кадрова, време кадра и очитавања процесора и графике, у Vulkan и Proton играма.</translation>
         </message>
@@ -6783,6 +6779,10 @@
             <source>While a game is running</source>
             <translation>Док игра ради</translation>
         </message>
+        <message>
+            <source>Frame rate, frame time, and processor and graphics readings, in Vulkan and Proton games. Install Steam first: Get it in the Store, which also turns on 32-bit apps. This switch works as soon as Steam is installed.</source>
+            <translation type="unfinished" />
+        </message>
     </context>
     <context>
         <name>GamescopeSection</name>
@@ -6801,10 +6801,6 @@
         <message>
             <source>Downloading gamescope…</source>
             <translation>Преузимање gamescope…</translation>
-        </message>
-        <message>
-            <source>Runs a game in a window of its own size: upscale an older game to your screen, or give it a resolution or frame rate cap of its own. Install Steam from the Store first.</source>
-            <translation>Покреће игру у прозору сопствене величине: повећајте старију игру на величину екрана или јој задајте сопствену резолуцију или ограничење сличица. Прво инсталирајте Steam из продавнице Store.</translation>
         </message>
         <message>
             <source>Runs a game in a window of its own size: upscale an older game to your screen, or give it a resolution or frame rate cap of its own.</source>
@@ -6829,6 +6825,10 @@
         <message>
             <source>Copy</source>
             <translation>Копирај</translation>
+        </message>
+        <message>
+            <source>Runs a game in a window of its own size: upscale an older game to your screen, or give it a resolution or frame rate cap of its own. Install Steam first: Get it in the Store, which also turns on 32-bit apps. This switch works as soon as Steam is installed.</source>
+            <translation type="unfinished" />
         </message>
     </context>
     <context>
@@ -14891,6 +14891,14 @@
             <source>Location services are off</source>
             <translation>Услуге локације су искључене</translation>
         </message>
+        <message>
+            <source>Screen lock</source>
+            <translation type="unfinished">Закључавање екрана</translation>
+        </message>
+        <message>
+            <source>When the screen locks and asks for your password</source>
+            <translation type="unfinished" />
+        </message>
     </context>
     <context>
         <name>Processor</name>
@@ -21697,10 +21705,6 @@
             <translation>Прво ме питај</translation>
         </message>
         <message>
-            <source>Restart when no one is signed in</source>
-            <translation>Поново покрени када нико није пријављен</translation>
-        </message>
-        <message>
             <source>Update channel</source>
             <translation>Канал ажурирања</translation>
         </message>
@@ -21879,6 +21883,10 @@
         <message>
             <source>End time</source>
             <translation>Време краја</translation>
+        </message>
+        <message>
+            <source>Restart when no one is using the PC</source>
+            <translation type="unfinished" />
         </message>
     </context>
     <context>

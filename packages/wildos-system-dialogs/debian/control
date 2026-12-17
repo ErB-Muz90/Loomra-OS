@@ -12,6 +12,7 @@ Build-Depends:
  libkf6config-dev,
  libkf6service-dev,
  libkf6windowsystem-dev,
+ libkf6idletime-dev,
  liblayershellqtinterface-dev,
  libpolkit-qt6-1-dev,
  libpam0g-dev,

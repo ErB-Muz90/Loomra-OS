@@ -3542,10 +3542,6 @@
     <context>
         <name>Compat32</name>
         <message>
-            <source>Install Steam from the Store first.</source>
-            <translation>ثبّت Steam من Store أولًا.</translation>
-        </message>
-        <message>
             <source>The overlay could not be downloaded. Check you're online and try again.</source>
             <translation>تعذر تنزيل الطبقة. تحقق من اتصالك بالإنترنت وحاول مرة أخرى.</translation>
         </message>
@@ -3568,6 +3564,10 @@
         <message>
             <source>Gamescope could not be removed.</source>
             <translation>تعذّرت إزالة gamescope.</translation>
+        </message>
+        <message>
+            <source>Install Steam first. The Store takes you to Valve's download.</source>
+            <translation type="unfinished" />
         </message>
     </context>
     <context>
@@ -6653,10 +6653,6 @@
             <translation>جارٍ تنزيل الطبقة…</translation>
         </message>
         <message>
-            <source>Frame rate, frame time, and processor and graphics readings, in Vulkan and Proton games. Install Steam from the Store first.</source>
-            <translation>معدل الإطارات وزمن الإطار وقراءات المعالج والرسومات، في ألعاب Vulkan وProton. ثبّت Steam من Store أولًا.</translation>
-        </message>
-        <message>
             <source>Frame rate, frame time, and processor and graphics readings, in Vulkan and Proton games.</source>
             <translation>معدل الإطارات وزمن الإطار وقراءات المعالج والرسومات، في ألعاب Vulkan وProton.</translation>
         </message>
@@ -6792,6 +6788,10 @@
             <source>While a game is running</source>
             <translation>أثناء تشغيل لعبة</translation>
         </message>
+        <message>
+            <source>Frame rate, frame time, and processor and graphics readings, in Vulkan and Proton games. Install Steam first: Get it in the Store, which also turns on 32-bit apps. This switch works as soon as Steam is installed.</source>
+            <translation type="unfinished" />
+        </message>
     </context>
     <context>
         <name>GamescopeSection</name>
@@ -6810,10 +6810,6 @@
         <message>
             <source>Downloading gamescope…</source>
             <translation>جارٍ تنزيل gamescope…</translation>
-        </message>
-        <message>
-            <source>Runs a game in a window of its own size: upscale an older game to your screen, or give it a resolution or frame rate cap of its own. Install Steam from the Store first.</source>
-            <translation>يشغّل اللعبة في نافذة بحجمها الخاص: كبّر لعبة قديمة لتملأ شاشتك، أو امنحها دقة أو حدًا لمعدل الإطارات خاصًا بها. ثبّت Steam من Store أولًا.</translation>
         </message>
         <message>
             <source>Runs a game in a window of its own size: upscale an older game to your screen, or give it a resolution or frame rate cap of its own.</source>
@@ -6838,6 +6834,10 @@
         <message>
             <source>Copy</source>
             <translation>نسخ</translation>
+        </message>
+        <message>
+            <source>Runs a game in a window of its own size: upscale an older game to your screen, or give it a resolution or frame rate cap of its own. Install Steam first: Get it in the Store, which also turns on 32-bit apps. This switch works as soon as Steam is installed.</source>
+            <translation type="unfinished" />
         </message>
     </context>
     <context>
@@ -14927,6 +14927,14 @@
             <source>Location services are off</source>
             <translation>خدمات الموقع متوقفة</translation>
         </message>
+        <message>
+            <source>Screen lock</source>
+            <translation type="unfinished">قفل الشاشة</translation>
+        </message>
+        <message>
+            <source>When the screen locks and asks for your password</source>
+            <translation type="unfinished" />
+        </message>
     </context>
     <context>
         <name>Processor</name>
@@ -21736,10 +21744,6 @@
             <translation>اسألني أولًا</translation>
         </message>
         <message>
-            <source>Restart when no one is signed in</source>
-            <translation>إعادة التشغيل عندما لا يكون أحد مسجلًا للدخول</translation>
-        </message>
-        <message>
             <source>Update channel</source>
             <translation>قناة التحديث</translation>
         </message>
@@ -21921,6 +21925,10 @@
         <message>
             <source>End time</source>
             <translation>وقت الانتهاء</translation>
+        </message>
+        <message>
+            <source>Restart when no one is using the PC</source>
+            <translation type="unfinished" />
         </message>
     </context>
     <context>

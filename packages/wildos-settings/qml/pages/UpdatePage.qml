@@ -511,7 +511,7 @@ PageScroll {
                     enabled: page.policy.available === true
                     model: [
                         { value: "ask", text: qsTr("Ask me first") },
-                        { value: "idle", text: qsTr("Restart when no one is signed in") }
+                        { value: "idle", text: qsTr("Restart when no one is using the PC") }
                     ]
                     readonly property var choice: page.policy.restart || "ask"
                     currentIndex: model ? model.findIndex(o => o.value === choice) : -1

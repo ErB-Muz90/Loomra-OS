@@ -9,9 +9,13 @@
 #                          (updates-background install); "manual" leaves
 #                          them waiting for Install in Settings.
 #   restart ask|idle       "ask" leaves restarting to the person; "idle" lets
-#                          a night-time restart happen, but only when nobody
-#                          is signed in, so work in progress is never lost,
-#                          and never inside active hours.
+#                          Wild OS restart outside active hours while nobody
+#                          is using the PC: updates-background restart when
+#                          nobody is signed in, otherwise the restart prompt
+#                          in the session, which warns first and signs out
+#                          properly so apps can ask to save. The file is
+#                          only the choice: unattended-upgrades' own restart
+#                          stays off, as it gives no warning at all.
 #   channel stable|beta    Which Wild OS update channel this computer follows.
 
 set -eu
@@ -20,6 +24,15 @@ AUTO=/etc/apt/apt.conf.d/20auto-upgrades
 RESTART=/etc/apt/apt.conf.d/52wildos-restart
 CHANNEL=/etc/apt/sources.list.d/wildos.sources
 INSTALL=/etc/wildos/updates-auto-install
+
+# wildos-settings' postinst runs "restart idle" over the old file, which had
+# unattended-upgrades restart by itself.
+RESTART_IDLE='// Written by Wild OS Settings: restart after updates that need it, outside
+// active hours and only while nobody is using the PC (updates-background
+// restart, and the restart prompt in each session). unattended-upgrades
+// never restarts by itself: it gives no warning.
+Unattended-Upgrade::Automatic-Reboot "false";
+'
 
 write() {
     printf '%s' "$2" > "$1.wildos-new"
@@ -42,13 +55,7 @@ APT::Periodic::Unattended-Upgrade "0";
         rm -f "$RESTART"
         ;;
     "restart idle")
-        write "$RESTART" '// Written by Wild OS Settings: restart after updates that need it, at
-// night and only while nobody is signed in.
-Unattended-Upgrade::Automatic-Reboot "true";
-Unattended-Upgrade::Automatic-Reboot-WithUsers "false";
-Unattended-Upgrade::Automatic-Reboot-Time "03:00";
-'
-        /usr/libexec/wildos/updates-background reboot-time || true
+        write "$RESTART" "$RESTART_IDLE"
         ;;
     "install auto")
         mkdir -p /etc/wildos

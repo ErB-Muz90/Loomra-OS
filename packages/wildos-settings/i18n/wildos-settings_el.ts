@@ -3530,10 +3530,6 @@
     <context>
         <name>Compat32</name>
         <message>
-            <source>Install Steam from the Store first.</source>
-            <translation>Εγκαταστήστε πρώτα το Steam από το Store.</translation>
-        </message>
-        <message>
             <source>The overlay could not be downloaded. Check you're online and try again.</source>
             <translation>Δεν ήταν δυνατή η λήψη του επικαλύμματος. Ελέγξτε ότι είστε συνδεδεμένοι στο Διαδίκτυο και δοκιμάστε ξανά.</translation>
         </message>
@@ -3556,6 +3552,10 @@
         <message>
             <source>Gamescope could not be removed.</source>
             <translation>Δεν ήταν δυνατή η αφαίρεση του gamescope.</translation>
+        </message>
+        <message>
+            <source>Install Steam first. The Store takes you to Valve's download.</source>
+            <translation type="unfinished" />
         </message>
     </context>
     <context>
@@ -6641,10 +6641,6 @@
             <translation>Λήψη της επικάλυψης…</translation>
         </message>
         <message>
-            <source>Frame rate, frame time, and processor and graphics readings, in Vulkan and Proton games. Install Steam from the Store first.</source>
-            <translation>Ρυθμός καρέ, χρόνος καρέ και ενδείξεις επεξεργαστή και γραφικών, σε παιχνίδια Vulkan και Proton. Εγκαταστήστε πρώτα το Steam από το Store.</translation>
-        </message>
-        <message>
             <source>Frame rate, frame time, and processor and graphics readings, in Vulkan and Proton games.</source>
             <translation>Ρυθμός καρέ, χρόνος καρέ και ενδείξεις επεξεργαστή και γραφικών, σε παιχνίδια Vulkan και Proton.</translation>
         </message>
@@ -6780,6 +6776,10 @@
             <source>While a game is running</source>
             <translation>Όσο εκτελείται ένα παιχνίδι</translation>
         </message>
+        <message>
+            <source>Frame rate, frame time, and processor and graphics readings, in Vulkan and Proton games. Install Steam first: Get it in the Store, which also turns on 32-bit apps. This switch works as soon as Steam is installed.</source>
+            <translation type="unfinished" />
+        </message>
     </context>
     <context>
         <name>GamescopeSection</name>
@@ -6798,10 +6798,6 @@
         <message>
             <source>Downloading gamescope…</source>
             <translation>Λήψη του gamescope…</translation>
-        </message>
-        <message>
-            <source>Runs a game in a window of its own size: upscale an older game to your screen, or give it a resolution or frame rate cap of its own. Install Steam from the Store first.</source>
-            <translation>Εκτελεί ένα παιχνίδι σε παράθυρο με δικό του μέγεθος: μεγεθύνετε ένα παλαιότερο παιχνίδι στην οθόνη σας ή δώστε του δική του ανάλυση ή όριο καρέ. Εγκαταστήστε πρώτα το Steam από το Store.</translation>
         </message>
         <message>
             <source>Runs a game in a window of its own size: upscale an older game to your screen, or give it a resolution or frame rate cap of its own.</source>
@@ -6826,6 +6822,10 @@
         <message>
             <source>Copy</source>
             <translation>Αντιγραφή</translation>
+        </message>
+        <message>
+            <source>Runs a game in a window of its own size: upscale an older game to your screen, or give it a resolution or frame rate cap of its own. Install Steam first: Get it in the Store, which also turns on 32-bit apps. This switch works as soon as Steam is installed.</source>
+            <translation type="unfinished" />
         </message>
     </context>
     <context>
@@ -14879,6 +14879,14 @@
             <source>Location services are off</source>
             <translation>Οι υπηρεσίες τοποθεσίας είναι απενεργοποιημένες</translation>
         </message>
+        <message>
+            <source>Screen lock</source>
+            <translation type="unfinished">Κλείδωμα οθόνης</translation>
+        </message>
+        <message>
+            <source>When the screen locks and asks for your password</source>
+            <translation type="unfinished" />
+        </message>
     </context>
     <context>
         <name>Processor</name>
@@ -21684,10 +21692,6 @@
             <translation>Να με ρωτά πρώτα</translation>
         </message>
         <message>
-            <source>Restart when no one is signed in</source>
-            <translation>Επανεκκίνηση όταν δεν είναι συνδεδεμένος κανείς</translation>
-        </message>
-        <message>
             <source>Update channel</source>
             <translation>Κανάλι ενημερώσεων</translation>
         </message>
@@ -21865,6 +21869,10 @@
         <message>
             <source>End time</source>
             <translation>Ώρα λήξης</translation>
+        </message>
+        <message>
+            <source>Restart when no one is using the PC</source>
+            <translation type="unfinished" />
         </message>
     </context>
     <context>

@@ -2,8 +2,8 @@
 # Pausing updates and active hours from Settings > Updates. Runs as root
 # through pkexec (see org.wildos.settings.policy) without a password, as on
 # Windows, so it takes only these requests and only ever writes
-# /etc/wildos/updates-schedule, then lets updates-background move the
-# night-time restart out of the new active hours.
+# /etc/wildos/updates-schedule, which updates-background and the restart
+# prompt read each time they check.
 #
 #   pause 1..5         no checks, downloads or installs for that many weeks
 #   resume             updates run again now
@@ -67,5 +67,3 @@ mkdir -p /etc/wildos
 } > "$FILE.wildos-new"
 chmod 644 "$FILE.wildos-new"
 mv -f "$FILE.wildos-new" "$FILE"
-
-/usr/libexec/wildos/updates-background reboot-time || true

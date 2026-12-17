@@ -1,0 +1,11 @@
+[Unit]
+Description=Check now and again whether a restart for updates can happen
+Documentation=file:///usr/libexec/wildos/updates-background
+
+[Timer]
+OnBootSec=30min
+OnUnitActiveSec=10min
+AccuracySec=1min
+
+[Install]
+WantedBy=timers.target

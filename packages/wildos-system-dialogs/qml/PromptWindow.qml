@@ -59,7 +59,8 @@ Window {
     Connections {
         target: Prompts
         function onShowingChanged() {
-            if (Prompts.showing.length === 0) {
+            // The restart countdown has a screen of its own (RestartScreen).
+            if (Prompts.showing.length === 0 || Prompts.showing === "restartcountdown") {
                 surface.hide();
             }
         }
@@ -83,8 +84,6 @@ Window {
         RestartCard {
             security: Prompts.info.security === true
             summary: Prompts.info.summary || ""
-            countdown: Prompts.info.mode === "countdown"
-            seconds: Prompts.countdown
             scheduled: Prompts.info.scheduled || ""
             times: Prompts.restartTimes
             onRestartNow: Prompts.restartNow()

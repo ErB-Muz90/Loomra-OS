@@ -824,6 +824,30 @@
             <source>Nothing could be turned on. Try again in Settings &gt; Gaming.</source>
             <translation>কিছুই চালু করা যায়নি। সেটিংস &gt; গেমিং-এ আবার চেষ্টা করুন।</translation>
         </message>
+        <message>
+            <source>Wild OS will restart at %1</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>To finish updating, at the time you chose. Save your work before then.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Wild OS will restart in %1 minutes</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>To finish updating, as no one is using the PC. Using it again puts the restart off.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Restart now</source>
+            <translation>এখনই রিস্টার্ট করুন</translation>
+        </message>
+        <message>
+            <source>Not now</source>
+            <translation>এখন নয়</translation>
+        </message>
     </context>
     <context>
         <name>RestartCard</name>
@@ -886,6 +910,38 @@
         <message>
             <source>Restart now</source>
             <translation>এখনই রিস্টার্ট করুন</translation>
+        </message>
+        <message>
+            <source>Wild OS will restart in 1 second, as no one is using the PC. Apps with unsaved work will ask to save it first.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Wild OS will restart in %1 seconds, as no one is using the PC. Apps with unsaved work will ask to save it first.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Snooze for:</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>5 minutes</source>
+            <translation>5 মিনিট</translation>
+        </message>
+        <message>
+            <source>1 hour</source>
+            <translation>1 ঘণ্টা</translation>
+        </message>
+        <message>
+            <source>4 hours</source>
+            <translation>4 ঘণ্টা</translation>
+        </message>
+        <message>
+            <source>Snooze for</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Snooze</source>
+            <translation>স্নুজ</translation>
         </message>
     </context>
     <context>

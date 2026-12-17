@@ -3536,10 +3536,6 @@
     <context>
         <name>Compat32</name>
         <message>
-            <source>Install Steam from the Store first.</source>
-            <translation>Najprej namestite Steam iz trgovine Store.</translation>
-        </message>
-        <message>
             <source>The overlay could not be downloaded. Check you're online and try again.</source>
             <translation>Prekrivnega sloja ni bilo mogoče prenesti. Preverite, ali ste na spletu, in poskusite znova.</translation>
         </message>
@@ -3562,6 +3558,10 @@
         <message>
             <source>Gamescope could not be removed.</source>
             <translation>gamescope ni bilo mogoče odstraniti.</translation>
+        </message>
+        <message>
+            <source>Install Steam first. The Store takes you to Valve's download.</source>
+            <translation type="unfinished" />
         </message>
     </context>
     <context>
@@ -6647,10 +6647,6 @@
             <translation>Prenašanje prekrivnega prikaza …</translation>
         </message>
         <message>
-            <source>Frame rate, frame time, and processor and graphics readings, in Vulkan and Proton games. Install Steam from the Store first.</source>
-            <translation>Hitrost sličic, čas sličice ter podatki procesorja in grafike v igrah Vulkan in Proton. Najprej namestite Steam iz trgovine Store.</translation>
-        </message>
-        <message>
             <source>Frame rate, frame time, and processor and graphics readings, in Vulkan and Proton games.</source>
             <translation>Hitrost sličic, čas sličice ter podatki procesorja in grafike v igrah Vulkan in Proton.</translation>
         </message>
@@ -6786,6 +6782,10 @@
             <source>While a game is running</source>
             <translation>Med izvajanjem igre</translation>
         </message>
+        <message>
+            <source>Frame rate, frame time, and processor and graphics readings, in Vulkan and Proton games. Install Steam first: Get it in the Store, which also turns on 32-bit apps. This switch works as soon as Steam is installed.</source>
+            <translation type="unfinished" />
+        </message>
     </context>
     <context>
         <name>GamescopeSection</name>
@@ -6804,10 +6804,6 @@
         <message>
             <source>Downloading gamescope…</source>
             <translation>Prenašanje gamescope…</translation>
-        </message>
-        <message>
-            <source>Runs a game in a window of its own size: upscale an older game to your screen, or give it a resolution or frame rate cap of its own. Install Steam from the Store first.</source>
-            <translation>Zažene igro v oknu lastne velikosti: povečajte starejšo igro na zaslon ali ji določite lastno ločljivost ali omejitev sličic. Najprej namestite Steam iz trgovine Store.</translation>
         </message>
         <message>
             <source>Runs a game in a window of its own size: upscale an older game to your screen, or give it a resolution or frame rate cap of its own.</source>
@@ -6832,6 +6828,10 @@
         <message>
             <source>Copy</source>
             <translation>Kopiraj</translation>
+        </message>
+        <message>
+            <source>Runs a game in a window of its own size: upscale an older game to your screen, or give it a resolution or frame rate cap of its own. Install Steam first: Get it in the Store, which also turns on 32-bit apps. This switch works as soon as Steam is installed.</source>
+            <translation type="unfinished" />
         </message>
     </context>
     <context>
@@ -14903,6 +14903,14 @@
             <source>Location services are off</source>
             <translation>Lokacijske storitve so izklopljene</translation>
         </message>
+        <message>
+            <source>Screen lock</source>
+            <translation type="unfinished">Zaklepanje zaslona</translation>
+        </message>
+        <message>
+            <source>When the screen locks and asks for your password</source>
+            <translation type="unfinished" />
+        </message>
     </context>
     <context>
         <name>Processor</name>
@@ -21710,10 +21718,6 @@
             <translation>Najprej vprašaj</translation>
         </message>
         <message>
-            <source>Restart when no one is signed in</source>
-            <translation>Znova zaženi, ko ni prijavljen nihče</translation>
-        </message>
-        <message>
             <source>Update channel</source>
             <translation>Kanal posodobitev</translation>
         </message>
@@ -21893,6 +21897,10 @@
         <message>
             <source>End time</source>
             <translation>Končni čas</translation>
+        </message>
+        <message>
+            <source>Restart when no one is using the PC</source>
+            <translation type="unfinished" />
         </message>
     </context>
     <context>

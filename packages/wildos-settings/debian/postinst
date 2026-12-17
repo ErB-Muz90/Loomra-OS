@@ -49,6 +49,18 @@ if [ "$1" = "configure" ]; then
         systemd-run --quiet --no-block --collect --unit=wildos-typing-move \
             /usr/libexec/wildos/settings-input-method move >/dev/null 2>&1 || true
     fi
+    # "Restart when no one is using the PC" used to be unattended-upgrades'
+    # own restart, which checked for people signed in only when it ran,
+    # then restarted at the set time with no warning, even with someone
+    # at work by then (#232). The choice stays and Wild OS does the
+    # restarting now; a restart it already set is called off.
+    RESTART=/etc/apt/apt.conf.d/52wildos-restart
+    if [ -f "$RESTART" ] && grep -q 'Automatic-Reboot "true"' "$RESTART"; then
+        /usr/libexec/wildos/settings-update-policy restart idle || true
+        if [ -d /run/systemd/system ] && grep -qs '^MODE=reboot' /run/systemd/shutdown/scheduled; then
+            shutdown -c >/dev/null 2>&1 || true
+        fi
+    fi
 fi
 
 # Steam's controller rules came, went or changed hands (Valve's Steam

@@ -295,8 +295,14 @@ int main(int argc, char *argv[])
         });
         auto *permission = new OnDemand(&engine, "PermissionPrompt", [agent] { return agent->active(); }, &app);
         QObject::connect(agent, &Agent::activeChanged, permission, &OnDemand::update);
-        auto *promptWindow = new OnDemand(&engine, "PromptWindow", [prompts] { return !prompts->showing().isEmpty(); }, &app);
+        auto *promptWindow = new OnDemand(&engine, "PromptWindow", [prompts] {
+            return !prompts->showing().isEmpty() && prompts->showing() != QLatin1String("restartcountdown");
+        }, &app);
         QObject::connect(prompts, &Prompts::showingChanged, promptWindow, &OnDemand::update);
+        // The countdown before a restart covers every screen, above full
+        // screen apps and games, so it cannot go unseen.
+        auto *restartScreen = new OnDemand(&engine, "RestartScreen", [prompts] { return prompts->showing() == QLatin1String("restartcountdown"); }, &app);
+        QObject::connect(prompts, &Prompts::showingChanged, restartScreen, &OnDemand::update);
         // The install card: made when an install shows, dropped a minute
         // after it goes.
         auto *installsWindow = new OnDemand(&engine, "InstallsWindow", [installs] { return installs->shown(); }, &app);
@@ -325,6 +331,9 @@ int main(int argc, char *argv[])
         security->show();
     } else {
         engine.loadFromModule("WildOS.SystemDialogs", "PromptWindow");
+        if (demo.startsWith(QLatin1String("countdown"))) {
+            engine.loadFromModule("WildOS.SystemDialogs", "RestartScreen");
+        }
         if (!demo.isEmpty()) {
             prompts->demo(demo);
         } else if (mode == QLatin1String("restart")) {

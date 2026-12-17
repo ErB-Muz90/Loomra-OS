@@ -3530,10 +3530,6 @@
     <context>
         <name>Compat32</name>
         <message>
-            <source>Install Steam from the Store first.</source>
-            <translation>আগে Store থেকে Steam ইনস্টল করুন।</translation>
-        </message>
-        <message>
             <source>The overlay could not be downloaded. Check you're online and try again.</source>
             <translation>ওভারলে ডাউনলোড করা যায়নি। অনলাইনে আছেন কি না দেখে আবার চেষ্টা করুন।</translation>
         </message>
@@ -3556,6 +3552,10 @@
         <message>
             <source>Gamescope could not be removed.</source>
             <translation>gamescope সরানো যায়নি।</translation>
+        </message>
+        <message>
+            <source>Install Steam first. The Store takes you to Valve's download.</source>
+            <translation type="unfinished" />
         </message>
     </context>
     <context>
@@ -6641,10 +6641,6 @@
             <translation>ওভারলে ডাউনলোড হচ্ছে…</translation>
         </message>
         <message>
-            <source>Frame rate, frame time, and processor and graphics readings, in Vulkan and Proton games. Install Steam from the Store first.</source>
-            <translation>Vulkan ও Proton গেমে ফ্রেম রেট, ফ্রেম টাইম এবং প্রসেসর ও গ্রাফিক্সের রিডিং। আগে Store থেকে Steam ইনস্টল করুন।</translation>
-        </message>
-        <message>
             <source>Frame rate, frame time, and processor and graphics readings, in Vulkan and Proton games.</source>
             <translation>Vulkan ও Proton গেমে ফ্রেম রেট, ফ্রেম টাইম এবং প্রসেসর ও গ্রাফিক্সের রিডিং।</translation>
         </message>
@@ -6780,6 +6776,10 @@
             <source>While a game is running</source>
             <translation>গেম চলার সময়</translation>
         </message>
+        <message>
+            <source>Frame rate, frame time, and processor and graphics readings, in Vulkan and Proton games. Install Steam first: Get it in the Store, which also turns on 32-bit apps. This switch works as soon as Steam is installed.</source>
+            <translation type="unfinished" />
+        </message>
     </context>
     <context>
         <name>GamescopeSection</name>
@@ -6798,10 +6798,6 @@
         <message>
             <source>Downloading gamescope…</source>
             <translation>gamescope ডাউনলোড হচ্ছে…</translation>
-        </message>
-        <message>
-            <source>Runs a game in a window of its own size: upscale an older game to your screen, or give it a resolution or frame rate cap of its own. Install Steam from the Store first.</source>
-            <translation>একটি গেমকে তার নিজের মাপের উইন্ডোতে চালায়: পুরোনো গেমকে আপনার স্ক্রিন জুড়ে বড় করুন, বা তাকে নিজস্ব রেজোলিউশন বা ফ্রেম রেট সীমা দিন। আগে Store থেকে Steam ইনস্টল করুন।</translation>
         </message>
         <message>
             <source>Runs a game in a window of its own size: upscale an older game to your screen, or give it a resolution or frame rate cap of its own.</source>
@@ -6826,6 +6822,10 @@
         <message>
             <source>Copy</source>
             <translation>কপি করুন</translation>
+        </message>
+        <message>
+            <source>Runs a game in a window of its own size: upscale an older game to your screen, or give it a resolution or frame rate cap of its own. Install Steam first: Get it in the Store, which also turns on 32-bit apps. This switch works as soon as Steam is installed.</source>
+            <translation type="unfinished" />
         </message>
     </context>
     <context>
@@ -14879,6 +14879,14 @@
             <source>Location services are off</source>
             <translation>অবস্থান পরিষেবা বন্ধ</translation>
         </message>
+        <message>
+            <source>Screen lock</source>
+            <translation type="unfinished">স্ক্রিন লক</translation>
+        </message>
+        <message>
+            <source>When the screen locks and asks for your password</source>
+            <translation type="unfinished" />
+        </message>
     </context>
     <context>
         <name>Processor</name>
@@ -21684,10 +21692,6 @@
             <translation>আগে আমাকে জিজ্ঞাসা করুন</translation>
         </message>
         <message>
-            <source>Restart when no one is signed in</source>
-            <translation>কেউ সাইন ইন না থাকলে রিস্টার্ট করুন</translation>
-        </message>
-        <message>
             <source>Update channel</source>
             <translation>আপডেট চ্যানেল</translation>
         </message>
@@ -21865,6 +21869,10 @@
         <message>
             <source>End time</source>
             <translation>শেষের সময়</translation>
+        </message>
+        <message>
+            <source>Restart when no one is using the PC</source>
+            <translation type="unfinished" />
         </message>
     </context>
     <context>
