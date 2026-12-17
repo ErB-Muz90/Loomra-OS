@@ -13,8 +13,13 @@ class QWindow;
 struct kde_output_device_mode_v2;
 struct kde_output_device_v2;
 struct wl_buffer;
+struct wl_compositor;
+struct wl_display;
 struct wl_registry;
 struct wl_shm;
+struct wl_subcompositor;
+struct wl_surface;
+struct wp_viewporter;
 struct xdg_toplevel_icon_manager_v1;
 
 // A screen as the compositor has it set up. Qt gives a screen's place and
@@ -44,6 +49,16 @@ public:
     bool setAppId(QWindow *window, const QString &appId);
     bool setIcon(QWindow *window, const QImage &icon);
 
+    // What SharpLayer builds its surfaces from; null when not on Wayland or
+    // the compositor lacks one.
+    wl_display *display() const { return m_display; }
+    wl_compositor *compositor() const { return m_compositor; }
+    wl_subcompositor *subcompositor() const { return m_subcompositor; }
+    wp_viewporter *viewporter() const { return m_viewporter; }
+    wl_shm *shm() const { return m_shm; }
+    // The wl_surface behind a shown window, else null.
+    wl_surface *surface(QWindow *window) const;
+
     // Every screen KWin describes; empty under another compositor.
     QList<OutputInfo> outputs() const;
     // Called whenever a screen's description changes.
@@ -68,8 +83,12 @@ private:
     static void global(void *data, wl_registry *registry, uint32_t name, const char *interface, uint32_t version);
     static void globalRemove(void *data, wl_registry *registry, uint32_t name);
 
+    wl_display *m_display = nullptr;
     wl_registry *m_registry = nullptr;
     wl_shm *m_shm = nullptr;
+    wl_compositor *m_compositor = nullptr;
+    wl_subcompositor *m_subcompositor = nullptr;
+    wp_viewporter *m_viewporter = nullptr;
     xdg_toplevel_icon_manager_v1 *m_icons = nullptr;
     QList<Output *> m_outputs;
     std::function<void()> m_outputsChanged;

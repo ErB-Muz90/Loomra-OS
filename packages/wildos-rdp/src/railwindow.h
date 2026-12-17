@@ -15,6 +15,7 @@
 class Client;
 class QPainter;
 class Rail;
+class SharpLayer;
 
 // One window on the desktop. It starts either as a Windows app's window
 // (RemoteApp) or as the loading window shown the moment an app is asked
@@ -183,6 +184,9 @@ private:
     Client *m_client;
     QString m_appId;
     std::unique_ptr<QBackingStore> m_store;
+    // Windows' pixels shown one for one where the window's own picture
+    // cannot be at their scale (below 100%, or another screen's scale).
+    std::unique_ptr<SharpLayer> m_sharp;
 
     quint32 m_id = 0;
     quint32 m_style = 0;

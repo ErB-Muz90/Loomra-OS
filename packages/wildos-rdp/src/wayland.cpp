@@ -8,6 +8,7 @@
 #include <wayland-client.h>
 
 #include "xdg-shell-client-protocol.h"
+#include "viewporter-client-protocol.h"
 #include "kde-output-device-v2-client-protocol.h"
 #include "xdg-toplevel-icon-v1-client-protocol.h"
 
@@ -140,6 +141,7 @@ WaylandExtras::WaylandExtras()
         return;
     }
     static const wl_registry_listener listener = {global, globalRemove};
+    m_display = app->display();
     m_registry = wl_display_get_registry(app->display());
     wl_registry_add_listener(m_registry, &listener, this);
     wl_display_roundtrip(app->display());
@@ -181,6 +183,13 @@ void WaylandExtras::global(void *data, wl_registry *registry, uint32_t name, con
         self->m_icons = static_cast<xdg_toplevel_icon_manager_v1 *>(wl_registry_bind(registry, name, &xdg_toplevel_icon_manager_v1_interface, 1));
     } else if (std::strcmp(interface, wl_shm_interface.name) == 0) {
         self->m_shm = static_cast<wl_shm *>(wl_registry_bind(registry, name, &wl_shm_interface, 1));
+    } else if (std::strcmp(interface, wl_compositor_interface.name) == 0 && version >= 4) {
+        // 4 is the first with damage in buffer pixels.
+        self->m_compositor = static_cast<wl_compositor *>(wl_registry_bind(registry, name, &wl_compositor_interface, 4));
+    } else if (std::strcmp(interface, wl_subcompositor_interface.name) == 0) {
+        self->m_subcompositor = static_cast<wl_subcompositor *>(wl_registry_bind(registry, name, &wl_subcompositor_interface, 1));
+    } else if (std::strcmp(interface, wp_viewporter_interface.name) == 0) {
+        self->m_viewporter = static_cast<wp_viewporter *>(wl_registry_bind(registry, name, &wp_viewporter_interface, 1));
     }
 }
 
@@ -211,6 +220,15 @@ void *WaylandExtras::toplevel(QWindow *window) const
         return nullptr;
     }
     return native->nativeResourceForWindow(QByteArrayLiteral("xdg_toplevel"), window);
+}
+
+wl_surface *WaylandExtras::surface(QWindow *window) const
+{
+    QPlatformNativeInterface *native = QGuiApplication::platformNativeInterface();
+    if (!native || !window || !window->handle()) {
+        return nullptr;
+    }
+    return static_cast<wl_surface *>(native->nativeResourceForWindow(QByteArrayLiteral("surface"), window));
 }
 
 bool WaylandExtras::setAppId(QWindow *window, const QString &appId)

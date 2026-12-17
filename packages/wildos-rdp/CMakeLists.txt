@@ -19,6 +19,7 @@ find_program(WAYLAND_SCANNER wayland-scanner REQUIRED)
 # Client code for the protocols wayland.cpp speaks to the compositor.
 set(PROTOCOLS
     ${WAYLAND_PROTOCOLS}/stable/xdg-shell/xdg-shell.xml
+    ${WAYLAND_PROTOCOLS}/stable/viewporter/viewporter.xml
     ${WAYLAND_PROTOCOLS}/staging/xdg-toplevel-icon/xdg-toplevel-icon-v1.xml
     ${PLASMA_WAYLAND_PROTOCOLS_DIR}/kde-output-device-v2.xml)
 set(PROTOCOL_SOURCES)
@@ -45,6 +46,7 @@ qt_add_library(wildos-rdp-core STATIC
     src/service.cpp src/service.h
     src/selftest.cpp src/selftest.h
     src/wayland.cpp src/wayland.h
+    src/sharplayer.cpp src/sharplayer.h
     src/kwin.cpp src/kwin.h
     src/log.cpp src/log.h
     src/launchprogress.cpp src/launchprogress.h

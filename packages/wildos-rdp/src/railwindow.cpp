@@ -1,4 +1,6 @@
 #include "railwindow.h"
+
+#include "sharplayer.h"
 #include "style.h"
 #include "wayland.h"
 #include "client.h"
@@ -12,6 +14,7 @@
 #include <QGuiApplication>
 #include <QPainter>
 #include <QPainterPath>
+#include <QPlatformSurfaceEvent>
 #include <QResizeEvent>
 #include <QScreen>
 #include <QTimer>
@@ -93,6 +96,7 @@ RailWindow::RailWindow(Rail *rail, Client *client, const QString &appId)
     setFormat(format);
     setFlags(Qt::Window | Qt::FramelessWindowHint);
     m_store = std::make_unique<QBackingStore>(this);
+    m_sharp = std::make_unique<SharpLayer>(this);
     setCursor(rail->cursor());
     m_handoffTimer.setSingleShot(true);
     connect(&m_handoffTimer, &QTimer::timeout, this, [this] {
@@ -753,6 +757,12 @@ bool RailWindow::event(QEvent *event)
     case QEvent::Hide:
         // A window shown again is a new toplevel to the compositor.
         m_iconSent = false;
+        m_sharp->reset();
+        break;
+    case QEvent::PlatformSurface:
+        if (static_cast<QPlatformSurfaceEvent *>(event)->surfaceEventType() == QPlatformSurfaceEvent::SurfaceAboutToBeDestroyed) {
+            m_sharp->reset();
+        }
         break;
     case QEvent::UpdateRequest:
         m_updateQueued = false;
@@ -872,6 +882,7 @@ void RailWindow::render()
         return;
     }
     if (m_loading) {
+        m_sharp->hide();
         renderLoading();
         return;
     }
@@ -999,18 +1010,23 @@ void RailWindow::renderRemote()
         });
         opaque = !(m_layered && m_popup) && !m_alpha;
     }
-    if (m_hasSurface) {
-        ok = m_client->withSurface(m_surfaceId, [&](const uchar *data, int stride, QSize size) { copy(data, stride, size); });
-    } else if (m_primary) {
-        ok = m_client->withPrimary([&](const uchar *data, int stride, QSize desktop) {
-            const QRect area = m_frame.translated(-m_client->desktopOrigin()).intersected(QRect(QPoint(0, 0), desktop));
-            if (area.isEmpty()) {
-                return;
-            }
-            const uchar *origin = data + qsizetype(area.top()) * stride + qsizetype(area.left()) * 4;
-            copy(origin, stride, area.size());
-        });
-    }
+    auto withPixels = [&](const std::function<void(const uchar *data, int stride, QSize size)> &use) {
+        if (m_hasSurface) {
+            return m_client->withSurface(m_surfaceId, use);
+        }
+        if (m_primary) {
+            return m_client->withPrimary([&](const uchar *data, int stride, QSize desktop) {
+                const QRect area = m_frame.translated(-m_client->desktopOrigin()).intersected(QRect(QPoint(0, 0), desktop));
+                if (area.isEmpty()) {
+                    return;
+                }
+                const uchar *origin = data + qsizetype(area.top()) * stride + qsizetype(area.left()) * 4;
+                use(origin, stride, area.size());
+            });
+        }
+        return false;
+    };
+    ok = withPixels(copy);
     if (ok && (fading || m_unresponsive)) {
         QPainter p(m_store->paintDevice());
         if (fading) {
@@ -1021,6 +1037,21 @@ void RailWindow::renderRemote()
         }
     }
     m_store->endPaint();
+    // Where the window's own picture had to be scaled, Windows' pixels go
+    // over it one for one; the scaled picture stays underneath for the
+    // moments the two differ in size (a resize on its way). Not while the
+    // window shows something over the app, nor for any window drawn with
+    // its alpha (a see-through popup, a shaped splash screen): what shows
+    // through would be drawn twice. Such a window is shown as before.
+    bool sharp = false;
+    if (ok && !exact && opaque && !m_fadeClock.isValid() && !m_unresponsive && SharpLayer::available()) {
+        withPixels([&](const uchar *data, int stride, QSize size) {
+            sharp = m_sharp->show(data, stride, size, opaque, damage, drawn, logical);
+        });
+    }
+    if (!sharp) {
+        m_sharp->hide();
+    }
     if (ok) {
         m_store->flush(logicalDamage);
         if (m_fadeClock.isValid()) {
