@@ -171,7 +171,8 @@ EdgeWidget {
                 width: 3
                 height: parent.height
                 radius: 2
-                color: UI.Style.accent
+                // The event's calendar's colour, as Calendar shows it.
+                color: line.modelData.colour.length > 0 ? line.modelData.colour : UI.Style.accent
             }
 
             UI.Label {

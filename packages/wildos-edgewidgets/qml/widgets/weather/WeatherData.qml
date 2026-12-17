@@ -1,6 +1,7 @@
 import QtQuick
 import org.kde.plasma.plasma5support as P5Support
 import org.kde.plasma.private.weather as Weather
+import org.wildos.edgewidgets
 
 // The weather for one place from Plasma's weather engine, the provider and
 // caching the top bar's Weather uses (org.wildos.topbar WeatherSource):
@@ -62,9 +63,18 @@ Item {
             }
             // Some providers leave the high out at night; the low stands in.
             const high = temperatureText(t[3]) || temperatureText(t[4]);
-            list.push({ name: t[0], high: high.replace(/[CF]$/, ""), iconName: t[1] });
+            list.push({ name: dayName(t[0]), high: high.replace(/[CF]$/, ""), iconName: t[1] });
         }
         return list;
+    }
+
+    // Plasma's weather providers name the days in English ("Fri"), whatever
+    // the display language; these are put in it, as the Open-Meteo days are.
+    function dayName(name: string): string {
+        const english = ["sunday", "monday", "tuesday", "wednesday", "thursday", "friday", "saturday"];
+        const word = name.trim().toLowerCase();
+        const day = english.findIndex(d => word === d || word === d.slice(0, 3));
+        return day >= 0 ? EdgeLocale.dayName(day, Locale.ShortFormat) : name;
     }
 
     // "Day|icon|summary|high|low|chance of rain"
