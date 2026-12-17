@@ -14,11 +14,11 @@ FocusScope {
     property alias pinnedGrid: pinnedGrid
     property alias moreButton: recentHeader.button
     property alias recentGrid: recentGrid
-    readonly property bool hasRecents: launcher.recentModel.count > 0
+    readonly property bool hasRecents: launcher.recentFiles.count > 0
     // "More" swaps the pinned apps for the whole recent list, as Windows'
     // Recommended page does; it is only offered when there is more to see.
     property bool showAllRecents: false
-    readonly property bool moreRecents: launcher.recentModel.count > recentGrid.columns * 3
+    readonly property bool moreRecents: launcher.recentFiles.count > recentGrid.columns * 3
 
     // Whole columns and rows Start has been dragged bigger by.
     property int extraColumns: 0
@@ -273,7 +273,7 @@ FocusScope {
                     limit: home.showAllRecents ? 0 : columns * 3
                     maxRows: home.showAllRecents ? 6 + Math.floor(home.growth / cellHeight) : 3
                     rowHeight: 58 + UI.Style.px(13) + UI.Style.px(12) - 25
-                    model: home.launcher.recentModel
+                    model: home.launcher.recentFiles
                     delegate: RecentRow {
                         grid: recentGrid
                     }

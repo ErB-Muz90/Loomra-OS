@@ -166,6 +166,12 @@ PlasmoidItem {
         favoritesModel: start.rootModel.favoritesModel
     }
 
+    // What Start shows of it: files that are still there, opened without
+    // KDE's blocking error box.
+    readonly property WildOS.ExistingFiles recentFiles: WildOS.ExistingFiles {
+        sourceModel: start.recentModel
+    }
+
     readonly property Sessions.SessionManagement session: Sessions.SessionManagement {}
 
     readonly property KCoreAddons.KUser user: KCoreAddons.KUser {}

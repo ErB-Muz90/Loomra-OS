@@ -427,6 +427,7 @@ FocusScope {
         target: menu.launcher
         function onExpandedChanged() {
             if (menu.launcher.expanded) {
+                menu.launcher.recentFiles.recheck();
                 menu.applySize();
                 menu.centrePopup();
                 menu.reset();

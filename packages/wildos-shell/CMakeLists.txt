@@ -9,6 +9,7 @@ find_package(Qt6 6.8 REQUIRED COMPONENTS Core Gui Qml Quick DBus)
 find_package(KF6Config REQUIRED)
 find_package(KF6Screen REQUIRED)
 find_package(KF6WindowSystem REQUIRED)
+find_package(KF6KIO REQUIRED)
 qt_standard_project_setup(REQUIRES 6.8)
 
 qt_add_qml_module(wildosshell
@@ -28,9 +29,10 @@ qt_add_qml_module(wildosshell
             src/applauncher.cpp src/applauncher.h src/keyboardname.cpp src/keyboardname.h
             src/dockedtrail.cpp src/dockedtrail.h src/pixelratio.cpp src/pixelratio.h
             src/arrangedwindows.cpp src/arrangedwindows.h
+            src/existingfiles.cpp src/existingfiles.h
 )
 target_include_directories(wildosshell PRIVATE ${CMAKE_CURRENT_SOURCE_DIR}/src)
-target_link_libraries(wildosshell PRIVATE Qt6::Core Qt6::Gui Qt6::Qml Qt6::Quick Qt6::DBus KF6::ConfigCore KF6::ScreenDpms KF6::WindowSystem)
+target_link_libraries(wildosshell PRIVATE Qt6::Core Qt6::Gui Qt6::Qml Qt6::Quick Qt6::DBus KF6::ConfigCore KF6::ScreenDpms KF6::WindowSystem KF6::KIOGui KF6::KIOWidgets)
 
 set(QML_DIR ${QT6_INSTALL_QML}/org/wildos/shell)
 install(TARGETS wildosshell LIBRARY DESTINATION ${QML_DIR})

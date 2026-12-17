@@ -1,3 +1,12 @@
+wildos-branding (0.1.226) trixie; urgency=medium
+
+  * Start's "Pick up where you left off" shows only files that are still
+    there, checked each time Start opens, and clicking a file deleted since
+    takes it off the list instead of showing an error that held the Start
+    button (#226).
+
+ -- Wild OS Developers <dev@wildos.io>  Thu, 17 Dec 2026 18:29:31 +0000
+
 wildos-branding (0.1.225) trixie; urgency=medium
 
   * The hover on the taskbar's arrange and phone buttons, and on the last
