@@ -1,3 +1,11 @@
+wildos-branding (0.1.219) trixie; urgency=medium
+
+  * Windows apps carry a small Windows logo after their name in Start
+    search and All apps, so a Windows app and a Linux app with the same
+    name can be told apart. The details pane says it runs in Windows mode.
+
+ -- Wild OS Developers <dev@wildos.io>  Thu, 17 Dec 2026 08:40:00 +0000
+
 wildos-branding (0.1.217) trixie; urgency=medium
 
   * Clear all in the notifications list slides every notification away and

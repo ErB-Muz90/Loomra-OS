@@ -1517,10 +1517,6 @@
             </translation>
         </message>
         <message>
-            <source>Hide</source>
-            <translation>மறை</translation>
-        </message>
-        <message>
             <source>From &lt;b&gt;%1&lt;/b&gt; to &lt;b&gt;%2&lt;/b&gt;</source>
             <translation>&lt;b&gt;%1&lt;/b&gt; இலிருந்து &lt;b&gt;%2&lt;/b&gt; க்கு</translation>
         </message>
@@ -2627,6 +2623,10 @@
             <source>Back to Start</source>
             <translation>தொடக்கத்திற்குத் திரும்பு</translation>
         </message>
+        <message>
+            <source>Runs in Windows mode</source>
+            <translation>Windows பயன்முறையில் இயங்குகிறது</translation>
+        </message>
     </context>
     <context>
         <name>SetupPanel</name>
@@ -2712,6 +2712,14 @@
         <message>
             <source>Snap this window</source>
             <translation>இந்தச் சாளரத்தை ஸ்னாப் செய்</translation>
+        </message>
+    </context>
+    <context>
+        <name>SourceTag</name>
+        <message>
+            <source>Windows</source>
+            <extracomment>Said by screen readers after a Windows app's name in Start: the app runs in Windows mode.</extracomment>
+            <translation>Windows</translation>
         </message>
     </context>
     <context>

@@ -113,12 +113,15 @@ FocusScope {
     function describe(m: var, kind: string): var {
         const url = String(m.url ?? "");
         switch (kind) {
-        case "apps":
+        case "apps": {
+            const source = Helpers.appSource(m.favoriteId);
             return {
                 title: Helpers.appName(m.favoriteId, m.display),
                 subtitle: qsTr("App"),
-                detail: qsTr("App"),
+                detail: source === "windows" ? qsTr("Runs in Windows mode") : qsTr("App"),
+                source: source,
             };
+        }
         case "settings": {
             const page = Helpers.settingsPage(url);
             return {
@@ -175,7 +178,7 @@ FocusScope {
             // match object, and a row still holding the old one would fall
             // back to the generic app icon.
             const icon = entry.model.decoration || (kind === "folders" ? "folder" : "unknown");
-            items.push({ header: false, kind: kind, src: i, title: text.title, subtitle: text.subtitle, detail: text.detail, icon: icon, plain: "" });
+            items.push({ header: false, kind: kind, src: i, title: text.title, subtitle: text.subtitle, detail: text.detail, source: text.source ?? "", icon: icon, plain: "" });
         }
         for (const p of pages.filter(p => !p.named)) {
             items.push(p);
@@ -520,7 +523,7 @@ FocusScope {
                 height: isHeader ? (modelData.first ? 18 : 28) : (isBest ? 64 : 50)
 
                 Accessible.role: isHeader ? Accessible.Heading : Accessible.ListItem
-                Accessible.name: modelData.title
+                Accessible.name: rowTag.visible ? modelData.title + ", " + rowTag.text : modelData.title
 
                 UI.Label {
                     visible: entry.isHeader
@@ -569,12 +572,26 @@ FocusScope {
                     anchors.verticalCenter: parent.verticalCenter
                     spacing: entry.isBest ? 2 : 1
 
-                    UI.Label {
+                    // The name, and after it where the app runs when that
+                    // is not here (a Windows app), cut short before the mark.
+                    Row {
                         width: parent.width
-                        size: entry.isBest ? 14 : 13
-                        font.weight: entry.isBest ? UI.Style.weightSemiBold : UI.Style.weightMedium
-                        color: entry.isSelected ? UI.Style.inkStrong : UI.Style.ink
-                        text: entry.modelData.title
+                        spacing: 6
+
+                        UI.Label {
+                            width: Math.min(implicitWidth, parent.width - (rowTag.visible ? rowTag.width + parent.spacing : 0))
+                            anchors.verticalCenter: parent.verticalCenter
+                            size: entry.isBest ? 14 : 13
+                            font.weight: entry.isBest ? UI.Style.weightSemiBold : UI.Style.weightMedium
+                            color: entry.isSelected ? UI.Style.inkStrong : UI.Style.ink
+                            text: entry.modelData.title
+                        }
+
+                        SourceTag {
+                            id: rowTag
+                            anchors.verticalCenter: parent.verticalCenter
+                            source: entry.modelData.source ?? ""
+                        }
                     }
 
                     UI.Label {

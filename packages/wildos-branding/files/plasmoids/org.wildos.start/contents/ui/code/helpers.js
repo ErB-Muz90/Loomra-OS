@@ -186,6 +186,14 @@ function taskbarUrl(favoriteId) {
     return "applications:" + storageId(id) + ".desktop";
 }
 
+// Where an app runs, when that is not here on Wild OS: "windows" for the
+// launchers Windows mode writes (wildos-winmode-<id>.desktop), else "".
+// SourceTag turns the key into its label, so a later source adds a key
+// here and a word there.
+function appSource(favoriteId) {
+    return storageId(favoriteId).indexOf("wildos-winmode-") === 0 ? "windows" : "";
+}
+
 function appName(favoriteId, display) {
     const id = storageId(favoriteId);
     return id in friendlyNames ? qsTr(friendlyNames[id]) : (display ?? "");

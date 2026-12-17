@@ -1510,10 +1510,6 @@
             <translation>작업 중</translation>
         </message>
         <message>
-            <source>Hide</source>
-            <translation>숨기기</translation>
-        </message>
-        <message>
             <source>From &lt;b&gt;%1&lt;/b&gt; to &lt;b&gt;%2&lt;/b&gt;</source>
             <translation>&lt;b&gt;%1&lt;/b&gt;에서 &lt;b&gt;%2&lt;/b&gt;(으)로</translation>
         </message>
@@ -2626,6 +2622,10 @@
             <source>Back to Start</source>
             <translation>시작으로 돌아가기</translation>
         </message>
+        <message>
+            <source>Runs in Windows mode</source>
+            <translation>Windows 모드에서 실행됩니다</translation>
+        </message>
     </context>
     <context>
         <name>SetupPanel</name>
@@ -2711,6 +2711,14 @@
         <message>
             <source>Snap this window</source>
             <translation>이 창 맞추기</translation>
+        </message>
+    </context>
+    <context>
+        <name>SourceTag</name>
+        <message>
+            <source>Windows</source>
+            <extracomment>Said by screen readers after a Windows app's name in Start: the app runs in Windows mode.</extracomment>
+            <translation>Windows</translation>
         </message>
     </context>
     <context>

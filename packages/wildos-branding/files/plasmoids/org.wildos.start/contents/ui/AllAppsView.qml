@@ -75,7 +75,7 @@ FocusScope {
                 continue;
             }
             const name = Helpers.appName(entry.model.favoriteId, entry.model.display);
-            items.push({ name: name, row: i, letter: letterOf(name) });
+            items.push({ name: name, row: i, letter: letterOf(name), source: Helpers.appSource(entry.model.favoriteId) });
         }
         // By letter first, so each letter's apps stay together however the
         // language orders accents.
@@ -266,6 +266,7 @@ FocusScope {
             required property int index
             required property string name
             required property int row
+            required property string source
 
             readonly property var app: apps.objectAt(row) ? apps.objectAt(row).model : null
 
@@ -273,7 +274,7 @@ FocusScope {
             height: 44
 
             Accessible.role: Accessible.Button
-            Accessible.name: name
+            Accessible.name: tag.visible ? name + ", " + tag.text : name
 
             Rectangle {
                 anchors.fill: parent
@@ -297,14 +298,26 @@ FocusScope {
                 source: appRow.app ? appRow.app.decoration : ""
             }
 
-            UI.Label {
+            Row {
                 anchors.left: icon.right
                 anchors.leftMargin: 12
                 anchors.right: parent.right
                 anchors.rightMargin: 12
                 anchors.verticalCenter: parent.verticalCenter
-                font.weight: UI.Style.weightMedium
-                text: appRow.name
+                spacing: 6
+
+                UI.Label {
+                    width: Math.min(implicitWidth, parent.width - (tag.visible ? tag.width + parent.spacing : 0))
+                    anchors.verticalCenter: parent.verticalCenter
+                    font.weight: UI.Style.weightMedium
+                    text: appRow.name
+                }
+
+                SourceTag {
+                    id: tag
+                    anchors.verticalCenter: parent.verticalCenter
+                    source: appRow.source
+                }
             }
 
             MouseArea {

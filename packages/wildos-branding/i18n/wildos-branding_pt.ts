@@ -1510,10 +1510,6 @@
             <translation>Em curso</translation>
         </message>
         <message>
-            <source>Hide</source>
-            <translation>Ocultar</translation>
-        </message>
-        <message>
             <source>From &lt;b&gt;%1&lt;/b&gt; to &lt;b&gt;%2&lt;/b&gt;</source>
             <translation>De &lt;b&gt;%1&lt;/b&gt; para &lt;b&gt;%2&lt;/b&gt;</translation>
         </message>
@@ -2627,6 +2623,10 @@
             <source>Back to Start</source>
             <translation>Voltar a Iniciar</translation>
         </message>
+        <message>
+            <source>Runs in Windows mode</source>
+            <translation>Executa no Modo Windows</translation>
+        </message>
     </context>
     <context>
         <name>SetupPanel</name>
@@ -2712,6 +2712,14 @@
         <message>
             <source>Snap this window</source>
             <translation>Ajustar esta janela</translation>
+        </message>
+    </context>
+    <context>
+        <name>SourceTag</name>
+        <message>
+            <source>Windows</source>
+            <extracomment>Said by screen readers after a Windows app's name in Start: the app runs in Windows mode.</extracomment>
+            <translation>Windows</translation>
         </message>
     </context>
     <context>

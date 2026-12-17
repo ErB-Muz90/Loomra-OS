@@ -1510,10 +1510,6 @@
             <translation>Выполняется</translation>
         </message>
         <message>
-            <source>Hide</source>
-            <translation>Скрыть</translation>
-        </message>
-        <message>
             <source>From &lt;b&gt;%1&lt;/b&gt; to &lt;b&gt;%2&lt;/b&gt;</source>
             <translation>Из &lt;b&gt;%1&lt;/b&gt; в &lt;b&gt;%2&lt;/b&gt;</translation>
         </message>
@@ -2628,6 +2624,10 @@
             <source>Back to Start</source>
             <translation>Назад в «Пуск»</translation>
         </message>
+        <message>
+            <source>Runs in Windows mode</source>
+            <translation>Работает в режиме Windows</translation>
+        </message>
     </context>
     <context>
         <name>SetupPanel</name>
@@ -2713,6 +2713,14 @@
         <message>
             <source>Snap this window</source>
             <translation>Привязать это окно</translation>
+        </message>
+    </context>
+    <context>
+        <name>SourceTag</name>
+        <message>
+            <source>Windows</source>
+            <extracomment>Said by screen readers after a Windows app's name in Start: the app runs in Windows mode.</extracomment>
+            <translation>Windows</translation>
         </message>
     </context>
     <context>

@@ -1517,10 +1517,6 @@
             </translation>
         </message>
         <message>
-            <source>Hide</source>
-            <translation>Itago</translation>
-        </message>
-        <message>
             <source>From &lt;b&gt;%1&lt;/b&gt; to &lt;b&gt;%2&lt;/b&gt;</source>
             <translation>Mula sa &lt;b&gt;%1&lt;/b&gt; hanggang &lt;b&gt;%2&lt;/b&gt;</translation>
         </message>
@@ -2627,6 +2623,10 @@
             <source>Back to Start</source>
             <translation>Bumalik sa Start</translation>
         </message>
+        <message>
+            <source>Runs in Windows mode</source>
+            <translation>Tumatakbo sa Windows mode</translation>
+        </message>
     </context>
     <context>
         <name>SetupPanel</name>
@@ -2712,6 +2712,14 @@
         <message>
             <source>Snap this window</source>
             <translation>I-snap ang window na ito</translation>
+        </message>
+    </context>
+    <context>
+        <name>SourceTag</name>
+        <message>
+            <source>Windows</source>
+            <extracomment>Said by screen readers after a Windows app's name in Start: the app runs in Windows mode.</extracomment>
+            <translation>Windows</translation>
         </message>
     </context>
     <context>
