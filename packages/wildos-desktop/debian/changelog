@@ -1,3 +1,13 @@
+wildos-desktop (0.1.69) trixie; urgency=medium
+
+  * Store apps such as Maps get your location when Location services is on:
+    the desktop portal turned them away first, going by a GNOME location
+    switch that was always off. Wild OS now keeps that switch the same as
+    the one in Settings, for each user, from the next sign-in or update.
+  * GeoClue is told to use beaconDB and to let the desktop portal in.
+
+ -- Wild OS Developers <dev@wildos.io>  Thu, 17 Dec 2026 08:31:39 +0000
+
 wildos-desktop (0.1.68) trixie; urgency=medium
 
   * Location services off now stops every app: GeoClue's demo agent, which

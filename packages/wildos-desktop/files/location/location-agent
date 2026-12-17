@@ -16,6 +16,13 @@
 # reach it directly; apps that come with Wild OS and the portal itself are
 # allowed whenever the switch is on.
 #
+# The desktop portal turns Store apps away before GeoClue is asked whenever
+# GNOME's location switch (org.gnome.system.location enabled) is off: the
+# portal's lockdown setting comes from the GTK portal, which reads that key
+# on every desktop, Plasma included. It is off unless something turns it
+# on, so the agent keeps it the same as the switch in Settings, for this
+# user, each time it starts and each time the switch changes.
+#
 # It also keeps the recent activity Settings shows on the same page: each
 # app that was given the location, and when, for the last day. The portal
 # notes each use in the permission store, but as time since this PC
@@ -67,6 +74,18 @@ def enabled():
     return False
 
 
+def sync_gnome_switch(on):
+    """Sets org.gnome.system.location enabled to match the Settings switch."""
+    source = Gio.SettingsSchemaSource.get_default()
+    # Gio aborts the whole process on a schema that is not installed.
+    if source is None or source.lookup("org.gnome.system.location", True) is None:
+        return
+    settings = Gio.Settings.new("org.gnome.system.location")
+    if settings.get_boolean("enabled") != on:
+        settings.set_boolean("enabled", on)
+        Gio.Settings.sync()
+
+
 def activity_path():
     base = os.environ.get("XDG_STATE_HOME") or os.path.expanduser("~/.local/state")
     return os.path.join(base, "wildos", "location-activity.json")
@@ -103,6 +122,7 @@ class Agent(dbus.service.Object):
         super().__init__(system, AGENT_PATH)
         self.session = session
         self.level = EXACT if enabled() else 0
+        sync_gnome_switch(bool(self.level))
         # Each app's last-use mark in the permission store, so a use is
         # noted once.
         self.marks = {}
@@ -112,6 +132,7 @@ class Agent(dbus.service.Object):
         if level != self.level:
             self.level = level
             print("Location services " + ("on" if level else "off"), flush=True)
+            sync_gnome_switch(bool(level))
             self.PropertiesChanged(AGENT, {"MaxAccuracyLevel": dbus.UInt32(level)}, [])
 
     def answer(self, app):
