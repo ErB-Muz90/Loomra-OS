@@ -10,16 +10,10 @@
 
 #include <algorithm>
 #include <cmath>
+#include <vector>
 
 namespace
 {
-// How much of a Gaussian blur (sigma) of the span from..to reaches t.
-double coverage(double t, double from, double to, double sigma)
-{
-    const double k = std::max(sigma, 0.1) * std::sqrt(2.0);
-    return 0.5 * (std::erf((t - from) / k) - std::erf((t - to) / k));
-}
-
 // The ambient shadow is a 2px CSS blur, a sigma of 1.
 constexpr double ambientSigma = 1.0;
 
@@ -33,6 +27,66 @@ bool insideRounded(double x, double y, const QRectF &rect, double radius)
     const double dx = x - cx;
     const double dy = y - cy;
     return dx * dx + dy * dy <= radius * radius;
+}
+
+// How much of each pixel of a width by height grid the rounded rectangle
+// covers, sampled 4 by 4 so the corners are antialiased.
+std::vector<float> roundedMask(int width, int height, const QRectF &rect, double radius)
+{
+    std::vector<float> mask(size_t(width) * height, 0.0f);
+    const int x0 = std::max(0, int(std::floor(rect.left())));
+    const int x1 = std::min(width, int(std::ceil(rect.right())));
+    const int y0 = std::max(0, int(std::floor(rect.top())));
+    const int y1 = std::min(height, int(std::ceil(rect.bottom())));
+    for (int y = y0; y < y1; ++y) {
+        for (int x = x0; x < x1; ++x) {
+            int hits = 0;
+            for (int sy = 0; sy < 4; ++sy) {
+                for (int sx = 0; sx < 4; ++sx) {
+                    hits += insideRounded(x + (sx + 0.5) / 4.0, y + (sy + 0.5) / 4.0, rect, radius) ? 1 : 0;
+                }
+            }
+            mask[size_t(y) * width + x] = hits / 16.0f;
+        }
+    }
+    return mask;
+}
+
+// A Gaussian blur of the mask, one axis at a time. Each tap is the
+// Gaussian's integral over its pixel rather than its value at the centre,
+// which stays accurate for the ambient layer's sigma of 1.
+std::vector<float> blurred(const std::vector<float> &mask, int width, int height, double sigma)
+{
+    const int reach = std::max(1, int(std::ceil(3.0 * sigma)));
+    const double k = sigma * std::sqrt(2.0);
+    std::vector<float> kernel(2 * reach + 1);
+    for (int i = -reach; i <= reach; ++i) {
+        kernel[i + reach] = float(0.5 * (std::erf((i + 0.5) / k) - std::erf((i - 0.5) / k)));
+    }
+    std::vector<float> rows(mask.size(), 0.0f);
+    for (int y = 0; y < height; ++y) {
+        const float *in = mask.data() + size_t(y) * width;
+        float *out = rows.data() + size_t(y) * width;
+        for (int x = 0; x < width; ++x) {
+            float sum = 0.0f;
+            for (int i = std::max(-reach, -x); i <= std::min(reach, width - 1 - x); ++i) {
+                sum += kernel[i + reach] * in[x + i];
+            }
+            out[x] = sum;
+        }
+    }
+    std::vector<float> result(mask.size(), 0.0f);
+    for (int y = 0; y < height; ++y) {
+        float *out = result.data() + size_t(y) * width;
+        for (int i = std::max(-reach, -y); i <= std::min(reach, height - 1 - y); ++i) {
+            const float w = kernel[i + reach];
+            const float *in = rows.data() + size_t(y + i) * width;
+            for (int x = 0; x < width; ++x) {
+                out[x] += w * in[x];
+            }
+        }
+    }
+    return result;
 }
 
 QRegion roundedRegion(const QSize &size, int radius)
@@ -263,12 +317,20 @@ void WindowFrame::applyShadow(bool full)
     const double peak = m_shadowColour.alphaF();
     const double ambientPeak = m_ambientColour.alphaF();
 
+    // Both layers are cast by the rounded window, not its bounding box:
+    // a square caster fills the cut corners with shadow and draws a square
+    // corner round the rounded one.
+    const std::vector<float> dropCaster = roundedMask(width, height, windowRect.translated(0, shadowOffset), r);
+    const std::vector<float> drop = blurred(dropCaster, width, height, shadowSigma);
+    std::vector<float> ambient;
+    if (ambientPeak > 0) {
+        ambient = blurred(roundedMask(width, height, windowRect, r), width, height, ambientSigma);
+    }
+
     QImage image(width, height, QImage::Format_ARGB32_Premultiplied);
     for (int y = 0; y < height; ++y) {
         auto *line = reinterpret_cast<QRgb *>(image.scanLine(y));
         const double cy = y + 0.5;
-        const double fy = coverage(cy, windowRect.top() + shadowOffset, windowRect.bottom() + shadowOffset, shadowSigma);
-        const double ay = ambientPeak > 0 ? coverage(cy, windowRect.top(), windowRect.bottom(), ambientSigma) : 0;
         for (int x = 0; x < width; ++x) {
             const double cx = x + 0.5;
             // Nothing under the window itself: the glass is translucent and
@@ -277,13 +339,14 @@ void WindowFrame::applyShadow(bool full)
                 line[x] = 0;
                 continue;
             }
-            const double a = peak * fy * coverage(cx, windowRect.left(), windowRect.right(), shadowSigma);
-            const double b = ay > 0 ? ambientPeak * ay * coverage(cx, windowRect.left(), windowRect.right(), ambientSigma) : 0;
+            const size_t i = size_t(y) * width + x;
+            const double a = peak * drop[i];
+            const double b = ambient.empty() ? 0.0 : ambientPeak * ambient[i];
             // The drop shadow over the ambient one, premultiplied.
             const double under = b * (1.0 - a);
             const double alpha = a + under;
-            const auto channel = [&](int key, int ambient) {
-                return std::clamp(int(std::lround(key * a + ambient * under)), 0, 255);
+            const auto channel = [&](int key, int tight) {
+                return std::clamp(int(std::lround(key * a + tight * under)), 0, 255);
             };
             line[x] = qRgba(channel(m_shadowColour.red(), m_ambientColour.red()), channel(m_shadowColour.green(), m_ambientColour.green()),
                             channel(m_shadowColour.blue(), m_ambientColour.blue()), std::clamp(int(std::lround(alpha * 255.0)), 0, 255));
