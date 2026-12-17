@@ -1,3 +1,10 @@
+wildos-files (0.1.58) trixie; urgency=medium
+
+  * The cloud badge on a file changes as soon as the file is downloaded,
+    pinned or freed up, instead of keeping the state it first showed.
+
+ -- Wild OS Developers <dev@wildos.io>  Thu, 17 Dec 2026 17:09:50 +0000
+
 wildos-files (0.1.57) trixie; urgency=medium
 
   * A mapped network drive always opens as its own folder, also from a

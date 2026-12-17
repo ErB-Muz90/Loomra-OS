@@ -11,7 +11,10 @@ Item {
 
     property url url
     property real size: 12
-    readonly property string status: CloudDrives.any ? (CloudDrives.revision, CloudDrives.status(badge.url)) : ""
+    // CloudDrives.revision is part of the test so the badge is read again
+    // when a file changes state; compiled ahead of time, the comma form
+    // `(CloudDrives.revision, ...)` dropped it.
+    readonly property string status: CloudDrives.any && CloudDrives.revision >= 0 ? CloudDrives.status(badge.url) : ""
     readonly property bool ticked: status === "local" || status === "pinned"
 
     width: size
