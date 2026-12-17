@@ -111,13 +111,22 @@ QString fileLines(const QString &lines)
     return out;
 }
 
-// The log lines, then Windows mode's setup log when the report is about
-// Windows mode and it has one.
+// The log lines, then for a report about Windows mode its setup log, its
+// last launches and the end of its connection log, when it has them.
 QString logsText(const RawReport &raw)
 {
     QString text = raw.logs.join(QLatin1Char('\n'));
     if (!raw.setupLog.isEmpty()) {
         text += QStringLiteral("\n\nWindows mode setup log (/var/lib/wildos/winmode/setup.log):\n") + raw.setupLog;
+    }
+    if (!raw.winmodeLaunches.isEmpty()) {
+        text += QStringLiteral("\n\nWindows mode's last launches (launches.jsonl), oldest first:\n") + raw.winmodeLaunches;
+    }
+    if (!raw.winmodeFailures.isEmpty()) {
+        text += QStringLiteral("\n\nThe launches that failed, newest first (wildos-winmode timeline):\n") + raw.winmodeFailures;
+    }
+    if (!raw.connectionLog.isEmpty()) {
+        text += QStringLiteral("\n\nThe end of Windows mode's connection log (connection.log):\n") + raw.connectionLog;
     }
     return text;
 }

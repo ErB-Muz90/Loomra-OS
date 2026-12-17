@@ -1,5 +1,6 @@
 #include "collector.h"
 #include "sysinfo.h"
+#include "winmodelog.h"
 
 #include <KCompressionDevice>
 
@@ -10,6 +11,7 @@
 #include <QJsonArray>
 #include <QJsonDocument>
 #include <QJsonObject>
+#include <QProcess>
 #include <QRegularExpression>
 #include <QStandardPaths>
 #include <QtConcurrentRun>
@@ -231,6 +233,51 @@ QString winmodeSetupLog()
     return kept.mid(qMax(0, int(kept.size()) - 400)).join(QLatin1Char('\n'));
 }
 
+// The end of one of this account's Windows mode files: launches.jsonl and
+// connection.log are small, but a year of launches need not all be read.
+QByteArray winmodeFile(const QString &name, qint64 most)
+{
+    const QString folder = QStandardPaths::writableLocation(QStandardPaths::GenericDataLocation) + QStringLiteral("/wildos/winmode/");
+    QFile file(folder + name);
+    if (!file.open(QIODevice::ReadOnly)) {
+        return {};
+    }
+    if (file.size() > most) {
+        file.seek(file.size() - most);
+        QByteArray data = file.readAll();
+        return data.mid(data.indexOf('\n') + 1);
+    }
+    return file.readAll();
+}
+
+// Windows mode's last 20 launches, the timeline of each of the last five
+// that failed (wildos-winmode timeline: its record, the agent's,
+// wildos-rdp's and the service's lines for it), and the last 200 lines of
+// the connection log. Personal details come out with the rest of the
+// report; passwords, which none of these hold, are taken out here.
+void winmodeRecords(RawReport *report)
+{
+    QStringList failed;
+    report->winmodeLaunches = WinmodeLog::launches(winmodeFile(QStringLiteral("launches.jsonl"), 512 * 1024), 20, &failed);
+    const QString tool = QStandardPaths::findExecutable(QStringLiteral("wildos-winmode"));
+    QStringList timelines;
+    for (const QString &id : failed.mid(0, 5)) {
+        if (tool.isEmpty()) {
+            break;
+        }
+        QProcess p;
+        p.start(tool, {QStringLiteral("timeline"), id});
+        if (!p.waitForFinished(20000)) {
+            p.kill();
+            p.waitForFinished(1000);
+            continue;
+        }
+        timelines << QString::fromUtf8(p.readAllStandardOutput()).trimmed();
+    }
+    report->winmodeFailures = WinmodeLog::withoutPasswords(timelines.join(QStringLiteral("\n\n")));
+    report->connectionLog = WinmodeLog::tail(winmodeFile(QStringLiteral("connection.log"), 256 * 1024), 200);
+}
+
 bool isSystem(int uid, bool kernel)
 {
     return kernel || uid < 1000 || (uid >= 61184 && uid <= 65519);
@@ -386,6 +433,7 @@ void Collector::finish(const QByteArray &helperOutput, const QByteArray &ownLogs
         report.updates = updates(&report.updateDays);
         if (part.id == QLatin1String("windows")) {
             report.setupLog = winmodeSetupLog();
+            winmodeRecords(&report);
         }
         return report;
     }));

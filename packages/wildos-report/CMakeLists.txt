@@ -37,6 +37,7 @@ qt_add_qml_module(wildos-report
         src/parts.cpp src/parts.h
         src/redactor.cpp src/redactor.h
         src/sysinfo.cpp src/sysinfo.h
+        src/winmodelog.cpp src/winmodelog.h
 )
 
 target_include_directories(wildos-report PRIVATE ${CMAKE_CURRENT_SOURCE_DIR}/src)
@@ -56,6 +57,10 @@ if(WILDOS_REPORT_TESTS)
     target_include_directories(issuewatch-test PRIVATE ${CMAKE_CURRENT_SOURCE_DIR}/src)
     target_link_libraries(issuewatch-test PRIVATE Qt6::Core Qt6::Test)
     add_test(NAME issuewatch COMMAND issuewatch-test)
+    qt_add_executable(winmodelog-test tests/winmodelog_test.cpp src/winmodelog.cpp)
+    target_include_directories(winmodelog-test PRIVATE ${CMAKE_CURRENT_SOURCE_DIR}/src)
+    target_link_libraries(winmodelog-test PRIVATE Qt6::Core Qt6::Test)
+    add_test(NAME winmodelog COMMAND winmodelog-test)
 endif()
 
 install(TARGETS wildos-report RUNTIME DESTINATION ${CMAKE_INSTALL_BINDIR})

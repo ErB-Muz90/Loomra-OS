@@ -26,6 +26,11 @@ struct RawReport {
     int updateDays = 0;
     // Windows mode's own setup log, for a report about Windows mode.
     QString setupLog;
+    // And its last launches, the whole story of the ones that failed, and
+    // the end of its connection log (#237).
+    QString winmodeLaunches;
+    QString winmodeFailures;
+    QString connectionLog;
     // Serial numbers only root can read, for the redactor.
     QStringList serials;
     // False when the system's own log could not be read (no administrator):

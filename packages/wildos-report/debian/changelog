@@ -1,3 +1,12 @@
+wildos-report (0.1.17) trixie; urgency=medium
+
+  * A report about Windows mode includes its last 20 launches, the whole
+    timeline of the last five that failed and the end of its connection
+    log, with personal details taken out as everywhere else in the report
+    (#237).
+
+ -- Wild OS Developers <dev@wildos.io>  Thu, 17 Dec 2026 16:53:12 +0000
+
 wildos-report (0.1.16) trixie; urgency=medium
 
   * Opens straight into its window.
