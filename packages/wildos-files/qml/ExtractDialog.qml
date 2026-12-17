@@ -41,8 +41,13 @@ UI.Dialog {
     Connections {
         target: FileOps
         enabled: dialog.visible
+        // A folder picked with Browse gets the archive's own folder inside
+        // it, as the suggestion has, so Hello.zip extracted into Documents
+        // lands in Documents/Hello rather than loose in Documents.
         function onExtractFolderChosen(path) {
-            folderBox.text = path;
+            const suggested = FileOps.extractDestination(dialog.archive);
+            const name = suggested.substring(suggested.lastIndexOf("/") + 1);
+            folderBox.text = path.replace(/\/+$/, "") + "/" + name;
         }
     }
 

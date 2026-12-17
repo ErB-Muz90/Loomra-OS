@@ -1,3 +1,11 @@
+wildos-files (0.1.61) trixie; urgency=medium
+
+  * Extract to: a folder picked with Browse gets a folder named after the
+    archive inside it, so the files don't land loose in the chosen folder
+    (#241).
+
+ -- Wild OS Developers <dev@wildos.io>  Thu, 17 Dec 2026 20:30:00 +0000
+
 wildos-files (0.1.60) trixie; urgency=medium
 
   * Sharing a file from the Share list no longer closes Files once the
