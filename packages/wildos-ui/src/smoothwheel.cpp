@@ -165,6 +165,18 @@ public:
             return false;
         }
         auto *wheel = static_cast<QWheelEvent *>(event);
+        // Fingers moving slowly move less than a pixel between events, and
+        // Wayland sends those with no pixels, only an angle. Qt Quick takes
+        // such an event for a mouse wheel and flicks the list on from it;
+        // the next event, with pixels again, drags the list back to the
+        // fingers, and a flick that reached the end also forgets where the
+        // drag was, so the page jumped back to where the fingers first
+        // touched (#246). The part of a pixel is not lost: Wayland carries
+        // it into the next event's pixels, so these are dropped.
+        if (wheel->phase() == Qt::ScrollUpdate && wheel->pixelDelta().isNull() && !wheel->angleDelta().isNull()
+            && wheel->source() != Qt::MouseEventNotSynthesized) {
+            return true;
+        }
         // A touchpad sends pixels and phases and already moves smoothly.
         if (!wheel->pixelDelta().isNull() || wheel->phase() != Qt::NoScrollPhase) {
             touchpad(window, wheel);

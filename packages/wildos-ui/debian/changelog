@@ -1,3 +1,16 @@
+wildos-ui (0.1.67) trixie; urgency=medium
+
+  * Slow touchpad scrolling no longer jumps back up near the end of a page
+    or list (#246). Fingers moving less than a pixel between events reach
+    the app with no pixels, only an angle, and Qt Quick took those for a
+    mouse wheel and flicked the list on; the next event dragged it back to
+    the fingers, and a flick that reached the end made Qt Quick forget the
+    drag, so the page jumped back to where the fingers first touched.
+    Those events are now dropped; the part of a pixel they carry arrives
+    with the next event's pixels.
+
+ -- Wild OS Developers <dev@wildos.io>  Thu, 17 Dec 2026 20:34:53 +0000
+
 wildos-ui (0.1.66) trixie; urgency=medium
 
   * Touchpad scrolling no longer jumps back up the first time a page is
