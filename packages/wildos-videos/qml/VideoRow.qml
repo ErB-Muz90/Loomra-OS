@@ -11,7 +11,9 @@ Rectangle {
     required property string modelData
     readonly property string path: modelData
     readonly property bool current: path === Player.path
-    readonly property bool watched: (Positions.revision, Positions.watched(path))
+    // Positions.revision is part of the value so it follows a new position;
+    // compiled ahead of time, the comma form dropped it.
+    readonly property bool watched: Positions.revision >= 0 && Positions.watched(path)
 
     signal menuRequested(string path, Item item, real x, real y)
 

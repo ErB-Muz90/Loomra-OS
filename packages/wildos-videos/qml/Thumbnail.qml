@@ -17,7 +17,9 @@ Item {
     property bool showLength: true
 
     property var info: ({})
-    readonly property real progress: liveProgress >= 0 ? liveProgress : (Positions.revision, Positions.progress(path))
+    // Positions.revision is part of the test so the bar follows a new
+    // position; compiled ahead of time, the comma form dropped it.
+    readonly property real progress: liveProgress >= 0 ? liveProgress : Positions.revision >= 0 ? Positions.progress(path) : 0
     readonly property bool hasImage: still.status === Image.Ready
 
     implicitWidth: 120
