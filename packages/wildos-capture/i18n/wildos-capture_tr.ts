@@ -20,28 +20,8 @@
             <translation>Ekran okunamadı. Yeniden deneyin.</translation>
         </message>
         <message>
-            <source>Screenshot copied</source>
-            <translation>Ekran görüntüsü kopyalandı</translation>
-        </message>
-        <message>
-            <source>Also saved to Pictures › Screenshots.</source>
-            <translation>Ayrıca Resimler › Screenshots içine kaydedildi.</translation>
-        </message>
-        <message>
             <source>It could not be saved to Pictures › Screenshots, so paste it somewhere soon.</source>
             <translation>Resimler › Screenshots içine kaydedilemedi, bu yüzden hemen bir yere yapıştırın.</translation>
-        </message>
-        <message>
-            <source>Paste it wherever you need it.</source>
-            <translation>İhtiyacınız olan yere yapıştırın.</translation>
-        </message>
-        <message>
-            <source>Open</source>
-            <translation>Aç</translation>
-        </message>
-        <message>
-            <source>Edit</source>
-            <translation>Düzenle</translation>
         </message>
         <message>
             <source>Share</source>
@@ -86,6 +66,22 @@
         <message>
             <source>The recording could not be saved.</source>
             <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Screenshot copied to clipboard and saved</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Screenshot copied to clipboard</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Select here to mark up and share the picture.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Mark up</source>
+            <translation type="unfinished">İşaretle</translation>
         </message>
     </context>
     <context>
@@ -839,10 +835,6 @@
             <translation>Seçenekler</translation>
         </message>
         <message>
-            <source>Open the editor after a screenshot</source>
-            <translation>Ekran görüntüsünden sonra düzenleyiciyi aç</translation>
-        </message>
-        <message>
             <source>Save screenshots to Pictures › Screenshots</source>
             <translation>Ekran görüntülerini Resimler › Screenshots içine kaydet</translation>
         </message>
@@ -889,6 +881,18 @@
         <message>
             <source>Microphone: off</source>
             <translation>Mikrofon: kapalı</translation>
+        </message>
+        <message>
+            <source>After a screenshot</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Show a notification</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Open the editor straight away</source>
+            <translation type="unfinished" />
         </message>
     </context>
 </TS>

@@ -118,7 +118,7 @@ QtObject {
             keywords: "touchpad trackpad gestures swipe two fingers three fingers four fingers multi finger task view show desktop switch desktops app grid all apps notifications back forward pinch zoom rotate three finger drag mac" },
         "keyboard": { title: QT_TR_NOOP("Keyboard"), parent: "devices", icon: "keyboard", component: "KeyboardPage", fallback: "kcm_keyboard",
             description: QT_TR_NOOP("Layouts, key repeat and Num Lock"),
-            keywords: "keyboard layout layouts language input method typing input repeat key repeat delay rate num lock caps lock switch layout switch language" },
+            keywords: "keyboard layout layouts language input method typing input repeat key repeat delay rate num lock caps lock switch layout switch language print screen prtsc prt sc screenshot snipping tool capture notification editor open the editor" },
         "shortcuts": { title: QT_TR_NOOP("Keyboard shortcuts"), parent: "keyboard", icon: "keyboard", component: "ShortcutsPage",
             description: QT_TR_NOOP("See and change shortcuts, and add your own"),
             keywords: "keyboard shortcuts shortcut hotkey hotkeys hot key key binding keybinding key combination global shortcuts custom shortcut change shortcut windows key win key super open app with keys run command screenshot key" },

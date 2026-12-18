@@ -12,9 +12,9 @@
       to record the screen.
     </p>
     <p>
-      Every screenshot goes to the clipboard and opens in the editor, with a
-      pen, highlighter, arrow, box, text, blur and crop. It saves to
-      Pictures, in Screenshots.
+      Every screenshot goes to the clipboard and to Pictures, in
+      Screenshots, and a notification with the picture opens the editor,
+      with a pen, highlighter, arrow, box, text, blur and crop.
     </p>
     <p>
       The Scan tab scans paper from a network or USB scanner, from the glass

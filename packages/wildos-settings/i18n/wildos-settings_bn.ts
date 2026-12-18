@@ -10336,6 +10336,22 @@
             <source>Never</source>
             <translation>কখনও না</translation>
         </message>
+        <message>
+            <source>After Print Screen takes a screenshot</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Also Windows key + Shift + S. The picture is copied and saved either way.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Show a notification</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Open the editor straight away</source>
+            <translation type="unfinished" />
+        </message>
     </context>
     <context>
         <name>Language</name>

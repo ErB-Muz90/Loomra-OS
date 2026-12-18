@@ -20,28 +20,8 @@
             <translation>திரையைப் படிக்க முடியவில்லை. மீண்டும் முயலவும்.</translation>
         </message>
         <message>
-            <source>Screenshot copied</source>
-            <translation>திரைப்பிடிப்பு நகலெடுக்கப்பட்டது</translation>
-        </message>
-        <message>
-            <source>Also saved to Pictures › Screenshots.</source>
-            <translation>படங்கள் › Screenshots இலும் சேமிக்கப்பட்டது.</translation>
-        </message>
-        <message>
             <source>It could not be saved to Pictures › Screenshots, so paste it somewhere soon.</source>
             <translation>படங்கள் › Screenshots இல் சேமிக்க முடியவில்லை, அதனால் அதை விரைவில் எங்காவது ஒட்டவும்.</translation>
-        </message>
-        <message>
-            <source>Paste it wherever you need it.</source>
-            <translation>தேவைப்படும் இடத்தில் ஒட்டவும்.</translation>
-        </message>
-        <message>
-            <source>Open</source>
-            <translation>திற</translation>
-        </message>
-        <message>
-            <source>Edit</source>
-            <translation>திருத்து</translation>
         </message>
         <message>
             <source>Share</source>
@@ -86,6 +66,22 @@
         <message>
             <source>The recording could not be saved.</source>
             <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Screenshot copied to clipboard and saved</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Screenshot copied to clipboard</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Select here to mark up and share the picture.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Mark up</source>
+            <translation type="unfinished">குறியிடு</translation>
         </message>
     </context>
     <context>
@@ -839,10 +835,6 @@
             <translation>விருப்பங்கள்</translation>
         </message>
         <message>
-            <source>Open the editor after a screenshot</source>
-            <translation>திரைப்பிடிப்புக்குப் பிறகு திருத்தியைத் திற</translation>
-        </message>
-        <message>
             <source>Save screenshots to Pictures › Screenshots</source>
             <translation>திரைப்பிடிப்புகளைப் படங்கள் › Screenshots இல் சேமி</translation>
         </message>
@@ -889,6 +881,18 @@
         <message>
             <source>Microphone: off</source>
             <translation>மைக்ரோஃபோன்: முடக்கத்தில்</translation>
+        </message>
+        <message>
+            <source>After a screenshot</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Show a notification</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Open the editor straight away</source>
+            <translation type="unfinished" />
         </message>
     </context>
 </TS>

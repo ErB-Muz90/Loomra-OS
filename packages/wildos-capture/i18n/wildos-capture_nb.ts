@@ -20,28 +20,8 @@
             <translation>Skjermen kunne ikke leses. Prøv igjen.</translation>
         </message>
         <message>
-            <source>Screenshot copied</source>
-            <translation>Skjermbilde kopiert</translation>
-        </message>
-        <message>
-            <source>Also saved to Pictures › Screenshots.</source>
-            <translation>Også lagret i Bilder › Screenshots.</translation>
-        </message>
-        <message>
             <source>It could not be saved to Pictures › Screenshots, so paste it somewhere soon.</source>
             <translation>Det kunne ikke lagres i Bilder › Screenshots, så lim det inn et sted snart.</translation>
-        </message>
-        <message>
-            <source>Paste it wherever you need it.</source>
-            <translation>Lim det inn der du trenger det.</translation>
-        </message>
-        <message>
-            <source>Open</source>
-            <translation>Åpne</translation>
-        </message>
-        <message>
-            <source>Edit</source>
-            <translation>Rediger</translation>
         </message>
         <message>
             <source>Share</source>
@@ -86,6 +66,22 @@
         <message>
             <source>The recording could not be saved.</source>
             <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Screenshot copied to clipboard and saved</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Screenshot copied to clipboard</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Select here to mark up and share the picture.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Mark up</source>
+            <translation type="unfinished">Marker</translation>
         </message>
     </context>
     <context>
@@ -839,10 +835,6 @@
             <translation>Alternativer</translation>
         </message>
         <message>
-            <source>Open the editor after a screenshot</source>
-            <translation>Åpne redigeringsprogrammet etter et skjermbilde</translation>
-        </message>
-        <message>
             <source>Save screenshots to Pictures › Screenshots</source>
             <translation>Lagre skjermbilder i Bilder › Screenshots</translation>
         </message>
@@ -889,6 +881,18 @@
         <message>
             <source>Microphone: off</source>
             <translation>Mikrofon: av</translation>
+        </message>
+        <message>
+            <source>After a screenshot</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Show a notification</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Open the editor straight away</source>
+            <translation type="unfinished" />
         </message>
     </context>
 </TS>

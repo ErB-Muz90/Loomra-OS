@@ -20,28 +20,8 @@
             <translation>Zaslon nije bilo moguće pročitati. Pokušajte ponovno.</translation>
         </message>
         <message>
-            <source>Screenshot copied</source>
-            <translation>Snimka zaslona kopirana</translation>
-        </message>
-        <message>
-            <source>Also saved to Pictures › Screenshots.</source>
-            <translation>Spremljena je i u Slike › Screenshots.</translation>
-        </message>
-        <message>
             <source>It could not be saved to Pictures › Screenshots, so paste it somewhere soon.</source>
             <translation>Nije je bilo moguće spremiti u Slike › Screenshots, pa je uskoro zalijepite negdje.</translation>
-        </message>
-        <message>
-            <source>Paste it wherever you need it.</source>
-            <translation>Zalijepite je gdje vam treba.</translation>
-        </message>
-        <message>
-            <source>Open</source>
-            <translation>Otvori</translation>
-        </message>
-        <message>
-            <source>Edit</source>
-            <translation>Uredi</translation>
         </message>
         <message>
             <source>Share</source>
@@ -86,6 +66,22 @@
         <message>
             <source>The recording could not be saved.</source>
             <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Screenshot copied to clipboard and saved</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Screenshot copied to clipboard</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Select here to mark up and share the picture.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Mark up</source>
+            <translation type="unfinished">Označi</translation>
         </message>
     </context>
     <context>
@@ -839,10 +835,6 @@
             <translation>Mogućnosti</translation>
         </message>
         <message>
-            <source>Open the editor after a screenshot</source>
-            <translation>Otvori uređivač nakon snimke zaslona</translation>
-        </message>
-        <message>
             <source>Save screenshots to Pictures › Screenshots</source>
             <translation>Spremaj snimke zaslona u Slike › Screenshots</translation>
         </message>
@@ -889,6 +881,18 @@
         <message>
             <source>Microphone: off</source>
             <translation>Mikrofon: isključeno</translation>
+        </message>
+        <message>
+            <source>After a screenshot</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Show a notification</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Open the editor straight away</source>
+            <translation type="unfinished" />
         </message>
     </context>
 </TS>

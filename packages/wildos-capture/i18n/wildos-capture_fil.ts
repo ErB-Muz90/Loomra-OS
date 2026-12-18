@@ -20,28 +20,8 @@
             <translation>Hindi mabasa ang screen. Subukan ulit.</translation>
         </message>
         <message>
-            <source>Screenshot copied</source>
-            <translation>Nakopya ang screenshot</translation>
-        </message>
-        <message>
-            <source>Also saved to Pictures › Screenshots.</source>
-            <translation>Na-save rin sa Mga Larawan › Screenshots.</translation>
-        </message>
-        <message>
             <source>It could not be saved to Pictures › Screenshots, so paste it somewhere soon.</source>
             <translation>Hindi ito na-save sa Mga Larawan › Screenshots, kaya i-paste ito sa kung saan agad.</translation>
-        </message>
-        <message>
-            <source>Paste it wherever you need it.</source>
-            <translation>I-paste ito kung saan mo kailangan.</translation>
-        </message>
-        <message>
-            <source>Open</source>
-            <translation>Buksan</translation>
-        </message>
-        <message>
-            <source>Edit</source>
-            <translation>I-edit</translation>
         </message>
         <message>
             <source>Share</source>
@@ -86,6 +66,22 @@
         <message>
             <source>The recording could not be saved.</source>
             <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Screenshot copied to clipboard and saved</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Screenshot copied to clipboard</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Select here to mark up and share the picture.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Mark up</source>
+            <translation type="unfinished">Markahan</translation>
         </message>
     </context>
     <context>
@@ -839,10 +835,6 @@
             <translation>Mga opsyon</translation>
         </message>
         <message>
-            <source>Open the editor after a screenshot</source>
-            <translation>Buksan ang editor pagkatapos ng screenshot</translation>
-        </message>
-        <message>
             <source>Save screenshots to Pictures › Screenshots</source>
             <translation>I-save ang mga screenshot sa Mga Larawan › Screenshots</translation>
         </message>
@@ -889,6 +881,18 @@
         <message>
             <source>Microphone: off</source>
             <translation>Mikropono: naka-off</translation>
+        </message>
+        <message>
+            <source>After a screenshot</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Show a notification</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Open the editor straight away</source>
+            <translation type="unfinished" />
         </message>
     </context>
 </TS>

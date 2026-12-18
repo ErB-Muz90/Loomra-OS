@@ -54,9 +54,10 @@ Description: Wild OS Capture: screenshots, screen recording and scanning
  screen or a freeform shape, now or after a delay. Win+Shift+R starts it
  ready to record.
  .
- Every screenshot goes to the clipboard and opens in the editor, with a
- pen, highlighter, arrow, box, text, blur and crop in five colours. It
- saves to Pictures/Screenshots; recordings go to Videos/Screen recordings.
+ Every screenshot goes to the clipboard and Pictures/Screenshots, and a
+ notification with the picture opens the editor, with a pen, highlighter,
+ arrow, box, text, blur and crop in five colours. Recordings go to
+ Videos/Screen recordings.
  KWin takes the pictures and PipeWire carries the recordings, with the
  sound from the PC and, if chosen, the microphone.
  .

@@ -20,28 +20,8 @@
             <translation>No se pudo leer la pantalla. Inténtalo de nuevo.</translation>
         </message>
         <message>
-            <source>Screenshot copied</source>
-            <translation>Captura de pantalla copiada</translation>
-        </message>
-        <message>
-            <source>Also saved to Pictures › Screenshots.</source>
-            <translation>También guardada en Imágenes › Screenshots.</translation>
-        </message>
-        <message>
             <source>It could not be saved to Pictures › Screenshots, so paste it somewhere soon.</source>
             <translation>No se pudo guardar en Imágenes › Screenshots, así que pégala en algún sitio pronto.</translation>
-        </message>
-        <message>
-            <source>Paste it wherever you need it.</source>
-            <translation>Pégala donde la necesites.</translation>
-        </message>
-        <message>
-            <source>Open</source>
-            <translation>Abrir</translation>
-        </message>
-        <message>
-            <source>Edit</source>
-            <translation>Editar</translation>
         </message>
         <message>
             <source>Share</source>
@@ -86,6 +66,22 @@
         <message>
             <source>The recording could not be saved.</source>
             <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Screenshot copied to clipboard and saved</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Screenshot copied to clipboard</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Select here to mark up and share the picture.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Mark up</source>
+            <translation type="unfinished">Marcar</translation>
         </message>
     </context>
     <context>
@@ -839,10 +835,6 @@
             <translation>Opciones</translation>
         </message>
         <message>
-            <source>Open the editor after a screenshot</source>
-            <translation>Abrir el editor después de una captura de pantalla</translation>
-        </message>
-        <message>
             <source>Save screenshots to Pictures › Screenshots</source>
             <translation>Guardar las capturas de pantalla en Imágenes › Screenshots</translation>
         </message>
@@ -889,6 +881,18 @@
         <message>
             <source>Microphone: off</source>
             <translation>Micrófono: desactivado</translation>
+        </message>
+        <message>
+            <source>After a screenshot</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Show a notification</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Open the editor straight away</source>
+            <translation type="unfinished" />
         </message>
     </context>
 </TS>

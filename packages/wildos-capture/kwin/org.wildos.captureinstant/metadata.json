@@ -1,0 +1,21 @@
+{
+    "KPackageStructure": "KWin/Effect",
+    "KPlugin": {
+        "Authors": [
+            {
+                "Email": "dev@wildos.io",
+                "Name": "Wild OS"
+            }
+        ],
+        "Category": "Appearance",
+        "Description": "Capture's frozen screen comes and goes at once, as Snipping Tool's does on Windows",
+        "EnabledByDefault": true,
+        "Id": "org.wildos.captureinstant",
+        "License": "GPL-3.0-or-later",
+        "Name": "Instant screen capture",
+        "Version": "0.1.0",
+        "Website": "https://wildos.io"
+    },
+    "X-KDE-Ordering": 40,
+    "X-Plasma-API": "javascript"
+}

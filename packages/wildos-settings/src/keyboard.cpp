@@ -148,6 +148,10 @@ void Keyboard::reload()
     m_repeat = keys.readEntry("KeyRepeat", QStringLiteral("repeat")) != QLatin1String("nothing");
     m_repeatDelay = keys.readEntry("RepeatDelay", 600);
     m_repeatRate = qRound(keys.readEntry("RepeatRate", 25.0));
+    // Capture's Options menu writes it too. The same default as Capture's.
+    const KSharedConfigPtr capture = KSharedConfig::openConfig(QStringLiteral("wildosscreenshotrc"), KConfig::NoGlobals);
+    capture->reparseConfiguration();
+    m_screenshotEditor = capture->group(QStringLiteral("General")).readEntry("OpenEditor", false);
     Q_EMIT changed();
     Q_EMIT methodChanged();
     readCurrent();
@@ -684,6 +688,16 @@ void Keyboard::saveRepeat()
     group.writeEntry("RepeatDelay", m_repeatDelay, KConfig::Notify);
     group.writeEntry("RepeatRate", double(m_repeatRate), KConfig::Notify);
     group.sync();
+    Q_EMIT changed();
+}
+
+void Keyboard::setScreenshotEditor(bool on)
+{
+    // Capture reads it again each time Print Screen is pressed.
+    KConfigGroup group(KSharedConfig::openConfig(QStringLiteral("wildosscreenshotrc"), KConfig::NoGlobals), QStringLiteral("General"));
+    group.writeEntry("OpenEditor", on);
+    group.sync();
+    m_screenshotEditor = on;
     Q_EMIT changed();
 }
 

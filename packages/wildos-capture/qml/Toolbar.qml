@@ -216,7 +216,10 @@ Item {
                 id: optionsMenu
                 minimumWidth: 280
                 entries: [
-                    { text: qsTr("Open the editor after a screenshot"), checked: CaptureApp.openEditor, run: () => CaptureApp.openEditor = !CaptureApp.openEditor },
+                    { header: qsTr("After a screenshot") },
+                    { text: qsTr("Show a notification"), radio: true, checked: !CaptureApp.openEditor, run: () => CaptureApp.openEditor = false },
+                    { text: qsTr("Open the editor straight away"), radio: true, checked: CaptureApp.openEditor, run: () => CaptureApp.openEditor = true },
+                    { separator: true },
                     { text: qsTr("Save screenshots to Pictures › Screenshots"), checked: CaptureApp.autoSave, run: () => CaptureApp.autoSave = !CaptureApp.autoSave },
                     { text: qsTr("Show the pointer"), checked: CaptureApp.includePointer, run: () => CaptureApp.includePointer = !CaptureApp.includePointer },
                     { separator: true },

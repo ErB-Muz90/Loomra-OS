@@ -20,28 +20,8 @@
             <translation>ไม่สามารถอ่านหน้าจอได้ ลองอีกครั้ง</translation>
         </message>
         <message>
-            <source>Screenshot copied</source>
-            <translation>คัดลอกภาพหน้าจอแล้ว</translation>
-        </message>
-        <message>
-            <source>Also saved to Pictures › Screenshots.</source>
-            <translation>บันทึกไว้ใน รูปภาพ › Screenshots ด้วย</translation>
-        </message>
-        <message>
             <source>It could not be saved to Pictures › Screenshots, so paste it somewhere soon.</source>
             <translation>ไม่สามารถบันทึกใน รูปภาพ › Screenshots ได้ ดังนั้นให้วางไว้ที่ไหนสักแห่งโดยเร็ว</translation>
-        </message>
-        <message>
-            <source>Paste it wherever you need it.</source>
-            <translation>วางได้ทุกที่ที่คุณต้องการ</translation>
-        </message>
-        <message>
-            <source>Open</source>
-            <translation>เปิด</translation>
-        </message>
-        <message>
-            <source>Edit</source>
-            <translation>แก้ไข</translation>
         </message>
         <message>
             <source>Share</source>
@@ -86,6 +66,22 @@
         <message>
             <source>The recording could not be saved.</source>
             <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Screenshot copied to clipboard and saved</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Screenshot copied to clipboard</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Select here to mark up and share the picture.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Mark up</source>
+            <translation type="unfinished">ทำเครื่องหมาย</translation>
         </message>
     </context>
     <context>
@@ -839,10 +835,6 @@
             <translation>ตัวเลือก</translation>
         </message>
         <message>
-            <source>Open the editor after a screenshot</source>
-            <translation>เปิดตัวแก้ไขหลังจากจับภาพหน้าจอ</translation>
-        </message>
-        <message>
             <source>Save screenshots to Pictures › Screenshots</source>
             <translation>บันทึกภาพหน้าจอไปที่ รูปภาพ › Screenshots</translation>
         </message>
@@ -889,6 +881,18 @@
         <message>
             <source>Microphone: off</source>
             <translation>ไมโครโฟน: ปิด</translation>
+        </message>
+        <message>
+            <source>After a screenshot</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Show a notification</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Open the editor straight away</source>
+            <translation type="unfinished" />
         </message>
     </context>
 </TS>

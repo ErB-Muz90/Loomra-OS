@@ -20,28 +20,8 @@
             <translation>स्क्रीन वाचता आली नाही. पुन्हा प्रयत्न करा.</translation>
         </message>
         <message>
-            <source>Screenshot copied</source>
-            <translation>स्क्रीनशॉट कॉपी केला</translation>
-        </message>
-        <message>
-            <source>Also saved to Pictures › Screenshots.</source>
-            <translation>चित्रे › Screenshots मध्येही जतन केला.</translation>
-        </message>
-        <message>
             <source>It could not be saved to Pictures › Screenshots, so paste it somewhere soon.</source>
             <translation>तो चित्रे › Screenshots मध्ये जतन करता आला नाही, म्हणून तो लवकरच कुठेतरी पेस्ट करा.</translation>
-        </message>
-        <message>
-            <source>Paste it wherever you need it.</source>
-            <translation>तुम्हाला हवे तिथे पेस्ट करा.</translation>
-        </message>
-        <message>
-            <source>Open</source>
-            <translation>उघडा</translation>
-        </message>
-        <message>
-            <source>Edit</source>
-            <translation>संपादित करा</translation>
         </message>
         <message>
             <source>Share</source>
@@ -86,6 +66,22 @@
         <message>
             <source>The recording could not be saved.</source>
             <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Screenshot copied to clipboard and saved</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Screenshot copied to clipboard</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Select here to mark up and share the picture.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Mark up</source>
+            <translation type="unfinished">खुणा करा</translation>
         </message>
     </context>
     <context>
@@ -839,10 +835,6 @@
             <translation>पर्याय</translation>
         </message>
         <message>
-            <source>Open the editor after a screenshot</source>
-            <translation>स्क्रीनशॉटनंतर एडिटर उघडा</translation>
-        </message>
-        <message>
             <source>Save screenshots to Pictures › Screenshots</source>
             <translation>स्क्रीनशॉट्स चित्रे › Screenshots मध्ये जतन करा</translation>
         </message>
@@ -889,6 +881,18 @@
         <message>
             <source>Microphone: off</source>
             <translation>मायक्रोफोन: बंद</translation>
+        </message>
+        <message>
+            <source>After a screenshot</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Show a notification</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Open the editor straight away</source>
+            <translation type="unfinished" />
         </message>
     </context>
 </TS>

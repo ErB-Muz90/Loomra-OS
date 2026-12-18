@@ -10336,6 +10336,22 @@
             <source>Never</source>
             <translation>Mai</translation>
         </message>
+        <message>
+            <source>After Print Screen takes a screenshot</source>
+            <translation>Dopo una schermata con Stamp</translation>
+        </message>
+        <message>
+            <source>Also Windows key + Shift + S. The picture is copied and saved either way.</source>
+            <translation>Vale anche per tasto Windows + Maiusc + S. L'immagine viene copiata e salvata in entrambi i casi.</translation>
+        </message>
+        <message>
+            <source>Show a notification</source>
+            <translation>Mostra una notifica</translation>
+        </message>
+        <message>
+            <source>Open the editor straight away</source>
+            <translation>Apri subito l'editor</translation>
+        </message>
     </context>
     <context>
         <name>Language</name>

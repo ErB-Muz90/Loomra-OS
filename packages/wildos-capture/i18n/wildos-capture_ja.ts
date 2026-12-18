@@ -20,28 +20,8 @@
             <translation>画面を読み取れませんでした。もう一度お試しください。</translation>
         </message>
         <message>
-            <source>Screenshot copied</source>
-            <translation>スクリーンショットをコピーしました</translation>
-        </message>
-        <message>
-            <source>Also saved to Pictures › Screenshots.</source>
-            <translation>ピクチャ › Screenshots にも保存されました。</translation>
-        </message>
-        <message>
             <source>It could not be saved to Pictures › Screenshots, so paste it somewhere soon.</source>
             <translation>ピクチャ › Screenshots に保存できませんでした。すぐにどこかに貼り付けてください。</translation>
-        </message>
-        <message>
-            <source>Paste it wherever you need it.</source>
-            <translation>必要な場所に貼り付けてください。</translation>
-        </message>
-        <message>
-            <source>Open</source>
-            <translation>開く</translation>
-        </message>
-        <message>
-            <source>Edit</source>
-            <translation>編集</translation>
         </message>
         <message>
             <source>Share</source>
@@ -86,6 +66,22 @@
         <message>
             <source>The recording could not be saved.</source>
             <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Screenshot copied to clipboard and saved</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Screenshot copied to clipboard</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Select here to mark up and share the picture.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Mark up</source>
+            <translation type="unfinished">書き込み</translation>
         </message>
     </context>
     <context>
@@ -839,10 +835,6 @@
             <translation>オプション</translation>
         </message>
         <message>
-            <source>Open the editor after a screenshot</source>
-            <translation>スクリーンショット後にエディターを開く</translation>
-        </message>
-        <message>
             <source>Save screenshots to Pictures › Screenshots</source>
             <translation>スクリーンショットをピクチャ › Screenshots に保存</translation>
         </message>
@@ -889,6 +881,18 @@
         <message>
             <source>Microphone: off</source>
             <translation>マイク：オフ</translation>
+        </message>
+        <message>
+            <source>After a screenshot</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Show a notification</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Open the editor straight away</source>
+            <translation type="unfinished" />
         </message>
     </context>
 </TS>

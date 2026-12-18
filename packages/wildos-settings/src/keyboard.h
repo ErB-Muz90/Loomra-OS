@@ -38,6 +38,10 @@ class Keyboard : public QObject
     Q_PROPERTY(bool repeat READ repeat NOTIFY changed)
     Q_PROPERTY(int repeatDelay READ repeatDelay NOTIFY changed)
     Q_PROPERTY(int repeatRate READ repeatRate NOTIFY changed)
+    // After Print Screen takes a screenshot: Capture's editor opens at once
+    // instead of a notification with the picture in it. Kept with Capture's
+    // own Options in wildosscreenshotrc.
+    Q_PROPERTY(bool screenshotEditor READ screenshotEditor NOTIFY changed)
     // A layout with a typing method whose download hasn't happened yet.
     Q_PROPERTY(bool methodMissing READ methodMissing NOTIFY methodChanged)
     // Some layout has a typing method, so Fcitx has the on-screen
@@ -66,6 +70,7 @@ public:
     bool repeat() const { return m_repeat; }
     int repeatDelay() const { return m_repeatDelay; }
     int repeatRate() const { return m_repeatRate; }
+    bool screenshotEditor() const { return m_screenshotEditor; }
     bool methodMissing() const;
     bool methodInUse() const;
     bool downloading() const { return m_process != nullptr; }
@@ -100,6 +105,7 @@ public:
     Q_INVOKABLE void setRepeat(bool on);
     Q_INVOKABLE void setRepeatDelay(int ms);
     Q_INVOKABLE void setRepeatRate(int perSecond);
+    Q_INVOKABLE void setScreenshotEditor(bool on);
     Q_INVOKABLE void reload();
 
 Q_SIGNALS:
@@ -137,6 +143,7 @@ private:
     bool m_repeat = true;
     int m_repeatDelay = 600;
     int m_repeatRate = 25;
+    bool m_screenshotEditor = false;
 
     bool m_namesLoaded = false;
     QHash<QString, QString> m_names;

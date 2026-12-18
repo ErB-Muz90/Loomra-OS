@@ -12,6 +12,9 @@
 #include <KSystemClipboard>
 
 #include <QBuffer>
+#include <QCoreApplication>
+#include <QDBusPendingCallWatcher>
+#include <QDBusPendingReply>
 #include <QDBusConnection>
 #include <QDBusMessage>
 #include <QDateTime>
@@ -119,12 +122,13 @@ CaptureApp::CaptureApp(QObject *parent)
     if (mode == QLatin1String("window") || mode == QLatin1String("screen") || mode == QLatin1String("freehand")) {
         m_mode = mode;
     }
-    m_openEditor = config.readEntry("OpenEditor", true);
+    m_openEditor = config.readEntry("OpenEditor", false);
     m_autoSave = config.readEntry("AutoSave", true);
     m_includePointer = config.readEntry("IncludePointer", false);
     m_systemAudio = config.readEntry("SystemAudio", true);
     m_microphone = config.readEntry("Microphone", false);
     m_recorder->setAudio(m_systemAudio, m_microphone);
+    loadInstantEffect();
 
     connect(m_grabber, &Grabber::windowsArrived, this, [this](const QJsonArray &windows) {
         m_windows = windows.toVariantList();
@@ -189,7 +193,35 @@ CaptureApp::CaptureApp(QObject *parent)
     });
 }
 
-CaptureApp::~CaptureApp() = default;
+CaptureApp::~CaptureApp()
+{
+    for (const QString &file : std::as_const(m_previews)) {
+        QFile::remove(file);
+    }
+}
+
+// KWin loads the effect that keeps its animations off the frozen screen
+// when the session starts; asked here too, so it works straight after the
+// update that brings it rather than from the next sign-in.
+void CaptureApp::loadInstantEffect()
+{
+    const QString effect = QStringLiteral("org.wildos.captureinstant");
+    QDBusMessage loaded = QDBusMessage::createMethodCall(QStringLiteral("org.kde.KWin"), QStringLiteral("/Effects"), QStringLiteral("org.kde.kwin.Effects"),
+                                                         QStringLiteral("isEffectLoaded"));
+    loaded.setArguments({effect});
+    auto *watcher = new QDBusPendingCallWatcher(QDBusConnection::sessionBus().asyncCall(loaded), this);
+    connect(watcher, &QDBusPendingCallWatcher::finished, this, [effect](QDBusPendingCallWatcher *watcher) {
+        watcher->deleteLater();
+        const QDBusPendingReply<bool> reply = *watcher;
+        if (reply.isError() || reply.value()) {
+            return;
+        }
+        QDBusMessage load = QDBusMessage::createMethodCall(QStringLiteral("org.kde.KWin"), QStringLiteral("/Effects"), QStringLiteral("org.kde.kwin.Effects"),
+                                                           QStringLiteral("loadEffect"));
+        load.setArguments({effect});
+        QDBusConnection::sessionBus().asyncCall(load);
+    });
+}
 
 QString CaptureApp::primaryScreen() const
 {
@@ -374,6 +406,13 @@ void CaptureApp::handle(const QStringList &arguments)
 
 void CaptureApp::freeze()
 {
+    // Settings > Keyboard can change what happens after a screenshot while
+    // this process waits on an earlier notification.
+    KSharedConfig::openConfig(QStringLiteral("wildosscreenshotrc"))->reparseConfiguration();
+    if (const bool openEditor = settings().readEntry("OpenEditor", false); openEditor != m_openEditor) {
+        m_openEditor = openEditor;
+        Q_EMIT optionsChanged();
+    }
     const auto images = m_grabber->grabScreens(m_includePointer);
     if (images.isEmpty()) {
         notifyFailure(tr("Nothing captured"), tr("The screen could not be read. Sign out and back in, then try again."));
@@ -675,28 +714,53 @@ void CaptureApp::finish(const QImage &image)
         return;
     }
 
+    notifyCaptured(image, path, saved);
+}
+
+// As Snipping Tool does on Windows 11: a notification with the picture in
+// it, and selecting it opens the editor.
+void CaptureApp::notifyCaptured(const QImage &image, const QString &path, bool saved)
+{
     const QUrl file = QUrl::fromLocalFile(path);
+    // The notification's thumbnail is drawn from a file, so a screenshot
+    // kept only on the clipboard gets one for as long as this process runs.
+    // The editor opens it too, and Save there still writes to Pictures.
+    QUrl preview = file;
+    if (!saved) {
+        const QString folder = QStandardPaths::writableLocation(QStandardPaths::RuntimeLocation) + QStringLiteral("/wildos-capture");
+        QDir().mkpath(folder);
+        const QString temporary = folder + QStringLiteral("/%1-%2.png").arg(QCoreApplication::applicationPid()).arg(m_previews.size());
+        if (image.save(temporary, "PNG")) {
+            m_previews.append(temporary);
+            preview = QUrl::fromLocalFile(temporary);
+        } else {
+            preview.clear();
+        }
+    }
+
     auto *notification = new KNotification(QStringLiteral("captured"));
     notification->setComponentName(QStringLiteral("wildos-screenshot"));
-    notification->setTitle(tr("Screenshot copied"));
-    notification->setText(saved            ? tr("Also saved to Pictures › Screenshots.")
-                              : m_autoSave ? tr("It could not be saved to Pictures › Screenshots, so paste it somewhere soon.")
-                                           : tr("Paste it wherever you need it."));
+    notification->setTitle(saved ? tr("Screenshot copied to clipboard and saved") : tr("Screenshot copied to clipboard"));
+    notification->setText(saved || !m_autoSave ? tr("Select here to mark up and share the picture.")
+                                               : tr("It could not be saved to Pictures › Screenshots, so paste it somewhere soon."));
     notification->setIconName(QStringLiteral("wildos-capture"));
     // Kept in the list after the toast goes, with its buttons still working
     // while this program waits for them.
     notification->setHint(QStringLiteral("resident"), true);
     notification->setHint(QStringLiteral("desktop-entry"), QStringLiteral("org.wildos.screenshot"));
-    if (saved) {
-        notification->setUrls({file});
-        auto *open = notification->addDefaultAction(tr("Open"));
-        connect(open, &KNotificationAction::activated, this, [this, file, notification] {
-            openFile(file);
+    if (preview.isValid()) {
+        notification->setUrls({preview});
+        auto *markUp = notification->addDefaultAction(tr("Mark up"));
+        connect(markUp, &KNotificationAction::activated, this, [this, preview, path, saved, notification] {
+            ++m_openWindows;
+            Q_EMIT editRequested(preview, QString(), path, saved);
             notification->close();
         });
-        auto *edit = notification->addAction(tr("Edit"));
-        connect(edit, &KNotificationAction::activated, this, [this, file, notification] {
-            openEditorFor(file);
+    }
+    if (saved) {
+        auto *folder = notification->addAction(tr("Show in folder"));
+        connect(folder, &KNotificationAction::activated, this, [this, file, notification] {
+            showInFolder(file);
             notification->close();
         });
         auto *share = notification->addAction(tr("Share"));

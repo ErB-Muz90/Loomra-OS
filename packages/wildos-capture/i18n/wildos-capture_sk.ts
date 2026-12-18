@@ -20,28 +20,8 @@
             <translation>Obrazovku sa nepodarilo prečítať. Skúste to znova.</translation>
         </message>
         <message>
-            <source>Screenshot copied</source>
-            <translation>Snímka obrazovky skopírovaná</translation>
-        </message>
-        <message>
-            <source>Also saved to Pictures › Screenshots.</source>
-            <translation>Uložená aj do umiestnenia Obrázky › Screenshots.</translation>
-        </message>
-        <message>
             <source>It could not be saved to Pictures › Screenshots, so paste it somewhere soon.</source>
             <translation>Nepodarilo sa ju uložiť do umiestnenia Obrázky › Screenshots, preto ju čoskoro niekam vložte.</translation>
-        </message>
-        <message>
-            <source>Paste it wherever you need it.</source>
-            <translation>Vložte ju, kam potrebujete.</translation>
-        </message>
-        <message>
-            <source>Open</source>
-            <translation>Otvoriť</translation>
-        </message>
-        <message>
-            <source>Edit</source>
-            <translation>Upraviť</translation>
         </message>
         <message>
             <source>Share</source>
@@ -86,6 +66,22 @@
         <message>
             <source>The recording could not be saved.</source>
             <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Screenshot copied to clipboard and saved</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Screenshot copied to clipboard</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Select here to mark up and share the picture.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Mark up</source>
+            <translation type="unfinished">Označiť</translation>
         </message>
     </context>
     <context>
@@ -839,10 +835,6 @@
             <translation>Možnosti</translation>
         </message>
         <message>
-            <source>Open the editor after a screenshot</source>
-            <translation>Po snímke obrazovky otvoriť editor</translation>
-        </message>
-        <message>
             <source>Save screenshots to Pictures › Screenshots</source>
             <translation>Ukladať snímky obrazovky do Obrázky › Screenshots</translation>
         </message>
@@ -889,6 +881,18 @@
         <message>
             <source>Microphone: off</source>
             <translation>Mikrofón: vypnutý</translation>
+        </message>
+        <message>
+            <source>After a screenshot</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Show a notification</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Open the editor straight away</source>
+            <translation type="unfinished" />
         </message>
     </context>
 </TS>

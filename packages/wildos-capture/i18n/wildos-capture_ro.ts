@@ -20,28 +20,8 @@
             <translation>Ecranul nu a putut fi citit. Încercați din nou.</translation>
         </message>
         <message>
-            <source>Screenshot copied</source>
-            <translation>Captură de ecran copiată</translation>
-        </message>
-        <message>
-            <source>Also saved to Pictures › Screenshots.</source>
-            <translation>Salvată și în Imagini › Screenshots.</translation>
-        </message>
-        <message>
             <source>It could not be saved to Pictures › Screenshots, so paste it somewhere soon.</source>
             <translation>Nu a putut fi salvată în Imagini › Screenshots, așa că lipiți-o undeva cât de curând.</translation>
-        </message>
-        <message>
-            <source>Paste it wherever you need it.</source>
-            <translation>Lipiți-o unde aveți nevoie.</translation>
-        </message>
-        <message>
-            <source>Open</source>
-            <translation>Deschidere</translation>
-        </message>
-        <message>
-            <source>Edit</source>
-            <translation>Editare</translation>
         </message>
         <message>
             <source>Share</source>
@@ -86,6 +66,22 @@
         <message>
             <source>The recording could not be saved.</source>
             <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Screenshot copied to clipboard and saved</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Screenshot copied to clipboard</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Select here to mark up and share the picture.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Mark up</source>
+            <translation type="unfinished">Adnotare</translation>
         </message>
     </context>
     <context>
@@ -839,10 +835,6 @@
             <translation>Opțiuni</translation>
         </message>
         <message>
-            <source>Open the editor after a screenshot</source>
-            <translation>Deschide editorul după o captură de ecran</translation>
-        </message>
-        <message>
             <source>Save screenshots to Pictures › Screenshots</source>
             <translation>Salvează capturile de ecran în Imagini › Screenshots</translation>
         </message>
@@ -889,6 +881,18 @@
         <message>
             <source>Microphone: off</source>
             <translation>Microfon: oprit</translation>
+        </message>
+        <message>
+            <source>After a screenshot</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Show a notification</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Open the editor straight away</source>
+            <translation type="unfinished" />
         </message>
     </context>
 </TS>

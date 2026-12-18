@@ -78,6 +78,7 @@ install(FILES data/org.wildos.screenshot.desktop DESTINATION ${CMAKE_INSTALL_DAT
 install(FILES data/org.wildos.screenshot.metainfo.xml DESTINATION ${CMAKE_INSTALL_DATADIR}/metainfo)
 install(FILES data/wildos-screenshot.notifyrc DESTINATION ${CMAKE_INSTALL_DATADIR}/knotifications6)
 install(FILES data/wildos-capture.svg DESTINATION ${CMAKE_INSTALL_DATADIR}/icons/hicolor/scalable/apps)
+install(DIRECTORY kwin/org.wildos.captureinstant DESTINATION ${CMAKE_INSTALL_DATADIR}/kwin/effects)
 
 # Translations: i18n/<package>_<lang>.ts, compiled to .qm and loaded by
 # WildOS.UI for the language chosen in Settings.

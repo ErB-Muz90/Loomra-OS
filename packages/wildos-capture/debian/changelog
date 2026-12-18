@@ -1,3 +1,15 @@
+wildos-capture (0.1.25) trixie; urgency=medium
+
+  * Print Screen brings up the frozen screen at once, as Snipping Tool
+    does on Windows 11, instead of zooming and fading the whole screen in
+    and out (#283).
+  * After a screenshot a notification shows the picture, copied to the
+    clipboard and saved, and selecting it opens the editor. Options >
+    After a screenshot, or Settings > Keyboard, can open the editor
+    straight away instead.
+
+ -- Wild OS Developers <dev@wildos.io>  Fri, 18 Dec 2026 15:30:00 +0000
+
 wildos-capture (0.1.24) trixie; urgency=medium
 
   * Scans default to the paper size chosen in Settings > Language and

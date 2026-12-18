@@ -20,28 +20,8 @@
             <translation>تعذرت قراءة الشاشة. حاول مرة أخرى.</translation>
         </message>
         <message>
-            <source>Screenshot copied</source>
-            <translation>تم نسخ لقطة الشاشة</translation>
-        </message>
-        <message>
-            <source>Also saved to Pictures › Screenshots.</source>
-            <translation>حُفظت أيضًا في الصور › Screenshots.</translation>
-        </message>
-        <message>
             <source>It could not be saved to Pictures › Screenshots, so paste it somewhere soon.</source>
             <translation>تعذر حفظها في الصور › Screenshots، لذلك الصقها في مكان ما قريبًا.</translation>
-        </message>
-        <message>
-            <source>Paste it wherever you need it.</source>
-            <translation>الصقها أينما تحتاج إليها.</translation>
-        </message>
-        <message>
-            <source>Open</source>
-            <translation>فتح</translation>
-        </message>
-        <message>
-            <source>Edit</source>
-            <translation>تحرير</translation>
         </message>
         <message>
             <source>Share</source>
@@ -86,6 +66,22 @@
         <message>
             <source>The recording could not be saved.</source>
             <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Screenshot copied to clipboard and saved</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Screenshot copied to clipboard</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Select here to mark up and share the picture.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Mark up</source>
+            <translation type="unfinished">وضع علامات</translation>
         </message>
     </context>
     <context>
@@ -839,10 +835,6 @@
             <translation>الخيارات</translation>
         </message>
         <message>
-            <source>Open the editor after a screenshot</source>
-            <translation>فتح المحرر بعد لقطة الشاشة</translation>
-        </message>
-        <message>
             <source>Save screenshots to Pictures › Screenshots</source>
             <translation>حفظ لقطات الشاشة في الصور › Screenshots</translation>
         </message>
@@ -889,6 +881,18 @@
         <message>
             <source>Microphone: off</source>
             <translation>الميكروفون: إيقاف</translation>
+        </message>
+        <message>
+            <source>After a screenshot</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Show a notification</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Open the editor straight away</source>
+            <translation type="unfinished" />
         </message>
     </context>
 </TS>

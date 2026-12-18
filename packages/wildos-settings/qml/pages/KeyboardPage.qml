@@ -326,6 +326,24 @@ PageScroll {
                         onActivated: index => Keyboard.setNumLock(model[index].value)
                     }
                 }
+
+                // Windows keeps its Print Screen choice under Accessibility >
+                // Keyboard; here it sits with the other keys.
+                UI.SettingRow {
+                    title: qsTr("After Print Screen takes a screenshot")
+                    description: qsTr("Also Windows key + Shift + S. The picture is copied and saved either way.")
+
+                    UI.ComboBox {
+                        anchors.verticalCenter: parent.verticalCenter
+                        Accessible.name: qsTr("After Print Screen takes a screenshot")
+                        model: [
+                            { value: false, text: qsTr("Show a notification") },
+                            { value: true, text: qsTr("Open the editor straight away") }
+                        ]
+                        currentIndex: Keyboard.screenshotEditor ? 1 : 0
+                        onActivated: index => Keyboard.setScreenshotEditor(model[index].value)
+                    }
+                }
             }
         }
     }

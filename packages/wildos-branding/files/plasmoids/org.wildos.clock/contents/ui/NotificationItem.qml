@@ -54,6 +54,16 @@ CardButton {
         && (Nav.current === item || Nav.current === closeButton || Nav.current === cancelJob
             || Nav.current === expandButton || Nav.current.parent === actionsGrid)
     readonly property var iconSource: n?.image || n?.iconName || n?.applicationIconName || ""
+    // A notification about one picture (Capture's "Screenshot copied")
+    // shows it, as Windows does.
+    readonly property string picture: {
+        const urls = n?.urls || [];
+        if (urls.length !== 1) {
+            return "";
+        }
+        const url = String(urls[0]);
+        return /^file:.*\.(png|jpe?g|webp|gif|bmp)$/i.test(url) ? url : "";
+    }
     readonly property string appName: String(n?.applicationName || "")
     readonly property string title: {
         const summary = String(n?.summary || "").trim();
@@ -319,6 +329,21 @@ CardButton {
                     textFormat: Text.StyledText
                     linkColor: UI.Style.accentText
                     onLinkActivated: link => item.linkActivated(link)
+                }
+
+                Kirigami.ShadowedImage {
+                    id: thumbnail
+                    Layout.fillWidth: true
+                    Layout.topMargin: 6
+                    // A screen's shape whatever the picture's, filled and
+                    // cropped, as Windows draws a notification's picture.
+                    Layout.preferredHeight: Math.round(width * 0.5625)
+                    visible: item.picture !== "" && status === Image.Ready
+                    radius: 6
+                    source: item.picture
+                    sourceSize.width: 640
+                    fillMode: Image.PreserveAspectCrop
+                    asynchronous: true
                 }
 
                 // Copying or downloading: how far along it is.

@@ -20,28 +20,8 @@
             <translation>Екранът не можа да се прочете. Опитайте отново.</translation>
         </message>
         <message>
-            <source>Screenshot copied</source>
-            <translation>Екранната снимка е копирана</translation>
-        </message>
-        <message>
-            <source>Also saved to Pictures › Screenshots.</source>
-            <translation>Запазена е и в Картини › Screenshots.</translation>
-        </message>
-        <message>
             <source>It could not be saved to Pictures › Screenshots, so paste it somewhere soon.</source>
             <translation>Не можа да се запази в Картини › Screenshots, затова я поставете някъде скоро.</translation>
-        </message>
-        <message>
-            <source>Paste it wherever you need it.</source>
-            <translation>Поставете я където ви трябва.</translation>
-        </message>
-        <message>
-            <source>Open</source>
-            <translation>Отваряне</translation>
-        </message>
-        <message>
-            <source>Edit</source>
-            <translation>Редактиране</translation>
         </message>
         <message>
             <source>Share</source>
@@ -86,6 +66,22 @@
         <message>
             <source>The recording could not be saved.</source>
             <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Screenshot copied to clipboard and saved</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Screenshot copied to clipboard</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Select here to mark up and share the picture.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Mark up</source>
+            <translation type="unfinished">Отбелязване</translation>
         </message>
     </context>
     <context>
@@ -839,10 +835,6 @@
             <translation>Опции</translation>
         </message>
         <message>
-            <source>Open the editor after a screenshot</source>
-            <translation>Отваряне на редактора след екранна снимка</translation>
-        </message>
-        <message>
             <source>Save screenshots to Pictures › Screenshots</source>
             <translation>Запазване на екранните снимки в Картини › Screenshots</translation>
         </message>
@@ -889,6 +881,18 @@
         <message>
             <source>Microphone: off</source>
             <translation>Микрофон: изкл.</translation>
+        </message>
+        <message>
+            <source>After a screenshot</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Show a notification</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Open the editor straight away</source>
+            <translation type="unfinished" />
         </message>
     </context>
 </TS>

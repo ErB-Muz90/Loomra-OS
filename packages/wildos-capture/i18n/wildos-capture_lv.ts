@@ -20,28 +20,8 @@
             <translation>Ekrānu neizdevās nolasīt. Mēģiniet vēlreiz.</translation>
         </message>
         <message>
-            <source>Screenshot copied</source>
-            <translation>Ekrānuzņēmums nokopēts</translation>
-        </message>
-        <message>
-            <source>Also saved to Pictures › Screenshots.</source>
-            <translation>Arī saglabāts mapē Attēli › Screenshots.</translation>
-        </message>
-        <message>
             <source>It could not be saved to Pictures › Screenshots, so paste it somewhere soon.</source>
             <translation>To neizdevās saglabāt mapē Attēli › Screenshots, tāpēc drīz ielīmējiet to kaut kur.</translation>
-        </message>
-        <message>
-            <source>Paste it wherever you need it.</source>
-            <translation>Ielīmējiet to, kur vajag.</translation>
-        </message>
-        <message>
-            <source>Open</source>
-            <translation>Atvērt</translation>
-        </message>
-        <message>
-            <source>Edit</source>
-            <translation>Rediģēt</translation>
         </message>
         <message>
             <source>Share</source>
@@ -86,6 +66,22 @@
         <message>
             <source>The recording could not be saved.</source>
             <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Screenshot copied to clipboard and saved</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Screenshot copied to clipboard</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Select here to mark up and share the picture.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Mark up</source>
+            <translation type="unfinished">Marķēt</translation>
         </message>
     </context>
     <context>
@@ -839,10 +835,6 @@
             <translation>Opcijas</translation>
         </message>
         <message>
-            <source>Open the editor after a screenshot</source>
-            <translation>Pēc ekrānuzņēmuma atvērt redaktoru</translation>
-        </message>
-        <message>
             <source>Save screenshots to Pictures › Screenshots</source>
             <translation>Saglabāt ekrānuzņēmumus mapē Attēli › Screenshots</translation>
         </message>
@@ -889,6 +881,18 @@
         <message>
             <source>Microphone: off</source>
             <translation>Mikrofons: izslēgts</translation>
+        </message>
+        <message>
+            <source>After a screenshot</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Show a notification</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Open the editor straight away</source>
+            <translation type="unfinished" />
         </message>
     </context>
 </TS>

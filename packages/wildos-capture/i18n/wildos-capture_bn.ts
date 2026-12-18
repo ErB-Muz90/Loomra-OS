@@ -20,28 +20,8 @@
             <translation>স্ক্রিন পড়া যায়নি। আবার চেষ্টা করুন।</translation>
         </message>
         <message>
-            <source>Screenshot copied</source>
-            <translation>স্ক্রিনশট কপি হয়েছে</translation>
-        </message>
-        <message>
-            <source>Also saved to Pictures › Screenshots.</source>
-            <translation>ছবি › Screenshots-এও সংরক্ষিত হয়েছে।</translation>
-        </message>
-        <message>
             <source>It could not be saved to Pictures › Screenshots, so paste it somewhere soon.</source>
             <translation>ছবি › Screenshots-এ সংরক্ষণ করা যায়নি, তাই শিগগিরই এটি কোথাও পেস্ট করুন।</translation>
-        </message>
-        <message>
-            <source>Paste it wherever you need it.</source>
-            <translation>যেখানে দরকার সেখানে পেস্ট করুন।</translation>
-        </message>
-        <message>
-            <source>Open</source>
-            <translation>খুলুন</translation>
-        </message>
-        <message>
-            <source>Edit</source>
-            <translation>সম্পাদনা করুন</translation>
         </message>
         <message>
             <source>Share</source>
@@ -86,6 +66,22 @@
         <message>
             <source>The recording could not be saved.</source>
             <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Screenshot copied to clipboard and saved</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Screenshot copied to clipboard</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Select here to mark up and share the picture.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Mark up</source>
+            <translation type="unfinished">চিহ্ন দিন</translation>
         </message>
     </context>
     <context>
@@ -839,10 +835,6 @@
             <translation>বিকল্প</translation>
         </message>
         <message>
-            <source>Open the editor after a screenshot</source>
-            <translation>স্ক্রিনশটের পর এডিটর খুলুন</translation>
-        </message>
-        <message>
             <source>Save screenshots to Pictures › Screenshots</source>
             <translation>স্ক্রিনশট ছবি › Screenshots-এ সংরক্ষণ করুন</translation>
         </message>
@@ -889,6 +881,18 @@
         <message>
             <source>Microphone: off</source>
             <translation>মাইক্রোফোন: বন্ধ</translation>
+        </message>
+        <message>
+            <source>After a screenshot</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Show a notification</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Open the editor straight away</source>
+            <translation type="unfinished" />
         </message>
     </context>
 </TS>

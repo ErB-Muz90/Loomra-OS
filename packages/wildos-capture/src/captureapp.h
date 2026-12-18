@@ -24,8 +24,10 @@ class KNotification;
 // Wild OS Capture (AppCapture.dc), on Print Screen and Win+Shift+S: the
 // screen freezes under a dimmed layer with the Capture toolbar (Screenshot
 // or Record; area, window, full screen or freeform; a delay). A screenshot
-// goes to the clipboard and to Pictures/Screenshots, and opens in the
-// editor (AppCaptureEdit.dc) to mark up.
+// goes to the clipboard and to Pictures/Screenshots, then a notification
+// with the picture in it opens the editor (AppCaptureEdit.dc) to mark up,
+// or the editor opens straight away if chosen in Options or in Settings >
+// Keyboard.
 //
 // One process at a time: pressing the shortcut again reaches the running
 // one through D-Bus. It stays while an editor window, a recording or one of
@@ -163,6 +165,8 @@ private:
     void clearPick();
     void after(std::function<void()> action);
     void finish(const QImage &image);
+    void notifyCaptured(const QImage &image, const QString &path, bool saved);
+    void loadInstantEffect();
     void recordingFinished(const QString &path);
     void notifyFailure(const QString &title, const QString &text);
     // Tells the app waiting on --record-to how it ended: `.done` holds the
@@ -189,7 +193,7 @@ private:
     int m_countdown = 0;
     int m_serial = 0;
     int m_openWindows = 0;
-    bool m_openEditor = true;
+    bool m_openEditor = false;
     bool m_autoSave = true;
     bool m_includePointer = false;
     bool m_systemAudio = true;
@@ -200,6 +204,8 @@ private:
     QVariantList m_windows;
     std::function<void()> m_pending;
     QList<QPointer<KNotification>> m_notifications;
+    // Thumbnails of screenshots not saved to Pictures, removed on the way out.
+    QStringList m_previews;
     QTimer m_countdownTimer;
     QTimer m_idleTimer;
     QString m_message;

@@ -20,28 +20,8 @@
             <translation>Impossibile leggere lo schermo. Riprova.</translation>
         </message>
         <message>
-            <source>Screenshot copied</source>
-            <translation>Schermata copiata</translation>
-        </message>
-        <message>
-            <source>Also saved to Pictures › Screenshots.</source>
-            <translation>Salvata anche in Immagini › Screenshots.</translation>
-        </message>
-        <message>
             <source>It could not be saved to Pictures › Screenshots, so paste it somewhere soon.</source>
             <translation>Impossibile salvarla in Immagini › Screenshots, quindi incollala presto da qualche parte.</translation>
-        </message>
-        <message>
-            <source>Paste it wherever you need it.</source>
-            <translation>Incollala dove ti serve.</translation>
-        </message>
-        <message>
-            <source>Open</source>
-            <translation>Apri</translation>
-        </message>
-        <message>
-            <source>Edit</source>
-            <translation>Modifica</translation>
         </message>
         <message>
             <source>Share</source>
@@ -86,6 +66,22 @@
         <message>
             <source>The recording could not be saved.</source>
             <translation>Non è stato possibile salvare la registrazione.</translation>
+        </message>
+        <message>
+            <source>Screenshot copied to clipboard and saved</source>
+            <translation>Schermata copiata negli appunti e salvata</translation>
+        </message>
+        <message>
+            <source>Screenshot copied to clipboard</source>
+            <translation>Schermata copiata negli appunti</translation>
+        </message>
+        <message>
+            <source>Select here to mark up and share the picture.</source>
+            <translation>Seleziona qui per annotare e condividere l'immagine.</translation>
+        </message>
+        <message>
+            <source>Mark up</source>
+            <translation>Annota</translation>
         </message>
     </context>
     <context>
@@ -839,10 +835,6 @@
             <translation>Opzioni</translation>
         </message>
         <message>
-            <source>Open the editor after a screenshot</source>
-            <translation>Apri l'editor dopo una schermata</translation>
-        </message>
-        <message>
             <source>Save screenshots to Pictures › Screenshots</source>
             <translation>Salva le schermate in Immagini › Screenshots</translation>
         </message>
@@ -889,6 +881,18 @@
         <message>
             <source>Microphone: off</source>
             <translation>Microfono: disattivato</translation>
+        </message>
+        <message>
+            <source>After a screenshot</source>
+            <translation>Dopo una schermata</translation>
+        </message>
+        <message>
+            <source>Show a notification</source>
+            <translation>Mostra una notifica</translation>
+        </message>
+        <message>
+            <source>Open the editor straight away</source>
+            <translation>Apri subito l'editor</translation>
         </message>
     </context>
 </TS>

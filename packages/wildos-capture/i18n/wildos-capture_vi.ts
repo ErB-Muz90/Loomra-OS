@@ -20,28 +20,8 @@
             <translation>Không thể đọc màn hình. Hãy thử lại.</translation>
         </message>
         <message>
-            <source>Screenshot copied</source>
-            <translation>Đã sao chép ảnh chụp màn hình</translation>
-        </message>
-        <message>
-            <source>Also saved to Pictures › Screenshots.</source>
-            <translation>Cũng đã lưu vào Ảnh › Screenshots.</translation>
-        </message>
-        <message>
             <source>It could not be saved to Pictures › Screenshots, so paste it somewhere soon.</source>
             <translation>Không thể lưu vào Ảnh › Screenshots, vì vậy hãy dán ở đâu đó sớm.</translation>
-        </message>
-        <message>
-            <source>Paste it wherever you need it.</source>
-            <translation>Hãy dán vào nơi bạn cần.</translation>
-        </message>
-        <message>
-            <source>Open</source>
-            <translation>Mở</translation>
-        </message>
-        <message>
-            <source>Edit</source>
-            <translation>Chỉnh sửa</translation>
         </message>
         <message>
             <source>Share</source>
@@ -86,6 +66,22 @@
         <message>
             <source>The recording could not be saved.</source>
             <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Screenshot copied to clipboard and saved</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Screenshot copied to clipboard</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Select here to mark up and share the picture.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Mark up</source>
+            <translation type="unfinished">Đánh dấu</translation>
         </message>
     </context>
     <context>
@@ -839,10 +835,6 @@
             <translation>Tùy chọn</translation>
         </message>
         <message>
-            <source>Open the editor after a screenshot</source>
-            <translation>Mở trình chỉnh sửa sau khi chụp màn hình</translation>
-        </message>
-        <message>
             <source>Save screenshots to Pictures › Screenshots</source>
             <translation>Lưu ảnh chụp màn hình vào Ảnh › Screenshots</translation>
         </message>
@@ -889,6 +881,18 @@
         <message>
             <source>Microphone: off</source>
             <translation>Micrô: tắt</translation>
+        </message>
+        <message>
+            <source>After a screenshot</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Show a notification</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Open the editor straight away</source>
+            <translation type="unfinished" />
         </message>
     </context>
 </TS>

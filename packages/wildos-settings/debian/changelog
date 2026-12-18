@@ -1,3 +1,10 @@
+wildos-settings (0.1.255) trixie; urgency=medium
+
+  * Keyboard > Keys: After Print Screen takes a screenshot, show a
+    notification or open Capture's editor straight away (#283).
+
+ -- Wild OS Developers <dev@wildos.io>  Fri, 18 Dec 2026 15:30:00 +0000
+
 wildos-settings (0.1.254) trixie; urgency=medium
 
   * Time examples on Language and region follow the 12 or 24-hour clock

@@ -20,28 +20,8 @@
             <translation>Δεν ήταν δυνατή η ανάγνωση της οθόνης. Δοκιμάστε ξανά.</translation>
         </message>
         <message>
-            <source>Screenshot copied</source>
-            <translation>Το στιγμιότυπο οθόνης αντιγράφηκε</translation>
-        </message>
-        <message>
-            <source>Also saved to Pictures › Screenshots.</source>
-            <translation>Αποθηκεύτηκε επίσης στο Εικόνες › Screenshots.</translation>
-        </message>
-        <message>
             <source>It could not be saved to Pictures › Screenshots, so paste it somewhere soon.</source>
             <translation>Δεν ήταν δυνατή η αποθήκευση στο Εικόνες › Screenshots, επομένως επικολλήστε το κάπου σύντομα.</translation>
-        </message>
-        <message>
-            <source>Paste it wherever you need it.</source>
-            <translation>Επικολλήστε το όπου το χρειάζεστε.</translation>
-        </message>
-        <message>
-            <source>Open</source>
-            <translation>Άνοιγμα</translation>
-        </message>
-        <message>
-            <source>Edit</source>
-            <translation>Επεξεργασία</translation>
         </message>
         <message>
             <source>Share</source>
@@ -86,6 +66,22 @@
         <message>
             <source>The recording could not be saved.</source>
             <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Screenshot copied to clipboard and saved</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Screenshot copied to clipboard</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Select here to mark up and share the picture.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Mark up</source>
+            <translation type="unfinished">Σχολιασμός</translation>
         </message>
     </context>
     <context>
@@ -839,10 +835,6 @@
             <translation>Επιλογές</translation>
         </message>
         <message>
-            <source>Open the editor after a screenshot</source>
-            <translation>Άνοιγμα του προγράμματος επεξεργασίας μετά από στιγμιότυπο οθόνης</translation>
-        </message>
-        <message>
             <source>Save screenshots to Pictures › Screenshots</source>
             <translation>Αποθήκευση στιγμιότυπων οθόνης στο Εικόνες › Screenshots</translation>
         </message>
@@ -889,6 +881,18 @@
         <message>
             <source>Microphone: off</source>
             <translation>Μικρόφωνο: ανενεργό</translation>
+        </message>
+        <message>
+            <source>After a screenshot</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Show a notification</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Open the editor straight away</source>
+            <translation type="unfinished" />
         </message>
     </context>
 </TS>

@@ -20,28 +20,8 @@
             <translation>无法读取屏幕。请重试。</translation>
         </message>
         <message>
-            <source>Screenshot copied</source>
-            <translation>截图已复制</translation>
-        </message>
-        <message>
-            <source>Also saved to Pictures › Screenshots.</source>
-            <translation>同时保存到“图片 › Screenshots”。</translation>
-        </message>
-        <message>
             <source>It could not be saved to Pictures › Screenshots, so paste it somewhere soon.</source>
             <translation>无法保存到“图片 › Screenshots”，请尽快将其粘贴到其他位置。</translation>
-        </message>
-        <message>
-            <source>Paste it wherever you need it.</source>
-            <translation>可将其粘贴到任何需要的位置。</translation>
-        </message>
-        <message>
-            <source>Open</source>
-            <translation>打开</translation>
-        </message>
-        <message>
-            <source>Edit</source>
-            <translation>编辑</translation>
         </message>
         <message>
             <source>Share</source>
@@ -86,6 +66,22 @@
         <message>
             <source>The recording could not be saved.</source>
             <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Screenshot copied to clipboard and saved</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Screenshot copied to clipboard</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Select here to mark up and share the picture.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Mark up</source>
+            <translation type="unfinished">添加标记</translation>
         </message>
     </context>
     <context>
@@ -839,10 +835,6 @@
             <translation>选项</translation>
         </message>
         <message>
-            <source>Open the editor after a screenshot</source>
-            <translation>截图后打开编辑器</translation>
-        </message>
-        <message>
             <source>Save screenshots to Pictures › Screenshots</source>
             <translation>将截图保存到“图片 › Screenshots”</translation>
         </message>
@@ -889,6 +881,18 @@
         <message>
             <source>Microphone: off</source>
             <translation>麦克风：关</translation>
+        </message>
+        <message>
+            <source>After a screenshot</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Show a notification</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Open the editor straight away</source>
+            <translation type="unfinished" />
         </message>
     </context>
 </TS>

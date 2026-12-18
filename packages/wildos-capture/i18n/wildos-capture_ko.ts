@@ -20,28 +20,8 @@
             <translation>화면을 읽을 수 없었습니다. 다시 시도하세요.</translation>
         </message>
         <message>
-            <source>Screenshot copied</source>
-            <translation>스크린샷이 복사되었습니다</translation>
-        </message>
-        <message>
-            <source>Also saved to Pictures › Screenshots.</source>
-            <translation>사진 › Screenshots에도 저장되었습니다.</translation>
-        </message>
-        <message>
             <source>It could not be saved to Pictures › Screenshots, so paste it somewhere soon.</source>
             <translation>사진 › Screenshots에 저장할 수 없었습니다. 곧 다른 곳에 붙여넣으세요.</translation>
-        </message>
-        <message>
-            <source>Paste it wherever you need it.</source>
-            <translation>필요한 곳에 붙여넣으세요.</translation>
-        </message>
-        <message>
-            <source>Open</source>
-            <translation>열기</translation>
-        </message>
-        <message>
-            <source>Edit</source>
-            <translation>편집</translation>
         </message>
         <message>
             <source>Share</source>
@@ -86,6 +66,22 @@
         <message>
             <source>The recording could not be saved.</source>
             <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Screenshot copied to clipboard and saved</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Screenshot copied to clipboard</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Select here to mark up and share the picture.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Mark up</source>
+            <translation type="unfinished">표시</translation>
         </message>
     </context>
     <context>
@@ -839,10 +835,6 @@
             <translation>옵션</translation>
         </message>
         <message>
-            <source>Open the editor after a screenshot</source>
-            <translation>스크린샷 후 편집기 열기</translation>
-        </message>
-        <message>
             <source>Save screenshots to Pictures › Screenshots</source>
             <translation>스크린샷을 사진 › Screenshots에 저장</translation>
         </message>
@@ -889,6 +881,18 @@
         <message>
             <source>Microphone: off</source>
             <translation>마이크: 끔</translation>
+        </message>
+        <message>
+            <source>After a screenshot</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Show a notification</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Open the editor straight away</source>
+            <translation type="unfinished" />
         </message>
     </context>
 </TS>

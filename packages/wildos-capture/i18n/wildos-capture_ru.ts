@@ -20,28 +20,8 @@
             <translation>Не удалось прочитать экран. Повторите попытку.</translation>
         </message>
         <message>
-            <source>Screenshot copied</source>
-            <translation>Снимок экрана скопирован</translation>
-        </message>
-        <message>
-            <source>Also saved to Pictures › Screenshots.</source>
-            <translation>Также сохранён в «Изображения › Screenshots».</translation>
-        </message>
-        <message>
             <source>It could not be saved to Pictures › Screenshots, so paste it somewhere soon.</source>
             <translation>Не удалось сохранить в «Изображения › Screenshots», поэтому скоро вставьте его куда-нибудь.</translation>
-        </message>
-        <message>
-            <source>Paste it wherever you need it.</source>
-            <translation>Вставьте его туда, где он нужен.</translation>
-        </message>
-        <message>
-            <source>Open</source>
-            <translation>Открыть</translation>
-        </message>
-        <message>
-            <source>Edit</source>
-            <translation>Изменить</translation>
         </message>
         <message>
             <source>Share</source>
@@ -86,6 +66,22 @@
         <message>
             <source>The recording could not be saved.</source>
             <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Screenshot copied to clipboard and saved</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Screenshot copied to clipboard</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Select here to mark up and share the picture.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Mark up</source>
+            <translation type="unfinished">Пометки</translation>
         </message>
     </context>
     <context>
@@ -839,10 +835,6 @@
             <translation>Параметры</translation>
         </message>
         <message>
-            <source>Open the editor after a screenshot</source>
-            <translation>Открывать редактор после снимка экрана</translation>
-        </message>
-        <message>
             <source>Save screenshots to Pictures › Screenshots</source>
             <translation>Сохранять снимки экрана в «Изображения › Screenshots»</translation>
         </message>
@@ -889,6 +881,18 @@
         <message>
             <source>Microphone: off</source>
             <translation>Микрофон: выкл.</translation>
+        </message>
+        <message>
+            <source>After a screenshot</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Show a notification</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Open the editor straight away</source>
+            <translation type="unfinished" />
         </message>
     </context>
 </TS>

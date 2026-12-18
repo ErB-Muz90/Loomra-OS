@@ -20,28 +20,8 @@
             <translation>స్క్రీన్‌ను చదవడం సాధ్యం కాలేదు. మళ్లీ ప్రయత్నించండి.</translation>
         </message>
         <message>
-            <source>Screenshot copied</source>
-            <translation>స్క్రీన్‌షాట్ కాపీ చేయబడింది</translation>
-        </message>
-        <message>
-            <source>Also saved to Pictures › Screenshots.</source>
-            <translation>చిత్రాలు › Screenshotsలో కూడా సేవ్ చేయబడింది.</translation>
-        </message>
-        <message>
             <source>It could not be saved to Pictures › Screenshots, so paste it somewhere soon.</source>
             <translation>దీన్ని చిత్రాలు › Screenshotsలో సేవ్ చేయడం సాధ్యం కాలేదు, కాబట్టి త్వరగా ఎక్కడైనా అతికించండి.</translation>
-        </message>
-        <message>
-            <source>Paste it wherever you need it.</source>
-            <translation>మీకు కావలసిన చోట అతికించండి.</translation>
-        </message>
-        <message>
-            <source>Open</source>
-            <translation>తెరువు</translation>
-        </message>
-        <message>
-            <source>Edit</source>
-            <translation>సవరించు</translation>
         </message>
         <message>
             <source>Share</source>
@@ -86,6 +66,22 @@
         <message>
             <source>The recording could not be saved.</source>
             <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Screenshot copied to clipboard and saved</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Screenshot copied to clipboard</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Select here to mark up and share the picture.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Mark up</source>
+            <translation type="unfinished">గుర్తులు పెట్టు</translation>
         </message>
     </context>
     <context>
@@ -839,10 +835,6 @@
             <translation>ఎంపికలు</translation>
         </message>
         <message>
-            <source>Open the editor after a screenshot</source>
-            <translation>స్క్రీన్‌షాట్ తర్వాత ఎడిటర్‌ను తెరువు</translation>
-        </message>
-        <message>
             <source>Save screenshots to Pictures › Screenshots</source>
             <translation>స్క్రీన్‌షాట్‌లను చిత్రాలు › Screenshotsకు సేవ్ చేయి</translation>
         </message>
@@ -889,6 +881,18 @@
         <message>
             <source>Microphone: off</source>
             <translation>మైక్రోఫోన్: ఆఫ్</translation>
+        </message>
+        <message>
+            <source>After a screenshot</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Show a notification</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Open the editor straight away</source>
+            <translation type="unfinished" />
         </message>
     </context>
 </TS>
