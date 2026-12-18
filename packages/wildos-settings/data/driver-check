@@ -14,12 +14,13 @@
 #                 - an AMD graphics card that fails to start with the IOMMU
 #                   forced on gets direct memory access after a restart;
 #                 - an NVIDIA card a driver in Settings supports, still on
-#                   the open driver, a Broadcom Wi-Fi chip with no driver and
-#                   an Xbox Wireless Adapter with no driver get one
-#                   notification each, whose button opens the page in
-#                   Settings that installs it. Those can need a restart
-#                   and, with Secure Boot, a code, and the adapter's
-#                   firmware comes from Microsoft, so they are never
+#                   the open driver, a Broadcom Wi-Fi chip with no driver,
+#                   an Xbox Wireless Adapter with no driver and a Mac's
+#                   FaceTime HD camera with no driver get one notification
+#                   each, whose button opens the page in Settings that
+#                   installs it. Those can need a restart and, with Secure
+#                   Boot, a code, and the adapter's and camera's firmware
+#                   come from Microsoft and Apple, so they are never
 #                   installed unasked.
 #   offer <what>  as the signed-in person: shows that notification and
 #                 opens Settings when it is clicked.
@@ -276,6 +277,9 @@ offers() {
     if /usr/libexec/wildos/settings-xbox-adapter check 2>/dev/null; then
         offer xbox-adapter xbox
     fi
+    if /usr/libexec/wildos/settings-facetime-camera check 2>/dev/null; then
+        offer facetime-camera facetime
+    fi
 }
 
 case "${1:-}" in
@@ -308,6 +312,11 @@ offer)
         title="Xbox Wireless Adapter needs a driver"
         body="Controllers can't connect to your Xbox Wireless Adapter until its driver is installed. Set it up in Settings."
         ;;
+    facetime)
+        page=hardware icon=camera-web
+        title="Your camera needs a driver"
+        body="This Mac's FaceTime HD camera needs a driver and Apple's software for it. Set it up in Settings."
+        ;;
     *) exit 2 ;;
     esac
     choice=$(notify-send --app-name="Wild OS" --icon="$icon" --expire-time=0 \
@@ -317,7 +326,7 @@ offer)
     esac
     ;;
 *)
-    echo "usage: $0 scan | offer nvidia|broadcom|xbox" >&2
+    echo "usage: $0 scan | offer nvidia|broadcom|xbox|facetime" >&2
     exit 2
     ;;
 esac

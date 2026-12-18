@@ -1216,6 +1216,26 @@ QVariantList scanAll(const QJsonObject &root, bool rootAnswered)
 
         if (d.state == QLatin1String("attention")) {
             // Already decided: an unsupported fingerprint reader, a failing drive.
+        } else if (d.bus == QLatin1String("pci") && d.vendorId == QLatin1String("14e4") && d.productId == QLatin1String("1570")
+                   && d.driver != QLatin1String("facetimehd")) {
+            // A Mac's FaceTime HD camera: its driver and Apple's firmware
+            // come from FaceTimeCamera, on this page.
+            d.state = QStringLiteral("attention");
+            d.badge = QCoreApplication::translate("Devices", "Needs a driver");
+            if (QFile::exists(QStringLiteral("/run/wildos/facetime-camera-restart"))) {
+                d.problem = QCoreApplication::translate("Devices", "Its driver is installed and starts after a restart.");
+                d.badge = QCoreApplication::translate("Devices", "Restart needed");
+                d.action = QStringLiteral("restart");
+                d.actionLabel = QCoreApplication::translate("Devices", "Restart now");
+            } else if (!QFile::exists(QStringLiteral("/var/lib/dpkg/info/wildos-facetimehd-dkms.list"))) {
+                d.problem = QCoreApplication::translate("Devices", "Linux has no driver for it. Wild OS can download one, with the camera's own software from Apple.");
+                d.action = QStringLiteral("cameradriver");
+                d.actionLabel = QCoreApplication::translate("Devices", "Install the driver");
+            } else {
+                d.problem = QCoreApplication::translate("Devices", "Its driver didn't start.");
+                d.action = QStringLiteral("report");
+                d.actionLabel = QCoreApplication::translate("Devices", "Report it");
+            }
         } else if (d.kind == QLatin1String("graphics") && d.vendorId == QLatin1String("10de") && d.driver != QLatin1String("nvidia")
                    && QFile::exists(QStringLiteral("/var/lib/dpkg/info/nvidia-driver.list"))) {
             d.state = QStringLiteral("attention");

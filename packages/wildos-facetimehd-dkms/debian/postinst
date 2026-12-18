@@ -1,0 +1,25 @@
+#!/bin/sh
+# Builds facetimehd for every kernel whose headers are installed: the one
+# running and the one that starts next. Kernels installed later get it from
+# dkms's own kernel hook (AUTOINSTALL). A build that fails leaves the
+# package installed without a module; Settings checks for the module and
+# says so.
+set -e
+
+NAME=facetimehd
+VERSION=0.7.2+4159eef
+
+if [ "$1" = configure ]; then
+    if ! dkms status -m "$NAME" -v "$VERSION" 2>/dev/null | grep -q .; then
+        dkms add -m "$NAME" -v "$VERSION" || true
+    fi
+    for dir in /lib/modules/*/build; do
+        [ -e "$dir" ] || continue
+        kernel=${dir%/build}
+        kernel=${kernel##*/}
+        dkms install -m "$NAME" -v "$VERSION" -k "$kernel" || echo "wildos-facetimehd-dkms: facetimehd did not build for $kernel" >&2
+    done
+fi
+
+#DEBHELPER#
+exit 0

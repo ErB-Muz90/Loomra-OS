@@ -4491,6 +4491,14 @@
             <source>Only an administrator can allow USB devices.</source>
             <translation>USB சாதனங்களை நிர்வாகி மட்டுமே அனுமதிக்க முடியும்.</translation>
         </message>
+        <message>
+            <source>Its driver is installed and starts after a restart.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Linux has no driver for it. Wild OS can download one, with the camera's own software from Apple.</source>
+            <translation type="unfinished" />
+        </message>
     </context>
     <context>
         <name>DevicesPage</name>
@@ -4946,6 +4954,84 @@
         <message>
             <source>Readings come from this PC and Wild OS's own apps. Only Weather goes online, to fetch the forecast for the place you type.</source>
             <translation>அளவீடுகள் இந்தக் கணினியிலிருந்தும் Wild OS இன் சொந்தப் பயன்பாடுகளிலிருந்தும் வருகின்றன. நீங்கள் தட்டச்சு செய்யும் இடத்திற்கான முன்னறிவிப்பைப் பெற வானிலை மட்டுமே ஆன்லைனுக்குச் செல்லும்.</translation>
+        </message>
+    </context>
+    <context>
+        <name>FaceTimeCamera</name>
+        <message>
+            <source>Waiting for your password</source>
+            <translation type="unfinished">உங்கள் கடவுச்சொல்லுக்காகக் காத்திருக்கிறது</translation>
+        </message>
+        <message>
+            <source>Nothing was changed because the password was not given.</source>
+            <translation type="unfinished">கடவுச்சொல் கொடுக்கப்படாததால் எதுவும் மாற்றப்படவில்லை.</translation>
+        </message>
+        <message>
+            <source>The driver could not be set up on this PC, so nothing was changed.</source>
+            <translation type="unfinished">இந்தக் கணினியில் இயக்கியை அமைக்க முடியவில்லை, எனவே எதுவும் மாற்றப்படவில்லை.</translation>
+        </message>
+        <message>
+            <source>The camera's software could not be downloaded from Apple, so nothing was changed. Check the internet connection and try again.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>The driver could not be removed. Try again.</source>
+            <translation type="unfinished">இயக்கியை அகற்ற முடியவில்லை. மீண்டும் முயலவும்.</translation>
+        </message>
+        <message>
+            <source>The driver could not be downloaded. Check the internet connection and try again.</source>
+            <translation type="unfinished">இயக்கியைப் பதிவிறக்க முடியவில்லை. இணைய இணைப்பைச் சரிபார்த்து மீண்டும் முயலவும்.</translation>
+        </message>
+    </context>
+    <context>
+        <name>FaceTimeCameraCard</name>
+        <message>
+            <source>FaceTime HD camera</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>This takes a minute or two.</source>
+            <translation type="unfinished">இதற்கு ஒரு நிமிடம் அல்லது இரண்டு நிமிடங்கள் ஆகும்.</translation>
+        </message>
+        <message>
+            <source>Try again</source>
+            <translation type="unfinished">மீண்டும் முயல்</translation>
+        </message>
+        <message>
+            <source>One more step at the next restart</source>
+            <translation type="unfinished">அடுத்த மறுதொடக்கத்தில் இன்னும் ஒரு படி</translation>
+        </message>
+        <message>
+            <source>Secure Boot is on, so your Mac needs to trust the key that signed the camera's driver. When it restarts, a blue screen appears before Wild OS. Press a key to continue, then choose Enroll MOK, Continue and Yes, type this code and press Enter, then choose Reboot.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Nothing appears on screen as you type it. If the blue screen goes by, the camera stays off until the key is enrolled. Remove the driver and get it again from here for a new code.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Restart to finish</source>
+            <translation type="unfinished">முடிக்க மறுதொடக்கம் செய்</translation>
+        </message>
+        <message>
+            <source>The camera starts after the restart.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Restart now</source>
+            <translation type="unfinished">இப்போது மறுதொடக்கம் செய்</translation>
+        </message>
+        <message>
+            <source>Ready. Your apps can use the camera now.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Driver installed, but the camera didn't start. Restart your Mac to try again.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Remove driver</source>
+            <translation type="unfinished">இயக்கியை அகற்று</translation>
         </message>
     </context>
     <context>

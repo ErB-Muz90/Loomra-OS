@@ -1,0 +1,122 @@
+#!/bin/sh
+# Downloads the FaceTime HD camera's firmware and calibration files from
+# Apple and puts them where facetimehd asks for them (facetimehd/). Wild OS
+# can't ship them: they are Apple's, inside Apple's own macOS driver. They
+# come from the macOS Sierra 10.12.6 combo update on Apple's servers, as
+# facetimehd-firmware's install script fetches them: firmware 5.60.0, which
+# works with every Mac that has this camera, and the eleven sensor
+# calibration files. Only the three pieces of the 1.9 GB update that hold
+# them are downloaded (about 18 MB), and each piece and every file taken
+# from it is checked against the checksums below before anything is written.
+#
+#   get-firmware          download what is missing; exit 1 when a download
+#                         failed or did not match
+#   get-firmware remove   delete it again
+
+set -eu
+DIR=/usr/lib/firmware/facetimehd
+URL=https://updates.cdn-apple.com/2019/cert/041-90765-20191011-837e856d-b522-4865-b64c-641048ed77c4/macOSUpdCombo10.12.6.dmg
+
+# The update's payload is a series of xz streams; each range is one whole
+# stream. AppleCameraInterface (the macOS driver) is the last 249719 bytes
+# of the first stream's output and the first 507353 of the second's.
+DRV_RANGE1=699186570-703316225
+DRV_TAIL1=249719
+DRV_RANGE2=703316242-707986973
+DRV_HEAD2=507353
+DRV_SUM=e959244db1e0561f6d5590c8e5000a36816c592e2820bafe89af0bea75556aca
+
+# The firmware is a gzip stream inside the driver.
+FW_OFFSET=81920
+FW_SIZE=602903
+FW_SUM=240ef2e991f1d089d8228ce11d92b66bfa4b3d7289ec4fee228b64a713024330
+
+# AppleCameraAssistant carries the calibration files, one per sensor model;
+# the driver picks the one for the sensor it finds.
+ASST_RANGE=430282546-439105037
+ASST_SKIP=7477241
+ASST_SIZE=515632
+ASST_SUM=af6a9de00472657e925f546753c818f9e33636030892b14ca96a1b4817ea58c7
+
+# name, offset in AppleCameraAssistant, size, sha256
+SETFILES="9112 217088 33060 4dd756fa8460d8dc3d78d0d76944b2f92275d1fe9c83181bbc8292c81c005f1a
+1771 253952 19040 756c2bb7c5e55b395449e43a0be1cb7c40c37dfc6c2b5abfaffb8ae70ff0fc4b
+1871 274432 19040 bf36fbde0668ab7e44368b584f9fa64b5945b01003d04c6e3c6f22c0be0fd5f3
+1874 294912 19040 ffde89e7819ac16a9eb1c8f0bc6dba0e980b508b2022507679d901c190f7cef8
+1222 315392 20076 04a6aa0d67c0353505a56187c573b27dfdef703dfb4b98329b1ee74f59e4ba7e
+8221 335872 30240 2e041686cf2484345b08b18207266abe725f41f8869e04d427aa092071d9edde
+1571 368640 18652 0f73f550b65121115fe0b999f016fb3be3d109057597863df9fe01fd4678c300
+1575 389120 18652 31068eab65ba25a480fd4d0463e86f8e2807828a2e251a20b6f107499e0f7936
+1674 409600 18044 32377ac603d764f33f1466b5e4a7e3e08780d7becc50ad5b00292e29e2dd0374
+1675 430080 18044 b7a38aef2755721bb28c92d84a15654b17e9fb3b0a0f088a384a981fc8fe16d6
+1671 450560 18044 0b90133936bf0bbcdde4b85df8d3fc18722b58d2f8a1afc2564c6c242b6c57fa"
+
+if [ "${1:-}" = remove ]; then
+    rm -rf "$DIR"
+    exit 0
+fi
+
+sum() { sha256sum "$1" | cut -d' ' -f1; }
+
+fail() {
+    echo "get-firmware: $*" >&2
+    exit 1
+}
+
+# Everything already there and matching: nothing to download.
+have_all() {
+    [ -s "$DIR/firmware.bin" ] && [ "$(sum "$DIR/firmware.bin")" = "$FW_SUM" ] || return 1
+    printf '%s\n' "$SETFILES" | while read -r name _ _ file_sum; do
+        [ -s "$DIR/${name}_01XX.dat" ] && [ "$(sum "$DIR/${name}_01XX.dat")" = "$file_sum" ] || exit 1
+    done
+}
+
+if have_all; then
+    echo "get-firmware: already installed"
+    exit 0
+fi
+
+tmp=$(mktemp -d)
+trap 'rm -rf "$tmp"' EXIT
+
+# One xz stream, decompressed to a file. Staged on disk rather than piped
+# into head or tail, so nothing is cut off early.
+fetch() {
+    curl -fsSL --proto =https --tlsv1.2 --max-time 300 --retry 2 -r "$1" -o "$tmp/chunk.xz" "$URL" ||
+        fail "download from Apple failed"
+    xz -dc "$tmp/chunk.xz" > "$2" 2>/dev/null || fail "Apple's update did not unpack"
+    rm -f "$tmp/chunk.xz"
+}
+
+# $3 bytes of file $1 from offset $2.
+slice() { head -c "$(($2 + $3))" "$1" | tail -c "$3"; }
+
+fetch "$DRV_RANGE1" "$tmp/one"
+fetch "$DRV_RANGE2" "$tmp/two"
+tail -c "$DRV_TAIL1" "$tmp/one" > "$tmp/driver"
+head -c "$DRV_HEAD2" "$tmp/two" >> "$tmp/driver"
+rm -f "$tmp/one" "$tmp/two"
+[ "$(sum "$tmp/driver")" = "$DRV_SUM" ] || fail "Apple's camera driver does not match its checksum"
+
+mkdir "$tmp/out"
+slice "$tmp/driver" "$FW_OFFSET" "$FW_SIZE" | gzip -dc > "$tmp/out/firmware.bin" 2>/dev/null || true
+[ "$(sum "$tmp/out/firmware.bin")" = "$FW_SUM" ] || fail "the firmware does not match its checksum"
+
+fetch "$ASST_RANGE" "$tmp/three"
+slice "$tmp/three" "$ASST_SKIP" "$ASST_SIZE" > "$tmp/assistant"
+rm -f "$tmp/three"
+[ "$(sum "$tmp/assistant")" = "$ASST_SUM" ] || fail "Apple's camera assistant does not match its checksum"
+
+printf '%s\n' "$SETFILES" | while read -r name offset size file_sum; do
+    slice "$tmp/assistant" "$offset" "$size" > "$tmp/out/${name}_01XX.dat"
+    [ "$(sum "$tmp/out/${name}_01XX.dat")" = "$file_sum" ] || fail "${name}_01XX.dat does not match its checksum"
+done
+
+# All checked: swapped in at once, so the driver never finds half a set.
+mkdir -p "$(dirname "$DIR")"
+rm -rf "$DIR.new"
+install -d -m755 "$DIR.new"
+install -m644 "$tmp/out/"* "$DIR.new/"
+rm -rf "$DIR"
+mv "$DIR.new" "$DIR"
+echo "get-firmware: installed $DIR"

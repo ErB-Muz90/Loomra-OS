@@ -1,0 +1,14 @@
+Format: https://www.debian.org/doc/packaging-manuals/copyright-format/1.0/
+Upstream-Name: facetimehd
+Source: https://github.com/patjak/facetimehd
+
+Files: *
+Copyright: 2014-2026 Patrik Jakobsson, Sven Schnelle
+ and the facetimehd contributors
+License: GPL-2
+ On Debian systems the full text of the GNU General Public License version 2
+ is in /usr/share/common-licenses/GPL-2.
+Comment: The camera's firmware and calibration files are Apple's, are not
+ in this package and are not redistributed: get-firmware downloads them
+ from Apple's macOS 10.12.6 update on the PC they are used on, as
+ facetimehd-firmware's own install script does.

@@ -1,0 +1,33 @@
+#!/usr/bin/make -f
+
+# facetimehd has had no release since 0.7.2 (2024); master carries the
+# fixes for kernel 7, firmware 5.60.0 and kernels started with debugfs=off,
+# as Wild OS's are. Pinned to that commit (20 Nov 2026) and checked.
+COMMIT := 4159eef064e4170cbd94fd6c633cbd04bf589c4d
+VERSION := 0.7.2+4159eef
+TARBALL := facetimehd-4159eef.tar.gz
+SHA256 := 808602461767d0cffdaf16445125ce4d3d7871e127e8c45ea0aa4bba034e541a
+SRC := build/facetimehd-$(COMMIT)
+DEST := debian/wildos-facetimehd-dkms
+
+%:
+	dh $@
+
+# GitHub's archive of patjak/facetimehd at $(COMMIT), checked before it is
+# used. dkms compiles it on the PC, for each kernel.
+override_dh_auto_configure:
+	echo "$(SHA256)  $(TARBALL)" | sha256sum -c -
+	rm -rf build && mkdir build
+	tar -xzf $(TARBALL) -C build
+
+override_dh_auto_build:
+override_dh_auto_test:
+
+override_dh_auto_clean:
+	rm -rf build
+
+override_dh_auto_install:
+	mkdir -p $(DEST)/usr/src/facetimehd-$(VERSION)
+	cd $(SRC) && cp Makefile LICENSE *.c *.h $(CURDIR)/$(DEST)/usr/src/facetimehd-$(VERSION)/
+	sed 's/#VERSION#/$(VERSION)/' debian/dkms.conf > $(DEST)/usr/src/facetimehd-$(VERSION)/dkms.conf
+	install -D -m755 debian/get-firmware $(DEST)/usr/lib/wildos-facetimehd/get-firmware

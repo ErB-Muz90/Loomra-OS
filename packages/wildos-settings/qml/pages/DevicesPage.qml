@@ -15,6 +15,13 @@ PageScroll {
     property bool showAll: false
     property bool searchHandedOver: false
     readonly property int shortList: 7
+    // The camera's row changes once its driver is in or needs a restart.
+    readonly property bool cameraBusy: FaceTimeCamera.busy
+    onCameraBusyChanged: {
+        if (!cameraBusy) {
+            Devices.scan();
+        }
+    }
 
     readonly property var usbQueues: Printers.printers.filter(p => /^(usb|ipp:\/\/localhost|ipps?:\/\/\[?::1)/.test(p.uri || ""))
 
@@ -84,6 +91,8 @@ PageScroll {
             if (!Devices.openBackup()) {
                 notice.show(qsTr("Backup isn't installed"), qsTr("Install it from the Store to copy your files to another drive."), true);
             }
+        } else if (row.action === "cameradriver") {
+            FaceTimeCamera.install();
         } else if (row.action === "restart") {
             Updates.restart();
         } else if (row.action === "allow") {
@@ -201,6 +210,8 @@ PageScroll {
                 }
             }
         }
+
+        FaceTimeCameraCard {}
 
         SectionTitle {
             Layout.topMargin: 4
