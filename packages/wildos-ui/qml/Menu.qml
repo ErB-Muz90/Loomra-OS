@@ -91,7 +91,10 @@ T.Menu {
         return w;
     }
 
-    implicitWidth: Math.max(minimumWidth, Math.min(maximumWidth, widest + leftPadding + rightPadding))
+    // Rounded up: a menu window is a whole number of pixels wide, and
+    // rounding down left the longest row half a pixel short, which cut it
+    // off with an ellipsis.
+    implicitWidth: Math.ceil(Math.max(minimumWidth, Math.min(maximumWidth, widest + leftPadding + rightPadding)))
     implicitHeight: Math.min(contentItem.implicitHeight + topPadding + bottomPadding, 640)
     padding: 6
     margins: 6

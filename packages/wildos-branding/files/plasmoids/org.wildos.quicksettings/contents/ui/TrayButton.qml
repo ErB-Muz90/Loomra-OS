@@ -49,8 +49,9 @@ MouseArea {
 
     // Which glyph a right click was meant for: the one under the pointer,
     // or in the padding and gaps the nearest one along the row, so every
-    // spot on the button still opens a menu.
-    function partAt(px: real, py: real): string {
+    // spot on the button still opens a menu. The centre is along the row,
+    // where the menu lines up.
+    function nearestPart(px: real, py: real): var {
         const parts = [["network", networkIcon]];
         if (volumeIcon.visible) {
             parts.push(["sound", volumeIcon]);
@@ -61,7 +62,7 @@ MouseArea {
         if (batteryLabel.visible) {
             parts.push(["battery", batteryLabel]);
         }
-        let best = "network";
+        let best = { name: "network", centre: vertical ? py : px };
         let bestDistance = Number.POSITIVE_INFINITY;
         for (const [name, item] of parts) {
             const at = item.mapToItem(button, 0, 0);
@@ -70,11 +71,15 @@ MouseArea {
             const pos = vertical ? py : px;
             const distance = pos < start ? start - pos : pos > start + length ? pos - start - length : 0;
             if (distance < bestDistance) {
-                best = name;
+                best = { name: name, centre: start + length / 2 };
                 bestDistance = distance;
             }
         }
         return best;
+    }
+
+    function partAt(px: real, py: real): string {
+        return nearestPart(px, py).name;
     }
 
     // Windows 11 gives each tray glyph its own right-click menu. Left click
@@ -147,17 +152,37 @@ MouseArea {
         return entries;
     }
 
-    // On a rail it opens beside the bar, level with the click.
+    // On a bar it sits 12 px above the taskbar, centred on the icon and
+    // kept 12 px inside the screen, so it is in the same place however
+    // often it is opened. On a rail it opens beside the bar, level with
+    // the icon.
     function openMenu(px: real, py: real): void {
-        menu.entries = menuEntries(partAt(px, py));
+        const part = nearestPart(px, py);
+        menu.entries = menuEntries(part.name);
+        // The rows of a menu that isn't showing are not laid out, so until
+        // they are, its height is the last menu's and it would open too
+        // high or too low.
+        menu.contentItem.forceLayout();
+        const width = menu.implicitWidth;
+        const height = menu.implicitHeight;
         if (vertical) {
-            const place = WildOS.TaskbarStyle.popupPosition(button, menu.implicitWidth, menu.implicitHeight, px, py);
+            const place = WildOS.TaskbarStyle.popupPosition(button, width, height, px, part.centre);
             menu.x = Math.round(place.x);
             menu.y = Math.round(place.y);
         } else {
+            // A menu pushed past the screen's edge is narrowed to fit,
+            // which cut its longest row short.
             const scene = button.mapToItem(null, 0, 0);
-            menu.x = Math.round(px - menu.implicitWidth / 2);
-            menu.y = Math.round(-scene.y - 12 - menu.implicitHeight);
+            const global = button.mapToGlobal(0, 0);
+            const screenLeft = button.Screen.virtualX + 12;
+            const screenRight = button.Screen.virtualX + button.Screen.width - 12;
+            const left = Math.max(screenLeft, Math.min(screenRight - width, global.x + part.centre - width / 2));
+            menu.x = Math.round(left - global.x);
+            // Bound to the height, so a menu that grows or shrinks once it
+            // shows keeps its foot above the taskbar instead of reaching
+            // over it.
+            const top = -scene.y - 12;
+            menu.y = Qt.binding(() => Math.round(top - menu.implicitHeight));
         }
         menu.open();
     }

@@ -1,3 +1,11 @@
+wildos-ui (0.1.70) trixie; urgency=medium
+
+  * Menus are wide enough for their longest row: it was sometimes half a
+    pixel short and cut off with an ellipsis, as Impostazioni di
+    alimentazione e batteria was in Italian (#276).
+
+ -- Wild OS Developers <dev@wildos.io>  Fri, 18 Dec 2026 14:26:32 +0000
+
 wildos-ui (0.1.69) trixie; urgency=medium
 
   * An app closed while maximised that stays running in the background

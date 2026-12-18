@@ -1,3 +1,12 @@
+wildos-branding (0.1.232) trixie; urgency=medium
+
+  * The taskbar's network, sound and battery menus open in the same place
+    every time, just above the taskbar and centred on the icon, instead of
+    higher or lower depending on the menu opened before, and stay inside
+    the screen (#276).
+
+ -- Wild OS Developers <dev@wildos.io>  Fri, 18 Dec 2026 14:26:32 +0000
+
 wildos-branding (0.1.231) trixie; urgency=medium
 
   * Text files open in the Text editor (KWrite) instead of Kate (#277).
