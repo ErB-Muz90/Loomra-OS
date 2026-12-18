@@ -1559,5 +1559,13 @@
             <source>Checking it against Microsoft's signature, %1%</source>
             <translation>Microsoft के हस्ताक्षर से जाँचा जा रहा है, %1%</translation>
         </message>
+        <message>
+            <source>One of Windows' setup steps was taking far too long, so setup skipped it and carried on.</source>
+            <translation>Windows सेटअप का एक चरण बहुत ज़्यादा समय ले रहा था, इसलिए सेटअप ने उसे छोड़ दिया और आगे बढ़ गया।</translation>
+        </message>
+        <message>
+            <source>Windows stopped partway through getting ready. Try again, and if it happens again, send it with Report a problem so we can put it right.</source>
+            <translation>Windows तैयार होते समय बीच में ही रुक गया। फिर कोशिश करें, और अगर ऐसा दोबारा हो, तो इसे समस्या की रिपोर्ट करें से भेजें ताकि हम इसे ठीक कर सकें।</translation>
+        </message>
     </context>
 </TS>

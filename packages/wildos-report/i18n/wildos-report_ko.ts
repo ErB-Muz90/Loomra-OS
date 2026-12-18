@@ -2,6 +2,56 @@
 <!DOCTYPE TS>
 <TS version="2.1" language="ko">
     <context>
+        <name>AttachCard</name>
+        <message>
+            <source>Attach your report</source>
+            <translation>보고서 첨부</translation>
+        </message>
+        <message>
+            <source>Your report isn't on issue #%1 yet</source>
+            <translation>보고서가 아직 이슈 #%1에 없습니다</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>닫기</translation>
+        </message>
+        <message>
+            <source>Drag it into a comment on the issue, so the logs can be looked at.</source>
+            <translation>이슈의 댓글로 끌어다 놓으세요. 그래야 로그를 확인할 수 있습니다.</translation>
+        </message>
+        <message>
+            <source>Drag it into the description box on GitHub, and wait for it to upload before you submit.</source>
+            <translation>GitHub의 설명 상자로 끌어다 놓고, 업로드가 끝난 후 제출하세요.</translation>
+        </message>
+        <message>
+            <source>Show in folder</source>
+            <translation>폴더에서 보기</translation>
+        </message>
+        <message>
+            <source>Open the issue</source>
+            <translation>이슈 열기</translation>
+        </message>
+        <message>
+            <source>It's attached</source>
+            <translation>첨부되었습니다</translation>
+        </message>
+    </context>
+    <context>
+        <name>AttachTiles</name>
+        <message>
+            <source>Drag this into a comment on the issue</source>
+            <translation>이슈의 댓글로 끌어다 놓기</translation>
+        </message>
+        <message>
+            <source>Drag this into the description box</source>
+            <translation>설명 상자로 끌어다 놓기</translation>
+        </message>
+        <message>
+            <source>Drag this in too, to play the video on the issue</source>
+            <translation>이것도 끌어다 놓으면 이슈에서 동영상을 재생할 수 있습니다</translation>
+        </message>
+    </context>
+    <context>
         <name>CrashNotify</name>
         <message>
             <source>The desktop</source>
@@ -26,6 +76,13 @@
         <message>
             <source>Report a problem</source>
             <translation>문제 보고</translation>
+        </message>
+    </context>
+    <context>
+        <name>FileTile</name>
+        <message>
+            <source>Dropped. Wait for GitHub to finish uploading it.</source>
+            <translation>놓았습니다. GitHub에서 업로드가 끝날 때까지 기다리세요.</translation>
         </message>
     </context>
     <context>
@@ -63,14 +120,6 @@
             <translation>GitHub에서 요청하면 로그인하세요.</translation>
         </message>
         <message>
-            <source>Drag %1 from your Downloads folder into the description box.</source>
-            <translation>다운로드 폴더에서 %1을(를) 설명 상자로 끌어다 놓으세요.</translation>
-        </message>
-        <message>
-            <source>Submit the issue.</source>
-            <translation>이슈를 제출하세요.</translation>
-        </message>
-        <message>
             <source>Show the report in its folder</source>
             <translation>폴더에서 보고서 표시</translation>
         </message>
@@ -99,12 +148,32 @@
             <translation>창 닫기</translation>
         </message>
         <message>
-            <source>To show the video on the issue, also drag %1 into the box.</source>
-            <translation>이슈에 동영상을 표시하려면 %1도 상자에 끌어다 놓으세요.</translation>
+            <source>Your report isn't on the issue yet</source>
+            <translation>보고서가 아직 이슈에 없습니다</translation>
         </message>
         <message>
-            <source>To show the videos on the issue, also drag %1 into the box.</source>
-            <translation>이슈에 동영상을 표시하려면 %1도 상자에 끌어다 놓으세요.</translation>
+            <source>Issue #%1 is up, but without the report, so the logs can't be looked at. Drag it into a comment on the issue:</source>
+            <translation>이슈 #%1이(가) 올라갔지만 보고서가 없어 로그를 확인할 수 없습니다. 이슈의 댓글로 끌어다 놓으세요.</translation>
+        </message>
+        <message>
+            <source>Drag the report below into the description box.</source>
+            <translation>아래 보고서를 설명 상자로 끌어다 놓으세요.</translation>
+        </message>
+        <message>
+            <source>Drag the report and the video below into the description box.</source>
+            <translation>아래 보고서와 동영상을 설명 상자로 끌어다 놓으세요.</translation>
+        </message>
+        <message>
+            <source>Once it has uploaded, submit the issue.</source>
+            <translation>업로드가 끝나면 이슈를 제출하세요.</translation>
+        </message>
+        <message>
+            <source>This window will say when the report is on the issue.</source>
+            <translation>보고서가 이슈에 올라가면 이 창에서 알려 드립니다.</translation>
+        </message>
+        <message>
+            <source>Open the issue</source>
+            <translation>이슈 열기</translation>
         </message>
     </context>
     <context>
@@ -829,6 +898,22 @@
         <message>
             <source>The video couldn't be read</source>
             <translation>동영상을 읽을 수 없습니다</translation>
+        </message>
+        <message>
+            <source>Your report isn't on issue #%1 yet</source>
+            <translation>보고서가 아직 이슈 #%1에 없습니다</translation>
+        </message>
+        <message>
+            <source>Drag %1 from your Downloads folder into a comment on the issue, so the logs can be looked at.</source>
+            <translation>다운로드 폴더의 %1을(를) 이슈의 댓글로 끌어다 놓으세요. 그래야 로그를 확인할 수 있습니다.</translation>
+        </message>
+        <message>
+            <source>Open the issue</source>
+            <translation>이슈 열기</translation>
+        </message>
+        <message>
+            <source>Show the file</source>
+            <translation>파일 보기</translation>
         </message>
     </context>
     <context>

@@ -430,6 +430,18 @@
             <source>Close</source>
             <translation>閉じる</translation>
         </message>
+        <message>
+            <source>Mute reading</source>
+            <translation>読み上げをミュート</translation>
+        </message>
+        <message>
+            <source>Unmute reading</source>
+            <translation>読み上げのミュートを解除</translation>
+        </message>
+        <message>
+            <source>Reading volume</source>
+            <translation>読み上げの音量</translation>
+        </message>
     </context>
     <context>
         <name>RecentRow</name>

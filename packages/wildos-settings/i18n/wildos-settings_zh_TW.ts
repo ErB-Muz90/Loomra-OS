@@ -21045,6 +21045,38 @@
             <source>The device was not forgotten</source>
             <translation>未移除該裝置</translation>
         </message>
+        <message>
+            <source>Nothing was changed</source>
+            <translation>沒有變更任何內容</translation>
+        </message>
+        <message>
+            <source>The password was not given.</source>
+            <translation>未提供密碼。</translation>
+        </message>
+        <message>
+            <source>Thunderbolt didn't start</source>
+            <translation>Thunderbolt 未能啟動</translation>
+        </message>
+        <message>
+            <source>It will be on after a restart.</source>
+            <translation>重新啟動後將會開啟。</translation>
+        </message>
+        <message>
+            <source>Thunderbolt is still in use</source>
+            <translation>Thunderbolt 仍在使用中</translation>
+        </message>
+        <message>
+            <source>It will be off after a restart.</source>
+            <translation>重新啟動後將會關閉。</translation>
+        </message>
+        <message>
+            <source>Thunderbolt wasn't turned on</source>
+            <translation>無法開啟 Thunderbolt</translation>
+        </message>
+        <message>
+            <source>Thunderbolt wasn't turned off</source>
+            <translation>無法關閉 Thunderbolt</translation>
+        </message>
     </context>
     <context>
         <name>ThunderboltPage</name>
@@ -21115,6 +21147,34 @@
         <message>
             <source>Plug in a dock or other Thunderbolt device and it appears here.</source>
             <translation>插入擴充座或其他 Thunderbolt 裝置後，它就會顯示在這裡。</translation>
+        </message>
+        <message>
+            <source>Thunderbolt and USB4</source>
+            <translation>Thunderbolt 與 USB4</translation>
+        </message>
+        <message>
+            <source>Turning off</source>
+            <translation>正在關閉</translation>
+        </message>
+        <message>
+            <source>Turning on</source>
+            <translation>正在開啟</translation>
+        </message>
+        <message>
+            <source>Docks, drives, screens and graphics cards on Thunderbolt and USB4 work. Any that need your OK are listed below.</source>
+            <translation>透過 Thunderbolt 與 USB4 連接的擴充座、磁碟機、螢幕和顯示卡都能使用。需要你允許的裝置會列在下方。</translation>
+        </message>
+        <message>
+            <source>Off, so only USB devices and screens work on these ports. Turn it on to use docks, fast drives and other Thunderbolt or USB4 devices.</source>
+            <translation>已關閉，因此這些連接埠只能使用 USB 裝置和螢幕。開啟後即可使用擴充座、高速磁碟機及其他 Thunderbolt 或 USB4 裝置。</translation>
+        </message>
+        <message>
+            <source>On</source>
+            <translation>開</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <translation>關</translation>
         </message>
     </context>
     <context>

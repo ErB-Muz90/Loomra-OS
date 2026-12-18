@@ -1559,5 +1559,13 @@
             <source>Checking it against Microsoft's signature, %1%</source>
             <translation>S'està comprovant amb la signatura de Microsoft, %1%</translation>
         </message>
+        <message>
+            <source>One of Windows' setup steps was taking far too long, so setup skipped it and carried on.</source>
+            <translation>Un dels passos de la instal·lació del Windows trigava massa, així que la configuració se l'ha saltat i ha continuat.</translation>
+        </message>
+        <message>
+            <source>Windows stopped partway through getting ready. Try again, and if it happens again, send it with Report a problem so we can put it right.</source>
+            <translation>El Windows s'ha aturat a mitja preparació. Torna-ho a provar i, si torna a passar, envia-ho amb Informa d'un problema perquè ho puguem arreglar.</translation>
+        </message>
     </context>
 </TS>

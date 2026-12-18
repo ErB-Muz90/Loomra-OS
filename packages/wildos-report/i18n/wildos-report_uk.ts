@@ -2,6 +2,56 @@
 <!DOCTYPE TS>
 <TS version="2.1" language="uk">
     <context>
+        <name>AttachCard</name>
+        <message>
+            <source>Attach your report</source>
+            <translation>Додайте звіт</translation>
+        </message>
+        <message>
+            <source>Your report isn't on issue #%1 yet</source>
+            <translation>Вашого звіту ще немає в записі #%1</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>Закрити</translation>
+        </message>
+        <message>
+            <source>Drag it into a comment on the issue, so the logs can be looked at.</source>
+            <translation>Перетягніть його в коментар до запису, щоб журнали можна було переглянути.</translation>
+        </message>
+        <message>
+            <source>Drag it into the description box on GitHub, and wait for it to upload before you submit.</source>
+            <translation>Перетягніть його в поле опису на GitHub і зачекайте, доки він завантажиться, перш ніж надсилати.</translation>
+        </message>
+        <message>
+            <source>Show in folder</source>
+            <translation>Показати в папці</translation>
+        </message>
+        <message>
+            <source>Open the issue</source>
+            <translation>Відкрити запис</translation>
+        </message>
+        <message>
+            <source>It's attached</source>
+            <translation>Звіт додано</translation>
+        </message>
+    </context>
+    <context>
+        <name>AttachTiles</name>
+        <message>
+            <source>Drag this into a comment on the issue</source>
+            <translation>Перетягніть це в коментар до запису</translation>
+        </message>
+        <message>
+            <source>Drag this into the description box</source>
+            <translation>Перетягніть це в поле опису</translation>
+        </message>
+        <message>
+            <source>Drag this in too, to play the video on the issue</source>
+            <translation>Перетягніть і це, щоб відео відтворювалося в записі</translation>
+        </message>
+    </context>
+    <context>
         <name>CrashNotify</name>
         <message>
             <source>The desktop</source>
@@ -26,6 +76,13 @@
         <message>
             <source>Report a problem</source>
             <translation>Повідомити про проблему</translation>
+        </message>
+    </context>
+    <context>
+        <name>FileTile</name>
+        <message>
+            <source>Dropped. Wait for GitHub to finish uploading it.</source>
+            <translation>Перетягнуто. Зачекайте, доки GitHub завершить завантаження.</translation>
         </message>
     </context>
     <context>
@@ -63,14 +120,6 @@
             <translation>Увійдіть до GitHub, якщо буде запропоновано.</translation>
         </message>
         <message>
-            <source>Drag %1 from your Downloads folder into the description box.</source>
-            <translation>Перетягніть %1 зі своєї папки «Завантаження» в поле опису.</translation>
-        </message>
-        <message>
-            <source>Submit the issue.</source>
-            <translation>Надішліть запис.</translation>
-        </message>
-        <message>
             <source>Show the report in its folder</source>
             <translation>Показати звіт у його папці</translation>
         </message>
@@ -99,12 +148,32 @@
             <translation>Закрити вікно</translation>
         </message>
         <message>
-            <source>To show the video on the issue, also drag %1 into the box.</source>
-            <translation>Щоб відео з'явилося в записі, також перетягніть %1 у поле.</translation>
+            <source>Your report isn't on the issue yet</source>
+            <translation>Вашого звіту ще немає в записі</translation>
         </message>
         <message>
-            <source>To show the videos on the issue, also drag %1 into the box.</source>
-            <translation>Щоб відео з'явилися в записі, також перетягніть %1 у поле.</translation>
+            <source>Issue #%1 is up, but without the report, so the logs can't be looked at. Drag it into a comment on the issue:</source>
+            <translation>Запис #%1 опубліковано, але без звіту, тому журнали не можна переглянути. Перетягніть його в коментар до запису:</translation>
+        </message>
+        <message>
+            <source>Drag the report below into the description box.</source>
+            <translation>Перетягніть звіт нижче в поле опису.</translation>
+        </message>
+        <message>
+            <source>Drag the report and the video below into the description box.</source>
+            <translation>Перетягніть звіт і відео нижче в поле опису.</translation>
+        </message>
+        <message>
+            <source>Once it has uploaded, submit the issue.</source>
+            <translation>Коли завантаження завершиться, надішліть запис.</translation>
+        </message>
+        <message>
+            <source>This window will say when the report is on the issue.</source>
+            <translation>У цьому вікні буде повідомлено, коли звіт з'явиться в записі.</translation>
+        </message>
+        <message>
+            <source>Open the issue</source>
+            <translation>Відкрити запис</translation>
         </message>
     </context>
     <context>
@@ -829,6 +898,22 @@
         <message>
             <source>The video couldn't be read</source>
             <translation>Не вдалося прочитати відео</translation>
+        </message>
+        <message>
+            <source>Your report isn't on issue #%1 yet</source>
+            <translation>Вашого звіту ще немає в записі #%1</translation>
+        </message>
+        <message>
+            <source>Drag %1 from your Downloads folder into a comment on the issue, so the logs can be looked at.</source>
+            <translation>Перетягніть %1 з папки «Завантаження» в коментар до запису, щоб журнали можна було переглянути.</translation>
+        </message>
+        <message>
+            <source>Open the issue</source>
+            <translation>Відкрити запис</translation>
+        </message>
+        <message>
+            <source>Show the file</source>
+            <translation>Показати файл</translation>
         </message>
     </context>
     <context>

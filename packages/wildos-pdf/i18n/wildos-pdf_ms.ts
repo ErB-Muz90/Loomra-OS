@@ -430,6 +430,18 @@
             <source>Close</source>
             <translation>Tutup</translation>
         </message>
+        <message>
+            <source>Mute reading</source>
+            <translation>Bisukan bacaan</translation>
+        </message>
+        <message>
+            <source>Unmute reading</source>
+            <translation>Nyahbisu bacaan</translation>
+        </message>
+        <message>
+            <source>Reading volume</source>
+            <translation>Kelantangan bacaan</translation>
+        </message>
     </context>
     <context>
         <name>RecentRow</name>

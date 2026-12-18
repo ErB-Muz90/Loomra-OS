@@ -430,6 +430,18 @@
             <source>Close</source>
             <translation>Lukk</translation>
         </message>
+        <message>
+            <source>Mute reading</source>
+            <translation>Slå av lyden for opplesingen</translation>
+        </message>
+        <message>
+            <source>Unmute reading</source>
+            <translation>Slå på lyden for opplesingen</translation>
+        </message>
+        <message>
+            <source>Reading volume</source>
+            <translation>Volum for opplesing</translation>
+        </message>
     </context>
     <context>
         <name>RecentRow</name>

@@ -1559,5 +1559,13 @@
             <source>Checking it against Microsoft's signature, %1%</source>
             <translation>Đang kiểm tra với chữ ký của Microsoft, %1%</translation>
         </message>
+        <message>
+            <source>One of Windows' setup steps was taking far too long, so setup skipped it and carried on.</source>
+            <translation>Một bước thiết lập của Windows mất quá nhiều thời gian, nên quá trình thiết lập đã bỏ qua bước đó và tiếp tục.</translation>
+        </message>
+        <message>
+            <source>Windows stopped partway through getting ready. Try again, and if it happens again, send it with Report a problem so we can put it right.</source>
+            <translation>Windows đã dừng giữa chừng khi đang chuẩn bị. Hãy thử lại, và nếu vẫn xảy ra, hãy gửi qua Báo cáo sự cố để chúng tôi khắc phục.</translation>
+        </message>
     </context>
 </TS>

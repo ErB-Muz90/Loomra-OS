@@ -2,6 +2,56 @@
 <!DOCTYPE TS>
 <TS version="2.1" language="zh_CN">
     <context>
+        <name>AttachCard</name>
+        <message>
+            <source>Attach your report</source>
+            <translation>附加你的报告</translation>
+        </message>
+        <message>
+            <source>Your report isn't on issue #%1 yet</source>
+            <translation>你的报告还不在问题 #%1 中</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>关闭</translation>
+        </message>
+        <message>
+            <source>Drag it into a comment on the issue, so the logs can be looked at.</source>
+            <translation>将它拖到问题的评论中，以便查看日志。</translation>
+        </message>
+        <message>
+            <source>Drag it into the description box on GitHub, and wait for it to upload before you submit.</source>
+            <translation>将它拖到 GitHub 上的描述框中，等上传完成后再提交。</translation>
+        </message>
+        <message>
+            <source>Show in folder</source>
+            <translation>在文件夹中显示</translation>
+        </message>
+        <message>
+            <source>Open the issue</source>
+            <translation>打开问题</translation>
+        </message>
+        <message>
+            <source>It's attached</source>
+            <translation>已附加</translation>
+        </message>
+    </context>
+    <context>
+        <name>AttachTiles</name>
+        <message>
+            <source>Drag this into a comment on the issue</source>
+            <translation>将此拖到问题的评论中</translation>
+        </message>
+        <message>
+            <source>Drag this into the description box</source>
+            <translation>将此拖到描述框中</translation>
+        </message>
+        <message>
+            <source>Drag this in too, to play the video on the issue</source>
+            <translation>也将此拖进去，以便在问题中播放视频</translation>
+        </message>
+    </context>
+    <context>
         <name>CrashNotify</name>
         <message>
             <source>The desktop</source>
@@ -26,6 +76,13 @@
         <message>
             <source>Report a problem</source>
             <translation>报告问题</translation>
+        </message>
+    </context>
+    <context>
+        <name>FileTile</name>
+        <message>
+            <source>Dropped. Wait for GitHub to finish uploading it.</source>
+            <translation>已放下。请等待 GitHub 上传完成。</translation>
         </message>
     </context>
     <context>
@@ -63,14 +120,6 @@
             <translation>如果要求，请登录 GitHub。</translation>
         </message>
         <message>
-            <source>Drag %1 from your Downloads folder into the description box.</source>
-            <translation>将 %1 从“下载”文件夹拖到描述框中。</translation>
-        </message>
-        <message>
-            <source>Submit the issue.</source>
-            <translation>提交问题。</translation>
-        </message>
-        <message>
             <source>Show the report in its folder</source>
             <translation>在文件夹中显示报告</translation>
         </message>
@@ -99,12 +148,32 @@
             <translation>关闭窗口</translation>
         </message>
         <message>
-            <source>To show the video on the issue, also drag %1 into the box.</source>
-            <translation>若要在问题中显示视频，请同时将 %1 拖到框中。</translation>
+            <source>Your report isn't on the issue yet</source>
+            <translation>你的报告还不在问题中</translation>
         </message>
         <message>
-            <source>To show the videos on the issue, also drag %1 into the box.</source>
-            <translation>若要在问题中显示视频，请同时将 %1 拖到框中。</translation>
+            <source>Issue #%1 is up, but without the report, so the logs can't be looked at. Drag it into a comment on the issue:</source>
+            <translation>问题 #%1 已提交，但没有附带报告，因此无法查看日志。请将报告拖到问题的评论中：</translation>
+        </message>
+        <message>
+            <source>Drag the report below into the description box.</source>
+            <translation>将下方的报告拖到描述框中。</translation>
+        </message>
+        <message>
+            <source>Drag the report and the video below into the description box.</source>
+            <translation>将下方的报告和视频拖到描述框中。</translation>
+        </message>
+        <message>
+            <source>Once it has uploaded, submit the issue.</source>
+            <translation>上传完成后，提交问题。</translation>
+        </message>
+        <message>
+            <source>This window will say when the report is on the issue.</source>
+            <translation>报告附加到问题后，此窗口会通知你。</translation>
+        </message>
+        <message>
+            <source>Open the issue</source>
+            <translation>打开问题</translation>
         </message>
     </context>
     <context>
@@ -829,6 +898,22 @@
         <message>
             <source>The video couldn't be read</source>
             <translation>无法读取该视频</translation>
+        </message>
+        <message>
+            <source>Your report isn't on issue #%1 yet</source>
+            <translation>你的报告还不在问题 #%1 中</translation>
+        </message>
+        <message>
+            <source>Drag %1 from your Downloads folder into a comment on the issue, so the logs can be looked at.</source>
+            <translation>将“下载”文件夹中的 %1 拖到问题的评论中，以便查看日志。</translation>
+        </message>
+        <message>
+            <source>Open the issue</source>
+            <translation>打开问题</translation>
+        </message>
+        <message>
+            <source>Show the file</source>
+            <translation>显示文件</translation>
         </message>
     </context>
     <context>

@@ -1559,5 +1559,13 @@
             <source>Checking it against Microsoft's signature, %1%</source>
             <translation>جارٍ فحصه مقابل توقيع Microsoft، %1%</translation>
         </message>
+        <message>
+            <source>One of Windows' setup steps was taking far too long, so setup skipped it and carried on.</source>
+            <translation>استغرقت إحدى خطوات إعداد Windows وقتًا أطول بكثير من اللازم، لذا تخطاها الإعداد وتابع.</translation>
+        </message>
+        <message>
+            <source>Windows stopped partway through getting ready. Try again, and if it happens again, send it with Report a problem so we can put it right.</source>
+            <translation>توقف Windows في منتصف التجهيز. حاول مرة أخرى، وإذا تكرر ذلك، فأرسله عبر «الإبلاغ عن مشكلة» لنتمكن من إصلاحه.</translation>
+        </message>
     </context>
 </TS>

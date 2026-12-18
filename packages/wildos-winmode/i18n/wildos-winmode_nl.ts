@@ -1559,5 +1559,13 @@
             <source>Checking it against Microsoft's signature, %1%</source>
             <translation>Controleren aan de hand van de handtekening van Microsoft, %1%</translation>
         </message>
+        <message>
+            <source>One of Windows' setup steps was taking far too long, so setup skipped it and carried on.</source>
+            <translation>Een van de installatiestappen van Windows duurde veel te lang, dus het instellen heeft die overgeslagen en is verdergegaan.</translation>
+        </message>
+        <message>
+            <source>Windows stopped partway through getting ready. Try again, and if it happens again, send it with Report a problem so we can put it right.</source>
+            <translation>Windows is halverwege het voorbereiden gestopt. Probeer het opnieuw, en als het weer gebeurt, stuur het dan in met Probleem melden, zodat we het kunnen oplossen.</translation>
+        </message>
     </context>
 </TS>

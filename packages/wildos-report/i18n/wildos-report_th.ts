@@ -2,6 +2,56 @@
 <!DOCTYPE TS>
 <TS version="2.1" language="th">
     <context>
+        <name>AttachCard</name>
+        <message>
+            <source>Attach your report</source>
+            <translation>แนบรายงานของคุณ</translation>
+        </message>
+        <message>
+            <source>Your report isn't on issue #%1 yet</source>
+            <translation>รายงานของคุณยังไม่อยู่ในปัญหา #%1</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>ปิด</translation>
+        </message>
+        <message>
+            <source>Drag it into a comment on the issue, so the logs can be looked at.</source>
+            <translation>ลากไปวางในความคิดเห็นของปัญหา เพื่อให้ตรวจดูบันทึกได้</translation>
+        </message>
+        <message>
+            <source>Drag it into the description box on GitHub, and wait for it to upload before you submit.</source>
+            <translation>ลากไปวางในช่องคำอธิบายบน GitHub แล้วรอให้อัปโหลดเสร็จก่อนส่ง</translation>
+        </message>
+        <message>
+            <source>Show in folder</source>
+            <translation>แสดงในโฟลเดอร์</translation>
+        </message>
+        <message>
+            <source>Open the issue</source>
+            <translation>เปิดปัญหา</translation>
+        </message>
+        <message>
+            <source>It's attached</source>
+            <translation>แนบแล้ว</translation>
+        </message>
+    </context>
+    <context>
+        <name>AttachTiles</name>
+        <message>
+            <source>Drag this into a comment on the issue</source>
+            <translation>ลากไปวางในความคิดเห็นของปัญหา</translation>
+        </message>
+        <message>
+            <source>Drag this into the description box</source>
+            <translation>ลากไปวางในช่องคำอธิบาย</translation>
+        </message>
+        <message>
+            <source>Drag this in too, to play the video on the issue</source>
+            <translation>ลากไปวางด้วย เพื่อเล่นวิดีโอในปัญหา</translation>
+        </message>
+    </context>
+    <context>
         <name>CrashNotify</name>
         <message>
             <source>The desktop</source>
@@ -26,6 +76,13 @@
         <message>
             <source>Report a problem</source>
             <translation>รายงานปัญหา</translation>
+        </message>
+    </context>
+    <context>
+        <name>FileTile</name>
+        <message>
+            <source>Dropped. Wait for GitHub to finish uploading it.</source>
+            <translation>วางแล้ว รอให้ GitHub อัปโหลดให้เสร็จ</translation>
         </message>
     </context>
     <context>
@@ -63,14 +120,6 @@
             <translation>ลงชื่อเข้าใช้ GitHub หากมีการถาม</translation>
         </message>
         <message>
-            <source>Drag %1 from your Downloads folder into the description box.</source>
-            <translation>ลาก %1 จากโฟลเดอร์ดาวน์โหลดของคุณไปวางในช่องคำอธิบาย</translation>
-        </message>
-        <message>
-            <source>Submit the issue.</source>
-            <translation>ส่งปัญหา</translation>
-        </message>
-        <message>
             <source>Show the report in its folder</source>
             <translation>แสดงรายงานในโฟลเดอร์</translation>
         </message>
@@ -99,12 +148,32 @@
             <translation>ปิดหน้าต่าง</translation>
         </message>
         <message>
-            <source>To show the video on the issue, also drag %1 into the box.</source>
-            <translation>หากต้องการแสดงวิดีโอในปัญหา ให้ลาก %1 ไปวางในกล่องด้วย</translation>
+            <source>Your report isn't on the issue yet</source>
+            <translation>รายงานของคุณยังไม่อยู่ในปัญหา</translation>
         </message>
         <message>
-            <source>To show the videos on the issue, also drag %1 into the box.</source>
-            <translation>หากต้องการแสดงวิดีโอทั้งหมดในปัญหา ให้ลาก %1 ไปวางในกล่องด้วย</translation>
+            <source>Issue #%1 is up, but without the report, so the logs can't be looked at. Drag it into a comment on the issue:</source>
+            <translation>ปัญหา #%1 ขึ้นแล้ว แต่ไม่มีรายงาน จึงตรวจดูบันทึกไม่ได้ ลากรายงานไปวางในความคิดเห็นของปัญหา:</translation>
+        </message>
+        <message>
+            <source>Drag the report below into the description box.</source>
+            <translation>ลากรายงานด้านล่างไปวางในช่องคำอธิบาย</translation>
+        </message>
+        <message>
+            <source>Drag the report and the video below into the description box.</source>
+            <translation>ลากรายงานและวิดีโอด้านล่างไปวางในช่องคำอธิบาย</translation>
+        </message>
+        <message>
+            <source>Once it has uploaded, submit the issue.</source>
+            <translation>เมื่ออัปโหลดเสร็จแล้ว ให้ส่งปัญหา</translation>
+        </message>
+        <message>
+            <source>This window will say when the report is on the issue.</source>
+            <translation>หน้าต่างนี้จะบอกเมื่อรายงานอยู่ในปัญหาแล้ว</translation>
+        </message>
+        <message>
+            <source>Open the issue</source>
+            <translation>เปิดปัญหา</translation>
         </message>
     </context>
     <context>
@@ -829,6 +898,22 @@
         <message>
             <source>The video couldn't be read</source>
             <translation>ไม่สามารถอ่านวิดีโอได้</translation>
+        </message>
+        <message>
+            <source>Your report isn't on issue #%1 yet</source>
+            <translation>รายงานของคุณยังไม่อยู่ในปัญหา #%1</translation>
+        </message>
+        <message>
+            <source>Drag %1 from your Downloads folder into a comment on the issue, so the logs can be looked at.</source>
+            <translation>ลาก %1 จากโฟลเดอร์ดาวน์โหลดไปวางในความคิดเห็นของปัญหา เพื่อให้ตรวจดูบันทึกได้</translation>
+        </message>
+        <message>
+            <source>Open the issue</source>
+            <translation>เปิดปัญหา</translation>
+        </message>
+        <message>
+            <source>Show the file</source>
+            <translation>แสดงไฟล์</translation>
         </message>
     </context>
     <context>

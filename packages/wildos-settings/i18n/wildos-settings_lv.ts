@@ -21071,6 +21071,38 @@
             <source>The device was not forgotten</source>
             <translation>Ierīce netika aizmirsta</translation>
         </message>
+        <message>
+            <source>Nothing was changed</source>
+            <translation>Nekas netika mainīts</translation>
+        </message>
+        <message>
+            <source>The password was not given.</source>
+            <translation>Parole netika ievadīta.</translation>
+        </message>
+        <message>
+            <source>Thunderbolt didn't start</source>
+            <translation>Thunderbolt netika startēts</translation>
+        </message>
+        <message>
+            <source>It will be on after a restart.</source>
+            <translation>Tas būs ieslēgts pēc restartēšanas.</translation>
+        </message>
+        <message>
+            <source>Thunderbolt is still in use</source>
+            <translation>Thunderbolt joprojām tiek izmantots</translation>
+        </message>
+        <message>
+            <source>It will be off after a restart.</source>
+            <translation>Tas būs izslēgts pēc restartēšanas.</translation>
+        </message>
+        <message>
+            <source>Thunderbolt wasn't turned on</source>
+            <translation>Thunderbolt netika ieslēgts</translation>
+        </message>
+        <message>
+            <source>Thunderbolt wasn't turned off</source>
+            <translation>Thunderbolt netika izslēgts</translation>
+        </message>
     </context>
     <context>
         <name>ThunderboltPage</name>
@@ -21141,6 +21173,34 @@
         <message>
             <source>Plug in a dock or other Thunderbolt device and it appears here.</source>
             <translation>Pievienojiet dokstaciju vai citu Thunderbolt ierīci, un tā parādīsies šeit.</translation>
+        </message>
+        <message>
+            <source>Thunderbolt and USB4</source>
+            <translation>Thunderbolt un USB4</translation>
+        </message>
+        <message>
+            <source>Turning off</source>
+            <translation>Notiek izslēgšana</translation>
+        </message>
+        <message>
+            <source>Turning on</source>
+            <translation>Notiek ieslēgšana</translation>
+        </message>
+        <message>
+            <source>Docks, drives, screens and graphics cards on Thunderbolt and USB4 work. Any that need your OK are listed below.</source>
+            <translation>Ar Thunderbolt un USB4 pievienotas dokstacijas, diskdziņi, ekrāni un grafiskās kartes darbojas. Tās, kurām nepieciešama jūsu atļauja, ir norādītas tālāk.</translation>
+        </message>
+        <message>
+            <source>Off, so only USB devices and screens work on these ports. Turn it on to use docks, fast drives and other Thunderbolt or USB4 devices.</source>
+            <translation>Izslēgts, tāpēc šajos portos darbojas tikai USB ierīces un ekrāni. Ieslēdziet to, lai izmantotu dokstacijas, ātrus diskdziņus un citas Thunderbolt vai USB4 ierīces.</translation>
+        </message>
+        <message>
+            <source>On</source>
+            <translation>Ieslēgts</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <translation>Izslēgts</translation>
         </message>
     </context>
     <context>

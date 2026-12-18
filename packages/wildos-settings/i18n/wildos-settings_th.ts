@@ -21045,6 +21045,38 @@
             <source>The device was not forgotten</source>
             <translation>ไม่ได้ลืมอุปกรณ์</translation>
         </message>
+        <message>
+            <source>Nothing was changed</source>
+            <translation>ไม่มีการเปลี่ยนแปลง</translation>
+        </message>
+        <message>
+            <source>The password was not given.</source>
+            <translation>ไม่ได้ป้อนรหัสผ่าน</translation>
+        </message>
+        <message>
+            <source>Thunderbolt didn't start</source>
+            <translation>Thunderbolt ไม่เริ่มทำงาน</translation>
+        </message>
+        <message>
+            <source>It will be on after a restart.</source>
+            <translation>จะเปิดหลังจากรีสตาร์ต</translation>
+        </message>
+        <message>
+            <source>Thunderbolt is still in use</source>
+            <translation>Thunderbolt ยังใช้งานอยู่</translation>
+        </message>
+        <message>
+            <source>It will be off after a restart.</source>
+            <translation>จะปิดหลังจากรีสตาร์ต</translation>
+        </message>
+        <message>
+            <source>Thunderbolt wasn't turned on</source>
+            <translation>เปิด Thunderbolt ไม่สำเร็จ</translation>
+        </message>
+        <message>
+            <source>Thunderbolt wasn't turned off</source>
+            <translation>ปิด Thunderbolt ไม่สำเร็จ</translation>
+        </message>
     </context>
     <context>
         <name>ThunderboltPage</name>
@@ -21115,6 +21147,34 @@
         <message>
             <source>Plug in a dock or other Thunderbolt device and it appears here.</source>
             <translation>เสียบด็อกหรืออุปกรณ์ Thunderbolt อื่น แล้วจะแสดงที่นี่</translation>
+        </message>
+        <message>
+            <source>Thunderbolt and USB4</source>
+            <translation>Thunderbolt และ USB4</translation>
+        </message>
+        <message>
+            <source>Turning off</source>
+            <translation>กำลังปิด</translation>
+        </message>
+        <message>
+            <source>Turning on</source>
+            <translation>กำลังเปิด</translation>
+        </message>
+        <message>
+            <source>Docks, drives, screens and graphics cards on Thunderbolt and USB4 work. Any that need your OK are listed below.</source>
+            <translation>ด็อก ไดรฟ์ หน้าจอ และการ์ดกราฟิกบน Thunderbolt และ USB4 ใช้งานได้ อุปกรณ์ที่ต้องได้รับการอนุญาตจากคุณจะแสดงอยู่ด้านล่าง</translation>
+        </message>
+        <message>
+            <source>Off, so only USB devices and screens work on these ports. Turn it on to use docks, fast drives and other Thunderbolt or USB4 devices.</source>
+            <translation>ปิดอยู่ พอร์ตเหล่านี้จึงใช้ได้เฉพาะอุปกรณ์ USB และหน้าจอ เปิดเพื่อใช้ด็อก ไดรฟ์ความเร็วสูง และอุปกรณ์ Thunderbolt หรือ USB4 อื่นๆ</translation>
+        </message>
+        <message>
+            <source>On</source>
+            <translation>เปิด</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <translation>ปิด</translation>
         </message>
     </context>
     <context>

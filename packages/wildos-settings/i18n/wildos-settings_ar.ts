@@ -21110,6 +21110,38 @@
             <source>The device was not forgotten</source>
             <translation>لم يتم حذف الجهاز من الذاكرة</translation>
         </message>
+        <message>
+            <source>Nothing was changed</source>
+            <translation>لم يتغير شيء</translation>
+        </message>
+        <message>
+            <source>The password was not given.</source>
+            <translation>لم يتم إدخال كلمة المرور.</translation>
+        </message>
+        <message>
+            <source>Thunderbolt didn't start</source>
+            <translation>لم يبدأ Thunderbolt</translation>
+        </message>
+        <message>
+            <source>It will be on after a restart.</source>
+            <translation>سيتم تشغيله بعد إعادة التشغيل.</translation>
+        </message>
+        <message>
+            <source>Thunderbolt is still in use</source>
+            <translation>لا يزال Thunderbolt قيد الاستخدام</translation>
+        </message>
+        <message>
+            <source>It will be off after a restart.</source>
+            <translation>سيتم إيقاف تشغيله بعد إعادة التشغيل.</translation>
+        </message>
+        <message>
+            <source>Thunderbolt wasn't turned on</source>
+            <translation>لم يتم تشغيل Thunderbolt</translation>
+        </message>
+        <message>
+            <source>Thunderbolt wasn't turned off</source>
+            <translation>لم يتم إيقاف تشغيل Thunderbolt</translation>
+        </message>
     </context>
     <context>
         <name>ThunderboltPage</name>
@@ -21180,6 +21212,34 @@
         <message>
             <source>Plug in a dock or other Thunderbolt device and it appears here.</source>
             <translation>وصّل قاعدة إرساء أو جهاز Thunderbolt آخر وسيظهر هنا.</translation>
+        </message>
+        <message>
+            <source>Thunderbolt and USB4</source>
+            <translation>Thunderbolt وUSB4</translation>
+        </message>
+        <message>
+            <source>Turning off</source>
+            <translation>جارٍ إيقاف التشغيل</translation>
+        </message>
+        <message>
+            <source>Turning on</source>
+            <translation>جارٍ التشغيل</translation>
+        </message>
+        <message>
+            <source>Docks, drives, screens and graphics cards on Thunderbolt and USB4 work. Any that need your OK are listed below.</source>
+            <translation>تعمل محطات الإرساء ومحركات الأقراص والشاشات وبطاقات الرسومات المتصلة عبر Thunderbolt وUSB4. وتظهر أدناه الأجهزة التي تحتاج إلى موافقتك.</translation>
+        </message>
+        <message>
+            <source>Off, so only USB devices and screens work on these ports. Turn it on to use docks, fast drives and other Thunderbolt or USB4 devices.</source>
+            <translation>متوقف، لذا لا تعمل على هذه المنافذ إلا أجهزة USB والشاشات. شغّله لاستخدام محطات الإرساء ومحركات الأقراص السريعة وأجهزة Thunderbolt أو USB4 الأخرى.</translation>
+        </message>
+        <message>
+            <source>On</source>
+            <translation>تشغيل</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <translation>إيقاف</translation>
         </message>
     </context>
     <context>

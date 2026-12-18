@@ -1559,5 +1559,13 @@
             <source>Checking it against Microsoft's signature, %1%</source>
             <translation>Memeriksanya dengan tanda tangan Microsoft, %1%</translation>
         </message>
+        <message>
+            <source>One of Windows' setup steps was taking far too long, so setup skipped it and carried on.</source>
+            <translation>Salah satu langkah penyiapan Windows berjalan terlalu lama, jadi penyiapan melewatinya dan melanjutkan.</translation>
+        </message>
+        <message>
+            <source>Windows stopped partway through getting ready. Try again, and if it happens again, send it with Report a problem so we can put it right.</source>
+            <translation>Windows berhenti di tengah proses bersiap. Coba lagi, dan jika terjadi lagi, kirimkan dengan Laporkan masalah agar kami dapat memperbaikinya.</translation>
+        </message>
     </context>
 </TS>

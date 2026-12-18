@@ -2,6 +2,56 @@
 <!DOCTYPE TS>
 <TS version="2.1" language="el">
     <context>
+        <name>AttachCard</name>
+        <message>
+            <source>Attach your report</source>
+            <translation>Επισυνάψτε την αναφορά σας</translation>
+        </message>
+        <message>
+            <source>Your report isn't on issue #%1 yet</source>
+            <translation>Η αναφορά σας δεν βρίσκεται ακόμη στο ζήτημα #%1</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>Κλείσιμο</translation>
+        </message>
+        <message>
+            <source>Drag it into a comment on the issue, so the logs can be looked at.</source>
+            <translation>Σύρετέ την σε ένα σχόλιο στο ζήτημα, ώστε να μπορούν να εξεταστούν τα αρχεία καταγραφής.</translation>
+        </message>
+        <message>
+            <source>Drag it into the description box on GitHub, and wait for it to upload before you submit.</source>
+            <translation>Σύρετέ την στο πλαίσιο περιγραφής στο GitHub και περιμένετε να ολοκληρωθεί η μεταφόρτωση πριν την υποβάλετε.</translation>
+        </message>
+        <message>
+            <source>Show in folder</source>
+            <translation>Εμφάνιση στο φάκελο</translation>
+        </message>
+        <message>
+            <source>Open the issue</source>
+            <translation>Άνοιγμα του ζητήματος</translation>
+        </message>
+        <message>
+            <source>It's attached</source>
+            <translation>Επισυνάφθηκε</translation>
+        </message>
+    </context>
+    <context>
+        <name>AttachTiles</name>
+        <message>
+            <source>Drag this into a comment on the issue</source>
+            <translation>Σύρετέ το σε ένα σχόλιο στο ζήτημα</translation>
+        </message>
+        <message>
+            <source>Drag this into the description box</source>
+            <translation>Σύρετέ το στο πλαίσιο περιγραφής</translation>
+        </message>
+        <message>
+            <source>Drag this in too, to play the video on the issue</source>
+            <translation>Σύρετε και αυτό, για να παίζει το βίντεο στο ζήτημα</translation>
+        </message>
+    </context>
+    <context>
         <name>CrashNotify</name>
         <message>
             <source>The desktop</source>
@@ -26,6 +76,13 @@
         <message>
             <source>Report a problem</source>
             <translation>Αναφορά προβλήματος</translation>
+        </message>
+    </context>
+    <context>
+        <name>FileTile</name>
+        <message>
+            <source>Dropped. Wait for GitHub to finish uploading it.</source>
+            <translation>Αποτέθηκε. Περιμένετε να ολοκληρώσει το GitHub τη μεταφόρτωση.</translation>
         </message>
     </context>
     <context>
@@ -63,14 +120,6 @@
             <translation>Συνδεθείτε στο GitHub αν σας ζητηθεί.</translation>
         </message>
         <message>
-            <source>Drag %1 from your Downloads folder into the description box.</source>
-            <translation>Σύρετε το %1 από τον φάκελο Λήψεις στο πλαίσιο της περιγραφής.</translation>
-        </message>
-        <message>
-            <source>Submit the issue.</source>
-            <translation>Υποβάλετε το ζήτημα.</translation>
-        </message>
-        <message>
             <source>Show the report in its folder</source>
             <translation>Εμφάνιση της αναφοράς στον φάκελό της</translation>
         </message>
@@ -99,12 +148,32 @@
             <translation>Κλείσιμο παραθύρου</translation>
         </message>
         <message>
-            <source>To show the video on the issue, also drag %1 into the box.</source>
-            <translation>Για να εμφανιστεί το βίντεο στο ζήτημα, σύρετε και το αρχείο %1 στο πλαίσιο.</translation>
+            <source>Your report isn't on the issue yet</source>
+            <translation>Η αναφορά σας δεν βρίσκεται ακόμη στο ζήτημα</translation>
         </message>
         <message>
-            <source>To show the videos on the issue, also drag %1 into the box.</source>
-            <translation>Για να εμφανιστούν τα βίντεο στο ζήτημα, σύρετε και το αρχείο %1 στο πλαίσιο.</translation>
+            <source>Issue #%1 is up, but without the report, so the logs can't be looked at. Drag it into a comment on the issue:</source>
+            <translation>Το ζήτημα #%1 δημοσιεύτηκε, αλλά χωρίς την αναφορά, οπότε δεν μπορούν να εξεταστούν τα αρχεία καταγραφής. Σύρετέ την σε ένα σχόλιο στο ζήτημα:</translation>
+        </message>
+        <message>
+            <source>Drag the report below into the description box.</source>
+            <translation>Σύρετε την παρακάτω αναφορά στο πλαίσιο περιγραφής.</translation>
+        </message>
+        <message>
+            <source>Drag the report and the video below into the description box.</source>
+            <translation>Σύρετε την παρακάτω αναφορά και το βίντεο στο πλαίσιο περιγραφής.</translation>
+        </message>
+        <message>
+            <source>Once it has uploaded, submit the issue.</source>
+            <translation>Μόλις ολοκληρωθεί η μεταφόρτωση, υποβάλετε το ζήτημα.</translation>
+        </message>
+        <message>
+            <source>This window will say when the report is on the issue.</source>
+            <translation>Αυτό το παράθυρο θα σας ειδοποιήσει όταν η αναφορά βρίσκεται στο ζήτημα.</translation>
+        </message>
+        <message>
+            <source>Open the issue</source>
+            <translation>Άνοιγμα του ζητήματος</translation>
         </message>
     </context>
     <context>
@@ -829,6 +898,22 @@
         <message>
             <source>The video couldn't be read</source>
             <translation>Δεν ήταν δυνατή η ανάγνωση του βίντεο</translation>
+        </message>
+        <message>
+            <source>Your report isn't on issue #%1 yet</source>
+            <translation>Η αναφορά σας δεν βρίσκεται ακόμη στο ζήτημα #%1</translation>
+        </message>
+        <message>
+            <source>Drag %1 from your Downloads folder into a comment on the issue, so the logs can be looked at.</source>
+            <translation>Σύρετε το %1 από τον φάκελο Λήψεις σε ένα σχόλιο στο ζήτημα, ώστε να μπορούν να εξεταστούν τα αρχεία καταγραφής.</translation>
+        </message>
+        <message>
+            <source>Open the issue</source>
+            <translation>Άνοιγμα του ζητήματος</translation>
+        </message>
+        <message>
+            <source>Show the file</source>
+            <translation>Εμφάνιση του αρχείου</translation>
         </message>
     </context>
     <context>

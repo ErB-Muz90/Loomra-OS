@@ -1559,5 +1559,13 @@
             <source>Checking it against Microsoft's signature, %1%</source>
             <translation>Sinusuri laban sa lagda ng Microsoft, %1%</translation>
         </message>
+        <message>
+            <source>One of Windows' setup steps was taking far too long, so setup skipped it and carried on.</source>
+            <translation>Masyadong natagalan ang isa sa mga hakbang sa setup ng Windows, kaya nilaktawan ito ng setup at nagpatuloy.</translation>
+        </message>
+        <message>
+            <source>Windows stopped partway through getting ready. Try again, and if it happens again, send it with Report a problem so we can put it right.</source>
+            <translation>Huminto ang Windows sa gitna ng paghahanda. Subukan ulit, at kung mangyari ulit ito, ipadala ito gamit ang Mag-ulat ng problema para maayos namin.</translation>
+        </message>
     </context>
 </TS>

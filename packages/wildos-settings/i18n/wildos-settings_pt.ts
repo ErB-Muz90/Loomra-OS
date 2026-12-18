@@ -21058,6 +21058,38 @@
             <source>The device was not forgotten</source>
             <translation>O dispositivo não foi esquecido</translation>
         </message>
+        <message>
+            <source>Nothing was changed</source>
+            <translation>Nada foi alterado</translation>
+        </message>
+        <message>
+            <source>The password was not given.</source>
+            <translation>A palavra-passe não foi indicada.</translation>
+        </message>
+        <message>
+            <source>Thunderbolt didn't start</source>
+            <translation>O Thunderbolt não arrancou</translation>
+        </message>
+        <message>
+            <source>It will be on after a restart.</source>
+            <translation>Ficará ativado após um reinício.</translation>
+        </message>
+        <message>
+            <source>Thunderbolt is still in use</source>
+            <translation>O Thunderbolt ainda está a ser utilizado</translation>
+        </message>
+        <message>
+            <source>It will be off after a restart.</source>
+            <translation>Ficará desativado após um reinício.</translation>
+        </message>
+        <message>
+            <source>Thunderbolt wasn't turned on</source>
+            <translation>O Thunderbolt não foi ativado</translation>
+        </message>
+        <message>
+            <source>Thunderbolt wasn't turned off</source>
+            <translation>O Thunderbolt não foi desativado</translation>
+        </message>
     </context>
     <context>
         <name>ThunderboltPage</name>
@@ -21128,6 +21160,34 @@
         <message>
             <source>Plug in a dock or other Thunderbolt device and it appears here.</source>
             <translation>Ligue uma estação de ancoragem ou outro dispositivo Thunderbolt e este aparece aqui.</translation>
+        </message>
+        <message>
+            <source>Thunderbolt and USB4</source>
+            <translation>Thunderbolt e USB4</translation>
+        </message>
+        <message>
+            <source>Turning off</source>
+            <translation>A desativar</translation>
+        </message>
+        <message>
+            <source>Turning on</source>
+            <translation>A ativar</translation>
+        </message>
+        <message>
+            <source>Docks, drives, screens and graphics cards on Thunderbolt and USB4 work. Any that need your OK are listed below.</source>
+            <translation>As estações de ancoragem, unidades, ecrãs e placas gráficas com Thunderbolt e USB4 funcionam. Os dispositivos que precisam da sua aprovação aparecem abaixo.</translation>
+        </message>
+        <message>
+            <source>Off, so only USB devices and screens work on these ports. Turn it on to use docks, fast drives and other Thunderbolt or USB4 devices.</source>
+            <translation>Desativado, por isso só os dispositivos USB e os ecrãs funcionam nestas portas. Ative-o para utilizar estações de ancoragem, unidades rápidas e outros dispositivos Thunderbolt ou USB4.</translation>
+        </message>
+        <message>
+            <source>On</source>
+            <translation>Ativado</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <translation>Desativado</translation>
         </message>
     </context>
     <context>

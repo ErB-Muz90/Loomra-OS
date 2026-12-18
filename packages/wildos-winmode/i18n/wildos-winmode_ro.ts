@@ -1559,5 +1559,13 @@
             <source>Checking it against Microsoft's signature, %1%</source>
             <translation>Se verifică cu semnătura Microsoft, %1%</translation>
         </message>
+        <message>
+            <source>One of Windows' setup steps was taking far too long, so setup skipped it and carried on.</source>
+            <translation>Unul dintre pașii de instalare ai Windows dura mult prea mult, așa că configurarea l-a omis și a continuat.</translation>
+        </message>
+        <message>
+            <source>Windows stopped partway through getting ready. Try again, and if it happens again, send it with Report a problem so we can put it right.</source>
+            <translation>Windows s-a oprit la jumătatea pregătirii. Încercați din nou, iar dacă se întâmplă iar, trimiteți problema prin Raportați o problemă, ca să o putem remedia.</translation>
+        </message>
     </context>
 </TS>

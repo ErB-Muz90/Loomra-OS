@@ -430,6 +430,18 @@
             <source>Close</source>
             <translation>Đóng</translation>
         </message>
+        <message>
+            <source>Mute reading</source>
+            <translation>Tắt tiếng đọc</translation>
+        </message>
+        <message>
+            <source>Unmute reading</source>
+            <translation>Bật tiếng đọc</translation>
+        </message>
+        <message>
+            <source>Reading volume</source>
+            <translation>Âm lượng đọc</translation>
+        </message>
     </context>
     <context>
         <name>RecentRow</name>

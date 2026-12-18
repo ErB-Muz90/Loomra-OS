@@ -2,6 +2,56 @@
 <!DOCTYPE TS>
 <TS version="2.1" language="pl">
     <context>
+        <name>AttachCard</name>
+        <message>
+            <source>Attach your report</source>
+            <translation>Dołącz raport</translation>
+        </message>
+        <message>
+            <source>Your report isn't on issue #%1 yet</source>
+            <translation>Twojego raportu nie ma jeszcze w zgłoszeniu #%1</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>Zamknij</translation>
+        </message>
+        <message>
+            <source>Drag it into a comment on the issue, so the logs can be looked at.</source>
+            <translation>Przeciągnij go do komentarza w zgłoszeniu, aby można było przejrzeć dzienniki.</translation>
+        </message>
+        <message>
+            <source>Drag it into the description box on GitHub, and wait for it to upload before you submit.</source>
+            <translation>Przeciągnij go do pola opisu na GitHubie i zaczekaj, aż się prześle, zanim wyślesz zgłoszenie.</translation>
+        </message>
+        <message>
+            <source>Show in folder</source>
+            <translation>Pokaż w folderze</translation>
+        </message>
+        <message>
+            <source>Open the issue</source>
+            <translation>Otwórz zgłoszenie</translation>
+        </message>
+        <message>
+            <source>It's attached</source>
+            <translation>Raport został dołączony</translation>
+        </message>
+    </context>
+    <context>
+        <name>AttachTiles</name>
+        <message>
+            <source>Drag this into a comment on the issue</source>
+            <translation>Przeciągnij to do komentarza w zgłoszeniu</translation>
+        </message>
+        <message>
+            <source>Drag this into the description box</source>
+            <translation>Przeciągnij to do pola opisu</translation>
+        </message>
+        <message>
+            <source>Drag this in too, to play the video on the issue</source>
+            <translation>Przeciągnij też to, aby wideo odtwarzało się w zgłoszeniu</translation>
+        </message>
+    </context>
+    <context>
         <name>CrashNotify</name>
         <message>
             <source>The desktop</source>
@@ -26,6 +76,13 @@
         <message>
             <source>Report a problem</source>
             <translation>Zgłoś problem</translation>
+        </message>
+    </context>
+    <context>
+        <name>FileTile</name>
+        <message>
+            <source>Dropped. Wait for GitHub to finish uploading it.</source>
+            <translation>Upuszczono. Zaczekaj, aż GitHub zakończy przesyłanie.</translation>
         </message>
     </context>
     <context>
@@ -63,14 +120,6 @@
             <translation>Zaloguj się do GitHuba, jeśli zostaniesz o to poproszony.</translation>
         </message>
         <message>
-            <source>Drag %1 from your Downloads folder into the description box.</source>
-            <translation>Przeciągnij plik %1 z folderu Pobrane do pola opisu.</translation>
-        </message>
-        <message>
-            <source>Submit the issue.</source>
-            <translation>Prześlij zgłoszenie.</translation>
-        </message>
-        <message>
             <source>Show the report in its folder</source>
             <translation>Pokaż raport w folderze</translation>
         </message>
@@ -99,12 +148,32 @@
             <translation>Zamknij okno</translation>
         </message>
         <message>
-            <source>To show the video on the issue, also drag %1 into the box.</source>
-            <translation>Aby wyświetlić wideo w zgłoszeniu, przeciągnij też %1 do pola.</translation>
+            <source>Your report isn't on the issue yet</source>
+            <translation>Twojego raportu nie ma jeszcze w zgłoszeniu</translation>
         </message>
         <message>
-            <source>To show the videos on the issue, also drag %1 into the box.</source>
-            <translation>Aby wyświetlić pliki wideo w zgłoszeniu, przeciągnij też %1 do pola.</translation>
+            <source>Issue #%1 is up, but without the report, so the logs can't be looked at. Drag it into a comment on the issue:</source>
+            <translation>Zgłoszenie #%1 jest opublikowane, ale bez raportu, więc nie można przejrzeć dzienników. Przeciągnij raport do komentarza w zgłoszeniu:</translation>
+        </message>
+        <message>
+            <source>Drag the report below into the description box.</source>
+            <translation>Przeciągnij poniższy raport do pola opisu.</translation>
+        </message>
+        <message>
+            <source>Drag the report and the video below into the description box.</source>
+            <translation>Przeciągnij poniższy raport i wideo do pola opisu.</translation>
+        </message>
+        <message>
+            <source>Once it has uploaded, submit the issue.</source>
+            <translation>Gdy plik się prześle, wyślij zgłoszenie.</translation>
+        </message>
+        <message>
+            <source>This window will say when the report is on the issue.</source>
+            <translation>To okno poinformuje, gdy raport będzie w zgłoszeniu.</translation>
+        </message>
+        <message>
+            <source>Open the issue</source>
+            <translation>Otwórz zgłoszenie</translation>
         </message>
     </context>
     <context>
@@ -829,6 +898,22 @@
         <message>
             <source>The video couldn't be read</source>
             <translation>Nie można odczytać wideo</translation>
+        </message>
+        <message>
+            <source>Your report isn't on issue #%1 yet</source>
+            <translation>Twojego raportu nie ma jeszcze w zgłoszeniu #%1</translation>
+        </message>
+        <message>
+            <source>Drag %1 from your Downloads folder into a comment on the issue, so the logs can be looked at.</source>
+            <translation>Przeciągnij plik %1 z folderu Pobrane do komentarza w zgłoszeniu, aby można było przejrzeć dzienniki.</translation>
+        </message>
+        <message>
+            <source>Open the issue</source>
+            <translation>Otwórz zgłoszenie</translation>
+        </message>
+        <message>
+            <source>Show the file</source>
+            <translation>Pokaż plik</translation>
         </message>
     </context>
     <context>

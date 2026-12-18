@@ -2,6 +2,56 @@
 <!DOCTYPE TS>
 <TS version="2.1" language="fil">
     <context>
+        <name>AttachCard</name>
+        <message>
+            <source>Attach your report</source>
+            <translation>I-attach ang iyong ulat</translation>
+        </message>
+        <message>
+            <source>Your report isn't on issue #%1 yet</source>
+            <translation>Wala pa ang iyong ulat sa issue #%1</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>Isara</translation>
+        </message>
+        <message>
+            <source>Drag it into a comment on the issue, so the logs can be looked at.</source>
+            <translation>I-drag ito sa isang komento sa issue, para matingnan ang mga log.</translation>
+        </message>
+        <message>
+            <source>Drag it into the description box on GitHub, and wait for it to upload before you submit.</source>
+            <translation>I-drag ito sa kahon ng paglalarawan sa GitHub, at hintaying ma-upload ito bago mo isumite.</translation>
+        </message>
+        <message>
+            <source>Show in folder</source>
+            <translation>Ipakita sa folder</translation>
+        </message>
+        <message>
+            <source>Open the issue</source>
+            <translation>Buksan ang issue</translation>
+        </message>
+        <message>
+            <source>It's attached</source>
+            <translation>Naka-attach na</translation>
+        </message>
+    </context>
+    <context>
+        <name>AttachTiles</name>
+        <message>
+            <source>Drag this into a comment on the issue</source>
+            <translation>I-drag ito sa isang komento sa issue</translation>
+        </message>
+        <message>
+            <source>Drag this into the description box</source>
+            <translation>I-drag ito sa kahon ng paglalarawan</translation>
+        </message>
+        <message>
+            <source>Drag this in too, to play the video on the issue</source>
+            <translation>I-drag din ito, para mapanood ang video sa issue</translation>
+        </message>
+    </context>
+    <context>
         <name>CrashNotify</name>
         <message>
             <source>The desktop</source>
@@ -26,6 +76,13 @@
         <message>
             <source>Report a problem</source>
             <translation>Mag-ulat ng problema</translation>
+        </message>
+    </context>
+    <context>
+        <name>FileTile</name>
+        <message>
+            <source>Dropped. Wait for GitHub to finish uploading it.</source>
+            <translation>Nai-drop na. Hintaying matapos ng GitHub ang pag-upload nito.</translation>
         </message>
     </context>
     <context>
@@ -63,14 +120,6 @@
             <translation>Mag-sign in sa GitHub kung hihingin nito.</translation>
         </message>
         <message>
-            <source>Drag %1 from your Downloads folder into the description box.</source>
-            <translation>I-drag ang %1 mula sa iyong folder na Mga Download papunta sa kahon ng paglalarawan.</translation>
-        </message>
-        <message>
-            <source>Submit the issue.</source>
-            <translation>Isumite ang issue.</translation>
-        </message>
-        <message>
             <source>Show the report in its folder</source>
             <translation>Ipakita ang ulat sa folder nito</translation>
         </message>
@@ -99,12 +148,32 @@
             <translation>Isara ang window</translation>
         </message>
         <message>
-            <source>To show the video on the issue, also drag %1 into the box.</source>
-            <translation>Para ipakita ang video sa issue, i-drag din ang %1 sa kahon.</translation>
+            <source>Your report isn't on the issue yet</source>
+            <translation>Wala pa ang iyong ulat sa issue</translation>
         </message>
         <message>
-            <source>To show the videos on the issue, also drag %1 into the box.</source>
-            <translation>Para ipakita ang mga video sa issue, i-drag din ang %1 sa kahon.</translation>
+            <source>Issue #%1 is up, but without the report, so the logs can't be looked at. Drag it into a comment on the issue:</source>
+            <translation>Nai-post na ang issue #%1, pero wala ang ulat, kaya hindi matitingnan ang mga log. I-drag ito sa isang komento sa issue:</translation>
+        </message>
+        <message>
+            <source>Drag the report below into the description box.</source>
+            <translation>I-drag ang ulat sa ibaba sa kahon ng paglalarawan.</translation>
+        </message>
+        <message>
+            <source>Drag the report and the video below into the description box.</source>
+            <translation>I-drag ang ulat at ang video sa ibaba sa kahon ng paglalarawan.</translation>
+        </message>
+        <message>
+            <source>Once it has uploaded, submit the issue.</source>
+            <translation>Kapag na-upload na ito, isumite ang issue.</translation>
+        </message>
+        <message>
+            <source>This window will say when the report is on the issue.</source>
+            <translation>Sasabihin ng window na ito kapag nasa issue na ang ulat.</translation>
+        </message>
+        <message>
+            <source>Open the issue</source>
+            <translation>Buksan ang issue</translation>
         </message>
     </context>
     <context>
@@ -829,6 +898,22 @@
         <message>
             <source>The video couldn't be read</source>
             <translation>Hindi mabasa ang video</translation>
+        </message>
+        <message>
+            <source>Your report isn't on issue #%1 yet</source>
+            <translation>Wala pa ang iyong ulat sa issue #%1</translation>
+        </message>
+        <message>
+            <source>Drag %1 from your Downloads folder into a comment on the issue, so the logs can be looked at.</source>
+            <translation>I-drag ang %1 mula sa iyong folder na Mga Download sa isang komento sa issue, para matingnan ang mga log.</translation>
+        </message>
+        <message>
+            <source>Open the issue</source>
+            <translation>Buksan ang issue</translation>
+        </message>
+        <message>
+            <source>Show the file</source>
+            <translation>Ipakita ang file</translation>
         </message>
     </context>
     <context>

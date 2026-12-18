@@ -21045,6 +21045,38 @@
             <source>The device was not forgotten</source>
             <translation>Peranti tidak dilupakan</translation>
         </message>
+        <message>
+            <source>Nothing was changed</source>
+            <translation>Tiada apa-apa diubah</translation>
+        </message>
+        <message>
+            <source>The password was not given.</source>
+            <translation>Kata laluan tidak diberikan.</translation>
+        </message>
+        <message>
+            <source>Thunderbolt didn't start</source>
+            <translation>Thunderbolt tidak bermula</translation>
+        </message>
+        <message>
+            <source>It will be on after a restart.</source>
+            <translation>Ia akan hidup selepas dimulakan semula.</translation>
+        </message>
+        <message>
+            <source>Thunderbolt is still in use</source>
+            <translation>Thunderbolt masih digunakan</translation>
+        </message>
+        <message>
+            <source>It will be off after a restart.</source>
+            <translation>Ia akan mati selepas dimulakan semula.</translation>
+        </message>
+        <message>
+            <source>Thunderbolt wasn't turned on</source>
+            <translation>Thunderbolt tidak dihidupkan</translation>
+        </message>
+        <message>
+            <source>Thunderbolt wasn't turned off</source>
+            <translation>Thunderbolt tidak dimatikan</translation>
+        </message>
     </context>
     <context>
         <name>ThunderboltPage</name>
@@ -21115,6 +21147,34 @@
         <message>
             <source>Plug in a dock or other Thunderbolt device and it appears here.</source>
             <translation>Palamkan dok atau peranti Thunderbolt lain dan ia dipaparkan di sini.</translation>
+        </message>
+        <message>
+            <source>Thunderbolt and USB4</source>
+            <translation>Thunderbolt dan USB4</translation>
+        </message>
+        <message>
+            <source>Turning off</source>
+            <translation>Mematikan</translation>
+        </message>
+        <message>
+            <source>Turning on</source>
+            <translation>Menghidupkan</translation>
+        </message>
+        <message>
+            <source>Docks, drives, screens and graphics cards on Thunderbolt and USB4 work. Any that need your OK are listed below.</source>
+            <translation>Dok, pemacu, skrin dan kad grafik pada Thunderbolt dan USB4 berfungsi. Yang memerlukan kebenaran anda disenaraikan di bawah.</translation>
+        </message>
+        <message>
+            <source>Off, so only USB devices and screens work on these ports. Turn it on to use docks, fast drives and other Thunderbolt or USB4 devices.</source>
+            <translation>Mati, jadi hanya peranti USB dan skrin berfungsi pada port ini. Hidupkannya untuk menggunakan dok, pemacu pantas dan peranti Thunderbolt atau USB4 lain.</translation>
+        </message>
+        <message>
+            <source>On</source>
+            <translation>Hidup</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <translation>Mati</translation>
         </message>
     </context>
     <context>

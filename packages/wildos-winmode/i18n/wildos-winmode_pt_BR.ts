@@ -1559,5 +1559,13 @@
             <source>Checking it against Microsoft's signature, %1%</source>
             <translation>Verificando com a assinatura da Microsoft, %1%</translation>
         </message>
+        <message>
+            <source>One of Windows' setup steps was taking far too long, so setup skipped it and carried on.</source>
+            <translation>Uma das etapas de instalação do Windows estava demorando demais, então a configuração a ignorou e continuou.</translation>
+        </message>
+        <message>
+            <source>Windows stopped partway through getting ready. Try again, and if it happens again, send it with Report a problem so we can put it right.</source>
+            <translation>O Windows parou no meio da preparação. Tente novamente e, se acontecer de novo, envie pelo Relatar um problema para podermos corrigir.</translation>
+        </message>
     </context>
 </TS>

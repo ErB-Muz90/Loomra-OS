@@ -21058,6 +21058,38 @@
             <source>The device was not forgotten</source>
             <translation>No s'ha oblidat el dispositiu</translation>
         </message>
+        <message>
+            <source>Nothing was changed</source>
+            <translation>No s'ha canviat res</translation>
+        </message>
+        <message>
+            <source>The password was not given.</source>
+            <translation>No s'ha donat la contrasenya.</translation>
+        </message>
+        <message>
+            <source>Thunderbolt didn't start</source>
+            <translation>Thunderbolt no s'ha iniciat</translation>
+        </message>
+        <message>
+            <source>It will be on after a restart.</source>
+            <translation>S'activarà després de reiniciar.</translation>
+        </message>
+        <message>
+            <source>Thunderbolt is still in use</source>
+            <translation>Thunderbolt encara està en ús</translation>
+        </message>
+        <message>
+            <source>It will be off after a restart.</source>
+            <translation>Es desactivarà després de reiniciar.</translation>
+        </message>
+        <message>
+            <source>Thunderbolt wasn't turned on</source>
+            <translation>Thunderbolt no s'ha activat</translation>
+        </message>
+        <message>
+            <source>Thunderbolt wasn't turned off</source>
+            <translation>Thunderbolt no s'ha desactivat</translation>
+        </message>
     </context>
     <context>
         <name>ThunderboltPage</name>
@@ -21128,6 +21160,34 @@
         <message>
             <source>Plug in a dock or other Thunderbolt device and it appears here.</source>
             <translation>Connecta una base d'acoblament o un altre dispositiu Thunderbolt i apareixerà aquí.</translation>
+        </message>
+        <message>
+            <source>Thunderbolt and USB4</source>
+            <translation>Thunderbolt i USB4</translation>
+        </message>
+        <message>
+            <source>Turning off</source>
+            <translation>S'està desactivant</translation>
+        </message>
+        <message>
+            <source>Turning on</source>
+            <translation>S'està activant</translation>
+        </message>
+        <message>
+            <source>Docks, drives, screens and graphics cards on Thunderbolt and USB4 work. Any that need your OK are listed below.</source>
+            <translation>Les bases d'acoblament, unitats, pantalles i targetes gràfiques amb Thunderbolt i USB4 funcionen. Els dispositius que necessiten la teva aprovació apareixen a continuació.</translation>
+        </message>
+        <message>
+            <source>Off, so only USB devices and screens work on these ports. Turn it on to use docks, fast drives and other Thunderbolt or USB4 devices.</source>
+            <translation>Desactivat, de manera que en aquests ports només funcionen dispositius USB i pantalles. Activa'l per fer servir bases d'acoblament, unitats ràpides i altres dispositius Thunderbolt o USB4.</translation>
+        </message>
+        <message>
+            <source>On</source>
+            <translation>Activat</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <translation>Desactivat</translation>
         </message>
     </context>
     <context>

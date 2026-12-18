@@ -1559,5 +1559,13 @@
             <source>Checking it against Microsoft's signature, %1%</source>
             <translation>Notiek pārbaude pēc Microsoft paraksta, %1%</translation>
         </message>
+        <message>
+            <source>One of Windows' setup steps was taking far too long, so setup skipped it and carried on.</source>
+            <translation>Viens no Windows iestatīšanas soļiem aizņēma pārāk ilgu laiku, tāpēc iestatīšana to izlaida un turpināja.</translation>
+        </message>
+        <message>
+            <source>Windows stopped partway through getting ready. Try again, and if it happens again, send it with Report a problem so we can put it right.</source>
+            <translation>Windows apstājās sagatavošanās vidū. Mēģiniet vēlreiz, un, ja tas atkārtojas, nosūtiet to ar Ziņot par problēmu, lai mēs to varētu izlabot.</translation>
+        </message>
     </context>
 </TS>

@@ -21071,6 +21071,38 @@
             <source>The device was not forgotten</source>
             <translation>Dispozitivul nu a fost uitat</translation>
         </message>
+        <message>
+            <source>Nothing was changed</source>
+            <translation>Nu s-a modificat nimic</translation>
+        </message>
+        <message>
+            <source>The password was not given.</source>
+            <translation>Parola nu a fost furnizată.</translation>
+        </message>
+        <message>
+            <source>Thunderbolt didn't start</source>
+            <translation>Thunderbolt nu a pornit</translation>
+        </message>
+        <message>
+            <source>It will be on after a restart.</source>
+            <translation>Va fi activat după o repornire.</translation>
+        </message>
+        <message>
+            <source>Thunderbolt is still in use</source>
+            <translation>Thunderbolt este încă în uz</translation>
+        </message>
+        <message>
+            <source>It will be off after a restart.</source>
+            <translation>Va fi dezactivat după o repornire.</translation>
+        </message>
+        <message>
+            <source>Thunderbolt wasn't turned on</source>
+            <translation>Thunderbolt nu a fost activat</translation>
+        </message>
+        <message>
+            <source>Thunderbolt wasn't turned off</source>
+            <translation>Thunderbolt nu a fost dezactivat</translation>
+        </message>
     </context>
     <context>
         <name>ThunderboltPage</name>
@@ -21141,6 +21173,34 @@
         <message>
             <source>Plug in a dock or other Thunderbolt device and it appears here.</source>
             <translation>Conectați un dock sau alt dispozitiv Thunderbolt și apare aici.</translation>
+        </message>
+        <message>
+            <source>Thunderbolt and USB4</source>
+            <translation>Thunderbolt și USB4</translation>
+        </message>
+        <message>
+            <source>Turning off</source>
+            <translation>Se dezactivează</translation>
+        </message>
+        <message>
+            <source>Turning on</source>
+            <translation>Se activează</translation>
+        </message>
+        <message>
+            <source>Docks, drives, screens and graphics cards on Thunderbolt and USB4 work. Any that need your OK are listed below.</source>
+            <translation>Stațiile de andocare, unitățile, ecranele și plăcile video Thunderbolt și USB4 funcționează. Dispozitivele care necesită aprobarea dvs. apar mai jos.</translation>
+        </message>
+        <message>
+            <source>Off, so only USB devices and screens work on these ports. Turn it on to use docks, fast drives and other Thunderbolt or USB4 devices.</source>
+            <translation>Dezactivat, deci pe aceste porturi funcționează doar dispozitivele USB și ecranele. Activați-l pentru a folosi stații de andocare, unități rapide și alte dispozitive Thunderbolt sau USB4.</translation>
+        </message>
+        <message>
+            <source>On</source>
+            <translation>Activat</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <translation>Dezactivat</translation>
         </message>
     </context>
     <context>

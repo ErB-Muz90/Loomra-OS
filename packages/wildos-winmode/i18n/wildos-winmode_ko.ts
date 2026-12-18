@@ -1559,5 +1559,13 @@
             <source>Checking it against Microsoft's signature, %1%</source>
             <translation>Microsoft 서명으로 확인하는 중, %1%</translation>
         </message>
+        <message>
+            <source>One of Windows' setup steps was taking far too long, so setup skipped it and carried on.</source>
+            <translation>Windows 설정 단계 중 하나가 너무 오래 걸려서 해당 단계를 건너뛰고 설정을 계속 진행했습니다.</translation>
+        </message>
+        <message>
+            <source>Windows stopped partway through getting ready. Try again, and if it happens again, send it with Report a problem so we can put it right.</source>
+            <translation>Windows가 준비 도중에 멈췄습니다. 다시 시도하고, 또 발생하면 문제 보고로 보내 주세요. 바로잡겠습니다.</translation>
+        </message>
     </context>
 </TS>

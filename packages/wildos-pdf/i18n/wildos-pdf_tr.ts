@@ -430,6 +430,18 @@
             <source>Close</source>
             <translation>Kapat</translation>
         </message>
+        <message>
+            <source>Mute reading</source>
+            <translation>Okumanın sesini kapat</translation>
+        </message>
+        <message>
+            <source>Unmute reading</source>
+            <translation>Okumanın sesini aç</translation>
+        </message>
+        <message>
+            <source>Reading volume</source>
+            <translation>Okuma ses düzeyi</translation>
+        </message>
     </context>
     <context>
         <name>RecentRow</name>

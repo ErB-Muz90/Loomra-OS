@@ -430,6 +430,18 @@
             <source>Close</source>
             <translation>Bezárás</translation>
         </message>
+        <message>
+            <source>Mute reading</source>
+            <translation>Felolvasás némítása</translation>
+        </message>
+        <message>
+            <source>Unmute reading</source>
+            <translation>Felolvasás némításának feloldása</translation>
+        </message>
+        <message>
+            <source>Reading volume</source>
+            <translation>Felolvasás hangereje</translation>
+        </message>
     </context>
     <context>
         <name>RecentRow</name>

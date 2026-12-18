@@ -1559,5 +1559,13 @@
             <source>Checking it against Microsoft's signature, %1%</source>
             <translation>กำลังตรวจสอบกับลายเซ็นของ Microsoft %1%</translation>
         </message>
+        <message>
+            <source>One of Windows' setup steps was taking far too long, so setup skipped it and carried on.</source>
+            <translation>ขั้นตอนหนึ่งในการตั้งค่า Windows ใช้เวลานานเกินไป การตั้งค่าจึงข้ามขั้นตอนนั้นและทำต่อ</translation>
+        </message>
+        <message>
+            <source>Windows stopped partway through getting ready. Try again, and if it happens again, send it with Report a problem so we can put it right.</source>
+            <translation>Windows หยุดกลางคันระหว่างเตรียมพร้อม ลองอีกครั้ง และหากเกิดขึ้นอีก ให้ส่งผ่านรายงานปัญหาเพื่อให้เราแก้ไขได้</translation>
+        </message>
     </context>
 </TS>

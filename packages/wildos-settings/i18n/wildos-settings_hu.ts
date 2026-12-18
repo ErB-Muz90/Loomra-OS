@@ -21045,6 +21045,38 @@
             <source>The device was not forgotten</source>
             <translation>Az eszköz nem lett elfelejtve</translation>
         </message>
+        <message>
+            <source>Nothing was changed</source>
+            <translation>Semmi nem változott</translation>
+        </message>
+        <message>
+            <source>The password was not given.</source>
+            <translation>A jelszó nem lett megadva.</translation>
+        </message>
+        <message>
+            <source>Thunderbolt didn't start</source>
+            <translation>A Thunderbolt nem indult el</translation>
+        </message>
+        <message>
+            <source>It will be on after a restart.</source>
+            <translation>Újraindítás után kapcsol be.</translation>
+        </message>
+        <message>
+            <source>Thunderbolt is still in use</source>
+            <translation>A Thunderbolt még használatban van</translation>
+        </message>
+        <message>
+            <source>It will be off after a restart.</source>
+            <translation>Újraindítás után kapcsol ki.</translation>
+        </message>
+        <message>
+            <source>Thunderbolt wasn't turned on</source>
+            <translation>A Thunderbolt nem lett bekapcsolva</translation>
+        </message>
+        <message>
+            <source>Thunderbolt wasn't turned off</source>
+            <translation>A Thunderbolt nem lett kikapcsolva</translation>
+        </message>
     </context>
     <context>
         <name>ThunderboltPage</name>
@@ -21115,6 +21147,34 @@
         <message>
             <source>Plug in a dock or other Thunderbolt device and it appears here.</source>
             <translation>Csatlakoztasson dokkolót vagy más Thunderbolt-eszközt, és itt megjelenik.</translation>
+        </message>
+        <message>
+            <source>Thunderbolt and USB4</source>
+            <translation>Thunderbolt és USB4</translation>
+        </message>
+        <message>
+            <source>Turning off</source>
+            <translation>Kikapcsolás</translation>
+        </message>
+        <message>
+            <source>Turning on</source>
+            <translation>Bekapcsolás</translation>
+        </message>
+        <message>
+            <source>Docks, drives, screens and graphics cards on Thunderbolt and USB4 work. Any that need your OK are listed below.</source>
+            <translation>A Thunderbolton és USB4-en csatlakozó dokkolók, meghajtók, kijelzők és videokártyák működnek. A jóváhagyásra várók alább láthatók.</translation>
+        </message>
+        <message>
+            <source>Off, so only USB devices and screens work on these ports. Turn it on to use docks, fast drives and other Thunderbolt or USB4 devices.</source>
+            <translation>Ki, így ezeken a portokon csak USB-eszközök és kijelzők működnek. Dokkolók, gyors meghajtók és más Thunderbolt- vagy USB4-eszközök használatához kapcsolja be.</translation>
+        </message>
+        <message>
+            <source>On</source>
+            <translation>Be</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <translation>Ki</translation>
         </message>
     </context>
     <context>

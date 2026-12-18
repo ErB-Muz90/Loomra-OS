@@ -430,6 +430,18 @@
             <source>Close</source>
             <translation>Zavřít</translation>
         </message>
+        <message>
+            <source>Mute reading</source>
+            <translation>Ztlumit čtení</translation>
+        </message>
+        <message>
+            <source>Unmute reading</source>
+            <translation>Zrušit ztlumení čtení</translation>
+        </message>
+        <message>
+            <source>Reading volume</source>
+            <translation>Hlasitost čtení</translation>
+        </message>
     </context>
     <context>
         <name>RecentRow</name>

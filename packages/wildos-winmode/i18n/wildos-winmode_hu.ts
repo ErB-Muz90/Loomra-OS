@@ -1559,5 +1559,13 @@
             <source>Checking it against Microsoft's signature, %1%</source>
             <translation>Ellenőrzés a Microsoft aláírásával, %1%</translation>
         </message>
+        <message>
+            <source>One of Windows' setup steps was taking far too long, so setup skipped it and carried on.</source>
+            <translation>A Windows egyik telepítési lépése túlságosan sokáig tartott, ezért a telepítő kihagyta, és továbblépett.</translation>
+        </message>
+        <message>
+            <source>Windows stopped partway through getting ready. Try again, and if it happens again, send it with Report a problem so we can put it right.</source>
+            <translation>A Windows az előkészülés közben leállt. Próbálja újra, és ha ismét előfordul, küldje el a Probléma jelentése funkcióval, hogy kijavíthassuk.</translation>
+        </message>
     </context>
 </TS>

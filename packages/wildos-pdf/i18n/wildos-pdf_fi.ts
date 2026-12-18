@@ -430,6 +430,18 @@
             <source>Close</source>
             <translation>Sulje</translation>
         </message>
+        <message>
+            <source>Mute reading</source>
+            <translation>Mykistä lukuääni</translation>
+        </message>
+        <message>
+            <source>Unmute reading</source>
+            <translation>Poista lukuäänen mykistys</translation>
+        </message>
+        <message>
+            <source>Reading volume</source>
+            <translation>Lukuäänen voimakkuus</translation>
+        </message>
     </context>
     <context>
         <name>RecentRow</name>

@@ -430,6 +430,18 @@
             <source>Close</source>
             <translation>Aizvērt</translation>
         </message>
+        <message>
+            <source>Mute reading</source>
+            <translation>Izslēgt lasīšanas skaņu</translation>
+        </message>
+        <message>
+            <source>Unmute reading</source>
+            <translation>Ieslēgt lasīšanas skaņu</translation>
+        </message>
+        <message>
+            <source>Reading volume</source>
+            <translation>Lasīšanas skaļums</translation>
+        </message>
     </context>
     <context>
         <name>RecentRow</name>

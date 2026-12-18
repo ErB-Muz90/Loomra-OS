@@ -430,6 +430,18 @@
             <source>Close</source>
             <translation>Închidere</translation>
         </message>
+        <message>
+            <source>Mute reading</source>
+            <translation>Dezactivare sunet citire</translation>
+        </message>
+        <message>
+            <source>Unmute reading</source>
+            <translation>Activare sunet citire</translation>
+        </message>
+        <message>
+            <source>Reading volume</source>
+            <translation>Volum citire</translation>
+        </message>
     </context>
     <context>
         <name>RecentRow</name>

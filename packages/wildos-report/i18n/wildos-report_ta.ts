@@ -2,6 +2,56 @@
 <!DOCTYPE TS>
 <TS version="2.1" language="ta">
     <context>
+        <name>AttachCard</name>
+        <message>
+            <source>Attach your report</source>
+            <translation>உங்கள் அறிக்கையை இணைக்கவும்</translation>
+        </message>
+        <message>
+            <source>Your report isn't on issue #%1 yet</source>
+            <translation>உங்கள் அறிக்கை இன்னும் சிக்கல் #%1 இல் இல்லை</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>மூடு</translation>
+        </message>
+        <message>
+            <source>Drag it into a comment on the issue, so the logs can be looked at.</source>
+            <translation>பதிவுகளைப் பார்க்க முடியும்படி, அதைச் சிக்கலின் ஒரு கருத்தில் இழுத்துவிடவும்.</translation>
+        </message>
+        <message>
+            <source>Drag it into the description box on GitHub, and wait for it to upload before you submit.</source>
+            <translation>அதை GitHub இல் உள்ள விளக்கப் பெட்டியில் இழுத்துவிடவும், சமர்ப்பிக்கும் முன் அது பதிவேறும் வரை காத்திருக்கவும்.</translation>
+        </message>
+        <message>
+            <source>Show in folder</source>
+            <translation>கோப்புறையில் காட்டு</translation>
+        </message>
+        <message>
+            <source>Open the issue</source>
+            <translation>சிக்கலைத் திற</translation>
+        </message>
+        <message>
+            <source>It's attached</source>
+            <translation>இணைக்கப்பட்டது</translation>
+        </message>
+    </context>
+    <context>
+        <name>AttachTiles</name>
+        <message>
+            <source>Drag this into a comment on the issue</source>
+            <translation>இதைச் சிக்கலின் ஒரு கருத்தில் இழுத்துவிடவும்</translation>
+        </message>
+        <message>
+            <source>Drag this into the description box</source>
+            <translation>இதை விளக்கப் பெட்டியில் இழுத்துவிடவும்</translation>
+        </message>
+        <message>
+            <source>Drag this in too, to play the video on the issue</source>
+            <translation>சிக்கலில் வீடியோ இயங்க, இதையும் இழுத்துவிடவும்</translation>
+        </message>
+    </context>
+    <context>
         <name>CrashNotify</name>
         <message>
             <source>The desktop</source>
@@ -26,6 +76,13 @@
         <message>
             <source>Report a problem</source>
             <translation>சிக்கலைப் புகாரளி</translation>
+        </message>
+    </context>
+    <context>
+        <name>FileTile</name>
+        <message>
+            <source>Dropped. Wait for GitHub to finish uploading it.</source>
+            <translation>விடப்பட்டது. GitHub இதைப் பதிவேற்றி முடிக்கும் வரை காத்திருக்கவும்.</translation>
         </message>
     </context>
     <context>
@@ -63,14 +120,6 @@
             <translation>கேட்டால் GitHub இல் உள்நுழையவும்.</translation>
         </message>
         <message>
-            <source>Drag %1 from your Downloads folder into the description box.</source>
-            <translation>உங்கள் பதிவிறக்கங்கள் கோப்புறையிலிருந்து %1 ஐ விளக்கப் பெட்டிக்குள் இழுக்கவும்.</translation>
-        </message>
-        <message>
-            <source>Submit the issue.</source>
-            <translation>சிக்கலைச் சமர்ப்பிக்கவும்.</translation>
-        </message>
-        <message>
             <source>Show the report in its folder</source>
             <translation>அறிக்கையை அதன் கோப்புறையில் காட்டு</translation>
         </message>
@@ -99,12 +148,32 @@
             <translation>சாளரத்தை மூடு</translation>
         </message>
         <message>
-            <source>To show the video on the issue, also drag %1 into the box.</source>
-            <translation>வீடியோவை சிக்கலில் காட்ட, %1 ஐயும் பெட்டிக்குள் இழுக்கவும்.</translation>
+            <source>Your report isn't on the issue yet</source>
+            <translation>உங்கள் அறிக்கை இன்னும் சிக்கலில் இல்லை</translation>
         </message>
         <message>
-            <source>To show the videos on the issue, also drag %1 into the box.</source>
-            <translation>வீடியோக்களை சிக்கலில் காட்ட, %1 ஐயும் பெட்டிக்குள் இழுக்கவும்.</translation>
+            <source>Issue #%1 is up, but without the report, so the logs can't be looked at. Drag it into a comment on the issue:</source>
+            <translation>சிக்கல் #%1 வெளியானது, ஆனால் அறிக்கை இல்லாமல், எனவே பதிவுகளைப் பார்க்க முடியாது. அதைச் சிக்கலின் ஒரு கருத்தில் இழுத்துவிடவும்:</translation>
+        </message>
+        <message>
+            <source>Drag the report below into the description box.</source>
+            <translation>கீழே உள்ள அறிக்கையை விளக்கப் பெட்டியில் இழுத்துவிடவும்.</translation>
+        </message>
+        <message>
+            <source>Drag the report and the video below into the description box.</source>
+            <translation>கீழே உள்ள அறிக்கையையும் வீடியோவையும் விளக்கப் பெட்டியில் இழுத்துவிடவும்.</translation>
+        </message>
+        <message>
+            <source>Once it has uploaded, submit the issue.</source>
+            <translation>பதிவேறியதும், சிக்கலைச் சமர்ப்பிக்கவும்.</translation>
+        </message>
+        <message>
+            <source>This window will say when the report is on the issue.</source>
+            <translation>அறிக்கை சிக்கலில் சேர்ந்ததும் இந்தச் சாளரம் சொல்லும்.</translation>
+        </message>
+        <message>
+            <source>Open the issue</source>
+            <translation>சிக்கலைத் திற</translation>
         </message>
     </context>
     <context>
@@ -829,6 +898,22 @@
         <message>
             <source>The video couldn't be read</source>
             <translation>வீடியோவைப் படிக்க முடியவில்லை</translation>
+        </message>
+        <message>
+            <source>Your report isn't on issue #%1 yet</source>
+            <translation>உங்கள் அறிக்கை இன்னும் சிக்கல் #%1 இல் இல்லை</translation>
+        </message>
+        <message>
+            <source>Drag %1 from your Downloads folder into a comment on the issue, so the logs can be looked at.</source>
+            <translation>பதிவுகளைப் பார்க்க முடியும்படி, %1 ஐ உங்கள் பதிவிறக்கங்கள் கோப்புறையிலிருந்து சிக்கலின் ஒரு கருத்தில் இழுத்துவிடவும்.</translation>
+        </message>
+        <message>
+            <source>Open the issue</source>
+            <translation>சிக்கலைத் திற</translation>
+        </message>
+        <message>
+            <source>Show the file</source>
+            <translation>கோப்பைக் காட்டு</translation>
         </message>
     </context>
     <context>

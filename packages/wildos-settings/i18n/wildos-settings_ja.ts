@@ -21045,6 +21045,38 @@
             <source>The device was not forgotten</source>
             <translation>デバイスを削除できませんでした</translation>
         </message>
+        <message>
+            <source>Nothing was changed</source>
+            <translation>何も変更されませんでした</translation>
+        </message>
+        <message>
+            <source>The password was not given.</source>
+            <translation>パスワードが入力されませんでした。</translation>
+        </message>
+        <message>
+            <source>Thunderbolt didn't start</source>
+            <translation>Thunderbolt を開始できませんでした</translation>
+        </message>
+        <message>
+            <source>It will be on after a restart.</source>
+            <translation>再起動後にオンになります。</translation>
+        </message>
+        <message>
+            <source>Thunderbolt is still in use</source>
+            <translation>Thunderbolt はまだ使用中です</translation>
+        </message>
+        <message>
+            <source>It will be off after a restart.</source>
+            <translation>再起動後にオフになります。</translation>
+        </message>
+        <message>
+            <source>Thunderbolt wasn't turned on</source>
+            <translation>Thunderbolt をオンにできませんでした</translation>
+        </message>
+        <message>
+            <source>Thunderbolt wasn't turned off</source>
+            <translation>Thunderbolt をオフにできませんでした</translation>
+        </message>
     </context>
     <context>
         <name>ThunderboltPage</name>
@@ -21115,6 +21147,34 @@
         <message>
             <source>Plug in a dock or other Thunderbolt device and it appears here.</source>
             <translation>ドックやその他の Thunderbolt デバイスを接続すると、ここに表示されます。</translation>
+        </message>
+        <message>
+            <source>Thunderbolt and USB4</source>
+            <translation>Thunderbolt と USB4</translation>
+        </message>
+        <message>
+            <source>Turning off</source>
+            <translation>オフにしています</translation>
+        </message>
+        <message>
+            <source>Turning on</source>
+            <translation>オンにしています</translation>
+        </message>
+        <message>
+            <source>Docks, drives, screens and graphics cards on Thunderbolt and USB4 work. Any that need your OK are listed below.</source>
+            <translation>Thunderbolt と USB4 に接続したドック、ドライブ、ディスプレイ、グラフィックス カードが使えます。許可が必要なものは下に表示されます。</translation>
+        </message>
+        <message>
+            <source>Off, so only USB devices and screens work on these ports. Turn it on to use docks, fast drives and other Thunderbolt or USB4 devices.</source>
+            <translation>オフのため、これらのポートでは USB デバイスとディスプレイのみ使用できます。ドック、高速ドライブ、その他の Thunderbolt または USB4 デバイスを使うにはオンにしてください。</translation>
+        </message>
+        <message>
+            <source>On</source>
+            <translation>オン</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <translation>オフ</translation>
         </message>
     </context>
     <context>

@@ -430,6 +430,18 @@
             <source>Close</source>
             <translation>Chiudi</translation>
         </message>
+        <message>
+            <source>Mute reading</source>
+            <translation>Disattiva l'audio della lettura</translation>
+        </message>
+        <message>
+            <source>Unmute reading</source>
+            <translation>Riattiva l'audio della lettura</translation>
+        </message>
+        <message>
+            <source>Reading volume</source>
+            <translation>Volume della lettura</translation>
+        </message>
     </context>
     <context>
         <name>RecentRow</name>

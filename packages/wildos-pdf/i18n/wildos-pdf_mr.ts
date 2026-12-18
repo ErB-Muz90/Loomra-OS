@@ -430,6 +430,18 @@
             <source>Close</source>
             <translation>बंद करा</translation>
         </message>
+        <message>
+            <source>Mute reading</source>
+            <translation>वाचन म्यूट करा</translation>
+        </message>
+        <message>
+            <source>Unmute reading</source>
+            <translation>वाचनाचा म्यूट काढा</translation>
+        </message>
+        <message>
+            <source>Reading volume</source>
+            <translation>वाचनाचा आवाज</translation>
+        </message>
     </context>
     <context>
         <name>RecentRow</name>

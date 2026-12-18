@@ -2,6 +2,56 @@
 <!DOCTYPE TS>
 <TS version="2.1" language="nl">
     <context>
+        <name>AttachCard</name>
+        <message>
+            <source>Attach your report</source>
+            <translation>Je rapport bijvoegen</translation>
+        </message>
+        <message>
+            <source>Your report isn't on issue #%1 yet</source>
+            <translation>Je rapport staat nog niet bij probleem #%1</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>Sluiten</translation>
+        </message>
+        <message>
+            <source>Drag it into a comment on the issue, so the logs can be looked at.</source>
+            <translation>Sleep het naar een opmerking bij het probleem, zodat de logboeken bekeken kunnen worden.</translation>
+        </message>
+        <message>
+            <source>Drag it into the description box on GitHub, and wait for it to upload before you submit.</source>
+            <translation>Sleep het naar het beschrijvingsvak op GitHub en wacht tot het is geüpload voordat je het indient.</translation>
+        </message>
+        <message>
+            <source>Show in folder</source>
+            <translation>In map weergeven</translation>
+        </message>
+        <message>
+            <source>Open the issue</source>
+            <translation>Het probleem openen</translation>
+        </message>
+        <message>
+            <source>It's attached</source>
+            <translation>Het is bijgevoegd</translation>
+        </message>
+    </context>
+    <context>
+        <name>AttachTiles</name>
+        <message>
+            <source>Drag this into a comment on the issue</source>
+            <translation>Sleep dit naar een opmerking bij het probleem</translation>
+        </message>
+        <message>
+            <source>Drag this into the description box</source>
+            <translation>Sleep dit naar het beschrijvingsvak</translation>
+        </message>
+        <message>
+            <source>Drag this in too, to play the video on the issue</source>
+            <translation>Sleep dit ook erin om de video bij het probleem af te spelen</translation>
+        </message>
+    </context>
+    <context>
         <name>CrashNotify</name>
         <message>
             <source>The desktop</source>
@@ -26,6 +76,13 @@
         <message>
             <source>Report a problem</source>
             <translation>Probleem melden</translation>
+        </message>
+    </context>
+    <context>
+        <name>FileTile</name>
+        <message>
+            <source>Dropped. Wait for GitHub to finish uploading it.</source>
+            <translation>Neergezet. Wacht tot GitHub klaar is met uploaden.</translation>
         </message>
     </context>
     <context>
@@ -63,14 +120,6 @@
             <translation>Meld je aan bij GitHub als daarom wordt gevraagd.</translation>
         </message>
         <message>
-            <source>Drag %1 from your Downloads folder into the description box.</source>
-            <translation>Sleep %1 uit je map Downloads naar het beschrijvingsvak.</translation>
-        </message>
-        <message>
-            <source>Submit the issue.</source>
-            <translation>Dien het probleem in.</translation>
-        </message>
-        <message>
             <source>Show the report in its folder</source>
             <translation>Het rapport in de map tonen</translation>
         </message>
@@ -99,12 +148,32 @@
             <translation>Venster sluiten</translation>
         </message>
         <message>
-            <source>To show the video on the issue, also drag %1 into the box.</source>
-            <translation>Sleep ook %1 naar het vak om de video in het probleem te tonen.</translation>
+            <source>Your report isn't on the issue yet</source>
+            <translation>Je rapport staat nog niet bij het probleem</translation>
         </message>
         <message>
-            <source>To show the videos on the issue, also drag %1 into the box.</source>
-            <translation>Sleep ook %1 naar het vak om de video's in het probleem te tonen.</translation>
+            <source>Issue #%1 is up, but without the report, so the logs can't be looked at. Drag it into a comment on the issue:</source>
+            <translation>Probleem #%1 is geplaatst, maar zonder het rapport, dus de logboeken kunnen niet worden bekeken. Sleep het naar een opmerking bij het probleem:</translation>
+        </message>
+        <message>
+            <source>Drag the report below into the description box.</source>
+            <translation>Sleep het rapport hieronder naar het beschrijvingsvak.</translation>
+        </message>
+        <message>
+            <source>Drag the report and the video below into the description box.</source>
+            <translation>Sleep het rapport en de video hieronder naar het beschrijvingsvak.</translation>
+        </message>
+        <message>
+            <source>Once it has uploaded, submit the issue.</source>
+            <translation>Dien het probleem in zodra het is geüpload.</translation>
+        </message>
+        <message>
+            <source>This window will say when the report is on the issue.</source>
+            <translation>Dit venster meldt wanneer het rapport bij het probleem staat.</translation>
+        </message>
+        <message>
+            <source>Open the issue</source>
+            <translation>Het probleem openen</translation>
         </message>
     </context>
     <context>
@@ -829,6 +898,22 @@
         <message>
             <source>The video couldn't be read</source>
             <translation>De video kon niet worden gelezen</translation>
+        </message>
+        <message>
+            <source>Your report isn't on issue #%1 yet</source>
+            <translation>Je rapport staat nog niet bij probleem #%1</translation>
+        </message>
+        <message>
+            <source>Drag %1 from your Downloads folder into a comment on the issue, so the logs can be looked at.</source>
+            <translation>Sleep %1 vanuit je map Downloads naar een opmerking bij het probleem, zodat de logboeken bekeken kunnen worden.</translation>
+        </message>
+        <message>
+            <source>Open the issue</source>
+            <translation>Het probleem openen</translation>
+        </message>
+        <message>
+            <source>Show the file</source>
+            <translation>Bestand weergeven</translation>
         </message>
     </context>
     <context>

@@ -21045,6 +21045,38 @@
             <source>The device was not forgotten</source>
             <translation>장치를 삭제하지 못했습니다</translation>
         </message>
+        <message>
+            <source>Nothing was changed</source>
+            <translation>변경된 내용이 없습니다</translation>
+        </message>
+        <message>
+            <source>The password was not given.</source>
+            <translation>암호를 입력하지 않았습니다.</translation>
+        </message>
+        <message>
+            <source>Thunderbolt didn't start</source>
+            <translation>Thunderbolt를 시작하지 못했습니다</translation>
+        </message>
+        <message>
+            <source>It will be on after a restart.</source>
+            <translation>다시 시작하면 켜집니다.</translation>
+        </message>
+        <message>
+            <source>Thunderbolt is still in use</source>
+            <translation>Thunderbolt가 아직 사용 중입니다</translation>
+        </message>
+        <message>
+            <source>It will be off after a restart.</source>
+            <translation>다시 시작하면 꺼집니다.</translation>
+        </message>
+        <message>
+            <source>Thunderbolt wasn't turned on</source>
+            <translation>Thunderbolt를 켜지 못했습니다</translation>
+        </message>
+        <message>
+            <source>Thunderbolt wasn't turned off</source>
+            <translation>Thunderbolt를 끄지 못했습니다</translation>
+        </message>
     </context>
     <context>
         <name>ThunderboltPage</name>
@@ -21115,6 +21147,34 @@
         <message>
             <source>Plug in a dock or other Thunderbolt device and it appears here.</source>
             <translation>도크나 다른 Thunderbolt 장치를 연결하면 여기에 표시됩니다.</translation>
+        </message>
+        <message>
+            <source>Thunderbolt and USB4</source>
+            <translation>Thunderbolt 및 USB4</translation>
+        </message>
+        <message>
+            <source>Turning off</source>
+            <translation>끄는 중</translation>
+        </message>
+        <message>
+            <source>Turning on</source>
+            <translation>켜는 중</translation>
+        </message>
+        <message>
+            <source>Docks, drives, screens and graphics cards on Thunderbolt and USB4 work. Any that need your OK are listed below.</source>
+            <translation>Thunderbolt 및 USB4에 연결한 도크, 드라이브, 화면, 그래픽 카드가 작동합니다. 허용이 필요한 장치는 아래에 표시됩니다.</translation>
+        </message>
+        <message>
+            <source>Off, so only USB devices and screens work on these ports. Turn it on to use docks, fast drives and other Thunderbolt or USB4 devices.</source>
+            <translation>꺼져 있으므로 이 포트에서는 USB 장치와 화면만 작동합니다. 도크, 고속 드라이브 및 기타 Thunderbolt 또는 USB4 장치를 사용하려면 켜세요.</translation>
+        </message>
+        <message>
+            <source>On</source>
+            <translation>켬</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <translation>꺼짐</translation>
         </message>
     </context>
     <context>

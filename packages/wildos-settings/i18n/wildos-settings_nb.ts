@@ -21058,6 +21058,38 @@
             <source>The device was not forgotten</source>
             <translation>Enheten ble ikke glemt</translation>
         </message>
+        <message>
+            <source>Nothing was changed</source>
+            <translation>Ingenting ble endret</translation>
+        </message>
+        <message>
+            <source>The password was not given.</source>
+            <translation>Passordet ble ikke oppgitt.</translation>
+        </message>
+        <message>
+            <source>Thunderbolt didn't start</source>
+            <translation>Thunderbolt startet ikke</translation>
+        </message>
+        <message>
+            <source>It will be on after a restart.</source>
+            <translation>Det blir slått på etter en omstart.</translation>
+        </message>
+        <message>
+            <source>Thunderbolt is still in use</source>
+            <translation>Thunderbolt er fortsatt i bruk</translation>
+        </message>
+        <message>
+            <source>It will be off after a restart.</source>
+            <translation>Det blir slått av etter en omstart.</translation>
+        </message>
+        <message>
+            <source>Thunderbolt wasn't turned on</source>
+            <translation>Thunderbolt ble ikke slått på</translation>
+        </message>
+        <message>
+            <source>Thunderbolt wasn't turned off</source>
+            <translation>Thunderbolt ble ikke slått av</translation>
+        </message>
     </context>
     <context>
         <name>ThunderboltPage</name>
@@ -21128,6 +21160,34 @@
         <message>
             <source>Plug in a dock or other Thunderbolt device and it appears here.</source>
             <translation>Koble til en dokk eller en annen Thunderbolt-enhet, så vises den her.</translation>
+        </message>
+        <message>
+            <source>Thunderbolt and USB4</source>
+            <translation>Thunderbolt og USB4</translation>
+        </message>
+        <message>
+            <source>Turning off</source>
+            <translation>Slår av</translation>
+        </message>
+        <message>
+            <source>Turning on</source>
+            <translation>Slår på</translation>
+        </message>
+        <message>
+            <source>Docks, drives, screens and graphics cards on Thunderbolt and USB4 work. Any that need your OK are listed below.</source>
+            <translation>Dokkingstasjoner, stasjoner, skjermer og grafikkort på Thunderbolt og USB4 fungerer. De som trenger godkjenningen din, vises nedenfor.</translation>
+        </message>
+        <message>
+            <source>Off, so only USB devices and screens work on these ports. Turn it on to use docks, fast drives and other Thunderbolt or USB4 devices.</source>
+            <translation>Av, så bare USB-enheter og skjermer fungerer på disse portene. Slå det på for å bruke dokkingstasjoner, raske stasjoner og andre Thunderbolt- eller USB4-enheter.</translation>
+        </message>
+        <message>
+            <source>On</source>
+            <translation>På</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <translation>Av</translation>
         </message>
     </context>
     <context>

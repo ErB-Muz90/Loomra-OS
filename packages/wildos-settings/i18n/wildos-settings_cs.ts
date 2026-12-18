@@ -21071,6 +21071,38 @@
             <source>The device was not forgotten</source>
             <translation>Zařízení nebylo zapomenuto</translation>
         </message>
+        <message>
+            <source>Nothing was changed</source>
+            <translation>Nic nebylo změněno</translation>
+        </message>
+        <message>
+            <source>The password was not given.</source>
+            <translation>Heslo nebylo zadáno.</translation>
+        </message>
+        <message>
+            <source>Thunderbolt didn't start</source>
+            <translation>Thunderbolt se nespustil</translation>
+        </message>
+        <message>
+            <source>It will be on after a restart.</source>
+            <translation>Zapne se po restartu.</translation>
+        </message>
+        <message>
+            <source>Thunderbolt is still in use</source>
+            <translation>Thunderbolt se stále používá</translation>
+        </message>
+        <message>
+            <source>It will be off after a restart.</source>
+            <translation>Vypne se po restartu.</translation>
+        </message>
+        <message>
+            <source>Thunderbolt wasn't turned on</source>
+            <translation>Thunderbolt se nezapnul</translation>
+        </message>
+        <message>
+            <source>Thunderbolt wasn't turned off</source>
+            <translation>Thunderbolt se nevypnul</translation>
+        </message>
     </context>
     <context>
         <name>ThunderboltPage</name>
@@ -21141,6 +21173,34 @@
         <message>
             <source>Plug in a dock or other Thunderbolt device and it appears here.</source>
             <translation>Připojte dokovací stanici nebo jiné zařízení Thunderbolt a zobrazí se zde.</translation>
+        </message>
+        <message>
+            <source>Thunderbolt and USB4</source>
+            <translation>Thunderbolt a USB4</translation>
+        </message>
+        <message>
+            <source>Turning off</source>
+            <translation>Vypínání</translation>
+        </message>
+        <message>
+            <source>Turning on</source>
+            <translation>Zapínání</translation>
+        </message>
+        <message>
+            <source>Docks, drives, screens and graphics cards on Thunderbolt and USB4 work. Any that need your OK are listed below.</source>
+            <translation>Dokovací stanice, disky, obrazovky a grafické karty připojené přes Thunderbolt a USB4 fungují. Ty, které potřebují váš souhlas, jsou uvedené níže.</translation>
+        </message>
+        <message>
+            <source>Off, so only USB devices and screens work on these ports. Turn it on to use docks, fast drives and other Thunderbolt or USB4 devices.</source>
+            <translation>Vypnuto, takže na těchto portech fungují jen zařízení USB a obrazovky. Zapněte ho, pokud chcete používat dokovací stanice, rychlé disky a další zařízení Thunderbolt nebo USB4.</translation>
+        </message>
+        <message>
+            <source>On</source>
+            <translation>Zapnuto</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <translation>Vypnuto</translation>
         </message>
     </context>
     <context>

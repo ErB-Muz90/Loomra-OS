@@ -430,6 +430,18 @@
             <source>Close</source>
             <translation>Sluiten</translation>
         </message>
+        <message>
+            <source>Mute reading</source>
+            <translation>Voorlezen dempen</translation>
+        </message>
+        <message>
+            <source>Unmute reading</source>
+            <translation>Dempen van voorlezen opheffen</translation>
+        </message>
+        <message>
+            <source>Reading volume</source>
+            <translation>Voorleesvolume</translation>
+        </message>
     </context>
     <context>
         <name>RecentRow</name>

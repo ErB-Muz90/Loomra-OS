@@ -2,6 +2,56 @@
 <!DOCTYPE TS>
 <TS version="2.1" language="hu">
     <context>
+        <name>AttachCard</name>
+        <message>
+            <source>Attach your report</source>
+            <translation>A jelentés csatolása</translation>
+        </message>
+        <message>
+            <source>Your report isn't on issue #%1 yet</source>
+            <translation>A jelentés még nem került fel a(z) #%1 számú hibajegyre</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>Bezárás</translation>
+        </message>
+        <message>
+            <source>Drag it into a comment on the issue, so the logs can be looked at.</source>
+            <translation>Húzza be a hibajegy egyik hozzászólásába, hogy a naplók megtekinthetők legyenek.</translation>
+        </message>
+        <message>
+            <source>Drag it into the description box on GitHub, and wait for it to upload before you submit.</source>
+            <translation>Húzza a GitHubon a leírás mezőbe, és a beküldés előtt várja meg, amíg feltöltődik.</translation>
+        </message>
+        <message>
+            <source>Show in folder</source>
+            <translation>Megjelenítés a mappában</translation>
+        </message>
+        <message>
+            <source>Open the issue</source>
+            <translation>A hibajegy megnyitása</translation>
+        </message>
+        <message>
+            <source>It's attached</source>
+            <translation>Csatolva</translation>
+        </message>
+    </context>
+    <context>
+        <name>AttachTiles</name>
+        <message>
+            <source>Drag this into a comment on the issue</source>
+            <translation>Húzza ezt a hibajegy egyik hozzászólásába</translation>
+        </message>
+        <message>
+            <source>Drag this into the description box</source>
+            <translation>Húzza ezt a leírás mezőbe</translation>
+        </message>
+        <message>
+            <source>Drag this in too, to play the video on the issue</source>
+            <translation>Ezt is húzza be, hogy a videó lejátszható legyen a hibajegyen</translation>
+        </message>
+    </context>
+    <context>
         <name>CrashNotify</name>
         <message>
             <source>The desktop</source>
@@ -26,6 +76,13 @@
         <message>
             <source>Report a problem</source>
             <translation>Probléma jelentése</translation>
+        </message>
+    </context>
+    <context>
+        <name>FileTile</name>
+        <message>
+            <source>Dropped. Wait for GitHub to finish uploading it.</source>
+            <translation>Behúzva. Várja meg, amíg a GitHub befejezi a feltöltést.</translation>
         </message>
     </context>
     <context>
@@ -63,14 +120,6 @@
             <translation>Jelentkezzen be a GitHubra, ha kéri.</translation>
         </message>
         <message>
-            <source>Drag %1 from your Downloads folder into the description box.</source>
-            <translation>Húzza a(z) %1 fájlt a Letöltések mappából a leírás mezőjébe.</translation>
-        </message>
-        <message>
-            <source>Submit the issue.</source>
-            <translation>Küldje be a hibajegyet.</translation>
-        </message>
-        <message>
             <source>Show the report in its folder</source>
             <translation>A jelentés megjelenítése a mappájában</translation>
         </message>
@@ -99,12 +148,32 @@
             <translation>Ablak bezárása</translation>
         </message>
         <message>
-            <source>To show the video on the issue, also drag %1 into the box.</source>
-            <translation>Ha a videót látni szeretné a hibajegyben, húzza a(z) %1 fájlt is a mezőbe.</translation>
+            <source>Your report isn't on the issue yet</source>
+            <translation>A jelentés még nem került fel a hibajegyre</translation>
         </message>
         <message>
-            <source>To show the videos on the issue, also drag %1 into the box.</source>
-            <translation>Ha a videókat látni szeretné a hibajegyben, húzza a(z) %1 fájlt is a mezőbe.</translation>
+            <source>Issue #%1 is up, but without the report, so the logs can't be looked at. Drag it into a comment on the issue:</source>
+            <translation>A(z) #%1 számú hibajegy elkészült, de a jelentés nélkül, így a naplók nem tekinthetők meg. Húzza be a jelentést a hibajegy egyik hozzászólásába:</translation>
+        </message>
+        <message>
+            <source>Drag the report below into the description box.</source>
+            <translation>Húzza az alábbi jelentést a leírás mezőbe.</translation>
+        </message>
+        <message>
+            <source>Drag the report and the video below into the description box.</source>
+            <translation>Húzza az alábbi jelentést és videót a leírás mezőbe.</translation>
+        </message>
+        <message>
+            <source>Once it has uploaded, submit the issue.</source>
+            <translation>Ha feltöltődött, küldje be a hibajegyet.</translation>
+        </message>
+        <message>
+            <source>This window will say when the report is on the issue.</source>
+            <translation>Ez az ablak jelzi, ha a jelentés felkerült a hibajegyre.</translation>
+        </message>
+        <message>
+            <source>Open the issue</source>
+            <translation>A hibajegy megnyitása</translation>
         </message>
     </context>
     <context>
@@ -829,6 +898,22 @@
         <message>
             <source>The video couldn't be read</source>
             <translation>A videót nem sikerült beolvasni</translation>
+        </message>
+        <message>
+            <source>Your report isn't on issue #%1 yet</source>
+            <translation>A jelentés még nem került fel a(z) #%1 számú hibajegyre</translation>
+        </message>
+        <message>
+            <source>Drag %1 from your Downloads folder into a comment on the issue, so the logs can be looked at.</source>
+            <translation>Húzza a(z) %1 fájlt a Letöltések mappából a hibajegy egyik hozzászólásába, hogy a naplók megtekinthetők legyenek.</translation>
+        </message>
+        <message>
+            <source>Open the issue</source>
+            <translation>A hibajegy megnyitása</translation>
+        </message>
+        <message>
+            <source>Show the file</source>
+            <translation>A fájl megjelenítése</translation>
         </message>
     </context>
     <context>

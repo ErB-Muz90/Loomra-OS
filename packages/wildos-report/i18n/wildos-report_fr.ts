@@ -2,6 +2,56 @@
 <!DOCTYPE TS>
 <TS version="2.1" language="fr">
     <context>
+        <name>AttachCard</name>
+        <message>
+            <source>Attach your report</source>
+            <translation>Joignez votre rapport</translation>
+        </message>
+        <message>
+            <source>Your report isn't on issue #%1 yet</source>
+            <translation>Votre rapport n'est pas encore joint au problème #%1</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>Fermer</translation>
+        </message>
+        <message>
+            <source>Drag it into a comment on the issue, so the logs can be looked at.</source>
+            <translation>Faites-le glisser dans un commentaire du problème pour que les journaux puissent être consultés.</translation>
+        </message>
+        <message>
+            <source>Drag it into the description box on GitHub, and wait for it to upload before you submit.</source>
+            <translation>Faites-le glisser dans la zone de description sur GitHub et attendez la fin du chargement avant d'envoyer.</translation>
+        </message>
+        <message>
+            <source>Show in folder</source>
+            <translation>Afficher dans le dossier</translation>
+        </message>
+        <message>
+            <source>Open the issue</source>
+            <translation>Ouvrir le problème</translation>
+        </message>
+        <message>
+            <source>It's attached</source>
+            <translation>Il est joint</translation>
+        </message>
+    </context>
+    <context>
+        <name>AttachTiles</name>
+        <message>
+            <source>Drag this into a comment on the issue</source>
+            <translation>Faites glisser ceci dans un commentaire du problème</translation>
+        </message>
+        <message>
+            <source>Drag this into the description box</source>
+            <translation>Faites glisser ceci dans la zone de description</translation>
+        </message>
+        <message>
+            <source>Drag this in too, to play the video on the issue</source>
+            <translation>Faites aussi glisser ceci pour lire la vidéo dans le problème</translation>
+        </message>
+    </context>
+    <context>
         <name>CrashNotify</name>
         <message>
             <source>The desktop</source>
@@ -26,6 +76,13 @@
         <message>
             <source>Report a problem</source>
             <translation>Signaler un problème</translation>
+        </message>
+    </context>
+    <context>
+        <name>FileTile</name>
+        <message>
+            <source>Dropped. Wait for GitHub to finish uploading it.</source>
+            <translation>Déposé. Attendez que GitHub ait fini de le charger.</translation>
         </message>
     </context>
     <context>
@@ -63,14 +120,6 @@
             <translation>Connectez-vous à GitHub s'il vous le demande.</translation>
         </message>
         <message>
-            <source>Drag %1 from your Downloads folder into the description box.</source>
-            <translation>Faites glisser %1 depuis votre dossier Téléchargements dans la zone de description.</translation>
-        </message>
-        <message>
-            <source>Submit the issue.</source>
-            <translation>Envoyez le problème.</translation>
-        </message>
-        <message>
             <source>Show the report in its folder</source>
             <translation>Afficher le rapport dans son dossier</translation>
         </message>
@@ -99,12 +148,32 @@
             <translation>Fermer la fenêtre</translation>
         </message>
         <message>
-            <source>To show the video on the issue, also drag %1 into the box.</source>
-            <translation>Pour afficher la vidéo dans le problème, faites aussi glisser %1 dans la zone.</translation>
+            <source>Your report isn't on the issue yet</source>
+            <translation>Votre rapport n'est pas encore joint au problème</translation>
         </message>
         <message>
-            <source>To show the videos on the issue, also drag %1 into the box.</source>
-            <translation>Pour afficher les vidéos dans le problème, faites aussi glisser %1 dans la zone.</translation>
+            <source>Issue #%1 is up, but without the report, so the logs can't be looked at. Drag it into a comment on the issue:</source>
+            <translation>Le problème #%1 est en ligne, mais sans le rapport, donc les journaux ne peuvent pas être consultés. Faites-le glisser dans un commentaire du problème :</translation>
+        </message>
+        <message>
+            <source>Drag the report below into the description box.</source>
+            <translation>Faites glisser le rapport ci-dessous dans la zone de description.</translation>
+        </message>
+        <message>
+            <source>Drag the report and the video below into the description box.</source>
+            <translation>Faites glisser le rapport et la vidéo ci-dessous dans la zone de description.</translation>
+        </message>
+        <message>
+            <source>Once it has uploaded, submit the issue.</source>
+            <translation>Une fois le chargement terminé, envoyez le problème.</translation>
+        </message>
+        <message>
+            <source>This window will say when the report is on the issue.</source>
+            <translation>Cette fenêtre vous dira quand le rapport sera joint au problème.</translation>
+        </message>
+        <message>
+            <source>Open the issue</source>
+            <translation>Ouvrir le problème</translation>
         </message>
     </context>
     <context>
@@ -829,6 +898,22 @@
         <message>
             <source>The video couldn't be read</source>
             <translation>La vidéo n'a pas pu être lue</translation>
+        </message>
+        <message>
+            <source>Your report isn't on issue #%1 yet</source>
+            <translation>Votre rapport n'est pas encore joint au problème #%1</translation>
+        </message>
+        <message>
+            <source>Drag %1 from your Downloads folder into a comment on the issue, so the logs can be looked at.</source>
+            <translation>Faites glisser %1 depuis votre dossier Téléchargements dans un commentaire du problème pour que les journaux puissent être consultés.</translation>
+        </message>
+        <message>
+            <source>Open the issue</source>
+            <translation>Ouvrir le problème</translation>
+        </message>
+        <message>
+            <source>Show the file</source>
+            <translation>Afficher le fichier</translation>
         </message>
     </context>
     <context>

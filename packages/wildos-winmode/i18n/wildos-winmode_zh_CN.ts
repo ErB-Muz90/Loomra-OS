@@ -1559,5 +1559,13 @@
             <source>Checking it against Microsoft's signature, %1%</source>
             <translation>正在与 Microsoft 的签名核对，%1%</translation>
         </message>
+        <message>
+            <source>One of Windows' setup steps was taking far too long, so setup skipped it and carried on.</source>
+            <translation>Windows 的某个设置步骤耗时过长，因此设置已跳过该步骤并继续进行。</translation>
+        </message>
+        <message>
+            <source>Windows stopped partway through getting ready. Try again, and if it happens again, send it with Report a problem so we can put it right.</source>
+            <translation>Windows 在准备过程中中途停止。请重试，如果再次出现，请通过“报告问题”发送给我们，以便我们修复。</translation>
+        </message>
     </context>
 </TS>

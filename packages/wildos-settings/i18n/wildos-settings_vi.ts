@@ -21045,6 +21045,38 @@
             <source>The device was not forgotten</source>
             <translation>Chưa xóa thiết bị khỏi danh sách nhớ</translation>
         </message>
+        <message>
+            <source>Nothing was changed</source>
+            <translation>Chưa có gì bị thay đổi</translation>
+        </message>
+        <message>
+            <source>The password was not given.</source>
+            <translation>Chưa nhập mật khẩu.</translation>
+        </message>
+        <message>
+            <source>Thunderbolt didn't start</source>
+            <translation>Thunderbolt không khởi động được</translation>
+        </message>
+        <message>
+            <source>It will be on after a restart.</source>
+            <translation>Sẽ bật sau khi khởi động lại.</translation>
+        </message>
+        <message>
+            <source>Thunderbolt is still in use</source>
+            <translation>Thunderbolt vẫn đang được sử dụng</translation>
+        </message>
+        <message>
+            <source>It will be off after a restart.</source>
+            <translation>Sẽ tắt sau khi khởi động lại.</translation>
+        </message>
+        <message>
+            <source>Thunderbolt wasn't turned on</source>
+            <translation>Chưa bật được Thunderbolt</translation>
+        </message>
+        <message>
+            <source>Thunderbolt wasn't turned off</source>
+            <translation>Chưa tắt được Thunderbolt</translation>
+        </message>
     </context>
     <context>
         <name>ThunderboltPage</name>
@@ -21115,6 +21147,34 @@
         <message>
             <source>Plug in a dock or other Thunderbolt device and it appears here.</source>
             <translation>Cắm đế cắm hoặc thiết bị Thunderbolt khác vào và nó sẽ xuất hiện ở đây.</translation>
+        </message>
+        <message>
+            <source>Thunderbolt and USB4</source>
+            <translation>Thunderbolt và USB4</translation>
+        </message>
+        <message>
+            <source>Turning off</source>
+            <translation>Đang tắt</translation>
+        </message>
+        <message>
+            <source>Turning on</source>
+            <translation>Đang bật</translation>
+        </message>
+        <message>
+            <source>Docks, drives, screens and graphics cards on Thunderbolt and USB4 work. Any that need your OK are listed below.</source>
+            <translation>Đế cắm, ổ đĩa, màn hình và card đồ họa qua Thunderbolt và USB4 đều hoạt động. Những thiết bị cần bạn cho phép được liệt kê bên dưới.</translation>
+        </message>
+        <message>
+            <source>Off, so only USB devices and screens work on these ports. Turn it on to use docks, fast drives and other Thunderbolt or USB4 devices.</source>
+            <translation>Đã tắt, nên các cổng này chỉ dùng được với thiết bị USB và màn hình. Hãy bật để dùng đế cắm, ổ đĩa tốc độ cao và các thiết bị Thunderbolt hoặc USB4 khác.</translation>
+        </message>
+        <message>
+            <source>On</source>
+            <translation>Bật</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <translation>Tắt</translation>
         </message>
     </context>
     <context>

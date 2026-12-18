@@ -430,6 +430,18 @@
             <source>Close</source>
             <translation>Schließen</translation>
         </message>
+        <message>
+            <source>Mute reading</source>
+            <translation>Vorlesen stummschalten</translation>
+        </message>
+        <message>
+            <source>Unmute reading</source>
+            <translation>Stummschaltung des Vorlesens aufheben</translation>
+        </message>
+        <message>
+            <source>Reading volume</source>
+            <translation>Lautstärke beim Vorlesen</translation>
+        </message>
     </context>
     <context>
         <name>RecentRow</name>

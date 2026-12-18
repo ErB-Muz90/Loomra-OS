@@ -1559,5 +1559,13 @@
             <source>Checking it against Microsoft's signature, %1%</source>
             <translation>Provjera prema Microsoftovu potpisu, %1%</translation>
         </message>
+        <message>
+            <source>One of Windows' setup steps was taking far too long, so setup skipped it and carried on.</source>
+            <translation>Jedan od koraka postavljanja sustava Windows trajao je predugo, pa ga je postavljanje preskočilo i nastavilo dalje.</translation>
+        </message>
+        <message>
+            <source>Windows stopped partway through getting ready. Try again, and if it happens again, send it with Report a problem so we can put it right.</source>
+            <translation>Windows se zaustavio usred pripreme. Pokušajte ponovno, a ako se to ponovi, pošaljite to putem Prijavi problem da to ispravimo.</translation>
+        </message>
     </context>
 </TS>

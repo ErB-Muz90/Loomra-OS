@@ -2,6 +2,56 @@
 <!DOCTYPE TS>
 <TS version="2.1" language="ca">
     <context>
+        <name>AttachCard</name>
+        <message>
+            <source>Attach your report</source>
+            <translation>Adjunta l'informe</translation>
+        </message>
+        <message>
+            <source>Your report isn't on issue #%1 yet</source>
+            <translation>El teu informe encara no és a la incidència #%1</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>Tanca</translation>
+        </message>
+        <message>
+            <source>Drag it into a comment on the issue, so the logs can be looked at.</source>
+            <translation>Arrossega'l a un comentari de la incidència perquè es puguin revisar els registres.</translation>
+        </message>
+        <message>
+            <source>Drag it into the description box on GitHub, and wait for it to upload before you submit.</source>
+            <translation>Arrossega'l al quadre de descripció de GitHub i espera que es pugi abans d'enviar-la.</translation>
+        </message>
+        <message>
+            <source>Show in folder</source>
+            <translation>Mostra a la carpeta</translation>
+        </message>
+        <message>
+            <source>Open the issue</source>
+            <translation>Obre la incidència</translation>
+        </message>
+        <message>
+            <source>It's attached</source>
+            <translation>Ja s'ha adjuntat</translation>
+        </message>
+    </context>
+    <context>
+        <name>AttachTiles</name>
+        <message>
+            <source>Drag this into a comment on the issue</source>
+            <translation>Arrossega això a un comentari de la incidència</translation>
+        </message>
+        <message>
+            <source>Drag this into the description box</source>
+            <translation>Arrossega això al quadre de descripció</translation>
+        </message>
+        <message>
+            <source>Drag this in too, to play the video on the issue</source>
+            <translation>Arrossega també això per reproduir el vídeo a la incidència</translation>
+        </message>
+    </context>
+    <context>
         <name>CrashNotify</name>
         <message>
             <source>The desktop</source>
@@ -26,6 +76,13 @@
         <message>
             <source>Report a problem</source>
             <translation>Informa d'un problema</translation>
+        </message>
+    </context>
+    <context>
+        <name>FileTile</name>
+        <message>
+            <source>Dropped. Wait for GitHub to finish uploading it.</source>
+            <translation>S'ha deixat anar. Espera que GitHub acabi de pujar-lo.</translation>
         </message>
     </context>
     <context>
@@ -63,14 +120,6 @@
             <translation>Inicia la sessió a GitHub si te'n demana.</translation>
         </message>
         <message>
-            <source>Drag %1 from your Downloads folder into the description box.</source>
-            <translation>Arrossega %1 de la carpeta Baixades al quadre de la descripció.</translation>
-        </message>
-        <message>
-            <source>Submit the issue.</source>
-            <translation>Envia la incidència.</translation>
-        </message>
-        <message>
             <source>Show the report in its folder</source>
             <translation>Mostra l'informe a la seva carpeta</translation>
         </message>
@@ -99,12 +148,32 @@
             <translation>Tanca la finestra</translation>
         </message>
         <message>
-            <source>To show the video on the issue, also drag %1 into the box.</source>
-            <translation>Per mostrar el vídeo a la incidència, arrossega també %1 al quadre.</translation>
+            <source>Your report isn't on the issue yet</source>
+            <translation>El teu informe encara no és a la incidència</translation>
         </message>
         <message>
-            <source>To show the videos on the issue, also drag %1 into the box.</source>
-            <translation>Per mostrar els vídeos a la incidència, arrossega també %1 al quadre.</translation>
+            <source>Issue #%1 is up, but without the report, so the logs can't be looked at. Drag it into a comment on the issue:</source>
+            <translation>La incidència #%1 ja és publicada, però sense l'informe, així que no es poden revisar els registres. Arrossega'l a un comentari de la incidència:</translation>
+        </message>
+        <message>
+            <source>Drag the report below into the description box.</source>
+            <translation>Arrossega l'informe de sota al quadre de descripció.</translation>
+        </message>
+        <message>
+            <source>Drag the report and the video below into the description box.</source>
+            <translation>Arrossega l'informe i el vídeo de sota al quadre de descripció.</translation>
+        </message>
+        <message>
+            <source>Once it has uploaded, submit the issue.</source>
+            <translation>Quan s'hagi pujat, envia la incidència.</translation>
+        </message>
+        <message>
+            <source>This window will say when the report is on the issue.</source>
+            <translation>Aquesta finestra t'avisarà quan l'informe sigui a la incidència.</translation>
+        </message>
+        <message>
+            <source>Open the issue</source>
+            <translation>Obre la incidència</translation>
         </message>
     </context>
     <context>
@@ -829,6 +898,22 @@
         <message>
             <source>The video couldn't be read</source>
             <translation>No s'ha pogut llegir el vídeo</translation>
+        </message>
+        <message>
+            <source>Your report isn't on issue #%1 yet</source>
+            <translation>El teu informe encara no és a la incidència #%1</translation>
+        </message>
+        <message>
+            <source>Drag %1 from your Downloads folder into a comment on the issue, so the logs can be looked at.</source>
+            <translation>Arrossega %1 de la carpeta Baixades a un comentari de la incidència perquè es puguin revisar els registres.</translation>
+        </message>
+        <message>
+            <source>Open the issue</source>
+            <translation>Obre la incidència</translation>
+        </message>
+        <message>
+            <source>Show the file</source>
+            <translation>Mostra el fitxer</translation>
         </message>
     </context>
     <context>

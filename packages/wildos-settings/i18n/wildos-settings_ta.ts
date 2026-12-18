@@ -21058,6 +21058,38 @@
             <source>The device was not forgotten</source>
             <translation>சாதனம் மறக்கப்படவில்லை</translation>
         </message>
+        <message>
+            <source>Nothing was changed</source>
+            <translation>எதுவும் மாற்றப்படவில்லை</translation>
+        </message>
+        <message>
+            <source>The password was not given.</source>
+            <translation>கடவுச்சொல் கொடுக்கப்படவில்லை.</translation>
+        </message>
+        <message>
+            <source>Thunderbolt didn't start</source>
+            <translation>Thunderbolt தொடங்கவில்லை</translation>
+        </message>
+        <message>
+            <source>It will be on after a restart.</source>
+            <translation>மறுதொடக்கத்திற்குப் பிறகு இது இயக்கத்தில் இருக்கும்.</translation>
+        </message>
+        <message>
+            <source>Thunderbolt is still in use</source>
+            <translation>Thunderbolt இன்னும் பயன்பாட்டில் உள்ளது</translation>
+        </message>
+        <message>
+            <source>It will be off after a restart.</source>
+            <translation>மறுதொடக்கத்திற்குப் பிறகு இது முடக்கத்தில் இருக்கும்.</translation>
+        </message>
+        <message>
+            <source>Thunderbolt wasn't turned on</source>
+            <translation>Thunderbolt இயக்கப்படவில்லை</translation>
+        </message>
+        <message>
+            <source>Thunderbolt wasn't turned off</source>
+            <translation>Thunderbolt முடக்கப்படவில்லை</translation>
+        </message>
     </context>
     <context>
         <name>ThunderboltPage</name>
@@ -21128,6 +21160,34 @@
         <message>
             <source>Plug in a dock or other Thunderbolt device and it appears here.</source>
             <translation>ஒரு டாக் அல்லது வேறொரு Thunderbolt சாதனத்தைச் செருகினால் அது இங்கே தோன்றும்.</translation>
+        </message>
+        <message>
+            <source>Thunderbolt and USB4</source>
+            <translation>Thunderbolt மற்றும் USB4</translation>
+        </message>
+        <message>
+            <source>Turning off</source>
+            <translation>முடக்குகிறது</translation>
+        </message>
+        <message>
+            <source>Turning on</source>
+            <translation>இயக்குகிறது</translation>
+        </message>
+        <message>
+            <source>Docks, drives, screens and graphics cards on Thunderbolt and USB4 work. Any that need your OK are listed below.</source>
+            <translation>Thunderbolt மற்றும் USB4 இல் உள்ள டாக்குகள், டிரைவ்கள், திரைகள், கிராஃபிக்ஸ் கார்டுகள் வேலை செய்கின்றன. உங்கள் ஒப்புதல் தேவைப்படுபவை கீழே பட்டியலிடப்பட்டுள்ளன.</translation>
+        </message>
+        <message>
+            <source>Off, so only USB devices and screens work on these ports. Turn it on to use docks, fast drives and other Thunderbolt or USB4 devices.</source>
+            <translation>முடக்கத்தில் உள்ளது, எனவே இந்தப் போர்ட்களில் USB சாதனங்களும் திரைகளும் மட்டுமே வேலை செய்யும். டாக்குகள், வேகமான டிரைவ்கள் மற்றும் பிற Thunderbolt அல்லது USB4 சாதனங்களைப் பயன்படுத்த இதை இயக்கவும்.</translation>
+        </message>
+        <message>
+            <source>On</source>
+            <translation>இயக்கத்தில்</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <translation>முடக்கத்தில்</translation>
         </message>
     </context>
     <context>

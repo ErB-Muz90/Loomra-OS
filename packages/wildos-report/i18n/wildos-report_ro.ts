@@ -2,6 +2,56 @@
 <!DOCTYPE TS>
 <TS version="2.1" language="ro">
     <context>
+        <name>AttachCard</name>
+        <message>
+            <source>Attach your report</source>
+            <translation>Atașați raportul</translation>
+        </message>
+        <message>
+            <source>Your report isn't on issue #%1 yet</source>
+            <translation>Raportul dvs. nu este încă atașat la problema #%1</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>Închidere</translation>
+        </message>
+        <message>
+            <source>Drag it into a comment on the issue, so the logs can be looked at.</source>
+            <translation>Trageți-l într-un comentariu la problemă, ca jurnalele să poată fi examinate.</translation>
+        </message>
+        <message>
+            <source>Drag it into the description box on GitHub, and wait for it to upload before you submit.</source>
+            <translation>Trageți-l în caseta de descriere de pe GitHub și așteptați să se încarce înainte de a trimite.</translation>
+        </message>
+        <message>
+            <source>Show in folder</source>
+            <translation>Afișare în folder</translation>
+        </message>
+        <message>
+            <source>Open the issue</source>
+            <translation>Deschidere problemă</translation>
+        </message>
+        <message>
+            <source>It's attached</source>
+            <translation>Este atașat</translation>
+        </message>
+    </context>
+    <context>
+        <name>AttachTiles</name>
+        <message>
+            <source>Drag this into a comment on the issue</source>
+            <translation>Trageți acest fișier într-un comentariu la problemă</translation>
+        </message>
+        <message>
+            <source>Drag this into the description box</source>
+            <translation>Trageți acest fișier în caseta de descriere</translation>
+        </message>
+        <message>
+            <source>Drag this in too, to play the video on the issue</source>
+            <translation>Trageți și acest fișier, ca videoclipul să poată fi redat în problemă</translation>
+        </message>
+    </context>
+    <context>
         <name>CrashNotify</name>
         <message>
             <source>The desktop</source>
@@ -26,6 +76,13 @@
         <message>
             <source>Report a problem</source>
             <translation>Raportați o problemă</translation>
+        </message>
+    </context>
+    <context>
+        <name>FileTile</name>
+        <message>
+            <source>Dropped. Wait for GitHub to finish uploading it.</source>
+            <translation>Plasat. Așteptați ca GitHub să termine încărcarea.</translation>
         </message>
     </context>
     <context>
@@ -63,14 +120,6 @@
             <translation>Conectați-vă la GitHub dacă vi se cere.</translation>
         </message>
         <message>
-            <source>Drag %1 from your Downloads folder into the description box.</source>
-            <translation>Trageți %1 din folderul Descărcări în caseta de descriere.</translation>
-        </message>
-        <message>
-            <source>Submit the issue.</source>
-            <translation>Trimiteți problema.</translation>
-        </message>
-        <message>
             <source>Show the report in its folder</source>
             <translation>Afișare raport în folder</translation>
         </message>
@@ -99,12 +148,32 @@
             <translation>Închidere fereastră</translation>
         </message>
         <message>
-            <source>To show the video on the issue, also drag %1 into the box.</source>
-            <translation>Pentru a afișa videoclipul în problemă, trageți și %1 în casetă.</translation>
+            <source>Your report isn't on the issue yet</source>
+            <translation>Raportul dvs. nu este încă atașat la problemă</translation>
         </message>
         <message>
-            <source>To show the videos on the issue, also drag %1 into the box.</source>
-            <translation>Pentru a afișa videoclipurile în problemă, trageți și %1 în casetă.</translation>
+            <source>Issue #%1 is up, but without the report, so the logs can't be looked at. Drag it into a comment on the issue:</source>
+            <translation>Problema #%1 a fost publicată, dar fără raport, deci jurnalele nu pot fi examinate. Trageți-l într-un comentariu la problemă:</translation>
+        </message>
+        <message>
+            <source>Drag the report below into the description box.</source>
+            <translation>Trageți raportul de mai jos în caseta de descriere.</translation>
+        </message>
+        <message>
+            <source>Drag the report and the video below into the description box.</source>
+            <translation>Trageți raportul și videoclipul de mai jos în caseta de descriere.</translation>
+        </message>
+        <message>
+            <source>Once it has uploaded, submit the issue.</source>
+            <translation>După ce s-a încărcat, trimiteți problema.</translation>
+        </message>
+        <message>
+            <source>This window will say when the report is on the issue.</source>
+            <translation>Această fereastră vă spune când raportul este atașat la problemă.</translation>
+        </message>
+        <message>
+            <source>Open the issue</source>
+            <translation>Deschidere problemă</translation>
         </message>
     </context>
     <context>
@@ -829,6 +898,22 @@
         <message>
             <source>The video couldn't be read</source>
             <translation>Videoclipul nu a putut fi citit</translation>
+        </message>
+        <message>
+            <source>Your report isn't on issue #%1 yet</source>
+            <translation>Raportul dvs. nu este încă atașat la problema #%1</translation>
+        </message>
+        <message>
+            <source>Drag %1 from your Downloads folder into a comment on the issue, so the logs can be looked at.</source>
+            <translation>Trageți %1 din folderul Descărcări într-un comentariu la problemă, ca jurnalele să poată fi examinate.</translation>
+        </message>
+        <message>
+            <source>Open the issue</source>
+            <translation>Deschidere problemă</translation>
+        </message>
+        <message>
+            <source>Show the file</source>
+            <translation>Afișare fișier</translation>
         </message>
     </context>
     <context>

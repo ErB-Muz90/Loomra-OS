@@ -21071,6 +21071,38 @@
             <source>The device was not forgotten</source>
             <translation>Уређај није заборављен</translation>
         </message>
+        <message>
+            <source>Nothing was changed</source>
+            <translation>Ништа није промењено</translation>
+        </message>
+        <message>
+            <source>The password was not given.</source>
+            <translation>Лозинка није унета.</translation>
+        </message>
+        <message>
+            <source>Thunderbolt didn't start</source>
+            <translation>Thunderbolt се није покренуо</translation>
+        </message>
+        <message>
+            <source>It will be on after a restart.</source>
+            <translation>Биће укључен после поновног покретања.</translation>
+        </message>
+        <message>
+            <source>Thunderbolt is still in use</source>
+            <translation>Thunderbolt се још увек користи</translation>
+        </message>
+        <message>
+            <source>It will be off after a restart.</source>
+            <translation>Биће искључен после поновног покретања.</translation>
+        </message>
+        <message>
+            <source>Thunderbolt wasn't turned on</source>
+            <translation>Thunderbolt није укључен</translation>
+        </message>
+        <message>
+            <source>Thunderbolt wasn't turned off</source>
+            <translation>Thunderbolt није искључен</translation>
+        </message>
     </context>
     <context>
         <name>ThunderboltPage</name>
@@ -21141,6 +21173,34 @@
         <message>
             <source>Plug in a dock or other Thunderbolt device and it appears here.</source>
             <translation>Прикључите док станицу или други Thunderbolt уређај и појавиће се овде.</translation>
+        </message>
+        <message>
+            <source>Thunderbolt and USB4</source>
+            <translation>Thunderbolt и USB4</translation>
+        </message>
+        <message>
+            <source>Turning off</source>
+            <translation>Искључивање</translation>
+        </message>
+        <message>
+            <source>Turning on</source>
+            <translation>Укључивање</translation>
+        </message>
+        <message>
+            <source>Docks, drives, screens and graphics cards on Thunderbolt and USB4 work. Any that need your OK are listed below.</source>
+            <translation>Док станице, дискови, екрани и графичке картице повезани преко Thunderbolt и USB4 везе раде. Они којима је потребно ваше одобрење наведени су испод.</translation>
+        </message>
+        <message>
+            <source>Off, so only USB devices and screens work on these ports. Turn it on to use docks, fast drives and other Thunderbolt or USB4 devices.</source>
+            <translation>Искључено, па на овим портовима раде само USB уређаји и екрани. Укључите га да бисте користили док станице, брзе дискове и друге Thunderbolt или USB4 уређаје.</translation>
+        </message>
+        <message>
+            <source>On</source>
+            <translation>Укључено</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <translation>Искључено</translation>
         </message>
     </context>
     <context>

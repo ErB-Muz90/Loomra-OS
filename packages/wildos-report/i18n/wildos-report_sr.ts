@@ -2,6 +2,56 @@
 <!DOCTYPE TS>
 <TS version="2.1" language="sr">
     <context>
+        <name>AttachCard</name>
+        <message>
+            <source>Attach your report</source>
+            <translation>Приложите извештај</translation>
+        </message>
+        <message>
+            <source>Your report isn't on issue #%1 yet</source>
+            <translation>Ваш извештај још није на проблему #%1</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>Затвори</translation>
+        </message>
+        <message>
+            <source>Drag it into a comment on the issue, so the logs can be looked at.</source>
+            <translation>Превуците га у коментар на проблему да би дневници могли да се прегледају.</translation>
+        </message>
+        <message>
+            <source>Drag it into the description box on GitHub, and wait for it to upload before you submit.</source>
+            <translation>Превуците га у поље за опис на GitHub-у и пре слања сачекајте да се отпреми.</translation>
+        </message>
+        <message>
+            <source>Show in folder</source>
+            <translation>Прикажи у фасцикли</translation>
+        </message>
+        <message>
+            <source>Open the issue</source>
+            <translation>Отвори проблем</translation>
+        </message>
+        <message>
+            <source>It's attached</source>
+            <translation>Извештај је приложен</translation>
+        </message>
+    </context>
+    <context>
+        <name>AttachTiles</name>
+        <message>
+            <source>Drag this into a comment on the issue</source>
+            <translation>Превуците ово у коментар на проблему</translation>
+        </message>
+        <message>
+            <source>Drag this into the description box</source>
+            <translation>Превуците ово у поље за опис</translation>
+        </message>
+        <message>
+            <source>Drag this in too, to play the video on the issue</source>
+            <translation>Превуците и ово да би се видео репродуковао на проблему</translation>
+        </message>
+    </context>
+    <context>
         <name>CrashNotify</name>
         <message>
             <source>The desktop</source>
@@ -26,6 +76,13 @@
         <message>
             <source>Report a problem</source>
             <translation>Пријави проблем</translation>
+        </message>
+    </context>
+    <context>
+        <name>FileTile</name>
+        <message>
+            <source>Dropped. Wait for GitHub to finish uploading it.</source>
+            <translation>Спуштено. Сачекајте да GitHub заврши отпремање.</translation>
         </message>
     </context>
     <context>
@@ -63,14 +120,6 @@
             <translation>Пријавите се на GitHub ако то затражи.</translation>
         </message>
         <message>
-            <source>Drag %1 from your Downloads folder into the description box.</source>
-            <translation>Превуците %1 из фасцикле Преузимања у поље за опис.</translation>
-        </message>
-        <message>
-            <source>Submit the issue.</source>
-            <translation>Пошаљите проблем.</translation>
-        </message>
-        <message>
             <source>Show the report in its folder</source>
             <translation>Прикажи извештај у фасцикли</translation>
         </message>
@@ -99,12 +148,32 @@
             <translation>Затвори прозор</translation>
         </message>
         <message>
-            <source>To show the video on the issue, also drag %1 into the box.</source>
-            <translation>Да би се видео приказао у проблему, превуците и %1 у поље.</translation>
+            <source>Your report isn't on the issue yet</source>
+            <translation>Ваш извештај још није на проблему</translation>
         </message>
         <message>
-            <source>To show the videos on the issue, also drag %1 into the box.</source>
-            <translation>Да би се видео снимци приказали у проблему, превуците и %1 у поље.</translation>
+            <source>Issue #%1 is up, but without the report, so the logs can't be looked at. Drag it into a comment on the issue:</source>
+            <translation>Проблем #%1 је објављен, али без извештаја, па дневници не могу да се прегледају. Превуците га у коментар на проблему:</translation>
+        </message>
+        <message>
+            <source>Drag the report below into the description box.</source>
+            <translation>Превуците извештај испод у поље за опис.</translation>
+        </message>
+        <message>
+            <source>Drag the report and the video below into the description box.</source>
+            <translation>Превуците извештај и видео испод у поље за опис.</translation>
+        </message>
+        <message>
+            <source>Once it has uploaded, submit the issue.</source>
+            <translation>Када се отпреми, пошаљите проблем.</translation>
+        </message>
+        <message>
+            <source>This window will say when the report is on the issue.</source>
+            <translation>Овај прозор ће рећи када извештај буде на проблему.</translation>
+        </message>
+        <message>
+            <source>Open the issue</source>
+            <translation>Отвори проблем</translation>
         </message>
     </context>
     <context>
@@ -829,6 +898,22 @@
         <message>
             <source>The video couldn't be read</source>
             <translation>Видео није могао да се прочита</translation>
+        </message>
+        <message>
+            <source>Your report isn't on issue #%1 yet</source>
+            <translation>Ваш извештај још није на проблему #%1</translation>
+        </message>
+        <message>
+            <source>Drag %1 from your Downloads folder into a comment on the issue, so the logs can be looked at.</source>
+            <translation>Превуците %1 из фасцикле Преузимања у коментар на проблему да би дневници могли да се прегледају.</translation>
+        </message>
+        <message>
+            <source>Open the issue</source>
+            <translation>Отвори проблем</translation>
+        </message>
+        <message>
+            <source>Show the file</source>
+            <translation>Прикажи датотеку</translation>
         </message>
     </context>
     <context>

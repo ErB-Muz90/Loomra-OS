@@ -21058,6 +21058,38 @@
             <source>The device was not forgotten</source>
             <translation>Het apparaat is niet vergeten</translation>
         </message>
+        <message>
+            <source>Nothing was changed</source>
+            <translation>Er is niets gewijzigd</translation>
+        </message>
+        <message>
+            <source>The password was not given.</source>
+            <translation>Het wachtwoord is niet opgegeven.</translation>
+        </message>
+        <message>
+            <source>Thunderbolt didn't start</source>
+            <translation>Thunderbolt is niet gestart</translation>
+        </message>
+        <message>
+            <source>It will be on after a restart.</source>
+            <translation>Het staat aan nadat je opnieuw hebt opgestart.</translation>
+        </message>
+        <message>
+            <source>Thunderbolt is still in use</source>
+            <translation>Thunderbolt wordt nog gebruikt</translation>
+        </message>
+        <message>
+            <source>It will be off after a restart.</source>
+            <translation>Het staat uit nadat je opnieuw hebt opgestart.</translation>
+        </message>
+        <message>
+            <source>Thunderbolt wasn't turned on</source>
+            <translation>Thunderbolt is niet ingeschakeld</translation>
+        </message>
+        <message>
+            <source>Thunderbolt wasn't turned off</source>
+            <translation>Thunderbolt is niet uitgeschakeld</translation>
+        </message>
     </context>
     <context>
         <name>ThunderboltPage</name>
@@ -21128,6 +21160,34 @@
         <message>
             <source>Plug in a dock or other Thunderbolt device and it appears here.</source>
             <translation>Sluit een dockingstation of ander Thunderbolt-apparaat aan en het verschijnt hier.</translation>
+        </message>
+        <message>
+            <source>Thunderbolt and USB4</source>
+            <translation>Thunderbolt en USB4</translation>
+        </message>
+        <message>
+            <source>Turning off</source>
+            <translation>Wordt uitgeschakeld</translation>
+        </message>
+        <message>
+            <source>Turning on</source>
+            <translation>Wordt ingeschakeld</translation>
+        </message>
+        <message>
+            <source>Docks, drives, screens and graphics cards on Thunderbolt and USB4 work. Any that need your OK are listed below.</source>
+            <translation>Docks, schijven, schermen en videokaarten via Thunderbolt en USB4 werken. Apparaten die je toestemming nodig hebben, staan hieronder.</translation>
+        </message>
+        <message>
+            <source>Off, so only USB devices and screens work on these ports. Turn it on to use docks, fast drives and other Thunderbolt or USB4 devices.</source>
+            <translation>Uit, dus op deze poorten werken alleen USB-apparaten en schermen. Schakel het in om docks, snelle schijven en andere Thunderbolt- of USB4-apparaten te gebruiken.</translation>
+        </message>
+        <message>
+            <source>On</source>
+            <translation>Aan</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <translation>Uit</translation>
         </message>
     </context>
     <context>

@@ -21058,6 +21058,38 @@
             <source>The device was not forgotten</source>
             <translation>Η συσκευή δεν καταργήθηκε από τη λίστα</translation>
         </message>
+        <message>
+            <source>Nothing was changed</source>
+            <translation>Δεν άλλαξε τίποτα</translation>
+        </message>
+        <message>
+            <source>The password was not given.</source>
+            <translation>Δεν δόθηκε ο κωδικός πρόσβασης.</translation>
+        </message>
+        <message>
+            <source>Thunderbolt didn't start</source>
+            <translation>Το Thunderbolt δεν ξεκίνησε</translation>
+        </message>
+        <message>
+            <source>It will be on after a restart.</source>
+            <translation>Θα ενεργοποιηθεί μετά από επανεκκίνηση.</translation>
+        </message>
+        <message>
+            <source>Thunderbolt is still in use</source>
+            <translation>Το Thunderbolt χρησιμοποιείται ακόμα</translation>
+        </message>
+        <message>
+            <source>It will be off after a restart.</source>
+            <translation>Θα απενεργοποιηθεί μετά από επανεκκίνηση.</translation>
+        </message>
+        <message>
+            <source>Thunderbolt wasn't turned on</source>
+            <translation>Το Thunderbolt δεν ενεργοποιήθηκε</translation>
+        </message>
+        <message>
+            <source>Thunderbolt wasn't turned off</source>
+            <translation>Το Thunderbolt δεν απενεργοποιήθηκε</translation>
+        </message>
     </context>
     <context>
         <name>ThunderboltPage</name>
@@ -21128,6 +21160,34 @@
         <message>
             <source>Plug in a dock or other Thunderbolt device and it appears here.</source>
             <translation>Συνδέστε μια βάση σύνδεσης ή άλλη συσκευή Thunderbolt και θα εμφανιστεί εδώ.</translation>
+        </message>
+        <message>
+            <source>Thunderbolt and USB4</source>
+            <translation>Thunderbolt και USB4</translation>
+        </message>
+        <message>
+            <source>Turning off</source>
+            <translation>Απενεργοποίηση</translation>
+        </message>
+        <message>
+            <source>Turning on</source>
+            <translation>Ενεργοποίηση</translation>
+        </message>
+        <message>
+            <source>Docks, drives, screens and graphics cards on Thunderbolt and USB4 work. Any that need your OK are listed below.</source>
+            <translation>Οι σταθμοί σύνδεσης, οι μονάδες δίσκου, οι οθόνες και οι κάρτες γραφικών σε Thunderbolt και USB4 λειτουργούν. Όσες χρειάζονται την έγκρισή σας εμφανίζονται παρακάτω.</translation>
+        </message>
+        <message>
+            <source>Off, so only USB devices and screens work on these ports. Turn it on to use docks, fast drives and other Thunderbolt or USB4 devices.</source>
+            <translation>Ανενεργό, επομένως σε αυτές τις θύρες λειτουργούν μόνο συσκευές USB και οθόνες. Ενεργοποιήστε το για να χρησιμοποιήσετε σταθμούς σύνδεσης, γρήγορες μονάδες δίσκου και άλλες συσκευές Thunderbolt ή USB4.</translation>
+        </message>
+        <message>
+            <source>On</source>
+            <translation>Ενεργό</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <translation>Ανενεργό</translation>
         </message>
     </context>
     <context>

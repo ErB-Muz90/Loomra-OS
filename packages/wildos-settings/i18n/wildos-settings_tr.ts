@@ -21045,6 +21045,38 @@
             <source>The device was not forgotten</source>
             <translation>Cihaz unutulmadı</translation>
         </message>
+        <message>
+            <source>Nothing was changed</source>
+            <translation>Hiçbir şey değiştirilmedi</translation>
+        </message>
+        <message>
+            <source>The password was not given.</source>
+            <translation>Parola verilmedi.</translation>
+        </message>
+        <message>
+            <source>Thunderbolt didn't start</source>
+            <translation>Thunderbolt başlamadı</translation>
+        </message>
+        <message>
+            <source>It will be on after a restart.</source>
+            <translation>Yeniden başlatmadan sonra açık olacak.</translation>
+        </message>
+        <message>
+            <source>Thunderbolt is still in use</source>
+            <translation>Thunderbolt hâlâ kullanımda</translation>
+        </message>
+        <message>
+            <source>It will be off after a restart.</source>
+            <translation>Yeniden başlatmadan sonra kapalı olacak.</translation>
+        </message>
+        <message>
+            <source>Thunderbolt wasn't turned on</source>
+            <translation>Thunderbolt açılmadı</translation>
+        </message>
+        <message>
+            <source>Thunderbolt wasn't turned off</source>
+            <translation>Thunderbolt kapatılmadı</translation>
+        </message>
     </context>
     <context>
         <name>ThunderboltPage</name>
@@ -21115,6 +21147,34 @@
         <message>
             <source>Plug in a dock or other Thunderbolt device and it appears here.</source>
             <translation>Bir yuva veya başka bir Thunderbolt cihazı takın, burada görünür.</translation>
+        </message>
+        <message>
+            <source>Thunderbolt and USB4</source>
+            <translation>Thunderbolt ve USB4</translation>
+        </message>
+        <message>
+            <source>Turning off</source>
+            <translation>Kapatılıyor</translation>
+        </message>
+        <message>
+            <source>Turning on</source>
+            <translation>Açılıyor</translation>
+        </message>
+        <message>
+            <source>Docks, drives, screens and graphics cards on Thunderbolt and USB4 work. Any that need your OK are listed below.</source>
+            <translation>Thunderbolt ve USB4 üzerindeki yuvalar, sürücüler, ekranlar ve ekran kartları çalışır. Onayınızı gerektirenler aşağıda listelenir.</translation>
+        </message>
+        <message>
+            <source>Off, so only USB devices and screens work on these ports. Turn it on to use docks, fast drives and other Thunderbolt or USB4 devices.</source>
+            <translation>Kapalı, bu nedenle bu bağlantı noktalarında yalnızca USB cihazları ve ekranlar çalışır. Yuvaları, hızlı sürücüleri ve diğer Thunderbolt veya USB4 cihazlarını kullanmak için açın.</translation>
+        </message>
+        <message>
+            <source>On</source>
+            <translation>Açık</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <translation>Kapalı</translation>
         </message>
     </context>
     <context>

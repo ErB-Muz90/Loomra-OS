@@ -2,6 +2,56 @@
 <!DOCTYPE TS>
 <TS version="2.1" language="it">
     <context>
+        <name>AttachCard</name>
+        <message>
+            <source>Attach your report</source>
+            <translation>Allega il tuo report</translation>
+        </message>
+        <message>
+            <source>Your report isn't on issue #%1 yet</source>
+            <translation>Il tuo report non è ancora nella segnalazione #%1</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>Chiudi</translation>
+        </message>
+        <message>
+            <source>Drag it into a comment on the issue, so the logs can be looked at.</source>
+            <translation>Trascinalo in un commento della segnalazione, così i log potranno essere esaminati.</translation>
+        </message>
+        <message>
+            <source>Drag it into the description box on GitHub, and wait for it to upload before you submit.</source>
+            <translation>Trascinalo nella casella della descrizione su GitHub e attendi che venga caricato prima di inviare.</translation>
+        </message>
+        <message>
+            <source>Show in folder</source>
+            <translation>Mostra nella cartella</translation>
+        </message>
+        <message>
+            <source>Open the issue</source>
+            <translation>Apri la segnalazione</translation>
+        </message>
+        <message>
+            <source>It's attached</source>
+            <translation>È allegato</translation>
+        </message>
+    </context>
+    <context>
+        <name>AttachTiles</name>
+        <message>
+            <source>Drag this into a comment on the issue</source>
+            <translation>Trascina questo in un commento della segnalazione</translation>
+        </message>
+        <message>
+            <source>Drag this into the description box</source>
+            <translation>Trascina questo nella casella della descrizione</translation>
+        </message>
+        <message>
+            <source>Drag this in too, to play the video on the issue</source>
+            <translation>Trascina anche questo per riprodurre il video nella segnalazione</translation>
+        </message>
+    </context>
+    <context>
         <name>CrashNotify</name>
         <message>
             <source>The desktop</source>
@@ -26,6 +76,13 @@
         <message>
             <source>Report a problem</source>
             <translation>Segnala un problema</translation>
+        </message>
+    </context>
+    <context>
+        <name>FileTile</name>
+        <message>
+            <source>Dropped. Wait for GitHub to finish uploading it.</source>
+            <translation>Rilasciato. Attendi che GitHub finisca di caricarlo.</translation>
         </message>
     </context>
     <context>
@@ -63,14 +120,6 @@
             <translation>Accedi a GitHub se te lo chiede.</translation>
         </message>
         <message>
-            <source>Drag %1 from your Downloads folder into the description box.</source>
-            <translation>Trascina %1 dalla cartella Download nella casella della descrizione.</translation>
-        </message>
-        <message>
-            <source>Submit the issue.</source>
-            <translation>Invia la segnalazione.</translation>
-        </message>
-        <message>
             <source>Show the report in its folder</source>
             <translation>Mostra il report nella sua cartella</translation>
         </message>
@@ -99,12 +148,32 @@
             <translation>Chiudi finestra</translation>
         </message>
         <message>
-            <source>To show the video on the issue, also drag %1 into the box.</source>
-            <translation>Per mostrare il video nella segnalazione, trascina anche %1 nella casella.</translation>
+            <source>Your report isn't on the issue yet</source>
+            <translation>Il tuo report non è ancora nella segnalazione</translation>
         </message>
         <message>
-            <source>To show the videos on the issue, also drag %1 into the box.</source>
-            <translation>Per mostrare i video nella segnalazione, trascina anche %1 nella casella.</translation>
+            <source>Issue #%1 is up, but without the report, so the logs can't be looked at. Drag it into a comment on the issue:</source>
+            <translation>La segnalazione #%1 è online, ma senza il report, quindi i log non possono essere esaminati. Trascinalo in un commento della segnalazione:</translation>
+        </message>
+        <message>
+            <source>Drag the report below into the description box.</source>
+            <translation>Trascina il report qui sotto nella casella della descrizione.</translation>
+        </message>
+        <message>
+            <source>Drag the report and the video below into the description box.</source>
+            <translation>Trascina il report e il video qui sotto nella casella della descrizione.</translation>
+        </message>
+        <message>
+            <source>Once it has uploaded, submit the issue.</source>
+            <translation>Al termine del caricamento, invia la segnalazione.</translation>
+        </message>
+        <message>
+            <source>This window will say when the report is on the issue.</source>
+            <translation>Questa finestra ti avviserà quando il report sarà nella segnalazione.</translation>
+        </message>
+        <message>
+            <source>Open the issue</source>
+            <translation>Apri la segnalazione</translation>
         </message>
     </context>
     <context>
@@ -829,6 +898,22 @@
         <message>
             <source>The video couldn't be read</source>
             <translation>Non è stato possibile leggere il video</translation>
+        </message>
+        <message>
+            <source>Your report isn't on issue #%1 yet</source>
+            <translation>Il tuo report non è ancora nella segnalazione #%1</translation>
+        </message>
+        <message>
+            <source>Drag %1 from your Downloads folder into a comment on the issue, so the logs can be looked at.</source>
+            <translation>Trascina %1 dalla cartella Download in un commento della segnalazione, così i log potranno essere esaminati.</translation>
+        </message>
+        <message>
+            <source>Open the issue</source>
+            <translation>Apri la segnalazione</translation>
+        </message>
+        <message>
+            <source>Show the file</source>
+            <translation>Mostra il file</translation>
         </message>
     </context>
     <context>

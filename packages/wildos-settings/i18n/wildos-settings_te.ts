@@ -21058,6 +21058,38 @@
             <source>The device was not forgotten</source>
             <translation>పరికరం మర్చిపోబడలేదు</translation>
         </message>
+        <message>
+            <source>Nothing was changed</source>
+            <translation>ఏదీ మార్చబడలేదు</translation>
+        </message>
+        <message>
+            <source>The password was not given.</source>
+            <translation>పాస్‌వర్డ్ ఇవ్వలేదు.</translation>
+        </message>
+        <message>
+            <source>Thunderbolt didn't start</source>
+            <translation>Thunderbolt ప్రారంభం కాలేదు</translation>
+        </message>
+        <message>
+            <source>It will be on after a restart.</source>
+            <translation>పునఃప్రారంభించిన తర్వాత ఇది ఆన్ అవుతుంది.</translation>
+        </message>
+        <message>
+            <source>Thunderbolt is still in use</source>
+            <translation>Thunderbolt ఇంకా ఉపయోగంలో ఉంది</translation>
+        </message>
+        <message>
+            <source>It will be off after a restart.</source>
+            <translation>పునఃప్రారంభించిన తర్వాత ఇది ఆఫ్ అవుతుంది.</translation>
+        </message>
+        <message>
+            <source>Thunderbolt wasn't turned on</source>
+            <translation>Thunderbolt ఆన్ కాలేదు</translation>
+        </message>
+        <message>
+            <source>Thunderbolt wasn't turned off</source>
+            <translation>Thunderbolt ఆఫ్ కాలేదు</translation>
+        </message>
     </context>
     <context>
         <name>ThunderboltPage</name>
@@ -21128,6 +21160,34 @@
         <message>
             <source>Plug in a dock or other Thunderbolt device and it appears here.</source>
             <translation>డాక్ లేదా మరో Thunderbolt పరికరాన్ని ప్లగ్ చేయండి, అది ఇక్కడ కనిపిస్తుంది.</translation>
+        </message>
+        <message>
+            <source>Thunderbolt and USB4</source>
+            <translation>Thunderbolt మరియు USB4</translation>
+        </message>
+        <message>
+            <source>Turning off</source>
+            <translation>ఆఫ్ చేస్తోంది</translation>
+        </message>
+        <message>
+            <source>Turning on</source>
+            <translation>ఆన్ చేస్తోంది</translation>
+        </message>
+        <message>
+            <source>Docks, drives, screens and graphics cards on Thunderbolt and USB4 work. Any that need your OK are listed below.</source>
+            <translation>Thunderbolt మరియు USB4లోని డాక్‌లు, డ్రైవ్‌లు, స్క్రీన్‌లు, గ్రాఫిక్స్ కార్డ్‌లు పని చేస్తాయి. మీ అనుమతి అవసరమైనవి కింద జాబితా చేయబడ్డాయి.</translation>
+        </message>
+        <message>
+            <source>Off, so only USB devices and screens work on these ports. Turn it on to use docks, fast drives and other Thunderbolt or USB4 devices.</source>
+            <translation>ఆఫ్‌లో ఉంది, కాబట్టి ఈ పోర్ట్‌లలో USB పరికరాలు, స్క్రీన్‌లు మాత్రమే పని చేస్తాయి. డాక్‌లు, వేగవంతమైన డ్రైవ్‌లు, ఇతర Thunderbolt లేదా USB4 పరికరాలను ఉపయోగించడానికి దీన్ని ఆన్ చేయండి.</translation>
+        </message>
+        <message>
+            <source>On</source>
+            <translation>ఆన్</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <translation>ఆఫ్</translation>
         </message>
     </context>
     <context>

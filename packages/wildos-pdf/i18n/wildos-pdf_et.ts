@@ -430,6 +430,18 @@
             <source>Close</source>
             <translation>Sule</translation>
         </message>
+        <message>
+            <source>Mute reading</source>
+            <translation>Vaigista lugemine</translation>
+        </message>
+        <message>
+            <source>Unmute reading</source>
+            <translation>Tühista lugemise vaigistus</translation>
+        </message>
+        <message>
+            <source>Reading volume</source>
+            <translation>Lugemise helitugevus</translation>
+        </message>
     </context>
     <context>
         <name>RecentRow</name>

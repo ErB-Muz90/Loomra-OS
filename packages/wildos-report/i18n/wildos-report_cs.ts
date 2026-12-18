@@ -2,6 +2,56 @@
 <!DOCTYPE TS>
 <TS version="2.1" language="cs">
     <context>
+        <name>AttachCard</name>
+        <message>
+            <source>Attach your report</source>
+            <translation>Připojte hlášení</translation>
+        </message>
+        <message>
+            <source>Your report isn't on issue #%1 yet</source>
+            <translation>Vaše hlášení ještě není u problému #%1</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>Zavřít</translation>
+        </message>
+        <message>
+            <source>Drag it into a comment on the issue, so the logs can be looked at.</source>
+            <translation>Přetáhněte ho do komentáře u problému, aby bylo možné prohlédnout protokoly.</translation>
+        </message>
+        <message>
+            <source>Drag it into the description box on GitHub, and wait for it to upload before you submit.</source>
+            <translation>Přetáhněte ho do pole popisu na GitHubu a před odesláním počkejte, až se nahraje.</translation>
+        </message>
+        <message>
+            <source>Show in folder</source>
+            <translation>Zobrazit ve složce</translation>
+        </message>
+        <message>
+            <source>Open the issue</source>
+            <translation>Otevřít problém</translation>
+        </message>
+        <message>
+            <source>It's attached</source>
+            <translation>Hlášení je připojeno</translation>
+        </message>
+    </context>
+    <context>
+        <name>AttachTiles</name>
+        <message>
+            <source>Drag this into a comment on the issue</source>
+            <translation>Přetáhněte toto do komentáře u problému</translation>
+        </message>
+        <message>
+            <source>Drag this into the description box</source>
+            <translation>Přetáhněte toto do pole popisu</translation>
+        </message>
+        <message>
+            <source>Drag this in too, to play the video on the issue</source>
+            <translation>Přetáhněte i toto, aby se video dalo přehrát u problému</translation>
+        </message>
+    </context>
+    <context>
         <name>CrashNotify</name>
         <message>
             <source>The desktop</source>
@@ -26,6 +76,13 @@
         <message>
             <source>Report a problem</source>
             <translation>Nahlásit problém</translation>
+        </message>
+    </context>
+    <context>
+        <name>FileTile</name>
+        <message>
+            <source>Dropped. Wait for GitHub to finish uploading it.</source>
+            <translation>Přetaženo. Počkejte, až GitHub dokončí nahrávání.</translation>
         </message>
     </context>
     <context>
@@ -63,14 +120,6 @@
             <translation>Přihlaste se ke GitHubu, pokud o to požádá.</translation>
         </message>
         <message>
-            <source>Drag %1 from your Downloads folder into the description box.</source>
-            <translation>Přetáhněte soubor %1 ze složky Stažené soubory do pole popisu.</translation>
-        </message>
-        <message>
-            <source>Submit the issue.</source>
-            <translation>Odešlete problém.</translation>
-        </message>
-        <message>
             <source>Show the report in its folder</source>
             <translation>Zobrazit hlášení ve složce</translation>
         </message>
@@ -99,12 +148,32 @@
             <translation>Zavřít okno</translation>
         </message>
         <message>
-            <source>To show the video on the issue, also drag %1 into the box.</source>
-            <translation>Aby se video zobrazilo v problému, přetáhněte do pole také %1.</translation>
+            <source>Your report isn't on the issue yet</source>
+            <translation>Vaše hlášení ještě není u problému</translation>
         </message>
         <message>
-            <source>To show the videos on the issue, also drag %1 into the box.</source>
-            <translation>Aby se videa zobrazila v problému, přetáhněte do pole také %1.</translation>
+            <source>Issue #%1 is up, but without the report, so the logs can't be looked at. Drag it into a comment on the issue:</source>
+            <translation>Problém #%1 je zveřejněn, ale bez hlášení, takže nelze prohlédnout protokoly. Přetáhněte hlášení do komentáře u problému:</translation>
+        </message>
+        <message>
+            <source>Drag the report below into the description box.</source>
+            <translation>Přetáhněte hlášení níže do pole popisu.</translation>
+        </message>
+        <message>
+            <source>Drag the report and the video below into the description box.</source>
+            <translation>Přetáhněte hlášení a video níže do pole popisu.</translation>
+        </message>
+        <message>
+            <source>Once it has uploaded, submit the issue.</source>
+            <translation>Až se nahraje, odešlete problém.</translation>
+        </message>
+        <message>
+            <source>This window will say when the report is on the issue.</source>
+            <translation>Toto okno oznámí, až bude hlášení u problému.</translation>
+        </message>
+        <message>
+            <source>Open the issue</source>
+            <translation>Otevřít problém</translation>
         </message>
     </context>
     <context>
@@ -829,6 +898,22 @@
         <message>
             <source>The video couldn't be read</source>
             <translation>Video se nepodařilo přečíst</translation>
+        </message>
+        <message>
+            <source>Your report isn't on issue #%1 yet</source>
+            <translation>Vaše hlášení ještě není u problému #%1</translation>
+        </message>
+        <message>
+            <source>Drag %1 from your Downloads folder into a comment on the issue, so the logs can be looked at.</source>
+            <translation>Přetáhněte %1 ze složky Stažené soubory do komentáře u problému, aby bylo možné prohlédnout protokoly.</translation>
+        </message>
+        <message>
+            <source>Open the issue</source>
+            <translation>Otevřít problém</translation>
+        </message>
+        <message>
+            <source>Show the file</source>
+            <translation>Zobrazit soubor</translation>
         </message>
     </context>
     <context>

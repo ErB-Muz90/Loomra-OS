@@ -2,6 +2,56 @@
 <!DOCTYPE TS>
 <TS version="2.1" language="tr">
     <context>
+        <name>AttachCard</name>
+        <message>
+            <source>Attach your report</source>
+            <translation>Raporunuzu ekleyin</translation>
+        </message>
+        <message>
+            <source>Your report isn't on issue #%1 yet</source>
+            <translation>Raporunuz henüz #%1 numaralı sorunda değil</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>Kapat</translation>
+        </message>
+        <message>
+            <source>Drag it into a comment on the issue, so the logs can be looked at.</source>
+            <translation>Günlüklerin incelenebilmesi için sorundaki bir yoruma sürükleyin.</translation>
+        </message>
+        <message>
+            <source>Drag it into the description box on GitHub, and wait for it to upload before you submit.</source>
+            <translation>GitHub'daki açıklama kutusuna sürükleyin ve göndermeden önce yüklenmesini bekleyin.</translation>
+        </message>
+        <message>
+            <source>Show in folder</source>
+            <translation>Klasörde göster</translation>
+        </message>
+        <message>
+            <source>Open the issue</source>
+            <translation>Sorunu aç</translation>
+        </message>
+        <message>
+            <source>It's attached</source>
+            <translation>Eklendi</translation>
+        </message>
+    </context>
+    <context>
+        <name>AttachTiles</name>
+        <message>
+            <source>Drag this into a comment on the issue</source>
+            <translation>Bunu sorundaki bir yoruma sürükleyin</translation>
+        </message>
+        <message>
+            <source>Drag this into the description box</source>
+            <translation>Bunu açıklama kutusuna sürükleyin</translation>
+        </message>
+        <message>
+            <source>Drag this in too, to play the video on the issue</source>
+            <translation>Videonun sorunda oynatılabilmesi için bunu da sürükleyin</translation>
+        </message>
+    </context>
+    <context>
         <name>CrashNotify</name>
         <message>
             <source>The desktop</source>
@@ -26,6 +76,13 @@
         <message>
             <source>Report a problem</source>
             <translation>Sorun bildir</translation>
+        </message>
+    </context>
+    <context>
+        <name>FileTile</name>
+        <message>
+            <source>Dropped. Wait for GitHub to finish uploading it.</source>
+            <translation>Bırakıldı. GitHub'ın yüklemeyi bitirmesini bekleyin.</translation>
         </message>
     </context>
     <context>
@@ -63,14 +120,6 @@
             <translation>İstenirse GitHub'da oturum açın.</translation>
         </message>
         <message>
-            <source>Drag %1 from your Downloads folder into the description box.</source>
-            <translation>%1 dosyasını İndirilenler klasörünüzden açıklama kutusuna sürükleyin.</translation>
-        </message>
-        <message>
-            <source>Submit the issue.</source>
-            <translation>Sorunu gönderin.</translation>
-        </message>
-        <message>
             <source>Show the report in its folder</source>
             <translation>Raporu klasöründe göster</translation>
         </message>
@@ -99,12 +148,32 @@
             <translation>Pencereyi kapat</translation>
         </message>
         <message>
-            <source>To show the video on the issue, also drag %1 into the box.</source>
-            <translation>Videoyu sorunda göstermek için %1 dosyasını da kutuya sürükleyin.</translation>
+            <source>Your report isn't on the issue yet</source>
+            <translation>Raporunuz henüz sorunda değil</translation>
         </message>
         <message>
-            <source>To show the videos on the issue, also drag %1 into the box.</source>
-            <translation>Videoları sorunda göstermek için %1 dosyasını da kutuya sürükleyin.</translation>
+            <source>Issue #%1 is up, but without the report, so the logs can't be looked at. Drag it into a comment on the issue:</source>
+            <translation>#%1 numaralı sorun yayınlandı ancak rapor olmadan, bu yüzden günlükler incelenemiyor. Raporu sorundaki bir yoruma sürükleyin:</translation>
+        </message>
+        <message>
+            <source>Drag the report below into the description box.</source>
+            <translation>Aşağıdaki raporu açıklama kutusuna sürükleyin.</translation>
+        </message>
+        <message>
+            <source>Drag the report and the video below into the description box.</source>
+            <translation>Aşağıdaki raporu ve videoyu açıklama kutusuna sürükleyin.</translation>
+        </message>
+        <message>
+            <source>Once it has uploaded, submit the issue.</source>
+            <translation>Yüklendikten sonra sorunu gönderin.</translation>
+        </message>
+        <message>
+            <source>This window will say when the report is on the issue.</source>
+            <translation>Rapor sorunda olduğunda bu pencere size bildirecek.</translation>
+        </message>
+        <message>
+            <source>Open the issue</source>
+            <translation>Sorunu aç</translation>
         </message>
     </context>
     <context>
@@ -829,6 +898,22 @@
         <message>
             <source>The video couldn't be read</source>
             <translation>Video okunamadı</translation>
+        </message>
+        <message>
+            <source>Your report isn't on issue #%1 yet</source>
+            <translation>Raporunuz henüz #%1 numaralı sorunda değil</translation>
+        </message>
+        <message>
+            <source>Drag %1 from your Downloads folder into a comment on the issue, so the logs can be looked at.</source>
+            <translation>Günlüklerin incelenebilmesi için %1 dosyasını İndirilenler klasöründen sorundaki bir yoruma sürükleyin.</translation>
+        </message>
+        <message>
+            <source>Open the issue</source>
+            <translation>Sorunu aç</translation>
+        </message>
+        <message>
+            <source>Show the file</source>
+            <translation>Dosyayı göster</translation>
         </message>
     </context>
     <context>

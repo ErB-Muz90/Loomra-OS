@@ -2,6 +2,56 @@
 <!DOCTYPE TS>
 <TS version="2.1" language="te">
     <context>
+        <name>AttachCard</name>
+        <message>
+            <source>Attach your report</source>
+            <translation>మీ నివేదికను జత చేయండి</translation>
+        </message>
+        <message>
+            <source>Your report isn't on issue #%1 yet</source>
+            <translation>మీ నివేదిక ఇంకా #%1 సమస్యలో లేదు</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>మూసివేయి</translation>
+        </message>
+        <message>
+            <source>Drag it into a comment on the issue, so the logs can be looked at.</source>
+            <translation>లాగ్‌లను చూడగలిగేలా, దాన్ని సమస్యపై ఒక వ్యాఖ్యలోకి లాగండి.</translation>
+        </message>
+        <message>
+            <source>Drag it into the description box on GitHub, and wait for it to upload before you submit.</source>
+            <translation>దాన్ని GitHubలోని వివరణ బాక్స్‌లోకి లాగండి, సమర్పించే ముందు అది అప్‌లోడ్ అయ్యే వరకు వేచి ఉండండి.</translation>
+        </message>
+        <message>
+            <source>Show in folder</source>
+            <translation>ఫోల్డర్‌లో చూపించు</translation>
+        </message>
+        <message>
+            <source>Open the issue</source>
+            <translation>సమస్యను తెరువు</translation>
+        </message>
+        <message>
+            <source>It's attached</source>
+            <translation>జత చేయబడింది</translation>
+        </message>
+    </context>
+    <context>
+        <name>AttachTiles</name>
+        <message>
+            <source>Drag this into a comment on the issue</source>
+            <translation>దీన్ని సమస్యపై ఒక వ్యాఖ్యలోకి లాగండి</translation>
+        </message>
+        <message>
+            <source>Drag this into the description box</source>
+            <translation>దీన్ని వివరణ బాక్స్‌లోకి లాగండి</translation>
+        </message>
+        <message>
+            <source>Drag this in too, to play the video on the issue</source>
+            <translation>సమస్యలో వీడియో ప్లే అవ్వడానికి, దీన్ని కూడా లాగండి</translation>
+        </message>
+    </context>
+    <context>
         <name>CrashNotify</name>
         <message>
             <source>The desktop</source>
@@ -26,6 +76,13 @@
         <message>
             <source>Report a problem</source>
             <translation>సమస్యను నివేదించండి</translation>
+        </message>
+    </context>
+    <context>
+        <name>FileTile</name>
+        <message>
+            <source>Dropped. Wait for GitHub to finish uploading it.</source>
+            <translation>వదలబడింది. GitHub దాన్ని అప్‌లోడ్ చేయడం పూర్తయ్యే వరకు వేచి ఉండండి.</translation>
         </message>
     </context>
     <context>
@@ -63,14 +120,6 @@
             <translation>అడిగితే GitHubకి సైన్ ఇన్ చేయండి.</translation>
         </message>
         <message>
-            <source>Drag %1 from your Downloads folder into the description box.</source>
-            <translation>మీ డౌన్‌లోడ్‌ల ఫోల్డర్ నుండి %1ని వివరణ పెట్టెలోకి లాగండి.</translation>
-        </message>
-        <message>
-            <source>Submit the issue.</source>
-            <translation>సమస్యను సమర్పించండి.</translation>
-        </message>
-        <message>
             <source>Show the report in its folder</source>
             <translation>నివేదికను దాని ఫోల్డర్‌లో చూపించు</translation>
         </message>
@@ -99,12 +148,32 @@
             <translation>విండోను మూసివేయి</translation>
         </message>
         <message>
-            <source>To show the video on the issue, also drag %1 into the box.</source>
-            <translation>సమస్యలో వీడియోను చూపడానికి, %1ను కూడా పెట్టెలోకి లాగండి.</translation>
+            <source>Your report isn't on the issue yet</source>
+            <translation>మీ నివేదిక ఇంకా సమస్యలో లేదు</translation>
         </message>
         <message>
-            <source>To show the videos on the issue, also drag %1 into the box.</source>
-            <translation>సమస్యలో వీడియోలను చూపడానికి, %1ను కూడా పెట్టెలోకి లాగండి.</translation>
+            <source>Issue #%1 is up, but without the report, so the logs can't be looked at. Drag it into a comment on the issue:</source>
+            <translation>#%1 సమస్య పోస్ట్ అయింది, కానీ నివేదిక లేకుండా, కాబట్టి లాగ్‌లను చూడలేము. దాన్ని సమస్యపై ఒక వ్యాఖ్యలోకి లాగండి:</translation>
+        </message>
+        <message>
+            <source>Drag the report below into the description box.</source>
+            <translation>కింది నివేదికను వివరణ బాక్స్‌లోకి లాగండి.</translation>
+        </message>
+        <message>
+            <source>Drag the report and the video below into the description box.</source>
+            <translation>కింది నివేదికను మరియు వీడియోను వివరణ బాక్స్‌లోకి లాగండి.</translation>
+        </message>
+        <message>
+            <source>Once it has uploaded, submit the issue.</source>
+            <translation>అప్‌లోడ్ అయిన తర్వాత, సమస్యను సమర్పించండి.</translation>
+        </message>
+        <message>
+            <source>This window will say when the report is on the issue.</source>
+            <translation>నివేదిక సమస్యలో చేరినప్పుడు ఈ విండో చెబుతుంది.</translation>
+        </message>
+        <message>
+            <source>Open the issue</source>
+            <translation>సమస్యను తెరువు</translation>
         </message>
     </context>
     <context>
@@ -829,6 +898,22 @@
         <message>
             <source>The video couldn't be read</source>
             <translation>వీడియోను చదవలేకపోయాం</translation>
+        </message>
+        <message>
+            <source>Your report isn't on issue #%1 yet</source>
+            <translation>మీ నివేదిక ఇంకా #%1 సమస్యలో లేదు</translation>
+        </message>
+        <message>
+            <source>Drag %1 from your Downloads folder into a comment on the issue, so the logs can be looked at.</source>
+            <translation>లాగ్‌లను చూడగలిగేలా, మీ డౌన్‌లోడ్‌లు ఫోల్డర్ నుండి %1 ని సమస్యపై ఒక వ్యాఖ్యలోకి లాగండి.</translation>
+        </message>
+        <message>
+            <source>Open the issue</source>
+            <translation>సమస్యను తెరువు</translation>
+        </message>
+        <message>
+            <source>Show the file</source>
+            <translation>ఫైల్‌ను చూపించు</translation>
         </message>
     </context>
     <context>

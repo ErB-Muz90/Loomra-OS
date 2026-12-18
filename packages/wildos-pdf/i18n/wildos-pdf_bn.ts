@@ -430,6 +430,18 @@
             <source>Close</source>
             <translation>বন্ধ করুন</translation>
         </message>
+        <message>
+            <source>Mute reading</source>
+            <translation>পড়ার শব্দ নীরব করুন</translation>
+        </message>
+        <message>
+            <source>Unmute reading</source>
+            <translation>পড়ার শব্দ চালু করুন</translation>
+        </message>
+        <message>
+            <source>Reading volume</source>
+            <translation>পড়ার ভলিউম</translation>
+        </message>
     </context>
     <context>
         <name>RecentRow</name>

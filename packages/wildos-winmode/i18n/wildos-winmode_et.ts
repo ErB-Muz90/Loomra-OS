@@ -1559,5 +1559,13 @@
             <source>Checking it against Microsoft's signature, %1%</source>
             <translation>Kontrollimine Microsofti allkirjaga, %1%</translation>
         </message>
+        <message>
+            <source>One of Windows' setup steps was taking far too long, so setup skipped it and carried on.</source>
+            <translation>Üks Windowsi seadistuse samm venis liiga pikaks, nii et seadistus jättis selle vahele ja jätkas.</translation>
+        </message>
+        <message>
+            <source>Windows stopped partway through getting ready. Try again, and if it happens again, send it with Report a problem so we can put it right.</source>
+            <translation>Windows peatus ettevalmistamise poole peal. Proovi uuesti ja kui see juhtub jälle, saada see funktsiooniga „Teata probleemist”, et saaksime selle korda teha.</translation>
+        </message>
     </context>
 </TS>

@@ -2,6 +2,56 @@
 <!DOCTYPE TS>
 <TS version="2.1" language="lt">
     <context>
+        <name>AttachCard</name>
+        <message>
+            <source>Attach your report</source>
+            <translation>Pridėkite ataskaitą</translation>
+        </message>
+        <message>
+            <source>Your report isn't on issue #%1 yet</source>
+            <translation>Jūsų ataskaitos dar nėra problemoje #%1</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>Uždaryti</translation>
+        </message>
+        <message>
+            <source>Drag it into a comment on the issue, so the logs can be looked at.</source>
+            <translation>Nuvilkite ją į problemos komentarą, kad būtų galima peržiūrėti žurnalus.</translation>
+        </message>
+        <message>
+            <source>Drag it into the description box on GitHub, and wait for it to upload before you submit.</source>
+            <translation>Nuvilkite ją į aprašo laukelį GitHub ir prieš pateikdami palaukite, kol ji bus įkelta.</translation>
+        </message>
+        <message>
+            <source>Show in folder</source>
+            <translation>Rodyti aplanke</translation>
+        </message>
+        <message>
+            <source>Open the issue</source>
+            <translation>Atidaryti problemą</translation>
+        </message>
+        <message>
+            <source>It's attached</source>
+            <translation>Ji pridėta</translation>
+        </message>
+    </context>
+    <context>
+        <name>AttachTiles</name>
+        <message>
+            <source>Drag this into a comment on the issue</source>
+            <translation>Nuvilkite tai į problemos komentarą</translation>
+        </message>
+        <message>
+            <source>Drag this into the description box</source>
+            <translation>Nuvilkite tai į aprašo laukelį</translation>
+        </message>
+        <message>
+            <source>Drag this in too, to play the video on the issue</source>
+            <translation>Nuvilkite ir tai, kad vaizdo įrašą būtų galima paleisti problemoje</translation>
+        </message>
+    </context>
+    <context>
         <name>CrashNotify</name>
         <message>
             <source>The desktop</source>
@@ -26,6 +76,13 @@
         <message>
             <source>Report a problem</source>
             <translation>Pranešti apie problemą</translation>
+        </message>
+    </context>
+    <context>
+        <name>FileTile</name>
+        <message>
+            <source>Dropped. Wait for GitHub to finish uploading it.</source>
+            <translation>Numesta. Palaukite, kol GitHub baigs įkėlimą.</translation>
         </message>
     </context>
     <context>
@@ -63,14 +120,6 @@
             <translation>Prisijunkite prie GitHub, jei paprašys.</translation>
         </message>
         <message>
-            <source>Drag %1 from your Downloads folder into the description box.</source>
-            <translation>Nuvilkite %1 iš aplanko Atsisiuntimai į aprašo langelį.</translation>
-        </message>
-        <message>
-            <source>Submit the issue.</source>
-            <translation>Pateikite problemą.</translation>
-        </message>
-        <message>
             <source>Show the report in its folder</source>
             <translation>Rodyti ataskaitą jos aplanke</translation>
         </message>
@@ -99,12 +148,32 @@
             <translation>Uždaryti langą</translation>
         </message>
         <message>
-            <source>To show the video on the issue, also drag %1 into the box.</source>
-            <translation>Kad vaizdo įrašas būtų rodomas problemoje, taip pat nuvilkite %1 į langelį.</translation>
+            <source>Your report isn't on the issue yet</source>
+            <translation>Jūsų ataskaitos dar nėra problemoje</translation>
         </message>
         <message>
-            <source>To show the videos on the issue, also drag %1 into the box.</source>
-            <translation>Kad vaizdo įrašai būtų rodomi problemoje, taip pat nuvilkite %1 į langelį.</translation>
+            <source>Issue #%1 is up, but without the report, so the logs can't be looked at. Drag it into a comment on the issue:</source>
+            <translation>Problema #%1 paskelbta, bet be ataskaitos, todėl žurnalų peržiūrėti negalima. Nuvilkite ją į problemos komentarą:</translation>
+        </message>
+        <message>
+            <source>Drag the report below into the description box.</source>
+            <translation>Nuvilkite toliau esančią ataskaitą į aprašo laukelį.</translation>
+        </message>
+        <message>
+            <source>Drag the report and the video below into the description box.</source>
+            <translation>Nuvilkite toliau esančią ataskaitą ir vaizdo įrašą į aprašo laukelį.</translation>
+        </message>
+        <message>
+            <source>Once it has uploaded, submit the issue.</source>
+            <translation>Kai ji bus įkelta, pateikite problemą.</translation>
+        </message>
+        <message>
+            <source>This window will say when the report is on the issue.</source>
+            <translation>Šiame lange bus parodyta, kai ataskaita atsiras problemoje.</translation>
+        </message>
+        <message>
+            <source>Open the issue</source>
+            <translation>Atidaryti problemą</translation>
         </message>
     </context>
     <context>
@@ -829,6 +898,22 @@
         <message>
             <source>The video couldn't be read</source>
             <translation>Vaizdo įrašo nepavyko nuskaityti</translation>
+        </message>
+        <message>
+            <source>Your report isn't on issue #%1 yet</source>
+            <translation>Jūsų ataskaitos dar nėra problemoje #%1</translation>
+        </message>
+        <message>
+            <source>Drag %1 from your Downloads folder into a comment on the issue, so the logs can be looked at.</source>
+            <translation>Nuvilkite %1 iš aplanko „Atsisiuntimai“ į problemos komentarą, kad būtų galima peržiūrėti žurnalus.</translation>
+        </message>
+        <message>
+            <source>Open the issue</source>
+            <translation>Atidaryti problemą</translation>
+        </message>
+        <message>
+            <source>Show the file</source>
+            <translation>Rodyti failą</translation>
         </message>
     </context>
     <context>

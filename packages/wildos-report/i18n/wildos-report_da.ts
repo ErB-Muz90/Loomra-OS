@@ -2,6 +2,56 @@
 <!DOCTYPE TS>
 <TS version="2.1" language="da">
     <context>
+        <name>AttachCard</name>
+        <message>
+            <source>Attach your report</source>
+            <translation>Vedhæft din rapport</translation>
+        </message>
+        <message>
+            <source>Your report isn't on issue #%1 yet</source>
+            <translation>Din rapport er ikke på problem #%1 endnu</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>Luk</translation>
+        </message>
+        <message>
+            <source>Drag it into a comment on the issue, so the logs can be looked at.</source>
+            <translation>Træk den ind i en kommentar på problemet, så logfilerne kan gennemgås.</translation>
+        </message>
+        <message>
+            <source>Drag it into the description box on GitHub, and wait for it to upload before you submit.</source>
+            <translation>Træk den ind i beskrivelsesfeltet på GitHub, og vent, til den er uploadet, før du indsender.</translation>
+        </message>
+        <message>
+            <source>Show in folder</source>
+            <translation>Vis i mappe</translation>
+        </message>
+        <message>
+            <source>Open the issue</source>
+            <translation>Åbn problemet</translation>
+        </message>
+        <message>
+            <source>It's attached</source>
+            <translation>Den er vedhæftet</translation>
+        </message>
+    </context>
+    <context>
+        <name>AttachTiles</name>
+        <message>
+            <source>Drag this into a comment on the issue</source>
+            <translation>Træk denne ind i en kommentar på problemet</translation>
+        </message>
+        <message>
+            <source>Drag this into the description box</source>
+            <translation>Træk denne ind i beskrivelsesfeltet</translation>
+        </message>
+        <message>
+            <source>Drag this in too, to play the video on the issue</source>
+            <translation>Træk også denne ind, så videoen kan afspilles på problemet</translation>
+        </message>
+    </context>
+    <context>
         <name>CrashNotify</name>
         <message>
             <source>The desktop</source>
@@ -26,6 +76,13 @@
         <message>
             <source>Report a problem</source>
             <translation>Rapportér et problem</translation>
+        </message>
+    </context>
+    <context>
+        <name>FileTile</name>
+        <message>
+            <source>Dropped. Wait for GitHub to finish uploading it.</source>
+            <translation>Sluppet. Vent, til GitHub er færdig med at uploade den.</translation>
         </message>
     </context>
     <context>
@@ -63,14 +120,6 @@
             <translation>Log på GitHub, hvis det beder om det.</translation>
         </message>
         <message>
-            <source>Drag %1 from your Downloads folder into the description box.</source>
-            <translation>Træk %1 fra din mappe Overførsler ind i beskrivelsesfeltet.</translation>
-        </message>
-        <message>
-            <source>Submit the issue.</source>
-            <translation>Indsend problemet.</translation>
-        </message>
-        <message>
             <source>Show the report in its folder</source>
             <translation>Vis rapporten i dens mappe</translation>
         </message>
@@ -99,12 +148,32 @@
             <translation>Luk vindue</translation>
         </message>
         <message>
-            <source>To show the video on the issue, also drag %1 into the box.</source>
-            <translation>Hvis videoen skal vises i problemet, skal du også trække %1 ind i feltet.</translation>
+            <source>Your report isn't on the issue yet</source>
+            <translation>Din rapport er ikke på problemet endnu</translation>
         </message>
         <message>
-            <source>To show the videos on the issue, also drag %1 into the box.</source>
-            <translation>Hvis videoerne skal vises i problemet, skal du også trække %1 ind i feltet.</translation>
+            <source>Issue #%1 is up, but without the report, so the logs can't be looked at. Drag it into a comment on the issue:</source>
+            <translation>Problem #%1 er oprettet, men uden rapporten, så logfilerne kan ikke gennemgås. Træk den ind i en kommentar på problemet:</translation>
+        </message>
+        <message>
+            <source>Drag the report below into the description box.</source>
+            <translation>Træk rapporten nedenfor ind i beskrivelsesfeltet.</translation>
+        </message>
+        <message>
+            <source>Drag the report and the video below into the description box.</source>
+            <translation>Træk rapporten og videoen nedenfor ind i beskrivelsesfeltet.</translation>
+        </message>
+        <message>
+            <source>Once it has uploaded, submit the issue.</source>
+            <translation>Indsend problemet, når den er uploadet.</translation>
+        </message>
+        <message>
+            <source>This window will say when the report is on the issue.</source>
+            <translation>Dette vindue fortæller, når rapporten er på problemet.</translation>
+        </message>
+        <message>
+            <source>Open the issue</source>
+            <translation>Åbn problemet</translation>
         </message>
     </context>
     <context>
@@ -829,6 +898,22 @@
         <message>
             <source>The video couldn't be read</source>
             <translation>Videoen kunne ikke læses</translation>
+        </message>
+        <message>
+            <source>Your report isn't on issue #%1 yet</source>
+            <translation>Din rapport er ikke på problem #%1 endnu</translation>
+        </message>
+        <message>
+            <source>Drag %1 from your Downloads folder into a comment on the issue, so the logs can be looked at.</source>
+            <translation>Træk %1 fra mappen Overførsler ind i en kommentar på problemet, så logfilerne kan gennemgås.</translation>
+        </message>
+        <message>
+            <source>Open the issue</source>
+            <translation>Åbn problemet</translation>
+        </message>
+        <message>
+            <source>Show the file</source>
+            <translation>Vis filen</translation>
         </message>
     </context>
     <context>

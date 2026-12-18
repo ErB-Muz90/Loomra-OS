@@ -21071,6 +21071,38 @@
             <source>The device was not forgotten</source>
             <translation>Пристрій не забуто</translation>
         </message>
+        <message>
+            <source>Nothing was changed</source>
+            <translation>Нічого не змінено</translation>
+        </message>
+        <message>
+            <source>The password was not given.</source>
+            <translation>Пароль не було введено.</translation>
+        </message>
+        <message>
+            <source>Thunderbolt didn't start</source>
+            <translation>Не вдалося запустити Thunderbolt</translation>
+        </message>
+        <message>
+            <source>It will be on after a restart.</source>
+            <translation>Його буде ввімкнено після перезавантаження.</translation>
+        </message>
+        <message>
+            <source>Thunderbolt is still in use</source>
+            <translation>Thunderbolt досі використовується</translation>
+        </message>
+        <message>
+            <source>It will be off after a restart.</source>
+            <translation>Його буде вимкнено після перезавантаження.</translation>
+        </message>
+        <message>
+            <source>Thunderbolt wasn't turned on</source>
+            <translation>Не вдалося ввімкнути Thunderbolt</translation>
+        </message>
+        <message>
+            <source>Thunderbolt wasn't turned off</source>
+            <translation>Не вдалося вимкнути Thunderbolt</translation>
+        </message>
     </context>
     <context>
         <name>ThunderboltPage</name>
@@ -21141,6 +21173,34 @@
         <message>
             <source>Plug in a dock or other Thunderbolt device and it appears here.</source>
             <translation>Підключіть док-станцію чи інший пристрій Thunderbolt, і він з'явиться тут.</translation>
+        </message>
+        <message>
+            <source>Thunderbolt and USB4</source>
+            <translation>Thunderbolt і USB4</translation>
+        </message>
+        <message>
+            <source>Turning off</source>
+            <translation>Вимикається</translation>
+        </message>
+        <message>
+            <source>Turning on</source>
+            <translation>Вмикається</translation>
+        </message>
+        <message>
+            <source>Docks, drives, screens and graphics cards on Thunderbolt and USB4 work. Any that need your OK are listed below.</source>
+            <translation>Док-станції, накопичувачі, екрани й відеокарти через Thunderbolt і USB4 працюють. Ті, що потребують вашого дозволу, наведено нижче.</translation>
+        </message>
+        <message>
+            <source>Off, so only USB devices and screens work on these ports. Turn it on to use docks, fast drives and other Thunderbolt or USB4 devices.</source>
+            <translation>Вимкнено, тому на цих портах працюють лише USB-пристрої та екрани. Увімкніть, щоб користуватися док-станціями, швидкими накопичувачами й іншими пристроями Thunderbolt або USB4.</translation>
+        </message>
+        <message>
+            <source>On</source>
+            <translation>Увімк.</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <translation>Вимк.</translation>
         </message>
     </context>
     <context>

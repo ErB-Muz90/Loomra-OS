@@ -430,6 +430,18 @@
             <source>Close</source>
             <translation>Закрити</translation>
         </message>
+        <message>
+            <source>Mute reading</source>
+            <translation>Вимкнути звук читання</translation>
+        </message>
+        <message>
+            <source>Unmute reading</source>
+            <translation>Увімкнути звук читання</translation>
+        </message>
+        <message>
+            <source>Reading volume</source>
+            <translation>Гучність читання</translation>
+        </message>
     </context>
     <context>
         <name>RecentRow</name>

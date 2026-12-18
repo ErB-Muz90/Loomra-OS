@@ -1559,5 +1559,13 @@
             <source>Checking it against Microsoft's signature, %1%</source>
             <translation>Tikrinama pagal Microsoft parašą, %1%</translation>
         </message>
+        <message>
+            <source>One of Windows' setup steps was taking far too long, so setup skipped it and carried on.</source>
+            <translation>Vienas iš „Windows“ sąrankos veiksmų užtruko gerokai per ilgai, todėl sąranka jį praleido ir tęsė toliau.</translation>
+        </message>
+        <message>
+            <source>Windows stopped partway through getting ready. Try again, and if it happens again, send it with Report a problem so we can put it right.</source>
+            <translation>„Windows“ sustojo įpusėjus pasiruošimui. Bandykite dar kartą, o jei tai pasikartos, nusiųskite tai per „Pranešti apie problemą“, kad galėtume tai ištaisyti.</translation>
+        </message>
     </context>
 </TS>

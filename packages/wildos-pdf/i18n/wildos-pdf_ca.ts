@@ -430,6 +430,18 @@
             <source>Close</source>
             <translation>Tanca</translation>
         </message>
+        <message>
+            <source>Mute reading</source>
+            <translation>Silencia la lectura</translation>
+        </message>
+        <message>
+            <source>Unmute reading</source>
+            <translation>Activa el so de la lectura</translation>
+        </message>
+        <message>
+            <source>Reading volume</source>
+            <translation>Volum de lectura</translation>
+        </message>
     </context>
     <context>
         <name>RecentRow</name>

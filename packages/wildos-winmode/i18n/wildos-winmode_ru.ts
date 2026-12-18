@@ -1559,5 +1559,13 @@
             <source>Checking it against Microsoft's signature, %1%</source>
             <translation>Проверка по подписи Microsoft, %1%</translation>
         </message>
+        <message>
+            <source>One of Windows' setup steps was taking far too long, so setup skipped it and carried on.</source>
+            <translation>Один из этапов установки Windows длился слишком долго, поэтому установка пропустила его и продолжилась.</translation>
+        </message>
+        <message>
+            <source>Windows stopped partway through getting ready. Try again, and if it happens again, send it with Report a problem so we can put it right.</source>
+            <translation>Подготовка Windows прервалась на полпути. Повторите попытку, а если это случится снова, отправьте это через «Сообщить о проблеме», чтобы мы всё исправили.</translation>
+        </message>
     </context>
 </TS>

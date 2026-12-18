@@ -2,6 +2,56 @@
 <!DOCTYPE TS>
 <TS version="2.1" language="es">
     <context>
+        <name>AttachCard</name>
+        <message>
+            <source>Attach your report</source>
+            <translation>Adjunta tu informe</translation>
+        </message>
+        <message>
+            <source>Your report isn't on issue #%1 yet</source>
+            <translation>Tu informe aún no está en la incidencia #%1</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>Cerrar</translation>
+        </message>
+        <message>
+            <source>Drag it into a comment on the issue, so the logs can be looked at.</source>
+            <translation>Arrástralo a un comentario de la incidencia para que se puedan revisar los registros.</translation>
+        </message>
+        <message>
+            <source>Drag it into the description box on GitHub, and wait for it to upload before you submit.</source>
+            <translation>Arrástralo al cuadro de descripción de GitHub y espera a que se suba antes de enviarla.</translation>
+        </message>
+        <message>
+            <source>Show in folder</source>
+            <translation>Mostrar en la carpeta</translation>
+        </message>
+        <message>
+            <source>Open the issue</source>
+            <translation>Abrir la incidencia</translation>
+        </message>
+        <message>
+            <source>It's attached</source>
+            <translation>Ya está adjunto</translation>
+        </message>
+    </context>
+    <context>
+        <name>AttachTiles</name>
+        <message>
+            <source>Drag this into a comment on the issue</source>
+            <translation>Arrastra esto a un comentario de la incidencia</translation>
+        </message>
+        <message>
+            <source>Drag this into the description box</source>
+            <translation>Arrastra esto al cuadro de descripción</translation>
+        </message>
+        <message>
+            <source>Drag this in too, to play the video on the issue</source>
+            <translation>Arrastra esto también para reproducir el vídeo en la incidencia</translation>
+        </message>
+    </context>
+    <context>
         <name>CrashNotify</name>
         <message>
             <source>The desktop</source>
@@ -26,6 +76,13 @@
         <message>
             <source>Report a problem</source>
             <translation>Informar de un problema</translation>
+        </message>
+    </context>
+    <context>
+        <name>FileTile</name>
+        <message>
+            <source>Dropped. Wait for GitHub to finish uploading it.</source>
+            <translation>Soltado. Espera a que GitHub termine de subirlo.</translation>
         </message>
     </context>
     <context>
@@ -63,14 +120,6 @@
             <translation>Inicia sesión en GitHub si lo pide.</translation>
         </message>
         <message>
-            <source>Drag %1 from your Downloads folder into the description box.</source>
-            <translation>Arrastra %1 desde tu carpeta Descargas al cuadro de descripción.</translation>
-        </message>
-        <message>
-            <source>Submit the issue.</source>
-            <translation>Envía la incidencia.</translation>
-        </message>
-        <message>
             <source>Show the report in its folder</source>
             <translation>Mostrar el informe en su carpeta</translation>
         </message>
@@ -99,12 +148,32 @@
             <translation>Cerrar ventana</translation>
         </message>
         <message>
-            <source>To show the video on the issue, also drag %1 into the box.</source>
-            <translation>Para mostrar el vídeo en la incidencia, arrastra también %1 al cuadro.</translation>
+            <source>Your report isn't on the issue yet</source>
+            <translation>Tu informe aún no está en la incidencia</translation>
         </message>
         <message>
-            <source>To show the videos on the issue, also drag %1 into the box.</source>
-            <translation>Para mostrar los vídeos en la incidencia, arrastra también %1 al cuadro.</translation>
+            <source>Issue #%1 is up, but without the report, so the logs can't be looked at. Drag it into a comment on the issue:</source>
+            <translation>La incidencia #%1 está publicada, pero sin el informe, así que no se pueden revisar los registros. Arrástralo a un comentario de la incidencia:</translation>
+        </message>
+        <message>
+            <source>Drag the report below into the description box.</source>
+            <translation>Arrastra el informe de abajo al cuadro de descripción.</translation>
+        </message>
+        <message>
+            <source>Drag the report and the video below into the description box.</source>
+            <translation>Arrastra el informe y el vídeo de abajo al cuadro de descripción.</translation>
+        </message>
+        <message>
+            <source>Once it has uploaded, submit the issue.</source>
+            <translation>Cuando se haya subido, envía la incidencia.</translation>
+        </message>
+        <message>
+            <source>This window will say when the report is on the issue.</source>
+            <translation>Esta ventana avisará cuando el informe esté en la incidencia.</translation>
+        </message>
+        <message>
+            <source>Open the issue</source>
+            <translation>Abrir la incidencia</translation>
         </message>
     </context>
     <context>
@@ -829,6 +898,22 @@
         <message>
             <source>The video couldn't be read</source>
             <translation>No se pudo leer el vídeo</translation>
+        </message>
+        <message>
+            <source>Your report isn't on issue #%1 yet</source>
+            <translation>Tu informe aún no está en la incidencia #%1</translation>
+        </message>
+        <message>
+            <source>Drag %1 from your Downloads folder into a comment on the issue, so the logs can be looked at.</source>
+            <translation>Arrastra %1 desde tu carpeta Descargas a un comentario de la incidencia para que se puedan revisar los registros.</translation>
+        </message>
+        <message>
+            <source>Open the issue</source>
+            <translation>Abrir la incidencia</translation>
+        </message>
+        <message>
+            <source>Show the file</source>
+            <translation>Mostrar el archivo</translation>
         </message>
     </context>
     <context>

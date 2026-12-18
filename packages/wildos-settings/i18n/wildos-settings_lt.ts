@@ -21071,6 +21071,38 @@
             <source>The device was not forgotten</source>
             <translation>Įrenginys nebuvo pamirštas</translation>
         </message>
+        <message>
+            <source>Nothing was changed</source>
+            <translation>Niekas nepakeista</translation>
+        </message>
+        <message>
+            <source>The password was not given.</source>
+            <translation>Slaptažodis nebuvo įvestas.</translation>
+        </message>
+        <message>
+            <source>Thunderbolt didn't start</source>
+            <translation>Thunderbolt nepasileido</translation>
+        </message>
+        <message>
+            <source>It will be on after a restart.</source>
+            <translation>Jis bus įjungtas po paleidimo iš naujo.</translation>
+        </message>
+        <message>
+            <source>Thunderbolt is still in use</source>
+            <translation>Thunderbolt vis dar naudojamas</translation>
+        </message>
+        <message>
+            <source>It will be off after a restart.</source>
+            <translation>Jis bus išjungtas po paleidimo iš naujo.</translation>
+        </message>
+        <message>
+            <source>Thunderbolt wasn't turned on</source>
+            <translation>Thunderbolt nebuvo įjungtas</translation>
+        </message>
+        <message>
+            <source>Thunderbolt wasn't turned off</source>
+            <translation>Thunderbolt nebuvo išjungtas</translation>
+        </message>
     </context>
     <context>
         <name>ThunderboltPage</name>
@@ -21141,6 +21173,34 @@
         <message>
             <source>Plug in a dock or other Thunderbolt device and it appears here.</source>
             <translation>Prijunkite doką ar kitą Thunderbolt įrenginį, ir jis atsiras čia.</translation>
+        </message>
+        <message>
+            <source>Thunderbolt and USB4</source>
+            <translation>Thunderbolt ir USB4</translation>
+        </message>
+        <message>
+            <source>Turning off</source>
+            <translation>Išjungiama</translation>
+        </message>
+        <message>
+            <source>Turning on</source>
+            <translation>Įjungiama</translation>
+        </message>
+        <message>
+            <source>Docks, drives, screens and graphics cards on Thunderbolt and USB4 work. Any that need your OK are listed below.</source>
+            <translation>Veikia per Thunderbolt ir USB4 prijungtos doko stotys, diskai, ekranai ir vaizdo plokštės. Tie, kuriems reikia jūsų leidimo, išvardyti toliau.</translation>
+        </message>
+        <message>
+            <source>Off, so only USB devices and screens work on these ports. Turn it on to use docks, fast drives and other Thunderbolt or USB4 devices.</source>
+            <translation>Išjungta, todėl šiuose prievaduose veikia tik USB įrenginiai ir ekranai. Įjunkite, kad galėtumėte naudoti doko stotis, sparčiuosius diskus ir kitus Thunderbolt ar USB4 įrenginius.</translation>
+        </message>
+        <message>
+            <source>On</source>
+            <translation>Įjungta</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <translation>Išjungta</translation>
         </message>
     </context>
     <context>

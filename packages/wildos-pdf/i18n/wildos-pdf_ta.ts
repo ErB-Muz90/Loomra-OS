@@ -430,6 +430,18 @@
             <source>Close</source>
             <translation>மூடு</translation>
         </message>
+        <message>
+            <source>Mute reading</source>
+            <translation>வாசிப்பை ஒலியடக்கு</translation>
+        </message>
+        <message>
+            <source>Unmute reading</source>
+            <translation>வாசிப்பு ஒலியை இயக்கு</translation>
+        </message>
+        <message>
+            <source>Reading volume</source>
+            <translation>வாசிப்பு ஒலியளவு</translation>
+        </message>
     </context>
     <context>
         <name>RecentRow</name>

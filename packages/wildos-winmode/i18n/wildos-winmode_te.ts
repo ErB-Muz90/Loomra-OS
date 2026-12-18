@@ -1559,5 +1559,13 @@
             <source>Checking it against Microsoft's signature, %1%</source>
             <translation>Microsoft సంతకంతో సరిపోల్చి తనిఖీ చేస్తోంది, %1%</translation>
         </message>
+        <message>
+            <source>One of Windows' setup steps was taking far too long, so setup skipped it and carried on.</source>
+            <translation>Windows సెటప్ దశలలో ఒకటి చాలా ఎక్కువ సమయం తీసుకుంటోంది, కాబట్టి సెటప్ దాన్ని దాటవేసి కొనసాగింది.</translation>
+        </message>
+        <message>
+            <source>Windows stopped partway through getting ready. Try again, and if it happens again, send it with Report a problem so we can put it right.</source>
+            <translation>సిద్ధమవుతూ మధ్యలోనే Windows ఆగిపోయింది. మళ్లీ ప్రయత్నించండి, మళ్లీ ఇలా జరిగితే, మేము సరిచేయడానికి దీన్ని సమస్యను నివేదించండి ద్వారా పంపండి.</translation>
+        </message>
     </context>
 </TS>

@@ -430,6 +430,18 @@
             <source>Close</source>
             <translation>Isara</translation>
         </message>
+        <message>
+            <source>Mute reading</source>
+            <translation>I-mute ang pagbasa</translation>
+        </message>
+        <message>
+            <source>Unmute reading</source>
+            <translation>I-unmute ang pagbasa</translation>
+        </message>
+        <message>
+            <source>Reading volume</source>
+            <translation>Volume ng pagbasa</translation>
+        </message>
     </context>
     <context>
         <name>RecentRow</name>

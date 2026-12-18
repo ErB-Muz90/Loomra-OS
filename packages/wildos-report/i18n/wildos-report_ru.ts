@@ -2,6 +2,56 @@
 <!DOCTYPE TS>
 <TS version="2.1" language="ru">
     <context>
+        <name>AttachCard</name>
+        <message>
+            <source>Attach your report</source>
+            <translation>Прикрепите отчёт</translation>
+        </message>
+        <message>
+            <source>Your report isn't on issue #%1 yet</source>
+            <translation>Ваш отчёт ещё не добавлен в обращение #%1</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>Закрыть</translation>
+        </message>
+        <message>
+            <source>Drag it into a comment on the issue, so the logs can be looked at.</source>
+            <translation>Перетащите его в комментарий к обращению, чтобы можно было посмотреть журналы.</translation>
+        </message>
+        <message>
+            <source>Drag it into the description box on GitHub, and wait for it to upload before you submit.</source>
+            <translation>Перетащите его в поле описания на GitHub и дождитесь окончания загрузки, прежде чем отправлять.</translation>
+        </message>
+        <message>
+            <source>Show in folder</source>
+            <translation>Показать в папке</translation>
+        </message>
+        <message>
+            <source>Open the issue</source>
+            <translation>Открыть обращение</translation>
+        </message>
+        <message>
+            <source>It's attached</source>
+            <translation>Отчёт прикреплён</translation>
+        </message>
+    </context>
+    <context>
+        <name>AttachTiles</name>
+        <message>
+            <source>Drag this into a comment on the issue</source>
+            <translation>Перетащите это в комментарий к обращению</translation>
+        </message>
+        <message>
+            <source>Drag this into the description box</source>
+            <translation>Перетащите это в поле описания</translation>
+        </message>
+        <message>
+            <source>Drag this in too, to play the video on the issue</source>
+            <translation>Перетащите и это, чтобы видео воспроизводилось в обращении</translation>
+        </message>
+    </context>
+    <context>
         <name>CrashNotify</name>
         <message>
             <source>The desktop</source>
@@ -26,6 +76,13 @@
         <message>
             <source>Report a problem</source>
             <translation>Сообщить о проблеме</translation>
+        </message>
+    </context>
+    <context>
+        <name>FileTile</name>
+        <message>
+            <source>Dropped. Wait for GitHub to finish uploading it.</source>
+            <translation>Перетащено. Дождитесь, пока GitHub завершит загрузку.</translation>
         </message>
     </context>
     <context>
@@ -63,14 +120,6 @@
             <translation>Войдите в GitHub, если потребуется.</translation>
         </message>
         <message>
-            <source>Drag %1 from your Downloads folder into the description box.</source>
-            <translation>Перетащите «%1» из папки «Загрузки» в поле описания.</translation>
-        </message>
-        <message>
-            <source>Submit the issue.</source>
-            <translation>Отправьте обращение.</translation>
-        </message>
-        <message>
             <source>Show the report in its folder</source>
             <translation>Показать отчёт в папке</translation>
         </message>
@@ -99,12 +148,32 @@
             <translation>Закрыть окно</translation>
         </message>
         <message>
-            <source>To show the video on the issue, also drag %1 into the box.</source>
-            <translation>Чтобы видео отобразилось в обращении, также перетащите %1 в поле.</translation>
+            <source>Your report isn't on the issue yet</source>
+            <translation>Ваш отчёт ещё не добавлен в обращение</translation>
         </message>
         <message>
-            <source>To show the videos on the issue, also drag %1 into the box.</source>
-            <translation>Чтобы видео отобразились в обращении, также перетащите %1 в поле.</translation>
+            <source>Issue #%1 is up, but without the report, so the logs can't be looked at. Drag it into a comment on the issue:</source>
+            <translation>Обращение #%1 опубликовано, но без отчёта, поэтому журналы посмотреть нельзя. Перетащите его в комментарий к обращению:</translation>
+        </message>
+        <message>
+            <source>Drag the report below into the description box.</source>
+            <translation>Перетащите отчёт ниже в поле описания.</translation>
+        </message>
+        <message>
+            <source>Drag the report and the video below into the description box.</source>
+            <translation>Перетащите отчёт и видео ниже в поле описания.</translation>
+        </message>
+        <message>
+            <source>Once it has uploaded, submit the issue.</source>
+            <translation>Когда загрузка завершится, отправьте обращение.</translation>
+        </message>
+        <message>
+            <source>This window will say when the report is on the issue.</source>
+            <translation>Это окно сообщит, когда отчёт появится в обращении.</translation>
+        </message>
+        <message>
+            <source>Open the issue</source>
+            <translation>Открыть обращение</translation>
         </message>
     </context>
     <context>
@@ -829,6 +898,22 @@
         <message>
             <source>The video couldn't be read</source>
             <translation>Не удалось прочитать видео</translation>
+        </message>
+        <message>
+            <source>Your report isn't on issue #%1 yet</source>
+            <translation>Ваш отчёт ещё не добавлен в обращение #%1</translation>
+        </message>
+        <message>
+            <source>Drag %1 from your Downloads folder into a comment on the issue, so the logs can be looked at.</source>
+            <translation>Перетащите %1 из папки «Загрузки» в комментарий к обращению, чтобы можно было посмотреть журналы.</translation>
+        </message>
+        <message>
+            <source>Open the issue</source>
+            <translation>Открыть обращение</translation>
+        </message>
+        <message>
+            <source>Show the file</source>
+            <translation>Показать файл</translation>
         </message>
     </context>
     <context>

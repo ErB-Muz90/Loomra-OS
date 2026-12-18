@@ -430,6 +430,18 @@
             <source>Close</source>
             <translation>닫기</translation>
         </message>
+        <message>
+            <source>Mute reading</source>
+            <translation>읽기 음소거</translation>
+        </message>
+        <message>
+            <source>Unmute reading</source>
+            <translation>읽기 음소거 해제</translation>
+        </message>
+        <message>
+            <source>Reading volume</source>
+            <translation>읽기 볼륨</translation>
+        </message>
     </context>
     <context>
         <name>RecentRow</name>

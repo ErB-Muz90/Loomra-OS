@@ -430,6 +430,18 @@
             <source>Close</source>
             <translation>Затвори</translation>
         </message>
+        <message>
+            <source>Mute reading</source>
+            <translation>Искључи звук читања</translation>
+        </message>
+        <message>
+            <source>Unmute reading</source>
+            <translation>Укључи звук читања</translation>
+        </message>
+        <message>
+            <source>Reading volume</source>
+            <translation>Јачина звука читања</translation>
+        </message>
     </context>
     <context>
         <name>RecentRow</name>

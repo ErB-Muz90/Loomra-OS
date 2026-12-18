@@ -2,6 +2,56 @@
 <!DOCTYPE TS>
 <TS version="2.1" language="bn">
     <context>
+        <name>AttachCard</name>
+        <message>
+            <source>Attach your report</source>
+            <translation>আপনার রিপোর্ট সংযুক্ত করুন</translation>
+        </message>
+        <message>
+            <source>Your report isn't on issue #%1 yet</source>
+            <translation>আপনার রিপোর্ট এখনও ইস্যু #%1-এ নেই</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>বন্ধ করুন</translation>
+        </message>
+        <message>
+            <source>Drag it into a comment on the issue, so the logs can be looked at.</source>
+            <translation>এটি ইস্যুর একটি মন্তব্যে টেনে আনুন, যাতে লগ দেখা যায়।</translation>
+        </message>
+        <message>
+            <source>Drag it into the description box on GitHub, and wait for it to upload before you submit.</source>
+            <translation>এটি GitHub-এর বিবরণ বক্সে টেনে আনুন, এবং জমা দেওয়ার আগে আপলোড শেষ হওয়া পর্যন্ত অপেক্ষা করুন।</translation>
+        </message>
+        <message>
+            <source>Show in folder</source>
+            <translation>ফোল্ডারে দেখান</translation>
+        </message>
+        <message>
+            <source>Open the issue</source>
+            <translation>ইস্যু খুলুন</translation>
+        </message>
+        <message>
+            <source>It's attached</source>
+            <translation>সংযুক্ত হয়েছে</translation>
+        </message>
+    </context>
+    <context>
+        <name>AttachTiles</name>
+        <message>
+            <source>Drag this into a comment on the issue</source>
+            <translation>এটি ইস্যুর একটি মন্তব্যে টেনে আনুন</translation>
+        </message>
+        <message>
+            <source>Drag this into the description box</source>
+            <translation>এটি বিবরণ বক্সে টেনে আনুন</translation>
+        </message>
+        <message>
+            <source>Drag this in too, to play the video on the issue</source>
+            <translation>এটিও টেনে আনুন, যাতে ইস্যুতে ভিডিওটি চালানো যায়</translation>
+        </message>
+    </context>
+    <context>
         <name>CrashNotify</name>
         <message>
             <source>The desktop</source>
@@ -26,6 +76,13 @@
         <message>
             <source>Report a problem</source>
             <translation>সমস্যা জানান</translation>
+        </message>
+    </context>
+    <context>
+        <name>FileTile</name>
+        <message>
+            <source>Dropped. Wait for GitHub to finish uploading it.</source>
+            <translation>ছেড়ে দেওয়া হয়েছে। GitHub আপলোড শেষ না করা পর্যন্ত অপেক্ষা করুন।</translation>
         </message>
     </context>
     <context>
@@ -63,14 +120,6 @@
             <translation>GitHub চাইলে সাইন ইন করুন।</translation>
         </message>
         <message>
-            <source>Drag %1 from your Downloads folder into the description box.</source>
-            <translation>আপনার ডাউনলোড ফোল্ডার থেকে %1 বিবরণের বক্সে টেনে আনুন।</translation>
-        </message>
-        <message>
-            <source>Submit the issue.</source>
-            <translation>ইস্যু জমা দিন।</translation>
-        </message>
-        <message>
             <source>Show the report in its folder</source>
             <translation>রিপোর্টটি তার ফোল্ডারে দেখান</translation>
         </message>
@@ -99,12 +148,32 @@
             <translation>উইন্ডো বন্ধ করুন</translation>
         </message>
         <message>
-            <source>To show the video on the issue, also drag %1 into the box.</source>
-            <translation>ইস্যুতে ভিডিও দেখাতে %1 ফাইলটিও বক্সে টেনে আনুন।</translation>
+            <source>Your report isn't on the issue yet</source>
+            <translation>আপনার রিপোর্ট এখনও ইস্যুতে নেই</translation>
         </message>
         <message>
-            <source>To show the videos on the issue, also drag %1 into the box.</source>
-            <translation>ইস্যুতে ভিডিওগুলো দেখাতে %1-ও বক্সে টেনে আনুন।</translation>
+            <source>Issue #%1 is up, but without the report, so the logs can't be looked at. Drag it into a comment on the issue:</source>
+            <translation>ইস্যু #%1 প্রকাশিত হয়েছে, কিন্তু রিপোর্ট ছাড়া, তাই লগ দেখা যাবে না। এটি ইস্যুর একটি মন্তব্যে টেনে আনুন:</translation>
+        </message>
+        <message>
+            <source>Drag the report below into the description box.</source>
+            <translation>নিচের রিপোর্টটি বিবরণ বক্সে টেনে আনুন।</translation>
+        </message>
+        <message>
+            <source>Drag the report and the video below into the description box.</source>
+            <translation>নিচের রিপোর্ট ও ভিডিওটি বিবরণ বক্সে টেনে আনুন।</translation>
+        </message>
+        <message>
+            <source>Once it has uploaded, submit the issue.</source>
+            <translation>আপলোড শেষ হলে, ইস্যুটি জমা দিন।</translation>
+        </message>
+        <message>
+            <source>This window will say when the report is on the issue.</source>
+            <translation>রিপোর্ট ইস্যুতে পৌঁছালে এই উইন্ডো জানাবে।</translation>
+        </message>
+        <message>
+            <source>Open the issue</source>
+            <translation>ইস্যু খুলুন</translation>
         </message>
     </context>
     <context>
@@ -829,6 +898,22 @@
         <message>
             <source>The video couldn't be read</source>
             <translation>ভিডিওটি পড়া যায়নি</translation>
+        </message>
+        <message>
+            <source>Your report isn't on issue #%1 yet</source>
+            <translation>আপনার রিপোর্ট এখনও ইস্যু #%1-এ নেই</translation>
+        </message>
+        <message>
+            <source>Drag %1 from your Downloads folder into a comment on the issue, so the logs can be looked at.</source>
+            <translation>আপনার ডাউনলোড ফোল্ডার থেকে %1 ইস্যুর একটি মন্তব্যে টেনে আনুন, যাতে লগ দেখা যায়।</translation>
+        </message>
+        <message>
+            <source>Open the issue</source>
+            <translation>ইস্যু খুলুন</translation>
+        </message>
+        <message>
+            <source>Show the file</source>
+            <translation>ফাইলটি দেখান</translation>
         </message>
     </context>
     <context>

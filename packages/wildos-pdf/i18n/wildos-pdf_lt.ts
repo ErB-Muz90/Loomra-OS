@@ -430,6 +430,18 @@
             <source>Close</source>
             <translation>Uždaryti</translation>
         </message>
+        <message>
+            <source>Mute reading</source>
+            <translation>Nutildyti skaitymą</translation>
+        </message>
+        <message>
+            <source>Unmute reading</source>
+            <translation>Įjungti skaitymo garsą</translation>
+        </message>
+        <message>
+            <source>Reading volume</source>
+            <translation>Skaitymo garsumas</translation>
+        </message>
     </context>
     <context>
         <name>RecentRow</name>

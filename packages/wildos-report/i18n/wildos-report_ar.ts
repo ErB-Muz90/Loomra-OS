@@ -2,6 +2,56 @@
 <!DOCTYPE TS>
 <TS version="2.1" language="ar">
     <context>
+        <name>AttachCard</name>
+        <message>
+            <source>Attach your report</source>
+            <translation>أرفق تقريرك</translation>
+        </message>
+        <message>
+            <source>Your report isn't on issue #%1 yet</source>
+            <translation>لم يُضف تقريرك إلى المشكلة #%1 بعد</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>إغلاق</translation>
+        </message>
+        <message>
+            <source>Drag it into a comment on the issue, so the logs can be looked at.</source>
+            <translation>اسحبه إلى تعليق على المشكلة، حتى يمكن الاطلاع على السجلات.</translation>
+        </message>
+        <message>
+            <source>Drag it into the description box on GitHub, and wait for it to upload before you submit.</source>
+            <translation>اسحبه إلى مربع الوصف على GitHub، وانتظر حتى يكتمل تحميله قبل الإرسال.</translation>
+        </message>
+        <message>
+            <source>Show in folder</source>
+            <translation>إظهار في المجلد</translation>
+        </message>
+        <message>
+            <source>Open the issue</source>
+            <translation>فتح المشكلة</translation>
+        </message>
+        <message>
+            <source>It's attached</source>
+            <translation>تم الإرفاق</translation>
+        </message>
+    </context>
+    <context>
+        <name>AttachTiles</name>
+        <message>
+            <source>Drag this into a comment on the issue</source>
+            <translation>اسحب هذا إلى تعليق على المشكلة</translation>
+        </message>
+        <message>
+            <source>Drag this into the description box</source>
+            <translation>اسحب هذا إلى مربع الوصف</translation>
+        </message>
+        <message>
+            <source>Drag this in too, to play the video on the issue</source>
+            <translation>اسحب هذا أيضًا، لتشغيل الفيديو في المشكلة</translation>
+        </message>
+    </context>
+    <context>
         <name>CrashNotify</name>
         <message>
             <source>The desktop</source>
@@ -26,6 +76,13 @@
         <message>
             <source>Report a problem</source>
             <translation>الإبلاغ عن مشكلة</translation>
+        </message>
+    </context>
+    <context>
+        <name>FileTile</name>
+        <message>
+            <source>Dropped. Wait for GitHub to finish uploading it.</source>
+            <translation>تم الإفلات. انتظر حتى ينتهي GitHub من تحميله.</translation>
         </message>
     </context>
     <context>
@@ -63,14 +120,6 @@
             <translation>سجّل الدخول إلى GitHub إذا طُلب منك ذلك.</translation>
         </message>
         <message>
-            <source>Drag %1 from your Downloads folder into the description box.</source>
-            <translation>اسحب %1 من مجلد التنزيلات إلى مربع الوصف.</translation>
-        </message>
-        <message>
-            <source>Submit the issue.</source>
-            <translation>أرسل المشكلة.</translation>
-        </message>
-        <message>
             <source>Show the report in its folder</source>
             <translation>إظهار التقرير في مجلده</translation>
         </message>
@@ -99,12 +148,32 @@
             <translation>إغلاق النافذة</translation>
         </message>
         <message>
-            <source>To show the video on the issue, also drag %1 into the box.</source>
-            <translation>لعرض الفيديو في المشكلة، اسحب %1 أيضًا إلى المربع.</translation>
+            <source>Your report isn't on the issue yet</source>
+            <translation>لم يُضف تقريرك إلى المشكلة بعد</translation>
         </message>
         <message>
-            <source>To show the videos on the issue, also drag %1 into the box.</source>
-            <translation>لعرض مقاطع الفيديو في المشكلة، اسحب %1 أيضًا إلى المربع.</translation>
+            <source>Issue #%1 is up, but without the report, so the logs can't be looked at. Drag it into a comment on the issue:</source>
+            <translation>تم نشر المشكلة #%1، لكن من دون التقرير، لذا لا يمكن الاطلاع على السجلات. اسحبه إلى تعليق على المشكلة:</translation>
+        </message>
+        <message>
+            <source>Drag the report below into the description box.</source>
+            <translation>اسحب التقرير أدناه إلى مربع الوصف.</translation>
+        </message>
+        <message>
+            <source>Drag the report and the video below into the description box.</source>
+            <translation>اسحب التقرير والفيديو أدناه إلى مربع الوصف.</translation>
+        </message>
+        <message>
+            <source>Once it has uploaded, submit the issue.</source>
+            <translation>بعد اكتمال التحميل، أرسل المشكلة.</translation>
+        </message>
+        <message>
+            <source>This window will say when the report is on the issue.</source>
+            <translation>ستخبرك هذه النافذة عند إضافة التقرير إلى المشكلة.</translation>
+        </message>
+        <message>
+            <source>Open the issue</source>
+            <translation>فتح المشكلة</translation>
         </message>
     </context>
     <context>
@@ -829,6 +898,22 @@
         <message>
             <source>The video couldn't be read</source>
             <translation>تعذرت قراءة الفيديو</translation>
+        </message>
+        <message>
+            <source>Your report isn't on issue #%1 yet</source>
+            <translation>لم يُضف تقريرك إلى المشكلة #%1 بعد</translation>
+        </message>
+        <message>
+            <source>Drag %1 from your Downloads folder into a comment on the issue, so the logs can be looked at.</source>
+            <translation>اسحب %1 من مجلد التنزيلات إلى تعليق على المشكلة، حتى يمكن الاطلاع على السجلات.</translation>
+        </message>
+        <message>
+            <source>Open the issue</source>
+            <translation>فتح المشكلة</translation>
+        </message>
+        <message>
+            <source>Show the file</source>
+            <translation>إظهار الملف</translation>
         </message>
     </context>
     <context>

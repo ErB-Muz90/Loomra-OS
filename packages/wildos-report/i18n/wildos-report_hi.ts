@@ -2,6 +2,56 @@
 <!DOCTYPE TS>
 <TS version="2.1" language="hi">
     <context>
+        <name>AttachCard</name>
+        <message>
+            <source>Attach your report</source>
+            <translation>अपनी रिपोर्ट संलग्न करें</translation>
+        </message>
+        <message>
+            <source>Your report isn't on issue #%1 yet</source>
+            <translation>आपकी रिपोर्ट अभी समस्या #%1 पर नहीं है</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>बंद करें</translation>
+        </message>
+        <message>
+            <source>Drag it into a comment on the issue, so the logs can be looked at.</source>
+            <translation>इसे समस्या पर किसी टिप्पणी में खींचें, ताकि लॉग देखे जा सकें।</translation>
+        </message>
+        <message>
+            <source>Drag it into the description box on GitHub, and wait for it to upload before you submit.</source>
+            <translation>इसे GitHub पर विवरण बॉक्स में खींचें, और सबमिट करने से पहले इसके अपलोड होने की प्रतीक्षा करें।</translation>
+        </message>
+        <message>
+            <source>Show in folder</source>
+            <translation>फ़ोल्डर में दिखाएँ</translation>
+        </message>
+        <message>
+            <source>Open the issue</source>
+            <translation>समस्या खोलें</translation>
+        </message>
+        <message>
+            <source>It's attached</source>
+            <translation>संलग्न हो गई</translation>
+        </message>
+    </context>
+    <context>
+        <name>AttachTiles</name>
+        <message>
+            <source>Drag this into a comment on the issue</source>
+            <translation>इसे समस्या पर किसी टिप्पणी में खींचें</translation>
+        </message>
+        <message>
+            <source>Drag this into the description box</source>
+            <translation>इसे विवरण बॉक्स में खींचें</translation>
+        </message>
+        <message>
+            <source>Drag this in too, to play the video on the issue</source>
+            <translation>इसे भी खींचें, ताकि वीडियो समस्या पर चल सके</translation>
+        </message>
+    </context>
+    <context>
         <name>CrashNotify</name>
         <message>
             <source>The desktop</source>
@@ -26,6 +76,13 @@
         <message>
             <source>Report a problem</source>
             <translation>समस्या की रिपोर्ट करें</translation>
+        </message>
+    </context>
+    <context>
+        <name>FileTile</name>
+        <message>
+            <source>Dropped. Wait for GitHub to finish uploading it.</source>
+            <translation>छोड़ दिया गया। GitHub के इसे अपलोड करने तक प्रतीक्षा करें।</translation>
         </message>
     </context>
     <context>
@@ -63,14 +120,6 @@
             <translation>अगर GitHub कहे तो साइन इन करें।</translation>
         </message>
         <message>
-            <source>Drag %1 from your Downloads folder into the description box.</source>
-            <translation>अपने डाउनलोड फ़ोल्डर से %1 को विवरण वाले बॉक्स में खींचें।</translation>
-        </message>
-        <message>
-            <source>Submit the issue.</source>
-            <translation>समस्या सबमिट करें।</translation>
-        </message>
-        <message>
             <source>Show the report in its folder</source>
             <translation>रिपोर्ट को उसके फ़ोल्डर में दिखाएँ</translation>
         </message>
@@ -99,12 +148,32 @@
             <translation>विंडो बंद करें</translation>
         </message>
         <message>
-            <source>To show the video on the issue, also drag %1 into the box.</source>
-            <translation>समस्या में वीडियो दिखाने के लिए, %1 को बॉक्स में भी खींचें।</translation>
+            <source>Your report isn't on the issue yet</source>
+            <translation>आपकी रिपोर्ट अभी समस्या पर नहीं है</translation>
         </message>
         <message>
-            <source>To show the videos on the issue, also drag %1 into the box.</source>
-            <translation>समस्या में वीडियो दिखाने के लिए, सभी %1 को बॉक्स में भी खींचें।</translation>
+            <source>Issue #%1 is up, but without the report, so the logs can't be looked at. Drag it into a comment on the issue:</source>
+            <translation>समस्या #%1 दर्ज हो गई है, लेकिन रिपोर्ट के बिना, इसलिए लॉग नहीं देखे जा सकते। इसे समस्या पर किसी टिप्पणी में खींचें:</translation>
+        </message>
+        <message>
+            <source>Drag the report below into the description box.</source>
+            <translation>नीचे दी गई रिपोर्ट को विवरण बॉक्स में खींचें।</translation>
+        </message>
+        <message>
+            <source>Drag the report and the video below into the description box.</source>
+            <translation>नीचे दी गई रिपोर्ट और वीडियो को विवरण बॉक्स में खींचें।</translation>
+        </message>
+        <message>
+            <source>Once it has uploaded, submit the issue.</source>
+            <translation>अपलोड हो जाने के बाद, समस्या सबमिट करें।</translation>
+        </message>
+        <message>
+            <source>This window will say when the report is on the issue.</source>
+            <translation>रिपोर्ट समस्या पर पहुँचने पर यह विंडो बताएगी।</translation>
+        </message>
+        <message>
+            <source>Open the issue</source>
+            <translation>समस्या खोलें</translation>
         </message>
     </context>
     <context>
@@ -829,6 +898,22 @@
         <message>
             <source>The video couldn't be read</source>
             <translation>वीडियो पढ़ा नहीं जा सका</translation>
+        </message>
+        <message>
+            <source>Your report isn't on issue #%1 yet</source>
+            <translation>आपकी रिपोर्ट अभी समस्या #%1 पर नहीं है</translation>
+        </message>
+        <message>
+            <source>Drag %1 from your Downloads folder into a comment on the issue, so the logs can be looked at.</source>
+            <translation>%1 को अपने डाउनलोड फ़ोल्डर से समस्या पर किसी टिप्पणी में खींचें, ताकि लॉग देखे जा सकें।</translation>
+        </message>
+        <message>
+            <source>Open the issue</source>
+            <translation>समस्या खोलें</translation>
+        </message>
+        <message>
+            <source>Show the file</source>
+            <translation>फ़ाइल दिखाएँ</translation>
         </message>
     </context>
     <context>

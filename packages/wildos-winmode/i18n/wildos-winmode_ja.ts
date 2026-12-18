@@ -1559,5 +1559,13 @@
             <source>Checking it against Microsoft's signature, %1%</source>
             <translation>Microsoft の署名で確認しています (%1%)</translation>
         </message>
+        <message>
+            <source>One of Windows' setup steps was taking far too long, so setup skipped it and carried on.</source>
+            <translation>Windows のセットアップ手順の 1 つに時間がかかりすぎたため、その手順をスキップしてセットアップを続行しました。</translation>
+        </message>
+        <message>
+            <source>Windows stopped partway through getting ready. Try again, and if it happens again, send it with Report a problem so we can put it right.</source>
+            <translation>Windows の準備が途中で停止しました。もう一度お試しください。再び発生する場合は、[問題の報告] から送信してください。修正します。</translation>
+        </message>
     </context>
 </TS>

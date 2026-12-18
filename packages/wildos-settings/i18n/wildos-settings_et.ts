@@ -21058,6 +21058,38 @@
             <source>The device was not forgotten</source>
             <translation>Seadet ei unustatud</translation>
         </message>
+        <message>
+            <source>Nothing was changed</source>
+            <translation>Midagi ei muudetud</translation>
+        </message>
+        <message>
+            <source>The password was not given.</source>
+            <translation>Parooli ei antud.</translation>
+        </message>
+        <message>
+            <source>Thunderbolt didn't start</source>
+            <translation>Thunderbolt ei käivitunud</translation>
+        </message>
+        <message>
+            <source>It will be on after a restart.</source>
+            <translation>See lülitub sisse pärast taaskäivitust.</translation>
+        </message>
+        <message>
+            <source>Thunderbolt is still in use</source>
+            <translation>Thunderbolt on endiselt kasutusel</translation>
+        </message>
+        <message>
+            <source>It will be off after a restart.</source>
+            <translation>See lülitub välja pärast taaskäivitust.</translation>
+        </message>
+        <message>
+            <source>Thunderbolt wasn't turned on</source>
+            <translation>Thunderbolti ei lülitatud sisse</translation>
+        </message>
+        <message>
+            <source>Thunderbolt wasn't turned off</source>
+            <translation>Thunderbolti ei lülitatud välja</translation>
+        </message>
     </context>
     <context>
         <name>ThunderboltPage</name>
@@ -21128,6 +21160,34 @@
         <message>
             <source>Plug in a dock or other Thunderbolt device and it appears here.</source>
             <translation>Ühenda doki või muu Thunderbolti seade ja see ilmub siia.</translation>
+        </message>
+        <message>
+            <source>Thunderbolt and USB4</source>
+            <translation>Thunderbolt ja USB4</translation>
+        </message>
+        <message>
+            <source>Turning off</source>
+            <translation>Väljalülitamine</translation>
+        </message>
+        <message>
+            <source>Turning on</source>
+            <translation>Sisselülitamine</translation>
+        </message>
+        <message>
+            <source>Docks, drives, screens and graphics cards on Thunderbolt and USB4 work. Any that need your OK are listed below.</source>
+            <translation>Thunderbolti ja USB4 kaudu ühendatud dokid, kettad, ekraanid ja graafikakaardid töötavad. Need, mis vajavad sinu nõusolekut, on loetletud allpool.</translation>
+        </message>
+        <message>
+            <source>Off, so only USB devices and screens work on these ports. Turn it on to use docks, fast drives and other Thunderbolt or USB4 devices.</source>
+            <translation>Väljas, nii et nendes portides töötavad ainult USB-seadmed ja ekraanid. Dokkide, kiirete ketaste ja muude Thunderbolti või USB4 seadmete kasutamiseks lülita see sisse.</translation>
+        </message>
+        <message>
+            <source>On</source>
+            <translation>Sees</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <translation>Väljas</translation>
         </message>
     </context>
     <context>

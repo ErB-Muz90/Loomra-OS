@@ -2,6 +2,56 @@
 <!DOCTYPE TS>
 <TS version="2.1" language="et">
     <context>
+        <name>AttachCard</name>
+        <message>
+            <source>Attach your report</source>
+            <translation>Manusta oma aruanne</translation>
+        </message>
+        <message>
+            <source>Your report isn't on issue #%1 yet</source>
+            <translation>Sinu aruannet pole veel probleemi #%1 juures</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>Sule</translation>
+        </message>
+        <message>
+            <source>Drag it into a comment on the issue, so the logs can be looked at.</source>
+            <translation>Lohista see probleemi kommentaari, et logisid saaks vaadata.</translation>
+        </message>
+        <message>
+            <source>Drag it into the description box on GitHub, and wait for it to upload before you submit.</source>
+            <translation>Lohista see GitHubi kirjelduse väljale ja oota enne esitamist, kuni see on üles laaditud.</translation>
+        </message>
+        <message>
+            <source>Show in folder</source>
+            <translation>Näita kaustas</translation>
+        </message>
+        <message>
+            <source>Open the issue</source>
+            <translation>Ava probleem</translation>
+        </message>
+        <message>
+            <source>It's attached</source>
+            <translation>See on manustatud</translation>
+        </message>
+    </context>
+    <context>
+        <name>AttachTiles</name>
+        <message>
+            <source>Drag this into a comment on the issue</source>
+            <translation>Lohista see probleemi kommentaari</translation>
+        </message>
+        <message>
+            <source>Drag this into the description box</source>
+            <translation>Lohista see kirjelduse väljale</translation>
+        </message>
+        <message>
+            <source>Drag this in too, to play the video on the issue</source>
+            <translation>Lohista ka see, et videot saaks probleemi juures esitada</translation>
+        </message>
+    </context>
+    <context>
         <name>CrashNotify</name>
         <message>
             <source>The desktop</source>
@@ -26,6 +76,13 @@
         <message>
             <source>Report a problem</source>
             <translation>Teata probleemist</translation>
+        </message>
+    </context>
+    <context>
+        <name>FileTile</name>
+        <message>
+            <source>Dropped. Wait for GitHub to finish uploading it.</source>
+            <translation>Kukutatud. Oota, kuni GitHub selle üleslaadimise lõpetab.</translation>
         </message>
     </context>
     <context>
@@ -63,14 +120,6 @@
             <translation>Logi GitHubi sisse, kui seda küsitakse.</translation>
         </message>
         <message>
-            <source>Drag %1 from your Downloads folder into the description box.</source>
-            <translation>Lohista %1 oma allalaadimiste kaustast kirjeldusekasti.</translation>
-        </message>
-        <message>
-            <source>Submit the issue.</source>
-            <translation>Esita probleem.</translation>
-        </message>
-        <message>
             <source>Show the report in its folder</source>
             <translation>Kuva aruanne selle kaustas</translation>
         </message>
@@ -99,12 +148,32 @@
             <translation>Sule aken</translation>
         </message>
         <message>
-            <source>To show the video on the issue, also drag %1 into the box.</source>
-            <translation>Et video probleemis nähtav oleks, lohistage ka %1 kasti.</translation>
+            <source>Your report isn't on the issue yet</source>
+            <translation>Sinu aruannet pole veel probleemi juures</translation>
         </message>
         <message>
-            <source>To show the videos on the issue, also drag %1 into the box.</source>
-            <translation>Et videod probleemis nähtavad oleksid, lohistage ka %1 kasti.</translation>
+            <source>Issue #%1 is up, but without the report, so the logs can't be looked at. Drag it into a comment on the issue:</source>
+            <translation>Probleem #%1 on üleval, kuid ilma aruandeta, nii et logisid ei saa vaadata. Lohista see probleemi kommentaari:</translation>
+        </message>
+        <message>
+            <source>Drag the report below into the description box.</source>
+            <translation>Lohista allolev aruanne kirjelduse väljale.</translation>
+        </message>
+        <message>
+            <source>Drag the report and the video below into the description box.</source>
+            <translation>Lohista allolev aruanne ja video kirjelduse väljale.</translation>
+        </message>
+        <message>
+            <source>Once it has uploaded, submit the issue.</source>
+            <translation>Kui see on üles laaditud, esita probleem.</translation>
+        </message>
+        <message>
+            <source>This window will say when the report is on the issue.</source>
+            <translation>See aken annab teada, kui aruanne on probleemi juures.</translation>
+        </message>
+        <message>
+            <source>Open the issue</source>
+            <translation>Ava probleem</translation>
         </message>
     </context>
     <context>
@@ -829,6 +898,22 @@
         <message>
             <source>The video couldn't be read</source>
             <translation>Videot ei õnnestunud lugeda</translation>
+        </message>
+        <message>
+            <source>Your report isn't on issue #%1 yet</source>
+            <translation>Sinu aruannet pole veel probleemi #%1 juures</translation>
+        </message>
+        <message>
+            <source>Drag %1 from your Downloads folder into a comment on the issue, so the logs can be looked at.</source>
+            <translation>Lohista %1 kaustast Allalaadimised probleemi kommentaari, et logisid saaks vaadata.</translation>
+        </message>
+        <message>
+            <source>Open the issue</source>
+            <translation>Ava probleem</translation>
+        </message>
+        <message>
+            <source>Show the file</source>
+            <translation>Kuva fail</translation>
         </message>
     </context>
     <context>

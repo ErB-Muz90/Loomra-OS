@@ -430,6 +430,18 @@
             <source>Close</source>
             <translation>మూసివేయి</translation>
         </message>
+        <message>
+            <source>Mute reading</source>
+            <translation>చదవడాన్ని మ్యూట్ చేయి</translation>
+        </message>
+        <message>
+            <source>Unmute reading</source>
+            <translation>చదవడాన్ని అన్‌మ్యూట్ చేయి</translation>
+        </message>
+        <message>
+            <source>Reading volume</source>
+            <translation>చదవడం వాల్యూమ్</translation>
+        </message>
     </context>
     <context>
         <name>RecentRow</name>

@@ -2,6 +2,56 @@
 <!DOCTYPE TS>
 <TS version="2.1" language="ms">
     <context>
+        <name>AttachCard</name>
+        <message>
+            <source>Attach your report</source>
+            <translation>Lampirkan laporan anda</translation>
+        </message>
+        <message>
+            <source>Your report isn't on issue #%1 yet</source>
+            <translation>Laporan anda belum ada pada isu #%1</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>Tutup</translation>
+        </message>
+        <message>
+            <source>Drag it into a comment on the issue, so the logs can be looked at.</source>
+            <translation>Seretnya ke dalam ulasan pada isu, supaya log dapat dilihat.</translation>
+        </message>
+        <message>
+            <source>Drag it into the description box on GitHub, and wait for it to upload before you submit.</source>
+            <translation>Seretnya ke dalam kotak perihalan di GitHub, dan tunggu sehingga ia selesai dimuat naik sebelum anda menghantar.</translation>
+        </message>
+        <message>
+            <source>Show in folder</source>
+            <translation>Tunjukkan dalam folder</translation>
+        </message>
+        <message>
+            <source>Open the issue</source>
+            <translation>Buka isu</translation>
+        </message>
+        <message>
+            <source>It's attached</source>
+            <translation>Sudah dilampirkan</translation>
+        </message>
+    </context>
+    <context>
+        <name>AttachTiles</name>
+        <message>
+            <source>Drag this into a comment on the issue</source>
+            <translation>Seret ini ke dalam ulasan pada isu</translation>
+        </message>
+        <message>
+            <source>Drag this into the description box</source>
+            <translation>Seret ini ke dalam kotak perihalan</translation>
+        </message>
+        <message>
+            <source>Drag this in too, to play the video on the issue</source>
+            <translation>Seret ini juga, untuk memainkan video pada isu</translation>
+        </message>
+    </context>
+    <context>
         <name>CrashNotify</name>
         <message>
             <source>The desktop</source>
@@ -26,6 +76,13 @@
         <message>
             <source>Report a problem</source>
             <translation>Laporkan masalah</translation>
+        </message>
+    </context>
+    <context>
+        <name>FileTile</name>
+        <message>
+            <source>Dropped. Wait for GitHub to finish uploading it.</source>
+            <translation>Dilepaskan. Tunggu GitHub selesai memuat naiknya.</translation>
         </message>
     </context>
     <context>
@@ -63,14 +120,6 @@
             <translation>Daftar masuk ke GitHub jika diminta.</translation>
         </message>
         <message>
-            <source>Drag %1 from your Downloads folder into the description box.</source>
-            <translation>Seret %1 daripada folder Muat Turun anda ke dalam kotak perihalan.</translation>
-        </message>
-        <message>
-            <source>Submit the issue.</source>
-            <translation>Hantar isu.</translation>
-        </message>
-        <message>
             <source>Show the report in its folder</source>
             <translation>Tunjukkan laporan dalam folder</translation>
         </message>
@@ -99,12 +148,32 @@
             <translation>Tutup tetingkap</translation>
         </message>
         <message>
-            <source>To show the video on the issue, also drag %1 into the box.</source>
-            <translation>Untuk menunjukkan video pada isu, seret juga %1 ke dalam kotak.</translation>
+            <source>Your report isn't on the issue yet</source>
+            <translation>Laporan anda belum ada pada isu</translation>
         </message>
         <message>
-            <source>To show the videos on the issue, also drag %1 into the box.</source>
-            <translation>Untuk menunjukkan video pada isu, seret juga %1 ke dalam kotak.</translation>
+            <source>Issue #%1 is up, but without the report, so the logs can't be looked at. Drag it into a comment on the issue:</source>
+            <translation>Isu #%1 sudah ada, tetapi tanpa laporan, jadi log tidak dapat dilihat. Seretnya ke dalam ulasan pada isu:</translation>
+        </message>
+        <message>
+            <source>Drag the report below into the description box.</source>
+            <translation>Seret laporan di bawah ke dalam kotak perihalan.</translation>
+        </message>
+        <message>
+            <source>Drag the report and the video below into the description box.</source>
+            <translation>Seret laporan dan video di bawah ke dalam kotak perihalan.</translation>
+        </message>
+        <message>
+            <source>Once it has uploaded, submit the issue.</source>
+            <translation>Setelah ia dimuat naik, hantar isu.</translation>
+        </message>
+        <message>
+            <source>This window will say when the report is on the issue.</source>
+            <translation>Tetingkap ini akan memberitahu apabila laporan sudah ada pada isu.</translation>
+        </message>
+        <message>
+            <source>Open the issue</source>
+            <translation>Buka isu</translation>
         </message>
     </context>
     <context>
@@ -829,6 +898,22 @@
         <message>
             <source>The video couldn't be read</source>
             <translation>Video tidak dapat dibaca</translation>
+        </message>
+        <message>
+            <source>Your report isn't on issue #%1 yet</source>
+            <translation>Laporan anda belum ada pada isu #%1</translation>
+        </message>
+        <message>
+            <source>Drag %1 from your Downloads folder into a comment on the issue, so the logs can be looked at.</source>
+            <translation>Seret %1 dari folder Muat Turun anda ke dalam ulasan pada isu, supaya log dapat dilihat.</translation>
+        </message>
+        <message>
+            <source>Open the issue</source>
+            <translation>Buka isu</translation>
+        </message>
+        <message>
+            <source>Show the file</source>
+            <translation>Tunjukkan fail</translation>
         </message>
     </context>
     <context>

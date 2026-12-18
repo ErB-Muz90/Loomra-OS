@@ -21058,6 +21058,38 @@
             <source>The device was not forgotten</source>
             <translation>डिवाइस को भुलाया नहीं गया</translation>
         </message>
+        <message>
+            <source>Nothing was changed</source>
+            <translation>कुछ भी नहीं बदला गया</translation>
+        </message>
+        <message>
+            <source>The password was not given.</source>
+            <translation>पासवर्ड नहीं दिया गया।</translation>
+        </message>
+        <message>
+            <source>Thunderbolt didn't start</source>
+            <translation>Thunderbolt शुरू नहीं हुआ</translation>
+        </message>
+        <message>
+            <source>It will be on after a restart.</source>
+            <translation>पुनः आरंभ करने के बाद यह चालू हो जाएगा।</translation>
+        </message>
+        <message>
+            <source>Thunderbolt is still in use</source>
+            <translation>Thunderbolt अभी भी उपयोग में है</translation>
+        </message>
+        <message>
+            <source>It will be off after a restart.</source>
+            <translation>पुनः आरंभ करने के बाद यह बंद हो जाएगा।</translation>
+        </message>
+        <message>
+            <source>Thunderbolt wasn't turned on</source>
+            <translation>Thunderbolt चालू नहीं हुआ</translation>
+        </message>
+        <message>
+            <source>Thunderbolt wasn't turned off</source>
+            <translation>Thunderbolt बंद नहीं हुआ</translation>
+        </message>
     </context>
     <context>
         <name>ThunderboltPage</name>
@@ -21128,6 +21160,34 @@
         <message>
             <source>Plug in a dock or other Thunderbolt device and it appears here.</source>
             <translation>डॉक या कोई अन्य Thunderbolt डिवाइस लगाएँ और वह यहाँ दिखाई देगा।</translation>
+        </message>
+        <message>
+            <source>Thunderbolt and USB4</source>
+            <translation>Thunderbolt और USB4</translation>
+        </message>
+        <message>
+            <source>Turning off</source>
+            <translation>बंद हो रहा है</translation>
+        </message>
+        <message>
+            <source>Turning on</source>
+            <translation>चालू हो रहा है</translation>
+        </message>
+        <message>
+            <source>Docks, drives, screens and graphics cards on Thunderbolt and USB4 work. Any that need your OK are listed below.</source>
+            <translation>Thunderbolt और USB4 पर डॉक, ड्राइव, स्क्रीन और ग्राफ़िक्स कार्ड काम करते हैं। जिन्हें आपकी मंज़ूरी चाहिए, वे नीचे दिए गए हैं।</translation>
+        </message>
+        <message>
+            <source>Off, so only USB devices and screens work on these ports. Turn it on to use docks, fast drives and other Thunderbolt or USB4 devices.</source>
+            <translation>बंद है, इसलिए इन पोर्ट पर केवल USB डिवाइस और स्क्रीन काम करते हैं। डॉक, तेज़ ड्राइव और अन्य Thunderbolt या USB4 डिवाइस इस्तेमाल करने के लिए इसे चालू करें।</translation>
+        </message>
+        <message>
+            <source>On</source>
+            <translation>चालू</translation>
+        </message>
+        <message>
+            <source>Off</source>
+            <translation>बंद</translation>
         </message>
     </context>
     <context>

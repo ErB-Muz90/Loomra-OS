@@ -2,6 +2,56 @@
 <!DOCTYPE TS>
 <TS version="2.1" language="ja">
     <context>
+        <name>AttachCard</name>
+        <message>
+            <source>Attach your report</source>
+            <translation>レポートを添付</translation>
+        </message>
+        <message>
+            <source>Your report isn't on issue #%1 yet</source>
+            <translation>レポートはまだ問題 #%1 に添付されていません</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>閉じる</translation>
+        </message>
+        <message>
+            <source>Drag it into a comment on the issue, so the logs can be looked at.</source>
+            <translation>問題のコメントにドラッグしてください。ログを確認できるようになります。</translation>
+        </message>
+        <message>
+            <source>Drag it into the description box on GitHub, and wait for it to upload before you submit.</source>
+            <translation>GitHub の説明欄にドラッグし、アップロードが終わってから送信してください。</translation>
+        </message>
+        <message>
+            <source>Show in folder</source>
+            <translation>フォルダーに表示</translation>
+        </message>
+        <message>
+            <source>Open the issue</source>
+            <translation>問題を開く</translation>
+        </message>
+        <message>
+            <source>It's attached</source>
+            <translation>添付しました</translation>
+        </message>
+    </context>
+    <context>
+        <name>AttachTiles</name>
+        <message>
+            <source>Drag this into a comment on the issue</source>
+            <translation>問題のコメントにドラッグ</translation>
+        </message>
+        <message>
+            <source>Drag this into the description box</source>
+            <translation>説明欄にドラッグ</translation>
+        </message>
+        <message>
+            <source>Drag this in too, to play the video on the issue</source>
+            <translation>これもドラッグすると、問題で動画を再生できます</translation>
+        </message>
+    </context>
+    <context>
         <name>CrashNotify</name>
         <message>
             <source>The desktop</source>
@@ -26,6 +76,13 @@
         <message>
             <source>Report a problem</source>
             <translation>問題の報告</translation>
+        </message>
+    </context>
+    <context>
+        <name>FileTile</name>
+        <message>
+            <source>Dropped. Wait for GitHub to finish uploading it.</source>
+            <translation>ドロップしました。GitHub のアップロードが終わるまでお待ちください。</translation>
         </message>
     </context>
     <context>
@@ -63,14 +120,6 @@
             <translation>求められたら GitHub にサインインします。</translation>
         </message>
         <message>
-            <source>Drag %1 from your Downloads folder into the description box.</source>
-            <translation>ダウンロード フォルダーから %1 を説明のボックスにドラッグします。</translation>
-        </message>
-        <message>
-            <source>Submit the issue.</source>
-            <translation>問題を送信します。</translation>
-        </message>
-        <message>
             <source>Show the report in its folder</source>
             <translation>レポートをフォルダーで表示</translation>
         </message>
@@ -99,12 +148,32 @@
             <translation>ウィンドウを閉じる</translation>
         </message>
         <message>
-            <source>To show the video on the issue, also drag %1 into the box.</source>
-            <translation>動画を問題に表示するには、%1 もボックスにドラッグしてください。</translation>
+            <source>Your report isn't on the issue yet</source>
+            <translation>レポートはまだ問題に添付されていません</translation>
         </message>
         <message>
-            <source>To show the videos on the issue, also drag %1 into the box.</source>
-            <translation>動画を問題に表示するには、%1 もボックスにドラッグしてください。</translation>
+            <source>Issue #%1 is up, but without the report, so the logs can't be looked at. Drag it into a comment on the issue:</source>
+            <translation>問題 #%1 は登録されましたが、レポートがないためログを確認できません。問題のコメントにドラッグしてください:</translation>
+        </message>
+        <message>
+            <source>Drag the report below into the description box.</source>
+            <translation>下のレポートを説明欄にドラッグしてください。</translation>
+        </message>
+        <message>
+            <source>Drag the report and the video below into the description box.</source>
+            <translation>下のレポートと動画を説明欄にドラッグしてください。</translation>
+        </message>
+        <message>
+            <source>Once it has uploaded, submit the issue.</source>
+            <translation>アップロードが終わったら、問題を送信してください。</translation>
+        </message>
+        <message>
+            <source>This window will say when the report is on the issue.</source>
+            <translation>レポートが問題に添付されたら、このウィンドウでお知らせします。</translation>
+        </message>
+        <message>
+            <source>Open the issue</source>
+            <translation>問題を開く</translation>
         </message>
     </context>
     <context>
@@ -829,6 +898,22 @@
         <message>
             <source>The video couldn't be read</source>
             <translation>動画を読み取れませんでした</translation>
+        </message>
+        <message>
+            <source>Your report isn't on issue #%1 yet</source>
+            <translation>レポートはまだ問題 #%1 に添付されていません</translation>
+        </message>
+        <message>
+            <source>Drag %1 from your Downloads folder into a comment on the issue, so the logs can be looked at.</source>
+            <translation>ダウンロード フォルダーの %1 を問題のコメントにドラッグしてください。ログを確認できるようになります。</translation>
+        </message>
+        <message>
+            <source>Open the issue</source>
+            <translation>問題を開く</translation>
+        </message>
+        <message>
+            <source>Show the file</source>
+            <translation>ファイルを表示</translation>
         </message>
     </context>
     <context>

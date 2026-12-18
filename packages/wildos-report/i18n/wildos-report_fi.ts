@@ -2,6 +2,56 @@
 <!DOCTYPE TS>
 <TS version="2.1" language="fi">
     <context>
+        <name>AttachCard</name>
+        <message>
+            <source>Attach your report</source>
+            <translation>Liitä raportti</translation>
+        </message>
+        <message>
+            <source>Your report isn't on issue #%1 yet</source>
+            <translation>Raporttia ei ole vielä ilmoituksessa #%1</translation>
+        </message>
+        <message>
+            <source>Close</source>
+            <translation>Sulje</translation>
+        </message>
+        <message>
+            <source>Drag it into a comment on the issue, so the logs can be looked at.</source>
+            <translation>Vedä se ilmoituksen kommenttiin, jotta lokeja voidaan tarkastella.</translation>
+        </message>
+        <message>
+            <source>Drag it into the description box on GitHub, and wait for it to upload before you submit.</source>
+            <translation>Vedä se GitHubin kuvauskenttään ja odota, että se on ladattu, ennen kuin lähetät ilmoituksen.</translation>
+        </message>
+        <message>
+            <source>Show in folder</source>
+            <translation>Näytä kansiossa</translation>
+        </message>
+        <message>
+            <source>Open the issue</source>
+            <translation>Avaa ilmoitus</translation>
+        </message>
+        <message>
+            <source>It's attached</source>
+            <translation>Se on liitetty</translation>
+        </message>
+    </context>
+    <context>
+        <name>AttachTiles</name>
+        <message>
+            <source>Drag this into a comment on the issue</source>
+            <translation>Vedä tämä ilmoituksen kommenttiin</translation>
+        </message>
+        <message>
+            <source>Drag this into the description box</source>
+            <translation>Vedä tämä kuvauskenttään</translation>
+        </message>
+        <message>
+            <source>Drag this in too, to play the video on the issue</source>
+            <translation>Vedä myös tämä, jotta video voidaan toistaa ilmoituksessa</translation>
+        </message>
+    </context>
+    <context>
         <name>CrashNotify</name>
         <message>
             <source>The desktop</source>
@@ -26,6 +76,13 @@
         <message>
             <source>Report a problem</source>
             <translation>Ilmoita ongelmasta</translation>
+        </message>
+    </context>
+    <context>
+        <name>FileTile</name>
+        <message>
+            <source>Dropped. Wait for GitHub to finish uploading it.</source>
+            <translation>Pudotettu. Odota, että GitHub lataa sen loppuun.</translation>
         </message>
     </context>
     <context>
@@ -63,14 +120,6 @@
             <translation>Kirjaudu GitHubiin, jos sitä pyydetään.</translation>
         </message>
         <message>
-            <source>Drag %1 from your Downloads folder into the description box.</source>
-            <translation>Vedä %1 Lataukset-kansiostasi kuvauskenttään.</translation>
-        </message>
-        <message>
-            <source>Submit the issue.</source>
-            <translation>Lähetä ilmoitus.</translation>
-        </message>
-        <message>
             <source>Show the report in its folder</source>
             <translation>Näytä raportti kansiossaan</translation>
         </message>
@@ -99,12 +148,32 @@
             <translation>Sulje ikkuna</translation>
         </message>
         <message>
-            <source>To show the video on the issue, also drag %1 into the box.</source>
-            <translation>Jos haluat videon näkyvän ilmoituksessa, vedä myös %1 ruutuun.</translation>
+            <source>Your report isn't on the issue yet</source>
+            <translation>Raporttia ei ole vielä ilmoituksessa</translation>
         </message>
         <message>
-            <source>To show the videos on the issue, also drag %1 into the box.</source>
-            <translation>Jos haluat videoiden näkyvän ilmoituksessa, vedä myös %1 ruutuun.</translation>
+            <source>Issue #%1 is up, but without the report, so the logs can't be looked at. Drag it into a comment on the issue:</source>
+            <translation>Ilmoitus #%1 on julkaistu, mutta ilman raporttia, joten lokeja ei voi tarkastella. Vedä se ilmoituksen kommenttiin:</translation>
+        </message>
+        <message>
+            <source>Drag the report below into the description box.</source>
+            <translation>Vedä alla oleva raportti kuvauskenttään.</translation>
+        </message>
+        <message>
+            <source>Drag the report and the video below into the description box.</source>
+            <translation>Vedä alla oleva raportti ja video kuvauskenttään.</translation>
+        </message>
+        <message>
+            <source>Once it has uploaded, submit the issue.</source>
+            <translation>Kun se on ladattu, lähetä ilmoitus.</translation>
+        </message>
+        <message>
+            <source>This window will say when the report is on the issue.</source>
+            <translation>Tämä ikkuna kertoo, kun raportti on ilmoituksessa.</translation>
+        </message>
+        <message>
+            <source>Open the issue</source>
+            <translation>Avaa ilmoitus</translation>
         </message>
     </context>
     <context>
@@ -829,6 +898,22 @@
         <message>
             <source>The video couldn't be read</source>
             <translation>Videota ei voitu lukea</translation>
+        </message>
+        <message>
+            <source>Your report isn't on issue #%1 yet</source>
+            <translation>Raporttia ei ole vielä ilmoituksessa #%1</translation>
+        </message>
+        <message>
+            <source>Drag %1 from your Downloads folder into a comment on the issue, so the logs can be looked at.</source>
+            <translation>Vedä %1 Lataukset-kansiosta ilmoituksen kommenttiin, jotta lokeja voidaan tarkastella.</translation>
+        </message>
+        <message>
+            <source>Open the issue</source>
+            <translation>Avaa ilmoitus</translation>
+        </message>
+        <message>
+            <source>Show the file</source>
+            <translation>Näytä tiedosto</translation>
         </message>
     </context>
     <context>
