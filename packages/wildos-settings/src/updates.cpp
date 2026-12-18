@@ -1311,12 +1311,37 @@ void Updates::onHistoryFinished(uint, uint)
     Q_EMIT historyChanged();
 }
 
+// An update PackageKit prepared to install while the computer starts is
+// told whether to restart or shut down once it is in (#286). Triggered again
+// for each choice, as one picked earlier leaves its own action behind.
+static void triggerPreparedUpdate(const QString &action)
+{
+    if (!QFileInfo::exists(QStringLiteral("/var/lib/PackageKit/prepared-update"))) {
+        return;
+    }
+    auto message = QDBusMessage::createMethodCall(QStringLiteral("org.freedesktop.PackageKit"), QStringLiteral("/org/freedesktop/PackageKit"),
+                                                  QStringLiteral("org.freedesktop.PackageKit.Offline"), QStringLiteral("Trigger"));
+    message << action;
+    QDBusConnection::systemBus().call(message, QDBus::Block, 10000);
+}
+
+// Plasma's own paths, so open apps get the chance to save.
+static void leaveSession(const QString &method)
+{
+    auto message = QDBusMessage::createMethodCall(QStringLiteral("org.kde.Shutdown"), QStringLiteral("/Shutdown"), QStringLiteral("org.kde.Shutdown"), method);
+    QDBusConnection::sessionBus().asyncCall(message);
+}
+
 void Updates::restart()
 {
-    // Plasma's own restart path, so open apps get the chance to save.
-    auto message = QDBusMessage::createMethodCall(QStringLiteral("org.kde.Shutdown"), QStringLiteral("/Shutdown"), QStringLiteral("org.kde.Shutdown"),
-                                                  QStringLiteral("logoutAndReboot"));
-    QDBusConnection::sessionBus().asyncCall(message);
+    triggerPreparedUpdate(QStringLiteral("reboot"));
+    leaveSession(QStringLiteral("logoutAndReboot"));
+}
+
+void Updates::shutDown()
+{
+    triggerPreparedUpdate(QStringLiteral("power-off"));
+    leaveSession(QStringLiteral("logoutAndShutdown"));
 }
 
 // The card says why in plain words; PackageKit's error and apt's own lines

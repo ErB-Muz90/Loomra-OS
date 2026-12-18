@@ -315,6 +315,12 @@ PageScroll {
         }
 
         UI.Button {
+            visible: Updates.restartNeeded && !page.busy
+            text: qsTr("Update and shut down")
+            onClicked: Updates.shutDown()
+        }
+
+        UI.Button {
             visible: Updates.restartNeeded && !page.busy && System.hasProgram(page.restartPrompt)
             text: page.restartAt.length > 0 ? qsTr("Change time") : qsTr("Schedule restart")
             onClicked: System.launch(page.restartPrompt, ["restart"])

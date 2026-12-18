@@ -423,8 +423,8 @@ FocusScope {
             } });
         }
         entries.push(
-            { text: qsTr("Restart"), icon: "refresh", run: () => session.requestReboot(Sessions.SessionManagement.ConfirmationMode.Skip) },
-            { text: qsTr("Shut down"), icon: "power", run: () => session.requestShutdown(Sessions.SessionManagement.ConfirmationMode.Skip) },
+            { text: launcher.updateWaiting ? qsTr("Update and restart") : qsTr("Restart"), icon: "refresh", run: () => launcher.restart() },
+            { text: launcher.updateWaiting ? qsTr("Update and shut down") : qsTr("Shut down"), icon: "power", run: () => launcher.shutDown() },
         );
         powerMenu.entries = entries;
         powerMenu.openAbove(footer.powerButton, 12);

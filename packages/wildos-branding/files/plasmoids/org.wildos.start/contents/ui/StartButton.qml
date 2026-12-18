@@ -30,6 +30,8 @@ MouseArea {
 
     // Remembering the state at press time stops a click that closes the popup
     // (it loses focus first) from immediately opening it again.
+    onContainsMouseChanged: if (containsMouse) launcher.checkUpdateWaiting()
+
     onPressed: mouse => {
         if (mouse.button === Qt.LeftButton) {
             wasExpanded = launcher.expanded;
@@ -110,8 +112,8 @@ MouseArea {
         if (session.canSuspend) {
             power.push({ text: qsTr("Sleep"), icon: "moon", accessKey: "S", run: () => session.suspend() });
         }
-        power.push({ text: qsTr("Shut down"), icon: "power", accessKey: "U", run: () => session.requestShutdown(Sessions.SessionManagement.ConfirmationMode.Skip) },
-            { text: qsTr("Restart"), icon: "refresh", accessKey: "R", run: () => session.requestReboot(Sessions.SessionManagement.ConfirmationMode.Skip) });
+        power.push({ text: start.updateWaiting ? qsTr("Update and shut down") : qsTr("Shut down"), icon: "power", accessKey: "U", run: () => start.shutDown() },
+            { text: start.updateWaiting ? qsTr("Update and restart") : qsTr("Restart"), icon: "refresh", accessKey: "R", run: () => start.restart() });
         entries.push({ text: qsTr("Shut down or sign out"), icon: "menu-power", accessKey: "U", submenu: power, submenuWidth: 200 });
 
         shortcutMenu.showAccessKeys = fromKeyboard;

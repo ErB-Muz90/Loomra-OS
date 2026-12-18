@@ -1,0 +1,56 @@
+#!/bin/sh
+# Update and shut down / Update and restart, as in Windows' Start power menu
+# (#286). Updates install while Wild OS runs, so most only need the PC to
+# start again, which shutting down does as well as restarting. An update
+# PackageKit prepared to install while the computer starts is told which of
+# the two to do once it is in, or shutting down would leave it waiting.
+#
+#   update-power waiting    prints yes when an update waits for a restart
+#   update-power shutdown   signs out and shuts down, finishing the update
+#   update-power restart    signs out and restarts, finishing the update
+
+prepared=/var/lib/PackageKit/prepared-update
+
+waiting() {
+    [ -e /run/reboot-required ] || [ -e "$prepared" ] \
+        || { [ -n "${XDG_RUNTIME_DIR:-}" ] && [ -e "$XDG_RUNTIME_DIR/wildos-restart-needed" ]; }
+}
+
+# Triggered again for each choice, as one picked earlier (Restart now in
+# the restart prompt, say) leaves its own action behind; PackageKit replaces
+# both the action and the trigger.
+trigger() {
+    [ -e "$prepared" ] || return 0
+    busctl --timeout=10 call org.freedesktop.PackageKit /org/freedesktop/PackageKit \
+        org.freedesktop.PackageKit.Offline Trigger s "$1" >/dev/null 2>&1 || true
+}
+
+# Plasma's own path, so open apps get the chance to save. Its answer only
+# comes once every app has closed, and an app asking to save calls the
+# sign-out off; logind only when Plasma is not there to ask.
+leave() {
+    answer=$(busctl --user --timeout=600 call org.kde.Shutdown /Shutdown org.kde.Shutdown "$1" 2>&1) && return 0
+    case "$answer" in
+        *ServiceUnknown* | *UnknownObject* | *UnknownMethod* | *UnknownInterface* | *"not activatable"* | *"was not provided"*)
+            systemctl "$2"
+            ;;
+    esac
+}
+
+case "${1:-}" in
+    waiting)
+        if waiting; then echo yes; else echo no; fi
+        ;;
+    shutdown)
+        trigger power-off
+        leave logoutAndShutdown poweroff
+        ;;
+    restart)
+        trigger reboot
+        leave logoutAndReboot reboot
+        ;;
+    *)
+        echo "usage: update-power waiting|shutdown|restart" >&2
+        exit 2
+        ;;
+esac

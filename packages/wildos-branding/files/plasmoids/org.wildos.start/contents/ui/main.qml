@@ -198,6 +198,57 @@ PlasmoidItem {
         onNewData: sourceName => disconnectSource(sourceName)
     }
 
+    // An installed update waiting for the PC to start again: the power
+    // menus then say Update and shut down and Update and restart, as
+    // Windows' do (#286). Asked as Start opens or the pointer comes to its
+    // button, and every few minutes for Win+X.
+    property bool updateWaiting: false
+    readonly property string updatePower: "/usr/libexec/wildos/update-power"
+
+    readonly property P5Support.DataSource updateCheck: P5Support.DataSource {
+        engine: "executable"
+        onNewData: (sourceName, data) => {
+            if (data["exit code"] === 0) {
+                start.updateWaiting = String(data.stdout).trim() === "yes";
+            }
+            disconnectSource(sourceName);
+        }
+    }
+
+    function checkUpdateWaiting(): void {
+        if (updateCheck.connectedSources.length === 0) {
+            updateCheck.connectSource(updatePower + " waiting");
+        }
+    }
+
+    Timer {
+        interval: 300000
+        running: true
+        repeat: true
+        triggeredOnStart: true
+        onTriggered: start.checkUpdateWaiting()
+    }
+
+    onExpandedChanged: if (expanded) checkUpdateWaiting()
+
+    // Plain Shut down and Restart stay Plasma's; with an update waiting the
+    // helper also tells an update prepared for start-up which to do.
+    function shutDown(): void {
+        if (updateWaiting) {
+            executable.connectSource(updatePower + " shutdown");
+        } else {
+            session.requestShutdown(Sessions.SessionManagement.ConfirmationMode.Skip);
+        }
+    }
+
+    function restart(): void {
+        if (updateWaiting) {
+            executable.connectSource(updatePower + " restart");
+        } else {
+            session.requestReboot(Sessions.SessionManagement.ConfirmationMode.Skip);
+        }
+    }
+
     function close(): void {
         start.expanded = false;
     }

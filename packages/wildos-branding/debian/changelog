@@ -1,3 +1,12 @@
+wildos-branding (0.1.241) trixie; urgency=medium
+
+  * With an update waiting for the PC to start again, Start's power menu
+    and the Start button's right-click menu say Update and shut down and
+    Update and restart, as in Windows (#286). New update-power helper
+    finishes an update prepared for start-up either way.
+
+ -- Wild OS Developers <dev@wildos.io>  Fri, 18 Dec 2026 17:26:10 +0000
+
 wildos-branding (0.1.240) trixie; urgency=medium
 
   * The hidden icons popup opens at its proper size every time, its

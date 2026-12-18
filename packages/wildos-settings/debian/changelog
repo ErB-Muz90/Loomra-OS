@@ -1,3 +1,12 @@
+wildos-settings (0.1.257) trixie; urgency=medium
+
+  * Settings > Updates has Update and shut down beside Restart now when an
+    update waits for the PC to start again, as in Windows (#286). An update
+    prepared to install while the computer starts is told to shut down
+    afterwards instead of restarting.
+
+ -- Wild OS Developers <dev@wildos.io>  Fri, 18 Dec 2026 17:26:10 +0000
+
 wildos-settings (0.1.256) trixie; urgency=medium
 
   * Personalisation > Taskbar has Taskbar corner icons: switches for the

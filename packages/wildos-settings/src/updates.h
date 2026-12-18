@@ -102,6 +102,8 @@ public:
     Q_INVOKABLE void install();
     Q_INVOKABLE void loadHistory();
     Q_INVOKABLE void restart();
+    // Update and shut down: the update is finished as the PC next starts.
+    Q_INVOKABLE void shutDown();
     // What a package is to a person: {group, title}. group is one of
     // wildos, core, browser, desktop, app, library or other; title is the
     // app's own name for an app and empty otherwise.
