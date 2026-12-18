@@ -72,6 +72,49 @@ namespace WildOS.Guest
             return false;
         }
 
+        // Whether Windows may start the program as administrator: it asks
+        // for that in its manifest or compatibility settings, or Windows may
+        // take it for an installer by itself. Windows looks for installers
+        // among 32-bit programs whose manifest doesn't say how they run, by
+        // their name, version details, text and bytes, in ways it doesn't
+        // fully publish, so every such program counts. GoldWave's older
+        // installer (goldwave512.exe) has no name or version details to go
+        // by: started from Z: it got Windows' prompt, then "The system
+        // cannot find the path specified".
+        public static bool MayElevate(string program)
+        {
+            if (string.IsNullOrEmpty(program)) return false;
+            if (Consoles.WantsAdmin(program)) return true;
+            if (!program.EndsWith(".exe", StringComparison.OrdinalIgnoreCase)) return false;
+            string manifest = Consoles.Manifest(program);
+            if (manifest != null && manifest.IndexOf("requestedExecutionLevel", StringComparison.OrdinalIgnoreCase) >= 0) return false;
+            return Is32Bit(program);
+        }
+
+        const ushort MachineI386 = 0x14c;
+
+        static bool Is32Bit(string program)
+        {
+            try
+            {
+                using (var f = File.OpenRead(program))
+                {
+                    var header = new byte[0x40];
+                    if (f.Read(header, 0, header.Length) != header.Length || header[0] != 'M' || header[1] != 'Z') return false;
+                    int pe = header[0x3C] | header[0x3D] << 8 | header[0x3E] << 16 | header[0x3F] << 24;
+                    if (pe <= 0 || pe > 0x10000000) return false;
+                    f.Position = pe;
+                    var nt = new byte[6];
+                    if (f.Read(nt, 0, nt.Length) != nt.Length || nt[0] != 'P' || nt[1] != 'E' || nt[2] != 0 || nt[3] != 0) return false;
+                    return BitConverter.ToUInt16(nt, 4) == MachineI386;
+                }
+            }
+            catch (Exception)
+            {
+                return false;
+            }
+        }
+
         // The account's Desktop, Documents, Downloads and Pictures, which
         // setup pointed at the shared drive, point at its share name
         // instead, so an installer run as administrator finds them too.

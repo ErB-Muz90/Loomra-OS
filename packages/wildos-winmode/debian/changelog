@@ -1,3 +1,16 @@
+wildos-winmode (0.3.60) trixie; urgency=medium
+
+  * A Windows installer that Windows itself decides to run as administrator
+    starts again from the shared folders. Windows may run any 32-bit
+    program whose manifest doesn't say how it runs as administrator when
+    it looks like an installer, and Z: isn't there for it, so GoldWave's older
+    installer (goldwave512.exe, no manifest, no version details) got
+    "The system cannot find the path specified" (issue 287). wild-guest now
+    gives such a program its path by the share name, as it already did for
+    programs that ask for administrator rights.
+
+ -- Wild OS Developers <dev@wildos.io>  Fri, 18 Dec 2026 17:29:09 +0000
+
 wildos-winmode (0.3.59) trixie; urgency=medium
 
   * Windows mode's memory now shows what Windows itself is using out of

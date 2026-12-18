@@ -954,11 +954,11 @@ namespace WildOS.Guest
             string argsToRun = args.ToString();
             // A program that runs as administrator can't see the shared
             // drive's letter (see Elevation), so it is given the drive by its
-            // share name: an installer that asks for the rights itself
-            // finds its own file again, and one that needs them but doesn't
-            // ask gets Windows' prompt.
+            // share name: an installer that asks for the rights itself, or
+            // that Windows may take for one, finds its own file again, and
+            // one that needs them but doesn't ask gets Windows' prompt.
             bool installer = program != null && Elevation.LooksLikeInstaller(program);
-            if (installer || (program != null && Consoles.WantsAdmin(program)))
+            if (installer || (program != null && Elevation.MayElevate(program)))
             {
                 string drive = SharedDrive();
                 program = Elevation.ByShare(program, drive);
