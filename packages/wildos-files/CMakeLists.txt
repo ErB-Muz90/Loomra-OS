@@ -43,7 +43,7 @@ qt_add_qml_module(wildos-files
         src/foldertree.cpp src/foldertree.h
         src/home.cpp src/home.h
         src/gallery.cpp src/gallery.h src/foldermodelgallery.cpp
-        src/fileops.cpp src/fileops.h src/desktopexec.h
+        src/fileops.cpp src/fileops.h src/desktopexec.h src/weblinks.h
         src/safetransfer.cpp src/safetransfer.h
         src/newitems.cpp
         src/iteminfo.cpp src/iteminfo.h

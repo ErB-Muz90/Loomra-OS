@@ -508,7 +508,26 @@ Item {
         openWithDialog.show(urls);
     }
 
+    // A web address dragged out of a browser becomes a shortcut to the page
+    // instead of a copy of it.
+    function dropWeb(drop, target) {
+        const data = {};
+        for (const format of FileOps.webFormats()) {
+            if (drop.formats.indexOf(format) >= 0) {
+                data[format] = drop.getDataAsArrayBuffer(format);
+            }
+        }
+        if (Object.keys(data).length === 0 || !FileOps.dropWeb(data, target)) {
+            return false;
+        }
+        drop.accept(Qt.CopyAction);
+        return true;
+    }
+
     function dropUrls(drop, target) {
+        if (dropWeb(drop, target)) {
+            return;
+        }
         const urls = drop.urls;
         if (!urls || urls.length === 0) {
             return;

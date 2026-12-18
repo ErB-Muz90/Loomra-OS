@@ -1,6 +1,7 @@
 #include "deskops.h"
 #include "regionlocale.h"
 #include "desktopexec.h"
+#include "weblinks.h"
 
 #include "format.h"
 
@@ -561,6 +562,18 @@ void DeskOps::open(const QList<QUrl> &urls)
         if (isScript(url, type) && runPrompt(url)) {
             continue;
         }
+        // A Windows Internet shortcut (.url) opens the page it points at
+        // in the default browser, or a steam:// one in Steam.
+        if (WebLinks::isInternetShortcut(url)) {
+            const QUrl page = WebLinks::internetShortcut(url.toLocalFile());
+            if (!page.isEmpty()) {
+                auto job = new KIO::OpenUrlJob(page);
+                job->setUiDelegate(delegate());
+                reportLaunch(job);
+                job->start();
+                continue;
+            }
+        }
         if (runLenientShortcut(url)) {
             continue;
         }
@@ -934,6 +947,11 @@ void DeskOps::drop(const QList<QUrl> &urls, const QUrl &folder, int action)
     }
     QList<QUrl> moving;
     for (const QUrl &url : urls) {
+        // Some apps put a title line among the addresses; it is not a place
+        // to copy from.
+        if (!url.isValid() || url.scheme().isEmpty()) {
+            continue;
+        }
         // Dropping a folder onto itself, or an item where it already is,
         // does nothing.
         if (url == folder || KIO::upUrl(url).adjusted(QUrl::StripTrailingSlash) == folder.adjusted(QUrl::StripTrailingSlash)) {

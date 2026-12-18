@@ -1,5 +1,6 @@
 #include "deskops.h"
 #include "regionlocale.h"
+#include "weblinks.h"
 
 #include <KApplicationTrader>
 #include <KDesktopFile>
@@ -7,6 +8,7 @@
 #include <KIO/CopyJob>
 #include <KIO/Global>
 #include <KIO/StoredTransferJob>
+#include <KProtocolManager>
 #include <KService>
 #include <QCollator>
 #include <QCoreApplication>
@@ -372,4 +374,59 @@ void DeskOps::newShortcut(const QUrl &folder, const QString &target, const QStri
     data += "URL=" + t.url.toString(QUrl::FullyEncoded).toUtf8() + '\n';
     data += "Icon=" + t.icon.toUtf8() + '\n';
     putNew(folder, childUrl(folder, uniqueName(folder, label, QStringLiteral(".desktop"))), data, false);
+}
+
+QStringList DeskOps::webFormats() const
+{
+    return WebLinks::formats();
+}
+
+bool DeskOps::dropWeb(const QVariantMap &data, const QUrl &folder)
+{
+    WebLinks::Data raw;
+    for (auto it = data.constBegin(); it != data.constEnd(); ++it) {
+        const QVariant &value = it.value();
+        raw.insert(it.key(), value.typeId() == QMetaType::QString ? value.toString().toUtf8() : value.toByteArray());
+    }
+    const QList<WebLinks::Link> links = WebLinks::fromData(raw);
+    if (links.isEmpty() || (folder.isLocalFile() && !QFileInfo(folder.toLocalFile()).isDir())) {
+        return false;
+    }
+    if (folder.scheme() == QLatin1String("trash")) {
+        return true;
+    }
+    if (!KProtocolManager::supportsWriting(folder)) {
+        return false;
+    }
+    QList<QUrl> pictures;
+    QStringList taken;
+    for (const WebLinks::Link &link : links) {
+        if (WebLinks::isPicture(link.url)) {
+            pictures.append(link.url);
+            continue;
+        }
+        const QString base = WebLinks::fileBase(link);
+        QString name = uniqueName(folder, base, QStringLiteral(".desktop"));
+        for (int n = 2; taken.contains(name); ++n) {
+            name = uniqueName(folder, QStringLiteral("%1 (%2)").arg(base).arg(n), QStringLiteral(".desktop"));
+        }
+        taken.append(name);
+        const QUrl url = childUrl(folder, name);
+        auto job = KIO::storedPut(WebLinks::desktopEntry(link), url, -1, KIO::HideProgressInfo);
+        connect(job, &KJob::result, this, [this, job, folder, url, link] {
+            if (job->error()) {
+                return;
+            }
+            clearUndo();
+            Q_EMIT created(folder, {url}, false);
+            if (url.isLocalFile()) {
+                WebLinks::fetchIcon(link, url.toLocalFile());
+            }
+        });
+        watchJob(job, QCoreApplication::translate("NewItems", "make a file"));
+    }
+    if (!pictures.isEmpty()) {
+        transfer(pictures, folder, false);
+    }
+    return true;
 }

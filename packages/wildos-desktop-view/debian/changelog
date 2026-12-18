@@ -1,3 +1,14 @@
+wildos-desktop-view (0.1.35) trixie; urgency=medium
+
+  * A web address dragged from Brave, Firefox or another browser onto
+    the desktop becomes a shortcut named after the page, with the site's
+    icon, that opens in the default browser. Before it could fail with a
+    Malformed URL error or save the page's code as a file. Pictures
+    dragged off a page are still saved as pictures.
+  * Windows Internet shortcuts (.url files) open the page they point at.
+
+ -- Wild OS Developers <dev@wildos.io>  Fri, 18 Dec 2026 21:24:33 +0000
+
 wildos-desktop-view (0.1.34) trixie; urgency=medium
 
   * Desktop icons, new item templates and Open with sort in the order of

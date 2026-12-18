@@ -219,6 +219,22 @@ FocusScope {
             && drop.getDataAsString("application/x-wildos-desktop") === dragToken;
     }
 
+    // A web address dragged out of a browser becomes a shortcut to the page
+    // instead of a copy of it.
+    function dropWeb(drop, folder) {
+        const data = {};
+        for (const format of DeskOps.webFormats()) {
+            if (drop.formats.indexOf(format) >= 0) {
+                data[format] = drop.getDataAsArrayBuffer(format);
+            }
+        }
+        if (Object.keys(data).length === 0 || !DeskOps.dropWeb(data, folder)) {
+            return false;
+        }
+        drop.accept(Qt.CopyAction);
+        return true;
+    }
+
     function dropOnDesktop(drop) {
         DeskOps.activeView = view;
         if (isOurs(drop)) {
@@ -226,12 +242,15 @@ FocusScope {
             drop.accept(Qt.MoveAction);
             return;
         }
+        const p = inGrid(drop.x, drop.y);
+        desktopModel.setPlaceHint(p.x, p.y);
+        if (dropWeb(drop, desktopModel.folder)) {
+            return;
+        }
         const urls = drop.urls;
         if (!urls || urls.length === 0) {
             return;
         }
-        const p = inGrid(drop.x, drop.y);
-        desktopModel.setPlaceHint(p.x, p.y);
         const action = DeskOps.dropAction(urls, desktopModel.folder, 0);
         drop.accept(action);
         DeskOps.drop(urls, desktopModel.folder, action);
@@ -248,6 +267,9 @@ FocusScope {
         if (desktopModel.kindAt(row) === "bin") {
             drop.accept(Qt.MoveAction);
             DeskOps.trash(urls);
+            return;
+        }
+        if (!isOurs(drop) && dropWeb(drop, target)) {
             return;
         }
         const action = DeskOps.dropAction(urls, target, 0);

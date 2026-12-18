@@ -132,6 +132,10 @@ public:
     Q_INVOKABLE void paste(const QUrl &folder);
     Q_INVOKABLE int dropAction(const QList<QUrl> &urls, const QUrl &folder, int modifiers) const;
     Q_INVOKABLE void drop(const QList<QUrl> &urls, const QUrl &folder, int action);
+    // A drag out of a browser: the formats to read from it, and whether it
+    // carried web addresses, now shortcuts in the folder.
+    Q_INVOKABLE QStringList webFormats() const;
+    Q_INVOKABLE bool dropWeb(const QVariantMap &data, const QUrl &folder);
 
     Q_INVOKABLE void trash(const QList<QUrl> &urls);
     Q_INVOKABLE void deleteForGood(const QList<QUrl> &urls);

@@ -31,7 +31,7 @@ qt_add_qml_module(wildosdesktop
     NO_PLUGIN_OPTIONAL
     QML_FILES ${QML_SOURCES}
     SOURCES
-        src/deskops.cpp src/deskops.h src/desktopexec.h
+        src/deskops.cpp src/deskops.h src/desktopexec.h src/weblinks.h
         src/desktopmodel.cpp src/desktopmodel.h
         src/newitems.cpp
         src/format.cpp src/format.h
