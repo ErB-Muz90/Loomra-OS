@@ -8,6 +8,13 @@ wildos-settings (0.1.258) trixie; urgency=medium
     (settings-thunderbolt, /etc/modprobe.d/29-wildos-thunderbolt.conf ahead
     of security-misc's install line) and starts boltd, so devices that need
     allowing are listed for it. Off by default as before.
+  * A phone or mobile hotspot plugged in by USB (rndis_host, cdc_ether,
+    cdc_ncm, huawei_cdc_ncm, cdc_eem, ipheth) keeps its own hardware
+    address instead of a private one (connection-wildos-usb-tethering in
+    90-wildos-network.conf). Some hotspots, Qualcomm based 4G and 5G ones
+    among them, send replies only to the address they gave the computer,
+    so the link came up with no internet. Advanced network settings shows Private address off for
+    them unless it was chosen.
 
  -- Wild OS Developers <dev@wildos.io>  Fri, 18 Dec 2026 19:30:00 +0000
 

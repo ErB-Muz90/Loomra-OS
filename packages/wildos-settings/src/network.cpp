@@ -409,6 +409,13 @@ QVariantMap NetworkSettings::readCurrent()
         return current;
     }
     current.insert(QStringLiteral("interface"), device->interfaceName());
+    // A phone or hotspot on USB keeps its own address by default
+    // (connection-wildos-usb-tethering in 90-wildos-network.conf).
+    static const QStringList tethering = {QStringLiteral("rndis_host"), QStringLiteral("cdc_ether"), QStringLiteral("cdc_ncm"),
+                                          QStringLiteral("huawei_cdc_ncm"), QStringLiteral("cdc_eem"), QStringLiteral("ipheth")};
+    if (assigned.isEmpty() && tethering.contains(device->driver())) {
+        current.insert(QStringLiteral("privateAddress"), false);
+    }
 
     const NetworkManager::IpConfig v4 = device->ipV4Config();
     if (!v4.addresses().isEmpty()) {
