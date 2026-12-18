@@ -74,7 +74,12 @@ Recorder::Recorder(QObject *parent)
         m_casting = std::make_unique<Screencasting>();
     }
     m_tick.setInterval(500);
-    connect(&m_tick, &QTimer::timeout, this, &Recorder::secondsChanged);
+    connect(&m_tick, &QTimer::timeout, this, [this] {
+        Q_EMIT secondsChanged();
+        if (m_limit > 0 && seconds() >= m_limit) {
+            stop();
+        }
+    });
 }
 
 Recorder::~Recorder()
@@ -134,6 +139,11 @@ bool Recorder::available() const
 
 QString Recorder::nextPath(const QString &extension) const
 {
+    if (!m_outputStem.isEmpty()) {
+        const QString path = m_outputStem + QStringLiteral("-recording.") + extension;
+        QFile::remove(path);
+        return path;
+    }
     // Snipping Tool keeps recordings in Videos\Screen Recordings.
     QString videos = QStandardPaths::writableLocation(QStandardPaths::MoviesLocation);
     if (videos.isEmpty()) {
@@ -203,6 +213,13 @@ void Recorder::attach(ScreencastStream *stream)
                 break;
             }
         }
+        if (!m_outputStem.isEmpty()) {
+            // A report's video: 30 frames a second and a lower quality keep
+            // a minute of a large screen near GitHub's 10 MB for videos,
+            // and still show what happened.
+            m_record->setMaxFramerate(30);
+            m_record->setQuality(45);
+        }
         m_path = nextPath(m_record->extension());
         m_record->setOutput(m_path);
         m_record->setNodeId(node);
@@ -252,6 +269,9 @@ void Recorder::stop()
         dropStream();
         m_recording = false;
         Q_EMIT recordingChanged();
+        // Stopped before KWin sent anything; whoever waits on the video
+        // has to hear that none is coming.
+        Q_EMIT failed(tr("Nothing was recorded."));
         return;
     }
     m_finishing = true;

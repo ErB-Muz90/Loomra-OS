@@ -79,6 +79,14 @@
             <source>The window could not be read. Sign out and back in, then try again.</source>
             <translation>Fönstret kunde inte läsas. Logga ut och in igen och försök sedan på nytt.</translation>
         </message>
+        <message>
+            <source>Screen recording is not available right now.</source>
+            <translation type="unfinished">Skärminspelning är inte tillgänglig just nu.</translation>
+        </message>
+        <message>
+            <source>The recording could not be saved.</source>
+            <translation type="unfinished" />
+        </message>
     </context>
     <context>
         <name>Countdown</name>
@@ -343,6 +351,10 @@
         <message>
             <source>Stop</source>
             <translation>Stoppa</translation>
+        </message>
+        <message>
+            <source>%1 of %2</source>
+            <translation type="unfinished" />
         </message>
     </context>
     <context>

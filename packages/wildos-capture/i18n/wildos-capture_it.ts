@@ -79,6 +79,14 @@
             <source>The window could not be read. Sign out and back in, then try again.</source>
             <translation>Impossibile leggere la finestra. Esci e accedi di nuovo, poi riprova.</translation>
         </message>
+        <message>
+            <source>Screen recording is not available right now.</source>
+            <translation>La registrazione dello schermo non è disponibile in questo momento.</translation>
+        </message>
+        <message>
+            <source>The recording could not be saved.</source>
+            <translation>Non è stato possibile salvare la registrazione.</translation>
+        </message>
     </context>
     <context>
         <name>Countdown</name>
@@ -343,6 +351,10 @@
         <message>
             <source>Stop</source>
             <translation>Interrompi</translation>
+        </message>
+        <message>
+            <source>%1 of %2</source>
+            <translation>%1 di %2</translation>
         </message>
     </context>
     <context>

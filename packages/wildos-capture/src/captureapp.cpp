@@ -157,6 +157,12 @@ CaptureApp::CaptureApp(QObject *parent)
 
     connect(m_recorder, &Recorder::finished, this, &CaptureApp::recordingFinished);
     connect(m_recorder, &Recorder::failed, this, [this](const QString &message) {
+        if (!m_recordReturn.isEmpty()) {
+            // The app that asked says so in its own window.
+            endRecordReturn(QStringLiteral(".failed"), message);
+            quitWhenIdle();
+            return;
+        }
         notifyFailure(tr("Recording stopped"), message);
         quitWhenIdle();
     });
@@ -343,7 +349,26 @@ void CaptureApp::handle(const QStringList &arguments)
     }
     const int to = arguments.indexOf(QStringLiteral("--to"));
     m_returnPath = to >= 0 && to + 1 < arguments.size() ? QFileInfo(arguments.at(to + 1)).absoluteFilePath() : QString();
-    setRecordMode(m_returnPath.isEmpty() && arguments.contains(QStringLiteral("--record")) && canRecord());
+    const int recordTo = arguments.indexOf(QStringLiteral("--record-to"));
+    m_recordReturn = m_returnPath.isEmpty() && recordTo >= 0 && recordTo + 1 < arguments.size()
+        ? QFileInfo(arguments.at(recordTo + 1)).absoluteFilePath()
+        : QString();
+    if (!m_recordReturn.isEmpty()) {
+        if (!canRecord()) {
+            endRecordReturn(QStringLiteral(".failed"), tr("Screen recording is not available right now."));
+            quitWhenIdle();
+            return;
+        }
+        // A minute is enough to show a problem and keeps the video small
+        // enough to attach to a report on GitHub.
+        m_recorder->setLimit(60);
+        m_recorder->setOutputStem(m_recordReturn);
+    } else {
+        m_recorder->setLimit(0);
+        m_recorder->setOutputStem(QString());
+    }
+    setRecordMode(!m_recordReturn.isEmpty() || (m_returnPath.isEmpty() && arguments.contains(QStringLiteral("--record")) && canRecord()));
+    Q_EMIT modeChanged();
     freeze();
 }
 
@@ -352,6 +377,8 @@ void CaptureApp::freeze()
     const auto images = m_grabber->grabScreens(m_includePointer);
     if (images.isEmpty()) {
         notifyFailure(tr("Nothing captured"), tr("The screen could not be read. Sign out and back in, then try again."));
+        // Report a problem waits on one of these.
+        endRecordReturn(QStringLiteral(".failed"), tr("The screen could not be read. Sign out and back in, then try again."));
         quitWhenIdle();
         return;
     }
@@ -455,6 +482,7 @@ void CaptureApp::cancel()
         }
         m_returnPath.clear();
     }
+    endRecordReturn(QStringLiteral(".cancelled"), QString());
     m_countdownTimer.stop();
     m_pending = nullptr;
     m_countdown = 0;
@@ -682,8 +710,38 @@ void CaptureApp::finish(const QImage &image)
     notification->sendEvent();
 }
 
+void CaptureApp::endRecordReturn(const QString &suffix, const QString &text)
+{
+    if (m_recordReturn.isEmpty()) {
+        return;
+    }
+    QFile file(m_recordReturn + suffix);
+    if (file.open(QIODevice::WriteOnly)) {
+        file.write(text.toUtf8());
+        file.close();
+    }
+    m_recordReturn.clear();
+    m_recorder->setLimit(0);
+    m_recorder->setOutputStem(QString());
+    Q_EMIT modeChanged();
+}
+
 void CaptureApp::recordingFinished(const QString &path)
 {
+    if (!m_recordReturn.isEmpty()) {
+        // Renamed into place before the app is told, so it never reads a
+        // video that is still being written.
+        const QString target = m_recordReturn + QLatin1Char('.') + QFileInfo(path).suffix();
+        QFile::remove(target);
+        if (QFile::rename(path, target)) {
+            endRecordReturn(QStringLiteral(".done"), QFileInfo(target).fileName());
+        } else {
+            QFile::remove(path);
+            endRecordReturn(QStringLiteral(".failed"), tr("The recording could not be saved."));
+        }
+        quitWhenIdle();
+        return;
+    }
     const QUrl file = QUrl::fromLocalFile(path);
     auto *notification = new KNotification(QStringLiteral("recorded"));
     notification->setComponentName(QStringLiteral("wildos-screenshot"));
@@ -842,6 +900,7 @@ void CaptureApp::startCapture(bool record)
         return;
     }
     m_returnPath.clear();
+    endRecordReturn(QStringLiteral(".cancelled"), QString());
     m_fromScan = true;
     setRecordMode(record && canRecord());
     // The Scan window is minimised first; this gives KWin time to take it

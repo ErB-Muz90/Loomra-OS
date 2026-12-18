@@ -79,6 +79,14 @@
             <source>The window could not be read. Sign out and back in, then try again.</source>
             <translation>창을 읽을 수 없습니다. 로그아웃했다가 다시 로그인한 후 다시 시도하세요.</translation>
         </message>
+        <message>
+            <source>Screen recording is not available right now.</source>
+            <translation type="unfinished">지금은 화면 녹화를 사용할 수 없습니다.</translation>
+        </message>
+        <message>
+            <source>The recording could not be saved.</source>
+            <translation type="unfinished" />
+        </message>
     </context>
     <context>
         <name>Countdown</name>
@@ -343,6 +351,10 @@
         <message>
             <source>Stop</source>
             <translation>중지</translation>
+        </message>
+        <message>
+            <source>%1 of %2</source>
+            <translation type="unfinished" />
         </message>
     </context>
     <context>

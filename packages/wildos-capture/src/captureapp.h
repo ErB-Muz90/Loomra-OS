@@ -37,6 +37,9 @@ class CaptureApp : public QObject
     Q_PROPERTY(bool selecting READ selecting NOTIFY selectingChanged)
     Q_PROPERTY(QString mode READ mode WRITE setMode NOTIFY modeChanged)
     Q_PROPERTY(bool recordMode READ recordMode WRITE setRecordMode NOTIFY modeChanged)
+    // Started by another app for one screenshot (--to) or one recording
+    // (--record-to): the toolbar has no Screenshot, Record and Scan choice.
+    Q_PROPERTY(bool returning READ returning NOTIFY modeChanged)
     Q_PROPERTY(int delay READ delay WRITE setDelay NOTIFY delayChanged)
     Q_PROPERTY(int countdown READ countdown NOTIFY countdownChanged)
     Q_PROPERTY(int serial READ serial NOTIFY selectingChanged)
@@ -72,6 +75,7 @@ public:
     void setMode(const QString &mode);
     bool recordMode() const { return m_recordMode; }
     void setRecordMode(bool on);
+    bool returning() const { return !m_returnPath.isEmpty() || !m_recordReturn.isEmpty(); }
     int delay() const { return m_delay; }
     void setDelay(int seconds);
     int countdown() const { return m_countdown; }
@@ -98,7 +102,8 @@ public:
     void setMicrophone(bool on);
 
     // From the command line, or a second launch: --record, --scan,
-    // --full-screen, --mode <name>, --edit <file>.
+    // --full-screen, --mode <name>, --edit <file>, --to <file>,
+    // --record-to <stem>.
     void handle(const QStringList &arguments);
 
     // The overlay's choices, in each screen's own logical coordinates.
@@ -160,6 +165,9 @@ private:
     void finish(const QImage &image);
     void recordingFinished(const QString &path);
     void notifyFailure(const QString &title, const QString &text);
+    // Tells the app waiting on --record-to how it ended: `.done` holds the
+    // video's file name, `.failed` why there is none, `.cancelled` nothing.
+    void endRecordReturn(const QString &suffix, const QString &text);
     void setMessage(const QString &message);
     QString nextPath() const;
     void quitWhenIdle();
@@ -198,4 +206,6 @@ private:
     // Set by --to: the one screenshot goes to this file, not the clipboard,
     // Pictures or the editor.
     QString m_returnPath;
+    // Set by --record-to: the stem of the one recording's file name.
+    QString m_recordReturn;
 };

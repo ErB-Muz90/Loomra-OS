@@ -79,6 +79,14 @@
             <source>The window could not be read. Sign out and back in, then try again.</source>
             <translation>Δεν ήταν δυνατή η ανάγνωση του παραθύρου. Αποσυνδεθείτε, συνδεθείτε ξανά και δοκιμάστε πάλι.</translation>
         </message>
+        <message>
+            <source>Screen recording is not available right now.</source>
+            <translation type="unfinished">Η εγγραφή οθόνης δεν είναι διαθέσιμη αυτή τη στιγμή.</translation>
+        </message>
+        <message>
+            <source>The recording could not be saved.</source>
+            <translation type="unfinished" />
+        </message>
     </context>
     <context>
         <name>Countdown</name>
@@ -343,6 +351,10 @@
         <message>
             <source>Stop</source>
             <translation>Διακοπή</translation>
+        </message>
+        <message>
+            <source>%1 of %2</source>
+            <translation type="unfinished" />
         </message>
     </context>
     <context>

@@ -79,6 +79,14 @@
             <source>The window could not be read. Sign out and back in, then try again.</source>
             <translation>Okno se nepodařilo načíst. Odhlaste se, znovu se přihlaste a zkuste to znovu.</translation>
         </message>
+        <message>
+            <source>Screen recording is not available right now.</source>
+            <translation type="unfinished">Nahrávání obrazovky teď není k dispozici.</translation>
+        </message>
+        <message>
+            <source>The recording could not be saved.</source>
+            <translation type="unfinished" />
+        </message>
     </context>
     <context>
         <name>Countdown</name>
@@ -343,6 +351,10 @@
         <message>
             <source>Stop</source>
             <translation>Zastavit</translation>
+        </message>
+        <message>
+            <source>%1 of %2</source>
+            <translation type="unfinished" />
         </message>
     </context>
     <context>

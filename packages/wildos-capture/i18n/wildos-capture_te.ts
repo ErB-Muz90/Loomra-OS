@@ -79,6 +79,14 @@
             <source>The window could not be read. Sign out and back in, then try again.</source>
             <translation>విండోను చదవలేకపోయాము. సైన్ అవుట్ చేసి మళ్లీ సైన్ ఇన్ చేసి, ఆపై మళ్లీ ప్రయత్నించండి.</translation>
         </message>
+        <message>
+            <source>Screen recording is not available right now.</source>
+            <translation type="unfinished">స్క్రీన్ రికార్డింగ్ ఇప్పుడు అందుబాటులో లేదు.</translation>
+        </message>
+        <message>
+            <source>The recording could not be saved.</source>
+            <translation type="unfinished" />
+        </message>
     </context>
     <context>
         <name>Countdown</name>
@@ -343,6 +351,10 @@
         <message>
             <source>Stop</source>
             <translation>ఆపు</translation>
+        </message>
+        <message>
+            <source>%1 of %2</source>
+            <translation type="unfinished" />
         </message>
     </context>
     <context>

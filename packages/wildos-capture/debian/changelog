@@ -1,3 +1,12 @@
+wildos-capture (0.1.23) trixie; urgency=medium
+
+  * --record-to STEM records one video for Report a problem: no switch
+    to Screenshot or Scan on the toolbar, at most a minute at 30 frames a
+    second with the time left on the recording bar, and the file goes to
+    the app that asked instead of Videos (#282).
+
+ -- Wild OS Developers <dev@wildos.io>  Fri, 18 Dec 2026 14:53:44 +0000
+
 wildos-capture (0.1.22) trixie; urgency=medium
 
   * The screenshot toolbar, the countdown and the recording bar open on

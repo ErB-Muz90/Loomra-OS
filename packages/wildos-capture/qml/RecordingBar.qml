@@ -95,7 +95,10 @@ Window {
                 anchors.verticalCenter: parent.verticalCenter
                 size: 13
                 font.features: { "tnum": 1 }
-                text: bar.recorder.finishing ? qsTr("Saving") : bar.clock(bar.recorder.seconds)
+                // A report's recording stops by itself, so the bar says when.
+                text: bar.recorder.finishing ? qsTr("Saving")
+                    : bar.recorder.limit > 0 ? qsTr("%1 of %2").arg(bar.clock(bar.recorder.seconds)).arg(bar.clock(bar.recorder.limit))
+                    : bar.clock(bar.recorder.seconds)
             }
 
             UI.Button {

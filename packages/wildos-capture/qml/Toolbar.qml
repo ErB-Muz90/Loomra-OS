@@ -71,8 +71,11 @@ Item {
         anchors.centerIn: parent
         spacing: 4
 
+        // Another app asked for one screenshot or one recording, so
+        // switching to something else would leave it waiting.
         Rectangle {
             anchors.verticalCenter: parent.verticalCenter
+            visible: !CaptureApp.returning
             width: kinds.implicitWidth + 6
             height: 32
             radius: 7
@@ -116,7 +119,9 @@ Item {
             }
         }
 
-        Divider {}
+        Divider {
+            visible: !CaptureApp.returning
+        }
 
         Mode {
             mode: "rectangle"

@@ -28,6 +28,8 @@ class Recorder : public QObject
     Q_PROPERTY(bool recording READ recording NOTIFY recordingChanged)
     Q_PROPERTY(bool finishing READ finishing NOTIFY recordingChanged)
     Q_PROPERTY(int seconds READ seconds NOTIFY secondsChanged)
+    // Seconds after which a recording stops by itself; 0 for no limit.
+    Q_PROPERTY(int limit READ limit NOTIFY recordingChanged)
 
 public:
     explicit Recorder(QObject *parent = nullptr);
@@ -46,6 +48,12 @@ public:
 
     // Read when a recording starts.
     void setAudio(bool system, bool microphone);
+    int limit() const { return m_limit; }
+    void setLimit(int seconds) { m_limit = seconds; }
+    // For another app (Report a problem): the video goes to `stem` plus
+    // "-recording" and its extension, small enough to attach to a report,
+    // instead of Videos. Empty for an ordinary recording.
+    void setOutputStem(const QString &stem) { m_outputStem = stem; }
 
 Q_SIGNALS:
     void recordingChanged();
@@ -72,6 +80,8 @@ private:
     bool m_microphone = false;
     QList<QProcess *> m_audio;
     QStringList m_audioFiles;
+    int m_limit = 0;
+    QString m_outputStem;
     QElapsedTimer m_elapsed;
     QTimer m_tick;
 };

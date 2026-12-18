@@ -12,6 +12,10 @@
 //   wildos-capture --to FILE     a screenshot written to FILE and nothing
 //                                else, for Report a problem; cancelling
 //                                writes FILE.cancelled instead
+//   wildos-capture --record-to STEM one recording, at most a minute, for
+//                                Report a problem: STEM.mp4 (or .webm) and
+//                                then STEM.done with its name; STEM.failed
+//                                with the reason, or STEM.cancelled
 //
 // One instance: a second launch hands its arguments to the running one.
 
