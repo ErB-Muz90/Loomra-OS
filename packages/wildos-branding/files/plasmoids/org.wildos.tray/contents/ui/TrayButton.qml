@@ -34,11 +34,12 @@ MouseArea {
     onClicked: activated()
 
     // On a rail the cell runs along the bar, so the hover shape turns with
-    // it: as wide as the app icons' and as tall as the cell.
+    // it: as wide as the app icons' and 2 px short of the cell along the
+    // bar, the same gap the icons keep.
     Rectangle {
         anchors.centerIn: parent
-        width: Math.round((WildOS.TaskbarStyle.vertical ? 40 : 32) * button.s)
-        height: Math.round((WildOS.TaskbarStyle.vertical ? 32 : 40) * button.s)
+        width: Math.round((WildOS.TaskbarStyle.vertical ? 40 : 30) * button.s)
+        height: Math.round((WildOS.TaskbarStyle.vertical ? 30 : 40) * button.s)
         radius: UI.Style.radiusSm * button.s
         color: button.pressed ? UI.Style.surfacePressed
             : button.checked ? UI.Style.surfaceSelected

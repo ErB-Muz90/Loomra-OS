@@ -4,7 +4,7 @@ import QtQuick.Templates as T
 import WildOS.UI as UI
 import org.wildos.shell as WildOS
 
-// The taskbar button: a 16 px shield in a 32 px cell with a 32 by 40 hover,
+// The taskbar button: a 16 px shield in a 32 px cell with a 30 by 40 hover,
 // the same as the tray's icons and the Updates button, so the gaps between
 // them all match. No label. The
 // shield carries the state: accent with a tick when all is well, sand with
@@ -17,16 +17,20 @@ MouseArea {
 
     property bool wasExpanded: false
 
-    // The panel puts about 5 px between widgets, where the tray's own icons
-    // sit edge to edge. 27 px here keeps the icons 32 px apart, the same as
-    // Wi-Fi, volume and battery; the hover stays the tray's full 32 px.
+    // The panel puts 4 px between widgets (Plasma's spacing, which does not
+    // grow with the taskbar), where the tray's own icons sit edge to edge.
+    // 4 px less than the tray's 32 px cell keeps the icons 32 px apart, the
+    // same as Wi-Fi, volume and battery. The hover is 2 px shorter than that
+    // along the bar, so two lit at once (one open, the next under the
+    // pointer) always keep a gap instead of running into each other.
     // The taskbar's size (Settings > Personalisation > Taskbar): 1 at
     // Standard, and the button, its hover and its icon in proportion.
     readonly property real s: WildOS.TaskbarStyle.scale
     // On a rail at the left or right the 27 px runs down the bar instead
-    // and the hover turns on its side, 40 wide by 32 tall.
+    // and the hover turns on its side, 40 wide by 30 tall.
     readonly property bool vertical: WildOS.TaskbarStyle.vertical
-    readonly property int along: Math.round(27 * s)
+    readonly property int along: Math.round(32 * s) - 4
+    readonly property int hover: Math.round(30 * s)
     readonly property int across: Math.round(44 * s)
 
     Layout.minimumWidth: vertical ? across : along
@@ -85,8 +89,8 @@ MouseArea {
 
     Rectangle {
         anchors.centerIn: parent
-        width: Math.round((chip.vertical ? 40 : 32) * chip.s)
-        height: Math.round((chip.vertical ? 32 : 40) * chip.s)
+        width: chip.vertical ? Math.round(40 * chip.s) : chip.hover
+        height: chip.vertical ? chip.hover : Math.round(40 * chip.s)
         radius: 8 * chip.s
         // Fades in on hover and clears at once, so moving along a list
         // never lights two items. It comes before the colour so it sees

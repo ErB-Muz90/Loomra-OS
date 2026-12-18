@@ -1,3 +1,17 @@
+wildos-branding (0.1.239) trixie; urgency=medium
+
+  * The highlights behind the taskbar corner icons (the shield, Updates,
+    the install ring and the app icons) keep a 2 px gap between them, so
+    one lit while its flyout is open and the next under the pointer no
+    longer run into each other (#281).
+  * The shield, Updates, phone and arranged windows icons follow the new
+    switches in Settings > Personalisation > Taskbar. The shield still
+    shows when something needs doing, and Updates while an update
+    installs or a restart is needed (#281).
+  * The Updates flyout has a What's new link (#281).
+
+ -- Wild OS Developers <dev@wildos.io>  Fri, 18 Dec 2026 14:52:00 +0000
+
 wildos-branding (0.1.238) trixie; urgency=medium
 
   * A notification about a picture, such as Capture's screenshot one,

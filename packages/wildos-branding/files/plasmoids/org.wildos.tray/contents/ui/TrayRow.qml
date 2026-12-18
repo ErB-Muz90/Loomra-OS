@@ -22,6 +22,10 @@ Item {
     // All of it scales with the taskbar's size, 1 at Standard.
     readonly property real s: WildOS.TaskbarStyle.scale
     readonly property int cell: Math.round(32 * s)
+    // The hover is 2 px shorter than the cell along the bar, so the arrow
+    // lit while its popup is open and the icon next to it under the
+    // pointer keep a gap between them instead of touching.
+    readonly property int hover: Math.round(30 * s)
     readonly property int lead: Math.round((tray.overflowCount > 0 ? 4 : 7) * s)
     // On a rail down the left or right edge the icons stack in a column.
     // The lead above is for neighbours to the side, so here
@@ -92,8 +96,8 @@ Item {
                 // and filling the column on a rail keeps it on the rail's.
                 Layout.fillWidth: slot.vertical
                 Layout.fillHeight: !slot.vertical
-                fillWidth: slot.vertical ? Math.round(40 * slot.s) : slot.cell
-                fillHeight: slot.vertical ? slot.cell : Math.round(40 * slot.s)
+                fillWidth: slot.vertical ? Math.round(40 * slot.s) : slot.hover
+                fillHeight: slot.vertical ? slot.hover : Math.round(40 * slot.s)
                 iconSize: Math.round(16 * slot.s)
             }
         }

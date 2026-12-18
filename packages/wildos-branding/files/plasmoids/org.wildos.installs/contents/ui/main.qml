@@ -107,11 +107,14 @@ PlasmoidItem {
     compactRepresentation: MouseArea {
         id: button
 
-        // The size of the Updates icon's button beside it: 27 px along the
-        // bar keeps the icons 32 px apart, with the tray's 32 by 40 hover.
+        // The size of the Updates icon's button beside it: 4 px less than
+        // the tray's 32 px cell along the bar keeps the icons 32 px apart
+        // across the panel's 4 px spacing, and the 30 px hover keeps a gap
+        // to the shield's.
         readonly property real s: WildOS.TaskbarStyle.scale
         readonly property bool vertical: WildOS.TaskbarStyle.vertical
-        readonly property int along: Math.round(27 * s)
+        readonly property int along: Math.round(32 * s) - 4
+        readonly property int hover: Math.round(30 * s)
         readonly property int across: Math.round(44 * s)
 
         Layout.minimumWidth: vertical ? across : along
@@ -129,8 +132,8 @@ PlasmoidItem {
 
         Rectangle {
             anchors.centerIn: parent
-            width: Math.round((button.vertical ? 40 : 32) * button.s)
-            height: Math.round((button.vertical ? 32 : 40) * button.s)
+            width: button.vertical ? Math.round(40 * button.s) : button.hover
+            height: button.vertical ? button.hover : Math.round(40 * button.s)
             radius: 8 * button.s
             Behavior on color {
                 enabled: button.containsMouse
