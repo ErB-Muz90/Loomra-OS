@@ -96,7 +96,6 @@ PlasmaCore.ToolTipArea {
             if (root.plasmoidItem.expanded && dialog.warmShown) {
                 root.finishWarmUp();
                 dialog.warmShown = false;
-                dialog.animated = dialog.slides;
                 dialog.oldStatus = Plasmoid.status;
                 Plasmoid.status = PlasmaCore.Types.RequiresAttentionStatus;
                 dialog.requestActivate();
@@ -121,9 +120,6 @@ PlasmaCore.ToolTipArea {
     function finishWarmUp() {
         warming = false;
         warmLimit.stop();
-        // Not at once: a slide hint reaching KWin with the closing could
-        // still slide it out.
-        slideBack.start();
         WildOS.Session.desktopReady();
     }
     Timer {
@@ -145,20 +141,9 @@ PlasmaCore.ToolTipArea {
                 root.fullRepresentation = root.plasmoidItem.fullRepresentationItem;
             }
             root.warmFrames = 0;
-            // KWin slides a pop-up out over 150 ms as it closes, and the
-            // splash starts fading the moment the draw is done, so Start
-            // was seen sliding away in its corner at every sign-in. The
-            // unseen draw shows and goes without the slide.
-            dialog.slides = dialog.animated;
-            dialog.animated = false;
             root.warming = true;
             warmLimit.start();
         }
-    }
-    Timer {
-        id: slideBack
-        interval: 1000
-        onTriggered: dialog.animated = dialog.slides
     }
     Timer {
         id: warmLimit
@@ -363,8 +348,6 @@ PlasmaCore.ToolTipArea {
         // Set while the unseen first draw is on screen, so its showing and
         // hiding don't count as the pop-up opening and closing.
         property bool warmShown: false
-        // Whether the pop-up slides when it opens for real.
-        property bool slides: true
 
         onVisibleChanged: {
             if (visible && root.warming) {
