@@ -1,3 +1,11 @@
+wildos-mail (0.2.44) trixie; urgency=medium
+
+  * Sync in Mail, Calendar, People and Tasks turns with the Updates orbit,
+    the ring the taskbar's Updates icon draws, and closes into a tick for
+    a moment when the sync finishes.
+
+ -- Wild OS Developers <dev@wildos.io>  Fri, 18 Dec 2026 12:58:53 +0000
+
 wildos-mail (0.2.43) trixie; urgency=medium
 
   * Selected text in a subject, a recipient and a message's source shows

@@ -55,50 +55,44 @@ T.AbstractButton {
             anchors.centerIn: parent
             spacing: 7
 
-            MailIcon {
-                id: icon
+            // Sync turns with the Updates orbit, the same ring the taskbar's
+            // Updates icon and Settings > Updates draw, and closes into a
+            // tick for a moment when it finishes.
+            Item {
                 anchors.verticalCenter: parent.verticalCenter
-                name: control.iconName
-                size: control.iconSize
-                color: control.iconColor
+                width: control.iconSize
+                height: control.iconSize
                 visible: control.iconName.length > 0
 
-                // A plain number animation, not an animator, so the angle is known
-                // when the sync ends and the turn can finish instead of snapping
-                // back to upright. Easing out over twice the time the spin would
-                // take leaves at the spin's own speed and slows to rest.
-                NumberAnimation {
-                    id: spin
-                    target: icon
-                    property: "rotation"
-                    from: 0
-                    to: 360
-                    duration: 1200
-                    loops: Animation.Infinite
+                readonly property bool orbit: control.spinning || doneHold.running
+
+                MailIcon {
+                    id: icon
+                    anchors.centerIn: parent
+                    name: control.iconName
+                    size: control.iconSize
+                    color: control.iconColor
+                    visible: !parent.orbit
                 }
-                NumberAnimation {
-                    id: settle
-                    target: icon
-                    property: "rotation"
-                    to: 360
-                    easing: UI.Style.easeOut
-                    onFinished: icon.rotation = 0
+
+                UI.UpdateOrbit {
+                    anchors.fill: parent
+                    visible: parent.orbit
+                    color: control.iconColor
+                    stage: control.spinning ? "checking" : "done"
                 }
-                // A page made while a sync is already running (Calendar
-                // loads in the background) turns from the start too.
-                Component.onCompleted: if (control.spinning) spin.start()
+
+                Timer {
+                    id: doneHold
+                    interval: 1500
+                }
                 Connections {
                     target: control
                     function onSpinningChanged() {
                         if (control.spinning) {
-                            settle.stop();
-                            if (!spin.running) {
-                                spin.start();
-                            }
-                        } else if (spin.running) {
-                            spin.stop();
-                            settle.duration = Math.max(200, 2 * (360 - icon.rotation) / 360 * 1200);
-                            settle.start();
+                            doneHold.stop();
+                        } else {
+                            doneHold.restart();
                         }
                     }
                 }
