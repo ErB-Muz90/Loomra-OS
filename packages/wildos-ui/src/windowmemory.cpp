@@ -135,15 +135,29 @@ void WindowMemory::restore()
 // maximised state can only be asked for once that has happened. This runs
 // before the window reaches the compositor, which then opens it maximised
 // with the remembered size as the one to return to.
+//
+// A window that is only hidden when closed (Mail, so it comes back at once)
+// loses its maximised state the same way when shown again, and kept the
+// screen's size: it came back nearly full screen but not maximised, and
+// that size was then saved as its normal one. So each showing asks again,
+// from the normal size, for the state it had when it was hidden.
 void WindowMemory::shown(bool visible)
 {
-    if (!visible || !m_maximiseOnShow) {
+    if (!visible) {
+        m_maximiseOnShow = m_maximised;
+        return;
+    }
+    if (!m_maximiseOnShow) {
         return;
     }
     m_maximiseOnShow = false;
-    if (active() && m_window->windowStates() == Qt::WindowNoState) {
-        m_window->setWindowStates(Qt::WindowMaximized);
+    if (!active() || (m_window->windowStates() & (Qt::WindowMinimized | Qt::WindowFullScreen))) {
+        return;
     }
+    if (!m_normal.isEmpty()) {
+        m_window->resize(m_normal);
+    }
+    m_window->setWindowStates(Qt::WindowMaximized);
 }
 
 bool WindowMemory::eventFilter(QObject *watched, QEvent *event)

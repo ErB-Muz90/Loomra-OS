@@ -1,3 +1,14 @@
+wildos-ui (0.1.69) trixie; urgency=medium
+
+  * An app closed while maximised that stays running in the background
+    (Mail) opens maximised again, instead of nearly full screen but not
+    maximised (#268). Showing the hidden window again dropped the
+    maximised state and kept the screen's size, which was then saved as
+    the normal size. Each showing now asks again for the state the window
+    was hidden in, from the size it had before it was maximised.
+
+ -- Wild OS Developers <dev@wildos.io>  Fri, 18 Dec 2026 08:31:07 +0000
+
 wildos-ui (0.1.68) trixie; urgency=medium
 
   * UI.NoPopupResize can be switched off and on again, so a pop-up such as
