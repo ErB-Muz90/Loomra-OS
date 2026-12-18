@@ -2,9 +2,11 @@ pragma ComponentBehavior: Bound
 
 import QtQuick
 import QtQuick.Layouts
+import QtQuick.Window
 import WildOS.UI as UI
 import org.kde.ksvg as KSvg
 import org.kde.plasma.private.devicenotifier as DeviceNotifier
+import org.wildos.shell as WildOS
 
 // The popup above the tray, in one of two forms, as on Windows 11: a small
 // grid of the hidden app icons (at most four across, no heading, no labels),
@@ -21,11 +23,18 @@ FocusScope {
         visible: false
     }
 
-    // 8 px of glass around the content, inside the 1px border.
+    // 8 px of glass around the content, inside the 1px border. Each icon
+    // has a 40 px cell and is the same size as the icons on the bar, all in
+    // proportion with the taskbar's size.
+    readonly property real s: WildOS.TaskbarStyle.scale
     readonly property real inset: 1 + 8
-    readonly property real cell: 40
+    readonly property real cell: Math.round(40 * s)
+    readonly property int iconSize: Math.round(16 * s)
     readonly property int columns: Math.max(1, Math.min(4, tray.overflowCount))
-    readonly property int rows: Math.ceil(tray.overflowCount / columns)
+    // Never fewer than one row: the popup closes when its last icon goes,
+    // and at that moment it was sized for none, a sliver of glass that
+    // Plasma remembered and opened at the next time.
+    readonly property int rows: Math.max(1, Math.ceil(tray.overflowCount / columns))
     readonly property bool usb: tray.mode === "usb"
 
     readonly property real glassWidth: usb ? 300 : 2 * inset + columns * cell + (columns - 1) * 2
@@ -41,6 +50,35 @@ FocusScope {
     Layout.preferredHeight: contentHeight
     Layout.maximumHeight: contentHeight
     UI.NoPopupResize {}
+
+    // Plasma keeps the size a popup had when it last closed and puts it
+    // back when the taskbar loads, and only corrects it when the content
+    // asks for a different size. The hidden icons popup was seen opening
+    // flattened, once, after signing in (#268). So its window is given the
+    // content's size here too, whenever either changes, while it is still
+    // hidden, and never shows at a size from before.
+    function fitWindow(): void {
+        const w = popup.Window.window;
+        if (!w || w.leftPadding === undefined) {
+            return;
+        }
+        const width = Math.round(contentWidth + w.leftPadding + w.rightPadding);
+        const height = Math.round(contentHeight + w.topPadding + w.bottomPadding);
+        if (w.width !== width || w.height !== height) {
+            w.width = width;
+            w.height = height;
+        }
+    }
+    onContentWidthChanged: fitWindow()
+    onContentHeightChanged: fitWindow()
+    Window.onWindowChanged: fitWindow()
+
+    Connections {
+        target: popup.Window.window
+        ignoreUnknownSignals: true
+        function onPaddingChanged() { popup.fitWindow(); }
+        function onVisibleChanged() { popup.fitWindow(); }
+    }
 
     focus: true
 
@@ -135,6 +173,8 @@ FocusScope {
                 visible: popup.tray.inlineRows.indexOf(index) < 0
                 Layout.preferredWidth: popup.cell
                 Layout.preferredHeight: popup.cell
+                iconSize: popup.iconSize
+                inOverflow: true
                 onUsed: popup.tray.expanded = false
                 // Clicking the app's menu takes the focus from this popup,
                 // which would close it and the menu with it before the

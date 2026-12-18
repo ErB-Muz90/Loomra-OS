@@ -1,4 +1,5 @@
 import QtQuick
+import QtQuick.Window
 import WildOS.UI as UI
 import org.kde.kirigami as Kirigami
 import org.kde.plasma.core as PlasmaCore
@@ -14,8 +15,11 @@ MouseArea {
     property real fillWidth: width
     property real fillHeight: height
     // The icon's size: 16 px on a Standard taskbar, in proportion on the
-    // others; the overflow popup keeps 16.
+    // others, in the overflow popup as on the bar.
     property int iconSize: 16
+    // In the overflow popup rather than on the bar, which changes where its
+    // hover label goes.
+    property bool inOverflow: false
     readonly property bool showFocus: activeFocus && Nav.keyboard
     readonly property string title: model.Title || model.ToolTipTitle || ""
     // Where an app is told its icon is when it opens something without a
@@ -176,9 +180,42 @@ MouseArea {
         fallback: "application-x-executable"
     }
 
+    readonly property string tipText: title.length > 0 && model.ToolTipSubTitle ? title + ", " + model.ToolTipSubTitle
+        : title || model.ToolTipSubTitle || ""
+
     TaskbarTip {
         id: label
-        text: icon.title.length > 0 && icon.model.ToolTipSubTitle ? icon.title + ", " + icon.model.ToolTipSubTitle
-            : icon.title || icon.model.ToolTipSubTitle || ""
+        text: icon.inOverflow ? "" : icon.tipText
+    }
+
+    // In the overflow popup Plasma's label could not get out of the popup's
+    // small window: it was held inside it and landed on the icon, under the
+    // pointer, where it took the hover from the icon, closed, and came back,
+    // over and over (#268). Here the label has a window of its own and sits
+    // outside the popup, on the side away from the taskbar, so it is never
+    // under the pointer.
+    UI.Tooltip {
+        id: overflowTip
+
+        readonly property string edge: WildOS.TaskbarStyle.edge
+        readonly property int gap: 8
+        // Where the icon is in the popup's window, measured as the label
+        // opens because positions are not bindable.
+        property point corner: Qt.point(0, 0)
+
+        ownWindow: true
+        side: "above"
+        text: icon.tipText
+        // Its window is a whole number of pixels wide and the text a
+        // fraction wider, which wrapped the last word onto a second line.
+        implicitWidth: Math.min(360, Math.ceil(contentItem.implicitWidth) + leftPadding + rightPadding)
+        visible: icon.inOverflow && text.length > 0 && icon.containsMouse && !icon.pressed
+        x: edge === "left" ? icon.Window.width - corner.x + gap
+            : edge === "right" ? -corner.x - width - gap
+            : Math.round((icon.width - width) / 2)
+        y: edge === "left" || edge === "right" ? Math.round((icon.height - implicitHeight) / 2)
+            : edge === "top" ? icon.Window.height - corner.y + gap
+            : -corner.y - implicitHeight - gap
+        onAboutToShow: corner = icon.mapToItem(null, 0, 0)
     }
 }
