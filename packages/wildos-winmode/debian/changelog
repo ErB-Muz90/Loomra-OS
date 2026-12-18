@@ -1,3 +1,21 @@
+wildos-winmode (0.3.58) trixie; urgency=medium
+
+  * A Windows app whose connection to Windows ends while it is still
+    signing in now connects again straight away instead of failing (#253:
+    Affinity, opened as Windows came back from disk; the first connection
+    ended 34 s into signing in, the launch failed, and the app only showed
+    about 5 minutes later). The reconnect after a dropped connection (#237)
+    only covered apps Windows had already started, and a launch that opens
+    a new connection never records that, so it never applied to them. Such
+    a launch now connects again with the same request, which wild-guest
+    starts once only, so an app Windows did start meanwhile is not started
+    twice; when another launch's connection is open instead, wild-guest
+    starts the app there unless a copy started since the click. A launch
+    that fails with the connection now keeps why it ended in its record,
+    as wildos-rdp's own log is only kept for a few connections.
+
+ -- Wild OS Developers <dev@wildos.io>  Fri, 18 Dec 2026 08:31:42 +0000
+
 wildos-winmode (0.3.57) trixie; urgency=medium
 
   * A Windows app that was already running in Windows before it was opened,

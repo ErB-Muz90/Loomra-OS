@@ -380,6 +380,79 @@ class AgentLaunches(unittest.TestCase):
         self.assertIn("connection_ended", rec)
         self.assertEqual(a.problems, [])
 
+    def signing_in_from_saved(self):
+        """Affinity opened as Windows came back from disk, as in #253: a new
+        connection that asks Windows for the app, still signing in."""
+        a = self.agent("Saved")
+        a.host.update(guest_address="192.168.207.10")
+        a.registry["affinity"] = {"name": "Affinity"}
+        a.desktop = SimpleNamespace(running=False)
+        a.drive_folder = lambda: None
+        a.credentials = lambda done: done({"account": "wild", "password": "pw", "domain": ""})
+        a.send_windows_state = lambda: None
+        a.refreshed = True
+        a.launch(r"C:\Program Files\Affinity\Affinity\Affinity.exe", [], "Affinity", "affinity", lambda m: None)
+        (lid, launch), = a.pending.items()
+        [x for x in a.asked if x[0] in ("WakeLaunch", "Wake")][0][2]({"ok": True, "from": "saved"})
+        self.assertEqual(launch["stage"], "signing_in")
+        self.assertNotIn("process_started", launch["info"])
+        first, = a.conn.connected
+        a.asked.clear()
+        return a, lid, launch, first
+
+    def test_a_connection_that_ends_while_signing_in_is_made_again(self):
+        a, lid, launch, first = self.signing_in_from_saved()
+        # 34 s into signing in, the connection ends.
+        a.remote_result(lid, "failed", "connection_lost", 0, 46.17)
+        self.assertEqual(launch["handover"], "waiting")
+        a.conn.end("wildos-rdp: the connection ended: Windows ended it, giving no reason\n")
+        a.connection_exited()
+        self.assertEqual(self.records(), [])
+        self.assertTrue(a.conn.spawned[-1]["reconnecting"])
+        method, args, woke = a.asked[0]
+        self.assertEqual(method, "WakeLaunch")
+        woke({"ok": True, "from": "running"})
+        # The same request again, the app's start and its once included, so
+        # wild-guest starts Affinity only if the first one didn't get to.
+        self.assertEqual(a.conn.connected, [first, first])
+        self.assertTrue(any(arg.startswith("/app:") and "--start " in arg for arg in first))
+        a.remote_result(lid, "visible", "", 0x40128, 60.0)
+        rec, = self.records()
+        self.assertEqual(rec["result"], "visible")
+        self.assertEqual(rec["connection_end"], "Windows ended it, giving no reason")
+
+    def test_a_signing_in_launch_handed_to_another_connection_starts_its_app(self):
+        a, lid, launch, first = self.signing_in_from_saved()
+        a.conn.end()
+        a.connection_exited()
+        # Another launch has connected meanwhile.
+        a.conn.running = a.conn.open = True
+        a.asked[0][2]({"ok": True, "from": "running"})
+        method, args, answered = a.asked[-1]
+        self.assertEqual((method, json.loads(args[0])["type"]), ("GuestRequest", "running"))
+        answered({"type": "running", "running": False, "count": 0, "started": False})
+        launch_call, = [x for x in a.asked if x[0] == "Launch"]
+        self.assertEqual(launch_call[1][0], r"C:\Program Files\Affinity\Affinity\Affinity.exe")
+        launch_call[2]({"type": "launched"})
+        self.assertIn("process_started", launch["info"])
+
+    def test_a_signing_in_launch_whose_app_started_anyway_is_not_started_twice(self):
+        a, lid, launch, first = self.signing_in_from_saved()
+        a.conn.end()
+        a.connection_exited()
+        a.conn.running = a.conn.open = True
+        a.asked[0][2]({"ok": True, "from": "running"})
+        a.asked[-1][2]({"type": "running", "running": True, "count": 1, "started": True})
+        self.assertEqual([x for x in a.asked if x[0] == "Launch"], [])
+
+    def test_a_connection_lost_failure_keeps_why_it_ended(self):
+        a, lid, launch, first = self.signing_in_from_saved()
+        with mock.patch.object(agent, "HANDOVER_TRIES", 0):
+            a.conn.end("wildos-rdp: the connection ended: Windows ended it (ERRINFO_LOGOFF_BY_USER)\n")
+            a.connection_exited()
+        rec, = self.records()
+        self.assertEqual((rec["reason"], rec["connection_end"]), ("connection_lost", "Windows ended it (ERRINFO_LOGOFF_BY_USER)"))
+
     def test_the_old_connections_late_word_is_not_a_second_end(self):
         a, lid, launch = self.opened_in_session()
         a.conn.end()

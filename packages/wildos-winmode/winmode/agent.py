@@ -1242,14 +1242,18 @@ class Agent:
     # the app's window, its loading window saying Windows is being
     # reconnected to. Only a connection ended here on purpose (Windows going
     # to disk, the whole desktop taking the session, Windows mode being
-    # removed), a refused sign-in, a launch that never got as far as
-    # starting its app, or one tried too often or for too long still fails.
+    # removed), a refused sign-in, or one tried too often or for too long
+    # still fails. A launch whose own connection ended while it was still
+    # signing in (#253: the first connection after Windows came back from
+    # disk, 34 s into signing in) connects again asking for the same app.
     def may_hand_over(self, launch):
         if not launch or launch["result"] or launch.get("retried"):
             return False
-        # Only once wild-guest has said it started the app: a new connection
-        # asks for no app, so one that wasn't started yet never would be.
-        if "process_started" not in launch["info"] or launch.get("handovers", 0) >= HANDOVER_TRIES:
+        # Once wild-guest has said it started the app, or when the launch
+        # made the connection that asks Windows for it: wild-guest starts
+        # that request's app once only, however often it is connected with.
+        started = "process_started" in launch["info"] or launch.get("connect_args")
+        if not started or launch.get("handovers", 0) >= HANDOVER_TRIES:
             return False
         if time.monotonic() - launch["t0"] > HANDOVER_WITHIN_S:
             return False
@@ -1269,8 +1273,10 @@ class Agent:
         self.mark(launch, "connection_ended")
         if why and "connection_end" not in launch["info"]:
             launch["info"]["connection_end"] = why
+        started = "process_started" in launch["info"]
         self.launch_log(launch, "the connection to Windows ended while it was opening" + (f" ({why})" if why else "") +
-                        "; its app was started, so Windows mode connects again and keeps waiting for its window")
+                        ("; its app was started, so Windows mode connects again and keeps waiting for its window" if started else
+                         "; Windows mode connects again, asking for its app once more"))
         app_id, name = launch["app_id"], launch["name"]
         known = app_id in self.registry
         window = launch["window"] or {"app": app_id, "launch": launch["id"]}
@@ -1283,6 +1289,7 @@ class Agent:
             # through that connection.
             self.open_app_window(app_id, name, program, launch, window=window)
             launch["handover"] = None
+            self.start_if_missing(launch)
             return
         if self.conn.running:
             # Another launch is connecting (one handed over with this, or a
@@ -1295,6 +1302,7 @@ class Agent:
                     return True
                 self.open_app_window(app_id, name, program, launch, window=window)
                 launch["handover"] = None
+                self.start_if_missing(launch)
                 return False
             GLib.timeout_add(500, later)
             return
@@ -1316,6 +1324,27 @@ class Agent:
             self.credentials(lambda creds: self.reconnect(launch, creds) if launch["handovers"] == tries else None)
         self.call_json("WakeLaunch", (launch["id"],), "(s)", done=woke)
 
+    def start_if_missing(self, launch):
+        """A launch handed over before Windows said its app started, now
+        going through another launch's connection, which never asked for
+        it: wild-guest starts it in the session, unless a copy started
+        since the click (Windows may have carried on signing in without
+        the connection and started it)."""
+        if "process_started" in launch["info"] or not launch.get("connect_args"):
+            return
+
+        def answered(reply):
+            if launch["result"]:
+                return
+            if isinstance(reply, dict) and reply.get("type") == "running" and (reply.get("started") or reply.get("running")):
+                self.launch_log(launch, "its app started in Windows after all; waiting for its window")
+                return
+            self.launch_log(launch, "starting its app through the connection that is open")
+            self.launch_in_session(launch["path"], launch["args"], launch["name"], launch["app_id"], launch["t0"],
+                                   lambda _message: None, None, launch["id"])
+        self.call_json("GuestRequest", (json.dumps({"type": "running", "path": launch["path"], "since": launch["since_ms"]}),),
+                       "(s)", answered, timeout=10)
+
     def reconnect(self, launch, creds):
         window = launch["window"]
         if launch["result"]:
@@ -1329,9 +1358,15 @@ class Agent:
             self.open_app_window(launch["app_id"], launch["name"], "" if launch["app_id"] == "installer" else launch["path"],
                                  launch, window=window)
             launch["handover"] = None
+            self.start_if_missing(launch)
             return
-        args = rdp.resume_arguments(self.host.get("guest_address"), self.host.get("rdp_port", 3389), creds["account"],
-                                    creds.get("domain", ""), drive=self.drive_folder())
+        if "process_started" not in launch["info"] and launch.get("connect_args"):
+            # The same request as the connection that ended, its app's start
+            # included: wild-guest starts it only if that one didn't get to.
+            args = launch["connect_args"]
+        else:
+            args = rdp.resume_arguments(self.host.get("guest_address"), self.host.get("rdp_port", 3389), creds["account"],
+                                        creds.get("domain", ""), drive=self.drive_folder())
         try:
             self.conn.start(args, creds["password"])
         except OSError as e:
@@ -1390,6 +1425,11 @@ class Agent:
                 kind, line = self.connection_problem()
                 if kind:
                     reason, error = kind, line
+                # wildos-rdp's own log is only kept for a few connections,
+                # so why it ended goes in the record (#253 came without it).
+                why = problems.connection_end(self.connection_tail())
+                if why and "connection_end" not in out:
+                    out["connection_end"] = why
             out["reason"] = reason or "unknown"
             out["ended"] = round(now - launch["t0"], 3)
             out["failed_stage"] = stage or launch["stage"] or ""
@@ -2254,6 +2294,8 @@ class Agent:
         self.mark(launch, "connection_started")
         rdp_args = rdp.arguments(self.host.get("guest_address"), self.host.get("rdp_port", 3389), creds["account"], creds.get("domain", ""),
                                  name, path, args, drive=self.drive_folder())
+        if launch and path:
+            launch["connect_args"] = rdp_args
         try:
             self.conn.start(rdp_args, creds["password"])
         except OSError as e:
