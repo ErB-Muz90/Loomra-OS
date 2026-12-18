@@ -1,3 +1,14 @@
+wildos-shell (0.1.110) trixie; urgency=medium
+
+  * Touchpad taps with three and four fingers, off until switched on in
+    Settings > Bluetooth & devices > Touchpad > Gestures: three fingers open
+    quick settings, four open notifications and the calendar, as on Windows.
+    Three-finger taps are libinput's own, told from a real click by arriving
+    after the fingers lift; four-finger taps are four-finger holds that end
+    within 300 ms.
+
+ -- Wild OS Developers <dev@wildos.io>  Fri, 18 Dec 2026 08:34:16 +0000
+
 wildos-shell (0.1.109) trixie; urgency=medium
 
   * Start's hidden first draw at sign-in slides out again as before: drawing

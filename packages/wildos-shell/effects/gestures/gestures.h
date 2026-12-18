@@ -45,6 +45,14 @@ namespace WildOS
 // going back undoes it. On release the action happens if the fingers went
 // 30% of the way or flicked forwards, and is undone otherwise.
 //
+// Taps of three and four fingers open quick settings and notifications, as
+// on Windows, once switched on. libinput turns a three-finger tap into a
+// middle (or right) click, told apart from a real click because it arrives
+// only after the fingers lift, stamped with the moment they landed; it has
+// no four-finger tap, so a four-finger hold that ends moments after it
+// starts stands in for one (Wild OS's libinput starts those holds after
+// 40 ms instead of 180, so quick taps count too).
+//
 // It also owns Windows key + D (Show desktop minimises every window into
 // the taskbar, as on Windows), because the swipe down has to know which
 // windows that put away to bring them back on the swipe up.
@@ -89,6 +97,10 @@ public:
     bool pinchGestureUpdate(qreal scale, qreal angleDelta, const QPointF &delta, std::chrono::microseconds time) override;
     bool pinchGestureEnd(std::chrono::microseconds time) override;
     bool pinchGestureCancelled(std::chrono::microseconds time) override;
+    bool holdGestureBegin(int fingerCount, std::chrono::microseconds time) override;
+    bool holdGestureEnd(std::chrono::microseconds time) override;
+    bool holdGestureCancelled(std::chrono::microseconds time) override;
+    bool pointerButton(KWin::PointerButtonEvent *event) override;
 
 private:
     // What a gesture in progress drives.
@@ -147,10 +159,19 @@ private:
     void slideDesktops(qreal offset);
     void endSlide(bool commit, qreal offset);
     void callShell(const QString &method);
+    void openOnShell(const QString &what);
+    quint32 threeFingerTapButton(KWin::InputDevice *device) const;
     void clickHistory(bool back, std::chrono::microseconds time);
 
     KConfigWatcher::Ptr m_configWatcher;
     bool m_threeFingerDrag = false;
+    bool m_threeFingerTap = false;
+    bool m_fourFingerTap = false;
+    // The button of a three-finger tap that was taken, so its release is
+    // taken too.
+    quint32 m_tapButton = 0;
+    int m_holdFingers = 0;
+    std::chrono::microseconds m_holdStart{0};
     // Per finger count (3 or 4), what each gesture does.
     QHash<int, QHash<Gesture, Action>> m_actions;
     int m_fingerCount = 0;

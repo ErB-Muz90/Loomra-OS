@@ -16,6 +16,7 @@
 #include <core/output.h>
 #include <effect/effecthandler.h>
 #include <effect/effecttogglablestate.h>
+#include <input_event.h>
 #include <pointer_input.h>
 #include <virtualdesktops.h>
 #include <window.h>
@@ -168,6 +169,8 @@ void GesturesEffect::loadConfig()
             {Gesture::SwipeSideways, read("Sideways", fingers, fingers == 3 ? Action::SwitchApps : Action::SwitchDesktops)},
         };
     }
+    m_threeFingerTap = group.readEntry("ThreeFingerTap", false);
+    m_fourFingerTap = group.readEntry("FourFingerTap", false);
     const bool drag = group.readEntry("ThreeFingerDrag", false);
     if (drag != m_threeFingerDrag) {
         m_threeFingerDrag = drag;
@@ -328,6 +331,71 @@ bool GesturesEffect::pinchGestureEnd(std::chrono::microseconds time)
 bool GesturesEffect::pinchGestureCancelled(std::chrono::microseconds time)
 {
     return std::exchange(m_pinching, false);
+}
+
+// libinput sends a tap's button only once the fingers have lifted, stamped
+// with the moment they landed, so it is already this old when it arrives.
+// A real click, even one libinput holds back to see whether it bounces,
+// arrives within a few milliseconds of being stamped.
+constexpr auto tapAge = 30ms;
+// A four-finger hold that ends sooner than this after it began is a tap.
+constexpr auto fourFingerTapLength = 300ms;
+
+bool GesturesEffect::holdGestureBegin(int fingerCount, std::chrono::microseconds time)
+{
+    m_holdFingers = fingerCount;
+    m_holdStart = time;
+    return false;
+}
+
+// Holds go on to the app as well: they only stop kinetic scrolling there.
+bool GesturesEffect::holdGestureEnd(std::chrono::microseconds time)
+{
+    const int fingers = std::exchange(m_holdFingers, 0);
+    if (m_fourFingerTap && fingers >= 4 && time - m_holdStart <= fourFingerTapLength && !KWin::effects->isScreenLocked()) {
+        openOnShell(QStringLiteral("calendar"));
+    }
+    return false;
+}
+
+bool GesturesEffect::holdGestureCancelled(std::chrono::microseconds time)
+{
+    m_holdFingers = 0;
+    return false;
+}
+
+bool GesturesEffect::pointerButton(KWin::PointerButtonEvent *event)
+{
+    if (m_tapButton != 0 && event->nativeButton == m_tapButton && event->state == KWin::PointerButtonState::Released) {
+        m_tapButton = 0;
+        return true;
+    }
+    if (!m_threeFingerTap || event->state != KWin::PointerButtonState::Pressed || !event->device || !event->device->isTouchpad()) {
+        return false;
+    }
+    if (event->nativeButton != threeFingerTapButton(event->device)) {
+        return false;
+    }
+    const auto now = std::chrono::duration_cast<std::chrono::microseconds>(std::chrono::steady_clock::now().time_since_epoch());
+    if (now - event->timestamp < tapAge || KWin::effects->isScreenLocked()) {
+        return false;
+    }
+    m_tapButton = event->nativeButton;
+    openOnShell(QStringLiteral("quicksettings"));
+    return true;
+}
+
+// The button libinput gives a three-finger tap: middle, unless the tap
+// button map swaps middle and right. Zero when tapping is off.
+quint32 GesturesEffect::threeFingerTapButton(KWin::InputDevice *device) const
+{
+    auto libinputDevice = qobject_cast<KWin::LibInput::Device *>(device);
+    libinput_device *handle = libinputDevice ? libinputDevice->device() : nullptr;
+    if (!handle || libinput_device_config_tap_get_finger_count(handle) < 3
+        || libinput_device_config_tap_get_enabled(handle) != LIBINPUT_CONFIG_TAP_ENABLED) {
+        return 0;
+    }
+    return libinput_device_config_tap_get_button_map(handle) == LIBINPUT_CONFIG_TAP_MAP_LMR ? BTN_RIGHT : BTN_MIDDLE;
 }
 
 // Every swipe of three or more fingers stops here, so KWin's own
@@ -895,6 +963,17 @@ void GesturesEffect::endSlide(bool commit, qreal offset)
 // screen holding the point given (org.wildos.shell's Shell object, shared
 // with the hot corners). Asynchronous, so a busy plasmashell never holds up
 // the compositor.
+// The same request as Win+A and Win+N, so a tap opens the flyout on the
+// taskbar of the screen in use, or the main screen's when that has none.
+void GesturesEffect::openOnShell(const QString &what)
+{
+    const KWin::Output *screen = KWin::effects->activeScreen();
+    QDBusMessage call = QDBusMessage::createMethodCall(QStringLiteral("org.kde.plasmashell"), QStringLiteral("/org/wildos/Shell"),
+                                                       QStringLiteral("org.wildos.Shell"), QStringLiteral("Open"));
+    call << what << (screen ? screen->name() : QString());
+    QDBusConnection::sessionBus().asyncCall(call);
+}
+
 void GesturesEffect::callShell(const QString &method)
 {
     const QPointF cursor = KWin::effects->cursorPos();

@@ -65,6 +65,30 @@ void Gestures::setThreeFingerDrag(bool on)
     }
 }
 
+bool Gestures::threeFingerTap() const
+{
+    return group().readEntry("ThreeFingerTap", false);
+}
+
+void Gestures::setThreeFingerTap(bool on)
+{
+    if (on != threeFingerTap()) {
+        write("ThreeFingerTap", on);
+    }
+}
+
+bool Gestures::fourFingerTap() const
+{
+    return group().readEntry("FourFingerTap", false);
+}
+
+void Gestures::setFourFingerTap(bool on)
+{
+    if (on != fourFingerTap()) {
+        write("FourFingerTap", on);
+    }
+}
+
 QString Gestures::action(const QString &gesture) const
 {
     const KConfigGroup g = group();
@@ -91,7 +115,7 @@ void Gestures::setAction(const QString &gesture, const QString &action)
 
 bool Gestures::isDefault() const
 {
-    if (threeFingerDrag()) {
+    if (threeFingerDrag() || threeFingerTap() || fourFingerTap()) {
         return false;
     }
     for (auto it = defaults.cbegin(); it != defaults.cend(); ++it) {
@@ -108,6 +132,8 @@ void Gestures::reset()
 {
     KConfigGroup g = group();
     g.writeEntry("ThreeFingerDrag", false, KConfig::Notify);
+    g.writeEntry("ThreeFingerTap", false, KConfig::Notify);
+    g.writeEntry("FourFingerTap", false, KConfig::Notify);
     for (auto it = defaults.cbegin(); it != defaults.cend(); ++it) {
         g.writeEntry(it.key().toUtf8().constData(), it.value(), KConfig::Notify);
     }

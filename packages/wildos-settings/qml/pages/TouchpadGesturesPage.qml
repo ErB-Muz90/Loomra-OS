@@ -10,6 +10,7 @@ import WildOS.UI as UI
 // [Gestures] (the Gestures backend). Only gestures libinput reports on
 // real touchpads are listed; a thumb-and-fingers pinch is not, because
 // libinput takes a still thumb for a resting one and drops the gesture.
+// Three and four-finger taps are off until switched on here.
 PageScroll {
     id: page
 
@@ -232,6 +233,42 @@ PageScroll {
                 text: qsTr("Your desktops are in rows, so swiping up or down goes to the desktop below or above.")
                 size: 12
                 color: UI.Style.inkMuted
+            }
+
+            UI.Card {
+                Layout.fillWidth: true
+
+                Column {
+                    width: parent.width
+
+                    UI.SettingRow {
+                        id: tapRow
+                        readonly property bool three: page.fingers === 3
+                        readonly property bool on: page.revision >= 0 && (three ? Gestures.threeFingerTap : Gestures.fourFingerTap)
+                        title: qsTr("Tap")
+                        description: three
+                            ? qsTr("Opens quick settings. Works when tapping to click is on, and takes the place of the middle click")
+                            : qsTr("Opens notifications and the calendar")
+                        status: on ? qsTr("On") : qsTr("Off")
+                        leading: GesturePreview {
+                            kind: "taps"
+                            fingers: page.fingers
+                        }
+
+                        UI.Toggle {
+                            anchors.verticalCenter: parent.verticalCenter
+                            checked: tapRow.on
+                            Accessible.name: tapRow.three ? qsTr("Three-finger tap") : qsTr("Four-finger tap")
+                            onToggled: {
+                                if (tapRow.three) {
+                                    Gestures.threeFingerTap = checked;
+                                } else {
+                                    Gestures.fourFingerTap = checked;
+                                }
+                            }
+                        }
+                    }
+                }
             }
         }
 

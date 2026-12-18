@@ -10,7 +10,8 @@ Item {
     id: preview
 
     // swipe-up, swipe-down, swipe-sideways, pinch-in, pinch-out, page
-    // (two fingers sideways), scroll, zoom, rotate, tap, drag.
+    // (two fingers sideways), scroll, zoom, rotate, tap (two fingers),
+    // taps (as many fingers as `fingers`), drag.
     property string kind: "swipe-up"
     property int fingers: 3
     property bool running: visible && !!Window.window && Window.window.visible
@@ -103,7 +104,7 @@ Item {
             Rectangle {
                 required property int index
                 readonly property var p: preview.at(index, preview.dots)
-                readonly property real tap: preview.kind === "tap" && !UI.Style.reducedMotion
+                readonly property real tap: (preview.kind === "tap" || preview.kind === "taps") && !UI.Style.reducedMotion
                     ? (preview.local > 0.2 && preview.local < 0.32 ? 1.35 : 1) : 1
 
                 width: 6 * tap
