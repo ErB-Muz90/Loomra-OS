@@ -76,6 +76,8 @@ class DeskOps : public QObject
     Q_PROPERTY(QObject *activeView READ activeView WRITE setActiveView NOTIFY activeViewChanged)
     Q_PROPERTY(bool showExtensions READ showExtensions NOTIFY viewChanged)
     Q_PROPERTY(bool showHidden READ showHidden NOTIFY viewChanged)
+    Q_PROPERTY(bool singleClick READ singleClick NOTIFY viewChanged)
+    Q_PROPERTY(QString underlineTitles READ underlineTitles NOTIFY viewChanged)
     // What Ctrl+Z would take back: "delete", "move", "rename", or "" when
     // there is nothing.
     Q_PROPERTY(QString undoKind READ undoKind NOTIFY undoChanged)
@@ -99,6 +101,11 @@ public:
     // as Explorer's do on Windows.
     bool showExtensions() const { return m_showExtensions; }
     bool showHidden() const { return m_showHidden; }
+    // Click items as follows (Files' More menu or Settings > Mouse): KDE's
+    // own kdeglobals [KDE] SingleClick, and with it whether names are
+    // underlined "always" or on "hover" (wildosfilesrc).
+    bool singleClick() const { return m_singleClick; }
+    QString underlineTitles() const { return m_underlineTitles; }
     QString undoKind() const { return m_undoKind; }
     bool edgeWidgets() const;
 
@@ -190,6 +197,8 @@ private:
     QList<std::function<void(const QString &, bool)>> m_replies;
     bool m_showExtensions = false;
     bool m_showHidden = false;
+    bool m_singleClick = false;
+    QString m_underlineTitles = QStringLiteral("hover");
     void readEdgeStacks();
     QVariantMap m_edgeStacks;
     QString m_undoKind;

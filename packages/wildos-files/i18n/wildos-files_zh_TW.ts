@@ -1852,6 +1852,26 @@
             <source>Extract to…</source>
             <translation>解壓縮到…</translation>
         </message>
+        <message>
+            <source>Click items as follows</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Single-click to open an item (point to select)</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Underline icon titles only when I point at them</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Always underline icon titles</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Double-click to open an item (single-click to select)</source>
+            <translation type="unfinished" />
+        </message>
     </context>
     <context>
         <name>FolderLook</name>

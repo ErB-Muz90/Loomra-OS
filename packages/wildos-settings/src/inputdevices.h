@@ -23,6 +23,14 @@ class InputDevices : public QObject
     Q_PROPERTY(bool leftHanded READ leftHanded NOTIFY changed)
     // Milliseconds two clicks may be apart and still count as a double-click.
     Q_PROPERTY(int doubleClickInterval READ doubleClickInterval NOTIFY changed)
+    // Click items as follows, from Windows' Folder Options: KDE's own
+    // kdeglobals [KDE] SingleClick, which Files, the desktop, file dialogs
+    // and KDE apps follow; off (double-click to open) unless chosen.
+    Q_PROPERTY(bool singleClick READ singleClick NOTIFY changed)
+    // With one click to open, whether names are underlined "always" or only
+    // while pointed at, "hover" (Files' wildosfilesrc, which the desktop
+    // reads too).
+    Q_PROPERTY(QString underlineTitles READ underlineTitles NOTIFY changed)
 
 public:
     explicit InputDevices(QObject *parent = nullptr);
@@ -33,6 +41,8 @@ public:
     QVariantList pens() const { return m_pens; }
     bool leftHanded() const;
     int doubleClickInterval() const;
+    bool singleClick() const;
+    QString underlineTitles() const;
 
     Q_INVOKABLE void reload();
     // Sets one property, such as "leftHanded" or "pointerAcceleration", on
@@ -50,6 +60,8 @@ public:
     // every mouse there now that has a speed to set.
     Q_INVOKABLE void setPointerSpeed(double speed);
     Q_INVOKABLE void setDoubleClickInterval(int milliseconds);
+    Q_INVOKABLE void setSingleClick(bool on);
+    Q_INVOKABLE void setUnderlineTitles(const QString &when);
 
 Q_SIGNALS:
     void changed();

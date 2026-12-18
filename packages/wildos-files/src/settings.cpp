@@ -1,6 +1,9 @@
 #include "settings.h"
 
 #include <KConfigGroup>
+#include <KDirWatch>
+#include <QDBusConnection>
+#include <QDBusMessage>
 #include <QDir>
 #include <QFileInfo>
 #include <QGuiApplication>
@@ -9,6 +12,14 @@
 #include <QStandardPaths>
 
 #include <algorithm>
+
+namespace
+{
+QString configPath(const QString &name)
+{
+    return QStandardPaths::writableLocation(QStandardPaths::GenericConfigLocation) + QLatin1Char('/') + name;
+}
+}
 
 Settings *Settings::instance()
 {
@@ -47,6 +58,63 @@ Settings::Settings(QObject *parent)
     m_sidebarWidth = std::clamp(group.readEntry("SidebarWidth", 196), 140, 420);
     m_restoreTabs = group.readEntry("RestoreTabs", false);
     m_itemCheckBoxes = group.readEntry("ItemCheckBoxes", false);
+
+    readClickMode();
+    // Watched as files: KDE's own settings pages write SingleClick without
+    // KConfig's change notice.
+    KDirWatch::self()->addFile(configPath(QStringLiteral("kdeglobals")));
+    KDirWatch::self()->addFile(configPath(QStringLiteral("wildosfilesrc")));
+    const auto changed = [this](const QString &path) {
+        if (path == configPath(QStringLiteral("kdeglobals")) || path == configPath(QStringLiteral("wildosfilesrc"))) {
+            readClickMode();
+        }
+    };
+    connect(KDirWatch::self(), &KDirWatch::dirty, this, changed);
+    connect(KDirWatch::self(), &KDirWatch::created, this, changed);
+}
+
+// Read from fresh copies of both files, so the shared config this class
+// writes through is never reparsed under it.
+void Settings::readClickMode()
+{
+    const KConfig globals(QStringLiteral("kdeglobals"), KConfig::NoGlobals);
+    const bool single = KConfigGroup(&globals, QStringLiteral("KDE")).readEntry("SingleClick", false);
+    const KConfig files(QStringLiteral("wildosfilesrc"), KConfig::SimpleConfig);
+    const QString underline = KConfigGroup(&files, QStringLiteral("View")).readEntry("UnderlineTitles", QStringLiteral("hover")) == QLatin1String("always")
+        ? QStringLiteral("always") : QStringLiteral("hover");
+    if (single != m_singleClick || underline != m_underlineTitles) {
+        m_singleClick = single;
+        m_underlineTitles = underline;
+        Q_EMIT clickModeChanged();
+    }
+}
+
+void Settings::setSingleClick(bool on)
+{
+    if (on == m_singleClick) {
+        return;
+    }
+    m_singleClick = on;
+    KSharedConfigPtr globals = KSharedConfig::openConfig(QStringLiteral("kdeglobals"), KConfig::NoGlobals);
+    globals->reparseConfiguration();
+    KConfigGroup(globals, QStringLiteral("KDE")).writeEntry("SingleClick", on, KConfig::Notify);
+    globals->sync();
+    // What KDE's own page sends (SettingsChanged, SETTINGS_MOUSE): running
+    // Qt apps reread SingleClick, so their file dialogs follow at once.
+    auto message = QDBusMessage::createSignal(QStringLiteral("/KGlobalSettings"), QStringLiteral("org.kde.KGlobalSettings"), QStringLiteral("notifyChange"));
+    message << 3 << 0;
+    QDBusConnection::sessionBus().send(message);
+    Q_EMIT clickModeChanged();
+}
+
+void Settings::setUnderlineTitles(const QString &when)
+{
+    const QString value = when == QLatin1String("always") ? QStringLiteral("always") : QStringLiteral("hover");
+    if (value != m_underlineTitles) {
+        m_underlineTitles = value;
+        write("UnderlineTitles", value);
+        Q_EMIT clickModeChanged();
+    }
 }
 
 void Settings::setItemCheckBoxes(bool on)

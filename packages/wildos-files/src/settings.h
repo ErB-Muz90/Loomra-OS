@@ -28,6 +28,12 @@ class Settings : public QObject
     Q_PROPERTY(int sidebarWidth READ sidebarWidth WRITE setSidebarWidth NOTIFY sidebarWidthChanged)
     Q_PROPERTY(bool restoreTabs READ restoreTabs WRITE setRestoreTabs NOTIFY restoreTabsChanged)
     Q_PROPERTY(bool itemCheckBoxes READ itemCheckBoxes WRITE setItemCheckBoxes NOTIFY itemCheckBoxesChanged)
+    // Click items as follows, from Windows' Folder Options: one click opens
+    // and pointing selects, or a double click opens (the default).
+    Q_PROPERTY(bool singleClick READ singleClick WRITE setSingleClick NOTIFY clickModeChanged)
+    // With one click to open: names underlined "always" or only while the
+    // pointer is on them, "hover".
+    Q_PROPERTY(QString underlineTitles READ underlineTitles WRITE setUnderlineTitles NOTIFY clickModeChanged)
 
 public:
     static Settings *instance();
@@ -67,6 +73,13 @@ public:
     // Show > Item check boxes: a box on each item to tick it, as on Windows.
     bool itemCheckBoxes() const { return m_itemCheckBoxes; }
     void setItemCheckBoxes(bool on);
+    // KDE's own switch (kdeglobals [KDE] SingleClick), so the desktop,
+    // file dialogs and KDE apps open items the same way. Settings > Mouse
+    // changes it too, so it is reread whenever either file changes.
+    bool singleClick() const { return m_singleClick; }
+    void setSingleClick(bool on);
+    QString underlineTitles() const { return m_underlineTitles; }
+    void setUnderlineTitles(const QString &when);
     int sidebarWidth() const { return m_sidebarWidth; }
     void setSidebarWidth(int width);
     // The folders pinned to the sidebar, as addresses, in the order pinned.
@@ -141,13 +154,14 @@ Q_SIGNALS:
     void sidebarWidthChanged();
     void restoreTabsChanged();
     void itemCheckBoxesChanged();
+    void clickModeChanged();
     void viewsChanged();
 
 private:
     explicit Settings(QObject *parent = nullptr);
     void write(const char *key, const QVariant &value);
     bool mediaFolder(const QUrl &url) const;
-
+    void readClickMode();
 
     KSharedConfigPtr m_config;
     bool m_showExtensions = false;
@@ -162,5 +176,7 @@ private:
     int m_sidebarWidth = 196;
     bool m_restoreTabs = false;
     bool m_itemCheckBoxes = false;
+    bool m_singleClick = false;
+    QString m_underlineTitles = QStringLiteral("hover");
     bool m_tabsTaken = false;
 };

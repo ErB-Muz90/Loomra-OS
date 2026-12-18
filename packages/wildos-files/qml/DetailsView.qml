@@ -101,7 +101,7 @@ FocusScope {
     Connections {
         target: details.folder
         function onCurrentIndexChanged() {
-            if (details.folder.currentIndex >= 0) {
+            if (details.folder.currentIndex >= 0 && !details.view.pointSelecting) {
                 details.keepTop = false;
                 list.positionViewAtIndex(details.folder.currentIndex, ListView.Contain);
             }
@@ -440,6 +440,7 @@ FocusScope {
 
                 UI.Label {
                     id: rowName
+                    font.underline: row.underlined
                     // The item shows the whole name itself (ItemBase).
                     tipWhenTruncated: false
                     visible: !row.renaming

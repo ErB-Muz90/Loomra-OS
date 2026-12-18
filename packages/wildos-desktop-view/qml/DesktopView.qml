@@ -56,6 +56,9 @@ FocusScope {
     readonly property real cellHeight: Math.max(Math.ceil(itemHeight + 14), iconSize + 52)
 
     property int renameRow: -1
+    // For pointing to select (DesktopIcon): an open menu or a selection
+    // box being drawn holds the selection still.
+    readonly property bool holdSelection: menu.visible || backgroundArea.pressed
     property bool keyboardUsed: false
     property bool dragging: false
     property int dragAnchorRow: -1

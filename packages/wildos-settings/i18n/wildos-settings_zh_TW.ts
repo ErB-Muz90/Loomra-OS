@@ -3740,6 +3740,14 @@
             <source>Cancel</source>
             <translation>取消</translation>
         </message>
+        <message>
+            <source>Show seconds in the clock</source>
+            <translation type="unfinished">在時鐘中顯示秒數</translation>
+        </message>
+        <message>
+            <source>In the taskbar clock</source>
+            <translation type="unfinished" />
+        </message>
     </context>
     <context>
         <name>DefaultApps</name>
@@ -10886,6 +10894,38 @@
         <message>
             <source>How quickly two clicks must follow each other to count as a double-click</source>
             <translation>兩次點按需要多快接連發生才算作按兩下</translation>
+        </message>
+        <message>
+            <source>Files and folders</source>
+            <translation type="unfinished">檔案和資料夾</translation>
+        </message>
+        <message>
+            <source>Click items as follows</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>For Files, the desktop and the open and save windows of every app</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Double-click to open an item</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Single-click to open an item</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Underline icon titles</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Only when I point at them</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Always</source>
+            <translation type="unfinished">一律</translation>
         </message>
     </context>
     <context>
@@ -22079,20 +22119,12 @@
             <translation>自動安裝更新</translation>
         </message>
         <message>
-            <source>Wild OS updates download and install in the background. You only choose when to restart.</source>
-            <translation>Wild OS 更新會在背景下載並安裝。您只需選擇何時重新啟動。</translation>
-        </message>
-        <message>
             <source>Wild OS finds updates and waits for you to install them.</source>
             <translation>Wild OS 會尋找更新，並等候您安裝。</translation>
         </message>
         <message>
             <source>Active hours</source>
             <translation>使用時段</translation>
-        </message>
-        <message>
-            <source>Wild OS won't restart for updates between %1 and %2.</source>
-            <translation>Wild OS 不會在 %1 到 %2 之間為了更新而重新啟動。</translation>
         </message>
         <message>
             <source>Set from when you use this PC.</source>
@@ -22133,6 +22165,14 @@
         <message>
             <source>Restart when no one is using the PC</source>
             <translation>沒有人使用電腦時重新啟動</translation>
+        </message>
+        <message>
+            <source>Wild OS checks for updates every few hours and installs them in the background, at any time of day. Only the restart waits for you.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Updates still install, but Wild OS won't restart for them between %1 and %2.</source>
+            <translation type="unfinished" />
         </message>
     </context>
     <context>

@@ -164,6 +164,11 @@ QString filesConfigPath()
     return QStandardPaths::writableLocation(QStandardPaths::GenericConfigLocation) + QStringLiteral("/wildosfilesrc");
 }
 
+QString globalsPath()
+{
+    return QStandardPaths::writableLocation(QStandardPaths::GenericConfigLocation) + QStringLiteral("/kdeglobals");
+}
+
 QString edgeConfigPath()
 {
     return QStandardPaths::writableLocation(QStandardPaths::GenericConfigLocation) + QStringLiteral("/wildosedgewidgetsrc");
@@ -351,22 +356,23 @@ DeskOps::DeskOps(QObject *parent)
     connect(QGuiApplication::clipboard(), &QClipboard::dataChanged, this, &DeskOps::updateCut);
     updateCut();
 
-    // Files writes its View settings without notifying, so the file itself
-    // is watched.
+    // Files writes its View settings without notifying, and KDE's own pages
+    // write SingleClick the same way, so the files themselves are watched.
     readView();
     KDirWatch::self()->addFile(filesConfigPath());
+    KDirWatch::self()->addFile(globalsPath());
     // The widgets' layout, for the icons to keep clear of the stacks.
     readEdgeStacks();
     KDirWatch::self()->addFile(edgeConfigPath());
     connect(KDirWatch::self(), &KDirWatch::dirty, this, [this](const QString &path) {
-        if (path == filesConfigPath()) {
+        if (path == filesConfigPath() || path == globalsPath()) {
             readView();
         } else if (path == edgeConfigPath()) {
             readEdgeStacks();
         }
     });
     connect(KDirWatch::self(), &KDirWatch::created, this, [this](const QString &path) {
-        if (path == filesConfigPath()) {
+        if (path == filesConfigPath() || path == globalsPath()) {
             readView();
         } else if (path == edgeConfigPath()) {
             readEdgeStacks();
@@ -438,9 +444,15 @@ void DeskOps::readView()
     const KConfigGroup group(config, QStringLiteral("View"));
     const bool extensions = group.readEntry("ShowExtensions", false);
     const bool hidden = group.readEntry("ShowHidden", false);
-    if (extensions != m_showExtensions || hidden != m_showHidden) {
+    const QString underline = group.readEntry("UnderlineTitles", QStringLiteral("hover")) == QLatin1String("always")
+        ? QStringLiteral("always") : QStringLiteral("hover");
+    const KConfig globals(QStringLiteral("kdeglobals"), KConfig::NoGlobals);
+    const bool single = KConfigGroup(&globals, QStringLiteral("KDE")).readEntry("SingleClick", false);
+    if (extensions != m_showExtensions || hidden != m_showHidden || single != m_singleClick || underline != m_underlineTitles) {
         m_showExtensions = extensions;
         m_showHidden = hidden;
+        m_singleClick = single;
+        m_underlineTitles = underline;
         Q_EMIT viewChanged();
     }
 }

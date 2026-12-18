@@ -4,6 +4,7 @@ import QtQuick
 import QtQuick.Templates as T
 import WildOS.Files
 import WildOS.UI as UI
+import "clicks.js" as Clicks
 
 // The top of Home, as in File Explorer: Quick access, the folders pinned
 // (with a pin) and the ones opened most, as large tiles. A double click or
@@ -85,7 +86,21 @@ Column {
                 Accessible.role: Accessible.Button
                 Accessible.name: modelData.name
                 Accessible.description: modelData.subtitle
-                onDoubleClicked: quick.view.folder.openUrl(url)
+                onClicked: {
+                    if (Settings.singleClick && !Clicks.tooSoon(Qt.styleHints.mouseDoubleClickInterval)) {
+                        Clicks.opened();
+                        quick.view.folder.openUrl(url);
+                    }
+                }
+                onDoubleClicked: {
+                    if (!Settings.singleClick) {
+                        quick.view.folder.openUrl(url);
+                    }
+                }
+                HoverHandler {
+                    enabled: Settings.singleClick
+                    cursorShape: Qt.PointingHandCursor
+                }
                 Keys.onReturnPressed: quick.view.folder.openUrl(url)
                 Keys.onEnterPressed: quick.view.folder.openUrl(url)
 

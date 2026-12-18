@@ -3743,6 +3743,14 @@
             <source>Cancel</source>
             <translation>Cancelar</translation>
         </message>
+        <message>
+            <source>Show seconds in the clock</source>
+            <translation type="unfinished">Mostrar segundos no relógio</translation>
+        </message>
+        <message>
+            <source>In the taskbar clock</source>
+            <translation type="unfinished" />
+        </message>
     </context>
     <context>
         <name>DefaultApps</name>
@@ -10894,6 +10902,38 @@
         <message>
             <source>How quickly two clicks must follow each other to count as a double-click</source>
             <translation>A rapidez com que dois cliques precisam se seguir para contar como clique duplo</translation>
+        </message>
+        <message>
+            <source>Files and folders</source>
+            <translation type="unfinished">Arquivos e pastas</translation>
+        </message>
+        <message>
+            <source>Click items as follows</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>For Files, the desktop and the open and save windows of every app</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Double-click to open an item</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Single-click to open an item</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Underline icon titles</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Only when I point at them</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Always</source>
+            <translation type="unfinished">Sempre</translation>
         </message>
     </context>
     <context>
@@ -22093,20 +22133,12 @@
             <translation>Instalar atualizações automaticamente</translation>
         </message>
         <message>
-            <source>Wild OS updates download and install in the background. You only choose when to restart.</source>
-            <translation>As atualizações do Wild OS são baixadas e instaladas em segundo plano. Você só escolhe quando reiniciar.</translation>
-        </message>
-        <message>
             <source>Wild OS finds updates and waits for you to install them.</source>
             <translation>O Wild OS encontra as atualizações e espera você instalá-las.</translation>
         </message>
         <message>
             <source>Active hours</source>
             <translation>Horário ativo</translation>
-        </message>
-        <message>
-            <source>Wild OS won't restart for updates between %1 and %2.</source>
-            <translation>O Wild OS não vai reiniciar para atualizações entre %1 e %2.</translation>
         </message>
         <message>
             <source>Set from when you use this PC.</source>
@@ -22147,6 +22179,14 @@
         <message>
             <source>Restart when no one is using the PC</source>
             <translation>Reiniciar quando ninguém estiver usando o computador</translation>
+        </message>
+        <message>
+            <source>Wild OS checks for updates every few hours and installs them in the background, at any time of day. Only the restart waits for you.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Updates still install, but Wild OS won't restart for them between %1 and %2.</source>
+            <translation type="unfinished" />
         </message>
     </context>
     <context>

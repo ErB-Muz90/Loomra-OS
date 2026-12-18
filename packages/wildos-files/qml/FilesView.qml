@@ -24,6 +24,15 @@ Item {
     property bool keyboardUsed: false
     // Whether the keyboard is in the files, not the address bar or a menu.
     readonly property bool contentFocused: content.item !== null && content.item.activeFocus
+    // For pointing to select (ItemBase): a name being edited, a menu open
+    // or a selection box being drawn holds the selection still.
+    readonly property bool renamingItem: content.item !== null && (content.item.renameRow ?? -1) >= 0
+    readonly property bool menuOpen: menu.visible || shareMenu.visible
+    property bool backgroundPressed: false
+    // Set while pointing selects an item, so the view does not scroll to
+    // it: an item half in view would scroll, put the next one under the
+    // pointer and creep the list along.
+    property bool pointSelecting: false
     property alias menu: menu
     // While someone is searching, the command bar offers Search options
     // and Close search, as File Explorer's does.
@@ -732,7 +741,8 @@ Item {
         entries.push({ separator: true });
         entries.push({ text: qsTr("Reopen closed tab"), icon: "restore", shortcut: "Ctrl+Shift+T", enabled: closedTabs.length > 0, run: () => root.reopenTab() });
         entries.push({ text: qsTr("Reopen tabs next time"), icon: "new-tab", checked: Settings.restoreTabs, run: () => Settings.restoreTabs = !Settings.restoreTabs });
-        // Folder Options' Privacy on Windows.
+        // Folder Options' Click items as follows and Privacy on Windows.
+        entries.push({ text: qsTr("Click items as follows"), icon: "pointer", submenu: clickEntries(), submenuWidth: Math.round(440 * Math.max(1, UI.Style.textScale)) });
         entries.push({ text: qsTr("Privacy"), icon: "shield", submenu: privacyEntries() });
         entries.push({ separator: true });
         entries.push({ text: qsTr("Report a problem"), icon: "warning", run: () => Qt.openUrlExternally("wildos-report:files") });
@@ -810,6 +820,20 @@ Item {
             entries.push({ text: qsTr("Connect"), icon: "cloud", run: () => PlacesModel.mount(udi) });
         }
         entries.push({ text: qsTr("Remove"), icon: "delete", run: () => { removeCloudDialog.udi = udi; removeCloudDialog.open(); } });
+    }
+
+    // The same choice as Settings > Mouse; the desktop and KDE apps follow
+    // it too. The underline choices only count with one click to open, as
+    // in Folder Options.
+    function clickEntries() {
+        const single = Settings.singleClick;
+        return [
+            { text: qsTr("Single-click to open an item (point to select)"), radio: true, checked: single, run: () => Settings.singleClick = true },
+            { text: qsTr("Underline icon titles only when I point at them"), radio: true, enabled: single, checked: single && Settings.underlineTitles === "hover", run: () => Settings.underlineTitles = "hover" },
+            { text: qsTr("Always underline icon titles"), radio: true, enabled: single, checked: single && Settings.underlineTitles === "always", run: () => Settings.underlineTitles = "always" },
+            { separator: true },
+            { text: qsTr("Double-click to open an item (single-click to select)"), radio: true, checked: !single, run: () => Settings.singleClick = false }
+        ];
     }
 
     function privacyEntries() {

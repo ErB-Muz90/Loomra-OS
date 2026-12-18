@@ -10903,6 +10903,38 @@
             <source>How quickly two clicks must follow each other to count as a double-click</source>
             <translation>দুটি ক্লিক কত দ্রুত পরপর হলে তা ডাবল-ক্লিক হিসেবে গণ্য হবে</translation>
         </message>
+        <message>
+            <source>Files and folders</source>
+            <translation type="unfinished">ফাইল ও ফোল্ডার</translation>
+        </message>
+        <message>
+            <source>Click items as follows</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>For Files, the desktop and the open and save windows of every app</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Double-click to open an item</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Single-click to open an item</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Underline icon titles</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Only when I point at them</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Always</source>
+            <translation type="unfinished">সবসময়</translation>
+        </message>
     </context>
     <context>
         <name>MultitaskingPage</name>

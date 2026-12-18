@@ -10919,6 +10919,38 @@
             <source>How quickly two clicks must follow each other to count as a double-click</source>
             <translation>Kako hitro morata slediti dva klika, da štejeta kot dvoklik</translation>
         </message>
+        <message>
+            <source>Files and folders</source>
+            <translation type="unfinished">Datoteke in mape</translation>
+        </message>
+        <message>
+            <source>Click items as follows</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>For Files, the desktop and the open and save windows of every app</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Double-click to open an item</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Single-click to open an item</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Underline icon titles</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Only when I point at them</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Always</source>
+            <translation type="unfinished">Vedno</translation>
+        </message>
     </context>
     <context>
         <name>MultitaskingPage</name>

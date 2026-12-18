@@ -1,3 +1,11 @@
+wildos-settings (0.1.250) trixie; urgency=medium
+
+  * Mouse > Files and folders: Click items as follows (double-click or
+    single-click to open) and Underline icon titles. Search finds it as
+    single click, one click or open with one click.
+
+ -- Wild OS Developers <dev@wildos.io>  Fri, 18 Dec 2026 14:16:08 +0000
+
 wildos-settings (0.1.249) trixie; urgency=medium
 
   * Open volume mixer on the taskbar opens Settings > Sound at the

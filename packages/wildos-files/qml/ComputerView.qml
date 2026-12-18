@@ -6,12 +6,14 @@ import QtQuick.Templates as T
 import QtCore
 import WildOS.Files
 import WildOS.UI as UI
+import "clicks.js" as Clicks
 
 // This computer, as ThisComputer.dc.html: the Home folders as a grid of
 // tiles, then the drives as cards with how full each one is. The drives are
 // the folder model's rows, so selection, the context menu, Properties and
 // the keyboard work as in any other folder; a click picks, a double click
-// or Enter opens, as in File Explorer.
+// or Enter opens, as in File Explorer (one click with Click items as
+// follows set to single-click).
 FocusScope {
     id: computer
 
@@ -112,7 +114,21 @@ FocusScope {
                         focusPolicy: Qt.TabFocus
                         Accessible.role: Accessible.Button
                         Accessible.name: modelData.name
-                        onDoubleClicked: computer.folder.openUrl(url)
+                        onClicked: {
+                            if (Settings.singleClick && !Clicks.tooSoon(Qt.styleHints.mouseDoubleClickInterval)) {
+                                Clicks.opened();
+                                computer.folder.openUrl(url);
+                            }
+                        }
+                        onDoubleClicked: {
+                            if (!Settings.singleClick) {
+                                computer.folder.openUrl(url);
+                            }
+                        }
+                        HoverHandler {
+                            enabled: Settings.singleClick
+                            cursorShape: Qt.PointingHandCursor
+                        }
                         Keys.onReturnPressed: computer.folder.openUrl(url)
                         Keys.onEnterPressed: computer.folder.openUrl(url)
 
@@ -215,8 +231,22 @@ FocusScope {
                             computer.view.keyboardUsed = false;
                             computer.forceActiveFocus();
                         }
-                        onClicked: computer.folder.select(index, 0)
-                        onDoubleClicked: computer.folder.activate(index)
+                        onClicked: {
+                            computer.folder.select(index, 0);
+                            if (Settings.singleClick && !Clicks.tooSoon(Qt.styleHints.mouseDoubleClickInterval)) {
+                                Clicks.opened();
+                                computer.folder.activate(index);
+                            }
+                        }
+                        onDoubleClicked: {
+                            if (!Settings.singleClick) {
+                                computer.folder.activate(index);
+                            }
+                        }
+                        HoverHandler {
+                            enabled: Settings.singleClick
+                            cursorShape: Qt.PointingHandCursor
+                        }
 
                         background: Rectangle {
                             radius: UI.Style.radiusMd

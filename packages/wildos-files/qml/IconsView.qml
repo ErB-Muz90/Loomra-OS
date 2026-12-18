@@ -79,7 +79,7 @@ FocusScope {
     Connections {
         target: icons.folder
         function onCurrentIndexChanged() {
-            if (icons.folder.currentIndex >= 0) {
+            if (icons.folder.currentIndex >= 0 && !icons.view.pointSelecting) {
                 grid.positionViewAtIndex(icons.folder.currentIndex, GridView.Contain);
             }
         }
@@ -193,6 +193,7 @@ FocusScope {
 
                 UI.Label {
                     id: tileName
+                    font.underline: tile.underlined
                     // The item shows the whole name itself (ItemBase).
                     tipWhenTruncated: false
                     visible: !tile.renaming
@@ -250,6 +251,7 @@ FocusScope {
 
                     UI.Label {
                         id: rowName
+                        font.underline: tile.underlined
                         // The item shows the whole name itself (ItemBase).
                         tipWhenTruncated: false
                         visible: !tile.renaming
@@ -311,6 +313,7 @@ FocusScope {
 
                     UI.Label {
                         id: driveName
+                        font.underline: tile.underlined
                         // The item shows the whole name itself (ItemBase).
                         tipWhenTruncated: false
                         width: parent.width

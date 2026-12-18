@@ -1,3 +1,11 @@
+wildos-desktop-view (0.1.33) trixie; urgency=medium
+
+  * Desktop icons follow Click items as follows: with single-click chosen,
+    one click opens an icon, resting the pointer selects it and its name is
+    underlined.
+
+ -- Wild OS Developers <dev@wildos.io>  Fri, 18 Dec 2026 14:16:08 +0000
+
 wildos-desktop-view (0.1.32) trixie; urgency=medium
 
   * Double clicking a .sh or .run installer on the desktop asks "Do you

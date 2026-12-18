@@ -1,3 +1,14 @@
+wildos-files (0.1.63) trixie; urgency=medium
+
+  * More > Click items as follows, from Windows' Folder Options: one click
+    opens a file or folder and resting the pointer on it selects it, with
+    names underlined on hover or always. Ctrl and Shift clicks still pick
+    several, and dragging and renaming work as before. Double-click stays
+    the default; the choice is KDE's own, so the desktop and open and save
+    windows follow it.
+
+ -- Wild OS Developers <dev@wildos.io>  Fri, 18 Dec 2026 14:16:08 +0000
+
 wildos-files (0.1.62) trixie; urgency=medium
 
   * Double clicking a .sh or .run installer, such as a GOG game's, asks

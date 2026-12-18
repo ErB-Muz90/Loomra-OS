@@ -22,6 +22,9 @@ Item {
         property bool additive: false
         property var before: []
 
+        // Pointing to select (ItemBase) waits while a box is drawn.
+        onPressedChanged: bg.view.backgroundPressed = pressed
+
         onPressed: m => {
             bg.view.keyboardUsed = false;
             bg.view.focusContent();

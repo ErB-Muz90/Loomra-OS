@@ -1,12 +1,15 @@
 import QtQuick
 import QtQuick.Effects
 import WildOS.UI as UI
+import "clicks.js" as Clicks
 
 // One icon as DesktopIcons.dc draws it: a 92px tile (at medium size) with
 // 8 4 6 padding, the 48px icon, 6px gap and a 12px white label carrying
 // the drawn shadow (0 1px 3px rgba(0,0,0,0.75), 0 0 10px rgba(0,0,0,0.35)).
 // Selected, the tile fills with the accent at 0.28 inside a 1px edge of
 // the accent text colour at 0.55, radius 10, as the design draws Glacier.
+// With Click items as follows set to single-click, one click opens,
+// resting the pointer selects and the name is underlined, as on Windows.
 Item {
     id: tile
 
@@ -130,6 +133,7 @@ Item {
                 maximumLineCount: tile.selected ? 6 : 2
                 elide: Text.ElideRight
                 textFormat: Text.PlainText
+                font.underline: DeskOps.singleClick && (DeskOps.underlineTitles === "always" || hover.containsMouse)
             }
 
             RenameField {
@@ -153,12 +157,26 @@ Item {
         hoverEnabled: true
         acceptedButtons: Qt.LeftButton | Qt.RightButton | Qt.MiddleButton
         enabled: !tile.renaming
-        cursorShape: Qt.ArrowCursor
+        cursorShape: DeskOps.singleClick ? Qt.PointingHandCursor : Qt.ArrowCursor
 
         property point pressPoint
         property bool deferSelect: false
+        property bool dragged: false
+        // Ctrl or Shift as the pointer last moved: pointing then leaves a
+        // selection being built alone.
+        property bool modifiersHeld: false
+
+        onContainsMouseChanged: {
+            if (containsMouse && DeskOps.singleClick) {
+                pointTimer.restart();
+            } else {
+                pointTimer.stop();
+            }
+        }
 
         onPressed: mouse => {
+            pointTimer.stop();
+            dragged = false;
             tile.view.takeFocus();
             tile.view.pointerUsed();
             pressPoint = Qt.point(mouse.x, mouse.y);
@@ -187,11 +205,13 @@ Item {
         }
 
         onPositionChanged: mouse => {
+            modifiersHeld = (mouse.modifiers & (Qt.ControlModifier | Qt.ShiftModifier)) !== 0;
             if (!(mouse.buttons & Qt.LeftButton) || tile.view.dragging) {
                 return;
             }
             if (Math.abs(mouse.x - pressPoint.x) + Math.abs(mouse.y - pressPoint.y) >= Qt.styleHints.startDragDistance) {
                 deferSelect = false;
+                dragged = true;
                 const p = mapToItem(tile.view, pressPoint.x, pressPoint.y);
                 tile.view.startDrag(tile, p);
             }
@@ -205,16 +225,39 @@ Item {
         }
 
         onClicked: mouse => {
-            if (mouse.button === Qt.RightButton) {
+            if (mouse.button === Qt.LeftButton) {
+                if (DeskOps.singleClick && !dragged && !(mouse.modifiers & (Qt.ControlModifier | Qt.ShiftModifier))
+                        && !Clicks.tooSoon(Qt.styleHints.mouseDoubleClickInterval)) {
+                    Clicks.opened();
+                    tile.view.model.selectOnly(tile.index);
+                    tile.view.openSelection();
+                }
+            } else if (mouse.button === Qt.RightButton) {
                 const p = mapToItem(tile.view, mouse.x, mouse.y);
                 tile.view.openItemMenu(p.x, p.y);
             }
         }
 
         onDoubleClicked: mouse => {
-            if (mouse.button === Qt.LeftButton && !(mouse.modifiers & (Qt.ControlModifier | Qt.ShiftModifier))) {
+            if (!DeskOps.singleClick && mouse.button === Qt.LeftButton && !(mouse.modifiers & (Qt.ControlModifier | Qt.ShiftModifier))) {
                 tile.view.openSelection();
             }
+        }
+    }
+
+    // Point to select: resting the pointer on an icon selects it alone,
+    // after Windows' hover time. Not while a name is being edited, a menu
+    // is open or a band is being drawn.
+    Timer {
+        id: pointTimer
+        interval: 400
+        onTriggered: {
+            const view = tile.view;
+            if (!DeskOps.singleClick || !hover.containsMouse || hover.pressed || hover.modifiersHeld || view.dragging
+                    || view.renameRow >= 0 || view.holdSelection || (tile.selected && view.model.selectedCount === 1)) {
+                return;
+            }
+            view.model.selectOnly(tile.index);
         }
     }
 

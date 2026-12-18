@@ -66,7 +66,7 @@ FocusScope {
         target: gallery.folder
         function onCurrentIndexChanged() {
             const at = layout.rowForItem(gallery.folder.currentIndex);
-            if (at >= 0) {
+            if (at >= 0 && !gallery.view.pointSelecting) {
                 list.positionViewAtIndex(at, ListView.Contain);
             }
         }

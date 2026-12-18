@@ -233,3 +233,33 @@ void InputDevices::setDoubleClickInterval(int milliseconds)
     announceMouseChange();
     Q_EMIT changed();
 }
+
+bool InputDevices::singleClick() const
+{
+    return freshConfig(QStringLiteral("kdeglobals"))->group(QStringLiteral("KDE")).readEntry("SingleClick", false);
+}
+
+void InputDevices::setSingleClick(bool on)
+{
+    KSharedConfigPtr config = freshConfig(QStringLiteral("kdeglobals"));
+    config->group(QStringLiteral("KDE")).writeEntry("SingleClick", on, KConfig::Notify);
+    config->sync();
+    // Running Qt apps reread SingleClick on the same notice as the
+    // double-click time.
+    announceMouseChange();
+    Q_EMIT changed();
+}
+
+QString InputDevices::underlineTitles() const
+{
+    const QString when = freshConfig(QStringLiteral("wildosfilesrc"))->group(QStringLiteral("View")).readEntry("UnderlineTitles", QStringLiteral("hover"));
+    return when == QLatin1String("always") ? when : QStringLiteral("hover");
+}
+
+void InputDevices::setUnderlineTitles(const QString &when)
+{
+    KSharedConfigPtr config = freshConfig(QStringLiteral("wildosfilesrc"));
+    config->group(QStringLiteral("View")).writeEntry("UnderlineTitles", when == QLatin1String("always") ? QStringLiteral("always") : QStringLiteral("hover"), KConfig::Notify);
+    config->sync();
+    Q_EMIT changed();
+}

@@ -40,7 +40,7 @@ FocusScope {
     Connections {
         target: content.folder
         function onCurrentIndexChanged() {
-            if (content.folder.currentIndex >= 0) {
+            if (content.folder.currentIndex >= 0 && !content.view.pointSelecting) {
                 list.positionViewAtIndex(content.folder.currentIndex, ListView.Contain);
             }
         }
@@ -163,6 +163,7 @@ FocusScope {
 
                 UI.Label {
                     id: rowName
+                    font.underline: row.underlined
                     // The item shows the whole name itself (ItemBase).
                     tipWhenTruncated: false
                     visible: !row.renaming

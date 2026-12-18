@@ -1,10 +1,12 @@
 import QtQuick
 import WildOS.Files
 import WildOS.UI as UI
+import "clicks.js" as Clicks
 
 // What a file or folder does under the pointer in either view: Windows
-// selection rules, open on double click, the context menu, middle click
-// for a new tab, dragging out and dropping into folders.
+// selection rules, open on double click (or one click, with pointing to
+// select, when Click items as follows says so), the context menu, middle
+// click for a new tab, dragging out and dropping into folders.
 Item {
     id: entry
 
@@ -37,6 +39,9 @@ Item {
     property Item nameLabel: null
     readonly property bool hovered: mouse.containsMouse
     readonly property bool highlighted: hovered || drop.containsDrag
+    // The views underline their name label with this, as Windows does for
+    // single-click items.
+    readonly property bool underlined: Settings.singleClick && !renaming && (Settings.underlineTitles === "always" || hovered)
     // Where the keyboard is, selected or not, once the keyboard has been
     // used: with Ctrl held the focus moves without changing the selection,
     // so it has to show on its own.
@@ -78,9 +83,27 @@ Item {
         enabled: !entry.renaming
         drag.target: entry.isDrive ? null : proxy
         drag.threshold: 8
+        cursorShape: Settings.singleClick ? Qt.PointingHandCursor : Qt.ArrowCursor
         property bool pendingSingle: false
+        property bool dragged: false
+        // Ctrl or Shift as the pointer last moved: pointing then leaves a
+        // selection being built alone.
+        property bool modifiersHeld: false
+
+        onPositionChanged: m => {
+            modifiersHeld = (m.modifiers & (Qt.ControlModifier | Qt.ShiftModifier)) !== 0;
+        }
+        onContainsMouseChanged: {
+            if (containsMouse && Settings.singleClick) {
+                pointTimer.restart();
+            } else {
+                pointTimer.stop();
+            }
+        }
 
         onPressed: m => {
+            pointTimer.stop();
+            dragged = false;
             entry.view.keyboardUsed = false;
             entry.view.focusContent();
             if (m.button === Qt.MiddleButton) {
@@ -112,7 +135,13 @@ Item {
             pendingSingle = false;
         }
         onClicked: m => {
-            if (m.button === Qt.MiddleButton) {
+            if (m.button === Qt.LeftButton) {
+                if (Settings.singleClick && !dragged && !(m.modifiers & (Qt.ControlModifier | Qt.ShiftModifier))
+                        && !Clicks.tooSoon(Qt.styleHints.mouseDoubleClickInterval)) {
+                    Clicks.opened();
+                    entry.view.folder.activate(entry.index);
+                }
+            } else if (m.button === Qt.MiddleButton) {
                 if (entry.isDir && !entry.isDrive) {
                     entry.view.newTab(entry.url, false);
                 }
@@ -121,9 +150,37 @@ Item {
             }
         }
         onDoubleClicked: m => {
-            if (m.button === Qt.LeftButton && !(m.modifiers & (Qt.ControlModifier | Qt.ShiftModifier))) {
+            if (!Settings.singleClick && m.button === Qt.LeftButton && !(m.modifiers & (Qt.ControlModifier | Qt.ShiftModifier))) {
                 entry.view.folder.activate(entry.index);
             }
+        }
+    }
+
+    Connections {
+        target: mouse.drag
+        function onActiveChanged() {
+            if (mouse.drag.active) {
+                mouse.dragged = true;
+            }
+        }
+    }
+
+    // Point to select: resting the pointer on an item selects it alone,
+    // after Windows' hover time. Not while a name is being edited, a menu
+    // is open (so moving to it never changes what it acts on) or a box is
+    // being drawn.
+    Timer {
+        id: pointTimer
+        interval: 400
+        onTriggered: {
+            const view = entry.view;
+            if (!Settings.singleClick || !mouse.containsMouse || mouse.pressed || mouse.modifiersHeld || (entry.selected && view.folder.selectedCount === 1)
+                    || view.renamingItem || view.menuOpen || view.backgroundPressed) {
+                return;
+            }
+            view.pointSelecting = true;
+            view.folder.select(entry.index, 0);
+            view.pointSelecting = false;
         }
     }
 

@@ -4,7 +4,8 @@ import WildOS.Settings
 import WildOS.UI as UI
 
 // Mouse, after Windows 11: primary button, pointer speed, double-click
-// speed and scrolling, for every mouse at once. The primary button is one
+// speed, opening items with one click or two, and scrolling, for every
+// mouse at once. The primary button is one
 // choice for every mouse and touchpad, there now or plugged in later, so
 // it shows with no mouse as well. KWin applies each change straight away.
 PageScroll {
@@ -92,6 +93,51 @@ PageScroll {
                     stepSize: 50
                     value: 1100 - InputDevices.doubleClickInterval
                     onMoved: InputDevices.setDoubleClickInterval(1100 - value)
+                }
+            }
+        }
+    }
+
+    // Click items as follows, from Windows' Folder Options. It is shown
+    // without a mouse too, as touchpad clicks follow it. Files has the same
+    // choice in its More menu.
+    SectionTitle {
+        Layout.fillWidth: true
+        text: qsTr("Files and folders")
+    }
+
+    UI.Card {
+        Layout.fillWidth: true
+
+        Column {
+            width: parent.width
+
+            UI.SettingRow {
+                iconName: "pointer"
+                title: qsTr("Click items as follows")
+                description: qsTr("For Files, the desktop and the open and save windows of every app")
+
+                UI.ComboBox {
+                    anchors.verticalCenter: parent.verticalCenter
+                    Accessible.name: qsTr("Click items as follows")
+                    model: [{ value: false, text: qsTr("Double-click to open an item") }, { value: true, text: qsTr("Single-click to open an item") }]
+                    readonly property var choice: InputDevices.singleClick
+                    currentIndex: model ? model.findIndex(o => o.value === choice) : -1
+                    onActivated: index => InputDevices.setSingleClick(model[index].value)
+                }
+            }
+
+            UI.SettingRow {
+                visible: InputDevices.singleClick
+                title: qsTr("Underline icon titles")
+
+                UI.ComboBox {
+                    anchors.verticalCenter: parent.verticalCenter
+                    Accessible.name: qsTr("Underline icon titles")
+                    model: [{ value: "hover", text: qsTr("Only when I point at them") }, { value: "always", text: qsTr("Always") }]
+                    readonly property var choice: InputDevices.underlineTitles
+                    currentIndex: model ? model.findIndex(o => o.value === choice) : -1
+                    onActivated: index => InputDevices.setUnderlineTitles(model[index].value)
                 }
             }
         }
