@@ -88,12 +88,14 @@ class Speaker:
 
     def speak(self, text, name, rate):
         voice, lang = voices[name][0], voices[name][1].lower()
+        # -100 is silent and 100 full, in a straight line between, as
+        # eSpeak NG's module and the apps that set a volume take it.
         volume = max(-100, min(100, int(settings['volume'] if settings['volume'] is not None else 100)))
         self.next_id += 1
         rid = self.next_id
         worker = self._worker()
         request = {'id': rid, 'text': text, 'voice': voice, 'lang': lang,
-                   'speed': 2 ** (rate / 100), 'volume': 1.0 if volume >= 0 else (100 + volume) / 100}
+                   'speed': 2 ** (rate / 100), 'volume': (100 + volume) / 200}
         worker.stdin.write((json.dumps(request) + '\n').encode())
         worker.stdin.flush()
         stop = threading.Event()

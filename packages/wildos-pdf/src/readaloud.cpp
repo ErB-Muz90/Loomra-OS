@@ -5,7 +5,10 @@
 #include <QFile>
 #include <QPointer>
 #include <QRegularExpression>
+#include <QSettings>
 
+#include <algorithm>
+#include <cmath>
 #include <cstdlib>
 
 
@@ -70,6 +73,13 @@ ReadAloud::ReadAloud(QObject *parent)
     self = this;
     // Another file opened in this window: what was being read is gone.
     QObject::connect(PdfDocument::instance(), &PdfDocument::loadedChanged, this, &ReadAloud::close);
+    m_volume = std::clamp(QSettings().value(QStringLiteral("readAloud/volume"), 100).toInt(), 0, 100);
+    // A voice takes its volume when a piece starts, so the piece being read
+    // is started again once the slider has stopped moving, rather than at
+    // every step of a drag.
+    m_volumeSettled.setSingleShot(true);
+    m_volumeSettled.setInterval(350);
+    QObject::connect(&m_volumeSettled, &QTimer::timeout, this, &ReadAloud::respeak);
 }
 
 ReadAloud::~ReadAloud()
@@ -115,6 +125,45 @@ QRectF ReadAloud::area() const
         out = out.united(toRect(r));
     }
     return out;
+}
+
+int ReadAloud::volume() const
+{
+    return m_volume;
+}
+
+void ReadAloud::setVolume(int volume)
+{
+    volume = std::clamp(volume, 0, 100);
+    if (volume == m_volume) {
+        return;
+    }
+    m_volume = volume;
+    QSettings().setValue(QStringLiteral("readAloud/volume"), m_volume);
+    Q_EMIT volumeChanged();
+    if (m_speech) {
+        spd_set_volume(m_speech, speechVolume());
+    }
+    if (m_message != 0) {
+        m_volumeSettled.start();
+    }
+}
+
+int ReadAloud::speechVolume() const
+{
+    // Speech Dispatcher's -100 to 100 is a straight scale of loudness, so
+    // the slider goes through a cube, as Plasma's volume sliders do, for
+    // its middle to sound like the middle.
+    const double gain = std::pow(m_volume / 100.0, 3);
+    return int(std::lround(gain * 200 - 100));
+}
+
+void ReadAloud::respeak()
+{
+    if (m_playing && m_message != 0) {
+        cancel();
+        speak();
+    }
 }
 
 void ReadAloud::readFrom(int page, const QPointF &point)
@@ -376,6 +425,7 @@ bool ReadAloud::openSpeech()
         return false;
     }
     m_spokenLanguage.clear();
+    spd_set_volume(m_speech, speechVolume());
     m_speech->callback_end = onEnd;
     m_speech->callback_cancel = onEnd;
     spd_set_notification_on(m_speech, SPD_END);

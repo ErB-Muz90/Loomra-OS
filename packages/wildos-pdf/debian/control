@@ -35,6 +35,7 @@ Depends:
  fonts-dancingscript,
  fonts-liberation,
  speech-dispatcher,
+Breaks: wildos-speech (<< 0.1.3)
 Description: Wild OS PDF
  PDF reads, fills in and signs PDF files, on Poppler, the engine Okular and
  Evince draw with. Highlight text, draw and type on pages, fill in

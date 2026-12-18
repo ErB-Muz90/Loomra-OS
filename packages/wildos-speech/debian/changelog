@@ -1,3 +1,11 @@
+wildos-speech (0.1.3) trixie; urgency=medium
+
+  * Natural voices follow the volume an app sets for its speech the same
+    way eSpeak NG voices do, so an app's own volume slider works across
+    its whole range.
+
+ -- Wild OS Developers <dev@wildos.io>  Fri, 18 Dec 2026 19:06:14 +0000
+
 wildos-speech (0.1.2) trixie; urgency=medium
 
   * Speaks in the voice and at the speed picked in Settings > Accessibility >

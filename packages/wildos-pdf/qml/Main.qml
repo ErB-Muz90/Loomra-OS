@@ -833,6 +833,7 @@ UI.AppWindow {
                 // Read aloud's bar, at the top in the middle as in Edge, or
                 // under the find bar where the window is too narrow for both.
                 ReadBar {
+                    maximumWidth: parent.width - 24
                     anchors.horizontalCenter: parent.horizontalCenter
                     anchors.top: parent.top
                     anchors.topMargin: findBar.visible && (parent.width + width) / 2 > findBar.x - 8 ? findBar.height + 20 : 12

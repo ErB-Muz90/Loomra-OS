@@ -4,6 +4,7 @@
 #include <QPointF>
 #include <QQmlEngine>
 #include <QRectF>
+#include <QTimer>
 #include <QVariant>
 
 #include <libspeechd.h>
@@ -32,6 +33,9 @@ class ReadAloud : public QObject
     Q_PROPERTY(int page READ page NOTIFY pieceChanged)
     Q_PROPERTY(QVariantList rects READ rects NOTIFY pieceChanged)
     Q_PROPERTY(QRectF area READ area NOTIFY pieceChanged)
+    // How loud the reading is, 0 to 100, for this app's speech alone, as
+    // Edge's Read aloud has its own. Kept for next time.
+    Q_PROPERTY(int volume READ volume WRITE setVolume NOTIFY volumeChanged)
 
 public:
     static ReadAloud *create(QQmlEngine *, QJSEngine *);
@@ -42,6 +46,8 @@ public:
     int page() const;
     QVariantList rects() const;
     QRectF area() const;
+    int volume() const;
+    void setVolume(int volume);
 
     // From the word nearest a point on a page to the end of the document.
     Q_INVOKABLE void readFrom(int page, const QPointF &point);
@@ -62,6 +68,7 @@ Q_SIGNALS:
     void activeChanged();
     void playingChanged();
     void pieceChanged();
+    void volumeChanged();
     // There is no text from where reading was asked to start: a scanned
     // PDF is pictures of its pages.
     void nothingToRead();
@@ -91,6 +98,10 @@ private:
     void cancel();
     // The language to read the piece in, for Speech Dispatcher.
     QString languageOf(const QString &text);
+    // The volume as Speech Dispatcher takes it, -100 to 100.
+    int speechVolume() const;
+    // Says the piece being read again at the new volume.
+    void respeak();
     bool openSpeech();
     void closeSpeech();
     void clear();
@@ -110,4 +121,6 @@ private:
     QString m_languageOfPath;
     LangDetect::Locale m_documentLocale;
     QString m_spokenLanguage;
+    int m_volume = 100;
+    QTimer m_volumeSettled;
 };
