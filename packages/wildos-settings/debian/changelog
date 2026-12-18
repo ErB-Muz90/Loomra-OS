@@ -1,3 +1,12 @@
+wildos-settings (0.1.241) trixie; urgency=medium
+
+  * Settings > Updates no longer says an app update is waiting in the Store
+    when the Store has nothing to update. It counted apps installed for
+    everyone and apps the Store doesn't list, which the Store can't update
+    (#261).
+
+ -- Wild OS Developers <dev@wildos.io>  Fri, 18 Dec 2026 08:25:57 +0000
+
 wildos-settings (0.1.240) trixie; urgency=medium
 
   * Screen lock, Notifications (quiet hours and the automatic rules),

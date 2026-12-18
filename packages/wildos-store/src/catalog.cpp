@@ -521,6 +521,13 @@ QString snapshotPath()
     return QStandardPaths::writableLocation(QStandardPaths::GenericCacheLocation) + QStringLiteral("/wildos-store/catalogue.bin");
 }
 
+// Read by wildos-settings (System::refreshAppUpdates), which keeps the same
+// path.
+QString flatpakAppsPath()
+{
+    return QStandardPaths::writableLocation(QStandardPaths::GenericCacheLocation) + QStringLiteral("/wildos-store/flatpak-apps");
+}
+
 template<typename Work, typename Then>
 void runAsync(QObject *context, Work work, Then then)
 {
@@ -1103,6 +1110,23 @@ void Catalog::saveSnapshot()
         QSaveFile file(path);
         if (file.open(QIODevice::WriteOnly) && file.write(bytes) == bytes.size() && file.commit()) {
             qCInfo(lcStore) << "timing: snapshot saved," << bytes.size() << "bytes in" << storeClock() - began << "ms";
+        }
+
+        // Settings > Updates counts app updates without opening the Store, and
+        // must only count apps the Store lists, or it points at an update the
+        // Store can't show.
+        QStringList ids;
+        for (const Record &r : saved.records) {
+            if (!r.flatpakId.isEmpty()) {
+                ids << r.flatpakId;
+            }
+        }
+        ids.sort();
+        ids.removeDuplicates();
+        QSaveFile list(flatpakAppsPath());
+        if (list.open(QIODevice::WriteOnly)) {
+            list.write(ids.join(QLatin1Char('\n')).toUtf8() + '\n');
+            list.commit();
         }
     });
 }

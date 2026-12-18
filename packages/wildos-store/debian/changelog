@@ -1,3 +1,10 @@
+wildos-store (0.1.42) trixie; urgency=medium
+
+  * Writes down which Flatpak apps its catalogue lists, so Settings >
+    Updates only counts app updates the Store can show (#261).
+
+ -- Wild OS Developers <dev@wildos.io>  Fri, 18 Dec 2026 08:25:57 +0000
+
 wildos-store (0.1.41) trixie; urgency=medium
 
   * An app on the PC both as the Wild OS version and from Flathub (KeePassXC

@@ -2157,7 +2157,10 @@ void System::setUpdateSchedule(const QStringList &request)
 
 // Apps from the Store are Flatpaks, which update there rather than with the
 // system updates. The count comes from the summaries Flatpak already has, so
-// checking costs no download.
+// checking costs no download. It must match the Store's own Updates list, so
+// it only counts what the Store can show and update: apps installed for this
+// person (the Store doesn't update ones installed for everyone), and only
+// apps its catalogue lists, which it writes down each time it builds one.
 void System::refreshAppUpdates()
 {
     if (!hasProgram(QStringLiteral("flatpak"))) {
@@ -2169,11 +2172,23 @@ void System::refreshAppUpdates()
         if (status != QProcess::NormalExit || code != 0) {
             return;
         }
+        QSet<QString> listed;
+        bool haveList = false;
+        QFile file(QStandardPaths::writableLocation(QStandardPaths::GenericCacheLocation) + QStringLiteral("/wildos-store/flatpak-apps"));
+        if (file.open(QIODevice::ReadOnly)) {
+            haveList = true;
+            for (const QByteArray &line : file.readAll().split('\n')) {
+                const QString id = QString::fromUtf8(line).trimmed();
+                if (!id.isEmpty()) {
+                    listed.insert(id);
+                }
+            }
+        }
         const auto lines = QString::fromUtf8(process->readAllStandardOutput()).split(QLatin1Char('\n'), Qt::SkipEmptyParts);
         QSet<QString> apps;
         for (const QString &line : lines) {
             const QString id = line.trimmed();
-            if (!id.isEmpty()) {
+            if (!id.isEmpty() && (!haveList || listed.contains(id))) {
                 apps.insert(id);
             }
         }
@@ -2181,7 +2196,8 @@ void System::refreshAppUpdates()
         Q_EMIT appUpdatesChanged();
     });
     process->start(QStringLiteral("flatpak"),
-                   {QStringLiteral("remote-ls"), QStringLiteral("--updates"), QStringLiteral("--cached"), QStringLiteral("--app"), QStringLiteral("--columns=application")});
+                   {QStringLiteral("remote-ls"), QStringLiteral("--user"), QStringLiteral("--updates"), QStringLiteral("--cached"), QStringLiteral("--app"),
+                    QStringLiteral("--columns=application")});
 }
 
 QString System::storeApp() const
