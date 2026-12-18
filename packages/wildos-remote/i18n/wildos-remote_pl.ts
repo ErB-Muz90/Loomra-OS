@@ -1920,6 +1920,14 @@
             <source>Settings</source>
             <translation>Ustawienia</translation>
         </message>
+        <message>
+            <source>Close navigation</source>
+            <translation>Zamknij nawigację</translation>
+        </message>
+        <message>
+            <source>Open navigation</source>
+            <translation>Otwórz nawigację</translation>
+        </message>
     </context>
     <context>
         <name>SignInDialog</name>

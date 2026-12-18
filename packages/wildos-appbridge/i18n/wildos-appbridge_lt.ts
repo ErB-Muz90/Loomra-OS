@@ -357,106 +357,106 @@
         <name>RunFile</name>
         <message>
             <source>%1 can't be read. It may belong to another account, or the drive it's on may be gone.</source>
-            <translation type="unfinished" />
+            <translation>Failo %1 nepavyksta perskaityti. Galbūt jis priklauso kitai paskyrai arba diskas, kuriame jis yra, nebeprijungtas.</translation>
         </message>
         <message>
             <source>%1 isn't a program or a script, so there's nothing to run.</source>
-            <translation type="unfinished" />
+            <translation>%1 nėra programa ar scenarijus, todėl nėra ką paleisti.</translation>
         </message>
         <message>
             <source>%1 is made for a different type of processor, so it can't run on this PC. Download the version marked x86_64 or amd64 instead.</source>
-            <translation type="unfinished">%1 sukurta kitokio tipo procesoriui, todėl šiame kompiuteryje negali veikti. Vietoj jos atsisiųskite versiją, pažymėtą x86_64 arba amd64.</translation>
+            <translation>%1 sukurta kitokio tipo procesoriui, todėl šiame kompiuteryje negali veikti. Vietoj jos atsisiųskite versiją, pažymėtą x86_64 arba amd64.</translation>
         </message>
         <message>
             <source>This PC is set up so programs can't run from your Home folder, as a security setting. Wild OS won't work round it. Install apps from the Store, or ask whoever manages this PC.</source>
-            <translation type="unfinished" />
+            <translation>Šis kompiuteris nustatytas taip, kad programos negalėtų veikti iš jūsų namų aplanko. Tai saugos nustatymas, ir Wild OS jo neapeis. Įdiekite programas iš Store arba kreipkitės į šio kompiuterio administratorių.</translation>
         </message>
         <message>
             <source>Programs can't run from the drive %1 is on. Copy it to a folder in Home, such as Downloads, and open it from there.</source>
-            <translation type="unfinished" />
+            <translation>Programos negali veikti iš disko, kuriame yra %1. Nukopijuokite ją į aplanką savo namų aplanke, pvz., Atsisiuntimai, ir atidarykite iš ten.</translation>
         </message>
         <message>
             <source>%1 needs %2, which isn't on this PC.</source>
-            <translation type="unfinished" />
+            <translation>%1 reikia %2, bet jo šiame kompiuteryje nėra.</translation>
         </message>
         <message>
             <source>%1 can't run from here. Copy it to a folder in Home, such as Downloads, and try again.</source>
-            <translation type="unfinished">%1 negali veikti iš čia. Nukopijuokite ją į aplanką savo namų aplanke, pvz., Atsisiuntimai, ir bandykite dar kartą.</translation>
+            <translation>%1 negali veikti iš čia. Nukopijuokite ją į aplanką savo namų aplanke, pvz., Atsisiuntimai, ir bandykite dar kartą.</translation>
         </message>
         <message>
             <source>%1 didn't start.</source>
-            <translation type="unfinished" />
+            <translation>%1 nepasileido.</translation>
         </message>
         <message>
             <source>Finished. Press Enter to close this window.</source>
-            <translation type="unfinished" />
+            <translation>Baigta. Paspauskite Enter, kad uždarytumėte šį langą.</translation>
         </message>
         <message>
             <source>It stopped with an error (code %1). Press Enter to close this window.</source>
-            <translation type="unfinished" />
+            <translation>Sustojo dėl klaidos (kodas %1). Paspauskite Enter, kad uždarytumėte šį langą.</translation>
         </message>
         <message>
             <source>Terminal didn't open, so %1 can't run.</source>
-            <translation type="unfinished" />
+            <translation>Terminal neatsidarė, todėl %1 negali būti paleista.</translation>
         </message>
     </context>
     <context>
         <name>RunWindow</name>
         <message>
             <source>Do you want to run this file?</source>
-            <translation type="unfinished" />
+            <translation>Ar norite paleisti šį failą?</translation>
         </message>
         <message>
             <source>This file can't run</source>
-            <translation type="unfinished" />
+            <translation>Šio failo paleisti negalima</translation>
         </message>
         <message>
             <source>This is a Linux installer that didn't come from the Store, and nothing has checked it.</source>
-            <translation type="unfinished" />
+            <translation>Tai Linux diegimo programa, gauta ne iš Store, ir niekas jos nepatikrino.</translation>
         </message>
         <message>
             <source>This is a script that didn't come from the Store, and nothing has checked it.</source>
-            <translation type="unfinished" />
+            <translation>Tai scenarijus, gautas ne iš Store, ir niekas jo nepatikrino.</translation>
         </message>
         <message>
             <source>This is a Linux program that didn't come from the Store, and nothing has checked it.</source>
-            <translation type="unfinished" />
+            <translation>Tai Linux programa, gauta ne iš Store, ir niekas jos nepatikrino.</translation>
         </message>
         <message>
             <source>Once it runs, it can open, change or delete anything in your account. Only run it if you trust where it came from.</source>
-            <translation type="unfinished" />
+            <translation>Paleista ji gali atidaryti, keisti arba naikinti bet ką jūsų paskyroje. Paleiskite ją tik tada, jei pasitikite jos šaltiniu.</translation>
         </message>
         <message>
             <source>Downloaded from %1</source>
-            <translation type="unfinished" />
+            <translation>Atsisiųsta iš %1</translation>
         </message>
         <message>
             <source>Only run files you trust</source>
-            <translation type="unfinished" />
+            <translation>Paleiskite tik tuos failus, kuriais pasitikite</translation>
         </message>
         <message>
             <source>Opens in Terminal</source>
-            <translation type="unfinished" />
+            <translation>Atidaroma programoje Terminal</translation>
         </message>
         <message>
             <source>Runs as you</source>
-            <translation type="unfinished" />
+            <translation>Veikia jūsų vardu</translation>
         </message>
         <message>
             <source>Answer its questions there. A setup window, if it has one, opens on top.</source>
-            <translation type="unfinished" />
+            <translation>Atsakykite ten į jos klausimus. Sąrankos langas, jei jis yra, atsidarys viršuje.</translation>
         </message>
         <message>
             <source>With the same access to your files as you</source>
-            <translation type="unfinished" />
+            <translation>Su tokia pačia prieiga prie jūsų failų kaip jūsų</translation>
         </message>
         <message>
             <source>Edit it instead</source>
-            <translation type="unfinished" />
+            <translation>Verčiau redaguoti</translation>
         </message>
         <message>
             <source>Run</source>
-            <translation type="unfinished" />
+            <translation>Paleisti</translation>
         </message>
     </context>
 </TS>

@@ -3574,7 +3574,7 @@
         </message>
         <message>
             <source>The start-up menu could not be updated, so nothing changes at the next restart. What went wrong is in /var/log/wildos/32bit.log.</source>
-            <translation type="unfinished" />
+            <translation>Meniul de pornire nu a putut fi actualizat, deci nu se schimbă nimic la următoarea repornire. Detaliile erorii sunt în /var/log/wildos/32bit.log.</translation>
         </message>
     </context>
     <context>
@@ -3748,11 +3748,11 @@
         </message>
         <message>
             <source>Show seconds in the clock</source>
-            <translation type="unfinished">Afișare secunde în ceas</translation>
+            <translation>Afișare secunde în ceas</translation>
         </message>
         <message>
             <source>In the taskbar clock</source>
-            <translation type="unfinished" />
+            <translation>În ceasul de pe bara de activități</translation>
         </message>
     </context>
     <context>
@@ -4508,11 +4508,11 @@
         </message>
         <message>
             <source>Its driver is installed and starts after a restart.</source>
-            <translation type="unfinished" />
+            <translation>Driverul lui este instalat și pornește după o repornire.</translation>
         </message>
         <message>
             <source>Linux has no driver for it. Wild OS can download one, with the camera's own software from Apple.</source>
-            <translation type="unfinished" />
+            <translation>Linux nu are driver pentru el. Wild OS poate descărca unul, împreună cu software-ul propriu al camerei de la Apple.</translation>
         </message>
     </context>
     <context>
@@ -4975,78 +4975,78 @@
         <name>FaceTimeCamera</name>
         <message>
             <source>Waiting for your password</source>
-            <translation type="unfinished" />
+            <translation>Se așteaptă parola dvs.</translation>
         </message>
         <message>
             <source>Nothing was changed because the password was not given.</source>
-            <translation type="unfinished" />
+            <translation>Nu s-a modificat nimic deoarece parola nu a fost furnizată.</translation>
         </message>
         <message>
             <source>The driver could not be set up on this PC, so nothing was changed.</source>
-            <translation type="unfinished">Driverul nu a putut fi configurat pe acest PC, deci nu s-a modificat nimic.</translation>
+            <translation>Driverul nu a putut fi configurat pe acest PC, deci nu s-a modificat nimic.</translation>
         </message>
         <message>
             <source>The camera's software could not be downloaded from Apple, so nothing was changed. Check the internet connection and try again.</source>
-            <translation type="unfinished" />
+            <translation>Software-ul camerei nu a putut fi descărcat de la Apple, deci nu s-a modificat nimic. Verificați conexiunea la internet și încercați din nou.</translation>
         </message>
         <message>
             <source>The driver could not be removed. Try again.</source>
-            <translation type="unfinished">Driverul nu a putut fi eliminat. Încercați din nou.</translation>
+            <translation>Driverul nu a putut fi eliminat. Încercați din nou.</translation>
         </message>
         <message>
             <source>The driver could not be downloaded. Check the internet connection and try again.</source>
-            <translation type="unfinished">Driverul nu a putut fi descărcat. Verificați conexiunea la internet și încercați din nou.</translation>
+            <translation>Driverul nu a putut fi descărcat. Verificați conexiunea la internet și încercați din nou.</translation>
         </message>
     </context>
     <context>
         <name>FaceTimeCameraCard</name>
         <message>
             <source>FaceTime HD camera</source>
-            <translation type="unfinished" />
+            <translation>Cameră FaceTime HD</translation>
         </message>
         <message>
             <source>This takes a minute or two.</source>
-            <translation type="unfinished">Durează un minut sau două.</translation>
+            <translation>Durează un minut sau două.</translation>
         </message>
         <message>
             <source>Try again</source>
-            <translation type="unfinished">Încercați din nou</translation>
+            <translation>Încercați din nou</translation>
         </message>
         <message>
             <source>One more step at the next restart</source>
-            <translation type="unfinished">Încă un pas la următoarea repornire</translation>
+            <translation>Încă un pas la următoarea repornire</translation>
         </message>
         <message>
             <source>Secure Boot is on, so your Mac needs to trust the key that signed the camera's driver. When it restarts, a blue screen appears before Wild OS. Press a key to continue, then choose Enroll MOK, Continue and Yes, type this code and press Enter, then choose Reboot.</source>
-            <translation type="unfinished" />
+            <translation>Boot securizat este activat, deci Mac-ul dvs. trebuie să aibă încredere în cheia care a semnat driverul camerei. La repornire apare un ecran albastru înainte de Wild OS. Apăsați o tastă pentru a continua, apoi alegeți Enroll MOK, Continue și Yes, tastați acest cod și apăsați Enter, apoi alegeți Reboot.</translation>
         </message>
         <message>
             <source>Nothing appears on screen as you type it. If the blue screen goes by, the camera stays off until the key is enrolled. Remove the driver and get it again from here for a new code.</source>
-            <translation type="unfinished" />
+            <translation>Nimic nu apare pe ecran pe măsură ce îl tastați. Dacă ecranul albastru trece, camera rămâne oprită până când cheia este înregistrată. Eliminați driverul și obțineți-l din nou de aici pentru un cod nou.</translation>
         </message>
         <message>
             <source>Restart to finish</source>
-            <translation type="unfinished" />
+            <translation>Reporniți pentru a finaliza</translation>
         </message>
         <message>
             <source>The camera starts after the restart.</source>
-            <translation type="unfinished" />
+            <translation>Camera pornește după repornire.</translation>
         </message>
         <message>
             <source>Restart now</source>
-            <translation type="unfinished">Repornire acum</translation>
+            <translation>Repornire acum</translation>
         </message>
         <message>
             <source>Ready. Your apps can use the camera now.</source>
-            <translation type="unfinished" />
+            <translation>Gata. Aplicațiile pot folosi acum camera.</translation>
         </message>
         <message>
             <source>Driver installed, but the camera didn't start. Restart your Mac to try again.</source>
-            <translation type="unfinished" />
+            <translation>Driverul este instalat, dar camera nu a pornit. Reporniți Mac-ul pentru a încerca din nou.</translation>
         </message>
         <message>
             <source>Remove driver</source>
-            <translation type="unfinished">Eliminare driver</translation>
+            <translation>Eliminare driver</translation>
         </message>
     </context>
     <context>
@@ -7144,11 +7144,11 @@
         </message>
         <message>
             <source>The package manager stopped before changing anything. Show details has what it said.</source>
-            <translation type="unfinished" />
+            <translation>Managerul de pachete s-a oprit înainte de a modifica ceva. Ce a raportat găsiți la Afișare detalii.</translation>
         </message>
         <message>
             <source>The package manager stopped before changing anything. It said: %1</source>
-            <translation type="unfinished" />
+            <translation>Managerul de pachete s-a oprit înainte de a modifica ceva. A raportat: %1</translation>
         </message>
     </context>
     <context>
@@ -10913,35 +10913,35 @@
         </message>
         <message>
             <source>Files and folders</source>
-            <translation type="unfinished">Fișiere și foldere</translation>
+            <translation>Fișiere și foldere</translation>
         </message>
         <message>
             <source>Click items as follows</source>
-            <translation type="unfinished" />
+            <translation>Faceți clic pe elemente după cum urmează</translation>
         </message>
         <message>
             <source>For Files, the desktop and the open and save windows of every app</source>
-            <translation type="unfinished" />
+            <translation>Pentru Fișiere, desktop și ferestrele de deschidere și salvare ale tuturor aplicațiilor</translation>
         </message>
         <message>
             <source>Double-click to open an item</source>
-            <translation type="unfinished" />
+            <translation>Dublu clic pentru deschiderea unui element</translation>
         </message>
         <message>
             <source>Single-click to open an item</source>
-            <translation type="unfinished" />
+            <translation>Un singur clic pentru deschiderea unui element</translation>
         </message>
         <message>
             <source>Underline icon titles</source>
-            <translation type="unfinished" />
+            <translation>Subliniere titluri pictograme</translation>
         </message>
         <message>
             <source>Only when I point at them</source>
-            <translation type="unfinished" />
+            <translation>Doar când le indic</translation>
         </message>
         <message>
             <source>Always</source>
-            <translation type="unfinished" />
+            <translation>Întotdeauna</translation>
         </message>
     </context>
     <context>
@@ -11092,47 +11092,47 @@
         </message>
         <message>
             <source>Corners and edges do nothing while the app in front fills the screen</source>
-            <translation type="unfinished" />
+            <translation>Colțurile și marginile nu fac nimic cât timp aplicația din față umple ecranul</translation>
         </message>
         <message>
             <source>How long the pointer rests in a corner, or pushes against an edge, before it acts</source>
-            <translation type="unfinished" />
+            <translation>Cât timp stă cursorul într-un colț sau împinge o margine înainte să acționeze</translation>
         </message>
         <message>
             <source>Every corner and edge does nothing until you choose</source>
-            <translation type="unfinished" />
+            <translation>Niciun colț și nicio margine nu fac nimic până nu alegeți</translation>
         </message>
         <message>
             <source>Hot edges</source>
-            <translation type="unfinished" />
+            <translation>Margini active</translation>
         </message>
         <message>
             <source>Top edge</source>
-            <translation type="unfinished" />
+            <translation>Marginea de sus</translation>
         </message>
         <message>
             <source>Bottom edge</source>
-            <translation type="unfinished" />
+            <translation>Marginea de jos</translation>
         </message>
         <message>
             <source>Left edge</source>
-            <translation type="unfinished" />
+            <translation>Marginea din stânga</translation>
         </message>
         <message>
             <source>Right edge</source>
-            <translation type="unfinished" />
+            <translation>Marginea din dreapta</translation>
         </message>
         <message>
             <source>Push the pointer against the middle of the edge</source>
-            <translation type="unfinished" />
+            <translation>Împingeți cursorul spre mijlocul marginii</translation>
         </message>
         <message>
             <source>Hold</source>
-            <translation type="unfinished">Țineți apăsat</translation>
+            <translation>Țineți apăsat</translation>
         </message>
         <message>
             <source>%1, key to hold</source>
-            <translation type="unfinished">%1, tastă de ținut apăsată</translation>
+            <translation>%1, tastă de ținut apăsată</translation>
         </message>
     </context>
     <context>
@@ -19588,23 +19588,23 @@
         </message>
         <message>
             <source>5.1 surround</source>
-            <translation type="unfinished" />
+            <translation>Surround 5.1</translation>
         </message>
         <message>
             <source>7.1 surround</source>
-            <translation type="unfinished" />
+            <translation>Surround 7.1</translation>
         </message>
         <message>
             <source>Stereo</source>
-            <translation type="unfinished" />
+            <translation>Stereo</translation>
         </message>
         <message>
             <source>Speaker setup</source>
-            <translation type="unfinished" />
+            <translation>Configurare difuzoare</translation>
         </message>
         <message>
             <source>The speakers this output plays to. A home cinema receiver or a TV with surround can take 5.1 or 7.1.</source>
-            <translation type="unfinished" />
+            <translation>Difuzoarele pe care redă această ieșire. Un receiver home cinema sau un televizor cu surround acceptă 5.1 sau 7.1.</translation>
         </message>
     </context>
     <context>
@@ -20028,7 +20028,7 @@
         </message>
         <message>
             <source>Not on yet: the start-up menu could not be updated, so restarting won't finish it. Turn it off and on again to try again. What went wrong is in /var/log/wildos/32bit.log.</source>
-            <translation type="unfinished" />
+            <translation>Încă nu este activat: meniul de pornire nu a putut fi actualizat, deci repornirea nu va finaliza activarea. Dezactivați și activați din nou pentru a reîncerca. Detaliile erorii sunt în /var/log/wildos/32bit.log.</translation>
         </message>
     </context>
     <context>
@@ -20825,15 +20825,15 @@
         </message>
         <message>
             <source>Start</source>
-            <translation type="unfinished" />
+            <translation>Start</translation>
         </message>
         <message>
             <source>Let me resize Start</source>
-            <translation type="unfinished" />
+            <translation>Permiteți-mi să redimensionez Start</translation>
         </message>
         <message>
             <source>Drag Start's top or side edge to fit more pinned apps. Off, its edges stay put and Start keeps the size it has</source>
-            <translation type="unfinished" />
+            <translation>Trageți marginea de sus sau laterală a meniului Start pentru a încăpea mai multe aplicații fixate. Dezactivat, marginile rămân pe loc și Start își păstrează dimensiunea</translation>
         </message>
     </context>
     <context>
@@ -21393,23 +21393,23 @@
         </message>
         <message>
             <source>Tap</source>
-            <translation type="unfinished" />
+            <translation>Atingere</translation>
         </message>
         <message>
             <source>Opens quick settings. Works when tapping to click is on, and takes the place of the middle click</source>
-            <translation type="unfinished" />
+            <translation>Deschide setările rapide. Funcționează când atingerea pentru clic este activată și ține locul clicului din mijloc</translation>
         </message>
         <message>
             <source>Opens notifications and the calendar</source>
-            <translation type="unfinished" />
+            <translation>Deschide notificările și calendarul</translation>
         </message>
         <message>
             <source>Three-finger tap</source>
-            <translation type="unfinished" />
+            <translation>Atingere cu trei degete</translation>
         </message>
         <message>
             <source>Four-finger tap</source>
-            <translation type="unfinished" />
+            <translation>Atingere cu patru degete</translation>
         </message>
     </context>
     <context>
@@ -22196,11 +22196,11 @@
         </message>
         <message>
             <source>Updates still install, but Wild OS won't restart for them between %1 and %2.</source>
-            <translation type="unfinished" />
+            <translation>Actualizările se instalează în continuare, dar Wild OS nu va reporni pentru ele între %1 și %2.</translation>
         </message>
         <message>
             <source>Wild OS checks for updates every few hours and installs them in the background, at any time of day. Only the restart waits for you.</source>
-            <translation type="unfinished" />
+            <translation>Wild OS caută actualizări la fiecare câteva ore și le instalează în fundal, la orice oră din zi. Doar repornirea vă așteaptă.</translation>
         </message>
     </context>
     <context>

@@ -1854,23 +1854,23 @@
         </message>
         <message>
             <source>Click items as follows</source>
-            <translation type="unfinished" />
+            <translation>다음과 같이 항목 클릭</translation>
         </message>
         <message>
             <source>Single-click to open an item (point to select)</source>
-            <translation type="unfinished" />
+            <translation>한 번 클릭해서 열기(가리키면 선택)</translation>
         </message>
         <message>
             <source>Underline icon titles only when I point at them</source>
-            <translation type="unfinished" />
+            <translation>아이콘을 가리킬 때만 아이콘 제목에 밑줄 표시</translation>
         </message>
         <message>
             <source>Always underline icon titles</source>
-            <translation type="unfinished" />
+            <translation>항상 아이콘 제목에 밑줄 표시</translation>
         </message>
         <message>
             <source>Double-click to open an item (single-click to select)</source>
-            <translation type="unfinished" />
+            <translation>두 번 클릭해서 열기(한 번 클릭하면 선택)</translation>
         </message>
     </context>
     <context>

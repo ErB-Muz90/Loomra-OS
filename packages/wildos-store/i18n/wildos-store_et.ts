@@ -1049,7 +1049,7 @@ Säilita kõik, mida teed.</translation>
         </message>
         <message>
             <source>Apps installed for everyone on this PC need the administrator password to update.</source>
-            <translation type="unfinished" />
+            <translation>Kõigile selles arvutis installitud rakenduste värskendamiseks on vaja administraatori parooli.</translation>
         </message>
     </context>
     <context>
@@ -2177,7 +2177,7 @@ Säilita kõik, mida teed.</translation>
         </message>
         <message>
             <source>From %1</source>
-            <translation type="unfinished">Allikas: %1</translation>
+            <translation>Allikas: %1</translation>
         </message>
     </context>
     <context>

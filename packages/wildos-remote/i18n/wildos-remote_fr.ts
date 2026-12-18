@@ -1920,6 +1920,14 @@
             <source>Settings</source>
             <translation>Paramètres</translation>
         </message>
+        <message>
+            <source>Close navigation</source>
+            <translation>Fermer la navigation</translation>
+        </message>
+        <message>
+            <source>Open navigation</source>
+            <translation>Ouvrir la navigation</translation>
+        </message>
     </context>
     <context>
         <name>SignInDialog</name>

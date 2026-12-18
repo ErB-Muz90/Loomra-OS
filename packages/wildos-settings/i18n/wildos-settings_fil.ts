@@ -3571,7 +3571,7 @@
         </message>
         <message>
             <source>The start-up menu could not be updated, so nothing changes at the next restart. What went wrong is in /var/log/wildos/32bit.log.</source>
-            <translation type="unfinished" />
+            <translation>Hindi ma-update ang start-up menu, kaya walang magbabago sa susunod na pag-restart. Nasa /var/log/wildos/32bit.log kung ano ang nagkaproblema.</translation>
         </message>
     </context>
     <context>
@@ -3745,11 +3745,11 @@
         </message>
         <message>
             <source>Show seconds in the clock</source>
-            <translation type="unfinished">Ipakita ang mga segundo sa orasan</translation>
+            <translation>Ipakita ang mga segundo sa orasan</translation>
         </message>
         <message>
             <source>In the taskbar clock</source>
-            <translation type="unfinished" />
+            <translation>Sa orasan ng taskbar</translation>
         </message>
     </context>
     <context>
@@ -4505,11 +4505,11 @@
         </message>
         <message>
             <source>Its driver is installed and starts after a restart.</source>
-            <translation type="unfinished" />
+            <translation>Naka-install na ang driver nito at magsisimula pagkatapos ng pag-restart.</translation>
         </message>
         <message>
             <source>Linux has no driver for it. Wild OS can download one, with the camera's own software from Apple.</source>
-            <translation type="unfinished" />
+            <translation>Walang driver ang Linux para dito. Kayang mag-download ng Wild OS ng isa, kasama ang sariling software ng camera mula sa Apple.</translation>
         </message>
     </context>
     <context>
@@ -4972,78 +4972,78 @@
         <name>FaceTimeCamera</name>
         <message>
             <source>Waiting for your password</source>
-            <translation type="unfinished" />
+            <translation>Hinihintay ang password mo</translation>
         </message>
         <message>
             <source>Nothing was changed because the password was not given.</source>
-            <translation type="unfinished" />
+            <translation>Walang binago dahil hindi ibinigay ang password.</translation>
         </message>
         <message>
             <source>The driver could not be set up on this PC, so nothing was changed.</source>
-            <translation type="unfinished">Hindi ma-set up ang driver sa PC na ito, kaya walang binago.</translation>
+            <translation>Hindi ma-set up ang driver sa PC na ito, kaya walang binago.</translation>
         </message>
         <message>
             <source>The camera's software could not be downloaded from Apple, so nothing was changed. Check the internet connection and try again.</source>
-            <translation type="unfinished" />
+            <translation>Hindi ma-download mula sa Apple ang software ng camera, kaya walang binago. Tingnan ang koneksyon sa internet at subukan ulit.</translation>
         </message>
         <message>
             <source>The driver could not be removed. Try again.</source>
-            <translation type="unfinished">Hindi maalis ang driver. Subukan ulit.</translation>
+            <translation>Hindi maalis ang driver. Subukan ulit.</translation>
         </message>
         <message>
             <source>The driver could not be downloaded. Check the internet connection and try again.</source>
-            <translation type="unfinished">Hindi na-download ang driver. Tingnan ang koneksyon sa internet at subukan ulit.</translation>
+            <translation>Hindi ma-download ang driver. Tingnan ang koneksyon sa internet at subukan ulit.</translation>
         </message>
     </context>
     <context>
         <name>FaceTimeCameraCard</name>
         <message>
             <source>FaceTime HD camera</source>
-            <translation type="unfinished" />
+            <translation>FaceTime HD camera</translation>
         </message>
         <message>
             <source>This takes a minute or two.</source>
-            <translation type="unfinished">Aabutin ito ng isa o dalawang minuto.</translation>
+            <translation>Aabutin ito nang isa o dalawang minuto.</translation>
         </message>
         <message>
             <source>Try again</source>
-            <translation type="unfinished">Subukan ulit</translation>
+            <translation>Subukan ulit</translation>
         </message>
         <message>
             <source>One more step at the next restart</source>
-            <translation type="unfinished">May isa pang hakbang sa susunod na restart</translation>
+            <translation>Isa pang hakbang sa susunod na pag-restart</translation>
         </message>
         <message>
             <source>Secure Boot is on, so your Mac needs to trust the key that signed the camera's driver. When it restarts, a blue screen appears before Wild OS. Press a key to continue, then choose Enroll MOK, Continue and Yes, type this code and press Enter, then choose Reboot.</source>
-            <translation type="unfinished" />
+            <translation>Naka-on ang Secure Boot, kaya kailangang pagkatiwalaan ng iyong Mac ang key na lumagda sa driver ng camera. Pag-restart nito, may lalabas na asul na screen bago ang Wild OS. Pumindot ng key para magpatuloy, pagkatapos piliin ang Enroll MOK, Continue at Yes, i-type ang code na ito at pindutin ang Enter, pagkatapos piliin ang Reboot.</translation>
         </message>
         <message>
             <source>Nothing appears on screen as you type it. If the blue screen goes by, the camera stays off until the key is enrolled. Remove the driver and get it again from here for a new code.</source>
-            <translation type="unfinished" />
+            <translation>Walang lalabas sa screen habang tina-type mo ito. Kung lumampas ang asul na screen, mananatiling naka-off ang camera hanggang ma-enroll ang key. Alisin ang driver at kunin ulit ito mula rito para sa bagong code.</translation>
         </message>
         <message>
             <source>Restart to finish</source>
-            <translation type="unfinished" />
+            <translation>I-restart para matapos</translation>
         </message>
         <message>
             <source>The camera starts after the restart.</source>
-            <translation type="unfinished" />
+            <translation>Magsisimula ang camera pagkatapos ng pag-restart.</translation>
         </message>
         <message>
             <source>Restart now</source>
-            <translation type="unfinished">I-restart ngayon</translation>
+            <translation>I-restart ngayon</translation>
         </message>
         <message>
             <source>Ready. Your apps can use the camera now.</source>
-            <translation type="unfinished" />
+            <translation>Handa na. Puwede nang gamitin ng mga app mo ang camera.</translation>
         </message>
         <message>
             <source>Driver installed, but the camera didn't start. Restart your Mac to try again.</source>
-            <translation type="unfinished" />
+            <translation>Na-install ang driver, pero hindi nagsimula ang camera. I-restart ang iyong Mac para subukan ulit.</translation>
         </message>
         <message>
             <source>Remove driver</source>
-            <translation type="unfinished">Alisin ang driver</translation>
+            <translation>Alisin ang driver</translation>
         </message>
     </context>
     <context>
@@ -7140,11 +7140,11 @@
         </message>
         <message>
             <source>The package manager stopped before changing anything. Show details has what it said.</source>
-            <translation type="unfinished" />
+            <translation>Huminto ang package manager bago may mabago. Nasa Ipakita ang mga detalye kung ano ang sinabi nito.</translation>
         </message>
         <message>
             <source>The package manager stopped before changing anything. It said: %1</source>
-            <translation type="unfinished" />
+            <translation>Huminto ang package manager bago may mabago. Sinabi nito: %1</translation>
         </message>
     </context>
     <context>
@@ -10905,35 +10905,35 @@
         </message>
         <message>
             <source>Files and folders</source>
-            <translation type="unfinished">Mga file at folder</translation>
+            <translation>Mga file at folder</translation>
         </message>
         <message>
             <source>Click items as follows</source>
-            <translation type="unfinished" />
+            <translation>I-click ang mga item gaya ng sumusunod</translation>
         </message>
         <message>
             <source>For Files, the desktop and the open and save windows of every app</source>
-            <translation type="unfinished" />
+            <translation>Para sa Mga File, sa desktop at sa mga window ng pagbukas at pag-save ng bawat app</translation>
         </message>
         <message>
             <source>Double-click to open an item</source>
-            <translation type="unfinished" />
+            <translation>Mag-double click para magbukas ng item</translation>
         </message>
         <message>
             <source>Single-click to open an item</source>
-            <translation type="unfinished" />
+            <translation>Mag-single click para magbukas ng item</translation>
         </message>
         <message>
             <source>Underline icon titles</source>
-            <translation type="unfinished" />
+            <translation>Salungguhitan ang mga pamagat ng icon</translation>
         </message>
         <message>
             <source>Only when I point at them</source>
-            <translation type="unfinished" />
+            <translation>Kapag itinuro ko lang ang mga ito</translation>
         </message>
         <message>
             <source>Always</source>
-            <translation type="unfinished">Palagi</translation>
+            <translation>Palagi</translation>
         </message>
     </context>
     <context>
@@ -11084,47 +11084,47 @@
         </message>
         <message>
             <source>Corners and edges do nothing while the app in front fills the screen</source>
-            <translation type="unfinished" />
+            <translation>Walang ginagawa ang mga sulok at gilid habang punô ng app sa harap ang screen</translation>
         </message>
         <message>
             <source>How long the pointer rests in a corner, or pushes against an edge, before it acts</source>
-            <translation type="unfinished" />
+            <translation>Gaano katagal nakapahinga ang pointer sa isang sulok, o nakatulak sa isang gilid, bago ito kumilos</translation>
         </message>
         <message>
             <source>Every corner and edge does nothing until you choose</source>
-            <translation type="unfinished" />
+            <translation>Walang ginagawa ang bawat sulok at gilid hanggang pumili ka</translation>
         </message>
         <message>
             <source>Hot edges</source>
-            <translation type="unfinished" />
+            <translation>Mga hot edge</translation>
         </message>
         <message>
             <source>Top edge</source>
-            <translation type="unfinished" />
+            <translation>Itaas na gilid</translation>
         </message>
         <message>
             <source>Bottom edge</source>
-            <translation type="unfinished" />
+            <translation>Ibabang gilid</translation>
         </message>
         <message>
             <source>Left edge</source>
-            <translation type="unfinished" />
+            <translation>Kaliwang gilid</translation>
         </message>
         <message>
             <source>Right edge</source>
-            <translation type="unfinished" />
+            <translation>Kanang gilid</translation>
         </message>
         <message>
             <source>Push the pointer against the middle of the edge</source>
-            <translation type="unfinished" />
+            <translation>Itulak ang pointer sa gitna ng gilid</translation>
         </message>
         <message>
             <source>Hold</source>
-            <translation type="unfinished">Hawakan</translation>
+            <translation>I-hold</translation>
         </message>
         <message>
             <source>%1, key to hold</source>
-            <translation type="unfinished">%1, key na hahawakan</translation>
+            <translation>%1, key na iho-hold</translation>
         </message>
     </context>
     <context>
@@ -19575,23 +19575,23 @@
         </message>
         <message>
             <source>5.1 surround</source>
-            <translation type="unfinished" />
+            <translation>5.1 surround</translation>
         </message>
         <message>
             <source>7.1 surround</source>
-            <translation type="unfinished" />
+            <translation>7.1 surround</translation>
         </message>
         <message>
             <source>Stereo</source>
-            <translation type="unfinished" />
+            <translation>Stereo</translation>
         </message>
         <message>
             <source>Speaker setup</source>
-            <translation type="unfinished" />
+            <translation>Setup ng speaker</translation>
         </message>
         <message>
             <source>The speakers this output plays to. A home cinema receiver or a TV with surround can take 5.1 or 7.1.</source>
-            <translation type="unfinished" />
+            <translation>Ang mga speaker na pinapatugtugan ng output na ito. Kaya ng home cinema receiver o TV na may surround ang 5.1 o 7.1.</translation>
         </message>
     </context>
     <context>
@@ -20015,7 +20015,7 @@
         </message>
         <message>
             <source>Not on yet: the start-up menu could not be updated, so restarting won't finish it. Turn it off and on again to try again. What went wrong is in /var/log/wildos/32bit.log.</source>
-            <translation type="unfinished" />
+            <translation>Hindi pa naka-on: hindi ma-update ang start-up menu, kaya hindi ito matatapos ng pag-restart. I-off at i-on ulit ito para subukan ulit. Nasa /var/log/wildos/32bit.log kung ano ang nagkaproblema.</translation>
         </message>
     </context>
     <context>
@@ -20812,15 +20812,15 @@
         </message>
         <message>
             <source>Start</source>
-            <translation type="unfinished" />
+            <translation>Start</translation>
         </message>
         <message>
             <source>Let me resize Start</source>
-            <translation type="unfinished" />
+            <translation>Hayaan akong i-resize ang Start</translation>
         </message>
         <message>
             <source>Drag Start's top or side edge to fit more pinned apps. Off, its edges stay put and Start keeps the size it has</source>
-            <translation type="unfinished" />
+            <translation>I-drag ang itaas o gilid ng Start para magkasya ang mas maraming naka-pin na app. Kapag naka-off, hindi gumagalaw ang mga gilid nito at pareho ang laki ng Start</translation>
         </message>
     </context>
     <context>
@@ -21380,23 +21380,23 @@
         </message>
         <message>
             <source>Tap</source>
-            <translation type="unfinished" />
+            <translation>Tap</translation>
         </message>
         <message>
             <source>Opens quick settings. Works when tapping to click is on, and takes the place of the middle click</source>
-            <translation type="unfinished" />
+            <translation>Binubuksan ang mga quick setting. Gumagana kapag naka-on ang pag-tap para mag-click, at pinapalitan nito ang middle click</translation>
         </message>
         <message>
             <source>Opens notifications and the calendar</source>
-            <translation type="unfinished" />
+            <translation>Binubuksan ang mga notification at ang kalendaryo</translation>
         </message>
         <message>
             <source>Three-finger tap</source>
-            <translation type="unfinished" />
+            <translation>Three-finger tap</translation>
         </message>
         <message>
             <source>Four-finger tap</source>
-            <translation type="unfinished" />
+            <translation>Four-finger tap</translation>
         </message>
     </context>
     <context>
@@ -22182,11 +22182,11 @@
         </message>
         <message>
             <source>Updates still install, but Wild OS won't restart for them between %1 and %2.</source>
-            <translation type="unfinished" />
+            <translation>Nag-i-install pa rin ang mga update, pero hindi magre-restart ang Wild OS para sa mga ito sa pagitan ng %1 at %2.</translation>
         </message>
         <message>
             <source>Wild OS checks for updates every few hours and installs them in the background, at any time of day. Only the restart waits for you.</source>
-            <translation type="unfinished" />
+            <translation>Tumitingin ang Wild OS ng mga update bawat ilang oras at ini-install ang mga ito sa background, anumang oras ng araw. Ang pag-restart lang ang naghihintay sa iyo.</translation>
         </message>
     </context>
     <context>

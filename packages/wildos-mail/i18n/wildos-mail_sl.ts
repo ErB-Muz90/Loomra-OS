@@ -938,7 +938,7 @@
         </message>
         <message>
             <source>Send / Receive</source>
-            <translation type="unfinished" />
+            <translation>Pošlji / prejmi</translation>
         </message>
     </context>
     <context>
@@ -2831,27 +2831,27 @@
         <name>MailTray</name>
         <message>
             <source>Mail</source>
-            <translation type="unfinished">Pošta</translation>
+            <translation>Pošta</translation>
         </message>
         <message>
             <source>Open Mail</source>
-            <translation type="unfinished" />
+            <translation>Odpri Pošto</translation>
         </message>
         <message>
             <source>Work offline</source>
-            <translation type="unfinished" />
+            <translation>Delo brez povezave</translation>
         </message>
         <message>
             <source>Quit Mail</source>
-            <translation type="unfinished" />
+            <translation>Zapri Pošto</translation>
         </message>
         <message>
             <source>Working offline</source>
-            <translation type="unfinished" />
+            <translation>Delo brez povezave</translation>
         </message>
         <message>
             <source>Checking for new mail</source>
-            <translation type="unfinished" />
+            <translation>Preverjanje nove pošte</translation>
         </message>
     </context>
     <context>
@@ -3398,23 +3398,23 @@ Premakni račun navzgor ali navzdol: Alt+Up, Alt+Down</translation>
         </message>
         <message>
             <source>You're working offline. Nothing connects until you go back online, and anything you send waits in the Outbox.</source>
-            <translation type="unfinished" />
+            <translation>Delate brez povezave. Nič se ne poveže, dokler ne preklopite nazaj na delo s povezavo, vse, kar pošljete, pa čaka v Odhodni pošti.</translation>
         </message>
         <message>
             <source>Work online</source>
-            <translation type="unfinished" />
+            <translation>Delo s povezavo</translation>
         </message>
         <message>
             <source>Send / Receive</source>
-            <translation type="unfinished" />
+            <translation>Pošlji / prejmi</translation>
         </message>
         <message>
             <source>Send and receive</source>
-            <translation type="unfinished" />
+            <translation>Pošlji in prejmi</translation>
         </message>
         <message>
             <source>Check for new mail and send what is waiting in the Outbox</source>
-            <translation type="unfinished" />
+            <translation>Preveri novo pošto in pošlji, kar čaka v Odhodni pošti</translation>
         </message>
     </context>
     <context>
@@ -4834,7 +4834,7 @@ je bilo prebrano %4.</translation>
         </message>
         <message>
             <source>Send / Receive</source>
-            <translation type="unfinished" />
+            <translation>Pošlji / prejmi</translation>
         </message>
     </context>
     <context>
@@ -6964,15 +6964,15 @@ je bilo prebrano %4.</translation>
         <name>WorkOfflineButton</name>
         <message>
             <source>Work offline</source>
-            <translation type="unfinished" />
+            <translation>Delo brez povezave</translation>
         </message>
         <message>
             <source>Working offline. Turn off to connect again.</source>
-            <translation type="unfinished" />
+            <translation>Delo brez povezave. Izklopite za ponovno povezavo.</translation>
         </message>
         <message>
             <source>Stop Mail, Calendar, People and Tasks connecting until you turn this off</source>
-            <translation type="unfinished" />
+            <translation>Pošta, Koledar, Osebe in Opravila se ne povezujejo, dokler tega ne izklopite</translation>
         </message>
     </context>
 </TS>

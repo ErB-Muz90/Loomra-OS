@@ -1920,6 +1920,14 @@
             <source>Settings</source>
             <translation>设置</translation>
         </message>
+        <message>
+            <source>Close navigation</source>
+            <translation>关闭导航</translation>
+        </message>
+        <message>
+            <source>Open navigation</source>
+            <translation>打开导航</translation>
+        </message>
     </context>
     <context>
         <name>SignInDialog</name>

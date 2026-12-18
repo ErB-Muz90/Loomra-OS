@@ -1856,23 +1856,23 @@
         </message>
         <message>
             <source>Click items as follows</source>
-            <translation type="unfinished" />
+            <translation>Napsauta kohteita seuraavasti</translation>
         </message>
         <message>
             <source>Single-click to open an item (point to select)</source>
-            <translation type="unfinished" />
+            <translation>Avaa kohde yhdellä napsautuksella (valitse osoittamalla)</translation>
         </message>
         <message>
             <source>Underline icon titles only when I point at them</source>
-            <translation type="unfinished" />
+            <translation>Alleviivaa kuvakkeiden otsikot vain, kun osoitan niitä</translation>
         </message>
         <message>
             <source>Always underline icon titles</source>
-            <translation type="unfinished" />
+            <translation>Alleviivaa kuvakkeiden otsikot aina</translation>
         </message>
         <message>
             <source>Double-click to open an item (single-click to select)</source>
-            <translation type="unfinished" />
+            <translation>Avaa kohde kaksoisnapsautuksella (valitse yhdellä napsautuksella)</translation>
         </message>
     </context>
     <context>

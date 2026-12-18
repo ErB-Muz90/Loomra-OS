@@ -938,7 +938,7 @@
         </message>
         <message>
             <source>Send / Receive</source>
-            <translation type="unfinished" />
+            <translation>Send/modtag</translation>
         </message>
     </context>
     <context>
@@ -2823,27 +2823,27 @@
         <name>MailTray</name>
         <message>
             <source>Mail</source>
-            <translation type="unfinished">Mail</translation>
+            <translation>Mail</translation>
         </message>
         <message>
             <source>Open Mail</source>
-            <translation type="unfinished" />
+            <translation>Åbn Mail</translation>
         </message>
         <message>
             <source>Work offline</source>
-            <translation type="unfinished" />
+            <translation>Arbejd offline</translation>
         </message>
         <message>
             <source>Quit Mail</source>
-            <translation type="unfinished" />
+            <translation>Afslut Mail</translation>
         </message>
         <message>
             <source>Working offline</source>
-            <translation type="unfinished" />
+            <translation>Arbejder offline</translation>
         </message>
         <message>
             <source>Checking for new mail</source>
-            <translation type="unfinished" />
+            <translation>Søger efter ny mail</translation>
         </message>
     </context>
     <context>
@@ -3390,23 +3390,23 @@ Flyt en konto op eller ned: Alt+Op, Alt+Ned</translation>
         </message>
         <message>
             <source>You're working offline. Nothing connects until you go back online, and anything you send waits in the Outbox.</source>
-            <translation type="unfinished" />
+            <translation>Du arbejder offline. Intet opretter forbindelse, før du går online igen, og alt, du sender, venter i Udbakke.</translation>
         </message>
         <message>
             <source>Work online</source>
-            <translation type="unfinished" />
+            <translation>Arbejd online</translation>
         </message>
         <message>
             <source>Send / Receive</source>
-            <translation type="unfinished" />
+            <translation>Send/modtag</translation>
         </message>
         <message>
             <source>Send and receive</source>
-            <translation type="unfinished" />
+            <translation>Send og modtag</translation>
         </message>
         <message>
             <source>Check for new mail and send what is waiting in the Outbox</source>
-            <translation type="unfinished" />
+            <translation>Søg efter ny mail, og send det, der venter i Udbakke</translation>
         </message>
     </context>
     <context>
@@ -4822,7 +4822,7 @@ blev læst %4.</translation>
         </message>
         <message>
             <source>Send / Receive</source>
-            <translation type="unfinished" />
+            <translation>Send/modtag</translation>
         </message>
     </context>
     <context>
@@ -6952,15 +6952,15 @@ blev læst %4.</translation>
         <name>WorkOfflineButton</name>
         <message>
             <source>Work offline</source>
-            <translation type="unfinished" />
+            <translation>Arbejd offline</translation>
         </message>
         <message>
             <source>Working offline. Turn off to connect again.</source>
-            <translation type="unfinished" />
+            <translation>Arbejder offline. Slå fra for at oprette forbindelse igen.</translation>
         </message>
         <message>
             <source>Stop Mail, Calendar, People and Tasks connecting until you turn this off</source>
-            <translation type="unfinished" />
+            <translation>Forhindr Mail, Kalender, Personer og Opgaver i at oprette forbindelse, indtil du slår dette fra</translation>
         </message>
     </context>
 </TS>

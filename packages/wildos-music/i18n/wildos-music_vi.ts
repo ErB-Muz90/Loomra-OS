@@ -636,6 +636,14 @@
             <source>New playlist</source>
             <translation>Danh sách phát mới</translation>
         </message>
+        <message>
+            <source>Close navigation</source>
+            <translation>Đóng ngăn điều hướng</translation>
+        </message>
+        <message>
+            <source>Open navigation</source>
+            <translation>Mở ngăn điều hướng</translation>
+        </message>
     </context>
     <context>
         <name>TrackHeader</name>

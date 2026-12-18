@@ -1856,23 +1856,23 @@
         </message>
         <message>
             <source>Click items as follows</source>
-            <translation type="unfinished" />
+            <translation>உருப்படிகளை இவ்வாறு கிளிக் செய்க</translation>
         </message>
         <message>
             <source>Single-click to open an item (point to select)</source>
-            <translation type="unfinished" />
+            <translation>ஓர் உருப்படியைத் திறக்க ஒற்றைக் கிளிக் (தேர்ந்தெடுக்கச் சுட்டவும்)</translation>
         </message>
         <message>
             <source>Underline icon titles only when I point at them</source>
-            <translation type="unfinished" />
+            <translation>நான் சுட்டும்போது மட்டும் ஐகான் தலைப்புகளை அடிக்கோடிடு</translation>
         </message>
         <message>
             <source>Always underline icon titles</source>
-            <translation type="unfinished" />
+            <translation>ஐகான் தலைப்புகளை எப்போதும் அடிக்கோடிடு</translation>
         </message>
         <message>
             <source>Double-click to open an item (single-click to select)</source>
-            <translation type="unfinished" />
+            <translation>ஓர் உருப்படியைத் திறக்க இரட்டைக் கிளிக் (தேர்ந்தெடுக்க ஒற்றைக் கிளிக்)</translation>
         </message>
     </context>
     <context>

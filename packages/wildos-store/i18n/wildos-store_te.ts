@@ -1049,7 +1049,7 @@ Keep everything you do.</source>
         </message>
         <message>
             <source>Apps installed for everyone on this PC need the administrator password to update.</source>
-            <translation type="unfinished" />
+            <translation>ఈ PCలోని అందరి కోసం ఇన్‌స్టాల్ చేసిన యాప్‌లను నవీకరించడానికి నిర్వాహకుని పాస్‌వర్డ్ అవసరం.</translation>
         </message>
     </context>
     <context>
@@ -2177,7 +2177,7 @@ Keep everything you do.</source>
         </message>
         <message>
             <source>From %1</source>
-            <translation type="unfinished">%1 నుండి</translation>
+            <translation>%1 నుండి</translation>
         </message>
     </context>
     <context>

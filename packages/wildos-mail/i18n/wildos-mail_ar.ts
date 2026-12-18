@@ -938,7 +938,7 @@
         </message>
         <message>
             <source>Send / Receive</source>
-            <translation type="unfinished" />
+            <translation>إرسال / تلقي</translation>
         </message>
     </context>
     <context>
@@ -2839,27 +2839,27 @@
         <name>MailTray</name>
         <message>
             <source>Mail</source>
-            <translation type="unfinished">البريد</translation>
+            <translation>البريد</translation>
         </message>
         <message>
             <source>Open Mail</source>
-            <translation type="unfinished" />
+            <translation>فتح البريد</translation>
         </message>
         <message>
             <source>Work offline</source>
-            <translation type="unfinished" />
+            <translation>العمل دون اتصال</translation>
         </message>
         <message>
             <source>Quit Mail</source>
-            <translation type="unfinished" />
+            <translation>إنهاء البريد</translation>
         </message>
         <message>
             <source>Working offline</source>
-            <translation type="unfinished" />
+            <translation>تعمل دون اتصال</translation>
         </message>
         <message>
             <source>Checking for new mail</source>
-            <translation type="unfinished" />
+            <translation>جارٍ التحقق من وجود بريد جديد</translation>
         </message>
     </context>
     <context>
@@ -3406,23 +3406,23 @@ Move an account up or down: Alt+Up, Alt+Down</source>
         </message>
         <message>
             <source>You're working offline. Nothing connects until you go back online, and anything you send waits in the Outbox.</source>
-            <translation type="unfinished" />
+            <translation>أنت تعمل دون اتصال. لن يتصل أي شيء حتى تعود إلى الاتصال، وأي شيء ترسله ينتظر في البريد الصادر.</translation>
         </message>
         <message>
             <source>Work online</source>
-            <translation type="unfinished" />
+            <translation>العمل متصلًا</translation>
         </message>
         <message>
             <source>Send / Receive</source>
-            <translation type="unfinished" />
+            <translation>إرسال / تلقي</translation>
         </message>
         <message>
             <source>Send and receive</source>
-            <translation type="unfinished" />
+            <translation>إرسال وتلقي</translation>
         </message>
         <message>
             <source>Check for new mail and send what is waiting in the Outbox</source>
-            <translation type="unfinished" />
+            <translation>التحقق من وجود بريد جديد وإرسال ما ينتظر في البريد الصادر</translation>
         </message>
     </context>
     <context>
@@ -4846,7 +4846,7 @@ was read on %4.</source>
         </message>
         <message>
             <source>Send / Receive</source>
-            <translation type="unfinished" />
+            <translation>إرسال / تلقي</translation>
         </message>
     </context>
     <context>
@@ -6976,15 +6976,15 @@ was read on %4.</source>
         <name>WorkOfflineButton</name>
         <message>
             <source>Work offline</source>
-            <translation type="unfinished" />
+            <translation>العمل دون اتصال</translation>
         </message>
         <message>
             <source>Working offline. Turn off to connect again.</source>
-            <translation type="unfinished" />
+            <translation>تعمل دون اتصال. أوقف التشغيل للاتصال مرة أخرى.</translation>
         </message>
         <message>
             <source>Stop Mail, Calendar, People and Tasks connecting until you turn this off</source>
-            <translation type="unfinished" />
+            <translation>منع البريد والتقويم والأشخاص والمهام من الاتصال حتى توقف تشغيل هذا الخيار</translation>
         </message>
     </context>
 </TS>

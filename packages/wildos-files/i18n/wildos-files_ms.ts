@@ -1854,23 +1854,23 @@
         </message>
         <message>
             <source>Click items as follows</source>
-            <translation type="unfinished" />
+            <translation>Klik item seperti berikut</translation>
         </message>
         <message>
             <source>Single-click to open an item (point to select)</source>
-            <translation type="unfinished" />
+            <translation>Klik sekali untuk membuka item (tuding untuk memilih)</translation>
         </message>
         <message>
             <source>Underline icon titles only when I point at them</source>
-            <translation type="unfinished" />
+            <translation>Gariskan tajuk ikon hanya apabila saya menuding padanya</translation>
         </message>
         <message>
             <source>Always underline icon titles</source>
-            <translation type="unfinished" />
+            <translation>Sentiasa gariskan tajuk ikon</translation>
         </message>
         <message>
             <source>Double-click to open an item (single-click to select)</source>
-            <translation type="unfinished" />
+            <translation>Dwiklik untuk membuka item (klik sekali untuk memilih)</translation>
         </message>
     </context>
     <context>

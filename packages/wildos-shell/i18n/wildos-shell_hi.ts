@@ -20,11 +20,11 @@
         <name>ExistingFiles</name>
         <message>
             <source>Start</source>
-            <translation type="unfinished" />
+            <translation>प्रारंभ</translation>
         </message>
         <message>
             <source>Couldn't open %1</source>
-            <translation type="unfinished" />
+            <translation>%1 नहीं खुल सका</translation>
         </message>
     </context>
     <context>

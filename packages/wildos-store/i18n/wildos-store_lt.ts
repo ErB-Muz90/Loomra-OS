@@ -1049,7 +1049,7 @@ Pasilaikykite viską, ką darote.</translation>
         </message>
         <message>
             <source>Apps installed for everyone on this PC need the administrator password to update.</source>
-            <translation type="unfinished" />
+            <translation>Norint atnaujinti visiems šio kompiuterio naudotojams įdiegtas programas, reikia administratoriaus slaptažodžio.</translation>
         </message>
     </context>
     <context>
@@ -2177,7 +2177,7 @@ Pasilaikykite viską, ką darote.</translation>
         </message>
         <message>
             <source>From %1</source>
-            <translation type="unfinished">Iš %1</translation>
+            <translation>Iš %1</translation>
         </message>
     </context>
     <context>

@@ -357,106 +357,106 @@
         <name>RunFile</name>
         <message>
             <source>%1 can't be read. It may belong to another account, or the drive it's on may be gone.</source>
-            <translation type="unfinished" />
+            <translation>無法讀取 %1。它可能屬於其他帳戶，或它所在的磁碟機可能已不存在。</translation>
         </message>
         <message>
             <source>%1 isn't a program or a script, so there's nothing to run.</source>
-            <translation type="unfinished" />
+            <translation>%1 不是程式或指令碼，因此沒有可執行的內容。</translation>
         </message>
         <message>
             <source>%1 is made for a different type of processor, so it can't run on this PC. Download the version marked x86_64 or amd64 instead.</source>
-            <translation type="unfinished">%1 是為其他類型的處理器所製作，因此無法在這部電腦上執行。請改為下載標示為 x86_64 或 amd64 的版本。</translation>
+            <translation>%1 是為其他類型的處理器所製作，因此無法在這部電腦上執行。請改為下載標示為 x86_64 或 amd64 的版本。</translation>
         </message>
         <message>
             <source>This PC is set up so programs can't run from your Home folder, as a security setting. Wild OS won't work round it. Install apps from the Store, or ask whoever manages this PC.</source>
-            <translation type="unfinished" />
+            <translation>基於安全性設定，這台電腦不允許從主資料夾執行程式。Wild OS 不會略過此設定。請從 Store 安裝應用程式，或詢問這台電腦的管理員。</translation>
         </message>
         <message>
             <source>Programs can't run from the drive %1 is on. Copy it to a folder in Home, such as Downloads, and open it from there.</source>
-            <translation type="unfinished" />
+            <translation>無法從 %1 所在的磁碟機執行程式。請將它複製到主資料夾中的某個資料夾（例如「下載」），再從那裡開啟。</translation>
         </message>
         <message>
             <source>%1 needs %2, which isn't on this PC.</source>
-            <translation type="unfinished" />
+            <translation>%1 需要 %2，但這台電腦上沒有。</translation>
         </message>
         <message>
             <source>%1 can't run from here. Copy it to a folder in Home, such as Downloads, and try again.</source>
-            <translation type="unfinished">%1 無法從這裡執行。請將它複製到主資料夾中的某個資料夾，例如「下載」，然後再試一次。</translation>
+            <translation>%1 無法從這裡執行。請將它複製到主資料夾中的某個資料夾，例如「下載」，然後再試一次。</translation>
         </message>
         <message>
             <source>%1 didn't start.</source>
-            <translation type="unfinished" />
+            <translation>%1 未能啟動。</translation>
         </message>
         <message>
             <source>Finished. Press Enter to close this window.</source>
-            <translation type="unfinished" />
+            <translation>已完成。按 Enter 關閉此視窗。</translation>
         </message>
         <message>
             <source>It stopped with an error (code %1). Press Enter to close this window.</source>
-            <translation type="unfinished" />
+            <translation>因錯誤而停止（代碼 %1）。按 Enter 關閉此視窗。</translation>
         </message>
         <message>
             <source>Terminal didn't open, so %1 can't run.</source>
-            <translation type="unfinished" />
+            <translation>終端機未開啟，因此無法執行 %1。</translation>
         </message>
     </context>
     <context>
         <name>RunWindow</name>
         <message>
             <source>Do you want to run this file?</source>
-            <translation type="unfinished" />
+            <translation>要執行此檔案嗎？</translation>
         </message>
         <message>
             <source>This file can't run</source>
-            <translation type="unfinished" />
+            <translation>此檔案無法執行</translation>
         </message>
         <message>
             <source>This is a Linux installer that didn't come from the Store, and nothing has checked it.</source>
-            <translation type="unfinished" />
+            <translation>這是並非來自 Store 的 Linux 安裝程式，且未經過任何檢查。</translation>
         </message>
         <message>
             <source>This is a script that didn't come from the Store, and nothing has checked it.</source>
-            <translation type="unfinished" />
+            <translation>這是並非來自 Store 的指令碼，且未經過任何檢查。</translation>
         </message>
         <message>
             <source>This is a Linux program that didn't come from the Store, and nothing has checked it.</source>
-            <translation type="unfinished" />
+            <translation>這是並非來自 Store 的 Linux 程式，且未經過任何檢查。</translation>
         </message>
         <message>
             <source>Once it runs, it can open, change or delete anything in your account. Only run it if you trust where it came from.</source>
-            <translation type="unfinished" />
+            <translation>執行後，它可以開啟、變更或刪除您帳戶中的任何內容。只有在信任其來源時才執行。</translation>
         </message>
         <message>
             <source>Downloaded from %1</source>
-            <translation type="unfinished" />
+            <translation>下載自 %1</translation>
         </message>
         <message>
             <source>Only run files you trust</source>
-            <translation type="unfinished" />
+            <translation>只執行您信任的檔案</translation>
         </message>
         <message>
             <source>Opens in Terminal</source>
-            <translation type="unfinished" />
+            <translation>在終端機中開啟</translation>
         </message>
         <message>
             <source>Runs as you</source>
-            <translation type="unfinished" />
+            <translation>以您的身分執行</translation>
         </message>
         <message>
             <source>Answer its questions there. A setup window, if it has one, opens on top.</source>
-            <translation type="unfinished" />
+            <translation>請在終端機中回答它的問題。如果它有安裝視窗，會在最上層開啟。</translation>
         </message>
         <message>
             <source>With the same access to your files as you</source>
-            <translation type="unfinished" />
+            <translation>擁有與您相同的檔案存取權</translation>
         </message>
         <message>
             <source>Edit it instead</source>
-            <translation type="unfinished" />
+            <translation>改為編輯</translation>
         </message>
         <message>
             <source>Run</source>
-            <translation type="unfinished" />
+            <translation>執行</translation>
         </message>
     </context>
 </TS>

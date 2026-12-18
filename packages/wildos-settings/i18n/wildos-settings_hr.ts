@@ -3574,7 +3574,7 @@
         </message>
         <message>
             <source>The start-up menu could not be updated, so nothing changes at the next restart. What went wrong is in /var/log/wildos/32bit.log.</source>
-            <translation type="unfinished" />
+            <translation>Izbornik pokretanja nije bilo moguće ažurirati, pa se pri sljedećem ponovnom pokretanju ništa neće promijeniti. Što je pošlo po zlu, piše u /var/log/wildos/32bit.log.</translation>
         </message>
     </context>
     <context>
@@ -3748,11 +3748,11 @@
         </message>
         <message>
             <source>Show seconds in the clock</source>
-            <translation type="unfinished">Prikaži sekunde na satu</translation>
+            <translation>Prikaži sekunde na satu</translation>
         </message>
         <message>
             <source>In the taskbar clock</source>
-            <translation type="unfinished" />
+            <translation>Na satu na programskoj traci</translation>
         </message>
     </context>
     <context>
@@ -4508,11 +4508,11 @@
         </message>
         <message>
             <source>Its driver is installed and starts after a restart.</source>
-            <translation type="unfinished" />
+            <translation>Njezin upravljački program je instaliran i pokreće se nakon ponovnog pokretanja.</translation>
         </message>
         <message>
             <source>Linux has no driver for it. Wild OS can download one, with the camera's own software from Apple.</source>
-            <translation type="unfinished" />
+            <translation>Linux za nju nema upravljački program. Wild OS ga može preuzeti, zajedno s Appleovim softverom same kamere.</translation>
         </message>
     </context>
     <context>
@@ -4975,78 +4975,78 @@
         <name>FaceTimeCamera</name>
         <message>
             <source>Waiting for your password</source>
-            <translation type="unfinished" />
+            <translation>Čeka se vaša zaporka</translation>
         </message>
         <message>
             <source>Nothing was changed because the password was not given.</source>
-            <translation type="unfinished">Ništa nije promijenjeno jer zaporka nije unesena.</translation>
+            <translation>Ništa nije promijenjeno jer zaporka nije unesena.</translation>
         </message>
         <message>
             <source>The driver could not be set up on this PC, so nothing was changed.</source>
-            <translation type="unfinished">Upravljački program nije se mogao postaviti na ovom računalu, pa ništa nije promijenjeno.</translation>
+            <translation>Upravljački program nije se mogao postaviti na ovom računalu, pa ništa nije promijenjeno.</translation>
         </message>
         <message>
             <source>The camera's software could not be downloaded from Apple, so nothing was changed. Check the internet connection and try again.</source>
-            <translation type="unfinished" />
+            <translation>Softver kamere nije se mogao preuzeti od Applea, pa ništa nije promijenjeno. Provjerite internetsku vezu i pokušajte ponovno.</translation>
         </message>
         <message>
             <source>The driver could not be removed. Try again.</source>
-            <translation type="unfinished">Upravljački program nije se mogao ukloniti. Pokušajte ponovno.</translation>
+            <translation>Upravljački program nije se mogao ukloniti. Pokušajte ponovno.</translation>
         </message>
         <message>
             <source>The driver could not be downloaded. Check the internet connection and try again.</source>
-            <translation type="unfinished">Upravljački program nije se mogao preuzeti. Provjerite internetsku vezu i pokušajte ponovno.</translation>
+            <translation>Upravljački program nije se mogao preuzeti. Provjerite internetsku vezu i pokušajte ponovno.</translation>
         </message>
     </context>
     <context>
         <name>FaceTimeCameraCard</name>
         <message>
             <source>FaceTime HD camera</source>
-            <translation type="unfinished" />
+            <translation>Kamera FaceTime HD</translation>
         </message>
         <message>
             <source>This takes a minute or two.</source>
-            <translation type="unfinished">To traje minutu ili dvije.</translation>
+            <translation>To traje minutu ili dvije.</translation>
         </message>
         <message>
             <source>Try again</source>
-            <translation type="unfinished">Pokušaj ponovno</translation>
+            <translation>Pokušaj ponovno</translation>
         </message>
         <message>
             <source>One more step at the next restart</source>
-            <translation type="unfinished">Još jedan korak pri sljedećem ponovnom pokretanju</translation>
+            <translation>Još jedan korak pri sljedećem ponovnom pokretanju</translation>
         </message>
         <message>
             <source>Secure Boot is on, so your Mac needs to trust the key that signed the camera's driver. When it restarts, a blue screen appears before Wild OS. Press a key to continue, then choose Enroll MOK, Continue and Yes, type this code and press Enter, then choose Reboot.</source>
-            <translation type="unfinished" />
+            <translation>Secure Boot je uključen, pa vaš Mac mora vjerovati ključu kojim je potpisan upravljački program kamere. Kad se ponovno pokrene, prije Wild OS-a pojavit će se plavi zaslon. Pritisnite tipku za nastavak, zatim odaberite Enroll MOK, Continue i Yes, upišite ovaj kod i pritisnite Enter, zatim odaberite Reboot.</translation>
         </message>
         <message>
             <source>Nothing appears on screen as you type it. If the blue screen goes by, the camera stays off until the key is enrolled. Remove the driver and get it again from here for a new code.</source>
-            <translation type="unfinished" />
+            <translation>Dok upisujete, na zaslonu se ništa ne pojavljuje. Ako plavi zaslon prođe, kamera ostaje isključena dok se ključ ne upiše. Za novi kod uklonite upravljački program i ponovno ga preuzmite odavde.</translation>
         </message>
         <message>
             <source>Restart to finish</source>
-            <translation type="unfinished" />
+            <translation>Ponovno pokreni za dovršetak</translation>
         </message>
         <message>
             <source>The camera starts after the restart.</source>
-            <translation type="unfinished" />
+            <translation>Kamera se pokreće nakon ponovnog pokretanja.</translation>
         </message>
         <message>
             <source>Restart now</source>
-            <translation type="unfinished">Ponovno pokreni sada</translation>
+            <translation>Ponovno pokreni sada</translation>
         </message>
         <message>
             <source>Ready. Your apps can use the camera now.</source>
-            <translation type="unfinished" />
+            <translation>Spremno. Vaše aplikacije sada mogu koristiti kameru.</translation>
         </message>
         <message>
             <source>Driver installed, but the camera didn't start. Restart your Mac to try again.</source>
-            <translation type="unfinished" />
+            <translation>Upravljački program je instaliran, ali kamera se nije pokrenula. Ponovno pokrenite Mac da pokušate opet.</translation>
         </message>
         <message>
             <source>Remove driver</source>
-            <translation type="unfinished">Ukloni upravljački program</translation>
+            <translation>Ukloni upravljački program</translation>
         </message>
     </context>
     <context>
@@ -7144,11 +7144,11 @@
         </message>
         <message>
             <source>The package manager stopped before changing anything. Show details has what it said.</source>
-            <translation type="unfinished" />
+            <translation>Upravitelj paketa zaustavio se prije nego što je išta promijenio. Što je javio, vidjet ćete pod Prikaži detalje.</translation>
         </message>
         <message>
             <source>The package manager stopped before changing anything. It said: %1</source>
-            <translation type="unfinished" />
+            <translation>Upravitelj paketa zaustavio se prije nego što je išta promijenio. Poruka: %1</translation>
         </message>
     </context>
     <context>
@@ -10913,35 +10913,35 @@
         </message>
         <message>
             <source>Files and folders</source>
-            <translation type="unfinished">Datoteke i mape</translation>
+            <translation>Datoteke i mape</translation>
         </message>
         <message>
             <source>Click items as follows</source>
-            <translation type="unfinished" />
+            <translation>Klikanje stavki na sljedeći način</translation>
         </message>
         <message>
             <source>For Files, the desktop and the open and save windows of every app</source>
-            <translation type="unfinished" />
+            <translation>Za Datoteke, radnu površinu te prozore za otvaranje i spremanje u svim aplikacijama</translation>
         </message>
         <message>
             <source>Double-click to open an item</source>
-            <translation type="unfinished" />
+            <translation>Otvori stavku dvostrukim klikom</translation>
         </message>
         <message>
             <source>Single-click to open an item</source>
-            <translation type="unfinished" />
+            <translation>Otvori stavku jednim klikom</translation>
         </message>
         <message>
             <source>Underline icon titles</source>
-            <translation type="unfinished" />
+            <translation>Podcrtaj naslove ikona</translation>
         </message>
         <message>
             <source>Only when I point at them</source>
-            <translation type="unfinished" />
+            <translation>Samo kada pokažem na njih</translation>
         </message>
         <message>
             <source>Always</source>
-            <translation type="unfinished">Uvijek</translation>
+            <translation>Uvijek</translation>
         </message>
     </context>
     <context>
@@ -11092,47 +11092,47 @@
         </message>
         <message>
             <source>Corners and edges do nothing while the app in front fills the screen</source>
-            <translation type="unfinished" />
+            <translation>Kutovi i rubovi ne rade ništa dok aplikacija u prvom planu ispunjava zaslon</translation>
         </message>
         <message>
             <source>How long the pointer rests in a corner, or pushes against an edge, before it acts</source>
-            <translation type="unfinished" />
+            <translation>Koliko dugo pokazivač mora mirovati u kutu ili gurati rub prije nego što se radnja pokrene</translation>
         </message>
         <message>
             <source>Every corner and edge does nothing until you choose</source>
-            <translation type="unfinished" />
+            <translation>Nijedan kut ni rub ne radi ništa dok ne odaberete</translation>
         </message>
         <message>
             <source>Hot edges</source>
-            <translation type="unfinished" />
+            <translation>Vrući rubovi</translation>
         </message>
         <message>
             <source>Top edge</source>
-            <translation type="unfinished" />
+            <translation>Gornji rub</translation>
         </message>
         <message>
             <source>Bottom edge</source>
-            <translation type="unfinished" />
+            <translation>Donji rub</translation>
         </message>
         <message>
             <source>Left edge</source>
-            <translation type="unfinished" />
+            <translation>Lijevi rub</translation>
         </message>
         <message>
             <source>Right edge</source>
-            <translation type="unfinished" />
+            <translation>Desni rub</translation>
         </message>
         <message>
             <source>Push the pointer against the middle of the edge</source>
-            <translation type="unfinished" />
+            <translation>Gurnite pokazivač prema sredini ruba</translation>
         </message>
         <message>
             <source>Hold</source>
-            <translation type="unfinished">Drži</translation>
+            <translation>Drži</translation>
         </message>
         <message>
             <source>%1, key to hold</source>
-            <translation type="unfinished">%1, tipka za držanje</translation>
+            <translation>%1, tipka za držanje</translation>
         </message>
     </context>
     <context>
@@ -19588,23 +19588,23 @@
         </message>
         <message>
             <source>5.1 surround</source>
-            <translation type="unfinished" />
+            <translation>Surround 5.1</translation>
         </message>
         <message>
             <source>7.1 surround</source>
-            <translation type="unfinished" />
+            <translation>Surround 7.1</translation>
         </message>
         <message>
             <source>Stereo</source>
-            <translation type="unfinished" />
+            <translation>Stereo</translation>
         </message>
         <message>
             <source>Speaker setup</source>
-            <translation type="unfinished" />
+            <translation>Postavljanje zvučnika</translation>
         </message>
         <message>
             <source>The speakers this output plays to. A home cinema receiver or a TV with surround can take 5.1 or 7.1.</source>
-            <translation type="unfinished" />
+            <translation>Zvučnici na koje ovaj izlaz reproducira. Prijemnik kućnog kina ili televizor sa surround zvukom može primiti 5.1 ili 7.1.</translation>
         </message>
     </context>
     <context>
@@ -20028,7 +20028,7 @@
         </message>
         <message>
             <source>Not on yet: the start-up menu could not be updated, so restarting won't finish it. Turn it off and on again to try again. What went wrong is in /var/log/wildos/32bit.log.</source>
-            <translation type="unfinished" />
+            <translation>Još nije uključeno: izbornik pokretanja nije bilo moguće ažurirati, pa ponovno pokretanje to neće dovršiti. Isključite i ponovno uključite da pokušate opet. Što je pošlo po zlu, piše u /var/log/wildos/32bit.log.</translation>
         </message>
     </context>
     <context>
@@ -20825,15 +20825,15 @@
         </message>
         <message>
             <source>Start</source>
-            <translation type="unfinished" />
+            <translation>Start</translation>
         </message>
         <message>
             <source>Let me resize Start</source>
-            <translation type="unfinished" />
+            <translation>Dopusti mi mijenjanje veličine izbornika Start</translation>
         </message>
         <message>
             <source>Drag Start's top or side edge to fit more pinned apps. Off, its edges stay put and Start keeps the size it has</source>
-            <translation type="unfinished" />
+            <translation>Povucite gornji ili bočni rub izbornika Start da stane više prikvačenih aplikacija. Kad je isključeno, rubovi ostaju na mjestu i Start zadržava trenutačnu veličinu</translation>
         </message>
     </context>
     <context>
@@ -21393,23 +21393,23 @@
         </message>
         <message>
             <source>Tap</source>
-            <translation type="unfinished" />
+            <translation>Dodir</translation>
         </message>
         <message>
             <source>Opens quick settings. Works when tapping to click is on, and takes the place of the middle click</source>
-            <translation type="unfinished" />
+            <translation>Otvara brze postavke. Radi kada je dodir za klik uključen i zamjenjuje srednji klik</translation>
         </message>
         <message>
             <source>Opens notifications and the calendar</source>
-            <translation type="unfinished" />
+            <translation>Otvara obavijesti i kalendar</translation>
         </message>
         <message>
             <source>Three-finger tap</source>
-            <translation type="unfinished" />
+            <translation>Dodir s tri prsta</translation>
         </message>
         <message>
             <source>Four-finger tap</source>
-            <translation type="unfinished" />
+            <translation>Dodir s četiri prsta</translation>
         </message>
     </context>
     <context>
@@ -22196,11 +22196,11 @@
         </message>
         <message>
             <source>Updates still install, but Wild OS won't restart for them between %1 and %2.</source>
-            <translation type="unfinished" />
+            <translation>Ažuriranja se i dalje instaliraju, ali Wild OS se zbog njih neće ponovno pokrenuti između %1 i %2.</translation>
         </message>
         <message>
             <source>Wild OS checks for updates every few hours and installs them in the background, at any time of day. Only the restart waits for you.</source>
-            <translation type="unfinished" />
+            <translation>Wild OS provjerava ažuriranja svakih nekoliko sati i instalira ih u pozadini u bilo koje doba dana. Samo ponovno pokretanje čeka vas.</translation>
         </message>
     </context>
     <context>

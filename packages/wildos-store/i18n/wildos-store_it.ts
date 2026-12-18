@@ -1049,7 +1049,7 @@ Mantieni tutto ciò che fai.</translation>
         </message>
         <message>
             <source>Apps installed for everyone on this PC need the administrator password to update.</source>
-            <translation type="unfinished" />
+            <translation>Per aggiornare le app installate per tutti su questo PC serve la password di amministratore.</translation>
         </message>
     </context>
     <context>
@@ -2177,7 +2177,7 @@ Mantieni tutto ciò che fai.</translation>
         </message>
         <message>
             <source>From %1</source>
-            <translation type="unfinished">Da %1</translation>
+            <translation>Da %1</translation>
         </message>
     </context>
     <context>

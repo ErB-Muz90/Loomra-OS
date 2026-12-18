@@ -1856,23 +1856,23 @@
         </message>
         <message>
             <source>Click items as follows</source>
-            <translation type="unfinished" />
+            <translation>Fes clic als elements de la manera següent</translation>
         </message>
         <message>
             <source>Single-click to open an item (point to select)</source>
-            <translation type="unfinished" />
+            <translation>Fes un sol clic per obrir un element (assenyala per seleccionar)</translation>
         </message>
         <message>
             <source>Underline icon titles only when I point at them</source>
-            <translation type="unfinished" />
+            <translation>Subratlla els títols de les icones només quan els assenyali</translation>
         </message>
         <message>
             <source>Always underline icon titles</source>
-            <translation type="unfinished" />
+            <translation>Subratlla sempre els títols de les icones</translation>
         </message>
         <message>
             <source>Double-click to open an item (single-click to select)</source>
-            <translation type="unfinished" />
+            <translation>Fes doble clic per obrir un element (un sol clic per seleccionar)</translation>
         </message>
     </context>
     <context>

@@ -1920,6 +1920,14 @@
             <source>Settings</source>
             <translation>Ρυθμίσεις</translation>
         </message>
+        <message>
+            <source>Close navigation</source>
+            <translation>Κλείσιμο πλοήγησης</translation>
+        </message>
+        <message>
+            <source>Open navigation</source>
+            <translation>Άνοιγμα πλοήγησης</translation>
+        </message>
     </context>
     <context>
         <name>SignInDialog</name>

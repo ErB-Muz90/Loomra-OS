@@ -636,6 +636,14 @@
             <source>New playlist</source>
             <translation>Llista de reproducció nova</translation>
         </message>
+        <message>
+            <source>Close navigation</source>
+            <translation>Tanca la navegació</translation>
+        </message>
+        <message>
+            <source>Open navigation</source>
+            <translation>Obre la navegació</translation>
+        </message>
     </context>
     <context>
         <name>TrackHeader</name>

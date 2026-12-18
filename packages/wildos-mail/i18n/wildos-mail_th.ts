@@ -938,7 +938,7 @@
         </message>
         <message>
             <source>Send / Receive</source>
-            <translation type="unfinished" />
+            <translation>ส่ง/รับ</translation>
         </message>
     </context>
     <context>
@@ -2819,27 +2819,27 @@
         <name>MailTray</name>
         <message>
             <source>Mail</source>
-            <translation type="unfinished">จดหมาย</translation>
+            <translation>จดหมาย</translation>
         </message>
         <message>
             <source>Open Mail</source>
-            <translation type="unfinished" />
+            <translation>เปิดจดหมาย</translation>
         </message>
         <message>
             <source>Work offline</source>
-            <translation type="unfinished" />
+            <translation>ทำงานแบบออฟไลน์</translation>
         </message>
         <message>
             <source>Quit Mail</source>
-            <translation type="unfinished" />
+            <translation>ออกจากจดหมาย</translation>
         </message>
         <message>
             <source>Working offline</source>
-            <translation type="unfinished" />
+            <translation>กำลังทำงานแบบออฟไลน์</translation>
         </message>
         <message>
             <source>Checking for new mail</source>
-            <translation type="unfinished" />
+            <translation>กำลังตรวจหาจดหมายใหม่</translation>
         </message>
     </context>
     <context>
@@ -3386,23 +3386,23 @@ Move an account up or down: Alt+Up, Alt+Down</source>
         </message>
         <message>
             <source>You're working offline. Nothing connects until you go back online, and anything you send waits in the Outbox.</source>
-            <translation type="unfinished" />
+            <translation>คุณกำลังทำงานแบบออฟไลน์ จะไม่มีการเชื่อมต่อใดๆ จนกว่าคุณจะกลับมาออนไลน์ และทุกอย่างที่คุณส่งจะรออยู่ในกล่องจดหมายออก</translation>
         </message>
         <message>
             <source>Work online</source>
-            <translation type="unfinished" />
+            <translation>ทำงานแบบออนไลน์</translation>
         </message>
         <message>
             <source>Send / Receive</source>
-            <translation type="unfinished" />
+            <translation>ส่ง/รับ</translation>
         </message>
         <message>
             <source>Send and receive</source>
-            <translation type="unfinished" />
+            <translation>ส่งและรับ</translation>
         </message>
         <message>
             <source>Check for new mail and send what is waiting in the Outbox</source>
-            <translation type="unfinished" />
+            <translation>ตรวจหาจดหมายใหม่และส่งสิ่งที่รออยู่ในกล่องจดหมายออก</translation>
         </message>
     </context>
     <context>
@@ -4816,7 +4816,7 @@ was read on %4.</source>
         </message>
         <message>
             <source>Send / Receive</source>
-            <translation type="unfinished" />
+            <translation>ส่ง/รับ</translation>
         </message>
     </context>
     <context>
@@ -6946,15 +6946,15 @@ was read on %4.</source>
         <name>WorkOfflineButton</name>
         <message>
             <source>Work offline</source>
-            <translation type="unfinished" />
+            <translation>ทำงานแบบออฟไลน์</translation>
         </message>
         <message>
             <source>Working offline. Turn off to connect again.</source>
-            <translation type="unfinished" />
+            <translation>กำลังทำงานแบบออฟไลน์ ปิดเพื่อเชื่อมต่ออีกครั้ง</translation>
         </message>
         <message>
             <source>Stop Mail, Calendar, People and Tasks connecting until you turn this off</source>
-            <translation type="unfinished" />
+            <translation>หยุดการเชื่อมต่อของจดหมาย ปฏิทิน บุคคล และงาน จนกว่าคุณจะปิดตัวเลือกนี้</translation>
         </message>
     </context>
 </TS>

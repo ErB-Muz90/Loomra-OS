@@ -357,106 +357,106 @@
         <name>RunFile</name>
         <message>
             <source>%1 can't be read. It may belong to another account, or the drive it's on may be gone.</source>
-            <translation type="unfinished" />
+            <translation>Impossibile leggere %1. Potrebbe appartenere a un altro account, oppure l'unità su cui si trova non è più collegata.</translation>
         </message>
         <message>
             <source>%1 isn't a program or a script, so there's nothing to run.</source>
-            <translation type="unfinished" />
+            <translation>%1 non è un programma né uno script, quindi non c'è niente da eseguire.</translation>
         </message>
         <message>
             <source>%1 is made for a different type of processor, so it can't run on this PC. Download the version marked x86_64 or amd64 instead.</source>
-            <translation type="unfinished">%1 è fatto per un tipo di processore diverso, quindi non può essere eseguito su questo PC. Scarica invece la versione indicata come x86_64 o amd64.</translation>
+            <translation>%1 è fatto per un tipo di processore diverso, quindi non può essere eseguito su questo PC. Scarica invece la versione indicata come x86_64 o amd64.</translation>
         </message>
         <message>
             <source>This PC is set up so programs can't run from your Home folder, as a security setting. Wild OS won't work round it. Install apps from the Store, or ask whoever manages this PC.</source>
-            <translation type="unfinished" />
+            <translation>Per sicurezza, questo PC è configurato in modo che i programmi non possano essere eseguiti dalla cartella personale. Wild OS non aggira questa impostazione. Installa le app dallo Store, oppure chiedi a chi gestisce questo PC.</translation>
         </message>
         <message>
             <source>Programs can't run from the drive %1 is on. Copy it to a folder in Home, such as Downloads, and open it from there.</source>
-            <translation type="unfinished" />
+            <translation>I programmi non possono essere eseguiti dall'unità su cui si trova %1. Copialo in una cartella in Personale, ad esempio Download, e aprilo da lì.</translation>
         </message>
         <message>
             <source>%1 needs %2, which isn't on this PC.</source>
-            <translation type="unfinished" />
+            <translation>%1 richiede %2, che non è presente su questo PC.</translation>
         </message>
         <message>
             <source>%1 can't run from here. Copy it to a folder in Home, such as Downloads, and try again.</source>
-            <translation type="unfinished">%1 non può essere eseguito da qui. Copialo in una cartella in Personale, ad esempio Download, e riprova.</translation>
+            <translation>%1 non può essere eseguito da qui. Copialo in una cartella in Personale, ad esempio Download, e riprova.</translation>
         </message>
         <message>
             <source>%1 didn't start.</source>
-            <translation type="unfinished" />
+            <translation>%1 non si è avviato.</translation>
         </message>
         <message>
             <source>Finished. Press Enter to close this window.</source>
-            <translation type="unfinished" />
+            <translation>Finito. Premi Invio per chiudere questa finestra.</translation>
         </message>
         <message>
             <source>It stopped with an error (code %1). Press Enter to close this window.</source>
-            <translation type="unfinished" />
+            <translation>Si è interrotto con un errore (codice %1). Premi Invio per chiudere questa finestra.</translation>
         </message>
         <message>
             <source>Terminal didn't open, so %1 can't run.</source>
-            <translation type="unfinished" />
+            <translation>Terminal non si è aperto, quindi %1 non può essere eseguito.</translation>
         </message>
     </context>
     <context>
         <name>RunWindow</name>
         <message>
             <source>Do you want to run this file?</source>
-            <translation type="unfinished" />
+            <translation>Vuoi eseguire questo file?</translation>
         </message>
         <message>
             <source>This file can't run</source>
-            <translation type="unfinished" />
+            <translation>Questo file non può essere eseguito</translation>
         </message>
         <message>
             <source>This is a Linux installer that didn't come from the Store, and nothing has checked it.</source>
-            <translation type="unfinished" />
+            <translation>Questo è un programma di installazione Linux che non proviene dallo Store, e nessuno lo ha controllato.</translation>
         </message>
         <message>
             <source>This is a script that didn't come from the Store, and nothing has checked it.</source>
-            <translation type="unfinished" />
+            <translation>Questo è uno script che non proviene dallo Store, e nessuno lo ha controllato.</translation>
         </message>
         <message>
             <source>This is a Linux program that didn't come from the Store, and nothing has checked it.</source>
-            <translation type="unfinished" />
+            <translation>Questo è un programma Linux che non proviene dallo Store, e nessuno lo ha controllato.</translation>
         </message>
         <message>
             <source>Once it runs, it can open, change or delete anything in your account. Only run it if you trust where it came from.</source>
-            <translation type="unfinished" />
+            <translation>Una volta avviato, può aprire, modificare o eliminare qualsiasi cosa nel tuo account. Eseguilo solo se ti fidi della sua provenienza.</translation>
         </message>
         <message>
             <source>Downloaded from %1</source>
-            <translation type="unfinished" />
+            <translation>Scaricato da %1</translation>
         </message>
         <message>
             <source>Only run files you trust</source>
-            <translation type="unfinished" />
+            <translation>Esegui solo file di cui ti fidi</translation>
         </message>
         <message>
             <source>Opens in Terminal</source>
-            <translation type="unfinished" />
+            <translation>Si apre in Terminal</translation>
         </message>
         <message>
             <source>Runs as you</source>
-            <translation type="unfinished" />
+            <translation>Viene eseguito come te</translation>
         </message>
         <message>
             <source>Answer its questions there. A setup window, if it has one, opens on top.</source>
-            <translation type="unfinished" />
+            <translation>Rispondi lì alle sue domande. Se ha una finestra di installazione, si apre sopra.</translation>
         </message>
         <message>
             <source>With the same access to your files as you</source>
-            <translation type="unfinished" />
+            <translation>Con il tuo stesso accesso ai tuoi file</translation>
         </message>
         <message>
             <source>Edit it instead</source>
-            <translation type="unfinished" />
+            <translation>Modificalo invece</translation>
         </message>
         <message>
             <source>Run</source>
-            <translation type="unfinished" />
+            <translation>Esegui</translation>
         </message>
     </context>
 </TS>

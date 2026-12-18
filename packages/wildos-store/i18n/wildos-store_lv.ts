@@ -1049,7 +1049,7 @@ Paturiet visu, ko darāt.</translation>
         </message>
         <message>
             <source>Apps installed for everyone on this PC need the administrator password to update.</source>
-            <translation type="unfinished" />
+            <translation>Lai atjauninātu lietotnes, kas instalētas visiem šī datora lietotājiem, nepieciešama administratora parole.</translation>
         </message>
     </context>
     <context>
@@ -2177,7 +2177,7 @@ Paturiet visu, ko darāt.</translation>
         </message>
         <message>
             <source>From %1</source>
-            <translation type="unfinished">No %1</translation>
+            <translation>No %1</translation>
         </message>
     </context>
     <context>

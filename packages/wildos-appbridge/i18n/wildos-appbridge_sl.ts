@@ -357,106 +357,106 @@
         <name>RunFile</name>
         <message>
             <source>%1 can't be read. It may belong to another account, or the drive it's on may be gone.</source>
-            <translation type="unfinished" />
+            <translation>%1 ni mogoče prebrati. Morda pripada drugemu računu ali pa pogona, na katerem je, ni več.</translation>
         </message>
         <message>
             <source>%1 isn't a program or a script, so there's nothing to run.</source>
-            <translation type="unfinished" />
+            <translation>%1 ni program ali skript, zato ni ničesar za zagnati.</translation>
         </message>
         <message>
             <source>%1 is made for a different type of processor, so it can't run on this PC. Download the version marked x86_64 or amd64 instead.</source>
-            <translation type="unfinished">%1 je narejena za drugo vrsto procesorja, zato se v tem računalniku ne more izvajati. Namesto tega prenesite različico z oznako x86_64 ali amd64.</translation>
+            <translation>%1 je narejen za drugo vrsto procesorja, zato se v tem računalniku ne more izvajati. Namesto tega prenesite različico z oznako x86_64 ali amd64.</translation>
         </message>
         <message>
             <source>This PC is set up so programs can't run from your Home folder, as a security setting. Wild OS won't work round it. Install apps from the Store, or ask whoever manages this PC.</source>
-            <translation type="unfinished" />
+            <translation>Ta računalnik je zaradi varnostne nastavitve nastavljen tako, da se programi ne morejo izvajati iz vaše domače mape. Wild OS tega ne bo zaobšel. Namestite aplikacije iz aplikacije Store ali vprašajte osebo, ki upravlja ta računalnik.</translation>
         </message>
         <message>
             <source>Programs can't run from the drive %1 is on. Copy it to a folder in Home, such as Downloads, and open it from there.</source>
-            <translation type="unfinished" />
+            <translation>Programi se ne morejo izvajati s pogona, na katerem je %1. Kopirajte ga v mapo v domači mapi, na primer Prenosi, in ga odprite od tam.</translation>
         </message>
         <message>
             <source>%1 needs %2, which isn't on this PC.</source>
-            <translation type="unfinished" />
+            <translation>%1 potrebuje %2, ki ga v tem računalniku ni.</translation>
         </message>
         <message>
             <source>%1 can't run from here. Copy it to a folder in Home, such as Downloads, and try again.</source>
-            <translation type="unfinished">%1 se od tu ne more izvajati. Kopirajte ga v mapo v Domači mapi, na primer Prenosi, in poskusite znova.</translation>
+            <translation>%1 se od tu ne more zagnati. Kopirajte ga v mapo v domači mapi, na primer Prenosi, in poskusite znova.</translation>
         </message>
         <message>
             <source>%1 didn't start.</source>
-            <translation type="unfinished" />
+            <translation>%1 se ni zagnal.</translation>
         </message>
         <message>
             <source>Finished. Press Enter to close this window.</source>
-            <translation type="unfinished" />
+            <translation>Končano. Pritisnite Enter, da zaprete to okno.</translation>
         </message>
         <message>
             <source>It stopped with an error (code %1). Press Enter to close this window.</source>
-            <translation type="unfinished" />
+            <translation>Ustavilo se je z napako (koda %1). Pritisnite Enter, da zaprete to okno.</translation>
         </message>
         <message>
             <source>Terminal didn't open, so %1 can't run.</source>
-            <translation type="unfinished" />
+            <translation>Terminal se ni odprl, zato %1 ni mogoče zagnati.</translation>
         </message>
     </context>
     <context>
         <name>RunWindow</name>
         <message>
             <source>Do you want to run this file?</source>
-            <translation type="unfinished" />
+            <translation>Ali želite zagnati to datoteko?</translation>
         </message>
         <message>
             <source>This file can't run</source>
-            <translation type="unfinished" />
+            <translation>Te datoteke ni mogoče zagnati</translation>
         </message>
         <message>
             <source>This is a Linux installer that didn't come from the Store, and nothing has checked it.</source>
-            <translation type="unfinished" />
+            <translation>To je namestitveni program za Linux, ki ni iz aplikacije Store, in ga ni nič preverilo.</translation>
         </message>
         <message>
             <source>This is a script that didn't come from the Store, and nothing has checked it.</source>
-            <translation type="unfinished" />
+            <translation>To je skript, ki ni iz aplikacije Store, in ga ni nič preverilo.</translation>
         </message>
         <message>
             <source>This is a Linux program that didn't come from the Store, and nothing has checked it.</source>
-            <translation type="unfinished" />
+            <translation>To je program za Linux, ki ni iz aplikacije Store, in ga ni nič preverilo.</translation>
         </message>
         <message>
             <source>Once it runs, it can open, change or delete anything in your account. Only run it if you trust where it came from.</source>
-            <translation type="unfinished" />
+            <translation>Ko se zažene, lahko odpre, spremeni ali izbriše karkoli v vašem računu. Zaženite ga le, če zaupate njegovemu viru.</translation>
         </message>
         <message>
             <source>Downloaded from %1</source>
-            <translation type="unfinished" />
+            <translation>Preneseno s spletnega mesta %1</translation>
         </message>
         <message>
             <source>Only run files you trust</source>
-            <translation type="unfinished" />
+            <translation>Zaganjajte samo datoteke, ki jim zaupate</translation>
         </message>
         <message>
             <source>Opens in Terminal</source>
-            <translation type="unfinished" />
+            <translation>Odpre se v aplikaciji Terminal</translation>
         </message>
         <message>
             <source>Runs as you</source>
-            <translation type="unfinished" />
+            <translation>Izvaja se kot vi</translation>
         </message>
         <message>
             <source>Answer its questions there. A setup window, if it has one, opens on top.</source>
-            <translation type="unfinished" />
+            <translation>Tam odgovorite na njegova vprašanja. Namestitveno okno, če ga ima, se odpre na vrhu.</translation>
         </message>
         <message>
             <source>With the same access to your files as you</source>
-            <translation type="unfinished" />
+            <translation>Z enakim dostopom do vaših datotek kot vi</translation>
         </message>
         <message>
             <source>Edit it instead</source>
-            <translation type="unfinished" />
+            <translation>Raje uredi</translation>
         </message>
         <message>
             <source>Run</source>
-            <translation type="unfinished" />
+            <translation>Zaženi</translation>
         </message>
     </context>
 </TS>

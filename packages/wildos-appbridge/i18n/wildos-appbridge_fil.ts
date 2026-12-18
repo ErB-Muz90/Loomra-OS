@@ -357,106 +357,106 @@
         <name>RunFile</name>
         <message>
             <source>%1 can't be read. It may belong to another account, or the drive it's on may be gone.</source>
-            <translation type="unfinished" />
+            <translation>Hindi mabasa ang %1. Baka pag-aari ito ng ibang account, o baka wala na ang drive na kinalalagyan nito.</translation>
         </message>
         <message>
             <source>%1 isn't a program or a script, so there's nothing to run.</source>
-            <translation type="unfinished" />
+            <translation>Hindi program o script ang %1, kaya walang mapapatakbo.</translation>
         </message>
         <message>
             <source>%1 is made for a different type of processor, so it can't run on this PC. Download the version marked x86_64 or amd64 instead.</source>
-            <translation type="unfinished">Ginawa ang %1 para sa ibang uri ng processor, kaya hindi ito tatakbo sa PC na ito. I-download na lang ang bersyong may markang x86_64 o amd64.</translation>
+            <translation>Ginawa ang %1 para sa ibang uri ng processor, kaya hindi ito tatakbo sa PC na ito. I-download na lang ang bersyong may markang x86_64 o amd64.</translation>
         </message>
         <message>
             <source>This PC is set up so programs can't run from your Home folder, as a security setting. Wild OS won't work round it. Install apps from the Store, or ask whoever manages this PC.</source>
-            <translation type="unfinished" />
+            <translation>Naka-set up ang PC na ito para hindi makatakbo ang mga program mula sa iyong Home folder, bilang setting sa seguridad. Hindi ito iiwasan ng Wild OS. Mag-install ng mga app mula sa Store, o magtanong sa namamahala ng PC na ito.</translation>
         </message>
         <message>
             <source>Programs can't run from the drive %1 is on. Copy it to a folder in Home, such as Downloads, and open it from there.</source>
-            <translation type="unfinished" />
+            <translation>Hindi makakatakbo ang mga program mula sa drive na kinalalagyan ng %1. Kopyahin ito sa isang folder sa Home, gaya ng Mga Download, at buksan ito mula roon.</translation>
         </message>
         <message>
             <source>%1 needs %2, which isn't on this PC.</source>
-            <translation type="unfinished" />
+            <translation>Kailangan ng %1 ang %2, na wala sa PC na ito.</translation>
         </message>
         <message>
             <source>%1 can't run from here. Copy it to a folder in Home, such as Downloads, and try again.</source>
-            <translation type="unfinished">Hindi tatakbo ang %1 mula rito. Kopyahin ito sa isang folder sa Home, gaya ng Mga Download, at subukan ulit.</translation>
+            <translation>Hindi makakatakbo ang %1 mula rito. Kopyahin ito sa isang folder sa Home, gaya ng Mga Download, at subukan ulit.</translation>
         </message>
         <message>
             <source>%1 didn't start.</source>
-            <translation type="unfinished" />
+            <translation>Hindi nagsimula ang %1.</translation>
         </message>
         <message>
             <source>Finished. Press Enter to close this window.</source>
-            <translation type="unfinished" />
+            <translation>Tapos na. Pindutin ang Enter para isara ang window na ito.</translation>
         </message>
         <message>
             <source>It stopped with an error (code %1). Press Enter to close this window.</source>
-            <translation type="unfinished" />
+            <translation>Huminto ito nang may error (code %1). Pindutin ang Enter para isara ang window na ito.</translation>
         </message>
         <message>
             <source>Terminal didn't open, so %1 can't run.</source>
-            <translation type="unfinished" />
+            <translation>Hindi nagbukas ang Terminal, kaya hindi mapapatakbo ang %1.</translation>
         </message>
     </context>
     <context>
         <name>RunWindow</name>
         <message>
             <source>Do you want to run this file?</source>
-            <translation type="unfinished" />
+            <translation>Gusto mo bang patakbuhin ang file na ito?</translation>
         </message>
         <message>
             <source>This file can't run</source>
-            <translation type="unfinished" />
+            <translation>Hindi mapapatakbo ang file na ito</translation>
         </message>
         <message>
             <source>This is a Linux installer that didn't come from the Store, and nothing has checked it.</source>
-            <translation type="unfinished" />
+            <translation>Isa itong Linux installer na hindi galing sa Store, at walang sumuri rito.</translation>
         </message>
         <message>
             <source>This is a script that didn't come from the Store, and nothing has checked it.</source>
-            <translation type="unfinished" />
+            <translation>Isa itong script na hindi galing sa Store, at walang sumuri rito.</translation>
         </message>
         <message>
             <source>This is a Linux program that didn't come from the Store, and nothing has checked it.</source>
-            <translation type="unfinished" />
+            <translation>Isa itong Linux program na hindi galing sa Store, at walang sumuri rito.</translation>
         </message>
         <message>
             <source>Once it runs, it can open, change or delete anything in your account. Only run it if you trust where it came from.</source>
-            <translation type="unfinished" />
+            <translation>Kapag tumakbo ito, puwede nitong buksan, baguhin o tanggalin ang kahit ano sa account mo. Patakbuhin lang ito kung pinagkakatiwalaan mo ang pinanggalingan nito.</translation>
         </message>
         <message>
             <source>Downloaded from %1</source>
-            <translation type="unfinished" />
+            <translation>Na-download mula sa %1</translation>
         </message>
         <message>
             <source>Only run files you trust</source>
-            <translation type="unfinished" />
+            <translation>Patakbuhin lang ang mga file na pinagkakatiwalaan mo</translation>
         </message>
         <message>
             <source>Opens in Terminal</source>
-            <translation type="unfinished" />
+            <translation>Bubukas sa Terminal</translation>
         </message>
         <message>
             <source>Runs as you</source>
-            <translation type="unfinished" />
+            <translation>Tatakbo bilang ikaw</translation>
         </message>
         <message>
             <source>Answer its questions there. A setup window, if it has one, opens on top.</source>
-            <translation type="unfinished" />
+            <translation>Sagutin doon ang mga tanong nito. Kung may setup window ito, bubukas iyon sa ibabaw.</translation>
         </message>
         <message>
             <source>With the same access to your files as you</source>
-            <translation type="unfinished" />
+            <translation>Na may parehong access sa iyong mga file gaya mo</translation>
         </message>
         <message>
             <source>Edit it instead</source>
-            <translation type="unfinished" />
+            <translation>I-edit na lang</translation>
         </message>
         <message>
             <source>Run</source>
-            <translation type="unfinished" />
+            <translation>Patakbuhin</translation>
         </message>
     </context>
 </TS>

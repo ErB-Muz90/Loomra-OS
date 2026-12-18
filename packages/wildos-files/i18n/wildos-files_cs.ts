@@ -1858,23 +1858,23 @@
         </message>
         <message>
             <source>Click items as follows</source>
-            <translation type="unfinished" />
+            <translation>Kliknutí na položky</translation>
         </message>
         <message>
             <source>Single-click to open an item (point to select)</source>
-            <translation type="unfinished" />
+            <translation>Otevírat položky jedním kliknutím (vybírat ukázáním)</translation>
         </message>
         <message>
             <source>Underline icon titles only when I point at them</source>
-            <translation type="unfinished" />
+            <translation>Podtrhávat názvy ikon pouze při ukázání na ně</translation>
         </message>
         <message>
             <source>Always underline icon titles</source>
-            <translation type="unfinished" />
+            <translation>Vždy podtrhávat názvy ikon</translation>
         </message>
         <message>
             <source>Double-click to open an item (single-click to select)</source>
-            <translation type="unfinished" />
+            <translation>Otevírat položky poklepáním (vybírat kliknutím)</translation>
         </message>
     </context>
     <context>

@@ -97,15 +97,15 @@
         </message>
         <message>
             <source>Wild OS couldn't check passwords just now. Select Yes to try again.</source>
-            <translation type="unfinished" />
+            <translation>Wild OS ஆல் இப்போது கடவுச்சொற்களைச் சரிபார்க்க முடியவில்லை. மீண்டும் முயல ஆம் என்பதைத் தேர்ந்தெடுக்கவும்.</translation>
         </message>
         <message>
             <source>This request can't be approved any more, whatever the password. Select No, then try again in the app that asked.</source>
-            <translation type="unfinished" />
+            <translation>கடவுச்சொல் எதுவாக இருந்தாலும், இந்தக் கோரிக்கையை இனி அனுமதிக்க முடியாது. இல்லை என்பதைத் தேர்ந்தெடுத்து, பிறகு கேட்ட பயன்பாட்டில் மீண்டும் முயலவும்.</translation>
         </message>
         <message>
             <source>Wild OS couldn't check that password, so it wasn't counted as wrong. Try again.</source>
-            <translation type="unfinished" />
+            <translation>Wild OS ஆல் அந்தக் கடவுச்சொல்லைச் சரிபார்க்க முடியவில்லை, எனவே அது தவறானதாகக் கணக்கிடப்படவில்லை. மீண்டும் முயலவும்.</translation>
         </message>
     </context>
     <context>

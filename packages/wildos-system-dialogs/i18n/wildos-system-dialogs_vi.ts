@@ -97,15 +97,15 @@
         </message>
         <message>
             <source>Wild OS couldn't check passwords just now. Select Yes to try again.</source>
-            <translation type="unfinished" />
+            <translation>Wild OS không thể kiểm tra mật khẩu lúc này. Chọn Có để thử lại.</translation>
         </message>
         <message>
             <source>This request can't be approved any more, whatever the password. Select No, then try again in the app that asked.</source>
-            <translation type="unfinished" />
+            <translation>Yêu cầu này không thể được chấp thuận nữa, dù mật khẩu là gì. Chọn Không, rồi thử lại trong ứng dụng đã yêu cầu.</translation>
         </message>
         <message>
             <source>Wild OS couldn't check that password, so it wasn't counted as wrong. Try again.</source>
-            <translation type="unfinished" />
+            <translation>Wild OS không thể kiểm tra mật khẩu đó, nên mật khẩu không bị tính là sai. Hãy thử lại.</translation>
         </message>
     </context>
     <context>

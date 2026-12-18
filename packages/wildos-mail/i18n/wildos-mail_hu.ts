@@ -938,7 +938,7 @@
         </message>
         <message>
             <source>Send / Receive</source>
-            <translation type="unfinished" />
+            <translation>Küldés és fogadás</translation>
         </message>
     </context>
     <context>
@@ -2819,27 +2819,27 @@
         <name>MailTray</name>
         <message>
             <source>Mail</source>
-            <translation type="unfinished" />
+            <translation>Levelezés</translation>
         </message>
         <message>
             <source>Open Mail</source>
-            <translation type="unfinished" />
+            <translation>A Levelezés megnyitása</translation>
         </message>
         <message>
             <source>Work offline</source>
-            <translation type="unfinished" />
+            <translation>Kapcsolat nélküli munka</translation>
         </message>
         <message>
             <source>Quit Mail</source>
-            <translation type="unfinished" />
+            <translation>Kilépés a Levelezésből</translation>
         </message>
         <message>
             <source>Working offline</source>
-            <translation type="unfinished" />
+            <translation>Kapcsolat nélküli munka</translation>
         </message>
         <message>
             <source>Checking for new mail</source>
-            <translation type="unfinished" />
+            <translation>Új levelek keresése</translation>
         </message>
     </context>
     <context>
@@ -3386,23 +3386,23 @@ Fiók mozgatása fel vagy le: Alt+Fel, Alt+Le</translation>
         </message>
         <message>
             <source>You're working offline. Nothing connects until you go back online, and anything you send waits in the Outbox.</source>
-            <translation type="unfinished" />
+            <translation>Kapcsolat nélkül dolgozik. Semmi sem csatlakozik, amíg újra online nem lesz, és amit elküld, a Kimenő levelek között vár.</translation>
         </message>
         <message>
             <source>Work online</source>
-            <translation type="unfinished" />
+            <translation>Online munka</translation>
         </message>
         <message>
             <source>Send / Receive</source>
-            <translation type="unfinished" />
+            <translation>Küldés és fogadás</translation>
         </message>
         <message>
             <source>Send and receive</source>
-            <translation type="unfinished" />
+            <translation>Küldés és fogadás</translation>
         </message>
         <message>
             <source>Check for new mail and send what is waiting in the Outbox</source>
-            <translation type="unfinished" />
+            <translation>Új levelek keresése és a Kimenő levelek között várakozók elküldése</translation>
         </message>
     </context>
     <context>
@@ -4816,7 +4816,7 @@ elolvasva: %4.</translation>
         </message>
         <message>
             <source>Send / Receive</source>
-            <translation type="unfinished" />
+            <translation>Küldés és fogadás</translation>
         </message>
     </context>
     <context>
@@ -6946,15 +6946,15 @@ elolvasva: %4.</translation>
         <name>WorkOfflineButton</name>
         <message>
             <source>Work offline</source>
-            <translation type="unfinished" />
+            <translation>Kapcsolat nélküli munka</translation>
         </message>
         <message>
             <source>Working offline. Turn off to connect again.</source>
-            <translation type="unfinished" />
+            <translation>Kapcsolat nélküli munka. Kapcsolja ki az újracsatlakozáshoz.</translation>
         </message>
         <message>
             <source>Stop Mail, Calendar, People and Tasks connecting until you turn this off</source>
-            <translation type="unfinished" />
+            <translation>A Levelezés, a Naptár, a Személyek és a Feladatok nem csatlakozik, amíg ki nem kapcsolja</translation>
         </message>
     </context>
 </TS>

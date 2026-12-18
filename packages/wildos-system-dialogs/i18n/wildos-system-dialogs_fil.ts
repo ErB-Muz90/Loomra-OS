@@ -97,15 +97,15 @@
         </message>
         <message>
             <source>Wild OS couldn't check passwords just now. Select Yes to try again.</source>
-            <translation type="unfinished" />
+            <translation>Hindi makapag-check ng mga password ang Wild OS ngayon. Piliin ang Oo para subukan ulit.</translation>
         </message>
         <message>
             <source>This request can't be approved any more, whatever the password. Select No, then try again in the app that asked.</source>
-            <translation type="unfinished" />
+            <translation>Hindi na maaaprubahan ang request na ito, anuman ang password. Piliin ang Hindi, pagkatapos subukan ulit sa app na humiling.</translation>
         </message>
         <message>
             <source>Wild OS couldn't check that password, so it wasn't counted as wrong. Try again.</source>
-            <translation type="unfinished" />
+            <translation>Hindi ma-check ng Wild OS ang password na iyon, kaya hindi ito binilang na mali. Subukan ulit.</translation>
         </message>
     </context>
     <context>

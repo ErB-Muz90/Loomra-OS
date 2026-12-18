@@ -938,7 +938,7 @@
         </message>
         <message>
             <source>Send / Receive</source>
-            <translation type="unfinished" />
+            <translation>Siųsti / gauti</translation>
         </message>
     </context>
     <context>
@@ -2827,27 +2827,27 @@
         <name>MailTray</name>
         <message>
             <source>Mail</source>
-            <translation type="unfinished">Paštas</translation>
+            <translation>Paštas</translation>
         </message>
         <message>
             <source>Open Mail</source>
-            <translation type="unfinished" />
+            <translation>Atidaryti Paštą</translation>
         </message>
         <message>
             <source>Work offline</source>
-            <translation type="unfinished" />
+            <translation>Dirbti neprisijungus</translation>
         </message>
         <message>
             <source>Quit Mail</source>
-            <translation type="unfinished" />
+            <translation>Išeiti iš Pašto</translation>
         </message>
         <message>
             <source>Working offline</source>
-            <translation type="unfinished" />
+            <translation>Dirbama neprisijungus</translation>
         </message>
         <message>
             <source>Checking for new mail</source>
-            <translation type="unfinished" />
+            <translation>Ieškoma naujų laiškų</translation>
         </message>
     </context>
     <context>
@@ -3394,23 +3394,23 @@ Perkelti paskyrą aukštyn ar žemyn: Alt+Aukštyn, Alt+Žemyn</translation>
         </message>
         <message>
             <source>You're working offline. Nothing connects until you go back online, and anything you send waits in the Outbox.</source>
-            <translation type="unfinished" />
+            <translation>Dirbate neprisijungę. Niekas neprisijungs, kol vėl neprisijungsite, o tai, ką siunčiate, lauks Siunčiamuosiuose.</translation>
         </message>
         <message>
             <source>Work online</source>
-            <translation type="unfinished" />
+            <translation>Dirbti prisijungus</translation>
         </message>
         <message>
             <source>Send / Receive</source>
-            <translation type="unfinished" />
+            <translation>Siųsti / gauti</translation>
         </message>
         <message>
             <source>Send and receive</source>
-            <translation type="unfinished" />
+            <translation>Siųsti ir gauti</translation>
         </message>
         <message>
             <source>Check for new mail and send what is waiting in the Outbox</source>
-            <translation type="unfinished" />
+            <translation>Ieškoti naujų laiškų ir išsiųsti tai, kas laukia Siunčiamuosiuose</translation>
         </message>
     </context>
     <context>
@@ -4828,7 +4828,7 @@ perskaitytas %4.</translation>
         </message>
         <message>
             <source>Send / Receive</source>
-            <translation type="unfinished" />
+            <translation>Siųsti / gauti</translation>
         </message>
     </context>
     <context>
@@ -6958,15 +6958,15 @@ perskaitytas %4.</translation>
         <name>WorkOfflineButton</name>
         <message>
             <source>Work offline</source>
-            <translation type="unfinished" />
+            <translation>Dirbti neprisijungus</translation>
         </message>
         <message>
             <source>Working offline. Turn off to connect again.</source>
-            <translation type="unfinished" />
+            <translation>Dirbama neprisijungus. Išjunkite, kad vėl prisijungtumėte.</translation>
         </message>
         <message>
             <source>Stop Mail, Calendar, People and Tasks connecting until you turn this off</source>
-            <translation type="unfinished" />
+            <translation>Neleisti Paštui, Kalendoriui, Žmonėms ir Užduotims jungtis, kol tai išjungsite</translation>
         </message>
     </context>
 </TS>

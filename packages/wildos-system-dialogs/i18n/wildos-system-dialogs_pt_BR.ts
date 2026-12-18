@@ -97,15 +97,15 @@
         </message>
         <message>
             <source>Wild OS couldn't check passwords just now. Select Yes to try again.</source>
-            <translation type="unfinished" />
+            <translation>O Wild OS não conseguiu verificar senhas agora. Selecione Sim para tentar novamente.</translation>
         </message>
         <message>
             <source>This request can't be approved any more, whatever the password. Select No, then try again in the app that asked.</source>
-            <translation type="unfinished" />
+            <translation>Esta solicitação não pode mais ser aprovada, seja qual for a senha. Selecione Não e tente novamente no aplicativo que fez o pedido.</translation>
         </message>
         <message>
             <source>Wild OS couldn't check that password, so it wasn't counted as wrong. Try again.</source>
-            <translation type="unfinished" />
+            <translation>O Wild OS não conseguiu verificar essa senha, então ela não foi contada como errada. Tente novamente.</translation>
         </message>
     </context>
     <context>

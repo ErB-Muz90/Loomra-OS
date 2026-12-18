@@ -97,15 +97,15 @@
         </message>
         <message>
             <source>Wild OS couldn't check passwords just now. Select Yes to try again.</source>
-            <translation type="unfinished" />
+            <translation>Wild OS teraz nemohol overiť heslá. Ak to chcete skúsiť znova, vyberte Áno.</translation>
         </message>
         <message>
             <source>This request can't be approved any more, whatever the password. Select No, then try again in the app that asked.</source>
-            <translation type="unfinished" />
+            <translation>Túto požiadavku už nemožno schváliť, nech je heslo akékoľvek. Vyberte Nie a skúste to znova v aplikácii, ktorá o ňu požiadala.</translation>
         </message>
         <message>
             <source>Wild OS couldn't check that password, so it wasn't counted as wrong. Try again.</source>
-            <translation type="unfinished" />
+            <translation>Wild OS nemohol overiť toto heslo, takže sa nepočíta ako nesprávne. Skúste to znova.</translation>
         </message>
     </context>
     <context>

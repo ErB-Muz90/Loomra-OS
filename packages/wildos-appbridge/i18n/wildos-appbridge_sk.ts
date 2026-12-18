@@ -357,106 +357,106 @@
         <name>RunFile</name>
         <message>
             <source>%1 can't be read. It may belong to another account, or the drive it's on may be gone.</source>
-            <translation type="unfinished" />
+            <translation>%1 sa nedá prečítať. Môže patriť inému kontu alebo jednotka, na ktorej je, už nemusí byť pripojená.</translation>
         </message>
         <message>
             <source>%1 isn't a program or a script, so there's nothing to run.</source>
-            <translation type="unfinished" />
+            <translation>%1 nie je program ani skript, takže nie je čo spustiť.</translation>
         </message>
         <message>
             <source>%1 is made for a different type of processor, so it can't run on this PC. Download the version marked x86_64 or amd64 instead.</source>
-            <translation type="unfinished">%1 je určená pre iný typ procesora, takže v tomto počítači nepobeží. Namiesto toho si stiahnite verziu označenú x86_64 alebo amd64.</translation>
+            <translation>%1 je určený pre iný typ procesora, takže v tomto počítači nepobeží. Namiesto toho si stiahnite verziu označenú x86_64 alebo amd64.</translation>
         </message>
         <message>
             <source>This PC is set up so programs can't run from your Home folder, as a security setting. Wild OS won't work round it. Install apps from the Store, or ask whoever manages this PC.</source>
-            <translation type="unfinished" />
+            <translation>Tento počítač je z bezpečnostných dôvodov nastavený tak, aby programy nemohli bežať z vášho domovského priečinka. Wild OS to obchádzať nebude. Inštalujte aplikácie zo Storu alebo sa obráťte na správcu tohto počítača.</translation>
         </message>
         <message>
             <source>Programs can't run from the drive %1 is on. Copy it to a folder in Home, such as Downloads, and open it from there.</source>
-            <translation type="unfinished" />
+            <translation>Z jednotky, na ktorej je %1, sa programy nedajú spúšťať. Skopírujte ho do priečinka v domovskom priečinku, napríklad do Stiahnutých súborov, a otvorte ho odtiaľ.</translation>
         </message>
         <message>
             <source>%1 needs %2, which isn't on this PC.</source>
-            <translation type="unfinished" />
+            <translation>%1 potrebuje %2, ktoré v tomto počítači nie je.</translation>
         </message>
         <message>
             <source>%1 can't run from here. Copy it to a folder in Home, such as Downloads, and try again.</source>
-            <translation type="unfinished">%1 sa odtiaľto nedá spustiť. Skopírujte ho do priečinka v časti Domov, napríklad Stiahnuté súbory, a skúste to znova.</translation>
+            <translation>%1 sa odtiaľto nedá spustiť. Skopírujte ho do priečinka v domovskom priečinku, napríklad do Stiahnutých súborov, a skúste to znova.</translation>
         </message>
         <message>
             <source>%1 didn't start.</source>
-            <translation type="unfinished" />
+            <translation>%1 sa nespustil.</translation>
         </message>
         <message>
             <source>Finished. Press Enter to close this window.</source>
-            <translation type="unfinished" />
+            <translation>Hotovo. Stlačením klávesu Enter zatvoríte toto okno.</translation>
         </message>
         <message>
             <source>It stopped with an error (code %1). Press Enter to close this window.</source>
-            <translation type="unfinished" />
+            <translation>Skončilo s chybou (kód %1). Stlačením klávesu Enter zatvoríte toto okno.</translation>
         </message>
         <message>
             <source>Terminal didn't open, so %1 can't run.</source>
-            <translation type="unfinished" />
+            <translation>Terminal sa neotvoril, takže %1 sa nedá spustiť.</translation>
         </message>
     </context>
     <context>
         <name>RunWindow</name>
         <message>
             <source>Do you want to run this file?</source>
-            <translation type="unfinished" />
+            <translation>Chcete spustiť tento súbor?</translation>
         </message>
         <message>
             <source>This file can't run</source>
-            <translation type="unfinished" />
+            <translation>Tento súbor sa nedá spustiť</translation>
         </message>
         <message>
             <source>This is a Linux installer that didn't come from the Store, and nothing has checked it.</source>
-            <translation type="unfinished" />
+            <translation>Toto je inštalátor pre Linux, ktorý nepochádza zo Storu, a nič ho neskontrolovalo.</translation>
         </message>
         <message>
             <source>This is a script that didn't come from the Store, and nothing has checked it.</source>
-            <translation type="unfinished" />
+            <translation>Toto je skript, ktorý nepochádza zo Storu, a nič ho neskontrolovalo.</translation>
         </message>
         <message>
             <source>This is a Linux program that didn't come from the Store, and nothing has checked it.</source>
-            <translation type="unfinished" />
+            <translation>Toto je program pre Linux, ktorý nepochádza zo Storu, a nič ho neskontrolovalo.</translation>
         </message>
         <message>
             <source>Once it runs, it can open, change or delete anything in your account. Only run it if you trust where it came from.</source>
-            <translation type="unfinished" />
+            <translation>Po spustení môže otvoriť, zmeniť alebo odstrániť čokoľvek vo vašom konte. Spúšťajte ho, len ak dôverujete jeho zdroju.</translation>
         </message>
         <message>
             <source>Downloaded from %1</source>
-            <translation type="unfinished" />
+            <translation>Stiahnuté z %1</translation>
         </message>
         <message>
             <source>Only run files you trust</source>
-            <translation type="unfinished" />
+            <translation>Spúšťajte len súbory, ktorým dôverujete</translation>
         </message>
         <message>
             <source>Opens in Terminal</source>
-            <translation type="unfinished" />
+            <translation>Otvorí sa v aplikácii Terminal</translation>
         </message>
         <message>
             <source>Runs as you</source>
-            <translation type="unfinished" />
+            <translation>Beží pod vaším kontom</translation>
         </message>
         <message>
             <source>Answer its questions there. A setup window, if it has one, opens on top.</source>
-            <translation type="unfinished" />
+            <translation>Tam odpovedzte na jeho otázky. Okno inštalácie, ak nejaké má, sa otvorí navrchu.</translation>
         </message>
         <message>
             <source>With the same access to your files as you</source>
-            <translation type="unfinished" />
+            <translation>S rovnakým prístupom k vašim súborom ako vy</translation>
         </message>
         <message>
             <source>Edit it instead</source>
-            <translation type="unfinished" />
+            <translation>Radšej upraviť</translation>
         </message>
         <message>
             <source>Run</source>
-            <translation type="unfinished" />
+            <translation>Spustiť</translation>
         </message>
     </context>
 </TS>

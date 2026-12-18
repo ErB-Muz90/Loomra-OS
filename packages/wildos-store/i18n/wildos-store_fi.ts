@@ -1049,7 +1049,7 @@ Säilytä kaikki, mitä teet.</translation>
         </message>
         <message>
             <source>Apps installed for everyone on this PC need the administrator password to update.</source>
-            <translation type="unfinished" />
+            <translation>Kaikille tähän tietokoneeseen asennettujen sovellusten päivittäminen vaatii järjestelmänvalvojan salasanan.</translation>
         </message>
     </context>
     <context>
@@ -2177,7 +2177,7 @@ Säilytä kaikki, mitä teet.</translation>
         </message>
         <message>
             <source>From %1</source>
-            <translation type="unfinished">Lähde: %1</translation>
+            <translation>Lähde: %1</translation>
         </message>
     </context>
     <context>

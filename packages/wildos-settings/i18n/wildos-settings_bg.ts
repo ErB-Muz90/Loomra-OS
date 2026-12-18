@@ -3571,7 +3571,7 @@
         </message>
         <message>
             <source>The start-up menu could not be updated, so nothing changes at the next restart. What went wrong is in /var/log/wildos/32bit.log.</source>
-            <translation type="unfinished" />
+            <translation>Менюто за стартиране не можа да се актуализира, затова при следващото рестартиране нищо няма да се промени. Какво се е объркало, има в /var/log/wildos/32bit.log.</translation>
         </message>
     </context>
     <context>
@@ -3745,11 +3745,11 @@
         </message>
         <message>
             <source>Show seconds in the clock</source>
-            <translation type="unfinished">Показване на секундите в часовника</translation>
+            <translation>Показване на секундите в часовника</translation>
         </message>
         <message>
             <source>In the taskbar clock</source>
-            <translation type="unfinished" />
+            <translation>В часовника на лентата на задачите</translation>
         </message>
     </context>
     <context>
@@ -4505,11 +4505,11 @@
         </message>
         <message>
             <source>Its driver is installed and starts after a restart.</source>
-            <translation type="unfinished" />
+            <translation>Драйверът му е инсталиран и стартира след рестартиране.</translation>
         </message>
         <message>
             <source>Linux has no driver for it. Wild OS can download one, with the camera's own software from Apple.</source>
-            <translation type="unfinished" />
+            <translation>Linux няма драйвер за него. Wild OS може да изтегли такъв заедно със собствения софтуер на камерата от Apple.</translation>
         </message>
     </context>
     <context>
@@ -4972,78 +4972,78 @@
         <name>FaceTimeCamera</name>
         <message>
             <source>Waiting for your password</source>
-            <translation type="unfinished" />
+            <translation>Изчаква се паролата ви</translation>
         </message>
         <message>
             <source>Nothing was changed because the password was not given.</source>
-            <translation type="unfinished" />
+            <translation>Нищо не е променено, защото паролата не беше въведена.</translation>
         </message>
         <message>
             <source>The driver could not be set up on this PC, so nothing was changed.</source>
-            <translation type="unfinished">Драйверът не можа да бъде настроен на този компютър, затова нищо не беше променено.</translation>
+            <translation>Драйверът не можа да се настрои на този компютър, затова нищо не е променено.</translation>
         </message>
         <message>
             <source>The camera's software could not be downloaded from Apple, so nothing was changed. Check the internet connection and try again.</source>
-            <translation type="unfinished" />
+            <translation>Софтуерът на камерата не можа да се изтегли от Apple, затова нищо не е променено. Проверете интернет връзката и опитайте отново.</translation>
         </message>
         <message>
             <source>The driver could not be removed. Try again.</source>
-            <translation type="unfinished">Драйверът не можа да бъде премахнат. Опитайте отново.</translation>
+            <translation>Драйверът не можа да се премахне. Опитайте отново.</translation>
         </message>
         <message>
             <source>The driver could not be downloaded. Check the internet connection and try again.</source>
-            <translation type="unfinished">Драйверът не можа да бъде изтеглен. Проверете интернет връзката и опитайте отново.</translation>
+            <translation>Драйверът не можа да се изтегли. Проверете интернет връзката и опитайте отново.</translation>
         </message>
     </context>
     <context>
         <name>FaceTimeCameraCard</name>
         <message>
             <source>FaceTime HD camera</source>
-            <translation type="unfinished" />
+            <translation>Камера FaceTime HD</translation>
         </message>
         <message>
             <source>This takes a minute or two.</source>
-            <translation type="unfinished">Това отнема минута-две.</translation>
+            <translation>Това отнема минута-две.</translation>
         </message>
         <message>
             <source>Try again</source>
-            <translation type="unfinished">Опитайте отново</translation>
+            <translation>Опитайте отново</translation>
         </message>
         <message>
             <source>One more step at the next restart</source>
-            <translation type="unfinished">Още една стъпка при следващото рестартиране</translation>
+            <translation>Още една стъпка при следващото рестартиране</translation>
         </message>
         <message>
             <source>Secure Boot is on, so your Mac needs to trust the key that signed the camera's driver. When it restarts, a blue screen appears before Wild OS. Press a key to continue, then choose Enroll MOK, Continue and Yes, type this code and press Enter, then choose Reboot.</source>
-            <translation type="unfinished" />
+            <translation>Secure Boot е включен, затова вашият Mac трябва да се довери на ключа, подписал драйвера на камерата. При рестартиране преди Wild OS се появява син екран. Натиснете клавиш, за да продължите, после изберете Enroll MOK, Continue и Yes, въведете този код, натиснете Enter, после изберете Reboot.</translation>
         </message>
         <message>
             <source>Nothing appears on screen as you type it. If the blue screen goes by, the camera stays off until the key is enrolled. Remove the driver and get it again from here for a new code.</source>
-            <translation type="unfinished" />
+            <translation>Докато го въвеждате, на екрана не се появява нищо. Ако синият екран отмине, камерата остава изключена, докато ключът не бъде регистриран. Премахнете драйвера и го изтеглете отново оттук, за да получите нов код.</translation>
         </message>
         <message>
             <source>Restart to finish</source>
-            <translation type="unfinished" />
+            <translation>Рестартирайте, за да завършите</translation>
         </message>
         <message>
             <source>The camera starts after the restart.</source>
-            <translation type="unfinished" />
+            <translation>Камерата стартира след рестартирането.</translation>
         </message>
         <message>
             <source>Restart now</source>
-            <translation type="unfinished">Рестартиране сега</translation>
+            <translation>Рестартиране сега</translation>
         </message>
         <message>
             <source>Ready. Your apps can use the camera now.</source>
-            <translation type="unfinished" />
+            <translation>Готово. Приложенията ви вече могат да използват камерата.</translation>
         </message>
         <message>
             <source>Driver installed, but the camera didn't start. Restart your Mac to try again.</source>
-            <translation type="unfinished" />
+            <translation>Драйверът е инсталиран, но камерата не се стартира. Рестартирайте вашия Mac, за да опитате отново.</translation>
         </message>
         <message>
             <source>Remove driver</source>
-            <translation type="unfinished">Премахване на драйвера</translation>
+            <translation>Премахване на драйвера</translation>
         </message>
     </context>
     <context>
@@ -7140,11 +7140,11 @@
         </message>
         <message>
             <source>The package manager stopped before changing anything. Show details has what it said.</source>
-            <translation type="unfinished" />
+            <translation>Диспечерът на пакети спря, преди да промени каквото и да е. Какво е съобщил, вижте с „Показване на подробностите“.</translation>
         </message>
         <message>
             <source>The package manager stopped before changing anything. It said: %1</source>
-            <translation type="unfinished" />
+            <translation>Диспечерът на пакети спря, преди да промени каквото и да е. Той съобщи: %1</translation>
         </message>
     </context>
     <context>
@@ -10905,35 +10905,35 @@
         </message>
         <message>
             <source>Files and folders</source>
-            <translation type="unfinished">Файлове и папки</translation>
+            <translation>Файлове и папки</translation>
         </message>
         <message>
             <source>Click items as follows</source>
-            <translation type="unfinished" />
+            <translation>Щракване върху елементите по следния начин</translation>
         </message>
         <message>
             <source>For Files, the desktop and the open and save windows of every app</source>
-            <translation type="unfinished" />
+            <translation>За Файлове, работния плот и прозорците за отваряне и запазване на всяко приложение</translation>
         </message>
         <message>
             <source>Double-click to open an item</source>
-            <translation type="unfinished" />
+            <translation>Отваряне на елемент с двойно щракване</translation>
         </message>
         <message>
             <source>Single-click to open an item</source>
-            <translation type="unfinished" />
+            <translation>Отваряне на елемент с едно щракване</translation>
         </message>
         <message>
             <source>Underline icon titles</source>
-            <translation type="unfinished" />
+            <translation>Подчертаване на заглавията на иконите</translation>
         </message>
         <message>
             <source>Only when I point at them</source>
-            <translation type="unfinished" />
+            <translation>Само при посочване</translation>
         </message>
         <message>
             <source>Always</source>
-            <translation type="unfinished">Винаги</translation>
+            <translation>Винаги</translation>
         </message>
     </context>
     <context>
@@ -11084,47 +11084,47 @@
         </message>
         <message>
             <source>Corners and edges do nothing while the app in front fills the screen</source>
-            <translation type="unfinished" />
+            <translation>Ъглите и краищата не правят нищо, докато приложението отпред запълва екрана</translation>
         </message>
         <message>
             <source>How long the pointer rests in a corner, or pushes against an edge, before it acts</source>
-            <translation type="unfinished" />
+            <translation>Колко дълго показалецът стои в ъгъл или натиска към край, преди да се задейства</translation>
         </message>
         <message>
             <source>Every corner and edge does nothing until you choose</source>
-            <translation type="unfinished" />
+            <translation>Нито един ъгъл или край не прави нищо, докато не изберете</translation>
         </message>
         <message>
             <source>Hot edges</source>
-            <translation type="unfinished" />
+            <translation>Активни краища</translation>
         </message>
         <message>
             <source>Top edge</source>
-            <translation type="unfinished" />
+            <translation>Горен край</translation>
         </message>
         <message>
             <source>Bottom edge</source>
-            <translation type="unfinished" />
+            <translation>Долен край</translation>
         </message>
         <message>
             <source>Left edge</source>
-            <translation type="unfinished" />
+            <translation>Ляв край</translation>
         </message>
         <message>
             <source>Right edge</source>
-            <translation type="unfinished" />
+            <translation>Десен край</translation>
         </message>
         <message>
             <source>Push the pointer against the middle of the edge</source>
-            <translation type="unfinished" />
+            <translation>Натиснете показалеца към средата на края</translation>
         </message>
         <message>
             <source>Hold</source>
-            <translation type="unfinished">Задръжте</translation>
+            <translation>Задръжте</translation>
         </message>
         <message>
             <source>%1, key to hold</source>
-            <translation type="unfinished">%1, клавиш за задържане</translation>
+            <translation>%1, клавиш за задържане</translation>
         </message>
     </context>
     <context>
@@ -19575,23 +19575,23 @@
         </message>
         <message>
             <source>5.1 surround</source>
-            <translation type="unfinished" />
+            <translation>Съраунд 5.1</translation>
         </message>
         <message>
             <source>7.1 surround</source>
-            <translation type="unfinished" />
+            <translation>Съраунд 7.1</translation>
         </message>
         <message>
             <source>Stereo</source>
-            <translation type="unfinished" />
+            <translation>Стерео</translation>
         </message>
         <message>
             <source>Speaker setup</source>
-            <translation type="unfinished" />
+            <translation>Настройка на високоговорителите</translation>
         </message>
         <message>
             <source>The speakers this output plays to. A home cinema receiver or a TV with surround can take 5.1 or 7.1.</source>
-            <translation type="unfinished" />
+            <translation>Високоговорителите, към които възпроизвежда този изход. Приемник за домашно кино или телевизор със съраунд поддържат 5.1 или 7.1.</translation>
         </message>
     </context>
     <context>
@@ -20015,7 +20015,7 @@
         </message>
         <message>
             <source>Not on yet: the start-up menu could not be updated, so restarting won't finish it. Turn it off and on again to try again. What went wrong is in /var/log/wildos/32bit.log.</source>
-            <translation type="unfinished" />
+            <translation>Още не е включено: менюто за стартиране не можа да се актуализира, затова рестартирането няма да го завърши. Изключете и включете отново, за да опитате пак. Какво се е объркало, има в /var/log/wildos/32bit.log.</translation>
         </message>
     </context>
     <context>
@@ -20812,15 +20812,15 @@
         </message>
         <message>
             <source>Start</source>
-            <translation type="unfinished" />
+            <translation>Старт</translation>
         </message>
         <message>
             <source>Let me resize Start</source>
-            <translation type="unfinished" />
+            <translation>Разрешаване на преоразмеряването на Старт</translation>
         </message>
         <message>
             <source>Drag Start's top or side edge to fit more pinned apps. Off, its edges stay put and Start keeps the size it has</source>
-            <translation type="unfinished" />
+            <translation>Плъзнете горния или страничния край на Старт, за да се поберат повече закачени приложения. Когато е изключено, краищата му остават на място и Старт запазва размера си</translation>
         </message>
     </context>
     <context>
@@ -21380,23 +21380,23 @@
         </message>
         <message>
             <source>Tap</source>
-            <translation type="unfinished" />
+            <translation>Докосване</translation>
         </message>
         <message>
             <source>Opens quick settings. Works when tapping to click is on, and takes the place of the middle click</source>
-            <translation type="unfinished" />
+            <translation>Отваря бързите настройки. Работи, когато е включено докосването за щракване, и заменя средното щракване</translation>
         </message>
         <message>
             <source>Opens notifications and the calendar</source>
-            <translation type="unfinished" />
+            <translation>Отваря известията и календара</translation>
         </message>
         <message>
             <source>Three-finger tap</source>
-            <translation type="unfinished" />
+            <translation>Докосване с три пръста</translation>
         </message>
         <message>
             <source>Four-finger tap</source>
-            <translation type="unfinished" />
+            <translation>Докосване с четири пръста</translation>
         </message>
     </context>
     <context>
@@ -22182,11 +22182,11 @@
         </message>
         <message>
             <source>Updates still install, but Wild OS won't restart for them between %1 and %2.</source>
-            <translation type="unfinished" />
+            <translation>Актуализациите продължават да се инсталират, но Wild OS няма да рестартира за тях между %1 и %2.</translation>
         </message>
         <message>
             <source>Wild OS checks for updates every few hours and installs them in the background, at any time of day. Only the restart waits for you.</source>
-            <translation type="unfinished" />
+            <translation>Wild OS проверява за актуализации на всеки няколко часа и ги инсталира във фонов режим по всяко време на деня. Само рестартирането ви изчаква.</translation>
         </message>
     </context>
     <context>

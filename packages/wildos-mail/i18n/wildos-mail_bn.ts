@@ -938,7 +938,7 @@
         </message>
         <message>
             <source>Send / Receive</source>
-            <translation type="unfinished" />
+            <translation>পাঠান / গ্রহণ করুন</translation>
         </message>
     </context>
     <context>
@@ -2823,27 +2823,27 @@
         <name>MailTray</name>
         <message>
             <source>Mail</source>
-            <translation type="unfinished">মেইল</translation>
+            <translation>মেইল</translation>
         </message>
         <message>
             <source>Open Mail</source>
-            <translation type="unfinished" />
+            <translation>মেইল খুলুন</translation>
         </message>
         <message>
             <source>Work offline</source>
-            <translation type="unfinished" />
+            <translation>অফলাইনে কাজ করুন</translation>
         </message>
         <message>
             <source>Quit Mail</source>
-            <translation type="unfinished" />
+            <translation>মেইল বন্ধ করুন</translation>
         </message>
         <message>
             <source>Working offline</source>
-            <translation type="unfinished" />
+            <translation>অফলাইনে কাজ করছেন</translation>
         </message>
         <message>
             <source>Checking for new mail</source>
-            <translation type="unfinished" />
+            <translation>নতুন মেইল পরীক্ষা করা হচ্ছে</translation>
         </message>
     </context>
     <context>
@@ -3390,23 +3390,23 @@ Move an account up or down: Alt+Up, Alt+Down</source>
         </message>
         <message>
             <source>You're working offline. Nothing connects until you go back online, and anything you send waits in the Outbox.</source>
-            <translation type="unfinished" />
+            <translation>আপনি অফলাইনে কাজ করছেন। আবার অনলাইনে না যাওয়া পর্যন্ত কিছুই সংযুক্ত হবে না, আর আপনি যা পাঠান তা আউটবক্সে অপেক্ষা করে।</translation>
         </message>
         <message>
             <source>Work online</source>
-            <translation type="unfinished" />
+            <translation>অনলাইনে কাজ করুন</translation>
         </message>
         <message>
             <source>Send / Receive</source>
-            <translation type="unfinished" />
+            <translation>পাঠান / গ্রহণ করুন</translation>
         </message>
         <message>
             <source>Send and receive</source>
-            <translation type="unfinished" />
+            <translation>পাঠান ও গ্রহণ করুন</translation>
         </message>
         <message>
             <source>Check for new mail and send what is waiting in the Outbox</source>
-            <translation type="unfinished" />
+            <translation>নতুন মেইল পরীক্ষা করুন এবং আউটবক্সে অপেক্ষমাণ সবকিছু পাঠান</translation>
         </message>
     </context>
     <context>
@@ -4822,7 +4822,7 @@ was read on %4.</source>
         </message>
         <message>
             <source>Send / Receive</source>
-            <translation type="unfinished" />
+            <translation>পাঠান / গ্রহণ করুন</translation>
         </message>
     </context>
     <context>
@@ -6952,15 +6952,15 @@ was read on %4.</source>
         <name>WorkOfflineButton</name>
         <message>
             <source>Work offline</source>
-            <translation type="unfinished" />
+            <translation>অফলাইনে কাজ করুন</translation>
         </message>
         <message>
             <source>Working offline. Turn off to connect again.</source>
-            <translation type="unfinished" />
+            <translation>অফলাইনে কাজ করছেন। আবার সংযুক্ত হতে বন্ধ করুন।</translation>
         </message>
         <message>
             <source>Stop Mail, Calendar, People and Tasks connecting until you turn this off</source>
-            <translation type="unfinished" />
+            <translation>এটি বন্ধ না করা পর্যন্ত মেইল, ক্যালেন্ডার, পিপল ও টাস্ককে সংযুক্ত হতে দেবেন না</translation>
         </message>
     </context>
 </TS>

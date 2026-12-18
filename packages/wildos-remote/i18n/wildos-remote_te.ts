@@ -1920,6 +1920,14 @@
             <source>Settings</source>
             <translation>సెట్టింగ్‌లు</translation>
         </message>
+        <message>
+            <source>Close navigation</source>
+            <translation>నావిగేషన్‌ను మూసివేయి</translation>
+        </message>
+        <message>
+            <source>Open navigation</source>
+            <translation>నావిగేషన్‌ను తెరువు</translation>
+        </message>
     </context>
     <context>
         <name>SignInDialog</name>

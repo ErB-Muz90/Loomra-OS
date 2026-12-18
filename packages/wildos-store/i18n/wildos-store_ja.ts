@@ -1049,7 +1049,7 @@ Keep everything you do.</source>
         </message>
         <message>
             <source>Apps installed for everyone on this PC need the administrator password to update.</source>
-            <translation type="unfinished" />
+            <translation>この PC の全員用にインストールされたアプリを更新するには、管理者パスワードが必要です。</translation>
         </message>
     </context>
     <context>
@@ -2177,7 +2177,7 @@ Keep everything you do.</source>
         </message>
         <message>
             <source>From %1</source>
-            <translation type="unfinished">%1 から</translation>
+            <translation>%1 から</translation>
         </message>
     </context>
     <context>

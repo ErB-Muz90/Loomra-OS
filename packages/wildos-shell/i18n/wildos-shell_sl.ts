@@ -20,11 +20,11 @@
         <name>ExistingFiles</name>
         <message>
             <source>Start</source>
-            <translation type="unfinished" />
+            <translation>Začetek</translation>
         </message>
         <message>
             <source>Couldn't open %1</source>
-            <translation type="unfinished" />
+            <translation>%1 ni bilo mogoče odpreti</translation>
         </message>
     </context>
     <context>

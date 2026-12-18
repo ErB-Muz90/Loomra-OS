@@ -938,7 +938,7 @@
         </message>
         <message>
             <source>Send / Receive</source>
-            <translation type="unfinished" />
+            <translation>அனுப்பு / பெறு</translation>
         </message>
     </context>
     <context>
@@ -2823,27 +2823,27 @@
         <name>MailTray</name>
         <message>
             <source>Mail</source>
-            <translation type="unfinished">அஞ்சல்</translation>
+            <translation>அஞ்சல்</translation>
         </message>
         <message>
             <source>Open Mail</source>
-            <translation type="unfinished" />
+            <translation>அஞ்சலைத் திற</translation>
         </message>
         <message>
             <source>Work offline</source>
-            <translation type="unfinished" />
+            <translation>ஆஃப்லைனில் பணியாற்று</translation>
         </message>
         <message>
             <source>Quit Mail</source>
-            <translation type="unfinished" />
+            <translation>அஞ்சலிலிருந்து வெளியேறு</translation>
         </message>
         <message>
             <source>Working offline</source>
-            <translation type="unfinished" />
+            <translation>ஆஃப்லைனில் பணியாற்றுகிறது</translation>
         </message>
         <message>
             <source>Checking for new mail</source>
-            <translation type="unfinished" />
+            <translation>புதிய அஞ்சல் சரிபார்க்கப்படுகிறது</translation>
         </message>
     </context>
     <context>
@@ -3390,23 +3390,23 @@ Move an account up or down: Alt+Up, Alt+Down</source>
         </message>
         <message>
             <source>You're working offline. Nothing connects until you go back online, and anything you send waits in the Outbox.</source>
-            <translation type="unfinished" />
+            <translation>நீங்கள் ஆஃப்லைனில் பணியாற்றுகிறீர்கள். மீண்டும் ஆன்லைனுக்குச் செல்லும் வரை எதுவும் இணையாது, நீங்கள் அனுப்புவது வெளிச்செல்லும் பெட்டியில் காத்திருக்கும்.</translation>
         </message>
         <message>
             <source>Work online</source>
-            <translation type="unfinished" />
+            <translation>ஆன்லைனில் பணியாற்று</translation>
         </message>
         <message>
             <source>Send / Receive</source>
-            <translation type="unfinished" />
+            <translation>அனுப்பு / பெறு</translation>
         </message>
         <message>
             <source>Send and receive</source>
-            <translation type="unfinished" />
+            <translation>அனுப்பு மற்றும் பெறு</translation>
         </message>
         <message>
             <source>Check for new mail and send what is waiting in the Outbox</source>
-            <translation type="unfinished" />
+            <translation>புதிய அஞ்சலைச் சரிபார்த்து, வெளிச்செல்லும் பெட்டியில் காத்திருப்பதை அனுப்பு</translation>
         </message>
     </context>
     <context>
@@ -4822,7 +4822,7 @@ was read on %4.</source>
         </message>
         <message>
             <source>Send / Receive</source>
-            <translation type="unfinished" />
+            <translation>அனுப்பு / பெறு</translation>
         </message>
     </context>
     <context>
@@ -6952,15 +6952,15 @@ was read on %4.</source>
         <name>WorkOfflineButton</name>
         <message>
             <source>Work offline</source>
-            <translation type="unfinished" />
+            <translation>ஆஃப்லைனில் பணியாற்று</translation>
         </message>
         <message>
             <source>Working offline. Turn off to connect again.</source>
-            <translation type="unfinished" />
+            <translation>ஆஃப்லைனில் பணியாற்றுகிறது. மீண்டும் இணைய இதை முடக்கவும்.</translation>
         </message>
         <message>
             <source>Stop Mail, Calendar, People and Tasks connecting until you turn this off</source>
-            <translation type="unfinished" />
+            <translation>இதை முடக்கும் வரை அஞ்சல், நாட்காட்டி, நபர்கள், பணிகள் இணைவதை நிறுத்து</translation>
         </message>
     </context>
 </TS>

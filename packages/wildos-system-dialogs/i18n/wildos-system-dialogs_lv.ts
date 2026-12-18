@@ -97,15 +97,15 @@
         </message>
         <message>
             <source>Wild OS couldn't check passwords just now. Select Yes to try again.</source>
-            <translation type="unfinished" />
+            <translation>Wild OS šobrīd nevarēja pārbaudīt paroles. Atlasiet Jā, lai mēģinātu vēlreiz.</translation>
         </message>
         <message>
             <source>This request can't be approved any more, whatever the password. Select No, then try again in the app that asked.</source>
-            <translation type="unfinished" />
+            <translation>Šo pieprasījumu vairs nevar apstiprināt neatkarīgi no paroles. Atlasiet Nē un pēc tam mēģiniet vēlreiz lietotnē, kas to pieprasīja.</translation>
         </message>
         <message>
             <source>Wild OS couldn't check that password, so it wasn't counted as wrong. Try again.</source>
-            <translation type="unfinished" />
+            <translation>Wild OS nevarēja pārbaudīt šo paroli, tāpēc tā netika uzskatīta par nepareizu. Mēģiniet vēlreiz.</translation>
         </message>
     </context>
     <context>

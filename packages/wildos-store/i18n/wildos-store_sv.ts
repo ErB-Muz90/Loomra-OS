@@ -1049,7 +1049,7 @@ Behåll allt du gör.</translation>
         </message>
         <message>
             <source>Apps installed for everyone on this PC need the administrator password to update.</source>
-            <translation type="unfinished" />
+            <translation>Appar som är installerade för alla på den här datorn kräver administratörslösenordet för att uppdateras.</translation>
         </message>
     </context>
     <context>
@@ -2177,7 +2177,7 @@ Behåll allt du gör.</translation>
         </message>
         <message>
             <source>From %1</source>
-            <translation type="unfinished">Från %1</translation>
+            <translation>Från %1</translation>
         </message>
     </context>
     <context>

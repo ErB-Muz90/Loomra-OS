@@ -357,106 +357,106 @@
         <name>RunFile</name>
         <message>
             <source>%1 can't be read. It may belong to another account, or the drive it's on may be gone.</source>
-            <translation type="unfinished" />
+            <translation>Не удаётся прочитать %1. Возможно, файл принадлежит другой учётной записи или диск, на котором он находится, больше не подключён.</translation>
         </message>
         <message>
             <source>%1 isn't a program or a script, so there's nothing to run.</source>
-            <translation type="unfinished" />
+            <translation>%1 не является программой или скриптом, поэтому запускать нечего.</translation>
         </message>
         <message>
             <source>%1 is made for a different type of processor, so it can't run on this PC. Download the version marked x86_64 or amd64 instead.</source>
-            <translation type="unfinished">%1 предназначено для другого типа процессора, поэтому не может работать на этом компьютере. Скачайте версию с пометкой x86_64 или amd64.</translation>
+            <translation>%1 создан для процессора другого типа, поэтому не может работать на этом компьютере. Вместо него скачайте версию с пометкой x86_64 или amd64.</translation>
         </message>
         <message>
             <source>This PC is set up so programs can't run from your Home folder, as a security setting. Wild OS won't work round it. Install apps from the Store, or ask whoever manages this PC.</source>
-            <translation type="unfinished" />
+            <translation>В целях безопасности этот компьютер настроен так, что программы не могут запускаться из домашней папки. Wild OS не будет это обходить. Устанавливайте приложения из Store или обратитесь к тому, кто управляет этим компьютером.</translation>
         </message>
         <message>
             <source>Programs can't run from the drive %1 is on. Copy it to a folder in Home, such as Downloads, and open it from there.</source>
-            <translation type="unfinished" />
+            <translation>Программы не могут запускаться с диска, на котором находится %1. Скопируйте его в папку в «Домашней папке», например «Загрузки», и откройте оттуда.</translation>
         </message>
         <message>
             <source>%1 needs %2, which isn't on this PC.</source>
-            <translation type="unfinished" />
+            <translation>Для %1 нужен компонент %2, которого нет на этом компьютере.</translation>
         </message>
         <message>
             <source>%1 can't run from here. Copy it to a folder in Home, such as Downloads, and try again.</source>
-            <translation type="unfinished">%1 не может запускаться отсюда. Скопируйте его в папку в «Домашней папке», например «Загрузки», и повторите попытку.</translation>
+            <translation>%1 не может запускаться отсюда. Скопируйте его в папку в «Домашней папке», например «Загрузки», и повторите попытку.</translation>
         </message>
         <message>
             <source>%1 didn't start.</source>
-            <translation type="unfinished" />
+            <translation>Не удалось запустить %1.</translation>
         </message>
         <message>
             <source>Finished. Press Enter to close this window.</source>
-            <translation type="unfinished" />
+            <translation>Готово. Нажмите Enter, чтобы закрыть это окно.</translation>
         </message>
         <message>
             <source>It stopped with an error (code %1). Press Enter to close this window.</source>
-            <translation type="unfinished" />
+            <translation>Работа завершилась с ошибкой (код %1). Нажмите Enter, чтобы закрыть это окно.</translation>
         </message>
         <message>
             <source>Terminal didn't open, so %1 can't run.</source>
-            <translation type="unfinished" />
+            <translation>Terminal не открылся, поэтому запустить %1 невозможно.</translation>
         </message>
     </context>
     <context>
         <name>RunWindow</name>
         <message>
             <source>Do you want to run this file?</source>
-            <translation type="unfinished" />
+            <translation>Запустить этот файл?</translation>
         </message>
         <message>
             <source>This file can't run</source>
-            <translation type="unfinished" />
+            <translation>Этот файл нельзя запустить</translation>
         </message>
         <message>
             <source>This is a Linux installer that didn't come from the Store, and nothing has checked it.</source>
-            <translation type="unfinished" />
+            <translation>Это установщик Linux не из Store, и его никто не проверял.</translation>
         </message>
         <message>
             <source>This is a script that didn't come from the Store, and nothing has checked it.</source>
-            <translation type="unfinished" />
+            <translation>Это скрипт не из Store, и его никто не проверял.</translation>
         </message>
         <message>
             <source>This is a Linux program that didn't come from the Store, and nothing has checked it.</source>
-            <translation type="unfinished" />
+            <translation>Это программа Linux не из Store, и её никто не проверял.</translation>
         </message>
         <message>
             <source>Once it runs, it can open, change or delete anything in your account. Only run it if you trust where it came from.</source>
-            <translation type="unfinished" />
+            <translation>После запуска файл сможет открыть, изменить или удалить что угодно в вашей учётной записи. Запускайте его, только если доверяете источнику.</translation>
         </message>
         <message>
             <source>Downloaded from %1</source>
-            <translation type="unfinished" />
+            <translation>Скачано с %1</translation>
         </message>
         <message>
             <source>Only run files you trust</source>
-            <translation type="unfinished" />
+            <translation>Запускайте только файлы, которым доверяете</translation>
         </message>
         <message>
             <source>Opens in Terminal</source>
-            <translation type="unfinished" />
+            <translation>Открывается в Terminal</translation>
         </message>
         <message>
             <source>Runs as you</source>
-            <translation type="unfinished" />
+            <translation>Запускается от вашего имени</translation>
         </message>
         <message>
             <source>Answer its questions there. A setup window, if it has one, opens on top.</source>
-            <translation type="unfinished" />
+            <translation>Отвечайте на его вопросы там. Окно установки, если оно есть, откроется поверх.</translation>
         </message>
         <message>
             <source>With the same access to your files as you</source>
-            <translation type="unfinished" />
+            <translation>С тем же доступом к вашим файлам, что и у вас</translation>
         </message>
         <message>
             <source>Edit it instead</source>
-            <translation type="unfinished" />
+            <translation>Изменить вместо запуска</translation>
         </message>
         <message>
             <source>Run</source>
-            <translation type="unfinished" />
+            <translation>Запустить</translation>
         </message>
     </context>
 </TS>

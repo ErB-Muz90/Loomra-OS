@@ -938,7 +938,7 @@
         </message>
         <message>
             <source>Send / Receive</source>
-            <translation type="unfinished" />
+            <translation>Slanje / primanje</translation>
         </message>
     </context>
     <context>
@@ -2827,27 +2827,27 @@
         <name>MailTray</name>
         <message>
             <source>Mail</source>
-            <translation type="unfinished">Pošta</translation>
+            <translation>Pošta</translation>
         </message>
         <message>
             <source>Open Mail</source>
-            <translation type="unfinished" />
+            <translation>Otvori Poštu</translation>
         </message>
         <message>
             <source>Work offline</source>
-            <translation type="unfinished" />
+            <translation>Rad izvan mreže</translation>
         </message>
         <message>
             <source>Quit Mail</source>
-            <translation type="unfinished" />
+            <translation>Zatvori Poštu</translation>
         </message>
         <message>
             <source>Working offline</source>
-            <translation type="unfinished" />
+            <translation>Rad izvan mreže</translation>
         </message>
         <message>
             <source>Checking for new mail</source>
-            <translation type="unfinished" />
+            <translation>Provjera nove pošte</translation>
         </message>
     </context>
     <context>
@@ -3394,23 +3394,23 @@ Premjesti račun gore ili dolje: Alt+Up, Alt+Down</translation>
         </message>
         <message>
             <source>You're working offline. Nothing connects until you go back online, and anything you send waits in the Outbox.</source>
-            <translation type="unfinished" />
+            <translation>Radite izvan mreže. Ništa se ne povezuje dok se ne vratite na mrežu, a sve što pošaljete čeka u Izlaznoj pošti.</translation>
         </message>
         <message>
             <source>Work online</source>
-            <translation type="unfinished" />
+            <translation>Rad na mreži</translation>
         </message>
         <message>
             <source>Send / Receive</source>
-            <translation type="unfinished" />
+            <translation>Slanje / primanje</translation>
         </message>
         <message>
             <source>Send and receive</source>
-            <translation type="unfinished" />
+            <translation>Pošalji i primi</translation>
         </message>
         <message>
             <source>Check for new mail and send what is waiting in the Outbox</source>
-            <translation type="unfinished" />
+            <translation>Provjeri ima li nove pošte i pošalji ono što čeka u Izlaznoj pošti</translation>
         </message>
     </context>
     <context>
@@ -4828,7 +4828,7 @@ je pročitana %4.</translation>
         </message>
         <message>
             <source>Send / Receive</source>
-            <translation type="unfinished" />
+            <translation>Slanje / primanje</translation>
         </message>
     </context>
     <context>
@@ -6958,15 +6958,15 @@ je pročitana %4.</translation>
         <name>WorkOfflineButton</name>
         <message>
             <source>Work offline</source>
-            <translation type="unfinished" />
+            <translation>Rad izvan mreže</translation>
         </message>
         <message>
             <source>Working offline. Turn off to connect again.</source>
-            <translation type="unfinished" />
+            <translation>Rad izvan mreže. Isključite da se ponovno povežete.</translation>
         </message>
         <message>
             <source>Stop Mail, Calendar, People and Tasks connecting until you turn this off</source>
-            <translation type="unfinished" />
+            <translation>Pošta, Kalendar, Osobe i Zadaci neće se povezivati dok ovo ne isključite</translation>
         </message>
     </context>
 </TS>

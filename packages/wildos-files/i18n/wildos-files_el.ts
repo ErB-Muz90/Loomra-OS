@@ -1856,23 +1856,23 @@
         </message>
         <message>
             <source>Click items as follows</source>
-            <translation type="unfinished" />
+            <translation>Κάντε κλικ στα στοιχεία ως εξής</translation>
         </message>
         <message>
             <source>Single-click to open an item (point to select)</source>
-            <translation type="unfinished" />
+            <translation>Μονό κλικ για άνοιγμα στοιχείου (τοποθέτηση δείκτη για επιλογή)</translation>
         </message>
         <message>
             <source>Underline icon titles only when I point at them</source>
-            <translation type="unfinished" />
+            <translation>Υπογράμμιση τίτλων εικονιδίων μόνο όταν τοποθετώ τον δείκτη επάνω τους</translation>
         </message>
         <message>
             <source>Always underline icon titles</source>
-            <translation type="unfinished" />
+            <translation>Υπογράμμιση πάντα των τίτλων εικονιδίων</translation>
         </message>
         <message>
             <source>Double-click to open an item (single-click to select)</source>
-            <translation type="unfinished" />
+            <translation>Διπλό κλικ για άνοιγμα στοιχείου (μονό κλικ για επιλογή)</translation>
         </message>
     </context>
     <context>

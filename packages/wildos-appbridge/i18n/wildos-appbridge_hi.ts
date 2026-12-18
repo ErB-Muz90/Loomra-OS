@@ -357,106 +357,106 @@
         <name>RunFile</name>
         <message>
             <source>%1 can't be read. It may belong to another account, or the drive it's on may be gone.</source>
-            <translation type="unfinished" />
+            <translation>%1 पढ़ा नहीं जा सकता। हो सकता है यह किसी दूसरे खाते का हो, या जिस ड्राइव पर यह है वह अब मौजूद न हो।</translation>
         </message>
         <message>
             <source>%1 isn't a program or a script, so there's nothing to run.</source>
-            <translation type="unfinished" />
+            <translation>%1 कोई प्रोग्राम या स्क्रिप्ट नहीं है, इसलिए चलाने के लिए कुछ नहीं है।</translation>
         </message>
         <message>
             <source>%1 is made for a different type of processor, so it can't run on this PC. Download the version marked x86_64 or amd64 instead.</source>
-            <translation type="unfinished">%1 किसी दूसरे प्रकार के प्रोसेसर के लिए बना है, इसलिए यह इस PC पर नहीं चल सकता। इसके बजाय x86_64 या amd64 वाला संस्करण डाउनलोड करें।</translation>
+            <translation>%1 किसी दूसरे प्रकार के प्रोसेसर के लिए बना है, इसलिए यह इस PC पर नहीं चल सकता। इसके बजाय x86_64 या amd64 वाला संस्करण डाउनलोड करें।</translation>
         </message>
         <message>
             <source>This PC is set up so programs can't run from your Home folder, as a security setting. Wild OS won't work round it. Install apps from the Store, or ask whoever manages this PC.</source>
-            <translation type="unfinished" />
+            <translation>सुरक्षा सेटिंग के रूप में, यह PC इस तरह सेट है कि आपके होम फ़ोल्डर से प्रोग्राम नहीं चल सकते। Wild OS इसे दरकिनार नहीं करेगा। Store से ऐप्स इंस्टॉल करें, या इस PC को प्रबंधित करने वाले व्यक्ति से पूछें।</translation>
         </message>
         <message>
             <source>Programs can't run from the drive %1 is on. Copy it to a folder in Home, such as Downloads, and open it from there.</source>
-            <translation type="unfinished" />
+            <translation>जिस ड्राइव पर %1 है, वहाँ से प्रोग्राम नहीं चल सकते। इसे होम के किसी फ़ोल्डर में, जैसे डाउनलोड में, कॉपी करें और वहीं से खोलें।</translation>
         </message>
         <message>
             <source>%1 needs %2, which isn't on this PC.</source>
-            <translation type="unfinished" />
+            <translation>%1 को %2 चाहिए, जो इस PC पर नहीं है।</translation>
         </message>
         <message>
             <source>%1 can't run from here. Copy it to a folder in Home, such as Downloads, and try again.</source>
-            <translation type="unfinished">%1 यहाँ से नहीं चल सकता। इसे होम के किसी फ़ोल्डर में, जैसे डाउनलोड में, कॉपी करें और फिर से कोशिश करें।</translation>
+            <translation>%1 यहाँ से नहीं चल सकता। इसे होम के किसी फ़ोल्डर में, जैसे डाउनलोड में, कॉपी करें और फिर से कोशिश करें।</translation>
         </message>
         <message>
             <source>%1 didn't start.</source>
-            <translation type="unfinished" />
+            <translation>%1 शुरू नहीं हुआ।</translation>
         </message>
         <message>
             <source>Finished. Press Enter to close this window.</source>
-            <translation type="unfinished" />
+            <translation>समाप्त। यह विंडो बंद करने के लिए Enter दबाएँ।</translation>
         </message>
         <message>
             <source>It stopped with an error (code %1). Press Enter to close this window.</source>
-            <translation type="unfinished" />
+            <translation>यह एक त्रुटि (कोड %1) के साथ रुक गया। यह विंडो बंद करने के लिए Enter दबाएँ।</translation>
         </message>
         <message>
             <source>Terminal didn't open, so %1 can't run.</source>
-            <translation type="unfinished" />
+            <translation>Terminal नहीं खुला, इसलिए %1 नहीं चल सकता।</translation>
         </message>
     </context>
     <context>
         <name>RunWindow</name>
         <message>
             <source>Do you want to run this file?</source>
-            <translation type="unfinished" />
+            <translation>क्या आप यह फ़ाइल चलाना चाहते हैं?</translation>
         </message>
         <message>
             <source>This file can't run</source>
-            <translation type="unfinished" />
+            <translation>यह फ़ाइल नहीं चल सकती</translation>
         </message>
         <message>
             <source>This is a Linux installer that didn't come from the Store, and nothing has checked it.</source>
-            <translation type="unfinished" />
+            <translation>यह एक Linux इंस्टॉलर है जो Store से नहीं आया है, और किसी ने इसकी जाँच नहीं की है।</translation>
         </message>
         <message>
             <source>This is a script that didn't come from the Store, and nothing has checked it.</source>
-            <translation type="unfinished" />
+            <translation>यह एक स्क्रिप्ट है जो Store से नहीं आई है, और किसी ने इसकी जाँच नहीं की है।</translation>
         </message>
         <message>
             <source>This is a Linux program that didn't come from the Store, and nothing has checked it.</source>
-            <translation type="unfinished" />
+            <translation>यह एक Linux प्रोग्राम है जो Store से नहीं आया है, और किसी ने इसकी जाँच नहीं की है।</translation>
         </message>
         <message>
             <source>Once it runs, it can open, change or delete anything in your account. Only run it if you trust where it came from.</source>
-            <translation type="unfinished" />
+            <translation>एक बार चलने पर, यह आपके खाते में कुछ भी खोल, बदल या हटा सकता है। इसे तभी चलाएँ जब आपको भरोसा हो कि यह कहाँ से आया है।</translation>
         </message>
         <message>
             <source>Downloaded from %1</source>
-            <translation type="unfinished" />
+            <translation>%1 से डाउनलोड किया गया</translation>
         </message>
         <message>
             <source>Only run files you trust</source>
-            <translation type="unfinished" />
+            <translation>केवल उन्हीं फ़ाइलों को चलाएँ जिन पर आप भरोसा करते हैं</translation>
         </message>
         <message>
             <source>Opens in Terminal</source>
-            <translation type="unfinished" />
+            <translation>Terminal में खुलता है</translation>
         </message>
         <message>
             <source>Runs as you</source>
-            <translation type="unfinished" />
+            <translation>आपके रूप में चलता है</translation>
         </message>
         <message>
             <source>Answer its questions there. A setup window, if it has one, opens on top.</source>
-            <translation type="unfinished" />
+            <translation>वहाँ इसके सवालों के जवाब दें। अगर इसकी कोई सेटअप विंडो है, तो वह सबसे ऊपर खुलती है।</translation>
         </message>
         <message>
             <source>With the same access to your files as you</source>
-            <translation type="unfinished" />
+            <translation>आपकी फ़ाइलों तक आपके जितनी ही पहुँच के साथ</translation>
         </message>
         <message>
             <source>Edit it instead</source>
-            <translation type="unfinished" />
+            <translation>इसके बजाय इसे संपादित करें</translation>
         </message>
         <message>
             <source>Run</source>
-            <translation type="unfinished" />
+            <translation>चलाएँ</translation>
         </message>
     </context>
 </TS>

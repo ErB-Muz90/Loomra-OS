@@ -1049,7 +1049,7 @@ Kekalkan semua yang anda lakukan.</translation>
         </message>
         <message>
             <source>Apps installed for everyone on this PC need the administrator password to update.</source>
-            <translation type="unfinished" />
+            <translation>Apl yang dipasang untuk semua orang pada PC ini memerlukan kata laluan pentadbir untuk dikemas kini.</translation>
         </message>
     </context>
     <context>
@@ -2177,7 +2177,7 @@ Kekalkan semua yang anda lakukan.</translation>
         </message>
         <message>
             <source>From %1</source>
-            <translation type="unfinished">Daripada %1</translation>
+            <translation>Daripada %1</translation>
         </message>
     </context>
     <context>

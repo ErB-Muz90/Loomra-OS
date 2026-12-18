@@ -938,7 +938,7 @@
         </message>
         <message>
             <source>Send / Receive</source>
-            <translation type="unfinished" />
+            <translation>Gönder / Al</translation>
         </message>
     </context>
     <context>
@@ -2819,27 +2819,27 @@
         <name>MailTray</name>
         <message>
             <source>Mail</source>
-            <translation type="unfinished">Posta</translation>
+            <translation>Posta</translation>
         </message>
         <message>
             <source>Open Mail</source>
-            <translation type="unfinished" />
+            <translation>Posta'yı aç</translation>
         </message>
         <message>
             <source>Work offline</source>
-            <translation type="unfinished" />
+            <translation>Çevrimdışı çalış</translation>
         </message>
         <message>
             <source>Quit Mail</source>
-            <translation type="unfinished" />
+            <translation>Posta'dan çık</translation>
         </message>
         <message>
             <source>Working offline</source>
-            <translation type="unfinished" />
+            <translation>Çevrimdışı çalışılıyor</translation>
         </message>
         <message>
             <source>Checking for new mail</source>
-            <translation type="unfinished" />
+            <translation>Yeni posta denetleniyor</translation>
         </message>
     </context>
     <context>
@@ -3386,23 +3386,23 @@ Hesabı yukarı ya da aşağı taşı: Alt+Yukarı, Alt+Aşağı</translation>
         </message>
         <message>
             <source>You're working offline. Nothing connects until you go back online, and anything you send waits in the Outbox.</source>
-            <translation type="unfinished" />
+            <translation>Çevrimdışı çalışıyorsunuz. Yeniden çevrimiçi olana kadar hiçbir şey bağlanmaz ve gönderdiğiniz her şey Giden Kutusu'nda bekler.</translation>
         </message>
         <message>
             <source>Work online</source>
-            <translation type="unfinished" />
+            <translation>Çevrimiçi çalış</translation>
         </message>
         <message>
             <source>Send / Receive</source>
-            <translation type="unfinished" />
+            <translation>Gönder / Al</translation>
         </message>
         <message>
             <source>Send and receive</source>
-            <translation type="unfinished" />
+            <translation>Gönder ve al</translation>
         </message>
         <message>
             <source>Check for new mail and send what is waiting in the Outbox</source>
-            <translation type="unfinished" />
+            <translation>Yeni postaları denetle ve Giden Kutusu'nda bekleyenleri gönder</translation>
         </message>
     </context>
     <context>
@@ -4816,7 +4816,7 @@ Gönderilme: %3
         </message>
         <message>
             <source>Send / Receive</source>
-            <translation type="unfinished" />
+            <translation>Gönder / Al</translation>
         </message>
     </context>
     <context>
@@ -6946,15 +6946,15 @@ Gönderilme: %3
         <name>WorkOfflineButton</name>
         <message>
             <source>Work offline</source>
-            <translation type="unfinished" />
+            <translation>Çevrimdışı çalış</translation>
         </message>
         <message>
             <source>Working offline. Turn off to connect again.</source>
-            <translation type="unfinished" />
+            <translation>Çevrimdışı çalışılıyor. Yeniden bağlanmak için kapatın.</translation>
         </message>
         <message>
             <source>Stop Mail, Calendar, People and Tasks connecting until you turn this off</source>
-            <translation type="unfinished" />
+            <translation>Bunu kapatana kadar Posta, Takvim, Kişiler ve Görevler'in bağlanmasını durdur</translation>
         </message>
     </context>
 </TS>

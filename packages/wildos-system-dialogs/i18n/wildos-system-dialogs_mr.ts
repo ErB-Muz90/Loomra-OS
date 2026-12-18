@@ -97,15 +97,15 @@
         </message>
         <message>
             <source>Wild OS couldn't check passwords just now. Select Yes to try again.</source>
-            <translation type="unfinished" />
+            <translation>Wild OS आत्ता पासवर्ड तपासू शकले नाही. पुन्हा प्रयत्न करण्यासाठी होय निवडा.</translation>
         </message>
         <message>
             <source>This request can't be approved any more, whatever the password. Select No, then try again in the app that asked.</source>
-            <translation type="unfinished" />
+            <translation>पासवर्ड कोणताही असला तरी ही विनंती आता मंजूर करता येणार नाही. नाही निवडा, नंतर ज्या ॲपने विचारले त्यात पुन्हा प्रयत्न करा.</translation>
         </message>
         <message>
             <source>Wild OS couldn't check that password, so it wasn't counted as wrong. Try again.</source>
-            <translation type="unfinished" />
+            <translation>Wild OS तो पासवर्ड तपासू शकले नाही, त्यामुळे तो चुकीचा म्हणून मोजला गेला नाही. पुन्हा प्रयत्न करा.</translation>
         </message>
     </context>
     <context>

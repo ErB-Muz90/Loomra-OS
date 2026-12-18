@@ -1049,7 +1049,7 @@ Obdržite vse, kar počnete.</translation>
         </message>
         <message>
             <source>Apps installed for everyone on this PC need the administrator password to update.</source>
-            <translation type="unfinished" />
+            <translation>Za posodobitev aplikacij, nameščenih za vse v tem računalniku, je potrebno skrbniško geslo.</translation>
         </message>
     </context>
     <context>
@@ -2177,7 +2177,7 @@ Obdržite vse, kar počnete.</translation>
         </message>
         <message>
             <source>From %1</source>
-            <translation type="unfinished">Iz %1</translation>
+            <translation>Iz %1</translation>
         </message>
     </context>
     <context>

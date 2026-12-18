@@ -1854,23 +1854,23 @@
         </message>
         <message>
             <source>Click items as follows</source>
-            <translation type="unfinished" />
+            <translation>クリック方法</translation>
         </message>
         <message>
             <source>Single-click to open an item (point to select)</source>
-            <translation type="unfinished" />
+            <translation>シングルクリックで開く (ポイントして選択)</translation>
         </message>
         <message>
             <source>Underline icon titles only when I point at them</source>
-            <translation type="unfinished" />
+            <translation>ポイントしたときのみアイコンのタイトルに下線を付ける</translation>
         </message>
         <message>
             <source>Always underline icon titles</source>
-            <translation type="unfinished" />
+            <translation>常にアイコンのタイトルに下線を付ける</translation>
         </message>
         <message>
             <source>Double-click to open an item (single-click to select)</source>
-            <translation type="unfinished" />
+            <translation>ダブルクリックで開く (シングルクリックで選択)</translation>
         </message>
     </context>
     <context>

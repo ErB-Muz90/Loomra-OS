@@ -1920,6 +1920,14 @@
             <source>Settings</source>
             <translation>Mga Setting</translation>
         </message>
+        <message>
+            <source>Close navigation</source>
+            <translation>Isara ang navigation</translation>
+        </message>
+        <message>
+            <source>Open navigation</source>
+            <translation>Buksan ang navigation</translation>
+        </message>
     </context>
     <context>
         <name>SignInDialog</name>

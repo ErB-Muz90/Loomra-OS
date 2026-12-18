@@ -3574,7 +3574,7 @@
         </message>
         <message>
             <source>The start-up menu could not be updated, so nothing changes at the next restart. What went wrong is in /var/log/wildos/32bit.log.</source>
-            <translation type="unfinished" />
+            <translation>Не удалось обновить меню запуска, поэтому при следующей перезагрузке ничего не изменится. Подробности об ошибке в /var/log/wildos/32bit.log.</translation>
         </message>
     </context>
     <context>
@@ -3748,11 +3748,11 @@
         </message>
         <message>
             <source>Show seconds in the clock</source>
-            <translation type="unfinished">Показывать секунды в часах</translation>
+            <translation>Показывать секунды в часах</translation>
         </message>
         <message>
             <source>In the taskbar clock</source>
-            <translation type="unfinished" />
+            <translation>В часах на панели задач</translation>
         </message>
     </context>
     <context>
@@ -4508,11 +4508,11 @@
         </message>
         <message>
             <source>Its driver is installed and starts after a restart.</source>
-            <translation type="unfinished" />
+            <translation>Его драйвер установлен и запустится после перезагрузки.</translation>
         </message>
         <message>
             <source>Linux has no driver for it. Wild OS can download one, with the camera's own software from Apple.</source>
-            <translation type="unfinished" />
+            <translation>В Linux нет драйвера для него. Wild OS может скачать его вместе с собственным ПО камеры от Apple.</translation>
         </message>
     </context>
     <context>
@@ -4975,78 +4975,78 @@
         <name>FaceTimeCamera</name>
         <message>
             <source>Waiting for your password</source>
-            <translation type="unfinished">Ожидание пароля</translation>
+            <translation>Ожидание пароля</translation>
         </message>
         <message>
             <source>Nothing was changed because the password was not given.</source>
-            <translation type="unfinished">Ничего не изменено, так как пароль не был введён.</translation>
+            <translation>Ничего не изменено, так как пароль не был введён.</translation>
         </message>
         <message>
             <source>The driver could not be set up on this PC, so nothing was changed.</source>
-            <translation type="unfinished">Не удалось установить драйвер на этот компьютер, поэтому ничего не изменено.</translation>
+            <translation>Не удалось настроить драйвер на этом компьютере, поэтому ничего не изменено.</translation>
         </message>
         <message>
             <source>The camera's software could not be downloaded from Apple, so nothing was changed. Check the internet connection and try again.</source>
-            <translation type="unfinished" />
+            <translation>Не удалось скачать ПО камеры с сайта Apple, поэтому ничего не изменено. Проверьте подключение к Интернету и повторите попытку.</translation>
         </message>
         <message>
             <source>The driver could not be removed. Try again.</source>
-            <translation type="unfinished">Не удалось удалить драйвер. Повторите попытку.</translation>
+            <translation>Не удалось удалить драйвер. Повторите попытку.</translation>
         </message>
         <message>
             <source>The driver could not be downloaded. Check the internet connection and try again.</source>
-            <translation type="unfinished">Не удалось скачать драйвер. Проверьте подключение к Интернету и повторите попытку.</translation>
+            <translation>Не удалось скачать драйвер. Проверьте подключение к Интернету и повторите попытку.</translation>
         </message>
     </context>
     <context>
         <name>FaceTimeCameraCard</name>
         <message>
             <source>FaceTime HD camera</source>
-            <translation type="unfinished" />
+            <translation>Камера FaceTime HD</translation>
         </message>
         <message>
             <source>This takes a minute or two.</source>
-            <translation type="unfinished">Это займёт минуту-две.</translation>
+            <translation>Это займёт минуту-две.</translation>
         </message>
         <message>
             <source>Try again</source>
-            <translation type="unfinished">Повторить</translation>
+            <translation>Повторить</translation>
         </message>
         <message>
             <source>One more step at the next restart</source>
-            <translation type="unfinished">Ещё один шаг при следующей перезагрузке</translation>
+            <translation>Ещё один шаг при следующей перезагрузке</translation>
         </message>
         <message>
             <source>Secure Boot is on, so your Mac needs to trust the key that signed the camera's driver. When it restarts, a blue screen appears before Wild OS. Press a key to continue, then choose Enroll MOK, Continue and Yes, type this code and press Enter, then choose Reboot.</source>
-            <translation type="unfinished" />
+            <translation>Безопасная загрузка включена, поэтому ваш Mac должен доверять ключу, которым подписан драйвер камеры. При перезагрузке перед Wild OS появится синий экран. Нажмите любую клавишу, затем выберите «Enroll MOK», «Continue» и «Yes», введите этот код и нажмите Enter, затем выберите «Reboot».</translation>
         </message>
         <message>
             <source>Nothing appears on screen as you type it. If the blue screen goes by, the camera stays off until the key is enrolled. Remove the driver and get it again from here for a new code.</source>
-            <translation type="unfinished" />
+            <translation>Во время ввода на экране ничего не появляется. Если синий экран пропущен, камера останется выключенной, пока ключ не будет зарегистрирован. Удалите драйвер и скачайте его снова отсюда, чтобы получить новый код.</translation>
         </message>
         <message>
             <source>Restart to finish</source>
-            <translation type="unfinished" />
+            <translation>Перезагрузите, чтобы завершить</translation>
         </message>
         <message>
             <source>The camera starts after the restart.</source>
-            <translation type="unfinished" />
+            <translation>Камера заработает после перезагрузки.</translation>
         </message>
         <message>
             <source>Restart now</source>
-            <translation type="unfinished">Перезагрузить сейчас</translation>
+            <translation>Перезагрузить сейчас</translation>
         </message>
         <message>
             <source>Ready. Your apps can use the camera now.</source>
-            <translation type="unfinished" />
+            <translation>Готово. Теперь приложения могут использовать камеру.</translation>
         </message>
         <message>
             <source>Driver installed, but the camera didn't start. Restart your Mac to try again.</source>
-            <translation type="unfinished" />
+            <translation>Драйвер установлен, но камера не запустилась. Перезагрузите Mac, чтобы попробовать снова.</translation>
         </message>
         <message>
             <source>Remove driver</source>
-            <translation type="unfinished">Удалить драйвер</translation>
+            <translation>Удалить драйвер</translation>
         </message>
     </context>
     <context>
@@ -7144,11 +7144,11 @@
         </message>
         <message>
             <source>The package manager stopped before changing anything. Show details has what it said.</source>
-            <translation type="unfinished" />
+            <translation>Диспетчер пакетов остановился, ничего не изменив. Его сообщения можно посмотреть по кнопке «Показать подробности».</translation>
         </message>
         <message>
             <source>The package manager stopped before changing anything. It said: %1</source>
-            <translation type="unfinished" />
+            <translation>Диспетчер пакетов остановился, ничего не изменив. Он сообщил: %1</translation>
         </message>
     </context>
     <context>
@@ -10913,35 +10913,35 @@
         </message>
         <message>
             <source>Files and folders</source>
-            <translation type="unfinished">Файлы и папки</translation>
+            <translation>Файлы и папки</translation>
         </message>
         <message>
             <source>Click items as follows</source>
-            <translation type="unfinished" />
+            <translation>Щелчки мышью</translation>
         </message>
         <message>
             <source>For Files, the desktop and the open and save windows of every app</source>
-            <translation type="unfinished" />
+            <translation>Для «Файлов», рабочего стола и окон открытия и сохранения во всех приложениях</translation>
         </message>
         <message>
             <source>Double-click to open an item</source>
-            <translation type="unfinished" />
+            <translation>Открывать двойным щелчком</translation>
         </message>
         <message>
             <source>Single-click to open an item</source>
-            <translation type="unfinished" />
+            <translation>Открывать одним щелчком</translation>
         </message>
         <message>
             <source>Underline icon titles</source>
-            <translation type="unfinished" />
+            <translation>Подчёркивать подписи значков</translation>
         </message>
         <message>
             <source>Only when I point at them</source>
-            <translation type="unfinished" />
+            <translation>Только при наведении</translation>
         </message>
         <message>
             <source>Always</source>
-            <translation type="unfinished">Всегда</translation>
+            <translation>Всегда</translation>
         </message>
     </context>
     <context>
@@ -11092,47 +11092,47 @@
         </message>
         <message>
             <source>Corners and edges do nothing while the app in front fills the screen</source>
-            <translation type="unfinished" />
+            <translation>Углы и края не срабатывают, пока активное приложение занимает весь экран</translation>
         </message>
         <message>
             <source>How long the pointer rests in a corner, or pushes against an edge, before it acts</source>
-            <translation type="unfinished" />
+            <translation>Сколько указатель должен пробыть в углу или упираться в край, прежде чем сработает действие</translation>
         </message>
         <message>
             <source>Every corner and edge does nothing until you choose</source>
-            <translation type="unfinished" />
+            <translation>Ни один угол и край ничего не делает, пока вы не выберете действие</translation>
         </message>
         <message>
             <source>Hot edges</source>
-            <translation type="unfinished" />
+            <translation>Активные края</translation>
         </message>
         <message>
             <source>Top edge</source>
-            <translation type="unfinished" />
+            <translation>Верхний край</translation>
         </message>
         <message>
             <source>Bottom edge</source>
-            <translation type="unfinished" />
+            <translation>Нижний край</translation>
         </message>
         <message>
             <source>Left edge</source>
-            <translation type="unfinished" />
+            <translation>Левый край</translation>
         </message>
         <message>
             <source>Right edge</source>
-            <translation type="unfinished" />
+            <translation>Правый край</translation>
         </message>
         <message>
             <source>Push the pointer against the middle of the edge</source>
-            <translation type="unfinished" />
+            <translation>Упритесь указателем в середину края</translation>
         </message>
         <message>
             <source>Hold</source>
-            <translation type="unfinished">Удерживайте</translation>
+            <translation>Удерживайте</translation>
         </message>
         <message>
             <source>%1, key to hold</source>
-            <translation type="unfinished">%1, клавиша для удержания</translation>
+            <translation>%1, клавиша для удержания</translation>
         </message>
     </context>
     <context>
@@ -19588,23 +19588,23 @@
         </message>
         <message>
             <source>5.1 surround</source>
-            <translation type="unfinished" />
+            <translation>Объёмный звук 5.1</translation>
         </message>
         <message>
             <source>7.1 surround</source>
-            <translation type="unfinished" />
+            <translation>Объёмный звук 7.1</translation>
         </message>
         <message>
             <source>Stereo</source>
-            <translation type="unfinished" />
+            <translation>Стерео</translation>
         </message>
         <message>
             <source>Speaker setup</source>
-            <translation type="unfinished" />
+            <translation>Настройка динамиков</translation>
         </message>
         <message>
             <source>The speakers this output plays to. A home cinema receiver or a TV with surround can take 5.1 or 7.1.</source>
-            <translation type="unfinished" />
+            <translation>Динамики, на которые выводится звук с этого выхода. Ресивер домашнего кинотеатра или телевизор с объёмным звуком поддерживают 5.1 или 7.1.</translation>
         </message>
     </context>
     <context>
@@ -20028,7 +20028,7 @@
         </message>
         <message>
             <source>Not on yet: the start-up menu could not be updated, so restarting won't finish it. Turn it off and on again to try again. What went wrong is in /var/log/wildos/32bit.log.</source>
-            <translation type="unfinished" />
+            <translation>Ещё не включено: не удалось обновить меню запуска, поэтому перезагрузка не завершит включение. Выключите и снова включите, чтобы повторить попытку. Подробности об ошибке в /var/log/wildos/32bit.log.</translation>
         </message>
     </context>
     <context>
@@ -20825,15 +20825,15 @@
         </message>
         <message>
             <source>Start</source>
-            <translation type="unfinished" />
+            <translation>Пуск</translation>
         </message>
         <message>
             <source>Let me resize Start</source>
-            <translation type="unfinished" />
+            <translation>Разрешить изменять размер меню «Пуск»</translation>
         </message>
         <message>
             <source>Drag Start's top or side edge to fit more pinned apps. Off, its edges stay put and Start keeps the size it has</source>
-            <translation type="unfinished" />
+            <translation>Перетащите верхний или боковой край меню «Пуск», чтобы поместить больше закреплённых приложений. Если выключено, края не двигаются и меню «Пуск» сохраняет текущий размер</translation>
         </message>
     </context>
     <context>
@@ -21393,23 +21393,23 @@
         </message>
         <message>
             <source>Tap</source>
-            <translation type="unfinished" />
+            <translation>Касание</translation>
         </message>
         <message>
             <source>Opens quick settings. Works when tapping to click is on, and takes the place of the middle click</source>
-            <translation type="unfinished" />
+            <translation>Открывает быстрые параметры. Работает, когда включено касание для щелчка, и заменяет щелчок средней кнопкой</translation>
         </message>
         <message>
             <source>Opens notifications and the calendar</source>
-            <translation type="unfinished" />
+            <translation>Открывает уведомления и календарь</translation>
         </message>
         <message>
             <source>Three-finger tap</source>
-            <translation type="unfinished" />
+            <translation>Касание тремя пальцами</translation>
         </message>
         <message>
             <source>Four-finger tap</source>
-            <translation type="unfinished" />
+            <translation>Касание четырьмя пальцами</translation>
         </message>
     </context>
     <context>
@@ -22196,11 +22196,11 @@
         </message>
         <message>
             <source>Updates still install, but Wild OS won't restart for them between %1 and %2.</source>
-            <translation type="unfinished" />
+            <translation>Обновления по-прежнему устанавливаются, но Wild OS не будет перезагружаться для них с %1 до %2.</translation>
         </message>
         <message>
             <source>Wild OS checks for updates every few hours and installs them in the background, at any time of day. Only the restart waits for you.</source>
-            <translation type="unfinished" />
+            <translation>Wild OS проверяет наличие обновлений каждые несколько часов и устанавливает их в фоновом режиме в любое время суток. Только перезагрузка ждёт вас.</translation>
         </message>
     </context>
     <context>

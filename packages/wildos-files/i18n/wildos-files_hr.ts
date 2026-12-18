@@ -1858,23 +1858,23 @@
         </message>
         <message>
             <source>Click items as follows</source>
-            <translation type="unfinished" />
+            <translation>Klikanje stavki na sljedeći način</translation>
         </message>
         <message>
             <source>Single-click to open an item (point to select)</source>
-            <translation type="unfinished" />
+            <translation>Otvori stavku jednim klikom (pokazivanjem odaberi)</translation>
         </message>
         <message>
             <source>Underline icon titles only when I point at them</source>
-            <translation type="unfinished" />
+            <translation>Podcrtaj naslove ikona samo kada pokažem na njih</translation>
         </message>
         <message>
             <source>Always underline icon titles</source>
-            <translation type="unfinished" />
+            <translation>Uvijek podcrtaj naslove ikona</translation>
         </message>
         <message>
             <source>Double-click to open an item (single-click to select)</source>
-            <translation type="unfinished" />
+            <translation>Otvori stavku dvostrukim klikom (jednim klikom odaberi)</translation>
         </message>
     </context>
     <context>

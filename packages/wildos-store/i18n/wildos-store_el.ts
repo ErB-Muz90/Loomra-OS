@@ -1049,7 +1049,7 @@ Keep everything you do.</source>
         </message>
         <message>
             <source>Apps installed for everyone on this PC need the administrator password to update.</source>
-            <translation type="unfinished" />
+            <translation>Οι εφαρμογές που είναι εγκατεστημένες για όλους σε αυτόν τον υπολογιστή χρειάζονται τον κωδικό πρόσβασης διαχειριστή για να ενημερωθούν.</translation>
         </message>
     </context>
     <context>
@@ -2177,7 +2177,7 @@ Keep everything you do.</source>
         </message>
         <message>
             <source>From %1</source>
-            <translation type="unfinished">Από το %1</translation>
+            <translation>Από το %1</translation>
         </message>
     </context>
     <context>

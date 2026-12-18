@@ -3568,7 +3568,7 @@
         </message>
         <message>
             <source>The start-up menu could not be updated, so nothing changes at the next restart. What went wrong is in /var/log/wildos/32bit.log.</source>
-            <translation type="unfinished" />
+            <translation>อัปเดตเมนูเริ่มต้นไม่ได้ จึงไม่มีอะไรเปลี่ยนแปลงเมื่อรีสตาร์ตครั้งถัดไป ดูรายละเอียดข้อผิดพลาดได้ใน /var/log/wildos/32bit.log</translation>
         </message>
     </context>
     <context>
@@ -3742,11 +3742,11 @@
         </message>
         <message>
             <source>Show seconds in the clock</source>
-            <translation type="unfinished">แสดงวินาทีในนาฬิกา</translation>
+            <translation>แสดงวินาทีในนาฬิกา</translation>
         </message>
         <message>
             <source>In the taskbar clock</source>
-            <translation type="unfinished" />
+            <translation>ในนาฬิกาบนแถบงาน</translation>
         </message>
     </context>
     <context>
@@ -4502,11 +4502,11 @@
         </message>
         <message>
             <source>Its driver is installed and starts after a restart.</source>
-            <translation type="unfinished" />
+            <translation>ติดตั้งไดรเวอร์แล้ว และจะเริ่มทำงานหลังรีสตาร์ต</translation>
         </message>
         <message>
             <source>Linux has no driver for it. Wild OS can download one, with the camera's own software from Apple.</source>
-            <translation type="unfinished" />
+            <translation>Linux ไม่มีไดรเวอร์สำหรับอุปกรณ์นี้ Wild OS ดาวน์โหลดไดรเวอร์ให้ได้ พร้อมซอฟต์แวร์ของกล้องจาก Apple เอง</translation>
         </message>
     </context>
     <context>
@@ -4969,78 +4969,78 @@
         <name>FaceTimeCamera</name>
         <message>
             <source>Waiting for your password</source>
-            <translation type="unfinished">กำลังรอรหัสผ่านของคุณ</translation>
+            <translation>กำลังรอรหัสผ่านของคุณ</translation>
         </message>
         <message>
             <source>Nothing was changed because the password was not given.</source>
-            <translation type="unfinished">ไม่มีการเปลี่ยนแปลงเพราะไม่ได้ป้อนรหัสผ่าน</translation>
+            <translation>ไม่มีการเปลี่ยนแปลงเพราะไม่ได้ป้อนรหัสผ่าน</translation>
         </message>
         <message>
             <source>The driver could not be set up on this PC, so nothing was changed.</source>
-            <translation type="unfinished">ไม่สามารถตั้งค่าไดรเวอร์บนพีซีเครื่องนี้ได้ จึงไม่มีการเปลี่ยนแปลงใดๆ</translation>
+            <translation>ไม่สามารถตั้งค่าไดรเวอร์บนพีซีเครื่องนี้ได้ จึงไม่มีการเปลี่ยนแปลงใดๆ</translation>
         </message>
         <message>
             <source>The camera's software could not be downloaded from Apple, so nothing was changed. Check the internet connection and try again.</source>
-            <translation type="unfinished" />
+            <translation>ดาวน์โหลดซอฟต์แวร์ของกล้องจาก Apple ไม่ได้ จึงไม่มีการเปลี่ยนแปลงใดๆ ตรวจสอบการเชื่อมต่ออินเทอร์เน็ตแล้วลองอีกครั้ง</translation>
         </message>
         <message>
             <source>The driver could not be removed. Try again.</source>
-            <translation type="unfinished">ไม่สามารถเอาไดรเวอร์ออกได้ ลองอีกครั้ง</translation>
+            <translation>ไม่สามารถเอาไดรเวอร์ออกได้ ลองอีกครั้ง</translation>
         </message>
         <message>
             <source>The driver could not be downloaded. Check the internet connection and try again.</source>
-            <translation type="unfinished">ไม่สามารถดาวน์โหลดไดรเวอร์ได้ ตรวจสอบการเชื่อมต่ออินเทอร์เน็ตแล้วลองอีกครั้ง</translation>
+            <translation>ไม่สามารถดาวน์โหลดไดรเวอร์ได้ ตรวจสอบการเชื่อมต่ออินเทอร์เน็ตแล้วลองอีกครั้ง</translation>
         </message>
     </context>
     <context>
         <name>FaceTimeCameraCard</name>
         <message>
             <source>FaceTime HD camera</source>
-            <translation type="unfinished" />
+            <translation>กล้อง FaceTime HD</translation>
         </message>
         <message>
             <source>This takes a minute or two.</source>
-            <translation type="unfinished">ขั้นตอนนี้ใช้เวลาหนึ่งถึงสองนาที</translation>
+            <translation>ขั้นตอนนี้ใช้เวลาหนึ่งถึงสองนาที</translation>
         </message>
         <message>
             <source>Try again</source>
-            <translation type="unfinished">ลองอีกครั้ง</translation>
+            <translation>ลองอีกครั้ง</translation>
         </message>
         <message>
             <source>One more step at the next restart</source>
-            <translation type="unfinished">อีกหนึ่งขั้นตอนเมื่อรีสตาร์ตครั้งถัดไป</translation>
+            <translation>อีกหนึ่งขั้นตอนเมื่อรีสตาร์ตครั้งถัดไป</translation>
         </message>
         <message>
             <source>Secure Boot is on, so your Mac needs to trust the key that signed the camera's driver. When it restarts, a blue screen appears before Wild OS. Press a key to continue, then choose Enroll MOK, Continue and Yes, type this code and press Enter, then choose Reboot.</source>
-            <translation type="unfinished" />
+            <translation>Secure Boot เปิดอยู่ Mac ของคุณจึงต้องเชื่อถือคีย์ที่ลงนามไดรเวอร์กล้อง เมื่อรีสตาร์ต หน้าจอสีน้ำเงินจะปรากฏก่อน Wild OS กดปุ่มใดก็ได้เพื่อดำเนินการต่อ แล้วเลือก Enroll MOK, Continue และ Yes พิมพ์รหัสนี้แล้วกด Enter จากนั้นเลือก Reboot</translation>
         </message>
         <message>
             <source>Nothing appears on screen as you type it. If the blue screen goes by, the camera stays off until the key is enrolled. Remove the driver and get it again from here for a new code.</source>
-            <translation type="unfinished" />
+            <translation>จะไม่มีอะไรปรากฏบนหน้าจอขณะที่คุณพิมพ์ หากหน้าจอสีน้ำเงินผ่านไป กล้องจะยังปิดอยู่จนกว่าจะลงทะเบียนคีย์ เอาไดรเวอร์ออกแล้วรับใหม่จากที่นี่เพื่อรับรหัสใหม่</translation>
         </message>
         <message>
             <source>Restart to finish</source>
-            <translation type="unfinished">รีสตาร์ตเพื่อให้เสร็จสิ้น</translation>
+            <translation>รีสตาร์ตเพื่อให้เสร็จสิ้น</translation>
         </message>
         <message>
             <source>The camera starts after the restart.</source>
-            <translation type="unfinished" />
+            <translation>กล้องจะเริ่มทำงานหลังรีสตาร์ต</translation>
         </message>
         <message>
             <source>Restart now</source>
-            <translation type="unfinished">รีสตาร์ตเดี๋ยวนี้</translation>
+            <translation>รีสตาร์ตเดี๋ยวนี้</translation>
         </message>
         <message>
             <source>Ready. Your apps can use the camera now.</source>
-            <translation type="unfinished" />
+            <translation>พร้อมแล้ว แอปของคุณใช้กล้องได้แล้ว</translation>
         </message>
         <message>
             <source>Driver installed, but the camera didn't start. Restart your Mac to try again.</source>
-            <translation type="unfinished" />
+            <translation>ติดตั้งไดรเวอร์แล้ว แต่กล้องไม่เริ่มทำงาน รีสตาร์ต Mac ของคุณเพื่อลองอีกครั้ง</translation>
         </message>
         <message>
             <source>Remove driver</source>
-            <translation type="unfinished">เอาไดรเวอร์ออก</translation>
+            <translation>เอาไดรเวอร์ออก</translation>
         </message>
     </context>
     <context>
@@ -7136,11 +7136,11 @@
         </message>
         <message>
             <source>The package manager stopped before changing anything. Show details has what it said.</source>
-            <translation type="unfinished" />
+            <translation>ตัวจัดการแพคเกจหยุดก่อนที่จะเปลี่ยนแปลงสิ่งใด ดูข้อความที่แจ้งได้ใน แสดงรายละเอียด</translation>
         </message>
         <message>
             <source>The package manager stopped before changing anything. It said: %1</source>
-            <translation type="unfinished" />
+            <translation>ตัวจัดการแพคเกจหยุดก่อนที่จะเปลี่ยนแปลงสิ่งใด ข้อความที่แจ้ง: %1</translation>
         </message>
     </context>
     <context>
@@ -10897,35 +10897,35 @@
         </message>
         <message>
             <source>Files and folders</source>
-            <translation type="unfinished">ไฟล์และโฟลเดอร์</translation>
+            <translation>ไฟล์และโฟลเดอร์</translation>
         </message>
         <message>
             <source>Click items as follows</source>
-            <translation type="unfinished" />
+            <translation>คลิกที่รายการดังนี้</translation>
         </message>
         <message>
             <source>For Files, the desktop and the open and save windows of every app</source>
-            <translation type="unfinished" />
+            <translation>สำหรับไฟล์ เดสก์ท็อป และหน้าต่างเปิดและบันทึกของทุกแอป</translation>
         </message>
         <message>
             <source>Double-click to open an item</source>
-            <translation type="unfinished" />
+            <translation>ดับเบิลคลิกเพื่อเปิดรายการ</translation>
         </message>
         <message>
             <source>Single-click to open an item</source>
-            <translation type="unfinished" />
+            <translation>คลิกครั้งเดียวเพื่อเปิดรายการ</translation>
         </message>
         <message>
             <source>Underline icon titles</source>
-            <translation type="unfinished" />
+            <translation>ขีดเส้นใต้ชื่อไอคอน</translation>
         </message>
         <message>
             <source>Only when I point at them</source>
-            <translation type="unfinished" />
+            <translation>เฉพาะเมื่อฉันชี้ไปที่ชื่อ</translation>
         </message>
         <message>
             <source>Always</source>
-            <translation type="unfinished">เสมอ</translation>
+            <translation>เสมอ</translation>
         </message>
     </context>
     <context>
@@ -11076,47 +11076,47 @@
         </message>
         <message>
             <source>Corners and edges do nothing while the app in front fills the screen</source>
-            <translation type="unfinished" />
+            <translation>มุมและขอบจะไม่ทำอะไรขณะที่แอปด้านหน้าเต็มหน้าจอ</translation>
         </message>
         <message>
             <source>How long the pointer rests in a corner, or pushes against an edge, before it acts</source>
-            <translation type="unfinished" />
+            <translation>ระยะเวลาที่ตัวชี้ค้างอยู่ที่มุม หรือดันไปที่ขอบ ก่อนที่จะทำงาน</translation>
         </message>
         <message>
             <source>Every corner and edge does nothing until you choose</source>
-            <translation type="unfinished" />
+            <translation>มุมและขอบทั้งหมดจะไม่ทำอะไรจนกว่าคุณจะเลือก</translation>
         </message>
         <message>
             <source>Hot edges</source>
-            <translation type="unfinished" />
+            <translation>ขอบร้อน</translation>
         </message>
         <message>
             <source>Top edge</source>
-            <translation type="unfinished" />
+            <translation>ขอบบน</translation>
         </message>
         <message>
             <source>Bottom edge</source>
-            <translation type="unfinished" />
+            <translation>ขอบล่าง</translation>
         </message>
         <message>
             <source>Left edge</source>
-            <translation type="unfinished" />
+            <translation>ขอบซ้าย</translation>
         </message>
         <message>
             <source>Right edge</source>
-            <translation type="unfinished" />
+            <translation>ขอบขวา</translation>
         </message>
         <message>
             <source>Push the pointer against the middle of the edge</source>
-            <translation type="unfinished" />
+            <translation>ดันตัวชี้ไปที่กึ่งกลางของขอบ</translation>
         </message>
         <message>
             <source>Hold</source>
-            <translation type="unfinished">กดค้างไว้</translation>
+            <translation>กดค้างไว้</translation>
         </message>
         <message>
             <source>%1, key to hold</source>
-            <translation type="unfinished">%1, ปุ่มที่กดค้าง</translation>
+            <translation>%1, ปุ่มที่กดค้าง</translation>
         </message>
     </context>
     <context>
@@ -19562,23 +19562,23 @@
         </message>
         <message>
             <source>5.1 surround</source>
-            <translation type="unfinished" />
+            <translation>เสียงรอบทิศทาง 5.1</translation>
         </message>
         <message>
             <source>7.1 surround</source>
-            <translation type="unfinished" />
+            <translation>เสียงรอบทิศทาง 7.1</translation>
         </message>
         <message>
             <source>Stereo</source>
-            <translation type="unfinished" />
+            <translation>สเตอริโอ</translation>
         </message>
         <message>
             <source>Speaker setup</source>
-            <translation type="unfinished" />
+            <translation>การตั้งค่าลำโพง</translation>
         </message>
         <message>
             <source>The speakers this output plays to. A home cinema receiver or a TV with surround can take 5.1 or 7.1.</source>
-            <translation type="unfinished" />
+            <translation>ลำโพงที่เอาต์พุตนี้เล่นเสียงออกไป เครื่องรับสัญญาณโฮมเธียเตอร์หรือทีวีที่รองรับเสียงรอบทิศทางใช้ 5.1 หรือ 7.1 ได้</translation>
         </message>
     </context>
     <context>
@@ -20002,7 +20002,7 @@
         </message>
         <message>
             <source>Not on yet: the start-up menu could not be updated, so restarting won't finish it. Turn it off and on again to try again. What went wrong is in /var/log/wildos/32bit.log.</source>
-            <translation type="unfinished" />
+            <translation>ยังไม่เปิด: อัปเดตเมนูเริ่มต้นไม่ได้ การรีสตาร์ตจึงไม่ทำให้เสร็จสมบูรณ์ ปิดแล้วเปิดอีกครั้งเพื่อลองใหม่ ดูรายละเอียดข้อผิดพลาดได้ใน /var/log/wildos/32bit.log</translation>
         </message>
     </context>
     <context>
@@ -20799,15 +20799,15 @@
         </message>
         <message>
             <source>Start</source>
-            <translation type="unfinished">เริ่ม</translation>
+            <translation>เริ่ม</translation>
         </message>
         <message>
             <source>Let me resize Start</source>
-            <translation type="unfinished" />
+            <translation>ให้ฉันปรับขนาดเริ่ม</translation>
         </message>
         <message>
             <source>Drag Start's top or side edge to fit more pinned apps. Off, its edges stay put and Start keeps the size it has</source>
-            <translation type="unfinished" />
+            <translation>ลากขอบด้านบนหรือด้านข้างของเริ่มเพื่อให้มีที่สำหรับแอปที่ปักหมุดมากขึ้น เมื่อปิด ขอบจะอยู่กับที่ และเริ่มจะคงขนาดเดิมไว้</translation>
         </message>
     </context>
     <context>
@@ -21367,23 +21367,23 @@
         </message>
         <message>
             <source>Tap</source>
-            <translation type="unfinished" />
+            <translation>แตะ</translation>
         </message>
         <message>
             <source>Opens quick settings. Works when tapping to click is on, and takes the place of the middle click</source>
-            <translation type="unfinished" />
+            <translation>เปิดการตั้งค่าด่วน ใช้ได้เมื่อเปิดการแตะเพื่อคลิก และใช้แทนการคลิกปุ่มกลาง</translation>
         </message>
         <message>
             <source>Opens notifications and the calendar</source>
-            <translation type="unfinished" />
+            <translation>เปิดการแจ้งเตือนและปฏิทิน</translation>
         </message>
         <message>
             <source>Three-finger tap</source>
-            <translation type="unfinished" />
+            <translation>แตะสามนิ้ว</translation>
         </message>
         <message>
             <source>Four-finger tap</source>
-            <translation type="unfinished" />
+            <translation>แตะสี่นิ้ว</translation>
         </message>
     </context>
     <context>
@@ -22168,11 +22168,11 @@
         </message>
         <message>
             <source>Updates still install, but Wild OS won't restart for them between %1 and %2.</source>
-            <translation type="unfinished" />
+            <translation>การอัปเดตยังคงติดตั้ง แต่ Wild OS จะไม่รีสตาร์ตเพื่อการอัปเดตระหว่าง %1 ถึง %2</translation>
         </message>
         <message>
             <source>Wild OS checks for updates every few hours and installs them in the background, at any time of day. Only the restart waits for you.</source>
-            <translation type="unfinished" />
+            <translation>Wild OS ตรวจหาการอัปเดตทุกๆ สองสามชั่วโมงและติดตั้งในพื้นหลังได้ทุกเวลาของวัน มีเพียงการรีสตาร์ตเท่านั้นที่รอคุณ</translation>
         </message>
     </context>
     <context>

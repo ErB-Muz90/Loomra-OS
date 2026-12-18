@@ -97,15 +97,15 @@
         </message>
         <message>
             <source>Wild OS couldn't check passwords just now. Select Yes to try again.</source>
-            <translation type="unfinished" />
+            <translation>تعذر على Wild OS التحقق من كلمات المرور الآن. اختر «نعم» للمحاولة مرة أخرى.</translation>
         </message>
         <message>
             <source>This request can't be approved any more, whatever the password. Select No, then try again in the app that asked.</source>
-            <translation type="unfinished" />
+            <translation>لم يعد بالإمكان الموافقة على هذا الطلب، مهما كانت كلمة المرور. اختر «لا»، ثم حاول مرة أخرى في التطبيق الذي طلبه.</translation>
         </message>
         <message>
             <source>Wild OS couldn't check that password, so it wasn't counted as wrong. Try again.</source>
-            <translation type="unfinished" />
+            <translation>تعذر على Wild OS التحقق من كلمة المرور هذه، لذا لم تُحتسب خاطئة. حاول مرة أخرى.</translation>
         </message>
     </context>
     <context>

@@ -636,6 +636,14 @@
             <source>New playlist</source>
             <translation>新增播放清單</translation>
         </message>
+        <message>
+            <source>Close navigation</source>
+            <translation>關閉瀏覽</translation>
+        </message>
+        <message>
+            <source>Open navigation</source>
+            <translation>開啟瀏覽</translation>
+        </message>
     </context>
     <context>
         <name>TrackHeader</name>

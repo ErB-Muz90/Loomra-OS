@@ -1049,7 +1049,7 @@ Keep everything you do.</source>
         </message>
         <message>
             <source>Apps installed for everyone on this PC need the administrator password to update.</source>
-            <translation type="unfinished" />
+            <translation>تحتاج التطبيقات المثبتة لكل من يستخدم هذا الكمبيوتر إلى كلمة مرور المسؤول لتحديثها.</translation>
         </message>
     </context>
     <context>
@@ -2177,7 +2177,7 @@ Keep everything you do.</source>
         </message>
         <message>
             <source>From %1</source>
-            <translation type="unfinished">من %1</translation>
+            <translation>من %1</translation>
         </message>
     </context>
     <context>

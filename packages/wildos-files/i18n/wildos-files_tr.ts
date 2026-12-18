@@ -1854,23 +1854,23 @@
         </message>
         <message>
             <source>Click items as follows</source>
-            <translation type="unfinished" />
+            <translation>Öğeleri aşağıdaki gibi tıklat</translation>
         </message>
         <message>
             <source>Single-click to open an item (point to select)</source>
-            <translation type="unfinished" />
+            <translation>Öğe açmak için tek tıklat (seçmek için üzerine gel)</translation>
         </message>
         <message>
             <source>Underline icon titles only when I point at them</source>
-            <translation type="unfinished" />
+            <translation>Simge başlıklarının altını yalnızca üzerine geldiğimde çiz</translation>
         </message>
         <message>
             <source>Always underline icon titles</source>
-            <translation type="unfinished" />
+            <translation>Simge başlıklarının altını her zaman çiz</translation>
         </message>
         <message>
             <source>Double-click to open an item (single-click to select)</source>
-            <translation type="unfinished" />
+            <translation>Öğe açmak için çift tıklat (seçmek için tek tıklat)</translation>
         </message>
     </context>
     <context>

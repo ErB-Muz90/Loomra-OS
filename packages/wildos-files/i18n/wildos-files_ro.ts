@@ -1858,23 +1858,23 @@
         </message>
         <message>
             <source>Click items as follows</source>
-            <translation type="unfinished" />
+            <translation>Faceți clic pe elemente după cum urmează</translation>
         </message>
         <message>
             <source>Single-click to open an item (point to select)</source>
-            <translation type="unfinished" />
+            <translation>Un singur clic pentru deschiderea unui element (indicare pentru selectare)</translation>
         </message>
         <message>
             <source>Underline icon titles only when I point at them</source>
-            <translation type="unfinished" />
+            <translation>Subliniere titluri pictograme doar când le indic</translation>
         </message>
         <message>
             <source>Always underline icon titles</source>
-            <translation type="unfinished" />
+            <translation>Subliniere întotdeauna a titlurilor pictogramelor</translation>
         </message>
         <message>
             <source>Double-click to open an item (single-click to select)</source>
-            <translation type="unfinished" />
+            <translation>Dublu clic pentru deschiderea unui element (un singur clic pentru selectare)</translation>
         </message>
     </context>
     <context>

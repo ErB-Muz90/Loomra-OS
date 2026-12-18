@@ -357,106 +357,106 @@
         <name>RunFile</name>
         <message>
             <source>%1 can't be read. It may belong to another account, or the drive it's on may be gone.</source>
-            <translation type="unfinished" />
+            <translation>Failu %1 nevar nolasīt. Iespējams, tas pieder citam kontam vai disks, kurā tas atrodas, vairs nav pieejams.</translation>
         </message>
         <message>
             <source>%1 isn't a program or a script, so there's nothing to run.</source>
-            <translation type="unfinished" />
+            <translation>%1 nav programma vai skripts, tāpēc nav ko palaist.</translation>
         </message>
         <message>
             <source>%1 is made for a different type of processor, so it can't run on this PC. Download the version marked x86_64 or amd64 instead.</source>
-            <translation type="unfinished">%1 ir veidots cita veida procesoram, tāpēc tas nevar darboties šajā datorā. Tā vietā lejupielādējiet versiju ar atzīmi x86_64 vai amd64.</translation>
+            <translation>%1 ir veidots cita veida procesoram, tāpēc tas nevar darboties šajā datorā. Tā vietā lejupielādējiet versiju ar atzīmi x86_64 vai amd64.</translation>
         </message>
         <message>
             <source>This PC is set up so programs can't run from your Home folder, as a security setting. Wild OS won't work round it. Install apps from the Store, or ask whoever manages this PC.</source>
-            <translation type="unfinished" />
+            <translation>Šis dators drošības nolūkos ir iestatīts tā, ka programmas nevar palaist no jūsu mājas mapes. Wild OS to neapies. Instalējiet lietotnes no Store vai jautājiet tam, kurš pārvalda šo datoru.</translation>
         </message>
         <message>
             <source>Programs can't run from the drive %1 is on. Copy it to a folder in Home, such as Downloads, and open it from there.</source>
-            <translation type="unfinished" />
+            <translation>Programmas nevar palaist no diska, kurā atrodas %1. Iekopējiet to kādā mājas mapes mapē, piemēram, Lejupielādes, un atveriet to no turienes.</translation>
         </message>
         <message>
             <source>%1 needs %2, which isn't on this PC.</source>
-            <translation type="unfinished" />
+            <translation>%1 nepieciešams %2, bet tā šajā datorā nav.</translation>
         </message>
         <message>
             <source>%1 can't run from here. Copy it to a folder in Home, such as Downloads, and try again.</source>
-            <translation type="unfinished">%1 nevar palaist no šejienes. Iekopējiet to kādā mājas mapes mapē, piemēram, Lejupielādes, un mēģiniet vēlreiz.</translation>
+            <translation>%1 nevar palaist no šejienes. Iekopējiet to kādā mājas mapes mapē, piemēram, Lejupielādes, un mēģiniet vēlreiz.</translation>
         </message>
         <message>
             <source>%1 didn't start.</source>
-            <translation type="unfinished" />
+            <translation>%1 netika startēts.</translation>
         </message>
         <message>
             <source>Finished. Press Enter to close this window.</source>
-            <translation type="unfinished" />
+            <translation>Pabeigts. Nospiediet Enter, lai aizvērtu šo logu.</translation>
         </message>
         <message>
             <source>It stopped with an error (code %1). Press Enter to close this window.</source>
-            <translation type="unfinished" />
+            <translation>Tas apstājās ar kļūdu (kods %1). Nospiediet Enter, lai aizvērtu šo logu.</translation>
         </message>
         <message>
             <source>Terminal didn't open, so %1 can't run.</source>
-            <translation type="unfinished" />
+            <translation>Terminal netika atvērts, tāpēc %1 nevar palaist.</translation>
         </message>
     </context>
     <context>
         <name>RunWindow</name>
         <message>
             <source>Do you want to run this file?</source>
-            <translation type="unfinished" />
+            <translation>Vai vēlaties palaist šo failu?</translation>
         </message>
         <message>
             <source>This file can't run</source>
-            <translation type="unfinished" />
+            <translation>Šo failu nevar palaist</translation>
         </message>
         <message>
             <source>This is a Linux installer that didn't come from the Store, and nothing has checked it.</source>
-            <translation type="unfinished" />
+            <translation>Šis ir Linux instalētājs, kas nav iegūts no Store, un neviens to nav pārbaudījis.</translation>
         </message>
         <message>
             <source>This is a script that didn't come from the Store, and nothing has checked it.</source>
-            <translation type="unfinished" />
+            <translation>Šis ir skripts, kas nav iegūts no Store, un neviens to nav pārbaudījis.</translation>
         </message>
         <message>
             <source>This is a Linux program that didn't come from the Store, and nothing has checked it.</source>
-            <translation type="unfinished" />
+            <translation>Šī ir Linux programma, kas nav iegūta no Store, un neviens to nav pārbaudījis.</translation>
         </message>
         <message>
             <source>Once it runs, it can open, change or delete anything in your account. Only run it if you trust where it came from.</source>
-            <translation type="unfinished" />
+            <translation>Kad tā darbojas, tā var atvērt, mainīt vai dzēst jebko jūsu kontā. Palaidiet to tikai tad, ja uzticaties tās avotam.</translation>
         </message>
         <message>
             <source>Downloaded from %1</source>
-            <translation type="unfinished" />
+            <translation>Lejupielādēts no %1</translation>
         </message>
         <message>
             <source>Only run files you trust</source>
-            <translation type="unfinished" />
+            <translation>Palaidiet tikai tos failus, kuriem uzticaties</translation>
         </message>
         <message>
             <source>Opens in Terminal</source>
-            <translation type="unfinished" />
+            <translation>Atveras lietotnē Terminal</translation>
         </message>
         <message>
             <source>Runs as you</source>
-            <translation type="unfinished" />
+            <translation>Darbojas jūsu vārdā</translation>
         </message>
         <message>
             <source>Answer its questions there. A setup window, if it has one, opens on top.</source>
-            <translation type="unfinished" />
+            <translation>Atbildiet uz tās jautājumiem tur. Iestatīšanas logs, ja tāds ir, atveras virspusē.</translation>
         </message>
         <message>
             <source>With the same access to your files as you</source>
-            <translation type="unfinished" />
+            <translation>Ar tādu pašu piekļuvi jūsu failiem kā jums</translation>
         </message>
         <message>
             <source>Edit it instead</source>
-            <translation type="unfinished" />
+            <translation>Tā vietā rediģēt</translation>
         </message>
         <message>
             <source>Run</source>
-            <translation type="unfinished" />
+            <translation>Palaist</translation>
         </message>
     </context>
 </TS>

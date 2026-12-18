@@ -1920,6 +1920,14 @@
             <source>Settings</source>
             <translation>Nastavení</translation>
         </message>
+        <message>
+            <source>Close navigation</source>
+            <translation>Zavřít navigaci</translation>
+        </message>
+        <message>
+            <source>Open navigation</source>
+            <translation>Otevřít navigaci</translation>
+        </message>
     </context>
     <context>
         <name>SignInDialog</name>

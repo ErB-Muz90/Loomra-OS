@@ -1049,7 +1049,7 @@ Keep everything you do.</source>
         </message>
         <message>
             <source>Apps installed for everyone on this PC need the administrator password to update.</source>
-            <translation type="unfinished" />
+            <translation>या PC वरील सर्वांसाठी इंस्टॉल केलेली ॲप्स अपडेट करण्यासाठी प्रशासक पासवर्ड आवश्यक आहे.</translation>
         </message>
     </context>
     <context>
@@ -2177,7 +2177,7 @@ Keep everything you do.</source>
         </message>
         <message>
             <source>From %1</source>
-            <translation type="unfinished">%1 वरून</translation>
+            <translation>%1 वरून</translation>
         </message>
     </context>
     <context>

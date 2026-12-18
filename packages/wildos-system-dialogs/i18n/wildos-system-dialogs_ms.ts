@@ -97,15 +97,15 @@
         </message>
         <message>
             <source>Wild OS couldn't check passwords just now. Select Yes to try again.</source>
-            <translation type="unfinished" />
+            <translation>Wild OS tidak dapat menyemak kata laluan sebentar tadi. Pilih Ya untuk mencuba lagi.</translation>
         </message>
         <message>
             <source>This request can't be approved any more, whatever the password. Select No, then try again in the app that asked.</source>
-            <translation type="unfinished" />
+            <translation>Permintaan ini tidak boleh diluluskan lagi, walau apa pun kata laluannya. Pilih Tidak, kemudian cuba lagi dalam apl yang meminta.</translation>
         </message>
         <message>
             <source>Wild OS couldn't check that password, so it wasn't counted as wrong. Try again.</source>
-            <translation type="unfinished" />
+            <translation>Wild OS tidak dapat menyemak kata laluan itu, jadi ia tidak dikira sebagai salah. Cuba lagi.</translation>
         </message>
     </context>
     <context>

@@ -1920,6 +1920,14 @@
             <source>Settings</source>
             <translation>Ayarlar</translation>
         </message>
+        <message>
+            <source>Close navigation</source>
+            <translation>Gezintiyi kapat</translation>
+        </message>
+        <message>
+            <source>Open navigation</source>
+            <translation>Gezintiyi aç</translation>
+        </message>
     </context>
     <context>
         <name>SignInDialog</name>

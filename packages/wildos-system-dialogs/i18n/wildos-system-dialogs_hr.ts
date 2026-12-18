@@ -97,15 +97,15 @@
         </message>
         <message>
             <source>Wild OS couldn't check passwords just now. Select Yes to try again.</source>
-            <translation type="unfinished" />
+            <translation>Wild OS trenutačno nije mogao provjeriti zaporke. Odaberite Da da pokušate ponovno.</translation>
         </message>
         <message>
             <source>This request can't be approved any more, whatever the password. Select No, then try again in the app that asked.</source>
-            <translation type="unfinished" />
+            <translation>Ovaj se zahtjev više ne može odobriti, bez obzira na zaporku. Odaberite Ne, a zatim pokušajte ponovno u aplikaciji koja je to zatražila.</translation>
         </message>
         <message>
             <source>Wild OS couldn't check that password, so it wasn't counted as wrong. Try again.</source>
-            <translation type="unfinished" />
+            <translation>Wild OS nije mogao provjeriti tu zaporku, pa se nije računala kao pogrešna. Pokušajte ponovno.</translation>
         </message>
     </context>
     <context>

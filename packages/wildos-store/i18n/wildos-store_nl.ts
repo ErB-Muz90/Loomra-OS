@@ -1049,7 +1049,7 @@ Houd alles wat je doet.</translation>
         </message>
         <message>
             <source>Apps installed for everyone on this PC need the administrator password to update.</source>
-            <translation type="unfinished" />
+            <translation>Voor het bijwerken van apps die voor iedereen op deze pc zijn geïnstalleerd, is het beheerderswachtwoord nodig.</translation>
         </message>
     </context>
     <context>
@@ -2177,7 +2177,7 @@ Houd alles wat je doet.</translation>
         </message>
         <message>
             <source>From %1</source>
-            <translation type="unfinished">Van %1</translation>
+            <translation>Van %1</translation>
         </message>
     </context>
     <context>

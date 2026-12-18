@@ -636,6 +636,14 @@
             <source>New playlist</source>
             <translation>Új lejátszási lista</translation>
         </message>
+        <message>
+            <source>Close navigation</source>
+            <translation>Navigáció bezárása</translation>
+        </message>
+        <message>
+            <source>Open navigation</source>
+            <translation>Navigáció megnyitása</translation>
+        </message>
     </context>
     <context>
         <name>TrackHeader</name>

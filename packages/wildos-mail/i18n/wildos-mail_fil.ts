@@ -938,7 +938,7 @@
         </message>
         <message>
             <source>Send / Receive</source>
-            <translation type="unfinished" />
+            <translation>Ipadala / Tanggapin</translation>
         </message>
     </context>
     <context>
@@ -2823,27 +2823,27 @@
         <name>MailTray</name>
         <message>
             <source>Mail</source>
-            <translation type="unfinished">Mail</translation>
+            <translation>Mail</translation>
         </message>
         <message>
             <source>Open Mail</source>
-            <translation type="unfinished" />
+            <translation>Buksan ang Mail</translation>
         </message>
         <message>
             <source>Work offline</source>
-            <translation type="unfinished" />
+            <translation>Magtrabaho nang offline</translation>
         </message>
         <message>
             <source>Quit Mail</source>
-            <translation type="unfinished" />
+            <translation>Isara ang Mail</translation>
         </message>
         <message>
             <source>Working offline</source>
-            <translation type="unfinished" />
+            <translation>Nagtatrabaho nang offline</translation>
         </message>
         <message>
             <source>Checking for new mail</source>
-            <translation type="unfinished" />
+            <translation>Tumitingin ng bagong mail</translation>
         </message>
     </context>
     <context>
@@ -3390,23 +3390,23 @@ Maglipat ng account pataas o pababa: Alt+Up, Alt+Down</translation>
         </message>
         <message>
             <source>You're working offline. Nothing connects until you go back online, and anything you send waits in the Outbox.</source>
-            <translation type="unfinished" />
+            <translation>Nagtatrabaho ka nang offline. Walang kokonekta hanggang bumalik ka online, at maghihintay sa Outbox ang anumang ipapadala mo.</translation>
         </message>
         <message>
             <source>Work online</source>
-            <translation type="unfinished" />
+            <translation>Magtrabaho nang online</translation>
         </message>
         <message>
             <source>Send / Receive</source>
-            <translation type="unfinished" />
+            <translation>Ipadala / Tanggapin</translation>
         </message>
         <message>
             <source>Send and receive</source>
-            <translation type="unfinished" />
+            <translation>Magpadala at tumanggap</translation>
         </message>
         <message>
             <source>Check for new mail and send what is waiting in the Outbox</source>
-            <translation type="unfinished" />
+            <translation>Tumingin ng bagong mail at ipadala ang naghihintay sa Outbox</translation>
         </message>
     </context>
     <context>
@@ -4822,7 +4822,7 @@ ay nabasa noong %4.</translation>
         </message>
         <message>
             <source>Send / Receive</source>
-            <translation type="unfinished" />
+            <translation>Ipadala / Tanggapin</translation>
         </message>
     </context>
     <context>
@@ -6952,15 +6952,15 @@ ay nabasa noong %4.</translation>
         <name>WorkOfflineButton</name>
         <message>
             <source>Work offline</source>
-            <translation type="unfinished" />
+            <translation>Magtrabaho nang offline</translation>
         </message>
         <message>
             <source>Working offline. Turn off to connect again.</source>
-            <translation type="unfinished" />
+            <translation>Nagtatrabaho nang offline. I-off para kumonekta ulit.</translation>
         </message>
         <message>
             <source>Stop Mail, Calendar, People and Tasks connecting until you turn this off</source>
-            <translation type="unfinished" />
+            <translation>Pigilang kumonekta ang Mail, Kalendaryo, People at Mga Gawain hanggang i-off mo ito</translation>
         </message>
     </context>
 </TS>

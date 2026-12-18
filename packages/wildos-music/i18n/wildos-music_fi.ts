@@ -636,6 +636,14 @@
             <source>New playlist</source>
             <translation>Uusi soittolista</translation>
         </message>
+        <message>
+            <source>Close navigation</source>
+            <translation>Sulje navigointi</translation>
+        </message>
+        <message>
+            <source>Open navigation</source>
+            <translation>Avaa navigointi</translation>
+        </message>
     </context>
     <context>
         <name>TrackHeader</name>

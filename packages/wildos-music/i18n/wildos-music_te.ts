@@ -636,6 +636,14 @@
             <source>New playlist</source>
             <translation>కొత్త ప్లేలిస్ట్</translation>
         </message>
+        <message>
+            <source>Close navigation</source>
+            <translation>నావిగేషన్‌ను మూసివేయి</translation>
+        </message>
+        <message>
+            <source>Open navigation</source>
+            <translation>నావిగేషన్‌ను తెరువు</translation>
+        </message>
     </context>
     <context>
         <name>TrackHeader</name>

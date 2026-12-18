@@ -3568,7 +3568,7 @@
         </message>
         <message>
             <source>The start-up menu could not be updated, so nothing changes at the next restart. What went wrong is in /var/log/wildos/32bit.log.</source>
-            <translation type="unfinished" />
+            <translation>Az indítómenüt nem sikerült frissíteni, ezért a következő újraindításkor semmi sem változik. A hiba részletei: /var/log/wildos/32bit.log.</translation>
         </message>
     </context>
     <context>
@@ -3742,11 +3742,11 @@
         </message>
         <message>
             <source>Show seconds in the clock</source>
-            <translation type="unfinished">Másodpercek megjelenítése az órán</translation>
+            <translation>Másodpercek megjelenítése az órán</translation>
         </message>
         <message>
             <source>In the taskbar clock</source>
-            <translation type="unfinished" />
+            <translation>A tálca óráján</translation>
         </message>
     </context>
     <context>
@@ -4502,11 +4502,11 @@
         </message>
         <message>
             <source>Its driver is installed and starts after a restart.</source>
-            <translation type="unfinished" />
+            <translation>Az illesztőprogramja telepítve van, és újraindítás után indul el.</translation>
         </message>
         <message>
             <source>Linux has no driver for it. Wild OS can download one, with the camera's own software from Apple.</source>
-            <translation type="unfinished" />
+            <translation>A Linuxhoz nincs hozzá illesztőprogram. A Wild OS letölthet egyet a kamera saját, Apple-től származó szoftverével együtt.</translation>
         </message>
     </context>
     <context>
@@ -4969,78 +4969,78 @@
         <name>FaceTimeCamera</name>
         <message>
             <source>Waiting for your password</source>
-            <translation type="unfinished">Várakozás a jelszóra</translation>
+            <translation>Várakozás a jelszóra</translation>
         </message>
         <message>
             <source>Nothing was changed because the password was not given.</source>
-            <translation type="unfinished" />
+            <translation>Semmi nem változott, mert a jelszó nem lett megadva.</translation>
         </message>
         <message>
             <source>The driver could not be set up on this PC, so nothing was changed.</source>
-            <translation type="unfinished">Az illesztőprogramot nem sikerült beállítani ezen a számítógépen, ezért semmi nem változott.</translation>
+            <translation>Az illesztőprogramot nem sikerült beállítani ezen a számítógépen, ezért semmi nem változott.</translation>
         </message>
         <message>
             <source>The camera's software could not be downloaded from Apple, so nothing was changed. Check the internet connection and try again.</source>
-            <translation type="unfinished" />
+            <translation>A kamera szoftverét nem sikerült letölteni az Apple-től, ezért semmi nem változott. Ellenőrizze az internetkapcsolatot, és próbálja újra.</translation>
         </message>
         <message>
             <source>The driver could not be removed. Try again.</source>
-            <translation type="unfinished">Az illesztőprogramot nem sikerült eltávolítani. Próbálja újra.</translation>
+            <translation>Az illesztőprogramot nem sikerült eltávolítani. Próbálja újra.</translation>
         </message>
         <message>
             <source>The driver could not be downloaded. Check the internet connection and try again.</source>
-            <translation type="unfinished">Az illesztőprogramot nem sikerült letölteni. Ellenőrizze az internetkapcsolatot, és próbálja újra.</translation>
+            <translation>Az illesztőprogramot nem sikerült letölteni. Ellenőrizze az internetkapcsolatot, és próbálja újra.</translation>
         </message>
     </context>
     <context>
         <name>FaceTimeCameraCard</name>
         <message>
             <source>FaceTime HD camera</source>
-            <translation type="unfinished" />
+            <translation>FaceTime HD kamera</translation>
         </message>
         <message>
             <source>This takes a minute or two.</source>
-            <translation type="unfinished">Ez egy-két percig tart.</translation>
+            <translation>Ez egy-két percig tart.</translation>
         </message>
         <message>
             <source>Try again</source>
-            <translation type="unfinished">Próbálja újra</translation>
+            <translation>Próbálja újra</translation>
         </message>
         <message>
             <source>One more step at the next restart</source>
-            <translation type="unfinished">Még egy lépés a következő újraindításkor</translation>
+            <translation>Még egy lépés a következő újraindításkor</translation>
         </message>
         <message>
             <source>Secure Boot is on, so your Mac needs to trust the key that signed the camera's driver. When it restarts, a blue screen appears before Wild OS. Press a key to continue, then choose Enroll MOK, Continue and Yes, type this code and press Enter, then choose Reboot.</source>
-            <translation type="unfinished" />
+            <translation>A biztonságos rendszerindítás be van kapcsolva, ezért a Macnek meg kell bíznia a kamera illesztőprogramját aláíró kulcsban. Újraindításkor kék képernyő jelenik meg a Wild OS előtt. Nyomjon meg egy billentyűt a folytatáshoz, majd válassza az Enroll MOK, a Continue és a Yes lehetőséget, írja be ezt a kódot, nyomja meg az Entert, végül válassza a Reboot lehetőséget.</translation>
         </message>
         <message>
             <source>Nothing appears on screen as you type it. If the blue screen goes by, the camera stays off until the key is enrolled. Remove the driver and get it again from here for a new code.</source>
-            <translation type="unfinished" />
+            <translation>Gépelés közben semmi nem jelenik meg a képernyőn. Ha a kék képernyő elmarad, a kamera kikapcsolva marad, amíg a kulcs nincs beállítva. Az új kódhoz távolítsa el az illesztőprogramot, és szerezze be itt újra.</translation>
         </message>
         <message>
             <source>Restart to finish</source>
-            <translation type="unfinished">Újraindítás a befejezéshez</translation>
+            <translation>Indítsa újra a befejezéshez</translation>
         </message>
         <message>
             <source>The camera starts after the restart.</source>
-            <translation type="unfinished" />
+            <translation>A kamera az újraindítás után indul el.</translation>
         </message>
         <message>
             <source>Restart now</source>
-            <translation type="unfinished">Újraindítás most</translation>
+            <translation>Újraindítás most</translation>
         </message>
         <message>
             <source>Ready. Your apps can use the camera now.</source>
-            <translation type="unfinished" />
+            <translation>Kész. Az alkalmazások már használhatják a kamerát.</translation>
         </message>
         <message>
             <source>Driver installed, but the camera didn't start. Restart your Mac to try again.</source>
-            <translation type="unfinished" />
+            <translation>Az illesztőprogram telepítve van, de a kamera nem indult el. Az újrapróbálkozáshoz indítsa újra a Macet.</translation>
         </message>
         <message>
             <source>Remove driver</source>
-            <translation type="unfinished">Illesztőprogram eltávolítása</translation>
+            <translation>Illesztőprogram eltávolítása</translation>
         </message>
     </context>
     <context>
@@ -7136,11 +7136,11 @@
         </message>
         <message>
             <source>The package manager stopped before changing anything. Show details has what it said.</source>
-            <translation type="unfinished" />
+            <translation>A csomagkezelő leállt, mielőtt bármit módosított volna. Az üzenetei a Részletek megjelenítése alatt láthatók.</translation>
         </message>
         <message>
             <source>The package manager stopped before changing anything. It said: %1</source>
-            <translation type="unfinished" />
+            <translation>A csomagkezelő leállt, mielőtt bármit módosított volna. Üzenete: %1</translation>
         </message>
     </context>
     <context>
@@ -10897,35 +10897,35 @@
         </message>
         <message>
             <source>Files and folders</source>
-            <translation type="unfinished">Fájlok és mappák</translation>
+            <translation>Fájlok és mappák</translation>
         </message>
         <message>
             <source>Click items as follows</source>
-            <translation type="unfinished" />
+            <translation>Kattintás az elemekre</translation>
         </message>
         <message>
             <source>For Files, the desktop and the open and save windows of every app</source>
-            <translation type="unfinished" />
+            <translation>A Fájlok, az asztal és minden alkalmazás megnyitási és mentési ablakai esetén</translation>
         </message>
         <message>
             <source>Double-click to open an item</source>
-            <translation type="unfinished" />
+            <translation>Dupla kattintás a megnyitáshoz</translation>
         </message>
         <message>
             <source>Single-click to open an item</source>
-            <translation type="unfinished" />
+            <translation>Egyszeres kattintás a megnyitáshoz</translation>
         </message>
         <message>
             <source>Underline icon titles</source>
-            <translation type="unfinished" />
+            <translation>Ikonfeliratok aláhúzása</translation>
         </message>
         <message>
             <source>Only when I point at them</source>
-            <translation type="unfinished" />
+            <translation>Csak rámutatáskor</translation>
         </message>
         <message>
             <source>Always</source>
-            <translation type="unfinished">Mindig</translation>
+            <translation>Mindig</translation>
         </message>
     </context>
     <context>
@@ -11076,47 +11076,47 @@
         </message>
         <message>
             <source>Corners and edges do nothing while the app in front fills the screen</source>
-            <translation type="unfinished" />
+            <translation>A sarkok és szélek semmit sem csinálnak, amíg az előtérben lévő alkalmazás kitölti a képernyőt</translation>
         </message>
         <message>
             <source>How long the pointer rests in a corner, or pushes against an edge, before it acts</source>
-            <translation type="unfinished" />
+            <translation>Mennyi ideig kell a mutatónak egy sarokban állnia vagy egy szélnek nyomódnia, mielőtt működésbe lép</translation>
         </message>
         <message>
             <source>Every corner and edge does nothing until you choose</source>
-            <translation type="unfinished" />
+            <translation>Egyik sarok és szél sem csinál semmit, amíg nem választ</translation>
         </message>
         <message>
             <source>Hot edges</source>
-            <translation type="unfinished" />
+            <translation>Aktív szélek</translation>
         </message>
         <message>
             <source>Top edge</source>
-            <translation type="unfinished" />
+            <translation>Felső szél</translation>
         </message>
         <message>
             <source>Bottom edge</source>
-            <translation type="unfinished" />
+            <translation>Alsó szél</translation>
         </message>
         <message>
             <source>Left edge</source>
-            <translation type="unfinished" />
+            <translation>Bal szél</translation>
         </message>
         <message>
             <source>Right edge</source>
-            <translation type="unfinished" />
+            <translation>Jobb szél</translation>
         </message>
         <message>
             <source>Push the pointer against the middle of the edge</source>
-            <translation type="unfinished" />
+            <translation>Nyomja a mutatót a szél közepének</translation>
         </message>
         <message>
             <source>Hold</source>
-            <translation type="unfinished">Nyomva tartás</translation>
+            <translation>Nyomva tartás</translation>
         </message>
         <message>
             <source>%1, key to hold</source>
-            <translation type="unfinished">%1, nyomva tartandó billentyű</translation>
+            <translation>%1, nyomva tartandó billentyű</translation>
         </message>
     </context>
     <context>
@@ -19562,23 +19562,23 @@
         </message>
         <message>
             <source>5.1 surround</source>
-            <translation type="unfinished" />
+            <translation>5.1-es térhatású</translation>
         </message>
         <message>
             <source>7.1 surround</source>
-            <translation type="unfinished" />
+            <translation>7.1-es térhatású</translation>
         </message>
         <message>
             <source>Stereo</source>
-            <translation type="unfinished" />
+            <translation>Sztereó</translation>
         </message>
         <message>
             <source>Speaker setup</source>
-            <translation type="unfinished" />
+            <translation>Hangszóró-beállítás</translation>
         </message>
         <message>
             <source>The speakers this output plays to. A home cinema receiver or a TV with surround can take 5.1 or 7.1.</source>
-            <translation type="unfinished" />
+            <translation>A hangszórók, amelyeken ez a kimenet szól. Egy házimozi-erősítő vagy térhatású tévé 5.1 vagy 7.1 hangot is fogad.</translation>
         </message>
     </context>
     <context>
@@ -20002,7 +20002,7 @@
         </message>
         <message>
             <source>Not on yet: the start-up menu could not be updated, so restarting won't finish it. Turn it off and on again to try again. What went wrong is in /var/log/wildos/32bit.log.</source>
-            <translation type="unfinished" />
+            <translation>Még nincs bekapcsolva: az indítómenüt nem sikerült frissíteni, ezért az újraindítás nem fejezi be. Az újrapróbálkozáshoz kapcsolja ki, majd újra be. A hiba részletei: /var/log/wildos/32bit.log.</translation>
         </message>
     </context>
     <context>
@@ -20799,15 +20799,15 @@
         </message>
         <message>
             <source>Start</source>
-            <translation type="unfinished" />
+            <translation>Start</translation>
         </message>
         <message>
             <source>Let me resize Start</source>
-            <translation type="unfinished" />
+            <translation>A Start átméretezésének engedélyezése</translation>
         </message>
         <message>
             <source>Drag Start's top or side edge to fit more pinned apps. Off, its edges stay put and Start keeps the size it has</source>
-            <translation type="unfinished" />
+            <translation>A Start felső vagy oldalsó szélét húzva több rögzített alkalmazás fér el. Kikapcsolva a szélei nem mozdulnak, és a Start megtartja a méretét</translation>
         </message>
     </context>
     <context>
@@ -21367,23 +21367,23 @@
         </message>
         <message>
             <source>Tap</source>
-            <translation type="unfinished" />
+            <translation>Koppintás</translation>
         </message>
         <message>
             <source>Opens quick settings. Works when tapping to click is on, and takes the place of the middle click</source>
-            <translation type="unfinished" />
+            <translation>Megnyitja a gyorsbeállításokat. Akkor működik, ha a koppintással kattintás be van kapcsolva, és a középső kattintás helyét veszi át</translation>
         </message>
         <message>
             <source>Opens notifications and the calendar</source>
-            <translation type="unfinished" />
+            <translation>Megnyitja az értesítéseket és a naptárt</translation>
         </message>
         <message>
             <source>Three-finger tap</source>
-            <translation type="unfinished" />
+            <translation>Háromujjas koppintás</translation>
         </message>
         <message>
             <source>Four-finger tap</source>
-            <translation type="unfinished" />
+            <translation>Négyujjas koppintás</translation>
         </message>
     </context>
     <context>
@@ -22168,11 +22168,11 @@
         </message>
         <message>
             <source>Updates still install, but Wild OS won't restart for them between %1 and %2.</source>
-            <translation type="unfinished" />
+            <translation>A frissítések továbbra is települnek, de a Wild OS %1 és %2 között nem indul újra miattuk.</translation>
         </message>
         <message>
             <source>Wild OS checks for updates every few hours and installs them in the background, at any time of day. Only the restart waits for you.</source>
-            <translation type="unfinished" />
+            <translation>A Wild OS néhány óránként frissítéseket keres, és a háttérben, a nap bármely szakában telepíti őket. Csak az újraindítás vár Önre.</translation>
         </message>
     </context>
     <context>

@@ -1049,7 +1049,7 @@ Keep everything you do.</source>
         </message>
         <message>
             <source>Apps installed for everyone on this PC need the administrator password to update.</source>
-            <translation type="unfinished" />
+            <translation>За ажурирање апликација инсталираних за све на овом рачунару потребна је администраторска лозинка.</translation>
         </message>
     </context>
     <context>
@@ -2177,7 +2177,7 @@ Keep everything you do.</source>
         </message>
         <message>
             <source>From %1</source>
-            <translation type="unfinished">Са %1</translation>
+            <translation>Са %1</translation>
         </message>
     </context>
     <context>

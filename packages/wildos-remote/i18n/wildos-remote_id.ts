@@ -1920,6 +1920,14 @@
             <source>Settings</source>
             <translation>Pengaturan</translation>
         </message>
+        <message>
+            <source>Close navigation</source>
+            <translation>Tutup navigasi</translation>
+        </message>
+        <message>
+            <source>Open navigation</source>
+            <translation>Buka navigasi</translation>
+        </message>
     </context>
     <context>
         <name>SignInDialog</name>

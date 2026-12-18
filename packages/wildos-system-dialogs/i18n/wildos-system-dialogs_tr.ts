@@ -97,15 +97,15 @@
         </message>
         <message>
             <source>Wild OS couldn't check passwords just now. Select Yes to try again.</source>
-            <translation type="unfinished" />
+            <translation>Wild OS şu anda parolaları denetleyemedi. Yeniden denemek için Evet'i seçin.</translation>
         </message>
         <message>
             <source>This request can't be approved any more, whatever the password. Select No, then try again in the app that asked.</source>
-            <translation type="unfinished" />
+            <translation>Bu istek, parola ne olursa olsun artık onaylanamaz. Hayır'ı seçin, ardından isteyen uygulamada yeniden deneyin.</translation>
         </message>
         <message>
             <source>Wild OS couldn't check that password, so it wasn't counted as wrong. Try again.</source>
-            <translation type="unfinished" />
+            <translation>Wild OS bu parolayı denetleyemedi, bu yüzden yanlış sayılmadı. Yeniden deneyin.</translation>
         </message>
     </context>
     <context>

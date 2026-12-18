@@ -938,7 +938,7 @@
         </message>
         <message>
             <source>Send / Receive</source>
-            <translation type="unfinished" />
+            <translation>Odoslať / prijať</translation>
         </message>
     </context>
     <context>
@@ -2827,27 +2827,27 @@
         <name>MailTray</name>
         <message>
             <source>Mail</source>
-            <translation type="unfinished">Pošta</translation>
+            <translation>Pošta</translation>
         </message>
         <message>
             <source>Open Mail</source>
-            <translation type="unfinished" />
+            <translation>Otvoriť Poštu</translation>
         </message>
         <message>
             <source>Work offline</source>
-            <translation type="unfinished" />
+            <translation>Pracovať offline</translation>
         </message>
         <message>
             <source>Quit Mail</source>
-            <translation type="unfinished" />
+            <translation>Ukončiť Poštu</translation>
         </message>
         <message>
             <source>Working offline</source>
-            <translation type="unfinished" />
+            <translation>Práca offline</translation>
         </message>
         <message>
             <source>Checking for new mail</source>
-            <translation type="unfinished" />
+            <translation>Kontroluje sa nová pošta</translation>
         </message>
     </context>
     <context>
@@ -3394,23 +3394,23 @@ Presunúť účet nahor alebo nadol: Alt+Šípka nahor, Alt+Šípka nadol</trans
         </message>
         <message>
             <source>You're working offline. Nothing connects until you go back online, and anything you send waits in the Outbox.</source>
-            <translation type="unfinished" />
+            <translation>Pracujete offline. Nič sa nepripojí, kým neprejdete späť do režimu online, a všetko, čo odošlete, čaká v Pošte na odoslanie.</translation>
         </message>
         <message>
             <source>Work online</source>
-            <translation type="unfinished" />
+            <translation>Pracovať online</translation>
         </message>
         <message>
             <source>Send / Receive</source>
-            <translation type="unfinished" />
+            <translation>Odoslať / prijať</translation>
         </message>
         <message>
             <source>Send and receive</source>
-            <translation type="unfinished" />
+            <translation>Odoslať a prijať</translation>
         </message>
         <message>
             <source>Check for new mail and send what is waiting in the Outbox</source>
-            <translation type="unfinished" />
+            <translation>Skontrolovať novú poštu a odoslať to, čo čaká v Pošte na odoslanie</translation>
         </message>
     </context>
     <context>
@@ -4828,7 +4828,7 @@ bola prečítaná %4.</translation>
         </message>
         <message>
             <source>Send / Receive</source>
-            <translation type="unfinished" />
+            <translation>Odoslať / prijať</translation>
         </message>
     </context>
     <context>
@@ -6958,15 +6958,15 @@ bola prečítaná %4.</translation>
         <name>WorkOfflineButton</name>
         <message>
             <source>Work offline</source>
-            <translation type="unfinished" />
+            <translation>Pracovať offline</translation>
         </message>
         <message>
             <source>Working offline. Turn off to connect again.</source>
-            <translation type="unfinished" />
+            <translation>Práca offline. Vypnutím sa znova pripojíte.</translation>
         </message>
         <message>
             <source>Stop Mail, Calendar, People and Tasks connecting until you turn this off</source>
-            <translation type="unfinished" />
+            <translation>Pošta, Kalendár, Kontakty a Úlohy sa nebudú pripájať, kým túto možnosť nevypnete</translation>
         </message>
     </context>
 </TS>

@@ -938,7 +938,7 @@
         </message>
         <message>
             <source>Send / Receive</source>
-            <translation type="unfinished" />
+            <translation>Saatmine/vastuvõtt</translation>
         </message>
     </context>
     <context>
@@ -2823,27 +2823,27 @@
         <name>MailTray</name>
         <message>
             <source>Mail</source>
-            <translation type="unfinished">Meil</translation>
+            <translation>Meil</translation>
         </message>
         <message>
             <source>Open Mail</source>
-            <translation type="unfinished" />
+            <translation>Ava Meil</translation>
         </message>
         <message>
             <source>Work offline</source>
-            <translation type="unfinished" />
+            <translation>Tööta võrguühenduseta</translation>
         </message>
         <message>
             <source>Quit Mail</source>
-            <translation type="unfinished" />
+            <translation>Sule Meil</translation>
         </message>
         <message>
             <source>Working offline</source>
-            <translation type="unfinished" />
+            <translation>Töötad võrguühenduseta</translation>
         </message>
         <message>
             <source>Checking for new mail</source>
-            <translation type="unfinished" />
+            <translation>Uue meili otsimine</translation>
         </message>
     </context>
     <context>
@@ -3390,23 +3390,23 @@ Liiguta kontot üles või alla: Alt+Üles, Alt+Alla</translation>
         </message>
         <message>
             <source>You're working offline. Nothing connects until you go back online, and anything you send waits in the Outbox.</source>
-            <translation type="unfinished" />
+            <translation>Töötad võrguühenduseta. Midagi ei ühendu enne, kui lähed uuesti võrku, ja kõik saadetav ootab kaustas Saatmiseks.</translation>
         </message>
         <message>
             <source>Work online</source>
-            <translation type="unfinished" />
+            <translation>Tööta võrgus</translation>
         </message>
         <message>
             <source>Send / Receive</source>
-            <translation type="unfinished" />
+            <translation>Saatmine/vastuvõtt</translation>
         </message>
         <message>
             <source>Send and receive</source>
-            <translation type="unfinished" />
+            <translation>Saada ja võta vastu</translation>
         </message>
         <message>
             <source>Check for new mail and send what is waiting in the Outbox</source>
-            <translation type="unfinished" />
+            <translation>Otsi uut meili ja saada see, mis ootab kaustas Saatmiseks</translation>
         </message>
     </context>
     <context>
@@ -4822,7 +4822,7 @@ on loetud %4.</translation>
         </message>
         <message>
             <source>Send / Receive</source>
-            <translation type="unfinished" />
+            <translation>Saatmine/vastuvõtt</translation>
         </message>
     </context>
     <context>
@@ -6952,15 +6952,15 @@ on loetud %4.</translation>
         <name>WorkOfflineButton</name>
         <message>
             <source>Work offline</source>
-            <translation type="unfinished" />
+            <translation>Tööta võrguühenduseta</translation>
         </message>
         <message>
             <source>Working offline. Turn off to connect again.</source>
-            <translation type="unfinished" />
+            <translation>Töötad võrguühenduseta. Uuesti ühendamiseks lülita see välja.</translation>
         </message>
         <message>
             <source>Stop Mail, Calendar, People and Tasks connecting until you turn this off</source>
-            <translation type="unfinished" />
+            <translation>Takista Meilil, Kalendril, Inimestel ja Ülesannetel ühenduse loomist, kuni selle välja lülitad</translation>
         </message>
     </context>
 </TS>

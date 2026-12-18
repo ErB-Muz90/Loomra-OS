@@ -636,6 +636,14 @@
             <source>New playlist</source>
             <translation>Ny afspilningsliste</translation>
         </message>
+        <message>
+            <source>Close navigation</source>
+            <translation>Luk navigation</translation>
+        </message>
+        <message>
+            <source>Open navigation</source>
+            <translation>Åbn navigation</translation>
+        </message>
     </context>
     <context>
         <name>TrackHeader</name>

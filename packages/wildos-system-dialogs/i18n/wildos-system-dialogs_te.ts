@@ -97,15 +97,15 @@
         </message>
         <message>
             <source>Wild OS couldn't check passwords just now. Select Yes to try again.</source>
-            <translation type="unfinished" />
+            <translation>Wild OS ప్రస్తుతం పాస్‌వర్డ్‌లను తనిఖీ చేయలేకపోయింది. మళ్లీ ప్రయత్నించడానికి అవును ఎంచుకోండి.</translation>
         </message>
         <message>
             <source>This request can't be approved any more, whatever the password. Select No, then try again in the app that asked.</source>
-            <translation type="unfinished" />
+            <translation>పాస్‌వర్డ్ ఏదైనా, ఈ అభ్యర్థనను ఇకపై ఆమోదించడం సాధ్యం కాదు. కాదు ఎంచుకోండి, ఆపై అడిగిన యాప్‌లో మళ్లీ ప్రయత్నించండి.</translation>
         </message>
         <message>
             <source>Wild OS couldn't check that password, so it wasn't counted as wrong. Try again.</source>
-            <translation type="unfinished" />
+            <translation>Wild OS ఆ పాస్‌వర్డ్‌ను తనిఖీ చేయలేకపోయింది, కాబట్టి అది తప్పుగా లెక్కించబడలేదు. మళ్లీ ప్రయత్నించండి.</translation>
         </message>
     </context>
     <context>

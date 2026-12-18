@@ -3571,7 +3571,7 @@
         </message>
         <message>
             <source>The start-up menu could not be updated, so nothing changes at the next restart. What went wrong is in /var/log/wildos/32bit.log.</source>
-            <translation type="unfinished" />
+            <translation>Impossibile aggiornare il menu di avvio, quindi al prossimo riavvio non cambia nulla. I dettagli del problema sono in /var/log/wildos/32bit.log.</translation>
         </message>
     </context>
     <context>
@@ -3745,11 +3745,11 @@
         </message>
         <message>
             <source>Show seconds in the clock</source>
-            <translation type="unfinished">Mostra i secondi nell'orologio</translation>
+            <translation>Mostra i secondi nell'orologio</translation>
         </message>
         <message>
             <source>In the taskbar clock</source>
-            <translation type="unfinished" />
+            <translation>Nell'orologio della barra delle applicazioni</translation>
         </message>
     </context>
     <context>
@@ -4505,11 +4505,11 @@
         </message>
         <message>
             <source>Its driver is installed and starts after a restart.</source>
-            <translation type="unfinished" />
+            <translation>Il suo driver è installato e si avvia dopo un riavvio.</translation>
         </message>
         <message>
             <source>Linux has no driver for it. Wild OS can download one, with the camera's own software from Apple.</source>
-            <translation type="unfinished" />
+            <translation>Linux non ha un driver per questo dispositivo. Wild OS può scaricarne uno, insieme al software della fotocamera fornito da Apple.</translation>
         </message>
     </context>
     <context>
@@ -4972,78 +4972,78 @@
         <name>FaceTimeCamera</name>
         <message>
             <source>Waiting for your password</source>
-            <translation type="unfinished">In attesa della password</translation>
+            <translation>In attesa della password</translation>
         </message>
         <message>
             <source>Nothing was changed because the password was not given.</source>
-            <translation type="unfinished" />
+            <translation>Non è stato cambiato nulla perché la password non è stata inserita.</translation>
         </message>
         <message>
             <source>The driver could not be set up on this PC, so nothing was changed.</source>
-            <translation type="unfinished">Non è stato possibile configurare il driver su questo PC, quindi non è stato modificato nulla.</translation>
+            <translation>Impossibile configurare il driver su questo PC, quindi non è stato cambiato nulla.</translation>
         </message>
         <message>
             <source>The camera's software could not be downloaded from Apple, so nothing was changed. Check the internet connection and try again.</source>
-            <translation type="unfinished" />
+            <translation>Impossibile scaricare da Apple il software della fotocamera, quindi non è stato cambiato nulla. Controlla la connessione a Internet e riprova.</translation>
         </message>
         <message>
             <source>The driver could not be removed. Try again.</source>
-            <translation type="unfinished">Non è stato possibile rimuovere il driver. Riprova.</translation>
+            <translation>Impossibile rimuovere il driver. Riprova.</translation>
         </message>
         <message>
             <source>The driver could not be downloaded. Check the internet connection and try again.</source>
-            <translation type="unfinished">Non è stato possibile scaricare il driver. Controlla la connessione a Internet e riprova.</translation>
+            <translation>Impossibile scaricare il driver. Controlla la connessione a Internet e riprova.</translation>
         </message>
     </context>
     <context>
         <name>FaceTimeCameraCard</name>
         <message>
             <source>FaceTime HD camera</source>
-            <translation type="unfinished" />
+            <translation>Fotocamera FaceTime HD</translation>
         </message>
         <message>
             <source>This takes a minute or two.</source>
-            <translation type="unfinished">Ci vuole un minuto o due.</translation>
+            <translation>Richiede un paio di minuti.</translation>
         </message>
         <message>
             <source>Try again</source>
-            <translation type="unfinished">Riprova</translation>
+            <translation>Riprova</translation>
         </message>
         <message>
             <source>One more step at the next restart</source>
-            <translation type="unfinished">Ancora un passaggio al prossimo riavvio</translation>
+            <translation>Ancora un passaggio al prossimo riavvio</translation>
         </message>
         <message>
             <source>Secure Boot is on, so your Mac needs to trust the key that signed the camera's driver. When it restarts, a blue screen appears before Wild OS. Press a key to continue, then choose Enroll MOK, Continue and Yes, type this code and press Enter, then choose Reboot.</source>
-            <translation type="unfinished" />
+            <translation>L'Avvio protetto è attivo, quindi il Mac deve considerare attendibile la chiave che ha firmato il driver della fotocamera. Al riavvio, prima di Wild OS compare una schermata blu. Premi un tasto per continuare, poi scegli Enroll MOK, Continue e Yes, digita questo codice e premi Invio, quindi scegli Reboot.</translation>
         </message>
         <message>
             <source>Nothing appears on screen as you type it. If the blue screen goes by, the camera stays off until the key is enrolled. Remove the driver and get it again from here for a new code.</source>
-            <translation type="unfinished" />
+            <translation>Mentre digiti non compare nulla sullo schermo. Se la schermata blu passa, la fotocamera resta spenta finché la chiave non viene registrata. Rimuovi il driver e scaricalo di nuovo da qui per avere un nuovo codice.</translation>
         </message>
         <message>
             <source>Restart to finish</source>
-            <translation type="unfinished">Riavvia per completare</translation>
+            <translation>Riavvia per completare</translation>
         </message>
         <message>
             <source>The camera starts after the restart.</source>
-            <translation type="unfinished" />
+            <translation>La fotocamera si avvia dopo il riavvio.</translation>
         </message>
         <message>
             <source>Restart now</source>
-            <translation type="unfinished">Riavvia ora</translation>
+            <translation>Riavvia ora</translation>
         </message>
         <message>
             <source>Ready. Your apps can use the camera now.</source>
-            <translation type="unfinished" />
+            <translation>Pronta. Ora le tue app possono usare la fotocamera.</translation>
         </message>
         <message>
             <source>Driver installed, but the camera didn't start. Restart your Mac to try again.</source>
-            <translation type="unfinished" />
+            <translation>Driver installato, ma la fotocamera non si è avviata. Riavvia il Mac per riprovare.</translation>
         </message>
         <message>
             <source>Remove driver</source>
-            <translation type="unfinished">Rimuovi driver</translation>
+            <translation>Rimuovi driver</translation>
         </message>
     </context>
     <context>
@@ -7140,11 +7140,11 @@
         </message>
         <message>
             <source>The package manager stopped before changing anything. Show details has what it said.</source>
-            <translation type="unfinished" />
+            <translation>Il gestore pacchetti si è fermato prima di cambiare qualcosa. In Mostra dettagli trovi cosa ha detto.</translation>
         </message>
         <message>
             <source>The package manager stopped before changing anything. It said: %1</source>
-            <translation type="unfinished" />
+            <translation>Il gestore pacchetti si è fermato prima di cambiare qualcosa. Messaggio: %1</translation>
         </message>
     </context>
     <context>
@@ -10905,35 +10905,35 @@
         </message>
         <message>
             <source>Files and folders</source>
-            <translation type="unfinished">File e cartelle</translation>
+            <translation>File e cartelle</translation>
         </message>
         <message>
             <source>Click items as follows</source>
-            <translation type="unfinished" />
+            <translation>Fare clic sugli elementi nel modo seguente</translation>
         </message>
         <message>
             <source>For Files, the desktop and the open and save windows of every app</source>
-            <translation type="unfinished" />
+            <translation>Per File, il desktop e le finestre di apertura e salvataggio di ogni app</translation>
         </message>
         <message>
             <source>Double-click to open an item</source>
-            <translation type="unfinished" />
+            <translation>Apri gli elementi con un doppio clic</translation>
         </message>
         <message>
             <source>Single-click to open an item</source>
-            <translation type="unfinished" />
+            <translation>Apri gli elementi con un clic</translation>
         </message>
         <message>
             <source>Underline icon titles</source>
-            <translation type="unfinished" />
+            <translation>Sottolinea i titoli delle icone</translation>
         </message>
         <message>
             <source>Only when I point at them</source>
-            <translation type="unfinished" />
+            <translation>Solo al passaggio del mouse</translation>
         </message>
         <message>
             <source>Always</source>
-            <translation type="unfinished">Sempre</translation>
+            <translation>Sempre</translation>
         </message>
     </context>
     <context>
@@ -11084,47 +11084,47 @@
         </message>
         <message>
             <source>Corners and edges do nothing while the app in front fills the screen</source>
-            <translation type="unfinished" />
+            <translation>Angoli e bordi non fanno nulla mentre l'app in primo piano riempie lo schermo</translation>
         </message>
         <message>
             <source>How long the pointer rests in a corner, or pushes against an edge, before it acts</source>
-            <translation type="unfinished" />
+            <translation>Per quanto tempo il puntatore resta in un angolo, o spinge contro un bordo, prima di agire</translation>
         </message>
         <message>
             <source>Every corner and edge does nothing until you choose</source>
-            <translation type="unfinished" />
+            <translation>Nessun angolo o bordo fa nulla finché non scegli</translation>
         </message>
         <message>
             <source>Hot edges</source>
-            <translation type="unfinished" />
+            <translation>Bordi attivi</translation>
         </message>
         <message>
             <source>Top edge</source>
-            <translation type="unfinished" />
+            <translation>Bordo superiore</translation>
         </message>
         <message>
             <source>Bottom edge</source>
-            <translation type="unfinished" />
+            <translation>Bordo inferiore</translation>
         </message>
         <message>
             <source>Left edge</source>
-            <translation type="unfinished" />
+            <translation>Bordo sinistro</translation>
         </message>
         <message>
             <source>Right edge</source>
-            <translation type="unfinished" />
+            <translation>Bordo destro</translation>
         </message>
         <message>
             <source>Push the pointer against the middle of the edge</source>
-            <translation type="unfinished" />
+            <translation>Spingi il puntatore contro il centro del bordo</translation>
         </message>
         <message>
             <source>Hold</source>
-            <translation type="unfinished">Tieni premuto</translation>
+            <translation>Tieni premuto</translation>
         </message>
         <message>
             <source>%1, key to hold</source>
-            <translation type="unfinished">%1, tasto da tenere premuto</translation>
+            <translation>%1, tasto da tenere premuto</translation>
         </message>
     </context>
     <context>
@@ -19575,23 +19575,23 @@
         </message>
         <message>
             <source>5.1 surround</source>
-            <translation type="unfinished" />
+            <translation>Surround 5.1</translation>
         </message>
         <message>
             <source>7.1 surround</source>
-            <translation type="unfinished" />
+            <translation>Surround 7.1</translation>
         </message>
         <message>
             <source>Stereo</source>
-            <translation type="unfinished" />
+            <translation>Stereo</translation>
         </message>
         <message>
             <source>Speaker setup</source>
-            <translation type="unfinished" />
+            <translation>Configurazione altoparlanti</translation>
         </message>
         <message>
             <source>The speakers this output plays to. A home cinema receiver or a TV with surround can take 5.1 or 7.1.</source>
-            <translation type="unfinished" />
+            <translation>Gli altoparlanti su cui suona questa uscita. Un sintoamplificatore home theater o una TV con audio surround può gestire 5.1 o 7.1.</translation>
         </message>
     </context>
     <context>
@@ -20015,7 +20015,7 @@
         </message>
         <message>
             <source>Not on yet: the start-up menu could not be updated, so restarting won't finish it. Turn it off and on again to try again. What went wrong is in /var/log/wildos/32bit.log.</source>
-            <translation type="unfinished" />
+            <translation>Non ancora attivo: impossibile aggiornare il menu di avvio, quindi il riavvio non completerà l'operazione. Disattiva e riattiva l'opzione per riprovare. I dettagli del problema sono in /var/log/wildos/32bit.log.</translation>
         </message>
     </context>
     <context>
@@ -20812,15 +20812,15 @@
         </message>
         <message>
             <source>Start</source>
-            <translation type="unfinished">Inizia</translation>
+            <translation>Start</translation>
         </message>
         <message>
             <source>Let me resize Start</source>
-            <translation type="unfinished" />
+            <translation>Consenti di ridimensionare Start</translation>
         </message>
         <message>
             <source>Drag Start's top or side edge to fit more pinned apps. Off, its edges stay put and Start keeps the size it has</source>
-            <translation type="unfinished" />
+            <translation>Trascina il bordo superiore o laterale di Start per far stare più app aggiunte. Se disattivato, i bordi restano fermi e Start mantiene le sue dimensioni</translation>
         </message>
     </context>
     <context>
@@ -21380,23 +21380,23 @@
         </message>
         <message>
             <source>Tap</source>
-            <translation type="unfinished" />
+            <translation>Tocco</translation>
         </message>
         <message>
             <source>Opens quick settings. Works when tapping to click is on, and takes the place of the middle click</source>
-            <translation type="unfinished" />
+            <translation>Apre le impostazioni rapide. Funziona quando il tocco per fare clic è attivo, e sostituisce il clic centrale</translation>
         </message>
         <message>
             <source>Opens notifications and the calendar</source>
-            <translation type="unfinished" />
+            <translation>Apre le notifiche e il calendario</translation>
         </message>
         <message>
             <source>Three-finger tap</source>
-            <translation type="unfinished" />
+            <translation>Tocco con tre dita</translation>
         </message>
         <message>
             <source>Four-finger tap</source>
-            <translation type="unfinished" />
+            <translation>Tocco con quattro dita</translation>
         </message>
     </context>
     <context>
@@ -22182,11 +22182,11 @@
         </message>
         <message>
             <source>Updates still install, but Wild OS won't restart for them between %1 and %2.</source>
-            <translation type="unfinished" />
+            <translation>Gli aggiornamenti vengono comunque installati, ma Wild OS non si riavvierà per installarli tra le %1 e le %2.</translation>
         </message>
         <message>
             <source>Wild OS checks for updates every few hours and installs them in the background, at any time of day. Only the restart waits for you.</source>
-            <translation type="unfinished" />
+            <translation>Wild OS cerca aggiornamenti ogni poche ore e li installa in background, a qualsiasi ora del giorno. Solo il riavvio aspetta te.</translation>
         </message>
     </context>
     <context>

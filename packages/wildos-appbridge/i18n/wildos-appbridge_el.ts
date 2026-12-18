@@ -357,106 +357,106 @@
         <name>RunFile</name>
         <message>
             <source>%1 can't be read. It may belong to another account, or the drive it's on may be gone.</source>
-            <translation type="unfinished" />
+            <translation>Δεν είναι δυνατή η ανάγνωση του %1. Μπορεί να ανήκει σε άλλον λογαριασμό ή η μονάδα δίσκου όπου βρίσκεται να μην υπάρχει πια.</translation>
         </message>
         <message>
             <source>%1 isn't a program or a script, so there's nothing to run.</source>
-            <translation type="unfinished" />
+            <translation>Το %1 δεν είναι πρόγραμμα ή σενάριο, επομένως δεν υπάρχει κάτι για εκτέλεση.</translation>
         </message>
         <message>
             <source>%1 is made for a different type of processor, so it can't run on this PC. Download the version marked x86_64 or amd64 instead.</source>
-            <translation type="unfinished">Το %1 έχει κατασκευαστεί για διαφορετικό τύπο επεξεργαστή, επομένως δεν μπορεί να εκτελεστεί σε αυτόν τον υπολογιστή. Κάντε λήψη της έκδοσης με την ένδειξη x86_64 ή amd64.</translation>
+            <translation>Το %1 έχει δημιουργηθεί για διαφορετικό τύπο επεξεργαστή, επομένως δεν μπορεί να εκτελεστεί σε αυτόν τον υπολογιστή. Κάντε λήψη της έκδοσης με την ένδειξη x86_64 ή amd64.</translation>
         </message>
         <message>
             <source>This PC is set up so programs can't run from your Home folder, as a security setting. Wild OS won't work round it. Install apps from the Store, or ask whoever manages this PC.</source>
-            <translation type="unfinished" />
+            <translation>Για λόγους ασφαλείας, αυτός ο υπολογιστής είναι ρυθμισμένος ώστε τα προγράμματα να μην εκτελούνται από τον αρχικό σας φάκελο. Το Wild OS δεν θα το παρακάμψει. Εγκαταστήστε εφαρμογές από το Store ή ρωτήστε όποιον διαχειρίζεται αυτόν τον υπολογιστή.</translation>
         </message>
         <message>
             <source>Programs can't run from the drive %1 is on. Copy it to a folder in Home, such as Downloads, and open it from there.</source>
-            <translation type="unfinished" />
+            <translation>Τα προγράμματα δεν μπορούν να εκτελεστούν από τη μονάδα δίσκου όπου βρίσκεται το %1. Αντιγράψτε το σε έναν φάκελο του αρχικού σας φακέλου, όπως οι Λήψεις, και ανοίξτε το από εκεί.</translation>
         </message>
         <message>
             <source>%1 needs %2, which isn't on this PC.</source>
-            <translation type="unfinished" />
+            <translation>Το %1 χρειάζεται το %2, που δεν υπάρχει σε αυτόν τον υπολογιστή.</translation>
         </message>
         <message>
             <source>%1 can't run from here. Copy it to a folder in Home, such as Downloads, and try again.</source>
-            <translation type="unfinished">Το %1 δεν μπορεί να εκτελεστεί από εδώ. Αντιγράψτε το σε έναν φάκελο του αρχικού σας φακέλου, όπως οι Λήψεις, και δοκιμάστε ξανά.</translation>
+            <translation>Το %1 δεν μπορεί να εκτελεστεί από εδώ. Αντιγράψτε το σε έναν φάκελο του αρχικού σας φακέλου, όπως οι Λήψεις, και δοκιμάστε ξανά.</translation>
         </message>
         <message>
             <source>%1 didn't start.</source>
-            <translation type="unfinished" />
+            <translation>Το %1 δεν ξεκίνησε.</translation>
         </message>
         <message>
             <source>Finished. Press Enter to close this window.</source>
-            <translation type="unfinished" />
+            <translation>Ολοκληρώθηκε. Πατήστε Enter για να κλείσετε αυτό το παράθυρο.</translation>
         </message>
         <message>
             <source>It stopped with an error (code %1). Press Enter to close this window.</source>
-            <translation type="unfinished" />
+            <translation>Σταμάτησε με σφάλμα (κωδικός %1). Πατήστε Enter για να κλείσετε αυτό το παράθυρο.</translation>
         </message>
         <message>
             <source>Terminal didn't open, so %1 can't run.</source>
-            <translation type="unfinished" />
+            <translation>Το Terminal δεν άνοιξε, επομένως το %1 δεν μπορεί να εκτελεστεί.</translation>
         </message>
     </context>
     <context>
         <name>RunWindow</name>
         <message>
             <source>Do you want to run this file?</source>
-            <translation type="unfinished" />
+            <translation>Θέλετε να εκτελέσετε αυτό το αρχείο;</translation>
         </message>
         <message>
             <source>This file can't run</source>
-            <translation type="unfinished" />
+            <translation>Αυτό το αρχείο δεν μπορεί να εκτελεστεί</translation>
         </message>
         <message>
             <source>This is a Linux installer that didn't come from the Store, and nothing has checked it.</source>
-            <translation type="unfinished" />
+            <translation>Αυτό είναι ένα πρόγραμμα εγκατάστασης Linux που δεν προέρχεται από το Store και δεν το έχει ελέγξει τίποτα.</translation>
         </message>
         <message>
             <source>This is a script that didn't come from the Store, and nothing has checked it.</source>
-            <translation type="unfinished" />
+            <translation>Αυτό είναι ένα σενάριο που δεν προέρχεται από το Store και δεν το έχει ελέγξει τίποτα.</translation>
         </message>
         <message>
             <source>This is a Linux program that didn't come from the Store, and nothing has checked it.</source>
-            <translation type="unfinished" />
+            <translation>Αυτό είναι ένα πρόγραμμα Linux που δεν προέρχεται από το Store και δεν το έχει ελέγξει τίποτα.</translation>
         </message>
         <message>
             <source>Once it runs, it can open, change or delete anything in your account. Only run it if you trust where it came from.</source>
-            <translation type="unfinished" />
+            <translation>Μόλις εκτελεστεί, μπορεί να ανοίξει, να αλλάξει ή να διαγράψει οτιδήποτε στον λογαριασμό σας. Εκτελέστε το μόνο αν εμπιστεύεστε την προέλευσή του.</translation>
         </message>
         <message>
             <source>Downloaded from %1</source>
-            <translation type="unfinished" />
+            <translation>Έγινε λήψη από το %1</translation>
         </message>
         <message>
             <source>Only run files you trust</source>
-            <translation type="unfinished" />
+            <translation>Εκτελείτε μόνο αρχεία που εμπιστεύεστε</translation>
         </message>
         <message>
             <source>Opens in Terminal</source>
-            <translation type="unfinished" />
+            <translation>Ανοίγει στο Terminal</translation>
         </message>
         <message>
             <source>Runs as you</source>
-            <translation type="unfinished" />
+            <translation>Εκτελείται ως εσείς</translation>
         </message>
         <message>
             <source>Answer its questions there. A setup window, if it has one, opens on top.</source>
-            <translation type="unfinished" />
+            <translation>Απαντήστε εκεί στις ερωτήσεις του. Ένα παράθυρο εγκατάστασης, αν υπάρχει, ανοίγει από πάνω.</translation>
         </message>
         <message>
             <source>With the same access to your files as you</source>
-            <translation type="unfinished" />
+            <translation>Με την ίδια πρόσβαση στα αρχεία σας με εσάς</translation>
         </message>
         <message>
             <source>Edit it instead</source>
-            <translation type="unfinished" />
+            <translation>Επεξεργασία αντί για εκτέλεση</translation>
         </message>
         <message>
             <source>Run</source>
-            <translation type="unfinished" />
+            <translation>Εκτέλεση</translation>
         </message>
     </context>
 </TS>

@@ -357,106 +357,106 @@
         <name>RunFile</name>
         <message>
             <source>%1 can't be read. It may belong to another account, or the drive it's on may be gone.</source>
-            <translation type="unfinished" />
+            <translation>%1 nelze přečíst. Může patřit jinému účtu nebo jednotka, na které je, už nemusí být připojená.</translation>
         </message>
         <message>
             <source>%1 isn't a program or a script, so there's nothing to run.</source>
-            <translation type="unfinished" />
+            <translation>%1 není program ani skript, takže není co spustit.</translation>
         </message>
         <message>
             <source>%1 is made for a different type of processor, so it can't run on this PC. Download the version marked x86_64 or amd64 instead.</source>
-            <translation type="unfinished">%1 je určen pro jiný typ procesoru, takže na tomto počítači nepoběží. Stáhněte si místo toho verzi označenou x86_64 nebo amd64.</translation>
+            <translation>%1 je určen pro jiný typ procesoru, takže v tomto počítači nepoběží. Stáhněte místo toho verzi označenou x86_64 nebo amd64.</translation>
         </message>
         <message>
             <source>This PC is set up so programs can't run from your Home folder, as a security setting. Wild OS won't work round it. Install apps from the Store, or ask whoever manages this PC.</source>
-            <translation type="unfinished" />
+            <translation>Tento počítač je z bezpečnostních důvodů nastaven tak, aby programy nemohly běžet z vaší domovské složky. Wild OS to obcházet nebude. Instalujte aplikace ze Store, nebo se obraťte na správce tohoto počítače.</translation>
         </message>
         <message>
             <source>Programs can't run from the drive %1 is on. Copy it to a folder in Home, such as Downloads, and open it from there.</source>
-            <translation type="unfinished" />
+            <translation>Z jednotky, na které je %1, nelze spouštět programy. Zkopírujte ho do složky v domovské složce, třeba do Stažených souborů, a otevřete ho odtud.</translation>
         </message>
         <message>
             <source>%1 needs %2, which isn't on this PC.</source>
-            <translation type="unfinished" />
+            <translation>%1 potřebuje %2, které v tomto počítači není.</translation>
         </message>
         <message>
             <source>%1 can't run from here. Copy it to a folder in Home, such as Downloads, and try again.</source>
-            <translation type="unfinished">%1 nelze spustit odsud. Zkopírujte ho do složky v domovské složce, třeba do Stažených souborů, a zkuste to znovu.</translation>
+            <translation>%1 odsud nelze spustit. Zkopírujte ho do složky v domovské složce, třeba do Stažených souborů, a zkuste to znovu.</translation>
         </message>
         <message>
             <source>%1 didn't start.</source>
-            <translation type="unfinished" />
+            <translation>%1 se nespustil.</translation>
         </message>
         <message>
             <source>Finished. Press Enter to close this window.</source>
-            <translation type="unfinished" />
+            <translation>Hotovo. Stisknutím klávesy Enter zavřete toto okno.</translation>
         </message>
         <message>
             <source>It stopped with an error (code %1). Press Enter to close this window.</source>
-            <translation type="unfinished" />
+            <translation>Skončilo s chybou (kód %1). Stisknutím klávesy Enter zavřete toto okno.</translation>
         </message>
         <message>
             <source>Terminal didn't open, so %1 can't run.</source>
-            <translation type="unfinished" />
+            <translation>Aplikace Terminal se neotevřela, takže %1 nelze spustit.</translation>
         </message>
     </context>
     <context>
         <name>RunWindow</name>
         <message>
             <source>Do you want to run this file?</source>
-            <translation type="unfinished" />
+            <translation>Chcete tento soubor spustit?</translation>
         </message>
         <message>
             <source>This file can't run</source>
-            <translation type="unfinished" />
+            <translation>Tento soubor nelze spustit</translation>
         </message>
         <message>
             <source>This is a Linux installer that didn't come from the Store, and nothing has checked it.</source>
-            <translation type="unfinished" />
+            <translation>Toto je instalační program pro Linux, který nepochází ze Store, a nic ho nezkontrolovalo.</translation>
         </message>
         <message>
             <source>This is a script that didn't come from the Store, and nothing has checked it.</source>
-            <translation type="unfinished" />
+            <translation>Toto je skript, který nepochází ze Store, a nic ho nezkontrolovalo.</translation>
         </message>
         <message>
             <source>This is a Linux program that didn't come from the Store, and nothing has checked it.</source>
-            <translation type="unfinished" />
+            <translation>Toto je program pro Linux, který nepochází ze Store, a nic ho nezkontrolovalo.</translation>
         </message>
         <message>
             <source>Once it runs, it can open, change or delete anything in your account. Only run it if you trust where it came from.</source>
-            <translation type="unfinished" />
+            <translation>Po spuštění může otevřít, změnit nebo odstranit cokoli ve vašem účtu. Spouštějte ho, jen pokud důvěřujete jeho zdroji.</translation>
         </message>
         <message>
             <source>Downloaded from %1</source>
-            <translation type="unfinished" />
+            <translation>Staženo z %1</translation>
         </message>
         <message>
             <source>Only run files you trust</source>
-            <translation type="unfinished" />
+            <translation>Spouštějte jen soubory, kterým důvěřujete</translation>
         </message>
         <message>
             <source>Opens in Terminal</source>
-            <translation type="unfinished" />
+            <translation>Otevře se v aplikaci Terminal</translation>
         </message>
         <message>
             <source>Runs as you</source>
-            <translation type="unfinished" />
+            <translation>Běží pod vaším účtem</translation>
         </message>
         <message>
             <source>Answer its questions there. A setup window, if it has one, opens on top.</source>
-            <translation type="unfinished" />
+            <translation>Tam odpovězte na jeho otázky. Okno instalace, pokud nějaké má, se otevře navrchu.</translation>
         </message>
         <message>
             <source>With the same access to your files as you</source>
-            <translation type="unfinished" />
+            <translation>Se stejným přístupem k vašim souborům jako vy</translation>
         </message>
         <message>
             <source>Edit it instead</source>
-            <translation type="unfinished" />
+            <translation>Místo toho upravit</translation>
         </message>
         <message>
             <source>Run</source>
-            <translation type="unfinished" />
+            <translation>Spustit</translation>
         </message>
     </context>
 </TS>

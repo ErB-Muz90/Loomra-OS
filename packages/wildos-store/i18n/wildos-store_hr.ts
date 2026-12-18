@@ -1049,7 +1049,7 @@ Zadržite sve što radite.</translation>
         </message>
         <message>
             <source>Apps installed for everyone on this PC need the administrator password to update.</source>
-            <translation type="unfinished" />
+            <translation>Za ažuriranje aplikacija instaliranih za sve na ovom računalu potrebna je administratorska zaporka.</translation>
         </message>
     </context>
     <context>
@@ -2177,7 +2177,7 @@ Zadržite sve što radite.</translation>
         </message>
         <message>
             <source>From %1</source>
-            <translation type="unfinished">S %1</translation>
+            <translation>S %1</translation>
         </message>
     </context>
     <context>

@@ -1920,6 +1920,14 @@
             <source>Settings</source>
             <translation>การตั้งค่า</translation>
         </message>
+        <message>
+            <source>Close navigation</source>
+            <translation>ปิดการนำทาง</translation>
+        </message>
+        <message>
+            <source>Open navigation</source>
+            <translation>เปิดการนำทาง</translation>
+        </message>
     </context>
     <context>
         <name>SignInDialog</name>

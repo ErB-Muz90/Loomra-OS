@@ -1049,7 +1049,7 @@ Păstrați tot ce faceți.</translation>
         </message>
         <message>
             <source>Apps installed for everyone on this PC need the administrator password to update.</source>
-            <translation type="unfinished" />
+            <translation>Aplicațiile instalate pentru toți pe acest PC necesită parola de administrator pentru actualizare.</translation>
         </message>
     </context>
     <context>
@@ -2177,7 +2177,7 @@ Păstrați tot ce faceți.</translation>
         </message>
         <message>
             <source>From %1</source>
-            <translation type="unfinished">Din %1</translation>
+            <translation>Din %1</translation>
         </message>
     </context>
     <context>

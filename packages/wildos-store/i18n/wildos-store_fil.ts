@@ -1049,7 +1049,7 @@ Panatilihin ang lahat ng ginagawa mo.</translation>
         </message>
         <message>
             <source>Apps installed for everyone on this PC need the administrator password to update.</source>
-            <translation type="unfinished" />
+            <translation>Kailangan ng password ng administrator para ma-update ang mga app na naka-install para sa lahat sa PC na ito.</translation>
         </message>
     </context>
     <context>
@@ -2177,7 +2177,7 @@ Panatilihin ang lahat ng ginagawa mo.</translation>
         </message>
         <message>
             <source>From %1</source>
-            <translation type="unfinished">Mula sa %1</translation>
+            <translation>Mula sa %1</translation>
         </message>
     </context>
     <context>

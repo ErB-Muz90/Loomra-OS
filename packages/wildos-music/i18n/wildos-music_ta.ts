@@ -636,6 +636,14 @@
             <source>New playlist</source>
             <translation>புதிய பிளேலிஸ்ட்</translation>
         </message>
+        <message>
+            <source>Close navigation</source>
+            <translation>வழிசெலுத்தலை மூடு</translation>
+        </message>
+        <message>
+            <source>Open navigation</source>
+            <translation>வழிசெலுத்தலைத் திற</translation>
+        </message>
     </context>
     <context>
         <name>TrackHeader</name>

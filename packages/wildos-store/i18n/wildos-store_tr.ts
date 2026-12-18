@@ -1049,7 +1049,7 @@ Yaptığınız her şeyi koruyun.</translation>
         </message>
         <message>
             <source>Apps installed for everyone on this PC need the administrator password to update.</source>
-            <translation type="unfinished" />
+            <translation>Bu bilgisayarda herkes için yüklenen uygulamaların güncelleştirilmesi için yönetici parolası gerekir.</translation>
         </message>
     </context>
     <context>
@@ -2177,7 +2177,7 @@ Yaptığınız her şeyi koruyun.</translation>
         </message>
         <message>
             <source>From %1</source>
-            <translation type="unfinished">Kaynak: %1</translation>
+            <translation>Kaynak: %1</translation>
         </message>
     </context>
     <context>

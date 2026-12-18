@@ -357,106 +357,106 @@
         <name>RunFile</name>
         <message>
             <source>%1 can't be read. It may belong to another account, or the drive it's on may be gone.</source>
-            <translation type="unfinished" />
+            <translation>تتعذر قراءة %1. ربما ينتمي إلى حساب آخر، أو ربما لم يعد محرك الأقراص الموجود عليه متاحًا.</translation>
         </message>
         <message>
             <source>%1 isn't a program or a script, so there's nothing to run.</source>
-            <translation type="unfinished" />
+            <translation>%1 ليس برنامجًا ولا برنامجًا نصيًا، لذا لا يوجد ما يمكن تشغيله.</translation>
         </message>
         <message>
             <source>%1 is made for a different type of processor, so it can't run on this PC. Download the version marked x86_64 or amd64 instead.</source>
-            <translation type="unfinished">%1 مصمم لنوع مختلف من المعالجات، لذلك لا يمكنه العمل على هذا الكمبيوتر. نزّل الإصدار الذي يحمل x86_64 أو amd64 بدلًا منه.</translation>
+            <translation>%1 مصمم لنوع مختلف من المعالجات، لذلك لا يمكنه العمل على هذا الكمبيوتر. نزّل الإصدار الذي يحمل x86_64 أو amd64 بدلًا منه.</translation>
         </message>
         <message>
             <source>This PC is set up so programs can't run from your Home folder, as a security setting. Wild OS won't work round it. Install apps from the Store, or ask whoever manages this PC.</source>
-            <translation type="unfinished" />
+            <translation>تم إعداد هذا الكمبيوتر بحيث لا يمكن تشغيل البرامج من المجلد الرئيسي، كإعداد أمان. لن يتحايل Wild OS على ذلك. ثبّت التطبيقات من Store، أو اسأل من يدير هذا الكمبيوتر.</translation>
         </message>
         <message>
             <source>Programs can't run from the drive %1 is on. Copy it to a folder in Home, such as Downloads, and open it from there.</source>
-            <translation type="unfinished" />
+            <translation>لا يمكن تشغيل البرامج من محرك الأقراص الموجود عليه %1. انسخه إلى مجلد في المجلد الرئيسي، مثل التنزيلات، وافتحه من هناك.</translation>
         </message>
         <message>
             <source>%1 needs %2, which isn't on this PC.</source>
-            <translation type="unfinished" />
+            <translation>يحتاج %1 إلى %2، وهو غير موجود على هذا الكمبيوتر.</translation>
         </message>
         <message>
             <source>%1 can't run from here. Copy it to a folder in Home, such as Downloads, and try again.</source>
-            <translation type="unfinished">لا يمكن تشغيل %1 من هنا. انسخه إلى مجلد في المجلد الرئيسي، مثل التنزيلات، ثم حاول مرة أخرى.</translation>
+            <translation>لا يمكن تشغيل %1 من هنا. انسخه إلى مجلد في المجلد الرئيسي، مثل التنزيلات، ثم حاول مرة أخرى.</translation>
         </message>
         <message>
             <source>%1 didn't start.</source>
-            <translation type="unfinished" />
+            <translation>لم يبدأ %1.</translation>
         </message>
         <message>
             <source>Finished. Press Enter to close this window.</source>
-            <translation type="unfinished" />
+            <translation>انتهى. اضغط على Enter لإغلاق هذه النافذة.</translation>
         </message>
         <message>
             <source>It stopped with an error (code %1). Press Enter to close this window.</source>
-            <translation type="unfinished" />
+            <translation>توقف بسبب خطأ (الرمز %1). اضغط على Enter لإغلاق هذه النافذة.</translation>
         </message>
         <message>
             <source>Terminal didn't open, so %1 can't run.</source>
-            <translation type="unfinished" />
+            <translation>لم يُفتح Terminal، لذا لا يمكن تشغيل %1.</translation>
         </message>
     </context>
     <context>
         <name>RunWindow</name>
         <message>
             <source>Do you want to run this file?</source>
-            <translation type="unfinished" />
+            <translation>هل تريد تشغيل هذا الملف؟</translation>
         </message>
         <message>
             <source>This file can't run</source>
-            <translation type="unfinished" />
+            <translation>لا يمكن تشغيل هذا الملف</translation>
         </message>
         <message>
             <source>This is a Linux installer that didn't come from the Store, and nothing has checked it.</source>
-            <translation type="unfinished" />
+            <translation>هذا مثبّت Linux لم يأتِ من Store، ولم يفحصه أي شيء.</translation>
         </message>
         <message>
             <source>This is a script that didn't come from the Store, and nothing has checked it.</source>
-            <translation type="unfinished" />
+            <translation>هذا برنامج نصي لم يأتِ من Store، ولم يفحصه أي شيء.</translation>
         </message>
         <message>
             <source>This is a Linux program that didn't come from the Store, and nothing has checked it.</source>
-            <translation type="unfinished" />
+            <translation>هذا برنامج Linux لم يأتِ من Store، ولم يفحصه أي شيء.</translation>
         </message>
         <message>
             <source>Once it runs, it can open, change or delete anything in your account. Only run it if you trust where it came from.</source>
-            <translation type="unfinished" />
+            <translation>بمجرد تشغيله، يمكنه فتح أي شيء في حسابك أو تغييره أو حذفه. لا تشغّله إلا إذا كنت تثق بمصدره.</translation>
         </message>
         <message>
             <source>Downloaded from %1</source>
-            <translation type="unfinished" />
+            <translation>تم تنزيله من %1</translation>
         </message>
         <message>
             <source>Only run files you trust</source>
-            <translation type="unfinished" />
+            <translation>لا تشغّل إلا الملفات التي تثق بها</translation>
         </message>
         <message>
             <source>Opens in Terminal</source>
-            <translation type="unfinished" />
+            <translation>يُفتح في Terminal</translation>
         </message>
         <message>
             <source>Runs as you</source>
-            <translation type="unfinished" />
+            <translation>يعمل باسمك</translation>
         </message>
         <message>
             <source>Answer its questions there. A setup window, if it has one, opens on top.</source>
-            <translation type="unfinished" />
+            <translation>أجب عن أسئلته هناك. تُفتح نافذة الإعداد في المقدمة، إن وُجدت.</translation>
         </message>
         <message>
             <source>With the same access to your files as you</source>
-            <translation type="unfinished" />
+            <translation>بنفس صلاحية الوصول إلى ملفاتك التي لديك</translation>
         </message>
         <message>
             <source>Edit it instead</source>
-            <translation type="unfinished" />
+            <translation>تحريره بدلًا من ذلك</translation>
         </message>
         <message>
             <source>Run</source>
-            <translation type="unfinished" />
+            <translation>تشغيل</translation>
         </message>
     </context>
 </TS>

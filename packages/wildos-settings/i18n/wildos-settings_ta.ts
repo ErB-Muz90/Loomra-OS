@@ -3571,7 +3571,7 @@
         </message>
         <message>
             <source>The start-up menu could not be updated, so nothing changes at the next restart. What went wrong is in /var/log/wildos/32bit.log.</source>
-            <translation type="unfinished" />
+            <translation>தொடக்க மெனுவைப் புதுப்பிக்க முடியவில்லை, எனவே அடுத்த மறுதொடக்கத்தில் எதுவும் மாறாது. என்ன தவறு நடந்தது என்பது /var/log/wildos/32bit.log இல் உள்ளது.</translation>
         </message>
     </context>
     <context>
@@ -3745,11 +3745,11 @@
         </message>
         <message>
             <source>Show seconds in the clock</source>
-            <translation type="unfinished">கடிகாரத்தில் விநாடிகளைக் காட்டு</translation>
+            <translation>கடிகாரத்தில் விநாடிகளைக் காட்டு</translation>
         </message>
         <message>
             <source>In the taskbar clock</source>
-            <translation type="unfinished" />
+            <translation>பணிப்பட்டிக் கடிகாரத்தில்</translation>
         </message>
     </context>
     <context>
@@ -4505,11 +4505,11 @@
         </message>
         <message>
             <source>Its driver is installed and starts after a restart.</source>
-            <translation type="unfinished" />
+            <translation>அதன் இயக்கி நிறுவப்பட்டுள்ளது, மறுதொடக்கத்துக்குப் பிறகு தொடங்கும்.</translation>
         </message>
         <message>
             <source>Linux has no driver for it. Wild OS can download one, with the camera's own software from Apple.</source>
-            <translation type="unfinished" />
+            <translation>Linux இல் இதற்கு இயக்கி இல்லை. Wild OS ஆனது Apple இலிருந்து கேமராவின் சொந்த மென்பொருளுடன் ஓர் இயக்கியைப் பதிவிறக்க முடியும்.</translation>
         </message>
     </context>
     <context>
@@ -4972,78 +4972,78 @@
         <name>FaceTimeCamera</name>
         <message>
             <source>Waiting for your password</source>
-            <translation type="unfinished">உங்கள் கடவுச்சொல்லுக்காகக் காத்திருக்கிறது</translation>
+            <translation>உங்கள் கடவுச்சொல்லுக்காகக் காத்திருக்கிறது</translation>
         </message>
         <message>
             <source>Nothing was changed because the password was not given.</source>
-            <translation type="unfinished">கடவுச்சொல் கொடுக்கப்படாததால் எதுவும் மாற்றப்படவில்லை.</translation>
+            <translation>கடவுச்சொல் கொடுக்கப்படாததால் எதுவும் மாற்றப்படவில்லை.</translation>
         </message>
         <message>
             <source>The driver could not be set up on this PC, so nothing was changed.</source>
-            <translation type="unfinished">இந்தக் கணினியில் இயக்கியை அமைக்க முடியவில்லை, எனவே எதுவும் மாற்றப்படவில்லை.</translation>
+            <translation>இந்தக் கணினியில் இயக்கியை அமைக்க முடியவில்லை, எனவே எதுவும் மாற்றப்படவில்லை.</translation>
         </message>
         <message>
             <source>The camera's software could not be downloaded from Apple, so nothing was changed. Check the internet connection and try again.</source>
-            <translation type="unfinished" />
+            <translation>கேமராவின் மென்பொருளை Apple இலிருந்து பதிவிறக்க முடியவில்லை, எனவே எதுவும் மாற்றப்படவில்லை. இணைய இணைப்பைச் சரிபார்த்து மீண்டும் முயலவும்.</translation>
         </message>
         <message>
             <source>The driver could not be removed. Try again.</source>
-            <translation type="unfinished">இயக்கியை அகற்ற முடியவில்லை. மீண்டும் முயலவும்.</translation>
+            <translation>இயக்கியை அகற்ற முடியவில்லை. மீண்டும் முயலவும்.</translation>
         </message>
         <message>
             <source>The driver could not be downloaded. Check the internet connection and try again.</source>
-            <translation type="unfinished">இயக்கியைப் பதிவிறக்க முடியவில்லை. இணைய இணைப்பைச் சரிபார்த்து மீண்டும் முயலவும்.</translation>
+            <translation>இயக்கியைப் பதிவிறக்க முடியவில்லை. இணைய இணைப்பைச் சரிபார்த்து மீண்டும் முயலவும்.</translation>
         </message>
     </context>
     <context>
         <name>FaceTimeCameraCard</name>
         <message>
             <source>FaceTime HD camera</source>
-            <translation type="unfinished" />
+            <translation>FaceTime HD கேமரா</translation>
         </message>
         <message>
             <source>This takes a minute or two.</source>
-            <translation type="unfinished">இதற்கு ஒரு நிமிடம் அல்லது இரண்டு நிமிடங்கள் ஆகும்.</translation>
+            <translation>இதற்கு ஓரிரு நிமிடங்கள் ஆகும்.</translation>
         </message>
         <message>
             <source>Try again</source>
-            <translation type="unfinished">மீண்டும் முயல்</translation>
+            <translation>மீண்டும் முயல்</translation>
         </message>
         <message>
             <source>One more step at the next restart</source>
-            <translation type="unfinished">அடுத்த மறுதொடக்கத்தில் இன்னும் ஒரு படி</translation>
+            <translation>அடுத்த மறுதொடக்கத்தில் இன்னும் ஒரு படி</translation>
         </message>
         <message>
             <source>Secure Boot is on, so your Mac needs to trust the key that signed the camera's driver. When it restarts, a blue screen appears before Wild OS. Press a key to continue, then choose Enroll MOK, Continue and Yes, type this code and press Enter, then choose Reboot.</source>
-            <translation type="unfinished" />
+            <translation>Secure Boot இயக்கத்தில் உள்ளது, எனவே கேமராவின் இயக்கியில் கையொப்பமிட்ட விசையை உங்கள் Mac நம்ப வேண்டும். அது மறுதொடக்கம் ஆகும்போது, Wild OS க்கு முன் ஒரு நீலத் திரை தோன்றும். தொடர ஏதேனும் ஒரு விசையை அழுத்தி, பிறகு Enroll MOK, Continue, Yes ஆகியவற்றைத் தேர்ந்தெடுத்து, இந்தக் குறியீட்டைத் தட்டச்சு செய்து Enter ஐ அழுத்தி, பிறகு Reboot ஐத் தேர்ந்தெடுக்கவும்.</translation>
         </message>
         <message>
             <source>Nothing appears on screen as you type it. If the blue screen goes by, the camera stays off until the key is enrolled. Remove the driver and get it again from here for a new code.</source>
-            <translation type="unfinished" />
+            <translation>தட்டச்சு செய்யும்போது திரையில் எதுவும் தோன்றாது. நீலத் திரை கடந்துவிட்டால், விசை பதிவுசெய்யப்படும் வரை கேமரா முடக்கத்திலேயே இருக்கும். புதிய குறியீட்டுக்கு இயக்கியை அகற்றி, இங்கிருந்து மீண்டும் பெறவும்.</translation>
         </message>
         <message>
             <source>Restart to finish</source>
-            <translation type="unfinished">முடிக்க மறுதொடக்கம் செய்</translation>
+            <translation>முடிக்க மறுதொடக்கம் செய்</translation>
         </message>
         <message>
             <source>The camera starts after the restart.</source>
-            <translation type="unfinished" />
+            <translation>மறுதொடக்கத்துக்குப் பிறகு கேமரா தொடங்கும்.</translation>
         </message>
         <message>
             <source>Restart now</source>
-            <translation type="unfinished">இப்போது மறுதொடக்கம் செய்</translation>
+            <translation>இப்போது மறுதொடக்கம் செய்</translation>
         </message>
         <message>
             <source>Ready. Your apps can use the camera now.</source>
-            <translation type="unfinished" />
+            <translation>தயார். உங்கள் பயன்பாடுகள் இப்போது கேமராவைப் பயன்படுத்தலாம்.</translation>
         </message>
         <message>
             <source>Driver installed, but the camera didn't start. Restart your Mac to try again.</source>
-            <translation type="unfinished" />
+            <translation>இயக்கி நிறுவப்பட்டது, ஆனால் கேமரா தொடங்கவில்லை. மீண்டும் முயல உங்கள் Mac ஐ மறுதொடக்கம் செய்யவும்.</translation>
         </message>
         <message>
             <source>Remove driver</source>
-            <translation type="unfinished">இயக்கியை அகற்று</translation>
+            <translation>இயக்கியை அகற்று</translation>
         </message>
     </context>
     <context>
@@ -7140,11 +7140,11 @@
         </message>
         <message>
             <source>The package manager stopped before changing anything. Show details has what it said.</source>
-            <translation type="unfinished" />
+            <translation>தொகுப்பு மேலாளர் எதையும் மாற்றும் முன் நின்றுவிட்டது. அது என்ன சொன்னது என்பது விவரங்களைக் காட்டு என்பதில் உள்ளது.</translation>
         </message>
         <message>
             <source>The package manager stopped before changing anything. It said: %1</source>
-            <translation type="unfinished" />
+            <translation>தொகுப்பு மேலாளர் எதையும் மாற்றும் முன் நின்றுவிட்டது. அது சொன்னது: %1</translation>
         </message>
     </context>
     <context>
@@ -10905,35 +10905,35 @@
         </message>
         <message>
             <source>Files and folders</source>
-            <translation type="unfinished">கோப்புகளும் கோப்புறைகளும்</translation>
+            <translation>கோப்புகள் மற்றும் கோப்புறைகள்</translation>
         </message>
         <message>
             <source>Click items as follows</source>
-            <translation type="unfinished" />
+            <translation>உருப்படிகளை இவ்வாறு கிளிக் செய்க</translation>
         </message>
         <message>
             <source>For Files, the desktop and the open and save windows of every app</source>
-            <translation type="unfinished" />
+            <translation>கோப்புகள், டெஸ்க்டாப் மற்றும் ஒவ்வொரு பயன்பாட்டின் திற, சேமி சாளரங்களுக்கு</translation>
         </message>
         <message>
             <source>Double-click to open an item</source>
-            <translation type="unfinished" />
+            <translation>ஓர் உருப்படியைத் திறக்க இரட்டைக் கிளிக்</translation>
         </message>
         <message>
             <source>Single-click to open an item</source>
-            <translation type="unfinished" />
+            <translation>ஓர் உருப்படியைத் திறக்க ஒற்றைக் கிளிக்</translation>
         </message>
         <message>
             <source>Underline icon titles</source>
-            <translation type="unfinished" />
+            <translation>ஐகான் தலைப்புகளை அடிக்கோடிடு</translation>
         </message>
         <message>
             <source>Only when I point at them</source>
-            <translation type="unfinished" />
+            <translation>நான் சுட்டும்போது மட்டும்</translation>
         </message>
         <message>
             <source>Always</source>
-            <translation type="unfinished">எப்போதும்</translation>
+            <translation>எப்போதும்</translation>
         </message>
     </context>
     <context>
@@ -11084,47 +11084,47 @@
         </message>
         <message>
             <source>Corners and edges do nothing while the app in front fills the screen</source>
-            <translation type="unfinished" />
+            <translation>முன்னால் உள்ள பயன்பாடு திரையை நிரப்பும்போது மூலைகளும் விளிம்புகளும் எதுவும் செய்யாது</translation>
         </message>
         <message>
             <source>How long the pointer rests in a corner, or pushes against an edge, before it acts</source>
-            <translation type="unfinished" />
+            <translation>செயல்படும் முன் சுட்டி ஒரு மூலையில் எவ்வளவு நேரம் இருக்க வேண்டும், அல்லது ஒரு விளிம்பில் அழுத்த வேண்டும்</translation>
         </message>
         <message>
             <source>Every corner and edge does nothing until you choose</source>
-            <translation type="unfinished" />
+            <translation>நீங்கள் தேர்ந்தெடுக்கும் வரை எந்த மூலையும் விளிம்பும் எதுவும் செய்யாது</translation>
         </message>
         <message>
             <source>Hot edges</source>
-            <translation type="unfinished" />
+            <translation>சூடான விளிம்புகள்</translation>
         </message>
         <message>
             <source>Top edge</source>
-            <translation type="unfinished" />
+            <translation>மேல் விளிம்பு</translation>
         </message>
         <message>
             <source>Bottom edge</source>
-            <translation type="unfinished" />
+            <translation>கீழ் விளிம்பு</translation>
         </message>
         <message>
             <source>Left edge</source>
-            <translation type="unfinished" />
+            <translation>இடது விளிம்பு</translation>
         </message>
         <message>
             <source>Right edge</source>
-            <translation type="unfinished" />
+            <translation>வலது விளிம்பு</translation>
         </message>
         <message>
             <source>Push the pointer against the middle of the edge</source>
-            <translation type="unfinished" />
+            <translation>சுட்டியை விளிம்பின் நடுப்பகுதிக்கு எதிராகத் தள்ளவும்</translation>
         </message>
         <message>
             <source>Hold</source>
-            <translation type="unfinished">அழுத்திப் பிடி</translation>
+            <translation>அழுத்திப் பிடி</translation>
         </message>
         <message>
             <source>%1, key to hold</source>
-            <translation type="unfinished">%1, பிடிக்க வேண்டிய விசை</translation>
+            <translation>%1, அழுத்திப் பிடிக்க வேண்டிய விசை</translation>
         </message>
     </context>
     <context>
@@ -19575,23 +19575,23 @@
         </message>
         <message>
             <source>5.1 surround</source>
-            <translation type="unfinished" />
+            <translation>5.1 சரவுண்ட்</translation>
         </message>
         <message>
             <source>7.1 surround</source>
-            <translation type="unfinished" />
+            <translation>7.1 சரவுண்ட்</translation>
         </message>
         <message>
             <source>Stereo</source>
-            <translation type="unfinished" />
+            <translation>ஸ்டீரியோ</translation>
         </message>
         <message>
             <source>Speaker setup</source>
-            <translation type="unfinished" />
+            <translation>ஸ்பீக்கர் அமைவு</translation>
         </message>
         <message>
             <source>The speakers this output plays to. A home cinema receiver or a TV with surround can take 5.1 or 7.1.</source>
-            <translation type="unfinished" />
+            <translation>இந்த வெளியீடு ஒலிக்கும் ஸ்பீக்கர்கள். ஹோம் தியேட்டர் ரிசீவர் அல்லது சரவுண்ட் உள்ள டிவி 5.1 அல்லது 7.1 ஐ ஏற்கும்.</translation>
         </message>
     </context>
     <context>
@@ -20015,7 +20015,7 @@
         </message>
         <message>
             <source>Not on yet: the start-up menu could not be updated, so restarting won't finish it. Turn it off and on again to try again. What went wrong is in /var/log/wildos/32bit.log.</source>
-            <translation type="unfinished" />
+            <translation>இன்னும் இயக்கப்படவில்லை: தொடக்க மெனுவைப் புதுப்பிக்க முடியவில்லை, எனவே மறுதொடக்கம் செய்தால் இது நிறைவடையாது. மீண்டும் முயல இதை முடக்கி மீண்டும் இயக்கவும். என்ன தவறு நடந்தது என்பது /var/log/wildos/32bit.log இல் உள்ளது.</translation>
         </message>
     </context>
     <context>
@@ -20812,15 +20812,15 @@
         </message>
         <message>
             <source>Start</source>
-            <translation type="unfinished">தொடங்கு</translation>
+            <translation>தொடக்கம்</translation>
         </message>
         <message>
             <source>Let me resize Start</source>
-            <translation type="unfinished" />
+            <translation>தொடக்கத்தின் அளவை மாற்ற அனுமதி</translation>
         </message>
         <message>
             <source>Drag Start's top or side edge to fit more pinned apps. Off, its edges stay put and Start keeps the size it has</source>
-            <translation type="unfinished" />
+            <translation>மேலும் பின் செய்த பயன்பாடுகளுக்கு இடமளிக்க, தொடக்கத்தின் மேல் அல்லது பக்க விளிம்பை இழுக்கவும். முடக்கத்தில், அதன் விளிம்புகள் அப்படியே இருக்கும், தொடக்கம் தற்போதைய அளவிலேயே இருக்கும்</translation>
         </message>
     </context>
     <context>
@@ -21380,23 +21380,23 @@
         </message>
         <message>
             <source>Tap</source>
-            <translation type="unfinished" />
+            <translation>தட்டு</translation>
         </message>
         <message>
             <source>Opens quick settings. Works when tapping to click is on, and takes the place of the middle click</source>
-            <translation type="unfinished" />
+            <translation>விரைவு அமைப்புகளைத் திறக்கும். தட்டிக் கிளிக் செய்தல் இயக்கத்தில் இருக்கும்போது செயல்படும், நடு கிளிக்கின் இடத்தைப் பெறும்</translation>
         </message>
         <message>
             <source>Opens notifications and the calendar</source>
-            <translation type="unfinished" />
+            <translation>அறிவிப்புகளையும் நாட்காட்டியையும் திறக்கும்</translation>
         </message>
         <message>
             <source>Three-finger tap</source>
-            <translation type="unfinished" />
+            <translation>மூன்று விரல் தட்டு</translation>
         </message>
         <message>
             <source>Four-finger tap</source>
-            <translation type="unfinished" />
+            <translation>நான்கு விரல் தட்டு</translation>
         </message>
     </context>
     <context>
@@ -22182,11 +22182,11 @@
         </message>
         <message>
             <source>Updates still install, but Wild OS won't restart for them between %1 and %2.</source>
-            <translation type="unfinished" />
+            <translation>புதுப்பிப்புகள் தொடர்ந்து நிறுவப்படும், ஆனால் %1 முதல் %2 வரை அவற்றுக்காக Wild OS மறுதொடக்கம் செய்யாது.</translation>
         </message>
         <message>
             <source>Wild OS checks for updates every few hours and installs them in the background, at any time of day. Only the restart waits for you.</source>
-            <translation type="unfinished" />
+            <translation>Wild OS சில மணிநேரங்களுக்கு ஒருமுறை புதுப்பிப்புகளைச் சரிபார்த்து, நாளின் எந்த நேரத்திலும் பின்னணியில் அவற்றை நிறுவும். மறுதொடக்கம் மட்டுமே உங்களுக்காகக் காத்திருக்கும்.</translation>
         </message>
     </context>
     <context>

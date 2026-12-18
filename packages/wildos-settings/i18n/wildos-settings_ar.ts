@@ -3583,7 +3583,7 @@
         </message>
         <message>
             <source>The start-up menu could not be updated, so nothing changes at the next restart. What went wrong is in /var/log/wildos/32bit.log.</source>
-            <translation type="unfinished" />
+            <translation>تعذر تحديث قائمة بدء التشغيل، لذا لن يتغير شيء عند إعادة التشغيل التالية. تفاصيل الخطأ في /var/log/wildos/32bit.log.</translation>
         </message>
     </context>
     <context>
@@ -3757,11 +3757,11 @@
         </message>
         <message>
             <source>Show seconds in the clock</source>
-            <translation type="unfinished">إظهار الثواني في الساعة</translation>
+            <translation>إظهار الثواني في الساعة</translation>
         </message>
         <message>
             <source>In the taskbar clock</source>
-            <translation type="unfinished" />
+            <translation>في ساعة شريط المهام</translation>
         </message>
     </context>
     <context>
@@ -4517,11 +4517,11 @@
         </message>
         <message>
             <source>Its driver is installed and starts after a restart.</source>
-            <translation type="unfinished" />
+            <translation>برنامج تشغيلها مثبّت ويبدأ بعد إعادة التشغيل.</translation>
         </message>
         <message>
             <source>Linux has no driver for it. Wild OS can download one, with the camera's own software from Apple.</source>
-            <translation type="unfinished" />
+            <translation>لا يوجد في Linux برنامج تشغيل لها. يمكن لـ Wild OS تنزيل واحد، مع برنامج الكاميرا الخاص من Apple.</translation>
         </message>
     </context>
     <context>
@@ -4984,78 +4984,78 @@
         <name>FaceTimeCamera</name>
         <message>
             <source>Waiting for your password</source>
-            <translation type="unfinished" />
+            <translation>في انتظار كلمة المرور</translation>
         </message>
         <message>
             <source>Nothing was changed because the password was not given.</source>
-            <translation type="unfinished" />
+            <translation>لم يتغير شيء لأنه لم تُدخل كلمة المرور.</translation>
         </message>
         <message>
             <source>The driver could not be set up on this PC, so nothing was changed.</source>
-            <translation type="unfinished">تعذّر إعداد برنامج التشغيل على هذا الكمبيوتر، لذا لم يتغير شيء.</translation>
+            <translation>تعذّر إعداد برنامج التشغيل على هذا الكمبيوتر، لذا لم يتغير شيء.</translation>
         </message>
         <message>
             <source>The camera's software could not be downloaded from Apple, so nothing was changed. Check the internet connection and try again.</source>
-            <translation type="unfinished" />
+            <translation>تعذّر تنزيل برنامج الكاميرا من Apple، لذا لم يتغير شيء. تحقق من الاتصال بالإنترنت وحاول مرة أخرى.</translation>
         </message>
         <message>
             <source>The driver could not be removed. Try again.</source>
-            <translation type="unfinished">تعذّرت إزالة برنامج التشغيل. حاول مرة أخرى.</translation>
+            <translation>تعذّرت إزالة برنامج التشغيل. حاول مرة أخرى.</translation>
         </message>
         <message>
             <source>The driver could not be downloaded. Check the internet connection and try again.</source>
-            <translation type="unfinished">تعذّر تنزيل برنامج التشغيل. تحقق من اتصال الإنترنت وحاول مرة أخرى.</translation>
+            <translation>تعذّر تنزيل برنامج التشغيل. تحقق من الاتصال بالإنترنت وحاول مرة أخرى.</translation>
         </message>
     </context>
     <context>
         <name>FaceTimeCameraCard</name>
         <message>
             <source>FaceTime HD camera</source>
-            <translation type="unfinished" />
+            <translation>كاميرا FaceTime HD</translation>
         </message>
         <message>
             <source>This takes a minute or two.</source>
-            <translation type="unfinished">يستغرق هذا دقيقة أو دقيقتين.</translation>
+            <translation>يستغرق هذا دقيقة أو دقيقتين.</translation>
         </message>
         <message>
             <source>Try again</source>
-            <translation type="unfinished">حاول مرة أخرى</translation>
+            <translation>حاول مرة أخرى</translation>
         </message>
         <message>
             <source>One more step at the next restart</source>
-            <translation type="unfinished">خطوة أخرى عند إعادة التشغيل التالية</translation>
+            <translation>خطوة أخرى عند إعادة التشغيل التالية</translation>
         </message>
         <message>
             <source>Secure Boot is on, so your Mac needs to trust the key that signed the camera's driver. When it restarts, a blue screen appears before Wild OS. Press a key to continue, then choose Enroll MOK, Continue and Yes, type this code and press Enter, then choose Reboot.</source>
-            <translation type="unfinished" />
+            <translation>التمهيد الآمن قيد التشغيل، لذا يجب أن يثق جهاز Mac بالمفتاح الذي وقّع برنامج تشغيل الكاميرا. عند إعادة تشغيله، تظهر شاشة زرقاء قبل Wild OS. اضغط على أي مفتاح للمتابعة، ثم اختر «Enroll MOK» و«Continue» و«Yes»، واكتب هذا الرمز واضغط على Enter، ثم اختر «Reboot».</translation>
         </message>
         <message>
             <source>Nothing appears on screen as you type it. If the blue screen goes by, the camera stays off until the key is enrolled. Remove the driver and get it again from here for a new code.</source>
-            <translation type="unfinished" />
+            <translation>لا يظهر شيء على الشاشة أثناء كتابته. إذا فاتتك الشاشة الزرقاء، تبقى الكاميرا متوقفة حتى يُسجَّل المفتاح. أزل برنامج التشغيل واحصل عليه مرة أخرى من هنا للحصول على رمز جديد.</translation>
         </message>
         <message>
             <source>Restart to finish</source>
-            <translation type="unfinished">أعد التشغيل للإنهاء</translation>
+            <translation>أعد التشغيل للإنهاء</translation>
         </message>
         <message>
             <source>The camera starts after the restart.</source>
-            <translation type="unfinished" />
+            <translation>تبدأ الكاميرا بعد إعادة التشغيل.</translation>
         </message>
         <message>
             <source>Restart now</source>
-            <translation type="unfinished">إعادة التشغيل الآن</translation>
+            <translation>إعادة التشغيل الآن</translation>
         </message>
         <message>
             <source>Ready. Your apps can use the camera now.</source>
-            <translation type="unfinished" />
+            <translation>جاهزة. يمكن لتطبيقاتك استخدام الكاميرا الآن.</translation>
         </message>
         <message>
             <source>Driver installed, but the camera didn't start. Restart your Mac to try again.</source>
-            <translation type="unfinished" />
+            <translation>تم تثبيت برنامج التشغيل، لكن الكاميرا لم تبدأ. أعد تشغيل جهاز Mac للمحاولة مرة أخرى.</translation>
         </message>
         <message>
             <source>Remove driver</source>
-            <translation type="unfinished">إزالة برنامج التشغيل</translation>
+            <translation>إزالة برنامج التشغيل</translation>
         </message>
     </context>
     <context>
@@ -7156,11 +7156,11 @@
         </message>
         <message>
             <source>The package manager stopped before changing anything. Show details has what it said.</source>
-            <translation type="unfinished" />
+            <translation>توقف مدير الحزم قبل تغيير أي شيء. يعرض «إظهار التفاصيل» ما قاله.</translation>
         </message>
         <message>
             <source>The package manager stopped before changing anything. It said: %1</source>
-            <translation type="unfinished" />
+            <translation>توقف مدير الحزم قبل تغيير أي شيء. قال: %1</translation>
         </message>
     </context>
     <context>
@@ -10937,35 +10937,35 @@
         </message>
         <message>
             <source>Files and folders</source>
-            <translation type="unfinished">الملفات والمجلدات</translation>
+            <translation>الملفات والمجلدات</translation>
         </message>
         <message>
             <source>Click items as follows</source>
-            <translation type="unfinished" />
+            <translation>النقر فوق العناصر كما يلي</translation>
         </message>
         <message>
             <source>For Files, the desktop and the open and save windows of every app</source>
-            <translation type="unfinished" />
+            <translation>للملفات وسطح المكتب ونوافذ الفتح والحفظ في كل تطبيق</translation>
         </message>
         <message>
             <source>Double-click to open an item</source>
-            <translation type="unfinished" />
+            <translation>نقر مزدوج لفتح عنصر</translation>
         </message>
         <message>
             <source>Single-click to open an item</source>
-            <translation type="unfinished" />
+            <translation>نقرة مفردة لفتح عنصر</translation>
         </message>
         <message>
             <source>Underline icon titles</source>
-            <translation type="unfinished" />
+            <translation>وضع خط تحت عناوين الرموز</translation>
         </message>
         <message>
             <source>Only when I point at them</source>
-            <translation type="unfinished" />
+            <translation>فقط عند الإشارة إليها</translation>
         </message>
         <message>
             <source>Always</source>
-            <translation type="unfinished">دائمًا</translation>
+            <translation>دائمًا</translation>
         </message>
     </context>
     <context>
@@ -11116,47 +11116,47 @@
         </message>
         <message>
             <source>Corners and edges do nothing while the app in front fills the screen</source>
-            <translation type="unfinished" />
+            <translation>لا تفعل الزوايا والحواف شيئًا بينما يملأ التطبيق الموجود في المقدمة الشاشة</translation>
         </message>
         <message>
             <source>How long the pointer rests in a corner, or pushes against an edge, before it acts</source>
-            <translation type="unfinished" />
+            <translation>المدة التي يبقى فيها المؤشر في زاوية، أو يضغط على حافة، قبل أن يتم الإجراء</translation>
         </message>
         <message>
             <source>Every corner and edge does nothing until you choose</source>
-            <translation type="unfinished" />
+            <translation>لا تفعل أي زاوية أو حافة شيئًا حتى تختار</translation>
         </message>
         <message>
             <source>Hot edges</source>
-            <translation type="unfinished" />
+            <translation>الحواف النشطة</translation>
         </message>
         <message>
             <source>Top edge</source>
-            <translation type="unfinished" />
+            <translation>الحافة العلوية</translation>
         </message>
         <message>
             <source>Bottom edge</source>
-            <translation type="unfinished" />
+            <translation>الحافة السفلية</translation>
         </message>
         <message>
             <source>Left edge</source>
-            <translation type="unfinished" />
+            <translation>الحافة اليسرى</translation>
         </message>
         <message>
             <source>Right edge</source>
-            <translation type="unfinished" />
+            <translation>الحافة اليمنى</translation>
         </message>
         <message>
             <source>Push the pointer against the middle of the edge</source>
-            <translation type="unfinished" />
+            <translation>ادفع المؤشر نحو منتصف الحافة</translation>
         </message>
         <message>
             <source>Hold</source>
-            <translation type="unfinished">اضغط مع الاستمرار</translation>
+            <translation>اضغط باستمرار</translation>
         </message>
         <message>
             <source>%1, key to hold</source>
-            <translation type="unfinished">%1، مفتاح الاستمرار</translation>
+            <translation>%1، المفتاح المطلوب الضغط عليه باستمرار</translation>
         </message>
     </context>
     <context>
@@ -19627,23 +19627,23 @@
         </message>
         <message>
             <source>5.1 surround</source>
-            <translation type="unfinished" />
+            <translation>صوت محيطي 5.1</translation>
         </message>
         <message>
             <source>7.1 surround</source>
-            <translation type="unfinished" />
+            <translation>صوت محيطي 7.1</translation>
         </message>
         <message>
             <source>Stereo</source>
-            <translation type="unfinished" />
+            <translation>ستيريو</translation>
         </message>
         <message>
             <source>Speaker setup</source>
-            <translation type="unfinished" />
+            <translation>إعداد مكبرات الصوت</translation>
         </message>
         <message>
             <source>The speakers this output plays to. A home cinema receiver or a TV with surround can take 5.1 or 7.1.</source>
-            <translation type="unfinished" />
+            <translation>مكبرات الصوت التي يُشغَّل عليها هذا الإخراج. يمكن لجهاز استقبال المسرح المنزلي أو التلفزيون المزود بصوت محيطي استخدام 5.1 أو 7.1.</translation>
         </message>
     </context>
     <context>
@@ -20067,7 +20067,7 @@
         </message>
         <message>
             <source>Not on yet: the start-up menu could not be updated, so restarting won't finish it. Turn it off and on again to try again. What went wrong is in /var/log/wildos/32bit.log.</source>
-            <translation type="unfinished" />
+            <translation>لم يتم التشغيل بعد: تعذر تحديث قائمة بدء التشغيل، لذا لن تكمله إعادة التشغيل. أوقف تشغيله ثم شغّله مرة أخرى للمحاولة مجددًا. تفاصيل الخطأ في /var/log/wildos/32bit.log.</translation>
         </message>
     </context>
     <context>
@@ -20864,15 +20864,15 @@
         </message>
         <message>
             <source>Start</source>
-            <translation type="unfinished">ابدأ</translation>
+            <translation>ابدأ</translation>
         </message>
         <message>
             <source>Let me resize Start</source>
-            <translation type="unfinished" />
+            <translation>السماح لي بتغيير حجم ابدأ</translation>
         </message>
         <message>
             <source>Drag Start's top or side edge to fit more pinned apps. Off, its edges stay put and Start keeps the size it has</source>
-            <translation type="unfinished" />
+            <translation>اسحب الحافة العلوية أو الجانبية لقائمة ابدأ لعرض مزيد من التطبيقات المثبتة. عند الإيقاف، تبقى حوافها ثابتة وتحتفظ ابدأ بحجمها الحالي</translation>
         </message>
     </context>
     <context>
@@ -21432,23 +21432,23 @@
         </message>
         <message>
             <source>Tap</source>
-            <translation type="unfinished" />
+            <translation>النقر الخفيف</translation>
         </message>
         <message>
             <source>Opens quick settings. Works when tapping to click is on, and takes the place of the middle click</source>
-            <translation type="unfinished" />
+            <translation>يفتح الإعدادات السريعة. يعمل عندما يكون النقر الخفيف للنقر قيد التشغيل، ويحل محل النقر الأوسط</translation>
         </message>
         <message>
             <source>Opens notifications and the calendar</source>
-            <translation type="unfinished" />
+            <translation>يفتح الإشعارات والتقويم</translation>
         </message>
         <message>
             <source>Three-finger tap</source>
-            <translation type="unfinished" />
+            <translation>النقر الخفيف بثلاثة أصابع</translation>
         </message>
         <message>
             <source>Four-finger tap</source>
-            <translation type="unfinished" />
+            <translation>النقر الخفيف بأربعة أصابع</translation>
         </message>
     </context>
     <context>
@@ -22238,11 +22238,11 @@
         </message>
         <message>
             <source>Updates still install, but Wild OS won't restart for them between %1 and %2.</source>
-            <translation type="unfinished" />
+            <translation>لا تزال التحديثات تُثبَّت، لكن Wild OS لن يعيد التشغيل لأجلها بين %1 و%2.</translation>
         </message>
         <message>
             <source>Wild OS checks for updates every few hours and installs them in the background, at any time of day. Only the restart waits for you.</source>
-            <translation type="unfinished" />
+            <translation>يتحقق Wild OS من وجود تحديثات كل بضع ساعات ويثبّتها في الخلفية، في أي وقت من اليوم. إعادة التشغيل وحدها تنتظرك.</translation>
         </message>
     </context>
     <context>

@@ -1856,23 +1856,23 @@
         </message>
         <message>
             <source>Click items as follows</source>
-            <translation type="unfinished" />
+            <translation>అంశాలను ఈ విధంగా క్లిక్ చేయి</translation>
         </message>
         <message>
             <source>Single-click to open an item (point to select)</source>
-            <translation type="unfinished" />
+            <translation>అంశాన్ని తెరవడానికి ఒకే క్లిక్ (ఎంచుకోవడానికి పాయింట్ చేయండి)</translation>
         </message>
         <message>
             <source>Underline icon titles only when I point at them</source>
-            <translation type="unfinished" />
+            <translation>నేను పాయింట్ చేసినప్పుడు మాత్రమే ఐకాన్ శీర్షికలకు అండర్‌లైన్ చేయి</translation>
         </message>
         <message>
             <source>Always underline icon titles</source>
-            <translation type="unfinished" />
+            <translation>ఐకాన్ శీర్షికలకు ఎల్లప్పుడూ అండర్‌లైన్ చేయి</translation>
         </message>
         <message>
             <source>Double-click to open an item (single-click to select)</source>
-            <translation type="unfinished" />
+            <translation>అంశాన్ని తెరవడానికి డబుల్ క్లిక్ (ఎంచుకోవడానికి ఒకే క్లిక్)</translation>
         </message>
     </context>
     <context>

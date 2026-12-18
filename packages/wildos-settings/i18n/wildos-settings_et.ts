@@ -3571,7 +3571,7 @@
         </message>
         <message>
             <source>The start-up menu could not be updated, so nothing changes at the next restart. What went wrong is in /var/log/wildos/32bit.log.</source>
-            <translation type="unfinished" />
+            <translation>Käivitusmenüüd ei saanud uuendada, seega järgmisel taaskäivitusel midagi ei muutu. Mis valesti läks, on kirjas failis /var/log/wildos/32bit.log.</translation>
         </message>
     </context>
     <context>
@@ -3745,11 +3745,11 @@
         </message>
         <message>
             <source>Show seconds in the clock</source>
-            <translation type="unfinished">Kuva kellas sekundid</translation>
+            <translation>Kuva kellas sekundid</translation>
         </message>
         <message>
             <source>In the taskbar clock</source>
-            <translation type="unfinished" />
+            <translation>Tegumiriba kellas</translation>
         </message>
     </context>
     <context>
@@ -4505,11 +4505,11 @@
         </message>
         <message>
             <source>Its driver is installed and starts after a restart.</source>
-            <translation type="unfinished" />
+            <translation>Selle draiver on installitud ja käivitub pärast taaskäivitust.</translation>
         </message>
         <message>
             <source>Linux has no driver for it. Wild OS can download one, with the camera's own software from Apple.</source>
-            <translation type="unfinished" />
+            <translation>Linuxil pole selle jaoks draiverit. Wild OS saab selle alla laadida koos kaamera enda tarkvaraga Apple'ilt.</translation>
         </message>
     </context>
     <context>
@@ -4972,78 +4972,78 @@
         <name>FaceTimeCamera</name>
         <message>
             <source>Waiting for your password</source>
-            <translation type="unfinished" />
+            <translation>Ootan sinu parooli</translation>
         </message>
         <message>
             <source>Nothing was changed because the password was not given.</source>
-            <translation type="unfinished">Midagi ei muudetud, sest parooli ei antud.</translation>
+            <translation>Midagi ei muudetud, sest parooli ei antud.</translation>
         </message>
         <message>
             <source>The driver could not be set up on this PC, so nothing was changed.</source>
-            <translation type="unfinished">Draiverit ei õnnestunud selles arvutis seadistada, seega midagi ei muudetud.</translation>
+            <translation>Draiverit ei õnnestunud selles arvutis seadistada, seega midagi ei muudetud.</translation>
         </message>
         <message>
             <source>The camera's software could not be downloaded from Apple, so nothing was changed. Check the internet connection and try again.</source>
-            <translation type="unfinished" />
+            <translation>Kaamera tarkvara ei õnnestunud Apple'ilt alla laadida, seega midagi ei muudetud. Kontrolli internetiühendust ja proovi uuesti.</translation>
         </message>
         <message>
             <source>The driver could not be removed. Try again.</source>
-            <translation type="unfinished">Draiverit ei õnnestunud eemaldada. Proovi uuesti.</translation>
+            <translation>Draiverit ei õnnestunud eemaldada. Proovi uuesti.</translation>
         </message>
         <message>
             <source>The driver could not be downloaded. Check the internet connection and try again.</source>
-            <translation type="unfinished">Draiverit ei õnnestunud alla laadida. Kontrolli internetiühendust ja proovi uuesti.</translation>
+            <translation>Draiverit ei õnnestunud alla laadida. Kontrolli internetiühendust ja proovi uuesti.</translation>
         </message>
     </context>
     <context>
         <name>FaceTimeCameraCard</name>
         <message>
             <source>FaceTime HD camera</source>
-            <translation type="unfinished" />
+            <translation>FaceTime HD kaamera</translation>
         </message>
         <message>
             <source>This takes a minute or two.</source>
-            <translation type="unfinished">See võtab minuti või kaks.</translation>
+            <translation>See võtab minuti või kaks.</translation>
         </message>
         <message>
             <source>Try again</source>
-            <translation type="unfinished">Proovi uuesti</translation>
+            <translation>Proovi uuesti</translation>
         </message>
         <message>
             <source>One more step at the next restart</source>
-            <translation type="unfinished">Veel üks samm järgmisel taaskäivitusel</translation>
+            <translation>Veel üks samm järgmisel taaskäivitusel</translation>
         </message>
         <message>
             <source>Secure Boot is on, so your Mac needs to trust the key that signed the camera's driver. When it restarts, a blue screen appears before Wild OS. Press a key to continue, then choose Enroll MOK, Continue and Yes, type this code and press Enter, then choose Reboot.</source>
-            <translation type="unfinished" />
+            <translation>Secure Boot on sees, seega sinu Mac peab usaldama võtit, millega kaamera draiver allkirjastati. Taaskäivitamisel ilmub enne Wild OS-i sinine ekraan. Vajuta jätkamiseks klahvi, seejärel vali Enroll MOK, Continue ja Yes, tipi see kood ja vajuta Enter, seejärel vali Reboot.</translation>
         </message>
         <message>
             <source>Nothing appears on screen as you type it. If the blue screen goes by, the camera stays off until the key is enrolled. Remove the driver and get it again from here for a new code.</source>
-            <translation type="unfinished" />
+            <translation>Tippimisel ekraanil midagi ei kuvata. Kui sinine ekraan jääb vahele, jääb kaamera välja lülitatuks, kuni võti on registreeritud. Uue koodi saamiseks eemalda draiver ja hangi see siit uuesti.</translation>
         </message>
         <message>
             <source>Restart to finish</source>
-            <translation type="unfinished" />
+            <translation>Lõpetamiseks taaskäivita</translation>
         </message>
         <message>
             <source>The camera starts after the restart.</source>
-            <translation type="unfinished" />
+            <translation>Kaamera käivitub pärast taaskäivitust.</translation>
         </message>
         <message>
             <source>Restart now</source>
-            <translation type="unfinished">Taaskäivita kohe</translation>
+            <translation>Taaskäivita kohe</translation>
         </message>
         <message>
             <source>Ready. Your apps can use the camera now.</source>
-            <translation type="unfinished" />
+            <translation>Valmis. Sinu rakendused saavad nüüd kaamerat kasutada.</translation>
         </message>
         <message>
             <source>Driver installed, but the camera didn't start. Restart your Mac to try again.</source>
-            <translation type="unfinished" />
+            <translation>Draiver on installitud, kuid kaamera ei käivitunud. Uuesti proovimiseks taaskäivita oma Mac.</translation>
         </message>
         <message>
             <source>Remove driver</source>
-            <translation type="unfinished">Eemalda draiver</translation>
+            <translation>Eemalda draiver</translation>
         </message>
     </context>
     <context>
@@ -7140,11 +7140,11 @@
         </message>
         <message>
             <source>The package manager stopped before changing anything. Show details has what it said.</source>
-            <translation type="unfinished" />
+            <translation>Paketihaldur peatus enne, kui midagi muudeti. Mida see ütles, näed nupu Näita üksikasju alt.</translation>
         </message>
         <message>
             <source>The package manager stopped before changing anything. It said: %1</source>
-            <translation type="unfinished" />
+            <translation>Paketihaldur peatus enne, kui midagi muudeti. See ütles: %1</translation>
         </message>
     </context>
     <context>
@@ -10905,35 +10905,35 @@
         </message>
         <message>
             <source>Files and folders</source>
-            <translation type="unfinished">Failid ja kaustad</translation>
+            <translation>Failid ja kaustad</translation>
         </message>
         <message>
             <source>Click items as follows</source>
-            <translation type="unfinished" />
+            <translation>Klõpsa üksusi järgmiselt</translation>
         </message>
         <message>
             <source>For Files, the desktop and the open and save windows of every app</source>
-            <translation type="unfinished" />
+            <translation>Rakenduse Failid, töölaua ning kõigi rakenduste avamis- ja salvestusakende jaoks</translation>
         </message>
         <message>
             <source>Double-click to open an item</source>
-            <translation type="unfinished" />
+            <translation>Üksuse avamiseks topeltklõpsa</translation>
         </message>
         <message>
             <source>Single-click to open an item</source>
-            <translation type="unfinished" />
+            <translation>Üksuse avamiseks klõpsa üks kord</translation>
         </message>
         <message>
             <source>Underline icon titles</source>
-            <translation type="unfinished" />
+            <translation>Ikoonipealkirjade allajoonimine</translation>
         </message>
         <message>
             <source>Only when I point at them</source>
-            <translation type="unfinished" />
+            <translation>Ainult siis, kui neile osutan</translation>
         </message>
         <message>
             <source>Always</source>
-            <translation type="unfinished">Alati</translation>
+            <translation>Alati</translation>
         </message>
     </context>
     <context>
@@ -11084,47 +11084,47 @@
         </message>
         <message>
             <source>Corners and edges do nothing while the app in front fills the screen</source>
-            <translation type="unfinished" />
+            <translation>Nurgad ja servad ei tee midagi, kui ees olev rakendus täidab ekraani</translation>
         </message>
         <message>
             <source>How long the pointer rests in a corner, or pushes against an edge, before it acts</source>
-            <translation type="unfinished" />
+            <translation>Kui kaua kursor peab nurgas olema või vastu serva suruma, enne kui midagi juhtub</translation>
         </message>
         <message>
             <source>Every corner and edge does nothing until you choose</source>
-            <translation type="unfinished" />
+            <translation>Ükski nurk ega serv ei tee midagi enne, kui valid</translation>
         </message>
         <message>
             <source>Hot edges</source>
-            <translation type="unfinished" />
+            <translation>Aktiivsed servad</translation>
         </message>
         <message>
             <source>Top edge</source>
-            <translation type="unfinished" />
+            <translation>Ülaserv</translation>
         </message>
         <message>
             <source>Bottom edge</source>
-            <translation type="unfinished" />
+            <translation>Alaserv</translation>
         </message>
         <message>
             <source>Left edge</source>
-            <translation type="unfinished" />
+            <translation>Vasak serv</translation>
         </message>
         <message>
             <source>Right edge</source>
-            <translation type="unfinished" />
+            <translation>Parem serv</translation>
         </message>
         <message>
             <source>Push the pointer against the middle of the edge</source>
-            <translation type="unfinished" />
+            <translation>Suru kursor vastu serva keskosa</translation>
         </message>
         <message>
             <source>Hold</source>
-            <translation type="unfinished">Hoia all</translation>
+            <translation>Hoia all</translation>
         </message>
         <message>
             <source>%1, key to hold</source>
-            <translation type="unfinished">%1, all hoitav klahv</translation>
+            <translation>%1, all hoitav klahv</translation>
         </message>
     </context>
     <context>
@@ -19575,23 +19575,23 @@
         </message>
         <message>
             <source>5.1 surround</source>
-            <translation type="unfinished" />
+            <translation>5.1 ruumiline heli</translation>
         </message>
         <message>
             <source>7.1 surround</source>
-            <translation type="unfinished" />
+            <translation>7.1 ruumiline heli</translation>
         </message>
         <message>
             <source>Stereo</source>
-            <translation type="unfinished" />
+            <translation>Stereo</translation>
         </message>
         <message>
             <source>Speaker setup</source>
-            <translation type="unfinished" />
+            <translation>Kõlarite seadistus</translation>
         </message>
         <message>
             <source>The speakers this output plays to. A home cinema receiver or a TV with surround can take 5.1 or 7.1.</source>
-            <translation type="unfinished" />
+            <translation>Kõlarid, millesse see väljund mängib. Kodukino vastuvõtja või ruumilise heliga teler saab hakkama 5.1 või 7.1 heliga.</translation>
         </message>
     </context>
     <context>
@@ -20015,7 +20015,7 @@
         </message>
         <message>
             <source>Not on yet: the start-up menu could not be updated, so restarting won't finish it. Turn it off and on again to try again. What went wrong is in /var/log/wildos/32bit.log.</source>
-            <translation type="unfinished" />
+            <translation>Pole veel sees: käivitusmenüüd ei saanud uuendada, seega taaskäivitus seda ei lõpeta. Uuesti proovimiseks lülita see välja ja uuesti sisse. Mis valesti läks, on kirjas failis /var/log/wildos/32bit.log.</translation>
         </message>
     </context>
     <context>
@@ -20812,15 +20812,15 @@
         </message>
         <message>
             <source>Start</source>
-            <translation type="unfinished" />
+            <translation>Start</translation>
         </message>
         <message>
             <source>Let me resize Start</source>
-            <translation type="unfinished" />
+            <translation>Luba mul Starti suurust muuta</translation>
         </message>
         <message>
             <source>Drag Start's top or side edge to fit more pinned apps. Off, its edges stay put and Start keeps the size it has</source>
-            <translation type="unfinished" />
+            <translation>Lohista Starti ülemist või külgmist serva, et mahutada rohkem kinnitatud rakendusi. Kui see on väljas, jäävad servad paigale ja Start säilitab oma suuruse</translation>
         </message>
     </context>
     <context>
@@ -21380,23 +21380,23 @@
         </message>
         <message>
             <source>Tap</source>
-            <translation type="unfinished" />
+            <translation>Puudutus</translation>
         </message>
         <message>
             <source>Opens quick settings. Works when tapping to click is on, and takes the place of the middle click</source>
-            <translation type="unfinished" />
+            <translation>Avab kiirsätted. Töötab, kui klõpsamine puudutusega on sees, ja asendab keskklõpsu</translation>
         </message>
         <message>
             <source>Opens notifications and the calendar</source>
-            <translation type="unfinished" />
+            <translation>Avab teatised ja kalendri</translation>
         </message>
         <message>
             <source>Three-finger tap</source>
-            <translation type="unfinished" />
+            <translation>Kolme sõrme puudutus</translation>
         </message>
         <message>
             <source>Four-finger tap</source>
-            <translation type="unfinished" />
+            <translation>Nelja sõrme puudutus</translation>
         </message>
     </context>
     <context>
@@ -22182,11 +22182,11 @@
         </message>
         <message>
             <source>Updates still install, but Wild OS won't restart for them between %1 and %2.</source>
-            <translation type="unfinished" />
+            <translation>Värskendused installitakse endiselt, kuid Wild OS ei taaskäivitu nende jaoks ajavahemikus %1 kuni %2.</translation>
         </message>
         <message>
             <source>Wild OS checks for updates every few hours and installs them in the background, at any time of day. Only the restart waits for you.</source>
-            <translation type="unfinished" />
+            <translation>Wild OS otsib värskendusi iga paari tunni tagant ja installib need taustal, mis tahes kellaajal. Ainult taaskäivitus ootab sind.</translation>
         </message>
     </context>
     <context>

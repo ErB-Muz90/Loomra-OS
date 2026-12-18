@@ -97,15 +97,15 @@
         </message>
         <message>
             <source>Wild OS couldn't check passwords just now. Select Yes to try again.</source>
-            <translation type="unfinished" />
+            <translation>Wild OS nu a putut verifica parolele acum. Selectați Da pentru a încerca din nou.</translation>
         </message>
         <message>
             <source>This request can't be approved any more, whatever the password. Select No, then try again in the app that asked.</source>
-            <translation type="unfinished" />
+            <translation>Această solicitare nu mai poate fi aprobată, oricare ar fi parola. Selectați Nu, apoi încercați din nou în aplicația care a cerut-o.</translation>
         </message>
         <message>
             <source>Wild OS couldn't check that password, so it wasn't counted as wrong. Try again.</source>
-            <translation type="unfinished" />
+            <translation>Wild OS nu a putut verifica această parolă, deci nu a fost considerată greșită. Încercați din nou.</translation>
         </message>
     </context>
     <context>

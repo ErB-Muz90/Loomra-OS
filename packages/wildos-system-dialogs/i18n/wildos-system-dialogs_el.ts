@@ -97,15 +97,15 @@
         </message>
         <message>
             <source>Wild OS couldn't check passwords just now. Select Yes to try again.</source>
-            <translation type="unfinished" />
+            <translation>Το Wild OS δεν μπόρεσε να ελέγξει τους κωδικούς πρόσβασης αυτήν τη στιγμή. Επιλέξτε Ναι για να δοκιμάσετε ξανά.</translation>
         </message>
         <message>
             <source>This request can't be approved any more, whatever the password. Select No, then try again in the app that asked.</source>
-            <translation type="unfinished" />
+            <translation>Αυτό το αίτημα δεν μπορεί πλέον να εγκριθεί, όποιος κι αν είναι ο κωδικός πρόσβασης. Επιλέξτε Όχι και δοκιμάστε ξανά στην εφαρμογή που το ζήτησε.</translation>
         </message>
         <message>
             <source>Wild OS couldn't check that password, so it wasn't counted as wrong. Try again.</source>
-            <translation type="unfinished" />
+            <translation>Το Wild OS δεν μπόρεσε να ελέγξει αυτόν τον κωδικό πρόσβασης, επομένως δεν μετρήθηκε ως λανθασμένος. Δοκιμάστε ξανά.</translation>
         </message>
     </context>
     <context>

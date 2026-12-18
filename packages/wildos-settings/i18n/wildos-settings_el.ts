@@ -3571,7 +3571,7 @@
         </message>
         <message>
             <source>The start-up menu could not be updated, so nothing changes at the next restart. What went wrong is in /var/log/wildos/32bit.log.</source>
-            <translation type="unfinished" />
+            <translation>Δεν ήταν δυνατή η ενημέρωση του μενού εκκίνησης, επομένως τίποτα δεν αλλάζει στην επόμενη επανεκκίνηση. Τι πήγε στραβά υπάρχει στο /var/log/wildos/32bit.log.</translation>
         </message>
     </context>
     <context>
@@ -3745,11 +3745,11 @@
         </message>
         <message>
             <source>Show seconds in the clock</source>
-            <translation type="unfinished">Εμφάνιση δευτερολέπτων στο ρολόι</translation>
+            <translation>Εμφάνιση δευτερολέπτων στο ρολόι</translation>
         </message>
         <message>
             <source>In the taskbar clock</source>
-            <translation type="unfinished" />
+            <translation>Στο ρολόι της γραμμής εργασιών</translation>
         </message>
     </context>
     <context>
@@ -4505,11 +4505,11 @@
         </message>
         <message>
             <source>Its driver is installed and starts after a restart.</source>
-            <translation type="unfinished" />
+            <translation>Το πρόγραμμα οδήγησής του είναι εγκατεστημένο και ξεκινά μετά από επανεκκίνηση.</translation>
         </message>
         <message>
             <source>Linux has no driver for it. Wild OS can download one, with the camera's own software from Apple.</source>
-            <translation type="unfinished" />
+            <translation>Το Linux δεν διαθέτει πρόγραμμα οδήγησης για αυτήν τη συσκευή. Το Wild OS μπορεί να κατεβάσει ένα, μαζί με το λογισμικό της ίδιας της κάμερας από την Apple.</translation>
         </message>
     </context>
     <context>
@@ -4972,78 +4972,78 @@
         <name>FaceTimeCamera</name>
         <message>
             <source>Waiting for your password</source>
-            <translation type="unfinished">Αναμονή για τον κωδικό πρόσβασής σας</translation>
+            <translation>Αναμονή για τον κωδικό πρόσβασής σας</translation>
         </message>
         <message>
             <source>Nothing was changed because the password was not given.</source>
-            <translation type="unfinished">Δεν άλλαξε τίποτα επειδή δεν δόθηκε ο κωδικός πρόσβασης.</translation>
+            <translation>Δεν άλλαξε τίποτα επειδή δεν δόθηκε ο κωδικός πρόσβασης.</translation>
         </message>
         <message>
             <source>The driver could not be set up on this PC, so nothing was changed.</source>
-            <translation type="unfinished">Δεν ήταν δυνατή η ρύθμιση του προγράμματος οδήγησης σε αυτόν τον υπολογιστή, επομένως δεν άλλαξε τίποτα.</translation>
+            <translation>Δεν ήταν δυνατή η ρύθμιση του προγράμματος οδήγησης σε αυτόν τον υπολογιστή, επομένως δεν άλλαξε τίποτα.</translation>
         </message>
         <message>
             <source>The camera's software could not be downloaded from Apple, so nothing was changed. Check the internet connection and try again.</source>
-            <translation type="unfinished" />
+            <translation>Δεν ήταν δυνατή η λήψη του λογισμικού της κάμερας από την Apple, επομένως δεν άλλαξε τίποτα. Ελέγξτε τη σύνδεση στο Internet και δοκιμάστε ξανά.</translation>
         </message>
         <message>
             <source>The driver could not be removed. Try again.</source>
-            <translation type="unfinished">Δεν ήταν δυνατή η κατάργηση του προγράμματος οδήγησης. Δοκιμάστε ξανά.</translation>
+            <translation>Δεν ήταν δυνατή η αφαίρεση του προγράμματος οδήγησης. Δοκιμάστε ξανά.</translation>
         </message>
         <message>
             <source>The driver could not be downloaded. Check the internet connection and try again.</source>
-            <translation type="unfinished">Δεν ήταν δυνατή η λήψη του προγράμματος οδήγησης. Ελέγξτε τη σύνδεση στο Διαδίκτυο και δοκιμάστε ξανά.</translation>
+            <translation>Δεν ήταν δυνατή η λήψη του προγράμματος οδήγησης. Ελέγξτε τη σύνδεση στο Internet και δοκιμάστε ξανά.</translation>
         </message>
     </context>
     <context>
         <name>FaceTimeCameraCard</name>
         <message>
             <source>FaceTime HD camera</source>
-            <translation type="unfinished" />
+            <translation>Κάμερα FaceTime HD</translation>
         </message>
         <message>
             <source>This takes a minute or two.</source>
-            <translation type="unfinished">Χρειάζεται ένα ή δύο λεπτά.</translation>
+            <translation>Χρειάζεται ένα ή δύο λεπτά.</translation>
         </message>
         <message>
             <source>Try again</source>
-            <translation type="unfinished">Δοκιμάστε ξανά</translation>
+            <translation>Δοκιμάστε ξανά</translation>
         </message>
         <message>
             <source>One more step at the next restart</source>
-            <translation type="unfinished">Ένα ακόμη βήμα στην επόμενη επανεκκίνηση</translation>
+            <translation>Ένα ακόμη βήμα στην επόμενη επανεκκίνηση</translation>
         </message>
         <message>
             <source>Secure Boot is on, so your Mac needs to trust the key that signed the camera's driver. When it restarts, a blue screen appears before Wild OS. Press a key to continue, then choose Enroll MOK, Continue and Yes, type this code and press Enter, then choose Reboot.</source>
-            <translation type="unfinished" />
+            <translation>Η Ασφαλής εκκίνηση είναι ενεργή, επομένως το Mac σας πρέπει να εμπιστευτεί το κλειδί που υπέγραψε το πρόγραμμα οδήγησης της κάμερας. Όταν γίνει επανεκκίνηση, εμφανίζεται μια μπλε οθόνη πριν από το Wild OS. Πατήστε ένα πλήκτρο για να συνεχίσετε, μετά επιλέξτε Enroll MOK, Continue και Yes, πληκτρολογήστε αυτόν τον κωδικό και πατήστε Enter και έπειτα επιλέξτε Reboot.</translation>
         </message>
         <message>
             <source>Nothing appears on screen as you type it. If the blue screen goes by, the camera stays off until the key is enrolled. Remove the driver and get it again from here for a new code.</source>
-            <translation type="unfinished" />
+            <translation>Δεν εμφανίζεται τίποτα στην οθόνη καθώς πληκτρολογείτε. Αν η μπλε οθόνη περάσει, η κάμερα παραμένει απενεργοποιημένη μέχρι να εγγραφεί το κλειδί. Αφαιρέστε το πρόγραμμα οδήγησης και λάβετέ το ξανά από εδώ για να πάρετε νέο κωδικό.</translation>
         </message>
         <message>
             <source>Restart to finish</source>
-            <translation type="unfinished">Επανεκκίνηση για ολοκλήρωση</translation>
+            <translation>Επανεκκίνηση για ολοκλήρωση</translation>
         </message>
         <message>
             <source>The camera starts after the restart.</source>
-            <translation type="unfinished" />
+            <translation>Η κάμερα ξεκινά μετά την επανεκκίνηση.</translation>
         </message>
         <message>
             <source>Restart now</source>
-            <translation type="unfinished">Επανεκκίνηση τώρα</translation>
+            <translation>Επανεκκίνηση τώρα</translation>
         </message>
         <message>
             <source>Ready. Your apps can use the camera now.</source>
-            <translation type="unfinished" />
+            <translation>Έτοιμο. Οι εφαρμογές σας μπορούν πλέον να χρησιμοποιούν την κάμερα.</translation>
         </message>
         <message>
             <source>Driver installed, but the camera didn't start. Restart your Mac to try again.</source>
-            <translation type="unfinished" />
+            <translation>Το πρόγραμμα οδήγησης εγκαταστάθηκε, αλλά η κάμερα δεν ξεκίνησε. Κάντε επανεκκίνηση του Mac σας για να δοκιμάσετε ξανά.</translation>
         </message>
         <message>
             <source>Remove driver</source>
-            <translation type="unfinished">Κατάργηση προγράμματος οδήγησης</translation>
+            <translation>Αφαίρεση προγράμματος οδήγησης</translation>
         </message>
     </context>
     <context>
@@ -7140,11 +7140,11 @@
         </message>
         <message>
             <source>The package manager stopped before changing anything. Show details has what it said.</source>
-            <translation type="unfinished" />
+            <translation>Η διαχείριση πακέτων σταμάτησε πριν αλλάξει οτιδήποτε. Τι ανέφερε θα το βρείτε στην Εμφάνιση λεπτομερειών.</translation>
         </message>
         <message>
             <source>The package manager stopped before changing anything. It said: %1</source>
-            <translation type="unfinished" />
+            <translation>Η διαχείριση πακέτων σταμάτησε πριν αλλάξει οτιδήποτε. Ανέφερε: %1</translation>
         </message>
     </context>
     <context>
@@ -10905,35 +10905,35 @@
         </message>
         <message>
             <source>Files and folders</source>
-            <translation type="unfinished">Αρχεία και φάκελοι</translation>
+            <translation>Αρχεία και φάκελοι</translation>
         </message>
         <message>
             <source>Click items as follows</source>
-            <translation type="unfinished" />
+            <translation>Κάντε κλικ στα στοιχεία ως εξής</translation>
         </message>
         <message>
             <source>For Files, the desktop and the open and save windows of every app</source>
-            <translation type="unfinished" />
+            <translation>Για τα Αρχεία, την επιφάνεια εργασίας και τα παράθυρα ανοίγματος και αποθήκευσης κάθε εφαρμογής</translation>
         </message>
         <message>
             <source>Double-click to open an item</source>
-            <translation type="unfinished" />
+            <translation>Διπλό κλικ για άνοιγμα στοιχείου</translation>
         </message>
         <message>
             <source>Single-click to open an item</source>
-            <translation type="unfinished" />
+            <translation>Μονό κλικ για άνοιγμα στοιχείου</translation>
         </message>
         <message>
             <source>Underline icon titles</source>
-            <translation type="unfinished" />
+            <translation>Υπογράμμιση τίτλων εικονιδίων</translation>
         </message>
         <message>
             <source>Only when I point at them</source>
-            <translation type="unfinished" />
+            <translation>Μόνο όταν τοποθετώ τον δείκτη επάνω τους</translation>
         </message>
         <message>
             <source>Always</source>
-            <translation type="unfinished">Πάντα</translation>
+            <translation>Πάντα</translation>
         </message>
     </context>
     <context>
@@ -11084,47 +11084,47 @@
         </message>
         <message>
             <source>Corners and edges do nothing while the app in front fills the screen</source>
-            <translation type="unfinished" />
+            <translation>Οι γωνίες και τα άκρα δεν κάνουν τίποτα όσο η εφαρμογή σε πρώτο πλάνο καλύπτει την οθόνη</translation>
         </message>
         <message>
             <source>How long the pointer rests in a corner, or pushes against an edge, before it acts</source>
-            <translation type="unfinished" />
+            <translation>Πόση ώρα μένει ο δείκτης σε μια γωνία ή πιέζει ένα άκρο πριν ενεργοποιηθεί</translation>
         </message>
         <message>
             <source>Every corner and edge does nothing until you choose</source>
-            <translation type="unfinished" />
+            <translation>Καμία γωνία και κανένα άκρο δεν κάνει τίποτα μέχρι να επιλέξετε</translation>
         </message>
         <message>
             <source>Hot edges</source>
-            <translation type="unfinished" />
+            <translation>Ενεργά άκρα</translation>
         </message>
         <message>
             <source>Top edge</source>
-            <translation type="unfinished" />
+            <translation>Επάνω άκρο</translation>
         </message>
         <message>
             <source>Bottom edge</source>
-            <translation type="unfinished" />
+            <translation>Κάτω άκρο</translation>
         </message>
         <message>
             <source>Left edge</source>
-            <translation type="unfinished" />
+            <translation>Αριστερό άκρο</translation>
         </message>
         <message>
             <source>Right edge</source>
-            <translation type="unfinished" />
+            <translation>Δεξί άκρο</translation>
         </message>
         <message>
             <source>Push the pointer against the middle of the edge</source>
-            <translation type="unfinished" />
+            <translation>Σπρώξτε τον δείκτη προς το μέσο του άκρου</translation>
         </message>
         <message>
             <source>Hold</source>
-            <translation type="unfinished">Κρατήστε πατημένο</translation>
+            <translation>Κρατήστε πατημένο</translation>
         </message>
         <message>
             <source>%1, key to hold</source>
-            <translation type="unfinished">%1, πλήκτρο που κρατιέται πατημένο</translation>
+            <translation>%1, πλήκτρο που κρατιέται πατημένο</translation>
         </message>
     </context>
     <context>
@@ -19575,23 +19575,23 @@
         </message>
         <message>
             <source>5.1 surround</source>
-            <translation type="unfinished" />
+            <translation>Surround 5.1</translation>
         </message>
         <message>
             <source>7.1 surround</source>
-            <translation type="unfinished" />
+            <translation>Surround 7.1</translation>
         </message>
         <message>
             <source>Stereo</source>
-            <translation type="unfinished" />
+            <translation>Στερεοφωνικό</translation>
         </message>
         <message>
             <source>Speaker setup</source>
-            <translation type="unfinished" />
+            <translation>Ρύθμιση ηχείων</translation>
         </message>
         <message>
             <source>The speakers this output plays to. A home cinema receiver or a TV with surround can take 5.1 or 7.1.</source>
-            <translation type="unfinished" />
+            <translation>Τα ηχεία στα οποία αναπαράγει αυτή η έξοδος. Ένας δέκτης οικιακού κινηματογράφου ή μια τηλεόραση με surround υποστηρίζει 5.1 ή 7.1.</translation>
         </message>
     </context>
     <context>
@@ -20015,7 +20015,7 @@
         </message>
         <message>
             <source>Not on yet: the start-up menu could not be updated, so restarting won't finish it. Turn it off and on again to try again. What went wrong is in /var/log/wildos/32bit.log.</source>
-            <translation type="unfinished" />
+            <translation>Δεν είναι ακόμη ενεργό: δεν ήταν δυνατή η ενημέρωση του μενού εκκίνησης, επομένως η επανεκκίνηση δεν θα το ολοκληρώσει. Απενεργοποιήστε το και ενεργοποιήστε το ξανά για να δοκιμάσετε πάλι. Τι πήγε στραβά υπάρχει στο /var/log/wildos/32bit.log.</translation>
         </message>
     </context>
     <context>
@@ -20812,15 +20812,15 @@
         </message>
         <message>
             <source>Start</source>
-            <translation type="unfinished">Έναρξη</translation>
+            <translation>Έναρξη</translation>
         </message>
         <message>
             <source>Let me resize Start</source>
-            <translation type="unfinished" />
+            <translation>Να επιτρέπεται η αλλαγή μεγέθους της Έναρξης</translation>
         </message>
         <message>
             <source>Drag Start's top or side edge to fit more pinned apps. Off, its edges stay put and Start keeps the size it has</source>
-            <translation type="unfinished" />
+            <translation>Σύρετε το επάνω ή το πλαϊνό άκρο της Έναρξης για να χωρέσουν περισσότερες καρφιτσωμένες εφαρμογές. Όταν είναι ανενεργό, τα άκρα της μένουν σταθερά και η Έναρξη διατηρεί το μέγεθός της</translation>
         </message>
     </context>
     <context>
@@ -21380,23 +21380,23 @@
         </message>
         <message>
             <source>Tap</source>
-            <translation type="unfinished" />
+            <translation>Πάτημα</translation>
         </message>
         <message>
             <source>Opens quick settings. Works when tapping to click is on, and takes the place of the middle click</source>
-            <translation type="unfinished" />
+            <translation>Ανοίγει τις γρήγορες ρυθμίσεις. Λειτουργεί όταν είναι ενεργό το πάτημα για κλικ και αντικαθιστά το μεσαίο κλικ</translation>
         </message>
         <message>
             <source>Opens notifications and the calendar</source>
-            <translation type="unfinished" />
+            <translation>Ανοίγει τις ειδοποιήσεις και το ημερολόγιο</translation>
         </message>
         <message>
             <source>Three-finger tap</source>
-            <translation type="unfinished" />
+            <translation>Πάτημα με τρία δάχτυλα</translation>
         </message>
         <message>
             <source>Four-finger tap</source>
-            <translation type="unfinished" />
+            <translation>Πάτημα με τέσσερα δάχτυλα</translation>
         </message>
     </context>
     <context>
@@ -22182,11 +22182,11 @@
         </message>
         <message>
             <source>Updates still install, but Wild OS won't restart for them between %1 and %2.</source>
-            <translation type="unfinished" />
+            <translation>Οι ενημερώσεις εξακολουθούν να εγκαθίστανται, αλλά το Wild OS δεν θα κάνει επανεκκίνηση για αυτές μεταξύ %1 και %2.</translation>
         </message>
         <message>
             <source>Wild OS checks for updates every few hours and installs them in the background, at any time of day. Only the restart waits for you.</source>
-            <translation type="unfinished" />
+            <translation>Το Wild OS ελέγχει για ενημερώσεις κάθε λίγες ώρες και τις εγκαθιστά στο παρασκήνιο, οποιαδήποτε ώρα της ημέρας. Μόνο η επανεκκίνηση περιμένει εσάς.</translation>
         </message>
     </context>
     <context>

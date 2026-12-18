@@ -938,7 +938,7 @@
         </message>
         <message>
             <source>Send / Receive</source>
-            <translation type="unfinished" />
+            <translation>भेजें / प्राप्त करें</translation>
         </message>
     </context>
     <context>
@@ -2823,27 +2823,27 @@
         <name>MailTray</name>
         <message>
             <source>Mail</source>
-            <translation type="unfinished">मेल</translation>
+            <translation>मेल</translation>
         </message>
         <message>
             <source>Open Mail</source>
-            <translation type="unfinished" />
+            <translation>मेल खोलें</translation>
         </message>
         <message>
             <source>Work offline</source>
-            <translation type="unfinished" />
+            <translation>ऑफ़लाइन कार्य करें</translation>
         </message>
         <message>
             <source>Quit Mail</source>
-            <translation type="unfinished" />
+            <translation>मेल से बाहर निकलें</translation>
         </message>
         <message>
             <source>Working offline</source>
-            <translation type="unfinished" />
+            <translation>ऑफ़लाइन कार्य कर रहे हैं</translation>
         </message>
         <message>
             <source>Checking for new mail</source>
-            <translation type="unfinished" />
+            <translation>नया मेल जाँचा जा रहा है</translation>
         </message>
     </context>
     <context>
@@ -3390,23 +3390,23 @@ Move an account up or down: Alt+Up, Alt+Down</source>
         </message>
         <message>
             <source>You're working offline. Nothing connects until you go back online, and anything you send waits in the Outbox.</source>
-            <translation type="unfinished" />
+            <translation>आप ऑफ़लाइन कार्य कर रहे हैं। जब तक आप वापस ऑनलाइन नहीं जाते, कुछ भी कनेक्ट नहीं होगा, और आप जो भी भेजते हैं वह आउटबॉक्स में प्रतीक्षा करता है।</translation>
         </message>
         <message>
             <source>Work online</source>
-            <translation type="unfinished" />
+            <translation>ऑनलाइन कार्य करें</translation>
         </message>
         <message>
             <source>Send / Receive</source>
-            <translation type="unfinished" />
+            <translation>भेजें / प्राप्त करें</translation>
         </message>
         <message>
             <source>Send and receive</source>
-            <translation type="unfinished" />
+            <translation>भेजें और प्राप्त करें</translation>
         </message>
         <message>
             <source>Check for new mail and send what is waiting in the Outbox</source>
-            <translation type="unfinished" />
+            <translation>नया मेल जाँचें और आउटबॉक्स में प्रतीक्षा कर रहे संदेश भेजें</translation>
         </message>
     </context>
     <context>
@@ -4822,7 +4822,7 @@ was read on %4.</source>
         </message>
         <message>
             <source>Send / Receive</source>
-            <translation type="unfinished" />
+            <translation>भेजें / प्राप्त करें</translation>
         </message>
     </context>
     <context>
@@ -6952,15 +6952,15 @@ was read on %4.</source>
         <name>WorkOfflineButton</name>
         <message>
             <source>Work offline</source>
-            <translation type="unfinished" />
+            <translation>ऑफ़लाइन कार्य करें</translation>
         </message>
         <message>
             <source>Working offline. Turn off to connect again.</source>
-            <translation type="unfinished" />
+            <translation>ऑफ़लाइन कार्य कर रहे हैं। फिर से कनेक्ट करने के लिए बंद करें।</translation>
         </message>
         <message>
             <source>Stop Mail, Calendar, People and Tasks connecting until you turn this off</source>
-            <translation type="unfinished" />
+            <translation>जब तक आप इसे बंद नहीं करते, मेल, कैलेंडर, संपर्क और कार्य को कनेक्ट होने से रोकें</translation>
         </message>
     </context>
 </TS>

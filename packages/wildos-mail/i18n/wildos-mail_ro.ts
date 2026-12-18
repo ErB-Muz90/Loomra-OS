@@ -938,7 +938,7 @@
         </message>
         <message>
             <source>Send / Receive</source>
-            <translation type="unfinished" />
+            <translation>Trimitere/primire</translation>
         </message>
     </context>
     <context>
@@ -2827,27 +2827,27 @@
         <name>MailTray</name>
         <message>
             <source>Mail</source>
-            <translation type="unfinished">Poștă</translation>
+            <translation>Poștă</translation>
         </message>
         <message>
             <source>Open Mail</source>
-            <translation type="unfinished" />
+            <translation>Deschidere Poștă</translation>
         </message>
         <message>
             <source>Work offline</source>
-            <translation type="unfinished" />
+            <translation>Lucru offline</translation>
         </message>
         <message>
             <source>Quit Mail</source>
-            <translation type="unfinished" />
+            <translation>Ieșire din Poștă</translation>
         </message>
         <message>
             <source>Working offline</source>
-            <translation type="unfinished" />
+            <translation>Lucru offline</translation>
         </message>
         <message>
             <source>Checking for new mail</source>
-            <translation type="unfinished" />
+            <translation>Se verifică dacă există e-mailuri noi</translation>
         </message>
     </context>
     <context>
@@ -3394,23 +3394,23 @@ Mutarea unui cont în sus sau în jos: Alt+Up, Alt+Down</translation>
         </message>
         <message>
             <source>You're working offline. Nothing connects until you go back online, and anything you send waits in the Outbox.</source>
-            <translation type="unfinished" />
+            <translation>Lucrați offline. Nu se conectează nimic până nu reveniți online, iar tot ce trimiteți așteaptă în Outbox.</translation>
         </message>
         <message>
             <source>Work online</source>
-            <translation type="unfinished" />
+            <translation>Lucru online</translation>
         </message>
         <message>
             <source>Send / Receive</source>
-            <translation type="unfinished" />
+            <translation>Trimitere/primire</translation>
         </message>
         <message>
             <source>Send and receive</source>
-            <translation type="unfinished" />
+            <translation>Trimitere și primire</translation>
         </message>
         <message>
             <source>Check for new mail and send what is waiting in the Outbox</source>
-            <translation type="unfinished" />
+            <translation>Verificare e-mailuri noi și trimitere a ce așteaptă în Outbox</translation>
         </message>
     </context>
     <context>
@@ -4828,7 +4828,7 @@ a fost citit la %4.</translation>
         </message>
         <message>
             <source>Send / Receive</source>
-            <translation type="unfinished" />
+            <translation>Trimitere/primire</translation>
         </message>
     </context>
     <context>
@@ -6958,15 +6958,15 @@ a fost citit la %4.</translation>
         <name>WorkOfflineButton</name>
         <message>
             <source>Work offline</source>
-            <translation type="unfinished" />
+            <translation>Lucru offline</translation>
         </message>
         <message>
             <source>Working offline. Turn off to connect again.</source>
-            <translation type="unfinished" />
+            <translation>Lucru offline. Dezactivați pentru a vă reconecta.</translation>
         </message>
         <message>
             <source>Stop Mail, Calendar, People and Tasks connecting until you turn this off</source>
-            <translation type="unfinished" />
+            <translation>Poștă, Calendar, Persoane și Activități nu se conectează până când dezactivați această opțiune</translation>
         </message>
     </context>
 </TS>

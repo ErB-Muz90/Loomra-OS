@@ -97,15 +97,15 @@
         </message>
         <message>
             <source>Wild OS couldn't check passwords just now. Select Yes to try again.</source>
-            <translation type="unfinished" />
+            <translation>Wild OS ei saanud praegu paroole kontrollida. Uuesti proovimiseks vali Jah.</translation>
         </message>
         <message>
             <source>This request can't be approved any more, whatever the password. Select No, then try again in the app that asked.</source>
-            <translation type="unfinished" />
+            <translation>Seda taotlust ei saa enam kinnitada, olenemata paroolist. Vali Ei ja proovi siis uuesti rakenduses, mis küsis.</translation>
         </message>
         <message>
             <source>Wild OS couldn't check that password, so it wasn't counted as wrong. Try again.</source>
-            <translation type="unfinished" />
+            <translation>Wild OS ei saanud seda parooli kontrollida, seega seda ei loetud valeks. Proovi uuesti.</translation>
         </message>
     </context>
     <context>

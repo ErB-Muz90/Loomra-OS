@@ -1858,23 +1858,23 @@
         </message>
         <message>
             <source>Click items as follows</source>
-            <translation type="unfinished" />
+            <translation>Noklikšķināt uz vienumiem šādi</translation>
         </message>
         <message>
             <source>Single-click to open an item (point to select)</source>
-            <translation type="unfinished" />
+            <translation>Noklikšķināt vienreiz, lai atvērtu vienumu (norādīt, lai atlasītu)</translation>
         </message>
         <message>
             <source>Underline icon titles only when I point at them</source>
-            <translation type="unfinished" />
+            <translation>Pasvītrot ikonu virsrakstus tikai tad, kad norādu uz tiem</translation>
         </message>
         <message>
             <source>Always underline icon titles</source>
-            <translation type="unfinished" />
+            <translation>Vienmēr pasvītrot ikonu virsrakstus</translation>
         </message>
         <message>
             <source>Double-click to open an item (single-click to select)</source>
-            <translation type="unfinished" />
+            <translation>Veikt dubultklikšķi, lai atvērtu vienumu (noklikšķināt vienreiz, lai atlasītu)</translation>
         </message>
     </context>
     <context>

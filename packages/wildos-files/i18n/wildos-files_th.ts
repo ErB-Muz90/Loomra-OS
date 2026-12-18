@@ -1854,23 +1854,23 @@
         </message>
         <message>
             <source>Click items as follows</source>
-            <translation type="unfinished" />
+            <translation>คลิกที่รายการดังนี้</translation>
         </message>
         <message>
             <source>Single-click to open an item (point to select)</source>
-            <translation type="unfinished" />
+            <translation>คลิกครั้งเดียวเพื่อเปิดรายการ (ชี้เพื่อเลือก)</translation>
         </message>
         <message>
             <source>Underline icon titles only when I point at them</source>
-            <translation type="unfinished" />
+            <translation>ขีดเส้นใต้ชื่อไอคอนเฉพาะเมื่อฉันชี้ไปที่ชื่อ</translation>
         </message>
         <message>
             <source>Always underline icon titles</source>
-            <translation type="unfinished" />
+            <translation>ขีดเส้นใต้ชื่อไอคอนเสมอ</translation>
         </message>
         <message>
             <source>Double-click to open an item (single-click to select)</source>
-            <translation type="unfinished" />
+            <translation>ดับเบิลคลิกเพื่อเปิดรายการ (คลิกครั้งเดียวเพื่อเลือก)</translation>
         </message>
     </context>
     <context>

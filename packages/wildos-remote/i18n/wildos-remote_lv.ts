@@ -1920,6 +1920,14 @@
             <source>Settings</source>
             <translation>Iestatījumi</translation>
         </message>
+        <message>
+            <source>Close navigation</source>
+            <translation>Aizvērt navigāciju</translation>
+        </message>
+        <message>
+            <source>Open navigation</source>
+            <translation>Atvērt navigāciju</translation>
+        </message>
     </context>
     <context>
         <name>SignInDialog</name>

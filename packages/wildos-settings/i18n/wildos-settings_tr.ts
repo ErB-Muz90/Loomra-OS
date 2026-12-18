@@ -3568,7 +3568,7 @@
         </message>
         <message>
             <source>The start-up menu could not be updated, so nothing changes at the next restart. What went wrong is in /var/log/wildos/32bit.log.</source>
-            <translation type="unfinished" />
+            <translation>Başlangıç menüsü güncelleştirilemedi, bu yüzden bir sonraki yeniden başlatmada hiçbir şey değişmez. Neyin yanlış gittiği /var/log/wildos/32bit.log dosyasında.</translation>
         </message>
     </context>
     <context>
@@ -3742,11 +3742,11 @@
         </message>
         <message>
             <source>Show seconds in the clock</source>
-            <translation type="unfinished">Saatte saniyeleri göster</translation>
+            <translation>Saatte saniyeleri göster</translation>
         </message>
         <message>
             <source>In the taskbar clock</source>
-            <translation type="unfinished" />
+            <translation>Görev çubuğu saatinde</translation>
         </message>
     </context>
     <context>
@@ -4502,11 +4502,11 @@
         </message>
         <message>
             <source>Its driver is installed and starts after a restart.</source>
-            <translation type="unfinished" />
+            <translation>Sürücüsü yüklendi ve yeniden başlatmadan sonra çalışmaya başlar.</translation>
         </message>
         <message>
             <source>Linux has no driver for it. Wild OS can download one, with the camera's own software from Apple.</source>
-            <translation type="unfinished" />
+            <translation>Linux'ta bunun için sürücü yok. Wild OS, kameranın Apple'dan gelen kendi yazılımıyla birlikte bir sürücü indirebilir.</translation>
         </message>
     </context>
     <context>
@@ -4969,78 +4969,78 @@
         <name>FaceTimeCamera</name>
         <message>
             <source>Waiting for your password</source>
-            <translation type="unfinished">Parolanız bekleniyor</translation>
+            <translation>Parolanız bekleniyor</translation>
         </message>
         <message>
             <source>Nothing was changed because the password was not given.</source>
-            <translation type="unfinished" />
+            <translation>Parola girilmediği için hiçbir şey değiştirilmedi.</translation>
         </message>
         <message>
             <source>The driver could not be set up on this PC, so nothing was changed.</source>
-            <translation type="unfinished">Sürücü bu bilgisayarda kurulamadı, bu yüzden hiçbir şey değiştirilmedi.</translation>
+            <translation>Sürücü bu bilgisayarda kurulamadı, bu yüzden hiçbir şey değiştirilmedi.</translation>
         </message>
         <message>
             <source>The camera's software could not be downloaded from Apple, so nothing was changed. Check the internet connection and try again.</source>
-            <translation type="unfinished" />
+            <translation>Kameranın yazılımı Apple'dan indirilemedi, bu yüzden hiçbir şey değiştirilmedi. İnternet bağlantısını denetleyip yeniden deneyin.</translation>
         </message>
         <message>
             <source>The driver could not be removed. Try again.</source>
-            <translation type="unfinished">Sürücü kaldırılamadı. Yeniden deneyin.</translation>
+            <translation>Sürücü kaldırılamadı. Yeniden deneyin.</translation>
         </message>
         <message>
             <source>The driver could not be downloaded. Check the internet connection and try again.</source>
-            <translation type="unfinished">Sürücü indirilemedi. İnternet bağlantısını denetleyip yeniden deneyin.</translation>
+            <translation>Sürücü indirilemedi. İnternet bağlantısını denetleyip yeniden deneyin.</translation>
         </message>
     </context>
     <context>
         <name>FaceTimeCameraCard</name>
         <message>
             <source>FaceTime HD camera</source>
-            <translation type="unfinished" />
+            <translation>FaceTime HD kamera</translation>
         </message>
         <message>
             <source>This takes a minute or two.</source>
-            <translation type="unfinished">Bu bir iki dakika sürer.</translation>
+            <translation>Bu bir iki dakika sürer.</translation>
         </message>
         <message>
             <source>Try again</source>
-            <translation type="unfinished">Yeniden dene</translation>
+            <translation>Yeniden dene</translation>
         </message>
         <message>
             <source>One more step at the next restart</source>
-            <translation type="unfinished">Bir sonraki yeniden başlatmada bir adım daha</translation>
+            <translation>Bir sonraki yeniden başlatmada bir adım daha</translation>
         </message>
         <message>
             <source>Secure Boot is on, so your Mac needs to trust the key that signed the camera's driver. When it restarts, a blue screen appears before Wild OS. Press a key to continue, then choose Enroll MOK, Continue and Yes, type this code and press Enter, then choose Reboot.</source>
-            <translation type="unfinished" />
+            <translation>Güvenli Önyükleme açık, bu yüzden Mac'inizin kamera sürücüsünü imzalayan anahtara güvenmesi gerekir. Yeniden başlatıldığında Wild OS'tan önce mavi bir ekran görünür. Devam etmek için bir tuşa basın, sonra Enroll MOK, Continue ve Yes'i seçin, bu kodu yazın ve Enter'a basın, sonra Reboot'u seçin.</translation>
         </message>
         <message>
             <source>Nothing appears on screen as you type it. If the blue screen goes by, the camera stays off until the key is enrolled. Remove the driver and get it again from here for a new code.</source>
-            <translation type="unfinished" />
+            <translation>Yazarken ekranda hiçbir şey görünmez. Mavi ekran geçip giderse, anahtar kaydedilene kadar kamera kapalı kalır. Yeni bir kod için sürücüyü kaldırıp buradan yeniden edinin.</translation>
         </message>
         <message>
             <source>Restart to finish</source>
-            <translation type="unfinished">Bitirmek için yeniden başlat</translation>
+            <translation>Bitirmek için yeniden başlat</translation>
         </message>
         <message>
             <source>The camera starts after the restart.</source>
-            <translation type="unfinished" />
+            <translation>Kamera yeniden başlatmadan sonra çalışmaya başlar.</translation>
         </message>
         <message>
             <source>Restart now</source>
-            <translation type="unfinished">Şimdi yeniden başlat</translation>
+            <translation>Şimdi yeniden başlat</translation>
         </message>
         <message>
             <source>Ready. Your apps can use the camera now.</source>
-            <translation type="unfinished" />
+            <translation>Hazır. Uygulamalarınız artık kamerayı kullanabilir.</translation>
         </message>
         <message>
             <source>Driver installed, but the camera didn't start. Restart your Mac to try again.</source>
-            <translation type="unfinished" />
+            <translation>Sürücü yüklendi, ancak kamera başlamadı. Yeniden denemek için Mac'inizi yeniden başlatın.</translation>
         </message>
         <message>
             <source>Remove driver</source>
-            <translation type="unfinished">Sürücüyü kaldır</translation>
+            <translation>Sürücüyü kaldır</translation>
         </message>
     </context>
     <context>
@@ -7136,11 +7136,11 @@
         </message>
         <message>
             <source>The package manager stopped before changing anything. Show details has what it said.</source>
-            <translation type="unfinished" />
+            <translation>Paket yöneticisi hiçbir şeyi değiştirmeden durdu. Ne dediğini Ayrıntıları göster'de görebilirsiniz.</translation>
         </message>
         <message>
             <source>The package manager stopped before changing anything. It said: %1</source>
-            <translation type="unfinished" />
+            <translation>Paket yöneticisi hiçbir şeyi değiştirmeden durdu. Söylediği: %1</translation>
         </message>
     </context>
     <context>
@@ -10897,35 +10897,35 @@
         </message>
         <message>
             <source>Files and folders</source>
-            <translation type="unfinished">Dosyalar ve klasörler</translation>
+            <translation>Dosyalar ve klasörler</translation>
         </message>
         <message>
             <source>Click items as follows</source>
-            <translation type="unfinished" />
+            <translation>Öğeleri aşağıdaki gibi tıklat</translation>
         </message>
         <message>
             <source>For Files, the desktop and the open and save windows of every app</source>
-            <translation type="unfinished" />
+            <translation>Dosyalar, masaüstü ve her uygulamanın açma ve kaydetme pencereleri için</translation>
         </message>
         <message>
             <source>Double-click to open an item</source>
-            <translation type="unfinished" />
+            <translation>Öğe açmak için çift tıklat</translation>
         </message>
         <message>
             <source>Single-click to open an item</source>
-            <translation type="unfinished" />
+            <translation>Öğe açmak için tek tıklat</translation>
         </message>
         <message>
             <source>Underline icon titles</source>
-            <translation type="unfinished" />
+            <translation>Simge başlıklarının altını çiz</translation>
         </message>
         <message>
             <source>Only when I point at them</source>
-            <translation type="unfinished" />
+            <translation>Yalnızca üzerine geldiğimde</translation>
         </message>
         <message>
             <source>Always</source>
-            <translation type="unfinished">Her zaman</translation>
+            <translation>Her zaman</translation>
         </message>
     </context>
     <context>
@@ -11076,47 +11076,47 @@
         </message>
         <message>
             <source>Corners and edges do nothing while the app in front fills the screen</source>
-            <translation type="unfinished" />
+            <translation>Öndeki uygulama ekranı kaplarken köşeler ve kenarlar hiçbir şey yapmaz</translation>
         </message>
         <message>
             <source>How long the pointer rests in a corner, or pushes against an edge, before it acts</source>
-            <translation type="unfinished" />
+            <translation>İşlem yapılmadan önce işaretçinin bir köşede durduğu veya bir kenara ittiği süre</translation>
         </message>
         <message>
             <source>Every corner and edge does nothing until you choose</source>
-            <translation type="unfinished" />
+            <translation>Siz seçene kadar hiçbir köşe ve kenar bir şey yapmaz</translation>
         </message>
         <message>
             <source>Hot edges</source>
-            <translation type="unfinished" />
+            <translation>Etkin kenarlar</translation>
         </message>
         <message>
             <source>Top edge</source>
-            <translation type="unfinished" />
+            <translation>Üst kenar</translation>
         </message>
         <message>
             <source>Bottom edge</source>
-            <translation type="unfinished" />
+            <translation>Alt kenar</translation>
         </message>
         <message>
             <source>Left edge</source>
-            <translation type="unfinished" />
+            <translation>Sol kenar</translation>
         </message>
         <message>
             <source>Right edge</source>
-            <translation type="unfinished" />
+            <translation>Sağ kenar</translation>
         </message>
         <message>
             <source>Push the pointer against the middle of the edge</source>
-            <translation type="unfinished" />
+            <translation>İşaretçiyi kenarın ortasına doğru itin</translation>
         </message>
         <message>
             <source>Hold</source>
-            <translation type="unfinished">Basılı tut</translation>
+            <translation>Basılı tut</translation>
         </message>
         <message>
             <source>%1, key to hold</source>
-            <translation type="unfinished">%1, basılı tutulacak tuş</translation>
+            <translation>%1, basılı tutulacak tuş</translation>
         </message>
     </context>
     <context>
@@ -19562,23 +19562,23 @@
         </message>
         <message>
             <source>5.1 surround</source>
-            <translation type="unfinished" />
+            <translation>5.1 surround</translation>
         </message>
         <message>
             <source>7.1 surround</source>
-            <translation type="unfinished" />
+            <translation>7.1 surround</translation>
         </message>
         <message>
             <source>Stereo</source>
-            <translation type="unfinished" />
+            <translation>Stereo</translation>
         </message>
         <message>
             <source>Speaker setup</source>
-            <translation type="unfinished" />
+            <translation>Hoparlör kurulumu</translation>
         </message>
         <message>
             <source>The speakers this output plays to. A home cinema receiver or a TV with surround can take 5.1 or 7.1.</source>
-            <translation type="unfinished" />
+            <translation>Bu çıkışın ses verdiği hoparlörler. Bir ev sineması alıcısı veya surround destekli bir TV 5.1 ya da 7.1 alabilir.</translation>
         </message>
     </context>
     <context>
@@ -20002,7 +20002,7 @@
         </message>
         <message>
             <source>Not on yet: the start-up menu could not be updated, so restarting won't finish it. Turn it off and on again to try again. What went wrong is in /var/log/wildos/32bit.log.</source>
-            <translation type="unfinished" />
+            <translation>Henüz açık değil: başlangıç menüsü güncelleştirilemedi, bu yüzden yeniden başlatmak işlemi tamamlamaz. Yeniden denemek için kapatıp yeniden açın. Neyin yanlış gittiği /var/log/wildos/32bit.log dosyasında.</translation>
         </message>
     </context>
     <context>
@@ -20799,15 +20799,15 @@
         </message>
         <message>
             <source>Start</source>
-            <translation type="unfinished">Başlat</translation>
+            <translation>Başlat</translation>
         </message>
         <message>
             <source>Let me resize Start</source>
-            <translation type="unfinished" />
+            <translation>Başlat'ı yeniden boyutlandırmama izin ver</translation>
         </message>
         <message>
             <source>Drag Start's top or side edge to fit more pinned apps. Off, its edges stay put and Start keeps the size it has</source>
-            <translation type="unfinished" />
+            <translation>Daha fazla sabitlenmiş uygulama sığdırmak için Başlat'ın üst veya yan kenarını sürükleyin. Kapalıyken kenarları yerinde kalır ve Başlat mevcut boyutunu korur</translation>
         </message>
     </context>
     <context>
@@ -21367,23 +21367,23 @@
         </message>
         <message>
             <source>Tap</source>
-            <translation type="unfinished" />
+            <translation>Dokunma</translation>
         </message>
         <message>
             <source>Opens quick settings. Works when tapping to click is on, and takes the place of the middle click</source>
-            <translation type="unfinished" />
+            <translation>Hızlı ayarları açar. Tıklamak için dokunma açıkken çalışır ve orta tıklamanın yerini alır</translation>
         </message>
         <message>
             <source>Opens notifications and the calendar</source>
-            <translation type="unfinished" />
+            <translation>Bildirimleri ve takvimi açar</translation>
         </message>
         <message>
             <source>Three-finger tap</source>
-            <translation type="unfinished" />
+            <translation>Üç parmakla dokunma</translation>
         </message>
         <message>
             <source>Four-finger tap</source>
-            <translation type="unfinished" />
+            <translation>Dört parmakla dokunma</translation>
         </message>
     </context>
     <context>
@@ -22168,11 +22168,11 @@
         </message>
         <message>
             <source>Updates still install, but Wild OS won't restart for them between %1 and %2.</source>
-            <translation type="unfinished" />
+            <translation>Güncelleştirmeler yine yüklenir, ancak Wild OS %1 ile %2 arasında bunlar için yeniden başlamaz.</translation>
         </message>
         <message>
             <source>Wild OS checks for updates every few hours and installs them in the background, at any time of day. Only the restart waits for you.</source>
-            <translation type="unfinished" />
+            <translation>Wild OS birkaç saatte bir güncelleştirmeleri denetler ve günün herhangi bir saatinde arka planda yükler. Yalnızca yeniden başlatma sizi bekler.</translation>
         </message>
     </context>
     <context>

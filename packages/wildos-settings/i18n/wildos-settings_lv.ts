@@ -3574,7 +3574,7 @@
         </message>
         <message>
             <source>The start-up menu could not be updated, so nothing changes at the next restart. What went wrong is in /var/log/wildos/32bit.log.</source>
-            <translation type="unfinished" />
+            <translation>Startēšanas izvēlni neizdevās atjaunināt, tāpēc nākamajā restartēšanā nekas nemainīsies. Kas nogāja greizi, skatiet /var/log/wildos/32bit.log.</translation>
         </message>
     </context>
     <context>
@@ -3748,11 +3748,11 @@
         </message>
         <message>
             <source>Show seconds in the clock</source>
-            <translation type="unfinished">Rādīt sekundes pulkstenī</translation>
+            <translation>Rādīt sekundes pulkstenī</translation>
         </message>
         <message>
             <source>In the taskbar clock</source>
-            <translation type="unfinished" />
+            <translation>Uzdevumjoslas pulkstenī</translation>
         </message>
     </context>
     <context>
@@ -4508,11 +4508,11 @@
         </message>
         <message>
             <source>Its driver is installed and starts after a restart.</source>
-            <translation type="unfinished" />
+            <translation>Tās draiveris ir instalēts un sāk darboties pēc restartēšanas.</translation>
         </message>
         <message>
             <source>Linux has no driver for it. Wild OS can download one, with the camera's own software from Apple.</source>
-            <translation type="unfinished" />
+            <translation>Linux tai nav draivera. Wild OS var to lejupielādēt kopā ar pašas kameras programmatūru no Apple.</translation>
         </message>
     </context>
     <context>
@@ -4975,78 +4975,78 @@
         <name>FaceTimeCamera</name>
         <message>
             <source>Waiting for your password</source>
-            <translation type="unfinished">Gaida jūsu paroli</translation>
+            <translation>Gaida jūsu paroli</translation>
         </message>
         <message>
             <source>Nothing was changed because the password was not given.</source>
-            <translation type="unfinished">Nekas netika mainīts, jo parole netika ievadīta.</translation>
+            <translation>Nekas netika mainīts, jo parole netika ievadīta.</translation>
         </message>
         <message>
             <source>The driver could not be set up on this PC, so nothing was changed.</source>
-            <translation type="unfinished">Draiveri neizdevās iestatīt šajā datorā, tāpēc nekas netika mainīts.</translation>
+            <translation>Draiveri neizdevās iestatīt šajā datorā, tāpēc nekas netika mainīts.</translation>
         </message>
         <message>
             <source>The camera's software could not be downloaded from Apple, so nothing was changed. Check the internet connection and try again.</source>
-            <translation type="unfinished" />
+            <translation>Kameras programmatūru neizdevās lejupielādēt no Apple, tāpēc nekas netika mainīts. Pārbaudiet interneta savienojumu un mēģiniet vēlreiz.</translation>
         </message>
         <message>
             <source>The driver could not be removed. Try again.</source>
-            <translation type="unfinished">Draiveri neizdevās noņemt. Mēģiniet vēlreiz.</translation>
+            <translation>Draiveri neizdevās noņemt. Mēģiniet vēlreiz.</translation>
         </message>
         <message>
             <source>The driver could not be downloaded. Check the internet connection and try again.</source>
-            <translation type="unfinished">Draiveri neizdevās lejupielādēt. Pārbaudiet interneta savienojumu un mēģiniet vēlreiz.</translation>
+            <translation>Draiveri neizdevās lejupielādēt. Pārbaudiet interneta savienojumu un mēģiniet vēlreiz.</translation>
         </message>
     </context>
     <context>
         <name>FaceTimeCameraCard</name>
         <message>
             <source>FaceTime HD camera</source>
-            <translation type="unfinished" />
+            <translation>FaceTime HD kamera</translation>
         </message>
         <message>
             <source>This takes a minute or two.</source>
-            <translation type="unfinished">Tas aizņem minūti vai divas.</translation>
+            <translation>Tas aizņem minūti vai divas.</translation>
         </message>
         <message>
             <source>Try again</source>
-            <translation type="unfinished">Mēģināt vēlreiz</translation>
+            <translation>Mēģināt vēlreiz</translation>
         </message>
         <message>
             <source>One more step at the next restart</source>
-            <translation type="unfinished">Vēl viens solis nākamajā restartēšanā</translation>
+            <translation>Vēl viens solis nākamajā restartēšanā</translation>
         </message>
         <message>
             <source>Secure Boot is on, so your Mac needs to trust the key that signed the camera's driver. When it restarts, a blue screen appears before Wild OS. Press a key to continue, then choose Enroll MOK, Continue and Yes, type this code and press Enter, then choose Reboot.</source>
-            <translation type="unfinished" />
+            <translation>Secure Boot ir ieslēgts, tāpēc jūsu Mac datoram jāuzticas atslēgai, kas parakstīja kameras draiveri. Kad dators restartējas, pirms Wild OS parādās zils ekrāns. Nospiediet taustiņu, lai turpinātu, pēc tam izvēlieties Enroll MOK, Continue un Yes, ierakstiet šo kodu un nospiediet Enter, pēc tam izvēlieties Reboot.</translation>
         </message>
         <message>
             <source>Nothing appears on screen as you type it. If the blue screen goes by, the camera stays off until the key is enrolled. Remove the driver and get it again from here for a new code.</source>
-            <translation type="unfinished" />
+            <translation>Rakstot ekrānā nekas neparādās. Ja zilais ekrāns paiet garām, kamera paliek izslēgta, līdz atslēga ir reģistrēta. Noņemiet draiveri un iegūstiet to vēlreiz no šejienes, lai iegūtu jaunu kodu.</translation>
         </message>
         <message>
             <source>Restart to finish</source>
-            <translation type="unfinished" />
+            <translation>Restartējiet, lai pabeigtu</translation>
         </message>
         <message>
             <source>The camera starts after the restart.</source>
-            <translation type="unfinished" />
+            <translation>Kamera sāks darboties pēc restartēšanas.</translation>
         </message>
         <message>
             <source>Restart now</source>
-            <translation type="unfinished">Restartēt tagad</translation>
+            <translation>Restartēt tagad</translation>
         </message>
         <message>
             <source>Ready. Your apps can use the camera now.</source>
-            <translation type="unfinished" />
+            <translation>Gatavs. Jūsu lietotnes tagad var izmantot kameru.</translation>
         </message>
         <message>
             <source>Driver installed, but the camera didn't start. Restart your Mac to try again.</source>
-            <translation type="unfinished" />
+            <translation>Draiveris ir instalēts, bet kamera netika startēta. Restartējiet Mac datoru, lai mēģinātu vēlreiz.</translation>
         </message>
         <message>
             <source>Remove driver</source>
-            <translation type="unfinished">Noņemt draiveri</translation>
+            <translation>Noņemt draiveri</translation>
         </message>
     </context>
     <context>
@@ -7144,11 +7144,11 @@
         </message>
         <message>
             <source>The package manager stopped before changing anything. Show details has what it said.</source>
-            <translation type="unfinished" />
+            <translation>Pakotņu pārvaldnieks apstājās, pirms kaut ko mainīja. Ko tas teica, var redzēt sadaļā Rādīt informāciju.</translation>
         </message>
         <message>
             <source>The package manager stopped before changing anything. It said: %1</source>
-            <translation type="unfinished" />
+            <translation>Pakotņu pārvaldnieks apstājās, pirms kaut ko mainīja. Tas teica: %1</translation>
         </message>
     </context>
     <context>
@@ -10913,35 +10913,35 @@
         </message>
         <message>
             <source>Files and folders</source>
-            <translation type="unfinished">Faili un mapes</translation>
+            <translation>Faili un mapes</translation>
         </message>
         <message>
             <source>Click items as follows</source>
-            <translation type="unfinished" />
+            <translation>Noklikšķināt uz vienumiem šādi</translation>
         </message>
         <message>
             <source>For Files, the desktop and the open and save windows of every app</source>
-            <translation type="unfinished" />
+            <translation>Lietotnei Faili, darbvirsmai un visu lietotņu atvēršanas un saglabāšanas logiem</translation>
         </message>
         <message>
             <source>Double-click to open an item</source>
-            <translation type="unfinished" />
+            <translation>Veikt dubultklikšķi, lai atvērtu vienumu</translation>
         </message>
         <message>
             <source>Single-click to open an item</source>
-            <translation type="unfinished" />
+            <translation>Noklikšķināt vienreiz, lai atvērtu vienumu</translation>
         </message>
         <message>
             <source>Underline icon titles</source>
-            <translation type="unfinished" />
+            <translation>Pasvītrot ikonu virsrakstus</translation>
         </message>
         <message>
             <source>Only when I point at them</source>
-            <translation type="unfinished" />
+            <translation>Tikai tad, kad norādu uz tiem</translation>
         </message>
         <message>
             <source>Always</source>
-            <translation type="unfinished">Vienmēr</translation>
+            <translation>Vienmēr</translation>
         </message>
     </context>
     <context>
@@ -11092,47 +11092,47 @@
         </message>
         <message>
             <source>Corners and edges do nothing while the app in front fills the screen</source>
-            <translation type="unfinished" />
+            <translation>Stūri un malas neko nedara, kamēr priekšplāna lietotne aizpilda ekrānu</translation>
         </message>
         <message>
             <source>How long the pointer rests in a corner, or pushes against an edge, before it acts</source>
-            <translation type="unfinished" />
+            <translation>Cik ilgi rādītājam jāatrodas stūrī vai jāspiežas pret malu, pirms kaut kas notiek</translation>
         </message>
         <message>
             <source>Every corner and edge does nothing until you choose</source>
-            <translation type="unfinished" />
+            <translation>Neviens stūris vai mala neko nedara, līdz jūs izvēlaties</translation>
         </message>
         <message>
             <source>Hot edges</source>
-            <translation type="unfinished" />
+            <translation>Aktīvās malas</translation>
         </message>
         <message>
             <source>Top edge</source>
-            <translation type="unfinished" />
+            <translation>Augšējā mala</translation>
         </message>
         <message>
             <source>Bottom edge</source>
-            <translation type="unfinished" />
+            <translation>Apakšējā mala</translation>
         </message>
         <message>
             <source>Left edge</source>
-            <translation type="unfinished" />
+            <translation>Kreisā mala</translation>
         </message>
         <message>
             <source>Right edge</source>
-            <translation type="unfinished" />
+            <translation>Labā mala</translation>
         </message>
         <message>
             <source>Push the pointer against the middle of the edge</source>
-            <translation type="unfinished" />
+            <translation>Spiediet rādītāju pret malas vidu</translation>
         </message>
         <message>
             <source>Hold</source>
-            <translation type="unfinished">Turēt</translation>
+            <translation>Turēt</translation>
         </message>
         <message>
             <source>%1, key to hold</source>
-            <translation type="unfinished">%1, turamais taustiņš</translation>
+            <translation>%1, turamais taustiņš</translation>
         </message>
     </context>
     <context>
@@ -19588,23 +19588,23 @@
         </message>
         <message>
             <source>5.1 surround</source>
-            <translation type="unfinished" />
+            <translation>5.1 telpiskā skaņa</translation>
         </message>
         <message>
             <source>7.1 surround</source>
-            <translation type="unfinished" />
+            <translation>7.1 telpiskā skaņa</translation>
         </message>
         <message>
             <source>Stereo</source>
-            <translation type="unfinished" />
+            <translation>Stereo</translation>
         </message>
         <message>
             <source>Speaker setup</source>
-            <translation type="unfinished" />
+            <translation>Skaļruņu iestatīšana</translation>
         </message>
         <message>
             <source>The speakers this output plays to. A home cinema receiver or a TV with surround can take 5.1 or 7.1.</source>
-            <translation type="unfinished" />
+            <translation>Skaļruņi, uz kuriem atskaņo šī izeja. Mājas kinozāles uztvērējs vai televizors ar telpisko skaņu var atskaņot 5.1 vai 7.1.</translation>
         </message>
     </context>
     <context>
@@ -20028,7 +20028,7 @@
         </message>
         <message>
             <source>Not on yet: the start-up menu could not be updated, so restarting won't finish it. Turn it off and on again to try again. What went wrong is in /var/log/wildos/32bit.log.</source>
-            <translation type="unfinished" />
+            <translation>Vēl nav ieslēgts: startēšanas izvēlni neizdevās atjaunināt, tāpēc restartēšana to nepabeigs. Izslēdziet un ieslēdziet to vēlreiz, lai mēģinātu vēlreiz. Kas nogāja greizi, skatiet /var/log/wildos/32bit.log.</translation>
         </message>
     </context>
     <context>
@@ -20825,15 +20825,15 @@
         </message>
         <message>
             <source>Start</source>
-            <translation type="unfinished" />
+            <translation>Sākums</translation>
         </message>
         <message>
             <source>Let me resize Start</source>
-            <translation type="unfinished" />
+            <translation>Ļaut mainīt izvēlnes Sākums izmēru</translation>
         </message>
         <message>
             <source>Drag Start's top or side edge to fit more pinned apps. Off, its edges stay put and Start keeps the size it has</source>
-            <translation type="unfinished" />
+            <translation>Velciet izvēlnes Sākums augšējo vai sānu malu, lai ietilpinātu vairāk piesprausto lietotņu. Kad izslēgts, malas paliek vietā un izvēlne Sākums saglabā savu izmēru</translation>
         </message>
     </context>
     <context>
@@ -21393,23 +21393,23 @@
         </message>
         <message>
             <source>Tap</source>
-            <translation type="unfinished" />
+            <translation>Pieskāriens</translation>
         </message>
         <message>
             <source>Opens quick settings. Works when tapping to click is on, and takes the place of the middle click</source>
-            <translation type="unfinished" />
+            <translation>Atver ātros iestatījumus. Darbojas, kad pieskārieni klikšķim ir ieslēgti, un aizstāj vidējo klikšķi</translation>
         </message>
         <message>
             <source>Opens notifications and the calendar</source>
-            <translation type="unfinished" />
+            <translation>Atver paziņojumus un kalendāru</translation>
         </message>
         <message>
             <source>Three-finger tap</source>
-            <translation type="unfinished" />
+            <translation>Trīs pirkstu pieskāriens</translation>
         </message>
         <message>
             <source>Four-finger tap</source>
-            <translation type="unfinished" />
+            <translation>Četru pirkstu pieskāriens</translation>
         </message>
     </context>
     <context>
@@ -22196,11 +22196,11 @@
         </message>
         <message>
             <source>Updates still install, but Wild OS won't restart for them between %1 and %2.</source>
-            <translation type="unfinished" />
+            <translation>Atjauninājumi joprojām tiek instalēti, bet Wild OS to dēļ netiks restartēta no %1 līdz %2.</translation>
         </message>
         <message>
             <source>Wild OS checks for updates every few hours and installs them in the background, at any time of day. Only the restart waits for you.</source>
-            <translation type="unfinished" />
+            <translation>Wild OS ik pēc dažām stundām pārbauda, vai ir atjauninājumi, un instalē tos fonā jebkurā diennakts laikā. Tikai restartēšana gaida jūs.</translation>
         </message>
     </context>
     <context>

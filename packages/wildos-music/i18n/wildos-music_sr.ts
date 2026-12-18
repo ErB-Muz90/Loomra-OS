@@ -636,6 +636,14 @@
             <source>New playlist</source>
             <translation>Нова плејлиста</translation>
         </message>
+        <message>
+            <source>Close navigation</source>
+            <translation>Затвори навигацију</translation>
+        </message>
+        <message>
+            <source>Open navigation</source>
+            <translation>Отвори навигацију</translation>
+        </message>
     </context>
     <context>
         <name>TrackHeader</name>

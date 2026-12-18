@@ -357,106 +357,106 @@
         <name>RunFile</name>
         <message>
             <source>%1 can't be read. It may belong to another account, or the drive it's on may be gone.</source>
-            <translation type="unfinished" />
+            <translation>%1 ஐப் படிக்க முடியவில்லை. அது வேறொரு கணக்கைச் சேர்ந்ததாக இருக்கலாம், அல்லது அது உள்ள இயக்ககம் இப்போது இல்லாமல் இருக்கலாம்.</translation>
         </message>
         <message>
             <source>%1 isn't a program or a script, so there's nothing to run.</source>
-            <translation type="unfinished" />
+            <translation>%1 ஒரு நிரலோ ஸ்கிரிப்டோ அல்ல, எனவே இயக்க எதுவும் இல்லை.</translation>
         </message>
         <message>
             <source>%1 is made for a different type of processor, so it can't run on this PC. Download the version marked x86_64 or amd64 instead.</source>
-            <translation type="unfinished">%1 வேறு வகைச் செயலிக்காக உருவாக்கப்பட்டது, எனவே இந்தக் கணினியில் இயங்காது. அதற்குப் பதிலாக x86_64 அல்லது amd64 எனக் குறிக்கப்பட்ட பதிப்பைப் பதிவிறக்கவும்.</translation>
+            <translation>%1 வேறு வகைச் செயலிக்காக உருவாக்கப்பட்டது, எனவே இந்தக் கணினியில் இயங்காது. அதற்குப் பதிலாக x86_64 அல்லது amd64 எனக் குறிக்கப்பட்ட பதிப்பைப் பதிவிறக்கவும்.</translation>
         </message>
         <message>
             <source>This PC is set up so programs can't run from your Home folder, as a security setting. Wild OS won't work round it. Install apps from the Store, or ask whoever manages this PC.</source>
-            <translation type="unfinished" />
+            <translation>பாதுகாப்பு அமைப்பாக, உங்கள் முகப்புக் கோப்புறையிலிருந்து நிரல்கள் இயங்க முடியாதபடி இந்தக் கணினி அமைக்கப்பட்டுள்ளது. Wild OS இதைத் தவிர்க்காது. Store இலிருந்து பயன்பாடுகளை நிறுவவும், அல்லது இந்தக் கணினியை நிர்வகிப்பவரிடம் கேட்கவும்.</translation>
         </message>
         <message>
             <source>Programs can't run from the drive %1 is on. Copy it to a folder in Home, such as Downloads, and open it from there.</source>
-            <translation type="unfinished" />
+            <translation>%1 உள்ள இயக்ககத்திலிருந்து நிரல்கள் இயங்க முடியாது. அதை பதிவிறக்கங்கள் போன்ற முகப்பில் உள்ள ஒரு கோப்புறைக்கு நகலெடுத்து, அங்கிருந்து திறக்கவும்.</translation>
         </message>
         <message>
             <source>%1 needs %2, which isn't on this PC.</source>
-            <translation type="unfinished" />
+            <translation>%1 க்கு %2 தேவை, அது இந்தக் கணினியில் இல்லை.</translation>
         </message>
         <message>
             <source>%1 can't run from here. Copy it to a folder in Home, such as Downloads, and try again.</source>
-            <translation type="unfinished">%1 இங்கிருந்து இயங்க முடியாது. அதை பதிவிறக்கங்கள் போன்ற முகப்பில் உள்ள ஒரு கோப்புறைக்கு நகலெடுத்து, மீண்டும் முயலவும்.</translation>
+            <translation>%1 இங்கிருந்து இயங்க முடியாது. அதை பதிவிறக்கங்கள் போன்ற முகப்பில் உள்ள ஒரு கோப்புறைக்கு நகலெடுத்து, மீண்டும் முயலவும்.</translation>
         </message>
         <message>
             <source>%1 didn't start.</source>
-            <translation type="unfinished" />
+            <translation>%1 தொடங்கவில்லை.</translation>
         </message>
         <message>
             <source>Finished. Press Enter to close this window.</source>
-            <translation type="unfinished" />
+            <translation>முடிந்தது. இந்தச் சாளரத்தை மூட Enter ஐ அழுத்தவும்.</translation>
         </message>
         <message>
             <source>It stopped with an error (code %1). Press Enter to close this window.</source>
-            <translation type="unfinished" />
+            <translation>இது ஒரு பிழையுடன் நின்றது (குறியீடு %1). இந்தச் சாளரத்தை மூட Enter ஐ அழுத்தவும்.</translation>
         </message>
         <message>
             <source>Terminal didn't open, so %1 can't run.</source>
-            <translation type="unfinished" />
+            <translation>Terminal திறக்கவில்லை, எனவே %1 இயங்க முடியாது.</translation>
         </message>
     </context>
     <context>
         <name>RunWindow</name>
         <message>
             <source>Do you want to run this file?</source>
-            <translation type="unfinished" />
+            <translation>இந்தக் கோப்பை இயக்க வேண்டுமா?</translation>
         </message>
         <message>
             <source>This file can't run</source>
-            <translation type="unfinished" />
+            <translation>இந்தக் கோப்பை இயக்க முடியாது</translation>
         </message>
         <message>
             <source>This is a Linux installer that didn't come from the Store, and nothing has checked it.</source>
-            <translation type="unfinished" />
+            <translation>இது Store இலிருந்து வராத ஒரு Linux நிறுவி, இதை யாரும் சரிபார்க்கவில்லை.</translation>
         </message>
         <message>
             <source>This is a script that didn't come from the Store, and nothing has checked it.</source>
-            <translation type="unfinished" />
+            <translation>இது Store இலிருந்து வராத ஒரு ஸ்கிரிப்ட், இதை யாரும் சரிபார்க்கவில்லை.</translation>
         </message>
         <message>
             <source>This is a Linux program that didn't come from the Store, and nothing has checked it.</source>
-            <translation type="unfinished" />
+            <translation>இது Store இலிருந்து வராத ஒரு Linux நிரல், இதை யாரும் சரிபார்க்கவில்லை.</translation>
         </message>
         <message>
             <source>Once it runs, it can open, change or delete anything in your account. Only run it if you trust where it came from.</source>
-            <translation type="unfinished" />
+            <translation>இயங்கத் தொடங்கியதும், உங்கள் கணக்கில் உள்ள எதையும் இது திறக்கவோ மாற்றவோ நீக்கவோ முடியும். இது எங்கிருந்து வந்தது என்பதை நம்பினால் மட்டுமே இயக்கவும்.</translation>
         </message>
         <message>
             <source>Downloaded from %1</source>
-            <translation type="unfinished" />
+            <translation>%1 இலிருந்து பதிவிறக்கப்பட்டது</translation>
         </message>
         <message>
             <source>Only run files you trust</source>
-            <translation type="unfinished" />
+            <translation>நீங்கள் நம்பும் கோப்புகளை மட்டுமே இயக்கவும்</translation>
         </message>
         <message>
             <source>Opens in Terminal</source>
-            <translation type="unfinished" />
+            <translation>Terminal இல் திறக்கும்</translation>
         </message>
         <message>
             <source>Runs as you</source>
-            <translation type="unfinished" />
+            <translation>உங்களாக இயங்கும்</translation>
         </message>
         <message>
             <source>Answer its questions there. A setup window, if it has one, opens on top.</source>
-            <translation type="unfinished" />
+            <translation>அங்கே அதன் கேள்விகளுக்குப் பதிலளிக்கவும். அதற்கு அமைவுச் சாளரம் இருந்தால், அது மேலே திறக்கும்.</translation>
         </message>
         <message>
             <source>With the same access to your files as you</source>
-            <translation type="unfinished" />
+            <translation>உங்கள் கோப்புகளுக்கு உங்களுக்குள்ள அதே அணுகலுடன்</translation>
         </message>
         <message>
             <source>Edit it instead</source>
-            <translation type="unfinished" />
+            <translation>பதிலாக அதைத் திருத்து</translation>
         </message>
         <message>
             <source>Run</source>
-            <translation type="unfinished" />
+            <translation>இயக்கு</translation>
         </message>
     </context>
 </TS>

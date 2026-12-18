@@ -3571,7 +3571,7 @@
         </message>
         <message>
             <source>The start-up menu could not be updated, so nothing changes at the next restart. What went wrong is in /var/log/wildos/32bit.log.</source>
-            <translation type="unfinished" />
+            <translation>Startmenyn kunde inte uppdateras, så inget ändras vid nästa omstart. Vad som gick fel finns i /var/log/wildos/32bit.log.</translation>
         </message>
     </context>
     <context>
@@ -3745,11 +3745,11 @@
         </message>
         <message>
             <source>Show seconds in the clock</source>
-            <translation type="unfinished">Visa sekunder i klockan</translation>
+            <translation>Visa sekunder i klockan</translation>
         </message>
         <message>
             <source>In the taskbar clock</source>
-            <translation type="unfinished" />
+            <translation>I aktivitetsfältets klocka</translation>
         </message>
     </context>
     <context>
@@ -4505,11 +4505,11 @@
         </message>
         <message>
             <source>Its driver is installed and starts after a restart.</source>
-            <translation type="unfinished" />
+            <translation>Dess drivrutin är installerad och startar efter en omstart.</translation>
         </message>
         <message>
             <source>Linux has no driver for it. Wild OS can download one, with the camera's own software from Apple.</source>
-            <translation type="unfinished" />
+            <translation>Linux har ingen drivrutin för den. Wild OS kan hämta en, tillsammans med kamerans egen programvara från Apple.</translation>
         </message>
     </context>
     <context>
@@ -4972,78 +4972,78 @@
         <name>FaceTimeCamera</name>
         <message>
             <source>Waiting for your password</source>
-            <translation type="unfinished">Väntar på ditt lösenord</translation>
+            <translation>Väntar på ditt lösenord</translation>
         </message>
         <message>
             <source>Nothing was changed because the password was not given.</source>
-            <translation type="unfinished" />
+            <translation>Inget ändrades eftersom lösenordet inte angavs.</translation>
         </message>
         <message>
             <source>The driver could not be set up on this PC, so nothing was changed.</source>
-            <translation type="unfinished">Drivrutinen kunde inte konfigureras på den här datorn, så inget ändrades.</translation>
+            <translation>Drivrutinen kunde inte konfigureras på den här datorn, så inget ändrades.</translation>
         </message>
         <message>
             <source>The camera's software could not be downloaded from Apple, so nothing was changed. Check the internet connection and try again.</source>
-            <translation type="unfinished" />
+            <translation>Kamerans programvara kunde inte hämtas från Apple, så inget ändrades. Kontrollera internetanslutningen och försök igen.</translation>
         </message>
         <message>
             <source>The driver could not be removed. Try again.</source>
-            <translation type="unfinished">Drivrutinen kunde inte tas bort. Försök igen.</translation>
+            <translation>Drivrutinen kunde inte tas bort. Försök igen.</translation>
         </message>
         <message>
             <source>The driver could not be downloaded. Check the internet connection and try again.</source>
-            <translation type="unfinished">Drivrutinen kunde inte hämtas. Kontrollera internetanslutningen och försök igen.</translation>
+            <translation>Drivrutinen kunde inte hämtas. Kontrollera internetanslutningen och försök igen.</translation>
         </message>
     </context>
     <context>
         <name>FaceTimeCameraCard</name>
         <message>
             <source>FaceTime HD camera</source>
-            <translation type="unfinished" />
+            <translation>FaceTime HD-kamera</translation>
         </message>
         <message>
             <source>This takes a minute or two.</source>
-            <translation type="unfinished">Det tar en eller två minuter.</translation>
+            <translation>Det tar en eller två minuter.</translation>
         </message>
         <message>
             <source>Try again</source>
-            <translation type="unfinished">Försök igen</translation>
+            <translation>Försök igen</translation>
         </message>
         <message>
             <source>One more step at the next restart</source>
-            <translation type="unfinished">Ytterligare ett steg vid nästa omstart</translation>
+            <translation>Ytterligare ett steg vid nästa omstart</translation>
         </message>
         <message>
             <source>Secure Boot is on, so your Mac needs to trust the key that signed the camera's driver. When it restarts, a blue screen appears before Wild OS. Press a key to continue, then choose Enroll MOK, Continue and Yes, type this code and press Enter, then choose Reboot.</source>
-            <translation type="unfinished" />
+            <translation>Säker start är på, så din Mac måste lita på nyckeln som signerade kamerans drivrutin. När den startar om visas en blå skärm före Wild OS. Tryck på en tangent för att fortsätta, välj sedan Enroll MOK, Continue och Yes, skriv den här koden och tryck på Retur, och välj sedan Reboot.</translation>
         </message>
         <message>
             <source>Nothing appears on screen as you type it. If the blue screen goes by, the camera stays off until the key is enrolled. Remove the driver and get it again from here for a new code.</source>
-            <translation type="unfinished" />
+            <translation>Inget visas på skärmen medan du skriver den. Om den blå skärmen försvinner förblir kameran av tills nyckeln har registrerats. Ta bort drivrutinen och hämta den igen härifrån för att få en ny kod.</translation>
         </message>
         <message>
             <source>Restart to finish</source>
-            <translation type="unfinished">Starta om för att slutföra</translation>
+            <translation>Starta om för att slutföra</translation>
         </message>
         <message>
             <source>The camera starts after the restart.</source>
-            <translation type="unfinished" />
+            <translation>Kameran startar efter omstarten.</translation>
         </message>
         <message>
             <source>Restart now</source>
-            <translation type="unfinished">Starta om nu</translation>
+            <translation>Starta om nu</translation>
         </message>
         <message>
             <source>Ready. Your apps can use the camera now.</source>
-            <translation type="unfinished" />
+            <translation>Klart. Dina appar kan använda kameran nu.</translation>
         </message>
         <message>
             <source>Driver installed, but the camera didn't start. Restart your Mac to try again.</source>
-            <translation type="unfinished" />
+            <translation>Drivrutinen är installerad, men kameran startade inte. Starta om din Mac för att försöka igen.</translation>
         </message>
         <message>
             <source>Remove driver</source>
-            <translation type="unfinished">Ta bort drivrutin</translation>
+            <translation>Ta bort drivrutin</translation>
         </message>
     </context>
     <context>
@@ -7140,11 +7140,11 @@
         </message>
         <message>
             <source>The package manager stopped before changing anything. Show details has what it said.</source>
-            <translation type="unfinished" />
+            <translation>Pakethanteraren stoppade innan något ändrades. Under Visa detaljer ser du vad den sa.</translation>
         </message>
         <message>
             <source>The package manager stopped before changing anything. It said: %1</source>
-            <translation type="unfinished" />
+            <translation>Pakethanteraren stoppade innan något ändrades. Den sa: %1</translation>
         </message>
     </context>
     <context>
@@ -10905,35 +10905,35 @@
         </message>
         <message>
             <source>Files and folders</source>
-            <translation type="unfinished">Filer och mappar</translation>
+            <translation>Filer och mappar</translation>
         </message>
         <message>
             <source>Click items as follows</source>
-            <translation type="unfinished" />
+            <translation>Klicka på objekt så här</translation>
         </message>
         <message>
             <source>For Files, the desktop and the open and save windows of every app</source>
-            <translation type="unfinished" />
+            <translation>För Filer, skrivbordet och fönstren för att öppna och spara i alla appar</translation>
         </message>
         <message>
             <source>Double-click to open an item</source>
-            <translation type="unfinished" />
+            <translation>Dubbelklicka för att öppna ett objekt</translation>
         </message>
         <message>
             <source>Single-click to open an item</source>
-            <translation type="unfinished" />
+            <translation>Enkelklicka för att öppna ett objekt</translation>
         </message>
         <message>
             <source>Underline icon titles</source>
-            <translation type="unfinished" />
+            <translation>Stryk under ikonrubriker</translation>
         </message>
         <message>
             <source>Only when I point at them</source>
-            <translation type="unfinished" />
+            <translation>Endast när jag pekar på dem</translation>
         </message>
         <message>
             <source>Always</source>
-            <translation type="unfinished">Alltid</translation>
+            <translation>Alltid</translation>
         </message>
     </context>
     <context>
@@ -11084,47 +11084,47 @@
         </message>
         <message>
             <source>Corners and edges do nothing while the app in front fills the screen</source>
-            <translation type="unfinished" />
+            <translation>Hörn och kanter gör ingenting medan appen längst fram fyller skärmen</translation>
         </message>
         <message>
             <source>How long the pointer rests in a corner, or pushes against an edge, before it acts</source>
-            <translation type="unfinished" />
+            <translation>Hur länge pekaren vilar i ett hörn, eller trycker mot en kant, innan något händer</translation>
         </message>
         <message>
             <source>Every corner and edge does nothing until you choose</source>
-            <translation type="unfinished" />
+            <translation>Inget hörn och ingen kant gör något förrän du väljer</translation>
         </message>
         <message>
             <source>Hot edges</source>
-            <translation type="unfinished" />
+            <translation>Aktiva kanter</translation>
         </message>
         <message>
             <source>Top edge</source>
-            <translation type="unfinished" />
+            <translation>Överkant</translation>
         </message>
         <message>
             <source>Bottom edge</source>
-            <translation type="unfinished" />
+            <translation>Nederkant</translation>
         </message>
         <message>
             <source>Left edge</source>
-            <translation type="unfinished" />
+            <translation>Vänster kant</translation>
         </message>
         <message>
             <source>Right edge</source>
-            <translation type="unfinished" />
+            <translation>Höger kant</translation>
         </message>
         <message>
             <source>Push the pointer against the middle of the edge</source>
-            <translation type="unfinished" />
+            <translation>Tryck pekaren mot mitten av kanten</translation>
         </message>
         <message>
             <source>Hold</source>
-            <translation type="unfinished">Håll</translation>
+            <translation>Håll ned</translation>
         </message>
         <message>
             <source>%1, key to hold</source>
-            <translation type="unfinished">%1, tangent att hålla</translation>
+            <translation>%1, tangent att hålla ned</translation>
         </message>
     </context>
     <context>
@@ -19575,23 +19575,23 @@
         </message>
         <message>
             <source>5.1 surround</source>
-            <translation type="unfinished" />
+            <translation>5.1 surround</translation>
         </message>
         <message>
             <source>7.1 surround</source>
-            <translation type="unfinished" />
+            <translation>7.1 surround</translation>
         </message>
         <message>
             <source>Stereo</source>
-            <translation type="unfinished" />
+            <translation>Stereo</translation>
         </message>
         <message>
             <source>Speaker setup</source>
-            <translation type="unfinished" />
+            <translation>Högtalarkonfiguration</translation>
         </message>
         <message>
             <source>The speakers this output plays to. A home cinema receiver or a TV with surround can take 5.1 or 7.1.</source>
-            <translation type="unfinished" />
+            <translation>Högtalarna som den här utgången spelar till. En hemmabioreceiver eller en tv med surround klarar 5.1 eller 7.1.</translation>
         </message>
     </context>
     <context>
@@ -20015,7 +20015,7 @@
         </message>
         <message>
             <source>Not on yet: the start-up menu could not be updated, so restarting won't finish it. Turn it off and on again to try again. What went wrong is in /var/log/wildos/32bit.log.</source>
-            <translation type="unfinished" />
+            <translation>Inte på än: startmenyn kunde inte uppdateras, så en omstart slutför det inte. Stäng av och slå på det igen för att försöka igen. Vad som gick fel finns i /var/log/wildos/32bit.log.</translation>
         </message>
     </context>
     <context>
@@ -20812,15 +20812,15 @@
         </message>
         <message>
             <source>Start</source>
-            <translation type="unfinished" />
+            <translation>Start</translation>
         </message>
         <message>
             <source>Let me resize Start</source>
-            <translation type="unfinished" />
+            <translation>Låt mig ändra storlek på Start</translation>
         </message>
         <message>
             <source>Drag Start's top or side edge to fit more pinned apps. Off, its edges stay put and Start keeps the size it has</source>
-            <translation type="unfinished" />
+            <translation>Dra i Starts över- eller sidokant för att få plats med fler fästa appar. När det är av ligger kanterna kvar och Start behåller sin storlek</translation>
         </message>
     </context>
     <context>
@@ -21380,23 +21380,23 @@
         </message>
         <message>
             <source>Tap</source>
-            <translation type="unfinished" />
+            <translation>Tryck</translation>
         </message>
         <message>
             <source>Opens quick settings. Works when tapping to click is on, and takes the place of the middle click</source>
-            <translation type="unfinished" />
+            <translation>Öppnar snabbinställningar. Fungerar när tryck för att klicka är på och ersätter mittenklicket</translation>
         </message>
         <message>
             <source>Opens notifications and the calendar</source>
-            <translation type="unfinished" />
+            <translation>Öppnar aviseringar och kalendern</translation>
         </message>
         <message>
             <source>Three-finger tap</source>
-            <translation type="unfinished" />
+            <translation>Tryck med tre fingrar</translation>
         </message>
         <message>
             <source>Four-finger tap</source>
-            <translation type="unfinished" />
+            <translation>Tryck med fyra fingrar</translation>
         </message>
     </context>
     <context>
@@ -22182,11 +22182,11 @@
         </message>
         <message>
             <source>Updates still install, but Wild OS won't restart for them between %1 and %2.</source>
-            <translation type="unfinished" />
+            <translation>Uppdateringar installeras fortfarande, men Wild OS startar inte om för dem mellan %1 och %2.</translation>
         </message>
         <message>
             <source>Wild OS checks for updates every few hours and installs them in the background, at any time of day. Only the restart waits for you.</source>
-            <translation type="unfinished" />
+            <translation>Wild OS söker efter uppdateringar med några timmars mellanrum och installerar dem i bakgrunden, när som helst på dygnet. Bara omstarten väntar på dig.</translation>
         </message>
     </context>
     <context>

@@ -1854,23 +1854,23 @@
         </message>
         <message>
             <source>Click items as follows</source>
-            <translation type="unfinished" />
+            <translation>Bấm vào mục như sau</translation>
         </message>
         <message>
             <source>Single-click to open an item (point to select)</source>
-            <translation type="unfinished" />
+            <translation>Bấm một lần để mở mục (trỏ để chọn)</translation>
         </message>
         <message>
             <source>Underline icon titles only when I point at them</source>
-            <translation type="unfinished" />
+            <translation>Chỉ gạch chân tiêu đề biểu tượng khi tôi trỏ vào</translation>
         </message>
         <message>
             <source>Always underline icon titles</source>
-            <translation type="unfinished" />
+            <translation>Luôn gạch chân tiêu đề biểu tượng</translation>
         </message>
         <message>
             <source>Double-click to open an item (single-click to select)</source>
-            <translation type="unfinished" />
+            <translation>Bấm đúp để mở mục (bấm một lần để chọn)</translation>
         </message>
     </context>
     <context>

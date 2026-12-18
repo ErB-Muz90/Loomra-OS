@@ -357,106 +357,106 @@
         <name>RunFile</name>
         <message>
             <source>%1 can't be read. It may belong to another account, or the drive it's on may be gone.</source>
-            <translation type="unfinished" />
+            <translation>%1 kan inte läsas. Den kanske tillhör ett annat konto, eller så finns enheten den ligger på inte längre.</translation>
         </message>
         <message>
             <source>%1 isn't a program or a script, so there's nothing to run.</source>
-            <translation type="unfinished" />
+            <translation>%1 är inte ett program eller ett skript, så det finns inget att köra.</translation>
         </message>
         <message>
             <source>%1 is made for a different type of processor, so it can't run on this PC. Download the version marked x86_64 or amd64 instead.</source>
-            <translation type="unfinished">%1 är gjord för en annan typ av processor, så den kan inte köras på den här datorn. Hämta versionen märkt x86_64 eller amd64 i stället.</translation>
+            <translation>%1 är gjord för en annan typ av processor, så den kan inte köras på den här datorn. Hämta versionen märkt x86_64 eller amd64 i stället.</translation>
         </message>
         <message>
             <source>This PC is set up so programs can't run from your Home folder, as a security setting. Wild OS won't work round it. Install apps from the Store, or ask whoever manages this PC.</source>
-            <translation type="unfinished" />
+            <translation>Den här datorn är inställd så att program inte kan köras från din personliga mapp, som en säkerhetsinställning. Wild OS kringgår inte det. Installera appar från Store eller fråga den som hanterar den här datorn.</translation>
         </message>
         <message>
             <source>Programs can't run from the drive %1 is on. Copy it to a folder in Home, such as Downloads, and open it from there.</source>
-            <translation type="unfinished" />
+            <translation>Program kan inte köras från enheten där %1 ligger. Kopiera den till en mapp i Personlig mapp, till exempel Hämtade filer, och öppna den därifrån.</translation>
         </message>
         <message>
             <source>%1 needs %2, which isn't on this PC.</source>
-            <translation type="unfinished" />
+            <translation>%1 behöver %2, som inte finns på den här datorn.</translation>
         </message>
         <message>
             <source>%1 can't run from here. Copy it to a folder in Home, such as Downloads, and try again.</source>
-            <translation type="unfinished">%1 kan inte köras härifrån. Kopiera den till en mapp i Personlig mapp, till exempel Hämtade filer, och försök igen.</translation>
+            <translation>%1 kan inte köras härifrån. Kopiera den till en mapp i Personlig mapp, till exempel Hämtade filer, och försök igen.</translation>
         </message>
         <message>
             <source>%1 didn't start.</source>
-            <translation type="unfinished" />
+            <translation>%1 startade inte.</translation>
         </message>
         <message>
             <source>Finished. Press Enter to close this window.</source>
-            <translation type="unfinished" />
+            <translation>Klart. Tryck på Retur för att stänga det här fönstret.</translation>
         </message>
         <message>
             <source>It stopped with an error (code %1). Press Enter to close this window.</source>
-            <translation type="unfinished" />
+            <translation>Det stoppades med ett fel (kod %1). Tryck på Retur för att stänga det här fönstret.</translation>
         </message>
         <message>
             <source>Terminal didn't open, so %1 can't run.</source>
-            <translation type="unfinished" />
+            <translation>Terminal öppnades inte, så %1 kan inte köras.</translation>
         </message>
     </context>
     <context>
         <name>RunWindow</name>
         <message>
             <source>Do you want to run this file?</source>
-            <translation type="unfinished" />
+            <translation>Vill du köra den här filen?</translation>
         </message>
         <message>
             <source>This file can't run</source>
-            <translation type="unfinished" />
+            <translation>Den här filen kan inte köras</translation>
         </message>
         <message>
             <source>This is a Linux installer that didn't come from the Store, and nothing has checked it.</source>
-            <translation type="unfinished" />
+            <translation>Det här är ett installationsprogram för Linux som inte kommer från Store, och ingenting har kontrollerat det.</translation>
         </message>
         <message>
             <source>This is a script that didn't come from the Store, and nothing has checked it.</source>
-            <translation type="unfinished" />
+            <translation>Det här är ett skript som inte kommer från Store, och ingenting har kontrollerat det.</translation>
         </message>
         <message>
             <source>This is a Linux program that didn't come from the Store, and nothing has checked it.</source>
-            <translation type="unfinished" />
+            <translation>Det här är ett Linux-program som inte kommer från Store, och ingenting har kontrollerat det.</translation>
         </message>
         <message>
             <source>Once it runs, it can open, change or delete anything in your account. Only run it if you trust where it came from.</source>
-            <translation type="unfinished" />
+            <translation>När det körs kan det öppna, ändra eller ta bort allt i ditt konto. Kör det bara om du litar på var det kommer ifrån.</translation>
         </message>
         <message>
             <source>Downloaded from %1</source>
-            <translation type="unfinished" />
+            <translation>Hämtad från %1</translation>
         </message>
         <message>
             <source>Only run files you trust</source>
-            <translation type="unfinished" />
+            <translation>Kör bara filer du litar på</translation>
         </message>
         <message>
             <source>Opens in Terminal</source>
-            <translation type="unfinished" />
+            <translation>Öppnas i Terminal</translation>
         </message>
         <message>
             <source>Runs as you</source>
-            <translation type="unfinished" />
+            <translation>Körs som du</translation>
         </message>
         <message>
             <source>Answer its questions there. A setup window, if it has one, opens on top.</source>
-            <translation type="unfinished" />
+            <translation>Svara på frågorna där. Ett installationsfönster, om det finns ett, öppnas ovanpå.</translation>
         </message>
         <message>
             <source>With the same access to your files as you</source>
-            <translation type="unfinished" />
+            <translation>Med samma åtkomst till dina filer som du</translation>
         </message>
         <message>
             <source>Edit it instead</source>
-            <translation type="unfinished" />
+            <translation>Redigera det i stället</translation>
         </message>
         <message>
             <source>Run</source>
-            <translation type="unfinished" />
+            <translation>Kör</translation>
         </message>
     </context>
 </TS>

@@ -3568,7 +3568,7 @@
         </message>
         <message>
             <source>The start-up menu could not be updated, so nothing changes at the next restart. What went wrong is in /var/log/wildos/32bit.log.</source>
-            <translation type="unfinished" />
+            <translation>Không thể cập nhật menu khởi động, nên lần khởi động lại tới sẽ không có gì thay đổi. Chi tiết lỗi có trong /var/log/wildos/32bit.log.</translation>
         </message>
     </context>
     <context>
@@ -3742,11 +3742,11 @@
         </message>
         <message>
             <source>Show seconds in the clock</source>
-            <translation type="unfinished">Hiện giây trên đồng hồ</translation>
+            <translation>Hiện giây trên đồng hồ</translation>
         </message>
         <message>
             <source>In the taskbar clock</source>
-            <translation type="unfinished" />
+            <translation>Trong đồng hồ trên thanh tác vụ</translation>
         </message>
     </context>
     <context>
@@ -4502,11 +4502,11 @@
         </message>
         <message>
             <source>Its driver is installed and starts after a restart.</source>
-            <translation type="unfinished" />
+            <translation>Trình điều khiển đã được cài đặt và sẽ chạy sau khi khởi động lại.</translation>
         </message>
         <message>
             <source>Linux has no driver for it. Wild OS can download one, with the camera's own software from Apple.</source>
-            <translation type="unfinished" />
+            <translation>Linux không có trình điều khiển cho thiết bị này. Wild OS có thể tải xuống một trình điều khiển, kèm phần mềm camera của chính Apple.</translation>
         </message>
     </context>
     <context>
@@ -4969,78 +4969,78 @@
         <name>FaceTimeCamera</name>
         <message>
             <source>Waiting for your password</source>
-            <translation type="unfinished">Đang chờ mật khẩu của bạn</translation>
+            <translation>Đang chờ mật khẩu của bạn</translation>
         </message>
         <message>
             <source>Nothing was changed because the password was not given.</source>
-            <translation type="unfinished">Chưa có gì thay đổi vì chưa nhập mật khẩu.</translation>
+            <translation>Chưa có gì thay đổi vì chưa nhập mật khẩu.</translation>
         </message>
         <message>
             <source>The driver could not be set up on this PC, so nothing was changed.</source>
-            <translation type="unfinished">Không thiết lập được trình điều khiển trên PC này, nên chưa có gì thay đổi.</translation>
+            <translation>Không thiết lập được trình điều khiển trên PC này, nên chưa có gì thay đổi.</translation>
         </message>
         <message>
             <source>The camera's software could not be downloaded from Apple, so nothing was changed. Check the internet connection and try again.</source>
-            <translation type="unfinished" />
+            <translation>Không tải được phần mềm camera từ Apple, nên không có gì thay đổi. Hãy kiểm tra kết nối internet rồi thử lại.</translation>
         </message>
         <message>
             <source>The driver could not be removed. Try again.</source>
-            <translation type="unfinished">Không xóa được trình điều khiển. Hãy thử lại.</translation>
+            <translation>Không xóa được trình điều khiển. Hãy thử lại.</translation>
         </message>
         <message>
             <source>The driver could not be downloaded. Check the internet connection and try again.</source>
-            <translation type="unfinished">Không tải xuống được trình điều khiển. Hãy kiểm tra kết nối internet rồi thử lại.</translation>
+            <translation>Không tải xuống được trình điều khiển. Hãy kiểm tra kết nối internet rồi thử lại.</translation>
         </message>
     </context>
     <context>
         <name>FaceTimeCameraCard</name>
         <message>
             <source>FaceTime HD camera</source>
-            <translation type="unfinished" />
+            <translation>Camera FaceTime HD</translation>
         </message>
         <message>
             <source>This takes a minute or two.</source>
-            <translation type="unfinished">Việc này mất khoảng một hai phút.</translation>
+            <translation>Việc này mất khoảng một hai phút.</translation>
         </message>
         <message>
             <source>Try again</source>
-            <translation type="unfinished">Thử lại</translation>
+            <translation>Thử lại</translation>
         </message>
         <message>
             <source>One more step at the next restart</source>
-            <translation type="unfinished">Còn một bước nữa ở lần khởi động lại tiếp theo</translation>
+            <translation>Còn một bước nữa ở lần khởi động lại tiếp theo</translation>
         </message>
         <message>
             <source>Secure Boot is on, so your Mac needs to trust the key that signed the camera's driver. When it restarts, a blue screen appears before Wild OS. Press a key to continue, then choose Enroll MOK, Continue and Yes, type this code and press Enter, then choose Reboot.</source>
-            <translation type="unfinished" />
+            <translation>Secure Boot đang bật, nên máy Mac của bạn cần tin cậy khóa đã ký trình điều khiển camera. Khi khởi động lại, một màn hình xanh xuất hiện trước Wild OS. Nhấn một phím để tiếp tục, rồi chọn Enroll MOK, Continue và Yes, nhập mã này và nhấn Enter, rồi chọn Reboot.</translation>
         </message>
         <message>
             <source>Nothing appears on screen as you type it. If the blue screen goes by, the camera stays off until the key is enrolled. Remove the driver and get it again from here for a new code.</source>
-            <translation type="unfinished" />
+            <translation>Không có gì hiện trên màn hình khi bạn nhập. Nếu màn hình xanh trôi qua, camera vẫn tắt cho đến khi khóa được đăng ký. Hãy gỡ trình điều khiển và lấy lại từ đây để nhận mã mới.</translation>
         </message>
         <message>
             <source>Restart to finish</source>
-            <translation type="unfinished">Khởi động lại để hoàn tất</translation>
+            <translation>Khởi động lại để hoàn tất</translation>
         </message>
         <message>
             <source>The camera starts after the restart.</source>
-            <translation type="unfinished" />
+            <translation>Camera sẽ chạy sau khi khởi động lại.</translation>
         </message>
         <message>
             <source>Restart now</source>
-            <translation type="unfinished">Khởi động lại ngay</translation>
+            <translation>Khởi động lại ngay</translation>
         </message>
         <message>
             <source>Ready. Your apps can use the camera now.</source>
-            <translation type="unfinished" />
+            <translation>Đã sẵn sàng. Các ứng dụng của bạn giờ có thể dùng camera.</translation>
         </message>
         <message>
             <source>Driver installed, but the camera didn't start. Restart your Mac to try again.</source>
-            <translation type="unfinished" />
+            <translation>Đã cài trình điều khiển, nhưng camera không khởi động. Hãy khởi động lại máy Mac để thử lại.</translation>
         </message>
         <message>
             <source>Remove driver</source>
-            <translation type="unfinished">Xóa trình điều khiển</translation>
+            <translation>Xóa trình điều khiển</translation>
         </message>
     </context>
     <context>
@@ -7136,11 +7136,11 @@
         </message>
         <message>
             <source>The package manager stopped before changing anything. Show details has what it said.</source>
-            <translation type="unfinished" />
+            <translation>Trình quản lý gói đã dừng trước khi thay đổi bất cứ thứ gì. Bấm Hiện chi tiết để xem thông báo của nó.</translation>
         </message>
         <message>
             <source>The package manager stopped before changing anything. It said: %1</source>
-            <translation type="unfinished" />
+            <translation>Trình quản lý gói đã dừng trước khi thay đổi bất cứ thứ gì. Thông báo: %1</translation>
         </message>
     </context>
     <context>
@@ -10897,35 +10897,35 @@
         </message>
         <message>
             <source>Files and folders</source>
-            <translation type="unfinished">Tệp và thư mục</translation>
+            <translation>Tệp và thư mục</translation>
         </message>
         <message>
             <source>Click items as follows</source>
-            <translation type="unfinished" />
+            <translation>Bấm vào mục như sau</translation>
         </message>
         <message>
             <source>For Files, the desktop and the open and save windows of every app</source>
-            <translation type="unfinished" />
+            <translation>Áp dụng cho Tệp, màn hình nền và cửa sổ mở và lưu của mọi ứng dụng</translation>
         </message>
         <message>
             <source>Double-click to open an item</source>
-            <translation type="unfinished" />
+            <translation>Bấm đúp để mở mục</translation>
         </message>
         <message>
             <source>Single-click to open an item</source>
-            <translation type="unfinished" />
+            <translation>Bấm một lần để mở mục</translation>
         </message>
         <message>
             <source>Underline icon titles</source>
-            <translation type="unfinished" />
+            <translation>Gạch chân tiêu đề biểu tượng</translation>
         </message>
         <message>
             <source>Only when I point at them</source>
-            <translation type="unfinished" />
+            <translation>Chỉ khi tôi trỏ vào</translation>
         </message>
         <message>
             <source>Always</source>
-            <translation type="unfinished">Luôn luôn</translation>
+            <translation>Luôn luôn</translation>
         </message>
     </context>
     <context>
@@ -11076,47 +11076,47 @@
         </message>
         <message>
             <source>Corners and edges do nothing while the app in front fills the screen</source>
-            <translation type="unfinished" />
+            <translation>Góc và cạnh không làm gì khi ứng dụng ở phía trước chiếm toàn màn hình</translation>
         </message>
         <message>
             <source>How long the pointer rests in a corner, or pushes against an edge, before it acts</source>
-            <translation type="unfinished" />
+            <translation>Thời gian con trỏ dừng ở một góc, hoặc đẩy vào một cạnh, trước khi thực hiện</translation>
         </message>
         <message>
             <source>Every corner and edge does nothing until you choose</source>
-            <translation type="unfinished" />
+            <translation>Mọi góc và cạnh đều không làm gì cho đến khi bạn chọn</translation>
         </message>
         <message>
             <source>Hot edges</source>
-            <translation type="unfinished" />
+            <translation>Cạnh nóng</translation>
         </message>
         <message>
             <source>Top edge</source>
-            <translation type="unfinished" />
+            <translation>Cạnh trên</translation>
         </message>
         <message>
             <source>Bottom edge</source>
-            <translation type="unfinished" />
+            <translation>Cạnh dưới</translation>
         </message>
         <message>
             <source>Left edge</source>
-            <translation type="unfinished" />
+            <translation>Cạnh trái</translation>
         </message>
         <message>
             <source>Right edge</source>
-            <translation type="unfinished" />
+            <translation>Cạnh phải</translation>
         </message>
         <message>
             <source>Push the pointer against the middle of the edge</source>
-            <translation type="unfinished" />
+            <translation>Đẩy con trỏ vào giữa cạnh</translation>
         </message>
         <message>
             <source>Hold</source>
-            <translation type="unfinished">Giữ</translation>
+            <translation>Giữ</translation>
         </message>
         <message>
             <source>%1, key to hold</source>
-            <translation type="unfinished">%1, phím cần giữ</translation>
+            <translation>%1, phím cần giữ</translation>
         </message>
     </context>
     <context>
@@ -19562,23 +19562,23 @@
         </message>
         <message>
             <source>5.1 surround</source>
-            <translation type="unfinished" />
+            <translation>Âm thanh vòm 5.1</translation>
         </message>
         <message>
             <source>7.1 surround</source>
-            <translation type="unfinished" />
+            <translation>Âm thanh vòm 7.1</translation>
         </message>
         <message>
             <source>Stereo</source>
-            <translation type="unfinished" />
+            <translation>Âm thanh nổi</translation>
         </message>
         <message>
             <source>Speaker setup</source>
-            <translation type="unfinished" />
+            <translation>Thiết lập loa</translation>
         </message>
         <message>
             <source>The speakers this output plays to. A home cinema receiver or a TV with surround can take 5.1 or 7.1.</source>
-            <translation type="unfinished" />
+            <translation>Loa mà đầu ra này phát tới. Bộ thu rạp hát tại gia hoặc TV có âm thanh vòm có thể dùng 5.1 hoặc 7.1.</translation>
         </message>
     </context>
     <context>
@@ -20002,7 +20002,7 @@
         </message>
         <message>
             <source>Not on yet: the start-up menu could not be updated, so restarting won't finish it. Turn it off and on again to try again. What went wrong is in /var/log/wildos/32bit.log.</source>
-            <translation type="unfinished" />
+            <translation>Chưa bật: không thể cập nhật menu khởi động, nên khởi động lại sẽ không hoàn tất. Hãy tắt rồi bật lại để thử lại. Chi tiết lỗi có trong /var/log/wildos/32bit.log.</translation>
         </message>
     </context>
     <context>
@@ -20799,15 +20799,15 @@
         </message>
         <message>
             <source>Start</source>
-            <translation type="unfinished">Bắt đầu</translation>
+            <translation>Bắt đầu</translation>
         </message>
         <message>
             <source>Let me resize Start</source>
-            <translation type="unfinished" />
+            <translation>Cho phép đổi kích thước Bắt đầu</translation>
         </message>
         <message>
             <source>Drag Start's top or side edge to fit more pinned apps. Off, its edges stay put and Start keeps the size it has</source>
-            <translation type="unfinished" />
+            <translation>Kéo cạnh trên hoặc cạnh bên của Bắt đầu để chứa thêm ứng dụng đã ghim. Khi tắt, các cạnh giữ nguyên và Bắt đầu giữ kích thước hiện tại</translation>
         </message>
     </context>
     <context>
@@ -21367,23 +21367,23 @@
         </message>
         <message>
             <source>Tap</source>
-            <translation type="unfinished" />
+            <translation>Chạm</translation>
         </message>
         <message>
             <source>Opens quick settings. Works when tapping to click is on, and takes the place of the middle click</source>
-            <translation type="unfinished" />
+            <translation>Mở cài đặt nhanh. Hoạt động khi bật chạm để bấm, và thay cho bấm chuột giữa</translation>
         </message>
         <message>
             <source>Opens notifications and the calendar</source>
-            <translation type="unfinished" />
+            <translation>Mở thông báo và lịch</translation>
         </message>
         <message>
             <source>Three-finger tap</source>
-            <translation type="unfinished" />
+            <translation>Chạm ba ngón tay</translation>
         </message>
         <message>
             <source>Four-finger tap</source>
-            <translation type="unfinished" />
+            <translation>Chạm bốn ngón tay</translation>
         </message>
     </context>
     <context>
@@ -22168,11 +22168,11 @@
         </message>
         <message>
             <source>Updates still install, but Wild OS won't restart for them between %1 and %2.</source>
-            <translation type="unfinished" />
+            <translation>Bản cập nhật vẫn được cài đặt, nhưng Wild OS sẽ không khởi động lại để cập nhật trong khoảng từ %1 đến %2.</translation>
         </message>
         <message>
             <source>Wild OS checks for updates every few hours and installs them in the background, at any time of day. Only the restart waits for you.</source>
-            <translation type="unfinished" />
+            <translation>Wild OS kiểm tra bản cập nhật vài giờ một lần và cài đặt trong nền, vào bất kỳ lúc nào trong ngày. Chỉ việc khởi động lại là chờ bạn.</translation>
         </message>
     </context>
     <context>

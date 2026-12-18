@@ -97,15 +97,15 @@
         </message>
         <message>
             <source>Wild OS couldn't check passwords just now. Select Yes to try again.</source>
-            <translation type="unfinished" />
+            <translation>Wild OS šiuo metu nepavyko patikrinti slaptažodžių. Pasirinkite Taip, kad bandytumėte dar kartą.</translation>
         </message>
         <message>
             <source>This request can't be approved any more, whatever the password. Select No, then try again in the app that asked.</source>
-            <translation type="unfinished" />
+            <translation>Šios užklausos nebegalima patvirtinti, kad ir koks būtų slaptažodis. Pasirinkite Ne, tada bandykite dar kartą programoje, kuri paprašė.</translation>
         </message>
         <message>
             <source>Wild OS couldn't check that password, so it wasn't counted as wrong. Try again.</source>
-            <translation type="unfinished" />
+            <translation>Wild OS nepavyko patikrinti šio slaptažodžio, todėl jis nebuvo laikomas neteisingu. Bandykite dar kartą.</translation>
         </message>
     </context>
     <context>

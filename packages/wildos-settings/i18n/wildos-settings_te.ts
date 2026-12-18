@@ -3571,7 +3571,7 @@
         </message>
         <message>
             <source>The start-up menu could not be updated, so nothing changes at the next restart. What went wrong is in /var/log/wildos/32bit.log.</source>
-            <translation type="unfinished" />
+            <translation>ప్రారంభ మెనూను నవీకరించలేకపోయాం, కాబట్టి తదుపరి పునఃప్రారంభంలో ఏదీ మారదు. ఏమి తప్పు జరిగిందో /var/log/wildos/32bit.logలో ఉంది.</translation>
         </message>
     </context>
     <context>
@@ -3745,11 +3745,11 @@
         </message>
         <message>
             <source>Show seconds in the clock</source>
-            <translation type="unfinished">గడియారంలో సెకన్లను చూపించు</translation>
+            <translation>గడియారంలో సెకన్లను చూపించు</translation>
         </message>
         <message>
             <source>In the taskbar clock</source>
-            <translation type="unfinished" />
+            <translation>టాస్క్‌బార్ గడియారంలో</translation>
         </message>
     </context>
     <context>
@@ -4505,11 +4505,11 @@
         </message>
         <message>
             <source>Its driver is installed and starts after a restart.</source>
-            <translation type="unfinished" />
+            <translation>దాని డ్రైవర్ ఇన్‌స్టాల్ చేయబడింది మరియు పునఃప్రారంభం తర్వాత ప్రారంభమవుతుంది.</translation>
         </message>
         <message>
             <source>Linux has no driver for it. Wild OS can download one, with the camera's own software from Apple.</source>
-            <translation type="unfinished" />
+            <translation>Linuxలో దీనికి డ్రైవర్ లేదు. Wild OS కెమెరా యొక్క సొంత సాఫ్ట్‌వేర్‌తో కలిపి Apple నుండి ఒక డ్రైవర్‌ను డౌన్‌లోడ్ చేయగలదు.</translation>
         </message>
     </context>
     <context>
@@ -4972,78 +4972,78 @@
         <name>FaceTimeCamera</name>
         <message>
             <source>Waiting for your password</source>
-            <translation type="unfinished">మీ పాస్‌వర్డ్ కోసం వేచి ఉంది</translation>
+            <translation>మీ పాస్‌వర్డ్ కోసం వేచి ఉంది</translation>
         </message>
         <message>
             <source>Nothing was changed because the password was not given.</source>
-            <translation type="unfinished">పాస్‌వర్డ్ ఇవ్వనందున ఏదీ మార్చబడలేదు.</translation>
+            <translation>పాస్‌వర్డ్ ఇవ్వనందున ఏదీ మార్చబడలేదు.</translation>
         </message>
         <message>
             <source>The driver could not be set up on this PC, so nothing was changed.</source>
-            <translation type="unfinished">ఈ PCలో డ్రైవర్‌ను సెటప్ చేయడం సాధ్యం కాలేదు, కాబట్టి ఏదీ మార్చబడలేదు.</translation>
+            <translation>ఈ PCలో డ్రైవర్‌ను సెటప్ చేయలేకపోయాం, కాబట్టి ఏదీ మార్చబడలేదు.</translation>
         </message>
         <message>
             <source>The camera's software could not be downloaded from Apple, so nothing was changed. Check the internet connection and try again.</source>
-            <translation type="unfinished" />
+            <translation>కెమెరా సాఫ్ట్‌వేర్‌ను Apple నుండి డౌన్‌లోడ్ చేయలేకపోయాం, కాబట్టి ఏదీ మార్చబడలేదు. ఇంటర్నెట్ కనెక్షన్‌ను తనిఖీ చేసి మళ్లీ ప్రయత్నించండి.</translation>
         </message>
         <message>
             <source>The driver could not be removed. Try again.</source>
-            <translation type="unfinished">డ్రైవర్‌ను తీసివేయడం సాధ్యం కాలేదు. మళ్ళీ ప్రయత్నించండి.</translation>
+            <translation>డ్రైవర్‌ను తీసివేయలేకపోయాం. మళ్లీ ప్రయత్నించండి.</translation>
         </message>
         <message>
             <source>The driver could not be downloaded. Check the internet connection and try again.</source>
-            <translation type="unfinished">డ్రైవర్‌ను డౌన్‌లోడ్ చేయడం సాధ్యం కాలేదు. ఇంటర్నెట్ కనెక్షన్‌ను తనిఖీ చేసి మళ్ళీ ప్రయత్నించండి.</translation>
+            <translation>డ్రైవర్‌ను డౌన్‌లోడ్ చేయలేకపోయాం. ఇంటర్నెట్ కనెక్షన్‌ను తనిఖీ చేసి మళ్లీ ప్రయత్నించండి.</translation>
         </message>
     </context>
     <context>
         <name>FaceTimeCameraCard</name>
         <message>
             <source>FaceTime HD camera</source>
-            <translation type="unfinished" />
+            <translation>FaceTime HD కెమెరా</translation>
         </message>
         <message>
             <source>This takes a minute or two.</source>
-            <translation type="unfinished">దీనికి ఒకటి లేదా రెండు నిమిషాలు పడుతుంది.</translation>
+            <translation>దీనికి ఒకటి రెండు నిమిషాలు పడుతుంది.</translation>
         </message>
         <message>
             <source>Try again</source>
-            <translation type="unfinished">మళ్లీ ప్రయత్నించు</translation>
+            <translation>మళ్లీ ప్రయత్నించు</translation>
         </message>
         <message>
             <source>One more step at the next restart</source>
-            <translation type="unfinished">తదుపరి పునఃప్రారంభంలో మరో దశ</translation>
+            <translation>తదుపరి పునఃప్రారంభంలో మరో దశ</translation>
         </message>
         <message>
             <source>Secure Boot is on, so your Mac needs to trust the key that signed the camera's driver. When it restarts, a blue screen appears before Wild OS. Press a key to continue, then choose Enroll MOK, Continue and Yes, type this code and press Enter, then choose Reboot.</source>
-            <translation type="unfinished" />
+            <translation>సెక్యూర్ బూట్ ఆన్‌లో ఉంది, కాబట్టి కెమెరా డ్రైవర్‌పై సంతకం చేసిన కీని మీ Mac విశ్వసించాలి. అది పునఃప్రారంభమైనప్పుడు, Wild OS కంటే ముందు ఒక నీలి స్క్రీన్ కనిపిస్తుంది. కొనసాగడానికి ఏదైనా కీని నొక్కండి, ఆపై Enroll MOK, Continue మరియు Yes ఎంచుకోండి, ఈ కోడ్‌ను టైప్ చేసి Enter నొక్కండి, ఆపై Reboot ఎంచుకోండి.</translation>
         </message>
         <message>
             <source>Nothing appears on screen as you type it. If the blue screen goes by, the camera stays off until the key is enrolled. Remove the driver and get it again from here for a new code.</source>
-            <translation type="unfinished" />
+            <translation>మీరు టైప్ చేస్తున్నప్పుడు స్క్రీన్‌పై ఏమీ కనిపించదు. నీలి స్క్రీన్ దాటిపోతే, కీ నమోదయ్యే వరకు కెమెరా ఆఫ్‌లోనే ఉంటుంది. కొత్త కోడ్ కోసం డ్రైవర్‌ను తీసివేసి, ఇక్కడి నుండి మళ్లీ పొందండి.</translation>
         </message>
         <message>
             <source>Restart to finish</source>
-            <translation type="unfinished">పూర్తి చేయడానికి పునఃప్రారంభించండి</translation>
+            <translation>పూర్తి చేయడానికి పునఃప్రారంభించండి</translation>
         </message>
         <message>
             <source>The camera starts after the restart.</source>
-            <translation type="unfinished" />
+            <translation>పునఃప్రారంభం తర్వాత కెమెరా ప్రారంభమవుతుంది.</translation>
         </message>
         <message>
             <source>Restart now</source>
-            <translation type="unfinished">ఇప్పుడే పునఃప్రారంభించండి</translation>
+            <translation>ఇప్పుడే పునఃప్రారంభించండి</translation>
         </message>
         <message>
             <source>Ready. Your apps can use the camera now.</source>
-            <translation type="unfinished" />
+            <translation>సిద్ధంగా ఉంది. మీ యాప్‌లు ఇప్పుడు కెమెరాను ఉపయోగించవచ్చు.</translation>
         </message>
         <message>
             <source>Driver installed, but the camera didn't start. Restart your Mac to try again.</source>
-            <translation type="unfinished" />
+            <translation>డ్రైవర్ ఇన్‌స్టాల్ అయింది, కానీ కెమెరా ప్రారంభం కాలేదు. మళ్లీ ప్రయత్నించడానికి మీ Macని పునఃప్రారంభించండి.</translation>
         </message>
         <message>
             <source>Remove driver</source>
-            <translation type="unfinished">డ్రైవర్‌ను తీసివేయి</translation>
+            <translation>డ్రైవర్‌ను తీసివేయి</translation>
         </message>
     </context>
     <context>
@@ -7140,11 +7140,11 @@
         </message>
         <message>
             <source>The package manager stopped before changing anything. Show details has what it said.</source>
-            <translation type="unfinished" />
+            <translation>ప్యాకేజీ మేనేజర్ ఏదీ మార్చక ముందే ఆగిపోయింది. అది ఏమి చెప్పిందో వివరాలను చూపించులో ఉంది.</translation>
         </message>
         <message>
             <source>The package manager stopped before changing anything. It said: %1</source>
-            <translation type="unfinished" />
+            <translation>ప్యాకేజీ మేనేజర్ ఏదీ మార్చక ముందే ఆగిపోయింది. అది చెప్పింది: %1</translation>
         </message>
     </context>
     <context>
@@ -10905,35 +10905,35 @@
         </message>
         <message>
             <source>Files and folders</source>
-            <translation type="unfinished">ఫైళ్లు మరియు ఫోల్డర్‌లు</translation>
+            <translation>ఫైల్‌లు మరియు ఫోల్డర్‌లు</translation>
         </message>
         <message>
             <source>Click items as follows</source>
-            <translation type="unfinished" />
+            <translation>అంశాలను ఈ విధంగా క్లిక్ చేయి</translation>
         </message>
         <message>
             <source>For Files, the desktop and the open and save windows of every app</source>
-            <translation type="unfinished" />
+            <translation>ఫైల్‌లు, డెస్క్‌టాప్ మరియు ప్రతి యాప్ యొక్క తెరువు, సేవ్ విండోల కోసం</translation>
         </message>
         <message>
             <source>Double-click to open an item</source>
-            <translation type="unfinished" />
+            <translation>అంశాన్ని తెరవడానికి డబుల్ క్లిక్</translation>
         </message>
         <message>
             <source>Single-click to open an item</source>
-            <translation type="unfinished" />
+            <translation>అంశాన్ని తెరవడానికి ఒకే క్లిక్</translation>
         </message>
         <message>
             <source>Underline icon titles</source>
-            <translation type="unfinished" />
+            <translation>ఐకాన్ శీర్షికలకు అండర్‌లైన్</translation>
         </message>
         <message>
             <source>Only when I point at them</source>
-            <translation type="unfinished" />
+            <translation>నేను పాయింట్ చేసినప్పుడు మాత్రమే</translation>
         </message>
         <message>
             <source>Always</source>
-            <translation type="unfinished">ఎల్లప్పుడూ</translation>
+            <translation>ఎల్లప్పుడూ</translation>
         </message>
     </context>
     <context>
@@ -11084,47 +11084,47 @@
         </message>
         <message>
             <source>Corners and edges do nothing while the app in front fills the screen</source>
-            <translation type="unfinished" />
+            <translation>ముందున్న యాప్ స్క్రీన్‌ను నింపినప్పుడు మూలలు మరియు అంచులు ఏమీ చేయవు</translation>
         </message>
         <message>
             <source>How long the pointer rests in a corner, or pushes against an edge, before it acts</source>
-            <translation type="unfinished" />
+            <translation>చర్య జరగడానికి ముందు పాయింటర్ ఒక మూలలో ఎంతసేపు ఉండాలి, లేదా ఒక అంచుపై ఎంతసేపు నెట్టాలి</translation>
         </message>
         <message>
             <source>Every corner and edge does nothing until you choose</source>
-            <translation type="unfinished" />
+            <translation>మీరు ఎంచుకునే వరకు ఏ మూల లేదా అంచు ఏమీ చేయదు</translation>
         </message>
         <message>
             <source>Hot edges</source>
-            <translation type="unfinished" />
+            <translation>హాట్ అంచులు</translation>
         </message>
         <message>
             <source>Top edge</source>
-            <translation type="unfinished" />
+            <translation>పై అంచు</translation>
         </message>
         <message>
             <source>Bottom edge</source>
-            <translation type="unfinished" />
+            <translation>దిగువ అంచు</translation>
         </message>
         <message>
             <source>Left edge</source>
-            <translation type="unfinished" />
+            <translation>ఎడమ అంచు</translation>
         </message>
         <message>
             <source>Right edge</source>
-            <translation type="unfinished" />
+            <translation>కుడి అంచు</translation>
         </message>
         <message>
             <source>Push the pointer against the middle of the edge</source>
-            <translation type="unfinished" />
+            <translation>పాయింటర్‌ను అంచు మధ్యభాగానికి నెట్టండి</translation>
         </message>
         <message>
             <source>Hold</source>
-            <translation type="unfinished">నొక్కి ఉంచు</translation>
+            <translation>నొక్కి ఉంచు</translation>
         </message>
         <message>
             <source>%1, key to hold</source>
-            <translation type="unfinished">%1, నొక్కి ఉంచాల్సిన కీ</translation>
+            <translation>%1, నొక్కి ఉంచాల్సిన కీ</translation>
         </message>
     </context>
     <context>
@@ -19575,23 +19575,23 @@
         </message>
         <message>
             <source>5.1 surround</source>
-            <translation type="unfinished" />
+            <translation>5.1 సరౌండ్</translation>
         </message>
         <message>
             <source>7.1 surround</source>
-            <translation type="unfinished" />
+            <translation>7.1 సరౌండ్</translation>
         </message>
         <message>
             <source>Stereo</source>
-            <translation type="unfinished" />
+            <translation>స్టీరియో</translation>
         </message>
         <message>
             <source>Speaker setup</source>
-            <translation type="unfinished" />
+            <translation>స్పీకర్ సెటప్</translation>
         </message>
         <message>
             <source>The speakers this output plays to. A home cinema receiver or a TV with surround can take 5.1 or 7.1.</source>
-            <translation type="unfinished" />
+            <translation>ఈ అవుట్‌పుట్ ప్లే అయ్యే స్పీకర్‌లు. హోమ్ థియేటర్ రిసీవర్ లేదా సరౌండ్ ఉన్న TV 5.1 లేదా 7.1ని తీసుకోగలదు.</translation>
         </message>
     </context>
     <context>
@@ -20015,7 +20015,7 @@
         </message>
         <message>
             <source>Not on yet: the start-up menu could not be updated, so restarting won't finish it. Turn it off and on again to try again. What went wrong is in /var/log/wildos/32bit.log.</source>
-            <translation type="unfinished" />
+            <translation>ఇంకా ఆన్ కాలేదు: ప్రారంభ మెనూను నవీకరించలేకపోయాం, కాబట్టి పునఃప్రారంభించినా ఇది పూర్తవదు. మళ్లీ ప్రయత్నించడానికి దీన్ని ఆఫ్ చేసి మళ్లీ ఆన్ చేయండి. ఏమి తప్పు జరిగిందో /var/log/wildos/32bit.logలో ఉంది.</translation>
         </message>
     </context>
     <context>
@@ -20812,15 +20812,15 @@
         </message>
         <message>
             <source>Start</source>
-            <translation type="unfinished">ప్రారంభించు</translation>
+            <translation>స్టార్ట్</translation>
         </message>
         <message>
             <source>Let me resize Start</source>
-            <translation type="unfinished" />
+            <translation>స్టార్ట్ పరిమాణాన్ని మార్చనివ్వు</translation>
         </message>
         <message>
             <source>Drag Start's top or side edge to fit more pinned apps. Off, its edges stay put and Start keeps the size it has</source>
-            <translation type="unfinished" />
+            <translation>మరిన్ని పిన్ చేసిన యాప్‌లు పట్టేలా స్టార్ట్ పై అంచును లేదా పక్క అంచును లాగండి. ఆఫ్‌లో ఉన్నప్పుడు, దాని అంచులు కదలవు, స్టార్ట్ ప్రస్తుత పరిమాణంలోనే ఉంటుంది</translation>
         </message>
     </context>
     <context>
@@ -21380,23 +21380,23 @@
         </message>
         <message>
             <source>Tap</source>
-            <translation type="unfinished" />
+            <translation>ట్యాప్</translation>
         </message>
         <message>
             <source>Opens quick settings. Works when tapping to click is on, and takes the place of the middle click</source>
-            <translation type="unfinished" />
+            <translation>త్వరిత సెట్టింగ్‌లను తెరుస్తుంది. క్లిక్ చేయడానికి ట్యాప్ చేయడం ఆన్‌లో ఉన్నప్పుడు పని చేస్తుంది, మరియు మధ్య క్లిక్ స్థానాన్ని తీసుకుంటుంది</translation>
         </message>
         <message>
             <source>Opens notifications and the calendar</source>
-            <translation type="unfinished" />
+            <translation>నోటిఫికేషన్‌లు మరియు క్యాలెండర్‌ను తెరుస్తుంది</translation>
         </message>
         <message>
             <source>Three-finger tap</source>
-            <translation type="unfinished" />
+            <translation>మూడు వేళ్ల ట్యాప్</translation>
         </message>
         <message>
             <source>Four-finger tap</source>
-            <translation type="unfinished" />
+            <translation>నాలుగు వేళ్ల ట్యాప్</translation>
         </message>
     </context>
     <context>
@@ -22182,11 +22182,11 @@
         </message>
         <message>
             <source>Updates still install, but Wild OS won't restart for them between %1 and %2.</source>
-            <translation type="unfinished" />
+            <translation>నవీకరణలు ఇప్పటికీ ఇన్‌స్టాల్ అవుతాయి, కానీ %1 మరియు %2 మధ్య వాటి కోసం Wild OS పునఃప్రారంభించదు.</translation>
         </message>
         <message>
             <source>Wild OS checks for updates every few hours and installs them in the background, at any time of day. Only the restart waits for you.</source>
-            <translation type="unfinished" />
+            <translation>Wild OS ప్రతి కొన్ని గంటలకు నవీకరణల కోసం తనిఖీ చేస్తుంది మరియు రోజులో ఏ సమయంలోనైనా వాటిని నేపథ్యంలో ఇన్‌స్టాల్ చేస్తుంది. పునఃప్రారంభం మాత్రమే మీ కోసం వేచి ఉంటుంది.</translation>
         </message>
     </context>
     <context>

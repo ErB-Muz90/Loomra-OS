@@ -357,106 +357,106 @@
         <name>RunFile</name>
         <message>
             <source>%1 can't be read. It may belong to another account, or the drive it's on may be gone.</source>
-            <translation type="unfinished" />
+            <translation>%1 を読み取れません。別のアカウントのファイルか、保存先のドライブがなくなった可能性があります。</translation>
         </message>
         <message>
             <source>%1 isn't a program or a script, so there's nothing to run.</source>
-            <translation type="unfinished" />
+            <translation>%1 はプログラムでもスクリプトでもないため、実行するものがありません。</translation>
         </message>
         <message>
             <source>%1 is made for a different type of processor, so it can't run on this PC. Download the version marked x86_64 or amd64 instead.</source>
-            <translation type="unfinished">%1 は別の種類のプロセッサ用に作られているため、この PC では実行できません。代わりに x86_64 または amd64 と書かれたバージョンをダウンロードしてください。</translation>
+            <translation>%1 は別の種類のプロセッサ用に作られているため、この PC では実行できません。代わりに x86_64 または amd64 と書かれたバージョンをダウンロードしてください。</translation>
         </message>
         <message>
             <source>This PC is set up so programs can't run from your Home folder, as a security setting. Wild OS won't work round it. Install apps from the Store, or ask whoever manages this PC.</source>
-            <translation type="unfinished" />
+            <translation>この PC は、セキュリティ設定によりホーム フォルダーからプログラムを実行できないようになっています。Wild OS はこの設定を回避しません。Store からアプリをインストールするか、この PC の管理者に問い合わせてください。</translation>
         </message>
         <message>
             <source>Programs can't run from the drive %1 is on. Copy it to a folder in Home, such as Downloads, and open it from there.</source>
-            <translation type="unfinished" />
+            <translation>%1 があるドライブからはプログラムを実行できません。ダウンロードなど、ホーム内のフォルダーにコピーしてから、そこで開いてください。</translation>
         </message>
         <message>
             <source>%1 needs %2, which isn't on this PC.</source>
-            <translation type="unfinished" />
+            <translation>%1 には %2 が必要ですが、この PC にはありません。</translation>
         </message>
         <message>
             <source>%1 can't run from here. Copy it to a folder in Home, such as Downloads, and try again.</source>
-            <translation type="unfinished">%1 はここからは実行できません。ダウンロードなど、ホーム内のフォルダーにコピーしてから、もう一度お試しください。</translation>
+            <translation>%1 はここからは実行できません。ダウンロードなど、ホーム内のフォルダーにコピーしてから、もう一度お試しください。</translation>
         </message>
         <message>
             <source>%1 didn't start.</source>
-            <translation type="unfinished" />
+            <translation>%1 を開始できませんでした。</translation>
         </message>
         <message>
             <source>Finished. Press Enter to close this window.</source>
-            <translation type="unfinished" />
+            <translation>完了しました。Enter キーを押すとこのウィンドウが閉じます。</translation>
         </message>
         <message>
             <source>It stopped with an error (code %1). Press Enter to close this window.</source>
-            <translation type="unfinished" />
+            <translation>エラーで停止しました (コード %1)。Enter キーを押すとこのウィンドウが閉じます。</translation>
         </message>
         <message>
             <source>Terminal didn't open, so %1 can't run.</source>
-            <translation type="unfinished" />
+            <translation>ターミナルが開かなかったため、%1 を実行できません。</translation>
         </message>
     </context>
     <context>
         <name>RunWindow</name>
         <message>
             <source>Do you want to run this file?</source>
-            <translation type="unfinished" />
+            <translation>このファイルを実行しますか?</translation>
         </message>
         <message>
             <source>This file can't run</source>
-            <translation type="unfinished" />
+            <translation>このファイルは実行できません</translation>
         </message>
         <message>
             <source>This is a Linux installer that didn't come from the Store, and nothing has checked it.</source>
-            <translation type="unfinished" />
+            <translation>これは Store から入手したものではない Linux インストーラーで、何のチェックも受けていません。</translation>
         </message>
         <message>
             <source>This is a script that didn't come from the Store, and nothing has checked it.</source>
-            <translation type="unfinished" />
+            <translation>これは Store から入手したものではないスクリプトで、何のチェックも受けていません。</translation>
         </message>
         <message>
             <source>This is a Linux program that didn't come from the Store, and nothing has checked it.</source>
-            <translation type="unfinished" />
+            <translation>これは Store から入手したものではない Linux プログラムで、何のチェックも受けていません。</translation>
         </message>
         <message>
             <source>Once it runs, it can open, change or delete anything in your account. Only run it if you trust where it came from.</source>
-            <translation type="unfinished" />
+            <translation>実行すると、アカウント内のあらゆるものを開いたり、変更したり、削除したりできます。入手元を信頼できる場合にのみ実行してください。</translation>
         </message>
         <message>
             <source>Downloaded from %1</source>
-            <translation type="unfinished" />
+            <translation>%1 からダウンロード</translation>
         </message>
         <message>
             <source>Only run files you trust</source>
-            <translation type="unfinished" />
+            <translation>信頼できるファイルのみを実行してください</translation>
         </message>
         <message>
             <source>Opens in Terminal</source>
-            <translation type="unfinished" />
+            <translation>ターミナルで開きます</translation>
         </message>
         <message>
             <source>Runs as you</source>
-            <translation type="unfinished" />
+            <translation>あなたとして実行されます</translation>
         </message>
         <message>
             <source>Answer its questions there. A setup window, if it has one, opens on top.</source>
-            <translation type="unfinished" />
+            <translation>質問にはターミナルで答えてください。セットアップ ウィンドウがある場合は、その上に開きます。</translation>
         </message>
         <message>
             <source>With the same access to your files as you</source>
-            <translation type="unfinished" />
+            <translation>あなたと同じようにファイルにアクセスできます</translation>
         </message>
         <message>
             <source>Edit it instead</source>
-            <translation type="unfinished" />
+            <translation>代わりに編集する</translation>
         </message>
         <message>
             <source>Run</source>
-            <translation type="unfinished" />
+            <translation>実行</translation>
         </message>
     </context>
 </TS>

@@ -1858,23 +1858,23 @@
         </message>
         <message>
             <source>Click items as follows</source>
-            <translation type="unfinished" />
+            <translation>Klikanie elementów w następujący sposób</translation>
         </message>
         <message>
             <source>Single-click to open an item (point to select)</source>
-            <translation type="unfinished" />
+            <translation>Jedno kliknięcie, aby otworzyć element (wskazanie, aby zaznaczyć)</translation>
         </message>
         <message>
             <source>Underline icon titles only when I point at them</source>
-            <translation type="unfinished" />
+            <translation>Podkreślaj tytuły ikon tylko po wskazaniu</translation>
         </message>
         <message>
             <source>Always underline icon titles</source>
-            <translation type="unfinished" />
+            <translation>Zawsze podkreślaj tytuły ikon</translation>
         </message>
         <message>
             <source>Double-click to open an item (single-click to select)</source>
-            <translation type="unfinished" />
+            <translation>Podwójne kliknięcie, aby otworzyć element (jedno kliknięcie, aby zaznaczyć)</translation>
         </message>
     </context>
     <context>

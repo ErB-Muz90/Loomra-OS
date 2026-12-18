@@ -1049,7 +1049,7 @@ Keep everything you do.</source>
         </message>
         <message>
             <source>Apps installed for everyone on this PC need the administrator password to update.</source>
-            <translation type="unfinished" />
+            <translation>இந்தக் கணினியில் அனைவருக்கும் நிறுவப்பட்ட பயன்பாடுகளைப் புதுப்பிக்க நிர்வாகி கடவுச்சொல் தேவை.</translation>
         </message>
     </context>
     <context>
@@ -2177,7 +2177,7 @@ Keep everything you do.</source>
         </message>
         <message>
             <source>From %1</source>
-            <translation type="unfinished">%1 இலிருந்து</translation>
+            <translation>%1 இலிருந்து</translation>
         </message>
     </context>
     <context>

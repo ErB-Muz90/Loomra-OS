@@ -938,7 +938,7 @@
         </message>
         <message>
             <source>Send / Receive</source>
-            <translation type="unfinished" />
+            <translation>Sūtīt/saņemt</translation>
         </message>
     </context>
     <context>
@@ -2827,27 +2827,27 @@
         <name>MailTray</name>
         <message>
             <source>Mail</source>
-            <translation type="unfinished">Pasts</translation>
+            <translation>Pasts</translation>
         </message>
         <message>
             <source>Open Mail</source>
-            <translation type="unfinished" />
+            <translation>Atvērt Pastu</translation>
         </message>
         <message>
             <source>Work offline</source>
-            <translation type="unfinished" />
+            <translation>Strādāt bezsaistē</translation>
         </message>
         <message>
             <source>Quit Mail</source>
-            <translation type="unfinished" />
+            <translation>Iziet no Pasta</translation>
         </message>
         <message>
             <source>Working offline</source>
-            <translation type="unfinished" />
+            <translation>Darbs bezsaistē</translation>
         </message>
         <message>
             <source>Checking for new mail</source>
-            <translation type="unfinished" />
+            <translation>Notiek jauna pasta pārbaude</translation>
         </message>
     </context>
     <context>
@@ -3394,23 +3394,23 @@ Pārvietot kontu uz augšu vai uz leju: Alt+Up, Alt+Down</translation>
         </message>
         <message>
             <source>You're working offline. Nothing connects until you go back online, and anything you send waits in the Outbox.</source>
-            <translation type="unfinished" />
+            <translation>Jūs strādājat bezsaistē. Nekas neveido savienojumu, kamēr neatgriezīsieties tiešsaistē, un viss, ko nosūtāt, gaida Izsūtnē.</translation>
         </message>
         <message>
             <source>Work online</source>
-            <translation type="unfinished" />
+            <translation>Strādāt tiešsaistē</translation>
         </message>
         <message>
             <source>Send / Receive</source>
-            <translation type="unfinished" />
+            <translation>Sūtīt/saņemt</translation>
         </message>
         <message>
             <source>Send and receive</source>
-            <translation type="unfinished" />
+            <translation>Sūtīt un saņemt</translation>
         </message>
         <message>
             <source>Check for new mail and send what is waiting in the Outbox</source>
-            <translation type="unfinished" />
+            <translation>Pārbaudīt jaunu pastu un nosūtīt to, kas gaida Izsūtnē</translation>
         </message>
     </context>
     <context>
@@ -4828,7 +4828,7 @@ tika izlasīts %4.</translation>
         </message>
         <message>
             <source>Send / Receive</source>
-            <translation type="unfinished" />
+            <translation>Sūtīt/saņemt</translation>
         </message>
     </context>
     <context>
@@ -6958,15 +6958,15 @@ tika izlasīts %4.</translation>
         <name>WorkOfflineButton</name>
         <message>
             <source>Work offline</source>
-            <translation type="unfinished" />
+            <translation>Strādāt bezsaistē</translation>
         </message>
         <message>
             <source>Working offline. Turn off to connect again.</source>
-            <translation type="unfinished" />
+            <translation>Darbs bezsaistē. Izslēdziet, lai atkal izveidotu savienojumu.</translation>
         </message>
         <message>
             <source>Stop Mail, Calendar, People and Tasks connecting until you turn this off</source>
-            <translation type="unfinished" />
+            <translation>Neļaut Pastam, Kalendāram, Cilvēkiem un Uzdevumiem veidot savienojumu, līdz to izslēgsiet</translation>
         </message>
     </context>
 </TS>

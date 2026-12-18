@@ -636,6 +636,14 @@
             <source>New playlist</source>
             <translation>Nový zoznam skladieb</translation>
         </message>
+        <message>
+            <source>Close navigation</source>
+            <translation>Zavrieť navigáciu</translation>
+        </message>
+        <message>
+            <source>Open navigation</source>
+            <translation>Otvoriť navigáciu</translation>
+        </message>
     </context>
     <context>
         <name>TrackHeader</name>

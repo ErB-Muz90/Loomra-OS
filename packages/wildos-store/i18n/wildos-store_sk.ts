@@ -1049,7 +1049,7 @@ Zachovajte všetko, čo robíte.</translation>
         </message>
         <message>
             <source>Apps installed for everyone on this PC need the administrator password to update.</source>
-            <translation type="unfinished" />
+            <translation>Aplikácie nainštalované pre všetkých na tomto počítači vyžadujú na aktualizáciu heslo správcu.</translation>
         </message>
     </context>
     <context>
@@ -2177,7 +2177,7 @@ Zachovajte všetko, čo robíte.</translation>
         </message>
         <message>
             <source>From %1</source>
-            <translation type="unfinished">Z %1</translation>
+            <translation>Z %1</translation>
         </message>
     </context>
     <context>

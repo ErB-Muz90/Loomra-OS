@@ -357,106 +357,106 @@
         <name>RunFile</name>
         <message>
             <source>%1 can't be read. It may belong to another account, or the drive it's on may be gone.</source>
-            <translation type="unfinished" />
+            <translation>%1ని చదవడం సాధ్యం కాదు. ఇది మరొక ఖాతాకు చెందినది కావచ్చు, లేదా ఇది ఉన్న డ్రైవ్ ఇప్పుడు లేకపోవచ్చు.</translation>
         </message>
         <message>
             <source>%1 isn't a program or a script, so there's nothing to run.</source>
-            <translation type="unfinished" />
+            <translation>%1 ప్రోగ్రామ్ కాదు, స్క్రిప్ట్ కూడా కాదు, కాబట్టి నడపడానికి ఏమీ లేదు.</translation>
         </message>
         <message>
             <source>%1 is made for a different type of processor, so it can't run on this PC. Download the version marked x86_64 or amd64 instead.</source>
-            <translation type="unfinished">%1 వేరే రకమైన ప్రాసెసర్ కోసం తయారు చేయబడింది, కాబట్టి ఇది ఈ PCలో నడవదు. బదులుగా x86_64 లేదా amd64 అని గుర్తించిన వెర్షన్‌ను డౌన్‌లోడ్ చేయండి.</translation>
+            <translation>%1 వేరే రకమైన ప్రాసెసర్ కోసం తయారు చేయబడింది, కాబట్టి ఇది ఈ PCలో నడవదు. బదులుగా x86_64 లేదా amd64 అని గుర్తించిన వెర్షన్‌ను డౌన్‌లోడ్ చేయండి.</translation>
         </message>
         <message>
             <source>This PC is set up so programs can't run from your Home folder, as a security setting. Wild OS won't work round it. Install apps from the Store, or ask whoever manages this PC.</source>
-            <translation type="unfinished" />
+            <translation>భద్రతా సెట్టింగ్‌గా, మీ హోమ్ ఫోల్డర్ నుండి ప్రోగ్రామ్‌లు నడవకుండా ఈ PC సెటప్ చేయబడింది. Wild OS దీన్ని దాటవేయదు. Store నుండి యాప్‌లను ఇన్‌స్టాల్ చేయండి, లేదా ఈ PCని నిర్వహించే వారిని అడగండి.</translation>
         </message>
         <message>
             <source>Programs can't run from the drive %1 is on. Copy it to a folder in Home, such as Downloads, and open it from there.</source>
-            <translation type="unfinished" />
+            <translation>%1 ఉన్న డ్రైవ్ నుండి ప్రోగ్రామ్‌లు నడవవు. దాన్ని డౌన్‌లోడ్‌లు వంటి హోమ్‌లోని ఫోల్డర్‌కు కాపీ చేసి, అక్కడి నుండి తెరవండి.</translation>
         </message>
         <message>
             <source>%1 needs %2, which isn't on this PC.</source>
-            <translation type="unfinished" />
+            <translation>%1కి %2 అవసరం, అది ఈ PCలో లేదు.</translation>
         </message>
         <message>
             <source>%1 can't run from here. Copy it to a folder in Home, such as Downloads, and try again.</source>
-            <translation type="unfinished">%1 ఇక్కడినుండి నడవదు. దాన్ని డౌన్‌లోడ్‌లు వంటి హోమ్‌లోని ఫోల్డర్‌కు కాపీ చేసి, మళ్లీ ప్రయత్నించండి.</translation>
+            <translation>%1 ఇక్కడినుండి నడవదు. దాన్ని డౌన్‌లోడ్‌లు వంటి హోమ్‌లోని ఫోల్డర్‌కు కాపీ చేసి, మళ్లీ ప్రయత్నించండి.</translation>
         </message>
         <message>
             <source>%1 didn't start.</source>
-            <translation type="unfinished" />
+            <translation>%1 ప్రారంభం కాలేదు.</translation>
         </message>
         <message>
             <source>Finished. Press Enter to close this window.</source>
-            <translation type="unfinished" />
+            <translation>పూర్తయింది. ఈ విండోను మూసివేయడానికి Enter నొక్కండి.</translation>
         </message>
         <message>
             <source>It stopped with an error (code %1). Press Enter to close this window.</source>
-            <translation type="unfinished" />
+            <translation>ఇది లోపంతో ఆగిపోయింది (కోడ్ %1). ఈ విండోను మూసివేయడానికి Enter నొక్కండి.</translation>
         </message>
         <message>
             <source>Terminal didn't open, so %1 can't run.</source>
-            <translation type="unfinished" />
+            <translation>Terminal తెరుచుకోలేదు, కాబట్టి %1 నడవదు.</translation>
         </message>
     </context>
     <context>
         <name>RunWindow</name>
         <message>
             <source>Do you want to run this file?</source>
-            <translation type="unfinished" />
+            <translation>మీరు ఈ ఫైల్‌ను నడపాలనుకుంటున్నారా?</translation>
         </message>
         <message>
             <source>This file can't run</source>
-            <translation type="unfinished" />
+            <translation>ఈ ఫైల్ నడవదు</translation>
         </message>
         <message>
             <source>This is a Linux installer that didn't come from the Store, and nothing has checked it.</source>
-            <translation type="unfinished" />
+            <translation>ఇది Store నుండి రాని Linux ఇన్‌స్టాలర్, దీన్ని ఎవరూ తనిఖీ చేయలేదు.</translation>
         </message>
         <message>
             <source>This is a script that didn't come from the Store, and nothing has checked it.</source>
-            <translation type="unfinished" />
+            <translation>ఇది Store నుండి రాని స్క్రిప్ట్, దీన్ని ఎవరూ తనిఖీ చేయలేదు.</translation>
         </message>
         <message>
             <source>This is a Linux program that didn't come from the Store, and nothing has checked it.</source>
-            <translation type="unfinished" />
+            <translation>ఇది Store నుండి రాని Linux ప్రోగ్రామ్, దీన్ని ఎవరూ తనిఖీ చేయలేదు.</translation>
         </message>
         <message>
             <source>Once it runs, it can open, change or delete anything in your account. Only run it if you trust where it came from.</source>
-            <translation type="unfinished" />
+            <translation>ఇది నడిచిన తర్వాత, మీ ఖాతాలోని దేనినైనా తెరవగలదు, మార్చగలదు లేదా తొలగించగలదు. ఇది ఎక్కడి నుండి వచ్చిందో మీరు నమ్మితేనే నడపండి.</translation>
         </message>
         <message>
             <source>Downloaded from %1</source>
-            <translation type="unfinished" />
+            <translation>%1 నుండి డౌన్‌లోడ్ చేయబడింది</translation>
         </message>
         <message>
             <source>Only run files you trust</source>
-            <translation type="unfinished" />
+            <translation>మీరు నమ్మే ఫైల్‌లను మాత్రమే నడపండి</translation>
         </message>
         <message>
             <source>Opens in Terminal</source>
-            <translation type="unfinished" />
+            <translation>Terminalలో తెరుచుకుంటుంది</translation>
         </message>
         <message>
             <source>Runs as you</source>
-            <translation type="unfinished" />
+            <translation>మీలాగే నడుస్తుంది</translation>
         </message>
         <message>
             <source>Answer its questions there. A setup window, if it has one, opens on top.</source>
-            <translation type="unfinished" />
+            <translation>అక్కడ దాని ప్రశ్నలకు సమాధానం ఇవ్వండి. దానికి సెటప్ విండో ఉంటే, అది పైన తెరుచుకుంటుంది.</translation>
         </message>
         <message>
             <source>With the same access to your files as you</source>
-            <translation type="unfinished" />
+            <translation>మీ ఫైల్‌లకు మీకున్నంత యాక్సెస్‌తో</translation>
         </message>
         <message>
             <source>Edit it instead</source>
-            <translation type="unfinished" />
+            <translation>బదులుగా దీన్ని సవరించు</translation>
         </message>
         <message>
             <source>Run</source>
-            <translation type="unfinished" />
+            <translation>నడుపు</translation>
         </message>
     </context>
 </TS>

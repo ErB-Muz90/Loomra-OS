@@ -636,6 +636,14 @@
             <source>New playlist</source>
             <translation>เพลย์ลิสต์ใหม่</translation>
         </message>
+        <message>
+            <source>Close navigation</source>
+            <translation>ปิดการนำทาง</translation>
+        </message>
+        <message>
+            <source>Open navigation</source>
+            <translation>เปิดการนำทาง</translation>
+        </message>
     </context>
     <context>
         <name>TrackHeader</name>

@@ -3568,7 +3568,7 @@
         </message>
         <message>
             <source>The start-up menu could not be updated, so nothing changes at the next restart. What went wrong is in /var/log/wildos/32bit.log.</source>
-            <translation type="unfinished" />
+            <translation>Menu permulaan tidak dapat dikemas kini, jadi tiada apa-apa yang berubah pada mula semula seterusnya. Butiran ralat ada dalam /var/log/wildos/32bit.log.</translation>
         </message>
     </context>
     <context>
@@ -3742,11 +3742,11 @@
         </message>
         <message>
             <source>Show seconds in the clock</source>
-            <translation type="unfinished">Tunjukkan saat pada jam</translation>
+            <translation>Tunjukkan saat pada jam</translation>
         </message>
         <message>
             <source>In the taskbar clock</source>
-            <translation type="unfinished" />
+            <translation>Pada jam bar tugas</translation>
         </message>
     </context>
     <context>
@@ -4502,11 +4502,11 @@
         </message>
         <message>
             <source>Its driver is installed and starts after a restart.</source>
-            <translation type="unfinished" />
+            <translation>Pemacunya dipasang dan bermula selepas mula semula.</translation>
         </message>
         <message>
             <source>Linux has no driver for it. Wild OS can download one, with the camera's own software from Apple.</source>
-            <translation type="unfinished" />
+            <translation>Linux tiada pemacu untuknya. Wild OS boleh memuat turun satu, bersama perisian kamera itu sendiri daripada Apple.</translation>
         </message>
     </context>
     <context>
@@ -4969,78 +4969,78 @@
         <name>FaceTimeCamera</name>
         <message>
             <source>Waiting for your password</source>
-            <translation type="unfinished">Menunggu kata laluan anda</translation>
+            <translation>Menunggu kata laluan anda</translation>
         </message>
         <message>
             <source>Nothing was changed because the password was not given.</source>
-            <translation type="unfinished">Tiada apa-apa diubah kerana kata laluan tidak diberikan.</translation>
+            <translation>Tiada apa-apa yang diubah kerana kata laluan tidak diberikan.</translation>
         </message>
         <message>
             <source>The driver could not be set up on this PC, so nothing was changed.</source>
-            <translation type="unfinished">Pemacu tidak dapat disediakan pada PC ini, jadi tiada apa-apa diubah.</translation>
+            <translation>Pemacu tidak dapat disediakan pada PC ini, jadi tiada apa-apa yang diubah.</translation>
         </message>
         <message>
             <source>The camera's software could not be downloaded from Apple, so nothing was changed. Check the internet connection and try again.</source>
-            <translation type="unfinished" />
+            <translation>Perisian kamera tidak dapat dimuat turun daripada Apple, jadi tiada apa-apa yang diubah. Semak sambungan internet dan cuba lagi.</translation>
         </message>
         <message>
             <source>The driver could not be removed. Try again.</source>
-            <translation type="unfinished">Pemacu tidak dapat dialih keluar. Cuba lagi.</translation>
+            <translation>Pemacu tidak dapat dialih keluar. Cuba lagi.</translation>
         </message>
         <message>
             <source>The driver could not be downloaded. Check the internet connection and try again.</source>
-            <translation type="unfinished">Pemacu tidak dapat dimuat turun. Semak sambungan internet dan cuba lagi.</translation>
+            <translation>Pemacu tidak dapat dimuat turun. Semak sambungan internet dan cuba lagi.</translation>
         </message>
     </context>
     <context>
         <name>FaceTimeCameraCard</name>
         <message>
             <source>FaceTime HD camera</source>
-            <translation type="unfinished" />
+            <translation>Kamera FaceTime HD</translation>
         </message>
         <message>
             <source>This takes a minute or two.</source>
-            <translation type="unfinished">Ini mengambil masa seminit dua.</translation>
+            <translation>Ini mengambil masa satu atau dua minit.</translation>
         </message>
         <message>
             <source>Try again</source>
-            <translation type="unfinished">Cuba lagi</translation>
+            <translation>Cuba lagi</translation>
         </message>
         <message>
             <source>One more step at the next restart</source>
-            <translation type="unfinished">Satu lagi langkah pada mula semula seterusnya</translation>
+            <translation>Satu langkah lagi pada mula semula seterusnya</translation>
         </message>
         <message>
             <source>Secure Boot is on, so your Mac needs to trust the key that signed the camera's driver. When it restarts, a blue screen appears before Wild OS. Press a key to continue, then choose Enroll MOK, Continue and Yes, type this code and press Enter, then choose Reboot.</source>
-            <translation type="unfinished" />
+            <translation>Secure Boot dihidupkan, jadi Mac anda perlu mempercayai kunci yang menandatangani pemacu kamera. Apabila ia dimulakan semula, skrin biru muncul sebelum Wild OS. Tekan sebarang kekunci untuk meneruskan, kemudian pilih Enroll MOK, Continue dan Yes, taip kod ini dan tekan Enter, kemudian pilih Reboot.</translation>
         </message>
         <message>
             <source>Nothing appears on screen as you type it. If the blue screen goes by, the camera stays off until the key is enrolled. Remove the driver and get it again from here for a new code.</source>
-            <translation type="unfinished" />
+            <translation>Tiada apa-apa yang muncul pada skrin semasa anda menaipnya. Jika skrin biru terlepas, kamera kekal mati sehingga kunci didaftarkan. Alih keluar pemacu dan dapatkannya semula dari sini untuk kod baharu.</translation>
         </message>
         <message>
             <source>Restart to finish</source>
-            <translation type="unfinished">Mulakan semula untuk selesai</translation>
+            <translation>Mulakan semula untuk selesai</translation>
         </message>
         <message>
             <source>The camera starts after the restart.</source>
-            <translation type="unfinished" />
+            <translation>Kamera bermula selepas mula semula.</translation>
         </message>
         <message>
             <source>Restart now</source>
-            <translation type="unfinished">Mulakan semula sekarang</translation>
+            <translation>Mulakan semula sekarang</translation>
         </message>
         <message>
             <source>Ready. Your apps can use the camera now.</source>
-            <translation type="unfinished" />
+            <translation>Sedia. Apl anda boleh menggunakan kamera sekarang.</translation>
         </message>
         <message>
             <source>Driver installed, but the camera didn't start. Restart your Mac to try again.</source>
-            <translation type="unfinished" />
+            <translation>Pemacu dipasang, tetapi kamera tidak bermula. Mulakan semula Mac anda untuk mencuba lagi.</translation>
         </message>
         <message>
             <source>Remove driver</source>
-            <translation type="unfinished">Alih keluar pemacu</translation>
+            <translation>Alih keluar pemacu</translation>
         </message>
     </context>
     <context>
@@ -7136,11 +7136,11 @@
         </message>
         <message>
             <source>The package manager stopped before changing anything. Show details has what it said.</source>
-            <translation type="unfinished" />
+            <translation>Pengurus pakej berhenti sebelum mengubah apa-apa. Tunjukkan butiran mengandungi apa yang dikatakannya.</translation>
         </message>
         <message>
             <source>The package manager stopped before changing anything. It said: %1</source>
-            <translation type="unfinished" />
+            <translation>Pengurus pakej berhenti sebelum mengubah apa-apa. Katanya: %1</translation>
         </message>
     </context>
     <context>
@@ -10897,35 +10897,35 @@
         </message>
         <message>
             <source>Files and folders</source>
-            <translation type="unfinished">Fail dan folder</translation>
+            <translation>Fail dan folder</translation>
         </message>
         <message>
             <source>Click items as follows</source>
-            <translation type="unfinished" />
+            <translation>Klik item seperti berikut</translation>
         </message>
         <message>
             <source>For Files, the desktop and the open and save windows of every app</source>
-            <translation type="unfinished" />
+            <translation>Untuk Fail, desktop dan tetingkap buka dan simpan bagi setiap apl</translation>
         </message>
         <message>
             <source>Double-click to open an item</source>
-            <translation type="unfinished" />
+            <translation>Dwiklik untuk membuka item</translation>
         </message>
         <message>
             <source>Single-click to open an item</source>
-            <translation type="unfinished" />
+            <translation>Klik sekali untuk membuka item</translation>
         </message>
         <message>
             <source>Underline icon titles</source>
-            <translation type="unfinished" />
+            <translation>Gariskan tajuk ikon</translation>
         </message>
         <message>
             <source>Only when I point at them</source>
-            <translation type="unfinished" />
+            <translation>Hanya apabila saya menuding padanya</translation>
         </message>
         <message>
             <source>Always</source>
-            <translation type="unfinished">Sentiasa</translation>
+            <translation>Sentiasa</translation>
         </message>
     </context>
     <context>
@@ -11076,47 +11076,47 @@
         </message>
         <message>
             <source>Corners and edges do nothing while the app in front fills the screen</source>
-            <translation type="unfinished" />
+            <translation>Sudut dan tepi tidak berbuat apa-apa semasa apl di hadapan memenuhi skrin</translation>
         </message>
         <message>
             <source>How long the pointer rests in a corner, or pushes against an edge, before it acts</source>
-            <translation type="unfinished" />
+            <translation>Berapa lama penuding berehat di sudut, atau menolak tepi, sebelum ia bertindak</translation>
         </message>
         <message>
             <source>Every corner and edge does nothing until you choose</source>
-            <translation type="unfinished" />
+            <translation>Setiap sudut dan tepi tidak berbuat apa-apa sehingga anda memilih</translation>
         </message>
         <message>
             <source>Hot edges</source>
-            <translation type="unfinished" />
+            <translation>Tepi panas</translation>
         </message>
         <message>
             <source>Top edge</source>
-            <translation type="unfinished" />
+            <translation>Tepi atas</translation>
         </message>
         <message>
             <source>Bottom edge</source>
-            <translation type="unfinished" />
+            <translation>Tepi bawah</translation>
         </message>
         <message>
             <source>Left edge</source>
-            <translation type="unfinished" />
+            <translation>Tepi kiri</translation>
         </message>
         <message>
             <source>Right edge</source>
-            <translation type="unfinished" />
+            <translation>Tepi kanan</translation>
         </message>
         <message>
             <source>Push the pointer against the middle of the edge</source>
-            <translation type="unfinished" />
+            <translation>Tolak penuding ke tengah tepi</translation>
         </message>
         <message>
             <source>Hold</source>
-            <translation type="unfinished">Tahan</translation>
+            <translation>Tahan</translation>
         </message>
         <message>
             <source>%1, key to hold</source>
-            <translation type="unfinished">%1, kekunci untuk ditahan</translation>
+            <translation>%1, kekunci untuk ditahan</translation>
         </message>
     </context>
     <context>
@@ -19562,23 +19562,23 @@
         </message>
         <message>
             <source>5.1 surround</source>
-            <translation type="unfinished" />
+            <translation>Surround 5.1</translation>
         </message>
         <message>
             <source>7.1 surround</source>
-            <translation type="unfinished" />
+            <translation>Surround 7.1</translation>
         </message>
         <message>
             <source>Stereo</source>
-            <translation type="unfinished" />
+            <translation>Stereo</translation>
         </message>
         <message>
             <source>Speaker setup</source>
-            <translation type="unfinished" />
+            <translation>Persediaan pembesar suara</translation>
         </message>
         <message>
             <source>The speakers this output plays to. A home cinema receiver or a TV with surround can take 5.1 or 7.1.</source>
-            <translation type="unfinished" />
+            <translation>Pembesar suara yang dimainkan oleh output ini. Penerima pawagam rumah atau TV dengan surround boleh menerima 5.1 atau 7.1.</translation>
         </message>
     </context>
     <context>
@@ -20002,7 +20002,7 @@
         </message>
         <message>
             <source>Not on yet: the start-up menu could not be updated, so restarting won't finish it. Turn it off and on again to try again. What went wrong is in /var/log/wildos/32bit.log.</source>
-            <translation type="unfinished" />
+            <translation>Belum hidup: menu permulaan tidak dapat dikemas kini, jadi memulakan semula tidak akan melengkapkannya. Matikan dan hidupkan semula untuk mencuba lagi. Butiran ralat ada dalam /var/log/wildos/32bit.log.</translation>
         </message>
     </context>
     <context>
@@ -20799,15 +20799,15 @@
         </message>
         <message>
             <source>Start</source>
-            <translation type="unfinished">Mula</translation>
+            <translation>Mula</translation>
         </message>
         <message>
             <source>Let me resize Start</source>
-            <translation type="unfinished" />
+            <translation>Benarkan saya mengubah saiz Mula</translation>
         </message>
         <message>
             <source>Drag Start's top or side edge to fit more pinned apps. Off, its edges stay put and Start keeps the size it has</source>
-            <translation type="unfinished" />
+            <translation>Seret tepi atas atau sisi Mula untuk memuatkan lebih banyak apl yang disematkan. Jika dimatikan, tepinya kekal dan Mula mengekalkan saiznya</translation>
         </message>
     </context>
     <context>
@@ -21367,23 +21367,23 @@
         </message>
         <message>
             <source>Tap</source>
-            <translation type="unfinished" />
+            <translation>Ketik</translation>
         </message>
         <message>
             <source>Opens quick settings. Works when tapping to click is on, and takes the place of the middle click</source>
-            <translation type="unfinished" />
+            <translation>Membuka tetapan pantas. Berfungsi apabila ketik untuk klik dihidupkan, dan menggantikan klik tengah</translation>
         </message>
         <message>
             <source>Opens notifications and the calendar</source>
-            <translation type="unfinished" />
+            <translation>Membuka pemberitahuan dan kalendar</translation>
         </message>
         <message>
             <source>Three-finger tap</source>
-            <translation type="unfinished" />
+            <translation>Ketik tiga jari</translation>
         </message>
         <message>
             <source>Four-finger tap</source>
-            <translation type="unfinished" />
+            <translation>Ketik empat jari</translation>
         </message>
     </context>
     <context>
@@ -22168,11 +22168,11 @@
         </message>
         <message>
             <source>Updates still install, but Wild OS won't restart for them between %1 and %2.</source>
-            <translation type="unfinished" />
+            <translation>Kemas kini masih dipasang, tetapi Wild OS tidak akan mula semula untuknya antara %1 dan %2.</translation>
         </message>
         <message>
             <source>Wild OS checks for updates every few hours and installs them in the background, at any time of day. Only the restart waits for you.</source>
-            <translation type="unfinished" />
+            <translation>Wild OS menyemak kemas kini setiap beberapa jam dan memasangnya di latar belakang, pada bila-bila masa. Hanya mula semula yang menunggu anda.</translation>
         </message>
     </context>
     <context>

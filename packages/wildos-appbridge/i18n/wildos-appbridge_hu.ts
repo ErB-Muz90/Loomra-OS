@@ -357,106 +357,106 @@
         <name>RunFile</name>
         <message>
             <source>%1 can't be read. It may belong to another account, or the drive it's on may be gone.</source>
-            <translation type="unfinished" />
+            <translation>A(z) %1 nem olvasható. Lehet, hogy egy másik fiókhoz tartozik, vagy a meghajtó, amelyen van, már nem érhető el.</translation>
         </message>
         <message>
             <source>%1 isn't a program or a script, so there's nothing to run.</source>
-            <translation type="unfinished" />
+            <translation>A(z) %1 nem program és nem parancsfájl, így nincs mit futtatni.</translation>
         </message>
         <message>
             <source>%1 is made for a different type of processor, so it can't run on this PC. Download the version marked x86_64 or amd64 instead.</source>
-            <translation type="unfinished">A(z) %1 másik típusú processzorra készült, ezért nem futtatható ezen a számítógépen. Töltse le inkább az x86_64 vagy amd64 jelölésű verziót.</translation>
+            <translation>A(z) %1 más típusú processzorhoz készült, ezért nem futhat ezen a számítógépen. Töltse le helyette az x86_64 vagy amd64 jelölésű verziót.</translation>
         </message>
         <message>
             <source>This PC is set up so programs can't run from your Home folder, as a security setting. Wild OS won't work round it. Install apps from the Store, or ask whoever manages this PC.</source>
-            <translation type="unfinished" />
+            <translation>Ezen a számítógépen biztonsági beállításként a programok nem futhatnak a Saját mappából. A Wild OS ezt nem kerüli meg. Telepítsen alkalmazásokat a Store-ból, vagy kérdezze meg azt, aki a számítógépet kezeli.</translation>
         </message>
         <message>
             <source>Programs can't run from the drive %1 is on. Copy it to a folder in Home, such as Downloads, and open it from there.</source>
-            <translation type="unfinished" />
+            <translation>Arról a meghajtóról, amelyen a(z) %1 található, nem futtathatók programok. Másolja a Saját mappa egyik mappájába, például a Letöltések mappába, és nyissa meg onnan.</translation>
         </message>
         <message>
             <source>%1 needs %2, which isn't on this PC.</source>
-            <translation type="unfinished" />
+            <translation>A(z) %1 működéséhez a következő szükséges, de nincs a számítógépen: %2</translation>
         </message>
         <message>
             <source>%1 can't run from here. Copy it to a folder in Home, such as Downloads, and try again.</source>
-            <translation type="unfinished">A(z) %1 innen nem futtatható. Másolja a Saját mappa egyik mappájába, például a Letöltések mappába, majd próbálja újra.</translation>
+            <translation>A(z) %1 innen nem futtatható. Másolja a Saját mappa egyik mappájába, például a Letöltések mappába, majd próbálja újra.</translation>
         </message>
         <message>
             <source>%1 didn't start.</source>
-            <translation type="unfinished" />
+            <translation>A(z) %1 nem indult el.</translation>
         </message>
         <message>
             <source>Finished. Press Enter to close this window.</source>
-            <translation type="unfinished" />
+            <translation>Kész. Az ablak bezárásához nyomja meg az Entert.</translation>
         </message>
         <message>
             <source>It stopped with an error (code %1). Press Enter to close this window.</source>
-            <translation type="unfinished" />
+            <translation>Hibával állt le (kód: %1). Az ablak bezárásához nyomja meg az Entert.</translation>
         </message>
         <message>
             <source>Terminal didn't open, so %1 can't run.</source>
-            <translation type="unfinished" />
+            <translation>A Terminal nem nyílt meg, ezért a(z) %1 nem futtatható.</translation>
         </message>
     </context>
     <context>
         <name>RunWindow</name>
         <message>
             <source>Do you want to run this file?</source>
-            <translation type="unfinished" />
+            <translation>Futtatja ezt a fájlt?</translation>
         </message>
         <message>
             <source>This file can't run</source>
-            <translation type="unfinished" />
+            <translation>Ez a fájl nem futtatható</translation>
         </message>
         <message>
             <source>This is a Linux installer that didn't come from the Store, and nothing has checked it.</source>
-            <translation type="unfinished" />
+            <translation>Ez egy Linux-telepítő, amely nem a Store-ból származik, és semmi sem ellenőrizte.</translation>
         </message>
         <message>
             <source>This is a script that didn't come from the Store, and nothing has checked it.</source>
-            <translation type="unfinished" />
+            <translation>Ez egy parancsfájl, amely nem a Store-ból származik, és semmi sem ellenőrizte.</translation>
         </message>
         <message>
             <source>This is a Linux program that didn't come from the Store, and nothing has checked it.</source>
-            <translation type="unfinished" />
+            <translation>Ez egy Linux-program, amely nem a Store-ból származik, és semmi sem ellenőrizte.</translation>
         </message>
         <message>
             <source>Once it runs, it can open, change or delete anything in your account. Only run it if you trust where it came from.</source>
-            <translation type="unfinished" />
+            <translation>Futás közben bármit megnyithat, módosíthat vagy törölhet a fiókjában. Csak akkor futtassa, ha megbízik a forrásában.</translation>
         </message>
         <message>
             <source>Downloaded from %1</source>
-            <translation type="unfinished" />
+            <translation>Letöltés helye: %1</translation>
         </message>
         <message>
             <source>Only run files you trust</source>
-            <translation type="unfinished" />
+            <translation>Csak megbízható fájlokat futtasson</translation>
         </message>
         <message>
             <source>Opens in Terminal</source>
-            <translation type="unfinished" />
+            <translation>A Terminalban nyílik meg</translation>
         </message>
         <message>
             <source>Runs as you</source>
-            <translation type="unfinished" />
+            <translation>Az Ön nevében fut</translation>
         </message>
         <message>
             <source>Answer its questions there. A setup window, if it has one, opens on top.</source>
-            <translation type="unfinished" />
+            <translation>Ott válaszoljon a kérdéseire. A telepítőablak, ha van, felül nyílik meg.</translation>
         </message>
         <message>
             <source>With the same access to your files as you</source>
-            <translation type="unfinished" />
+            <translation>Ugyanazzal a hozzáféréssel a fájljaihoz, mint Ön</translation>
         </message>
         <message>
             <source>Edit it instead</source>
-            <translation type="unfinished" />
+            <translation>Inkább szerkesztés</translation>
         </message>
         <message>
             <source>Run</source>
-            <translation type="unfinished" />
+            <translation>Futtatás</translation>
         </message>
     </context>
 </TS>

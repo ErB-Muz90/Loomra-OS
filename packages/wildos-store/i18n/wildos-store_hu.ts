@@ -1049,7 +1049,7 @@ Tartsa meg mindent, amit csinál.</translation>
         </message>
         <message>
             <source>Apps installed for everyone on this PC need the administrator password to update.</source>
-            <translation type="unfinished" />
+            <translation>A számítógépen mindenkinek telepített alkalmazások frissítéséhez rendszergazdai jelszó kell.</translation>
         </message>
     </context>
     <context>
@@ -2177,7 +2177,7 @@ Tartsa meg mindent, amit csinál.</translation>
         </message>
         <message>
             <source>From %1</source>
-            <translation type="unfinished">Forrás: %1</translation>
+            <translation>Forrás: %1</translation>
         </message>
     </context>
     <context>

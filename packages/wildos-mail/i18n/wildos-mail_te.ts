@@ -938,7 +938,7 @@
         </message>
         <message>
             <source>Send / Receive</source>
-            <translation type="unfinished" />
+            <translation>పంపు / స్వీకరించు</translation>
         </message>
     </context>
     <context>
@@ -2823,27 +2823,27 @@
         <name>MailTray</name>
         <message>
             <source>Mail</source>
-            <translation type="unfinished">మెయిల్</translation>
+            <translation>మెయిల్</translation>
         </message>
         <message>
             <source>Open Mail</source>
-            <translation type="unfinished" />
+            <translation>మెయిల్‌ను తెరువు</translation>
         </message>
         <message>
             <source>Work offline</source>
-            <translation type="unfinished" />
+            <translation>ఆఫ్‌లైన్‌లో పని చేయి</translation>
         </message>
         <message>
             <source>Quit Mail</source>
-            <translation type="unfinished" />
+            <translation>మెయిల్ నుండి నిష్క్రమించు</translation>
         </message>
         <message>
             <source>Working offline</source>
-            <translation type="unfinished" />
+            <translation>ఆఫ్‌లైన్‌లో పని చేస్తోంది</translation>
         </message>
         <message>
             <source>Checking for new mail</source>
-            <translation type="unfinished" />
+            <translation>కొత్త మెయిల్ కోసం తనిఖీ చేస్తోంది</translation>
         </message>
     </context>
     <context>
@@ -3390,23 +3390,23 @@ Move an account up or down: Alt+Up, Alt+Down</source>
         </message>
         <message>
             <source>You're working offline. Nothing connects until you go back online, and anything you send waits in the Outbox.</source>
-            <translation type="unfinished" />
+            <translation>మీరు ఆఫ్‌లైన్‌లో పని చేస్తున్నారు. మీరు తిరిగి ఆన్‌లైన్‌కి వెళ్లే వరకు ఏదీ కనెక్ట్ అవ్వదు, మరియు మీరు పంపేది అవుట్‌బాక్స్‌లో వేచి ఉంటుంది.</translation>
         </message>
         <message>
             <source>Work online</source>
-            <translation type="unfinished" />
+            <translation>ఆన్‌లైన్‌లో పని చేయి</translation>
         </message>
         <message>
             <source>Send / Receive</source>
-            <translation type="unfinished" />
+            <translation>పంపు / స్వీకరించు</translation>
         </message>
         <message>
             <source>Send and receive</source>
-            <translation type="unfinished" />
+            <translation>పంపు మరియు స్వీకరించు</translation>
         </message>
         <message>
             <source>Check for new mail and send what is waiting in the Outbox</source>
-            <translation type="unfinished" />
+            <translation>కొత్త మెయిల్ కోసం తనిఖీ చేసి, అవుట్‌బాక్స్‌లో వేచి ఉన్నవాటిని పంపు</translation>
         </message>
     </context>
     <context>
@@ -4822,7 +4822,7 @@ was read on %4.</source>
         </message>
         <message>
             <source>Send / Receive</source>
-            <translation type="unfinished" />
+            <translation>పంపు / స్వీకరించు</translation>
         </message>
     </context>
     <context>
@@ -6952,15 +6952,15 @@ was read on %4.</source>
         <name>WorkOfflineButton</name>
         <message>
             <source>Work offline</source>
-            <translation type="unfinished" />
+            <translation>ఆఫ్‌లైన్‌లో పని చేయి</translation>
         </message>
         <message>
             <source>Working offline. Turn off to connect again.</source>
-            <translation type="unfinished" />
+            <translation>ఆఫ్‌లైన్‌లో పని చేస్తోంది. మళ్లీ కనెక్ట్ అవ్వడానికి ఆఫ్ చేయండి.</translation>
         </message>
         <message>
             <source>Stop Mail, Calendar, People and Tasks connecting until you turn this off</source>
-            <translation type="unfinished" />
+            <translation>మీరు దీన్ని ఆఫ్ చేసే వరకు మెయిల్, క్యాలెండర్, వ్యక్తులు మరియు టాస్క్‌లు కనెక్ట్ అవ్వకుండా ఆపు</translation>
         </message>
     </context>
 </TS>

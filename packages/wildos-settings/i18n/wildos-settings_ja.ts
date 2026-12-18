@@ -3568,7 +3568,7 @@
         </message>
         <message>
             <source>The start-up menu could not be updated, so nothing changes at the next restart. What went wrong is in /var/log/wildos/32bit.log.</source>
-            <translation type="unfinished" />
+            <translation>起動メニューを更新できなかったため、次回の再起動では何も変わりません。問題の詳細は /var/log/wildos/32bit.log にあります。</translation>
         </message>
     </context>
     <context>
@@ -3742,11 +3742,11 @@
         </message>
         <message>
             <source>Show seconds in the clock</source>
-            <translation type="unfinished">時計に秒を表示する</translation>
+            <translation>時計に秒を表示する</translation>
         </message>
         <message>
             <source>In the taskbar clock</source>
-            <translation type="unfinished" />
+            <translation>タスクバーの時計に表示</translation>
         </message>
     </context>
     <context>
@@ -4502,11 +4502,11 @@
         </message>
         <message>
             <source>Its driver is installed and starts after a restart.</source>
-            <translation type="unfinished" />
+            <translation>ドライバーはインストール済みで、再起動後に開始されます。</translation>
         </message>
         <message>
             <source>Linux has no driver for it. Wild OS can download one, with the camera's own software from Apple.</source>
-            <translation type="unfinished" />
+            <translation>Linux にはこのデバイス用のドライバーがありません。Wild OS が、Apple 提供のカメラ専用ソフトウェアと一緒にダウンロードできます。</translation>
         </message>
     </context>
     <context>
@@ -4969,78 +4969,78 @@
         <name>FaceTimeCamera</name>
         <message>
             <source>Waiting for your password</source>
-            <translation type="unfinished">パスワードを待っています</translation>
+            <translation>パスワードを待っています</translation>
         </message>
         <message>
             <source>Nothing was changed because the password was not given.</source>
-            <translation type="unfinished" />
+            <translation>パスワードが入力されなかったため、何も変更されませんでした。</translation>
         </message>
         <message>
             <source>The driver could not be set up on this PC, so nothing was changed.</source>
-            <translation type="unfinished">ドライバーをこの PC に設定できなかったため、何も変更されませんでした。</translation>
+            <translation>ドライバーをこの PC に設定できなかったため、何も変更されませんでした。</translation>
         </message>
         <message>
             <source>The camera's software could not be downloaded from Apple, so nothing was changed. Check the internet connection and try again.</source>
-            <translation type="unfinished" />
+            <translation>カメラのソフトウェアを Apple からダウンロードできなかったため、何も変更されませんでした。インターネット接続を確認して、もう一度お試しください。</translation>
         </message>
         <message>
             <source>The driver could not be removed. Try again.</source>
-            <translation type="unfinished">ドライバーを削除できませんでした。もう一度お試しください。</translation>
+            <translation>ドライバーを削除できませんでした。もう一度お試しください。</translation>
         </message>
         <message>
             <source>The driver could not be downloaded. Check the internet connection and try again.</source>
-            <translation type="unfinished">ドライバーをダウンロードできませんでした。インターネット接続を確認して、もう一度お試しください。</translation>
+            <translation>ドライバーをダウンロードできませんでした。インターネット接続を確認して、もう一度お試しください。</translation>
         </message>
     </context>
     <context>
         <name>FaceTimeCameraCard</name>
         <message>
             <source>FaceTime HD camera</source>
-            <translation type="unfinished" />
+            <translation>FaceTime HD カメラ</translation>
         </message>
         <message>
             <source>This takes a minute or two.</source>
-            <translation type="unfinished">1、2 分かかります。</translation>
+            <translation>1、2 分かかります。</translation>
         </message>
         <message>
             <source>Try again</source>
-            <translation type="unfinished">再試行</translation>
+            <translation>再試行</translation>
         </message>
         <message>
             <source>One more step at the next restart</source>
-            <translation type="unfinished">次回の再起動時にもう 1 手順あります</translation>
+            <translation>次回の再起動時にもう 1 手順あります</translation>
         </message>
         <message>
             <source>Secure Boot is on, so your Mac needs to trust the key that signed the camera's driver. When it restarts, a blue screen appears before Wild OS. Press a key to continue, then choose Enroll MOK, Continue and Yes, type this code and press Enter, then choose Reboot.</source>
-            <translation type="unfinished" />
+            <translation>セキュア ブートがオンのため、カメラのドライバーに署名したキーを Mac が信頼する必要があります。再起動すると、Wild OS の前に青い画面が表示されます。いずれかのキーを押して続行し、[Enroll MOK]、[Continue]、[Yes] を選び、このコードを入力して Enter キーを押してから、[Reboot] を選んでください。</translation>
         </message>
         <message>
             <source>Nothing appears on screen as you type it. If the blue screen goes by, the camera stays off until the key is enrolled. Remove the driver and get it again from here for a new code.</source>
-            <translation type="unfinished" />
+            <translation>入力しても画面には何も表示されません。青い画面を通り過ぎてしまった場合、キーが登録されるまでカメラはオフのままです。新しいコードを取得するには、ドライバーを削除してから、ここでもう一度入手してください。</translation>
         </message>
         <message>
             <source>Restart to finish</source>
-            <translation type="unfinished">再起動して完了</translation>
+            <translation>再起動して完了</translation>
         </message>
         <message>
             <source>The camera starts after the restart.</source>
-            <translation type="unfinished" />
+            <translation>カメラは再起動後に使えるようになります。</translation>
         </message>
         <message>
             <source>Restart now</source>
-            <translation type="unfinished">今すぐ再起動</translation>
+            <translation>今すぐ再起動</translation>
         </message>
         <message>
             <source>Ready. Your apps can use the camera now.</source>
-            <translation type="unfinished" />
+            <translation>準備ができました。アプリでカメラを使用できます。</translation>
         </message>
         <message>
             <source>Driver installed, but the camera didn't start. Restart your Mac to try again.</source>
-            <translation type="unfinished" />
+            <translation>ドライバーはインストールされましたが、カメラが開始されませんでした。Mac を再起動して、もう一度お試しください。</translation>
         </message>
         <message>
             <source>Remove driver</source>
-            <translation type="unfinished">ドライバーを削除</translation>
+            <translation>ドライバーを削除</translation>
         </message>
     </context>
     <context>
@@ -7136,11 +7136,11 @@
         </message>
         <message>
             <source>The package manager stopped before changing anything. Show details has what it said.</source>
-            <translation type="unfinished" />
+            <translation>パッケージ マネージャーは何も変更する前に停止しました。メッセージは [詳細を表示] で確認できます。</translation>
         </message>
         <message>
             <source>The package manager stopped before changing anything. It said: %1</source>
-            <translation type="unfinished" />
+            <translation>パッケージ マネージャーは何も変更する前に停止しました。メッセージ: %1</translation>
         </message>
     </context>
     <context>
@@ -10897,35 +10897,35 @@
         </message>
         <message>
             <source>Files and folders</source>
-            <translation type="unfinished">ファイルとフォルダー</translation>
+            <translation>ファイルとフォルダー</translation>
         </message>
         <message>
             <source>Click items as follows</source>
-            <translation type="unfinished" />
+            <translation>クリック方法</translation>
         </message>
         <message>
             <source>For Files, the desktop and the open and save windows of every app</source>
-            <translation type="unfinished" />
+            <translation>ファイル、デスクトップ、すべてのアプリの [開く] と [保存] ウィンドウに適用されます</translation>
         </message>
         <message>
             <source>Double-click to open an item</source>
-            <translation type="unfinished" />
+            <translation>ダブルクリックで開く</translation>
         </message>
         <message>
             <source>Single-click to open an item</source>
-            <translation type="unfinished" />
+            <translation>シングルクリックで開く</translation>
         </message>
         <message>
             <source>Underline icon titles</source>
-            <translation type="unfinished" />
+            <translation>アイコンのタイトルに下線を付ける</translation>
         </message>
         <message>
             <source>Only when I point at them</source>
-            <translation type="unfinished" />
+            <translation>ポイントしたときのみ</translation>
         </message>
         <message>
             <source>Always</source>
-            <translation type="unfinished">常に</translation>
+            <translation>常に</translation>
         </message>
     </context>
     <context>
@@ -11076,47 +11076,47 @@
         </message>
         <message>
             <source>Corners and edges do nothing while the app in front fills the screen</source>
-            <translation type="unfinished" />
+            <translation>前面のアプリが全画面表示のときは、隅と端は何もしません</translation>
         </message>
         <message>
             <source>How long the pointer rests in a corner, or pushes against an edge, before it acts</source>
-            <translation type="unfinished" />
+            <translation>ポインターが隅にとどまるか、端に押し当てられてから動作するまでの時間</translation>
         </message>
         <message>
             <source>Every corner and edge does nothing until you choose</source>
-            <translation type="unfinished" />
+            <translation>選択するまで、どの隅と端も何もしません</translation>
         </message>
         <message>
             <source>Hot edges</source>
-            <translation type="unfinished" />
+            <translation>ホット エッジ</translation>
         </message>
         <message>
             <source>Top edge</source>
-            <translation type="unfinished" />
+            <translation>上端</translation>
         </message>
         <message>
             <source>Bottom edge</source>
-            <translation type="unfinished" />
+            <translation>下端</translation>
         </message>
         <message>
             <source>Left edge</source>
-            <translation type="unfinished" />
+            <translation>左端</translation>
         </message>
         <message>
             <source>Right edge</source>
-            <translation type="unfinished" />
+            <translation>右端</translation>
         </message>
         <message>
             <source>Push the pointer against the middle of the edge</source>
-            <translation type="unfinished" />
+            <translation>ポインターを端の中央に押し当てます</translation>
         </message>
         <message>
             <source>Hold</source>
-            <translation type="unfinished">押したまま</translation>
+            <translation>押したまま</translation>
         </message>
         <message>
             <source>%1, key to hold</source>
-            <translation type="unfinished">%1、押したままにするキー</translation>
+            <translation>%1、押したままにするキー</translation>
         </message>
     </context>
     <context>
@@ -19562,23 +19562,23 @@
         </message>
         <message>
             <source>5.1 surround</source>
-            <translation type="unfinished" />
+            <translation>5.1 サラウンド</translation>
         </message>
         <message>
             <source>7.1 surround</source>
-            <translation type="unfinished" />
+            <translation>7.1 サラウンド</translation>
         </message>
         <message>
             <source>Stereo</source>
-            <translation type="unfinished" />
+            <translation>ステレオ</translation>
         </message>
         <message>
             <source>Speaker setup</source>
-            <translation type="unfinished" />
+            <translation>スピーカーのセットアップ</translation>
         </message>
         <message>
             <source>The speakers this output plays to. A home cinema receiver or a TV with surround can take 5.1 or 7.1.</source>
-            <translation type="unfinished" />
+            <translation>この出力で音を再生するスピーカーです。ホーム シアター レシーバーやサラウンド対応のテレビでは 5.1 または 7.1 を使用できます。</translation>
         </message>
     </context>
     <context>
@@ -20002,7 +20002,7 @@
         </message>
         <message>
             <source>Not on yet: the start-up menu could not be updated, so restarting won't finish it. Turn it off and on again to try again. What went wrong is in /var/log/wildos/32bit.log.</source>
-            <translation type="unfinished" />
+            <translation>まだオンになっていません: 起動メニューを更新できなかったため、再起動しても完了しません。もう一度試すには、オフにしてから再度オンにしてください。問題の詳細は /var/log/wildos/32bit.log にあります。</translation>
         </message>
     </context>
     <context>
@@ -20799,15 +20799,15 @@
         </message>
         <message>
             <source>Start</source>
-            <translation type="unfinished">開始</translation>
+            <translation>スタート</translation>
         </message>
         <message>
             <source>Let me resize Start</source>
-            <translation type="unfinished" />
+            <translation>スタートのサイズ変更を許可する</translation>
         </message>
         <message>
             <source>Drag Start's top or side edge to fit more pinned apps. Off, its edges stay put and Start keeps the size it has</source>
-            <translation type="unfinished" />
+            <translation>スタートの上端または横の端をドラッグして、ピン留めしたアプリをもっと表示できます。オフにすると、端は固定され、スタートは今のサイズのままです</translation>
         </message>
     </context>
     <context>
@@ -21367,23 +21367,23 @@
         </message>
         <message>
             <source>Tap</source>
-            <translation type="unfinished" />
+            <translation>タップ</translation>
         </message>
         <message>
             <source>Opens quick settings. Works when tapping to click is on, and takes the place of the middle click</source>
-            <translation type="unfinished" />
+            <translation>クイック設定を開きます。タップしてクリックがオンのときに使え、中央クリックの代わりになります</translation>
         </message>
         <message>
             <source>Opens notifications and the calendar</source>
-            <translation type="unfinished" />
+            <translation>通知とカレンダーを開きます</translation>
         </message>
         <message>
             <source>Three-finger tap</source>
-            <translation type="unfinished" />
+            <translation>3 本指でタップ</translation>
         </message>
         <message>
             <source>Four-finger tap</source>
-            <translation type="unfinished" />
+            <translation>4 本指でタップ</translation>
         </message>
     </context>
     <context>
@@ -22168,11 +22168,11 @@
         </message>
         <message>
             <source>Updates still install, but Wild OS won't restart for them between %1 and %2.</source>
-            <translation type="unfinished" />
+            <translation>更新プログラムのインストールは続きますが、%1 から %2 の間、Wild OS は更新のために再起動しません。</translation>
         </message>
         <message>
             <source>Wild OS checks for updates every few hours and installs them in the background, at any time of day. Only the restart waits for you.</source>
-            <translation type="unfinished" />
+            <translation>Wild OS は数時間ごとに更新プログラムを確認し、時間帯にかかわらずバックグラウンドでインストールします。再起動だけはあなたを待ちます。</translation>
         </message>
     </context>
     <context>

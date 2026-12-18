@@ -1049,7 +1049,7 @@ Keep everything you do.</source>
         </message>
         <message>
             <source>Apps installed for everyone on this PC need the administrator password to update.</source>
-            <translation type="unfinished" />
+            <translation>แอปที่ติดตั้งไว้สำหรับทุกคนในพีซีนี้ต้องใช้รหัสผ่านผู้ดูแลระบบเพื่ออัปเดต</translation>
         </message>
     </context>
     <context>
@@ -2177,7 +2177,7 @@ Keep everything you do.</source>
         </message>
         <message>
             <source>From %1</source>
-            <translation type="unfinished">จาก %1</translation>
+            <translation>จาก %1</translation>
         </message>
     </context>
     <context>

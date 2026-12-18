@@ -1920,6 +1920,14 @@
             <source>Settings</source>
             <translation>Asetukset</translation>
         </message>
+        <message>
+            <source>Close navigation</source>
+            <translation>Sulje navigointi</translation>
+        </message>
+        <message>
+            <source>Open navigation</source>
+            <translation>Avaa navigointi</translation>
+        </message>
     </context>
     <context>
         <name>SignInDialog</name>

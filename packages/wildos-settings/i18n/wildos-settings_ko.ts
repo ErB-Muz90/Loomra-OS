@@ -3568,7 +3568,7 @@
         </message>
         <message>
             <source>The start-up menu could not be updated, so nothing changes at the next restart. What went wrong is in /var/log/wildos/32bit.log.</source>
-            <translation type="unfinished" />
+            <translation>부팅 메뉴를 업데이트할 수 없어서 다음에 다시 시작할 때 아무것도 바뀌지 않습니다. 문제 내용은 /var/log/wildos/32bit.log에 있습니다.</translation>
         </message>
     </context>
     <context>
@@ -3742,11 +3742,11 @@
         </message>
         <message>
             <source>Show seconds in the clock</source>
-            <translation type="unfinished">시계에 초 표시</translation>
+            <translation>시계에 초 표시</translation>
         </message>
         <message>
             <source>In the taskbar clock</source>
-            <translation type="unfinished" />
+            <translation>작업 표시줄 시계에 표시</translation>
         </message>
     </context>
     <context>
@@ -4502,11 +4502,11 @@
         </message>
         <message>
             <source>Its driver is installed and starts after a restart.</source>
-            <translation type="unfinished" />
+            <translation>드라이버가 설치되었으며 다시 시작한 후에 시작됩니다.</translation>
         </message>
         <message>
             <source>Linux has no driver for it. Wild OS can download one, with the camera's own software from Apple.</source>
-            <translation type="unfinished" />
+            <translation>Linux에는 이 장치용 드라이버가 없습니다. Wild OS에서 Apple의 카메라 전용 소프트웨어와 함께 드라이버를 다운로드할 수 있습니다.</translation>
         </message>
     </context>
     <context>
@@ -4969,78 +4969,78 @@
         <name>FaceTimeCamera</name>
         <message>
             <source>Waiting for your password</source>
-            <translation type="unfinished">암호를 기다리는 중</translation>
+            <translation>암호를 기다리는 중</translation>
         </message>
         <message>
             <source>Nothing was changed because the password was not given.</source>
-            <translation type="unfinished" />
+            <translation>암호를 입력하지 않아서 변경된 내용이 없습니다.</translation>
         </message>
         <message>
             <source>The driver could not be set up on this PC, so nothing was changed.</source>
-            <translation type="unfinished">이 PC에서 드라이버를 설정할 수 없어서 변경된 내용이 없습니다.</translation>
+            <translation>이 PC에서 드라이버를 설정할 수 없어서 변경된 내용이 없습니다.</translation>
         </message>
         <message>
             <source>The camera's software could not be downloaded from Apple, so nothing was changed. Check the internet connection and try again.</source>
-            <translation type="unfinished" />
+            <translation>Apple에서 카메라 소프트웨어를 다운로드할 수 없어서 아무것도 변경되지 않았습니다. 인터넷 연결을 확인한 후 다시 시도하세요.</translation>
         </message>
         <message>
             <source>The driver could not be removed. Try again.</source>
-            <translation type="unfinished">드라이버를 제거할 수 없습니다. 다시 시도하세요.</translation>
+            <translation>드라이버를 제거할 수 없습니다. 다시 시도하세요.</translation>
         </message>
         <message>
             <source>The driver could not be downloaded. Check the internet connection and try again.</source>
-            <translation type="unfinished">드라이버를 다운로드할 수 없습니다. 인터넷 연결을 확인한 후 다시 시도하세요.</translation>
+            <translation>드라이버를 다운로드할 수 없습니다. 인터넷 연결을 확인한 후 다시 시도하세요.</translation>
         </message>
     </context>
     <context>
         <name>FaceTimeCameraCard</name>
         <message>
             <source>FaceTime HD camera</source>
-            <translation type="unfinished" />
+            <translation>FaceTime HD 카메라</translation>
         </message>
         <message>
             <source>This takes a minute or two.</source>
-            <translation type="unfinished">1~2분 정도 걸립니다.</translation>
+            <translation>1~2분 정도 걸립니다.</translation>
         </message>
         <message>
             <source>Try again</source>
-            <translation type="unfinished">다시 시도</translation>
+            <translation>다시 시도</translation>
         </message>
         <message>
             <source>One more step at the next restart</source>
-            <translation type="unfinished">다시 시작할 때 한 단계 더 필요합니다</translation>
+            <translation>다시 시작할 때 한 단계 더 필요합니다</translation>
         </message>
         <message>
             <source>Secure Boot is on, so your Mac needs to trust the key that signed the camera's driver. When it restarts, a blue screen appears before Wild OS. Press a key to continue, then choose Enroll MOK, Continue and Yes, type this code and press Enter, then choose Reboot.</source>
-            <translation type="unfinished" />
+            <translation>보안 부팅이 켜져 있어서 Mac에서 카메라 드라이버에 서명한 키를 신뢰해야 합니다. 다시 시작하면 Wild OS보다 먼저 파란 화면이 나타납니다. 아무 키나 눌러 계속한 다음 Enroll MOK, Continue, Yes를 차례로 선택하고 이 코드를 입력한 후 Enter 키를 누르고 Reboot를 선택하세요.</translation>
         </message>
         <message>
             <source>Nothing appears on screen as you type it. If the blue screen goes by, the camera stays off until the key is enrolled. Remove the driver and get it again from here for a new code.</source>
-            <translation type="unfinished" />
+            <translation>입력해도 화면에는 아무것도 표시되지 않습니다. 파란 화면을 놓치면 키를 등록할 때까지 카메라가 꺼진 상태로 유지됩니다. 새 코드를 받으려면 드라이버를 제거한 후 여기에서 다시 받으세요.</translation>
         </message>
         <message>
             <source>Restart to finish</source>
-            <translation type="unfinished">다시 시작하여 완료</translation>
+            <translation>다시 시작하여 완료</translation>
         </message>
         <message>
             <source>The camera starts after the restart.</source>
-            <translation type="unfinished" />
+            <translation>카메라는 다시 시작한 후에 켜집니다.</translation>
         </message>
         <message>
             <source>Restart now</source>
-            <translation type="unfinished">지금 다시 시작</translation>
+            <translation>지금 다시 시작</translation>
         </message>
         <message>
             <source>Ready. Your apps can use the camera now.</source>
-            <translation type="unfinished" />
+            <translation>준비되었습니다. 이제 앱에서 카메라를 사용할 수 있습니다.</translation>
         </message>
         <message>
             <source>Driver installed, but the camera didn't start. Restart your Mac to try again.</source>
-            <translation type="unfinished" />
+            <translation>드라이버가 설치되었지만 카메라가 시작되지 않았습니다. Mac을 다시 시작한 후 다시 시도하세요.</translation>
         </message>
         <message>
             <source>Remove driver</source>
-            <translation type="unfinished">드라이버 제거</translation>
+            <translation>드라이버 제거</translation>
         </message>
     </context>
     <context>
@@ -7136,11 +7136,11 @@
         </message>
         <message>
             <source>The package manager stopped before changing anything. Show details has what it said.</source>
-            <translation type="unfinished" />
+            <translation>패키지 관리자가 아무것도 변경하기 전에 중지되었습니다. 세부 정보 표시에서 내용을 확인할 수 있습니다.</translation>
         </message>
         <message>
             <source>The package manager stopped before changing anything. It said: %1</source>
-            <translation type="unfinished" />
+            <translation>패키지 관리자가 아무것도 변경하기 전에 중지되었습니다. 내용: %1</translation>
         </message>
     </context>
     <context>
@@ -10897,35 +10897,35 @@
         </message>
         <message>
             <source>Files and folders</source>
-            <translation type="unfinished">파일 및 폴더</translation>
+            <translation>파일 및 폴더</translation>
         </message>
         <message>
             <source>Click items as follows</source>
-            <translation type="unfinished" />
+            <translation>다음과 같이 항목 클릭</translation>
         </message>
         <message>
             <source>For Files, the desktop and the open and save windows of every app</source>
-            <translation type="unfinished" />
+            <translation>파일, 바탕 화면, 모든 앱의 열기 및 저장 창에 적용됩니다</translation>
         </message>
         <message>
             <source>Double-click to open an item</source>
-            <translation type="unfinished" />
+            <translation>두 번 클릭해서 항목 열기</translation>
         </message>
         <message>
             <source>Single-click to open an item</source>
-            <translation type="unfinished" />
+            <translation>한 번 클릭해서 항목 열기</translation>
         </message>
         <message>
             <source>Underline icon titles</source>
-            <translation type="unfinished" />
+            <translation>아이콘 제목에 밑줄 표시</translation>
         </message>
         <message>
             <source>Only when I point at them</source>
-            <translation type="unfinished" />
+            <translation>가리킬 때만</translation>
         </message>
         <message>
             <source>Always</source>
-            <translation type="unfinished">항상</translation>
+            <translation>항상</translation>
         </message>
     </context>
     <context>
@@ -11076,47 +11076,47 @@
         </message>
         <message>
             <source>Corners and edges do nothing while the app in front fills the screen</source>
-            <translation type="unfinished" />
+            <translation>앞에 있는 앱이 전체 화면일 때는 모서리와 가장자리가 동작하지 않습니다</translation>
         </message>
         <message>
             <source>How long the pointer rests in a corner, or pushes against an edge, before it acts</source>
-            <translation type="unfinished" />
+            <translation>포인터가 모서리에 머무르거나 가장자리를 밀고 나서 동작하기까지의 시간</translation>
         </message>
         <message>
             <source>Every corner and edge does nothing until you choose</source>
-            <translation type="unfinished" />
+            <translation>선택하기 전까지는 모든 모서리와 가장자리가 동작하지 않습니다</translation>
         </message>
         <message>
             <source>Hot edges</source>
-            <translation type="unfinished" />
+            <translation>핫 에지</translation>
         </message>
         <message>
             <source>Top edge</source>
-            <translation type="unfinished" />
+            <translation>위쪽 가장자리</translation>
         </message>
         <message>
             <source>Bottom edge</source>
-            <translation type="unfinished" />
+            <translation>아래쪽 가장자리</translation>
         </message>
         <message>
             <source>Left edge</source>
-            <translation type="unfinished" />
+            <translation>왼쪽 가장자리</translation>
         </message>
         <message>
             <source>Right edge</source>
-            <translation type="unfinished" />
+            <translation>오른쪽 가장자리</translation>
         </message>
         <message>
             <source>Push the pointer against the middle of the edge</source>
-            <translation type="unfinished" />
+            <translation>포인터를 가장자리 가운데로 밀어 붙입니다</translation>
         </message>
         <message>
             <source>Hold</source>
-            <translation type="unfinished">누른 채로</translation>
+            <translation>누른 채로</translation>
         </message>
         <message>
             <source>%1, key to hold</source>
-            <translation type="unfinished">%1, 누르고 있을 키</translation>
+            <translation>%1, 누르고 있을 키</translation>
         </message>
     </context>
     <context>
@@ -19562,23 +19562,23 @@
         </message>
         <message>
             <source>5.1 surround</source>
-            <translation type="unfinished" />
+            <translation>5.1 서라운드</translation>
         </message>
         <message>
             <source>7.1 surround</source>
-            <translation type="unfinished" />
+            <translation>7.1 서라운드</translation>
         </message>
         <message>
             <source>Stereo</source>
-            <translation type="unfinished" />
+            <translation>스테레오</translation>
         </message>
         <message>
             <source>Speaker setup</source>
-            <translation type="unfinished" />
+            <translation>스피커 설정</translation>
         </message>
         <message>
             <source>The speakers this output plays to. A home cinema receiver or a TV with surround can take 5.1 or 7.1.</source>
-            <translation type="unfinished" />
+            <translation>이 출력이 재생되는 스피커입니다. 홈 시어터 리시버나 서라운드를 지원하는 TV는 5.1 또는 7.1을 사용할 수 있습니다.</translation>
         </message>
     </context>
     <context>
@@ -20002,7 +20002,7 @@
         </message>
         <message>
             <source>Not on yet: the start-up menu could not be updated, so restarting won't finish it. Turn it off and on again to try again. What went wrong is in /var/log/wildos/32bit.log.</source>
-            <translation type="unfinished" />
+            <translation>아직 켜지지 않았습니다. 부팅 메뉴를 업데이트할 수 없어서 다시 시작해도 완료되지 않습니다. 다시 시도하려면 껐다가 다시 켜세요. 문제 내용은 /var/log/wildos/32bit.log에 있습니다.</translation>
         </message>
     </context>
     <context>
@@ -20799,15 +20799,15 @@
         </message>
         <message>
             <source>Start</source>
-            <translation type="unfinished">시작</translation>
+            <translation>시작</translation>
         </message>
         <message>
             <source>Let me resize Start</source>
-            <translation type="unfinished" />
+            <translation>시작 크기 조정 허용</translation>
         </message>
         <message>
             <source>Drag Start's top or side edge to fit more pinned apps. Off, its edges stay put and Start keeps the size it has</source>
-            <translation type="unfinished" />
+            <translation>시작의 위쪽 또는 옆 가장자리를 끌어 고정된 앱을 더 많이 표시합니다. 끄면 가장자리가 고정되고 시작은 현재 크기를 유지합니다</translation>
         </message>
     </context>
     <context>
@@ -21367,23 +21367,23 @@
         </message>
         <message>
             <source>Tap</source>
-            <translation type="unfinished" />
+            <translation>탭</translation>
         </message>
         <message>
             <source>Opens quick settings. Works when tapping to click is on, and takes the place of the middle click</source>
-            <translation type="unfinished" />
+            <translation>빠른 설정을 엽니다. 탭하여 클릭이 켜져 있을 때 작동하며 가운데 클릭을 대신합니다</translation>
         </message>
         <message>
             <source>Opens notifications and the calendar</source>
-            <translation type="unfinished" />
+            <translation>알림과 달력을 엽니다</translation>
         </message>
         <message>
             <source>Three-finger tap</source>
-            <translation type="unfinished" />
+            <translation>세 손가락 탭</translation>
         </message>
         <message>
             <source>Four-finger tap</source>
-            <translation type="unfinished" />
+            <translation>네 손가락 탭</translation>
         </message>
     </context>
     <context>
@@ -22168,11 +22168,11 @@
         </message>
         <message>
             <source>Updates still install, but Wild OS won't restart for them between %1 and %2.</source>
-            <translation type="unfinished" />
+            <translation>업데이트는 계속 설치되지만 %1부터 %2까지는 Wild OS가 업데이트를 위해 다시 시작하지 않습니다.</translation>
         </message>
         <message>
             <source>Wild OS checks for updates every few hours and installs them in the background, at any time of day. Only the restart waits for you.</source>
-            <translation type="unfinished" />
+            <translation>Wild OS는 몇 시간마다 업데이트를 확인하고 시간에 관계없이 백그라운드에서 설치합니다. 다시 시작만 사용자를 기다립니다.</translation>
         </message>
     </context>
     <context>

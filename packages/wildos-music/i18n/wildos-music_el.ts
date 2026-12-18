@@ -636,6 +636,14 @@
             <source>New playlist</source>
             <translation>Νέα λίστα αναπαραγωγής</translation>
         </message>
+        <message>
+            <source>Close navigation</source>
+            <translation>Κλείσιμο πλοήγησης</translation>
+        </message>
+        <message>
+            <source>Open navigation</source>
+            <translation>Άνοιγμα πλοήγησης</translation>
+        </message>
     </context>
     <context>
         <name>TrackHeader</name>

@@ -938,7 +938,7 @@
         </message>
         <message>
             <source>Send / Receive</source>
-            <translation type="unfinished" />
+            <translation>Wysyłanie / odbieranie</translation>
         </message>
     </context>
     <context>
@@ -2827,27 +2827,27 @@
         <name>MailTray</name>
         <message>
             <source>Mail</source>
-            <translation type="unfinished">Poczta</translation>
+            <translation>Poczta</translation>
         </message>
         <message>
             <source>Open Mail</source>
-            <translation type="unfinished" />
+            <translation>Otwórz Pocztę</translation>
         </message>
         <message>
             <source>Work offline</source>
-            <translation type="unfinished" />
+            <translation>Pracuj w trybie offline</translation>
         </message>
         <message>
             <source>Quit Mail</source>
-            <translation type="unfinished" />
+            <translation>Zamknij Pocztę</translation>
         </message>
         <message>
             <source>Working offline</source>
-            <translation type="unfinished" />
+            <translation>Praca w trybie offline</translation>
         </message>
         <message>
             <source>Checking for new mail</source>
-            <translation type="unfinished" />
+            <translation>Sprawdzanie nowej poczty</translation>
         </message>
     </context>
     <context>
@@ -3394,23 +3394,23 @@ Przenieś konto w górę lub w dół: Alt+Strzałka w górę, Alt+Strzałka w d�
         </message>
         <message>
             <source>You're working offline. Nothing connects until you go back online, and anything you send waits in the Outbox.</source>
-            <translation type="unfinished" />
+            <translation>Pracujesz w trybie offline. Nic się nie połączy, dopóki nie wrócisz do trybu online, a wysyłane wiadomości czekają w Skrzynce nadawczej.</translation>
         </message>
         <message>
             <source>Work online</source>
-            <translation type="unfinished" />
+            <translation>Pracuj w trybie online</translation>
         </message>
         <message>
             <source>Send / Receive</source>
-            <translation type="unfinished" />
+            <translation>Wysyłanie / odbieranie</translation>
         </message>
         <message>
             <source>Send and receive</source>
-            <translation type="unfinished" />
+            <translation>Wyślij i odbierz</translation>
         </message>
         <message>
             <source>Check for new mail and send what is waiting in the Outbox</source>
-            <translation type="unfinished" />
+            <translation>Sprawdź nową pocztę i wyślij to, co czeka w Skrzynce nadawczej</translation>
         </message>
     </context>
     <context>
@@ -4828,7 +4828,7 @@ została przeczytana %4.</translation>
         </message>
         <message>
             <source>Send / Receive</source>
-            <translation type="unfinished" />
+            <translation>Wysyłanie / odbieranie</translation>
         </message>
     </context>
     <context>
@@ -6958,15 +6958,15 @@ została przeczytana %4.</translation>
         <name>WorkOfflineButton</name>
         <message>
             <source>Work offline</source>
-            <translation type="unfinished" />
+            <translation>Pracuj w trybie offline</translation>
         </message>
         <message>
             <source>Working offline. Turn off to connect again.</source>
-            <translation type="unfinished" />
+            <translation>Praca w trybie offline. Wyłącz, aby ponownie się połączyć.</translation>
         </message>
         <message>
             <source>Stop Mail, Calendar, People and Tasks connecting until you turn this off</source>
-            <translation type="unfinished" />
+            <translation>Poczta, Kalendarz, Osoby i Zadania nie będą się łączyć, dopóki tego nie wyłączysz</translation>
         </message>
     </context>
 </TS>

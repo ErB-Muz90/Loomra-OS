@@ -1920,6 +1920,14 @@
             <source>Settings</source>
             <translation>সেটিংস</translation>
         </message>
+        <message>
+            <source>Close navigation</source>
+            <translation>নেভিগেশন বন্ধ করুন</translation>
+        </message>
+        <message>
+            <source>Open navigation</source>
+            <translation>নেভিগেশন খুলুন</translation>
+        </message>
     </context>
     <context>
         <name>SignInDialog</name>

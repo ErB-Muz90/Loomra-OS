@@ -1854,23 +1854,23 @@
         </message>
         <message>
             <source>Click items as follows</source>
-            <translation type="unfinished" />
+            <translation>Kattintás az elemekre</translation>
         </message>
         <message>
             <source>Single-click to open an item (point to select)</source>
-            <translation type="unfinished" />
+            <translation>Egyszeres kattintás a megnyitáshoz (kijelölés rámutatással)</translation>
         </message>
         <message>
             <source>Underline icon titles only when I point at them</source>
-            <translation type="unfinished" />
+            <translation>Az ikonfeliratok aláhúzása csak rámutatáskor</translation>
         </message>
         <message>
             <source>Always underline icon titles</source>
-            <translation type="unfinished" />
+            <translation>Az ikonfeliratok aláhúzása mindig</translation>
         </message>
         <message>
             <source>Double-click to open an item (single-click to select)</source>
-            <translation type="unfinished" />
+            <translation>Dupla kattintás a megnyitáshoz (kijelölés egyszeres kattintással)</translation>
         </message>
     </context>
     <context>

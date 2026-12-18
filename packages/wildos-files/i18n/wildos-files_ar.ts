@@ -1864,23 +1864,23 @@
         </message>
         <message>
             <source>Click items as follows</source>
-            <translation type="unfinished" />
+            <translation>النقر فوق العناصر كما يلي</translation>
         </message>
         <message>
             <source>Single-click to open an item (point to select)</source>
-            <translation type="unfinished" />
+            <translation>نقرة مفردة لفتح عنصر (أشر للتحديد)</translation>
         </message>
         <message>
             <source>Underline icon titles only when I point at them</source>
-            <translation type="unfinished" />
+            <translation>وضع خط تحت عناوين الرموز فقط عند الإشارة إليها</translation>
         </message>
         <message>
             <source>Always underline icon titles</source>
-            <translation type="unfinished" />
+            <translation>وضع خط تحت عناوين الرموز دائمًا</translation>
         </message>
         <message>
             <source>Double-click to open an item (single-click to select)</source>
-            <translation type="unfinished" />
+            <translation>نقر مزدوج لفتح عنصر (نقرة مفردة للتحديد)</translation>
         </message>
     </context>
     <context>

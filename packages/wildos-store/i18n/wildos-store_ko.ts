@@ -1049,7 +1049,7 @@ Keep everything you do.</source>
         </message>
         <message>
             <source>Apps installed for everyone on this PC need the administrator password to update.</source>
-            <translation type="unfinished" />
+            <translation>이 PC의 모든 사용자용으로 설치된 앱을 업데이트하려면 관리자 암호가 필요합니다.</translation>
         </message>
     </context>
     <context>
@@ -2177,7 +2177,7 @@ Keep everything you do.</source>
         </message>
         <message>
             <source>From %1</source>
-            <translation type="unfinished">%1 제공</translation>
+            <translation>%1 제공</translation>
         </message>
     </context>
     <context>

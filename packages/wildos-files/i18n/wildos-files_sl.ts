@@ -1860,23 +1860,23 @@
         </message>
         <message>
             <source>Click items as follows</source>
-            <translation type="unfinished" />
+            <translation>Klikanje elementov</translation>
         </message>
         <message>
             <source>Single-click to open an item (point to select)</source>
-            <translation type="unfinished" />
+            <translation>Za odpiranje elementa enkrat kliknite (za izbiro pokažite)</translation>
         </message>
         <message>
             <source>Underline icon titles only when I point at them</source>
-            <translation type="unfinished" />
+            <translation>Podčrtaj naslove ikon samo, ko pokažem nanje</translation>
         </message>
         <message>
             <source>Always underline icon titles</source>
-            <translation type="unfinished" />
+            <translation>Vedno podčrtaj naslove ikon</translation>
         </message>
         <message>
             <source>Double-click to open an item (single-click to select)</source>
-            <translation type="unfinished" />
+            <translation>Za odpiranje elementa dvokliknite (za izbiro enkrat kliknite)</translation>
         </message>
     </context>
     <context>

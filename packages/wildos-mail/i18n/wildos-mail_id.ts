@@ -938,7 +938,7 @@
         </message>
         <message>
             <source>Send / Receive</source>
-            <translation type="unfinished" />
+            <translation>Kirim / Terima</translation>
         </message>
     </context>
     <context>
@@ -2819,27 +2819,27 @@
         <name>MailTray</name>
         <message>
             <source>Mail</source>
-            <translation type="unfinished">Surat</translation>
+            <translation>Surat</translation>
         </message>
         <message>
             <source>Open Mail</source>
-            <translation type="unfinished" />
+            <translation>Buka Surat</translation>
         </message>
         <message>
             <source>Work offline</source>
-            <translation type="unfinished" />
+            <translation>Bekerja offline</translation>
         </message>
         <message>
             <source>Quit Mail</source>
-            <translation type="unfinished" />
+            <translation>Keluar dari Surat</translation>
         </message>
         <message>
             <source>Working offline</source>
-            <translation type="unfinished" />
+            <translation>Bekerja offline</translation>
         </message>
         <message>
             <source>Checking for new mail</source>
-            <translation type="unfinished" />
+            <translation>Memeriksa surat baru</translation>
         </message>
     </context>
     <context>
@@ -3386,23 +3386,23 @@ Pindahkan akun ke atas atau bawah: Alt+Up, Alt+Down</translation>
         </message>
         <message>
             <source>You're working offline. Nothing connects until you go back online, and anything you send waits in the Outbox.</source>
-            <translation type="unfinished" />
+            <translation>Anda sedang bekerja offline. Tidak ada yang tersambung sampai Anda kembali online, dan apa pun yang Anda kirim menunggu di Kotak Keluar.</translation>
         </message>
         <message>
             <source>Work online</source>
-            <translation type="unfinished" />
+            <translation>Bekerja online</translation>
         </message>
         <message>
             <source>Send / Receive</source>
-            <translation type="unfinished" />
+            <translation>Kirim / Terima</translation>
         </message>
         <message>
             <source>Send and receive</source>
-            <translation type="unfinished" />
+            <translation>Kirim dan terima</translation>
         </message>
         <message>
             <source>Check for new mail and send what is waiting in the Outbox</source>
-            <translation type="unfinished" />
+            <translation>Periksa surat baru dan kirim yang sedang menunggu di Kotak Keluar</translation>
         </message>
     </context>
     <context>
@@ -4816,7 +4816,7 @@ telah dibaca pada %4.</translation>
         </message>
         <message>
             <source>Send / Receive</source>
-            <translation type="unfinished" />
+            <translation>Kirim / Terima</translation>
         </message>
     </context>
     <context>
@@ -6946,15 +6946,15 @@ telah dibaca pada %4.</translation>
         <name>WorkOfflineButton</name>
         <message>
             <source>Work offline</source>
-            <translation type="unfinished" />
+            <translation>Bekerja offline</translation>
         </message>
         <message>
             <source>Working offline. Turn off to connect again.</source>
-            <translation type="unfinished" />
+            <translation>Bekerja offline. Nonaktifkan untuk tersambung lagi.</translation>
         </message>
         <message>
             <source>Stop Mail, Calendar, People and Tasks connecting until you turn this off</source>
-            <translation type="unfinished" />
+            <translation>Hentikan Surat, Kalender, Kontak, dan Tugas agar tidak tersambung sampai Anda menonaktifkan ini</translation>
         </message>
     </context>
 </TS>

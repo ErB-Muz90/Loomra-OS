@@ -636,6 +636,14 @@
             <source>New playlist</source>
             <translation>Jauns atskaņošanas saraksts</translation>
         </message>
+        <message>
+            <source>Close navigation</source>
+            <translation>Aizvērt navigāciju</translation>
+        </message>
+        <message>
+            <source>Open navigation</source>
+            <translation>Atvērt navigāciju</translation>
+        </message>
     </context>
     <context>
         <name>TrackHeader</name>

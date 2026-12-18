@@ -1920,6 +1920,14 @@
             <source>Settings</source>
             <translation>Cài đặt</translation>
         </message>
+        <message>
+            <source>Close navigation</source>
+            <translation>Đóng ngăn điều hướng</translation>
+        </message>
+        <message>
+            <source>Open navigation</source>
+            <translation>Mở ngăn điều hướng</translation>
+        </message>
     </context>
     <context>
         <name>SignInDialog</name>

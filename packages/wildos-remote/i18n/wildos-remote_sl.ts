@@ -1920,6 +1920,14 @@
             <source>Settings</source>
             <translation>Nastavitve</translation>
         </message>
+        <message>
+            <source>Close navigation</source>
+            <translation>Zapri krmarjenje</translation>
+        </message>
+        <message>
+            <source>Open navigation</source>
+            <translation>Odpri krmarjenje</translation>
+        </message>
     </context>
     <context>
         <name>SignInDialog</name>

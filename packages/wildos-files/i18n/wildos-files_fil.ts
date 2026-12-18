@@ -1856,23 +1856,23 @@
         </message>
         <message>
             <source>Click items as follows</source>
-            <translation type="unfinished" />
+            <translation>I-click ang mga item gaya ng sumusunod</translation>
         </message>
         <message>
             <source>Single-click to open an item (point to select)</source>
-            <translation type="unfinished" />
+            <translation>Mag-single click para magbukas ng item (ituro para pumili)</translation>
         </message>
         <message>
             <source>Underline icon titles only when I point at them</source>
-            <translation type="unfinished" />
+            <translation>Salungguhitan lang ang mga pamagat ng icon kapag itinuro ko ang mga ito</translation>
         </message>
         <message>
             <source>Always underline icon titles</source>
-            <translation type="unfinished" />
+            <translation>Laging salungguhitan ang mga pamagat ng icon</translation>
         </message>
         <message>
             <source>Double-click to open an item (single-click to select)</source>
-            <translation type="unfinished" />
+            <translation>Mag-double click para magbukas ng item (mag-single click para pumili)</translation>
         </message>
     </context>
     <context>

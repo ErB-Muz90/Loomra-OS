@@ -357,106 +357,106 @@
         <name>RunFile</name>
         <message>
             <source>%1 can't be read. It may belong to another account, or the drive it's on may be gone.</source>
-            <translation type="unfinished" />
+            <translation>No es pot llegir %1. Pot ser d'un altre compte, o potser la unitat on és ja no hi és.</translation>
         </message>
         <message>
             <source>%1 isn't a program or a script, so there's nothing to run.</source>
-            <translation type="unfinished" />
+            <translation>%1 no és cap programa ni cap script, així que no hi ha res per executar.</translation>
         </message>
         <message>
             <source>%1 is made for a different type of processor, so it can't run on this PC. Download the version marked x86_64 or amd64 instead.</source>
-            <translation type="unfinished">%1 està fet per a un altre tipus de processador, per això no es pot executar en aquest PC. Baixa la versió marcada com a x86_64 o amd64.</translation>
+            <translation>%1 està fet per a un altre tipus de processador, així que no es pot executar en aquest PC. Baixa la versió marcada com a x86_64 o amd64.</translation>
         </message>
         <message>
             <source>This PC is set up so programs can't run from your Home folder, as a security setting. Wild OS won't work round it. Install apps from the Store, or ask whoever manages this PC.</source>
-            <translation type="unfinished" />
+            <translation>Aquest PC està configurat perquè els programes no es puguin executar des de la carpeta personal, com a mesura de seguretat. Wild OS no se la saltarà. Instal·la aplicacions des del Store o pregunta a qui gestiona aquest PC.</translation>
         </message>
         <message>
             <source>Programs can't run from the drive %1 is on. Copy it to a folder in Home, such as Downloads, and open it from there.</source>
-            <translation type="unfinished" />
+            <translation>Els programes no es poden executar des de la unitat on és %1. Copia'l a una carpeta de la carpeta personal, com ara Baixades, i obre'l des d'allà.</translation>
         </message>
         <message>
             <source>%1 needs %2, which isn't on this PC.</source>
-            <translation type="unfinished" />
+            <translation>%1 necessita %2, que no és en aquest PC.</translation>
         </message>
         <message>
             <source>%1 can't run from here. Copy it to a folder in Home, such as Downloads, and try again.</source>
-            <translation type="unfinished">%1 no es pot executar des d'aquí. Copia'l a una carpeta de la carpeta personal, com ara Baixades, i torna-ho a provar.</translation>
+            <translation>%1 no es pot executar des d'aquí. Copia'l a una carpeta de la carpeta personal, com ara Baixades, i torna-ho a provar.</translation>
         </message>
         <message>
             <source>%1 didn't start.</source>
-            <translation type="unfinished" />
+            <translation>%1 no s'ha iniciat.</translation>
         </message>
         <message>
             <source>Finished. Press Enter to close this window.</source>
-            <translation type="unfinished" />
+            <translation>Acabat. Prem Retorn per tancar aquesta finestra.</translation>
         </message>
         <message>
             <source>It stopped with an error (code %1). Press Enter to close this window.</source>
-            <translation type="unfinished" />
+            <translation>S'ha aturat amb un error (codi %1). Prem Retorn per tancar aquesta finestra.</translation>
         </message>
         <message>
             <source>Terminal didn't open, so %1 can't run.</source>
-            <translation type="unfinished" />
+            <translation>El Terminal no s'ha obert, així que %1 no es pot executar.</translation>
         </message>
     </context>
     <context>
         <name>RunWindow</name>
         <message>
             <source>Do you want to run this file?</source>
-            <translation type="unfinished" />
+            <translation>Vols executar aquest fitxer?</translation>
         </message>
         <message>
             <source>This file can't run</source>
-            <translation type="unfinished" />
+            <translation>Aquest fitxer no es pot executar</translation>
         </message>
         <message>
             <source>This is a Linux installer that didn't come from the Store, and nothing has checked it.</source>
-            <translation type="unfinished" />
+            <translation>És un instal·lador de Linux que no ve del Store, i ningú no l'ha comprovat.</translation>
         </message>
         <message>
             <source>This is a script that didn't come from the Store, and nothing has checked it.</source>
-            <translation type="unfinished" />
+            <translation>És un script que no ve del Store, i ningú no l'ha comprovat.</translation>
         </message>
         <message>
             <source>This is a Linux program that didn't come from the Store, and nothing has checked it.</source>
-            <translation type="unfinished" />
+            <translation>És un programa de Linux que no ve del Store, i ningú no l'ha comprovat.</translation>
         </message>
         <message>
             <source>Once it runs, it can open, change or delete anything in your account. Only run it if you trust where it came from.</source>
-            <translation type="unfinished" />
+            <translation>Un cop s'executi, pot obrir, canviar o suprimir qualsevol cosa del teu compte. Executa'l només si confies en el lloc d'on ve.</translation>
         </message>
         <message>
             <source>Downloaded from %1</source>
-            <translation type="unfinished" />
+            <translation>Baixat de %1</translation>
         </message>
         <message>
             <source>Only run files you trust</source>
-            <translation type="unfinished" />
+            <translation>Executa només fitxers de confiança</translation>
         </message>
         <message>
             <source>Opens in Terminal</source>
-            <translation type="unfinished" />
+            <translation>S'obre al Terminal</translation>
         </message>
         <message>
             <source>Runs as you</source>
-            <translation type="unfinished" />
+            <translation>S'executa com a tu</translation>
         </message>
         <message>
             <source>Answer its questions there. A setup window, if it has one, opens on top.</source>
-            <translation type="unfinished" />
+            <translation>Respon-hi les preguntes. Si té una finestra d'instal·lació, s'obre a sobre.</translation>
         </message>
         <message>
             <source>With the same access to your files as you</source>
-            <translation type="unfinished" />
+            <translation>Amb el mateix accés als teus fitxers que tu</translation>
         </message>
         <message>
             <source>Edit it instead</source>
-            <translation type="unfinished" />
+            <translation>Edita'l</translation>
         </message>
         <message>
             <source>Run</source>
-            <translation type="unfinished" />
+            <translation>Executa</translation>
         </message>
     </context>
 </TS>

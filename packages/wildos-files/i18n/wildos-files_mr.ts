@@ -1856,23 +1856,23 @@
         </message>
         <message>
             <source>Click items as follows</source>
-            <translation type="unfinished" />
+            <translation>आयटमवर पुढीलप्रमाणे क्लिक करा</translation>
         </message>
         <message>
             <source>Single-click to open an item (point to select)</source>
-            <translation type="unfinished" />
+            <translation>आयटम उघडण्यासाठी एकदा क्लिक करा (निवडण्यासाठी पॉइंट करा)</translation>
         </message>
         <message>
             <source>Underline icon titles only when I point at them</source>
-            <translation type="unfinished" />
+            <translation>मी पॉइंट करतो तेव्हाच आयकॉन शीर्षकांना अधोरेखित करा</translation>
         </message>
         <message>
             <source>Always underline icon titles</source>
-            <translation type="unfinished" />
+            <translation>आयकॉन शीर्षके नेहमी अधोरेखित करा</translation>
         </message>
         <message>
             <source>Double-click to open an item (single-click to select)</source>
-            <translation type="unfinished" />
+            <translation>आयटम उघडण्यासाठी डबल-क्लिक करा (निवडण्यासाठी एकदा क्लिक करा)</translation>
         </message>
     </context>
     <context>

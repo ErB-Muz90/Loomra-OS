@@ -636,6 +636,14 @@
             <source>New playlist</source>
             <translation>새 재생 목록</translation>
         </message>
+        <message>
+            <source>Close navigation</source>
+            <translation>탐색 닫기</translation>
+        </message>
+        <message>
+            <source>Open navigation</source>
+            <translation>탐색 열기</translation>
+        </message>
     </context>
     <context>
         <name>TrackHeader</name>

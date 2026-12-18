@@ -938,7 +938,7 @@
         </message>
         <message>
             <source>Send / Receive</source>
-            <translation type="unfinished" />
+            <translation>Hantar / Terima</translation>
         </message>
     </context>
     <context>
@@ -2819,27 +2819,27 @@
         <name>MailTray</name>
         <message>
             <source>Mail</source>
-            <translation type="unfinished">Mel</translation>
+            <translation>Mel</translation>
         </message>
         <message>
             <source>Open Mail</source>
-            <translation type="unfinished" />
+            <translation>Buka Mel</translation>
         </message>
         <message>
             <source>Work offline</source>
-            <translation type="unfinished" />
+            <translation>Bekerja di luar talian</translation>
         </message>
         <message>
             <source>Quit Mail</source>
-            <translation type="unfinished" />
+            <translation>Keluar Mel</translation>
         </message>
         <message>
             <source>Working offline</source>
-            <translation type="unfinished" />
+            <translation>Bekerja di luar talian</translation>
         </message>
         <message>
             <source>Checking for new mail</source>
-            <translation type="unfinished" />
+            <translation>Menyemak mel baharu</translation>
         </message>
     </context>
     <context>
@@ -3386,23 +3386,23 @@ Alih akaun ke atas atau bawah: Alt+Up, Alt+Down</translation>
         </message>
         <message>
             <source>You're working offline. Nothing connects until you go back online, and anything you send waits in the Outbox.</source>
-            <translation type="unfinished" />
+            <translation>Anda sedang bekerja di luar talian. Tiada apa-apa yang bersambung sehingga anda kembali dalam talian, dan apa-apa yang anda hantar menunggu dalam Peti Keluar.</translation>
         </message>
         <message>
             <source>Work online</source>
-            <translation type="unfinished" />
+            <translation>Bekerja dalam talian</translation>
         </message>
         <message>
             <source>Send / Receive</source>
-            <translation type="unfinished" />
+            <translation>Hantar / Terima</translation>
         </message>
         <message>
             <source>Send and receive</source>
-            <translation type="unfinished" />
+            <translation>Hantar dan terima</translation>
         </message>
         <message>
             <source>Check for new mail and send what is waiting in the Outbox</source>
-            <translation type="unfinished" />
+            <translation>Semak mel baharu dan hantar apa yang menunggu dalam Peti Keluar</translation>
         </message>
     </context>
     <context>
@@ -4816,7 +4816,7 @@ telah dibaca pada %4.</translation>
         </message>
         <message>
             <source>Send / Receive</source>
-            <translation type="unfinished" />
+            <translation>Hantar / Terima</translation>
         </message>
     </context>
     <context>
@@ -6946,15 +6946,15 @@ telah dibaca pada %4.</translation>
         <name>WorkOfflineButton</name>
         <message>
             <source>Work offline</source>
-            <translation type="unfinished" />
+            <translation>Bekerja di luar talian</translation>
         </message>
         <message>
             <source>Working offline. Turn off to connect again.</source>
-            <translation type="unfinished" />
+            <translation>Bekerja di luar talian. Matikan untuk bersambung semula.</translation>
         </message>
         <message>
             <source>Stop Mail, Calendar, People and Tasks connecting until you turn this off</source>
-            <translation type="unfinished" />
+            <translation>Hentikan Mel, Kalendar, Orang dan Tugas daripada bersambung sehingga anda mematikan ini</translation>
         </message>
     </context>
 </TS>

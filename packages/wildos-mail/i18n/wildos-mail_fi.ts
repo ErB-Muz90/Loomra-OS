@@ -938,7 +938,7 @@
         </message>
         <message>
             <source>Send / Receive</source>
-            <translation type="unfinished" />
+            <translation>Lähetä ja vastaanota</translation>
         </message>
     </context>
     <context>
@@ -2823,27 +2823,27 @@
         <name>MailTray</name>
         <message>
             <source>Mail</source>
-            <translation type="unfinished">Sähköposti</translation>
+            <translation>Sähköposti</translation>
         </message>
         <message>
             <source>Open Mail</source>
-            <translation type="unfinished" />
+            <translation>Avaa Sähköposti</translation>
         </message>
         <message>
             <source>Work offline</source>
-            <translation type="unfinished" />
+            <translation>Työskentele offline-tilassa</translation>
         </message>
         <message>
             <source>Quit Mail</source>
-            <translation type="unfinished" />
+            <translation>Lopeta Sähköposti</translation>
         </message>
         <message>
             <source>Working offline</source>
-            <translation type="unfinished" />
+            <translation>Offline-tilassa</translation>
         </message>
         <message>
             <source>Checking for new mail</source>
-            <translation type="unfinished" />
+            <translation>Tarkistetaan uutta sähköpostia</translation>
         </message>
     </context>
     <context>
@@ -3390,23 +3390,23 @@ Siirrä tiliä ylös tai alas: Alt+Ylös, Alt+Alas</translation>
         </message>
         <message>
             <source>You're working offline. Nothing connects until you go back online, and anything you send waits in the Outbox.</source>
-            <translation type="unfinished" />
+            <translation>Työskentelet offline-tilassa. Mikään ei muodosta yhteyttä, ennen kuin palaat online-tilaan, ja kaikki lähettämäsi odottaa Lähtevissä.</translation>
         </message>
         <message>
             <source>Work online</source>
-            <translation type="unfinished" />
+            <translation>Työskentele online-tilassa</translation>
         </message>
         <message>
             <source>Send / Receive</source>
-            <translation type="unfinished" />
+            <translation>Lähetä ja vastaanota</translation>
         </message>
         <message>
             <source>Send and receive</source>
-            <translation type="unfinished" />
+            <translation>Lähetä ja vastaanota</translation>
         </message>
         <message>
             <source>Check for new mail and send what is waiting in the Outbox</source>
-            <translation type="unfinished" />
+            <translation>Tarkista uusi sähköposti ja lähetä Lähtevissä odottavat viestit</translation>
         </message>
     </context>
     <context>
@@ -4822,7 +4822,7 @@ on luettu %4.</translation>
         </message>
         <message>
             <source>Send / Receive</source>
-            <translation type="unfinished" />
+            <translation>Lähetä ja vastaanota</translation>
         </message>
     </context>
     <context>
@@ -6952,15 +6952,15 @@ on luettu %4.</translation>
         <name>WorkOfflineButton</name>
         <message>
             <source>Work offline</source>
-            <translation type="unfinished" />
+            <translation>Työskentele offline-tilassa</translation>
         </message>
         <message>
             <source>Working offline. Turn off to connect again.</source>
-            <translation type="unfinished" />
+            <translation>Offline-tilassa. Muodosta yhteys uudelleen poistamalla tämä käytöstä.</translation>
         </message>
         <message>
             <source>Stop Mail, Calendar, People and Tasks connecting until you turn this off</source>
-            <translation type="unfinished" />
+            <translation>Estä Sähköpostia, Kalenteria, Yhteystietoja ja Tehtäviä muodostamasta yhteyttä, kunnes poistat tämän käytöstä</translation>
         </message>
     </context>
 </TS>

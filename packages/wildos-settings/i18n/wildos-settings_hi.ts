@@ -3571,7 +3571,7 @@
         </message>
         <message>
             <source>The start-up menu could not be updated, so nothing changes at the next restart. What went wrong is in /var/log/wildos/32bit.log.</source>
-            <translation type="unfinished" />
+            <translation>स्टार्टअप मेनू अपडेट नहीं हो सका, इसलिए अगले पुनः आरंभ पर कुछ नहीं बदलेगा। क्या गलत हुआ, यह /var/log/wildos/32bit.log में है।</translation>
         </message>
     </context>
     <context>
@@ -3745,11 +3745,11 @@
         </message>
         <message>
             <source>Show seconds in the clock</source>
-            <translation type="unfinished">घड़ी में सेकंड दिखाएँ</translation>
+            <translation>घड़ी में सेकंड दिखाएँ</translation>
         </message>
         <message>
             <source>In the taskbar clock</source>
-            <translation type="unfinished" />
+            <translation>टास्कबार की घड़ी में</translation>
         </message>
     </context>
     <context>
@@ -4505,11 +4505,11 @@
         </message>
         <message>
             <source>Its driver is installed and starts after a restart.</source>
-            <translation type="unfinished" />
+            <translation>इसका ड्राइवर इंस्टॉल है और पुनः आरंभ के बाद शुरू होगा।</translation>
         </message>
         <message>
             <source>Linux has no driver for it. Wild OS can download one, with the camera's own software from Apple.</source>
-            <translation type="unfinished" />
+            <translation>Linux में इसके लिए कोई ड्राइवर नहीं है। Wild OS कैमरे के अपने सॉफ़्टवेयर के साथ Apple से एक ड्राइवर डाउनलोड कर सकता है।</translation>
         </message>
     </context>
     <context>
@@ -4972,78 +4972,78 @@
         <name>FaceTimeCamera</name>
         <message>
             <source>Waiting for your password</source>
-            <translation type="unfinished" />
+            <translation>आपके पासवर्ड की प्रतीक्षा है</translation>
         </message>
         <message>
             <source>Nothing was changed because the password was not given.</source>
-            <translation type="unfinished" />
+            <translation>कुछ भी नहीं बदला गया क्योंकि पासवर्ड नहीं दिया गया।</translation>
         </message>
         <message>
             <source>The driver could not be set up on this PC, so nothing was changed.</source>
-            <translation type="unfinished">इस PC पर ड्राइवर सेट अप नहीं हो सका, इसलिए कुछ भी नहीं बदला गया।</translation>
+            <translation>इस PC पर ड्राइवर सेट अप नहीं हो सका, इसलिए कुछ भी नहीं बदला गया।</translation>
         </message>
         <message>
             <source>The camera's software could not be downloaded from Apple, so nothing was changed. Check the internet connection and try again.</source>
-            <translation type="unfinished" />
+            <translation>कैमरे का सॉफ़्टवेयर Apple से डाउनलोड नहीं हो सका, इसलिए कुछ भी नहीं बदला गया। इंटरनेट कनेक्शन जाँचें और फिर कोशिश करें।</translation>
         </message>
         <message>
             <source>The driver could not be removed. Try again.</source>
-            <translation type="unfinished">ड्राइवर हटाया नहीं जा सका। दोबारा कोशिश करें।</translation>
+            <translation>ड्राइवर हटाया नहीं जा सका। फिर कोशिश करें।</translation>
         </message>
         <message>
             <source>The driver could not be downloaded. Check the internet connection and try again.</source>
-            <translation type="unfinished">ड्राइवर डाउनलोड नहीं हो सका। इंटरनेट कनेक्शन जाँचें और फिर कोशिश करें।</translation>
+            <translation>ड्राइवर डाउनलोड नहीं हो सका। इंटरनेट कनेक्शन जाँचें और फिर कोशिश करें।</translation>
         </message>
     </context>
     <context>
         <name>FaceTimeCameraCard</name>
         <message>
             <source>FaceTime HD camera</source>
-            <translation type="unfinished" />
+            <translation>FaceTime HD कैमरा</translation>
         </message>
         <message>
             <source>This takes a minute or two.</source>
-            <translation type="unfinished">इसमें एक-दो मिनट लगते हैं।</translation>
+            <translation>इसमें एक-दो मिनट लगते हैं।</translation>
         </message>
         <message>
             <source>Try again</source>
-            <translation type="unfinished">दोबारा कोशिश करें</translation>
+            <translation>दोबारा कोशिश करें</translation>
         </message>
         <message>
             <source>One more step at the next restart</source>
-            <translation type="unfinished">अगले पुनः आरंभ पर एक और चरण</translation>
+            <translation>अगले पुनः आरंभ पर एक और चरण</translation>
         </message>
         <message>
             <source>Secure Boot is on, so your Mac needs to trust the key that signed the camera's driver. When it restarts, a blue screen appears before Wild OS. Press a key to continue, then choose Enroll MOK, Continue and Yes, type this code and press Enter, then choose Reboot.</source>
-            <translation type="unfinished" />
+            <translation>Secure Boot चालू है, इसलिए आपके Mac को उस कुंजी पर भरोसा करना होगा जिसने कैमरे के ड्राइवर पर हस्ताक्षर किए हैं। पुनः आरंभ होने पर Wild OS से पहले एक नीली स्क्रीन दिखाई देती है। जारी रखने के लिए कोई कुंजी दबाएँ, फिर Enroll MOK, Continue और Yes चुनें, यह कोड टाइप करके Enter दबाएँ, फिर Reboot चुनें।</translation>
         </message>
         <message>
             <source>Nothing appears on screen as you type it. If the blue screen goes by, the camera stays off until the key is enrolled. Remove the driver and get it again from here for a new code.</source>
-            <translation type="unfinished" />
+            <translation>टाइप करते समय स्क्रीन पर कुछ दिखाई नहीं देता। अगर नीली स्क्रीन निकल जाती है, तो कुंजी दर्ज होने तक कैमरा बंद रहता है। नए कोड के लिए ड्राइवर हटाएँ और उसे यहाँ से फिर से प्राप्त करें।</translation>
         </message>
         <message>
             <source>Restart to finish</source>
-            <translation type="unfinished">पूरा करने के लिए पुनः आरंभ करें</translation>
+            <translation>पूरा करने के लिए पुनः आरंभ करें</translation>
         </message>
         <message>
             <source>The camera starts after the restart.</source>
-            <translation type="unfinished" />
+            <translation>पुनः आरंभ के बाद कैमरा शुरू होगा।</translation>
         </message>
         <message>
             <source>Restart now</source>
-            <translation type="unfinished">अभी पुनः आरंभ करें</translation>
+            <translation>अभी पुनः आरंभ करें</translation>
         </message>
         <message>
             <source>Ready. Your apps can use the camera now.</source>
-            <translation type="unfinished" />
+            <translation>तैयार। आपके ऐप्स अब कैमरे का उपयोग कर सकते हैं।</translation>
         </message>
         <message>
             <source>Driver installed, but the camera didn't start. Restart your Mac to try again.</source>
-            <translation type="unfinished" />
+            <translation>ड्राइवर इंस्टॉल हो गया, लेकिन कैमरा शुरू नहीं हुआ। फिर कोशिश करने के लिए अपना Mac पुनः आरंभ करें।</translation>
         </message>
         <message>
             <source>Remove driver</source>
-            <translation type="unfinished">ड्राइवर हटाएँ</translation>
+            <translation>ड्राइवर हटाएँ</translation>
         </message>
     </context>
     <context>
@@ -7140,11 +7140,11 @@
         </message>
         <message>
             <source>The package manager stopped before changing anything. Show details has what it said.</source>
-            <translation type="unfinished" />
+            <translation>पैकेज मैनेजर कुछ भी बदलने से पहले रुक गया। उसने क्या कहा, यह विवरण दिखाएँ में है।</translation>
         </message>
         <message>
             <source>The package manager stopped before changing anything. It said: %1</source>
-            <translation type="unfinished" />
+            <translation>पैकेज मैनेजर कुछ भी बदलने से पहले रुक गया। उसने कहा: %1</translation>
         </message>
     </context>
     <context>
@@ -10905,35 +10905,35 @@
         </message>
         <message>
             <source>Files and folders</source>
-            <translation type="unfinished">फ़ाइलें और फ़ोल्डर</translation>
+            <translation>फ़ाइलें और फ़ोल्डर</translation>
         </message>
         <message>
             <source>Click items as follows</source>
-            <translation type="unfinished" />
+            <translation>आइटम पर निम्न प्रकार से क्लिक करें</translation>
         </message>
         <message>
             <source>For Files, the desktop and the open and save windows of every app</source>
-            <translation type="unfinished" />
+            <translation>फ़ाइलें, डेस्कटॉप और हर ऐप की खोलें और सहेजें विंडो के लिए</translation>
         </message>
         <message>
             <source>Double-click to open an item</source>
-            <translation type="unfinished" />
+            <translation>आइटम खोलने के लिए डबल-क्लिक करें</translation>
         </message>
         <message>
             <source>Single-click to open an item</source>
-            <translation type="unfinished" />
+            <translation>आइटम खोलने के लिए एकल-क्लिक करें</translation>
         </message>
         <message>
             <source>Underline icon titles</source>
-            <translation type="unfinished" />
+            <translation>आइकन शीर्षकों को रेखांकित करें</translation>
         </message>
         <message>
             <source>Only when I point at them</source>
-            <translation type="unfinished" />
+            <translation>केवल तब जब मैं उन पर पॉइंट करूँ</translation>
         </message>
         <message>
             <source>Always</source>
-            <translation type="unfinished">हमेशा</translation>
+            <translation>हमेशा</translation>
         </message>
     </context>
     <context>
@@ -11084,47 +11084,47 @@
         </message>
         <message>
             <source>Corners and edges do nothing while the app in front fills the screen</source>
-            <translation type="unfinished" />
+            <translation>जब सामने वाला ऐप स्क्रीन भर देता है, तब कोने और किनारे कुछ नहीं करते</translation>
         </message>
         <message>
             <source>How long the pointer rests in a corner, or pushes against an edge, before it acts</source>
-            <translation type="unfinished" />
+            <translation>कार्य करने से पहले पॉइंटर कितनी देर किसी कोने में रुका रहे, या किसी किनारे पर दबाव डाले</translation>
         </message>
         <message>
             <source>Every corner and edge does nothing until you choose</source>
-            <translation type="unfinished" />
+            <translation>जब तक आप नहीं चुनते, हर कोना और किनारा कुछ नहीं करता</translation>
         </message>
         <message>
             <source>Hot edges</source>
-            <translation type="unfinished" />
+            <translation>हॉट किनारे</translation>
         </message>
         <message>
             <source>Top edge</source>
-            <translation type="unfinished" />
+            <translation>ऊपरी किनारा</translation>
         </message>
         <message>
             <source>Bottom edge</source>
-            <translation type="unfinished" />
+            <translation>निचला किनारा</translation>
         </message>
         <message>
             <source>Left edge</source>
-            <translation type="unfinished" />
+            <translation>बायाँ किनारा</translation>
         </message>
         <message>
             <source>Right edge</source>
-            <translation type="unfinished" />
+            <translation>दायाँ किनारा</translation>
         </message>
         <message>
             <source>Push the pointer against the middle of the edge</source>
-            <translation type="unfinished" />
+            <translation>पॉइंटर को किनारे के बीच की ओर धकेलें</translation>
         </message>
         <message>
             <source>Hold</source>
-            <translation type="unfinished">दबाए रखें</translation>
+            <translation>दबाए रखें</translation>
         </message>
         <message>
             <source>%1, key to hold</source>
-            <translation type="unfinished">%1, दबाए रखने की कुंजी</translation>
+            <translation>%1, दबाए रखने की कुंजी</translation>
         </message>
     </context>
     <context>
@@ -19575,23 +19575,23 @@
         </message>
         <message>
             <source>5.1 surround</source>
-            <translation type="unfinished" />
+            <translation>5.1 सराउंड</translation>
         </message>
         <message>
             <source>7.1 surround</source>
-            <translation type="unfinished" />
+            <translation>7.1 सराउंड</translation>
         </message>
         <message>
             <source>Stereo</source>
-            <translation type="unfinished" />
+            <translation>स्टीरियो</translation>
         </message>
         <message>
             <source>Speaker setup</source>
-            <translation type="unfinished" />
+            <translation>स्पीकर सेटअप</translation>
         </message>
         <message>
             <source>The speakers this output plays to. A home cinema receiver or a TV with surround can take 5.1 or 7.1.</source>
-            <translation type="unfinished" />
+            <translation>वे स्पीकर जिन पर यह आउटपुट चलता है। होम थिएटर रिसीवर या सराउंड वाला TV 5.1 या 7.1 ले सकता है।</translation>
         </message>
     </context>
     <context>
@@ -20015,7 +20015,7 @@
         </message>
         <message>
             <source>Not on yet: the start-up menu could not be updated, so restarting won't finish it. Turn it off and on again to try again. What went wrong is in /var/log/wildos/32bit.log.</source>
-            <translation type="unfinished" />
+            <translation>अभी चालू नहीं: स्टार्टअप मेनू अपडेट नहीं हो सका, इसलिए पुनः आरंभ करने से यह पूरा नहीं होगा। फिर कोशिश करने के लिए इसे बंद करके फिर चालू करें। क्या गलत हुआ, यह /var/log/wildos/32bit.log में है।</translation>
         </message>
     </context>
     <context>
@@ -20812,15 +20812,15 @@
         </message>
         <message>
             <source>Start</source>
-            <translation type="unfinished" />
+            <translation>स्टार्ट</translation>
         </message>
         <message>
             <source>Let me resize Start</source>
-            <translation type="unfinished" />
+            <translation>मुझे स्टार्ट का आकार बदलने दें</translation>
         </message>
         <message>
             <source>Drag Start's top or side edge to fit more pinned apps. Off, its edges stay put and Start keeps the size it has</source>
-            <translation type="unfinished" />
+            <translation>ज़्यादा पिन किए गए ऐप्स के लिए स्टार्ट का ऊपरी या साइड वाला किनारा खींचें। बंद होने पर, इसके किनारे अपनी जगह रहते हैं और स्टार्ट का आकार जैसा है वैसा ही रहता है</translation>
         </message>
     </context>
     <context>
@@ -21380,23 +21380,23 @@
         </message>
         <message>
             <source>Tap</source>
-            <translation type="unfinished" />
+            <translation>टैप</translation>
         </message>
         <message>
             <source>Opens quick settings. Works when tapping to click is on, and takes the place of the middle click</source>
-            <translation type="unfinished" />
+            <translation>त्वरित सेटिंग खोलता है। क्लिक के लिए टैप करना चालू होने पर काम करता है, और मध्य क्लिक की जगह लेता है</translation>
         </message>
         <message>
             <source>Opens notifications and the calendar</source>
-            <translation type="unfinished" />
+            <translation>सूचनाएँ और कैलेंडर खोलता है</translation>
         </message>
         <message>
             <source>Three-finger tap</source>
-            <translation type="unfinished" />
+            <translation>तीन-उँगली टैप</translation>
         </message>
         <message>
             <source>Four-finger tap</source>
-            <translation type="unfinished" />
+            <translation>चार-उँगली टैप</translation>
         </message>
     </context>
     <context>
@@ -22182,11 +22182,11 @@
         </message>
         <message>
             <source>Updates still install, but Wild OS won't restart for them between %1 and %2.</source>
-            <translation type="unfinished" />
+            <translation>अपडेट फिर भी इंस्टॉल होते हैं, लेकिन Wild OS %1 और %2 के बीच उनके लिए पुनः आरंभ नहीं करेगा।</translation>
         </message>
         <message>
             <source>Wild OS checks for updates every few hours and installs them in the background, at any time of day. Only the restart waits for you.</source>
-            <translation type="unfinished" />
+            <translation>Wild OS हर कुछ घंटों में अपडेट की जाँच करता है और उन्हें दिन में किसी भी समय, बैकग्राउंड में इंस्टॉल करता है। केवल पुनः आरंभ आपकी प्रतीक्षा करता है।</translation>
         </message>
     </context>
     <context>

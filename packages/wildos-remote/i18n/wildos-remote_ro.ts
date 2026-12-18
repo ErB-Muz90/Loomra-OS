@@ -1920,6 +1920,14 @@
             <source>Settings</source>
             <translation>Setări</translation>
         </message>
+        <message>
+            <source>Close navigation</source>
+            <translation>Închidere navigare</translation>
+        </message>
+        <message>
+            <source>Open navigation</source>
+            <translation>Deschidere navigare</translation>
+        </message>
     </context>
     <context>
         <name>SignInDialog</name>

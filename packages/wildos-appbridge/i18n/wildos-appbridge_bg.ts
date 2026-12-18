@@ -357,106 +357,106 @@
         <name>RunFile</name>
         <message>
             <source>%1 can't be read. It may belong to another account, or the drive it's on may be gone.</source>
-            <translation type="unfinished" />
+            <translation>%1 не може да бъде прочетен. Възможно е да принадлежи на друг акаунт или устройството, на което е, вече да липсва.</translation>
         </message>
         <message>
             <source>%1 isn't a program or a script, so there's nothing to run.</source>
-            <translation type="unfinished" />
+            <translation>%1 не е програма или скрипт, така че няма какво да се стартира.</translation>
         </message>
         <message>
             <source>%1 is made for a different type of processor, so it can't run on this PC. Download the version marked x86_64 or amd64 instead.</source>
-            <translation type="unfinished">%1 е направено за друг тип процесор, затова не може да работи на този компютър. Изтеглете версията с x86_64 или amd64.</translation>
+            <translation>%1 е създаден за друг тип процесор, затова не може да работи на този компютър. Изтеглете вместо това версията с означение x86_64 или amd64.</translation>
         </message>
         <message>
             <source>This PC is set up so programs can't run from your Home folder, as a security setting. Wild OS won't work round it. Install apps from the Store, or ask whoever manages this PC.</source>
-            <translation type="unfinished" />
+            <translation>От съображения за сигурност този компютър е настроен така, че програмите не могат да се стартират от личната ви папка. Wild OS няма да заобиколи това. Инсталирайте приложения от Store или попитайте човека, който управлява този компютър.</translation>
         </message>
         <message>
             <source>Programs can't run from the drive %1 is on. Copy it to a folder in Home, such as Downloads, and open it from there.</source>
-            <translation type="unfinished" />
+            <translation>Програмите не могат да се стартират от устройството, на което е %1. Копирайте го в папка в личната ви папка, например Изтегляния, и го отворете оттам.</translation>
         </message>
         <message>
             <source>%1 needs %2, which isn't on this PC.</source>
-            <translation type="unfinished" />
+            <translation>%1 се нуждае от %2, който го няма на този компютър.</translation>
         </message>
         <message>
             <source>%1 can't run from here. Copy it to a folder in Home, such as Downloads, and try again.</source>
-            <translation type="unfinished">%1 не може да се стартира оттук. Копирайте го в папка в личната ви папка, например Изтегляния, и опитайте отново.</translation>
+            <translation>%1 не може да се стартира оттук. Копирайте го в папка в личната ви папка, например Изтегляния, и опитайте отново.</translation>
         </message>
         <message>
             <source>%1 didn't start.</source>
-            <translation type="unfinished" />
+            <translation>%1 не се стартира.</translation>
         </message>
         <message>
             <source>Finished. Press Enter to close this window.</source>
-            <translation type="unfinished" />
+            <translation>Готово. Натиснете Enter, за да затворите този прозорец.</translation>
         </message>
         <message>
             <source>It stopped with an error (code %1). Press Enter to close this window.</source>
-            <translation type="unfinished" />
+            <translation>Спря с грешка (код %1). Натиснете Enter, за да затворите този прозорец.</translation>
         </message>
         <message>
             <source>Terminal didn't open, so %1 can't run.</source>
-            <translation type="unfinished" />
+            <translation>Terminal не се отвори, затова %1 не може да се стартира.</translation>
         </message>
     </context>
     <context>
         <name>RunWindow</name>
         <message>
             <source>Do you want to run this file?</source>
-            <translation type="unfinished" />
+            <translation>Искате ли да стартирате този файл?</translation>
         </message>
         <message>
             <source>This file can't run</source>
-            <translation type="unfinished" />
+            <translation>Този файл не може да се стартира</translation>
         </message>
         <message>
             <source>This is a Linux installer that didn't come from the Store, and nothing has checked it.</source>
-            <translation type="unfinished" />
+            <translation>Това е инсталатор за Linux, който не е от Store, и никой не го е проверил.</translation>
         </message>
         <message>
             <source>This is a script that didn't come from the Store, and nothing has checked it.</source>
-            <translation type="unfinished" />
+            <translation>Това е скрипт, който не е от Store, и никой не го е проверил.</translation>
         </message>
         <message>
             <source>This is a Linux program that didn't come from the Store, and nothing has checked it.</source>
-            <translation type="unfinished" />
+            <translation>Това е програма за Linux, която не е от Store, и никой не я е проверил.</translation>
         </message>
         <message>
             <source>Once it runs, it can open, change or delete anything in your account. Only run it if you trust where it came from.</source>
-            <translation type="unfinished" />
+            <translation>Щом се стартира, той може да отваря, променя или изтрива всичко във вашия акаунт. Стартирайте го само ако имате доверие на източника му.</translation>
         </message>
         <message>
             <source>Downloaded from %1</source>
-            <translation type="unfinished" />
+            <translation>Изтеглено от %1</translation>
         </message>
         <message>
             <source>Only run files you trust</source>
-            <translation type="unfinished" />
+            <translation>Стартирайте само файлове, на които имате доверие</translation>
         </message>
         <message>
             <source>Opens in Terminal</source>
-            <translation type="unfinished" />
+            <translation>Отваря се в Terminal</translation>
         </message>
         <message>
             <source>Runs as you</source>
-            <translation type="unfinished" />
+            <translation>Изпълнява се от ваше име</translation>
         </message>
         <message>
             <source>Answer its questions there. A setup window, if it has one, opens on top.</source>
-            <translation type="unfinished" />
+            <translation>Отговорете там на въпросите му. Прозорец за инсталиране, ако има такъв, се отваря отгоре.</translation>
         </message>
         <message>
             <source>With the same access to your files as you</source>
-            <translation type="unfinished" />
+            <translation>Със същия достъп до файловете ви като вас</translation>
         </message>
         <message>
             <source>Edit it instead</source>
-            <translation type="unfinished" />
+            <translation>Редактиране вместо това</translation>
         </message>
         <message>
             <source>Run</source>
-            <translation type="unfinished" />
+            <translation>Стартиране</translation>
         </message>
     </context>
 </TS>

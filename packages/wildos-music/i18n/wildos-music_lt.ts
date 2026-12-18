@@ -636,6 +636,14 @@
             <source>New playlist</source>
             <translation>Naujas grojaraštis</translation>
         </message>
+        <message>
+            <source>Close navigation</source>
+            <translation>Uždaryti naršymo skydelį</translation>
+        </message>
+        <message>
+            <source>Open navigation</source>
+            <translation>Atidaryti naršymo skydelį</translation>
+        </message>
     </context>
     <context>
         <name>TrackHeader</name>

@@ -357,106 +357,106 @@
         <name>RunFile</name>
         <message>
             <source>%1 can't be read. It may belong to another account, or the drive it's on may be gone.</source>
-            <translation type="unfinished" />
+            <translation>Faili %1 ei saa lugeda. See võib kuuluda teisele kontole või pole draivi, millel see asub, enam olemas.</translation>
         </message>
         <message>
             <source>%1 isn't a program or a script, so there's nothing to run.</source>
-            <translation type="unfinished" />
+            <translation>%1 pole programm ega skript, seega pole midagi käivitada.</translation>
         </message>
         <message>
             <source>%1 is made for a different type of processor, so it can't run on this PC. Download the version marked x86_64 or amd64 instead.</source>
-            <translation type="unfinished">%1 on tehtud teist tüüpi protsessorile, seega ei saa see sellel arvutil töötada. Laadi selle asemel alla versioon, millel on märge x86_64 või amd64.</translation>
+            <translation>%1 on tehtud teist tüüpi protsessorile, seega ei saa see sellel arvutil töötada. Laadi selle asemel alla versioon, millel on märge x86_64 või amd64.</translation>
         </message>
         <message>
             <source>This PC is set up so programs can't run from your Home folder, as a security setting. Wild OS won't work round it. Install apps from the Store, or ask whoever manages this PC.</source>
-            <translation type="unfinished" />
+            <translation>See arvuti on turvasättena seadistatud nii, et programmid ei saa sinu kodukaustast käivituda. Wild OS ei lähe sellest mööda. Installi rakendused Store'ist või küsi selle arvuti haldajalt.</translation>
         </message>
         <message>
             <source>Programs can't run from the drive %1 is on. Copy it to a folder in Home, such as Downloads, and open it from there.</source>
-            <translation type="unfinished" />
+            <translation>Programmid ei saa käivituda draivilt, millel %1 asub. Kopeeri see mõnda kodukausta kausta, näiteks Allalaadimised, ja ava see sealt.</translation>
         </message>
         <message>
             <source>%1 needs %2, which isn't on this PC.</source>
-            <translation type="unfinished" />
+            <translation>%1 vajab komponenti %2, mida selles arvutis pole.</translation>
         </message>
         <message>
             <source>%1 can't run from here. Copy it to a folder in Home, such as Downloads, and try again.</source>
-            <translation type="unfinished">%1 ei saa siit käivituda. Kopeeri see mõnda kodukausta kausta, näiteks Allalaadimised, ja proovi uuesti.</translation>
+            <translation>%1 ei saa siit käivituda. Kopeeri see mõnda kodukausta kausta, näiteks Allalaadimised, ja proovi uuesti.</translation>
         </message>
         <message>
             <source>%1 didn't start.</source>
-            <translation type="unfinished" />
+            <translation>%1 ei käivitunud.</translation>
         </message>
         <message>
             <source>Finished. Press Enter to close this window.</source>
-            <translation type="unfinished" />
+            <translation>Valmis. Selle akna sulgemiseks vajuta Enter.</translation>
         </message>
         <message>
             <source>It stopped with an error (code %1). Press Enter to close this window.</source>
-            <translation type="unfinished" />
+            <translation>See peatus veaga (kood %1). Selle akna sulgemiseks vajuta Enter.</translation>
         </message>
         <message>
             <source>Terminal didn't open, so %1 can't run.</source>
-            <translation type="unfinished" />
+            <translation>Terminal ei avanenud, seega ei saa %1 käivituda.</translation>
         </message>
     </context>
     <context>
         <name>RunWindow</name>
         <message>
             <source>Do you want to run this file?</source>
-            <translation type="unfinished" />
+            <translation>Kas soovid selle faili käivitada?</translation>
         </message>
         <message>
             <source>This file can't run</source>
-            <translation type="unfinished" />
+            <translation>Seda faili ei saa käivitada</translation>
         </message>
         <message>
             <source>This is a Linux installer that didn't come from the Store, and nothing has checked it.</source>
-            <translation type="unfinished" />
+            <translation>See on Linuxi installer, mis ei tulnud Store'ist, ja keegi pole seda kontrollinud.</translation>
         </message>
         <message>
             <source>This is a script that didn't come from the Store, and nothing has checked it.</source>
-            <translation type="unfinished" />
+            <translation>See on skript, mis ei tulnud Store'ist, ja keegi pole seda kontrollinud.</translation>
         </message>
         <message>
             <source>This is a Linux program that didn't come from the Store, and nothing has checked it.</source>
-            <translation type="unfinished" />
+            <translation>See on Linuxi programm, mis ei tulnud Store'ist, ja keegi pole seda kontrollinud.</translation>
         </message>
         <message>
             <source>Once it runs, it can open, change or delete anything in your account. Only run it if you trust where it came from.</source>
-            <translation type="unfinished" />
+            <translation>Kui see töötab, saab see sinu kontos kõike avada, muuta või kustutada. Käivita see ainult siis, kui usaldad selle päritolu.</translation>
         </message>
         <message>
             <source>Downloaded from %1</source>
-            <translation type="unfinished" />
+            <translation>Alla laaditud saidilt %1</translation>
         </message>
         <message>
             <source>Only run files you trust</source>
-            <translation type="unfinished" />
+            <translation>Käivita ainult faile, mida usaldad</translation>
         </message>
         <message>
             <source>Opens in Terminal</source>
-            <translation type="unfinished" />
+            <translation>Avaneb Terminalis</translation>
         </message>
         <message>
             <source>Runs as you</source>
-            <translation type="unfinished" />
+            <translation>Töötab sinu nimel</translation>
         </message>
         <message>
             <source>Answer its questions there. A setup window, if it has one, opens on top.</source>
-            <translation type="unfinished" />
+            <translation>Vasta seal selle küsimustele. Kui sellel on häälestusaken, avaneb see kõige peal.</translation>
         </message>
         <message>
             <source>With the same access to your files as you</source>
-            <translation type="unfinished" />
+            <translation>Sinu failidele sama juurdepääsuga nagu sinul</translation>
         </message>
         <message>
             <source>Edit it instead</source>
-            <translation type="unfinished" />
+            <translation>Redigeeri hoopis</translation>
         </message>
         <message>
             <source>Run</source>
-            <translation type="unfinished" />
+            <translation>Käivita</translation>
         </message>
     </context>
 </TS>

@@ -357,106 +357,106 @@
         <name>RunFile</name>
         <message>
             <source>%1 can't be read. It may belong to another account, or the drive it's on may be gone.</source>
-            <translation type="unfinished" />
+            <translation>%1을(를) 읽을 수 없습니다. 다른 계정의 파일이거나 파일이 있던 드라이브가 없어졌을 수 있습니다.</translation>
         </message>
         <message>
             <source>%1 isn't a program or a script, so there's nothing to run.</source>
-            <translation type="unfinished" />
+            <translation>%1은(는) 프로그램이나 스크립트가 아니므로 실행할 것이 없습니다.</translation>
         </message>
         <message>
             <source>%1 is made for a different type of processor, so it can't run on this PC. Download the version marked x86_64 or amd64 instead.</source>
-            <translation type="unfinished">%1은(는) 다른 종류의 프로세서용이라 이 PC에서 실행할 수 없습니다. 대신 x86_64 또는 amd64로 표시된 버전을 다운로드하세요.</translation>
+            <translation>%1은(는) 다른 종류의 프로세서용이라 이 PC에서 실행할 수 없습니다. 대신 x86_64 또는 amd64로 표시된 버전을 다운로드하세요.</translation>
         </message>
         <message>
             <source>This PC is set up so programs can't run from your Home folder, as a security setting. Wild OS won't work round it. Install apps from the Store, or ask whoever manages this PC.</source>
-            <translation type="unfinished" />
+            <translation>이 PC는 보안 설정에 따라 홈 폴더에서 프로그램을 실행할 수 없도록 되어 있습니다. Wild OS는 이 설정을 우회하지 않습니다. Store에서 앱을 설치하거나 이 PC 관리자에게 문의하세요.</translation>
         </message>
         <message>
             <source>Programs can't run from the drive %1 is on. Copy it to a folder in Home, such as Downloads, and open it from there.</source>
-            <translation type="unfinished" />
+            <translation>%1이(가) 있는 드라이브에서는 프로그램을 실행할 수 없습니다. 다운로드 같은 홈 안의 폴더에 복사한 다음 거기에서 여세요.</translation>
         </message>
         <message>
             <source>%1 needs %2, which isn't on this PC.</source>
-            <translation type="unfinished" />
+            <translation>%1에는 %2이(가) 필요하지만 이 PC에 없습니다.</translation>
         </message>
         <message>
             <source>%1 can't run from here. Copy it to a folder in Home, such as Downloads, and try again.</source>
-            <translation type="unfinished">%1은(는) 여기에서 실행할 수 없습니다. 다운로드 같은 홈 안의 폴더에 복사한 후 다시 시도하세요.</translation>
+            <translation>%1은(는) 여기에서 실행할 수 없습니다. 다운로드 같은 홈 안의 폴더에 복사한 후 다시 시도하세요.</translation>
         </message>
         <message>
             <source>%1 didn't start.</source>
-            <translation type="unfinished" />
+            <translation>%1을(를) 시작하지 못했습니다.</translation>
         </message>
         <message>
             <source>Finished. Press Enter to close this window.</source>
-            <translation type="unfinished" />
+            <translation>완료되었습니다. Enter 키를 누르면 이 창이 닫힙니다.</translation>
         </message>
         <message>
             <source>It stopped with an error (code %1). Press Enter to close this window.</source>
-            <translation type="unfinished" />
+            <translation>오류로 중지되었습니다(코드 %1). Enter 키를 누르면 이 창이 닫힙니다.</translation>
         </message>
         <message>
             <source>Terminal didn't open, so %1 can't run.</source>
-            <translation type="unfinished" />
+            <translation>터미널이 열리지 않아 %1을(를) 실행할 수 없습니다.</translation>
         </message>
     </context>
     <context>
         <name>RunWindow</name>
         <message>
             <source>Do you want to run this file?</source>
-            <translation type="unfinished" />
+            <translation>이 파일을 실행하시겠습니까?</translation>
         </message>
         <message>
             <source>This file can't run</source>
-            <translation type="unfinished" />
+            <translation>이 파일은 실행할 수 없습니다</translation>
         </message>
         <message>
             <source>This is a Linux installer that didn't come from the Store, and nothing has checked it.</source>
-            <translation type="unfinished" />
+            <translation>Store에서 받지 않은 Linux 설치 프로그램으로, 아무런 검사도 거치지 않았습니다.</translation>
         </message>
         <message>
             <source>This is a script that didn't come from the Store, and nothing has checked it.</source>
-            <translation type="unfinished" />
+            <translation>Store에서 받지 않은 스크립트로, 아무런 검사도 거치지 않았습니다.</translation>
         </message>
         <message>
             <source>This is a Linux program that didn't come from the Store, and nothing has checked it.</source>
-            <translation type="unfinished" />
+            <translation>Store에서 받지 않은 Linux 프로그램으로, 아무런 검사도 거치지 않았습니다.</translation>
         </message>
         <message>
             <source>Once it runs, it can open, change or delete anything in your account. Only run it if you trust where it came from.</source>
-            <translation type="unfinished" />
+            <translation>실행되면 계정의 모든 항목을 열고, 변경하고, 삭제할 수 있습니다. 출처를 신뢰할 수 있을 때만 실행하세요.</translation>
         </message>
         <message>
             <source>Downloaded from %1</source>
-            <translation type="unfinished" />
+            <translation>%1에서 다운로드함</translation>
         </message>
         <message>
             <source>Only run files you trust</source>
-            <translation type="unfinished" />
+            <translation>신뢰할 수 있는 파일만 실행하세요</translation>
         </message>
         <message>
             <source>Opens in Terminal</source>
-            <translation type="unfinished" />
+            <translation>터미널에서 열림</translation>
         </message>
         <message>
             <source>Runs as you</source>
-            <translation type="unfinished" />
+            <translation>내 권한으로 실행됨</translation>
         </message>
         <message>
             <source>Answer its questions there. A setup window, if it has one, opens on top.</source>
-            <translation type="unfinished" />
+            <translation>터미널에서 질문에 답하세요. 설치 창이 있으면 그 위에 열립니다.</translation>
         </message>
         <message>
             <source>With the same access to your files as you</source>
-            <translation type="unfinished" />
+            <translation>내 파일에 나와 같은 권한으로 액세스합니다</translation>
         </message>
         <message>
             <source>Edit it instead</source>
-            <translation type="unfinished" />
+            <translation>대신 편집</translation>
         </message>
         <message>
             <source>Run</source>
-            <translation type="unfinished" />
+            <translation>실행</translation>
         </message>
     </context>
 </TS>

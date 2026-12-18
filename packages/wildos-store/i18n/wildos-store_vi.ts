@@ -1049,7 +1049,7 @@ Giữ nguyên mọi thứ bạn làm.</translation>
         </message>
         <message>
             <source>Apps installed for everyone on this PC need the administrator password to update.</source>
-            <translation type="unfinished" />
+            <translation>Các ứng dụng được cài cho mọi người trên PC này cần mật khẩu quản trị viên để cập nhật.</translation>
         </message>
     </context>
     <context>
@@ -2177,7 +2177,7 @@ Giữ nguyên mọi thứ bạn làm.</translation>
         </message>
         <message>
             <source>From %1</source>
-            <translation type="unfinished">Từ %1</translation>
+            <translation>Từ %1</translation>
         </message>
     </context>
     <context>

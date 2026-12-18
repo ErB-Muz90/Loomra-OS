@@ -1920,6 +1920,14 @@
             <source>Settings</source>
             <translation>அமைப்புகள்</translation>
         </message>
+        <message>
+            <source>Close navigation</source>
+            <translation>வழிசெலுத்தலை மூடு</translation>
+        </message>
+        <message>
+            <source>Open navigation</source>
+            <translation>வழிசெலுத்தலைத் திற</translation>
+        </message>
     </context>
     <context>
         <name>SignInDialog</name>

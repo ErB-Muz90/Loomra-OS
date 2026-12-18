@@ -3571,7 +3571,7 @@
         </message>
         <message>
             <source>The start-up menu could not be updated, so nothing changes at the next restart. What went wrong is in /var/log/wildos/32bit.log.</source>
-            <translation type="unfinished" />
+            <translation>Het opstartmenu kan niet worden bijgewerkt, dus bij de volgende herstart verandert er niets. Wat er misging staat in /var/log/wildos/32bit.log.</translation>
         </message>
     </context>
     <context>
@@ -3745,11 +3745,11 @@
         </message>
         <message>
             <source>Show seconds in the clock</source>
-            <translation type="unfinished">Seconden weergeven in de klok</translation>
+            <translation>Seconden in de klok tonen</translation>
         </message>
         <message>
             <source>In the taskbar clock</source>
-            <translation type="unfinished" />
+            <translation>In de klok op de taakbalk</translation>
         </message>
     </context>
     <context>
@@ -4505,11 +4505,11 @@
         </message>
         <message>
             <source>Its driver is installed and starts after a restart.</source>
-            <translation type="unfinished" />
+            <translation>Het stuurprogramma is geïnstalleerd en start na een herstart.</translation>
         </message>
         <message>
             <source>Linux has no driver for it. Wild OS can download one, with the camera's own software from Apple.</source>
-            <translation type="unfinished" />
+            <translation>Linux heeft er geen stuurprogramma voor. Wild OS kan er een downloaden, met de eigen software van de camera van Apple.</translation>
         </message>
     </context>
     <context>
@@ -4972,78 +4972,78 @@
         <name>FaceTimeCamera</name>
         <message>
             <source>Waiting for your password</source>
-            <translation type="unfinished">Wachten op je wachtwoord</translation>
+            <translation>Wachten op je wachtwoord</translation>
         </message>
         <message>
             <source>Nothing was changed because the password was not given.</source>
-            <translation type="unfinished">Er is niets gewijzigd omdat het wachtwoord niet is opgegeven.</translation>
+            <translation>Er is niets gewijzigd omdat het wachtwoord niet is opgegeven.</translation>
         </message>
         <message>
             <source>The driver could not be set up on this PC, so nothing was changed.</source>
-            <translation type="unfinished">Het stuurprogramma kon niet worden ingesteld op deze pc, dus er is niets gewijzigd.</translation>
+            <translation>Het stuurprogramma kan niet worden ingesteld op deze pc, dus er is niets gewijzigd.</translation>
         </message>
         <message>
             <source>The camera's software could not be downloaded from Apple, so nothing was changed. Check the internet connection and try again.</source>
-            <translation type="unfinished" />
+            <translation>De software van de camera kan niet worden gedownload van Apple, dus er is niets gewijzigd. Controleer de internetverbinding en probeer het opnieuw.</translation>
         </message>
         <message>
             <source>The driver could not be removed. Try again.</source>
-            <translation type="unfinished">Het stuurprogramma kon niet worden verwijderd. Probeer het opnieuw.</translation>
+            <translation>Het stuurprogramma kan niet worden verwijderd. Probeer het opnieuw.</translation>
         </message>
         <message>
             <source>The driver could not be downloaded. Check the internet connection and try again.</source>
-            <translation type="unfinished">Het stuurprogramma kon niet worden gedownload. Controleer de internetverbinding en probeer het opnieuw.</translation>
+            <translation>Het stuurprogramma kan niet worden gedownload. Controleer de internetverbinding en probeer het opnieuw.</translation>
         </message>
     </context>
     <context>
         <name>FaceTimeCameraCard</name>
         <message>
             <source>FaceTime HD camera</source>
-            <translation type="unfinished" />
+            <translation>FaceTime HD-camera</translation>
         </message>
         <message>
             <source>This takes a minute or two.</source>
-            <translation type="unfinished">Dit duurt een minuut of twee.</translation>
+            <translation>Dit duurt een minuut of twee.</translation>
         </message>
         <message>
             <source>Try again</source>
-            <translation type="unfinished">Opnieuw proberen</translation>
+            <translation>Opnieuw proberen</translation>
         </message>
         <message>
             <source>One more step at the next restart</source>
-            <translation type="unfinished">Nog één stap bij de volgende herstart</translation>
+            <translation>Nog één stap bij de volgende herstart</translation>
         </message>
         <message>
             <source>Secure Boot is on, so your Mac needs to trust the key that signed the camera's driver. When it restarts, a blue screen appears before Wild OS. Press a key to continue, then choose Enroll MOK, Continue and Yes, type this code and press Enter, then choose Reboot.</source>
-            <translation type="unfinished" />
+            <translation>Secure Boot staat aan, dus je Mac moet de sleutel vertrouwen waarmee het stuurprogramma van de camera is ondertekend. Bij het opnieuw opstarten verschijnt er een blauw scherm vóór Wild OS. Druk op een toets om door te gaan, kies dan Enroll MOK, Continue en Yes, typ deze code en druk op Enter, en kies daarna Reboot.</translation>
         </message>
         <message>
             <source>Nothing appears on screen as you type it. If the blue screen goes by, the camera stays off until the key is enrolled. Remove the driver and get it again from here for a new code.</source>
-            <translation type="unfinished" />
+            <translation>Er verschijnt niets op het scherm terwijl je typt. Als het blauwe scherm voorbijgaat, blijft de camera uit tot de sleutel is geregistreerd. Verwijder het stuurprogramma en haal het hier opnieuw op voor een nieuwe code.</translation>
         </message>
         <message>
             <source>Restart to finish</source>
-            <translation type="unfinished" />
+            <translation>Opnieuw opstarten om te voltooien</translation>
         </message>
         <message>
             <source>The camera starts after the restart.</source>
-            <translation type="unfinished" />
+            <translation>De camera start na de herstart.</translation>
         </message>
         <message>
             <source>Restart now</source>
-            <translation type="unfinished">Nu opnieuw opstarten</translation>
+            <translation>Nu opnieuw opstarten</translation>
         </message>
         <message>
             <source>Ready. Your apps can use the camera now.</source>
-            <translation type="unfinished" />
+            <translation>Klaar. Je apps kunnen de camera nu gebruiken.</translation>
         </message>
         <message>
             <source>Driver installed, but the camera didn't start. Restart your Mac to try again.</source>
-            <translation type="unfinished" />
+            <translation>Stuurprogramma geïnstalleerd, maar de camera is niet gestart. Start je Mac opnieuw op om het nog eens te proberen.</translation>
         </message>
         <message>
             <source>Remove driver</source>
-            <translation type="unfinished">Stuurprogramma verwijderen</translation>
+            <translation>Stuurprogramma verwijderen</translation>
         </message>
     </context>
     <context>
@@ -7140,11 +7140,11 @@
         </message>
         <message>
             <source>The package manager stopped before changing anything. Show details has what it said.</source>
-            <translation type="unfinished" />
+            <translation>Pakketbeheer is gestopt voordat er iets werd gewijzigd. Onder Details tonen staat wat het meldde.</translation>
         </message>
         <message>
             <source>The package manager stopped before changing anything. It said: %1</source>
-            <translation type="unfinished" />
+            <translation>Pakketbeheer is gestopt voordat er iets werd gewijzigd. Melding: %1</translation>
         </message>
     </context>
     <context>
@@ -10905,35 +10905,35 @@
         </message>
         <message>
             <source>Files and folders</source>
-            <translation type="unfinished">Bestanden en mappen</translation>
+            <translation>Bestanden en mappen</translation>
         </message>
         <message>
             <source>Click items as follows</source>
-            <translation type="unfinished" />
+            <translation>Op items klikken op de volgende manier</translation>
         </message>
         <message>
             <source>For Files, the desktop and the open and save windows of every app</source>
-            <translation type="unfinished" />
+            <translation>Voor Bestanden, het bureaublad en de vensters voor openen en opslaan van elke app</translation>
         </message>
         <message>
             <source>Double-click to open an item</source>
-            <translation type="unfinished" />
+            <translation>Dubbelklik om een item te openen</translation>
         </message>
         <message>
             <source>Single-click to open an item</source>
-            <translation type="unfinished" />
+            <translation>Klik één keer om een item te openen</translation>
         </message>
         <message>
             <source>Underline icon titles</source>
-            <translation type="unfinished" />
+            <translation>Pictogramtitels onderstrepen</translation>
         </message>
         <message>
             <source>Only when I point at them</source>
-            <translation type="unfinished" />
+            <translation>Alleen als ik ze aanwijs</translation>
         </message>
         <message>
             <source>Always</source>
-            <translation type="unfinished">Altijd</translation>
+            <translation>Altijd</translation>
         </message>
     </context>
     <context>
@@ -11084,47 +11084,47 @@
         </message>
         <message>
             <source>Corners and edges do nothing while the app in front fills the screen</source>
-            <translation type="unfinished" />
+            <translation>Hoeken en randen doen niets zolang de app op de voorgrond het scherm vult</translation>
         </message>
         <message>
             <source>How long the pointer rests in a corner, or pushes against an edge, before it acts</source>
-            <translation type="unfinished" />
+            <translation>Hoe lang de aanwijzer in een hoek blijft, of tegen een rand duwt, voordat er iets gebeurt</translation>
         </message>
         <message>
             <source>Every corner and edge does nothing until you choose</source>
-            <translation type="unfinished" />
+            <translation>Geen enkele hoek of rand doet iets tot je een keuze maakt</translation>
         </message>
         <message>
             <source>Hot edges</source>
-            <translation type="unfinished" />
+            <translation>Actieve randen</translation>
         </message>
         <message>
             <source>Top edge</source>
-            <translation type="unfinished" />
+            <translation>Bovenrand</translation>
         </message>
         <message>
             <source>Bottom edge</source>
-            <translation type="unfinished" />
+            <translation>Onderrand</translation>
         </message>
         <message>
             <source>Left edge</source>
-            <translation type="unfinished" />
+            <translation>Linkerrand</translation>
         </message>
         <message>
             <source>Right edge</source>
-            <translation type="unfinished" />
+            <translation>Rechterrand</translation>
         </message>
         <message>
             <source>Push the pointer against the middle of the edge</source>
-            <translation type="unfinished" />
+            <translation>Duw de aanwijzer tegen het midden van de rand</translation>
         </message>
         <message>
             <source>Hold</source>
-            <translation type="unfinished">Ingedrukt houden</translation>
+            <translation>Vasthouden</translation>
         </message>
         <message>
             <source>%1, key to hold</source>
-            <translation type="unfinished">%1, toets om ingedrukt te houden</translation>
+            <translation>%1, toets om vast te houden</translation>
         </message>
     </context>
     <context>
@@ -19575,23 +19575,23 @@
         </message>
         <message>
             <source>5.1 surround</source>
-            <translation type="unfinished" />
+            <translation>5.1-surround</translation>
         </message>
         <message>
             <source>7.1 surround</source>
-            <translation type="unfinished" />
+            <translation>7.1-surround</translation>
         </message>
         <message>
             <source>Stereo</source>
-            <translation type="unfinished" />
+            <translation>Stereo</translation>
         </message>
         <message>
             <source>Speaker setup</source>
-            <translation type="unfinished" />
+            <translation>Luidsprekerconfiguratie</translation>
         </message>
         <message>
             <source>The speakers this output plays to. A home cinema receiver or a TV with surround can take 5.1 or 7.1.</source>
-            <translation type="unfinished" />
+            <translation>De luidsprekers waarop deze uitvoer afspeelt. Een thuisbioscoopreceiver of een tv met surround kan 5.1 of 7.1 aan.</translation>
         </message>
     </context>
     <context>
@@ -20015,7 +20015,7 @@
         </message>
         <message>
             <source>Not on yet: the start-up menu could not be updated, so restarting won't finish it. Turn it off and on again to try again. What went wrong is in /var/log/wildos/32bit.log.</source>
-            <translation type="unfinished" />
+            <translation>Nog niet aan: het opstartmenu kan niet worden bijgewerkt, dus opnieuw opstarten maakt het niet af. Zet het uit en weer aan om het opnieuw te proberen. Wat er misging staat in /var/log/wildos/32bit.log.</translation>
         </message>
     </context>
     <context>
@@ -20812,15 +20812,15 @@
         </message>
         <message>
             <source>Start</source>
-            <translation type="unfinished">Starten</translation>
+            <translation>Start</translation>
         </message>
         <message>
             <source>Let me resize Start</source>
-            <translation type="unfinished" />
+            <translation>Formaat van Start laten wijzigen</translation>
         </message>
         <message>
             <source>Drag Start's top or side edge to fit more pinned apps. Off, its edges stay put and Start keeps the size it has</source>
-            <translation type="unfinished" />
+            <translation>Sleep de boven- of zijrand van Start om meer vastgemaakte apps kwijt te kunnen. Uit, dan blijven de randen staan en houdt Start zijn huidige formaat</translation>
         </message>
     </context>
     <context>
@@ -21380,23 +21380,23 @@
         </message>
         <message>
             <source>Tap</source>
-            <translation type="unfinished" />
+            <translation>Tikken</translation>
         </message>
         <message>
             <source>Opens quick settings. Works when tapping to click is on, and takes the place of the middle click</source>
-            <translation type="unfinished" />
+            <translation>Opent snelle instellingen. Werkt wanneer tikken om te klikken aan staat, en vervangt de middelste klik</translation>
         </message>
         <message>
             <source>Opens notifications and the calendar</source>
-            <translation type="unfinished" />
+            <translation>Opent meldingen en de agenda</translation>
         </message>
         <message>
             <source>Three-finger tap</source>
-            <translation type="unfinished" />
+            <translation>Tikken met drie vingers</translation>
         </message>
         <message>
             <source>Four-finger tap</source>
-            <translation type="unfinished" />
+            <translation>Tikken met vier vingers</translation>
         </message>
     </context>
     <context>
@@ -22182,11 +22182,11 @@
         </message>
         <message>
             <source>Updates still install, but Wild OS won't restart for them between %1 and %2.</source>
-            <translation type="unfinished" />
+            <translation>Updates worden nog steeds geïnstalleerd, maar Wild OS start er tussen %1 en %2 niet voor opnieuw op.</translation>
         </message>
         <message>
             <source>Wild OS checks for updates every few hours and installs them in the background, at any time of day. Only the restart waits for you.</source>
-            <translation type="unfinished" />
+            <translation>Wild OS zoekt om de paar uur naar updates en installeert ze op de achtergrond, op elk moment van de dag. Alleen het opnieuw opstarten wacht op jou.</translation>
         </message>
     </context>
     <context>

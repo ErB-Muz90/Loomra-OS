@@ -938,7 +938,7 @@
         </message>
         <message>
             <source>Send / Receive</source>
-            <translation type="unfinished" />
+            <translation>Gửi/Nhận</translation>
         </message>
     </context>
     <context>
@@ -2819,27 +2819,27 @@
         <name>MailTray</name>
         <message>
             <source>Mail</source>
-            <translation type="unfinished">Thư</translation>
+            <translation>Thư</translation>
         </message>
         <message>
             <source>Open Mail</source>
-            <translation type="unfinished" />
+            <translation>Mở Thư</translation>
         </message>
         <message>
             <source>Work offline</source>
-            <translation type="unfinished" />
+            <translation>Làm việc ngoại tuyến</translation>
         </message>
         <message>
             <source>Quit Mail</source>
-            <translation type="unfinished" />
+            <translation>Thoát Thư</translation>
         </message>
         <message>
             <source>Working offline</source>
-            <translation type="unfinished" />
+            <translation>Đang làm việc ngoại tuyến</translation>
         </message>
         <message>
             <source>Checking for new mail</source>
-            <translation type="unfinished" />
+            <translation>Đang kiểm tra thư mới</translation>
         </message>
     </context>
     <context>
@@ -3386,23 +3386,23 @@ Di chuyển tài khoản lên hoặc xuống: Alt+Up, Alt+Down</translation>
         </message>
         <message>
             <source>You're working offline. Nothing connects until you go back online, and anything you send waits in the Outbox.</source>
-            <translation type="unfinished" />
+            <translation>Bạn đang làm việc ngoại tuyến. Không có gì kết nối cho đến khi bạn trực tuyến trở lại, và mọi thứ bạn gửi sẽ chờ trong Hộp thư đi.</translation>
         </message>
         <message>
             <source>Work online</source>
-            <translation type="unfinished" />
+            <translation>Làm việc trực tuyến</translation>
         </message>
         <message>
             <source>Send / Receive</source>
-            <translation type="unfinished" />
+            <translation>Gửi/Nhận</translation>
         </message>
         <message>
             <source>Send and receive</source>
-            <translation type="unfinished" />
+            <translation>Gửi và nhận</translation>
         </message>
         <message>
             <source>Check for new mail and send what is waiting in the Outbox</source>
-            <translation type="unfinished" />
+            <translation>Kiểm tra thư mới và gửi những gì đang chờ trong Hộp thư đi</translation>
         </message>
     </context>
     <context>
@@ -4816,7 +4816,7 @@ Chủ đề: %2
         </message>
         <message>
             <source>Send / Receive</source>
-            <translation type="unfinished" />
+            <translation>Gửi/Nhận</translation>
         </message>
     </context>
     <context>
@@ -6946,15 +6946,15 @@ Chủ đề: %2
         <name>WorkOfflineButton</name>
         <message>
             <source>Work offline</source>
-            <translation type="unfinished" />
+            <translation>Làm việc ngoại tuyến</translation>
         </message>
         <message>
             <source>Working offline. Turn off to connect again.</source>
-            <translation type="unfinished" />
+            <translation>Đang làm việc ngoại tuyến. Tắt để kết nối lại.</translation>
         </message>
         <message>
             <source>Stop Mail, Calendar, People and Tasks connecting until you turn this off</source>
-            <translation type="unfinished" />
+            <translation>Ngừng kết nối Thư, Lịch, Danh bạ và Tác vụ cho đến khi bạn tắt tùy chọn này</translation>
         </message>
     </context>
 </TS>

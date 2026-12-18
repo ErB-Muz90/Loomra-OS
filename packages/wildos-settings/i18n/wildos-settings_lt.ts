@@ -3574,7 +3574,7 @@
         </message>
         <message>
             <source>The start-up menu could not be updated, so nothing changes at the next restart. What went wrong is in /var/log/wildos/32bit.log.</source>
-            <translation type="unfinished" />
+            <translation>Nepavyko atnaujinti paleidimo meniu, todėl kitą kartą paleidus iš naujo niekas nepasikeis. Kas nepavyko, rasite /var/log/wildos/32bit.log.</translation>
         </message>
     </context>
     <context>
@@ -3748,11 +3748,11 @@
         </message>
         <message>
             <source>Show seconds in the clock</source>
-            <translation type="unfinished">Rodyti sekundes laikrodyje</translation>
+            <translation>Rodyti sekundes laikrodyje</translation>
         </message>
         <message>
             <source>In the taskbar clock</source>
-            <translation type="unfinished" />
+            <translation>Užduočių juostos laikrodyje</translation>
         </message>
     </context>
     <context>
@@ -4508,11 +4508,11 @@
         </message>
         <message>
             <source>Its driver is installed and starts after a restart.</source>
-            <translation type="unfinished" />
+            <translation>Jo tvarkyklė įdiegta ir pasileis po paleidimo iš naujo.</translation>
         </message>
         <message>
             <source>Linux has no driver for it. Wild OS can download one, with the camera's own software from Apple.</source>
-            <translation type="unfinished" />
+            <translation>Linux neturi jam tvarkyklės. Wild OS gali ją atsisiųsti kartu su pačios kameros programine įranga iš Apple.</translation>
         </message>
     </context>
     <context>
@@ -4975,78 +4975,78 @@
         <name>FaceTimeCamera</name>
         <message>
             <source>Waiting for your password</source>
-            <translation type="unfinished" />
+            <translation>Laukiama slaptažodžio</translation>
         </message>
         <message>
             <source>Nothing was changed because the password was not given.</source>
-            <translation type="unfinished" />
+            <translation>Niekas nepakeista, nes nebuvo įvestas slaptažodis.</translation>
         </message>
         <message>
             <source>The driver could not be set up on this PC, so nothing was changed.</source>
-            <translation type="unfinished">Tvarkyklės nepavyko nustatyti šiame kompiuteryje, todėl niekas nepakeista.</translation>
+            <translation>Tvarkyklės nepavyko nustatyti šiame kompiuteryje, todėl niekas nepakeista.</translation>
         </message>
         <message>
             <source>The camera's software could not be downloaded from Apple, so nothing was changed. Check the internet connection and try again.</source>
-            <translation type="unfinished" />
+            <translation>Kameros programinės įrangos nepavyko atsisiųsti iš Apple, todėl niekas nepakeista. Patikrinkite interneto ryšį ir bandykite dar kartą.</translation>
         </message>
         <message>
             <source>The driver could not be removed. Try again.</source>
-            <translation type="unfinished">Tvarkyklės nepavyko pašalinti. Bandykite dar kartą.</translation>
+            <translation>Tvarkyklės nepavyko pašalinti. Bandykite dar kartą.</translation>
         </message>
         <message>
             <source>The driver could not be downloaded. Check the internet connection and try again.</source>
-            <translation type="unfinished">Tvarkyklės nepavyko atsisiųsti. Patikrinkite interneto ryšį ir bandykite dar kartą.</translation>
+            <translation>Tvarkyklės nepavyko atsisiųsti. Patikrinkite interneto ryšį ir bandykite dar kartą.</translation>
         </message>
     </context>
     <context>
         <name>FaceTimeCameraCard</name>
         <message>
             <source>FaceTime HD camera</source>
-            <translation type="unfinished" />
+            <translation>FaceTime HD kamera</translation>
         </message>
         <message>
             <source>This takes a minute or two.</source>
-            <translation type="unfinished">Tai užtrunka minutę ar dvi.</translation>
+            <translation>Tai užtrunka minutę ar dvi.</translation>
         </message>
         <message>
             <source>Try again</source>
-            <translation type="unfinished">Bandyti dar kartą</translation>
+            <translation>Bandyti dar kartą</translation>
         </message>
         <message>
             <source>One more step at the next restart</source>
-            <translation type="unfinished">Dar vienas žingsnis kitą kartą paleidus iš naujo</translation>
+            <translation>Dar vienas žingsnis kitą kartą paleidus iš naujo</translation>
         </message>
         <message>
             <source>Secure Boot is on, so your Mac needs to trust the key that signed the camera's driver. When it restarts, a blue screen appears before Wild OS. Press a key to continue, then choose Enroll MOK, Continue and Yes, type this code and press Enter, then choose Reboot.</source>
-            <translation type="unfinished" />
+            <translation>Saugusis įkrovimas įjungtas, todėl jūsų Mac turi pasitikėti raktu, kuriuo pasirašyta kameros tvarkyklė. Paleidus iš naujo, prieš Wild OS pasirodo mėlynas ekranas. Paspauskite klavišą, kad tęstumėte, tada pasirinkite Enroll MOK, Continue ir Yes, įveskite šį kodą ir paspauskite Enter, tada pasirinkite Reboot.</translation>
         </message>
         <message>
             <source>Nothing appears on screen as you type it. If the blue screen goes by, the camera stays off until the key is enrolled. Remove the driver and get it again from here for a new code.</source>
-            <translation type="unfinished" />
+            <translation>Įvedant nieko nesimato ekrane. Jei mėlynas ekranas praslinko, kamera lieka išjungta, kol raktas neįregistruotas. Pašalinkite tvarkyklę ir gaukite ją dar kartą iš čia, kad gautumėte naują kodą.</translation>
         </message>
         <message>
             <source>Restart to finish</source>
-            <translation type="unfinished" />
+            <translation>Paleiskite iš naujo, kad baigtumėte</translation>
         </message>
         <message>
             <source>The camera starts after the restart.</source>
-            <translation type="unfinished" />
+            <translation>Kamera pasileis po paleidimo iš naujo.</translation>
         </message>
         <message>
             <source>Restart now</source>
-            <translation type="unfinished">Paleisti iš naujo dabar</translation>
+            <translation>Paleisti iš naujo dabar</translation>
         </message>
         <message>
             <source>Ready. Your apps can use the camera now.</source>
-            <translation type="unfinished" />
+            <translation>Paruošta. Jūsų programos jau gali naudoti kamerą.</translation>
         </message>
         <message>
             <source>Driver installed, but the camera didn't start. Restart your Mac to try again.</source>
-            <translation type="unfinished" />
+            <translation>Tvarkyklė įdiegta, bet kamera nepasileido. Paleiskite Mac iš naujo, kad bandytumėte dar kartą.</translation>
         </message>
         <message>
             <source>Remove driver</source>
-            <translation type="unfinished">Pašalinti tvarkyklę</translation>
+            <translation>Pašalinti tvarkyklę</translation>
         </message>
     </context>
     <context>
@@ -7144,11 +7144,11 @@
         </message>
         <message>
             <source>The package manager stopped before changing anything. Show details has what it said.</source>
-            <translation type="unfinished" />
+            <translation>Paketų tvarkytuvė sustojo nieko nepakeitusi. Ką ji pranešė, rasite paspaudę Rodyti išsamią informaciją.</translation>
         </message>
         <message>
             <source>The package manager stopped before changing anything. It said: %1</source>
-            <translation type="unfinished" />
+            <translation>Paketų tvarkytuvė sustojo nieko nepakeitusi. Ji pranešė: %1</translation>
         </message>
     </context>
     <context>
@@ -10913,35 +10913,35 @@
         </message>
         <message>
             <source>Files and folders</source>
-            <translation type="unfinished">Failai ir aplankai</translation>
+            <translation>Failai ir aplankai</translation>
         </message>
         <message>
             <source>Click items as follows</source>
-            <translation type="unfinished" />
+            <translation>Spustelėkite elementus taip</translation>
         </message>
         <message>
             <source>For Files, the desktop and the open and save windows of every app</source>
-            <translation type="unfinished" />
+            <translation>Failams, darbalaukiui ir visų programų atidarymo bei įrašymo langams</translation>
         </message>
         <message>
             <source>Double-click to open an item</source>
-            <translation type="unfinished" />
+            <translation>Dukart spustelėkite, kad atidarytumėte elementą</translation>
         </message>
         <message>
             <source>Single-click to open an item</source>
-            <translation type="unfinished" />
+            <translation>Vienu spustelėjimu atidaryti elementą</translation>
         </message>
         <message>
             <source>Underline icon titles</source>
-            <translation type="unfinished" />
+            <translation>Pabraukti piktogramų pavadinimus</translation>
         </message>
         <message>
             <source>Only when I point at them</source>
-            <translation type="unfinished" />
+            <translation>Tik kai nukreipiu į juos žymiklį</translation>
         </message>
         <message>
             <source>Always</source>
-            <translation type="unfinished">Visada</translation>
+            <translation>Visada</translation>
         </message>
     </context>
     <context>
@@ -11092,47 +11092,47 @@
         </message>
         <message>
             <source>Corners and edges do nothing while the app in front fills the screen</source>
-            <translation type="unfinished" />
+            <translation>Kampai ir kraštai nieko nedaro, kol priekyje esanti programa užpildo ekraną</translation>
         </message>
         <message>
             <source>How long the pointer rests in a corner, or pushes against an edge, before it acts</source>
-            <translation type="unfinished" />
+            <translation>Kiek laiko žymiklis turi būti kampe arba stumti kraštą, kol kas nors įvyksta</translation>
         </message>
         <message>
             <source>Every corner and edge does nothing until you choose</source>
-            <translation type="unfinished" />
+            <translation>Joks kampas ar kraštas nieko nedaro, kol nepasirinksite</translation>
         </message>
         <message>
             <source>Hot edges</source>
-            <translation type="unfinished" />
+            <translation>Aktyvieji kraštai</translation>
         </message>
         <message>
             <source>Top edge</source>
-            <translation type="unfinished" />
+            <translation>Viršutinis kraštas</translation>
         </message>
         <message>
             <source>Bottom edge</source>
-            <translation type="unfinished" />
+            <translation>Apatinis kraštas</translation>
         </message>
         <message>
             <source>Left edge</source>
-            <translation type="unfinished" />
+            <translation>Kairysis kraštas</translation>
         </message>
         <message>
             <source>Right edge</source>
-            <translation type="unfinished" />
+            <translation>Dešinysis kraštas</translation>
         </message>
         <message>
             <source>Push the pointer against the middle of the edge</source>
-            <translation type="unfinished" />
+            <translation>Stumkite žymiklį į krašto vidurį</translation>
         </message>
         <message>
             <source>Hold</source>
-            <translation type="unfinished">Laikyti nuspaudus</translation>
+            <translation>Laikyti</translation>
         </message>
         <message>
             <source>%1, key to hold</source>
-            <translation type="unfinished">%1, laikomas klavišas</translation>
+            <translation>%1, laikomas klavišas</translation>
         </message>
     </context>
     <context>
@@ -19588,23 +19588,23 @@
         </message>
         <message>
             <source>5.1 surround</source>
-            <translation type="unfinished" />
+            <translation>5.1 erdvinis garsas</translation>
         </message>
         <message>
             <source>7.1 surround</source>
-            <translation type="unfinished" />
+            <translation>7.1 erdvinis garsas</translation>
         </message>
         <message>
             <source>Stereo</source>
-            <translation type="unfinished" />
+            <translation>Stereo</translation>
         </message>
         <message>
             <source>Speaker setup</source>
-            <translation type="unfinished" />
+            <translation>Garsiakalbių sąranka</translation>
         </message>
         <message>
             <source>The speakers this output plays to. A home cinema receiver or a TV with surround can take 5.1 or 7.1.</source>
-            <translation type="unfinished" />
+            <translation>Garsiakalbiai, į kuriuos groja ši išvestis. Namų kino imtuvas arba televizorius su erdviniu garsu gali priimti 5.1 arba 7.1.</translation>
         </message>
     </context>
     <context>
@@ -20028,7 +20028,7 @@
         </message>
         <message>
             <source>Not on yet: the start-up menu could not be updated, so restarting won't finish it. Turn it off and on again to try again. What went wrong is in /var/log/wildos/32bit.log.</source>
-            <translation type="unfinished" />
+            <translation>Dar neįjungta: nepavyko atnaujinti paleidimo meniu, todėl paleidus iš naujo tai nebus baigta. Išjunkite ir vėl įjunkite, kad bandytumėte dar kartą. Kas nepavyko, rasite /var/log/wildos/32bit.log.</translation>
         </message>
     </context>
     <context>
@@ -20825,15 +20825,15 @@
         </message>
         <message>
             <source>Start</source>
-            <translation type="unfinished">Pradėti</translation>
+            <translation>Pradžia</translation>
         </message>
         <message>
             <source>Let me resize Start</source>
-            <translation type="unfinished" />
+            <translation>Leisti keisti Pradžios dydį</translation>
         </message>
         <message>
             <source>Drag Start's top or side edge to fit more pinned apps. Off, its edges stay put and Start keeps the size it has</source>
-            <translation type="unfinished" />
+            <translation>Vilkite Pradžios viršutinį arba šoninį kraštą, kad tilptų daugiau prisegtų programų. Išjungus kraštai lieka vietoje, o Pradžia išlaiko savo dydį</translation>
         </message>
     </context>
     <context>
@@ -21393,23 +21393,23 @@
         </message>
         <message>
             <source>Tap</source>
-            <translation type="unfinished" />
+            <translation>Bakstelėjimas</translation>
         </message>
         <message>
             <source>Opens quick settings. Works when tapping to click is on, and takes the place of the middle click</source>
-            <translation type="unfinished" />
+            <translation>Atidaro sparčiuosius nustatymus. Veikia, kai įjungtas bakstelėjimas spustelėjimui, ir pakeičia vidurinį spustelėjimą</translation>
         </message>
         <message>
             <source>Opens notifications and the calendar</source>
-            <translation type="unfinished" />
+            <translation>Atidaro pranešimus ir kalendorių</translation>
         </message>
         <message>
             <source>Three-finger tap</source>
-            <translation type="unfinished" />
+            <translation>Bakstelėjimas trimis pirštais</translation>
         </message>
         <message>
             <source>Four-finger tap</source>
-            <translation type="unfinished" />
+            <translation>Bakstelėjimas keturiais pirštais</translation>
         </message>
     </context>
     <context>
@@ -22196,11 +22196,11 @@
         </message>
         <message>
             <source>Updates still install, but Wild OS won't restart for them between %1 and %2.</source>
-            <translation type="unfinished" />
+            <translation>Naujinimai vis tiek diegiami, bet Wild OS nebus dėl jų paleidžiama iš naujo nuo %1 iki %2.</translation>
         </message>
         <message>
             <source>Wild OS checks for updates every few hours and installs them in the background, at any time of day. Only the restart waits for you.</source>
-            <translation type="unfinished" />
+            <translation>Wild OS kas kelias valandas ieško naujinimų ir diegia juos fone bet kuriuo paros metu. Tik paleidimas iš naujo laukia jūsų.</translation>
         </message>
     </context>
     <context>

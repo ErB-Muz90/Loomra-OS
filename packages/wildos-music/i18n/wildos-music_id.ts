@@ -636,6 +636,14 @@
             <source>New playlist</source>
             <translation>Playlist baru</translation>
         </message>
+        <message>
+            <source>Close navigation</source>
+            <translation>Tutup navigasi</translation>
+        </message>
+        <message>
+            <source>Open navigation</source>
+            <translation>Buka navigasi</translation>
+        </message>
     </context>
     <context>
         <name>TrackHeader</name>

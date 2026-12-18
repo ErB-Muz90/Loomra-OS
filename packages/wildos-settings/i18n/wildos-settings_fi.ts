@@ -3571,7 +3571,7 @@
         </message>
         <message>
             <source>The start-up menu could not be updated, so nothing changes at the next restart. What went wrong is in /var/log/wildos/32bit.log.</source>
-            <translation type="unfinished" />
+            <translation>Käynnistysvalikkoa ei voitu päivittää, joten mikään ei muutu seuraavassa uudelleenkäynnistyksessä. Virheen tiedot ovat tiedostossa /var/log/wildos/32bit.log.</translation>
         </message>
     </context>
     <context>
@@ -3745,11 +3745,11 @@
         </message>
         <message>
             <source>Show seconds in the clock</source>
-            <translation type="unfinished">Näytä sekunnit kellossa</translation>
+            <translation>Näytä sekunnit kellossa</translation>
         </message>
         <message>
             <source>In the taskbar clock</source>
-            <translation type="unfinished" />
+            <translation>Tehtäväpalkin kellossa</translation>
         </message>
     </context>
     <context>
@@ -4505,11 +4505,11 @@
         </message>
         <message>
             <source>Its driver is installed and starts after a restart.</source>
-            <translation type="unfinished" />
+            <translation>Sen ajuri on asennettu ja käynnistyy uudelleenkäynnistyksen jälkeen.</translation>
         </message>
         <message>
             <source>Linux has no driver for it. Wild OS can download one, with the camera's own software from Apple.</source>
-            <translation type="unfinished" />
+            <translation>Linuxissa ei ole sille ajuria. Wild OS voi ladata sellaisen yhdessä kameran oman Applen ohjelmiston kanssa.</translation>
         </message>
     </context>
     <context>
@@ -4972,78 +4972,78 @@
         <name>FaceTimeCamera</name>
         <message>
             <source>Waiting for your password</source>
-            <translation type="unfinished">Odotetaan salasanaasi</translation>
+            <translation>Odotetaan salasanaasi</translation>
         </message>
         <message>
             <source>Nothing was changed because the password was not given.</source>
-            <translation type="unfinished">Mitään ei muutettu, koska salasanaa ei annettu.</translation>
+            <translation>Mitään ei muutettu, koska salasanaa ei annettu.</translation>
         </message>
         <message>
             <source>The driver could not be set up on this PC, so nothing was changed.</source>
-            <translation type="unfinished">Ajuria ei voitu ottaa käyttöön tässä tietokoneessa, joten mitään ei muutettu.</translation>
+            <translation>Ajuria ei voitu ottaa käyttöön tässä tietokoneessa, joten mitään ei muutettu.</translation>
         </message>
         <message>
             <source>The camera's software could not be downloaded from Apple, so nothing was changed. Check the internet connection and try again.</source>
-            <translation type="unfinished" />
+            <translation>Kameran ohjelmistoa ei voitu ladata Applelta, joten mitään ei muutettu. Tarkista internetyhteys ja yritä uudelleen.</translation>
         </message>
         <message>
             <source>The driver could not be removed. Try again.</source>
-            <translation type="unfinished">Ajuria ei voitu poistaa. Yritä uudelleen.</translation>
+            <translation>Ajuria ei voitu poistaa. Yritä uudelleen.</translation>
         </message>
         <message>
             <source>The driver could not be downloaded. Check the internet connection and try again.</source>
-            <translation type="unfinished">Ajuria ei voitu ladata. Tarkista internetyhteys ja yritä uudelleen.</translation>
+            <translation>Ajuria ei voitu ladata. Tarkista internetyhteys ja yritä uudelleen.</translation>
         </message>
     </context>
     <context>
         <name>FaceTimeCameraCard</name>
         <message>
             <source>FaceTime HD camera</source>
-            <translation type="unfinished" />
+            <translation>FaceTime HD -kamera</translation>
         </message>
         <message>
             <source>This takes a minute or two.</source>
-            <translation type="unfinished">Tämä kestää minuutin tai pari.</translation>
+            <translation>Tämä kestää minuutin tai pari.</translation>
         </message>
         <message>
             <source>Try again</source>
-            <translation type="unfinished">Yritä uudelleen</translation>
+            <translation>Yritä uudelleen</translation>
         </message>
         <message>
             <source>One more step at the next restart</source>
-            <translation type="unfinished">Yksi vaihe lisää seuraavassa uudelleenkäynnistyksessä</translation>
+            <translation>Yksi vaihe lisää seuraavassa uudelleenkäynnistyksessä</translation>
         </message>
         <message>
             <source>Secure Boot is on, so your Mac needs to trust the key that signed the camera's driver. When it restarts, a blue screen appears before Wild OS. Press a key to continue, then choose Enroll MOK, Continue and Yes, type this code and press Enter, then choose Reboot.</source>
-            <translation type="unfinished" />
+            <translation>Suojattu käynnistys on käytössä, joten Macin on luotettava avaimeen, jolla kameran ajuri on allekirjoitettu. Uudelleenkäynnistyksen yhteydessä ennen Wild OS:ää näkyy sininen ruutu. Jatka painamalla jotakin näppäintä, valitse sitten Enroll MOK, Continue ja Yes, kirjoita tämä koodi ja paina Enter, valitse sitten Reboot.</translation>
         </message>
         <message>
             <source>Nothing appears on screen as you type it. If the blue screen goes by, the camera stays off until the key is enrolled. Remove the driver and get it again from here for a new code.</source>
-            <translation type="unfinished" />
+            <translation>Kirjoittaessasi ruudulle ei tule mitään. Jos sininen ruutu ohitetaan, kamera pysyy pois päältä, kunnes avain on rekisteröity. Poista ajuri ja hae se uudelleen täältä saadaksesi uuden koodin.</translation>
         </message>
         <message>
             <source>Restart to finish</source>
-            <translation type="unfinished">Viimeistele käynnistämällä uudelleen</translation>
+            <translation>Viimeistele käynnistämällä uudelleen</translation>
         </message>
         <message>
             <source>The camera starts after the restart.</source>
-            <translation type="unfinished" />
+            <translation>Kamera käynnistyy uudelleenkäynnistyksen jälkeen.</translation>
         </message>
         <message>
             <source>Restart now</source>
-            <translation type="unfinished">Käynnistä uudelleen nyt</translation>
+            <translation>Käynnistä uudelleen nyt</translation>
         </message>
         <message>
             <source>Ready. Your apps can use the camera now.</source>
-            <translation type="unfinished" />
+            <translation>Valmis. Sovelluksesi voivat nyt käyttää kameraa.</translation>
         </message>
         <message>
             <source>Driver installed, but the camera didn't start. Restart your Mac to try again.</source>
-            <translation type="unfinished" />
+            <translation>Ajuri on asennettu, mutta kamera ei käynnistynyt. Yritä uudelleen käynnistämällä Mac uudelleen.</translation>
         </message>
         <message>
             <source>Remove driver</source>
-            <translation type="unfinished">Poista ajuri</translation>
+            <translation>Poista ajuri</translation>
         </message>
     </context>
     <context>
@@ -7140,11 +7140,11 @@
         </message>
         <message>
             <source>The package manager stopped before changing anything. Show details has what it said.</source>
-            <translation type="unfinished" />
+            <translation>Paketinhallinta pysähtyi ennen kuin mitään muutettiin. Näytä tiedot -kohdassa näkyy, mitä se sanoi.</translation>
         </message>
         <message>
             <source>The package manager stopped before changing anything. It said: %1</source>
-            <translation type="unfinished" />
+            <translation>Paketinhallinta pysähtyi ennen kuin mitään muutettiin. Se sanoi: %1</translation>
         </message>
     </context>
     <context>
@@ -10905,35 +10905,35 @@
         </message>
         <message>
             <source>Files and folders</source>
-            <translation type="unfinished">Tiedostot ja kansiot</translation>
+            <translation>Tiedostot ja kansiot</translation>
         </message>
         <message>
             <source>Click items as follows</source>
-            <translation type="unfinished" />
+            <translation>Napsauta kohteita seuraavasti</translation>
         </message>
         <message>
             <source>For Files, the desktop and the open and save windows of every app</source>
-            <translation type="unfinished" />
+            <translation>Tiedostot-sovellukselle, työpöydälle ja kaikkien sovellusten avaus- ja tallennusikkunoille</translation>
         </message>
         <message>
             <source>Double-click to open an item</source>
-            <translation type="unfinished" />
+            <translation>Avaa kohde kaksoisnapsautuksella</translation>
         </message>
         <message>
             <source>Single-click to open an item</source>
-            <translation type="unfinished" />
+            <translation>Avaa kohde yhdellä napsautuksella</translation>
         </message>
         <message>
             <source>Underline icon titles</source>
-            <translation type="unfinished" />
+            <translation>Alleviivaa kuvakkeiden otsikot</translation>
         </message>
         <message>
             <source>Only when I point at them</source>
-            <translation type="unfinished" />
+            <translation>Vain kun osoitan niitä</translation>
         </message>
         <message>
             <source>Always</source>
-            <translation type="unfinished">Aina</translation>
+            <translation>Aina</translation>
         </message>
     </context>
     <context>
@@ -11084,47 +11084,47 @@
         </message>
         <message>
             <source>Corners and edges do nothing while the app in front fills the screen</source>
-            <translation type="unfinished" />
+            <translation>Kulmat ja reunat eivät tee mitään, kun edessä oleva sovellus täyttää näytön</translation>
         </message>
         <message>
             <source>How long the pointer rests in a corner, or pushes against an edge, before it acts</source>
-            <translation type="unfinished" />
+            <translation>Kuinka kauan osoitin on kulmassa tai painaa reunaa ennen kuin jotain tapahtuu</translation>
         </message>
         <message>
             <source>Every corner and edge does nothing until you choose</source>
-            <translation type="unfinished" />
+            <translation>Mikään kulma tai reuna ei tee mitään, ennen kuin valitset</translation>
         </message>
         <message>
             <source>Hot edges</source>
-            <translation type="unfinished" />
+            <translation>Aktiiviset reunat</translation>
         </message>
         <message>
             <source>Top edge</source>
-            <translation type="unfinished" />
+            <translation>Yläreuna</translation>
         </message>
         <message>
             <source>Bottom edge</source>
-            <translation type="unfinished" />
+            <translation>Alareuna</translation>
         </message>
         <message>
             <source>Left edge</source>
-            <translation type="unfinished" />
+            <translation>Vasen reuna</translation>
         </message>
         <message>
             <source>Right edge</source>
-            <translation type="unfinished" />
+            <translation>Oikea reuna</translation>
         </message>
         <message>
             <source>Push the pointer against the middle of the edge</source>
-            <translation type="unfinished" />
+            <translation>Paina osoitinta reunan keskikohtaa vasten</translation>
         </message>
         <message>
             <source>Hold</source>
-            <translation type="unfinished">Pidä painettuna</translation>
+            <translation>Pidä painettuna</translation>
         </message>
         <message>
             <source>%1, key to hold</source>
-            <translation type="unfinished">%1, painettuna pidettävä näppäin</translation>
+            <translation>%1, painettuna pidettävä näppäin</translation>
         </message>
     </context>
     <context>
@@ -19575,23 +19575,23 @@
         </message>
         <message>
             <source>5.1 surround</source>
-            <translation type="unfinished" />
+            <translation>5.1-tilaääni</translation>
         </message>
         <message>
             <source>7.1 surround</source>
-            <translation type="unfinished" />
+            <translation>7.1-tilaääni</translation>
         </message>
         <message>
             <source>Stereo</source>
-            <translation type="unfinished" />
+            <translation>Stereo</translation>
         </message>
         <message>
             <source>Speaker setup</source>
-            <translation type="unfinished" />
+            <translation>Kaiutinmääritys</translation>
         </message>
         <message>
             <source>The speakers this output plays to. A home cinema receiver or a TV with surround can take 5.1 or 7.1.</source>
-            <translation type="unfinished" />
+            <translation>Kaiuttimet, joihin tämä ulostulo toistaa. Kotiteatterivahvistin tai tilaääntä tukeva televisio voi toistaa 5.1- tai 7.1-ääntä.</translation>
         </message>
     </context>
     <context>
@@ -20015,7 +20015,7 @@
         </message>
         <message>
             <source>Not on yet: the start-up menu could not be updated, so restarting won't finish it. Turn it off and on again to try again. What went wrong is in /var/log/wildos/32bit.log.</source>
-            <translation type="unfinished" />
+            <translation>Ei vielä käytössä: käynnistysvalikkoa ei voitu päivittää, joten uudelleenkäynnistys ei viimeistele sitä. Yritä uudelleen poistamalla tämä käytöstä ja ottamalla se taas käyttöön. Virheen tiedot ovat tiedostossa /var/log/wildos/32bit.log.</translation>
         </message>
     </context>
     <context>
@@ -20812,15 +20812,15 @@
         </message>
         <message>
             <source>Start</source>
-            <translation type="unfinished" />
+            <translation>Käynnistä</translation>
         </message>
         <message>
             <source>Let me resize Start</source>
-            <translation type="unfinished" />
+            <translation>Salli Käynnistä-valikon koon muuttaminen</translation>
         </message>
         <message>
             <source>Drag Start's top or side edge to fit more pinned apps. Off, its edges stay put and Start keeps the size it has</source>
-            <translation type="unfinished" />
+            <translation>Vedä Käynnistä-valikon ylä- tai sivureunasta, niin siihen mahtuu enemmän kiinnitettyjä sovelluksia. Kun tämä ei ole käytössä, reunat pysyvät paikallaan ja Käynnistä-valikko säilyttää kokonsa</translation>
         </message>
     </context>
     <context>
@@ -21380,23 +21380,23 @@
         </message>
         <message>
             <source>Tap</source>
-            <translation type="unfinished" />
+            <translation>Napautus</translation>
         </message>
         <message>
             <source>Opens quick settings. Works when tapping to click is on, and takes the place of the middle click</source>
-            <translation type="unfinished" />
+            <translation>Avaa pika-asetukset. Toimii, kun napauttamalla napsautus on käytössä, ja korvaa keskipainikkeen napsautuksen</translation>
         </message>
         <message>
             <source>Opens notifications and the calendar</source>
-            <translation type="unfinished" />
+            <translation>Avaa ilmoitukset ja kalenterin</translation>
         </message>
         <message>
             <source>Three-finger tap</source>
-            <translation type="unfinished" />
+            <translation>Kolmen sormen napautus</translation>
         </message>
         <message>
             <source>Four-finger tap</source>
-            <translation type="unfinished" />
+            <translation>Neljän sormen napautus</translation>
         </message>
     </context>
     <context>
@@ -22182,11 +22182,11 @@
         </message>
         <message>
             <source>Updates still install, but Wild OS won't restart for them between %1 and %2.</source>
-            <translation type="unfinished" />
+            <translation>Päivitykset asennetaan edelleen, mutta Wild OS ei käynnisty niiden vuoksi uudelleen klo %1 ja %2 välillä.</translation>
         </message>
         <message>
             <source>Wild OS checks for updates every few hours and installs them in the background, at any time of day. Only the restart waits for you.</source>
-            <translation type="unfinished" />
+            <translation>Wild OS tarkistaa päivitykset muutaman tunnin välein ja asentaa ne taustalla mihin vuorokaudenaikaan tahansa. Vain uudelleenkäynnistys odottaa sinua.</translation>
         </message>
     </context>
     <context>

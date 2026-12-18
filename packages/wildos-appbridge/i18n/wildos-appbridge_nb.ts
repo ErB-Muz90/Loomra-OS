@@ -357,106 +357,106 @@
         <name>RunFile</name>
         <message>
             <source>%1 can't be read. It may belong to another account, or the drive it's on may be gone.</source>
-            <translation type="unfinished" />
+            <translation>%1 kan ikke leses. Den kan tilhøre en annen konto, eller stasjonen den ligger på, kan være borte.</translation>
         </message>
         <message>
             <source>%1 isn't a program or a script, so there's nothing to run.</source>
-            <translation type="unfinished" />
+            <translation>%1 er ikke et program eller et skript, så det er ingenting å kjøre.</translation>
         </message>
         <message>
             <source>%1 is made for a different type of processor, so it can't run on this PC. Download the version marked x86_64 or amd64 instead.</source>
-            <translation type="unfinished">%1 er laget for en annen type prosessor, så den kan ikke kjøre på denne PC-en. Last ned versjonen merket x86_64 eller amd64 i stedet.</translation>
+            <translation>%1 er laget for en annen type prosessor, så den kan ikke kjøre på denne PC-en. Last ned versjonen merket x86_64 eller amd64 i stedet.</translation>
         </message>
         <message>
             <source>This PC is set up so programs can't run from your Home folder, as a security setting. Wild OS won't work round it. Install apps from the Store, or ask whoever manages this PC.</source>
-            <translation type="unfinished" />
+            <translation>Denne PC-en er satt opp slik at programmer ikke kan kjøre fra Hjem-mappen din, som en sikkerhetsinnstilling. Wild OS går ikke rundt det. Installer apper fra Store, eller spør den som administrerer denne PC-en.</translation>
         </message>
         <message>
             <source>Programs can't run from the drive %1 is on. Copy it to a folder in Home, such as Downloads, and open it from there.</source>
-            <translation type="unfinished" />
+            <translation>Programmer kan ikke kjøre fra stasjonen %1 ligger på. Kopier den til en mappe i Hjem, for eksempel Nedlastinger, og åpne den derfra.</translation>
         </message>
         <message>
             <source>%1 needs %2, which isn't on this PC.</source>
-            <translation type="unfinished" />
+            <translation>%1 trenger %2, som ikke finnes på denne PC-en.</translation>
         </message>
         <message>
             <source>%1 can't run from here. Copy it to a folder in Home, such as Downloads, and try again.</source>
-            <translation type="unfinished">%1 kan ikke kjøre herfra. Kopier den til en mappe i Hjem, for eksempel Nedlastinger, og prøv igjen.</translation>
+            <translation>%1 kan ikke kjøre herfra. Kopier den til en mappe i Hjem, for eksempel Nedlastinger, og prøv igjen.</translation>
         </message>
         <message>
             <source>%1 didn't start.</source>
-            <translation type="unfinished" />
+            <translation>%1 startet ikke.</translation>
         </message>
         <message>
             <source>Finished. Press Enter to close this window.</source>
-            <translation type="unfinished" />
+            <translation>Ferdig. Trykk Enter for å lukke dette vinduet.</translation>
         </message>
         <message>
             <source>It stopped with an error (code %1). Press Enter to close this window.</source>
-            <translation type="unfinished" />
+            <translation>Det stoppet med en feil (kode %1). Trykk Enter for å lukke dette vinduet.</translation>
         </message>
         <message>
             <source>Terminal didn't open, so %1 can't run.</source>
-            <translation type="unfinished" />
+            <translation>Terminal ble ikke åpnet, så %1 kan ikke kjøre.</translation>
         </message>
     </context>
     <context>
         <name>RunWindow</name>
         <message>
             <source>Do you want to run this file?</source>
-            <translation type="unfinished" />
+            <translation>Vil du kjøre denne filen?</translation>
         </message>
         <message>
             <source>This file can't run</source>
-            <translation type="unfinished" />
+            <translation>Denne filen kan ikke kjøre</translation>
         </message>
         <message>
             <source>This is a Linux installer that didn't come from the Store, and nothing has checked it.</source>
-            <translation type="unfinished" />
+            <translation>Dette er et installasjonsprogram for Linux som ikke kom fra Store, og ingenting har kontrollert det.</translation>
         </message>
         <message>
             <source>This is a script that didn't come from the Store, and nothing has checked it.</source>
-            <translation type="unfinished" />
+            <translation>Dette er et skript som ikke kom fra Store, og ingenting har kontrollert det.</translation>
         </message>
         <message>
             <source>This is a Linux program that didn't come from the Store, and nothing has checked it.</source>
-            <translation type="unfinished" />
+            <translation>Dette er et Linux-program som ikke kom fra Store, og ingenting har kontrollert det.</translation>
         </message>
         <message>
             <source>Once it runs, it can open, change or delete anything in your account. Only run it if you trust where it came from.</source>
-            <translation type="unfinished" />
+            <translation>Når det kjører, kan det åpne, endre eller slette alt i kontoen din. Kjør det bare hvis du stoler på hvor det kom fra.</translation>
         </message>
         <message>
             <source>Downloaded from %1</source>
-            <translation type="unfinished" />
+            <translation>Lastet ned fra %1</translation>
         </message>
         <message>
             <source>Only run files you trust</source>
-            <translation type="unfinished" />
+            <translation>Kjør bare filer du stoler på</translation>
         </message>
         <message>
             <source>Opens in Terminal</source>
-            <translation type="unfinished" />
+            <translation>Åpnes i Terminal</translation>
         </message>
         <message>
             <source>Runs as you</source>
-            <translation type="unfinished" />
+            <translation>Kjører som deg</translation>
         </message>
         <message>
             <source>Answer its questions there. A setup window, if it has one, opens on top.</source>
-            <translation type="unfinished" />
+            <translation>Svar på spørsmålene der. Et installasjonsvindu, hvis det har et, åpnes øverst.</translation>
         </message>
         <message>
             <source>With the same access to your files as you</source>
-            <translation type="unfinished" />
+            <translation>Med samme tilgang til filene dine som du har</translation>
         </message>
         <message>
             <source>Edit it instead</source>
-            <translation type="unfinished" />
+            <translation>Rediger det i stedet</translation>
         </message>
         <message>
             <source>Run</source>
-            <translation type="unfinished" />
+            <translation>Kjør</translation>
         </message>
     </context>
 </TS>

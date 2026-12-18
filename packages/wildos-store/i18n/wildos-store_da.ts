@@ -1049,7 +1049,7 @@ Behold alt, hvad du gør.</translation>
         </message>
         <message>
             <source>Apps installed for everyone on this PC need the administrator password to update.</source>
-            <translation type="unfinished" />
+            <translation>Apps, der er installeret for alle på denne pc, kræver administratoradgangskoden for at blive opdateret.</translation>
         </message>
     </context>
     <context>
@@ -2177,7 +2177,7 @@ Behold alt, hvad du gør.</translation>
         </message>
         <message>
             <source>From %1</source>
-            <translation type="unfinished">Fra %1</translation>
+            <translation>Fra %1</translation>
         </message>
     </context>
     <context>

@@ -97,15 +97,15 @@
         </message>
         <message>
             <source>Wild OS couldn't check passwords just now. Select Yes to try again.</source>
-            <translation type="unfinished" />
+            <translation>Wild OS kunne ikke kontrollere passord akkurat nå. Velg Ja for å prøve igjen.</translation>
         </message>
         <message>
             <source>This request can't be approved any more, whatever the password. Select No, then try again in the app that asked.</source>
-            <translation type="unfinished" />
+            <translation>Denne forespørselen kan ikke godkjennes lenger, uansett passord. Velg Nei, og prøv igjen i appen som spurte.</translation>
         </message>
         <message>
             <source>Wild OS couldn't check that password, so it wasn't counted as wrong. Try again.</source>
-            <translation type="unfinished" />
+            <translation>Wild OS kunne ikke kontrollere det passordet, så det ble ikke regnet som feil. Prøv igjen.</translation>
         </message>
     </context>
     <context>

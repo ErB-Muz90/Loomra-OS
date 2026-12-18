@@ -938,7 +938,7 @@
         </message>
         <message>
             <source>Send / Receive</source>
-            <translation type="unfinished" />
+            <translation>Envia / Rep</translation>
         </message>
     </context>
     <context>
@@ -2823,27 +2823,27 @@
         <name>MailTray</name>
         <message>
             <source>Mail</source>
-            <translation type="unfinished">Correu</translation>
+            <translation>Correu</translation>
         </message>
         <message>
             <source>Open Mail</source>
-            <translation type="unfinished" />
+            <translation>Obre el Correu</translation>
         </message>
         <message>
             <source>Work offline</source>
-            <translation type="unfinished" />
+            <translation>Treballa sense connexió</translation>
         </message>
         <message>
             <source>Quit Mail</source>
-            <translation type="unfinished" />
+            <translation>Surt del Correu</translation>
         </message>
         <message>
             <source>Working offline</source>
-            <translation type="unfinished" />
+            <translation>Treballant sense connexió</translation>
         </message>
         <message>
             <source>Checking for new mail</source>
-            <translation type="unfinished" />
+            <translation>S'està comprovant si hi ha correu nou</translation>
         </message>
     </context>
     <context>
@@ -3390,23 +3390,23 @@ Mou un compte amunt o avall: Alt+Amunt, Alt+Avall</translation>
         </message>
         <message>
             <source>You're working offline. Nothing connects until you go back online, and anything you send waits in the Outbox.</source>
-            <translation type="unfinished" />
+            <translation>Estàs treballant sense connexió. No es connecta res fins que tornis a estar en línia, i tot el que enviïs s'espera a la Safata de sortida.</translation>
         </message>
         <message>
             <source>Work online</source>
-            <translation type="unfinished" />
+            <translation>Treballa amb connexió</translation>
         </message>
         <message>
             <source>Send / Receive</source>
-            <translation type="unfinished" />
+            <translation>Envia / Rep</translation>
         </message>
         <message>
             <source>Send and receive</source>
-            <translation type="unfinished" />
+            <translation>Envia i rep</translation>
         </message>
         <message>
             <source>Check for new mail and send what is waiting in the Outbox</source>
-            <translation type="unfinished" />
+            <translation>Comprova si hi ha correu nou i envia el que s'espera a la Safata de sortida</translation>
         </message>
     </context>
     <context>
@@ -4822,7 +4822,7 @@ s'ha llegit el %4.</translation>
         </message>
         <message>
             <source>Send / Receive</source>
-            <translation type="unfinished" />
+            <translation>Envia / Rep</translation>
         </message>
     </context>
     <context>
@@ -6952,15 +6952,15 @@ s'ha llegit el %4.</translation>
         <name>WorkOfflineButton</name>
         <message>
             <source>Work offline</source>
-            <translation type="unfinished" />
+            <translation>Treballa sense connexió</translation>
         </message>
         <message>
             <source>Working offline. Turn off to connect again.</source>
-            <translation type="unfinished" />
+            <translation>Treballant sense connexió. Desactiva-ho per tornar a connectar.</translation>
         </message>
         <message>
             <source>Stop Mail, Calendar, People and Tasks connecting until you turn this off</source>
-            <translation type="unfinished" />
+            <translation>Impedeix que Correu, Calendari, Contactes i Tasques es connectin fins que ho desactivis</translation>
         </message>
     </context>
 </TS>

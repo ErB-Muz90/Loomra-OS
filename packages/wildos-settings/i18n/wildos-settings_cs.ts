@@ -3574,7 +3574,7 @@
         </message>
         <message>
             <source>The start-up menu could not be updated, so nothing changes at the next restart. What went wrong is in /var/log/wildos/32bit.log.</source>
-            <translation type="unfinished" />
+            <translation>Spouštěcí nabídku se nepodařilo aktualizovat, takže se při příštím restartu nic nezmění. Co se pokazilo, najdete v /var/log/wildos/32bit.log.</translation>
         </message>
     </context>
     <context>
@@ -3748,11 +3748,11 @@
         </message>
         <message>
             <source>Show seconds in the clock</source>
-            <translation type="unfinished">Zobrazovat sekundy v hodinách</translation>
+            <translation>Zobrazovat sekundy v hodinách</translation>
         </message>
         <message>
             <source>In the taskbar clock</source>
-            <translation type="unfinished" />
+            <translation>V hodinách na hlavním panelu</translation>
         </message>
     </context>
     <context>
@@ -4508,11 +4508,11 @@
         </message>
         <message>
             <source>Its driver is installed and starts after a restart.</source>
-            <translation type="unfinished" />
+            <translation>Její ovladač je nainstalován a spustí se po restartu.</translation>
         </message>
         <message>
             <source>Linux has no driver for it. Wild OS can download one, with the camera's own software from Apple.</source>
-            <translation type="unfinished" />
+            <translation>Linux pro ni nemá ovladač. Wild OS ho může stáhnout spolu s vlastním softwarem kamery od Apple.</translation>
         </message>
     </context>
     <context>
@@ -4975,78 +4975,78 @@
         <name>FaceTimeCamera</name>
         <message>
             <source>Waiting for your password</source>
-            <translation type="unfinished">Čeká se na vaše heslo</translation>
+            <translation>Čeká se na vaše heslo</translation>
         </message>
         <message>
             <source>Nothing was changed because the password was not given.</source>
-            <translation type="unfinished" />
+            <translation>Nic nebylo změněno, protože nebylo zadáno heslo.</translation>
         </message>
         <message>
             <source>The driver could not be set up on this PC, so nothing was changed.</source>
-            <translation type="unfinished">Ovladač se na tomto počítači nepodařilo nastavit, takže se nic nezměnilo.</translation>
+            <translation>Ovladač se na tomto počítači nepodařilo nastavit, proto nebylo nic změněno.</translation>
         </message>
         <message>
             <source>The camera's software could not be downloaded from Apple, so nothing was changed. Check the internet connection and try again.</source>
-            <translation type="unfinished" />
+            <translation>Software kamery se nepodařilo stáhnout od Apple, proto nebylo nic změněno. Zkontrolujte připojení k internetu a zkuste to znovu.</translation>
         </message>
         <message>
             <source>The driver could not be removed. Try again.</source>
-            <translation type="unfinished">Ovladač se nepodařilo odebrat. Zkuste to znovu.</translation>
+            <translation>Ovladač se nepodařilo odebrat. Zkuste to znovu.</translation>
         </message>
         <message>
             <source>The driver could not be downloaded. Check the internet connection and try again.</source>
-            <translation type="unfinished">Ovladač se nepodařilo stáhnout. Zkontrolujte připojení k internetu a zkuste to znovu.</translation>
+            <translation>Ovladač se nepodařilo stáhnout. Zkontrolujte připojení k internetu a zkuste to znovu.</translation>
         </message>
     </context>
     <context>
         <name>FaceTimeCameraCard</name>
         <message>
             <source>FaceTime HD camera</source>
-            <translation type="unfinished" />
+            <translation>Kamera FaceTime HD</translation>
         </message>
         <message>
             <source>This takes a minute or two.</source>
-            <translation type="unfinished">Trvá to minutu nebo dvě.</translation>
+            <translation>Trvá to minutu nebo dvě.</translation>
         </message>
         <message>
             <source>Try again</source>
-            <translation type="unfinished">Zkusit znovu</translation>
+            <translation>Zkusit znovu</translation>
         </message>
         <message>
             <source>One more step at the next restart</source>
-            <translation type="unfinished">Ještě jeden krok při příštím restartu</translation>
+            <translation>Ještě jeden krok při příštím restartu</translation>
         </message>
         <message>
             <source>Secure Boot is on, so your Mac needs to trust the key that signed the camera's driver. When it restarts, a blue screen appears before Wild OS. Press a key to continue, then choose Enroll MOK, Continue and Yes, type this code and press Enter, then choose Reboot.</source>
-            <translation type="unfinished" />
+            <translation>Zabezpečené spuštění je zapnuté, takže váš Mac musí důvěřovat klíči, který podepsal ovladač kamery. Po restartu se před Wild OS zobrazí modrá obrazovka. Stiskněte libovolnou klávesu, poté zvolte Enroll MOK, Continue a Yes, zadejte tento kód a stiskněte Enter, poté zvolte Reboot.</translation>
         </message>
         <message>
             <source>Nothing appears on screen as you type it. If the blue screen goes by, the camera stays off until the key is enrolled. Remove the driver and get it again from here for a new code.</source>
-            <translation type="unfinished" />
+            <translation>Při psaní se na obrazovce nic nezobrazuje. Pokud modrá obrazovka přeběhne, kamera zůstane vypnutá, dokud klíč není zaregistrován. Nový kód získáte, když ovladač odeberete a odtud ho stáhnete znovu.</translation>
         </message>
         <message>
             <source>Restart to finish</source>
-            <translation type="unfinished" />
+            <translation>Dokončit restartem</translation>
         </message>
         <message>
             <source>The camera starts after the restart.</source>
-            <translation type="unfinished" />
+            <translation>Kamera se spustí po restartu.</translation>
         </message>
         <message>
             <source>Restart now</source>
-            <translation type="unfinished">Restartovat hned</translation>
+            <translation>Restartovat hned</translation>
         </message>
         <message>
             <source>Ready. Your apps can use the camera now.</source>
-            <translation type="unfinished" />
+            <translation>Hotovo. Vaše aplikace teď můžou kameru používat.</translation>
         </message>
         <message>
             <source>Driver installed, but the camera didn't start. Restart your Mac to try again.</source>
-            <translation type="unfinished" />
+            <translation>Ovladač je nainstalován, ale kamera se nespustila. Zkuste to znovu po restartu Macu.</translation>
         </message>
         <message>
             <source>Remove driver</source>
-            <translation type="unfinished">Odebrat ovladač</translation>
+            <translation>Odebrat ovladač</translation>
         </message>
     </context>
     <context>
@@ -7144,11 +7144,11 @@
         </message>
         <message>
             <source>The package manager stopped before changing anything. Show details has what it said.</source>
-            <translation type="unfinished" />
+            <translation>Správce balíčků se zastavil dřív, než cokoli změnil. Jeho výstup najdete pod tlačítkem Zobrazit podrobnosti.</translation>
         </message>
         <message>
             <source>The package manager stopped before changing anything. It said: %1</source>
-            <translation type="unfinished" />
+            <translation>Správce balíčků se zastavil dřív, než cokoli změnil. Hlášení: %1</translation>
         </message>
     </context>
     <context>
@@ -10913,35 +10913,35 @@
         </message>
         <message>
             <source>Files and folders</source>
-            <translation type="unfinished">Soubory a složky</translation>
+            <translation>Soubory a složky</translation>
         </message>
         <message>
             <source>Click items as follows</source>
-            <translation type="unfinished" />
+            <translation>Kliknutí na položky</translation>
         </message>
         <message>
             <source>For Files, the desktop and the open and save windows of every app</source>
-            <translation type="unfinished" />
+            <translation>Pro Průzkumník souborů, plochu a okna pro otevírání a ukládání ve všech aplikacích</translation>
         </message>
         <message>
             <source>Double-click to open an item</source>
-            <translation type="unfinished" />
+            <translation>Otevírat položky poklepáním</translation>
         </message>
         <message>
             <source>Single-click to open an item</source>
-            <translation type="unfinished" />
+            <translation>Otevírat položky jedním kliknutím</translation>
         </message>
         <message>
             <source>Underline icon titles</source>
-            <translation type="unfinished" />
+            <translation>Podtrhávat názvy ikon</translation>
         </message>
         <message>
             <source>Only when I point at them</source>
-            <translation type="unfinished" />
+            <translation>Pouze při ukázání na ně</translation>
         </message>
         <message>
             <source>Always</source>
-            <translation type="unfinished">Vždy</translation>
+            <translation>Vždy</translation>
         </message>
     </context>
     <context>
@@ -11092,47 +11092,47 @@
         </message>
         <message>
             <source>Corners and edges do nothing while the app in front fills the screen</source>
-            <translation type="unfinished" />
+            <translation>Rohy a okraje nic nedělají, když aplikace v popředí zabírá celou obrazovku</translation>
         </message>
         <message>
             <source>How long the pointer rests in a corner, or pushes against an edge, before it acts</source>
-            <translation type="unfinished" />
+            <translation>Jak dlouho musí ukazatel zůstat v rohu nebo tlačit na okraj, než se akce spustí</translation>
         </message>
         <message>
             <source>Every corner and edge does nothing until you choose</source>
-            <translation type="unfinished" />
+            <translation>Žádný roh ani okraj nic nedělá, dokud nevyberete akci</translation>
         </message>
         <message>
             <source>Hot edges</source>
-            <translation type="unfinished" />
+            <translation>Aktivní okraje</translation>
         </message>
         <message>
             <source>Top edge</source>
-            <translation type="unfinished" />
+            <translation>Horní okraj</translation>
         </message>
         <message>
             <source>Bottom edge</source>
-            <translation type="unfinished" />
+            <translation>Dolní okraj</translation>
         </message>
         <message>
             <source>Left edge</source>
-            <translation type="unfinished" />
+            <translation>Levý okraj</translation>
         </message>
         <message>
             <source>Right edge</source>
-            <translation type="unfinished" />
+            <translation>Pravý okraj</translation>
         </message>
         <message>
             <source>Push the pointer against the middle of the edge</source>
-            <translation type="unfinished" />
+            <translation>Zatlačte ukazatel proti středu okraje</translation>
         </message>
         <message>
             <source>Hold</source>
-            <translation type="unfinished">Podržet</translation>
+            <translation>Podržet</translation>
         </message>
         <message>
             <source>%1, key to hold</source>
-            <translation type="unfinished">%1, klávesa k podržení</translation>
+            <translation>%1, klávesa k podržení</translation>
         </message>
     </context>
     <context>
@@ -19588,23 +19588,23 @@
         </message>
         <message>
             <source>5.1 surround</source>
-            <translation type="unfinished" />
+            <translation>Prostorový zvuk 5.1</translation>
         </message>
         <message>
             <source>7.1 surround</source>
-            <translation type="unfinished" />
+            <translation>Prostorový zvuk 7.1</translation>
         </message>
         <message>
             <source>Stereo</source>
-            <translation type="unfinished" />
+            <translation>Stereo</translation>
         </message>
         <message>
             <source>Speaker setup</source>
-            <translation type="unfinished" />
+            <translation>Nastavení reproduktorů</translation>
         </message>
         <message>
             <source>The speakers this output plays to. A home cinema receiver or a TV with surround can take 5.1 or 7.1.</source>
-            <translation type="unfinished" />
+            <translation>Reproduktory, do kterých tento výstup hraje. Receiver domácího kina nebo televize s prostorovým zvukem zvládne 5.1 nebo 7.1.</translation>
         </message>
     </context>
     <context>
@@ -20028,7 +20028,7 @@
         </message>
         <message>
             <source>Not on yet: the start-up menu could not be updated, so restarting won't finish it. Turn it off and on again to try again. What went wrong is in /var/log/wildos/32bit.log.</source>
-            <translation type="unfinished" />
+            <translation>Zatím nezapnuto: spouštěcí nabídku se nepodařilo aktualizovat, takže restart nastavení nedokončí. Pro nový pokus volbu vypněte a znovu zapněte. Co se pokazilo, najdete v /var/log/wildos/32bit.log.</translation>
         </message>
     </context>
     <context>
@@ -20825,15 +20825,15 @@
         </message>
         <message>
             <source>Start</source>
-            <translation type="unfinished" />
+            <translation>Start</translation>
         </message>
         <message>
             <source>Let me resize Start</source>
-            <translation type="unfinished" />
+            <translation>Povolit změnu velikosti nabídky Start</translation>
         </message>
         <message>
             <source>Drag Start's top or side edge to fit more pinned apps. Off, its edges stay put and Start keeps the size it has</source>
-            <translation type="unfinished" />
+            <translation>Přetažením horního nebo bočního okraje nabídky Start se vejde víc připnutých aplikací. Když je vypnuto, okraje zůstanou na místě a Start si ponechá svou velikost</translation>
         </message>
     </context>
     <context>
@@ -21393,23 +21393,23 @@
         </message>
         <message>
             <source>Tap</source>
-            <translation type="unfinished" />
+            <translation>Klepnutí</translation>
         </message>
         <message>
             <source>Opens quick settings. Works when tapping to click is on, and takes the place of the middle click</source>
-            <translation type="unfinished" />
+            <translation>Otevře rychlá nastavení. Funguje, když je zapnuté klepnutí pro kliknutí, a nahrazuje kliknutí prostředním tlačítkem</translation>
         </message>
         <message>
             <source>Opens notifications and the calendar</source>
-            <translation type="unfinished" />
+            <translation>Otevře oznámení a kalendář</translation>
         </message>
         <message>
             <source>Three-finger tap</source>
-            <translation type="unfinished" />
+            <translation>Klepnutí třemi prsty</translation>
         </message>
         <message>
             <source>Four-finger tap</source>
-            <translation type="unfinished" />
+            <translation>Klepnutí čtyřmi prsty</translation>
         </message>
     </context>
     <context>
@@ -22196,11 +22196,11 @@
         </message>
         <message>
             <source>Updates still install, but Wild OS won't restart for them between %1 and %2.</source>
-            <translation type="unfinished" />
+            <translation>Aktualizace se budou dál instalovat, ale Wild OS se kvůli nim mezi %1 a %2 nerestartuje.</translation>
         </message>
         <message>
             <source>Wild OS checks for updates every few hours and installs them in the background, at any time of day. Only the restart waits for you.</source>
-            <translation type="unfinished" />
+            <translation>Wild OS kontroluje aktualizace každých několik hodin a instaluje je na pozadí kdykoli během dne. Jen restart počká na vás.</translation>
         </message>
     </context>
     <context>

@@ -1856,23 +1856,23 @@
         </message>
         <message>
             <source>Click items as follows</source>
-            <translation type="unfinished" />
+            <translation>আইটেমে নিম্নরূপে ক্লিক করুন</translation>
         </message>
         <message>
             <source>Single-click to open an item (point to select)</source>
-            <translation type="unfinished" />
+            <translation>একটি আইটেম খুলতে একক ক্লিক করুন (নির্বাচন করতে পয়েন্ট করুন)</translation>
         </message>
         <message>
             <source>Underline icon titles only when I point at them</source>
-            <translation type="unfinished" />
+            <translation>আইকনের শিরোনামে শুধু পয়েন্ট করলেই নিচে দাগ দিন</translation>
         </message>
         <message>
             <source>Always underline icon titles</source>
-            <translation type="unfinished" />
+            <translation>আইকনের শিরোনামে সবসময় নিচে দাগ দিন</translation>
         </message>
         <message>
             <source>Double-click to open an item (single-click to select)</source>
-            <translation type="unfinished" />
+            <translation>একটি আইটেম খুলতে ডাবল ক্লিক করুন (নির্বাচন করতে একক ক্লিক করুন)</translation>
         </message>
     </context>
     <context>

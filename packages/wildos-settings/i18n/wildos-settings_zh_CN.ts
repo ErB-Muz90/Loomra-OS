@@ -3568,7 +3568,7 @@
         </message>
         <message>
             <source>The start-up menu could not be updated, so nothing changes at the next restart. What went wrong is in /var/log/wildos/32bit.log.</source>
-            <translation type="unfinished" />
+            <translation>无法更新启动菜单，因此下次重启时不会有任何变化。出错详情见 /var/log/wildos/32bit.log。</translation>
         </message>
     </context>
     <context>
@@ -3742,11 +3742,11 @@
         </message>
         <message>
             <source>Show seconds in the clock</source>
-            <translation type="unfinished">在时钟中显示秒数</translation>
+            <translation>在时钟中显示秒数</translation>
         </message>
         <message>
             <source>In the taskbar clock</source>
-            <translation type="unfinished" />
+            <translation>在任务栏时钟中</translation>
         </message>
     </context>
     <context>
@@ -4502,11 +4502,11 @@
         </message>
         <message>
             <source>Its driver is installed and starts after a restart.</source>
-            <translation type="unfinished" />
+            <translation>其驱动程序已安装，将在重启后启动。</translation>
         </message>
         <message>
             <source>Linux has no driver for it. Wild OS can download one, with the camera's own software from Apple.</source>
-            <translation type="unfinished" />
+            <translation>Linux 没有适用于它的驱动程序。Wild OS 可以下载一个，并附带 Apple 提供的相机专用软件。</translation>
         </message>
     </context>
     <context>
@@ -4969,78 +4969,78 @@
         <name>FaceTimeCamera</name>
         <message>
             <source>Waiting for your password</source>
-            <translation type="unfinished">正在等待你的密码</translation>
+            <translation>正在等待你的密码</translation>
         </message>
         <message>
             <source>Nothing was changed because the password was not given.</source>
-            <translation type="unfinished" />
+            <translation>由于未提供密码，因此未做任何更改。</translation>
         </message>
         <message>
             <source>The driver could not be set up on this PC, so nothing was changed.</source>
-            <translation type="unfinished">无法在这台电脑上设置驱动程序，因此没有做任何更改。</translation>
+            <translation>无法在这台电脑上设置驱动程序，因此没有做任何更改。</translation>
         </message>
         <message>
             <source>The camera's software could not be downloaded from Apple, so nothing was changed. Check the internet connection and try again.</source>
-            <translation type="unfinished" />
+            <translation>无法从 Apple 下载相机软件，因此没有做任何更改。请检查 Internet 连接，然后重试。</translation>
         </message>
         <message>
             <source>The driver could not be removed. Try again.</source>
-            <translation type="unfinished">无法移除驱动程序。请重试。</translation>
+            <translation>无法移除驱动程序。请重试。</translation>
         </message>
         <message>
             <source>The driver could not be downloaded. Check the internet connection and try again.</source>
-            <translation type="unfinished">无法下载驱动程序。请检查 Internet 连接，然后重试。</translation>
+            <translation>无法下载驱动程序。请检查 Internet 连接，然后重试。</translation>
         </message>
     </context>
     <context>
         <name>FaceTimeCameraCard</name>
         <message>
             <source>FaceTime HD camera</source>
-            <translation type="unfinished" />
+            <translation>FaceTime HD 相机</translation>
         </message>
         <message>
             <source>This takes a minute or two.</source>
-            <translation type="unfinished">这需要一两分钟。</translation>
+            <translation>这需要一两分钟。</translation>
         </message>
         <message>
             <source>Try again</source>
-            <translation type="unfinished">重试</translation>
+            <translation>重试</translation>
         </message>
         <message>
             <source>One more step at the next restart</source>
-            <translation type="unfinished">下次重启时还需一步</translation>
+            <translation>下次重启时还需一步</translation>
         </message>
         <message>
             <source>Secure Boot is on, so your Mac needs to trust the key that signed the camera's driver. When it restarts, a blue screen appears before Wild OS. Press a key to continue, then choose Enroll MOK, Continue and Yes, type this code and press Enter, then choose Reboot.</source>
-            <translation type="unfinished" />
+            <translation>安全启动已开启，因此你的 Mac 需要信任为相机驱动程序签名的密钥。重启时，Wild OS 之前会出现蓝屏。按任意键继续，然后依次选择 Enroll MOK、Continue 和 Yes，输入此代码并按 Enter，然后选择 Reboot。</translation>
         </message>
         <message>
             <source>Nothing appears on screen as you type it. If the blue screen goes by, the camera stays off until the key is enrolled. Remove the driver and get it again from here for a new code.</source>
-            <translation type="unfinished" />
+            <translation>输入时屏幕上不会显示任何内容。如果错过了蓝屏，在密钥注册完成之前相机会保持关闭。请删除驱动程序，然后从此处重新获取以获得新代码。</translation>
         </message>
         <message>
             <source>Restart to finish</source>
-            <translation type="unfinished">重启以完成</translation>
+            <translation>重启以完成</translation>
         </message>
         <message>
             <source>The camera starts after the restart.</source>
-            <translation type="unfinished" />
+            <translation>相机将在重启后启动。</translation>
         </message>
         <message>
             <source>Restart now</source>
-            <translation type="unfinished">立即重启</translation>
+            <translation>立即重启</translation>
         </message>
         <message>
             <source>Ready. Your apps can use the camera now.</source>
-            <translation type="unfinished" />
+            <translation>已就绪。你的应用现在可以使用相机了。</translation>
         </message>
         <message>
             <source>Driver installed, but the camera didn't start. Restart your Mac to try again.</source>
-            <translation type="unfinished" />
+            <translation>驱动程序已安装，但相机未启动。请重启你的 Mac 后重试。</translation>
         </message>
         <message>
             <source>Remove driver</source>
-            <translation type="unfinished">移除驱动程序</translation>
+            <translation>移除驱动程序</translation>
         </message>
     </context>
     <context>
@@ -7136,11 +7136,11 @@
         </message>
         <message>
             <source>The package manager stopped before changing anything. Show details has what it said.</source>
-            <translation type="unfinished" />
+            <translation>包管理器在做出任何更改之前停止了。可在“显示详细信息”中查看它的输出。</translation>
         </message>
         <message>
             <source>The package manager stopped before changing anything. It said: %1</source>
-            <translation type="unfinished" />
+            <translation>包管理器在做出任何更改之前停止了。它的输出：%1</translation>
         </message>
     </context>
     <context>
@@ -10897,35 +10897,35 @@
         </message>
         <message>
             <source>Files and folders</source>
-            <translation type="unfinished">文件和文件夹</translation>
+            <translation>文件和文件夹</translation>
         </message>
         <message>
             <source>Click items as follows</source>
-            <translation type="unfinished" />
+            <translation>按如下方式单击项目</translation>
         </message>
         <message>
             <source>For Files, the desktop and the open and save windows of every app</source>
-            <translation type="unfinished" />
+            <translation>适用于文件、桌面以及所有应用的打开和保存窗口</translation>
         </message>
         <message>
             <source>Double-click to open an item</source>
-            <translation type="unfinished" />
+            <translation>通过双击打开项目</translation>
         </message>
         <message>
             <source>Single-click to open an item</source>
-            <translation type="unfinished" />
+            <translation>通过单击打开项目</translation>
         </message>
         <message>
             <source>Underline icon titles</source>
-            <translation type="unfinished" />
+            <translation>给图标标题加下划线</translation>
         </message>
         <message>
             <source>Only when I point at them</source>
-            <translation type="unfinished" />
+            <translation>仅当指向时</translation>
         </message>
         <message>
             <source>Always</source>
-            <translation type="unfinished">始终</translation>
+            <translation>始终</translation>
         </message>
     </context>
     <context>
@@ -11076,47 +11076,47 @@
         </message>
         <message>
             <source>Corners and edges do nothing while the app in front fills the screen</source>
-            <translation type="unfinished" />
+            <translation>前台应用全屏时，角和边缘不执行任何操作</translation>
         </message>
         <message>
             <source>How long the pointer rests in a corner, or pushes against an edge, before it acts</source>
-            <translation type="unfinished" />
+            <translation>指针在角落停留或推向边缘多长时间后执行操作</translation>
         </message>
         <message>
             <source>Every corner and edge does nothing until you choose</source>
-            <translation type="unfinished" />
+            <translation>在你选择之前，所有角和边缘都不执行任何操作</translation>
         </message>
         <message>
             <source>Hot edges</source>
-            <translation type="unfinished" />
+            <translation>热边</translation>
         </message>
         <message>
             <source>Top edge</source>
-            <translation type="unfinished" />
+            <translation>上边缘</translation>
         </message>
         <message>
             <source>Bottom edge</source>
-            <translation type="unfinished" />
+            <translation>下边缘</translation>
         </message>
         <message>
             <source>Left edge</source>
-            <translation type="unfinished" />
+            <translation>左边缘</translation>
         </message>
         <message>
             <source>Right edge</source>
-            <translation type="unfinished" />
+            <translation>右边缘</translation>
         </message>
         <message>
             <source>Push the pointer against the middle of the edge</source>
-            <translation type="unfinished" />
+            <translation>将指针推向边缘的中间</translation>
         </message>
         <message>
             <source>Hold</source>
-            <translation type="unfinished">按住</translation>
+            <translation>按住</translation>
         </message>
         <message>
             <source>%1, key to hold</source>
-            <translation type="unfinished">%1，需按住的键</translation>
+            <translation>%1，需按住的键</translation>
         </message>
     </context>
     <context>
@@ -19562,23 +19562,23 @@
         </message>
         <message>
             <source>5.1 surround</source>
-            <translation type="unfinished" />
+            <translation>5.1 环绕声</translation>
         </message>
         <message>
             <source>7.1 surround</source>
-            <translation type="unfinished" />
+            <translation>7.1 环绕声</translation>
         </message>
         <message>
             <source>Stereo</source>
-            <translation type="unfinished" />
+            <translation>立体声</translation>
         </message>
         <message>
             <source>Speaker setup</source>
-            <translation type="unfinished" />
+            <translation>扬声器设置</translation>
         </message>
         <message>
             <source>The speakers this output plays to. A home cinema receiver or a TV with surround can take 5.1 or 7.1.</source>
-            <translation type="unfinished" />
+            <translation>此输出播放到的扬声器。家庭影院接收器或支持环绕声的电视可以使用 5.1 或 7.1。</translation>
         </message>
     </context>
     <context>
@@ -20002,7 +20002,7 @@
         </message>
         <message>
             <source>Not on yet: the start-up menu could not be updated, so restarting won't finish it. Turn it off and on again to try again. What went wrong is in /var/log/wildos/32bit.log.</source>
-            <translation type="unfinished" />
+            <translation>尚未开启：无法更新启动菜单，因此重启也无法完成。请先关闭再重新打开以重试。出错详情见 /var/log/wildos/32bit.log。</translation>
         </message>
     </context>
     <context>
@@ -20799,15 +20799,15 @@
         </message>
         <message>
             <source>Start</source>
-            <translation type="unfinished">开始</translation>
+            <translation>开始</translation>
         </message>
         <message>
             <source>Let me resize Start</source>
-            <translation type="unfinished" />
+            <translation>允许调整“开始”的大小</translation>
         </message>
         <message>
             <source>Drag Start's top or side edge to fit more pinned apps. Off, its edges stay put and Start keeps the size it has</source>
-            <translation type="unfinished" />
+            <translation>拖动“开始”的顶部或侧边边缘以容纳更多固定的应用。关闭后，边缘保持不动，“开始”保持当前大小</translation>
         </message>
     </context>
     <context>
@@ -21367,23 +21367,23 @@
         </message>
         <message>
             <source>Tap</source>
-            <translation type="unfinished" />
+            <translation>点击</translation>
         </message>
         <message>
             <source>Opens quick settings. Works when tapping to click is on, and takes the place of the middle click</source>
-            <translation type="unfinished" />
+            <translation>打开快速设置。在开启轻点单击时有效，并取代中键单击</translation>
         </message>
         <message>
             <source>Opens notifications and the calendar</source>
-            <translation type="unfinished" />
+            <translation>打开通知和日历</translation>
         </message>
         <message>
             <source>Three-finger tap</source>
-            <translation type="unfinished" />
+            <translation>三指点击</translation>
         </message>
         <message>
             <source>Four-finger tap</source>
-            <translation type="unfinished" />
+            <translation>四指点击</translation>
         </message>
     </context>
     <context>
@@ -22168,11 +22168,11 @@
         </message>
         <message>
             <source>Wild OS checks for updates every few hours and installs them in the background, at any time of day. Only the restart waits for you.</source>
-            <translation type="unfinished" />
+            <translation>Wild OS 每隔几个小时检查一次更新，并在一天中的任何时间在后台安装。只有重启会等你。</translation>
         </message>
         <message>
             <source>Updates still install, but Wild OS won't restart for them between %1 and %2.</source>
-            <translation type="unfinished" />
+            <translation>更新仍会安装，但 Wild OS 不会在 %1 到 %2 之间为更新而重启。</translation>
         </message>
     </context>
     <context>

@@ -357,106 +357,106 @@
         <name>RunFile</name>
         <message>
             <source>%1 can't be read. It may belong to another account, or the drive it's on may be gone.</source>
-            <translation type="unfinished" />
+            <translation>Kohdetta %1 ei voi lukea. Se voi kuulua toiselle tilille, tai asema, jolla se on, ei ehkä ole enää käytettävissä.</translation>
         </message>
         <message>
             <source>%1 isn't a program or a script, so there's nothing to run.</source>
-            <translation type="unfinished" />
+            <translation>%1 ei ole ohjelma eikä komentosarja, joten suoritettavaa ei ole.</translation>
         </message>
         <message>
             <source>%1 is made for a different type of processor, so it can't run on this PC. Download the version marked x86_64 or amd64 instead.</source>
-            <translation type="unfinished">%1 on tehty toisenlaiselle suorittimelle, joten se ei toimi tässä tietokoneessa. Lataa sen sijaan versio, jossa on merkintä x86_64 tai amd64.</translation>
+            <translation>%1 on tehty toisenlaiselle suorittimelle, joten se ei toimi tässä tietokoneessa. Lataa sen sijaan versio, jossa on merkintä x86_64 tai amd64.</translation>
         </message>
         <message>
             <source>This PC is set up so programs can't run from your Home folder, as a security setting. Wild OS won't work round it. Install apps from the Store, or ask whoever manages this PC.</source>
-            <translation type="unfinished" />
+            <translation>Tämä tietokone on määritetty niin, että ohjelmia ei voi suorittaa Koti-kansiosta. Kyse on suojausasetuksesta, eikä Wild OS kierrä sitä. Asenna sovellukset Storesta tai kysy tämän tietokoneen ylläpitäjältä.</translation>
         </message>
         <message>
             <source>Programs can't run from the drive %1 is on. Copy it to a folder in Home, such as Downloads, and open it from there.</source>
-            <translation type="unfinished" />
+            <translation>Ohjelmia ei voi suorittaa asemalta, jolla %1 on. Kopioi se johonkin Koti-kansion kansioon, kuten Latauksiin, ja avaa se sieltä.</translation>
         </message>
         <message>
             <source>%1 needs %2, which isn't on this PC.</source>
-            <translation type="unfinished" />
+            <translation>%1 tarvitsee kohteen %2, jota ei ole tässä tietokoneessa.</translation>
         </message>
         <message>
             <source>%1 can't run from here. Copy it to a folder in Home, such as Downloads, and try again.</source>
-            <translation type="unfinished">%1 ei voi toimia täältä. Kopioi se johonkin Koti-kansion kansioon, kuten Latauksiin, ja yritä uudelleen.</translation>
+            <translation>%1 ei voi toimia täältä. Kopioi se johonkin Koti-kansion kansioon, kuten Latauksiin, ja yritä uudelleen.</translation>
         </message>
         <message>
             <source>%1 didn't start.</source>
-            <translation type="unfinished" />
+            <translation>%1 ei käynnistynyt.</translation>
         </message>
         <message>
             <source>Finished. Press Enter to close this window.</source>
-            <translation type="unfinished" />
+            <translation>Valmis. Sulje tämä ikkuna painamalla Enter.</translation>
         </message>
         <message>
             <source>It stopped with an error (code %1). Press Enter to close this window.</source>
-            <translation type="unfinished" />
+            <translation>Se pysähtyi virheeseen (koodi %1). Sulje tämä ikkuna painamalla Enter.</translation>
         </message>
         <message>
             <source>Terminal didn't open, so %1 can't run.</source>
-            <translation type="unfinished" />
+            <translation>Terminal ei avautunut, joten kohdetta %1 ei voi suorittaa.</translation>
         </message>
     </context>
     <context>
         <name>RunWindow</name>
         <message>
             <source>Do you want to run this file?</source>
-            <translation type="unfinished" />
+            <translation>Haluatko suorittaa tämän tiedoston?</translation>
         </message>
         <message>
             <source>This file can't run</source>
-            <translation type="unfinished" />
+            <translation>Tätä tiedostoa ei voi suorittaa</translation>
         </message>
         <message>
             <source>This is a Linux installer that didn't come from the Store, and nothing has checked it.</source>
-            <translation type="unfinished" />
+            <translation>Tämä on Linux-asennusohjelma, joka ei tullut Storesta, eikä mikään ole tarkistanut sitä.</translation>
         </message>
         <message>
             <source>This is a script that didn't come from the Store, and nothing has checked it.</source>
-            <translation type="unfinished" />
+            <translation>Tämä on komentosarja, joka ei tullut Storesta, eikä mikään ole tarkistanut sitä.</translation>
         </message>
         <message>
             <source>This is a Linux program that didn't come from the Store, and nothing has checked it.</source>
-            <translation type="unfinished" />
+            <translation>Tämä on Linux-ohjelma, joka ei tullut Storesta, eikä mikään ole tarkistanut sitä.</translation>
         </message>
         <message>
             <source>Once it runs, it can open, change or delete anything in your account. Only run it if you trust where it came from.</source>
-            <translation type="unfinished" />
+            <translation>Kun se on käynnissä, se voi avata, muuttaa tai poistaa mitä tahansa tililläsi. Suorita se vain, jos luotat sen lähteeseen.</translation>
         </message>
         <message>
             <source>Downloaded from %1</source>
-            <translation type="unfinished" />
+            <translation>Ladattu sivustosta %1</translation>
         </message>
         <message>
             <source>Only run files you trust</source>
-            <translation type="unfinished" />
+            <translation>Suorita vain tiedostoja, joihin luotat</translation>
         </message>
         <message>
             <source>Opens in Terminal</source>
-            <translation type="unfinished" />
+            <translation>Avautuu Terminalissa</translation>
         </message>
         <message>
             <source>Runs as you</source>
-            <translation type="unfinished" />
+            <translation>Suoritetaan sinun nimissäsi</translation>
         </message>
         <message>
             <source>Answer its questions there. A setup window, if it has one, opens on top.</source>
-            <translation type="unfinished" />
+            <translation>Vastaa sen kysymyksiin siellä. Jos sillä on asennusikkuna, se avautuu päällimmäiseksi.</translation>
         </message>
         <message>
             <source>With the same access to your files as you</source>
-            <translation type="unfinished" />
+            <translation>Samoilla tiedostojen käyttöoikeuksilla kuin sinulla</translation>
         </message>
         <message>
             <source>Edit it instead</source>
-            <translation type="unfinished" />
+            <translation>Muokkaa sen sijaan</translation>
         </message>
         <message>
             <source>Run</source>
-            <translation type="unfinished" />
+            <translation>Suorita</translation>
         </message>
     </context>
 </TS>

@@ -97,15 +97,15 @@
         </message>
         <message>
             <source>Wild OS couldn't check passwords just now. Select Yes to try again.</source>
-            <translation type="unfinished" />
+            <translation>A Wild OS most nem tudta ellenőrizni a jelszavakat. Az újrapróbálkozáshoz válassza az Igen lehetőséget.</translation>
         </message>
         <message>
             <source>This request can't be approved any more, whatever the password. Select No, then try again in the app that asked.</source>
-            <translation type="unfinished" />
+            <translation>Ez a kérés már nem hagyható jóvá, bármi is a jelszó. Válassza a Nem lehetőséget, majd próbálja újra a kérést küldő alkalmazásban.</translation>
         </message>
         <message>
             <source>Wild OS couldn't check that password, so it wasn't counted as wrong. Try again.</source>
-            <translation type="unfinished" />
+            <translation>A Wild OS nem tudta ellenőrizni ezt a jelszót, ezért nem számít hibásnak. Próbálja újra.</translation>
         </message>
     </context>
     <context>

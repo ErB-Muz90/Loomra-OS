@@ -3571,7 +3571,7 @@
         </message>
         <message>
             <source>The start-up menu could not be updated, so nothing changes at the next restart. What went wrong is in /var/log/wildos/32bit.log.</source>
-            <translation type="unfinished" />
+            <translation>No s'ha pogut actualitzar el menú d'inici, així que no canviarà res en el proper reinici. El que ha fallat és a /var/log/wildos/32bit.log.</translation>
         </message>
     </context>
     <context>
@@ -3745,11 +3745,11 @@
         </message>
         <message>
             <source>Show seconds in the clock</source>
-            <translation type="unfinished">Mostra els segons al rellotge</translation>
+            <translation>Mostra els segons al rellotge</translation>
         </message>
         <message>
             <source>In the taskbar clock</source>
-            <translation type="unfinished" />
+            <translation>Al rellotge de la barra de tasques</translation>
         </message>
     </context>
     <context>
@@ -4505,11 +4505,11 @@
         </message>
         <message>
             <source>Its driver is installed and starts after a restart.</source>
-            <translation type="unfinished" />
+            <translation>El controlador està instal·lat i s'inicia després de reiniciar.</translation>
         </message>
         <message>
             <source>Linux has no driver for it. Wild OS can download one, with the camera's own software from Apple.</source>
-            <translation type="unfinished" />
+            <translation>Linux no té cap controlador per a aquesta càmera. Wild OS en pot baixar un, amb el programari propi de la càmera d'Apple.</translation>
         </message>
     </context>
     <context>
@@ -4972,78 +4972,78 @@
         <name>FaceTimeCamera</name>
         <message>
             <source>Waiting for your password</source>
-            <translation type="unfinished" />
+            <translation>S'està esperant la contrasenya</translation>
         </message>
         <message>
             <source>Nothing was changed because the password was not given.</source>
-            <translation type="unfinished" />
+            <translation>No s'ha canviat res perquè no s'ha donat la contrasenya.</translation>
         </message>
         <message>
             <source>The driver could not be set up on this PC, so nothing was changed.</source>
-            <translation type="unfinished">No s'ha pogut configurar el controlador en aquest PC, de manera que no s'ha canviat res.</translation>
+            <translation>No s'ha pogut configurar el controlador en aquest PC, així que no s'ha canviat res.</translation>
         </message>
         <message>
             <source>The camera's software could not be downloaded from Apple, so nothing was changed. Check the internet connection and try again.</source>
-            <translation type="unfinished" />
+            <translation>No s'ha pogut baixar el programari de la càmera d'Apple, així que no s'ha canviat res. Comprova la connexió a Internet i torna-ho a provar.</translation>
         </message>
         <message>
             <source>The driver could not be removed. Try again.</source>
-            <translation type="unfinished">No s'ha pogut eliminar el controlador. Torna-ho a provar.</translation>
+            <translation>No s'ha pogut treure el controlador. Torna-ho a provar.</translation>
         </message>
         <message>
             <source>The driver could not be downloaded. Check the internet connection and try again.</source>
-            <translation type="unfinished">No s'ha pogut baixar el controlador. Comprova la connexió a Internet i torna-ho a provar.</translation>
+            <translation>No s'ha pogut baixar el controlador. Comprova la connexió a Internet i torna-ho a provar.</translation>
         </message>
     </context>
     <context>
         <name>FaceTimeCameraCard</name>
         <message>
             <source>FaceTime HD camera</source>
-            <translation type="unfinished" />
+            <translation>Càmera FaceTime HD</translation>
         </message>
         <message>
             <source>This takes a minute or two.</source>
-            <translation type="unfinished">Això triga un minut o dos.</translation>
+            <translation>Això triga un minut o dos.</translation>
         </message>
         <message>
             <source>Try again</source>
-            <translation type="unfinished">Torna-ho a provar</translation>
+            <translation>Torna-ho a provar</translation>
         </message>
         <message>
             <source>One more step at the next restart</source>
-            <translation type="unfinished">Un pas més en el proper reinici</translation>
+            <translation>Un pas més en el proper reinici</translation>
         </message>
         <message>
             <source>Secure Boot is on, so your Mac needs to trust the key that signed the camera's driver. When it restarts, a blue screen appears before Wild OS. Press a key to continue, then choose Enroll MOK, Continue and Yes, type this code and press Enter, then choose Reboot.</source>
-            <translation type="unfinished" />
+            <translation>L'arrencada segura està activada, de manera que el Mac ha de confiar en la clau que va signar el controlador de la càmera. Quan es reiniciï, abans de Wild OS apareixerà una pantalla blava. Prem una tecla per continuar, tria Enroll MOK, Continue i Yes, escriu aquest codi i prem Retorn, i tria Reboot.</translation>
         </message>
         <message>
             <source>Nothing appears on screen as you type it. If the blue screen goes by, the camera stays off until the key is enrolled. Remove the driver and get it again from here for a new code.</source>
-            <translation type="unfinished" />
+            <translation>No apareix res a la pantalla mentre l'escrius. Si la pantalla blava passa de llarg, la càmera continua desactivada fins que s'inscrigui la clau. Treu el controlador i torna'l a obtenir des d'aquí per tenir un codi nou.</translation>
         </message>
         <message>
             <source>Restart to finish</source>
-            <translation type="unfinished">Reinicia per acabar</translation>
+            <translation>Reinicia per acabar</translation>
         </message>
         <message>
             <source>The camera starts after the restart.</source>
-            <translation type="unfinished" />
+            <translation>La càmera s'inicia després del reinici.</translation>
         </message>
         <message>
             <source>Restart now</source>
-            <translation type="unfinished">Reinicia ara</translation>
+            <translation>Reinicia ara</translation>
         </message>
         <message>
             <source>Ready. Your apps can use the camera now.</source>
-            <translation type="unfinished" />
+            <translation>A punt. Les aplicacions ja poden fer servir la càmera.</translation>
         </message>
         <message>
             <source>Driver installed, but the camera didn't start. Restart your Mac to try again.</source>
-            <translation type="unfinished" />
+            <translation>El controlador s'ha instal·lat, però la càmera no s'ha iniciat. Reinicia el Mac per tornar-ho a provar.</translation>
         </message>
         <message>
             <source>Remove driver</source>
-            <translation type="unfinished">Elimina el controlador</translation>
+            <translation>Treu el controlador</translation>
         </message>
     </context>
     <context>
@@ -7140,11 +7140,11 @@
         </message>
         <message>
             <source>The package manager stopped before changing anything. Show details has what it said.</source>
-            <translation type="unfinished" />
+            <translation>El gestor de paquets s'ha aturat abans de canviar res. A Mostra els detalls hi ha el que ha dit.</translation>
         </message>
         <message>
             <source>The package manager stopped before changing anything. It said: %1</source>
-            <translation type="unfinished" />
+            <translation>El gestor de paquets s'ha aturat abans de canviar res. Ha dit: %1</translation>
         </message>
     </context>
     <context>
@@ -10905,35 +10905,35 @@
         </message>
         <message>
             <source>Files and folders</source>
-            <translation type="unfinished">Fitxers i carpetes</translation>
+            <translation>Fitxers i carpetes</translation>
         </message>
         <message>
             <source>Click items as follows</source>
-            <translation type="unfinished" />
+            <translation>Fes clic als elements de la manera següent</translation>
         </message>
         <message>
             <source>For Files, the desktop and the open and save windows of every app</source>
-            <translation type="unfinished" />
+            <translation>Per a Fitxers, l'escriptori i les finestres d'obrir i desar de totes les aplicacions</translation>
         </message>
         <message>
             <source>Double-click to open an item</source>
-            <translation type="unfinished" />
+            <translation>Fes doble clic per obrir un element</translation>
         </message>
         <message>
             <source>Single-click to open an item</source>
-            <translation type="unfinished" />
+            <translation>Fes un sol clic per obrir un element</translation>
         </message>
         <message>
             <source>Underline icon titles</source>
-            <translation type="unfinished" />
+            <translation>Subratlla els títols de les icones</translation>
         </message>
         <message>
             <source>Only when I point at them</source>
-            <translation type="unfinished" />
+            <translation>Només quan els assenyali</translation>
         </message>
         <message>
             <source>Always</source>
-            <translation type="unfinished">Sempre</translation>
+            <translation>Sempre</translation>
         </message>
     </context>
     <context>
@@ -11084,47 +11084,47 @@
         </message>
         <message>
             <source>Corners and edges do nothing while the app in front fills the screen</source>
-            <translation type="unfinished" />
+            <translation>Les cantonades i les vores no fan res mentre l'aplicació del davant ocupa tota la pantalla</translation>
         </message>
         <message>
             <source>How long the pointer rests in a corner, or pushes against an edge, before it acts</source>
-            <translation type="unfinished" />
+            <translation>Quant de temps ha d'estar el punter en una cantonada, o empènyer contra una vora, abans d'actuar</translation>
         </message>
         <message>
             <source>Every corner and edge does nothing until you choose</source>
-            <translation type="unfinished" />
+            <translation>Cap cantonada ni vora fa res fins que no ho triïs</translation>
         </message>
         <message>
             <source>Hot edges</source>
-            <translation type="unfinished" />
+            <translation>Vores actives</translation>
         </message>
         <message>
             <source>Top edge</source>
-            <translation type="unfinished" />
+            <translation>Vora superior</translation>
         </message>
         <message>
             <source>Bottom edge</source>
-            <translation type="unfinished" />
+            <translation>Vora inferior</translation>
         </message>
         <message>
             <source>Left edge</source>
-            <translation type="unfinished" />
+            <translation>Vora esquerra</translation>
         </message>
         <message>
             <source>Right edge</source>
-            <translation type="unfinished" />
+            <translation>Vora dreta</translation>
         </message>
         <message>
             <source>Push the pointer against the middle of the edge</source>
-            <translation type="unfinished" />
+            <translation>Empeny el punter contra el centre de la vora</translation>
         </message>
         <message>
             <source>Hold</source>
-            <translation type="unfinished">Mantén</translation>
+            <translation>Mantén premuda</translation>
         </message>
         <message>
             <source>%1, key to hold</source>
-            <translation type="unfinished">%1, tecla que cal mantenir</translation>
+            <translation>%1, tecla que cal mantenir premuda</translation>
         </message>
     </context>
     <context>
@@ -19575,23 +19575,23 @@
         </message>
         <message>
             <source>5.1 surround</source>
-            <translation type="unfinished" />
+            <translation>Envoltant 5.1</translation>
         </message>
         <message>
             <source>7.1 surround</source>
-            <translation type="unfinished" />
+            <translation>Envoltant 7.1</translation>
         </message>
         <message>
             <source>Stereo</source>
-            <translation type="unfinished" />
+            <translation>Estèreo</translation>
         </message>
         <message>
             <source>Speaker setup</source>
-            <translation type="unfinished" />
+            <translation>Configuració dels altaveus</translation>
         </message>
         <message>
             <source>The speakers this output plays to. A home cinema receiver or a TV with surround can take 5.1 or 7.1.</source>
-            <translation type="unfinished" />
+            <translation>Els altaveus on sona aquesta sortida. Un receptor de cinema a casa o un televisor amb so envoltant pot fer servir 5.1 o 7.1.</translation>
         </message>
     </context>
     <context>
@@ -20015,7 +20015,7 @@
         </message>
         <message>
             <source>Not on yet: the start-up menu could not be updated, so restarting won't finish it. Turn it off and on again to try again. What went wrong is in /var/log/wildos/32bit.log.</source>
-            <translation type="unfinished" />
+            <translation>Encara no està activat: no s'ha pogut actualitzar el menú d'inici, així que reiniciar no ho acabarà. Desactiva-ho i torna-ho a activar per tornar-ho a provar. El que ha fallat és a /var/log/wildos/32bit.log.</translation>
         </message>
     </context>
     <context>
@@ -20812,15 +20812,15 @@
         </message>
         <message>
             <source>Start</source>
-            <translation type="unfinished" />
+            <translation>Inici</translation>
         </message>
         <message>
             <source>Let me resize Start</source>
-            <translation type="unfinished" />
+            <translation>Permet canviar la mida d'Inici</translation>
         </message>
         <message>
             <source>Drag Start's top or side edge to fit more pinned apps. Off, its edges stay put and Start keeps the size it has</source>
-            <translation type="unfinished" />
+            <translation>Arrossega la vora superior o lateral d'Inici per encabir-hi més aplicacions ancorades. Si està desactivat, les vores no es mouen i Inici manté la mida que té</translation>
         </message>
     </context>
     <context>
@@ -21380,23 +21380,23 @@
         </message>
         <message>
             <source>Tap</source>
-            <translation type="unfinished" />
+            <translation>Toc</translation>
         </message>
         <message>
             <source>Opens quick settings. Works when tapping to click is on, and takes the place of the middle click</source>
-            <translation type="unfinished" />
+            <translation>Obre la configuració ràpida. Funciona quan tocar per fer clic està activat, i substitueix el clic del mig</translation>
         </message>
         <message>
             <source>Opens notifications and the calendar</source>
-            <translation type="unfinished" />
+            <translation>Obre les notificacions i el calendari</translation>
         </message>
         <message>
             <source>Three-finger tap</source>
-            <translation type="unfinished" />
+            <translation>Toc amb tres dits</translation>
         </message>
         <message>
             <source>Four-finger tap</source>
-            <translation type="unfinished" />
+            <translation>Toc amb quatre dits</translation>
         </message>
     </context>
     <context>
@@ -22182,11 +22182,11 @@
         </message>
         <message>
             <source>Updates still install, but Wild OS won't restart for them between %1 and %2.</source>
-            <translation type="unfinished" />
+            <translation>Les actualitzacions s'instal·len igualment, però Wild OS no es reiniciarà per aplicar-les entre les %1 i les %2.</translation>
         </message>
         <message>
             <source>Wild OS checks for updates every few hours and installs them in the background, at any time of day. Only the restart waits for you.</source>
-            <translation type="unfinished" />
+            <translation>Wild OS cerca actualitzacions cada poques hores i les instal·la en segon pla, a qualsevol hora del dia. Només el reinici t'espera.</translation>
         </message>
     </context>
     <context>

@@ -97,15 +97,15 @@
         </message>
         <message>
             <source>Wild OS couldn't check passwords just now. Select Yes to try again.</source>
-            <translation type="unfinished" />
+            <translation>Wild OS тренутно није могао да провери лозинке. Изаберите Да да бисте покушали поново.</translation>
         </message>
         <message>
             <source>This request can't be approved any more, whatever the password. Select No, then try again in the app that asked.</source>
-            <translation type="unfinished" />
+            <translation>Овај захтев више не може да се одобри, без обзира на лозинку. Изаберите Не, па покушајте поново у апликацији која је затражила.</translation>
         </message>
         <message>
             <source>Wild OS couldn't check that password, so it wasn't counted as wrong. Try again.</source>
-            <translation type="unfinished" />
+            <translation>Wild OS није могао да провери ту лозинку, па се није рачунала као погрешна. Покушајте поново.</translation>
         </message>
     </context>
     <context>
