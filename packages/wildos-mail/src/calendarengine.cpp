@@ -2858,7 +2858,7 @@ QVariantList CalendarEngine::categories() const
 QVariantList CalendarEngine::agenda(const QDate &from, int days) const
 {
     QVariantList out;
-    const QLocale locale = QLocale::system();
+    const QLocale locale = Formats::names();
     for (int d = 0; d < days; ++d) {
         const QDate day = from.addDays(d);
         const QDateTime dayStart(day, QTime(0, 0), m_zone);

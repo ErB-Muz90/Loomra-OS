@@ -74,7 +74,7 @@ ComposePopup {
             UI.Button {
                 id: dayButton
                 Layout.fillWidth: true
-                text: Qt.locale().toString(card.day, "ddd d MMM yyyy")
+                text: Formats.compactDate(card.day)
                 dropDown: true
                 focus: true
                 onClicked: card.pickingDay = !card.pickingDay

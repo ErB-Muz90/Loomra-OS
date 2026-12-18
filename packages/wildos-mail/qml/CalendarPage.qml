@@ -48,14 +48,17 @@ Item {
     function addDays(d, n) {
         return new Date(d.getFullYear(), d.getMonth(), d.getDate() + n);
     }
+    // The day chosen in Calendar's settings, or else the regional format's,
+    // as Outlook starts the week.
+    readonly property int firstDay: prefs.firstDay >= 0 ? prefs.firstDay : Qt.locale(UI.RegionFormat.time).firstDayOfWeek
     function weekStart(d) {
-        return addDays(d, -((d.getDay() - prefs.firstDay + 7) % 7));
+        return addDays(d, -((d.getDay() - firstDay + 7) % 7));
     }
     readonly property var workDays: (prefs.workDays || "1,2,3,4,5").split(",").map(Number)
     // The work week runs from the first working day to the last, counted
     // from the first day of the week.
-    readonly property int workFirst: Math.min.apply(null, workDays.map(d => (d - prefs.firstDay + 7) % 7))
-    readonly property int workLast: Math.max.apply(null, workDays.map(d => (d - prefs.firstDay + 7) % 7))
+    readonly property int workFirst: Math.min.apply(null, workDays.map(d => (d - firstDay + 7) % 7))
+    readonly property int workLast: Math.max.apply(null, workDays.map(d => (d - firstDay + 7) % 7))
     readonly property date rangeFrom: view === "day" || view === "agenda" ? anchor : view === "workweek" ? addDays(weekStart(anchor), workFirst)
         : view === "week" ? weekStart(anchor) : monthView.firstShown
     // Agenda looks a month ahead from the day chosen.
@@ -198,7 +201,8 @@ Item {
         id: prefs
         category: "calendar"
         property string view: "week"
-        property int firstDay: 1
+        // -1 follows the regional format.
+        property int firstDay: -1
         property string workDays: "1,2,3,4,5"
         property real workStart: 9
         property real workEnd: 17.5
@@ -525,9 +529,9 @@ Item {
                             anchors.rightMargin: 8
                             spacing: 2
                             CommandButton {
-                                text: prefs.firstDay === 1 ? qsTr("Weeks start on Monday") : qsTr("Weeks start on Sunday")
+                                text: window.firstDay === 1 ? qsTr("Weeks start on Monday") : qsTr("Weeks start on Sunday")
                                 iconName: "calendar"
-                                onClicked: prefs.firstDay = prefs.firstDay === 1 ? 0 : 1
+                                onClicked: prefs.firstDay = window.firstDay === 1 ? 0 : 1
                             }
                             CommandButton {
                                 text: qsTr("Calendar settings")
@@ -591,7 +595,7 @@ Item {
                         MiniMonth {
                             id: miniMonth
                             Layout.fillWidth: true
-                            firstDay: prefs.firstDay
+                            firstDay: window.firstDay
                             // In Month, the week of the day chosen, as the board has it.
                             rangeFrom: window.view === "month" ? window.weekStart(window.anchor) : window.rangeFrom
                             rangeTo: window.view === "month" ? window.addDays(window.weekStart(window.anchor), 7) : window.rangeTo
@@ -716,7 +720,7 @@ Item {
                                 Layout.fillWidth: true
                                 Layout.fillHeight: true
                                 month: window.anchor
-                                firstDay: prefs.firstDay
+                                firstDay: window.firstDay
                                 openKey: peek.opened ? window.openKey : ""
                                 onEventClicked: function (key, block) {
                                     window.openEvent(key, block);

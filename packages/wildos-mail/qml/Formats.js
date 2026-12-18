@@ -1,10 +1,10 @@
 // Dates and times in the regional format chosen in Settings > Language and
-// region (LC_TIME, which Qt.locale() follows), with day and month names in
-// the display language chosen in Settings (LANGUAGE), so a French Mail
-// says "lundi" whatever the regional format. Times also follow the
-// 12 or 24-hour clock chosen in Settings > Date and time, through UI, the
-// WildOS.UI import of the file that imports this one. The taskbar
-// clock's Formats.js works the same way.
+// region (LC_TIME, from UI.RegionFormat, which follows a change at once),
+// with day and month names in the display language chosen in Settings
+// (LANGUAGE), so a French Mail says "lundi" whatever the regional format.
+// Times also follow the 12 or 24-hour clock chosen in Settings > Date and
+// time. Both come through UI, the WildOS.UI import of the file that
+// imports this one. The taskbar clock's Formats.js works the same way.
 
 function names() {
     const languages = Qt.locale().uiLanguages;
@@ -13,7 +13,7 @@ function names() {
 }
 
 function time(when) {
-    return Qt.locale().toString(when, UI.TimeFormat.shortFormat);
+    return Qt.locale(UI.RegionFormat.time).toString(when, UI.TimeFormat.shortFormat);
 }
 
 // Whether times carry AM or PM, from the clock chosen in Settings or the
@@ -26,17 +26,17 @@ function twelveHour() {
 // "1 PM" on the 12-hour, as Outlook writes them.
 function hour(h) {
     const format = UI.TimeFormat.shortFormat;
-    return Qt.locale().toString(new Date(2000, 0, 1, h), twelveHour() ? format.replace(/[^\sh']?mm/, "") : format);
+    return Qt.locale(UI.RegionFormat.time).toString(new Date(2000, 0, 1, h), twelveHour() ? format.replace(/[^\sh']?mm/, "") : format);
 }
 
 // "Mon 09/11/2026", "Mon 11/9/26".
 function dayAndShortDate(when) {
-    return names().toString(when, "ddd " + Qt.locale().dateFormat(Locale.ShortFormat));
+    return names().toString(when, "ddd " + Qt.locale(UI.RegionFormat.time).dateFormat(Locale.ShortFormat));
 }
 
 // Qt writes UK dates as "Monday, 9 November 2026"; the design has no comma.
 function longFormat() {
-    return Qt.locale().dateFormat(Locale.LongFormat).replace(/^dddd, d MMMM/, "dddd d MMMM");
+    return Qt.locale(UI.RegionFormat.time).dateFormat(Locale.LongFormat).replace(/^dddd, d MMMM/, "dddd d MMMM");
 }
 
 function withoutYear(format) {
@@ -55,6 +55,11 @@ function longDate(when) {
 // "Mon 9 November 2026", "Mon, November 9, 2026".
 function mediumDate(when) {
     return names().toString(when, longFormat().replace("dddd", "ddd"));
+}
+
+// "Mon 9 Nov 2026", "Mon, Nov 9, 2026".
+function compactDate(when) {
+    return names().toString(when, longFormat().replace("dddd", "ddd").replace("MMMM", "MMM"));
 }
 
 // "Monday 9 November", "Monday, November 9".

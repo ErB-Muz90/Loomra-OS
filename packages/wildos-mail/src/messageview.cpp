@@ -751,7 +751,7 @@ void MessageView::load()
             const auto &a = p.attachments[i];
             view->m_attachmentData.append({a.name, a.mime, a.data});
             view->m_attachments.append(QVariantMap{{QStringLiteral("name"), a.name},
-                                                   {QStringLiteral("size"), QLocale().formattedDataSize(a.data.size(), 0, QLocale::DataSizeTraditionalFormat)},
+                                                   {QStringLiteral("size"), RegionLocale::numeric().formattedDataSize(a.data.size(), 0, QLocale::DataSizeTraditionalFormat)},
                                                    {QStringLiteral("type"), a.mime},
                                                    {QStringLiteral("index"), i}});
         }
@@ -1109,7 +1109,7 @@ void MessageView::answerReceipt(bool send)
         camel_data_wrapper_set_mime_type(CAMEL_DATA_WRAPPER(report), "multipart/report; report-type=disposition-notification");
         camel_multipart_set_boundary(report, nullptr);
         const QString words = tr("Your message\n\nTo: %1\nSubject: %2\nSent: %3\n\nwas read on %4.")
-                                  .arg(m_to, m_subject, date(), QLocale().toString(QDateTime::currentDateTime(), QLocale::LongFormat));
+                                  .arg(m_to, m_subject, date(), Formats::shortDate(QDate::currentDate()) + QLatin1Char(' ') + Formats::time(QDateTime::currentDateTime()));
         CamelMimePart *text = camel_mime_part_new();
         const QByteArray wordBytes = words.toUtf8();
         camel_mime_part_set_content(text, wordBytes.constData(), wordBytes.size(), "text/plain; charset=utf-8");

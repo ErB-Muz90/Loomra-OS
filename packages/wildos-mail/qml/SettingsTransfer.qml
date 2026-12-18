@@ -38,7 +38,7 @@ ColumnLayout {
         noteOk = noteOk && ok;
     }
     function count(n) {
-        return Number(n).toLocaleString(Qt.locale(), "f", 0);
+        return Number(n).toLocaleString(Qt.locale(UI.RegionFormat.numeric), "f", 0);
     }
 
     readonly property string appsText: {

@@ -1,6 +1,8 @@
 #include "mailengine.h"
+#include "regionlocale.h"
 #include "peopleengine.h"
 #include "calendarengine.h"
+#include "formats.h"
 
 #include <QCoreApplication>
 #include <QTemporaryDir>
@@ -1803,7 +1805,7 @@ void MailEngine::reloadMessages()
                     if (stuck.contains(file.filePath())) {
                         r.preview = MailEngine::tr("Couldn't send. Open it to check the addresses, or delete it.");
                     } else if (sendAt.isValid()) {
-                        r.preview = MailEngine::tr("Sends %1").arg(QLocale().toString(sendAt, QLocale::ShortFormat));
+                        r.preview = MailEngine::tr("Sends %1").arg(Formats::shortDate(sendAt.date()) + QLatin1Char(' ') + Formats::time(sendAt));
                     }
                     rows->append(r);
                 }
@@ -3111,7 +3113,9 @@ QByteArray MailEngine::searchRefiners() const
     QDate since;
     QDate until;
     if (date == QLatin1String("week")) {
-        since = today.addDays(1 - today.dayOfWeek());
+        // From the first day of the regional format's week, as Calendar
+        // starts it.
+        since = today.addDays(-((today.dayOfWeek() - int(RegionLocale::time().firstDayOfWeek()) + 7) % 7));
     } else if (date == QLatin1String("month")) {
         since = QDate(today.year(), today.month(), 1);
     } else if (date == QLatin1String("year")) {

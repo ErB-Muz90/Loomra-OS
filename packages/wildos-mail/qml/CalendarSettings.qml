@@ -23,6 +23,8 @@ Rectangle {
     border.color: UI.Style.borderSubtle
     clip: true
 
+    readonly property int firstDay: prefs.firstDay >= 0 ? prefs.firstDay : Qt.locale(UI.RegionFormat.time).firstDayOfWeek
+
     readonly property var sections: [
         { id: "accounts", name: qsTr("Accounts"), icon: "people", blurb: qsTr("Where your calendars come from") },
         { id: "calendar", name: qsTr("Calendar"), icon: "calendar", blurb: qsTr("Your week, reminders and extra calendars") }
@@ -31,7 +33,8 @@ Rectangle {
     Settings {
         id: prefs
         category: "calendar"
-        property int firstDay: 1
+        // -1 follows the regional format.
+        property int firstDay: -1
         property string workDays: "1,2,3,4,5"
         property real workStart: 9
         property real workEnd: 17.5
@@ -197,7 +200,7 @@ Rectangle {
                             UI.ComboBox {
                                 readonly property var choices: [{ value: 1, text: Formats.names().dayName(1) }, { value: 0, text: Formats.names().dayName(0) }, { value: 6, text: Formats.names().dayName(6) }]
                                 model: choices
-                                currentIndex: Math.max(0, choices.findIndex(c => c.value === prefs.firstDay))
+                                currentIndex: Math.max(0, choices.findIndex(c => c.value === page.firstDay))
                                 onActivated: function (i) {
                                     prefs.firstDay = choices[i].value;
                                 }
@@ -216,7 +219,7 @@ Rectangle {
                                     delegate: Rectangle {
                                         id: dayBox
                                         required property int index
-                                        readonly property int day: (index + prefs.firstDay) % 7
+                                        readonly property int day: (index + page.firstDay) % 7
                                         readonly property var days: prefs.workDays.split(",").map(Number)
                                         readonly property bool on: days.indexOf(day) >= 0
                                         width: 32

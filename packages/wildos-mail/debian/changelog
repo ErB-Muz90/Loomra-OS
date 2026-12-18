@@ -1,3 +1,17 @@
+wildos-mail (0.2.47) trixie; urgency=medium
+
+  * Dates and times follow the formats chosen in Settings at once,
+    including in the calendar's date pickers, the custom date filter, the
+    Outbox's send time and read receipts, which also take the 12 or
+    24-hour clock chosen in Settings.
+  * Calendar starts the week on the regional format's first day until one
+    is chosen in its settings, and every small month picker follows that
+    choice; This week in search starts on the same day.
+  * People, address books, task lists and task titles sort in the order
+    of the regional format chosen in Settings.
+
+ -- Wild OS Developers <dev@wildos.io>  Fri, 18 Dec 2026 14:58:21 +0000
+
 wildos-mail (0.2.46) trixie; urgency=medium
 
   * The newest strings are translated into all 43 languages.

@@ -248,7 +248,7 @@ QVariantList Composer::attachments() const
             continue;
         }
         list.append(QVariantMap{{QStringLiteral("name"), a.name},
-                                {QStringLiteral("size"), QLocale().formattedDataSize(a.data.size(), 0, QLocale::DataSizeTraditionalFormat)},
+                                {QStringLiteral("size"), RegionLocale::numeric().formattedDataSize(a.data.size(), 0, QLocale::DataSizeTraditionalFormat)},
                                 {QStringLiteral("type"), a.mimeType},
                                 {QStringLiteral("photo"), a.photoCleaned},
                                 {QStringLiteral("uncleaned"), a.photoUncleaned},

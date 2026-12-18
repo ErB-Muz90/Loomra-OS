@@ -1930,8 +1930,8 @@ UI.AppWindow {
         return [
             { text: qsTr("Later today"), shortcut: at("later"), run: () => MailEngine.snooze(MailEngine.selected, snoozeUntil("later")) },
             { text: qsTr("Tomorrow"), shortcut: at("tomorrow"), run: () => MailEngine.snooze(MailEngine.selected, snoozeUntil("tomorrow")) },
-            { text: qsTr("This weekend"), shortcut: Qt.locale().dayName(snoozeUntil("weekend").getDay(), Locale.ShortFormat) + " " + at("weekend"), run: () => MailEngine.snooze(MailEngine.selected, snoozeUntil("weekend")) },
-            { text: qsTr("Next week"), shortcut: Qt.locale().dayName(snoozeUntil("week").getDay(), Locale.ShortFormat) + " " + at("week"), run: () => MailEngine.snooze(MailEngine.selected, snoozeUntil("week")) },
+            { text: qsTr("This weekend"), shortcut: Formats.names().dayName(snoozeUntil("weekend").getDay(), Locale.ShortFormat) + " " + at("weekend"), run: () => MailEngine.snooze(MailEngine.selected, snoozeUntil("weekend")) },
+            { text: qsTr("Next week"), shortcut: Formats.names().dayName(snoozeUntil("week").getDay(), Locale.ShortFormat) + " " + at("week"), run: () => MailEngine.snooze(MailEngine.selected, snoozeUntil("week")) },
             { separator: true },
             { text: qsTr("Choose a date"), icon: "clock", run: () => { const p = besideMenu(); snoozePicker.ask(snoozeUntil("tomorrow"), true, p.x, p.y); } }
         ];

@@ -1,4 +1,5 @@
 #include "peopleengine.h"
+#include "regionlocale.h"
 #include "workoffline.h"
 
 #include <QBuffer>
@@ -425,14 +426,16 @@ void PeopleEngine::rebuildBooks()
             b.name = perAccount.value(b.account) > 1 ? tr("%1, %2").arg(b.account, b.name) : b.account;
         }
     }
-    std::stable_sort(books.begin(), books.end(), [](const Book &a, const Book &b) {
+    QCollator byName(RegionLocale::collation());
+    byName.setCaseSensitivity(Qt::CaseInsensitive);
+    std::stable_sort(books.begin(), books.end(), [&byName](const Book &a, const Book &b) {
         // This PC's book last, the accounts A to Z before it.
         const bool la = a.account.isEmpty();
         const bool lb = b.account.isEmpty();
         if (la != lb) {
             return lb;
         }
-        return a.name.compare(b.name, Qt::CaseInsensitive) < 0;
+        return byName.compare(a.name, b.name) < 0;
     });
 
     bool dropped = false;
@@ -697,7 +700,7 @@ void PeopleEngine::flatten()
     for (const QList<Person> &list : std::as_const(m_perBook)) {
         m_contacts << list;
     }
-    QCollator collator(QLocale(QLocale::English, QLocale::UnitedKingdom));
+    QCollator collator(RegionLocale::collation());
     collator.setCaseSensitivity(Qt::CaseInsensitive);
     collator.setIgnorePunctuation(true);
     std::sort(m_contacts.begin(), m_contacts.end(), [&collator](const Person &a, const Person &b) {

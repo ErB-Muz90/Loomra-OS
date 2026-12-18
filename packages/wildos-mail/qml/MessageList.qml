@@ -77,7 +77,7 @@ Rectangle {
         case "year":
             return qsTr("Date: this year");
         case "custom":
-            return qsTr("Date: %1 to %2").arg(Qt.locale().toString(day(options.dateFrom), "d MMM")).arg(Qt.locale().toString(day(options.dateTo), "d MMM"));
+            return qsTr("Date: %1 to %2").arg(Formats.shortDayAndMonth(day(options.dateFrom))).arg(Formats.shortDayAndMonth(day(options.dateTo)));
         }
         return qsTr("Date");
     }

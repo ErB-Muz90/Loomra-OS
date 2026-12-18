@@ -136,7 +136,7 @@ Item {
         return "";
     }
     function sizeText(bytes) {
-        return bytes >= 1048576 ? qsTr("%1 MB").arg((bytes / 1048576).toFixed(1)) : qsTr("%1 KB").arg(Math.max(1, Math.round(bytes / 1024)));
+        return bytes >= 1048576 ? qsTr("%1 MB").arg((bytes / 1048576).toLocaleString(Qt.locale(UI.RegionFormat.numeric), "f", 1)) : qsTr("%1 KB").arg(Math.max(1, Math.round(bytes / 1024)));
     }
     // Menus for a date, a reminder or a repeat; apply gets the choice.
     function dueEntries(apply, hasOne) {

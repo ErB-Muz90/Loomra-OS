@@ -1,8 +1,10 @@
 #include "tasksengine.h"
+#include "regionlocale.h"
 #include "workoffline.h"
 #include "reminders.h"
 #include "formats.h"
 
+#include <QCollator>
 #include <QDesktopServices>
 #include <QDir>
 #include <QFile>
@@ -286,8 +288,10 @@ void TasksEngine::rebuildLists()
     }
     g_list_free_full(sources, g_object_unref);
 
-    std::stable_sort(lists.begin(), lists.end(), [](const List &a, const List &b) {
-        return a.name.compare(b.name, Qt::CaseInsensitive) < 0;
+    QCollator byName(RegionLocale::collation());
+    byName.setCaseSensitivity(Qt::CaseInsensitive);
+    std::stable_sort(lists.begin(), lists.end(), [&byName](const List &a, const List &b) {
+        return byName.compare(a.name, b.name) < 0;
     });
     bool dropped = false;
     for (const QString &uid : m_clients.keys()) {
@@ -687,7 +691,9 @@ QVariantList TasksEngine::tasks(const QString &view, const QString &text, bool d
         }
         picked << &t;
     }
-    std::sort(picked.begin(), picked.end(), [&sort, done](const Task *a, const Task *b) {
+    QCollator byTitle(RegionLocale::collation());
+    byTitle.setCaseSensitivity(Qt::CaseInsensitive);
+    std::sort(picked.begin(), picked.end(), [&sort, done, &byTitle](const Task *a, const Task *b) {
         if (done) {
             return a->completed > b->completed;
         }
@@ -699,7 +705,7 @@ QVariantList TasksEngine::tasks(const QString &view, const QString &text, bool d
                 return a->due < b->due;
             }
         } else if (sort == QLatin1String("title")) {
-            return a->title.compare(b->title, Qt::CaseInsensitive) < 0;
+            return byTitle.compare(a->title, b->title) < 0;
         } else if (sort == QLatin1String("important")) {
             if (a->important != b->important) {
                 return a->important;

@@ -1,3 +1,4 @@
+import QtCore
 import QtQuick
 import QtQuick.Layouts
 import WildOS.Mail
@@ -14,10 +15,18 @@ ColumnLayout {
     // The days on screen, highlighted together.
     property date rangeFrom: new Date()
     property date rangeTo: new Date()
-    property int firstDay: 1
+    // The calendar's own first day, or the regional format's, unless the
+    // view that shows this passes one.
+    property int firstDay: weekPrefs.firstDay >= 0 ? weekPrefs.firstDay : Qt.locale(UI.RegionFormat.time).firstDayOfWeek
     property bool showBusy: true
 
     signal picked(date day)
+
+    Settings {
+        id: weekPrefs
+        category: "calendar"
+        property int firstDay: -1
+    }
 
     spacing: 6
 
