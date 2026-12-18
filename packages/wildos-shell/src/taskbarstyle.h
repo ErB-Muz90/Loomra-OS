@@ -19,7 +19,10 @@
 // BatteryPercent), the input indicator (InputIndicator, off unless turned
 // on, as it is an option on Windows 11 too), the Task view button and the
 // line between it and the apps (TaskView, AppsDivider, both on unless turned
-// off, as Windows 11 lets Task view be hidden), and whether an app's taskbar menu offers End task
+// off, as Windows 11 lets Task view be hidden), the built-in corner icons
+// (SecurityIcon, UpdatesIcon, PhoneIcon, ArrangeIcon, all on unless turned
+// off, as Windows 11 lets its own corner icons be hidden), and whether an
+// app's taskbar menu offers End task
 // (EndTask, off by default as on Windows 11, where it sits in the developer
 // settings: ending an app loses whatever it had unsaved).
 //
@@ -41,6 +44,10 @@ class TaskbarStyle : public QObject
     Q_PROPERTY(bool inputIndicator READ inputIndicator NOTIFY itemsChanged)
     Q_PROPERTY(bool taskView READ taskView NOTIFY itemsChanged)
     Q_PROPERTY(bool appsDivider READ appsDivider NOTIFY itemsChanged)
+    Q_PROPERTY(bool securityIcon READ securityIcon NOTIFY itemsChanged)
+    Q_PROPERTY(bool updatesIcon READ updatesIcon NOTIFY itemsChanged)
+    Q_PROPERTY(bool phoneIcon READ phoneIcon NOTIFY itemsChanged)
+    Q_PROPERTY(bool arrangeIcon READ arrangeIcon NOTIFY itemsChanged)
     Q_PROPERTY(bool endTask READ endTask NOTIFY endTaskChanged)
     Q_PROPERTY(int size READ size NOTIFY sizeChanged)
     Q_PROPERTY(int shownSize READ shownSize NOTIFY sizeChanged)
@@ -76,6 +83,10 @@ public:
     bool inputIndicator() const { return m_inputIndicator; }
     bool taskView() const { return m_taskView; }
     bool appsDivider() const { return m_appsDivider; }
+    bool securityIcon() const { return m_securityIcon; }
+    bool updatesIcon() const { return m_updatesIcon; }
+    bool phoneIcon() const { return m_phoneIcon; }
+    bool arrangeIcon() const { return m_arrangeIcon; }
     bool endTask() const { return m_endTask; }
     int size() const { return m_size; }
     int shownSize() const { return m_shown; }
@@ -138,6 +149,10 @@ private:
     bool m_inputIndicator = false;
     bool m_taskView = true;
     bool m_appsDivider = true;
+    bool m_securityIcon = true;
+    bool m_updatesIcon = true;
+    bool m_phoneIcon = true;
+    bool m_arrangeIcon = true;
     bool m_endTask = false;
     int m_size = Standard;
     int m_shown = Standard;

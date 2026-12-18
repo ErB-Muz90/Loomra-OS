@@ -27,7 +27,7 @@ MouseArea {
     Layout.minimumHeight: visible ? (vertical ? box : Math.round(44 * s)) : 0
     Layout.preferredHeight: vertical ? Layout.minimumHeight : -1
     Layout.maximumHeight: vertical ? Layout.minimumHeight : Number.POSITIVE_INFINITY
-    visible: phone.link.paired
+    visible: phone.shown
 
     hoverEnabled: true
     Accessible.role: Accessible.Button

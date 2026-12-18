@@ -35,10 +35,11 @@ MouseArea {
     readonly property int hover: Math.round(30 * s)
     readonly property int across: Math.round(44 * s)
 
-    Layout.minimumWidth: vertical ? across : along
+    visible: !updates.hiddenByChoice
+    Layout.minimumWidth: !visible ? 0 : vertical ? across : along
     Layout.preferredWidth: vertical ? -1 : Layout.minimumWidth
     Layout.maximumWidth: vertical ? Number.POSITIVE_INFINITY : Layout.minimumWidth
-    Layout.minimumHeight: vertical ? along : across
+    Layout.minimumHeight: !visible ? 0 : vertical ? along : across
     Layout.preferredHeight: vertical ? Layout.minimumHeight : -1
     Layout.maximumHeight: vertical ? Layout.minimumHeight : Number.POSITIVE_INFINITY
 

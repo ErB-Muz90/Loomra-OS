@@ -1,3 +1,11 @@
+wildos-shell (0.1.115) trixie; urgency=medium
+
+  * TaskbarStyle reads wildosrc [Taskbar] SecurityIcon, UpdatesIcon,
+    PhoneIcon and ArrangeIcon, so the taskbar's own corner icons can be
+    hidden from Settings (#281).
+
+ -- Wild OS Developers <dev@wildos.io>  Fri, 18 Dec 2026 15:20:00 +0000
+
 wildos-shell (0.1.114) trixie; urgency=medium
 
   * The screen saver's clock follows the date format and the 12 or

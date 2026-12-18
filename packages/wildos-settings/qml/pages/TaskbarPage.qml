@@ -68,6 +68,18 @@ PageScroll {
         { key: "InputIndicator", title: qsTr("Show the input indicator"), description: qsTr("The keyboard language beside Wi-Fi and sound, when you have more than one") }
     ]
 
+    // Wild OS's own icons in the taskbar corner, each on unless turned off,
+    // as Windows 11 lets its own corner icons be hidden. Wi-Fi, sound,
+    // battery and the clock always stay, as they do on Windows. The shield
+    // still shows when something needs doing, and Updates while an update
+    // installs or a restart is needed.
+    readonly property var cornerOptions: [
+        { key: "SecurityIcon", icon: "shield", title: qsTr("Security"), description: qsTr("The shield. It still shows when something needs your attention") },
+        { key: "UpdatesIcon", icon: "update", title: qsTr("Updates"), description: qsTr("It still shows while an update installs or a restart is needed") },
+        { key: "PhoneIcon", icon: "phone", title: qsTr("Linked phone"), description: qsTr("Its battery and files, once a phone is linked") },
+        { key: "ArrangeIcon", icon: "arrange", title: qsTr("Arranged windows"), description: qsTr("The layout of a desktop whose windows are arranged") }
+    ]
+
     // The icons apps put in the taskbar corner. The taskbar's app icons
     // widget keeps the list of them and where each one goes in its own
     // settings, which are read and written through Plasma's scripting
@@ -611,6 +623,38 @@ PageScroll {
                             checked: page.taskbarOption(optionRow.modelData.key)
                             Accessible.name: optionRow.modelData.title
                             onToggled: page.setTaskbarOption(optionRow.modelData.key, checked)
+                        }
+                    }
+                }
+            }
+        }
+
+        SectionTitle {
+            text: qsTr("Taskbar corner icons")
+        }
+
+        UI.Card {
+            Layout.fillWidth: true
+
+            Column {
+                width: parent.width
+
+                Repeater {
+                    model: page.cornerOptions
+
+                    UI.SettingRow {
+                        id: cornerRow
+                        required property var modelData
+                        iconName: modelData.icon
+                        title: modelData.title
+                        description: modelData.description
+                        status: page.taskbarOption(modelData.key, true) ? qsTr("On") : qsTr("Off")
+
+                        UI.Toggle {
+                            anchors.verticalCenter: parent.verticalCenter
+                            checked: page.taskbarOption(cornerRow.modelData.key, true)
+                            Accessible.name: cornerRow.modelData.title
+                            onToggled: page.setTaskbarOption(cornerRow.modelData.key, checked)
                         }
                     }
                 }

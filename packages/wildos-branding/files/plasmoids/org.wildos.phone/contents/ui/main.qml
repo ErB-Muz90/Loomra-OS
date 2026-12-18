@@ -13,6 +13,10 @@ PlasmoidItem {
     id: phone
 
     readonly property WildOS.LinkedPhone link: WildOS.LinkedPhone {}
+    // Settings > Personalisation > Taskbar can hide the icon while a phone
+    // stays linked. Undefined on a taskbar older than that switch, which
+    // counts as shown.
+    readonly property bool shown: link.paired && WildOS.TaskbarStyle.phoneIcon !== false
 
     readonly property string summary: !link.paired ? qsTr("No phone linked")
         : !link.reachable ? qsTr("%1, not connected").arg(link.name)
@@ -60,7 +64,7 @@ PlasmoidItem {
     Plasmoid.backgroundHints: PlasmaCore.Types.NoBackground
     Plasmoid.icon: "smartphone"
     Plasmoid.title: qsTr("Phone")
-    Plasmoid.status: link.paired ? PlasmaCore.Types.ActiveStatus : PlasmaCore.Types.HiddenStatus
+    Plasmoid.status: shown ? PlasmaCore.Types.ActiveStatus : PlasmaCore.Types.HiddenStatus
     toolTipMainText: summary
 
     preferredRepresentation: compactRepresentation

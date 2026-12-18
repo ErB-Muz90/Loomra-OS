@@ -5,6 +5,7 @@ import org.kde.plasma.plasmoid
 import org.kde.plasma.core as PlasmaCore
 import org.kde.plasma.plasma5support as P5Support
 import WildOS.UI as UI
+import org.wildos.shell as WildOS
 
 // The "Protected" chip on the taskbar and its flyout, in the manner of Windows
 // Security: a plain answer to "is my computer safe?", then the few things
@@ -456,7 +457,14 @@ PlasmoidItem {
     Plasmoid.title: qsTr("Security")
     // Never "needs attention": Plasma keeps a hidden taskbar on screen for as
     // long as anything on it says that, and a warning here can last for days.
-    Plasmoid.status: level === "attention" ? PlasmaCore.Types.ActiveStatus : PlasmaCore.Types.PassiveStatus
+    // Settings > Personalisation > Taskbar can hide the shield, but a
+    // warning still brings it back: something that needs doing is never
+    // tucked away. Undefined on a taskbar older than that switch, which
+    // counts as shown. The panel only hides a Hidden widget as it loads,
+    // so the button also takes no room while hidden (Chip).
+    readonly property bool hiddenByChoice: WildOS.TaskbarStyle.securityIcon === false && level !== "attention"
+    Plasmoid.status: level === "attention" ? PlasmaCore.Types.ActiveStatus
+        : hiddenByChoice ? PlasmaCore.Types.HiddenStatus : PlasmaCore.Types.PassiveStatus
     toolTipMainText: level === "attention" ? qsTr("Action needed") : level === "checking" ? qsTr("Checking your protection")
         : level === "unchecked" ? uncheckedTitle : qsTr("Your computer is protected")
     toolTipSubText: level === "attention" ? warnings.map(a => a.status).join("\n") : qsTr("Click for details")

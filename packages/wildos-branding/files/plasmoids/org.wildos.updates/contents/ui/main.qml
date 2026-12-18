@@ -5,10 +5,11 @@ import org.kde.plasma.plasmoid
 import org.kde.plasma.core as PlasmaCore
 import org.kde.plasma.plasma5support as P5Support
 import WildOS.UI as UI
+import org.wildos.shell as WildOS
 
 // The Updates icon beside the shield on the taskbar and its flyout. The icon
-// is always there, drawn as the Updates page draws its banner: the Orbit
-// ring while checking or installing, the closed ring and tick when up to
+// is there unless hidden in Settings, drawn as the Updates page draws its
+// banner: the Orbit ring while checking or installing, the closed ring and tick when up to
 // date; the flyout says what is happening and installs through
 // Settings, which asks for the password. Everything shown comes from
 // /usr/libexec/wildos/update-status, which asks PackageKit, so it always
@@ -387,10 +388,19 @@ PlasmoidItem {
     Plasmoid.backgroundHints: PlasmaCore.Types.NoBackground
     Plasmoid.icon: "system-software-update"
     Plasmoid.title: qsTr("Updates")
-    // Always on the taskbar, so a check for updates is one click away.
-    // Active while there is something to see: an update under way, waiting
-    // to install or failed. The panel still shows a Passive applet.
-    Plasmoid.status: installing || finishing || ready || failed ? PlasmaCore.Types.ActiveStatus : PlasmaCore.Types.PassiveStatus
+    // Settings > Personalisation > Taskbar can hide it, as Windows 11 lets
+    // its own corner icons be hidden; it still comes back while an update
+    // installs or a restart is needed, the times Windows shows its Update
+    // icon. Undefined on a taskbar older than that switch, which counts as
+    // shown. The panel only hides a Hidden widget as it loads, so the
+    // button also takes no room while hidden (UpdateButton).
+    readonly property bool hiddenByChoice: WildOS.TaskbarStyle.updatesIcon === false
+        && !installing && !finishing && !restartShown
+    // Otherwise always on the taskbar, so a check for updates is one click
+    // away. Active while there is something to see: an update under way,
+    // waiting to install or failed. The panel still shows a Passive applet.
+    Plasmoid.status: hiddenByChoice ? PlasmaCore.Types.HiddenStatus
+        : installing || finishing || ready || failed ? PlasmaCore.Types.ActiveStatus : PlasmaCore.Types.PassiveStatus
     toolTipMainText: summary
     toolTipSubText: loaded && phase !== "na" ? checkedText : ""
 

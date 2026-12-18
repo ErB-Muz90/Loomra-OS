@@ -15,7 +15,9 @@ PlasmoidItem {
     id: arrange
 
     readonly property string layout: windows.layout
-    readonly property bool wanted: windows.running && windows.arranged
+    // Settings > Personalisation > Taskbar can hide it. Undefined on a
+    // taskbar older than that switch, which counts as shown.
+    readonly property bool wanted: windows.running && windows.arranged && WildOS.TaskbarStyle.arrangeIcon !== false
     readonly property var titles: ({
         "MasterStack": qsTr("Main and side"),
         "Columns": qsTr("Columns"),
