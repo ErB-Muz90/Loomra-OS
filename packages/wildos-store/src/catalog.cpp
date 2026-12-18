@@ -1,4 +1,5 @@
 #include "catalog.h"
+#include "regionlocale.h"
 
 #include "clockformat.h"
 
@@ -10,6 +11,7 @@
 #include "storeapp.h"
 #include "timing.h"
 
+#include <QCollator>
 #include <AppStreamQt/bundle.h>
 #include <AppStreamQt/developer.h>
 #include <AppStreamQt/icon.h>
@@ -460,7 +462,9 @@ CatalogData buildCatalog(const BuildInput &in)
     for (auto it = records.cbegin(); it != records.cend(); ++it) {
         names.insert(it.key(), displayName(it.value()));
     }
-    std::sort(sorted.begin(), sorted.end(), [&records, &names](const QString &a, const QString &b) {
+    QCollator collator(RegionLocale::collation());
+    collator.setCaseSensitivity(Qt::CaseInsensitive);
+    std::sort(sorted.begin(), sorted.end(), [&records, &names, &collator](const QString &a, const QString &b) {
         const int qa = records[a].quality;
         const int qb = records[b].quality;
         if (qa != qb) {
@@ -468,12 +472,21 @@ CatalogData buildCatalog(const BuildInput &in)
         }
         // The key settles ties, so the same catalogue always sorts the same
         // way and a rebuild that changes nothing leaves the lists alone.
-        const int byName = names[a].compare(names[b], Qt::CaseInsensitive);
+        const int byName = collator.compare(names[a], names[b]);
         return byName != 0 ? byName < 0 : a < b;
     });
     out.sorted = std::move(sorted);
     out.categories = categoriesFor(records, out.sorted);
     return out;
+}
+
+// The language app names and descriptions are read in: the display language
+// chosen in Settings (LANGUAGE), which QLocale::system().name() does not
+// follow, as it is the regional format's.
+QString catalogLanguage()
+{
+    const QStringList languages = QLocale::system().uiLanguages();
+    return languages.isEmpty() ? QLocale::system().name() : QString(languages.first()).replace(QLatin1Char('-'), QLatin1Char('_'));
 }
 
 // Every file the Wild OS catalogue is read from, by path, size and time.
@@ -496,7 +509,7 @@ QString osInputs()
     }
     entries.sort();
     hash.addData(entries.join(QLatin1Char('\n')).toUtf8());
-    hash.addData(QLocale::system().name().toUtf8());
+    hash.addData(catalogLanguage().toUtf8());
     return QString::fromLatin1(hash.result().toHex());
 }
 
@@ -513,7 +526,7 @@ QString flatInputs(const QString &remote, const QString &dir)
         .arg(remote, info.canonicalFilePath())
         .arg(info.size())
         .arg(info.lastModified().toMSecsSinceEpoch())
-        .arg(QLocale::system().name());
+        .arg(catalogLanguage());
 }
 
 QString snapshotPath()
@@ -866,7 +879,7 @@ void Catalog::loadOsPool()
             return;
         }
         auto pool = new AppStream::Pool;
-        pool->setLocale(QLocale::system().name());
+        pool->setLocale(catalogLanguage());
         // Flathub is read separately so each app knows where it came from.
         pool->setFlags(AppStream::Pool::Flags(AppStream::Pool::FlagLoadOsCatalog | AppStream::Pool::FlagLoadOsMetainfo));
         connect(pool, &AppStream::Pool::loadFinished, this, [this, pool, began, inputs](bool) {
@@ -931,7 +944,7 @@ void Catalog::loadFlatpakPool()
         auto left = std::make_shared<int>(int(toRead.size()));
         for (int i : std::as_const(toRead)) {
             auto pool = new AppStream::Pool;
-            pool->setLocale(QLocale::system().name());
+            pool->setLocale(catalogLanguage());
             pool->setFlags(AppStream::Pool::FlagNone);
             pool->setLoadStdDataLocations(false);
             pool->addExtraDataLocation(next->at(i).dir, AppStream::Metadata::FormatStyleCatalog);
@@ -1044,7 +1057,7 @@ bool Catalog::loadSnapshot()
     qint32 version = 0;
     QString locale;
     in >> magic >> version >> locale;
-    if (magic != snapshotMagic || version != snapshotVersion || locale != QLocale::system().name()) {
+    if (magic != snapshotMagic || version != snapshotVersion || locale != catalogLanguage()) {
         return false;
     }
     QHash<QString, const Curated *> curated;
@@ -1101,7 +1114,7 @@ void Catalog::saveSnapshot()
         QByteArray bytes;
         QDataStream out(&bytes, QIODevice::WriteOnly);
         out.setVersion(QDataStream::Qt_6_8);
-        out << snapshotMagic << snapshotVersion << QLocale::system().name();
+        out << snapshotMagic << snapshotVersion << catalogLanguage();
         out << saved.osInputs << saved.flatInputs << saved.sorted << saved.aliases << saved.flatInstalled << saved.aptInstalled
             << qint32(saved.records.size());
         for (const Record &r : saved.records) {
@@ -1811,8 +1824,10 @@ QStringList Catalog::installedApps() const
             named.append({const_cast<Catalog *>(this)->app(key)->name(), key});
         }
     }
-    std::sort(named.begin(), named.end(), [](const auto &a, const auto &b) {
-        return a.first.compare(b.first, Qt::CaseInsensitive) < 0;
+    QCollator collator(RegionLocale::collation());
+    collator.setCaseSensitivity(Qt::CaseInsensitive);
+    std::sort(named.begin(), named.end(), [&collator](const auto &a, const auto &b) {
+        return collator.compare(a.first, b.first) < 0;
     });
     QStringList out;
     for (const auto &n : std::as_const(named)) {
@@ -1968,9 +1983,9 @@ QString Catalog::dayText(qint64 msecs) const
         return tr("Yesterday");
     }
     if (day > today.addDays(-7)) {
-        return QLocale().dayName(day.dayOfWeek(), QLocale::ShortFormat);
+        return QLocale(catalogLanguage()).dayName(day.dayOfWeek(), QLocale::ShortFormat);
     }
-    return QLocale().toString(day, QLocale::ShortFormat);
+    return RegionLocale::time().toString(day, QLocale::ShortFormat);
 }
 
 QString Catalog::sizeText(qint64 bytes) const
@@ -1978,7 +1993,7 @@ QString Catalog::sizeText(qint64 bytes) const
     if (bytes < 0) {
         return {};
     }
-    return QLocale().formattedDataSize(bytes, bytes >= 1000 * 1000 * 1000 ? 1 : 0, QLocale::DataSizeSIFormat);
+    return RegionLocale::numeric().formattedDataSize(bytes, bytes >= 1000 * 1000 * 1000 ? 1 : 0, QLocale::DataSizeSIFormat);
 }
 
 void Catalog::setAutoUpdate(bool on)

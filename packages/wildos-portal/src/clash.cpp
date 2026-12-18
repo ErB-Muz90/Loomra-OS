@@ -1,4 +1,5 @@
 #include "clash.h"
+#include "regionlocale.h"
 
 #include "dirmodel.h"
 #include "format.h"
@@ -49,7 +50,7 @@ QString suggestKeepBothName(const QUrl &dest, bool isDir)
 
 QString when(qint64 ms)
 {
-    return ms > 0 ? QLocale::system().toString(QDateTime::fromMSecsSinceEpoch(ms).toLocalTime().date(), QLocale::ShortFormat) : QString();
+    return ms > 0 ? RegionLocale::time().toString(QDateTime::fromMSecsSinceEpoch(ms).toLocalTime().date(), QLocale::ShortFormat) : QString();
 }
 
 QString facts(qint64 ms, qint64 size, bool isDir)
@@ -114,7 +115,7 @@ QString Clash::summary() const
 {
     // Whole sentences, so a translation can order and agree its words.
     if (m_items > 1) {
-        const QString count = QLocale::system().toString(m_items);
+        const QString count = RegionLocale::numeric().toString(m_items);
         const QString items = m_move ? tr("Moving %1 items.").arg(count) : tr("Copying %1 items.").arg(count);
         QString clashes;
         if (m_clashes > 1) {

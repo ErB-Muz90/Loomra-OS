@@ -1,15 +1,9 @@
 #include "regionformat.h"
 
+#include "regionlocale.h"
+
 #include <KConfigGroup>
 #include <KSharedConfig>
-
-namespace
-{
-KSharedConfig::Ptr formatsConfig()
-{
-    return KSharedConfig::openConfig(QStringLiteral("plasma-localerc"), KConfig::NoGlobals);
-}
-}
 
 RegionFormat::RegionFormat(QObject *parent)
     : QObject(parent)
@@ -17,7 +11,7 @@ RegionFormat::RegionFormat(QObject *parent)
     // Settings writes with KConfig::Notify, which the watcher hears. The
     // sign-in screen runs as the sddm user, who has no plasma-localerc, so
     // it follows its own environment.
-    m_watcher = KConfigWatcher::create(formatsConfig());
+    m_watcher = KConfigWatcher::create(KSharedConfig::openConfig(QStringLiteral("plasma-localerc"), KConfig::NoGlobals));
     if (m_watcher) {
         connect(m_watcher.data(), &KConfigWatcher::configChanged, this, [this](const KConfigGroup &group) {
             if (group.name() == QLatin1String("Formats")) {
@@ -28,48 +22,29 @@ RegionFormat::RegionFormat(QObject *parent)
     read();
 }
 
+bool RegionFormat::fahrenheit() const
+{
+    return RegionLocale::systemFor(m_measurement) == QLocale::ImperialUSSystem;
+}
+
 void RegionFormat::read()
 {
-    formatsConfig()->reparseConfiguration();
-    const QString time = locale(QStringLiteral("LC_TIME"));
-    const QString numeric = locale(QStringLiteral("LC_NUMERIC"));
-    const QString measurement = locale(QStringLiteral("LC_MEASUREMENT"));
-    if (time != m_time || numeric != m_numeric || measurement != m_measurement) {
-        m_time = time;
-        m_numeric = numeric;
-        m_measurement = measurement;
-        Q_EMIT changed();
+    const QString time = RegionLocale::category(QStringLiteral("LC_TIME"));
+    const QString numeric = RegionLocale::category(QStringLiteral("LC_NUMERIC"));
+    const QString monetary = RegionLocale::category(QStringLiteral("LC_MONETARY"));
+    const QString measurement = RegionLocale::category(QStringLiteral("LC_MEASUREMENT"));
+    if (time == m_time && numeric == m_numeric && monetary == m_monetary && measurement == m_measurement) {
+        return;
     }
-}
-
-QString RegionFormat::locale(const QString &category)
-{
-    const KConfigGroup formats(formatsConfig(), QStringLiteral("Formats"));
-    const QString chosen = pick(qEnvironmentVariable("LC_ALL"), formats.readEntry(category, QString()), qEnvironmentVariable(category.toLatin1().constData()),
-                                formats.readEntry("LANG", QString()), qEnvironmentVariable("LANG"));
-    return chosen.isEmpty() ? QLocale::system().name() : chosen;
-}
-
-QString RegionFormat::pick(const QString &envAll, const QString &configured, const QString &session, const QString &configuredLang,
-                           const QString &sessionLang)
-{
-    for (const QString &value : {envAll, configured, session, configuredLang, sessionLang}) {
-        const QString locale = name(value);
-        if (!locale.isEmpty()) {
-            return locale;
-        }
+    const bool first = m_time.isEmpty();
+    m_time = time;
+    m_numeric = numeric;
+    m_monetary = monetary;
+    m_measurement = measurement;
+    // The taskbar starts every app opened from Start, and each app the
+    // files and links opened from it, so the new formats go to them too.
+    if (!first) {
+        RegionLocale::applyToEnvironment();
     }
-    return {};
-}
-
-QString RegionFormat::name(const QString &locale)
-{
-    const QString bare = locale.trimmed().section(QLatin1Char('@'), 0, 0).section(QLatin1Char('.'), 0, 0);
-    return bare == QLatin1String("POSIX") ? QStringLiteral("C") : bare;
-}
-
-QLocale::MeasurementSystem RegionFormat::systemFor(const QString &locale)
-{
-    const QString bare = name(locale);
-    return bare.isEmpty() || bare == QLatin1String("C") ? QLocale::MetricSystem : QLocale(bare).measurementSystem();
+    Q_EMIT changed();
 }

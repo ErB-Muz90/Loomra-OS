@@ -1,4 +1,5 @@
 #include "foldermodel.h"
+#include "regionlocale.h"
 
 #include "clouddrives.h"
 #include "drives.h"
@@ -125,7 +126,7 @@ QString dateGroup(qint64 seconds, int *rank)
 {
     const QDate today = QDate::currentDate();
     const QDate day = seconds > 0 ? QDateTime::fromSecsSinceEpoch(seconds).toLocalTime().date() : QDate();
-    const int firstDay = int(QLocale::system().firstDayOfWeek());
+    const int firstDay = int(RegionLocale::time().firstDayOfWeek());
     const QDate weekStart = today.addDays(-((today.dayOfWeek() - firstDay + 7) % 7));
     if (day.isValid() && day >= today) {
         *rank = 7;
@@ -288,7 +289,7 @@ FolderModel::FolderModel(QObject *parent)
     : QAbstractListModel(parent)
     , m_lister(new KCoreDirLister(this))
 {
-    m_collator.setLocale(QLocale(QLocale::English, QLocale::UnitedKingdom));
+    m_collator.setLocale(RegionLocale::collation());
     m_collator.setNumericMode(true);
     m_collator.setCaseSensitivity(Qt::CaseInsensitive);
 

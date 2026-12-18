@@ -1,4 +1,5 @@
 #include "regionformat.h"
+#include "regionlocale.h"
 #include "timeformat.h"
 
 #include <KConfigGroup>
@@ -38,20 +39,24 @@ private Q_SLOTS:
         qputenv("LANG", "en_GB.UTF-8");
     }
 
+    // RegionFormat passes a change on to this process's environment, so
+    // each test starts from the session's own again.
     void init()
     {
-        for (const char *key : {"LANG", "LC_TIME", "LC_NUMERIC", "LC_MEASUREMENT"}) {
+        for (const char *key : {"LANG", "LC_TIME", "LC_NUMERIC", "LC_MONETARY", "LC_MEASUREMENT", "LC_PAPER"}) {
             write(key, {});
+            qunsetenv(key);
         }
+        qputenv("LANG", "en_GB.UTF-8");
     }
 
     void names()
     {
-        QCOMPARE(RegionFormat::name(QStringLiteral("en_US.UTF-8")), QStringLiteral("en_US"));
-        QCOMPARE(RegionFormat::name(QStringLiteral("de_DE.utf8@euro")), QStringLiteral("de_DE"));
-        QCOMPARE(RegionFormat::name(QStringLiteral(" vi_VN ")), QStringLiteral("vi_VN"));
-        QCOMPARE(RegionFormat::name(QStringLiteral("POSIX")), QStringLiteral("C"));
-        QCOMPARE(RegionFormat::name(QString()), QString());
+        QCOMPARE(RegionLocale::name(QStringLiteral("en_US.UTF-8")), QStringLiteral("en_US"));
+        QCOMPARE(RegionLocale::name(QStringLiteral("de_DE.utf8@euro")), QStringLiteral("de_DE"));
+        QCOMPARE(RegionLocale::name(QStringLiteral(" vi_VN ")), QStringLiteral("vi_VN"));
+        QCOMPARE(RegionLocale::name(QStringLiteral("POSIX")), QStringLiteral("C"));
+        QCOMPARE(RegionLocale::name(QString()), QString());
     }
 
     void systems_data()
@@ -69,20 +74,20 @@ private Q_SLOTS:
     {
         QFETCH(QString, locale);
         QFETCH(int, system);
-        QCOMPARE(int(RegionFormat::systemFor(locale)), system);
+        QCOMPARE(int(RegionLocale::systemFor(locale)), system);
     }
 
     void ranking()
     {
         const QString us = QStringLiteral("en_US.UTF-8");
         const QString uk = QStringLiteral("en_GB.UTF-8");
-        QCOMPARE(RegionFormat::pick(us, uk, uk, uk, uk), QStringLiteral("en_US"));
+        QCOMPARE(RegionLocale::pick(us, uk, uk, uk, uk), QStringLiteral("en_US"));
         // Settings' choice wins over the one this session started with.
-        QCOMPARE(RegionFormat::pick({}, us, uk, uk, uk), QStringLiteral("en_US"));
-        QCOMPARE(RegionFormat::pick({}, {}, us, uk, uk), QStringLiteral("en_US"));
-        QCOMPARE(RegionFormat::pick({}, {}, {}, us, uk), QStringLiteral("en_US"));
-        QCOMPARE(RegionFormat::pick({}, QStringLiteral(" "), {}, {}, us), QStringLiteral("en_US"));
-        QCOMPARE(RegionFormat::pick({}, {}, {}, {}, {}), QString());
+        QCOMPARE(RegionLocale::pick({}, us, uk, uk, uk), QStringLiteral("en_US"));
+        QCOMPARE(RegionLocale::pick({}, {}, us, uk, uk), QStringLiteral("en_US"));
+        QCOMPARE(RegionLocale::pick({}, {}, {}, us, uk), QStringLiteral("en_US"));
+        QCOMPARE(RegionLocale::pick({}, QStringLiteral(" "), {}, {}, us), QStringLiteral("en_US"));
+        QCOMPARE(RegionLocale::pick({}, {}, {}, {}, {}), QString());
     }
 
     // The reporter's two cases: UK English with US measurements, and UK
@@ -109,6 +114,9 @@ private Q_SLOTS:
         write("LC_MEASUREMENT", QStringLiteral("de_DE.UTF-8"));
         QVERIFY(!RegionFormat().fahrenheit());
 
+        // What Settings chose reaches programs started from here.
+        QCOMPARE(qEnvironmentVariable("LC_TIME"), QStringLiteral("en_US.UTF-8"));
+
         // Nothing in Settings: the session's own variables, LC_ before LANG.
         init();
         qputenv("LC_MEASUREMENT", "en_US.UTF-8");
@@ -133,6 +141,33 @@ private Q_SLOTS:
         QTRY_VERIFY(region.fahrenheit());
         QTRY_COMPARE(region.time(), QStringLiteral("en_US"));
         QTRY_VERIFY(clock.shortFormat().contains(QLatin1Char('a'), Qt::CaseInsensitive));
+    }
+
+    void paperAndEnvironment()
+    {
+        write("LANG", QStringLiteral("en_GB.UTF-8"));
+        write("LC_PAPER", QStringLiteral("en_GB.UTF-8"));
+        QVERIFY(!RegionLocale::letterPaper());
+        write("LC_PAPER", QStringLiteral("fr_CA.UTF-8"));
+        QVERIFY(RegionLocale::letterPaper());
+        write("LC_PAPER", QStringLiteral("en_US.UTF-8"));
+        QVERIFY(RegionLocale::letterPaper());
+
+        // A program started from here gets what Settings chose.
+        write("LC_TIME", QStringLiteral("en_US.UTF-8"));
+        qputenv("LC_TIME", "en_GB.UTF-8");
+        RegionLocale::applyToEnvironment();
+        QCOMPARE(qEnvironmentVariable("LC_TIME"), QStringLiteral("en_US.UTF-8"));
+        QCOMPARE(qEnvironmentVariable("LC_PAPER"), QStringLiteral("en_US.UTF-8"));
+        qunsetenv("LC_TIME");
+        qunsetenv("LC_PAPER");
+        qputenv("LANG", "en_GB.UTF-8");
+
+        qputenv("LC_ALL", "de_DE.UTF-8");
+        QCOMPARE(RegionLocale::category(QStringLiteral("LC_TIME")), QStringLiteral("de_DE"));
+        RegionLocale::applyToEnvironment();
+        QVERIFY(qEnvironmentVariableIsEmpty("LC_TIME"));
+        qunsetenv("LC_ALL");
     }
 
     void timeFormatFollowsRegion()

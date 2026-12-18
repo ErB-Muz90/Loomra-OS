@@ -17,6 +17,8 @@
 #include <QStandardPaths>
 #include <QString>
 
+#include "regionlocale.h"
+
 namespace ClockFormat
 {
 
@@ -152,17 +154,17 @@ inline int hours()
     return cached;
 }
 
-// The time format to use: the regional format (LC_TIME, which
-// QLocale::system() follows) with the clock choice applied.
+// The time format to use: the regional format chosen for dates and times
+// (LC_TIME) with the clock choice applied.
 inline QString timeFormat(bool seconds = false)
 {
-    const QString format = rewrite(QLocale::system().timeFormat(QLocale::ShortFormat), hours());
+    const QString format = rewrite(RegionLocale::time().timeFormat(QLocale::ShortFormat), hours());
     return seconds ? withSeconds(format) : format;
 }
 
 inline QString time(const QTime &when, bool seconds = false)
 {
-    return QLocale::system().toString(when, timeFormat(seconds));
+    return RegionLocale::time().toString(when, timeFormat(seconds));
 }
 
 }

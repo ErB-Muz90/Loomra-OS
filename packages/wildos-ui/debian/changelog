@@ -6,7 +6,10 @@ wildos-ui (0.1.71) trixie; urgency=medium
     Qt.locale() takes them from the environment given at sign-in, so the
     taskbar clock kept the old short date and the Weather stayed in
     Celsius with US measurements chosen. TimeFormat's regional clock
-    follows the same choice.
+    follows the same choice, and a change is passed on to the programs a
+    Wild OS app starts afterwards.
+  * regionlocale.h: the same rules for Wild OS's C++ apps, beside
+    clockformat.h, whose times now use it.
 
  -- Wild OS Developers <dev@wildos.io>  Fri, 18 Dec 2026 14:45:12 +0000
 

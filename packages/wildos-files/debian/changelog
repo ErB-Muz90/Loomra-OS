@@ -1,3 +1,15 @@
+wildos-files (0.1.65) trixie; urgency=medium
+
+  * Files and folders sort in the order of the regional format chosen in
+    Settings instead of always by UK English rules, so names with
+    accented or non-Latin letters fall where that language puts them. The
+    same goes for new item templates and Open with.
+  * Dates, sizes, the first day of the week in Date modified searches and
+    Gallery's month headings follow the formats chosen in Settings as
+    they are now; month headings are in the display language.
+
+ -- Wild OS Developers <dev@wildos.io>  Fri, 18 Dec 2026 14:58:21 +0000
+
 wildos-files (0.1.64) trixie; urgency=medium
 
   * The newest strings are translated into all 43 languages.

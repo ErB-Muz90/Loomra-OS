@@ -78,6 +78,12 @@ Item {
         }
     }
 
+    // Day names in the display language, as the taskbar clock's are.
+    function dayNames() {
+        const languages = Qt.locale().uiLanguages;
+        const first = languages.length > 0 ? languages[0] : "";
+        return first === "" || first === "C" || first.startsWith("en") ? Qt.locale("en_GB") : Qt.locale(first.replace("-", "_"));
+    }
     function lastUsedText(iso) {
         if (!iso) {
             return qsTr("Not used yet");
@@ -94,9 +100,9 @@ Item {
             return qsTr("Last used Yesterday");
         }
         if (days < 7) {
-            return qsTr("Last used %1").arg(Qt.locale("en_GB").dayName(d.getDay(), Locale.ShortFormat));
+            return qsTr("Last used %1").arg(dayNames().dayName(d.getDay(), Locale.ShortFormat));
         }
-        return qsTr("Last used %1").arg(d.toLocaleDateString(Qt.locale(), Locale.ShortFormat));
+        return qsTr("Last used %1").arg(d.toLocaleDateString(Qt.locale(UI.RegionFormat.time), Qt.locale(UI.RegionFormat.time).dateFormat(Locale.ShortFormat)));
     }
     function addressText(h) {
         return h.user ? qsTr("%1 on %2").arg(h.user).arg(h.address) : h.address;

@@ -1,3 +1,11 @@
+wildos-desktop-view (0.1.34) trixie; urgency=medium
+
+  * Desktop icons, new item templates and Open with sort in the order of
+    the regional format chosen in Settings instead of UK English rules,
+    and dates and sizes follow the formats as they are now.
+
+ -- Wild OS Developers <dev@wildos.io>  Fri, 18 Dec 2026 14:58:21 +0000
+
 wildos-desktop-view (0.1.33) trixie; urgency=medium
 
   * Desktop icons follow Click items as follows: with single-click chosen,

@@ -3,6 +3,7 @@
 // month.
 
 #include "foldermodel.h"
+#include "regionlocale.h"
 
 #include "format.h"
 #include "gallery.h"
@@ -166,7 +167,7 @@ void FolderModel::galleryRows(QList<Entry> &rows) const
         auto month = months.find(e.groupRank);
         if (month == months.end()) {
             // "December 2026", as Gallery heads each month on Windows.
-            month = months.insert(e.groupRank, QStringLiteral("%1 %2").arg(QLocale().standaloneMonthName(day.month()), QString::number(day.year())));
+            month = months.insert(e.groupRank, QStringLiteral("%1 %2").arg(QLocale(QCoreApplication::translate("Format", "en_GB", "locale for day and month names")).standaloneMonthName(day.month()), QString::number(day.year())));
         }
         e.group = *month;
     }

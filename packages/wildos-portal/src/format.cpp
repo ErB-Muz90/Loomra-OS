@@ -1,4 +1,5 @@
 #include "format.h"
+#include "regionlocale.h"
 
 #include "clockformat.h"
 
@@ -78,7 +79,7 @@ QString date(const QDateTime &when)
     // clock, unless a 12 or 24-hour clock is chosen; day and month names
     // follow the display language.
     const QLocale names(QCoreApplication::translate("Format", "en_GB", "locale for day and month names"));
-    const QLocale format = QLocale::system();
+    const QLocale format = RegionLocale::time();
     const QDateTime local = when.toLocalTime();
     const QDate today = QDate::currentDate();
     const QString time = ClockFormat::time(local.time());
@@ -102,7 +103,7 @@ QString longDate(const QDateTime &when)
     }
     const QDateTime local = when.toLocalTime();
     const QLocale names(QCoreApplication::translate("Format", "en_GB", "locale for day and month names"));
-    const QLocale format = QLocale::system();
+    const QLocale format = RegionLocale::time();
     // Qt writes UK dates as "Monday, 9 November"; Wild OS has no comma.
     QString day = format.dateFormat(QLocale::LongFormat);
     if (day.startsWith(QLatin1String("dddd, d MMMM"))) {
@@ -118,7 +119,7 @@ QString size(qint64 bytes)
         return QString();
     }
     // Separators from the regional format chosen in Settings (LC_NUMERIC).
-    const QLocale numbers = QLocale::system();
+    const QLocale numbers = RegionLocale::numeric();
     // Windows rounds small files up, so a 200 byte note is 1 KB, not 0.
     if (bytes < 1024 * 1024) {
         const qint64 kb = bytes == 0 ? 0 : (bytes + 1023) / 1024;
@@ -147,13 +148,13 @@ QString size(qint64 bytes)
 
 QString exactSize(qint64 bytes)
 {
-    const QString exact = QLocale::system().toString(bytes);
+    const QString exact = RegionLocale::numeric().toString(bytes);
     return bytes == 1 ? QCoreApplication::translate("Format", "%1 (%2 byte)").arg(size(bytes), exact) : QCoreApplication::translate("Format", "%1 (%2 bytes)").arg(size(bytes), exact);
 }
 
 QString count(qint64 n, const QString &one, const QString &many)
 {
-    return QLocale::system().toString(n) + QLatin1Char(' ') + (n == 1 ? one : many);
+    return RegionLocale::numeric().toString(n) + QLatin1Char(' ') + (n == 1 ? one : many);
 }
 
 }

@@ -46,7 +46,7 @@ qt_add_qml_module(wildosui
         src/nopopupresize.cpp src/nopopupresize.h
         src/secretcopy.cpp src/secretcopy.h
         src/timeformat.cpp src/timeformat.h src/clockformat.h
-        src/regionformat.cpp src/regionformat.h
+        src/regionformat.cpp src/regionformat.h src/regionlocale.h
         src/translations.cpp
         src/smoothwheel.cpp
 )

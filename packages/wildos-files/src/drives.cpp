@@ -1,4 +1,5 @@
 #include "drives.h"
+#include "regionlocale.h"
 #include "clouddrives.h"
 #include "driveformat.h"
 
@@ -256,7 +257,7 @@ QString sizeName(qint64 bytes)
         value /= 1000;
         unit = QCoreApplication::translate("Drives", "TB");
     }
-    const QLocale numbers = QLocale::system();
+    const QLocale numbers = RegionLocale::numeric();
     QString number = numbers.toString(value, 'f', value < 10 ? 1 : 0);
     if (number.endsWith(numbers.decimalPoint() + QLatin1Char('0'))) {
         number.chop(numbers.decimalPoint().size() + 1);

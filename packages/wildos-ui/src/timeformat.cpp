@@ -1,7 +1,7 @@
 #include "timeformat.h"
 
 #include "clockformat.h"
-#include "regionformat.h"
+#include "regionlocale.h"
 
 #include <KConfigGroup>
 #include <KSharedConfig>
@@ -40,8 +40,7 @@ void TimeFormat::read()
     config->reparseConfiguration();
     const int value = config->group(QStringLiteral("Clock")).readEntry("Hours", 0);
     const int hours = value == 12 || value == 24 ? value : 0;
-    KSharedConfig::openConfig(QStringLiteral("plasma-localerc"), KConfig::NoGlobals)->reparseConfiguration();
-    const QLocale locale(RegionFormat::locale(QStringLiteral("LC_TIME")));
+    const QLocale locale = RegionLocale::time();
     if (hours != m_hours || locale != m_locale) {
         m_hours = hours;
         m_locale = locale;

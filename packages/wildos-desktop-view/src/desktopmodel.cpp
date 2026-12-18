@@ -1,4 +1,5 @@
 #include "desktopmodel.h"
+#include "regionlocale.h"
 
 #include "deskops.h"
 #include "format.h"
@@ -411,7 +412,7 @@ bool DesktopModel::lessThan(const Entry &a, const Entry &b) const
         return a.isDir;
     }
     static QCollator collator = [] {
-        QCollator c(QLocale(QLocale::English, QLocale::UnitedKingdom));
+        QCollator c(RegionLocale::collation());
         c.setCaseSensitivity(Qt::CaseInsensitive);
         c.setNumericMode(true);
         return c;

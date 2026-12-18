@@ -1,4 +1,5 @@
 #include "foldertree.h"
+#include "regionlocale.h"
 
 #include "drives.h"
 #include "placesmodel.h"
@@ -143,7 +144,7 @@ FolderTree::FolderTree(QObject *parent)
     : QAbstractListModel(parent)
     , m_lister(new KCoreDirLister(this))
 {
-    m_collator.setLocale(QLocale(QLocale::English, QLocale::UnitedKingdom));
+    m_collator.setLocale(RegionLocale::collation());
     m_collator.setNumericMode(true);
     m_collator.setCaseSensitivity(Qt::CaseInsensitive);
 

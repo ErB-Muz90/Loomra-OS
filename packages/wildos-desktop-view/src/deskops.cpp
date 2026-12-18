@@ -1,4 +1,5 @@
 #include "deskops.h"
+#include "regionlocale.h"
 #include "desktopexec.h"
 
 #include "format.h"
@@ -30,6 +31,7 @@
 #include <KWindowSystem>
 #include <KX11Extras>
 #include <QClipboard>
+#include <QCollator>
 #include <QCoreApplication>
 #include <QDBusPendingCall>
 #include <QDBusConnection>
@@ -744,8 +746,10 @@ QVariantList DeskOps::allApps() const
     auto services = KApplicationTrader::query([](const KService::Ptr &service) {
         return !service->noDisplay() && !service->exec().isEmpty();
     });
-    std::sort(services.begin(), services.end(), [](const KService::Ptr &a, const KService::Ptr &b) {
-        return a->name().compare(b->name(), Qt::CaseInsensitive) < 0;
+    QCollator collator(RegionLocale::collation());
+    collator.setCaseSensitivity(Qt::CaseInsensitive);
+    std::sort(services.begin(), services.end(), [&collator](const KService::Ptr &a, const KService::Ptr &b) {
+        return collator.compare(a->name(), b->name()) < 0;
     });
     for (const KService::Ptr &service : std::as_const(services)) {
         list.append(appEntry(service));

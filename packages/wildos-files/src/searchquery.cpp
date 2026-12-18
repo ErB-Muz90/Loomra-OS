@@ -1,4 +1,5 @@
 #include "searchquery.h"
+#include "regionlocale.h"
 
 #include <QLocale>
 #include <QMimeDatabase>
@@ -164,7 +165,7 @@ SearchMatch fromBool(bool b)
 
 QDate weekStart(const QDate &today)
 {
-    const int firstDay = int(QLocale::system().firstDayOfWeek());
+    const int firstDay = int(RegionLocale::time().firstDayOfWeek());
     return today.addDays(-((today.dayOfWeek() - firstDay + 7) % 7));
 }
 
@@ -228,7 +229,7 @@ bool parseDate(const QString &text, const QDate &today, QDate *from, QDate *to)
         *to = QDate(y, 12, 31);
         return true;
     }
-    const QLocale locale = QLocale::system();
+    const QLocale locale = RegionLocale::time();
     const bool monthFirst = locale.dateFormat(QLocale::ShortFormat).trimmed().startsWith(QLatin1Char('M'));
     QStringList formats = {QStringLiteral("yyyy-M-d"), QStringLiteral("yyyy/M/d")};
     for (const QString &sep : {QStringLiteral("/"), QStringLiteral("."), QStringLiteral("-")}) {

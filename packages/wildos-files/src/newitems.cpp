@@ -1,4 +1,5 @@
 #include "fileops.h"
+#include "regionlocale.h"
 
 #include <KApplicationTrader>
 #include <KDesktopFile>
@@ -234,7 +235,7 @@ QList<Template> templates()
         }
     }
 
-    QCollator collator(QLocale(QLocale::English, QLocale::UnitedKingdom));
+    QCollator collator(RegionLocale::collation());
     collator.setCaseSensitivity(Qt::CaseInsensitive);
     std::sort(list.begin(), list.end(), [&collator](const Template &a, const Template &b) {
         return collator.compare(a.text, b.text) < 0;

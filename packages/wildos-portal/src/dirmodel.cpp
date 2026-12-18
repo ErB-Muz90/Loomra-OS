@@ -1,4 +1,5 @@
 #include "dirmodel.h"
+#include "regionlocale.h"
 
 #include "format.h"
 
@@ -159,6 +160,7 @@ DirModel::DirModel(QObject *parent)
     : QAbstractListModel(parent)
     , m_lister(new KCoreDirLister(this))
 {
+    m_collator.setLocale(RegionLocale::collation());
     m_collator.setNumericMode(true);
     m_collator.setCaseSensitivity(Qt::CaseInsensitive);
     const KConfigGroup view(KSharedConfig::openConfig(QStringLiteral("wildosfilesrc")), QStringLiteral("View"));
@@ -611,7 +613,7 @@ DirModel::Entry DirModel::makeEntry(const KFileItem &item) const
     e.hidden = item.isHidden();
     const QDateTime modified = item.time(KFileItem::ModificationTime);
     e.dateKey = modified.isValid() ? modified.toMSecsSinceEpoch() : 0;
-    e.date = modified.isValid() ? QLocale::system().toString(modified.toLocalTime(), QLocale::ShortFormat) : QString();
+    e.date = modified.isValid() ? Format::date(modified) : QString();
     e.type = Format::typeName(item.currentMimeType(), e.isDir);
     if (!e.isDir) {
         e.sizeKey = qint64(item.size());

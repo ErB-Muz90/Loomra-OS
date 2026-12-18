@@ -1,8 +1,10 @@
 #include "filebrowser.h"
+#include "regionlocale.h"
 #include "clockformat.h"
 #include "paths.h"
 #include "secrets.h"
 
+#include <QCollator>
 #include <QCoreApplication>
 #include <QDateTime>
 #include <QDesktopServices>
@@ -187,11 +189,14 @@ void FileBrowser::listRemote()
             Q_EMIT notice(error);
         }
         QList<Sftp::Entry> sorted = entries;
-        std::sort(sorted.begin(), sorted.end(), [](const Sftp::Entry &a, const Sftp::Entry &b) {
+        QCollator collator(RegionLocale::collation());
+        collator.setCaseSensitivity(Qt::CaseInsensitive);
+        collator.setNumericMode(true);
+        std::sort(sorted.begin(), sorted.end(), [&collator](const Sftp::Entry &a, const Sftp::Entry &b) {
             if (a.dir != b.dir) {
                 return a.dir;
             }
-            return a.name.compare(b.name, Qt::CaseInsensitive) < 0;
+            return collator.compare(a.name, b.name) < 0;
         });
         QVariantList list;
         for (const Sftp::Entry &e : std::as_const(sorted)) {
