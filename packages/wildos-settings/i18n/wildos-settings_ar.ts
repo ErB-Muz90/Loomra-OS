@@ -20643,10 +20643,6 @@
             <translation>شعار Wild OS</translation>
         </message>
         <message>
-            <source>Start button</source>
-            <translation>زر البدء</translation>
-        </message>
-        <message>
             <source>How tall the taskbar is. Icons, the tray and the clock scale with it.</source>
             <translation>ارتفاع شريط المهام. يتغير حجم الأيقونات وعلبة النظام والساعة معه.</translation>
         </message>
@@ -20773,6 +20769,18 @@
         <message>
             <source>Drag the taskbar's edge up or down to any height and it stays there</source>
             <translation>اسحب حافة شريط المهام لأعلى أو لأسفل إلى أي ارتفاع وسيبقى عليه</translation>
+        </message>
+        <message>
+            <source>Start</source>
+            <translation type="unfinished">ابدأ</translation>
+        </message>
+        <message>
+            <source>Let me resize Start</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Drag Start's top or side edge to fit more pinned apps. Off, its edges stay put and Start keeps the size it has</source>
+            <translation type="unfinished" />
         </message>
     </context>
     <context>

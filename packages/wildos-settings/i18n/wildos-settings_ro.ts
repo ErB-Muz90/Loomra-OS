@@ -20604,10 +20604,6 @@
             <translation>Sigla Wild OS</translation>
         </message>
         <message>
-            <source>Start button</source>
-            <translation>Butonul Start</translation>
-        </message>
-        <message>
             <source>How tall the taskbar is. Icons, the tray and the clock scale with it.</source>
             <translation>Cât de înaltă este bara de activități. Pictogramele, zona de notificare și ceasul se scalează odată cu ea.</translation>
         </message>
@@ -20734,6 +20730,18 @@
         <message>
             <source>Drag the taskbar's edge up or down to any height and it stays there</source>
             <translation>Glisați marginea barei de activități în sus sau în jos la orice înălțime și rămâne așa</translation>
+        </message>
+        <message>
+            <source>Start</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Let me resize Start</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Drag Start's top or side edge to fit more pinned apps. Off, its edges stay put and Start keeps the size it has</source>
+            <translation type="unfinished" />
         </message>
     </context>
     <context>

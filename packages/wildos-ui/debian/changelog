@@ -1,3 +1,10 @@
+wildos-ui (0.1.68) trixie; urgency=medium
+
+  * UI.NoPopupResize can be switched off and on again, so a pop-up such as
+    Start can offer its resize edges only when the user asks for them.
+
+ -- Wild OS Developers <dev@wildos.io>  Fri, 18 Dec 2026 08:24:58 +0000
+
 wildos-ui (0.1.67) trixie; urgency=medium
 
   * Slow touchpad scrolling no longer jumps back up near the end of a page

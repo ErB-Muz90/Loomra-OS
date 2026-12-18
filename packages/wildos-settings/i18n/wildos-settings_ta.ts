@@ -20591,10 +20591,6 @@
             <translation>Wild OS லோகோ</translation>
         </message>
         <message>
-            <source>Start button</source>
-            <translation>தொடக்கப் பொத்தான்</translation>
-        </message>
-        <message>
             <source>How tall the taskbar is. Icons, the tray and the clock scale with it.</source>
             <translation>பணிப்பட்டியின் உயரம். ஐகான்கள், ட்ரே, கடிகாரம் ஆகியவை அதற்கேற்ப அளவு மாறும்.</translation>
         </message>
@@ -20721,6 +20717,18 @@
         <message>
             <source>Drag the taskbar's edge up or down to any height and it stays there</source>
             <translation>பணிப்பட்டியின் விளிம்பை மேலே அல்லது கீழே எந்த உயரத்திற்கும் இழுக்கவும், அது அப்படியே இருக்கும்</translation>
+        </message>
+        <message>
+            <source>Start</source>
+            <translation type="unfinished">தொடங்கு</translation>
+        </message>
+        <message>
+            <source>Let me resize Start</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Drag Start's top or side edge to fit more pinned apps. Off, its edges stay put and Start keeps the size it has</source>
+            <translation type="unfinished" />
         </message>
     </context>
     <context>

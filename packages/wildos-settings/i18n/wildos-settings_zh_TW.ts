@@ -20578,10 +20578,6 @@
             <translation>Wild OS 標誌</translation>
         </message>
         <message>
-            <source>Start button</source>
-            <translation>[開始] 按鈕</translation>
-        </message>
-        <message>
             <source>How tall the taskbar is. Icons, the tray and the clock scale with it.</source>
             <translation>工作列的高度。圖示、系統匣和時鐘會隨之縮放。</translation>
         </message>
@@ -20708,6 +20704,18 @@
         <message>
             <source>Drag the taskbar's edge up or down to any height and it stays there</source>
             <translation>向上或向下拖曳工作列邊緣到任意高度，它會保持在那裡</translation>
+        </message>
+        <message>
+            <source>Start</source>
+            <translation type="unfinished">開始</translation>
+        </message>
+        <message>
+            <source>Let me resize Start</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Drag Start's top or side edge to fit more pinned apps. Off, its edges stay put and Start keeps the size it has</source>
+            <translation type="unfinished" />
         </message>
     </context>
     <context>

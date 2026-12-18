@@ -20578,10 +20578,6 @@
             <translation>Logo Wild OS</translation>
         </message>
         <message>
-            <source>Start button</source>
-            <translation>Nút Bắt đầu</translation>
-        </message>
-        <message>
             <source>How tall the taskbar is. Icons, the tray and the clock scale with it.</source>
             <translation>Độ cao của thanh tác vụ. Biểu tượng, khay hệ thống và đồng hồ thay đổi theo.</translation>
         </message>
@@ -20708,6 +20704,18 @@
         <message>
             <source>Drag the taskbar's edge up or down to any height and it stays there</source>
             <translation>Kéo cạnh thanh tác vụ lên hoặc xuống đến độ cao bất kỳ và nó sẽ giữ nguyên</translation>
+        </message>
+        <message>
+            <source>Start</source>
+            <translation type="unfinished">Bắt đầu</translation>
+        </message>
+        <message>
+            <source>Let me resize Start</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Drag Start's top or side edge to fit more pinned apps. Off, its edges stay put and Start keeps the size it has</source>
+            <translation type="unfinished" />
         </message>
     </context>
     <context>

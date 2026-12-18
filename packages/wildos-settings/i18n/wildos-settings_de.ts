@@ -20591,10 +20591,6 @@
             <translation>Wild OS-Logo</translation>
         </message>
         <message>
-            <source>Start button</source>
-            <translation>Startschaltfläche</translation>
-        </message>
-        <message>
             <source>How tall the taskbar is. Icons, the tray and the clock scale with it.</source>
             <translation>Wie hoch die Taskleiste ist. Symbole, Infobereich und Uhr passen sich an.</translation>
         </message>
@@ -20721,6 +20717,18 @@
         <message>
             <source>Drag the taskbar's edge up or down to any height and it stays there</source>
             <translation>Ziehen Sie den Rand der Taskleiste nach oben oder unten auf eine beliebige Höhe, dann bleibt sie so</translation>
+        </message>
+        <message>
+            <source>Start</source>
+            <translation type="unfinished">Starten</translation>
+        </message>
+        <message>
+            <source>Let me resize Start</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Drag Start's top or side edge to fit more pinned apps. Off, its edges stay put and Start keeps the size it has</source>
+            <translation type="unfinished" />
         </message>
     </context>
     <context>

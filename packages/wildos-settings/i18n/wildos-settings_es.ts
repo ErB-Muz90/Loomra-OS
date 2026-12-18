@@ -20591,10 +20591,6 @@
             <translation>Logotipo de Wild OS</translation>
         </message>
         <message>
-            <source>Start button</source>
-            <translation>Botón Inicio</translation>
-        </message>
-        <message>
             <source>How tall the taskbar is. Icons, the tray and the clock scale with it.</source>
             <translation>La altura de la barra de tareas. Los iconos, la bandeja y el reloj se ajustan con ella.</translation>
         </message>
@@ -20721,6 +20717,18 @@
         <message>
             <source>Drag the taskbar's edge up or down to any height and it stays there</source>
             <translation>Arrastra el borde de la barra de tareas hacia arriba o hacia abajo hasta la altura que quieras y se queda así</translation>
+        </message>
+        <message>
+            <source>Start</source>
+            <translation type="unfinished">Empezar</translation>
+        </message>
+        <message>
+            <source>Let me resize Start</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Drag Start's top or side edge to fit more pinned apps. Off, its edges stay put and Start keeps the size it has</source>
+            <translation type="unfinished" />
         </message>
     </context>
     <context>

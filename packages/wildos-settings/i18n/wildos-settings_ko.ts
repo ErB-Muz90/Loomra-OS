@@ -20578,10 +20578,6 @@
             <translation>Wild OS 로고</translation>
         </message>
         <message>
-            <source>Start button</source>
-            <translation>시작 단추</translation>
-        </message>
-        <message>
             <source>How tall the taskbar is. Icons, the tray and the clock scale with it.</source>
             <translation>작업 표시줄의 높이입니다. 아이콘, 트레이, 시계도 함께 크기가 조정됩니다.</translation>
         </message>
@@ -20708,6 +20704,18 @@
         <message>
             <source>Drag the taskbar's edge up or down to any height and it stays there</source>
             <translation>작업 표시줄 가장자리를 위나 아래로 끌어 원하는 높이로 맞추면 그대로 유지됩니다</translation>
+        </message>
+        <message>
+            <source>Start</source>
+            <translation type="unfinished">시작</translation>
+        </message>
+        <message>
+            <source>Let me resize Start</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Drag Start's top or side edge to fit more pinned apps. Off, its edges stay put and Start keeps the size it has</source>
+            <translation type="unfinished" />
         </message>
     </context>
     <context>

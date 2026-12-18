@@ -20604,10 +20604,6 @@
             <translation>Logo Wild OS</translation>
         </message>
         <message>
-            <source>Start button</source>
-            <translation>Przycisk Start</translation>
-        </message>
-        <message>
             <source>How tall the taskbar is. Icons, the tray and the clock scale with it.</source>
             <translation>Wysokość paska zadań. Ikony, zasobnik i zegar skalują się razem z nim.</translation>
         </message>
@@ -20734,6 +20730,18 @@
         <message>
             <source>Drag the taskbar's edge up or down to any height and it stays there</source>
             <translation>Przeciągnij krawędź paska zadań w górę lub w dół na dowolną wysokość, a taka zostanie</translation>
+        </message>
+        <message>
+            <source>Start</source>
+            <translation type="unfinished">Rozpocznij</translation>
+        </message>
+        <message>
+            <source>Let me resize Start</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Drag Start's top or side edge to fit more pinned apps. Off, its edges stay put and Start keeps the size it has</source>
+            <translation type="unfinished" />
         </message>
     </context>
     <context>

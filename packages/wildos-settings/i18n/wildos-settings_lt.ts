@@ -20604,10 +20604,6 @@
             <translation>Wild OS logotipas</translation>
         </message>
         <message>
-            <source>Start button</source>
-            <translation>Mygtukas Pradžia</translation>
-        </message>
-        <message>
             <source>How tall the taskbar is. Icons, the tray and the clock scale with it.</source>
             <translation>Užduočių juostos aukštis. Piktogramos, dėklas ir laikrodis keičiasi kartu su ja.</translation>
         </message>
@@ -20734,6 +20730,18 @@
         <message>
             <source>Drag the taskbar's edge up or down to any height and it stays there</source>
             <translation>Vilkite užduočių juostos kraštą aukštyn arba žemyn iki bet kokio aukščio ir ji tokia liks</translation>
+        </message>
+        <message>
+            <source>Start</source>
+            <translation type="unfinished">Pradėti</translation>
+        </message>
+        <message>
+            <source>Let me resize Start</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Drag Start's top or side edge to fit more pinned apps. Off, its edges stay put and Start keeps the size it has</source>
+            <translation type="unfinished" />
         </message>
     </context>
     <context>

@@ -29,6 +29,7 @@ PageScroll {
         System.readAddedTaskbarWidgets();
         readTrayIcons();
         readStartIcon();
+        readStartResizable();
     }
 
     readonly property bool upright: System.taskbarPosition === "left" || System.taskbarPosition === "right"
@@ -198,6 +199,21 @@ PageScroll {
         startIcon = icon;
         plasmaScript(startScript + "s.forEach(function (w) { w.currentConfigGroup = ['General'];"
             + " w.writeConfig('icon', " + JSON.stringify(icon) + "); w.reloadConfig(); });");
+    }
+
+    // Off unless chosen: Start's edges were too easy to catch by accident.
+    // A size already dragged stays when it goes off.
+    property bool startResizable: false
+
+    function readStartResizable() {
+        plasmaScript(startScript + "if (s.length) { s[0].currentConfigGroup = ['General']; print(String(s[0].readConfig('resizable', false))); }",
+            answer => startResizable = answer === "true");
+    }
+
+    function setStartResizable(on) {
+        startResizable = on;
+        plasmaScript(startScript + "s.forEach(function (w) { w.currentConfigGroup = ['General'];"
+            + " w.writeConfig('resizable', " + (on ? "true" : "false") + "); w.reloadConfig(); });");
     }
 
     // Apps come and go while the page is open.
@@ -446,7 +462,7 @@ PageScroll {
         }
 
         SectionTitle {
-            text: qsTr("Start button")
+            text: qsTr("Start")
         }
 
         UI.Card {
@@ -475,6 +491,19 @@ PageScroll {
                             Accessible.ignored: true
                             onClicked: page.setStartIcon(startChoice.modelData.icon)
                         }
+                    }
+                }
+
+                UI.SettingRow {
+                    title: qsTr("Let me resize Start")
+                    description: qsTr("Drag Start's top or side edge to fit more pinned apps. Off, its edges stay put and Start keeps the size it has")
+                    status: page.startResizable ? qsTr("On") : qsTr("Off")
+
+                    UI.Toggle {
+                        anchors.verticalCenter: parent.verticalCenter
+                        checked: page.startResizable
+                        Accessible.name: qsTr("Let me resize Start")
+                        onToggled: page.setStartResizable(checked)
                     }
                 }
             }

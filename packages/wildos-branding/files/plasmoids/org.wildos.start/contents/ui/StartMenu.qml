@@ -42,11 +42,18 @@ FocusScope {
     readonly property real contentHeight: glassHeight - edgeTop - edgeBottom
 
     // Start can be made bigger by dragging its top or side edge, as on
-    // Windows 10. Plasma's pop-up offers a resize grip on every edge away
-    // from the taskbar and only lets it work while the Layout maximum is
-    // above the minimum, so the maximum is held at the most whole pinned
-    // columns and rows the screen has room for. Each taskbar's Start keeps
-    // its own size, so each screen does.
+    // Windows 10, once "Let me resize Start" is on in Settings > Taskbar.
+    // It is off at first because an edge caught by accident while reaching
+    // for an app resized Start. Plasma's pop-up offers a resize grip on
+    // every edge away from the taskbar and only lets it work while the
+    // Layout maximum is above the minimum, so the maximum is held at the
+    // most whole pinned columns and rows the screen has room for. Each
+    // taskbar's Start keeps its own size, so each screen does, and a size
+    // dragged before the switch went off is kept.
+    readonly property bool resizable: Plasmoid.configuration.resizable
+    UI.NoPopupResize {
+        enabled: !menu.resizable
+    }
     property int extraColumns: Plasmoid.configuration.extraColumns
     property int extraRows: Plasmoid.configuration.extraRows
     readonly property real columnStep: (Style.menuWidth - 2 * (border + Style.padSide) + home.pinnedGrid.gap) / 6
@@ -138,7 +145,7 @@ FocusScope {
     // them one at a time.
     function dragging(): bool {
         const popupWindow = menu.Window.window;
-        return !holding && launcher.expanded && !!popupWindow && popupWindow.visible && minWidth > 0 && minHeight > 0;
+        return resizable && !holding && launcher.expanded && !!popupWindow && popupWindow.visible && minWidth > 0 && minHeight > 0;
     }
 
     onWidthChanged: {

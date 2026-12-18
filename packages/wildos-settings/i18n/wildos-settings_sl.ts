@@ -20617,10 +20617,6 @@
             <translation>Logotip Wild OS</translation>
         </message>
         <message>
-            <source>Start button</source>
-            <translation>Gumb Start</translation>
-        </message>
-        <message>
             <source>How tall the taskbar is. Icons, the tray and the clock scale with it.</source>
             <translation>Kako visoka je opravilna vrstica. Ikone, območje za obvestila in ura se prilagodijo z njo.</translation>
         </message>
@@ -20747,6 +20743,18 @@
         <message>
             <source>Drag the taskbar's edge up or down to any height and it stays there</source>
             <translation>Povlecite rob opravilne vrstice gor ali dol na poljubno višino in taka bo ostala</translation>
+        </message>
+        <message>
+            <source>Start</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Let me resize Start</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Drag Start's top or side edge to fit more pinned apps. Off, its edges stay put and Start keeps the size it has</source>
+            <translation type="unfinished" />
         </message>
     </context>
     <context>

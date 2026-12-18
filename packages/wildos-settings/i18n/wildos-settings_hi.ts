@@ -20591,10 +20591,6 @@
             <translation>Wild OS लोगो</translation>
         </message>
         <message>
-            <source>Start button</source>
-            <translation>स्टार्ट बटन</translation>
-        </message>
-        <message>
             <source>How tall the taskbar is. Icons, the tray and the clock scale with it.</source>
             <translation>टास्कबार कितना ऊँचा है। आइकन, ट्रे और घड़ी भी उसी के अनुसार छोटे या बड़े होते हैं।</translation>
         </message>
@@ -20721,6 +20717,18 @@
         <message>
             <source>Drag the taskbar's edge up or down to any height and it stays there</source>
             <translation>टास्कबार का किनारा ऊपर या नीचे किसी भी ऊँचाई तक खींचें, वह वहीं रहेगा</translation>
+        </message>
+        <message>
+            <source>Start</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Let me resize Start</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Drag Start's top or side edge to fit more pinned apps. Off, its edges stay put and Start keeps the size it has</source>
+            <translation type="unfinished" />
         </message>
     </context>
     <context>

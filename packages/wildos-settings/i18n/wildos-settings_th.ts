@@ -20578,10 +20578,6 @@
             <translation>โลโก้ Wild OS</translation>
         </message>
         <message>
-            <source>Start button</source>
-            <translation>ปุ่มเริ่ม</translation>
-        </message>
-        <message>
             <source>How tall the taskbar is. Icons, the tray and the clock scale with it.</source>
             <translation>ความสูงของแถบงาน ไอคอน ถาด และนาฬิกาจะปรับขนาดตามไปด้วย</translation>
         </message>
@@ -20708,6 +20704,18 @@
         <message>
             <source>Drag the taskbar's edge up or down to any height and it stays there</source>
             <translation>ลากขอบแถบงานขึ้นหรือลงให้สูงเท่าใดก็ได้ แล้วแถบงานจะคงขนาดนั้นไว้</translation>
+        </message>
+        <message>
+            <source>Start</source>
+            <translation type="unfinished">เริ่ม</translation>
+        </message>
+        <message>
+            <source>Let me resize Start</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Drag Start's top or side edge to fit more pinned apps. Off, its edges stay put and Start keeps the size it has</source>
+            <translation type="unfinished" />
         </message>
     </context>
     <context>
