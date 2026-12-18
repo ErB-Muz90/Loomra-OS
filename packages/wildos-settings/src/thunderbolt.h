@@ -20,6 +20,10 @@ class Thunderbolt : public QObject
     Q_PROPERTY(bool firmwareOff READ firmwareOff NOTIFY changed)
     Q_PROPERTY(QVariantList devices READ devices NOTIFY changed)
     Q_PROPERTY(QString busy READ busy NOTIFY busyChanged)
+    Q_PROPERTY(bool controllerFound READ controllerFound NOTIFY changed)
+    Q_PROPERTY(bool turnedOn READ turnedOn NOTIFY changed)
+    Q_PROPERTY(bool driverLoaded READ driverLoaded NOTIFY changed)
+    Q_PROPERTY(bool switching READ switching NOTIFY switchingChanged)
 
 public:
     explicit Thunderbolt(QObject *parent = nullptr);
@@ -34,14 +38,24 @@ public:
     QVariantList devices() const { return m_devices; }
     // The uid of the device being allowed or forgotten.
     QString busy() const { return m_busy; }
+    // A Thunderbolt or USB4 controller is in the PC, whether or not its
+    // driver is loaded.
+    bool controllerFound() const { return m_controllerFound; }
+    // Turned on in Settings (settings-thunderbolt). Off is Kicksecure's
+    // default, which keeps the driver from loading at all.
+    bool turnedOn() const { return m_turnedOn; }
+    bool driverLoaded() const { return m_driverLoaded; }
+    bool switching() const { return m_switching; }
 
     Q_INVOKABLE void reload();
     Q_INVOKABLE void allow(const QString &uid);
     Q_INVOKABLE void forget(const QString &uid);
+    Q_INVOKABLE void setTurnedOn(bool on);
 
 Q_SIGNALS:
     void changed();
     void busyChanged();
+    void switchingChanged();
     void failed(const QString &title, const QString &reason);
 
 private Q_SLOTS:
@@ -56,4 +70,8 @@ private:
     bool m_firmwareOff = false;
     QVariantList m_devices;
     QString m_busy;
+    bool m_controllerFound = false;
+    bool m_turnedOn = false;
+    bool m_driverLoaded = false;
+    bool m_switching = false;
 };

@@ -7,10 +7,16 @@ import WildOS.UI as UI
 // USB4 port. A new device stays shut out until someone allows it, as a
 // device on these ports can reach the PC's memory; once allowed it is
 // remembered until forgotten.
+//
+// Kicksecure keeps the Thunderbolt driver from loading at all, so until it
+// is turned on here the ports work only for plain USB and screens, and
+// boltd sees no controller. The switch shows whenever one is in the PC.
 PageScroll {
     id: page
 
-    readonly property bool usable: Thunderbolt.available && Thunderbolt.hasPorts && !Thunderbolt.firmwareOff
+    readonly property bool on: Thunderbolt.turnedOn || Thunderbolt.driverLoaded
+    readonly property bool hasController: Thunderbolt.controllerFound || Thunderbolt.hasPorts
+    readonly property bool usable: page.on && Thunderbolt.available && Thunderbolt.hasPorts && !Thunderbolt.firmwareOff
 
     Component.onCompleted: Thunderbolt.reload()
 
@@ -37,8 +43,35 @@ PageScroll {
         id: notice
     }
 
+    UI.Card {
+        Layout.fillWidth: true
+        visible: page.hasController || page.on
+
+        Column {
+            width: parent.width
+
+            UI.SettingRow {
+                minHeight: 64
+                iconName: "bolt"
+                title: qsTr("Thunderbolt and USB4")
+                description: Thunderbolt.switching ? (page.on ? qsTr("Turning off") : qsTr("Turning on"))
+                    : page.on ? qsTr("Docks, drives, screens and graphics cards on Thunderbolt and USB4 work. Any that need your OK are listed below.")
+                    : qsTr("Off, so only USB devices and screens work on these ports. Turn it on to use docks, fast drives and other Thunderbolt or USB4 devices.")
+                status: page.on ? qsTr("On") : qsTr("Off")
+
+                UI.Toggle {
+                    anchors.verticalCenter: parent.verticalCenter
+                    checked: page.on
+                    enabled: !Thunderbolt.switching
+                    Accessible.name: qsTr("Thunderbolt and USB4")
+                    onToggled: Thunderbolt.setTurnedOn(checked)
+                }
+            }
+        }
+    }
+
     StatusCard {
-        visible: !page.usable
+        visible: page.on ? Thunderbolt.firmwareOff : !page.hasController
         iconName: "bolt"
         warning: true
         title: Thunderbolt.firmwareOff ? qsTr("Thunderbolt is turned off in this PC's firmware") : qsTr("This PC has no Thunderbolt ports")

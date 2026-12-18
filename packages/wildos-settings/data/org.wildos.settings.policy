@@ -13,7 +13,8 @@
      settings-advanced (Advanced protection), settings-network (the VPN
      kill switch), settings-brave-spelling (Typing)
      and settings-free-space (Storage). settings-cpu-threads and
-     settings-32bit change start-up options. settings-game-ready is the
+     settings-32bit change start-up options. settings-thunderbolt lets the
+     Thunderbolt driver load (Devices > Thunderbolt). settings-game-ready is the
      card shown when a game launcher is installed, which runs
      settings-32bit and settings-anticheat behind one password. -->
 <policyconfig>
@@ -105,6 +106,18 @@
       <allow_active>auth_admin_keep</allow_active>
     </defaults>
     <annotate key="org.freedesktop.policykit.exec.path">/usr/libexec/wildos/settings-cpu-threads</annotate>
+  </action>
+
+  <action id="org.wildos.settings.thunderbolt">
+    <description>Turn Thunderbolt and USB4 on or off</description>
+    <message>Change whether this computer uses Thunderbolt and USB4 devices?</message>
+    <icon_name>preferences-system</icon_name>
+    <defaults>
+      <allow_any>no</allow_any>
+      <allow_inactive>no</allow_inactive>
+      <allow_active>auth_admin_keep</allow_active>
+    </defaults>
+    <annotate key="org.freedesktop.policykit.exec.path">/usr/libexec/wildos/settings-thunderbolt</annotate>
   </action>
 
   <action id="org.wildos.settings.32bit">

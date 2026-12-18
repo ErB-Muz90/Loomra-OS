@@ -1,0 +1,44 @@
+#!/bin/sh
+# Turns Thunderbolt and USB4 on or off for Settings > Devices > Thunderbolt.
+# Runs as root through pkexec (org.wildos.settings.thunderbolt) and takes
+# only the requests below.
+#
+#   on    Lets the kernel's Thunderbolt driver load, now and at every
+#         start-up, and starts boltd, which holds each new device back
+#         until someone allows it in Settings.
+#   off   Keeps the driver from loading again. One already loaded stays
+#         until the next restart if a device is still using it.
+#
+# Kicksecure's security-misc keeps the driver out with an install line in
+# /etc/modprobe.d/30_security-misc_disable.conf, against devices that read
+# memory directly. Wild OS keeps the IOMMU on, which walls each device off
+# to the memory it was given, and boltd asks before a device is let in. The
+# first install line for a module wins and modprobe.d files are read in
+# name order, so this file only has to sort before security-misc's.
+
+set -eu
+
+CONF=/etc/modprobe.d/29-wildos-thunderbolt.conf
+
+case "${1:-}" in
+on)
+    printf '%s\n' \
+        '# Written by Wild OS Settings: Thunderbolt and USB4 turned on in' \
+        '# Settings > Devices > Thunderbolt. Delete this file to turn them off.' \
+        'install thunderbolt /sbin/modprobe --ignore-install thunderbolt $CMDLINE_OPTS' \
+        > "$CONF.new"
+    chmod 644 "$CONF.new"
+    mv -f "$CONF.new" "$CONF"
+    modprobe thunderbolt || exit 4
+    systemctl start bolt.service 2>/dev/null || true
+    ;;
+off)
+    rm -f "$CONF"
+    systemctl stop bolt.service 2>/dev/null || true
+    modprobe -r thunderbolt 2>/dev/null || exit 5
+    ;;
+*)
+    echo "usage: $0 on|off" >&2
+    exit 2
+    ;;
+esac

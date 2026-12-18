@@ -8,6 +8,10 @@
 #include <QDBusPendingCallWatcher>
 #include <QDBusPendingReply>
 #include <QDBusVariant>
+#include <QDir>
+#include <QFile>
+#include <QProcess>
+#include <QTimer>
 
 namespace
 {
@@ -16,6 +20,43 @@ const QString managerPath = QStringLiteral("/org/freedesktop/bolt");
 const QString managerInterface = QStringLiteral("org.freedesktop.bolt1.Manager");
 const QString deviceInterface = QStringLiteral("org.freedesktop.bolt1.Device");
 const QString properties = QStringLiteral("org.freedesktop.DBus.Properties");
+
+const QString helper = QStringLiteral("/usr/libexec/wildos/settings-thunderbolt");
+const QString turnedOnFile = QStringLiteral("/etc/modprobe.d/29-wildos-thunderbolt.conf");
+
+// Intel's Thunderbolt 3 controllers before USB4, which call themselves
+// "system peripherals" rather than USB4 hosts: the thunderbolt driver's
+// own list (drivers/thunderbolt/nhi.h).
+const QList<int> intelControllers = {
+    0x1547, 0x156a, 0x156c, 0x1575, 0x1577, 0x15bf, 0x15d2, 0x15d9, 0x15dc, 0x15dd, 0x15de,
+    0x15e8, 0x15eb, 0x1134, 0x1137, 0x8a0d, 0x8a17, 0x9a1b, 0x9a1d, 0x9a1f, 0x9a21,
+    0x463e, 0x466d, 0xa73e, 0xa76d, 0x7eb2, 0x7ec2, 0x7ec3, 0x5781, 0x5784,
+};
+
+QByteArray readSys(const QString &path)
+{
+    QFile file(path);
+    return file.open(QIODevice::ReadOnly) ? file.readAll().trimmed() : QByteArray();
+}
+
+// Read from PCI, which needs no driver: with the driver kept out, boltd
+// has nothing to list.
+bool findController()
+{
+    const QDir pci(QStringLiteral("/sys/bus/pci/devices"));
+    for (const QString &name : pci.entryList(QDir::Dirs | QDir::NoDotAndDotDot)) {
+        const QString dir = pci.filePath(name) + QLatin1Char('/');
+        // PCI class 0c0340: a USB4 host interface, Intel's or AMD's.
+        if (readSys(dir + QStringLiteral("class")) == "0x0c0340") {
+            return true;
+        }
+        if (readSys(dir + QStringLiteral("vendor")) == "0x8086"
+            && intelControllers.contains(readSys(dir + QStringLiteral("device")).toInt(nullptr, 16))) {
+            return true;
+        }
+    }
+    return false;
+}
 
 QVariantMap allProperties(const QString &path, const QString &interface)
 {
@@ -55,6 +96,9 @@ void Thunderbolt::onChanged()
 
 void Thunderbolt::reload()
 {
+    m_controllerFound = findController();
+    m_turnedOn = QFile::exists(turnedOnFile);
+    m_driverLoaded = QFile::exists(QStringLiteral("/sys/module/thunderbolt"));
     const QVariantMap manager = allProperties(managerPath, managerInterface);
     m_available = !manager.isEmpty();
     const QString security = manager.value(QStringLiteral("SecurityLevel")).toString();
@@ -137,4 +181,32 @@ void Thunderbolt::allow(const QString &uid)
 void Thunderbolt::forget(const QString &uid)
 {
     call(uid, QStringLiteral("ForgetDevice"), {uid}, tr("The device was not forgotten"));
+}
+
+void Thunderbolt::setTurnedOn(bool on)
+{
+    if (m_switching || !QFile::exists(helper)) {
+        return;
+    }
+    m_switching = true;
+    Q_EMIT switchingChanged();
+    auto process = new QProcess(this);
+    connect(process, &QProcess::finished, this, [this, process, on](int code) {
+        process->deleteLater();
+        m_switching = false;
+        Q_EMIT switchingChanged();
+        if (code == 126 || code == 127) {
+            Q_EMIT failed(tr("Nothing was changed"), tr("The password was not given."));
+        } else if (code == 4) {
+            Q_EMIT failed(tr("Thunderbolt didn't start"), tr("It will be on after a restart."));
+        } else if (code == 5) {
+            Q_EMIT failed(tr("Thunderbolt is still in use"), tr("It will be off after a restart."));
+        } else if (code != 0) {
+            Q_EMIT failed(on ? tr("Thunderbolt wasn't turned on") : tr("Thunderbolt wasn't turned off"), QString());
+        }
+        // boltd takes a moment to come up and list the controller.
+        reload();
+        QTimer::singleShot(1500, this, &Thunderbolt::reload);
+    });
+    process->start(QStringLiteral("pkexec"), {helper, on ? QStringLiteral("on") : QStringLiteral("off")});
 }
