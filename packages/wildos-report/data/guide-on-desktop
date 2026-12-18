@@ -1,0 +1,38 @@
+#!/bin/sh
+# Puts the Wild OS guide on the desktop, once per account, the way Windows
+# greets a new account with Get Started. Run from the session's autostart,
+# so new accounts get it at their first sign-in and accounts made before
+# this get it at their next. Deleted, it stays deleted.
+#
+# The icon is a copy of the Start entry with every language's name in it,
+# so it reads in the language chosen in Settings, and it is marked as a
+# program so the desktop opens it without asking.
+
+set -u
+
+state=${XDG_STATE_HOME:-$HOME/.local/state}/wildos
+marker=$state/guide-on-desktop
+entry=/usr/share/applications/org.wildos.guide.desktop
+
+[ -e "$marker" ] && exit 0
+[ -r "$entry" ] || exit 0
+
+# A first sign-in can get here before the folders have their names in the
+# person's language.
+config=${XDG_CONFIG_HOME:-$HOME/.config}
+if [ ! -e "$config/user-dirs.dirs" ] && command -v xdg-user-dirs-update >/dev/null; then
+    xdg-user-dirs-update >/dev/null 2>&1
+fi
+desktop=$(xdg-user-dir DESKTOP 2>/dev/null)
+# xdg-user-dir answers the home folder itself when there is no desktop
+# folder, and nothing belongs loose in there.
+if [ -z "$desktop" ] || [ "$desktop" = "$HOME" ]; then
+    desktop=$HOME/Desktop
+fi
+
+mkdir -p "$desktop" "$state" || exit 0
+icon=$desktop/wildos-guide.desktop
+if [ ! -e "$icon" ]; then
+    cp "$entry" "$icon" && chmod 755 "$icon" || exit 0
+fi
+: > "$marker"

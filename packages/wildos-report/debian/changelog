@@ -1,3 +1,13 @@
+wildos-report (0.1.27) trixie; urgency=medium
+
+  * The Wild OS guide is on the desktop, as Get Started is on a new
+    Windows PC. New accounts find it there at their first sign-in, and
+    accounts made before this get it once at their next. Its name follows
+    the language chosen in Settings, it opens without asking, and once
+    deleted it stays deleted.
+
+ -- Wild OS Developers <dev@wildos.io>  Fri, 18 Dec 2026 21:20:29 +0000
+
 wildos-report (0.1.26) trixie; urgency=medium
 
   * Translations for the newest strings in all 43 languages.

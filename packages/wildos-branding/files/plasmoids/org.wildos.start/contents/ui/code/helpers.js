@@ -37,12 +37,12 @@ const replacesPin = {
 
 // Default pins only new accounts get: an account made before one of these
 // was added keeps its pins as they are, and the pin is counted as offered.
-const newAccountPins = ["org.wildos.music.desktop", "org.wildos.videos.desktop", "org.kde.kpat.desktop"];
+const newAccountPins = ["org.wildos.music.desktop", "org.wildos.videos.desktop", "org.kde.kpat.desktop", "org.wildos.guide.desktop"];
 
 // Apps that make up the system itself. Windows does not offer to uninstall
 // these from Start either.
 const coreApps = ["org.wildos.files", "org.wildos.store", "org.kde.dolphin", "org.kde.discover", "systemsettings", "org.wildos.settings", "org.kde.konsole",
-    "org.wildos.report", "org.wildos.taskmanager", "org.wildos.welcome", "org.wildos.winmode", "org.wildos.run", "org.wildos.security", "org.wildos.access"];
+    "org.wildos.report", "org.wildos.guide", "org.wildos.taskmanager", "org.wildos.welcome", "org.wildos.winmode", "org.wildos.run", "org.wildos.security", "org.wildos.access"];
 
 // Wild OS's own apps, which the Store does not list: Settings removes them.
 function isOwnApp(favoriteId) {
