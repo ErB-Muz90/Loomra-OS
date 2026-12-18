@@ -1,0 +1,94 @@
+Description: Four-finger holds start as quickly as one and two-finger holds
+ A hold gesture with four fingers began only after 180 ms, so a quick
+ four-finger tap, which libinput's tap code doesn't take, left no trace at
+ all. Starting it after the 40 ms that one and two-finger holds already use
+ lets the compositor see a four-finger tap as a hold that ends, not
+ cancelled, moments after it began; Wild OS opens notifications and the
+ calendar on one, as Windows does, when that is switched on in Settings.
+ Swipes and pinches still cancel the hold as before.
+Author: Wild OS Developers <dev@wildos.io>
+Forwarded: not-needed
+---
+diff --git a/src/evdev-mt-touchpad-gestures.c b/src/evdev-mt-touchpad-gestures.c
+index c429bd2..8aed6d0 100644
+--- a/src/evdev-mt-touchpad-gestures.c
++++ b/src/evdev-mt-touchpad-gestures.c
+@@ -537,7 +537,11 @@ tp_gesture_set_hold_timer(struct tp_dispatch *tp, uint64_t time)
+ 		return;
+ 
+ 	if (tp_gesture_use_hold_timer(tp)) {
+-		timeout = tp_gesture_is_quick_hold(tp) ?
++		/* Four fingers can't tap, so a quick hold that ends without
++		 * moving is the only way a four-finger tap can be told apart.
++		 */
++		timeout = tp_gesture_is_quick_hold(tp) ||
++			  tp->gesture.finger_count > 3 ?
+ 			  QUICK_GESTURE_HOLD_TIMEOUT :
+ 			  DEFAULT_GESTURE_HOLD_TIMEOUT;
+ 
+diff --git a/test/test-gestures.c b/test/test-gestures.c
+index c4f3f49..2bae03d 100644
+--- a/test/test-gestures.c
++++ b/test/test-gestures.c
+@@ -1625,6 +1625,53 @@ START_TEST(gestures_hold_once_on_double_tap)
+ }
+ END_TEST
+ 
++START_TEST(gestures_hold_4fg_quick)
++{
++	struct litest_device *dev = litest_current_device();
++	struct libinput *li = dev->libinput;
++
++	if (!libinput_device_has_capability(dev->libinput_device,
++					    LIBINPUT_DEVICE_CAP_GESTURE))
++		return LITEST_NOT_APPLICABLE;
++
++	if (libevdev_get_num_slots(dev->evdev) < 4)
++		return LITEST_NOT_APPLICABLE;
++
++	litest_enable_tap(dev->libinput_device);
++	litest_drain_events(li);
++
++	/* A four-finger tap: the hold starts after the quick timeout and
++	 * ends, not cancelled, when the fingers lift */
++	litest_touch_down(dev, 0, 40, 40);
++	litest_touch_down(dev, 1, 50, 40);
++	litest_touch_down(dev, 2, 60, 40);
++	litest_touch_down(dev, 3, 70, 40);
++	litest_dispatch(li);
++	litest_timeout_gesture_quick_hold();
++	litest_dispatch(li);
++
++	litest_assert_gesture_event(li,
++				    LIBINPUT_EVENT_GESTURE_HOLD_BEGIN,
++				    4);
++
++	litest_touch_up(dev, 3);
++	litest_touch_up(dev, 2);
++	litest_touch_up(dev, 1);
++	litest_touch_up(dev, 0);
++	litest_dispatch(li);
++
++	struct libinput_event *event = libinput_get_event(li);
++	struct libinput_event_gesture *gevent =
++		litest_is_gesture_event(event,
++					LIBINPUT_EVENT_GESTURE_HOLD_END,
++					4);
++	litest_assert(!libinput_event_gesture_get_cancelled(gevent));
++	libinput_event_destroy(event);
++
++	litest_assert_empty_queue(li);
++}
++END_TEST
++
+ START_TEST(gestures_hold_once_tap_n_drag)
+ {
+ 	struct litest_device *dev = litest_current_device();
+@@ -2310,6 +2357,7 @@ TEST_COLLECTION(gestures)
+ 	litest_add(gestures_hold_then_3fg_buttonarea_scroll, LITEST_CLICKPAD, LITEST_SINGLE_TOUCH);
+ 
+ 	litest_add(gestures_hold_once_on_double_tap, LITEST_TOUCHPAD, LITEST_SINGLE_TOUCH);
++	litest_add(gestures_hold_4fg_quick, LITEST_TOUCHPAD, LITEST_SINGLE_TOUCH);
+ 	litest_with_parameters(params, "fingers", 'i', 3, 1, 2, 3) {
+ 		litest_add_parametrized(gestures_hold_once_tap_n_drag, LITEST_TOUCHPAD, LITEST_ANY, params);
+ 	}

@@ -839,9 +839,10 @@ COPYRIGHT
     fi
     cp "$cached"/*.deb "$WORK/repo/"
 )
-# libinput with the patch from build/patches/libinput: edge motion, so a
+# libinput with the patches from build/patches/libinput: edge motion, so a
 # drag (a button or the clickpad held down, or tap-and-drag) keeps going
-# while the finger rests at the edge of the touchpad, as on Windows. Its
+# while the finger rests at the edge of the touchpad, as on Windows, and
+# four-finger holds that start quickly enough to tell a four-finger tap. Its
 # test suite needs input devices the builder doesn't give it, so it runs by
 # hand when the patch changes (nocheck here). Republished +wildos1 like KIO,
 # since its packages require each other's exact version. Cached like
