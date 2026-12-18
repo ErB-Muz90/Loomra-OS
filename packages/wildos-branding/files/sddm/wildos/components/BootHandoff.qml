@@ -16,11 +16,13 @@ import QtQuick.Shapes
 // The screen underneath is usable from the first frame: typing or clicking
 // skips straight to the end.
 //
-// It only plays straight after boot. The boot-handoff helper that quits
-// Plymouth leaves a marker in /run for a minute, one for the sign-in screen
-// and one for the session splash when the system signs in automatically, and
-// a second one when a disk was unlocked, which moves the W to where the
-// unlock screen's glide left it.
+// It plays straight after boot and after signing out. The boot-handoff
+// helper that quits Plymouth leaves a marker in /run for a minute, one for
+// the sign-in screen and one for the session splash when the system signs in
+// automatically, and a second one when a disk was unlocked, which moves the
+// W to where the unlock screen's glide left it. Signing out leaves the
+// sign-in screen's marker (libexec/signout-handoff), so the screen that comes
+// back after the black of the hand-over always carries the W on.
 Item {
     id: handoff
 

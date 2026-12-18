@@ -9,9 +9,9 @@
 # lock screen or desktop (sddm/wildos/components/BootHandoff.qml).
 #
 # A marker in /run tells those screens to carry the animation on, for one
-# minute; without one, a sign-in screen after signing out opens straight on
-# its controls. When the system signs in by itself the session splash plays
-# the animation instead, so it gets its own marker.
+# minute (handoff-markers); signing out leaves the sign-in screen's marker
+# too (signout-handoff). When the system signs in by itself the session
+# splash plays the animation instead, so it gets its own marker.
 #
 # Nothing waits for the animation: this returns as soon as Plymouth has quit.
 
@@ -36,39 +36,12 @@ else
     marker=/run/wildos/boot-handoff-greeter.png
 fi
 
-# Both screens check for the marker by loading it as an image.
-install -d -m 0755 /run/wildos
-install -m 0644 /usr/share/icons/hicolor/16x16/apps/wildos.png "$marker" 2>/dev/null || marker=
-
-# With an encrypted disk Plymouth asked for its password, and its loop runs
-# where the W landed after gliding out of the unlock screen, so the end of the
-# animation has to start there too. Wild OS always unlocks with a password.
+# The disk was unlocked at the boot screen when there is an encrypted one:
+# Wild OS always unlocks with a password, and Plymouth's loop then runs where
+# the W landed after gliding out of the unlock screen.
 unlocked=
-if [ -n "$marker" ] && grep -qs "^CRYPT-" /sys/block/dm-*/dm/uuid; then
-    unlocked=/run/wildos/boot-handoff-unlocked.png
-    install -m 0644 /usr/share/icons/hicolor/16x16/apps/wildos.png "$unlocked" 2>/dev/null || unlocked=
-fi
-
-# The screen's size in real pixels, as Plymouth drew on it, for the next
-# screens to lay the W out in the same pixels. Qt there knows only the
-# desktop's scaling rounded up to a whole number (3 for 225%), which put the
-# W at three quarters of its size. Read back as the size of an SVG image.
-panel=
-if [ -n "$marker" ]; then
-    for status in /sys/class/drm/card*-*/status; do
-        [ "$(cat "$status" 2>/dev/null)" = connected ] || continue
-        mode=$(head -n 1 "${status%/status}/modes" 2>/dev/null)
-        case "$mode" in
-            [0-9]*x[0-9]*) ;;
-            *) continue ;;
-        esac
-        panel=/run/wildos/boot-handoff-panel.svg
-        printf '<svg xmlns="http://www.w3.org/2000/svg" width="%s" height="%s"/>\n' \
-            "${mode%%x*}" "${mode#*x}" > "$panel"
-        chmod 0644 "$panel"
-        break
-    done
-fi
+grep -qs "^CRYPT-" /sys/block/dm-*/dm/uuid && unlocked=unlocked
+/usr/libexec/wildos/handoff-markers "$marker" $unlocked || marker=
 
 # The animation's opening (0.9 s) always plays in full: on a start fast
 # enough to get here sooner, the finish follows it instead of cutting it off.
@@ -80,9 +53,5 @@ if [ -n "$pid" ]; then
     wait=$(awk -v age="$age" 'BEGIN { if (age != "" && age < 1.0) printf "%.2f\n", 1.0 - age }')
     [ -n "$wait" ] && sleep "$wait"
 fi
-
-[ -n "$marker" ] &&
-    systemd-run --quiet --no-block --on-active=60 --timer-property=AccuracySec=1s \
-        --unit=wildos-boot-handoff-clear rm -f "$marker" $unlocked $panel >/dev/null 2>&1
 
 exec plymouth quit --retain-splash

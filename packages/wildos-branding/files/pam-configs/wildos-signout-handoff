@@ -1,0 +1,7 @@
+Name: Wild OS sign-out animation (the sign-in screen plays the W after signing out)
+Default: yes
+Priority: 0
+Session-Type: Additional
+Session-Interactive-Only: yes
+Session:
+	optional	pam_exec.so quiet /usr/libexec/wildos/signout-handoff

@@ -1,0 +1,15 @@
+#!/bin/sh
+# Run as root by pam_exec (the wildos-signout-handoff PAM profile) as an
+# SDDM session ends, before the sign-in screen comes back. Straight after
+# boot the sign-in screen opens with the end of the start-up animation, and
+# a sign-out within that first minute did too; later ones went to black and
+# then straight to the controls. A sign-out now always leaves the marker, so
+# the sign-in screen plays the W every time (BootHandoff.qml).
+
+case "${PAM_SERVICE:-}" in
+    sddm | sddm-autologin) ;;
+    *) exit 0 ;;
+esac
+[ "${PAM_TYPE:-}" = close_session ] || exit 0
+
+exec /usr/libexec/wildos/handoff-markers /run/wildos/boot-handoff-greeter.png

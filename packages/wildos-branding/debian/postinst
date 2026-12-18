@@ -79,9 +79,10 @@ if [ "$1" = "configure" ]; then
         systemctl try-restart usbguard.service || true
     fi
 
-    # The sign-in screen picks up the last person's accessibility choices
-    # through a PAM session step (see /usr/libexec/wildos/greeter-access);
-    # pam-auth-update adds it to common-session without touching the rest.
+    # The sign-in screen picks up the last person's accessibility choices,
+    # and the W after signing out, through PAM session steps (see
+    # /usr/libexec/wildos/greeter-access and signout-handoff);
+    # pam-auth-update adds them to common-session without touching the rest.
     if command -v pam-auth-update >/dev/null; then
         pam-auth-update --package
     fi

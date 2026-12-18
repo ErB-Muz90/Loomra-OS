@@ -1,0 +1,58 @@
+#!/bin/sh
+# Leaves the markers that tell the next screen to play the start-up
+# animation's wait and finish (sddm/wildos/components/BootHandoff.qml): the
+# sign-in screen or the session splash looks for them as it starts. They
+# last one minute. Used by boot-handoff as the boot screen quits and by
+# signout-handoff as a session ends, so the sign-in screen plays the same
+# animation after either.
+#
+#   handoff-markers MARKER [unlocked]
+#
+# "unlocked" when the disk was unlocked at the boot screen, which moves the W
+# to where the unlock screen's glide left it; otherwise it sits in its usual
+# place.
+
+export LC_ALL=C
+PATH=/usr/sbin:/usr/bin:/sbin:/bin
+
+marker=$1
+icon=/usr/share/icons/hicolor/16x16/apps/wildos.png
+unlocked=/run/wildos/boot-handoff-unlocked.png
+panel=/run/wildos/boot-handoff-panel.svg
+
+# Both screens check for the markers by loading them as images.
+install -d -m 0755 /run/wildos
+install -m 0644 "$icon" "$marker" 2>/dev/null || exit 1
+
+if [ "${2:-}" = unlocked ]; then
+    install -m 0644 "$icon" "$unlocked" 2>/dev/null || unlocked=
+else
+    rm -f "$unlocked"
+    unlocked=
+fi
+
+# The screen's size in real pixels, as the boot screen draws on it, for the
+# next screen to lay the W out in the same pixels. Qt there knows only the
+# desktop's scaling rounded up to a whole number (3 for 225%), which put the
+# W at three quarters of its size. Read back as the size of an SVG image.
+written=
+for status in /sys/class/drm/card*-*/status; do
+    [ "$(cat "$status" 2>/dev/null)" = connected ] || continue
+    mode=$(head -n 1 "${status%/status}/modes" 2>/dev/null)
+    case "$mode" in
+        [0-9]*x[0-9]*) ;;
+        *) continue ;;
+    esac
+    printf '<svg xmlns="http://www.w3.org/2000/svg" width="%s" height="%s"/>\n' \
+        "${mode%%x*}" "${mode#*x}" > "$panel"
+    chmod 0644 "$panel"
+    written=$panel
+    break
+done
+[ -n "$written" ] || rm -f "$panel"
+
+# Each run clears what it left; a timer from an earlier run removing a newer
+# marker does no harm, as the screen has read it by then.
+systemd-run --quiet --no-block --on-active=60 --timer-property=AccuracySec=1s \
+    --unit="wildos-handoff-clear-$(date +%s%N)" rm -f "$marker" $unlocked $written >/dev/null 2>&1
+exit 0

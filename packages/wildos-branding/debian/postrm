@@ -25,7 +25,7 @@ fi
 
 if [ "$1" = "remove" ] || [ "$1" = "purge" ]; then
     if command -v pam-auth-update >/dev/null; then
-        pam-auth-update --package --remove wildos-greeter-access
+        pam-auth-update --package --remove wildos-greeter-access wildos-signout-handoff
     fi
 fi
 

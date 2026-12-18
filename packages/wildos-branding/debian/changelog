@@ -1,3 +1,14 @@
+wildos-branding (0.1.235) trixie; urgency=medium
+
+  * Signing out shows the W animation every time, instead of only in the
+    first minute after starting the PC and plain black otherwise (#267).
+    The sign-in screen plays the end of the start-up animation when it
+    finds a marker the boot screen leaves for one minute; a session ending
+    now leaves the same marker (signout-handoff, a PAM session step), so
+    the sign-in screen that comes back always carries the W on.
+
+ -- Wild OS Developers <dev@wildos.io>  Fri, 18 Dec 2026 15:26:26 +0000
+
 wildos-branding (0.1.234) trixie; urgency=medium
 
   * The taskbar clock, its calendar, notifications, the lock screen clock
