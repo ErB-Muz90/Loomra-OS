@@ -90,8 +90,15 @@ Item {
                 fadeOut.start();
             return;
         }
+        // After the sign-in screen it waits for the same: Plasma's desktop
+        // stage comes before the taskbar and Start have drawn, and clearing
+        // then showed them arriving, Start's unseen first draw included
+        // (#267).
+        if (!live && !desktopLate && !stagesStalled)
+            return;
         fadeOut.start();
     }
+    onDesktopLateChanged: reveal()
 
     // Tells splash-hold the splash can close. After the animation that is
     // once the desktop is actually showing, so closing never cuts off the
@@ -155,6 +162,10 @@ Item {
         onOpacityChanged: {
             if (opacity === 0 && root.Window.window)
                 root.Window.window.visible = false;
+            // After the sign-in screen the ready report waits for this too,
+            // now that the fade waits for the desktop (splash-hold).
+            if (opacity === 0)
+                root.sendDone();
         }
 
         // Inside what fades, so the fade uncovers the desktop rather than a

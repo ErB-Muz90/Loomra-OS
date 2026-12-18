@@ -1,5 +1,6 @@
-# Started by the session splash when the start-up animation has finished
-# playing; splash-hold waits for it.
+# Started by the session splash once it has finished, the start-up
+# animation played or the fade onto the desktop done; splash-hold waits for
+# it.
 [Unit]
 Description=Start-up animation finished
 PartOf=graphical-session.target

@@ -1,11 +1,10 @@
 #!/bin/sh
 # Runs before Plasma tells ksplashqml the desktop is ready, which closes the
 # splash at once. Straight after boot the splash is still playing the end of
-# the start-up animation (Splash.qml), so the message waits until the splash
-# starts wildos-splash-done.target, for ten seconds at most. The desktop loads
-# underneath either way; only uncovering it waits.
-
-[ -e /run/wildos/boot-handoff-session.png ] || exit 0
+# the start-up animation (Splash.qml), and after the sign-in screen it fades
+# only once the taskbar and Start have drawn, so the message waits until the
+# splash starts wildos-splash-done.target, for ten seconds at most. The
+# desktop loads underneath either way; only uncovering it waits.
 
 uid=$(id -u)
 i=0
