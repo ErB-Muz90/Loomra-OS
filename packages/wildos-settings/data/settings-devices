@@ -149,7 +149,12 @@ def module_rules():
         for path in glob.glob(os.path.join(folder, "*.conf")):
             files[os.path.basename(path)] = path
     security, blacklisted = {}, {}
-    for path in files.values():
+    # modprobe reads these in name order and keeps the first install line
+    # for a module, so a Wild OS file sorting before security-misc's turns
+    # a driver back on.
+    installed = set()
+    for name in sorted(files):
+        path = files[name]
         try:
             with open(path, encoding="utf-8", errors="replace") as f:
                 lines = f.read().splitlines()
@@ -163,6 +168,9 @@ def module_rules():
             if words[0] == "blacklist":
                 (security if "security-misc" in os.path.basename(path) else blacklisted)[module] = path
             elif words[0] == "install" and len(words) >= 3:
+                if module in installed:
+                    continue
+                installed.add(module)
                 if "security-misc" in words[2]:
                     security[module] = path
                 elif words[2].endswith("/false") or words[2].endswith("/true"):

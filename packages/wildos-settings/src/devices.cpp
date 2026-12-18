@@ -206,6 +206,14 @@ bool isVirtualVendor(const QString &vendor)
     return vendors.contains(vendor);
 }
 
+// A network adapter's interfaces besides CDC's own (02): its CDC data
+// interface (0a), and the RNDIS control interface (ef/04) phones and mobile
+// hotspots share their internet with.
+bool isNetworkPart(const QString &cls, int subclass)
+{
+    return cls == QLatin1String("0a") || (cls == QLatin1String("ef") && subclass == 0x04);
+}
+
 // Interface classes from a USB device's raw descriptors. A device USB
 // protection has blocked has no interfaces in sysfs yet, but the kernel has
 // read these already.
@@ -218,9 +226,9 @@ QSet<QString> descriptorClasses(const QString &path)
     }
     const QByteArray b = file.read(65536);
     for (int i = 0; i + 1 < b.size() && quint8(b.at(i)) >= 2; i += quint8(b.at(i))) {
-        if (quint8(b.at(i + 1)) == 4 && i + 5 < b.size()) {
+        if (quint8(b.at(i + 1)) == 4 && i + 6 < b.size()) {
             QString cls = QStringLiteral("%1").arg(quint8(b.at(i + 5)), 2, 16, QLatin1Char('0'));
-            classes.insert(cls == QLatin1String("0a") ? QStringLiteral("02") : cls);
+            classes.insert(isNetworkPart(cls, quint8(b.at(i + 6))) ? QStringLiteral("02") : cls);
         }
     }
     return classes;
@@ -651,14 +659,18 @@ QVariantList scanAll(const QJsonObject &root, bool rootAnswered)
 
         // By interface class: whether any interface of it has a driver. A
         // device with several audio or video interfaces needs only one of
-        // them claimed, and CDC data goes with its control interface.
+        // them claimed, and CDC data goes with its control interface. The
+        // control interface is the one whose driver is looked up: the data
+        // interface alone matches none.
         QSet<QString> classes;
         QHash<QString, bool> classBound;
         QHash<QString, QString> unboundByClass;
+        QSet<QString> unboundIsData;
         for (const QString &iface : QDir(path).entryList({entry + QStringLiteral(":*")}, QDir::Dirs)) {
             const QString ipath = path + QLatin1Char('/') + iface;
             QString cls = text(ipath + QStringLiteral("/bInterfaceClass"));
-            if (cls == QLatin1String("0a")) {
+            const bool data = cls == QLatin1String("0a");
+            if (isNetworkPart(cls, text(ipath + QStringLiteral("/bInterfaceSubClass")).toInt(nullptr, 16))) {
                 cls = QStringLiteral("02");
             }
             classes.insert(cls);
@@ -667,8 +679,13 @@ QVariantList scanAll(const QJsonObject &root, bool rootAnswered)
             if (!driver.isEmpty() && !d.drivers.contains(driver)) {
                 d.drivers << driver;
             }
-            if (driver.isEmpty() && !unboundByClass.contains(cls)) {
+            if (driver.isEmpty() && (!unboundByClass.contains(cls) || (!data && unboundIsData.contains(cls)))) {
                 unboundByClass.insert(cls, real(ipath));
+                if (data) {
+                    unboundIsData.insert(cls);
+                } else {
+                    unboundIsData.remove(cls);
+                }
             }
         }
         const bool blocked = text(path + QStringLiteral("/authorized")) == QLatin1String("0");
@@ -1275,6 +1292,10 @@ QVariantList scanAll(const QJsonObject &root, bool rootAnswered)
                 d.badge = QCoreApplication::translate("Devices", "Off");
                 d.extra << QVariantMap{{QStringLiteral("label"), QCoreApplication::translate("Devices", "Why it's off")},
                                        {QStringLiteral("value"), QCoreApplication::translate("Devices", "Wild OS keeps its driver, %1, switched off: it is rarely needed and has been used to attack PCs.").arg(security)}};
+                if (security == QLatin1String("thunderbolt")) {
+                    d.extra << QVariantMap{{QStringLiteral("label"), QCoreApplication::translate("Devices", "To turn it on")},
+                                           {QStringLiteral("value"), QCoreApplication::translate("Devices", "Use the Thunderbolt and USB4 switch in Bluetooth and devices > Thunderbolt.")}};
+                }
             } else if (d.kind == QLatin1String("usb") && modules.isEmpty() && !d.unboundInterface) {
                 // A device apps talk to directly, with no kernel driver to want.
             } else {

@@ -1,3 +1,13 @@
+wildos-settings (0.1.261) trixie; urgency=medium
+
+  * Device Manager names the right driver for a phone or hotspot sharing
+    its internet over USB, instead of saying Wild OS has none, and no longer
+    calls a driver switched off once Wild OS has turned it back on.
+  * Device Manager points to the Thunderbolt and USB4 switch when the
+    Thunderbolt controller is off.
+
+ -- Wild OS Developers <dev@wildos.io>  Fri, 18 Dec 2026 21:22:26 +0000
+
 wildos-settings (0.1.260) trixie; urgency=medium
 
   * Translations for the newest strings in all 43 languages.
