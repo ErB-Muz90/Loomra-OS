@@ -218,6 +218,102 @@ PageScroll {
         }
     }
 
+    // A sound card keeps each speaker layout of an output as its own
+    // profile (HDMI: hdmi-stereo, hdmi-surround for 5.1, hdmi-surround71,
+    // each with an -extraN for the card's other HDMI outputs). Profiles
+    // that are the same output and the same inputs in another layout are
+    // that output's speaker setups, as Windows lists them under Speaker
+    // setup.
+    function speakerLayout(profileName) {
+        const parts = String(profileName).split("+");
+        const out = parts.find(p => p.startsWith("output:"));
+        if (!out) {
+            return null;
+        }
+        const rest = parts.filter(p => p !== out).join("+");
+        let m = /^output:hdmi-(stereo|surround71|surround)(-extra\d+)?$/.exec(out);
+        if (m) {
+            return { family: "hdmi" + (m[2] || "") + "|" + rest,
+                     layout: m[1] === "stereo" ? "stereo" : m[1] === "surround" ? "5.1" : "7.1" };
+        }
+        m = /^output:analog-(stereo|surround-51|surround-71)$/.exec(out);
+        if (m) {
+            return { family: "analog|" + rest,
+                     layout: m[1] === "stereo" ? "stereo" : m[1] === "surround-51" ? "5.1" : "7.1" };
+        }
+        return null;
+    }
+
+    function layoutName(layout) {
+        switch (layout) {
+        case "5.1":
+            return qsTr("5.1 surround");
+        case "7.1":
+            return qsTr("7.1 surround");
+        default:
+            return qsTr("Stereo");
+        }
+    }
+
+    readonly property var outputCard: output ? byIndex(cards, output.cardIndex) : null
+
+    // [{ layout, text, position }] for the current output, position being
+    // the profile's place in the card's list (what activeProfileIndex
+    // takes); empty when the output has only one layout.
+    readonly property var speakerSetups: {
+        const card = outputCard;
+        if (!card || !card.profiles) {
+            return [];
+        }
+        const profiles = card.profiles;
+        const active = profiles[card.activeProfileIndex];
+        const current = active ? speakerLayout(active.name) : null;
+        if (!current) {
+            return [];
+        }
+        const list = [];
+        for (const layout of ["stereo", "5.1", "7.1"]) {
+            for (let i = 0; i < profiles.length; ++i) {
+                const p = profiles[i];
+                const l = speakerLayout(p.name);
+                if (l && l.family === current.family && l.layout === layout
+                        && (i === card.activeProfileIndex || p.availability !== Profile.Unavailable)) {
+                    list.push({ layout: layout, text: layoutName(layout), position: i });
+                    break;
+                }
+            }
+        }
+        return list.length > 1 ? list : [];
+    }
+
+    // Another layout is another output to PipeWire, so without this the
+    // sound could move to a different card as the profile changes.
+    property int keepDefaultOnCard: -1
+    property string keepDefaultFrom: ""
+
+    function setSpeakerSetup(position) {
+        const card = outputCard;
+        if (!card || card.activeProfileIndex === position) {
+            return;
+        }
+        keepDefaultOnCard = card.index;
+        keepDefaultFrom = output ? output.name : "";
+        card.activeProfileIndex = position;
+    }
+
+    function followSpeakerSetup() {
+        if (keepDefaultOnCard < 0) {
+            return;
+        }
+        for (const sink of outputs) {
+            if (sink && sink.cardIndex === keepDefaultOnCard && sink.name !== keepDefaultFrom) {
+                keepDefaultOnCard = -1;
+                sink.default = true;
+                return;
+            }
+        }
+    }
+
     // Physical devices only, as the volume flyout lists them.
     PulseObjectFilterModel {
         id: sinks
@@ -276,8 +372,19 @@ PageScroll {
 
     Collector {
         model: sinks
-        onObjectAdded: page.outputs = collect()
+        onObjectAdded: {
+            page.outputs = collect();
+            page.followSpeakerSetup();
+        }
         onObjectRemoved: page.outputs = collect()
+    }
+
+    property var cards: []
+
+    Collector {
+        model: CardModel {}
+        onObjectAdded: page.cards = collect()
+        onObjectRemoved: page.cards = collect()
     }
 
     Collector {
@@ -448,6 +555,21 @@ PageScroll {
                             anchors.verticalCenter: parent.verticalCenter
                             text: qsTr("%1%").arg(sideRow.level)
                         }
+                    }
+                }
+
+                UI.SettingRow {
+                    visible: page.speakerSetups.length > 0
+                    iconName: "sound"
+                    title: qsTr("Speaker setup")
+                    description: qsTr("The speakers this output plays to. A home cinema receiver or a TV with surround can take 5.1 or 7.1.")
+
+                    UI.ComboBox {
+                        anchors.verticalCenter: parent.verticalCenter
+                        Accessible.name: qsTr("Speaker setup")
+                        model: page.speakerSetups
+                        currentIndex: page.outputCard ? page.speakerSetups.findIndex(o => o.position === page.outputCard.activeProfileIndex) : -1
+                        onActivated: index => page.setSpeakerSetup(page.speakerSetups[index].position)
                     }
                 }
 

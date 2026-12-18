@@ -1,3 +1,11 @@
+wildos-settings (0.1.245) trixie; urgency=medium
+
+  * Settings > Sound has Speaker setup (Stereo, 5.1 surround, 7.1
+    surround) for outputs whose sound card offers more than one layout,
+    such as HDMI to an AV receiver (#217).
+
+ -- Wild OS Developers <dev@wildos.io>  Fri, 18 Dec 2026 09:25:11 +0000
+
 wildos-settings (0.1.244) trixie; urgency=medium
 
   * Settings > Taskbar > Start has a Let me resize Start switch, off by

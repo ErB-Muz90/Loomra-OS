@@ -19501,6 +19501,26 @@
             <source>Input volume</source>
             <translation>Volume d'entrée</translation>
         </message>
+        <message>
+            <source>5.1 surround</source>
+            <translation>Surround 5.1</translation>
+        </message>
+        <message>
+            <source>7.1 surround</source>
+            <translation>Surround 7.1</translation>
+        </message>
+        <message>
+            <source>Stereo</source>
+            <translation>Stéréo</translation>
+        </message>
+        <message>
+            <source>Speaker setup</source>
+            <translation>Configuration des haut-parleurs</translation>
+        </message>
+        <message>
+            <source>The speakers this output plays to. A home cinema receiver or a TV with surround can take 5.1 or 7.1.</source>
+            <translation>Les haut-parleurs reliés à cette sortie. Un ampli home cinéma ou une TV avec son surround peut recevoir du 5.1 ou du 7.1.</translation>
+        </message>
     </context>
     <context>
         <name>SpeechPage</name>

@@ -19514,6 +19514,26 @@
             <source>Input volume</source>
             <translation>Įvesties garsumas</translation>
         </message>
+        <message>
+            <source>5.1 surround</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>7.1 surround</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Stereo</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Speaker setup</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>The speakers this output plays to. A home cinema receiver or a TV with surround can take 5.1 or 7.1.</source>
+            <translation type="unfinished" />
+        </message>
     </context>
     <context>
         <name>SpeechPage</name>
