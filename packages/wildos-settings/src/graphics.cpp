@@ -150,6 +150,7 @@ void Graphics::useDriver(const QString &driver, const QString &series)
         return;
     }
     m_error.clear();
+    m_reason.clear();
     m_step = tr("Waiting for your password");
     // The stages show from the start, all still to come, while the password
     // is asked for; the helper says the same plan once it runs.
@@ -192,6 +193,11 @@ void Graphics::useDriver(const QString &driver, const QString &series)
             m_error = tr("NVIDIA's own build needs a GeForce GTX 16 or RTX 20 series card or newer, so the driver was not changed.");
         } else if (code == 5) {
             m_error = tr("NVIDIA's driver could not be installed whole on this PC, so the open driver was kept.");
+        } else if (code == 8) {
+            // apt refused before changing anything; its own words say why,
+            // and the internet is not to blame (#265).
+            m_error = m_reason.isEmpty() ? tr("The package manager stopped before changing anything. Show details has what it said.")
+                                         : tr("The package manager stopped before changing anything. It said: %1").arg(m_reason);
         } else if (code != 0) {
             m_error = tr("The driver could not be changed. Check the internet connection and try again.");
         }
@@ -216,6 +222,8 @@ void Graphics::readLine(const QString &line)
     };
     if (word == QLatin1String("step")) {
         m_step = rest;
+    } else if (word == QLatin1String("reason")) {
+        m_reason = rest;
     } else if (word == QLatin1String("code")) {
         m_code = rest;
     } else if (word == QLatin1String("plan")) {

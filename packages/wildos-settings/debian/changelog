@@ -5,6 +5,11 @@ wildos-settings (0.1.243) trixie; urgency=medium
     plasmashell answering in the signed-in session as a desktop that drew.
     When the trial does put the open driver back, a notification at the
     next sign-in says so, why, and where to try again.
+  * Putting the open driver back removes every part of NVIDIA's driver,
+    the 32-bit libraries included, and installing an older series is
+    allowed to downgrade (#265). When apt refuses for a reason other than
+    the download, Settings shows apt's own words instead of blaming the
+    internet connection.
 
  -- Wild OS Developers <dev@wildos.io>  Fri, 18 Dec 2026 08:32:38 +0000
 

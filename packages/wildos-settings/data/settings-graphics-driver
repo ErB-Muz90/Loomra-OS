@@ -17,7 +17,9 @@
 #                   start-up.
 #
 # Exit 5 when the driver did not build or install whole (the open driver is
-# put back), 6 when the download failed (nothing was changed). With Secure
+# put back), 6 when the download failed (nothing was changed), 8 when apt
+# refused for another reason (nothing was changed; "reason" says apt's own
+# words). With Secure
 # Boot on, the module is built here, so it is signed with this PC's own key
 # (dkms makes one), and that key is queued for enrolment: the firmware asks
 # for the code printed here at the next restart.
@@ -33,6 +35,7 @@
 #   log <text>               a line of what apt, dkms and dracut say
 #   step <what is happening>, and "code <digits>" when the key needs
 #   enrolling.
+#   reason <text>            apt's error, before exit 8
 # The same job goes to org.wildos.Installs (the install card) when Settings
 # started it, so it carries on showing with Settings closed. Everything apt,
 # dkms and dracut say also goes to /var/log/wildos/graphics-driver.log.
@@ -252,6 +255,7 @@ relay() {
             ;;
         esac
         printf '%s\n' "$line" >> "$LOG"
+        printf '%s\n' "$line" >> "$OUT"
         say "log $line"
         installs AppendLog ss "$JOB" "$line
 "
@@ -259,7 +263,10 @@ relay() {
 }
 
 RC=$(mktemp)
+# What the last run said, to tell a download that failed from apt refusing.
+OUT=$(mktemp)
 run() {
+    : > "$OUT"
     {
         if "$@" 2>&1; then rc=0; else rc=$?; fi
         echo "$rc" > "$RC"
@@ -270,7 +277,7 @@ run() {
 # The card ends with the job, whichever way the script ends.
 job_finish() {
     rc=$?
-    rm -f "$RC"
+    rm -f "$RC" "$OUT"
     [ -n "$JOB" ] || return 0
     if [ "$rc" = 0 ]; then
         message="Restart the PC to finish."
@@ -286,11 +293,34 @@ job_finish() {
     4) message="Debian's NVIDIA driver doesn't support this graphics card, so it keeps the open driver." ;;
     5) message="NVIDIA's driver could not be installed whole on this PC, so the open driver was kept." ;;
     7) message="NVIDIA's own build needs a GeForce GTX 16 or RTX 20 series card or newer, so the driver was not changed." ;;
+    8) message="The package manager stopped before changing anything.${REASON:+ It said: $REASON}" ;;
     *) message="The driver could not be changed. Check the internet connection and try again." ;;
     esac
     installs Finish sbs "$JOB" false "$message"
 }
 trap job_finish EXIT
+
+# A run of apt failed before anything was changed. Only a download that
+# could not be made is put down to the internet: apt refusing to go ahead
+# (#265: packages a revert had left behind needed a downgrade) said so in
+# plain words, and "check the internet connection" sent people looking in
+# the wrong place.
+REASON=
+UPDATE_FAILED=
+not_changed() {
+    if grep -qE 'Failed to fetch|Temporary failure resolving|Could not resolve|Unable to connect|Could not connect|Connection (timed out|failed|refused)|Network is unreachable|No route to host|Unable to fetch some archives|Hash Sum mismatch|File has unexpected size|^Err:' "$OUT"; then
+        code=6
+    elif [ -n "$UPDATE_FAILED" ] && grep -qE 'Unable to locate package|has no installation candidate' "$OUT"; then
+        code=6
+    else
+        code=8
+        REASON=$(sed -n 's/^E: //p' "$OUT" | tail -n 1)
+    fi
+    log "install: $1${REASON:+: $REASON}"
+    [ -n "$REASON" ] && say "reason $REASON"
+    put_back_sources
+    exit "$code"
+}
 
 secure_boot() {
     mokutil --sb-state 2>/dev/null | grep -q "SecureBoot enabled"
@@ -306,11 +336,26 @@ rebuild_initramfs() {
     fi
 }
 
+# Every package of either build, of every architecture: with 32-bit apps on
+# the driver brings its 32-bit half (:i386), and apt takes a bare name for
+# this PC's own architecture only. Left behind, those blocked installing
+# any older series afterwards (#265). Some of the driver's libraries carry
+# no "nvidia-" prefix (libglx-nvidia0, libcuda1, libnvcuvid1...). Firmware
+# stays: firmware-nvidia-graphics is what the open driver runs the card
+# with, and autoremove takes the driver's own GSP firmware as before.
+nvidia_installed() {
+    dpkg-query -W -f='${db:Status-Status} ${binary:Package}\n' 2>/dev/null |
+        awk '$1 == "installed" || $1 == "config-files" { print $2 }' |
+        grep -E '^([^:]*nvidia[^:]*|libcuda1|libcudadebugger1|libnvcuvid1|libnvoptix1|libnvidia-[^:]*|libxnvctrl0)(:[a-z0-9]+)?$' |
+        grep -v -E '^(nvidia-detect|firmware-[^:]*)(:|$)' || true
+}
+
 remove_nvidia() {
     # shellcheck disable=SC2046
-    run $APT purge $(dpkg-query -W -f='${Package}\n' 'nvidia-*' 'libnvidia-*' 'libgles-nvidia*' \
-        'xserver-xorg-video-nvidia*' 2>/dev/null | grep -v -E '^(nvidia-detect)$' || true) || true
+    run $APT purge $(nvidia_installed) || true
     run $APT autoremove || true
+    leftover=$(nvidia_installed | tr '\n' ' ')
+    [ -z "${leftover% }" ] || log "remove: still installed: $leftover"
     rm -f "$MODPROBE" "$TMPFILES" "$UDEV" "$UNIT" "$UNIT_WANTS" "$STATE/trial"
     rm -f "$HARDEN" "$OWN_SOURCES" "$OWN_PREF" "$STATE/build"
     dpkg-statoverride --remove "$NVMODPROBE" >/dev/null 2>&1 || true
@@ -491,11 +536,13 @@ nvidia | nvidia-own)
     fi
 
     step "Checking for updates"
-    run apt-get -q update || true
+    UPDATE_FAILED=
+    run apt-get -q update || UPDATE_FAILED=1
+    grep -qE '^(Err:|W: Failed to fetch|E: Failed to fetch)' "$OUT" && UPDATE_FAILED=1
 
     if [ -z "$branch" ]; then
         step "Checking this graphics card"
-        run $APT install nvidia-detect || { log "install: nvidia-detect did not install"; put_back_sources; exit 6; }
+        run $APT install nvidia-detect || not_changed "nvidia-detect did not install"
         # It recommends a package per card; only the current one, nvidia-driver,
         # is what this installs (legacy cards are told to use older ones).
         if ! nvidia-detect 2>/dev/null | grep -qx '[[:space:]]*nvidia-driver'; then
@@ -522,11 +569,13 @@ nvidia | nvidia-own)
     # gives the download its "MB of MB", the checksum the next stage.
     fetch=$(mktemp)
     # shellcheck disable=SC2086
-    apt-get -qq --print-uris install $headers dkms mokutil $packages > "$fetch" 2>> "$LOG" || true
+    apt-get -qq --print-uris install --allow-downgrades $headers dkms mokutil $packages > "$fetch" 2>> "$LOG" || true
     BYTES_TOTAL=$(awk '$3 ~ /^[0-9]+$/ { s += $3 } END { printf "%d", s }' "$fetch")
+    # Going down a series is a downgrade, and apt refuses one under -y
+    # unless told, the download included (#265).
     # shellcheck disable=SC2086
-    run $APT -o APT::Status-Fd=1 install --download-only $headers dkms mokutil $packages ||
-        { log "install: download failed"; rm -f "$fetch"; put_back_sources; exit 6; }
+    run $APT -o APT::Status-Fd=1 install --download-only --allow-downgrades $headers dkms mokutil $packages ||
+        { rm -f "$fetch"; not_changed "download failed"; }
     BYTES_TOTAL=0
     stage 1 done
 
@@ -567,7 +616,7 @@ nvidia | nvidia-own)
     hint 3 long
     step "Installing NVIDIA's driver"
     # shellcheck disable=SC2086
-    run $APT install $headers dkms mokutil || { log "install: headers or dkms did not install"; put_back_sources; exit 6; }
+    run $APT install $headers dkms mokutil || not_changed "headers or dkms did not install"
     rm -rf "$keep_sources"
 
     # One build at a time: Debian's and NVIDIA's each bring their own kernel

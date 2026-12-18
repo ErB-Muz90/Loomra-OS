@@ -113,6 +113,7 @@ private:
     QString m_name;
     QProcess *m_process = nullptr;
     QString m_step;
+    QString m_reason;
     QString m_code;
     QString m_error;
     QString m_plan;
