@@ -46,8 +46,9 @@ class CaptureApp : public QObject
     Q_PROPERTY(Sharer *sharer READ sharer CONSTANT)
     Q_PROPERTY(Scanner *scanner READ scanner CONSTANT)
     Q_PROPERTY(QString message READ message NOTIFY messageChanged)
-    // The toolbar goes on the main screen only.
-    Q_PROPERTY(QString primaryScreen READ primaryScreen NOTIFY selectingChanged)
+    // The toolbar, the countdown and the recording bar go on the screen in
+    // use when Print Screen was pressed (see userscreen.h).
+    Q_PROPERTY(QString primaryScreen READ primaryScreen NOTIFY primaryScreenChanged)
     // The area or window picked so far, which Capture or Enter takes. An
     // area is in its screen's own logical coordinates.
     Q_PROPERTY(QString pickedScreen READ pickedScreen NOTIFY pickChanged)
@@ -132,6 +133,7 @@ public:
 
 Q_SIGNALS:
     void selectingChanged();
+    void primaryScreenChanged();
     void modeChanged();
     void delayChanged();
     void countdownChanged();
@@ -172,6 +174,7 @@ private:
     // The toolbar came from the Scan window's Screenshot or Record.
     bool m_fromScan = false;
     bool m_selecting = false;
+    QString m_userScreen;
     QString m_mode = QStringLiteral("rectangle");
     bool m_recordMode = false;
     int m_delay = 0;

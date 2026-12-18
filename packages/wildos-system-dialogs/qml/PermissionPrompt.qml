@@ -72,7 +72,7 @@ Window {
             // From the list itself: the model's copy of a screen is not
             // taken as one.
             targetScreen: Qt.application.screens[index]
-            open: Agent.active && modelData.name !== window.screen.name
+            open: surface.host.length > 0 && modelData.name !== surface.host
         }
     }
 

@@ -3,7 +3,7 @@ import QtQuick.Window
 import WildOS.UI as UI
 import org.wildos.overlays
 
-// While recording: a small bar at the top of the main screen with the time
+// While recording: a small bar at the top of the screen in use with the time
 // so far and Stop, in the Capture toolbar's glass. Print Screen, Win+Shift+R
 // or Win+Shift+S again also stops it.
 Window {
@@ -17,6 +17,26 @@ Window {
     flags: Qt.FramelessWindowHint | Qt.WindowStaysOnTopHint | Qt.WindowDoesNotAcceptFocus
     visible: recorder.recording
     title: qsTr("Recording")
+
+    // On the screen in use, given while the window is hidden: a layer
+    // surface takes its screen as it is made.
+    function placeOnUserScreen(): void {
+        for (const s of Qt.application.screens) {
+            if (s.name === CaptureApp.primaryScreen) {
+                bar.screen = s;
+                return;
+            }
+        }
+    }
+    Component.onCompleted: placeOnUserScreen()
+    Connections {
+        target: CaptureApp
+        function onPrimaryScreenChanged() {
+            if (!bar.visible) {
+                bar.placeOnUserScreen();
+            }
+        }
+    }
 
     OverlayPlacement {
         window: bar

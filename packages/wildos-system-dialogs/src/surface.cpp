@@ -1,5 +1,7 @@
 #include "surface.h"
 
+#include "userscreen.h"
+
 #include <KWindowEffects>
 #include <KWindowSystem>
 #include <LayerShellQt/Window>
@@ -147,11 +149,41 @@ void Surface::prepare()
     }
 }
 
+void Surface::setHost(const QString &host)
+{
+    if (m_host != host) {
+        m_host = host;
+        Q_EMIT hostChanged();
+    }
+}
+
+// Only as the surface comes up: one already showing stays where it is. A
+// prompt is also moved inside that screen, because Qt hands a new window
+// to the screen that holds its position as it shows, and at 0,0 that was
+// the first screen again. On Wayland the compositor then centres it.
+void Surface::placeOnUserScreen()
+{
+    if (m_role == QLatin1String("dialog") || m_role == QLatin1String("backdrop") || m_window->isVisible()) {
+        return;
+    }
+    QScreen *screen = UserScreen::current();
+    if (!screen) {
+        return;
+    }
+    m_window->setScreen(screen);
+    if (!fullScreen()) {
+        QRect place(QPoint(), m_window->size());
+        place.moveCenter(screen->availableGeometry().center());
+        m_window->setPosition(place.topLeft());
+    }
+}
+
 void Surface::show()
 {
     if (!m_window) {
         return;
     }
+    placeOnUserScreen();
     // A full-screen surface takes its screen's place and size before the
     // layer surface is set up: that makes the native window, and Qt puts a
     // new window on the screen that holds its position. Left at 0,0, every
@@ -179,6 +211,7 @@ void Surface::show()
         m_window->requestActivate();
     }
     applyBlur();
+    setHost(m_window->screen() ? m_window->screen()->name() : QString());
 }
 
 void Surface::hide()
@@ -193,6 +226,7 @@ void Surface::hide()
         m_window->setPersistentSceneGraph(false);
         m_window->releaseResources();
     }
+    setHost(QString());
 }
 
 void Surface::applyBlur()

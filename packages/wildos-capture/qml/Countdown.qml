@@ -3,8 +3,8 @@ import QtQuick.Window
 import WildOS.UI as UI
 import org.wildos.overlays
 
-// The seconds left before a delayed capture, in the centre of the main
-// screen in the same 160 by 120 square as the Caps Lock indicator. It lets
+// The seconds left before a delayed capture, in the centre of the screen in
+// use, in the same 160 by 120 square as the Caps Lock indicator. It lets
 // clicks through, so the menu or hover being set up stays undisturbed.
 Window {
     id: countdown
@@ -15,6 +15,26 @@ Window {
     flags: Qt.FramelessWindowHint | Qt.WindowStaysOnTopHint | Qt.WindowDoesNotAcceptFocus | Qt.WindowTransparentForInput
     visible: CaptureApp.countdown > 0
     title: qsTr("Capture countdown")
+
+    // On the screen in use, given while the window is hidden: a layer
+    // surface takes its screen as it is made.
+    function placeOnUserScreen(): void {
+        for (const s of Qt.application.screens) {
+            if (s.name === CaptureApp.primaryScreen) {
+                countdown.screen = s;
+                return;
+            }
+        }
+    }
+    Component.onCompleted: placeOnUserScreen()
+    Connections {
+        target: CaptureApp
+        function onPrimaryScreenChanged() {
+            if (!countdown.visible) {
+                countdown.placeOnUserScreen();
+            }
+        }
+    }
 
     OverlayPlacement {
         window: countdown

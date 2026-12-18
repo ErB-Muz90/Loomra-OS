@@ -4,6 +4,7 @@
 #include "grabber.h"
 #include "recorder.h"
 #include "sharer.h"
+#include "userscreen.h"
 
 #include <KConfigGroup>
 #include <KNotification>
@@ -186,6 +187,11 @@ CaptureApp::~CaptureApp() = default;
 
 QString CaptureApp::primaryScreen() const
 {
+    for (QScreen *screen : QGuiApplication::screens()) {
+        if (screen->name() == m_userScreen) {
+            return m_userScreen;
+        }
+    }
     return QGuiApplication::primaryScreen() ? QGuiApplication::primaryScreen()->name() : QString();
 }
 
@@ -354,6 +360,12 @@ void CaptureApp::freeze()
     Q_EMIT windowsChanged();
     clearPick();
     m_grabber->requestWindows();
+    // Told before the overlays show, so the one taking the keyboard is the
+    // one with the toolbar.
+    if (QScreen *screen = UserScreen::current(); screen && screen->name() != m_userScreen) {
+        m_userScreen = screen->name();
+        Q_EMIT primaryScreenChanged();
+    }
     ++m_serial;
     m_selecting = true;
     Q_EMIT selectingChanged();

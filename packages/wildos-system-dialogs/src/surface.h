@@ -43,6 +43,10 @@ class Surface : public QObject
     // False for a surface that must not take the keyboard as it shows (the
     // install card, which is there to watch until it asks something).
     Q_PROPERTY(bool activates READ activates WRITE setActivates NOTIFY changed)
+    // The screen the surface is showing on, empty while hidden. Every
+    // surface but a backdrop or a dialog opens on the screen in use (see
+    // userscreen.h); the backdrops cover the others.
+    Q_PROPERTY(QString host READ host NOTIFY hostChanged)
 
 public:
     explicit Surface(QObject *parent = nullptr);
@@ -65,6 +69,7 @@ public:
     bool shown() const { return m_window && m_window->isVisible(); }
     bool activates() const { return m_activates; }
     void setActivates(bool on);
+    QString host() const { return m_host; }
 
     Q_INVOKABLE void show();
     Q_INVOKABLE void hide();
@@ -79,6 +84,7 @@ Q_SIGNALS:
     void changed();
     void blurAvailableChanged();
     void shownChanged();
+    void hostChanged();
 
 protected:
     bool eventFilter(QObject *watched, QEvent *event) override;
@@ -87,6 +93,8 @@ private:
     bool fullScreen() const { return m_role == QLatin1String("overlay") || m_role == QLatin1String("backdrop"); }
     void prepare();
     void applyBlur();
+    void placeOnUserScreen();
+    void setHost(const QString &host);
 
     QPointer<QQuickWindow> m_window;
     QString m_role = QStringLiteral("prompt");
@@ -98,4 +106,5 @@ private:
     bool m_blurAvailable = false;
     bool m_prepared = false;
     bool m_activates = true;
+    QString m_host;
 };

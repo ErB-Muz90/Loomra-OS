@@ -46,7 +46,7 @@ Window {
             dim: 0.5
             // From the list itself (see PermissionPrompt.qml).
             targetScreen: Qt.application.screens[index]
-            open: Security.open && modelData.name !== window.screen.name
+            open: surface.host.length > 0 && modelData.name !== surface.host
         }
     }
 
