@@ -920,6 +920,21 @@ class PcShutdown(unittest.TestCase):
         self.assertEqual(calls, ["save"])
         self.assertIn("kept", s.state)
 
+    def test_a_setup_under_way_is_saved_by_setup_itself(self):
+        import threading
+        from unittest import mock
+        system, s, calls = self.svc()
+        stop = threading.Event()
+        s.setup.thread = threading.Thread(target=stop.wait, daemon=True)
+        s.setup.thread.start()
+        s.setup.pc_shutting_down = lambda budget: calls.append(("setup", budget))
+        try:
+            with mock.patch.object(system.virsh, "state", lambda d: "running"):
+                system.Service.shut_down_windows(s)
+        finally:
+            stop.set()
+        self.assertEqual(calls, [("setup", system.PC_SHUTDOWN_BUDGET)])
+
     def test_a_new_memory_limit_still_shuts_down(self):
         self.assertEqual(self.run_with("paused", restart=True)[0], ["shutdown"])
 

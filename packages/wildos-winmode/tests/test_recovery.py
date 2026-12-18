@@ -266,8 +266,8 @@ class Flow(unittest.TestCase):
         self.assertEqual(self.ran, ["media", "install"])
 
 
-class Files(unittest.TestCase):
-    """prepare_start, define and purge on a temporary state folder."""
+class StateFolder(unittest.TestCase):
+    """Setup on a temporary state folder, with virsh answered here."""
 
     def setUp(self):
         self.tmp = tempfile.mkdtemp()
@@ -327,6 +327,10 @@ class Files(unittest.TestCase):
     def downloads(self):
         self.touch(setup.WINDOWS_ISO, iso=True)
         self.touch(setup.VIRTIO, iso=True)
+
+
+class Files(StateFolder):
+    """prepare_start, define and purge on a temporary state folder."""
 
     def test_missing_payload_is_made_again_before_starting(self):
         # Alex's case: the virtual PC was defined, its payload had gone, and
@@ -432,6 +436,138 @@ class Files(unittest.TestCase):
         self.assertFalse(self.s.needs()[setup.WINDOWS_ISO])
         self.s.mark("tune")
         self.assertFalse(self.s.needs()[setup.VIRTIO])
+
+
+class ShutdownDuringSetup(StateFolder):
+    """The PC restarting part way through setup (issue 297): Windows is
+    saved with its writes flushed, or switched off, within the PC's
+    shutdown budget, and setup carries on from there afterwards."""
+
+    def setUp(self):
+        super().setUp()
+        self.domain["state"] = "running"
+        self.svc_calls = []
+        self.save_fails = False
+        svc = self.s.svc
+
+        def do_save(timeout=300):
+            self.svc_calls.append(("save", timeout))
+            if self.save_fails:
+                raise setup.virsh.VirshError("virsh managedsave took longer than 10 s")
+            self.domain["state"] = "saved"
+        svc.do_save = do_save
+        svc.save_ok = lambda: True
+        svc.stop_windows = lambda wait: self.svc_calls.append(("shutdown", wait))
+        self.saved_sync, self.saved_boot = setup.os.sync, setup.boot_id
+        setup.os.sync = lambda: self.svc_calls.append(("sync",))
+        self.boot = "boot-a"
+        setup.boot_id = lambda: self.boot
+        self.s.save(install_started=1, booted_at=1, fast_disk="boot-a")
+
+    def tearDown(self):
+        setup.os.sync, setup.boot_id = self.saved_sync, self.saved_boot
+        super().tearDown()
+
+    def test_installing_windows_is_saved_and_flushed(self):
+        self.s.pc_shutting_down(50)
+        self.assertTrue(self.s.stop.is_set())
+        self.assertEqual([c[0] for c in self.svc_calls], ["save", "sync"])
+        self.assertLessEqual(self.svc_calls[0][1], 50)
+        self.assertEqual(self.s.rec["fast_disk_kept"], "boot-a")
+        self.assertTrue(self.s.rec["running"])
+
+    def test_after_the_restart_the_install_carries_on(self):
+        self.downloads()
+        self.touch(setup.DISK)
+        self.touch(setup.PAYLOAD)
+        self.s.pc_shutting_down(50)
+        self.boot = "boot-b"
+        self.assertEqual(self.s.prepare_start("wildos-windows"), "saved")
+        self.assertEqual(self.s.rec["fast_disk"], "boot-b")
+        self.assertIsNone(self.s.rec.get("fast_disk_kept"))
+        self.assertNotIn(("managedsave-remove", "wildos-windows"), self.calls)
+
+    def test_kept_before_copying_finished_is_not_started_again(self):
+        class Started(Exception):
+            pass
+        purged = []
+        self.s.purge = purged.append
+
+        def prepare(domain):
+            raise Started()
+        self.s.prepare_start = prepare
+        self.s.pc_shutting_down(50)
+        with self.assertRaises(Started):
+            self.s.step_install()
+        self.assertEqual(purged, [])
+
+    def test_a_save_that_fails_switches_windows_off_and_installs_again(self):
+        self.save_fails = True
+        self.s.pc_shutting_down(50)
+        self.assertIn(("destroy", "wildos-windows"), self.calls)
+        self.assertEqual(self.s.rec["fast_disk"], setup.SWITCHED_OFF)
+        self.domain["state"] = "shut off"
+        self.boot = "boot-b"
+        with self.assertRaises(setup.Redo):
+            self.s.prepare_start("wildos-windows")
+        # Called off before the restart: the switched off install is redone
+        # too, never started from a disk cut off part way.
+        self.s.save(fast_disk=setup.SWITCHED_OFF)
+        self.boot = "boot-a"
+        with self.assertRaises(setup.Redo):
+            self.s.prepare_start("wildos-windows")
+
+    def test_saved_by_something_else_still_installs_again(self):
+        self.domain["state"] = "saved"
+        self.boot = "boot-b"
+        with self.assertRaises(setup.Redo):
+            self.s.prepare_start("wildos-windows")
+
+    def test_past_the_fast_disk_windows_shuts_down_cleanly(self):
+        self.s.save(fast_disk=None)
+        self.s.pc_shutting_down(50)
+        self.assertEqual(self.svc_calls[0][0], "shutdown")
+        self.assertLessEqual(self.svc_calls[0][1], 50)
+
+    def test_nothing_running_only_stops_the_worker(self):
+        self.domain["state"] = "shut off"
+        self.s.pc_shutting_down(50)
+        self.assertTrue(self.s.stop.is_set())
+        self.assertEqual(self.svc_calls, [])
+
+    def test_the_worker_is_stopped_first(self):
+        release = threading.Event()
+        order = []
+
+        def worker():
+            release.wait(5)
+            order.append("worker")
+        self.s.thread = threading.Thread(target=worker, daemon=True)
+        self.s.thread.start()
+        self.s.resume_event = type("E", (), {"set": lambda _: release.set(), "wait": lambda _, t: None,
+                                             "clear": lambda _: None})()
+        self.s.pc_shutting_down(50)
+        order.append("saved")
+        self.assertEqual(order, ["worker", "saved"])
+
+    def test_a_step_cut_short_by_the_shutdown_is_no_failure(self):
+        self.s.stop.set()
+
+        def install():
+            raise setup.Problem("failed", "Windows switched itself off while installing. Try again.")
+        self.s.stages = install
+        self.s.work()
+        self.assertIsNone(self.s.rec.get("failed"))
+        self.assertIsNone(self.s.rec.get("recovery"))
+        self.assertTrue(self.s.rec["running"])
+
+    def test_called_off_carries_on(self):
+        launched = []
+        self.s.launch = lambda: launched.append(True)
+        self.s.pc_shutting_down(50)
+        self.s.shutdown_called_off()
+        self.assertIsNone(self.s.rec.get("fast_disk_kept"))
+        self.assertEqual(launched, [True])
 
 
 class StalledStep(unittest.TestCase):

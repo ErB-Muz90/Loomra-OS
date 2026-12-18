@@ -80,6 +80,10 @@ TUNE_LIMIT = 2 * 3600
 AGENT_WAIT = 600
 # How long Windows gets to shut down cleanly at the end of setup.
 SAFE_RESTART_WAIT = 300
+# How long the PC's shutdown waits for setup's worker to stop before saving
+# Windows, and what fast_disk says once Windows was switched off instead.
+SHUTDOWN_JOIN = 10
+SWITCHED_OFF = "switched off"
 # The task a retry of the tune stage runs setup.ps1 from again.
 RERUN_TASK = "Wild OS setup again"
 # setup.ps1's steps, in order (guest/setup.ps1), for the "tune" stage.
@@ -991,6 +995,56 @@ class Setup:
                 self.save(**clocks)
             self.launch()
 
+    def pc_shutting_down(self, budget):
+        """The PC shuts down or restarts part way through setup, which
+        carries on from the same step at the next start (the resume
+        service). Left to libvirt-guests, a Windows in the middle of
+        installing or updating ignored its power button for the full five
+        minutes it waits, with the PC on its splash screen all along, and
+        the install began again afterwards anyway (prepare_start). So the
+        worker stops here, and Windows is saved to disk with every write
+        flushed, the install carrying on from that point after the restart.
+        One that can't be saved within `budget` seconds is switched off,
+        which costs only the install a restart always redid."""
+        deadline = time.monotonic() + budget
+        self.stop.set()
+        self.resume_event.set()
+        if self.thread and self.thread.is_alive():
+            self.thread.join(min(SHUTDOWN_JOIN, budget / 4))
+        domain = self.cfg["domain"]
+        if virsh.state(domain) not in ("running", "paused"):
+            return
+        fast = self.rec.get("fast_disk")
+        if not fast:
+            log("the PC is shutting down during setup: shutting Windows down")
+            self.svc.stop_windows(max(5, deadline - time.monotonic()))
+            return
+        if self.svc.save_ok():
+            log("the PC is shutting down during setup: saving Windows to disk, so setup carries on from here")
+            try:
+                self.svc.do_save(timeout=max(10, int(deadline - time.monotonic())))
+                os.sync()
+                self.save(fast_disk_kept=fast)
+                return
+            except (virsh.VirshError, OSError) as e:
+                log("saving Windows as the PC shuts down during setup:", e)
+        log("the PC is shutting down during setup: switching Windows off; its install starts again afterwards")
+        virsh.run("destroy", domain, check=False, timeout=15)
+        self.save(fast_disk=SWITCHED_OFF, fast_disk_kept=None)
+
+    def shutdown_called_off(self):
+        """The PC's shutdown was called off after pc_shutting_down: setup
+        carries on now. A Windows saved meanwhile is loaded back as it was."""
+        if self.rec.get("fast_disk_kept"):
+            self.save(fast_disk_kept=None)
+        self.resume_after_restart()
+
+    def kept_through_restart(self, st):
+        """Saved to disk and flushed as the PC shut down (pc_shutting_down),
+        so its install carries on rather than starting again."""
+        fast = self.rec.get("fast_disk")
+        return st == "saved" and bool(fast) and fast != SWITCHED_OFF and self.rec.get("fast_disk_kept") == fast
+
     def pause(self):
         self.save(paused=True)
 
@@ -1108,6 +1162,8 @@ class Setup:
                 log("stopped")
                 return
             except Redo as r:
+                if self.stopped_under(r):
+                    return
                 redone += 1
                 log(f"redoing {r.stage}: {r}")
                 if redone <= REDO_LIMIT:
@@ -1120,6 +1176,8 @@ class Setup:
                 self.fail_with(r)
                 return
             except Problem as p:
+                if self.stopped_under(p):
+                    return
                 log("problem:", p.kind, p.text, f"({p.detail})" if p.detail else "")
                 if p.kind == "download":
                     if not online():
@@ -1139,12 +1197,23 @@ class Setup:
                 self.fail_with(p)
                 return
             except Exception as e:  # noqa: BLE001 (any failure is shown, never swallowed)
+                if self.stopped_under(e):
+                    return
                 log("failed:", repr(e))
                 log_file(traceback.format_exc())
                 if self.recover(self.rec.get("stage") or "media", e):
                     continue
                 self.fail_with(e)
                 return
+
+    def stopped_under(self, e):
+        """A step that failed because the PC's shutdown switched Windows off
+        under it (pc_shutting_down): nothing failed, and setup carries on
+        from it after the restart."""
+        if not self.stop.is_set():
+            return False
+        log("stopped:", repr(e))
+        return True
 
     def stages(self):
         if self.existing():
@@ -1794,7 +1863,9 @@ class Setup:
         self.set_stage("install", "active", 0)
         domain = self.cfg["domain"]
         started = self.rec.get("install_started")
-        if started and not self.rec.get("copied_at") and virsh.state(domain) in ("", "shut off", "saved"):
+        st = virsh.state(domain)
+        if (started and not self.rec.get("copied_at") and st in ("", "shut off", "saved")
+                and not self.kept_through_restart(st)):
             # Stopped before Windows had copied itself (the PC restarted, or
             # this is a try again): the half written disk can't boot and the
             # installer is only asked for on a new install, so start one.
@@ -1925,9 +1996,14 @@ class Setup:
                 and self.rec["fast_disk"] != boot_id() and self.rec.get("install_started")):
             # Fast disk writes sit in this PC's memory for a while; a restart
             # in the middle may have lost some, and a Windows missing writes
-            # fails in ways nobody could explain. Installed again instead.
-            self.save(fast_disk=None)
-            raise Redo("install", "the PC restarted while Windows was installing")
+            # fails in ways nobody could explain. Installed again instead,
+            # unless it was saved with its writes flushed as the PC shut down.
+            if self.kept_through_restart(st):
+                log("carrying on with the install from where Windows was saved as the PC shut down")
+                self.save(fast_disk=boot_id(), fast_disk_kept=None)
+            else:
+                self.save(fast_disk=None, fast_disk_kept=None)
+                raise Redo("install", "the PC restarted while Windows was installing")
         if st in ("running", "paused"):
             return st
         needs = self.needs()

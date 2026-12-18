@@ -475,8 +475,10 @@ class Service:
                     GLib.idle_add(lambda: (self.hold_shutdown(False), False)[1])
             threading.Thread(target=work, name="shutdown", daemon=True).start()
         else:
-            # Shutting down was called off: held again while Windows runs.
+            # Shutting down was called off: held again while Windows runs,
+            # and a setup the shutdown stopped carries on.
             self.refresh()
+            self.setup.shutdown_called_off()
 
     def hold_shutdown(self, on):
         """logind's delay lock while Windows runs: the PC's shutdown waits
@@ -507,8 +509,9 @@ class Service:
         an XPS 13: 104 s). Windows still restarts for its updates, in the
         background (restart_windows). It shuts down cleanly only when a new
         memory limit or a fresh sign-in needs it. A save or shutdown the
-        person chose is let finish first. A setup in progress is left to
-        libvirt-guests, so setup carries on after the restart as it was."""
+        person chose is let finish first. A setup in progress stops and
+        saves Windows itself (Setup.pc_shutting_down), within the same time,
+        and carries on after the restart."""
         if self.state.get("existing"):
             # The person's own Windows is never saved (save_ok): its
             # partition may be changed by Wild OS or by that Windows started
@@ -518,6 +521,7 @@ class Service:
             self.stop_windows(PC_SHUTDOWN_BUDGET)
             return
         if self.setup.thread and self.setup.thread.is_alive():
+            self.setup.pc_shutting_down(PC_SHUTDOWN_BUDGET)
             return
         deadline = time.monotonic() + PC_SHUTDOWN_BUDGET
         while (self.busy_action or self.saving) and time.monotonic() < deadline:
@@ -1689,7 +1693,7 @@ class Service:
         PC."""
         return bool((self.state.get("gpu") or {}).get("devices"))
 
-    def do_save(self):
+    def do_save(self, timeout=300):
         """virsh managedsave. Windows is paused first, so the save writes its
         memory once instead of chasing pages it keeps changing, and nothing
         it does after the decision (an app saving, an update installing)
@@ -1701,7 +1705,7 @@ class Service:
             if virsh.state(self.domain) == "running":
                 virsh.suspend(self.domain)
             self.usb.give_back_for_save()
-            virsh.run("managedsave", self.domain, "--running", timeout=300)
+            virsh.run("managedsave", self.domain, "--running", timeout=timeout)
         finally:
             self.saving = False
 
