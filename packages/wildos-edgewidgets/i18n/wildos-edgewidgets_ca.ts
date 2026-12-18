@@ -281,10 +281,6 @@
             <translation>S'està consultant el dia d'avui</translation>
         </message>
         <message>
-            <source>Nothing on today</source>
-            <translation>Res per avui</translation>
-        </message>
-        <message>
             <source>1 event today</source>
             <translation>1 esdeveniment avui</translation>
         </message>
@@ -695,6 +691,10 @@
         <message>
             <source>Opens in about 30 seconds</source>
             <translation>S'obre en uns 30 segons</translation>
+        </message>
+        <message>
+            <source>Nothing planned today</source>
+            <translation>Res per avui</translation>
         </message>
     </context>
     <context>

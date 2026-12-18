@@ -281,10 +281,6 @@
             <translation>今日の予定を確認しています</translation>
         </message>
         <message>
-            <source>Nothing on today</source>
-            <translation>今日の予定はありません</translation>
-        </message>
-        <message>
             <source>1 event today</source>
             <translation>今日の予定: 1 件</translation>
         </message>
@@ -695,6 +691,10 @@
         <message>
             <source>Opens in about 30 seconds</source>
             <translation>約 30 秒で開きます</translation>
+        </message>
+        <message>
+            <source>Nothing planned today</source>
+            <translation>今日の予定はありません</translation>
         </message>
     </context>
     <context>

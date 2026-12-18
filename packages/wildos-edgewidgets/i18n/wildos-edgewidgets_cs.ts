@@ -281,10 +281,6 @@
             <translation>Kontrola dnešního dne</translation>
         </message>
         <message>
-            <source>Nothing on today</source>
-            <translation>Dnes nic není</translation>
-        </message>
-        <message>
             <source>1 event today</source>
             <translation>1 událost dnes</translation>
         </message>
@@ -695,6 +691,10 @@
         <message>
             <source>Opens in about 30 seconds</source>
             <translation>Otevře se asi za 30 sekund</translation>
+        </message>
+        <message>
+            <source>Nothing planned today</source>
+            <translation>Dnes nic není</translation>
         </message>
     </context>
     <context>

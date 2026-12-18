@@ -281,10 +281,6 @@
             <translation>Bugüne bakılıyor</translation>
         </message>
         <message>
-            <source>Nothing on today</source>
-            <translation>Bugün etkinlik yok</translation>
-        </message>
-        <message>
             <source>1 event today</source>
             <translation>Bugün 1 etkinlik</translation>
         </message>
@@ -695,6 +691,10 @@
         <message>
             <source>Opens in about 30 seconds</source>
             <translation>Yaklaşık 30 saniyede açılır</translation>
+        </message>
+        <message>
+            <source>Nothing planned today</source>
+            <translation>Bugün etkinlik yok</translation>
         </message>
     </context>
     <context>

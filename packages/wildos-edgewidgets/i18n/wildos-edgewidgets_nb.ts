@@ -281,10 +281,6 @@
             <translation>Henter dagens hendelser</translation>
         </message>
         <message>
-            <source>Nothing on today</source>
-            <translation>Ingenting i dag</translation>
-        </message>
-        <message>
             <source>1 event today</source>
             <translation>1 hendelse i dag</translation>
         </message>
@@ -695,6 +691,10 @@
         <message>
             <source>Opens in about 30 seconds</source>
             <translation>Åpnes på omtrent 30 sekunder</translation>
+        </message>
+        <message>
+            <source>Nothing planned today</source>
+            <translation>Ingenting i dag</translation>
         </message>
     </context>
     <context>

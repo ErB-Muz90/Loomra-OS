@@ -281,10 +281,6 @@
             <translation>오늘 일정 확인 중</translation>
         </message>
         <message>
-            <source>Nothing on today</source>
-            <translation>오늘 일정 없음</translation>
-        </message>
-        <message>
             <source>1 event today</source>
             <translation>오늘 일정 1개</translation>
         </message>
@@ -695,6 +691,10 @@
         <message>
             <source>Opens in about 30 seconds</source>
             <translation>약 30초 후 열립니다</translation>
+        </message>
+        <message>
+            <source>Nothing planned today</source>
+            <translation>오늘 일정 없음</translation>
         </message>
     </context>
     <context>

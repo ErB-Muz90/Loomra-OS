@@ -281,10 +281,6 @@
             <translation>正在查看今天的日程</translation>
         </message>
         <message>
-            <source>Nothing on today</source>
-            <translation>今天没有日程</translation>
-        </message>
-        <message>
             <source>1 event today</source>
             <translation>今天有 1 个日程</translation>
         </message>
@@ -695,6 +691,10 @@
         <message>
             <source>Opens in about 30 seconds</source>
             <translation>大约 30 秒后打开</translation>
+        </message>
+        <message>
+            <source>Nothing planned today</source>
+            <translation>今天没有日程</translation>
         </message>
     </context>
     <context>

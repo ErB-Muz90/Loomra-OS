@@ -281,10 +281,6 @@
             <translation>Įkeliami šiandienos įvykiai</translation>
         </message>
         <message>
-            <source>Nothing on today</source>
-            <translation>Šiandien nieko nėra</translation>
-        </message>
-        <message>
             <source>1 event today</source>
             <translation>Šiandien 1 įvykis</translation>
         </message>
@@ -695,6 +691,10 @@
         <message>
             <source>Opens in about 30 seconds</source>
             <translation>Atsidaro per maždaug 30 sekundžių</translation>
+        </message>
+        <message>
+            <source>Nothing planned today</source>
+            <translation>Šiandien nieko nėra</translation>
         </message>
     </context>
     <context>

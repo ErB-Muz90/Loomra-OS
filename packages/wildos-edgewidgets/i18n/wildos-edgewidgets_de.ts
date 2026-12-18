@@ -281,10 +281,6 @@
             <translation>Heute wird geladen</translation>
         </message>
         <message>
-            <source>Nothing on today</source>
-            <translation>Heute keine Termine</translation>
-        </message>
-        <message>
             <source>1 event today</source>
             <translation>1 Termin heute</translation>
         </message>
@@ -695,6 +691,10 @@
         <message>
             <source>Opens in about 30 seconds</source>
             <translation>Öffnet in etwa 30 Sekunden</translation>
+        </message>
+        <message>
+            <source>Nothing planned today</source>
+            <translation>Heute keine Termine</translation>
         </message>
     </context>
     <context>

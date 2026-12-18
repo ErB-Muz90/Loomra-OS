@@ -281,10 +281,6 @@
             <translation>आजचे इव्हेंट्स पाहत आहे</translation>
         </message>
         <message>
-            <source>Nothing on today</source>
-            <translation>आज काहीही नाही</translation>
-        </message>
-        <message>
             <source>1 event today</source>
             <translation>आज 1 इव्हेंट</translation>
         </message>
@@ -695,6 +691,10 @@
         <message>
             <source>Opens in about 30 seconds</source>
             <translation>सुमारे 30 सेकंदांत उघडते</translation>
+        </message>
+        <message>
+            <source>Nothing planned today</source>
+            <translation>आज काहीही नाही</translation>
         </message>
     </context>
     <context>

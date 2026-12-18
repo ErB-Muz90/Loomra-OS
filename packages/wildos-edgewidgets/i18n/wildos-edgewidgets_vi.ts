@@ -281,10 +281,6 @@
             <translation>Đang xem lịch hôm nay</translation>
         </message>
         <message>
-            <source>Nothing on today</source>
-            <translation>Hôm nay không có sự kiện</translation>
-        </message>
-        <message>
             <source>1 event today</source>
             <translation>1 sự kiện hôm nay</translation>
         </message>
@@ -695,6 +691,10 @@
         <message>
             <source>Opens in about 30 seconds</source>
             <translation>Mở trong khoảng 30 giây</translation>
+        </message>
+        <message>
+            <source>Nothing planned today</source>
+            <translation>Hôm nay không có sự kiện</translation>
         </message>
     </context>
     <context>

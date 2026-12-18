@@ -281,10 +281,6 @@
             <translation>Chargement de la journée</translation>
         </message>
         <message>
-            <source>Nothing on today</source>
-            <translation>Rien de prévu aujourd'hui</translation>
-        </message>
-        <message>
             <source>1 event today</source>
             <translation>1 événement aujourd'hui</translation>
         </message>
@@ -695,6 +691,10 @@
         <message>
             <source>Opens in about 30 seconds</source>
             <translation>S'ouvre en 30 secondes environ</translation>
+        </message>
+        <message>
+            <source>Nothing planned today</source>
+            <translation>Rien de prévu aujourd'hui</translation>
         </message>
     </context>
     <context>

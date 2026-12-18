@@ -281,10 +281,6 @@
             <translation>Έλεγχος της σημερινής ημέρας</translation>
         </message>
         <message>
-            <source>Nothing on today</source>
-            <translation>Τίποτα για σήμερα</translation>
-        </message>
-        <message>
             <source>1 event today</source>
             <translation>1 συμβάν σήμερα</translation>
         </message>
@@ -695,6 +691,10 @@
         <message>
             <source>Opens in about 30 seconds</source>
             <translation>Ανοίγει σε περίπου 30 δευτερόλεπτα</translation>
+        </message>
+        <message>
+            <source>Nothing planned today</source>
+            <translation>Τίποτα για σήμερα</translation>
         </message>
     </context>
     <context>

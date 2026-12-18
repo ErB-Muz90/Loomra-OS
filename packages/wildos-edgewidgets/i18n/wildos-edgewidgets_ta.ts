@@ -281,10 +281,6 @@
             <translation>இன்றைய நிகழ்வுகளைப் பார்க்கிறது</translation>
         </message>
         <message>
-            <source>Nothing on today</source>
-            <translation>இன்று எதுவும் இல்லை</translation>
-        </message>
-        <message>
             <source>1 event today</source>
             <translation>இன்று 1 நிகழ்வு</translation>
         </message>
@@ -695,6 +691,10 @@
         <message>
             <source>Opens in about 30 seconds</source>
             <translation>சுமார் 30 வினாடிகளில் திறக்கும்</translation>
+        </message>
+        <message>
+            <source>Nothing planned today</source>
+            <translation>இன்று எதுவும் இல்லை</translation>
         </message>
     </context>
     <context>

@@ -281,10 +281,6 @@
             <translation>جارٍ التحقق من اليوم</translation>
         </message>
         <message>
-            <source>Nothing on today</source>
-            <translation>لا شيء اليوم</translation>
-        </message>
-        <message>
             <source>1 event today</source>
             <translation>حدث واحد اليوم</translation>
         </message>
@@ -695,6 +691,10 @@
         <message>
             <source>Opens in about 30 seconds</source>
             <translation>يفتح خلال 30 ثانية تقريبًا</translation>
+        </message>
+        <message>
+            <source>Nothing planned today</source>
+            <translation>لا شيء اليوم</translation>
         </message>
     </context>
     <context>

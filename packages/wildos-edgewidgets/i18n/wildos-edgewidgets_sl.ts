@@ -281,10 +281,6 @@
             <translation>Preverjanje današnjega dne</translation>
         </message>
         <message>
-            <source>Nothing on today</source>
-            <translation>Danes ni ničesar</translation>
-        </message>
-        <message>
             <source>1 event today</source>
             <translation>1 dogodek danes</translation>
         </message>
@@ -695,6 +691,10 @@
         <message>
             <source>Opens in about 30 seconds</source>
             <translation>Odpre se v približno 30 sekundah</translation>
+        </message>
+        <message>
+            <source>Nothing planned today</source>
+            <translation>Danes ni ničesar</translation>
         </message>
     </context>
     <context>

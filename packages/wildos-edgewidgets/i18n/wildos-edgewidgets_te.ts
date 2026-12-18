@@ -281,10 +281,6 @@
             <translation>ఈ రోజు ఈవెంట్‌లను చూస్తోంది</translation>
         </message>
         <message>
-            <source>Nothing on today</source>
-            <translation>ఈ రోజు ఏమీ లేదు</translation>
-        </message>
-        <message>
             <source>1 event today</source>
             <translation>ఈ రోజు 1 ఈవెంట్</translation>
         </message>
@@ -695,6 +691,10 @@
         <message>
             <source>Opens in about 30 seconds</source>
             <translation>సుమారు 30 సెకన్లలో తెరుచుకుంటుంది</translation>
+        </message>
+        <message>
+            <source>Nothing planned today</source>
+            <translation>ఈ రోజు ఏమీ లేదు</translation>
         </message>
     </context>
     <context>

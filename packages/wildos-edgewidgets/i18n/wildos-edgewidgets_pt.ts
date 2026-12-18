@@ -281,10 +281,6 @@
             <translation>A consultar o dia de hoje</translation>
         </message>
         <message>
-            <source>Nothing on today</source>
-            <translation>Nada agendado para hoje</translation>
-        </message>
-        <message>
             <source>1 event today</source>
             <translation>1 evento hoje</translation>
         </message>
@@ -695,6 +691,10 @@
         <message>
             <source>Opens in about 30 seconds</source>
             <translation>Abre em cerca de 30 segundos</translation>
+        </message>
+        <message>
+            <source>Nothing planned today</source>
+            <translation>Nada agendado para hoje</translation>
         </message>
     </context>
     <context>

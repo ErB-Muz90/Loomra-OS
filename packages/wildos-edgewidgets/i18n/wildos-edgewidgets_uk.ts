@@ -281,10 +281,6 @@
             <translation>Перевірка подій на сьогодні</translation>
         </message>
         <message>
-            <source>Nothing on today</source>
-            <translation>Сьогодні нічого немає</translation>
-        </message>
-        <message>
             <source>1 event today</source>
             <translation>1 подія сьогодні</translation>
         </message>
@@ -695,6 +691,10 @@
         <message>
             <source>Opens in about 30 seconds</source>
             <translation>Відкриється приблизно за 30 секунд</translation>
+        </message>
+        <message>
+            <source>Nothing planned today</source>
+            <translation>Сьогодні нічого немає</translation>
         </message>
     </context>
     <context>

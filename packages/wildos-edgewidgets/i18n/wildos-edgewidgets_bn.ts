@@ -281,10 +281,6 @@
             <translation>আজকের ইভেন্ট দেখা হচ্ছে</translation>
         </message>
         <message>
-            <source>Nothing on today</source>
-            <translation>আজ কিছু নেই</translation>
-        </message>
-        <message>
             <source>1 event today</source>
             <translation>আজ 1টি ইভেন্ট</translation>
         </message>
@@ -695,6 +691,10 @@
         <message>
             <source>Opens in about 30 seconds</source>
             <translation>প্রায় 30 সেকেন্ডে খোলে</translation>
+        </message>
+        <message>
+            <source>Nothing planned today</source>
+            <translation>আজ কিছু নেই</translation>
         </message>
     </context>
     <context>

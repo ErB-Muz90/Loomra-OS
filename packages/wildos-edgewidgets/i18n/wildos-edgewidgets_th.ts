@@ -281,10 +281,6 @@
             <translation>กำลังดูกำหนดการวันนี้</translation>
         </message>
         <message>
-            <source>Nothing on today</source>
-            <translation>วันนี้ไม่มีกิจกรรม</translation>
-        </message>
-        <message>
             <source>1 event today</source>
             <translation>วันนี้มี 1 กิจกรรม</translation>
         </message>
@@ -695,6 +691,10 @@
         <message>
             <source>Opens in about 30 seconds</source>
             <translation>เปิดภายในประมาณ 30 วินาที</translation>
+        </message>
+        <message>
+            <source>Nothing planned today</source>
+            <translation>วันนี้ไม่มีกิจกรรม</translation>
         </message>
     </context>
     <context>

@@ -281,10 +281,6 @@
             <translation>Проверка событий на сегодня</translation>
         </message>
         <message>
-            <source>Nothing on today</source>
-            <translation>Сегодня ничего нет</translation>
-        </message>
-        <message>
             <source>1 event today</source>
             <translation>1 событие сегодня</translation>
         </message>
@@ -695,6 +691,10 @@
         <message>
             <source>Opens in about 30 seconds</source>
             <translation>Откроется примерно через 30 секунд</translation>
+        </message>
+        <message>
+            <source>Nothing planned today</source>
+            <translation>Сегодня ничего нет</translation>
         </message>
     </context>
     <context>

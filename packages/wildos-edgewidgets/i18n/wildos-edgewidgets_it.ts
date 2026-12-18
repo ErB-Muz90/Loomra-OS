@@ -281,10 +281,6 @@
             <translation>Controllo di oggi</translation>
         </message>
         <message>
-            <source>Nothing on today</source>
-            <translation>Niente in programma oggi</translation>
-        </message>
-        <message>
             <source>1 event today</source>
             <translation>1 evento oggi</translation>
         </message>
@@ -695,6 +691,10 @@
         <message>
             <source>Opens in about 30 seconds</source>
             <translation>Si apre in circa 30 secondi</translation>
+        </message>
+        <message>
+            <source>Nothing planned today</source>
+            <translation>Niente in programma oggi</translation>
         </message>
     </context>
     <context>

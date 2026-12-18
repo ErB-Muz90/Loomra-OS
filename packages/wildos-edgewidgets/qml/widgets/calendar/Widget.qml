@@ -44,7 +44,7 @@ EdgeWidget {
     readonly property int count: events.events.length
     readonly property var shown: events.events.slice(0, most)
     readonly property string countText: !events.ready ? qsTr("Looking at today")
-        : count === 0 ? qsTr("Nothing on today")
+        : count === 0 ? qsTr("Nothing planned today")
         : count === 1 ? qsTr("1 event today") : qsTr("%1 events today").arg(count)
 
     MouseArea {

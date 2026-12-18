@@ -281,10 +281,6 @@
             <translation>Учитавање данашњих догађаја</translation>
         </message>
         <message>
-            <source>Nothing on today</source>
-            <translation>Данас нема ничега</translation>
-        </message>
-        <message>
             <source>1 event today</source>
             <translation>1 догађај данас</translation>
         </message>
@@ -695,6 +691,10 @@
         <message>
             <source>Opens in about 30 seconds</source>
             <translation>Отвара се за око 30 секунди</translation>
+        </message>
+        <message>
+            <source>Nothing planned today</source>
+            <translation>Данас нема ничега</translation>
         </message>
     </context>
     <context>

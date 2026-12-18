@@ -281,10 +281,6 @@
             <translation>Notiek šodienas notikumu ielāde</translation>
         </message>
         <message>
-            <source>Nothing on today</source>
-            <translation>Šodien nekā nav</translation>
-        </message>
-        <message>
             <source>1 event today</source>
             <translation>Šodien 1 notikums</translation>
         </message>
@@ -695,6 +691,10 @@
         <message>
             <source>Opens in about 30 seconds</source>
             <translation>Atveras apmēram 30 sekundēs</translation>
+        </message>
+        <message>
+            <source>Nothing planned today</source>
+            <translation>Šodien nekā nav</translation>
         </message>
     </context>
     <context>

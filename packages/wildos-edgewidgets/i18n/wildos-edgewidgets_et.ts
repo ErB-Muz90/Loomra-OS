@@ -281,10 +281,6 @@
             <translation>Tänaste sündmuste laadimine</translation>
         </message>
         <message>
-            <source>Nothing on today</source>
-            <translation>Täna pole midagi</translation>
-        </message>
-        <message>
             <source>1 event today</source>
             <translation>Täna 1 sündmus</translation>
         </message>
@@ -695,6 +691,10 @@
         <message>
             <source>Opens in about 30 seconds</source>
             <translation>Avaneb umbes 30 sekundiga</translation>
+        </message>
+        <message>
+            <source>Nothing planned today</source>
+            <translation>Täna pole midagi</translation>
         </message>
     </context>
     <context>

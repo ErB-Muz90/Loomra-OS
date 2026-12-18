@@ -281,10 +281,6 @@
             <translation>正在查看今天的行程</translation>
         </message>
         <message>
-            <source>Nothing on today</source>
-            <translation>今天沒有行程</translation>
-        </message>
-        <message>
             <source>1 event today</source>
             <translation>今天有 1 個行程</translation>
         </message>
@@ -695,6 +691,10 @@
         <message>
             <source>Opens in about 30 seconds</source>
             <translation>約 30 秒後開啟</translation>
+        </message>
+        <message>
+            <source>Nothing planned today</source>
+            <translation>今天沒有行程</translation>
         </message>
     </context>
     <context>

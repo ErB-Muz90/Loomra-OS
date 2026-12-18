@@ -281,10 +281,6 @@
             <translation>Se verifică ziua de azi</translation>
         </message>
         <message>
-            <source>Nothing on today</source>
-            <translation>Nimic programat azi</translation>
-        </message>
-        <message>
             <source>1 event today</source>
             <translation>1 eveniment azi</translation>
         </message>
@@ -695,6 +691,10 @@
         <message>
             <source>Opens in about 30 seconds</source>
             <translation>Se deschide în aproximativ 30 de secunde</translation>
+        </message>
+        <message>
+            <source>Nothing planned today</source>
+            <translation>Nimic programat azi</translation>
         </message>
     </context>
     <context>

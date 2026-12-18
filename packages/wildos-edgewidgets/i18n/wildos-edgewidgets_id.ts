@@ -281,10 +281,6 @@
             <translation>Memeriksa jadwal hari ini</translation>
         </message>
         <message>
-            <source>Nothing on today</source>
-            <translation>Tidak ada acara hari ini</translation>
-        </message>
-        <message>
             <source>1 event today</source>
             <translation>1 acara hari ini</translation>
         </message>
@@ -695,6 +691,10 @@
         <message>
             <source>Opens in about 30 seconds</source>
             <translation>Terbuka dalam sekitar 30 detik</translation>
+        </message>
+        <message>
+            <source>Nothing planned today</source>
+            <translation>Tidak ada acara hari ini</translation>
         </message>
     </context>
     <context>

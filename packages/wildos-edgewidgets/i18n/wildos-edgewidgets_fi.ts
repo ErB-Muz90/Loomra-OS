@@ -281,10 +281,6 @@
             <translation>Haetaan tämän päivän tapahtumia</translation>
         </message>
         <message>
-            <source>Nothing on today</source>
-            <translation>Ei mitään tänään</translation>
-        </message>
-        <message>
             <source>1 event today</source>
             <translation>1 tapahtuma tänään</translation>
         </message>
@@ -695,6 +691,10 @@
         <message>
             <source>Opens in about 30 seconds</source>
             <translation>Avautuu noin 30 sekunnissa</translation>
+        </message>
+        <message>
+            <source>Nothing planned today</source>
+            <translation>Ei mitään tänään</translation>
         </message>
     </context>
     <context>

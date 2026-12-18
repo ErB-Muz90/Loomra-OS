@@ -281,10 +281,6 @@
             <translation>Tinitingnan ang araw na ito</translation>
         </message>
         <message>
-            <source>Nothing on today</source>
-            <translation>Walang nakaiskedyul ngayon</translation>
-        </message>
-        <message>
             <source>1 event today</source>
             <translation>1 event ngayon</translation>
         </message>
@@ -695,6 +691,10 @@
         <message>
             <source>Opens in about 30 seconds</source>
             <translation>Bubukas sa loob ng mga 30 segundo</translation>
+        </message>
+        <message>
+            <source>Nothing planned today</source>
+            <translation>Walang nakaiskedyul ngayon</translation>
         </message>
     </context>
     <context>

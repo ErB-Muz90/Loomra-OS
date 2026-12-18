@@ -281,10 +281,6 @@
             <translation>Vandaag bekijken</translation>
         </message>
         <message>
-            <source>Nothing on today</source>
-            <translation>Niets gepland vandaag</translation>
-        </message>
-        <message>
             <source>1 event today</source>
             <translation>1 afspraak vandaag</translation>
         </message>
@@ -695,6 +691,10 @@
         <message>
             <source>Opens in about 30 seconds</source>
             <translation>Opent in ongeveer 30 seconden</translation>
+        </message>
+        <message>
+            <source>Nothing planned today</source>
+            <translation>Niets gepland vandaag</translation>
         </message>
     </context>
     <context>
