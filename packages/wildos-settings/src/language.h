@@ -28,6 +28,13 @@ class Language : public QObject
     // { LC_NUMERIC: "de_DE.UTF-8", LC_TIME: "" ... }, the formats chosen on
     // their own in More format options; empty follows the regional format.
     Q_PROPERTY(QVariantMap overrides READ overrides NOTIFY changed)
+    // The regional format follows the display language ("Same as display
+    // language", as Windows recommends the one matching it): what a new
+    // account starts with, and anyone who never picked a format.
+    Q_PROPERTY(bool followsLanguage READ followsLanguage NOTIFY changed)
+    // The format the display language goes with, "fr_FR.UTF-8" for French,
+    // empty when this computer has none for it.
+    Q_PROPERTY(QString languageFormat READ languageFormat NOTIFY changed)
     // KFormat's BinaryUnitDialect: 0 KiB (1,024 bytes), 1 KB (1,024 bytes),
     // 2 kB (1,000 bytes).
     Q_PROPERTY(int fileSizeUnits READ fileSizeUnits NOTIFY changed)
@@ -41,6 +48,11 @@ public:
     bool busy() const { return m_busy; }
     bool detailed() const { return m_detailed; }
     QVariantMap overrides() const { return m_overrides; }
+    bool followsLanguage() const { return m_followsLanguage; }
+    QString languageFormat() const { return formatForLanguage(m_language); }
+
+    // "fr" is French as written in France, "pt_BR" Brazilian Portuguese.
+    static QString formatForLanguage(const QString &code);
     int fileSizeUnits() const { return m_fileSizeUnits; }
 
     // [{ value: "de", text: "Deutsch (Deutschland)", english: "German" }],
@@ -53,6 +65,8 @@ public:
     Q_INVOKABLE QVariantMap examples(const QString &format) const;
     Q_INVOKABLE void setLanguage(const QString &code);
     Q_INVOKABLE void setFormat(const QString &locale);
+    // Back to "Same as display language".
+    Q_INVOKABLE void followLanguage();
     // How one part of a format looks: "1,234.56" for LC_NUMERIC, "A4" for
     // LC_PAPER.
     Q_INVOKABLE QString example(const QString &category, const QString &locale) const;
@@ -70,6 +84,10 @@ Q_SIGNALS:
 private:
     void read();
     void publishFormats();
+    // Writes format as the regional format; the parts chosen on their own
+    // stay when keepOwnParts, as when the display language moves the
+    // format it follows.
+    void writeFormat(const QString &format, bool follows, bool keepOwnParts);
     void ensure(const QStringList &locales, const std::function<void()> &then);
 
     QString m_language;
@@ -83,4 +101,5 @@ private:
     // Every part is written out as the regional format.
     bool m_complete = false;
     bool m_busy = false;
+    bool m_followsLanguage = false;
 };

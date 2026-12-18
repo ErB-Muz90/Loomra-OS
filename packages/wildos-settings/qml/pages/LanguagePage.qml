@@ -11,6 +11,11 @@ PageScroll {
 
     readonly property var languages: Language.languages()
     readonly property var formats: Language.formats()
+    // "Same as display language" first, as Windows offers the format that
+    // matches its display language; it says which format that is.
+    readonly property string languageFormatName: formats.find(o => o.value === Language.languageFormat)?.text ?? ""
+    readonly property var formatChoices: (Language.languageFormat.length > 0
+        ? [{ value: "follow", text: qsTr("Same as display language (%1)").arg(languageFormatName) }] : []).concat(formats)
     readonly property var example: Language.examples(Language.format)
 
     // Typing to pick in a closed list chooses at every letter; only the
@@ -20,7 +25,7 @@ PageScroll {
         id: formatTimer
         property string choice
         interval: 700
-        onTriggered: Language.setFormat(choice)
+        onTriggered: choice === "follow" ? Language.followLanguage() : Language.setFormat(choice)
     }
 
     Connections {
@@ -107,8 +112,8 @@ PageScroll {
                         anchors.verticalCenter: parent.verticalCenter
                         Accessible.name: qsTr("Regional format")
                         enabled: !Language.busy
-                        model: page.formats
-                        readonly property string choice: Language.format
+                        model: page.formatChoices
+                        readonly property string choice: Language.followsLanguage && Language.languageFormat.length > 0 ? "follow" : Language.format
                         currentIndex: model.findIndex(o => o.value === choice)
                         displayText: currentIndex >= 0 ? currentText : choice
                         onActivated: index => {

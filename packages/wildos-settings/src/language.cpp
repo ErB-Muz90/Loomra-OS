@@ -152,9 +152,14 @@ void Language::read()
         m_language = m_sessionLanguage;
     }
     m_format = canonical(formats.readEntry("LANG", QString()));
+    const bool picked = !m_format.isEmpty();
     if (m_format.isEmpty()) {
         m_format = m_sessionFormat;
     }
+    // Someone who never picked a format here follows the display language,
+    // unless first-run setup was given formats of their own.
+    m_followsLanguage = formats.hasKey("WildOSFollowLanguage") ? formats.readEntry("WildOSFollowLanguage", false)
+                                                               : !picked && m_format == formatForLanguage(m_language);
 
     // The installer writes every LC_ variable into /etc/default/locale, and
     // the sign-in passes them to the session, where each one outranks LANG.
@@ -394,7 +399,37 @@ void Language::setLanguage(const QString &code)
     const QString list = code == fallbackLanguage ? QStringLiteral("en_GB:en") : code + QStringLiteral(":en_GB:en");
     translations.writeEntry("LANGUAGE", list, KConfig::Notify);
     config->sync();
+    const bool follows = m_followsLanguage;
     read();
+    const QString format = formatForLanguage(code);
+    if (follows && !format.isEmpty() && format != m_format && !m_busy) {
+        writeFormat(format, true, true);
+    }
+}
+
+QString Language::formatForLanguage(const QString &code)
+{
+    if (code.isEmpty()) {
+        return {};
+    }
+    const QString name = code.contains(QLatin1Char('_')) ? code : QLocale(code).name();
+    const QString format = canonical(name);
+    static const QStringList known = supported();
+    for (const QString &entry : known) {
+        if (canonical(entry) == format) {
+            return format;
+        }
+    }
+    return {};
+}
+
+void Language::followLanguage()
+{
+    const QString format = formatForLanguage(m_language);
+    if (format.isEmpty() || m_busy) {
+        return;
+    }
+    writeFormat(format, true, false);
 }
 
 void Language::setFormat(const QString &locale)
@@ -402,18 +437,28 @@ void Language::setFormat(const QString &locale)
     const QString chosen = canonical(locale);
     // Choosing the same format again is how the page puts every part back
     // to it, so it only does nothing when they all follow it already.
-    if (chosen.isEmpty() || (chosen == m_format && m_complete) || m_busy) {
+    if (chosen.isEmpty() || (chosen == m_format && m_complete && !m_followsLanguage) || m_busy) {
         return;
     }
-    ensure({chosen}, [this, chosen] {
+    writeFormat(chosen, false, false);
+}
+
+void Language::writeFormat(const QString &format, bool follows, bool keepOwnParts)
+{
+    const QString before = m_format;
+    ensure({format}, [this, format, follows, keepOwnParts, before] {
         auto config = KSharedConfig::openConfig(QStringLiteral("plasma-localerc"), KConfig::NoGlobals);
         KConfigGroup formats(config, QStringLiteral("Formats"));
-        formats.writeEntry("LANG", chosen, KConfig::Notify);
+        formats.writeEntry("LANG", format, KConfig::Notify);
+        formats.writeEntry("WildOSFollowLanguage", follows, KConfig::Notify);
         // Every part is written out, not left to follow LANG: the LC_
         // variables the installer set (and wildos.sh's LC_TIME for US
         // English) outrank LANG, so only a value written here replaces them.
         for (const QString &key : categories) {
-            formats.writeEntry(key, chosen, KConfig::Notify);
+            const QString current = canonical(formats.readEntry(key, QString()));
+            if (!keepOwnParts || current.isEmpty() || current == before) {
+                formats.writeEntry(key, format, KConfig::Notify);
+            }
         }
         config->sync();
         Clock::followInGtk();

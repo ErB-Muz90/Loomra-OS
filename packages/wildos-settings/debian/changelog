@@ -10,6 +10,11 @@ wildos-settings (0.1.254) trixie; urgency=medium
     show as the regional format, not as five separate choices, and a
     Brazilian Portuguese or Chinese session without LANGUAGE is named
     as such instead of plain Portuguese or Chinese.
+  * Regional format: Same as display language, the first choice, as
+    Windows offers the format matching its display language. It is what
+    new accounts and anyone who never picked a format start with, and
+    while it is chosen a new display language brings its format with it;
+    parts chosen on their own in More format options stay as they are.
 
  -- Wild OS Developers <dev@wildos.io>  Fri, 18 Dec 2026 14:58:21 +0000
 
