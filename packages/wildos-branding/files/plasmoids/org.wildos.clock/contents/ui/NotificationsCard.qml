@@ -22,7 +22,10 @@ ColumnLayout {
     property real now: Date.now()
 
     readonly property var history: clock.history
-    readonly property bool empty: history.count === 0
+    // Counted on the sorted copy: Plasma's model does not always announce
+    // its count changing, and after Clear all the card stayed on "You're
+    // all caught up" with a new notification behind it.
+    readonly property bool empty: newestFirst.count === 0
 
     // Newest at the top. Plasma's model keeps arrival order here, so the
     // card sorts by the time each notification was sent.
@@ -78,13 +81,29 @@ ColumnLayout {
         onTriggered: card.regroup()
     }
 
-    Component.onCompleted: regroup()
+    Component.onCompleted: {
+        regroup();
+        Qt.callLater(() => card.ready = true);
+    }
+
+    // When each notification was first listed, by id. A notification from
+    // an app that moves to the top has its group made again by regroup a
+    // moment after it arrived; its row starts its arrival over then, and
+    // rows made again later do not play it at all.
+    property var seen: ({})
+    property bool ready: false
+
+    function arrived(id: int): bool {
+        if (seen[id] === undefined) {
+            seen[id] = ready ? Date.now() : 0;
+        }
+        return Date.now() - seen[id] < 150;
+    }
 
     // Clear all, as on Windows: the notifications slide away one after
-    // another from the top, then the list is emptied. Running jobs stay.
-    // The rows do not close up one by one: the card is a window of its own,
-    // and resizing and moving it on every frame of every row made it judder,
-    // so it changes size once, when the list empties.
+    // another from the top, then the list is emptied and the card eases
+    // down to the empty state in one movement. Running jobs stay, and with
+    // any left the rows that went close up instead.
     property bool clearing: false
 
     function clearAnimated(): void {
@@ -107,7 +126,8 @@ ColumnLayout {
         }
         clearing = true;
         let left = leaving.length;
-        leaving.forEach((entry, i) => entry.leave(Math.min(i, 8) * 30, false, () => {
+        const emptying = leaving.length === history.count;
+        leaving.forEach((entry, i) => entry.leave(Math.min(i, 8) * 30, !emptying, () => {
             if (--left === 0) {
                 card.clock.clearAll();
                 card.clearing = false;
@@ -293,255 +313,312 @@ ColumnLayout {
         }
     }
 
-    Flickable {
-        id: scroller
+    // The list, or the empty state in its place. Swapping one for the other
+    // (Clear all, the last notification closed, the first one arriving)
+    // would change the card's size at once; instead the body eases from the
+    // old height to the new, and the card's window follows it. The new height
+    // is followed as it settles, since the list regroups a moment after a
+    // notification arrives.
+    Item {
+        id: body
         Layout.fillWidth: true
-        Layout.preferredHeight: Math.min(column.implicitHeight, Math.max(120, card.maxHeight - 30))
-        visible: !card.empty
-        contentHeight: column.implicitHeight
-        // Only clipped when it scrolls, so focus rings drawn just outside the
-        // cards are not cut off.
-        clip: contentHeight > height
-        boundsBehavior: Flickable.StopAtBounds
-        interactive: contentHeight > height
-        T.ScrollBar.vertical: UI.ScrollBar {}
+        Layout.preferredHeight: swap.running ? from + (natural - from) * progress : natural
+        clip: swap.running
 
-        Column {
-            id: column
-            width: scroller.width
-            spacing: 14
+        readonly property real natural: card.empty
+            ? emptyState.y + emptyState.implicitHeight + 2
+            : scroller.natural
+        property real from: 0
+        property real progress: 1
 
-            Repeater {
-                id: groups
-                model: card.apps
+        NumberAnimation {
+            id: swap
+            target: body
+            property: "progress"
+            from: 0
+            to: 1
+            duration: UI.Style.motionNormal
+            easing: UI.Style.easeOut
+        }
 
-                Column {
-                    id: group
+        Connections {
+            target: card
+            function onEmptyChanged() {
+                if (!card.clock.expanded) {
+                    return;
+                }
+                body.from = body.height;
+                swap.restart();
+            }
+        }
 
-                    required property string modelData
-                    property alias items: items
+        Flickable {
+            id: scroller
+            readonly property real natural: Math.min(column.implicitHeight, Math.max(120, card.maxHeight - 30))
+            width: body.width
+            height: natural
+            visible: !card.empty
+            contentHeight: column.implicitHeight
+            // Only clipped when it scrolls, so focus rings drawn just outside the
+            // cards are not cut off.
+            clip: contentHeight > height
+            boundsBehavior: Flickable.StopAtBounds
+            interactive: contentHeight > height
+            T.ScrollBar.vertical: UI.ScrollBar {}
 
-                    width: column.width
-                    spacing: 10
+            Column {
+                id: column
+                width: scroller.width
+                spacing: 14
 
-                    KItemModels.KSortFilterProxyModel {
-                        id: ofApp
-                        sourceModel: newestFirst
-                        filterRowCallback: (row, parent) => card.appAt(newestFirst.index(row, 0, parent)) === group.modelData
-                    }
+                Repeater {
+                    id: groups
+                    model: card.apps
 
-                    Row {
-                        x: 4
-                        height: 14
-                        spacing: 8
-                        visible: group.modelData.length > 0 && items.count > 0
-                        opacity: card.clearing ? 0 : 1
-                        Behavior on opacity { NumberAnimation { duration: UI.Style.motionNormal; easing.type: UI.Style.easeExit } }
+                    Column {
+                        id: group
 
-                        Kirigami.Icon {
-                            anchors.verticalCenter: parent.verticalCenter
-                            width: 16
-                            height: 16
-                            visible: source !== ""
-                            source: items.count > 0 && items.itemAt(0) ? String(items.itemAt(0).n?.applicationIconName || "") : ""
-                            roundToIconSize: false
+                        required property string modelData
+                        property alias items: items
+
+                        width: column.width
+                        spacing: 10
+
+                        KItemModels.KSortFilterProxyModel {
+                            id: ofApp
+                            sourceModel: newestFirst
+                            filterRowCallback: (row, parent) => card.appAt(newestFirst.index(row, 0, parent)) === group.modelData
                         }
 
-                        UI.Label {
-                            anchors.verticalCenter: parent.verticalCenter
-                            width: Math.min(implicitWidth, group.width - 40)
-                            text: group.modelData
-                            size: 12
-                            font.weight: UI.Style.weightSemiBold
-                            color: UI.Style.inkMuted
-                            Accessible.role: Accessible.Heading
+                        Row {
+                            x: 4
+                            height: 14
+                            spacing: 8
+                            visible: group.modelData.length > 0 && items.count > 0
+                            opacity: card.clearing ? 0 : 1
+                            Behavior on opacity { NumberAnimation { duration: UI.Style.motionNormal; easing.type: UI.Style.easeExit } }
+
+                            Kirigami.Icon {
+                                anchors.verticalCenter: parent.verticalCenter
+                                width: 16
+                                height: 16
+                                visible: source !== ""
+                                source: items.count > 0 && items.itemAt(0) ? String(items.itemAt(0).n?.applicationIconName || "") : ""
+                                roundToIconSize: false
+                            }
+
+                            UI.Label {
+                                anchors.verticalCenter: parent.verticalCenter
+                                width: Math.min(implicitWidth, group.width - 40)
+                                text: group.modelData
+                                size: 12
+                                font.weight: UI.Style.weightSemiBold
+                                color: UI.Style.inkMuted
+                                Accessible.role: Accessible.Heading
+                            }
                         }
-                    }
 
-                    Repeater {
-                        id: items
-                        model: ofApp
+                        Repeater {
+                            id: items
+                            model: ofApp
 
-                        NotificationItem {
-                            id: entry
+                            NotificationItem {
+                                id: entry
 
-                            required property var model
-                            required property int index
+                                required property var model
+                                required property int index
 
-                            width: group.width
-                            notification: model
-                            now: card.now
-                            function sourceIndex(): var {
-                                return newestFirst.mapToSource(ofApp.mapToSource(ofApp.index(index, 0)));
-                            }
-
-                            onDefaultActionInvoked: card.clock.invokeDefault(card.history, sourceIndex(), !!model.resident)
-                            onActionInvoked: name => card.clock.invokeAction(card.history, sourceIndex(), name, !!model.resident)
-                            onCloseRequested: leave(0, true, () => card.clock.closeNotification(card.history, entry.sourceIndex()))
-
-                            // Leaving, as on Windows: it slides off to the
-                            // right as it fades, then the gap closes up.
-                            // Removed from the model only once it is gone,
-                            // and kept hidden until the model lets it go, so
-                            // it never flashes back in between.
-                            property real collapse: 1
-                            property bool leaving: false
-                            height: implicitHeight * collapse
-                            clip: leaving
-                            transform: Translate { id: slide }
-
-                            function leave(delay: int, closeUp: bool, done: var): void {
-                                if (leaving) {
-                                    return;
+                                width: group.width
+                                notification: model
+                                now: card.now
+                                function sourceIndex(): var {
+                                    return newestFirst.mapToSource(ofApp.mapToSource(ofApp.index(index, 0)));
                                 }
-                                leaving = true;
-                                leaveAnim.delay = delay;
-                                leaveAnim.closeUp = closeUp;
-                                leaveAnim.done = done;
-                                leaveAnim.start();
-                            }
 
-                            // A notification that stays (a running job, or one
-                            // the app keeps) comes back into place.
-                            function settle(): void {
-                                leaveAnim.stop();
-                                stayed.stop();
-                                leaving = false;
-                                slide.x = 0;
-                                opacity = 1;
-                                collapse = 1;
-                            }
+                                onDefaultActionInvoked: card.clock.invokeDefault(card.history, sourceIndex(), !!model.resident)
+                                onActionInvoked: name => card.clock.invokeAction(card.history, sourceIndex(), name, !!model.resident)
+                                // The last one does not close up first: the card eases
+                                // straight from it to the empty state.
+                                onCloseRequested: leave(0, card.history.count > 1, () => card.clock.closeNotification(card.history, entry.sourceIndex()))
 
-                            SequentialAnimation {
-                                id: leaveAnim
-                                property int delay: 0
-                                property var done: null
-                                property bool closeUp: true
-                                PauseAnimation { duration: leaveAnim.delay }
-                                ParallelAnimation {
-                                    NumberAnimation { target: slide; property: "x"; to: entry.width * 0.5; duration: UI.Style.motionNormal; easing.type: UI.Style.easeExit }
-                                    NumberAnimation { target: entry; property: "opacity"; to: 0; duration: UI.Style.motionNormal; easing.type: UI.Style.easeExit }
-                                }
-                                NumberAnimation { target: entry; property: "collapse"; to: leaveAnim.closeUp ? 0 : 1; duration: leaveAnim.closeUp ? UI.Style.motionFast : 0; easing: UI.Style.easeOut }
-                                ScriptAction {
-                                    script: {
-                                        const done = leaveAnim.done;
-                                        leaveAnim.done = null;
-                                        if (done) {
-                                            done();
-                                        }
-                                        stayed.restart();
+                                // Leaving, as on Windows: it slides off to the
+                                // right as it fades, then the gap closes up.
+                                // Removed from the model only once it is gone,
+                                // and kept hidden until the model lets it go, so
+                                // it never flashes back in between.
+                                property real collapse: 1
+                                property bool leaving: false
+                                height: implicitHeight * collapse
+                                clip: leaving || enterAnim.running
+                                transform: Translate { id: slide }
+
+                                // Arriving while the card is open, it opens up
+                                // its place, slides in from the right and fades
+                                // in, and the card grows with it. The first one
+                                // into an empty card comes with the card's own
+                                // change of size instead.
+                                Component.onCompleted: {
+                                    if (card.arrived(Number(model.notificationId)) && card.clock.expanded && !swap.running) {
+                                        enterAnim.start();
                                     }
                                 }
-                            }
 
-                            // Still here well after it was closed: the app
-                            // keeps it (a running job, a resident one), so it
-                            // comes back.
-                            Timer {
-                                id: stayed
-                                interval: 1500
-                                onTriggered: if (entry.leaving) entry.settle()
+                                ParallelAnimation {
+                                    id: enterAnim
+                                    NumberAnimation { target: entry; property: "collapse"; from: 0; to: 1; duration: UI.Style.motionNormal; easing: UI.Style.easeOut }
+                                    NumberAnimation { target: entry; property: "opacity"; from: 0; to: 1; duration: UI.Style.motionNormal; easing: UI.Style.easeOut }
+                                    NumberAnimation { target: slide; property: "x"; from: UI.Style.reducedMotion ? 0 : entry.width * 0.25; to: 0; duration: UI.Style.motionNormal; easing: UI.Style.easeOut }
+                                }
+
+                                function leave(delay: int, closeUp: bool, done: var): void {
+                                    if (leaving) {
+                                        return;
+                                    }
+                                    leaving = true;
+                                    enterAnim.stop();
+                                    leaveAnim.delay = delay;
+                                    leaveAnim.closeUp = closeUp;
+                                    leaveAnim.done = done;
+                                    leaveAnim.start();
+                                }
+
+                                // A notification that stays (a running job, or one
+                                // the app keeps) comes back into place.
+                                function settle(): void {
+                                    leaveAnim.stop();
+                                    enterAnim.stop();
+                                    stayed.stop();
+                                    leaving = false;
+                                    slide.x = 0;
+                                    opacity = 1;
+                                    collapse = 1;
+                                }
+
+                                SequentialAnimation {
+                                    id: leaveAnim
+                                    property int delay: 0
+                                    property var done: null
+                                    property bool closeUp: true
+                                    PauseAnimation { duration: leaveAnim.delay }
+                                    ParallelAnimation {
+                                        NumberAnimation { target: slide; property: "x"; to: entry.width * 0.5; duration: UI.Style.motionNormal; easing.type: UI.Style.easeExit }
+                                        NumberAnimation { target: entry; property: "opacity"; to: 0; duration: UI.Style.motionNormal; easing.type: UI.Style.easeExit }
+                                    }
+                                    NumberAnimation { target: entry; property: "collapse"; to: leaveAnim.closeUp ? 0 : 1; duration: leaveAnim.closeUp ? UI.Style.motionFast : 0; easing: UI.Style.easeOut }
+                                    ScriptAction {
+                                        script: {
+                                            const done = leaveAnim.done;
+                                            leaveAnim.done = null;
+                                            if (done) {
+                                                done();
+                                            }
+                                            stayed.restart();
+                                        }
+                                    }
+                                }
+
+                                // Still here well after it was closed: the app
+                                // keeps it (a running job, a resident one), so it
+                                // comes back.
+                                Timer {
+                                    id: stayed
+                                    interval: 1500
+                                    onTriggered: if (entry.leaving) entry.settle()
+                                }
+                                onKillJobRequested: card.history.killJob(sourceIndex())
+                                onLinkActivated: link => {
+                                    Qt.openUrlExternally(link);
+                                    card.clock.expanded = false;
+                                }
+                                onMenuRequested: (x, y) => card.showMenu(entry, x, y)
                             }
-                            onKillJobRequested: card.history.killJob(sourceIndex())
-                            onLinkActivated: link => {
-                                Qt.openUrlExternally(link);
-                                card.clock.expanded = false;
-                            }
-                            onMenuRequested: (x, y) => card.showMenu(entry, x, y)
                         }
                     }
                 }
             }
         }
-    }
 
-    // EmptyStates.dc: a calm answer instead of a blank card, and where to
-    // change what may notify.
-    ColumnLayout {
-        id: emptyState
-        visible: card.empty
-        // The card's window shrinks and moves as the last notification goes;
-        // drawing the empty state during that resize stutters, so it waits
-        // a beat, then fades in with a small rise.
-        opacity: 0
-        transform: Translate { id: emptyRise }
-        onVisibleChanged: {
-            emptyIn.stop();
-            opacity = 0;
-            if (visible) {
-                emptyIn.start();
+        // EmptyStates.dc: a calm answer instead of a blank card, and where to
+        // change what may notify.
+        ColumnLayout {
+            id: emptyState
+            visible: card.empty
+            // It fades in with a small rise as the card eases down to it.
+            y: 14
+            width: body.width
+            opacity: 0
+            transform: Translate { id: emptyRise }
+            onVisibleChanged: {
+                emptyIn.stop();
+                opacity = 0;
+                if (visible) {
+                    emptyIn.start();
+                }
             }
-        }
 
-        SequentialAnimation {
-            id: emptyIn
-            PauseAnimation { duration: UI.Style.reducedMotion ? 0 : 80 }
             ParallelAnimation {
+                id: emptyIn
                 NumberAnimation { target: emptyState; property: "opacity"; from: 0; to: 1; duration: UI.Style.motionNormal; easing: UI.Style.easeOut }
                 NumberAnimation { target: emptyRise; property: "y"; from: UI.Style.reducedMotion ? 0 : 8; to: 0; duration: UI.Style.motionNormal; easing: UI.Style.easeOut }
             }
-        }
-        Component.onCompleted: if (visible) opacity = 1
-        Layout.fillWidth: true
-        Layout.topMargin: 14
-        Layout.bottomMargin: 2
-        spacing: 12
+            Component.onCompleted: if (visible) opacity = 1
+            spacing: 12
 
-        Rectangle {
-            Layout.alignment: Qt.AlignHCenter
-            Layout.preferredWidth: 64
-            Layout.preferredHeight: 64
-            radius: 32
-            color: UI.Style.accentSoft
+            Rectangle {
+                Layout.alignment: Qt.AlignHCenter
+                Layout.preferredWidth: 64
+                Layout.preferredHeight: 64
+                radius: 32
+                color: UI.Style.accentSoft
 
-            UI.Glyph {
-                anchors.centerIn: parent
-                width: 30
-                height: 30
-                path: "M6 16V11a6 6 0 0 1 12 0v5l1.5 2h-15zM10 20a2 2 0 0 0 4 0"
-                strokeWidth: 1.9
-                color: UI.Style.accentText
+                UI.Glyph {
+                    anchors.centerIn: parent
+                    width: 30
+                    height: 30
+                    path: "M6 16V11a6 6 0 0 1 12 0v5l1.5 2h-15zM10 20a2 2 0 0 0 4 0"
+                    strokeWidth: 1.9
+                    color: UI.Style.accentText
+                }
             }
-        }
-
-        UI.Label {
-            Layout.fillWidth: true
-            horizontalAlignment: Text.AlignHCenter
-            text: qsTr("You're all caught up")
-            size: 15
-            font.weight: UI.Style.weightSemiBold
-        }
-
-        UI.Label {
-            Layout.alignment: Qt.AlignHCenter
-            Layout.preferredWidth: Math.min(280, card.width)
-            horizontalAlignment: Text.AlignHCenter
-            text: qsTr("New notifications from your apps will appear here.")
-            color: UI.Style.inkMuted
-            lineHeight: 1.5
-            wrapMode: Text.WordWrap
-            elide: Text.ElideNone
-        }
-
-        CardButton {
-            id: settingsLink
-            Layout.alignment: Qt.AlignHCenter
-            Layout.topMargin: 4
-            Layout.preferredWidth: settingsLabel.implicitWidth + 12
-            Layout.preferredHeight: 24
-            radius: 6
-            hoverColor: "transparent"
-            accessibleName: qsTr("Notification settings")
-            Accessible.role: Accessible.Link
-            onClicked: card.clock.openSettings("notifications")
 
             UI.Label {
-                id: settingsLabel
-                anchors.centerIn: parent
-                text: qsTr("Notification settings")
-                color: UI.Style.accentText
-                font.underline: settingsLink.hovered
+                Layout.fillWidth: true
+                horizontalAlignment: Text.AlignHCenter
+                text: qsTr("You're all caught up")
+                size: 15
+                font.weight: UI.Style.weightSemiBold
+            }
+
+            UI.Label {
+                Layout.alignment: Qt.AlignHCenter
+                Layout.preferredWidth: Math.min(280, card.width)
+                horizontalAlignment: Text.AlignHCenter
+                text: qsTr("New notifications from your apps will appear here.")
+                color: UI.Style.inkMuted
+                lineHeight: 1.5
+                wrapMode: Text.WordWrap
+                elide: Text.ElideNone
+            }
+
+            CardButton {
+                id: settingsLink
+                Layout.alignment: Qt.AlignHCenter
+                Layout.topMargin: 4
+                Layout.preferredWidth: settingsLabel.implicitWidth + 12
+                Layout.preferredHeight: 24
+                radius: 6
+                hoverColor: "transparent"
+                accessibleName: qsTr("Notification settings")
+                Accessible.role: Accessible.Link
+                onClicked: card.clock.openSettings("notifications")
+
+                UI.Label {
+                    id: settingsLabel
+                    anchors.centerIn: parent
+                    text: qsTr("Notification settings")
+                    color: UI.Style.accentText
+                    font.underline: settingsLink.hovered
+                }
             }
         }
     }

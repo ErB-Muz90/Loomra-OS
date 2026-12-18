@@ -1,3 +1,14 @@
+wildos-branding (0.1.237) trixie; urgency=medium
+
+  * The notifications card eases to its new size instead of jumping: after
+    Clear all and when the last notification is dismissed it shrinks
+    smoothly to the empty state, and a notification arriving while it is
+    open slides in as the card grows to make room. A notification arriving
+    after Clear all now shows instead of the card staying on "You're all
+    caught up".
+
+ -- Wild OS Developers <dev@wildos.io>  Fri, 18 Dec 2026 16:00:00 +0000
+
 wildos-branding (0.1.236) trixie; urgency=medium
 
   * The taskbar's sound badge shows only on the window playing: a web app

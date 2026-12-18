@@ -205,9 +205,27 @@ FocusScope {
         const room = barAtTop ? screenBottom - 16 - (popup.y + popup.height + Metrics.cardGap)
                               : popup.y - Metrics.cardGap - (screenTop + 16);
         notifications.maxHeight = Math.max(160, room - 2 * (Metrics.glassBorder + 16));
-        card.x = popup.x + Math.round((popup.width - card.width) / 2);
-        card.y = barAtTop ? popup.y + popup.height + Metrics.cardGap : popup.y - Metrics.cardGap - card.height;
+        const height = Math.round(cardHeight);
+        const x = popup.x + Math.round((popup.width - card.width) / 2);
+        const y = barAtTop ? popup.y + popup.height + Metrics.cardGap : popup.y - Metrics.cardGap - height;
+        if (!card.visible) {
+            cardBody.height = height - edgeTop - edgeBottom;
+            card.x = x;
+            card.y = y;
+            return;
+        }
+        // Size and place in one request, so the window's new size and its new
+        // place reach KWin with the same frame. Resizing first and moving
+        // once the resize came back showed a frame at the new size in the
+        // old place, and the card juddered at every step of an animation.
+        card.setGeometry(x, y, card.width, height);
     }
+
+    // The card's whole window. The list eases itself from one size to the
+    // next (a notification closing up, Clear all, the empty state), and
+    // the window follows it frame by frame.
+    readonly property real cardHeight: notifications.implicitHeight + 2 * (Metrics.glassBorder + 16)
+    onCardHeightChanged: placeCard()
 
     Connections {
         target: flyout.popup
@@ -246,11 +264,15 @@ FocusScope {
             onTriggered: flyout.placeCard()
         }
 
+        // Its height is set by placeCard while the card is hidden and by
+        // the window's size while it is shown: a change here would have
+        // Plasma resize the window from its top corner without moving it.
         mainItem: Item {
+            id: cardBody
             // The design pads the card 16 px inside its 1px border.
             readonly property real pad: Metrics.glassBorder + 16
             width: Metrics.cardWidth - flyout.edgeLeft - flyout.edgeRight
-            height: notifications.implicitHeight + 2 * pad - flyout.edgeTop - flyout.edgeBottom
+            Component.onCompleted: height = flyout.cardHeight - flyout.edgeTop - flyout.edgeBottom
 
             HoverHandler {
                 onPointChanged: Nav.keyboard = false
