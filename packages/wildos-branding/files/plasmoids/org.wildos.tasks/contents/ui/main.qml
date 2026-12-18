@@ -26,6 +26,8 @@ import org.kde.taskmanager as TaskManager
 import org.kde.plasma.private.taskmanager as TaskManagerApplet
 import org.wildos.shell as WildOS
 
+import "AudioOwners.js" as AudioOwners
+
 PlasmoidItem {
     id: tasks
 
@@ -548,6 +550,46 @@ PlasmoidItem {
         id: pulseAudioLoader
         active: Plasmoid.configuration.indicateAudioStreams
         Component.onCompleted: setSource("PulseAudio.qml", { backend: tasks.backend })
+    }
+
+    function windowTitles(at: int): var {
+        const index = tasksModel.makeModelIndex(at);
+        if (tasksModel.data(index, atm.IsGroupParent) !== true) {
+            return [String(tasksModel.data(index, Qt.DisplayRole) || "")];
+        }
+        const titles = [];
+        for (let i = 0; i < tasksModel.rowCount(index); ++i) {
+            titles.push(String(tasksModel.data(tasksModel.makeModelIndex(at, i), Qt.DisplayRole) || ""));
+        }
+        return titles;
+    }
+
+    // Whether the button at row `at` is the one playing `streams`, when
+    // other buttons share its process (a browser and its web apps); null
+    // when no other button does.
+    function ownsAudio(at: int, streams: var): var {
+        const pid = tasksModel.data(tasksModel.makeModelIndex(at), atm.AppPid) ?? 0;
+        if (pid <= 0 || streams.length === 0) {
+            return null;
+        }
+        const buttons = [];
+        const playing = streams.map(stream => stream.name);
+        for (let i = 0; i < tasksModel.count; ++i) {
+            const index = tasksModel.makeModelIndex(i);
+            if (tasksModel.data(index, atm.IsWindow) !== true || (tasksModel.data(index, atm.AppPid) ?? 0) !== pid) {
+                continue;
+            }
+            buttons.push({ id: i, appId: String(tasksModel.data(index, atm.AppId) || ""), titles: windowTitles(i) });
+            const player = mpris2Source.playerForLauncherUrl(tasksModel.data(index, atm.LauncherUrlWithoutIcon), pid);
+            if (player && player.track) {
+                playing.push(player.track);
+            }
+        }
+        if (buttons.length <= 1) {
+            return null;
+        }
+        const active = streams.filter(stream => !stream.corked).length;
+        return AudioOwners.owners(buttons, playing, active).indexOf(at) >= 0;
     }
 
     Connections {

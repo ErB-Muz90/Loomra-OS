@@ -4,7 +4,8 @@
     SPDX-License-Identifier: GPL-2.0-or-later
 
     Wild OS fork of the Plasma 6.3.6 task manager's PulseAudio.qml, changed
-    only to take the task manager backend as a property.
+    to take the task manager backend as a property and to expose each
+    stream's name.
 */
 
 pragma ComponentBehavior: Bound
@@ -100,6 +101,8 @@ QtObject {
             property int parentPid: -1
             readonly property string appName: model.Client?.properties["application.name"] ?? ""
             readonly property string portalAppId: model.Client?.properties["pipewire.access.portal.app_id"] ?? ""
+            // media.name: the page title from Firefox, just "Playback" from Chromium.
+            readonly property string name: model.Name ?? ""
             readonly property bool muted: model.Muted
             // whether there is nothing actually going on on that stream
             readonly property bool corked: model.Corked

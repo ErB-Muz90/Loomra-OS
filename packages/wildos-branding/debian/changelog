@@ -1,3 +1,12 @@
+wildos-branding (0.1.236) trixie; urgency=medium
+
+  * The taskbar's sound badge shows only on the window playing: a web app
+    such as YouTube installed from Brave, Chrome, Edge or Vivaldi no longer
+    lights up the browser's button too, and a browser tab playing no
+    longer lights up its web apps (#284).
+
+ -- Wild OS Developers <dev@wildos.io>  Fri, 18 Dec 2026 15:10:38 +0000
+
 wildos-branding (0.1.235) trixie; urgency=medium
 
   * Signing out shows the W animation every time, instead of only in the
