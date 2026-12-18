@@ -15,6 +15,7 @@
 #include <opengl/glshader.h>
 #include <opengl/glshadermanager.h>
 #include <opengl/openglcontext.h>
+#include <wayland/surface.h>
 #include <window.h>
 
 #include <KConfigGroup>
@@ -64,6 +65,24 @@ static bool isFramelessWildOSApp(EffectWindow *w)
     return apps.contains(window->resourceClass()) || apps.contains(window->resourceName()) || apps.contains(window->desktopFileName());
 }
 
+// A window of wildos-rdp, the Windows mode client: wildos-winmode-<app> for
+// the apps Windows mode knows, windows-<program> for the rest.
+static bool isWindowsApp(const Window *window)
+{
+    const QString app = window->desktopFileName();
+    return app.startsWith(QLatin1String("wildos-winmode-")) || app.startsWith(QLatin1String("windows-"));
+}
+
+// wildos-rdp marks a window solid (its opaque region) only while it shows a
+// Windows app's own rectangular picture: never while it is a loading window,
+// a layered window such as a splash screen with its own shape and see-through
+// pixels, or a menu.
+static bool isSolid(const Window *window)
+{
+    const SurfaceInterface *surface = window->surface();
+    return surface && !surface->opaque().isEmpty();
+}
+
 RoundCornersEffect::RoundCornersEffect()
 {
     reconfigure(ReconfigureAll);
@@ -83,6 +102,9 @@ RoundCornersEffect::~RoundCornersEffect()
         for (const auto &connection : connections) {
             disconnect(connection);
         }
+    }
+    for (const auto &connection : std::as_const(m_surfaceConnections)) {
+        disconnect(connection);
     }
     if (m_shader) {
         effects->makeOpenGLContextCurrent();
@@ -146,10 +168,27 @@ void RoundCornersEffect::track(EffectWindow *w)
         connections << connect(window, &Window::quickTileModeChanged, this, refresh);
         connections << connect(window, &Window::shadeChanged, this, refresh);
         connections << connect(window, &Window::windowClassChanged, this, refresh);
+        connections << connect(window, &Window::desktopFileNameChanged, this, refresh);
+        connections << connect(window, &Window::surfaceChanged, this, [this, w]() {
+            watchSurface(w);
+            update(w);
+        });
     }
     m_connections.insert(w, connections);
     m_shapes.insert(w, Shape::Untouched);
+    watchSurface(w);
     update(w);
+}
+
+void RoundCornersEffect::watchSurface(EffectWindow *w)
+{
+    disconnect(m_surfaceConnections.take(w));
+    const Window *window = w->window();
+    if (SurfaceInterface *surface = window ? window->surface() : nullptr) {
+        m_surfaceConnections.insert(w, connect(surface, &SurfaceInterface::opaqueChanged, this, [this, w]() {
+            update(w);
+        }));
+    }
 }
 
 void RoundCornersEffect::forget(EffectWindow *w)
@@ -158,6 +197,7 @@ void RoundCornersEffect::forget(EffectWindow *w)
     for (const auto &connection : connections) {
         disconnect(connection);
     }
+    disconnect(m_surfaceConnections.take(w));
     m_shapes.remove(w);
 }
 
@@ -171,11 +211,19 @@ RoundCornersEffect::Shape RoundCornersEffect::shapeFor(EffectWindow *w) const
     if (!w->isNormalWindow() && !w->isDialog()) {
         return Shape::Untouched;
     }
-    if (!w->hasDecoration() || isFramelessWildOSApp(w) || w->isFullScreen()) {
+    const Window *window = w->window();
+    if (!window || window->isShade() || w->isFullScreen()) {
         return Shape::Untouched;
     }
-    const Window *window = w->window();
-    if (!window || window->isShade()) {
+    if (!w->hasDecoration() && isWindowsApp(window)) {
+        // Square when maximised or snapped, as on Windows 11.
+        if (!isSolid(window) || window->maximizeMode() == MaximizeFull || window->tile()
+            || window->quickTileMode() != QuickTileMode(QuickTileFlag::None)) {
+            return Shape::Untouched;
+        }
+        return Shape::RoundedAll;
+    }
+    if (!w->hasDecoration() || isFramelessWildOSApp(w)) {
         return Shape::Untouched;
     }
     // Aurorae switches to its square title bar on the committed mode, so
@@ -271,6 +319,7 @@ bool RoundCornersEffect::ensureShader()
     m_devicePixelLocation = m_shader->uniformLocation("devicePixel");
     m_roundBottomLocation = m_shader->uniformLocation("roundBottom");
     m_squareTopLocation = m_shader->uniformLocation("squareTop");
+    m_roundTopLocation = m_shader->uniformLocation("roundTop");
     m_shadowColorLocation = m_shader->uniformLocation("shadowColor");
     m_shadowSigmaLocation = m_shader->uniformLocation("shadowSigma");
     m_shadowOffsetYLocation = m_shader->uniformLocation("shadowOffsetY");
@@ -281,11 +330,16 @@ void RoundCornersEffect::prePaintWindow(EffectWindow *w, WindowPrePaintData &dat
 {
     // Without this KWin would skip painting whatever is behind the cut
     // corners, because it takes the client to be opaque there.
-    if (m_shapes.value(w, Shape::Untouched) == Shape::Rounded) {
+    const Shape shape = m_shapes.value(w, Shape::Untouched);
+    if (shape == Shape::Rounded || shape == Shape::RoundedAll) {
         const QRect frame = w->frameGeometry().toAlignedRect();
         const int r = int(std::ceil(s_radius)) + 1;
         data.opaque -= QRect(frame.left(), frame.bottom() - r + 1, r, r);
         data.opaque -= QRect(frame.right() - r + 1, frame.bottom() - r + 1, r, r);
+        if (shape == Shape::RoundedAll) {
+            data.opaque -= QRect(frame.left(), frame.top(), r, r);
+            data.opaque -= QRect(frame.right() - r + 1, frame.top(), r, r);
+        }
     }
     effects->prePaintWindow(w, data, presentTime);
 }
@@ -305,11 +359,15 @@ void RoundCornersEffect::drawWindow(const RenderTarget &renderTarget, const Rend
         m_shader->setUniform(m_expandedSizeLocation, QVector2D(expanded.width(), expanded.height()));
         m_shader->setUniform(m_frameSizeLocation, QVector2D(frame.width(), frame.height()));
         m_shader->setUniform(m_radiusLocation, float(s_radius));
-        m_shader->setUniform(m_edgeWidthLocation, float(s_edgeWidth));
+        const bool all = shape == Shape::RoundedAll;
+        // A Windows app's window has no decoration: no edge to carry round
+        // the corner and no shadow to continue into it.
+        m_shader->setUniform(m_edgeWidthLocation, all ? 0.0f : float(s_edgeWidth));
         m_shader->setUniform(m_devicePixelLocation, float(1.0 / textureScale));
-        m_shader->setUniform(m_roundBottomLocation, shape == Shape::Rounded ? 1.0f : 0.0f);
+        m_shader->setUniform(m_roundBottomLocation, shape == Shape::Rounded || all ? 1.0f : 0.0f);
         m_shader->setUniform(m_squareTopLocation, shape == Shape::Tiled ? 1.0f : 0.0f);
-        m_shader->setUniform(m_shadowColorLocation, s_shadowColour);
+        m_shader->setUniform(m_roundTopLocation, all ? 1.0f : 0.0f);
+        m_shader->setUniform(m_shadowColorLocation, all ? QVector4D() : s_shadowColour);
         m_shader->setUniform(m_shadowSigmaLocation, float(s_shadowSigma));
         m_shader->setUniform(m_shadowOffsetYLocation, float(s_shadowOffsetY));
         ShaderManager::instance()->popShader();

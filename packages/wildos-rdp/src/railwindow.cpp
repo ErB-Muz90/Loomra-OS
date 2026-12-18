@@ -776,10 +776,12 @@ bool RailWindow::event(QEvent *event)
     case QEvent::Hide:
         // A window shown again is a new toplevel to the compositor.
         m_iconSent = false;
+        m_opaqueSent = QRect();
         m_sharp->reset();
         break;
     case QEvent::PlatformSurface:
         if (static_cast<QPlatformSurfaceEvent *>(event)->surfaceEventType() == QPlatformSurfaceEvent::SurfaceAboutToBeDestroyed) {
+            m_opaqueSent = QRect();
             m_sharp->reset();
         }
         break;
@@ -946,6 +948,7 @@ void RailWindow::renderLoading()
         }
     }
     m_store->endPaint();
+    sendOpaque(QRect());
     m_store->flush(region);
     m_loadingPainted = true;
     if (m_view.animating()) {
@@ -1072,6 +1075,19 @@ void RailWindow::renderRemote()
         m_sharp->hide();
     }
     if (ok) {
+        // A Windows 11 app window has round corners, which KWin cuts once
+        // the window says it is solid. Menus and tooltips (popups) and any
+        // window drawn with see-through pixels (a splash screen's own shape)
+        // keep the shape Windows drew them with; a layered window with none
+        // is an ordinary one (Affinity's main window is layered). Solid only
+        // where Windows' pixels reach, which mid resize can stop short of
+        // the window's edge.
+        QRect solid;
+        if (opaque && !m_popup) {
+            const QSize from = m_hasSurface ? m_surfaceSize : m_frame.size();
+            solid = QRect(0, 0, int(from.width() / drawn), int(from.height() / drawn)).intersected(QRect(QPoint(0, 0), logical));
+        }
+        sendOpaque(solid);
         m_store->flush(logicalDamage);
         if (m_fadeClock.isValid()) {
             scheduleRender();
@@ -1080,6 +1096,16 @@ void RailWindow::renderRemote()
             m_hasContent = true;
             m_rail->windowDrawn(this);
         }
+    }
+}
+
+void RailWindow::sendOpaque(const QRect &area)
+{
+    if (area == m_opaqueSent) {
+        return;
+    }
+    if (WaylandExtras::instance().setOpaque(this, area)) {
+        m_opaqueSent = area;
     }
 }
 

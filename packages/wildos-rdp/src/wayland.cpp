@@ -241,6 +241,23 @@ bool WaylandExtras::setAppId(QWindow *window, const QString &appId)
     return true;
 }
 
+bool WaylandExtras::setOpaque(QWindow *window, const QRect &area)
+{
+    wl_surface *s = surface(window);
+    if (!s || !m_compositor) {
+        return false;
+    }
+    if (area.isEmpty()) {
+        wl_surface_set_opaque_region(s, nullptr);
+        return true;
+    }
+    wl_region *region = wl_compositor_create_region(m_compositor);
+    wl_region_add(region, area.x(), area.y(), area.width(), area.height());
+    wl_surface_set_opaque_region(s, region);
+    wl_region_destroy(region);
+    return true;
+}
+
 bool WaylandExtras::setIcon(QWindow *window, const QImage &icon)
 {
     auto *top = static_cast<xdg_toplevel *>(toplevel(window));

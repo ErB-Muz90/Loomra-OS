@@ -16,6 +16,8 @@ uniform float edgeWidth;
 uniform float devicePixel;
 uniform float roundBottom;
 uniform float squareTop;
+// All four corners, for a window with no decoration (a Windows app's).
+uniform float roundTop;
 
 uniform vec4 shadowColor;
 uniform float shadowSigma;
@@ -103,6 +105,14 @@ void main()
         } else if (p.x > frameSize.x - r && p.x < frameSize.x) {
             tex = roundedBottomCorner(p, vec2(frameSize.x - r, frameSize.y - r), vec2(frameSize.x - r - 2.0, frameSize.y - 0.5 * edgeWidth), frameSize.x - p.x, tex);
         }
+    } else if (roundTop > 0.5 && p.y >= 0.0 && p.y < r) {
+        float d = -1.0;
+        if (p.x >= 0.0 && p.x < r) {
+            d = length(p - vec2(r, r)) - r;
+        } else if (p.x > frameSize.x - r && p.x <= frameSize.x) {
+            d = length(p - vec2(frameSize.x - r, r)) - r;
+        }
+        tex *= clamp(0.5 - d / devicePixel, 0.0, 1.0);
     } else if (squareTop > 0.5 && p.y >= 0.0 && p.y < r) {
         if (p.x >= 0.0 && p.x < r) {
             tex = squaredTopCorner(p, r + 2.0, p.x);

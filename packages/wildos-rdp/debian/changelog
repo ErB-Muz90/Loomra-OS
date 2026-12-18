@@ -1,3 +1,16 @@
+wildos-rdp (0.1.45) trixie; urgency=medium
+
+  * Windows apps have round corners, as on Windows 11 (#257). Remote
+    Desktop never rounds a RemoteApp window, so each was a sharp rectangle
+    on the Wild OS desktop. A Windows app's window now tells the compositor
+    when it is a solid rectangle (its Wayland opaque region), and
+    wildos-shell's corner effect rounds those to the Wild OS radius. Menus,
+    tooltips, loading windows and windows drawn with see-through pixels
+    (splash screens with their own shape) never say so and keep the shape
+    Windows gave them.
+
+ -- Wild OS Developers <dev@wildos.io>  Fri, 18 Dec 2026 08:31:42 +0000
+
 wildos-rdp (0.1.44) trixie; urgency=medium
 
   * When a Windows app being opened is already running in Windows with no

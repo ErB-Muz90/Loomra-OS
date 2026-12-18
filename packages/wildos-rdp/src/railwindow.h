@@ -184,6 +184,8 @@ private:
     bool followFrame();
     // Asks for a render on the compositor's next frame, once per frame.
     void scheduleRender();
+    // Tells the compositor which part of the window is solid now.
+    void sendOpaque(const QRect &area);
 
     Rail *m_rail;
     Client *m_client;
@@ -205,6 +207,8 @@ private:
     // layered window's, looked at in each picture until it shows some.
     bool m_alpha = false;
     bool m_alphaChecked = false;
+    // The solid area last told to the compositor (WaylandExtras::setOpaque).
+    QRect m_opaqueSent;
     QRect m_frame;
     // The smallest and largest sizes Windows last gave, in its pixels, and
     // the scale they were turned into sizes here at: a window that goes to

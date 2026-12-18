@@ -4,6 +4,7 @@
 #include <QImage>
 #include <QList>
 #include <QPointer>
+#include <QRect>
 #include <QSize>
 #include <QString>
 
@@ -48,6 +49,10 @@ public:
     // or the window cannot take them.
     bool setAppId(QWindow *window, const QString &appId);
     bool setIcon(QWindow *window, const QImage &icon);
+    // The part of the window drawn with no transparency, in logical units;
+    // an empty one says none of it is. KWin's corner effect rounds a Windows
+    // app's window only while it says all of it is solid (#257).
+    bool setOpaque(QWindow *window, const QRect &area);
 
     // What SharpLayer builds its surfaces from; null when not on Wayland or
     // the compositor lacks one.

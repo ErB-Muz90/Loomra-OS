@@ -1,3 +1,14 @@
+wildos-shell (0.1.111) trixie; urgency=medium
+
+  * Windows apps in Windows mode get the same round corners as every other
+    window (#257): all four corners at the Wild OS radius, with no edge or
+    shadow since they have no decoration, and square again when maximised,
+    snapped or full screen. Only windows wildos-rdp marks as solid are
+    rounded, so menus, tooltips, splash screens and the loading window are
+    left as they are.
+
+ -- Wild OS Developers <dev@wildos.io>  Fri, 18 Dec 2026 08:31:42 +0000
+
 wildos-shell (0.1.110) trixie; urgency=medium
 
   * Touchpad taps with three and four fingers, off until switched on in
