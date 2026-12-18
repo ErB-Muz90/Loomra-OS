@@ -7075,10 +7075,6 @@
             <translation>Не удалось изменить драйвер. Проверьте подключение к интернету и повторите попытку.</translation>
         </message>
         <message>
-            <source>NVIDIA's own build needs a GeForce GTX 16 or RTX 20 series card or newer, so the driver was not changed.</source>
-            <translation>Собственной сборке NVIDIA нужна видеокарта GeForce серии GTX 16 или RTX 20 либо новее, поэтому драйвер не изменён.</translation>
-        </message>
-        <message>
             <source>%1 of %2</source>
             <translation>%1 из %2</translation>
         </message>
@@ -7150,6 +7146,10 @@
             <source>The package manager stopped before changing anything. It said: %1</source>
             <translation>Диспетчер пакетов остановился, ничего не изменив. Он сообщил: %1</translation>
         </message>
+        <message>
+            <source>This version of NVIDIA's driver doesn't support this graphics card, so the driver was not changed.</source>
+            <translation type="unfinished" />
+        </message>
     </context>
     <context>
         <name>GraphicsDriverPage</name>
@@ -7188,10 +7188,6 @@
         <message>
             <source>Comes with Wild OS and works on every NVIDIA card. Fine for everyday use, slower in games and 3D.</source>
             <translation>Входит в Wild OS и работает на каждой видеокарте NVIDIA. Подходит для повседневной работы, медленнее в играх и 3D.</translation>
-        </message>
-        <message>
-            <source>Install NVIDIA's driver</source>
-            <translation>Установить драйвер NVIDIA</translation>
         </message>
         <message>
             <source>Go back to the open driver</source>
@@ -7242,14 +7238,6 @@
             <translation>Драйвер NVIDIA, собранный NVIDIA</translation>
         </message>
         <message>
-            <source>NVIDIA's newest drivers, straight from NVIDIA, with HDR and variable refresh rate on the desktop. Choose the version below; updates within it come with Wild OS's.</source>
-            <translation>Новейшие драйверы NVIDIA напрямую от NVIDIA, с HDR и переменной частотой обновления на рабочем столе. Выберите версию ниже; её обновления приходят вместе с обновлениями Wild OS.</translation>
-        </message>
-        <message>
-            <source>Needs a GeForce GTX 16 or RTX 20 series card or newer, so this card can't use it.</source>
-            <translation>Нужна видеокарта GeForce серии GTX 16 или RTX 20 либо новее, поэтому эта карта не может его использовать.</translation>
-        </message>
-        <message>
             <source>Version</source>
             <translation>Версия</translation>
         </message>
@@ -7298,16 +7286,36 @@
             <translation>Показать подробности</translation>
         </message>
         <message>
-            <source>Made by NVIDIA, closed source, version 550 as Debian ships it. Supports cards up to the RTX 40 series. NVIDIA's build is better on this card: with 550, games that run through Xwayland, like Minecraft Java Edition, can flicker or crash in full screen.</source>
-            <translation>Создан NVIDIA, с закрытым кодом, версия 550 в том виде, в каком её поставляет Debian. Поддерживает видеокарты до серии RTX 40. На этой карте лучше сборка NVIDIA: с 550 игры, которые работают через Xwayland, например Minecraft Java Edition, могут мерцать или вылетать в полноэкранном режиме.</translation>
-        </message>
-        <message>
-            <source>Much faster in games and 3D. Made by NVIDIA, closed source, version 550 as Debian ships it. Supports GeForce GTX 900 series cards up to RTX 40 series. If a game flickers, turning on VSync in its settings usually helps.</source>
-            <translation>Намного быстрее в играх и 3D. Создан NVIDIA, с закрытым кодом, версия 550 в том виде, в каком её поставляет Debian. Поддерживает видеокарты GeForce от серии GTX 900 до серии RTX 40. Если игра мерцает, обычно помогает включить VSync в её настройках.</translation>
-        </message>
-        <message>
             <source>Recommended</source>
             <translation>Рекомендуется</translation>
+        </message>
+        <message>
+            <source>Installed now. Version 550 as Debian ships it, which Wild OS no longer offers for this card: it is buggier, particularly with VSync. With VSync off games can flicker and tear, and games that run through Xwayland, like Minecraft Java Edition, can crash in full screen. NVIDIA's own build above fixes that.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Faster in games and 3D than the open driver. Version 550 as Debian ships it, the one NVIDIA driver on offer for this card. It is buggier than NVIDIA's own build, particularly with VSync: with VSync off games can flicker and tear, and games that run through Xwayland, like Minecraft Java Edition, can crash in full screen. Turning on VSync in a game's settings avoids most of it.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>NVIDIA's drivers, straight from NVIDIA, with HDR and variable refresh rate on the desktop. Choose the version below: only the ones that support this card are listed. Updates within it come with Wild OS's.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>None of the versions Wild OS offers support this card, so it can't use it.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>NVIDIA's current drivers no longer support this card, so the open driver is the one for it. It runs the desktop, video and lighter games.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Switch to NVIDIA's own build, version %1</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Install Debian's NVIDIA driver</source>
+            <translation type="unfinished" />
         </message>
     </context>
     <context>

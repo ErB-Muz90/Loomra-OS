@@ -21,7 +21,11 @@
 #                   installs it. Those can need a restart and, with Secure
 #                   Boot, a code, and the adapter's and camera's firmware
 #                   come from Microsoft and Apple, so they are never
-#                   installed unasked.
+#                   installed unasked;
+#                 - an NVIDIA card on Debian's 550, which Settings no longer
+#                   offers where NVIDIA's own build drives the card, gets
+#                   one notification recommending the switch. Never
+#                   switched unasked.
 #   offer <what>  as the signed-in person: shows that notification and
 #                 opens Settings when it is clicked.
 #
@@ -100,10 +104,15 @@ firmware() {
     done
 }
 
+# The series of NVIDIA's own build that Settings offers for this card.
+own_series() {
+    /usr/libexec/wildos/settings-graphics-driver series 2>/dev/null
+}
+
 # The first NVIDIA display controller, when it is on the open driver and
-# a driver Settings installs supports it: prints its PCI device ID. GTX 16,
-# RTX 20 and newer (0x1e00 on) take NVIDIA's own build, which Settings
-# picks for them, so RTX 50 cards Debian's 550 doesn't know count too.
+# a driver Settings installs supports it: prints its PCI device ID. A
+# series of NVIDIA's own build first; Debian's 550 only for cards none of
+# those drive.
 nvidia_card() {
     installed nvidia-driver && return 1
     installed nvidia-open && return 1
@@ -114,13 +123,21 @@ nvidia_card() {
         driver=$(basename "$(readlink "$dev/driver" 2>/dev/null)" 2>/dev/null)
         case $driver in nvidia) return 1 ;; esac
         id=$(sed 's/^0x//' "$dev/device" 2>/dev/null)
-        if [ $((0x${id:-0})) -lt $((0x1e00)) ]; then
+        if [ -z "$(own_series)" ]; then
             grep -qx "$id" "$NVIDIA_IDS" 2>/dev/null || return 1
         fi
         echo "$id"
         return 0
     done
     return 1
+}
+
+# Debian's 550 is installed (Settings notes "debian", or nothing from
+# before it kept notes) and a series of NVIDIA's own build drives the card.
+debian_switch() {
+    installed nvidia-driver || return 1
+    case $(cat /var/lib/wildos/graphics-driver/build 2>/dev/null) in nvidia*) return 1 ;; esac
+    [ -n "$(own_series)" ]
 }
 
 # One notification per thing, ever: once someone has seen it they know
@@ -271,6 +288,9 @@ offers() {
     if id=$(nvidia_card); then
         offer "nvidia-$id" nvidia
     fi
+    if debian_switch; then
+        offer nvidia-switch nvidia-switch
+    fi
     if /usr/libexec/wildos/settings-wifi-driver check 2>/dev/null; then
         offer broadcom-wifi broadcom
     fi
@@ -300,7 +320,12 @@ offer)
     nvidia)
         page=graphicsdriver icon=video-display
         title="Get NVIDIA's driver"
-        body="Your NVIDIA graphics are using the basic driver. NVIDIA's own driver is faster and works with more apps and games."
+        body="Your NVIDIA graphics are using the basic driver. NVIDIA's driver is faster and works with more apps and games."
+        ;;
+    nvidia-switch)
+        page=graphicsdriver icon=video-display
+        title="Switch to NVIDIA's own driver"
+        body="Debian's NVIDIA driver on this PC keeps working, but NVIDIA's own build is newer and less buggy in games, particularly with VSync. Switch in Settings when it suits you."
         ;;
     broadcom)
         page=network icon=network-wireless
@@ -326,7 +351,7 @@ offer)
     esac
     ;;
 *)
-    echo "usage: $0 scan | offer nvidia|broadcom|xbox|facetime" >&2
+    echo "usage: $0 scan | offer nvidia|nvidia-switch|broadcom|xbox|facetime" >&2
     exit 2
     ;;
 esac

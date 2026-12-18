@@ -7067,10 +7067,6 @@
             <translation>Không thể thay đổi trình điều khiển. Hãy kiểm tra kết nối internet và thử lại.</translation>
         </message>
         <message>
-            <source>NVIDIA's own build needs a GeForce GTX 16 or RTX 20 series card or newer, so the driver was not changed.</source>
-            <translation>Bản dựng riêng của NVIDIA cần card GeForce dòng GTX 16 hoặc RTX 20 trở lên, nên trình điều khiển không được thay đổi.</translation>
-        </message>
-        <message>
             <source>%1 of %2</source>
             <translation>%1 trên %2</translation>
         </message>
@@ -7142,6 +7138,10 @@
             <source>The package manager stopped before changing anything. It said: %1</source>
             <translation>Trình quản lý gói đã dừng trước khi thay đổi bất cứ thứ gì. Thông báo: %1</translation>
         </message>
+        <message>
+            <source>This version of NVIDIA's driver doesn't support this graphics card, so the driver was not changed.</source>
+            <translation type="unfinished" />
+        </message>
     </context>
     <context>
         <name>GraphicsDriverPage</name>
@@ -7180,10 +7180,6 @@
         <message>
             <source>Comes with Wild OS and works on every NVIDIA card. Fine for everyday use, slower in games and 3D.</source>
             <translation>Đi kèm Wild OS và dùng được với mọi card NVIDIA. Tốt cho việc hằng ngày, chậm hơn trong game và 3D.</translation>
-        </message>
-        <message>
-            <source>Install NVIDIA's driver</source>
-            <translation>Cài trình điều khiển của NVIDIA</translation>
         </message>
         <message>
             <source>Go back to the open driver</source>
@@ -7234,14 +7230,6 @@
             <translation>Trình điều khiển của NVIDIA, do NVIDIA dựng</translation>
         </message>
         <message>
-            <source>NVIDIA's newest drivers, straight from NVIDIA, with HDR and variable refresh rate on the desktop. Choose the version below; updates within it come with Wild OS's.</source>
-            <translation>Trình điều khiển mới nhất của NVIDIA, lấy thẳng từ NVIDIA, có HDR và tốc độ làm mới thay đổi trên màn hình nền. Chọn phiên bản bên dưới; các bản cập nhật trong phiên bản đó đến cùng bản cập nhật của Wild OS.</translation>
-        </message>
-        <message>
-            <source>Needs a GeForce GTX 16 or RTX 20 series card or newer, so this card can't use it.</source>
-            <translation>Cần card GeForce dòng GTX 16 hoặc RTX 20 trở lên, nên card này không dùng được.</translation>
-        </message>
-        <message>
             <source>Version</source>
             <translation>Phiên bản</translation>
         </message>
@@ -7290,16 +7278,36 @@
             <translation>Hiện chi tiết</translation>
         </message>
         <message>
-            <source>Made by NVIDIA, closed source, version 550 as Debian ships it. Supports cards up to the RTX 40 series. NVIDIA's build is better on this card: with 550, games that run through Xwayland, like Minecraft Java Edition, can flicker or crash in full screen.</source>
-            <translation>Do NVIDIA làm, mã nguồn đóng, phiên bản 550 như Debian cung cấp. Hỗ trợ card đến dòng RTX 40. Với card này, bản của NVIDIA tốt hơn: với 550, các game chạy qua Xwayland, như Minecraft Java Edition, có thể bị nhấp nháy hoặc bị treo khi toàn màn hình.</translation>
-        </message>
-        <message>
-            <source>Much faster in games and 3D. Made by NVIDIA, closed source, version 550 as Debian ships it. Supports GeForce GTX 900 series cards up to RTX 40 series. If a game flickers, turning on VSync in its settings usually helps.</source>
-            <translation>Nhanh hơn nhiều khi chơi game và xử lý 3D. Do NVIDIA làm, mã nguồn đóng, phiên bản 550 như Debian cung cấp. Hỗ trợ card GeForce từ dòng GTX 900 đến dòng RTX 40. Nếu game bị nhấp nháy, bật VSync trong cài đặt của game thường sẽ giúp ích.</translation>
-        </message>
-        <message>
             <source>Recommended</source>
             <translation>Đề xuất</translation>
+        </message>
+        <message>
+            <source>Installed now. Version 550 as Debian ships it, which Wild OS no longer offers for this card: it is buggier, particularly with VSync. With VSync off games can flicker and tear, and games that run through Xwayland, like Minecraft Java Edition, can crash in full screen. NVIDIA's own build above fixes that.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Faster in games and 3D than the open driver. Version 550 as Debian ships it, the one NVIDIA driver on offer for this card. It is buggier than NVIDIA's own build, particularly with VSync: with VSync off games can flicker and tear, and games that run through Xwayland, like Minecraft Java Edition, can crash in full screen. Turning on VSync in a game's settings avoids most of it.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>NVIDIA's drivers, straight from NVIDIA, with HDR and variable refresh rate on the desktop. Choose the version below: only the ones that support this card are listed. Updates within it come with Wild OS's.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>None of the versions Wild OS offers support this card, so it can't use it.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>NVIDIA's current drivers no longer support this card, so the open driver is the one for it. It runs the desktop, video and lighter games.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Switch to NVIDIA's own build, version %1</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Install Debian's NVIDIA driver</source>
+            <translation type="unfinished" />
         </message>
     </context>
     <context>

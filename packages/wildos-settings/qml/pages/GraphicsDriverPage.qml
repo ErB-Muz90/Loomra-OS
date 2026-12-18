@@ -5,9 +5,10 @@ import WildOS.Settings
 import WildOS.UI as UI
 
 // Display > Graphics driver, shown on PCs with an NVIDIA card: the open
-// driver Wild OS ships, NVIDIA's driver as Debian builds it, or NVIDIA's as
-// NVIDIA builds it in a series of the person's choosing (Graphics,
-// settings-graphics-driver). Everything happens here; with Secure Boot on,
+// driver Wild OS ships, or NVIDIA's driver as NVIDIA builds it in a series
+// of the person's choosing that drives the card (Graphics,
+// settings-graphics-driver). Debian's build (550) only where no such series
+// exists, or where it is installed already. Everything happens here; with Secure Boot on,
 // the one step outside Wild OS is typing a code into the firmware's own blue
 // screen at the next restart, so the page shows that code and what to press.
 PageScroll {
@@ -17,25 +18,28 @@ PageScroll {
     // "open", "nvidia" (Debian's build) or "nvidia-own" (NVIDIA's).
     readonly property string installed: Graphics.nvidiaBuild === "nvidia" ? "nvidia-own"
         : Graphics.nvidiaBuild === "debian" ? "nvidia" : "open"
-    // With no NVIDIA driver yet, a card that can use NVIDIA's build starts on
-    // it: Debian's 550 has no explicit sync, so Xwayland games flicker on it.
+    // A card NVIDIA's build drives starts on it, with no NVIDIA driver yet or
+    // with Debian's 550 installed: that has no explicit sync, so Xwayland
+    // games flicker on it. Picked only; nothing changes until the button.
     // Not after the trial put the open driver back.
-    property string choice: page.installed === "open" && Graphics.canUseNvidiaBuild
-        && !Graphics.trialFailed && Graphics.nvidiaSeriesList.length > 0 ? "nvidia-own" : page.installed
+    property string choice: (page.installed === "nvidia" || (page.installed === "open" && !Graphics.trialFailed))
+        && Graphics.canUseNvidiaBuild ? "nvidia-own" : page.installed
+    readonly property bool offerDebian: page.installed === "nvidia" || (!Graphics.canUseNvidiaBuild && Graphics.canUseDebianBuild)
     // The series of NVIDIA's own build picked: the one installed, else the newest.
     property string series: Graphics.nvidiaSeries.length > 0 ? Graphics.nvidiaSeries : Graphics.nvidiaSeriesList[0]
     readonly property bool changing: page.choice !== page.installed
         || (page.choice === "nvidia-own" && page.series !== Graphics.nvidiaSeries)
 
+    // 550 lacks the explicit sync Xwayland needs (555 and newer), so
+    // Minecraft Java and other X11 games flicker, tear or crash in full
+    // screen. Where it is installed and NVIDIA's build drives the card, the
+    // page recommends switching; it never switches by itself.
     component DebianCard: UI.ChoiceCard {
         Layout.fillWidth: true
         title: qsTr("NVIDIA's driver, built by Debian")
-        // 550 lacks the explicit sync Xwayland needs (555 and newer), so
-        // Minecraft Java and other X11 games flicker or crash in full screen.
-        // Where that is the only choice, VSync on hides most of it.
         description: Graphics.canUseNvidiaBuild
-            ? qsTr("Made by NVIDIA, closed source, version 550 as Debian ships it. Supports cards up to the RTX 40 series. NVIDIA's build is better on this card: with 550, games that run through Xwayland, like Minecraft Java Edition, can flicker or crash in full screen.")
-            : qsTr("Much faster in games and 3D. Made by NVIDIA, closed source, version 550 as Debian ships it. Supports GeForce GTX 900 series cards up to RTX 40 series. If a game flickers, turning on VSync in its settings usually helps.")
+            ? qsTr("Installed now. Version 550 as Debian ships it, which Wild OS no longer offers for this card: it is buggier, particularly with VSync. With VSync off games can flicker and tear, and games that run through Xwayland, like Minecraft Java Edition, can crash in full screen. NVIDIA's own build above fixes that.")
+            : qsTr("Faster in games and 3D than the open driver. Version 550 as Debian ships it, the one NVIDIA driver on offer for this card. It is buggier than NVIDIA's own build, particularly with VSync: with VSync off games can flicker and tear, and games that run through Xwayland, like Minecraft Java Edition, can crash in full screen. Turning on VSync in a game's settings avoids most of it.")
         showIndicator: true
         checkable: false
         checked: page.choice === "nvidia"
@@ -125,20 +129,14 @@ PageScroll {
             onClicked: page.choice = "open"
         }
 
-        // Cards that can use NVIDIA's build get it first and recommended;
-        // older ones keep Debian's 550 as their choice, NVIDIA's greyed out
-        // below it.
-        DebianCard {
-            visible: Graphics.canUseNvidiaBuild
-        }
-
         UI.ChoiceCard {
             Layout.fillWidth: true
+            visible: Graphics.canUseNvidiaBuild || page.offerDebian
             title: qsTr("NVIDIA's driver, built by NVIDIA")
             note: Graphics.canUseNvidiaBuild ? qsTr("Recommended") : ""
             description: Graphics.canUseNvidiaBuild
-                ? qsTr("NVIDIA's newest drivers, straight from NVIDIA, with HDR and variable refresh rate on the desktop. Choose the version below; updates within it come with Wild OS's.")
-                : qsTr("Needs a GeForce GTX 16 or RTX 20 series card or newer, so this card can't use it.")
+                ? qsTr("NVIDIA's drivers, straight from NVIDIA, with HDR and variable refresh rate on the desktop. Choose the version below: only the ones that support this card are listed. Updates within it come with Wild OS's.")
+                : qsTr("None of the versions Wild OS offers support this card, so it can't use it.")
             showIndicator: true
             checkable: false
             checked: page.choice === "nvidia-own"
@@ -175,15 +173,36 @@ PageScroll {
         }
 
         DebianCard {
-            visible: !Graphics.canUseNvidiaBuild
+            visible: page.offerDebian
+        }
+
+        // Kepler (GTX 600 and 700) and older: no driver of NVIDIA's on offer
+        // supports them on this kernel.
+        UI.Card {
+            Layout.fillWidth: true
+            visible: !Graphics.canUseNvidiaBuild && !page.offerDebian
+            tinted: true
+            padding: 18
+
+            ColumnLayout {
+                width: parent.width
+
+                UI.Label {
+                    Layout.fillWidth: true
+                    text: qsTr("NVIDIA's current drivers no longer support this card, so the open driver is the one for it. It runs the desktop, video and lighter games.")
+                    color: UI.Style.inkMuted
+                    wrapMode: Text.WordWrap
+                }
+            }
         }
 
         UI.Button {
             visible: page.changing && !Graphics.busy
             text: page.choice === "open" ? qsTr("Go back to the open driver")
                 : page.choice === "nvidia-own" && page.installed === "nvidia-own" ? qsTr("Change to version %1").arg(page.series)
+                : page.choice === "nvidia-own" && page.installed === "nvidia" ? qsTr("Switch to NVIDIA's own build, version %1").arg(page.series)
                 : page.choice === "nvidia-own" ? qsTr("Install NVIDIA's driver, version %1").arg(page.series)
-                : qsTr("Install NVIDIA's driver")
+                : qsTr("Install Debian's NVIDIA driver")
             onClicked: Graphics.useDriver(page.choice, page.choice === "nvidia-own" ? page.series : "")
         }
     }

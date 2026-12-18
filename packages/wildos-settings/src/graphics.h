@@ -9,8 +9,9 @@
 class QProcess;
 
 // Settings > System > Display > Graphics driver: an NVIDIA card can use the
-// open driver Wild OS ships (nouveau), NVIDIA's driver as Debian builds it,
-// or NVIDIA's driver as NVIDIA builds it, in a series of its choosing.
+// open driver Wild OS ships (nouveau) or NVIDIA's driver as NVIDIA builds
+// it, in a series that drives the card. NVIDIA's driver as Debian builds it
+// (550) is offered only to a card none of those series drive.
 // settings-graphics-driver does the switching as root and reports its steps;
 // with Secure Boot on it also queues this PC's module key and prints the code
 // the firmware asks for at the next restart.
@@ -33,10 +34,12 @@ class Graphics : public QObject
     Q_PROPERTY(QString nvidiaSeries READ nvidiaSeries NOTIFY changed)
     // The driver's version as installed ("620.70.10"), or empty.
     Q_PROPERTY(QString nvidiaVersion READ nvidiaVersion NOTIFY changed)
-    // NVIDIA's own build drives GTX 16 and RTX 20 series cards and newer.
+    // Some series of NVIDIA's own build on offer drives this card.
     Q_PROPERTY(bool canUseNvidiaBuild READ canUseNvidiaBuild CONSTANT)
-    // The series of NVIDIA's own build on offer, newest first.
+    // The series of NVIDIA's own build on offer for this card, newest first.
     Q_PROPERTY(QStringList nvidiaSeriesList READ nvidiaSeriesList CONSTANT)
+    // Debian's 550 supports this card.
+    Q_PROPERTY(bool canUseDebianBuild READ canUseDebianBuild CONSTANT)
     Q_PROPERTY(bool secureBoot READ secureBoot CONSTANT)
     // What is installed and what is running differ until the next start-up.
     Q_PROPERTY(bool restartNeeded READ restartNeeded NOTIFY changed)
@@ -77,6 +80,7 @@ public:
     QString nvidiaVersion() const;
     bool canUseNvidiaBuild() const;
     QStringList nvidiaSeriesList() const;
+    bool canUseDebianBuild() const;
     bool secureBoot() const;
     bool restartNeeded() const;
     bool busy() const { return m_process != nullptr; }
@@ -111,6 +115,8 @@ private:
 
     QString m_device; // /sys/bus/pci/devices/<address>
     QString m_name;
+    QStringList m_series;
+    bool m_debianSupported = false;
     QProcess *m_process = nullptr;
     QString m_step;
     QString m_reason;

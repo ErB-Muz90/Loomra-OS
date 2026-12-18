@@ -7071,10 +7071,6 @@
             <translation>Non è stato possibile cambiare il driver. Controlla la connessione a Internet e riprova.</translation>
         </message>
         <message>
-            <source>NVIDIA's own build needs a GeForce GTX 16 or RTX 20 series card or newer, so the driver was not changed.</source>
-            <translation>La build di NVIDIA richiede una scheda GeForce serie GTX 16 o RTX 20 o più recente, quindi il driver non è stato cambiato.</translation>
-        </message>
-        <message>
             <source>%1 of %2</source>
             <translation>%1 di %2</translation>
         </message>
@@ -7146,6 +7142,10 @@
             <source>The package manager stopped before changing anything. It said: %1</source>
             <translation>Il gestore pacchetti si è fermato prima di cambiare qualcosa. Messaggio: %1</translation>
         </message>
+        <message>
+            <source>This version of NVIDIA's driver doesn't support this graphics card, so the driver was not changed.</source>
+            <translation type="unfinished" />
+        </message>
     </context>
     <context>
         <name>GraphicsDriverPage</name>
@@ -7184,10 +7184,6 @@
         <message>
             <source>Comes with Wild OS and works on every NVIDIA card. Fine for everyday use, slower in games and 3D.</source>
             <translation>Incluso in Wild OS e funziona con ogni scheda NVIDIA. Va bene per l'uso quotidiano, più lento nei giochi e nel 3D.</translation>
-        </message>
-        <message>
-            <source>Install NVIDIA's driver</source>
-            <translation>Installa il driver NVIDIA</translation>
         </message>
         <message>
             <source>Go back to the open driver</source>
@@ -7238,14 +7234,6 @@
             <translation>Driver NVIDIA, compilato da NVIDIA</translation>
         </message>
         <message>
-            <source>NVIDIA's newest drivers, straight from NVIDIA, with HDR and variable refresh rate on the desktop. Choose the version below; updates within it come with Wild OS's.</source>
-            <translation>I driver NVIDIA più recenti, direttamente da NVIDIA, con HDR e frequenza di aggiornamento variabile sul desktop. Scegli la versione qui sotto; i suoi aggiornamenti arrivano con quelli di Wild OS.</translation>
-        </message>
-        <message>
-            <source>Needs a GeForce GTX 16 or RTX 20 series card or newer, so this card can't use it.</source>
-            <translation>Richiede una scheda GeForce serie GTX 16 o RTX 20 o più recente, quindi questa scheda non può usarlo.</translation>
-        </message>
-        <message>
             <source>Version</source>
             <translation>Versione</translation>
         </message>
@@ -7294,16 +7282,36 @@
             <translation>Mostra dettagli</translation>
         </message>
         <message>
-            <source>Made by NVIDIA, closed source, version 550 as Debian ships it. Supports cards up to the RTX 40 series. NVIDIA's build is better on this card: with 550, games that run through Xwayland, like Minecraft Java Edition, can flicker or crash in full screen.</source>
-            <translation>Realizzato da NVIDIA, closed source, versione 550 come la distribuisce Debian. Supporta le schede fino alla serie RTX 40. Su questa scheda è meglio la versione di NVIDIA: con la 550, i giochi che passano da Xwayland, come Minecraft Java Edition, possono sfarfallare o bloccarsi a schermo intero.</translation>
-        </message>
-        <message>
-            <source>Much faster in games and 3D. Made by NVIDIA, closed source, version 550 as Debian ships it. Supports GeForce GTX 900 series cards up to RTX 40 series. If a game flickers, turning on VSync in its settings usually helps.</source>
-            <translation>Molto più veloce nei giochi e nel 3D. Realizzato da NVIDIA, closed source, versione 550 come la distribuisce Debian. Supporta le schede GeForce dalla serie GTX 900 alla serie RTX 40. Se un gioco sfarfalla, di solito aiuta attivare il VSync nelle sue impostazioni.</translation>
-        </message>
-        <message>
             <source>Recommended</source>
             <translation>Consigliato</translation>
+        </message>
+        <message>
+            <source>Installed now. Version 550 as Debian ships it, which Wild OS no longer offers for this card: it is buggier, particularly with VSync. With VSync off games can flicker and tear, and games that run through Xwayland, like Minecraft Java Edition, can crash in full screen. NVIDIA's own build above fixes that.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Faster in games and 3D than the open driver. Version 550 as Debian ships it, the one NVIDIA driver on offer for this card. It is buggier than NVIDIA's own build, particularly with VSync: with VSync off games can flicker and tear, and games that run through Xwayland, like Minecraft Java Edition, can crash in full screen. Turning on VSync in a game's settings avoids most of it.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>NVIDIA's drivers, straight from NVIDIA, with HDR and variable refresh rate on the desktop. Choose the version below: only the ones that support this card are listed. Updates within it come with Wild OS's.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>None of the versions Wild OS offers support this card, so it can't use it.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>NVIDIA's current drivers no longer support this card, so the open driver is the one for it. It runs the desktop, video and lighter games.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Switch to NVIDIA's own build, version %1</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Install Debian's NVIDIA driver</source>
+            <translation type="unfinished" />
         </message>
     </context>
     <context>

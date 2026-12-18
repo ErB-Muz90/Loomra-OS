@@ -4,15 +4,17 @@
 # Graphics driver. Runs as root through pkexec
 # (org.wildos.settings.graphics-driver).
 #
-#   nvidia          NVIDIA's driver as Debian builds it (550, for every card
-#                   from the GTX 900 series). Exit 4 when Debian's driver
-#                   doesn't support this card (nvidia-detect decides).
+#   nvidia          NVIDIA's driver as Debian builds it (550). Settings
+#                   offers it only for a card no series of NVIDIA's own build
+#                   drives: it has no explicit sync, so games flicker and
+#                   crash more. Exit 4 when Debian's driver doesn't support
+#                   this card (nvidia-detect decides).
 #   nvidia-own VER  NVIDIA's driver as NVIDIA builds it, from NVIDIA's own
-#                   Debian 13 repository, kept to the VER series (one of
-#                   BRANCHES below). Newer, and what HDR and variable refresh
-#                   on the desktop need; GTX 16 and RTX 20 series cards and
-#                   newer only (NVIDIA's open kernel module). Exit 7 for an
-#                   older card.
+#                   repository, kept to the VER series (one of BRANCHES
+#                   below). Exit 7 when that series doesn't drive this card
+#                   (nvidia-branches.tsv, from NVIDIA's own list per series).
+#   series          print the series of NVIDIA's own build on offer for this
+#                   PC's card, newest first, one per line (any user).
 #   open            remove NVIDIA's driver; nouveau is back from the next
 #                   start-up.
 #
@@ -74,9 +76,20 @@ OWN_URL=https://developer.download.nvidia.com/compute/cuda/repos/debian13/x86_64
 OWN_KEY=/usr/share/wildos/nvidia/nvidia-debian13.gpg
 OWN_SOURCES=/etc/apt/sources.list.d/wildos-nvidia-own.sources
 OWN_PREF=/etc/apt/preferences.d/wildos-nvidia-own.pref
-# The series offered: each one's newest release was built for Wild OS's
-# kernel before it was listed here. Settings lists the same, newest first.
+# The series offered, newest first: each one's newest release was built for
+# Wild OS's kernel before it was listed here, and Settings shows a card only
+# those that drive it.
 BRANCHES="620 615 610 595"
+# Series for cards before Turing (GTX 900, GTX 10, Titan V), which NVIDIA's
+# open kernel module does not drive: the closed module, and NVIDIA's Debian
+# 12 repository, the only one of NVIDIA's that carries 580. Not in BRANCHES
+# yet: that repository is signed with a key bound by SHA-1, which apt on
+# Debian 13 has refused since 1 February 2026.
+CLOSED_BRANCHES="580"
+CLOSED_URL=https://developer.download.nvidia.com/compute/cuda/repos/debian12/x86_64/
+CLOSED_KEY=/usr/share/wildos/nvidia/nvidia-debian12.gpg
+# Which series drive which card, by PCI device ID (tools/drivers/make-tables.sh).
+SERIES_TABLE=/usr/share/wildos/nvidia-branches.tsv
 
 # Wild OS installs without Recommends, and the parts a Wayland desktop draws
 # with are only Recommends of nvidia-driver: without the two GBM packages
@@ -90,10 +103,14 @@ PACKAGES="nvidia-driver nvidia-kernel-dkms
 # NVIDIA's own build: nvidia-open brings the open kernel module and the
 # driver. nvidia-smi and the suspend scripts are inside its own packages
 # there (separate ones conflict), and its firmware comes with the module.
-OWN_PACKAGES="nvidia-open
-    libnvidia-allocator1 libnvidia-egl-gbm1
+OWN_LIBS="libnvidia-allocator1 libnvidia-egl-gbm1
     nvidia-vulkan-icd libgles-nvidia1 libgles-nvidia2
     libnvidia-cfg1 libnvidia-encode1"
+OWN_PACKAGES="nvidia-open $OWN_LIBS"
+# The closed module has no meta package of its own: the same set nvidia-open
+# brings, with nvidia-kernel-dkms in place of the open module.
+CLOSED_PACKAGES="nvidia-driver nvidia-kernel-dkms nvidia-driver-cuda
+    libnvidia-fbc1 nvidia-settings nvidia-xconfig $OWN_LIBS"
 
 # Closing Settings must not stop an install halfway: dpkg and dkms killed
 # mid-build left a driver half installed and never built for a new kernel.
@@ -292,7 +309,7 @@ job_finish() {
     case $rc in
     4) message="Debian's NVIDIA driver doesn't support this graphics card, so it keeps the open driver." ;;
     5) message="NVIDIA's driver could not be installed whole on this PC, so the open driver was kept." ;;
-    7) message="NVIDIA's own build needs a GeForce GTX 16 or RTX 20 series card or newer, so the driver was not changed." ;;
+    7) message="This version of NVIDIA's driver doesn't support this graphics card, so the driver was not changed." ;;
     8) message="The package manager stopped before changing anything.${REASON:+ It said: $REASON}" ;;
     *) message="The driver could not be changed. Check the internet connection and try again." ;;
     esac
@@ -439,17 +456,22 @@ store_apps_driver() {
 # Debian's. 1001 lets a change of series go down as well as up.
 own_repo() {
     branch=$1
+    url=$OWN_URL key=$OWN_KEY egl=
+    if closed "$branch"; then
+        # Debian 13's egl-wayland is older than this series asks for.
+        url=$CLOSED_URL key=$CLOSED_KEY egl='src:egl-wayland src:egl-wayland:i386 '
+    fi
     printf '%s\n' '# Written by Wild OS Settings: NVIDIA'"'"'s own build of its driver.' \
         'Types: deb' \
-        "URIs: $OWN_URL" \
+        "URIs: $url" \
         'Suites: /' \
-        "Signed-By: $OWN_KEY" > "$OWN_SOURCES"
+        "Signed-By: $key" > "$OWN_SOURCES"
     printf '%s\n' "# Written by Wild OS Settings: NVIDIA's driver from NVIDIA, the $branch series." \
         'Package: src:nvidia-graphics-drivers src:nvidia-graphics-drivers:i386 src:nvidia-kmod-open src:nvidia-open src:nvidia-settings src:nvidia-xconfig src:nvidia-persistenced src:nvidia-modprobe' \
         "Pin: version $branch.*" \
         'Pin-Priority: 1001' \
         '' \
-        'Package: src:egl-wayland2 src:egl-wayland2:i386 src:egl-x11 src:egl-x11:i386 src:nvidia-egl-gbm src:nvidia-egl-gbm:i386' \
+        "Package: ${egl}src:egl-wayland2 src:egl-wayland2:i386 src:egl-x11 src:egl-x11:i386 src:nvidia-egl-gbm src:nvidia-egl-gbm:i386" \
         'Pin: origin developer.download.nvidia.com' \
         'Pin-Priority: 1001' \
         '' \
@@ -463,22 +485,43 @@ own_repo() {
 # are on.
 own_packages() {
     list=$OWN_PACKAGES
+    closed "$1" && list=$CLOSED_PACKAGES
     if dpkg --print-foreign-architectures | grep -qx i386; then
         list="$list nvidia-driver-libs:i386"
     fi
     echo "$list"
 }
 
-# NVIDIA's open kernel module drives Turing (GTX 16, RTX 20) and every card
-# since; Turing's PCI device numbers start at 0x1e00.
-own_supported() {
+closed() {
+    case " $CLOSED_BRANCHES " in *" $1 "*) return 0 ;; esac
+    return 1
+}
+
+# The series on offer that drive this PC's NVIDIA card(s), newest first.
+# NVIDIA's own list for each series says which cards it drives; a card one
+# series doesn't know may be new since that series came out, or handed on
+# to a legacy driver.
+series_for_card() {
     for dev in /sys/bus/pci/devices/*; do
         [ "$(cat "$dev/vendor" 2>/dev/null)" = 0x10de ] || continue
         case $(cat "$dev/class" 2>/dev/null) in 0x03*) ;; *) continue ;; esac
-        [ $(($(cat "$dev/device"))) -ge $((0x1e00)) ] && return 0
+        id=$(sed 's/^0x//' "$dev/device" 2>/dev/null)
+        known=$(awk -F '\t' -v id="$id" '$1 == id { print $2 }' "$SERIES_TABLE" 2>/dev/null || true)
+        for branch in $BRANCHES; do
+            case " $known " in *" $branch "*) echo "$branch" ;; esac
+        done
+        return 0
     done
-    return 1
 }
+
+own_supported() {
+    series_for_card | grep -qx "$1"
+}
+
+if [ "${1:-}" = series ]; then
+    series_for_card
+    exit 0
+fi
 
 mkdir -p "$(dirname "$LOG")" "$STATE"
 
@@ -504,8 +547,8 @@ nvidia | nvidia-own)
             ;;
         esac
         build="nvidia $branch"
-        if ! own_supported; then
-            echo "NVIDIA's own build needs a GeForce GTX 16 or RTX 20 series card or newer." >&2
+        if ! own_supported "$branch"; then
+            echo "NVIDIA's driver $branch doesn't support this graphics card." >&2
             exit 7
         fi
     fi
@@ -529,7 +572,7 @@ nvidia | nvidia-own)
     }
     if [ -n "$branch" ]; then
         own_repo "$branch"
-        packages=$(own_packages)
+        packages=$(own_packages "$branch")
     else
         rm -f "$OWN_SOURCES" "$OWN_PREF"
         packages=$PACKAGES
@@ -619,29 +662,25 @@ nvidia | nvidia-own)
     run $APT install $headers dkms mokutil || not_changed "headers or dkms did not install"
     rm -rf "$keep_sources"
 
-    # One build at a time: Debian's and NVIDIA's each bring their own kernel
-    # module, and two would both claim the card. A change of series within
-    # NVIDIA's build is an upgrade or downgrade in place.
-    case $before in
-    "") ;;
-    nvidia*)
-        if [ -z "$branch" ]; then
-            step "Removing the driver installed now"
-            hint 3 replace
-            remove_nvidia
-            hint 3 long
-        fi
-        ;;
-    *)
-        if [ -n "$branch" ]; then
-            step "Removing the driver installed now"
-            hint 3 replace
-            remove_nvidia
-            own_repo "$branch"
-            hint 3 long
-        fi
-        ;;
-    esac
+    # One kernel module at a time: Debian's, NVIDIA's open one and NVIDIA's
+    # closed one each come in their own packages, and two would both claim
+    # the card. A change of series with the same module is an upgrade or
+    # downgrade in place.
+    module_of() {
+        case $1 in
+        "") ;;
+        "nvidia "*) if closed "${1#nvidia }"; then echo closed; else echo open; fi ;;
+        *) echo debian ;;
+        esac
+    }
+    was=$(module_of "$before")
+    if [ -n "$was" ] && [ "$was" != "$(module_of "$build")" ]; then
+        step "Removing the driver installed now"
+        hint 3 replace
+        remove_nvidia
+        [ -n "$branch" ] && own_repo "$branch"
+        hint 3 long
+    fi
 
     step "Installing NVIDIA's driver"
     # Unpacking, then dkms compiling the kernel module as the module's
@@ -807,7 +846,7 @@ open)
     step "Done"
     ;;
 *)
-    echo "usage: $0 nvidia | nvidia-own <series> | open" >&2
+    echo "usage: $0 nvidia | nvidia-own <series> | series | open" >&2
     exit 2
     ;;
 esac

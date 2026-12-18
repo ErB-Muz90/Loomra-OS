@@ -7071,10 +7071,6 @@
             <translation>ड्रायव्हर बदलता आला नाही. इंटरनेट कनेक्शन तपासा आणि पुन्हा प्रयत्न करा.</translation>
         </message>
         <message>
-            <source>NVIDIA's own build needs a GeForce GTX 16 or RTX 20 series card or newer, so the driver was not changed.</source>
-            <translation>NVIDIA च्या स्वतःच्या बिल्डसाठी GeForce GTX 16 किंवा RTX 20 मालिकेचे किंवा त्याहून नवीन कार्ड लागते, त्यामुळे ड्रायव्हर बदलला नाही.</translation>
-        </message>
-        <message>
             <source>%1 of %2</source>
             <translation>%2 पैकी %1</translation>
         </message>
@@ -7146,6 +7142,10 @@
             <source>The package manager stopped before changing anything. It said: %1</source>
             <translation>पॅकेज व्यवस्थापक काहीही बदलण्यापूर्वी थांबला. तो म्हणाला: %1</translation>
         </message>
+        <message>
+            <source>This version of NVIDIA's driver doesn't support this graphics card, so the driver was not changed.</source>
+            <translation type="unfinished" />
+        </message>
     </context>
     <context>
         <name>GraphicsDriverPage</name>
@@ -7184,10 +7184,6 @@
         <message>
             <source>Comes with Wild OS and works on every NVIDIA card. Fine for everyday use, slower in games and 3D.</source>
             <translation>Wild OS सोबत येतो आणि प्रत्येक NVIDIA कार्डवर चालतो. रोजच्या वापरासाठी उत्तम, गेम आणि 3D मध्ये संथ.</translation>
-        </message>
-        <message>
-            <source>Install NVIDIA's driver</source>
-            <translation>NVIDIA चा ड्रायव्हर इंस्टॉल करा</translation>
         </message>
         <message>
             <source>Go back to the open driver</source>
@@ -7238,14 +7234,6 @@
             <translation>NVIDIA चा ड्रायव्हर, NVIDIA ने बनवलेला</translation>
         </message>
         <message>
-            <source>NVIDIA's newest drivers, straight from NVIDIA, with HDR and variable refresh rate on the desktop. Choose the version below; updates within it come with Wild OS's.</source>
-            <translation>NVIDIA चे सर्वात नवीन ड्रायव्हर, थेट NVIDIA कडून, डेस्कटॉपवर HDR आणि व्हेरिएबल रिफ्रेश रेटसह. खाली आवृत्ती निवडा; तिचे अपडेट Wild OS च्या अपडेटसोबत येतात.</translation>
-        </message>
-        <message>
-            <source>Needs a GeForce GTX 16 or RTX 20 series card or newer, so this card can't use it.</source>
-            <translation>GeForce GTX 16 किंवा RTX 20 मालिकेचे किंवा त्याहून नवीन कार्ड लागते, त्यामुळे हे कार्ड तो वापरू शकत नाही.</translation>
-        </message>
-        <message>
             <source>Version</source>
             <translation>आवृत्ती</translation>
         </message>
@@ -7294,16 +7282,36 @@
             <translation>तपशील दाखवा</translation>
         </message>
         <message>
-            <source>Made by NVIDIA, closed source, version 550 as Debian ships it. Supports cards up to the RTX 40 series. NVIDIA's build is better on this card: with 550, games that run through Xwayland, like Minecraft Java Edition, can flicker or crash in full screen.</source>
-            <translation>NVIDIA ने बनवलेला, क्लोज्ड सोर्स, Debian देते ती आवृत्ती 550. RTX 40 मालिकेपर्यंतच्या कार्डना समर्थन देतो. या कार्डवर NVIDIA चा बिल्ड चांगला आहे: 550 वर Xwayland मधून चालणारे गेम, जसे Minecraft Java Edition, लुकलुकू शकतात किंवा फुल स्क्रीनमध्ये क्रॅश होऊ शकतात.</translation>
-        </message>
-        <message>
-            <source>Much faster in games and 3D. Made by NVIDIA, closed source, version 550 as Debian ships it. Supports GeForce GTX 900 series cards up to RTX 40 series. If a game flickers, turning on VSync in its settings usually helps.</source>
-            <translation>गेम आणि 3D मध्ये खूप वेगवान. NVIDIA ने बनवलेला, क्लोज्ड सोर्स, Debian देते ती आवृत्ती 550. GeForce GTX 900 मालिकेपासून RTX 40 मालिकेपर्यंतच्या कार्डना समर्थन देतो. एखादा गेम लुकलुकत असल्यास, त्याच्या सेटिंग्जमध्ये VSync चालू केल्याने सहसा मदत होते.</translation>
-        </message>
-        <message>
             <source>Recommended</source>
             <translation>शिफारस केलेले</translation>
+        </message>
+        <message>
+            <source>Installed now. Version 550 as Debian ships it, which Wild OS no longer offers for this card: it is buggier, particularly with VSync. With VSync off games can flicker and tear, and games that run through Xwayland, like Minecraft Java Edition, can crash in full screen. NVIDIA's own build above fixes that.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Faster in games and 3D than the open driver. Version 550 as Debian ships it, the one NVIDIA driver on offer for this card. It is buggier than NVIDIA's own build, particularly with VSync: with VSync off games can flicker and tear, and games that run through Xwayland, like Minecraft Java Edition, can crash in full screen. Turning on VSync in a game's settings avoids most of it.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>NVIDIA's drivers, straight from NVIDIA, with HDR and variable refresh rate on the desktop. Choose the version below: only the ones that support this card are listed. Updates within it come with Wild OS's.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>None of the versions Wild OS offers support this card, so it can't use it.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>NVIDIA's current drivers no longer support this card, so the open driver is the one for it. It runs the desktop, video and lighter games.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Switch to NVIDIA's own build, version %1</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Install Debian's NVIDIA driver</source>
+            <translation type="unfinished" />
         </message>
     </context>
     <context>

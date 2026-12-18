@@ -7067,10 +7067,6 @@
             <translation>드라이버를 변경할 수 없습니다. 인터넷 연결을 확인하고 다시 시도하세요.</translation>
         </message>
         <message>
-            <source>NVIDIA's own build needs a GeForce GTX 16 or RTX 20 series card or newer, so the driver was not changed.</source>
-            <translation>NVIDIA 자체 빌드에는 GeForce GTX 16 또는 RTX 20 시리즈 이상의 카드가 필요하므로 드라이버를 변경하지 않았습니다.</translation>
-        </message>
-        <message>
             <source>%1 of %2</source>
             <translation>%2 중 %1</translation>
         </message>
@@ -7142,6 +7138,10 @@
             <source>The package manager stopped before changing anything. It said: %1</source>
             <translation>패키지 관리자가 아무것도 변경하기 전에 중지되었습니다. 내용: %1</translation>
         </message>
+        <message>
+            <source>This version of NVIDIA's driver doesn't support this graphics card, so the driver was not changed.</source>
+            <translation type="unfinished" />
+        </message>
     </context>
     <context>
         <name>GraphicsDriverPage</name>
@@ -7180,10 +7180,6 @@
         <message>
             <source>Comes with Wild OS and works on every NVIDIA card. Fine for everyday use, slower in games and 3D.</source>
             <translation>Wild OS에 포함되어 있으며 모든 NVIDIA 카드에서 작동합니다. 일상적인 사용에는 충분하지만 게임과 3D에서는 느립니다.</translation>
-        </message>
-        <message>
-            <source>Install NVIDIA's driver</source>
-            <translation>NVIDIA 드라이버 설치</translation>
         </message>
         <message>
             <source>Go back to the open driver</source>
@@ -7234,14 +7230,6 @@
             <translation>NVIDIA 드라이버, NVIDIA 빌드</translation>
         </message>
         <message>
-            <source>NVIDIA's newest drivers, straight from NVIDIA, with HDR and variable refresh rate on the desktop. Choose the version below; updates within it come with Wild OS's.</source>
-            <translation>NVIDIA에서 직접 제공하는 최신 드라이버로, 데스크톱에서 HDR과 가변 주사율을 지원합니다. 아래에서 버전을 선택하세요. 해당 버전의 업데이트는 Wild OS 업데이트와 함께 제공됩니다.</translation>
-        </message>
-        <message>
-            <source>Needs a GeForce GTX 16 or RTX 20 series card or newer, so this card can't use it.</source>
-            <translation>GeForce GTX 16 또는 RTX 20 시리즈 이상의 카드가 필요하므로 이 카드에서는 사용할 수 없습니다.</translation>
-        </message>
-        <message>
             <source>Version</source>
             <translation>버전</translation>
         </message>
@@ -7290,16 +7278,36 @@
             <translation>세부 정보 표시</translation>
         </message>
         <message>
-            <source>Made by NVIDIA, closed source, version 550 as Debian ships it. Supports cards up to the RTX 40 series. NVIDIA's build is better on this card: with 550, games that run through Xwayland, like Minecraft Java Edition, can flicker or crash in full screen.</source>
-            <translation>NVIDIA가 만든 비공개 소스 드라이버로, Debian이 제공하는 버전 550입니다. RTX 40 시리즈까지의 카드를 지원합니다. 이 카드에는 NVIDIA 빌드가 더 좋습니다. 550에서는 Minecraft Java Edition처럼 Xwayland로 실행되는 게임이 깜박이거나 전체 화면에서 멈출 수 있습니다.</translation>
-        </message>
-        <message>
-            <source>Much faster in games and 3D. Made by NVIDIA, closed source, version 550 as Debian ships it. Supports GeForce GTX 900 series cards up to RTX 40 series. If a game flickers, turning on VSync in its settings usually helps.</source>
-            <translation>게임과 3D에서 훨씬 빠릅니다. NVIDIA가 만든 비공개 소스 드라이버로, Debian이 제공하는 버전 550입니다. GeForce GTX 900 시리즈부터 RTX 40 시리즈까지의 카드를 지원합니다. 게임이 깜박이면 게임 설정에서 VSync를 켜면 대개 나아집니다.</translation>
-        </message>
-        <message>
             <source>Recommended</source>
             <translation>추천</translation>
+        </message>
+        <message>
+            <source>Installed now. Version 550 as Debian ships it, which Wild OS no longer offers for this card: it is buggier, particularly with VSync. With VSync off games can flicker and tear, and games that run through Xwayland, like Minecraft Java Edition, can crash in full screen. NVIDIA's own build above fixes that.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Faster in games and 3D than the open driver. Version 550 as Debian ships it, the one NVIDIA driver on offer for this card. It is buggier than NVIDIA's own build, particularly with VSync: with VSync off games can flicker and tear, and games that run through Xwayland, like Minecraft Java Edition, can crash in full screen. Turning on VSync in a game's settings avoids most of it.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>NVIDIA's drivers, straight from NVIDIA, with HDR and variable refresh rate on the desktop. Choose the version below: only the ones that support this card are listed. Updates within it come with Wild OS's.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>None of the versions Wild OS offers support this card, so it can't use it.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>NVIDIA's current drivers no longer support this card, so the open driver is the one for it. It runs the desktop, video and lighter games.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Switch to NVIDIA's own build, version %1</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Install Debian's NVIDIA driver</source>
+            <translation type="unfinished" />
         </message>
     </context>
     <context>

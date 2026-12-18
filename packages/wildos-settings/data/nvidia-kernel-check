@@ -24,7 +24,7 @@ fi
 kver=${1:-$(uname -r)}
 LOG=/var/log/wildos/graphics-driver.log
 
-# Debian's build of the driver or NVIDIA's own (its open module).
+# Debian's build of the driver, or NVIDIA's own with its open or closed module.
 [ -e /var/lib/dpkg/info/nvidia-kernel-dkms.list ] || [ -e /var/lib/dpkg/info/nvidia-kernel-open-dkms.list ] || exit 0
 
 # Debian's module is called nvidia-current, NVIDIA's nvidia.

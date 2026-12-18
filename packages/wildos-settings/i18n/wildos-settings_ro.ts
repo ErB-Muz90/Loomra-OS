@@ -7075,10 +7075,6 @@
             <translation>Driverul nu a putut fi schimbat. Verificați conexiunea la internet și încercați din nou.</translation>
         </message>
         <message>
-            <source>NVIDIA's own build needs a GeForce GTX 16 or RTX 20 series card or newer, so the driver was not changed.</source>
-            <translation>Versiunea proprie a NVIDIA necesită o placă GeForce din seria GTX 16 sau RTX 20 ori mai nouă, așa că driverul nu a fost schimbat.</translation>
-        </message>
-        <message>
             <source>%1 of %2</source>
             <translation>%1 din %2</translation>
         </message>
@@ -7150,6 +7146,10 @@
             <source>The package manager stopped before changing anything. It said: %1</source>
             <translation>Managerul de pachete s-a oprit înainte de a modifica ceva. A raportat: %1</translation>
         </message>
+        <message>
+            <source>This version of NVIDIA's driver doesn't support this graphics card, so the driver was not changed.</source>
+            <translation type="unfinished" />
+        </message>
     </context>
     <context>
         <name>GraphicsDriverPage</name>
@@ -7188,10 +7188,6 @@
         <message>
             <source>Comes with Wild OS and works on every NVIDIA card. Fine for everyday use, slower in games and 3D.</source>
             <translation>Vine cu Wild OS și funcționează pe orice placă NVIDIA. Bun pentru utilizarea de zi cu zi, mai lent în jocuri și 3D.</translation>
-        </message>
-        <message>
-            <source>Install NVIDIA's driver</source>
-            <translation>Instalare driver NVIDIA</translation>
         </message>
         <message>
             <source>Go back to the open driver</source>
@@ -7242,14 +7238,6 @@
             <translation>Driverul NVIDIA, compilat de NVIDIA</translation>
         </message>
         <message>
-            <source>NVIDIA's newest drivers, straight from NVIDIA, with HDR and variable refresh rate on the desktop. Choose the version below; updates within it come with Wild OS's.</source>
-            <translation>Cele mai noi drivere NVIDIA, direct de la NVIDIA, cu HDR și rată de reîmprospătare variabilă pe desktop. Alegeți versiunea de mai jos; actualizările ei vin odată cu cele ale Wild OS.</translation>
-        </message>
-        <message>
-            <source>Needs a GeForce GTX 16 or RTX 20 series card or newer, so this card can't use it.</source>
-            <translation>Necesită o placă GeForce din seria GTX 16 sau RTX 20 ori mai nouă, așa că această placă nu îl poate folosi.</translation>
-        </message>
-        <message>
             <source>Version</source>
             <translation>Versiune</translation>
         </message>
@@ -7298,16 +7286,36 @@
             <translation>Afișare detalii</translation>
         </message>
         <message>
-            <source>Made by NVIDIA, closed source, version 550 as Debian ships it. Supports cards up to the RTX 40 series. NVIDIA's build is better on this card: with 550, games that run through Xwayland, like Minecraft Java Edition, can flicker or crash in full screen.</source>
-            <translation>Creat de NVIDIA, cu sursă închisă, versiunea 550 așa cum o livrează Debian. Acceptă plăci până la seria RTX 40. Pe această placă, varianta NVIDIA este mai bună: cu 550, jocurile care rulează prin Xwayland, precum Minecraft Java Edition, pot pâlpâi sau se pot bloca pe ecran complet.</translation>
-        </message>
-        <message>
-            <source>Much faster in games and 3D. Made by NVIDIA, closed source, version 550 as Debian ships it. Supports GeForce GTX 900 series cards up to RTX 40 series. If a game flickers, turning on VSync in its settings usually helps.</source>
-            <translation>Mult mai rapid în jocuri și 3D. Creat de NVIDIA, cu sursă închisă, versiunea 550 așa cum o livrează Debian. Acceptă plăcile GeForce din seria GTX 900 până la seria RTX 40. Dacă un joc pâlpâie, de obicei ajută să activezi VSync în setările lui.</translation>
-        </message>
-        <message>
             <source>Recommended</source>
             <translation>Recomandat</translation>
+        </message>
+        <message>
+            <source>Installed now. Version 550 as Debian ships it, which Wild OS no longer offers for this card: it is buggier, particularly with VSync. With VSync off games can flicker and tear, and games that run through Xwayland, like Minecraft Java Edition, can crash in full screen. NVIDIA's own build above fixes that.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Faster in games and 3D than the open driver. Version 550 as Debian ships it, the one NVIDIA driver on offer for this card. It is buggier than NVIDIA's own build, particularly with VSync: with VSync off games can flicker and tear, and games that run through Xwayland, like Minecraft Java Edition, can crash in full screen. Turning on VSync in a game's settings avoids most of it.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>NVIDIA's drivers, straight from NVIDIA, with HDR and variable refresh rate on the desktop. Choose the version below: only the ones that support this card are listed. Updates within it come with Wild OS's.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>None of the versions Wild OS offers support this card, so it can't use it.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>NVIDIA's current drivers no longer support this card, so the open driver is the one for it. It runs the desktop, video and lighter games.</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Switch to NVIDIA's own build, version %1</source>
+            <translation type="unfinished" />
+        </message>
+        <message>
+            <source>Install Debian's NVIDIA driver</source>
+            <translation type="unfinished" />
         </message>
     </context>
     <context>

@@ -480,15 +480,15 @@ QString pciConnection(const QString &address)
     return QCoreApplication::translate("Devices", "Inside this PC, in PCI slot %1").arg(address);
 }
 
-// NVIDIA cards Debian's nvidia-driver drives: Maxwell (GeForce GTX 900,
-// device IDs from 0x1340) up to Ada (RTX 40). Older ones need legacy
-// drivers Debian no longer ships and RTX 50 cards (0x2b00 on) need a newer
-// driver, so the open driver is the best those can have here.
+// NVIDIA cards Settings > Graphics driver has a driver of NVIDIA's for:
+// Maxwell (GeForce GTX 900, device IDs from 0x1340) and every card since.
+// Older ones need legacy drivers Wild OS doesn't offer, so
+// the open driver is the best those can have here.
 bool nvidiaSupported(const QString &product)
 {
     bool ok = false;
     const uint id = product.toUInt(&ok, 16);
-    return ok && id >= 0x1340 && id < 0x2b00;
+    return ok && id >= 0x1340;
 }
 
 QVariantList scanAll(const QJsonObject &root, bool rootAnswered)

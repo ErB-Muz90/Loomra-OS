@@ -1,3 +1,16 @@
+wildos-settings (0.1.252) trixie; urgency=medium
+
+  * Settings > Graphics driver offers NVIDIA's own build first, listing only
+    the versions NVIDIA says support the card. Debian's 550 is shown only
+    for a card none of them support, with a plain warning about VSync
+    flicker, tearing and full-screen crashes. PCs on Debian's 550 keep it,
+    are told once and get a one-click switch to NVIDIA's own build.
+    Kepler cards and older get a short note that the open driver is the
+    one for them. The closed-module path for NVIDIA's 580 series (GTX 900,
+    GTX 10, Titan V) is in place but not offered yet.
+
+ -- Wild OS Developers <dev@wildos.io>  Fri, 18 Dec 2026 11:24:27 +0000
+
 wildos-settings (0.1.251) trixie; urgency=medium
 
   * The newest strings are translated into all 43 languages.
