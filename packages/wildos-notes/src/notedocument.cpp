@@ -1,4 +1,5 @@
 #include "notedocument.h"
+#include "regionlocale.h"
 #include "markdowneditor.h"
 #include "notestore.h"
 
@@ -482,7 +483,8 @@ bool NoteDocument::exportPdf(const QUrl &url)
         QPdfWriter writer(&file);
         writer.setTitle(title());
         writer.setCreator(QStringLiteral("Wild OS Notes"));
-        writer.setPageSize(QPageSize(QLocale().measurementSystem() == QLocale::ImperialUSSystem ? QPageSize::Letter : QPageSize::A4));
+        // The paper chosen in Settings > Language and region.
+        writer.setPageSize(QPageSize(RegionLocale::letterPaper() ? QPageSize::Letter : QPageSize::A4));
         QTextDocument out;
         fillPrintable(out, printable(), noteDir());
         out.print(&writer);

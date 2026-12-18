@@ -148,7 +148,8 @@ Item {
                             spacing: 6
 
                             Repeater {
-                                model: [1, 2, 3, 4, 5, 6, 7]
+                                // From the regional format's first day of the week.
+                                model: [0, 1, 2, 3, 4, 5, 6].map(i => (Qt.locale(UI.RegionFormat.time).firstDayOfWeek + i + 6) % 7 + 1)
                                 delegate: DayChip {
                                     required property int modelData
                                     day: modelData

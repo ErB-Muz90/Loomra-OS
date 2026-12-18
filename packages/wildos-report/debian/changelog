@@ -1,3 +1,11 @@
+wildos-report (0.1.22) trixie; urgency=medium
+
+  * Times and dates in the report follow the 12 or 24-hour clock and the
+    date order chosen in Settings, and screenshot and video sizes the
+    number format.
+
+ -- Wild OS Developers <dev@wildos.io>  Fri, 18 Dec 2026 14:58:21 +0000
+
 wildos-report (0.1.21) trixie; urgency=medium
 
   * Record a video beside Take a screenshot, like Feedback Hub's

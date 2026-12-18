@@ -1,4 +1,5 @@
 #include "notestore.h"
+#include "regionlocale.h"
 #include "clockformat.h"
 #include "notefile.h"
 
@@ -879,6 +880,32 @@ void NoteStore::saveCreatedSoon()
     m_saveCreated.start();
 }
 
+// Day and month names in the display language, as WildOS.UI picks
+// translations, laid out as the regional format chosen for dates.
+static QLocale namesLocale()
+{
+    const QStringList languages = QLocale::system().uiLanguages();
+    if (languages.isEmpty() || languages.first().startsWith(QLatin1String("en")) || languages.first() == QLatin1String("C")) {
+        return QLocale(QLocale::English, QLocale::UnitedKingdom);
+    }
+    return QLocale(languages.first());
+}
+
+// "9 Nov", "Nov 9", "9 November 2026", "November 9, 2026": the regional long
+// date without its weekday.
+static QString regionalDate(const QDate &day, bool withYear, bool shortMonth)
+{
+    QString format = RegionLocale::time().dateFormat(QLocale::LongFormat);
+    format.remove(QRegularExpression(QStringLiteral("d{4}[,.\\s]*")));
+    if (!withYear) {
+        format.remove(QRegularExpression(QStringLiteral("[,.\\s]*y+[.\u5e74]?")));
+    }
+    if (shortMonth) {
+        format.replace(QStringLiteral("MMMM"), QStringLiteral("MMM"));
+    }
+    return namesLocale().toString(day, format.trimmed());
+}
+
 QString NoteStore::dateText(const QDateTime &when)
 {
     if (!when.isValid()) {
@@ -886,17 +913,13 @@ QString NoteStore::dateText(const QDateTime &when)
     }
     const QDate day = when.date();
     const QDate today = QDate::currentDate();
-    const QLocale locale;
     if (day == today) {
         return tr("Today");
     }
     if (day < today && day.daysTo(today) < 7) {
-        return locale.toString(day, QStringLiteral("ddd"));
+        return namesLocale().toString(day, QStringLiteral("ddd"));
     }
-    if (day.year() == today.year()) {
-        return locale.toString(day, QStringLiteral("d MMM"));
-    }
-    return locale.toString(day, QStringLiteral("d MMM yyyy"));
+    return regionalDate(day, day.year() != today.year(), true);
 }
 
 QString NoteStore::editedText(const QDateTime &when)
@@ -906,7 +929,6 @@ QString NoteStore::editedText(const QDateTime &when)
     }
     const QDate day = when.date();
     const QDate today = QDate::currentDate();
-    const QLocale locale;
     const QString time = ClockFormat::time(when.time());
     if (day == today) {
         return tr("Edited today at %1").arg(time);
@@ -915,12 +937,12 @@ QString NoteStore::editedText(const QDateTime &when)
         return tr("Edited yesterday at %1").arg(time);
     }
     if (day < today && day.daysTo(today) < 7) {
-        return tr("Edited %1 at %2").arg(locale.toString(day, QStringLiteral("dddd")), time);
+        return tr("Edited %1 at %2").arg(namesLocale().toString(day, QStringLiteral("dddd")), time);
     }
     if (day.year() == today.year()) {
-        return tr("Edited %1 at %2").arg(locale.toString(day, QStringLiteral("d MMMM")), time);
+        return tr("Edited %1 at %2").arg(regionalDate(day, false, false), time);
     }
-    return tr("Edited %1").arg(locale.toString(day, QStringLiteral("d MMMM yyyy")));
+    return tr("Edited %1").arg(regionalDate(day, true, false));
 }
 
 void NoteStore::saveCreatedNow()

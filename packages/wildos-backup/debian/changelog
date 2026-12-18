@@ -1,3 +1,11 @@
+wildos-backup (0.1.19) trixie; urgency=medium
+
+  * Backup times follow the 12 or 24-hour clock chosen in Settings, dates
+    its date order, and the schedule's days start on the regional format's
+    first day of the week.
+
+ -- Wild OS Developers <dev@wildos.io>  Fri, 18 Dec 2026 14:58:21 +0000
+
 wildos-backup (0.1.18) trixie; urgency=medium
 
   * Network drives mounted in the Home folder are left out of backups and

@@ -1,6 +1,7 @@
 import QtQuick
 import WildOS.Cooler
 import WildOS.Cooler.Faces
+import WildOS.UI as UI
 
 // A face from WildOS.Cooler.Faces at this item's size. Only FacePreview
 // loads this file, and only when that module is built into the window.
@@ -27,6 +28,10 @@ Item {
         ringFrom: CoolerApp.ringTheme ? host.accent : CoolerApp.ringFrom
         ringTo: CoolerApp.ringTheme ? host.accent : CoolerApp.ringTo
         hotRed: CoolerApp.turnRedWhenHot
+        timeFormat: /a/i.test(UI.TimeFormat.shortFormat.replace(/'[^']*'/g, "")) ? "h:mm" : "HH:mm"
+        // The regional long date without its year, and no comma after the
+        // weekday, as the taskbar clock writes it.
+        dateFormat: Qt.locale(UI.RegionFormat.time).dateFormat(Locale.LongFormat).replace(/[,.\s]*y+[.年]?/, "").trim().replace(/^dddd, d MMMM$/, "dddd d MMMM")
         pictureFolder: CoolerApp.pictureFolder
         // Each picture shows the way it is set, asked again whenever any
         // picture's options change (the three below say when).

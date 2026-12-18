@@ -1,4 +1,6 @@
 #include "report.h"
+#include "clockformat.h"
+#include "regionlocale.h"
 #include "issuewatch.h"
 #include "parts.h"
 #include "sysinfo.h"
@@ -101,7 +103,21 @@ QString sizeName(qint64 bytes)
     if (bytes < 1024 * 1024) {
         return QCoreApplication::translate("Report", "%1 KB").arg(qMax<qint64>(1, qRound64(bytes / 1024.0)));
     }
-    return QCoreApplication::translate("Report", "%1 MB").arg(QLocale(QLocale::English, QLocale::UnitedKingdom).toString(bytes / (1024.0 * 1024.0), 'f', 1));
+    return QCoreApplication::translate("Report", "%1 MB").arg(RegionLocale::numeric().toString(bytes / (1024.0 * 1024.0), 'f', 1));
+}
+
+// "9 November", "November 9": the regional long date without the weekday
+// or year, with the month named in the display language.
+static QString dayAndMonth(const QDate &day)
+{
+    const QStringList languages = QLocale::system().uiLanguages();
+    const QLocale names = languages.isEmpty() || languages.first().startsWith(QLatin1String("en")) || languages.first() == QLatin1String("C")
+        ? QLocale(QLocale::English, QLocale::UnitedKingdom)
+        : QLocale(languages.first());
+    QString format = RegionLocale::time().dateFormat(QLocale::LongFormat);
+    format.remove(QRegularExpression(QStringLiteral("d{4}[,.\\s]*")));
+    format.remove(QRegularExpression(QStringLiteral("[,.\\s]*y+[.\u5e74]?")));
+    return names.toString(day, format.trimmed());
 }
 
 // The local files among `urls` that open as pictures. A copied file in
@@ -535,8 +551,8 @@ QPair<QDateTime, QDateTime> Report::window() const
 QString Report::windowText() const
 {
     const auto [since, until] = window();
-    const QString from = since.toString(QStringLiteral("HH:mm"));
-    const QString to = until.toString(QStringLiteral("HH:mm"));
+    const QString from = ClockFormat::time(since.time());
+    const QString to = ClockFormat::time(until.time());
     return until.date() != QDate::currentDate() ? tr("%1 to %2 yesterday").arg(from, to) : tr("%1 to %2").arg(from, to);
 }
 
@@ -572,7 +588,7 @@ QVariantList Report::screenshots() const
         const QString name = m_shotNames.value(path);
         list.append(QVariantMap{
             {QStringLiteral("url"), QUrl::fromLocalFile(path)},
-            {QStringLiteral("label"), name.isEmpty() ? tr("Screenshot, %1").arg(info.lastModified().toString(QStringLiteral("HH:mm"))) : name},
+            {QStringLiteral("label"), name.isEmpty() ? tr("Screenshot, %1").arg(ClockFormat::time(info.lastModified().time())) : name},
             {QStringLiteral("size"), sizeName(info.size())},
         });
     }
@@ -582,15 +598,15 @@ QVariantList Report::screenshots() const
 QString Report::crashNote() const
 {
     if (!m_eventTitle.isEmpty()) {
-        const QString at = m_eventTime.date() == QDate::currentDate() ? m_eventTime.toString(QStringLiteral("HH:mm"))
-                                                                      : m_eventTime.toString(QStringLiteral("d MMMM, HH:mm"));
+        const QString at = m_eventTime.date() == QDate::currentDate() ? ClockFormat::time(m_eventTime.time())
+                                                                      : dayAndMonth(m_eventTime.date()) + QStringLiteral(", ") + ClockFormat::time(m_eventTime.time());
         return tr("From History: %1, %2. Its details are added for you.").arg(m_eventTitle, at);
     }
     if (!m_crashTime.isValid()) {
         return {};
     }
     const QString app = m_crashApp.isEmpty() ? Parts::shownName(Parts::byId(m_part)) : m_crashApp;
-    return tr("%1 closed unexpectedly at %2. Its details are added for you.").arg(app, m_crashTime.toString(QStringLiteral("HH:mm")));
+    return tr("%1 closed unexpectedly at %2. Its details are added for you.").arg(app, ClockFormat::time(m_crashTime.time()));
 }
 
 void Report::takeScreenshot()
@@ -663,7 +679,7 @@ QVariantList Report::videos() const
         const bool ready = v.state == QLatin1String("ready");
         QString label = v.name;
         if (label.isEmpty()) {
-            label = tr("Video, %1").arg(QFileInfo(v.path).lastModified().toString(QStringLiteral("HH:mm")));
+            label = tr("Video, %1").arg(ClockFormat::time(QFileInfo(v.path).lastModified().time()));
         }
         QString detail;
         if (v.state == QLatin1String("preparing")) {
@@ -995,7 +1011,7 @@ QVariantList Report::items() const
         QStringLiteral("cpu"));
     if (!waiting && !m_raw.crash.isEmpty()) {
         const QString app = m_crashApp.isEmpty() ? Parts::shownName(Parts::byId(m_part)) : m_crashApp;
-        const QString at = m_raw.crashTime.isValid() ? m_raw.crashTime.toString(QStringLiteral("HH:mm")) : QString();
+        const QString at = m_raw.crashTime.isValid() ? ClockFormat::time(m_raw.crashTime.time()) : QString();
         add(QStringLiteral("crash"), tr("Crash details for %1").arg(app),
             (m_raw.crashTrace ? tr("Where it stopped, %1") : tr("How it stopped, %1")).arg(at), QStringLiteral("zap"));
     }

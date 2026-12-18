@@ -228,7 +228,9 @@ UI.AppWindow {
         const uid = "p" + (++placementCount);
         const added = [{ uid: uid, page: page, kind: "signature", signature: signatureId, x: x, y: y, width: w, height: h }];
         if (addDate) {
-            const text = new Date().toLocaleDateString(Qt.locale(), "d MMMM yyyy");
+            // The regional long date without its weekday: "9 November 2026",
+            // "November 9, 2026".
+            const text = new Date().toLocaleDateString(Qt.locale(UI.RegionFormat.time), Qt.locale(UI.RegionFormat.time).dateFormat(Locale.LongFormat).replace(/d{4}[,.\s]*/, "").trim());
             dateMetrics.text = text;
             const pointSize = 10.5;
             const dw = (dateMetrics.advanceWidth / 100 * pointSize + 6) / size.width;

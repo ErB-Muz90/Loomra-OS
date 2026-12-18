@@ -74,11 +74,12 @@ QtObject {
             return qsTr("%1 bytes").arg(Math.round(v));
         }
         const shown = v < 10 ? Math.round(v * 10) / 10 : Math.round(v);
-        return Number(shown).toLocaleString(Qt.locale(), "f", shown % 1 === 0 ? 0 : 1) + " " + units[i];
+        return Number(shown).toLocaleString(Qt.locale(UI.RegionFormat.numeric), "f", shown % 1 === 0 ? 0 : 1) + " " + units[i];
     }
 
+    // On the clock chosen in Settings > Date and time.
     function clock(date) {
-        return Qt.formatTime(date, "HH:mm");
+        return Qt.locale(UI.RegionFormat.time).toString(date, UI.TimeFormat.shortFormat);
     }
     function dayStart(date) {
         return new Date(date.getFullYear(), date.getMonth(), date.getDate());
@@ -89,8 +90,14 @@ QtObject {
     function dayName(date) {
         return Qt.locale().dayName(date.getDay(), Locale.LongFormat);
     }
+    // "2 Nov", "Nov 2": the regional long date with short names, without
+    // the weekday, and without the year when it is this one.
     function shortDate(date) {
-        return date.getFullYear() === new Date().getFullYear() ? Qt.formatDate(date, "d MMM") : Qt.formatDate(date, "d MMM yyyy");
+        let format = Qt.locale(UI.RegionFormat.time).dateFormat(Locale.LongFormat).replace(/d{4}[,.\s]*/, "").replace("MMMM", "MMM");
+        if (date.getFullYear() === new Date().getFullYear()) {
+            format = format.replace(/[,.\s]*y+[.年]?/, "");
+        }
+        return Qt.locale(UI.RegionFormat.time).toString(date, format.trim());
     }
 
     // "Today, 09:12", "Yesterday, 09:00", "Saturday, 09:04", "2 Nov, 09:00".
@@ -145,11 +152,10 @@ QtObject {
         }
         return qsTr("About %1 left").arg(duration(seconds));
     }
-    // Minutes after midnight as "09:00".
+    // Minutes after midnight as "09:00" or "9:00 AM", on the clock chosen
+    // in Settings > Date and time.
     function minutes(m) {
-        const h = Math.floor(m / 60);
-        const mm = m % 60;
-        return (h < 10 ? "0" : "") + h + ":" + (mm < 10 ? "0" : "") + mm;
+        return clock(new Date(2000, 0, 1, Math.floor(m / 60), m % 60));
     }
     // Days 1 (Monday) to 7 (Sunday) as "every day", "weekdays", "every Monday".
     function days(list) {

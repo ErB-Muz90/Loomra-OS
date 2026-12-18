@@ -3,6 +3,8 @@
 #include "facerenderer.h"
 #include "modecurves.h"
 #include "settings.h"
+#include "clockformat.h"
+#include "regionlocale.h"
 
 #include <KConfigGroup>
 
@@ -18,6 +20,7 @@
 #include <QQmlComponent>
 #include <QQmlEngine>
 #include <QQuickItem>
+#include <QRegularExpression>
 #include <QSocketNotifier>
 #include <QStandardPaths>
 #include <QUrl>
@@ -337,6 +340,11 @@ void Streamer::applyFace()
         view->setProperty("ringTo", QColor::fromString(m_ringTo));
     }
     view->setProperty("hotRed", m_turnRedWhenHot);
+    view->setProperty("timeFormat", ClockFormat::isTwelveHour(ClockFormat::timeFormat()) ? QStringLiteral("h:mm") : QStringLiteral("HH:mm"));
+    QString date = RegionLocale::time().dateFormat(QLocale::LongFormat);
+    date.remove(QRegularExpression(QStringLiteral("[,.\\s]*y+[.\u5e74]?")));
+    date = date.trimmed().replace(QStringLiteral("dddd, d MMMM"), QStringLiteral("dddd d MMMM"));
+    view->setProperty("dateFormat", date);
     view->setProperty("pictureFolder", QUrl::fromLocalFile(picturesPath()));
     view->setProperty("pictureFit", m_pictureFit);
     view->setProperty("pictureReading", m_pictureReading);

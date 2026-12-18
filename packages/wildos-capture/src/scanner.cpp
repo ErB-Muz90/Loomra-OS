@@ -1,4 +1,5 @@
 #include "scanner.h"
+#include "regionlocale.h"
 #include "scanworker.h"
 
 #include <KConfigGroup>
@@ -114,13 +115,10 @@ QString placeName(const QString &folder)
     return QFileInfo(folder).fileName();
 }
 
-// Letter where it is the usual paper, A4 everywhere else.
+// The paper chosen in Settings > Language and region.
 QString defaultPaper()
 {
-    const QLocale::Territory place = QLocale::system().territory();
-    const bool letter = place == QLocale::UnitedStates || place == QLocale::Canada || place == QLocale::Mexico || place == QLocale::Philippines
-        || place == QLocale::Chile || place == QLocale::Colombia;
-    return letter ? QStringLiteral("letter") : QStringLiteral("a4");
+    return RegionLocale::letterPaper() ? QStringLiteral("letter") : QStringLiteral("a4");
 }
 }
 

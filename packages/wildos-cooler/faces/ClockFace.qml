@@ -8,6 +8,7 @@ FaceBase {
     // 24 hour, as the board shows it. The app sets this from the clock
     // format chosen in Settings.
     property string timeFormat: "HH:mm"
+    property string dateFormat: "dddd d MMMM"
 
     readonly property date now: reading("now", new Date(2026, 10, 17, 14, 32)) ?? new Date()
     readonly property real cpuTemp: number("cpuTemp", 54)
@@ -70,7 +71,7 @@ FaceBase {
         font.weight: 500
         color: face.ink
         opacity: 0.85
-        text: Qt.locale().toString(face.now, "dddd d MMMM")
+        text: Qt.locale().toString(face.now, face.dateFormat)
     }
 
     FaceText {

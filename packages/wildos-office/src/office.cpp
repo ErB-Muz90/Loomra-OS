@@ -1,4 +1,5 @@
 #include "office.h"
+#include "regionlocale.h"
 
 #include "clockformat.h"
 
@@ -313,6 +314,16 @@ bool Office::ownsFile(const QString &path) const
     return pick(writeTypes, tablesTypes, slidesTypes).contains(QFileInfo(path).suffix().toLower());
 }
 
+// Day names in the display language, as WildOS.UI picks translations.
+static QLocale names()
+{
+    const QStringList languages = QLocale::system().uiLanguages();
+    if (languages.isEmpty() || languages.first().startsWith(QLatin1String("en")) || languages.first() == QLatin1String("C")) {
+        return QLocale(QLocale::English, QLocale::UnitedKingdom);
+    }
+    return QLocale(languages.first());
+}
+
 QString Office::whenText(const QDateTime &time)
 {
     const QDateTime local = time.toLocalTime();
@@ -326,9 +337,9 @@ QString Office::whenText(const QDateTime &time)
     }
     // A weekday only while it can't be mistaken for one a week earlier.
     if (day < today && day > today.addDays(-5)) {
-        return QLocale().dayName(day.dayOfWeek(), QLocale::ShortFormat);
+        return names().dayName(day.dayOfWeek(), QLocale::ShortFormat);
     }
-    return QLocale().toString(day, QStringLiteral("dd/MM/yyyy"));
+    return RegionLocale::time().toString(day, QLocale::ShortFormat);
 }
 
 QString Office::folderText(const QString &directory)

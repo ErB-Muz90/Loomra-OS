@@ -8,6 +8,7 @@ FaceBase {
     id: face
 
     property string timeFormat: "HH:mm"
+    property string dateFormat: "dddd d MMMM"
 
     readonly property date now: reading("now", new Date(2026, 11, 1, 14, 32, 20)) ?? new Date()
     readonly property real lead: number("cpuTemp", 54)
@@ -86,7 +87,7 @@ FaceBase {
         size: 30
         font.weight: 500
         color: Qt.rgba(1, 1, 1, 0.8)
-        text: Qt.locale().toString(face.now, "dddd d MMMM")
+        text: Qt.locale().toString(face.now, face.dateFormat)
     }
 
     MidText {
